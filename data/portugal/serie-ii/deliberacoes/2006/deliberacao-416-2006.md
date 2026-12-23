@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,12 +92,12 @@ validation:
 
 # Deliberação n.º 416/2006
 
-Deliberação n.º 416/2006. - Considerando que a sociedade UCB Pharma (Produtos Farmacêuticos), Lda., com sede social na Rua de Gregório Lopes, lote 1597, 1.º, 1400-195 Lisboa, é detentora da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, concedida ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A012/99, de 4 de Maio de 1999, para as instalações sitas na Rua de Carlos Calisto, 4, 1400-195 Lisboa;
+Deliberação n.º 416/2006. - Considerando que a sociedade [nome] (Produtos Farmacêuticos), Lda., com sede social na Rua de Gregório Lopes, lote 1597, 1.º, 1400-195 Lisboa, é detentora da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, concedida ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A012/99, de 4 de Maio de 1999, para as instalações sitas na Rua de Carlos Calisto, 4, 1400-195 Lisboa;
 
-Considerando que a sociedade UCB Pharma (Produtos Farmacêuticos), Lda., requereu a transferência de instalações para a Estrada Nacional n.º 9, Terrugem, Vila Verde, 2711-901 Sintra, tendo sido concedida autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do disposto no [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo de autorização A002/2006, de 23 de Janeiro de 2006, para a morada anteriormente referida;
+Considerando que a sociedade [nome] (Produtos Farmacêuticos), Lda., requereu a transferência de instalações para a Estrada Nacional n.º 9, Terrugem, Vila Verde, 2711-901 Sintra, tendo sido concedida autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do disposto no [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo de autorização A002/2006, de 23 de Janeiro de 2006, para a morada anteriormente referida;
 
-Considerando que, em 23 de Fevereiro de 2006, a sociedade UCB Pharma (Produtos Farmacêuticos), Lda., remeteu o original da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo de autorização A012/99, de 4 de Maio de 1999, com fundamento na cessação da actividade na morada acima identificada:
+Considerando que, em 23 de Fevereiro de 2006, a sociedade [nome] (Produtos Farmacêuticos), Lda., remeteu o original da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo de autorização A012/99, de 4 de Maio de 1999, com fundamento na cessação da actividade na morada acima identificada:
 
-Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e no artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar a autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo A012/99, de 4 de Maio de 1999, concedida à sociedade UCB Pharma (Produtos Farmacêuticos), Lda., para as instalações sitas na Rua de Carlos Calisto, 4, 1400-195 Lisboa, freguesia de São Francisco Xavier, concelho de Lisboa, distrito de Lisboa.
+Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e no artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar a autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo A012/99, de 4 de Maio de 1999, concedida à sociedade [nome] (Produtos Farmacêuticos), Lda., para as instalações sitas na Rua de Carlos Calisto, 4, 1400-195 Lisboa, freguesia de São Francisco Xavier, concelho de Lisboa, distrito de Lisboa.
 
 16 de Março de 2006. - O Conselho de Administração: Vasco Maria, presidente - Hélder Mota Filipe, vice-presidente - Luísa Carvalho, vice-presidente - Emília Alves, vogal.

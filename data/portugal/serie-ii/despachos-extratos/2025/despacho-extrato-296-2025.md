@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ Assim, ao abrigo do disposto nos n.os1 e 2 do artigo 21.º da [Lei n.º 53/2007]
 
 3 - O presente despacho entra em vigor no dia seguinte ao da sua publicação.
 
-20 de dezembro de 2024. - O Diretor Nacional, Luís Miguel Ribeiro Carrilho, Superintendente.
+20 de dezembro de 2024. - O Diretor Nacional, [nome], Superintendente.
 
 ## ANEXO — Regulamento das provas físicas do procedimento concursal para admissão ao Curso de Formação de Agentes (CFA) da Polícia de Segurança Pública
 

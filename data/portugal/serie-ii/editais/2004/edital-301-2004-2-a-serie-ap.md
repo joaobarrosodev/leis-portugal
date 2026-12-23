@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Faz saber, em cumprimento do disposto no artigo 91.º da [Lei n.º 169/99](https
 
 Para constar se publica o presente edital e outros de igual teor, que vão ser afixados nos locais do costume e publicados no jornal mais lido na área do concelho e na 2.ª série do Diário da República.
 
-E eu, Maria Paula Cordeiro Ascensão, Directora do Departamento de Administração Geral, o subscrevi.
+E eu, [nome], Directora do Departamento de Administração Geral, o subscrevi.
 
 19 de Março de 2004. - O Presidente da Câmara, Maria da Luz Gameiro Beja Ferreira Rosinha.
 

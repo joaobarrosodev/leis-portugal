@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1121614:por
 title: Declaração de Rectificação n.º 260/2009
 short_title: null
-summary: Rectifica a nomeação da candidata Teresa Margarida Oliveira Maia na categoria de assessora da carreira técnica superior
-  de saúde
+summary: Rectifica a nomeação da candidata [nome] na categoria de assessora da carreira técnica superior de saúde
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 260/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 10, de 15 de Janeiro, o [Despacho n.º 2101/2009](https://diariodarepublica.pt/dr/detalhe/despacho/2101-2009-2152806), rectifica-se que onde se lê «nomeada definitivamente, a candidata, Margarida de Oliveira Maia, na categoria de Assessora, da carreira Técnica Superior de Saúde da área de nutrição», deve ler-se «nomeada definitivamente, a candidata, Teresa Margarida de Oliveira Maia, na categoria de Assessora, da carreira Técnica Superior de Saúde da área de nutrição».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 10, de 15 de Janeiro, o [Despacho n.º 2101/2009](https://diariodarepublica.pt/dr/detalhe/despacho/2101-2009-2152806), rectifica-se que onde se lê «nomeada definitivamente, a candidata, [nome], na categoria de Assessora, da carreira Técnica Superior de Saúde da área de nutrição», deve ler-se «nomeada definitivamente, a candidata, [nome], na categoria de Assessora, da carreira Técnica Superior de Saúde da área de nutrição».
 
 21 de Janeiro de 2009. - O Vice-Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.

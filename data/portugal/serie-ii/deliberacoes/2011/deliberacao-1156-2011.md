@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Deliberação n.º 1156/2011
 
-Por deliberação de 20 de Abril de 2011 do Conselho Directivo desta Instituição e precedendo processo de recrutamento de médicos, com a especialidade de Saúde Pública, que concluíram o respectivo internato médico na 1.ª época de 2009, no âmbito da Região de Saúde do Norte, cuja lista de classificação final foi homologada em 28 de Março de 2011, foi autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, para o lugar de assistente da carreira especial médica, área profissional de Saúde Pública, com a médica Joana Maria Teixeira Soares Ferreira, para o posto de trabalho do ACES de Entre o Douro e Vouga II - Aveiro Norte/Centro de Saúde de São João da Madeira, sendo posicionada no escalão 1 do índice 120, nos termos do previsto no [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 04/08, a conjugar com o preconizado na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, e das disposições da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro.
+Por deliberação de 20 de Abril de 2011 do Conselho Directivo desta Instituição e precedendo processo de recrutamento de médicos, com a especialidade de Saúde Pública, que concluíram o respectivo internato médico na 1.ª época de 2009, no âmbito da Região de Saúde do Norte, cuja lista de classificação final foi homologada em 28 de Março de 2011, foi autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, para o lugar de assistente da carreira especial médica, área profissional de Saúde Pública, com a médica [nome], para o posto de trabalho do ACES de Entre o Douro e Vouga II - Aveiro Norte/Centro de Saúde de São João da Madeira, sendo posicionada no escalão 1 do índice 120, nos termos do previsto no [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 04/08, a conjugar com o preconizado na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, e das disposições da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro.
 
 29/04/2011. - O Presidente do Conselho Directivo, Prof. Dr. Fernando Manuel Ferreira Araújo.
 

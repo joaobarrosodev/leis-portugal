@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -205,7 +207,7 @@ Versão consolidada - após a 1.ª alteração aprovada pela Deliberação n.º 
 
 ###### Artigo 2.º — Destinatários
 
-1 - São destinatários deste programa os jovens casais, ou famílias monoparentais, com idades compreendidas entre os 18 e os 40 anos, residentes em Barrancos, que não sejam proprietários ou usufrutuários de prédios urbanos.
+1 - São destinatários deste programa os jovens casais, ou famílias monoparentais, com idades compreendidas entre os 18 e os 40 anos, residentes em [morada], que não sejam proprietários ou usufrutuários de prédios urbanos.
 
 2 - Os limites de idade previstos no número anterior reportam-se ao último dia do ano de apresentação da candidatura, podendo um dos elementos do casal ter até 42 anos.
 

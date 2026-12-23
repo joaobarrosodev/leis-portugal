@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Nos termos do disposto na alínea b), do n.º 1, do artigo 4.º, da [Lei n.º 35
 | Nome | Regime | Carreira | Categoria | Posição remuneratória | Nível remuneratório | Data efeito |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |
-| Ana Rosa Gonçalves de Oliveira | CTFPTI | Assistente Operacional | Assistente Operacional | 4.ª Posição... | Nível 4... | 17/11/2021 |
-| Celeste Adelina Tavares Candeias. | CTFPTI | Assistente Técnica... | Assistente Técnica... | 4.ª Posição... | Nível 10... | 01/03/2023 |
-| Inês Bilou dos Santos... | CTFPTI | Enfermeira... | Enfermeira... | 1.ª Posição... | Nível 15... | 01/02/2023 |
-| Maria Sofia Trindade Ramos de Jesus. | CTFPTI | Técnica Superior... | Técnica Superior... | 9.ª Posição... | Nível 43... | 01/03/2023 |
-| Mário Augusto Palmeira da Silva | CTFPTI | Assistente Técnica... | Assistente Técnica... | 4.ª Posição... | Nível 10... | 01/01/2023 |
+| [nome] | CTFPTI | Assistente Operacional | Assistente Operacional | 4.ª Posição... | Nível 4... | 17/11/2021 |
+| [nome] | CTFPTI | Assistente Técnica... | Assistente Técnica... | 4.ª Posição... | Nível 10... | 01/03/2023 |
+| [nome] | CTFPTI | Enfermeira... | Enfermeira... | 1.ª Posição... | Nível 15... | 01/02/2023 |
+| [nome] | CTFPTI | Técnica Superior... | Técnica Superior... | 9.ª Posição... | Nível 43... | 01/03/2023 |
+| [nome] | CTFPTI | Assistente Técnica... | Assistente Técnica... | 4.ª Posição... | Nível 10... | 01/01/2023 |
 
 11 de julho de 2023. - O Presidente do Conselho Diretivo, Fernando Celso Vicente de Campos Serafino, Tenente-General.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 1143/2004 (2.ª série)
 
-Portaria n.º 1143/2004 (2.ª série). - Louvo o Prof. Doutor António Mendo de Castro Henriques pelo modo empenhado e dinâmico com que nos últimos 11 anos vem exercendo funções no Instituto da Defesa Nacional, primeiro como coordenador da área de estudos de Ciências Humanas e, mais recentemente, como director do Departamento de Investigação e Defesa.
+Portaria n.º 1143/2004 (2.ª série). - Louvo o Prof. [nome] pelo modo empenhado e dinâmico com que nos últimos 11 anos vem exercendo funções no Instituto da Defesa Nacional, primeiro como coordenador da área de estudos de Ciências Humanas e, mais recentemente, como director do Departamento de Investigação e Defesa.
 
 Possuidor de uma sólida formação académica, soube manter uma colaboração na universidade em paralelo com uma permanente actividade de estudo e divulgação dos assuntos relacionados com cidadania, segurança e defesa.
 
@@ -94,10 +96,10 @@ Apesar de não se tratar da sua formação de base, a sua vasta cultura e nível
 
 A sua profícua actividade, que reparte pelas inúmeras solicitações de que é alvo, não impede um elevado espírito de iniciativa e um completo domínio dos assuntos que estão a seu cargo, manifestando uma permanente disponibilidade e fazendo juz às excelentes qualidades de carácter que permitem conduzir com grande mérito os diversos assuntos em que tem trabalhado.
 
-Por tudo isso, considero de inteira justiça realçar publicamente as excelentes qualidades pessoais e profissionais do Prof. Doutor Mendo Castro Henriques e considerar os serviços por si prestados de extraordinários, relevantes e distintos.
+Por tudo isso, considero de inteira justiça realçar publicamente as excelentes qualidades pessoais e profissionais do Prof. [nome] e considerar os serviços por si prestados de extraordinários, relevantes e distintos.
 
 Assim:
 
-Atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, ao abrigo do artigo 34.º, do artigo 13.º, da alínea a) do n.º 1 do artigo 16.º e do artigo 18.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos o Prof. Doutor António Mendo de Castro Henriques.
+Atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, ao abrigo do artigo 34.º, do artigo 13.º, da alínea a) do n.º 1 do artigo 16.º e do artigo 18.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos o Prof. [nome].
 
 28 de Setembro de 2004. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

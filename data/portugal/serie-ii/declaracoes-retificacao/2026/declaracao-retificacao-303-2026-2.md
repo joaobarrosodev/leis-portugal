@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,19 +93,19 @@ Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 15131/2025](ht
 
 Onde se lê:
 
-«Sumário: Autoriza a celebração de contrato de trabalho em funções públicas como assistente convidado com Sérgio Filipe Jacob Guerreiro Rebôcho.
+«Sumário: Autoriza a celebração de contrato de trabalho em funções públicas como assistente convidado com [nome].
 
 Por despacho de 12/12/2025 da presidente do Instituto Politécnico de Setúbal:
 
-Sérgio Filipe Jacob Guerreiro Rebôcho - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial, com a remuneração mensal de 489,32 €, como assistente convidado a 40 %, correspondente ao escalão 1, índice 100, pelo período de 12/12/2025 a 23/02/2026, para exercer funções na Escola Superior de Ciências Empresariais.»
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial, com a remuneração mensal de 489,32 €, como assistente convidado a 40 %, correspondente ao escalão 1, índice 100, pelo período de 12/12/2025 a 23/02/2026, para exercer funções na Escola Superior de Ciências Empresariais.»
 
 deve ler-se:
 
-«Sumário: Autoriza a celebração de contrato de trabalho em funções públicas como assistente convidado com Sérgio Filipe Jacob Guerreiro Rebôcho.
+«Sumário: Autoriza a celebração de contrato de trabalho em funções públicas como assistente convidado com [nome].
 
 Por despacho de 12/12/2025 do(a) Presidente do Instituto Politécnico de Setúbal, Ângela Maria Gomes Teles de Matos Cremon de Lemos.
 
-Sérgio Filipe Jacob Guerreiro Rebôcho - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial, com a remuneração mensal de 489,32 €, como assistente convidado a 40 %, correspondente ao escalão 1, índice 100, pelo período de 12/12/2025 a 25/02/2026, para exercer funções na Escola Superior de Ciências Empresariais.»
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial, com a remuneração mensal de 489,32 €, como assistente convidado a 40 %, correspondente ao escalão 1, índice 100, pelo período de 12/12/2025 a 25/02/2026, para exercer funções na Escola Superior de Ciências Empresariais.»
 
 8 de abril de 2026. - A Administradora, Dr.ª Célia Costa.
 

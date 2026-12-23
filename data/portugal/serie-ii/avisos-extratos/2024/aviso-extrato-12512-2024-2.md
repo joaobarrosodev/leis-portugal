@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,25 +94,25 @@ validation:
 
 Nos termos do disposto no n.º 6 do artigo 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e no uso da competência própria prevista na alínea a) do n.º 2 do artigo 35.º do anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, torna-se público que homologuei, em data de 5 de abril de 2024, a conclusão, com sucesso, do período experimental dos seguintes trabalhadores/as, com a categoria de Assistente Operacional, da carreira de Assistente Operacional:
 
-1 - Arnaldo Ribeiro Pereira - 15 valores.
+1 - [nome] - 15 valores.
 
-2 - Artur Jorge Moura Oliveira - 15,5 valores.
+2 - [nome] - 15,5 valores.
 
-3 - Luísa Carlos Machado da Silva - 15 valores.
+3 - [nome] - 15 valores.
 
-4 - Manuel Agostinho Gonçalves Martins - 15 valores.
+4 - [nome] - 15 valores.
 
-5 - Mário Augusto Henriques Alves - 15 valores.
+5 - [nome] - 15 valores.
 
-6 - Nuno Gabriel Marinho Barbosa - 17 valores.
+6 - [nome] - 17 valores.
 
-7 - Pedro Daniel Silva Peixoto - 15 valores.
+7 - [nome] - 15 valores.
 
-8 - Rui Miguel da Cunha Oliveira - 15,5 valores.
+8 - [nome] - 15,5 valores.
 
-9 - Roberto Alexandre Ribeiro Miguel - 15,5 valores.
+9 - [nome] - 15,5 valores.
 
-10 - Sidónio Manuel Faria Pereira - 15 valores.
+10 - [nome] - 15 valores.
 
 5 de abril de 2024. - O Presidente da Câmara, Bruno Miguel de Moura Ferreira.
 

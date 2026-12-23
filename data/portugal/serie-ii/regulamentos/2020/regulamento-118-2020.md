@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -428,7 +430,7 @@ b) Para a categoria J: Declaração do clube com informação do número de equi
 
 a) Formulário on-line;
 
-b) Via correio eletrónico (desporto@cimac.pt);
+b) Via correio eletrónico ([número]);
 
 c) Via CTT, para CIMAC - Comunidade Intermunicipal do Alentejo Central, Rua 24 de julho, n.º 1, 7000-673 Évora
 

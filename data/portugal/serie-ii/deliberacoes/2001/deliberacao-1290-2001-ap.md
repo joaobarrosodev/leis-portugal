@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1290/2001 - AP. - Por deliberação de 29 de Maio de 2001 do conselho de administração deste Centro:
 
-Emílio Serra Alvarez, assessor de biblioteca e documentação da carreira técnica superior de BD do quadro deste Centro, de nomeação definitiva - promovido a assessor principal de biblioteca e documentação da carreira técnica superior de BD do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome], assessor de biblioteca e documentação da carreira técnica superior de BD do quadro deste Centro, de nomeação definitiva - promovido a assessor principal de biblioteca e documentação da carreira técnica superior de BD do quadro deste Centro, mediante prévia aprovação em concurso.
 
-Ana Paula Dantas Pereira Leite, assistente principal da carreira técnica superior de saúde, ramo de nutrição, do quadro deste Centro, de nomeação definitiva - promovida a assessora da carreira técnica superior de saúde, ramo de nutrição, do quadro deste Centro, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente principal da carreira técnica superior de saúde, ramo de nutrição, do quadro deste Centro, de nomeação definitiva - promovida a assessora da carreira técnica superior de saúde, ramo de nutrição, do quadro deste Centro, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 31 de Maio de 2001. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

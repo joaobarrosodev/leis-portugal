@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Nos termos da Lei Orgânica e dos Estatutos do Instituto de Informática, IP (II
 
 Neste âmbito, e em conformidade com o disposto no artigo 2.º da referida [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), através da [Deliberação n.º 17/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/17-2026-994000305), de 28 de maio, foram criadas as unidades orgânicas flexíveis, designadas por unidades, entre as quais se inclui a Unidade de Fraude e Risco, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente.
 
-Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada Teresa Maria Mendes Magalhães e Cristo, para exercer, em regime de substituição, o cargo de Diretora da Unidade de Fraude e Risco.
+Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada [nome], para exercer, em regime de substituição, o cargo de Diretora da Unidade de Fraude e Risco.
 
 A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
@@ -117,14 +119,6 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota Curricular
 
-Teresa Maria Mendes Magalhães e Cristo, licenciada em Matemática Aplicada e Computação, pelo Instituto Superior Técnico (IST). Detém também pós-graduação em Sistemas e Tecnologias de Informação para as Organizações, pelo Instituto Superior de Economia e Gestão (ISEG).
-
-Entre maio de 1999 e outubro de 2000 exerceu funções como consultora técnica na área de Suporte à Decisão, pela Novabase, nas empresas CP - Caminhos de Ferro Portugueses e CTT - Correios de Portugal.
-
-Em novembro de 2000 entrou para o Instituto de Informática, onde tem, ao longo de mais de 20 anos, desempenhado funções na área da gestão de projetos e equipas, nos mais variados temas e especificidades, desde projetos de migração e sincronismo, passando por projetos de interoperabilidade com outros organismos, projetos de comunicações massivas com o exterior, projeto de canais de pagamento e projetos de suporte a diferentes candidaturas na área dos equipamentos sociais.
-
-Entre 2020 e 2022 foi responsável pelo processo de gestão de projetos da cadeia de valor do Instituto de Informática e, em 2022 foi também coordenadora do grupo de trabalho criado para o acolhimento e integração de consultores.
-
-Desde 2023 faz a gestão de projetos PRR, na área de business intelligence e risco, no Departamento de Análise e Gestão de Informação.
+[…]
 
 320066406

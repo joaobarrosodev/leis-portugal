@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 114, de 14 de junho de 2023, o [Aviso (extrato) n.º 11460/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11460-2023-214315093), procede -se à seguinte retificação:
 
-Onde se lê «Maria Jão Fontes Morgadinho Verdasca» deve ler-se «Maria João Fontes Morgadinho Verdasca».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 21 de junho de 2023. - O Vogal do Conselho Diretivo, Nuno Venade.
 

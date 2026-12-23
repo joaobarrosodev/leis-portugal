@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,19 +168,19 @@ d) Outros documentos que o candidato considere relevantes para a apreciação do
 
 11 - O júri do concurso terá a seguinte composição, cabendo ao 1.º vogal efectivo a substituição do presidente nas suas faltas e impedimentos:
 
-Presidente - Dr. António Pedro Loureiro Manique.
+Presidente - Dr. [nome].
 
 Vogais efectivos:
 
-Dr.ª Maria José M. S. Pagarete dos Santos Cordeiro.
+Dr.ª [nome].
 
-Dr. Vítor Manuel Carola.
+Dr. [nome].
 
 Vogais suplentes:
 
-D.ª Paula Marina Brás Cláudio.
+D.ª [nome].
 
-D.ª Maria Manuela Pinto Ferreira.
+D.ª [nome].
 
 12 - As listas dos candidatos e de classificação final serão tornadas públicas, nos termos do preceituado no [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, designadamente os artigos 34.º e 40.º
 

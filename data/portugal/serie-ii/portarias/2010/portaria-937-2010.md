@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,39 +91,39 @@ validation:
 
 Por portaria de 07 de Outubro de 2010 de S. Ex.ª o general Chefe do Estado-Maior do Exército ingressaram no Quadro Permanente da Arma de infantaria e foram promovidos ao posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Aspirante, 19833605, Adriano Manuel da Costa Afonso, 14,50
+Aspirante, [número], [nome], 14,50
 
-Aspirante, 10277104, Nuno Fernando Monteiro da Silva, 14,43
+Aspirante, [número], [nome], 14,43
 
-Aspirante, 18748902, Gabriel Ingue Pestana Santos, 14,33
+Aspirante, [número], [nome], 14,33
 
-Aspirante, 15795704, Hugo Filipe Garrido Machado, 14,23
+Aspirante, [número], [nome], 14,23
 
-Aspirante, 14674903, Jaime Duarte Brito, 14,16
+Aspirante, [número], [nome], 14,16
 
-Aspirante, 13613005, Hugo Daniel Silva Gouveia, 14,05
+Aspirante, [número], [nome], 14,05
 
-Aspirante, 19519505, João André Moio Pereira, 13,71
+Aspirante, [número], [nome], 13,71
 
-Aspirante, 14390203, Luís Miguel Semedo Duarte, 13,58
+Aspirante, [número], [nome], 13,58
 
-Aspirante, 11633503, Nuno Manuel Vivas Pereira, 13,52
+Aspirante, [número], [nome], 13,52
 
-Aspirante, 03573805, Guilherme Ramalho Gomes de Sousa Neto, 13,52
+Aspirante, [número], [nome], 13,52
 
-Aspirante, 08859104, Pedro Miguel Dinis Rebelo, 13,35
+Aspirante, [número], [nome], 13,35
 
-Aspirante, 17842702, Hélder Emanuel Teixeira Guedes de Vasconcelos, 13,18
+Aspirante, [número], [nome], 13,18
 
-Aspirante, 17386602, Humberto Nuno Araújo Barbosa Teixeira, 13,18
+Aspirante, [número], [nome], 13,18
 
-Aspirante, 04686404, Filipe dos Santos Morais de Pina, 13,16
+Aspirante, [número], [nome], 13,16
 
-Aspirante, 01453204, Diogo Seabra de Matos Matias, 13,08
+Aspirante, [número], [nome], 13,08
 
-Aspirante, 00396903, Remi Peralez da Silva Peres, 13,03
+Aspirante, [número], [nome], 13,03
 
-Aspirante, 19497203, Dino Alexandre Alves Bento, 12,55
+Aspirante, [número], [nome], 12,55
 
 Estes oficiais contam a antiguidade no novo posto desde 01 de Outubro de 2010, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados na primeira posição da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de Retificação n.º 825/2022
 
-Por ter saído com inexatidão o [Aviso (extrato) n.º 10716/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/10716-2022-184002178) no Diário da República, 2.ª série, n.º 102, de 26 de maio de 2022, p. 139, relativo à conclusão, com sucesso, do período experimental de vínculo na categoria e carreira de técnico superior da trabalhadora Liliana Alexandra Martins Cardoso, retifica-se como se segue:
+Por ter saído com inexatidão o [Aviso (extrato) n.º 10716/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/10716-2022-184002178) no Diário da República, 2.ª série, n.º 102, de 26 de maio de 2022, p. 139, relativo à conclusão, com sucesso, do período experimental de vínculo na categoria e carreira de técnico superior da trabalhadora [nome], retifica-se como se segue:
 
 Onde se lê:
 

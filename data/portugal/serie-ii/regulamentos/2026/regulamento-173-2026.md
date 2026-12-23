@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -293,15 +295,15 @@ A captação ou gravação integral de imagens requer que o utilizador, enquanto
 | Espaço | Capacidade | 1.º dia | 2.º dia e seguintes | Taxa mínima diária |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 dia | ½ dia | 1 dia | ½ dia |  |  |  |
-| Auditório Renato Araújo - Edifício Central e da Reitoria | 475 | 1 505 € | 861 € | 1147 € | 689 € | 170 € |
-| Auditório Joaquim José da Cunha - Instituto Superior de Contabilidade e Administração | 265 | 798 € | 478 € | 642 € | 382 € | 124 € |
-| Anfiteatro Carlos Borrego - Departamento de Ambiente e Ordenamento | 233 | 798 € | 478 € | 642 € | 382 € | 124 € |
+| Auditório [nome] - Edifício Central e da Reitoria | 475 | 1 505 € | 861 € | 1147 € | 689 € | 170 € |
+| Auditório [nome] - Instituto Superior de Contabilidade e Administração | 265 | 798 € | 478 € | 642 € | 382 € | 124 € |
+| Anfiteatro [nome] - Departamento de Ambiente e Ordenamento | 233 | 798 € | 478 € | 642 € | 382 € | 124 € |
 | Anfiteatros do Complexo Pedagógico, Científico e Tecnológico | 176 a 190 | 546 € | 342 € | 424 € | 260 € | 124 € |
 | Anfiteatro do Departamento de Educação e Psicologia | 160 | 430 € | 260 € | 342 € | 205 € | 109 € |
-| Auditório José Grácio - Departamento de Engenharia Mecânica | 120 | 430 € | 260 € | 342 € | 205 € | 109 € |
+| Auditório [nome] - Departamento de Engenharia Mecânica | 120 | 430 € | 260 € | 342 € | 205 € | 109 € |
 | Anfiteatro do Departamento de Economia, Gestão, Engenharia Industrial e Turismo | 118 | 430 € | 260 € | 342 € | 205 € | 109 € |
 | Sala de Atos Académicos - Edifício Central e da Reitoria | 100 | 430 € | 260 € | 342 € | 205 € | 109 € |
-| Auditório Mestre Hélder Castanheira | 50 | 287 € | 170 € | 233 € | 137 € | 109 € |
+| Auditório Mestre [nome] | 50 | 287 € | 170 € | 233 € | 137 € | 109 € |
 | Sala multiúsos CEPAM - ECOMARE | 50 | 287 € | 170 € | 233 € | 137 € | 109 € |
 | Sala de Reuniões e Tradução - Edifício Central e da Reitoria | 25 a 35 | 287 € | 170 € | 233 € | 137 € | 109 € |
 | Sala do Senado - Edifício Central e da Reitoria | 25 a 35 | 287 € | 170 € | 233 € | 137 € | 109 € |

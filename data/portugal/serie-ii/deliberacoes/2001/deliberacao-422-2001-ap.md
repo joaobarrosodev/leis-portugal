@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,8 +110,8 @@ validation:
 
 Deliberação n.º 422/2001 - AP. - Por deliberação de 23 de Janeiro de 2001 do conselho de administração, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, conjugado com o n.º 10 do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, foi nomeada definitivamente, precedendo concurso, na categoria de chefe de serviço de medicina interna, da carreira médica hospitalar, do quadro de pessoal do Hospital Garcia de Orta, a assistente graduada a seguir identificada, com efeitos a partir da data da publicação no Diário da República:
 
-Ana Maria Monteiro Freire Cruz França.
+[nome].
 
 A nomeação efectuou-se ao abrigo do artigo 175.º do [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, do artigo 15.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, do n.º 69 da [Portaria n.º 177/97](https://diariodarepublica.pt/dr/detalhe/portaria/177-1997-515026), de 11 de Março, e do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
 
-30 de Janeiro de 2001. - A Técnica Superior, Elsa Mesquita.
+30 de Janeiro de 2001. - A Técnica Superior, [nome].

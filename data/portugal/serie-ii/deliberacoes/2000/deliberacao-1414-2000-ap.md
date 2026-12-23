@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1414/2000 - AP. - Por deliberação de 14 de Julho de 2000 do conselho de administração:
 
-Maria Glória Costa Ribeiro, enfermeira graduada do quadro de pessoal deste Hospital - deferido a acumulação de funções no Centro de Saúde de Santo Tirso, em regime de trabalho, dezoito horas semanais, ao abrigo do n.º 1 do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
+[nome], enfermeira graduada do quadro de pessoal deste Hospital - deferido a acumulação de funções no Centro de Saúde de Santo Tirso, em regime de trabalho, dezoito horas semanais, ao abrigo do n.º 1 do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
 
 19 de Julho de 2000. - O Administrador Hospitalar, Américo Fernando Sereno Afonso.

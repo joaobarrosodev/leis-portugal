@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -275,17 +277,17 @@ Ao abrigo destas disposições a Câmara Municipal de Portalegre decide então p
 
 2.1 - Enquadramento Histórico do "Centro Histórico de Portalegre"
 
-A origem de Portalegre, como a grande maioria dos aglomerados portugueses, perde-se no tempo. Os vestígios encontrados indicam que existiu uma ocupação pré-histórica, que a zona foi habitada seguramente por Romanos e muçulmanos, tendo sido repovoada após a reconquista e recebeu o primeiro foral em 1259, dado por D. Afonso III, sinal da sua relativa importância.
+A origem de Portalegre, como a grande maioria dos aglomerados portugueses, perde-se no tempo. Os vestígios encontrados indicam que existiu uma ocupação pré-histórica, que a zona foi habitada seguramente por Romanos e muçulmanos, tendo sido repovoada após a reconquista e recebeu o primeiro foral em 1259, dado por [nome], sinal da sua relativa importância.
 
-Na Idade Média, Portalegre desenvolveu-se de modo significativo como provam a fundação, logo no séc. XIII, de dois importantes cenóbios mendicantes, o de S. Francisco e o de Santa Clara. Simultaneamente, a cintura de muralhas mandada levantar por D. Dinis demonstra o crescimento do aglomerado e a sua importância estratégica fronteiriça.
+Na Idade Média, Portalegre desenvolveu-se de modo significativo como provam a fundação, logo no séc. XIII, de dois importantes cenóbios mendicantes, o de S. Francisco e o de Santa Clara. Simultaneamente, a cintura de muralhas mandada levantar por [nome] demonstra o crescimento do aglomerado e a sua importância estratégica fronteiriça.
 
-No entanto, é a partir de 1549, com a elevação do aglomerado a cidade e principalmente com a criação do bispado entregue a D. Frei Julião de Alva, que Portalegre se transforma num importante centro administrativo, económico e religioso.
+No entanto, é a partir de 1549, com a elevação do aglomerado a cidade e principalmente com a criação do bispado entregue a [nome], que Portalegre se transforma num importante centro administrativo, económico e religioso.
 
 Particularmente a elevação a sede de bispado, materializada na construção ao longo da segunda metade de quinhentos da igreja catedral, contribui de modo significativo para o crescimento e importância da cidade e também para a instalação de importantes famílias nobres e burguesas que animaram o território dentro de muralhas com um conjunto de casas eruditas, particularmente nos séculos XVII e XVIII, e que fizeram rapidamente extravasar o primitivo núcleo urbano para fora do recinto fortificado.
 
-Ainda hoje se destacam desde período os edifícios civis ligados ao poder religioso, como o Paço Episcopal e o Antigo Seminário (actual Museu municipal), originários do séc. XVI, algumas construções seiscentistas reveladoras dos princípios da arquitectura chã, como o edifício dos Paços do Concelho e o Palácio da Família Andrade e Sousa, ambos situados na Praça do Município e que constituem o núcleo original de construções nobres subsidiárias da grande Igreja Episcopal.
+Ainda hoje se destacam desde período os edifícios civis ligados ao poder religioso, como o [nome] e o Antigo Seminário (actual Museu municipal), originários do séc. XVI, algumas construções seiscentistas reveladoras dos princípios da arquitectura chã, como o edifício dos Paços do Concelho e o Palácio da Família [nome], ambos situados na Praça do Município e que constituem o núcleo original de construções nobres subsidiárias da grande Igreja Episcopal.
 
-No período do Barroco o número de construções civis aumentou claramente, e embora não representem um património de referência daquele movimento artístico em Portugal, edificações como o Palácio Accioli, o Solar dos Viscondes de Portalegre, o Palácio Amarelo e principalmente o Palácio Barahona com a sua dinâmica e bem articulada fachada, integram um interessante espólio daquela estética.
+No período do Barroco o número de construções civis aumentou claramente, e embora não representem um património de referência daquele movimento artístico em Portugal, edificações como o Palácio Accioli, o Solar dos Viscondes de Portalegre, o Palácio Amarelo e principalmente o [nome] com a sua dinâmica e bem articulada fachada, integram um interessante espólio daquela estética.
 
 Todavia, é, sem dúvida, a Sé o edifício de maior relevância nesta zona da cidade. O vasto templo demonstra a carácter de uma construção imponente, monumental, própria da sua função, constituindo-se como um dos mais representativos modelo de igreja salão chã, que integra um significativo reportório de pintura e talha dos séculos XVII e XVIII das capelas do interior.
 
@@ -331,7 +333,7 @@ O "Estudo de Enquadramento Estratégico para Portalegre", promovido pela Autarqu
 
 Este estudo foi promovido e desenvolvido, com uma tripla vertente:
 
-i) Um instrumento estratégico, que permita relançar Portalegre no novo ciclo de intervenção urbana preconizado pela Política de Cidades POLIS XXI, e que abrange esta cidade, enquanto centro urbano estruturante do modelo territorial do Programa Nacional da Política de Ordenamento do Território;
+i) Um instrumento estratégico, que permita relançar Portalegre no novo ciclo de intervenção urbana preconizado pela Política de Cidades [nome], e que abrange esta cidade, enquanto centro urbano estruturante do modelo territorial do Programa Nacional da Política de Ordenamento do Território;
 
 ii) Uma ferramenta de base à tomada de decisões, pelos diversos agentes e sectores da sociedade, de natureza pública e ou privada;
 
@@ -345,7 +347,7 @@ No espaço público deverá ser dado continuidade à intervenção de referênci
 
 2.3 - Programas e Acções no Centro Histórico
 
-Não obstante os problemas vividos pelo Centro Histórico de Portalegre inerentes à degradação do edificado, ao envelhecimento da população e à perda de centralidade, num processo semelhante a muitas outras cidades Portuguesas, têm sido diversas as acções de melhoria promovidas pela Câmara Municipal e outros parceiros, designadamente a Fundação Robinson.
+Não obstante os problemas vividos pelo Centro Histórico de Portalegre inerentes à degradação do edificado, ao envelhecimento da população e à perda de centralidade, num processo semelhante a muitas outras cidades Portuguesas, têm sido diversas as acções de melhoria promovidas pela Câmara Municipal e outros parceiros, designadamente a [nome].
 
 Com efeito, em diversos espaços da cidade, em particular no centro histórico e na evolvente imediata, foram realizadas intervenções ao nível da reabilitação do edificado, da requalificação e valorização da paisagística do espaço público, da criação ou beneficiação de percursos pedonais, da reestruturação da rede viária e da construção de parques de estacionamento que, globalmente, têm vindo a contribuir para a revitalização de Portalegre e para a sua afirmação como centro estruturante do sistema urbano regional e nacional.
 
@@ -353,9 +355,9 @@ Quadro resumo das obras realizadas no Centro Histórico de Portalegre de 1999 a 
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/08/151000000/3275132769.pdf)
 
-O conjunto de intervenções, entre 1999 e 2010, representaram um investimento de 42.446.660,87 (euro) dos quais cerca de 70 % coube à Câmara e os restantes foram repartidos pelo Programa POLIS e pela Fundação Robinson. Estas intervenções, detalhadas nos quadros em anexo (1, 2 e 3), contribuíram para melhorar a qualidade do parque edificado e do espaço público bem como as condições de fruição e de articulação entre ambos.
+O conjunto de intervenções, entre 1999 e 2010, representaram um investimento de 42.446.660,87 (euro) dos quais cerca de 70 % coube à Câmara e os restantes foram repartidos pelo Programa POLIS e pela [nome]. Estas intervenções, detalhadas nos quadros em anexo (1, 2 e 3), contribuíram para melhorar a qualidade do parque edificado e do espaço público bem como as condições de fruição e de articulação entre ambos.
 
-Deste conjunto de operações poderemos destacar: a recuperação de edifícios notáveis, como o da Real Fábrica de Lanifícios; a recuperação de edifícios degradados no âmbito do PROHABITA; o Programa POLIS que possibilitou uma recuperação consistente e articulada do espaço central da cidade, e; a intervenção da Fundação Robinson no âmbito da Rede de Património de Portalegre.
+Deste conjunto de operações poderemos destacar: a recuperação de edifícios notáveis, como o da Real Fábrica de Lanifícios; a recuperação de edifícios degradados no âmbito do PROHABITA; o Programa POLIS que possibilitou uma recuperação consistente e articulada do espaço central da cidade, e; a intervenção da [nome] no âmbito da Rede de Património de Portalegre.
 
 Para além das acções já concretizadas estão programadas outras, que lhes permitem dar sequência, embora com restrições de natureza orçamental, como é o caso da candidatura às parcerias para a regeneração urbana e a continuação do Programa PROHABITA.
 
@@ -375,7 +377,7 @@ b) Por uma razão de programação, já que cumpriu rigorosamente o cronograma p
 
 c) Por uma razão de conteúdo, já que, conforme se pode ler em diversos periódicos da época "o programa lavou a cara à cidade e as pessoas ganharam nova alma" uma vez que grande parte das intervenções é de grande qualidade passando a constituir-se mesmo como referências nacionais;
 
-No âmbito do Polis de Portalegre foram realizadas as 12 grandes intervenções que se expõem no quadro que se segue. Apenas uma (requalificação e valorização paisagística do jardim da Avenida da Liberdade e mesmo essa não se poderá considerar nunca como divorciadas das questões do Centro Histórico) não se efectivou na envolvente próxima do centro histórico, ou seja da área de reabilitação urbana.
+No âmbito do [nome] foram realizadas as 12 grandes intervenções que se expõem no quadro que se segue. Apenas uma (requalificação e valorização paisagística do jardim da Avenida da Liberdade e mesmo essa não se poderá considerar nunca como divorciadas das questões do Centro Histórico) não se efectivou na envolvente próxima do centro histórico, ou seja da área de reabilitação urbana.
 
 Com esta intervenção pretendeu-se consolidar a estrutura e qualificar o ambiente urbano, de modo a estabelecer uma articulação coerente a níveis distintos:
 
@@ -409,7 +411,7 @@ A empreitada n.º 1, entre Setembro de 2008 e Janeiro de 2010, permitiu reabilit
 
 2.3.4 - Rede de Património de Portalegre
 
-As intervenções propostas, pelo Município de Portalegre e pela Fundação Robinson, ao nível do património cultural edificado, móvel e imaterial têm por objectivo:
+As intervenções propostas, pelo Município de Portalegre e pela [nome], ao nível do património cultural edificado, móvel e imaterial têm por objectivo:
 
 a) Garantir um destino unitário a um conjunto de bens culturais e valorizá-los através da investigação, incorporação, inventário, documentação, conservação, interpretação, exposição e divulgação, com objectivos científicos, educativos e lúdicos;
 
@@ -421,7 +423,7 @@ Ao criar esta rede, o património histórico, o passado e a memória da cidade c
 
 No âmbito do POLIS XXI, foi aprovada pela Comissão de Coordenação e Desenvolvimento Regional do Alentejo a candidatura de Portalegre ao Eixo 2 - Desenvolvimento Urbano Política de Cidades/ Parcerias para a Regeneração Urbana, do Programa Operacional da Região Alentejo.
 
-A área de intervenção do Programa de Acção incide sobre o Espaço Robinson e a sua envolvente imediata, numa área que se está a constituir como a nova centralidade cultural da cidade
+A área de intervenção do Programa de Acção incide sobre o [nome] e a sua envolvente imediata, numa área que se está a constituir como a nova centralidade cultural da cidade
 
 2.3.6 - Processos de Reabilitação de Particulares
 
@@ -507,7 +509,7 @@ i) O Comércio é predominante, constituindo 35,6 % das construções com usos n
 
 A avaliação global da estrutura edificada efectuada no âmbito do "Plano de Pormenor" sugere que o Centro Histórico de Portalegre não se encontra nem em bom, nem em mau estado de conservação e quase metade dos edifícios satisfazem as necessidades mínimas de atractibilidade urbana: 17 % dos edifícios estão em bom estado de conservação e 22,7 % em satisfatório. Este conjunto distribui-se por toda a área histórica, mas é possível encontrar algumas zonas - quarteirões e ou eixos - onde se prevê uma necessidade de intervenção menor: nos arrabaldes de São Francisco e da Devesa, neste último especialmente em torno da igreja de São Lourenço (excluindo-a); num eixo de forte pendor comercial compreendido pelas Ruas Luís de Camões, dos Açougues, da Misericórdia e Travessa da Rua do Comércio; e numa área residencial composta pela Unidade de Estudo 4 e quadrante nordeste da Unidade de Estudo 5, ambas intramuros. As duas primeiras zonas referidas constituíram, desde o fim da idade média, eixos de expansão urbana da cidade e, possivelmente, mantiveram-se como meios em transformação constante, levando a uma sucessiva reabilitação do tecido.
 
-Apenas 1/4 do parque edificado portalegrense não satisfaz os critérios mínimos estabelecidos na avaliação da atractibilidade urbana da cidade: existem 19,1 % de edifícios considerados insatisfatórios e 5,5 % de objectos em mau estado de conservação. As situações mais desvantajosas encontram-se centralizadas em dois pólos: nos quarteirões mais a sul da Rua da Mouraria, que remontam às origens do aglomerado; e na área sul de intramuros, com especial enfoque no eixo composto pelas Ruas 19 de Junho e José Maria Rosa, passando pela Praça do Município, igualmente de traçado medieval. Saliente-se o problema colocado por este segundo pólo no que respeita à necessidade de intervenção, já que não se trata apenas de um eixo de entrada no Centro Histórico de Portalegre, mas também de concentração de equipamentos e edifícios notáveis, nomeadamente dos poderes civis e religiosos. Pontualmente, em toda a área de intervenção encontram-se os edifícios em «ruína», que constituem apenas 0,8 % do conjunto edificado.
+Apenas 1/4 do parque edificado portalegrense não satisfaz os critérios mínimos estabelecidos na avaliação da atractibilidade urbana da cidade: existem 19,1 % de edifícios considerados insatisfatórios e 5,5 % de objectos em mau estado de conservação. As situações mais desvantajosas encontram-se centralizadas em dois pólos: nos quarteirões mais a sul da Rua da Mouraria, que remontam às origens do aglomerado; e na área sul de intramuros, com especial enfoque no eixo composto pelas Ruas 19 de Junho e [nome], passando pela Praça do Município, igualmente de traçado medieval. Saliente-se o problema colocado por este segundo pólo no que respeita à necessidade de intervenção, já que não se trata apenas de um eixo de entrada no Centro Histórico de Portalegre, mas também de concentração de equipamentos e edifícios notáveis, nomeadamente dos poderes civis e religiosos. Pontualmente, em toda a área de intervenção encontram-se os edifícios em «ruína», que constituem apenas 0,8 % do conjunto edificado.
 
 O insatisfatório estado de conservação na parte das zonas mais antigas da cidade referidas reflecte-se na análise do estado de conservação do património classificado nacional e municipal. No seu conjunto, pode-se afirmar que a maioria dos edifícios necessita de uma intervenção significativa, uma boa parte poderá ser valorizado com trabalhos de menor profundidade e apenas três edifícios satisfazem os critérios mínimos: a torre do castelo medieval transformada em centro de exposições e as Casas Castelo Branco e Accioli. Dada a natureza dos edifícios patrimoniais, é natural que a sua conservação se afigure sempre com algumas deficiências. De qualquer forma, para que o Centro Histórico de Portalegre seja valorizado é necessária especial atenção a este conjunto, já que possui potencial para motivar a visita cidade e dimensão e função capazes de influenciar o grau de satisfação geral sobre o conjunto urbano.
 
@@ -761,31 +763,31 @@ a) Empreitadas no Centro Histórico promovidas pela Câmara Municipal de Portale
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/08/151000000/3275132769.pdf)
 
-b) Empreitadas POLIS - 2004 a 2006
+b) [nome] - 2004 a 2006
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/08/151000000/3275132769.pdf)
 
-c) Empreitadas Fundação Robinson - 2007 a 2020
+c) Empreitadas [nome] - 2007 a 2020
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/08/151000000/3275132769.pdf)
 
 d) Imóveis reabilitados no âmbito do PROHABITA
 
-Rua da Sé 69 - Obra a decorrer;
+Rua [morada] - Obra a decorrer;
 
-Rua do Comércio 58-60 - Obra a decorrer;
+Rua [morada]-60 - Obra a decorrer;
 
-Rua do Forno 5 - Obra a decorrer;
+Rua [morada] - Obra a decorrer;
 
-Rua de S. Lourencinho 8 - Obra a decorrer;
+Rua [morada] - Obra a decorrer;
 
-Rua da Mouraria 162 - Obra a decorrer;
+Rua [morada] - Obra a decorrer;
 
-Rua Mouzinho de Albuquerque 13 - Obra a decorrer;
+Rua [morada] - Obra a decorrer;
 
-Rua Benvindo Ceia 12 - Obra a decorrer;
+Rua [morada] - Obra a decorrer;
 
-Rua Benvindo Ceia 14-16 - Obra a decorrer;
+Rua [morada]-16 - Obra a decorrer;
 
 Rua de S. Martinho 2-4 - Obra a decorrer.
 
@@ -793,93 +795,93 @@ e) Listagem de Processos de Obra para o Centro Histórico de Portalegre, anos 20
 
 Freguesia de S. Lourenço
 
-António Santos Pina - Travessa das Cruzes - Procº: 99/2008 - Processo arquivado/obra não executada;
+[nome] - Travessa das Cruzes - Procº: 99/2008 - Processo arquivado/obra não executada;
 
-Casa China - Sei Wei - Largo José Lourinho 1 - Procº: 50/2008 - Alteração ao uso/executada;
+Casa China - [nome] - Largo [morada] - Procº: 50/2008 - Alteração ao uso/executada;
 
-João Romão Tavares - R 5 Outubro 71 - Procº: 75/2008 - Processo arquivado/obra não executada;
+[nome] - R 5 Outubro 71 - Procº: 75/2008 - Processo arquivado/obra não executada;
 
-João Romão Tavares - R 5 Outubro 71 - Procº: 151/2008 - Processo arquivado/obra não executada;
+[nome] - R 5 Outubro 71 - Procº: 151/2008 - Processo arquivado/obra não executada;
 
-João Romão Tavares - R 5 Outubro 75 - Procº: 74/2008 - Processo arquivado/obra não executada;
+[nome] - R 5 Outubro 75 - Procº: 74/2008 - Processo arquivado/obra não executada;
 
-João Romão Tavares - R 5 Outubro 75 - Procº: 163/2008 - Processo arquivado/obra não executada;
+[nome] - R 5 Outubro 75 - Procº: 163/2008 - Processo arquivado/obra não executada;
 
-Luso Grades Hottels - Largo José Lourinho 1 - Procº: 16/2008 - Processo em apreciação (info prévia);
+Luso Grades Hottels - Largo [morada] - Procº: 16/2008 - Processo em apreciação (info prévia);
 
-Paulo Dores Martinho - R do Forno 2 - Procº: 62/2008 - Processo arquivado/obra não executada;
+[nome] - R do Forno 2 - Procº: 62/2008 - Processo arquivado/obra não executada;
 
-Paulo Dores Martinho - R do Forno 2 - Procº: 166/2008 - Processo arquivado/obra não executada;
+[nome] - R do Forno 2 - Procº: 166/2008 - Processo arquivado/obra não executada;
 
-António Ramalho dos Santos - R da Capela 29 - Procº: 54/2009 - Obra a decorrer;
+[nome] - R da Capela 29 - Procº: 54/2009 - Obra a decorrer;
 
-Cerpos Lda. - R 5 Outubro 43 - Procº: 112/2009 - Alteração ao uso/executada;
+[nome]. - R 5 Outubro 43 - Procº: 112/2009 - Alteração ao uso/executada;
 
 Fascínio Intenso Unipessoal - R 5 Outubro 111 - Procº: 89/2009 - obra a decorrer;
 
-J B Candeias - R 5 Outubro 121 - Procº: 12/2009 - Processo arquivado/obra executada;
+J B [nome] - R 5 Outubro 121 - Procº: 12/2009 - Processo arquivado/obra executada;
 
-J B Candeias - R 5 Outubro 121 - Procº: 39/2009 - Processo arquivado/obra executada;
+J B [nome] - R 5 Outubro 121 - Procº: 39/2009 - Processo arquivado/obra executada;
 
-J B Candeias - R 5 Outubro 121 - Procº: 59/2009 - Processo arquivado/obra executada;
+J B [nome] - R 5 Outubro 121 - Procº: 59/2009 - Processo arquivado/obra executada;
 
-J B Candeias - R 5 Outubro 121 - Procº: 126/2009 - processo arquivado/obra executada;
+J B [nome] - R 5 Outubro 121 - Procº: 126/2009 - processo arquivado/obra executada;
 
-Manuel C Mourato - R 5 Outubro 31/33 - Procº: 24/2009 - Processo arquivado/obra não executada;
+Manuel C [nome] - R 5 Outubro 31/33 - Procº: 24/2009 - Processo arquivado/obra não executada;
 
-Manuel Joaquim Cordeiro Mourato - R 5 Outubro 31/33 - Procº: 75/2009 - Alteração ao uso/executada;
+[nome] - R 5 Outubro 31/33 - Procº: 75/2009 - Alteração ao uso/executada;
 
-Maria Emília Pacheco Leal Raimundo - R da Capela 48 - Procº: 1/2009 - obra a decorrer;
+[nome] - R da Capela 48 - Procº: 1/2009 - obra a decorrer;
 
-Maria Leonor Ferreira - R 31 Janeiro 131.ª141 - Procº: 134/2009 - Processo arquivado/obra não executada;
+[nome] - R 31 Janeiro 131.ª141 - Procº: 134/2009 - Processo arquivado/obra não executada;
 
 Centrejo - R 5 Outubro 52/54 - Procº: 77/2009 - Alteração ao uso/executada;
 
-Vitória Ramalhete - R 5 Outubro 79/81 - Procº: 124/2009 - Obra executada;
+[nome] - R 5 Outubro 79/81 - Procº: 124/2009 - Obra executada;
 
-J B Candeias - R 5 Outubro 121 - Procº: 142/2010 - Processo em apreciação/obra executada;
+J B [nome] - R 5 Outubro 121 - Procº: 142/2010 - Processo em apreciação/obra executada;
 
-Domingos José Ceia Candeias - R 5 Outubro 19 - Procº: 124/2010 - Alteração ao uso/executada;
+[nome] - R 5 Outubro 19 - Procº: 124/2010 - Alteração ao uso/executada;
 
-José Raimundo Ricardo - R dos Muros 32 - Procº: 134/2010 - Alteração ao uso/executada;
+[nome] - R dos Muros 32 - Procº: 134/2010 - Alteração ao uso/executada;
 
-Manuel Miranda Batista - R da Mouraria 1 - Procº: 30/2010 - Processo arquivado/obra não executada;
+[nome] - R da Mouraria 1 - Procº: 30/2010 - Processo arquivado/obra não executada;
 
-Manuel Miranda Batista - Procº: 72/2010 - Obra a decorrer.
+[nome] - Procº: 72/2010 - Obra a decorrer.
 
 Freguesia da Sé
 
-Ana Maças Nogueiro - Rua do Lobato 15 - Procº: 77/2008 - Processo arquivado/obra não executada;
+[nome] - Rua [morada] - Procº: 77/2008 - Processo arquivado/obra não executada;
 
-Ana Pestana - Rua dos Besteiros 22 - Procº: 198/2008 - Projecto aprovado/obra não executada;
+[nome] - Rua [morada] - Procº: 198/2008 - Projecto aprovado/obra não executada;
 
-Filomena Batista Alves - Rua Luís Barahona 58 - Procº: 6/2008 - Projecto aprovado/obra não executada;
+[nome] - Rua [morada] - Procº: 6/2008 - Projecto aprovado/obra não executada;
 
-Francisco Esteves - Rua D. Eduardo Nunes - Procº: 8./2008 - Obra executada;
+[nome] - Rua D. Eduardo Nunes - Procº: 8./2008 - Obra executada;
 
-Imopopular - Praça da República 72 - Procº: 180/2008 - Projecto aprovado/obra não executada;
+Imopopular - Praça [morada] - Procº: 180/2008 - Projecto aprovado/obra não executada;
 
-Maria Rosário Estequim Neves - Rua França Borges 10 - Procº: 7/2008 - Obra executada;
+[nome] - Rua [morada] - Procº: 7/2008 - Obra executada;
 
-Maria José da Silva - Largo Frederico Laranjo 11 - Procº: 23/2008 - Obra executada;
+[nome] - Largo [morada] - Procº: 23/2008 - Obra executada;
 
-Narciso Bailim Durão - Rua Cândido dos Reis 14 - Procº: 162/2008 - Obra executada;
+[nome] - Rua [morada] - Procº: 162/2008 - Obra executada;
 
-Pedro Louça Reia - Rua dos Besteiros 30 - Procº: 42/2008 - Projecto aprovado/obra não executada;
+[nome] - Rua [morada] - Procº: 42/2008 - Projecto aprovado/obra não executada;
 
-Sport Club Estrela - Largo Frederico Laranjo - Procº: 138/2008 - Processo arquivado/obra não executada;
+[nome] - Largo Frederico Laranjo - Procº: 138/2008 - Processo arquivado/obra não executada;
 
-Sport Club Estrela - Largo Frederico Laranjo - Procº: 146/2008 - Projecto aprovado/obra não executada;
+[nome] - Largo Frederico Laranjo - Procº: 146/2008 - Projecto aprovado/obra não executada;
 
-Pedro Louça Reia - Rua dos Besteiros 30 - Procº: 123/2009 - Projecto aprovado/obra não executada;
+[nome] - Rua [morada] - Procº: 123/2009 - Projecto aprovado/obra não executada;
 
 Assoc. Comercial de Portalegre - Rua Luís de Camões 39 - Procº: 35/2009 - Obra executada;
 
-Aline Bastos Jordão - Trav do Terreirinho 2, 2.ª - Procº: 22/2010 - Projecto aprovado/obra não executada;
+[nome] - Trav do Terreirinho 2, 2.ª - Procº: 22/2010 - Projecto aprovado/obra não executada;
 
-António Savio Gama - Rua Luís Barahona 46 - Procº: 43/2010 - Projecto aprovado/obra não executada;
+[nome] - Rua [morada] - Procº: 43/2010 - Projecto aprovado/obra não executada;
 
-Carlos Milhinhos - Pateo Júlio Canteiro 4: 2010 - Info prévia viabilizada/processo em apreciação em 2011.
+[nome] - [nome] 4: 2010 - Info prévia viabilizada/processo em apreciação em 2011.
 
 f) Mapa de prédios degradados em 2010, com o IMI agravado de 30 %
 

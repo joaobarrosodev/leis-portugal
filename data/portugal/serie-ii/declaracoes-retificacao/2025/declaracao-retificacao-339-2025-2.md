@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Para os devidos efeitos, observando o disposto no artigo 5.º da [Lei n.º 74/98
 
 Onde se lê:
 
-«[...] nomear o 24993 Capitão-de-Fragata Carlos Alberto Salvado Pires para o cargo de Capitão do Porto da Figueira da Foz [...]»
+«[...] nomear o [número] Capitão-de-Fragata [nome] para o cargo de Capitão do Porto da Figueira da Foz [...]»
 
 deve ler-se:
 
-«[...] nomear o 22993 Capitão-de-Fragata Paulo Sérgio Salvado Pires para o cargo de Capitão do Porto da Figueira da Foz [...]»
+«[...] nomear o [número] Capitão-de-Fragata [nome] para o cargo de Capitão do Porto da Figueira da Foz [...]»
 
 27 de março de 2025. - O Almirante Autoridade Marítima Nacional, Jorge Nobre de Sousa, Almirante.
 

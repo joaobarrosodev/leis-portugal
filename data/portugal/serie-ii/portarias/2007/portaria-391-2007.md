@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 391/2007
 
-Através da portaria n.º 660/99 (2.ª série), de 14 de Junho, publicada no Diário da República, 2.ª série, n.º 148, de 28 de Junho de 1999, e nos termos e para os efeitos do disposto no [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, foi autorizada a cessão, a título definitivo, à Câmara Municipal da Póvoa de Varzim do posto de fiscalização da ex-PVT, sito na Avenida de Mouzinho de Albuquerque, freguesia e concelho da Póvoa de Varzim, com a área de 10 m2, o qual se encontra inscrito na matriz predial urbana da referida freguesia sob o artigo 3085 e descrito na Conservatória do Registo Predial da Póvoa de Varzim sob o n.º 01363/910711.
+Através da portaria n.º 660/99 (2.ª série), de 14 de Junho, publicada no Diário da República, 2.ª série, n.º 148, de 28 de Junho de 1999, e nos termos e para os efeitos do disposto no [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, foi autorizada a cessão, a título definitivo, à Câmara Municipal da Póvoa de Varzim do posto de fiscalização da ex-PVT, sito na Avenida de Mouzinho de Albuquerque, freguesia e concelho da Póvoa de Varzim, com a área de 10 m2, o qual se encontra inscrito na matriz predial urbana da referida freguesia sob o artigo [número] e descrito na Conservatória do Registo Predial da Póvoa de Varzim sob o n.º [número].
 
 Pelo n.º 4 da referida portaria, a cessão ficou sujeita ao estipulado no artigo 2.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, revertendo o prédio à posse do Estado, sem direito a qualquer indemnização por benfeitorias, se, no prazo máximo de dois anos, não fosse afecto ao fim que justificou a cessão.
 

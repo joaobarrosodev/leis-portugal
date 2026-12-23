@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -197,7 +199,7 @@ e) Os beneficiários da redução de pagamento das taxas urbanísticas pela real
 
 8 - Acesso gratuito à Feira da Serra de São Brás de Alportel, conforme estabelecido nas normas deste evento e mediante apresentação de cartão de identificação.
 
-9 - Acesso gratuito às atividades culturais promovidas pelo município no São Brás Cine Teatro Jaime Pinto, mediante apresentação de cartão de identificação, condicionado à limitação e lugares disponíveis nos equipamentos.
+9 - Acesso gratuito às atividades culturais promovidas pelo município no São Brás [nome], mediante apresentação de cartão de identificação, condicionado à limitação e lugares disponíveis nos equipamentos.
 
 10 - Acesso gratuito ou redução (conforme situações específicas) na entrada em atividades culturais promovidas pelo município (em função da lotação dos espaços), mediante apresentação de cartão de identificação.
 

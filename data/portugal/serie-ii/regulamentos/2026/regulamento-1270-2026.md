@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Revisão do Regulamento de Acesso a Bolsas a Estudantes do Ensino Superior
 
 Nota Justificativa
 
-A conjuntura socioeconómica dos agregados familiares residentes no Funchal, tem sido sucessivamente agravada pelo aumento do custo de vida, decorrente do aumento paulatino da inflação, da crise habitacional, dos fluxos migratórios e dos conflitos bélicos mundiais e consequentes repercussões no panorama socioeconómico e cultural na Europa.
+A conjuntura socioeconómica dos agregados familiares residentes no [morada], tem sido sucessivamente agravada pelo aumento do custo de vida, decorrente do aumento paulatino da inflação, da crise habitacional, dos fluxos migratórios e dos conflitos bélicos mundiais e consequentes repercussões no panorama socioeconómico e cultural na Europa.
 
 Para as famílias com estudantes a frequentar o ensino superior, os encargos têm vindo a agravar-se, em particular os associados aos custos com o alojamento dos estudantes deslocados da Região Autónoma da Madeira.
 

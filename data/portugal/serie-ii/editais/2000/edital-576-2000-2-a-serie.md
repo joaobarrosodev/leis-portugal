@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,19 +174,19 @@ CF=((2HA+2HP+8EE+2EA+5TA/P+1CFAE))/20
 
 13 - O júri do concurso terá a seguinte composição:
 
-Presidente - Firmino Cataluna Filipe, professor-adjunto.
+Presidente - [nome], professor-adjunto.
 
 Vogais efectivos:
 
-Maria Helena dos Santos Quaresma Oliveira Fernandes, professora-adjunta.
+[nome], professora-adjunta.
 
-Carlos Joaquim Magro Diogo, professor-adjunto.
+[nome], professor-adjunto.
 
 Vogais suplentes:
 
-Maria de Fátima Pereira Batista Dias, professora-coordenadora.
+[nome], professora-coordenadora.
 
-Maria Manuela de Sousa e Alvim Montezuma de Carvalho, professora-coordenadora.
+[nome], professora-coordenadora.
 
 14 - Ao júri reserva-se a possibilidade de solicitar informações complementares, se tal se considerar necessário.
 

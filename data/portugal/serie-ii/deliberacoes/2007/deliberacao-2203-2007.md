@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:781527:por
 title: Deliberação n.º 2203/2007
 short_title: null
-summary: Redução do horário semanal do enfermeiro graduado Jorge António Simões Gonçalves
+summary: Redução do horário semanal do enfermeiro graduado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 2203/2007
 
-Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 9 de Outubro de 2007, proferida por competência própria, foi autorizada a redução da carga horária a praticar semanalmente pelo enfermeiro graduado do quadro de pessoal desta Maternidade Jorge António Simões Gonçalves, a qual, nos termos da alínea b) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, passará a ser de vinte horas semanais, com produção de efeitos reportada a 9 de Outubro de 2007.
+Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 9 de Outubro de 2007, proferida por competência própria, foi autorizada a redução da carga horária a praticar semanalmente pelo enfermeiro graduado do quadro de pessoal desta Maternidade [nome], a qual, nos termos da alínea b) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, passará a ser de vinte horas semanais, com produção de efeitos reportada a 9 de Outubro de 2007.
 
 16 de Outubro de 2007. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

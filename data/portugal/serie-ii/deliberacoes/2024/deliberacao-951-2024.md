@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:873052472:por
 title: Deliberação n.º 951/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Rosa Isabel Marques Mendes Guilherme no cargo de chefe da Divisão de Inovação
-  e Apoio à Produção Agroalimentar, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe da Divisão de Inovação e Apoio à Produção Agroalimentar,
+  da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 07/03/2024, deliberou:
 
-1 - Nomear em regime de substituição Rosa Isabel Marques Mendes Guilherme, no cargo de Chefe da Divisão de Inovação e Apoio à Produção Agroalimentar.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe da Divisão de Inovação e Apoio à Produção Agroalimentar.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,46 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Rosa Isabel Marques Mendes Guilherme;
-
-Data de nascimento: [data];
-
-Naturalidade: Vila Cova à Coelheira, Seia.
-
-Posição Atual: Técnico Superior na Divisão de Apoio à Agricultura e Pescas da Direção Regional de Agricultura e Pescas do Centro (DRAPC);
-
-Ciência ID 451C-841C-365B
-
-ORCID iD 0000-0002-1174-4959
-
-2 - Habilitações Literárias:
-
-2021 - Doutorada em Tecnologias Agroindustriais pela Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa; 2015 - Título de Especialista em Produção Agrícola e Animal (CNAEF 621), Instituto Politécnico de Coimbra; 2009 - Mestre em Ecologia pela Faculdade de Ciências e Tecnologia da Universidade de Coimbra; 2002 Licenciatura em Engenharia Agropecuária (Licenciatura Pré-Bolonha), Especialização em Produções Extensivas. Produção Agrícola e animal pela Escola Superior Agrária do Instituto Politécnico de Coimbra (ESA /IPC). 1994 - Bacharelato em Produção Agrícola (ESA/IPC);
-
-Outras formações:
-
-2023 - Curso em Sustainable Use of Pesticides with a Focus on Integrated Pest Management. BTSF (Better Training for Safer Food); 2014 - Técnico com Formação Regulamentada em Proteção Integrada, Produção Integrada, Componente Vegetal e Modo de Produção Biológico - componente Vegetal e Animal, reconhecido pela Direção Geral de Agricultura e Desenvolvimento Rural;
-
-2013 - Curso de formação profissional em Agricultura Biológica, CONFAGRI (Confederação Nacional das Cooperativas Agrícolas e do crédito Agrícola de Portugal); 2013 - Curso de formação profissional de distribuição, comercialização e aplicação de produtos fitofarmacêuticos, CONFAGRI;
-
-3 - Experiência profissional:
-
-Abril de 2021 até ao presente: Técnico Superior na DRAPC, Divisão de Apoio à Agricultura e Pescas; Ponto focal da DRAPC na Rede Rural Nacional;
-
-Outubro de 2022 até ao presente: Coordenador Técnico Científico do Polo de Inovação de Coimbra da DRAPC.
-
-De junho de 1995 a março de 2021 - Técnico Superior na ESA/IPC; 2019 - Prof. Adj. Convidado pela ESAC /IPC, em regime de acumulação; 1995 até à data: investigadora e colaboradora em projetos nacionais e internacionais em parceria com inúmeras entidades académicas, de investigação e empresas do sector;
-
-Desde 2023: Investigadora Integrada do CERNAS - Centro de Recursos Naturais, Ambiente e Sociedade; Orador convidado em diversos eventos; Orientador e coorientador de trabalhos de licenciatura e mestrado; Formador em cerca de três dezenas de ações de formação profissional direcionadas a técnicos e a agricultores.
-
-Publicações
-
-Diversas publicações no domínio das Ciências Agrárias e do Desenvolvimento Rural: agricultura biológica, circuitos curtos de comercialização, sistemas alimentares territoriais, horticultura, fruticultura e viticultura. Autor de 2 livros e coautor de 9 livros; Autor e coautor de diversos artigos científicos (10) e técnicos (25);
-
-Membro de sociedades técnico-científicas e profissionais;
-
-Membro da Associação Portuguesa de Horticultura, da Associação Portuguesa de Economia Agrária e da Ordem dos Engenheiros.
+[…]
 
 317753098

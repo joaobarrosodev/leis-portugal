@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +85,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2118179:por
-  label: "Substituido o vogal Joaquim Manuel Correia Bernardo pela RES.35/2001(2ªSÉRIE).2001.02.07.PCM, DR.IIS [53] de 03/Mar/2001\0\
-    \0"
+  label: "Substituido o vogal [nome] pela RES.35/2001(2ªSÉRIE).2001.02.07.PCM, DR.IIS [53] de 03/Mar/2001\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/35-2001-2118179
   date: '2001-02-07'
 - type: cites
@@ -115,7 +116,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolveu:
 
-1 - Os vogais da comissão para a revisão da situação militar dos militares na reserva ou na reforma que participaram na transcrição para a democracia em 25 de Abril de 1974, prevista no n.º 2 do artigo 5.º da [Lei n.º 43/99](https://diariodarepublica.pt/dr/detalhe/lei/43-1999-308518), de 11 de Junho, capitão-de-mar-e-guerra José Fernandes Martins e Silva, o coronel Mário Stoffel Martins, o coronel Manuel Urbano Moreira Dias e o tenente-coronel Raul José Guerreiro Cifuentes, são substituídos pelo capitão-de-mar-e-guerra AN Joaquim Augusto dos Santos, pelo coronel de cavalaria Joaquim Manuel Correia Bernardo, pelo coronel de infantaria Luciano Ferreira Duarte e pelo coronel TOCART Avelino Cota Vieira Toste.
+1 - Os vogais da comissão para a revisão da situação militar dos militares na reserva ou na reforma que participaram na transcrição para a democracia em 25 de Abril de 1974, prevista no n.º 2 do artigo 5.º da [Lei n.º 43/99](https://diariodarepublica.pt/dr/detalhe/lei/43-1999-308518), de 11 de Junho, capitão-de-mar-e-guerra [nome], o coronel [nome], o coronel [nome] e o tenente-coronel [nome], são substituídos pelo capitão-de-mar-e-guerra AN [nome], pelo coronel de cavalaria [nome], pelo coronel de infantaria [nome] e pelo coronel TOCART [nome].
 
 2 - O prazo de funcionamento da comissão é prorrogado por um ano.
 

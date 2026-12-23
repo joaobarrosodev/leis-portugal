@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ No n.º 1, onde se lê «no n.º 2 do artigo 19.º do [Decreto-Lei n.º 27/2010]
 
 No anexo A, no n.º 1, «Protocolo de execução», onde se lê «Esta avaliação é composta por três testes que serão executados pela seguinte ordem: extensões de braços, abdominais, corrida de 2400 m ou marcha de 3200 m. Em circunstâncias excepcionais, por indicação médica devidamente justificada, poderá ser realizado somente um dos dois primeiros testes.» deve ler-se «Esta avaliação é composta por três testes que serão executados pela seguinte ordem: extensões de braços, abdominais e corrida de 2400 m.».
 
-5 de Maio de 2010. - O Presidente da Comissão de Admissão, José Manuel Pinheiro Serôdio Fernandes, MGEN/PILAV.
+5 de Maio de 2010. - O Presidente da Comissão de Admissão, [nome], MGEN/PILAV.
 
 203225099

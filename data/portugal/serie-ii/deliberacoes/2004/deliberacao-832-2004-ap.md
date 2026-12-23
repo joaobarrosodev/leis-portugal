@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,6 +95,6 @@ validation:
 
 Deliberação n.º 832/2004 - AP. - Por deliberação do conselho de administração de 1 de Janeiro o de 2004 e ratificação de 25 de Fevereiro de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, no uso de subdelegação de competências:
 
-Celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único e igual período, com início em 1 de Janeiro de 2004, com Ana Mónica Henriques Rodrigues Lopes Reis para exercer as funções correspondentes à categoria de administrador hospitalar da carreira de pessoal da administração hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único e igual período, com início em 1 de Janeiro de 2004, com [nome] para exercer as funções correspondentes à categoria de administrador hospitalar da carreira de pessoal da administração hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 19 de Março de 2004. - A Administradora Hospitalar, Teresa Ribeiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 78/2001 - AP. - Por deliberação dos conselhos de administração do Hospital Distrital de Torres Vedras e do Hospital Dr. José Maria Antunes Júnior de 16 e 22 de Novembro de 2000, respectivamente:
 
-Ana Paula Henriques Jacinto Escola, assistente administrativa principal do Hospital Distrital de Torres Vedras - autorizada a praticar regime de acumulação de funções neste Hospital, dezoito horas semanais, com efeitos a partir de 1 de Dezembro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa principal do Hospital Distrital de Torres Vedras - autorizada a praticar regime de acumulação de funções neste Hospital, dezoito horas semanais, com efeitos a partir de 1 de Dezembro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Novembro de 2000. - O Administrador-Delegado, António Manuel Ascenso de Sousa Gomes.

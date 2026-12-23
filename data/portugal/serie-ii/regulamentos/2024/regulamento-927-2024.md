@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ O presente regulamento estabelece o funcionamento do Museu Fábrica da História
 
 ###### Artigo 4.º — Localização
 
-A Fábrica da História localiza-se na Rua Dr. Dionísio de Moura, 3860-252, Beduído, Estarreja.
+A Fábrica da História localiza-se na Rua [morada]-252, Beduído, Estarreja.
 
 ###### Artigo 5.º — Visão
 

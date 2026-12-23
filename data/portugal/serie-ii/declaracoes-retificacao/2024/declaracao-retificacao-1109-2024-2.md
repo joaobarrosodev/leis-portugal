@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão o [Despacho (extrato) n.º 11631/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/11631-2024-889623928), publicado no Diário da República, 2.ª série, n.º 191, de 2 de outubro de 2024, retifica-se que onde se lê:
 
-«M/154069»
+«M/[número]»
 
 deve ler-se:
 
-«M/157519»
+«M/[número]»
 
 23 de outubro de 2024. - O Diretor do DRH, Luís Filipe Jorge de Almeida Guerra, superintendente.
 

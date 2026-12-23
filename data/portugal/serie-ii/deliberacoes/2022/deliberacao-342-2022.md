@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:180535626:por
 title: Deliberação n.º 342/2022
 short_title: null
-summary: Cessação de funções do licenciado Nuno Miguel Capela Fragoso como coordenador da Unidade de Compras e Logística
+summary: Cessação de funções do licenciado [nome] como coordenador da Unidade de Compras e Logística
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ O n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/de
 
 Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.), na sua reunião de 10 de fevereiro de 2022, deliberou:
 
-1 - Determinar a cessação de funções do licenciado Nuno Miguel Capela Fragoso no cargo de Coordenador da Unidade de Compras e Logística da ACSS, I. P., em regime de substituição, para o qual foi designado com efeitos a 01 de outubro de 2019, nos termos da [Deliberação n.º 1092/2019](https://diariodarepublica.pt/dr/detalhe/deliberacao/1092-2019-125380039) publicada no Diário da República, 2.ª série, n.º 199/2029, de 16 de outubro.
+1 - Determinar a cessação de funções do licenciado [nome] no cargo de Coordenador da Unidade de Compras e Logística da ACSS, I. P., em regime de substituição, para o qual foi designado com efeitos a 01 de outubro de 2019, nos termos da [Deliberação n.º 1092/2019](https://diariodarepublica.pt/dr/detalhe/deliberacao/1092-2019-125380039) publicada no Diário da República, 2.ª série, n.º 199/2029, de 16 de outubro.
 
 2 - A presente deliberação produz efeitos a partir de 28 de fevereiro de 2022.
 

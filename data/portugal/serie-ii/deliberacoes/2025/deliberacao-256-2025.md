@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Em conformidade com o estipulado nos artigos 44.º e 46.º a 50.º do Código do
 
 1 - Repartir pelos seus membros os pelouros, da seguinte forma:
 
-1.1 - À presidente do conselho diretivo, licenciada Sónia Cristina Raposo dos Santos Esperto:
+1.1 - À presidente do conselho diretivo, licenciada [nome]:
 
 a) Gabinete de Investigação e Desenvolvimento;
 
@@ -128,13 +130,13 @@ b) Unidade de Coordenação e Gestão de Parcerias;
 
 c) Gabinete de Apoio Técnico.
 
-1.2 - À vice-presidente do conselho diretivo, mestre Marina Cardoso Van Zeller:
+1.2 - À vice-presidente do conselho diretivo, mestre [nome]:
 
 a) Unidade de Investigação, Formação e Desenvolvimento;
 
 b) Unidade de Planeamento, Controlo e Gestão Administrativa e Financeira.
 
-2 - Na presidente do conselho diretivo, licenciada Sónia Cristina Raposo dos Santos Esperto, e na vice-presidente do conselho diretivo, mestre Marina Cardoso Van Zeller, para além das competências previstas no Estatuto do Pessoal Dirigente dos Serviços e órgãos da Administração Central, Local e Regional do Estado:
+2 - Na presidente do conselho diretivo, licenciada [nome], e na vice-presidente do conselho diretivo, mestre [nome], para além das competências previstas no Estatuto do Pessoal Dirigente dos Serviços e órgãos da Administração Central, Local e Regional do Estado:
 
 2.1 - Emitir orientações e diretrizes específicas nas áreas do INR, I. P., cujo pelouro lhe tenha sido atribuído pelo conselho diretivo;
 
@@ -158,7 +160,7 @@ b) Unidade de Planeamento, Controlo e Gestão Administrativa e Financeira.
 
 2.11 - Autorizar a atribuição de apoios no âmbito do financiamento ao movimento associativo, bem como eventuais devoluções de verbas decorrentes das análises técnicas e financeiras efetuadas e aprovadas.
 
-3 - Na presidente do conselho diretivo, Licenciada Sónia Cristina Raposo dos Santos Esperto:
+3 - Na presidente do conselho diretivo, Licenciada [nome]:
 
 3.1 - Assinar os contratos previstos em plano de atividades objeto de aprovação ministerial ou de homologação;
 
@@ -168,7 +170,7 @@ b) Unidade de Planeamento, Controlo e Gestão Administrativa e Financeira.
 
 3.4 - Representar o INR, I. P., em todos os atos públicos em que este intervenha.
 
-4 - Na vice-presidente do conselho diretivo, Mestre Marina Cardoso Van Zeller:
+4 - Na vice-presidente do conselho diretivo, Mestre [nome]:
 
 4.1 - Assinar ordens de pagamento e de recebimento;
 
@@ -226,9 +228,9 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 6 - Nas suas faltas e impedimentos:
 
-6.1 - A vice-presidente do conselho diretivo, mestre Marina Cardoso Van Zeller, substitui a presidente do conselho diretivo, licenciada Sónia Cristina Raposo dos Santos Esperto;
+6.1 - A vice-presidente do conselho diretivo, mestre [nome], substitui a presidente do conselho diretivo, licenciada [nome];
 
-6.2 - A presidente do conselho diretivo, licenciada Sónia Cristina Raposo dos Santos Esperto, substitui a vice-presidente do conselho diretivo, mestre Marina Cardoso Van Zeller;
+6.2 - A presidente do conselho diretivo, licenciada [nome], substitui a vice-presidente do conselho diretivo, mestre [nome];
 
 6.3 - Na falta e impedimento de um dos elementos do conselho diretivo e havendo necessidade de decidir no âmbito das competências conferidas pelo Plano da Recuperação e Resiliência (PRR) ao INR, I. P., decidirá pelo conselho diretivo o elemento que estiver em funções, designadamente despachar as informações de decisão decorrentes da análise técnica das candidaturas.
 
@@ -260,7 +262,7 @@ b.1) comunicação do resultado da análise de execução em caso de não reposi
 
 b.2) notificação da audiência prévia com o projeto de decisão de reposição de verbas.
 
-8.2 - Na presidente do conselho diretivo, licenciada Sónia Cristina Raposo dos Santos Esperto, a decisão final, após a audiência prévia, sobre a reposição das verbas entretanto atribuídas com vista à sua notificação para efeitos de reclamação.
+8.2 - Na presidente do conselho diretivo, licenciada [nome], a decisão final, após a audiência prévia, sobre a reposição das verbas entretanto atribuídas com vista à sua notificação para efeitos de reclamação.
 
 9 - A presente deliberação produz efeitos à data de 01 de dezembro de 2024, ficando ratificados todos os atos, entretanto praticados no âmbito dos poderes ora delegados, nos termos do artigo 164.º do Código do Procedimento Administrativo.
 

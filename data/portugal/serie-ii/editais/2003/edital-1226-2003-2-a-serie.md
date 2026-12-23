@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,23 +98,23 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Arnaldo Alves Dias da Silva, professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor José Antunes Afonso de Almeida, professor catedrático da Universidade de Évora.
+Doutor [nome], professor catedrático da Universidade de Évora.
 
-Doutor Luís Manuel dos Anjos Ferreira, professor catedrático da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
 
-Doutor António José Saraiva de Almeida Monteiro, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Rogério Albino Neves de Castro, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor António José Saraiva de Almeida Monteiro, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Manuel António Chaveiro de Sousa Tavares, professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor João Pedro Bengala Freire, professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Pedro Jorge Cravo Aguiar Pinto, professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

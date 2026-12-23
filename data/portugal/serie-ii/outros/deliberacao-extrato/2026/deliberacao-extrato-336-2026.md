@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1074756641:por
 title: Deliberação (extrato) n.º 336/2026
 short_title: null
-summary: Designação, em regime de substituição, de Liliana Cristina de Oliveira Ferra no cargo de chefe de equipa de Gestão
-  Orçamental, do Centro Distrital de Lisboa.
+summary: Designação, em regime de substituição, de [nome] no cargo de chefe de equipa de Gestão Orçamental, do Centro Distrital
+  de Lisboa.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 O Conselho Diretivo deliberou, em 27 de março de 2025, designar, em regime de substituição, a seguinte trabalhadora, que detém competência técnica e aptidão para o exercício das referidas funções, conforme evidencia a respetiva nota curricular, anexa à presente deliberação:
 
-Liliana Cristina de Oliveira Ferra, técnica superior, do mapa de pessoal do ISS, I. P., no cargo de Chefe de Equipa de Gestão Orçamental, do Núcleo de Planeamento, Gestão de Programas e Orçamento, da Unidade de Apoio à Direção do Centro Distrital de Lisboa.
+[nome], técnica superior, do mapa de pessoal do ISS, I. P., no cargo de Chefe de Equipa de Gestão Orçamental, do Núcleo de Planeamento, Gestão de Programas e Orçamento, da Unidade de Apoio à Direção do Centro Distrital de Lisboa.
 
 A presente Deliberação produz efeitos a 1 de abril de 2025.
 
@@ -93,14 +95,6 @@ A presente Deliberação produz efeitos a 1 de abril de 2025.
 
 Nota Curricular
 
-Liliana Cristina de Oliveira Ferra, licenciada em Serviço Social no Instituto Superior Ciências Sociais e Políticas, da Universidade Técnica de Lisboa.
-
-De 2016 até ao momento, exerce funções corno técnica superior no Núcleo de Apoio, Gestão de Projetos e Informação do Departamento de Desenvolvimento Social, dos Serviços Centrais do Instituto da Segurança Social, I. P., tendo corno principal função Monitorizar o Orçamento de Ação Social a nível nacional.
-
-De 2011 a 2016, exerceu funções corno assistente técnica na Unidade de Intervenção Social do Departamento de Desenvolvimento Social e Programas, dos Serviços Centrais. De 2009 a 2011, exerceu funções corno assistente técnica no Departamento de Gestão e Controlo Financeiro dos Serviços Centrais do Instituto da Segurança Social, I. P.
-
-De 2005 a 2009, exerceu funções corno assistente técnica no Departamento de Acordos Internacionais, na área financeira.
-
-De 1998 a 2005, exerceu funções corno militar na Força Aérea Portuguesa do Ministério da Defesa Nacional.
+[…]
 
 319975284

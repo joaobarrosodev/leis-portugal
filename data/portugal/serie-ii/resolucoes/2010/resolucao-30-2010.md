@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,15 +116,15 @@ Nos termos do artigo 8.º do Estatuto da Comissão do Mercado de Valores Mobili�
 
 1 - Nomear, sob proposta do Ministro de Estado e das Finanças, para integrarem o conselho directivo da Comissão do Mercado de Valores Mobiliários os seguintes membros:
 
-a) O licenciado Carlos Manuel Tavares da Silva para o cargo de presidente;
+a) O licenciado [nome] para o cargo de presidente;
 
-b) O mestre Amadeu José Ferreira para o cargo de vice-presidente;
+b) O mestre [nome] para o cargo de vice-presidente;
 
-c) A licenciada Maria dos Anjos de Melo Machado Nunes Capote para o cargo de vogal;
+c) A licenciada [nome] para o cargo de vogal;
 
-d) O licenciado Rui Alberto Saraiva Ambrósio Tribolet para o cargo de vogal.
+d) O licenciado [nome] para o cargo de vogal.
 
-2 - Confirmar o Prof. Doutor Carlos Francisco Ferreira Alves nas funções de vogal do conselho directivo da Comissão do Mercado de Valores Mobiliários, nomeado pela resolução n.º 26/2008 (2.ª série), de 22 de Julho.
+2 - Confirmar o Prof. [nome] nas funções de vogal do conselho directivo da Comissão do Mercado de Valores Mobiliários, nomeado pela resolução n.º 26/2008 (2.ª série), de 22 de Julho.
 
 3 - Determinar que a presente resolução produz efeitos a 15 de Setembro de 2010.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -499,9 +501,9 @@ Vítor Manuel Martins Guerreiro, Presidente da Câmara Municipal de São Brás d
 
 Pela Associação Sindical:
 
-Hélio José Vieira da Encarnação, Membro da Direção Nacional e mandatário do STAL.
+[nome], Membro da Direção Nacional e mandatário do STAL.
 
-João Manuel de Brito Vigário, Membro da Direção Nacional e mandatário do STAL.
+[nome], Membro da Direção Nacional e mandatário do STAL.
 
 Depositado em 24 de março de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 206/2016, a fls. 33 do Livro n.º 2.
 

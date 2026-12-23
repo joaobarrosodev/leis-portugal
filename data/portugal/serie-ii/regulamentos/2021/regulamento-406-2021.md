@@ -43,7 +43,9 @@ legal_status_basis:
     provenance: 'DRE repealed_by: pt:dre:216305856:por'
     detail: Revogado, a partir de 29 de julho de 2023, pelo Regulamento n.º 826/2023 - Diário da República n.º 146/2023, Série
       II de 2023-07-28
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -261,7 +263,7 @@ k) INE - Instituto Nacional de Estatística;
 
 l) IW - Índice de Wobbe;
 
-m) MAIFI - Frequência média de interrupções breves do sistema (sigla adotada internacionalmente a partir da designação em língua inglesa do indicador Momentary Average Interruption Frequency Index);
+m) MAIFI - Frequência média de interrupções breves do sistema (sigla adotada internacionalmente a partir da designação em língua inglesa do indicador [nome]);
 
 n) MAT - Muito alta tensão (tensão entre fases cujo valor eficaz é superior a 110 kV);
 
@@ -289,11 +291,11 @@ y) RRD - Regulamento da Rede de Distribuição do Setor Elétrico;
 
 z) RRT - Regulamento da Rede de Transporte do Setor Elétrico;
 
-aa) SAIDI - Duração média das interrupções longas do sistema (sigla adotada internacionalmente a partir da designação em língua inglesa do indicador System Average Interruption Duration Index);
+aa) SAIDI - Duração média das interrupções longas do sistema (sigla adotada internacionalmente a partir da designação em língua inglesa do indicador System [nome]);
 
-bb) SAIFI - Frequência média de interrupções longas do sistema (sigla adotada internacionalmente a partir da designação em língua inglesa do indicador System Average Interruption Frequency Index);
+bb) SAIFI - Frequência média de interrupções longas do sistema (sigla adotada internacionalmente a partir da designação em língua inglesa do indicador System [nome]);
 
-cc) SARI - Tempo médio de reposição de serviço do sistema (sigla adotada internacionalmente a partir da designação em língua inglesa do indicador System Average Restoration Index);
+cc) SARI - Tempo médio de reposição de serviço do sistema (sigla adotada internacionalmente a partir da designação em língua inglesa do indicador System [nome]);
 
 dd) SEN - Sistema Elétrico Nacional;
 
@@ -671,23 +673,23 @@ a) ENF, em MWh;
 
 b) TIE, em minutos;
 
-c) SAIFI RT;
+c) [nome];
 
-d) SAIDI RT, em minutos;
+d) [nome], em minutos;
 
-e) SARI RT, em minutos;
+e) [nome], em minutos;
 
-f) MAIFI RT.
+f) [nome].
 
 2 - Em Portugal continental, o operador de rede de transporte procede, em cada ano civil, à caracterização da continuidade de serviço da rede que opera, devendo para o efeito determinar os seguintes indicadores gerais relativos aos pontos de entrega a instalações de produção e a instalações de armazenamento autónomo:
 
-a) SAIFI RT;
+a) [nome];
 
-b) SAIDI RT, em minutos;
+b) [nome], em minutos;
 
-c) SARI RT, em minutos;
+c) [nome], em minutos;
 
-d) MAIFI RT.
+d) [nome].
 
 3 - O cálculo dos indicadores referidos nos números anteriores deve considerar todas as interrupções que afetem os pontos de entrega do respetivo operador de rede, independentemente da origem, sendo excluídas aquelas que, com origem em instalação de consumo ou de produção, não interrompam outras instalações de consumo ou de produção.
 
@@ -2731,7 +2733,7 @@ Os operadores da rede apresentam à ERSE, no prazo de 180 dias após a aprovaç�
 
 3 - Sem prejuízo do número anterior, os operadores de redes podem aplicar, mediante comunicação prévia à ERSE, o novo regime referente às zonas de qualidade de serviço e aos valores dos padrões gerais e individuais de continuidade de serviço.
 
-23 de março de 2021. - O Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho.
+23 de março de 2021. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2021/05/092000000/0020500324.pdf)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Portaria n.º 664/2000 (2.ª série)
 
-Portaria n.º 664/2000 (2.ª série). - Considerando que desde 8 de Abril de 1996 o licenciado João César Carvalho Marques dos Santos vem desempenhando o cargo de vogal do conselho de administração da Administração Regional de Saúde do Centro, cargo equiparado para todos os efeitos legais a subdirector-geral, por força do disposto no artigo 5.º, n.º 1, do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro;
+Portaria n.º 664/2000 (2.ª série). - Considerando que desde 8 de Abril de 1996 o licenciado [nome] vem desempenhando o cargo de vogal do conselho de administração da Administração Regional de Saúde do Centro, cargo equiparado para todos os efeitos legais a subdirector-geral, por força do disposto no artigo 5.º, n.º 1, do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 3, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

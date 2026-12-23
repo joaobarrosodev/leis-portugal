@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 936/2000 (2.ª série)
 
-Portaria n.º 936/2000 (2.ª série). - Considerando que o licenciado José Manuel Chabert Vicente da Silva cessou, em 17 de Novembro de 1999, o exercício de funções dirigentes no cargo de director do Centro de Estudos e Formação Desportiva;
+Portaria n.º 936/2000 (2.ª série). - Considerando que o licenciado [nome] cessou, em 17 de Novembro de 1999, o exercício de funções dirigentes no cargo de director do Centro de Estudos e Formação Desportiva;
 
 Considerando que o funcionário em causa, detentor da categoria de técnico superior de 1.ª classe da carreira de jurista do quadro de pessoal do Centro de Estudos e Formação Desportiva, reunia, naquela data, os requisitos necessários para acesso à categoria de técnico superior principal da respectiva carreira;
 

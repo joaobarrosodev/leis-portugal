@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -750,6 +752,6 @@ O presente documento pode ser alterado, por deliberação do órgão executivo, 
 
 Esta Norma de Controlo Interno foi aprovada em reunião de Executivo da União de Freguesias de Terrugem e Vila Boim em 23 de novembro de 2020.
 
-23 de novembro de 2020. - A Presidente, Líria Maria Cacheirinha Leal Carvão. - O Secretário, José Manuel da Silva Pragana. - A Tesoureira, Vera Lúcia Pereira Guelha.
+23 de novembro de 2020. - A Presidente, Líria Maria Cacheirinha Leal Carvão. - O Secretário, José Manuel da Silva Pragana. - A Tesoureira, [nome].
 
 313990104

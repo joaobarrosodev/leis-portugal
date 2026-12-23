@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 A Igreja de Nossa Senhora da Assunção, matriz de Colares, incluindo o adro, encontra-se classificada como monumento de interesse público, conforme Portaria n.º 168/2013, publicada no Diário da República, 2.ª série, n.º 67, de 5 de abril.
 
-O templo atual resulta da remodelação seiscentista de um edifício do século anterior, do qual restam apenas alguns elementos. Esta segunda campanha deu origem a uma fachada maneirista delimitada por duplas pilastras, e um amplo espaço interior, com paredes cobertas por azulejos de padrão da mesma época. A capela-mor, revestida por painéis azulejares atribuídos ao pintor lisboeta Manuel dos Santos, e o arco triunfal, correspondem já a uma intervenção ocorrida nos primeiros anos de Setecentos, da qual resultou igualmente o novo retábulo-mor, de estilo nacional, encomendado ao arquiteto João Antunes, e que se inscreve no conjunto das suas primeiras obras.
+O templo atual resulta da remodelação seiscentista de um edifício do século anterior, do qual restam apenas alguns elementos. Esta segunda campanha deu origem a uma fachada maneirista delimitada por duplas pilastras, e um amplo espaço interior, com paredes cobertas por azulejos de padrão da mesma época. A capela-mor, revestida por painéis azulejares atribuídos ao pintor lisboeta [nome], e o arco triunfal, correspondem já a uma intervenção ocorrida nos primeiros anos de Setecentos, da qual resultou igualmente o novo retábulo-mor, de estilo nacional, encomendado ao arquiteto [nome], e que se inscreve no conjunto das suas primeiras obras.
 
 O presente diploma define uma zona especial de proteção que tem em consideração a implantação do imóvel classificado, em plataforma elevada e aberta para a paisagem rural correspondente à serra de Sintra, a sua integração na zona tampão da Paisagem Cultural de Sintra, a existência de outros elementos de interesse patrimonial na envolvente e ainda o grau de consolidação das áreas urbanas e rurais no seu enquadramento.
 

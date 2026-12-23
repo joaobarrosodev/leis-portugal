@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3047545:por
 title: Declaração de Rectificação n.º 1093/2009
 short_title: null
-summary: Alteração da data de regresso ao serviço do trabalhador José Teodósio da Costa Lourenço, publicada no Diário da República,
-  2.ª série, n.º 32, de 16 de Fevereiro de 2009, aviso n.º 3714/2009, a p. 6372
+summary: Alteração da data de regresso ao serviço do trabalhador [nome], publicada no Diário da República, 2.ª série, n.º
+  32, de 16 de Fevereiro de 2009, aviso n.º 3714/2009, a p. 6372
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 32, 
 
 Onde se lê:
 
-«Por despacho de [...] José Teodónio da Costa Lourenço [...] com efeitos a 15 de Fevereiro de 2009.»
+«Por despacho de [...] [nome] [...] com efeitos a 15 de Fevereiro de 2009.»
 
 deve ler-se:
 
-«Por despacho de [...] Jose Teodósio da Costa Lourenço [...] com efeitos a 1 de Maio de 2009».
+«Por despacho de [...] [nome] [...] com efeitos a 1 de Maio de 2009».
 
 1 de Abril de 2009. - O Director de Serviços, Laudelino Pinheiro.
 

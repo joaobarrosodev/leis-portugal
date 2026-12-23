@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:860450444:por
 title: Deliberação n.º 466/2024
 short_title: null
-summary: Nomeação da licenciada Sandra Manuela Abreu Bértolo, em regime de substituição, como coordenadora da Unidade de Apoio
-  à Gestão das Lojas AIMA Sul e Ilhas II.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora da Unidade de Apoio à Gestão das Lojas
+  AIMA Sul e Ilhas II.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Sandra Manuela Abreu Bértolo, em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas II (UAGLSI II), na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas (GLASI), do Departamento de Acesso Omnicanal da AIMA, I. P.
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas II (UAGLSI II), na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas (GLASI), do Departamento de Acesso Omnicanal da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído, à Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas II (UAGLSI II), o cargo de dirigente intermédio de 3.º grau.
 
@@ -111,64 +113,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 20
 
 Nota curricular
 
-Sandra Manuela Abreu Bértolo.
-
-Dados Pessoais:
-
-Nasceu aos 13 de setembro de 1966, natural de Maputo, Moçambique.
-
-Habilitações Académicas:
-
-1994 - Pós-Graduação em Relações Internacionais pelo Instituto de Ciências Sociais e Políticas da Universidade Técnica de Lisboa;
-
-1993 - Licenciatura em Relações Internacionais pela Universidade Lusíada de Lisboa.
-
-Experiência Profissional:
-
-2023-Presente - Técnica Superior, a exercer funções de Orientadora da Loja AIMA de Cascais, Agência para a Integração, Migrações e Asilo, I. P.;
-
-2020-2023 - Técnica Superior no Ministério da Administração Interna - Serviço de Estrangeiros e Fronteiras na Delegação Regional de Cascais e Direção Central de Imigração e Emissão de Documentos do SEF;
-
-1999 - Exerceu funções de Observador Eleitoral Internacional nas Nações Unidas, Processo Eleitoral na Guiné-Bissau;
-
-1998-1999 - Exerceu funções de coordenação no Centro de Formação Profissional de Aprendizagem nível III, CIFOTI-Centro de Formação dos trabalhadores da Indústria e Energia - Sindicato da Energia/EDP;
-
-1994-1999 - Exerceu várias funções de assistência e apoio técnico em processos eleitorais dos cidadãos portugueses recenseados no estrangeiro e participou em trabalhos de pesquisa, no Ministério da Administração Interna - Secretariado Técnico para o Processo Eleitoral;
-
-1995 - Desempenhou funções de consultoria na empresa Skills - Consultoria de Gestão - para o Grupo Amorim - Porto;
-
-1995 - Lecionou as disciplinas de Inglês e deu Aulas de apoio de Português até ao 10.º ano, na Escola Básica do 2.º e 3.º ciclos (EB2/3) Tapada das Mercês;
-
-1987 - Autoridade Tributária - Repartição de Finanças de Paço de Paço de Arcos - Assistente administrativa - Programa trabalho temporário para jovens.
-
-Formação Profissional:
-
-Participou em várias Ações de Formação no SEF - Lei Estrangeiros:
-
-2023 - Formação AIMA/ACM - Modelo de Atendimento integrado;
-
-2023 - Retorno;
-
-2023 - Medidas cautelares - Consultas de Segurança;
-
-2021 - Formação IGAI - Prevenção de Práticas Discriminatórias;
-
-2021 - Suporte Básico de Vida;
-
-2012 - Aplicação SGDOC;
-
-2011 - Aplicação SIGAP;
-
-2011 - SIISEF;
-
-2010 - Curso de Formação para Técnico Superior;
-
-2007 - Código do Procedimento Administrativo;
-
-2006 - Organização Administrativa;
-
-2005 - Ação de formação área documental - Documentação e Segurança;
-
-1995 - Curso de Informática intensivo - Noções Básicas.
+[…]
 
 317526832

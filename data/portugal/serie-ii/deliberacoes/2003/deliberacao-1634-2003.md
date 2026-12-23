@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1634/2003. - Por deliberação do conselho de administração de 16 de Setembro de 2003:
 
-Manuela das Relíquias Rogas Doce Soares - nomeada definitivamente, na sequência de concurso interno de acesso limitado, técnica de diagnóstico e terapêutica principal, profissão de anatomia patológica, citológica e tanatológica do quadro de pessoal do Hospital de Nossa Senhora do Rosário, S. A., Barreiro, com efeitos à data de aceitação.
+[nome] - nomeada definitivamente, na sequência de concurso interno de acesso limitado, técnica de diagnóstico e terapêutica principal, profissão de anatomia patológica, citológica e tanatológica do quadro de pessoal do Hospital de Nossa Senhora do Rosário, S. A., Barreiro, com efeitos à data de aceitação.
 
 2 de Outubro de 2003. - A Administradora Executiva, Izabel Pinto Monteiro.

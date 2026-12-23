@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,17 +90,17 @@ validation:
 
 Nos termos do disposto no n.º 1 do artigo 20.º do [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996), de 20 de Abril, e na sequência de proposta formulada pelo conselho científico do Instituto Nacional de Administração, I. P., por deliberação do Conselho Directivo de 26 de Agosto de 2009, foi nomeado o seguinte júri para o concurso externo para o recrutamento de um lugar de Investigador Coordenador, na área científica de Economia, Gestão e Administração Pública, da carreira de investigação científica do mapa de pessoal do Instituto Nacional de Administração, I. P., alterado por despacho de S. E. o Secretário de Estado da Administração Pública, de 24 de Abril de 2009:
 
-Presidente - Professor Doutor Luís Valadares Tavares, Professor Catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Presidente - Professor Doutor [nome], Professor Catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Professor Doutor António Correia de Campos, Professor Catedrático da Escola Nacional de Saúde Pública da Universidade Nova de Lisboa.
+Professor Doutor [nome], Professor Catedrático da Escola Nacional de Saúde Pública da Universidade Nova de Lisboa.
 
-Professor Doutor João Martins Ferreira do Amaral, Professor Catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Professor Doutor [nome], Professor Catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Professor Doutor Eduardo de Sousa Ferreira, Professor Catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Professor Doutor [nome], Professor Catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Professor Doutor António Augusto de Ascensão Mendonça, Professor Catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Professor Doutor [nome], Professor Catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
 26 de Agosto de 2009. - O Presidente do Conselho Directivo (em regime de substituição), Rui Afonso Lucas.
 

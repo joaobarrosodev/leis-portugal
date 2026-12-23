@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Rectificação n.º 3/2009
 
-Por ter sido publicado com inexactidão no despacho n.º 31 246/2008 (Diário da República, 2.ª série, n.º 235, de 4 de Dezembro de 2008, p. 49 124) relativo a mudanças de posicionamento remuneratório, rectifica-se, relativamente a Maria Barroso Martins Fernandes, que onde se lê «Novo escalão: 3.» deve ler-se «Novo escalão: 2.».
+Por ter sido publicado com inexactidão no despacho n.º 31 246/2008 (Diário da República, 2.ª série, n.º 235, de 4 de Dezembro de 2008, p. 49 124) relativo a mudanças de posicionamento remuneratório, rectifica-se, relativamente a [nome], que onde se lê «Novo escalão: 3.» deve ler-se «Novo escalão: 2.».
 
 9 de Dezembro de 2008. - O Director, João Sàágua.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1215654:por
 title: Deliberação n.º 3377/2009
 short_title: null
-summary: Deliberação que autoriza a prorrogação do regime de trabalho de horário acrescido ao enfermeiro João Manuel Fernandes
-  Rodrigues do Centro de Saúde de Rio Tinto e São Pedro da Cova - Unidade de Rio Tinto
+summary: Deliberação que autoriza a prorrogação do regime de trabalho de horário acrescido ao enfermeiro [nome] e São Pedro
+  da Cova - Unidade de Rio Tinto
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +85,8 @@ validation:
 
 # Deliberação n.º 3377/2009
 
-Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte de 30 de Outubro de 2007, foi autorizada a prorrogação do regime de trabalho de horário acrescido, pelo período de um ano, a partir de 31 de Outubro de 2007, ao Enfermeiro Graduado João Manuel Fernandes Rodrigues, pertencente ao quadro de pessoal da Administração Regional de Saúde do Norte, I. P./Centro de Saúde de Rio Tinto e S. Pedro da Cova/Unidade de Rio Tinto.
+Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte de 30 de Outubro de 2007, foi autorizada a prorrogação do regime de trabalho de horário acrescido, pelo período de um ano, a partir de 31 de Outubro de 2007, ao Enfermeiro [nome], pertencente ao quadro de pessoal da Administração Regional de Saúde do Norte, I. P./Centro de Saúde de Rio Tinto e S. Pedro da Cova/Unidade de Rio Tinto.
 
-Data: 11/12/2009. - Nome: Maria Judite Castro Oliveira, Cargo: Directora do Departamento de Gestão e Administração Geral.
+Data: 11/12/2009. - Nome: [nome]: Directora do Departamento de Gestão e Administração Geral.
 
 202706748

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1333/2005
 
-Deliberação n.º 1333/2005. - A firma MEPHA - Investigação, Desenvolvimento e Fabricação Farmacêutica, Lda., titular da autorização de introdução no mercado (AIM) do medicamento Tramadol Mepha 50, cápsula a 50 mg, concedida em 18 de Abril de 2002, consubstanciada na autorização com os registos n.os 3176997 e 3177094, requereu ao INFARMED a revogação dos mesmos, conforme ofício de 3 de Agosto de 2005.
+Deliberação n.º 1333/2005. - A firma MEPHA - Investigação, Desenvolvimento e Fabricação Farmacêutica, Lda., titular da autorização de introdução no mercado (AIM) do medicamento [nome] 50, cápsula a 50 mg, concedida em 18 de Abril de 2002, consubstanciada na autorização com os registos n.os [número] e 3177094, requereu ao INFARMED a revogação dos mesmos, conforme ofício de 3 de Agosto de 2005.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento supramencionado e anular os respectivos registos no INFARMED.
 

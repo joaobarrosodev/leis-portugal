@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,6 +95,6 @@ No anúncio n.º 15820/2011, do 1.º Juízo do Tribunal de Comércio de Lisboa, 
 
 N/Referência: 2009763
 
-10 de Novembro de 2011. - A Juíza de Direito, Carla Rodrigues. - O Oficial de Justiça, Vanda Terras Gonçalves.
+10 de Novembro de 2011. - A Juíza de Direito, [nome]. - O Oficial de Justiça, [nome].
 
 305344626

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ A participação de artesãos e mercadores é parte integrante da recriação da
 
 As feiras eram o encontro entre mercadores da Idade Média, vendedores ambulantes que vendiam produtos artesanais e mercadorias exóticas importadas de terras longínquas. Com a intensificação do comércio medieval também se iniciou a economia monetária e o nascimento da banca."
 
-In Dias Medievais de Castro Marim, 2006, Maria João Freitas
+In Dias Medievais de Castro Marim, 2006, [nome]
 
 1 - Objeto
 

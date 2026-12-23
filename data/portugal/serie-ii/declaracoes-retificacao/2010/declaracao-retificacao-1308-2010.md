@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1308/2010
 
-Por ter saído com inexactidão o despacho n.º 10715/2010, publicado no Diário da República, 2.ª série, n.º 123, de 28 de Junho de 2010, rectifica-se a lista dos professores cujos contratos administrativos de serviço docente relativos ao ano escolar de 2009-2010 onde, por lapso, consta a docente Sílvia Margarida Pires Basto do grupo 620.
+Por ter saído com inexactidão o despacho n.º 10715/2010, publicado no Diário da República, 2.ª série, n.º 123, de 28 de Junho de 2010, rectifica-se a lista dos professores cujos contratos administrativos de serviço docente relativos ao ano escolar de 2009-2010 onde, por lapso, consta a docente [nome] do grupo 620.
 
 30 de Junho de 2010. - A Directora, Cristina Maria Rodrigues da Silveira.
 

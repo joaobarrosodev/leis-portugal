@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2830617:por
 title: Declaração de Rectificação n.º 916/2011
 short_title: null
-summary: Rectifica o despacho de delegação de competências para a presidência de júri das provas de Cristiane de Souza Reis
-  Arruda
+summary: Rectifica o despacho de delegação de competências para a presidência de júri das provas de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 916/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 91, de 11 de Maio de 2011, a p. 20422, o despacho n.º 7175/2011, rectifica-se que onde se lê «Cristiane de Souza Reis Arruda, Direito, Justiça e Cidadania no Século XXI, António dos Santos Justo, professor catedrático da Faculdade de Direito da Universidade de Coimbra» deve ler-se «Cristiane de Souza Reis Arruda, Direito, Justiça e Cidadania no Século XXI, José Joaquim Dinis Reis, professor catedrático da Faculdade de Economia da Universidade de Coimbra».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 91, de 11 de Maio de 2011, a p. [número], o despacho n.º 7175/2011, rectifica-se que onde se lê «[nome], Direito, Justiça e Cidadania no Século XXI, [nome], professor catedrático da Faculdade de Direito da Universidade de Coimbra» deve ler-se «[nome], Direito, Justiça e Cidadania no Século XXI, [nome], professor catedrático da Faculdade de Economia da Universidade de Coimbra».
 
 17 de Maio de 2011. - O Reitor, João Gabriel Monteiro de Carvalho e Silva.
 

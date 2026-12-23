@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -228,15 +230,15 @@ b) Quando envolva a assunção de compromissos ou encargos financeiros que não 
 
 3 - As competências a que se referem os números anteriores são delegadas:
 
-(i) No director da Direcção Regional de Mobilidade e Transportes do Norte, licenciado Fernando Lucas Martins de Oliveira;
+(i) No director da Direcção Regional de Mobilidade e Transportes do Norte, licenciado [nome];
 
-(ii) No director da Direcção Regional de Mobilidade e Transportes do Centro, licenciado Manuel António Miranda Góis;
+(ii) No director da Direcção Regional de Mobilidade e Transportes do Centro, licenciado [nome];
 
-(iii) No director da Direcção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo, licenciado Luís Ferreira Teixeira,
+(iii) No director da Direcção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo, licenciado [nome],
 
-(iv) No director da Direcção Regional de Mobilidade e Transportes do Alentejo, licenciado Joaquim Sezões Rodrigues;
+(iv) No director da Direcção Regional de Mobilidade e Transportes do Alentejo, licenciado [nome];
 
-(v) Na director da Direcção Regional de Mobilidade e Transportes do Algarve, licenciada Maria Luísa Carneiro Miguel.
+(v) Na director da Direcção Regional de Mobilidade e Transportes do Algarve, licenciada [nome].
 
 4 - Ficam autorizadas as subdelegações destas competências em todos os níveis de pessoal dirigente, nos termos legais.
 

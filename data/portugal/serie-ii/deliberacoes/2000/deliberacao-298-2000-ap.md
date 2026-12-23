@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,19 +86,19 @@ validation:
 
 Deliberação n.º 298/2000 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil, de 13 de Janeiro de 2000, no uso das competências delegadas:
 
-Marina Graça Martins Ferreira dos Santos - nomeada, definitivamente, precedida de concurso, no lugar de assistente de medicina interna do Serviço de Medicina Interna, do quadro de pessoal deste Centro.
+[nome] - nomeada, definitivamente, precedida de concurso, no lugar de assistente de medicina interna do Serviço de Medicina Interna, do quadro de pessoal deste Centro.
 
-Luís José Maia Reis Casais - promovido, precedido de concurso, no lugar de técnico superior de 1.ª classe, da carreira de técnico superior de informática, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
+[nome] - promovido, precedido de concurso, no lugar de técnico superior de 1.ª classe, da carreira de técnico superior de informática, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
 
-Henrique Soares Gonçalves - promovido, precedido de concurso, no lugar de técnico-profissional especialista principal, da carreira de técnico-profissional de biblioteca e documentação, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
+[nome] - promovido, precedido de concurso, no lugar de técnico-profissional especialista principal, da carreira de técnico-profissional de biblioteca e documentação, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
 
 Promovidas, precedidas de concurso, no lugar de técnico superior principal, da carreira de técnico superior do serviço social, do quadro de pessoal deste Centro, ficando exoneradas do lugar anterior à data de aceitação no novo lugar:
 
-Belmina Trigo Andrezo.
+[nome].
 
-Cristina Maria Correia Martins.
+[nome].
 
-Maria Esperança Santos Silva Dantas da Rocha.
+[nome].
 
 (Isentos de declaração de conformidade do Tribunal de Contas.)
 

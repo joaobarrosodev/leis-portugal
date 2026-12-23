@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Onde se lê:
 
 deve ler-se:
 
-«Autorizar que o Conselho Administrativo subdelegue as competências acima referidas nos membros do órgão, bem como no Vice-Presidente, Professor Doutor António Madureira Dias, tendo em vista dar cumprimento ao princípio da segregação de funções e assegurar uma gestão mais eficiente.»
+«Autorizar que o Conselho Administrativo subdelegue as competências acima referidas nos membros do órgão, bem como no Vice-Presidente, Professor Doutor [nome], tendo em vista dar cumprimento ao princípio da segregação de funções e assegurar uma gestão mais eficiente.»
 
 10 de junho de 2026. - A Administradora do Instituto Politécnico de Viseu, Carla Arminda Resende Coimbra.
 

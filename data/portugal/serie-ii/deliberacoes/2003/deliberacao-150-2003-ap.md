@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 150/2003 - AP. - Por deliberação do conselho de administração de 27 de Novembro de 2002:
 
-Angelina Maria Azevedo Santos, Augusta do Patrocínio Teixeira Silva, Emília Maria Alves Almeida, Fernanda Luísa Gonçalves Moreira Silva Cunha, Fernanda Santana, João José Orlando Monteiro Lopes, Lúcia da Conceição Canadas, Maria Eduarda Carvalho Monteiro, Maria Paula Seixas Rocha Silva, Maria Teresa dos Santos Ribeiro, Paula Alexandra Gonçalves Silva, Rui Paulo Pinto Bessa e Sílvia Alexandra Quintas Pereira - nomeados auxiliares de acção médica, escalão 1, índice 137, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados auxiliares de acção médica, escalão 1, índice 137, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Dezembro de 2002. - A Administradora-Delegada, Maria Regina Vieira.

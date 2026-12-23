@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 3/2001. - Ao abrigo do disposto nos n.os 2 e 4 do despacho n.º 24 931/2000 (2.ª série), de 14 de Novembro, do Secretário de Estado da Agricultura, publicado no Diário da República, 2.ª série, n.º 281, de 6 de Dezembro de 2000, nos artigos 35.º e 36.º do Código do Procedimento Administrativo e no n.º 6 do artigo 7.º do [Decreto-Lei n.º 106/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1997-381752), de 2 de Maio, o conselho administrativo, na sua reunião de 7 de Dezembro de 2000, deliberou o seguinte:
 
-1 - Subdelegar no presidente do conselho administrativo, Dr. Francisco José Capela do Carmo Reis, as seguintes competências:
+1 - Subdelegar no presidente do conselho administrativo, Dr. [nome], as seguintes competências:
 
 1.1 - Autorizar despesas com locação e aquisições de bens e serviços, a que se refere a alínea c) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, conjugado com o n.º 3 do artigo 28.º do mesmo diploma, até ao limite de 50 000 contos.
 
@@ -106,7 +108,7 @@ Deliberação n.º 3/2001. - Ao abrigo do disposto nos n.os 2 e 4 do despacho n.
 
 1.6 - Autorizar o processamento de despesas resultantes de acidentes em serviço, até ao limite de 1000 contos.
 
-2 - Delegar no presidente do conselho administrativo, Dr. Francisco José Capela do Carmo Reis, os seguintes poderes e competências:
+2 - Delegar no presidente do conselho administrativo, Dr. [nome], os seguintes poderes e competências:
 
 2.1 - Zelar pela cobrança das receitas e promover o seu depósito nos prazos legais;
 
@@ -126,4 +128,4 @@ Deliberação n.º 3/2001. - Ao abrigo do disposto nos n.os 2 e 4 do despacho n.
 
 5 - A presente deliberação ratifica todos os actos praticados no âmbito das competências e dos poderes subdelegados e delegados, pelo presidente do conselho administrativo.
 
-7 de Dezembro de 2000. - O Conselho Administrativo: Francisco José Capela do Carmo Reis - Henrique Luís Rodrigues Sales Henriques - Aida Sebastião Palminha - José Augusto Cardoso Resende.
+7 de Dezembro de 2000. - O Conselho Administrativo: [nome] - [nome] - [nome] - [nome].

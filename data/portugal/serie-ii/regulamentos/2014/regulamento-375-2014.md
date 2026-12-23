@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Discussão pública do Projeto de Regulamento Municipal de atribuição do Cart�
 
 Bernardino António Bengalinha Pinto, Presidente da Câmara Municipal de Viana do Alentejo, torna público, nos termos e para efeitos do disposto nos n.os 1 e 3 do artigo 3.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro com a redação dada pelo [Decreto-Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), de 30 de março e no artigo 118.º do Código do Procedimento Administrativo e em conformidade com a deliberação da Câmara Municipal de 27 de junho de 2014, se submete a discussão pública, pelo prazo de 30 dias úteis, a contar do dia seguinte ao da publicação do presente aviso no Diário da República, o projeto de Regulamento Municipal de Atribuição do Cartão Social do Reformado, Pensionista e Idoso de Viana do Alentejo.
 
-O referido projeto de Regulamento encontra-se disponível, para consulta, nos dias úteis, no Balcão Municipal da Câmara Municipal de Viana do Alentejo, sita na Rua Brito Camacho, n.º 13, em Viana do Alentejo e na Delegação da Câmara, sita na Rua José Barahona Fragoso e Mira, n.º 8, em Alcáçovas, com o horário das 9 horas às 12 horas e trinta minutos e das 14 horas às 17 horas, bem como na página do Município (www.cm-vianadoalentejo.pt).
+O referido projeto de Regulamento encontra-se disponível, para consulta, nos dias úteis, no Balcão Municipal da Câmara Municipal de Viana do Alentejo, sita na Rua Brito Camacho, n.º 13, em Viana do Alentejo e na Delegação da Câmara, sita na Rua José [nome], n.º 8, em Alcáçovas, com o horário das 9 horas às 12 horas e trinta minutos e das 14 horas às 17 horas, bem como na página do Município (www.cm-vianadoalentejo.pt).
 
 As observações ou sugestões ao referido projeto, deverão ser formuladas por escrito, dirigidas ao Presidente da Câmara Municipal de Viana do Alentejo e dentro do prazo de discussão pública.
 

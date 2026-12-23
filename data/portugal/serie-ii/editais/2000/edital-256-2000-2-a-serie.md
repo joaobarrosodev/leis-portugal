@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,14 +154,14 @@ g) Três exemplares do curriculum vitae detalhado e quaisquer documentos que fac
 
 13 - O júri do concurso terá a seguinte composição:
 
-Presidente - Maria Celeste da Silva Gomes Marques, directora da Escola Superior de Enfermagem de São João.
+Presidente - [nome], directora da Escola Superior de Enfermagem de São João.
 
 Vogais:
 
-Maria Cândida Malta Teixeira Silva, professora-adjunta da Escola Superior de Enfermagem de São João.
+[nome], professora-adjunta da Escola Superior de Enfermagem de São João.
 
-Maria Emília Bulcão Macedo Mendonça, professora-adjunta da Escola Superior de Enfermagem de São João.
+[nome], professora-adjunta da Escola Superior de Enfermagem de São João.
 
-Maria Margarida da Silva Reis dos Santos Ferreira, professora-adjunta da Escola Superior de Enfermagem de São João.
+[nome], professora-adjunta da Escola Superior de Enfermagem de São João.
 
 29 de Março de 2000. - A Directora, Maria Celeste da Silva Gomes Marques.

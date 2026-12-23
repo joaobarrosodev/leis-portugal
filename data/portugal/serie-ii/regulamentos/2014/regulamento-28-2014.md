@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ validation:
 
 Alteração ao regulamento municipal da urbanização e da edificação (RMUE)
 
-Rui Manuel Leal Marqueiro Presidente da Câmara Municipal de Mealhada, torna público, que a Assembleia Municipal deste concelho em sua sessão ordinária de 27 de dezembro de 2013, no uso da sua competência que lhe confere o artigo 25.º, n.º 1, alínea b) e g) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e em cumprimento do disposto no artigo 55.º, n.º 1, do mesmo diploma, deliberou aprovar por maioria a Alteraçâo ao regulamento municipal da urbanização e da edificação, apresentada pela Câmara Municipal e aprovada em sua reunião ordinária de 26 de setembro de 2013.
+[nome] Presidente da Câmara Municipal de Mealhada, torna público, que a Assembleia Municipal deste concelho em sua sessão ordinária de 27 de dezembro de 2013, no uso da sua competência que lhe confere o artigo 25.º, n.º 1, alínea b) e g) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e em cumprimento do disposto no artigo 55.º, n.º 1, do mesmo diploma, deliberou aprovar por maioria a Alteraçâo ao regulamento municipal da urbanização e da edificação, apresentada pela Câmara Municipal e aprovada em sua reunião ordinária de 26 de setembro de 2013.
 
 Nesta data, e em cumprimento do estipulado no n.º 4 do artigo 3.º do Regime Jurídico da Urbanização e da Edificação aprovado pelo [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, com a redação dada pelo [Decreto-Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), de 30 de março, alterado pela [Lei n.º 28/2010](https://diariodarepublica.pt/dr/detalhe/lei/28-2010-344261), de 2 de setembro, mandei publicar este aviso na 2.ª série do Diário da República, entrando em vigor no primeiro dia útil seguinte ao da sua publicação.
 

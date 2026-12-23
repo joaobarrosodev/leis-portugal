@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,37 +91,37 @@ validation:
 
 Para conhecimento dos interessados torna-se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração da Unidade Local de Saúde do Nordeste, E. P. E., de 04 de janeiro de 2023, do procedimento concursal comum conducente ao preenchimento de três postos de trabalho, na categoria de Enfermeiro Especialista em enfermagem de Reabilitação, da carreira especial de enfermagem e da carreira de enfermagem do mapa de pessoal da Unidade Local de Saúde do Nordeste, E. P. E., aberto pelo [Aviso n.º 13109/2022](https://diariodarepublica.pt/dr/detalhe/aviso/13109-2022-185504071), de 01 de julho, publicado no D.R, 2.ª série, n.º 126, página 217.
 
-1.ª Maria de Jesus Vaz Esteves - 11,85 valores
+1.ª [nome] - 11,85 valores
 
-2.ª Susana Catarina Sarmento Banrezes Salselas - 11,70 valores
+2.ª [nome] - 11,70 valores
 
-3.ª Cristiana Isabel Silva Fermento - 10,45 Valores
+3.ª [nome] - 10,45 Valores
 
-4.ª Marlene de Fátima Gomes Fernandes Martins - 10,10 Valores
+4.ª [nome] - 10,10 Valores
 
-5.ª Cândida Maria Machado Caçador - 9,80 valores
+5.ª [nome] - 9,80 valores
 
-6.º Tiago João Alves Luís dos Santos Henriques - 9,80 valores
+6.º [nome] - 9,80 valores
 
-7.ª Maria da Conceição Gomes dos Santos Valfreixo - 9,00 Valores
+7.ª [nome] - 9,00 Valores
 
-8.ª Tânia Maria Morais Machado - 8,80 Valores
+8.ª [nome] - 8,80 Valores
 
-9.ª Patrícia Susana Martins Antão - 8,65 Valores
+9.ª [nome] - 8,65 Valores
 
-10.ª Maria José da Silva Rodrigues - 8,25 Valores
+10.ª [nome] - 8,25 Valores
 
-11.ª Clara Isabel Machado de Oliveira - 6.95 Valores
+11.ª [nome] - 6.95 Valores
 
-12.ª Carina Filipa Silva Samorinha - 6,90 Valores
+12.ª [nome] - 6,90 Valores
 
-13.ª Verónica Maria Dias Vaz Esteves - 6,70 Valores
+13.ª [nome] - 6,70 Valores
 
-14.ª Tânia Patrícia Diegues Fernandes - 6,30 Valores
+14.ª [nome] - 6,30 Valores
 
-15.ª Catarina Alexandra Neves Nunes - 4,40 Valores
+15.ª [nome] - 4,40 Valores
 
-16.ª Maria Alice Afonso Domingues - 4,10 Valores
+16.ª [nome] - 4,10 Valores
 
 4 de janeiro de 2023. - O Presidente do Conselho de Administração, Dr. Carlos Alberto Vaz.
 

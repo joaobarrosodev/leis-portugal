@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 83/2001 - AP. - Por despacho do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde, de 9 de Novembro de 2000:
 
-Margarita Dominguez Santos, enfermeira - contratada por urgente conveniência de serviço, em regime de contrato de trabalho a termo certo, ao abrigo do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo período de seis meses, com efeitos a partir de 22 de Novembro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira - contratada por urgente conveniência de serviço, em regime de contrato de trabalho a termo certo, ao abrigo do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo período de seis meses, com efeitos a partir de 22 de Novembro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 5 de Dezembro de 2000. - O Director, Alfredo Lacerda Cabral.

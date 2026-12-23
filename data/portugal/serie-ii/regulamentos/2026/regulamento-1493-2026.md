@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 João Filipe Dias Torres, Presidente da Junta de Freguesia de Lavra, torna público que na sequência da deliberação da Junta de Freguesia tomada em reunião ordinária realizada em 21 de outubro de 2027, foi aprovado o projeto do Regulamento do Cemitério da Freguesia de Lavra, ao abrigo da alínea h) do n.º 1 do artigo 16.º do Regime Jurídico das Autarquias Locais do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro da sua redação atual, o qual se submete a consulta pública, para recolha de sugestões, no prazo de trinta dias úteis, a contar da publicação do presente aviso, nos termos dos artigos 100.º e 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/01. Durante este período poderão os interessados consultar o mencionado projeto de regulamento na secretaria da Junta de Freguesia de Lavra, durante o horário, das 9h00 às 12h00 e das 14h00 às 16h00, o qual ficará igualmente disponível na página eletrónica da junta de freguesia (www.jf-lavra.pt).
 
-Os interessados, no decurso desse prazo, poderão dirigir por escrito as suas sugestões ou observações, que entendam por convenientes, as quais deverão ser dirigidas ao Senhor Presidente da Junta de Freguesia de Lavra, para Rua do Padre António Francisco Ramos 4455-084, Lavra, Matosinhos ou para geral@jf-lavra.pt.
+Os interessados, no decurso desse prazo, poderão dirigir por escrito as suas sugestões ou observações, que entendam por convenientes, as quais deverão ser dirigidas ao Senhor Presidente da Junta de Freguesia de Lavra, para Rua [morada]-084, Lavra, Matosinhos ou para geral@jf-lavra.pt.
 
 Nota justificativa
 
@@ -700,7 +702,7 @@ Altura - 0,85 metros
 
 2 - Nos ossários não haverá mais de sete células acima do nível do terreno, ou em cada pavimento, quando se trate de edificação de vários andares.
 
-###### Artigo 58.º — Jazido Capela
+###### Artigo 58.º — [nome]
 
 1 - Os jazigos capela não poderão ter dimensões inferiores 2,00 metros de frente e 2,70 metros de fundo.
 

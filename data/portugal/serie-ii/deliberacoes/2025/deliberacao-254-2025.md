@@ -4,7 +4,7 @@ id: pt:dre:908076676:por
 title: Deliberação n.º 254/2025
 short_title: null
 summary: Ratificação dos atos praticados pelo dirigente cessante responsável pelo Departamento de Gestão e Administração,
-  licenciado José Carlos Batista de Figueiredo.
+  licenciado [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Ao abrigo do disposto no artigo 44.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, do n.º 1 do artigo 109.º do Código dos Contratos Públicos, o Conselho Diretivo do Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, I. P.), em reunião ordinária, de 06 de fevereiro de 2025, no uso das competências cometidas por lei, e em conformidade com a deliberação n.º 30/CD/2024, de dezanove de dezembro, que procedeu à distribuição dos pelouros, delibera ratificar os atos praticados pelo dirigente cessante responsável pelo Departamento de Gestão e Administração, que integra a Direção da Qualidade e Comunicação, a Direção dos Recursos Humanos, a Direção de Administração e Infraestruturas e a Direção Jurídica e de Contencioso, no período compreendido entre 18 de dezembro de 2024 e 31 de janeiro de 2025, desde que, precedidos do indispensável e prévio cabimento orçamental, observados os condicionalismos legais, os regulamentos aplicáveis e as orientações técnicas do Conselho Diretivo, nos seguintes termos:
 
-1 - No licenciado José Carlos Batista de Figueiredo, diretor cessante do departamento de gestão e administração, no período identificado:
+1 - No licenciado [nome], diretor cessante do departamento de gestão e administração, no período identificado:
 
 1.1 - Aposição na assinatura selo branco em uso no instituto;
 

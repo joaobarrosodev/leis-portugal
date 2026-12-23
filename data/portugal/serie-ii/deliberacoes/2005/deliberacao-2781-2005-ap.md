@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2781/2005 - AP. - Por deliberação do conselho de administração de 23 de Junho de 2005:
 
-Jorge Emanuel Gomes Ramos, assistente graduado de ortopedia do quadro de pessoal do Hospital Doutor José Maria Grande - Portalegre - nomeado, após concurso interno de ingresso, assistente graduado de ortopedia do quadro deste Hospital, ficando exonerado do lugar anterior, a partir de 1 de Julho de 2005, data do início de funções. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduado de ortopedia do quadro de pessoal do Hospital Doutor José Maria Grande - Portalegre - nomeado, após concurso interno de ingresso, assistente graduado de ortopedia do quadro deste Hospital, ficando exonerado do lugar anterior, a partir de 1 de Julho de 2005, data do início de funções. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Junho de 2005. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.

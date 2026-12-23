@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Nos termos do artigo 148.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, rectifica-se o aviso n.º 10486/2011, publicado no Diário da República, 2.ª série, n.º 90, de 10 de Maio de 2011, referente ao procedimento concursal comum para ocupação de dois postos de trabalho na modalidade de relação jurídica de emprego público por tempo indeterminado.
 
-É retirado do n.º 13.1.1, conhecimentos específicos, a bibliografia citada, nomeadamente «Gonçalves, Óscar F., Introdução às Psicoterapias Comportamentais, Quarteto Editora, 1999.».
+É retirado do n.º 13.1.1, conhecimentos específicos, a bibliografia citada, nomeadamente «Gonçalves, [nome], Introdução às Psicoterapias Comportamentais, Quarteto Editora, 1999.».
 
 11 de Julho de 2011. - O Presidente da Câmara Municipal, António Paulo Jacinto Eusébio.
 

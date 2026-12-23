@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1029/2000. - Por proposta do conselho directivo deste Centro Regional e por despacho de 7 de Julho de 2000 do director regional de Educação do Algarve:
 
-Ana da Conceição Rocha, do QND da Escola Secundária de Júlio Dantas - autorizada a renovação da requisição neste Centro Regional até 31 de Agosto de 2001.
+[nome], do QND da Escola Secundária de Júlio Dantas - autorizada a renovação da requisição neste Centro Regional até 31 de Agosto de 2001.
 
 12 de Julho de 2000. - O Vogal do Conselho Directivo, Jorge Manuel do Nascimento Botelho.

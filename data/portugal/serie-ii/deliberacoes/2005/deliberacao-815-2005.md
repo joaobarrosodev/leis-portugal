@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 815/2005. - A firma Home Products de Portugal, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Cinopal, gel 30 mg/g, concedida em 9 de Maio de 1990, consubstanciada na autorização com os registos n.os 8745703 e 8745711;
+Cinopal, gel 30 mg/g, concedida em 9 de Maio de 1990, consubstanciada na autorização com os registos n.os 8745703 e [número];
 
-Centrum Whitehall, comprimido associação, concedida em 14 de Outubro de 1983, consubstanciada na autorização com os registos n.os 8573618 e 8573600;
+[nome], comprimido associação, concedida em 14 de Outubro de 1983, consubstanciada na autorização com os registos n.os [número] e 8573600;
 
 requereu ao INFARMED a revogação dos mesmos.
 

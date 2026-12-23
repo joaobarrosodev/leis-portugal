@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:886823968:por
 title: Declaração n.º 68/2024/2
 short_title: null
-summary: Primeira alteração por adaptação ao Plano de Pormenor do Rego Travesso ― Áreas de Risco Potencial Significativo de
-  Inundação (ARPSI).
+summary: Primeira alteração por adaptação ao Plano de Pormenor do [nome] ― Áreas de Risco Potencial Significativo de Inundação
+  (ARPSI).
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,11 +117,11 @@ validation:
 
 # Declaração n.º 68/2024/2
 
-Primeira alteração por adaptação do Plano de Pormenor do Rego Travesso
+Primeira alteração por adaptação do Plano de Pormenor do [nome]
 
-Paulo Alexandre da Conceição Silva, Presidente da Câmara Municipal do Seixal, torna público que, nos termos do artigo 121º do Regime Jurídico dos Instrumentos de Gestão Territorial, aprovado pelo Decreto-Lei nº 80/2015, de 14 de maio, na redação que designadamente lhe foi conferida pelo [Decreto-Lei n.º 16/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2024-837135336), de 19 de janeiro e pelas alíneas b) e c) do n.º 4 da [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de abril, a Câmara Municipal do Seixal deliberou, na sua reunião ordinária de 24-07-2024, através da Deliberação n.º 237/2024-CMS, aprovar, a declaração da 1ª Alteração por Adaptação do Plano de Pormenor do Rego Travesso, publicado, e que se publica em anexo.
+Paulo Alexandre da Conceição Silva, Presidente da Câmara Municipal do Seixal, torna público que, nos termos do artigo 121º do Regime Jurídico dos Instrumentos de Gestão Territorial, aprovado pelo Decreto-Lei nº 80/2015, de 14 de maio, na redação que designadamente lhe foi conferida pelo [Decreto-Lei n.º 16/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2024-837135336), de 19 de janeiro e pelas alíneas b) e c) do n.º 4 da [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de abril, a Câmara Municipal do Seixal deliberou, na sua reunião ordinária de 24-07-2024, através da Deliberação n.º 237/2024-CMS, aprovar, a declaração da 1ª Alteração por Adaptação do Plano de Pormenor do [nome], publicado, e que se publica em anexo.
 
-A adaptação em referência traduz-se na alteração do Regulamento do Plano de Pormenor do Rego Travesso e no desdobramento da Planta de Implantação – Áreas de Risco Potencial Significativo de Inundações (1A).
+A adaptação em referência traduz-se na alteração do Regulamento do Plano de Pormenor do [nome] e no desdobramento da Planta de Implantação – Áreas de Risco Potencial Significativo de Inundações (1A).
 
 O procedimento da presente alteração por adaptação foi transmitido, à Assembleia Municipal do Seixal e posteriormente à Comissão de Coordenação e Desenvolvimento de Lisboa e Vale do Tejo, em conformidade com o disposto no n.º 4 do artigo 121º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, com redação atualizada.
 
@@ -131,11 +133,11 @@ Esta alteração por adaptação entra em vigor no dia útil seguinte à sua pub
 
 ###### Artigo 1.º — Objeto
 
-O presente aviso procede à 1.ª alteração por adaptação do Regulamento do Plano de Pormenor do Rego Travesso, que decorre da observância das alíneas b) e c) do n.º 4 da [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de Abril.
+O presente aviso procede à 1.ª alteração por adaptação do Regulamento do Plano de Pormenor do [nome], que decorre da observância das alíneas b) e c) do n.º 4 da [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de Abril.
 
-###### Artigo 2.º — Alteração ao Regulamento do Plano de Pormenor do Rego Travesso
+###### Artigo 2.º — Alteração ao Regulamento do Plano de Pormenor do [nome]
 
-1 - São alterados os artigos 3.º, 4.º e 5.º do Regulamento do Plano de Pormenor do Rego Travesso, que passam ter a seguinte redação:
+1 - São alterados os artigos 3.º, 4.º e 5.º do Regulamento do Plano de Pormenor do [nome], que passam ter a seguinte redação:
 
 “Artigo 3.º
 
@@ -175,7 +177,7 @@ c) [Antiga alínea b).]
 
 ###### Artigo 3.º — Republicação
 
-É republicado em anexo o Regulamento do Plano de Pormenor do Rego Travesso na sua redação atual.
+É republicado em anexo o Regulamento do Plano de Pormenor do [nome] na sua redação atual.
 
 ###### Artigo 4.º — Entrada em vigor
 
@@ -183,13 +185,13 @@ A presente alteração entra em vigor no dia seguinte ao da sua publicação.
 
 ## ANEXO — (a que se refere o artigo 3.º)
 
-Regulamento do Plano de Pormenor do Rego Travesso
+Regulamento do Plano de Pormenor do [nome]
 
 ###### Artigo 1.º — Âmbito de aplicação
 
-1 - O plano de pormenor do Rego Travesso abrange uma zona conhecida por Quinta do Rego Travesso, tal como se encontra delimitada no extrato da planta de síntese do PDMS - Plano Diretor Municipal do Seixal (planta n.º 3 dos elementos anexos do presente plano de pormenor).
+1 - O plano de pormenor do [nome] abrange uma zona conhecida por Quinta do Rego [nome], tal como se encontra delimitada no extrato da planta de síntese do PDMS - Plano Diretor Municipal do Seixal (planta n.º 3 dos elementos anexos do presente plano de pormenor).
 
-2 - O plano de pormenor do Rego Travesso institui-se nos termos e para os efeitos do [Decreto-Lei n.º 69/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-1990-332412), de 2 de Março, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 211/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-1992-228186), de 8 de Outubro, e em conformidade com o Plano Diretor Municipal (publicado no Diário da República por força da [Resolução do Conselho de Ministros n.º 65/93](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-1993-690795), de 14 de Outubro).
+2 - O plano de pormenor do [nome] institui-se nos termos e para os efeitos do [Decreto-Lei n.º 69/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-1990-332412), de 2 de Março, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 211/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-1992-228186), de 8 de Outubro, e em conformidade com o Plano Diretor Municipal (publicado no Diário da República por força da [Resolução do Conselho de Ministros n.º 65/93](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-1993-690795), de 14 de Outubro).
 
 ###### Artigo 2.º — Destino e parâmetros espaciais
 
@@ -274,7 +276,7 @@ Parcela n.º 3 - hotel - 47 404 m2;
 
 Parcela n.º 4 - aparthotel ou apartamentos turísticos - 55 048 m2.
 
-3 - A diferença entre a área total de 1 019 989 m2 e a soma das parcelas referidas no n.º 2 é absorvida pela área de implantação da ETAR de Fernão Ferro - 23 651 m2 - e pela área ocupada pela via pública a criar para acesso aos empreendimentos - 8 252 m2.
+3 - A diferença entre a área total de 1 019 989 m2 e a soma das parcelas referidas no n.º 2 é absorvida pela área de implantação da [nome] - [número] m2 - e pela área ocupada pela via pública a criar para acesso aos empreendimentos - 8 252 m2.
 
 4 - As parcelas designadas por campo de golfe, aldeamento turístico, hotel e aparthotel ou apartamentos turísticos darão origem à constituição de lotes, nos termos e para os efeitos do [Decreto-Lei n.º 448/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1991-308715), de 29 de Novembro.
 
@@ -470,7 +472,7 @@ d) Rede primária de esgotos - dada a localização da ETAR e perante as pendent
 
 Prevê-se a ligação do esgoto do hotel ao coletor que corre ao longo do limite nascente do terreno, devendo o clube de golfe ligar-se ao coletor de ligação ao aldeamento turístico e ao aparthotel/apartamentos turísticos. Quanto às instalações de apoio ao campo de golfe [nomeadamente os sanitários a que se refere a alínea d) do n.º 1 do artigo 5.º do presente Regulamento], dependendo da respetiva localização, poderão dispor de ligações aos tramos das redes que lhe estiverem mais próximas e para onde essa ligação se apresente tecnicamente conveniente;
 
-e) Rede primária de águas - o abastecimento deverá ser assegurado a partir de uma ligação à conduta distribuidora existente junto à entrada do Laranjeiro. Esta deverá ser estendida até à entrada no Rego Travesso através de uma conduta de 450 mm, a executar em PVC.
+e) Rede primária de águas - o abastecimento deverá ser assegurado a partir de uma ligação à conduta distribuidora existente junto à entrada do Laranjeiro. Esta deverá ser estendida até à entrada no [nome] através de uma conduta de 450 mm, a executar em PVC.
 
 No desenvolvimento do respetivo projeto de execução (a levar a cabo em fase ulterior e em correspondência com o faseamento definido neste plano de pormenor), deverá adotar-se uma capitação de 300 l por dia por habitante e um coeficiente de afluência de 0,8.
 
@@ -478,7 +480,7 @@ Relativamente ao abastecimento de água para regas (nomeadamente no que respeita
 
 ###### Artigo 9.º — Condicionamentos
 
-De acordo com o fixado na carta de condicionamentos (peça desenhada n.º 2 - elementos fundamentais), constituem condicionamentos reconhecidos nesta área os que decorrem das características geomorfológicas do terreno (áreas de REN e RAN e áreas de erosão), os que decorrem da proximidade de vias de comunicação e os que decorrem do atravessamento do terreno por linhas aéreas.
+De acordo com o fixado na carta de condicionamentos (peça desenhada n.º 2 - elementos fundamentais), constituem condicionamentos reconhecidos nesta área os que decorrem das características geomorfológicas do terreno (áreas de [nome] e áreas de erosão), os que decorrem da proximidade de vias de comunicação e os que decorrem do atravessamento do terreno por linhas aéreas.
 
 1:
 
@@ -490,7 +492,7 @@ a) Áreas de REN - nas áreas de REN (Reserva Ecológica Nacional), que se encon
 
 3 - Condicionamento resultante do atravessamento do terreno por diversas linhas aéreas - de acordo com o [Decreto-Lei n.º 1/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-1992-169420), de 18 de Fevereiro, o condicionamento imposto dentro dos limites assinalados na planta de condicionamentos respeita ao afastamento das cotas a que correm as redes e a cota superior das edificações. Assim, e em fase ulterior, deverá proceder-se à medição rigorosa das cotas e distâncias e, caso se imponha a introdução de correção da situação, esta deverá ser feita através do alteamento das linhas.
 
-A compatibilização do traçado dos buracos de golfe com as linhas existentes foi conseguida pelo posicionamento dos buracos fora do curso das linhas: 60 kV C. Barreiro-F. Ferro, 60 kV F. Ferro-QUIMIGAL, 150 kV Palmela - F. Ferro, e 2 linha 150 Kv Palmela-F. Ferro, das respectivas faixas de protecção e pelo enterramento das linhas 60-32 F. Ferro - Mata I e 60-33 F. Ferro-Mata II, no troço correspondente à Quinta do Rego Travesso, ou seja entre P2 e P8.
+A compatibilização do traçado dos buracos de golfe com as linhas existentes foi conseguida pelo posicionamento dos buracos fora do curso das linhas: 60 kV C. Barreiro-F. Ferro, 60 kV F. Ferro-QUIMIGAL, 150 kV Palmela - F. Ferro, e 2 linha 150 Kv Palmela-F. Ferro, das respectivas faixas de protecção e pelo enterramento das linhas 60-32 F. Ferro - Mata I e 60-33 F. Ferro-Mata II, no troço correspondente à Quinta do Rego [nome], ou seja entre P2 e P8.
 
 ###### Artigo 10.º — Ligação da rede viária principal à EN 378
 

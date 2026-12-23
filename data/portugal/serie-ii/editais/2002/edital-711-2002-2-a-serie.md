@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 711/2002 (2.ª série)
 
-Edital n.º 711/2002 (2.ª série). - Plano de Pormenor do Centro Histórico - discussão pública. - O conselho de administração da Sociedade Polis Vila Real, Sociedade para o Desenvolvimento do Programa Polis em Vila Real, S. A., torna público que, nos termos do n.º 2 do artigo 3.º do [Decreto-Lei n.º 314/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2000-599113), de 2 de Dezembro, vai decorrer o período de discussão pública do Plano de Pormenor do Centro Histórico, incluído na área de intervenção do Programa Polis em Vila Real, para o que o respectivo processo será exposto na Galeria Átrio no Edifício dos Paços do Concelho, sito na Avenida de Carvalho Araújo, em Vila Real.
+Edital n.º 711/2002 (2.ª série). - Plano de Pormenor do Centro Histórico - discussão pública. - O conselho de administração da Sociedade [nome], Sociedade para o Desenvolvimento do Programa Polis em Vila Real, S. A., torna público que, nos termos do n.º 2 do artigo 3.º do [Decreto-Lei n.º 314/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2000-599113), de 2 de Dezembro, vai decorrer o período de discussão pública do Plano de Pormenor do Centro Histórico, incluído na área de intervenção do Programa Polis em Vila Real, para o que o respectivo processo será exposto na Galeria Átrio no Edifício dos Paços do Concelho, sito na Avenida de Carvalho Araújo, em Vila Real.
 
 O período de discussão pública terá a duração de 30 dias úteis e iniciar-se-á logo que decorridos 15 dias úteis contados a partir da data da publicação deste anúncio no Diário da República, 2.ª série.
 

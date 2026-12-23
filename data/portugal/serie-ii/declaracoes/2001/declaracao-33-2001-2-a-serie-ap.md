@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 33/2001 (2.ª série) - AP
 
-Declaração n.º 33/2001 (2.ª série) - AP. - Por já ter sido publicado, no Diário da República, 2.ª série, n.º 90, apêndice n.º 47, de 17 de Abril de 2001, a p. 81, o nome do professor contratado João Ricardo Pereira Lopes, anula-se a publicação, no Diário da República, 2.ª série, n.º 195, apêndice n.º 103, 2.ª série, de 23 de Agosto de 2001, a p. 72.
+Declaração n.º 33/2001 (2.ª série) - AP. - Por já ter sido publicado, no Diário da República, 2.ª série, n.º 90, apêndice n.º 47, de 17 de Abril de 2001, a p. 81, o nome do professor contratado [nome], anula-se a publicação, no Diário da República, 2.ª série, n.º 195, apêndice n.º 103, 2.ª série, de 23 de Agosto de 2001, a p. 72.
 
 15 de Outubro de 2001. - O Coordenador, Manuel Fontes Orvalho.

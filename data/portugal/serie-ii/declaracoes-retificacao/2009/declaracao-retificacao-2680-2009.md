@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2680/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 168, de 31 de Agosto de 2009, o despacho n.º 19811/2009, rectifica-se que onde se lê «Ana Lúcia Glória Franco» e «Sandra Sofia Gomes Neves Almeida» deve ler-se «Ana Lúcia Glória Franco Santos» e «Sandra Sofia Gomes Neves».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 168, de 31 de Agosto de 2009, o despacho n.º 19811/2009, rectifica-se que onde se lê «[nome]» e «[nome]» deve ler-se «[nome]» e «[nome]».
 
 27 de Outubro de 2009. - A Directora-Geral, Leonor Furtado.
 

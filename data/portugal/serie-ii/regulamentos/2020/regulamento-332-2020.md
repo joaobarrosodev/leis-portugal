@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ A Rede Municipal de Ciência corresponde a uma das linhas estratégicas em desen
 
 A Rede Municipal de Ciência constituir-se-á de três observatórios instalados no concelho e dedicados às três unidades de paisagem principais. Pretende-se promover a literacia científica da população em geral, pela sua aproximação à Ciência e aos cientistas, a divulgação dos trabalhos de pesquisa científica em desenvolvimento na região e dos seus resultados e da promoção de atividades de Ciência Cidadã. Pretende-se ainda cativar projetos de investigação nestas temáticas para o concelho, através da cooperação com unidades I&D e a sua integração em Consórcio Científico, assente em Protocolos a estabelecer com a CMVC.
 
-O Observatório do Litoral Norte - Laboratório Colaborativo para o Conhecimento do Mar de Viana do Castelo, adiante designado por OLN, está localizado na Praia Norte e constitui um equipamento integrado na Divisão de Ambiente e Sustentabilidade do Departamento de Gestão Territorial, Coesão e Sustentabilidade da Câmara Municipal de Viana do Castelo, adiante designada por CMVC, que é responsável pelo seu planeamento, gestão e preservação.
+O Observatório do Litoral Norte - Laboratório Colaborativo para o Conhecimento do Mar de Viana do Castelo, adiante designado por OLN, está localizado na [nome] e constitui um equipamento integrado na Divisão de Ambiente e Sustentabilidade do Departamento de Gestão Territorial, Coesão e Sustentabilidade da Câmara Municipal de Viana do Castelo, adiante designada por CMVC, que é responsável pelo seu planeamento, gestão e preservação.
 
 O OLN pretende constituir-se um espaço de valorização turístico e educativo dos valores naturais e culturais patrimoniais do Mar de Viana do Castelo (ambiente marinho - infralitoral ao intertidal; e de transição - praia e duna), mas também de promoção e aprofundamento do conhecimento científico no domínio científico e/ou temático do Mar. Para além da promoção da literacia do Mar, pretende reforçar o esforço de investigação no concelho de Viana do Castelo e contribuir para a aproximação dos cientistas às comunidades escolares e à população, aspetos essenciais para a promoção da proteção e conservação dos elementos naturais, e culturais classificados. A produção científica que se espera reforçar por via do OLN permitirá a contínua atualização dos conteúdos disponibilizados, dotando esta infraestrutura de um caracter dinâmico.
 
@@ -158,7 +160,7 @@ f) Promover o desenvolvimento de projetos de Ciência Cidadã sobre a temática 
 
 g) Conceber materiais de divulgação, permanente atualizados, no âmbito das suas áreas de ação e disseminar o conhecimento à população;
 
-h) Promover a valorização turística e educativa das áreas classificadas da biodiversidade e da geodiversidade, e arqueossítios da costa atlântica de Viana do Castelo (Porta do Atlântico), bem como sinalizar a existência das duas restantes áreas de valorização do concelho (Porta das Argas e Porta do Neiva).
+h) Promover a valorização turística e educativa das áreas classificadas da biodiversidade e da geodiversidade, e arqueossítios da costa atlântica de Viana do Castelo (Porta do Atlântico), bem como sinalizar a existência das duas restantes áreas de valorização do concelho (Porta das [nome]).
 
 Cláusula Quinta
 
@@ -412,17 +414,17 @@ Objeto do contrato
 
 1 - O Município é proprietário e legítimo possuidor dos seguintes bens móveis, instalados no Observatório do Litoral Norte:
 
-a) Microscópio Motorizado Trinocular - AxioIMager M2
+a) [nome] - AxioIMager M2
 
-b) Microscópio Invertido Trinocular - Primovert
+b) [nome] - Primovert
 
-c) Microscópio Estereoscópio - Discovery V8
+c) [nome] - Discovery V8
 
-d) Câmara de Microscopia para Microscópio Invertido - Axiocam 105 color
+d) Câmara de Microscopia para [nome] - Axiocam 105 color
 
 e) Sistema de Aquisição para Microscópio Motorizado - Câmara Digital de Microscopia Axiocam 503 monocromática e Software ZEN
 
-f) Sistema de Aquisição para Microscópio Estereoscópico - Câmara Digital de Microscopia Axiocam 305 color
+f) Sistema de Aquisição para [nome] - Câmara Digital de Microscopia Axiocam 305 color
 
 g) 2 monitores TFT LG LED 24'' FullHD
 

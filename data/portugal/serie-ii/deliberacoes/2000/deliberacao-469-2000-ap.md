@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 469/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 31 de Janeiro de 2000:
 
-Nomeada directora do serviço de imuno-hemoterapia, com efeitos retroactivos a 16 de Agosto de 1999, a Dr.ª Teresa Maria Leal Campos Ferreira.
+Nomeada directora do serviço de imuno-hemoterapia, com efeitos retroactivos a 16 de Agosto de 1999, a Dr.ª [nome].
 
 22 de Fevereiro de 2000. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

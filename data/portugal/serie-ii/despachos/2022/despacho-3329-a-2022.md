@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -198,6 +200,6 @@ Regulamento do Apoio Extraordinário e Excecional ao Setor dos Transportes Públ
 
 7 - Esclarecimentos complementares
 
-7.1 - Os pedidos de informação ou de esclarecimento devem ser dirigidos para o endereço eletrónico: apoiotransportespublicos@fundoambiental.pt.
+7.1 - Os pedidos de informação ou de esclarecimento devem ser dirigidos para o endereço eletrónico: [número].
 
 315124241

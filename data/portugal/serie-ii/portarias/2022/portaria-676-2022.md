@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:200991670:por
 title: Portaria n.º 676/2022
 short_title: null
-summary: Nomeação do 21694, Capitão-de-Fragata Pedro Miguel Cervaens Costa, para o cargo de capitão do Porto da Figueira da
-  Foz
+summary: Nomeação do [número], Capitão-de-Fragata [nome], para o cargo de capitão do Porto da Figueira da Foz
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +90,7 @@ validation:
 
 ###### Artigo único
 
-Ao abrigo do disposto no n.º 4 do artigo 18.º do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, na sua redação atual, manda o Almirante Autoridade Marítima Nacional nomear o 21694 Capitão-de-Fragata Pedro Miguel Cervaens Costa para o cargo de Capitão do Porto da Figueira da Foz, em substituição do 23891 Capitão-de-Fragata João Marco Figueiredo Antunes Severino Lourenço, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Ao abrigo do disposto no n.º 4 do artigo 18.º do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, na sua redação atual, manda o Almirante Autoridade Marítima Nacional nomear o [número] Capitão-de-Fragata [nome] para o cargo de Capitão do Porto da Figueira da Foz, em substituição do [número] Capitão-de-Fragata [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 6-9-2022. - O Almirante Autoridade Marítima Nacional, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

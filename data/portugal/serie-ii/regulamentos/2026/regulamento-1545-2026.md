@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -438,8 +440,8 @@ Plano de estudos do Mestrado em Inovação e Empreendedorismo baseados em Dados 
 | Design Thinking para a inovação baseada em dados/Design Thinking for Data Driven Innovation | CE | Trimestral | 112 | TP: 16 | 4 |
 | Financiamento de novas empresas e estratégias de crescimento/Funding New Ventures and Growth Strategies | CE | Trimestral | 112 | TP: 16 | 4 |
 | Gestão estratégica e Expansão Internacional/Strategic Management and International Expansion | CE | Trimestral | 112 | TP: 16 | 4 |
-| Liderança de equipas e organizações empresariais/Leading Entrepreneurial Teams and Organizations | CE | Trimestral | 112 | TP: 16 | 4 |
-| Roda da Inovação e Criação de Valor/Innovation and Value Creation Wheel | CE | Trimestral | 112 | TP: 16 | 4 |
+| Liderança de equipas e organizações empresariais/[nome] and Organizations | CE | Trimestral | 112 | TP: 16 | 4 |
+| Roda da Inovação e Criação de Valor/Innovation and [nome] | CE | Trimestral | 112 | TP: 16 | 4 |
 | Trabalho de Projeto Final/Final Work Project | CE | Semestral | 840 | OT: 28 | 30 |
 
 Legenda: TP: ensino teórico-prático; S: Seminário; OT: orientação tutorial
@@ -560,7 +562,7 @@ Plano de estudos do Mestrado em Marketing Analítico (Marketing Analytics)
 | Novos Horizontes/New Horizons | G | Outro | 84 | S: 12 | 3 |
 | Crescimento Estratégico em Marketing/Strategic Growth in Marketing | M | Trimestral | 112 | TP: 16 | 4 |
 | Estratégias orientadas por dados baseadas em análises de marketing avançadas/Data-Driven Based on Advanced Marketing Analytics | M | Trimestral | 112 | TP: 16 | 4 |
-| Insights do consumidor e Neuromarketing para a inovação/Consumer Insights and Neuromarketing for Innovation | M | Trimestral | 112 | TP: 16 | 4 |
+| [nome] do consumidor e Neuromarketing para a inovação/[nome] and Neuromarketing for Innovation | M | Trimestral | 112 | TP: 16 | 4 |
 | Marketing Digital e Análise de Redes Sociais/Digital Marketing and Social Media Analytics | M | Trimestral | 112 | TP: 16 | 4 |
 | Métricas de marca e análise de marketing/Brand metrics and marketing analytics | M | Trimestral | 112 | TP: 16 | 4 |
 | Tecnologias Emergentes e Inteligência Artificial/Emerging Technologies and Artificial Intelligence | SIT | Trimestral | 112 | TP: 16 | 4 |
@@ -611,7 +613,7 @@ Legenda: TP: ensino teórico-prático; S: Seminário; OT: orientação tutorial
 
 G
 
-Mestrado em Cidades Inteligentes e Analítica Urbana (Smart Cities and Urban Analytics)
+Mestrado em Cidades Inteligentes e Analítica Urbana (Smart Cities and [nome])
 
 Condições Específicas de Acesso
 
@@ -632,7 +634,7 @@ Quadro 1
 
 Quadro 2
 
-Plano de estudos do Mestrado em Cidades Inteligentes e Analítica Urbana (Smart Cities and Urban Analytics)
+Plano de estudos do Mestrado em Cidades Inteligentes e Analítica Urbana (Smart Cities and [nome])
 
 (Unidades curriculares obrigatórias)
 
@@ -643,10 +645,10 @@ Plano de estudos do Mestrado em Cidades Inteligentes e Analítica Urbana (Smart 
 | Novos Horizontes/New Horizons | CS | Outro | 84 | S: 12 | 3 |
 | Cidades e Territórios Inteligentes/Smart Cities and Territories | TSI | Trimestral | 112 | TP: 16 | 4 |
 | Governação de Dados/Data Governance | TSI | Trimestral | 112 | TP: 16 | 4 |
-| Planeamento Urbano/Urban Planning | UP | Trimestral | 112 | TP: 16 | 4 |
+| Planeamento Urbano/[nome] | UP | Trimestral | 112 | TP: 16 | 4 |
 | Sustentabilidade/Sustainability | UP | Trimestral | 112 | TP: 16 | 4 |
 | Transformação Digital/Digital Transformation | TSI | Trimestral | 112 | TP: 16 | 4 |
-| Urban Analytics | TSI | Trimestral | 112 | TP: 16 | 4 |
+| [nome] | TSI | Trimestral | 112 | TP: 16 | 4 |
 | Trabalho de Projeto Final/Final Work Project | TSI | Semestral | 840 | OT: 28 | 30 |
 
 Legenda: TP: ensino teórico-prático; S: Seminário; OT: orientação tutorial

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,19 +160,19 @@ Presidente: Prof. Doutor José Esteves Pereira, Vice-Reitor da Universidade Nova
 
 Vogais:
 
-Doutor François Madurell, Professor Catedrático da Universidade de Paris-Sorbonne (Paris IV);
+Doutor [nome], Professor Catedrático da Universidade de Paris-Sorbonne (Paris IV);
 
-Doutor Emílio Casares Rodicio, Professor Catedrático da Universidade de Complutense de Madrid;
+Doutor [nome], Professor Catedrático da Universidade de Complutense de Madrid;
 
-Doutor António Martín Moreno, Professor Catedrático da Universidade de Granada;
+Doutor [nome], Professor Catedrático da Universidade de Granada;
 
-Doutor Gerhard Otto Doderer, Professor Catedrático jubilado da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
+Doutor [nome], Professor Catedrático jubilado da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
 
-Doutor João Pedro de Oliveira, Professor Catedrático da Universidade de Aveiro;
+Doutor [nome], Professor Catedrático da Universidade de Aveiro;
 
-Doutora Salwa El-Shawan Castelo-Branco, Professora Catedrática da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
+Doutora [nome], Professora Catedrática da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
 
-Doutor Mário António Vieira de Carvalho, Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
+Doutor [nome], Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 
 V - Avaliação das candidaturas:
 

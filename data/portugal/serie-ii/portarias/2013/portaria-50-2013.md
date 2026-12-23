@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2856066:por
 title: Portaria n.º 50/2013
 short_title: null
-summary: Passagem à situação de reforma do COR ENGAER RES-QPfe 014111-K, António Francisco Costa Ramalho
+summary: Passagem à situação de reforma do COR ENGAER RES-QPfe [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,12 +92,12 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de Oficiais ENGAER
 
-COR ENGAER RES-QPfe 014111-K António Francisco Costa Ramalho - MOB
+COR ENGAER RES-QPfe [número] [nome] - MOB
 
 Conta esta situação desde 22 de janeiro de 2013.
 
 Transita para o ARQC desde a mesma data.
 
-22 de janeiro de 2013. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, José Alberto Fangueiro da Mata, MGEN/PILAV.
+22 de janeiro de 2013. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, [nome], MGEN/PILAV.
 
 206696339

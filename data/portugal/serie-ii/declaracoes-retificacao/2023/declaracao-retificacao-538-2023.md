@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Considerando que o [Edital n.º 1011/2023](https://diariodarepublica.pt/dr/detal
 
 Assim, no n.º v, na composição do júri, onde se lê:
 
-«Doutor Paulo Jorge Tente da Rocha Santos Osório, Professor Catedrático, Faculdade de Artes e Letras, Universidade da Beira Interior;»
+«Doutor [nome], Professor Catedrático, Faculdade de Artes e Letras, Universidade da Beira Interior;»
 
 deve ler-se:
 
-«Doutor Paulo José Tente da Rocha Santos Osório, Professor Catedrático, Faculdade de Artes e Letras, Universidade da Beira Interior;»
+«Doutor [nome], Professor Catedrático, Faculdade de Artes e Letras, Universidade da Beira Interior;»
 
 21 de junho de 2023. - O Diretor, Prof. Doutor Luís Baptista.
 

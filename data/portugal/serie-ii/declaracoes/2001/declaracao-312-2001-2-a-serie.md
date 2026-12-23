@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 312/2001 (2.ª série)
 
-Declaração n.º 312/2001 (2.ª série). - Fernanda Maria da Silva Montoito Costa - convertida a nomeação em comissão de serviço em definitiva, nos termos do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), na categoria de operadora de reprografia.
+Declaração n.º 312/2001 (2.ª série). - [nome] - convertida a nomeação em comissão de serviço em definitiva, nos termos do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), na categoria de operadora de reprografia.
 
 1 de Outubro de 2001. - A Chefe de Repartição de Pessoal e Expediente, Maria Manuela Azevedo.

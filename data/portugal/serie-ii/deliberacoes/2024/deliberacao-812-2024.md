@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:869769412:por
 title: Deliberação n.º 812/2024
 short_title: null
-summary: Designação da licenciada Paula Cristina Barros e Sousa Garcia no cargo de chefe de divisão de Gestão Financeira e
-  Patrimonial.
+summary: Designação da licenciada [nome] no cargo de chefe de divisão de Gestão Financeira e Patrimonial.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +92,9 @@ Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei
 
 Considerando que o cargo de Chefe de Divisão de Gestão Financeira e Patrimonial ficou vago a partir do dia 16 de março de 2024 e atenta a importância das competências que lhe estão cometidas, torna-se necessário proceder à designação de Chefe de Divisão, em regime de substituição, no referido cargo, de forma a assegurar o funcionamento eficiente daquela unidade orgânica;
 
-Considerando que a licenciada Paula Cristina Barros e Sousa Garcia possui mais de quatro anos de experiência profissional em carreira para cujo provimento é exigível uma licenciatura, é reconhecidamente dotada de competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular deste cargo, conforme resulta da nota curricular em anexo, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., na sua reunião de 29 de fevereiro de 2024, deliberou:
+Considerando que a licenciada [nome] possui mais de quatro anos de experiência profissional em carreira para cujo provimento é exigível uma licenciatura, é reconhecidamente dotada de competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular deste cargo, conforme resulta da nota curricular em anexo, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., na sua reunião de 29 de fevereiro de 2024, deliberou:
 
-1 - Designar a licenciada Paula Cristina Barros e Sousa Garcia, técnica superior da Secretaria-Geral da Presidência do Conselho de Ministros, para exercer, em regime de substituição, o cargo de Chefe de Divisão de Gestão Financeira e Patrimonial.
+1 - Designar a licenciada [nome], técnica superior da Secretaria-Geral da Presidência do Conselho de Ministros, para exercer, em regime de substituição, o cargo de Chefe de Divisão de Gestão Financeira e Patrimonial.
 
 2 - A presente designação produz efeitos a 1 de abril de 2024.
 
@@ -101,64 +102,6 @@ Considerando que a licenciada Paula Cristina Barros e Sousa Garcia possui mais d
 
 Nota curricular
 
-Dados biográficos:
-
-Nome: Paula Cristina Barros e Sousa Garcia;
-
-Data de nascimento: [data].
-
-Habilitações académicas:
-
-Frequência do Mestrado em Administração Pública, pelo Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa;
-
-Pós-graduação em Contabilidade e Gestão Pública, pelo Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa;
-
-Licenciatura em Gestão, pela Universidade Lusíada.
-
-Percurso profissional:
-
-De 1 de julho de 2018 a 31 de março de 2024 exerceu as funções de consultora na Unidade de Apoio à Direção, do Centro de Gestão da Rede Informática do Governo - CEGER;
-
-De 1 de outubro de 2014 a 30 de junho de 2018 exerceu as funções de técnica superior na Unidade Ministerial de Compras, da Direção de Serviços de Património e Aquisições, da Secretaria-Geral da Presidência do Conselho de Ministros;
-
-De 1 de abril de 2010 a 30 de setembro de 2014 exerceu as funções de técnica superior na Direção de Serviços Financeiros e de Contabilidade, da Secretaria-Geral da Presidência do Conselho de Ministros;
-
-De 1 de dezembro de 2008 a 31 de março de 2010 exerceu as funções de técnica superior na Divisão de Recursos Humanos e Financeiros, da Direção de Serviços de Gestão de Recursos, da Direção-Geral do Tesouro e Finanças;
-
-De 1 de fevereiro de 2008 a 30 de novembro de 2008 exerceu as funções de técnica superior de 1.ª classe e de coordenação no serviço de Recursos Humanos e Expediente, da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa;
-
-De 1 de junho de 2007 a 31 de janeiro de 2008 exerceu as funções de técnica superior de 1.ª classe no Departamento de Gestão, do Instituto dos Museus e da Conservação, I. P.;
-
-De 1 de janeiro de 2006 a 31 de maio de 2007 exerceu as funções de técnica superior do tesouro no Gabinete de Gestão de Tesouraria, do Departamento da Tesouraria Central do Estado, da Direção-Geral do Tesouro;
-
-De 12 de maio de 2003 a 31 de dezembro de 2005 exerceu as funções de técnica superior do tesouro no Gabinete de Auditoria Interna, da Direção-Geral do Tesouro;
-
-De 15 de abril de 2002 a 11 de maio de 2003 exerceu as funções de técnica superior estagiária no Gabinete Técnico de Gestão, da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa;
-
-De 1 de maio de 1999 a 14 de abril de 2002 exerceu as funções de assistente administrativa principal no Contencioso do Serviço de Gestão Financeira, do Hospital de Egas Moniz;
-
-De 1 de janeiro de 1999 a 30 de abril de 1999 exerceu as funções de assistente administrativa principal no Serviço de Gestão Financeira, do Hospital de Egas Moniz;
-
-De 24 de janeiro de 1994 a 31 de dezembro de 1998 exerceu as funções de assistente administrativa principal na Direção do Serviço de Enfermagem, do Hospital de Egas Moniz.
-
-Experiência profissional complementar:
-
-Membro da taskforce de boas práticas de contratação no contexto das tecnologias de informação e comunicação, da AMA - Agência para a Modernização Administrativa, I. P., e da eSPap - Entidade de Serviços Partilhados da Administração Pública, I. P. (CEGER, 2023);
-
-Membro da Rede de Contratação Pública, do Centro de Competências Jurídicas do Estado - JurisAPP (CEGER, desde novembro de 2019);
-
-Membro de júri de concursos de aquisição de bens e serviços e de empreitadas e, de procedimentos concursais de recrutamento de recursos humanos (Secretaria-Geral da Presidência do Conselho de Ministros, 2010 a 2018);
-
-Membro da equipa do projeto ApCandidatura - Apoio à instrução de candidaturas a financiamento (Secretaria-Geral da Presidência do Conselho de Ministros, 2017);
-
-Monitora do estágio de técnica da Direção Nacional de Administração e Finanças, da Secretaria de Estado da Promoção da Igualdade da República Democrática de Timor-Leste (Secretaria-Geral da Presidência do Conselho de Ministros, 2013);
-
-Membro das equipas de projeto para implementação do GeRFiP - Gestão de Recursos Financeiros em modo Partilhado (Secretaria-Geral da Presidência do Conselho de Ministros, 2011-2012 e na Direção-Geral do Tesouro e Finanças, 2009-2010);
-
-Formadora do módulo de Controlo e Auditoria dos cursos de formação para acesso na carreira técnica de fazenda e ingresso na carreira técnica superior do Tesouro (Direção-Geral do Tesouro, 2004);
-
-Membro da Ordem dos Contabilistas Certificados (desde 2002).
-
-Formação profissional nas áreas: orçamental e financeira, gestão e administração, avaliação e planeamento, contratação pública, recursos humanos e informática.
+[…]
 
 317780946

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Ao abrigo da deliberação n.º 9/2013, de 10 de dezembro, do Conselho de Gestão do Instituto Politécnico de Viseu, publicada no Diário da República, 2.ª série, n.º 3, de 4 de janeiro de 2013, e do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, o conselho administrativo da Escola Superior de Saúde de Viseu, reunido em 14 de janeiro de 2013 deliberou:
 
-1) Subdelegar no presidente da Escola, Carlos Manuel Figueiredo Pereira, as competências para autorizar as despesas previstas na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, até ao montante de (euro) 90 000;
+1) Subdelegar no presidente da Escola, [nome], as competências para autorizar as despesas previstas na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, até ao montante de (euro) 90 000;
 
 2) Considerar ratificados todos os atos praticados pelo presidente da Escola, no âmbito dos poderes ora subdelegados desde 14 de janeiro de 2013 até à data de publicação da presente deliberação no Diário da República.
 

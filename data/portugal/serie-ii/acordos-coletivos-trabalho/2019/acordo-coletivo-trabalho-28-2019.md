@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,11 +111,11 @@ Atendendo às especificidades dos serviços que a Área Metropolitana de Lisboa 
 
 Pelo Empregador Público, Área Metropolitana de Lisboa:
 
-Carlos Humberto de Carvalho, na qualidade de Primeiro-Secretário da Comissão Executiva Metropolitana;
+[nome], na qualidade de Primeiro-Secretário da Comissão Executiva Metropolitana;
 
 Pela Associação Sindical, STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas:
 
-Alcides Manuel Pacheco da Rocha Teles e Luísa Catarina Corado Simão, na qualidade de membros da Direção.
+[nome], na qualidade de membros da Direção.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -451,15 +453,15 @@ Pelo Empregador Público:
 
 Pela Área Metropolitana de Lisboa:
 
-Carlos Humberto de Carvalho, na qualidade de Primeiro-Secretário Metropolitano
+[nome], na qualidade de Primeiro-Secretário Metropolitano
 
 Pela Associação Sindical:
 
 Pelo STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas
 
-Alcides Manuel Pacheco da Rocha Teles, na qualidade de membro da Direção e Mandatário e
+[nome], na qualidade de membro da Direção e Mandatário e
 
-Luísa Catarina Corado Simão, na qualidade de membro da Direção e Mandatária.
+[nome], na qualidade de membro da Direção e Mandatária.
 
 Depositado em 19 de novembro de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 168/2018, a fls. 97 do Livro n.º 2.
 

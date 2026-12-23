@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Procedimento concursal para contratação de um/a doutorado equiparado a investi
 
 Por meu despacho de 19 de julho de 2023, torno público que se encontra aberto, pelo prazo de vinte dias úteis a contar da data publicação do presente Aviso, um procedimento concursal de âmbito internacional para a contratação de um/a Doutorado/a equiparado/a Investigador/a Auxiliar, para o cumprimento da missão e do plano estratégico do Centro de Investigação e Intervenção Educativas (CIIE), em especial no âmbito do seu Observatório da Vida nas Escolas (OBVIE/CIIE), através do Financiamento Plurianual das Unidades de I&D (projeto n.º UIDB/00167/2020) que lhe foi atribuído pela Fundação para a Ciência e a Tecnologia, IP (FCT).
 
-Pelo mesmo despacho, nos termos do disposto na alínea v) do artigo 19.º dos Estatutos da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto, homologados pelo [Despacho n.º 5169/2020](https://diariodarepublica.pt/dr/detalhe/despacho/5169-2020-132964816), publicado na 2.ª série do Diário da República, n.º 86, de 4 de maio, e do n.º 4 do artigo 22.º do Regulamento do Pessoal de Investigação, de Ciência e de Tecnologia da Universidade do Porto, aprovado pelo [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), de 22 de maio, conjugados com o dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, alterado pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, deleguei na Professora Doutora Amélia Lopes, Professora Doutora Amélia Lopes a Investigadora Responsável pelo projeto que enquadra e financia a contratação Doutorado/a equiparado/a Investigador/a Auxiliar a competência para presidir ao júri do presente procedimento concursal.
+Pelo mesmo despacho, nos termos do disposto na alínea v) do artigo 19.º dos Estatutos da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto, homologados pelo [Despacho n.º 5169/2020](https://diariodarepublica.pt/dr/detalhe/despacho/5169-2020-132964816), publicado na 2.ª série do Diário da República, n.º 86, de 4 de maio, e do n.º 4 do artigo 22.º do Regulamento do Pessoal de Investigação, de Ciência e de Tecnologia da Universidade do Porto, aprovado pelo [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), de 22 de maio, conjugados com o dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, alterado pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, deleguei na Professora [nome], Professora [nome] a Investigadora Responsável pelo projeto que enquadra e financia a contratação Doutorado/a equiparado/a Investigador/a Auxiliar a competência para presidir ao júri do presente procedimento concursal.
 
 O Aviso integral deste procedimento encontra-se disponível na Bolsa de Emprego Público (BEP), sítio eletrónico em https://euraxess.ec.europa.eu e, no sítio da Faculdade de Psicologia e de Ciências da Educação em https://sigarra.up.pt/fpceup.
 

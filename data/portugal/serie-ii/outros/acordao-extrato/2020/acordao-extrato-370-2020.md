@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,9 +117,9 @@ Sem custas.
 
 Lisboa, 10 de julho de 2020.
 
-A relatora atesta (nos termos do disposto no artigo 15.º-A do [Decreto-Lei n.º 10-A/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053), de 13 de março, aditado pelo artigo 3.º do [Decreto-Lei n.º 20/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356), de 1 de maio) o voto de conformidade ao presente Acórdão dos restantes integrantes da 1.ª Secção Conselheiro Presidente Manuel da Costa Andrade e Conselheiro Teles Pereira.
+A relatora atesta (nos termos do disposto no artigo 15.º-A do [Decreto-Lei n.º 10-A/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053), de 13 de março, aditado pelo artigo 3.º do [Decreto-Lei n.º 20/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356), de 1 de maio) o voto de conformidade ao presente Acórdão dos restantes integrantes da 1.ª Secção Conselheiro Presidente [nome].
 
-Lisboa, 10 de julho de 2020. - Maria de Fátima Mata-Mouros - João Pedro Caupers.
+Lisboa, 10 de julho de 2020. - [nome] - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -71,8 +73,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1292179:por
-  label: "Exonerado Luís Manuel de Oliveira Gama Prazeres pelo desp.20467/2003(2ªSérie).09.10.2003.MOPTH, dr.iis [247] de\
-    \ 24.10.2003\0\0"
+  label: "Exonerado [nome] pelo desp.20467/2003(2ªSérie).09.10.2003.MOPTH, dr.iis [247] de 24.10.2003\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/20467-2003-1292179
   date: '2002-11-05'
 - type: cites
@@ -115,7 +116,7 @@ Assim:
 
 Nos termos das alíneas d) e g) do artigo 199.º da Constituição e ao abrigo do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, o licenciado Luís Manuel de Oliveira Gama Prazeres para o cargo de encarregado de missão do Gabinete do Metro Sul do Tejo, de acordo com o n.º 4 da [Resolução do Conselho de Ministros n.º 66/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/66-2002-301065), de 3 de Abril.
+1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, o licenciado [nome] para o cargo de encarregado de missão do Gabinete do Metro Sul do Tejo, de acordo com o n.º 4 da [Resolução do Conselho de Ministros n.º 66/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/66-2002-301065), de 3 de Abril.
 
 2 - Nos termos do n.º 2 do artigo 17.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, o nomeado mantém o actual estatuto remuneratório e regalias complementares que detém na Metropolitano de Lisboa, E. P., acrescidas de despesas de representação correspondentes a presidente do conselho de administração de empresa pública do grupo C, nível 1.
 
@@ -127,7 +128,7 @@ Nos termos das alíneas d) e g) do artigo 199.º da Constituição e ao abrigo d
 
 ## ANEXO
 
-Nome: Luís Manuel de Oliveira Gama Prazeres.
+Nome: [nome].
 
 Data de nascimento: [data].
 

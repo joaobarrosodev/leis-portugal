@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Edital n.º 1360/2024](https://diariodarepublica.pt/dr/detalhe/edital/1360-2024-886919883) no Diário da República, 2.ª série, n.º 172, de 5 de setembro de 2024, retifica-se que onde se lê:
 
-"Doutora Maria Gabriela Duarte Jorge da Silva, Professora Associada da Faculdade de Farmácia da Universidade de Coimbra."
+"Doutora [nome], Professora Associada da Faculdade de Farmácia da Universidade de Coimbra."
 
 deve ler-se:
 
-"Doutora Gabriela Conceição Duarte Jorge da Silva, professora associada da Faculdade de Farmácia da Universidade de Coimbra."
+"Doutora [nome], professora associada da Faculdade de Farmácia da Universidade de Coimbra."
 
 11 de outubro de 2024. - A Diretora, Prof.ª Doutora Maria Beatriz da Silva Lima.
 

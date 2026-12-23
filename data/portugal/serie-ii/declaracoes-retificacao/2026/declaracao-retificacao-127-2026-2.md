@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,10 +110,10 @@ Onde se lê:
 
 | Nome | Cargo | Data da Exoneração |
 | --- | --- | --- |
-| Célia Maria Anjos de Matos | Dirigente Intermédia de 1.º Grau | 31-07-2024 |
-| António Manuel Pacheco David | Dirigente Intermédio de 1.º Grau | 31-03- 2025 |
-| António Joaquim Salgado dos Santos Costa Ferreira | Dirigente Intermédio de 1.º Grau | 14-06-2025 |
-| Nuno Fernando de Vasconcelos Figueiredo Tavares | Dirigente Intermédio de 1.º Grau | 14/07/2025 |
+| [nome] | Dirigente Intermédia de 1.º Grau | 31-07-2024 |
+| [nome] | Dirigente Intermédio de 1.º Grau | 31-03- 2025 |
+| [nome] | Dirigente Intermédio de 1.º Grau | 14-06-2025 |
+| [nome] | Dirigente Intermédio de 1.º Grau | 14/07/2025 |
 
 deve ler-se:
 
@@ -119,21 +121,21 @@ deve ler-se:
 
 | Nome | Cargo | Data da Exoneração |
 | --- | --- | --- |
-| Célia Maria Anjos de Matos | Dirigente Intermédia de 1.º Grau | 31-07-2024 |
-| António Manuel Pacheco David | Dirigente Intermédio de 1.º Grau | 31-03- 2025 |
-| António Joaquim Salgado dos Santos Costa Ferreira | Dirigente Intermédio de 1.º Grau | 14-06-2025 |
+| [nome] | Dirigente Intermédia de 1.º Grau | 31-07-2024 |
+| [nome] | Dirigente Intermédio de 1.º Grau | 31-03- 2025 |
+| [nome] | Dirigente Intermédio de 1.º Grau | 14-06-2025 |
 
 2 - Retifica-se, ainda, o teor do n.º 5, na secção «Consolidação na Categoria», onde se lê:
 
 | Nome | Carreira/Categoria | Posição/Escalão Nível/Índice | Data da consolidação |
 | --- | --- | --- | --- |
-| Ana Cristina Pôla Santos de Oliveira | Técnica Superior | 3.ª/20 | 01/08/2025 |
+| [nome] | Técnica Superior | 3.ª/20 | 01/08/2025 |
 
 deve ler-se:
 
 | Nome | Carreira/Categoria | Posição/Escalão Nível/Índice | Data da consolidação |
 | --- | --- | --- | --- |
-| Ana Cristina Pôla Santos de Oliveira | Técnica Superior | Entre a 1.ª e a 2.ª/20 | 01/08/2025 |
+| [nome] | Técnica Superior | Entre a 1.ª e a 2.ª/20 | 01/08/2025 |
 
 28 de janeiro de 2026. - A Vice-Presidente do Conselho Diretivo, Maria da Purificação Cavaleiro Afonso Pais.
 

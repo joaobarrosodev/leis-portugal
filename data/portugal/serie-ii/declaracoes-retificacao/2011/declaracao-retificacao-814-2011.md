@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 814/2011
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 65, de 1 de Abril de 2011, a p. 15372, o despacho (extracto) n.º 5720/2011, rectifica-se que onde se lê «2.º vogal suplente - Dr.ª Alice de Jesus Chaves Melo, assistente graduada de saúde pública» deve ler-se «2.º vogal suplente - Dr.ª Alice de Jesus Chaves de Melo, assistente de saúde pública».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 65, de 1 de Abril de 2011, a p. [número], o despacho (extracto) n.º 5720/2011, rectifica-se que onde se lê «2.º vogal suplente - Dr.ª [nome], assistente graduada de saúde pública» deve ler-se «2.º vogal suplente - Dr.ª [nome], assistente de saúde pública».
 
 20 de Abril de 2011. - O Director-Geral, Francisco George.
 

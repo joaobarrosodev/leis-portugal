@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -306,6 +308,6 @@ No decurso do prazo previsto no Artigo 2.º, o disposto no presente Regulamento 
 
 2 - As disposições relativas a pagamento fracionado a clientes finais e a comercializadores produzem efeitos desde o dia 13 de março.
 
-7 de abril de 2020. - O Conselho de Administração: Maria Cristina Portugal - Mariana Pereira - Pedro Verdelho.
+7 de abril de 2020. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 313176102

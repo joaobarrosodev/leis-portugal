@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 268/2008
 
-Declara-se que fica sem efeito a inclusão de Laura Oliveira Reis Silva, professora da Escola Secundária 3.º ciclo do ensino básico de Ourém, no Diário da República, n.º 235, de 6 de Dezembro de 2007 (aviso n.º 23 677/2007, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professora da Escola Secundária 3.º ciclo do ensino básico de Ourém, no Diário da República, n.º 235, de 6 de Dezembro de 2007 (aviso n.º 23 677/2007, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 30 de Julho de 2008. - O Presidente do Conselho Directivo, Francisco Bandeira.

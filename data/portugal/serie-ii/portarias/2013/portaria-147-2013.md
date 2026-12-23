@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 A igreja matriz de Freiria, da invocação de São Lucas, foi fundada em finais do século XV ou inícios do século XVI, apresentando vestígios arquitetónicos manuelinos, de que é exemplo o elegante portal lateral em arco polilobado. A estrutura foi reformada e ampliada no século XVII, datando desta campanha a fachada principal chã, de linhas maneiristas.
 
-A simplicidade do exterior contrasta com o importantíssimo conjunto de património integrado do interior, onde se inclui uma pia batismal manuelina, diversos painéis de azulejos policromos, talha dourada barroca, um raro núcleo escultórico em madeira e marfim, com imagens dos séculos XVII e XVIII, e um notável acervo pictórico composto por tábuas quinhentistas e seiscentistas, algumas destas atribuídas a Bento Coelho da Silveira e à oficina de Cristóvão de Figueiredo.
+A simplicidade do exterior contrasta com o importantíssimo conjunto de património integrado do interior, onde se inclui uma pia batismal manuelina, diversos painéis de azulejos policromos, talha dourada barroca, um raro núcleo escultórico em madeira e marfim, com imagens dos séculos XVII e XVIII, e um notável acervo pictórico composto por tábuas quinhentistas e seiscentistas, algumas destas atribuídas a [nome] e à oficina de [nome].
 
 A classificação da Igreja de São Lucas, matriz de Freiria, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico e religioso, ao seu valor estético e material intrínseco e à sua conceção arquitetónica e urbanística.
 

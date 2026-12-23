@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,4 +114,4 @@ Os índices a considerar nas apólices com início ou vencimento no 4.º trimest
 
 (Base 100: 1.º trimestre 1987.)
 
-30 de Julho de 2001. - O Conselho Directivo: Rodrigo Lucena - J. Santos Batista, vogais.
+30 de Julho de 2001. - O Conselho Directivo: [nome] - J. Santos Batista, vogais.

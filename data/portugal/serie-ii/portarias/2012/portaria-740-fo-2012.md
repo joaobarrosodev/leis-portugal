@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,9 +108,9 @@ validation:
 
 # Portaria n.º 740-FO/2012
 
-O Estádio 1.º de Maio, inaugurado em 1950, foi projetado pelo arquiteto João Simões, e a sua construção foi dirigida pelo engenheiro Travassos Valdez. Salienta-se pelo seu intrínseco valor arquitetónico e carácter simbólico, cujo significado é fundamental para uma leitura mais abrangente do contexto histórico-político do Estado Novo.
+O Estádio 1.º de Maio, inaugurado em 1950, foi projetado pelo arquiteto [nome], e a sua construção foi dirigida pelo engenheiro [nome]. Salienta-se pelo seu intrínseco valor arquitetónico e carácter simbólico, cujo significado é fundamental para uma leitura mais abrangente do contexto histórico-político do Estado Novo.
 
-Tem planta simétrica, numa estrutura em granito e betão armado, com bancadas descobertas em torno do campo central envolvido por pista de atletismo. Nas partes laterais da entrada tem dois painéis de bronze, em alto-relevo, atribuídos ao Mestre Barata Feyo. Em volta do edifício existem diversas entradas com portões de ferro gradeados e decorados com figurações de temática desportiva. Destaca-se a porta da tribuna, onde sobressai a notável moldura em cantaria de granito com folhas de louro em relevo.
+Tem planta simétrica, numa estrutura em granito e betão armado, com bancadas descobertas em torno do campo central envolvido por pista de atletismo. Nas partes laterais da entrada tem dois painéis de bronze, em alto-relevo, atribuídos ao Mestre [nome]. Em volta do edifício existem diversas entradas com portões de ferro gradeados e decorados com figurações de temática desportiva. Destaca-se a porta da tribuna, onde sobressai a notável moldura em cantaria de granito com folhas de louro em relevo.
 
 A classificação do Estádio 1.º de Maio reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao seu interesse como testemunho simbólico, ao valor estético e técnico que lhe é intrínseco, à sua conceção arquitetónica, ao que nela se reflete do ponto de vista da memória coletiva.
 

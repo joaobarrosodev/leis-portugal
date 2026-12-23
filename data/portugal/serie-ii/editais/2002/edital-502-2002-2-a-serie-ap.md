@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Edital n.º 502/2002 (2.ª série) - AP. - Benefícios transferidos para pessoas
 
 Beneficiário ... Montante transferido ... Data de deliberação/despacho*
 
-António Lourenço ... 104,75 ... 2001-11-20
+[nome] ... 104,75 ... 2001-11-20
 
 Associação Académica de Coimbra ... 204,77 ... 2002-3-5
 
@@ -106,7 +108,7 @@ Comissão do Carro da Queima 2002 - ISEC ... 50,00 ... 2002-3-5
 
 Delegação Escolar do Concelho de Proença-a-Nova ... 10 823,92 ... 2001-10-16
 
-Escola E. B. 2, 3/S Pedro da Fonseca de Proença-a-Nova ... 1 246,99 ... 2002-1-22
+Escola E. B. 2, 3/S [nome] ... 1 246,99 ... 2002-1-22
 
 Fundação da Criança ... 3 491,59 ... 2001-11-20
 

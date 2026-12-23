@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,9 +186,9 @@ Na sede da Junta de Freguesia, no seu horário de funcionamento;
 
 Nas Sessões de Esclarecimento relativas ao Orçamento Participativo;
 
-Via correio eletrónico para geral@jflaranjeirofeijo.pt ou feijo@jflaranjeirofeijo.pt; ou
+Via correio eletrónico para geral@jflaranjeirofeijo.pt ou [número]; ou
 
-Através de correio postal, dirigido à Junta de Freguesia de Laranjeiro e Feijó, para Terreiro João de Barros, 22 C, 2810-232 Almada ou para a Rua da Alembrança, 25 B, 2810-068 Almada, (contando para o cumprimento do prazo de entrega a data do carimbo de correio).
+Através de correio postal, dirigido à Junta de Freguesia de Laranjeiro e Feijó, para Terreiro [nome], 22 C, 2810-232 Almada ou para a Rua da Alembrança, 25 B, 2810-068 Almada, (contando para o cumprimento do prazo de entrega a data do carimbo de correio).
 
 Cláusula 7.ª
 
@@ -226,9 +228,9 @@ Reclamação da lista provisória de projetos a votação
 
 Na sede da Junta de Freguesia, entre as 9h00 e as 17h00;
 
-Via correio eletrónico para geral@jflaranjeirofeijo.pt ou feijo@jflaranjeirofeijo.pt;
+Via correio eletrónico para geral@jflaranjeirofeijo.pt ou [número];
 
-Através de correio postal, dirigido à Junta de Freguesia do Laranjeiro e Feijó, para Terreiro João de Barros, 22 C, 2810-232 Almada ou para Rua da Alembrança, 25B, 2810-068 Almada (computando para o cumprimento do prazo de entrega a data do carimbo de correio).
+Através de correio postal, dirigido à Junta de Freguesia do Laranjeiro e Feijó, para Terreiro [nome], 22 C, 2810-232 Almada ou para Rua da Alembrança, 25B, 2810-068 Almada (computando para o cumprimento do prazo de entrega a data do carimbo de correio).
 
 3 - Após a ponderação das reclamações apresentadas, é aprovada, por proposta fundamentada da Junta de Freguesia, a lista final das propostas admitidas e excluídas, estando essa lista sujeita a homologação da Comissão de Acompanhamento.
 

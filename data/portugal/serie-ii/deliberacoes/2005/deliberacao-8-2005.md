@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 8/2005. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 22 de Novembro de 2004:
 
-Dr.ª Maria Clara Alves Ambrósio, juíza, a exercer funções no Tribunal Administrativo e Fiscal de Braga como juíza administrativa - transferida, por permuta, para idêntico lugar do Tribunal Administrativo e Fiscal do Porto.
+Dr.ª [nome], juíza, a exercer funções no Tribunal Administrativo e Fiscal de Braga como juíza administrativa - transferida, por permuta, para idêntico lugar do Tribunal Administrativo e Fiscal do Porto.
 
-Dr. Nuno Maria e Sousa Coutinho, juiz, a exercer funções no Tribunal Administrativo e Fiscal do Porto como juiz administrativo - transferido, por permuta, para idêntico lugar do Tribunal Administrativo e Fiscal de Braga.
+Dr. [nome], juiz, a exercer funções no Tribunal Administrativo e Fiscal do Porto como juiz administrativo - transferido, por permuta, para idêntico lugar do Tribunal Administrativo e Fiscal de Braga.
 
 (Posse: imediata.)
 

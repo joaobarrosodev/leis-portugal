@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 641/2001 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 22 de Fevereiro de 2001:
 
-Maria Isabel de Albuquerque Moura Relvas Basto Pereira Forjaz, técnica superior de 2.ª classe do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, promovida, precedendo concurso, à categoria de técnica superior de 1.ª classe, área de contencioso, da carreira técnica superior de regime geral do mesmo quadro, considerando-se exonerada do cargo anterior, com efeitos à data de início de funções.
+[nome], técnica superior de 2.ª classe do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, promovida, precedendo concurso, à categoria de técnica superior de 1.ª classe, área de contencioso, da carreira técnica superior de regime geral do mesmo quadro, considerando-se exonerada do cargo anterior, com efeitos à data de início de funções.
 
 28 de Fevereiro de 2001. - A Presidente, Maria da Luz Vaz Patto.

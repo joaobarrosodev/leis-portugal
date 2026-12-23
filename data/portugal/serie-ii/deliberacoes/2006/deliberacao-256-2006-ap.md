@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 256/2006 - AP. - Por deliberação do conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde de 9 de Janeiro de 2006:
 
-Carla Márcia Freitas Ferreira Costa - nomeada, precedendo concurso interno de acesso limitado, para a categoria de técnico profissional de 1.ª classe, da carreira de pessoal técnico-profissional de secretariado de serviços de saúde, do quadro de pessoal deste Centro Hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso interno de acesso limitado, para a categoria de técnico profissional de 1.ª classe, da carreira de pessoal técnico-profissional de secretariado de serviços de saúde, do quadro de pessoal deste Centro Hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 18 de Janeiro de 2006. - O Vogal Executivo do Conselho de Administração, António Paraíso de Almeida Machado.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:903908142:por
 title: Declaração de Retificação n.º 47/2025/2
 short_title: null
-summary: Retifica o Despacho n.º 328/2025, de 8 de janeiro, que designa Paulo Jorge Batista Ramos como técnico especialista
-  no Gabinete do Secretário de Estado Adjunto da Presidência.
+summary: Retifica o Despacho n.º 328/2025, de 8 de janeiro, que designa [nome] como técnico especialista no Gabinete do Secretário
+  de Estado Adjunto da Presidência.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

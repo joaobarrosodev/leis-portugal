@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 940/2004 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 4 de Março de 2004, ratificada pelo conselho de administração da Administração Regional de Saúde do Centro em 7 de Abril de 2004 (não carece de fiscalização prévia do Tribunal de Contas):
 
-Alda Cristina Simões Filipe Adrião, auxiliar de acção médica - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com este Centro Hospitalar de 8 de Março a 7 de Junho de 2004.
+[nome], auxiliar de acção médica - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com este Centro Hospitalar de 8 de Março a 7 de Junho de 2004.
 
 27 de Abril de 2004. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

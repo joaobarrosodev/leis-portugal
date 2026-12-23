@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,13 +123,13 @@ Em face desse regime legal e de acordo com o previsto na [Lei n.º 59/2008](http
 
 Pela Entidade Empregadora Pública
 
-Rogério Valente Breia, Presidente da Junta de Freguesia da União das Freguesias de Póvoa de Santo Adrião e Olival Basto;
+[nome], Presidente da Junta de Freguesia da União das Freguesias de Póvoa de Santo Adrião e Olival Basto;
 
 Pelas Associações Sindicais
 
-Alexandra Margarida Rebeca Vital e João Carlos Quintino Samina Coelho, em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional;
+[nome], em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional;
 
-Jorge Nobre dos Santos e José Joaquim Abraão, em representação da FESAPE - Federação Sindical da Administração Pública e de Entidades com Fins Públicos, SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Lucrativos, SPZN - Sindicato dos Professores Zona Norte, SPZC - Sindicato dos Professores Zona Centro, SNEET - Sindicato Nacional dos Engenheiros, Engenheiros Técnicos e Arquitectos, SOJ - Sindicato dos Oficiais de Justiça, SETAA - Sindicato da Agricultura, Alimentação e Florestas, SINAPE - Sindicato Nacional dos Profissionais da Educação, STAAE Zona Centro - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Centro, STAAE Zona Sul e RA - Sindicato dos Técnicos Administrativos e Auxiliares de Educação da Zonal Sul e Regiões Autónomas, STAAE Zona Norte - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Norte, SDPA - Sindicato Democrático dos Professores dos Açores, SINDITE - Sindicato dos Técnicos Superiores de Diagnóstico e Terapêutica, SINDEP - Sindicato Nacional e Democrático dos Professores.
+[nome], em representação da FESAPE - Federação Sindical da Administração Pública e de Entidades com Fins Públicos, SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Lucrativos, SPZN - Sindicato dos Professores Zona Norte, SPZC - Sindicato dos Professores Zona Centro, SNEET - Sindicato Nacional dos Engenheiros, Engenheiros Técnicos e Arquitectos, SOJ - Sindicato dos Oficiais de Justiça, SETAA - Sindicato da Agricultura, Alimentação e Florestas, SINAPE - Sindicato Nacional dos Profissionais da Educação, STAAE Zona Centro - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Centro, STAAE Zona Sul e RA - Sindicato dos Técnicos Administrativos e Auxiliares de Educação da Zonal Sul e Regiões Autónomas, STAAE Zona Norte - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Norte, SDPA - Sindicato Democrático dos Professores dos Açores, SINDITE - Sindicato dos Técnicos Superiores de Diagnóstico e Terapêutica, SINDEP - Sindicato Nacional e Democrático dos Professores.
 
 doravante designadas partes, quando referidas conjuntamente.
 
@@ -515,17 +517,17 @@ Póvoa de Santo Adrião, 31 de março de 2014.
 
 Pelo Empregador Público:
 
-Rogério Valente Breia, Presidente da Junta de Freguesia da União das Freguesias de Póvoa de Santo Adrião e Olival Basto.
+[nome], Presidente da Junta de Freguesia da União das Freguesias de Póvoa de Santo Adrião e Olival Basto.
 
 Pelas Associações Sindicais:
 
-Alexandra Margarida Rebeca Vital, na qualidade de mandatária, em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional.
+[nome], na qualidade de mandatária, em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional.
 
-João Carlos Quintino Samina Coelho, na qualidade de mandatário, em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional.
+[nome], na qualidade de mandatário, em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional.
 
-Jorge Nobre dos Santos, Secretário-Geral, em representação da FESAPE - Federação Sindical da Administração Pública e de Entidades com Fins Públicos.
+[nome], Secretário-Geral, em representação da FESAPE - Federação Sindical da Administração Pública e de Entidades com Fins Públicos.
 
-José Joaquim Abraão, Vice-Secretário-Geral, em representação da FESAPE - Federação Sindical da Administração Pública e de Entidades com Fins Públicos.
+[nome], Vice-Secretário-Geral, em representação da FESAPE - Federação Sindical da Administração Pública e de Entidades com Fins Públicos.
 
 Depositado em 1 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 357/2015, a fls. 82 do livro n.º 1.
 

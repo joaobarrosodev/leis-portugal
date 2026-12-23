@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ Após homologação por deliberação de 9 de outubro de 2024 do Conselho de Adm
 
 Candidatos aprovados:
 
-Maria Dulce Pinto Pascoalinho: 15,89 valores.
+[nome]: 15,89 valores.
 
-Henrique José Barrelas Rita: 14,37 valores.
+[nome]: 14,37 valores.
 
 Após a publicação do presente aviso no Diário da República, a mencionada liSta é afixada no placard do Serviço de Gestão de Recursos Humanos e disponibilizada na página eletrónica desta entidade empregadora, bem como enviada para o e-mail dos candidatos.
 

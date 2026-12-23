@@ -41,7 +41,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:1134465497:por#art-12'
     detail: É revogado o [Regulamento n.º 551/2025], de 6 de maio de 2025, publicado na 2.ª série do Diário da República,
       n.º 86, de 6 de maio de 2025.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,7 +156,7 @@ e) Apresentem comprovativo de Número de Identificação Bancária (NIB) em nome
 
 ###### Artigo 6.º — Apresentação e Instrução do Pedido
 
-1 - Os pedidos devem ser, sempre que possível, submetidos por via eletrónica através do endereço jfsaopedroangra@gmail.com, podendo ainda, ser entregues presencialmente na sede da Junta de Freguesia ou enviados por correio.
+1 - Os pedidos devem ser, sempre que possível, submetidos por via eletrónica através do endereço [número], podendo ainda, ser entregues presencialmente na sede da Junta de Freguesia ou enviados por correio.
 
 2 - O pedido deve indicar, em concreto, o fim a que se destina, devendo ser acompanhado dos seguintes elementos:
 

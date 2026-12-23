@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 270/2011
 
-Por ter saído com inexactidão o aviso (extracto) n.º 192/2011, publicado no Diário da República, 2.ª série, n.º 2, de 4 de Janeiro de 2011, procede-se à sua rectificação. Assim, onde se lê «Helena Isabel Mendes Godinho - Chefe da Divisão de Licenciamento de Obras Particulares» deve ler-se «Helena Isabel Mendes Godinho - Chefe da Divisão de Ordenamento e Planeamento Urbanístico».
+Por ter saído com inexactidão o aviso (extracto) n.º 192/2011, publicado no Diário da República, 2.ª série, n.º 2, de 4 de Janeiro de 2011, procede-se à sua rectificação. Assim, onde se lê «[nome] - Chefe da Divisão de Licenciamento de Obras Particulares» deve ler-se «[nome] - Chefe da Divisão de Ordenamento e Planeamento Urbanístico».
 
 4 de Janeiro de 2011. - O Presidente da Câmara, Álvaro Manuel Marques Pereira.
 

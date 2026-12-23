@@ -4,7 +4,7 @@ id: pt:dre:2149009:por
 title: Deliberação n.º 158/2011
 short_title: null
 summary: Conversão do contrato administrativo de provimento para contrato de trabalho em funções públicas por tempo indeterminado
-  de Teresa Alexandra Bernardo Oliveira Ramos
+  de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 158/2011
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 24 de Novembro de 2010, foi autorizada a conversão do Contrato Administrativo de Provimento, para Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, de acordo com o estabelecido na Circular Informativa n.º 02/2010 de 24 de Março da ACSS, e nos termos dos artigos 91.º e 109.º, n.º 2 da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, de Teresa Alexandra Bernardo Oliveira Ramos, técnica superior de Saúde - ramo de Laboratório, com efeitos a 01 de Janeiro de 2009. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 24 de Novembro de 2010, foi autorizada a conversão do Contrato Administrativo de Provimento, para Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, de acordo com o estabelecido na Circular Informativa n.º 02/2010 de 24 de Março da ACSS, e nos termos dos artigos 91.º e 109.º, n.º 2 da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, de [nome], técnica superior de Saúde - ramo de Laboratório, com efeitos a 01 de Janeiro de 2009. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 6 de Janeiro de 2011. - A Vogal do Conselho de Administração, Dr.ª Maria da Conceição Chagas Saúde.
 

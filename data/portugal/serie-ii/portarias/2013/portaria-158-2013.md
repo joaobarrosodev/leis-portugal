@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida mencionado, que concluiu o Curso de Mestrado em Aeronáutica Militar, da especialidade de Engenharia de Aeródromos, tenha o posto e ingresse no quadro que lhe vai indicado, desde 12 de dezembro de 2012, nos termos do n.º 1 do artigo 167.º, dos n.os 1 e 2 do artigo 213.º e do n.º 1 do artigo 249.º, do Estatuto dos Militares das Forças Armadas aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto.
 
-Quadro de Oficiais ENGAED Alferes, o:
+Quadro de Oficiais [nome], o:
 
-ALFG ENGAED 134656 D Pedro Miguel Marques Pereira - AFA
+ALFG ENGAED [número] D [nome] - AFA
 
 Conta a antiguidade e os efeitos administrativos desde 1 de outubro de 2011.
 
 Fica na situação de supranumerário, nos termos do n.º 1 do artigo 174.º do Estatuto dos Militares das Forças Armadas.
 
-É colocado na respetiva lista de antiguidade à esquerda do TEN/ENGAED 133764-F Miguel António da Silva Almeida.
+É colocado na respetiva lista de antiguidade à esquerda do TEN/ENGAED [número] [nome].
 
 Mantém a posição remuneratória em que se encontra.
 

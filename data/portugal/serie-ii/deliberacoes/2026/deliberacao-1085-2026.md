@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Delegação de Competências
 
-Nos termos e ao abrigo do disposto nos artigos 44.º e ss. do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua versão atual, e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social - ERC, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega na Doutorada Maria João Santos Ataíde da Silva Taborda, técnica superior da ERC, nomeada em regime de comissão de serviço como Diretora do Departamento de Análise de Media, com possibilidade de subdelegação, os poderes para a prática de todos os atos necessários à instrução dos processos relativos às competências do Departamento de Análise de Media constantes do Regulamento Interno e Orgânico da ERC, assim como os poderes para a execução de todos os atos necessários à instrução das queixas apresentadas relativas a sondagens ou inquéritos de opinião e para a prática de todos os atos e procedimentos relativos ao exercício das competências do Conselho Regulador no âmbito da publicação de sondagens, credenciação de empresas de sondagens, verificação de depósitos e publicação de sondagens e inquéritos de opinião, ficando nesta data revogada a Delegação de Competências aprovada pela [Deliberação n.º 117/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/117-2025-904760175), de 15 de janeiro de 2025, publicada no Diário da República, n.º 17/2025, Série II de 2025-01-24.
+Nos termos e ao abrigo do disposto nos artigos 44.º e ss. do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua versão atual, e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social - ERC, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega na [nome], técnica superior da ERC, nomeada em regime de comissão de serviço como Diretora do Departamento de Análise de Media, com possibilidade de subdelegação, os poderes para a prática de todos os atos necessários à instrução dos processos relativos às competências do Departamento de Análise de Media constantes do Regulamento Interno e Orgânico da ERC, assim como os poderes para a execução de todos os atos necessários à instrução das queixas apresentadas relativas a sondagens ou inquéritos de opinião e para a prática de todos os atos e procedimentos relativos ao exercício das competências do Conselho Regulador no âmbito da publicação de sondagens, credenciação de empresas de sondagens, verificação de depósitos e publicação de sondagens e inquéritos de opinião, ficando nesta data revogada a Delegação de Competências aprovada pela [Deliberação n.º 117/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/117-2025-904760175), de 15 de janeiro de 2025, publicada no Diário da República, n.º 17/2025, Série II de 2025-01-24.
 
 A presente deliberação produz efeitos a partir desta data.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Preâmbulo
 
 O Regime do Contrato de Trabalho em Funções Públicas (doravante abreviadamente denominado "RCTFP", aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho.
 
-Atendendo às especificidades dos serviços que a Freguesia de Mina de Água presta aos seus fregueses e utentes, aos meios disponíveis para a prossecução dos objetivos, e ainda aos interesses legítimos dos trabalhadores, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública entre a Junta de Freguesia de Mina de Água, representada pelo Sr. Presidente, Joaquim Marques da Rocha, e o Ministério das Finanças, representado pelo Senhor Secretário de Estado da Administração Pública, José Leite Martins, e o STAL Sindicato Nacional dos Trabalhadores da Administração Local, neste ato representada por Frederico Nuno Silva Vilas Santos Simões e Ludgero Paulo Nascimento Pintão.
+Atendendo às especificidades dos serviços que a Freguesia de Mina de Água presta aos seus fregueses e utentes, aos meios disponíveis para a prossecução dos objetivos, e ainda aos interesses legítimos dos trabalhadores, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública entre a Junta de Freguesia de Mina de Água, representada pelo Sr. Presidente, [nome], e o Ministério das Finanças, representado pelo Senhor Secretário de Estado da Administração Pública, José Leite Martins, e o STAL Sindicato Nacional dos Trabalhadores da Administração Local, neste ato representada por [nome].
 
 ### Capítulo I — Área, âmbito e vigência
 
@@ -564,13 +566,13 @@ Amadora, 7 de março de 2014.
 
 Pelo Empregador Público:
 
-Joaquim Marques da Rocha, Presidente da Junta de Freguesia de Mina de Água.
+[nome], Presidente da Junta de Freguesia de Mina de Água.
 
 Pela Associação Sindical:
 
-Frederico Nuno Silva Vilas Santos Simões, Membro da Direção Nacional e Mandatário do STAL.
+[nome], Membro da Direção Nacional e Mandatário do STAL.
 
-Ludgero Paulo Nascimento Pintão, Membro da Direção Nacional e Mandatário do STAL.
+[nome], Membro da Direção Nacional e Mandatário do STAL.
 
 Depositado em 4 de outubro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 262/2016, a fl. 40 do livro n.º 2.
 

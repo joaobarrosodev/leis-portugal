@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:206166482:por
 title: Despacho n.º 801/2023
 short_title: null
-summary: Designa Joaquim César Ramos Rodrigues, técnico especialista do Gabinete do Secretário de Estado da Juventude e do
-  Desporto
+summary: Designa [nome], técnico especialista do Gabinete do Secretário de Estado da Juventude e do Desporto
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Despacho n.º 801/2023
 
-1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os 1 e 2 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnico especialista do meu Gabinete o licenciado Joaquim César Ramos Rodrigues, docente do Quadro de Escola, nomeação definitiva, no Agrupamento de Escolas de Canedo, em Santa Maria da Feira.
+1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os 1 e 2 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnico especialista do meu Gabinete o licenciado [nome], docente do Quadro de Escola, nomeação definitiva, no Agrupamento de Escolas [nome], em Santa Maria da Feira.
 
 2 - Para efeitos do disposto na alínea d) do artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, o designado desempenhará funções de técnico especialista na área da atividade física e desporto.
 
@@ -105,30 +106,6 @@ validation:
 
 Nota curricular
 
-I - Dados biográficos:
-
-Nome: Joaquim César Ramos Rodrigues.
-
-Data e Local de nascimento: 15 de abril de 1973, em Mafamude.
-
-II - Habilitações académicas:
-
-Licenciado em Professores de Ensino Básico, 2.º ciclo, variante Educação Física, pela Escola Superior de Educação - Instituto Jean Piaget de Arcozelo.
-
-Titular do Curso de Formação Especializada em Administração Escolar, pelo Instituto de Educação e Trabalho.
-
-III - Percurso profissional:
-
-Professor do Ensino Básico variante Educação Física - 2.º Ciclo Agrupamento de Escolas de Canedo (atual);
-
-Presidente do Conselho Executivo Agrupamento de Escolas de Lourosa (2006-2009);
-
-Vice-Presidente do Conselho Executivo Agrupamento de Escolas de Lourosa (2003-2006).
-
-IV - Outras atividades:
-
-Presidente de Junta da União das Freguesias de Grijó e Sermonde (em regime de não permanência);
-
-Membro da Assembleia Municipal de Vila Nova de Gaia.
+[…]
 
 316049513

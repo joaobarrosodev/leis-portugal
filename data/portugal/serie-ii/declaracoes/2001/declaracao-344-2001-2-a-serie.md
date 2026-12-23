@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 344/2001 (2.ª série)
 
-Declaração n.º 344/2001 (2.ª série). - Por ter sido publicado em duplicado no Diário da República de 10 de Novembro de 2000, declara-se que se dá sem efeito, no despacho n.º 22 805/2000 (2.ª série), a parte que respeita à permuta de Júlia Maria de Jesus Faria com Maria do Carmo dos Santos Carvalho.
+Declaração n.º 344/2001 (2.ª série). - Por ter sido publicado em duplicado no Diário da República de 10 de Novembro de 2000, declara-se que se dá sem efeito, no despacho n.º 22 805/2000 (2.ª série), a parte que respeita à permuta de [nome] com [nome].
 
 12 de Novembro de 2001. - A Directora de Serviços, Helena Almeida.

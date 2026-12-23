@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Declaração n.º 12/2003 (2.ª série) - AP. - A Câmara Municipal de Melgaço torna público que, de acordo com o disposto no artigo 14.º, n.os 2 e 3, da [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, a Assembleia Municipal, na reunião ordinária realizada no dia 26 de Abril de 2003, deliberou, sob proposta do executivo de 4 de Abril de 2003, declarar a utilidade pública da expropriação com carácter de urgência de uma parcela de terreno a seguir referenciada e identificada na planta em anexo.
 
-Parcela n.º 1 com a área de 959 m2 a destacar de um prédio inscrito na matriz rústica sob o artigo 389 e descrito na conservatória do registo predial sob o n.º 00504/071101, situado no lugar de Corujeiras, freguesia da Vila, a confrontar a norte com caminho, a sul com [nome], a nascente com [nome] e outros, e a poente com [nome], Lda., pertencente em compropriedade na proporção de 7/9 a [nome], casado com [nome], residentes na [morada], e na proporção de 2/9 a [nome], casado com [nome], residentes na [morada].
+Parcela n.º 1 com a área de 959 m2 a destacar de um prédio inscrito na matriz rústica sob o artigo [número] e descrito na conservatória do registo predial sob o n.º [número], situado no lugar de Corujeiras, freguesia da Vila, a confrontar a norte com caminho, a sul com [nome], a nascente com [nome] e outros, e a poente com [nome], Lda., pertencente em compropriedade na proporção de 7/9 a [nome], casado com [nome], residentes na [morada], e na proporção de 2/9 a [nome], casado com [nome], residentes na [morada].
 
 A expropriação tem por fim a ampliação do cemitério municipal da vila de Melgaço.
 

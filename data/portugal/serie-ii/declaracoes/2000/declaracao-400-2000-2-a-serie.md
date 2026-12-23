@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 400/2000 (2.ª série). - Por eleição realizada no dia 28 de Novembro de 2000:
 
-Conselheiro Fernando Manuel Azevedo Moreira, juiz da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - reeleito vice-presidente do mesmo Tribunal, nos termos do artigo 18.º do Estatuto dos Tribunais Administrativos e Fiscais.
+Conselheiro [nome], juiz da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - reeleito vice-presidente do mesmo Tribunal, nos termos do artigo 18.º do Estatuto dos Tribunais Administrativos e Fiscais.
 
 29 de Novembro de 2000. - O Presidente, Manuel Fernando dos Santos Serra.

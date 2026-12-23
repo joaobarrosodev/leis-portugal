@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,21 +98,21 @@ Deliberação n.º 2107/2001. - Na sequência da homologação pelo Secretário 
 
 1 - Na Delegação de Leiria:
 
-a) Secção de Processo - coordenador licenciado Fernando Manuel Vieira Carvalho Brites, com efeitos reportados a 7 de Setembro transacto, data do início da respectiva requisição;
+a) Secção de Processo - coordenador licenciado [nome], com efeitos reportados a 7 de Setembro transacto, data do início da respectiva requisição;
 
-b) Núcleo de Enquadramento de Contribuintes Devedores - coordenador licenciado Hélder Pereira Santana.
+b) Núcleo de Enquadramento de Contribuintes Devedores - coordenador licenciado [nome].
 
 2 - Na Delegação de Évora:
 
-a) Núcleo de Inscrição de Contribuintes, Taxas Contributivas, Lojas, Serviços Locais e Tesourarias - coordenadora licenciada Carla Maria Pereira da Silva;
+a) Núcleo de Inscrição de Contribuintes, Taxas Contributivas, Lojas, Serviços Locais e Tesourarias - coordenadora licenciada [nome];
 
-b) Núcleo de Recursos Humanos - coordenadora licenciada Vera Cristina Camejo Margarido.
+b) Núcleo de Recursos Humanos - coordenadora licenciada [nome].
 
 3 - Na Delegação de Aveiro:
 
-a) Direcção Distrital de Apoio e Logística - directora licenciada Maria da Graça Raposeiro Morais, com efeitos a 31 de Maio;
+a) Direcção Distrital de Apoio e Logística - directora licenciada [nome], com efeitos a 31 de Maio;
 
-b) Núcleo de Inscrição de Contribuintes e Taxas Contributivas - coordenadora licenciada Elvira Maria da Silva Fernandes com efeitos a 1 de Outubro.
+b) Núcleo de Inscrição de Contribuintes e Taxas Contributivas - coordenadora licenciada [nome] com efeitos a 1 de Outubro.
 
 4 - Os responsáveis pelas demais estruturas orgânicas serão oportunamente nomeados.
 

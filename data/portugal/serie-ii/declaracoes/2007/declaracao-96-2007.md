@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,4 +115,4 @@ Na reunião de 28 de Março de 2007, o pleno do referido Conselho deliberou as s
 
 5 - (Actual n.º 4.)"
 
-2 de Abril de 2007. - O Presidente, J. O. Cardona Ferreira.
+2 de Abril de 2007. - O Presidente, [nome].

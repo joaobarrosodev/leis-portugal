@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,17 +84,17 @@ validation:
 
 # Portaria n.º 388/2008
 
-Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida mencionados, que concluíram o curso de Bacharelato em Tecnologias Militares Aeronáuticas da especialidade de Técnicos de Operações de Detecção e Conduta de Intercepção, em 28DEZ07, tenham o posto e ingressem no quadro que lhes vai indicado, desde 29DEZ07, nos termos do n.º 1 e 2 do artigo 213º e do n.º 1 do artigo 250º, ambos do EMFAR, aprovado pelo D.L. n.º 236/99, de 25JUN, com as alterações introduzidas pelo D.L. n.º 197-A/2003, de 30AGO.
+Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida mencionados, que concluíram o curso de Bacharelato em Tecnologias Militares Aeronáuticas da especialidade de Técnicos de Operações de [nome], em 28DEZ07, tenham o posto e ingressem no quadro que lhes vai indicado, desde 29DEZ07, nos termos do n.º 1 e 2 do artigo 213º e do n.º 1 do artigo 250º, ambos do EMFAR, aprovado pelo D.L. n.º 236/99, de 25JUN, com as alterações introduzidas pelo D.L. n.º 197-A/2003, de 30AGO.
 
 Quadro de Oficiais TODCI
 
 ALF, o:
 
-1SAR, MELECA 120556-A, José Carlos Gomes Reis, COFA
+1SAR, MELECA [número], [nome], COFA
 
 ALF GRAD TEN, o:
 
-TEN, TOCART 129231-F, Rui Filipe Gomes Rodrigues, COFA
+TEN, TOCART [número], [nome], COFA
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT07.
 

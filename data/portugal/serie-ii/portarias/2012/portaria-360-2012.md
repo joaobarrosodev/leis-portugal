@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1078587:por
 title: Portaria n.º 360/2012
 short_title: null
-summary: Promoção ao posto de MAJ do MAJG NAV 106905-F, Vítor José Lazera Martins
+summary: Promoção ao posto de MAJ do MAJG NAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,16 +98,16 @@ Quadro de Oficiais NAV
 
 MAJOR:
 
-MAJG NAV Q 106905-F Vítor José Lazera Martins BA11
+MAJG NAV Q [número] [nome] BA11
 
-Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do MAJ NAV 050018-G Vasco Nuno Ribeiro dos Santos, verificada em 1 de outubro de 2010.
+Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do MAJ NAV [número] [nome], verificada em 1 de outubro de 2010.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de outubro de 2010.
 
-Fica colocado na respetiva lista de antiguidades à direita do MAJ NAV 096666-F Fernando Manuel Oliveira Lopes Almeida.
+Fica colocado na respetiva lista de antiguidades à direita do MAJ NAV [número] [nome].
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de outubro.
 
-11 de junho de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante Interino, José Manuel Pinheiro Serôdio Fernandes, MGEN/PILAV.
+11 de junho de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante Interino, [nome], MGEN/PILAV.
 
 206298037

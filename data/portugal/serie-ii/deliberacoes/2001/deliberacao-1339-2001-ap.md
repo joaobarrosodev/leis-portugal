@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1339/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 25 de Maio de 2001:
 
-Alcina Jesus Barreira e José Augusto Alves Carvalho, enfermeiros - autorizado o regime de trabalho acrescido de quarenta e duas horas semanais, a partir de 1 de Junho de 2001.
+[nome], enfermeiros - autorizado o regime de trabalho acrescido de quarenta e duas horas semanais, a partir de 1 de Junho de 2001.
 
 8 de Junho de 2001. - O Director, Carlos Luís Figueiroa Gonçalves.

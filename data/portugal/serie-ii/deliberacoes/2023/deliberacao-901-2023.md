@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Desenvolver metodologias de intervenção compreensivas e integradas para trabal
 
 Coordenar e articular com os Centros Distritais e com as restantes entidades parceiras;
 
-Designar como Coordenadora da Equipa de Projeto, a técnica superior, Ester do Rosário Ramos Martins, do mapa de pessoal do ISS, I. P., que detém a competência técnica e aptidão para o exercício destas funções, conforme evidencia a respetiva nota curricular anexa à presente Deliberação, e pela qual auferirá a remuneração equivalente a chefe de setor;
+Designar como Coordenadora da Equipa de Projeto, a técnica superior, [nome], do mapa de pessoal do ISS, I. P., que detém a competência técnica e aptidão para o exercício destas funções, conforme evidencia a respetiva nota curricular anexa à presente Deliberação, e pela qual auferirá a remuneração equivalente a chefe de setor;
 
 A equipa de projeto terá a duração de 12 meses, podendo ser prorrogada se assim se justificar, e integrará técnicos do Departamento de Desenvolvimento Social e do Centro Distrital de Lisboa.
 

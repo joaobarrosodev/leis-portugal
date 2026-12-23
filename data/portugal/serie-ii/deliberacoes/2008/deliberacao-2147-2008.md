@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Nomeação por mérito e excelência
 
 Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 15 de Julho de 2008, proferida por competência própria:
 
-Maria Augusta Duarte Carvalho, assistente administrativa, escalão 1, índice 209, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, foi promovida à categoria de assistente administrativa principal, escalão 1, índice 222, do NSR do mesmo quadro de pessoal, por aplicação do previsto no n.º 2 e alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa, escalão 1, índice 209, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, foi promovida à categoria de assistente administrativa principal, escalão 1, índice 222, do NSR do mesmo quadro de pessoal, por aplicação do previsto no n.º 2 e alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, com produção de efeitos à data da publicação da presente nomeação.
 
 24 de Julho de 2008. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

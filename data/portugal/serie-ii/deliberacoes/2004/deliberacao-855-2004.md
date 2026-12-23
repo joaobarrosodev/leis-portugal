@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ A comissão mista da FMUP e do HSJ, na sequência da deliberação da mesma comi
 
 4 - A lista provisória dos departamentos e serviços hospitalares em que será efectuado ensino, nos termos da alínea b) do n.º 3 do artigo 1.º do [Decreto-Lei n.º 312/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-1984-399665), de 28 de Setembro, revista e actualizada de harmonia com o disposto no n.º 1 da presente deliberação, é republicada, na íntegra, em anexo à presente deliberação.
 
-31 de Maio de 2004. - A Comissão Mista: José Manuel Lopes Teixeira Amarante, presidente do conselho directivo da Faculdade de Medicina da Universidade do Porto - Isabel Maria Amorim Pereira Ramos, directora do Hospital de São João e presidente do conselho científico da Faculdade de Medicina da Universidade do Porto - José Eduardo Eckenroth Guimarães, director clínico do Hospital de São João.
+31 de Maio de 2004. - A Comissão Mista: José Manuel Lopes Teixeira Amarante, presidente do conselho directivo da Faculdade de Medicina da Universidade do Porto - [nome], directora do Hospital de São João e presidente do conselho científico da Faculdade de Medicina da Universidade do Porto - [nome], director clínico do Hospital de São João.
 
 Lista provisória dos departamentos e serviços hospitalares em que será efectuado ensino, nos termos da alínea b) do n.º 3 do artigo 1.º do [Decreto-Lei n.º 312/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-1984-399665), de 28 de Setembro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,17 +145,17 @@ Assim sendo, considerando o disposto no [Decreto-Lei n.º 129/93](https://diario
 
 2 - A Comissão tem a seguinte composição:
 
-. Ricardo Morgado, em representação do gabinete do Secretário de Estado do Ensino Superior, que coordena;
+. [nome], em representação do gabinete do Secretário de Estado do Ensino Superior, que coordena;
 
-. Ana Costa Freitas, em representação do Conselho de Reitores das Universidades Portuguesas;
+. [nome], em representação do Conselho de Reitores das Universidades Portuguesas;
 
-. Fernando Sebastião, em representação do Conselho Coordenador dos Institutos Superiores Politécnicos;
+. [nome], em representação do Conselho Coordenador dos Institutos Superiores Politécnicos;
 
-. António Barros, em representação da Associação Portuguesa do Ensino Superior Privado;
+. [nome], em representação da Associação Portuguesa do Ensino Superior Privado;
 
-. Bruno Caixeiro, em representação da Direção-Geral do Ensino Superior;
+. [nome], em representação da Direção-Geral do Ensino Superior;
 
-. Daniel Martins de Freitas e Daniel Pires Monteiro, em representação do movimento associativo estudantil.
+. [nome], em representação do movimento associativo estudantil.
 
 3 - Compete à Comissão o desenvolvimento de um trabalho de análise ao atual regulamento de atribuição de bolsas de estudo a estudantes do ensino superior, sugerindo alterações que tornem o sistema mais rápido e eficiente.
 

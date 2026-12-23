@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 664/2001 - AP. - Por deliberação do conselho de administração de 16 de Fevereiro de 2001:
 
-Maria João Cartaxo Simões de Carvalho, enfermeira graduada, escalão 3, índice 155, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de horário acrescido - promovida, precedendo concurso, enfermeira especialista (enfermagem de saúde do idoso e geriátrica), escalão 3, índice 175, do quadro do mesmo Subgrupo Hospitalar, mantendo o mesmo regime, com efeitos desde 16 de Fevereiro de 2001, ficando exonerada do anterior lugar desde a mesma data. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada, escalão 3, índice 155, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de horário acrescido - promovida, precedendo concurso, enfermeira especialista (enfermagem de saúde do idoso e geriátrica), escalão 3, índice 175, do quadro do mesmo Subgrupo Hospitalar, mantendo o mesmo regime, com efeitos desde 16 de Fevereiro de 2001, ficando exonerada do anterior lugar desde a mesma data. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 6 de Março de 2001. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

@@ -4,7 +4,7 @@ id: pt:dre:915864876:por
 title: Deliberação n.º 592/2025
 short_title: null
 summary: Delegação de competências do conselho diretivo do Instituto da Segurança Social, I. P., no diretor de Segurança Social
-  do Centro Nacional de Pensões, Miguel Filipe Neves de Sá.
+  do Centro Nacional de Pensões, [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 592/2025
 
-Nos termos do disposto conjugadamente no n.º 1 do artigo 44.º do Código do Procedimento Administrativo (CPA) e no n.º 3 do artigo 20.º dos Estatutos do Instituto da Segurança Social, I. P., (ISS, I. P.), aprovados pela Portaria n.º 135/2012, de 8 de maio, na sua redação atual, o Conselho Diretivo delibera delegar no Diretor de Segurança Social do Centro Nacional de Pensões (CNP), o licenciado Miguel Filipe Neves de Sá, com a faculdade de subdelegação, os poderes necessários para, no âmbito de intervenção deste serviço, praticar os seguintes atos:
+Nos termos do disposto conjugadamente no n.º 1 do artigo 44.º do Código do Procedimento Administrativo (CPA) e no n.º 3 do artigo 20.º dos Estatutos do Instituto da Segurança Social, I. P., (ISS, I. P.), aprovados pela Portaria n.º 135/2012, de 8 de maio, na sua redação atual, o Conselho Diretivo delibera delegar no Diretor de Segurança Social do Centro Nacional de Pensões (CNP), o licenciado [nome], com a faculdade de subdelegação, os poderes necessários para, no âmbito de intervenção deste serviço, praticar os seguintes atos:
 
 1 - Em matéria de gestão em geral, e desde que, precedendo do indispensável e prévio cabimento orçamental, sejam observados os condicionalismos legais, os regulamentos aplicáveis e as orientações técnicas emitidas sobre a matéria:
 

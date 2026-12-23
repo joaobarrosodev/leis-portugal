@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,12 +138,12 @@ v. As normas constantes dos artigos 35.º a 41.º do CPA:
 
 O Conselho Administrativo do Instituto Politécnico de Leiria, reunido em 14 de Maio de 2009, delibera, ao abrigo do artigo 8.º da [Lei n.º 8/90](https://diariodarepublica.pt/dr/detalhe/lei/8-1990-332895), de 20 de Fevereiro conjugado com o n.º 2 do artigo 23.º e com o n.º 1 do artigo 29.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, e bem assim nos termos do n.º 3 do artigo 35.º do CPA:
 
-1 - Autorizar o Presidente do Instituto Politécnico de Leiria, nos termos do n.º 2 do artigo 23.º, do n.º 1 do artigo 29.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho e do n.º 1 do artigo 36.º do CPA, a subdelegar a competência para autorizar despesas e pagamentos, a que se refere o n.º 1 da deliberação de Delegação de Competências n.º 3116/2008 de 13 de Novembro de 2008, publicada na 2.ª série do Diário da República n.º 230 de 26 de Novembro de 2008, no Director da Escola Superior de Educação e Ciências Sociais, Professor Luís Filipe Tomás Barbeiro.
+1 - Autorizar o Presidente do Instituto Politécnico de Leiria, nos termos do n.º 2 do artigo 23.º, do n.º 1 do artigo 29.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho e do n.º 1 do artigo 36.º do CPA, a subdelegar a competência para autorizar despesas e pagamentos, a que se refere o n.º 1 da deliberação de Delegação de Competências n.º 3116/2008 de 13 de Novembro de 2008, publicada na 2.ª série do Diário da República n.º 230 de 26 de Novembro de 2008, no Director da Escola Superior de Educação e Ciências Sociais, Professor [nome].
 
 2 - Autorizar o Presidente do Instituto Politécnico de Leiria a ratificar todos os actos, que no âmbito dos poderes agora delegados, tenham sido entretanto praticados desde a data em que o actual Director tomou posse, i.e., a 14 de Maio de 2009 e até à publicação da presente deliberação no Diário da República.
 
 3 - De acordo com o n.º 1 do artigo 36.º e o n.º 3 do artigo 109.º do CCP a delegação da competência para autorizar a despesa inerente ao contrato a celebrar implica a delegação das demais competências do órgão competente para a decisão de contratar atribuídas pelo referido Código.
 
-14 de Maio de 2009. - O Presidente, Luciano Rodrigues de Almeida. - Os Vice-Presidentes: João Paulo dos Santos Marques - Nuno André Oliveira Mangas Pereira.
+14 de Maio de 2009. - O Presidente, Luciano Rodrigues de Almeida. - Os Vice-Presidentes: [nome] - [nome].
 
 201804634

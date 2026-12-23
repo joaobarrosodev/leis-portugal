@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,16 +93,16 @@ Para os devidos efeitos, observado o disposto nos n.os2, 3, 4, 6 e 7 do artigo 1
 
 Na lista nominativa de transição, em concreto, na tabela referente aos trabalhadores em funções noutro serviço, onde se lê:
 
-| « | Comissão Europeia | Maria Leonor Bettencourt de Santa Clara Gomes Moniz | Técnico Superior | CTFP por tempo indeterminado | DGE |  |
+| « | Comissão Europeia | [nome] | Técnico Superior | CTFP por tempo indeterminado | DGE |  |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | Estrutura de Missão Recuperar Portugal | Rodrigo Manuel Cecília Marujo Gonçalves | Técnico Superior | CTFP por tempo indeterminado | DGE | » |
+|  | Estrutura de Missão Recuperar Portugal | [nome] | Técnico Superior | CTFP por tempo indeterminado | DGE | » |
 
 deve ler-se:
 
-| « | Comissão Europeia | Maria Leonor Bettencourt de Santa Clara Gomes Moniz | Técnico Superior | CTFP por tempo indeterminado | DGE |  |
+| « | Comissão Europeia | [nome] | Técnico Superior | CTFP por tempo indeterminado | DGE |  |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | PlanAPP | Maria Manuela Melhorado Oliveira Fernandes | Técnico Superior | CTFP por tempo indeterminado | DGE |  |
-|  | Estrutura de Missão Recuperar Portugal | Rodrigo Manuel Cecília Marujo Gonçalves | Técnico Superior | CTFP por tempo indeterminado | DGE | » |
+|  | PlanAPP | [nome] | Técnico Superior | CTFP por tempo indeterminado | DGE |  |
+|  | Estrutura de Missão Recuperar Portugal | [nome] | Técnico Superior | CTFP por tempo indeterminado | DGE | » |
 
 16 de setembro de 2025. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, S. A., Bruno Pereira.
 

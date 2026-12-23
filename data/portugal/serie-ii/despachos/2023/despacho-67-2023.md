@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 1 - Ao abrigo do disposto no Despacho VRT-ECF-35/2022, de 25 de maio, publicado no Diário da República n.º 110/2022, Série II, de 7 de junho, e nos termos do artigo do 46.º, do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua atual redação, e considerando ainda a Circular VRT-ECF-01/2022, de 22 de janeiro, nas minhas falta e impedimentos, subdelego a competência para a presidência de júris de provas de doutoramento:
 
-a) No ramo do conhecimento de Arqueologia, na professora catedrática Maria Manuela dos Reis Martins;
+a) No ramo do conhecimento de Arqueologia, na professora catedrática [nome];
 
-b) Nos ramos do conhecimento de Ciências da Comunicação; Estudos da Comunicação: Tecnologia, Cultura e Sociedade e Estudos Culturais, nos professores catedráticos Maria Helena Costa Carvalho Sousa e Moisés Adão de Lemos Martins;
+b) Nos ramos do conhecimento de Ciências da Comunicação; Estudos da Comunicação: Tecnologia, Cultura e Sociedade e Estudos Culturais, nos professores catedráticos [nome];
 
-c) No ramo do conhecimento de Sociologia, na professora catedrática Helena Cristina Ferreira Machado.
+c) No ramo do conhecimento de Sociologia, na professora catedrática [nome].
 
 2 - As presentes subdelegações de competências produzem efeitos a partir da sua publicação no Diário da República, considerando-se ratificados os atos entretanto praticados na matéria ora subdelegada.
 

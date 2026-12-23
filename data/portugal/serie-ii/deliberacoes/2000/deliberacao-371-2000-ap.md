@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,23 +86,23 @@ validation:
 
 Deliberação n.º 371/2000 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 27 de Janeiro de 2000, no uso das competências delegadas:
 
-Francisco José Puga Lobo - nomeado, definitivamente, precedido de concurso, no lugar de assistente de urologia, do quadro de pessoal deste Centro.
+[nome] - nomeado, definitivamente, precedido de concurso, no lugar de assistente de urologia, do quadro de pessoal deste Centro.
 
-Fernando José da Costa Soares Rodrigues - promovido, precedido de concurso, no lugar de assistente administrativo especialista, da carreira de assistente administrativo, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
+[nome] - promovido, precedido de concurso, no lugar de assistente administrativo especialista, da carreira de assistente administrativo, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
 
 Promovidos, precedidos de concurso, no lugar de técnico principal de radiologia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal deste Centro, ficando exonerados do lugar anterior à data de aceitação no novo lugar:
 
-Duarte Nuno Faria Guedes.
+[nome].
 
-Joana Silva Vieira.
+[nome].
 
-José Paulo Santos Pinto de Lima.
+[nome].
 
-Manuel Lopes Sousa Pinto Júnior.
+[nome].
 
-Maria Fernanda Carvalho do Val Ramos.
+[nome].
 
-Maria Fernanda Ribeiro Pinto Fernandes.
+[nome].
 
 (Isentos de declaração de conformidade do Tribunal de Contas.)
 

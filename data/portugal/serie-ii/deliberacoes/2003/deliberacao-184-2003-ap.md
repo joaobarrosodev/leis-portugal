@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 184/2003 - AP. - Por deliberação de 9 de Setembro de 2002 do conselho de administração deste Hospital:
 
-Joaquim Manuel Pereira Mendes da Silva, assistente graduado de medicina interna do quadro de pessoal deste Hospital - autorizada, a tempo parcial, a equiparação a bolseiro no País pelo período de um ano, com início em 23 de Outubro de 2002.
+[nome], assistente graduado de medicina interna do quadro de pessoal deste Hospital - autorizada, a tempo parcial, a equiparação a bolseiro no País pelo período de um ano, com início em 23 de Outubro de 2002.
 
 6 de Dezembro de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

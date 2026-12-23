@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 394/2001
 
-Deliberação n.º 394/2001. - Considerando o disposto no n.º 3 do artigo 26.º da [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro, e no n.º 2 do artigo 49.º dos Estatutos da Universidade, o conselho administrativo da Universidade de Coimbra, nos termos dos artigos 35.º a 41.º do Código do Procedimento Administrativo, deliberou delegar no coordenador do Centro de Iniciação Científica e responsável pelo Projecto Ciência Viva II - Proj. 65 - Quod Erat Demonstradum, Prof. Doutor Victor Manuel Simões Gil, no coordenador do Centro de Estudos Interdisciplinares do Século XX e responsável pelos projectos "O fármaco do século XX: Penicilina" (CEIS 20) e "Dicionário da imprensa académica" (CEIS 20), Prof. Doutor Luís Manuel Soares dos Reis Torgal, no coordenador do Centro Interuniversitário de Estudos Camonianos e responsável pelos Projectos DÉBORA e ROMA, Prof. Doutor Aníbal Pinto de Castro, no responsável pelos Projectos PRAXIS/p/har/13114/1998 e Projecto Pasteur em Portugal - CEIS 20, Prof. Doutor João Rui Couto da Rocha Pita, na responsável pelo Projecto SAPIENS 33199/99, Prof.ª Doutora Maria Paula Marques, a competência para autorizar o pagamento de despesas até ao montante de 1000 contos, através do fundo de maneio constituído, dentro das verbas orçamentadas para o desenvolvimento das actividades dos respectivos projectos.
+Deliberação n.º 394/2001. - Considerando o disposto no n.º 3 do artigo 26.º da [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro, e no n.º 2 do artigo 49.º dos Estatutos da Universidade, o conselho administrativo da Universidade de Coimbra, nos termos dos artigos 35.º a 41.º do Código do Procedimento Administrativo, deliberou delegar no coordenador do Centro de Iniciação Científica e responsável pelo Projecto Ciência Viva II - Proj. 65 - [nome], Prof. [nome], no coordenador do Centro de Estudos Interdisciplinares do Século XX e responsável pelos projectos "O fármaco do século XX: Penicilina" (CEIS 20) e "Dicionário da imprensa académica" (CEIS 20), Prof. [nome], no coordenador do Centro Interuniversitário de Estudos Camonianos e responsável pelos Projectos [nome], Prof. [nome], no responsável pelos Projectos PRAXIS/p/har/13114/1998 e Projecto Pasteur em Portugal - CEIS 20, Prof. [nome], na responsável pelo Projecto SAPIENS 33199/99, Prof.ª [nome], a competência para autorizar o pagamento de despesas até ao montante de 1000 contos, através do fundo de maneio constituído, dentro das verbas orçamentadas para o desenvolvimento das actividades dos respectivos projectos.
 
 Consideram-se ratificados os acto que, sobre esta matéria, hajam sido praticados pelas entidades acima referidas.
 

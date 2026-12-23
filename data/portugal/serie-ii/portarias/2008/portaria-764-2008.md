@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1965398:por
 title: Portaria n.º 764/2008
 short_title: null
-summary: Condecoração - tenente-coronel José Mendonça
+summary: Condecoração - tenente-coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Portaria n.º 764/2008
 
-Louvo o tenente-coronel PA NIP 032130-D, José António dos Reis Mendonça, pela forma extremamente competente e profissional como exerceu as suas funções em apoio à preparação e exercício da Presidência Portuguesa do Conselho da União Europeia na Direcção-Geral de Política de Defesa Nacional.
+Louvo o tenente-coronel PA NIP [número], [nome], pela forma extremamente competente e profissional como exerceu as suas funções em apoio à preparação e exercício da Presidência Portuguesa do Conselho da União Europeia na Direcção-Geral de Política de Defesa Nacional.
 
 Nomeado para estas funções em Maio de 2006, assessorou directamente o Ponto Focal, tendo acompanhado, desde essa data, os trabalhos preparativos para a formação do Grupo de Planeamento Permanente do Ministério da Defesa Nacional (GPP), estrutura que viria a ser criada para assessorar o Ministro da Defesa Nacional no exercício da Presidência Portuguesa do Conselho da União Europeia (PPUE), nas matérias referentes à política europeia de segurança e defesa.
 
-Durante a fase preparatória e posteriormente como membro do GPPPPUE, onde foi responsável pela coordenação com entidades externas ao MDN, o tenente-coronel Reis Mendonça soube utilizar de forma eficiente os seus conhecimentos académicos e experiência adquirida durante o desempenho de funções nos Departamentos de Relações Bilaterais e de Planeamento Estratégico de Defesa da DGPDN, contribuindo largamente para o excelente trabalho desenvolvido por este Grupo e, ao seu nível de intervenção, para o sucesso da Presidência Portuguesa da União Europeia, entre Julho e Dezembro de 2007.
+Durante a fase preparatória e posteriormente como membro do GPPPPUE, onde foi responsável pela coordenação com entidades externas ao MDN, o tenente-coronel [nome] soube utilizar de forma eficiente os seus conhecimentos académicos e experiência adquirida durante o desempenho de funções nos Departamentos de Relações Bilaterais e de Planeamento Estratégico de Defesa da DGPDN, contribuindo largamente para o excelente trabalho desenvolvido por este Grupo e, ao seu nível de intervenção, para o sucesso da Presidência Portuguesa da União Europeia, entre Julho e Dezembro de 2007.
 
 A forma exímia e a atitude pró activa como desenvolveu inúmeros contactos, acções de coordenação, apresentações e assessoria em reuniões junto de entidades pertencentes a vários ministérios da defesa e instituições da UE, em muito contribuiu para que o Ministério da Defesa Nacional pudesse executar com sucesso o programa na área da PESD.
 
-Revelando, no âmbito técnico-profissional, uma elevada competência, extraordinário desempenho e relevantes qualidades pessoais, considero que o tenente-coronel Reis Mendonça contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Revelando, no âmbito técnico-profissional, uma elevada competência, extraordinário desempenho e relevantes qualidades pessoais, considero que o tenente-coronel [nome] contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe ao tenente-coronel PA NIP 032130-D, José António dos Reis Mendonça.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe ao tenente-coronel PA NIP [número], [nome].
 
 30 de Julho de 2008. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

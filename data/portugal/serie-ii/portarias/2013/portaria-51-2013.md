@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Quadro de Oficiais PA
 
 Alferes graduado em Tenente, o:
 
-TEN PA 135186 K Filipe Joaquim Trindade Veiga - CT
+TEN PA [número] K [nome] - CT
 
-É colocado na respetiva lista de antiguidade imediatamente à esquerda da TEN/PA 132687-C Júlia Carvalho de Sousa Pinto.
+É colocado na respetiva lista de antiguidade imediatamente à esquerda da TEN/PA [número] [nome].
 
 Alferes graduados em Tenente, os:
 
-TEN PA 135111 H Daniel Filipe Dos Santos Correia - AT1
+TEN PA [número] H [nome] - AT1
 
-TEN RHL-OFI 134485 E Pedro Alexandre Tavares Gonçalves Ventura - AFA
+TEN RHL-OFI [número] E [nome] - AFA
 
-São colocados na respetiva lista de antiguidade, pela ordem indicada, imediatamente à esquerda do TENG/PA 131734-C Hélder Duarte Amorim Lima.
+São colocados na respetiva lista de antiguidade, pela ordem indicada, imediatamente à esquerda do TENG/PA [número] [nome].
 
 Contam a antiguidade e os efeitos administrativos desde 01 de outubro de 2011.
 

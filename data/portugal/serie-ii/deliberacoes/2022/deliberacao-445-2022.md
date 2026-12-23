@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ Distribuição de pelouros, delegação e subdelegação de poderes
 
 1 - Ao abrigo do disposto na alínea i), do n.º 1 e do n.º 6, ambos do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, em conformidade com o disposto na alínea f), do n.º 1, do artigo 7.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e nos termos dos artigos 44.º a 50.º do Código de Procedimento Administrativo, o Conselho Diretivo da FCT, I. P., com vista a uma gestão mais célere, eficiente e racional, determina proceder à distribuição das responsabilidades de coordenação e gestão dos departamentos, unidades orgânicas, gabinetes e áreas funcionais da FCT, I. P., decorrentes da organização interna prevista nos seus Estatutos, aprovados em anexo à Portaria n.º 216/2015, de 21 de julho, da seguinte forma:
 
-1.1 - À presidente do conselho diretivo, Helena Margarida Nunes Pereira, fica atribuída a responsabilidade de coordenação, gestão e prática de todos os atos relacionados com os seguintes departamentos, unidade orgânica, gabinetes e área:
+1.1 - À presidente do conselho diretivo, [nome], fica atribuída a responsabilidade de coordenação, gestão e prática de todos os atos relacionados com os seguintes departamentos, unidade orgânica, gabinetes e área:
 
 a) Departamento de Apoio às Instituições (DAI), com exceção da matéria relativa a gestão financeira e relação com os programas operacionais;
 
@@ -156,7 +158,7 @@ c) Divisão de Apoio ao Conselho Diretivo (DACD);
 
 d) Área Jurídica, incluindo a competência para designar mandatários, em juízo e fora dele, incluindo com o poder de substabelecer, nos termos da alínea n) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual.
 
-1.2 - No vice-presidente do conselho diretivo, José Paulo Afonso Esperança, fica atribuída a responsabilidade de coordenação, gestão e prática de todos os atos relacionados com os seguintes departamentos:
+1.2 - No vice-presidente do conselho diretivo, [nome], fica atribuída a responsabilidade de coordenação, gestão e prática de todos os atos relacionados com os seguintes departamentos:
 
 a) Departamento de Programas e Projetos (DPP), com exceção da matéria relativa a gestão financeira e relação com os programas operacionais;
 
@@ -168,7 +170,7 @@ d) Departamento da Sociedade de Informação (DSI), com exceção da matéria re
 
 e) Unidade Orgânica da Computação Científica Nacional, nos termos do n.º 3 do artigo 5.º do [Decreto-Lei n.º 55/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2013-260419), de 17 de abril;
 
-1.3 - À vogal do conselho diretivo, Maria Emília Leal Pereira de Moura fica atribuída a responsabilidade de coordenação, gestão e prática de todos os atos relacionados com os seguintes departamentos:
+1.3 - À vogal do conselho diretivo, [nome] fica atribuída a responsabilidade de coordenação, gestão e prática de todos os atos relacionados com os seguintes departamentos:
 
 a) Departamento de Gestão e Administração (DGA);
 
@@ -184,7 +186,7 @@ f) Departamento da Sociedade de Informação (DSI) na matéria relativa à gest�
 
 2 - Nos termos das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, das alíneas c) dos números 1 e 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, dos artigos 109.º e 110.º do Código dos Contratos Públicos, aprovado em anexo ao [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua redação atual, da alínea b) do n.º 3 do artigo 120.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, do n.º 1 do artigo 7.º do [Decreto-Lei n.º 170/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2008-453538), de 26 de agosto, na sua redação atual, o Conselho Diretivo da Fundação para a Ciência e a Tecnologia, I. P. (FCT), delibera subdelegar, nos termos do despacho de delegação de competências do Ministro da Ciência, Tecnologia e Ensino Superior, n.º 2805/2020, de 03 de março o seguinte:
 
-2.1 - Na presidente do conselho diretivo, Helena Margarida Nunes Pereira, é subdelegada a competência para:
+2.1 - Na presidente do conselho diretivo, [nome], é subdelegada a competência para:
 
 a) Autorizar despesas eventuais de representação do serviço até ao montante de (euro) 10 000,00;
 
@@ -206,7 +208,7 @@ i) Conceder a prorrogação de bolsas de investigação no País e no estrangeir
 
 j) Autorizar as alterações necessárias à boa execução dos contratos de bolsa de investigação, nos termos previstos nos regulamentos aplicáveis;
 
-2.2 - No vice-presidente do conselho diretivo, José Paulo Afonso Esperança, é subdelegada a competência para:
+2.2 - No vice-presidente do conselho diretivo, [nome], é subdelegada a competência para:
 
 a) Autorizar despesas eventuais de representação do serviço até ao montante de (euro) 10 000,00;
 
@@ -218,7 +220,7 @@ d) Autorizar a participação de Portugal nas ações COST e a proceder à nomea
 
 e) Conceder subsídios para deslocações ao estrangeiro de cientistas e técnicos, no âmbito dos programas anuais a cargo da FCT, I. P., aprovados por despacho da tutela;
 
-2.3 - No vice-presidente do conselho diretivo, José Paulo Afonso Esperança, é subdelegada a competência para a prática dos seguintes atos no âmbito da Unidade Orgânica da Computação Científica Nacional:
+2.3 - No vice-presidente do conselho diretivo, [nome], é subdelegada a competência para a prática dos seguintes atos no âmbito da Unidade Orgânica da Computação Científica Nacional:
 
 a) Autorizar as despesas anuais com empreitadas de obras públicas, locação ou aquisição de bens móveis e aquisição de serviços, nos termos e limites previstos no n.º 3 do artigo 38.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e nas alíneas c) dos números 1 e 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, bem como, ao abrigo dos artigos 109.º e 110.º do Código dos Contratos Públicos, todas as competências legalmente atribuídas ao órgão competente para a decisão de contratar, designadamente, escolher o critério de adjudicação, aprovar as peças do procedimento, proceder à retificação dos erros e omissões, designar o júri, adjudicar e aprovar a minuta do contrato;
 
@@ -238,7 +240,7 @@ h) Autorizar a assunção e repartição de encargos em mais do que um ano econ�
 
 i) Autorizar a cedência de trabalhadores a organizações internacionais e como cooperantes.
 
-2.4 - Na vogal do conselho diretivo, Maria Emília Leal Pereira de Moura, é subdelegada a competência para:
+2.4 - Na vogal do conselho diretivo, [nome], é subdelegada a competência para:
 
 a) Conceder licenças sem remuneração para o exercício de funções em organismos internacionais, e respetivo regresso, em qualquer das modalidades previstas no n.º 1 do artigo 283.º da Lei Geral do Trabalho em Funções em Públicas;
 
@@ -270,7 +272,7 @@ n) Celebrar contratos de investigação e desenvolvimento, de acordo com o plano
 
 o) Autorizar a assunção e repartição de encargos em mais do que um ano económico, nos termos e com os limites previstos no Despacho Conjunto n.º 3628/2016, dos Ministros das Finanças e da Ciência, Tecnologia e Ensino Superior, de 17 de fevereiro, publicado no Diário da República, na 2.ª série, do Diário da República n.º 50, de 11 de março de 2016.
 
-3 - Nos termos das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro e ao abrigo do disposto na alínea g) do n.º 1, e n.º 6, ambos do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, o Conselho Diretivo da Fundação para a Ciência e a Tecnologia, I. P. (FCT), delibera delegar na vogal do conselho diretivo Maria Emília Leal Pereira de Moura, a competência para a prática dos seguintes atos:
+3 - Nos termos das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro e ao abrigo do disposto na alínea g) do n.º 1, e n.º 6, ambos do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, o Conselho Diretivo da Fundação para a Ciência e a Tecnologia, I. P. (FCT), delibera delegar na vogal do conselho diretivo [nome], a competência para a prática dos seguintes atos:
 
 a) Praticar todos os atos subsequentes à abertura de procedimentos concursais no âmbito da Lei Geral do Trabalho em funções públicas e Estatuto do pessoal dirigente;
 
@@ -330,7 +332,7 @@ bb) Assegurar a preparação do mapa de pessoal anual;
 
 cc) Assegurar a preparação do Balanço Social.
 
-4 - Nos termos das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro e ao abrigo do disposto na alínea g) do n.º 1, e n.º 6, ambos do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, o Conselho Diretivo da Fundação para a Ciência e a Tecnologia, I. P. (FCT), delibera delegar no Vice-Presidente do Conselho Diretivo José Paulo Afonso Esperança, a competência para a prática dos seguintes atos no âmbito da Unidade Orgânica da Computação Científica Nacional:
+4 - Nos termos das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro e ao abrigo do disposto na alínea g) do n.º 1, e n.º 6, ambos do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, o Conselho Diretivo da Fundação para a Ciência e a Tecnologia, I. P. (FCT), delibera delegar no Vice-Presidente do Conselho Diretivo [nome], a competência para a prática dos seguintes atos no âmbito da Unidade Orgânica da Computação Científica Nacional:
 
 a) Praticar todos os atos subsequentes à abertura de processos de recrutamento;
 
@@ -366,11 +368,11 @@ p) Assegurar a preparação do Balanço Social e Relatório Único.
 
 5 - Em matéria de faltas, ausências e impedimentos dos membros do conselho diretivo observar-se-á o seguinte:
 
-5.1 - A presidente do conselho diretivo Helena Margarida Nunes Pereira é substituída nas suas faltas, ausências e impedimentos, pelo vice-presidente, José Paulo Afonso Esperança, e na ausência deste, pela vogal, Maria Emília Leal Pereira de Moura.
+5.1 - A presidente do conselho diretivo [nome] é substituída nas suas faltas, ausências e impedimentos, pelo vice-presidente, [nome], e na ausência deste, pela vogal, [nome].
 
-5.2 - O vice-presidente do conselho diretivo, José Paulo Afonso Esperança, é substituído nas suas faltas, ausências e impedimentos, pela presidente do conselho diretivo, Helena Margarida Nunes Pereira e, na ausência desta, pela vogal, Maria Emília Leal Pereira de Moura.
+5.2 - O vice-presidente do conselho diretivo, [nome], é substituído nas suas faltas, ausências e impedimentos, pela presidente do conselho diretivo, [nome] e, na ausência desta, pela vogal, [nome].
 
-5.3 - A vogal do conselho diretivo, Maria Emília Leal Pereira de Moura é substituída nas suas faltas, ausências e impedimentos, pelo vice-presidente, José Paulo Afonso Esperança, e na ausência deste, pela presidente do conselho diretivo, Helena Margarida Nunes Pereira.
+5.3 - A vogal do conselho diretivo, [nome] é substituída nas suas faltas, ausências e impedimentos, pelo vice-presidente, [nome], e na ausência deste, pela presidente do conselho diretivo, [nome].
 
 6 - O presente despacho produz os seus efeitos desde 24 de janeiro de 2022, declarando-se ratificados, nos termos do artigo 164.º do Código do Procedimento Administrativo, todos os atos que tenham sido praticados no âmbito dos poderes agora delegados e subdelegados.
 

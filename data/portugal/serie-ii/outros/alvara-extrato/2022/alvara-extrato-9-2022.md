@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -98,7 +100,7 @@ Ordem do Infante D. Henrique
 
 Grande-Colar
 
-Sua Excelência o Presidente República Federal da Nigéria, Muhammadu Buhari.
+Sua Excelência o Presidente República Federal da Nigéria, [nome].
 
 Por alvará de 28 de junho de 2022:
 
@@ -122,11 +124,11 @@ Ordem do Infante D. Henrique
 
 Grã-Cruz
 
-Dr. Joshua Gabriel Benoliel Ruah.
+Dr. [nome].
 
 Comendador
 
-Engenheiro António Jorge Nunes.
+Engenheiro [nome].
 
 Por alvará de 21 de junho de 2022:
 
@@ -134,7 +136,7 @@ Ordem da Liberdade
 
 Comendador
 
-Nuno Oliveira, a título póstumo.
+[nome], a título póstumo.
 
 Por alvará de 20 de junho de 2022:
 
@@ -148,7 +150,7 @@ Ordem do Infante D. Henrique
 
 Grã-Cruz
 
-Dr. Abdool Magid Abdool Karim Vakil.
+Dr. [nome].
 
 Por alvará de 18 de junho de 2022:
 
@@ -156,9 +158,9 @@ Ordem do Infante D. Henrique
 
 Grã-Cruz
 
-Sua Eminência o Cardeal D. António dos Santos Marto.
+Sua Eminência o [nome].
 
-Sua Excelência Reverendíssima o Arcebispo D. Jorge Ferreira da Costa Ortiga.
+Sua Excelência Reverendíssima o [nome].
 
 Por alvará de 15 de junho de 2022:
 
@@ -166,27 +168,27 @@ Ordem do Infante D. Henrique
 
 Grã-Cruz
 
-Embaixador Martin Ney, de nacionalidade alemã.
+[nome], de nacionalidade alemã.
 
 Por alvará de 10 de junho de 2022:
 
-Ordem Militar de Sant'Iago da Espada
+Ordem Militar de Sant'[nome]
 
 Cavaleiro
 
-Marcelino Ribeiro Sambé.
+[nome].
 
 Ordem do Mérito
 
 Comendador
 
-Dr. Francisco Pacheco Rêgo Costa.
+Dr. [nome].
 
-Dr. Luís António Brito de Azevedo.
+Dr. [nome].
 
 Oficial
 
-Luís Pitarma.
+[nome].
 
 Membro-Honorário
 
@@ -198,9 +200,9 @@ Ordem da Instrução Pública
 
 Comendador
 
-Prof.ª Doutora Susana Frazão Ferreira Fernandes Pinheiro.
+Prof.ª [nome].
 
-Doutora Regina Margarida dos Santos Duarte.
+Doutora [nome].
 
 Por alvará de 7 de junho de 2022:
 
@@ -208,7 +210,7 @@ Ordem do Infante D. Henrique
 
 Grande-Oficial
 
-Prof. Doutor João Baptista de Carvalho, a título póstumo.
+Prof. [nome], a título póstumo.
 
 Por alvará de 5 de junho de 2022:
 
@@ -216,7 +218,7 @@ Ordem de Camões
 
 Grã-Cruz
 
-Prof. Doutor Adriano José Alves Moreira.
+Prof. [nome].
 
 Por alvará de 1 de junho de 2022:
 
@@ -224,7 +226,7 @@ Ordem do Mérito
 
 Comendador
 
-Inácio Ludgero Gomes Fernandes.
+[nome].
 
 Por alvará de 31 de maio de 2022:
 
@@ -232,11 +234,11 @@ Ordem do Infante D. Henrique
 
 Cavaleiro
 
-Rui Alberto Loureiro Casimiro.
+[nome].
 
 Ordem da Liberdade
 
-Mário António da Mota Mesquita.
+[nome].
 
 Por alvará de 16 de maio de 2022:
 
@@ -244,4 +246,4 @@ Ordem da Liberdade
 
 Oficial
 
-Andrei Putilovskiy, de nacionalidade ucraniana.
+[nome], de nacionalidade ucraniana.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1719/2002. - Por deliberação do Conselho Superior do Ministério Público de 27 de Novembro de 2002:
 
-Licenciado Manuel Joaquim de Oliveira Pinto Hespanhol, procurador-geral-adjunto na sede do Distrito Judicial do Porto - nomeado, em comissão de serviço e por urgente conveniência de serviço, vogal do Conselho Consultivo da Procuradoria-Geral da República. Prazo para aceitação da nomeação: cinco dias. (Isento de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], procurador-geral-adjunto na sede do Distrito Judicial do Porto - nomeado, em comissão de serviço e por urgente conveniência de serviço, vogal do Conselho Consultivo da Procuradoria-Geral da República. Prazo para aceitação da nomeação: cinco dias. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 5 de Dezembro de 2002. - O Secretário, Jorge Albino Alves Costa.

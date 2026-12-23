@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 289/2001
 
-Deliberação n.º 289/2001. - A firma Janssen Farmacêutica Portugal, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Nizoral Emulsão, emulsão cutânea 20 mg/g, concedida em 9 de Fevereiro de 2000, consubstanciada na autorização com o registo n.º 3205184.
+Deliberação n.º 289/2001. - A firma Janssen Farmacêutica Portugal, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], emulsão cutânea 20 mg/g, concedida em 9 de Fevereiro de 2000, consubstanciada na autorização com o registo n.º 3205184.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de comercializar o medicmaento Nizoral Emulsão, emulsão cutânea 20 mg/g, na apresentação bisnaga 30 g.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de comercializar o medicmaento [nome], emulsão cutânea 20 mg/g, na apresentação bisnaga 30 g.
 
-Assim, a pedido da sociedade Janssen Farmacêutica Portugal, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Nizoral Emulsão, emulsão cutânea 20 mg/g, consubstanciada no registo n.º 3205184, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade Janssen Farmacêutica Portugal, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], emulsão cutânea 20 mg/g, consubstanciada no registo n.º 3205184, e anular os respectivos registos no INFARMED.
 
-12 de Janeiro de 2001. - O Conselho de Administração: Miguel Andrade - Rogério Gaspar - Vasco Maria - C. Laranjeira Henriques - Rosário Sobral.
+12 de Janeiro de 2001. - O Conselho de Administração: [nome] - [nome] - [nome] - [nome] - [nome].

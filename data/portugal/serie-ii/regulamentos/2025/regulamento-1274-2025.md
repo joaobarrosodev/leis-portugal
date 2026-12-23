@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:979315265:por
 title: Regulamento n.º 1274/2025
 short_title: null
-summary: 'Aprova o Regulamento do Projeto «Electra» ― Autoconsumo coletivo: ACC Electra Estrela.'
+summary: 'Aprova o Regulamento do Projeto «Electra» ― Autoconsumo coletivo: [nome].'
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ validation:
 
 # Regulamento n.º 1274/2025
 
-Regulamento do Projeto «Electra» Autoconsumo Coletivo: ACC Electra Estrela
+Regulamento do Projeto «Electra» Autoconsumo Coletivo: [nome]
 
-Preâmbulo e Nota justificativa do Regulamento do Projeto «Electra» - Autoconsumo coletivo: ACC Electra Estrela
+Preâmbulo e Nota justificativa do Regulamento do Projeto «Electra» - Autoconsumo coletivo: [nome]
 
 É objetivo comum da União Europeia alcançar a neutralidade carbónica em 2050, conforme previsto no Regulamento (UE) 2021/1119 do Parlamento Europeu e do Conselho, de 30 de junho de 2021, sendo por isso relevante o papel ativo de cada Estado-Membro.
 
@@ -135,7 +137,7 @@ O relatório da consulta pública encontra-se publicado no site da Freguesia de 
 
 No dia 23 de setembro foi deliberado pela JFE aprovar, nomeadamente, o regulamento do projeto e a respetiva submissão à Assembleia de Freguesia.
 
-A Assembleia de Freguesia reunida em 24 de outubro de 2025, aprovou o presente Regulamento do Projeto “Electra” Autoconsumo Colectivo: ACC Electra Estrela.
+A Assembleia de Freguesia reunida em 24 de outubro de 2025, aprovou o presente Regulamento do Projeto “Electra” Autoconsumo Colectivo: [nome].
 
 ###### Artigo 1.º — Lei habilitante
 
@@ -143,7 +145,7 @@ O presente regulamento é elaborado ao abrigo do disposto no artigo 241.º da Co
 
 ###### Artigo 2.º — Objeto
 
-1 - O presente regulamento, estabelece o conjunto das regras aplicáveis ao funcionamento do Autoconsumo Coletivo “Electra Estrela” (ACC Estrela), composta pelas instalações de utilização (IU), pela(s) instalação(ões) de produção de eletricidade para autoconsumo (UPAC) e pela instalação(ões) de armazenamento (IA), identificadas no Anexo I, incluindo as regras de uso das UPAC afetas ao Autoconsumo Colectivo (ACC).
+1 - O presente regulamento, estabelece o conjunto das regras aplicáveis ao funcionamento do Autoconsumo Coletivo “[nome]” ([nome]), composta pelas instalações de utilização (IU), pela(s) instalação(ões) de produção de eletricidade para autoconsumo (UPAC) e pela instalação(ões) de armazenamento (IA), identificadas no Anexo I, incluindo as regras de uso das UPAC afetas ao Autoconsumo Colectivo (ACC).
 
 2 - O presente regulamento aplica-se na área do território da Freguesia de Estrela, nos termos e condições abaixo elencadas.
 
@@ -173,7 +175,7 @@ j) «Ligação à rede» os elementos da rede que permitem que uma determinada I
 
 k) «Membro produtor»: Freguesia de Estrela enquanto produtor de energia renovável, através da UPAC, para consumo próprio, nas instalações sob gestão da Freguesia de Estrela, situadas no território da Freguesia de Estrela sita em Rua do Quelhas, 32, e que pode armazenar e partilhar o excedente da energia produzida com os «membros não produtores», nos termos explicitados no presente Regulamento;
 
-l) «Membro não produtor»: Pessoas singulares que i) tenham o CPE localizado a menos de 2 km da UPAC; ii) sejam residentes na Freguesia de Estrela;; iii) esteja(m) recenseado na Freguesia da Estrela; iv) a instalação de consumo tem de pertencer a um edifício com uso permanente, e a morada deve pertencer ao território da Freguesia da Estrela; v) correto preenchimento do formulário de inscrição no projeto Electra, fornecido pela JF Estrela e cujo inscrição tenha sido aceite, nos termos explicitados no presente Regulamento;
+l) «Membro não produtor»: Pessoas singulares que i) tenham o CPE localizado a menos de 2 km da UPAC; ii) sejam residentes na Freguesia de Estrela;; iii) esteja(m) recenseado na Freguesia da Estrela; iv) a instalação de consumo tem de pertencer a um edifício com uso permanente, e a morada deve pertencer ao território da Freguesia da Estrela; v) correto preenchimento do formulário de inscrição no projeto Electra, fornecido pela [nome] e cujo inscrição tenha sido aceite, nos termos explicitados no presente Regulamento;
 
 m) «Operador da rede de distribuição» ou «ORD» o operador da rede que exerce a atividade de distribuição e é responsável pela construção, exploração e manutenção da rede de distribuição e, quando aplicável, pelas suas interligações, bem como por assegurar a garantia de capacidade da rede a longo prazo;
 
@@ -189,7 +191,7 @@ q) «Unidade de produção para autoconsumo» ou «UPAC» uma ou mais unidades d
 
 O presente ACC tem como objetivos:
 
-a) A produção de energia através de uma unidade de produção de energia, da Freguesia de Estrela, para seu autoconsumo (“UPAC”) e partilha da energia excedente com os Fregueses. Entende-se excedente pela energia produzida pela UPAC, nas horas de sol, que é superior às necessidades energéticas da sede da JF Estrela. Esta energia é partilhada com os membros não produtores;
+a) A produção de energia através de uma unidade de produção de energia, da Freguesia de Estrela, para seu autoconsumo (“UPAC”) e partilha da energia excedente com os Fregueses. Entende-se excedente pela energia produzida pela UPAC, nas horas de sol, que é superior às necessidades energéticas da sede da [nome]. Esta energia é partilhada com os membros não produtores;
 
 b) Objetivo principal de providenciar benefícios aos fregueses da Freguesia de Estrela, não tendo como objetivo fins lucrativos;
 

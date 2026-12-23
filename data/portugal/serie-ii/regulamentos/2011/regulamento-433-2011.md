@@ -42,7 +42,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:107526064:por#art-29'
     detail: 1 - O presente regulamento revoga o [Regulamento n.º 433/2011], de 15 de julho, alterado pelo [Regulamento n.º
       200/2015], de 28 de abril, e entra em vigor no primeiro dia do mês seguinte ao da sua publicação.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -565,7 +567,7 @@ j) Rua Bispo Idácio;
 
 k) Rua da Misericórdia;
 
-l ) Rua da Ordem 3.ª;
+l ) Rua [morada].ª;
 
 m) Rua da Trindade;
 
@@ -653,7 +655,7 @@ c) Rua Cândido dos Reis;
 
 d ) Rua da Maria Rita;
 
-e) Rua de Infantaria 19;
+e) Rua [morada];
 
 f ) Rua de Santo António;
 

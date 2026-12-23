@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ Deliberação n.º 1763/2004 - AP. - Por deliberação de 9 de Junho de 2004 do 
 
 Centro de Saúde de Campanhã:
 
-Joana Sanches Pedro - início em 5 de Abril de 2004.
+[nome] - início em 5 de Abril de 2004.
 
-Marta Sofia Cunha Abrunhosa - início em 24 de Março de 2004.
+[nome] - início em 24 de Março de 2004.
 
-Sandra Isabel Todo Bom Gaspar - início em 30 de Março de 2004.
+[nome] - início em 30 de Março de 2004.
 
 Centro de Saúde do Bonfim:
 
-José Alberto Garcia Azevedo Alves - início em 24 de Março de 2004.
+[nome] - início em 24 de Março de 2004.
 
 Centro de Saúde de Lousada:
 
-Gisela Patrícia Barbosa Monteiro - início em 25 de Março de 2004.
+[nome] - início em 25 de Março de 2004.
 
 10 de Agosto de 2004. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

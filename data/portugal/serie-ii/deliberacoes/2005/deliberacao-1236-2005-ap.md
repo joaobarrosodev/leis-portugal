@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 1236/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 3 de Fevereiro de 2005, foi ratificada a renovação dos contratos de trabalho a termo resolutivo certo, celebrados pelo período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte/Sub-Região de Saúde do Porto, com as seguintes enfermeiras do Centro de Saúde de Campanhã:
 
-Alexandra Isabel Teixeira Borges Costa - início em 6 de Dezembro de 2004.
+[nome] - início em 6 de Dezembro de 2004.
 
-Diana Fonseca Rodrigues - início em 6 de Dezembro de 2004.
+[nome] - início em 6 de Dezembro de 2004.
 
-Tânia Sofia Ramos Gomes - início em 6 de Dezembro de 2004.
+[nome] - início em 6 de Dezembro de 2004.
 
-Vera Mónica Silva Assunção Ramos - início em 10 de Dezembro de 2004.
+[nome] - início em 10 de Dezembro de 2004.
 
 18 de Março de 2005. - Pela Coordenadora, a Directora de Serviços, Maria Elisa F. Silva Nata.

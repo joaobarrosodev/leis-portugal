@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,18 +146,18 @@ b) Quatro exemplares do curriculum vitae.
 
 11 - Constituição do júri:
 
-Presidente - Alzira da Conceição Ferreira Afonso Ourives, professora-coordenadora na Escola Superior de Enfermagem Cidade do Porto.
+Presidente - [nome], professora-coordenadora na Escola Superior de Enfermagem Cidade do Porto.
 
 Vogais efectivos:
 
-Maria Júlia Silva Lopes, professora-coordenadora na Escola Superior de Enfermagem de D. Ana Guedes.
+[nome], professora-coordenadora na Escola Superior de Enfermagem de [nome].
 
-Maria Luísa Ruivo de Carvalho Paulo, professora-adjunta na Escola Superior de Enfermagem Cidade do Porto.
+[nome], professora-adjunta na Escola Superior de Enfermagem Cidade do Porto.
 
 Vogais suplentes:
 
-José Luís Nunes Ramos, professor-coordenador na Escola Superior de Enfermagem Cidade do Porto.
+[nome], professor-coordenador na Escola Superior de Enfermagem Cidade do Porto.
 
-Fernando José Ribeiro Teixeira, professor-coordenador na Escola Superior de Enfermagem de D. Ana Guedes.
+[nome], professor-coordenador na Escola Superior de Enfermagem de [nome].
 
 14 de Agosto de 2002. - A Vice-Presidente do Conselho Directivo, Maria Manuela Ferreira Pereira da Silva Martins.

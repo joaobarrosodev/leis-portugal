@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1981/2001. - Por despacho da administradora-delegada do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil, no uso das competências delegadas:
 
-Maria José Afonso Teodósio Bento - autorizada a equiparação a bolseiro com dispensa parcial de serviço, durante o período de 12 de Outubro de 2001 a 20 de Julho de 2002. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome] - autorizada a equiparação a bolseiro com dispensa parcial de serviço, durante o período de 12 de Outubro de 2001 a 20 de Julho de 2002. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 22 de Outubro de 2001. - A Administradora-Delegada, Elizabete Castela.

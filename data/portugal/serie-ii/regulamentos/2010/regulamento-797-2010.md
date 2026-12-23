@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,7 +186,7 @@ Centro histórico de Manteigas e Núcleo antigo de Sameiro - 0,5
 
 Zona urbana de Manteigas - 0,7
 
-Zona urbana de Sameiro e Vale de Amoreira - 0,8
+Zona urbana de [nome] - 0,8
 
 Zona não urbana - 0,9
 
@@ -270,7 +272,7 @@ Zona urbana de Manteigas - margem direita do rio Zêzere - 0,8
 
 Zona urbana de Manteigas - margem esquerda do rio Zêzere - 1
 
-Zona urbana de Sameiro e Vale de Amoreira - 0,7
+Zona urbana de [nome] - 0,7
 
 Zona não urbana - 0,5
 

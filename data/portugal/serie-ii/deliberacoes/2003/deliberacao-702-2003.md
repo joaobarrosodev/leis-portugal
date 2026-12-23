@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 702/2003
 
-Deliberação n.º 702/2003. - Considerando que o medicamento Clavapen Dt, comprimidos revestidos, lote S3993, validade: Novembro de 2004, tem como titular da autorização de introdução no mercado (AIM) a firma LABESFAL - Laboratórios Almiro, S. A., com sede em Campo de Besteiros, 3465-051 Campos de Besteiros;
+Deliberação n.º 702/2003. - Considerando que o medicamento Clavapen Dt, comprimidos revestidos, lote S3993, validade: Novembro de 2004, tem como titular da autorização de introdução no mercado (AIM) a firma LABESFAL - [nome], S. A., com sede em Campo de Besteiros, 3465-051 Campos de Besteiros;
 
 Considerando que foi notificada ao INFARMED uma suspeita de defeito de qualidade, em que os alvélos dos blisters de comprimidos apresentam rugosidades na selagem das duas folhas de alumínio;
 
@@ -104,6 +106,6 @@ Considerando que a firma LABESFAL decidiu proceder à recolha voluntária no mer
 
 Em face do exposto, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 15.º, n.os 1, alínea a), e 6, do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, delibera ordenar a retirada imediata do mercado de todas as embalagens de Clavapen Dt, comprimidos revestidos, lote S3993, validade: Novembro de 2004.
 
-A presente deliberação deve ser notificada à firma LABESFAL - Laboratórios Almiro, S. A.
+A presente deliberação deve ser notificada à firma LABESFAL - [nome], S. A.
 
 24 de Abril de 2003. - O Conselho de Administração: Rui Santos Ivo, presidente - A. Marques da Costa, vice-presidente - António Faria Vaz, vice-presidente - Alexandra Bordalo, vogal - Manuel Neves Dias, vogal.

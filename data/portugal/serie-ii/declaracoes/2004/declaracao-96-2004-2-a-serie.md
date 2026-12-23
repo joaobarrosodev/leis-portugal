@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -157,25 +159,25 @@ Aos 4 dias do mês de Julho de 2003, pelas 22 horas, no Salão Nobre dos Paços 
 
 7.º Plano Director Municipal - alteração sujeita a regime simplificado.
 
-Estavam presentes os seguintes deputados municipais: Manuel Laranjeira Vaz, Manuel de Oliveira Reis, José de Figueiredo Lino, Maria Cecília Reis Almeida Oliveira, Luís César da Silva Monteiro, Carlos Valentim Ribeiro, Daniel Ferreira Polónia, Fernando Manuel Costa e Silva, Manuel Loureiro Ferreira Silva Relva, Manuel Oliveira Santos, José Pereira da Costa, David Manuel Rodrigues Santos, Adelino Lopes Almeida, Raul Mário Carvalho Camelo Almeida, Francisco Marques Vilar, Manuel Carlos Pinho Catalão, Eduardo António Ferraz de Liz Coelho, Alcino Óscar Lopes Silva, Fernanda Maria Oliveira Godinho, Fernando Pereira Silva, António Rodrigues Jorge, Manuel Leandro Coelho Silva, Aníbal Manuel Santos Moreira, Esmeralda Maria Faria S. Souto, José David Mendes de Almeida, José Filipe Santos Mesquita e José Castro Resende.
+Estavam presentes os seguintes deputados municipais: Manuel Laranjeira Vaz, [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome].
 
 Faltaram por motivo justificado:
 
-O Sr. Deputado Domingos Manuel Marques Silva;
+O Sr. [nome];
 
-O Sr. Deputado Nuno Miguel Sampaio Pinto, por motivo de suspensão de mandato, sendo substituído pelo Sr. Deputado David Manuel Rodrigues Soares;
+O Sr. [nome], por motivo de suspensão de mandato, sendo substituído pelo Sr. [nome];
 
-O Sr. Deputado António Álvaro da Silva Matos, por motivo de suspensão de mandato, sendo substituído pelo Sr. Deputado Manuel Carlos Pinho Catalão;
+O Sr. [nome], por motivo de suspensão de mandato, sendo substituído pelo Sr. [nome];
 
-O Sr. Presidente da Junta de Freguesia de Cortegaça, António Pedro Albergaria Coelho, tendo-se feito substituir pelo Sr. Manuel Leandro Coelho Silva;
+O Sr. Presidente da Junta de Freguesia de Cortegaça, [nome], tendo-se feito substituir pelo Sr. [nome];
 
-O Sr. Presidente da Junta de Freguesia de Esmoriz, Alcides Cardoso Alves.
+O Sr. Presidente da Junta de Freguesia de Esmoriz, [nome].
 
 O Sr. Presidente da Assembleia Municipal, Manuel Laranjeira Vaz, deu conhecimento da correspondência recebida e colocou o expediente ao dispor dos Srs. Deputados.
 
-O Sr. Deputado Carlos Ribeiro (PS) frisou que a questão das políticas culturais não pode ser pensada na lógica da política de eventos.
+O Sr. [nome] (PS) frisou que a questão das políticas culturais não pode ser pensada na lógica da política de eventos.
 
-A Sr.ª Deputada Esmeralda Souto (PS) disse que é perfeitamente possível e deve hoje chegar-se a uma conclusão sobre esta questão da Feira de Antiguidades. Lembrou que era a segunda ou terceira vez que se estava a discutir a Feira de Antiguidades.
+A Sr.ª [nome] (PS) disse que é perfeitamente possível e deve hoje chegar-se a uma conclusão sobre esta questão da Feira de Antiguidades. Lembrou que era a segunda ou terceira vez que se estava a discutir a Feira de Antiguidades.
 
 Quando se fala no que era a Feira de Antiguidades, esta era um espaço onde imensas iniciativas aconteciam. As tasquinhas estavam lá no interior, construiu-se no mercado um forno para se fazer lá pão.
 
@@ -189,7 +191,7 @@ Votação: aprovado por unanimidade.
 
 Ponto 7 - Plano Director Municipal - alteração sujeita a regime simplificado.
 
-O Sr. Deputado José Figueiredo Lino (PS) procedeu à leitura do relatório da Comissão Especializada de Habitação, Urbanismo, Equipamento Social, Património, Ambiente e Qualidade de Vida referente ao Plano Director Municipal - alteração sujeita a regime simplificado (anexo II).
+O Sr. [nome] (PS) procedeu à leitura do relatório da Comissão Especializada de Habitação, Urbanismo, Equipamento Social, Património, Ambiente e Qualidade de Vida referente ao Plano Director Municipal - alteração sujeita a regime simplificado (anexo II).
 
 Não se verificaram inscrições.
 

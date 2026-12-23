@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 720/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 40, de 26 de Fevereiro de 2009, o despacho (extracto) n.º 6461/2009, rectifica-se que onde se lê «foi prorrogado, por um biénio, o contrato do Assistente Pedro Miguel Alves Brandão, com efeitos a partir de 17 de Março de 2009» deve ler-se «foi prorrogado, por um biénio, o contrato do Assistente Pedro Miguel Alves Brandão, com efeitos a partir de 18 de Março de 2009».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 40, de 26 de Fevereiro de 2009, o despacho (extracto) n.º 6461/2009, rectifica-se que onde se lê «foi prorrogado, por um biénio, o contrato do Assistente [nome], com efeitos a partir de 17 de Março de 2009» deve ler-se «foi prorrogado, por um biénio, o contrato do Assistente [nome], com efeitos a partir de 18 de Março de 2009».
 
 26 de Fevereiro de 2009. - A Chefe de Divisão de Alunos e de Recursos Humanos, Prazeres Freitas.

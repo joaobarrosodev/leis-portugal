@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,85 +88,85 @@ validation:
 
 # Portaria n.º 1402/2003 (2.ª série)
 
-Portaria n.º 1402/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada promover ao posto de aspirante a oficial das classes de marinha, administração naval, engenheiros navais, médicos navais e fuzileiros, a contar de 8 de Setembro de 2003, os cadetes do curso ALM Sarmento Rodrigues que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
+Portaria n.º 1402/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada promover ao posto de aspirante a oficial das classes de marinha, administração naval, engenheiros navais, médicos navais e fuzileiros, a contar de 8 de Setembro de 2003, os cadetes do curso [nome] que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
 
-21099, Nuno Tomé Mira Rodrigues (AN).
+[número], [nome] (AN).
 
-20099, Bruno José Martins Teixeira Canilho (MN).
+[número], [nome] (MN).
 
-20399, Ana Sofia Garcia Rodrigues de Almeida Nunes (MN).
+[número], [nome] (MN).
 
-22299, Paulo Jorge Antunes Nunes (M).
+[número], [nome] (M).
 
-24199, Vasco Toledo Cristo (M).
+[número], [nome] (M).
 
-23399, Rui Alexandre Baptista Raposo (AN).
+[número], [nome] (AN).
 
-21699, Pedro Miguel Cordeiro Cavaleiro (M).
+[número], [nome] (M).
 
-23099, Carlos da Silva Lopes Oliveira (M).
+[número], [nome] (M).
 
-21599, Alexandre Rui da Cruz Mateus (EN-AEL).
+[número], [nome] (EN-AEL).
 
-23698, Iuri Purcell Ramos da Silva (FZ).
+[número], [nome] (FZ).
 
-21399, Marina Colaço Ferreira (M).
+[número], [nome] (M).
 
-20199, Ana Rita Matias Gregório (MN).
+[número], [nome] (MN).
 
-22699, Rui Manuel Lopes Marques (EN-MEC).
+[número], [nome] (EN-MEC).
 
-21998, Nuno Alexandre Dias de Oliveira (M).
+[número], [nome] (M).
 
-20599, André Aires Ferreira de Barros (MN).
+[número], [nome] (MN).
 
-24298, Hugo Miguel Paciência da Silva (M).
+[número], [nome] (M).
 
-20899, José Luís Rodrigues Barradas (EN-MEC).
+[número], [nome] (EN-MEC).
 
-20799, Gabriel Manuel Paiva de Oliveira (MN).
+[número], [nome] (MN).
 
-22499, João Miguel Monteiro Sereno (AN).
+[número], [nome] (AN).
 
-26199, Ricardo José Borges Lopes (M).
+[número], [nome] (M).
 
-21198, Filipe Clemente Taveira Pinto (M).
+[número], [nome] (M).
 
-20299, Gonçalo dos Santos Matias (MN).
+[número], [nome] (MN).
 
-25299, Daniel Jorge Mendes Rodrigues (EN-MEC).
+[número], [nome] (EN-MEC).
 
-26099, Carlos Henrique Ribeiro Gonçalves (EN-AEL).
+[número], [nome] (EN-AEL).
 
-24698, Pedro Miguel Costa Caetano (M).
+[número], [nome] (M).
 
-22599, Nuno Manuel Pereira Alves (AN).
+[número], [nome] (AN).
 
-24598, Pedro Miguel Ribeiro Pinheiro (EN-AEL).
+[número], [nome] (EN-AEL).
 
-21199, Pedro Manuel Palma Neves Rodrigues (M).
+[número], [nome] (M).
 
-21698, André da Costa Lamego (M).
+[número], [nome] (M).
 
-27099, Dinis Filipe Vargas Cabrita (M).
+[número], [nome] (M).
 
-24499, Frederico Luís Torres Côrte-Real (FZ).
+[número], [nome] (FZ).
 
-23798, Helena Isabel Braga dos Reys Santos (M).
+[número], [nome] (M).
 
-23799, Joana Canas Moreira (AN).
+[número], [nome] (AN).
 
-21799, Pedro Miguel Gonçalves Pereira (AN).
+[número], [nome] (AN).
 
-23699, Jorge Emanuel Barbosa do Vale (EN-AEL).
+[número], [nome] (EN-AEL).
 
-26499, Tiago Gonçalo Pereira Roxo (M).
+[número], [nome] (M).
 
-22099, Ricardo José Sá Granja (M).
+[número], [nome] (M).
 
-24699, Luís Filipe Gomes de Gomes Guerra (M).
+[número], [nome] (M).
 
-23199, Amílcar Gomes Braz (M).
+[número], [nome] (M).
 
 Os vencimentos do novo posto são devidos a partir de 8 de Setembro de 2003, nos termos do n.º 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
 

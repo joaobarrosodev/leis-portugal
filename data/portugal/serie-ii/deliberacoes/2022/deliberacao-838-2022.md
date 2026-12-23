@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,15 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-11-13T13:56:29Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
 # Deliberação n.º 838/2022
 
-Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta do Diretor Executivo, Eng.º Nuno Alberto Videira Costa Carvalho do ACES Grande Porto I - Santo Tirso/Trofa, por deliberação de 6 de janeiro de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designado, a título excecional, o profissional abaixo identificado como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, com efeitos a partir de 4 de janeiro de 2021, atendendo a que reúne as qualificações adequadas para o exercício das funções inerentes ao cargo, conforme nota curricular em anexo:
+Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta do Diretor Executivo, Eng.º [nome] Grande Porto I - Santo Tirso/Trofa, por deliberação de 6 de janeiro de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designado, a título excecional, o profissional abaixo identificado como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, com efeitos a partir de 4 de janeiro de 2021, atendendo a que reúne as qualificações adequadas para o exercício das funções inerentes ao cargo, conforme nota curricular em anexo:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/07/144000000/0015400154.pdf)
 
@@ -105,24 +109,6 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota curricular
 
-João Miguel Marques Baptista da Silva, nascido a [data], na freguesia de S. Martinho do Bougado, concelho de Santo Tirso. É portador do cartão de cidadão n.º [número].
-
-Licenciado em Medicina, pelo Instituto de Ciências Biomédicas Abel Salazar a 30 de julho de 2007.
-
-Está inscrito na Secção Regional do Norte da Ordem dos Médicos desde 8 do outubro de 2007, com a cédula profissional n.º 47658, tendo adotado o nome clínico de João Marques da Silva.
-
-Realizou o Ano Comum do Internato no Centro Hospitalar de Torres Vedras em 2008 e iniciou o Internato Médico de Formação Específica de Medicina Geral e Familiar, em janeiro de 2009, na Unidade de Saúde Familiar de Alfena, ACES Maia/Valongo, tendo terminado em março de 2013.
-
-Médico de Família na UCSP de São Tomé de Negrelos, ACES Santo Tirso/Trofa desde abril de 2013, tendo estado envolvido na criação da USF S. Tomé e na sua posterior transição para USF Modelo B.
-
-Membro do Conselho Técnico da USF S. Tomé desde maio de 2013.
-
-Participou em vários projetos de Auditoria e Melhoria Contínua da Qualidade no âmbito das suas funções na USF S. Tomé.
-
-Orientou vários alunos de Medicina e Internos de Formação Geral ao longo dos anos.
-
-Orientador de Formação Específica em Medicina Geral e Familiar desde janeiro 2020.
-
-Coordenador da ADC-C (e, posteriormente, ADR-C) de Santo Tirso/Trofa desde abril 2020.
+[…]
 
 315529704

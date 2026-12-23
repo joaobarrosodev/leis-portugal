@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2262005:por
 title: Portaria n.º 11/2014
 short_title: null
-summary: Promove ao posto de capitão-tenente da classe de técnicos de saúde o primeiro-tenente Frederico Nuno da Silva Pinheiro
-  Gomes
+summary: Promove ao posto de capitão-tenente da classe de técnicos de saúde o primeiro-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,15 +100,15 @@ validation:
 
 1 - Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 7178/2013, de 24 de maio, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do mesmo estatuto, o primeiro-tenente da classe de Técnicos de Saúde:
 
-237381, Frederico Nuno da Silva Pinheiro Gomes
+[número], [nome]
 
-(no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 21 de dezembro de 2013, data a partir da qual lhe conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele estatuto, em consequência da promoção ao posto imediato do 166776 capitão-tenente da classe de Técnicos de Saúde João Manuel Silva da Graça.
+(no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 21 de dezembro de 2013, data a partir da qual lhe conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele estatuto, em consequência da promoção ao posto imediato do [número] capitão-tenente da classe de Técnicos de Saúde [nome].
 
 2 - A promoção é efetuada ao abrigo da faculdade prevista no n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfação de necessidades de carácter operacional da Marinha, designadamente de desempenho de funções de chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional. Após efetuada a promoção, continuará a existir uma carência de 23,81 % de efetivos no posto de capitão-tenente.
 
 3 - A promoção produz efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos da alínea a) do n.º 7 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, ficando colocado na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-4 - Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 319475 capitão-tenente da classe de Técnicos de Saúde Carlos Manuel Antunes de Sousa.
+4 - Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-tenente da classe de Técnicos de Saúde [nome].
 
 23-12-2013. - O Almirante Chefe do Estado-Maior da Armada, Luís Manuel Fourneaux Macieira Fragoso, almirante.
 

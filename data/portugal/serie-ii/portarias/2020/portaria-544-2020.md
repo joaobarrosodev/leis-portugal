@@ -4,7 +4,7 @@ id: pt:dre:142112298:por
 title: Portaria n.º 544/2020
 short_title: null
 summary: Autoriza a Infraestruturas de Portugal, S. A., a proceder à repartição de encargos relativos ao contrato para a empreitada
-  «EN109, km 118 + 108, ponte Edgar Cardoso sobre o rio Mondego. Substituição do sistema de tirantes»
+  «EN109, km 118 + 108, ponte [nome] sobre o rio Mondego. Substituição do sistema de tirantes»
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 544/2020
 
-Considerando que a Infraestruturas de Portugal, S. A., pretende lançar um procedimento para a empreitada «EN109, km 118 + 108, ponte Edgar Cardoso sobre o rio Mondego. Substituição do sistema de tirantes»;
+Considerando que a Infraestruturas de Portugal, S. A., pretende lançar um procedimento para a empreitada «EN109, km 118 + 108, ponte [nome] sobre o rio Mondego. Substituição do sistema de tirantes»;
 
 Considerando que o Plano de Estabilização Económica e Social, aprovado pela [Resolução do Conselho de Ministros n.º 41/2020](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/41-2020-135391594), de 6 de junho, definiu um conjunto de medidas de dinamização económica do emprego que garantam uma progressiva estabilização nos planos económico e social, de entre as quais está previsto o contributo da Infraestruturas de Portugal, S. A., através da execução de investimento e intervenções ao nível da conservação e manutenção rodoferroviárias;
 
@@ -103,11 +105,11 @@ Considerando que a Infraestruturas de Portugal, S. A., é uma empresa pública s
 
 Considerando que o procedimento em causa tem um preço base de (euro) 18 000 000, a que acresce IVA à taxa legal em vigor;
 
-Considerando que a empreitada «EN109, km 118 + 108, ponte Edgar Cardoso sobre o rio Mondego. Substituição do sistema de tirantes» tem execução plurianual, abrangendo os anos de 2020 a 2022, torna-se necessária a autorização dos Ministros das Finanças e das Infraestruturas e da Habitação:
+Considerando que a empreitada «EN109, km 118 + 108, ponte [nome] sobre o rio Mondego. Substituição do sistema de tirantes» tem execução plurianual, abrangendo os anos de 2020 a 2022, torna-se necessária a autorização dos Ministros das Finanças e das Infraestruturas e da Habitação:
 
 Nestes termos, e em conformidade com o disposto na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua redação atual, conjugado com o disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, manda o Governo, pela Secretária de Estado do Orçamento e pelo Secretário de Estado das Infraestruturas, o seguinte:
 
-1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato para a empreitada «EN109, km 118 + 108, ponte Edgar Cardoso sobre o rio Mondego. Substituição do sistema de tirantes», até ao montante global de (euro) 18 000 000.
+1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato para a empreitada «EN109, km 118 + 108, ponte [nome] sobre o rio Mondego. Substituição do sistema de tirantes», até ao montante global de (euro) 18 000 000.
 
 2 - Os encargos orçamentais decorrentes da execução do contrato acima referido são repartidos da seguinte forma, não podendo exceder estes valores em cada ano económico:
 

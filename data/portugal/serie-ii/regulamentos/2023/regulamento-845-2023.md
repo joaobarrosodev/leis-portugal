@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:216597076:por
 title: Regulamento n.º 845/2023
 short_title: null
-summary: Aprova o Regulamento do Prémio Beatriz Lebre do ISCTE - Instituto Universitário de Lisboa
+summary: Aprova o Regulamento do Prémio [nome] - Instituto Universitário de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,17 +97,17 @@ validation:
 
 # Regulamento n.º 845/2023
 
-No uso dos poderes que me são conferidos pelo disposto nas alíneas o) e s) do n.º 1 do artigo 30.º dos Estatutos do Iscte - Instituto Universitário de Lisboa ([Despacho Normativo n.º 20/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-2019-124609184), publicado no Diário da República, 2.ª série, n.º 174, de 19 de setembro), aprovo o Regulamento de atribuição do Prémio Beatriz Lebre do Iscte - Instituto Universitário de Lisboa, abaixo publicado.
+No uso dos poderes que me são conferidos pelo disposto nas alíneas o) e s) do n.º 1 do artigo 30.º dos Estatutos do Iscte - Instituto Universitário de Lisboa ([Despacho Normativo n.º 20/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-2019-124609184), publicado no Diário da República, 2.ª série, n.º 174, de 19 de setembro), aprovo o Regulamento de atribuição do Prémio [nome] - Instituto Universitário de Lisboa, abaixo publicado.
 
 5 de julho de 2023. - A Reitora do ISCTE - Instituto Universitário de Lisboa, Maria de Lurdes Rodrigues.
 
-Regulamento do Prémio Beatriz Lebre do ISCTE - Instituto Universitário de Lisboa
+Regulamento do Prémio [nome] - Instituto Universitário de Lisboa
 
 ###### Artigo Primeiro — Objeto
 
-1 - O presente Regulamento define o processo de atribuição do Prémio Beatriz Lebre - Iscte, adiante designado por Prémio, aos estudantes que frequentem um curso conferente de grau do Iscte - Instituto Universitário de Lisboa, adiante designado por Iscte.
+1 - O presente Regulamento define o processo de atribuição do Prémio [nome] - Iscte, adiante designado por Prémio, aos estudantes que frequentem um curso conferente de grau do Iscte - Instituto Universitário de Lisboa, adiante designado por Iscte.
 
-2 - Considerando a importância de uma educação integral e humanista, este Prémio procura reconhecer um estudante que se distinga pela sua integridade (respeito pelos outros e ética) e cidadania ativa e participativa, procurando, simultaneamente, homenagear Beatriz Lebre, estudante do Mestrado em Psicologia Social e das Organizações do Iscte.
+2 - Considerando a importância de uma educação integral e humanista, este Prémio procura reconhecer um estudante que se distinga pela sua integridade (respeito pelos outros e ética) e cidadania ativa e participativa, procurando, simultaneamente, homenagear [nome], estudante do Mestrado em Psicologia Social e das Organizações do Iscte.
 
 3 - A distinção referida no número anterior pressupõe uma participação cívica pedagógica regular por parte do candidato, que contribua para a modificação do comportamento e para a construção de uma comunidade melhor, concretizada nomeadamente nas áreas de atuação social, cultural, artística e desportiva, e cujo reconhecimento seja declarado pelos seus pares.
 

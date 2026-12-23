@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ O Comité das Especialidades Farmacêuticas formulou pareceres favoráveis em 19
 
 A Comissão Europeia proferiu em 26 de Junho de 2003 a Decisão C (2003) 2135 que determina a alteração das autorizações de introdução no mercado dos medicamentos de uso humano, constantes do anexo I, com base nas conclusões científicas e nos motivos que constam do seu anexo II e no resumo das características do medicamento que consta do seu anexo III;
 
-delibera alterar as autorizações de introdução no mercado dos medicamentos Genotropin e Genotropin Miniquick, em conformidade com a Decisão C (2003) 2135, de 26 de Junho.
+delibera alterar as autorizações de introdução no mercado dos medicamentos [nome], em conformidade com a Decisão C (2003) 2135, de 26 de Junho.
 
 5 de Agosto de 2003. - O Conselho de Administração: António Faria Vaz, vice-presidente - A. Marques da Costa, vice-presidente - Manuel M. Neves Dias, vogal - Alexandra Bordalo, vogal.

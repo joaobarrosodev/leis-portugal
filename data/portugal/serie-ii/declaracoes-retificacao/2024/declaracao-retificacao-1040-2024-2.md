@@ -4,7 +4,7 @@ id: pt:dre:898710687:por
 title: Declaração de Retificação n.º 1040/2024/2
 short_title: null
 summary: Retifica o Aviso n.º 25367/2024/2, de 13 de novembro, publicado no Diário da República, 2.ª série, n.º 220, de 13
-  de novembro de 2024, referente à concessão de licença sem remuneração à assistente técnica Andreia Alexandra Patrício Ramalho.
+  de novembro de 2024, referente à concessão de licença sem remuneração à assistente técnica [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 1040/2024/2
 
-Na sequência da publicação do [Aviso n.º 25367/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/25367-2024-896447641) no Diário da República, 2.ª série, n.º 220, de 13 de novembro de 2024, referente à concessão de licença sem remuneração por 11 dias à assistente técnica Andreia Alexandra Patrício Ramalho, retifica-se o seguinte:
+Na sequência da publicação do [Aviso n.º 25367/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/25367-2024-896447641) no Diário da República, 2.ª série, n.º 220, de 13 de novembro de 2024, referente à concessão de licença sem remuneração por 11 dias à assistente técnica [nome], retifica-se o seguinte:
 
 Assim, onde se lê:
 

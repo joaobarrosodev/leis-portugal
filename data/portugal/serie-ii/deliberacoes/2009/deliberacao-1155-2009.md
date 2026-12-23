@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2190857:por
 title: Deliberação n.º 1155/2009
 short_title: null
-summary: Deliberação de delegação de competências no pró-reitor Doutor José António Raimundo Mendes da Silva
+summary: Deliberação de delegação de competências no pró-reitor Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

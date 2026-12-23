@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:889310852:por
 title: Deliberação n.º 1280/2024
 short_title: null
-summary: Extensão de encargos para a aquisição de ASV ― Autonomous Surface Vehicle para a Faculdade de Engenharia da Universidade
-  do Porto.
+summary: Extensão de encargos para a aquisição de ASV ― [nome] para a Faculdade de Engenharia da Universidade do Porto.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +104,7 @@ Deliberação do Conselho de Gestão CG. 12/09/2024
 
 Extensão de Encargos
 
-A Universidade do Porto pretende contratar a aquisição de ASV - Autonomous Surface Vehicle para a Faculdade de Engenharia no âmbito do projeto “C3-4OCEAN - Command and Control Center for Unmanned Vehicles to Support Bioeconomy Offshore Activities”, financiado pelos fundos do programa "Next Generation EU" do Plano de Recuperação e Resiliência (PRR) para 2021-2026.
+A Universidade do Porto pretende contratar a aquisição de ASV - [nome] para a Faculdade de Engenharia no âmbito do projeto “C3-4OCEAN - Command and Control Center for Unmanned Vehicles to Support Bioeconomy Offshore Activities”, financiado pelos fundos do programa "Next Generation EU" do Plano de Recuperação e Resiliência (PRR) para 2021-2026.
 
 Considerando que:
 

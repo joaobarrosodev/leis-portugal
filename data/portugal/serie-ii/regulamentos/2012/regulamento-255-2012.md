@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1008,7 +1010,7 @@ d) À vivência resultante, a fim de eliminar ou reduzir os efeitos negativos da
 
 3 - Sem prejuízo do disposto nos números anteriores, está dispensada da apresentação do estudo de tráfego previsto no artigo 40.º, a alteração do uso do rés do chão dos edifícios situados nos seguintes eixos:
 
-a) Avenida Sá da Bandeira e Ruas Tenente Valadim, Lourenço Almeida de Azevedo, Almeida Garrett, Alexandre Herculano, Oliveira de Matos e Castro Matoso;
+a) Avenida Sá da Bandeira e Ruas Tenente Valadim, [nome], Almeida Garrett, [nome], [nome];
 
 b) Rua Bernardo de Albuquerque;
 

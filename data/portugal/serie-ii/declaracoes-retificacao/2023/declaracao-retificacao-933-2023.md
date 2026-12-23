@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,19 +93,19 @@ validation:
 
 # Declaração de Retificação n.º 933/2023
 
-Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º 223, parte C, p. 83, de 17 de novembro de 2023, o [Despacho n.º 11674/2023](https://diariodarepublica.pt/dr/detalhe/despacho/11674-2023-224427125), que torna pública a exoneração do vínculo de emprego público da docente do quadro de escola Ana Cristina Pontedeira de Araújo Simões, procede-se à retificação do ato, nos termos do artigo 174.º do Código do Procedimento Administrativo:
+Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º 223, parte C, p. 83, de 17 de novembro de 2023, o [Despacho n.º 11674/2023](https://diariodarepublica.pt/dr/detalhe/despacho/11674-2023-224427125), que torna pública a exoneração do vínculo de emprego público da docente do quadro de escola [nome], procede-se à retificação do ato, nos termos do artigo 174.º do Código do Procedimento Administrativo:
 
 Onde se lê:
 
-«Ana Cristina Pondedeira de Araújo Simões»
+«[nome]»
 
 deve ler-se:
 
-«Ana Cristina Pontedeira de Araújo Simões»
+«[nome]»
 
 Procede-se à republicação do mesmo, produzindo efeitos retroativos a 1 de novembro de 2023:
 
-«Ao abrigo da alínea d) do artigo 4.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, faz-se pública a exoneração do vínculo de emprego público da docente do quadro de escola Ana Cristina Pontedeira de Araújo Simões, a seu pedido, ao abrigo do exposto nos artigos 303.º a 306.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com despacho favorável do diretor, datado de 2 de outubro de 2023, e com produção de efeitos a partir do dia 1 de novembro de 2023.»
+«Ao abrigo da alínea d) do artigo 4.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, faz-se pública a exoneração do vínculo de emprego público da docente do quadro de escola [nome], a seu pedido, ao abrigo do exposto nos artigos 303.º a 306.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com despacho favorável do diretor, datado de 2 de outubro de 2023, e com produção de efeitos a partir do dia 1 de novembro de 2023.»
 
 27 de novembro de 2023. - O Diretor, Jorge Manuel Fernandes Vaz Saleiro.
 

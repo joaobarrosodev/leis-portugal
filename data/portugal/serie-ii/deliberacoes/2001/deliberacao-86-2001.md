@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 86/2001
 
-Deliberação n.º 86/2001. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 24 de Novembro de 2000 (acta n.º 34/CA/2000), analisada a proposta/DSFIF/310, de 24 de Novembro de 2000, da Comissão de Avaliação de Transferências de Farmácias, relativa ao pedido de transferência da Farmácia Canavarro, sita na Rua da Restauração, 53, na cidade do Porto, formulado em 15 de Fevereiro de 2000, ouvida a ARS e as câmaras municipais competentes, deliberou autorizar a sua transferência conforme proposto para a Avenida de Calouste Gulbenkian, 1535, localidade de Matosinhos, freguesia da Senhora da Hora, concelho de Matosinhos, distrito do Porto, nos termos do disposto nos n.os 1.º a 6.º da [Portaria n.º 936-C/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-c-1999-451593), de 22 de Outubro.
+Deliberação n.º 86/2001. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 24 de Novembro de 2000 (acta n.º 34/CA/2000), analisada a proposta/DSFIF/310, de 24 de Novembro de 2000, da Comissão de Avaliação de Transferências de Farmácias, relativa ao pedido de transferência da Farmácia Canavarro, sita na Rua [morada], na cidade do Porto, formulado em 15 de Fevereiro de 2000, ouvida a ARS e as câmaras municipais competentes, deliberou autorizar a sua transferência conforme proposto para a Avenida de Calouste Gulbenkian, 1535, localidade de Matosinhos, freguesia da Senhora da Hora, concelho de Matosinhos, distrito do Porto, nos termos do disposto nos n.os 1.º a 6.º da [Portaria n.º 936-C/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-c-1999-451593), de 22 de Outubro.
 
 20 de Dezembro de 2000. - Pelo Conselho de Administração, o Presidente, Miguel Andrade.

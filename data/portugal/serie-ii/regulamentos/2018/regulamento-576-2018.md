@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ A criação de uma Unidade Local de Proteção Civil na freguesia do Curral das 
 
 A implementação desta subestrutura, que será enquadrada no sistema municipal de proteção civil, adquire uma importância estratégica nas políticas locais de ordenamento do território e de segurança e proteção civil, contribuindo para o desenvolvimento sustentável e harmonioso do Concelho.
 
-Considerando estes pressupostos, conforme consagrado no n.º 4, do artigo 22.º, do Regulamento Municipal de Proteção Civil, a CMPCCL deliberou, em reunião ordinária de 28 de abril de 2015, a constituição de uma ULPC para a freguesia do Curral das Freiras, bem como de um grupo de trabalho, constituído pelo Dr. Rui Fernandes (à data, Presidente da Associação Humanitária de Bombeiros Voluntários de Câmara de Lobos), pelo Sr. Fernando Gomes (Comandante da Corporação de Bombeiros Voluntários de Câmara de Lobos), pelo Sr. Manuel Salustino Jesus (Presidente da Junta de Freguesia do Curral das Freiras) e pelo Dr. Uriel Abreu (responsável pelo Serviço Municipal de Proteção Civil de Câmara de Lobos), que procedesse ao acompanhamento e monitorização do respetivo processo de constituição e implementação.
+Considerando estes pressupostos, conforme consagrado no n.º 4, do artigo 22.º, do Regulamento Municipal de Proteção Civil, a CMPCCL deliberou, em reunião ordinária de 28 de abril de 2015, a constituição de uma ULPC para a freguesia do Curral das Freiras, bem como de um grupo de trabalho, constituído pelo Dr. [nome] (à data, Presidente da Associação Humanitária de Bombeiros Voluntários de Câmara de Lobos), pelo Sr. [nome] (Comandante da Corporação de Bombeiros Voluntários de Câmara de Lobos), pelo Sr. [nome] (Presidente da Junta de Freguesia do Curral das Freiras) e pelo Dr. [nome] (responsável pelo Serviço Municipal de Proteção Civil de Câmara de Lobos), que procedesse ao acompanhamento e monitorização do respetivo processo de constituição e implementação.
 
 No exercício da responsabilidade e competência que a lei comete à Junta de Freguesia, no âmbito da alínea g), do n.º 2, do artigo 7.º, conjugado com a alínea f), do n.º 1, do artigo 9.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na atual redação, foi elaborado o presente regulamento, o qual, iniciou o procedimento e participação procedimental mediante proposta aprovada em reunião de Junta realizada em 22 de novembro de 2017, e, posteriormente em projeto aprovado pelo mesmo órgão, sendo posteriormente proposto pela Junta de Freguesia em 18 de dezembro de 2017, à Assembleia de Freguesia que, ao abrigo da alínea f), do n.º 1, do artigo 9.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 setembro, o aprovou na sessão.
 

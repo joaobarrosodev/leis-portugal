@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Edital n.º 214/2005 (2.ª série) - AP. - Alteração ao Regulamento do Ordenamento de Trânsito em Vila Nova de Poiares. - Jaime Carlos Marta Soares, presidente da Câmara Municipal de Vila Nova de Poiares:
 
-Torna público, nos termos do n.º 1 do artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e tendo em vista o ordenamento de trânsito do concelho, que esta Câmara Municipal, na sua reunião de 21 de Fevereiro de 2005, e a Assembleia Municipal, na sua sessão de 28 de Fevereiro de 2005, aprovaram, em aditamento ao Regulamento do Ordenamento do Trânsito do concelho, a colocação de placas de trânsito proibido a pesados nos lugares de Ventosa, Lixosa, Balteiro, Santa Maria, Vimieiro, Cabeças, Ribeira de Moinho, Paço de Cima e Paço de Baixo.
+Torna público, nos termos do n.º 1 do artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e tendo em vista o ordenamento de trânsito do concelho, que esta Câmara Municipal, na sua reunião de 21 de Fevereiro de 2005, e a Assembleia Municipal, na sua sessão de 28 de Fevereiro de 2005, aprovaram, em aditamento ao Regulamento do Ordenamento do Trânsito do concelho, a colocação de placas de trânsito proibido a pesados nos lugares de Ventosa, Lixosa, Balteiro, Santa Maria, Vimieiro, Cabeças, Ribeira de Moinho, [nome].
 
 Mais torna público, nos termos do n.º 1 do artigo 118.º do Código do Procedimento Administrativo, que o mesmo será submetido a discussão pública, no prazo de 30 dias.
 

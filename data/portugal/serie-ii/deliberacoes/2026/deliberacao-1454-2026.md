@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Neste enquadramento legal, de harmonia com o disposto no n.º 3 do artigo 95.º 
 
 1.º O Conselho de Gestão desta Universidade, em reunião de 30 de novembro de 2026, deliberou por unanimidade, delegar, sem prejuízo dos poderes de avocação e revogação e sem possibilidade de subdelegação, na Diretora do Departamento de Engenharia de Materiais e Cerâmica, conforme Despacho n.º 14411/2026, publicado no Diário da República, n.º 228, 2.ª série, de 24 de novembro:
 
-Professora Doutora Maria Georgina Macedo Miranda;
+Professora [nome];
 
 a) A competência e os poderes necessários, no âmbito da realização de despesas, para a prática dos atos enumerados nas alíneas subsequentes, desde que, em todos os casos, estejam asseguradas a cabimentação e o compromisso orçamentais:
 

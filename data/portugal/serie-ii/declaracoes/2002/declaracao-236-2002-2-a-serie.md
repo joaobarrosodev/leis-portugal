@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,27 +103,27 @@ Minuta parcial para a acta resumida da reunião extraordinária de 29 de Abril d
 
 Mesa:
 
-Presidente - Álvaro Castello-Branco.
+Presidente - [nome].
 
-1.º secretário - José Augusto Teixeira.
+1.º secretário - [nome].
 
-2.º secretário - António Alberto Sereno.
+2.º secretário - [nome].
 
 Presenças - feita a chamada, verificou-se a existência de quórum: 43 presenças. Eram 21 horas e 50 minutos.
 
-O Sr. Joaquim Faria e Almeida requereu a suspensão do mandato para o dia 19 de Abril, tendo sido convocado a substitui-lo o Sr. António Alberto de Oliveira Araújo Sereno.
+O Sr. [nome] requereu a suspensão do mandato para o dia 19 de Abril, tendo sido convocado a substitui-lo o Sr. [nome].
 
-Nos termos regimentais, reconheci a legitimidade do Sr. António Alberto de Oliveira Araújo Sereno.
+Nos termos regimentais, reconheci a legitimidade do Sr. [nome].
 
-Os Srs. Diogo Nuno de Gouveia Torres Feyo e Vasco Morais Soares requereram a suspensão do mandato para o dia 29, tendo sido convocados a substituí-los os Srs. Diogo Nuno Saldanha de Faria Lencastre e Maria João de Freitas Arriscado Nunes, respectivamente.
+Os Srs. [nome] requereram a suspensão do mandato para o dia 29, tendo sido convocados a substituí-los os Srs. [nome], respectivamente.
 
-A Sr.ª D. Maria do Carmo Gândara Oliveira requereu a suspensão do mandato para dia 29, tendo sido convocada a substituí-la a Sr.ª D. Maria do Céu Pato Rosa.
+A Sr.ª [nome] requereu a suspensão do mandato para dia 29, tendo sido convocada a substituí-la a Sr.ª [nome].
 
-O Sr. Presidente de Junta Luís Miguel Freitas e a Sr.ª Presidente de Junta Ana Maria Pereira requeiram a suspensão do mandato para o dia 29 de Abril, tendo sido substituídos pelos seus substitutos legais, Sr. Pedro Nuno Costa Sampaio e Maria Cecília Pinto da Silva Sampaio.
+O Sr. Presidente de Junta [nome] e a Sr.ª Presidente de Junta [nome] requeiram a suspensão do mandato para o dia 29 de Abril, tendo sido substituídos pelos seus substitutos legais, Sr. [nome].
 
 Moção sobre a eleição presidencial em Timor Leste - aprovada por unanimidade.
 
-Estiveram presentes o presidente da Câmara, a vereadora Sr.ª D. Isabel Oneto e os vereadores Srs. Paulo Morais, Marcelo Mendes Pinto, Ricardo Figueiredo, José Luís Catarino, Rodrigo Oliveira, Orlando Gaspar e Rui Sá.
+Estiveram presentes o presidente da Câmara, a vereadora Sr.ª [nome] e os vereadores Srs. [nome], [nome], [nome], [nome], [nome], [nome].
 
 [...]
 
@@ -389,7 +391,7 @@ A área das varandas abertas não será contabilizada como área bruta de constr
 
 9 - O disposto nos números anteriores não se aplica à torre da malha 5, por esta ser considerada um elemento excepcional.
 
-10 - Na malha 2, o piso vazado à cota da rua (cota 135) do lado da Rua Transversal 1 será de uso privativo dos condóminos da respectiva malha, devendo a vedação do lado da via pública ser assegurada por uma grade transparente que permita a visibilidade da rua para o interior da referida malha.
+10 - Na malha 2, o piso vazado à cota da rua (cota 135) do lado da Rua [morada] será de uso privativo dos condóminos da respectiva malha, devendo a vedação do lado da via pública ser assegurada por uma grade transparente que permita a visibilidade da rua para o interior da referida malha.
 
 11 - Na malha 4, caso pretenda construir-se um hotel, admitem-se as seguintes alterações ao desenho urbano pormenorizado na planta, cortes e alçados:
 
@@ -403,7 +405,7 @@ Os espaços privados de uso público a que ficam sujeitos os edifícios a constr
 
 ###### Artigo 21.º — Parcelas das malhas 2 e 3
 
-Os proprietários das parcelas das malhas 2 e 3 cedem para o domínio público municipal as áreas necessárias à implantação da Rua Transversal 2, conforme indicado na planta de reparcelamento, reservando para si a propriedade do espaço aéreo correspondente.
+Os proprietários das parcelas das malhas 2 e 3 cedem para o domínio público municipal as áreas necessárias à implantação da Rua [morada], conforme indicado na planta de reparcelamento, reservando para si a propriedade do espaço aéreo correspondente.
 
 #### SECÇÃO III — Zona de comércio
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Despacho (extracto) n.º 2816/2001 (2.ª série)
 
-Despacho (extracto) n.º 2816/2001 (2.ª série). - Por despacho do Secretário de Estado da Administração Pública e da Modernização Administrativa de 26 de Dezembro de 2000, proferido no uso das competências delegadas pelo n.º 1.2.5 do despacho n.º 24 307/99 do ministro da Reforma do Estado e da Administração Pública, publicado no Diário da República, 2.ª série, n.º 286, de 10 de Dezembro de 1999, e ao abirgo do disposto na alínea c) do n.º 2 do artigo 20.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, foi aceite o pedido de exoneração do licenciado Miguel José Sacadura Santos do cargo de gestor do PROFAP - Programa Integrado de Formação para a Modernização da Administração Pública, com efeitos a partir de 30 de Dezembro de 2000.
+Despacho (extracto) n.º 2816/2001 (2.ª série). - Por despacho do Secretário de Estado da Administração Pública e da Modernização Administrativa de 26 de Dezembro de 2000, proferido no uso das competências delegadas pelo n.º 1.2.5 do despacho n.º 24 307/99 do ministro da Reforma do Estado e da Administração Pública, publicado no Diário da República, 2.ª série, n.º 286, de 10 de Dezembro de 1999, e ao abirgo do disposto na alínea c) do n.º 2 do artigo 20.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, foi aceite o pedido de exoneração do licenciado [nome] do cargo de gestor do PROFAP - Programa Integrado de Formação para a Modernização da Administração Pública, com efeitos a partir de 30 de Dezembro de 2000.
 
 22 de Janeiro de 2001. - O Chefe do Gabinete, Norberto Rodrigues.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,21 +87,21 @@ validation:
 
 Por deliberação do Plenário do Conselho Superior do Ministério Público, de 9 de julho de 2025, foram renovadas, por três anos, as comissões de serviço, com efeitos a partir de 1 de setembro de 2025, aos seguintes magistrados:
 
-Licenciado José Joaquim Arrepia Ferreira, Procurador-Geral-Adjunto a exercer funções como Vogal do Conselho Consultivo da Procuradoria-Geral da República;
+Licenciado [nome], Procurador-Geral-Adjunto a exercer funções como Vogal do Conselho Consultivo da Procuradoria-Geral da República;
 
-Licenciado Carlos Alberto Correia de Oliveira, Procurador-Geral-Adjunto a exercer funções como Auditor Jurídico junto da Assembleia da República;
+Licenciado [nome], Procurador-Geral-Adjunto a exercer funções como Auditor Jurídico junto da Assembleia da República;
 
-Licenciado José Carlos de Oliveira Franco Pinheiro, Procurador-Geral-Adjunto a exercer funções no Supremo Tribunal de Justiça;
+Licenciado [nome], Procurador-Geral-Adjunto a exercer funções no Supremo Tribunal de Justiça;
 
-Licenciado José António Gomes Coelho, Procurador-Geral-Adjunto a exercer funções no Supremo Tribunal de Justiça;
+Licenciado [nome], Procurador-Geral-Adjunto a exercer funções no Supremo Tribunal de Justiça;
 
-Licenciada Maria Carolina Durão Pereira, Procuradora-Geral-Adjunta a exercer funções no Supremo Tribunal Administrativo;
+Licenciada [nome], Procuradora-Geral-Adjunta a exercer funções no Supremo Tribunal Administrativo;
 
-Licenciado Fernando Manuel da Luz Gomes, Procurador-Geral-Adjunto a exercer funções no Supremo Tribunal Administrativo;
+Licenciado [nome], Procurador-Geral-Adjunto a exercer funções no Supremo Tribunal Administrativo;
 
-Licenciado Rui Manuel Capela da Conceição, Procurador-Geral-Adjunto a exercer funções no Supremo Tribunal de Justiça, até 31 de outubro de 2025 ou até à data da sua jubilação, caso esta ocorra em momento anterior;
+Licenciado [nome], Procurador-Geral-Adjunto a exercer funções no Supremo Tribunal de Justiça, até 31 de outubro de 2025 ou até à data da sua jubilação, caso esta ocorra em momento anterior;
 
-Licenciado Paulo Alexandre Duarte dos Santos, Procurador-Geral-Adjunto a exercer funções no Supremo Tribunal de Justiça, até 31 de outubro de 2025 ou até à data da sua jubilação, caso esta ocorra em momento anterior.
+Licenciado [nome], Procurador-Geral-Adjunto a exercer funções no Supremo Tribunal de Justiça, até 31 de outubro de 2025 ou até à data da sua jubilação, caso esta ocorra em momento anterior.
 
 17 de julho de 2025. - A Secretária-Geral da Procuradoria-Geral da República, Carla Botelho.
 

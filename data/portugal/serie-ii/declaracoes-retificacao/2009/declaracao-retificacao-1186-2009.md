@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1186/2009
 
-Por ter saído inexacta a publicação no Diário da República, 2.ª série, n.º 76, de 20 de Abril de 2009, despacho (extracto) n.º 10 307/2009, relativamente à homologação dos contratos administrativos de provimento, referentes ao ano lectivo de 2008-2009, rectifica-se que onde se lê «Maria Sofia de Carvalho Melo» deve ler-se «Marta Sofia de Carvalho Melo».
+Por ter saído inexacta a publicação no Diário da República, 2.ª série, n.º 76, de 20 de Abril de 2009, despacho (extracto) n.º 10 307/2009, relativamente à homologação dos contratos administrativos de provimento, referentes ao ano lectivo de 2008-2009, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 27 de Abril de 2009. - O Presidente da Comissão Executiva Instaladora, Alberto Rui Monteiro da Silva.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:186409330:por
 title: Portaria n.º 584/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, 2.ª classe, ao Tenente-Coronel Amílcar dos Anjos Reis
+summary: Louvor e concessão da Medalha da Defesa Nacional, 2.ª classe, ao Tenente-Coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 584/2022
 
-Louvo, por proposta do diretor-geral da Policia Judiciária Militar, Tenente-Coronel NIM 00993683, Amílcar dos Anjos Reis, pelo seu excecional desempenho profissional, ao serviço da Unidade de Investigação Criminal, da Polícia Judiciária Militar, não só ao longo dos últimos dois anos e oito meses, enquanto desempenhou as funções de coordenador do Polo do Porto, mas também desde 5 de janeiro de 2011, momento no qual ingressou neste corpo superior de polícia.
+Louvo, por proposta do diretor-geral da Policia Judiciária Militar, Tenente-Coronel NIM [número], [nome], pelo seu excecional desempenho profissional, ao serviço da Unidade de Investigação Criminal, da Polícia Judiciária Militar, não só ao longo dos últimos dois anos e oito meses, enquanto desempenhou as funções de coordenador do Polo do Porto, mas também desde 5 de janeiro de 2011, momento no qual ingressou neste corpo superior de polícia.
 
 Ao longo da sua carreira de 41 anos de serviço efetivo revelou, no âmbito técnico-profissional, elevada competência, extraordinário desempenho e relevantes qualidades pessoais, pautando a sua conduta por uma permanente adaptabilidade e disponibilidade para fazer face aos desafios institucionalmente propostos. Mais recentemente, na qualidade de coordenador, demonstrou ser possuidor de elevada determinação, perseverança e espírito de sacrifício, conseguindo granjear nos seus superiores hierárquicos, a confiança plena para o desempenho da missão e/ou tarefas a si confiadas.
 
 Sendo o militar mais antigo no seu posto neste órgão de polícia criminal, sempre demonstrou ser um profissional dotado de forte versatilidade e abnegação, preocupado permanentemente em acrescentar valor à organização, implementando dinamismo, promovendo a mudança e procurando sistematicamente aliar esforços no sentido de dignificar a Polícia Judiciária Militar. De realçar ainda a sua atitude altamente pró-ativa de procurar mais elevados patamares de conhecimento, estabelecer novas pontes e consagrar as parcerias atinentes ao engrandecimento e nobilitação deste corpo superior de polícia.
 
-Face ao mencionado, revela-se de inteira justiça reconhecer publicamente o extraordinário desempenho tido pelo Tenente-Coronel Amílcar Reis ao longo da sua longa carreira militar, pelas suas relevantes qualidades e virtudes humanas e militares, que contribuíram significativamente para a eficiência, prestígio e cumprimento da missão do Exército, da Polícia Judiciária Militar e do Ministério da Defesa Nacional, sendo merecedor que os serviços por si prestados sejam considerados como relevantes e de elevado mérito.
+Face ao mencionado, revela-se de inteira justiça reconhecer publicamente o extraordinário desempenho tido pelo Tenente-Coronel [nome] ao longo da sua longa carreira militar, pelas suas relevantes qualidades e virtudes humanas e militares, que contribuíram significativamente para a eficiência, prestígio e cumprimento da missão do Exército, da Polícia Judiciária Militar e do Ministério da Defesa Nacional, sendo merecedor que os serviços por si prestados sejam considerados como relevantes e de elevado mérito.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e da Medalha Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Defesa Nacional, de 2.ª classe, ao Tenente-Coronel NIM 00993683, Amílcar dos Anjos Reis.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e da Medalha Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Defesa Nacional, de 2.ª classe, ao Tenente-Coronel NIM [número], [nome].
 
 13 de julho de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

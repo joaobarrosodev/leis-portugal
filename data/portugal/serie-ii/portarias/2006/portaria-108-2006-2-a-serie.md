@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 108/2006 (2.ª série)
 
-Portaria n.º 108/2006 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater aos quadros permanentes, nos termos do n.º 6 do artigo 206.º conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, do Estatuto dos Militares das Forças Armadas, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, o CAP CAV NIM 12837285, José Manuel Saraiva Augusto, QG/GML, por não ter efectuado a sua apresentação da situação de licença ilimitada.
+Portaria n.º 108/2006 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater aos quadros permanentes, nos termos do n.º 6 do artigo 206.º conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, do Estatuto dos Militares das Forças Armadas, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, o CAP CAV NIM [número], [nome], QG/GML, por não ter efectuado a sua apresentação da situação de licença ilimitada.
 
 Deve ser considerado nesta situação desde 2 de Novembro de 2005.
 

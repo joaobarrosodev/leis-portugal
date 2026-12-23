@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Nestes termos e ao abrigo das alíneas h) e v) do n.º 1 do artigo 16.º da [Lei
 
 Conforme disposto no n.º 3 do artigo 101.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o presente regulamento esteve em apreciação pública, podendo ser consultado na página eletrónica da autarquia em www.freguesiasaboia.pt e na secretaria da sede de Freguesia.
 
-Assim, Manuel José Pereira Guerreiro Martins, Presidente da Junta de Freguesia de Sabóia, torna público que foi aprovado em reunião de Junta de Freguesia, no dia 31 de março de 2016, e será submetido a sessão de Assembleia de Freguesia de 22 de abril de 2016.
+Assim, [nome], Presidente da Junta de Freguesia de Sabóia, torna público que foi aprovado em reunião de Junta de Freguesia, no dia 31 de março de 2016, e será submetido a sessão de Assembleia de Freguesia de 22 de abril de 2016.
 
 ### CAPÍTULO I — Disposições gerais
 
@@ -189,7 +191,7 @@ As candidaturas deverão conter:
 
 a) Ficha de caracterização da instituição fornecida pela Junta de Freguesia de Sabóia ou disponível na página eletrónica da autarquia, www.freguesiasaboia.pt, ver anexos.
 
-b) Comprovativo de autorização para consulta para a Junta de Freguesia de Sabóia da sua situação tributária e contributiva, nos sites das finanças e segurança social, ou certidões de não dívida à segurança social e às finanças regularizadas (Dados da Junta de Freguesia NIF: 507 212 304; NISS: 20007329309).
+b) Comprovativo de autorização para consulta para a Junta de Freguesia de Sabóia da sua situação tributária e contributiva, nos sites das finanças e segurança social, ou certidões de não dívida à segurança social e às finanças regularizadas (Dados da Junta de Freguesia NIF: 507 212 304; NISS: [número]).
 
 c) Relatório de atividades de contas do ano anterior, com cópia da ata de aprovação do mesmo em assembleia geral e cópia do parecer do conselho fiscal;
 

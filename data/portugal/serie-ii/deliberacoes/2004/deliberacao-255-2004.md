@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 255/2004
 
-Deliberação n.º 255/2004. - A firma Sociedade Farmacêutica Gestafarma, Lda., titular das autorizações de introdução no mercado (AIM) dos medicamentos Hypersex, comprimidos associação, consubstanciada na autorização com o registo n.º 9848507, Aminofilina Gestafarma, comprimido, 100 mg, concedida em 29 de Dezembro de 1982, Aminofilina Gestafarma, solução injectável, 240 mg/10 ml, consubstanciada na autorização com o registo n.º 9855908, Aminofilina Gestafarma, supositórios, 350 mg, consubstanciada na autorização com o registo n.º 9856104, e Vitanove, xarope associação, consubstanciada na autorização com o registo n.º 9847905, requereu ao INFARMED a revogação dos mesmos.
+Deliberação n.º 255/2004. - A firma Sociedade Farmacêutica [nome], Lda., titular das autorizações de introdução no mercado (AIM) dos medicamentos Hypersex, comprimidos associação, consubstanciada na autorização com o registo n.º [número], [nome], comprimido, 100 mg, concedida em 29 de Dezembro de 1982, [nome], solução injectável, 240 mg/10 ml, consubstanciada na autorização com o registo n.º [número], [nome], supositórios, 350 mg, consubstanciada na autorização com o registo n.º 9856104, e Vitanove, xarope associação, consubstanciada na autorização com o registo n.º 9847905, requereu ao INFARMED a revogação dos mesmos.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar as AIM dos medicamentos supramencionados e anular os respectivos registos no INFARMED.
 

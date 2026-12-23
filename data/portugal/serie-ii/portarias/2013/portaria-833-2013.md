@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,13 +112,13 @@ Tenente:
 
 Quadro de oficiais MED:
 
-ALF MED 135400-A, Marta Filipa Daniel Lages - DS.
+ALF MED [número], [nome] - DS.
 
-ALF MED 135453-B, Guilherme Coutinho Martins Mendes Simões - DS.
+ALF MED [número], [nome] - DS.
 
-ALF MED 135404-D, Tatiana Camoesas Calvinho Fonseca Santiago - DS.
+ALF MED [número], [nome] - DS.
 
-ALF MED 133792-A, Fábio Miguel dos Santos Mendes - AFA.
+ALF MED [número], [nome] - AFA.
 
 2 - As presentes promoções são realizada ao abrigo do n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfazerem necessidades de cariz operacional da Força Aérea, nomeadamente de desempenho de funções de comando e chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional, e que são indispensáveis para o cumprimento da missão.
 
@@ -126,6 +128,6 @@ ALF MED 133792-A, Fábio Miguel dos Santos Mendes - AFA.
 
 5 - São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-22 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+22 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207418956

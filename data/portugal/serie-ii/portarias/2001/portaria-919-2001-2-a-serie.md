@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 919/2001 (2.ª série)
 
-Portaria n.º 919/2001 (2.ª série). - Testemunhando o extraordinário empenhamento e relevante acção exercida em prol da eficiência, cumprimento e divulgação da missão da Marinha, quer no quadro geral da cooperação entre as Marinhas do Brasil e de Portugal quer, em particular, pelo contributo com que pela sua vasta cultura e através de inestimáveis obras publicadas concorreu de modo saliente para o prestígio de Portugal e da sua Marinha, nos termos do artigo 3.º do [Decreto n.º 49052](https://diariodarepublica.pt/dr/detalhe/decreto/49052-1969-200818), de 11 de Junho de 1969, concedo a medalha naval de Vasco da Gama ao embaixador do Brasil, Dr. Synesio Sampaio Goes Filho.
+Portaria n.º 919/2001 (2.ª série). - Testemunhando o extraordinário empenhamento e relevante acção exercida em prol da eficiência, cumprimento e divulgação da missão da Marinha, quer no quadro geral da cooperação entre as Marinhas do Brasil e de Portugal quer, em particular, pelo contributo com que pela sua vasta cultura e através de inestimáveis obras publicadas concorreu de modo saliente para o prestígio de Portugal e da sua Marinha, nos termos do artigo 3.º do [Decreto n.º 49052](https://diariodarepublica.pt/dr/detalhe/decreto/49052-1969-200818), de 11 de Junho de 1969, concedo a medalha naval de Vasco da Gama ao embaixador do Brasil, Dr. [nome].
 
 27 de Abril de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

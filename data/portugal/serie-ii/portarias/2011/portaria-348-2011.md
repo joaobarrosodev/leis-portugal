@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1332302:por
 title: Portaria n.º 348/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional de 1.ª classe ao coronel ENGEL Eduardo Agostinho de Paiva Brito Coelho
+summary: Concessão da medalha da defesa nacional de 1.ª classe ao coronel ENGEL [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 348/2011
 
-Louvo o coronel ENGEL Eduardo Agostinho de Paiva Brito Coe-lho pela forma extraordinariamente competente e dedicada como desempenhou, nos últimos 10 anos, as suas funções na Direcção-Geral de Armamento, agora Direcção-Geral de Armamento e Infra-Estruturas de Defesa (DGAIED), nomeadamente como chefe da Divisão de Projectos de Armamento, como director dos Serviços Industriais, Tecnológicos e Logísticos e, ultimamente, como assessor da direcção.
+Louvo o coronel ENGEL [nome] pela forma extraordinariamente competente e dedicada como desempenhou, nos últimos 10 anos, as suas funções na Direcção-Geral de Armamento, agora Direcção-Geral de Armamento e Infra-Estruturas de Defesa (DGAIED), nomeadamente como chefe da Divisão de Projectos de Armamento, como director dos Serviços Industriais, Tecnológicos e Logísticos e, ultimamente, como assessor da direcção.
 
-Durante este longo período o coronel Brito Coelho revelou sempre um apurado sentido de responsabilidade, demonstrando conhecimentos técnico-profissionais de excelente valor, que, associados a uma atitude ponderada, marcadamente afável, e pautada por elevado bom senso, permitiram que o seu contributo na identificação de soluções solidamente fundamentadas para o processo de tomada de decisão fosse sempre uma mais valia e uma referência.
+Durante este longo período o coronel [nome] revelou sempre um apurado sentido de responsabilidade, demonstrando conhecimentos técnico-profissionais de excelente valor, que, associados a uma atitude ponderada, marcadamente afável, e pautada por elevado bom senso, permitiram que o seu contributo na identificação de soluções solidamente fundamentadas para o processo de tomada de decisão fosse sempre uma mais valia e uma referência.
 
 Na fase final da sua permanência no Ministério da Defesa Nacional, em que desempenhou as funções de assessor na DGAIED, confinou uma vez mais a sua sólida competência técnica e a vasta experiência nas áreas dos projectos de armamento aeronáuticos, quer na preparação do lançamento de novos projectos quer no acompanhamento do desenvolvimento de outros, já em curso, sempre de uma forma responsável e com sentido de oportunidade, dando e transmitindo confiança aos decisores que assessorava.
 
-No recente desafio da participação de Portugal no desenvolvimento do projecto de uma nova aeronave militar de transporte, o coronel Brito Coelho demonstrou uma vez mais as suas excelentes qualidades de engenheiro, tendo-se destacado pela abrangência dos conhecimentos nas áreas das estruturas e sistemas aeronáuticos, na perspectiva do processo de industrialização a desenvolver. Sempre disponível para colaborar, foi com entusiasmo e sentido de missão que contribuiu com toda a sua experiência e cultura aeronáutica para a preparação da participação nacional num projecto reputadamente pioneiro para a engenharia aeronáutica nacional.
+No recente desafio da participação de Portugal no desenvolvimento do projecto de uma nova aeronave militar de transporte, o coronel [nome] demonstrou uma vez mais as suas excelentes qualidades de engenheiro, tendo-se destacado pela abrangência dos conhecimentos nas áreas das estruturas e sistemas aeronáuticos, na perspectiva do processo de industrialização a desenvolver. Sempre disponível para colaborar, foi com entusiasmo e sentido de missão que contribuiu com toda a sua experiência e cultura aeronáutica para a preparação da participação nacional num projecto reputadamente pioneiro para a engenharia aeronáutica nacional.
 
 Oficial correcto e aprumado, dotado de uma sólida formação humana, revelou elevados dotes de carácter e sólido espírito de lealdade no exercício de todas as funções que foi chamado a desempenhar nesta fase da sua carreira de militar e engenheiro aeronáutico.
 
-É com toda a justiça que louvo o coronel Eduardo Agostinho de Paiva Brito Coelho pela elevação, enorme competência e excelente desempenho evidenciados no cumprimento das actividades inerentes a todos os cargos que desempenhou na Direcção-Geral de Armamento e Infra-Estruturas de Defesa, considerando que os serviços por si prestados, ao longo dos últimos dez anos, muito contribuíram para a eficiência, prestígio e cumprimento da missão da Direcção-Geral onde prestou serviço e, consequentemente, do Ministério da Defesa Nacional.
+É com toda a justiça que louvo o coronel [nome] pela elevação, enorme competência e excelente desempenho evidenciados no cumprimento das actividades inerentes a todos os cargos que desempenhou na Direcção-Geral de Armamento e Infra-Estruturas de Defesa, considerando que os serviços por si prestados, ao longo dos últimos dez anos, muito contribuíram para a eficiência, prestígio e cumprimento da missão da Direcção-Geral onde prestou serviço e, consequentemente, do Ministério da Defesa Nacional.
 
-Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 1.ª classe ao coronel ENGEL Eduardo Agostinho de Paiva Brito Coelho.
+Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 1.ª classe ao coronel ENGEL [nome].
 
 19 de Janeiro de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

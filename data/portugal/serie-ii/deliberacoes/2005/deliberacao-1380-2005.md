@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1380/2005. - Por despacho do director da Faculdade de 27 de Setembro de 2005:
 
-Doutora Alexandra Matias Pereira da Cunha Coelho de Macedo, professora auxiliar - concedida equiparação a bolseiro no País no dia 10 de Outubro de 2005.
+Doutora [nome], professora auxiliar - concedida equiparação a bolseiro no País no dia 10 de Outubro de 2005.
 
-Doutora Alexandra Matias Pereira da Cunha Coelho de Macedo, professora auxiliar - concedida equiparação a bolseiro fora do País no período de 29 de Novembro a 3 de Dezembro de 2005.
+Doutora [nome], professora auxiliar - concedida equiparação a bolseiro fora do País no período de 29 de Novembro a 3 de Dezembro de 2005.
 
 3 de Outubro de 2005. - O Secretário, Manuel Sobral Torres.

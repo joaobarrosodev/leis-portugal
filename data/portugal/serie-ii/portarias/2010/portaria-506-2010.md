@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2785177:por
 title: Portaria n.º 506/2010
 short_title: null
-summary: Concessão da medalha de serviços distintos, grau prata, ao coronel de cavalaria Carlos José Vicente Sernadas
+summary: Concessão da medalha de serviços distintos, grau prata, ao coronel de cavalaria [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ validation:
 
 # Portaria n.º 506/2010
 
-Louvo o coronel de cavalaria, NIM 05116581, Carlos José Vicente Sernadas pelo elevado grau de profissionalismo e dedicação evidenciados no desempenho do cargo de chefe dos Serviços de Apoio que exerce, durante cerca de 22 meses, no Instituto de Estudos Superiores Militares (IESM).
+Louvo o coronel de cavalaria, NIM [número], [nome] pelo elevado grau de profissionalismo e dedicação evidenciados no desempenho do cargo de chefe dos Serviços de Apoio que exerce, durante cerca de 22 meses, no Instituto de Estudos Superiores Militares (IESM).
 
-O coronel Vicente Sernadas assumiu sempre uma postura pró-activa, garantindo a satisfação de todas as necessidades da delicada rotina do dia-a-dia no Instituto, devido à multiplicidade de requisitos administrativos que decorrem da actividade académica, envolvendo militares dos três ramos, da Guarda Nacional Republicana e de países amigos, e ainda dos inúmeros eventos que ocorrem no Instituto por solicitação de entidades externas.
+O coronel [nome] assumiu sempre uma postura pró-activa, garantindo a satisfação de todas as necessidades da delicada rotina do dia-a-dia no Instituto, devido à multiplicidade de requisitos administrativos que decorrem da actividade académica, envolvendo militares dos três ramos, da Guarda Nacional Republicana e de países amigos, e ainda dos inúmeros eventos que ocorrem no Instituto por solicitação de entidades externas.
 
-Com o IESM implantado num prédio do Exército e regendo-se por um protocolo assinado com aquele ramo, o coronel Vicente Sernadas garantiu um correcto relacionamento com os diversos interlocutores envolvidos, designadamente com a Messe de Oficiais de Pedrouços, sendo ainda capaz de ultrapassar dificuldades estruturais decorrentes da inexistência de alguns meios.
+Com o IESM implantado num prédio do Exército e regendo-se por um protocolo assinado com aquele ramo, o coronel [nome] garantiu um correcto relacionamento com os diversos interlocutores envolvidos, designadamente com a Messe de Oficiais de Pedrouços, sendo ainda capaz de ultrapassar dificuldades estruturais decorrentes da inexistência de alguns meios.
 
 Para além das actividades de rotina, dinamizou a reorganização incremental dos serviços de apoio, sem rupturas, adequando-os, aos modernos padrões gestionários dos organismos do Estado, apresentando várias propostas de normativo interno. Desenvolveu, ainda, estas tarefas num ambiente interno caracterizado pelo percurso de consolidação do IESM como instituto universitário e crescente exigência dos processos envolvidos, apesar das limitações existentes em pessoal civil e militar.
 
-A excelente actuação do coronel Vicente Sernadas foi decisiva para a resolução de diversas questões como as respeitantes à contratação de professores civis, à transferência do pessoal civil para o quadro do IESM e respectiva avaliação, à adopção do Sistema Integrado de Gestão da Defesa Nacional, à melhoria do sistema de planeamento e controlo, designadamente na área financeira, ao desenvolvimento dos sistemas de informação, à supervisão da realização de diversas obras de média dimensão e à adopção de medidas de protecção ambiental, visando um Instituto mais eficiente e funcional.
+A excelente actuação do coronel [nome] foi decisiva para a resolução de diversas questões como as respeitantes à contratação de professores civis, à transferência do pessoal civil para o quadro do IESM e respectiva avaliação, à adopção do Sistema Integrado de Gestão da Defesa Nacional, à melhoria do sistema de planeamento e controlo, designadamente na área financeira, ao desenvolvimento dos sistemas de informação, à supervisão da realização de diversas obras de média dimensão e à adopção de medidas de protecção ambiental, visando um Instituto mais eficiente e funcional.
 
 Oficial dotado de uma sólida formação humana, militar e técnica, praticando em elevado grau as virtudes da lealdade e da obediência, demonstrou, em todas as circunstâncias, elevada competência, extraordinário desempenho e relevantes qualidades pessoais e militares na execução das inúmeras e complexas tarefas inerentes ao desempenho do seu cargo.
 
-Pela qualidade e relevância do seu desempenho e extraordinária dedicação assumindo sempre uma postura frontal e de absoluta lealdade, disciplinada e disciplinadora, o coronel Carlos José Vicente Sernadas muito tem contribuído para o lustre, a honra e o prestígio do Instituto de Estudos Superiores Militares e do Ministério da Defesa Nacional, pelo que os serviços por si prestados devem ser considerados como extraordinários, relevantes e distintos.
+Pela qualidade e relevância do seu desempenho e extraordinária dedicação assumindo sempre uma postura frontal e de absoluta lealdade, disciplinada e disciplinadora, o coronel [nome] muito tem contribuído para o lustre, a honra e o prestígio do Instituto de Estudos Superiores Militares e do Ministério da Defesa Nacional, pelo que os serviços por si prestados devem ser considerados como extraordinários, relevantes e distintos.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e na alínea b) do n.º 1 do artigo 16.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao coronel de cavalaria Carlos José Vicente Sernadas.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e na alínea b) do n.º 1 do artigo 16.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao coronel de cavalaria [nome].
 
 17 de Junho de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

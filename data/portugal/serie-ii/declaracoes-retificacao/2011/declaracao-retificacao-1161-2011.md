@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1161/2011
 
-Por ter sido publicada com inexactidão a deliberação n.º 1364/2011 no Diário da República, 2.ª série, n.º 135, a p. 29754, de 15 de Julho de 2011, rectifica-se que onde se lê «técnica superior Ana Alexandra Fernandes da Silva» deve ler-se «assistente técnica Ana Alexandra Fernandes da Silva».
+Por ter sido publicada com inexactidão a deliberação n.º 1364/2011 no Diário da República, 2.ª série, n.º 135, a p. [número], de [número], rectifica-se que onde se lê «técnica superior [nome]» deve ler-se «assistente técnica [nome]».
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

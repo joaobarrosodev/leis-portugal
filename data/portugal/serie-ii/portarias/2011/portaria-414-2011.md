@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1340868:por
 title: Portaria n.º 414/2011
 short_title: null
-summary: Passagem à reserva do coronel NAV (032463-K) Miguel Paulo de Sousa Gonçalves
+summary: Passagem à reserva do coronel NAV ([número]) [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais NAV
 
-COR NAV SUPRA 032463-K Miguel Paulo de Sousa Gonçalves CPESFA
+COR NAV SUPRA [número] [nome]
 
 Conta esta situação desde 01MAR10.
 
-30 de Setembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+30 de Setembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204424896

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ Nos termos das alíneas d) e e) do artigo 199.º da Constituição, o Conselho d
 
 1 - Nomear vogais do conselho de administração do mesmo Instituto as entidades a seguir indicadas:
 
-1.1 - O mestre em Economia António Manuel da Silva Osório, assistente da Faculdade de Economia do Porto.
+1.1 - O mestre em Economia [nome], assistente da Faculdade de Economia do Porto.
 
-1.2 - O engenheiro agrónomo José António de Sousa Canha, assessor principal da carreira de engenheiro da Direcção Regional de Agricultura do Ribatejo e Oeste, cuja nomeação reveste a natureza de substituição, tendo em vista o disposto na parte final do n.º 3 do artigo 2.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
+1.2 - O engenheiro agrónomo [nome], assessor principal da carreira de engenheiro da Direcção Regional de Agricultura do Ribatejo e Oeste, cuja nomeação reveste a natureza de substituição, tendo em vista o disposto na parte final do n.º 3 do artigo 2.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
 
 1.3 - As entidades ora nomeadas exercerão as suas funções em regime de requisição, nos termos do n.º 1 do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
 
-2 - Reconhecer interesse público à presente nomeação, nos termos e para efeitos do disposto na alínea c) do n.º 1 do artigo 19.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), aplicável, no caso, à comissão de serviço, como director de serviços de Desenvolvimento Rural da Direcção Regional de Agricultura do Ribatejo e Oeste, em que o ora nomeado, em regime de substituição, engenheiro agrónomo José António de Sousa Canha se encontra investido e que por força do presente reconhecimento fica suspensa.
+2 - Reconhecer interesse público à presente nomeação, nos termos e para efeitos do disposto na alínea c) do n.º 1 do artigo 19.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), aplicável, no caso, à comissão de serviço, como director de serviços de Desenvolvimento Rural da Direcção Regional de Agricultura do Ribatejo e Oeste, em que o ora nomeado, em regime de substituição, engenheiro agrónomo [nome] se encontra investido e que por força do presente reconhecimento fica suspensa.
 
 3 - A presente resolução produz efeitos a partir de 7 de Janeiro de 2000.
 

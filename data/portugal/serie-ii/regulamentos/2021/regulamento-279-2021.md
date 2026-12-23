@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -812,7 +814,7 @@ f) Dirigir a Rede de Museus, assegurando a implementação das estruturas adequa
 
 g) Assegurar a direção e gestão dos Auditórios Municipais, das galerias de exposição, dos depósitos e armazéns de equipamentos e materiais da área da cultura, operacionalizando as atividades e utilização dos mesmos, gerindo os recursos humanos e património a eles afetos e elaborar relatórios do funcionamento dos mesmos;
 
-h) Dirigir o Quartel das Artes Dr. Alípio Sol;
+h) Dirigir o Quartel das Artes Dr. [nome];
 
 i) Proceder à programação e gestão dos equipamentos culturais municipais;
 

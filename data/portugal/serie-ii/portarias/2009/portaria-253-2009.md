@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2134868:por
 title: Portaria n.º 253/2009
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ ADMAER 106121-G, Paula Cristina Veloso Costa de Passos Sousa
+summary: Promoção ao posto de TCOR do MAJ ADMAER [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,14 +102,14 @@ Quadro de Oficiais ADMAER:
 
 Tenente-coronel:
 
-MAJ ADMAER Q 106121-G Paula Cristina Veloso Costa de Passos Sousa DFFA
+MAJ ADMAER Q [número] [nome]
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ADMAER 074453-A Armindo Manuel Elias Barroso de Sampaio, verificada em 2 de Setembro de 2008.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ADMAER [número] [nome], verificada em 2 de Setembro de 2008.
 
 Conta a antiguidade e os efeitos administrativos desde 2 de Setembro de 2008.
 
-Fica colocada na respectiva lista de antiguidades à esquerda do TCOR ADMAER 037802-L João Carlos Monteiro Pessanha.
+Fica colocada na respectiva lista de antiguidades à esquerda do TCOR ADMAER [número] [nome].
 
 É integrada no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-2 de Setembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, Jorge Manuel da Silva Fernandes Leça, MGEN/PILAV.
+2 de Setembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], MGEN/PILAV.

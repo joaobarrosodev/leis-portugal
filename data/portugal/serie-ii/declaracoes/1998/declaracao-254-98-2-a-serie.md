@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -73,14 +75,14 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:55034688:por
-  label: Confirmado o estatuto de utilidade pública da Fundação D. Luís I, com sede em Cascais, pelo(a) Despacho n.º 9844/2014
+  label: Confirmado o estatuto de utilidade pública da Fundação [nome] I, com sede em Cascais, pelo(a) Despacho n.º 9844/2014
     - Diário da República n.º 146/2014, Série II de 2014-07-31
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/9844-2014-55034688
   date: '2014-07-31'
 - type: amended_by
   target: pt:dre:147688772:por
-  label: Renovado por cinco anos, com efeitos a 01.08.2019, o estatuto de utilidade pública da Fundação D. Luís I pelo(a)
-    Despacho n.º 10903/2020 - Diário da República n.º 217/2020, Série II de 2020-11-06
+  label: Renovado por cinco anos, com efeitos a 01.08.2019, o estatuto de utilidade pública da Fundação [nome] I pelo(a) Despacho
+    n.º 10903/2020 - Diário da República n.º 217/2020, Série II de 2020-11-06
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/10903-2020-147688772
   date: '2020-11-06'
 article_structure:

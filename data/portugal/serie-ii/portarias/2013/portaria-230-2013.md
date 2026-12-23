@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 230/2013
 
-O Palacete Belmarço, projetado em 1912 por Manuel Joaquim Norte Júnior, é um importante exemplar de arquitetura residencial burguesa, revivalista e eclética da segunda metade do século XIX e inícios do século XX. Esta encomenda particular, entregue a um dos mais conceituados arquitetos da época, acompanha o esforço de atualização arquitetónica de Faro, demonstrando o desejo de acompanhar o que de mais moderno se fazia na capital.
+O Palacete Belmarço, projetado em 1912 por [nome], é um importante exemplar de arquitetura residencial burguesa, revivalista e eclética da segunda metade do século XIX e inícios do século XX. Esta encomenda particular, entregue a um dos mais conceituados arquitetos da época, acompanha o esforço de atualização arquitetónica de Faro, demonstrando o desejo de acompanhar o que de mais moderno se fazia na capital.
 
 Situado no centro histórico da cidade, junto a uma das portas da cidade medieval, o edifício conjuga a exuberância das fachadas, onde se destacam a volumetria do torreão do terceiro piso, a diversidade das molduras dos vãos e os revestimentos de cantaria, com uma cuidada decoração interior que associa elementos revivalistas com outros já característicos da Arte Nova. O conjunto constitui o mais interessante e imponente testemunho de arquitetura revivalista farense, sendo igualmente notável pelo seu excelente enquadramento urbanístico.
 

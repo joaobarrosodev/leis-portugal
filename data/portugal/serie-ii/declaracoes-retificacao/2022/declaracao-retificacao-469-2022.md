@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 9182/2022](https://diarioda
 
 Onde se lê:
 
-«Ana Isabel Sequeira Carvalho, como Professor Adjunto Convidado, em regime de tempo parcial (90 %), pelo período de 01 de março de 2022 a 12 de setembro de 2022, auferindo o vencimento previsto na tabela do pessoal docente do ensino superior politécnico.»
+«[nome], como Professor Adjunto Convidado, em regime de tempo parcial (90 %), pelo período de 01 de março de 2022 a 12 de setembro de 2022, auferindo o vencimento previsto na tabela do pessoal docente do ensino superior politécnico.»
 
 deve ler-se:
 
-«Ana Margarida da Gama Pereira Antunes de Carvalho, como Professor Adjunto Convidado, em regime de tempo parcial (90 %), pelo período de 01 de março de 2022 a 12 de setembro de 2022, auferindo o vencimento previsto na tabela do pessoal docente do ensino superior politécnico.»
+«[nome], como Professor Adjunto Convidado, em regime de tempo parcial (90 %), pelo período de 01 de março de 2022 a 12 de setembro de 2022, auferindo o vencimento previsto na tabela do pessoal docente do ensino superior politécnico.»
 
 10 de maio de 2022. - O Administrador, José Manuel Gomes.
 

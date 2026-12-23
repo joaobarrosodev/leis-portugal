@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Portaria n.º 32/2006 (2.ª série)
 
-Portaria n.º 32/2006 (2.ª série). - Manda o Governo, pelo Ministro de Estado e da Administração Interna, ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, promover, por escolha, ao posto de major, em conformidade com o previsto na alínea d) do artigo 198.º do mesmo Estatuto, o capitão de cavalaria (1900436) Raul José Monteiro de Pina Araújo Abreu (do quadro da Guarda Nacional Republicana), a contar de 22 de Julho de 2003, de acordo com a alínea b) do n.º 1 do artigo 125.º do EMGNR, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, em consequência da promoção ao posto imediato do major de infantaria (1840027) Francisco Ferreira Matos de Sousa.
+Portaria n.º 32/2006 (2.ª série). - Manda o Governo, pelo Ministro de Estado e da Administração Interna, ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, promover, por escolha, ao posto de major, em conformidade com o previsto na alínea d) do artigo 198.º do mesmo Estatuto, o capitão de cavalaria ([número]) [nome] (do quadro da Guarda Nacional Republicana), a contar de 22 de Julho de 2003, de acordo com a alínea b) do n.º 1 do artigo 125.º do EMGNR, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, em consequência da promoção ao posto imediato do major de infantaria ([número]) [nome].
 
-Este oficial deverá ser colocado na lista de antiguidade do seu posto e quadro à esquerda do major de cavalaria (1900439) João Manuel Sanches da Silva.
+Este oficial deverá ser colocado na lista de antiguidade do seu posto e quadro à esquerda do major de cavalaria ([número]) [nome].
 
 5 de Dezembro de 2005. - O Ministro de Estado e da Administração Interna, António Luís Santos Costa.

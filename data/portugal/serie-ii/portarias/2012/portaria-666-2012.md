@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3310767:por
 title: Portaria n.º 666/2012
 short_title: null
-summary: Classifica como monumento de interesse público o Cinema Batalha, na Praça da Batalha, 47, Porto, freguesia de Santo
-  Ildefonso, concelho e distrito do Porto
+summary: Classifica como monumento de interesse público o [nome], na Praça da Batalha, 47, Porto, freguesia de Santo Ildefonso,
+  concelho e distrito do Porto
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ validation:
 
 # Portaria n.º 666/2012
 
-Projetado pelo arquiteto Artur Andrade em 1944 e inaugurado em 1947, o edifício do Cinema Batalha implanta-se num terreno escasso e de acentuado declive, fatores que, embora dificultando as condições de desenho de espaços e circuitos, não impediram uma expressão plástica e arquitetónica de audaz modernidade.
+Projetado pelo arquiteto [nome] em 1944 e inaugurado em 1947, o edifício do [nome] implanta-se num terreno escasso e de acentuado declive, fatores que, embora dificultando as condições de desenho de espaços e circuitos, não impediram uma expressão plástica e arquitetónica de audaz modernidade.
 
 Numa firme opção do arquiteto, a plateia resulta curta, permitindo a inserção de um foyer, elemento de circulação e distribuição de público inerente a esta tipologia de edifícios, permitindo ainda a construção de uma tribuna que assenta sobre as paredes do referido foyer. O balcão, com maior escala e lotação, surge projetado para o interior da sala, tornando-se assim a peça dominante do conjunto.
 
-O hall de entrada é ladeado por duas pinturas murais de Júlio Pomar e, no exterior, o edifício apresenta um extenso vitral curvilíneo corrido e só interrompido pelo baixo-relevo da autoria de Américo Braga. Mais do que a plasticidade das obras, o seu conteúdo sofreu a censura e a incompreensão do regime político de então e quer a escultura como a pintura foram refeitos ao sabor do discurso de Estado, facto que desencadeou larga controvérsia nos meios sociais e culturais da cidade e do País.
+O hall de entrada é ladeado por duas pinturas murais de [nome] e, no exterior, o edifício apresenta um extenso vitral curvilíneo corrido e só interrompido pelo baixo-relevo da autoria de [nome]. Mais do que a plasticidade das obras, o seu conteúdo sofreu a censura e a incompreensão do regime político de então e quer a escultura como a pintura foram refeitos ao sabor do discurso de Estado, facto que desencadeou larga controvérsia nos meios sociais e culturais da cidade e do País.
 
-A classificação do Cinema Batalha tem por base os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, como o caráter matricial do bem, o seu valor estético e técnico intrínseco, a sua conceção arquitetónica e urbanística e o que nele se reflete do ponto de vista da memória coletiva.
+A classificação do [nome] tem por base os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, como o caráter matricial do bem, o seu valor estético e técnico intrínseco, a sua conceção arquitetónica e urbanística e o que nele se reflete do ponto de vista da memória coletiva.
 
 Foram cumpridos os procedimentos de audição dos interessados, previstos no artigo 27.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, e no artigo 25.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, de acordo com o disposto nos artigos 100.º e seguintes do Código do Procedimento Administrativo.
 
@@ -116,7 +118,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo único — Classificação
 
-É classificado como monumento de interesse público o Cinema Batalha, na Praça da Batalha, 47, Porto, freguesia de Santo Ildefonso, concelho e distrito do Porto, conforme planta constante do anexo da presente portaria e que dela faz parte integrante.
+É classificado como monumento de interesse público o [nome], na Praça da Batalha, 47, Porto, freguesia de Santo Ildefonso, concelho e distrito do Porto, conforme planta constante do anexo da presente portaria e que dela faz parte integrante.
 
 24 de outubro de 2012. - O Secretário de Estado da Cultura, Francisco José Viegas.
 

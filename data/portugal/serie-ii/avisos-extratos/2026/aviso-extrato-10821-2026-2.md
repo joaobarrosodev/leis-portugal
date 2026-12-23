@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -114,7 +116,7 @@ validation:
 
 # Aviso (extrato) n.º 10821/2026/2
 
-Em cumprimento do disposto na alínea c) do n.º 1 do artigo 4.º da Lei n.º 35/2014, de 20 de junho, torna-se público que, por despacho da Senhora Diretora-geral da Autoridade Tributária e Aduaneira, foi renovada a comissão de serviço da inspetora tributária e aduaneira Maria Helena de Jesus Vaz, no cargo de diretora de serviços, da Direção de Serviços do Imposto sobre o Rendimento das Pessoas Singulares (DSIRS), ao abrigo do disposto no artigo 23.º da Lei n.º 2/2004, de 15 de janeiro, alterada e republicada pela Lei n.º 64/2011, de 22 de dezembro, com a última redação introduzida pela Lei n.º 128/2015, de 3 de setembro, com início de efeitos a 01.07.2026.
+Em cumprimento do disposto na alínea c) do n.º 1 do artigo 4.º da Lei n.º 35/2014, de 20 de junho, torna-se público que, por despacho da Senhora Diretora-geral da Autoridade Tributária e Aduaneira, foi renovada a comissão de serviço da inspetora tributária e aduaneira [nome], no cargo de diretora de serviços, da Direção de Serviços do Imposto sobre o Rendimento das Pessoas Singulares (DSIRS), ao abrigo do disposto no artigo 23.º da Lei n.º 2/2004, de 15 de janeiro, alterada e republicada pela Lei n.º 64/2011, de 22 de dezembro, com a última redação introduzida pela Lei n.º 128/2015, de 3 de setembro, com início de efeitos a 01.07.2026.
 
 > Retificado pelo/a [Declaração de Retificação n.º 532/2026/2 - Diário da República n.º 118/2026, Série II de 2026-06-22](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/532-2026-1134399064), com efeitos a partir de 2026-05-12.
 

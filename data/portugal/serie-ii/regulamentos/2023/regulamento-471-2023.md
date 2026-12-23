@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -247,7 +249,7 @@ g) A quantia resultante da aplicação do fator de capitação:
 
 1 - Os beneficiários do Cartão Social Municipal, poderão usufruir das seguintes regalias:
 
-a) No acesso às Piscinas Municipais e em todos os eventos no Cine Teatro Camacho Costa de acordo com o disposto no Regulamento das Taxas, Preços e Outras Receitas do Município de Odemira;
+a) No acesso às Piscinas Municipais e em todos os eventos no [nome] de acordo com o disposto no Regulamento das Taxas, Preços e Outras Receitas do Município de Odemira;
 
 b) Nas tarifas de utilização do serviço de abastecimento de água, utilização do serviço de saneamento de águas residuais, de serviços auxiliares de limpeza de fossas e utilização do serviço de resíduos sólidos urbanos de acordo com o disposto no Regulamento das Taxas, Preços e Outras Receitas do Município de Odemira;
 
@@ -259,7 +261,7 @@ e) Reembolso de 50 % em tratamentos dentários, até um limite de 100,00 (euro),
 
 f) Esterilização gratuita de dois canídeos e dois gatídeos, por ano, por beneficiário no CRO-Centro de Recolha de Odemira. Para beneficiar desta medida é obrigatório que o animal esteja devidamente registado e com as vacinas em dia.
 
-2 - Os beneficiários do Cartão Social Municipal com idade igual ou superior a 65 anos, poderão, ainda, usufruir das seguintes regalias no acesso às Piscinas Municipais e em todos os eventos no Cine Teatro Camacho Costa de acordo com o disposto no Regulamento das Taxas, Preços e Outras Receitas do Município de Odemira.
+2 - Os beneficiários do Cartão Social Municipal com idade igual ou superior a 65 anos, poderão, ainda, usufruir das seguintes regalias no acesso às Piscinas Municipais e em todos os eventos no [nome] de acordo com o disposto no Regulamento das Taxas, Preços e Outras Receitas do Município de Odemira.
 
 3 - Os beneficiários do Cartão Social Municipal poderão ainda vir a usufruir de benefícios que constem em Regulamentos ou Normas do Município, quando identificado.
 

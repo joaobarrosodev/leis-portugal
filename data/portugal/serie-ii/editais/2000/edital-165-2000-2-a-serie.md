@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,43 +92,43 @@ validation:
 
 # Edital n.º 165/2000 (2.ª série)
 
-Edital n.º 165/2000 (2.ª série). - Por despacho de 16 de Fevereiro de 2000 do vice-reitor da Universidade Técnica de Lisboa, Prof. F. Ramôa Ribeiro, proferido por delegação, é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 881/99 (2.ª série), publicado no Diário da República, 2.ª série, n.º 221, de 21 de Setembro de 1999, para provimento de um lugar de professor catedrático do 2.º grupo de disciplinas da Faculdade de Medicina Veterinária, nos seguintes termos:
+Edital n.º 165/2000 (2.ª série). - Por despacho de 16 de Fevereiro de 2000 do vice-reitor da Universidade Técnica de Lisboa, Prof. [nome], proferido por delegação, é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 881/99 (2.ª série), publicado no Diário da República, 2.ª série, n.º 221, de 21 de Setembro de 1999, para provimento de um lugar de professor catedrático do 2.º grupo de disciplinas da Faculdade de Medicina Veterinária, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Manuel Luís Correia Matos Beja, professor catedrática da Faculdade de Medicina da Universidade de Coimbra.
+Doutor [nome], professor catedrática da Faculdade de Medicina da Universidade de Coimbra.
 
-Doutor Gustavo José Correia Neves Nobre, professor catedrático da Faculdade de Medicina da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade de Lisboa.
 
-Doutor José Augusto Fleming Torrinha, professor catedrático da Faculdade de Medicina da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade do Porto.
 
-Doutor Mário Passalaqua Arala Chaves, professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
+Doutor [nome], professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
 
-Doutora Maria Wanda Fernandes de Freitas Canas Ferreira, professora catedrática do Instituto de Higiene e Medicina Tropical da Universidade Nova de Lisboa.
+Doutora [nome], professora catedrática do Instituto de Higiene e Medicina Tropical da Universidade Nova de Lisboa.
 
-Doutor António Silvério Limão Oliveira, professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
 
-Doutor Jorge Calado Antunes Correia, professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
 
-Doutor Joaquim Alberto da Cruz e Silva, professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
 
-Doutor Alfredo Jorge Silva, professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
 
-Doutor Tito Horácio Fernandes, professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
 
-Doutor Armando Carvalho Louza, professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
 
-Doutor José Manuel do Nascimento Martins Gonçalves, professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
 
-Doutor José Robalo Silva, professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
 
-Doutora Maria Lucília do Espírito Santo Lourenço Pires Ferreira, professora catedrática da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
 
-Doutora Maria da Conceição da Cunha e Vasconcelos Peleteiro, professora catedrática da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
 
-Doutor Eduardo Carlos da Silva Marques Fontes, professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Medicina Veterinária, da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

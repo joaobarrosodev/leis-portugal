@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,12 +84,12 @@ validation:
 
 # Deliberação n.º 183/2008
 
-Concurso interno geral de acesso para a categoria de enfermeiro especialista de saúde materna e obstétrica do quadro de pessoal da maternidade Dr. Alfredo da Costa, aberto por aviso publicado no Diário da República, 2.ª série, n.º 92, de 14 de Maio de 2007.
+Concurso interno geral de acesso para a categoria de enfermeiro especialista de saúde materna e obstétrica do quadro de pessoal da maternidade Dr. [nome], aberto por aviso publicado no Diário da República, 2.ª série, n.º 92, de 14 de Maio de 2007.
 
 Por deliberação do Conselho de administração da Maternidade Dr. Alfredo da Costa de 18 de Dezembro de 2007:
 
-Maria Manuela Mamede da Palma, Enfermeira Especialista, escalão 8, índice 285 com nomeação definitiva do quadro de pessoal do Hospital Central de Faro, foi nomeada para a Categoria de Enfermeira Especialista em Saúde Materna e Obstétrica, escalão 8, índice 285 do quadro de pessoal da Maternidade Dr. Alfredo da Costa.
+[nome], Enfermeira Especialista, escalão 8, índice 285 com nomeação definitiva do quadro de pessoal do Hospital Central de Faro, foi nomeada para a Categoria de Enfermeira Especialista em Saúde Materna e Obstétrica, escalão 8, índice 285 do quadro de pessoal da Maternidade Dr. Alfredo da Costa.
 
-Ana Paula Lopes Ferreira Cândido, Enfermeira Graduada, escalão 2 - índice 140 com nomeação definitiva do quadro de pessoal da Maternidade Dr. Alfredo da Costa, foi nomeada para a Categoria de Enfermeira Especialista em Saúde Materna e Obstétrica, escalão 1, índice 153 do mesmo quadro de pessoal.
+[nome], Enfermeira Graduada, escalão 2 - índice 140 com nomeação definitiva do quadro de pessoal da Maternidade Dr. Alfredo da Costa, foi nomeada para a Categoria de Enfermeira Especialista em Saúde Materna e Obstétrica, escalão 1, índice 153 do mesmo quadro de pessoal.
 
 4 de Janeiro de 2008. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

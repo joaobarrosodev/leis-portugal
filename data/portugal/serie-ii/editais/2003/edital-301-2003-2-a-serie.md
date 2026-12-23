@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 301/2003 (2.ª série)
 
-Edital n.º 301/2003 (2.ª série). - A Doutora Maria Isabel Amorim de Azevedo, professora catedrática da Faculdade de Medicina da Universidade do Porto, vice-reitora da mesma Universidade, faz saber que, pelo prazo de 30 dias úteis a contar da publicação do presente edital no Diário da República, se abre concurso documental para o provimento de uma vaga de professor associado do 8.º grupo (Neuropsiquiatria) da Faculdade de Medicina desta Universidade.
+Edital n.º 301/2003 (2.ª série). - A Doutora [nome], professora catedrática da Faculdade de Medicina da Universidade do Porto, vice-reitora da mesma Universidade, faz saber que, pelo prazo de 30 dias úteis a contar da publicação do presente edital no Diário da República, se abre concurso documental para o provimento de uma vaga de professor associado do 8.º grupo (Neuropsiquiatria) da Faculdade de Medicina desta Universidade.
 
 Em conformidade com o estipulado nos artigos 37.º, 38.º, 41.º, 42.º e 43.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, observar-se-ão as seguintes disposições:
 
@@ -146,6 +148,6 @@ IV - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administra
 
 E para constar se lavrou o presente edital, que vai ser afixado nos lugares de estilo.
 
-E eu, Arnaldo António Gomes de Azevedo, director de serviços de Pessoal e Expediente da Reitoria e Serviços Centrais da Universidade do Porto, o subscrevi.
+E eu, [nome], director de serviços de Pessoal e Expediente da Reitoria e Serviços Centrais da Universidade do Porto, o subscrevi.
 
 13 de Março de 2003. - A Vice-Reitora, Isabel Azevedo.

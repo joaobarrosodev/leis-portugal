@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -217,7 +219,7 @@ f) Certificado curricular, passado pelo estabelecimento de ensino superior que f
 
 g) Documento legal comprovativo da autorização do curso e plano curricular;
 
-h) Ficha ENES;
+h) [nome];
 
 i) Documento comprovativo da aprovação nas provas para maiores de 23 anos (se for o caso);
 

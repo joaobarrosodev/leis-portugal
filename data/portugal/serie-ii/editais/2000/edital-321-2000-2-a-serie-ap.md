@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1242,7 +1244,7 @@ g) Fornecer as cópias de projectos de construção ou loteamento, bem como as c
 
 h) Conceber novos métodos de processamento da informação por si recolhida e aperfeiçoar os existentes, visando a eficácia e celeridade das respostas às solicitações dos particulares;
 
-i) Elaborar os mapas com informação para INE e Finanças.
+i) Elaborar os mapas com informação para [nome].
 
 ###### ARTIGO 48.º — Núcleo de Licenciamento de Obras Particulares
 

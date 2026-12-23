@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ validation:
 
 Através do despacho do Presidente da Comissão de Coordenação e Desenvolvimento Regional do Algarve, de 31.12.2014, foi aprovada a alteração em regime procedimental simplificado da delimitação da Reserva Ecológica Nacional (REN) do concelho de Aljezur, aprovada pela Resolução do Conselho de Ministros n.º 162/1996, de 19 de setembro, alterada pela Portaria n.º 595/2010, de 29 de julho.
 
-A alteração da delimitação da REN de Aljezur, ilustrada no mapa anexo à presente publicação, e tendo por objetivo a viabilização de um empreendimento de turismo em espaço rural considerado pelo Município de Aljezur como merecedor do reconhecimento de interesse turístico municipal, é efetuada ao abrigo do disposto no artigo 16.º-A do [Decreto-Lei n.º 166/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2008-453518), de 22 de agosto, alterado e republicado pelo [Decreto-Lei n.º 239/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2012-191514), de 2 de novembro, com a redação introduzida no artigo 20.º, n.os 4 e 5, pelo [Decreto-Lei n.º 96/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2013-498122), de 19 de julho.
+A alteração da delimitação da [nome], ilustrada no mapa anexo à presente publicação, e tendo por objetivo a viabilização de um empreendimento de turismo em espaço rural considerado pelo Município de Aljezur como merecedor do reconhecimento de interesse turístico municipal, é efetuada ao abrigo do disposto no artigo 16.º-A do [Decreto-Lei n.º 166/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2008-453518), de 22 de agosto, alterado e republicado pelo [Decreto-Lei n.º 239/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2012-191514), de 2 de novembro, com a redação introduzida no artigo 20.º, n.os 4 e 5, pelo [Decreto-Lei n.º 96/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2013-498122), de 19 de julho.
 
 O despacho do Presidente da Comissão de Coordenação e Desenvolvimento Regional do Algarve, acima mencionado, encontra-se disponível para consulta em www.ccdr-alg.pt.
 

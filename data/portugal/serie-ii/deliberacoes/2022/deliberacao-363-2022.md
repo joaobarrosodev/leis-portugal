@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 Na sequência do procedimento concursal para admissão a estágio com vista à atribuição do grau de especialista, no ramo de Nutrição, no âmbito dos cuidados de saúde primários, aberto pelo Aviso n.º 12314 -B/2018, publicado no Diário da República, 2.ª série, n.º 164, de 27 de agosto, conjugado com o disposto no artigo 22.º da [Portaria n.º 796/94](https://diariodarepublica.pt/dr/detalhe/portaria/796-1994-657244), de 7 de setembro, e da alínea f) do n.º 2 do [Despacho n.º 3658/2021](https://diariodarepublica.pt/dr/detalhe/despacho/3658-2021-161058247), de 9 de abril de 2021, encontrando-se subdelegado no Conselho Diretivo desta ACSS, I. P., a designação dos elementos do conselho de coordenação dos estágios dos técnicos superiores de saúde, torna-se público que, por deliberação do Conselho Diretivo desta ACSS, I. P., foram designados, pelo período de quatro anos, renovável, os membros do Conselho de Coordenação dos Estágios de Técnicos Superiores de Saúde do ramo de Nutrição, o qual será composto pelos seguintes elementos:
 
-Dr.ª Marta João Mesquita Pereira Domingues Nunes, Diretora do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde da Administração Central do Sistema de Saúde, I. P., na qualidade de Presidente;
+Dr.ª [nome], Diretora do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde da Administração Central do Sistema de Saúde, I. P., na qualidade de Presidente;
 
-Dr.ª Elsa Cristina Timóteo Feliciano, assistente principal da carreira dos técnicos superiores de saúde, ramo de nutrição, do ACES Baixo Mondego, da Administração Regional de Saúde do Centro, I. P.;
+Dr.ª [nome], assistente principal da carreira dos técnicos superiores de saúde, ramo de nutrição, do ACES Baixo Mondego, da Administração Regional de Saúde do Centro, I. P.;
 
-Dr. Nuno Silva Santos Nunes, assistente principal da carreira dos técnicos superiores de saúde, ramo de nutrição, do Centro Hospitalar de Setúbal, E. P. E.
+Dr. [nome], assistente principal da carreira dos técnicos superiores de saúde, ramo de nutrição, do Centro Hospitalar de Setúbal, E. P. E.
 
 3 de março de 2022. - O Presidente do Conselho Diretivo, Victor Herdeiro.
 

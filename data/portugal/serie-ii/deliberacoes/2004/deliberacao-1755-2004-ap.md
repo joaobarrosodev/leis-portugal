@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 1755/2004 - AP. - Por deliberação do conselho de administra
 
 Serviços de âmbito sub-regional:
 
-Elisabete Almeida Fernandes - início em 26 de Fevereiro de 2004.
+[nome] - início em 26 de Fevereiro de 2004.
 
 Centro de Saúde da Maia e Águas Santas, US, da Maia:
 
-Adriana Manuela Pereira Faria Carvalho - início em 9 de Fevereiro de 2004.
+[nome] - início em 9 de Fevereiro de 2004.
 
 Centro de Saúde de Paços de Ferreira:
 
-Rui Augusto Costa Pereira - início em 8 de Março de 2004.
+[nome] - início em 8 de Março de 2004.
 
 6 de Agosto de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

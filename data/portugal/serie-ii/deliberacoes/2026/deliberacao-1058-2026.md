@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,57 +102,11 @@ Considerando:
 
 2 - A publicação da [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, que aprova os Estatutos do IEFP, I. P., os quais estabelecem a organização interna dos serviços centrais e dos serviços desconcentrados e operam transformações significativas com vista a racionalizar os recursos e a garantir ganhos de eficácia e eficiência nos diversos níveis de intervenção. Assim, ao abrigo dos artigos 4.º e 5.º dos Estatutos do Instituto do Emprego e Formação Profissional, I. P., aprovados pela [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, o Conselho Diretivo delibera designar, para a Delegação Regional do Algarve, em regime de substituição e até à conclusão do respetivo procedimento concursal para recrutamento e provimento, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, conforme previsto no artigo 31.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, os seguintes trabalhadores, que detêm a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo:
 
-O licenciado, António Manuel dos Santos Palma, no cargo de Diretor de Unidade da Unidade do Emprego e Formação Profissional, dos Serviços de Coordenação Regional, da Delegação Regional do Algarve, com efeitos a 1 de setembro de 2026.
+O licenciado, [nome], no cargo de Diretor de Unidade da Unidade do Emprego e Formação Profissional, dos Serviços de Coordenação Regional, da Delegação Regional do Algarve, com efeitos a 1 de setembro de 2026.
 
 Nota Curricular
 
-António Manuel dos Santos Palma
-
-Nascido a [data].
-
-É licenciado em Gestão de Empresas pela Universidade do Algarve (1993).
-
-Mestrado em Relações Interculturais - Universidade Aberta 2016-2018 (Parte Letiva).
-
-Experiência Profissional:
-
-Diretor Serviços de Emprego e Formação Profissional, na Delegação Regional do Algarve/IEFP, I. P., desde 01 de junho de 2026
-
-Desempenhou, em regime de suplência, as funções de Delegado Regional entre 26-01-2026 e 31-05-2026.
-
-Diretor Serviços de Emprego e Formação Profissional, na Delegação Regional do Algarve/IEFP, I. P., de 1 de abril de 2020 a 25-01-2026.
-
-Diretor Adjunto do Centro de Emprego e Formação Profissional de Faro/IEFP, I. P. de 22 de fevereiro de 2016 a 31 março de 2020
-
-Coordenador de Núcleo, do Núcleo do Emprego da Direção de Serviços de Emprego e Formação Profissional, na Delegação Regional do Algarve/IEFP, I. P. de novembro de 2012 a fevereiro de 2016.
-
-Diretor do Centro de Emprego de Faro do IEFP, I. P. de agosto de 2000 a novembro de 2012.
-
-Coordenador do Núcleo de Serviços de Gestão, do Centro de Emprego de Faro/IEFP, I. P. de agosto de 1997 a agosto de 2000.
-
-Técnico Superior do Centro de Emprego de Faro/IEFP, I. P. de janeiro de 1995 a agosto de 1997.
-
-Funções anteriormente exercidas:
-
-Setor bancário: Banco Pinto & Sotto Mayor de 1 setembro a 31 dezembro de 1994, apoio à Direção, com as funções de apoio à gestão, em Lisboa (sede).
-
-I.A.P.M.E.I. - Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento - de 1 de novembro de 1992 a 5 de setembro de 1993.
-
-Analista de projetos de investimento Ensino: - Professor da disciplina de matemática a turmas do 7.º e 9.º Ano na Escola Secundária Francisco Lopes, em Olhão de 24 de setembro de 1992 a 23 de novembro de 1992
-
-Professor da disciplina de matemática a turmas do 7.º e 9.º Ano e da disciplina de Contabilidade Geral a turmas do Ensino Complementar, em Unidades Capitalizáveis, Escola Secundária João de Deus, em Faro de 20 de setembro de 1991 a 31 de agosto de 1992.
-
-Outras formações, cargos e competências:
-
-Membro n.º 12238 da Câmara dos Técnicos Oficiais de Contas;
-
-Presidente da Cruz Vermelha Portuguesa da Delegação de Moncarapacho - Fuseta em regime de voluntariado, de 17 de fevereiro de 2014 a fevereiro de 2016;
-
-Membro Efetivo dos Corpos Sociais - Conselho Fiscal da Santa Casa da Misericórdia de Faro de 2002 a 2018;
-
-Programa de Formação em Gestão Pública (FORGEP) no Instituto Nacional de Administração, em Lisboa, abril de 2014.
-
-Bons conhecimentos de Línguas. B2 Inglês e B2 Espanhol.
+[…]
 
 2026-09-03. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

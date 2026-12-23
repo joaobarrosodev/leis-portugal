@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +85,8 @@ validation:
 
 # Portaria n.º 1409/2001 (2.ª série)
 
-Portaria n.º 1409/2001 (2.ª série). - Por portaria de 18 de Julho de 2001 do general CEME, foi graduado no posto de major, nos termos da alínea a) do n.º 1 do artigo 69.º do EMFAR, o CAP INF 03921489, Pedro Fernandes Guerra.
+Portaria n.º 1409/2001 (2.ª série). - Por portaria de 18 de Julho de 2001 do general CEME, foi graduado no posto de major, nos termos da alínea a) do n.º 1 do artigo 69.º do EMFAR, o CAP INF [número], [nome].
 
 Conta a graduação no posto de major desde 10 de Agosto de 2001, data a partir da qual tem direito aos vencimentos do novo posto.
 
-20 de Julho de 2001. - No impedimento, o Chefe da Repartição, Pedro Miguel Calado Gomes da Silva, TCOR ART.
+20 de Julho de 2001. - No impedimento, o Chefe da Repartição, [nome], TCOR ART.

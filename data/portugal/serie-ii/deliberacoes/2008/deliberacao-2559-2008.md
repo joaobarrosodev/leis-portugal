@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Por deliberação do Conselho de Administração de 20.08.2008, prorrogado o regime de horário acrescido aos Técnicos de Diagnóstico e Terapêutica do Quadro deste Hospital abaixo mencionados, até 31.10.2008:
 
-- Ana Paula Viegas Martins Ferreira, Técnica Especialista de 1.ª classe de Fisioterapia
+- [nome], Técnica Especialista de 1.ª classe de Fisioterapia
 
-- Cândida Augusta Rodrigues Bandeira Castro da Silva, Técnica Especialista de ACSP
+- [nome], Técnica Especialista de ACSP
 
-- Maria Moniz Almeida Monge Ferreira Vidal, Técnica Especialista de 1.ª classe de Dietética
+- [nome], Técnica Especialista de 1.ª classe de Dietética
 
-- Selene do Rosário Pereira Nunes, Técnica de 1.ª classe de ACSP
+- [nome], Técnica de 1.ª classe de ACSP
 
-- Victor Manuel Gouveia do Carmo Ferreira, Técnico Especialista de 1.ª classe de Radiologia
+- [nome], Técnico Especialista de 1.ª classe de Radiologia
 
-4 de Setembro de 2008. - A Técnica Superior de 1.ª Classe, Jacinta Charneca.
+4 de Setembro de 2008. - A Técnica Superior de 1.ª Classe, [nome].

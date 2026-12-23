@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1239073:por
 title: Declaração de Rectificação n.º 1923/2009
 short_title: null
-summary: Rectifica o aviso relativo à exoneração de Nuno Miguel Brites de Sá Alves
+summary: Rectifica o aviso relativo à exoneração de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Por ter saído com inexactidão no D.R. n.º 128, II série de 6 de Julho de 200
 
 Onde se lê:
 
-Nuno Miguel Brites de Sá Alves - técnico de administração tributária adjunto ..., nos termos do n.º 4 do artigo 88.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27/02, na redacção conferida pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31/12.
+[nome] - técnico de administração tributária adjunto ..., nos termos do n.º 4 do artigo 88.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27/02, na redacção conferida pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31/12.
 
 Deve ler-se:
 
-Nuno Miguel Brites de Sá Alves - técnico de administração tributária adjunto ..., por aplicação da alínea b) do n.º 1 e do n.º 2 do artigo 32.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27/02.
+[nome] - técnico de administração tributária adjunto ..., por aplicação da alínea b) do n.º 1 e do n.º 2 do artigo 32.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27/02.
 
 3 de Agosto de 2009. - A Chefe de Divisão, Ângela Santos.
 

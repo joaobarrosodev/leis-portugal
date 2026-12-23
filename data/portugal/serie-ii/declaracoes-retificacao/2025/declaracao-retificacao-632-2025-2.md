@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 632/2025/2
 
-No [Aviso n.º 14445/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/14445-2025-920673554), publicado no Diário da República, 2.ª série, n.º 109, de 6 de junho de 2025, onde se lê «Adjunta - Marta Sofia da Costa Vinhas, professora do quadro do Agrupamento» deve ler-se «Adjunta - Marta Sofia da Costa Vinhas, professora do quadro de zona pedagógica».
+No [Aviso n.º 14445/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/14445-2025-920673554), publicado no Diário da República, 2.ª série, n.º 109, de 6 de junho de 2025, onde se lê «Adjunta - [nome], professora do quadro do Agrupamento» deve ler-se «Adjunta - [nome], professora do quadro de zona pedagógica».
 
 6 de junho de 2025. - A Diretora, Maria Fernanda da Costa Cachada.
 

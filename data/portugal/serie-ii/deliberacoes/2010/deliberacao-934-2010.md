@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,36 +88,36 @@ Por deliberação do Conselho de Administração do Hospital de Faro, E. P. E. d
 
 Reabilitação
 
-Ana Cláudia da Silva Custódio
+[nome]
 
-Ana Sofia Marques Rodrigues
+[nome]
 
 Médico-Cirúrgica
 
-Cláudia Jorge de Sousa Oliveira
+[nome]
 
 Saúde Materna e Obstétrica
 
-Carla Sofia Rocha Albino
+[nome]
 
-Mónica Sofia Pereira dos Santos
+[nome]
 
 Saúde Mental e Psiquiatria
 
-Margarida Serrano Soares
+[nome]
 
 Saúde Infantil e Pediatria
 
-Ana Cristina Roque Guerreiro
+[nome]
 
-Inês Alexandra Machado Domingos
+[nome]
 
 Comunitária
 
-Lina Maria Godinho Cristina
+[nome]
 
-Orlando José Santos Rocha Vilar
+[nome]
 
-11.05.2010. - A Técnica Superior, Maria Noémia R. S. Santos.
+11.05.2010. - A Técnica Superior, [nome].
 
 203273626

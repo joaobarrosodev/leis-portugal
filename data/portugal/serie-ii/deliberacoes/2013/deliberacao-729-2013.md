@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Após homologação por deliberação de 26.02.2013 do Conselho de Administraç�
 
 Candidatos Aprovados:
 
-1.º Carla Sofia Sanches Silva, com dezanove valores.
+1.º [nome], com dezanove valores.
 
 Candidatos Excluídos:
 
-Ana Eduarda Martins Ribeiro, excluída por falta de comparência à entrevista Eva Maria Ramos Vicente Gonçalves, excluída por falta de comparência à entrevista Filipa Isabel Simões Veríssimo, excluída por falta de comparência à entrevista Joana Pereira da Maia, excluída por falta de comparência à entrevista Maria Joana de Sá Ferreira, excluída por falta de comparência à entrevista Maria Manuela Pereira Bernarda da Fonseca Matos, excluída por falta de comparência à entrevista Nuno Gonçalves Gomes Fernandes Madeira, excluída por falta de comparência à entrevista
+[nome], excluída por falta de comparência à entrevista [nome], excluída por falta de comparência à entrevista [nome], excluída por falta de comparência à entrevista [nome], excluída por falta de comparência à entrevista [nome], excluída por falta de comparência à entrevista [nome], excluída por falta de comparência à entrevista [nome], excluída por falta de comparência à entrevista
 
 A lista de ordenação final, e a correspondente homologação, foi notificado o candidato e afixada no placard do serviço de recursos humanos (isento de fiscalização prévia do Tribunal de Contas).
 

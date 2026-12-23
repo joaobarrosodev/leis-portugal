@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Portaria n.º 1234/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 Quadro de oficiais TABST - major:
 
-CAP TABST Q (040452-H) Henrique Manuel de Oliveira Ferreira - DGMFA.
+CAP TABST Q ([número]) [nome] - DGMFA.
 
-CAP TABST Q (040455-B) Artur Agostinho Ferrão de Figueiredo - DMA.
+CAP TABST Q ([número]) [nome] - DMA.
 
-Preenchem respectivamente as vagas em aberto no respectivo quadro especial pelas promoções ao posto imediato dos MAJ TABST (012905-E) José Luís Fernandes Vicente e (012910-A) Carlos Manuel da Cruz Carvalheiro, verificadas em 1 de Fevereiro de 2000.
+Preenchem respectivamente as vagas em aberto no respectivo quadro especial pelas promoções ao posto imediato dos MAJ TABST ([número]) [nome] e ([número]) [nome], verificadas em 1 de Fevereiro de 2000.
 
 Ficam colocados na respectiva lista de antiguidade por esta ordem e contam a antiguidade e os efeitos administrativos desde 1 de Fevereiro de 2000.
 

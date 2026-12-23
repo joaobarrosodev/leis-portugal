@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 99/2006 (2.ª série)
 
-Portaria n.º 99/2006 (2.ª série). - Louvo o tenente-coronel de infantaria NIM 00624685, Nuno Álvaro Pereira Bastos Rocha, pela forma excepcionalmente dedicada e altamente competente como tem vindo a exercer as suas funções na Direcção-Geral de Armamento e Equipamentos de Defesa.
+Portaria n.º 99/2006 (2.ª série). - Louvo o tenente-coronel de infantaria NIM [número], [nome], pela forma excepcionalmente dedicada e altamente competente como tem vindo a exercer as suas funções na Direcção-Geral de Armamento e Equipamentos de Defesa.
 
 Oficial íntegro, muito leal e dotado de apurado sentido crítico, capacidade de análise e inteligência, soube aliar de forma notável este conjunto de atributos à sua sólida preparação técnico-militar, desenvolvendo um intenso e profícuo trabalho em apoio da prossecução dos objectivos superiormente cometidos à DGAED.
 
@@ -100,8 +102,8 @@ Demonstrando notável espírito de missão e de iniciativa e invulgar capacidade
 
 A sua competência e qualidades ficaram também comprovadas no plano internacional pelos resultados que conseguiu durante a participação em reuniões e visitas de trabalho a países amigos e aliados, que muito contribuíram para fundamentar a tomada de decisões superiores e para estreitar as ligações institucionais com departamentos estrangeiros congéneres da DGAED.
 
-Durante este período, de cerca de dois anos, o tenente-coronel de infantaria Nuno Álvaro Pereira Bastos Rocha comprovou ser dotado de excelentes qualidades profissionais e humanas que o qualificam, justamente, como um oficial distinto, merecedor do reconhecimento público, devendo os serviços por si prestados ser considerados como extraordinários, relevantes e distintos, dos quais resultou honra e lustre para a defesa nacional e para Portugal.
+Durante este período, de cerca de dois anos, o tenente-coronel de infantaria [nome] comprovou ser dotado de excelentes qualidades profissionais e humanas que o qualificam, justamente, como um oficial distinto, merecedor do reconhecimento público, devendo os serviços por si prestados ser considerados como extraordinários, relevantes e distintos, dos quais resultou honra e lustre para a defesa nacional e para Portugal.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 16.º, ambos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos de prata ao tenente-coronel de infantaria Nuno Álvaro Pereira Bastos Rocha.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 16.º, ambos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos de prata ao tenente-coronel de infantaria [nome].
 
 19 de Dezembro de 2005. - O Ministro da Defesa Nacional, Luís Filipe Marques Amado.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -332,7 +334,7 @@ QUADRO N.º 4
 | História da Arte da Antiguidade Tardia | HAHA | Semestral | 168 | 38 | 0 | 26 | 0 | 0 | 0 | 0 | 0 | 64 | 6 |  |
 | História da Arte do Barroco | HAHA | Semestral | 168 | 38 | 0 | 26 | 0 | 0 | 0 | 0 | 0 | 64 | 6 |  |
 | História da Arte do Renascimento | HAHA | Semestral | 168 | 38 | 0 | 26 | 0 | 0 | 0 | 0 | 0 | 64 | 6 |  |
-| História da Arte do Renascimento e do Barroco em Portugal | HAHAP | Semestral | 168 | 38 | 0 | 26 | 0 | 0 | 0 | 0 | 0 | 64 | 6 |  |
+| História da Arte do [nome] em Portugal | HAHAP | Semestral | 168 | 38 | 0 | 26 | 0 | 0 | 0 | 0 | 0 | 64 | 6 |  |
 | História da Arte do Século XIX | HAHA | Semestral | 168 | 38 | 0 | 26 | 0 | 0 | 0 | 0 | 0 | 64 | 6 |  |
 | História da Arte do Século XX | HAHA | Semestral | 168 | 38 | 0 | 26 | 0 | 0 | 0 | 0 | 0 | 64 | 6 |  |
 | História da Arte dos Séculos XIX e XX em Portugal | HAHAP | Semestral | 168 | 38 | 0 | 26 | 0 | 0 | 0 | 0 | 0 | 64 | 6 |  |
@@ -419,7 +421,7 @@ QUADRO N.º 8
 | Total | Contacto(1) |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | T | TP | PL | TC | S | E | OT | O | Horas totais<br>de contacto |  |  |  |  |  |  |
 | As Artes e a expansão Portuguesa | HAHAP | Semestral | 168 | 38 | 0 | 26 | 0 | 0 | 0 | 0 | 0 | 64 | 6 |  |
-| História da Arte do Renascimento e do Barroco em Portugal | HAHAP | Semestral | 168 | 38 | 0 | 26 | 0 | 0 | 0 | 0 | 0 | 64 | 6 |  |
+| História da Arte do [nome] em Portugal | HAHAP | Semestral | 168 | 38 | 0 | 26 | 0 | 0 | 0 | 0 | 0 | 64 | 6 |  |
 | História da Arte dos Séculos XIX e XX em Portugal | HAHAP | Semestral | 168 | 38 | 0 | 26 | 0 | 0 | 0 | 0 | 0 | 64 | 6 |  |
 | História da Arte Românica e Gótica em Portugal | HAHAP | Semestral | 168 | 38 | 0 | 26 | 0 | 0 | 0 | 0 | 0 | 64 | 6 |  |
 | Opção Condicionada | HAHA | Semestral | 168 | 38 | 0 | 26 | 0 | 0 | 0 | 0 | 0 | 64 | 6 | Optativa - Valor médio de horas de contacto. |

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 Abertura de procedimento concursal de seleção internacional para a contratação de doutorado(a) para Projeto de investigação Lisboa-01-0145-FEDER029348, ao abrigo do [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, alterado pela [Lei n.º 57/2017](https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503), de 19 de julho.
 
-Maria de Lurdes Reis Rodrigues, Reitora do ISCTE-IUL, torna público que por seu despacho 28 de novembro de 2018, se encontra aberto pelo prazo de 15 dias úteis contados do dia útil imediato ao da publicação do presente edital, concurso de seleção internacional para um (1) lugar de doutorado/a, de nível inicial, para o exercício de atividades de investigação na área científica de Psicologia, no Centro de Investigação e Intervenção Social do ISCTE-IUL, no âmbito do Projeto n.º 029348, com a designação «Refeições Escolares Sustentáveis - O potencial das cantinas públicas na transição em larga escala para refeições de origem vegetal nas escolas», tendo como Investigador Responsável João Daniel de Sousa Graça, cujo financiamento foi aprovado pela Comissão Diretiva do Programa Operacional Regional de Lisboa em 2018-09-13, na sua componente FEDER, pela Fundação para a Ciência e Tecnologia, I. P. e homologada pela Tutela, na sua componente nacional.
+Maria de Lurdes Reis Rodrigues, Reitora do ISCTE-IUL, torna público que por seu despacho 28 de novembro de 2018, se encontra aberto pelo prazo de 15 dias úteis contados do dia útil imediato ao da publicação do presente edital, concurso de seleção internacional para um (1) lugar de doutorado/a, de nível inicial, para o exercício de atividades de investigação na área científica de Psicologia, no Centro de Investigação e Intervenção Social do ISCTE-IUL, no âmbito do Projeto n.º 029348, com a designação «Refeições Escolares Sustentáveis - O potencial das cantinas públicas na transição em larga escala para refeições de origem vegetal nas escolas», tendo como Investigador Responsável [nome], cujo financiamento foi aprovado pela Comissão Diretiva do Programa Operacional Regional de Lisboa em 2018-09-13, na sua componente FEDER, pela Fundação para a Ciência e Tecnologia, I. P. e homologada pela Tutela, na sua componente nacional.
 
 A abertura do presente procedimento concursal decorre da decisão de financiamento pela FCT do projeto intitulado «Refeições Escolares Sustentáveis [SUSTAINMEALS] - O potencial das cantinas públicas na transição em larga escala para refeições de origem vegetal nas escolas» (ref. Lisboa-01-0145-FEDER029348), apresentado pelo Instituto Universitário de Lisboa (ISCTE-IUL) e pelo Instituto de Ciências Sociais da Universidade de Lisboa (ICS-ULisboa), o qual prevê a contratação de um/a doutorado/a para o desempenho de funções de investigação científica.
 
@@ -263,7 +265,7 @@ XII - Audiência de interessados/as
 
 XIII - Constituição do júri
 
-Em conformidade com o artigo 13.º do [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), o júri é constituído pela Doutora Carla Marina Madureira de Matos Moleiro, Diretora do CIS-IUL, que preside, pelo Doutor João Daniel de Sousa Graça, Investigador de Pós-Doutoramento no Instituto de Ciências Sociais da Universidade de Lisboa e Coordenador do Projeto SUSTAINMEALS e pela Doutora Cristina Isabel Albuquerque Godinho, Professora Auxiliar Convidada no ISCTE-IUL. É vogal suplente a Doutora Marília Ester Prada Fernandes, Investigadora do ISCTE-IUL.
+Em conformidade com o artigo 13.º do [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), o júri é constituído pela Doutora [nome], Diretora do CIS-IUL, que preside, pelo Doutor [nome], Investigador de Pós-Doutoramento no Instituto de Ciências Sociais da Universidade de Lisboa e Coordenador do Projeto SUSTAINMEALS e pela Doutora [nome], Professora Auxiliar Convidada no ISCTE-IUL. É vogal suplente a Doutora [nome], Investigadora do ISCTE-IUL.
 
 XIV - Política de não discriminação e de igualdade de acesso
 

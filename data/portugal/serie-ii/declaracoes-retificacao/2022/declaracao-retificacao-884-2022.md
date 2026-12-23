@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido detetada uma inexatidão na identificação dos contactos das junta
 
 Onde se lê:
 
-«A junta médica funcionará nas instalações da Unidade de Saúde Pública do Agrupamento de Centros de Saúde do Grande Porto VI - Porto Oriental, sito na Rua do Vale Formoso, n.º 466, 4.º, 4200-510 Porto, com o número de telefone 228347363 e número de fax 228347364.»
+«A junta médica funcionará nas instalações da Unidade de Saúde Pública do Agrupamento de Centros de Saúde do Grande Porto VI - Porto Oriental, sito na Rua do Vale Formoso, n.º 466, 4.º, 4200-510 Porto, com o número de telefone [número] e número de fax [número].»
 
 deve ler-se:
 
-«A junta médica funcionará nas instalações da Unidade de Saúde Pública do Agrupamento de Centros de Saúde do Grande Porto VI - Porto Oriental, sitas na Rua do Vale Formoso, n.º 466, 4.º, 4200-510 Porto. Os contactos são: 228347363 (número de telefone) e usp.porto.oriental@arsnorte.min-saude.pt (endereço eletrónico).»
+«A junta médica funcionará nas instalações da Unidade de Saúde Pública do Agrupamento de Centros de Saúde do Grande Porto VI - Porto Oriental, sitas na Rua do Vale Formoso, n.º 466, 4.º, 4200-510 Porto. Os contactos são: [número] (número de telefone) e usp.porto.oriental@arsnorte.min-saude.pt (endereço eletrónico).»
 
 28 de setembro de 2022. - A Vice-Presidente do Conselho Diretivo, Maria Clara Castro.
 

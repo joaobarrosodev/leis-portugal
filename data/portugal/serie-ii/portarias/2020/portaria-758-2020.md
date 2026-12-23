@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Considerando que as despesas que deem lugar a encargos orçamentais em mais do q
 
 ###### Artigo 1.º
 
-1 - Fica a Secretaria-Geral da Administração Interna autorizada a assumir os encargos orçamentais decorrentes da contratação de empreitada e serviços de fiscalização e coordenação de segurança em obra, para reabilitação e adaptação do Posto Territorial da GNR de Alvito, para os anos de 2021 a 2023, até ao montante máximo de (euro) 1 135 400,00 (um milhão, cento e trinta e cinco mil e quatrocentos euros), valor ao qual acresce o IVA à taxa legal em vigor;
+1 - Fica a Secretaria-Geral da Administração Interna autorizada a assumir os encargos orçamentais decorrentes da contratação de empreitada e serviços de fiscalização e coordenação de segurança em obra, para reabilitação e adaptação do Posto Territorial da GNR [nome], para os anos de 2021 a 2023, até ao montante máximo de (euro) 1 135 400,00 (um milhão, cento e trinta e cinco mil e quatrocentos euros), valor ao qual acresce o IVA à taxa legal em vigor;
 
 2 - Os compromissos plurianuais assumidos no âmbito da [Lei n.º 10/2017](https://diariodarepublica.pt/dre/detalhe/lei/10-2017-106549657), de 3 de março, que determinem encargos para além da sua vigência serão suportados, até à sua conclusão, pelo respetivo programa orçamental.
 

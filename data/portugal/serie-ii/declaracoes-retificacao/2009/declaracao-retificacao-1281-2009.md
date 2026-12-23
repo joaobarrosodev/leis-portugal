@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 1281/2009
 
-Para os devidos efeitos, se rectifica o anúncio publicado no Diário da República, 2.ª Série, n.º 29, de 11 de Fevereiro de 2009, referente às transferências para esta Câmara Municipal, das Assistentes Administrativas Principais, Vanda Margarida Bugio Bonito e Dora Isabel Pinto Parreira, do quadro da Câmara Municipal de Beja e da Câmara Municipal do Redondo, respectivamente, onde se lê: "...ambas com efeitos a partir de 1 de Janeiro de 2009, deve ler-se: "...ambas com efeitos a 31 de Dezembro de 2008", nos termos do artigo25.º, do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro aplicado à Administração Local pelo [Decreto-Lei n.º 409/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/409-1991-288869), de 17 de Outubro.
+Para os devidos efeitos, se rectifica o anúncio publicado no Diário da República, 2.ª Série, n.º 29, de 11 de Fevereiro de 2009, referente às transferências para esta Câmara Municipal, das Assistentes Administrativas Principais, [nome], do quadro da Câmara Municipal de Beja e da Câmara Municipal do Redondo, respectivamente, onde se lê: "...ambas com efeitos a partir de 1 de Janeiro de 2009, deve ler-se: "...ambas com efeitos a 31 de Dezembro de 2008", nos termos do artigo25.º, do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro aplicado à Administração Local pelo [Decreto-Lei n.º 409/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/409-1991-288869), de 17 de Outubro.
 
 30 de Abril de 2009. - Por delegação do Presidente da Câmara, a Vereadora responsável pela área dos Recursos Humanos, Carla Tavares.
 

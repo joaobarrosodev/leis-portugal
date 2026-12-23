@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 230/2009
 
-Ao abrigo do despacho do director regional-adjunto, Dr. António Leite, de 5 de Junho de 2009 e exarado na comunicação referência S/10612 de 5 de Junho, declaro que tomou posse do cargo de directora do Agrupamento de Escolas de Apúlia a professora Teresa Felício de Jesus Carapito, em reunião do conselho geral realizada no dia 18 de Junho de 2009, conforme o previsto no n.º 1 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril.
+Ao abrigo do despacho do director regional-adjunto, Dr. [nome], de 5 de Junho de 2009 e exarado na comunicação referência S/10612 de 5 de Junho, declaro que tomou posse do cargo de directora do Agrupamento de Escolas de Apúlia a professora [nome], em reunião do conselho geral realizada no dia 18 de Junho de 2009, conforme o previsto no n.º 1 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril.
 
 19 de Junho de 2009. - O Presidente do Conselho Geral, Joaquim António Moreira da Silva.
 

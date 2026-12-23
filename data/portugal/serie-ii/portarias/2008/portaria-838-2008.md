@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3031208:por
 title: Portaria n.º 838/2008
 short_title: null
-summary: Ingresso na categoria de oficial da classe de serviço técnico de Artur Guilherme Torrão da Luz Neto
+summary: Ingresso na categoria de oficial da classe de serviço técnico de [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada ao abrigo da alínea c) do número 1 do artigo 68.º e de acordo com o artigo 129.º e com o número 1 do artigo 167.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar na categoria de oficial na classe do Serviço Técnico o seguinte militar:
 
-9102604 STEN TSN RC Artur Guilherme Torrão da Luz Neto
+[número] [nome]
 
 no posto de subtenente, a contar de 30 de Junho de 2008, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os respectivos vencimentos, do novo posto, de acordo com a alínea c) do número 1 e número 2 do artigo 68.º do EMFAR, ficando colocado no 1.º escalão do novo posto tendo direito, se aplicável, ao diferencial remuneratório previsto nos números 2 e 4 do artigo 12.º do Decreto-Lei número 328/99, de 18 de Agosto.
 
-Este militar, uma vez promovido, deverá ser colocado na lista de antiguidade e classe à esquerda do 326588 subtenente da classe do Serviço Técnico Hermínio de Carvalho Paulos.
+Este militar, uma vez promovido, deverá ser colocado na lista de antiguidade e classe à esquerda do [número] subtenente da classe do Serviço Técnico [nome].
 
 2 de Outubro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes.

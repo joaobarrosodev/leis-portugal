@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 1243/2001 (2.ª série)
 
-Portaria n.º 1243/2001 (2.ª série). - Louvo o licenciado Diogo Eduardo dos Santos pela forma notável e dedicada como exerceu as funções de adjunto jurídico no meu Gabinete.
+Portaria n.º 1243/2001 (2.ª série). - Louvo o licenciado [nome] pela forma notável e dedicada como exerceu as funções de adjunto jurídico no meu Gabinete.
 
 A sua inestimável colaboração, a par de excelentes qualidades profissionais e pessoais, contribuíram significativamente para o desempenho da minha acção ministerial.
 
@@ -102,10 +104,10 @@ Como substituto do meu chefe de gabinete demonstrou sempre um grande dinamismo e
 
 As suas qualidades pessoais em muito contribuíram para o excelente ambiente de trabalho que sempre imperou no meu Gabinete e captaram o apreço, a amizade, a estima e admiração de todos os funcionários e dirigentes que com ele privaram.
 
-Deste modo, é-me particularmente grato reputar o Dr. Diogo Santos de excelente funcionário, que muito dignifica e enobrece o Ministério da Defesa Nacional, e qualificar os seus serviços como extraordinários, relevantes e muito distintos, dos quais resultou lustre e honra para a Defesa Nacional e para o País.
+Deste modo, é-me particularmente grato reputar o Dr. [nome] de excelente funcionário, que muito dignifica e enobrece o Ministério da Defesa Nacional, e qualificar os seus serviços como extraordinários, relevantes e muito distintos, dos quais resultou lustre e honra para a Defesa Nacional e para o País.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do artigo 30.º e do n.º 1 do artigo 62.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o licenciado Diogo Eduardo dos Santos.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do artigo 30.º e do n.º 1 do artigo 62.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o licenciado [nome].
 
 29 de Junho de 2001. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

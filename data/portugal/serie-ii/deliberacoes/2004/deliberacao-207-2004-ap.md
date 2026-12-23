@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 207/2004 - AP. - Por deliberação do conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde de 7 de Janeiro de 2004:
 
-José Eduardo Seixas Osório de Mesquista Montes - nomeado, precedendo concurso, para a categoria de assistente hospitalar de ortopedia, do quadro de pessoal deste Centro Hospitalar, ficando exonerado da categoria de que era detentor à data da aceitação do respectivo despacho. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso, para a categoria de assistente hospitalar de ortopedia, do quadro de pessoal deste Centro Hospitalar, ficando exonerado da categoria de que era detentor à data da aceitação do respectivo despacho. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 13 de Janeiro de 2004. - O Presidente do Conselho de Administração, Pedro dos Reis Pedroso de Lima.

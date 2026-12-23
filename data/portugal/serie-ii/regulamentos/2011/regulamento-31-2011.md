@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ E não somente aquelas que discutem, ordenam, governam os mais audazes propósit
 
 Porque as pessoas...também aquelas cujo nome não conhecemos, cuja história ou destino se desenrola silenciosamente em nosso redor, cujo Jornal ainda não descortinou, nos oferecem exemplos vivos de bravura e de saber viver. Essas pessoas influenciam-nos. Sem dúvida! Porque os seus feitos igualmente nos entusiasmam.
 
-"Há pessoas que lutam um dia e são boas; há outras que lutam um ano e são melhores. Há as que lutam muitos anos e são muito boas, mas, há as que lutam a vida toda e essas são imprescindíveis." (Bertold Brecht)
+"Há pessoas que lutam um dia e são boas; há outras que lutam um ano e são melhores. Há as que lutam muitos anos e são muito boas, mas, há as que lutam a vida toda e essas são imprescindíveis." ([nome])
 
 A essas pessoas sem excepção que, de alguma forma, persistem em colorir a história da nossa Cidade, dirigimos o Prémio "Mourense do Ano".
 
@@ -146,7 +148,7 @@ O Prémio "Mourense do Ano" será atribuído anualmente no mês de Dezembro, por
 
 2 - O Júri será composto por dois elementos do Executivo da Freguesia, sendo um deles obrigatoriamente o seu Presidente, e por um elemento de cada força política com representação na Assembleia;
 
-3 - Os restantes membros do Júri serão designados em representação de entidades com relevância na Cidade de Moura ou de entre cidadãos de reconhecida idoneidade, entre eles, obrigatoriamente, o Presidente da Câmara Municipal de Moura, o Presidente da Freguesia de S. João Batista, que se poderão fazer representar por um eleito;
+3 - Os restantes membros do Júri serão designados em representação de entidades com relevância na Cidade de Moura ou de entre cidadãos de reconhecida idoneidade, entre eles, obrigatoriamente, o Presidente da Câmara Municipal de Moura, o Presidente da Freguesia de [nome], que se poderão fazer representar por um eleito;
 
 4 - O Presidente da Freguesia de Santo Agostinho será por inerência o Presidente do Júri, devendo ainda proceder à nomeação de um Secretário de entre os restantes membros.
 

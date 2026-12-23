@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1673472:por
 title: Declaração de Rectificação n.º 441/2011
 short_title: null
-summary: Rectifica a classificação atribuída ao docente Jorge Paulo Cabral da Silva Correia
+summary: Rectifica a classificação atribuída ao docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 441/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 116, de 17 de Junho de 2010, o despacho n.º 10211/2010, relativo aos dados referentes à classificação profissional atribuída ao docente Jorge Paulo Cabral da Silva Correia, que realizou a profissionalização em serviço, no ensino particular e cooperativo, nos termos do n.º 3 do artigo 14.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho, rectifica-se que onde se lê:
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 116, de 17 de Junho de 2010, o despacho n.º 10211/2010, relativo aos dados referentes à classificação profissional atribuída ao docente [nome], que realizou a profissionalização em serviço, no ensino particular e cooperativo, nos termos do n.º 3 do artigo 14.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho, rectifica-se que onde se lê:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/02/036000000/0883508835.pdf)
 

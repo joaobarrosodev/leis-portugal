@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 164/2001. - Por deliberação do Conselho Superior do Ministério Público de 17 de Janeiro de 2001:
 
-Licenciado Daniel Viegas Sanches, Procurador-Geral-Adjunto, em comissão de serviço no Departamento Central de Investigação e Acção Penal - em licença sem vencimento de longa duração, com efeitos a partir de 1 de Fevereiro de 2001.
+Licenciado [nome], Procurador-Geral-Adjunto, em comissão de serviço no Departamento Central de Investigação e Acção Penal - em licença sem vencimento de longa duração, com efeitos a partir de 1 de Fevereiro de 2001.
 
 24 de Janeiro de 2001. - O Secretário, José Luís Lopes da Mota.

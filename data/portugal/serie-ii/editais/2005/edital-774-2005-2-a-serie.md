@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,19 +158,19 @@ h) Lista completa dos documentos apresentados.
 
 11 - Constituição do júri:
 
-Presidente - Mestre Maria José Baltazar Pinto Gouveia, professora-coordenadora do quadro de pessoal docente da Universidade do Algarve.
+Presidente - Mestre [nome], professora-coordenadora do quadro de pessoal docente da Universidade do Algarve.
 
 Vogais efectivos:
 
-Mestre Maria Augusta Gomes Alves Ferreira, professora-adjunta da Escola Superior de Saúde de Faro, da Universidade do Algarve.
+Mestre [nome], professora-adjunta da Escola Superior de Saúde de Faro, da Universidade do Algarve.
 
-Mestre Maria do Céu Henriques Mendes Pereira Neves, professora-adjunta da Escola Superior de Saúde de Faro, da Universidade do Algarve.
+Mestre [nome], professora-adjunta da Escola Superior de Saúde de Faro, da Universidade do Algarve.
 
 Vogais suplentes:
 
-Mestre Maria Adelaide Soares Paiva, professora-adjunta da Escola Superior de Saúde de Faro, da Universidade do Algarve.
+Mestre [nome], professora-adjunta da Escola Superior de Saúde de Faro, da Universidade do Algarve.
 
-Mestre Maria Isabel Mateus da Silva Gonçalves Martins, professora-adjunta da Escola Superior de Saúde de Faro, da Universidade do Algarve.
+Mestre [nome], professora-adjunta da Escola Superior de Saúde de Faro, da Universidade do Algarve.
 
 O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2360909:por
 title: Deliberação n.º 447/2011
 short_title: null
-summary: Licença sem vencimento de longa duração do assistente graduado sénior de gastrenterologia Horácio Luis Guerreiro
+summary: Licença sem vencimento de longa duração do assistente graduado sénior de gastrenterologia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 24.2.2010:
 
-Horácio Luís Guerreiro, Assistente Graduado Senior de Gastrenterologia autorizada a licença sem vencimento de longa duração prevista nos artigos 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, para efeitos de celebração de contrato individual de trabalho com o Hospital de Faro, E. P. E., ao abrigo do artigo 17.º do Decreto- Lei n.º 233/2005 de 29 de Dezembro, a partir de 03 de Maio de 2010.
+[nome], Assistente Graduado Senior de Gastrenterologia autorizada a licença sem vencimento de longa duração prevista nos artigos 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, para efeitos de celebração de contrato individual de trabalho com o Hospital de Faro, E. P. E., ao abrigo do artigo 17.º do Decreto- Lei n.º 233/2005 de 29 de Dezembro, a partir de 03 de Maio de 2010.
 
-31/12/2010. - A Técnica Superior, Maria Jacinta Matos Charneca.
+31/12/2010. - A Técnica Superior, [nome].
 
 204321311

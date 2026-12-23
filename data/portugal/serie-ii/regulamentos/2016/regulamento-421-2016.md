@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,9 +166,9 @@ g) Prevalência dos princípios constantes do presente regulamento, garantindo-s
 
 1) A avaliação de desempenho dos docentes obedece ao estipulado no presente regulamento e em regulamento específico de avaliação de desempenho dos docentes de cada Escola, adiante designado por Regulamento de Avaliação de Desempenho dos Docentes da Escola (RADE).
 
-2) Os RADE são aprovados pelos Presidentes das respetivas Escolas, ouvidos o Conselho Científico ou o Conselho Técnico-Científico e os docentes do Conselho Pedagógico.
+2) [nome] são aprovados pelos Presidentes das respetivas Escolas, ouvidos o Conselho Científico ou o Conselho Técnico-Científico e os docentes do Conselho Pedagógico.
 
-3) Os RADE são objeto de homologação pelo Reitor, a fim de, designadamente, aferir da sua conformidade com o presente regulamento.
+3) [nome] são objeto de homologação pelo Reitor, a fim de, designadamente, aferir da sua conformidade com o presente regulamento.
 
 ###### Artigo 4.º — Periodicidade
 
@@ -262,7 +264,7 @@ d) Atender-se-á, a requerimento do interessado, à afetação efetiva a cada ve
 
 5) Tendo em conta o estabelecido nos n.º 2 a 4, a pontuação a aplicar em cada uma das vertentes é definida no RADE, tendo como referência os objetivos estratégicos da Universidade e da Escola, bem como o disposto no ECDU e ECDESP, designadamente nos seus artigos 71.º e 34.º, respetivamente.
 
-6) A classificação global em cada uma das vertentes da avaliação resulta do somatório dos pontos obtidos nos diversos parâmetros e indicadores de avaliação definidos no RADE da Escola após harmonização pelo Conselho Coordenador de Avaliação de Desempenho dos docentes.
+6) A classificação global em cada uma das vertentes da avaliação resulta do somatório dos pontos obtidos nos diversos parâmetros e indicadores de avaliação definidos no [nome] após harmonização pelo Conselho Coordenador de Avaliação de Desempenho dos docentes.
 
 a) A classificação global de cada uma das vertentes (CG(índice i)) é convertida numa classificação normalizada (CN(índice i)), com escala numérica, através dos seguintes procedimentos:
 
@@ -662,7 +664,7 @@ Os casos omissos e as dúvidas suscitadas na aplicação do presente regulamento
 
 1) Com a entrada em vigor do presente Regulamento suspende-se a aplicação dos RADE publicados em data anterior.
 
-2) Os RADE devem ser revistos no prazo máximo de 180 dias a contar da data da publicação do presente Regulamento no Diário da República.
+2) [nome] devem ser revistos no prazo máximo de 180 dias a contar da data da publicação do presente Regulamento no Diário da República.
 
 ###### Artigo 38.º — Entrada em vigor
 

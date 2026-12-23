@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-«[...] das assistentes técnicas...Isabel Maria Nunes Filipe Marcos [...]»
+«[...] das assistentes técnicas...[nome] [...]»
 
 deve ler-se:
 
-«[...] da técnica superior Isabel Maria Nunes Filipe Marcos [...]»
+«[...] da técnica superior [nome] [...]»
 
 14 de fevereiro de 2023. - A Chefe do Departamento de Recursos Humanos, Elsa Cláudia Ramalho Caldes.
 

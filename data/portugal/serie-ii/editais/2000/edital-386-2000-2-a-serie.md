@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,19 +164,19 @@ Uma especialização em enfermagem.
 
 12 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Nélia de Fátima Pinheiro Vaz, professora-coordenadora.
+Presidente - [nome], professora-coordenadora.
 
 Vogais efectivos:
 
-Maria Manuela Reis Amorim Borges, professora-adjunta (substitui o presidente nas suas faltas e impedimentos).
+[nome], professora-adjunta (substitui o presidente nas suas faltas e impedimentos).
 
-Abílio de Morais, professor-adjunto.
+[nome], professor-adjunto.
 
 Vogais suplentes:
 
-Rosa Maria Silva Pinto Messias, professora-adjunta.
+[nome], professora-adjunta.
 
-Maria Saavedra Alcáçova Bruges Martins, professora-adjunta.
+[nome], professora-adjunta.
 
 13 - Ao júri reserva-se a possibilidade de solicitar informações complementares, se tal se considerar necessário.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 # Declaração n.º 210/2005 (2.ª série)
 
-Declaração n.º 210/2005 (2.ª série). - Para os devidos efeitos se declara que o Prof. Doutor Mário António de Sousa Aroso de Almeida renunciou ao cargo de vogal efectivo do Conselho Superior dos Tribunais Administrativos e Fiscais.
+Declaração n.º 210/2005 (2.ª série). - Para os devidos efeitos se declara que o Prof. [nome] renunciou ao cargo de vogal efectivo do Conselho Superior dos Tribunais Administrativos e Fiscais.
 
 19 de Setembro de 2005. - A Secretária-Geral, Adelina Sá Carvalho.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 352/2011
 
-Por ter havido inexactidões no aviso (extracto) n.º 25298/2010, publicado no Diário da República, 2.ª série, n.º 235, de 6 de Dezembro de 2010, a p. 59125, referente a aprovação após período experimental, rectifica-se que onde se lê «Directora de Serviços de Administração, Isabel Cordeiro Ferreira» deve ler-se, «A Subdirectora-Geral de Veterinária, Luísa Sá Gomes».
+Por ter havido inexactidões no aviso (extracto) n.º 25298/2010, publicado no Diário da República, 2.ª série, n.º 235, de 6 de Dezembro de 2010, a p. 59125, referente a aprovação após período experimental, rectifica-se que onde se lê «Directora de Serviços de Administração, [nome]» deve ler-se, «A Subdirectora-Geral de Veterinária, Luísa Sá Gomes».
 
 18 de Janeiro de 2011. - A Directora de Serviços, Isabel Cordeiro Ferreira.
 

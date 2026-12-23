@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3360753:por
 title: Despacho (extracto) n.º 11304/2009
 short_title: null
-summary: Autorizada a celebração do CTFP de Jorge Manuel Alves de Faria como professor-coordenador da ESGT, deste Instituto
+summary: Autorizada a celebração do CTFP de [nome] como professor-coordenador da ESGT, deste Instituto
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extracto) n.º 11304/2009
 
-Por despacho de 29 de Abril de 2009, da Presidente deste Instituto foi a Jorge Manuel Alves de Faria, precedendo concurso, autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, como Professor Coordenador sem agregação, nos termos do n.º 4 do artigo 10 do DL 185/81, de 1 de Julho, em regime de tempo integral e exclusividade, para exercer funções na ESGT, deste Instituto, com a remuneração correspondente ao escalão 1, índice 230, do estatuto remuneratório do pessoal docente do ensino superior politécnico.
+Por despacho de 29 de Abril de 2009, da Presidente deste Instituto foi a [nome], precedendo concurso, autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, como Professor Coordenador sem agregação, nos termos do n.º 4 do artigo 10 do DL 185/81, de 1 de Julho, em regime de tempo integral e exclusividade, para exercer funções na ESGT, deste Instituto, com a remuneração correspondente ao escalão 1, índice 230, do estatuto remuneratório do pessoal docente do ensino superior politécnico.
 
 29 de Abril de 2009. - O Administrador, Pedro Maria Nogueira Carvalho.
 

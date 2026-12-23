@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ validation:
 
 Dr. Jorge Abrantes Cardoso Ferreira, Presidente da Câmara Municipal de Gouveia
 
-Torna público para efeitos do n.º 1 do artigo 56.º do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, que foi aprovado pela Câmara Municipal de Gouveia e Assembleia Municipal de Gouveia, nas reuniões de 10.11.2025 e de 30 de dezembro de 2025, respetivamente, o Regulamento Municipal de Gestão do Arvoredo em Meio Urbano.
+Torna público para efeitos do n.º 1 do artigo 56.º do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, que foi aprovado pela Câmara Municipal de [nome] Municipal de Gouveia, nas reuniões de 10.11.2025 e de 30 de dezembro de 2025, respetivamente, o Regulamento Municipal de Gestão do Arvoredo em Meio Urbano.
 
 O projeto de regulamento foi submetido a consulta pública, efetuada nos termos do n.º 1 do artigo 101.º do Código do Procedimento Administrativo, mediante publicação no Diário da República, 2.ª série, n.º 166, [Aviso (extrato) n.º 21678/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/21678-2025-933552655), de 29.08.2025 e no sítio oficial do Município da Gouveia.
 

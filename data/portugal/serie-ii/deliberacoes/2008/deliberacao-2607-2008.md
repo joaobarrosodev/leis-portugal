@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1594103:por
 title: Deliberação n.º 2607/2008
 short_title: null
-summary: Equiparação a bolseiro da enfermeira Carolina Correia
+summary: Equiparação a bolseiro da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do conselho de administração deste Hospital de 4 de Setembro de 2008:
 
-Carolina Manuela Madeira Marques Correia, enfermeira graduada do quadro deste Hospital - autorizada a equiparação a bolseiro a tempo parcial para o período de 3 de Outubro de 2008 a 31 de Março de 2010, no âmbito do Curso de Especialidade em Saúde Mental.
+[nome], enfermeira graduada do quadro deste Hospital - autorizada a equiparação a bolseiro a tempo parcial para o período de 3 de Outubro de 2008 a 31 de Março de 2010, no âmbito do Curso de Especialidade em Saúde Mental.
 
 19 de Setembro de 2008. - A Chefe de Repartição, Maria Noémia R. Sequeira Santos.

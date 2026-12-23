@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ O presente acordo vem ainda prever e regular, em capítulo próprio, a important
 
 Procurou-se, como sempre, contemplar, com o presente acordo, o justo equilíbrio entre o respeito pelos direitos dos trabalhadores, designadamente quanto à conciliação entre a vida profissional e familiar, e a necessidade de comprometimento com a produtividade dos serviços e com objetivos de qualidade e de excelência do serviço público a prestar pelo Município.
 
-Neste sentido, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por Acordo, entre o Município de Ponta Delgada, pessoa coletiva n.º 512012814, representado pelo Presidente da Câmara Municipal, José Manuel Cabral Dias Bolieiro, com domicilio profissional nos Paços de Concelho, no uso dos poderes que lhe são conferidos por lei, e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, neste ato representado por Graça de Fátima Correia Cordeiro Cabral, membro do Secretariado Nacional mandatado com poderes para o ato, o qual vigorará com os termos seguintes:
+Neste sentido, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por Acordo, entre o Município de Ponta Delgada, pessoa coletiva n.º 512012814, representado pelo Presidente da Câmara Municipal, José Manuel Cabral Dias Bolieiro, com domicilio profissional nos Paços de Concelho, no uso dos poderes que lhe são conferidos por lei, e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, neste ato representado por [nome], membro do Secretariado Nacional mandatado com poderes para o ato, o qual vigorará com os termos seguintes:
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -623,7 +625,7 @@ Pela associação sindical:
 
 Pelo Sindicato:
 
-Graça de Fátima Correia Cordeiro Cabral.
+[nome].
 
 Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
 

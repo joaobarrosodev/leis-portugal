@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1882/2011
 
-Para os devidos e legais efeitos, tendo-se verificado a existência de inexactidões no aviso n.º 22060/2011, publicado no Diário da República, 2.ª série, n.º 214, de 8 de Novembro de 2011, relativo à publicação da nomeação, em comissão de serviço, de Sara Sofia Correia Mendes, para o cargo de chefe da Divisão de Administração Geral do Município de Góis, rectifica-se que onde se lê «21 de Outubro de 2011» deve ler-se «25 de Outubro de 2011» e onde se lê «Técnica Superior de Organização e Gestão a exercer funções na Secção Financeira da Divisão Administrativa e Financeira do Município de Góis, entre 2003 e Novembro de 2011» deve ler-se «técnica superior de organização e gestão a exercer funções na Secção Financeira da Divisão Administrativa e Financeira do Município de Góis, entre 2003 e Novembro de 2009».
+Para os devidos e legais efeitos, tendo-se verificado a existência de inexactidões no aviso n.º 22060/2011, publicado no Diário da República, 2.ª série, n.º 214, de 8 de Novembro de 2011, relativo à publicação da nomeação, em comissão de serviço, de [nome], para o cargo de chefe da Divisão de Administração Geral do Município de Góis, rectifica-se que onde se lê «21 de Outubro de 2011» deve ler-se «25 de Outubro de 2011» e onde se lê «Técnica Superior de Organização e Gestão a exercer funções na Secção Financeira da Divisão Administrativa e Financeira do Município de Góis, entre 2003 e Novembro de 2011» deve ler-se «técnica superior de organização e gestão a exercer funções na Secção Financeira da Divisão Administrativa e Financeira do Município de Góis, entre 2003 e Novembro de 2009».
 
 15 de Novembro de 2011. - A Presidente da Câmara, Maria de Lurdes de Oliveira Castanheira.
 

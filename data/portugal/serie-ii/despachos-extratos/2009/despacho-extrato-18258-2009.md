@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho (extracto) n.º 18258/2009
 
-Por despacho reitoral de 16 de Junho de 2009, nos termos do disposto no n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi concedida licença sem remuneração de longa duração, a seu pedido, com efeitos a partir de 26 de Maio de 2009, à Licenciada Maria da Graça Paulo Gomes Nunes, técnica superior do mapa de pessoal desta Universidade. (Isento de Visto do Tribunal de Contas)
+Por despacho reitoral de 16 de Junho de 2009, nos termos do disposto no n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi concedida licença sem remuneração de longa duração, a seu pedido, com efeitos a partir de 26 de Maio de 2009, à Licenciada [nome], técnica superior do mapa de pessoal desta Universidade. (Isento de Visto do Tribunal de Contas)
 
 28 de Julho de 2009. - A Administradora, Helena Freixinho.
 

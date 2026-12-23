@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Considerando que a «Empreitada de conceção/construção da subestação de tr
 
 Nestes termos, e em conformidade com o disposto na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, conjugado com o disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, manda o Governo, pela Secretária de Estado do Orçamento e pelo Secretário de Estado das Infraestruturas, ao abrigo da competência delegada, o seguinte:
 
-1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato para a "Empreitada de Conceção/Construção da Subestação de Tração de Tunes - Ampliação", até ao montante global de (euro) 1 000 000,00, na condição de ter financiamento europeu com candidatura aprovada e sujeito a um financiamento máximo nacional de (euro) 285 872,47, não devendo a comparticipação pública nacional ultrapassar um cofinanciamento de 28,59 % do contrato.
+1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato para a "Empreitada de Conceção/Construção da Subestação de Tração [nome] - Ampliação", até ao montante global de (euro) 1 000 000,00, na condição de ter financiamento europeu com candidatura aprovada e sujeito a um financiamento máximo nacional de (euro) 285 872,47, não devendo a comparticipação pública nacional ultrapassar um cofinanciamento de 28,59 % do contrato.
 
 2 - Os encargos orçamentais decorrentes da execução do contrato acima referido são repartidos da seguinte forma:
 

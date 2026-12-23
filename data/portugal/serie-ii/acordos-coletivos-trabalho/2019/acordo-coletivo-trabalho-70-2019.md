@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ Hélder António Guerra de Sousa Silva, na qualidade de Presidente da Câmara Mu
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com fins públicos:
 
-Carlos Miguel Dias Moreira, na qualidade de Secretário Nacional e mandatário e, António Gabriel Caires Sousa, na qualidade de Mandatário.
+[nome], na qualidade de Secretário Nacional e mandatário e, [nome], na qualidade de Mandatário.
 
 Doravante Designadas Partes, Quando Referidas Conjuntamente.
 
@@ -897,9 +899,9 @@ Pela Associação Sindical:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Carlos Miguel Dias Moreira, na qualidade de Secretário Nacional e Mandatário.
+[nome], na qualidade de Secretário Nacional e Mandatário.
 
-António Gabriel Caires Sousa, na qualidade de Mandatário.
+[nome], na qualidade de Mandatário.
 
 Depositado em 16 de janeiro de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 16/2019, a fls. 3 do Livro n.º 3.
 

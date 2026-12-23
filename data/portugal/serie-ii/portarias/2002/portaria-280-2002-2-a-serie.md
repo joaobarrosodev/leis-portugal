@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,12 +91,12 @@ validation:
 
 Portaria n.º 280/2002 (2.ª série). - Por portaria de 15 de Janeiro de 2002 do GEN CEME, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 184.º e da alínea a) do artigo 217.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea e), e 243.º do referido Estatuto, o seguinte militar:
 
-TCOR ADMIL (09485573) José Alexandre Soares Parro.
+TCOR ADMIL ([número]) [nome].
 
 Este oficial conta a antiguidade do novo posto desde 20 de Dezembro de 2001, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 Fica na situação de supranumerário no respectivo QE, nos termos do n.º 1 do artigo 175.º do EMFAR, ocupando transitoriamente uma vaga do QE de superior de apoio.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR ADMIL (17452975) Luís Manuel da Silva Pereira.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR ADMIL ([número]) [nome].
 
 23 de Janeiro de 2002. - O Chefe da Repartição, José Caetano de Almeida e Sousa, COR ART.

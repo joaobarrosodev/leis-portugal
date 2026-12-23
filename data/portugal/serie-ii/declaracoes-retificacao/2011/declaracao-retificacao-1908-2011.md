@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1889863:por
 title: Declaração de Rectificação n.º 1908/2011
 short_title: null
-summary: Rectificação de dados referentes à classificação da docente Rita Susana Correia Radamanto
+summary: Rectificação de dados referentes à classificação da docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 1908/2011
 
-Por terem sido publicados com inexactidão o despacho n.º 7040/2011, no Diário da República, 2.ª série, n.º 89, de 9 de Maio de 2011, dados referentes à docente Rita Susana Correia Radamanto, que realizou a profissionalização em serviço ao abrigo do disposto no n.º 3 do artigo 14.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho, rectifica-se que onde se lê «Rita Susana Correia Radamento» deve ler-se «Rita Susana Correia Radamanto».
+Por terem sido publicados com inexactidão o despacho n.º 7040/2011, no Diário da República, 2.ª série, n.º 89, de 9 de Maio de 2011, dados referentes à docente [nome], que realizou a profissionalização em serviço ao abrigo do disposto no n.º 3 do artigo 14.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 27 de Julho de 2011. - O Director-Geral, Mário Agostinho Alves Pereira.
 

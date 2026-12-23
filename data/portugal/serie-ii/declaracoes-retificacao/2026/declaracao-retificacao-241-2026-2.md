@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Retificação do Despacho n.º 3082/2026, de 10 de março
 
-Por ter sido publicado com inexatidão o Despacho n.º 3082/2026, deste Município, no Diário da República, 2.ª série, n.º 48, de 10 de março de 2026, retifica-se que onde se lê «no Chefe da Divisão de Administração e Finanças em regime de substituição, Dr. Luís Filipe Godinho Poço» deve ler-se «no chefe da Divisão de Administração e Finanças, em regime de substituição, Dr. Luís Filipe Poço Godinho».
+Por ter sido publicado com inexatidão o Despacho n.º 3082/2026, deste Município, no Diário da República, 2.ª série, n.º 48, de 10 de março de 2026, retifica-se que onde se lê «no Chefe da Divisão de Administração e Finanças em regime de substituição, Dr. [nome]» deve ler-se «no chefe da Divisão de Administração e Finanças, em regime de substituição, Dr. [nome]».
 
 16 de março de 2026. - O Presidente da Câmara Municipal, Nuno Jorge Lino Mira, Dr.
 

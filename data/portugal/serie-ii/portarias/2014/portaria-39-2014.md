@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2447275:por
 title: Portaria n.º 39/2014
 short_title: null
-summary: Classifica como conjunto de interesse público o Antigo Sanatório Sousa Martins, no Parque da Saúde, Guarda, freguesia,
-  concelho e distrito da Guarda
+summary: Classifica como conjunto de interesse público o Antigo [nome], no Parque da Saúde, Guarda, freguesia, concelho e
+  distrito da Guarda
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,13 +100,13 @@ validation:
 
 # Portaria n.º 39/2014
 
-O antigo Sanatório Sousa Martins, projetado no início do século XX por Raul Lino e instituído na Guarda, cujo clima favoreceria a cura de doenças respiratórias graves, foi a primeira instituição criada de raiz para a assistência a doentes com tuberculose, tendo-se constituído como um complexo hospitalar de referência nas áreas social, científica e arquitetónica.
+O antigo [nome], projetado no início do século XX por [nome] e instituído na Guarda, cujo clima favoreceria a cura de doenças respiratórias graves, foi a primeira instituição criada de raiz para a assistência a doentes com tuberculose, tendo-se constituído como um complexo hospitalar de referência nas áreas social, científica e arquitetónica.
 
-O sanatório, ampliado entre 1950 e 1955, insere-se num extenso parque concebido de acordo com o gosto romântico e revivalista da época, onde se distribuem espaços exuberantemente ajardinados, lagos, fontes, grutas e recantos pitorescos. Entre os edifícios principais, exemplos de grande qualidade de arquitetura do ferro, destacam-se, pela sua autenticidade, o pavilhão D. Amélia e, particularmente, o pavilhão D. António de Lencastre, verdadeiro ex-libris do conjunto.
+O sanatório, ampliado entre 1950 e 1955, insere-se num extenso parque concebido de acordo com o gosto romântico e revivalista da época, onde se distribuem espaços exuberantemente ajardinados, lagos, fontes, grutas e recantos pitorescos. Entre os edifícios principais, exemplos de grande qualidade de arquitetura do ferro, destacam-se, pela sua autenticidade, o pavilhão [nome] e, particularmente, o pavilhão [nome], verdadeiro ex-libris do conjunto.
 
 Os quartos possuem amplas varandas ou "galerias de cura", com boa exposição solar, e ainda instalações sociais, cozinha, sala de jantar e consultório, contando ainda o pavilhão de primeira classe com jardim de inverno, biblioteca, barbeiro e dentista. A estes pavilhões juntam-se os edifícios da administração, farmácia, laboratório, posto de radiologia, capela neo-gótica, chalets, pombal e lavandaria.
 
-A classificação do Antigo Sanatório Sousa Martins reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio do respetivo criador, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva, e às circunstâncias suscetíveis de acarretarem diminuição ou perda da perenidade ou da integridade do bem.
+A classificação do Antigo [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio do respetivo criador, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva, e às circunstâncias suscetíveis de acarretarem diminuição ou perda da perenidade ou da integridade do bem.
 
 Procedeu-se à audiência dos interessados, na modalidade de consulta pública, nos termos do artigo 101.º do Código do Procedimento Administrativo e de acordo com o previsto no 27.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro.
 
@@ -116,7 +118,7 @@ Nos termos do disposto no artigo 15.º, no n.º 1 do artigo 18.º e no n.º 2 do
 
 ###### Artigo único — Classificação
 
-É classificado como conjunto de interesse público o Antigo Sanatório Sousa Martins, no Parque da Saúde, Guarda, freguesia, concelho e distrito da Guarda, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É classificado como conjunto de interesse público o Antigo [nome], no Parque da Saúde, Guarda, freguesia, concelho e distrito da Guarda, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 7 de janeiro de 2014. - O Secretário de Estado da Cultura, Jorge Barreto Xavier.
 

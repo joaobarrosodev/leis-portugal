@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração de rectificação n.º 156/2009
 
-Por ter saído com inexactidão o [Despacho n.º 924/2009](https://diariodarepublica.pt/dr/detalhe/despacho/924-2009-3411469), publicado no Diário da República, 2.ª Série, n.º 8, de 13 de Janeiro de 2009, rectifica-se que onde se lê «Por despacho do Inspector-Geral do Ambiente, de 22 de Dezembro» deve ler-se «Por despacho do Inspector-Geral do Ambiente e do Ordenamento do Território, de 22 de Dezembro» e onde se lê «Fernando Jorge Salvado Alves, Técnico Superior de 2.ª Classe» deve ler-se «Fernando Jorge Salvado Alves, Técnico Superior de 1.ª Classe».
+Por ter saído com inexactidão o [Despacho n.º 924/2009](https://diariodarepublica.pt/dr/detalhe/despacho/924-2009-3411469), publicado no Diário da República, 2.ª Série, n.º 8, de 13 de Janeiro de 2009, rectifica-se que onde se lê «Por despacho do Inspector-Geral do Ambiente, de 22 de Dezembro» deve ler-se «Por despacho do Inspector-Geral do Ambiente e do Ordenamento do Território, de 22 de Dezembro» e onde se lê «[nome], Técnico Superior de 2.ª Classe» deve ler-se «[nome], Técnico Superior de 1.ª Classe».
 
 14 de Janeiro de 2009. - A Directora de Serviços, Ana Maria Veríssimo.

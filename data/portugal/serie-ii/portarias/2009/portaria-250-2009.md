@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2134865:por
 title: Portaria n.º 250/2009
 short_title: null
-summary: Promove ao posto de MAJ o CAP TODCI 076354-D, Fernando Paulo Serra Lopes
+summary: Promove ao posto de MAJ o CAP TODCI [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,12 +102,12 @@ Quadro de Oficiais TODCI
 
 Major:
 
-CAP TODCI Q 076354-D Fernando Paulo Serra Lopes CFMTFA
+CAP TODCI Q [número] [nome]
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TODCI 042146-E José dos Prazeres Vieira de Melo, verificada em 29 de Janeiro de 2008.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TODCI [número] [nome], verificada em 29 de Janeiro de 2008.
 
 Conta a antiguidade e os efeitos administrativos desde 29 de Janeiro de 2008.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-11 de Julho de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+11 de Julho de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

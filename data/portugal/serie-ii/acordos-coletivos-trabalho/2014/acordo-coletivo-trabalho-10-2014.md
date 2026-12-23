@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -423,15 +425,15 @@ Angra do Heroísmo, 31 de janeiro de 2014.
 
 Pela Entidade Empregadora Pública:
 
-Sérgio Humberto Rocha de Ávila; Vice-Presidente do Governo Regional.
+[nome]; Vice-Presidente do Governo Regional.
 
 Luís Mendes Cabral, Secretário Regional da Saúde.
 
-Carla Alexandra Bettencourt Medeiros, Presidente da Unidade de Saúde da Ilha Graciosa.
+[nome], Presidente da Unidade de Saúde da Ilha Graciosa.
 
 Pela Associação Sindical:
 
-João Alberto Bicudo Decq Motta e António Pedro Inocêncio, na qualidade de mandatários do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas.
+[nome], na qualidade de mandatários do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas.
 
 Depositado em 18 de fevereiro de 2014, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 12/2014, a fls. 8 do Livro n.º 1.
 

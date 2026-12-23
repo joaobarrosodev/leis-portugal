@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1167/2000. - Por deliberação do Conselho Superior do Ministério Público de 12 de Julho de 2000:
 
-Licenciada Maria Manuela Flores Ferreira, procuradora-geral-adjunta na Secção de Contencioso Administrativo do Tribunal Central Administrativo - renovada por mais três anos, com efeitos a partir de 15 de Setembro do corrente ano, a comissão de serviço que vem exercendo. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Licenciada [nome], procuradora-geral-adjunta na Secção de Contencioso Administrativo do Tribunal Central Administrativo - renovada por mais três anos, com efeitos a partir de 15 de Setembro do corrente ano, a comissão de serviço que vem exercendo. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 12 de Setembro de 2000. - O Secretário, José Luís Lopes da Mota.

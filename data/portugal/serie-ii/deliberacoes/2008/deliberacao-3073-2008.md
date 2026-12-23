@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,8 +98,8 @@ validation:
 
 Nos termos do artigo 137.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, procede-se à ratificação dos actos praticados, no uso das competências delegadas e subdelegadas pelo [Despacho n.º 17158/2007](https://diariodarepublica.pt/dr/detalhe/despacho/17158-2007-2870880), inserto no Diário da República, 2.ª Série, n.º 149, de 3 de Agosto de 2007, pelos seguintes dirigentes e responsáveis:
 
-a) Engenheiro José Mira Villas-Boas Potes, no período entre 1 de Novembro de 2007 e 31 de Janeiro de 2008;
+a) Engenheiro [nome], no período entre 1 de Novembro de 2007 e 31 de Janeiro de 2008;
 
-b) Doutor João Manuel de Carvalho Ramalho Ribeiro; Engenheiro Rui Fernando de Oliveira e Silva; Engenheiro António Sérgio Curvelo Garcia; Engenheiro José Manuel Bento Santos Silva; Engenheiro Alexandre Paulo Mourão António de Aguiar; Engenheiro Rui Manuel Maia de Sousa; Engenheiro Vasco Manuel Hipólito Soares Justino; Engenheira Dolores del Rocio Navas Ramirez Cruzado, no período entre 1 de Novembro de 2007 e a data da publicação da presente deliberação.
+b) Doutor [nome]; Engenheiro [nome]; Engenheiro [nome]; Engenheiro [nome]; Engenheiro [nome]; Engenheiro [nome]; Engenheiro [nome]; Engenheira [nome], no período entre 1 de Novembro de 2007 e a data da publicação da presente deliberação.
 
 11 de Novembro de 2008. - O Conselho Directivo: Maria Rosa Tobias Sá, presidente - Carlos Luciano da Costa Monteiro, vogal - Maria de Fátima de Sousa Calouro, vogal.

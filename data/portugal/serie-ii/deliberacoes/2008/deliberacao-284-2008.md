@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,82 +96,82 @@ Por deliberação do Conselho Directivo da Administração Regional de Saúde do
 
 - Centro de Saúde de Águas Santas:
 
-José António Teixeira Costa;
+[nome];
 
 - Centro de Saúde de Amarante:
 
-Ana Maria Oliveira Rodrigues Almeida;
+[nome];
 
 - Unidade de Saúde de Arcozelo:
 
-Maria Lúcia Sousa Ferreira Correia;
+[nome];
 
 - Centro de Saúde de Baião:
 
-Diamantino Manuel Guedes Rocha;
+[nome];
 
 - Centro de Saúde de Barão do Corvo:
 
-António Almeida;
+[nome];
 
 - Unidade de Saúde de Ermesinde:
 
-Manuel Galiza Ferreira Lopes;
+[nome];
 
 - Centro de Saúde de Felgueiras:
 
-Maria Teresa Castro Dinis Seixas;
+[nome];
 
 - Unidade de Saúde de Gondomar:
 
-Maria Emília Viana Vidal Castro Sousa;
+[nome];
 
 - Unidade de Saúde da Maia:
 
-Maria Isabel Silva Pires Marinho Bastos;
+[nome];
 
 - Unidade de Saúde de Modivas:
 
-Faustina Conceição Mendes Azevedo Munhós Samúdio;
+[nome];
 
 - Centro de Saúde de Negrelos:
 
-Clara Rosa Guimarães Coelho Campos;
+[nome];
 
-- Centro de Saúde de Paços Ferreira:
+- Centro de Saúde de Paços [nome]:
 
-Maria Conceição Barbosa Monteiro Silva Adães;
+[nome];
 
 - Unidade de Saúde de Rebordosa:
 
-Florbela Marçal Viegas Alves Pereira;
+[nome];
 
 - Centro de Saúde de Santo Tirso.:
 
-Maria Alice Oliveira Carneiro Peixoto;
+[nome];
 
-- Unidade de Saúde de Soares dos Reis:
+- Unidade de Saúde de [nome]:
 
-Maria Fernanda Santos Araújo;
+[nome];
 
 - Unidade de Saúde das Termas de S. Vicente:
 
-Maria Margarida Pinho Moura Pinto;
+[nome];
 
 - Centro de Saúde da Trofa:
 
-Maria Luísa Vasconcelos Mendes Carvalho Santos;
+[nome];
 
 - Unidade de Saúde de Vila do Conde:
 
-Ana Maria Batista Pacheco Simões Araújo;
+[nome];
 
 - Centro Diagnostico Pneumológico:
 
-Maria Alice Costa Soares;
+[nome];
 
 - Serviços de âmbito sub-regional:
 
-Maria Fátima Silva Barbosa.
+[nome].
 
 4 de Janeiro de 2008. - A Vogal do Conselho Directivo, Maria Suzete dos Santos Gonçalves.

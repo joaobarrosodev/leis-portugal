@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,21 +89,21 @@ Declaração de rectificação n.º 349/2011
 
 Por a declaração de rectificação do aviso referente a contratos de trabalho em funções públicas por tempo indeterminado ter sido publicada com inexactidão no Diário da República, 2.ª série, n.º 20, de 28 de Janeiro de 2011, p. 5846, rectifica-se que onde se lê:
 
-«Carlos Manuel Simões Pedroso, para o exercício de funções de assistente operacional, com a remuneração mensal ilíquida correspondendo à posição 4.ª, nível remuneratório 11, da carreira de assistente operacional.
+«[nome], para o exercício de funções de assistente operacional, com a remuneração mensal ilíquida correspondendo à posição 4.ª, nível remuneratório 11, da carreira de assistente operacional.
 
 A presente contratação determina a proposta de extinção de um posto de trabalho permanente na categoria de encarregado operacional.
 
-Paulo Jorge Loureiro Ventura, para o exercício de funções de assistente operacional, com a remuneração mensal ilíquida correspondendo à posição 4.ª, nível remuneratório 11, da carreira de assistente operacional.
+[nome], para o exercício de funções de assistente operacional, com a remuneração mensal ilíquida correspondendo à posição 4.ª, nível remuneratório 11, da carreira de assistente operacional.
 
 A presente contratação determina a proposta de extinção de um posto de trabalho permanente na categoria de encarregado operacional.»
 
 deve ler-se:
 
-«Carlos Manuel Simões Pedroso, para o exercício de funções de encarregado operacional, com a remuneração mensal ilíquida correspondendo à posição 4.ª, nível remuneratório 11, da carreira de assistente operacional.
+«[nome], para o exercício de funções de encarregado operacional, com a remuneração mensal ilíquida correspondendo à posição 4.ª, nível remuneratório 11, da carreira de assistente operacional.
 
 A presente contratação determina a proposta de extinção de um posto de trabalho permanente na categoria de assistente operacional.
 
-Paulo Jorge Loureiro Ventura, para o exercício de funções de encarregado operacional, com a remuneração mensal ilíquida correspondendo à posição 4.ª, nível remuneratório 11, da carreira de assistente operacional.
+[nome], para o exercício de funções de encarregado operacional, com a remuneração mensal ilíquida correspondendo à posição 4.ª, nível remuneratório 11, da carreira de assistente operacional.
 
 A presente contratação determina a proposta de extinção de um posto de trabalho permanente na categoria de assistente operacional.»
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,37 +92,37 @@ Assim, onde se lê:
 
 «O Júri terá a seguinte composição:
 
-Presidente - Maria Fernanda Batista Rodrigues, Enfermeira Chefe do Centro Hospitalar Psiquiátrico de Coimbra
+Presidente - [nome], Enfermeira Chefe do Centro Hospitalar Psiquiátrico de Coimbra
 
 Vogais efectivos:
 
-1.º Vogal - Joaquim Rodrigues Sousa Costa, Enfermeiro Chefe do Centro Hospitalar Psiquiátrico de Coimbra
+1.º Vogal - [nome], Enfermeiro Chefe do Centro Hospitalar Psiquiátrico de Coimbra
 
-2.º Vogal - Maria dos Anjos Soares Freire Correia, Enfermeira Chefe do Centro Hospitalar Psiquiátrico de Coimbra
+2.º Vogal - [nome], Enfermeira Chefe do Centro Hospitalar Psiquiátrico de Coimbra
 
 Vogais suplentes:
 
-1.º Vogal - Lurdes Goreti Carvalho Antunes Neves
+1.º Vogal - [nome]
 
-2.º Vogal - António Fonseca Ferreira»
+2.º Vogal - [nome]»
 
 deve ler-se:
 
 «O júri terá a seguinte composição:
 
-Presidente - Maria Fernanda Batista Rodrigues, enfermeira-chefe do Centro Hospitalar Psiquiátrico de Coimbra.
+Presidente - [nome], enfermeira-chefe do Centro Hospitalar Psiquiátrico de Coimbra.
 
 Vogais efectivos:
 
-1.º vogal - Joaquim Rodrigues Sousa Costa, enfermeiro-chefe do Centro Hospitalar Psiquiátrico de Coimbra.
+1.º vogal - [nome], enfermeiro-chefe do Centro Hospitalar Psiquiátrico de Coimbra.
 
-2.º vogal - Maria dos Anjos Soares Freire Correia, enfermeira-chefe do Centro Hospitalar Psiquiátrico de Coimbra.
+2.º vogal - [nome], enfermeira-chefe do Centro Hospitalar Psiquiátrico de Coimbra.
 
 Vogais suplentes:
 
-1.º vogal - Lurdes Goreti Carvalho Antunes Neves, enfermeira-chefe do Centro Hospitalar Psiquiátrico de Coimbra.
+1.º vogal - [nome], enfermeira-chefe do Centro Hospitalar Psiquiátrico de Coimbra.
 
-2.º vogal - António Fonseca Ferreira, enfermeiro-chefe do Centro Hospitalar Psiquiátrico de Coimbra.»
+2.º vogal - [nome], enfermeiro-chefe do Centro Hospitalar Psiquiátrico de Coimbra.»
 
 8 de Julho de 2010. - O Presidente do Conselho de Administração, Fernando Almeida.
 

@@ -4,7 +4,7 @@ id: pt:dre:75474255:por
 title: Portaria n.º 311/2016
 short_title: null
 summary: Autoriza a Direção-Geral de Energia e Geologia a proceder à repartição dos encargos relativos à contratação do Estudo
-  do Microbismo Natural das Águas Minerais Naturais - HIDROGENOMA
+  do [nome] - HIDROGENOMA
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 311/2016
 
-Nos termos do disposto no artigo 130.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, a Direção-Geral de Energia e Geologia do Ministério da Economia propõe-se proceder à abertura de procedimento de contratação pública, na modalidade de concurso público com publicação no Jornal Oficial da União Europeia, no âmbito da candidatura POSEUR-03-2215-FC-000001, já aprovada, ao Programa Operacional da Sustentabilidade e Eficiência no Uso de Recursos, para aquisição de serviços de Estudo do Microbismo Natural das Águas Minerais Naturais - HIDROGENOMA.
+Nos termos do disposto no artigo 130.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, a Direção-Geral de Energia e Geologia do Ministério da Economia propõe-se proceder à abertura de procedimento de contratação pública, na modalidade de concurso público com publicação no Jornal Oficial da União Europeia, no âmbito da candidatura POSEUR-03-2215-FC-000001, já aprovada, ao Programa Operacional da Sustentabilidade e Eficiência no Uso de Recursos, para aquisição de serviços de Estudo do [nome] - HIDROGENOMA.
 
 O projeto visa o aprofundamento do conhecimento de um recurso dominial, a água mineral natural, através da identificação dos microrganismos presentes, da determinação do DNA e RNA, identificando os que estão vivos e as relações existentes entre si e retirando informação sobre o meio onde se inserem. O estudo permitirá a identificação de aplicações diversas que potenciem estes recursos geológicos.
 
@@ -109,7 +111,7 @@ Nos termos do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](ht
 
 ###### Artigo 1.º
 
-Fica a Direção-Geral de Energia e Geologia autorizada a proceder à repartição dos encargos relativos à contratação do Estudo do Microbismo Natural das Águas Minerais Naturais - HIDROGENOMA, no montante de 780.487,81 euros (setecentos e oitenta mil, quatrocentos e oitenta e sete euros e oitenta e um cêntimos), a que acresce o IVA à taxa legal aplicável.
+Fica a Direção-Geral de Energia e Geologia autorizada a proceder à repartição dos encargos relativos à contratação do Estudo do [nome] - HIDROGENOMA, no montante de 780.487,81 euros (setecentos e oitenta mil, quatrocentos e oitenta e sete euros e oitenta e um cêntimos), a que acresce o IVA à taxa legal aplicável.
 
 ###### Artigo 2.º
 

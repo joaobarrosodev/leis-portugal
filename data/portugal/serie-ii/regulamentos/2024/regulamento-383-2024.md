@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -724,7 +726,7 @@ Aprovado pelo Órgão Deliberativo em 28 de dezembro de 2023 - O Presidente da A
 
 Disposições Gerais
 
-O Espaço Internet de Fátima constitui um espaço público de acesso gratuito às tecnologias da informação e comunicação, pretendendo contribuir para a generalização da utilização das tecnologias da informação e comunicação, e do acesso à Internet.
+O Espaço Internet [nome] constitui um espaço público de acesso gratuito às tecnologias da informação e comunicação, pretendendo contribuir para a generalização da utilização das tecnologias da informação e comunicação, e do acesso à Internet.
 
 Com o fim de serem atingidos tais objetivos, e os utilizadores possam previamente ter conhecimento de quais os seus direitos e deveres, torna-se necessário regulamentar as regras de funcionamento e utilização dos referidos espaços e equipamentos.
 
@@ -744,13 +746,13 @@ c) Promover a valorização pessoal e social através do uso das novas tecnologi
 
 ###### Artigo 3.º — Horário de funcionamento
 
-O Espaço Internet de Fátima funciona no mesmo horário da Biblioteca Pública de Fátima, podendo este horário, caso se justifique, ser alterado por deliberação da Junta de Freguesia, devendo, nesse caso, ser amplamente divulgado.
+O Espaço Internet [nome] funciona no mesmo horário da Biblioteca Pública de Fátima, podendo este horário, caso se justifique, ser alterado por deliberação da Junta de Freguesia, devendo, nesse caso, ser amplamente divulgado.
 
 A Junta de Freguesia de Fátima poderá proceder à interrupção do funcionamento do Espaço Internet sempre que considere conveniente ou imperativo.
 
 ###### Artigo 4.º — Sistema de Internet
 
-O Espaço Internet de Fátima dispõe de Internet que pode ser acedida em postos informáticos fixos ou através de acesso sem fios (wireless).
+O Espaço Internet [nome] dispõe de Internet que pode ser acedida em postos informáticos fixos ou através de acesso sem fios (wireless).
 
 ###### Artigo 5.º — Acesso
 

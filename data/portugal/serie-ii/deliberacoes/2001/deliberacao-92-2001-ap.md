@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ validation:
 
 Deliberação n.º 92/2001 - AP. - Por deliberação do conselho de administração de 26 de Outubro de 2000, acta n.º 51/2000, foram autorizadas as reclassificações a seguir indicadas:
 
-Liliana Almeida Campos Costa e Rosa Maria Soares Pereira Gonçalves Trigo, auxiliares de acção médica - reclassificadas na categoria de assistente administrativo com efeitos reportados a 26 de Novembro de 1999. Nos termos do n.º 2, do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, são aditadas ao quadro de pessoal do Hospital de São Teotónio - Viseu, aprovado pela [Portaria n.º 641/96](https://diariodarepublica.pt/dr/detalhe/portaria/641-1996-177382), de 8 de Novembro, os lugares necessários à integração de todos estes funcionários reclassificados.
+[nome], auxiliares de acção médica - reclassificadas na categoria de assistente administrativo com efeitos reportados a 26 de Novembro de 1999. Nos termos do n.º 2, do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, são aditadas ao quadro de pessoal do Hospital de São Teotónio - Viseu, aprovado pela [Portaria n.º 641/96](https://diariodarepublica.pt/dr/detalhe/portaria/641-1996-177382), de 8 de Novembro, os lugares necessários à integração de todos estes funcionários reclassificados.
 
-Joaquim Paiva Dias, auxiliar de alimentação - reclassificado na categoria de motorista com efeitos reportados a 26 de Novembro de 1999. Ocupa lugar vago existente no quadro.
+[nome], auxiliar de alimentação - reclassificado na categoria de motorista com efeitos reportados a 26 de Novembro de 1999. Ocupa lugar vago existente no quadro.
 
-Rogério Augusto Coelho, fogueiro principal - reclassificado na categoria de motorista com efeitos reportados a 26 de Novembro de 1999, mantendo a remuneração da categoria de origem. Ocupa lugar vago existente no quadro.
+[nome], fogueiro principal - reclassificado na categoria de motorista com efeitos reportados a 26 de Novembro de 1999, mantendo a remuneração da categoria de origem. Ocupa lugar vago existente no quadro.
 
-Maria de Lurdes Correia Moreira Loureiro, cozinheira, e Alice Maria Jesus Rodrigues Lobão, auxiliar de acção médica - reclassificadas na categoria de telefonista com efeitos reportados a 26 de Novembro de 1999.
+[nome], cozinheira, e [nome], auxiliar de acção médica - reclassificadas na categoria de telefonista com efeitos reportados a 26 de Novembro de 1999.
 
 Nos termos do n.º 2, do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, são aditadas ao quadro de pessoal do Hospital de São Teotónio - Viseu, aprovado pela [Portaria n.º 641/96](https://diariodarepublica.pt/dr/detalhe/portaria/641-1996-177382), de 8 de Novembro, dois lugares de telefonista para a integração destas funcionárias.
 

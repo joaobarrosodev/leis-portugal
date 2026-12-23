@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,53 +118,53 @@ Capitão:
 
 Quadro de oficiais ENGAER:
 
-TEN ENGAER 111489-B, Alice do Carmo Duarte Rodrigues - DMA.
+TEN ENGAER [número], [nome] - DMA.
 
-TEN ENGAER 111548-A, Óscar David Carvalho da Silva Ferreira - AFA.
+TEN ENGAER [número], [nome] - AFA.
 
-TEN ENGAER 111568-F, Mário João da Costa Figueiredo - DMA.
+TEN ENGAER [número], [nome] - DMA.
 
-TEN ENGAER 111698-D, Teresa Maria Bettencourt Cabral - DMA.
+TEN ENGAER [número], [nome] - DMA.
 
 Quadro de oficiais ENGAED:
 
-TEN ENGAED 111632-A, José Bento Pedreira Pereira - DI.
+TEN ENGAED [número], [nome] - DI.
 
-TEN ENGAED 106150-L, Rui Miguel dos Santos de Matos Rodrigues - GEAFA.
+TEN ENGAED [número], [nome] - GEAFA.
 
 Quadro de oficiais ENGEL:
 
-TEN ENGEL 111524-D, Maria de Fátima Alves Nunes Bento - AFA.
+TEN ENGEL [número], [nome] - AFA.
 
-TEN ENGEL 111683-F, Luís Miguel Correia Carvalho - DE.
+TEN ENGEL [número], [nome] - DE.
 
-TEN ENGEL 116811-D, Bertolino Miranda Ferreira - AFA.
+TEN ENGEL [número], [nome] - AFA.
 
-TEN ENGEL 100880-D, Bruno Miguel Fernandes Cabaço - CFMTFA.
+TEN ENGEL [número], [nome] - CFMTFA.
 
 Quadro de oficiais ADMAER:
 
-TEN ADMAER 111675-E, Pedro José Rocha Alambre Amado Bento - AFA.
+TEN ADMAER [número], [nome] - AFA.
 
-TEN ADMAER 111492-B, Eunice Maria Matos Marques Fernandes - DA.
+TEN ADMAER [número], [nome] - DA.
 
-TEN ADMAER 111509-L, Susana Isabel Gregório Santos - DF.
+TEN ADMAER [número], [nome] - DF.
 
-TEN ADMAER 111672-L, Carlos Miguel de Amorim Inácio - COFA.
+TEN ADMAER [número], [nome] - COFA.
 
-TEN ADMAER 111444-B, Paulo Jorge Ferreira Moutinho - DA.
+TEN ADMAER [número], [nome] - DA.
 
-TEN ADMAER 111691-G, Jorge Manuel Ferreira Nunes - ISFA.
+TEN ADMAER [número], [nome] - ISFA.
 
-TEN ADMAER 111646-A, José de Jesus Gomes Augusto - SA-CLAFA.
+TEN ADMAER [número], [nome] - SA-CLAFA.
 
-TEN ADMAER 111588-L, Rui Miguel Alves Mateus Machadinho - DF.
+TEN ADMAER [número], [nome] - DF.
 
-TEN ADMAER 100913-D, Luís Orlando da Silva Reis - BA 6.
+TEN ADMAER [número], [nome] - BA 6.
 
-TEN ADMAER 106803-C, Filipe Miguel Ferreira Rodrigues - CFMTFA.
+TEN ADMAER [número], [nome] - CFMTFA.
 
-TEN ADMAER 092704-L, Vasco Jorge Alves Henrique - DF.
+TEN ADMAER [número], [nome] - DF.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2003.
 

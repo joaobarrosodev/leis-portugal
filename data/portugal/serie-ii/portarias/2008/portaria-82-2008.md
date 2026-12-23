@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2711973:por
 title: Portaria n.º 82/2008
 short_title: null
-summary: Passagem à situação de reforma do CAP TINF 037812-H Nuno Manuel Trigo Figueiredo Coelho
+summary: Passagem à situação de reforma do CAP TINF [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de Oficiais TINF
 
-CAP TINF RES-QPfe 037812-H Nuno Manuel Trigo Figueiredo Coelho - MOB
+CAP TINF RES-QPfe [número] [nome] - MOB
 
 Conta esta situação desde 16DEZ2007
 
 Transita para o ARQC desde a mesma data
 
-17 de Dezembro de 2007. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Américo Vilarinho Fernandes Alves, MGEN/PILAV.
+17 de Dezembro de 2007. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.

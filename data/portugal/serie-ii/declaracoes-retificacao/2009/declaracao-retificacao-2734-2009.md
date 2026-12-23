@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 2734/2009
 
 Por ter saído com inexactidão o despacho (extracto) n.º 23 347/2009, publicado no Diário da República, 2.ª série, n.º 206, de 23 de Outubro de 2009, a seguir se rectifica.
 
-Assim, onde se lê «delega no Subdirector, José Carlos Cleto Marcelino, a competência para efectuar avaliação de desempenho dos Técnicos Superiores e Assistentes Operacionais em funções no Agrupamento» deve ler-se «delega no subdirector, José Carlos Cleto Marcelino, a competência para efectuar a avaliação de desempenho dos técnicos superiores, chefe de serviços de administração escolar e assistentes operacionais, em funções no Agrupamento».
+Assim, onde se lê «delega no Subdirector, [nome], a competência para efectuar avaliação de desempenho dos Técnicos Superiores e Assistentes Operacionais em funções no Agrupamento» deve ler-se «delega no subdirector, [nome], a competência para efectuar a avaliação de desempenho dos técnicos superiores, chefe de serviços de administração escolar e assistentes operacionais, em funções no Agrupamento».
 
 30 de Outubro de 2009. - A Directora, Fernanda Pereira do Aido Nunes Pinto.
 

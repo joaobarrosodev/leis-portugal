@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Deliberação n.º 217/2006. - Por ter sido interposto recurso ao concurso interno geral para provimento de um lugar de assistente de radiologia, aberto por aviso publicado no Diário da República, 2.ª série, n.º 37, de 13 de Fevereiro de 2004, e tendo sido concedido provimento ao mesmo, publica-se a nova constituição do júri:
 
-Presidente - Dr.ª Maria Paula Cidrais Dentes Campos, assistente hospitalar graduada de radiologia do Hospital de Santa Maria, E. P. E.
+Presidente - Dr.ª [nome], assistente hospitalar graduada de radiologia do Hospital de Santa Maria, E. P. E.
 
 Vogais efectivos:
 
-Dr. Manuel Maria Gomes Ferreira Abecassis, assistente hospitalar graduado de radiologia do Hospital de Santa Maria, E. P. E.
+Dr. [nome], assistente hospitalar graduado de radiologia do Hospital de Santa Maria, E. P. E.
 
-Dr.ª Maria Luísa Pais da Graça Lobo, assistente hospitalar de radiologia do Hospital de Santa Maria, E. P. E.
+Dr.ª [nome], assistente hospitalar de radiologia do Hospital de Santa Maria, E. P. E.
 
 Vogais suplentes:
 
-Dr. Afonso Nuno Vieira Rodrigues Gonçalves, assistente hospitalar de radiologia.
+Dr. [nome], assistente hospitalar de radiologia.
 
-Dr. João José Baeta Leitão, assistente hospitalar de radiologia do Hospital de Santa Maria, E P. E.
+Dr. [nome], assistente hospitalar de radiologia do Hospital de Santa Maria, E P. E.
 
 24 de Janeiro de 2006. - O Director do Serviço de Gestão de Recursos Humanos, Jorge Alves.

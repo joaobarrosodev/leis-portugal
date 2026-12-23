@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -792,7 +794,7 @@ f) Outros colaterais até ao quarto grau;
 
 a) Beneficiará o interessado que apresentar declaração com a assinatura reconhecida pelos restantes, e em que estes prescindem do seu direito de preferência;
 
-b) Se não for possível obter a declaração referida na alínea a), a concessão far-se-á por hasta pública, sendo a base de licitação o valor fixado na Tabela de Taxas e Licenças de Mira do para concessões normais.
+b) Se não for possível obter a declaração referida na alínea a), a concessão far-se-á por hasta pública, sendo a base de licitação o valor fixado na Tabela de Taxas e Licenças [nome] do para concessões normais.
 
 ###### Artigo 54.º — Demarcação e Prazo de Pagamento
 
@@ -1248,7 +1250,7 @@ b) É proibida a pintura pela parte exterior dos jazigos construídos em mármor
 
 ###### Artigo 86.º — Casos omissos
 
-1 - Às obras referidas no artigo 77.º, com as necessárias adaptações, aplica-se o disposto no Regime Jurídico da Urbanização e Edificação e no Regulamento Municipal de Urbanização e Edificação de Mira, ou regulamentação subsequente.
+1 - Às obras referidas no artigo 77.º, com as necessárias adaptações, aplica-se o disposto no Regime Jurídico da Urbanização e Edificação e no Regulamento Municipal de Urbanização e Edificação [nome], ou regulamentação subsequente.
 
 2 - Em todo o demais que neste capítulo não se encontre especialmente regulado aplicar-se-á, com as devidas adaptações, o Regulamento Geral das Edificações Urbanas.
 

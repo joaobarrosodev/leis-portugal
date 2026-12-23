@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 267/2000. - Por deliberação do conselho directivo deste Centro Regional de 3 de Março de 2000:
 
-Helga Alexandra Nunes Rodrigues - autorizada a assinatura de contrato administrativo de provimento como técnica superior de 2.ª classe de serviço social estagiária, precedido de concurso, nos termos da alínea c) do artigo 15.º do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho.
+[nome] - autorizada a assinatura de contrato administrativo de provimento como técnica superior de 2.ª classe de serviço social estagiária, precedido de concurso, nos termos da alínea c) do artigo 15.º do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho.
 
 9 de Março de 2000. - O Vogal do Conselho Directivo, Jorge Manuel do Nascimento Botelho.

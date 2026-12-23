@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ São destinatários do “Sentir a LER” os agrupamentos de escolas (AE) e as e
 
 ###### Artigo 3.º — Convites
 
-Durante o mês de setembro será feita a divulgação pela BMDD junto dos AE, das ENA e dos EEP, enviando os convites e a lista de obras a concurso para a fase final.
+Durante o mês de setembro será feita a divulgação pela BMDD junto dos AE, das [nome], enviando os convites e a lista de obras a concurso para a fase final.
 
 ###### Artigo 4.º — Inscrições
 
@@ -144,9 +146,9 @@ Durante o mês de novembro os AE, as ENA e os EEP deverão preencher e submeter 
 
 a) A fase escolar, de caráter eliminatório, decorrerá nas escolas, durante os meses de dezembro, janeiro e fevereiro.
 
-b) A seleção das obras, a elaboração das provas e a constituição do júri será da responsabilidade dos AE, das ENA e dos EEP.
+b) A seleção das obras, a elaboração das provas e a constituição do júri será da responsabilidade dos AE, das [nome].
 
-c) Cada AE e ENA deverá apurar dois alunos e cada EEP deverá apurar um aluno, por nível de ensino, que passarão à fase final.
+c) Cada [nome] deverá apurar dois alunos e cada EEP deverá apurar um aluno, por nível de ensino, que passarão à fase final.
 
 d) A lista de alunos apurados deverá ser enviada via formulário disponibilizado pela BMDD até ao último dia de fevereiro, onde constarão os seguintes dados: nome, ano escolar, escola a que pertence, nacionalidade e sexo.
 
@@ -188,9 +190,9 @@ e) No final serão apurados 3 vencedores por nível de ensino.
 
 1 - O Município de Odivelas, com sede em Paços do Concelho, Rua Guilherme Gomes Fernandes, Quinta da Memória, 2675-372 Odivelas, é o responsável pelo tratamento dos dados pessoais, recolhidos pelos serviços municipais e no estrito âmbito das atribuições e competências dos municípios.
 
-2 - As pessoas singulares (titulares dos dados) poderão contactar, por escrito, a Encarregada de Proteção de Dados (EPD) do Município de Odivelas, sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida Amália Rodrigues, n.º 27, 6.º Piso Urbanização da Ribeirada, 2675-432 Odivelas.
+2 - As pessoas singulares (titulares dos dados) poderão contactar, por escrito, a Encarregada de Proteção de Dados (EPD) do Município de Odivelas, sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida [morada] Piso Urbanização [morada] Odivelas.
 
-3 - Os dados pessoais (nome, ano escolar, escola a que pertence, nacionalidade e sexo) são entregues pelos AE, ENA e EEP ao Município de Odivelas para efeitos de participação no Concurso Municipal de Leitura “Sentir a LER”, ao abrigo da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+3 - Os dados pessoais (nome, ano escolar, escola a que pertence, nacionalidade e sexo) são entregues pelos AE, [nome] ao Município de Odivelas para efeitos de participação no Concurso Municipal de Leitura “Sentir a LER”, ao abrigo da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 3.1 - Os dados (ano escolar, escola a que pertence, nacionalidade e sexo) serão alvo de tratamento estatístico conforme artigo 89 do Regulamento Geral de Proteção de Dados (RGPD) e [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto (LEN).
 
@@ -212,7 +214,7 @@ c) Não prejudica que os dados recolhidos sejam tratados no estrito âmbito das 
 
 d) O Município de Odivelas exigiu aos subcontratantes que apresentem garantias suficientes de execução de medidas técnicas e organizativas adequadas, que assegurem e salvaguardem a proteção e confidencialidade desses dados recolhidos.
 
-7 - No caso dos dados pessoais excluídos do disposto no n.º 3, recolha e tratamento de imagem, o seu tratamento só é possível, mediante consentimento informado do respetivo titular e onde conste a indicação da(s) finalidade(s) específica(s) para que são recolhidos e que o titular aceita, de forma explícita e livre. No âmbito deste concurso, este consentimento é recolhido no ato da inscrição pelos AE, ENA e EEP junto dos encarregados de educação.
+7 - No caso dos dados pessoais excluídos do disposto no n.º 3, recolha e tratamento de imagem, o seu tratamento só é possível, mediante consentimento informado do respetivo titular e onde conste a indicação da(s) finalidade(s) específica(s) para que são recolhidos e que o titular aceita, de forma explícita e livre. No âmbito deste concurso, este consentimento é recolhido no ato da inscrição pelos AE, [nome] junto dos encarregados de educação.
 
 8 - O Município de Odivelas não toma decisões automatizadas, ou seja, não utiliza qualquer forma de tratamento automatizado de dados pessoais.
 

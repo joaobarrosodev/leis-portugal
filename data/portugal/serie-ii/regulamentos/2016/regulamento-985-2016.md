@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ De acordo com a alínea k) do n.º 2 do Artigo 42.º e do artigo 122.º, ambos d
 
 É publicada para Consulta Pública dos interessados nos termos do disposto no n.º 2 do artigo 17.º da [Lei n.º 2/2013](https://diariodarepublica.pt/dr/detalhe/lei/2-2013-588802), de 10 de janeiro, que estabelece o regime jurídico de criação, organização e funcionamento das associações públicas profissionais e no n.º 1 do artigo 101.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
 
-No âmbito da Consulta Pública, as sugestões devem ser comunicadas por correio eletrónico para: consulta.publica@ordemdosengenheiros.pt ou entregues pessoalmente na sede da Ordem, na Av. António Augusto de Aguiar, n.º 3D, 1069-030 Lisboa (A/C do Secretário-Geral).
+No âmbito da Consulta Pública, as sugestões devem ser comunicadas por correio eletrónico para: [número] ou entregues pessoalmente na sede da Ordem, na Av. António Augusto de Aguiar, n.º 3D, 1069-030 Lisboa (A/C do Secretário-Geral).
 
 A aprovação do Regulamento Disciplinar caberá à Assembleia de Representantes, de acordo com a alínea f) do n.º 5 do artigo 39.º do EOE.
 

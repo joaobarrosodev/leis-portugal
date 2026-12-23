@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:116114683:por
 title: Portaria n.º 426/2018
 short_title: null
-summary: Classifica como bem móvel de interesse público a pintura S. Cosme, de Álvaro Pires de Évora
+summary: Classifica como bem móvel de interesse público a pintura S. Cosme, de [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 426/2018
 
-A pintura S. Cosme, da autoria de Álvaro Pires de Évora, act. 1411-1434, representa o santo médico Cosme, com a forma do rosto a 3/4, pouca barba, nariz direito e olhos rasgados, vestido de um vermelho pálido alaranjado, barrete caído com um revirado de segmentos de pelo branco, e auréola larga decorada com uma marcação de punção.
+A pintura S. Cosme, da autoria de [nome], act. 1411-1434, representa o santo médico [nome], com a forma do rosto a 3/4, pouca barba, nariz direito e olhos rasgados, vestido de um vermelho pálido alaranjado, barrete caído com um revirado de segmentos de pelo branco, e auréola larga decorada com uma marcação de punção.
 
 A classificação da pintura S. Cosme, nos termos dos n.os 1 e 2 do artigo 3.º do [Decreto-Lei n.º 148/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2015-69935161), de 4 de agosto, tem em conta os critérios constantes do artigo 16.º do mesmo diploma relativos ao génio do respetivo criador, ao valor estético, técnico ou material intrínseco do bem, ao seu interesse como testemunho simbólico ou religioso, à sua importância na perspetiva da investigação histórica e científica e o que nela reflete do ponto de vista de memória coletiva, bem como as circunstâncias suscetíveis de provocarem diminuição ou perda da perenidade ou da integridade do bem a classificar.
 
@@ -102,7 +104,7 @@ Ao abrigo do disposto no n.º 2 do artigo 23.º do [Decreto-Lei n.º 148/2015](h
 
 ###### Artigo único — Classificação
 
-É classificada como bem móvel de interesse público a pintura S. Cosme, da autoria de Álvaro Pires de Évora, act. 1411-1434.
+É classificada como bem móvel de interesse público a pintura S. Cosme, da autoria de [nome], act. 1411-1434.
 
 13 de agosto de 2018. - O Ministro da Cultura, Luís Filipe Carrilho de Castro Mendes.
 

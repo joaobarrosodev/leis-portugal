@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,12 +144,12 @@ e) Trabalhos de investigação, técnicos ou didácticos realizados - os element
 
 12 - O júri que apreciará as candidaturas é designado pelo conselho científico, tendo a seguinte constituição:
 
-Presidente - Isabel Maria Mourão, professora-coordenadora da Escola Superior Agrária de Ponte de Lima.
+Presidente - [nome], professora-coordenadora da Escola Superior Agrária de Ponte de Lima.
 
 Vogais:
 
-Óscar Crispim Machado, professor-adjunto da Escola Superior Agrária de Coimbra.
+[nome], professor-adjunto da Escola Superior Agrária de Coimbra.
 
-Maria Justina Franco, professora-adjunta da Escola Superior Agrária de Coimbra.
+[nome], professora-adjunta da Escola Superior Agrária de Coimbra.
 
 1 de Fevereiro de 2002. - O Presidente, José Torres Farinha.

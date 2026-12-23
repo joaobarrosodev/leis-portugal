@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:148327724:por
 title: Regulamento n.º 1004/2020
 short_title: null
-summary: Regulamento da Comissão Municipal de Apoio ao Idoso e Dependente do Cartaxo
+summary: Regulamento da Comissão Municipal de Apoio ao Idoso e Dependente [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ validation:
 
 # Regulamento n.º 1004/2020
 
-Regulamento da Comissão Municipal de Apoio ao Idoso e Dependente do Cartaxo
+Regulamento da Comissão Municipal de Apoio ao Idoso e Dependente [nome]
 
-Pedro Miguel Magalhães Ribeiro, Presidente da Câmara Municipal do Cartaxo, torna público que, em sessão ordinária realizada no dia 29 de setembro de 2020, a Assembleia Municipal do Cartaxo aprovou o Regulamento da Comissão Municipal de Apoio ao Idoso e Dependente do Cartaxo, que a seguir se transcreve na íntegra e que entrará em vigor no oitavo dia útil seguinte ao da sua publicação na 2.ª série do Diário da República.
+Pedro Miguel Magalhães Ribeiro, Presidente da Câmara Municipal do Cartaxo, torna público que, em sessão ordinária realizada no dia 29 de setembro de 2020, a Assembleia Municipal do Cartaxo aprovou o Regulamento da Comissão Municipal de Apoio ao Idoso e Dependente [nome], que a seguir se transcreve na íntegra e que entrará em vigor no oitavo dia útil seguinte ao da sua publicação na 2.ª série do Diário da República.
 
 Para constar se publica o presente edital e outros de igual teor que vão ser afixados nos lugares públicos de estilo e no sítio da internet do Município do Cartaxo em www.cm-cartaxo.pt.
 
@@ -109,7 +111,7 @@ Para constar se publica o presente edital e outros de igual teor que vão ser af
 
 Preâmbulo
 
-O acentuado envelhecimento da população, decorrendo do aumento da esperança de vida, da diminuição da natalidade, do fluxo migratório, traz novos desafios às sociedades. Pelo aumento da esperança de vida o envelhecimento da população acima dos 75 anos acentua-se cada vez mais, associado a situações de morbilidade/dependência com impactos ao nível socioeconómico. Relativamente ao índice de envelhecimento, em 2019, no Município do Cartaxo é de 178,1 %, número de idosos/as por cada 100 indivíduos com 0-14 anos. Em 2011 o Município do Cartaxo apresentava um índice de envelhecimento de 139,9 %, em Portugal este indicador era de 127,8 % (Pordata, 2020). Importa também salientar que a população com mais de 65 anos residente no Cartaxo em 2019 representa 22,75 % (5426) da população total do concelho (23 843) (Pordata, 2020). No âmbito do diagnóstico social aprovado em 2017, identificaram-se várias problemáticas, nomeadamente a insuficiência de respostas articuladas e especializadas para pessoas em situações de dependência e seus familiares, a inexistência de respostas para a população idosa/dependente com problemas de saúde mental e demências e a desresponsabilização das famílias, que negligenciam, maltratam e abandonam os seus idosos.
+O acentuado envelhecimento da população, decorrendo do aumento da esperança de vida, da diminuição da natalidade, do fluxo migratório, traz novos desafios às sociedades. Pelo aumento da esperança de vida o envelhecimento da população acima dos 75 anos acentua-se cada vez mais, associado a situações de morbilidade/dependência com impactos ao nível socioeconómico. Relativamente ao índice de envelhecimento, em 2019, no Município do Cartaxo é de 178,1 %, número de idosos/as por cada 100 indivíduos com 0-14 anos. Em 2011 o Município do Cartaxo apresentava um índice de envelhecimento de 139,9 %, em Portugal este indicador era de 127,8 % (Pordata, 2020). Importa também salientar que a população com mais de 65 anos residente no [morada] em 2019 representa 22,75 % (5426) da população total do concelho (23 843) (Pordata, 2020). No âmbito do diagnóstico social aprovado em 2017, identificaram-se várias problemáticas, nomeadamente a insuficiência de respostas articuladas e especializadas para pessoas em situações de dependência e seus familiares, a inexistência de respostas para a população idosa/dependente com problemas de saúde mental e demências e a desresponsabilização das famílias, que negligenciam, maltratam e abandonam os seus idosos.
 
 É com estas preocupações que o Município de Cartaxo tem vindo a desenvolver junto da sua população idosa um conjunto de ações que proporcionem, nesta população, bem-estar e qualidade de vida. Assim, a fim de promover a inserção social das pessoas idosas e no âmbito da difusão dos seus direitos, surge uma das medidas que aponta para a criação de uma comissão de acompanhamento de idosos em situação de risco. Neste sentido, em sede de reunião do Grupo de Trabalho: Idosos e Dependentes, foi proposta e aprovada a criação de uma Comissão de Apoio de Idosos e Dependentes.
 
@@ -119,7 +121,7 @@ O presente regulamento é elaborado no uso da competência prevista no artigo 24
 
 O presente regulamento foi aprovado pela Assembleia Municipal na sua sessão de 29 de setembro de 2020 sob proposta da Câmara Municipal, no uso das competências previstas na alínea k) do n.º 1 do artigo 33.º conjugado com a alínea g) do n.º 1 do artigo 25.º do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
-Regulamento da Comissão Municipal de Apoio ao Idoso e Dependente do Cartaxo
+Regulamento da Comissão Municipal de Apoio ao Idoso e Dependente [nome]
 
 ## Título I — Disposições Gerais
 
@@ -129,7 +131,7 @@ O presente Regulamento é elaborado ao abrigo do disposto nos artigos 112.º e 2
 
 ###### Artigo 2.º — Objeto
 
-1 - O presente Regulamento define as condições de organização e funcionamento da Comissão Municipal de Apoio ao Idoso e Dependente do Cartaxo, abreviadamente designada por "CMAIDEC", constituída na Rede Social, no âmbito do Grupo de Trabalho Idosos e Dependentes.
+1 - O presente Regulamento define as condições de organização e funcionamento da Comissão Municipal de Apoio ao Idoso e Dependente [nome], abreviadamente designada por "CMAIDEC", constituída na Rede Social, no âmbito do Grupo de Trabalho Idosos e Dependentes.
 
 2 - A CMAIDEC é uma entidade de âmbito municipal que articula a atuação dos organismos e entidades com competência no apoio à população, privilegiando a informação e cooperação com vista à resolução de problemas transversais que coloquem em risco/perigo a população idosa e dependente do concelho do Cartaxo.
 
@@ -257,7 +259,7 @@ a) Centro Distrital de Segurança Social de Santarém;
 
 b) Unidade de Cuidados na Comunidade;
 
-c) Bombeiros Municipais do Cartaxo;
+c) Bombeiros Municipais [nome];
 
 d) Pelo menos uma das Forças de Segurança (GNR e/ou PSP)
 

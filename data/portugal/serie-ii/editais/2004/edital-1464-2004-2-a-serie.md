@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 1464/2004 (2.ª série)
 
-Edital n.º 1464/2004 (2.ª série). - Rui Alberto Martins Teixeira, professor-adjunto e vice-presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
+Edital n.º 1464/2004 (2.ª série). - [nome], professor-adjunto e vice-presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
 
 1 - Em conformidade com o [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, encontra-se aberto, pelo prazo de 30 dias a partir da data da publicação do presente edital no Diário da República, concurso documental para preenchimento de uma vaga de professor-adjunto do quadro de pessoal docente da Escola Superior de Enfermagem de Viana do Castelo, aprovado pela [Portaria n.º 34/99](https://diariodarepublica.pt/dr/detalhe/portaria/34-1999-197321), de 21 de Janeiro, para a área científica de Enfermagem de Saúde Infantil e Pediátrica.
 
@@ -140,7 +142,7 @@ Outras experiências consideradas relevantes.
 
 6 - Os documentos exigidos nas alíneas b) a e), inclusive, do número anterior poderão ser substituídos por fotocópia, a autenticar nos termos do [Decreto-Lei n.º 48/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1988-283120), de 17 de Fevereiro. É dispensada a apresentação dos documentos referidos nas alíneas b), c) e d) do n.º 4 aos candidatos que declarem nos respectivos requerimentos, em alíneas separadas, sob compromisso de honra, a situação em que se encontram relativamente ao conteúdo de cada uma daquelas alíneas.
 
-7 - Os documentos de candidatura deverão ser entregues, ou enviados pelo correio, sob registo, no Instituto Politécnico de Viana do Castelo, Rua da Escola Industrial e Comercial Nun'Álvares, ao Jardim de D. Fernando, 4900-367 Viana do Castelo
+7 - Os documentos de candidatura deverão ser entregues, ou enviados pelo correio, sob registo, no Instituto Politécnico de Viana do Castelo, Rua da Escola Industrial e Comercial Nun'Álvares, ao Jardim de [nome], 4900-367 Viana do Castelo
 
 8 - O presente concurso considera-se extinto com o preenchimento da vaga em referência.
 
@@ -150,12 +152,12 @@ Outras experiências consideradas relevantes.
 
 11 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Mestre Carlos Lousada Lopes Subtil, professor-coordenador da Escola Superior de Enfermagem de Viana do Castelo do Instituto Politécnico de Viana do Castelo
+Presidente - Mestre [nome], professor-coordenador da Escola Superior de Enfermagem de Viana do Castelo do Instituto Politécnico de Viana do Castelo
 
 Vogais:
 
-Licenciada Maria Ermelinda Miranda Ribeiro Jaques, professora-coordenadora da Escola Superior de Enfermagem de Viana do Castelo do Instituto Politécnico de Viana do Castelo.
+Licenciada [nome], professora-coordenadora da Escola Superior de Enfermagem de Viana do Castelo do Instituto Politécnico de Viana do Castelo.
 
-Mestra Maria de Fátima Esteves Dias Franco, professora-adjunta da Escola Superior de Enfermagem de Viana do Castelo do Instituto Politécnico de Viana do Castelo.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viana do Castelo do Instituto Politécnico de Viana do Castelo.
 
 7 de Julho de 2004. - O Vice-Presidente, Rui Alberto Martins Teixeira.

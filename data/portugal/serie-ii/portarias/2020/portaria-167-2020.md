@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 # Portaria n.º 167/2020
 
-O Hospital Senhora da Oliveira Guimarães, E. P. E., foi autorizado a proceder à requalificação e ampliação do serviço de urgência, no período de 2018 a 2019, mediante a [Portaria n.º 295/2018](https://diariodarepublica.pt/dr/detalhe/portaria/295-2018-115327852), publicada no Diário da República, 2.ª série, n.º 95, de 17 de maio.
+O Hospital Senhora da [nome], E. P. E., foi autorizado a proceder à requalificação e ampliação do serviço de urgência, no período de 2018 a 2019, mediante a [Portaria n.º 295/2018](https://diariodarepublica.pt/dr/detalhe/portaria/295-2018-115327852), publicada no Diário da República, 2.ª série, n.º 95, de 17 de maio.
 
 Diversas vicissitudes relacionadas com a obtenção do visto prévio para o contrato celebrado impossibilitaram o cumprimento do escalonamento inicialmente previsto para a execução do encargo, registando-se igualmente que o valor adjudicado foi ligeiramente inferior ao autorizado. Torna-se, assim, necessário proceder ao ajustamento da [Portaria n.º 295/2018](https://diariodarepublica.pt/dr/detalhe/portaria/295-2018-115327852), publicada no Diário da República, 2.ª série, n.º 95, de 17 de maio.
 
@@ -124,7 +126,7 @@ Manda o Governo, pela Secretária de Estado Adjunta e da Saúde, ao abrigo do di
 
 1 - São alterados os n.os 1 e 2 da [Portaria n.º 295/2018](https://diariodarepublica.pt/dr/detalhe/portaria/295-2018-115327852), publicada no Diário da República, 2.ª série, n.º 95, de 17 de maio, que passam a ter a redação seguinte:
 
-«1 - Fica o Hospital da Senhora da Oliveira Guimarães, E. P. E., autorizado a assumir um encargo plurianual até ao montante de 2 521 451,80 EUR (dois milhões, quinhentos e vinte e um mil, quatrocentos e cinquenta e um euros e oitenta cêntimos), a que acresce IVA à taxa legal em vigor, com a requalificação e ampliação do serviço de urgência, na condição de ter financiamento europeu com candidatura aprovada e sujeito a um financiamento máximo nacional de 2 314 172 euros, dos quais 1 150 000 euros com financiamento da autarquia.
+«1 - Fica o Hospital da Senhora da [nome], E. P. E., autorizado a assumir um encargo plurianual até ao montante de 2 521 451,80 EUR (dois milhões, quinhentos e vinte e um mil, quatrocentos e cinquenta e um euros e oitenta cêntimos), a que acresce IVA à taxa legal em vigor, com a requalificação e ampliação do serviço de urgência, na condição de ter financiamento europeu com candidatura aprovada e sujeito a um financiamento máximo nacional de 2 314 172 euros, dos quais 1 150 000 euros com financiamento da autarquia.
 
 2 - Os encargos resultantes do contrato não excederão, em cada ano económico, as seguintes importâncias:
 

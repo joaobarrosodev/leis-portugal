@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Plano de Urbanização da Zona Industrial de Lordelo
 
-Ao abrigo do n.º 5 do artigo 97.º-A, «Correcções Materiais e Rectificações», do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na redacção mais recente, declara-se que o aviso n.º 17334/2010, publicado no Diário da República, 2.ª série, n.º 170, de 1 de Setembro de 2010, saiu com o seguinte erro material: divergência entre o acto original (planta de zonamento) e o acto efectivamente publicado no Diário da República.
+Ao abrigo do n.º 5 do artigo 97.º-A, «[nome]», do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na redacção mais recente, declara-se que o aviso n.º 17334/2010, publicado no Diário da República, 2.ª série, n.º 170, de 1 de Setembro de 2010, saiu com o seguinte erro material: divergência entre o acto original (planta de zonamento) e o acto efectivamente publicado no Diário da República.
 
 Junto se republica a planta de zonamento, nos termos do aprovado em sede de Assembleia Municipal de 24 de Julho de 2010.
 

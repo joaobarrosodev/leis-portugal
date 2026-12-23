@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,26 +87,26 @@ validation:
 
 Por despacho da Presidente do Conselho Directivo do IFAP,IP de 27 de Janeiro de 2008:
 
-Álvaro Manuel Ferraz Festas, nomeado para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerado da anterior categoria a partir da aceitação deste lugar.
+[nome], nomeado para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerado da anterior categoria a partir da aceitação deste lugar.
 
-Marlene Rocha Diniz, nomeada para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerada da anterior categoria a partir da aceitação deste lugar.
+[nome], nomeada para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerada da anterior categoria a partir da aceitação deste lugar.
 
-Paulo Jorge Leal Monteiro, nomeado para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerado da anterior categoria a partir da aceitação deste lugar.
+[nome], nomeado para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerado da anterior categoria a partir da aceitação deste lugar.
 
-José Manuel Guerreiro Inácio, nomeado para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerado da anterior categoria a partir da aceitação deste lugar.
+[nome], nomeado para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerado da anterior categoria a partir da aceitação deste lugar.
 
-João Carlos de Almeida Ramos, nomeado para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerado da anterior categoria a partir da aceitação deste lugar.
+[nome], nomeado para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerado da anterior categoria a partir da aceitação deste lugar.
 
-João Paulo Montenegro Garcia, nomeado para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerado da anterior categoria a partir da aceitação deste lugar.
+[nome], nomeado para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerado da anterior categoria a partir da aceitação deste lugar.
 
-Vítor Manuel Martins Isidoro, nomeado para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerado da anterior categoria a partir da aceitação deste lugar.
+[nome], nomeado para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerado da anterior categoria a partir da aceitação deste lugar.
 
-Idalina dos Prazeres Soares e Saraiva Santos, nomeada para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerada da anterior categoria a partir da aceitação deste lugar.
+[nome], nomeada para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerada da anterior categoria a partir da aceitação deste lugar.
 
-Maria Emanuel de Vasconcelos Franco Núncio Cecílio, nomeada para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerada da anterior categoria a partir da aceitação deste lugar.
+[nome], nomeada para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerada da anterior categoria a partir da aceitação deste lugar.
 
-João Carlos de Almeida Faria, nomeado para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerado da anterior categoria a partir da aceitação deste lugar.
+[nome], nomeado para a categoria de Assessor, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 610, considerando-se exonerado da anterior categoria a partir da aceitação deste lugar.
 
 (Não carece de Visto do Tribunal de Contas.)
 
-6 de Fevereiro de 2009. - O Conselho Directivo: Francisco Brito Onofre - José Egídio Barbeito.
+6 de Fevereiro de 2009. - O Conselho Directivo: [nome] - [nome].

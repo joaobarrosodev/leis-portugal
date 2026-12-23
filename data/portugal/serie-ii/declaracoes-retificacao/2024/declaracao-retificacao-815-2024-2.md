@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o nome de um dos membros do júri, inform
 
 1 - No n.º 3 "Júri do concurso", onde se lê:
 
-"Doutor Victor Jorge Humberto Gomes Leitão, Professor Associado com Agregação, Departamento de Bioengenharia, Instituto Superior Técnico, Universidade de Lisboa;"
+"Doutor [nome], Professor Associado com Agregação, Departamento de Bioengenharia, Instituto Superior Técnico, Universidade de Lisboa;"
 
 deve ler-se:
 
-"Doutor Jorge Humberto Gomes Leitão, professor associado com agregação, Departamento de Bioengenharia, Instituto Superior Técnico, Universidade de Lisboa;"
+"Doutor [nome], professor associado com agregação, Departamento de Bioengenharia, Instituto Superior Técnico, Universidade de Lisboa;"
 
 19 de setembro de 2024. - O Reitor da Universidade do Minho, Rui Manuel Costa Vieira de Castro.
 

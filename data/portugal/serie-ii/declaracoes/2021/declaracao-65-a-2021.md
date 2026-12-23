@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -381,7 +383,7 @@ Ao solo rural abrangido pela zona de proteção da Albufeira de Fronhas são apl
 
 ###### Artigo 23.º — Caracterização do Espaço Natural
 
-1 - São espaços de elevada sensibilidade ambiental e paisagística que integram valores de natureza cultural, histórica, paisagística e ambiental, objeto de proteção específica, e que integram a Reserva Biogenética da Mata Margaraça, bem como a área correspondente aos limites da Rede Natura 2000 - Sítio Complexo do Açor PTCON0051 RCM 76/00 de 5 julho, de modo a salvaguardar a manutenção do seu equilíbrio ecológico, que se subdividem em cinco subcategorias:
+1 - São espaços de elevada sensibilidade ambiental e paisagística que integram valores de natureza cultural, histórica, paisagística e ambiental, objeto de proteção específica, e que integram a Reserva [nome], bem como a área correspondente aos limites da Rede Natura 2000 - Sítio Complexo do Açor PTCON0051 RCM 76/00 de 5 julho, de modo a salvaguardar a manutenção do seu equilíbrio ecológico, que se subdividem em cinco subcategorias:
 
 i) Área de Proteção Total;
 
@@ -943,7 +945,7 @@ Ao aglomerado rural do Enxudro e ao espaço urbano de baixa densidade de Pardiei
 
 ###### Artigo 119.º — Regime de proteção
 
-As áreas de intervenção específica - Áreas de Acacial e Fraga da Pena - estão abrangidas pela aplicação dos regimes de proteção das áreas que lhe estão subjacentes.
+As áreas de intervenção específica - Áreas de [nome] - estão abrangidas pela aplicação dos regimes de proteção das áreas que lhe estão subjacentes.
 
 ###### Artigo 120.º — Alteração à legislação
 
@@ -1001,7 +1003,7 @@ g) Planta de Ordenamento - Paisagem Protegida da Serra do Açor (escala 1/10.000
 
 h) Planta de Condicionantes - REN (escala 1/25.000);
 
-i) Planta de Condicionantes - RAN e Aproveitamentos Hidroagrícolas (escala 1/25.000);
+i) Planta de Condicionantes - [nome] (escala 1/25.000);
 
 j) Planta de Condicionantes - Rede Natura (escala 1/25.000);
 
@@ -1123,7 +1125,7 @@ b) Bens Imóveis Classificados como de Interesse Público:
 
 2) Capela da Rainha Santa Isabel - Classificado como MIP - Monumento de Interesse Público ([Portaria n.º 642/2012](https://diariodarepublica.pt/dr/detalhe/portaria/642-2012-2594532), DR, de 2.ª série, n.º 212, de 2-11-2012). [Anúncio n.º 5560/2012](https://diariodarepublica.pt/dr/detalhe/anuncio/5560-2012-2226272), DR, 2.ª série, n.º 52, de 13-03-2012;
 
-3) Castro da Lomba do Canho - Classificada como IIP - Imóvel de Interesse Público - [Decreto n.º 42255](https://diariodarepublica.pt/dr/detalhe/decreto/42255-1959-423388), DG n.º 105, de 08/05/1959; Dispõe de Zona Geral de Proteção (ZP) de 50 metros;
+3) [nome] - Classificada como IIP - Imóvel de Interesse Público - [Decreto n.º 42255](https://diariodarepublica.pt/dr/detalhe/decreto/42255-1959-423388), DG n.º 105, de 08/05/1959; Dispõe de Zona Geral de Proteção (ZP) de 50 metros;
 
 4) Convento de Santo António - Classificado como MIP - Monumento de Interesse Público. [Portaria n.º 885/2013](https://diariodarepublica.pt/dr/detalhe/portaria/885-2013-2967235), DR, 2.ª série, n.º 240, de 11-12-2013. [Anúncio n.º 13513/2012](https://diariodarepublica.pt/dr/detalhe/anuncio/13513-2012-1520547), DR, 2.ª série, n.º 192, de 3-10-2012;
 
@@ -1245,13 +1247,13 @@ a) Espaço Urbano Central - Aglomerado de Arganil;
 
 b) Espaço Urbano Residencial - Aglomerado de Arganil, Côja, Pomares e S. Martinho da Cortiça;
 
-c) Espaço Urbano de Baixa Densidade - Aglomerados de Anceriz, Barril de Alva, Benfeita, Celavisa, Cepos, Cerdeira, Folques, Moura da Serra, Pardieiros, Piodão, Pombeiro da Beira, Sarzedo, Secarias, Teixeira e Vila Cova de Alva, todos integrantes de áreas centrais de freguesias e, ainda, os aglomerados de Casal de S. João e Vinhó.
+c) Espaço Urbano de Baixa Densidade - Aglomerados de Anceriz, Barril de Alva, Benfeita, Celavisa, Cepos, Cerdeira, Folques, Moura da Serra, Pardieiros, Piodão, Pombeiro da Beira, Sarzedo, Secarias, [nome], todos integrantes de áreas centrais de freguesias e, ainda, os aglomerados de [nome].
 
 2 - O espaço central corresponde ao núcleo urbano central de Arganil, constituído por uma malha urbana mais antiga, que revela uma elevada concentração de população e diversificação de funções urbanas, nomeadamente, residenciais, de equipamentos, de comércio, de serviços e eventualmente industriais e empresariais, constituindo o principal polo de vida sociocultural do concelho.
 
 3 - O espaço residencial, corresponde à área urbana envolvente ao núcleo urbano central de Arganil, que revela e complementa uma elevada dinâmica sociourbanística expressa numa elevada concentração de população e diversificação de funções urbanas, nomeadamente, residenciais, de equipamentos, de comércio, de serviços e eventualmente industriais e empresariais, constituindo o principal polo de vida sociocultural do concelho, mas também as áreas centrais dos aglomerados de Côja, S. Martinho da Cortiça e Pomares, onde as dinâmicas sociourbanísticas têm revelado maior expressão no concelho de Arganil.
 
-4 - O espaço urbano de baixa densidade, corresponde ao território marcado por um conjunto de aglomerados, e que constitui o perímetro urbano central de Anceriz, Barril de Alva, Benfeita, Celavisa, Cepos, Cerdeira, Folques, Moura da Serra, Pardieiros, Piódão, Pombeiro da Beira, Sarzedo, Secarias, Teixeira e Vila Cova de Alva, evidenciando uma relação urbana-rural fortemente marcante da imagem e da estrutura urbana, e que revelam ainda uma acentuada dependência funcional da referida área urbana central, embora integre ainda áreas de dimensão significativa afetas à ocupação de equipamentos ou de atividades industriais, e como tal identificadas na Planta de Ordenamento.
+4 - O espaço urbano de baixa densidade, corresponde ao território marcado por um conjunto de aglomerados, e que constitui o perímetro urbano central de Anceriz, Barril de Alva, Benfeita, Celavisa, Cepos, Cerdeira, Folques, Moura da Serra, Pardieiros, Piódão, Pombeiro da Beira, Sarzedo, Secarias, [nome], evidenciando uma relação urbana-rural fortemente marcante da imagem e da estrutura urbana, e que revelam ainda uma acentuada dependência funcional da referida área urbana central, embora integre ainda áreas de dimensão significativa afetas à ocupação de equipamentos ou de atividades industriais, e como tal identificadas na Planta de Ordenamento.
 
 #### SECÇÃO III — Disposições comuns ao solo rural e ao solo urbano
 
@@ -1465,7 +1467,7 @@ Ao solo rural abrangido pela zona de proteção da Albufeira de Fronhas são apl
 
 ###### Artigo 23.º — Caracterização do Espaço Natural
 
-1 - São espaços de elevada sensibilidade ambiental e paisagística que integram valores de natureza cultural, histórica, paisagística e ambiental, objeto de proteção específica, e que integram a Reserva Biogenética da Mata Margaraça, bem como a área correspondente aos limites da Rede Natura 2000 - Sítio Complexo do Açor PTCON0051 RCM 76/00 de 5 julho, de modo a salvaguardar a manutenção do seu equilíbrio ecológico, que se subdividem em cinco subcategorias:
+1 - São espaços de elevada sensibilidade ambiental e paisagística que integram valores de natureza cultural, histórica, paisagística e ambiental, objeto de proteção específica, e que integram a Reserva [nome], bem como a área correspondente aos limites da Rede Natura 2000 - Sítio Complexo do Açor PTCON0051 RCM 76/00 de 5 julho, de modo a salvaguardar a manutenção do seu equilíbrio ecológico, que se subdividem em cinco subcategorias:
 
 i) Área de Proteção Total;
 
@@ -1825,7 +1827,7 @@ a) A altura máxima da fachada: a dominante, 4 pisos acima da cota de soleira ou
 
 b) Número máximo de pisos admitido abaixo da cota de soleira é de 1 e, excecionalmente e em função das características topográficas do local o número de pisos abaixo da cota de soleira pode ser superior a 1.
 
-c) O Índice Máximo de Utilização do Solo, deverá ter em conta a dominante e não deve exceder 1.5;
+c) O Índice [nome], deverá ter em conta a dominante e não deve exceder 1.5;
 
 d) Admitem-se exceções na definição do número máximo de pisos, desde que a natureza das edificações a construir e as suas características arquitetónicas e ou de funcionalidade, assim o justifiquem.
 
@@ -1847,7 +1849,7 @@ a) A altura máxima da fachada: a dominante, 3 pisos acima da cota de soleira ou
 
 b) Número máximo de pisos admitido abaixo da cota de soleira é de 1 e, excecionalmente e em função das características topográficas do local o número de pisos abaixo da cota de soleira pode ser superior a 1.
 
-c) Índice Máximo de Utilização do Solo: 1,35
+c) Índice [nome]: 1,35
 
 ##### SUBSECÇÃO III — Espaço Urbano de Baixa Densidade
 
@@ -1905,7 +1907,7 @@ a) A altura máxima da fachada: 2 pisos acima da cota de soleira;
 
 b) Número máximo de pisos admitido abaixo da cota de soleira é de 1 e, excecionalmente e em função das características topográficas do local o número de pisos abaixo da cota de soleira pode ser superior a 1.
 
-c) Índice Máximo de Utilização do Solo: 0,6.
+c) Índice [nome]: 0,6.
 
 ##### SUBSECÇÃO V — Espaço de Uso Especial - Turismo
 
@@ -1925,7 +1927,7 @@ a) A altura máxima da fachada: 2 pisos acima da cota de soleira;
 
 b) Número máximo de pisos admitido abaixo da cota de soleira é de 1 e, excecionalmente e em função das características topográficas do local o número de pisos abaixo da cota de soleira pode ser superior a 1.
 
-c) Índice Máximo de Utilização do Solo: 0,7.
+c) Índice [nome]: 0,7.
 
 d) A necessidade de uma intervenção para a globalidade da área implica, necessariamente, a elaboração de estudo urbanístico adequado, Plano de Pormenor ou Unidade de Execução, que deve estabelecer o modelo de ocupação e as regras de edificabilidade a observar.
 
@@ -1989,7 +1991,7 @@ O Espaço Verde admite a instalação de pequenos equipamentos e infraestruturas
 
 ###### Artigo 60.º — Regime de Edificabilidade
 
-A edificabilidade no Espaço Verde fica condicionada à instalação de pequenos equipamentos de apoio, nomeadamente, Parques Infantis, Quiosques ou Instalações Sanitárias e respetivo mobiliário urbano, e estruturas de apoio à atividade agrícola, desde que o Índice Máximo de Utilização do Solo não seja superior a 0,2 e sem prejuízo do regime aplicável aos solos em REN e do disposto sobre Zonas Inundáveis no artigo 14.º deste regulamento.
+A edificabilidade no Espaço Verde fica condicionada à instalação de pequenos equipamentos de apoio, nomeadamente, Parques Infantis, Quiosques ou Instalações Sanitárias e respetivo mobiliário urbano, e estruturas de apoio à atividade agrícola, desde que o Índice [nome] não seja superior a 0,2 e sem prejuízo do regime aplicável aos solos em REN e do disposto sobre Zonas Inundáveis no artigo 14.º deste regulamento.
 
 #### SECÇÃO III — Solo Urbanizável
 
@@ -2021,9 +2023,9 @@ b) Número máximo de pisos admitido abaixo da cota de soleira é de 1 e, exceci
 
 c) Número máximo de fogos/hectare - 30;
 
-d) Índice Máximo de Utilização do Solo - 0,8;
+d) Índice [nome] - 0,8;
 
-e) Índice Máximo de Ocupação do Solo - 0,6.
+e) Índice [nome] - 0,6.
 
 ##### SUBSECÇÃO II — Espaço de Uso Especial - Áreas Destinadas a Equipamentos
 
@@ -2037,7 +2039,7 @@ A categoria de Espaço de Uso Especial - Área Destinada a Equipamento é atribu
 
 a) O tratamento paisagístico do sítio e lhe confira a valência de espaço público;
 
-b) Os parâmetros de edificabilidade associados às edificações não podem exceder o Índice Máximo de Ocupação do Solo de 0,3 e a altura da fachada máxima admissível, é a correspondente a 2 pisos acima da cota de soleira ou 7 metros, podendo variar em função da tipologia do equipamento, desde que devidamente justificado;
+b) Os parâmetros de edificabilidade associados às edificações não podem exceder o Índice [nome] de 0,3 e a altura da fachada máxima admissível, é a correspondente a 2 pisos acima da cota de soleira ou 7 metros, podendo variar em função da tipologia do equipamento, desde que devidamente justificado;
 
 c) No caso de execução de equipamentos vocacionados para o recreio e lazer ao ar livre, designadamente, parques infantis, campos de jogos, parques de merendas e outros, apenas devem garantir que o índice de impermeabilização não exceda 0,5.
 
@@ -2893,7 +2895,7 @@ Ao aglomerado rural do Enxudro e ao espaço urbano de baixa densidade de Pardiei
 
 ###### Artigo 119.º — Regime de proteção
 
-As áreas de intervenção específica - Áreas de Acacial e Fraga da Pena - estão abrangidas pela aplicação dos regimes de proteção das áreas que lhe estão subjacentes.
+As áreas de intervenção específica - Áreas de [nome] - estão abrangidas pela aplicação dos regimes de proteção das áreas que lhe estão subjacentes.
 
 ### CAPÍTULO XI — Disposições Finais e Complementares
 

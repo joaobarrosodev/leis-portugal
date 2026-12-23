@@ -4,8 +4,8 @@ id: pt:dre:2213925:por
 title: Portaria n.º 740-DN/2012
 short_title: null
 summary: Classifica como monumento de interesse público o Antigo Convento de Santa Teresa de Jesus da Ordem das Carmelitas
-  Descalças e de Santo Alberto, na Rua do Norte, 33 a 47, na Azinhaga da Cova da Onça e na Avenida da Cidade de Praga, freguesia
-  de Carnide, concelho e distrito de Lisboa, e fixa a zona especial de proteção do mesmo monumento
+  Descalças e de Santo Alberto, na Rua do Norte, 33 a 47, na [nome] e na Avenida da Cidade de Praga, freguesia de Carnide,
+  concelho e distrito de Lisboa, e fixa a zona especial de proteção do mesmo monumento
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,15 +109,15 @@ validation:
 
 # Portaria n.º 740-DN/2012
 
-O Convento de Santa Teresa de Jesus da Ordem das Carmelitas Descalças e de Santo Alberto, em Carnide, Lisboa, foi fundado em 1642 pela Madre Michaela Margarida, sobrinha do rei D. João IV, e constituiu à época o segundo Carmelo da Ordem de Santa Teresa de Jesus (ou de Ávila) a ser fundado em Portugal.
+O Convento de Santa Teresa de Jesus da Ordem das Carmelitas Descalças e de Santo Alberto, em Carnide, Lisboa, foi fundado em 1642 pela [nome], sobrinha do rei [nome], e constituiu à época o segundo [nome] (ou de Ávila) a ser fundado em Portugal.
 
-Em 1650 entra para o Convento a Infanta D. Maria, de seis anos de idade, filha natural do Rei D. João IV, que vai ser, até à sua morte em 1693, a grande impulsionadora das obras na parte conventual e igreja, mormente as realizadas entre 1663 e 1667. O convento vai ser afetado com significado pelo Terramoto de 1755, mas será prontamente reconstruído.
+Em 1650 entra para o Convento a [nome], de seis anos de idade, filha natural do Rei [nome], que vai ser, até à sua morte em 1693, a grande impulsionadora das obras na parte conventual e igreja, mormente as realizadas entre 1663 e 1667. O convento vai ser afetado com significado pelo Terramoto de 1755, mas será prontamente reconstruído.
 
-Em 1891, por morte da última religiosa, o convento encerra as suas portas e o Estado toma posse do conjunto por força da Lei da Extinção das Ordens Religiosas, promulgada em 1834. O edifício passou por vários proprietários e usos desde então, mas com a ocupação continuada, nomeadamente pela Congregação das Irmãs de São José de Cluny (entre 1892 e 1910), pelo Asilo das Velhinhas de Palhavã, depois designado de Carnide (1929 a 1949) e, finalmente, até aos nossos dias pela Confraria de São Vicente de Paulo.
+Em 1891, por morte da última religiosa, o convento encerra as suas portas e o Estado toma posse do conjunto por força da Lei da Extinção das Ordens Religiosas, promulgada em 1834. O edifício passou por vários proprietários e usos desde então, mas com a ocupação continuada, nomeadamente pela Congregação das Irmãs de São José de Cluny (entre 1892 e 1910), pelo Asilo das [nome], depois designado de Carnide (1929 a 1949) e, finalmente, até aos nossos dias pela Confraria de São Vicente de Paulo.
 
 O conjunto segue, em termos tipológicos, a organização típica dos conventos beneditinos originais, embora com a disposição pouco habitual do claustro situado a norte do corpo da igreja. Apresenta uma mole edificada de feição maneirista, virada assumidamente para o interior, como era preceito de um Convento da Ordem das Carmelitas Descalças para freiras de clausura.
 
-Interessa destacar a dimensão da nave única da igreja, capaz de albergar seiscentos fiéis, o teto pintado a ouro da 2.ª metade de Setecentos, da autoria do mestre André Gonçalves, as telas de Bento Coelho da Silveira, Inácio de Oliveira Bernardes e José da Costa Negreiros, e a profusão e qualidade do património azulejar dos séculos XVII e XVIII.
+Interessa destacar a dimensão da nave única da igreja, capaz de albergar seiscentos fiéis, o teto pintado a ouro da 2.ª metade de Setecentos, da autoria do mestre [nome], as telas de [nome], [nome], e a profusão e qualidade do património azulejar dos séculos XVII e XVIII.
 
 A classificação do Antigo Convento de Santa Teresa de Jesus da Ordem das Carmelitas Descalças e de Santo Alberto reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio dos respetivos criadores, ao seu interesse como testemunho religioso, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 
@@ -129,7 +131,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-É classificado como monumento de interesse público o Antigo Convento de Santa Teresa de Jesus da Ordem das Carmelitas Descalças e de Santo Alberto, na Rua do Norte, 33 a 47, na Azinhaga da Cova da Onça e na Avenida da Cidade de Praga, Lisboa, freguesia de Carnide, concelho e distrito de Lisboa, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É classificado como monumento de interesse público o Antigo Convento de Santa Teresa de Jesus da Ordem das Carmelitas Descalças e de Santo Alberto, na Rua do Norte, 33 a 47, na [nome] e na Avenida da Cidade de Praga, Lisboa, freguesia de Carnide, concelho e distrito de Lisboa, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

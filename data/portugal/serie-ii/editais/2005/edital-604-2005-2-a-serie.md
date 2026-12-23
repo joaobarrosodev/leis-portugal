@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,15 +148,15 @@ f) Resultado da entrevista, onde se apreciarão as motivações dos candidatos, 
 
 10 - O júri do concurso terá a seguinte composição:
 
-Presidente - Prof.ª Doutora Maria Helena Costa de Carvalho e Sousa, professora associada do Departamento de Ciências da Comunicação do Instituto de Ciências Sociais da Universidade do Minho.
+Presidente - Prof.ª [nome], professora associada do Departamento de Ciências da Comunicação do Instituto de Ciências Sociais da Universidade do Minho.
 
 Vogais efectivos:
 
-Prof. Doutor José Manuel Pereira Azevedo, professor associado do Departamento de Sociologia da Universidade do Porto.
+Prof. [nome], professor associado do Departamento de Sociologia da Universidade do Porto.
 
-Prof.ª Doutora Maria da Conceição de Oliveira Lopes, professora auxiliar do Departamento de Comunicação e Arte da Universidade de Aveiro.
+Prof.ª [nome], professora auxiliar do Departamento de Comunicação e Arte da Universidade de Aveiro.
 
-Vogal suplente - Dr.ª Maria do Rosário Mendes Godinho Passos Baeta Neves, professora-coordenadora da Escola Superior de Gestão de Tomar.
+Vogal suplente - Dr.ª [nome], professora-coordenadora da Escola Superior de Gestão de Tomar.
 
 11 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda a forma de discriminação.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 # Deliberação n.º 2320/2009
 
-Ao abrigo do disposto nos artigos 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo n.º 4 do artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio, os membros do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., o seu Presidente, Alcindo Salgado Maciel Barbosa, o seu Vice-presidente, Fernando Manuel Ferreira Araújo, o seu Vogal, António José da Silva Pimenta Marinho, a sua Vogal Isabel Maria de Oliveira e Silva e a sua Vogal Maria Suzete dos Santos Gonçalves, decidem subdelegar:
+Ao abrigo do disposto nos artigos 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo n.º 4 do artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio, os membros do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., o seu Presidente, [nome], o seu Vice-presidente, [nome], o seu Vogal, [nome], a sua Vogal [nome] e a sua Vogal [nome], decidem subdelegar:
 
-1 - Na Directora do Departamento de Saúde Pública, Dr.ª Delfina da Luz Menezes Rebelo Antunes, no Director do Departamento de Estudos e Planeamento, Dr. Fernando José Martins Tavares, na Directora do Departamento de Contratualização, Dr.ª Fernanda Maria Ribeiro de Sousa Leite Oliveira, na Directora do Departamento de Gestão e Administração Geral, Dr.ª Carolina Maria Ferreira Oliveira, no Director do Departamento de Instalações e Equipamentos, Eng.º Mário Alberto de Faria Abreu Fernandes e na Coordenadora do Gabinete Jurídico, Dr.ª Sandra Cristina da Silva Moreira e Ferreira, as seguintes competências:
+1 - Na Directora do Departamento de Saúde Pública, Dr.ª [nome], no Director do Departamento de Estudos e Planeamento, Dr. [nome], na Directora do Departamento de Contratualização, Dr.ª [nome], na Directora do Departamento de Gestão e Administração Geral, Dr.ª [nome], no Director do Departamento de Instalações e Equipamentos, Eng.º [nome] e na Coordenadora do Gabinete Jurídico, Dr.ª [nome], as seguintes competências:
 
 1.1 - Justificar ou injustificar faltas;
 
@@ -114,9 +116,9 @@ Ao abrigo do disposto nos artigos 36.º e 37.º do Código do Procedimento Admin
 
 1.5 - Assinar a correspondência e o expediente necessários à instrução dos processos, designadamente a que decorra de decisões já proferidas, com excepção da destinada aos gabinetes dos membros do Governo, tribunais, Provedor de Justiça e direcções-gerais;
 
-2 - Na Directora do Departamento de Saúde Pública, Dr.ª Delfina da Luz Menezes Rebelo Antunes, no Director do Departamento de Estudos e Planeamento, Dr. Fernando José Martins Tavares, na Directora do Departamento de Contratualização, Dr.ª Fernanda Maria Ribeiro de Sousa Leite Oliveira, no Director do Departamento de Instalações e Equipamentos, Eng.º Mário Alberto de Faria Abreu Fernandes e na Coordenadora do Gabinete Jurídico, Dr.ª Sandra Cristina da Silva Moreira e Ferreira, a competência para autorizar a realização de despesas com a aquisição de bens e serviços, nos termos do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, com observâncias das formalidades legais, até ao montante de (euro)1000.
+2 - Na Directora do Departamento de Saúde Pública, Dr.ª [nome], no Director do Departamento de Estudos e Planeamento, Dr. [nome], na Directora do Departamento de Contratualização, Dr.ª [nome], no Director do Departamento de Instalações e Equipamentos, Eng.º [nome] e na Coordenadora do Gabinete Jurídico, Dr.ª [nome], a competência para autorizar a realização de despesas com a aquisição de bens e serviços, nos termos do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, com observâncias das formalidades legais, até ao montante de (euro)1000.
 
-3 - Na Directora do Departamento de Gestão e Administração Geral, Dr.ª Carolina Maria Ferreira Oliveira, as seguintes competências:
+3 - Na Directora do Departamento de Gestão e Administração Geral, Dr.ª [nome], as seguintes competências:
 
 3.1 - Autorizar a prestação e o pagamento de trabalho extraordinário, nos termos do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, com a observância do disposto no n.º 1 do artigo 26.º e n.º 1 do artigo 30.º do mesmo diploma;
 

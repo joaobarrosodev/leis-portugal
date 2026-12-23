@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,18 +116,18 @@ d) Três exemplares do curriculum vitae detalhado, dactilografado, em papel de f
 
 8 - O júri terá a seguinte composição:
 
-Presidente - Doutora Maria de Lurdes Mendes Rocha Cró Brás, professora-coordenadora com agregação da ESEC.
+Presidente - Doutora [nome], professora-coordenadora com agregação da ESEC.
 
 Vogais efectivos:
 
-Dr.ª Lucília Maria Cardoso Salgado Mexia Alves, professora-adjunta da ESEC.
+Dr.ª [nome], professora-adjunta da ESEC.
 
-Mestre Pedro de Carvalho da Silva, professor-adjunto da ESEL.
+Mestre [nome], professor-adjunto da ESEL.
 
 Vogais suplentes:
 
-Mestre Maria Adalgisa Apolinário de Brito, professora-adjunta da ESEL.
+Mestre [nome], professora-adjunta da ESEL.
 
-Doutora Maria Manuela de Ataíde Monteiro Sampaio, professora-coordenadora da ESEP.
+Doutora [nome], professora-coordenadora da ESEP.
 
 9 de Maio de 2000. - O Vice-Presidente, José Manuel Torres Farinha.

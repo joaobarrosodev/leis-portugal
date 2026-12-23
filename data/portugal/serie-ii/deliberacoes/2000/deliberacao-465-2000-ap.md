@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 465/2000 - AP
 
-Deliberação n.º 465/2000 - AP. - Por deliberação dos conselhos de administração do Hospital de São Bernardo - Setúbal e Hospital Ortopédico Sant'Iago do Outão, respectivamente, de 9 de 25 de Fevereiro de 2000:
+Deliberação n.º 465/2000 - AP. - Por deliberação dos conselhos de administração do Hospital de São Bernardo - Setúbal e Hospital Ortopédico Sant'[nome], respectivamente, de 9 de 25 de Fevereiro de 2000:
 
-Marino José Rocha Borges, técnico de 2.ª classe de análises clínicas e saúde pública do Hospital de São Bernardo - Setúbal - autorizado a praticar o regime de acumulação de funções de 35 horas semanais, com efeitos a partir de 1 de Março de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de 2.ª classe de análises clínicas e saúde pública do Hospital de São Bernardo - Setúbal - autorizado a praticar o regime de acumulação de funções de 35 horas semanais, com efeitos a partir de 1 de Março de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 28 de Janeiro de 2000. - O Director, Alfredo Lacerda Cabral.

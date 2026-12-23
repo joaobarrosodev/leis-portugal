@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 # Deliberação n.º 1462/2005
 
-Deliberação n.º 1462/2005. - Deliberação sobre renovação de alvará para o exercício da actividade de radiodifusão sonora de que é titular José Soares da Silva, Lda. - 1 - A Alta Autoridade para a Comunicação Social (AACS) recebeu, a coberto de ofício do Instituto da Comunicação Social, o processo relativo ao pedido de renovação do alvará para o exercício da actividade de radiodifusão sonora de que é titular José Soares da Silva, Lda., a emitir com a denominação de Rádio Regional Sanjoanense, frequência 88,1 MHz, do concelho de São João da Madeira, para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser emitida a devida deliberação.
+Deliberação n.º 1462/2005. - Deliberação sobre renovação de alvará para o exercício da actividade de radiodifusão sonora de que é titular [nome], Lda. - 1 - A Alta Autoridade para a Comunicação Social (AACS) recebeu, a coberto de ofício do Instituto da Comunicação Social, o processo relativo ao pedido de renovação do alvará para o exercício da actividade de radiodifusão sonora de que é titular [nome], Lda., a emitir com a denominação de Rádio Regional Sanjoanense, frequência 88,1 MHz, do concelho de São João da Madeira, para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser emitida a devida deliberação.
 
 2 - A AACS, para cumprimento desta sua competência, analisou os seguintes elementos:
 
@@ -119,7 +121,7 @@ Deliberação n.º 1462/2005. - Deliberação sobre renovação de alvará para 
 
 2.9 - Informação relativa às contas dos últimos dois anos de exercício.
 
-3 - Da análise dos referidos elementos, conclui-se que João Soares da Silva, Lda.:
+3 - Da análise dos referidos elementos, conclui-se que [nome], Lda.:
 
 3.1 - Requereu à AACS a renovação do seu alvará para o exercício da actividade de radiodifusão sonora, com a denominação de Rádio Regional Sanjoanense, de acordo com o estabelecido no artigo 17.º da [Lei n.º 4/2001](https://diariodarepublica.pt/dr/detalhe/lei/4-2001-386239), de 23 de Fevereiro;
 
@@ -137,12 +139,12 @@ Deliberação n.º 1462/2005. - Deliberação sobre renovação de alvará para 
 
 3.8 - A actividade desenvolvida nos últimos dois anos tem-se mantido, conforme informação enviada pela própria, fiel ao seu projecto inicial, de conteúdo local, promovendo debates, iniciativas locais de teor cultural, social e desportivo e programação sobre os mais variados temas (políticos, culturais, sociais, económicos, etc.), informa ainda da sua participação na divulgação de algumas campanhas publicitárias institucionais;
 
-3.9 - Analisada a documentação económico-financeira remetida, verifica-se que José Soares da Silva, Lda., apresenta uma situação equilibrada, não obstante os resultados de exploração negativos verificados no exercício de 2003, já que os capitais próprios se mantiveram largamente positivos nesse ano como no anterior.
+3.9 - Analisada a documentação económico-financeira remetida, verifica-se que [nome], Lda., apresenta uma situação equilibrada, não obstante os resultados de exploração negativos verificados no exercício de 2003, já que os capitais próprios se mantiveram largamente positivos nesse ano como no anterior.
 
 A situação da empresa face ao Estado e outros entes públicos encontra-se também regularizada, de acordo com as certidões emitidas pelos competentes serviços da administração fiscal e da segurança social.
 
-4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a Alta Autoridade para a Comunicação Social, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício da actividade de radiodifusão sonora, com a denominação de Rádio Regional Sanjoanense, de que é titular José Soares da Silva, Lda., que emite na frequência 88,1 MHz, no concelho de São João da Madeira.
+4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a Alta Autoridade para a Comunicação Social, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício da actividade de radiodifusão sonora, com a denominação de Rádio Regional Sanjoanense, de que é titular [nome], Lda., que emite na frequência 88,1 MHz, no concelho de São João da Madeira.
 
-Esta deliberação foi aprovada por unanimidade com votos de José Garibaldi (relator), Armando Torres Paulo, Sebastião Lima Rego, João Amaral, Manuela Matos, Maria de Lurdes Monteiro e José Manuel Mendes.
+Esta deliberação foi aprovada por unanimidade com votos de [nome] (relator), [nome], [nome], [nome], [nome], [nome].
 
 26 de Outubro de 2005. - O Presidente, Armando Torres Paulo.

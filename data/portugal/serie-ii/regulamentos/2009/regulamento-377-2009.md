@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Projecto de Regulamento do Conselho Municipal da Juventude
 
 Em cumprimento da deliberação de 2009.08.03, publica-se em anexo, para apreciação pública nos termos do artigo 118.º do CPA, o projecto de regulamento em epigrafe.
 
-As sugestões, propostas, pareceres e ou reclamações, a apresentar obrigatoriamente por escrito, no prazo de 30 dias seguidos a contar da data de publicação deste aviso no Diário da República (DR), serão dirigidas ao presidente da Câmara Municipal de Vale de Cambra, por via postal para Av. Camilo Tavares de Matos, 3730-901 Vale de Cambra, entregues pessoalmente no Serviço de Atendimento ao Munícipe, por fax - 256420519 ou e-mail: daj@cm-valedecambra.pt.
+As sugestões, propostas, pareceres e ou reclamações, a apresentar obrigatoriamente por escrito, no prazo de 30 dias seguidos a contar da data de publicação deste aviso no Diário da República (DR), serão dirigidas ao presidente da Câmara Municipal de Vale de Cambra, por via postal para Av. Camilo Tavares de Matos, 3730-901 Vale de Cambra, entregues pessoalmente no Serviço de Atendimento ao Munícipe, por fax - [número] ou e-mail: daj@cm-valedecambra.pt.
 
 Para constar se publica o presente aviso e outros de igual teor que vão ser afixados nos locais públicos do costume, publicado no DR e no sitio electrónico deste Município - www.cm-valedecambra.pt.
 

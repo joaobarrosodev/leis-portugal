@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ Por ter saído com inexatidão o [Aviso (extrato) n.º 4517/2024](https://diario
 
 No ponto 2 do referido aviso, aquando da identificação dos candidatos colocados oficiosamente, designadamente onde se lê:
 
-"Número: 58263
+"Número: [número]
 
-Nome: Margarida Vieira Militão
+Nome: [nome]
 
 Graduação: n.º 206/2023
 
@@ -109,9 +111,9 @@ Início de funções: 1 de março de 2024"
 
 deve ler-se:
 
-"Número: 58263
+"Número: [número]
 
-Nome: Margarida Vieira Militão
+Nome: [nome]
 
 Graduação: n.º 206/2023
 

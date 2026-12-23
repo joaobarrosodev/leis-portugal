@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ O Conselho Diretivo do IMT,I. P. delibera o seguinte:
 
 6 - O Certificado de Matrícula do veículo a matricular deverá apresentar em anotações especiais, a matrícula de origem do veículo.
 
-7 - Podem ser reconhecidas pelo IMT,I. P. para efeitos da emissão da declaração referida no n.º 2 da presente deliberação, mediante pedido, as entidades com competências no domínio da avaliação técnica de veículos antigos com interesse museológico, que sejam membros da FIVA - Federação Internacional dos Veículos Antigos ou do Comité dos Veículos Históricos da FIA - Federação Internacional do Automóvel.
+7 - Podem ser reconhecidas pelo IMT,I. P. para efeitos da emissão da declaração referida no n.º 2 da presente deliberação, mediante pedido, as entidades com competências no domínio da avaliação técnica de veículos antigos com interesse museológico, que sejam membros da FIVA - Federação Internacional dos Veículos Antigos ou do Comité dos Veículos Históricos [nome] - Federação Internacional do Automóvel.
 
 8 - É revogado o Despacho n.º 12154/99 (2.ª série), de 8 de junho de 1999.
 

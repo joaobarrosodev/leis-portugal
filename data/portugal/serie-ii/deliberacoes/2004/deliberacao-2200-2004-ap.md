@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2200/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 29 de Setembro de 2004:
 
-Clotilde do Espírito Santo Castro, técnica de análises clínicas e saúde pública de 1.ª classe do quadro do Centro Hospitalar de Lisboa (Zona Central) - autorizada a cessação do regime de acumulação de funções na base das dezanove horas semanais com o Hospital de D. Estefânia, com efeitos a 1 de Outubro de 2004.
+[nome], técnica de análises clínicas e saúde pública de 1.ª classe do quadro do Centro Hospitalar de Lisboa (Zona Central) - autorizada a cessação do regime de acumulação de funções na base das dezanove horas semanais com o Hospital de D. Estefânia, com efeitos a 1 de Outubro de 2004.
 
 19 de Outubro de 2004. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

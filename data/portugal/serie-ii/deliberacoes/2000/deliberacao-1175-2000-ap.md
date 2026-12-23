@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1175/2000 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 16 de Junho de 2000, no uso das competências delegadas:
 
-Ana Maria Rocha Maia Ferreira - nomeada, definitivamente, precedida de concurso, no lugar de assistente de pediatria, da clínica oncológica VI, da carreira médica hospitalar, em regime de tempo completo, com 35 horas semanais, do quadro de pessoal deste Centro. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome] - nomeada, definitivamente, precedida de concurso, no lugar de assistente de pediatria, da clínica oncológica VI, da carreira médica hospitalar, em regime de tempo completo, com 35 horas semanais, do quadro de pessoal deste Centro. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 20 de Junho de 2000. - O Administrador-Delegado, Manuel Andrade.

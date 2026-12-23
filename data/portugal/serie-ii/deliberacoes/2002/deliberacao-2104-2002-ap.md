@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2104/2002 - AP. - Por deliberações de 31 de Julho de 2002 do conselho de administração da Administração Regional de Saúde do Norte e de 2 de Setembro de 2002 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Paula Maria Macedo Ferreira Marques, técnica superior de 2.ª classe - autorizada a transferência do quadro de pessoal da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Viseu, para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, serviços de âmbito sub-regional, com efeitos a 1 de Novembro de 2002.
+[nome], técnica superior de 2.ª classe - autorizada a transferência do quadro de pessoal da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Viseu, para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, serviços de âmbito sub-regional, com efeitos a 1 de Novembro de 2002.
 
-14 de de Outubro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.
+14 de de Outubro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, [nome].

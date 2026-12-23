@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 895/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 3 de Maio de 2000:
 
-Álvaro Rebelo da Costa, técnico principal de análises clínicas e saúde pública, do quadro do Instituto Português do Sangue - autorizado a praticar o regime de 25 horas semanais no Hospital de D. Estefânia, com efeitos a 1 de Abril de 2000.
+[nome], técnico principal de análises clínicas e saúde pública, do quadro do Instituto Português do Sangue - autorizado a praticar o regime de 25 horas semanais no Hospital de D. Estefânia, com efeitos a 1 de Abril de 2000.
 
 11 de Maio de 2000. - A Administradora-Delegada, Teresa Sustelo.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:203215778:por
 title: Portaria n.º 750/2022
 short_title: null
-summary: Participação nacional na operação militar da União Europeia EUNAVFOR MED IRINI em 2022
+summary: Participação nacional na operação militar da União Europeia [nome] em 2022
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -32,7 +32,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:208087577:por#n-4'
     detail: 4 - A presente portaria revoga a [Portaria n.º 750/2022], de 31 de outubro, publicada no Diário da República,
       2.ª série, n.º 216, de 9 de novembro de 2022.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,13 +126,13 @@ validation:
 
 # Portaria n.º 750/2022
 
-A operação militar de gestão de crises da União Europeia denominada EUNAVFOR MED IRINI, que decorre da Decisão (PESC) 2020/472 do Conselho da União Europeia (Conselho), de 31 de março de 2020, que foi alterada pela Decisão (PESC) 2021/542 do Conselho, de modo a prorrogar a duração da operação até 31 de março de 2023, visa contribuir para a prevenção do tráfico de armas de e para a Líbia, impedir a exportação ilícita de petróleo proveniente da Líbia, desenvolver as capacidades da guarda costeira e da marinha líbias, e contribuir para o desmantelamento de redes clandestinas de tráfico de seres humanos.
+A operação militar de gestão de crises da União Europeia denominada [nome], que decorre da Decisão (PESC) 2020/472 do Conselho da União Europeia (Conselho), de 31 de março de 2020, que foi alterada pela Decisão (PESC) 2021/542 do Conselho, de modo a prorrogar a duração da operação até 31 de março de 2023, visa contribuir para a prevenção do tráfico de armas de e para a Líbia, impedir a exportação ilícita de petróleo proveniente da Líbia, desenvolver as capacidades da guarda costeira e da marinha líbias, e contribuir para o desmantelamento de redes clandestinas de tráfico de seres humanos.
 
-Por forma a alcançar esses objetivos, a operação EUNAVFOR MED IRINI recolhe informações exaustivas e abrangentes sobre o tráfico de armas e material conexo, diligencia atividades de controlo, vigilância e recolha de informação sobre exportações ilícitas de petróleo provenientes da Líbia, cria e opera um mecanismo de supervisão tendente à formação dos elementos da guarda costeira e da marinha líbias e, igualmente, apoia a deteção e a monitorização de redes de introdução clandestina de migrantes e de tráfico de seres humanos através da recolha de informações e de patrulhamento por meios aéreos no alto mar.
+Por forma a alcançar esses objetivos, a operação [nome] recolhe informações exaustivas e abrangentes sobre o tráfico de armas e material conexo, diligencia atividades de controlo, vigilância e recolha de informação sobre exportações ilícitas de petróleo provenientes da Líbia, cria e opera um mecanismo de supervisão tendente à formação dos elementos da guarda costeira e da marinha líbias e, igualmente, apoia a deteção e a monitorização de redes de introdução clandestina de migrantes e de tráfico de seres humanos através da recolha de informações e de patrulhamento por meios aéreos no alto mar.
 
-A República Portuguesa, na qualidade de membro da União Europeia, reitera o seu empenhamento no cumprimento dos compromissos assumidos junto desta organização internacional, continuando a sua participação com o envio de meios e forças para a operação EUNAVFOR MED IRINI.
+A República Portuguesa, na qualidade de membro da União Europeia, reitera o seu empenhamento no cumprimento dos compromissos assumidos junto desta organização internacional, continuando a sua participação com o envio de meios e forças para a operação [nome].
 
-O estatuto dos militares das Forças Armadas envolvidos em missões humanitárias e de paz, fora do território nacional, no quadro dos compromissos internacionais assumidos por Portugal, está definido no [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual, e aplica-se aos militares das Forças Armadas envolvidos na operação militar da União Europeia EUNAVFOR MED IRINI.
+O estatuto dos militares das Forças Armadas envolvidos em missões humanitárias e de paz, fora do território nacional, no quadro dos compromissos internacionais assumidos por Portugal, está definido no [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual, e aplica-se aos militares das Forças Armadas envolvidos na operação militar da União Europeia [nome].
 
 O Conselho Superior de Defesa Nacional emitiu parecer favorável sobre a participação de Portugal na referida operação, nos termos da alínea g) do n.º 1 do artigo 17.º da Lei de Defesa Nacional, aprovada pela [Lei Orgânica n.º 1-B/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/52-2009-492378), de 7 de julho, na sua redação atual.
 
@@ -138,7 +140,7 @@ A presente decisão do Governo foi comunicada à Assembleia da República, nos t
 
 Assim, nos termos do n.º 1 do artigo 12.º e das alíneas f) e n) do n.º 3 do artigo 14.º da Lei de Defesa Nacional, aprovada pela [Lei Orgânica n.º 1-B/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/52-2009-492378), de 7 de julho, na sua redação atual, e nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual, manda o Governo, pela Ministra da Defesa Nacional, o seguinte:
 
-1 - Autorizo o Chefe do Estado-Maior-General das Forças Armadas a empregar e sustentar como contributo de Portugal para a operação militar da União Europeia EUNAVFOR MED IRINI, em 2022, o seguinte:
+1 - Autorizo o Chefe do Estado-Maior-General das Forças Armadas a empregar e sustentar como contributo de Portugal para a operação militar da União Europeia [nome], em 2022, o seguinte:
 
 a) 1 (uma) aeronave de patrulhamento marítimo P-3C CUP+ com um destacamento de até 46 (quarenta e seis) militares, durante 30 (trinta) dias, num total de até 95 (noventa e cinco) horas de voo (95HV), incluindo trânsitos;
 
@@ -152,7 +154,7 @@ d) 1 (uma) aeronave de patrulhamento marítimo P-3C CUP+ com um destacamento de 
 
 3 - Nos termos do n.º 5 da [Portaria n.º 87/99](https://diariodarepublica.pt/dr/detalhe/portaria/87-1999-184957), de 30 de dezembro de 1998, publicada no Diário da República, 2.ª série, n.º 23, de 28 de janeiro de 1999, os militares que integram a participação nacional estatuída no n.º 1 da presente portaria, desempenham funções em território considerado de classe C.
 
-4 - Os encargos decorrentes da participação nacional na operação militar da União Europeia EUNAVFOR MED IRINI são suportados pela dotação orçamental inscrita para as Forças Nacionais Destacadas de 2022.
+4 - Os encargos decorrentes da participação nacional na operação militar da União Europeia [nome] são suportados pela dotação orçamental inscrita para as Forças Nacionais Destacadas de 2022.
 
 5 - A presente portaria revoga a [Portaria n.º 82/2021](https://diariodarepublica.pt/dr/detalhe/portaria/82-2021-161297878), de 8 de fevereiro de 2021, publicada no Diário da República, 2.ª série, n.º 33, de 17 de fevereiro de 2021.
 

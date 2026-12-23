@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Deliberação n.º 1620/2001 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 8 de Agosto de 2001:
 
-Dr.ª Maria Alexandra Pessoa Jesus Mineiro Goulão Martins, assistente eventual de pneumologia do Hospital de Santa Marta - nomeada assistente hospitalar de pneumologia do quadro do mesmo Hospital, em regime de tempo completo - trinta e cinco horas semanais, sem exclusividade.
+Dr.ª [nome], assistente eventual de pneumologia do Hospital de Santa Marta - nomeada assistente hospitalar de pneumologia do quadro do mesmo Hospital, em regime de tempo completo - trinta e cinco horas semanais, sem exclusividade.
 
-Dr. José Frederico Castro e Almeida de Aragão Morais, médico do quadro permanente da Marinha de Guerra Portuguesa - nomeado assistente hospitalar de cirurgia vascular do quadro do Hospital de Santa Marta, em regime de tempo completo - trinta e cinco horas semanais, sem exclusividade.
+Dr. [nome], médico do quadro permanente da Marinha de Guerra Portuguesa - nomeado assistente hospitalar de cirurgia vascular do quadro do Hospital de Santa Marta, em regime de tempo completo - trinta e cinco horas semanais, sem exclusividade.
 
-Dr.ª Maria de Lurdes das Neves Flores Roque Diamantino, assistente eventual de medicina física e de reabilitação do Hospital de Santa Marta - nomeada assistente hospitalar de medicina física e de reabilitação do quadro do mesmo Hospital, em regime de tempo completo - trinta e cinco horas semanais, sem exclusividade.
+Dr.ª [nome], assistente eventual de medicina física e de reabilitação do Hospital de Santa Marta - nomeada assistente hospitalar de medicina física e de reabilitação do quadro do mesmo Hospital, em regime de tempo completo - trinta e cinco horas semanais, sem exclusividade.
 
-Dr.ª Maria Teresa Torgal Falcão, assistente eventual de imuno-hemoterapia do Hospital de Egas Moniz - nomeada assistente hospitalar de imuno-hemoterapia do quadro do Hospital de Santa Marta, em regime de dedicação exclusiva (quarenta e duas horas semanais).
+Dr.ª [nome], assistente eventual de imuno-hemoterapia do Hospital de Egas Moniz - nomeada assistente hospitalar de imuno-hemoterapia do quadro do Hospital de Santa Marta, em regime de dedicação exclusiva (quarenta e duas horas semanais).
 
-Dr.ª Mafalda Martins de Oliveira, técnica superior principal de serviço social do quadro do Hospital de Santa Marta - promovida a técnica superior assessora de serviço social do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
+Dr.ª [nome], técnica superior principal de serviço social do quadro do Hospital de Santa Marta - promovida a técnica superior assessora de serviço social do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
 
-Dr.ª Celeste Maria Nascimento Ferreira Malheiro, técnica superior de 1.ª classe, de serviço social do quadro do Hospital de Santa Marta - promovida a técnica superior principal de serviço social do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
+Dr.ª [nome], técnica superior de 1.ª classe, de serviço social do quadro do Hospital de Santa Marta - promovida a técnica superior principal de serviço social do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

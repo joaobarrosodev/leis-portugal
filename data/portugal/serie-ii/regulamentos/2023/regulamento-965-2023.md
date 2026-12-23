@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ c) Promover os artistas portugueses distinguidos pelo Festival Amadora BD, divul
 
 ###### Artigo 4.º — Local, calendário e horários
 
-1 - O Festival Amadora BD decorre anualmente no Ski Skate Amadora Park, na Galeria Municipal Artur Bual e na Bedeteca da Amadora, localizando-se a área comercial no núcleo central do Ski Skate Amadora Park, sem prejuízo de poder haver alterações dos espaços do Festival por parte da Câmara Municipal da Amadora.
+1 - O Festival Amadora BD decorre anualmente no Ski Skate Amadora Park, na Galeria Municipal [nome] e na Bedeteca da Amadora, localizando-se a área comercial no núcleo central do Ski Skate Amadora Park, sem prejuízo de poder haver alterações dos espaços do Festival por parte da Câmara Municipal da Amadora.
 
 2 - O calendário e o horário de funcionamento do Festival, mesmo após o seu início, poderão estar sujeitos a alterações, em virtude de ponderosas razões de interesse público, designadamente as normas de saúde pública vigentes à data da realização do mesmo.
 

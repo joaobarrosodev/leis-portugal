@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Regulamento n.º 911/2021
 
-António Carvalho de Almeida Casais Vereador com competências delegadas da Câmara Municipal de São Pedro do Sul:
+[nome] com competências delegadas da Câmara Municipal de São Pedro do Sul:
 
 Torna público que, a Alteração ao Regulamento dos Cemitérios Municipais, publicado na 2.ª série do Diário da República n.º 78, de 21 de abril de 2020, através de [Edital n.º 549/2020](https://diariodarepublica.pt/dr/detalhe/edital/549-2020-132139021), após decurso do prazo para apreciação pública que ocorreu nos termos do artigo n.º 101 do Código do Procedimento Administrativo, foi aprovado de forma definitiva, por maioria, em sessão da Assembleia Municipal, realizada em 31 de julho de 2020, sob proposta da Câmara Municipal aprovada em reunião ordinária de 25 de junho de 2020.
 

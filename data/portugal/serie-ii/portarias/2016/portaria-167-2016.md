@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 167/2016
 
-A Casa das Pedras foi projetada na Parede pelo arquiteto italiano Nicola Bigaglia, nos primeiros anos do século xx, para o genro da Condessa d'Edla. A propriedade, que se estende diante do mar, sobre a Praia das Avencas, é constituída pela habitação principal, por uma pequena moradia destinada aos caseiros e pelo jardim, enquadrado por uma pequena mata, elementos naturais que muito contribuem para a identidade do conjunto.
+A Casa das Pedras foi projetada na Parede pelo arquiteto italiano [nome], nos primeiros anos do século xx, para o genro da Condessa d'Edla. A propriedade, que se estende diante do mar, sobre a Praia das Avencas, é constituída pela habitação principal, por uma pequena moradia destinada aos caseiros e pelo jardim, enquadrado por uma pequena mata, elementos naturais que muito contribuem para a identidade do conjunto.
 
 A casa, acastelada e inteiramente revestida com calhaus marítimos, é evocadora de cenários medievais e plena da fantasia tardo-romântica típica da época. O cenário dos terrenos que se espraiam sobre as arribas da Parede, ao mesmo tempo agreste e grandioso, conjuga-se com as opções estéticas de Bigaglia, que soube criar uma sucessão de corpos articulados com distintas volumetrias, varandas e alpendres. O resultado final é uma arquitetura orgânica, onde a casa, semioculta, se revela através dos numerosos vãos abertos na mole de pedra, que lhe aligeiram a robustez.
 

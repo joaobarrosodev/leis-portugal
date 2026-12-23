@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -424,19 +426,19 @@ j) Marcar a assembleia de residentes.
 
 1 - Dependem do GABEE as Residências Universitárias abaixo elencadas, sem prejuízo de outras que lhe possam vir a ficar afetas:
 
-a) Residência António Gedeão;
+a) Residência [nome];
 
-b) Residência Bento de Jesus Caraça;
+b) Residência [nome];
 
 c) Residência Eborim;
 
 d) Residência Florbela Espanca;
 
-e) Residência Manuel Álvares;
+e) Residência [nome];
 
-f) Residência Portas de Moura;
+f) Residência Portas [nome];
 
-g) Residência Soror Mariana.
+g) Residência [nome].
 
 2 - A distribuição dos estudantes pelas residências será efetuada tendo em conta as preferências manifestadas na candidatura ao alojamento e a gestão eficiente de vagas;
 

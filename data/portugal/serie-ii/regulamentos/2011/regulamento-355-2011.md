@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -340,7 +342,7 @@ O presente Regulamento entra em vigor 15 dias após a sua publicação.
 
 Para constar e legais efeitos se torna público este Edital e outros de igual teor, que vão ser afixados nos lugares de estilo, e publicados no Diário da República e no sítio do Município - www.cm-ovar.pt.
 
-E eu, Susana Cristina Teixeira Pinto, Directora de Departamento Administrativo e Financeiro, o subscrevi.
+E eu, [nome], Directora de Departamento Administrativo e Financeiro, o subscrevi.
 
 11 de Maio de 2011. - O Presidente da Câmara Municipal, Dr. Manuel Alves de Oliveira.
 

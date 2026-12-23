@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,6 +101,6 @@ Por ter saído com inexatidão o [Regulamento (extrato) n.º 346/2022](https://d
 
 No primeiro parágrafo, onde se lê «foi aprovado, por unanimidade, na sessão Plenária do Conselho Superior da Magistratura, de 08 de fevereiro de 2022» deve ler-se «foi aprovado, por maioria, na sessão Plenária do Conselho Superior da Magistratura, de 8 de fevereiro de 2022».
 
-11 de abril de 2022. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+11 de abril de 2022. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome].
 
 315227006

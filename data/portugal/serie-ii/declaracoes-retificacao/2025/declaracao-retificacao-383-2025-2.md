@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Declaração de Retificação n.º 383/2025/2
 
-Nos termos do disposto nos n.os 2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o Despacho n.º 4398/2025, de 9 de abril, que procede à subdelegação de competências na diretora-geral da Autoridade Tributária e Aduaneira (AT), licenciada Helena Maria José Alves Borges, para celebração de contrato de arrendamento para a instalação de serviços da Direção de Finanças de Aveiro, publicado no Diário da República, 2.ª série, n.º 70, de 9 de abril de 2025, foi publicado com inexatidão que, mediante declaração da entidade emitente, se retifica:
+Nos termos do disposto nos n.os 2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o Despacho n.º 4398/2025, de 9 de abril, que procede à subdelegação de competências na diretora-geral da Autoridade Tributária e Aduaneira (AT), licenciada [nome], para celebração de contrato de arrendamento para a instalação de serviços da Direção de Finanças de Aveiro, publicado no Diário da República, 2.ª série, n.º 70, de 9 de abril de 2025, foi publicado com inexatidão que, mediante declaração da entidade emitente, se retifica:
 
 Onde se lê «processo 661020246610000489» deve ler-se «processo 661020256610000001».
 

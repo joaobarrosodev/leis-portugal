@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -541,7 +543,7 @@ iii) O horário para recolha/entrega dos resíduos é apenas nos dias úteis, da
 
 2 - A recolha dos resíduos volumosos é realizada nos seguintes termos:
 
-i) O pedido de recolha de resíduos volumosos deve ser dirigido ao município, via correio eletrónico (geral@cm-coruche.pt) ou por telefone (243 610 200) ou presencialmente no balcão único ou através da App do Município.
+i) O pedido de recolha de resíduos volumosos deve ser dirigido ao município, via correio eletrónico (geral@cm-coruche.pt) ou por telefone ([número]) ou presencialmente no balcão único ou através da App do Município.
 
 ii) O munícipe deve colocar os resíduos no local combinado (junto da habitação preferencialmente), à data e hora acordados nos termos da alínea anterior e demais indicações dadas pelo município.
 
@@ -561,7 +563,7 @@ ii) O munícipe deve colocar os resíduos no local combinado (junto da habitaç�
 
 2 - A recolha dos resíduos verdes é realizada nos seguintes termos:
 
-i) O pedido de recolha de resíduos verdes deve ser dirigido ao município, via correio eletrónico (geral@cm-coruche.pt), por telefone (243 610 200) ou presencialmente no balcão único, com antecedência mínima de cinco dias úteis, até uma quantidade não superior a 1 m3, sendo a avaliação efetuada pelos serviços municipais no momento da recolha;
+i) O pedido de recolha de resíduos verdes deve ser dirigido ao município, via correio eletrónico (geral@cm-coruche.pt), por telefone ([número]) ou presencialmente no balcão único, com antecedência mínima de cinco dias úteis, até uma quantidade não superior a 1 m3, sendo a avaliação efetuada pelos serviços municipais no momento da recolha;
 
 ii) O munícipe deve colocar os resíduos no local combinado (junto da habitação), à data e hora acordados na alínea anterior e cumprir as demais indicações dadas pelo município;
 
@@ -581,7 +583,7 @@ iv) Os resíduos verdes a recolher, no caso de ramos de árvores, não podem exc
 
 3 - A recolha de REEE de grandes dimensões é realizada nos seguintes termos:
 
-i) O pedido de recolha de REEE de grandes dimensões, deve ser dirigido ao município, via correio eletrónico (geral@cm-coruche.pt), por telefone (243 610 200) ou presencialmente no balcão único ou da App do Município;
+i) O pedido de recolha de REEE de grandes dimensões, deve ser dirigido ao município, via correio eletrónico (geral@cm-coruche.pt), por telefone ([número]) ou presencialmente no balcão único ou da App do Município;
 
 ii) O munícipe deve colocar os resíduos no local combinado (junto da habitação), à data e hora acordados e cumprir as demais indicações dadas pelo município.
 

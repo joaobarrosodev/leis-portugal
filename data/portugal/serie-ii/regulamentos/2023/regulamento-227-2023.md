@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -187,7 +189,7 @@ m) «Start-ups»: empresas jovens e inovadoras, em qualquer área ou ramo de ati
 
 ###### Artigo 6.º — Local de funcionamento
 
-1 - O CIEC situa-se na Rua António Augusto Aguiar, n.º 60, na União de Freguesias da Covilhã e Canhoso, concelho da Covilhã, podendo desenvolver atividades noutros locais, consoante os objetivos específicos das mesmas.
+1 - O CIEC situa-se na Rua [morada], na União de Freguesias da Covilhã e Canhoso, concelho da Covilhã, podendo desenvolver atividades noutros locais, consoante os objetivos específicos das mesmas.
 
 2 - Todos os postos de atendimento do Município da Covilhã estão dotados de documentação e informação necessária ao conhecimento das atividades do CIEC.
 
@@ -593,17 +595,17 @@ CIEC - Centro de Inovação Empresarial da Covilhã Morada: Rua António Augusto
 
 6200-053, Covilhã
 
-Tel. 275 330 600
+Tel. [número]
 
 E-mail: ciec@cm-covilha.pt
 
 Parkurbis
 
-Morada: Parque Industrial do Tortosendo - Rua H Lote 73, Fração F
+Morada: Parque Industrial do Tortosendo - Rua [morada], Fração F
 
-6200-823, Tortosendo
+[morada], Tortosendo
 
-Tel. 275 957 000
+Tel. [número]
 
 E-mail: info@parkurbis.pt
 
@@ -647,7 +649,7 @@ CIEC - Centro de Inovação Empresarial da Covilhã Morada: Rua António Augusto
 
 6200-053, Covilhã
 
-Tel. 275 330 600
+Tel. [número]
 
 E-mail: ciec@cm-covilha.pt
 
@@ -693,7 +695,7 @@ CIEC - Centro de Inovação Empresarial da Covilhã Morada: Rua António Augusto
 
 6200-053, Covilhã
 
-Tel. 275 330 600
+Tel. [número]
 
 E-mail - ciec@cm-covilha.pt
 

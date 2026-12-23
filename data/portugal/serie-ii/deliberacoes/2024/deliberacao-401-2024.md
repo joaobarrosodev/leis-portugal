@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ As Unidades de Investimento na Agricultura e Pescas e Agroalimentar e Licenciame
 
 A assunção das atribuições e competências daquela Direção Regional por este Instituto, iniciam-se no dia 1 de março de 2024, pelo que importa dotar a Divisão de Coordenação e Integração da DRAP com o necessário e adequado dirigente intermédio de 2.º grau, tudo no sentido de o processo de integração ocorrer de forma ajustada, equilibrada e com a eficiência desejada.
 
-O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de Dália da Conceição Gralha Ribeiro, que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão de Coordenação e Integração da DRAP, e que operará na dependência funcional da Vice-Presidência desta CCDR Lisboa e Vale do Tejo, I. P. que organicamente tem competências sobre as unidades orgânicas de Investimento na Agricultura e Pescas e Agroalimentar e Licenciamentos, deste Instituto.
+O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de [nome], que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão de Coordenação e Integração da DRAP, e que operará na dependência funcional da Vice-Presidência desta CCDR Lisboa e Vale do Tejo, I. P. que organicamente tem competências sobre as unidades orgânicas de Investimento na Agricultura e Pescas e Agroalimentar e Licenciamentos, deste Instituto.
 
-Assim, e para o preenchimento e exercício do lugar de Chefe, cargo de direção intermédia de 2.º grau, da Divisão de Coordenação e Integração da DRAP, depois de ponderado o curriculum e desempenho da Licenciada em Marketing e pós-graduada em Gestão Pública, Dália da Conceição Gralha Ribeiro, o Conselho Diretivo, em reunião datada de 1 de março de 2024, deliberou pela sua nomeação em regime de substituição para o exercício do cargo.
+Assim, e para o preenchimento e exercício do lugar de Chefe, cargo de direção intermédia de 2.º grau, da Divisão de Coordenação e Integração da DRAP, depois de ponderado o curriculum e desempenho da Licenciada em Marketing e pós-graduada em Gestão Pública, [nome], o Conselho Diretivo, em reunião datada de 1 de março de 2024, deliberou pela sua nomeação em regime de substituição para o exercício do cargo.
 
 A presente designação em regime de substituição é efetuada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, produzindo efeitos a 1 de março de 2024.
 
@@ -119,34 +121,6 @@ A nota curricular consta em anexo.
 
 Nota curricular
 
-Dália da Conceição Gralha Ribeiro.
-
-13 de novembro de 1973.
-
-Formação Académica:
-
-Pós-Graduação em Gestão Pública, Escola Superior de Gestão e Tecnologia, Instituto Politécnico de Santarém.
-
-Licenciatura em Marketing, Escola Superior de Gestão, Hotelaria e Turismo, Universidade do Algarve.
-
-Bacharelato em Gestão, Escola Superior de Gestão, Hotelaria e Turismo, Universidade do Algarve.
-
-Percurso Profissional:
-
-Desde janeiro de 2016 a desempenhar funções de Diretora de Serviços de Administração na Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo (DRAPLVT), com responsabilidade na direção e coordenação das atividades no âmbito do planeamento e instrumentos de gestão, recursos humanos, avaliação de desempenho, processamento de vencimentos, segurança e saúde no trabalho, assuntos jurídicos e contraordenações, recursos orçamentais e financeiros e documentos de prestação de contas, aprovisionamento e contratação pública, património móvel e imóvel, recursos informáticos, sistemas de informação e gestão documental, comunicação e imagem institucional, modernização administrativa e capacitação dos serviços.
-
-Entre outubro de 2012 e dezembro de 2015 desempenhou funções de Chefe da Divisão de Gestão Financeira e Patrimonial na Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo (DRAPLVT), em regime de comissão de serviço, com responsabilidade no âmbito das atividades de preparação de propostas de orçamento e documentos de prestação de contas, de gestão e controlo orçamental e afetação de recursos financeiros, de aprovisionamento, controlo de existências e armazéns, de gestão, conservação e inventário do património móvel e imóvel, de cobrança e arrecadação de receitas, e de instrução de procedimentos de contratação pública.
-
-Entre agosto de 2009 e setembro de 2012 desempenhou funções de Técnica Superior na Divisão de Gestão Financeira e Patrimonial na Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo (DRAPLVT), colaborando na preparação dos orçamentos, contas de gerência, procedimentos de contratação pública e gestão do património, interlocutora no projeto de migração para a implementação do GerFIP (POCP).
-
-Entre outubro de 2000 e julho de 2009 desempenhou funções de Técnica Superior na Divisão Financeira do Município de Olhão, assegurando apoio técnico às Repartições de Contabilidade e Orçamento e de Património e Aprovisionamento, no âmbito da preparação dos orçamentos anuais e pelas grandes opções do plano, preparação dos documentos de prestação de contas nos termos das instruções emitidas pelo Tribunal de Contas, preparação e envio da informação anual e trimestral à Direção Geral do Orçamento e à Direção Geral das Autarquias Locais, acompanhamento do processo de certificação legal de contas, nos termos estabelecidos na Lei das Finanças Locais, preparação e acompanhamento dos procedimentos de contratação ao abrigo do Código dos Contratos Públicos e acompanhamento do projeto de implementação do Sistema de Compras Eletrónicas para os Municípios do Algarve para os anos de 2008 e de 2009. Participou no projeto de certificação de qualidade como membro não afeto a círculos setoriais da Equipa de Qualidade e foi responsável pela implementação do Plano Oficial de Contabilidade das autarquias Locais (POCAL) e pelo acompanhamento e operacionalização do levantamento e valorização do património móvel e imóvel.
-
-Entre 1997 e 2000 ministrou formação nas áreas de Marketing, Comunicação Empresarial e Serviços, em ações promovidas pela Confederação dos Empresários do Algarve, pela INIS - Instituto de Formação e Serviços, S. A. e pela Inis Algarve, L.da e exerceu funções como técnica de contas e consultora financeira, de que se destaca o acompanhamento de instituições sem fins lucrativos nas áreas da saúde e ação social, educação e agricultura.
-
-Membro da Ordem dos Contabilistas Certificados.
-
-Formação Profissional
-
-FORGEP - Programa de Formação em Gestão Pública; Diversas participações em ações, de que se destacam os temas relacionados com Código do Trabalho, Lei Geral do Trabalho em Funções Públicas e legislação complementar; Segurança e Saúde no Trabalho; SIADAP; Código do Procedimento Administrativo e Responsabilidade Civil Extra-Contratual do Estado; Liderança, comunicação e gestão de conflitos; Protocolo, Cibersegurança e Regime Geral de Proteção de Dados; Marketing, imagem, comunicação; POCAL, POCP, SNC e SNCAP; Orçamentos e prestação de contas; Auditoria e controlo interno; Contratação Pública e legislação complementar.
+[…]
 
 317481301

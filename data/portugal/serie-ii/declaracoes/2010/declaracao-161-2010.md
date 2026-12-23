@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1434875:por
 title: Declaração n.º 161/2010
 short_title: null
-summary: Autorizado a aceitar e usar a medalha prateada de dador benévolo de sangue o cabo n.º 1960034, Carlos Pedro Pires
-  da Silva
+summary: Autorizado a aceitar e usar a medalha prateada de dador benévolo de sangue o cabo n.º [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +86,8 @@ validation:
 
 Por despacho de S. Ex.ª o Ministro da Administração Interna de 21JUN10.
 
-Carlos Pedro Pires da Silva, Cabo de Cav.ª n.º 1960034, do Comando Territorial de Portalegre da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Prateada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+[nome], Cabo de Cav.ª n.º 1960034, do Comando Territorial de Portalegre da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Prateada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
-Comando-Geral da Guarda em Lisboa, Carmo, 19 de Julho de 2010. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, Cor. Inf.ª
+Comando-Geral da Guarda em Lisboa, Carmo, 19 de Julho de 2010. - O Director de Justiça e Disciplina, [nome], Cor. Inf.ª
 
 203528525

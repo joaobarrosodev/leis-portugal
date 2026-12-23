@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 Portaria n.º 1689/2000 (2.ª série). - A dinamização de instrumentos financeiros adequados às necessidades específicas de financiamento das empresas constitui factor de garantia do crescimento sustentado do emprego e da economia europeia, máxime, da chamada nova economia.
 
-Nesse sentido, beneficiando dos mecanismos estabelecidos na Directiva n.º 93/22/CEE, de 10 de Maio de 1993, nomeadamente a possibilidade do funcionamento de mercados regulamentados sem qualquer requisito de presença física dos seus membros, assiste-se a nível europeu à criação e funcionamento de mercados financeiros vocacionados para o financiamento de empresas tecnológicas, start-up's, ou com elevado potencial de crescimento. É o caso do European Association of Securities Dealers Automated Quotation (EASDAQ), de direito belga mas inspirado no National Association of Securities Dealers Automated Quotation (NASDAQ), do Alternative Investment Market (AIM) britânico ou do Nuevo Mercado, de direito espanhol.
+Nesse sentido, beneficiando dos mecanismos estabelecidos na Directiva n.º 93/22/CEE, de 10 de Maio de 1993, nomeadamente a possibilidade do funcionamento de mercados regulamentados sem qualquer requisito de presença física dos seus membros, assiste-se a nível europeu à criação e funcionamento de mercados financeiros vocacionados para o financiamento de empresas tecnológicas, start-up's, ou com elevado potencial de crescimento. É o caso do European Association of [nome] (EASDAQ), de direito belga mas inspirado no National Association of [nome] (NASDAQ), do [nome] (AIM) britânico ou do Nuevo Mercado, de direito espanhol.
 
 No quadro português, os estudos efectuados pela entidade proponente acompanham a tendência acima assinalada, na medida em que são de molde a concluir pela viabilidade em disponibilizar um novo segmento de mercado especialmente destinado à negociação de valores mobiliários representativos do capital de empresas emitentes com elevado potencial de crescimento, sobretudo as que prestam serviços nos sectores de tecnologia de ponta.
 

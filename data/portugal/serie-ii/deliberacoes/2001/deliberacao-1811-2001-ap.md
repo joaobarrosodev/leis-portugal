@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1811/2001 - AP. - Por deliberação do conselho de administração do Hospital de Cândido de Figueiredo, Tondela, de 7 de Setembro de 2001:
 
-Maria Paixão dos Santos Cunha, assistente administrativa, em regime de contrato de trabalho a termo certo neste hospital - nomeada provisoriamente, precedendo concurso público, assistente administrativa, do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela, com efeitos reportados a 1 de Setembro de 2001, cessando nesta data o contrato de trabalho a termo certo.
+[nome], assistente administrativa, em regime de contrato de trabalho a termo certo neste hospital - nomeada provisoriamente, precedendo concurso público, assistente administrativa, do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela, com efeitos reportados a 1 de Setembro de 2001, cessando nesta data o contrato de trabalho a termo certo.
 
-José Carlos Calheiros Pereira Marques - nomeado provisoriamente, precedendo concurso público, assistente administrativo, do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela, com efeitos a partir de 8 de Outubro de 2001.
+[nome] - nomeado provisoriamente, precedendo concurso público, assistente administrativo, do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela, com efeitos a partir de 8 de Outubro de 2001.
 
 Estas nomeações converter-se-ão em definitivas, independentemente de quaisquer formalidades, no termo do período probatório, que tem a duração de um ano.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,26 +96,26 @@ Manda o Chefe do Estado-Maior da Força Aérea que os oficiais em seguida mencio
 
 Tenente:
 
-ALF RHL-OFI 132685-G Ricardo Filipe Farto Barata Moreira - CFMTFA.
+ALF RHL-OFI [número] [nome] - CFMTFA.
 
-ALF RHL-OFI 132669-E Ana Cristina Fernandes Gomes Custódio - AFA.
+ALF RHL-OFI [número] [nome] - AFA.
 
-ALF RHL-OFI 132676-H Luís Miguel Rodrigues Genebra - DINST.
+ALF RHL-OFI [número] [nome] - DINST.
 
-ALF RHL-OFI 132678-D Cláudia Cristina Pires Martins Coimbra - BA1.
+ALF RHL-OFI [número] [nome] - BA1.
 
-ALF RHL-OFI 132677-F Inês Filipa Figueiredo de Almeida - BALUM.
+ALF RHL-OFI [número] [nome] - BALUM.
 
-ALF RHL-OFI 132679-B Pedro Luís Ferreira Martins - CRM.
+ALF RHL-OFI [número] [nome] - CRM.
 
-ALF RHL-OFI 132687-C Júlia Carvalho De Sousa Pinto - CFMTFA.
+ALF RHL-OFI [número] [nome] - CFMTFA.
 
-ALF RHL-OFI 132673-C Eunice Marques da Rocha Barreto - AFA.
+ALF RHL-OFI [número] [nome] - AFA.
 
-ALF RHL-OFI 132674-A Ana Rita da Silva Vidal Nunes Barqueiro - CFMTFA.
+ALF RHL-OFI [número] [nome] - CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 21 de Fevereiro de 2008.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-1 de Abril de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+1 de Abril de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

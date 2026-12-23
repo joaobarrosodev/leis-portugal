@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 404/2010
 
-Atendendo a que se verificou uma alteração de posição remuneratória nos termos dos n.os 6 e 7 do artigo 47.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, na categoria da assistente técnica Laura Maria Ribeiro Santos Roberto Carvalho Grande, o que, por sua vez, implica uma alteração remuneratória aquando da mobilidade para a categoria de coordenador técnico, rectifica-se que, a deliberação n.º 2102/2009, publicada no Diário da República, 2.ª série, n.º 138, de 20 de Julho de 2009, onde se lê:
+Atendendo a que se verificou uma alteração de posição remuneratória nos termos dos n.os 6 e 7 do artigo 47.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, na categoria da assistente técnica [nome], o que, por sua vez, implica uma alteração remuneratória aquando da mobilidade para a categoria de coordenador técnico, rectifica-se que, a deliberação n.º 2102/2009, publicada no Diário da República, 2.ª série, n.º 138, de 20 de Julho de 2009, onde se lê:
 
 «1.ª posição remuneratória - nível remuneratório 14, a que corresponde a remuneração mensal de (euro) 1149,99»
 

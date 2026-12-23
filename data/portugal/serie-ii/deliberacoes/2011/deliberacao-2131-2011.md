@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -236,7 +238,7 @@ c) Núcleo de Recursos Humanos.
 
 ##### Divisão Académica
 
-1 - A Divisão Académica gere, controla e organiza os Assuntos Académicos do ISA, de acordo com a estratégia e directrizes emanadas dos seus órgãos de gestão, compreendendo três núcleos:
+1 - A Divisão Académica gere, controla e organiza os Assuntos Académicos [nome], de acordo com a estratégia e directrizes emanadas dos seus órgãos de gestão, compreendendo três núcleos:
 
 a) Núcleo de Graduação.
 
@@ -320,7 +322,7 @@ e) Núcleo de Segurança e Higiene.
 
 ###### Artigo 23.º — Núcleo de Gestão dos Espaços
 
-1 - Ao Núcleo de Gestão de Espaços cabe a responsabilidade de assegurar a gestão do Espaço Exterior do ISA, nomeadamente Jardins e Agricultura, seguindo regras de boas práticas, em articulação com o Professor Coordenador dos Espaços da Tapada da Ajuda, nomeado pelo Presidente do ISA, de entre os docentes do ISA, que exercerá as suas funções em acumulação com a função docente.
+1 - Ao Núcleo de Gestão de Espaços cabe a responsabilidade de assegurar a gestão do Espaço Exterior [nome], nomeadamente Jardins e Agricultura, seguindo regras de boas práticas, em articulação com o Professor Coordenador dos Espaços da Tapada da Ajuda, nomeado pelo Presidente do ISA, de entre os docentes do ISA, que exercerá as suas funções em acumulação com a função docente.
 
 2 - O Núcleo é dirigido por um coordenador, técnico superior, nomeado por despacho do Presidente do ISA, que reporta hierarquicamente ao chefe da divisão respectiva.
 

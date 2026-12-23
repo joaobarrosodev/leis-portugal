@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 945/2002 - AP. - Por deliberações do conselho de administração do Hospital de Santa Marta de 30 de Janeiro de 2002 e do conselho de administração do Hospital de D. Estefânia de 13 de Fevereiro de 2002:
 
-Maria Manuela Carvalho dos Santos Pacheco Parra, técnica de radiologia principal do quadro do Hospital de D. Estefânia - autorizada a acumular funções no Hospital de Santa Marta, na base das dezanove horas semanais, nos termos do disposto no artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a partir de 4 de Março de 2002. (Não carecem de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de radiologia principal do quadro do Hospital de D. Estefânia - autorizada a acumular funções no Hospital de Santa Marta, na base das dezanove horas semanais, nos termos do disposto no artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a partir de 4 de Março de 2002. (Não carecem de fiscalização prévia do Tribunal de Contas.)
 
 21 de Fevereiro de 2002. - A Administradora-Delegada, Isabel Pinto Monteiro.

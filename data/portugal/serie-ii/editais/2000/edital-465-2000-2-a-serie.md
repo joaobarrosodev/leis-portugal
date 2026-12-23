@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,12 +150,12 @@ Os candidatos que sejam docentes do Instituto Politécnico de Viseu estão dispe
 
 9 - O júri do concurso tem a seguinte composição:
 
-Presidente - Luís Eugénio Pinto Teixeira de Lemos, professor-coordenador de nomeação definitiva do Departamento de Ambiente da Escola Superior de Tecnologia do Instituto Politécnico de Viseu.
+Presidente - [nome], professor-coordenador de nomeação definitiva do Departamento de Ambiente da Escola Superior de Tecnologia do Instituto Politécnico de Viseu.
 
 Vogais efectivos:
 
-José Alfeu Sá Marques, professor auxiliar de nomeação definitiva do Departamento de Engenharia Civil da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+[nome], professor auxiliar de nomeação definitiva do Departamento de Engenharia Civil da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Luís Manuel Fernandes Simões, professor-adjunto de nomeação definitiva do Departamento de Ambiente da Escola Superior de Tecnologia do Instituto Politécnico de Viseu.
+[nome], professor-adjunto de nomeação definitiva do Departamento de Ambiente da Escola Superior de Tecnologia do Instituto Politécnico de Viseu.
 
 9 de Junho de 2000. - O Presidente, João Pedro de Barros.

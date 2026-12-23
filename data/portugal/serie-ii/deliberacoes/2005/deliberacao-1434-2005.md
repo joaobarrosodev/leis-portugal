@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,16 +92,16 @@ validation:
 
 # Deliberação n.º 1434/2005
 
-Deliberação n.º 1434/2005. - Por deliberação do conselho de administração deste Centro Hospitalar de 27 de Setembro de 2005, foi devidamente homologada a comissão de avaliação que irá efectuar a avaliação curricular do assistente de pediatria médica Dr. Jorge Penas Luís, nos termos e para efeitos previstos na alínea b) do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho:
+Deliberação n.º 1434/2005. - Por deliberação do conselho de administração deste Centro Hospitalar de 27 de Setembro de 2005, foi devidamente homologada a comissão de avaliação que irá efectuar a avaliação curricular do assistente de pediatria médica Dr. [nome], nos termos e para efeitos previstos na alínea b) do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho:
 
-Presidente - Dr.ª Maria Bernardete Abreu Freire Diogo Mendes Santos, chefe de serviço de pediatria médica do Centro Hospitalar das Caldas da Rainha.
+Presidente - Dr.ª [nome], chefe de serviço de pediatria médica do Centro Hospitalar das Caldas da Rainha.
 
 Vogais efectivos:
 
-Dr.ª Maria Luísa Morais Bernardino, chefe de serviço de pediatria médica do Centro Hospitalar das Caldas da Rainha.
+Dr.ª [nome], chefe de serviço de pediatria médica do Centro Hospitalar das Caldas da Rainha.
 
-Dr.ª Maria de Lurdes Venceslau Costa, assistente graduada de pediatria médica do Centro Hospitalar das Caldas da Rainha.
+Dr.ª [nome], assistente graduada de pediatria médica do Centro Hospitalar das Caldas da Rainha.
 
-Vogal suplente - Dr.ª Maria Filomena Duarte Fernandes Rebelo, assistente graduada de pediatria médica do Centro Hospitalar das Caldas da Rainha.
+Vogal suplente - Dr.ª [nome], assistente graduada de pediatria médica do Centro Hospitalar das Caldas da Rainha.
 
 12 de Outubro de 2005. - O Presidente do Conselho de Administração, Vasco Rui Rodrigues de Noronha Trancoso.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Declaração de rectificação n.º 2545/2010
 
-Tendo sido publicado com incorrecções o despacho n.º 14 458/2010, procede-se agora à sua rectificação. Assim, onde se lê «António Corte Real Ferreira Cabral» deve ler-se «Carlos Fernando Esteves de Sá Ramalho, técnico superior de 1.ª classe, 2/475; técnico superior principal, 1/510, com efeitos reportados a 1 de Julho de 2007».
+Tendo sido publicado com incorrecções o despacho n.º 14 458/2010, procede-se agora à sua rectificação. Assim, onde se lê «[nome]» deve ler-se «[nome], técnico superior de 1.ª classe, 2/475; técnico superior principal, 1/510, com efeitos reportados a 1 de Julho de 2007».
 
-No n.º 1 do despacho supra, encontrando-se omissa a última linha, deve nesta constar Gisela Gomes Cid Simões, técnico superior principal, 1/510; assessor, 1/610.
+No n.º 1 do despacho supra, encontrando-se omissa a última linha, deve nesta constar [nome], técnico superior principal, 1/510; assessor, 1/610.
 
-No n.º 2 do despacho supra, encontrando-se omissa a última linha, deve nesta constar Guilherme Antunes dos Santos, técnico superior de 1.ª classe, 2/475; técnico superior principal, 1/510.
+No n.º 2 do despacho supra, encontrando-se omissa a última linha, deve nesta constar [nome], técnico superior de 1.ª classe, 2/475; técnico superior principal, 1/510.
 
 23 de Novembro de 2010. - A Vice-Presidente, Maria Isabel Lopes Afonso Pereira Leitão.
 

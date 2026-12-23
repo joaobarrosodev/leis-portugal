@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,27 +104,27 @@ Edital n.º 40/2006 (2.ª série) - AP. - Rui Manuel Almeida e Silva, presidente
 
 2.4 - Valorização luminotécnica da torre da Cadeia; UTILUM - Iluminação Industrial, Lda., número de identificação fiscal 500294275; valor: Euro 16 507 + IVA, série de preços; natureza dos trabalhos: valorização luminotécnica; prazo de execução: 45 dias; data do contrato: 25 de Fevereiro de 2005.
 
-2.5 - Ramal em Ribeira de São Pedro; Henrique da Piedade Matos, Lda., número de identificação fiscal 500906408; valor: Euro 19 507,45 + IVA, série de preços; natureza dos trabalhos: pavimentação em betuminoso; prazo de execução: 90 dias; data do contrato: 28 de Abril de 2005.
+2.5 - Ramal em Ribeira de São Pedro; [nome], Lda., número de identificação fiscal [número]; valor: Euro 19 507,45 + IVA, série de preços; natureza dos trabalhos: pavimentação em betuminoso; prazo de execução: 90 dias; data do contrato: 28 de Abril de 2005.
 
-2.6 - Beneficiação do acesso no Branquinho-Aldeia Ana de Aviz; Henrique da Piedade Matos, Lda., número de identificação fiscal 500906408; valor: Euro 55 510,72 + IVA, série de preços; natureza dos trabalhos: pavimentação em betuminoso; prazo de execução: 90 dias; data do contrato: 9 de Agosto de 2005.
+2.6 - Beneficiação do acesso no [nome]; [nome], Lda., número de identificação fiscal [número]; valor: Euro 55 510,72 + IVA, série de preços; natureza dos trabalhos: pavimentação em betuminoso; prazo de execução: 90 dias; data do contrato: 9 de Agosto de 2005.
 
 2.7 - Requalificação luminotécnica da zona do coreto e jardins; UTILUM - Iluminação Industrial, Lda.; valor: Euro 68 090 + IVA, série de preços; natureza dos trabalhos: valorização luminotécnica; prazo de execução: dois meses; data do contrato: 25 de Maio de 2005.
 
 2.8 - Rede de infra-estruturas no Casal de São Simão; UTILUM - Iluminação Industrial, Lda., número de identificação fiscal 500294275; valor: 119 000 + IVA, série de preços; natureza dos trabalhos: valorização luminotécnica; prazo de execução: três meses; data do contrato: 30 de Junho de 2005.
 
-2.9 - Arranjos nos espaços públicos no Casal de São Simão; F. Martins - Construções e Obras Públicas, Lda., número de identificação fiscal 503061174; valor: Euro 37 500 + IVA, série de preços; natureza dos trabalhos: arranjos paisagísticos; prazo de execução: três meses; data do contrato: 30 de Junho de 2005.
+2.9 - Arranjos nos espaços públicos no Casal de São Simão; [nome] - Construções e Obras Públicas, Lda., número de identificação fiscal [número]; valor: Euro 37 500 + IVA, série de preços; natureza dos trabalhos: arranjos paisagísticos; prazo de execução: três meses; data do contrato: 30 de Junho de 2005.
 
-2.10 - Beneficiação da EM 524, troço IC 8-Aldeia Ana de Aviz; TERSERRA, Lda., número de identificação fiscal 502460598; valor: Euro 35 546,99 + IVA, série de preços; natureza dos trabalhos: pavimentação em betuminoso; prazo de execução: três meses; data do contrato: 30 de Junho de 2005.
+2.10 - Beneficiação da EM 524, troço IC 8-[nome]; TERSERRA, Lda., número de identificação fiscal [número]; valor: Euro 35 546,99 + IVA, série de preços; natureza dos trabalhos: pavimentação em betuminoso; prazo de execução: três meses; data do contrato: 30 de Junho de 2005.
 
 2.11 - Arranjos paisagístico na Foz de Alge; Calado & Duarte, Lda., número de identificação fiscal 501178074; valor: Euro 46 401,79 + IVA, série de preços; natureza dos trabalhos: arranjos paisagísticos; prazo de execução: três meses; data do contrato: 14 de Julho de 2005.
 
 3 - Por ajuste directo:
 
-3.1 - Execução de valetas em betão no caminho vicinal Foz de Alge-Vale do Prado; Sociedade de Construções Elimur, Lda., número de identificação fiscal 501502580; valor: Euro 6328,60 + IVA, preço global; natureza dos trabalhos: trabalhos em pavimentos; prazo de execução: 30 dias; data do contrato: 10 de Março de 2005.
+3.1 - Execução de valetas em betão no caminho vicinal Foz de [nome]; Sociedade de Construções Elimur, Lda., número de identificação fiscal [número]; valor: Euro 6328,60 + IVA, preço global; natureza dos trabalhos: trabalhos em pavimentos; prazo de execução: 30 dias; data do contrato: 10 de Março de 2005.
 
 3.2 - Execução de bermas e valetas no acesso; Aldeia Cimeira-Bairradas; Sociedade de Construções Elimur, Lda., número de identificação fiscal 501502580; valor: Euro 13 196,50 + IVA, preço global; natureza dos trabalhos: trabalhos em pavimentos; prazo de execução: 30 dias; data do contrato: 10 de Março de 2005.
 
-3.3 - Construção de ponto de água em Casal Macedo-Arega; Calado & Duarte, Lda., número de identificação fiscal 501178074; valor: Euro 8491,73 + IVA, preço global; natureza dos trabalhos: betão armado; prazo de execução: dois meses; data do contrato: 14 de Abril de 2005.
+3.3 - Construção de ponto de água em [nome]; Calado & Duarte, Lda., número de identificação fiscal [número]; valor: Euro 8491,73 + IVA, preço global; natureza dos trabalhos: betão armado; prazo de execução: dois meses; data do contrato: 14 de Abril de 2005.
 
 3.4 - Construção de ponto de água em Póvoa-Campelo; Calado & Duarte, Lda., número de identificação fiscal 501178074; valor: Euro 8491,73 + IVA, preço global; natureza dos trabalhos: betão armado; prazo de execução: dois meses; data do contrato: 14 de Abril de 2005.
 

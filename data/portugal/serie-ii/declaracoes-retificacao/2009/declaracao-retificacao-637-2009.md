@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 637/2009
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 4899/2009 Diário da República, 2.ª série, n.º 28, de 10 de Fevereiro de 2009, dá-se sem efeito a referência à funcionária não docente Maria de La Salete da Silva Carreira Bento que foi publicado indevidamente.
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 4899/2009 Diário da República, 2.ª série, n.º 28, de 10 de Fevereiro de 2009, dá-se sem efeito a referência à funcionária não docente [nome] que foi publicado indevidamente.
 
 20 de Fevereiro de 2009. - O Presidente, em exercício, João Paulo dos Santos Marques.

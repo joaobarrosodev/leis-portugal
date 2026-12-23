@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ A medalha municipal, nas suas diferentes modalidades, destina-se a galardoar ser
 
 As modalidades de medalhas municipais são as seguintes:
 
-a) Medalha de Cidadão Honorário de Manteigas;
+a) Medalha de Cidadão Honorário [nome];
 
 b) Medalha de Honra da Vila;
 
@@ -128,25 +130,25 @@ c) Medalha Municipal de Mérito;
 
 d) Medalha Municipal de Bons Serviços e Dedicação.
 
-### CAPÍTULO III — Medalha de Cidadão Honorário de Manteigas e Medalha de Honra da Vila
+### CAPÍTULO III — Medalha de Cidadão Honorário de [nome]
 
 ###### Artigo 3º — Finalidade
 
-1 - A Medalha de Cidadão Honorário de Manteigas destina-se a galardoar pessoas singulares ou colectivas, com reconhecido prestígio que, pelo exercício das suas funções públicas, mereçam o reconhecimento do Município.
+1 - A Medalha de Cidadão Honorário [nome] destina-se a galardoar pessoas singulares ou colectivas, com reconhecido prestígio que, pelo exercício das suas funções públicas, mereçam o reconhecimento do Município.
 
 2 - A Medalha de Honra da Vila destina-se a galardoar pessoas singulares ou colectivas, nacionais ou estrangeiras, que tenham prestado ao Município de Manteigas serviços de excepcional relevância.
 
 ###### Artigo 4º — Grau
 
-As Medalhas de Cidadão Honorário de Manteigas e de Honra da Vila serão apenas de grau ouro.
+[nome] serão apenas de grau ouro.
 
 ###### Artigo 5º — Competência para a atribuição
 
-Cabe à Câmara Municipal, por deliberação aprovada por maioria qualificada de dois terços dos seus membros e por escrutínio secreto, a atribuição das Medalhas de Cidadão Honorário de Manteigas e de Honra da Vila, mediante proposta do Presidente ou de qualquer dos seus Vereadores ou da Assembleia Municipal.
+Cabe à Câmara Municipal, por deliberação aprovada por maioria qualificada de dois terços dos seus membros e por escrutínio secreto, a atribuição das Medalhas de Cidadão Honorário de [nome], mediante proposta do Presidente ou de qualquer dos seus Vereadores ou da Assembleia Municipal.
 
 ###### Artigo 6º — Modo de atribuição
 
-As Medalhas de Cidadão Honorário de Manteigas e de Honra da Vila serão sempre entregues em cerimónia solene, de preferência no Salão Nobre dos Paços do Município.
+[nome] serão sempre entregues em cerimónia solene, de preferência no Salão Nobre dos Paços do Município.
 
 ###### Artigo 7º — Características
 
@@ -160,7 +162,7 @@ d) Anverso/campo - brasão da vila;
 
 e) Anverso/orla inferior - coroa de louros;
 
-f) Reverso/centro - designação de "Medalha de Cidadão Honorário de Manteigas" ou "Medalha de Honra da Vila", em relevo.
+f) Reverso/centro - designação de "Medalha de Cidadão Honorário [nome]" ou "Medalha de Honra da Vila", em relevo.
 
 ###### Artigo 8º — Diploma
 

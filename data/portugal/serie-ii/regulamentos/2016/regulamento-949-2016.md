@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:75562290:por
 title: Regulamento n.º 949/2016
 short_title: null
-summary: Regulamento de Política de Incorporação do Museu das Terras de Basto
+summary: Regulamento de Política de Incorporação do Museu das Terras [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Regulamento n.º 949/2016
 
-Francisco Luís Teixeira Alves, Presidente da Câmara Municipal de Cabeceiras de Basto, torna público, que a Assembleia Municipal na sua reunião de 9 de setembro de 2016, e sob proposta da Câmara Municipal aprovada na sua reunião de 22 de julho de 2016, deliberou aprovar o Regulamento de Política de Incorporação do Museu das Terras de Basto, que se publica em anexo.
+Francisco Luís Teixeira Alves, Presidente da Câmara Municipal de Cabeceiras de Basto, torna público, que a Assembleia Municipal na sua reunião de 9 de setembro de 2016, e sob proposta da Câmara Municipal aprovada na sua reunião de 22 de julho de 2016, deliberou aprovar o Regulamento de Política de Incorporação do Museu das Terras [nome], que se publica em anexo.
 
 O referido regulamento entra em vigor no dia seguinte à publicação na 2.ª série do Diário da República.
 
@@ -103,19 +105,19 @@ Para constar e devidos efeitos se lavrou o presente edital e outros de igual teo
 
 28 de setembro de 2016. - O Presidente da Câmara Municipal, Francisco Luís Teixeira Alves.
 
-Regulamento de Política de Incorporação do Museu das Terras de Basto
+Regulamento de Política de Incorporação do Museu das Terras [nome]
 
 Preâmbulo
 
 De acordo com o estabelecido no Artigo 12.º, Secção III - Incorporação, da [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516) de 19 de agosto, que define e aprova a Lei-quadro dos Museus Portugueses, os museus devem «formular e aprovar, ou propor para aprovação da entidade de que dependem, uma política de incorporações, definida de acordo com a sua vocação e consubstanciada num programa de atuação que permita imprimir coerência e dar continuidade ao enriquecimento do respetivo acervo de bens culturais».
 
-Respeitando o referido normativo, o presente documento define a Política de Incorporação do Museu das Terras de Basto, tendo sido elaborado pela equipa técnica do Museu e proposto para aprovação pela Câmara Municipal de Cabeceiras de Basto, entidade de quem depende administrativa e financeiramente. A Política de Incorporação do Museu das Terras de Basto enquadra-se no espírito das disposições gerais definidas no Capítulo I do Regulamento Interno do Museu, sendo a sua existência estipulada no Artigo 10.º, do Capítulo III - Gestão de Acervo, do mesmo regulamento, aprovado pela Autarquia.
+Respeitando o referido normativo, o presente documento define a Política de Incorporação do Museu das Terras [nome], tendo sido elaborado pela equipa técnica do Museu e proposto para aprovação pela Câmara Municipal de Cabeceiras de Basto, entidade de quem depende administrativa e financeiramente. A Política de Incorporação do Museu das Terras [nome] enquadra-se no espírito das disposições gerais definidas no Capítulo I do Regulamento Interno do Museu, sendo a sua existência estipulada no Artigo 10.º, do Capítulo III - Gestão de Acervo, do mesmo regulamento, aprovado pela Autarquia.
 
 ### CAPÍTULO I — As coleções e a política de incorporação
 
 ###### Artigo 1.º — Coleções
 
-1 - O Museu das Terras de Basto está sediado no edifício da antiga Estação Ferroviária de Arco de Baúlhe. É um museu polinucleado, englobando o Núcleo Ferroviário de Arco de Baúlhe, o Núcleo Museológico do Baixo Tâmega e a Casa da Lã.
+1 - O Museu das Terras [nome] está sediado no edifício da antiga Estação Ferroviária de Arco de Baúlhe. É um museu polinucleado, englobando o Núcleo Ferroviário de Arco de Baúlhe, o Núcleo Museológico do Baixo Tâmega e a Casa da Lã.
 
 2 - Em espaços do edifício sede encontram-se duas coleções, a ferroviária e a etnográfica:
 
@@ -129,19 +131,19 @@ A coleção etnográfica (séc. XIX-XX) abarca objetos ligados às tradições, 
 
 ###### Artigo 2.º — Historial da incorporação de coleções
 
-1 - O Museu das Terras de Basto foi inaugurado em 23 de maio de 2004, tendo-se instalado no edifício da antiga Estação Ferroviária de Arco de Baúlhe.
+1 - O Museu das Terras [nome] foi inaugurado em 23 de maio de 2004, tendo-se instalado no edifício da antiga Estação Ferroviária de Arco de Baúlhe.
 
-A nova instituição museológica absorveu a anterior Secção Museológica Ferroviária da Rede Ferroviária Nacional - REFER, E. P., cuja gestão e dinamização transitou para a Câmara Municipal de Cabeceiras de Basto por protocolo assinado entre as duas entidades supracitadas, em 8 de janeiro de 2000. Na ocasião foi feita uma relação das peças existentes na Estação, sendo estas entregues à Autarquia. A Secção Museológica Ferroviária foi rebatizada de Núcleo Museológico do Arco de Baúlhe, constituindo o núcleo sede do Museu das Terras de Basto. Na sequência da criação da Fundação Museu Nacional Ferroviário Armando Ginestal Machado pelo Decreto-lei n.º 38/2005 de 17 de fevereiro (instituição herdeira e continuadora das ações que, na área da museologia ferroviária e da gestão do património ferroviário, a REFER e a CP haviam desenvolvido), a Câmara Municipal de Cabeceiras de Basto assinou com esta, em 14 de abril de 2007, um protocolo de gestão partilhada do Núcleo Ferroviário de Arco de Baúlhe, que ainda hoje vigora. A assinatura deste novo protocolo não contemplou a incorporação de novas peças ferroviárias, mantendo-se o espólio existente aquando da assinatura do primeiro protocolo, em 8 de janeiro de 2000, situação que se mantém até à atualidade.
+A nova instituição museológica absorveu a anterior Secção Museológica Ferroviária da Rede Ferroviária Nacional - REFER, E. P., cuja gestão e dinamização transitou para a Câmara Municipal de Cabeceiras de Basto por protocolo assinado entre as duas entidades supracitadas, em 8 de janeiro de 2000. Na ocasião foi feita uma relação das peças existentes na Estação, sendo estas entregues à Autarquia. A Secção Museológica Ferroviária foi rebatizada de Núcleo Museológico do Arco de Baúlhe, constituindo o núcleo sede do Museu das Terras [nome]. Na sequência da criação da Fundação Museu Nacional Ferroviário [nome] pelo Decreto-lei n.º 38/2005 de 17 de fevereiro (instituição herdeira e continuadora das ações que, na área da museologia ferroviária e da gestão do património ferroviário, a REFER e a CP haviam desenvolvido), a Câmara Municipal de Cabeceiras de Basto assinou com esta, em 14 de abril de 2007, um protocolo de gestão partilhada do Núcleo Ferroviário de Arco de Baúlhe, que ainda hoje vigora. A assinatura deste novo protocolo não contemplou a incorporação de novas peças ferroviárias, mantendo-se o espólio existente aquando da assinatura do primeiro protocolo, em 8 de janeiro de 2000, situação que se mantém até à atualidade.
 
-Aquando da sua fundação, o Museu das Terras de Basto integrou uma coleção etnográfica que foi sendo recolhida por técnicos qualificados, junto de particulares e instituições que graciosamente doaram as peças. Ao longo dos anos, e na sequência de exposições etnográficas e de História Local organizadas pelo Museu e patentes no Armazém do
+Aquando da sua fundação, o Museu das Terras [nome] integrou uma coleção etnográfica que foi sendo recolhida por técnicos qualificados, junto de particulares e instituições que graciosamente doaram as peças. Ao longo dos anos, e na sequência de exposições etnográficas e de História Local organizadas pelo Museu e patentes no Armazém do
 
 Despacho do Núcleo Ferroviário, têm vindo a integrar esta coleção novos objetos etnográficos da região concelhia.
 
-2 - O Núcleo Museológico do Baixo Tâmega abriu as suas portas ao público em 20 de dezembro de 2008 expondo coleções de arte sacra, inventariadas, conservadas e estudadas no âmbito da candidatura denominada Núcleo Museológico do Baixo Tâmega. Estudar, preservar e divulgar o património cultural do Mosteiro Beneditino de S. Miguel de Refojos, submetida pela Câmara Municipal de Cabeceiras de Basto no âmbito do Pacto Territorial do Baixo Tâmega e aprovada em 2007. O projeto contou com a colaboração da Paróquia de S. Miguel de Refojos. Tendo em conta o esforço e investimento da Autarquia na salvaguarda do património cultural intervencionado, seguiu-se a assinatura de um acordo entre a Paróquia de S. Miguel de Refojos e a Câmara Municipal de Cabeceiras de Basto, a 20 de dezembro de 2008, visando a fruição pública deste espaço cultural e comprometendo-se a Autarquia a assegurar os recursos humanos necessários à dinamização dos espaços e conservação das peças, assim como os recursos financeiros referentes à limpeza, climatização e energia. Deste modo, o Núcleo Museológico do Baixo Tâmega integrou o Museu das Terras de Basto, abarcando coleções às quais não serão incorporadas novas peças.
+2 - O Núcleo Museológico do Baixo Tâmega abriu as suas portas ao público em 20 de dezembro de 2008 expondo coleções de arte sacra, inventariadas, conservadas e estudadas no âmbito da candidatura denominada Núcleo Museológico do Baixo Tâmega. Estudar, preservar e divulgar o património cultural do Mosteiro Beneditino de S. Miguel de Refojos, submetida pela Câmara Municipal de Cabeceiras de Basto no âmbito do Pacto Territorial do Baixo Tâmega e aprovada em 2007. O projeto contou com a colaboração da Paróquia de S. Miguel de Refojos. Tendo em conta o esforço e investimento da Autarquia na salvaguarda do património cultural intervencionado, seguiu-se a assinatura de um acordo entre a Paróquia de S. Miguel de Refojos e a Câmara Municipal de Cabeceiras de Basto, a 20 de dezembro de 2008, visando a fruição pública deste espaço cultural e comprometendo-se a Autarquia a assegurar os recursos humanos necessários à dinamização dos espaços e conservação das peças, assim como os recursos financeiros referentes à limpeza, climatização e energia. Deste modo, o Núcleo Museológico do Baixo Tâmega integrou o Museu das Terras [nome], abarcando coleções às quais não serão incorporadas novas peças.
 
 ###### Artigo 3.º — Justificação da atual política de incorporação
 
-1 - A atual política de incorporação do Museu das Terras de Basto rege-se pelos princípios definidos na Lei-quadro dos Museus Portugueses, aprovada pela [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516), de 19 de agosto.
+1 - A atual política de incorporação do Museu das Terras [nome] rege-se pelos princípios definidos na Lei-quadro dos Museus Portugueses, aprovada pela [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516), de 19 de agosto.
 
 2 - Desde a sua fundação, em 2004, o Museu tem procurado aumentar o seu acervo através da incorporação de peças:
 
@@ -153,9 +155,9 @@ Etnográficas, representativas das tradições, usos e costumes locais, ou seja,
 
 ###### Artigo 4.º — Requisitos de incorporação
 
-1 - Todas as peças incorporadas no acervo do Museu das Terras de Basto devem enquadrar-se no disposto no artigo 3.º do presente regulamento, seguindo o estipulado na Lei-quadro dos Museus Portuguesas, aprovada pela [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516), de 19 de agosto, e ser selecionadas tendo em conta:
+1 - Todas as peças incorporadas no acervo do Museu das Terras [nome] devem enquadrar-se no disposto no artigo 3.º do presente regulamento, seguindo o estipulado na Lei-quadro dos Museus Portuguesas, aprovada pela [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516), de 19 de agosto, e ser selecionadas tendo em conta:
 
-A vocação e os objetivos do Museu definidos no Regulamento Interno do Museu das Terras de Basto;
+A vocação e os objetivos do Museu definidos no Regulamento Interno do Museu das Terras [nome];
 
 O enquadramento temático nas coleções do Museu;
 
@@ -221,7 +223,7 @@ Pela sigla MTB que identifica a instituição;
 
 Segue-se um número sequencial e único, de 1 a N.
 
-2 - Relativamente à coleção ferroviária gerida em parceria com a Fundação Museu Nacional Ferroviário Armando Ginestal Machado o número de registo de inventário atribuído a cada peça foi determinado pela Fundação e é composto por AB (que identifica o Núcleo Ferroviário de Arco de Baúlhe) seguida de um número sequencial de 1 a N.
+2 - Relativamente à coleção ferroviária gerida em parceria com a Fundação Museu Nacional Ferroviário [nome] o número de registo de inventário atribuído a cada peça foi determinado pela Fundação e é composto por AB (que identifica o Núcleo Ferroviário de Arco de Baúlhe) seguida de um número sequencial de 1 a N.
 
 3 - O acervo de arte sacra do Núcleo Museológico do Baixo Tâmega foi inventariado no âmbito do projeto Núcleo Museológico do Baixo Tâmega. Estudar, preservar e divulgar o património cultural do Mosteiro Beneditino de S. Miguel de Refojos. O número de inventário atribuído é formado pela sigla MSMR (de Mosteiro de S. Miguel de Refojos de Basto) seguida de um número sequencial e único, de 1 a N.
 
@@ -285,7 +287,7 @@ O disposto nos parágrafos precedentes não invalida que qualquer outra informa�
 
 Visando salvaguardar a integridade dos dados contidos nas fichas de inventário informatizadas, deverá ser feita semestralmente uma cópia de segurança das mesmas.
 
-4 - À catalogação segue-se o acondicionamento das peças nas Reservas do Museu, a não ser que se verifique a necessidade de proceder a cuidados de conservação preventiva, os quais deverão ser efetuados antes de as integrar nas Reservas. O acondicionamento de peças realiza-se tendo por base os princípios estabelecidos Nas Normas e Procedimentos de Conservação Preventiva do Museu das Terras de Basto.
+4 - À catalogação segue-se o acondicionamento das peças nas Reservas do Museu, a não ser que se verifique a necessidade de proceder a cuidados de conservação preventiva, os quais deverão ser efetuados antes de as integrar nas Reservas. O acondicionamento de peças realiza-se tendo por base os princípios estabelecidos Nas Normas e Procedimentos de Conservação Preventiva do Museu das Terras [nome].
 
 5 - Algumas das peças da coleção possuem processos técnicos que reúnem, por exemplo, informações que a peça possa ter trazido quando foi incorporada; os relatórios das intervenções de restauro a que a peça foi submetida; lista de referências bibliográficas e cópia de toda ou parte da bibliografia onde esta aparece referida; dados sobre a saída e entrada da peça no museu, quando esta é cedida para exposições; documento de seguro da peça quando esta sai para exposições, entre outras informações consideradas relevantes.
 

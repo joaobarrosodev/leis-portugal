@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ b) Julgar improcedente o recurso.
 
 3.1 - Sem custas (artigo 84.º, n.os1 e 2, da LTC, este a contrario).
 
-27 de fevereiro de 2024. - José Teles Pereira - Gonçalo Almeida Ribeiro (Com declaração) - Rui Guerra da Fonseca - Maria Benedita Urbano - José João Abrantes.
+27 de fevereiro de 2024. - [nome] - [nome] (Com declaração) - [nome] - [nome] - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

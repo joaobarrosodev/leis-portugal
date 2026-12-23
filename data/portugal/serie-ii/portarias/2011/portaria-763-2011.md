@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1421589:por
 title: Portaria n.º 763/2011
 short_title: null
-summary: Passagem à situação de reforma extraordinária do MAJ SGPQ NIM 18489584, Boanerges Fernando Macedo Lobato de Faria
+summary: Passagem à situação de reforma extraordinária do MAJ SGPQ NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,10 +85,10 @@ validation:
 
 # Portaria n.º 763/2011
 
-Manda o Chefe do Estado-Maior do Exército que o MAJ SGPQ NIM 18489584 Boanerges Fernando Macedo Lobato de Faria transite para a situação de reforma extraordinária.
+Manda o Chefe do Estado-Maior do Exército que o MAJ SGPQ NIM [número] [nome] transite para a situação de reforma extraordinária.
 
 Nos termos da alínea a) do Artigo 160 do EMFAR, devendo ser considerado nesta situação desde 14 de Junho de 2004.
 
-12 de Outubro de 2011. - Por delegação do Director de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, Jorge Ferreira de Brito, COR INF.
+12 de Outubro de 2011. - Por delegação do Director de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, [nome], COR INF.
 
 205244826

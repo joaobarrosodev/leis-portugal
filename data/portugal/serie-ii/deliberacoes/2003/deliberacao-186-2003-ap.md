@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 186/2003 - AP. - Por deliberação do conselho de administação do Hospital de Sousa Martins, Guarda de 4 de Dezembro de 2002:
 
-Dr. José Lavrador Gama, assistente graduado de ORL - nomeado adjunto do director clínico, que o substituirá nas suas faltas e impedimentos e para a Direcção das Consultas Externas e dos Internatos Médicos, com efeitos a 1 de Dezembro de 2002.
+Dr. [nome], assistente graduado de ORL - nomeado adjunto do director clínico, que o substituirá nas suas faltas e impedimentos e para a Direcção das Consultas Externas e dos Internatos Médicos, com efeitos a 1 de Dezembro de 2002.
 
 9 de Dezembro de 2002. - A Directora do Hospital, Isabel Maria Raposo Garção Pires.

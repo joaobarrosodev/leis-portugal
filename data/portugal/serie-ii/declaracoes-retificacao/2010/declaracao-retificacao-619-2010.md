@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 619/2010
 
-Por ter saído com inexactidão o contrato (extracto) n.º 501/2009, publicado no Diário da República, 2.ª série, n.º 252, de 31 de Dezembro de 2009, a p. 52860, rectifica-se que onde se lê «conforme publicação no Diário da República 2.ª série n.º 175, de 09 de Agosto de 2009 e n.º 210, de 29 de Setembro de 2009» deve ler-se «conforme publicação no Diário da República, 2.ª série, n.º 175, de 9 de Setembro de 2009, e n.º 210, de 29 de Outubro de 2009», onde se lê «Sílvia Isabel dos Anjos Barbosa Rodrigues» deve ler-se «Sílvia Isabel dos Anjos Alves Barbosa Rodrigues» e onde se lê «em regime de tempo integral» deve ler-se «em regime de dedicação exclusiva».
+Por ter saído com inexactidão o contrato (extracto) n.º 501/2009, publicado no Diário da República, 2.ª série, n.º 252, de 31 de Dezembro de 2009, a p. 52860, rectifica-se que onde se lê «conforme publicação no Diário da República 2.ª série n.º 175, de 09 de Agosto de 2009 e n.º 210, de 29 de Setembro de 2009» deve ler-se «conforme publicação no Diário da República, 2.ª série, n.º 175, de 9 de Setembro de 2009, e n.º 210, de 29 de Outubro de 2009», onde se lê «[nome]» deve ler-se «[nome]» e onde se lê «em regime de tempo integral» deve ler-se «em regime de dedicação exclusiva».
 
 23 de Março de 2010. - O Secretário, Luís Waldyr Menezes Barbosa Vicente.
 

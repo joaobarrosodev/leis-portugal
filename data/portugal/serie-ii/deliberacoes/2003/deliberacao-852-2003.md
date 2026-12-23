@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 852/2003. - O Estado, devidamente representado pelos Secretários de Estado do Tesouro e Finanças e dos Transportes, na qualidade de accionista único da sociedade Companhia Carris de Ferro de Lisboa, S. A., número de identificação de pessoa colectiva 500595313, matriculada na Conservatória do Registo Comercial de Lisboa sob o n.º 172, com o capital social de Euro 163 532 270,02, toma a seguinte deliberação social unânime por escrito, ao abrigo do disposto no n.º 1 do artigo 54.º do Código das Sociedades Comerciais:
 
-1 - Autorizar, por ser do interesse da empresa, o Dr. José Manuel Silva Rodrigues, presidente do conselho de administração da Companhia Carris de Ferro de Lisboa, S. A., a exercer o seguinte cargo:
+1 - Autorizar, por ser do interesse da empresa, o Dr. [nome], presidente do conselho de administração da Companhia Carris de Ferro de Lisboa, S. A., a exercer o seguinte cargo:
 
 Presidente da mesa da assembleia geral da OTLIS - Operadores de Transportes da Região de Lisboa, A. C. E.
 
-2 - Autorizar, por ser do interesse da empresa, o engenheiro Jaime Cipriano da Costa Rocha Quaresma, vogal do conselho de administração da Companhia Carris de Ferro de Lisboa, S. A., a exercer os seguintes cargos:
+2 - Autorizar, por ser do interesse da empresa, o engenheiro [nome], vogal do conselho de administração da Companhia Carris de Ferro de Lisboa, S. A., a exercer os seguintes cargos:
 
 Presidente do conselho fiscal da PUBLICARRIS - Publicidade na Companhia Carris de Ferro de Lisboa, S. A.;
 
@@ -100,7 +102,7 @@ Representante na CONTROLAUTO - Controlo Técnico Automóvel, S. A.;
 
 Representante da CARRIS nas reuniões e iniciativas a desenvolver pela AMBELIS - Agência para a Modernização Económica, S. A.
 
-3 - Autorizar, por ser do interesse da empresa, o engenheiro Augusto António Brinquête Proença, vogal do conselho de administração da Companhia Carris de Ferro de Lisboa, S. A., a exercer os seguintes cargos:
+3 - Autorizar, por ser do interesse da empresa, o engenheiro [nome], vogal do conselho de administração da Companhia Carris de Ferro de Lisboa, S. A., a exercer os seguintes cargos:
 
 Gerente da CARRISTUR - Inovação em Transportes Urbanos e Regionais, Sociedade Unipessoal, Lda.;
 
@@ -108,7 +110,7 @@ Vogal do conselho de administração da PUBLICARRIS - Publicidade na Companhia C
 
 Vogal do conselho de administração da OPT - Optimização e Planeamento de Transportes, S. A.
 
-4 - Autorizar, por ser do interesse da empresa, o engenheiro José Alexandre Gonçalves Pereira de Oliveira, vogal do conselho de administração da Companhia Carris de Ferro de Lisboa, S. A., a exercer os seguintes cargos:
+4 - Autorizar, por ser do interesse da empresa, o engenheiro [nome], vogal do conselho de administração da Companhia Carris de Ferro de Lisboa, S. A., a exercer os seguintes cargos:
 
 Vogal do conselho fiscal da PUBLICARRIS - Publicidade na Companhia Carris de Ferro de Lisboa, S. A.;
 
@@ -116,7 +118,7 @@ Vogal do conselho de administração da FERGRÁFICA - Artes Gráficas, S. A.;
 
 Administrador da OTLIS - Operadores de Transportes da Região de Lisboa, A. C. E.
 
-5 - Autorizar, por ser do interesse da empresa, o Dr. António de Carvalho Santos e Silva, vogal do conselho de administração da Companhia Carris de Ferro de Lisboa, S. A., a exercer os seguintes cargos:
+5 - Autorizar, por ser do interesse da empresa, o Dr. [nome], vogal do conselho de administração da Companhia Carris de Ferro de Lisboa, S. A., a exercer os seguintes cargos:
 
 Gerente da CARRISTUR - Inovação em Transportes Urbanos e Regionais, Sociedade Unipessoal, Lda.;
 

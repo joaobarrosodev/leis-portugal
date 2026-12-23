@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Empreitada de "Centro Escolar Norte"
 
 Pelo Senhor Presidente, foi apresentado, para aprovação, o projecto, proposta, Programa de Concurso, Caderno de Encargos e Mapa de Medições para o "Ajuste Directo" da empreitada de "Centro Escolar Norte", estimando-se o valor global da referida empreitada em (euro) 1.325.000,00, de acordo com a proposta apresentada pelos Técnicos desta Câmara Municipal.
 
-A Câmara Municipal, deliberou, por unanimidade, aprovar o projecto, a proposta que inclui "Programa de concurso, caderno de encargos, mapa de medições e plano de segurança e saúde" e ordenar a abertura de procedimento por Ajuste Directo nos termos do CCP, com consulta a três empresas, nomeadamente a: Alfredo Barroso, Lda.; Inmetro - Construções, Lda., e Carlos José Fernandes, Lda..
+A Câmara Municipal, deliberou, por unanimidade, aprovar o projecto, a proposta que inclui "Programa de concurso, caderno de encargos, mapa de medições e plano de segurança e saúde" e ordenar a abertura de procedimento por Ajuste Directo nos termos do CCP, com consulta a três empresas, nomeadamente a: [nome], Lda.; Inmetro - Construções, Lda., e [nome], Lda..
 
 3 de Junho de 2009. - O Presidente da Câmara, José Manuel Vaz Carpinteira.
 

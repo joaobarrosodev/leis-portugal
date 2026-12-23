@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 2187/2009
 
-Por ter saído com inexactidão o Anexo ao [Aviso n.º 13000-F/2009](https://diariodarepublica.pt/dr/detalhe/aviso/13000-f-2009-1297141), publicado no Diário da República, 2.ª série, n.º 140 de 22 de Julho de 2009, e na declaração de rectificação n.º 1861/2009, publicado no Diário da República, 2.ª série, n.º 150 de 5 de Agosto de 2009, referente a Procedimento concursal comum de recrutamento para ocupação de postos de trabalho em regime de contrato de trabalho em funções públicas por tempo indeterminado para carreira e categoria de assistente operacional, rectifica-se: onde se lê «Agrupamento de Escolas José Afonso, assistentes operacionais 2 - 1» deve ler-se «Agrupamento de Escolas José Afonso, assistentes operacionais 2 - 2».
+Por ter saído com inexactidão o Anexo ao [Aviso n.º 13000-F/2009](https://diariodarepublica.pt/dr/detalhe/aviso/13000-f-2009-1297141), publicado no Diário da República, 2.ª série, n.º 140 de 22 de Julho de 2009, e na declaração de rectificação n.º 1861/2009, publicado no Diário da República, 2.ª série, n.º 150 de 5 de Agosto de 2009, referente a Procedimento concursal comum de recrutamento para ocupação de postos de trabalho em regime de contrato de trabalho em funções públicas por tempo indeterminado para carreira e categoria de assistente operacional, rectifica-se: onde se lê «Agrupamento de Escolas [nome], assistentes operacionais 2 - 1» deve ler-se «Agrupamento de Escolas [nome], assistentes operacionais 2 - 2».
 
 Procede-se à republicação integral do Anexo do [Aviso n.º 13000-F/2009](https://diariodarepublica.pt/dr/detalhe/aviso/13000-f-2009-1297141), publicado no Diário da República, 2.ª série, n.º 140 de 22 de Julho de 2009.
 

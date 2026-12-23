@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -566,6 +568,6 @@ Norma revogatória
 
 Fica revogado o Regulamento do Quadro Complementar de Juízes aprovado na sessão plenária do Conselho Superior da Magistratura de 17 de janeiro de 2012.
 
-24 de abril de 2024. - A Juiza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+24 de abril de 2024. - A Juiza-Secretária do Conselho Superior da Magistratura, [nome].
 
 317640272

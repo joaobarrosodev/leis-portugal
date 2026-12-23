@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração de rectificação n.º 301/2009
 
-Relativamente ao [Despacho n.º 3545/2009](https://diariodarepublica.pt/dr/detalhe/despacho/3545-2009-2859134), publicado no Diário da República n.º 19, 2.ª Série, em 28/01/2009, onde se lê «Mónica da Luz Cera, Grupo 510» deve ler-se «Mónica da Cruz Cera, Grupo 510».
+Relativamente ao [Despacho n.º 3545/2009](https://diariodarepublica.pt/dr/detalhe/despacho/3545-2009-2859134), publicado no Diário da República n.º 19, 2.ª Série, em 28/01/2009, onde se lê «[nome], Grupo 510» deve ler-se «[nome], Grupo 510».
 
 28 de Janeiro de 2009. - A Presidente da Comissão Executiva Instaladora, Maria Catarina Lopes Paiva.

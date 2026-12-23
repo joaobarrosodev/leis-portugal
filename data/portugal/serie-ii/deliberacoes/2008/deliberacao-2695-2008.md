@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,68 +108,68 @@ Nos termos da alínea c) do n.º 1 do artigo 37.º da [Lei n.º 12-A/2008](https
 
 1 - Unidades orgânicas de nível I:
 
-a) Director do Gabinete de Facilitação e Segurança da Aviação Civil - o licenciado Luís Miguel Pereira Trindade Santos;
+a) Director do Gabinete de Facilitação e Segurança da Aviação Civil - o licenciado [nome];
 
-b) Director do Gabinete de Estudos e Controlo de Gestão - a licenciada Ana Cristina Vieira da Mata;
+b) Director do Gabinete de Estudos e Controlo de Gestão - a licenciada [nome];
 
-c) Director do Gabinete Jurídico - a licenciada Ilda Maria Guedelha Ferreira;
+c) Director do Gabinete Jurídico - a licenciada [nome];
 
-d) Director da Direcção de Gestão de Recursos - o licenciado Rui Manuel Simões Almeida;
+d) Director da Direcção de Gestão de Recursos - o licenciado [nome];
 
-e) Director da Direcção de Infra-Estruturas e Navegação Aérea - o licenciado Francisco Manuel da Naia Balacó;
+e) Director da Direcção de Infra-Estruturas e Navegação Aérea - o licenciado [nome];
 
-f) Director da Direcção de Segurança Operacional - o licenciado José Silvério Medeiros da Rocha e Cunha;
+f) Director da Direcção de Segurança Operacional - o licenciado [nome];
 
-g) Director da Direcção de Regulação Económica - a licenciada Maria Helena Tomé Faleiro de Almeida;
+g) Director da Direcção de Regulação Económica - a licenciada [nome];
 
-h) Director da Direcção de Certificação Médica - o licenciado Francisco Manuel Braz de Oliveira.
+h) Director da Direcção de Certificação Médica - o licenciado [nome].
 
 2 - Unidades orgânicas flexíveis de nível II:
 
 a) Gabinete de Facilitação e Segurança da Aviação:
 
-Chefe do Departamento de Controlo e Qualidade da Segurança da Aviação Civil - o licenciado Fernando Manuel Cardoso Coelho.
+Chefe do Departamento de Controlo e Qualidade da Segurança da Aviação Civil - o licenciado [nome].
 
 b) Gabinete de Estudos e Controlo de Gestão:
 
-Chefe do Departamento de Estatística e Análise Económica - a licenciada Fernanda Maria Laires Rodrigues de Lencastre Bernardo.
+Chefe do Departamento de Estatística e Análise Económica - a licenciada [nome].
 
 c) Gabinete Jurídico:
 
-i) Chefe do Departamento de Contencioso e Registo - a licenciada Teresa Cristina Caeiro Correia;
+i) Chefe do Departamento de Contencioso e Registo - a licenciada [nome];
 
-ii) Chefe do Departamento de Regulação Jurídica - a licenciada Ana Catarina Sá Gomes de Melo Matos.
+ii) Chefe do Departamento de Regulação Jurídica - a licenciada [nome].
 
 d) Direcção de Gestão de Recursos:
 
-i) Chefe do Departamento de Recurso Humanos - o licenciado Pedro Miguel Sirgado Pisco dos Santos
+i) Chefe do Departamento de Recurso Humanos - o licenciado [nome]
 
-ii) Chefe do Departamento de Recurso Financeiros - o licenciado António Jorge Ribeiro Castanho.
+ii) Chefe do Departamento de Recurso Financeiros - o licenciado [nome].
 
 e) Direcção de Infra-Estruturas e Navegação Aérea:
 
-i) Chefe do Departamento de Infra-Estruturas Aeronáutica - o licenciado Rui Sérgio Martins Bingre do Amaral;
+i) Chefe do Departamento de Infra-Estruturas Aeronáutica - o licenciado [nome];
 
-ii) Chefe do Departamento de Informação Aeronáutica - a licenciada Maria da Conceição Ferreira Amaral Rosas do Amaral;
+ii) Chefe do Departamento de Informação Aeronáutica - a licenciada [nome];
 
 f) Direcção de Segurança Operacional:
 
-i) Chefe do Departamento de Operações - comandante António Jesus Bastos Estima;
+i) Chefe do Departamento de Operações - comandante [nome];
 
-ii) Chefe do Departamento de Licenciamento de Pessoal e Formação - comandante Alberto Fernando;
+ii) Chefe do Departamento de Licenciamento de Pessoal e Formação - comandante [nome];
 
-iii) Chefe do Departamento de Manutenção e Produção - a licenciada Cecília Fátima da Silva Cardoso;
+iii) Chefe do Departamento de Manutenção e Produção - a licenciada [nome];
 
-iv) Chefe do Departamento de Controlo de Navegabilidade - o licenciado Victor Manuel Rodrigues Rosa;
+iv) Chefe do Departamento de Controlo de Navegabilidade - o licenciado [nome];
 
-v) Chefe do Departamento de Prevenção e Segurança de Voo - o licenciado José Manuel Monteiro Ferreira Salgueiro.
+v) Chefe do Departamento de Prevenção e Segurança de Voo - o licenciado [nome].
 
 g) Direcção de Regulação Económica:
 
-Chefe do Departamento de Preços e Defesa do Consumidor - a licenciada Maria da Luz Rodrigues António;
+Chefe do Departamento de Preços e Defesa do Consumidor - a licenciada [nome];
 
-Chefe do Departamento de Acesso ao Mercado - a licenciada Fernanda Maria Bandarra da Silva Ferreira;
+Chefe do Departamento de Acesso ao Mercado - a licenciada [nome];
 
-h) Departamento de Comunicação e Imagem - a licenciada Sílvia Maria Mota dos Santos Andrez.
+h) Departamento de Comunicação e Imagem - a licenciada [nome].
 
 1 de Setembro de 2008. - A Vogal do Conselho Directivo, Maria do Rosário Falé Lourinho.

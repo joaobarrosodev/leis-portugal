@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 Considerando que:
 
-O Inquérito às Competências dos Adultos, promovido pela Organização para a Cooperação e Desenvolvimento Económico (OCDE) no âmbito do Programa Internacional para a Avaliação das Competências dos Adultos (Programme for the International Assessment of Adult Competencies - PIAAC) é aplicado em mais de 40 países, constituindo o instrumento de referência a nível internacional, sendo utilizado em inúmeros estudos de vários departamentos, não apenas da OCDE mas também de outros organismos intergovernamentais, como a União Europeia ou a UNESCO, ou ainda em decisões de investimento no âmbito empresarial;
+O Inquérito às Competências dos Adultos, promovido pela Organização para a Cooperação e Desenvolvimento Económico (OCDE) no âmbito do Programa Internacional para a Avaliação das Competências dos Adultos (Programme for the International Assessment of [nome] - PIAAC) é aplicado em mais de 40 países, constituindo o instrumento de referência a nível internacional, sendo utilizado em inúmeros estudos de vários departamentos, não apenas da OCDE mas também de outros organismos intergovernamentais, como a União Europeia ou a UNESCO, ou ainda em decisões de investimento no âmbito empresarial;
 
 A participação de Portugal no 2.º Ciclo do Programa PIAAC constitui um compromisso assumido pelo Governo Português junto da OCDE;
 
@@ -136,7 +138,7 @@ c) Em 2022 - 107 500 (euro), acrescidos de IVA à taxa legal em vigor;
 
 A referida repartição de encargos orçamentais encontrava-se alinhada com a programação dos encargos então estimados com a aquisição dos serviços para a realização do Inquérito às Competências dos Adultos;
 
-Por decisão conjunta da OCDE e do Board of Participating Countries (BPC) foi determinada a reorganização do 2.º Ciclo do PIAAC, em consequência da pandemia provocada pela propagação do vírus SARS-CoV-2, resultando no alargamento do período de implementação do referido Programa PIACC entre 2018 e 2024;
+Por decisão conjunta da OCDE e do Board of [nome] (BPC) foi determinada a reorganização do 2.º Ciclo do PIAAC, em consequência da pandemia provocada pela propagação do vírus SARS-CoV-2, resultando no alargamento do período de implementação do referido Programa PIACC entre 2018 e 2024;
 
 De acordo com o [Despacho n.º 3651/2019](https://diariodarepublica.pt/dr/detalhe/despacho/3651-2019-121785033), publicado no Diário da República, 2.ª série, n.º 64, de 1 de abril de 2019, alterado pelo [Despacho n.º 2215/2021](https://diariodarepublica.pt/dr/detalhe/despacho/2215-2021-158479516), publicado no Diário da República, 2.ª série, n.º 41, de 1 de março de 2021, que criou o Grupo de Projeto do PIAAC, a ANQEP, I. P., é a entidade responsável pelo apoio logístico e administrativo e que assume os encargos orçamentais do Grupo de Projeto.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Nos termos do n.º 1 do artigo 50.º dos Estatutos da Escola Superior de Enfermagem do Porto, homologo o Regulamento do Provedor do Estudante que se publica em anexo.
 
-Data: 22 de Junho de 2010. - Nome: Paulo José Parente Gonçalves, Cargo: Presidente.
+Data: 22 de Junho de 2010. - Nome: [nome]: Presidente.
 
 ## ANEXO — Escola Superior de Enfermagem do Porto
 

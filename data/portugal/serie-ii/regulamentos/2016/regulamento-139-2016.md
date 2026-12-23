@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -340,7 +342,7 @@ ANEXOS
 
 a) Descrição
 
-Medalha de ouro, suspensa de fita de seda ondeada com as cores (verde e branco) e configuração da bandeira do Município, cortada, ostentando no anverso o brasão do Município, circundado por duas palmas entrelaçadas, encimadas pela legenda "Medalha de Honra" e no reverso a esfinge de Manuel Teixeira Gomes, rodeada pelas designações "Manuel Teixeira Gomes" e "Estadista 1860-1941 Escritor", separadas por pequenas palmas.
+Medalha de ouro, suspensa de fita de seda ondeada com as cores (verde e branco) e configuração da bandeira do Município, cortada, ostentando no anverso o brasão do Município, circundado por duas palmas entrelaçadas, encimadas pela legenda "Medalha de Honra" e no reverso a esfinge de [nome], rodeada pelas designações "[nome]" e "Estadista 1860-1941 Escritor", separadas por pequenas palmas.
 
 b) Uso da Medalha e Insígnias
 

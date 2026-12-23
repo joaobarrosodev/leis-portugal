@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:144152801:por
 title: Regulamento n.º 820/2020
 short_title: null
-summary: Regulamento de Creditação de Formações Académicas do Instituto de Tecnologia Química e Biológica António Xavier da
-  Universidade Nova de Lisboa
+summary: Regulamento de Creditação de Formações Académicas do Instituto de Tecnologia Química e Biológica [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,17 +116,17 @@ validation:
 
 Preâmbulo
 
-Sob proposta do Conselho Científico do Instituto de Tecnologia Química e Biológica António Xavier da Universidade Nova de Lisboa e autorizada pelo Reitor da Universidade Nova de Lisboa no dia 30 de julho de 2020, a seguir se publica o Regulamento de Creditação de Formações Académicas deste Instituto. Assim, em cumprimento do n.º 1 do artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, com a última alteração introduzida pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, nos termos do qual incumbe ao órgão legal e estatutariamente competente estabelecer o processo de creditação aplicável no respetivo estabelecimento de ensino superior.
+Sob proposta do Conselho Científico do Instituto de Tecnologia Química e Biológica [nome] e autorizada pelo Reitor da Universidade Nova de Lisboa no dia 30 de julho de 2020, a seguir se publica o Regulamento de Creditação de Formações Académicas deste Instituto. Assim, em cumprimento do n.º 1 do artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, com a última alteração introduzida pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, nos termos do qual incumbe ao órgão legal e estatutariamente competente estabelecer o processo de creditação aplicável no respetivo estabelecimento de ensino superior.
 
 As instituições de ensino superior para além da competência para conferir graus académicos e diplomas podem creditar competências académicas adquiridas em outros cursos superiores conferentes de grau e diploma, bem como de formação realizada no âmbito de cursos não conferentes de grau.
 
-Regulamento de Creditação de Formações Académicas do Instituto de Tecnologia Química e Biológica António Xavier da Universidade Nova de Lisboa
+Regulamento de Creditação de Formações Académicas do Instituto de Tecnologia Química e Biológica [nome]
 
 ### CAPÍTULO I — Definições gerais
 
 ###### Artigo 1.º — Âmbito de aplicação
 
-1 - O presente regulamento estabelece os princípios e regras a que obedece a creditação de formações académicas certificadas realizadas no âmbito dos estudos prosseguidos em estabelecimentos de ensino superior nacionais ou estrangeiros, para efeitos de conclusão ou prosseguimento de estudos com vista à obtenção de graus académicos e diplomas atribuídos pelo Instituto de Tecnologia Química e Biológica António Xavier da Universidade Nova de Lisboa (abreviadamente designado por ITQB NOVA).
+1 - O presente regulamento estabelece os princípios e regras a que obedece a creditação de formações académicas certificadas realizadas no âmbito dos estudos prosseguidos em estabelecimentos de ensino superior nacionais ou estrangeiros, para efeitos de conclusão ou prosseguimento de estudos com vista à obtenção de graus académicos e diplomas atribuídos pelo Instituto de Tecnologia Química e Biológica [nome] (abreviadamente designado por ITQB NOVA).
 
 2 - Considerando a especificidade da formação que é realizada no ITQB NOVA, o presente regulamento circunscreve-se à creditação de competências, nomeadamente:
 
@@ -357,7 +358,7 @@ O presente regulamento entra em vigor no dia seguinte à sua publicação no Di�
 
 ###### Artigo 16.º — Norma revogatória
 
-É revogado o Regulamento de Creditação de Formações Académicas do Instituto de Tecnologia Química e Biológica António Xavier da Universidade Nova de Lisboa, publicado no Diário da República, 2.ª série, n.º 228, de 20 de novembro de 2015, e o [Regulamento (extrato) n.º 95/2018](https://diariodarepublica.pt/dr/detalhe/regulamento-extrato/95-2018-114654748), de 8 de fevereiro, publicado no Diário da República, 2.ª série, n.º 28.
+É revogado o Regulamento de Creditação de Formações Académicas do Instituto de Tecnologia Química e Biológica [nome], publicado no Diário da República, 2.ª série, n.º 228, de 20 de novembro de 2015, e o [Regulamento (extrato) n.º 95/2018](https://diariodarepublica.pt/dr/detalhe/regulamento-extrato/95-2018-114654748), de 8 de fevereiro, publicado no Diário da República, 2.ª série, n.º 28.
 
 2 de setembro de 2020. - O Diretor do ITQB NOVA, Prof. Doutor Cláudio Manuel Simões Loureiro Nunes Soares.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Portaria n.º 579/2005 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-GEN (50991311) José Manuel da Silva Viegas - passa à situação de reserva, nos termos do disposto no artigo 220.º do EMFAR, devendo ser considerado nesta situação desde 26 de Novembro de 2003. Fica com a remuneração mensal de Euro 5238,41. Conta 60 anos, 7 meses e 2 dias de serviço, nos termos do artigo 45.º do EMFAR.
+GEN ([número]) [nome] - passa à situação de reserva, nos termos do disposto no artigo 220.º do EMFAR, devendo ser considerado nesta situação desde 26 de Novembro de 2003. Fica com a remuneração mensal de Euro 5238,41. Conta 60 anos, 7 meses e 2 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
-8 de Abril de 2005. - Por delegação do Chefe do Estado-Maior do Exército, o Ajudante-General, Jorge Manuel Silvério, tenente-general.
+8 de Abril de 2005. - Por delegação do Chefe do Estado-Maior do Exército, o Ajudante-General, [nome], tenente-general.

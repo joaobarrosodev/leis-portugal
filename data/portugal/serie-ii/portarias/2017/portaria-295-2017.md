@@ -4,7 +4,7 @@ id: pt:dre:108193031:por
 title: Portaria n.º 295/2017
 short_title: null
 summary: Autoriza a Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos (DGRM) a assumir o encargo plurianual
-  relativo ao contrato de «Empreitada de Dragagens de Manutenção na Barra do Rio Ave», até ao montante global de EUR 485.000,00,
+  relativo ao contrato de «Empreitada de Dragagens de Manutenção na Barra do [nome]», até ao montante global de EUR 485.000,00,
   ao qual acresce o IVA à taxa legal em vigor
 jurisdiction: portugal
 territory: null
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 O [Decreto-Lei n.º 16/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2014-570690), de 3 de fevereiro, que estabelece o regime de transferência da jurisdição portuária dos portos de pesca e marinas de recreio do Instituto Portuário e dos Transportes Marítimos, I. P., para a Docapesca - Portos e Lotas, S. A., determina, no seu artigo 18.º, que na área de jurisdição da Docapesca, S. A., as funções respeitantes à proteção portuária e à realização de dragagens são confiadas à Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos.
 
-Neste contexto legal e tendo por fim proporcionar às embarcações de pesca artesanal que operam na zona piscatória de Vila do Conde, condições de abrigo em relação à agitação marítima durante a navegação de aproximação e largada para a pesca, bem como reforçar as condições de segurança do exercício da pesca no seio de uma comunidade que vive exclusivamente dessa atividade, justifica-se a dragagem da entrada da barra do Rio Ave, que incrementará, não só as condições de segurança globais associadas à faina, mas também reduzirá, para cerca de metade, o número de dias em que a população piscatória se vê privada de exercer a sua atividade profissional em virtude de condições de mar adversas.
+Neste contexto legal e tendo por fim proporcionar às embarcações de pesca artesanal que operam na zona piscatória de Vila do Conde, condições de abrigo em relação à agitação marítima durante a navegação de aproximação e largada para a pesca, bem como reforçar as condições de segurança do exercício da pesca no seio de uma comunidade que vive exclusivamente dessa atividade, justifica-se a dragagem da entrada da barra do [nome], que incrementará, não só as condições de segurança globais associadas à faina, mas também reduzirá, para cerca de metade, o número de dias em que a população piscatória se vê privada de exercer a sua atividade profissional em virtude de condições de mar adversas.
 
 Pela execução da empreitada será pago um preço contratual máximo no montante de (euro) 485.000,00, ao qual acresce IVA à taxa legal em vigor, prevendo-se que o prazo máximo de execução do contrato seja de 8 meses.
 
@@ -128,7 +130,7 @@ Manda o Governo, pela Ministra do Mar e pelo Secretário de Estado do Orçamento
 
 ###### Artigo 1.º — Objeto
 
-Pela presente portaria, a Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos (DGRM) fica autorizada a assumir o encargo plurianual relativo ao contrato de «Empreitada de Dragagens de Manutenção na Barra do Rio Ave», até ao montante global de (euro) 485.000,00, ao qual acresce o IVA à taxa legal em vigor.
+Pela presente portaria, a Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos (DGRM) fica autorizada a assumir o encargo plurianual relativo ao contrato de «Empreitada de Dragagens de Manutenção na Barra do [nome]», até ao montante global de (euro) 485.000,00, ao qual acresce o IVA à taxa legal em vigor.
 
 ###### Artigo 2.º — Repartição dos encargos orçamentais
 

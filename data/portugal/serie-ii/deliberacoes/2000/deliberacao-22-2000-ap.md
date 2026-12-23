@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 22/2000 - AP. - Por deliberação de 23 de Novembro de 1999 d
 
 Autorizado o regime de horário acrescido, 42 horas semanais, com efeitos a 1 de Dezembro de 1999, aos enfermeiros abaixo mencionados:
 
-Manuel António Rodrigues Alves.
+[nome].
 
-Maria Fátima Fonte Santa Reis Augusto.
+[nome].
 
-Maria José Medeiros Figueira.
+[nome].
 
-Natalina José Matos Prates Nogueira.
+[nome].
 
 30 de Novembro de 1999. - O Chefe de Repartição de
 
-Administração de Pessoal, Marcelino Gonçalves.
+Administração de Pessoal, [nome].

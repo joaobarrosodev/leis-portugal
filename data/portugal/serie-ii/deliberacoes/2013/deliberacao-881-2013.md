@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Delegação de Competências
 
-I - No âmbito do [Decreto-Lei n.º 22/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2012-543922), de 30 de janeiro, e da Portaria n.º 157/2012, de 22 de maio, nos termos dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o Conselho Diretivo delibera delegar no chefe da equipa multidisciplinar para a área da coordenação da intervenção nos comportamentos aditivos e nas dependências, em articulação com as orientações nacionais emanadas pelo Serviço de Intervenção nos Comportamentos Aditivos e nas Dependências (SICAD), Dr. Manuel Dinis Cardoso Cortes, as competências e concede-se as autorizações para a prática dos seguintes atos:
+I - No âmbito do [Decreto-Lei n.º 22/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2012-543922), de 30 de janeiro, e da Portaria n.º 157/2012, de 22 de maio, nos termos dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o Conselho Diretivo delibera delegar no chefe da equipa multidisciplinar para a área da coordenação da intervenção nos comportamentos aditivos e nas dependências, em articulação com as orientações nacionais emanadas pelo Serviço de Intervenção nos Comportamentos Aditivos e nas Dependências (SICAD), Dr. [nome], as competências e concede-se as autorizações para a prática dos seguintes atos:
 
 1 - No âmbito da gestão de recursos humanos:
 

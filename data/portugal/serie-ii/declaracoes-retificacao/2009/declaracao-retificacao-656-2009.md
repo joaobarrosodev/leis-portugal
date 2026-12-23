@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 656/2009
 
-Nos termos do [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho, e por meu despacho de 23 de Novembro de 2008, rectificam-se os dados abaixo indicados publicados com inexactidão no Diário da República, 2.ª série, n.º 124, de 29 de Junho de 2007, relativos à classificação profissional do docente António José Lourenço Ramos, determinada nos termos do disposto no n.º 3 do artigo 43.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo:
+Nos termos do [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho, e por meu despacho de 23 de Novembro de 2008, rectificam-se os dados abaixo indicados publicados com inexactidão no Diário da República, 2.ª série, n.º 124, de 29 de Junho de 2007, relativos à classificação profissional do docente [nome], determinada nos termos do disposto no n.º 3 do artigo 43.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo:
 
 onde se lê:
 

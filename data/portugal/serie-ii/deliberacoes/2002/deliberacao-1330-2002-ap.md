@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,10 +98,10 @@ validation:
 
 Deliberação n.º 1330/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 25 de Março de 2002:
 
-Renovado o contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, conjugado com os n.os 1 e 2 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 24 de Abril, com a profissional Patrícia Maria Silva Santos, para exercer funções correspondentes a enfermeira, com efeitos a 26 de Março de 2002.
+Renovado o contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, conjugado com os n.os 1 e 2 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 24 de Abril, com a profissional [nome], para exercer funções correspondentes a enfermeira, com efeitos a 26 de Março de 2002.
 
-Renovados os contratos de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, conjugado com os n.os 1 e 2 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 24 de Abril, com as profissionais Ana Amélia Silva Fernandes, Bárbara Filipa Monteiro Anjos, Graça Maria Queijo Lopes, Ana Margarida Carvalho Ribeiro, Ana Conceição Silva Resende, Sílvia Gonçalves Carneiro, Catarina Renata Moura Chaves Ribeiro, Maria José Pereira Costa e Carla Alexandra Silva Alves para exercerem funções correspondentes a enfermeiras, com efeitos a 1 de Abril de 2002.
+Renovados os contratos de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, conjugado com os n.os 1 e 2 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 24 de Abril, com as profissionais [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] para exercerem funções correspondentes a enfermeiras, com efeitos a 1 de Abril de 2002.
 
-Renovado o contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, conjugado com os n.os 1 e 2 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 24 de Abril, com o profissional Luís José Soares Lapa, para exercer funções correspondentes a assistente administrativo, com efeitos a 2 de Abril de 2002.
+Renovado o contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, conjugado com os n.os 1 e 2 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 24 de Abril, com o profissional [nome], para exercer funções correspondentes a assistente administrativo, com efeitos a 2 de Abril de 2002.
 
 13 de Maio de 2002. - A Administradora-Delegada, Maria Regina Vieira.

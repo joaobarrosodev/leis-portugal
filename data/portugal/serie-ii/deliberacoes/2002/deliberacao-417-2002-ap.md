@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 417/2002 - AP. - Por deliberação do conselho científico da Escola Superior de Enfermagem de Ponta Delgada de 11 de Dezembro de 2001:
 
-Autorizada a dispensa de serviço docente a Maria da Luz Vieira Cabral de Melo Amaral, equiparada a professor-adjunto, no período compreendido entre 3 de Janeiro e 3 de Maio de 2002, nos termos do artigo 36.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678) de 1 de Julho.
+Autorizada a dispensa de serviço docente a [nome], equiparada a professor-adjunto, no período compreendido entre 3 de Janeiro e 3 de Maio de 2002, nos termos do artigo 36.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678) de 1 de Julho.
 
 16 de Janeiro de 2002. - A Vice-Presidente do Conselho Directivo, Maria Manuela Macedo Oliveira Machado.

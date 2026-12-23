@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Resolução n.º 134/2001 (2.ª série)
 
-Resolução n.º 134/2001 (2.ª série). - A nomeação da licenciada Carmen Madalena da Costa Gomes e Cunha Pignatelli, antiga gestora da Intervenção Operacional da Saúde do QCA III, com estatuto de encarregada de missão, para o desempenho das funções de Secretária de Estado Adjunta do Ministro da Saúde determinou a nomeação em substituição como gestor do Programa o licenciado António Manuel Vital Morgado, até aí coordenador do Eixo Prioritário II "Melhorar o acesso a cuidados de saúde de qualidade".
+Resolução n.º 134/2001 (2.ª série). - A nomeação da licenciada [nome], antiga gestora da Intervenção Operacional da Saúde do QCA III, com estatuto de encarregada de missão, para o desempenho das funções de Secretária de Estado Adjunta do Ministro da Saúde determinou a nomeação em substituição como gestor do Programa o licenciado [nome], até aí coordenador do Eixo Prioritário II "Melhorar o acesso a cuidados de saúde de qualidade".
 
 Torna-se assim necessário proceder à nomeação do novo coordenador do Eixo Prioritário II do Programa Operacional Saúde/Saúde XXI, em regime de substituição, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho.
 
@@ -100,8 +102,8 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear o licenciado Francisco Martins Guerreiro, em regime de substituição, com efeitos reportados a 1 de Outubro de 2001, para o cargo de coordenador do Eixo Prioritário II, "Melhorar o acesso a cuidados de saúde de qualidade", do Programa Operacional Saúde/Saúde XXI, com estatuto de encarregado ele missão, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho.
+1 - Nomear o licenciado [nome], em regime de substituição, com efeitos reportados a 1 de Outubro de 2001, para o cargo de coordenador do Eixo Prioritário II, "Melhorar o acesso a cuidados de saúde de qualidade", do Programa Operacional Saúde/Saúde XXI, com estatuto de encarregado ele missão, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho.
 
-2 - Ratificar todos os actos praticados pelo licenciado Francisco Martins Guerreiro desde 1 de Outubro de 2001.
+2 - Ratificar todos os actos praticados pelo licenciado [nome] desde 1 de Outubro de 2001.
 
 28 de Outubro de 2001. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

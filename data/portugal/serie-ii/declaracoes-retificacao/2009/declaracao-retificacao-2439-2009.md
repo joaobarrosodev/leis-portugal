@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2439/2009
 
-No aviso n.º 16 710/2009, publicado no Diário da República, 2.ª série, n.º 186, de 24 de Setembro de 2009, onde se lê «Maria Aurora Gonçalves Coelho José» deve ler-se «Maria Aurora Gonçalves Coelho Lopes».
+No aviso n.º 16 710/2009, publicado no Diário da República, 2.ª série, n.º 186, de 24 de Setembro de 2009, onde se lê «[nome]» deve ler-se «[nome]».
 
 24 de Setembro de 2009. - O Presidente do Júri, Carlos de Jesus Rodrigues da Conceição Ribeiro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,10 +100,10 @@ validation:
 
 # Declaração n.º 272/2012
 
-Dr.ª Margarida da Luz Gomes Leitão Simplício: nomeada, Juíza de Paz, conforme requereu, por deliberação de 20 de novembro de 2012, do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
+Dr.ª [nome]: nomeada, Juíza de Paz, conforme requereu, por deliberação de 20 de novembro de 2012, do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
 
 Sem necessidade de nova posse, visto que continua colocada no Julgado de Paz do Agrupamento de concelhos de Câmara de Lobos e Funchal.
 
-6 de dezembro de 2012. - O Presidente, J. O. Cardona Ferreira, juiz conselheiro.
+6 de dezembro de 2012. - O Presidente, [nome], juiz conselheiro.
 
 206581829

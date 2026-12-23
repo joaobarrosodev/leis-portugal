@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 286/2000 (2.ª série)
 
-Portaria n.º 286/2000 (2.ª série). - Manda o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior do Exército, em conformidade com o disposto no artigo 283.º do Código de Justiça Militar, nomear o coronel de artilharia José Manuel da Silva Agordela para o cargo de promotor de justiça militar junto do Supremo Tribunal Militar, em substituição do coronel de infantaria Nuno Roque, exonerado a seu pedido em 30 de Janeiro de 2000.
+Portaria n.º 286/2000 (2.ª série). - Manda o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior do Exército, em conformidade com o disposto no artigo 283.º do Código de Justiça Militar, nomear o coronel de artilharia [nome] para o cargo de promotor de justiça militar junto do Supremo Tribunal Militar, em substituição do coronel de infantaria [nome], exonerado a seu pedido em 30 de Janeiro de 2000.
 
 A presente nomeação produz efeitos a partir de 31 de Janeiro de 2000. (Não carece de visto do Tribunal de Contas.)
 

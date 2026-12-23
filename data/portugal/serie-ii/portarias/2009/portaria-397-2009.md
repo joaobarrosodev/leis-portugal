@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2123933:por
 title: Portaria n.º 397/2009
 short_title: null
-summary: Ingresso no QP e graduação em major capelão titular do major grad. Sar NIM 12299386, António Silva
+summary: Ingresso no QP e graduação em major capelão titular do major grad. Sar NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Por portaria de 06 de Outubro de 2008 de S.Exa. o General Chefe do Estado-Maior do Exército, nos termos do artigo 14.º e alínea c) do n.º 3 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415) de 26 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444) de 06 de Março, ingressou no Quadro Permante do Serviço de Assistência Religiosa, o:
 
-Major GRAD capelão titular 12299386 - António Rodrigues Borges da Silva
+Major GRAD capelão titular [número] - [nome]
 
 Conta a graduação no posto de Major desde 23 de Setembro de 2006.
 

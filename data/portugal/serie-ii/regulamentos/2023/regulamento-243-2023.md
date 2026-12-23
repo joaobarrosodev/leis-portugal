@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:207752824:por
 title: Regulamento n.º 243/2023
 short_title: null
-summary: Aprova o Regulamento dos Cemitérios Sul e Central da União das Freguesias de Glória e Vera Cruz
+summary: Aprova o Regulamento dos Cemitérios Sul e Central da União das Freguesias de Glória e [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -186,7 +188,7 @@ f) Qualquer pessoa ou entidade;
 
 ###### Artigo 3.º — Objeto dos Cemitérios
 
-1 - Os Cemitérios da União das Freguesias de Glória e Vera Cruz, destinam-se à inumação dos cadáveres de indivíduos naturais, falecidos ou residentes na área desta União das Freguesias.
+1 - Os Cemitérios da União das Freguesias de Glória e [nome], destinam-se à inumação dos cadáveres de indivíduos naturais, falecidos ou residentes na área desta União das Freguesias.
 
 2 - Poderão ainda ser inumados nos Cemitérios da União das Freguesias, observadas, as disposições legais e regulamentares:
 

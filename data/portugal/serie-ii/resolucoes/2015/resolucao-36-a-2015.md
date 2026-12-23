@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,10 +118,6 @@ Nos termos dos artigos 10.º e 11.º dos Estatutos da Comissão do Mercado de Va
 
 ## ANEXO — Sinopse curricular
 
-Licenciada e Mestre em Direito pela Faculdade de Direito de Coimbra, com frequência do Doutoramento em Direito pela mesma Faculdade. Docente universitária desde 1990, lecionando nomeadamente na Universidade Moderna (Porto), Instituto de Contabilidade e Administração (Coimbra), Faculdades de Direito da Universidade de Coimbra e de Lisboa e na Universidade Católica Portuguesa, a alunos de doutoramento, licenciatura e pós-graduações na área do Direito e Direito do Mercado Financeiro.
-
-Assessora do Conselho Diretivo da CMVM desde 2013 e, desde 2014 (em acumulação), Diretora do Departamento Internacional e de Política Regulatória, ocupou posições de chefia na CMVM desde que ingressou na instituição em 2007. Advogada e consultora jurídica entre 1990 e 2007.
-
-Autora de inúmeras publicações sobre governação económica, auditoria e fiscalização de sociedades, fundos de investimento, desconto bancário e contratos de know-how.
+[…]
 
 100000092

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,8 +100,8 @@ Deliberação n.º 1339/2000 - AP. - Por deliberação de 15 de Junho de 2000 do
 
 Celebrados contratos de trabalho a termo certo por quatro meses, com início em 3 de Julho de 2000, por urgente conveniência de serviço, ao abrigo da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com nova redacção do artigo 18.º do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e do [Decreto-Lei n.º 407/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/407-1991-288873), de 17 de Outubro, para o exercício de funções inerentes à categoria de assistente administrativo, com as seguintes trabalhadoras:
 
-Maria Custódia Silva Ribeiro.
+[nome].
 
-Lara Sofia Sousa Cunha.
+[nome].
 
 13 de Julho de 2000. - O Administrador Hospitalar, Américo Fernando Sereno Afonso.

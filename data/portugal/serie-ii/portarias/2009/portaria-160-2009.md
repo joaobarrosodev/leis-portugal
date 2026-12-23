@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,14 +87,14 @@ validation:
 
 Manda S. Exa.. o Chefe de Estado-Maior do Exército promover ao Posto de Alferes desde 08Out08, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ASP RC - NIM 08929198 - Vitor Fernando Mineiro Brandão Carneiro - R4 5;
+ASP RC - NIM [número] - [nome] - R4 5;
 
-ASP RC - NIM 01493602 - Vera Isabel da Canhota Escudeiro - RA 5;
+ASP RC - NIM [número] - [nome] - RA 5;
 
-ASP RC - NIM 01460098 - Carla Isabel Benedito da Silva Inácio - RE 1;
+ASP RC - NIM [número] - [nome] - RE 1;
 
-ASP RC - NIM 18949199 - Ricardo Luís Morais Pinto - EPE;
+ASP RC - NIM [número] - [nome] - EPE;
 
-ASP RC - NIM 13235400 - Edgar Alexandre Piazentim Ferreira da Mota e Sousa - EPI.
+ASP RC - NIM [número] - [nome] - EPI.
 
-27 de Novembro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+27 de Novembro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

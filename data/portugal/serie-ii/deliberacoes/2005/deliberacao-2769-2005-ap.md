@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 2769/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 2 de Março de 2005:
 
-Tânia Cristina Vasconcelos de Menezes, enfermeira de nível 1 do quadro de pessoal do Hospital de D. Estefânia - autorizada a acumulação de funções públicas, de dezanove horas semanais, na Maternidade do Dr. Alfredo da Costa, ao abrigo do disposto no artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, com efeitos a 12 de Março de 2005.
+[nome], enfermeira de nível 1 do quadro de pessoal do Hospital de D. Estefânia - autorizada a acumulação de funções públicas, de dezanove horas semanais, na Maternidade do Dr. Alfredo da Costa, ao abrigo do disposto no artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, com efeitos a 12 de Março de 2005.
 
 1 de Julho de 2005. - O Presidente do Conselho de Administração, Luís Nunes.

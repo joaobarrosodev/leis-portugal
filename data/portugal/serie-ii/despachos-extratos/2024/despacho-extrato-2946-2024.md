@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:856212790:por
 title: Despacho (extrato) n.º 2946/2024
 short_title: null
-summary: Avaliação do período experimental da trabalhadora assistente operacional Ana Paula de Castro e Silva Cabral.
+summary: Avaliação do período experimental da trabalhadora assistente operacional [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 2946/2024
 
-Por despacho da Reitora da Universidade de Évora de 26/02/2024, foi homologada a ata de avaliação do período experimental da trabalhadora Ana Paula de Castro e Silva Cabral, na carreira e categoria de assistente operacional, em regime de contrato de trabalho em funções públicas por tempo indeterminado, por ter sido concluído com sucesso, no período entre 13/11/2023 e 12/02/2024, com a classificação de 15,425 valores.
+Por despacho da Reitora da Universidade de Évora de 26/02/2024, foi homologada a ata de avaliação do período experimental da trabalhadora [nome], na carreira e categoria de assistente operacional, em regime de contrato de trabalho em funções públicas por tempo indeterminado, por ter sido concluído com sucesso, no período entre 13/11/2023 e 12/02/2024, com a classificação de 15,425 valores.
 
 27 de janeiro de 2024. - A Diretora de Serviços, Maria José Rosado.
 

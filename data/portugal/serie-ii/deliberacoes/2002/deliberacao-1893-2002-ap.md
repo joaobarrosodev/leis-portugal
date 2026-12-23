@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1893/2002 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 17 de Julho de 2002:
 
-Dr.ª Cristina Maria Gaspar Ramos, assistente eventual de anestesiologia do Hospital de Santa Marta - nomeada assistente hospitalar de anestesiologia do quadro do Hospital de Santa Marta, em regime de tempo completo, trinta e cinco horas semanais. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome], assistente eventual de anestesiologia do Hospital de Santa Marta - nomeada assistente hospitalar de anestesiologia do quadro do Hospital de Santa Marta, em regime de tempo completo, trinta e cinco horas semanais. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 20 de Agosto de 2002. - A Administradora-Delegada, Isabel Pinto Monteiro.

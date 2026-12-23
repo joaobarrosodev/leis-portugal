@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1592936:por
 title: Portaria n.º 889/2009
 short_title: null
-summary: Promoção ao posto de COR do TCOR PILAV 062310-F, José Manuel Baptista e do TCOR PILAV 062318-A, António Carlos de
-  Amorim Temporão
+summary: Promoção ao posto de COR do TCOR PILAV [número], [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +102,11 @@ Quadro de Oficiais PILAV
 
 Coronel:
 
-TCORPILAV ADCN 062310-F José Manuel Baptista SHAPE-M
+[nome] [número] [nome]
 
-TCORPILAVQ 062318-A António Carlos de Amorim Temporão BA6
+TCORPILAVQ [número] [nome] BA6
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PILAV 049892-A João José Rogado Curado Leitão, verificada em 03 Abr 09.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PILAV [número] [nome], verificada em 03 Abr 09.
 
 Contam a antiguidade e os efeitos administrativos desde 03 Abr 09.
 

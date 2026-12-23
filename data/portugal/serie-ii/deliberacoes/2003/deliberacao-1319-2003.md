@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -394,7 +396,7 @@ Disposições finais
 
 As matérias não referidas neste regulamento regem-se pelo [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pelo Regulamento de Doutoramentos da Universidade de Lisboa e pela deliberação n.º 282/2003, publicada no Diário da República, 2.ª série, n.º 47, de 25 de Fevereiro de 2003.
 
-18 de Agosto de 2003. - Pelo Vice-Reitor, o Vice-Reitor J. Sousa Lopes.
+18 de Agosto de 2003. - Pelo Vice-Reitor, o Vice-Reitor [nome].
 
 ## ANEXO I — Tabela de classificação
 
@@ -476,7 +478,7 @@ Ob. ... Data Warehousing e Data Mining ... 2 ... 2 ... 0,5
 
 Ob. ... Limites e Expectativas em Bioinformática ... 2 ... 2 ... 0,5
 
-Ob. ... Identificação e Predição de Genes ... 2 ... 4 ... 1
+Ob. ... Identificação e [nome] ... 2 ... 4 ... 1
 
 Ob. ... Proteómica, Transcritómica e Metabolómica ... 2 ... 2 ... 0,5
 

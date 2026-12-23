@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 2460/2005 - AP. - Por deliberação do conselho de administração de 3 de Março de 2005, ratificado por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 19 de Maio de 2005, foi autorizada a renovação do contrato de trabalho a termo certo, como auxiliares de acção médica, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, por um período de três meses com início a partir das datas indicadas:
 
-Maria Germana da Conceição Caria Quendera - 27 de Abril de 2005.
+[nome] - 27 de Abril de 2005.
 
-Anabela Cordeiro Xavier - 1 de Maio de 2005.
+[nome] - 1 de Maio de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

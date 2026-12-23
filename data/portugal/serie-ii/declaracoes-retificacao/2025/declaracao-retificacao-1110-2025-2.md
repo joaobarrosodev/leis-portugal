@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Declaração de Retificação n.º 1110/2025/2
 
-Nos termos do disposto nos n.os2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que a [Portaria n.º 640/2025/2](https://diariodarepublica.pt/dr/detalhe/portaria/640-2025-945601825), publicada no Diário da República, 2.ª série, n.º 219, de 12 de novembro de 2025, que procede à nomeação do 20890, Capitão-de-Mar-e-Guerra M Rui Pedro Nabais Nunes Ferreira para o cargo «121.120.001 - Adido de Defesa em Bissau», na Guiné-Bissau, saiu com inexatidão que, mediante declaração da entidade emitente, assim se retifica:
+Nos termos do disposto nos n.os2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que a [Portaria n.º 640/2025/2](https://diariodarepublica.pt/dr/detalhe/portaria/640-2025-945601825), publicada no Diário da República, 2.ª série, n.º 219, de 12 de novembro de 2025, que procede à nomeação do [número], Capitão-de-Mar-e-Guerra M [nome] para o cargo «121.120.001 - Adido de Defesa em Bissau», na Guiné-Bissau, saiu com inexatidão que, mediante declaração da entidade emitente, assim se retifica:
 
 No preâmbulo, onde se lê:
 
@@ -112,11 +114,11 @@ deve ler-se:
 
 No n.º 2, onde se lê:
 
-«Nomear o 20890, Capitão-de-Mar-e-Guerra M Rui Pedro Nabais Nunes Ferreira, para o cargo ‘121.120.001 - Adido de Defesa em Bissau’, na Guiné-Bissau.»
+«Nomear o [número], Capitão-de-Mar-e-Guerra M [nome], para o cargo ‘121.120.001 - Adido de Defesa em Bissau’, na Guiné-Bissau.»
 
 deve ler-se:
 
-«Nomear o 20890, Capitão-de-Mar-e-Guerra M Rui Pedro Nabais Nunes Ferreira, para o cargo ‘121.120.001 - Adido de Defesa em Bissau’, na Guiné-Bissau, acumulando com idênticas funções em Abuja e Dakar.»
+«Nomear o [número], Capitão-de-Mar-e-Guerra M [nome], para o cargo ‘121.120.001 - Adido de Defesa em Bissau’, na Guiné-Bissau, acumulando com idênticas funções em Abuja e Dakar.»
 
 27 de novembro de 2025. - O Ministro de Estado e dos Negócios Estrangeiros, Paulo Artur dos Santos de Castro de Campos Rangel. - 24 de novembro de 2025. - O Secretário de Estado Adjunto e da Defesa Nacional, Álvaro António Magalhães Ferrão de Castelo Branco.
 

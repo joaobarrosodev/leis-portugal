@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2014/2002 - AP. - Por deliberação de 28 de Agosto de 2002 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Margarida Monteiro Dias Mesquita, assistente administrativa principal - autorizada a transferência do quadro de pessoal do Instituto Português de Oncologia Francisco Gentil, Centro Regional do Porto, para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Trofa.
+[nome], assistente administrativa principal - autorizada a transferência do quadro de pessoal do Instituto Português de Oncologia Francisco Gentil, Centro Regional do Porto, para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Trofa.
 
 18 de Setembro de 2002. - Pelo Coordenador, a Directora de Serviços, Maria Elisa F. Silva Nata.

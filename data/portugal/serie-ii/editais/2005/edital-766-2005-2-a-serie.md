@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,19 +154,19 @@ g) Lista completa dos documentos apresentados.
 
 10 - Constituição do júri:
 
-Presidente - Mestre Jorge Tomás Ferreira dos Santos, professor-adjunto do quadro de pessoal docente do ensino superior politécnico da Universidade do Algarve.
+Presidente - Mestre [nome], professor-adjunto do quadro de pessoal docente do ensino superior politécnico da Universidade do Algarve.
 
 Vogais efectivos:
 
-Mestre Maria Caeiro Martins Guerreiro, equiparada a professora-adjunta da Escola Superior de Educação da Universidade do Algarve.
+Mestre [nome], equiparada a professora-adjunta da Escola Superior de Educação da Universidade do Algarve.
 
-Francis Georges Edmond Tondeur, equiparado a professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
+[nome], equiparado a professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
 
 Vogais suplentes:
 
-Doutor Fernando Sampaio Martins Amaro, equiparado a professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
+Doutor [nome], equiparado a professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
 
-Licenciado Pedro Manuel Maia de Oliveira Martins Calado, equiparado a assistente do 2.º triénio da Escola Superior de Educação da Universidade do Algarve.
+Licenciado [nome], equiparado a assistente do 2.º triénio da Escola Superior de Educação da Universidade do Algarve.
 
 O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

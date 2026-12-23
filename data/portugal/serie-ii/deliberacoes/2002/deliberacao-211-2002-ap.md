@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 211/2002 - AP. - Por deliberação de 24 de Maio de 2001 do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência:
 
-Cessam dos contratos de trabalho a termo certo em 31 de Maio de 2001 os técnicos superiores de 2.ª classe de serviço social Paula Cristina Moreira Carrinho, Dina Margarida Santos Alves Carvalho, Carla Magali Campos Abrantes Ramos, Bertília Maria Pereira Rocha, Lina Maria Godinho Correia, Célia Monteiro Carvalho, Paula Alexandra Figueiredo dos Santos, Marlene Vaz Matias, Teresa Marta Vilarinho Carlos, Marta Alexandra Ferreira Belo dos Santos Rovira, Maria da Conceição Marques Rodrigues, Ana Teresa Almeida Ferreira Olaio Neto Granja e Cármen Marina dos Santos Fernandes de Pinho, por celebração de contratos administrativos de provimento, na sequência de concurso externo de ingresso para técnico superior estagiário, visando o ingresso na categoria de técnico superior de 2.ª classe de serviço social, da carreira técnica superior de serviço social, do quadro de pessoal da Direcção Regional do Centro, do Serviço de Prevenção e Tratamento da Toxicodependência, com efeitos a 1 de Junho de 2001, ao abrigo da alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Cessam dos contratos de trabalho a termo certo em 31 de Maio de 2001 os técnicos superiores de 2.ª classe de serviço social [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], por celebração de contratos administrativos de provimento, na sequência de concurso externo de ingresso para técnico superior estagiário, visando o ingresso na categoria de técnico superior de 2.ª classe de serviço social, da carreira técnica superior de serviço social, do quadro de pessoal da Direcção Regional do Centro, do Serviço de Prevenção e Tratamento da Toxicodependência, com efeitos a 1 de Junho de 2001, ao abrigo da alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 6 de Dezembro de 2001. - A Presidente, Maria da Luz Vaz Patto.

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -231,7 +233,7 @@ Artigo 20.º
 
 1 - [...].
 
-2 - As EIP ou, quando estas não tenham personalidade jurídica, as respetivas entidades gestoras, requerem o acesso à extranet e o código de EIP até dois meses após a assunção dessa qualidade, por correio eletrónico, para o endereço auditores@cmvm.pt e nos termos do anexo ao regulamento da CMVM relativo aos deveres de reporte de informação à CMVM.»
+2 - As EIP ou, quando estas não tenham personalidade jurídica, as respetivas entidades gestoras, requerem o acesso à extranet e o código de EIP até dois meses após a assunção dessa qualidade, por correio eletrónico, para o endereço [número] e nos termos do anexo ao regulamento da CMVM relativo aos deveres de reporte de informação à CMVM.»
 
 > Retificado pelo/a [Declaração de Retificação n.º 237/2017 - Diário da República n.º 77/2017, Série II de 2017-04-19](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/237-2017-106896403), em vigor a partir de 2017-05-01
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 764/2022
 
-Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 9210/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/9210-2022-186724698) no Diário da República, 2.ª série, n.º 144, de 27 de julho de 2022, retifica-se que onde se lê «Maria da Graça Leite Couto» deve ler-se «Maria da Graça Léle Couto».
+Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 9210/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/9210-2022-186724698) no Diário da República, 2.ª série, n.º 144, de 27 de julho de 2022, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 27 de julho de 2022. - A Administradora, Doutora Lurdes Pedro.
 

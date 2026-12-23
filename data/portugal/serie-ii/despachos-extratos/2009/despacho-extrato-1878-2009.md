@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2371130:por
 title: Despacho (extracto) n.º 1878/2009
 short_title: null
-summary: Contrato como professor auxiliar de Verónica Costa Pinto Teixeira Orvalho
+summary: Contrato como professor auxiliar de [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Despacho (extracto) n.º 1878/2009
 
-Por despacho do Director da Faculdade de Ciências da Universidade do Porto, de 4 de Dezembro de 2008, no uso de delegação, foi a Professora Auxiliar Convidada Verónica Costa Teixeira Pinto Orvalho, além do quadro, da Faculdade de Ciências desta Universidade, contratada, por conveniência urgente de serviço, como professora auxiliar, além do quadro, desta Faculdade, com efeitos a partir de 29 de Dezembro de 2009 e válido pelo período de cinco anos, considerando-se rescindido o contrato anterior a partir da mesma data (Não carece de visto do Tribunal de Contas. Não são devidos emolumentos.)
+Por despacho do Director da Faculdade de Ciências da Universidade do Porto, de 4 de Dezembro de 2008, no uso de delegação, foi a Professora Auxiliar [nome], além do quadro, da Faculdade de Ciências desta Universidade, contratada, por conveniência urgente de serviço, como professora auxiliar, além do quadro, desta Faculdade, com efeitos a partir de 29 de Dezembro de 2009 e válido pelo período de cinco anos, considerando-se rescindido o contrato anterior a partir da mesma data (Não carece de visto do Tribunal de Contas. Não são devidos emolumentos.)
 
 5 de Janeiro de 2009. - A Chefe de Divisão de Alunos e de Recursos Humanos, Prazeres Freitas.

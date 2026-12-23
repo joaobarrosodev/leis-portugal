@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2241751:por
 title: Deliberação n.º 805/2007
 short_title: null
-summary: Nomeação do procurador-geral-adjunto licenciado Alberto Fernandes Tomás para a Procuradoria-Geral Distrital de Lisboa
+summary: Nomeação do procurador-geral-adjunto licenciado [nome] para a Procuradoria-Geral Distrital de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Reunião de plenário de 27 de Abril de 2007
 
-Por deliberação do Conselho Superior do Ministério Público de 27 de Abril de 2007, foi o procurador-geral-adjunto licenciado Alberto Fernandes Brás nomeado para a Procuradoria-Geral Distrital de Lisboa. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do Conselho Superior do Ministério Público de 27 de Abril de 2007, foi o procurador-geral-adjunto licenciado [nome] nomeado para a Procuradoria-Geral Distrital de Lisboa. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Abril de 2007. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.

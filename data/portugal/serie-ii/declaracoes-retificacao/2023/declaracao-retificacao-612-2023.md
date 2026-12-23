@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Despacho n.º 7314/2023](https://diari
 
 Onde se lê:
 
-«4 - Nos termos do disposto no artigo 164.º do CPA, a delegação e subdelegação conferidas pelo presente despacho produzem efeitos desde o dia 22 de novembro (data da tomada de posse da Prof. Doutora Maria Margarida da Costa Ferreira Correia de Oliveira como Diretora da ESAS), considerando-se ratificados todos os atos que, cabendo no âmbito do presente despacho, tenham sido praticados, por si ou pelos Dirigentes em que hajam sido subdelegadas as competências agora delegadas e subdelegadas, até à publicação do presente despacho no Diário da República.»
+«4 - Nos termos do disposto no artigo 164.º do CPA, a delegação e subdelegação conferidas pelo presente despacho produzem efeitos desde o dia 22 de novembro (data da tomada de posse da Prof. [nome] como Diretora da ESAS), considerando-se ratificados todos os atos que, cabendo no âmbito do presente despacho, tenham sido praticados, por si ou pelos Dirigentes em que hajam sido subdelegadas as competências agora delegadas e subdelegadas, até à publicação do presente despacho no Diário da República.»
 
 deve ler-se:
 
-«4 - Nos termos do disposto no artigo 164.º do CPA, a delegação e subdelegação conferidas pelo presente despacho produzem efeitos desde 13 de junho de 2023 (data da tomada de posse da Prof. Doutora Maria Margarida da Costa Ferreira Correia de Oliveira como Diretora da ESAS), considerando-se ratificados todos os atos que, cabendo no âmbito do presente despacho, tenham sido praticados, por si ou pelos Dirigentes em que hajam sido subdelegadas as competências agora delegadas e subdelegadas, até à publicação do presente despacho no Diário da República.»
+«4 - Nos termos do disposto no artigo 164.º do CPA, a delegação e subdelegação conferidas pelo presente despacho produzem efeitos desde 13 de junho de 2023 (data da tomada de posse da Prof. [nome] como Diretora da ESAS), considerando-se ratificados todos os atos que, cabendo no âmbito do presente despacho, tenham sido praticados, por si ou pelos Dirigentes em que hajam sido subdelegadas as competências agora delegadas e subdelegadas, até à publicação do presente despacho no Diário da República.»
 
 25 de julho de 2023. - O Presidente, João Miguel Raimundo Peres Moutão.
 

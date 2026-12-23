@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Deliberação do conselho administrativo da Direcção-Geral da Autoridade Marí
 
 1 - Ao abrigo do disposto no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o conselho administrativo da Direcção-Geral da Autoridade Marítima, reunido em 31 de Outubro de 2006, deliberou:
 
-a) Delegar no director do Instituto de Socorros a Náufragos, capitão-de-mar-e-guerra RES Aniceto Garcia Esteves, a competência para, no âmbito do respectivo Instituto de Socorros a Náufragos, autorizar despesas:
+a) Delegar no director do Instituto de Socorros a Náufragos, capitão-de-mar-e-guerra RES [nome], a competência para, no âmbito do respectivo Instituto de Socorros a Náufragos, autorizar despesas:
 
 1) Com locação e aquisição de bens e serviços até ao limite de Euro 4987,97, de acordo com o previsto na alínea a) do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 
@@ -106,4 +108,4 @@ a) Delegar no director do Instituto de Socorros a Náufragos, capitão-de-mar-e-
 
 2 - Esta deliberação produz efeitos a partir da presente data.
 
-31 de Outubro de 2006. - O Conselho Administrativo: Luís da Franca de Medeiros Alves, VALM, presidente - José Manuel Penteado e Silva Carreira, CALM, vogal - António Inácio Gonçalves Covita, CFR AN, secretário.
+31 de Outubro de 2006. - O Conselho Administrativo: [nome], VALM, presidente - [nome], CALM, vogal - [nome], CFR AN, secretário.

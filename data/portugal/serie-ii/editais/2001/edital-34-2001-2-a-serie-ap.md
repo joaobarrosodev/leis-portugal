@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Edital n.º 34/2001 (2.ª série) - AP. - António Manuel Camilo Coelho, preside
 
 Torna público, em cumprimento do disposto no n.º 3 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, o seguinte:
 
-1) Em execução da deliberação camarária de 13 de Dezembro de 2000, encontra-se aberto, pelo prazo de 60 dias úteis, contados a partir do 15.º dia da data de publicação no Diário da República, o período de discussão pública referente ao Plano de Pormenor do Cruzamento do Almograve, freguesia de Salvador, concelho de Odemira, respeitante à totalidade do prédio rústico denominado Bebedouro do Meio, inscrito na matriz predial rústica sob o artigo 50 da Secção L da freguesia de Salvador, com a área de 5,0050 ha, propriedade da Câmara Municipal de Odemira e descrito na Conservatória do Registo Predial de Odemira sob o n.º 00522/051192;
+1) Em execução da deliberação camarária de 13 de Dezembro de 2000, encontra-se aberto, pelo prazo de 60 dias úteis, contados a partir do 15.º dia da data de publicação no Diário da República, o período de discussão pública referente ao Plano de Pormenor do Cruzamento do Almograve, freguesia de Salvador, concelho de Odemira, respeitante à totalidade do prédio rústico denominado Bebedouro do Meio, inscrito na matriz predial rústica sob o artigo [número] da Secção L da freguesia de Salvador, com a área de 5,0050 ha, propriedade da Câmara Municipal de Odemira e descrito na Conservatória do Registo Predial de Odemira sob o n.º [número];
 
 2) O referido Plano de Pormenor encontra-se patente ao público na Secção de Obras Municipais da Câmara Municipal de Odemira, Praça da República, 7630 Odemira, de segunda-feira a sexta-feira, das 9 às 17 horas;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,12 +93,12 @@ validation:
 
 # Declaração n.º 181/2005 (2.ª série)
 
-Declaração n.º 181/2005 (2.ª série). - Nos termos do mapa I a que se refere o [Despacho Normativo n.º 6-A/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/6-a-1990-150168), de 31 de Janeiro, divulga-se, em anexo, o curso de complemento de habilitações em Ciências Morais e Religiosas, aditado à lista fixada pela Comissão Episcopal da Educação Cristã.
+Declaração n.º 181/2005 (2.ª série). - Nos termos do mapa I a que se refere o [Despacho Normativo n.º 6-A/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/6-a-1990-150168), de 31 de Janeiro, divulga-se, em anexo, o curso de complemento de habilitações em Ciências Morais e Religiosas, aditado à lista fixada pela Comissão Episcopal da Educação [nome].
 
 20 de Julho de 2005. - O Secretário de Estado da Educação, Valter Victorino Lemos.
 
 ## ANEXO — Curso
 
-Em cumprimento do disposto no mapa I anexo ao [Despacho Normativo n.º 6-A/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/6-a-1990-150168), de 31 de Janeiro, a seguir se indica o curso de complemento de habilitações para a docência da disciplina de Educação Moral e Religiosa Cristã, organizado sob a responsabilidade da Comissão Episcopal de Educação Cristã, para os efeitos previstos nos 3.º e 4.º escalões das habilitações próprias:
+Em cumprimento do disposto no mapa I anexo ao [Despacho Normativo n.º 6-A/90](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/6-a-1990-150168), de 31 de Janeiro, a seguir se indica o curso de complemento de habilitações para a docência da disciplina de Educação Moral e [nome], organizado sob a responsabilidade da Comissão Episcopal de Educação [nome], para os efeitos previstos nos 3.º e 4.º escalões das habilitações próprias:
 
-Curso de formação de Ciências Morais e Religiosas da Escola de Formação Teológica de Leigos da Diocese de Leiria.
+Curso de formação de Ciências Morais e Religiosas da Escola de Formação [nome].

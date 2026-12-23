@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Portaria n.º 671/2002 (2.ª série)
 
-Portaria n.º 671/2002 (2.ª série). - Louvo o sargento-ajudante MQ 98073, Pedro Emílio Campos e Silva, pela forma muito competente, dedicada e eficiente como, ao longo de cerca de 18 meses, vem desempenhando as funções que lhe foram cometidas na área de comunicação social do Gabinete de Comunicação e Relações Públicas do Ministério da Defesa Nacional.
+Portaria n.º 671/2002 (2.ª série). - Louvo o sargento-ajudante MQ [número], [nome], pela forma muito competente, dedicada e eficiente como, ao longo de cerca de 18 meses, vem desempenhando as funções que lhe foram cometidas na área de comunicação social do Gabinete de Comunicação e Relações Públicas do Ministério da Defesa Nacional.
 
 Militar metódico e inteligente, dotado de elevadas qualidades pessoais e sólida formação técnico-profissional, demonstrou no exercício das suas funções um grande espírito de missão e de bem servir, evidenciando na colaboração prestada dotes de carácter e lealdade.
 
 De entre as tarefas que lhe foram cometidas, merecem especial destaque a recepção, triagem e tratamento do correio electrónico, bem como as acções de melhoramento e consequente manutenção da página de Internet do Ministério da Defesa Nacional que, através das acções que propôs e do estudo e análise da constante oportunidade das matérias inseridas, tornou num óptimo meio de informação pública do Ministério.
 
-Pelas excepcionais qualidades pessoais e profissionais demonstradas, é de inteira justiça o reconhecimento público da acção do sargento-ajudante Pedro Silva, devendo os serviços por si prestados serem considerados relevantes, extraordinários e distintos.
+Pelas excepcionais qualidades pessoais e profissionais demonstradas, é de inteira justiça o reconhecimento público da acção do sargento-ajudante [nome], devendo os serviços por si prestados serem considerados relevantes, extraordinários e distintos.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 26.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º, do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de cobre de serviços distintos o ajudante sargento-maquinista naval 98073 Pedro Emílio Campos e Silva.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 26.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º, do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de cobre de serviços distintos o ajudante sargento-maquinista naval [número] [nome].
 
 25 de Março de 2002. - O Ministro da Defesa Nacional, Rui Eduardo Ferreira Rodrigues Pena.

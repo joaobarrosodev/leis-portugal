@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -244,7 +246,7 @@ No Director de Serviços de Administração Geral, no Director de Serviços de S
 
 2.4 - 1 A competência para a movimentação referida em 2.1.13
 
-3 - As competências subdelegadas são conferidas ao Director de Serviços de Administração Geral, Carlos Manuel Marques Ferreira, ao Director de Serviços de Saúde, António Augusto Lourenço Confraria Jorge e Silva, à Chefe de Divisão de Apoio Técnico, Maria Margarida Ramos Barata Teixeira Lino e à Chefe de Divisão de Gestão Financeira, Aida Monteiro Alves Pereira, ficando o primeiro autorizado a subdelegar as competências ora subdelegadas.
+3 - As competências subdelegadas são conferidas ao Director de Serviços de Administração Geral, [nome], ao Director de Serviços de Saúde, [nome], à Chefe de Divisão de Apoio Técnico, [nome] e à Chefe de Divisão de Gestão Financeira, [nome], ficando o primeiro autorizado a subdelegar as competências ora subdelegadas.
 
 4 - O presente despacho produz efeitos desde 12 de Março de 2008, ficando por este meio ratificados todos os actos que, no âmbito dos poderes delegados, foram praticados pelos referidos dirigentes.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1101/2009
 
 Por ter saído com inexactidão, no Diário da República n.º 72, 2.ª série de 2009-04-14, p. 15041 o despacho (extracto) n.º 9944/2009:
 
-Onde se lê «para o desempenho de funções na carreira/categoria de Técnico Superior, nível remuneratório 11 - Maria do Rosário Lopes Moura Lino, Célia Fátima Seixas Serrano, Mónica Sofia da Piedade Ferreira, Joaquim José Sousa Lopes Santos e Marta Sofia Veríssimo Carvalheiro Fernandes.» deve ler-se: «para o desempenho de funções na carreira/categoria de Técnico Superior, nível remuneratório 11 - Maria do Rosário Lopes Moura Lino, Célia Fátima Seixas Serrano, Mónica Sofia da Piedade Correia, Joaquim José Sousa Lopes Santos, Marta Sofia Veríssimo Carvalheiro Fernandes E Maria Augusta Oliveira Ferreira.»
+Onde se lê «para o desempenho de funções na carreira/categoria de Técnico Superior, nível remuneratório 11 - [nome], [nome], [nome], [nome].» deve ler-se: «para o desempenho de funções na carreira/categoria de Técnico Superior, nível remuneratório 11 - [nome], [nome], [nome], [nome], [nome].»
 
 (Não carece de fiscalização prévia do Tribunal de Contas)
 

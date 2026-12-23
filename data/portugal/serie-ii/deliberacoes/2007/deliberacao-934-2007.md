@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 934/2007
 
-Por deliberação do conselho directivo da Administração Regional de Saúde do Alentejo de 13 de Abril de 2007, foi autorizada a renovação do contrato de trabalho a termo certo com Elisabete da Conceição Medinas Carrapato Pimentel, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, para exercer funções equiparadas às de assistente administrativa, na sede da Administração Regional de Saúde do Alentejo, com efeitos a 8 de Abril de 2007.
+Por deliberação do conselho directivo da Administração Regional de Saúde do Alentejo de 13 de Abril de 2007, foi autorizada a renovação do contrato de trabalho a termo certo com [nome], pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, para exercer funções equiparadas às de assistente administrativa, na sede da Administração Regional de Saúde do Alentejo, com efeitos a 8 de Abril de 2007.
 
 24 de Abril de 2007. - A Vogal do Conselho Directivo, Maria Conceição Margalha.

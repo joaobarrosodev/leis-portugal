@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:224080838:por
 title: Deliberação n.º 1142/2023
 short_title: null
-summary: Subdelegação de competências na diretora do Serviço de Gestão Hoteleira, Dr.ª Ana Sofia Alexandre Fernandes
+summary: Subdelegação de competências na diretora do Serviço de Gestão Hoteleira, Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Considerando a delegação de competências que o Conselho de Administração ef
 
 Por despacho de subdelegação de competências, datada de 30 de junho de 2023, e por deliberação do Conselho de Administração em reunião havida na mesma data. Subdelego as seguintes competências:
 
-1 - Na Diretora Interina do Serviço de Gestão Hoteleira, Dr.ª Ana Sofia Alexandre Fernandes:
+1 - Na Diretora Interina do Serviço de Gestão Hoteleira, Dr.ª [nome]:
 
 a) Acompanhamento permanente da execução e fiscalização dos contratos da área de intervenção da gestão hoteleira onde o Hospital de Vila Franca de Xira, E. P. E. é parte interveniente como entidade adjudicante, nomeadamente nos contratos referentes às funções de serviço de alimentação, serviço de limpeza, segurança, lavandaria, rouparia e recolha de resíduos e outros cujo objeto esteja diretamente relacionado com as vertentes do Serviço de Gestão Hoteleira;
 

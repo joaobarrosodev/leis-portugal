@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Celebração de contratos de trabalho em funções públicas por tempo indetermi
 
 Em cumprimento do disposto na alínea b) do n.º 1 e no n.º 2 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que foram celebrados contratos de trabalho em funções públicas com os seguintes trabalhadores, todos posicionados na 1.ª posição e 16.º nível remuneratório da Tabela Remuneratória Única, correspondente ao valor de € 1.442,57:
 
-a) Paula Carla Franco Lopes, Técnica Superior, contrato por tempo indeterminado, com início em 01/09/2025;
+a) [nome], Técnica Superior, contrato por tempo indeterminado, com início em 01/09/2025;
 
-b) André Filipe Paixão Mogo Brás, Técnico Superior, contrato por tempo indeterminado, com início em 15/09/2025;
+b) [nome], Técnico Superior, contrato por tempo indeterminado, com início em 15/09/2025;
 
-c) David Gonçalves Gago, Técnico Superior, contrato a termo resolutivo incerto, com início em 15/10/2025;
+c) [nome], Técnico Superior, contrato a termo resolutivo incerto, com início em 15/10/2025;
 
-d) Cristiana Cabrita Barnabé, Técnica Superior, contrato a termo resolutivo incerto, com início em 01/12/2025;
+d) [nome], Técnica Superior, contrato a termo resolutivo incerto, com início em 01/12/2025;
 
-e) Catarina Rodrigues dos Santos, Técnica Superior, contrato a termo resolutivo incerto, com início em 01/12/2025.
+e) [nome], Técnica Superior, contrato a termo resolutivo incerto, com início em 01/12/2025.
 
 26 de janeiro de 2026. - O Primeiro Secretário, Joaquim José Brandão Pires.
 

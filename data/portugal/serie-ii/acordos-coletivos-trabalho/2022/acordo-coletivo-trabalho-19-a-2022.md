@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -391,11 +393,11 @@ Funchal, 1 de outubro de 2021.
 
 Pela Junta de Freguesia da Sé:
 
-Luís Miguel Moura de Sousa, na qualidade de Presidente da Junta de Freguesia da Sé.
+[nome], na qualidade de Presidente da Junta de Freguesia da Sé.
 
 Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos (SINTAP):
 
-Ricardo Jorge Teixeira de Freitas, Leonilde Maria Santos Rodrigues Cassiano - na qualidade de Membros e Mandatários para representarem o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, nos termos das Cláusulas 13.º alínea a) e 62.º n.º 2 dos Estatutos do SINTAP.
+[nome], [nome] - na qualidade de Membros e Mandatários para representarem o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, nos termos das Cláusulas 13.º alínea a) e 62.º n.º 2 dos Estatutos do SINTAP.
 
 Depositado em 29 de outubro de 2021, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 49/2021, a fls. 32 do Livro n.º 3.
 

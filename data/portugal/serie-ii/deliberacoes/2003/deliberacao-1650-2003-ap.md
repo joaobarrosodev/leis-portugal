@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,10 +94,10 @@ validation:
 
 Deliberação n.º 1650/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 1 de Agosto de 2003:
 
-Maria de Fátima da Silva Soares Dionísio - autorizado o contrato de trabalho a termo certo, por urgente conveniência de serviço, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para exercer funções equivalentes à categoria de assistente de pediatria, no Centro de Saúde de Gouveia, com início a 6 de Setembro de 2003, correspondendo-lhe o escalão 1, índice 120. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizado o contrato de trabalho a termo certo, por urgente conveniência de serviço, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para exercer funções equivalentes à categoria de assistente de pediatria, no Centro de Saúde de Gouveia, com início a 6 de Setembro de 2003, correspondendo-lhe o escalão 1, índice 120. (Isento de fiscalização prévia do Tribunal de Contas.)
 
-José Joaquim dos Santos Gonçalves - autorizado o contrato de trabalho a termo certo, por urgente conveniência de serviço, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, [Decreto-Lei n.º 53/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1993-657449), de 11 de Março, para exercer funções equivalentes à categoria de auxiliar de acção médica, no Centro de Saúde de Gouveia, com início a 1 de Setembro de 2003, correspondendo-lhe o escalão 1, índice 139. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizado o contrato de trabalho a termo certo, por urgente conveniência de serviço, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, [Decreto-Lei n.º 53/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1993-657449), de 11 de Março, para exercer funções equivalentes à categoria de auxiliar de acção médica, no Centro de Saúde de Gouveia, com início a 1 de Setembro de 2003, correspondendo-lhe o escalão 1, índice 139. (Isento de fiscalização prévia do Tribunal de Contas.)
 
-Marco Paulo Pina Sequeira - autorizado o contrato de trabalho a termo certo, por urgente conveniência de serviço, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para exercer funções equivalentes à categoria de auxiliar de acção médica, no Centro de Saúde de Gouveia, com início a 1 de Setembro de 2003, correspondendo-lhe o escalão 1, índice 139. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizado o contrato de trabalho a termo certo, por urgente conveniência de serviço, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para exercer funções equivalentes à categoria de auxiliar de acção médica, no Centro de Saúde de Gouveia, com início a 1 de Setembro de 2003, correspondendo-lhe o escalão 1, índice 139. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Novembro de 2003. - A Coordenadora, Maria Emília Coelho de Pina.

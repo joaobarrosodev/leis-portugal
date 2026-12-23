@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Regulamento n.º 1660/2026
 
-José Fernando Faria Gonçalves da Costa, Presidente da Junta de Freguesia de Navió e Vitorino dos Piães, Concelho de Ponte de Lima, torna público que, a Assembleia de Freguesia, na sua sessão extraordinária de 20 de novembro de 2026, aprovou o Regulamento de Incentivo à Natalidade e à Adoção da Freguesia de Navió e Vitorino dos Piães, nos termos da proposta da Junta de Freguesia de 24 de setembro de 2026, que foi submetido a consulta pública de 04 de agosto de 2026 a 15 de setembro de 2026, publicado no Diário da República, 2.ª série, n.º 149, sob o [Aviso n.º 19376/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/19376-2026-1154234887), de 04 de agosto de 2026, em cumprimento com as disposições legais, nomeadamente no artigo 101.º do Código do Procedimento Administrativo, também designado de CPA.
+José Fernando Faria Gonçalves da Costa, Presidente da Junta de Freguesia de [nome], Concelho de Ponte de Lima, torna público que, a Assembleia de Freguesia, na sua sessão extraordinária de 20 de novembro de 2026, aprovou o Regulamento de Incentivo à Natalidade e à Adoção da Freguesia de Navió e Vitorino dos Piães, nos termos da proposta da Junta de Freguesia de 24 de setembro de 2026, que foi submetido a consulta pública de 04 de agosto de 2026 a 15 de setembro de 2026, publicado no Diário da República, 2.ª série, n.º 149, sob o [Aviso n.º 19376/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/19376-2026-1154234887), de 04 de agosto de 2026, em cumprimento com as disposições legais, nomeadamente no artigo 101.º do Código do Procedimento Administrativo, também designado de CPA.
 
 Considerando a normal atividade e finalidade dos serviços da Freguesia de Navió e Vitorino dos Piães, à luz do respetivo enquadramento jurídico, foi elaborado e publicitado o presente Regulamento.
 
@@ -108,15 +110,15 @@ Apesar do trabalho desenvolvido pela Junta de Freguesia na melhoria das condiç�
 
 Perante este cenário, torna-se urgente a adoção de medidas concretas que contribuam de forma positiva para salvaguardar o futuro geracional da população da Freguesia e reforçar a proteção social no seu território.
 
-Neste sentido, a Junta de Freguesia de Navió e Vitorino dos Piães pretende implementar medidas que visem inverter a situação atual e incentivar o aumento da natalidade na Freguesia, no âmbito do programa “Incentivo+ Natalidade”. Entende o órgão executivo que deverá existir uma conjugação entre os subsídios atribuídos pela Junta de Freguesia e a comparticipação na frequência de respostas sociais.
+Neste sentido, a Junta de Freguesia de [nome] pretende implementar medidas que visem inverter a situação atual e incentivar o aumento da natalidade na Freguesia, no âmbito do programa “Incentivo+ Natalidade”. Entende o órgão executivo que deverá existir uma conjugação entre os subsídios atribuídos pela Junta de Freguesia e a comparticipação na frequência de respostas sociais.
 
 A Junta de Freguesia encontra-se fortemente empenhada na construção de uma comunidade mais justa e solidária, bem como na criação de um território socialmente mais atrativo para viver, residir e trabalhar.
 
-Neste contexto, e considerando que as Juntas de Freguesia constituem o nível de poder político mais próximo das famílias, a Junta de Freguesia de Navió e Vitorino dos Piães entendeu ser imprescindível a criação de um incentivo à natalidade e à adoção, a integrar num conjunto de medidas especificamente direcionadas para as famílias, complementares às medidas de âmbito nacional, com o objetivo de contrariar a atual tendência demográfica e os problemas dela decorrentes.
+Neste contexto, e considerando que as Juntas de Freguesia constituem o nível de poder político mais próximo das famílias, a Junta de Freguesia de [nome] entendeu ser imprescindível a criação de um incentivo à natalidade e à adoção, a integrar num conjunto de medidas especificamente direcionadas para as famílias, complementares às medidas de âmbito nacional, com o objetivo de contrariar a atual tendência demográfica e os problemas dela decorrentes.
 
 No que respeita à ponderação dos custos e benefícios da medida projetada, nos termos do disposto no artigo 99.º do Código do Procedimento Administrativo (CPA), e tratando-se de um incentivo à natalidade e à adoção que visa atenuar os efeitos negativos de um grave problema com fortes impactos no desenvolvimento económico e social, considera-se que os benefícios expectáveis da sua implementação superam claramente os custos associados.
 
-Assim, procedeu-se à elaboração do presente regulamento, no uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa e nos termos do disposto na alínea h) do n.º 1 do artigo 16.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, para aprovação pela Assembleia de Freguesia de Navió e Vitorino dos Piães, mediante proposta da Junta de Freguesia de Navió e Vitorino dos Piães.
+Assim, procedeu-se à elaboração do presente regulamento, no uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa e nos termos do disposto na alínea h) do n.º 1 do artigo 16.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, para aprovação pela Assembleia de Freguesia de Navió e Vitorino dos Piães, mediante proposta da Junta de Freguesia de [nome].
 
 Nos termos do artigo 101.º do CPA, na sua redação atual, o projeto inicial do presente regulamento foi submetido a consulta pública no período de 04 de agosto de 2026 a 15 de setembro de 2026, sob o [Aviso n.º 19376/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/19376-2026-1154234887), devidamente publicitado na 2.ª série do Diário da República, com o objetivo de auscultar os stakeholders e recolher os seus contributos, procurando, assim, assegurar que a versão final do diploma se adequasse à realidade e às necessidades dos diversos intervenientes, em estrito cumprimento dos preceitos legais e jurisprudenciais aplicáveis, de âmbito nacional e europeu, por deliberação da Junta de Freguesia, realizada no dia 27 de julho de 2026.
 
@@ -164,7 +166,7 @@ c) Que o requerente do direito ao incentivo não possua quaisquer dívidas para 
 
 ###### Artigo 4.º — Valor do Incentivo
 
-1 - O valor do apoio a atribuir, por parte da Junta de Freguesia de Navió e Vitorino dos Piães, é de 200,00 € (duzentos euros).
+1 - O valor do apoio a atribuir, por parte da Junta de Freguesia de [nome], é de 200,00 € (duzentos euros).
 
 2 - O pagamento do montante previsto no número anterior será efetuado por cheque ou por transferência bancária.
 
@@ -176,7 +178,7 @@ c) Que o requerente do direito ao incentivo não possua quaisquer dívidas para 
 
 ###### Artigo 5.º — Forma de Candidatura
 
-1 - O apoio será requerido ao Presidente da Junta de Freguesia de Navió e Vitorino dos Piães, devendo ser acompanhado os seguintes documentos:
+1 - O apoio será requerido ao Presidente da Junta de Freguesia de [nome], devendo ser acompanhado os seguintes documentos:
 
 a) Formulários, disponíveis para o efeito, devidamente preenchidos, e entregues na secretaria da Junta de Freguesia, ou remetido por correio ou via eletrónica, conforme os modelos presentes nos anexos I, II e III;
 
@@ -222,7 +224,7 @@ A prestação de falsas declarações por parte do requerente, para além de out
 
 2 - A recolha e o tratamento dos dados pessoais serão apenas os estritamente necessários para a tramitação do procedimento de concessão do incentivo à natalidade e à adoção em concreto, no respeito pelas regras da privacidade e proteção de dados pessoais constantes do Regulamento (UE) 679/2016 do Parlamento Europeu e do Conselho, de 27 abril de 2016 (RGPD), bem como da legislação nacional aplicável.
 
-3 - Todos os dados pessoais ao abrigo deste regulamento destinam-se única e exclusivamente a ser utilizados pela Junta de Freguesia de Navió e Vitorino dos Piães, na prossecução da finalidade indicada no número anterior, que tem como fundamento de licitude o interesse público.
+3 - Todos os dados pessoais ao abrigo deste regulamento destinam-se única e exclusivamente a ser utilizados pela Junta de Freguesia de [nome], na prossecução da finalidade indicada no número anterior, que tem como fundamento de licitude o interesse público.
 
 4 - No âmbito de aplicação deste regulamento são objeto de tratamento de dados pessoais, o nome, número de identificação fiscal (NIF), morada, endereço eletrónico, contacto telefónico, número de identificação bancária, certidão de nascimento, e outros documentos que se mostrem necessários para efeitos de aferição da legitimidade, a localização, Freguesia, e os documentos instrutórios específicos necessários para efeitos de análise e decisão do procedimento.
 
@@ -244,12 +246,12 @@ O presente regulamento poderá sofrer, a todo o tempo, e nos termos legais, as a
 
 ###### Artigo 12.º — Dúvidas ou Omissões
 
-Todas as dúvidas ou omissões ao presente regulamento serão resolvidas pela Junta de Freguesia de Navió e Vitorino dos Piães, deliberando esta segundo o interesse público e a conveniência da Freguesia, não havendo direito a recurso por parte dos requerentes.
+Todas as dúvidas ou omissões ao presente regulamento serão resolvidas pela Junta de Freguesia de [nome], deliberando esta segundo o interesse público e a conveniência da Freguesia, não havendo direito a recurso por parte dos requerentes.
 
 ###### Artigo 13.º — Entrada em Vigor e Vigência
 
 O regulamento entra em vigor no dia 1 de janeiro de 2027, mediante a sua publicitação no Diário da República, após a aprovação, pela Assembleia da Freguesia, da proposta apresentada pela Junta de Freguesia.
 
-25 de novembro de 2026. - O Presidente da Junta de Freguesia de Navió e Vitorino dos Piães, José Fernando Faria Gonçalves da Costa.
+25 de novembro de 2026. - O Presidente da Junta de Freguesia de [nome], José Fernando Faria Gonçalves da Costa.
 
 320068810

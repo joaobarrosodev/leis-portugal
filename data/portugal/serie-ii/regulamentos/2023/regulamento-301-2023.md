@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -343,9 +345,9 @@ a) Tripulantes de voo: Flight Crew;
 
 b) Tripulantes de cabine: Cabin Crew;
 
-c) Responsável pelas operações de terra: Personnel Responsible for Processing or Accepting Dangerous Goods Consignments;
+c) Responsável pelas operações de terra: Personnel Responsible for Processing or [nome];
 
-d) Supervisor das operações de transporte aéreo de mercadorias perigosas: Personnel Responsible for Processing or Accepting Dangerous Goods Consignments.
+d) Supervisor das operações de transporte aéreo de mercadorias perigosas: Personnel Responsible for Processing or [nome].
 
 2 - Aos conhecimentos referidos no número anterior é aplicável o disposto no Capítulo 4 do Dangerous Goods Training, constante na última edição efetiva das Instruções Técnicas para o Transporte Seguro de Mercadorias Perigosas por Via Aérea, incluindo os suplementos e adendas, previstas no Documento OACI 9284-AN/905.
 
@@ -357,11 +359,11 @@ Artigo 33.º
 
 1 - Os operadores sem aprovação para realizar operações de transporte aéreo de mercadorias perigosas em aeronaves civis, devem assegurar que o pessoal ao seu serviço possui os seguintes conhecimentos:
 
-a) Tripulantes de voo: Flight Crew Non-Carry Operators;
+a) Tripulantes de voo: [nome];
 
-b) Tripulantes de cabine: Cabin Crew Non-Carry Operators;
+b) Tripulantes de cabine: [nome];
 
-c) Responsável pelas operações de terra: Personnel Responsible for Processing or Accepting Dangerous Goods Consignments.
+c) Responsável pelas operações de terra: Personnel Responsible for Processing or [nome].
 
 2 - Aos conhecimentos referidos no número anterior é aplicável o disposto no Capítulo 4 do Dangerous Goods Training, constante na última edição efetiva das Instruções Técnicas para o Transporte Seguro de Mercadorias Perigosas por Via Aérea, incluindo os suplementos e adendas, previstas no Documento OACI 9284-AN/905.
 
@@ -747,9 +749,9 @@ a) Tripulantes de voo: Flight Crew;
 
 b) Tripulantes de cabine: Cabin Crew;
 
-c) Responsável pelas operações de terra: Personnel Responsible for Processing or Accepting Dangerous Goods Consignments;
+c) Responsável pelas operações de terra: Personnel Responsible for Processing or [nome];
 
-d) Supervisor das operações de transporte aéreo de mercadorias perigosas: Personnel Responsible for Processing or Accepting Dangerous Goods Consignments.
+d) Supervisor das operações de transporte aéreo de mercadorias perigosas: Personnel Responsible for Processing or [nome].
 
 2 - Aos conhecimentos referidos no número anterior é aplicável o disposto no Capítulo 4 do Dangerous Goods Training, constante na última edição efetiva das Instruções Técnicas para o Transporte Seguro de Mercadorias Perigosas por Via Aérea, incluindo os suplementos e adendas, previstas no Documento OACI 9284-AN/905.
 
@@ -759,11 +761,11 @@ d) Supervisor das operações de transporte aéreo de mercadorias perigosas: Per
 
 1 - Os operadores sem aprovação para realizar operações de transporte aéreo de mercadorias perigosas em aeronaves civis, devem assegurar que o pessoal ao seu serviço possui os seguintes conhecimentos:
 
-a) Tripulantes de voo: Flight Crew Non-Carry Operators;
+a) Tripulantes de voo: [nome];
 
-b) Tripulantes de cabine: Cabin Crew Non-Carry Operators;
+b) Tripulantes de cabine: [nome];
 
-c) Responsável pelas operações de terra: Personnel Responsible for Processing or Accepting Dangerous Goods Consignments.
+c) Responsável pelas operações de terra: Personnel Responsible for Processing or [nome].
 
 2 - Aos conhecimentos referidos no número anterior é aplicável o disposto no Capítulo 4 do Dangerous Goods Training, constante na última edição efetiva das Instruções Técnicas para o Transporte Seguro de Mercadorias Perigosas por Via Aérea, incluindo os suplementos e adendas, previstas no Documento OACI 9284-AN/905.
 

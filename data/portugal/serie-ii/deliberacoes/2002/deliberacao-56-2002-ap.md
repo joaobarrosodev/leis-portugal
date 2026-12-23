@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 56/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 22 de Novembro de 2001:
 
-José Luís Santos Cruz, enfermeiro do quadro de pessoal do Hospital de São Pedro Gonçalves Telmo - Peniche - nomeado, precedendo concurso público, enfermeiro da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
+[nome], enfermeiro do quadro de pessoal do Hospital de São Pedro [nome] - Peniche - nomeado, precedendo concurso público, enfermeiro da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
 
 27 de Novembro de 2001. - O Chefe da Repartição de Pessoal, António Martins da Silva.

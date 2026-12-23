@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Considerando que nesta situação a condução da gestão financeira da Escola �
 
 De acordo com o previsto no n.º 3 do artigo 25.º dos Estatutos do Instituto Politécnico de Coimbra e nos artigos 35.º a 41.º do Código do Procedimento Administrativo, e no uso da faculdade prevista no n.º 2 da Deliberação de 21 de maio de 2010 do Conselho Geral do Instituto Politécnico de Coimbra, publicada no Diário da República, 2.ª série, n.º 110, de 8 de junho de 2010, o Conselho de Gestão do Instituto Politécnico de Coimbra delibera:
 
-1 - Delegar no Presidente Interino da ESTGOH, Prof. Jorge Alexandre Caldeira de Almeida, a competência para autorizar a realização e o pagamento de despesas correntes, estritamente necessárias ao funcionamento da Escola, até à tomada de posse do Presidente da Escola.
+1 - Delegar no Presidente Interino da ESTGOH, Prof. [nome], a competência para autorizar a realização e o pagamento de despesas correntes, estritamente necessárias ao funcionamento da Escola, até à tomada de posse do Presidente da Escola.
 
 2 - Ratificar todos os atos que se inscrevam no âmbito desta deliberação e que tenham sido praticados pelo Presidente Interino da ESTGOH até à publicação da mesma no Diário da República.
 

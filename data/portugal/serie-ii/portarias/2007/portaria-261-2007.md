@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2043897:por
 title: Portaria n.º 261/2007
 short_title: null
-summary: Passagem à situação de reserva do TCOR PIL 045035-K, Manuel Inácio Roques Faustino
+summary: Passagem à situação de reserva do TCOR PIL [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,8 +100,8 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de oficiais PIL:
 
-TCOR PIL Q-e 045035-K, Manuel Inácio Roques Faustino, BA 6.
+TCOR PIL Q-e [número], [nome], BA 6.
 
 Conta esta situação desde 19 de Novembro de 2006.
 
-20 de Novembro de 2006. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, O Director, Luís Filipe Montes Palma de Figueiredo, MGEN/PILAV.
+20 de Novembro de 2006. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, O Director, [nome], MGEN/PILAV.

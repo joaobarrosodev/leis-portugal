@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,19 +164,19 @@ d) Entrevista, caso o júri o entenda.
 
 12 - O júri terá a seguinte composição:
 
-Presidente - Doutor José Augusto Alves, professor-coordenador com agregação da Escola Superior de Desporto de Rio Maior.
+Presidente - Doutor [nome], professor-coordenador com agregação da Escola Superior de Desporto de Rio Maior.
 
 Vogais efectivos:
 
-Doutor Vítor Reis, professor auxiliar do Departamento de Desporto da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor auxiliar do Departamento de Desporto da Universidade de Trás-os-Montes e Alto Douro.
 
-Mestre António Manuel da Silva Moreira, professor-adjunto da Escola Superior de Desporto de Rio Maior.
+Mestre [nome], professor-adjunto da Escola Superior de Desporto de Rio Maior.
 
 Vogais suplentes:
 
-Doutora Filomena da Conceição Sousa Soares Calixto, professora-adjunta da Escola Superior de Desporto de Rio Maior.
+Doutora [nome], professora-adjunta da Escola Superior de Desporto de Rio Maior.
 
-Mestre Vítor Manuel Alves Milheiro, professor-adjunto da Escola Superior de Desporto de Rio Maior.
+Mestre [nome], professor-adjunto da Escola Superior de Desporto de Rio Maior.
 
 13 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

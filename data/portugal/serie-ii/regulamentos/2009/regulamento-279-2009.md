@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,6 +146,6 @@ Sem prejuízo no disposto em legislação especial, designadamente no artigo 28.
 
 6 - Pelo que, deverá a Câmara Municipal deliberar propor à Assembleia Municipal a aprovação das alterações ao Regulamento mencionado, nos termos da al. a) do n.º 6 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro.
 
-19 de Junho de 2009. - O Jurista, Alberto Laranjeira.
+19 de Junho de 2009. - O Jurista, [nome].
 
 201974735

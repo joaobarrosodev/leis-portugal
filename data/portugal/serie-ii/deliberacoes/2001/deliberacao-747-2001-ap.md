@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,15 +102,15 @@ validation:
 
 Deliberação n.º 747/2001 - AP. - Por deliberação de 14 de Março de 2001 do conselho de administração, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, conjugado com o n.º 10 do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 
-Dr. José Orlando Canseiro Ferreira, assistente hospitalar de neurologia deste Hospital - promovido a assistente hospitalar graduado de neurologia, do quadro de pessoal do Hospital de Garcia de Orta, mediante avaliação curricular, nos termos da alínea b) do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, com efeitos a partir de 7 de Fevereiro de 2001.
+Dr. [nome], assistente hospitalar de neurologia deste Hospital - promovido a assistente hospitalar graduado de neurologia, do quadro de pessoal do Hospital de Garcia de Orta, mediante avaliação curricular, nos termos da alínea b) do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, com efeitos a partir de 7 de Fevereiro de 2001.
 
-Maria Alcina Veigas Peredo, operadora de sistemas de 2.ª classe deste Hospital - nomeada, precedendo concurso interno de acesso limitado, operadora de sistemas de 1.ª classe, da carreira de operador de sistemas do quadro de pessoal do Hospital de Garcia de Orta, com efeitos a partir da data da publicação no Diário da República.
+[nome], operadora de sistemas de 2.ª classe deste Hospital - nomeada, precedendo concurso interno de acesso limitado, operadora de sistemas de 1.ª classe, da carreira de operador de sistemas do quadro de pessoal do Hospital de Garcia de Orta, com efeitos a partir da data da publicação no Diário da República.
 
-Engenheiro Fernando José Horta Martins, técnico principal deste Hospital - nomeado, precedendo concurso, em comissão de serviço, na categoria de chefe de Divisão de Instalações e Equipamentos, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos a partir de 14 de Março de 2001.
+Engenheiro [nome], técnico principal deste Hospital - nomeado, precedendo concurso, em comissão de serviço, na categoria de chefe de Divisão de Instalações e Equipamentos, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos a partir de 14 de Março de 2001.
 
-Ana Isabel da Graça Henriques, enfermeira graduada deste Hospital - nomeada, precedendo concurso interno geral de acesso, na categoria de enfermeira especialista na área de saúde do idoso e geriátrica (concurso C), do quadro de pessoal do Hospital de Garcia de Orta, com efeitos a partir de 14 de Março de 2001.
+[nome], enfermeira graduada deste Hospital - nomeada, precedendo concurso interno geral de acesso, na categoria de enfermeira especialista na área de saúde do idoso e geriátrica (concurso C), do quadro de pessoal do Hospital de Garcia de Orta, com efeitos a partir de 14 de Março de 2001.
 
-Carlos Lopes Alves Henriques Pina David, enfermeiro graduado deste Hospital - nomeado, precedendo concurso interno geral de acesso, na categoria de enfermeiro especialista na área de saúde mental e psiquiátrica (concurso E), do quadro de pessoal do Hospital de Garcia de Orta, com efeitos a partir de 14 de Março de 2001.
+[nome], enfermeiro graduado deste Hospital - nomeado, precedendo concurso interno geral de acesso, na categoria de enfermeiro especialista na área de saúde mental e psiquiátrica (concurso E), do quadro de pessoal do Hospital de Garcia de Orta, com efeitos a partir de 14 de Março de 2001.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

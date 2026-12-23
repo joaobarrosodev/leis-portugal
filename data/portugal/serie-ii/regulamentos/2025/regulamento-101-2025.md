@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:903948242:por
 title: Regulamento n.º 101/2025
 short_title: null
-summary: Aprova o Regulamento de Funcionamento da Casa de Acolhimento de Emergência ― Paiva Inclui.
+summary: Aprova o Regulamento de Funcionamento da Casa de Acolhimento de Emergência ― [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Regulamento n.º 101/2025
 
-Regulamento de Funcionamento da Casa de Acolhimento de Emergência - Paiva Inclui
+Regulamento de Funcionamento da Casa de Acolhimento de Emergência - [nome]
 
 No Município de Castelo de Paiva, a área social é encarada, como uma aposta estratégica e numa vertente estruturante para a coesão social. A área social com a sua visão integradora e inclusiva, assume uma papel relevante na vida dos cidadãos, na melhoria da sua qualidade de vida e, com este ensejo, pretende-se colocar ao serviço da área social este novo equipamento, casa de acolhimento de emergência, com o que se garantirá uma mais adequada resposta na vertente social ao nível de alojamento de curta duração, que será sempre articulada com as Instituições particulares de segurança social do Concelho, garantindo-se por esta via uma mais profícua gestão das situações decorrentes de emergência social.
 

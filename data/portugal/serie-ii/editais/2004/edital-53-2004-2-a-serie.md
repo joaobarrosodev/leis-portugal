@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,13 +170,13 @@ Presidente - Mestre Paulo Jorge Morais Alexandre, professor-adjunto e presidente
 
 Vogais efectivos:
 
-Licenciado Carlos Alberto da Silva Neves Cabral, professor-adjunto da Escola Superior de Teatro e Cinema.
+Licenciado [nome], professor-adjunto da Escola Superior de Teatro e Cinema.
 
-Doutora Maria Eugénia Miranda Afonso Vasques, professora-coordenadora da Escola Superior de Teatro e Cinema.
+Doutora [nome], professora-coordenadora da Escola Superior de Teatro e Cinema.
 
-Licenciado José Francisco da Silva Beja, professor-adjunto da Escola Superior de Música e das Artes do Espectáculo do Instituto Politécnico do Porto.
+Licenciado [nome], professor-adjunto da Escola Superior de Música e das Artes do Espectáculo do Instituto Politécnico do Porto.
 
-Vogal suplente - Licenciado José Valentim da Silva Lemos, professor-adjunto da Escola Superior de Teatro e Cinema.
+Vogal suplente - Licenciado [nome], professor-adjunto da Escola Superior de Teatro e Cinema.
 
 12 - O presidente do júri será substituído na sua falta ou impedimento pelo 1.º vogal efectivo.
 

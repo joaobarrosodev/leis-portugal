@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,48 +88,48 @@ Deliberação n.º 640/2004 - AP. - Por deliberação do conselho de administra�
 
 Serviços de âmbito sub-regional:
 
-Isabel Conceição Pinto Monteiro Palha - início em 22 de Dezembro de 2003.
+[nome] - início em 22 de Dezembro de 2003.
 
 Centro de Saúde de Baião:
 
-Elisabete Cardoso Monteiro Pereira - início em 8 de Dezembro de 2003.
+[nome] - início em 8 de Dezembro de 2003.
 
-Maria da Graça Gomes - início em 8 de Dezembro de 2003.
+[nome] - início em 8 de Dezembro de 2003.
 
-Sandra Isabel Magalhães Azevedo - início em 8 de Dezembro de 2003.
+[nome] - início em 8 de Dezembro de 2003.
 
 Centro de Saúde de Barão do Corvo:
 
-Fernanda Maria Moura Silva Rocha - início em 15 de Dezembro de 2003.
+[nome] - início em 15 de Dezembro de 2003.
 
 Centro de Saúde da Carvalhosa:
 
-Teresa Rosa Silva Fernandes - início em 29 de Novembro de 2003.
+[nome] - início em 29 de Novembro de 2003.
 
 Centro de Saúde da Foz do Douro:
 
-Marta Sofia Vieira Costa - início em 19 de Dezembro de 2003.
+[nome] - início em 19 de Dezembro de 2003.
 
 Centro de Saúde de Oliveira do Douro:
 
-Angelina Oliveira Dias Pinho - início em 3 de Dezembro de 2003.
+[nome] - início em 3 de Dezembro de 2003.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Leonédia Augusta Santos Niz - início em 17 de Dezembro de 2003.
+[nome] - início em 17 de Dezembro de 2003.
 
 Centro de Saúde de Santo Tirso:
 
-Isabel Maria Vieira Esteves Rodrigues - início em 29 de Dezembro de 2003.
+[nome] - início em 29 de Dezembro de 2003.
 
-Maria Luísa Pereira Silva - início em 29 de Dezembro de 2003.
+[nome] - início em 29 de Dezembro de 2003.
 
 Centro de Saúde de Soares dos Reis:
 
-Beatriz Silva Ferreira Costa - início em 22 de Dezembro de 2003.
+[nome] - início em 22 de Dezembro de 2003.
 
 Centro de Saúde de Valongo:
 
-Laura Maria Silva Barbosa Moreira - início em 29 de Dezembro de 2003.
+[nome] - início em 29 de Dezembro de 2003.
 
 4 de Março de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

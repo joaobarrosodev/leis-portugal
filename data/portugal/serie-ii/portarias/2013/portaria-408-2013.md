@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,121 +101,121 @@ Manda o General Chefe do Estado-Maior do Exército, por portaria de 07 de junho 
 
 Infantaria
 
-TEN GRAD 00766002 Luís Filipe Ricardo Branquinho.
+TEN GRAD [número] [nome].
 
-ALF 06491905 Luís Augusto Ferreira Calado.
+ALF [número] [nome].
 
-ALF 05541206 Pedro Daniel de Barros Gonçalves Meneses.
+ALF [número] [nome].
 
-ALF 09807804 Gonçalo Amaro Bernardo Pereira.
+ALF [número] [nome].
 
-ALF 08676306 Miguel Alexandre das Neves Nunes Gameiro.
+ALF [número] [nome].
 
-ALF 05084403 Luís Miguel da Cunha Medeiros.
+ALF [número] [nome].
 
-ALF 11577805 José Afonso Fontinha André.
+ALF [número] [nome].
 
-ALF 10861604 Marco André Oliveira Lopes.
+ALF [número] [nome].
 
-ALF 12807602 Gabriel António de Sousa Batista.
+ALF [número] [nome].
 
-ALF 15066900 João Salvador das Neves Correia.
+ALF [número] [nome].
 
-ALF 12984805 Cláudio Daniel Torres da Cruz.
+ALF [número] [nome].
 
-ALF 11719805 Cláudio Miguel Henriques Pires.
+ALF [número] [nome].
 
-ALF 11744906 Marco António Ribeiro Caldas Domingues.
+ALF [número] [nome].
 
-ALF 10747105 Amadeu Jorge de Figueiredo Lopes.
+ALF [número] [nome].
 
-ALF 15471605 André Árias Miranda Novais.
+ALF [número] [nome].
 
-ALF 13436705 Joaquim José Correia da Silva Tavares.
+ALF [número] [nome].
 
-ALF 03786205 Tiago de Vilarigues Baião.
+ALF [número] [nome].
 
-ALF 16358404 Mauro André da Fonseca Ferreira.
+ALF [número] [nome].
 
-ALF 02441104 Márcio Filipe dos Santos Pinto.
+ALF [número] [nome].
 
-ALF 05551000 Michael Rodrigues Cabral.
+ALF [número] [nome].
 
-ALF 11803004 Andreia Verónica Martins Freitas.
+ALF [número] [nome].
 
 Artilharia
 
-TEN GRAD 09152800 António José Teixeira Correia.
+TEN GRAD [número] [nome].
 
-ALF 19228005 Jorge Emanuel Alves do Nascimento.
+ALF [número] [nome].
 
-ALF 12974404 Carina Sofia Rodrigues Carvalho.
+ALF [número] [nome].
 
-ALF 18714505 Fábio Samuel Espiguinha Marmelo.
+ALF [número] [nome].
 
-ALF 08763504 Ruben Alexandre Filipe da Silva Branco.
+ALF [número] [nome].
 
-ALF 19958502 Marco Alexandre Santos Leite.
+ALF [número] [nome].
 
-ALF 12036704 Mário Jorge Pinheiro Carrasco.
+ALF [número] [nome].
 
-ALF 03639803 Hugo Miguel Martins Castro.
+ALF [número] [nome].
 
-ALF 18470104 Jaime Augusto Vidigal S. Balão Emerenciano.
+ALF [número] [nome].
 
-ALF 06744304 João Pedro Damas Alves.
+ALF [número] [nome].
 
-ALF 07817404 Helder Manuel Godinho da Silveira Santiago.
+ALF [número] [nome].
 
-ALF 10942806 Gabriel Filipe Sargento dos Santos.
+ALF [número] [nome].
 
-ALF 11288805 Ivo Pinto Teixeira Pires.
+ALF [número] [nome].
 
 Cavalaria
 
-ALF 16934304 Ricardo Manuel Monteiro Vieira.
+ALF [número] [nome].
 
-ALF 05295504 Diogo Miguel Milhanas Rato.
+ALF [número] [nome].
 
-ALF 02234604 João Pedro Marques Salavessa.
+ALF [número] [nome].
 
-ALF 17199306 Marco José Martins da Silva.
+ALF [número] [nome].
 
-ALF 14490003 Tiago Filipe dos Santos Ferreira.
+ALF [número] [nome].
 
-ALF 19674802 José Carlos Rodrigues Alves.
+ALF [número] [nome].
 
-ALF 06996003 André da Rocha Gonçalves.
+ALF [número] [nome].
 
-ALF 10598005 João Pedro Vaz Silva Machado Laureano.
+ALF [número] [nome].
 
-ALF 09465405 Fábio Manuel Quinas da Cruz.
+ALF [número] [nome].
 
-ALF 00943899 Nelson Ismael Moreira Lopes.
+ALF [número] [nome].
 
 Administração militar
 
-TEN GRAD 19471000 Orlando Manuel Correia Lopes.
+TEN GRAD [número] [nome].
 
-TEN GRAD 18106300 João Carlos Batista Ouro.
+TEN GRAD [número] [nome].
 
-ALF 09659304 Tiago Emanuel Roxo Moreno.
+ALF [número] [nome].
 
-ALF 03517806 Miguel Fitas Ferreira.
+ALF [número] [nome].
 
-ALF 07179505 Pedro Daniel Ferreira da Silva.
+ALF [número] [nome].
 
-ALF 10273406 Pedro Filipe Rosa Pires.
+ALF [número] [nome].
 
-ALF 04088305 Sílvia Alejandra Moreira da Torre.
+ALF [número] [nome].
 
-ALF 18214604 Ema Aurora Nobre Monteiro Saraiva Gonçalves.
+ALF [número] [nome].
 
-ALF 14090901 Rui Pedro das Neves Dias.
+ALF [número] [nome].
 
-ALF 04082206 Margarida Ana Maçães da Silva.
+ALF [número] [nome].
 
-ALF 18784605 André Filipe Loureiro Rodrigues.
+ALF [número] [nome].
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de janeiro de 2013, nos termos do disposto na alínea b) do n.º 1 do artigo 175.º do EMFAR, ficando integrados na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

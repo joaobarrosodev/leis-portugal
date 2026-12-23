@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1335-F/2007
 
-Por deliberação do Conselho de Administração de 16 de Maio de 2007, Pedro Miguel Cordeiro de Azevedo, assistente eventual de cardiologia deste Hospital, nomeado definitivamente, precedendo concurso, na categoria de assistente de cardiologia do quadro de pessoal deste Hospital, escalão 1, índice 120, da carreira médica hospitalar, no regime de trabalho de tempo completo, ficando exonerado do lugar que ocupa, com efeitos à data da posse no novo lugar.
+Por deliberação do Conselho de Administração de 16 de Maio de 2007, [nome], assistente eventual de cardiologia deste Hospital, nomeado definitivamente, precedendo concurso, na categoria de assistente de cardiologia do quadro de pessoal deste Hospital, escalão 1, índice 120, da carreira médica hospitalar, no regime de trabalho de tempo completo, ficando exonerado do lugar que ocupa, com efeitos à data da posse no novo lugar.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

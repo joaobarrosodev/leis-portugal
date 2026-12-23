@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:944919832:por
 title: Deliberação (extrato) n.º 1415/2025
 short_title: null
-summary: Conclusão com sucesso do período experimental das técnicas superiores Maria João Alves Rafael e Elisabete Alexandra
-  Pinheiro Alves e do especialista em sistemas e tecnologias da informação Hugo Miguel Quina Benevente.
+summary: Conclusão com sucesso do período experimental das técnicas superiores [nome] e do especialista em sistemas e tecnologias
+  da informação [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação (extrato) n.º 1415/2025
 
-Para efeitos do disposto no n.º 5 do artigo 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e por força do disposto no artigo 45.º, declara-se que, as técnicas superiores, Maria João Alves Rafael, Elisabete Alexandra Pinheiro Alves e o especialista em sistemas e tecnologias da informação Hugo Miguel Quina Benevente, concluíram com sucesso o seu período experimental nas respetivas carreiras/categorias de acordo com o processo de avaliação, elaborado nos termos do disposto no artigo 46.º da referida Lei, conjugado com a cláusula 6.º do Acordo coletivo de trabalho n.º 11/2009 que se encontra arquivado no seu processo individual, sendo o tempo de duração do período experimental contado para efeitos na atual carreira/categoria, de acordo com o n.º 1 do artigo 48, da Lei acima mencionada.
+Para efeitos do disposto no n.º 5 do artigo 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e por força do disposto no artigo 45.º, declara-se que, as técnicas superiores, [nome], [nome] e o especialista em sistemas e tecnologias da informação [nome], concluíram com sucesso o seu período experimental nas respetivas carreiras/categorias de acordo com o processo de avaliação, elaborado nos termos do disposto no artigo 46.º da referida Lei, conjugado com a cláusula 6.º do Acordo coletivo de trabalho n.º 11/2009 que se encontra arquivado no seu processo individual, sendo o tempo de duração do período experimental contado para efeitos na atual carreira/categoria, de acordo com o n.º 1 do artigo 48, da Lei acima mencionada.
 
 4 de novembro de 2025. - A Diretora de Serviços de Recursos Humanos e Logística, Ana Paula Seixas Morais.
 

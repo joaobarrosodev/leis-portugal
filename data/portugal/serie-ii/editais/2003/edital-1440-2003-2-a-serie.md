@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 1440/2003 (2.ª série)
 
-Edital n.º 1440/2003 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático e presidente do Instituto Politécnico do Porto, faz saber, nos termos dos artigos 5.º, 7.º, n.º 1, 15.º, 16.º, n.º 1, 17.º, 20.º, 21.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
+Edital n.º 1440/2003 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico do Porto, faz saber, nos termos dos artigos 5.º, 7.º, n.º 1, 15.º, 16.º, n.º 1, 17.º, 20.º, 21.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
 
 1 - Está aberto, pelo prazo de 30 dias consecutivos, concurso documental para provimento de uma vaga de professor-adjunto do quadro da Escola Superior de Estudos Industriais e de Gestão do Instituto Politécnico do Porto, na área de Matemática, na especialidade de Matemática ou de Métodos Quantitativos, destinada ao ensino dos cursos referidos no n.º 5, alínea c), a que poderão concorrer:
 
@@ -178,4 +180,4 @@ Trabalhos de investigação, técnicos ou didácticos realizados - os elementos 
 
 14 - A apresentação das candidaturas pode ser feita directamente nos serviços centrais do Instituto Politécnico do Porto ou enviadas, por correio registado, para o seguinte endereço: Instituto Politécnico do Porto, concurso/ESEIG/D/04/2003, Rua do Dr. Roberto Frias, 712 4200-465 Porto.
 
-24 de Novembro de 2003. - O Presidente, Luís. J. S. Soares.
+24 de Novembro de 2003. - O Presidente, Luís. [nome].

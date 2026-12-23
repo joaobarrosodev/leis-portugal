@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 847/2002
 
-Deliberação n.º 847/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, relativamente ao pedido formulado pela proprietária e directora técnica da Farmácia Oliveira, sita na Rua das Portas de Mértola, 1-3, freguesia de São Salvador, concelho de Beja, distrito de Beja, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, de transferência para a Rua de 9 de Julho, 1, freguesia de São Salvador, concelho de Beja, distrito de Beja;
+Deliberação n.º 847/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, relativamente ao pedido formulado pela proprietária e directora técnica da Farmácia Oliveira, sita na Rua [morada]-3, freguesia de São Salvador, concelho de Beja, distrito de Beja, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, de transferência para a Rua de 9 de Julho, 1, freguesia de São Salvador, concelho de Beja, distrito de Beja;
 
 Visto o parecer da comissão de avaliação de transferências, consubstanciado na proposta/DOLI/768, de 19 de Fevereiro de 2002; analisada a exposição apresentada pela requerente em sede de audiência prévia e o parecer da comissão de avaliação de transferências, consubstanciado no parecer GJU/225, de 27 de Março de 2002:
 

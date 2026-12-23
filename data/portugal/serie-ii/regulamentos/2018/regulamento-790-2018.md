@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -706,7 +708,7 @@ Início do procedimento regulamentar para a regulamentação da liquidação e c
 
 Consulta pública de 10 de agosto a 22 de setembro de 2017.
 
-Regulamento de Liquidação e Cobrança de Taxas da Freguesia de Ferreirós do Dão, aprovado por unanimidade em reunião de Assembleia de Freguesia de 30 de dezembro de 2017. - A Presidente da Assembleia de Freguesia: Maria Isabel Henriques Martins.
+Regulamento de Liquidação e Cobrança de Taxas da Freguesia de Ferreirós do Dão, aprovado por unanimidade em reunião de Assembleia de Freguesia de 30 de dezembro de 2017. - A Presidente da Assembleia de Freguesia: [nome].
 
 Publique-se.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,12 +87,12 @@ validation:
 
 Manda S. Ex.ª o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 17Out09, nos termos da alínea a) do N.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Alferes a seguir mencionados:
 
-ALF RC NIM 01484098 Natércia Maria Sobral Raposo - UnAp/EME;
+ALF RC NIM [número] [nome] - UnAp/EME;
 
-ALF RC NIM 18586196 Hugo Alexandre de Freitas Belo - Cmd Log;
+ALF RC NIM [número] [nome] - Cmd Log;
 
-ALF RC NIM 04071199 Marco Filipe Fernandes Neto Bento - Cmd Log.
+ALF RC NIM [número] [nome] - Cmd Log.
 
-Ministério da Defesa Nacional, 21 de Dezembro de 2009. - Por subdelegação do Exmo. Major General DARH, após subdelegação do Exmo. Tenente General AGE, por delegação de S. Ex.a o General CEME, o Chefe da Repartição, José António da Fonseca e Sousa, COR INF.
+Ministério da Defesa Nacional, 21 de Dezembro de 2009. - Por subdelegação do Exmo. Major General DARH, após subdelegação do Exmo. Tenente General AGE, por delegação de S. Ex.a o General CEME, o Chefe da Repartição, [nome], COR INF.
 
 203019667

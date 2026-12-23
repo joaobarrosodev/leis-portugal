@@ -4,8 +4,8 @@ id: pt:dre:795565:por
 title: Declaração de Rectificação n.º 1610/2011
 short_title: null
 summary: Rectifica o despacho n.º 14125/2011, publicado no Diário da República, 2.ª série, n.º 201, de 19 de Outubro de 2011
-  - nomeação, em regime de substituição, da licenciada Maria da Conceição Catarina de Jesus Gago como chefe de divisão de
-  Monitorização da ARH do Algarve, I. P.
+  - nomeação, em regime de substituição, da licenciada [nome] como chefe de divisão de Monitorização da ARH do Algarve, I.
+  P.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,19 +91,19 @@ Declaração de rectificação n.º 1610/2011
 
 Para os devidos efeitos se torna pública a presente rectificação referente ao despacho n.º 14125/2011, publicado no Diário da República, 2.ª série, n.º 201, de 19 de Outubro de 2011. Assim, onde se lê:
 
-«[...] a licenciada Maria da Conceição Catarina de Jesus Gago, possui a experiência profissional e reconhecidas aptidões técnicas para exercer o cargo de Chefe da Divisão de Informação e Comunicação da Administração da Região Hidrográfica do Algarve, I. P.»
+«[...] a licenciada [nome], possui a experiência profissional e reconhecidas aptidões técnicas para exercer o cargo de Chefe da Divisão de Informação e Comunicação da Administração da Região Hidrográfica do Algarve, I. P.»
 
 deve ler-se:
 
-«[...] a licenciada Maria da Conceição Catarina de Jesus Gago possui a experiência profissional e reconhecidas aptidões técnicas para exercer o cargo de chefe da Divisão de Monitorização da Administração da Região Hidrográfica do Algarve, I. P.»
+«[...] a licenciada [nome] possui a experiência profissional e reconhecidas aptidões técnicas para exercer o cargo de chefe da Divisão de Monitorização da Administração da Região Hidrográfica do Algarve, I. P.»
 
 e onde se lê:
 
-«[...] nomeio a licenciada Anabela Cabrita das Dores, para exercer em regime de substituição, o cargo de Chefe da Divisão de Informação e Comunicação da Administração da Região Hidrográfica do Algarve, I. P.»
+«[...] nomeio a licenciada [nome], para exercer em regime de substituição, o cargo de Chefe da Divisão de Informação e Comunicação da Administração da Região Hidrográfica do Algarve, I. P.»
 
 deve ler-se:
 
-«[...] nomeio a licenciada Maria da Conceição Catarina de Jesus Gago para exercer, em regime de substituição, o cargo de chefe da Divisão de Monitorização da Administração da Região Hidrográfica do Algarve, I. P.»
+«[...] nomeio a licenciada [nome] para exercer, em regime de substituição, o cargo de chefe da Divisão de Monitorização da Administração da Região Hidrográfica do Algarve, I. P.»
 
 20 de Outubro de 2011. - A Presidente, Valentina Coelho Calixto.
 

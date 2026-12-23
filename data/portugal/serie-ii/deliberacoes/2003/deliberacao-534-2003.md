@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 534/2003. - Por deliberação do conselho de administração deste Centro de 25 de Março de 2003:
 
-Graça Maria Caetano Marques Malva, técnica profissional de 1.ª classe, área funcional de secretária de serviços de saúde, do quadro de pessoal dos Hospitais da Universidade de Coimbra - nomeada, mediante prévia aprovação em concurso, na categoria de técnico de 2.ª classe de anatomia patológica, citológica e tanatológica, escalão 1, índice 110, da carreira de técnico de diagnóstico e terapêutica do quadro deste Centro. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica profissional de 1.ª classe, área funcional de secretária de serviços de saúde, do quadro de pessoal dos Hospitais da Universidade de Coimbra - nomeada, mediante prévia aprovação em concurso, na categoria de técnico de 2.ª classe de anatomia patológica, citológica e tanatológica, escalão 1, índice 110, da carreira de técnico de diagnóstico e terapêutica do quadro deste Centro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 1 de Abril de 2003. - O Administrador Hospitalar, Carlos Gante.

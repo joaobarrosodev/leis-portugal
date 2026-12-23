@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 455/2012
 
-Pertença do cabido lisboeta desde o século xii, a vasta propriedade de Marvila deu origem, no século xv, a diferentes quintas, uma das quais a da Mitra. O atual palácio resulta da ambiciosa empreitada devida ao primeiro cardeal patriarca de Lisboa, D. Tomás de Almeida, que decorreu nas primeiras décadas do século xviii e ficou concluída em 1744. No projeto terão trabalhado arquitetos de renome, como o italiano António Canevari ou o húngaro Carlos Mardel.
+Pertença do cabido lisboeta desde o século xii, a vasta propriedade de Marvila deu origem, no século xv, a diferentes quintas, uma das quais a da Mitra. O atual palácio resulta da ambiciosa empreitada devida ao primeiro cardeal patriarca de Lisboa, [nome], que decorreu nas primeiras décadas do século xviii e ficou concluída em 1744. No projeto terão trabalhado arquitetos de renome, como o italiano [nome] ou o húngaro [nome].
 
 Muito embora o palácio tenha sido objeto de intervenções que alteraram o traçado setecentista, incluindo a destruição da capela de raríssima planta elíptica, com retábulo de influência italiana e suposto risco de Canevari, da qual resta apenas a abóbada de estuques atribuídos a Grossi e os painéis de azulejo conservados no Museu da Cidade, o edifício constitui um importante exemplar de arquitetura palaciana da época e apresenta-se ainda hoje como referência arquitetónica da cidade.
 

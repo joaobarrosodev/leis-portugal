@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,95 +96,95 @@ Manda o Governo, pelo Ministro da Administração Interna, ao abrigo do disposto
 
 Infantaria:
 
-Alferes (961019) Carlos Nuno da Maia Morgado.
+Alferes ([número]) [nome].
 
-Alferes (961021) Paulo Alexandre Severino José.
+Alferes ([número]) [nome].
 
-Alferes (950904) Vítor Hugo Machado Lima.
+Alferes ([número]) [nome].
 
-Alferes (961042) Hélder Manuel da Silva Costa Barros.
+Alferes ([número]) [nome].
 
-Alferes (950896) Paulo Jorge André Serra.
+Alferes ([número]) [nome].
 
-Alferes (961032) Pedro Daniel Macedo Fernandes.
+Alferes ([número]) [nome].
 
-Alferes grad. ten. (961036) Pedro Miguel Maltez Duarte da Graça.
+Alferes grad. ten. ([número]) [nome].
 
-Alferes (961037) Adriano Rodrigues Fernandes Resende.
+Alferes ([número]) [nome].
 
-Alferes (961024) Marco António Ferreira da Cruz.
+Alferes ([número]) [nome].
 
-Alferes (950889) João Fernando Clara da Fonseca.
+Alferes ([número]) [nome].
 
-Alferes (940181) Fernando Estaca Dias Cosme.
+Alferes ([número]) [nome].
 
-Alferes (950890) João Fernando de Sousa Caleiras.
+Alferes ([número]) [nome].
 
-Alferes (961033) João Rafael Lavado Eufrázio.
+Alferes ([número]) [nome].
 
-Alferes grad. subten. (950900) Miguel António Gomes Araújo.
+Alferes grad. subten. ([número]) [nome].
 
-Alferes (961038) Filipe da Silva Martins.
+Alferes ([número]) [nome].
 
-Alferes (961022) José Joaquim Machado.
+Alferes ([número]) [nome].
 
-Alferes (961017) Pedro Alexandre Ferreira Fialho.
+Alferes ([número]) [nome].
 
-Alferes (950899) Miguel Ângelo Cunha Santa Cruz Rodrigues.
+Alferes ([número]) [nome].
 
-Alferes (961047) Felisberto António Português Contente.
+Alferes ([número]) [nome].
 
-Alferes grad. ten. (950908) Luís Miguel Dias Fortunato Barreto.
+Alferes grad. ten. ([número]) [nome].
 
-Alferes (950893) Luís Manuel Paulico Serra Patrício.
+Alferes ([número]) [nome].
 
-Alferes grad. ten. (950885) Diamantino Manuel Ramos Fernandes.
+Alferes grad. ten. ([número]) [nome].
 
-Alferes (950882) Nuno Alexandre Carocha Gonçalves.
+Alferes ([número]) [nome].
 
-Alferes (961018) Marco Paulo Cura Marques.
+Alferes ([número]) [nome].
 
-Alferes (961043) Paulo Alexandre Silva Azevedo.
+Alferes ([número]) [nome].
 
-Alferes (961030) Ricardo Jorge Aires Fernandes.
+Alferes ([número]) [nome].
 
 Cavalaria:
 
-Alferes grad. ten. (961025) Pedro Miguel Rico Ramalho.
+Alferes grad. ten. ([número]) [nome].
 
-Alferes (950901) Luís Miguel Gomes Ferreira.
+Alferes ([número]) [nome].
 
-Alferes (961027) André Alexandre Dinis Cabral Costa.
+Alferes ([número]) [nome].
 
-Alferes grad. ten. (961039) José Carlos Almeida Ferreira.
+Alferes grad. ten. ([número]) [nome].
 
-Alferes (950880) João Paulo dos Santos Martinho.
+Alferes ([número]) [nome].
 
-Alferes (961020) Marcelo Filipe Ferreira Lourenço Pessoa.
+Alferes ([número]) [nome].
 
-Alferes (961031) Feliciano José Pinto Amaral.
+Alferes ([número]) [nome].
 
-Alferes (961016) Pedro Miguel Pinto Reis.
+Alferes ([número]) [nome].
 
 Serviço de administração militar:
 
-Alferes (961023) Carlos Manuel Rodrigues Coelho.
+Alferes ([número]) [nome].
 
-Alferes (961029) João Carvalho Figueiredo.
+Alferes ([número]) [nome].
 
-Alferes (901040) Luís Filipe de Carvalho Paiva Cordeiro Dias.
+Alferes ([número]) [nome].
 
 Quadro de pessoal e secretariado:
 
-Alferes (846204) António José Esteves Ribeiro.
+Alferes ([número]) [nome].
 
-Alferes (880009) Francisco Augusto Cordeiro.
+Alferes ([número]) [nome].
 
-Alferes (836393) João Inácio Cabral Eusébio.
+Alferes ([número]) [nome].
 
-Alferes (870200) Mário Fernando Marques Morais.
+Alferes ([número]) [nome].
 
-Alferes (870196) António Pinho de Almeida.
+Alferes ([número]) [nome].
 
 2 - Os oficiais acima referidos contam a antiguidade relativa ao posto de tenente e têm direito a perceber os vencimentos inerentes àquele posto desde 1 de Outubro de 2002, em conformidade com o disposto na alínea a) do n.º 1 do artigo 125.º e no n.º 2 do artigo 133.º, ambos do mencionado Estatuto dos Militares da Guarda Nacional Republicana.
 

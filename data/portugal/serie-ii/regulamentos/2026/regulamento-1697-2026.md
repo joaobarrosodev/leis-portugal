@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -224,7 +226,7 @@ d) Os hóspedes cuja estada seja motivada por qualquer ato médico, designadamen
 
 e) Os profissionais de saúde cuja deslocação e estada se deva exclusivamente ao exercício de funções médicas contratualizadas pelo Serviço de Saúde da Região Autónoma da Madeira, EPERAM (SESARAM, EPERAM), mediante a apresentação de documento comprovativo emitido por esta entidade;
 
-f) Os hóspedes cuja estada seja motivada por impedimento em viajar devido a condições meteorológicas adversas, constrangimentos operacionais do voo ou encerramento do Aeroporto Internacional da Madeira - Cristiano Ronaldo, mediante apresentação de documento idóneo emitido pela companhia aérea ou pela entidade gestora do aeroporto;
+f) Os hóspedes cuja estada seja motivada por impedimento em viajar devido a condições meteorológicas adversas, constrangimentos operacionais do voo ou encerramento do Aeroporto Internacional da Madeira - [nome], mediante apresentação de documento idóneo emitido pela companhia aérea ou pela entidade gestora do aeroporto;
 
 g) Os hóspedes dos Centros de Juventude da Região Autónoma da Madeira.
 
@@ -660,7 +662,7 @@ Proporcionalidade das duas modalidades por unidade-noite equivalente (UNE)
 | Componente de desincentivo por UNE | 2,53 € | 4,62 € |
 | Taxa por UNE | 4,00 € | 6,06 € |
 
-O custo do serviço por unidade de permanência é praticamente idêntico nas duas modalidades (1,47 € na dormida e 1,44 € na via marítima), o que confirma a coerência da imputação pelo método UNE. Na mesma unidade de permanência, a componente de desincentivo da Taxa de Chegada por Via Marítima (4,62 €) é cerca de 1,8 vezes a da Taxa de Dormida (2,53 €) e a taxa por UNE (6,06 €) é cerca de 1,5 vezes a da dormida (4,00 €). O valor de 2,00 € por passageiro reflete, deste modo, a pressão concentrada das escalas de cruzeiro sem exceder a medida que a curta permanência em terra justifica, e mantém o valor em vigor desde 1 de janeiro de 2025. O Funchal mantém-se, ainda assim, abaixo de referências internacionais como Amesterdão, que cobra 15,00 € por passageiro de cruzeiro em trânsito (Day Tourist Tax, 2026), e Veneza, que aplica um Contributo di Accesso de 5 a 10 € aos visitantes do dia.
+O custo do serviço por unidade de permanência é praticamente idêntico nas duas modalidades (1,47 € na dormida e 1,44 € na via marítima), o que confirma a coerência da imputação pelo método UNE. Na mesma unidade de permanência, a componente de desincentivo da Taxa de Chegada por Via Marítima (4,62 €) é cerca de 1,8 vezes a da Taxa de Dormida (2,53 €) e a taxa por UNE (6,06 €) é cerca de 1,5 vezes a da dormida (4,00 €). O valor de 2,00 € por passageiro reflete, deste modo, a pressão concentrada das escalas de cruzeiro sem exceder a medida que a curta permanência em terra justifica, e mantém o valor em vigor desde 1 de janeiro de 2025. O Funchal mantém-se, ainda assim, abaixo de referências internacionais como Amesterdão, que cobra 15,00 € por passageiro de cruzeiro em trânsito ([nome], 2026), e Veneza, que aplica um Contributo di Accesso de 5 a 10 € aos visitantes do dia.
 
 Importa assinalar que o valor de 4,00 € por dormida se mantém alinhado com as principais cidades portuguesas (Lisboa, Cascais) e abaixo de importantes destinos europeus (Barcelona, Amesterdão), refletindo o estatuto do Funchal como destino turístico de relevância internacional, e simultaneamente respondendo aos desafios de sustentabilidade próprios de uma ilha com limites físicos e ecossistemas frágeis.
 
@@ -765,7 +767,7 @@ e) Os profissionais de saúde cuja deslocação e estada se deva exclusivamente 
 
 Intimamente ligada às razões da não incidência prevista na alínea anterior, aqui visa-se desonerar o profissional médico que se desloca ao concelho do Funchal por razões puramente profissionais, devidamente comprovadas pela entidade que tem a seu cargo a gestão do sistema regional de saúde da Região Autónoma da Madeira;
 
-f) Os hóspedes cuja estadia seja motivada por impedimento em viajar devido a condições meteorológicas adversas, constrangimentos operacionais do voo ou encerramento do Aeroporto Internacional da Madeira - Cristiano Ronaldo, mediante apresentação de documento idóneo emitido pela companhia aérea ou pela entidade gestora do aeroporto:
+f) Os hóspedes cuja estadia seja motivada por impedimento em viajar devido a condições meteorológicas adversas, constrangimentos operacionais do voo ou encerramento do Aeroporto Internacional da Madeira - [nome], mediante apresentação de documento idóneo emitido pela companhia aérea ou pela entidade gestora do aeroporto:
 
 A razão que preside a este motivo de não incidência está intimamente associada aos casos de força maior que se reconduzem a eventos imprevisíveis ou irresistíveis, cujos efeitos estão totalmente fora do controlo dos hóspedes;
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:56725457:por
 title: Deliberação (extrato) n.º 1755/2014
 short_title: null
-summary: Renovação da comissão de serviço como vogal do conselho consultivo da PGR da Prof.ª Doutora Alexandra Ludomila Ribeiro
-  Fernandes Leitão
+summary: Renovação da comissão de serviço como vogal do conselho consultivo da PGR da Prof.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +90,7 @@ validation:
 
 Por deliberação do Conselho Superior do Ministério Público, de 15 de julho de 2014, é renovada, por mais três anos, a comissão de serviço que vem exercendo a seguinte magistrada:
 
-Professora Doutora Alexandra Ludomila Ribeiro Fernandes Leitão, como Vogal do Conselho Consultivo da Procuradoria-Geral da República, com efeitos a partir de 15 de setembro de 2014. (Isento de fiscalização prévia do Tribunal de Contas.)
+Professora [nome], como Vogal do Conselho Consultivo da Procuradoria-Geral da República, com efeitos a partir de 15 de setembro de 2014. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de setembro de 2014. - O Secretário da Procuradoria-Geral da República, Carlos Adérito da Silva Teixeira.
 

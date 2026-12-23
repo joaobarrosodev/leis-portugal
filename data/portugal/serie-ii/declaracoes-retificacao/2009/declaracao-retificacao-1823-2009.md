@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,31 +94,31 @@ Torna-se então público que, a composição do Júri referente aos procedimento
 
 Referência A
 
-Presidente - Dr. Armando Manuel Barge Bouçon Ribeiro, Técnico Superior; Vogais Efectivos - Dr.ª. Idalina Maria Silva e Sousa, Chefe da Divisão de Acção Cultural e Dr. João Eduardo Silva Cavacas, Técnico Superior; Vogais suplentes: - Dr.ª Maria Beatriz Soeiro Matos Fernandes, Técnica Superior e Dr. Alexandre Tomás Silva Carneiro Nunes de Sousa, Chefe da Divisão de Qualificação de Recursos Humanos; Vogal substituto do Presidente: - O Primeiro Vogal efectivo.
+Presidente - Dr. [nome], Técnico Superior; Vogais Efectivos - Dr.ª. [nome], Chefe da Divisão de Acção Cultural e Dr. [nome], Técnico Superior; Vogais suplentes: - Dr.ª [nome], Técnica Superior e Dr. [nome], Chefe da Divisão de Qualificação de Recursos Humanos; Vogal substituto do Presidente: - O Primeiro Vogal efectivo.
 
 Referência B
 
-Presidente - Eng.º. Álvaro António das Neves Duarte, Chefe da Divisão de Obras Municipais; Vogais Efectivos - Eng.º. Joaquim Alexandre G. Cardoso Moreira de Sá, Chefe da Divisão de Higiene Pública e Dr. Alexandre Tomás Silva Carneiro Nunes de Sousa, Chefe da Divisão de Qualificação de Recursos Humanos; Vogais suplentes: - Eng.º António Manuel Pereira Alves, Chefe da Divisão de Trânsito e Serviços Instrumentais e Dr. João Eduardo Silva Cavacas, Técnico Superior; Vogal substituto do Presidente: - O Primeiro Vogal efectivo.
+Presidente - Eng.º. [nome], Chefe da Divisão de Obras Municipais; Vogais Efectivos - Eng.º. [nome], Chefe da Divisão de Higiene Pública e Dr. [nome], Chefe da Divisão de Qualificação de Recursos Humanos; Vogais suplentes: - Eng.º [nome], Chefe da Divisão de Trânsito e Serviços Instrumentais e Dr. [nome], Técnico Superior; Vogal substituto do Presidente: - O Primeiro Vogal efectivo.
 
 Referências C e E
 
-Presidente - Eng.ª. Maria de Fátima Gonçalves Milheiro Azevedo, Directora do Departamento de Ordenamento e Ambiente; Vogais Efectivos - Eng.º Nuno Alexandre Ribeiro Lança Coelho, Técnico superior e Dr. João Eduardo Silva Cavacas, Técnico Superior; Vogais suplentes: - Eng.º Herlânder Belmiro Torres Fardilha, Técnico superior e Dr. Alexandre Tomás Silva Carneiro Nunes de Sousa, Chefe da Divisão de Qualificação de Recursos Humanos; Vogal substituto do Presidente: - O Primeiro Vogal efectivo.
+Presidente - Eng.ª. [nome], Directora do Departamento de Ordenamento e Ambiente; Vogais Efectivos - Eng.º [nome], Técnico superior e Dr. [nome], Técnico Superior; Vogais suplentes: - Eng.º [nome], Técnico superior e Dr. [nome], Chefe da Divisão de Qualificação de Recursos Humanos; Vogal substituto do Presidente: - O Primeiro Vogal efectivo.
 
 Referência D
 
-Presidente - Dr. Jorge Fernando Mota Dias Salvador, Técnico Superior; Vogais Efectivos - Dr. Armando Manuel Barge Bouçon Ribeiro, Técnico Superior e Dr. Alexandre Tomás Silva Carneiro Nunes de Sousa, Chefe da Divisão de Qualificação de Recursos Humanos; Vogais suplentes: - Dr. Abel Alexandre Peixoto Casal Ribeiro, Técnico Superior e Dr. João Eduardo Silva Cavacas, Técnico Superior; Vogal substituto do Presidente: - O Primeiro Vogal efectivo.
+Presidente - Dr. [nome], Técnico Superior; Vogais Efectivos - Dr. [nome], Técnico Superior e Dr. [nome], Chefe da Divisão de Qualificação de Recursos Humanos; Vogais suplentes: - Dr. [nome], Técnico Superior e Dr. [nome], Técnico Superior; Vogal substituto do Presidente: - O Primeiro Vogal efectivo.
 
 Referência F
 
-Presidente - Dr.ª. Maria João Duarte Rodrigues, Directora do Departamento de Gestão de Recursos; Vogais Efectivos - Dr.ª. Susana Maria Correia Silva Lopes, Técnica Superior e Dr. Alexandre Tomás Silva Carneiro Nunes de Sousa, Chefe da Divisão de Qualificação de Recursos Humanos; Vogais suplentes: - Dr.ª. Maria Cristina Ramos Ferreira, Técnica Superior e Dr. João Eduardo Silva Cavacas, Técnico Superior; Vogal substituto do Presidente: - O Primeiro Vogal efectivo.
+Presidente - Dr.ª. [nome], Directora do Departamento de Gestão de Recursos; Vogais Efectivos - Dr.ª. [nome], Técnica Superior e Dr. [nome], Chefe da Divisão de Qualificação de Recursos Humanos; Vogais suplentes: - Dr.ª. [nome], Técnica Superior e Dr. [nome], Técnico Superior; Vogal substituto do Presidente: - O Primeiro Vogal efectivo.
 
 Referência G e H
 
-Presidente - Dr. João Fernando Viale Moutinho, Director do Departamento de Desenvolvimento Local; Vogais Efectivos - Dr. Alexandre Tomás Silva Carneiro Nunes de Sousa, Chefe da Divisão de Qualificação de Recursos Humanos e Dr. José Carvalho da Fonseca, Director do Departamento de Dinamização Sócio-Cultural; Vogais suplentes: - Dr. João Eduardo Silva Cavacas, Técnico Superior e Dr.ª Paula Alexandra Pires Oliveira Ferreira, Técnica Superior; Vogal substituto do Presidente: - O Primeiro Vogal efectivo.
+Presidente - Dr. [nome], Director do Departamento de Desenvolvimento Local; Vogais Efectivos - Dr. [nome], Chefe da Divisão de Qualificação de Recursos Humanos e Dr. [nome], Director do Departamento de Dinamização Sócio-Cultural; Vogais suplentes: - Dr. [nome], Técnico Superior e Dr.ª [nome], Técnica Superior; Vogal substituto do Presidente: - O Primeiro Vogal efectivo.
 
 Referência I
 
-Presidente - Dr. João Fernando Viale Moutinho, Director do Departamento de Desenvolvimento Local; Vogais Efectivos - Dr. Alexandre Tomás Silva Carneiro Nunes de Sousa, Chefe da Divisão de Qualificação de Recursos Humanos e Sr. Virgílio Soares Ferreira Pinto, Assistente Operacional; Vogais suplentes: - Dr. João Eduardo Silva Cavacas, Técnico Superior e Sr. Eduardo Rodrigues Cunha, Assistente Operacional; Vogal substituto do Presidente: - O Primeiro Vogal efectivo.
+Presidente - Dr. [nome], Director do Departamento de Desenvolvimento Local; Vogais Efectivos - Dr. [nome], Chefe da Divisão de Qualificação de Recursos Humanos e Sr. [nome], Assistente Operacional; Vogais suplentes: - Dr. [nome], Técnico Superior e Sr. [nome], Assistente Operacional; Vogal substituto do Presidente: - O Primeiro Vogal efectivo.
 
 24 de Junho de 2009. - O Vice-Presidente da Câmara, Rolando Nunes de Sousa.
 

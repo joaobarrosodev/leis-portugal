@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -396,7 +398,7 @@ Divulgação do Acordo
 
 Os SATA da PGR obrigam-se a publicitar e manter permanentemente disponível o presente Acordo.
 
-11 de Abril de 2012. - Pela entidade empregadora pública: O Secretário de Estado da Administração Pública, Hélder Manuel Sebastião Rosalino. - A Vice-Procuradora-Geral da República, Isabel Francisca Repsina Aleluia São Marcos. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes. - Pelas Associações Sindicais: Pela Federação Nacional dos Sindicatos da Função Pública, Paulo José Vieira da Cunha Taborda e Luís Pedro Correia Pesca.
+11 de Abril de 2012. - Pela entidade empregadora pública: O Secretário de Estado da Administração Pública, Hélder Manuel Sebastião Rosalino. - A Vice-Procuradora-Geral da República, Isabel Francisca Repsina Aleluia São Marcos. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes. - Pelas Associações Sindicais: Pela Federação Nacional dos Sindicatos da Função Pública, [nome].
 
 ## ANEXO I — (a que se refere a cláusula 3.ª)
 

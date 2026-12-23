@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Por ter saído com inexactidão a deliberação (extracto) n.º 3017/2009, publi
 
 Candidatos aprovados:
 
-1.º Maria do Céu Souto Pedro Correia - 17,60 valores.
+1.º [nome] - 17,60 valores.
 
-2.º Cristina Maria Pires Fernandes - 16,90 valores.
+2.º [nome] - 16,90 valores.
 
-3.º Pedro António Fernandes - 16,60 valores.
+3.º [nome] - 16,60 valores.
 
-4.º Sónia Cristina Cordeiro Felgueiras - 16,50 valores.
+4.º [nome] - 16,50 valores.
 
 Da homologação cabe recurso, nos termos previstos no artigo 39.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro.»
 

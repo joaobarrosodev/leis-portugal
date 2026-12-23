@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1515143:por
 title: Portaria n.º 659/2010
 short_title: null
-summary: Passagem à situação de reforma do COR TPAA RES-QPfe 016496-J, Carlos Alberto Tavares Soares da Silva
+summary: Passagem à situação de reforma do COR TPAA RES-QPfe [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,12 +92,12 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de Oficiais TPAA
 
-CORTPAA RES-QPfe016496-J, Carlos Alberto Tavares Soares da Silva - MOB
+CORTPAA RES-QPfe016496-J, [nome] - MOB
 
 Conta esta situação desde 08AGO2010.
 
 Transita para o ARQC desde a mesma data.
 
-Ministério da Defesa Nacional, 30 de Agosto de 2010. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Valdemar Oliveira Cabral, MGEN/PILAV.
+Ministério da Defesa Nacional, 30 de Agosto de 2010. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.
 
 203657356

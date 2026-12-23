@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 5/2005 (2.ª série) - AP
 
-Declaração n.º 5/2005 (2.ª série) - AP. - Extracto de deliberação da Assembleia Municipal de Santiago do Cacém de 22 de Dezembro de 2004. - Para os efeitos do n.º 1 do artigo 17.º do Código das Expropriações torna-se público que a Assembleia Municipal de Santiago do Cacém, por deliberação de 22 de Dezembro de 2004, declarou, a requerimento da Câmara Municipal de Santiago do Cacém, nos termos dos artigos 12.º e 13.º, n.º 2 do artigo 14.º e artigo 15.º, todos do Código das Expropriações, a utilidade pública urgente de uma parcela de terreno com área de 286 m2, a destacar do prédio misto denominado "Quinta do Pomarinho", confrontando a norte e poente com o Pomarinho de Cima, a sul com o Barranco e a nascente com a Estrada do Fidalgo, situado na freguesia e município de Santiago do Cacém, descrito na Conservatória do Registo Predial de Santiago do Cacém sob o n.º 01183/090392, inscrito na matriz predial rústica sob o artigo 145.º, Secção L (parte), e a parte urbana sob o artigo 1239.º, propriedade de Ada Gamito Magalhães de Campos, viúva, Luís Guilherme Gamito Magalhães de Campos, solteiro, maior, João Nuno Gamito Magalhães de Campos, solteiro, maior, Noémia Magalhães Gamito Carrilho e Fausto José Carrilho, casados no regime da comunhão geral de bens, Maria Antonieta Gamito Magalhães Calado e Jorge Francisco Barroso Calado, casados no regime da comunhão geral de bens, Joaquim Matos Gamito, casado com Antónia Florinda Fortio de Matos Gamito no regime de comunhão de bens adquiridos, e Alexandre Miguel Abrantes de Freitas Aguieira Caetano, solteiro, maior.
+Declaração n.º 5/2005 (2.ª série) - AP. - Extracto de deliberação da Assembleia Municipal de Santiago do Cacém de 22 de Dezembro de 2004. - Para os efeitos do n.º 1 do artigo 17.º do Código das Expropriações torna-se público que a Assembleia Municipal de Santiago do Cacém, por deliberação de 22 de Dezembro de 2004, declarou, a requerimento da Câmara Municipal de Santiago do Cacém, nos termos dos artigos 12.º e 13.º, n.º 2 do artigo 14.º e artigo 15.º, todos do Código das Expropriações, a utilidade pública urgente de uma parcela de terreno com área de 286 m2, a destacar do prédio misto denominado "Quinta do Pomarinho", confrontando a norte e poente com o Pomarinho de Cima, a sul com o Barranco e a nascente com a Estrada do Fidalgo, situado na freguesia e município de Santiago do Cacém, descrito na Conservatória do Registo Predial de Santiago do Cacém sob o n.º [número], inscrito na matriz predial rústica sob o artigo [número].º, Secção L (parte), e a parte urbana sob o artigo 1239.º, propriedade de [nome], viúva, [nome], solteiro, maior, [nome], solteiro, maior, [nome], casados no regime da comunhão geral de bens, [nome], casados no regime da comunhão geral de bens, [nome], casado com [nome] no regime de comunhão de bens adquiridos, e [nome], solteiro, maior.
 
 A aludida parcela de terreno destina-se à construção de um arruamento municipal que assegura o acesso às futuras piscinas municipais, dando cumprimento ao plano de urbanização da cidade de Santiago do Cacém.
 

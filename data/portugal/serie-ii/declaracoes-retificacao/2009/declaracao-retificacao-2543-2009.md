@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,18 +90,18 @@ validation:
 
 Por ter havido lapso na publicação inserta no Diário da República, 2.ª série, n.º 167 de 28 de Agosto de 2009, deliberação n.º 2487/2009, referente ao concurso de técnico de 1.ª classe de dietética, rectifica-se que onde se lê:
 
-«Maria de Lurdes Andrade Novais, do mapa de pessoal deste Hospital, a que corresponde a remuneração entre os níveis 13 e 14 da tabela remuneratória única da Administração Pública, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 1 de Dezembro.»
+«[nome], do mapa de pessoal deste Hospital, a que corresponde a remuneração entre os níveis 13 e 14 da tabela remuneratória única da Administração Pública, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 1 de Dezembro.»
 
 deve ler-se:
 
-«1.º Maria de Lurdes Andrade Novais;
+«1.º [nome];
 
-2.º Marisa Alexandra Gaspar Costa;
+2.º [nome];
 
 do mapa de pessoal deste Hospital, a que corresponde a remuneração entre os níveis 13 e 14 da tabela remuneratória única da Administração Pública, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 1 de Dezembro.
 
 A presente deliberação produz efeitos à data de 28/08/2009.»
 
-7 de Outubro de 2009. - A Técnica Superior, Fernanda Maria Ferreira.
+7 de Outubro de 2009. - A Técnica Superior, [nome].
 
 202402381

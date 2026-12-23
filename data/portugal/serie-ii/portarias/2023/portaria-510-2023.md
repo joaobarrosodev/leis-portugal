@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:222110742:por
 title: Portaria n.º 510/2023
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 2.ª classe, ao técnico superior Rodrigo Cerqueira Robalo Grilo
+summary: Louva e concede a Medalha da Defesa Nacional, 2.ª classe, ao técnico superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 510/2023
 
-Louvo, por proposta do diretor-geral de Política de Defesa Nacional, o técnico superior Rodrigo Cerqueira Robalo Grilo pela forma altamente competente e dedicada como tem vindo a desempenhar as funções que lhe foram acometidas na Direção de Serviços de Planeamento Estratégico de Defesa da Direção-Geral de Política de Defesa Nacional (DGPDN), ao longo dos últimos três anos.
+Louvo, por proposta do diretor-geral de Política de Defesa Nacional, o técnico superior [nome] pela forma altamente competente e dedicada como tem vindo a desempenhar as funções que lhe foram acometidas na Direção de Serviços de Planeamento Estratégico de Defesa da Direção-Geral de Política de Defesa Nacional (DGPDN), ao longo dos últimos três anos.
 
 Como elemento primariamente responsável pelas áreas da Ciberdefesa e Resiliência, tem sabido responder às mais diversas solicitações com elevada competência, mostrando inequívoco profissionalismo e profundo conhecimento. Sendo de destacar a elaboração de diversos apontamentos em áreas como as alterações climáticas, segurança das infraestruturas críticas, segurança humana, entre outras, que contribuíram de forma efetiva para a definição da política de defesa nacional nas matérias em apreço.
 
@@ -94,11 +96,11 @@ De referir ainda as atividades desenvolvidas em estreita coordenação com o Est
 
 Adicionalmente, colabora nas matérias de gestão de crises integrando a Célula de Resposta Nacional em diversos exercícios que se desenvolveram sob a égide da União Europeia (e.g. EU Integrated Resolve 2022) e da OTAN (e.g. Crisis Management Exercise 2023). Neste âmbito, importa mencionar que, desde a eclosão do conflito na Ucrânia, tem acompanhado esta matéria, desenvolvendo diversas tarefas de apoio à tomada de decisão do Ministério da Defesa Nacional.
 
-Reconhecem-se, ainda, ao técnico superior Rodrigo Cerqueira Robalo Grilo relevantes qualidades pessoais, de trato e sã amizade, sentido de lealdade e correção, sendo de realçar o rigor sempre evidenciado na realização das tarefas que lhe são cometidas, o que lhe tem granjeado estima e respeito dos colegas e superiores hierárquicos.
+Reconhecem-se, ainda, ao técnico superior [nome] relevantes qualidades pessoais, de trato e sã amizade, sentido de lealdade e correção, sendo de realçar o rigor sempre evidenciado na realização das tarefas que lhe são cometidas, o que lhe tem granjeado estima e respeito dos colegas e superiores hierárquicos.
 
-Pelas suas virtudes profissionais, constante afirmação de elevados dotes de caráter e extraordinário desempenho, considero de toda a justiça dar público testemunho da forma como o técnico superior Rodrigo Cerqueira Robalo Grilo tem vindo a desempenhar as suas funções na DGPDN, pautando a sua ação por um vincado sentido de serviço público, e contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas suas virtudes profissionais, constante afirmação de elevados dotes de caráter e extraordinário desempenho, considero de toda a justiça dar público testemunho da forma como o técnico superior [nome] tem vindo a desempenhar as suas funções na DGPDN, pautando a sua ação por um vincado sentido de serviço público, e contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 2.ª classe, ao técnico superior Rodrigo Cerqueira Robalo Grilo.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 2.ª classe, ao técnico superior [nome].
 
 21 de setembro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

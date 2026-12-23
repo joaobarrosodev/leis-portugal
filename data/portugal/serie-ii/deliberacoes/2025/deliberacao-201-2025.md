@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,9 +158,9 @@ e) Autorizar a prorrogação de prazos de processos disciplinares e de inquérit
 
 f) Pronunciar-se sobre recursos hierárquicos e a homologação da lista de classificação final de concursos e de avaliações.
 
-O Presidente será substituído nas suas ausências e impedimentos, por elemento do Conselho de Administração, a designar, sendo que na ausência de designação a substituição será feita pela Vogal Executiva, Dr.ª Sandra Duarte.
+O Presidente será substituído nas suas ausências e impedimentos, por elemento do Conselho de Administração, a designar, sendo que na ausência de designação a substituição será feita pela Vogal Executiva, Dr.ª [nome].
 
-2 - À Diretora Clínica para a área dos Cuidados de Saúde Hospitalares, Dr.ª Rosa Maria Ballesteros Ballesteros, para além das competências que lhe estão fixadas nos Estatutos, nomeadamente no artigo 73.º, a responsabilidade pela coordenação e gestão das áreas de prestação de cuidados de saúde hospitalares, bem como a coordenação e gestão genérica dos seguintes Serviços, e articulação com as seguintes equipas e comissões, por delegação do Conselho de Administração:
+2 - À Diretora Clínica para a área dos Cuidados de Saúde Hospitalares, Dr.ª [nome], para além das competências que lhe estão fixadas nos Estatutos, nomeadamente no artigo 73.º, a responsabilidade pela coordenação e gestão das áreas de prestação de cuidados de saúde hospitalares, bem como a coordenação e gestão genérica dos seguintes Serviços, e articulação com as seguintes equipas e comissões, por delegação do Conselho de Administração:
 
 a) Serviços Farmacêuticos;
 
@@ -196,7 +198,7 @@ No âmbito das competências delegadas na área hospitalar:
 
 a) Autorizar Médicos e Técnicos Superiores que exerçam funções Clínicas, a integrar júris de concursos noutras instituições;
 
-b) Homologar as avaliações de desempenho do pessoal Médico e Técnicos Superiores que exerçam funções Clínicas, (estes últimos em conjunto com a Vogal Executiva Dr.ª Sandra Duarte);
+b) Homologar as avaliações de desempenho do pessoal Médico e Técnicos Superiores que exerçam funções Clínicas, (estes últimos em conjunto com a Vogal Executiva Dr.ª [nome]);
 
 c) Autorizar, relativamente aos Médicos internos da formação específica, dispensas para formação;
 
@@ -204,7 +206,7 @@ d) Aprovar os horários e as escalas de serviço do pessoal de Médico e Técnic
 
 e) Autorizar alterações ao Plano de férias dos Médicos e Técnicos Superiores que exerçam funções Clínicas, dos serviços que lhe estão afetos;
 
-f) Autorizar a frequência de ações de formação, em regime de comissão gratuita de serviço, ao pessoal da carreira Médica e Técnicos Superiores que exerçam funções de Clínicas (estes últimos em conjunto com a Vogal Executiva Dr.ª Sandra Duarte), com subordinação hierárquica, independentemente da natureza da sua vinculação, nos serviços que lhe estão afetos;
+f) Autorizar a frequência de ações de formação, em regime de comissão gratuita de serviço, ao pessoal da carreira Médica e Técnicos Superiores que exerçam funções de Clínicas (estes últimos em conjunto com a Vogal Executiva Dr.ª [nome]), com subordinação hierárquica, independentemente da natureza da sua vinculação, nos serviços que lhe estão afetos;
 
 g) Dar parecer e propor a mobilidade e contratação do pessoal das áreas clínicas dos Cuidados de Saúde Hospitalares, conjuntamente com a Vogal Executiva;
 
@@ -212,7 +214,7 @@ h) Autorizar, nos termos legais, o acesso a dados clínicos.
 
 A Diretora Clínica para a área dos Cuidados de Saúde Hospitalares será substituída nas suas ausências e impedimentos, por elemento que o Conselho de Administração designe, salvaguardando as competências próprias que por lei lhe estão instituídas, nomeadamente em caso de ausência de designação, pela Diretora Clínica para a área dos Cuidados de Saúde Primários.
 
-3 - À Diretora Clínica para a área dos Cuidados de Saúde Primários, Dr.ª Filipa Batista Quinteiros Pinto, para além das competências que lhe estão fixadas nos Estatutos, nomeadamente no artigo 73.º, a responsabilidade pela coordenação e gestão das áreas de prestação de cuidados de saúde primários, bem como a coordenação e gestão genérica dos seguintes Serviços, e articulação com as seguintes equipas e comissões, por delegação do Conselho de Administração:
+3 - À Diretora Clínica para a área dos Cuidados de Saúde Primários, Dr.ª [nome], para além das competências que lhe estão fixadas nos Estatutos, nomeadamente no artigo 73.º, a responsabilidade pela coordenação e gestão das áreas de prestação de cuidados de saúde primários, bem como a coordenação e gestão genérica dos seguintes Serviços, e articulação com as seguintes equipas e comissões, por delegação do Conselho de Administração:
 
 a) Serviço de Apoio ao Ensino e Formação (conjuntamente com a Direção Clínica para a área dos Cuidados de Saúde Hospitalares e Direção de Enfermagem);
 
@@ -234,7 +236,7 @@ No âmbito das competências delegadas na área dos cuidados primários:
 
 a) Autorizar Médicos e Técnicos Superiores que exerçam funções Clínicas, a integrar júris de concursos noutras instituições;
 
-b) Homologar as avaliações de desempenho do pessoal Médico e Técnicos Superiores que exerçam funções Clínicas, (estes últimos em conjunto com a Vogal Executiva Dr.ª Sandra Duarte);
+b) Homologar as avaliações de desempenho do pessoal Médico e Técnicos Superiores que exerçam funções Clínicas, (estes últimos em conjunto com a Vogal Executiva Dr.ª [nome]);
 
 c) Autorizar, relativamente aos Médicos internos da formação específica, dispensas para formação;
 
@@ -242,7 +244,7 @@ d) Aprovar os horários e as escalas de serviço do pessoal de Médico e Técnic
 
 e) Autorizar alterações ao Plano de férias dos Médicos e Técnicos Superiores que exerçam funções Clínicas, dos serviços que lhe estão afetos;
 
-f) Autorizar a frequência de ações de formação, em regime de comissão gratuita de serviço, ao pessoal da carreira Médica e Técnicos Superiores que exerçam funções de Clínicas (estes últimos em conjunto com a Vogal Executiva Dr.ª Sandra Duarte), com subordinação hierárquica, independentemente da natureza da sua vinculação, nos serviços que lhe estão afetos;
+f) Autorizar a frequência de ações de formação, em regime de comissão gratuita de serviço, ao pessoal da carreira Médica e Técnicos Superiores que exerçam funções de Clínicas (estes últimos em conjunto com a Vogal Executiva Dr.ª [nome]), com subordinação hierárquica, independentemente da natureza da sua vinculação, nos serviços que lhe estão afetos;
 
 g) Dar parecer e propor a mobilidade e contratação do pessoal das áreas clínicas dos Cuidados de Saúde Primários, conjuntamente com a Vogal Executiva;
 
@@ -250,7 +252,7 @@ h) Autorizar, nos termos legais, o acesso a dados clínicos.
 
 A Diretora Clínica para os Cuidados Primários será substituída nas suas ausências e impedimentos, por elemento que o Conselho de Administração designe, salvaguardando as competências próprias que por lei lhe estão instituídas, nomeadamente em caso de ausência de designação, pela Diretora Clínica para os Cuidados de Saúde Hospitalares.
 
-4 - À Vogal Executiva, Dr.ª Sandra Maria Nunes Duarte para além das competências que lhe são próprias, por nomeação do Ministério das Finanças, que poderão ser partilhadas com o Presidente do Conselho de Administração, a responsabilidade pela coordenação e gestão genérica dos seguintes Serviços, e articulação com as seguintes equipas e comissões, por delegação do Conselho de Administração:
+4 - À Vogal Executiva, Dr.ª [nome] para além das competências que lhe são próprias, por nomeação do Ministério das Finanças, que poderão ser partilhadas com o Presidente do Conselho de Administração, a responsabilidade pela coordenação e gestão genérica dos seguintes Serviços, e articulação com as seguintes equipas e comissões, por delegação do Conselho de Administração:
 
 a) Serviços Financeiros:
 
@@ -290,7 +292,7 @@ k) Autorizar a mobilidade e contratação de pessoal, após parecer e proposta d
 
 A Vogal Executiva será substituída nas suas ausências e impedimentos, pelo Presidente do Conselho de Administração.
 
-5 - Ao Enfermeiro Diretor, Dr. Nuno Miguel Maia Pereira, para além das competências que lhe estão fixadas nos Estatutos, nomeadamente no artigo 74.º, a responsabilidade pela coordenação e gestão das áreas de Enfermagem, bem como a coordenação e gestão genérica dos seguintes Serviços, e articulação com as seguintes equipas e comissões, por delegação do Conselho de Administração:
+5 - Ao Enfermeiro Diretor, Dr. [nome], para além das competências que lhe estão fixadas nos Estatutos, nomeadamente no artigo 74.º, a responsabilidade pela coordenação e gestão das áreas de Enfermagem, bem como a coordenação e gestão genérica dos seguintes Serviços, e articulação com as seguintes equipas e comissões, por delegação do Conselho de Administração:
 
 a) Serviço de Apoio ao Ensino e Formação (conjuntamente com as Direções Clínicas);
 
@@ -324,13 +326,13 @@ No âmbito das competências delegadas:
 
 a) Autorizar Enfermeiros e Técnicos Auxiliares de Saúde, pertencentes da ULS da Cova da Beira E. P. E., a integrar júris de concursos noutras instituições;
 
-b) Homologar as avaliações de desempenho do pessoal de Enfermagem e Técnicos Auxiliares de Saúde, (estes últimos em conjunto com a Vogal Executiva Dr.ª Sandra Duarte);
+b) Homologar as avaliações de desempenho do pessoal de Enfermagem e Técnicos Auxiliares de Saúde, (estes últimos em conjunto com a Vogal Executiva Dr.ª [nome]);
 
 c) Aprovar os horários e as escalas de serviço do pessoal de Enfermagem e Técnicos Auxiliares de Saúde;
 
 d) Autorizar alterações ao Plano de férias dos Enfermeiros e Técnicos Auxiliares de Saúde;
 
-e) Autorizar a frequência de ações de formação a Enfermeiros e Técnicos Auxiliares de Saúde, (estes últimos em conjunto com a Vogal Executiva Dr.ª Sandra Duarte) em regime de comissão gratuita de serviço, que exerça funções na ULS da Cova da Beira, E. P. E., independentemente da natureza da sua vinculação.
+e) Autorizar a frequência de ações de formação a Enfermeiros e Técnicos Auxiliares de Saúde, (estes últimos em conjunto com a Vogal Executiva Dr.ª [nome]) em regime de comissão gratuita de serviço, que exerça funções na ULS da Cova da Beira, E. P. E., independentemente da natureza da sua vinculação.
 
 O Enfermeiro Diretor será substituído nas suas ausências e impedimentos, pelos adjuntos e em caso de não designação, por elemento que seja definido pelo Conselho de Administração, salvaguardando as competências próprias que por lei lhe estão instituídas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,19 +172,19 @@ CF=(2HA+3HP+6EPA+3TA/P+2AFF+2EE+2AC)/20
 
 14 - O júri do concurso terá a seguinte composição:
 
-Presidente - António José Pinto de Morais, professor-adjunto.
+Presidente - [nome], professor-adjunto.
 
 Vogais efectivos:
 
-Maria Paula Assis de Almeida Cordeiro, professora-adjunta.
+[nome], professora-adjunta.
 
-Paulo Joaquim Pina Queirós, professor-adjunto.
+[nome], professor-adjunto.
 
 Vogais suplentes:
 
-Virgílio da Cruz Conceição, professor-adjunto.
+[nome], professor-adjunto.
 
-Fernando Manuel Dias Henriques, professor-adjunto.
+[nome], professor-adjunto.
 
 Todos os elementos do júri são professores da Escola.
 

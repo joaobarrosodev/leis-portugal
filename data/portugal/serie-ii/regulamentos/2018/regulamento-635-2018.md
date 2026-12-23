@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ e) Se verifique o cumprimento das obrigações legalmente previstas para a deten
 
 2 - O detentor do animal entrega igualmente uma declaração de conhecimento e concordância com as condições do programa, a incluir no formulário a que se refere o número anterior, e documentos comprovativos para análise da situação socioeconómica do agregado familiar (Anexo II-Memorando de documentos).
 
-3 - O formulário e os documentos comprovativos podem ser enviados por correio eletrónico para cro.penafiel@cm-penafiel.pt, por correio para Câmara Municipal de Penafiel, Praça do Município 4564-002 Penafiel ou entregues pessoalmente no Balcão Único de Atendimento, na rua Abílio Miranda, 4560-501 Penafiel.
+3 - O formulário e os documentos comprovativos podem ser enviados por correio eletrónico para cro.penafiel@cm-penafiel.pt, por correio para Câmara Municipal de Penafiel, Praça do Município 4564-002 Penafiel ou entregues pessoalmente no Balcão Único de Atendimento, na rua [nome], 4560-501 Penafiel.
 
 ###### Artigo 7.º — Condições de exclusão do programa
 

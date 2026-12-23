@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2430340:por
 title: Despacho (extracto) n.º 19531/2008
 short_title: null
-summary: Nomeação do candidato Henrique Manuel da Costa Carrera na categoria de assistente da carreira médica de clínica geral
+summary: Nomeação do candidato [nome] na categoria de assistente da carreira médica de clínica geral
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por despacho de 15 de Julho de 2008 do coordenador da Sub-Região de Saúde de Viseu, por delegação:
 
-Autorizada a nomeação definitiva na categoria de assistente da carreira médica de clínica geral de Henrique Manuel da Costa Carrera e com colocação no Centro de Saúde de Cinfães
+Autorizada a nomeação definitiva na categoria de assistente da carreira médica de clínica geral de [nome] e com colocação no Centro de Saúde de Cinfães
 
 16 de Julho de 2008. - O Coordenador, José Carlos Coelho Ferreira de Almeida.

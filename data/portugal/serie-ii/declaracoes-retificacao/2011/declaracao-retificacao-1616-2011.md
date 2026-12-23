@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Declaração de rectificação n.º 1616/2011
 
 Processo n.º 343/11.8TBLSD - Insolvência de pessoa colectiva (apresentação)
 
-Rectifica-se o anúncio n.º 14670/2011, publicado no Diário da República, 2.ª série, n.º 197, de 13 de Outubro de 2011, referente à convocatória de assembleia de credores nos autos de insolvência acima identificados, em que é insolvente: Ic2a - Sociedade de Restauração, S. A., com o número de identificação fiscal 504765388 e endereço na Rua de Ribas, 186, Lousada, 4620-112 Covas LSD, e administrador de insolvência Napoleão de Oliveira Duarte, com endereço na Rua da Agra, 20, sala 33, 4150-025 Porto.
+Rectifica-se o anúncio n.º 14670/2011, publicado no Diário da República, 2.ª série, n.º 197, de 13 de Outubro de 2011, referente à convocatória de assembleia de credores nos autos de insolvência acima identificados, em que é insolvente: Ic2a - Sociedade de Restauração, S. A., com o número de identificação fiscal [número] e endereço na Rua [morada], Lousada, [morada] Covas LSD, e administrador de insolvência [nome], com endereço na Rua [morada], sala 33, [morada] Porto.
 
 Assim, onde se lê «foi designado o dia 29-09-2011, pelas 14:00 horas, para a realização da reunião de assembleia de credores» deve ler-se «foi designado o dia 30 de Novembro de 2011, pelas 14 horas, para a realização da reunião de assembleia de credores».
 
-3 de Outubro de 2011. - A Juíza de Direito, Maria Margarida Neves. - O Oficial de Justiça, Sérgio Santos.
+3 de Outubro de 2011. - A Juíza de Direito, [nome]. - O Oficial de Justiça, [nome].
 
 305264728

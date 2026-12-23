@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 703/2005. - Por deliberação do conselho de administração do Hospital de São Gonçalo, S. A., de 3 de Maio de 2005:
 
-Carlos Manuel da Silva Ribeiro, Maria de Lurdes Mendes Teixeira, Maria Beatriz Maia Silva e Serafim António Teixeira - nomeados, precedendo concurso interno limitado de acesso, auxiliares de acção médica principal do quadro do pessoal do Hospital de São Gonçalo, S. A. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome] - nomeados, precedendo concurso interno limitado de acesso, auxiliares de acção médica principal do quadro do pessoal do Hospital de São Gonçalo, S. A. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Maio de 2005. - O Presidente do Conselho de Administração, Carlos Alberto Vaz.

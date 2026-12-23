@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1081326:por
 title: Portaria n.º 823/2008
 short_title: null
-summary: Ingresso no QP e promoção por reconstituição de carreira do ALF MIL (DFA) NIM 047910064, José Martins Sancho
+summary: Ingresso no QP e promoção por reconstituição de carreira do ALF MIL (DFA) NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 823/2008
 
-Por portaria de 28 de Julho de 2008 do Chefe do Estado-Maior do Exército, ingressou no Quadro Permanente do Quadro Especial da Arma de Infantaria o ALF MIL INF (DFA) 047910064 - José Martins Sancho, desde 01 de Julho de 1996, data da declaração de opção pelo serviço activo em regime que dispense plena validez, ao abrigo do n.º 2 do artigo 7.º do Decreto-Lei 210/73 de 09 de Maio, no posto de Alferes com antiguidade reportada a 01 de Novembro de 1965 e à reconstituição de carreira, de acordo com a alínea a) do n.º 1 do artigo 54.º do EMFAR, aprovado pelo Decreto-Lei 236/99 de 25 de Junho, conjugado com a [Portaria n.º 94/76](https://diariodarepublica.pt/dr/detalhe/portaria/94-1976-507658), e para execução do acórdão de 01 de Fevereiro de 2001 do Tribunal Central Administrativo, confirmado por acórdão de 16 de Outubro de 2001 do Supremo Tribunal Administrativo, com promoção aos seguintes postos:
+Por portaria de 28 de Julho de 2008 do Chefe do Estado-Maior do Exército, ingressou no Quadro Permanente do Quadro Especial da Arma de Infantaria o ALF MIL INF (DFA) [número] - [nome], desde 01 de Julho de 1996, data da declaração de opção pelo serviço activo em regime que dispense plena validez, ao abrigo do n.º 2 do artigo 7.º do Decreto-Lei 210/73 de 09 de Maio, no posto de Alferes com antiguidade reportada a 01 de Novembro de 1965 e à reconstituição de carreira, de acordo com a alínea a) do n.º 1 do artigo 54.º do EMFAR, aprovado pelo Decreto-Lei 236/99 de 25 de Junho, conjugado com a [Portaria n.º 94/76](https://diariodarepublica.pt/dr/detalhe/portaria/94-1976-507658), e para execução do acórdão de 01 de Fevereiro de 2001 do Tribunal Central Administrativo, confirmado por acórdão de 16 de Outubro de 2001 do Supremo Tribunal Administrativo, com promoção aos seguintes postos:
 
 Tenente, com antiguidade de 01 de Dezembro de 1967;
 
@@ -111,7 +113,7 @@ Tenente-coronel, com antiguidade de 01 de Setembro de 1986;
 
 Coronel, com antiguidade de 05 de Dezembro de 1996.
 
-Fica intercalado na Lista Geral de Antiguidades da sua arma, à direita do então COR INF 08837664 - Manuel da Ascenção Tavares, promovido com a mesma antiguidade.
+Fica intercalado na Lista Geral de Antiguidades da sua arma, à direita do então COR INF [número] - [nome], promovido com a mesma antiguidade.
 
 Foi qualificado de DFA (com uma desvalorização de 37 %) por despacho de 18 de Abril de 1969 do General Director do Serviço de Pessoal, nos termos do [Decreto-Lei n.º 43/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1976-506028) de 20 de Janeiro.
 

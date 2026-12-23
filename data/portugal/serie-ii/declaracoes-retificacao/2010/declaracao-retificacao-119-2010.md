@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -187,19 +189,19 @@ d) Os candidatos pertencentes aos diversos serviços da ARS do Centro, IP, são 
 
 12 - O júri terá a seguinte composição:
 
-Presidente - Rui Afonso Alves Figueiredo Santos Casaleiro, técnico especialista de radiologia do Centro de Diagnóstico Pneumológico de Coimbra.
+Presidente - [nome], técnico especialista de radiologia do Centro de Diagnóstico Pneumológico de Coimbra.
 
 Vogais efectivos:
 
-Isabel Maria Ribeiro Dias, técnica principal de radiologia do Centro de Saúde de Miranda do Corvo do ACES do Pinhal Interior Norte I, que substituirá o presidente nas suas faltas e impedimentos.
+[nome], técnica principal de radiologia do Centro de Saúde de Miranda do Corvo do ACES do Pinhal Interior Norte I, que substituirá o presidente nas suas faltas e impedimentos.
 
-Alcina Maria Cruz Mascarenhas Ilharco, técnica de 1.ª classe de radiologia do Centro de Diagnóstico Pneumológico de Coimbra.
+[nome], técnica de 1.ª classe de radiologia do Centro de Diagnóstico Pneumológico de Coimbra.
 
 Vogais suplentes:
 
-Maria Cláudia Pires Moita, técnica principal de radiologia do Centro de Saúde de Montemor-o-Velho do ACES do Baixo Mondego II.
+[nome], técnica principal de radiologia do Centro de Saúde de Montemor-o-Velho do ACES do Baixo Mondego II.
 
-Paula Fernanda Dias Carvalhinho Fortunato, técnica principal de radiologia do Centro de Saúde de Arganil do ACES do Pinhal Interior Norte I.
+[nome], técnica principal de radiologia do Centro de Saúde de Arganil do ACES do Pinhal Interior Norte I.
 
 30 de Dezembro de 2009. - O Presidente do Conselho Directivo, Dr. João Pedro Pimentel.»
 

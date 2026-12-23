@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Declaração n.º 104/2020
 
-No seguimento do [Despacho n.º 22/2020](https://diariodarepublica.pt/dr/detalhe/despacho/22-2020-127698903), ratificado pelo Conselho dos Julgados de Paz na sessão de 5 de novembro, obtida a cobertura financeira da DGPJ, o Conselho dos Julgados de Paz nomeia juíza de paz, a título interino, a Dr.ª Helena Alão Soares, para exercer funções no Julgado de Paz do agrupamento Palmela/Setúbal, com início em 1 de dezembro de 2020 e durante o não exercício de funções da juíza de paz titular Dr.ª Liliana Teixeira: artigos 25.º, n.º 2, e 65.º, n.º 3, alínea a), da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220) ([Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31 de julho), artigo 3, n.º 1, da Portaria n.º 253/2014, de 2 de dezembro, e artigo 3, n.º 2, do Regulamento aprovado por aquela Portaria.
+No seguimento do [Despacho n.º 22/2020](https://diariodarepublica.pt/dr/detalhe/despacho/22-2020-127698903), ratificado pelo Conselho dos Julgados de Paz na sessão de 5 de novembro, obtida a cobertura financeira da DGPJ, o Conselho dos Julgados de Paz nomeia juíza de paz, a título interino, a Dr.ª [nome], para exercer funções no Julgado de Paz do agrupamento Palmela/Setúbal, com início em 1 de dezembro de 2020 e durante o não exercício de funções da juíza de paz titular Dr.ª [nome]: artigos 25.º, n.º 2, e 65.º, n.º 3, alínea a), da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220) ([Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31 de julho), artigo 3, n.º 1, da Portaria n.º 253/2014, de 2 de dezembro, e artigo 3, n.º 2, do Regulamento aprovado por aquela Portaria.
 
 Publique-se na 2.ª série do Diário da República.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1029/2001 - AP. - Por deliberação do conselho de administração de 16 de Março de 2001:
 
-Carlos Alberto Almeida Martinho, técnico principal de radiologia deste Hospital - renovado o regime de tempo acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 1 de Abril de 2001.
+[nome], técnico principal de radiologia deste Hospital - renovado o regime de tempo acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 1 de Abril de 2001.
 
-Evelina Manuel Barbosa Queiroz Alves, fisioterapeuta principal deste Hospital - renovado o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 1 de Abril de 2001.
+[nome], fisioterapeuta principal deste Hospital - renovado o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 1 de Abril de 2001.
 
-Ana Paula Galamba Latourrette Martins, enfermeira graduada deste Hospital - renovado o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 1 de Abril de 2001.
+[nome], enfermeira graduada deste Hospital - renovado o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 1 de Abril de 2001.
 
 4 de Maio de 2001. - O Director, Alfredo Lacerda Cabral.

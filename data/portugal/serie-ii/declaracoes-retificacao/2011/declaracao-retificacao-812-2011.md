@@ -4,7 +4,7 @@ id: pt:dre:3544008:por
 title: Declaração de Rectificação n.º 812/2011
 short_title: null
 summary: Rectifica a Portaria n.º 234/2011, publicada no Diário da República, 2.ª série, n.º 14, de 20 de Janeiro de 2011,
-  respeitante ao tenente-coronel de transmissões Rui Manuel Pimenta Couto
+  respeitante ao tenente-coronel de transmissões [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,15 +109,15 @@ validation:
 
 # Declaração de rectificação n.º 812/2011
 
-Ao abrigo do artigo 9.º do despacho normativo n.º 35-A/2008, publicado no Diário da República, 2.ª série, n.º 145, suplemento, de 29 de Julho de 2008, alterado pelo despacho normativo n.º 13/2009, publicado no Diário da República, 2.ª série, n.º 64, de 1 de Abril de 2009, e em consonância com a declaração da entidade emitente, declara-se que a portaria n.º 234/2011, publicada no Diário da República, 2.ª série, n.º 14, de 20 de Janeiro de 2011, respeitante à nomeação do tenente-coronel de transmissões Rui Manuel Pimenta Couto, como identificado no sumário, foi incorrectamente publicada com o texto da portaria n.º 233/2011, publicada no mesmo Diário da República, o que assim se rectifica:
+Ao abrigo do artigo 9.º do despacho normativo n.º 35-A/2008, publicado no Diário da República, 2.ª série, n.º 145, suplemento, de 29 de Julho de 2008, alterado pelo despacho normativo n.º 13/2009, publicado no Diário da República, 2.ª série, n.º 64, de 1 de Abril de 2009, e em consonância com a declaração da entidade emitente, declara-se que a portaria n.º 234/2011, publicada no Diário da República, 2.ª série, n.º 14, de 20 de Janeiro de 2011, respeitante à nomeação do tenente-coronel de transmissões [nome], como identificado no sumário, foi incorrectamente publicada com o texto da portaria n.º 233/2011, publicada no mesmo Diário da República, o que assim se rectifica:
 
 Onde se lê:
 
 «Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 7.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, com a redacção dada pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro:
 
-Exonerar o capitão-de-mar-e-guerra M (24681) Paulo Jorge da Silva Ribeiro, do cargo OPS 432 - staff officer, NDC, no International Military Staff (IMS), em Bruxelas, Reino da Bélgica.
+Exonerar o capitão-de-mar-e-guerra M ([número]) [nome], do cargo OPS 432 - staff officer, NDC, no International Military Staff (IMS), em Bruxelas, Reino da Bélgica.
 
-Nomear o capitão-de-fragata M (20085) Paulo Jorge de Oliveira Cavaleiro Ângelo, para o cargo OPS/432 - staff officer, education & training exercices, no referido IMS.
+Nomear o capitão-de-fragata M ([número]) [nome], para o cargo OPS/432 - staff officer, education & training exercices, no referido IMS.
 
 Nos termos do artigo 6.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 1 de Agosto, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao decurso normal da mesma.
 
@@ -125,7 +127,7 @@ A presente portaria produz efeitos a partir de 16 de Janeiro de 2010. (Isenta de
 
 deve ler-se:
 
-«Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 1, alínea a), 3.º, 7.º, n.º 1, e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, com as alterações introduzidas pelos Decretos-Leis n.os [95/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-1985-325092), de 3 de Abril, e [62/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-1990-332907), de 20 de Fevereiro, e nos termos da portaria n.º 606/2009, de 17 de Março de 2008, publicada no Diário da República, 2.ª série, n.º 118, de 22 de Junho de 2009, nomear o tenente-coronel de transmissões (01266881) Rui Manuel Pimenta Couto para o cargo de adjunto do representante militar nacional junto do Quartel-General do Comando Supremo das Forças Aliadas na Europa (SHAPE), em Mons, Reino da Bélgica, em substituição do tenente-coronel de transmissões (09304085) José Augusto dos Santos Rodrigues, que fica exonerado do referido cargo pela presente portaria na data em que o militar agora nomeado assuma funções.
+«Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 1, alínea a), 3.º, 7.º, n.º 1, e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, com as alterações introduzidas pelos Decretos-Leis n.os [95/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-1985-325092), de 3 de Abril, e [62/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-1990-332907), de 20 de Fevereiro, e nos termos da portaria n.º 606/2009, de 17 de Março de 2008, publicada no Diário da República, 2.ª série, n.º 118, de 22 de Junho de 2009, nomear o tenente-coronel de transmissões ([número]) [nome] para o cargo de adjunto do representante militar nacional junto do Quartel-General do Comando Supremo das Forças Aliadas na Europa (SHAPE), em Mons, Reino da Bélgica, em substituição do tenente-coronel de transmissões ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o militar agora nomeado assuma funções.
 
 Nos termos do artigo 8.º, n.º 1, do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao decurso normal da mesma.
 

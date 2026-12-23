@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 603/2004
 
-Deliberação n.º 603/2004. - A firma Hameln Pharmaceuticals, G. m. b. H., titular da autorização de introdução no mercado (AIM) do medicamento Atracurium-Hameln, solução injectável 10 mg/ml, concedida em 23 de Outubro de 2001, consubstanciada na autorização com os registos n.os 3789286, 3789385, 3789484, 3789583, 3789682 e 3789781, requereu ao INFARMED a revogação do mesmo.
+Deliberação n.º 603/2004. - A firma [nome], G. m. b. H., titular da autorização de introdução no mercado (AIM) do medicamento Atracurium-Hameln, solução injectável 10 mg/ml, concedida em 23 de Outubro de 2001, consubstanciada na autorização com os registos n.os 3789286, 3789385, 3789484, 3789583, 3789682 e 3789781, requereu ao INFARMED a revogação do mesmo.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento supramencionado e anular os respectivos registos no INFARMED.
 

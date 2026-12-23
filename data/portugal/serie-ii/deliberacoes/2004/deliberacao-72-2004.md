@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 72/2004. - Por deliberação do conselho de administração deste Centro Hospitalar de 20 de Novembro de 2003:
 
-Manuel José Lima da Costa Rodrigues, assistente hospitalar de otorrinolaringologia - autorizada a prorrogação da redução da duração de trabalho a meio tempo, de acordo com o n.º 4 do artigo 11.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, com efeitos a partir de 9 de Novembro de 2003.
+[nome], assistente hospitalar de otorrinolaringologia - autorizada a prorrogação da redução da duração de trabalho a meio tempo, de acordo com o n.º 4 do artigo 11.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, com efeitos a partir de 9 de Novembro de 2003.
 
 9 de Dezembro de 2003. - O Vogal do Conselho de Administração, José Torcato M. Marques.

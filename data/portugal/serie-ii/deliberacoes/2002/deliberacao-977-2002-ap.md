@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,96 +88,96 @@ Deliberação n.º 977/2002 - AP. - Por deliberação de 5 de Dezembro de 2001 d
 
 Celebrados contratos administrativos de provimento, com início em 1 de Dezembro de 2001, por urgente conveniência de serviço, com os seguintes enfermeiros de nível 1:
 
-Alcina Jesus Bessa Bernardo.
+[nome].
 
-Alexandra Cristina Pinheiro Marques.
+[nome].
 
-Alexandre José Oliveira Gomes.
+[nome].
 
-Alexandre Valentim Machado Oliveira Dinis.
+[nome].
 
-Ana Cláudia Costa Oliveira.
+[nome].
 
-Ana Isabel Felgueiras C. Pereira.
+[nome].
 
-Ana Paula Oliveira Silva.
+[nome].
 
-Ana Raquel Cunha M. Rodrigues.
+[nome].
 
-Ana Sofia Carvalho Martins.
+[nome].
 
-Anabela Aguiar Rodrigues.
+[nome].
 
-Anabela Cruz Baia.
+[nome].
 
-Anabela Ferreira Silva.
+[nome].
 
-António Miguel Pereira Henriques.
+[nome].
 
-António Pedro Machado Castro.
+[nome].
 
-Carla Alexandra Faria Miranda.
+[nome].
 
-Carla Sílvia Pereira Negrões.
+[nome].
 
-Célia Maria Pereira Paulo.
+[nome].
 
-Cláudia Maria Ribeiro Fernandes.
+[nome].
 
-Daniela Henriques Vilas Boas.
+[nome].
 
-Eliana Cristina Freitas Silva.
+[nome].
 
-Elisabete Ramos Pires.
+[nome].
 
-Eva Rosa Mendes Castro.
+[nome].
 
-Gabriel Joaquim Sousa Costa.
+[nome].
 
-Ilda Maria Barros Fernandes.
+[nome].
 
-Joana Cristina Oliveira Mendes.
+[nome].
 
-Liliana Georgete S. Oliveira.
+[nome].
 
-Luzia Margarida S. T. Gonçalves.
+[nome].
 
-Márcia Alexandra F. Rocha.
+[nome].
 
-Marco Filipe Esperança Duarte.
+[nome].
 
-Maria Fátima Leite Batista.
+[nome].
 
-Maria João Azevedo S. C. Cruz.
+[nome].
 
-Odete Cristina Duarte Rodrigues.
+[nome].
 
-Patrícia Raquel Vilela Quintas.
+[nome].
 
-Paula Manuela Abreu Pereira.
+[nome].
 
-Pedro Augusto Silva Loureiro.
+[nome].
 
-Pedro Miguel Gomes P. Correia.
+[nome].
 
-Pedro Miguel Salgueiro Lopes.
+[nome].
 
-Ricarda Manuela B. Faria.
+[nome].
 
-Ricardo Jorge Sousa Pereira.
+[nome].
 
-Rui Miguel Reis.
+[nome].
 
-Rute Simões Figueiredo.
+[nome].
 
-Sandra Cristina Campos Costa.
+[nome].
 
-Sílvia Cristina Magalhães Lopes.
+[nome].
 
-Sónia Maria Almeida Rodrigues.
+[nome].
 
-Susana Maria Leite Ferreira.
+[nome].
 
-Vera Alexandra Silva Gonçalves.
+[nome].
 
 7 de Março de 2002. - O Administrador-Delegado, Luís G. M. Ferreira.

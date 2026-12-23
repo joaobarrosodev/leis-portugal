@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1063935312:por
 title: Deliberação n.º 220/2026
 short_title: null
-summary: Designação, em regime de substituição, do licenciado João Henrique Cordeiro da Silva para o exercício do cargo de
-  diretor de gestão de fundos do Departamento de Investimento do Instituto de Gestão de Fundos de Capitalização da Segurança
-  Social, I. P.
+summary: Designação, em regime de substituição, do licenciado [nome] para o exercício do cargo de diretor de gestão de fundos
+  do Departamento de Investimento do Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +101,7 @@ Considerando que será desencadeada a abertura de procedimento concursal para o 
 
 Considerando que o ora designado detém os requisitos previstos para o cargo e possui a competência técnica, aptidão, experiência profissional e formação adequadas ao exercício das funções, determina-se o seguinte:
 
-1 - Ao abrigo das competências conferidas pelas disposições conjugadas das alíneas f) e g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, da alínea d) do n.º 1 do artigo 7.º e do n.º 2 do artigo 27.º, todos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, é designado, em regime de substituição, o licenciado João Henrique Cordeiro da Silva para o exercício do cargo de direção intermédia de 1.º grau de diretor de gestão de fundos do Departamento de Investimento do IGFCSS, I. P., a que se refere a alínea a) do n.º 1 do artigo 3.º da Portaria n.º 640/2007, de 30 de maio, na sua atual redação.
+1 - Ao abrigo das competências conferidas pelas disposições conjugadas das alíneas f) e g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, da alínea d) do n.º 1 do artigo 7.º e do n.º 2 do artigo 27.º, todos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, é designado, em regime de substituição, o licenciado [nome] para o exercício do cargo de direção intermédia de 1.º grau de diretor de gestão de fundos do Departamento de Investimento do IGFCSS, I. P., a que se refere a alínea a) do n.º 1 do artigo 3.º da Portaria n.º 640/2007, de 30 de maio, na sua atual redação.
 
 2 - Para os efeitos do disposto no n.º 11 do artigo 21.º do Estatuto do Pessoal Dirigente, a nota curricular do designado é publicada em anexo à presente deliberação, que produz efeitos à data de 1 de janeiro de 2026.
 
@@ -108,6 +109,6 @@ Considerando que o ora designado detém os requisitos previstos para o cargo e p
 
 ## ANEXO — Nota Curricular
 
-João Henrique Cordeiro da Silva concluiu, em 1996, o Bacharelato em Contabilidade e Administração no Instituto Superior de Contabilidade e Administração do Porto, com a classificação final de 13 valores. Em 1999, obteve a Licenciatura em Administração e Direção de Empresas pela Faculdade de Ciências Económicas e Empresariais da Universidade Católica Portuguesa do Porto, com a classificação final de 14 valores. Em 2000, concluiu a Pós-Graduação em Gestão do Risco e Derivados, ministrada pela Universidade Católica Portuguesa em parceria com a então denominada Bolsa de Derivados do Porto, com a classificação final de 15 valores. No plano profissional, realizou um estágio, de 9 meses, na área de Corporate Finance no Banco Português de Investimento, tendo ingressado, em 2001, no Instituto de Gestão de Fundos de Capitalização da Segurança Social, no Departamento de Investimento, onde desempenhou, até à data, funções de técnico na área de fixed income. Encontra-se inscrito como Revisor Oficial de Contas, sob o n.º 1764, desde 23 de novembro de 2015, e registado na CMVM com o n.º 20161606.
+[…]
 
 319966956

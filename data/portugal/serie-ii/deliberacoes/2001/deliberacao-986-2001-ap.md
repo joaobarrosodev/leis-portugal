@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 986/2001 - AP
 
-Deliberação n.º 986/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 6 de Fevereiro de 2001, foi renomeada para funções de secretariado deste conselho de administração a assistente administrativa principal Anabela Lemos Ribeiro Teles e nomeada a assistente administrativa Cristina Conceição Marinho Gonçalves, com efeitos a 4 de Dezembro de 2000.
+Deliberação n.º 986/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 6 de Fevereiro de 2001, foi renomeada para funções de secretariado deste conselho de administração a assistente administrativa principal [nome] e nomeada a assistente administrativa [nome], com efeitos a 4 de Dezembro de 2000.
 
 27 de Abril de 2001. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

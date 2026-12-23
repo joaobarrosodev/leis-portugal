@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Assim, nos termos da citada norma da lei de Bases de Protecção Civil, e no res
 
 a) Concelho de Matosinhos: CEPSA Portuguesa Petróleos, S. A.; Tanquisado Terminais Marítimos, S. A. - Parque do Real;
 
-b) Estabelecimentos "Seveso" do concelho de Sines (EuroResinas - Indústrias Químicas, S. A.; EuroResinas - Indústrias Químicas, S. A. (Tanque de Metanol); Petrogal - Petróleos de Portugal, S. A. (Refinaria de Sines); REN Atlântico, Terminal de GNL; Repsol Polímeros, Lda. (Complexo Petroquímico); Repsol Polímeros, Lda. (Terminal Portuário); SIGÁS - Armazenagem de Gás, ACE);
+b) Estabelecimentos "Seveso" do concelho de Sines (EuroResinas - Indústrias Químicas, S. A.; EuroResinas - Indústrias Químicas, S. A. (Tanque de Metanol); Petrogal - Petróleos de Portugal, S. A. (Refinaria de Sines); [nome], Terminal de GNL; Repsol Polímeros, Lda. (Complexo Petroquímico); Repsol Polímeros, Lda. (Terminal Portuário); SIGÁS - Armazenagem de Gás, ACE);
 
 c) Concelho de Palmela: Hempel, Lda.;
 

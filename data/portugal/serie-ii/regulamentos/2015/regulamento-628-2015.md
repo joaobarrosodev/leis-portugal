@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -230,13 +232,13 @@ Os mediados podem ser acompanhados nas sessões de mediação por representantes
 
 ###### Artigo 11.º — Iniciativa do procedimento
 
-1 - O pedido de resolução do conflito deve ser formulado por escrito e assinado conjuntamente pelos mediados, sendo o documento digitalizado e enviado para o endereço eletrónico da Entidade Mediadora do Conflito (mediacao@ers.pt) ou caso se verifique o disposto no n.º 2 do artigo 9.º, por via postal registada.
+1 - O pedido de resolução do conflito deve ser formulado por escrito e assinado conjuntamente pelos mediados, sendo o documento digitalizado e enviado para o endereço eletrónico da Entidade Mediadora do Conflito ([número]) ou caso se verifique o disposto no n.º 2 do artigo 9.º, por via postal registada.
 
 2 - No caso de o pedido ser apresentado apenas por um dos mediados, a sua aceitação ficará dependente da verificação dos seguintes requisitos cumulativos:
 
 a) A correta identificação da parte que não formulou o pedido, nomeadamente a indicação do seu endereço eletrónico e do seu contacto telefónico;
 
-b) No prazo máximo de cinco dias, a parte que não formulou o pedido deve manifestar junto à Entidade Mediadora do Conflito, para o respetivo endereço de correio eletrónico (mediacao@ers.pt), ou caso se verifique o disposto no n.º 2 do artigo 9.º, por via postal registada, a intenção de aderir ao pedido formulado.
+b) No prazo máximo de cinco dias, a parte que não formulou o pedido deve manifestar junto à Entidade Mediadora do Conflito, para o respetivo endereço de correio eletrónico ([número]), ou caso se verifique o disposto no n.º 2 do artigo 9.º, por via postal registada, a intenção de aderir ao pedido formulado.
 
 3 - Do pedido devem constar, obrigatoriamente, os seguintes elementos:
 

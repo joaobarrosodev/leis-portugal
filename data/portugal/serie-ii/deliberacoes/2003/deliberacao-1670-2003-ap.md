@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1670/2003 - AP. - Por deliberação de 30 de Outubro de 2003 do conselho de administração do Hospital do Conde do Bracial:
 
-Gisele Maria Borralho da Silva Martins, enfermeira graduada - autorizada a equiparação a bolseira a tempo parcial (50%) para frequentar o curso de complemento de formação de Enfermagem, na Escola Superior de Enfermagem de Beja, excepto no período das pausas lectivas, a partir de 1 de Novembro de 2003, pelo período de um ano.
+[nome], enfermeira graduada - autorizada a equiparação a bolseira a tempo parcial (50%) para frequentar o curso de complemento de formação de Enfermagem, na Escola Superior de Enfermagem de Beja, excepto no período das pausas lectivas, a partir de 1 de Novembro de 2003, pelo período de um ano.
 
-Célia Maria Arsénio Pereira Gonçalves Nicolau, enfermeira graduada - autorizada a equiparação a bolseira a tempo parcial (50%) para frequentar o curso de complemento de formação de Enfermagem, na Escola Superior de Enfermagem de Beja, excepto no período das pausas lectivas, a partir de 1 de Novembro de 2003, pelo período de um ano.
+[nome], enfermeira graduada - autorizada a equiparação a bolseira a tempo parcial (50%) para frequentar o curso de complemento de formação de Enfermagem, na Escola Superior de Enfermagem de Beja, excepto no período das pausas lectivas, a partir de 1 de Novembro de 2003, pelo período de um ano.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

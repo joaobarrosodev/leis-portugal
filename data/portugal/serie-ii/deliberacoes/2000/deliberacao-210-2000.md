@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 210/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 3 de Fevereiro de 2000:
 
-Victor Nolasco Martins Gonçalves, assistente administrativo principal do quadro do Centro Regional de Segurança Social do Alentejo - nomeado coordenador do Serviço Local de Almodôvar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativo principal do quadro do Centro Regional de Segurança Social do Alentejo - nomeado coordenador do Serviço Local de Almodôvar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Fevereiro de 2000. - O Vogal do Conselho Directivo, Carlos Silva Barbas.

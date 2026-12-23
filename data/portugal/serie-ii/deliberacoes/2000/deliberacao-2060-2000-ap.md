@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 2060/2000 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 26 de Outubro de 2000, no uso das competências delegadas:
 
-Mário Alves Serralva - nomeado definitivamente, precedido de concurso, no lugar de assistente de cirurgia geral, da clínica oncológica II, da carreira médica hospitalar, em regime de tempo completo com trinta e cinco horas semanais, do quadro de pessoal deste Centro, com efeitos a partir de 6 de Dezembro de 2000.
+[nome] - nomeado definitivamente, precedido de concurso, no lugar de assistente de cirurgia geral, da clínica oncológica II, da carreira médica hospitalar, em regime de tempo completo com trinta e cinco horas semanais, do quadro de pessoal deste Centro, com efeitos a partir de 6 de Dezembro de 2000.
 
-Licínio Rego Oliveira - nomeado definitivamente, precedido de concurso, no lugar de assistente de cirurgia geral, da clínica oncológica II, da carreira médica hospitalar, em regime de dedicação exclusiva com quarenta e duas horas semanais, do quadro de pessoal deste Centro, com efeitos a partir de 6 de Novembro de 2000.
+[nome] - nomeado definitivamente, precedido de concurso, no lugar de assistente de cirurgia geral, da clínica oncológica II, da carreira médica hospitalar, em regime de dedicação exclusiva com quarenta e duas horas semanais, do quadro de pessoal deste Centro, com efeitos a partir de 6 de Novembro de 2000.
 
 (Isentos de declaração de conformidade do Tribunal de Contas.)
 

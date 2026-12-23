@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -207,7 +209,7 @@ c) Freguesia de Vila Nova de Cacela:
 
 Centro de Vila Nova de Cacela - 5 lugares;
 
-Praia da Manta Rota - 2 lugares.
+[nome] - 2 lugares.
 
 4 - Pode a Câmara Municipal, no uso das suas competências em matéria de ordenação de trânsito, alterar, dentro da área para que os contigentes são fixados, os locais onde os veículos podem estacionar.
 

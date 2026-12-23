@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1616/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 24 de Outubro de 2002:
 
-Maria de Fátima Salgueira Leitão Monteiro, assistente administrativa principal, escalão 6, índice 280, do quadro de nomeação do distrito do Porto, Escola Secundária do Castelo da Maia - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, delegação do Porto, na categoria de assistente administrativo especialista, escalão 4, índice 305, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia da Tribunal de Contas.)
+[nome], assistente administrativa principal, escalão 6, índice 280, do quadro de nomeação do distrito do Porto, Escola Secundária do Castelo da Maia - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, delegação do Porto, na categoria de assistente administrativo especialista, escalão 4, índice 305, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia da Tribunal de Contas.)
 
 31 de Outubro de 2002. - A Directora de Carreiras e de Desenvolvimento, Isabel Rodrigues.

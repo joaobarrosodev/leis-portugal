@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Despacho n.º 75/2024
 
-Ao abrigo do n.º 2 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, republicado pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 02 de julho designo, com efeitos a partir 01 de setembro de 2003, para o cargo de Adjunta do Diretor do Agrupamento de Escolas Eng.º Duarte Pacheco, a docente do grupo de recrutamento 520, Ana Isabel Furtado do Rego Duarte Mota Borges.
+Ao abrigo do n.º 2 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, republicado pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 02 de julho designo, com efeitos a partir 01 de setembro de 2003, para o cargo de Adjunta do Diretor do Agrupamento de Escolas Eng.º Duarte Pacheco, a docente do grupo de recrutamento 520, [nome].
 
 13 de dezembro de 2023. - O Diretor, Carlos Alberto Antunes Fernandes.
 

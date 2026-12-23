@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:859517167:por
 title: Deliberação (extrato) n.º 438/2024
 short_title: null
-summary: Notifica a instauração de processo disciplinar a Marco Manuel Gomes Russo, assistente operacional.
+summary: Notifica a instauração de processo disciplinar a [nome], assistente operacional.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação (extrato) n.º 438/2024
 
-Para efeitos do disposto no n.º 5 do artigo 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e por força do disposto no artigo 45.º, declara-se que João Carlos Pinto Fernandes, concluiu com sucesso o seu período experimental na carreira/categoria de técnico superior, Diana Raquel Mestrinho Sobreiro e Ana Paula da Silva Lourenço Camacho concluíram com sucesso o seu período experimental na carreira/categoria de assistentes técnicas de acordo com os processos de avaliação, elaborados nos termos do disposto no artigo 46.º da referida Lei, que se encontra arquivado nos processos individuais, sendo o tempo de duração do período experimental contado para efeitos na atual carreira/categoria, de acordo com o n.º 1 do artigo 48.º, da Lei acima mencionada.
+Para efeitos do disposto no n.º 5 do artigo 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e por força do disposto no artigo 45.º, declara-se que [nome], concluiu com sucesso o seu período experimental na carreira/categoria de técnico superior, [nome] concluíram com sucesso o seu período experimental na carreira/categoria de assistentes técnicas de acordo com os processos de avaliação, elaborados nos termos do disposto no artigo 46.º da referida Lei, que se encontra arquivado nos processos individuais, sendo o tempo de duração do período experimental contado para efeitos na atual carreira/categoria, de acordo com o n.º 1 do artigo 48.º, da Lei acima mencionada.
 
 15 de março de 2024. - A Diretora de Serviços de Recursos Humanos e Logística, Ana Paula Seixas Morais.
 

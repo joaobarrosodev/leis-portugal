@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por proposta da direcção de enfermagem, o Conselho de Administração do Hospital Distrital da Figueira da Foz, EPE, deliberou na sua reunião de 8 de Abril de 2009, nomear os seguintes elementos para Adjuntos daquela Direcção, com efeitos reportados a 1 de Abril de 2009:
 
-Ana Paula Murta Miguéns, Enfermeira Especialista em Enfermagem de Saúde Infantil e Pediátrica;
+[nome], Enfermeira Especialista em Enfermagem de Saúde Infantil e Pediátrica;
 
-Isabel Rosa dos Santos Ferreira Sargento, Enfermeira Especialista em Enfermagem Médico Cirúrgica;
+[nome], Enfermeira Especialista em Enfermagem Médico Cirúrgica;
 
-Zulmira Coelho Henriques Silva Moura Portugal, Enfermeira Especialista em Enfermagem de Saúde Materna e Obstétrica.
+[nome], Enfermeira Especialista em Enfermagem de Saúde Materna e Obstétrica.
 
 (Isento de fiscalização do Tribunal de Contas)
 

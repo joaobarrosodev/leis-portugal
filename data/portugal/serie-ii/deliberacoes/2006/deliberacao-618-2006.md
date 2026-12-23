@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Deliberação n.º 618/2006
 
-Deliberação n.º 618/2006. - Considerando que, pela deliberação do conselho de administração do INFARMED n.º 696/CAD/2005, foi determinado o encerramento das instalações da Farmácia Andrade Ribeiro, sita na Avenida do Infante Santo, 66-B, em Lisboa, na freguesia da Lapa, concelho de Lisboa, autorizada a funcionar através do alvará n.º 913, de 4 de Agosto de 1960;
+Deliberação n.º 618/2006. - Considerando que, pela deliberação do conselho de administração do INFARMED n.º 696/CAD/2005, foi determinado o encerramento das instalações da Farmácia [nome], sita na Avenida do Infante Santo, 66-B, em Lisboa, na freguesia da Lapa, concelho de Lisboa, autorizada a funcionar através do alvará n.º 913, de 4 de Agosto de 1960;
 
 Considerando que o encerramento das instalações ocorreu na sequência da verificação de irregularidades graves detectadas no decurso de uma inspecção realizada pelos serviços de inspecção do Instituto Nacional da Farmácia e do Medicamento nos dias 15 de Junho e 15 de Julho de 2005;
 
-Considerando que, em 18 de Abril de 2006, foi realizada uma acção inspectiva à Farmácia Andrade Ribeiro, onde se verificou que as áreas de atendimento ao público, armazém e laboratório se encontram arrumadas e limpas e que, no que respeita à ventilação do laboratório, foi instalado um sistema de exaustão e adquirido todo o equipamento de laboratório mínimo obrigatório;
+Considerando que, em 18 de Abril de 2006, foi realizada uma acção inspectiva à Farmácia [nome], onde se verificou que as áreas de atendimento ao público, armazém e laboratório se encontram arrumadas e limpas e que, no que respeita à ventilação do laboratório, foi instalado um sistema de exaustão e adquirido todo o equipamento de laboratório mínimo obrigatório;
 
-Considerando que foram corrigidas pela directora técnica da Farmácia Andrade Ribeiro as deficiências que originaram o encerramento das instalações da Farmácia Andrade Ribeiro, sita na Avenida do Infante Santo, 66-B, na freguesia da Lapa, concelho de Lisboa, autorizada a funcionar através do alvará n.º 913, de 4 de Agosto de 1960:
+Considerando que foram corrigidas pela directora técnica da Farmácia [nome] as deficiências que originaram o encerramento das instalações da Farmácia [nome], sita na Avenida do Infante Santo, 66-B, na freguesia da Lapa, concelho de Lisboa, autorizada a funcionar através do alvará n.º 913, de 4 de Agosto de 1960:
 
-Pelo exposto, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea j), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, com fundamento nos factos acima descritos, delibera autorizar a abertura das instalações da Farmácia Andrade Ribeiro, sita na Avenida do Infante Santo, 66-B, na freguesia da Lapa, concelho de Lisboa, revogando deste modo a deliberação do conselho de administração do INFARMED n.º 696/CAD/2005, que determinou o encerramento das instalações da farmácia.
+Pelo exposto, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea j), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, com fundamento nos factos acima descritos, delibera autorizar a abertura das instalações da Farmácia [nome], sita na Avenida do Infante Santo, 66-B, na freguesia da Lapa, concelho de Lisboa, revogando deste modo a deliberação do conselho de administração do INFARMED n.º 696/CAD/2005, que determinou o encerramento das instalações da farmácia.
 
-A presente deliberação deve ser notificada à directora técnica da Farmácia Andrade Ribeiro, bem como deve ser objecto de publicação no Diário da República, 2.ª série.
+A presente deliberação deve ser notificada à directora técnica da Farmácia [nome], bem como deve ser objecto de publicação no Diário da República, 2.ª série.
 
 27 de Abril de 2006. - O Conselho de Administração: Vasco de Jesus Maria, presidente - Hélder Mota Filipe, vice-presidente - Luísa Carvalho, vice-presidente - Emília Alves da Silva, vogal.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,19 +142,19 @@ Edital n.º 93/2006 (2.ª série). - Concurso documental para o provimento de um
 
 11 - Composição do júri:
 
-Presidente - Professora-coordenadora Felismina Rosa Parreira Mendes.
+Presidente - Professora-coordenadora [nome].
 
 Vogais efectivos:
 
-Professora-adjunta Maria Filomena Carrajola Marques de Oliveira Martins, que substituirá a presidente nas suas faltas e impedimentos.
+Professora-adjunta [nome], que substituirá a presidente nas suas faltas e impedimentos.
 
-Professora-adjunta Ilda Maria Baptista Real Ribeiro.
+Professora-adjunta [nome].
 
 Vogais suplentes:
 
-Professora-adjunta Gertrudes Maria Carola Silva.
+Professora-adjunta [nome].
 
-Professor-coordenador João Barradas Ferreira Durão.
+Professor-coordenador [nome].
 
 12 - As candidaturas devem ser formalizadas mediante requerimento, em papel normalizado, dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de São João de Deus, entregue nos Serviços Administrativos ou enviado, registado com aviso de recepção, até ao termo do prazo, para o Largo do Senhor da Pobreza, 7000-811 Évora. Do requerimento deverá constar:
 

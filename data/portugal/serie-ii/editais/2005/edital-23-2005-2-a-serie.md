@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,20 +144,20 @@ j) Um exemplar de cada trabalho mencionado no curriculum vitae.
 
 8 - Após deliberação do conselho científico, foram designados para integrar o júri do concurso os seguintes elementos:
 
-Presidente - António José da Cruz Belo, presidente do conselho directivo da Escola Superior de Comunicação Social.
+Presidente - [nome], presidente do conselho directivo da Escola Superior de Comunicação Social.
 
 Vogais efectivos:
 
-Professor José António Mendes Viegas Soares, presidente do conselho científico da Escola Superior de Comunicação Social.
+Professor [nome], presidente do conselho científico da Escola Superior de Comunicação Social.
 
-Professor Fernando Jorge Monteiro de Carvalho, professor auxiliar convidado da Faculdade de Belas-Artes da Universidade de Lisboa.
+Professor [nome], professor auxiliar convidado da Faculdade de Belas-Artes da Universidade de Lisboa.
 
-Professor Aurelindo Jaime Ceia Carichas, professor auxiliar convidado da Faculdade de Belas-Artes da Universidade de Lisboa.
+Professor [nome], professor auxiliar convidado da Faculdade de Belas-Artes da Universidade de Lisboa.
 
 Vogais suplentes:
 
-Professora Ana Mafalda Gonçalves Eiró Gomes, professora-adjunta da Escola Superior de Comunicação.
+Professora [nome], professora-adjunta da Escola Superior de Comunicação.
 
-Professora Helena Maria dos Santos Nunes Ribeiro, professora-adjunta da Escola Superior de Comunicação Social.
+Professora [nome], professora-adjunta da Escola Superior de Comunicação Social.
 
 15 de Dezembro de 2004. - O Presidente do Conselho Directivo, António da Cruz Belo.

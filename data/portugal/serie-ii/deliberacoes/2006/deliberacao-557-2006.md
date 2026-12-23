@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 557/2006. - Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 5 de Abril de 2006:
 
-Rui Paulo Pedreira Romão, técnico de diagnóstico e terapêutica principal, área de farmácia - nomeado técnico de diagnóstico e terapêutica especialista, área de farmácia, do quadro de pessoal deste Hospital, precedendo concurso, ficando exonerado da categoria anterior a partir da aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
+[nome], técnico de diagnóstico e terapêutica principal, área de farmácia - nomeado técnico de diagnóstico e terapêutica especialista, área de farmácia, do quadro de pessoal deste Hospital, precedendo concurso, ficando exonerado da categoria anterior a partir da aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
 
 7 de Abril de 2006. - A Vogal Executiva, Isabel Bento.

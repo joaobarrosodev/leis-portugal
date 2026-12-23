@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Nota Justificativa
 
 O Município de Vila Pouca de Aguiar, consciente das valias patrimoniais do território aguiarense que corroboram a longa ocupação humana da região, tem promovido uma política de difusão e valorização do Património Cultural, com particular incidência do legado histórico-arqueológico. Em virtude da credenciação do Depósito Municipal de Espólio Arqueológico, por parte da Direção Geral de Património Cultural e em estreita articulação com a Direção Regional de Cultura Norte, no âmbito da normalização das questões de Gestão de Espólios e Coleções Arqueológicas, a edilidade consolidou o seu papel enquanto organismo gestor de espólios arqueológicos e parceiro ativo na salvaguarda e preservação das coleções que, pela sua natureza, são património nacional, partilhando responsabilidades com as entidades da Tutela supra mencionadas.
 
-Fruto da capacitação de espaços do Museu Municipal Padre José Rafael Rodrigues sitos no piso térreo, o Depósito Municipal de Espólio Arqueológico assume mais do que uma função de armazenamento e acondicionamento de bens patrimoniais móveis, elevando as suas competências à dinamização de estudos e projetos relacionados com o acervo. Para esta missão concorre ainda o Centro de Catalogação, coincidente com as instalações do Gabinete de Arqueologia, que faculta as condições para o acolhimento e acompanhamento de investigadores e consequente desenvolvimento da atividade científica.
+Fruto da capacitação de espaços do Museu Municipal Padre José [nome] sitos no piso térreo, o Depósito Municipal de Espólio Arqueológico assume mais do que uma função de armazenamento e acondicionamento de bens patrimoniais móveis, elevando as suas competências à dinamização de estudos e projetos relacionados com o acervo. Para esta missão concorre ainda o Centro de Catalogação, coincidente com as instalações do Gabinete de Arqueologia, que faculta as condições para o acolhimento e acompanhamento de investigadores e consequente desenvolvimento da atividade científica.
 
 Para efeitos do disposto no n.º 7, do artigo 112.º artigo 241.º, ambos da Constituição da República Portuguesa, e ainda para efeitos de aprovação pela Assembleia Municipal de Vila Pouca de Aguiar, nos termos do disposto na alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, propõe-se a aprovação do presente regulamento.
 
@@ -123,15 +125,15 @@ O presente regulamento tem como norma habilitante o disposto na alínea k) do n.
 
 ###### Artigo 2.º — Objeto
 
-1 - O presente regulamento tem como objetivo definir as normas gerais de funcionamento e acesso às instalações do Depósito Municipal de Espólio Arqueológico, no Museu Municipal Padre José Rafael Rodrigues.
+1 - O presente regulamento tem como objetivo definir as normas gerais de funcionamento e acesso às instalações do Depósito Municipal de Espólio Arqueológico, no Museu Municipal Padre José [nome].
 
 2 - Este equipamento destina-se prioritariamente ao acolhimento e armazenamento de achados fortuitos de natureza arqueológica e coleções procedentes de intervenções arqueológicas realizadas ou a realizar no território do concelho de Vila Pouca de Aguiar.
 
 ###### Artigo 3.º — Localização e caracterização
 
-1 - O Depósito Municipal de Espólio Arqueológico localiza-se no concelho de Vila Pouca de Aguiar, na freguesia de Vila Pouca de Aguiar, nas instalações do Museu Municipal Padre José Rafael Rodrigues.
+1 - O Depósito Municipal de Espólio Arqueológico localiza-se no concelho de Vila Pouca de Aguiar, na freguesia de Vila Pouca de Aguiar, nas instalações do Museu Municipal Padre José [nome].
 
-2 - Integram o Depósito Municipal de Espólio Arqueológico duas divisões do piso térreo do Museu Municipal Padre José Rafael Rodrigues:
+2 - Integram o Depósito Municipal de Espólio Arqueológico duas divisões do piso térreo do Museu Municipal Padre José [nome]:
 
 a) O espaço de Reserva, destinado ao armazenamento dos bens arqueológicos móveis, e ao qual se acede através da Receção do Museu;
 
@@ -139,7 +141,7 @@ b) O Centro de Catalogação, coincidente com o Gabinete de Arqueologia, prepara
 
 ###### Artigo 4.º — Finalidade
 
-1 - Em virtude das normas orientadoras definidas pela Direção Geral de Património Cultural quanto à gestão de espólios arqueológicos, pela assunção da sua pertinência para o estudo da ocupação humana dos territórios, o Município de Vila Pouca de Aguiar capacitou o Museu Municipal Padre José Rafael Rodrigues com um Depósito Municipal de Espólio Arqueológico, para o qual convirjam os materiais avulsos e as coleções arqueológicas correspondentes ao concelho de Vila Pouca de Aguiar.
+1 - Em virtude das normas orientadoras definidas pela Direção Geral de Património Cultural quanto à gestão de espólios arqueológicos, pela assunção da sua pertinência para o estudo da ocupação humana dos territórios, o Município de Vila Pouca de Aguiar capacitou o Museu Municipal Padre José [nome] com um Depósito Municipal de Espólio Arqueológico, para o qual convirjam os materiais avulsos e as coleções arqueológicas correspondentes ao concelho de Vila Pouca de Aguiar.
 
 2 - O Depósito Municipal de Espólio Arqueológico integra o referido equipamento museológico, dotado de Regulamento próprio (DR n.º 64/2006, Apêndice 30/2006, Série II de 2006-03-30), pelo que se rege, ao nível de calendário e horários de funcionamento, pelos previamente estipulados para o Museu, e corresponde aos designados "acessos reservados" do edifício, porquanto se destina, mediante política adiante explanada, a técnicos e investigadores de áreas afins à Arqueologia e Conservação e Restauro.
 
@@ -189,7 +191,7 @@ f) Outros fatores considerados relevantes pelos técnicos do Gabinete de Arqueol
 
 1 - A entrega de espólio em depósito é da responsabilidade do/a arqueólogo/a responsável pelos trabalhos, devidamente autorizados pela tutela, ao abrigo do [Decreto-Lei n.º 164/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2014-58728911) de 4 de novembro.
 
-2 - A entrega de espólio, previamente agendada com o Gabinete de Arqueologia, será feita na Reserva do Museu Municipal Padre José Rafael Rodrigues, na Rua Padre Mário Ferreira Botelho, 5450-041 Vila Pouca de Aguiar (41.495892, -7.648109).
+2 - A entrega de espólio, previamente agendada com o Gabinete de Arqueologia, será feita na Reserva do Museu Municipal Padre José [nome], na Rua Padre Mário Ferreira Botelho, 5450-041 Vila Pouca de Aguiar (41.495892, -7.648109).
 
 3 - Os materiais arqueológicos deverão ser entregues limpos, secos e referenciados (marcados ou etiquetados, de forma adequada à sua natureza) cumprindo as normas técnicas vigentes. Quanto ao embalamento, em sacos de plástico transparentes perfurados, deve considerar-se:
 

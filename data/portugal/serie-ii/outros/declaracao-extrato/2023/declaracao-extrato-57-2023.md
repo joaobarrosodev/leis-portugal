@@ -4,7 +4,7 @@ id: pt:dre:214582716:por
 title: Declaração (extrato) n.º 57/2023
 short_title: null
 summary: Declaração de utilidade pública da expropriação com caráter de urgência de terreno necessário para alargamento da
-  Rua Nova e EM 1142 - execução de corredor pedonal do Eixo Nascente/Poente - Portagem
+  Rua [morada] - execução de corredor pedonal do Eixo Nascente/Poente - Portagem
 jurisdiction: portugal
 territory: null
 document_type: declaracao-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração (extrato) n.º 57/2023
 
-Declaração de Utilidade Pública da expropriação com caráter de urgência de terreno necessário para alargamento da Rua Nova e E. M.1142 Execução de Corredor Pedonal do Eixo Nascente/Poente - Portagem
+Declaração de Utilidade Pública da expropriação com caráter de urgência de terreno necessário para alargamento da Rua [morada] Execução de Corredor Pedonal do Eixo Nascente/Poente - Portagem
 
 Luís António Abelho Sobreira Vitorino, Presidente da Câmara Municipal de Marvão, torna público que a Assembleia Municipal de Marvão, em reunião de 28 de abril de 2023, declarou a utilidade pública da expropriação com caráter de urgência do terreno necessário à construção do Corredor Pedonal do Eixo Nascente/Poente - Portagem.
 

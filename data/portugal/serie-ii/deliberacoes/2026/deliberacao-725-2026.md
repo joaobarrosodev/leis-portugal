@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ A Unidade de Apoio ao Conselho Diretivo, exerce funções nas áreas transversai
 
 As atribuições e competências prosseguidas por esta Unidade e melhor elencadas na Portaria n.º 237/2026/ de 29 de maio, revestem-se, pois, de significativa importância e complexidade, pelo que importa dotar a mencionada Unidade com o necessário e adequado dirigente intermédio de 1.º grau.
 
-O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de Rui Manuel Palmeiro dos Santos, licenciado em Direito pela Faculdade de Direito da Universidade de Coimbra e Pós-Graduado em Direito do Ordenamento, do Urbanismo e do Ambiente, pela mesma faculdade, que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Diretor da Unidade de Apoio ao Conselho Diretivo.
+O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de [nome], licenciado em Direito pela Faculdade de Direito da Universidade de Coimbra e Pós-Graduado em Direito do Ordenamento, do Urbanismo e do Ambiente, pela mesma faculdade, que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Diretor da Unidade de Apoio ao Conselho Diretivo.
 
-Assim, para o preenchimento e exercício do lugar de Diretor, cargo de direção intermédia de 1.º grau, da Unidade de Apoio ao Conselho Diretivo, depois de ponderado o curriculum e desempenho do Licenciado em Direito pela Faculdade de Direito da Universidade de Coimbra, Rui Manuel Palmeiro dos Santos, o Conselho Diretivo, em sua reunião extraordinária, de 17 de junho de 2026, deliberou pela sua nomeação em regime de substituição para o exercício do cargo.
+Assim, para o preenchimento e exercício do lugar de Diretor, cargo de direção intermédia de 1.º grau, da Unidade de Apoio ao Conselho Diretivo, depois de ponderado o curriculum e desempenho do Licenciado em Direito pela Faculdade de Direito da Universidade de Coimbra, [nome], o Conselho Diretivo, em sua reunião extraordinária, de 17 de junho de 2026, deliberou pela sua nomeação em regime de substituição para o exercício do cargo.
 
 A presente nomeação em regime de substituição é efetuada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos).
 

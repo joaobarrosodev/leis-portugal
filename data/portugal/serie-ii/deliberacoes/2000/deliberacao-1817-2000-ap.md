@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1817/2000 - AP. - Por deliberação de 6 de Setembro de 2000 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Luíza Maria Moura Dias Rodrigues e Maria Filomena Martins Lucas Mazzetti - nomeadas, definitivamente, precedendo concurso, enfermeiras especialistas na área de saúde infantil e pediátrica do quadro deste Centro, com efeitos a partir de 18 de Setembro de 2000.
+[nome] - nomeadas, definitivamente, precedendo concurso, enfermeiras especialistas na área de saúde infantil e pediátrica do quadro deste Centro, com efeitos a partir de 18 de Setembro de 2000.
 
-Maria Ester Monteiro Tereno e Olímpia Conceição Pires Aguiar Portela Costa - nomeadas, definitivamente, precedendo concurso, enfermeiras-chefes do quadro deste Centro, com efeitos a partir de 18 de Setembro de 2000.
+[nome] - nomeadas, definitivamente, precedendo concurso, enfermeiras-chefes do quadro deste Centro, com efeitos a partir de 18 de Setembro de 2000.
 
 27 de Setembro de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

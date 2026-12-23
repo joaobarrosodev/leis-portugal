@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 4066/2005 - AP. - Por deliberação do conselho de administração de 17 de Novembro de 2005:
 
-Maria do Carmo Neiva Araújo, técnica profissional principal, área de hotelaria - nomeada definitivamente, precedendo concurso, técnica profissional especialista, área de hotelaria, do quadro de pessoal deste Hospital.
+[nome], técnica profissional principal, área de hotelaria - nomeada definitivamente, precedendo concurso, técnica profissional especialista, área de hotelaria, do quadro de pessoal deste Hospital.
 
-Joaquim Correia Marques, técnico profissional principal, área de tipografia - nomeado definitivamente, precedendo concurso, técnico profissional especialista, área de tipografia, do quadro de pessoal deste Hospital.
+[nome], técnico profissional principal, área de tipografia - nomeado definitivamente, precedendo concurso, técnico profissional especialista, área de tipografia, do quadro de pessoal deste Hospital.
 
-José Augusto Ribeiro da Silva, técnico profissional principal, área de carpintaria - nomeado definitivamente, precedendo concurso, técnico profissional especialista, área de carpintaria, do quadro de pessoal deste Hospital.
+[nome], técnico profissional principal, área de carpintaria - nomeado definitivamente, precedendo concurso, técnico profissional especialista, área de carpintaria, do quadro de pessoal deste Hospital.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

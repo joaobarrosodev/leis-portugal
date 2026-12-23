@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 851/2004
 
-Deliberação n.º 851/2004. - A empresa Vedim Pharma (Produtos Químicos e Farmacêuticos), Lda., é titular das autorizações de introdução no mercado (AIM) dos medicamentos Euvifor s, comprimido revestido por película, 2 mg + 1200 mg, consubstanciada na autorização com os registos n.os 9628925 e 9628933, e solução oral, 0,5 mg/ml + 300 mg/ml, consubstanciada na autorização com o registo n.º 9677500, concedidas em 17 de Março de 1988, e Euvifor s, solução oral, 2 mg/10 ml + 1200 mg/10 ml, consubstanciada na autorização com o registo n.º 9677518, concedida em 5 de Janeiro de 1990.
+Deliberação n.º 851/2004. - A empresa [nome] (Produtos Químicos e Farmacêuticos), Lda., é titular das autorizações de introdução no mercado (AIM) dos medicamentos Euvifor s, comprimido revestido por película, 2 mg + 1200 mg, consubstanciada na autorização com os registos n.os 9628925 e 9628933, e solução oral, 0,5 mg/ml + 300 mg/ml, consubstanciada na autorização com o registo n.º 9677500, concedidas em 17 de Março de 1988, e Euvifor s, solução oral, 2 mg/10 ml + 1200 mg/10 ml, consubstanciada na autorização com o registo n.º 9677518, concedida em 5 de Janeiro de 1990.
 
 No âmbito da avaliação do pedido de renovação dos medicamentos supracitados, o INFARMED concluiu que não existe evidência de eficácia nas indicações aprovadas.
 

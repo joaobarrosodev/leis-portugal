@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Assim:
 
 Ao abrigo do n.º 1 do artigo 10.º dos Estatutos da CP - Caminhos de Ferro Portugueses, E. P., aprovados pelo [Decreto-Lei n.º 116/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-1992-303221), de 20 de Junho, e nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, para o período disponível do mandato em curso dos restantes membros do conselho de gerência, os licenciados Tomás Henrique Ferreira Leiria Pinto e Nuno Alexandre Baltazar de Sousa Moreira para os cargos de vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
+1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, para o período disponível do mandato em curso dos restantes membros do conselho de gerência, os licenciados [nome] para os cargos de vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
 
 2 - Para os efeitos do número anterior, os nomeados exercem as respectivas funções em comissão de serviço, nos termos do artigo 17.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro.
 

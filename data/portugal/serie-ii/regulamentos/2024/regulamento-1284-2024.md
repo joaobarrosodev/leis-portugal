@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -3007,7 +3009,7 @@ Entende-se também que a capacidade para perspetivar, conceber e integrar estes 
 
 6.1.2.6 - Redes de acesso
 
-6.1.2.7 - Redes de comunicações de dados (LAN, MAN e WAN)
+6.1.2.7 - Redes de comunicações de dados (LAN, [nome])
 
 6.1.2.8 - Redes e sistemas de teledifusão
 

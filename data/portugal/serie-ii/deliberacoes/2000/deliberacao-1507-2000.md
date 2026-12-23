@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1507/2000
 
-Deliberação n.º 1507/2000. - Por deliberação de 24 de Novembro de 2000 do conselho directivo desta instituição, na sequência do despacho conjunto n.º 561/98, de 26 de Julho, da Presidência do Conselho de Ministros e Ministérios das Finanças e do Trabalho e da Solidariedade, autorizada a celebração de contrato de trabalho a termo certo, pelo prazo de um ano, no âmbito do combate à fraude e evasão contributiva, com a assistente administrativa Paula Renata Marreiros Lopes, com a remuneração mensal correspondente ao escalão 1, índice 191, com início em 30 de Novembro de 2000.
+Deliberação n.º 1507/2000. - Por deliberação de 24 de Novembro de 2000 do conselho directivo desta instituição, na sequência do despacho conjunto n.º 561/98, de 26 de Julho, da Presidência do Conselho de Ministros e Ministérios das Finanças e do Trabalho e da Solidariedade, autorizada a celebração de contrato de trabalho a termo certo, pelo prazo de um ano, no âmbito do combate à fraude e evasão contributiva, com a assistente administrativa [nome], com a remuneração mensal correspondente ao escalão 1, índice 191, com início em 30 de Novembro de 2000.
 
 24 de Novembro de 2000. - Pelo Conselho Directivo, o Vogal, Jorge Manuel do Nascimento Botelho.

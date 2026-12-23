@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +103,11 @@ Nos termos das disposições da alínea f) do n.º 1 do artigo 5.º do [Decreto-
 
 Onde se lê:
 
-«I - Com efeitos imediatos a partir de 5 de abril de 2023, a cessação das funções de Diana Margarida Furtado de Sá e Pina como membro do Gabinete de apoio à vereação;»
+«I - Com efeitos imediatos a partir de 5 de abril de 2023, a cessação das funções de [nome] como membro do Gabinete de apoio à vereação;»
 
 deve ler-se:
 
-«I - Com efeitos imediatos a partir de 9 de abril de 2023, a cessação das funções de Diana Margarida Furtado de Sá e Pina como membro do Gabinete de Apoio à Vereação;».
+«I - Com efeitos imediatos a partir de 9 de abril de 2023, a cessação das funções de [nome] como membro do Gabinete de Apoio à Vereação;».
 
 11 de maio de 2023. - A Presidente da Câmara Municipal das Lajes do Pico, Ana Catarina Terra Brum.
 

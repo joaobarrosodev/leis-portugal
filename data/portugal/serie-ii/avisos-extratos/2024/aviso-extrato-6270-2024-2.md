@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,13 +103,13 @@ Classificação final:
 
 | Ordenação | Candidatos admitidos | Classificação |
 | --- | --- | --- |
-| 1.º | Alexandra Margarida Ribeiro Brás | 15,25 valores |
-| 2.º | Ana Sofia Pereira Gomes | 14,85 valores |
-| 3.º | Susete Nunes Peres | 12,75 valores |
-| 4.º | Andreia Isabel da Cruz Figueiredo Fonseca | 11,7 valores |
-| 5.º | Inês Sofia Silva Lúcio | 9,7 valores |
-| 6.º | Ana Rita Marques Silva | 7,75 valores |
-| 7.º | Ana Rita Moreira Guerreiro | 7,42 Valores |
+| 1.º | [nome] | 15,25 valores |
+| 2.º | [nome] | 14,85 valores |
+| 3.º | [nome] | 12,75 valores |
+| 4.º | [nome] | 11,7 valores |
+| 5.º | [nome] | 9,7 valores |
+| 6.º | [nome] | 7,75 valores |
+| 7.º | [nome] | 7,42 Valores |
 
 4 de março de 2024. - A Diretora do Serviço de Gestão de Recursos Humanos, Elisabete Rebelo Mendes.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Adicionalmente, o mesmo sistema partilhado de bicicletas, (i) terá ganhos evide
 
 A utilização de bicicletas, como alternativa de deslocação aos modos de transporte habituais, permite, assim, uma nova forma de transporte, não poluente, quer para tarefas do dia-a-dia dos cidadãos, quer para atividades de lazer, cultura ou turismo, para além de promover o exercício físico e a ocupação dos tempos livres.
 
-O mesmo sistema irá, também, promover a acessibilidade a serviços públicos e potenciar multimodalidade entre diferentes meios de transporte, sendo que para tal os pontos de partilha de bicicleta vão ser colocados nas imediações de serviços públicos, que garantam possibilidade de estacionamento automóvel, a saber: (i) Parque 25 de Abril, em Benavente; (ii) Praça do Município, em Benavente, (iii) parque Ruy Luís Gomes, em Samora Correia e (iv) Urbanização da Lezíria, em Samora Correia.
+O mesmo sistema irá, também, promover a acessibilidade a serviços públicos e potenciar multimodalidade entre diferentes meios de transporte, sendo que para tal os pontos de partilha de bicicleta vão ser colocados nas imediações de serviços públicos, que garantam possibilidade de estacionamento automóvel, a saber: (i) Parque 25 de Abril, em Benavente; (ii) Praça do Município, em Benavente, (iii) parque [nome], em Samora Correia e (iv) Urbanização da Lezíria, em Samora Correia.
 
 A utilização do sistema partilhado de bicicletas do Município de Benavente será gratuita e o seu âmbito de circulação abrange todas a área territorial do Concelho de Benavente.
 
@@ -135,7 +137,7 @@ O presente Regulamento estabelece as normas gerais de funcionamento do Sistema d
 
 1 - A utilização do Sistema depende de um registo prévio de adesão a efetuar, durante os dias úteis, nos seguintes postos de atendimento municipais: edifício-sede da Câmara Municipal, em Benavente; Piscinas Municipais de Benavente e Extensão de Serviços, em Samora Correia -, ou requisitado diretamente e também ao fim de semana e nos feriados, nos serviços on line do Município de Benavente e na aplicação informática específica para o efeito.
 
-2 - As bicicletas do Sistema poderão ser levantadas nos pontos de partilha/estações disponibilizados pelo Município de Benavente, a saber: (i) Parque 25 de Abril, em Benavente; (ii) Praça do Município, em Benavente, (iii) parque Ruy Luís Gomes, em Samora Correia e (iv) Urbanização da Lezíria, em Samora Correia.
+2 - As bicicletas do Sistema poderão ser levantadas nos pontos de partilha/estações disponibilizados pelo Município de Benavente, a saber: (i) Parque 25 de Abril, em Benavente; (ii) Praça do Município, em Benavente, (iii) parque [nome], em Samora Correia e (iv) Urbanização da Lezíria, em Samora Correia.
 
 3 - Poderão ser criadas estações virtuais temporárias para levantamento/desbloqueio de bicicletas, em eventos locais que não são servidos por pontos de partilha/estações ou para a realização de testes de viabilidade de implementação de novas estações físicas.
 
@@ -201,7 +203,7 @@ b) Utilizador ocasional.
 
 ###### Artigo 6.º — Localização dos pontos de partilha/estações
 
-1 - As bicicletas poderão ser levantadas nos pontos de partilha/estações disponibilizados pelo Município de Benavente, a saber: (i) Parque 25 de Abril, em Benavente; (ii) Praça do Município, em Benavente, (iii) parque Ruy Luís Gomes, em Samora Correia e (iv) Urbanização da Lezíria, em Samora Correia.
+1 - As bicicletas poderão ser levantadas nos pontos de partilha/estações disponibilizados pelo Município de Benavente, a saber: (i) Parque 25 de Abril, em Benavente; (ii) Praça do Município, em Benavente, (iii) parque [nome], em Samora Correia e (iv) Urbanização da Lezíria, em Samora Correia.
 
 2 - O Município de Benavente poderá ampliar os pontos de partilha/estações do Sistema de Bicicletas Partilhadas do Município de Benavente.
 

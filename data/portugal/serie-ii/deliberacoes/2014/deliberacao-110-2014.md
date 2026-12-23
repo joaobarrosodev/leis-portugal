@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2017346:por
 title: Deliberação n.º 110/2014
 short_title: null
-summary: Consolidação de forma definitiva da mobilidade interna na categoria da técnica superior Eleonora de Jesus Fernandes
-  Paixão da carreira técnica superior
+summary: Consolidação de forma definitiva da mobilidade interna na categoria da técnica superior [nome] da carreira técnica
+  superior
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Deliberação n.º 110/2014
 
-Por deliberação do Conselho Diretivo, da ARS Alentejo, I. P., proferida em 23/10/2013, e mediante a concordância por parte do serviço de origem em 02/01/2014, foi autorizada a consolidação de forma definitiva, da mobilidade interna na categoria, da técnica superior, da carreira técnica superior, Eleonora de Jesus Fernandes Paixão, nos termos do artigo 64.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, alterado pela [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769) de 30 de dezembro e [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448) de 31 de dezembro, do mapa de pessoal do Instituto Nacional de Saúde - Dr. Ricardo Jorge, para o mapa de pessoal da ARS Alentejo, I. P., com efeitos ao dia 01/02/2014.
+Por deliberação do Conselho Diretivo, da ARS Alentejo, I. P., proferida em 23/10/2013, e mediante a concordância por parte do serviço de origem em 02/01/2014, foi autorizada a consolidação de forma definitiva, da mobilidade interna na categoria, da técnica superior, da carreira técnica superior, [nome], nos termos do artigo 64.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, alterado pela [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769) de 30 de dezembro e [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448) de 31 de dezembro, do mapa de pessoal do Instituto Nacional de Saúde - Dr. [nome], para o mapa de pessoal da ARS Alentejo, I. P., com efeitos ao dia 01/02/2014.
 
 15 de janeiro de 2014. - A Vogal do Conselho Diretivo, Paula Alexandra Ângelo Ribeiro Marques.
 

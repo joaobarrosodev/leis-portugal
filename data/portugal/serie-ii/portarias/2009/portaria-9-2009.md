@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,19 +84,19 @@ validation:
 
 # Portaria n.º 9/2009
 
-Manda o Chefe do Estado-Maior da Armada, promover no posto de Segundo-Tenente Aluno da classe Médicos Navais, pela ordem que vão indicados a contar de 01 de Outubro de 2008, os Guarda-Marinha do Curso "VALM Botelho de Sousa", que concluíram com aproveitamento o 6.º ano, de acordo com o despacho n.º 77/2004 de 29 de Novembro do Almirante CEMA, nos termos da alínea c) do n.º 1 do artigo 68.º do EMFAR.
+Manda o Chefe do Estado-Maior da Armada, promover no posto de Segundo-Tenente Aluno da classe Médicos Navais, pela ordem que vão indicados a contar de 01 de Outubro de 2008, os Guarda-Marinha do Curso "[nome]", que concluíram com aproveitamento o 6.º ano, de acordo com o despacho n.º 77/2004 de 29 de Novembro do Almirante CEMA, nos termos da alínea c) do n.º 1 do artigo 68.º do EMFAR.
 
 Médicos navais
 
-24702 Tiago Filipe de Melo Porfírio Costa
+[número] [nome]
 
-20302 Leonor Neto Lopes
+[número] [nome]
 
-20402 Andreia Filipa Guedes Teixeira
+[número] [nome]
 
-20502 Moisés Alexandre de Santos Henriques
+[número] [nome]
 
-20002 Cristina Isabel Vaz Pereira
+[número] [nome]
 
 Os vencimentos do novo posto são devidos a partir de 1 de Outubro de 2008, nos termos do n.º 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
 

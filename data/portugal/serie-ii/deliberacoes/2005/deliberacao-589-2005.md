@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 589/2005. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 31 de Março de 2005:
 
-Aníbal Artur Maher Joubert Chaves Cordeiro, técnico superior de 2.ª classe do quadro de pessoal do Instituto da Segurança Social, I. P. - nomeado, na sequência de concurso, técnico superior de 1.ª classe do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerado pelo escalão 1, índice 460, considerando-se exonerado do lugar anterior a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico superior de 2.ª classe do quadro de pessoal do Instituto da Segurança Social, I. P. - nomeado, na sequência de concurso, técnico superior de 1.ª classe do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerado pelo escalão 1, índice 460, considerando-se exonerado do lugar anterior a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 4 de Abril de 2005. - A Directora de Carreiras e Desenvolvimento, Isabel Rodrigues.

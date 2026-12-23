@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Para os devidos efeitos se declara que o [Despacho n.º 5640/2022](https://diari
 
 1 - Onde se lê «Despacho P.Porto/P-080/2018, de 1 de agosto» deve ler-se «Despacho P.PORTO/P-018/2022, de 20 de abril».
 
-2 - Onde se lê «requeridas pelo candidato Rudi Miguel Azevedo de Jesus.» deve ler-se «requeridas pelo candidato José Paulo de Sousa Barbosa.».
+2 - Onde se lê «requeridas pelo candidato [nome].» deve ler-se «requeridas pelo candidato [nome].».
 
 11 de maio de 2022. - O Presidente da ESHT, Prof. Doutor Fernando Flávio Ferreira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 546/2003 - AP. - Por deliberação do conselho de administração de 26 de Março de 2003:
 
-Marino José Rocha Borges, técnico de análises clínicas e saúde pública de 2.ª classe do quadro do Hospital de São Bernardo, Setúbal - nomeado, após concurso interno geral de ingresso, técnico de análises clínicas e saúde pública de 2.ª classe do quadro deste Hospital, ficando exonerado do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], técnico de análises clínicas e saúde pública de 2.ª classe do quadro do Hospital de São Bernardo, Setúbal - nomeado, após concurso interno geral de ingresso, técnico de análises clínicas e saúde pública de 2.ª classe do quadro deste Hospital, ficando exonerado do lugar anterior a partir da data da aceitação do novo lugar.
 
 28 de Março de 2003. - O Director, Alfredo Lacerda Cabral.

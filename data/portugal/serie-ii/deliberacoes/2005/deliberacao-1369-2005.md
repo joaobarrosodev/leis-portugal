@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1369/2005. - Por deliberação de 28 de Setembro de 2005 do conselho de administração deste Centro, produzindo efeitos à mesma data:
 
-José Francisco Carvalho Eufrásio, assistente graduado de cirurgia maxilo-facial, da carreira médica hospitalar, do quadro deste Centro - nomeado director do serviço de estomatologia e cirurgia maxilo-facial. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduado de cirurgia maxilo-facial, da carreira médica hospitalar, do quadro deste Centro - nomeado director do serviço de estomatologia e cirurgia maxilo-facial. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Outubro de 2005. - O Administrador Hospitalar, Carlos Gante.

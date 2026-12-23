@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 939/2006
 
-Por deliberação do conselho de administração do Instituto de Oftalmologia do Dr. Gama Pinto de 24 de Maio de 2006, a Dr.ª Maria Henriqueta das Neves Abreu, assistente graduada de anestesiologia, escalão 4, índice 175, do quadro de pessoal do Instituto de Oftalmologia do Dr. Gama Pinto, foi nomeada, precedendo concurso, chefe de serviço de anestesiologia, escalão 2, índice 185, do quadro de pessoal do Instituto de Oftalmologia do Dr. Gama Pinto, com efeitos a 1 de Junho de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Instituto de Oftalmologia do Dr. [nome] de 24 de Maio de 2006, a Dr.ª [nome], assistente graduada de anestesiologia, escalão 4, índice 175, do quadro de pessoal do Instituto de Oftalmologia do Dr. [nome], foi nomeada, precedendo concurso, chefe de serviço de anestesiologia, escalão 2, índice 185, do quadro de pessoal do Instituto de Oftalmologia do Dr. [nome], com efeitos a 1 de Junho de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 1 de Junho de 2006. - O Administrador-Delegado, J. Pereira Né.

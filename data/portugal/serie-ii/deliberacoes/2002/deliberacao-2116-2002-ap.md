@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2116/2002 - AP. - Por deliberação do conselho de administração de 4 de Setembro de 2002:
 
-Vera Mónica de Almeida da Cunha - nomeada assistente administrativa, após concurso externo geral de ingresso (escalão 1, índice 192), com efeitos à data da assinatura do termo de posse. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada assistente administrativa, após concurso externo geral de ingresso (escalão 1, índice 192), com efeitos à data da assinatura do termo de posse. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 10 de Outubro de 2002. - A Administradora-Delegada, Maria Regina Vieira.

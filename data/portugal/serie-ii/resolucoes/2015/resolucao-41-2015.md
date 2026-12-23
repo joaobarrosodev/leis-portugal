@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,9 +119,9 @@ Assim:
 
 Nos termos da alínea c) do n.º 1 do artigo 3.º da [Lei n.º 108/91](https://diariodarepublica.pt/dr/detalhe/lei/108-1991-674430), de 17 de agosto, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar como representante efetiva do Governo no Conselho Económico e Social (CES) a Dr.ª Mariana Ribeiro Ferreira, ex-presidente do conselho diretivo do Instituto da Segurança Social, I. P.
+1 - Exonerar como representante efetiva do Governo no Conselho Económico e Social (CES) a Dr.ª [nome], ex-presidente do conselho diretivo do Instituto da Segurança Social, I. P.
 
-2 - Designar como representante efetiva do Governo no CES, em substituição da representante referida no número anterior, a Prof.ª Doutora Ana Clara de Sousa Birrento Matos Silva, presidente do conselho diretivo do Instituto da Segurança Social, I. P.
+2 - Designar como representante efetiva do Governo no CES, em substituição da representante referida no número anterior, a Prof.ª [nome], presidente do conselho diretivo do Instituto da Segurança Social, I. P.
 
 3 - Determinar que a presente resolução produz efeitos à data da sua aprovação.
 
@@ -127,8 +129,6 @@ Nos termos da alínea c) do n.º 1 do artigo 3.º da [Lei n.º 108/91](https://d
 
 ## ANEXO — Sinopse curricular
 
-Ana Clara de Sousa Birrento Matos Silva
-
-Ana Clara de Sousa Birrento Matos Silva, casada e com um filho, é natural de Benavente. Nasceu em 31 de dezembro de 1961 e reside em Vila Nogueira de Azeitão, Concelho de Setúbal. Licenciada em Línguas e Literaturas Modernas pela Universidade de Lisboa, é doutorada em Literatura Inglesa pela Universidade de Évora, onde exerceu, desde 1986, atividade docente no Departamento de Linguística e Literaturas, sendo, igualmente, investigadora do Centro de Estudos em Letras da mesma Universidade, e autora de livros e de artigos científicos sobre questões de cultura, discurso político, identidade e representação. Ao longo dos anos desempenhou várias funções de gestão na referida Universidade, de onde se destacam os cargos de Presidente do Conselho de Departamento, Vice-Presidente do Conselho Diretivo da Área de Ciências Humanas e Sociais, membro do Conselho Científico Geral da Universidade, Diretora da Biblioteca Geral e Vice-Presidente da Assembleia de Representantes da Escola de Ciências Sociais. Desde 23 de dezembro de 2011 é Diretora de Segurança Social do Centro Distrital de Setúbal.
+[…]
 
 208951638

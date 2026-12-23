@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 940/2009
 
-Considerando que o Ministério da Cultura, atendendo aos objectivos inscritos no Programa do XVII Governo Constitucional em matéria de apoio à difusão das artes e de consolidação, qualificação e dinamização das redes de equipamentos culturais, está a promover a execução de uma operação integrada de requalificação e reabilitação da Casa das Artes, sita na Rua de Ruben A, 210, na cidade do Porto, para criação de um espaço vocacionado para a exibição regular de obras integrantes do património histórico fílmico e audiovisual nacional e estrangeiro, orçada em (euro) 1 250 000, acrescido de IVA à taxa legal;
+Considerando que o Ministério da Cultura, atendendo aos objectivos inscritos no Programa do XVII Governo Constitucional em matéria de apoio à difusão das artes e de consolidação, qualificação e dinamização das redes de equipamentos culturais, está a promover a execução de uma operação integrada de requalificação e reabilitação da Casa das Artes, sita na Rua [morada], na cidade do Porto, para criação de um espaço vocacionado para a exibição regular de obras integrantes do património histórico fílmico e audiovisual nacional e estrangeiro, orçada em (euro) 1 250 000, acrescido de IVA à taxa legal;
 
 Considerando o disposto no artigo 25.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, que estabelece o regime de administração financeira do Estado, na parte que diz respeito à assunção de encargos em mais de um ano económico, bem com a demais legislação aplicável:
 

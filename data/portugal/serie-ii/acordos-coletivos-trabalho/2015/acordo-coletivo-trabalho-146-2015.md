@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Acordo Coletivo de Empregador Público celebrado entre o Município de Valpaços
 
 Preâmbulo
 
-O Regime do Contrato de Trabalho Em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, doravante designado por RCTFP, introduziu a figura da contratação pública no âmbito da Administração Pública, determinando o artigo 346.º que o Estado deve promover a contratação coletiva, de modo a que os regimes previstos em acordos coletivos de trabalho sejam aplicáveis ao maior número de trabalhadores e entidades empregadoras públicas e, no que respeita à Administração Local, como forma de regulamentar determinadas matérias das relações de trabalho, nomeadamente no que respeitam à duração e organização do tempo de trabalho. Assim, atendendo às especificidades dos serviços que o Município de Valpaços presta aos seus munícipes e utentes, aos meios disponíveis para a prossecução das suas atribuições e competências e aos interesses legítimos dos trabalhadores desta Autarquia, é celebrado ao abrigo do disposto nas alíneas a) e b) do n.º 3 e dos n.os 6 e 9 do artigo 347.º, do RCTFP, o presente Acordo Coletivo de Entidade de Empregadora Pública, entre o Município de Valpaços, aqui representado pelo Presidente da Câmara Municipal, Amílcar Rodrigues Alves Castro de Almeida, o Sr. Secretário de Estado da Administração Pública, José Leite Martins, o STAL Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por Baltazar Afonso Ferreira Gonçalves e Carlos Fernando Costa Martins, o SINTAP- Sindicato dos Trabalhadores da Administração Pública e de Identidades com Fins Públicos, representado por Fernando Gonçalves Fraga e o Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, representado por António Manuel Alves Serafim e Marla Sofia Jesus Guedes Pereira.
+O Regime do Contrato de Trabalho Em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, doravante designado por RCTFP, introduziu a figura da contratação pública no âmbito da Administração Pública, determinando o artigo 346.º que o Estado deve promover a contratação coletiva, de modo a que os regimes previstos em acordos coletivos de trabalho sejam aplicáveis ao maior número de trabalhadores e entidades empregadoras públicas e, no que respeita à Administração Local, como forma de regulamentar determinadas matérias das relações de trabalho, nomeadamente no que respeitam à duração e organização do tempo de trabalho. Assim, atendendo às especificidades dos serviços que o Município de Valpaços presta aos seus munícipes e utentes, aos meios disponíveis para a prossecução das suas atribuições e competências e aos interesses legítimos dos trabalhadores desta Autarquia, é celebrado ao abrigo do disposto nas alíneas a) e b) do n.º 3 e dos n.os 6 e 9 do artigo 347.º, do RCTFP, o presente Acordo Coletivo de Entidade de Empregadora Pública, entre o Município de Valpaços, aqui representado pelo Presidente da Câmara Municipal, Amílcar Rodrigues Alves Castro de Almeida, o Sr. Secretário de Estado da Administração Pública, José Leite Martins, o STAL Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por [nome], o SINTAP- Sindicato dos Trabalhadores da Administração Pública e de Identidades com Fins Públicos, representado por [nome] e o Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, representado por [nome].
 
 Neste sentido, é estabelecido o presente Acordo de Entidade Empregadora Pública.
 
@@ -455,19 +457,19 @@ Pelas Associações Sindicais:
 
 STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Baltazar Afonso Ferreira Gonçalves, na qualidade de Vice-Tesoureiro, membro da Direção Nacional e Mandatário, por efeitos do disposto no artigo 48.º dos Estatutos do STAL.
+[nome], na qualidade de Vice-Tesoureiro, membro da Direção Nacional e Mandatário, por efeitos do disposto no artigo 48.º dos Estatutos do STAL.
 
-Carlos Fernando Costa Martins, na qualidade de membro da Direção Nacional e Mandatário.
+[nome], na qualidade de membro da Direção Nacional e Mandatário.
 
 SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Fernando Gonçalves Fraga, na qualidade de membro do Secretariado Nacional e mandatário.
+[nome], na qualidade de membro do Secretariado Nacional e mandatário.
 
 STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte:
 
-António Manuel Alves Serafim, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
-Marla Sofia Jesus Guedes Pereira, membro da Direção, na qualidade de mandatário.
+[nome], membro da Direção, na qualidade de mandatário.
 
 Depositado em 30 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 153/2015, a fls. 55 do Livro n.º 1.
 

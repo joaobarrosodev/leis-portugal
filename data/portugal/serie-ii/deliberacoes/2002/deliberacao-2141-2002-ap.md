@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2141/2002 - AP. - Por deliberação do conselho de administração de 18 de Julho de 2002:
 
-Ana Paula Gomes Pereira, Carmen Salomé Ranhola Ferreira Lourenço, Eugénia Maria Vieira Alves Moreira, Maria da Conceição Silva Canedo Fonseca, Maria Madalena Kilberg Mendes Santos, Rosa Branca Ferreira Silva Teixeira, Sandra Mónica Fonseca Madureira Costa, Sílvia Almeida Barbosa, Susana Cristina Pereira Lima Moreira e Susana Jesus Nunes Saraiva Mota - nomeadas provisoriamente, precedendo concurso, auxiliares de acção médica do quadro de pessoal do Hospital do Conde de Ferreira, com a remuneração mensal correspondente ao 1.º escalão, índice 137. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeadas provisoriamente, precedendo concurso, auxiliares de acção médica do quadro de pessoal do Hospital do Conde de Ferreira, com a remuneração mensal correspondente ao 1.º escalão, índice 137. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 10 de Outubro de 2002. - O Administrador-Delegado, Nuno Valença Ferreira.

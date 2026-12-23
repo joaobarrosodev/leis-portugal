@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1472213:por
 title: Declaração de Rectificação n.º 869/2011
 short_title: null
-summary: Rectifica a celebração de contrato de trabalho em funções públicas com José da Graça Temudo Mouzinho
+summary: Rectifica a celebração de contrato de trabalho em funções públicas com [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Declaração de rectificação n.º 869/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 28, de 9 de Fevereiro de 2011, a deliberação (extracto) n.º 418/2011, rectifica-se que onde se lê «foi autorizada a celebração de Contrato de Trabalho em Funções Públicas por tempo indeterminado, com o Dr. José da Graça Temudo Mouzinho, na categoria de Assistente Graduado Sénior do mapa de pessoal deste Hospital.» deve ler-se «foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com o Dr. José da Graça Temudo Mouzinho na categoria de assistente graduado sénior do mapa de pessoal deste Hospital, após cumprimento de todos os preceitos legais estabelecidos para o efeito e salvaguardado o definido no n.º 11 do artigo 24.º da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de Dezembro.»
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 28, de 9 de Fevereiro de 2011, a deliberação (extracto) n.º 418/2011, rectifica-se que onde se lê «foi autorizada a celebração de Contrato de Trabalho em Funções Públicas por tempo indeterminado, com o Dr. [nome], na categoria de Assistente Graduado Sénior do mapa de pessoal deste Hospital.» deve ler-se «foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com o Dr. [nome] na categoria de assistente graduado sénior do mapa de pessoal deste Hospital, após cumprimento de todos os preceitos legais estabelecidos para o efeito e salvaguardado o definido no n.º 11 do artigo 24.º da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de Dezembro.»
 
 ([Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, e do Regulamento dos Concursos de Provimento para Chefe de Serviço da Carreira Médica Hospitalar, aprovado pela [Portaria n.º 177/97](https://diariodarepublica.pt/dr/detalhe/portaria/177-1997-515026), de 11 de Março.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 796/2002
 
-Deliberação n.º 796/2002. - O conselho de administração (CA), ao abrigo da alínea d) da cláusula VIII do protocolo que criou o Centro de Formação Profissional da Indústria de Construção Civil e Obras Públicas do Norte (CICCOPN), homologado pela [Portaria n.º 559/87](https://diariodarepublica.pt/dr/detalhe/portaria/559-1987-419872), de 6 de Julho, delega no director do Centro, engenheiro Amílcar José Romeiro de Sampaio Rodrigues, competência para exercer os seguintes poderes:
+Deliberação n.º 796/2002. - O conselho de administração (CA), ao abrigo da alínea d) da cláusula VIII do protocolo que criou o Centro de Formação Profissional da Indústria de Construção Civil e Obras Públicas do Norte (CICCOPN), homologado pela [Portaria n.º 559/87](https://diariodarepublica.pt/dr/detalhe/portaria/559-1987-419872), de 6 de Julho, delega no director do Centro, engenheiro [nome], competência para exercer os seguintes poderes:
 
 1 - No âmbito da gestão corrente:
 

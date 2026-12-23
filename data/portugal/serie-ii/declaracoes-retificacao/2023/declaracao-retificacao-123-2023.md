@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Contratação de assistentes operacionais para o exercício de funções públic
 
 Para os efeitos, retifica-se o [Aviso n.º 1868/2023](https://diariodarepublica.pt/dr/detalhe/aviso/1868-2023-206563367), publicado no Diário da República, 2.ª série, n.º 19, de 26 de janeiro de 2023, a p. 535.
 
-Onde se lê «contrato de trabalho em funções públicas por tempo indeterminado, com o trabalhador José Manuel Salgueiro Martinho, Posição Remuneratória 1.ª, Nível 5» deve ler-se «contrato de trabalho em funções públicas por tempo indeterminado com o trabalhador Carlos Alberto Dinis Ferreira, posição remuneratória 1.ª, nível 5».
+Onde se lê «contrato de trabalho em funções públicas por tempo indeterminado, com o trabalhador [nome], Posição Remuneratória 1.ª, Nível 5» deve ler-se «contrato de trabalho em funções públicas por tempo indeterminado com o trabalhador [nome], posição remuneratória 1.ª, nível 5».
 
 31 de janeiro de 2023. - A Vogal do Conselho de Administração, Maria Piedade Mendes.
 

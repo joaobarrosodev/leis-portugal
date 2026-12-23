@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:220169682:por
 title: Portaria n.º 452/2023
 short_title: null
-summary: Nomeação da 20294, Capitão-de-Fragata Mónica Alexandra Pereira Martins, para o cargo de capitão do porto da Póvoa
-  de Varzim e, em regime de acumulação, para o cargo de capitão do porto de Vila do Conde
+summary: Nomeação da [número], Capitão-de-Fragata [nome], para o cargo de capitão do porto da Póvoa de Varzim e, em regime
+  de acumulação, para o cargo de capitão do porto de Vila do Conde
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,8 +91,8 @@ validation:
 
 ###### Artigo único
 
-Ao abrigo do disposto no n.º 4, do artigo 18.º, do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, manda o Almirante Autoridade Marítima Nacional nomear a 20294 Capitão-de-fragata Mónica Alexandra Pereira Martins para o cargo de Capitão do Porto da Póvoa de Varzim, e, em regime de acumulação, para o cargo de Capitão do Porto de Vila do Conde, com efeitos à data de tomada da posse, em substituição do 22389 Capitão-de-fragata Bruno António Teixeira Ferreira Teles, que fica exonerado dos referidos cargos naquela data.
+Ao abrigo do disposto no n.º 4, do artigo 18.º, do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, manda o Almirante Autoridade Marítima Nacional nomear a [número] Capitão-de-fragata [nome] para o cargo de Capitão do Porto da Póvoa de Varzim, e, em regime de acumulação, para o cargo de Capitão do Porto de Vila do Conde, com efeitos à data de tomada da posse, em substituição do [número] Capitão-de-fragata [nome], que fica exonerado dos referidos cargos naquela data.
 
-27-07-2023. - O Almirante da Autoridade Marítima Nacional, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
+27-07-2023. - O Almirante da Autoridade Marítima Nacional, [nome], Almirante.
 
 316736637

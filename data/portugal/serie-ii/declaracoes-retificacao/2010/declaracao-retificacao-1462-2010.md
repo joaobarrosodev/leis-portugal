@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,181 +106,181 @@ Candidatos aprovados:
 
 Candidatos excluídos:
 
-Agostinho Manuel Pereira Cunha - a), b).
+[nome] - a), b).
 
-Albano José Simões Baia - a), b).
+[nome] - a), b).
 
-Alexandre Filipe Lopes Ameixinha - a).
+[nome] - a).
 
-Alice Constantino António Medroa - n).
+[nome] - n).
 
-Álvaro Bernardo Nunes Ferreira José - a), b).
+[nome] - a), b).
 
-André Filipe da Silva Pereira Garcez - a), b), i).
+[nome] - a), b), i).
 
-Antero Rodrigues Cardoso - g), j).
+[nome] - g), j).
 
-Antónia Maria Pais do Vale - g).
+[nome] - g).
 
-António Carlos Rodrigues da Cruz Chaves - a), b), c), d), e), f), g).
+[nome] - a), b), c), d), e), f), g).
 
-Armandina Susano Ribeiro - l).
+[nome] - l).
 
-Bruno Gonçalo Rodrigues Fernandes Pinto - n).
+[nome] - n).
 
-Bruno Miguel Almeida Morais - a), b).
+[nome] - a), b).
 
-Bruno Miguel Sousa Carvalho - a), b), f).
+[nome] - a), b), f).
 
-Carla Maria Barbosa Silva - a), b), c), d), e).
+[nome] - a), b), c), d), e).
 
-Carla Sofia Coutinho Damásio - a), b).
+[nome] - a), b).
 
-Carlos Manuel da Costa Marques - a), b), c), d), e).
+[nome] - a), b), c), d), e).
 
-Carlos Miguel Clemente Reis - a), b).
+[nome] - a), b).
 
-Carmen Dolores de Jesus Gago - a), b).
+[nome] - a), b).
 
-Cátia Filipa Carvalho Mira - a), b).
+[nome] - a), b).
 
-Cecília Maria Andrade Quadros - a), b).
+[nome] - a), b).
 
-Cláudia Emanuela Ferreira da Cruz - a).
+[nome] - a).
 
-Cláudia Margarida da Fonseca Estrela - a), b).
+[nome] - a), b).
 
-Cláudia Margarida Martins da Nóbrega - a), b).
+[nome] - a), b).
 
-Cláudia Sofia Coelho Lameiras - a), b), f).
+[nome] - a), b), f).
 
-Cláudio Jorge Correia da Silva - n).
+[nome] - n).
 
-Daniel Rosa Fernandes - a), b).
+[nome] - a), b).
 
-David Miguel Claro Martins - a).
+[nome] - a).
 
-Edite Marina Nóbrega - a).
+[nome] - a).
 
-Elisabete da Conceição França Bettencourt - a), b).
+[nome] - a), b).
 
-Etelvina Margarida Vicente Jesus - a).
+[nome] - a).
 
-Filipe André Mariquitos Dias - a), b).
+[nome] - a), b).
 
-Gaspar Manuel Mo Lage - a), b).
+[nome] - a), b).
 
-Gisela Cristina da Rocha Basílio - a).
+[nome] - a).
 
-Helder Luís Sanches Pinho - m).
+[nome] - m).
 
-Helder Miguel da Silva Gonçalves - a).
+[nome] - a).
 
-Hugo André Martins Geraldes - a), b).
+[nome] - a), b).
 
-Hugo Emanuel Cardoso Gaiola Brissos - a), b), h), k).
+[nome] - a), b), h), k).
 
-João Gilberto Filipe Vaz Marques - a), b), c), d), e), f), g).
+[nome] - a), b), c), d), e), f), g).
 
-João Miguel Duque de Carvalho - a), b).
+[nome] - a), b).
 
-João Paulo da Conceição Fernandes - a).
+[nome] - a).
 
-João Pedro Lourenço E Silva - n).
+[nome] - n).
 
-João Vitor Dutra Cabeceiras - a), b), e).
+[nome] - a), b), e).
 
-Joaquim José Piteira Marques - a), b).
+[nome] - a), b).
 
-Jorge Cangi - a).
+[nome] - a).
 
-José Nelson da Silva Nunes - a).
+[nome] - a).
 
-José Secuna Embalo - a), b), c), d), g).
+[nome] - a), b), c), d), g).
 
-Júlio Manuel Pinto Morais - l).
+[nome] - l).
 
-Luís Manuel Cordeiro Pacheco - a).
+[nome] - a).
 
-Luísa Maria Martins Gonçalves - g).
+[nome] - g).
 
-Manuel António Gomes - o).
+[nome] - o).
 
-Manuel Augusto Marques Crespo - a), b), f).
+[nome] - a), b), f).
 
-Márcia Conceição Pacheco Sousa - a).
+[nome] - a).
 
-Márcio Bruno Carrola Matos - l).
+[nome] - l).
 
-Marco Alexandre Silva Martins - a), b).
+[nome] - a), b).
 
-Maria Adelina Castanheira Guardado da Silva - g).
+[nome] - g).
 
-Maria Alexandrina Alves Vieira - g).
+[nome] - g).
 
-Maria de Lurdes Póvoa Fonseca dos Santos - a), b), c), d), e), f), g).
+[nome] - a), b), c), d), e), f), g).
 
-Maria do Céu Torres Fernandes - l).
+[nome] - l).
 
-Maria dos Prazeres da Costa Teixeira Colaço - g).
+[nome] - g).
 
-Mária Fátima Coelho Gonçalves Cardoso Silva - a), b), c), d), e).
+[nome] - a), b), c), d), e).
 
-Maria Manuela Rodrigues Fonseca - a), b).
+[nome] - a), b).
 
-Maria Perpétua Martins Sardinha - g).
+[nome] - g).
 
-Maria Teodora da Costa Teixeira - a), b), c), d), e).
+[nome] - a), b), c), d), e).
 
-Mariline da Cruz Gonçalves - a), b).
+[nome] - a), b).
 
-Mário Filipe Veiga Andrade - a), b), f).
+[nome] - a), b), f).
 
-Marta Andreia Pinto Terroso - a), b).
+[nome] - a), b).
 
-Marta Sofia de Araújo Lomba Apolinário dos Santos - a), b).
+[nome] - a), b).
 
-Nuno Filipe da Silva Mesquita - l).
+[nome] - l).
 
-Nuno Manuel Henriques Costa - h).
+[nome] - h).
 
-Octávio Eurico Alves Bitara - a), b).
+[nome] - a), b).
 
-Patrícia Alexandra Alves Amaro - a).
+[nome] - a).
 
-Pedro Miguel Valente Stuart Torrié - n).
+[nome] - n).
 
-Renata Alexandra da Silva Lopes - a), b).
+[nome] - a), b).
 
-Ricardo João Ferreira Ribeiro - a), b).
+[nome] - a), b).
 
-Ricardo Jorge Antunes Rodrigues - a).
+[nome] - a).
 
-Ricardo José Andrade Gomes - n).
+[nome] - n).
 
-Ricardo Manuel de Jesus Teixeira - a), b).
+[nome] - a), b).
 
-Ricardo Manuel Ferreira Estrela - a), b).
+[nome] - a), b).
 
-Rosa Maria Borges Pina - a), b), e).
+[nome] - a), b), e).
 
-Rute Patrícia Nogueira Coutinho - m).
+[nome] - m).
 
-Sandra Marisa Pinhanços Gonçalves - a), b).
+[nome] - a), b).
 
-Sónia Cristina de Castro Coelho - a), b).
+[nome] - a), b).
 
-Sónia Rute de Carvalho Roma Galvão - a), b).
+[nome] - a), b).
 
-Susana Margarida Faustino Gil Silva - n).
+[nome] - n).
 
-Teresa Raquel de Oliveira - a), b), c), d), e), f).
+[nome] - a), b), c), d), e), f).
 
-Tiago Nuno Manuel dos Prazeres - a).
+[nome] - a).
 
-Vítor Fernando Ferreira Silva - l).
+[nome] - l).
 
-Vítor José dos Santos Nogueira - n).
+[nome] - n).
 
 a) Candidato de mobilidade especial, ao abrigo da alínea d) do artigo 54.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro.
 

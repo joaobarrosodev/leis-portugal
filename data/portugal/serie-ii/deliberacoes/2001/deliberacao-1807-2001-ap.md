@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1807/2001 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 19 de Setembro de 2001:
 
-Maria João Carapeto Abelho do Espírito Santos e Marina Alexandra de Gourinho Madeira Quintas - nomeadas, precedendo concurso, técnicas de 1.ª classe de terapia ocupacional, escalão 1, índice 125, do quadro de pessoal do Hospital de D. Estefânia. As presentes nomeações produzem efeitos à data da posse.
+[nome] - nomeadas, precedendo concurso, técnicas de 1.ª classe de terapia ocupacional, escalão 1, índice 125, do quadro de pessoal do Hospital de D. Estefânia. As presentes nomeações produzem efeitos à data da posse.
 
 25 de Setembro de 2001. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

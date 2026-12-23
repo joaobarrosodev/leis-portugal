@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,8 +101,8 @@ A p. 99, onde se lê:
 
 deve ler-se:
 
-«15 de fevereiro de 2023. - O Diretor Nacional-Adjunto, Constantino José Mendes de Azevedo Ramos, Superintendente-Chefe.»
+«15 de fevereiro de 2023. - O Diretor Nacional-Adjunto, [nome], Superintendente-Chefe.»
 
-28 de fevereiro de 2023. - O Diretor Nacional-Adjunto, Constantino José Mendes de Azevedo Ramos, Superintendente-Chefe.
+28 de fevereiro de 2023. - O Diretor Nacional-Adjunto, [nome], Superintendente-Chefe.
 
 316222772

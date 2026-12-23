@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Portaria n.º 1145/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-MAJ MED (18499787) Gabriela Maria Aveiro Teixeira Basto Soares - passagem à situação de reserva, nos termos da alínea b) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000) de 25 de Junho, devendo ser considerada nesta situação desde 29 de Abril de 2003.
+MAJ MED ([número]) [nome] - passagem à situação de reserva, nos termos da alínea b) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000) de 25 de Junho, devendo ser considerada nesta situação desde 29 de Abril de 2003.
 
 Fica com a remuneração mensal de Euro 1461,27. Conta 22 anos, 7 meses e 17 dias de serviço, nos termos do artigo 45.º do EMFAR.
 

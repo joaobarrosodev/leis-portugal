@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1436134:por
 title: Deliberação n.º 1049/2012
 short_title: null
-summary: Delegação de competências na vogal do conselho de administração Carla Marina Teixeira Ramos Ferreira
+summary: Delegação de competências na vogal do conselho de administração [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1049/2012
 
-Ao abrigo do disposto no n.º 2 do artigo 8.º dos Estatutos da Parque Escolar, E. P. E., aprovados pelo [Decreto-Lei n.º 41/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2007-517859), de 21 de fevereiro e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo e do artigo 109.º do Código dos Contratos Públicos, deliberou o Conselho de Administração da Parque Escolar, E. P. E., em 21 de junho de 2012, delegar, com a faculdade de subdelegação, as competências infra, no quadro das atribuições da Direção-Geral Administrativa e Financeira, na Vogal do Conselho de Administração da Parque Escolar, E. P. E., Dr.ª Carla Marina Teixeira Ramos Ferreira:
+Ao abrigo do disposto no n.º 2 do artigo 8.º dos Estatutos da Parque Escolar, E. P. E., aprovados pelo [Decreto-Lei n.º 41/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2007-517859), de 21 de fevereiro e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo e do artigo 109.º do Código dos Contratos Públicos, deliberou o Conselho de Administração da Parque Escolar, E. P. E., em 21 de junho de 2012, delegar, com a faculdade de subdelegação, as competências infra, no quadro das atribuições da Direção-Geral Administrativa e Financeira, na Vogal do Conselho de Administração da Parque Escolar, E. P. E., Dr.ª [nome]:
 
 1 - São delegadas as seguintes competências de âmbito geral:
 

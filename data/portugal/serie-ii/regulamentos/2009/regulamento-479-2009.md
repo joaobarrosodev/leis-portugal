@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Na reunião ordinária da Câmara Municipal, realizada no dia 25 de Novembro de 
 
 "Aprovado o Projecto de Regulamento. Colocar à discussão pública, nos termos do artigo 118.º do Código do Procedimento Administrativo".
 
-Quaisquer reclamações, observações ou sugestões sobre o referido Projecto de Regulamento, poderão ser dirigidas por escrito, ao Presidente da Câmara Municipal, para a seguinte morada: Praça Comendador Infante Passanha n.º 5, 7900-571 Ferreira do Alentejo, por fax, para 284739250, ou por email, para geral@cm-ferreira-alentejo.pt, no prazo de 30 dias, contados a partir da data de divulgação no Diário da República.
+Quaisquer reclamações, observações ou sugestões sobre o referido Projecto de Regulamento, poderão ser dirigidas por escrito, ao Presidente da Câmara Municipal, para a seguinte morada: Praça Comendador Infante Passanha n.º 5, 7900-571 Ferreira do Alentejo, por fax, para [número], ou por email, para geral@cm-ferreira-alentejo.pt, no prazo de 30 dias, contados a partir da data de divulgação no Diário da República.
 
 Para constar e devidos efeitos se passou o presente edital e outros de igual teor que vão ser afixados nos lugares de estilo.
 

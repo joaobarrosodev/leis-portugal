@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ validation:
 
 Para conhecimento dos interessados torna-se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração da Unidade Local de Saúde do Tâmega e Sousa, E. P. E., de 12 de junho 2025, na sequência da abertura de Procedimento Concursal Simplificado para ocupação de trinta e três postos de trabalho na categoria de assistente hospitalar da carreira médica, do mapa de pessoal da Unidade Local de Saúde do Tâmega e Sousa, EPE. - Ref.ª V - Reumatologia, autorizado por deliberação pelo Conselho de Administração em 22/04/2025, nos termos do [Decreto-Lei n.º 41/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2024-869623319), de 21 de junho, na sua redação atual e do Despacho n.º 4741-A/2025, do Gabinete do Ministro de Estado e das Finanças e Gabinete da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 76, suplemento, de 17 de abril de 2025, publicado pelo [Aviso (extrato) n.º 11581-AS/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11581-as-2025-916945223), no Diário da República, 2.ª série, n.º 86, suplemento, de 6 de maio de 2025, em complemento com o aviso integral publicitado na sítio da Internet da ULS Tâmega e Sousa, EPE:
 
-1.º Dr.ª Sara Paiva Dinis - 19,58 valores;
+1.º Dr.ª [nome] - 19,58 valores;
 
-2.º Dr. Filipe Martins da Cunha Santos - 19,47 valores.
+2.º Dr. [nome] - 19,47 valores.
 
 Da presente lista, cabe recurso nos termos da legislação em vigor. (Isento de fiscalização prévia do Tribunal de Contas.)
 

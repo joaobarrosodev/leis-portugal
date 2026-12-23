@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -228,7 +230,7 @@ j) «OACI», a Organização da Aviação Civil Internacional;
 
 k) «OPS 1», as normas técnicas comuns da aviação utilizadas em transporte aéreo comercial, constantes do anexo III do Regulamento (CEE) n.º 3922/91, do Conselho, de 16 de dezembro de 1991, na redação que lhe foi dada pelo Regulamento (CE) n.º 859/2008, da Comissão, de 20 de agosto de 2008;
 
-l) «PHM» (Passenger Handling Manual), Manual de Assistência a Passageiros.
+l) «PHM» ([nome]), Manual de Assistência a Passageiros.
 
 ### CAPÍTULO II — Transporte aéreo de mercadorias perigosas
 

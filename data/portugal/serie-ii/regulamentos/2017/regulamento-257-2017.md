@@ -4,7 +4,7 @@ id: pt:dre:107013770:por
 title: Regulamento n.º 257/2017
 short_title: null
 summary: Publicação do Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso da Escola Superior de Educação
-  de Paula Frassinetti
+  de [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,17 +111,17 @@ validation:
 
 # Regulamento n.º 257/2017
 
-A Província Portuguesa do Instituto das Irmãs de Santa Doroteia - PPIISD -, entidade instituidora da Escola Superior de Educação de Paula Frassinetti - ESEPF -, procede nos termos do artigo 25.ª da [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, à publicação do Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso.
+A Província Portuguesa do Instituto das Irmãs de Santa Doroteia - PPIISD -, entidade instituidora da Escola Superior de Educação de [nome] - ESEPF -, procede nos termos do artigo 25.ª da [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, à publicação do Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso.
 
-13 de fevereiro de 2017. - A Provincial, Maria da Conceição da Costa Oliveira.
+13 de fevereiro de 2017. - A Provincial, [nome].
 
-Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso da Escola Superior de Educação de Paula Frassinetti
+Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso da Escola Superior de Educação de [nome]
 
-Dando-se cumprimento ao estabelecido pelo artigo 25.º na [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, o Conselho Técnico-Científico da Escola Superior de Educação de Paula Frassinetti - ESEPF, reunido a 07 de fevereiro de 2017, aprova o presente "Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso" para os Cursos ministrados na ESEPF. Este regulamento ora aprovado revoga o "Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso" da ESEPF, aprovado pelo [Regulamento n.º 129/2007](https://diariodarepublica.pt/dr/detalhe/regulamento/129-2007-3631263), publicado na 2.ª série do DR, n.º 117, de 20 de junho.
+Dando-se cumprimento ao estabelecido pelo artigo 25.º na [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, o Conselho Técnico-Científico da Escola Superior de Educação de [nome] - ESEPF, reunido a 07 de fevereiro de 2017, aprova o presente "Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso" para os Cursos ministrados na ESEPF. Este regulamento ora aprovado revoga o "Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso" da ESEPF, aprovado pelo [Regulamento n.º 129/2007](https://diariodarepublica.pt/dr/detalhe/regulamento/129-2007-3631263), publicado na 2.ª série do DR, n.º 117, de 20 de junho.
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento disciplina os regimes de reingresso e de mudança de par instituição/curso na Escola Superior de Educação de Paula Frassinetti, adiante designada por ESEPF.
+O presente Regulamento disciplina os regimes de reingresso e de mudança de par instituição/curso na Escola Superior de Educação de [nome], adiante designada por ESEPF.
 
 ###### Artigo 2.º — Âmbito de aplicação
 

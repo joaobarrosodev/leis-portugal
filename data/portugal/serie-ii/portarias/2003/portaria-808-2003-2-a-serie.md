@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Portaria n.º 808/2003 (2.ª série). - Manda o Chefe de Estado-Maior da Força 
 
 Quadro de oficiais PA:
 
-MAJ PA Q 025946-C, João Manuel de Sousa Cálix - BA 5.
+MAJ PA Q [número], [nome] - BA 5.
 
 Conta esta situação desde 5 de Maio de 2003.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 367/2000 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 31 de Janeiro de 2000, proferida por competência delegada:
 
-Deliberado cessar o regime de horário acrescido à enfermeira, Sandra Isabel Malheiro Castanho, com efeitos a partir de 1 de Fevereiro de 2000.
+Deliberado cessar o regime de horário acrescido à enfermeira, [nome], com efeitos a partir de 1 de Fevereiro de 2000.
 
 1 de Fevereiro de 2000. - O Administrador-Delegado, Leonel Rodrigues.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1411888:por
 title: Portaria n.º 231/2013
 short_title: null
-summary: Classifica como monumento de interesse público o Paço do Casal de Cavaleiros, em Fontilheiros, freguesia de Outeiro
-  Maior, concelho de Vila do Conde, distrito do Porto, e fixa a zona especial de proteção do mesmo monumento
+summary: Classifica como monumento de interesse público o [nome], em Fontilheiros, freguesia de Outeiro Maior, concelho de
+  Vila do Conde, distrito do Porto, e fixa a zona especial de proteção do mesmo monumento
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,13 +107,13 @@ validation:
 
 # Portaria n.º 231/2013
 
-O Paço do Casal de Cavaleiros terá sido construído na baixa Idade Média, entre os séculos XIII e XIV, numa fase em que se assistiu à proliferação de residências senhoriais fortificadas como forma de afirmação da pequena nobreza. Durante séculos, a propriedade foi o principal ponto de referência da atual freguesia de Outeiro Maior, assim designada pela relevância geográfica da elevação onde se implantou o paço, a partir de cuja fachada posterior se avista toda a povoação.
+O [nome] terá sido construído na baixa Idade Média, entre os séculos XIII e XIV, numa fase em que se assistiu à proliferação de residências senhoriais fortificadas como forma de afirmação da pequena nobreza. Durante séculos, a propriedade foi o principal ponto de referência da atual freguesia de Outeiro Maior, assim designada pela relevância geográfica da elevação onde se implantou o paço, a partir de cuja fachada posterior se avista toda a povoação.
 
 O que hoje resta da propriedade denuncia essencialmente duas épocas construtivas, apesar da relativa regularidade e equilíbrio do conjunto. Da primeira fase conserva-se parte da imponente torre senhorial, de ascendência medieval e genericamente definida nos séculos XIII-XIV, com possíveis intervenções no século XV, e da segunda fase a ala palaciana, edificada na centúria de Quinhentos e já adaptada a um figurino classicizante, onde se destaca uma loggia suportada por colunata de mármore. No seguimento da fachada principal, tratada com algum aparato cenográfico, encontra-se a capela, com retábulo de talha dourada já de transição para o neoclassicismo.
 
 Merece ainda relevo a inserção da propriedade na paisagem, ambiente rural evocador da importância da atividade agrícola que determinou parte da formação deste espaço notável, bem como os achados de cerâmica romana descontextualizada nas imediações, permitindo pressupor uma prolongada ocupação do local.
 
-A classificação do Paço do Casal de Cavaleiros reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva e às circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade ou integridade.
+A classificação do [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva e às circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade ou integridade.
 
 A zona especial de proteção (ZEP) tem em consideração a envolvente de matriz rural e o enquadramento paisagístico em que a quinta se insere, constituindo memória histórica de organização de um espaço rural bem preservado, bem como os elementos físicos e referências
 
@@ -125,7 +127,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-É classificado como monumento de interesse público o Paço do Casal de Cavaleiros, em Fontilheiros, freguesia de Outeiro Maior, concelho de Vila do Conde, distrito do Porto, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É classificado como monumento de interesse público o [nome], em Fontilheiros, freguesia de Outeiro Maior, concelho de Vila do Conde, distrito do Porto, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

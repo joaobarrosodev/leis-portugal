@@ -4,7 +4,7 @@ id: pt:dre:2505449:por
 title: Portaria n.º 476/2013
 short_title: null
 summary: Promove ao posto de segundo-tenente da classe de Técnicos Superiores Navais o subtenente graduado em segundo-tenente
-  Hugo César da Cruz Lourenço Ferreira
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 7178/2013, de 24 de maio, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea e) do artigo 216.º do mesmo estatuto, o subtenente graduado em segundo-tenente da classe de Técnicos Superiores Navais:
 
-9103605, Hugo César Da Cruz Lourenço Ferreira
+[número], [nome]
 
 (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 5 de abril de 2013, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea a) do n.º 1 do artigo 175.º cessando a graduação em segundo-tenente nos termos da alínea b) do n.º 1 do artigo 70.º do EMFAR, mantendo para efeitos do n.º 2 do artigo 68.º do EMFAR, a posição remuneratória atualmente detida, em conformidade com o disposto no n.º 2 do artigo 34.º do decreto-lei n.º 296/2009, de 14 de outubro, em conjugação com o n.º 2 do artigo 12.º do decreto-lei n.º 328/99, de 18 de agosto.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 9100506 segundo-tenente da classe de Técnicos Superiores Navais Mário Filipe Duarte Dias.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] segundo-tenente da classe de Técnicos Superiores Navais [nome].
 
 1 de julho de 2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

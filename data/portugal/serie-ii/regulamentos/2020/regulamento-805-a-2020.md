@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2084,7 +2086,7 @@ p) Estudante recluso
 
 a) Confissão religiosa cujo dia de repouso ou culto não seja ao domingo;
 
-b) Estudante Grávida, Mãe e Pai estudantes;
+b) Estudante Grávida, [nome] estudantes;
 
 c) Doença;
 
@@ -2676,7 +2678,7 @@ b) Reconhecimento individual da situação em cada ocorrência, através de requ
 
 6 - O requerimento anterior deve ser apresentado no prazo de 15 dias seguidos antes do início da época especial.
 
-#### SECÇÃO II — Estudante Grávida, Mãe e Pai Estudantes
+#### SECÇÃO II — Estudante Grávida, [nome]
 
 ###### Artigo 192.º — Reconhecimento e direitos
 

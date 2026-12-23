@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:837096644:por
 title: Deliberação n.º 73/2024
 short_title: null
-summary: Designação, em regime de substituição, para o cargo de dirigente intermédio de 2.º grau da licenciada Susana Cristina
-  Gamito Fernandes Baptista
+summary: Designação, em regime de substituição, para o cargo de dirigente intermédio de 2.º grau da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,21 +88,13 @@ validation:
 
 # Deliberação n.º 73/2024
 
-Por deliberação do Conselho Diretivo do Instituto de Informática, I. P., de 30 de novembro de 2023, ao abrigo do disposto no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (EPD), na sua atual redação, por reunir os requisitos legais, é designada, em regime de substituição, para o cargo de dirigente intermédio de 2.º grau de Coordenadora da Área de Contratação Pública do Departamento de Organização e Gestão de Pessoas, a licenciada Susana Cristina Gamito Fernandes Baptista, cuja competência técnica, experiência profissional e formação, se afiguram plenamente adequadas ao desempenho do cargo, como resulta da respetiva nota curricular que se publica em anexo.
+Por deliberação do Conselho Diretivo do Instituto de Informática, I. P., de 30 de novembro de 2023, ao abrigo do disposto no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (EPD), na sua atual redação, por reunir os requisitos legais, é designada, em regime de substituição, para o cargo de dirigente intermédio de 2.º grau de Coordenadora da Área de Contratação Pública do Departamento de Organização e Gestão de Pessoas, a licenciada [nome], cuja competência técnica, experiência profissional e formação, se afiguram plenamente adequadas ao desempenho do cargo, como resulta da respetiva nota curricular que se publica em anexo.
 
 A presente deliberação produz efeitos a 01 de janeiro de 2024, inclusive.
 
 Nota Curricular
 
-Nome: Susana Cristina Gamito Fernandes Baptista.
-
-Data de nascimento: [data].
-
-Nacionalidade: Portuguesa.
-
-Habilitações académicas e profissionais: Licenciatura em Direito, pela Faculdade de Direito da Universidade Lusíada de Lisboa (2006); Pós-Graduação (frequência) em Direito e Prática da Contratação Pública, Faculdade de Direito da Universidade Católica Portuguesa (2019); Pós-Graduação (frequência) em Direito dos Concursos, no Instituto de Ciências Jurídico-Políticas, da Faculdade de Direito da Universidade de Lisboa (2011); Pós-Graduação (frequência) em Contencioso Administrativo, no Instituto de Ciências Jurídico-Políticas, da Faculdade de Direito da Universidade de Lisboa (2009); Programa de Formação em Gestão Pública - FORGEP, no ISCTE - Instituto Universitário de Lisboa (2013); Diploma de Especialização em Compras e Contratação Pública - DECCP, no INA - Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas (2012); Diploma de Especialização Jurídica na Administração Pública - DEJUR, no INA - Instituto Nacional de Administração, I. P. (2010); Frequência de ações de formação nas áreas jurídicas, recursos humanos, contratação pública e informática.
-
-Experiência profissional: Diretora do Gabinete Jurídico e da Contratação do Laboratório Nacional de Energia e Geologia, IP - LNEG, IP, desde junho de 2013 (dirigente intermédio de 2.º grau); Técnica Superior no Gabinete Jurídico e da Contratação do Laboratório Nacional de Energia e Geologia, IP - LNEG, IP, entre agosto de 2012 e maio de 2013; Técnica Superior na Direção de Serviços de Apoio Jurídico e Contencioso da Secretaria-Geral do Ministério da Economia e do Emprego, entre julho de 2006 e julho de 2012; Assistente administrativa na Inspeção-Geral de Jogos, entre junho de 2001 e julho de 2006.
+[…]
 
 27 de dezembro de 2023. - A Presidente do Conselho Diretivo do Instituto de Informática, I. P., Paula Margarida Barrocas Salgado.
 

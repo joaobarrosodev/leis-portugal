@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ validation:
 
 # Portaria n.º 740-AX/2012
 
-A Capela de Nossa Senhora de Guadalupe foi construída entre 1719 e 1725, atribuindo-se a autoria a Manuel Fernandes da Silva. A sua planimetria e volumetria surpreendem pelos fortes contrastes entre formas curvas e rectas.
+A Capela de Nossa Senhora de Guadalupe foi construída entre 1719 e 1725, atribuindo-se a autoria a [nome]. A sua planimetria e volumetria surpreendem pelos fortes contrastes entre formas curvas e rectas.
 
-De planta centralizada, apresenta fachada semi-circular aberta por três arcos de volta perfeita, em cantaria rusticada, rasgando-se um nicho com frontão triangular sobre o arco central. A nave sextavada é coberta pela cúpula que, no exterior, se eleva acima dos restantes volumes. As pilastras que definem o espaço interior enquadram os púlpitos, e as capelas laterais são abertas por arcos de volta perfeita, apresentando retábulos neoclássicos de talha policroma. Na capela-mor destaca-se o retábulo rococó, do risco de André Soares.
+De planta centralizada, apresenta fachada semi-circular aberta por três arcos de volta perfeita, em cantaria rusticada, rasgando-se um nicho com frontão triangular sobre o arco central. A nave sextavada é coberta pela cúpula que, no exterior, se eleva acima dos restantes volumes. As pilastras que definem o espaço interior enquadram os púlpitos, e as capelas laterais são abertas por arcos de volta perfeita, apresentando retábulos neoclássicos de talha policroma. Na capela-mor destaca-se o retábulo rococó, do risco de [nome].
 
 Na classificação é incluído o recinto envolvente, murado e fechado com portões de ferro, que permite que o espaço seja visto como um todo.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1656627:por
 title: Deliberação n.º 3027/2008
 short_title: null
-summary: Nomeação do licenciado Gonçalo Nuno Lourenço Carnim na categoria de especialista superior de 2.ª classe de medicina
-  legal
+summary: Nomeação do licenciado [nome] na categoria de especialista superior de 2.ª classe de medicina legal
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +90,6 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P. em sessão de 16 de Outubro de 2008, precedendo parecer prévio favorável da Secretaria-Geral do Ministério da Justiça:
 
-Licenciado Gonçalo Nuno Lourenço Carnim - reclassificado, ao abrigo da alínea e) do artigo 4.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19/11, na categoria de especialista superior de 2.ª classe de medicina legal, da carreira de especialista superior de medicina legal, do quadro de pessoal único do INML, I.P., para exercer funções na Delegação do Centro. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
+Licenciado [nome] - reclassificado, ao abrigo da alínea e) do artigo 4.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19/11, na categoria de especialista superior de 2.ª classe de medicina legal, da carreira de especialista superior de medicina legal, do quadro de pessoal único do INML, I.P., para exercer funções na Delegação do Centro. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
 
 21 de Outubro de 2008. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

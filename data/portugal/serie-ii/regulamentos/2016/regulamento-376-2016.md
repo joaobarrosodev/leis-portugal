@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -365,7 +367,7 @@ O valor de propina a aplicar aos estudantes inscritos em regime de tempo parcial
 
 2 - O ISCTE-IUL poderá celebrar acordos institucionais em que sejam fixadas condições especiais, nomeadamente quanto à isenção ou redução da taxa fixada, desde que em regime de reciprocidade.
 
-3 - Os estudantes de mobilidade ERASMUS e ALMEIDA GARRETT estão abrangidos por acordos específicos e têm os direitos e as isenções previstos nos respetivos programas.
+3 - Os estudantes de mobilidade [nome] estão abrangidos por acordos específicos e têm os direitos e as isenções previstos nos respetivos programas.
 
 ###### Artigo 18.º — Reinscrição em unidades curriculares
 

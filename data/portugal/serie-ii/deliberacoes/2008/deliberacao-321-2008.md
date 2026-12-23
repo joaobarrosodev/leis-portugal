@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,41 +85,41 @@ validation:
 
 # Deliberação n.º 321/2008
 
-Por deliberação do Conselho de administração do Hospital de Sousa Martins - Guarda de15.01.2008
+Por deliberação do Conselho de administração do Hospital de Sousa [nome] - Guarda de15.01.2008
 
-Nomeados definitivamente precedendo concurso para a categoria de assistente administrativo especialista para o quadro de pessoal do Hospital de Sousa Martins - Guarda os candidatos classificados abaixo mencionados, nos termos do artigo. 8º. do Decreto-Lei nº. 427/89, de 7.12. e Decreto-Lei nº. 404-A/98, de 18.12.
+Nomeados definitivamente precedendo concurso para a categoria de assistente administrativo especialista para o quadro de pessoal do Hospital de Sousa [nome] - Guarda os candidatos classificados abaixo mencionados, nos termos do artigo. 8º. do Decreto-Lei nº. 427/89, de 7.12. e Decreto-Lei nº. 404-A/98, de 18.12.
 
 Pessoal pertencente ao quadro de pessoal do Hospital
 
-Maria Nélia de Andrade Carrajola Aragonêz - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
-Maria José Dourado Rosa Matos da Cruz - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
-Dulce Helena Martins da Fonseca Monteiro - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
-Ana de Jesus Anjos Gonçalves Matias - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
-Fernanda Maria Gomes Gonçalves Monteiro - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
-Maria Dulce Sequeira Terras - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
-Luísa Maria Teles Filipe - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
-Eugénia Maria Gonçalves Marques Fernandes - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
-Maria do Rosário Silva Oliveira Lopes - escalão 3 - índice 295
+[nome] - escalão 3 - índice 295
 
-Maria Celeste Batista Andrade Ferreira - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
-Maria de Fátima Costa Rodrigues - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
-Elisabete Maria Mendonça Nunes - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
-Alcino António Monteiro Cardoso - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
 Pessoal não pertencente ao quadro de pessoal do Hospital (Admissão)
 
-Luísa Maria Silva Pascoal dos Santos - escalão 5 - índice 337
+[nome] - escalão 5 - índice 337
 
 Os mesmos considerar-se-ão exonerados da anterior categoria à data da aceitação do novo lugar.
 

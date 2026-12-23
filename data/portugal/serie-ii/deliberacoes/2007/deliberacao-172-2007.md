@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,23 +86,23 @@ validation:
 
 Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 12 de Janeiro de 2007, foram nomeados para exercerem as funções de chefes de equipa do serviço de urgência, com efeitos a 12 de Janeiro de 2007, os seguintes médicos:
 
-Anabela Cristina Damião Neves Trincão Oliveira, assistente graduada de anestesiologia.
+[nome], assistente graduada de anestesiologia.
 
-António Alberto Martinho de Almeida, assistente graduado de cirurgia geral.
+[nome], assistente graduado de cirurgia geral.
 
-Isabel Maria Silva Rosa Nogueira da Rocha, assistente graduada de anestesiologia.
+[nome], assistente graduada de anestesiologia.
 
-João Manuel Bento Pinto, chefe de serviço de medicina interna.
+[nome], chefe de serviço de medicina interna.
 
-Maria da Graça Fernandes Feteira Simões Lopes, chefe de serviço de anestesiologia.
+[nome], chefe de serviço de anestesiologia.
 
-Maria Idalece Gonçalves, assistente graduada de anestesiologia.
+[nome], assistente graduada de anestesiologia.
 
-Maria Lucília Machado Conceição, assistente de cirurgia geral.
+[nome], assistente de cirurgia geral.
 
-Maximiliano José de Melo, assistente graduado de cirurgia geral.
+[nome], assistente graduado de cirurgia geral.
 
-Rui Manuel Gil Teixeira Araújo, assistente graduado de anestesiologia.
+[nome], assistente graduado de anestesiologia.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

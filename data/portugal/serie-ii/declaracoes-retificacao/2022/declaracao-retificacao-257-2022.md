@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Por ter saído com inexatidão o sumário da [Deliberação n.º 309/2022](https
 
 deve ler-se:
 
-«Atualização da delegação de competências no Senhor Dr. Rui Pinto, vogal do Conselho de Administração da CMVM e nos dirigentes do Departamento de Supervisão Prudencial e Autorizações, por efeito da entrada em vigor do Regime das Empresas de Investimento.»
+«Atualização da delegação de competências no Senhor Dr. [nome], vogal do Conselho de Administração da CMVM e nos dirigentes do Departamento de Supervisão Prudencial e Autorizações, por efeito da entrada em vigor do Regime das Empresas de Investimento.»
 
 16 de março de 2022. - O Presidente do Conselho de Administração, Gabriel Bernardino. - O Vogal do Conselho de Administração, Rui Pinto.
 

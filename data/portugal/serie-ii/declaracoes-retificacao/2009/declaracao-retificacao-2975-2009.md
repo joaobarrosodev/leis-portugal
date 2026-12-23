@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 2975/2009
 
-Por ter sido publicado com inexactidão o sumário do despacho n.º 25577/2009, de 23 de Novembro, publicado no Diário da República, 2.ª série, n.º 227, de 23 de Novembro de 2009, que autoriza o director regional de Cultura do Centro a optar pelo vencimento que aufere no lugar de origem, rectifica-se que onde se lê «Prof. Doutor António Pedro Couta da Rocha Pita», deve ler-se «Prof. Doutor António Pedro Couto da Rocha Pita».
+Por ter sido publicado com inexactidão o sumário do despacho n.º 25577/2009, de 23 de Novembro, publicado no Diário da República, 2.ª série, n.º 227, de 23 de Novembro de 2009, que autoriza o director regional de Cultura do Centro a optar pelo vencimento que aufere no lugar de origem, rectifica-se que onde se lê «Prof. [nome]», deve ler-se «Prof. [nome]».
 
 30 de Novembro de 2009. - A Secretária-Geral, Fernanda Soares Heitor.
 

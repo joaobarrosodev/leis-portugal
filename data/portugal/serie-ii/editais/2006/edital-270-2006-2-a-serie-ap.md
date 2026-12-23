@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ validation:
 
 # Edital n.º 270/2006 (2.ª série) - AP
 
-Edital n.º 270/2006 (2.ª série) - AP. - José Francisco Salvador Fernandes, presidente da Junta de Freguesia de Santa Cruz das Flores, do concelho de Santa Cruz das Flores, torna público que, no uso da sua competência referida nas alíneas d) e j) do artigo 17.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Assembleia de Freguesia de Santa Cruz das Flores, na sua sessão ordinária de 28 de Abril de 2006, sob proposta da Junta de Freguesia, aprovou, por unanimidade o regulamento e tabela de taxas e licenças da freguesia, que entrará em vigor 15 dias após a afixação deste edital, e estará, entretanto, em exposição na sede da Junta, sita na Rua do Dr. Armas da Silveira, para consulta de todos os interessados.
+Edital n.º 270/2006 (2.ª série) - AP. - [nome], presidente da Junta de Freguesia de Santa Cruz das Flores, do concelho de Santa Cruz das Flores, torna público que, no uso da sua competência referida nas alíneas d) e j) do artigo 17.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Assembleia de Freguesia de Santa Cruz das Flores, na sua sessão ordinária de 28 de Abril de 2006, sob proposta da Junta de Freguesia, aprovou, por unanimidade o regulamento e tabela de taxas e licenças da freguesia, que entrará em vigor 15 dias após a afixação deste edital, e estará, entretanto, em exposição na sede da Junta, sita na Rua do Dr. Armas da Silveira, para consulta de todos os interessados.
 
 Para constar e devidos efeitos se publica este e outros de igual teor, que vão ser afixados na sede desta autarquia e nos lugares públicos do estilo.
 

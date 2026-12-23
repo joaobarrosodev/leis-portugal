@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -214,7 +216,7 @@ c) Relacionar-se e interagir com colegas do seu ano, curso e escola;
 
 d) Conhecer as diferentes iniciativas extracurriculares (tunas, festas académicas, práticas desportivas e de atividade física, programas culturais da agenda do IPLeiria, entre outras);
 
-e) Integrar-se na cidade de acolhimento (Leiria, Caldas da Rainha, Peniche, Pombal e Torres Vedras);
+e) Integrar-se na cidade de acolhimento (Leiria, Caldas da Rainha, Peniche, [nome]);
 
 f) Esclarecer dúvidas sobre o curso em que ingressam, o IPLeiria e a vida da academia;
 

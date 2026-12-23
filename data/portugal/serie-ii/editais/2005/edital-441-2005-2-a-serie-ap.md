@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Faz saber e torna público, no uso da competência que lhe confere a alínea v) 
 
 Parcela de terreno com 1026,19 m2, sita no Largo dos Agricultores, em Casais da Amendoeira, freguesia de Pontével, município do Cartaxo;
 
-Confrontações: Norte - Largo dos Agricultores; Sul - Mavíldia Maria Ouro da Silva Vieira; Nascente - Largo dos Agricultores e Rua 1.º de Maio; Poente - serventia.
+Confrontações: Norte - Largo dos Agricultores; Sul - [nome]; Nascente - Largo dos Agricultores e Rua 1.º de Maio; Poente - serventia.
 
 A planta de localização à escala 1/2000 encontra-se exposta no Piso 0 do edifício dos Paços do Concelho.
 

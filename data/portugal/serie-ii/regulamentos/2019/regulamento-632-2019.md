@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Regulamento do Ciclo de Estudos Especiais de Nefrologia Pediátrica do Centro Hospitalar Universitário Lisboa Central, E. P. E.
 
-Para os devidos efeitos e nos termos do Regulamento aprovado pela Portaria n.º 227/2007, de 05 de março, e por despacho da Senhora Ministra da Saúde de 06 de maio de 2019, torna-se público que foi autorizada a criação do Ciclo de Estudos Especiais de Nefrologia Pediátrica do Centro Hospitalar Universitário Lisboa Central, E. P. E.
+Para os devidos efeitos e nos termos do Regulamento aprovado pela Portaria n.º 227/2007, de 05 de março, e por despacho da Senhora [nome] de 06 de maio de 2019, torna-se público que foi autorizada a criação do Ciclo de Estudos Especiais de Nefrologia Pediátrica do Centro Hospitalar Universitário Lisboa Central, E. P. E.
 
 Fundamentação:
 
@@ -98,13 +100,13 @@ Neste âmbito, reveste-se de particular relevância a formação, preparação e
 
 O que acima afirmamos torna pertinente a autonomização e diferenciação nesta área pelo que, ao abrigo da Portaria n.º 227/2007, propomos a realização de Ciclo de Estudos Especiais de Nefrologia Pediátrica, na Unidade de Nefrologia do Hospital Dona Estefânia - CHULC, E. P. E. (UNP - HDE), Unidade com reconhecida idoneidade assistencial e formativa, pré e pós-graduada.
 
-O aparecimento da Nefrologia Pediátrica (NP) como subespecialidade reporta-se ao período entre 1950-1970, quando foi reconhecida a influência da doença renal no crescimento e desenvolvimento das crianças. Em 1966 foi criada a European Society for Pediatric Nephrology (ESPN), da qual Portugal é membro e em 1969 a American Society of Pediatric Nephrology. No Hospital D. Estefânia, os primeiros passos para a criação da UNP deram-se em 1961, com a dinâmica imposta pelo primeiro Diretor do Serviço 2, o Dr. Humberto Gabriel Silva Nunes, acérrimo defensor da subespecialização como fonte de saber e progresso. No final da década de sessenta surgem as primeiras comunicações e publicações e são organizados cursos de Nefrologia Infantil, pelo Dr. João Pascoal Duarte, o primeiro impulsionador desta subespecialidade no HDE; a ele se associou o Dr. Ferra de Sousa, grande entusiasta da Nefrourologia. O número crescente de doentes e a sua complexidade exigiram a criação da consulta de Nefrologia infantil no HDE em 1978. Em 1982 nasce a UNP, com uma vertente de ambulatório e uma área específica de internamento para doentes do foro nefrourológico.
+O aparecimento da Nefrologia Pediátrica (NP) como subespecialidade reporta-se ao período entre 1950-1970, quando foi reconhecida a influência da doença renal no crescimento e desenvolvimento das crianças. Em 1966 foi criada a European Society for [nome] (ESPN), da qual Portugal é membro e em 1969 a American Society of [nome]. No Hospital D. Estefânia, os primeiros passos para a criação da UNP deram-se em 1961, com a dinâmica imposta pelo primeiro Diretor do Serviço 2, o Dr. [nome], acérrimo defensor da subespecialização como fonte de saber e progresso. No final da década de sessenta surgem as primeiras comunicações e publicações e são organizados cursos de Nefrologia Infantil, pelo Dr. [nome], o primeiro impulsionador desta subespecialidade no HDE; a ele se associou o Dr. [nome], grande entusiasta da Nefrourologia. O número crescente de doentes e a sua complexidade exigiram a criação da consulta de Nefrologia infantil no HDE em 1978. Em 1982 nasce a UNP, com uma vertente de ambulatório e uma área específica de internamento para doentes do foro nefrourológico.
 
-Em 1985 foi criada a Secção de Nefrologia da Sociedade Portuguesa de Pediatria, que congregou os pediatras com especial interesse neste campo, entre eles o então responsável da UNP-HDE, Dr. Ferra de Sousa. Posteriormente foram definidos os consensos para avaliação de competências específicas em NP, com o reconhecimento pela Comissão Nacional de Saúde da Mulher e da Criança, dependente do Ministério da Saúde, dos 5 centros de Nefrologia Pediátrica do país, onde se inclui a UNP-HDE. A direção do Colégio de Pediatria da Ordem dos Médicos atribuiu idoneidade a estes centros para formação nesta área.
+Em 1985 foi criada a Secção de Nefrologia da Sociedade Portuguesa de Pediatria, que congregou os pediatras com especial interesse neste campo, entre eles o então responsável da UNP-HDE, Dr. [nome]. Posteriormente foram definidos os consensos para avaliação de competências específicas em NP, com o reconhecimento pela Comissão Nacional de Saúde da Mulher e da Criança, dependente do Ministério da Saúde, dos 5 centros de Nefrologia Pediátrica do país, onde se inclui a UNP-HDE. A direção do Colégio de Pediatria da Ordem dos Médicos atribuiu idoneidade a estes centros para formação nesta área.
 
 Até aos dias de hoje, a UNP-HDE tem investido na diferenciação e exigência dos cuidados prestados, a nível assistencial e formativo. Desta forma, alargou o âmbito da sua intervenção com a implementação da Diálise Peritoneal em 1991, da Urodinâmica em 1995, da Hemodiálise em 1997 e da Plasmaferese em 2003. Adquiriu assim a capacidade de resposta diferenciada a todos os doentes com patologia renal e de outras áreas da Pediatria, que necessitem de terapêuticas depurativas.
 
-Integra a Área da Mulher, da Criança e do Adolescente, criada em junho de 2016, cujo diretor é o Dr. Gonçalo Cordeiro Ferreira.
+Integra a Área da Mulher, da Criança e do Adolescente, criada em junho de 2016, cujo diretor é o Dr. [nome].
 
 As Unidades de Nefrologia e de Cirurgia Urológica do HDE têm-se constituído parceiras complementares e indissociáveis. Esta cooperação assume cada vez maior relevância, atendendo ao crescente número de doentes com patologia urológica malformativa grave, atualmente a principal causa de falência renal abaixo dos 15 anos de idade (registo da ERA-EDTA).
 
@@ -158,35 +160,35 @@ e) Corpo docente:
 
 O corpo docente é constituído pela equipa médica da Unidade de Nefrologia Pediátrica do HDE:
 
-Dra. Margarida Alice Matos Santos Abranches - Assistente Hospitalar Graduada de Pediatria Médica, subespecialista em Nefrologia Pediátrica, Responsável da Unidade de Nefrologia Pediátrica, Assistente Auxiliar Convidada de Pediatria da NOVA Medical School;
+Dra. [nome] - Assistente Hospitalar Graduada de Pediatria Médica, subespecialista em Nefrologia Pediátrica, Responsável da Unidade de Nefrologia Pediátrica, Assistente Auxiliar Convidada de Pediatria da NOVA Medical School;
 
-Dra. Ana Paula Duarte Serrão - Assistente Hospitalar Graduada de Pediatria Médica, subespecialista em Nefrologia Pediátrica;
+Dra. [nome] - Assistente Hospitalar Graduada de Pediatria Médica, subespecialista em Nefrologia Pediátrica;
 
-Dra. Gisela Maria Reforço Neto - Assistente Hospitalar Graduada de Pediatria Médica, subespecialista em Nefrologia Pediátrica, Membro da direção da Sociedade de Nefrologia Pediátrica da Sociedade Portuguesa de Pediatria.
+Dra. [nome] - Assistente Hospitalar Graduada de Pediatria Médica, subespecialista em Nefrologia Pediátrica, Membro da direção da Sociedade de Nefrologia Pediátrica da Sociedade Portuguesa de Pediatria.
 
 Na formação específica estão designados os médicos das seguintes áreas:
 
-Cirurgia Urológica - Mestre Maria de Fátima Gomes Alves Carvalho Alves, Assistente Hospitalar Graduada de Cirurgia Pediátrica e Coordenadora da Unidade de Cirurgia Urológica do HDE.
+Cirurgia Urológica - Mestre [nome], Assistente Hospitalar Graduada de Cirurgia Pediátrica e Coordenadora da Unidade de Cirurgia Urológica do HDE.
 
-Cuidados Intensivos Pediátricos - Dra. Margarida Santos, Assistente Hospitalar Graduada de Pediatria, subespecialista em Cuidados Intensivos Pediátricos e Coordenadora da Unidade de Cuidados Intensivos Pediátricos (UCIP) do HDE.
+Cuidados Intensivos Pediátricos - Dra. [nome], Assistente Hospitalar Graduada de Pediatria, subespecialista em Cuidados Intensivos Pediátricos e Coordenadora da Unidade de Cuidados Intensivos Pediátricos (UCIP) do HDE.
 
-Cuidados Intensivos Neonatais - Dra. Maria Teresa Simões Tomé Correia, Coordenadora do Setor de Neonatologia da Área da Mulher, Criança e Adolescente (AMCA), Assistente Graduada Sénior de Pediatria Médica, subespecialista em Neonatologia.
+Cuidados Intensivos Neonatais - Dra. [nome], Coordenadora do Setor de Neonatologia da Área da Mulher, Criança e Adolescente (AMCA), Assistente Graduada Sénior de Pediatria Médica, subespecialista em Neonatologia.
 
-Imagiologia Pediátrica - Dra. Maria Eugénia Rocha Menezes Cordeiro Trindade Soares, Assistente Hospitalar Graduada Sénior de Imagiologia e Diretora do Serviço de Imagiologia Pediátrica do HDE.
+Imagiologia Pediátrica - Dra. [nome], Assistente Hospitalar Graduada Sénior de Imagiologia e Diretora do Serviço de Imagiologia Pediátrica do HDE.
 
-Genética Médica - Professora Doutora Teresa Maria Taylor Silva Kay, Assistente Hospitalar Graduada, Responsável em substituição do Serviço de Genética Médica do HDE; Professor Doutor Joaquim Fernando Tomaz Rodrigues Moita Calado, Assistente Hospitalar de Nefrologia do Hospital Curry Cabral, Professor Auxiliar Convidado da NOVA Medical School.
+Genética Médica - Professora [nome], Assistente Hospitalar Graduada, Responsável em substituição do Serviço de Genética Médica do HDE; Professor Doutor [nome], Assistente Hospitalar de Nefrologia do Hospital Curry Cabral, Professor Auxiliar Convidado da NOVA Medical School.
 
-Epidemiologia e Bioestatística - Professor Doutor Luís Manuel Fernandes Pereira da Silva, Assistente Hospitalar Graduado de Pediatria Médica, Coordenador do Centro de Investigação do CHULC, Professor Associado Convidado da NOVA Medical School; Mestre Daniel Virella Gomes, Assistente Hospitalar Graduado de Pediatria Médica, Gabinete de Análise Epidemiológica e Estatística do Centro de Investigação do CHULC.
+Epidemiologia e Bioestatística - Professor Doutor [nome], Assistente Hospitalar Graduado de Pediatria Médica, Coordenador do Centro de Investigação do CHULC, Professor Associado Convidado da NOVA Medical School; Mestre [nome], Assistente Hospitalar Graduado de Pediatria Médica, Gabinete de Análise Epidemiológica e Estatística do Centro de Investigação do CHULC.
 
-Transplantação Renal Pediátrica - Unidade de Nefrologia e Transplantação Renal Pediátrica do Hospital de Santa Maria, Centro Hospitalar Universitário Lisboa Norte, E. P. E. (CHULN) - Dra. Rosário Stone, Assistente Hospitalar Graduada de Pediatria Médica, subespecialista em Nefrologia Pediátrica, Coordenadora da Unidade de Nefrologia e Transplantação Renal Pediátrica do Hospital de Santa Maria (CHULN) e Assistente Convidada da Faculdade de Medicina da Universidade de Lisboa.
+Transplantação Renal Pediátrica - Unidade de Nefrologia e Transplantação Renal Pediátrica do Hospital de Santa Maria, Centro Hospitalar Universitário Lisboa Norte, E. P. E. (CHULN) - Dra. [nome], Assistente Hospitalar Graduada de Pediatria Médica, subespecialista em Nefrologia Pediátrica, Coordenadora da Unidade de Nefrologia e Transplantação Renal Pediátrica do Hospital de Santa Maria (CHULN) e Assistente Convidada da Faculdade de Medicina da Universidade de Lisboa.
 
-Transplantação Renal Adultos - Serviço de Nefrologia do Hospital Curry Cabral (HCC) - Professor Doutor Fernando Eduardo Barbosa Nolasco, Assistente Graduado Sénior de Nefrologia, Diretor de Serviço da Nefrologia do HCC, Professor Catedrático da NOVA Medical School; Dra. Ana Nélida Pellon Parreira Rodrigues Pena, Assistente Hospitalar Graduada de Cirurgia Geral do HCC; Dra. Cecília Maria Monteiro Silva, Assistente Hospitalar de Nefrologia do HCC.
+Transplantação Renal Adultos - Serviço de Nefrologia do Hospital Curry Cabral (HCC) - Professor Doutor [nome], Assistente Graduado Sénior de Nefrologia, Diretor de Serviço da Nefrologia do HCC, Professor Catedrático da NOVA Medical School; Dra. [nome], Assistente Hospitalar Graduada de Cirurgia Geral do HCC; Dra. [nome], Assistente Hospitalar de Nefrologia do HCC.
 
-Acessos Vasculares - Dr. Fernando Correia Caeiro Pereira, Assistente Hospitalar de Nefrologia do HCC e Dr. Vasco Nuno Rodrigues Baptista Ferreira, Assistente Hospitalar de Nefrologia do Serviço de Nefrologia do HCC;
+Acessos Vasculares - Dr. [nome], Assistente Hospitalar de Nefrologia do HCC e Dr. [nome], Assistente Hospitalar de Nefrologia do Serviço de Nefrologia do HCC;
 
-Morfologia Renal - Dra. Helena Sousa Viana, Assistente Hospitalar de Nefrologia, responsável do Laboratório de Morfologia Renal do HCC e Assistente Auxiliar Convidada da NOVA Medical School.
+Morfologia Renal - Dra. [nome], Assistente Hospitalar de Nefrologia, responsável do Laboratório de Morfologia Renal do HCC e Assistente Auxiliar Convidada da NOVA Medical School.
 
-Medicina Nuclear - Professor Doutor Durval Costa, Diretor da Medicina Nuclear da Fundação Champalimaud.
+Medicina Nuclear - Professor Doutor [nome], Diretor da Medicina Nuclear da Fundação Champalimaud.
 
 f) Locais de formação.
 
@@ -246,11 +248,11 @@ i) Júri de seleção de candidatos:
 
 O júri para admissão e seriação dos candidatos à admissão ao Ciclo será constituído por:
 
-Dra. Margarida Alice Matos Sanches Abranches;
+Dra. [nome];
 
-Dra. Ana Paula Duarte Serrão;
+Dra. [nome];
 
-Dra. Gisela Maria Reforço Neto
+Dra. [nome]
 
 Vogal suplente: Diretor da Área da Mulher, da Criança e do Adolescente do CHULC.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -238,7 +240,7 @@ Juízes do artigo 107.º do ROFTJ
 
 Provimento dos juízes em primeira nomeação
 
-57 - Os juízos a serem providos em primeira nomeação (acesso) são os elencados no Anexo V ao presente Aviso, podendo aos mesmos concorrer a juiz de direito do 38.º Curso Normal de Formação de Magistrados Judiciais, Dina José Ferreira Marcelino, bem como os juízes de direito que completem com sucesso o regime de estágio do 39.º Curso Normal de Formação de Magistrados Judiciais.
+57 - Os juízos a serem providos em primeira nomeação (acesso) são os elencados no Anexo V ao presente Aviso, podendo aos mesmos concorrer a juiz de direito do 38.º Curso Normal de Formação de Magistrados Judiciais, [nome], bem como os juízes de direito que completem com sucesso o regime de estágio do 39.º Curso Normal de Formação de Magistrados Judiciais.
 
 58 - Os Juízes com mais de três anos de serviço efetivo não podem requerer a sua colocação em lugares de primeira nomeação, se já colocados em lugares de juízo local de competência especializada ou em lugares de juízo central (artigo 43.º, n.º 3, do EMJ).
 
@@ -1038,6 +1040,6 @@ Vagas de auxiliar de reforço de quadro - 8
 
 Vagas de auxiliar de primeira nomeação - 9
 
-8 de maio de 2025. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias, Juíza de Direito.
+8 de maio de 2025. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome], Juíza de Direito.
 
 319031285

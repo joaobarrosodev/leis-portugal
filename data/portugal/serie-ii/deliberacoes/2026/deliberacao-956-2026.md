@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 # Deliberação n.º 956/2026
 
-Louvor ao Grupo de Trabalho constituído no Instituto, para resposta às candidaturas das vítimas da Tempestade Kristin
+Louvor ao Grupo de Trabalho constituído no Instituto, para resposta às candidaturas das vítimas da [nome]
 
-É com profundo reconhecimento e apreço que o Conselho Diretivo expressa público louvor ao grupo de trabalho constituído na CCDR Lisboa e Vale do Tejo, I. P., para assegurar a resposta do Estado às populações afetadas pela tempestade Kristin e subsequentes depressões, que assolaram o país no início do ano de 2026.
+É com profundo reconhecimento e apreço que o Conselho Diretivo expressa público louvor ao grupo de trabalho constituído na CCDR Lisboa e Vale do Tejo, I. P., para assegurar a resposta do Estado às populações afetadas pela tempestade [nome] e subsequentes depressões, que assolaram o país no início do ano de 2026.
 
 Num contexto particularmente exigente, marcado, pela dimensão dos prejuízos, pela urgência das situações e pela necessidade de dar respostas rápidas e eficazes aos cidadãos, este grupo de trabalho revelou um extraordinário sentido de missão, elevada competência técnica e um exemplar espírito de serviço público.
 
@@ -108,71 +110,71 @@ Que este trabalho seja justamente valorizado como um exemplo de dedicação ao i
 
 Segue-se a identificação dos membros que integraram o Grupo de Trabalho:
 
-Adília Estevão
+[nome]
 
-Ana Isabel Carreira
+[nome]
 
-Ana Isabel Prata Ramos
+[nome]
 
-Carla Escudero Antunes
+[nome]
 
-Catarina Natália Rodrigues Lousada Mouro Ferreira Abranches Pinto
+[nome]
 
-Cristina Frade Machado
+[nome]
 
-Dália Conceição Gralha Ribeiro
+[nome]
 
-Eládio Joel da Costa Pais Gonçalves Moreira
+[nome]
 
-Graça Pires Bastos
+[nome]
 
-Helena Godinho Dias Tavares
+[nome]
 
-Helena Maria Rodrigues
+[nome]
 
-Hugo Miguel Graça
+[nome]
 
-João Castro Faria
+[nome]
 
-José Eduardo Lourenço
+[nome]
 
-Leonor Mina Franco
+[nome]
 
-Luis Alberto Carreira
+[nome]
 
-Luis Filipe Sousa
+[nome]
 
-Luísa Martins Barata
+[nome]
 
-Maria Alexandra Santos Carapeto
+[nome]
 
-Maria do Céu Ferreira Pires Ribeiro
+[nome]
 
-Maria Luísa Pereira
+[nome]
 
-Maria Natália Sanches
+[nome]
 
-Maria Rosa Taborda Fradinho
+[nome]
 
-Maria Veiga Oliveira
+[nome]
 
-Marília de Fátima Real Pimenta Martins da Silva
+[nome]
 
-Marta Duarte Louro
+[nome]
 
-Nuno Filipe Lopes Casas Novas
+[nome]
 
-Orlanda Almeida Gomes
+[nome]
 
-Patrícia Ferreira Silva
+[nome]
 
-Ricardo Carlos Madeira Simões
+[nome]
 
-Rui Manuel Palmeiro dos Santos
+[nome]
 
-Teresa Pinto Ferreira
+[nome]
 
-Vera Jesus Pais
+[nome]
 
 Promova-se a publicação do presente louvor no Diário da República.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,7 +180,7 @@ g) O Comandante dos Bombeiros Voluntários de Vila Viçosa e o Coordenador Munic
 
 h) Um Representante da UCSP de Vila Viçosa;
 
-i) Representantes das entidades com atividade no setor de apoio social: um representante da Santa Casa da Misericórdia de Vila Viçosa, um representante da Cáritas Paroquial de Nossa Senhora da Conceição de Vila Viçosa, um representante da Fundação UNITATE, um representante da CPCJ - Comissão de Proteção de Crianças e Jovens de Vila Viçosa e um representante do IEFP - Centro de Emprego de Estremoz; no setor de apoio cultural: um representante da Fundação da Casa de Bragança; no setor desportivo: um representante do CALIPOLENSE - Clube Desportivo de Vila Viçosa.
+i) Representantes das entidades com atividade no setor de apoio social: um representante da Santa Casa da Misericórdia de Vila Viçosa, um representante da [nome] de Nossa Senhora da Conceição de Vila Viçosa, um representante da Fundação UNITATE, um representante da CPCJ - Comissão de Proteção de Crianças e Jovens de Vila Viçosa e um representante do IEFP - Centro de Emprego de Estremoz; no setor de apoio cultural: um representante da Fundação da Casa de Bragança; no setor desportivo: um representante do CALIPOLENSE - Clube Desportivo de Vila Viçosa.
 
 j) Um representante do estabelecimento de ensino público: Diretor do Agrupamento de Escolas de Vila Viçosa e um representante do estabelecimento de ensino particular: INOVINTER - Formação Profissional - Polo de Vila Viçosa;
 

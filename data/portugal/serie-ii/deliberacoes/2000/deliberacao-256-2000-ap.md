@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 256/2000 - AP. - Por deliberação do conselho administração do Hospital de Sousa Martins de 6 de Janeiro de 2000:
 
-Dr. Manuel Alberto Braga Ferreira Marinho - reconduzido no cargo de director de serviço de neurologia, com efeitos a 1 de Fevereiro de 2000.
+Dr. [nome] - reconduzido no cargo de director de serviço de neurologia, com efeitos a 1 de Fevereiro de 2000.
 
 10 de Janeiro de 2000. - O Director, José Guilherme Abrantes do Carmo.

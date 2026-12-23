@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 110,
 
 «Especialista de Informática Grau 3 - Nível 2
 
-Maria José Ferreira.»
+[nome].»
 
 deve ler-se:
 
 «Especialista de informática do grau 3 - Nível 2
 
-Alfredo Manuel Moreiras Nogueira.»
+[nome].»
 
 9 de Junho de 2010. - A Directora da Unidade de Gestão Administrativa de Recursos Humanos, Lurdes Lourenço.
 

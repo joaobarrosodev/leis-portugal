@@ -4,8 +4,8 @@ id: pt:dre:128227379:por
 title: Portaria n.º 68/2020
 short_title: null
 summary: Autoriza a Infraestruturas de Portugal, S. A., a proceder à repartição de encargos relativos ao contrato para a «Linha
-  da Beira Alta - troço Guarda/Vilar Formoso (2.ª fase) - empreitada de modernização do subtroço Cerdeira (excl.)-Vilar Formoso
-  (excl.), trabalhos de via, catenária, obras de contenção, caminho de cabos e RCT+TP»
+  da Beira Alta - troço Guarda/[nome] (2.ª fase) - empreitada de modernização do subtroço Cerdeira (excl.)-[nome] (excl.),
+  trabalhos de via, catenária, obras de contenção, caminho de cabos e RCT+TP»
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Portaria n.º 68/2020
 
-Considerando que a Infraestruturas de Portugal, S. A., pretende lançar um procedimento para a «Linha da Beira Alta - Troço Guarda/Vilar Formoso (2.ª Fase) - Empreitada de Modernização do Subtroço Cerdeira (excl.)-Vilar Formoso (excl.), Trabalhos de Via, Catenária, Obras de Contenção, Caminho de Cabos e RCT+TP».
+Considerando que a Infraestruturas de Portugal, S. A., pretende lançar um procedimento para a «Linha da Beira Alta - Troço Guarda/[nome] (2.ª Fase) - Empreitada de Modernização do [nome] (excl.)-[nome] (excl.), Trabalhos de Via, Catenária, Obras de Contenção, Caminho de Cabos e RCT+TP».
 
 Considerando que o artigo 2.º da Lei de Enquadramento Orçamental (LEO), na sua redação atual, determina que o Orçamento do Estado abrange os orçamentos do subsector da administração central, incluindo os serviços e organismos que não dispõem de autonomia administrativa e financeira, os serviços e fundos autónomos e a segurança social.
 
@@ -104,7 +106,7 @@ Considerando que nos termos do n.º 4 do artigo 2.º da LEO, na redação da [Le
 
 Considerando que as Entidades Públicas Reclassificadas (EPR) a que se refere o n.º 5 do artigo 2.º da LEO integram o Orçamento do Estado, tendo sido listadas no Anexo I da Circular, Série A, n.º 1367, de 1 de agosto de 2011, da Direção-Geral do Orçamento, encontrando-se integradas no mesmo Orçamento do Estado como serviços e fundos autónomos nos respetivos ministérios de tutela e considerando que a Infraestruturas de Portugal, S. A., é uma das EPR que consta dessa lista.
 
-Considerando que a «Linha da Beira Alta - Troço Guarda/Vilar Formoso (2.ª Fase) - Empreitada de Modernização do Subtroço Cerdeira (excl.)-Vilar Formoso (excl.), Trabalhos de Via, Catenária, Obras de Contenção, Caminho de Cabos e RCT+TP» tem execução plurianual, torna-se necessário a autorização dos Ministros das Finanças e das Infraestruturas e da Habitação.
+Considerando que a «Linha da Beira Alta - Troço Guarda/[nome] (2.ª Fase) - Empreitada de Modernização do [nome] (excl.)-[nome] (excl.), Trabalhos de Via, Catenária, Obras de Contenção, Caminho de Cabos e RCT+TP» tem execução plurianual, torna-se necessário a autorização dos Ministros das Finanças e das Infraestruturas e da Habitação.
 
 Considerando que o procedimento em causa tem um preço base de (euro) 60.000.000,00.
 
@@ -112,7 +114,7 @@ Considerando que o início desta prestação de serviços ainda não ocorreu e q
 
 Nestes termos, e em conformidade com o disposto nos termos conjugados da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e do n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, manda o Governo, pelos Secretários de Estado do Orçamento e das Infraestruturas, ao abrigo da competência delegada, o seguinte:
 
-1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de Encargos relativos ao contrato para a «Linha da Beira Alta - Troço Guarda/Vilar Formoso (2.ª Fase) - Empreitada de Modernização do Subtroço Cerdeira (excl.) - Vilar Formoso (excl.), Trabalhos de Via, Catenária, Obras de Contenção, Caminho de Cabos e RCT+TP», até ao montante global de (euro) 60.000.000,00 na condição de ter financiamento europeu com candidatura aprovada e sujeito a financiamento máximo nacional de (euro) 18.827.700,00.
+1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de Encargos relativos ao contrato para a «Linha da Beira Alta - Troço Guarda/[nome] (2.ª Fase) - Empreitada de Modernização do [nome] (excl.) - [nome] (excl.), Trabalhos de Via, Catenária, Obras de Contenção, Caminho de Cabos e RCT+TP», até ao montante global de (euro) 60.000.000,00 na condição de ter financiamento europeu com candidatura aprovada e sujeito a financiamento máximo nacional de (euro) 18.827.700,00.
 
 2 - Os encargos orçamentais decorrentes da execução do contrato acima referido são repartidos da seguinte forma, não podendo exceder estes valores em cada ano económico:
 

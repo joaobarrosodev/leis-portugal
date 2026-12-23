@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Fernando Jorge Loureiro de Roboredo Seara, Presidente da Câmara Municipal de Si
 
 Assim, torna-se público o Projecto acima referido que se anexa e integra o presente Aviso para todos os efeitos legais e que se encontra também disponível ao público no Gabinete de Apoio ao Munícipe e Controlo de Processos e suas Delegações, das 9.00h às 12.30h e das 14.00h às 16.30h e na página da Câmara Municipal de Sintra na Internet em www.cm-sintra.pt
 
-Os eventuais contributos podem ser endereçados ou entregues no Gabinete de Apoio ao Munícipe e Controlo de Processos, Lgº Dr. Virgílio Horta, 2710 Sintra, através do fax 219238551 ou através do e-mail geral@cm-sintra.pt.
+Os eventuais contributos podem ser endereçados ou entregues no Gabinete de Apoio ao Munícipe e Controlo de Processos, Lgº Dr. [nome], 2710 Sintra, através do fax [número] ou através do e-mail geral@cm-sintra.pt.
 
 17 de Março de 2008. - O Presidente da Câmara, Fernando Jorge Loureiro de Roboredo Seara.
 
@@ -664,7 +666,7 @@ Museus, monumentos municipais e equipamentos equiparados - alínea a) do nº1 do
 
 2.1.4 Sexta-feira, Sábado, Domingo, Feriado - 1 dia - 150,00
 
-3. Cedências das Salas Cynthia e Monte da Lua, com uma área de 39m2 / cada - Alínea h) do nº2 do artigo68º da da lei 169/99, na redacção introduzida pela lei 5-A/2002:
+3. Cedências das Salas [nome], com uma área de 39m2 / cada - Alínea h) do nº2 do artigo68º da da lei 169/99, na redacção introduzida pela lei 5-A/2002:
 
 3.1. Espectáculos / Encontros / Colóquios / Formação
 

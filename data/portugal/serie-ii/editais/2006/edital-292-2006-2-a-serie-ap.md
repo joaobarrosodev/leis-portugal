@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1112,7 +1114,7 @@ c) Nas zonas específicas de protecção dos imóveis classificados ou em vias d
 
 a) Igreja de Tarouquela (Sta Maria Maior) - Monumento Nacional: Dec. 8175 de 3 de Junho de 1922;
 
-b) Capela Escamarão - Interesse Público: Dec. 8175 de 3 de Junho de 1922.
+b) [nome] - Interesse Público: Dec. 8175 de 3 de Junho de 1922.
 
 3 - Os achados arqueológicos ficam sujeitos à Lei Geral, nomeadamente à [Lei n.º 13/85](https://diariodarepublica.pt/dr/detalhe/lei/13-1985-182874), conforme o seu artigo 39.º:
 

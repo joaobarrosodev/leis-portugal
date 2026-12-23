@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,11 +109,11 @@ deve ler-se:
 
 E onde se lê:
 
-«Presidente do Júri: Dra. Carla Maria Bentes Pinto Milheiro - Assistente Hospitalar Graduada Sénior de Anestesiologia da Unidade Local de Saúde do São João, E. P. E.;»
+«Presidente do Júri: Dra. [nome] - Assistente Hospitalar Graduada Sénior de Anestesiologia da Unidade Local de Saúde do São João, E. P. E.;»
 
 deve ler-se:
 
-«Presidente do júri - Dr.ª Carla Maria Bentes Pinto Milheiro, assistente hospitalar graduada sénior de anestesiologia da Unidade Local de Saúde de Gaia e Espinho, EPE.»
+«Presidente do júri - Dr.ª [nome], assistente hospitalar graduada sénior de anestesiologia da Unidade Local de Saúde de Gaia e Espinho, EPE.»
 
 14 de julho de 2025. - O Diretor do Serviço de Gestão de Recursos Humanos, Dr. Miguel Taveira Maravilha.
 

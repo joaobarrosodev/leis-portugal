@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -225,55 +227,55 @@ Por deliberação de 6 de Julho de 2009, no uso da faculdade conferida pela alí
 
 As presentes delegações são conferidas aos seguintes directores executivos e correspondentes ACES:
 
-Dr.ª Berta Ferreira Milheiro Nunes - ACES de Alto Trás-os-Montes I - Nordeste
+Dr.ª [nome] - ACES de Alto Trás-os-Montes I - Nordeste
 
-Dr. Nuno Vaz Ribeiro - ACES de Alto Trás-os-Montes II - Alto Tâmega e Barroso
+Dr. [nome] - ACES de Alto Trás-os-Montes II - Alto Tâmega e Barroso
 
-Dr. José Maria Paixão Afonso Andrade - ACES do Douro I - Marão e Douro Norte
+Dr. [nome] - ACES do Douro I - Marão e Douro Norte
 
-Dr. José Carlos Simões Carvalho - ACES do Douro II - Douro Sul
+Dr. [nome] - ACES do Douro II - Douro Sul
 
-Dr. Henrique Manuel da Silva Botelho - ACES do Ave I - Terras de Basto
+Dr. [nome] - ACES do Ave I - Terras de Basto
 
-Dr. José Agostinho Dias de Castro e Freitas - ACES do Ave II - Guimarães/Vizela
+Dr. [nome] - ACES do Ave II - Guimarães/Vizela
 
-Dr. Manuel Paulo Ferreiro da Silva Oliveira - ACES do Ave III - Famalicão
+Dr. [nome] - ACES do Ave III - Famalicão
 
-Dr.ª Maria Helena Barbosa de Albuquerque e Pardal de Oliveira - ACES do Cavado I - Braga
+Dr.ª [nome] - ACES do Cavado I - Braga
 
-Dr. Manuel Pereira Vilas-Boas - ACES do Cavado III - Barcelos/Esposende
+Dr. [nome] - ACES do Cavado III - Barcelos/Esposende
 
-Dr. Carlos Alberto Gomes Dias Guimarães - ACES do Tâmega I - Baixo Tâmega
+Dr. [nome] - ACES do Tâmega I - Baixo Tâmega
 
-Dr.ª Maria de Fátima Félix Gomes da Silva Gonçalves - ACES do Tâmega II - Vale do Sousa Sul
+Dr.ª [nome] - ACES do Tâmega II - Vale do Sousa Sul
 
-Dr. Joaquim António da Rocha Moutinho de Carvalho - ACES do Tâmega III - Vale do Sousa Norte
+Dr. [nome] - ACES do Tâmega III - Vale do Sousa Norte
 
-Dr. Francisco Manuel de Moura Gil Pinheiro - ACES do Grande Porto I - Santo Tirso/Trofa
+Dr. [nome] - ACES do Grande Porto I - Santo Tirso/Trofa
 
-Dr. Carlos Alberto de Jesus Nunes - ACES do Grande Porto II - Gondomar
+Dr. [nome] - ACES do Grande Porto II - Gondomar
 
-Dr. António Rui Bomba Pais - ACES do Grande Porto III - Valongo
+Dr. [nome] - ACES do Grande Porto III - Valongo
 
-Dr.ª Maria Luísa Nunes Guerra Fontes Ferreira da Silva - ACES do Grande Porto IV - Maia
+Dr.ª [nome] - ACES do Grande Porto IV - Maia
 
-Dr.ª Judite Maria Silva de Morais Neves - ACES do Grande Porto V - Póvoa de Varzim/Vila do Conde
+Dr.ª [nome] - ACES do Grande Porto V - Póvoa de Varzim/Vila do Conde
 
-Dr. Rui Manuel Moreira da Rocha Medon - ACES do Grande Porto VI - Porto Ocidental
+Dr. [nome] - ACES do Grande Porto VI - Porto Ocidental
 
-Dr.ª Carolina Maria Ferreira de Oliveira - ACES do Grande Porto VII - Porto Oriental
+Dr.ª [nome] - ACES do Grande Porto VII - Porto Oriental
 
-Dr.ª Isabel Maria de Sousa Chaves e Castro Santos Almeida - ACES do Grande Porto VIII - Gaia
+Dr.ª [nome] - ACES do Grande Porto VIII - Gaia
 
-Dr. José Carlos Morais Leitão Teixeira - ACES do Grande Porto IX - Espinho/Gaia
+Dr. [nome] - ACES do Grande Porto IX - Espinho/Gaia
 
-Dr. José Cândido Dias da Costa - ACES de Entre Douro e Vouga I - Feira /Arouca
+Dr. [nome] - ACES de Entre Douro e Vouga I - Feira /Arouca
 
-Dr.ª Maria Odete Gomes de Pinho - ACES de Entre Douro e Vouga II - Aveiro Norte
+Dr.ª [nome] - ACES de Entre Douro e Vouga II - Aveiro Norte
 
-Dr. Custódio Macedo de Lima - ACES do Cavado II - Gerês/Cabreira
+Dr. [nome] - ACES do Cavado II - Gerês/Cabreira
 
-Esta deliberação produz efeitos desde 18 de Março de 2009, com excepção da delegação de competências no licenciado Custódio Macedo de Lima, a qual produz efeitos a partir de 1 de Maio de 2009, ficando por esta forma ratificados os actos nela previstos que entretanto tenham sido praticados no âmbito do respectivo ACES por estes directores executivos.
+Esta deliberação produz efeitos desde 18 de Março de 2009, com excepção da delegação de competências no licenciado [nome], a qual produz efeitos a partir de 1 de Maio de 2009, ficando por esta forma ratificados os actos nela previstos que entretanto tenham sido praticados no âmbito do respectivo ACES por estes directores executivos.
 
 30 de Julho de 2009. - O Vogal do Conselho Directivo, António José da Silva Pimenta Marinho.
 

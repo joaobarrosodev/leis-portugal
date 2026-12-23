@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Horácio Manuel Gonçalves de Sousa, Presidente da Junta de Freguesia de Regueng
 
 O presente projeto de regulamento poderá ser consultado de seguida no presente aviso nas instalações da Freguesia de Reguengo do Fétal (Largo da Praça da Fonte, n.º 40, 2440-208 Reguengo do Fétal) e encontra-se disponível para consulta na internet (http://www.freguesia-reguengodofetal.pt/).
 
-No âmbito da participação, e nos termos do artigo 101.º do CPA, os interessados devem apresentar as suas sugestões, por escrito, de forma fundamentada, e dirigidas ao Senhor Presidente da Junta de Freguesia, para a Freguesia de Reguengo do Fétal (Largo da Praça da Fonte, n.º 40, 2440-208 Reguengo do Fétal) ou para o endereço eletrónico (junta.reguengofetal@sapo.pt), no prazo acima fixado.
+No âmbito da participação, e nos termos do artigo 101.º do CPA, os interessados devem apresentar as suas sugestões, por escrito, de forma fundamentada, e dirigidas ao Senhor Presidente da Junta de Freguesia, para a Freguesia de Reguengo do Fétal (Largo [morada], [morada] Reguengo do Fétal) ou para o endereço eletrónico ([número]), no prazo acima fixado.
 
 29 de outubro de 2020. - O Presidente da Freguesia, Horácio Manuel Gonçalves de Sousa.
 

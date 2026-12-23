@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -382,7 +384,7 @@ O presente regulamento reporta os seus efeitos ao dia 16 de maio de 2014.
 
 Aprovado por Órgão de Gestão em 16 de março de 2014.
 
-O Presidente do Órgão de Gestão da Comissão para o Acompanhamento dos Auxiliares da Justiça, Hugo Lourenço.
+O Presidente do Órgão de Gestão da Comissão para o Acompanhamento dos Auxiliares da Justiça, [nome].
 
 Homologado em 22 de julho de 2014.
 

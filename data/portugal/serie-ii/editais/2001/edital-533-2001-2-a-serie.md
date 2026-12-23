@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,18 +146,18 @@ Entrevista.
 
 13 - O júri terá a seguinte composição:
 
-Presidente - Professor-adjunto Hélder Orlando Cardoso Pereira da Escola Superior de Gestão de Santarém.
+Presidente - Professor-adjunto [nome] Superior de Gestão de Santarém.
 
 Vogais efectivos:
 
-Professora-adjunta Maria Júlia de Oliveira e Silva, da Escola Superior de Gestão de Santarém.
+Professora-adjunta [nome], da Escola Superior de Gestão de Santarém.
 
-Professor-adjunto Herlânder Tomás Gomes Ferreira, da Escola Superior de Gestão de Santarém.
+Professor-adjunto [nome], da Escola Superior de Gestão de Santarém.
 
 Vogais suplentes:
 
-Professor-coordenador António Pedro Loureiro Manique, da Escola Superior de Educação de Santarém.
+Professor-coordenador [nome], da Escola Superior de Educação de Santarém.
 
-Professor-adjunto Luís Aristides Ramalhete Vidigal, da Escola Superior de Educação de Santarém.
+Professor-adjunto [nome], da Escola Superior de Educação de Santarém.
 
 2 de Julho de 2001. - O Presidente, Jorge Alberto Guerra Justino.

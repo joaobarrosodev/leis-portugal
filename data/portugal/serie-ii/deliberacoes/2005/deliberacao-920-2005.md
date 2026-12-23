@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 920/2005. - Por deliberação de 20 de Junho de 2005 do conselho de administração deste Centro:
 
-Aida Maria Santos Garrote Vaz, Anabela Gonçalves Dinis, Anabela Rodrigues Vilela Fonseca, Andreia Patrícia Martins Lopes Alves, Cármen Caldas Monteiro Cardoso Fernandes, Dina Maria Conceição Simões, Fernanda Maria Rodrigues Moura Dias, Helena Conceição Mendes Morais, Isabel Maria Guerra Besteiro, José Carlos Almeida Ramos, Lígia Isabel Brás Pelicano Cristóvão, Maria Conceição Saraiva Rodrigues Pereira, Maria Garcia Mendonça Coutinho, Maria João Baltar Silva Santos, Maria José Bernardo Dinis Fernandes Serra, Maria Judite Matos Cardoso Santos, Maria Lurdes Naveira Piedade, Maria Manuela Almeida Barreto, Maria Teresa Martins Póvoa Santos, Nuno Filipe Fernandes Carvalho, Nuno José Beja Carvalho, Pedro Alexandre Pereira Santos, Regina Manuela Varandas Matos, Rosa Maria Nunes Ferreira e Vera Lúcia Carpinteiro Santos, assistentes administrativos, da carreira de assistente administrativo, do quadro deste Centro, de nomeação definitiva - promovidos a assistentes administrativos principais, da carreira de assistente administrativo, do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativos, da carreira de assistente administrativo, do quadro deste Centro, de nomeação definitiva - promovidos a assistentes administrativos principais, da carreira de assistente administrativo, do quadro deste Centro, mediante prévia aprovação em concurso.
 
 21 de Junho de 2005. - O Presidente, Manuel António L. Silva.

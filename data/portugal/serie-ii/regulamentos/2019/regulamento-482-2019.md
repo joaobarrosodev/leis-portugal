@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,7 +178,7 @@ Considerando a normal atividade e finalidade dos cemitérios, à luz do respetiv
 
 ###### Artigo 2.º — Objeto
 
-O presente Regulamento tem por objeto os cemitérios de Amor e Coucinheira, adiante designados por cemitérios, ambos da Freguesia de Amor.
+O presente Regulamento tem por objeto os cemitérios de [nome], adiante designados por cemitérios, ambos da Freguesia de Amor.
 
 ###### Artigo 3.º — Definições
 
@@ -1336,7 +1338,7 @@ Contacto
 
 Data da Inumação
 
-Cemitério Amor [ ] Coucinheira [ ]
+Cemitério [nome] [ ]
 
 Terreno da Inumação:
 
@@ -1410,7 +1412,7 @@ Código Postal
 
 Contacto
 
-Cemitério Amor [ ] Coucinheira [ ]
+Cemitério [nome] [ ]
 
 Terreno desejado:
 
@@ -1430,7 +1432,7 @@ Data
 
 ## ANEXO V — Declaração para transmissão de concessão
 
-Cemitério Amor [ ] Coucinheira [ ]
+Cemitério [nome] [ ]
 
 Terreno:
 

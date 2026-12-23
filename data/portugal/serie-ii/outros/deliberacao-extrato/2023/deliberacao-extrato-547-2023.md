@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,61 +93,61 @@ No concurso curricular aberto pelo [Aviso n.º 2695/2022](https://diariodarepubl
 
 A. Alínea a) do n.º 1 do art. 66.º do ETAF:
 
-1 - Ana Celeste Catarrilhas da Silva Evans de Carvalho.
+1 - [nome].
 
-2 - Sofia Ilda Moura de Mesquita da Cruz David.
+2 - [nome].
 
-3 - Dora Sofia Lucas Neto Gomes.
+3 - [nome].
 
-4 - Paulo Heliodoro Pereira Gouveia.
+4 - [nome].
 
-5 - Pedro José Marchão Marques.
+5 - [nome].
 
-6 - Fernanda de Fátima Esteves.
+6 - [nome].
 
-7 - Helena Maria Mesquita Ribeiro.
+7 - [nome].
 
-8 - Catarina de Moura Ferreira Ribeiro Gonçalves Jarmela.
+8 - [nome].
 
-9 - Jorge Alexandre Trindade Cardoso Cortês.
+9 - [nome].
 
-10 - Antero Pires Salvador.
+10 - [nome].
 
-11 - Frederico Manuel de Frias Macedo Branco.
+11 - [nome].
 
-12 - Irene Isabel Gomes das Neves.
+12 - [nome].
 
-13 - Maria Cristina Flora Santos.
+13 - [nome].
 
-14 - Maria da Conceição de Magalhães Santos Silvestre.
+14 - [nome].
 
-15 - Rui Fernando Belfo Pereira.
+15 - [nome].
 
-16 - Catarina Alexandra Amaral Azevedo de Almeida e Sousa.
+16 - [nome].
 
-17 - Esperança da Conceição Pereira Mealha.
+17 - [nome].
 
-18 - Maria Helena Barbosa Ferreira Canelas.
+18 - [nome].
 
-19 - Ana Maria Marques Flórido Pinhol.
+19 - [nome].
 
-20 - Luís Cândido de Carvalho Monterroso Migueis Garcia.
+20 - [nome].
 
 B. Alínea b) do n.º 1 do artigo 66.º do ETAF:
 
-1 - Liliana Maria do Estanque Viegas Calçada.
+1 - [nome].
 
 C. Alínea c), do n.º 1, do artigo 66.º do ETAF:
 
-1 - Pedro Manuel Pena Chancerelle de Machete.
+1 - [nome].
 
-2 - Ana Gouveia e Freitas Martins.
+2 - [nome].
 
-3 - Margarida Paula Marques Baeta Cortês.
+3 - [nome].
 
-4 - Aquilino Paulo da Silva Antunes.
+4 - [nome].
 
-5 - Alberto Francisco Ribeiro de Almeida.
+5 - [nome].
 
 10 de maio de 2023. - A Presidente do Conselho Superior dos Tribunais Administrativos e Fiscais, Dulce Manuel da Conceição Neto.
 

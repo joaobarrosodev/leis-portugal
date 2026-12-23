@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:213506527:por
 title: Regulamento n.º 577/2023
 short_title: null
-summary: Aprova o Regulamento dos Prémios da Academia das Ciências de Lisboa «António Vieira, Alexandre Herculano e Pedro
-  Nunes» (com o apoio da Fundação Amélia de Mello)
+summary: Aprova o Regulamento dos Prémios da Academia das Ciências de Lisboa «[nome], [nome]» (com o apoio da Fundação [nome])
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,15 +84,15 @@ validation:
 
 # Regulamento n.º 577/2023
 
-Regulamento dos prémios da Academia das Ciências de Lisboa "António Vieira, Alexandre Herculano e Pedro Nunes" (com o apoio da Fundação Amélia de Mello)
+Regulamento dos prémios da Academia das Ciências de Lisboa "[nome], [nome]" (com o apoio da Fundação [nome])
 
 ###### Artigo 1.º
 
-1 - Os prémios António Vieira, Alexandre Herculano e Pedro Nunes, instituídos pela Academia das Ciências de Lisboa, destinam-se a reconhecer o mérito e a estimular as vocações de alunos do ensino secundário que se destaquem nas disciplinas de Português (Prémio António Vieira), História A (Prémio Alexandre Herculano) e Matemática A (Prémio Pedro Nunes).
+1 - Os prémios [nome], [nome], instituídos pela Academia das Ciências de Lisboa, destinam-se a reconhecer o mérito e a estimular as vocações de alunos do ensino secundário que se destaquem nas disciplinas de Português (Prémio [nome]), História A (Prémio [nome]) e Matemática A (Prémio Pedro Nunes).
 
 2 - Estes prémios são atribuídos anualmente nos termos do presente regulamento.
 
-3 - Os prémios, no valor anual de 3.000 euros cada um, são financiados através de apoio mecenático da Fundação Amélia de Mello.
+3 - Os prémios, no valor anual de 3.000 euros cada um, são financiados através de apoio mecenático da Fundação [nome].
 
 ###### Artigo 2.º
 
@@ -121,7 +122,7 @@ Regulamento dos prémios da Academia das Ciências de Lisboa "António Vieira, A
 
 ###### Artigo 6.º
 
-1 - Para cada um dos prémios será nomeado um júri pelo Presidente da Academia das Ciências de Lisboa, dando conhecimento prévio à Fundação Amélia de Mello.
+1 - Para cada um dos prémios será nomeado um júri pelo Presidente da Academia das Ciências de Lisboa, dando conhecimento prévio à Fundação [nome].
 
 2 - Cada júri será composto por um presidente e dois vogais escolhidos entre académicos efetivos ou correspondentes, agregando ainda dois vogais escolhidos entre especialistas não pertencentes à Academia das Ciências de Lisboa.
 

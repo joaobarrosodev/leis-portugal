@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ Considerando que, à luz do disposto na alínea g) do n.º 1 do artigo 8.º do R
 
 Considerando que, nos termos da alínea a) do n.º 4 o artigo 3.º dos Estatutos da Universidade do Algarve, homologados pelo [Despacho Normativo n.º 65/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/65-2008-3374676), de 22 de dezembro, com as alterações introduzidas pelo [Despacho Normativo n.º 15/2002](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2002-264149), de 18 de março, cabe à Universidade a promoção da internacionalização das suas atividades, nomeadamente através do "intercâmbio científico, educacional, tecnológico e cultural com instituições congéneres assegurando a mobilidade dos estudantes e restantes elementos da comunidade académica";
 
-Considerando que, para concretização e densificação do disposto no artigo 7.º do Regulamento UE n.º 1288/2013, publicado no Jornal Oficial da União Europeia, de 20 de dezembro de 2013, que procedeu à criação do programa Erasmus+ para financiamento do ensino, formação, juventude e desporto, urge definir as regras e procedimentos sobre a mobilidade individual para fins de aprendizagem na Universidade do Algarve;
+Considerando que, para concretização e densificação do disposto no artigo 7.º do Regulamento UE n.º 1288/2013, publicado no Jornal Oficial da União Europeia, de 20 de dezembro de 2013, que procedeu à criação do programa [nome]+ para financiamento do ensino, formação, juventude e desporto, urge definir as regras e procedimentos sobre a mobilidade individual para fins de aprendizagem na Universidade do Algarve;
 
 Considerando ainda que, por força da alínea o) do n.º 1 do artigo 92.º do RJIES, bem como da alínea r) do n.º 1 artigo 33.º dos referidos Estatutos, é conferido ao Reitor o poder de regulamentação interna da Instituição;
 
@@ -144,7 +146,7 @@ No presente Regulamento utilizam-se ainda as seguintes designações:
 
 Programa: Programa de Mobilidade ERASMUS+/Ação Chave 1/"Mobilidade de Indivíduos Entre Países do Programa";
 
-Agência Nacional: a Agência Nacional Erasmus+ Educação e Formação
+Agência Nacional: a Agência Nacional [nome]+ Educação e Formação
 
 UAlg: Universidade do Algarve
 
@@ -194,7 +196,7 @@ d) Proceder à nomeação dos estudantes às instituições parceiras e enviar o
 
 e) O acompanhamento dos estudantes durante o período de mobilidade.
 
-f) Elaborar os contratos que conferem o estatuto de estudante Erasmus.
+f) Elaborar os contratos que conferem o estatuto de estudante [nome].
 
 g) O pagamento das bolsas de mobilidade, quando aplicável.
 
@@ -202,7 +204,7 @@ h) Verificar que após o seu regresso o processo de cada estudante está complet
 
 ###### Artigo 6.º — Financiamento do programa
 
-1 - O financiamento do programa é atribuído pela Agência Nacional Erasmus+ Educação e Formação e gerido pelo GRIM.
+1 - O financiamento do programa é atribuído pela Agência Nacional [nome]+ Educação e Formação e gerido pelo GRIM.
 
 2 - O GRIM gere o financiamento distribuindo o número de bolsas de mobilidade pelas unidades orgânicas proporcionalmente ao número de candidaturas apresentadas no ano letivo a que respeita o financiamento.
 
@@ -266,7 +268,7 @@ d) Não tenham usufruído de bolsa de mobilidade em anos letivos anteriores.
 
 ###### Artigo 10.º — Assinatura do contrato
 
-1 - Os estudantes/docentes e não docentes selecionados devem assinar no GRIM e antes do início da mobilidade o contrato que lhes confere o estatuto Erasmus.
+1 - Os estudantes/docentes e não docentes selecionados devem assinar no GRIM e antes do início da mobilidade o contrato que lhes confere o estatuto [nome].
 
 2 - O contrato pode ser assinado por um procurador nomeado pelo estudante para o representar na sua ausência em todos os assuntos relacionados com o processo de mobilidade.
 
@@ -274,7 +276,7 @@ d) Não tenham usufruído de bolsa de mobilidade em anos letivos anteriores.
 
 ###### Artigo 11.º — Atribuição de bolsas
 
-1 - A seleção como estudante, docente ou não docente Erasmus não garante a atribuição de uma bolsa de mobilidade.
+1 - A seleção como estudante, docente ou não docente [nome] não garante a atribuição de uma bolsa de mobilidade.
 
 2 - Para efeitos do disposto no número anterior, os estudantes, docentes ou não docentes selecionados, a quem não tenha sido atribuído financiamento no âmbito do Programa beneficiam do mesmo estatuto que os restantes e são identificados como estudante, docente ou não docente com "bolsa zero de fundos comunitários".
 
@@ -282,7 +284,7 @@ d) Não tenham usufruído de bolsa de mobilidade em anos letivos anteriores.
 
 ###### Artigo 12.º — Montante das bolsas
 
-1 - O montante das bolsas é fixado anualmente para cada país, de acordo com a tabela elaborada pela Agência Nacional Erasmus+ Educação e Formação.
+1 - O montante das bolsas é fixado anualmente para cada país, de acordo com a tabela elaborada pela Agência Nacional [nome]+ Educação e Formação.
 
 2 - As bolsas de mobilidade destinam-se a auxiliar nos custos adicionais decorrentes do período de estudos/estágio no estrangeiro, não cobrindo integralmente todas as despesas.
 
@@ -294,17 +296,17 @@ d) Não tenham usufruído de bolsa de mobilidade em anos letivos anteriores.
 
 ###### Artigo 13.º — Regime das bolsas
 
-1 - Cada estudante pode realizar com estatuto de estudante Erasmus um ou mais períodos de estudos/estágio desde que não ultrapasse o total de 12 meses no mesmo ciclo de estudos.
+1 - Cada estudante pode realizar com estatuto de estudante [nome] um ou mais períodos de estudos/estágio desde que não ultrapasse o total de 12 meses no mesmo ciclo de estudos.
 
 2 - No caso de estudantes inscritos num mestrado integrado o limite máximo indicado no ponto 1 é de 24 meses.
 
 ###### Artigo 14.º — Bolsas Suplementares
 
-1 - Os estudantes que sejam bolseiros de ação social e que, cumulativamente, usufruam de uma bolsa de mobilidade Erasmus+ podem, após iniciar a sua mobilidade, apresentar uma candidatura a uma bolsa complementar (Bolsas Sócio Económicas) solicitando para o efeito uma declaração comprovativa do seu estatuto de bolseiro Erasmus junto do GRIM e entregar o seu pedido junto dos Serviços de Ação Social da Universidade do Algarve.
+1 - Os estudantes que sejam bolseiros de ação social e que, cumulativamente, usufruam de uma bolsa de mobilidade [nome]+ podem, após iniciar a sua mobilidade, apresentar uma candidatura a uma bolsa complementar (Bolsas Sócio Económicas) solicitando para o efeito uma declaração comprovativa do seu estatuto de bolseiro [nome] junto do GRIM e entregar o seu pedido junto dos Serviços de Ação Social da Universidade do Algarve.
 
 2 - O Programa estabelece o aumento do montante das bolsas, de forma a refletir os custos adicionais dos participantes com necessidades especiais. Considera-se uma pessoa com necessidades especiais um potencial participante cuja situação individual física, mental ou de saúde é tal, que a participação na ação de mobilidade não seria possível sem suporte financeiro adicional.
 
-3 - Os estudantes selecionados para realizar uma mobilidade que tenham necessidades especiais podem candidatar-se a uma bolsa suplementar junto do GRIM. Esta manifestação de interesse/candidatura deve ser feita, preferencialmente, antes do início da mobilidade Erasmus ou após assinatura do Contrato de Estudos e dentro do período definido pela Agência Nacional Erasmus+ Educação e Formação.
+3 - Os estudantes selecionados para realizar uma mobilidade que tenham necessidades especiais podem candidatar-se a uma bolsa suplementar junto do GRIM. Esta manifestação de interesse/candidatura deve ser feita, preferencialmente, antes do início da mobilidade [nome] ou após assinatura do Contrato de Estudos e dentro do período definido pela Agência Nacional [nome]+ Educação e Formação.
 
 ###### Artigo 15.º — Devolução das bolsas
 
@@ -326,9 +328,9 @@ A mobilidade é assegurada através do sistema europeu de transferência e acumu
 
 3 - No caso de o estudante efetuar unidades curriculares na Instituição de Acolhimento que não correspondam ao que foi previamente definido, essas unidades curriculares poderão não ser creditadas no ciclo de estudos em que se encontra matriculado e inscrito.
 
-4 - As unidades curriculares/estágio extracurricular que não forem creditadas deverão ser indicadas no suplemento ao diploma como unidades extracurriculares realizadas na condição de estudante Erasmus.
+4 - As unidades curriculares/estágio extracurricular que não forem creditadas deverão ser indicadas no suplemento ao diploma como unidades extracurriculares realizadas na condição de estudante [nome].
 
-5 - O estudante em situação Erasmus deverá concluir, na Instituição de Acolhimento, as unidades curriculares em que se inscreve e obter aí a respetiva classificação final, pelo que não poderá usufruir na UAlg da figura de melhoria de nota, quer dessas unidades curriculares, quer das unidades curriculares que forem creditadas.
+5 - O estudante em situação [nome] deverá concluir, na Instituição de Acolhimento, as unidades curriculares em que se inscreve e obter aí a respetiva classificação final, pelo que não poderá usufruir na UAlg da figura de melhoria de nota, quer dessas unidades curriculares, quer das unidades curriculares que forem creditadas.
 
 ###### Artigo 18.º — Classificação
 
@@ -360,7 +362,7 @@ CPT = PT(índice max) + PT(índice min)2
 
 1 - O estudante pode prolongar o seu período de mobilidade desde que estejam cumpridos os seguintes requisitos:
 
-a) O prolongamento se realize imediatamente após o período de mobilidade em curso, não sendo permitida qualquer interrupção entre os mesmos, com exceção de férias escolares ou encerramento da instituição de acolhimento. Se houver interrupção, esta terá que ser devidamente justificada Agência Nacional Erasmus+ Educação e Formação e ser aprovada por esta.
+a) O prolongamento se realize imediatamente após o período de mobilidade em curso, não sendo permitida qualquer interrupção entre os mesmos, com exceção de férias escolares ou encerramento da instituição de acolhimento. Se houver interrupção, esta terá que ser devidamente justificada Agência Nacional [nome]+ Educação e Formação e ser aprovada por esta.
 
 b) O prolongamento requer a aprovação da instituição de acolhimento e do respetivo Coordenador de Mobilidade na UAlg.
 
@@ -384,9 +386,9 @@ b) Respeitar os prazos estipulados para a apresentação da candidatura e garant
 
 c) Estar atento aos prazos de candidatura estipulados pela Instituição onde pretende realizar a sua mobilidade e recolher toda a documentação necessária para a sua candidatura.
 
-d) Consultar a carta de estudante Erasmus para melhor conhecer os seus direitos e deveres.
+d) Consultar a carta de estudante [nome] para melhor conhecer os seus direitos e deveres.
 
-e) Informar o GRIM de quando inicia o seu período de mobilidade a fim de que possa assinar o seu contrato Erasmus, antes do início da mesma.
+e) Informar o GRIM de quando inicia o seu período de mobilidade a fim de que possa assinar o seu contrato [nome], antes do início da mesma.
 
 f) Durante a permanência na Instituição de Acolhimento, empenhar -se em desenvolver a sua formação universitária, ser assíduo nas aulas e seminários ministrados, e adotar um comportamento que honre a UAlg.
 
@@ -406,7 +408,7 @@ h) Cumprir na totalidade o estipulado no Learning Agreement ou Training Agreemen
 
 a) A Declaração de Estadia (Certificate of Attendace), que confirme o período de estudos no estrangeiro, devidamente assinada e carimbada pela Instituição de Acolhimento;
 
-b) Comprovativo do preenchimento do Relatório Final de Estudante Erasmus.
+b) Comprovativo do preenchimento do Relatório Final de [nome].
 
 3 - Após o terminus da sua mobilidade o docente/não docente deverá apresentar no GRIM o certificado de estadia, devidamente assinada e carimbada pela Instituição de Acolhimento, bem como os comprovativos da deslocação (talões de embarque) e preencher o relatório relativo ao seu período de mobilidade.
 
@@ -418,9 +420,9 @@ A divulgação do programa e prazos de candidatura é feita anualmente pelo GRIM
 
 ###### Artigo 23.º — Matrícula
 
-1 - O estudante selecionado para realizar a sua mobilidade, no âmbito do programa Erasmus+, deverá fazer a sua matrícula na UAlg dentro dos prazos estabelecidos para o efeito e pagar a respetiva propina.
+1 - O estudante selecionado para realizar a sua mobilidade, no âmbito do programa [nome]+, deverá fazer a sua matrícula na UAlg dentro dos prazos estabelecidos para o efeito e pagar a respetiva propina.
 
-2 - O estudante Erasmus está isento do pagamento de propinas na Instituição de Acolhimento.
+2 - O estudante [nome] está isento do pagamento de propinas na Instituição de Acolhimento.
 
 ###### Artigo 24.º — Seguro
 

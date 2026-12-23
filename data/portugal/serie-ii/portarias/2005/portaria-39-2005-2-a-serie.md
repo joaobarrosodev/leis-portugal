@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,103 +96,103 @@ São promovidos ao posto de tenente do quadro permanente da Guarda Nacional Repu
 
 Infantaria:
 
-Alferes (1980949) Pedro Miguel Ferreira da Silva Nogueira.
+Alferes ([número]) [nome].
 
-Alferes graduado tenente (1980995) Adriano Ferreira da Rocha.
+Alferes graduado tenente ([número]) [nome].
 
-Alferes (1980980) Vítor Martins Salgueiro.
+Alferes ([número]) [nome].
 
-Alferes (1980955) José Arlindo Varela Pereira.
+Alferes ([número]) [nome].
 
-Alferes (1980957) Ricardo Jorge Ribeiro Henriques.
+Alferes ([número]) [nome].
 
-Alferes (1970314) Paulo Jorge Gonçalves Gomes.
+Alferes ([número]) [nome].
 
-Alferes (1980957) Jorge Manuel Coelho Guerra.
+Alferes ([número]) [nome].
 
-Alferes (1980983) Nuno Miguel Oliveira Simões.
+Alferes ([número]) [nome].
 
-Alferes (1980951) Hélder Romeu Serra Oliveira.
+Alferes ([número]) [nome].
 
-Alferes (1980960) João Paulo Gonçalves dos Santos.
+Alferes ([número]) [nome].
 
-Alferes (1980971) Adérito Grazina Rodrigues.
+Alferes ([número]) [nome].
 
-Alferes (1980954) Tiago Lourenço Lopes.
+Alferes ([número]) [nome].
 
-Alferes (1980975) Bruno Daniel Batalha Fernandes.
+Alferes ([número]) [nome].
 
-Alferes (1980991) Gonçalo Filipe Pedrosa da Silva Amado.
+Alferes ([número]) [nome].
 
-Alferes (1970334) João Manuel Sena Janeiro.
+Alferes ([número]) [nome] Janeiro.
 
-Alferes (1980969) João Ricardo Campos Marques.
+Alferes ([número]) [nome].
 
-Alferes (1980973) Carlos Manuel Neves Bengala.
+Alferes ([número]) [nome].
 
-Alferes (1980986) Paulo Miguel dos Santos Gonçalves.
+Alferes ([número]) [nome].
 
-Alferes (1980966) José Carlos Fulgêncio Delgadinho.
+Alferes ([número]) [nome].
 
-Alferes (1980968) Licínio Branco Nunes.
+Alferes ([número]) [nome].
 
-Alferes (1980992) Miguel Correia da Silva.
+Alferes ([número]) [nome].
 
-Alferes (1980963) Márcio Ribeiro Nunes.
+Alferes ([número]) [nome].
 
-Alferes (1980979) João Miguel de Almeida Madaleno.
+Alferes ([número]) [nome].
 
-Alferes (1980984) Carlos Alfredo Ramos Cavaco Botas.
+Alferes ([número]) [nome].
 
-Alferes (1980965) Luís Miguel da Costa Garcia.
+Alferes ([número]) [nome].
 
-Alferes (1980974) Paulo Jorge Teixeira Lopes Delgado.
+Alferes ([número]) [nome].
 
-Alferes (1970316) Nuno Miguel Janeiro Rodrigues.
+Alferes ([número]) [nome].
 
-Alferes (1980978) Dario da Silva Tomé Madeira.
+Alferes ([número]) [nome].
 
-Alferes (1980982) Vítor Jorge Francisco Correia.
+Alferes ([número]) [nome].
 
 Cavalaria:
 
-Alferes (1980950) Pedro Miguel Pereira Pinto.
+Alferes ([número]) [nome].
 
-Alferes (1970319) Pedro Nunes Brites Teixeira.
+Alferes ([número]) [nome].
 
-Alferes (1980959) José Eduardo Lopes Caeiro.
+Alferes ([número]) [nome].
 
-Alferes (1970318) Lucília de Jesus Mendes da Silva.
+Alferes ([número]) [nome].
 
-Alferes (1980956) Luís Paliotes Fera.
+Alferes ([número]) [nome].
 
-Alferes (1970322) Tiago Alexandre Lúcio Duarte.
+Alferes ([número]) [nome].
 
-Alferes (1980990) Miguel José Correia Branco.
+Alferes ([número]) [nome].
 
-Alferes (1970318) Nuno Alexandre Gonçalves Santos.
+Alferes ([número]) [nome].
 
-Alferes (1980953) Jorge Miguel Sanches e Silva.
+Alferes ([número]) [nome].
 
 Administração militar:
 
-Alferes (1980967) Miguel Ângelo Reis Amorim.
+Alferes ([número]) [nome].
 
-Alferes (1980970) Duarte Miguel Nunes Freire.
+Alferes ([número]) [nome].
 
-Alferes (1980988) Lídia de Jesus Janeiro Magalhães.
+Alferes ([número]) [nome] Janeiro Magalhães.
 
-Alferes (1980964) Miguel Filipe dos Santos Sousa Reis.
+Alferes ([número]) [nome].
 
 Quadro técnico de pessoal e secretariado:
 
-Alferes (1870161) Jorge Manuel Nunes Farinha.
+Alferes ([número]) [nome].
 
-Alferes (1910449) Francisco Luís Claré Caeiro.
+Alferes ([número]) [nome].
 
-Alferes (1870545) Victor Manuel dos Santos Pinto.
+Alferes ([número]) [nome].
 
-Alferes (1890445) João Carlos dos Santos Graça.
+Alferes ([número]) [nome].
 
 Os oficiais acima referidos contam a antiguidade relativa ao posto de tenente e têm direito a perceber os vencimentos inerentes àquele posto, desde 1 de Outubro de 2004, em conformidade com o disposto nos artigos 125.º, n.º 1, alínea a), e 133.º, n.º 2, ambos do mencionado Estatuto dos Militares da Guarda Nacional Republicana.
 

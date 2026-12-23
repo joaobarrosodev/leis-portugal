@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ deve ler-se:
 
 E onde se lê:
 
-«Doutor Rui de Assunção Esteves Pimenta, Professor Coordenador Principal da Escola Superior de Saúde do Instituto Politécnico do Porto»
+«Doutor [nome], Professor Coordenador Principal da Escola Superior de Saúde do Instituto Politécnico do Porto»
 
 deve ler-se:
 
-«Doutor Rui da Assunção Esteves Pimenta, Professor Coordenador Principal da Escola Superior de Saúde do Instituto Politécnico do Porto»
+«Doutor [nome], Professor Coordenador Principal da Escola Superior de Saúde do Instituto Politécnico do Porto»
 
 27 de dezembro de 2024. - O Presidente do IPL, Prof. Doutor Elmano da Fonseca Margato.
 

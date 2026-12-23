@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,30 +88,30 @@ Deliberação n.º 617/2004 - AP. - Por deliberação de 22 de Janeiro de 2004 d
 
 Centro de Saúde de Baião:
 
-Alexandra Sofia Mota Félix Ferreira - início em 11 de Novembro de 2003.
+[nome] - início em 11 de Novembro de 2003.
 
-Carlos Daniel Fernandes Violante - início em 11 de Novembro de 2003.
+[nome] - início em 11 de Novembro de 2003.
 
-Cláudia Andrea Costa Gonçalves - início em 25 de Novembro de 2003.
+[nome] - início em 25 de Novembro de 2003.
 
 Centro de Saúde de Rio Tinto:
 
-Ana Isabel Vilaça Costa Pinto - início em 15 de Dezembro de 2003.
+[nome] - início em 15 de Dezembro de 2003.
 
-Carla Cristina Faria Nunes - início em 25 de Dezembro de 2003.
+[nome] - início em 25 de Dezembro de 2003.
 
-Carla Marília Leitão Morais Rosa - início em 25 de Novembro de 2003.
+[nome] - início em 25 de Novembro de 2003.
 
-Sara Isabel Gonçalves Salvador - início em 25 de Novembro de 2003.
+[nome] - início em 25 de Novembro de 2003.
 
-Raquel Emiliana Lobo Almeida - início em 11 de Novembro de 2003.
+[nome] - início em 11 de Novembro de 2003.
 
-Raquel Filipa Oliveira Gaspar - início em 1 de Dezembro de 2003.
+[nome] - início em 1 de Dezembro de 2003.
 
 Centro de Saúde de Soares dos Reis:
 
-Ana Raquel Mendes Soares - início em 25 de Novembro de 2003.
+[nome] - início em 25 de Novembro de 2003.
 
-Márcia Isabel Oliveira Santos - início em 25 de Novembro de 2003.
+[nome] - início em 25 de Novembro de 2003.
 
 26 de Fevereiro de 2004. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

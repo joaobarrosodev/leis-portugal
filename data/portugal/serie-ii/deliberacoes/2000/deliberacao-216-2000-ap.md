@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,40 +88,40 @@ Deliberação n.º 216/2000 - AP. - Por deliberação do conselho de administra�
 
 Autorizada a prorrogação do regime de horário acrescido (42 horas semanais), à enfermeira abaixo indicada, pelo período de seis meses, a partir da data adiante indicada:
 
-Maria do Céu Casimiro Farinha - 16 de Dezembro de 1999.
+[nome] - 16 de Dezembro de 1999.
 
 Por deliberação do conselho de administração do Hospital de Santa Marta de 22 de Dezembro de 1999:
 
 Autorizada a prorrogação do regime de horário acrescido (42 horas semanais), aos enfermeiros abaixo indicados, a partir das datas e períodos adiante indicados:
 
-Ana Maria Mota Soares - 8 de Janeiro de 2000 (um ano).
+[nome] - 8 de Janeiro de 2000 (um ano).
 
-Edite de Jesus Pedro Diniz - 8 de Janeiro de 2000 (um ano).
+[nome] - 8 de Janeiro de 2000 (um ano).
 
-Fernando José Martins - 8 de Janeiro de 2000 (um ano).
+[nome] - 8 de Janeiro de 2000 (um ano).
 
-Isidro Francisco Lutas Faustino - 8 de Janeiro de 2000 (um ano).
+[nome] - 8 de Janeiro de 2000 (um ano).
 
-Maria Isabel Coelho Jorge - 8 de Janeiro de 2000 (um ano).
+[nome] - 8 de Janeiro de 2000 (um ano).
 
-Alzira Marques Teixeira Ribeiro Gomes - 8 de Janeiro de 2000 (um ano).
+[nome] - 8 de Janeiro de 2000 (um ano).
 
-Carla Sofia Ventura - 1 de Janeiro de 2000 (seis meses).
+[nome] - 1 de Janeiro de 2000 (seis meses).
 
-Frederico Joaquim Afonso Fernandes - 1 de Janeiro de 2000 (seis meses).
+[nome] - 1 de Janeiro de 2000 (seis meses).
 
-Ana Paula Almeida Gamboa - 1 de Janeiro de 2000 (seis meses).
+[nome] - 1 de Janeiro de 2000 (seis meses).
 
-Manuel Joaquim Ferreira - 1 de Janeiro de 2000 (seis meses).
+[nome] - 1 de Janeiro de 2000 (seis meses).
 
-Maria Domingas C. Costa - 1 de Janeiro de 2000 (seis meses).
+[nome] - 1 de Janeiro de 2000 (seis meses).
 
-Mara da Conceição Nunes Ferreira - 1 de Janeiro de 2000 (seis meses).
+[nome] - 1 de Janeiro de 2000 (seis meses).
 
-Maria Fernanda B. Santos - 1 de Janeiro de 2000 (seis meses).
+[nome] - 1 de Janeiro de 2000 (seis meses).
 
-Maria José Silva Ribeiro - 1 de Janeiro de 2000 (seis meses).
+[nome] - 1 de Janeiro de 2000 (seis meses).
 
-Maria de Fátima Lima Parreira - 7 de Janeiro de 2000 (seis meses).
+[nome] - 7 de Janeiro de 2000 (seis meses).
 
 5 de Janeiro de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

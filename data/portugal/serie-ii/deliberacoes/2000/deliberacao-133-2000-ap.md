@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 133/2000 - AP. - Por deliberação de 7 de Outubro de 1999 do presidente do conselho de administração do Hospital de Joaquim Urbano, e despacho de 26 de Novembro de 1999 da coordenadora da Sub-Região de Saúde do Porto:
 
-Carla Alexandra da Silva Ferreira, enfermeira, nível 1 - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 7 de Dezembro de 1999, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Rio Tinto, em regime de 18 horas semanais, escalão 1, da carreira de enfermagem.
+[nome], enfermeira, nível 1 - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 7 de Dezembro de 1999, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Rio Tinto, em regime de 18 horas semanais, escalão 1, da carreira de enfermagem.
 
 31 de Dezembro de 1999. - A Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

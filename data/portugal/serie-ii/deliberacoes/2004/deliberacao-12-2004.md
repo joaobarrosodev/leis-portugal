@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 # Deliberação n.º 12/2004
 
-Deliberação n.º 12/2004. - 1 - Nos termos conjugados do n.º 1 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos Estatutos do Instituto das Estradas de Portugal (IEP), aprovados em anexo ao [Decreto-Lei n.º 227/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2002-425887), de 30 de Outubro, da [Resolução do Conselho de Ministros n.º 82/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/82-2003-692625), de 6 de Novembro, publicada em 22 de Novembro, na sequência da deliberação do conselho de administração tomada em reunião realizada em 19 de Novembro de 2003, são delegadas nos directores coordenadores das áreas funcionais do planeamento e desenvolvimento, de projectos e empreendimentos, da conservação, exploração e segurança rodoviária, das concessões e das obras de arte e estruturas especiais, respectivamente, engenheiro José Monteiro Meliço, engenheiro João Albino Correia Grade, engenheiro José Emídio Modesto de Oliveira, engenheiro Rui Manuel Esteves da Costa Manteigas e engenheiro Carlos Alberto Monteiro Bicas, no âmbito das unidades funcionais e das respectivas estruturas aprovadas conforme a Estrutura Orgânica do IEP, aprovada por despacho do Secretário de Estado das Obras Públicas de 30 de Abril de 2003, as competências para a prática dos seguintes actos:
+Deliberação n.º 12/2004. - 1 - Nos termos conjugados do n.º 1 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos Estatutos do Instituto das Estradas de Portugal (IEP), aprovados em anexo ao [Decreto-Lei n.º 227/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2002-425887), de 30 de Outubro, da [Resolução do Conselho de Ministros n.º 82/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/82-2003-692625), de 6 de Novembro, publicada em 22 de Novembro, na sequência da deliberação do conselho de administração tomada em reunião realizada em 19 de Novembro de 2003, são delegadas nos directores coordenadores das áreas funcionais do planeamento e desenvolvimento, de projectos e empreendimentos, da conservação, exploração e segurança rodoviária, das concessões e das obras de arte e estruturas especiais, respectivamente, engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome] e engenheiro [nome], no âmbito das unidades funcionais e das respectivas estruturas aprovadas conforme a Estrutura Orgânica do IEP, aprovada por despacho do Secretário de Estado das Obras Públicas de 30 de Abril de 2003, as competências para a prática dos seguintes actos:
 
 a) Assinar o expediente, despacho e correspondência relativa a assuntos correntes e da gestão administrativa das respectivas áreas funcionais de coordenação;
 
@@ -196,4 +198,4 @@ h) Autorizar o corte, poda ou plantação de árvores do património do IEP, con
 
 3 - São ratificados todos os actos que, no âmbito dos poderes agora delegados, tenham sido praticados pelos directores supra-identificados desde o dia 12 de Novembro de 2003 e até à data da presente deliberação.
 
-19 de Novembro de 2003. - O Presidente do Conselho de Administração, José Manuel Rosado Catarino. - O Vice-Presidente, António Manuel Serrano Pinelo. - Os Vogais: Rui Filipe Moura Gomes - Maria Cristina da Cunha Honório Paulino Resende Elvas - Artur José Pontvianne Homem de Trindade.
+19 de Novembro de 2003. - O Presidente do Conselho de Administração, José Manuel Rosado Catarino. - O Vice-Presidente, António Manuel Serrano Pinelo. - Os Vogais: [nome] - [nome] - [nome].

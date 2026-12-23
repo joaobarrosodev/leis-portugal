@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,13 +124,13 @@ validation:
 
 # Deliberação n.º 455/2001
 
-Deliberação n.º 455/2001. - Delegação e subdelegação de competência. - No uso da autorização concedida no despacho n.º 5562/2000 (2.ª série), de 4 de Fevereiro, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, ao abrigo do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e ao abrigo do artigo 11.º, n.º 3, do [Decreto Regulamentar n.º 3/88](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1988-138480), de 22 de Janeiro, o conselho de administração do Hospital de Sousa Martins, Guarda, deliberou, em reunião de 11 de Janeiro de 2001, conceder ao director, Dr. José Guilherme Abrantes do Carmo, ao director clínico, Dr. João José Reis Pereira, ao administrador-delegado, Dr. Vítor Manuel Ferreira Seabra, e à enfermeira-directora, Maria Matilde Afonso da Silva Cardoso, as seguintes delegações e subdelegações de competência:
+Deliberação n.º 455/2001. - Delegação e subdelegação de competência. - No uso da autorização concedida no despacho n.º 5562/2000 (2.ª série), de 4 de Fevereiro, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, ao abrigo do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e ao abrigo do artigo 11.º, n.º 3, do [Decreto Regulamentar n.º 3/88](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1988-138480), de 22 de Janeiro, o conselho de administração do Hospital de Sousa Martins, Guarda, deliberou, em reunião de 11 de Janeiro de 2001, conceder ao director, Dr. José Guilherme Abrantes do Carmo, ao director clínico, Dr. [nome], ao administrador-delegado, Dr. [nome], e à enfermeira-directora, [nome], as seguintes delegações e subdelegações de competência:
 
-1 - Nos termos do despacho n.º 5562/2000 (2.ª série), de 4 de Fevereiro, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração deste Hospital, tendo em vista evitar hiatos no normal funcionamento deste estabelecimento, deliberou delegar e subdelegar no Dr. José Guilherme Abrantes do Carmo, director desta instituição, todas as competências que este órgão de gestão delegou e subdelegou no administrador-delegado, Dr. Vítor Manuel Ferreira Seabra, durante as suas faltas e impedimentos.
+1 - Nos termos do despacho n.º 5562/2000 (2.ª série), de 4 de Fevereiro, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração deste Hospital, tendo em vista evitar hiatos no normal funcionamento deste estabelecimento, deliberou delegar e subdelegar no Dr. José Guilherme Abrantes do Carmo, director desta instituição, todas as competências que este órgão de gestão delegou e subdelegou no administrador-delegado, Dr. [nome], durante as suas faltas e impedimentos.
 
-Nas faltas e impedimentos simultâneos dos supracitados elementos do conselho de administração, tais competências ficam delegadas e subdelegadas na enfermeira-directora dos serviços de enfermagem, Maria Matilde Afonso da Silva Cardoso.
+Nas faltas e impedimentos simultâneos dos supracitados elementos do conselho de administração, tais competências ficam delegadas e subdelegadas na enfermeira-directora dos serviços de enfermagem, [nome].
 
-2 - Do conselho de administração para o director clínico, Dr. João José Reis Pereira:
+2 - Do conselho de administração para o director clínico, Dr. [nome]:
 
 2.1 - Delegação e subdelegação:
 
@@ -158,13 +160,13 @@ Nas faltas e impedimentos simultâneos dos supracitados elementos do conselho de
 
 2.1.13 - Fica autorizada a subdelegação dos poderes mencionados nos adjuntos do director clínico.
 
-3 - Do conselho de administração para a enfermeira-directora, Maria Matilde Afonso da Silva Cardoso:
+3 - Do conselho de administração para a enfermeira-directora, [nome]:
 
 3.1 - Dirigir e tomar as necessárias providências para, no âmbito da gestão corrente, assegurar o correcto funcionamento dos serviços de enfermagem;
 
 3.2 - Autorizar inscrições e participações do pessoal de enfermagem em estágios, congressos, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes no País e no estrangeiro, desde que não acarretem encargos para o Hospital.
 
-4 - Do conselho de administração para o administrador-delegado, Dr. Vítor Manuel Ferreira Seabra:
+4 - Do conselho de administração para o administrador-delegado, Dr. [nome]:
 
 4.1 - Delegação e subdelegação:
 
@@ -236,7 +238,7 @@ b) No caso do n.º 2 do artigo 17.º até 60 000 contos;
 
 6 - Autorizar a subdelegação destas competências, nos termos do artigo 36.º do Código do Procedimento Administrativo.
 
-7 - Do conselho de administração para o Dr. Carlos Alberto Fernandes Canaveira, administrador hospitalar:
+7 - Do conselho de administração para o Dr. [nome], administrador hospitalar:
 
 7.1 - Substituto legal do administrador-delegado nas suas faltas e impedimentos;
 

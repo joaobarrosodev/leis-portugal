@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:214683943:por
 title: Deliberação n.º 639/2023
 short_title: null
-summary: Subdelegação de competências do conselho de administração na diretora do Serviço de Gestão de Compras, Dr.ª Ana Isabel
-  Oliveira
+summary: Subdelegação de competências do conselho de administração na diretora do Serviço de Gestão de Compras, Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Subdelegação de competências
 
-No âmbito da delegação de competências do Conselho de Administração do CHTS EPE, nos respetivos membros, publicada no Diário da República a 6 de dezembro de 2019, de acordo com o previsto no n.º 3 do artigo 7.º dos Estatutos dos Hospitais EPE e nos artigos 44.º a 50.º do Código do Procedimento Administrativo, foi deliberado, na reunião do Conselho de Administração de 07-07-2020, a subdelegação na Dr.ª Ana Isabel Oliveira, Diretora do Serviço de Gestão de Compras, com efeitos a 1 de julho de 2020, na seguinte competência:
+No âmbito da delegação de competências do Conselho de Administração do CHTS EPE, nos respetivos membros, publicada no Diário da República a 6 de dezembro de 2019, de acordo com o previsto no n.º 3 do artigo 7.º dos Estatutos dos Hospitais EPE e nos artigos 44.º a 50.º do Código do Procedimento Administrativo, foi deliberado, na reunião do Conselho de Administração de 07-07-2020, a subdelegação na Dr.ª [nome], Diretora do Serviço de Gestão de Compras, com efeitos a 1 de julho de 2020, na seguinte competência:
 
 Aprovação das notas de encomenda, desde que suportadas por processos de aquisição devidamente aprovados.
 

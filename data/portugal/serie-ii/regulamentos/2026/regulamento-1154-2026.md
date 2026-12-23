@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -247,7 +249,7 @@ l) Tipo de avaliação;
 
 m) Taxas e emolumentos.
 
-4 - O processo de candidatura a microcredenciais no âmbito da Aliança EUNICE é realizado online através das plataformas disponibilizadas para o efeito no website da EUNICE, ficando dispensada a apresentação de documentos adicionais.
+4 - O processo de candidatura a microcredenciais no âmbito da [nome] é realizado online através das plataformas disponibilizadas para o efeito no website da EUNICE, ficando dispensada a apresentação de documentos adicionais.
 
 ###### Artigo 8.º — Regimes de funcionamento
 
@@ -273,7 +275,7 @@ c) Excluído/a, quando o júri perante a documentação apresentada, considere, 
 
 6 - Da decisão de homologação não cabe recurso salvo de arguida de vício de forma caso em que pode ser apresentado recurso ao Presidente da Unidade Orgânica.
 
-7 - A seleção e seriação dos/as candidatos/as à inscrição e frequência de cursos conducentes a microcredenciais no âmbito da Aliança EUNICE é da competência dos respetivos órgãos da referida Aliança, seguindo procedimentos próprios.
+7 - A seleção e seriação dos/as candidatos/as à inscrição e frequência de cursos conducentes a microcredenciais no âmbito da [nome] é da competência dos respetivos órgãos da referida Aliança, seguindo procedimentos próprios.
 
 ###### Artigo 10.º — Funcionamento do júri
 
@@ -299,7 +301,7 @@ c) Publicita a lista ordenada dos/as candidatos/as, após a conclusão do proces
 
 2 - A microcredencial é propriedade dos estudantes e possui portabilidade.
 
-3 - A emissão das microcredenciais está sujeita ao pagamento de emolumentos previstos na Tabela de Emolumentos da UPV, em vigor, excetuando as microcredenciais obtidas no âmbito da Aliança EUNICE, às quais se aplica o respetivo regulamento do consórcio.
+3 - A emissão das microcredenciais está sujeita ao pagamento de emolumentos previstos na Tabela de Emolumentos da UPV, em vigor, excetuando as microcredenciais obtidas no âmbito da [nome], às quais se aplica o respetivo regulamento do consórcio.
 
 4 - Na microcredencial devem constar os seguintes elementos:
 
@@ -333,7 +335,7 @@ m) Outra informação relevante.
 
 6 - A emissão física do certificado da microcredencial pode ser requerida pelos/as estudantes na plataforma de gestão académica em uso nos Serviços Académicos da Unidade Orgânica respetiva e está sujeita ao pagamento dos emolumentos previstos na Tabela de Emolumentos da UPV.
 
-7 - A emissão física do certificado da microcredencial não é aplicável às microcredencias obtidas no âmbito da Aliança EUNICE.
+7 - A emissão física do certificado da microcredencial não é aplicável às microcredencias obtidas no âmbito da [nome].
 
 ###### Artigo 13.º — Garantia de Qualidade
 

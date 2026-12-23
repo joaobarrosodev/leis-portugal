@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,6 +106,6 @@ validation:
 
 Deliberação n.º 575/2005. - Por deliberação de 6 de Abril de 2005 do conselho directivo:
 
-Marco Lourenço Antunes, ex-militar em regime de contrato até 3 de Abril de 2001 - nomeado, precedendo concurso, provisoriamente, pelo período de um ano, findo o qual a nomeação se converterá automaticamente em definitiva, na categoria de técnico de 2.ª classe de cardiopneumologia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, I. P., aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, nos termos conjugados dos n.os 1, 4 e 5 do artigo 30.º do Regulamento de Incentivos à Prestação de Serviço Militar nos Regimes de Contrato (RC) e de Voluntariado (RV), aprovado pelo [Decreto-Lei n.º 320-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-a-2000-393396), de 15 de Dezembro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 118/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2004-270806), de 21 de Maio, do n.º 3 do artigo 4.º e dos n.os 1 e 2 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do artigo 14.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], ex-militar em regime de contrato até 3 de Abril de 2001 - nomeado, precedendo concurso, provisoriamente, pelo período de um ano, findo o qual a nomeação se converterá automaticamente em definitiva, na categoria de técnico de 2.ª classe de cardiopneumologia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, I. P., aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, nos termos conjugados dos n.os 1, 4 e 5 do artigo 30.º do Regulamento de Incentivos à Prestação de Serviço Militar nos Regimes de Contrato (RC) e de Voluntariado (RV), aprovado pelo [Decreto-Lei n.º 320-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-a-2000-393396), de 15 de Dezembro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 118/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2004-270806), de 21 de Maio, do n.º 3 do artigo 4.º e dos n.os 1 e 2 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do artigo 14.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 7 de Abril de 2005. - A Chefe de Divisão do Gabinete de Gestão de Pessoal, Maria Vitória Costa.

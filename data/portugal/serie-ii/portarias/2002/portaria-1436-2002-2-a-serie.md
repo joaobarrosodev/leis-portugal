@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,31 +98,31 @@ Quadro de oficiais PILAV
 
 ALF:
 
-ASPOFG PILAV (112058 B) Pedro Miguel Costa Alves de Pinho - AFA.
+ASPOFG PILAV ([número] B) [nome] - AFA.
 
-ASPOFG PILAV (112060 D) Bruno Manuel Lopes da Silva Ribeiro - AFA.
+ASPOFG PILAV ([número] D) [nome] - AFA.
 
-ASPOFG PILAV (112059 L) Nuno André Barros Monteiro da Silva - AFA.
+ASPOFG PILAV ([número] L) [nome] - AFA.
 
-ASPOFG PILAV (125374 D) Fernando José Correia Lopes - AFA.
+ASPOFG PILAV ([número] D) [nome] - AFA.
 
-ASPOFG PILAV (112063 J) António João Alves de Campos - AFA.
+ASPOFG PILAV ([número] J) [nome] - AFA.
 
 ALF GRAD em TEN:
 
-TEN NAV (111403 E) Pedro Miguel Oliveira da Silva - AFA (ver nota *).
+TEN NAV ([número] E) [nome] - AFA (ver nota *).
 
 ALF:
 
-ASPOFG PILAV (125392 B) João Frederico da Silva Dias Alves - AFA.
+ASPOFG PILAV ([número] B) [nome] - AFA.
 
-ASPOFG PILAV (112070 A) Mário Pedro Gonçalves Marcão - AFA.
+ASPOFG PILAV ([número] A) [nome] - AFA.
 
-ASPOFG PILAV (112076 L) Marco Paulo Martinho Carvalho - AFA.
+ASPOFG PILAV ([número] L) [nome] - AFA.
 
-ASPOFG PILAV (111499 K) Rui Pedro Rodrigues Santana - AFA.
+ASPOFG PILAV ([número] K) [nome] - AFA.
 
-ASPOFG PILAV (125334 E) Nuno António Xavier Teixeira - AFA.
+ASPOFG PILAV ([número] E) [nome] - AFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2001.
 

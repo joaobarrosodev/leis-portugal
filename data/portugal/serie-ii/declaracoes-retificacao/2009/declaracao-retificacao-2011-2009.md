@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,21 +94,21 @@ Onde se lê:
 
 Posicionados entre a 6.ª e 7.ª posição, nível remuneratório entre 11 e 12:
 
-Maria Rosa Ferreira Garcia
+[nome]
 
-Maria Inocência Ganâncio Marques
+[nome]
 
-Maria Leonor Dias Viegas Galamba
+[nome]
 
 Deve ler-se:
 
 Posicionados entre a 7.ª e 8.ª posição, nível remuneratório entre 12 e 13:
 
-Maria Rosa Ferreira Garcia
+[nome]
 
-Maria Inocência Ganâncio Marques
+[nome]
 
-Maria Leonor Dias Viegas Galamba
+[nome]
 
 14 de Agosto de 2009. - A Directora da Área Administrativa de Recursos Humanos, M. Teresa Alvim.
 

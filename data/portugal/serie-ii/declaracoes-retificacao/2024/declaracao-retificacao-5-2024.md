@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,15 +101,15 @@ Composição e identificação do júri
 
 Saúde Pública:
 
-Presidente - Dr. Rui Gentil de Portugal e Vasconcelos Fernandes, Assistente Graduado Sénior, do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.;
+Presidente - Dr. [nome], Assistente Graduado Sénior, do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.;
 
-1.º Vogal Efetivo - Dra. Ana Maria Timóteo Félix, Assistente Graduada Sénior, do mapa de pessoal da Administração Regional de Saúde do Centro, I. P.;
+1.º Vogal Efetivo - Dra. [nome], Assistente Graduada Sénior, do mapa de pessoal da Administração Regional de Saúde do Centro, I. P.;
 
-2.º Vogal Efetivo - Dr. Joaquim Toro Lopez, Assistente Graduado, do mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano, E. P. E.;
+2.º Vogal Efetivo - Dr. [nome], Assistente Graduado, do mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano, E. P. E.;
 
-1.º Vogal Suplente - Dra. Elisa Fernandes Costa Sousa, Assistente Graduada, do mapa de pessoal da Unidade Local de Saúde de Matosinhos, E. P. E.;
+1.º Vogal Suplente - Dra. [nome], Assistente Graduada, do mapa de pessoal da Unidade Local de Saúde de Matosinhos, E. P. E.;
 
-2.º Vogal Suplente - Dr. Mariano José Ayala Ruano, Assistente Graduado, do mapa de pessoal da Administração Regional de Saúde do Algarve, I. P.;»
+2.º Vogal Suplente - Dr. [nome], Assistente Graduado, do mapa de pessoal da Administração Regional de Saúde do Algarve, I. P.;»
 
 deve ler-se:
 
@@ -119,15 +121,15 @@ Composição e identificação do júri
 
 Saúde Pública:
 
-Presidente - Dr. Rui Gentil de Portugal e Vasconcelos Fernandes, Assistente Graduado Sénior, do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.;
+Presidente - Dr. [nome], Assistente Graduado Sénior, do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.;
 
-1.º Vogal Efetivo - Dr.ª Maria Fernanda de Jesus Loureiro, Assistente Graduada Sénior, do mapa de pessoal da Administração Regional de Saúde do Centro, I. P., Agrupamento de Centros de Saúde do Baixo Vouga;
+1.º Vogal Efetivo - Dr.ª [nome], Assistente Graduada Sénior, do mapa de pessoal da Administração Regional de Saúde do Centro, I. P., Agrupamento de Centros de Saúde do Baixo Vouga;
 
-2.º Vogal Efetivo - Dr. Joaquim Toro Lopez, Assistente Graduado, do mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano, E. P. E.;
+2.º Vogal Efetivo - Dr. [nome], Assistente Graduado, do mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano, E. P. E.;
 
-1.º Vogal Suplente - Dr.ª Dora Maria Vaz, Assistente Graduada Sénior, do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., Agrupamento de Centros de Saúde de Casais;
+1.º Vogal Suplente - Dr.ª [nome], Assistente Graduada Sénior, do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., Agrupamento de Centros de Saúde de Casais;
 
-2.º Vogal Suplente - Dr. Mariano José Ayala Ruano, Assistente Graduado, do mapa de pessoal da Administração Regional de Saúde do Algarve, I. P.;»
+2.º Vogal Suplente - Dr. [nome], Assistente Graduado, do mapa de pessoal da Administração Regional de Saúde do Algarve, I. P.;»
 
 28 de dezembro de 2023. - O Vogal do Conselho Diretivo, Tiago Jorge Carvalho Gonçalves.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Regulamento do Concurso de Desenho Infantil"Outras Formas de Contar Estórias do
 
 2 - O concurso é aberto a alunos do 3.º ano do 1.º ciclo do Ensino Básico, inscritos nas Escolas do Concelho de Vila Franca de Xira cuja Biblioteca se encontre inserida na Rede de Bibliotecas Escolares ou abrangida pelo projecto"Bibliomanias".
 
-3 - Os desenhos concorrentes estão obrigatoriamente subordinados ao texto de um dos contos de origem africana, brasileira, macaense ou timorense, inseridos na obra"Os mais belos contos tradicionais", da autoria de M. Margarida Pereira-Muller, cuja leitura é recomendada no âmbito do Plano Nacional de Leitura.
+3 - Os desenhos concorrentes estão obrigatoriamente subordinados ao texto de um dos contos de origem africana, brasileira, macaense ou timorense, inseridos na obra"Os mais belos contos tradicionais", da autoria de [nome], cuja leitura é recomendada no âmbito do Plano Nacional de Leitura.
 
 4 - Cada aluno poderá utilizar um máximo de 4 folhas A4, em cartolina branca, colorida com qualquer tipo de material (lápis, caneta de feltro, etc.), para recriar sob forma de desenhos e legendas o texto escolhido e devidamente identificado, entre os contos referidos no ponto 3 deste regulamento.
 

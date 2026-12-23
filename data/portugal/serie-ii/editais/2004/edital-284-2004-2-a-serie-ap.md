@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -433,7 +435,7 @@ Nível II - Bencatel e Ciladas;
 
 Nível III - Pardais;
 
-Nível IV - Fonte Soeiro.
+Nível IV - [nome].
 
 2 - Dentro dos aglomerados urbanos é permitida a instalação de pequenas unidades industriais não poluentes e actividades em geral e que se mostrem compatíveis com as funções urbanas e a legislação em vigor.
 

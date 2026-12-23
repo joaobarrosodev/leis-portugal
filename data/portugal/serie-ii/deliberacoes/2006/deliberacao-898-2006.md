@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 898/2006
 
-Por deliberação de 9 de Maio de 2006 do conselho de administração do Instituto da Droga e da Toxicodependência, I. P., foi autorizada a Joaquim António da Costa Borges, Maria Manuela Madeira Fraga e Helena Cristina Figueiredo Agostinho Marques Martinho, assistentes da carreira médica hospitalar, área de psiquiatria, do quadro de pessoal do Instituto da Droga e da Toxicodependência, I. P., a progressão para a categoria de assistente graduado da mesma carreira, após avaliação curricular favorável. As progressões, nos termos previstos no n.º 4 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, produzem efeitos, respectivamente, a 8 de Novembro de 1997, 10 de Outubro de 2003 e 2 de Julho de 2004. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 9 de Maio de 2006 do conselho de administração do Instituto da Droga e da Toxicodependência, I. P., foi autorizada a [nome], [nome], assistentes da carreira médica hospitalar, área de psiquiatria, do quadro de pessoal do Instituto da Droga e da Toxicodependência, I. P., a progressão para a categoria de assistente graduado da mesma carreira, após avaliação curricular favorável. As progressões, nos termos previstos no n.º 4 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, produzem efeitos, respectivamente, a 8 de Novembro de 1997, 10 de Outubro de 2003 e 2 de Julho de 2004. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
-25 de Maio de 2006. - O Delegado Regional, António Carlos de Paiva Ramalheira.
+25 de Maio de 2006. - O Delegado Regional, [nome].

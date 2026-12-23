@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Despacho Conjunto n.º 603/2001
 
-Despacho conjunto n.º 603/2001. - Considerando que a agente Maria do Rosário da Cunha dos Santos, oriunda da Direcção dos Serviços de Saúde de Macau, ingressou na Administração Pública Portuguesa pelo despacho conjunto n.º 688/98, de 4 de Setembro, constante na lista de afectação n.º 34/QTM/98, publicado no Diário da República, 2.ª série, n.º 233, de 9 de Outubro de 1998, com a categoria de técnica superior de 2.ª classe;
+Despacho conjunto n.º 603/2001. - Considerando que a agente [nome], oriunda da Direcção dos Serviços de Saúde de Macau, ingressou na Administração Pública Portuguesa pelo despacho conjunto n.º 688/98, de 4 de Setembro, constante na lista de afectação n.º 34/QTM/98, publicado no Diário da República, 2.ª série, n.º 233, de 9 de Outubro de 1998, com a categoria de técnica superior de 2.ª classe;
 
 Considerando que, por despacho desta direcção-geral de 10 de Agosto de 2000, foi autorizada a sua requisição pelo prazo de seis meses, nos termos do artigo 9.º do [Decreto-Lei n.º 89-F/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-f-1998-314459), de 13 de Abril, em conjugação com os artigos 5.º e 7.º do [Decreto-Lei n.º 13/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-1997-533395), de 17 de Janeiro, que teve início em 1 de Setembro de 2000, com vista à sua integração em lugar do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo, que se considera automaticamente criado, a extinguir quando vagar, na categoria de técnica superior de 2.ª classe de serviço social;
 
@@ -108,10 +110,10 @@ Assim:
 
 Ao abrigo do disposto no artigo 9.º do [Decreto-Lei n.º 89-F/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-f-1998-314459), de 13 de Abril, em conjugação com os artigos 5.º, 7.º e 8.º do [Decreto-Lei n.º 13/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-1997-533395), de 17 de Janeiro, e no n.º 5 do artigo 16.º do [Decreto-Lei n.º 493/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/493-1999-684843), de 18 de Novembro, determina-se:
 
-1 - A reclassificação de Maria do Rosário da Cunha dos Santos para a categoria de técnica superior de 2.ª classe de serviço social do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo na seguinte situação jurídico-funcional:
+1 - A reclassificação de [nome] para a categoria de técnica superior de 2.ª classe de serviço social do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo na seguinte situação jurídico-funcional:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2001/07/159000000/1157611576.pdf)
 
 2 - A reclassificação produz efeitos a 1 de Setembro de 2000.
 
-21 de Junho de 2001. - Pelo Administrador-Delegado Regional de Lisboa e Vale do Tejo, o Adjunto, J. Cardoso dos Santos. - Pelo Director-Geral da Administração Pública, o Subdirector-Geral, J. E. Lopes Luís.
+21 de Junho de 2001. - Pelo Administrador-Delegado Regional de Lisboa e Vale do Tejo, o Adjunto, J. Cardoso dos Santos. - Pelo Director-Geral da Administração Pública, o Subdirector-Geral, [nome].

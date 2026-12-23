@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:964455:por
 title: Declaração de Rectificação n.º 950/2011
 short_title: null
-summary: Rectificação do júri de reconhecimento de habilitações a nível de mestrado requerido por Marta Franco Correia Azedo
+summary: Rectificação do júri de reconhecimento de habilitações a nível de mestrado requerido por [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 950/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 243, de 17 de Dezembro de 2010, a p. 61285, o aviso n.º 26489/2010, relativo ao júri de reconhecimento de habilitações a nível de mestrado requerido por Marta Franco Correia Azedo, rectifica-se que onde se lê «Doutora Maria Manuela Oliveira Guedes Almeida, Professora Associada da Universidade do Minho» deve ler-se «Doutora Maria Manuel Lobo Pinto Oliveira, professora auxiliar da Universidade do Minho».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 243, de 17 de Dezembro de 2010, a p. [número], o aviso n.º 26489/2010, relativo ao júri de reconhecimento de habilitações a nível de mestrado requerido por [nome], rectifica-se que onde se lê «Doutora [nome], Professora Associada da Universidade do Minho» deve ler-se «Doutora [nome], professora auxiliar da Universidade do Minho».
 
 20 de Maio de 2011. - A Directora do Serviço de Gestão Académica, Susete Araújo.
 

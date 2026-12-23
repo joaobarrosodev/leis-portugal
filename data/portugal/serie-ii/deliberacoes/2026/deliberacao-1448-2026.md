@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,41 +102,15 @@ Considerando:
 
 2 - A publicação da [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, que aprova os Estatutos do IEFP, I. P., os quais estabelecem a organização interna dos serviços centrais e dos serviços desconcentrados e operam transformações significativas com vista a racionalizar os recursos e a garantir ganhos de eficácia e eficiência nos diversos níveis de intervenção. Assim, ao abrigo dos artigos 2.º e 3.º dos Estatutos do Instituto do Emprego e Formação Profissional, I. P., aprovados pela [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, o Conselho Diretivo delibera designar, para o Departamento do Emprego, em regime de substituição e até à conclusão dos respetivos procedimentos concursais para recrutamento e provimento, sem prejuízo do direito de opção pelo vencimento ou retribuição base da função, cargo ou categoria de origem, conforme previsto no artigo 31.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, as seguintes trabalhadoras, que detêm a competência técnica e aptidão para o exercício das funções, conforme evidenciam as respetivas notas curriculares em anexo:
 
-A mestre, Ana Rita Carvalho Marques, no cargo de Coordenadora de Núcleo do Núcleo de Ativação e Promoção da Empregabilidade, na dependência hierárquica da Unidade de Orientação e Colocação;
+A mestre, [nome], no cargo de Coordenadora de Núcleo do Núcleo de Ativação e Promoção da Empregabilidade, na dependência hierárquica da Unidade de Orientação e Colocação;
 
-O licenciado, Sérgio Moutinho Miguel, no cargo de Coordenador de Núcleo do Núcleo de Medidas Ativas de Emprego, na dependência hierárquica da Unidade de Medidas Ativas de Emprego.
+O licenciado, [nome], no cargo de Coordenador de Núcleo do Núcleo de Medidas Ativas de Emprego, na dependência hierárquica da Unidade de Medidas Ativas de Emprego.
 
 A presente deliberação produz efeitos a 16 de novembro de 2026.
 
 Notas curriculares
 
-Ana Rita Carvalho Marques
-
-Licenciada em Psicologia Clínica (1995), Pós-graduada em Psicologia da Saúde (1998) e Mestrada em Psicologia (2011), pelo Instituto Superior de Psicologia Aplicada.
-
-Integra o IEFP, I.P em maio de 1997, como Conselheira de Orientação Profissional exerceu funções na Direção de Serviços de Emprego e Formação Profissional, da Delegação Regional de Lisboa e Vale do Tejo.
-
-Em 2015, assumiu o cargo de Coordenadora do Núcleo de Gestão do Mercado de Emprego do Centro de Emprego Loures-Odivelas,
-
-Desde janeiro de 2024, integra o Departamento de Emprego nos Serviços Centrais do IEFP, na Direção de Serviços de Orientação e Colocação, em matérias relacionadas com as Migrações, Acordos de Mobilidade Laboral, Garantia Jovem, Desempregados de Longa Duração, Públicos Vulneráveis, entre outras relacionadas.
-
-Representa Portugal em reuniões técnicas do EMCO-PAG, contribuindo para a análise e acompanhamento das políticas europeias de emprego, nomeadamente nos domínios da Garantia para a Juventude, da integração dos Desempregados de Longa Duração e da Migração Laboral.
-
-Sérgio Moutinho Miguel
-
-Data de nascimento: [data]
-
-Licenciatura em Gestão pela Universidade Autónoma de Lisboa concluída em 1998 Curso do FORGEP ministrado pelo INA, concluído em 2014.
-
-Coordenador do Núcleo de Gestão do Mercado de Emprego do Centro de Emprego de Oeste Norte desde novembro de 2012.
-
-Coordenador do Núcleo de Gestão do Centro de Emprego de Caldas da Rainha/Centro de Emprego de Oeste Norte de setembro de 2007 a novembro de 2012.
-
-Técnico Superior no Centro de Emprego de Caldas da Rainha desde agosto de 2001. Orador em workshops e ações de informação e divulgação dos Programas e Medidas de Emprego, em representação do IEFP.
-
-Formador de iefponline.
-
-Participação em diferentes grupos de trabalho, em representação do IEFP, IP.
+[…]
 
 24-11-2026. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

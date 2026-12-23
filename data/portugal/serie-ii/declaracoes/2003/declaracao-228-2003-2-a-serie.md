@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 228/2003 (2.ª série). - Por despacho de 6 de Junho de 2003 do subdirector-geral, por delegação de competências conferida pelo director-geral da Administração da Justiça em 17 de Dezembro de 2002 (Diário da República, 2.ª série, n.º 4, de 6 de Janeiro de 2003):
 
-Maria Idalina dos Santos Ferreira da Costa, telefonista da Secretaria-Geral do Tribunal da Comarca e do Tribunal de Família e de Menores de Matosinhos, posicionada no escalão 8, índice 223 - transferida para idêntico lugar do quadro de pessoal auxiliar do Tribunal da Comarca de Póvoa de Varzim, continuando a ser remunerada pelo mesmo escalão e índice. (Não carece de fiscalização prévia do Tribunal de Contas. Os encargos são suportados pelo Orçamento do Estado.)
+[nome], telefonista da Secretaria-Geral do Tribunal da Comarca e do Tribunal de Família e de Menores de Matosinhos, posicionada no escalão 8, índice 223 - transferida para idêntico lugar do quadro de pessoal auxiliar do Tribunal da Comarca de Póvoa de Varzim, continuando a ser remunerada pelo mesmo escalão e índice. (Não carece de fiscalização prévia do Tribunal de Contas. Os encargos são suportados pelo Orçamento do Estado.)
 
 7 de Julho de 2003. - A Directora de Serviços, Helena Almeida.

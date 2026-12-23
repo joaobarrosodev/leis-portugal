@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 265/2006 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 9 de Novembro de 2005:
 
-Dinorah Simões Cardoso, assistente hospitalar de cirurgia pediátrica do quadro do Hospital de D. Estefânia - autorizado o regime de dedicação exclusiva com o horário de quarenta e duas horas semanais, ao abrigo do disposto no artigo 31.º do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, com início em 1 de Dezembro de 2005.
+[nome], assistente hospitalar de cirurgia pediátrica do quadro do Hospital de D. Estefânia - autorizado o regime de dedicação exclusiva com o horário de quarenta e duas horas semanais, ao abrigo do disposto no artigo 31.º do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, com início em 1 de Dezembro de 2005.
 
 16 de Janeiro de 2006. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

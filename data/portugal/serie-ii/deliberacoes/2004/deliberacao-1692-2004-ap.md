@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Deliberação n.º 1692/2004 - AP
 
-Deliberação n.º 1692/2004 - AP. - Delegação de competências. - Tendo em conta a cessação de funções, a seu pedido, da vogal do conselho de administração Dr.ª Irene dos Anjos Furtado da Silva Gonçalves, foi nomeado para o mesmo cargo o Dr. João Manuel Malveiro Amado, por despacho do Ministro da Saúde, com efeitos a 9 de Fevereiro de 2004.
+Deliberação n.º 1692/2004 - AP. - Delegação de competências. - Tendo em conta a cessação de funções, a seu pedido, da vogal do conselho de administração Dr.ª [nome], foi nomeado para o mesmo cargo o Dr. [nome], por despacho do Ministro da Saúde, com efeitos a 9 de Fevereiro de 2004.
 
-Assim sendo, o conselho de administração da Administração Regional de Saúde do Algarve delibera delegar e subdelegar, com a faculdade de subdelegação, todas as competências atribuídas à dirigente cessante, contidas na deliberação n.º 19/2003, de 24 de Novembro de 2002, publicadas no Diário da República, 2.ª série, n.º 8, de 10 de Janeiro de 2003, no vogal do conselho de administração Dr. João Manuel Malveiro Amado.
+Assim sendo, o conselho de administração da Administração Regional de Saúde do Algarve delibera delegar e subdelegar, com a faculdade de subdelegação, todas as competências atribuídas à dirigente cessante, contidas na deliberação n.º 19/2003, de 24 de Novembro de 2002, publicadas no Diário da República, 2.ª série, n.º 8, de 10 de Janeiro de 2003, no vogal do conselho de administração Dr. [nome].
 
 A presente deliberação produz efeitos a 9 de Fevereiro de 2004, ficando por este meio ratificados todos os actos que, no âmbito das competências ora delegadas, tenham sido praticadas por este dirigente desde aquela data.
 

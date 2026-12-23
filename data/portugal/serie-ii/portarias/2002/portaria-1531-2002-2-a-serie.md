@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ validation:
 
 Portaria n.º 1531/2002 (2.ª série). - Por portaria de 1 de Outubro de 2002 do GEN CEME, ingressaram nos QP no quadro técnico de pessoal e secretariado e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP OF AL GRAD (14125286) Alcino Fernando Cardoso Santos - BST - 15,33.
+ASP OF AL GRAD ([número]) [nome] - BST - 15,33.
 
-ASP OF AL GRAD (09488388) João Miguel Barros Pereira - RE 1 - 15,18.
+ASP OF AL GRAD ([número]) [nome] - RE 1 - 15,18.
 
-ASP OF AL GRAD (07390385) José Domingos Dias Vaz - QG/ZMA - 14,56.
+ASP OF AL GRAD ([número]) [nome] - QG/ZMA - 14,56.
 
-ASP OF AL GRAD (15885085) Manuel Lopes Correia - CRecrPD - 14,55.
+ASP OF AL GRAD ([número]) [nome] - CRecrPD - 14,55.
 
-ASP OF AL GRAD (13236385) António Manuel Matos Marques - QG/ZMA - 14,21.
+ASP OF AL GRAD ([número]) [nome] - QG/ZMA - 14,21.
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2002, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

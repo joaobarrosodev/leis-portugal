@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ Quadro de oficiais TOCC:
 
 Tenente-coronel:
 
-MAJ TOCC ADCN 045171-B, Jorge Afonso Pereira - EUROCONT.
+MAJ TOCC ADCN [número], [nome] - EUROCONT.
 
-MAJ TOCC Q 045219-L, Jorge Manuel da Silva Vieira - COFA.
+MAJ TOCC Q [número], [nome] - COFA.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo, ao abrigo do n.º 5 do artigo 166.º do mesmo Estatuto, ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TOCC 002415-F, José Jorge Braga Marques Pereira, verificada em 28 de Junho de 2002.
+O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo, ao abrigo do n.º 5 do artigo 166.º do mesmo Estatuto, ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TOCC [número], [nome], verificada em 28 de Junho de 2002.
 
 Contam a antiguidade e os efeitos administrativos desde 28 de Junho de 2002.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 173/2015
 
-Declara-se que fica sem efeito a inclusão de José Manuel Dias Rito, agente principal da Polícia de Segurança Pública, publicada no Diário da República, n.º 129, 2.ª série, de 6 de julho de 2015 (aviso n.º 7475/2015) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], agente principal da Polícia de Segurança Pública, publicada no Diário da República, n.º 129, 2.ª série, de 6 de julho de 2015 (aviso n.º 7475/2015) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2015-07-30. - O Diretor, Horácio P. Catroga.
 

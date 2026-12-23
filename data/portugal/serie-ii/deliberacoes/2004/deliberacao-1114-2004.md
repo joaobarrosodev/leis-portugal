@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1114/2004. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 5 de Agosto de 2004:
 
-Maria da Encarnação Almeida Ribeiro Casquiço, assistente administrativa principal, escalão 2, índice 233, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeada, na sequência de concurso de provimento, para o mesmo quadro de pessoal, na categoria de assistente administrativa especialista, escalão 1, índice 269, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa principal, escalão 2, índice 233, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeada, na sequência de concurso de provimento, para o mesmo quadro de pessoal, na categoria de assistente administrativa especialista, escalão 1, índice 269, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
 
-Lina Maria Ferreira Pereirinha Maduro, assistente administrativa principal, escalão 3, índice 244, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeada, na sequência de concurso de provimento, para o mesmo quadro de pessoal, na categoria de assistente administrativa especialista, escalão 1, índice 269, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa principal, escalão 3, índice 244, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeada, na sequência de concurso de provimento, para o mesmo quadro de pessoal, na categoria de assistente administrativa especialista, escalão 1, índice 269, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

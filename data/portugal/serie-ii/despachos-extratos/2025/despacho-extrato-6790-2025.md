@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:922230955:por
 title: Despacho (extrato) n.º 6790/2025
 short_title: null
-summary: Manutenção do contrato de trabalho por tempo indeterminado da Professora Doutora Maria Adelina Ferreira Castelo,
-  findo o período experimental.
+summary: Manutenção do contrato de trabalho por tempo indeterminado da Professora [nome], findo o período experimental.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ Considerando a decisão favorável de contratação por período indeterminado, 
 
 Tendo em conta a competência que me é conferida pela alínea d) do n.º 1 do artigo 92.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro e pela alínea d) do n.º 1 do artigo 37.º dos Estatutos da Universidade Aberta, homologados pelo [Despacho Normativo n.º 65-B/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/65-b-2008-1196782), de 12 de dezembro, publicado no Diário da República, 2.ª série, n.º 246, de 22 de dezembro de 2008;
 
-Determino, por Despacho n.º 83/R/2025, de 11 de julho, a manutenção do contrato de trabalho por tempo indeterminado da Professora Doutora Maria Adelina Ferreira Castelo, como professora auxiliar, findo o período experimental, a partir de 16 de novembro de 2025.
+Determino, por Despacho n.º 83/R/2025, de 11 de julho, a manutenção do contrato de trabalho por tempo indeterminado da Professora [nome], como professora auxiliar, findo o período experimental, a partir de 16 de novembro de 2025.
 
 11 de junho de 2025. - A Reitora, Carla Maria Bispo Padrel de Oliveira.
 

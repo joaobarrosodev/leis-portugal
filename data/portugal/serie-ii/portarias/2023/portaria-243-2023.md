@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,11 +101,11 @@ validation:
 
 # Portaria n.º 243/2023
 
-Construída, provavelmente, segundo projeto de Manuel Joaquim Norte Júnior, datado de 1917, esta casa de estilo eclético, originalmente destinada a moradia unifamiliar, veio a ser a residência oficial do embaixador do Japão em Lisboa, albergando desde 1989, após uma campanha de obras significativa, o Clube Militar Naval.
+Construída, provavelmente, segundo projeto de [nome], datado de 1917, esta casa de estilo eclético, originalmente destinada a moradia unifamiliar, veio a ser a residência oficial do embaixador do Japão em Lisboa, albergando desde 1989, após uma campanha de obras significativa, o Clube Militar Naval.
 
 O imóvel configura, hoje em dia, um dos poucos edifícios de época que ainda subsistem nas Avenidas Novas, constituindo um inequívoco testemunho da burguesia capitalista que determinou uma boa parte da diversidade arquitetónica destas zonas da cidade, servindo propósitos de afirmação social. Trata-se de um competente exercício de arquitetura de feição historicista, revelado na coerente articulação entre o desenho das fachadas e plantas e a consequente espacialidade interna.
 
-Para além do interesse urbanístico desta moradia apalaçada em excelente estado de conservação, que se constitui como elemento seguramente qualificador do espaço urbano envolvente, merecem destaque espaços como o átrio ou a denominada Sala Luís XV, bem como alguns elementos decorativos, incluindo painéis de azulejos e vitrais que ornam os diversos compartimentos.
+Para além do interesse urbanístico desta moradia apalaçada em excelente estado de conservação, que se constitui como elemento seguramente qualificador do espaço urbano envolvente, merecem destaque espaços como o átrio ou a denominada Sala [nome], bem como alguns elementos decorativos, incluindo painéis de azulejos e vitrais que ornam os diversos compartimentos.
 
 A classificação da moradia apalaçada, atual sede do Clube Militar Naval, incluindo o património móvel integrado, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao carácter matricial do bem, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

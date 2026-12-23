@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ Edital n.º 96/2005 (2.ª série) - AP. - José Dias Inocêncio, presidente da C
 
 Torna público que, nos termos do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, que se encontrará patente para discussão pública, no edifício dos Paços do Concelho de Alcochete e na Junta de Freguesia de Alcochete, por um período de 15 dias úteis, com início 10 dias após a publicação deste edital no Diário da República, o Plano de Pormenor da Quinta de Paço d'Arcos - Fonte da Senhora - Alcochete, para complemento do período de discussão pública já decorrido.
 
-As reclamações, observações ou sugestões poderão ser apresentadas, por escrito, nos locais indicados, por correio, dirigidos ao presidente da Câmara Municipal de Alcochete, Largo de São João, 2894-001 Alcochete, por fax: 212348690 ou e-mail: geral@cm-alcochete.pt.
+As reclamações, observações ou sugestões poderão ser apresentadas, por escrito, nos locais indicados, por correio, dirigidos ao presidente da Câmara Municipal de Alcochete, Largo de São João, 2894-001 Alcochete, por fax: [número] ou e-mail: geral@cm-alcochete.pt.
 
 12 de Janeiro de 2005. - O Presidente da Câmara, José Dias Inocêncio.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 24/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 24 de Novembro de 2001:
 
-Maria José Miranda Santos Maia, Sónia Teresa Agostinho Santos Patrício e Sílvia Maria Oliveira Santos - autorizada a renovação dos contratos de trabalho a termo certo, ao abrigo do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a partir de 1 de Novembro de 2001, por um período de seis meses, na categoria de auxiliar de acção médica.
+[nome], [nome] - autorizada a renovação dos contratos de trabalho a termo certo, ao abrigo do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a partir de 1 de Novembro de 2001, por um período de seis meses, na categoria de auxiliar de acção médica.
 
 6 de Novembro de 2001. - A Administradora-Delegada, Ana Palmira Antunes de Almeida.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 382/2006 (2.ª série)
 
-Portaria n.º 382/2006 (2.ª série). - Pela portaria n.º 1104/2004 (2.ª série), publicada no Diário da República, 2.ª série, n.º 244, de 16 de Outubro de 2004, foi autorizada a cessão, a título definitivo, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, ao município de Campo Maior do prédio designado por Antigo Quartel da Guarda Fiscal de Campo Maior, inscrito na matriz, sob o artigo 1102, da freguesia de São João Baptista, descrito na Conservatória do Registo Predial de Campo Maior, sob a ficha n.º 02096/960801, e registado a favor do Estado Português pela inscrição G-1, para instalar um serviço de atendimento ao público, tendo em conta a localização do mesmo (centro da zona histórica da vila).
+Portaria n.º 382/2006 (2.ª série). - Pela portaria n.º 1104/2004 (2.ª série), publicada no Diário da República, 2.ª série, n.º 244, de 16 de Outubro de 2004, foi autorizada a cessão, a título definitivo, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, ao município de Campo Maior do prédio designado por Antigo Quartel da Guarda Fiscal de Campo Maior, inscrito na matriz, sob o artigo [número], da freguesia de São João Baptista, descrito na Conservatória do Registo Predial de Campo Maior, sob a ficha n.º [número], e registado a favor do Estado Português pela inscrição G-1, para instalar um serviço de atendimento ao público, tendo em conta a localização do mesmo (centro da zona histórica da vila).
 
 Pelo n.º 5.º da referida portaria, foi estabelecido o prazo de 90 dias a contar a partir da data da sua publicação para a assinatura do auto de cessão, a qual não ocorreu em virtude de o imóvel em apreço se encontrar ocupado ilegalmente.
 

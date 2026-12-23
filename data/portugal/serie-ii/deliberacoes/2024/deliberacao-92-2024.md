@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:838135408:por
 title: Deliberação n.º 92/2024
 short_title: null
-summary: Designa, em regime de substituição, o licenciado Pedro Manuel da Costa Frazão de Faria no cargo de diretor executivo
-  do Centro de Educação e Desenvolvimento de Jacob Rodrigues Pereira
+summary: Designa, em regime de substituição, o licenciado [nome] no cargo de diretor executivo do Centro de Educação e Desenvolvimento
+  de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,13 +89,13 @@ validation:
 
 # Deliberação n.º 92/2024
 
-Ao abrigo do disposto conjugadamente nos artigos 20.º, n.º 1, e 27.º, ambos, do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, e no art. 2.º, n.º 1 dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela Portaria n.º 24/2013, de 24 de janeiro, torna-se público que, em reunião realizada no passado dia 23/11/2023, o Conselho Diretivo deliberou designar em regime de substituição o licenciado Pedro Manuel da Costa Frazão de Faria, no cargo de Diretor Executivo do Centro de Educação e Desenvolvimento de Jacob Rodrigues Pereira, cargo de direção intermédia de 1.º grau, com efeitos a 01/01/2024; tendo sido autorizado, concomitantemente, a opção pelo vencimento de origem ou do cargo, ao abrigo e na forma prevista no art. 31.º, n.º 3 do EPD.
+Ao abrigo do disposto conjugadamente nos artigos 20.º, n.º 1, e 27.º, ambos, do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, e no art. 2.º, n.º 1 dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela Portaria n.º 24/2013, de 24 de janeiro, torna-se público que, em reunião realizada no passado dia 23/11/2023, o Conselho Diretivo deliberou designar em regime de substituição o licenciado [nome], no cargo de Diretor Executivo do Centro de Educação e Desenvolvimento de [nome], cargo de direção intermédia de 1.º grau, com efeitos a 01/01/2024; tendo sido autorizado, concomitantemente, a opção pelo vencimento de origem ou do cargo, ao abrigo e na forma prevista no art. 31.º, n.º 3 do EPD.
 
 29/12/2023. - O Vogal do Conselho Diretivo, José Manuel Martins Lucas.
 
 Nota relativa ao currículo académico e profissional
 
-Nome - Pedro Manuel da Costa Frazão de Faria.
+Nome - [nome].
 
 Data de Nascimento - [data].
 

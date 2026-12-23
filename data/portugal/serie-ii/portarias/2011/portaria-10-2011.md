@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1621593:por
 title: Portaria n.º 10/2011
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TOMET 092711-C, Carlos Martins
+summary: Promoção ao posto de MAJ do CAP TOMET [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,14 +98,14 @@ Quadro de Oficiais TOMET
 
 Major:
 
-CAP TOMETQ 092711-C Carlos Alberto Marques Martins CFMTFA
+CAP TOMETQ [número] [nome]
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do do MAJ TOMET 083170-A Jorge Manuel Fernandes Correia, verificada em 06 Dez 2010.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do do MAJ TOMET [número] [nome], verificada em 06 Dez 2010.
 
 Conta a antiguidade e os efeitos administrativos desde 06 Dez 2010.
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 Out.
 
-Alfragide, 13 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, MGEN/PILAV.
+Alfragide, 13 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], MGEN/PILAV.
 
 204109813

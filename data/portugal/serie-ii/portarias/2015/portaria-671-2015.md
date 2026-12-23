@@ -4,8 +4,7 @@ id: pt:dre:70217269:por
 title: Portaria n.º 671/2015
 short_title: null
 summary: Autoriza o Instituto de Gestão Financeira e Equipamentos da Justiça, I. P., a assumir os encargos orçamentais decorrentes
-  de um contrato de aquisição de serviços relativo à revisão e aquisição de licenciamento de Software IBM FileNet e Tivoli
-  Storage Manager
+  de um contrato de aquisição de serviços relativo à revisão e aquisição de licenciamento de Software [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +109,11 @@ Constitui ainda sua atribuição desenvolver procedimentos de contratação púb
 
 Neste momento é necessário proceder à revisão do licenciamento de software IBM existente, bem como adquirir licenciamento adicional para fazer face às necessidades atuais e previstas.
 
-Considerando que se torna necessário a aquisição e renovação de licenciamento e suporte IBM dos produtos FileNet e Tivoli Storage Manager para uso ilimitado.
+Considerando que se torna necessário a aquisição e renovação de licenciamento e suporte IBM dos produtos [nome] para uso ilimitado.
 
-Considerando que o acordo de licenciamento ilimitado denominado IBM Unlimited License Agreement permitirá maior flexibilidade de implementação e otimização de produtos subscritos e custos.
+Considerando que o acordo de licenciamento ilimitado denominado [nome] permitirá maior flexibilidade de implementação e otimização de produtos subscritos e custos.
 
-Considerando que o IGFEJ, I. P., pretende celebrar um contrato de aquisição de serviços relativo à revisão e aquisição de licenciamento Software IBM FileNet e Tivoli Storage Manager no valor estimado de 1.324.998,37 EUR, acrescido de IVA à taxa legal, que abrangerá o período de 2015 a 2018.
+Considerando que o IGFEJ, I. P., pretende celebrar um contrato de aquisição de serviços relativo à revisão e aquisição de licenciamento Software [nome] no valor estimado de 1.324.998,37 EUR, acrescido de IVA à taxa legal, que abrangerá o período de 2015 a 2018.
 
 A AMA emitiu o parecer favorável em 8 de junho de 2015 nos termos do [Decreto-Lei n.º 107/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2012-551977), de 18 de maio.
 

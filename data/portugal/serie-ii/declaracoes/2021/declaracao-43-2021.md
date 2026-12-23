@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 43/2021
 
-Declara-se que fica sem efeito a inclusão de Alberto Luz Soares, professor da Escola Secundária Alves Martins, publicada no Diário da República, n.º 5, 2.ª série, de 8 de janeiro de 2021 ([Aviso n.º 524/2021](https://diariodarepublica.pt/dr/detalhe/aviso/524-2021-153333631)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professor da Escola Secundária Alves Martins, publicada no Diário da República, n.º 5, 2.ª série, de 8 de janeiro de 2021 ([Aviso n.º 524/2021](https://diariodarepublica.pt/dr/detalhe/aviso/524-2021-153333631)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 30 de abril de 2021. - O Diretor Central, Vasco Sérgio Costa.
 

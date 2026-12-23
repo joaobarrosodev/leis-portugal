@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Despacho (extrato) n.º 13304/2024
 
-Por despacho do Presidente do Instituto Politécnico de Santarém de 05/09/2024, foram autorizadas as renovações dos contratos de trabalho a termo resolutivo certo, por um ano, com efeitos a 01/10/2024, às técnicas superiores: Ana Lúcia Monteiro Saraiva e Ana Luísa Ribeiro Gonçalves.
+Por despacho do Presidente do Instituto Politécnico de Santarém de 05/09/2024, foram autorizadas as renovações dos contratos de trabalho a termo resolutivo certo, por um ano, com efeitos a 01/10/2024, às técnicas superiores: [nome].
 
 28 de outubro de 2024. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

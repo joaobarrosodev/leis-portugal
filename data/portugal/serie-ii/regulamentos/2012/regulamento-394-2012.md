@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ validation:
 
 # Regulamento n.º 394/2012
 
-Célia de Fátima da Assunção Correia, Chefe da Divisão de Suporte Técnico e Administrativo da Câmara Municipal de Lagos:
+[nome], Chefe da Divisão de Suporte Técnico e Administrativo da Câmara Municipal de Lagos:
 
 Faz público, nos termos e em cumprimento do disposto no n.º 5 do artigo 62.º do [Decreto-Lei n.º 194/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2009-488144), de 20 de agosto, que a Assembleia Municipal de Lagos, na sua Sessão Extraordinária de julho/2012, realizada no dia 30/07/2012, aprovou o Regulamento do Serviço de Abastecimento Público de Água do Município de Lagos e respetiva publicação, cujo texto se publica em anexo, a qual entrará em vigor 15 dias após a publicação na 2.ª série do Diário da República, podendo ser consultada no sítio da Câmara Municipal - Balcão Virtual em www.cm-lagos.com.
 

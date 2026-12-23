@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Por deliberações do Conselho Superior dos Tribunais Administrativos e Fiscais de 25 de fevereiro e de 8 de abril de 2025 e por despacho do Presidente do Conselho Superior dos Tribunais Administrativos e Fiscais, de 27 de fevereiro de 2025, proferidos em execução do Acórdão de 30 de janeiro de 2025, do Pleno da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo, o novo júri, a que se refere o n.º 3 do artigo 69.º do ETAF, do concurso para o preenchimento de vagas de Juiz Desembargador da Secção de Contencioso Tributário dos Tribunais Centrais Administrativos, Norte e Sul, aberto pelo [Aviso n.º 6900/2022](https://diariodarepublica.pt/dr/detalhe/aviso/6900-2022-181568414), publicado no Diário da República, n.º 66, de 4 de abril de 2022, passa a ser constituído por:
 
-a) Juiz Conselheiro Pedro Nuno Pinto Vergueiro, que presidirá em substituição do Presidente do Supremo Tribunal Administrativo por inerência Presidente do Conselho Superior dos Tribunais Administrativos e Fiscais, Juiz Conselheiro Jorge Miguel Barroso de Aragão Seia;
+a) Juiz Conselheiro [nome], que presidirá em substituição do Presidente do Supremo Tribunal Administrativo por inerência Presidente do Conselho Superior dos Tribunais Administrativos e Fiscais, Juiz Conselheiro Jorge Miguel Barroso de Aragão Seia;
 
-b) Juíza Desembargadora Ana Paula Coelho dos Santos, Vogal do Conselho Superior dos Tribunais Administrativos e Fiscais;
+b) Juíza Desembargadora [nome], Vogal do Conselho Superior dos Tribunais Administrativos e Fiscais;
 
-c) Professora Doutora Carla Amado Gomes e Dra. Maria Manuela da Costa Cardoso Gomes, Vogais eleitos pelo Conselho Superior dos Tribunais Administrativos e Fiscais, não pertencentes à magistratura;
+c) Professora [nome]. [nome], Vogais eleitos pelo Conselho Superior dos Tribunais Administrativos e Fiscais, não pertencentes à magistratura;
 
-d) Professor Doutor Cristina Mário Ferreira Monte, indicado pela Escola de Direito da Universidade do Minho, por votação secreta.
+d) Professor Doutor [nome], indicado pela Escola de Direito da Universidade do Minho, por votação secreta.
 
 Mantendo-se no demais o [Aviso n.º 6900/2022](https://diariodarepublica.pt/dr/detalhe/aviso/6900-2022-181568414), publicado no Diário da República, n.º 66, de 4 de abril de 2022, dando-se como reproduzidas as candidaturas oportunamente apresentadas.
 

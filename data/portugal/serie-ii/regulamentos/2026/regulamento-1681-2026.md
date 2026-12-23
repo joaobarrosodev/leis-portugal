@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ Nota Justificativa
 
 Compete à Junta de Freguesia administrar e conservar o património da Freguesia, nos termos do disposto no artigo 16.º, n.º 1, alínea ii), da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual. Compete-lhe igualmente, nos termos da alínea bb) do mesmo número e artigo, gerir e manter os parques infantis públicos e os equipamentos desportivos de âmbito local.
 
-Neste enquadramento, e considerando que o Parque Infantil João Manuel, o Parque Infantil da Liberdade e o Polidesportivo do Bairro da Formiga integram o património ou a esfera de gestão da Freguesia, torna-se necessário estabelecer regras que disciplinem a sua utilização, funcionamento e conservação, assegurando condições adequadas de segurança, higiene, tranquilidade e fruição por todos os utilizadores.
+Neste enquadramento, e considerando que o Parque Infantil [nome], o Parque Infantil da Liberdade e o Polidesportivo do Bairro da Formiga integram o património ou a esfera de gestão da Freguesia, torna-se necessário estabelecer regras que disciplinem a sua utilização, funcionamento e conservação, assegurando condições adequadas de segurança, higiene, tranquilidade e fruição por todos os utilizadores.
 
 A utilização destes espaços assume especial relevância para a população da Freguesia, constituindo locais destinados ao recreio, lazer, convívio e prática informal de atividades desportivas. A existência de regras claras e uniformes de utilização permite conciliar os diferentes usos dos espaços, promover uma utilização responsável dos equipamentos e prevenir comportamentos suscetíveis de prejudicar a segurança dos utilizadores, a conservação das instalações ou a tranquilidade da vizinhança.
 
@@ -151,7 +153,7 @@ Nos termos da alínea h) do n.º 1 do artigo 16.º da [Lei n.º 75/2013](https:/
 
 2 - Para efeitos do presente Regulamento, consideram-se abrangidos os seguintes espaços, doravante designados por “Parques”:
 
-a) Parque Infantil João Manuel, que inclui o respetivo parque infantil, recinto polidesportivo e área envolvente de lazer e permanência;
+a) Parque Infantil [nome], que inclui o respetivo parque infantil, recinto polidesportivo e área envolvente de lazer e permanência;
 
 b) Parque Infantil da Liberdade, que inclui o respetivo parque infantil;
 

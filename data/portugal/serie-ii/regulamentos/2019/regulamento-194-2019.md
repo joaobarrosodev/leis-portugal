@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ Da regulamentação atrás referida decorre que o "lado ar" é uma área restrit
 
 A prática demonstrou que a inexistência do certificado de tripulante é um fator limitador da liberdade de circulação dos tripulantes militares no acesso à respetiva aeronave, particularmente quando operem em aeroportos no estrangeiro.
 
-Considerando que o Gabinete da Autoridade Aeronáutica Nacional, é responsável por certificar o pessoal que desempenha funções aeronáuticas de âmbito militar, tendo por base o Documento 9303 Machine Readable Travel Documents, da OACI, foi elaborado o presente Regulamento a fim de estabelecer o modelo de certificado de tripulante militar (CTM) e as condições para atribuição do mesmo.
+Considerando que o Gabinete da Autoridade Aeronáutica Nacional, é responsável por certificar o pessoal que desempenha funções aeronáuticas de âmbito militar, tendo por base o Documento 9303 [nome], da OACI, foi elaborado o presente Regulamento a fim de estabelecer o modelo de certificado de tripulante militar (CTM) e as condições para atribuição do mesmo.
 
 Assim, a Autoridade Aeronáutica Nacional, ao abrigo do disposto no n.º 1 do artigo 4.º e na alínea h) do Art. 7.º da [Lei n.º 28/2013](https://diariodarepublica.pt/dr/detalhe/lei/28-2013-260443), de 12 de abril, aprova o seguinte Regulamento.
 
@@ -195,7 +197,7 @@ O modelo de CTM consta do Anexo ao presente Regulamento, do qual faz parte integ
 
 O presente Regulamento entra em vigor no dia seguinte ao da sua publicação.
 
-24 de janeiro de 2019. - A Autoridade Aeronáutica Nacional, Manuel Teixeira Rolo, General.
+24 de janeiro de 2019. - A Autoridade Aeronáutica Nacional, [nome], General.
 
 ## ANEXO A — Modelo de Certificado de Tripulante Militar
 

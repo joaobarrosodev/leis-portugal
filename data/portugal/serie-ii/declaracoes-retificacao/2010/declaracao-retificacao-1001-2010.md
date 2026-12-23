@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 1001/2010
 
-Celso Manuel Gomes Ferreira, presidente da Câmara Municipal de Paredes, torna público que o Plano de Urbanização de Recarei/Sobreira, publicado pelo aviso n.º 5931/2010, de 22 de Março, no Diário da República, 2.ª série, n.º 56, contém lapsos gramaticais, ortográficos e incongruências.
+Celso Manuel Gomes Ferreira, presidente da Câmara Municipal de Paredes, torna público que o Plano de Urbanização de Recarei/[nome], publicado pelo aviso n.º 5931/2010, de 22 de Março, no Diário da República, 2.ª série, n.º 56, contém lapsos gramaticais, ortográficos e incongruências.
 
 Na reunião ordinária de 5 de Maio de 2010, a Câmara Municipal de Paredes deliberou, nos termos do prescrito no artigo 97.º-A do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na redacção do [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), de 20 de Fevereiro, efectuar, mediante declaração, as seguintes correcções materiais e rectificações:
 
@@ -110,21 +112,21 @@ Na legenda, onde lê «Vilariho» deve ler-se «Vilarinho»;
 
 Na legenda, onde se lê «supermecado» deve ler-se «supermercado»;
 
-Na legenda há a referenciar o D2 - Polidesportivo (Sobreira), situado na planta.
+Na legenda há a referenciar o D2 - Polidesportivo ([nome]), situado na planta.
 
 Face ao exposto junto se publica o regulamento e a planta de zonamento corrigidos e rectificados.
 
 11 de Maio de 2010. - O Presidente da Câmara, Celso Manuel Gomes Ferreira.
 
-Plano de Urbanização de Recarei/Sobreira
+Plano de Urbanização de Recarei/[nome]
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Objecto e âmbito
 
-1 - O presente Regulamento estabelece o regime do uso do solo através da classificação e qualificação da área objecto do Plano de Urbanização de Recarei e Sobreira.
+1 - O presente Regulamento estabelece o regime do uso do solo através da classificação e qualificação da área objecto do Plano de Urbanização de [nome].
 
-2 - O Plano de Urbanização de Recarei e Sobreira, adiante designado por Plano, engloba áreas do aglomerado de Recarei e Sobreira definido pelo seu perímetro urbano.
+2 - O Plano de Urbanização de [nome], adiante designado por Plano, engloba áreas do aglomerado de Recarei e Sobreira definido pelo seu perímetro urbano.
 
 ###### Artigo 2.º — Enquadramento jurídico
 

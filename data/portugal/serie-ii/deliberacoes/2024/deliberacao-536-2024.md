@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,19 +94,19 @@ Renovação das comissões de serviços de diversos dirigentes intermédios de 1
 
 2 - Nessa conformidade foram renovadas por três anos as comissões de serviço dos seguintes dirigentes intermédios de 1.º grau:
 
-a) Mestre Maria de Fátima Espírito Santo Coelho, como diretora do Departamento de Meteorologia e Geofísica (DMG), com efeitos a 15/4/2022;
+a) Mestre [nome], como diretora do Departamento de Meteorologia e Geofísica (DMG), com efeitos a 15/4/2022;
 
-b) Doutor Victor Manuel Martins Soares Prior, como delegado Regional da Madeira (DRM), com efeitos a 22/1/2023.
+b) Doutor [nome], como delegado Regional da Madeira (DRM), com efeitos a 22/1/2023.
 
 3 - Foram ainda renovadas por mais três anos as comissões de serviço dos seguintes dirigentes intermédios de 2.º grau:
 
-a) Mestre Fernando José Raposo Carrilho, como chefe da Divisão de Geofísica (DivGE), com efeitos a 17/1/2023;
+a) Mestre [nome], como chefe da Divisão de Geofísica (DivGE), com efeitos a 17/1/2023;
 
-b) Doutora Maria João Vieira Botelho Henriques, como chefe da Divisão de Oceanografia e Ambiente Marinho (DivOA), com efeitos 31/8/2023;
+b) Doutora [nome], como chefe da Divisão de Oceanografia e Ambiente Marinho (DivOA), com efeitos 31/8/2023;
 
-c) Doutora Narcisa Maria Mestre Bandarra, como chefe da Divisão de Aquacultura, Valorização e Bioprospeção (DivAV), com efeitos a 2/7/2023;
+c) Doutora [nome], como chefe da Divisão de Aquacultura, Valorização e Bioprospeção (DivAV), com efeitos a 2/7/2023;
 
-d) Doutor Pedro António Gancedo Terrinha, como chefe da Divisão de Geologia e Georrecursos Marinhos (DivGM), com efeitos a 26/6/2023.
+d) Doutor [nome], como chefe da Divisão de Geologia e Georrecursos Marinhos (DivGM), com efeitos a 26/6/2023.
 
 1 de abril de 2024. - O Vogal do Conselho Diretivo, Telmo Jorge Alves de Carvalho.
 

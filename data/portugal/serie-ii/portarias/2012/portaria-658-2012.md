@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Portaria n.º 658/2012
 
-A Estação Ferroviária do Cais do Sodré, em Lisboa, foi traçada pelo arquiteto Pardal Monteiro em 1925, num projeto encomendado pela Sociedade Estoril, à data detentora da exploração da linha férrea de Lisboa-Cascais, na época em que esta passou a ser eletrificada.
+A Estação Ferroviária do Cais do Sodré, em Lisboa, foi traçada pelo arquiteto [nome] em 1925, num projeto encomendado pela Sociedade Estoril, à data detentora da exploração da linha férrea de Lisboa-Cascais, na época em que esta passou a ser eletrificada.
 
 Construído entre 1925 e 1928, o edifício é o resultado último da modernização desta linha férrea, respondendo de forma inovadora ao modo como integra a fachada simétrica na malha urbana preexistente. Os volumes construtivos organizam-se em função de um eixo simétrico simples, tendo sido adotada uma solução de estruturas metálicas decoradas com vidros coloridos, em que a abertura de grandes vãos marca o ritmo dos espaços. A decoração prima pelos elementos art déco, numa linguagem geométrica e integrada nas linhas de estrutura do edifício, cujos baixos-relevos e painéis de azulejo reproduzem alegorias de culto à máquina e ao trabalho.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 21/2000 (2.ª série)
 
-Edital n.º 21/2000 (2.ª série). - Concurso de acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho, para candidatos nas condições definidas no Regulamento Geral dos Cursos Bietápicos de Licenciatura das Escolas de Ensino Superior Politécnico, aprovado pela [Portaria n.º 413-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-a-1998-429596), de 17 de Julho, e alterado pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho. - A mestra Maria de Fátima Carvalho Rosado, directora da Escola Superior de Tecnologia da Saúde de Coimbra (ESTES Coimbra), faz saber que se encontra aberto concurso de acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde dos cursos abaixo discriminados (criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho), nos termos da [Portaria n.º 413-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-a-1998-429596), de 17 de Julho, alterado pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho, e em obediência ao Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde:
+Edital n.º 21/2000 (2.ª série). - Concurso de acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho, para candidatos nas condições definidas no Regulamento Geral dos Cursos Bietápicos de Licenciatura das Escolas de Ensino Superior Politécnico, aprovado pela [Portaria n.º 413-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-a-1998-429596), de 17 de Julho, e alterado pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho. - A mestra [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra (ESTES Coimbra), faz saber que se encontra aberto concurso de acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde dos cursos abaixo discriminados (criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho), nos termos da [Portaria n.º 413-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-a-1998-429596), de 17 de Julho, alterado pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho, e em obediência ao Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde:
 
 Análises Clínicas e Saúde Pública;
 
@@ -194,23 +196,23 @@ As falsas declarações serão punidas nos termos da lei.
 
 7 - Constituição do júri:
 
-Presidente - Prof. Doutor João José Pedroso de Lima.
+Presidente - Prof. [nome].
 
 Vogais:
 
-Professor-adjunto Graciano do Nascimento Nobre Paulo.
+Professor-adjunto [nome].
 
-Professor-adjunto Jorge Manuel dos Santos Conde.
+Professor-adjunto [nome].
 
-Professor-adjunto António Carlos Peres Saraiva.
+Professor-adjunto [nome].
 
-Professor-adjunto Rui Santos Cruz.
+Professor-adjunto [nome].
 
-Professora-adjunta Maria José Fernandes Morais.
+Professora-adjunta [nome].
 
-Professora-adjunta Lúcia Maria Simões Fernandes Costa.
+Professora-adjunta [nome].
 
-Professor Jorge Manuel Correia Cruz.
+Professor [nome].
 
 8 - Calendário escolar:
 

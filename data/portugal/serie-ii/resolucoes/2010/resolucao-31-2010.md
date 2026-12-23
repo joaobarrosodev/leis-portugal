@@ -4,8 +4,8 @@ id: pt:dre:1890467:por
 title: Resolução n.º 31/2010
 short_title: null
 summary: Aprovação dos Planos de Emergência Externos de SEC - Sociedade de Explosivos Civis (Concelho de Aljustrel), e da
-  Flexipol - Espumas Sintéticas (Concelho de S. João da Madeira), com a recomendação de que os mesmos sejam revistos no prazo
-  máximo de um ano
+  Flexipol - [nome] (Concelho de S. João da Madeira), com a recomendação de que os mesmos sejam revistos no prazo máximo de
+  um ano
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ O n.º 7 do artigo 4.º da [Resolução n.º 25/2008](https://diariodarepublica.
 
 Assim, nos termos da citada norma da lei de Bases de Protecção Civil e no respeito pelo disposto no n.os 1 e 2 do artigo 7.º da Portaria n.º 302/2008, de 18 de Abril, a Comissão Nacional de Protecção Civil, em reunião ordinária realizada em 20 de Outubro de 2010, deliberou por unanimidade:
 
-1 - Aprovar os Planos de Emergência Externos de SEC - Sociedade de Explosivos Civis (Concelho de Aljustrel), e da Flexipol - Espumas Sintéticas (Concelho de S. João da Madeira), com a recomendação de que os mesmos sejam revistos no prazo máximo de um ano;
+1 - Aprovar os Planos de Emergência Externos de SEC - Sociedade de Explosivos Civis (Concelho de Aljustrel), e da Flexipol - [nome] (Concelho de S. João da Madeira), com a recomendação de que os mesmos sejam revistos no prazo máximo de um ano;
 
 Os referidos Planos de Emergência Externos entram em vigor no primeiro dia útil seguinte à publicação da presente Resolução no Diário da República, nos termos do n.º 12 do artigo 4.º da [Resolução n.º 25/2008](https://diariodarepublica.pt/dr/detalhe/resolucao/25-2008-3086255), de 18 de Julho, da Comissão Nacional de Protecção Civil.
 

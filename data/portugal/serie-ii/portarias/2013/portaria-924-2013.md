@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1275576:por
 title: Portaria n.º 924/2013
 short_title: null
-summary: Passagem à situação de reserva do TGEN COG NIM 03823372, José Artur Paula Quesada Pastor
+summary: Passagem à situação de reserva do TGEN COG NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 ###### Artigo único
 
-Manda o Chefe do Estado-Maior do Exército que o TGen COG NIM 03823372 José Artur Paula Quesada Pastor, transite para a situação de reserva nos termos da alínea c) do n.º 1 do Artigo 152.º do EMFAR, conjugado com a alínea e) do n.º 2 do Artigo 84.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), devendo ser considerado nesta situação desde 02 de setembro de 2013.
+Manda o Chefe do Estado-Maior do Exército que o TGen COG NIM [número] [nome], transite para a situação de reserva nos termos da alínea c) do n.º 1 do Artigo 152.º do EMFAR, conjugado com a alínea e) do n.º 2 do Artigo 84.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), devendo ser considerado nesta situação desde 02 de setembro de 2013.
 
 8 de novembro de 2013. - Por delegação do Chefe do Estado-Maior do Exército, o Comandante do Pessoal do Exército, Francisco António Correia, tenente-general.
 

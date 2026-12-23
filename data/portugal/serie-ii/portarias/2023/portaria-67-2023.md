@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ validation:
 
 Considerando que a CP - Comboios de Portugal, E. P. E., contratualizou a prestação de serviços «Aluguer e manutenção de automotoras diesel série 592 para prestação de serviços em linhas não eletrificadas».
 
-Para o efeito, foi concedida pela [Portaria n.º 283/2018](https://diariodarepublica.pt/dr/detalhe/portaria/283-2018-116734771), publicada no Diário da República, 2.ª série, n.º 90, de 10 de maio e pela [Portaria n.º 108/2019](https://diariodarepublica.pt/dr/detalhe/portaria/108-2019-122074196), publicada no Diário da República, 2.ª série, n.º 20, de 29 de janeiro, autorização para assunção dos encargos orçamentais, no montante de (euro) 27 878 541 e de (euro) 4 661 073, a executar entre os anos de 2018 a 2022 e 2019 a 2022, respetivamente. As autorizações abrangeram um total de 24 automotoras para a prestação do serviço público de transporte ferroviário nas linhas não eletrificadas, por um período global de cinco anos, prestação de serviços adjudicada à RENFE - Aquiler de Material Ferroviário Sociedad Mercantil Estatal, S. A.
+Para o efeito, foi concedida pela [Portaria n.º 283/2018](https://diariodarepublica.pt/dr/detalhe/portaria/283-2018-116734771), publicada no Diário da República, 2.ª série, n.º 90, de 10 de maio e pela [Portaria n.º 108/2019](https://diariodarepublica.pt/dr/detalhe/portaria/108-2019-122074196), publicada no Diário da República, 2.ª série, n.º 20, de 29 de janeiro, autorização para assunção dos encargos orçamentais, no montante de (euro) 27 878 541 e de (euro) 4 661 073, a executar entre os anos de 2018 a 2022 e 2019 a 2022, respetivamente. As autorizações abrangeram um total de 24 automotoras para a prestação do serviço público de transporte ferroviário nas linhas não eletrificadas, por um período global de cinco anos, prestação de serviços adjudicada à RENFE - [nome], S. A.
 
 Considerando que se mantém a necessidade de prolongar o aluguer de 18 automotoras 592 até à efetiva concretização das eletrificações em curso na Rede Ferroviária Nacional, nomeadamente das Linhas do Oeste e Algarve, embora se preveja a devolução faseada das unidades à medida que for sendo esgotado o seu potencial de vida útil.
 

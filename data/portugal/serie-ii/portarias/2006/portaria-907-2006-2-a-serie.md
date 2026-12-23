@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Portaria n.º 907/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º, conjugado com a alínea a) do n.º 1 do artigo 393.º, do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, promover ao posto de subtenente os seguintes cadetes da classe de técnicos superiores navais em regime de contrato:
 
-9100202, CAD TSN RC Cristina Neves Ferreira da Silva.
+[número], CAD TSN RC [nome].
 
-9100102, CAD TSN RC Ana Rita Rosado da Palma Rosa.
+[número], CAD TSN RC [nome].
 
 Concluíram com aproveitamento o curso de formação básica de oficiais e são promovidos a contar de 27 de Fevereiro de 2002, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9101001, subtenente da classe de técnicos superiores navais em regime de contrato Rita de Azevedo do Amaral Domingos.
+Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número], subtenente da classe de técnicos superiores navais em regime de contrato [nome].
 
 Esta portaria anula e substitui as portarias n.os 613/2002, Diário da República, 2.ª série, n.º 85, de 11 de Abril de 2002, e 655/2003, Diário da República, 2.ª série, n.º 116, de 20 de Maio de 2003.
 

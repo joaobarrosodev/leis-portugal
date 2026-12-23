@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -212,7 +214,7 @@ ii) Brassicáceas: colza (Brassica napus);
 
 iii) Amarantáceas: beterraba (Beta vulgaris);
 
-iv) Leguminosas (Fabáceas): fava e favarola (Vicia faba), fenacho (Trigonella Foenumgraecum), chícharo (Lathyrus spp.), lentilha (Lens culinaris), tremoço (branco, azul, amarelo) e tremocilha (Lupinus spp.), luzerna (Medicago spp.), meliloto (Melilotus spp.), ervilha (Pisum spp.), grão-de-bico (Cicer spp.), feijão (Phaseolus spp), serradela (Ornithopus spp.), trevo (Trifolium spp.), ervilhaca (Vicia spp.), amendoim (Arachis hypogea).
+iv) Leguminosas (Fabáceas): fava e favarola (Vicia faba), fenacho ([nome]), chícharo (Lathyrus spp.), lentilha (Lens culinaris), tremoço (branco, azul, amarelo) e tremocilha (Lupinus spp.), luzerna (Medicago spp.), meliloto (Melilotus spp.), ervilha (Pisum spp.), grão-de-bico (Cicer spp.), feijão (Phaseolus spp), serradela (Ornithopus spp.), trevo (Trifolium spp.), ervilhaca (Vicia spp.), amendoim (Arachis hypogea).
 
 b) A sementeira da cultura de cobertura do solo deve ser realizada até 31 de outubro do ano do PU, admitindo-se a sua realização em data posterior, até ao limite de 15 dias após a data de colheita do milho ou do tomate para indústria;
 
@@ -316,7 +318,7 @@ Morada:
 
 Nome:
 
-Forma jurídica:
+[nome]:
 
 NIF:
 

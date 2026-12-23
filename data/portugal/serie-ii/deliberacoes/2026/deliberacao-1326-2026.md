@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1326/2026
 
-Para os devidos efeitos, torna-se público que, após deliberação do Conselho de Administração da Unidade Local de Saúde do Oeste, E. P. E., datada de 2 de julho de 2026, na sequência de procedimento concursal comum conducente ao preenchimento de um posto de trabalho para a categoria de farmacêutico assessor sénior, área de exercício de análises clínicas, da carreira especial farmacêutica, aberto pelo [Aviso n.º 31384/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/31384-2025-992428689), publicado no Diário da República, 2.ª série, n.º 247, de 24 de dezembro de 2025, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado com a Dr.ª Maria José Portela Lopes Oliveira, com efeitos 1 de julho de 2026.
+Para os devidos efeitos, torna-se público que, após deliberação do Conselho de Administração da Unidade Local de Saúde do Oeste, E. P. E., datada de 2 de julho de 2026, na sequência de procedimento concursal comum conducente ao preenchimento de um posto de trabalho para a categoria de farmacêutico assessor sénior, área de exercício de análises clínicas, da carreira especial farmacêutica, aberto pelo [Aviso n.º 31384/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/31384-2025-992428689), publicado no Diário da República, 2.ª série, n.º 247, de 24 de dezembro de 2025, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado com a Dr.ª [nome], com efeitos 1 de julho de 2026.
 
 A trabalhadora fica integrada na carreira especial farmacêutica, categoria de farmacêutico assessor sénior, área de exercício de análises clínicas, na 2.ª posição remuneratória, correspondente ao nível remuneratório 49 da Tabela Remuneratória Única.
 

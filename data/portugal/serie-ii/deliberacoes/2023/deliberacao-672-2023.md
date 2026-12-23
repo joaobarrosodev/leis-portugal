@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:214926914:por
 title: Deliberação n.º 672/2023
 short_title: null
-summary: Delegação de competências do conselho de administração no vogal executivo Dr. Pedro da Andrade Pais Pinto dos Reis
+summary: Delegação de competências do conselho de administração no vogal executivo Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 O Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, EPE, nomeado pelo [Despacho n.º 8905/2022](https://diariodarepublica.pt/dr/detalhe/despacho/8905-2022-186409342) proferido pelos Gabinetes da Ministra da Saúde e do Secretário de Estado do Tesouro, publicado no Diário da República n.º 140, de 21 de julho, nos termos dos artigos 44.º e seguintes do Código de Procedimento Administrativo e dos Estatutos dos hospitais, centros hospitalares, institutos portugueses de oncologia e unidades locais de saúde, aprovados pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto procedeu à delegação de competências nos vogais executivos, conforme publicação no Diário da República n.º 232, 2.ª série, de 2 de dezembro de 2022.
 
-Contudo, verificando-se a necessidade de atualizar o limite do valor dos encargos com as despesas a autorizar pelo vogal executivo Dr. Pedro da Andrade Pais Pinto dos Reis, o Conselho de Administração concordou, nos termos legalmente previstos, delegar a competência para a prática dos seguintes atos: (i) autorizar a inscrição e participação do pessoal afeto às áreas sob a sua responsabilidade em estágios, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes, desde que dos mesmos não resultem encargos superiores a 5.000(euro) (cinco mil euros), excluindo IVA; (ii) autorizar as despesas inerentes a procedimentos de aquisição de bens de consumo (medicamentos, material clínico, reagentes, material hoteleiro, material administrativo e material de manutenção, reparação e conservação) até ao valor de 5.000(euro) (cinco mil euros), excluindo IVA; (iii) autorizar a despesa/assunção de compromissos até ao valor de 5.000(euro) (cinco mil euros), excluindo IVA,
+Contudo, verificando-se a necessidade de atualizar o limite do valor dos encargos com as despesas a autorizar pelo vogal executivo Dr. [nome], o Conselho de Administração concordou, nos termos legalmente previstos, delegar a competência para a prática dos seguintes atos: (i) autorizar a inscrição e participação do pessoal afeto às áreas sob a sua responsabilidade em estágios, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes, desde que dos mesmos não resultem encargos superiores a 5.000(euro) (cinco mil euros), excluindo IVA; (ii) autorizar as despesas inerentes a procedimentos de aquisição de bens de consumo (medicamentos, material clínico, reagentes, material hoteleiro, material administrativo e material de manutenção, reparação e conservação) até ao valor de 5.000(euro) (cinco mil euros), excluindo IVA; (iii) autorizar a despesa/assunção de compromissos até ao valor de 5.000(euro) (cinco mil euros), excluindo IVA,
 
 A presente deliberação ratifica todos os atos praticados pelo referido vogal executivo desde 18/11/2022.
 

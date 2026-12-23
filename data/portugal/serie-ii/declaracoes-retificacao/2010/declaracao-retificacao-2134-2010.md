@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2134/2010
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 13638/2010 no Diário da República, 2.ª série, n.º 165, de 25 de Agosto de 2010, rectifica-se que onde se lê «Dra. Sara Noémia Prado» deve ler-se «Dr.ª Sara Noeme Prado». (Isento de fiscalização do Tribunal de Contas)
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 13638/2010 no Diário da República, 2.ª série, n.º 165, de 25 de Agosto de 2010, rectifica-se que onde se lê «Dra. [nome]» deve ler-se «Dr.ª [nome]». (Isento de fiscalização do Tribunal de Contas)
 
 15 de Outubro de 2010. - A Vogal Executiva do Conselho de Administração, Maria Celeste Silva.
 

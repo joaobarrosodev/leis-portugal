@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1624038:por
 title: Deliberação n.º 25/2008
 short_title: null
-summary: Nomeação de Isabel Fátima Lopes Martins Pereira, na categoria de chefe de serviço de medicina física e de reabilitação
-  da carreira médica hospitalar.
+summary: Nomeação de [nome], na categoria de chefe de serviço de medicina física e de reabilitação da carreira médica hospitalar.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de administração de 22 de Novembro de 2007:
 
-Isabel Fátima Lopes Martins Pereira, assistente graduada de medicina física e de reabilitação da carreira médica hospitalar deste Hospital - nomeada definitivamente, precedendo concurso, na categoria de chefe de serviço de medicina física e de reabilitação, escalão 1, índice 175, da carreira médica hospitalar, no regime de trabalho de tempo completo, ficando exonerada do lugar que ocupa, com efeitos à data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas).
+[nome], assistente graduada de medicina física e de reabilitação da carreira médica hospitalar deste Hospital - nomeada definitivamente, precedendo concurso, na categoria de chefe de serviço de medicina física e de reabilitação, escalão 1, índice 175, da carreira médica hospitalar, no regime de trabalho de tempo completo, ficando exonerada do lugar que ocupa, com efeitos à data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas).
 
 5 de Dezembro de 2007. - O Presidente do Conselho de Administração, Lino Mesquita Machado.

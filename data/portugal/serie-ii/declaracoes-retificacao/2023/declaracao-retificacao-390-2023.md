@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 46, de 6 de março de 2023, o [Aviso n.º 4670/2023](https://diariodarepublica.pt/dr/detalhe/aviso/4670-2023-208203407), procede-se à seguinte retificação:
 
-Onde se lê «Rosário de Fátima Andrade Sambé» deve ler-se «Rosária de Fátima Andrade Sambé».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 5 de maio de 2023. - O Chefe da Divisão de Apoio e Desenvolvimento Organizacional, Nuno Miguel Cunha dos Santos.
 

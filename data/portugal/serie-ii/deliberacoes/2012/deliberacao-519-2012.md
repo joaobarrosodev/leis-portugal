@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,89 +94,89 @@ Assim:
 
 Ano 2011:
 
-Ana Cristina Ferreira Gomes
+[nome]
 
-Raquel Marisa Pereira Ferreira
+[nome]
 
-Carla Sílvia Neves Nova Fernandes
+[nome]
 
-Emília Fátima Vicente Rocha
+[nome]
 
-Maria da Conceição Oliveira Pereira
+[nome]
 
-Andrea Maria Gomes Pereira
+[nome]
 
-João Carlos Sá Figueiredo
+[nome]
 
-Deolinda Maria Rodrigues Castanho
+[nome]
 
-Sónia Alexandra Nova Ramos Rodrigues
+[nome]
 
-Alina Maria Sousa Teixeira
+[nome]
 
-Emília Maria Costa Lemos
+[nome]
 
-Ana Alice Silva Moreira
+[nome]
 
-Carla Maria Jesus Araújo Moreira
+[nome]
 
-Carla Maria Lopes Santos
+[nome]
 
-Liliana Mesquita Azevedo
+[nome]
 
-Maria Susana Lopes Moreira Maia
+[nome]
 
-Maria Irene Gomes Ferreira
+[nome]
 
-Maria Isolete Torre Barreirinho
+[nome]
 
-Maria do Céu Gonçalves Meneses
+[nome]
 
-Paula Cristina Gaiozinho Machado Henriques
+[nome]
 
-Cristiane Silva Costa
+[nome]
 
-Francisco José Costa Silva
+[nome]
 
-Laura Maria Fernandes Marafona
+[nome]
 
-Armanda Torre Barreirinho
+[nome]
 
-Maria Antonieta Carolino Pires
+[nome]
 
-Sónia Isabel Pontes Arteiro
+[nome]
 
 Ano 2012:
 
-Ana Filipa Reis Carvalho
+[nome]
 
-Carla Madalena Alves Júnior
+[nome]
 
-Cecília Maria Santos Oliveira
+[nome]
 
-Emanuel Francisco Morgado Santos
+[nome]
 
-Isabel Fernanda Campos Teixeira
+[nome]
 
-Isabel Maria Nogueira Ferreira
+[nome]
 
-Maria de Fátima Barros Costa
+[nome]
 
-Marisa Cristina Marques Postiga
+[nome]
 
-Marta Alexandra Loureiro Rodrigues
+[nome]
 
-Paula Maria Alves Sousa
+[nome]
 
-Rafael Lemos Martins
+[nome]
 
-Rui Manuel Silva
+[nome]
 
-Sandra Cristina Silva Gonçalves
+[nome]
 
-Susan Freitas Martins
+[nome]
 
-Susana Margarida Graça Ribeiro
+[nome]
 
 28 de março de 2012. - O Presidente do Conselho de Administração, José Gaspar Pinto de Andrade Pais.
 

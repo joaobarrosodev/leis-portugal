@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Nos termos do disposto no n.º 3, do artigo 14.º do Decreto-Lei 36/2014, de 10 de março, a FCO/ Fundação Convento da Orada Fundação para Salvaguarda e Reabilitação do Património Arquitectónico, Entidade Instituidora da ESG/ Escola Superior Gallaecia de Ensino Superior Universitário, vem publicar o Regulamento do Estudante Internacional da Escola Superior Gallaecia (ESG).
 
-22 de abril de 2015. - O Membro do Conselho Executivo e Administradora da FCO/Fundação Convento da Orada, Mariana Rita Alberto Rosado Correia.
+22 de abril de 2015. - O Membro do Conselho Executivo e Administradora da FCO/Fundação Convento da Orada, [nome].
 
 Regulamento do Estudante Internacional da Escola Superior Gallaecia (ESG)
 
@@ -256,7 +258,7 @@ a) Boletim de candidatura, disponível nos serviços de Secretaria da ESG;
 
 b) Diploma ou certificado, previstos no artigo 5.º, com expressa menção de classificação final obtida e indicação da escala de classificação adotada, que confere ao estudante o direito de se poder candidatar e poder ingressar no ensino superior no país em que lhe foi conferido o diploma ou certificado;
 
-c) Ficha ENES, no caso de serem titulares do ensino secundário português;
+c) [nome], no caso de serem titulares do ensino secundário português;
 
 d) Documentação exigida pela legislação aplicável, no caso de serem titulares de habilitação legalmente equivalente ao ensino secundário;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Edital n.º 420/2004 (2.ª série)
 
-Edital n.º 420/2004 (2.ª série). - Abílio Lima de Carvalho, professor catedrático e presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
+Edital n.º 420/2004 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
 
 1 - Nos termos do disposto nos artigos 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, se encontra aberto concurso documental, pelo prazo de 30 dias a partir da data da publicação do presente edital no Diário da República, para preenchimento de uma vaga de professor-adjunto do quadro de pessoal docente da Escola Superior de Enfermagem de Viana do Castelo, aprovado pela [Portaria n.º 34/99](https://diariodarepublica.pt/dr/detalhe/portaria/34-1999-197321), de 21 de Janeiro, para a área científica da Enfermagem de Saúde Comunitária.
 
@@ -154,7 +156,7 @@ g) Outras experiências consideradas relevantes.
 
 9 - Das decisões finais proferidas pelo júri não cabe recurso, excepto quando arguidas de vício de forma.
 
-10 - As candidaturas deverão ser entregues, ou remetidas pelo correio, sob registo e com aviso de recepção, para o Instituto Politécnico de Viana do Castelo, Rua da Escola Industrial e Comercial Nun'Álvares, ao Jardim D. Fernando, 4900-367 Viana do Castelo.
+10 - As candidaturas deverão ser entregues, ou remetidas pelo correio, sob registo e com aviso de recepção, para o Instituto Politécnico de Viana do Castelo, Rua da Escola Industrial e Comercial Nun'Álvares, ao Jardim [nome], 4900-367 Viana do Castelo.
 
 11 - O candidato com deficiência, abrangido pelo [Decreto-Lei n.º 29/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2001-315563), de 3 de Fevereiro, tem preferência em igualdade de classificação, prevalecendo esta sobre qualquer outra preferência legal.
 
@@ -162,12 +164,12 @@ g) Outras experiências consideradas relevantes.
 
 13 - O júri terá a seguinte constituição:
 
-Presidente - Mestre Carlos Lousada Lopes Subtil, professor-coordenador da Escola Superior de Enfermagem de Viana do Castelo.
+Presidente - Mestre [nome], professor-coordenador da Escola Superior de Enfermagem de Viana do Castelo.
 
 Vogais:
 
-Mestra Maria Carminda Soares Morais, professora-adjunta da Escola Superior de Enfermagem de Viana do Castelo.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viana do Castelo.
 
-Licenciada Alice Marinho Ferreira da Rocha Mendes, professora-adjunta da Escola Superior de Enfermagem de Viana do Castelo.
+Licenciada [nome], professora-adjunta da Escola Superior de Enfermagem de Viana do Castelo.
 
 1 de Março de 2004. - O Presidente, Abílio Lima de Carvalho.

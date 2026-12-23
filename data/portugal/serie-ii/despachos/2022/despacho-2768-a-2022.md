@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 De acordo com os dados registados no âmbito da monitorização agrometeorológica e hidrológica relativos ao ano de 2022, a situação de seca em Portugal continental, tendo tido início em novembro de 2021, sofreu um agravamento significativo nos meses de janeiro e fevereiro de 2022 com consequentes impactos negativos nas atividades agrícolas.
 
-Com efeito, segundo o índice PDSI - Palmer Drought Severity Index, verificou-se, em fevereiro, um agravamento da intensidade de seca em relação aos meses anteriores, com cerca de 29,3 % do território na classe de seca severa e 66,2 % na classe de seca extrema.
+Com efeito, segundo o índice PDSI - [nome], verificou-se, em fevereiro, um agravamento da intensidade de seca em relação aos meses anteriores, com cerca de 29,3 % do território na classe de seca severa e 66,2 % na classe de seca extrema.
 
 A situação atrás referida resulta de recente confirmação em resultado de informação disponibilizada a 28 de fevereiro, nos termos da qual é possível concluir que a totalidade do território continental se encontra em situação de seca meteorológica, sendo que 95,5 % do território se encontra em situação de seca severa ou extrema, verificando-se um aumento da área em seca meteorológica e da sua intensidade em relação aos meses anteriores.
 

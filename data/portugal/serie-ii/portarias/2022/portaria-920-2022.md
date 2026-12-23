@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 920/2022
 
-Os prédios sitos na Rua de Bartolomeu Dias, 18 e 20, no lugar da Coutada, na freguesia de Ílhavo (São Salvador), concelho de Ílhavo, descritos na Conservatória do Registo Predial de Ílhavo sob os n.os 11511/200070927 e 12547/20110414 e inscritos na matriz predial sob os artigos 3424 e 3604, respetivamente, encontram-se atualmente inscritos a favor de Mário Rui Gomes Vidal, que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, na sua redação atual, e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, veio requerer a delimitação do domínio público hídrico na confrontação com esses prédios, conforme processo que corre termos na Agência Portuguesa do Ambiente, I. P., sob o n.º DLPC.DOV.00057.2018.
+Os prédios sitos na Rua [morada] e 20, no lugar da Coutada, na freguesia de Ílhavo (São Salvador), concelho de Ílhavo, descritos na Conservatória do Registo Predial de Ílhavo sob os n.os 11511/200070927 e 12547/20110414 e inscritos na matriz predial sob os artigos [número], respetivamente, encontram-se atualmente inscritos a favor de [nome], que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, na sua redação atual, e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, veio requerer a delimitação do domínio público hídrico na confrontação com esses prédios, conforme processo que corre termos na Agência Portuguesa do Ambiente, I. P., sob o n.º DLPC.DOV.00057.2018.
 
 Dando cumprimento ao disposto no n.º 3 do artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, na sua atual redação, e no artigo 4.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, importa proceder à nomeação da comissão de delimitação.
 
@@ -116,7 +118,7 @@ Nos termos do disposto no n.º 3 do artigo 17.º da [Lei n.º 54/2005](https://d
 
 ###### Artigo 1.º — Constituição da comissão de delimitação
 
-É constituída a comissão de delimitação do processo de delimitação do domínio público hídrico na confrontação com os prédios sitos na Rua de Bartolomeu Dias, 18 e 20, no lugar da Coutada, na freguesia de Ílhavo (São Salvador), concelho de Ílhavo, descritos na Conservatória do Registo Predial de Ílhavo sob os n.os 11511/200070927 e 12547/20110414, com a seguinte composição:
+É constituída a comissão de delimitação do processo de delimitação do domínio público hídrico na confrontação com os prédios sitos na Rua [morada] e 20, no lugar da Coutada, na freguesia de Ílhavo (São Salvador), concelho de Ílhavo, descritos na Conservatória do Registo Predial de Ílhavo sob os n.os 11511/200070927 e 12547/20110414, com a seguinte composição:
 
 a) Um representante do Ministério da Defesa Nacional;
 

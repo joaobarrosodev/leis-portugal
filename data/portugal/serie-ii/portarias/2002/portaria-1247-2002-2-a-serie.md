@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 1247/2002 (2.ª série)
 
-Portaria n.º 1247/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante as cadetes da classe de técnicos superiores navais em regime de contrato 9101002, Vânia Cecília Tavares Graça, 9100702, Carla Sofia Cardoso Morais, 9100802, Teresa Manuela Farinha Martins, e 9100902, Ana Isabel Marques Gouveia, que concluíram com aproveitamento a instrução militar, a contar de 19 de Julho de 2002, data a partir da qual contam a respectiva antiguidade e lhes é devido o vencimento do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
+Portaria n.º 1247/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante as cadetes da classe de técnicos superiores navais em regime de contrato [número], [nome], [número], [nome], [número], [nome], e [número], [nome], que concluíram com aproveitamento a instrução militar, a contar de 19 de Julho de 2002, data a partir da qual contam a respectiva antiguidade e lhes é devido o vencimento do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estas oficiais, uma vez promovidas e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda do 9100402, aspirante da classe de técnicos superiores navais em regime de contrato Nuno José Morais Felício.
+Estas oficiais, uma vez promovidas e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda do [número], aspirante da classe de técnicos superiores navais em regime de contrato [nome].
 
 9 de Agosto de 2002. - O Chefe do Estado-Maior da Armada, José Manuel Garcia Mendes Cabeçadas, almirante.

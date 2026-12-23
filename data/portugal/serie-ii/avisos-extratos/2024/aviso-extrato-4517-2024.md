@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,37 +101,37 @@ Em cumprimento do disposto no n.º 1 do artigo 4.º, da [Lei n.º 35/2014](https
 
 1 - Por despacho da Senhora Subdiretora-Geral da Administração da Justiça, de 19 de fevereiro de 2024, por delegação, e nos termos do disposto no artigo 48.º do Estatuto dos Funcionários de Justiça, aprovado pelo [Decreto-Lei n.º 343/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1999-428653), de 26 de agosto, foram excluídos do respetivo processo de admissão para ingresso nas carreiras de oficial de justiça, por desistência e/ou falta de início de funções, os seguintes candidatos que haviam sido colocados oficiosamente, ao abrigo do n.º 1 do artigo 46.º do Estatuto dos Funcionários de Justiça, no âmbito do [Aviso (extrato) n.º 1125/2024](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/1125-2024-837096582), publicado no Diário da República, 2.ª série, n.º 13, de 18 de janeiro de 2024:
 
-Célia Maria dos Santos Tavares, que havia sido colocado oficiosamente como escrivão auxiliar no núcleo de Cascais, da secretaria do Tribunal Judicial da Comarca de Lisboa Oeste;
+[nome], que havia sido colocado oficiosamente como escrivão auxiliar no núcleo de Cascais, da secretaria do Tribunal Judicial da Comarca de Lisboa Oeste;
 
-Ângela Maria Cardoso Correia de Sousa, que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Lisboa, da secretaria do Tribunal Judicial da Comarca de Lisboa;
+[nome], que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Lisboa, da secretaria do Tribunal Judicial da Comarca de Lisboa;
 
-Ricardo Martins De Sousa e Silva, que havia sido colocado oficiosamente como escrivão auxiliar no núcleo de Lisboa, da secretaria do Tribunal Judicial da Comarca de Lisboa;
+[nome], que havia sido colocado oficiosamente como escrivão auxiliar no núcleo de Lisboa, da secretaria do Tribunal Judicial da Comarca de Lisboa;
 
-André Filipe Gomes Pires, que havia sido colocado oficiosamente como escrivão auxiliar no núcleo de Lisboa, da secretaria do Tribunal Judicial da Comarca de Lisboa;
+[nome], que havia sido colocado oficiosamente como escrivão auxiliar no núcleo de Lisboa, da secretaria do Tribunal Judicial da Comarca de Lisboa;
 
-Ana Sofia Pinto Barbosa, que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Lisboa, da secretaria do Tribunal Judicial da Comarca de Lisboa;
+[nome], que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Lisboa, da secretaria do Tribunal Judicial da Comarca de Lisboa;
 
-Sandra Isabel Pereira de Oliveira, que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Lisboa, da secretaria do Tribunal Judicial da Comarca de Lisboa;
+[nome], que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Lisboa, da secretaria do Tribunal Judicial da Comarca de Lisboa;
 
-Raquel de Jesus Valente, que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Lisboa, da secretaria do Tribunal Judicial da Comarca de Lisboa;
+[nome], que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Lisboa, da secretaria do Tribunal Judicial da Comarca de Lisboa;
 
-Ricardo Filipe Gonçalves Almeida que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Lisboa, da secretaria do Tribunal Judicial da Comarca de Lisboa;
+[nome] que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Lisboa, da secretaria do Tribunal Judicial da Comarca de Lisboa;
 
-Tânia Sofia Santos Calvão, que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Loures, da secretaria do Tribunal Judicial da Comarca de Lisboa Norte;
+[nome], que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Loures, da secretaria do Tribunal Judicial da Comarca de Lisboa Norte;
 
-Cassilda Isabel Capela Domingues, que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Loures, da secretaria do Tribunal Judicial da Comarca de Lisboa Norte;
+[nome], que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Loures, da secretaria do Tribunal Judicial da Comarca de Lisboa Norte;
 
-Clara Filomena Teixeira Trigo, que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Loures, da secretaria do Tribunal Judicial da Comarca de Lisboa Norte;
+[nome], que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Loures, da secretaria do Tribunal Judicial da Comarca de Lisboa Norte;
 
-Isabel Cristina Rodrigues Coelho de Andrade, que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Sintra, da secretaria do Tribunal Judicial da Comarca de Lisboa Oeste;
+[nome], que havia sido colocada oficiosamente como escrivão auxiliar no núcleo de Sintra, da secretaria do Tribunal Judicial da Comarca de Lisboa Oeste;
 
-Cátia Rosário Dias Novais Ferreira, que havia sido colocada oficiosamente como como escrivão auxiliar no núcleo de Sintra, da secretaria do Tribunal Judicial da Comarca de Lisboa Oeste;
+[nome], que havia sido colocada oficiosamente como como escrivão auxiliar no núcleo de Sintra, da secretaria do Tribunal Judicial da Comarca de Lisboa Oeste;
 
 2 - Verificando-se a falta de início de funções dos candidatos indicados no ponto n.º 1, por despacho da Senhora Subdiretora-Geral da Administração da Justiça, datado de 19 de fevereiro de 2024, foram colocados oficiosamente, de acordo com o disposto no n.º 2 do artigo 46.º do Estatuto dos Funcionários de Justiça, aprovado pelo [Decreto-Lei n.º 343/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1999-428653), de 26 de agosto, os seguintes candidatos pela ordem de graduação prevista no n.º 1 do artigo 46.º do referido Estatuto:
 
-Número: 58288
+Número: [número]
 
-Nome: Nuno Gabriel Cerveira Abreu Miranda
+Nome: [nome]
 
 Graduação: n.º 231/2023
 
@@ -143,9 +145,9 @@ Obs.: Artigo 46.º, n.º 2
 
 Início de funções: 1 de março de 2024
 
-Número: 58266
+Número: [número]
 
-Nome: Pedro Jorge Mesquita Amorim
+Nome: [nome]
 
 Graduação: n.º 209/2023
 
@@ -159,9 +161,9 @@ Obs.: Artigo 46.º, n.º 2
 
 Início de funções: 1 de março de 2024
 
-Número: 58263
+Número: [número]
 
-Nome: Margarida Vieira Militão
+Nome: [nome]
 
 Graduação: n.º 206/2023
 
@@ -175,9 +177,9 @@ Obs.: Artigo 46.º, n.º 2
 
 Início de funções: 1 de março de 2024
 
-Número: 58246
+Número: [número]
 
-Nome: Maria do Rosário Soares Gilde
+Nome: [nome]
 
 Graduação: n.º 189/2023
 
@@ -191,9 +193,9 @@ Obs.: Artigo 46.º, n.º 2
 
 Início de funções: 1 de março de 2024
 
-Número: 58171
+Número: [número]
 
-Nome: Elisabete Simões Prata
+Nome: [nome]
 
 Graduação: n.º 114/2023
 
@@ -207,9 +209,9 @@ Obs.: Artigo 46.º, n.º 2
 
 Início de funções: 1 de março de 2024
 
-Número: 58094
+Número: [número]
 
-Nome: João Daniel De Sousa Garcês Cardoso
+Nome: [nome]
 
 Graduação: n.º 37/2023
 

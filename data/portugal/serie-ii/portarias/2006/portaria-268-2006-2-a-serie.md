@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,13 +103,13 @@ validation:
 
 Portaria n.º 268/2006 (2.ª série). - Por portaria de 4 de Janeiro de 2006 do general Chefe do Estado-Maior do Exército, reingressa no quadro permanente do quadro especial de infantaria, no posto de tenente-coronel, por ter sido qualificado deficiente das Forças Armadas com a desvalorização de 30%, por despacho de 4 de Abril de 2003 do Secretário de Estado da Defesa e Antigos Combatentes/MDN, nos termos do n.º 1 do artigo 1.º do [Decreto-Lei n.º 210/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1973-421985), de 9 de Maio, de acordo com a alínea a) do n.º 1 do artigo 54.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho:
 
-TCOR INF (DFA) 06656181, José António Rodrigues do Carmo.
+TCOR INF (DFA) [número], [nome].
 
 Reingressa no QP do quadro especial de infantaria desde 7 de Julho de 2003 (data da declaração de opção), nos termos do n.º 1 do artigo 1.º do [Decreto-Lei n.º 210/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1973-421985), de 9 de Maio, conjugado com o Decreto-Lei n.º 43/73, de 20 de Janeiro, com antiguidade no posto de tenente-coronel de 1 de Dezembro de 1997.
 
 Fica na situação de adido ao respectivo QE, nos termos do n.º 1 da [Portaria n.º 94/76](https://diariodarepublica.pt/dr/detalhe/portaria/94-1976-507658), de 24 de Fevereiro.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do então tenente-coronel de infantaria 16376380, Manuel Caroço Prelhaz, e à direita do então tenente-coronel de infantaria 02858881, José Manuel Cardoso Lourenço.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do então tenente-coronel de infantaria [número], [nome], e à direita do então tenente-coronel de infantaria [número], [nome].
 
 Fica sem efeito a sua passagem à situação de reforma desde 27 de Janeiro de 2000, publicada no Diário da República, 2.ª série, n.º 124, de 29 de Maio de 2001, e na Ordem do Exército, 2.ª série, n.º 8, de Agosto de 2001.
 

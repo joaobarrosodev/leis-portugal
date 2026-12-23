@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ validation:
 
 # Regulamento n.º 175/2023
 
-Regulamento da Biblioteca Municipal Padre Manuel Antunes
+Regulamento da Biblioteca Municipal Padre Manuel [nome]
 
-Carlos Alberto de Miranda, na qualidade de Presidente da Câmara Municipal da Sertã, e no uso das competências que lhe são conferidas nos termos da alínea t) do n.º 1 do artigo 35.º conjugado com o artigo 56.º ambos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, e para os efeitos do artigo 139.º Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro, que a Assembleia Municipal, na sua sessão ordinária de 27 de dezembro de 2022, sob proposta da Câmara Municipal de 18 de novembro de 2022 aprovou o Regulamento da Biblioteca Municipal Padre Manuel Antunes que a seguir se transcreve de forma integral, entrando o mesmo em vigor no dia seguinte ao da sua publicação na 2.ª série do Diário da República.
+Carlos Alberto de Miranda, na qualidade de Presidente da Câmara Municipal da Sertã, e no uso das competências que lhe são conferidas nos termos da alínea t) do n.º 1 do artigo 35.º conjugado com o artigo 56.º ambos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, e para os efeitos do artigo 139.º Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro, que a Assembleia Municipal, na sua sessão ordinária de 27 de dezembro de 2022, sob proposta da Câmara Municipal de 18 de novembro de 2022 aprovou o Regulamento da Biblioteca Municipal Padre Manuel [nome] que a seguir se transcreve de forma integral, entrando o mesmo em vigor no dia seguinte ao da sua publicação na 2.ª série do Diário da República.
 
 17 de janeiro de 2023. - O Presidente da Câmara Municipal, Dr. Carlos Alberto de Miranda.
 
@@ -116,19 +118,19 @@ Nota justificativa
 
 «... a Biblioteca é um modelo do Universo, tentemos transformá-la num universo à medida do Homem ...uma Biblioteca onde apeteça ir, e que se vá transformando gradualmente numa grande máquina de tempos livres...»
 
-(in, Umberto Eco, A Biblioteca, Lisboa: Difel, 1983) A BMPMA Padre Manuel Antunes é um equipamento cultural da Câmara Municipal da Sertã, que pretende oferecer um serviço de leitura pública a toda a população, independentemente da sua idade, profissão, nível educativo ou socioeconómico ou local onde resida, bem como cumprir as missões da Biblioteca Pública (Manifesto da UNESCO sobre Bibliotecas Públicas).
+(in, [nome], A Biblioteca, Lisboa: Difel, 1983) A [nome] é um equipamento cultural da Câmara Municipal da Sertã, que pretende oferecer um serviço de leitura pública a toda a população, independentemente da sua idade, profissão, nível educativo ou socioeconómico ou local onde resida, bem como cumprir as missões da Biblioteca Pública (Manifesto da UNESCO sobre Bibliotecas Públicas).
 
 Como espaço aberto ao público, necessita de regras de funcionamento e utilização a observar pelos seus utilizadores, para que os objetivos a que se propõe sejam cumpridos.
 
 No uso da competência conferida pelo artigo 241.º da Constituição da República Portuguesa, pela alíneas d) e e), do n.º 1, do artigo 23.º, conjugado com a alínea k), do n.º 1, do artigo 33.º, ambos do Anexo I,. da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na atual redação, é elaborada a
 
-Proposta de Regulamento da BMPMA Padre Manuel Antunes, que propõe à aprovação da Assembleia Municipal, nos termos da alínea g), do n.º 1, do artigo 25.º do supracitado diploma legal, após terem sido cumpridas as formalidades previstas no artigo 98 do Código de Procedimento Administrativo.
+Proposta de Regulamento da [nome], que propõe à aprovação da Assembleia Municipal, nos termos da alínea g), do n.º 1, do artigo 25.º do supracitado diploma legal, após terem sido cumpridas as formalidades previstas no artigo 98 do Código de Procedimento Administrativo.
 
 ### CAPÍTULO I — Âmbito e Estrutura
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento define as condições de funcionamento da BMPMA Padre Manuel Antunes (doravante referida como BMPMA).
+O presente Regulamento define as condições de funcionamento da [nome] (doravante referida como BMPMA).
 
 ###### Artigo 2.º — Definição
 
@@ -244,7 +246,7 @@ b) Sala de leitura geral (referência, consulta local, periódicos, fundo local,
 
 c) Terraço;
 
-d) Sala de leitura infantojuvenil "Joana Lopes" (referência, empréstimo, audiovisuais, consulta local, multimédia e Internet);
+d) Sala de leitura infantojuvenil "[nome]" (referência, empréstimo, audiovisuais, consulta local, multimédia e Internet);
 
 e) Depósito.
 

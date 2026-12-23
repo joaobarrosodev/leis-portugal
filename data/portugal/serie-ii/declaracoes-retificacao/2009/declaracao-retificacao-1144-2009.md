@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1144/2009
 
-Para os devidos efeitos, se rectifica o aviso publicado com o n.º 3161/2009, na 2.ª série, n.º 25 de 5 de Fevereiro de 2009, onde se lê "... para a categoria de Chefe da Divisão de Gestão Urbanística, a candidata, Ana Cristina de Bessa Ferreira...", deve ler-se "...para a categoria de Chefe da Divisão de Planeamento, a candidata, Ana Cristina de Bessa Ferreira...".
+Para os devidos efeitos, se rectifica o aviso publicado com o n.º 3161/2009, na 2.ª série, n.º 25 de 5 de Fevereiro de 2009, onde se lê "... para a categoria de Chefe da Divisão de Gestão Urbanística, a candidata, [nome]...", deve ler-se "...para a categoria de Chefe da Divisão de Planeamento, a candidata, [nome]...".
 
 23 de Março de 2009. - O Presidente da Câmara, Celso Manuel Gomes Ferreira.
 

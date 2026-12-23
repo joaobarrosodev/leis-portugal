@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -249,7 +251,7 @@ f) Disponibilidade de modelos de colete que minimizem o impacto ergonómico e t�
 
 a) Os procedimentos de uso, de manutenção, de inspeção e de treino do equipamento;
 
-b) Quando aplicável, o programa de drills de evacuação subaquática (Underwater Egress Training);
+b) Quando aplicável, o programa de drills de evacuação subaquática ([nome] Training);
 
 c) A identificação das condições em que o uso do colete de salvação aeronáutico é exigido para a frota do operador.»
 

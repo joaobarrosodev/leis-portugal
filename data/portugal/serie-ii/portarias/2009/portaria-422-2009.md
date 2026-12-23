@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2123958:por
 title: Portaria n.º 422/2009
 short_title: null
-summary: Rectificação da antiguidade do Tenente NIM 11144996, Ana Oliveira
+summary: Rectificação da antiguidade do Tenente NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por portaria de 13 de Novembro de 2008 de S. Ex.ª o General Chefe do Estado-Maior do Exército, nos termos do n.º 1 do artigo 178.º e do n.º 2 do artigo 213.º do EMFAR, foi rectificada a antiguidade nos postos de Alferes e Tenente, do:
 
-TEN FARM 11144996 - Ana Catarina de Pinho Oliveira.
+TEN FARM [número] - [nome].
 
 Conta a antiguidade no posto de Alferes desde 01 de Outubro de 2004;
 
@@ -93,6 +95,6 @@ Conta a antiguidade no posto de Tenente desde 01 de Outubro de 2005, data a part
 
 Mantém a situação de Quadro nos termos do artigo 172.º do EMFAR.
 
-Mantém a posição na lista geral de antiguidades do seu Quadro Especial à esquerda da TEN FARM 01187499 - Inês Milheiro Nunes Martins.
+Mantém a posição na lista geral de antiguidades do seu Quadro Especial à esquerda da TEN FARM [número] - [nome].
 
 3 de Março de 2009. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,12 +95,12 @@ validation:
 
 # Portaria n.º 712/2003 (2.ª série)
 
-Portaria n.º 712/2003 (2.ª série). - O NRP Comandante Roberto Ivens, construído nos estaleiros de Nantes, França, foi aumentado ao efectivo dos navios da Armada em 23 de Novembro de 1968 pela [Portaria n.º 23710](https://diariodarepublica.pt/dr/detalhe/portaria/23710-1968-263721), de 14 de Novembro de 1968, do Ministro da Marinha.
+Portaria n.º 712/2003 (2.ª série). - O NRP Comandante [nome], construído nos estaleiros de Nantes, França, foi aumentado ao efectivo dos navios da Armada em 23 de Novembro de 1968 pela [Portaria n.º 23710](https://diariodarepublica.pt/dr/detalhe/portaria/23710-1968-263721), de 14 de Novembro de 1968, do Ministro da Marinha.
 
 O avançado estado de degradação geral do navio, com níveis acentuados de corrosão estrutural, tornam desaconselhável a sua recuperação sob o ponto de vista técnico-económico, apresentando-se o abate como a opção mais ajustada. Neste sentido foi determinado o desarmamento para abate do navio pela portaria do CEMA n.º 406/98, de 25 de Março.
 
 Assim:
 
-Ao abrigo do disposto no artigo 21.º do [Decreto Regulamentar n.º 40/94](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/40-1994-654524), de 1 de Setembro, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, abater ao efectivo dos navios da Armada o NRP Comandante Roberto Ivens, unidade naval do tipo escoltador oceânico, com efeitos a partir de 1 de Fevereiro de 2003.
+Ao abrigo do disposto no artigo 21.º do [Decreto Regulamentar n.º 40/94](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/40-1994-654524), de 1 de Setembro, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, abater ao efectivo dos navios da Armada o NRP Comandante [nome], unidade naval do tipo escoltador oceânico, com efeitos a partir de 1 de Fevereiro de 2003.
 
 16 de Maio de 2003. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

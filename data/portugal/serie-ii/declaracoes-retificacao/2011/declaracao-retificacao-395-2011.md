@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,31 +91,31 @@ validation:
 
 Por ter saído com inexactidão o aviso n.º 3221/2011, publicado no Diário da República, 2.ª série, n.º 21, de 31 de Janeiro de 2011, a p. 5898, referente à publicação da lista unitária de ordenação final do procedimento concursal comum (interno) com vista ao preenchimento de três postos de trabalho na carreira e categoria de assistente técnico do mapa de pessoal do Centro Distrital de Lisboa - Apoio Jurídico e Contencioso - Instituto da Segurança Social, I. P., rectifica-se que onde se lê:
 
-«7.º Isabel Maria Mendes de Almeida Mendes dos Santos - 14,50.
+«7.º [nome] - 14,50.
 
-10.º Maria Helena Vítor Santos Soares - 13,80.
+10.º [nome] - 13,80.
 
-14.º Lúcia Maria Carrier Ferreira - 13,10.
+14.º [nome] - 13,10.
 
-15.º Madalena do Amaral Ferreira Rodrigues - 13,10.
+15.º [nome] - 13,10.
 
-16.º Maria Ilusinda Santos - 13,10.
+16.º [nome] - 13,10.
 
-22.º Mécia Graça Campos - 12,55.»
+22.º [nome] - 12,55.»
 
 deve ler-se:
 
-«7.º Isabel Maria Mendes de Almeida Mendes dos Santos - 14,50 (a).
+«7.º [nome] - 14,50 (a).
 
-10.º Maria Helena Vítor Santos Soares - 13,80 (a).
+10.º [nome] - 13,80 (a).
 
-14.º Lúcia Maria Carrier Ferreira - 13,10 (a).
+14.º [nome] - 13,10 (a).
 
-15.º Madalena do Amaral Ferreira Rodrigues - 13,10 (a).
+15.º [nome] - 13,10 (a).
 
-16.º Maria Ilusinda Santos - 13,10 (a).
+16.º [nome] - 13,10 (a).
 
-22.º Mécia Graça Campos - 12,55 (a).
+22.º [nome] - 12,55 (a).
 
 (a) Candidato colocado em situação de mobilidade especial - artigo 54.º, n.º 1, alínea d), da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663).»
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2069701:por
 title: Portaria n.º 413/2008
 short_title: null
-summary: Promoção ao posto de ALF da ASPOF RHL-OFI 134727-G, Ilda Carina Pinheiro da Silva Pereira
+summary: Promoção ao posto de ALF da ASPOF RHL-OFI [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,12 +98,12 @@ Alferes:
 
 RHL-OFI
 
-ASPOF RHL-OFI 134727-G, Ilda Carina Pinheiro da Silva Pereira, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
 Conta a antiguidade e os efeitos administrativos desde 01DEZ07.
 
-Fica colocada na respectiva lista de antiguidade à direita da ALF RHL-OFI 134918-L, Elsa Maria Batalha Casal.
+Fica colocada na respectiva lista de antiguidade à direita da ALF RHL-OFI [número], [nome].
 
 É integrada no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-6 de Março de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal, Victor Manuel Lourenço Morato, TGEN/PILAV.
+6 de Março de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal, [nome], TGEN/PILAV.

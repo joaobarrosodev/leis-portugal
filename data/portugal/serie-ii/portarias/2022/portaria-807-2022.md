@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:203677904:por
 title: Portaria n.º 807/2022
 short_title: null
-summary: Concessão da Medalha Naval de «Vasco da Gama» ao 12100119, professor auxiliar Pedro Manuel Geada Borda de Água
+summary: Concessão da Medalha Naval de «Vasco da Gama» ao [número], professor auxiliar [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 O Despacho do Almirante Chefe do Estado-Maior da Armada n.º 26/12, de 19 de abril, aprovou o regulamento do prémio "Vasco da Gama", o qual se destina a galardoar anualmente, no âmbito da Escola Naval, o elemento do Corpo Docente que, no final de cada ano letivo, tenha desenvolvido, quer no âmbito das suas atividades académicas quer nas de investigação científica, um trabalho considerado como relevante e de elevado mérito.
 
-O júri, constituído nos termos do artigo 5.º do regulamento do prémio "Vasco da Gama", deliberou, na sua sessão de 14 de outubro de 2022, propor a atribuição do prémio "Vasco da Gama" ao 12100119 Professor Auxiliar Pedro Manuel Geada Borda de Água.
+O júri, constituído nos termos do artigo 5.º do regulamento do prémio "Vasco da Gama", deliberou, na sua sessão de 14 de outubro de 2022, propor a atribuição do prémio "Vasco da Gama" ao [número] Professor Auxiliar [nome].
 
 Assim, nos termos do artigo 3.º do [Decreto n.º 49 052](https://diariodarepublica.pt/dr/detalhe/decreto/49052-1969-200818), de 11 de junho de 1969, que estatui a Medalha "Vasco da Gama", e em conformidade com a decisão do júri da Escola Naval, o Almirante Chefe do Estado-Maior da Armada determina o seguinte:
 
 ###### Artigo único
 
-É concedida a Medalha Naval de "Vasco da Gama" ao 12100119 Professor Auxiliar Pedro Manuel Geada Borda de Água.
+É concedida a Medalha Naval de "Vasco da Gama" ao [número] Professor Auxiliar [nome].
 
 09-11-2022. - O Almirante Chefe do Estado-Maior da Armada, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

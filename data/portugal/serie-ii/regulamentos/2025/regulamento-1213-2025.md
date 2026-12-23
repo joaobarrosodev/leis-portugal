@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1258,6 +1260,6 @@ Compete à Mesa, com recurso para o Plenário, interpretar o presente Regimento 
 
 Aprovado por Unanimidade, em Sessão Ordinária, de dezassete de dezembro de dois mil e vinte e quatro.
 
-A Presidente da Mesa da Assembleia de Freguesia, Vera Alexandra Catarino. - O Primeiro-Secretário da Mesa da Assembleia de Freguesia, Joaquim Serrano Carola. - O Segundo-Secretário da Mesa da Assembleia de Freguesia, Vicente Gomes Simões.
+A Presidente da Mesa da Assembleia de Freguesia, [nome]. - O Primeiro-Secretário da Mesa da Assembleia de Freguesia, [nome]. - O Segundo-Secretário da Mesa da Assembleia de Freguesia, [nome].
 
 319711653

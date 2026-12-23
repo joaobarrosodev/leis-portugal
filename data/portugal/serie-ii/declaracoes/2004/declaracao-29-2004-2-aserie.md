@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -80,8 +82,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2233025:por
-  label: Confirmado o estatuto de utilidade pública da Fundação Victor e Graça Carmona e Costa, pelo DESP.6400/2013.17.05.2013.MPAP-PCM,
-    DR.IIS [95] de 17.05.2013
+  label: Confirmado o estatuto de utilidade pública da Fundação [nome], pelo DESP.6400/2013.17.05.2013.MPAP-PCM, DR.IIS [95]
+    de 17.05.2013
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/6400-2013-2233025
   date: '2013-05-17'
 - type: cites
@@ -114,7 +116,7 @@ Associação Cultural e Social da Marteleira, com sede em Marteleira, Lourinhã;
 
 Associação Musical União Filarmónica Maiorquense, com sede em Maiorca, Figueira da Foz;
 
-Centro Cultural e Recreativo de São Martinho, com sede em Cruz da Agra, Castelo de Paiva;
+Centro Cultural e Recreativo de São Martinho, com sede em [nome], Castelo de Paiva;
 
 Centro Shotokai de Queluz, com sede em Monte Abraão, Sintra;
 
@@ -126,7 +128,7 @@ Coral Fides - Orfeão de Valbom, com sede em Valbom, Gondomar;
 
 Dínamo Clube Estação, com sede em São José, Viseu;
 
-Fundação Vítor e Graça Carmona e Costa, com sede em Lisboa;
+Fundação [nome], com sede em Lisboa;
 
 Sociedade Recreativa Progresso Olhanense, com sede em Olhão.
 

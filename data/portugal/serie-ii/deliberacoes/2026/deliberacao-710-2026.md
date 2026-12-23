@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1138713406:por
 title: Deliberação n.º 710/2026
 short_title: null
-summary: Delegação de competências do conselho diretivo no licenciado Luís Miguel Silva Ribeiro, vogal do conselho diretivo,
-  no âmbito dos respetivos pelouros.
+summary: Delegação de competências do conselho diretivo no licenciado [nome], vogal do conselho diretivo, no âmbito dos respetivos
+  pelouros.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,9 +115,9 @@ Ao abrigo do disposto no artigo 44.º do Código do Procedimento Administrativo,
 
 1.1 - Revogar os pontos 4.3, 5.2, 5.3, 6.4 e 6.5, por força da [Deliberação n.º 30/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/30-2026-1001264307), de 15 de junho;
 
-1.2 - Alargar a delegação de competências dos pontos 1., 2. e 3. da deliberação n.º 28/CD/2026, de 5 de junho, delegando estas competências também no licenciado Luís Miguel Silva Ribeiro, vogal do Conselho Diretivo, no âmbito dos respetivos pelouros.
+1.2 - Alargar a delegação de competências dos pontos 1., 2. e 3. da deliberação n.º 28/CD/2026, de 5 de junho, delegando estas competências também no licenciado [nome], vogal do Conselho Diretivo, no âmbito dos respetivos pelouros.
 
-2 - Delegar no vogal do Conselho Diretivo, licenciado Luís Miguel Silva Ribeiro, os poderes necessários para:
+2 - Delegar no vogal do Conselho Diretivo, licenciado [nome], os poderes necessários para:
 
 2.1 - No âmbito do departamento de gestão financeira (DGF), decidir e gerir todos os processos e assuntos que se situem na respetiva área de intervenção, de acordo com o disposto no artigo 6.º dos Estatutos do IGFSS, I. P., superintender, coordenar e dirigir a atividade do serviço, praticando todos os atos e emitindo as orientações e instruções que tiver por adequadas à sua prossecução, designadamente, para:
 

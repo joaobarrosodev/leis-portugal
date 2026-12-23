@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Portaria n.º 889/2003 (2.ª série)
 
-Portaria n.º 889/2003 (2.ª série). - Pela [Portaria n.º 411/76](https://diariodarepublica.pt/dr/detalhe/portaria/411-1976-430439), de 10 de Julho, foi expropriado a Francisco Manuel Pina o prédio rústico denominado "Tapadas", inscrito sob o artigo matricial n.º 1, Secção G, da freguesia e concelho de Alter do Chão, com a área de 125,5000ha.
+Portaria n.º 889/2003 (2.ª série). - Pela [Portaria n.º 411/76](https://diariodarepublica.pt/dr/detalhe/portaria/411-1976-430439), de 10 de Julho, foi expropriado a [nome] o prédio rústico denominado "Tapadas", inscrito sob o artigo matricial n.º 1, Secção G, da freguesia e concelho de Alter do Chão, com a área de 125,5000ha.
 
-Na sequência do pedido de reversão da área de 34,5250ha do citado prédio, apresentado por Helena da Graça Pina, na qualidade de legítima herdeira do sujeito passivo da expropriação, ao abrigo do n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no qual ficou provada a posse da área objecto do pedido.
+Na sequência do pedido de reversão da área de 34,5250ha do citado prédio, apresentado por [nome], na qualidade de legítima herdeira do sujeito passivo da expropriação, ao abrigo do n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no qual ficou provada a posse da área objecto do pedido.
 
 Neste termos, manda o Governo, pelo Primeiro-Ministro e pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, e ao abrigo do n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, reverter a área de 34,5250ha do prédio rústico denominado "Tapadas", inscrito sob o artigo matricial n.º 1, Secção G, da freguesia e concelho de Alter do Chão, determinando para o efeito a derrogação da [Portaria n.º 411/76](https://diariodarepublica.pt/dr/detalhe/portaria/411-1976-430439), de 10 de Julho, na parte em que a expropria.
 

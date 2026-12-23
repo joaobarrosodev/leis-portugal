@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,45 +105,45 @@ Nos termos das disposições da alínea f) do n.º 1 do artigo 5.º do [Decreto-
 
 Na parte dispositiva, relativa à atribuição da Medalha da Defesa Nacional de 2.ª Classe, onde se lê:
 
-«Tenente-Coronel ENGAER Carlos Alberto Lopes Ramos Batalha.
+«Tenente-Coronel ENGAER [nome].
 
-Tenente-Coronel ADMAER Ricardo Rogado Salvador Pinheiro Veloso.
+Tenente-Coronel ADMAER [nome].
 
-Tenente-Coronel ENGEL António Pedro Ribeiro Boaventura e Silva.
+Tenente-Coronel ENGEL [nome].
 
-Tenente-Coronel PILAV Paulo Jorge Pereira Martins.
+Tenente-Coronel PILAV [nome].
 
-Tenente-Coronel ENGAER Diogo Xufre de Sousa Duarte.
+Tenente-Coronel ENGAER [nome].
 
-Tenente-Coronel ENGEL Nuno Miguel Rodrigues de Freitas.
+Tenente-Coronel ENGEL [nome].
 
-Major PILAV Miguel Ângelo Paulo Pousa.
+Major PILAV [nome].
 
-Major ENGEL Francisco Miguel Rodrigues Machado.
+Major ENGEL [nome].
 
-Major ENGEL Renato Isaías Aponte Vieira.»
+Major ENGEL [nome].»
 
 deve ler-se:
 
-«Tenente-Coronel ENGAER Carlos Alberto Lopes Ramos Batalha.
+«Tenente-Coronel ENGAER [nome].
 
-Tenente-Coronel ADMAER Ricardo Rogado Salvador Pinheiro Veloso.
+Tenente-Coronel ADMAER [nome].
 
-Tenente-Coronel ENGEL António Pedro Ribeiro Boaventura e Silva.
+Tenente-Coronel ENGEL [nome].
 
-Tenente-Coronel ENGAER Bruno Miguel Tavares Carreiro.
+Tenente-Coronel ENGAER [nome].
 
-Tenente-Coronel PILAV Paulo Jorge Pereira Martins.
+Tenente-Coronel PILAV [nome].
 
-Tenente-Coronel ENGAER Diogo Xufre de Sousa Duarte.
+Tenente-Coronel ENGAER [nome].
 
-Tenente-Coronel ENGEL Nuno Miguel Rodrigues de Freitas.
+Tenente-Coronel ENGEL [nome].
 
-Major PILAV Miguel Ângelo Paulo Pousa.
+Major PILAV [nome].
 
-Major ENGEL Francisco Miguel Rodrigues Machado.
+Major ENGEL [nome].
 
-Major ENGEL Renato Isaías Aponte Vieira.»
+Major ENGEL [nome].»
 
 20 de fevereiro de 2024. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

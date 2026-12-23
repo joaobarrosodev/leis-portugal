@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,19 +93,19 @@ Para os devidos efeitos torna-se público que de harmonia com o meu despacho de 
 
 Assim, onde se lê:
 
-«Presidente do Júri: Chefe de Divisão de Planeamento, Arqt.ª Cláudia Cristina Santos Lopes Pereira de Carvalho.
+«Presidente do Júri: Chefe de Divisão de Planeamento, Arqt.ª [nome].
 
-Vogais efectivos: Chefe de Divisão Administrativa e Financeira, Dr.ª Patrícia Isabel Gil dos Santos Lourenço que substituirá o presidente do júri nas suas faltas ou impedimentos e o Chefe de Divisão de Obras Particulares, Arqt. Paulo Augusto Cabrita de Oliveira.
+Vogais efectivos: Chefe de Divisão Administrativa e Financeira, Dr.ª [nome] que substituirá o presidente do júri nas suas faltas ou impedimentos e o Chefe de Divisão de Obras Particulares, Arqt. [nome].
 
-Vogais suplentes: Chefe de Divisão de Obras Municipais, Eng.ª Leonida Gomes Rodrigues Valente Campos Carvalho e o Técnico Superior - Arquitectura, Arqt. José Miguel da Silva Moreira.»
+Vogais suplentes: Chefe de Divisão de Obras Municipais, Eng.ª [nome] e o Técnico Superior - Arquitectura, Arqt. [nome].»
 
 deve ler-se:
 
-«Presidente do júri: chefe de divisão de Planeamento, arquitecta Cláudia Cristina Santos Lopes Pereira de Carvalho.
+«Presidente do júri: chefe de divisão de Planeamento, arquitecta [nome].
 
-Vogais efectivos: chefe de divisão Administrativa e Financeira, Dr.ª Patrícia Isabel Gil dos Santos Lourenço, que substituirá o presidente do júri nas suas faltas ou impedimentos, e o técnico superior (jurista), do Município de Lagos, Dr. Paulo Jorge Teófilo Candeias.
+Vogais efectivos: chefe de divisão Administrativa e Financeira, Dr.ª [nome], que substituirá o presidente do júri nas suas faltas ou impedimentos, e o técnico superior (jurista), do Município de Lagos, Dr. [nome].
 
-Vogais suplentes: chefe de divisão de Obras Particulares, arquitecto Paulo Augusto Cabrita de Oliveira, e a chefe de divisão de Obras Municipais, engenheira Leonida Gomes Rodrigues Valente Campos Carvalho.»
+Vogais suplentes: chefe de divisão de Obras Particulares, arquitecto [nome], e a chefe de divisão de Obras Municipais, engenheira [nome].»
 
 20 de Julho de 2010. - O Presidente da Câmara, Adelino Augusto da Rocha Soares.
 

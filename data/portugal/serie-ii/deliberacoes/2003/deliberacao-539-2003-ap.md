@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 539/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 27 de Novembro de 2002:
 
-Maria Alice Ribeiro Cardoso, auxiliar de acção médica principal, do quadro do Hospital de D. Estefânia - transita para categoria de assistente administrativo, ao abrigo do n.º 2 do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, escalão 6, índice 245, mantendo o valor indiciário de auxiliar de acção médica principal, do quadro do mesmo Hospital. A presente reclassificação produz efeitos a 28 de Novembro de 2002.
+[nome], auxiliar de acção médica principal, do quadro do Hospital de D. Estefânia - transita para categoria de assistente administrativo, ao abrigo do n.º 2 do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, escalão 6, índice 245, mantendo o valor indiciário de auxiliar de acção médica principal, do quadro do mesmo Hospital. A presente reclassificação produz efeitos a 28 de Novembro de 2002.
 
 15 de Abril de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

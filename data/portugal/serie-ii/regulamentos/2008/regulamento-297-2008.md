@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -149,4 +151,4 @@ No Prazo de 5 dias úteis, contando da data da publicação dos resultados, os c
 
 Aos casos omissos neste regulamento, aplicam-se, com as necessárias adaptações, as disposições gerais contidas nos regulamentos do Instituto Superior Politécnico Internacional.
 
-27 de Maio de 2008. - O Assessor do Conselho de Administração, Gonçalo Jorge Marques Justino.
+27 de Maio de 2008. - O Assessor do Conselho de Administração, [nome].

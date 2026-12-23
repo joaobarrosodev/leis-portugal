@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 1283/2005. - Por despachos do director da Faculdade, proferid
 
 De 8 de Setembro de 2005:
 
-Doutor Carlos Jorge Cabral Vaz, professor auxiliar - concedida equiparação a bolseiro fora do País no período de 22 a 29 de Setembro de 2005.
+Doutor [nome], professor auxiliar - concedida equiparação a bolseiro fora do País no período de 22 a 29 de Setembro de 2005.
 
-Doutora Helena Maria Pereira Faria Jardim, professora auxiliar - concedida equiparação a bolseiro no País no período de 13 a 15 de Outubro de 2005.
+Doutora [nome], professora auxiliar - concedida equiparação a bolseiro no País no período de 13 a 15 de Outubro de 2005.
 
 De 9 de Setembro de 2005:
 
-Doutora Maria Hercília Ferreira Guimarães Pereira Areias, professora associada com agregação - concedida equiparação a bolseiro fora do País no período de 12 a 14 de Outubro de 2005.
+Doutora [nome], professora associada com agregação - concedida equiparação a bolseiro fora do País no período de 12 a 14 de Outubro de 2005.
 
 12 de Setembro de 2005. - Pelo Director, (Assinatura ilegível.)

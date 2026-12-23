@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,19 +148,19 @@ h) Curriculum vitae detalhado e quaisquer outros documentos que facilitem a form
 
 8 - A constituição do júri é a seguinte:
 
-Presidente - António José dos Santos Neto, professor associado.
+Presidente - [nome], professor associado.
 
 Vogais efectivos:
 
-Luís Marques Barbosa, professor associado.
+[nome], professor associado.
 
-José Carlos Bravo Nico, professor auxiliar.
+[nome], professor auxiliar.
 
 Vogais suplentes:
 
-Maria da Assunção Folque, assistente.
+[nome], assistente.
 
-Américo Alberto dos Santos Peça, assistente convidado.
+[nome], assistente convidado.
 
 9 - As listas dos candidatos admitidos e de classificação final serão afixadas nos seguintes locais:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,17 +94,17 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida mencionados, que concluíram o curso de Licenciatura em Ciências Militares Aeronáuticas da especialidade de Médicos em 27 de Julho de 2007, tenham o posto e ingressem no quadro que lhes vai indicado, desde 28 de Julho de 2007, nos termos do n.º 1 e 2 do artigo 213º e do n.º 1 do artigo 249º, ambos do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto.
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
 ALF GRAD em TEN, o:
 
-TEN TPAA 128157-H João Filipe Gomes da Silva Tavares DS
+TEN TPAA [número] [nome]
 
 ALF, os:
 
-ALFG MED 130413-F Rodolfo de Sousa Ramos Coutinho DS
+[nome] [número] [nome]
 
-ALFG MED 130810-G Marcos Tiago Lopes Cabral DS
+[nome] [número] [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2006.
 

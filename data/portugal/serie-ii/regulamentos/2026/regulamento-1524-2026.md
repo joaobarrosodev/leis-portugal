@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 Regulamento do Programa de Doutoramento em Cancro (Programa Internacional)
 
-Sob proposta da Faculdade de Medicina e Ciências Biomédicas da Universidade do Algarve (FMCB/UAlg) e do Instituto de Tecnologia Química e Biológica António Xavier da Universidade NOVA de Lisboa (ITQB/NOVA), ao abrigo do artigo 61.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, que aprova o Regime Jurídico das Instituições de Ensino Superior, na sua atual redação (RJIES) e do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado e republicado, com a redação conferida pelo [Decreto-Lei n.º 27/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2021-161518656), de 16 de abril (Regime Jurídico dos Graus e Diplomas do Ensino Superior), ainda nos termos do n.º 3 do Despacho n.º 22/DIR/2010, na sequência de decisão favorável à acreditação prévia, por parte da Agência de Avaliação e Acreditação do Ensino Superior, de 11 de janeiro de 2024, e do registo da Direção-Geral do Ensino Superior, com o n.º R/A-Cr 45/2024, de 23 de fevereiro de 2024, foi criado o Doutoramento em Cancro (Programa Internacional).
+Sob proposta da Faculdade de Medicina e Ciências Biomédicas da Universidade do Algarve (FMCB/UAlg) e do Instituto de Tecnologia Química e Biológica [nome] NOVA de Lisboa (ITQB/NOVA), ao abrigo do artigo 61.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, que aprova o Regime Jurídico das Instituições de Ensino Superior, na sua atual redação (RJIES) e do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado e republicado, com a redação conferida pelo [Decreto-Lei n.º 27/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2021-161518656), de 16 de abril (Regime Jurídico dos Graus e Diplomas do Ensino Superior), ainda nos termos do n.º 3 do Despacho n.º 22/DIR/2010, na sequência de decisão favorável à acreditação prévia, por parte da Agência de Avaliação e Acreditação do Ensino Superior, de 11 de janeiro de 2024, e do registo da Direção-Geral do Ensino Superior, com o n.º R/A-Cr 45/2024, de 23 de fevereiro de 2024, foi criado o Doutoramento em Cancro (Programa Internacional).
 
 Este ciclo de estudos, que conta com a participação da Fundação Champalimaud, pretende ser uma referência internacional em cancro nas suas dimensões de investigação fundamental, clínica e experimentação médica, através da promoção de projetos interdisciplinares reforçando a colaboração básica e clínica que melhorem a prática médica e o tratamento do cancro.
 
@@ -268,7 +270,7 @@ b) Em caso de empate.
 
 ###### Artigo 15.º — Afiliação
 
-Os doutorandos devem mencionar, em todos os trabalhos escritos e apresentações orais realizados no âmbito do Programa de Doutoramento, a afiliação à Faculdade de Medicina e Ciências Biomédicas da Universidade do Algarve, ao Instituto de Tecnologia Química e Biológica António Xavier da Universidade NOVA de Lisboa e à Fundação Champalimaud.
+Os doutorandos devem mencionar, em todos os trabalhos escritos e apresentações orais realizados no âmbito do Programa de Doutoramento, a afiliação à Faculdade de Medicina e Ciências Biomédicas da Universidade do Algarve, ao Instituto de Tecnologia Química e Biológica [nome] NOVA de Lisboa e à Fundação Champalimaud.
 
 ###### Artigo 16.º — Acompanhamento pelos órgãos pedagógico e científico
 

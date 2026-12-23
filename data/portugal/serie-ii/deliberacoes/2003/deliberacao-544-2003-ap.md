@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 544/2003 - AP. - Por deliberação do conselho de administração de 19 de Março de 2003:
 
-Maria do Céu Ribeiro Lamas - nomeada provisoriamente, precedendo concurso, técnica de diagnóstico e terapêutica principal, área de análises clínicas e saúde pública, do quadro de pessoal do Hospital de Magalhães Lemos, com a remuneração mensal correspondente ao 1.º escalão, índice 155. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada provisoriamente, precedendo concurso, técnica de diagnóstico e terapêutica principal, área de análises clínicas e saúde pública, do quadro de pessoal do Hospital de Magalhães Lemos, com a remuneração mensal correspondente ao 1.º escalão, índice 155. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Março de 2003. - O Administrador-Delegado, Nuno Valença Ferreira.

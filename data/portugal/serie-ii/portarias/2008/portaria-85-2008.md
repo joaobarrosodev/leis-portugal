@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2712176:por
 title: Portaria n.º 85/2008
 short_title: null
-summary: Promoção ao posto de Tcor do Maj Pil 049553-A Jorge Manuel Pinheiro Amorim
+summary: Promoção ao posto de [nome] [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de Oficiais PIL
 
 Tenente-coronel:
 
-MAJ PIL Q 049553-A Jorge Manuel Pinheiro Amorim BA6
+MAJ PIL Q [número] [nome] BA6
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR PIL 048197-B Carlos Manuel de Almeida, verificada em 31DEZ07
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR PIL [número] [nome], verificada em 31DEZ07
 
 Conta a antiguidade e os efeitos administrativos desde 31DEZ07
 

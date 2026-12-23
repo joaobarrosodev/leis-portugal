@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Neste momento e pelos motivos adiante referidos no n.º 1 da presente resoluçã
 
 Assim, ao abrigo do disposto no artigo 7.º dos estatutos do Instituto Nacional da Propriedade Industrial, aprovados pelo [Decreto-Lei n.º 400/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/400-1998-191557), de 17 de Dezembro, alterado pelo [Decreto-Lei n.º 520/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/520-1999-632392), de 10 de Dezembro, em conformidade com o estatuído no n.º 1 do artigo 6.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros, sob proposta do Ministro da Economia, resolve:
 
-1 - Exonerar do cargo de presidente do conselho de administração do Instituto Nacional da Propriedade Industrial o engenheiro José Mota Maia, com fundamento em mera conveniência de serviço, em função de uma necessária alteração do perfil do referido conselho de administração, justificada por uma reorientação política da intervenção do Instituto Nacional da Propriedade Industrial.
+1 - Exonerar do cargo de presidente do conselho de administração do Instituto Nacional da Propriedade Industrial o engenheiro [nome], com fundamento em mera conveniência de serviço, em função de uma necessária alteração do perfil do referido conselho de administração, justificada por uma reorientação política da intervenção do Instituto Nacional da Propriedade Industrial.
 
 2 - A presente resolução produz efeitos a partir de 30 de Novembro de 2000.
 

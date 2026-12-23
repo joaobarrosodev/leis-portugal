@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 396/2023
 
-Considerando o disposto nos artigos 44.º a 50.º do Código de Procedimento Administrativo, nos artigos 21.º, n.os 1, 2 e 6, e 38.º, n.os 2 e 3, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, no artigo 5.º da [Decreto-Lei n.º 175/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2012-179064), de 2 de agosto, na sua atual redação, bem como a necessidade de redistribuição dos pelouros decorrente da cessação de funções do Vogal do Conselho Diretivo, licenciado Henrique Pinto Ferreira, o Conselho Diretivo do IHRU, I. P., delibera:
+Considerando o disposto nos artigos 44.º a 50.º do Código de Procedimento Administrativo, nos artigos 21.º, n.os 1, 2 e 6, e 38.º, n.os 2 e 3, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, no artigo 5.º da [Decreto-Lei n.º 175/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2012-179064), de 2 de agosto, na sua atual redação, bem como a necessidade de redistribuição dos pelouros decorrente da cessação de funções do Vogal do Conselho Diretivo, licenciado [nome], o Conselho Diretivo do IHRU, I. P., delibera:
 
 1 - Alterar a delegação de competências do Conselho Diretivo do IHRU, I. P., constante da [Deliberação n.º 1264/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/1264-2022-203677932), publicada no Diário da República, 2.ª série, n.º 224, de 21 de novembro de 2022, nos seguintes termos:
 
@@ -118,7 +120,7 @@ h) Gabinete de Auditoria Interna (GAI).
 
 1.2 - (Revogado.)
 
-1.3 - Vogal do Conselho Diretivo, licenciado Fernando dos Santos Almeida:
+1.3 - Vogal do Conselho Diretivo, licenciado [nome]:
 
 a) [...];
 
@@ -170,7 +172,7 @@ d) [...];
 
 2 - As competências delegadas pela presente deliberação podem ser subdelegadas nos dirigentes das unidades orgânicas competentes em função da matéria, com possibilidade de subdelegação.
 
-3 - A alteração operada pela presente deliberação não afeta a continuidade do exercício das competências relativas aos pelouros atribuídos pela [Deliberação n.º 1264/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/1264-2022-203677932) à Presidente do Conselho Diretivo, licenciada Isabel Maria Martins Dias, e ao Vogal do Conselho Diretivo, licenciado Fernando dos Santos Almeida.
+3 - A alteração operada pela presente deliberação não afeta a continuidade do exercício das competências relativas aos pelouros atribuídos pela [Deliberação n.º 1264/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/1264-2022-203677932) à Presidente do Conselho Diretivo, licenciada Isabel Maria Martins Dias, e ao Vogal do Conselho Diretivo, licenciado [nome].
 
 4 - A presente deliberação produz efeitos desde o dia 27 de março de 2023, sendo ratificados todos os atos praticados desde essa data pelos referidos membros do Conselho Diretivo no âmbito da gestão das unidades orgânicas a que se referem as alíneas g) e h) do n.º 1.1 e as alíneas d) e e) do n.º 1.3 da presente deliberação.
 

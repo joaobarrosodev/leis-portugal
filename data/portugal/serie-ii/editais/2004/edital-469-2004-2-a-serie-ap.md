@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,7 +141,7 @@ validation:
 
 # Edital n.º 469/2004 (2.ª série) - AP
 
-Edital n.º 469/2004 (2.ª série) - AP. - Pedro Luís Filipe, director do Departamento de Administração Geral e Finanças, no uso dos poderes que me foram delegados pela presidente da Câmara Municipal de Almada, através do seu despacho n.º 165/2002, de 26 de Março do referido ano:
+Edital n.º 469/2004 (2.ª série) - AP. - [nome], director do Departamento de Administração Geral e Finanças, no uso dos poderes que me foram delegados pela presidente da Câmara Municipal de Almada, através do seu despacho n.º 165/2002, de 26 de Março do referido ano:
 
 Faço público que a Câmara Municipal de Almada, através da sua reunião realizada em 2 de Junho corrente, aprovou a proposta sobre o projecto de Regulamento de Licenciamento de Actividades Diversas, bem como a sua submissão a apreciação pública.
 

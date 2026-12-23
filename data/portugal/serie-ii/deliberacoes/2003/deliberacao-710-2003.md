@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 710/2003. - Por deliberação de 19 de Março de 2003 do conselho de administração do Hospital Pedro Hispano, S. A.:
 
-Luís Alberto Lima Pinheiro Torres, assistente graduado de ginecologia/obstetrícia - nomeado director do serviço de ginecologia/obstetrícia. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduado de ginecologia/obstetrícia - nomeado director do serviço de ginecologia/obstetrícia. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 28 de Abril de 2003. - A Administradora, Cristina Fiúza Branco.

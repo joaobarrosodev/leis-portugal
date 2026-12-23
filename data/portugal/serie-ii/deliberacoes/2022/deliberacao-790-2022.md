@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:186085884:por
 title: Deliberação n.º 790/2022
 short_title: null
-summary: Renovação da comissão de serviço da licenciada Maria Manuela Sousa Nascimento no cargo de diretora regional de Mobilidade
-  e Transportes do Algarve
+summary: Renovação da comissão de serviço da licenciada [nome] no cargo de diretora regional de Mobilidade e Transportes do
+  Algarve
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 790/2022
 
-A licenciada Maria Manuela Sousa Nascimento foi designada em comissão de serviço Diretora Regional de Mobilidade e Transportes do Algarve, correspondente ao cargo de direção intermédia de 1.º grau conforme n.º 1 do artigo 2.º da Portaria n.º 209/2015, de 16 de julho, que aprovou em anexo os Estatutos do Instituto da Mobilidade e dos Transportes, I. P, com efeitos a 1 de julho de 2019, por deliberação n.º 869/2019 de 19 de junho de 2019, publicada no Diário da República, n.º 155/2019, 2.ª série, de 14.08.2019.
+A licenciada [nome] foi designada em comissão de serviço Diretora Regional de Mobilidade e Transportes do Algarve, correspondente ao cargo de direção intermédia de 1.º grau conforme n.º 1 do artigo 2.º da Portaria n.º 209/2015, de 16 de julho, que aprovou em anexo os Estatutos do Instituto da Mobilidade e dos Transportes, I. P, com efeitos a 1 de julho de 2019, por deliberação n.º 869/2019 de 19 de junho de 2019, publicada no Diário da República, n.º 155/2019, 2.ª série, de 14.08.2019.
 
 Considerando que, nos termos do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo como referência o processo de avaliação do dirigente cessante, assim como de relatório de demonstração das atividades prosseguidas e dos resultados obtidos;
 

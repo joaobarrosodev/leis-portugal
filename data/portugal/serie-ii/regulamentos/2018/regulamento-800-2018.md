@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -200,7 +202,7 @@ e) Solicitar o apoio, monitorização e intervenção da UED, sempre que conside
 
 3 - O docente de cada unidade curricular para além das demais funções previstas, nomeadamente, no presente regulamento e nos regulamentos académicos do Instituto Politécnico de Leiria, deve:
 
-a) Planear e preparar a sua unidade curricular, com o apoio do Designer Instrucional da UED, de acordo com o calendário definido para a preparação do curso;
+a) Planear e preparar a sua unidade curricular, com o apoio do [nome], de acordo com o calendário definido para a preparação do curso;
 
 b) Disponibilizar na plataforma de eLearning, no início de cada semestre, as atividades e recursos educativos de acordo com o previsto no roteiro de aprendizagem;
 

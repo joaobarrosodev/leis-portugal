@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,6 +108,6 @@ O não cumprimento destas obrigações por parte dos titulares determinaria, nos
 
 Ponderando os riscos para a saúde pública decorrentes da aplicação de uma medida administrativa baseada na necessidade de precaver uma plausibilidade de percepção de risco face aos efeitos expectáveis, considerando ainda o princípio da proporcionalidade, o conselho de administração do INFARMED, em 1 de Março de 2001, nos termos da competência que lhe foi atribuída pela alínea h) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, deliberou conceder aos titulares de AIM que não tenham completado o processo relativo ao cumprimento integral da Directiva n.º 1999/82/CE, da Comissão, de 8 de Setembro, a qual foi transposta para a ordem jurídica nacional através do [Decreto-Lei n.º 161/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2000-314417), de 27 de Julho, o prazo adicional, não prorrogável, de 15 dias (até 16 de Março, inclusive) para instrução do processo, findo o qual se procederia à suspensão/revogação das AIM referidas. Excepcionavam-se os casos em que, por razão de saúde pública grave, relacionada com a necessidade definida por critérios clínicos e inexistência de substituto para o medicamento em causa, se considerasse não suspender/revogar a AIM.
 
-Tendo em conta o acima referido, e nos termos da alínea a) do n.º 15 e da alínea e) do n.º 1 do artigo 11.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Prontobário Esófago, suspensão oral de 1128mg/ml (registo n.º 2084093), cujo titular é a Laboratórios Farmacêuticos Rovi, S. A.
+Tendo em conta o acima referido, e nos termos da alínea a) do n.º 15 e da alínea e) do n.º 1 do artigo 11.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], suspensão oral de 1128mg/ml (registo n.º 2084093), cujo titular é a Laboratórios Farmacêuticos Rovi, S. A.
 
 25 de Setembro de 2001. - Pelo Conselho de Administração: Miguel Andrade, presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,29 +93,29 @@ Em cumprimento do disposto no artigo 4.º conjugado com o artigo 45.º e seguint
 
 Técnico Superior - Auditoria, aberto pelo Aviso n.º 23945/2022, publicado do Diário da República, 2.ª série n.º 244, de 21 de dezembro:
 
-Marisa Calado Pereira com 16,10 valores.
+[nome] com 16,10 valores.
 
 Técnico Superior, aberto pelo Aviso n.º 12699/2023 publicado pelo Diário da República, 2.ª série, n.º 127 de 03 de julho:
 
 Médico Veterinário:
 
-Helena Madeira Guerreiro com 18,15 valores.
+[nome] com 18,15 valores.
 
 Enfermagem:
 
-João David Costa Martins com 19,15 valores.
+[nome] com 19,15 valores.
 
 Assistente Operacional - Serviços Gerais, aberto pelos Aviso n.º 12699/2023 publicado no Diário da República 2.ª série, n.º 127 de 03 de julho;
 
-Bruno Miguel Carreira Martins com 18,33 valores,
+[nome] com 18,33 valores,
 
-Carla Cristina da Cruz Raposo com 16,66 valores,
+[nome] com 16,66 valores,
 
-Vítor Manuel Conceição Graça com 16,00 valores,
+[nome] com 16,00 valores,
 
-João Miguel Nogueira Dourado dos Santos com 16,00 valores,
+[nome] com 16,00 valores,
 
-Lúcio Bruno Correia Simões com 13,00 valores.
+[nome] com 13,00 valores.
 
 5 de julho de 2024. - O Presidente da Câmara, Carlos Edgar Rodrigues Sá Albino.
 

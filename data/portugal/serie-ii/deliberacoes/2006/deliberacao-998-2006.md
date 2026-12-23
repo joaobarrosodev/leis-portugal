@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 A firma Bexal Produtos Farmacêuticos, S. A., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Oxibutinina Bexal, Comprimido a 2,5 mg, concedida em 25 de Junho de 2004, consubstanciada na autorização com os registos n.os 5030788, 5030887, 5030986, 5031083, 5031182 e 5031281; e
+[nome], Comprimido a 2,5 mg, concedida em 25 de Junho de 2004, consubstanciada na autorização com os registos n.os [número], 5030887, 5030986, 5031083, 5031182 e [número]; e
 
-Oxibutinina Bexal comprimido a 5 mg, concedida em 25 de Junho de 2004, consubstanciada na autorização com os registos n.os 5030184, 5030283, 5030382, 5030481, 5030580 e 5030689;
+[nome] comprimido a 5 mg, concedida em 25 de Junho de 2004, consubstanciada na autorização com os registos n.os [número], [número]83, 5030382, 5030481, 5030580 e 5030689;
 
 requereu ao INFARMED a revogação dos mesmos, conforme ofício de 16 de Março de 2006.
 

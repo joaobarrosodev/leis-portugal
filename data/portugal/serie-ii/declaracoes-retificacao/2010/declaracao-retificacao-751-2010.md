@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 751/2010
 
-Em aditamento ao aviso (extracto) n.º 4672/2010, onde se lê «Ana Cristina Boeiro Domingos» deve ler-se «Ana Cristina Boieiro Domingos».
+Em aditamento ao aviso (extracto) n.º 4672/2010, onde se lê «[nome]» deve ler-se «[nome]».
 
 13 de Abril de 2010. - O Presidente do Conselho Executivo, José Alberto de Queirós Ramos.
 

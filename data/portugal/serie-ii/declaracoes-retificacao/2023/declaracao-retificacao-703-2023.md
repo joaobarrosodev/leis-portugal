@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,15 +102,15 @@ Onde se lê:
 | Posto | Número<br>de matrícula | Nome |  |
 | --- | --- | --- | --- |
 |  |  |  |  |
-| Segundo-sargento... | 2120280 | Fábio André Tereso Salvador. |  |
-| Guarda-Principal... | 2100914 | Filipe Alexandre Girão Lopes Vieira. |  |
-| Guarda-Principal... | 2120753 | Ricardo Miguel Ramirez Salvador. |  |
-| Guarda-Principal... | 2120774 | André Filipe Mocho Rocha. |  |
-| Guarda-Principal... | 2120779 | Hugo José Roques Marono. |  |
-| Guarda-Principal... | 2120815 | Joaquim Miguel Nobre da Rosa. |  |
-| Guarda-Principal... | 2120940 | Nuno Miguel Salsinha dos Reis. |  |
-| Guarda-Principal... | 2120977 | André Filipe Simões Serrador. |  |
-| Guarda... | 2120930 | Diogo Manuel Saramago do Rosário Carrajana Cartaxo. | » |
+| Segundo-sargento... | [número] | [nome] |  |
+| Guarda-Principal... | [número] | [nome] |  |
+| Guarda-Principal... | [número] | [nome] |  |
+| Guarda-Principal... | [número] | [nome] |  |
+| Guarda-Principal... | [número] | [nome] |  |
+| Guarda-Principal... | [número] | [nome] |  |
+| Guarda-Principal... | [número] | [nome] |  |
+| Guarda-Principal... | [número] | [nome] |  |
+| Guarda... | [número] | [nome] | » |
 
 deve ler-se:
 
@@ -117,13 +119,13 @@ deve ler-se:
 | Posto | Número<br>de matrícula | Nome |  |
 | --- | --- | --- | --- |
 |  |  |  |  |
-| Guarda-Principal... | 2120753 | Ricardo Miguel Ramirez Salvador. |  |
-| Guarda-Principal... | 2120774 | André Filipe Mocho Rocha. |  |
-| Guarda-Principal... | 2120779 | Hugo José Roques Marono. |  |
-| Guarda-Principal... | 2120815 | Joaquim Miguel Nobre da Rosa. |  |
-| Guarda-Principal... | 2120940 | Nuno Miguel Salsinha dos Reis. |  |
-| Guarda-Principal... | 2120977 | André Filipe Simões Serrador. |  |
-| Guarda... | 2120930 | Diogo Manuel Saramago do Rosário Carrajana Cartaxo. | » |
+| Guarda-Principal... | [número] | [nome] |  |
+| Guarda-Principal... | [número] | [nome] |  |
+| Guarda-Principal... | [número] | [nome] |  |
+| Guarda-Principal... | [número] | [nome] |  |
+| Guarda-Principal... | [número] | [nome] |  |
+| Guarda-Principal... | [número] | [nome] |  |
+| Guarda... | [número] | [nome] | » |
 
 4 de setembro de 2023. - O Diretor de Justiça e Disciplina, Manuel Augusto Silva Caldeira, Coronel.
 

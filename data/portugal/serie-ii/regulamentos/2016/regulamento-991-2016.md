@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -199,7 +201,7 @@ O estabelecimento de ensino será sempre responsável pelos alunos, até à hora
 
 ###### Artigo 8.º — Pagamento
 
-Os alunos que utilizem transporte, devem proceder ao pagamento do passe escolar até ao 5.º dia útil de cada mês nos seguintes locais: Balcão Único de Alvito e Junta de Freguesia de Vila Nova da Baronia.
+Os alunos que utilizem transporte, devem proceder ao pagamento do passe escolar até ao 5.º dia útil de cada mês nos seguintes locais: Balcão Único [nome] e Junta de Freguesia de Vila Nova da Baronia.
 
 ###### Artigo 9.º — Perda do Direito ao Transporte Escolar
 

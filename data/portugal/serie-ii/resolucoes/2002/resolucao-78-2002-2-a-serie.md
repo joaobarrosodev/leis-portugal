@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Assim:
 
 Nos termos das alíneas d) e e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o licenciado Eduardo Martinho Rosado Chalrito do cargo de vogal do conselho de gerência do Metropolitano de Lisboa, E. P.
+1 - Exonerar, a seu pedido, o licenciado [nome] do cargo de vogal do conselho de gerência do Metropolitano de Lisboa, E. P.
 
 2 - A presente resolução produz efeitos a partir de 1 de Outubro de 2002.
 

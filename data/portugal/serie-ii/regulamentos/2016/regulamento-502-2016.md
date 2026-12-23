@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ A PPLRA passará, assim, a ocupar uma área total de 262,6 ha, (Área 1 com 260,
 
 Para a definição do perímetro da PPLRA teve-se em linha de conta os fatores referidos no Anexo I do [Regulamento n.º 221/2011](https://diariodarepublica.pt/dr/detalhe/regulamento/221-2011-2234409): limites físicos materializados em construções, estradas, arruamentos e caminhos públicos, linha de caminho-de-ferro, socalcos de terrenos e alguns limites administrativos de freguesias, também coincidentes com caminhos.
 
-A Área 2 mantém-se com 2 ha e corresponde ao terreno onde funcionou a Estação de Tratamento de Águas de Oliveira de Azeméis, no lugar do Paço Velho, que pertencente à freguesia de Oliveira de Azeméis.
+A Área 2 mantém-se com 2 ha e corresponde ao terreno onde funcionou a Estação de Tratamento de [nome], no lugar do Paço Velho, que pertencente à freguesia de Oliveira de Azeméis.
 
 Para além da ampliação da Área 1 da PPLRA, pretende-se igualmente aproveitar esta oportunidade para se proceder à alteração do Regulamento no que concerne à identificação de competências, atendendo à alteração da estrutura orgânica municipal e à criação de uniões de freguesia entretanto operadas, bem como à necessidade de clarificação e aprofundamento do todo o seu conteúdo.
 
@@ -216,7 +218,7 @@ Artigo 5.º
 
 [...]
 
-1 - A gestão da PPLRA visa a realização dos fins enunciados no artigo anterior e é assegurada pelo Município de Oliveira de Azeméis, salvaguardadas as competências da APA - Agência Portuguesa do Ambiente - Setor Hidrográfico relativamente ao regime do Domínio Público Hídrico, da CCDRN relativamente à REN e da Comissão da Reserva Agrícola relativamente à RAN.
+1 - A gestão da PPLRA visa a realização dos fins enunciados no artigo anterior e é assegurada pelo Município de Oliveira de Azeméis, salvaguardadas as competências da APA - Agência Portuguesa do Ambiente - Setor Hidrográfico relativamente ao regime do Domínio Público Hídrico, da CCDRN relativamente à [nome] relativamente à RAN.
 
 2 - Sem prejuízo do disposto no número anterior, poderão vir a ser celebrados protocolos de cooperação com outras entidades públicas ou privadas, nomeadamente para trabalhos científicos e para a dinamização da Paisagem Protegida.
 
@@ -278,7 +280,7 @@ Artigo 9.º
 
 1 - O Conselho Consultivo é, como o próprio nome indica, um órgão de natureza consultiva e integra, para além do Presidente da Comissão Diretiva:
 
-a) Um representante da Junta da União das Freguesias de Oliveira de Azeméis, Santiago de Riba-Ul, Ul, Macinhata da Seixa e Madaíl;
+a) Um representante da Junta da União das Freguesias de Oliveira de Azeméis, Santiago de Riba-Ul, Ul, [nome];
 
 b) Um representante da Junta da União das Freguesias de Pinheiro da Bemposta, Travanca e Palmaz;
 
@@ -312,7 +314,7 @@ d) Apreciar os Relatórios Científicos e Culturais a que se refere a alínea c)
 
 e) Apreciar e dar parecer sobre qualquer assunto que os seus membros considerem relevante para a Paisagem Protegida;
 
-f) Apresentar sugestões/propostas para ações a incluir nos PPGI do NCACN da EMPGUA.
+f) Apresentar sugestões/propostas para ações a incluir nos [nome].
 
 Artigo 11.º
 
@@ -554,7 +556,7 @@ d) A articulação das atividades de gestão da Paisagem Protegida com o ordenam
 
 ###### Artigo 5.º — Gestão
 
-1 - A gestão da PPLRA visa a realização dos fins enunciados no artigo anterior e é assegurada pelo Município de Oliveira de Azeméis, salvaguardadas as competências da APA - Agência Portuguesa do Ambiente - Setor Hidrográfico relativamente ao regime do Domínio Público Hídrico, da CCDRN relativamente à REN e da Comissão da Reserva Agrícola relativamente à RAN.
+1 - A gestão da PPLRA visa a realização dos fins enunciados no artigo anterior e é assegurada pelo Município de Oliveira de Azeméis, salvaguardadas as competências da APA - Agência Portuguesa do Ambiente - Setor Hidrográfico relativamente ao regime do Domínio Público Hídrico, da CCDRN relativamente à [nome] relativamente à RAN.
 
 2 - Sem prejuízo do disposto no número anterior, poderão vir a ser celebrados protocolos de cooperação com outras entidades públicas ou privadas, nomeadamente para trabalhos científicos e para a dinamização da Paisagem Protegida.
 
@@ -618,7 +620,7 @@ g) Fiscalizar a conformidade do exercício de atividades nas áreas protegidas c
 
 1 - O Conselho Consultivo é, como o próprio nome indica, um órgão de natureza consultiva e integra, para além do Presidente da Comissão Diretiva:
 
-a) Um representante da Junta da União das Freguesias de Oliveira de Azeméis, Santiago de Riba-Ul, Ul, Macinhata da Seixa e Madaíl;
+a) Um representante da Junta da União das Freguesias de Oliveira de Azeméis, Santiago de Riba-Ul, Ul, [nome];
 
 b) Um representante da Junta da União das Freguesias de Pinheiro da Bemposta, Travanca e Palmaz;
 
@@ -650,7 +652,7 @@ d) Apreciar os Relatórios Científicos e Culturais a que se refere a alínea c)
 
 e) Apreciar e dar parecer sobre qualquer assunto que os seus membros considerem relevante para a Paisagem Protegida;
 
-f) Apresentar sugestões/propostas para ações a incluir nos PPGI do NCACN da EMPGUA.
+f) Apresentar sugestões/propostas para ações a incluir nos [nome].
 
 ###### Artigo 11.º — Ações, atos e atividades interditas
 
@@ -756,13 +758,13 @@ A área do PPLRA é composta por duas áreas distintas, sempre com forte ligaç�
 
 A Área 1, com 260,6 ha, desenvolve-se ao longo do vale do Rio Antuã, desde o lugar da Escravelheira, na freguesia de Oliveira de Azeméis até ao lugar de Damonde na freguesia de Travanca e aos lugares da Salgueirinha e Cavalar, na freguesia de Ul.
 
-A Área 2, com 2 ha, encontra-se associada ao terreno pertencente ao Município de Oliveira de Azeméis, onde funcionou a Estação de Tratamento de Águas de Oliveira de Azeméis, no lugar do Paço Velho.
+A Área 2, com 2 ha, encontra-se associada ao terreno pertencente ao Município de Oliveira de Azeméis, onde funcionou a Estação de Tratamento de [nome], no lugar do Paço Velho.
 
 Delimitação da Área 1
 
 Para efeito da delimitação da Área 1 incluída na Paisagem Protegida Local do Rio Antuã, o perímetro inicia no ponto 1, na Ponte da Escravelheira na freguesia de Oliveira de Azeméis. Atravessando o Rio pela Ponte, este limite segue pela Rua da Dorna para Sul, até ao ponto 2, onde muda de direção seguindo pelo muro de vedação até ao ponto 3 e deste, também ao longo de um muro de suporte, segue para o ponto 4. A partir do ponto 4 o limite contorna as construções até ao ponto 5, seguindo a partir deste pela Travessa da Dorna, intercetando novamente a Rua da Doma, curvando pela Rua de Gemieiro até ao ponto 6. Deste contorna muros e construções até intercetar a Rua do Fontanário no Ponto 7, a partir do qual segue esta rua até à Rua do Alvão, onde inflete para Norte em direção à Rua dos Moinhos, até ao ponto 8. Do ponto 8, segue pelo caminho em terra batida e contorna as edificações até ao ponto 9, seguindo deste pelo caminho agrícola e pelos socalcos e muros até ao ponto 10, que constitui a interceção com o caminho em terra batida que existe na continuidade da Rua dos Moinhos. Do ponto 10, segue alinhado para o ponto 11 que se localiza na base do socalco dos campos agrícolas. Neste troço, o limite acompanha a base do socalco até ao ponto 12 e deste segue alinhado ao ponto 13, já no arruamento denominado Rua de Requeixo. A partir do ponto 13, o limite segue o arruamento até ao ponto 14, de interceção com a Rua das Ribeiras e deste segue o referido arruamento, atravessando a linha de caminho-de-ferro, seguindo até chegar ao ponto 15. Do ponto 15 os limites seguem sempre retilineamente, primeiro até ao ponto 16, na base de um socalco, depois para o ponto 17, deixando as construções fora da área, a poente. Neste ponto, inflete para Sudoeste atravessando uma área florestal, atingindo a Rua do Sr. da Ponte no ponto 18, junto à linha do vale do Vouga, já no lugar da Póvoa, da freguesia de Travanca. Do ponto 18 segue pelo limite das construções até ao ponto 19, onde inflete para o ponto 20 já na Rua do Pego, seguindo por esta rua até intercetar a Rua da Indústria, no ponto 21. Deste ponto, os limites seguem pela Rua da Indústria até à Rua António da Silva Rodrigues, contornando a Rotunda pelo lado Poente seguindo a partir daqui pela Rua Vicente Ferreira Pinto, seguindo para Poente pela Rua Fonte das Canas até ao ponto 22. Continua alinhado ao ponto 23, localizado num trilho florestal, agora atravessando campos agrícolas e área florestal e segue para poente até intercetar a Rua do Avelão, no ponto 24. A partir deste ponto, o limite acompanha a Rua do Avelão, até ao ponto 25, já na Rua Celestino Marques Silva. Deste inflete para Sudeste até ao ponto 26, na Rua da Quinta, seguindo para o ponto 27, localizado num acesso a um caminho florestal. Do ponto 27, os limites seguem para poente até ao ponto 28, localizado também num caminho agrícola. Do ponto 28 segue para Noroeste até ao ponto 29, localizado num caminho em terra batida. A partir do ponto 29 segue para Poente, até ao ponto de interseção da Rua de Santo António, com a Rua do Crasto, no ponto 30.
 
-Daqui desce a Rua do Crasto em direção ao ponto 31, já na interceção desta com a Rua dos Moinhos. A partir do ponto 31, o limite segue pela Rua dos Moinhos até ao ponto 31 A, que corresponde ao corte para a Ponte dos Dois Rios, continuando para sul sempre junto à margem esquerda do Antuã, por um traçado a essa cota até ao cruzamento com o caminho em terra batida que liga à Rua do Cabeço, que corresponde ao ponto 31 B. A partir desse ponto liga ao extremo sul do caminho público 147, que constitui o limite administrativo entre a freguesia de Loureiro e a freguesia de Ul, no ponto 31 C, seguindo por esse caminho 147 até ao ponto 32, no cruzamento com a Rua Almas da Moura. Daqui segue pelo arruamento designado por Rua Almas da Moura até ao entroncamento onde se encontra a unidade industrial da SALUDÃES, ao longo da Rua da Moura em direção a Norte até ao ponto 33, na Rua da Capela de Adães. Neste ponto, inflete para um caminho em terra batida até ao ponto 34 e daí por outro caminho até ao ponto 35. Deste ponto, o limite alinha por uma vereda, passando pelos pontos 36 e 37, até chegar ao 38, já na Rua do Margido. A partir daqui, o limite acompanha até ao fim o referido arruamento até ao ponto 39, local onde interceta a Rua da Ponte da Igreja. A partir do ponto 39 segue pelo caminho público 159 que emboca na Rua Fonte do Calado, seguindo esse arruamento até ao fim, ou seja, até ao entroncamento com a Rua do Sobral, no novo ponto 40. Daí segue para nascente pela Rua do Sobral, entronca na Rua do Cavalar, passa a ponte sobre o rio UL e vira para sul, no novo ponto 41, isto é, no entroncamento desta com a Rua de S. Brás. No novo ponto 42 corta para poente no cruzamento com a Travessa da Salgueirinha, seguindo para sul pela Rua da Salgueirinha. Continua para poente pela Rua de Trás-das-Pedras e, depois, pela Rua Vicente Ferreira Pinto e Rua Manuel da Silva Carreira até à Rua das Padeiras. Segue por esta rua para sul até ao Largo da Cruz, continuando pela Rua Comendador António da Silva Rodrigues até ao ponto 43. A partir do ponto 43 o limite sai do arruamento público, seguindo pelo limite físico constituído pelos muros e construções existentes até chegar à Travessa da Barreta, ao ponto 44.
+Daqui desce a Rua do Crasto em direção ao ponto 31, já na interceção desta com a Rua dos Moinhos. A partir do ponto 31, o limite segue pela Rua dos Moinhos até ao ponto 31 A, que corresponde ao corte para a Ponte dos Dois Rios, continuando para sul sempre junto à margem esquerda do Antuã, por um traçado a essa cota até ao cruzamento com o caminho em terra batida que liga à Rua do Cabeço, que corresponde ao ponto 31 B. A partir desse ponto liga ao extremo sul do caminho público 147, que constitui o limite administrativo entre a freguesia de Loureiro e a freguesia de Ul, no ponto 31 C, seguindo por esse caminho 147 até ao ponto 32, no cruzamento com a Rua Almas da Moura. Daqui segue pelo arruamento designado por Rua Almas da Moura até ao entroncamento onde se encontra a unidade industrial da SALUDÃES, ao longo da Rua da Moura em direção a Norte até ao ponto 33, na Rua da Capela de Adães. Neste ponto, inflete para um caminho em terra batida até ao ponto 34 e daí por outro caminho até ao ponto 35. Deste ponto, o limite alinha por uma vereda, passando pelos pontos 36 e 37, até chegar ao 38, já na Rua do Margido. A partir daqui, o limite acompanha até ao fim o referido arruamento até ao ponto 39, local onde interceta a Rua da Ponte da Igreja. A partir do ponto 39 segue pelo caminho público 159 que emboca na Rua Fonte do Calado, seguindo esse arruamento até ao fim, ou seja, até ao entroncamento com a Rua do Sobral, no novo ponto 40. Daí segue para nascente pela Rua do Sobral, entronca na Rua do Cavalar, passa a ponte sobre o rio UL e vira para sul, no novo ponto 41, isto é, no entroncamento desta com a Rua de S. Brás. No novo ponto 42 corta para poente no cruzamento com a Travessa da Salgueirinha, seguindo para sul pela Rua da Salgueirinha. Continua para poente pela Rua de Trás-das-Pedras e, depois, pela Rua Vicente [nome] até à Rua das Padeiras. Segue por esta rua para sul até ao Largo da Cruz, continuando pela Rua Comendador António da Silva Rodrigues até ao ponto 43. A partir do ponto 43 o limite sai do arruamento público, seguindo pelo limite físico constituído pelos muros e construções existentes até chegar à Travessa da Barreta, ao ponto 44.
 
 A partir do ponto 44 o limite é constituído pela Travessa da Barreta e seguidamente pela Rua da Barreta até ao ponto 45, onde inflete por uma viela em terra batida e segue sempre por um caminho florestal que passa pelos pontos 46 a 55. A partir do ponto 55, o perímetro da área segue pelo limite Sul da linha do Vale do Vouga até ao ponto 56, local onde inflete para Sul até intercetar o arruamento denominado Rua de Santo António, no ponto 57, no lugar de Silvares. Deste ponto, acompanha o arruamento até ao ponto 58, local onde contorna a construção existente até ao ponto 59. Deste ponto, alinha para o ponto 60, no caminho designado por Calçada do Formal, seguindo posteriormente a base do muro de suporte de terras até ao ponto 61 que se localiza já num caminho de acesso aos campos agrícolas. Deste, os limites seguem a base do muro de suporte até ao ponto 62, já na Rua do Srº da Ponte, e a partir deste ponto, o limite passa a ser o referido arruamento até encontrar o ponto 63, na interceção da Rua do Requeixo. Após o ponto 63, o limite segue pelo arruamento até ao ponto 64, já próximo da ponte do rio Antuã. Neste, inflete para Norte em direção ao ponto 65, localizado no caminho de acesso aos campos agrícolas, na continuidade da Rua dos Carvalhos e daí segue pelo caminho até ao ponto 66. A partir do ponto 66, os limites da PPLRA seguem para Noroeste até ao ponto 67, na base do socalco, e daí acompanham a base do socalco até ao ponto 68. Do ponto 68, os limites alinham retilineamente para o ponto 69, que se localiza no caminho denominado por Rua Dr. José Pereira Tavares. Do ponto 69, os limites acompanham o caminho em terra batida até ao ponto 70, seguindo a partir deste alinhado retilineamente para o ponto 71, localizado no término da Rua Professor Costa Nunes. A partir do ponto 71, o limite alinha retilineamente para o ponto 72, localizado num caminho em terra batida e daqui para o ponto 73 localizado numa vedação de propriedade. A partir deste, o limite contorna a vedação existente até ao ponto 74, fechando a área até ao ponto 1 localizado junto à Ponte da Escravelheira.
 

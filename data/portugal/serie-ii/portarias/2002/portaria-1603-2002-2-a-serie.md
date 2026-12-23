@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,9 +104,9 @@ validation:
 
 # Portaria n.º 1603/2002 (2.ª série)
 
-Portaria n.º 1603/2002 (2.ª série). - Pela [Portaria n.º 362/76](https://diariodarepublica.pt/dr/detalhe/portaria/362-1976-427098), de 12 de Junho, foi expropriado a Maria Jacinta de Mira Sousa Carvalho e a José de Mira de Sousa Carvalho, seu único filho, o prédio rústico denominado "Casbarra" com a área de 313,7436 ha, sito na freguesia de Nossa Senhora da Graça do Divor, do concelho de Évora, inscrito sob o artigo matricial n.º 2 da secção C.
+Portaria n.º 1603/2002 (2.ª série). - Pela [Portaria n.º 362/76](https://diariodarepublica.pt/dr/detalhe/portaria/362-1976-427098), de 12 de Junho, foi expropriado a [nome] e a [nome], seu único filho, o prédio rústico denominado "Casbarra" com a área de 313,7436 ha, sito na freguesia de Nossa Senhora da Graça do Divor, do concelho de Évora, inscrito sob o artigo matricial n.º 2 da secção C.
 
-Na sequência do pedido de reversão, formulado por José de Mira de Sousa Carvalho, tendo como objecto a área de 95,9780 ha, foi organizado e instruído o respectivo processo administrativo, sendo que no decurso do qual ficou provado que o referido pedido se enquadra nos termos do n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, verifica-se o preenchimento dos pressupostos e requisitos exigidos pelo citado diploma.
+Na sequência do pedido de reversão, formulado por [nome], tendo como objecto a área de 95,9780 ha, foi organizado e instruído o respectivo processo administrativo, sendo que no decurso do qual ficou provado que o referido pedido se enquadra nos termos do n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, verifica-se o preenchimento dos pressupostos e requisitos exigidos pelo citado diploma.
 
 Neste termos:
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:183641308:por
 title: Regulamento n.º 478/2022
 short_title: null
-summary: Regulamento de Isenções de Impostos e Taxas Municipais de Marvão
+summary: Regulamento de Isenções de Impostos e Taxas Municipais [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,13 +107,13 @@ validation:
 
 # Regulamento n.º 478/2022
 
-Luís António Abelho Sobreira Vitorino torna público nos termos e para os efeitos do disposto no Artigo 35.º, n.º 1, alínea t), do Artigo 56.º do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e do Artigo 139.º do C.P.A., o teor do Regulamento de Isenções de Impostos e Taxas Municipais de Marvão, aprovado pela Assembleia Municipal, na sua sessão ordinária de 29 de Abril, sob proposta da Câmara Municipal, aprovada na reunião ordinária de 19 de Abril de 2022.
+Luís António Abelho Sobreira Vitorino torna público nos termos e para os efeitos do disposto no Artigo 35.º, n.º 1, alínea t), do Artigo 56.º do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e do Artigo 139.º do C.P.A., o teor do Regulamento de Isenções de Impostos e Taxas Municipais [nome], aprovado pela Assembleia Municipal, na sua sessão ordinária de 29 de Abril, sob proposta da Câmara Municipal, aprovada na reunião ordinária de 19 de Abril de 2022.
 
 O presente regulamento entra em vigor no seguinte à sua publicação em Diário da República.
 
 6 de maio de 2022. - O Presidente da Câmara, Luís António Abelho Sobreira Vitorino.
 
-Regulamento de Isenções de Impostos e Taxas Municipais de Marvão
+Regulamento de Isenções de Impostos e Taxas Municipais [nome]
 
 Preâmbulo
 

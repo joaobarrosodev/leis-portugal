@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ Portaria n.º 335/2006 (2.ª série). - Manda o Chefe do Estado-Maior da Força 
 
 Quadro de oficiais PILAV:
 
-COR PILAV RES-QPfe 001392-H, Vasco Ornelas de Medeiros Tavares, CRMOB.
+COR PILAV RES-QPfe [número], [nome], CRMOB.
 
 Conta esta situação desde 8 de Setembro de 2005.
 
 Transita para o ARQC desde a mesma data.
 
-8 de Setembro de 2005. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director de Pessoal, Victor Manuel Lourenço Morato, MGEN/PILAV.
+8 de Setembro de 2005. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director de Pessoal, [nome], MGEN/PILAV.

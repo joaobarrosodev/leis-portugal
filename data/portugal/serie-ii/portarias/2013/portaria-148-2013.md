@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 O Convento de Santo António foi edificado no início do século XVII, a expensas dos condes do Redondo, sendo, já em finais da centúria, uma das mais importantes casas da Província da Piedade da Ordem dos Frades Menores (Franciscanos) em Portugal.
 
-O complexo conventual é um pavilhão de grande simplicidade, ao qual está anexada a igreja, de fachada chã e com acentuada marca popular. No interior destaca-se a decoração barroca e rococó, incluindo elementos rocaille, com particular realce para os painéis azulejares azuis e brancos da primeira metade do século XVIII que revestem a nave, os estuques coloridos da época de D. Maria I e o retábulo-mor de mármore de Estremoz.
+O complexo conventual é um pavilhão de grande simplicidade, ao qual está anexada a igreja, de fachada chã e com acentuada marca popular. No interior destaca-se a decoração barroca e rococó, incluindo elementos rocaille, com particular realce para os painéis azulejares azuis e brancos da primeira metade do século XVIII que revestem a nave, os estuques coloridos da época de [nome] I e o retábulo-mor de mármore de Estremoz.
 
 A este interessante conjunto artístico e arquitetónico alia-se ainda uma componente de património imaterial, uma vez que a igreja foi importante destino de romarias até meados do século XX.
 

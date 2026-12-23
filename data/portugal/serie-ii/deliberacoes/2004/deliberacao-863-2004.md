@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Deliberação n.º 863/2004. - Considerando que a todo o momento aguarda-se a pu
 
 Considerando que importa prevenir, desde já, a fim de assegurar a continuidade do normal funcionamento da Universidade, a hipótese provável de tal publicação ocorrer antes de concluído o processo eleitoral em curso para a escolha do novo reitor:
 
-Nestas circunstâncias, e nos termos do n.º 3 do artigo 21.º da [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro, determina-se que a partir da data de publicação do despacho de aposentação do Prof. Doutor Rúben Capela será o mesmo substituído na sua função de reitor, e até à posse do novo reitor, pelo decano da Universidade, Prof. Doutor José Molarinho Carmo, o qual deverá oportunamente, nessa sua qualidade, dar cumprimento ao disposto no n.º 2 do artigo 19.º da citada [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494).
+Nestas circunstâncias, e nos termos do n.º 3 do artigo 21.º da [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro, determina-se que a partir da data de publicação do despacho de aposentação do Prof. Doutor Rúben Capela será o mesmo substituído na sua função de reitor, e até à posse do novo reitor, pelo decano da Universidade, Prof. [nome], o qual deverá oportunamente, nessa sua qualidade, dar cumprimento ao disposto no n.º 2 do artigo 19.º da citada [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494).
 
 31 de Maio de 2004. - O Presidente, Rúben Antunes Capela.

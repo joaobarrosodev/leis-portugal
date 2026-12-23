@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,28 +88,28 @@ Deliberação n.º 1336/2002 - AP. - Por deliberação de 30 de Abril de 2002 do
 
 Com efeitos a 1 de Maio de 2002:
 
-António José Antunes Gonçalves.
+[nome].
 
-Carla Mafalda da Silva Pinto Menino.
+[nome].
 
-Flora Socorro Monteiro.
+Flora [nome].
 
-Gabriel Alves.
+[nome].
 
-Helena Maria Roque Marchão.
+[nome].
 
-Lúcia de Fátima Lopes.
+[nome].
 
-Maria da Conceição Correia Cajana Vermelho.
+[nome].
 
-Maria Goretti Pereira da Silva.
+[nome].
 
-Maria Lurdes de Jesus Francisco Barbosa.
+[nome].
 
-Mónica Sofia Domingues Martins.
+[nome].
 
-Patrícia Joelle Fernandes Agnés.
+[nome].
 
-Virgínia Conceição Ferreira Rufino Fernandes.
+[nome].
 
 14 de Maio de 2002. - Pelo Conselho de Administração, Angelina Pereira Francisco.

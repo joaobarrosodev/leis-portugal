@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -276,7 +278,7 @@ e) Serão dispensáveis os elementos atrás referidos que já constem do process
 
 3 - Os elementos indicados no número anterior (peças escritas e desenhadas) deverão também ser apresentados em suporte digital (CD) e assinado digitalmente pelo responsável nos seguintes termos:
 
-a) Os textos - Peças Escritas - deverão ser entregues no formato PDF (Portable Document Format da Adobe Systems), DOC ou DOCX (extensão dos arquivos do Microsoft Word), ODT (OpenDocument Text Document) ou outros formatos que sejam previamente acordados com os serviços técnicos municipais;
+a) Os textos - Peças Escritas - deverão ser entregues no formato PDF (Portable Document Format da Adobe Systems), DOC ou DOCX (extensão dos arquivos do Microsoft Word), ODT ([nome]) ou outros formatos que sejam previamente acordados com os serviços técnicos municipais;
 
 b) As peças desenhadas deverão ser apresentadas num dos seguintes formatos: PDF (Portable Document Format da Adobe Systems), DWG (extensão dos arquivos da Autodesk), DWF (Design Web Format da Autodesk), DXF (Drawing Interchange File Format vector graphics) ou outros formatos que sejam previamente acordados com os serviços técnicos municipais.
 

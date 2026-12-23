@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,7 +192,7 @@ Não podem ser admitidos os candidatos que, cumulativamente, se encontrem integr
 
 9 - Formalização das candidaturas:
 
-9.1 - É adoptado o requerimento modelo tipo de admissão ao processo de selecção a utilizar obrigatoriamente pelos candidatos e que se encontra disponível na página online do IPT, no endereço http://portal.ipt.pt/portal/portal/ConcursosRecrutamento e nos Serviços de Expediente dos Serviços Centrais do IPT, sitos na Estrada da Serra, Quinta do Contador, em Tomar, com o telefone n.º 249328100;
+9.1 - É adoptado o requerimento modelo tipo de admissão ao processo de selecção a utilizar obrigatoriamente pelos candidatos e que se encontra disponível na página online do IPT, no endereço http://portal.ipt.pt/portal/portal/ConcursosRecrutamento e nos Serviços de Expediente dos Serviços Centrais do IPT, sitos na Estrada da Serra, Quinta do Contador, em Tomar, com o telefone n.º [número];
 
 9.2 - Cada candidato deverá anexar ao requerimento fotocópias dos seguintes documentos:
 
@@ -306,19 +308,19 @@ EAC = Classificação obtida ma entrevista de avaliação de competências.
 
 19 - Composição do Júri:
 
-Presidente - Dr.ª Anabela Farinha do Nascimento, Administradora do IPT.
+Presidente - Dr.ª [nome], Administradora do IPT.
 
 Vogais efectivos:
 
-Dr. José Júlio Mendes Martins Filipe, Administrador dos Serviços de Acção Social do IPT.
+Dr. [nome], Administrador dos Serviços de Acção Social do IPT.
 
-Dr.ª Conceição Catroga, técnica superior de Relações Internacionais do IPT.
+Dr.ª [nome], técnica superior de Relações Internacionais do IPT.
 
 Vogais suplentes:
 
-Dr.ª Adélia Leal, Secretária da Escola Superior de Tecnologia de Tomar.
+Dr.ª [nome], Secretária da Escola Superior de Tecnologia de Tomar.
 
-Dr.ª Isabel Vieira Costa, técnica superior de Recursos Humanos dos Serviços de Acção Social do IPT.
+Dr.ª [nome], técnica superior de Recursos Humanos dos Serviços de Acção Social do IPT.
 
 O Presidente do júri será substituído nas suas faltas ou impedimentos pelo vogal efectivo indicado em primeiro lugar.
 

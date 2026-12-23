@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ Assim:
 
 Ao abrigo do disposto no artigo 7.º dos Estatutos do IPQ, aprovados pelo [Decreto-Lei n.º 113/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2001-362686), de 7 de Abril, e nos termos do disposto na alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro da Economia, presidente do conselho de administração do IPQ o engenheiro Jorge Manuel Diogo Marques dos Santos.
+1 - Nomear, sob proposta do Ministro da Economia, presidente do conselho de administração do IPQ o engenheiro [nome].
 
-2 - Nomear, sob proposta do Ministro da Economia, vogais do conselho de administração do IPQ o engenheiro Manuel José Ferreira Duarte Figueira e a licenciada Maria Teresa Quintela Pinto Bessa Pereira de Moura.
+2 - Nomear, sob proposta do Ministro da Economia, vogais do conselho de administração do IPQ o engenheiro [nome] e a licenciada [nome].
 
 3 - Determinar que a presente resolução produz efeitos desde a data da sua aprovação.
 

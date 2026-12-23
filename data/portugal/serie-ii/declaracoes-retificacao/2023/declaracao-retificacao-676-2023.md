@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Onde se lê:
 
 «3 - Nos termos do n.º 3 do artigo 42.º do CPA, nas faltas e impedimentos da Diretora da ESAS, a delegação ou subdelegação é extensiva à Subdiretora que a substitui.
 
-4 - Nos termos do disposto no artigo 164.º do CPA, a delegação e subdelegação conferidas pelo presente despacho produzem efeitos desde o dia 12 de julho de 2023 (data da tomada de posse da Prof.ª Doutora Hélia Maria da Silva Dias, como Diretora da ESAS), considerando-se ratificados todos os atos que, cabendo no âmbito do presente despacho, tenham sido praticados, por si ou pelos Dirigentes em que hajam sido subdelegadas as competências agora delegadas e subdelegadas, até à publicação do presente despacho no Diário da República.»
+4 - Nos termos do disposto no artigo 164.º do CPA, a delegação e subdelegação conferidas pelo presente despacho produzem efeitos desde o dia 12 de julho de 2023 (data da tomada de posse da Prof.ª [nome], como Diretora da ESAS), considerando-se ratificados todos os atos que, cabendo no âmbito do presente despacho, tenham sido praticados, por si ou pelos Dirigentes em que hajam sido subdelegadas as competências agora delegadas e subdelegadas, até à publicação do presente despacho no Diário da República.»
 
 deve ler-se:
 
 «3 - Nos termos do n.º 3 do artigo 42.º do CPA, nas faltas e impedimentos da Diretora da ESSS, a delegação ou subdelegação é extensiva à Subdiretora que a substitui.
 
-4 - Nos termos do disposto no artigo 164.º do CPA, a delegação e subdelegação conferidas pelo presente despacho produzem efeitos desde o dia 12 de julho de 2023 (data da tomada de posse da Prof.ª Doutora Hélia Maria da Silva Dias, como Diretora da ESSS), considerando-se ratificados todos os atos que, cabendo no âmbito do presente despacho, tenham sido praticados, por si ou pelos Dirigentes em que hajam sido subdelegadas as competências agora delegadas e subdelegadas, até à publicação do presente despacho no Diário da República.»
+4 - Nos termos do disposto no artigo 164.º do CPA, a delegação e subdelegação conferidas pelo presente despacho produzem efeitos desde o dia 12 de julho de 2023 (data da tomada de posse da Prof.ª [nome], como Diretora da ESSS), considerando-se ratificados todos os atos que, cabendo no âmbito do presente despacho, tenham sido praticados, por si ou pelos Dirigentes em que hajam sido subdelegadas as competências agora delegadas e subdelegadas, até à publicação do presente despacho no Diário da República.»
 
 30 de agosto de 2023. - O Presidente, João Miguel Raimundo Peres Moutão.
 

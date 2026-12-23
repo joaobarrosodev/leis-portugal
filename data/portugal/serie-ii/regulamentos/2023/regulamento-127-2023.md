@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:206464078:por
 title: Regulamento n.º 127/2023
 short_title: null
-summary: Aprovação e entrada em vigor do Regulamento do Concurso Prémio de Conto Leonel Coelho
+summary: Aprovação e entrada em vigor do Regulamento do Concurso Prémio de Conto [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,31 +88,31 @@ validation:
 
 # Regulamento n.º 127/2023
 
-O Presidente da Junta de Freguesia de Alhos Vedros, Artur Jesus Afonso Varandas, vem emitir despacho, no sentido de se publicar no Diário da República o Regulamento do Prémio Literário de Conto Leonel Eusébio Coelho, da Freguesia de Alhos Vedros.
+O Presidente da Junta de Freguesia de Alhos Vedros, [nome], vem emitir despacho, no sentido de se publicar no Diário da República o Regulamento do Prémio Literário de Conto [nome], da Freguesia de Alhos Vedros.
 
 Na sequência da deliberação do Executivo da Junta de Freguesia, ao abrigo da alínea h) do artigo 16.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), em reunião datada de 17 de novembro de 2022 (proposta 91), em que foi designado o júri do Prémio Literário e deliberado com aprovação o Regulamento do Prémio Literário da Freguesia de Alhos Vedros, no dia 16 de dezembro em reunião do executivo da Junta de Freguesia.
 
-O mesmo Regulamento do Prémio Literário, Leonel Eusébio Coelho da Freguesia de Alhos Vedros, foi proposto a deliberação, e aprovado na Assembleia de Freguesia do dia 16 de dezembro de 2022, ao abrigo da alínea f) do artigo 9.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro.
+O mesmo Regulamento do Prémio Literário, [nome] de Alhos Vedros, foi proposto a deliberação, e aprovado na Assembleia de Freguesia do dia 16 de dezembro de 2022, ao abrigo da alínea f) do artigo 9.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro.
 
 Na sequência do legalmente estabelecido e dando cumprimento às deliberações legais nos órgãos executivo e deliberativo da Freguesia, vimos por este meio solicitar a sua publicação imediata para divulgação e publicitação, do Regulamento do Prémio Literário, como meio de informar a população e cidadãos.
 
-Regulamento do Concurso do Prémio Literário da Freguesia de Alhos Vedros - Prémio de Conto Leonel Coelho
+Regulamento do Concurso do Prémio Literário da Freguesia de Alhos Vedros - Prémio de Conto [nome]
 
 1.ª edição - 2023
 
-Ao instituir o Prémio de Conto Leonel Coelho, a Junta de Freguesia de Alhos Vedros presta homenagem a um homem que foi um grande associativista, ativista politico antifascista, autodidata em várias matérias, insaciável leitor e crítico, colaborador em jornais, participante enquanto orador em palestras, conferências e colóquios e caldeado na riqueza destas vivências e das diversas atividades socioprofissionais que exerceu, se descobriu e deu a descobrir como escritor, contador de histórias e poeta. Deixou escritos e publicados treze livros e um espólio de manuscritos por publicar.
+Ao instituir o Prémio de Conto [nome], a Junta de Freguesia de Alhos Vedros presta homenagem a um homem que foi um grande associativista, ativista politico antifascista, autodidata em várias matérias, insaciável leitor e crítico, colaborador em jornais, participante enquanto orador em palestras, conferências e colóquios e caldeado na riqueza destas vivências e das diversas atividades socioprofissionais que exerceu, se descobriu e deu a descobrir como escritor, contador de histórias e poeta. Deixou escritos e publicados treze livros e um espólio de manuscritos por publicar.
 
 Simultaneamente, pretende a Junta de Freguesia contribuir para a revelação de novos criadores em que o concelho da Moita, e mais especificamente a Freguesia de Alhos Vedros, é fértil.
 
 ###### Artigo 1.º — Âmbito
 
-O presente Regulamento estabelece as normas gerais do concurso Prémio de Conto Leonel Coelho, instituído pela Junta de Freguesia de Alhos Vedros.
+O presente Regulamento estabelece as normas gerais do concurso Prémio de Conto [nome], instituído pela Junta de Freguesia de Alhos Vedros.
 
 O Prémio é concedido bienalmente e distingue um conto original, escrito em língua portuguesa, por autor maior de idade, natural ou residente no concelho da Moita.
 
 ###### Artigo 2.º — Natureza e valor dos prémios
 
-1 - No sentido de estimular e apoiar os autores locais, o Prémio de Conto Leonel Coelho atribuirá 3 prémios aos contos selecionados pelo Júri:
+1 - No sentido de estimular e apoiar os autores locais, o Prémio de Conto [nome] atribuirá 3 prémios aos contos selecionados pelo Júri:
 
 a) Um 1.º Prémio no valor pecuniário de 1.000 (mil) euros;
 
@@ -138,13 +140,13 @@ O Júri será constituído por cinco elementos de reconhecida idoneidade intelec
 
 ###### Artigo 4.º — Apresentação dos trabalhos
 
-1 - As obras a concurso devem ser apresentadas à Junta de Freguesia de Alhos Vedros, em formato digital, através do endereço eletrónico premioliterariojfav@net.vodafone.pt, entre 1 de fevereiro e 31 de março do ano em que o mesmo decorre. Para que seja garantida a confidencialidade, o e-mail deverá conter dois ficheiros em formato Word ou PDF:
+1 - As obras a concurso devem ser apresentadas à Junta de Freguesia de Alhos Vedros, em formato digital, através do endereço eletrónico [número], entre 1 de fevereiro e 31 de março do ano em que o mesmo decorre. Para que seja garantida a confidencialidade, o e-mail deverá conter dois ficheiros em formato Word ou PDF:
 
 a) O conto a concurso, acompanhado de pseudónimo e título;
 
 b) Um documento separado em que constem as seguintes informações: pseudónimo; nome completo; endereço de e-mail; telefone; morada e data de nascimento.
 
-2 - Os autores que pretendam entregar em formato papel deverão fazê-lo em envelope devidamente identificado, contendo os documentos a. e b. anteriormente descritos. No exterior deve constar o pseudónimo do autor e referência ao Concurso Prémio de Conto Leonel Coelho.
+2 - Os autores que pretendam entregar em formato papel deverão fazê-lo em envelope devidamente identificado, contendo os documentos a. e b. anteriormente descritos. No exterior deve constar o pseudónimo do autor e referência ao Concurso Prémio de Conto [nome].
 
 3 - Cada autor pode apresentar um máximo de dois trabalhos a concurso, desde que remetidos separadamente e com diferente pseudónimo.
 
@@ -168,7 +170,7 @@ d) Caso o trabalho seja redigido pelas regras do antigo acordo ortográfico, o a
 
 1 - A Junta de Freguesia utilizará os meios de divulgação que considerar adequados para divulgar o prémio em todas as suas fases, respeitando os prazos e procedimentos deste regulamento.
 
-2 - A publicitação do concurso para atribuição do Prémio de Conto Leonel Coelho é feita no mês de fevereiro do ano em que o mesmo decorre, através dos meios de divulgação que a Junta de Freguesia de Alhos Vedros considere adequados para o efeito.
+2 - A publicitação do concurso para atribuição do Prémio de Conto [nome] é feita no mês de fevereiro do ano em que o mesmo decorre, através dos meios de divulgação que a Junta de Freguesia de Alhos Vedros considere adequados para o efeito.
 
 3 - O anonimato dos autores é rigorosamente mantido nos termos seguintes:
 
@@ -176,7 +178,7 @@ a) Ao e-mail, criado para o efeito, só terá acesso uma pessoa a designar, que,
 
 b) Para trabalhos entregues em papel, os documentos com a identificação do autor das obras premiadas e/ou distinguidas com menções honrosas só são divulgados em reunião de júri convocada expressamente para o efeito.
 
-4 - A edição das obras galardoadas deve referenciar, em local devidamente destacado, a menção Prémio de Conto Leonel Coelho da Junta de Freguesia de Alhos Vedros.
+4 - A edição das obras galardoadas deve referenciar, em local devidamente destacado, a menção Prémio de Conto [nome] de Freguesia de Alhos Vedros.
 
 5 - Os exemplares das obras não premiadas serão eliminados, seja do e-mail eletrónico ou por trituração, consoante o método de entrega.
 
@@ -186,19 +188,19 @@ b) Para trabalhos entregues em papel, os documentos com a identificação do aut
 
 Este regulamento cumpre com o Regulamento Geral sobre a Proteção de dados.
 
-O Presidente da Junta de Freguesia de Alhos Vedros, Artur Jesus Afonso Varandas exercendo as competências delegadas de acordo com o artigo 17.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) nas matérias referidas no artigo 16.º da referida lei, com exceção das previstas nas alíneas a), c), e), h), j), n), p), r), v), oo), ss), tt) e xx) do n.º 1 do referido artigo, designar o Júri do Prémio Literário da Freguesia de Alhos Vedros.
+O Presidente da Junta de Freguesia de Alhos Vedros, [nome] exercendo as competências delegadas de acordo com o artigo 17.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) nas matérias referidas no artigo 16.º da referida lei, com exceção das previstas nas alíneas a), c), e), h), j), n), p), r), v), oo), ss), tt) e xx) do n.º 1 do referido artigo, designar o Júri do Prémio Literário da Freguesia de Alhos Vedros.
 
 Nome dos Membros designados pelo Exmo. Senhor Presidente da Junta de Freguesia, aprovados via deliberação, na reunião do executivo do dia 17 de novembro de 2022:
 
-Luís Carlos Santos.
+[nome].
 
-Francisco José Noronha dos Santos.
+[nome].
 
-Rafael Augusto Coelho Nascimento.
+[nome].
 
-Ana Maria Lucas.
+[nome].
 
-Andreia Filipa Soares Ramos.
+[nome].
 
 O despacho de designação dos membros do Júri será publicado e divulgado nos lugares de estilo da JFAV, e será dado a conhecer a toda a população, pelos meios de comunicação da Junta de Freguesia de Alhos Vedros, assim como o cumprimento do artigo 139.º do CPA.
 

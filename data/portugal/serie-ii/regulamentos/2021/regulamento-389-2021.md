@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ d) Ao apoio aos Clubes, Coletividades e Associações Desportivas sem fins lucra
 
 e) Ao apoio às Coletividades e Associações Recreativas e Culturais sem fins lucrativos, do Concelho da Nazaré, que devido aos referidos contextos, por terem sido impedidas de realizar a sua atividade regular, tenham sofrido alterações ao seu orçamento anual.
 
-2 - É condição, no âmbito do presente apoio, que os beneficiários não tenham quaisquer dívidas para com a Câmara Municipal da Nazaré, Serviços Municipalizados da Nazaré, Empresa Municipal "Nazaré Qualifica", Segurança Social e Autoridade Tributária, sendo a apresentação de certidão de não dívida obrigatória.
+2 - É condição, no âmbito do presente apoio, que os beneficiários não tenham quaisquer dívidas para com a Câmara Municipal da Nazaré, Serviços Municipalizados da Nazaré, Empresa Municipal "[nome]", Segurança Social e Autoridade Tributária, sendo a apresentação de certidão de não dívida obrigatória.
 
 3 - As situações de comprovada vulnerabilidade socioeconómica/dificuldade de manutenção de atividade, que não tenham tido origem no âmbito das situações previstas, deverão solicitar apoio ao abrigo de outros Regulamentos Municipais em vigor, ou das medidas de apoio implementadas pelo Estado.
 
@@ -368,7 +370,7 @@ Atividades Físicas (Natação para crianças/jovens e FitandWell)
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2021/05/089000000/0024900275.pdf)
 
-Desporto Federado (Andebol, Andebol de Praia, Atletismo, Basquetebol, Bodyboard, Futebol, Futebol de Praia, Futsal, Hóquei em Patins, JiuJitsu Brasileiro, Kickboxing, Natação, Patinagem Artística, Stand UpPaddle, Surf, Taekwondo, entre outros)
+Desporto Federado (Andebol, Andebol de Praia, Atletismo, Basquetebol, Bodyboard, Futebol, Futebol de Praia, Futsal, Hóquei em Patins, [nome], Kickboxing, Natação, Patinagem Artística, Stand UpPaddle, Surf, Taekwondo, entre outros)
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2021/05/089000000/0024900275.pdf)
 

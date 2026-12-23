@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -185,7 +187,7 @@ e) Execução física e financeira da proposta vencedora.
 
 ###### Artigo 9.º — Apresentação das propostas
 
-1 - A apresentação das propostas deverá ser feita dentro dos prazos definidos no artigo anterior, redigido em formulário próprio disponível no site da Freguesia www.ufprazinscorvite.pt ou através do endereço de correio eletrónico juntafreguesiaprazinscorvite@gmail.com.
+1 - A apresentação das propostas deverá ser feita dentro dos prazos definidos no artigo anterior, redigido em formulário próprio disponível no site da Freguesia www.ufprazinscorvite.pt ou através do endereço de correio eletrónico [número].
 
 2 - As propostas apresentadas deverão ser acompanhadas de informação complementar que comprove a viabilidade e exequibilidade da mesma (orçamentos, plantas, memórias descritivas, etc.).
 

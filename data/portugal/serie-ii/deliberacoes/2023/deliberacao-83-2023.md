@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Para conhecimento dos interessados torna-se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração da Unidade Local de Saúde do Nordeste, E. P. E., de 04 de janeiro de 2023, do procedimento concursal comum conducente ao preenchimento de um posto de trabalho, na categoria de Enfermeiro Especialista em enfermagem de saúde materna e obstétrica, da carreira especial de enfermagem e da carreira de enfermagem do mapa de pessoal da Unidade Local de Saúde do Nordeste, E. P. E., aberto pelo [Aviso n.º 13109/2022](https://diariodarepublica.pt/dr/detalhe/aviso/13109-2022-185504071), de 01 de julho, publicado no D.R, 2.ª série, n.º 126, página 217.
 
-1.ª Catarina Sofia Martins Moreno Pires - 10.70 valores.
+1.ª [nome] - 10.70 valores.
 
-2.ª Rui Miguel Correia Martins - 10.36 valores.
+2.ª [nome] - 10.36 valores.
 
 4 de janeiro de 2023. - O Presidente do Conselho de Administração, Dr. Carlos Alberto Vaz.
 

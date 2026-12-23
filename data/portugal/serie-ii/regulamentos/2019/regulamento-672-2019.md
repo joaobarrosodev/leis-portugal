@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 O sistema municipal de abastecimento de água potável constituem alguns dos pilares dos fornecimentos de bens e serviços públicos essenciais para toda a Freguesia de Campo de Gerês. Tendo em conta este pressuposto, é necessário ter presentes as mudanças legislativas operadas, que em muito alteraram a arquitetura jurídico-financeira das finanças locais. De facto, a [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 03 de setembro, com nova redação pela [Lei n.º 51/2018](https://diariodarepublica.pt/dr/detalhe/lei/51-2018-116068878) de 16 de agosto, que aprovou a Lei das Finanças Locais, veio estabelecer que os preços e tarifas a cobrar pelos serviços de abastecimento público de água devem ser cobrados nos termos de regulamento tarifário, impondo aos Municípios a sua elaboração. Acresce o facto de ser necessário adequar a atual regulamentação municipal do setor às importantes alterações verificadas recentemente no domínio da legislação dos serviços públicos considerados essenciais. Termos em que, obedecendo aos comandos emanados pelos normativos aplicáveis às situações que se pretendem ver regulamentadas, os preços e demais instrumentos de remuneração devidos pela exploração das estruturas e serviços relacionadas com o fornecimento de água potável deverão ser cobrados em conformidade com um regulamento tarifário. Tendo em conta estas ideias basilares, pugnou-se por elaborar um normativo mais conforme com o atual panorama jurídico, sem descurar o justo equilíbrio entre o interesse público local e os direitos de todos aqueles que, na Freguesia do Campo do Gerês usufruem dos sistemas municipais de fornecimento de água potável.
 
-17 de julho 2019. - O Presidente da Junta de Freguesia, João Carlos Dias da Costa.
+17 de julho 2019. - O Presidente da Junta de Freguesia, [nome].
 
 Regulamento Tarifário da Prestação de Serviços de Abastecimento de Água da Freguesia de Campo do Gerês
 

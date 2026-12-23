@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1370387:por
 title: Declaração n.º 57/2008
 short_title: null
-summary: Nomeada definitivamente de Anabela Fernandes dos Santos para a categoria de técnica especialista de farmácia do quadro
-  de pessoal deste Hospital
+summary: Nomeada definitivamente de [nome] para a categoria de técnica especialista de farmácia do quadro de pessoal deste
+  Hospital
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Por despacho do Conselho de administração do Hospital de Sousa Martins - Guarda de 10.01.2008:
 
-Anabela Fernandes dos Santos, nomeada definitivamente para a cate
+[nome], nomeada definitivamente para a cate
 
 goria de Técnica Especialista de Farmácia do quadro de pessoal deste Hospital, nos termos dos Decretos-Leis n.os [564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21.12, e [427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 07.12, a que corresponde o escalão 1, índice 175 da estrutura remuneratória da carreira Técnica de Diagnóstico e Terapêutica, considerando-se exonerada da anterior categoria à data da aceitação do novo lugar.
 

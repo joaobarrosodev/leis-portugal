@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1919562:por
 title: Deliberação n.º 318/2007
 short_title: null
-summary: 326.ª deliberação do Conselho Superior de Estatística - actualização da Norma ISO Alpha 2 nomenclatura de países
-  para utilização no âmbito do sistema estatístico nacional
+summary: 326.ª deliberação do Conselho Superior de Estatística - actualização da Norma [nome] 2 nomenclatura de países para
+  utilização no âmbito do sistema estatístico nacional
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,20 +93,20 @@ validation:
 
 # Deliberação n.º 318/2007
 
-326.ª deliberação do Conselho Superior de Estatística - Actualização da Norma ISO Alpha 2 - Nomenclatura de países para utilização no âmbito do sistema estatístico nacional
+326.ª deliberação do Conselho Superior de Estatística - [nome] 2 - Nomenclatura de países para utilização no âmbito do sistema estatístico nacional
 
-Considerando que a nomenclatura de países Norma ISO Alpha 2 foi aprovada para utilização no âmbito do sistema estatístico nacional (SEN) pela 198.ª deliberação do CSE, tendo sido posteriormente publicada no Diário da República (Diário da República, 2.ª série, n.º 280, de 5 de Dezembro de 2000);
+Considerando que a nomenclatura de países Norma [nome] 2 foi aprovada para utilização no âmbito do sistema estatístico nacional (SEN) pela 198.ª deliberação do CSE, tendo sido posteriormente publicada no Diário da República (Diário da República, 2.ª série, n.º 280, de 5 de Dezembro de 2000);
 
 Tendo em consideração as alterações recentemente introduzidas naquela nomenclatura pela International Standard Organization (ISO) e das quais o Instituto Nacional de Estatística (INE) deu conta, por terem implícita uma necessária actualização à respectiva classificação em vigor no âmbito do SEN;
 
 Considerando, por último, que destas actualizações deverá, na sequência da sua aprovação para fins estatísticos, ser dado amplo conhecimento aos principais produtores e utilizadores de informação estatística:
 
-Nos termos do artigo 10.º, n.º 10, alíneas b) e d) da [Lei n.º 6/89](https://diariodarepublica.pt/dr/detalhe/lei/6-1989-615214), de 15 de Abril, e de acordo com as competências previstas no n.º 2 do anexo A da 286.ª deliberação do CSE e ainda nos termos do artigo 18.º, n.º 3, do regulamento interno do CSE e da 239.ª deliberação do CSE, a Secção Permanente de Planeamento, Coordenação e Difusão delibera aprovar para divulgação por publicação no Diário da República as alterações a introduzir à nomenclatura de países Norma ISO Alpha 2 seguintes:
+Nos termos do artigo 10.º, n.º 10, alíneas b) e d) da [Lei n.º 6/89](https://diariodarepublica.pt/dr/detalhe/lei/6-1989-615214), de 15 de Abril, e de acordo com as competências previstas no n.º 2 do anexo A da 286.ª deliberação do CSE e ainda nos termos do artigo 18.º, n.º 3, do regulamento interno do CSE e da 239.ª deliberação do CSE, a Secção Permanente de Planeamento, Coordenação e Difusão delibera aprovar para divulgação por publicação no Diário da República as alterações a introduzir à nomenclatura de países Norma [nome] 2 seguintes:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2007/02/038000000/0464704647.pdf)
 
 Estas actualizações produzem efeitos à data de 1 de Janeiro de 2007.
 
-A versão integral actualizada da nomenclatura de países Norma ISO Alpha 2 encontra-se disponível no site do Instituto Nacional de Estatística, em www.ine.pt, desde 1 de Janeiro de 2007.
+A versão integral actualizada da nomenclatura de países Norma [nome] 2 encontra-se disponível no site do Instituto Nacional de Estatística, em www.ine.pt, desde 1 de Janeiro de 2007.
 
 5 de Fevereiro de 2007. - O Presidente da Secção, João Cadete de Matos. - A Secretária do Conselho Superior de Estatística, Maria da Graça Fernandes Caeiro Bento.

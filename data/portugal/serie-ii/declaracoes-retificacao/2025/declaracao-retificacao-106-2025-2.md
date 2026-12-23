@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ No seguimento da publicação do [Aviso (extrato) n.º 1812/2025/2](https://diar
 
 Onde se lê:
 
-«Caracterização do posto de trabalho: No seguimento do projeto de investigação ‘WASTELESS - Waste Quantification Solutions To Limit Environmental Stress’, financiado pela Comissão Europeia através do programa Horizonte Europa (Grant Agreement n.º 101084222), o técnico desempenhará as seguintes tarefas:
+«Caracterização do posto de trabalho: No seguimento do projeto de investigação ‘WASTELESS - [nome]’, financiado pela Comissão Europeia através do programa Horizonte Europa (Grant Agreement n.º 101084222), o técnico desempenhará as seguintes tarefas:
 
 Sintetizar os materiais necessários à execução do projeto;
 
@@ -111,7 +113,7 @@ Participar na integração e validação dos pilotos desenvolvidos pelo projeto.
 
 deve ler-se:
 
-«Caracterização do posto de trabalho: No seguimento do projeto de investigação ‘WASTELESS - Waste Quantification Solutions To Limit Environmental Stress’, financiado pela Comissão Europeia através do programa Horizonte Europa (Grant Agreement n.º 101084222), o técnico desempenhará as seguintes tarefas:
+«Caracterização do posto de trabalho: No seguimento do projeto de investigação ‘WASTELESS - [nome]’, financiado pela Comissão Europeia através do programa Horizonte Europa (Grant Agreement n.º 101084222), o técnico desempenhará as seguintes tarefas:
 
 Apoio à coordenação científica do projeto, nas atividades de gestão e organização de eventos e dossiers relacionados com o projeto;
 

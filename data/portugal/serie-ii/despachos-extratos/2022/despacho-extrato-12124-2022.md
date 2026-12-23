@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:202281100:por
 title: Despacho (extrato) n.º 12124/2022
 short_title: null
-summary: Renovação da comissão de serviço de Paula Cristina Lopes Silva Antunes no cargo de direção intermédia de 3.º grau,
-  como coordenadora do Núcleo de Contabilidade
+summary: Renovação da comissão de serviço de [nome] no cargo de direção intermédia de 3.º grau, como coordenadora do Núcleo
+  de Contabilidade
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Despacho (extrato) n.º 12124/2022
 
-Por despacho de 4 de fevereiro de 2022 do Presidente do Instituto Superior Técnico, no uso das suas competências, foi renovada a comissão de serviço de Hugo Filipe Rocha Pinheiro Silva no cargo de Direção Intermédia de 2.º Grau, como Coordenador da Área de Instalações e Equipamentos, a partir de 03 de maio de 2022, nos termos do n.º 1 do artigo 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, 3B/2010, de 28 de abril, [64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, [68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, e [128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 03 de setembro.
+Por despacho de 4 de fevereiro de 2022 do Presidente do Instituto Superior Técnico, no uso das suas competências, foi renovada a comissão de serviço de [nome] no cargo de Direção Intermédia de 2.º Grau, como Coordenador da Área de Instalações e Equipamentos, a partir de 03 de maio de 2022, nos termos do n.º 1 do artigo 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, 3B/2010, de 28 de abril, [64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, [68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, e [128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 03 de setembro.
 
 6 de maio de 2022. - A Vice-Presidente para a Gestão Administrativa, Prof.ª Helena Maria dos Santos Geirinhas Ramos.
 

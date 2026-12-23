@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Para conhecimento da interessada torna-se pública, após deliberação tomada n
 
 Lista de classificação final:
 
-1 - Dr.ª Maria de las Mercedes Alvarez Mariño - 15,18 valores (quinze valores e dezoito centésimas).
+1 - Dr.ª [nome] de las [nome] - 15,18 valores (quinze valores e dezoito centésimas).
 
 2 de fevereiro de 2026. - A Vogal Executiva do Conselho de Administração, Lúcia Silva Marinho.
 

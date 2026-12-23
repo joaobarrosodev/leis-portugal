@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -189,7 +191,7 @@ g) «Titular de dados»: Pessoa singular identificada ou identificável a quem o
 
 ###### Artigo 4.º — Responsável pelo tratamento
 
-O responsável pelo tratamento dos dados é o Município de Alvito, contactável através do site http://www.cm-alvito.pt, via correio eletrónico geral@cm-alvito.pt, pelo telefone: +351 284 480 800 e ainda presencialmente.
+O responsável pelo tratamento dos dados é o Município de Alvito, contactável através do site http://www.cm-alvito.pt, via correio eletrónico geral@cm-alvito.pt, pelo telefone: +[número] e ainda presencialmente.
 
 ###### Artigo 5.º — Encarregado de proteção de dados
 
@@ -789,7 +791,7 @@ Morada:
 
 Enquanto titular ou representante do titular dos dados pessoais, prestamos informações sobre o exercício dos seguintes direitos: Confirmação de que os dados pessoais são objeto de tratamento:
 
-Sim Não
+[nome]
 
 Se SIM, no exercício do direito de acesso aos dados pessoais, prestamos as seguintes informações:
 
@@ -805,19 +807,19 @@ O prazo necessário para a tramitação do procedimento acrescido do prazo legal
 
 Os dados pessoais foram recolhidos junto do titular:
 
-Sim Não
+[nome]
 
 Se NÃO, foram cedidos à Câmara Municipal de Alvito por:
 
 Existem decisões automatizadas:
 
-Sim Não
+[nome]
 
 Se SIM prestamos informações úteis relativas à lógica subjacente, bem como a importância e as consequências previstas de tal tratamento para o titular dos dados:
 
 Existe a definição de perfis:
 
-Sim Não
+[nome]
 
 Se SIM prestamos informações úteis relativas à lógica subjacente, bem como a importância e as consequências previstas de tal tratamento para o titular dos dados:
 
@@ -827,7 +829,7 @@ Tem ainda o direito de apresentar reclamação à Autoridade de Controlo - Comis
 
 Direito de retificação:
 
-Sim Não
+[nome]
 
 Se SIM, foram retificados os seguintes dados:
 
@@ -835,7 +837,7 @@ Se NÃO, os motivos foram os seguintes:
 
 Direito à limitação do tratamento:
 
-Sim Não
+[nome]
 
 Se SIM, os fundamentos foram os seguintes:
 
@@ -843,7 +845,7 @@ Se NÃO, os fundamentos foram os seguintes:
 
 Comunicação aos destinatários da retificação ou apagamento ou limitação do tratamento dos dados pessoais.
 
-Sim Não
+[nome]
 
 Se SIM, quais os destinatários:
 
@@ -855,9 +857,9 @@ O (A) Funcionário(a)
 
 ## ANEXO I-C — Informação sobre o tratamento de dados e direitos dos titulares
 
-Responsável pelo tratamento de dados pessoais: Câmara Municipal de Alvito, com sede no Largo do Relógio, 1 em 7920-022 Alvito, contactável através do Website www.cm-alvito.pt ou correio eletrónico: geral@cmalvito.pt ou pelo telefone n.º 284 480 800, ou ainda presencialmente no horário de funcionamento da Câmara Municipal de Alvito.
+Responsável pelo tratamento de dados pessoais: Câmara Municipal de Alvito, com sede no Largo do Relógio, 1 em 7920-022 Alvito, contactável através do Website www.cm-alvito.pt ou correio eletrónico: geral@cmalvito.pt ou pelo telefone n.º [número], ou ainda presencialmente no horário de funcionamento da Câmara Municipal de Alvito.
 
-Encarregado de proteção de dados: O encarregado de proteção de dados da Câmara Municipal de Alvito, contactável através do correio eletrónico: protecaodedadospessoais@cm-alvito.pt ou pelo telefone n.º 284 480 800, ou ainda presencialmente no horário de funcionamento da Câmara Municipal de Alvito.
+Encarregado de proteção de dados: O encarregado de proteção de dados da Câmara Municipal de Alvito, contactável através do correio eletrónico: protecaodedadospessoais@cm-alvito.pt ou pelo telefone n.º [número], ou ainda presencialmente no horário de funcionamento da Câmara Municipal de Alvito.
 
 Finalidade do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou contratuais seja oficiosamente ou a requerimento dos titulares dos dados. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 
@@ -1011,7 +1013,7 @@ O(A) Funcionári(a)
 
 Contactos eletrónicos com a Câmara Municipal: Os contactos eletrónicos com a Câmara Municipal devem ser utilizados para a prestação ou solicitação de informações, incluindo dados pessoais, necessários para a prossecução pelo Município das suas atribuições legais, enquanto órgão da Administração Pública e para o cumprimento das obrigações legais o que poderá envolver pedidos de informação ou de esclarecimentos, procedimentos e atos administrativos, a realização de diligências pré-contratuais ou celebração de contratos ou outros atos relacionados com a atividade administrativa. Os demais contactos não serão tratados e serão eliminados.
 
-Titulares dos dados: São as pessoas singulares cujos dados pessoais são tratados pelo Município, na prossecução das suas obrigações legais. Responsável pelo tratamento: Câmara Municipal de Alvito, contactável através do Website http://www.cm-alvito.pt ou do e-mail: protecaodedadospessoais@cm-alvito.pt ou do telefone: 284 480 800 ou ainda, presencialmente, na morada indicada.
+Titulares dos dados: São as pessoas singulares cujos dados pessoais são tratados pelo Município, na prossecução das suas obrigações legais. Responsável pelo tratamento: Câmara Municipal de Alvito, contactável através do Website http://www.cm-alvito.pt ou do e-mail: protecaodedadospessoais@cm-alvito.pt ou do telefone: [número] ou ainda, presencialmente, na morada indicada.
 
 Finalidades do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimento dos titulares dos dados. O cumprimento pela Câmara Municipal das suas atribuições ou obrigações legais e das suas funções de interesse público ou autoridade pública enquanto órgão de administração pública. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 
@@ -1039,9 +1041,9 @@ O(A) Titular
 
 ## ANEXO II-A — Cláusula genérica
 
-Responsável pelo tratamento: Câmara Municipal de Alvito, com sede no Largo do Relógio, 1, 7920-022 Alvito, contactável através do Website http://www.cm-alvito.pt ou do e-mail: geral@cm-alvito.pt ou do telefone: 284 480 800 ou ainda, presencialmente, no Balcão Único.
+Responsável pelo tratamento: Câmara Municipal de Alvito, com sede no Largo do Relógio, 1, 7920-022 Alvito, contactável através do Website http://www.cm-alvito.pt ou do e-mail: geral@cm-alvito.pt ou do telefone: [número] ou ainda, presencialmente, no Balcão Único.
 
-Encarregado de proteção de dados: O encarregado de proteção de dados da Câmara Municipal de Alvito, contactável através do correio eletrónico: proteçãodedadospessoais@cm-Alvito.pt ou pelo telefone n.º 284 480 800, ou ainda presencialmente no horário de funcionamento da Câmara Municipal de Alvito.
+Encarregado de proteção de dados: O encarregado de proteção de dados da Câmara Municipal de Alvito, contactável através do correio eletrónico: proteçãodedadospessoais@cm-Alvito.pt ou pelo telefone n.º [número], ou ainda presencialmente no horário de funcionamento da Câmara Municipal de Alvito.
 
 Finalidade do tratamento de dados: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimento dos titulares dos dados. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 

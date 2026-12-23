@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2044/2010
 
-Por ter saído com inexactidão o aviso (extracto) n.º 16 005/2010, publicado no Diário da República, 2.ª série, n.º 155, de 11 de Agosto de 2010, relativo à nomeação, em regime de substituição, no cargo de adjunta de chefe de finanças, Ana Paula de Almeida Teixeira Robles Vasconcelos e Silva, no Serviço de Finanças do Porto 3, por vacatura do lugar, com efeitos a 3 de Maio de 2010, rectifica-se que onde se lê «a técnica de administração tributária, nível 2» deve ler-se «a técnica de administração tributária-adjunta, nível 3».
+Por ter saído com inexactidão o aviso (extracto) n.º 16 005/2010, publicado no Diário da República, 2.ª série, n.º 155, de 11 de Agosto de 2010, relativo à nomeação, em regime de substituição, no cargo de adjunta de chefe de finanças, [nome], no Serviço de Finanças do Porto 3, por vacatura do lugar, com efeitos a 3 de Maio de 2010, rectifica-se que onde se lê «a técnica de administração tributária, nível 2» deve ler-se «a técnica de administração tributária-adjunta, nível 3».
 
 27 de Setembro de 2010. - O Director de Serviços, Laudelino Pinheiro.
 

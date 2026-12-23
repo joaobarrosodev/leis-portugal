@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 A Casa de Chá da Boa Nova e as Piscinas de Marés de Leça da Palmeira, na freguesia de Leça da Palmeira, concelho de Matosinhos, distrito do Porto, foram classificadas como monumentos nacionais pelo [Decreto n.º 16/2011](https://diariodarepublica.pt/dr/detalhe/decreto/16-2011-673416), de 25 de maio.
 
-Os dois imóveis, da autoria do arquiteto Álvaro Siza Vieira e detendo caráter emblemático no panorama da arquitetura portuguesa do século xx, integram-se de forma notável na paisagem litoral.
+Os dois imóveis, da autoria do arquiteto [nome] e detendo caráter emblemático no panorama da arquitetura portuguesa do século xx, integram-se de forma notável na paisagem litoral.
 
 A fixação conjunta da zona especial de proteção (ZEP), sendo que cada um dos monumentos goza, por si, dos limites definidos na ZEP, atenta às especificidades do local e à sua relação com o edificado, resulta do entendimento da unidade da localização, topografia e pontos de vista.
 

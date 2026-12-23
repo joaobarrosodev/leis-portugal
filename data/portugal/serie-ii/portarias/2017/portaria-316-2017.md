@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 316/2017
 
-O Bloco da Carvalhosa (prédio de habitação coletiva) é uma obra exemplar, construída numa época particularmente complexa e difícil, em plenos anos quarenta do século xx, pelas dificuldades resultantes da Segunda Grande Guerra, pela vaga nacionalista do Regime do Estado Novo e pelas angústias e incertezas dos arquitetos portugueses face aos caminhos a trilhar. É neste contexto que a obra arquitetónica de Arménio Losa e Cassiano Barbosa, iniciada ainda nos anos trinta mas que atinge plena maturidade nos anos quarenta e cinquenta, se impõe pelo seu rigor e profissionalismo, alheia a ditames ou modas, conseguindo uma coerência conceptual que a passagem do tempo tem vindo a consagrar como excecional.
+O Bloco da Carvalhosa (prédio de habitação coletiva) é uma obra exemplar, construída numa época particularmente complexa e difícil, em plenos anos quarenta do século xx, pelas dificuldades resultantes da Segunda Grande Guerra, pela vaga nacionalista do Regime do Estado Novo e pelas angústias e incertezas dos arquitetos portugueses face aos caminhos a trilhar. É neste contexto que a obra arquitetónica de [nome], iniciada ainda nos anos trinta mas que atinge plena maturidade nos anos quarenta e cinquenta, se impõe pelo seu rigor e profissionalismo, alheia a ditames ou modas, conseguindo uma coerência conceptual que a passagem do tempo tem vindo a consagrar como excecional.
 
 O Bloco da Carvalhosa situa-se na Rua da Boavista, via que se prolonga pela avenida do mesmo nome até à Foz, e admite, na sua longa extensão, a convivência de edifícios contrastantes em cronologias, estilos, programas e dimensões. É essa realidade que permite que o edifício recue face ao plano da rua, assumindo-se como um objeto autónomo, literalmente como um bloco, pelo rigor da sua volumetria e impressiva fachada que se organiza através de um surpreendente pórtico de entrada que reinventa os códigos então em voga. A fachada impacta ainda pelo inusitado contraste entre a área central, com paramento preenchido por pequenos vãos (que reservam a intimidade das zonas de serviço) e os amplos envidraçados com varanda (que abrem as zonas sociais à luz natural e à cidade).
 

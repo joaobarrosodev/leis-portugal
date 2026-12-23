@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 950/2006
 
-Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 1 de Junho de 2006, que ratificou o despacho do seu presidente de 16 de Maio de 2006, Dr. Mário José Feliciano e Silva, juiz de direito, em exercício de funções no Tribunal Administrativo e Fiscal de Braga, foi destacado para o Tribunal Administrativo e Fiscal de Lisboa, por seis meses, com efeitos a partir de 22 de Maio de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 1 de Junho de 2006, que ratificou o despacho do seu presidente de 16 de Maio de 2006, Dr. [nome], juiz de direito, em exercício de funções no Tribunal Administrativo e Fiscal de Braga, foi destacado para o Tribunal Administrativo e Fiscal de Lisboa, por seis meses, com efeitos a partir de 22 de Maio de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 2 de Junho de 2006. - O Presidente, Manuel Fernando dos Santos Serra.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 No número do Diário da República, a seguir indicado, deve ser considerada a seguinte retificação:
 
-Por ter saído com inexatidão o [Aviso n.º 226/2023](https://diariodarepublica.pt/dr/detalhe/aviso/226-2023-205744046), publicado no Diário da República, 2.ª série, n.º 4, de 5 de janeiro de 2023, retifica-se que, a p. 164, onde se lê «Luciana Revez Rocha Barbosa Soares Faneco, técnica superior,» deve ler-se «Luciana Revez Rocha Barbosa Soares Faneco, diretora de unidade,».
+Por ter saído com inexatidão o [Aviso n.º 226/2023](https://diariodarepublica.pt/dr/detalhe/aviso/226-2023-205744046), publicado no Diário da República, 2.ª série, n.º 4, de 5 de janeiro de 2023, retifica-se que, a p. 164, onde se lê «[nome], técnica superior,» deve ler-se «[nome], diretora de unidade,».
 
 28 de abril de 2023. - O Diretor Central, Vasco Sérgio Costa.
 

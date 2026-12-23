@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 1672/2002
 
-Deliberação n.º 1672/2002. - A firma IREX - Promoção e Comercialização de Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Amoxicilina Irex, cápsula dura, 500 mg, concedida em 15 de Maio de 1973, consubstanciada na autorização com os registos n.os 9350520 e 4550794.
+Deliberação n.º 1672/2002. - A firma IREX - Promoção e Comercialização de Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], cápsula dura, 500 mg, concedida em 15 de Maio de 1973, consubstanciada na autorização com os registos n.os [número] e 4550794.
 
-A titular das AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Amoxicilina Irex, cápsula dura, 500 mg, nas apresentações de blister de 16 unidades e blister de 32 unidades.
+A titular das AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento [nome], cápsula dura, 500 mg, nas apresentações de blister de 16 unidades e blister de 32 unidades.
 
-Assim, a pedido da sociedade IREX - Promoção e Comercialização de Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Amoxicilina Irex, cápsula dura, 500 mg, consubstanciada nos registos n.º 9350520 e 4550794, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade IREX - Promoção e Comercialização de Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], cápsula dura, 500 mg, consubstanciada nos registos n.º 9350520 e [número], e anular os respectivos registos no INFARMED.
 
 Mais delibera o conselho de administração do INFARMED, nos termos do artigo 16.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, que a presente revogação seja publicada no Diário da República, 2.ª série.
 

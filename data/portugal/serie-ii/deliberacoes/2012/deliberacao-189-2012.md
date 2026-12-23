@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 189/2012
 
-Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, na redação dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, no n.º 3 do artigo 5.º do [Decreto-Lei n.º 219/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2007-638532), de 29 de maio, o Conselho Diretivo delibera subdelegar no seu Presidente, Prof. Doutor João Carvalho das Neves, a competência para a prática dos seguintes atos delegados por S. E. o Secretário de Estado da Saúde, através do [Despacho n.º 1278/2011](https://diariodarepublica.pt/dr/detalhe/despacho/1278-2011-2148153), publicado no Diário da República, 2.ª série, n.º 184, de 23 de setembro de 2011:
+Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, na redação dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, no n.º 3 do artigo 5.º do [Decreto-Lei n.º 219/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2007-638532), de 29 de maio, o Conselho Diretivo delibera subdelegar no seu Presidente, Prof. [nome], a competência para a prática dos seguintes atos delegados por S. E. o Secretário de Estado da Saúde, através do [Despacho n.º 1278/2011](https://diariodarepublica.pt/dr/detalhe/despacho/1278-2011-2148153), publicado no Diário da República, 2.ª série, n.º 184, de 23 de setembro de 2011:
 
 1 - Atribuir os subsídios previstos no orçamento do Serviço Nacional de Saúde desde que enquadrados em programas verticais previamente aprovados.
 

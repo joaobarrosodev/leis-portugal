@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:946874343:por
 title: Declaração de Retificação n.º 1056/2025/2
 short_title: null
-summary: Retificação do sumário do Aviso (extrato) n.º 28027/2025/2, sobre a contratação de José Miguel Cachulo Pereira como
-  professor adjunto do Instituto Superior de Contabilidade e Administração de Coimbra.
+summary: Retificação do sumário do Aviso (extrato) n.º 28027/2025/2, sobre a contratação de [nome] como professor adjunto
+  do Instituto Superior de Contabilidade e Administração de Coimbra.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ validation:
 
 # Declaração de Retificação n.º 1056/2025/2
 
-Por se ter constatado que o [Aviso (extrato) n.º 28027/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/28027-2025-945197530), publicado no Diário da República, 2.ª série, n.º 218, de 11 de novembro de 2025, sobre a contratação de José Miguel Cachulo Pereira como professor adjunto do Instituto Superior de Contabilidade e Administração de Coimbra, contém uma inexatidão no conteúdo do sumário, procede-se à sua retificação.
+Por se ter constatado que o [Aviso (extrato) n.º 28027/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/28027-2025-945197530), publicado no Diário da República, 2.ª série, n.º 218, de 11 de novembro de 2025, sobre a contratação de [nome] como professor adjunto do Instituto Superior de Contabilidade e Administração de Coimbra, contém uma inexatidão no conteúdo do sumário, procede-se à sua retificação.
 
 Assim, no sumário do [Aviso (extrato) n.º 28027/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/28027-2025-945197530), publicado no Diário da República, 2.ª série, n.º 218, de 11 de novembro de 2025, onde se lê:
 
-«Contratação de José Miguel Cachulo Pereira como professor adjunto da Escola Superior.»
+«Contratação de [nome] como professor adjunto da Escola Superior.»
 
 deve ler-se:
 
-«Contratação de José Miguel Cachulo Pereira como professor adjunto do Instituto Superior de Contabilidade e Administração de Coimbra.»
+«Contratação de [nome] como professor adjunto do Instituto Superior de Contabilidade e Administração de Coimbra.»
 
 7 de novembro de 2025. - O Chefe de Divisão do Departamento de Gestão de Recursos Humanos, João Maria Leitão Montezuma de Carvalho.
 

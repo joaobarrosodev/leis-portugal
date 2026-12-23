@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,12 +91,12 @@ Procedimento concursal para a constituição de relação jurídica de emprego p
 
 Tendo-se verificado inexactidão na lista unitária de ordenação final, cujo aviso (extracto) n.º 14668/2011, publicado no Diário da República, 2.ª série, n.º 139, de 21 de Julho de 2011, rectifica-se que onde se lê:
 
-«2.º Nuno Manuel Machado Contador: 5,85»
+«2.º [nome]: 5,85»
 
 deve ler-se:
 
-«2.º Nuno Manuel Machado Contador - 15,85»
+«2.º [nome] - 15,85»
 
-9 de Agosto de 2011. - Por subdelegação de competências da Vereadora dos Recursos Humanos, a Directora do Departamento de Administração Geral, Maria Paula Cordeiro Ascensão.
+9 de Agosto de 2011. - Por subdelegação de competências da Vereadora dos Recursos Humanos, a Directora do Departamento de Administração Geral, [nome].
 
 305013076

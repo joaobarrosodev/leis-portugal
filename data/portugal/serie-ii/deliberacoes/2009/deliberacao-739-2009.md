@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ Nos termos do disposto no n.º 1 do artigo 25.º dos Estatutos da Universidade d
 
 07.01 - 11B0 - A.C. - SFA.
 
-3) Delegar em cada um dos membros do Conselho Administrativo Prof. Doutor João Gabriel Monteiro Carvalho e Silva - Presidente, Prof. Doutor Luís José Proença Figueiredo Neves - Vogal, Mestre Sérgio Paulo da Conceição Vicente - Vogal, Judite de Almeida Ferreira - Vogal, a competência para autorizar o pagamento de despesas em sessão de pagamentos extra sessão ordinária do Conselho Administrativo, de acordo com as decisões tomadas nos respectivos processos de realização de despesa cabimentada, comprometida, processada e liquidada, em conjunto com outro membro do Conselho Administrativo, até ao montante de 1.250.000,00(euro)/anual, com vista a cumprir os prazos de pagamento definidos nas facturas evitando custos adicionais com juros de mora e coimas bem como a interrupção do fornecimento contínuo de bens e serviços.
+3) Delegar em cada um dos membros do Conselho Administrativo Prof. [nome] - Presidente, Prof. [nome] - Vogal, Mestre [nome] - Vogal, [nome] - Vogal, a competência para autorizar o pagamento de despesas em sessão de pagamentos extra sessão ordinária do Conselho Administrativo, de acordo com as decisões tomadas nos respectivos processos de realização de despesa cabimentada, comprometida, processada e liquidada, em conjunto com outro membro do Conselho Administrativo, até ao montante de 1.250.000,00(euro)/anual, com vista a cumprir os prazos de pagamento definidos nas facturas evitando custos adicionais com juros de mora e coimas bem como a interrupção do fornecimento contínuo de bens e serviços.
 
 Consideram-se ratificados os actos que, no âmbito das matérias atrás referidas hajam sido praticados entre 1 de Janeiro de 2009 e a data de publicação da presente Deliberação.
 

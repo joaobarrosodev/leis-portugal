@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Despacho n.º 19 480-AA/2007
 
-Sob proposta da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco e de acordo com o disposto no n.º 6 do despacho n.º 9288-M/2007, de 21 de Maio, aprovo o plano de estudos do ciclo de estudos de Design de Interiores e Equipamento da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco, criado pela [Portaria n.º 601/2003](https://diariodarepublica.pt/dr/detalhe/portaria/601-2003-670350), de 21 de Julho, cuja designação foi alterada pela [Portaria n.º 1309/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1309-2003-437011), de 25 de Novembro, e cuja adequação foi registada através do despacho n.º 9288-M/2007, de 21 de Maio.
+Sob proposta da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco e de acordo com o disposto no n.º 6 do despacho n.º 9288-M/[número], de 21 de Maio, aprovo o plano de estudos do ciclo de estudos de Design de Interiores e Equipamento da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco, criado pela [Portaria n.º 601/2003](https://diariodarepublica.pt/dr/detalhe/portaria/601-2003-670350), de 21 de Julho, cuja designação foi alterada pela [Portaria n.º 1309/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1309-2003-437011), de 25 de Novembro, e cuja adequação foi registada através do despacho n.º 9288-M/[número], de 21 de Maio.
 
 ###### Artigo 1.º
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:204118897:por
 title: Deliberação n.º 1308/2022
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Tânia Cristina Ceris de Lima para exercer o cargo de chefe de
-  divisão do Gabinete de Processamento da Prestação Convencionada (GPPC) da ADSE, I. P.
+summary: Designação, em regime de substituição, da licenciada [nome] para exercer o cargo de chefe de divisão do Gabinete
+  de Processamento da Prestação Convencionada (GPPC) da ADSE, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Considerando a vacatura do cargo de chefia correspondente ao Gabinete de Process
 
 Considerando que importa proceder à designação do dirigente daquela unidade orgânica de forma a garantir o seu normal funcionamento, ainda que em regime de substituição;
 
-Designa-se, em regime de substituição, nos termos do n.º 1 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, que aprovou o Estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, a licenciada Tânia Cristina Ceris de Lima, técnica superior do Instituto de Proteção e Assistência na Doença, I. P. (ADSE, I. P.), para exercer o cargo de chefe de divisão do Gabinete de Processamento da Prestação Convencionada (GPPC) da ADSE, I. P.;
+Designa-se, em regime de substituição, nos termos do n.º 1 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, que aprovou o Estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, a licenciada [nome], técnica superior do Instituto de Proteção e Assistência na Doença, I. P. (ADSE, I. P.), para exercer o cargo de chefe de divisão do Gabinete de Processamento da Prestação Convencionada (GPPC) da ADSE, I. P.;
 
 A nomeada possui os requisitos legais exigidos para provimento no respetivo cargo dirigente, bem como as capacidades, experiência e conhecimentos adequados ao perfil do lugar a prover, conforme Sinopse Curricular anexa.
 
@@ -105,40 +107,6 @@ A designação produz efeitos desde 1 de novembro de 2022.
 
 Sinopse curricular
 
-I - Identificação:
-
-Nome: Tânia Cristina Ceris de Lima.
-
-II - Habilitações Literárias:
-
-Licenciatura em Gestão Comercial e de Produção pela Escola Superior Tecnologia e Gestão Viseu.
-
-III - Experiência profissional relevante:
-
-Desde janeiro de 2022, funções de técnica superior no Gabinete de Investigação para Deteção do Desperdício, Abuso e Fraude e da Proteção de Dados, ADSE, I. P.;
-
-De 19 de maio de 2021 a janeiro de 2022, funções de técnica superior no Gabinete de Planeamento, Controlo e Auditoria, ADSE, I. P.;
-
-De 1 de outubro de 2021 a maio de 2022, funções de técnica superior no Gabinete de Processamento da Prestação Convencionada, ADSE, I. P.;
-
-De 1 de abril de 2018 a outubro 2021, funções de técnica superior no Gabinete de Gestão do Atendimento - Loja ADSE Porto;
-
-De 1 de setembro de 2017 a 31 de março de 2018, funções de técnica superior na Segurança Social de Aveiro;
-
-Em 1 de julho de 2012 ingressou na Direção-Geral de Proteção Social aos Trabalhadores em Funções Públicas (ADSE) onde desempenhou funções de técnica superior na Divisão de Controlo da Prestação Convencionada até 31 de agosto de 2017.
-
-IV - Formação profissional:
-
-Frequentou diversas ações de formação, das quais destaca:
-
-Excel Power BI Desktop (Galileu, 2021);
-
-Microsoft Excel (Galileu, 2021);
-
-Curso Executivo Business Analytics (Católica Porto Business School, 2020);
-
-Gestão e Avaliação de Desempenho - SIADAP 3 (2019); Curso de Estudos Avançados em Gestão Pública (INA, 2011/12);
-
-Curso de Especialização em Análise de Dados (ESTGV, 2009/10).
+[…]
 
 315858265

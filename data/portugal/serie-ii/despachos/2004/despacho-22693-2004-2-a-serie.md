@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Despacho n.º 22693/2004 (2.ª série)
 
-Despacho n.º 22 693/2004 (2.ª série). - 1 - A seu pedido, exonero o licenciado Carlos Miguel Vallere Pinheiro de Oliveira do cargo de coordenador da Unidade de Missão, Inovação e Conhecimento para que havia sido nomeado pela [Resolução do Conselho de Ministros n.º 77/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/77-2002-303380), de 26 de Outubro.
+Despacho n.º 22 693/2004 (2.ª série). - 1 - A seu pedido, exonero o licenciado [nome] do cargo de coordenador da Unidade de Missão, Inovação e Conhecimento para que havia sido nomeado pela [Resolução do Conselho de Ministros n.º 77/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/77-2002-303380), de 26 de Outubro.
 
 2 - Este despacho produz efeitos a partir de 16 de Setembro de 2004.
 

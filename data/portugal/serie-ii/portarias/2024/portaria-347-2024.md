@@ -31,7 +31,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:888686988:por#n-5'
     detail: 5 - Determinar que a presente portaria revoga a [Portaria n.º 347/2024], de 27 de fevereiro.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 Em novembro de 2016, a Organização do Tratado Atlântico Norte (NATO) estabeleceu a Operação Sea Guardian, com o objetivo de contribuir para a promoção de um ambiente marítimo seguro e protegido na região do Mediterrâneo, através do reforço da consciência situacional marítima, da luta contra o terrorismo e da capacidade de segurança no mar Mediterrâneo.
 
-A operação Sea Guardian colabora com outras instituições e organizações, fornecendo apoio à operação militar da União Europeia EUNAVFORMED IRINI, além de beneficiar da atribuição, na modalidade de apoio associado, tanto durante os trânsitos, quanto durante a participação na missão principal, de navios e aeronaves portugueses que venham a ser empenhados na área de operações, em benefício desta.
+A operação Sea Guardian colabora com outras instituições e organizações, fornecendo apoio à operação militar da União Europeia [nome], além de beneficiar da atribuição, na modalidade de apoio associado, tanto durante os trânsitos, quanto durante a participação na missão principal, de navios e aeronaves portugueses que venham a ser empenhados na área de operações, em benefício desta.
 
 Portugal, como membro da NATO, reafirma o seu forte compromisso com esta organização e reitera o seu empenho nos esforços internacionais para a manutenção da paz, prosseguindo assim na Operação Sea Guardian.
 
@@ -128,7 +130,7 @@ Assim:
 
 Ao abrigo do disposto no n.º 1 do artigo 12.º e nas alíneas f) e n) do n.º 3 do artigo 14.º da Lei de Defesa Nacional aprovada pela [Lei Orgânica n.º 1-B/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/52-2009-492378), de 7 de julho, na sua redação atual, no n.º 3 do artigo 11.º da LOBOFA, aprovada pela [Lei Orgânica n.º 2/2021](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), de 9 de agosto, no n.º 1 do artigo 2.º do [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual, e no n.º 5 da [Portaria n.º 87/99](https://diariodarepublica.pt/dr/detalhe/portaria/87-1999-1165762), publicada no Diário da República, 2.ª série, n.º 23, de 28 de janeiro de 1999, manda o Governo, pela Ministra da Defesa Nacional, o seguinte:
 
-1 - Autorizar o Chefe do Estado-Maior-General das Forças Armadas a empregar e a sustentar, como contributo de Portugal para a Operação Sea Guardian da NATO, com a possibilidade de emprego simultâneo na Operação EUNAVFORMED IRINI, durante o ano 2024:
+1 - Autorizar o Chefe do Estado-Maior-General das Forças Armadas a empregar e a sustentar, como contributo de Portugal para a Operação Sea Guardian da NATO, com a possibilidade de emprego simultâneo na Operação [nome], durante o ano 2024:
 
 a) 1 (um) submarino (SSG) com um efetivo de até 33 (trinta e três) militares, por um período de até 80 (oitenta) dias (incluindo trânsitos);
 
@@ -136,7 +138,7 @@ b) 1 (uma) aeronave de patrulhamento marítimo P-3C CUP+ e respetiva tripulaçã
 
 c) 1 (uma) aeronave de patrulhamento marítimo P-3C CUP+ e respetiva tripulação com até 46 (quarenta e seis) militares, com 80 (oitenta) horas de voo (excluindo trânsitos), por um período de até 30 (trinta) dias.
 
-2 - Autorizar a atribuição, em benefício da Operação EUNAVFORMED IRINI, e na modalidade de apoio associado, dos navios e aeronaves portugueses que venham a ser empenhados na área de operações, durante a participação na referida operação, e sem prejuízo da Operação Sea Guardian, incluindo os respetivos trânsitos.
+2 - Autorizar a atribuição, em benefício da Operação [nome], e na modalidade de apoio associado, dos navios e aeronaves portugueses que venham a ser empenhados na área de operações, durante a participação na referida operação, e sem prejuízo da Operação Sea Guardian, incluindo os respetivos trânsitos.
 
 3 - Considerar, para efeitos do disposto no [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual, para a operação Sea Guardian, a área definida na respetiva ordem de operações.
 

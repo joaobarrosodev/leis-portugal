@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -523,17 +525,17 @@ Lisboa, 15 de julho de 2014.
 
 Pela Entidade Empregadora Pública:
 
-José Maria Teixeira Leite Martins; Secretário de Estado da Administração Pública
+[nome]; Secretário de Estado da Administração Pública
 
-Adriano Fraxenet de Chuquere Gonçalves da Cunha, Vice-Procurador-Geral da República
+[nome], Vice-Procurador-Geral da República
 
-Carlos Adérito da Silva Teixeira, Secretário da Procuradoria-Geral da República
+[nome], Secretário da Procuradoria-Geral da República
 
 Pela Associação Sindical:
 
-Maria Helena Correia Silva Rodrigues, na qualidade de Presidente da Direção do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos
+[nome], na qualidade de Presidente da Direção do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos
 
-Jorge Alves Pereira, na qualidade de Vice-Presidente do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
+[nome], na qualidade de Vice-Presidente do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
 
 Depositado em 7 de outubro de 2014, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 121/2014, a fls. 25 do livro n.º 1.
 

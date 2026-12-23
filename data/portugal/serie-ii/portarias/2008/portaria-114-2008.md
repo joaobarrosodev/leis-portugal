@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ Manda o Chefe do Estado-Maior da Armada, promover no posto de Guarda-Marinha Alu
 
 Médicos Navais
 
-24702 Tiago Filipe de Melo Porfírio Costa
+[número] [nome]
 
-20302 Leonor Neto Lopes
+[número] [nome]
 
-20402 Andreia Filipa Guedes Teixeira
+[número] [nome]
 
-20502 Moises Alexandre de Santos Henriques
+[número] [nome]
 
-20002 Cristina Isabel Vaz Pereira
+[número] [nome]
 
 1. Os vencimentos do novo posto são devidos a partir de 01 de Outubro de 2007, nos termos do número 2 do artigo 69.º do Estatuto dos Militares das Forças Armadas.
 

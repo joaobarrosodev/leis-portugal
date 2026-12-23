@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,15 +96,15 @@ validation:
 
 # Deliberação n.º 184/2002
 
-Deliberação n.º 184/2002. - Deliberação sobre a transmissão de alvará para o exercício de radiodifusão sonora de Rádio Ateneu - Ateneu Artístico Vilafranquense para Sociedade Paivimo - Empreendimentos Imobiliários, Lda. - 1 - Em 18 de Outubro de 2001 deu entrada na Alta Autoridade para a Comunicação Social (AACS) um pedido de transmissão do alvará para o exercício de radiodifusão sonora denominado Rádio Ateneu, na frequência de 88,2MHz, do concelho de Vila Franca de Xira, de que é titular Rádio Ateneu - Ateneu Artístico Vilafranquense, a favor de Sociedade Paivimo - Empreendimentos Imobiliários, Lda., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser concedida a devida autorização.
+Deliberação n.º 184/2002. - Deliberação sobre a transmissão de alvará para o exercício de radiodifusão sonora de Rádio Ateneu - [nome] para Sociedade Paivimo - Empreendimentos Imobiliários, Lda. - 1 - Em 18 de Outubro de 2001 deu entrada na Alta Autoridade para a Comunicação Social (AACS) um pedido de transmissão do alvará para o exercício de radiodifusão sonora denominado Rádio Ateneu, na frequência de 88,2MHz, do concelho de Vila Franca de Xira, de que é titular Rádio Ateneu - [nome], a favor de Sociedade Paivimo - Empreendimentos Imobiliários, Lda., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser concedida a devida autorização.
 
 2 - A AACS, para cumprimento desta sua atribuição, analisou, de acordo com o estipulado no [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, os seguintes documentos:
 
-2.1 - Da entidade transmitente, Rádio Ateneu - Ateneu Artístico Vilafranquense:
+2.1 - Da entidade transmitente, Rádio Ateneu - [nome]:
 
 a) Requerimento a solicitar a autorização de transmissão de alvará para o exercício de radiodifusão sonora;
 
-b) Cópia da acta da assembleia geral extraordinária da sociedade da Rádio Ateneu - Ateneu Artístico Vilafranquense de 20 de Agosto de 2001, em que consta a autorização de transmissão do alvará para a entidade adquirente;
+b) Cópia da acta da assembleia geral extraordinária da sociedade da Rádio Ateneu - [nome] de 20 de Agosto de 2001, em que consta a autorização de transmissão do alvará para a entidade adquirente;
 
 c) Cópia do alvará para o exercício de radiodifusão sonora, no concelho de Vila Franca de Xira, de 9 de Maio de 1989;
 
@@ -124,7 +126,7 @@ f) Estatuto editorial.
 
 3 - Da análise dos referidos elementos, conclui-se que:
 
-3.1 - A Rádio Ateneu - Ateneu Artístico Vilafranquense deseja transmitir o seu alvará, que detém há mais de três anos, para a Sociedade Paivimo - Empreendimentos Imobiliários, Lda., pelo que se encontra preenchido o requisito temporal estabelecido no n.º 1 do artigo 15.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio.
+3.1 - A Rádio Ateneu - [nome] deseja transmitir o seu alvará, que detém há mais de três anos, para a Sociedade Paivimo - Empreendimentos Imobiliários, Lda., pelo que se encontra preenchido o requisito temporal estabelecido no n.º 1 do artigo 15.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio.
 
 3.2 - A Sociedade Paivimo - Empreendimentos Imobiliários, Lda., é uma pessoa colectiva, satisfazendo assim o exigido pelo disposto no n.º 1 do artigo 2.º do decreto-lei acima referido.
 
@@ -138,8 +140,8 @@ f) Estatuto editorial.
 
 3.7 - Analisado o estudo de viabilidade económico-financeiro apresentado, verifica-se que estão satisfeitas as condições tidas como necessárias à viabilização do parecer favorável desta Alta Autoridade.
 
-4 - Nestes termos, a AACS, analisado o processo relativo ao pedido de transmissão do alvará para o exercício de radiodifusão sonora da Rádio Ateneu - Ateneu Artístico Vilafraquense a favor de Sociedade Paivimo - Empreendimentos Imobiliários, Lda., delibera, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, autorizar a transmissão do referido alvará, do concelho de Vila Franca de Xira, que emite em FM, na frequência de 88,2MHz.
+4 - Nestes termos, a AACS, analisado o processo relativo ao pedido de transmissão do alvará para o exercício de radiodifusão sonora da Rádio Ateneu - [nome] a favor de Sociedade Paivimo - Empreendimentos Imobiliários, Lda., delibera, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, autorizar a transmissão do referido alvará, do concelho de Vila Franca de Xira, que emite em FM, na frequência de 88,2MHz.
 
-Esta deliberação foi aprovada por unanimidade, com votos a favor de Fátima Resende (relatora), juiz-conselheiro Armando Torres Paulo (presidente), José Garibaldi (vice-presidente), Artur Portela, Sebastião Lima Rego, Joel Frederico da Silveira, Maria de Lurdes Monteiro, Jorge Pegado Liz, Carlos Veiga Pereira e José Manuel Mendes.
+Esta deliberação foi aprovada por unanimidade, com votos a favor de [nome] (relatora), juiz-conselheiro [nome] (presidente), [nome] (vice-presidente), [nome], [nome], [nome], [nome], [nome], [nome].
 
 6 de Fevereiro de 2002. - O Presidente, Armando Torres Paulo.

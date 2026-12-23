@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,18 +150,18 @@ k) Cinco exemplares da dissertação ou doutoramento a que se refere a alínea b
 
 10 - Após deliberação do conselho científico, foram designados para integrar o júri do concurso os seguintes elementos:
 
-Presidente - Prof. José António Mendes Viegas Soares, presidente do conselho científico da Escola Superior de Comunicação Social.
+Presidente - Prof. [nome], presidente do conselho científico da Escola Superior de Comunicação Social.
 
 Vogais efectivos:
 
-Prof. Doutor Tito Manuel Pereira Cardoso e Cunha, professor associado da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
+Prof. [nome], professor associado da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 
-Prof. Doutor Júlio Montero Diaz, professor titular da Faculdade de Ciências da Informação da Universidade Complutense de Madrid.
+Prof. [nome], professor titular da Faculdade de Ciências da Informação da Universidade Complutense de Madrid.
 
 Vogais suplentes:
 
-Prof.ª Doutora Isabel Maria de Nascimento Simões Ferreira, professora-coordenadora da Escola Superior de Comunicação Social.
+Prof.ª [nome], professora-coordenadora da Escola Superior de Comunicação Social.
 
-Prof.ª Maria Emília Fialho de Sousa, professora-coordenadora da Escola Superior de Comunicação Social.
+Prof.ª [nome], professora-coordenadora da Escola Superior de Comunicação Social.
 
 28 de Julho de 2004. - O Presidente do Conselho Directivo, António José da Cruz Belo.

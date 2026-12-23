@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,35 +86,35 @@ validation:
 
 Deliberação n.º 393/2006 - AP. - Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia de 9 de Março de 2006:
 
-Maria José Nunes da Silva - nomeada auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
+[nome] - nomeada auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
 
-Susana Alexandra Fernandes Costa Lopes - nomeada auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
+[nome] - nomeada auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
 
-Luís Júlio Almeida Fernandes - nomeado auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
+[nome] - nomeado auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
 
-António Nunes da Cruz - nomeado auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
+[nome] - nomeado auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
 
-Rui Manuel Teixeira Pinto - nomeado auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
+[nome] - nomeado auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
 
-Carla Cristina Lourenço Assunção Eiras - nomeada auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
+[nome] - nomeada auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
 
-Emília Alves Pinto - nomeada auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
+[nome] - nomeada auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
 
-Narcisa Monteiro Rodrigues - nomeada auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
+[nome] - nomeada auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
 
-Maria Alcinda Pinho Almeida - nomeada auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
+[nome] - nomeada auxiliar de acção médica principal, 1.º escalão, índice 181, com efeitos a 9 de Março de 2006.
 
-Joaquim Augusto Grabulho - nomeado auxiliar de acção médica principal, 3.º escalão, índice 204, com efeitos a 9 de Março de 2006.
+[nome] - nomeado auxiliar de acção médica principal, 3.º escalão, índice 204, com efeitos a 9 de Março de 2006.
 
-Margarida Conceição Marinho - nomeada auxiliar de acção médica principal, 3.º escalão, índice 204, com efeitos a 9 de Março de 2006.
+[nome] - nomeada auxiliar de acção médica principal, 3.º escalão, índice 204, com efeitos a 9 de Março de 2006.
 
-Maria Helena Lourenço Sampaio - nomeada auxiliar de acção médica principal, 3.º escalão, índice 204, com efeitos a 9 de Março de 2006.
+[nome] - nomeada auxiliar de acção médica principal, 3.º escalão, índice 204, com efeitos a 9 de Março de 2006.
 
-Berta Joaquina Neves Milheiro - nomeada auxiliar de acção médica principal, 3.º escalão, índice 204, com efeitos a 9 de Março de 2006.
+[nome] - nomeada auxiliar de acção médica principal, 3.º escalão, índice 204, com efeitos a 9 de Março de 2006.
 
-Maria Margarida Oliveira Ferreira Coelho - nomeada auxiliar de acção médica principal, 3.º escalão, índice 204, com efeitos a 9 de Março de 2006.
+[nome] - nomeada auxiliar de acção médica principal, 3.º escalão, índice 204, com efeitos a 9 de Março de 2006.
 
-Maria Céu Nogueira Santos - nomeada auxiliar de acção médica principal, 3.º escalão, índice 204, com efeitos a 9 de Março de 2006.
+[nome] - nomeada auxiliar de acção médica principal, 3.º escalão, índice 204, com efeitos a 9 de Março de 2006.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

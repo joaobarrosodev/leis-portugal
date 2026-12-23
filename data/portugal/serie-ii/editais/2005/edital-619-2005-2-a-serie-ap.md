@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 619/2005 (2.ª série) - AP
 
-Edital n.º 619/2005 (2.ª série) - AP. - O Dr. Carlos Manuel Faia São Martinho Gomes, vice-presidente da Câmara Municipal do Fundão, torna público que a Câmara Municipal do Fundão, em sua reunião ordinária realizada no dia 6 de Setembro de 2005, e a Assembleia Municipal, em sessão realizada no dia 24 de Setembro do corrente ano, no uso das competências atribuídas pelos artigos 64.º, n.º 7, alínea a), e 53.º, n.º 2, alínea a), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, aprovaram o projecto de regulamento municipal de trânsito que a seguir se publica.
+Edital n.º 619/2005 (2.ª série) - AP. - O Dr. [nome], vice-presidente da Câmara Municipal do Fundão, torna público que a Câmara Municipal do Fundão, em sua reunião ordinária realizada no dia 6 de Setembro de 2005, e a Assembleia Municipal, em sessão realizada no dia 24 de Setembro do corrente ano, no uso das competências atribuídas pelos artigos 64.º, n.º 7, alínea a), e 53.º, n.º 2, alínea a), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, aprovaram o projecto de regulamento municipal de trânsito que a seguir se publica.
 
 Mais torna público que, nos termos do disposto nos artigos 117.º e 118.º do Código do Procedimento Administrativo, se submete o projecto a apreciação pública pelo prazo de 30 dias contados da data de publicação deste edital na 2.ª série do Diário da República, cujo processo se encontra à disposição de todos os interessados na Secção de Atendimento e Apoio ao Munícipe, da Divisão Administrativa e Relações Públicas, desta Câmara Municipal, no horário normal de expediente, e se convidam todos os munícipes e interessados a formular as observações e sugestões que entendam convenientes, as quais podem ser apresentadas, por escrito e durante aquele prazo, na referida Secção.
 

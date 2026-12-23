@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -790,7 +792,7 @@ Preço dos bilhetes:
 
 € 2,00 para desempregados, crianças e jovens com idade inferior a 16 anos, estudantes e adultos com mais de 65 anos;
 
-€ 2,00 para o Cine Paraíso.
+€ 2,00 para o [nome].
 
 Escalão C - Espetáculos de todas as áreas artísticas com custos de produção inferiores a € 5.000,00
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 314/2000 - AP. - Por deliberação do conselho de admininistração de 19 de Outubro de 1999:
 
-Rui Rodrigues Gramacho, programador-adjunto de 1.ª classe, escalão 4, índice 365, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - nomeado, definitivamente, precedendo concurso, programador, escalão 1, índice 390, do quadro do mesmo Subgrupo Hospitalar, com efeitos desde 19 de Outubro de 1999, por ter sido declarada a urgente conveniência de serviço, uma vez que foi dispensado do estágio.
+[nome], programador-adjunto de 1.ª classe, escalão 4, índice 365, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - nomeado, definitivamente, precedendo concurso, programador, escalão 1, índice 390, do quadro do mesmo Subgrupo Hospitalar, com efeitos desde 19 de Outubro de 1999, por ter sido declarada a urgente conveniência de serviço, uma vez que foi dispensado do estágio.
 
 26 de Janeiro de 2000. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

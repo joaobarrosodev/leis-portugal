@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,13 +131,13 @@ validation:
 
 Regulamento específico do concurso especial - Condições de acesso e de ingresso dos estudantes internacionais
 
-Nos termos dos Estatutos da Escola Superior de Educação João de Deus aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior datado de 27 de julho de 2009 e do RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, e ainda nos termos e para os efeitos do artigo 16.º-A do [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010) de 16.07 na redação que lhe foi dada pelo [Decreto-Lei n.º 11/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2020-131016733) de 2 de abril a Direção da Escola ouvido o Conselho Técnico-Científico, que deu parecer favorável, aprovou o presente regulamento, pelo que vem a Associação de Jardins-Escolas João de Deus, Entidade Instituidora da Escola Superior de Educação João de Deus, promover a publicação na 2.ª série do Diário da República, do Regulamento específico do concurso especial - Condições de acesso e de ingresso dos estudantes internacionais.
+Nos termos dos Estatutos da Escola Superior de Educação [nome] aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior datado de 27 de julho de 2009 e do RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, e ainda nos termos e para os efeitos do artigo 16.º-A do [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010) de 16.07 na redação que lhe foi dada pelo [Decreto-Lei n.º 11/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2020-131016733) de 2 de abril a Direção da Escola ouvido o Conselho Técnico-Científico, que deu parecer favorável, aprovou o presente regulamento, pelo que vem a Associação de Jardins-Escolas [nome], Entidade Instituidora da Escola Superior de Educação [nome], promover a publicação na 2.ª série do Diário da República, do Regulamento específico do concurso especial - Condições de acesso e de ingresso dos estudantes internacionais.
 
-6 de outubro de 2020. - O Presidente da Direção da Associação de Escolas João de Deus - Entidade Instituidora da Escola Superior de Educação João de Deus, Prof. Doutor António de Deus Ramos Ponces de Carvalho.
+6 de outubro de 2020. - O Presidente da Direção da Associação de Escolas [nome] - Entidade Instituidora da Escola Superior de Educação [nome], Prof. Doutor António de Deus Ramos Ponces de Carvalho.
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento tem como objeto estabelecer o regime de acesso e ingresso nos cursos em funcionamento na Escola Superior de Educação João de Deus (ESEJD) por estudantes internacionais, ao abrigo do artigo 14.º, do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na redação dada pelo [Decreto-Lei n.º 62/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2018-115924012), de 6 de agosto.
+O presente regulamento tem como objeto estabelecer o regime de acesso e ingresso nos cursos em funcionamento na Escola Superior de Educação [nome] (ESEJD) por estudantes internacionais, ao abrigo do artigo 14.º, do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na redação dada pelo [Decreto-Lei n.º 62/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2018-115924012), de 6 de agosto.
 
 ###### Artigo 2.º — Âmbito
 
@@ -235,7 +237,7 @@ c) A realização na ESEJD de uma prova destinada à verificação da satisfaç�
 
 1 - As candidaturas são apresentadas diretamente na Secretaria da ESEJD, de acordo com a definição de fases e prazo de candidatura.
 
-2 - As fases e o prazo de apresentação da candidatura são anualmente fixados, pelo Diretor da ESEJD, nos termos da legislação em vigor e divulgados no site da Escola Superior de Educação João de Deus.
+2 - As fases e o prazo de apresentação da candidatura são anualmente fixados, pelo Diretor da ESEJD, nos termos da legislação em vigor e divulgados no site da Escola Superior de Educação [nome].
 
 3 - A candidatura à matrícula e à inscrição é realizada através do concurso especial a que se refere o artigo 4.º, mediante a verificação do cumprimento das condições de acesso e de ingresso previstas nos artigos 5.º e 7.º deste regulamento.
 
@@ -297,7 +299,7 @@ e) Outros serviços solicitados.
 
 ###### Artigo 15.º — Parecer do Conselho Técnico-Científico
 
-Consultado para o efeito, o Conselho Técnico-Científico da Escola Superior de Educação João de Deus deu parecer favorável a este Regulamento.
+Consultado para o efeito, o Conselho Técnico-Científico da Escola Superior de Educação [nome] deu parecer favorável a este Regulamento.
 
 ###### Artigo 16.º — Entrada em vigor
 

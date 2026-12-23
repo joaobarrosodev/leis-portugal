@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,21 +94,21 @@ No n.º 8, onde se lê:
 
 «8 - Júri - o júri é composto pelos seguintes elementos:
 
-a) Presidente: Adélia Neves de Almeida, chefe de divisão.
+a) Presidente: [nome], chefe de divisão.
 
-b) Vogais efectivos: Cláudia Maria da Silva Monteiro de Oliveira, técnica superior, e Luís Carlos da Rocha Brandão de Almeida, coordenador técnico, sendo designado o primeiro para substituir o presidente nas suas faltas e impedimentos.
+b) Vogais efectivos: [nome], técnica superior, e [nome], coordenador técnico, sendo designado o primeiro para substituir o presidente nas suas faltas e impedimentos.
 
-c) Vogais suplentes: Valdemar António dos Santos Pinho Noites, coordenador técnico, e Teresa Maria Quaresma Silva, técnica superior.»
+c) Vogais suplentes: [nome], coordenador técnico, e [nome], técnica superior.»
 
 deve ler-se
 
 «8 - Júri - o júri é composto pelos seguintes elementos
 
-a) Presidente: Adélia Neves de Almeida, técnica superior.
+a) Presidente: [nome], técnica superior.
 
-b) Vogais efectivos: Cláudia Maria da Silva Monteiro de Oliveira, e Teresa Maria Quaresma Silva, técnicas superiores, sendo designado o primeiro para substituir o presidente nas suas faltas e impedimentos.
+b) Vogais efectivos: [nome], e [nome], técnicas superiores, sendo designado o primeiro para substituir o presidente nas suas faltas e impedimentos.
 
-c) Vogais suplentes: Fernando Gonçalves e Paula Brandão Pinto, técnicos superiores.»
+c) Vogais suplentes: [nome], técnicos superiores.»
 
 24 de Setembro de 2009. - A Presidente do Júri, Adélia Neves de Almeida.
 

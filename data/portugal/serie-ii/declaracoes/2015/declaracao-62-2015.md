@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 62/2015
 
-Para os efeitos consignados nos n.os 4 e 5, do artigo 98.º e do n.º 2 do artigo 99.º do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 1 de setembro, alterado pela Lei n.º 66/2104 de 28 de agosto, faz-se saber ao Guarda n.º 1846097, António dos Santos Ferreira, na Situação de Reforma, adstrito a este Comando, com morada conhecida em Travessa do Carneiro, n.º 11, 1.º, dto, 5400 Chaves, de momento ausente em parte incerta, que se encontra pendente o Processo Disciplinar n.º 353/14CTVRL, no qual foi deduzida acusação, sendo por esta via citado para apresentar a sua defesa no prazo de 45 dias contados da data de publicação do presente aviso.
+Para os efeitos consignados nos n.os 4 e 5, do artigo 98.º e do n.º 2 do artigo 99.º do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 1 de setembro, alterado pela Lei n.º 66/2104 de 28 de agosto, faz-se saber ao Guarda n.º [número], [nome], na Situação de Reforma, adstrito a este Comando, com morada conhecida em Travessa [morada], 5400 Chaves, de momento ausente em parte incerta, que se encontra pendente o Processo Disciplinar n.º 353/14CTVRL, no qual foi deduzida acusação, sendo por esta via citado para apresentar a sua defesa no prazo de 45 dias contados da data de publicação do presente aviso.
 
 3 de março de 2015. - O Comandante do Comando Territorial de Vila Real, João Manuel da Conceição de Oliveira, Coronel.
 

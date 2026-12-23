@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,12 +98,12 @@ Ao abrigo do n.º 2 do artigo 12.º do Regulamento de Publicação de Atos no Di
 
 No segundo parágrafo do n.º 1 onde se lê:
 
-«A mestre Catarina Cristo Pereira, como consultora principal, com efeitos a partir de 1 de maio de 2022;»
+«A mestre [nome], como consultora principal, com efeitos a partir de 1 de maio de 2022;»
 
 deve ler-se:
 
-«A mestre Catarina Cristino Pereira, como consultora principal, com efeitos a partir de 1 de maio de 2022;»
+«A mestre [nome], como consultora principal, com efeitos a partir de 1 de maio de 2022;»
 
-27/04/2022. - O Diretor do PlanAPP, Centro de Competências de Planeamento, de Políticas e de Prospetiva da Administração Pública, Paulo Simões Areosa Feio.
+27/04/2022. - O Diretor do PlanAPP, Centro de Competências de Planeamento, de Políticas e de Prospetiva da Administração Pública, [nome].
 
 315294245

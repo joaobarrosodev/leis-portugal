@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,8 +91,8 @@ validation:
 
 Delegação de poderes
 
-Nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega os poderes para a prática de todos os atos necessários à instrução dos processos em curso nos respetivos departamentos e unidades, incluindo a convocatória e a condução da audiência de conciliação e a inquirição de testemunhas, bem como os necessários ao indeferimento liminar de requerimentos não identificados e daqueles cujo pedido seja ininteligível ou omisso, e ainda os necessários ao conhecimento das questões prévias dos processos e respetiva decisão e os necessários ao arquivamento e o indeferimento de queixas em casos de manifesta simplicidade, nomeadamente, por manifesta incompetência da ERC, por manifesta ilegitimidade do requerente e por manifesta simplicidade do pedido, no licenciado José Paulo de Magalhães Correia de Matos, Diretor do Departamento Jurídico, no mestre Telmo António Freire Gonçalves da Silva, Coordenador da Unidade de Análise de Media e de Sondagens, na licenciada Marta Alexandra da Silva Carvalho, Coordenadora da Unidade de Fiscalização, na licenciada Ana Cristina Teixeira de Mira Godinho, Coordenadora da Unidade de Registos, e na mestre Tânia Manuela Morais Loja Soares, Coordenadora da Unidade de Monitorização e Estatística.
+Nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega os poderes para a prática de todos os atos necessários à instrução dos processos em curso nos respetivos departamentos e unidades, incluindo a convocatória e a condução da audiência de conciliação e a inquirição de testemunhas, bem como os necessários ao indeferimento liminar de requerimentos não identificados e daqueles cujo pedido seja ininteligível ou omisso, e ainda os necessários ao conhecimento das questões prévias dos processos e respetiva decisão e os necessários ao arquivamento e o indeferimento de queixas em casos de manifesta simplicidade, nomeadamente, por manifesta incompetência da ERC, por manifesta ilegitimidade do requerente e por manifesta simplicidade do pedido, no licenciado [nome], Diretor do Departamento Jurídico, no mestre [nome], Coordenador da Unidade de Análise de Media e de Sondagens, na licenciada [nome], Coordenadora da Unidade de Fiscalização, na licenciada [nome], Coordenadora da Unidade de Registos, e na mestre [nome], Coordenadora da Unidade de Monitorização e Estatística.
 
-10 de novembro de 2011. - O Conselho Regulador da ERC: Carlos Magno - Alberto Arons de Carvalho - Luísa Roseira - Raquel Alexandra Brízida Castro - Rui Gomes.
+10 de novembro de 2011. - O Conselho Regulador da ERC: [nome] - [nome] - [nome] - [nome] - [nome].
 
 205975999

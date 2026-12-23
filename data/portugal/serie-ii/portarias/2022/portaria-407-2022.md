@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181363029:por
 title: Portaria n.º 407/2022
 short_title: null
-summary: Louvor e concessão da Medalha de Serviços Distintos, grau Ouro, ao licenciado Filipe João Órfão Ferraz
+summary: Louvor e concessão da Medalha de Serviços Distintos, grau Ouro, ao licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 407/2022
 
-Louvo, por proposta da Secretária de Estado de Recursos Humanos e Antigos Combatentes, o licenciado Filipe João Órfão Ferraz pela forma extraordinariamente competente, dedicada e leal como desempenhou as funções de chefe do seu Gabinete.
+Louvo, por proposta da Secretária de Estado de Recursos Humanos e Antigos Combatentes, o licenciado [nome] pela forma extraordinariamente competente, dedicada e leal como desempenhou as funções de chefe do seu Gabinete.
 
 Dotado de sólidos conhecimentos - não apenas na sua área de estudo técnico, e de exercício profissional, mas em tantas outras -, inexcedível capacidade de trabalho e forte sentido de serviço público, demonstrou, em todas as circunstâncias, extraordinário bom senso e pragmatismo, empenho, capacidade de adaptação, organização e rigor, tornando-se um elemento fundamental para a prossecução e concretização da atividade da Secretaria de Estado de Recursos Humanos e Antigos Combatentes.
 
@@ -96,9 +98,9 @@ Ao seu irrepreensível profissionalismo e sentido de responsabilidade, aliam-se 
 
 O seu empenho inabalável e o seu profundo sentido institucional foram determinantes para a boa articulação com o meu Gabinete, e os demais Gabinetes ministeriais, bem como com todas as entidades e serviços do Ministério da Defesa Nacional, do Estado-Maior-General das Forças Armadas, dos Ramos das Forças Armadas e do universo de entidades externas que se relacionam com o Ministério, tendo facilitado um diálogo permanente e, simultaneamente, muito motivador, que contribuiu, muitas vezes, para os resultados da ação governativa deste Ministério.
 
-Pelas razões enunciadas, os serviços do licenciado Filipe Ferraz devem ser considerados extraordinários, relevantes e distintíssimos, tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, sendo merecedor do meu público reconhecimento.
+Pelas razões enunciadas, os serviços do licenciado [nome] devem ser considerados extraordinários, relevantes e distintíssimos, tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, sendo merecedor do meu público reconhecimento.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 13.º, 14.º e 18.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau Ouro, ao licenciado Filipe João Órfão Ferraz.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 13.º, 14.º e 18.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau Ouro, ao licenciado [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

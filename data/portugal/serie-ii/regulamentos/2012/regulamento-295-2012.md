@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -303,7 +305,7 @@ Finalmente, aplicou-se um fator de incentivo, isto é, um fator de desconto que 
 
 1 - Enquadramento
 
-Tendo em conta as atividades da autarquia, os serviços prestados e os investimentos realizados e previstos, muitos deles visando a melhoria da atratividade do município para o turismo, e os vários itens que a taxa turística visa custear, foram analisadas as principais rubricas de despesas com serviços e infraestruturas fortemente orientadas para o turismo, bem como o Plano Plurianual de Investimento (PPI). Contudo, tanto as condicionantes impostas pelo próprio Regulamento de Taxas Municipais, como o facto de muitos destes investimentos, nomeadamente urbanísticos, serem já imputados às Taxas Urbanísticas e ao IMI, impedem que estes itens sejam considerados no cálculo da taxa turística (Por exemplo: os Arranjos Urbanísticos e Equipamento Recreativo nas zonas de incidência turística ou Requalificação da Praia da Manta Rota cujos custos são já imputados às taxas urbanísticas e ao IMI).
+Tendo em conta as atividades da autarquia, os serviços prestados e os investimentos realizados e previstos, muitos deles visando a melhoria da atratividade do município para o turismo, e os vários itens que a taxa turística visa custear, foram analisadas as principais rubricas de despesas com serviços e infraestruturas fortemente orientadas para o turismo, bem como o Plano Plurianual de Investimento (PPI). Contudo, tanto as condicionantes impostas pelo próprio Regulamento de Taxas Municipais, como o facto de muitos destes investimentos, nomeadamente urbanísticos, serem já imputados às Taxas Urbanísticas e ao IMI, impedem que estes itens sejam considerados no cálculo da taxa turística (Por exemplo: os Arranjos Urbanísticos e Equipamento Recreativo nas zonas de incidência turística ou Requalificação da [nome] cujos custos são já imputados às taxas urbanísticas e ao IMI).
 
 Assim, tendo em conta estas duas condicionantes, dos vários itens que a taxa turística visa custear, foram considerados elegíveis para o cálculo do seu valor os seguintes:
 

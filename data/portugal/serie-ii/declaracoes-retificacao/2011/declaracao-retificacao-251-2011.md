@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2014931:por
 title: Declaração de Rectificação n.º 251/2011
 short_title: null
-summary: Rectifica o aviso n.º 2440/2011, de 24 de Janeiro - Agrupamento de Escolas Pedro Jacques de Magalhães
+summary: Rectifica o aviso n.º 2440/2011, de 24 de Janeiro - Agrupamento de Escolas [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 251/2011
 
-Rectifica-se que, no aviso n.º 2440/2011, de 24 de Janeiro, onde se lê «Natália Dias Nunes Janeiro» deve ler-se «Maria Natália Dias Nunes Janeiro».
+Rectifica-se que, no aviso n.º 2440/2011, de 24 de Janeiro, onde se lê «[nome]» deve ler-se «[nome]».
 
 26 de Janeiro de 2011. - A Directora do Agrupamento, Isabel Maria Martins da Silva.
 

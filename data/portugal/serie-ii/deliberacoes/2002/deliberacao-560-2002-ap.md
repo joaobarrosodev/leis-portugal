@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 560/2002 - AP. - Por deliberação do conselho de administração de 18 de Janeiro de 2002:
 
-Adelina Maria Gomes Cristóvão - contratada, em regime de contrato de trabalho a termo certo, como auxiliar de acção médica, ao abrigo do disposto na alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com início em 28 de Janeiro de 2002. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome] - contratada, em regime de contrato de trabalho a termo certo, como auxiliar de acção médica, ao abrigo do disposto na alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com início em 28 de Janeiro de 2002. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 4 de Fevereiro de 2002. - O Director, Alfredo Lacerda Cabral.

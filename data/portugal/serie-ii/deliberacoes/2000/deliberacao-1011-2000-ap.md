@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,14 +90,14 @@ validation:
 
 Deliberação n.º 1011/2000 - AP. - Por deliberação de 11 de Maio de 2000 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Adília da Conceição Antunes Maria e Ana Paula Rodrigues Santos Conceição e Silva - nomeadas, definitivamente, por urgente conveniência de serviço, em resultado de concurso, técnicas superiores de 1.ª classe da carreira técnica superior de serviço social do quadro de pessoal deste Centro, com efeitos a 12 de Maio de 2000, ficando exoneradas da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
+[nome] - nomeadas, definitivamente, por urgente conveniência de serviço, em resultado de concurso, técnicas superiores de 1.ª classe da carreira técnica superior de serviço social do quadro de pessoal deste Centro, com efeitos a 12 de Maio de 2000, ficando exoneradas da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
 
 Por deliberação de 11 de Maio de 2000 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Maria Pilar Cobelas Tavares - nomeada, definitivamente, em resultado de concurso do processo de integração de pessoal, regulamentado pelo [Decreto-Lei n.º 195/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1997-142112), de 31 de Julho, auxiliar de alimentação da carreira do pessoal dos serviços gerais do quadro de pessoal deste Centro.
+[nome] - nomeada, definitivamente, em resultado de concurso do processo de integração de pessoal, regulamentado pelo [Decreto-Lei n.º 195/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1997-142112), de 31 de Julho, auxiliar de alimentação da carreira do pessoal dos serviços gerais do quadro de pessoal deste Centro.
 
 Por deliberação de 11 de Maio de 2000 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Pedro Manuel Pereira da Costa Branco - nomeado, definitivamente, por urgente conveniência de serviço, em resultado de concurso, técnico de análises clínicas e saúde pública especialista da carreira do pessoal técnico de diagnóstico e terapêutica do quadro de pessoal deste Centro, com efeitos a 12 de Maio de 2000, ficando exonerado da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
+[nome] - nomeado, definitivamente, por urgente conveniência de serviço, em resultado de concurso, técnico de análises clínicas e saúde pública especialista da carreira do pessoal técnico de diagnóstico e terapêutica do quadro de pessoal deste Centro, com efeitos a 12 de Maio de 2000, ficando exonerado da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
 
 15 de Maio de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

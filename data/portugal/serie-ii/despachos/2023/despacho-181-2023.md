@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -149,25 +151,25 @@ validation:
 
 Ao abrigo dos artigos 92.º, n.º 4 e 95.º, n.º 3, do Regime Jurídico das Instituições de Ensino Superior, aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, na sua redação atual, e dos artigos 22.º, n.º 1 e 24.º, n.º 2, dos Estatutos da Universidade Nova de Lisboa, homologados pelo [Despacho Normativo n.º 3/2020](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/3-2020-128951222), de 22 de janeiro, publicado no Diário da República, 2.ª série, n.º 26, de 6 de fevereiro de 2020, conjugados com o disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, o Reitor e o Conselho de Gestão da Universidade Nova de Lisboa delegam nos Diretores das unidades orgânicas, seguidamente indicados, as competências necessárias para uma gestão mais eficiente:
 
-Professor Doutor José Júlio Alves Alferes, da Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology;
+Professor Doutor [nome], da Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology;
 
-Professor Doutor Luis António Vicente Baptista, da Faculdade de Ciências Sociais e Humanas/
+Professor Doutor [nome], da Faculdade de Ciências Sociais e Humanas/
 
 NOVA School of Social Sciences and Humanities;
 
-Professor Doutor Daniel Abel Monteiro Palhares Traça, da Faculdade de Economia/NOVA SBE - School of Business and Economics;
+Professor Doutor [nome], da Faculdade de Economia/NOVA SBE - School of Business and Economics;
 
-Professora Doutora Helena Cristina de Matos Canhão, da Faculdade se Ciências Médicas/NOVA Medical School;
+Professora [nome], da Faculdade se Ciências Médicas/NOVA Medical School;
 
-Professora Doutora Margarida Lima Rego, da Faculdade de Direito/NOVA School of Law;
+Professora [nome], da Faculdade de Direito/NOVA School of Law;
 
-Professor Doutor Filomeno de Jesus Pires Coelho Fortes, do Instituto de Higiene e Medicina Tropical/NOVA Institute of Hygiene and Tropical Medicine;
+Professor Doutor [nome], do Instituto de Higiene e Medicina Tropical/NOVA Institute of Hygiene and Tropical Medicine;
 
-Professor Doutor Miguel de Castro Simões Ferreira Neto, do Instituto Superior de Estatística e Gestão da Informação/NOVA IMS - Information Management School;
+Professor Doutor [nome], do Instituto Superior de Estatística e Gestão da Informação/NOVA IMS - Information Management School;
 
-Professor Doutor Cláudio Manuel Simões Loureiro Nunes Soares, do ITQB NOVA - Instituto de Tecnologia Química e Biológica António Xavier/ITQB NOVA - Institute of Chemical and Biological Technology António Xavier;
+Professor Doutor [nome], do ITQB NOVA - Instituto de Tecnologia Química e Biológica [nome]/ITQB NOVA - Institute of Chemical and [nome];
 
-Professora Doutora Sónia Maria Ferreira Dias, da Escola Nacional de Saúde Pública/NOVA National School of Public Health.
+Professora [nome], da Escola Nacional de Saúde Pública/NOVA National School of Public Health.
 
 1 - O Reitor determina delegar, com a faculdade de subdelegação, a competência para a prática dos atos enumerados nas alíneas seguintes:
 

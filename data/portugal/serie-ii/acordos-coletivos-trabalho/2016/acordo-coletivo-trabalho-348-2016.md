@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -318,7 +320,7 @@ Resolução de Conflitos Coletivos
 
 2 - As partes comprometem-se a usar de boa fé na condução e participação nas diligências de resolução de conflitos coletivos, designando com prontidão os representantes e comparecendo em todas as reuniões que para o efeito forem marcadas.
 
-Figueira Castelo Rodrigo, 10 de março de 2014.
+[nome], 10 de março de 2014.
 
 Pelo empregador público:
 
@@ -330,7 +332,7 @@ Pela associação sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-José Manuel Lopes Catalino e Júlia Maria Bogas Marques Coelho, ambos na qualidade de Membros da Direção Nacional e Mandatários, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], ambos na qualidade de Membros da Direção Nacional e Mandatários, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 13 de maio de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 198/2016, a fls. 32, do livro n.º 2.
 

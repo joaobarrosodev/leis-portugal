@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1732115:por
 title: Deliberação n.º 1626/2007
 short_title: null
-summary: Licença sem vencimento de longa duração da Dr.ª Maria da Graça Miguel Santos Correia
+summary: Licença sem vencimento de longa duração da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1626/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar de Lisboa Central, E. P. E., de 28 de Junho de 2007, foi a Maria da Graça Miguel Santos Correia, chefe de serviço de radiologia do quadro deste Hospital, autorizada a concessão de licença sem vencimento de longa duração, nos termos do disposto no artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 1 de Agosto de 2007.
+Por deliberação do conselho de administração do Centro Hospitalar de Lisboa Central, E. P. E., de 28 de Junho de 2007, foi a [nome], chefe de serviço de radiologia do quadro deste Hospital, autorizada a concessão de licença sem vencimento de longa duração, nos termos do disposto no artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 1 de Agosto de 2007.
 
 27 de Julho de 2007. - O Vogal Executivo, Daniel Ferro.

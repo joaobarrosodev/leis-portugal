@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1852937:por
 title: Deliberação n.º 309/2009
 short_title: null
-summary: Fim da comissão de serviço da Dr.ª Paula Alexandra Ferreira Godinho
+summary: Fim da comissão de serviço da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E.P.E. de 08/01/2009.
 
-Dr.ª Paula Alexandra Ferreira Godinho - Administradora Hospitalar de 2.ª Classe, dada por finda a seu pedido, a comissão de serviço, com efeitos a 31/01/2009, nos termos do artigo 34.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27/02
+Dr.ª [nome] - Administradora Hospitalar de 2.ª Classe, dada por finda a seu pedido, a comissão de serviço, com efeitos a 31/01/2009, nos termos do artigo 34.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27/02
 
 20 de Janeiro de 2009. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

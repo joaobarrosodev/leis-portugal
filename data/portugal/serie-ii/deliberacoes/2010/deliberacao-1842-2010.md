@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1457714:por
 title: Deliberação n.º 1842/2010
 short_title: null
-summary: Delegação de competências no administrador, engenheiro Rui Jorge Santos, para autorização de despesas
+summary: Delegação de competências no administrador, engenheiro [nome], para autorização de despesas
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Por deliberação do Conselho de Gestão da Universidade de Trás-os-Montes e Alto Douro, tomada em reunião de 24 de Setembro de 2010:
 
-Nos termos do disposto no n.º 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e de acordo com o artigo 50.º dos Estatutos da Universidade de Trás-os-Montes e Alto Douro, constantes de anexo ao [Despacho Normativo n.º 63/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/63-2008-1885683), de 14 de Novembro de 2008, publicado no Diário da República n.º 237, 2.ª série, de 9 de Dezembro de 2008, do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, do artigo 109.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Gestão delibera delegar Administrador, Eng.º Rui Jorge Cordeiro Gonçalves dos Santos, as competências para:
+Nos termos do disposto no n.º 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e de acordo com o artigo 50.º dos Estatutos da Universidade de Trás-os-Montes e Alto Douro, constantes de anexo ao [Despacho Normativo n.º 63/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/63-2008-1885683), de 14 de Novembro de 2008, publicado no Diário da República n.º 237, 2.ª série, de 9 de Dezembro de 2008, do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, do artigo 109.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Gestão delibera delegar Administrador, Eng.º [nome], as competências para:
 
 a) Autorizar despesas com locação e aquisição de bens móveis e serviços até (euro) 50.000,00, exceptuando as prestações de serviços por pessoas singulares, nomeadamente trabalhadores independentes ou profissionais liberais e as que originem a celebração de contratos de avença e de tarefa, nos termos e de acordo com os procedimentos fixados no Código dos Contratos Públicos, praticando todos os actos a eles inerentes, designadamente, autorizar os respectivos pagamentos das despesas nesse âmbito realizadas, bem como autorizar reembolsos;
 

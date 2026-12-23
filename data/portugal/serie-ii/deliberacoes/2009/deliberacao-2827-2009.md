@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1536890:por
 title: Deliberação n.º 2827/2009
 short_title: null
-summary: Alteração de posicionamento remuneratório, por opção gestionária, da funcionária Maria Margarida Santos Roque Filipe,
-  para a 3.ª posição remuneratória, nível 3, da categoria de assistente operacional
+summary: Alteração de posicionamento remuneratório, por opção gestionária, da funcionária [nome], para a 3.ª posição remuneratória,
+  nível 3, da categoria de assistente operacional
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Alteração de posicionamento remuneratório
 
-A Junta de Freguesia de Abrigada no uso da competência própria estatuída nos termos da alínea d) do n.º 1 do artigo 34.º, da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro e para o efeito previsto no n.º 4 do artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, torna público que na sua reunião de 15 de Setembro de 2009, deliberou como medida gestionária que assiste a este organismo, o disposto no n.º 2 do artigo 48.º, da lei supra mencionada, ou seja que a funcionária, Maria Margarida Santos Roque Filipe possa usufruir de uma alteração de posicionamento remuneratório na sua categoria, ficando colocada na 3.ª posição remuneratória, nível 3, da categoria de Assistente Operacional da Tabela Remuneratória Única (TRU) Dos trabalhadores que exercem funções públicas.
+A Junta de Freguesia de Abrigada no uso da competência própria estatuída nos termos da alínea d) do n.º 1 do artigo 34.º, da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro e para o efeito previsto no n.º 4 do artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, torna público que na sua reunião de 15 de Setembro de 2009, deliberou como medida gestionária que assiste a este organismo, o disposto no n.º 2 do artigo 48.º, da lei supra mencionada, ou seja que a funcionária, [nome] possa usufruir de uma alteração de posicionamento remuneratório na sua categoria, ficando colocada na 3.ª posição remuneratória, nível 3, da categoria de Assistente Operacional da Tabela Remuneratória Única (TRU) Dos trabalhadores que exercem funções públicas.
 
 Esta deliberação produz efeitos a 01 de Janeiro de 2009.
 

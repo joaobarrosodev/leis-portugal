@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2223946:por
 title: Portaria n.º 496/2011
 short_title: null
-summary: Concede a medalha de serviços distintos, grau cobre, ao primeiro-sargento Nuno Alexandre de Aguiar dos Santos
+summary: Concede a medalha de serviços distintos, grau cobre, ao primeiro-sargento [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 496/2011
 
-Louvo o primeiro-sargento ETS (NII 903390) Nuno Alexandre de Aguiar dos Santos pelas excepcionais qualidades técnico-profissionais e virtudes militares evidenciadas no desempenho das suas funções na delegação da missão da construção dos submarinos em Kiel, na Alemanha.
+Louvo o primeiro-sargento ETS (NII [número]) [nome] pelas excepcionais qualidades técnico-profissionais e virtudes militares evidenciadas no desempenho das suas funções na delegação da missão da construção dos submarinos em Kiel, na Alemanha.
 
 Ao longo de mais de cinco anos exercendo o cargo de adjunto dos responsáveis técnicos pelas áreas de produção e distribuição de energia, sistema de combate (wet parts) e sistemas de detecção e navegação acústicos, no âmbito das responsabilidades cometidas a esta MAF, revelou um profundo sentido de dever, lealdade e disciplina, contribuindo de uma forma decisiva, com o seu espírito crítico construtivo e frontal, para a consolidação da actividade da delegação na Alemanha.
 
 O seu desempenho repartiu-se pelo controlo de qualidade durante as provas de aceitação em fábrica nos diversos fabricantes dispersos geograficamente por toda a Alemanha e Europa, bem como pela recepção e garantia da observância dos requisitos dos sistemas dos dois submarinos em construção nos estaleiros da HDW em Kiel, e da Nordseewerke, em Emden. Neste último estaleiro, é de realçar a sua participação na instalação de todos os órgãos e equipamentos eléctricos na diesel platform e na TCC platform, designadamente os geradores, ventiladores, estação de ar condicionado, motores eléctricos da estação telemotora principal, a totalidade dos quadros eléctricos de produção e distribuição de energia, nos quais se incluem os da fuel cell, bem como a instalação de todos os conversores estáticos.
 
-O rigor e o profissionalismo que o sargento Santos colocou na sua acção foram o garante do respeito pelas especificações técnicas contratuais, constituindo um pilar fundamental da confiança depositada pela Marinha no cumprimento cabal do contrato, por parte do German Submarine Consortium (GSC).
+O rigor e o profissionalismo que o sargento [nome] colocou na sua acção foram o garante do respeito pelas especificações técnicas contratuais, constituindo um pilar fundamental da confiança depositada pela Marinha no cumprimento cabal do contrato, por parte do [nome] (GSC).
 
-O sargento Santos desenvolveu a sua actividade com elevado profissionalismo, fruto do seu empenho, formação técnico-naval, determinação, rigor, espírito de missão e dedicação ao serviço, garantindo deste modo o rigoroso cumprimento do contracto de aquisição dos submarinos da classe Tridente.
+O sargento [nome] desenvolveu a sua actividade com elevado profissionalismo, fruto do seu empenho, formação técnico-naval, determinação, rigor, espírito de missão e dedicação ao serviço, garantindo deste modo o rigoroso cumprimento do contracto de aquisição dos submarinos da classe Tridente.
 
-Pelo excelente desempenho e pelas qualidades cívicas e militares evidenciadas, aliadas a uma postura íntegra, respeitadora, leal, com elevado espírito de cooperação e camaradagem, que lhe granjearam o respeito e a admiração dos camaradas e técnicos dos estaleiros alemães com quem privou, o primeiro-sargento Nuno Alexandre de Aguiar dos Santos é merecedor de ser destacado publicamente, devendo os serviços por si prestados ser considerados extraordinários e importantes, dos quais resultou honra e lustre para a missão da construção dos submarinos, para a Marinha e para o Ministério da Defesa Nacional.
+Pelo excelente desempenho e pelas qualidades cívicas e militares evidenciadas, aliadas a uma postura íntegra, respeitadora, leal, com elevado espírito de cooperação e camaradagem, que lhe granjearam o respeito e a admiração dos camaradas e técnicos dos estaleiros alemães com quem privou, o primeiro-sargento [nome] é merecedor de ser destacado publicamente, devendo os serviços por si prestados ser considerados extraordinários e importantes, dos quais resultou honra e lustre para a missão da construção dos submarinos, para a Marinha e para o Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e na alínea a) do n.º 1 do artigo 17.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau cobre, ao primeiro-sargento Nuno Alexandre de Aguiar dos Santos.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e na alínea a) do n.º 1 do artigo 17.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau cobre, ao primeiro-sargento [nome].
 
 21 de Março de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

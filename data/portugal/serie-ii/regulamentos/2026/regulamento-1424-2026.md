@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -449,7 +451,7 @@ A preencher pela entidade requerente
 | Cargo: |  |
 | Personalidade Jurídica |  |
 |  |  |
-| Estatuto: **Diário da República** N.º ___-___ª série de ___/___/___ |  |
+| [nome]___ |  |
 
 | II - Identificação do projeto |
 | --- |
@@ -544,7 +546,7 @@ A preencher pela entidade requerente
 | Cargo: |  |
 | Personalidade Jurídica |  |
 |  |  |
-| Estatuto: **Diário da República** N.º ___-___ª série de ___/___/___ |  |
+| [nome]___ |  |
 
 | II - Identificação do projeto |
 | --- |

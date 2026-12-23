@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,12 +94,12 @@ validation:
 
 O Conselho de Acompanhamento dos Julgados de Paz deliberou, em 29 de Abril de 2010, a seguinte nomeação de juíza de paz por um triénio, nos termos do artigo 25.º, n.º 1, da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho:
 
-Deliberação n.º 27/2010 - Dr.ª Ana Paula Grandão Teles, juíza de paz do Julgado de Paz sediado em Cantanhede, nomeada, conforme requereu, juíza de paz durante o triénio a começar após finalizar o que, actualmente, cumpre, considerando, designadamente, a deliberação deste Conselho consequente à avaliação que lhe foi feita, a análise dos relatórios mensais, o inquérito realizado aos utentes e a ponderação global que se faz da sua actividade, nos termos do artigo 25.º, n.º 1, da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho.
+Deliberação n.º 27/2010 - Dr.ª [nome], juíza de paz do Julgado de Paz sediado em Cantanhede, nomeada, conforme requereu, juíza de paz durante o triénio a começar após finalizar o que, actualmente, cumpre, considerando, designadamente, a deliberação deste Conselho consequente à avaliação que lhe foi feita, a análise dos relatórios mensais, o inquérito realizado aos utentes e a ponderação global que se faz da sua actividade, nos termos do artigo 25.º, n.º 1, da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho.
 
 Sem necessidade de nova posse, visto que continuam nos julgados de paz onde se encontra.
 
 A publicar no Diário da República (2.ª série).
 
-29 de Abril de 2010. - O Presidente, J. O. Cardona Ferreira.
+29 de Abril de 2010. - O Presidente, [nome].
 
 203266336

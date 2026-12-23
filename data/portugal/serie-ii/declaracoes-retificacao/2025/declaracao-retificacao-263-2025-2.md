@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o Despacho n.º 1890/2025, de 11 de fever
 
 Onde se lê:
 
-«1 - Ao abrigo do disposto na alínea b) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo, para exercer as funções de adjunta do meu Gabinete, a mestre Mafalda Gonzalez Carballo Santos Carvalho, com produção de efeitos a 5 de março de 2025.»
+«1 - Ao abrigo do disposto na alínea b) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo, para exercer as funções de adjunta do meu Gabinete, a mestre [nome], com produção de efeitos a 5 de março de 2025.»
 
 deve ler-se:
 
-«1 - Ao abrigo do disposto na alínea b) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo, para exercer as funções de adjunta do meu Gabinete, a mestre Mafalda Gonzalez Carballo Santos Carvalho, com produção de efeitos a 15 de fevereiro de 2025.»
+«1 - Ao abrigo do disposto na alínea b) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo, para exercer as funções de adjunta do meu Gabinete, a mestre [nome], com produção de efeitos a 15 de fevereiro de 2025.»
 
 14 de fevereiro de 2025. - O Ministro de Estado e dos Negócios Estrangeiros, Paulo Artur dos Santos de Castro de Campos Rangel.
 

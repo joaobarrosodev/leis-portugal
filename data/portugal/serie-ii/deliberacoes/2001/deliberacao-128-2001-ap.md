@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 128/2001 - AP. - Por deliberação do conselho de administração do Instituto Português de Oncologia Dr. Francisco Gentil, Centro Regional do Porto, de 3 de Outubro de 2000, no uso de competências delegadas:
 
-Carla Mercedes Lara Guedes de Sousa e Maria Teresa Ferreira Braga Ferreira - nomeadas provisoriamente, precedendo concurso, auxiliares de alimentação, da carreira de serviços do quadro de pessoal deste Centro. (Não carece de declaração de conformidade por parte do Tribunal de Contas.)
+[nome] - nomeadas provisoriamente, precedendo concurso, auxiliares de alimentação, da carreira de serviços do quadro de pessoal deste Centro. (Não carece de declaração de conformidade por parte do Tribunal de Contas.)
 
 12 de Dezembro de 2000. - O Administrador-Delegado, Manuel Andrade.

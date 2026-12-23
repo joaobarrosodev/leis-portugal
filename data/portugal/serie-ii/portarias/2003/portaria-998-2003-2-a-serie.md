@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Portaria n.º 998/2003 (2.ª série). - Considerando que os lugares da categoria de clínico geral, previstos no quadro de pessoal da Administração Regional de Saúde do Centro, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, são extintos à medida que vagarem, em conformidade com o disposto no [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março;
 
-Considerando que o clínico geral Dr. Acrísio Manuel Sanches Dias tem direito a ser reintegrado, ao abrigo do Decreto n.º 46 051, de 28 de Novembro de 1964, e que o direito de reingresso prevalece sobre as normas que determinam a extinção de lugares à medida que vagarem:
+Considerando que o clínico geral Dr. [nome] tem direito a ser reintegrado, ao abrigo do Decreto n.º 46 051, de 28 de Novembro de 1964, e que o direito de reingresso prevalece sobre as normas que determinam a extinção de lugares à medida que vagarem:
 
 Assim:
 

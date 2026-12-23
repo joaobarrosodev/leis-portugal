@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 1988/2000 (2.ª série)
 
-Portaria n.º 1988/2000 (2.ª série). - António Maria da Silva Fernandes, ao tempo agente fiscal de 1.ª classe do quadro de pessoal da extinta Direcção-Geral de Inspecção Económica, interpôs recurso contencioso de anulação do despacho de 20 de Março de 1990 do Secretário de Estado do Comércio Interno, que lhe indeferiu o recurso hierárquico interposto do despacho de 15 de Fevereiro de 1990 do subdirector-geral de Inspecção Económica, homologatório da lista de classificação final dos candidatos ao concurso interno condicionado de acesso para o preenchimento de 16 vagas de chefe de brigada da carreira inspectiva do grupo de pessoal técnico-profissional do quadro de pessoal da Direcção-Geral de Inspecção Económica;
+Portaria n.º 1988/2000 (2.ª série). - [nome], ao tempo agente fiscal de 1.ª classe do quadro de pessoal da extinta Direcção-Geral de Inspecção Económica, interpôs recurso contencioso de anulação do despacho de 20 de Março de 1990 do Secretário de Estado do Comércio Interno, que lhe indeferiu o recurso hierárquico interposto do despacho de 15 de Fevereiro de 1990 do subdirector-geral de Inspecção Económica, homologatório da lista de classificação final dos candidatos ao concurso interno condicionado de acesso para o preenchimento de 16 vagas de chefe de brigada da carreira inspectiva do grupo de pessoal técnico-profissional do quadro de pessoal da Direcção-Geral de Inspecção Económica;
 
 Considerando que por Acórdão da 1.ª Secção do Supremo Tribunal Administrativo de 10 de Novembro de 1992 foi anulado o acto recorrido;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 146/2016
 
-Declara-se que fica sem efeito a inclusão de Maria Elisabete Quaresma Cordeiro Silva Milheiro, técnica emprego especialista do Inst Emprego Formação Profissional, I. P., publicada no Diário da República, n.º 167, 2.ª série, de 30 de agosto de 2006 (aviso n.º 9212/2006) em virtude da nulidade da resolução que lhe concedeu o direito à aposentação. Por despacho de 2016-08-25, da Direção da CGA (proferido por delegação de poderes publicada no Diário da República 2.ª série, n.º 192 de 2013-10-04) foi-lhe concedida a aposentação no montante de (euro) 1 262,98 desde 2008-01-01.
+Declara-se que fica sem efeito a inclusão de [nome], técnica emprego especialista do Inst Emprego Formação Profissional, I. P., publicada no Diário da República, n.º 167, 2.ª série, de 30 de agosto de 2006 (aviso n.º 9212/2006) em virtude da nulidade da resolução que lhe concedeu o direito à aposentação. Por despacho de 2016-08-25, da Direção da CGA (proferido por delegação de poderes publicada no Diário da República 2.ª série, n.º 192 de 2013-10-04) foi-lhe concedida a aposentação no montante de (euro) 1 262,98 desde 2008-01-01.
 
 2016-10-27. - O Diretor Central, Serafim R. Amorim.
 

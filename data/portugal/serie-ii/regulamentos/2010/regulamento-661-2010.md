@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Numeração corrigida: o DRE escreve «Artigo 236.º» entre os artigos 322.º e 324.º; usado o 323.º.'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -5645,13 +5647,13 @@ Telões - 1;
 
 Vila Caiz - 2;
 
-Vila Chão do Marão - 1;
+Vila [nome] - 1;
 
 Vila Garcia - 1.
 
 b) Estacionamento condicionado - os táxis podem estacionar em qualquer dos locais reservados para o efeito até ao limite dos lugares fixados.
 
-Estacionamento condicionado - nas freguesias da área urbana de Amarante: São Gonçalo, Cepelos, Madalena e Telões (Ramos), e também nas freguesias de Real, Ataíde, Mancelos e Travanca, nos locais marcados no anexo do presente Código Regulamentar, e de acordo com a lotação nele prevista.
+Estacionamento condicionado - nas freguesias da área urbana de Amarante: São Gonçalo, Cepelos, [nome] (Ramos), e também nas freguesias de Real, Ataíde, Mancelos e Travanca, nos locais marcados no anexo do presente Código Regulamentar, e de acordo com a lotação nele prevista.
 
 2 - Pode a Câmara Municipal, no uso das suas competências próprias em matéria de ordenação do trânsito, alterar, dentro da área para que os contingentes são fixados, os locais onde os veículos podem estacionar quer no regime de estacionamento condicionado, quer no regime de estacionamento fixo, após consulta às organizações profissionais do sector.
 
@@ -5709,7 +5711,7 @@ r) Travanca - 1 veículo;
 
 s) Vila Caiz - 2 veículos;
 
-t) Vila Chão do Marão - 1 veículo;
+t) Vila [nome] - 1 veículo;
 
 u) Vila Garcia - 1 veículo.
 
@@ -6111,7 +6113,7 @@ c) Monta-cargas, seis anos.
 
 ###### Artigo 469.º — Acidentes
 
-1 - As EMA e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à CMA todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais, feridos graves ou prejuízos materiais importantes.
+1 - [nome] e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à CMA todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais, feridos graves ou prejuízos materiais importantes.
 
 2 - Sempre que dos acidentes resultem mortes, feridos graves ou prejuízos materiais importantes, a EI procede à imediata imobilização e selagem das instalações, por solicitação da CMA, enquanto realiza uma inspecção às instalações, a fim de ser elaborado um relatório técnico que faça a descrição pormenorizada do acidente.
 
@@ -6151,9 +6153,9 @@ c) Monta-cargas, seis anos.
 
 2 - Os instaladores devem entregar na CMA, até 31 de Janeiro e 31 de Julho de cada ano, uma lista em suporte informático com a relação de todas as instalações que colocaram em serviço no Município de Amarante, nos seis meses anteriores.
 
-3 - As EMA devem entregar na CMA, até 60 dias após a publicação do presente Código Regulamentar, uma lista em suporte informático com todas as instalações por cuja manutenção sejam responsáveis no Município de Amarante.
+3 - [nome] devem entregar na CMA, até 60 dias após a publicação do presente Código Regulamentar, uma lista em suporte informático com todas as instalações por cuja manutenção sejam responsáveis no Município de Amarante.
 
-4 - As EMA devem entregar na CMA, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis no município.
+4 - [nome] devem entregar na CMA, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis no município.
 
 ###### Artigo 474.º — Arquivos
 
@@ -9139,7 +9141,7 @@ Avenida do 1.º de Maio (Edifício Mirante) - 2 lugares.
 
 Telões (Ramos) - 1 lugar.
 
-Estação Rodoviária do Queimado - 6 lugares.
+Estação Rodoviária [nome] - 6 lugares.
 
 Total - 35 lugares.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 355/2007
 
-Por despacho de SS. Ex.ª o Secretário de Estado Adjunto e da Administração Interna, de 16 de Novembro de 2007, foi punido com a pena disciplinar de Separação de Serviço, por violação do artigo 9º, n.os 1 e 2 al. a), artigo 10º, n.os 1 e 2 al. b), artigo 12º, n.os 1 e 2 al. c), artigo 13º, n.os 1 e 2 alíneas d), e) e f), artigo 14º, nº 2 alíneas a), h), i) e j) e artigo 17º, n.os 1 e 2 al. a), todos do RDGNR, aprovado pela lei nº 145/99, de 1 de Setembro, conjugados com o artigo 8º, nº2 e artigo 14º, alíneas g), h), n) e o), ambos do EMGNR, aprovado pelo Decreto-Lei nº 265/93, de 31 de Julho, o Soldado n.º 1910202 - Fernando Manuel Correia, da Brigada Territorial n.º 2 da Guarda Nacional Republicana.
+Por despacho de SS. Ex.ª o Secretário de Estado Adjunto e da Administração Interna, de 16 de Novembro de 2007, foi punido com a pena disciplinar de Separação de Serviço, por violação do artigo 9º, n.os 1 e 2 al. a), artigo 10º, n.os 1 e 2 al. b), artigo 12º, n.os 1 e 2 al. c), artigo 13º, n.os 1 e 2 alíneas d), e) e f), artigo 14º, nº 2 alíneas a), h), i) e j) e artigo 17º, n.os 1 e 2 al. a), todos do RDGNR, aprovado pela lei nº 145/99, de 1 de Setembro, conjugados com o artigo 8º, nº2 e artigo 14º, alíneas g), h), n) e o), ambos do EMGNR, aprovado pelo Decreto-Lei nº 265/93, de 31 de Julho, o Soldado n.º [número] - [nome], da Brigada Territorial n.º 2 da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do n.º 2 do artigo 36 do referido Regulamento).
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 # Portaria n.º 821/2003 (2.ª série)
 
-Portaria n.º 821/2003 (2.ª série). - Através da portaria n.º 485/2002 (2.ª série), publicada no Diário da República, 2.ª série, n.º 62, de 14 de Março de 2002, foi declarada a classificação do arquivo do Prof. Doutor Marcello Caetano, que se encontra depositado no Instituto dos Arquivos Nacionais/Torre do Tombo.
+Portaria n.º 821/2003 (2.ª série). - Através da portaria n.º 485/2002 (2.ª série), publicada no Diário da República, 2.ª série, n.º 62, de 14 de Março de 2002, foi declarada a classificação do arquivo do Prof. [nome], que se encontra depositado no Instituto dos Arquivos Nacionais/Torre do Tombo.
 
 Porém, no regulamento previsto na referida portaria verifica-se um lapso que importa alterar.
 
 Assim, determino:
 
-1.º A alínea c) do artigo 9.º do regulamento da comunicação, do acesso e da utilização do arquivo do Prof. Doutor Marcello Caetano constante do artigo 2.º da [Portaria n.º 485/2002](https://diariodarepublica.pt/dr/detalhe/portaria/485-2002-287996) (2.ª série), de 14 de Março, passa a ter a seguinte redacção:
+1.º A alínea c) do artigo 9.º do regulamento da comunicação, do acesso e da utilização do arquivo do Prof. [nome] constante do artigo 2.º da [Portaria n.º 485/2002](https://diariodarepublica.pt/dr/detalhe/portaria/485-2002-287996) (2.ª série), de 14 de Março, passa a ter a seguinte redacção:
 
-"c) Verificação de qualquer das condições resolutivas previstas no contrato de depósito e doação dos documentos que integram o arquivo do Prof. Doutor Marcello Caetano prometido celebrar".
+"c) Verificação de qualquer das condições resolutivas previstas no contrato de depósito e doação dos documentos que integram o arquivo do Prof. [nome] prometido celebrar".
 
 2.º A alteração prevista no número anterior produz efeitos a partir de 19 de Fevereiro de 2002.
 

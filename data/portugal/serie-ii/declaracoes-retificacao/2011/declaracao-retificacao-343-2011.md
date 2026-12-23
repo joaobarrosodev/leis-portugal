@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 343/2011
 
 Para os devidos efeitos, torna-se público que o aviso n.º 1954/2011, para cargos dirigentes, publicado no Diário da República, 2.ª série, n.º 13, de 19 de Janeiro de 2011, saiu com inexactidão.
 
-Assim, por meu despacho de 28 de Dezembro de 2010 decidi revogar, parcialmente, o despacho proferido em 27 de Dezembro de 2010 na parte relativa à designação para o exercício de funções em regime de gestão corrente do dirigente engenheiro Manuel Pinto Ribeiro, chefe da Divisão de Equipamentos Municipais, nos termos e de acordo com os despachos de 28 de Dezembro de 2010 e de 3 de Janeiro de 2011.
+Assim, por meu despacho de 28 de Dezembro de 2010 decidi revogar, parcialmente, o despacho proferido em 27 de Dezembro de 2010 na parte relativa à designação para o exercício de funções em regime de gestão corrente do dirigente engenheiro [nome], chefe da Divisão de Equipamentos Municipais, nos termos e de acordo com os despachos de 28 de Dezembro de 2010 e de 3 de Janeiro de 2011.
 
 31 de Janeiro de 2011. - O Presidente da Câmara, Armindo José da Cunha Abreu.
 

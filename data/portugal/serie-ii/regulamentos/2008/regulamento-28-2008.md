@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,11 +126,11 @@ validation:
 
 # Regulamento n.º 28/2008
 
-Ana Maria Mendes Oliveira, Vereador Permanente da Câmara Municipal de Gouveia, torna público que, em sessão ordinária, realizada em 29 de Setembro de 2006, a Assembleia Municipal, aprovou o Regulamento dos Cemitérios Municipais de Gouveia, o qual se publica em anexo.
+Ana Maria Mendes Oliveira, Vereador Permanente da Câmara Municipal de Gouveia, torna público que, em sessão ordinária, realizada em 29 de Setembro de 2006, a Assembleia Municipal, aprovou o Regulamento dos Cemitérios Municipais [nome], o qual se publica em anexo.
 
 21 de Dezembro de 2007. - A Vereadora Permanente, com competências delegadas, Ana Maria Mendes Oliveira.
 
-Regulamento dos Cemitérios Municipais de Gouveia
+Regulamento dos Cemitérios Municipais [nome]
 
 Preâmbulo
 
@@ -202,7 +204,7 @@ f) Qualquer pessoa ou entidade.
 
 ###### Artigo 3.º — Âmbito
 
-1 - Os Cemitérios Municipais de Gouveia, adiante designados por Cemitério, destinam-se à inumação e cremação dos cadáveres de indivíduos falecidos na área do Município de Gouveia, excepto se o óbito tiver ocorrido em freguesias deste, que disponham de cemitério próprio.
+1 - [nome], adiante designados por Cemitério, destinam-se à inumação e cremação dos cadáveres de indivíduos falecidos na área do Município de Gouveia, excepto se o óbito tiver ocorrido em freguesias deste, que disponham de cemitério próprio.
 
 2 - Poderão ainda ser inumados ou cremados nos referidos Cemitérios Municipais, observadas, quando for caso disso, as disposições legais e regulamentares:
 

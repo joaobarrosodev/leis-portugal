@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -323,7 +325,7 @@ _Outras dependências consideradas fundamentais ao agregado familiar que estejam
 
 _Reconstrução de habitação destruída ou parcialmente destruída por circunstâncias imprevisíveis.
 
-Já efectuou algum pedido: Sim__ Não__
+Já efectuou algum pedido: [nome]__
 
 Se sim, quando ___/___/___
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ validation:
 
 # Declaração de Retificação n.º 475/2024/2
 
-O Chefe do Estado-Maior-General das Forças Armadas, António Silva Ribeiro, Almirante, por seus despachos nas datas abaixo indicadas e nos termos dos artigos 20.º, 22.º, 23.º, 34.º e 39.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, e alterado pelo [Decreto-Lei n.º 77/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2022-203083712), de 7 de novembro, por ter sido publicado com inexatidão no [Despacho n.º 12719/2023](https://diariodarepublica.pt/dr/detalhe/despacho/12719-2023-229977787), publicado no Diário da República, 2.ª série, n.º 239, de 13 de dezembro de 2023, pp. 57-58, retifica-se que:
+O Chefe do Estado-Maior-General das Forças Armadas, [nome], Almirante, por seus despachos nas datas abaixo indicadas e nos termos dos artigos 20.º, 22.º, 23.º, 34.º e 39.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, e alterado pelo [Decreto-Lei n.º 77/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2022-203083712), de 7 de novembro, por ter sido publicado com inexatidão no [Despacho n.º 12719/2023](https://diariodarepublica.pt/dr/detalhe/despacho/12719-2023-229977787), publicado no Diário da República, 2.ª série, n.º 239, de 13 de dezembro de 2023, pp. 57-58, retifica-se que:
 
-Deve considerar-se nulo e sem quaisquer efeitos o "130998-G, Major Técnico de Operações Deteção e Conduta de Interceção, Teresa Sofia de Oliveira Bastos.Estado-Maior-General das Forças Armadas de 12 de novembro de 2022."
+Deve considerar-se nulo e sem quaisquer efeitos o "[número], Major Técnico de Operações Deteção e Conduta de Interceção, [nome].Estado-Maior-General das Forças Armadas de 12 de novembro de 2022."
 
-Deve considerar-se nulo e sem quaisquer efeitos o "04941104, Capitão de Infantaria, Duarte Nuno Soares de Jesus Correia. Estado-Maior-General das Forças Armadas de 05 de janeiro de 2023."
+Deve considerar-se nulo e sem quaisquer efeitos o "[número], Capitão de Infantaria, [nome]. Estado-Maior-General das Forças Armadas de 05 de janeiro de 2023."
 
-Deve considerar-se nulo e sem quaisquer efeitos o "134406-E, Capitão de Polícia Aérea, Vasco Rafael Rodrigues Nunes. Estado-Maior-General das Forças Armadas de 20 de janeiro de 2023."
+Deve considerar-se nulo e sem quaisquer efeitos o "[número], Capitão de Polícia Aérea, [nome]. Estado-Maior-General das Forças Armadas de 20 de janeiro de 2023."
 
 20 de junho de 2024. - O Chefe do Estado-Maior-General das Forças Armadas, José Nunes da Fonseca, General.
 

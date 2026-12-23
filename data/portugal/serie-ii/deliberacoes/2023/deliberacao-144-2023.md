@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Subdelegação de competências no Diretor de Recursos Humanos
 
-A Vogal Executiva do Conselho de Administração, Dr.ª Ana Vanda de Fátima Alambre de Almeida Nunes de Matos, no uso das competências que lhe foram facultadas por deliberação do Conselho de Administração do Hospital Distrital de Santarém, E. P. E., publicada no Diário da República de 9 de agosto de 2022, nos termos dos artigos 44.º a 49.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, subdelega no Diretor do Serviço de Recursos Humanos, Dr. José Aníbal Gonçalves dos Santos, as seguintes competências:
+A Vogal Executiva do Conselho de Administração, Dr.ª [nome], no uso das competências que lhe foram facultadas por deliberação do Conselho de Administração do Hospital Distrital de Santarém, E. P. E., publicada no Diário da República de 9 de agosto de 2022, nos termos dos artigos 44.º a 49.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, subdelega no Diretor do Serviço de Recursos Humanos, Dr. [nome], as seguintes competências:
 
 a) Justificar faltas nos termos da lei;
 

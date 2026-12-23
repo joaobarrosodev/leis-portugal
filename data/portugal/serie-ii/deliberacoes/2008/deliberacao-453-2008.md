@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Por deliberação do Conselho de administração deste Hospital de 14.11.2007:
 
-Gertrudes Luísa Calhau Segismundo, Cardiopneumologista Especialista da carreira Técnica de Diagnóstico e Terapêutica do Quadro deste Hospital - autorizada a prorrogação do regime de horário acrescido com efeitos a partir de 01.10.2007.
+[nome], Cardiopneumologista Especialista da carreira Técnica de Diagnóstico e Terapêutica do Quadro deste Hospital - autorizada a prorrogação do regime de horário acrescido com efeitos a partir de 01.10.2007.
 
 Por deliberação do Conselho de administração deste Hospital de 21.12.2007:
 
-Cármen Deonilde Rodrigues Silva Parreira e Vasco Luís Costa Marçal, Assistentes de Saúde da carreira Técnica Superior de Saúde, Ramo Farmacêutico do Quadro deste Hospital - autorizada a prorrogação do regime de horário acrescido com efeitos a partir de 01.12.2007 pelo período de um ano.
+[nome], Assistentes de Saúde da carreira Técnica Superior de Saúde, Ramo Farmacêutico do Quadro deste Hospital - autorizada a prorrogação do regime de horário acrescido com efeitos a partir de 01.12.2007 pelo período de um ano.
 
 28 de Janeiro de 2008. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

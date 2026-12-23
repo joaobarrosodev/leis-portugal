@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 739/2002 (2.ª série)
 
-Portaria n.º 739/2002 (2.ª série). - Manda o vice-almirante Chefe do Estado-Maior da Armada interino, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 217.º do EMFAR, o 253171, primeiro-tenente da classe do serviço especial Francisco Borges Bernardo (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 14 de Fevereiro de 2002, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacatura ocorrida nessa data resultante da promoção ao posto imediato do 198171, capitão-tenente da classe do serviço especial João Luís Vieira Filipe, ficando colocado no 1.º escalão do novo posto.
+Portaria n.º 739/2002 (2.ª série). - Manda o vice-almirante Chefe do Estado-Maior da Armada interino, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 217.º do EMFAR, o [número], primeiro-tenente da classe do serviço especial [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 14 de Fevereiro de 2002, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacatura ocorrida nessa data resultante da promoção ao posto imediato do [número], capitão-tenente da classe do serviço especial [nome], ficando colocado no 1.º escalão do novo posto.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 170774, capitão-tenente da classe do serviço especial Ernesto Joaquim Fusco Mendes.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-tenente da classe do serviço especial [nome].
 
 23 de Abril de 2002. - O Chefe do Estado-Maior da Armada, interino, Luís M. L. Mota e Silva, vice-almirante.

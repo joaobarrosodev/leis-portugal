@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 951/2004. - Por deliberação do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia do Porto, S. A., de 23 de Julho de 2004, no uso das competências delegadas:
 
-Gracinda Maria Assunção Rodrigues, assistente administrativa - passa a licença sem vencimento de longa duração com efeitos a 1 de Julho de 2004, ao abrigo do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, alterado pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, e do [Decreto-Lei n.º 157/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2001-314193), de 11 de Maio. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome], assistente administrativa - passa a licença sem vencimento de longa duração com efeitos a 1 de Julho de 2004, ao abrigo do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, alterado pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, e do [Decreto-Lei n.º 157/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2001-314193), de 11 de Maio. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 30 de Junho de 2004. - A Administradora, Marta Araújo.

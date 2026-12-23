@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,27 +91,27 @@ validation:
 
 Torna-se público que, por deliberação do Conselho de Administração do Hospital Garcia de Orta, E. P. E. de 04 de maio de 2023, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 7 (sete) postos de trabalho na categoria de enfermeiro gestor para serviços ou unidades das áreas médicas e cirúrgicas, a preencher por enfermeiros detentores da especialidade de médico-cirúrgica, reabilitação e saúde mental, da carreira de enfermagem e especial de enfermagem, no âmbito do mapa de pessoal do Hospital Garcia de Orta, E. P. E., a que se reporta o [Aviso (extrato) n.º 16176/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/16176-2022-187454946), publicado na 2.ª série do Diário da República, n.º 157, de 16 de agosto:
 
-1 - Élia Isabel Aparício dos Santos - 16,28 valores;
+1 - [nome] - 16,28 valores;
 
-2 - Pedro Filipe Nunes Negrão Vasconcelos - 15,99 valores;
+2 - [nome] - 15,99 valores;
 
-3 - Susana Luísa Rafael de Almeida Graúdo - 15,68 valores;
+3 - [nome] - 15,68 valores;
 
-4 - David Manuel Gonçalves Baião Peças - 15,50 valores;
+4 - [nome] - 15,50 valores;
 
-5 - Maria Albertina Couto Gonçalves - 15,03 valores;
+5 - [nome] - 15,03 valores;
 
-6 - Idalina Maria de Jesus dos Santos Reis - 13,58 valores;
+6 - [nome] - 13,58 valores;
 
-7 - Ana Paula Vaz Correia Rocha de Almeida - 12,94 valores;
+7 - [nome] - 12,94 valores;
 
-8 - Isabel Maria Melgueira Baptista Ramos da Silva Martins - 12,87 valores;
+8 - [nome] - 12,87 valores;
 
-9 - Telma Marina da Mata Soeiro - 12,17 valores;
+9 - [nome] - 12,17 valores;
 
-10 - Gabriel Alves - 11,75 valores;
+10 - [nome] - 11,75 valores;
 
-11 - Cristina Alexandra Fernandes Rodrigues - 10,89 valores
+11 - [nome] - 10,89 valores
 
 A presente homologação será disponibilizada na página eletrónica do Hospital Garcia de Orta, E. P. E.
 

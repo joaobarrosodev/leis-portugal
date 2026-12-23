@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear encarregado de missão junto da Ministra dos Negócios Estrangeiros e das Comunidades Portuguesas o licenciado António Manuel Lourenço dos Santos.
+1 - Nomear encarregado de missão junto da Ministra dos Negócios Estrangeiros e das Comunidades Portuguesas o licenciado [nome].
 
 2 - A missão tem por objectivo o acompanhamento político-diplomático da situação na Guiné-Bissau e a realização de acções de apoio às autoridades daquele país, nomeadamente na sua articulação com as organizações internacionais.
 
@@ -112,52 +114,6 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 Curriculum vitae
 
-António Lourenço dos Santos, 48 anos.
-
-Formação académica
-
-Licenciatura - 1978, Gestão e Administração de Empresas, Universidade Católica Portuguesa/FCH, Lisboa.
-
-Mestrado - 1982, Economia Internacional Agro-Alimentar, ESSEC/IGIA, Paris.
-
-Diploma - 1986, Industrialização Agro-Alimentar, NUFFIC, Haia.
-
-Carreira profissional
-
-Secretário de Estado - 2002-2003, Negócios Estrangeiros e Cooperação.
-
-Secretário-geral - 1999-2001, Federação Nacional das Cooperativas de Leite e Lacticínios.
-
-Conselheiro e delegado nacional - 1995-1998:
-
-Delegação de Portugal junto da OCDE (delegado nacional no Comité Agricultura; responsável pelos assuntos de energia, ambiente e desenvolvimento territorial);
-
-Embaixada de Portugal em Paris (assuntos agrícolas);
-
-Conselho de administração do Centro Internacional de Altos Estudos Agronómicos Mediterrânicos, Paris.
-
-Adjunto - 1992-1994, Gabinete do Ministro da Agricultura (assuntos europeus).
-
-Director de compras - 1990-1991, Ralston Purina Portugal.
-
-Assessor da direcção - 1989, Associação Portuguesa dos Industriais de Alimentação Animal.
-
-Subdirector-geral - 1987-1988, Min. Agricultura - Secretariado Agrícola para as Relações Europeias.
-
-Adjunto - 1986, Gabinete do Secretário de Estado do Desenvolvimento Agrário.
-
-Consultor - 1983-1986:
-
-Avaliações sectoriais de impacte e preparação da adesão à CEE;
-
-Estudo e avaliação económica de investimentos.
-
-Carreira académica
-
-Encarregado de regência - 1982-1992, Centro de Estudos Europeus, Universidade Católica Portuguesa.
-
-Assistente - 1983-1986, Curso de Economia, Universidade Católica Portuguesa.
-
-Encarregado de regência - 1986-2002, Curso de Estudos Europeus, Universidade de Coimbra/Faculdade de Direito.
+[…]
 
 12 de Novembro de 2003. - O Primeiro-Ministro, José Manuel Durão Barroso.

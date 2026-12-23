@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 23/2001 (2.ª série)
 
-Portaria n.º 23/2001 (2.ª série). - Considerando o pedido de demissão apresentado pelo Dr. Manuel José de Carvalho Ribeiro da Costa, como representante do Ministério das Finanças na comissão de acompanhamento do Fundo de Acidentes de Trabalho, a que presidia e para a qual havia sido nomeado através da portaria n.º 1293/99 (2.ª série), publicada no Diário da República, n.º 285, de 9 de Dezembro de 1999;
+Portaria n.º 23/2001 (2.ª série). - Considerando o pedido de demissão apresentado pelo Dr. [nome], como representante do Ministério das Finanças na comissão de acompanhamento do Fundo de Acidentes de Trabalho, a que presidia e para a qual havia sido nomeado através da portaria n.º 1293/99 (2.ª série), publicada no Diário da República, n.º 285, de 9 de Dezembro de 1999;
 
 Considerando que o [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril, que criou o Fundo de Acidentes de Trabalho, prevê que a constituição da referida comissão de acompanhamento seja efectuada através de portaria do Ministro das Finanças;
 
@@ -106,20 +108,20 @@ Assim:
 
 Manda o Governo, pelo Ministro das Finanças, nos termos do n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril, que a comissão de acompanhamento do Fundo de Acidentes de Trabalho passe a ter a constituição seguinte:
 
-a) A Dr.ª Maria Fernanda Joanaz da Silva Martins, como representante do Ministério das Finanças, que presidirá, na sequência da aceitação do pedido de demissão apresentado pelo Dr. Manuel José de Carvalho Ribeiro da Costa;
+a) A Dr.ª [nome], como representante do Ministério das Finanças, que presidirá, na sequência da aceitação do pedido de demissão apresentado pelo Dr. [nome];
 
-b) O Dr. José Afonso de Mouralak Ribeiro de Castro, como representante do Ministério do Trabalho e da Solidariedade;
+b) O Dr. [nome], como representante do Ministério do Trabalho e da Solidariedade;
 
-c) A Dr.ª Maria Paula Moreira Sá Fernandes, como representante do Ministério da Justiça;
+c) A Dr.ª [nome], como representante do Ministério da Justiça;
 
-d) José António Silveira Sutil, como representante da Associação Nacional dos Deficientes Sinistrados no Trabalho;
+d) [nome], como representante da Associação Nacional dos Deficientes Sinistrados no Trabalho;
 
-e) O Dr. Albertino Silva, como representante da Associação Portuguesa de Seguradores;
+e) O Dr. [nome], como representante da Associação Portuguesa de Seguradores;
 
-f) O Dr. João Melo, como representante das associações representantivas das entidades empregadoras;
+f) O Dr. [nome], como representante das associações representantivas das entidades empregadoras;
 
-g) A Dr.ª Maria Gomes Antunes Bento, como representante das associações representantivas dos trabalhadores;
+g) A Dr.ª [nome], como representante das associações representantivas dos trabalhadores;
 
-h) Os Drs. Delfim Agostinho Soares e Luís Sequeira Sanches, ao abrigo da alínea g) do n.º 2 do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril.
+h) Os Drs. [nome], ao abrigo da alínea g) do n.º 2 do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril.
 
 22 de Dezembro de 2000. - O Ministro das Finanças, Joaquim Augusto Nunes Pina Moura.

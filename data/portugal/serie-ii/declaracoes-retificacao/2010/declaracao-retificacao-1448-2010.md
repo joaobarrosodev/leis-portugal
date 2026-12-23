@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1448/2010
 
-Para os devidos efeitos torna-se pública a rectificação ao aviso (extracto) n.º 10682/2009, publicado no Diário da República, 2.ª série, n.º 110, de 8 de Junho de 2009. Assim, onde consta «b) Carlos Manuel Pereira Correia, com a categoria de Assistente Operacional, entre 3.ª e 4.ª posição remuneratória do nível remuneratório entre 3 e 4, a que corresponde a remuneração mensal base de 600.74 euros.» deve constar «b) Carlos Manuel Pereira Correia, com a categoria de assistente operacional, 4.ª posição remuneratória do nível remuneratório 4, a que corresponde a remuneração mensal base de (euro) 635, 07.».
+Para os devidos efeitos torna-se pública a rectificação ao aviso (extracto) n.º 10682/2009, publicado no Diário da República, 2.ª série, n.º 110, de 8 de Junho de 2009. Assim, onde consta «b) [nome], com a categoria de Assistente Operacional, entre 3.ª e 4.ª posição remuneratória do nível remuneratório entre 3 e 4, a que corresponde a remuneração mensal base de 600.74 euros.» deve constar «b) [nome], com a categoria de assistente operacional, 4.ª posição remuneratória do nível remuneratório 4, a que corresponde a remuneração mensal base de (euro) 635, 07.».
 
 7 de Julho de 2010. - A Presidente, Cláudia Sofia Pereira Castro.
 

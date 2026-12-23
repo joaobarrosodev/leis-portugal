@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 450/2001. - O conselho administrativo da Direcção Regional do Ambiente e do Ordenamento do Território - Alentejo, em sessão de 8 de Janeiro de 2001, deliberou:
 
-Ao abrigo do n.º 8 do artigo 5.º do [Decreto-Lei n.º 190/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-1993-283517), de 24 de Maio, delegar no Dr. Jorge Pulido Valente, director regional do Ambiente e do Ordenamento do Território - Alentejo e, nessa qualidade, presidente do conselho administrativo, a competência para:
+Ao abrigo do n.º 8 do artigo 5.º do [Decreto-Lei n.º 190/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-1993-283517), de 24 de Maio, delegar no Dr. [nome], director regional do Ambiente e do Ordenamento do Território - Alentejo e, nessa qualidade, presidente do conselho administrativo, a competência para:
 
 1 - Autorizar a realização e pagamento de despesas de acordo com os limites fixados:
 

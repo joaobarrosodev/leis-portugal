@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,21 +104,21 @@ Deliberação n.º 1953/2000 - AP. - Por deliberação do conselho de administra
 
 1 de Outubro de 2000:
 
-Emília José Gonçalves Albardeiro Silva Pina.
+[nome].
 
-Maria do Carmo Santos Resgate G. S. Martins.
+[nome].
 
-Cidália Gabriel da Silva.
+[nome].
 
-Maria Encarnação Horta Caleiro Samina.
+[nome].
 
-Helena Maria Neto Rato Galrito.
+[nome].
 
-Maria Susete Tomé Neves Gomes.
+[nome].
 
 16 de Outubro de 2000:
 
-Ana Maria Nunes Marques.
+[nome].
 
 As nomeações efectuaram-se ao abrigo do artigo 41.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, e do n.º 8 do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
 

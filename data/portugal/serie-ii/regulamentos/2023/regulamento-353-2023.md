@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -294,7 +296,7 @@ d) Outro, quando praticado por ou sobre terceiros.
 
 2 - A denúncia, participação ou queixa, se meramente verbal, é reduzida a escrito.
 
-3 - O Município de Freixo de Espada à Cinta, a Inspeção Geral de Finanças e a ACT disponibilizam, em cumprimento de legislação, canais de denúncia nos seus sites eletrónicos, para receção de queixas em contexto laboral no setor público e privado, a saber, assedio@cm-fec.pt; ltpf.art4@igf.gov.pt e assedio@act.gov, respetivamente.
+3 - O Município de Freixo de Espada à Cinta, a Inspeção Geral de Finanças e a ACT disponibilizam, em cumprimento de legislação, canais de denúncia nos seus sites eletrónicos, para receção de queixas em contexto laboral no setor público e privado, a saber, assedio@cm-fec.pt; ltpf.art4@igf.gov.pt e [número], respetivamente.
 
 ###### Artigo 12.º — Regime de proteção ao queixoso, denunciante e testemunhas
 

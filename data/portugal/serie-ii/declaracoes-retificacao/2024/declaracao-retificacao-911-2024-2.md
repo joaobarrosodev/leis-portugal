@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 19312/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/19312-2024-886310091) no Diário da República, 2.ª série, n.º 168, de 30 de agosto de 2024, relativo à conclusão, com sucesso, do período experimental de função na categoria de assistente técnico da carreira de assistente técnico, após procedimento concursal com vista à constituição de reservas de recrutamento, aberto pelo [Aviso (extrato) n.º 11136/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11136-2023-214118818), publicado na 2.ª série do Diário da República, de 7 de junho de 2023 - referência DRH/AT/02/2023, cumpre proceder à respetiva retificação.
 
-Onde se lê "Elisabete Manuela Gaspar Inácio" deve ler-se "Elisete Manuela Gaspar Inácio".
+Onde se lê "[nome]" deve ler-se "[nome]".
 
 21 de outubro de 2024. - O Presidente do Conselho Diretivo, Octávio Félix de Oliveira.
 

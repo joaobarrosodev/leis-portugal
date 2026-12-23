@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 108/2003 (2.ª série)
 
-Portaria n.º 108/2003 (2.ª série). - Considerando que em 30 de Setembro de 1999 cessou o exercício de funções dirigentes o licenciado Elpídio Codinha dos Santos, técnico economista assessor do quadro de pessoal da Direcção-Geral de Estudos e Previsão, à data chefe de divisão de Organização e Gestão do Instituto Nacional da Propriedade Industrial do Ministério da Economia;
+Portaria n.º 108/2003 (2.ª série). - Considerando que em 30 de Setembro de 1999 cessou o exercício de funções dirigentes o licenciado [nome], técnico economista assessor do quadro de pessoal da Direcção-Geral de Estudos e Previsão, à data chefe de divisão de Organização e Gestão do Instituto Nacional da Propriedade Industrial do Ministério da Economia;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6, 8 e 9 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

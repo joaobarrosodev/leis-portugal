@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,6 +106,6 @@ Assim:
 
 O Conselho Regulador delibera homologar o Relatório III apresentado pela Comissão de Abertura e Análise, e, em consequência, com a fundamentação aí constante, propõe-se atribuir as licenças para os concelhos de Almodôvar e Seia e não atribuir qualquer licenciamento para o concelho de Chaves.
 
-28 de Abril de 2009. - O Conselho Regulador: José Alberto de Azeredo Lopes - Elísio Cabral de Oliveira - Maria Estrela Serrano - Rui Assis Ferreira.
+28 de Abril de 2009. - O Conselho Regulador: [nome] - [nome] - [nome] - [nome].
 
 201894918

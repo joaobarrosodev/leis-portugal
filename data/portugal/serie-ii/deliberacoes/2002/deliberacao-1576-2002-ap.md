@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1576/2002 - AP. - Por deliberação do conselho de administração de 23 de Maio de 2002:
 
-Mário Rui Ribeiro Monteiro, serralheiro principal da carreira de pessoal operário qualificado - transita para a carreira de operário altamente qualificado, com a categoria de mecânico de instrumentos de precisão/operário principal, de acordo com o [Decreto-Lei n.º 518/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/518-1999-632400), de 10 de Dezembro, com efeitos a 1 de Junho de 2002.
+[nome], serralheiro principal da carreira de pessoal operário qualificado - transita para a carreira de operário altamente qualificado, com a categoria de mecânico de instrumentos de precisão/operário principal, de acordo com o [Decreto-Lei n.º 518/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/518-1999-632400), de 10 de Dezembro, com efeitos a 1 de Junho de 2002.
 
 28 de Junho de 2002. - O Presidente do Conselho de Administração, Fernando Alberto Gonçalves Pereira.

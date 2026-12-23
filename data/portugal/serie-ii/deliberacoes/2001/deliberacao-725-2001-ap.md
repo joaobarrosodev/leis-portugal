@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 725/2001 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 14 de Março de 2001:
 
-Henrique Manuel Alves Fernandes, assistente administrativo principal do quadro do Hospital de Pulido Valente - nomeado tesoureiro do quadro do Hospital de Santa Marta, em comissão de serviço, pelo período probatório de um ano, considerando-se exonerado do anterior lugar a partir da data da posse. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativo principal do quadro do Hospital de Pulido Valente - nomeado tesoureiro do quadro do Hospital de Santa Marta, em comissão de serviço, pelo período probatório de um ano, considerando-se exonerado do anterior lugar a partir da data da posse. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 19 de Março de 2001. - A Administradora-Delegada, Isabel Pinto Monteiro.

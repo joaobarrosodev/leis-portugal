@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Nos termos das atuais redações dos artigos 44.º do Código do Procedimento Administrativo, 21.º, n.º 6, da Lei-Quadro dos Institutos Públicos, 109.º, n.º 1, do Código dos Contratos Públicos (CCP), considerando o disposto no n.º 1, do artigo 5.º do [Decreto-Lei n.º 69/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2012-553627), de 20 de março, com vista a proceder à delegação de poderes nos membros do Conselho Diretivo do Instituto Nacional de Investigação Agrária e Veterinária - INIAV, I. P., conferindo-lhes, pelo presente instrumento jurídico, a necessária legitimidade individual para a prática de atos administrativos no domínio da gestão financeira e patrimonial; sem prejuízo das competências próprias do respetivo presidente, o Conselho Diretivo do INIAV, I. P., reunido no dia 25 de outubro de 2022, deliberou:
 
-Delegar no respetivo Presidente, o Senhor Professor Doutor Nuno Figueira Boavida Canada, nomeado pelo [Despacho n.º 1851/2021](https://diariodarepublica.pt/dr/detalhe/despacho/1851-2021-157780470), de 3 de fevereiro, publicado na 2.ª série, do Diário da República n.º 34, de 18 de fevereiro, bem como na Senhora Vogal, a Mestre Patrícia Mónica Guilherme Tavares Inácio, nomeada pelo [Despacho n.º 2904/2021](https://diariodarepublica.pt/dr/detalhe/despacho/2904-2021-159613720), de 4 de março, publicado na 2.ª série, do Diário da República n.º 53, de 17 de março, os poderes para, individualmente:
+Delegar no respetivo Presidente, o Senhor Professor Doutor [nome], nomeado pelo [Despacho n.º 1851/2021](https://diariodarepublica.pt/dr/detalhe/despacho/1851-2021-157780470), de 3 de fevereiro, publicado na 2.ª série, do Diário da República n.º 34, de 18 de fevereiro, bem como na Senhora Vogal, a Mestre [nome], nomeada pelo [Despacho n.º 2904/2021](https://diariodarepublica.pt/dr/detalhe/despacho/2904-2021-159613720), de 4 de março, publicado na 2.ª série, do Diário da República n.º 53, de 17 de março, os poderes para, individualmente:
 
 1 - Praticarem os atos decisórios relativos à autorização e realização de despesas com locação e aquisição de bens, bem como com a aquisição de serviços até ao montante de 5.000 (cinco mil euros), nos termos da alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, em conjugação com o disposto nos n.os 1 e 3 do artigo 109.º do Código dos Contratos Públicos, incluindo a competência para as decisões de contratar, de escolha do procedimento, de aprovação das peças do procedimento, de designação do júri do procedimento, de adjudicação, de aprovação da minuta do contrato e de outorga do mesmo, prevista respetivamente nos artigos 36.º, 38.º, 40.º, 67.º, 73.º 98.º e 106.º do CCP, bem como exercer os poderes de direção e fiscalização da execução do contrato;
 

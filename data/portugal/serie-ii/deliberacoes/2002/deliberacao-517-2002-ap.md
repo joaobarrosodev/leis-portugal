@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 517/2002 - AP. - Por deliberação de 10 de Janeiro de 2002 do conselho de administração deste Centro:
 
-Fernanda Aparecida Grilo, enfermeira, em regime de contrato de trabalho a termo certo neste Centro - autorizada a rescisão do contrato a partir de 14 de Janeiro de 2002.
+[nome], enfermeira, em regime de contrato de trabalho a termo certo neste Centro - autorizada a rescisão do contrato a partir de 14 de Janeiro de 2002.
 
 11 de Janeiro de 2002. - O Administrador-Delegado, Carlos Manuel Gregório dos Santos.

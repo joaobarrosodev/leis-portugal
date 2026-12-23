@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -145,7 +147,7 @@ O presente regulamento procede à alteração do [Regulamento da CMVM n.º 1/201
 
 O [Regulamento da CMVM n.º 1/2017](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/1-2017-106471251) regulamenta o regime previsto na [Lei n.º 153/2015](https://diariodarepublica.pt/dr/detalhe/lei/153-2015-70280712), de 14 de setembro, que regula o acesso e o exercício da atividade dos peritos avaliadores de imóveis que prestem serviços a entidades do sistema financeiro nacional, doravante referidos como «peritos avaliadores de imóveis», fixando os deveres de reporte à Comissão do Mercado de Valores Mobiliários («CMVM») dos peritos avaliadores de imóveis, pessoas singulares ou coletivas, registados na CMVM com respeito à atividade desenvolvida no âmbito da referida Lei.
 
-Na sequência de alterações aos sistemas de informação da CMVM (inerentes aos objetivos de simplificar a prestação de informação), cumpre agora rever e ajustar os termos do reporte de atividade de perito avaliador de imóveis registado na CMVM previstos no anexo único ao [Regulamento da CMVM n.º 1/2017](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/1-2017-106471251), na redação dada pelo [Regulamento da CMVM n.º 6/2020](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794).
+Na sequência de alterações aos sistemas de informação da CMVM (inerentes aos objetivos de simplificar a prestação de informação), cumpre agora rever e ajustar os termos do reporte de atividade de perito avaliador de imóveis registado na CMVM previstos no anexo único ao [Regulamento da CMVM n.º [número]](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/1-2017-106471251), na redação dada pelo [Regulamento da CMVM n.º 6/2020](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794).
 
 A evolução tecnológica que a CMVM tem vindo a promover, particularmente em matéria de relacionamento com os supervisionados, dita a necessidade de adaptar o quadro regulatório a um novo modelo de comunicação, o balcão único eletrónico da CMVM («BUE»), norteado pelos desígnios da digitalização, proximidade, celeridade e eficiência, nomeadamente em matéria de prestação de informação e cumprimento de deveres de reporte, com base no enquadramento dado pelo artigo 357.º-A do Código dos Valores Mobiliários e pelo artigo 62.º do Código do Procedimento Administrativo. Neste sentido, o presente regulamento deve ser articulado com o Regulamento da CMVM que rege o BUE da CMVM («Regulamento BUE»), no contexto do qual as interações entre a CMVM e os respetivos supervisionados devem passar a ocorrer.
 

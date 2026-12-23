@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -153,9 +155,9 @@ Ficha Técnica do Documento
 | Data da última atualização: | 04 fevereiro de 2025 |
 | Versão: | Versão 05 |
 | Entidade promotora e gestora: | AMCB - Associação de Municípios da Cova da Beira |
-| Coordenação: | Carlos Santos \| Licenciatura em Economia |
-| Equipa técnica da AMCB: | Jorge Antunes \| Licenciatura em Ordenamento dos Recursos Naturais: Pós-Graduação em Sistemas de informação GeográficaMárcio Gomes \| Licenciatura em GeografiaSusana Gaspar \| Licenciada em Proteção Civil; Pós-Graduação em Sistemas de informação Geográfica e Mestrado em Sistema de Informação Geográfica |
-| Equipa técnica do Município | Lénia Fortunato \| Chefe de Divisão do Ambiente e Proteção CivilRui Mendes \| Chefe de Divisão de Gestão Urbanística |
+| Coordenação: | [nome] \| Licenciatura em Economia |
+| Equipa técnica da AMCB: | [nome] \| Licenciatura em Ordenamento dos Recursos Naturais: Pós-Graduação em Sistemas de informação GeográficaMárcio Gomes \| Licenciatura em GeografiaSusana Gaspar \| Licenciada em Proteção Civil; Pós-Graduação em Sistemas de informação Geográfica e Mestrado em Sistema de Informação Geográfica |
+| Equipa técnica do Município | [nome] \| Chefe de Divisão do Ambiente e Proteção CivilRui Mendes \| Chefe de Divisão de Gestão Urbanística |
 | Estado do documento | Para consulta pública |
 | Nome do ficheiro digital: | 26082024_RegulamentoRCD_AMCB_ v05 |
 
@@ -717,7 +719,7 @@ https://apambiente.pt/sites/default/files/_Residuos/Producao_Gest%C3%A3o_Residuo
 
 Documento de Orientação - Operações de remediação de solos - Gestão de solos não contaminados (APA, 2021)
 
-https://apambiente.pt/sites/default/files/_Avaliacao_Gestao_Ambiental/Solos/Documento%20Orienta%C3%A7%C3%A3o_Solos_DRES_2021_08_12_Final.pdf
+https://apambiente.pt/sites/default/files/_[nome]/Solos/Documento%20Orienta%C3%A7%C3%A3o_Solos_DRES_2021_08_12_Final.pdf
 
 Regime Geral de Gestão de Resíduos [Decreto-Lei n.º 102-D/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), de 10 de dezembro
 

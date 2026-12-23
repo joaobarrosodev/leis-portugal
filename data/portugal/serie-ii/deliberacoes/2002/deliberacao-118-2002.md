@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Os titulares de AIM continuaram a receber notificações de casos de miopatia/ra
 
 Em Julho deste ano o Grupo Europeu de Farmacovigilância considerou ser necessário fazer uma avaliação benefício-risco dos medicamentos contendo cerivastatina, tendo os titulares de AIM destes medicamentos assumido o compromisso de apresentar o relatório desta avaliação a todos os Estados-Membros até 30 de Setembro deste ano;
 
-No dia 8 de Agosto do presente ano, os titulares de AIM do Lipobayd e Colstatd (cerivastatina), decidiram suspender temporariamente a sua comercialização;
+No dia 8 de Agosto do presente ano, os titulares de [nome] (cerivastatina), decidiram suspender temporariamente a sua comercialização;
 
 Existem alternativas terapêuticas no mercado, com as mesmas indicações que a cerivastatina;
 

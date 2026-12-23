@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 1712/2000 (2.ª série)
 
-Portaria n.º 1712/2000 (2.ª série). - Por portaria de 24 de Outubro de 2000 e ao abrigo da alínea b) do n.º 1 do artigo 9.º do [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, alínea c) do n.º 1 do artigo 108.º e alínea b) do artigo 212.º, ambos do Estatuto dos Militares da Guarda Nacional Republicana, aprovado pelo citado decreto-lei, é promovido ao posto de capitão o tenente do quadro de pessoal e secretariado (QPS) (796019), Wilson Lopes Correia, contando a antiguidade e vencimento do novo posto desde 1 de Outubro de 2000, de acordo com o n.º 2 do artigo 125.º e o n.º 2 do artigo 133.º, ambos do EMGNR.
+Portaria n.º 1712/2000 (2.ª série). - Por portaria de 24 de Outubro de 2000 e ao abrigo da alínea b) do n.º 1 do artigo 9.º do [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, alínea c) do n.º 1 do artigo 108.º e alínea b) do artigo 212.º, ambos do Estatuto dos Militares da Guarda Nacional Republicana, aprovado pelo citado decreto-lei, é promovido ao posto de capitão o tenente do quadro de pessoal e secretariado (QPS) ([número]), [nome], contando a antiguidade e vencimento do novo posto desde 1 de Outubro de 2000, de acordo com o n.º 2 do artigo 125.º e o n.º 2 do artigo 133.º, ambos do EMGNR.
 
 26 de Outubro de 2000. - O Chefe do Estado-Maior, Carlos Manuel Mourato Nunes, major-general.

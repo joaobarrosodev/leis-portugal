@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 263/2000
 
-Deliberação n.º 263/2000. - Por deliberação de 22 de Fevereiro de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro, foi rescindido, a seu pedido, o contrato de trabalho a termo certo celebrado com Ana Beatriz Ferreira Condinho Santos, com efeitos a 1 de Fevereiro de 2000.
+Deliberação n.º 263/2000. - Por deliberação de 22 de Fevereiro de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro, foi rescindido, a seu pedido, o contrato de trabalho a termo certo celebrado com [nome], com efeitos a 1 de Fevereiro de 2000.
 
 9 de Março de 2000. - O Director, José António de Sousa Alves.

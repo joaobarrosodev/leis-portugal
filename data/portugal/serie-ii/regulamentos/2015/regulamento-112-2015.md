@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -672,7 +674,7 @@ d) Capacidade de deposição do equipamento previsto para o local.
 
 3 - A Resialentejo efetua a recolha seletiva de proximidade, em todo o território municipal;
 
-4 - A União de freguesias de Moura e Santo Amador efetua a recolha, porta à porta, de papel/cartão e plástico/metal, na zona comercial, em Moura e Santo Amador, com o acordo da Resialentejo;
+4 - A União de freguesias de Moura e Santo Amador efetua a recolha, porta à porta, de papel/cartão e plástico/metal, na zona comercial, em [nome], com o acordo da Resialentejo;
 
 5 - O Ecocentro para deposição de fluxos específicos de resíduos está localizado em Pias, concelho de Serpa. Este equipamento é gerido pela Resialentejo.
 

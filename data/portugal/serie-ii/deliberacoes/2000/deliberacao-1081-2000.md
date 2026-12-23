@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,4 +104,4 @@ As competências delegadas nos termos da presente deliberação não podem ser s
 
 Ficam ratificados os actos que, no âmbito das competências ora delegadas, tenham sido praticadas desde 28 de Outubro de 1999 pelo presidente do conselho administrativo.
 
-13 de Julho de 2000. - O Conselho Administrativo: o Presidente, Vítor Jaime Ribeiro dos Santos - os Vogais: Bernardino Miguel Marmelada Piteira - Vítor Manuel Dias Duque.
+13 de Julho de 2000. - O Conselho Administrativo: o Presidente, [nome] - os Vogais: [nome] - [nome].

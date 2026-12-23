@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1167595113:por
 title: Aviso (extrato) n.º 22053/2026/2
 short_title: null
-summary: Denúncia do contrato do Doutor José Luciano Andrade dos Reis, técnico superior da Universidade da Madeira.
+summary: Denúncia do contrato do Doutor [nome], técnico superior da Universidade da Madeira.
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -93,7 +95,7 @@ validation:
 
 # Aviso (extrato) n.º 22053/2026/2
 
-Por despacho do reitor da Universidade da Madeira, Prof. Doutor José Sílvio Moreira Fernandes, de 12 de maio de 2026, foi autorizada, a seu pedido, a denúncia do contrato de trabalho em funções públicas por tempo indeterminado do licenciado José Luciano Andrade dos Reis, técnico superior da Universidade da Madeira, com efeitos a partir de 14 de julho de 2026.
+Por despacho do reitor da Universidade da Madeira, Prof. Doutor José Sílvio Moreira Fernandes, de 12 de maio de 2026, foi autorizada, a seu pedido, a denúncia do contrato de trabalho em funções públicas por tempo indeterminado do licenciado [nome], técnico superior da Universidade da Madeira, com efeitos a partir de 14 de julho de 2026.
 
 > Retificado pelo/a [Declaração de Retificação n.º 977/2026/2 - Diário da República n.º 219/2026, Série II de 2026-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/977-2026-1194527298), com efeitos a partir de 2026-09-07.
 

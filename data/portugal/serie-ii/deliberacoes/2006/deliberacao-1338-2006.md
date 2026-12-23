@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberações do conselho de administração do Centro Hospitalar de Vila Nova de Gaia de 27 de Julho de 2006:
 
-Foi Joaquim Fernando de Oliveira Sequeira nomeado assistente graduado de oftalmologia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 1 de Maio de 2005.
+Foi [nome] nomeado assistente graduado de oftalmologia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 1 de Maio de 2005.
 
-Foi Paula Alexandra Sepúlveda Ferreira Fernandes nomeada assistente graduada de oftalmologia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 1 de Agosto de 2004.
+Foi [nome] nomeada assistente graduada de oftalmologia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 1 de Agosto de 2004.
 
 13 de Setembro de 2006. - O Chefe de Repartição, por competência subdelegada, Domingos Moreira Lopes.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 1554/2009
 
-Por ter saído em duplicado a publicação inserta no Diário da República, 2.ª série, n.º 114, de 16 de Junho, p. 23 692, [Despacho (extracto) n.º 13834/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/13834-2009-3335808) e [Despacho (extracto) n.º 13835/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/13835-2009-3335809), referente à assistente, Mestre Sandra Carina Machado Guimarães, declara-se sem efeito o [Despacho (extracto) n.º 13835/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/13835-2009-3335809).
+Por ter saído em duplicado a publicação inserta no Diário da República, 2.ª série, n.º 114, de 16 de Junho, p. 23 692, [Despacho (extracto) n.º 13834/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/13834-2009-3335808) e [Despacho (extracto) n.º 13835/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/13835-2009-3335809), referente à assistente, [nome], declara-se sem efeito o [Despacho (extracto) n.º 13835/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/13835-2009-3335809).
 
 17 de Junho de 2009. - A Chefe de Divisão do Expediente e Pessoal, Alda Bebiano Ribeiro.
 

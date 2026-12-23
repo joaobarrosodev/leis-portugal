@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ validation:
 
 Por portaria de 11 de fevereiro de 2013 do General Chefe do Estado-Maior do Exército, foram graduados no posto de Aspirante a Oficial, em Regime de Contrato, nos termos do n.º 3 do artigo 305.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000) de 25 de junho com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744) de 30 de agosto, conjugado com o n.º 1 do artigo 36.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448) de 31 de dezembro (Orçamento do Estado para 2013), os militares abaixo indicados:
 
-Furriel RC NIM 04710501, André Joaquim Lima Ribas, com a especialidade "602 - Alimentação e Finanças";
+Furriel RC NIM [número], [nome], com a especialidade "602 - Alimentação e Finanças";
 
-Soldado RC NIM 01041306, Elsa Joana Gonçalves Martins, com a especialidade "427 - Transmissões".
+Soldado RC NIM [número], [nome], com a especialidade "427 - Transmissões".
 
 Completaram o período de três meses após o início da Instrução Complementar, referente ao 1.º CFO 2012, inserido no Plano de Incorporações para 2012, atento o Despacho de 24 de novembro de 2011 de S. Ex.ª o Secretário de Estado Adjunto da Defesa Nacional, conjugado com o Despacho de 14 de fevereiro 2012 de S. Ex.ª o Secretário de Estado do Orçamento, que autorizam o Plano de Incorporações para 2012, cumprindo-se assim, o requerido no artigo 42.º da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769) de 30 de dezembro - Orçamento do Estado para 2012.
 
@@ -115,6 +117,6 @@ Contam a graduação no posto de Aspirante a Oficial, desde 05 de fevereiro de 2
 
 Têm direito ao vencimento pelo novo posto desde o dia seguinte ao da publicação do diploma de promoção no Diário da República, nos termos da alínea a) do n.º 7 do artigo 35.º, da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro.
 
-12 de fevereiro de 2013. - O Chefe da Repartição, José Domingos Sardinha Dias, Cor Art.
+12 de fevereiro de 2013. - O Chefe da Repartição, [nome], Cor Art.
 
 206752171

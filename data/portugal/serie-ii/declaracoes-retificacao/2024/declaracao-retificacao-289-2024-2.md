@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-"[...] ACES de Cascais - Ana Isabel Silva Gaspar [...]"
+"[...] ACES de Cascais - [nome] [...]"
 
-"[...] ACES de Lisboa Ocidental e Oeiras - Micaela Mestre Pereira Silva Lopes [...]"
+"[...] ACES de Lisboa Ocidental e Oeiras - [nome] [...]"
 
 deve ler-se:
 
-"[...] ACES de Cascais - Micaela Mestre Pereira Silva Lopes [...]"
+"[...] ACES de Cascais - [nome] [...]"
 
-"[...] ACES de Lisboa Ocidental e Oeiras - Ana Isabel Silva Gaspar [...]"
+"[...] ACES de Lisboa Ocidental e Oeiras - [nome] [...]"
 
 2 de abril de 2024. - O Vogal do Conselho Diretivo da ARSLVT, I. P., Nuno Venade.
 

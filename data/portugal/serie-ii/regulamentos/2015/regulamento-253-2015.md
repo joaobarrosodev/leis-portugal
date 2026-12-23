@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -306,7 +308,7 @@ X (menor que) 0: incentivo.
 
 4 - Nos procedimentos de comunicação prévia iniciados na vigência do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, na redação introduzida pelo [Decreto-Lei n.º 136/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), de 9 de setembro, a autoliquidação de taxas e o pagamento das mesmas deve ocorrer no prazo de 69 dias, contados após a submissão da comunicação prévia.
 
-5 - Para os efeitos previstos no alínea g) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, na redação introduzida pelo [Decreto-Lei n.º 136/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), de 9 de setembro, o pagamento das taxas devidas pode ser efetuado no Banco Português de Investimento, na conta bancária n.º 4/2177745.001.001 (NIB 0010 0000 21777450101 51) à ordem do Município de Cascais.
+5 - Para os efeitos previstos no alínea g) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, na redação introduzida pelo [Decreto-Lei n.º 136/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), de 9 de setembro, o pagamento das taxas devidas pode ser efetuado no Banco Português de Investimento, na conta bancária n.º 4/2177745.001.001 (NIB [número]) à ordem do Município de Cascais.
 
 ###### Artigo 10.º — Deferimento tácito
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 181-A/2000 (2.ª série)
 
-Edital n.º 181-A/2000 (2.ª série). - A directora da Escola Superior de Tecnologia da Saúde do Porto (ESTSP), professora associada Maria Carolina Costa e Silva, tendo em consideração as deliberações do conselho científico da ESTSP e a aprovação das vagas fixadas por portaria dos Ministros da Educação e da Saúde, faz saber que se encontra aberto o concurso para acesso, no ano lectivo de 1999-2000, ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde da Escola Superior de Tecnologia da Saúde do Porto (ESTSP), dos cursos abaixo discriminados para candidatos nas condições definidas na alínea b3) do artigo 13.º da [Portaria n.º 413-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-a-1998-429596), de 17 de Julho, alterada pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho, e em obediência ao Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde, nos termos da [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro:
+Edital n.º 181-A/2000 (2.ª série). - A directora da Escola Superior de Tecnologia da Saúde do Porto (ESTSP), professora associada [nome], tendo em consideração as deliberações do conselho científico da ESTSP e a aprovação das vagas fixadas por portaria dos Ministros da Educação e da Saúde, faz saber que se encontra aberto o concurso para acesso, no ano lectivo de 1999-2000, ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde da Escola Superior de Tecnologia da Saúde do Porto (ESTSP), dos cursos abaixo discriminados para candidatos nas condições definidas na alínea b3) do artigo 13.º da [Portaria n.º 413-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-a-1998-429596), de 17 de Julho, alterada pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho, e em obediência ao Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde, nos termos da [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro:
 
 Fisioterapia;
 

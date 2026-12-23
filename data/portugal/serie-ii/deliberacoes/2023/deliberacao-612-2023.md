@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:214560948:por
 title: Deliberação n.º 612/2023
 short_title: null
-summary: Renovação da comissão de serviço de Pedro Manuel Gomes da Costa Gomes Andrade como diretor do Departamento de Apoio
-  à Gestão do Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P
+summary: Renovação da comissão de serviço de [nome] como diretor do Departamento de Apoio à Gestão do Instituto de Gestão
+  de Fundos de Capitalização da Segurança Social, I. P
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Considerando que, nos termos do disposto no n.º 2 do artigo 23.º da [Lei n.º 
 
 Considerando a análise circunstanciada do desempenho no cargo de direção intermédia de 2.º grau, de Diretor do Departamento de Apoio à Gestão do Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P. (IGFCSS) e os resultados alcançados no exercício do cargo,
 
-Por deliberação do Conselho Diretivo de 25 de maio de 2023 foi determinada a renovação, pelo período de três anos, da comissão de serviço do licenciado Pedro Manuel Gomes da Costa Gomes Andrade, para o exercício do referido cargo, com produção de efeitos a 2 de junho de 2023.
+Por deliberação do Conselho Diretivo de 25 de maio de 2023 foi determinada a renovação, pelo período de três anos, da comissão de serviço do licenciado [nome], para o exercício do referido cargo, com produção de efeitos a 2 de junho de 2023.
 
 02-06-2023. - A Vogal do Conselho Diretivo, Teresa Paula Mota Raimundo.
 

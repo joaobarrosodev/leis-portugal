@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,12 +154,12 @@ i) Quatro exemplares do curriculum vitae detalhado, datado e assinado.
 
 10 - O júri é constituído por:
 
-Presidente - Mestre José Orlando Strecht Ribeiro, professor-coordenador da Escola Superior de Educação de Lisboa.
+Presidente - Mestre [nome], professor-coordenador da Escola Superior de Educação de Lisboa.
 
 Vogais efectivos:
 
-Doutora Ana Laura Metelo Valadares Araújo, professora-adjunta da Escola Superior de Educação de Lisboa.
+Doutora [nome], professora-adjunta da Escola Superior de Educação de Lisboa.
 
-Doutora Maria Emília Monteiro Nabuco, professora-coordenadora da Escola Superior de Educação de Lisboa.
+Doutora [nome], professora-coordenadora da Escola Superior de Educação de Lisboa.
 
 28 de Junho de 2004. - A Presidente do Conselho Directivo, Maria de Lurdes Marquês Serrazina.

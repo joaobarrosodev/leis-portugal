@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais TPAA:
 
 Tenente-coronel:
 
-MAJ TPAA ADCN 024509-H, Sérgio Pires Afonso, CASO.
+MAJ TPAA ADCN [número], [nome], CASO.
 
-MAJ TPAA Q 024739-B, Albertino da Costa Henriques, CFMTFA.
+MAJ TPAA Q [número], [nome], CFMTFA.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa transitoriamente a vaga deixada em aberto pela passagem à situação de adido em comissão normal do TCOR TPAA 009489-H, Manuel de Jesus Duarte, verificada em 1 de Junho de 2004.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa transitoriamente a vaga deixada em aberto pela passagem à situação de adido em comissão normal do TCOR TPAA [número], [nome], verificada em 1 de Junho de 2004.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Junho de 2004.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Admin
 
 1 - Distribuir as responsabilidades de coordenação das unidades que integram o Secretariado Técnico do Sustentável 2030, e delegar competências nos seus membros, nos seguintes termos:
 
-1.1 - Na Presidente, Helena da Conceição Pinheiro Lourenço de Azevedo:
+1.1 - Na Presidente, [nome]:
 
 a) A coordenação da Unidade Operacional 1 (UO1), relativamente à elaboração de Avisos para a apresentação de candidaturas no âmbito desta Unidade, análise e proposta de decisão das candidaturas a submeter a decisão da comissão diretiva, validação dos pedidos de pagamento e dos pagamentos às entidades beneficiárias, bem como à análise das reprogramações temporais, materiais e financeiras e o seu encaminhamento para decisão da comissão diretiva, em relação às operações que se encontram na esfera de competências cometidas a esta unidade;
 
@@ -105,7 +107,7 @@ c) O acompanhamento das matérias relativas à tesouraria dos fundos e à certif
 
 d) Os poderes bastantes para a prática dos atos necessários à regular e plena execução das áreas de intervenção sob a sua coordenação.
 
-1.2 - No Vogal Executivo, João Carlos de Almeida Lopes Silva:
+1.2 - No Vogal Executivo, [nome]:
 
 a) A coordenação da Unidade Operacional 2 (UO2) e da Unidade Operacional 3 (UO3), relativamente à elaboração de Avisos para a apresentação de candidaturas no âmbito destas Unidades, análise e proposta de decisão das candidaturas a submeter a decisão da comissão diretiva, validação dos pedidos de pagamento e dos pagamentos às entidades beneficiárias, bem como à análise das reprogramações temporais, materiais e financeiras e o seu encaminhamento para decisão da comissão diretiva, em relação às operações que se encontram na esfera de competências cometidas a estas duas unidades, com exceção das operações do beneficiário Águas do Centro Litoral, S. A.;
 
@@ -115,7 +117,7 @@ c) A coordenação das áreas de intervenção horizontal cometidas ao Núcleo d
 
 d) Os poderes bastantes para a prática dos atos necessários à regular e plena execução das áreas de intervenção sob a sua coordenação.
 
-1.3 - Na Vogal Executiva, Maria Teresa Pereira de Oliveira:
+1.3 - Na Vogal Executiva, [nome]:
 
 a) A coordenação da Unidade Operacional 4 (UO4), relativamente à elaboração de Avisos para a apresentação de candidaturas no âmbito desta Unidade, análise e proposta de decisão das candidaturas a submeter a decisão da comissão diretiva, e validação dos pedidos de pagamento e dos pagamentos às entidades beneficiárias, bem como à análise das reprogramações temporais, materiais e financeiras e o seu encaminhamento para decisão da comissão diretiva, em relação às operações que se encontram na esfera de competências cometidas a esta unidade;
 
@@ -129,14 +131,14 @@ d) Os poderes bastantes para a prática dos atos necessários à regular e plena
 
 3 - Estabelecer que as ausências, faltas ou impedimentos dos membros da comissão diretiva, são supridos nos seguintes termos:
 
-a) A Presidente, Helena da Conceição Pinheiro Lourenço de Azevedo, é substituída pelo Vogal Executivo, João Carlos de Almeida Lopes Silva;
+a) A Presidente, [nome], é substituída pelo Vogal Executivo, [nome];
 
-b) O Vogal Executivo, João Carlos de Almeida Lopes Silva, é substituído pela Vogal Executiva, Maria Teresa Pereira de Oliveira; e,
+b) O Vogal Executivo, [nome], é substituído pela Vogal Executiva, [nome]; e,
 
-c) A Vogal executiva, Maria Teresa Pereira de Oliveira, é substituída pela Presidente, Helena da Conceição Pinheiro Lourenço de Azevedo.
+c) A Vogal executiva, [nome], é substituída pela Presidente, [nome].
 
 4 - Determinar que a presente deliberação produz efeitos a partir da data da sua publicação no Diário da República, ficando ratificados, nos termos do artigo 164.º do Código do Procedimento Administrativo, todos os atos que tenham sido praticados no âmbito dos poderes ora delegados.
 
-5 de novembro de 2025. - Pela Comissão Diretiva, a Presidente, Helena Pinheiro de Azevedo.
+5 de novembro de 2025. - Pela Comissão Diretiva, a Presidente, [nome].
 
 319739494

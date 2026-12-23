@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Despacho (extracto) n.º 26430/2008
 
-Por despacho de 08.10.09.17 do Senhor Director Regional Adjunto de Educação do Norte, é autorizada a transferência da Auxiliar de Acção Educativa de Nível 1, Maria Elisa Pereira Dias, do quadro distrital de vinculação de Viana do Castelo para o quadro distrital de vinculação de Aveiro, produzindo efeitos à data do último despacho.
+Por despacho de 08.10.09.17 do Senhor Director Regional Adjunto de Educação do Norte, é autorizada a transferência da Auxiliar de Acção Educativa de Nível 1, [nome], do quadro distrital de vinculação de Viana do Castelo para o quadro distrital de vinculação de Aveiro, produzindo efeitos à data do último despacho.
 
 9 de Outubro de 2008. - A Directora Regional, Margarida Moreira.

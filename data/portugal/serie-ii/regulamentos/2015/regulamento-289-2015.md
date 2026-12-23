@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -496,7 +498,7 @@ Auxílios económicos para refeições, livros e material escolar, dos alunos do
 
 1 - A comparticipação relativa a livros e material escolar será concedida de acordo com definido anualmente por decisão do órgão competente do Município.
 
-2 - Os livros e o material a comparticipar serão aqueles que o Agrupamento de Escolas Dr. José Leite de Vasconcelos vier a adotar para o ano letivo em referência.
+2 - Os livros e o material a comparticipar serão aqueles que o Agrupamento de Escolas Dr. [nome] vier a adotar para o ano letivo em referência.
 
 ###### Artigo 37.º — Prazos
 

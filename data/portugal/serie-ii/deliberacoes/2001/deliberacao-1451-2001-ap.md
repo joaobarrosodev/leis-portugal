@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1451/2001 - AP. - Por deliberação do conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde de 4 de Julho de 2001 foram autorizadas a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Junho de 2001, as seguintes enfermeiras:
 
-Glória Maria Dias Almeida - enfermeira chefe.
+[nome] - enfermeira chefe.
 
-Rosa de Sousa Alves Silva Graça - enfermeira chefe.
+[nome] - enfermeira chefe.
 
 6 de Julho de 2001. - O Director, Jorge Manuel Simões Guerra e Paz.

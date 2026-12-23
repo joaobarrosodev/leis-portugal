@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -316,7 +318,7 @@ c) O facto jurídico que motivou a aquisição ou a alienação da participaçã
 
 O presente Regulamento entra em vigor no dia seguinte ao da sua publicação.
 
-5 de Julho de 2000 - O Conselho Directivo, Fernando Teixeira dos Santos (presidente) - Luís Lopes Laranjo (vice-presidente).
+5 de Julho de 2000 - O Conselho Directivo, Fernando Teixeira dos Santos (presidente) - [nome] (vice-presidente).
 
 ## ANEXO
 

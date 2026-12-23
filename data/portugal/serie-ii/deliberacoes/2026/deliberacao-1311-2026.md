@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Delegação de Competências no Diretor do Centro
 
-Nos termos da alínea g) do n.º 1 do art. 8.º da [Portaria n.º 402/86](https://diariodarepublica.pt/dr/detalhe/portaria/402-1986-227804), de 25 de julho, que homologa a criação do CEARTE, publicada no suplemento do DR n.º 128 de 05 de julho, alterada pela Portaria 103/2017 de 09 de março, e 149/2024/1 de 5 de abril, o Conselho de Administração delega no Diretor do Centro - Luís Manuel das Neves Rocha, nomeado em Comissão de Serviços pelo Despacho n.º 13196-B/2026 Secretário de Estado Adjunto e do Trabalho, sem prejuízo de avocação, as seguintes competências para além das previstas no artigo 10.º da mesma Portaria:
+Nos termos da alínea g) do n.º 1 do art. 8.º da [Portaria n.º 402/86](https://diariodarepublica.pt/dr/detalhe/portaria/402-1986-227804), de 25 de julho, que homologa a criação do CEARTE, publicada no suplemento do DR n.º 128 de 05 de julho, alterada pela Portaria 103/2017 de 09 de março, e 149/2024/1 de 5 de abril, o Conselho de Administração delega no Diretor do Centro - [nome], nomeado em Comissão de Serviços pelo Despacho n.º 13196-B/2026 Secretário de Estado Adjunto e do Trabalho, sem prejuízo de avocação, as seguintes competências para além das previstas no artigo 10.º da mesma Portaria:
 
 1 - De âmbito geral:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ d) Departamento de Sistemas de Informação (DSI).
 
 2.1 - A presente delegação inclui a representação do ISP a nível nacional no âmbito do normal funcionamento daquelas áreas.
 
-3 - Delegar na Vogal do Conselho Diretivo, Professora Doutora Maria de Nazaré Rala Esparteiro Barroso, com a faculdade de subdelegar, as competências para os atos de orientação e gestão das seguintes áreas de funcionamento:
+3 - Delegar na Vogal do Conselho Diretivo, Professora [nome], com a faculdade de subdelegar, as competências para os atos de orientação e gestão das seguintes áreas de funcionamento:
 
 a) Fundo de Acidentes de Trabalho (FAT);
 

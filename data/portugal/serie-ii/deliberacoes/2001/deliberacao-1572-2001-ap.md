@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1572/2001 - AP. - Por deliberação de 23 de Julho de 2001 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Tiago Alexandre Cardoso Rodrigues, assistente administrativo - autorizada a celebração de contrato de trabalho a termo certo, ao abrigo da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com início em 1 de Agosto de 2001, pelo período de seis meses, eventualmente renováveis, em regime de trinta e cinco horas semanais, sendo remunerado pelo escalão 1, de idêntica categoria.
+[nome], assistente administrativo - autorizada a celebração de contrato de trabalho a termo certo, ao abrigo da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com início em 1 de Agosto de 2001, pelo período de seis meses, eventualmente renováveis, em regime de trinta e cinco horas semanais, sendo remunerado pelo escalão 1, de idêntica categoria.
 
 3 de Agosto de 2001. - Pelo Conselho de Administração, o Vogal, Domingos Gonçalves.

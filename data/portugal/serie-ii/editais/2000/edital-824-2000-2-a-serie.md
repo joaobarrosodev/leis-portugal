@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,12 +150,12 @@ Os candidatos que sejam docentes do Instituto Politécnico de Viseu estão dispe
 
 Júri do concurso:
 
-Presidente - Prof. Doutor Luís Alberto Santos Pereira, professor catedrático do Instituto Superior de Agronomia.
+Presidente - Prof. [nome], professor catedrático do Instituto Superior de Agronomia.
 
 Vogais efectivos:
 
-Prof.ª Doutora Isabel Maria Cerqueira Lopes Alves, professora auxiliar do Instituto Superior de Agronomia.
+Prof.ª [nome], professora auxiliar do Instituto Superior de Agronomia.
 
-Engenheiro António de Fátima de Melo Antunes Pinto, professor-adjunto da Escola Superior Agrária de Viseu.
+Engenheiro [nome], professor-adjunto da Escola Superior Agrária de Viseu.
 
 29 de Novembro de 2000. - O Presidente, João Pedro de Barros.

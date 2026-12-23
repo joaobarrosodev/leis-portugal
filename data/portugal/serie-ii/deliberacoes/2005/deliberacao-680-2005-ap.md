@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 680/2005 - AP. - Por deliberação do conselho de administração do Centro Hospitalar das Caldas da Rainha de 25 de Janeiro de 2005:
 
-Maria João Sobral da Silva, enfermeira graduada do quadro de pessoal deste Centro Hospitalar - autorizada a prorrogação da licença sem vencimento por um ano, ao abrigo do n.º 1 do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, por um ano, com efeitos a partir de 18 de Fevereiro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do quadro de pessoal deste Centro Hospitalar - autorizada a prorrogação da licença sem vencimento por um ano, ao abrigo do n.º 1 do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, por um ano, com efeitos a partir de 18 de Fevereiro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 31 de Janeiro de 2005. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Silva Sabino.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 282/2002. - Em cumprimento do preceituado no artigo 38.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, faz-se pública a lista de classificação final (homologada por deliberação de 26 de Fevereiro de 2002 do conselho de administração) relativa ao concurso interno geral de acesso para o provimento de um lugar vago de enfermeiro especialista em saúde mental e psiquiátrica, da carreira de enfermagem, do quadro de pessoal do Hospital de Garcia de Orta, aberto por aviso publicado no Diário da República, 2.ª série, n.º 220, de 21 de Setembro de 2001:
 
-1.º Lino Alexandre Andrade Martins dos Ramos - 16,275 valores.
+1.º [nome] - 16,275 valores.
 
 Nos termos do n.º 1 do artigo 39.º do mesmo decreto-lei, da homologação cabe recurso, com efeito suspensivo, para o director-geral do Departamento de Modernização e Recursos da Saúde, no prazo de 10 dias úteis contados nos termos do Código do Procedimento Administrativo, devendo o mesmo ser apresentado no local onde foram entregues os requerimentos das candidaturas.
 

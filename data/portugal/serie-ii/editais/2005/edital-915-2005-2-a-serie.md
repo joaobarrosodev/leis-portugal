@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,6 +140,6 @@ A este concurso é ainda aplicável o disposto nos artigos 46.º, 47.º, 48.º, 
 
 IV - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 
-E eu, Elsa Maria Lopes Braga, técnica superior principal da Reitoria e Serviços Centrais da Universidade do Porto, o subscrevi.
+E eu, [nome], técnica superior principal da Reitoria e Serviços Centrais da Universidade do Porto, o subscrevi.
 
 3 de Novembro de 2005. - A Vice-Reitora, Maria Isabel Amorim Azevedo.

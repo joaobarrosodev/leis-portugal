@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Despacho normativo (extracto) n.º 9/2006
 
-Por despacho de 27 de Julho de 2006 do presidente do Instituto da Vinha e do Vinho foi Alexandra Pereira Viana de Melo Catalão, técnica superior de 1.ª classe da carreira de engenheiro do quadro de pessoal do Instituto da Vinha e do Vinho, provida na categoria de técnico superior principal da carreira de engenheiro, com efeitos reportados a 1 de Janeiro de 2006, em lugar a extinguir quando vagar, precedendo confirmação da Secretaria-Geral do ministério da Agricultura, do Desenvolvimento Rural e das Pescas, nos termos do disposto no artigo 30.º, n.º 1, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por despacho de 27 de Julho de 2006 do presidente do Instituto da Vinha e do Vinho foi [nome], técnica superior de 1.ª classe da carreira de engenheiro do quadro de pessoal do Instituto da Vinha e do Vinho, provida na categoria de técnico superior principal da carreira de engenheiro, com efeitos reportados a 1 de Janeiro de 2006, em lugar a extinguir quando vagar, precedendo confirmação da Secretaria-Geral do ministério da Agricultura, do Desenvolvimento Rural e das Pescas, nos termos do disposto no artigo 30.º, n.º 1, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 18 de Agosto de 2006. - O Director de Serviços de Administração, Lopes das Neves.

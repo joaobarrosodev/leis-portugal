@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Portaria n.º 512/2003 (2.ª série). - Considerando o disposto nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Maria Cecília Espinha da Silveira, directora dos Serviços Administrativos e Financeiros da Direcção-Geral do Tesouro, reúne os requisitos legais para acesso à categoria de assessor principal da carreira técnica superior, ao abrigo do artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro, conjugado com o artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, por força da alínea b) do artigo 40.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
+Considerando que a licenciada [nome], directora dos Serviços Administrativos e Financeiros da Direcção-Geral do Tesouro, reúne os requisitos legais para acesso à categoria de assessor principal da carreira técnica superior, ao abrigo do artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro, conjugado com o artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, por força da alínea b) do artigo 40.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Economia, que seja criado no quadro de pessoal da Direcção-Geral do Turismo, constante do mapa anexo ao Decreto-Lei n.º 155 de 29 de Abril, um lugar de assessor principal, a extinguir quando vagar.
 

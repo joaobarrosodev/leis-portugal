@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -923,7 +925,7 @@ f) A conservação da natureza e da biodiversidade, nomeadamente nas áreas da R
 
 a) Apoiar as a vidades sob competência do ICNF, I. P., que envolvam a proteção do arvoredo, controlo dos agentes bióticos nocivos e a monitorização, proteção e vigilância do território e dos valores naturais;
 
-b) Fiscalizar as medidas de defesa da RAN e da REN, assegurando o cumprimento das normas estabelecidas e a realização das ações com elas relacionadas;
+b) Fiscalizar as medidas de defesa da [nome], assegurando o cumprimento das normas estabelecidas e a realização das ações com elas relacionadas;
 
 c) Assegurar a fiscalização da aplicação do Regime de Exercício da Atividade Pecuária;
 

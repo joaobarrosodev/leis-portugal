@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,7 +168,7 @@ f) Museu - A Estação (antigo edifício de passageiros da estação ferroviári
 
 a) Espaço Cidadão - Centro Histórico de Palmela
 
-b) Capela de S. João Baptista
+b) [nome]
 
 c) Grutas Artificiais de Quinta do Anjo
 
@@ -410,7 +412,7 @@ c) Espaço Cidadão, no Centro Histórico de Palmela
 
 d) Museu - A Estação
 
-e) Capela de S. João Baptista
+e) [nome]
 
 2 - O MMP possui ainda espaços dedicados a exposições temporárias, sendo os mais relevantes a Igreja de Santiago e uma sala no Espaço Cidadão.
 

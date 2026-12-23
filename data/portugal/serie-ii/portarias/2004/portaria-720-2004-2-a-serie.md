@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Portaria n.º 720/2004 (2.ª série). - Considerando o disposto nos n.os 5, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que o licenciado Amílcar Manuel Morais, engenheiro civil assessor do quadro de pessoal dos serviços centrais da Direcção-Geral dos Edifícios e Monumentos Nacionais, cessou o exercício de funções como chefe de divisão do Núcleo de Infra-estruturas e Equipamentos, do Instituto Português da Juventude, em 3 de Março de 2003:
+Considerando que o licenciado [nome], engenheiro civil assessor do quadro de pessoal dos serviços centrais da Direcção-Geral dos Edifícios e Monumentos Nacionais, cessou o exercício de funções como chefe de divisão do Núcleo de Infra-estruturas e Equipamentos, do Instituto Português da Juventude, em 3 de Março de 2003:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e das Obras Públicas, Transportes e Habitação, o seguinte:
 

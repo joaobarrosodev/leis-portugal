@@ -4,7 +4,7 @@ id: pt:dre:1080478940:por
 title: Deliberação n.º 404/2026
 short_title: null
 summary: Extensão de encargos (alteração da Deliberação n.º 904/2024) ― empreitada tendo em vista a requalificação da Residência
-  Universitária Jayme Rios de Souza.
+  Universitária [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ Extensão de encargos
 
 (Alteração da [Deliberação n.º 904/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/904-2024-872108126) - Extensão de Encargos)
 
-Considerando que através da [Deliberação n.º 904/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/904-2024-872108126), publicada no Diário da República, 2.ª série, n.º 136, de 16 de julho, foi a Universidade do Porto autorizada a proceder à inscrição, no orçamento de 2024 e 2025, dos encargos relativos à empreitada tendo em vista a requalificação da Residência Universitária Jayme Rios de Souza, inserida no projeto Jayme Rios de Souza, no âmbito do Programa Nacional de Alojamento para o Ensino Superior, apoiado pelo Plano de Recuperação e Resiliência e pelos Fundos Europeus NextGeneration EU, designadamente ao abrigo do Contrato-Programa de Financiamento celebrado com a Agência Nacional Erasmus+ Educação e Formação, para a realização do referido projeto, que não excedam a despesa global de 5 400 000,00 Euros, ao qual acresce IVA à taxa legal em vigor;
+Considerando que através da [Deliberação n.º 904/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/904-2024-872108126), publicada no Diário da República, 2.ª série, n.º 136, de 16 de julho, foi a Universidade do Porto autorizada a proceder à inscrição, no orçamento de 2024 e 2025, dos encargos relativos à empreitada tendo em vista a requalificação da Residência Universitária [nome], inserida no projeto [nome], no âmbito do Programa Nacional de Alojamento para o Ensino Superior, apoiado pelo Plano de Recuperação e Resiliência e pelos Fundos Europeus NextGeneration EU, designadamente ao abrigo do Contrato-Programa de Financiamento celebrado com a Agência Nacional Erasmus+ Educação e Formação, para a realização do referido projeto, que não excedam a despesa global de 5 400 000,00 Euros, ao qual acresce IVA à taxa legal em vigor;
 
 Considerando que entre a data da publicação daquele despacho e a presente data, ocorreram atrasos na execução dos trabalhos da empreitada;
 
@@ -103,7 +105,7 @@ Considerando que é necessário adequar a extensão de encargos ao prazo atual d
 
 Considerando que a extensão de encargos é um ato administrativo vinculado quanto ao momento e discricionário quanto ao conteúdo;
 
-Determina-se, com fundamento no artigo 173.º n.º 1 do Código do Procedimento Administrativo, alterar o ato publicado no Diário da República, 2.ª série, n.º 136, de 16 de julho, referente à extensão de encargos relacionada com a empreitada tendo em vista a requalificação da Residência Universitária Jayme Rios de Souza, nos seguintes termos:
+Determina-se, com fundamento no artigo 173.º n.º 1 do Código do Procedimento Administrativo, alterar o ato publicado no Diário da República, 2.ª série, n.º 136, de 16 de julho, referente à extensão de encargos relacionada com a empreitada tendo em vista a requalificação da Residência Universitária [nome], nos seguintes termos:
 
 1 - Fica a Universidade do Porto autorizada a proceder à inscrição dos encargos relativos à empreitada referida supra, que não excedam a despesa global de 3 776 000 Euros, ao qual acresce IVA à taxa legal em vigor;
 

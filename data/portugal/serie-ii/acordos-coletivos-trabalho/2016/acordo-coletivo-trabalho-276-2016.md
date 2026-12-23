@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -493,13 +495,13 @@ Santo Tirso, 11 de março de 2014
 
 Pelo Empregador Público:
 
-Joaquim Barbosa Ferreira Couto - Presidente da Câmara Municipal de Santo Tirso
+[nome] - Presidente da Câmara Municipal de Santo Tirso
 
 Pela Associação Sindical:
 
-João Avelino de Oliveira Pereira - membro da Direção Nacional e mandatário do STAL
+[nome] - membro da Direção Nacional e mandatário do STAL
 
-Eduardo da Rocha Ferreira - membro da Direção Nacional e mandatário do STAL
+[nome] - membro da Direção Nacional e mandatário do STAL
 
 Depositado em 29 de fevereiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 140/2016, a fls. 23 do Livro n.º 2.
 

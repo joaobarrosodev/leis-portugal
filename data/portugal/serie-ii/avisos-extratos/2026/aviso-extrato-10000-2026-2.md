@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,19 +124,19 @@ g) Plano de Gestão, até um limite máximo de 10 páginas, devidamente datado e
 
 9 - Comissão de análise - A manifestação de interesse individual será analisada por uma comissão composta por:
 
-Presidente: Dr. Nuno Miguel Prata, Diretor Serviço Gestão do Aprovisionamento e Logística, da ULS Arrábida.
+Presidente: Dr. [nome], Diretor Serviço Gestão do Aprovisionamento e Logística, da ULS Arrábida.
 
 Vogais efetivos:
 
-1.ª Vogal Efetivo: Dr. Rui Manuel Viegas Moreira, Diretor do Serviço de Compras da ULS Almada-Seixal.
+1.ª Vogal Efetivo: Dr. [nome], Diretor do Serviço de Compras da ULS Almada-Seixal.
 
-2.º Vogal efetivo: Dra. Vanessa Paulino, Diretora do Serviço de Aprovisionamento da ULS Arco Ribeirinho.
+2.º Vogal efetivo: Dra. [nome], Diretora do Serviço de Aprovisionamento da ULS Arco Ribeirinho.
 
 Vogais suplentes:
 
-Eng. Ana Franco - Diretora do Serviço de Instalações e Equipamentos da ULSBA, EPE.
+Eng. [nome] - Diretora do Serviço de Instalações e Equipamentos da ULSBA, EPE.
 
-Dr. António Palma, Diretor dos Serviços Financeiros da ULSBA, EPE.
+Dr. [nome], Diretor dos Serviços Financeiros da ULSBA, EPE.
 
 10 - Análise, discussão e parecer - A comissão procederá à análise e apreciação dos documentos apresentados, procedendo à respetiva avaliação documental (AD), que consistirá na avaliação curricular (AC) e na avaliação do plano de ação/gestão (PA) apresentado, bem como à entrevista de seleção (ES) que visa a discussão do curriculum e do plano de gestão apresentado pelo candidato, submetendo a respetiva avaliação quantitativa e qualitativa ao Conselho de Administração, conforme ata n.º 1 que poderá ser consultada no site da internet e intranet da ULSBA, bem como no Serviço de Gestão de Recursos Humanos.
 

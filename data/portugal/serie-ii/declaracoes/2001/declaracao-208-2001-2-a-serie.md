@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 208/2001 (2.ª série)
 
-Declaração n.º 208/2001 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 03.15.02.01/02-01.PP, em 4 de Junho de 2001, o Plano de Pormenor do Passil Norte, ratificado pela [Resolução do Conselho de Ministros n.º 62/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/62-2001-332250), publicada no Diário da República, 1.ª série-B, n.º 126, de 31 de Maio de 2001.
+Declaração n.º 208/2001 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 03.15.02.01/02-01.PP, em 4 de Junho de 2001, o Plano de Pormenor do [nome], ratificado pela [Resolução do Conselho de Ministros n.º 62/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/62-2001-332250), publicada no Diário da República, 1.ª série-B, n.º 126, de 31 de Maio de 2001.
 
 19 de Junho de 2001. - Pelo Director-Geral, o Subdirector-Geral, José Diniz Freire.

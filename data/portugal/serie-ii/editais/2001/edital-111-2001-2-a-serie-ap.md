@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Edital n.º 111/2001 (2.ª série) - AP. - José Elói Morais Correia, vice-presidente da Câmara Municipal de Águeda:
 
-Faz público que, em sequência da deliberação do executivo municipal, tomada em 30 de Janeiro de 2001, se encontra aberto, pelo período de 60 dias, inquérito público, nos termos do artigo 21.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, acerca da alteração ao alvará de loteamento n.º 3/84, pertencente a Joaquim Pedro José Furtado Quintela de Saldanha, sito na Urbanização do Alto do Rio.
+Faz público que, em sequência da deliberação do executivo municipal, tomada em 30 de Janeiro de 2001, se encontra aberto, pelo período de 60 dias, inquérito público, nos termos do artigo 21.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, acerca da alteração ao alvará de loteamento n.º 3/84, pertencente a [nome], sito na Urbanização do Alto do Rio.
 
 Mais se torna público, que a referida alteração se encontra exposta no posto de turismo desta Câmara Municipal.
 

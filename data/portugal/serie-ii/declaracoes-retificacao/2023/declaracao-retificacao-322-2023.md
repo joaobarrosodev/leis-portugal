@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,16 +98,16 @@ validation:
 
 Ao abrigo do disposto nos n.os 2 e 3 do artigo 12.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 15/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2016-105579672), de 21 de dezembro, declara-se que o [Despacho n.º 3987/2023](https://diariodarepublica.pt/dr/detalhe/despacho/3987-2023-211172705), publicado no Diário da República, 2.ª série, n.º 64, de 30 de março de 2023, saiu com a seguinte inexatidão, que assim se retifica, onde se lê:
 
-«Por subdelegação do Comandante do Comando da Administração dos Recursos Internos, no diretor do Departamento de Recursos Humanos, Rui Jorge Ferreira Lima Letras, Coronel Tirocinado, transitam para a situação de reserva, nos termos conjugados da alínea b) do n.º 1 do artigo 81.º e do n.º 1 do artigo 84.º, ambos do EMGNR, aprovado pelo [Decreto-Lei n.º 30/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), de 22 de março, na data que a cada um se indica, os Sargentos abaixo mencionados:
+«Por subdelegação do Comandante do Comando da Administração dos Recursos Internos, no diretor do Departamento de Recursos Humanos, [nome], Coronel Tirocinado, transitam para a situação de reserva, nos termos conjugados da alínea b) do n.º 1 do artigo 81.º e do n.º 1 do artigo 84.º, ambos do EMGNR, aprovado pelo [Decreto-Lei n.º 30/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), de 22 de março, na data que a cada um se indica, os Sargentos abaixo mencionados:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/04/078000000/0004200043.pdf)
 
 deve ler-se:
 
-«Por subdelegação do Comandante do Comando da Administração dos Recursos Internos, no diretor do Departamento de Recursos Humanos, Rui Jorge Ferreira Lima Letras, Coronel Tirocinado, transitam para a situação de reserva, nos termos conjugados da alínea b) do n.º 1 do artigo 81.º e do n.º 1 do artigo 84.º, ambos do EMGNR, aprovado pelo [Decreto-Lei n.º 30/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), de 22 de março, na data que a cada um se indica, os Sargentos abaixo mencionados:
+«Por subdelegação do Comandante do Comando da Administração dos Recursos Internos, no diretor do Departamento de Recursos Humanos, [nome], Coronel Tirocinado, transitam para a situação de reserva, nos termos conjugados da alínea b) do n.º 1 do artigo 81.º e do n.º 1 do artigo 84.º, ambos do EMGNR, aprovado pelo [Decreto-Lei n.º 30/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828), de 22 de março, na data que a cada um se indica, os Sargentos abaixo mencionados:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/04/078000000/0004200043.pdf)
 
-15 de março de 2023. - O Diretor de Departamento de Recursos Humanos, Rui Jorge Ferreira Lima Letras, Coronel Tirocinado.
+15 de março de 2023. - O Diretor de Departamento de Recursos Humanos, [nome], Coronel Tirocinado.
 
 316338262

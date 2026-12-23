@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração n.º 13/2005 (2.ª série) - AP. - Por ter sido publicada indevidam
 
 Agrupamento ... Nome ... Categoria ... 1.ª renovação ... 2.ª renovação ... 3.ª renovação ... 4ª renovação
 
-ES Amato Lusitano ... Maria de Fátima Cabaço Ribeiro ... AAE ... 1-9-2001 ... 1-9-2001 ... 1-9-2002 ... 1-9-2003
+ES Amato Lusitano ... [nome] ... AAE ... 1-9-2001 ... 1-9-2001 ... 1-9-2002 ... 1-9-2003
 
 8 de Abril de 2005. - A Directora Regional de Educação do Centro, Maria de Lurdes Cró.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Portaria n.º 1256/2004 (2.ª série)
 
-Portaria n.º 1256/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de filantropia e dedicação ao bombeiro de 1.ª classe, equiparado, Victor Martins dos Santos, constante da relação adjunta desta portaria, da qual faz parte integrante.
+Portaria n.º 1256/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de filantropia e dedicação ao bombeiro de 1.ª classe, equiparado, [nome], constante da relação adjunta desta portaria, da qual faz parte integrante.
 
 16 de Novembro de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.
 
 Medalha de cobre de filantropia e dedicação
 
-Bombeiro de 1.ª classe, equiparado, Victor Martins dos Santos, pela determinação, elevado espírito de cooperação, iniciativa, criatividade e capacidade de organização que tem demonstrado ao longo dos últimos 10 anos nas funções de coordenador da acção dos nadadores-salvadores contratados pela Câmara Municipal de Faro, aliando a estas qualidades sólidos conhecimentos sobre a matéria de salvamento a banhistas, o que lhe permitiu, nas suas funções de monitor dos cursos de nadadores-salvadores, atingir um elevado sucesso e conseguir obter bons resultados com turmas coesas e equipas unidas e preparadas para exercerem a sua actividade, tendo o seu empenho sido importante para a inexistência de acidentes mortais pelo 10.º ano consecutivo na área da Capitania do Porto de Faro, muito contribuindo com a sua acção para o cumprimento da missão humanitária deste Instituto.
+Bombeiro de 1.ª classe, equiparado, [nome], pela determinação, elevado espírito de cooperação, iniciativa, criatividade e capacidade de organização que tem demonstrado ao longo dos últimos 10 anos nas funções de coordenador da acção dos nadadores-salvadores contratados pela Câmara Municipal de Faro, aliando a estas qualidades sólidos conhecimentos sobre a matéria de salvamento a banhistas, o que lhe permitiu, nas suas funções de monitor dos cursos de nadadores-salvadores, atingir um elevado sucesso e conseguir obter bons resultados com turmas coesas e equipas unidas e preparadas para exercerem a sua actividade, tendo o seu empenho sido importante para a inexistência de acidentes mortais pelo 10.º ano consecutivo na área da Capitania do Porto de Faro, muito contribuindo com a sua acção para o cumprimento da missão humanitária deste Instituto.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,11 +104,11 @@ Nos termos do artigo 174.º do Código do Procedimento Administrativo, dos n.os 
 
 Onde se lê:
 
-«A premência da atualização deste despacho foi evidenciada no relatório da Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território (IGAMAOT), sobre 'Auditoria ao Sistema de Valorização Agrícola e de Aplicação de Águas Residuais - Águas Ruças' (Projeto de Relatório n.º I/03103/AGR/22), relevando a recomendação n.º 6, 'Promovam a revisão do [Despacho Conjunto n.º 626/2000](https://diariodarepublica.pt/dr/detalhe/despacho-conjunto/626-2000-2916679), de modo a refletir a evolução do setor, atento a ENEAPAI e a identificação e definição das respetivas atribuições das entidades envolvidas.'»
+«A premência da atualização deste despacho foi evidenciada no relatório da Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território (IGAMAOT), sobre 'Auditoria ao Sistema de Valorização Agrícola e de Aplicação de Águas Residuais - [nome]' (Projeto de Relatório n.º I/03103/AGR/22), relevando a recomendação n.º 6, 'Promovam a revisão do [Despacho Conjunto n.º 626/2000](https://diariodarepublica.pt/dr/detalhe/despacho-conjunto/626-2000-2916679), de modo a refletir a evolução do setor, atento a ENEAPAI e a identificação e definição das respetivas atribuições das entidades envolvidas.'»
 
 deve ler-se:
 
-«A premência da atualização deste despacho foi evidenciada no relatório da Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território (IGAMAOT), sobre 'Auditoria ao Sistema de Valorização Agrícola e de Aplicação de Águas Residuais - Águas Ruças' (Relatório n.º I/05774/AGR/22), relevando as recomendações n.os 3 e 15, dirigidas à APA e ao GPP - 'Promova [...] a revisão do [Despacho Conjunto n.º 626/2000](https://diariodarepublica.pt/dr/detalhe/despacho-conjunto/626-2000-2916679), de modo a refletir a evolução do setor, atento a ENEAPAI e a identificação e definição das respetivas atribuições das entidades envolvidas.'»
+«A premência da atualização deste despacho foi evidenciada no relatório da Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território (IGAMAOT), sobre 'Auditoria ao Sistema de Valorização Agrícola e de Aplicação de Águas Residuais - [nome]' (Relatório n.º I/05774/AGR/22), relevando as recomendações n.os 3 e 15, dirigidas à APA e ao GPP - 'Promova [...] a revisão do [Despacho Conjunto n.º 626/2000](https://diariodarepublica.pt/dr/detalhe/despacho-conjunto/626-2000-2916679), de modo a refletir a evolução do setor, atento a ENEAPAI e a identificação e definição das respetivas atribuições das entidades envolvidas.'»
 
 13 de abril de 2023. - O Diretor-Geral, Eduardo Albano Duque Correia Diniz.
 

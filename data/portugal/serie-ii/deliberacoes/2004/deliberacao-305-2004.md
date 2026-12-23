@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 305/2004. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 16 de Fevereiro de 2004:
 
-Dr. Pedro Manuel de Pinho de Gouveia e Melo, juiz conselheiro jubilado, a exercer funções, em comissão de serviço, no pleno de Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - renovada, por mais um ano, a referida comissão de serviço, com efeitos a partir de 5 de Março próximo.
+Dr. [nome], juiz conselheiro jubilado, a exercer funções, em comissão de serviço, no pleno de Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - renovada, por mais um ano, a referida comissão de serviço, com efeitos a partir de 5 de Março próximo.
 
 18 de Fevereiro de 2004. - O Presidente, Manuel Fernando dos Santos Serra.

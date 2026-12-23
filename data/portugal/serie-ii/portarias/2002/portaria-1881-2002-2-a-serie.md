@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais NAV:
 
 Major:
 
-CAP NAV Q 042125B, José Eusébio Pereira Barata Cordeiro de Araújo, CZAA.
+CAP NAV Q [número], [nome], CZAA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ NAV 019760-C, Rui Alberto de Oliveira Sarmento, verificada em 3 de Dezembro de 2001.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ NAV [número], [nome], verificada em 3 de Dezembro de 2001.
 
 Contam a antiguidade e os efeitos administrativos desde 3 de Dezembro de 2001.
 

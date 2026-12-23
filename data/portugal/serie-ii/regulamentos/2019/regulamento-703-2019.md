@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ validation:
 
 # Regulamento n.º 703/2019
 
-Nuno Paulo Augusto da Silva, Presidente da Câmara Municipal de Avis, torna público, nos termos e para os efeitos do disposto na alínea k), do n.º 1, do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que foi deliberado, na reunião da Câmara Municipal de Avis de 26 de junho de 2019, e na sessão da Assembleia Municipal de Avis de 27 de junho de 2019, a aprovação do Regulamento da Biblioteca Municipal José Saramago de Avis, nos termos da alínea g) do n.º 1 do artigo 25.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+Nuno Paulo Augusto da Silva, Presidente da Câmara Municipal de Avis, torna público, nos termos e para os efeitos do disposto na alínea k), do n.º 1, do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que foi deliberado, na reunião da Câmara Municipal de Avis de 26 de junho de 2019, e na sessão da Assembleia Municipal de Avis de 27 de junho de 2019, a aprovação do Regulamento da Biblioteca Municipal José [nome] de Avis, nos termos da alínea g) do n.º 1 do artigo 25.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 O presente Regulamento, que agora se publica, foi, previamente à sua aprovação, objeto de período de consulta pública, publicado no Diário da República n.º 146/2018, Série II de 2018-02-31 e na página oficial da internet do Município, em cumprimento do disposto no artigo 139.º do Novo Código do Procedimento Administrativo. Torna-se, ainda, público que o Regulamento entra em vigor 5 dias após a sua publicação no Diário da República.
 
 1 de julho de 2019. - O Presidente da Câmara Municipal de Avis, Nuno Paulo Augusto da Silva.
 
-Regulamento da Biblioteca Municipal José Saramago de Avis
+Regulamento da Biblioteca Municipal José [nome] de Avis
 
 Preâmbulo
 
@@ -110,17 +112,17 @@ O exercício da democracia e da cidadania está interligado com os meios e instr
 
 A promoção e valorização das Bibliotecas de cariz público visa o enriquecimento das suas populações e dos territórios. "A biblioteca pública - porta de acesso local ao conhecimento - fornece as condições básicas para a aprendizagem ao longo da vida, para uma tomada de decisão independente e para o desenvolvimento cultural do indivíduo e dos grupos sociais" (Manifesto da UNESCO sobre Bibliotecas Públicas).
 
-Assim, no uso das competências previstas nos artigos 241.º da Constituição da República Portuguesa, no âmbito da alínea a alínea g) do n.º 1 do artigo 25.º e do artigo 33.º, n.º 1, alínea k), da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, a Câmara Municipal de Avis deliberou em 13 de dezembro de 2017, o início do procedimento para a Elaboração do Regulamento da Biblioteca José Saramago de Avis. Após a elaboração do referido regulamento, o mesmo foi presente na Reunião de Câmara de 20 de abril de 2018 tendo sido aprovado e colocado em consulta pública. Desta consulta resultaram algumas sugestões de alteração na redação de alguns artigos que foram analisados, sendo que a maioria foi tida em consideração.
+Assim, no uso das competências previstas nos artigos 241.º da Constituição da República Portuguesa, no âmbito da alínea a alínea g) do n.º 1 do artigo 25.º e do artigo 33.º, n.º 1, alínea k), da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, a Câmara Municipal de Avis deliberou em 13 de dezembro de 2017, o início do procedimento para a Elaboração do Regulamento da Biblioteca [nome]. Após a elaboração do referido regulamento, o mesmo foi presente na Reunião de Câmara de 20 de abril de 2018 tendo sido aprovado e colocado em consulta pública. Desta consulta resultaram algumas sugestões de alteração na redação de alguns artigos que foram analisados, sendo que a maioria foi tida em consideração.
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Âmbito
 
-O presente Regulamento estabelece as normas de utilização e funcionamento da Biblioteca Municipal José Saramago, situada na Rua 1.º de Maio, em Avis.
+O presente Regulamento estabelece as normas de utilização e funcionamento da Biblioteca Municipal José [nome], situada na Rua 1.º de Maio, em Avis.
 
 ###### Artigo 2.º — Objetivos
 
-São objetivos gerais da Biblioteca Municipal José Saramago:
+São objetivos gerais da Biblioteca Municipal José [nome]:
 
 a) Criar, estimular e promover o gosto pela leitura e pela criatividade;
 
@@ -134,7 +136,7 @@ e) Promover atividades de animação e divulgação cultural destinadas aos dife
 
 f) Criar condições para a fruição e criação literária, científica e artística, proporcionando o desenvolvimento da capacidade crítica do indivíduo;
 
-g) Criar condições para o trabalho em parceria com outras Bibliotecas e entidades cujos objetivos estejam de acordo com os protagonizados pelo Município e por esta Biblioteca Municipal José Saramago;
+g) Criar condições para o trabalho em parceria com outras Bibliotecas e entidades cujos objetivos estejam de acordo com os protagonizados pelo Município e por esta Biblioteca Municipal José [nome];
 
 h) Promover o empréstimo interbibliotecas;
 
@@ -142,7 +144,7 @@ i) Contribuir para a descentralização da leitura a nível do Município.
 
 ###### Artigo 3.º — Atividades
 
-Com vista à concretização dos seus objetivos gerais, a Biblioteca Municipal José Saramago de Avis desenvolverá diversas atividades:
+Com vista à concretização dos seus objetivos gerais, a Biblioteca Municipal José [nome] de Avis desenvolverá diversas atividades:
 
 a) Atualização permanente do seu Fundo Local de forma a evitar o rápido envelhecimento dos fundos;
 
@@ -154,7 +156,7 @@ d) Informação especializada ao leitor, quer a nível local, quer através de m
 
 e) Promoção de exposições, colóquios, ações de formação, sessões de leitura, ateliers de promoção do livro e da leitura, encontro com escritores e outras atividades de animação cultural, ligadas à promoção do livro e da leitura;
 
-f) Assegurar a manutenção e desenvolvimento do(s) Polos da Biblioteca Municipal José Saramago, existente(s) na área do Município;
+f) Assegurar a manutenção e desenvolvimento do(s) Polos da Biblioteca Municipal José [nome], existente(s) na área do Município;
 
 g) Promover a divulgação do livro e da leitura nas freguesias da área do Município;
 
@@ -166,7 +168,7 @@ i) Gestão da Rede Concelhia de Bibliotecas.
 
 ###### Artigo 4.º — Áreas funcionais
 
-1 - A Biblioteca Municipal José Saramago de Avis é constituída pelas seguintes aéreas funcionais de acesso aos utilizadores:
+1 - A Biblioteca Municipal José [nome] de Avis é constituída pelas seguintes aéreas funcionais de acesso aos utilizadores:
 
 a) Átrio
 
@@ -220,19 +222,19 @@ Espaço de promoção de atividades culturais promovidas pela Biblioteca ou pelo
 
 ###### Artigo 5.º — Horário
 
-1 - A Biblioteca Municipal José Saramago de Avis funciona em horário fixado pelo Município de Avis, ajustado em função das épocas do ano, das necessidades dos utilizadores e dos meios humanos e materiais disponíveis;
+1 - A Biblioteca Municipal José [nome] de Avis funciona em horário fixado pelo Município de Avis, ajustado em função das épocas do ano, das necessidades dos utilizadores e dos meios humanos e materiais disponíveis;
 
 2 - As áreas funcionais indicadas no artigo anterior podem ter um horário próprio, adaptada às características do serviço e aos meios humanos e materiais disponíveis.
 
 ###### Artigo 6.º — Permanência de crianças
 
-As crianças com idade inferior a 6 anos podem permanecer em instalações da Biblioteca Municipal José Saramago acompanhadas de familiar ou por adulto que se identifique como responsável.
+As crianças com idade inferior a 6 anos podem permanecer em instalações da Biblioteca Municipal José [nome] acompanhadas de familiar ou por adulto que se identifique como responsável.
 
 ### CAPÍTULO IV — Utilizadores
 
 ###### Artigo 7.º — Direitos
 
-1 - Circular livremente na Biblioteca Municipal José Saramago, com exceção do espaço reservado aos serviços internos, devidamente assinalados.
+1 - Circular livremente na Biblioteca Municipal José [nome], com exceção do espaço reservado aos serviços internos, devidamente assinalados.
 
 2 - Utilizar todos os serviços de livre acesso colocados à sua disposição.
 
@@ -244,7 +246,7 @@ As crianças com idade inferior a 6 anos podem permanecer em instalações da Bi
 
 6 - Requisitar livros para empréstimo domiciliário, devendo para efeito ser titular do cartão de leitor.
 
-7 - Os bens e serviços prestados na Biblioteca Municipal José Saramago, quando não sejam gratuitos, aplica-se o previsto no Regulamento e Tabela de Taxas e Licenças Municipais ou estipulado na Tabela de Preços.
+7 - Os bens e serviços prestados na Biblioteca Municipal José [nome], quando não sejam gratuitos, aplica-se o previsto no Regulamento e Tabela de Taxas e Licenças Municipais ou estipulado na Tabela de Preços.
 
 8 - Ser informado e participar nas atividades promovidas pela Biblioteca.
 
@@ -292,7 +294,7 @@ Consideram-se fundos documentais todos os livros, periódicos, documentos audiov
 
 1 - Os leitores têm livre acesso às estantes;
 
-2 - Para facilitar a consulta, a Biblioteca Municipal José Saramago dispõe de catálogos de autores e de títulos;
+2 - Para facilitar a consulta, a Biblioteca Municipal José [nome] dispõe de catálogos de autores e de títulos;
 
 3 - A consulta de documentos sonoros e audiovisuais deverá ser solicitada ao trabalhador, devendo o equipamento ser manuseado pelo mesmo;
 
@@ -330,7 +332,7 @@ g) Obras pertencentes ao Fundo Local.
 
 7.1 - Todas as obras que não sejam passíveis de serem requisitadas para leitura domiciliária encontrar-se-ão identificadas com sinalética própria;
 
-8 - O leitor assume inteira responsabilidade pelas obras que lhe são emprestadas. Assumindo a respetiva conservação, obrigando-se a devolvê-las à Biblioteca Municipal José Saramago no mesmo estado em que as recebeu;
+8 - O leitor assume inteira responsabilidade pelas obras que lhe são emprestadas. Assumindo a respetiva conservação, obrigando-se a devolvê-las à Biblioteca Municipal José [nome] no mesmo estado em que as recebeu;
 
 9 - Se o leitor não proceder à devolução das obras requisitadas no prazo estabelecido, será avisado por carta registada, para o devolver no prazo de oito dias;
 
@@ -372,7 +374,7 @@ e) Os ficheiros dos utilizadores guardados no disco rígido dos computadores ser
 
 2.2 - A realização de impressões ou digitalizações estão sujeitas ao cumprimento do estipulado na Tabela de Preços do Município de Avis;
 
-2.3 - Não é permitida a reprodução de documentação externa aos fundos documentais da Biblioteca Municipal José Saramago;
+2.3 - Não é permitida a reprodução de documentação externa aos fundos documentais da Biblioteca Municipal José [nome];
 
 2.4 - É da inteira responsabilidade do utilizador o cumprimento da legislação em vigor sobre os direitos de autor.
 
@@ -380,15 +382,15 @@ e) Os ficheiros dos utilizadores guardados no disco rígido dos computadores ser
 
 ###### Artigo 13.º — Serviço de empréstimo interbibliotecas
 
-1 - O serviço de empréstimo interbibliotecas destina-se a facilitar o acesso dos utilizadores às coleções da Biblioteca Municipal José Saramago e às coleções de outras instituições;
+1 - O serviço de empréstimo interbibliotecas destina-se a facilitar o acesso dos utilizadores às coleções da Biblioteca Municipal José [nome] e às coleções de outras instituições;
 
 2 - A instituição requisitante é a única responsável pela integridade física dos documentos cedidos e respetiva utilização, incluindo o cumprimento de eventuais obrigações legais relativas à propriedade literária, artística ou científica e pela sua devolução;
 
 3 - O empréstimo interbibliotecas é um serviço gratuito, mas segue o cumprimento das normas legais em vigor.
 
-### CAPÍTULO VII — Biblioteca Municipal José Saramago de Avis - Polos
+### CAPÍTULO VII — Biblioteca Municipal José [nome] de Avis - Polos
 
-###### Artigo 14.º — Biblioteca Municipal José Saramago de Avis - Polos
+###### Artigo 14.º — Biblioteca Municipal José [nome] de Avis - Polos
 
 O estipulado no presente Regulamento estende-se, com as necessárias adaptações, aos Polos existentes.
 

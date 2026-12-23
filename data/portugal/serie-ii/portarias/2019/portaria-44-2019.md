@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ validation:
 
 # Portaria n.º 44/2019
 
-Considerando que o Teatro Nacional D. Maria II, E. P. E. (TNDMII) é a entidade responsável pela aquisição de 80.000 ficheiros digitais do Espólio Fotográfico José Marques, designadamente fotografias de cena e de bastidores dos espetáculos produzidos e/ou apresentados no/pelo Teatro Nacional D. Maria II, no âmbito do projeto ROSSIO - infraestrutura portuguesa de investigação para as Ciências Socias, Artes e Humanidades, promovida por um consórcio coordenado pela FCSH/NOVA.
+Considerando que o Teatro Nacional D. Maria II, E. P. E. (TNDMII) é a entidade responsável pela aquisição de 80.000 ficheiros digitais do Espólio Fotográfico [nome], designadamente fotografias de cena e de bastidores dos espetáculos produzidos e/ou apresentados no/pelo Teatro Nacional D. Maria II, no âmbito do projeto ROSSIO - infraestrutura portuguesa de investigação para as Ciências Socias, Artes e Humanidades, promovida por um consórcio coordenado pela FCSH/NOVA.
 
 Considerando que é assim necessário proceder a assunção de um encargo plurianual em anos diferentes do da execução da despesa;
 

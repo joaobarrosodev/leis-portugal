@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,53 +92,53 @@ validation:
 
 # Edital n.º 455/2000 (2.ª série)
 
-Edital n.º 455/2000 (2.ª série). - Por despacho de 8 de Junho de 2000 do vice-reitor da Universidade Técnica de Lisboa Prof. F. Ramôa Ribeiro, proferido por delegação, é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo aviso n.º 5010/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 65, de 17 de Março de 2000, para provimento de um lugar de professor catedrático do Departamento de Engenharia Civil e Arquitectura, na área científica de Sistemas de Apoio ao Projecto, do Instituto Superior Técnico, nos seguintes termos:
+Edital n.º 455/2000 (2.ª série). - Por despacho de 8 de Junho de 2000 do vice-reitor da Universidade Técnica de Lisboa Prof. [nome], proferido por delegação, é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo aviso n.º 5010/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 65, de 17 de Março de 2000, para provimento de um lugar de professor catedrático do Departamento de Engenharia Civil e Arquitectura, na área científica de Sistemas de Apoio ao Projecto, do Instituto Superior Técnico, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor António Dias Figueiredo, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Adolfo Sanchez Steiger Garção, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Doutor Diamantino Freitas Gomes Durão, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Amílcar dos Santos Costa Sernadas, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor João José dos Santos Sentieiro, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor João Emílio Segurado Pavão Martins, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Luís António de Castro Valadares Tavares, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor António Francisco de Carvalho Quintela, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor António Patrício de Sousa Betâmio de Almeida, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor António José Luís dos Reis, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Júlio António da Silva Appleton, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor João António Teixeira de Freitas, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor António Ressano Garcia Lamas, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Ildeberto Bernardo de Mota Oliveira, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor José Manuel Caré Baptista Viegas, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Carlos Alberto de Sousa Oliveira, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Fernando António Baptista Branco, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Francisco Carlos da Graça Nunes Correia, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor João José Rio Tinto de Azevedo, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor João Manuel Gonçalves Duarte Cunha, investigador-coordenador do Laboratório Nacional de Engenharia Civil.
+Doutor [nome], investigador-coordenador do Laboratório Nacional de Engenharia Civil.
 
-Engenheiro Rui Manuel Santos Gonçalves Henriques, investigador-coordenador do Laboratório Nacional de Engenharia Civil.
+Engenheiro [nome], investigador-coordenador do Laboratório Nacional de Engenharia Civil.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

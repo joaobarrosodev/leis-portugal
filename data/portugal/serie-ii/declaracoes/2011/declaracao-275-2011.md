@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1421644:por
 title: Declaração n.º 275/2011
 short_title: null
-summary: Renúncia do juiz conselheiro Lúcio Alberto de Assunção Barbosa ao cargo de presidente do Supremo Tribunal Administrativo
+summary: Renúncia do juiz conselheiro [nome] ao cargo de presidente do Supremo Tribunal Administrativo
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 # Declaração n.º 275/2011
 
-Declara-se que o Senhor Juiz Conselheiro Lúcio Alberto de Assunção Barbosa apresentou declaração escrita de renúncia ao cargo de Presidente do Supremo Tribunal Administrativo, com efeitos a partir de 21 de Outubro de 2011, mantendo-se, porém, em funções até à posse do novo Presidente.
+Declara-se que o Senhor [nome] apresentou declaração escrita de renúncia ao cargo de Presidente do Supremo Tribunal Administrativo, com efeitos a partir de 21 de Outubro de 2011, mantendo-se, porém, em funções até à posse do novo Presidente.
 
 11 de Outubro de 2011. - O Secretário do Supremo Tribunal Administrativo, João Carlos Marques da Silva.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Nádia Sofia Romana Brito, Médica interna MGF, exercendo funções na USF Alfa Beja, acumulando funções na SYNLAB.
+[nome], Médica interna MGF, exercendo funções na USF Alfa Beja, acumulando funções na SYNLAB.
 
-Sérgio Paulo Peceguina Franco Carmo Rita, Enfermeiro, exercendo funções na UCC Ourique, acumulando funções na Associação Humanitária Lar D. Ana Pacheco.
+[nome], Enfermeiro, exercendo funções na UCC Ourique, acumulando funções na Associação Humanitária Lar [nome].
 
-Maria José Moreira Alves Machado, Enfermeira Especialista em Enfermagem de Reabilitação, exercendo funções na UCC Beja, acumulando funções na Davita.
+[nome], Enfermeira Especialista em Enfermagem de Reabilitação, exercendo funções na UCC Beja, acumulando funções na Davita.
 
-Henrique Costa Rosado, Médico interno, exercendo funções na Unidade Saúde Pública, acumulando funções na Unidade Local de Saúde do Alentejo Central, na SUB de Estremoz.
+[nome], Médico interno, exercendo funções na Unidade Saúde Pública, acumulando funções na Unidade Local de Saúde do Alentejo Central, na SUB de Estremoz.
 
-Renato Alexandre Serra Coelho, Enfermeiro, exercendo funções no Internamento de Cardiologia, acumulando funções na Somincor.
+[nome], Enfermeiro, exercendo funções no Internamento de Cardiologia, acumulando funções na Somincor.
 
-José Carlos Agostinho Santana Neves, Enfermeiro Especialista, exercendo funções no CAD Beja, acumulando funções na ViiV HEALTHCARE.
+[nome], Enfermeiro Especialista, exercendo funções no CAD Beja, acumulando funções na ViiV HEALTHCARE.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

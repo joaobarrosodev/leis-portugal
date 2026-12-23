@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -263,15 +265,15 @@ g) Roriz, L. Climatização. Ed. Orion. 2.ª ed. 2007. ISBN: 978-972-8620-09-7.
 
 28 - Composição do júri: O júri, que será também o júri de acompanhamento e avaliação do período experimental, terá a seguinte composição:
 
-Presidente: Victor José Dias de Almeida Magalhães, Vice-Presidente do ISEC;
+Presidente: [nome], Vice-Presidente do ISEC;
 
-1.º Vogal Efetivo: Paulo Manuel de Almeida Santos Amaro, Técnico Superior do ISEC, que substituirá o Presidente nas suas faltas e impedimentos;
+1.º Vogal Efetivo: [nome], Técnico Superior do ISEC, que substituirá o Presidente nas suas faltas e impedimentos;
 
-2.º Vogal Efetivo: Linda Orlanda Simões Pimenta Pinto de Jesus, Técnica Superior do ISEC;
+2.º Vogal Efetivo: [nome], Técnica Superior do ISEC;
 
-1.º Vogal Suplente: João Paulo Louzada Queiró, Técnico Superior do ISEC;
+1.º Vogal Suplente: [nome], Técnico Superior do ISEC;
 
-2.º Vogal Suplente: Sónia Maria Agostinho Branco, Técnica Superior do ISEC.
+2.º Vogal Suplente: [nome], Técnica Superior do ISEC.
 
 15 de dezembro de 2016. - O Presidente do Instituto Politécnico de Coimbra, Rui Jorge da Silva Antunes.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -3072,7 +3074,7 @@ b) A realização de ações de fumigação ou desinfestação em apiários, exc
 
 ###### Artigo C-4/8.º — Casos especiais
 
-A realização das atividades que impliquem uso do fogo em áreas integradas no Parque Natural de Montezinho e em áreas da Rede Natura 2000 (Montesinho/Nogueira; Rios Sabor e Maças; Morais; Samil) fica ainda sujeita às proibições e autorizações previstas em legislação específica.
+A realização das atividades que impliquem uso do fogo em áreas integradas no Parque Natural de Montezinho e em áreas da Rede Natura 2000 (Montesinho/Nogueira; [nome]; Morais; Samil) fica ainda sujeita às proibições e autorizações previstas em legislação específica.
 
 #### SECÇÃO II — Regras de segurança
 

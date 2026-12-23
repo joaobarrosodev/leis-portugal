@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Os lotes de terreno acima referidos são designados pelos n.os 1 e 2, para const
 
 A situação, área e confrontações, são as seguintes:
 
-Lote 1, com a área de 130 m2, confrontando do norte com Maria Guilhermina Andrade Pires Coelho, do sul com a Rua do Cónego Silva Martins, do nascente com Maria Guilhermina Andrade Pires Coelho e do poente com Rua de Santa Catarina.
+Lote 1, com a área de 130 m2, confrontando do norte com [nome], do sul com a Rua do Cónego Silva Martins, do nascente com [nome] e do poente com Rua de Santa Catarina.
 
-Lote 2, com a área de 117 m2, confrontando do norte com Rua do Poço dos Açougues, do Sul com Rua do Paço, do nascente com Herdeiros de Maria José Ferreira Campos e do poente com Isaltina de Almeida Neto.
+Lote 2, com a área de 117 m2, confrontando do norte com Rua do Poço dos Açougues, do Sul com Rua do Paço, do nascente com Herdeiros de [nome] e do poente com [nome].
 
 ###### Artigo 2.º
 

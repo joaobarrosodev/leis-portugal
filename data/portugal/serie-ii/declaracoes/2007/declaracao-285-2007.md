@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,4 +95,4 @@ Em cumprimento do determinado na [Lei n.º 26/94](https://diariodarepublica.pt/d
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2007/10/201000000/3011530121.pdf)
 
-Lisboa, 30 de Setembro de 2007. O Secretário-Geral-Adjunto, Paulo R. Silva.
+Lisboa, 30 de Setembro de 2007. O Secretário-Geral-Adjunto, [nome].

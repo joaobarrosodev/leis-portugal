@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 780/2022
 
-Por ter saído com inexatidão o [Aviso (extrato) n.º 15330/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/15330-2022-187036883), publicado no Diário da República, 2.ª série, n.º 150, parte C, de 4 de agosto de 2022, a p. 116, declara-se que onde se lê «O Diretor, Fernando Manuel Rodrigues Ferreira Gouveia» deve ler-se «O Diretor, António Manuel Rodrigues Ferreira Gouveia».
+Por ter saído com inexatidão o [Aviso (extrato) n.º 15330/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/15330-2022-187036883), publicado no Diário da República, 2.ª série, n.º 150, parte C, de 4 de agosto de 2022, a p. 116, declara-se que onde se lê «O Diretor, [nome]» deve ler-se «O Diretor, [nome]».
 
 (Não carece de visto do TC.)
 

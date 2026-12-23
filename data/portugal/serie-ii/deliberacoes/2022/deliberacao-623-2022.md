@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 623/2022
 
-1 - Nos termos do disposto nos artigos 38.º e 44.º do Regulamento de Prestação de Serviço dos Docentes da Universidade de Coimbra, publicado no Diário da República, 2.ª série, n.º 97, de 19 de maio de 2017 e nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho Científico do Instituto de Investigação Interdisciplinar da Universidade de Coimbra (IIIUC) em reunião de 28 de abril de 2022, deliberou, por unanimidade, delegar na Diretora do IIIUC, Prof.ª Doutora Cláudia Margarida Gonçalves Cavadas, com possibilidade de subdelegação no Subdiretor, as competências para reconhecer o mérito científico e/ou técnico de projetos promovidos pela Universidade, designadamente Prestações de Serviços Especializados, levados a cabo por um ou mais investigadores do IIIUC.
+1 - Nos termos do disposto nos artigos 38.º e 44.º do Regulamento de Prestação de Serviço dos Docentes da Universidade de Coimbra, publicado no Diário da República, 2.ª série, n.º 97, de 19 de maio de 2017 e nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho Científico do Instituto de Investigação Interdisciplinar da Universidade de Coimbra (IIIUC) em reunião de 28 de abril de 2022, deliberou, por unanimidade, delegar na Diretora do IIIUC, Prof.ª [nome], com possibilidade de subdelegação no Subdiretor, as competências para reconhecer o mérito científico e/ou técnico de projetos promovidos pela Universidade, designadamente Prestações de Serviços Especializados, levados a cabo por um ou mais investigadores do IIIUC.
 
 2 - Consideram-se ratificados todos os atos praticados pela ora delegada, no âmbito da presente delegação, desde 1 de março de 2019.
 

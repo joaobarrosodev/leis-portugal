@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,16 +84,16 @@ validation:
 
 # Edital n.º 41/2001 (2.ª série)
 
-Edital n.º 41/2001 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo Despacho Normativo 76/95, publicado no Diário da República, 2.ª série, n.º 276, 1.ª série-B, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-adjunto do Instituto Superior de Contabilidade e Administração na área científica de Gestão, grupo de disciplinas de Gestão Estratégica, aberto pelo edital n.º 730/2000, publicado no Diário da República, 2.ª série, n.º 246, de 24 de Outubro de 2000, é constituído por:
+Edital n.º 41/2001 (2.ª série). - [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo Despacho Normativo 76/95, publicado no Diário da República, 2.ª série, n.º 276, 1.ª série-B, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-adjunto do Instituto Superior de Contabilidade e Administração na área científica de Gestão, grupo de disciplinas de Gestão Estratégica, aberto pelo edital n.º 730/2000, publicado no Diário da República, 2.ª série, n.º 246, de 24 de Outubro de 2000, é constituído por:
 
-Luís de Jesus Santos Soares, professor catedrático e presidente do Instituto Politécnico do Porto.
+[nome], professor catedrático e presidente do Instituto Politécnico do Porto.
 
 Vogais:
 
-Sebastião Leite Teixeira, professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto.
+[nome], professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto.
 
-Manuel Jacinto Abreu Serrano, professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto.
+[nome], professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto.
 
-Francisco Manuel Lopes, professor-adjunto do Instituto Superior de Contabilidade e Administração da Universidade de Aveiro.
+[nome], professor-adjunto do Instituto Superior de Contabilidade e Administração da Universidade de Aveiro.
 
 10 de Janeiro de 2000. - O Presidente, Luís J. S. Soares.

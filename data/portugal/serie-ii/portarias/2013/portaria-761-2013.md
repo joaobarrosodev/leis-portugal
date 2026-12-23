@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,39 +100,39 @@ Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.
 
 Da classe de Médicos Navais:
 
-25607 Ana Sofia Rocha de Oliveira Lopes
+[número] [nome]
 
-25707 Marisa Alexandra de Sousa Reis
+[número] [nome]
 
 Da classe de Administração Naval:
 
-20007 Pedro de Sousa e Menezes Nogueira Ribeiro
+[número] [nome]
 
-24007 Carlos Manuel Dias do Carmo
+[número] [nome]
 
-20806 Tiago Martins Valverde
+[número] [nome]
 
 Da classe de Engenheiros Navais:
 
-24807 Manuel Dias Godinho
+[número] [nome]
 
-20607 Gilberto Martinho Cerqueira Malheiro
+[número] [nome]
 
-23907 Nuno Miguel Xavier Marques
+[número] [nome]
 
-23207 Patrícia Margarida Soeiro Neto
+[número] [nome]
 
 Da classe do Serviço Técnico:
 
-917489 Norberto José Veiga Mendes
+[número] [nome]
 
-917189 Helder Luís Martins Henriques
+[número] [nome]
 
-9302200 Frederico Gonçalves dos Reis Neto
+[número] [nome]
 
-9323397 Sónia Isabel Fernandes Jorge
+[número] [nome]
 
-528297 José Manuel Fiúza dos Santos
+[número] [nome]
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 1 de outubro de 2013, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele estatuto. As promoções são efetuadas ao abrigo da faculdade prevista no n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfação de necessidades de caráter operacional da Marinha, designadamente de desempenho de funções de chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional. Após efetuadas as promoções, continuará a existir uma carência de 13,2 % de efetivos nos postos de primeiro e segundo-tenente. As promoções produzem efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos da alínea a) do n.º 7 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, ficando colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
@@ -138,19 +140,19 @@ Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser coloc
 
 Na classe de Médicos Navais:
 
-Do 26905 segundo-tenente da classe de Médicos Navais João Abranches de Soveral Figueiredo Pombeiro.
+Do [número] segundo-tenente da classe de Médicos Navais [nome].
 
 Na classe de Administração Naval:
 
-Do 22006 segundo-tenente da classe de Administração Naval João Filipe Espada Zambujo.
+Do [número] segundo-tenente da classe de Administração Naval [nome].
 
 Na classe de Engenheiros Navais:
 
-Do 24106 segundo-tenente da classe de Engenheiros Navais João Filipe Nogueira Penetra.
+Do [número] segundo-tenente da classe de Engenheiros Navais [nome].
 
 Na classe do Serviço Técnico:
 
-Do 9100406 segundo-tenente da classe do Serviço Técnico Rui Pedro Xavier Guerreiro.
+Do [número] segundo-tenente da classe do Serviço Técnico [nome].
 
 30 de outubro de 2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

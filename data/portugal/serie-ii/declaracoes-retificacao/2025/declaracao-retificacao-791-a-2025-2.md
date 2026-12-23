@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,19 +144,19 @@ No n.º 8, onde se lê:
 
 «8 - Comissão de Avaliação: A apreciação das candidaturas estará a cargo de uma Comissão de Avaliação ad hoc para cada uma das referências constituída pelos seguintes membros:
 
-Referência A1 a Referência A4: Dr.ª Paula Felgueiras, Diretora Clínica para os Cuidados de Saúde Hospitalares, Dr.ª Aldara Braga, Diretora Clínica para os Cuidados de Saúde Primários e Dr. Luís Dias, Assistente Graduado Sénior de Urologia.
+Referência A1 a Referência A4: Dr.ª [nome], Diretora Clínica para os Cuidados de Saúde Hospitalares, Dr.ª [nome], Diretora Clínica para os Cuidados de Saúde Primários e Dr. [nome], Assistente Graduado Sénior de Urologia.
 
-Referência A5 a Referência A9: Dr.ª Paula Felgueiras, Diretora Clínica para os Cuidados de Saúde Hospitalares, Dr.ª Aldara Braga, Diretora Clínica para os Cuidados de Saúde Primários e Dr. Paulo Gouveia, Assistente Graduado Sénior de Medicina Interna.
+Referência A5 a Referência A9: Dr.ª [nome], Diretora Clínica para os Cuidados de Saúde Hospitalares, Dr.ª [nome], Diretora Clínica para os Cuidados de Saúde Primários e Dr. [nome], Assistente Graduado Sénior de Medicina Interna.
 
-Referência A10 a Referência A12: Dr.ª Paula Felgueiras, Diretora Clínica para os Cuidados de Saúde Hospitalares, Dr.ª Aldara Braga, Diretora Clínica para os Cuidados de Saúde Primários e Dr. Rui Manuel Rebelo de Castro, Assistente Graduado Hospitalar de Medicina Intensiva.»
+Referência A10 a Referência A12: Dr.ª [nome], Diretora Clínica para os Cuidados de Saúde Hospitalares, Dr.ª [nome], Diretora Clínica para os Cuidados de Saúde Primários e Dr. [nome], Assistente Graduado Hospitalar de Medicina Intensiva.»
 
 deve ler-se:
 
-«Referência A1 a Referência A4: Dr.ª Paula Felgueiras, Diretora Clínica para os Cuidados de Saúde Hospitalares, Dr.ª Aldara Braga, Diretora Clínica para os Cuidados de Saúde Primários e Dr. Luís Dias, Assistente Graduado Sénior de Otorrinolaringologia.
+«Referência A1 a Referência A4: Dr.ª [nome], Diretora Clínica para os Cuidados de Saúde Hospitalares, Dr.ª [nome], Diretora Clínica para os Cuidados de Saúde Primários e Dr. [nome], Assistente Graduado Sénior de Otorrinolaringologia.
 
-Referência A5 a Referência A7: Dr.ª Paula Felgueiras, Diretora Clínica para os Cuidados de Saúde Hospitalares, Dr.ª Aldara Braga, Diretora Clínica para os Cuidados de Saúde Primários e Dr. Paulo Gouveia, Assistente Graduado Sénior de Medicina Interna.
+Referência A5 a Referência A7: Dr.ª [nome], Diretora Clínica para os Cuidados de Saúde Hospitalares, Dr.ª [nome], Diretora Clínica para os Cuidados de Saúde Primários e Dr. [nome], Assistente Graduado Sénior de Medicina Interna.
 
-Referência A8 a Referência A10: Dr.ª Paula Felgueiras, Diretora Clínica para os Cuidados de Saúde Hospitalares, Dr.ª Aldara Braga, Diretora Clínica para os Cuidados de Saúde Primários e Dr. Rui Manuel Rebelo de Castro, Assistente Graduado Hospitalar de Medicina Intensiva.»
+Referência A8 a Referência A10: Dr.ª [nome], Diretora Clínica para os Cuidados de Saúde Hospitalares, Dr.ª [nome], Diretora Clínica para os Cuidados de Saúde Primários e Dr. [nome], Assistente Graduado Hospitalar de Medicina Intensiva.»
 
 Mais se torna público que o prazo concedido de 10 dias úteis para a apresentação de candidaturas, no âmbito dos referidos procedimentos concursais, inicia a sua contagem a partir da data da publicitação na Bolsa de Emprego Público (BEP) da presente declaração de retificação, após nova publicação no Diário da República.
 

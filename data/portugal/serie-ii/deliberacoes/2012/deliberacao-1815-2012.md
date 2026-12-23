@@ -4,7 +4,7 @@ id: pt:dre:1134518:por
 title: Deliberação n.º 1815/2012
 short_title: null
 summary: Designa, em regime de substituição, no cargo de direção intermédia de 2.º grau - chefe de divisão de Serviços Gerais,
-  a licenciada Olga de Almeida Gonçalves
+  a licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Considerando que no mapa de pessoal da AMTP, se encontra vago o lugar de Chefe d
 
 Considerando a deliberação do Conselho Executivo de 21 de novembro de 2012;
 
-Foi nomeada em regime de substituição, e por urgente conveniência de serviço, ao abrigo do disposto conjugadamente nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a licenciada Olga de Almeida Gonçalves, da carreira técnica superior do mapa de pessoal da Câmara Municipal da Trofa, no cargo de direção intermédia de 2.º grau (chefe de divisão), da Divisão de Serviços Gerais, a qual reúne os requisitos legais e é detentora de aptidão técnica para o exercício de funções de direção, coordenação e controlo, com efeitos a partir de 1 de dezembro de 2012.
+Foi nomeada em regime de substituição, e por urgente conveniência de serviço, ao abrigo do disposto conjugadamente nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a licenciada [nome], da carreira técnica superior do mapa de pessoal da Câmara Municipal da Trofa, no cargo de direção intermédia de 2.º grau (chefe de divisão), da Divisão de Serviços Gerais, a qual reúne os requisitos legais e é detentora de aptidão técnica para o exercício de funções de direção, coordenação e controlo, com efeitos a partir de 1 de dezembro de 2012.
 
 A presente designação fundamenta-se na experiência profissional da designada e na reconhecida aptidão para o desempenho das funções inerentes ao cargo, tal como atestam as notas relativas ao currículo da mesma, que são publicadas em anexo à presente deliberação e dela fazem parte integrante.
 
@@ -103,68 +105,6 @@ A presente designação fundamenta-se na experiência profissional da designada 
 
 Nota curricular
 
-I - Elementos de identificação:
-
-Nome: Olga de Almeida Gonçalves.
-
-Data de Nascimento: [data].
-
-II - Formação académica:
-
-Licenciatura em Direito pela Universidade Católica Portuguesa, Centro Regional do Porto;
-
-Pós-Graduação em Direito das Autarquias Locais - Faculdade de Direito da Universidade do Porto;
-
-Especialização em Administração Pública (componente curricular do respetivo Mestrado) - Universidade do Minho, Braga;
-
-Pós-Graduação em Contratação Pública - Faculdade de Direito da Universidade de Coimbra;
-
-Pós-Graduação em Contratação Pública - Universidade Católica do Porto;
-
-III - Formação Específica:
-
-Competências teórico-práticas adquiridas e conferidas por certificados de formação profissional e de participação em congressos, seminários, conferências, nomeadamente:
-
-«Direito Administrativo»; «Contencioso Administrativo»; «Responsabilidade Civil Extra Contratual do Estado»; «Regime Geral das Contra Ordenações no Estado Português»; «SIADAP»; «Liderança e Gestão de Pessoas»; «Código dos Contratos Públicos»; «Finanças Públicas»; «Curso de Contabilidade para Juristas», UCP;
-
-Curso «Legal Drafting» - Universidade Católica Portuguesa;
-
-A frequentar Curso FORGEP, Programa de Formação em Gestão Pública do INA;
-
-IV - Experiência Profissional:
-
-Desde 11 de junho de 2012, técnica superior jurista, na Autoridade Metropolitana de Transportes do Porto;
-
-De 2006 a junho de 2012, técnica superior Jurista, na Câmara Municipal da Trofa, Responsável pelo Gabinete de Apoio à Assembleia Municipal e Juntas de Freguesia. No desempenho das suas funções coordenou como Técnica Municipal para o efeito, o Processo Censos 2011; o Processo Eleitoral para a eleição do Presidente da República em janeiro 2011, e em junho 2011, o Processo Eleitoral para a Assembleia da República;
-
-De 2007 a 2009, Responsável pelo Gabinete Jurídico e de Contencioso da Presidência da Câmara Municipal da Trofa, com destaque para a coordenação do Processo de Contencioso Administrativo, sobre a delimitação do território entre o Município de Origem (Santo Tirso) e o Município da Trofa;
-
-De 2005 a 2006, Chefe de Gabinete do Presidente da Câmara do Marco de Canaveses, coordenadora na implementação de diversos procedimentos com vista às alterações estruturais e organizacionais a implementar na autarquia;
-
-De 1999 a 2009, coordenou quatro ações inspetivas IGF, IGAL, Tribunal de Contas e Tutelar (uma, relativa à gestão financeira do município em ambiente POCAL) de que o município foi alvo, sendo da sua autoria todo o procedimento do contraditório - Câmara Municipal da Trofa;
-
-De 1999 a 2009, coordenou todos os processos conducentes à obtenção de visto, junto do Tribunal de Contas;
-
-De 1999 a 2005, coordenação na criação e instalação do município. Realização de estudos e outros trabalhos de natureza jurídica conducente à definição e concretização das políticas do município, nomeadamente a elaboração de regulamentos; orçamentos previsionais; planos de atividades anuais; elaboração de pareceres; contas de gerência; acompanhamento de processos judiciais; análise de contratos de concessão de serviços públicos; instrução de processos disciplinares;
-
-Acompanhamento de todos os procedimentos conducentes à implementação dos serviços municipais.
-
-V - Outra Experiência Profissional:
-
-De 2004 a 2009, membro da direção da APEM - Associação Portuguesa de Empresas Municipais;
-
-De 2004 a 2009, formadora no CEFA - Centro de Estudos e formação Autárquica;
-
-De 2002 a 2005, assessora jurídica da TROFÁGUAS - Serviços Ambientais, EM;
-
-Em 2002, formadora na Câmara Municipal do Porto;
-
-Em 2002, formadora no IRCUP - Reitoria da Universidade do Porto;
-
-De 2001 a 2004, Chefe de Gabinete do Presidente da Câmara Municipal da Trofa;
-
-De 1999 a 2001, Chefe de Gabinete da Comissão Instaladora do Município da Trofa;
-
-Em 1999 foi Adjunta do Gabinete da Presidência da Comissão Instaladora do Município da Trofa.
+[…]
 
 206556565

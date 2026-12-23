@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 510/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 26 de Dezembro de 2001, proferida por subdelegação do Secretário de Estado da Saúde:
 
-Ana Isabel Pires Martins Correia - ratificada a renovação do contrato de trabalho a termo certo, nos termos do n.º 1 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado ao [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de seis meses, renováveis, para o exercício de funções equiparadas a técnica superior do regime geral, área de farmácia, com produção de efeitos reportada a 1 de Dezembro de 2001.
+[nome] - ratificada a renovação do contrato de trabalho a termo certo, nos termos do n.º 1 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado ao [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de seis meses, renováveis, para o exercício de funções equiparadas a técnica superior do regime geral, área de farmácia, com produção de efeitos reportada a 1 de Dezembro de 2001.
 
 15 de Janeiro de 2002. - O Administrador-Delegado, Leonel Rodrigues.

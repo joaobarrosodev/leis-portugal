@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 71/2001 - AP. - Por deliberação do conselho de administração de 29 de Setembro de 2000:
 
-José Manuel Guimarães Dinis, assistente graduado de pediatria - nomeado director do Serviço de Urgência, com efeitos a partir de 1 de Outubro de 2000;
+[nome], assistente graduado de pediatria - nomeado director do Serviço de Urgência, com efeitos a partir de 1 de Outubro de 2000;
 
-Maria Helena Coelho Carreira Gomes Boneco, chefe de serviço de obstetrícia/ginecologia - nomeada directora da consulta externa, com efeitos a partir de 1 de Outubro de 2000;
+[nome], chefe de serviço de obstetrícia/ginecologia - nomeada directora da consulta externa, com efeitos a partir de 1 de Outubro de 2000;
 
-Maria de Lurdes Vieira Sá Ferreira Amaral Nogueira, chefe de serviço de anestesiologia - nomeada directora do bloco operatório, com efeitos a partir de 9 de Outubro de 2000.
+[nome], chefe de serviço de anestesiologia - nomeada directora do bloco operatório, com efeitos a partir de 9 de Outubro de 2000.
 
 30 de Setembro de 2000. - O Administrador-Delegado, Carlos Alberto.

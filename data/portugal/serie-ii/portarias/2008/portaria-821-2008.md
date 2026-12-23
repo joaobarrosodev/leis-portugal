@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1081324:por
 title: Portaria n.º 821/2008
 short_title: null
-summary: Promoção a alferes RC da ASP RC NIM 07167600, Tânia Patrícia Pereira de Almeida
+summary: Promoção a alferes RC da ASP RC NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Manda o Chefe de Estado-maior do Exército promover ao Posto de Alferes desde 19-03-2008, nos termos da alínea a) do N.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, a Aspirante a Oficial a seguir mencionada:
 
-ASP RC NIM 07167600, Tânia Patrícia Pereira de Almeida - Brig Mec/GAC.
+ASP RC NIM [número], [nome] - Brig Mec/GAC.
 
-18 de Agosto de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+18 de Agosto de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

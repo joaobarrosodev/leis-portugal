@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,14 +90,14 @@ validation:
 
 O Conselho dos Julgados de Paz proferiu a deliberação 6/2019, de 22 de janeiro de 2019 e, atento ao disposto nos arts. 25.º n.os 1 e 2 e 65 n.º 3 a) da Lei 78/2001, nas redações da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07 e no respetivo Regulamento de Nomeações, nomeou:
 
-Juiz de Paz do Julgado de Paz do Seixal: Sr. Dr. Carlos Manuel Encarnação Ferreira, transferido, como requereu, do Julgado de Paz do Agrupamento de Câmara de Lobos/Funchal.
+Juiz de Paz do Julgado de Paz do Seixal: Sr. Dr. [nome], transferido, como requereu, do Julgado de Paz do Agrupamento de Câmara de Lobos/Funchal.
 
-Juíza de Paz do Julgado de Paz do Agrupamento de Câmara de Lobos/Funchal: a Sra. Dra. Daniela Cláudia Barbosa Afonso Cerqueira, conforme requereu.
+Juíza de Paz do Julgado de Paz do Agrupamento de Câmara de Lobos/Funchal: a Sra. Dra. [nome], conforme requereu.
 
 Posses na data a combinar pelo Presidente deste Conselho com os nomeados.
 
 Comunique-se a todos os concorrentes, publique-se no Diário da República, 2.ª série.
 
-29 de janeiro de 2019. - O Presidente do Conselho dos Julgados de Paz, J. O. Cardona Ferreira, Juiz Conselheiro.
+29 de janeiro de 2019. - O Presidente do Conselho dos Julgados de Paz, [nome], Juiz Conselheiro.
 
 312024014

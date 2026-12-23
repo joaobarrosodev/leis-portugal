@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,103 +96,103 @@ Manda o Governo, pelo Ministro da Administração Interna, ao abrigo do disposto
 
 Infantaria:
 
-Aspirante (1980949) Pedro Miguel Ferreira da Silva Nogueira.
+Aspirante ([número]) [nome].
 
-Aspirante grad. ten. (1980995) Adriano Ferreira da Rocha.
+Aspirante grad. ten. ([número]) [nome].
 
-Aspirante (1980980) Vítor Martins Salgueiro.
+Aspirante ([número]) [nome].
 
-Aspirante (1980955) José Arlindo Varela Pereira.
+Aspirante ([número]) [nome].
 
-Aspirante (1980972) Ricardo Jorge Ribeiro Henriques.
+Aspirante ([número]) [nome].
 
-Aspirante (1970314) Paulo Jorge Gonçalves Gomes.
+Aspirante ([número]) [nome].
 
-Aspirante (1980957) Jorge Manuel Coelho Guerra.
+Aspirante ([número]) [nome].
 
-Aspirante (1980983) Nuno Miguel Oliveira Simões.
+Aspirante ([número]) [nome].
 
-Aspirante (1980951) Hélder Romeu Serra Oliveira.
+Aspirante ([número]) [nome].
 
-Aspirante (1980960) João Paulo Gonçalves dos Santos.
+Aspirante ([número]) [nome].
 
-Aspirante (1980971) Adérito Grazina Rodrigues.
+Aspirante ([número]) [nome].
 
-Aspirante (1980954) Tiago Lourenço Lopes.
+Aspirante ([número]) [nome].
 
-Aspirante (1980975) Bruno Daniel Batalha Fernandes.
+Aspirante ([número]) [nome].
 
-Aspirante (1980991) Gonçalo Filipe Pedrosa da Silva Amado.
+Aspirante ([número]) [nome].
 
-Aspirante (1970334) João Manuel Sena Janeiro.
+Aspirante ([número]) [nome] Janeiro.
 
-Aspirante (1980969) João Ricardo Campos Marques.
+Aspirante ([número]) [nome].
 
-Aspirante (1980973) Carlos Manuel Neves Bengala.
+Aspirante ([número]) [nome].
 
-Aspirante (1980986) Paulo Miguel dos Santos Gonçalves.
+Aspirante ([número]) [nome].
 
-Aspirante (1980966) José Carlos Fulgêncio Delgadinho.
+Aspirante ([número]) [nome].
 
-Aspirante (1980968) Licínio Branco Nunes.
+Aspirante ([número]) [nome].
 
-Aspirante (1980992) Miguel Correia da Silva.
+Aspirante ([número]) [nome].
 
-Aspirante (1980963) Márcio Ribeiro Nunes.
+Aspirante ([número]) [nome].
 
-Aspirante (1980979) João Miguel de Almeida Madaleno.
+Aspirante ([número]) [nome].
 
-Aspirante (1980984) Carlos Alfredo Ramos Cavaco Botas.
+Aspirante ([número]) [nome].
 
-Aspirante (1980965) Luís Miguel da Costa Garcia.
+Aspirante ([número]) [nome].
 
-Aspirante (1980974) Paulo Jorge Teixeira Lopes Delgado.
+Aspirante ([número]) [nome].
 
-Aspirante (1970316) Nuno Miguel Janeiro Rodrigues.
+Aspirante ([número]) [nome].
 
-Aspirante (1980978) Dário da Silva Tomé Madeira.
+Aspirante ([número]) [nome].
 
-Aspirante (1980982) Vítor Jorge Francisco Correia.
+Aspirante ([número]) [nome].
 
 Cavalaria:
 
-Aspirante (1980950) Pedro Miguel Pereira Pinto.
+Aspirante ([número]) [nome].
 
-Aspirante (1970319) Pedro Nunes Brites Teixeira.
+Aspirante ([número]) [nome].
 
-Aspirante (1980959) José Eduardo Lopes Caeiro.
+Aspirante ([número]) [nome].
 
-Aspirante (1970331) Lucília de Jesus Mendes da Silva.
+Aspirante ([número]) [nome].
 
-Aspirante (1980956) Luís Paliotes Fera.
+Aspirante ([número]) [nome].
 
-Aspirante (1970322) Tiago Alexandre Lúcio Duarte.
+Aspirante ([número]) [nome].
 
-Aspirante (1980990) Miguel José Correia Branco.
+Aspirante ([número]) [nome].
 
-Aspirante (1970318) Nuno Alexandre Gonçalves Santos.
+Aspirante ([número]) [nome].
 
-Aspirante (1980953) Jorge Miguel Sanches e Silva.
+Aspirante ([número]) [nome].
 
 Serviço de administração militar:
 
-Aspirante (1980967) Miguel Ângelo Reis Amorim.
+Aspirante ([número]) [nome].
 
-Aspirante (1980970) Duarte Miguel Nunes Freire.
+Aspirante ([número]) [nome].
 
-Aspirante (1980988) Lídia de Jesus Janeiro Magalhães.
+Aspirante ([número]) [nome] Janeiro Magalhães.
 
-Aspirante (1980964) Miguel Filipe dos Santos Sousa Reis.
+Aspirante ([número]) [nome].
 
 Quadro de pessoal e secretariado:
 
-Primeiro-sargento grad. asp. (1870161) Jorge Manuel Nunes Farinha.
+Primeiro-sargento grad. asp. ([número]) [nome].
 
-Primeiro-sargento grad. asp. (1910449) Francisco Luís Claré Caeiro.
+Primeiro-sargento grad. asp. ([número]) [nome].
 
-Primeiro-sargento grad. asp. (1870545) Victor Manuel dos Santos Pinto.
+Primeiro-sargento grad. asp. ([número]) [nome].
 
-Primeiro-sargento grad. asp. (1890445) João Carlos dos Santos Graça.
+Primeiro-sargento grad. asp. ([número]) [nome].
 
 2 - Os militares referidos no número anterior são ordenados em função das classificações obtidas nos cursos respectivos, contando a antiguidade na respectiva lista, desde 1 de Outubro de 2003, nos termos do n.º 3 do artigo 195.º do EMGNR.
 

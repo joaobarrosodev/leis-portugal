@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ José Manuel Vaz Carpinteira, Presidente da Câmara Municipal de Valença:
 
 Torna público, nos termos e para os efeitos do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, alterado e republicado pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583) de 16 de novembro, que a Câmara Municipal, no dia 10 de setembro corrente, deliberou desencadear o início de procedimento de discussão pública, pelo período de 30 dias, do Projeto de Regulamento do Complexo das Piscinas Municipais e Court de Ténis de Valença.
 
-Mais torna público que os interessados, após publicação na 2.ª série do Diário da República no âmbito do período de discussão pública, poderão consultar o referido projeto na receção da Piscina Municipal de Valença, sita na Avenida da Juventude, 4930-704 Valença e no sítio da internet, https://cm-valenca.pt/, bem como formular, por escrito, sugestões, observações e reclamações, apresentar ou obter informações ou esclarecimentos sobre questões que possam ser consideradas no âmbito do procedimento. As participações deverão ser entregues em mão ou por correio registado para a Câmara Municipal de Valença, Praça da República, 4930-702 Valença ou por correio eletrónico para o endereço geral@cm-valenca.pt, com a indicação de “Contributos para o projeto de Regulamento do Complexo das Piscinas Municipais e Court de Ténis de Valença.”
+Mais torna público que os interessados, após publicação na 2.ª série do Diário da República no âmbito do período de discussão pública, poderão consultar o referido projeto na receção da Piscina Municipal de Valença, sita na Avenida [morada]-704 Valença e no sítio da internet, https://cm-valenca.pt/, bem como formular, por escrito, sugestões, observações e reclamações, apresentar ou obter informações ou esclarecimentos sobre questões que possam ser consideradas no âmbito do procedimento. As participações deverão ser entregues em mão ou por correio registado para a Câmara Municipal de Valença, Praça da República, 4930-702 Valença ou por correio eletrónico para o endereço geral@cm-valenca.pt, com a indicação de “Contributos para o projeto de Regulamento do Complexo das Piscinas Municipais e Court de Ténis de Valença.”
 
 Regulamento do Complexo das Piscinas Municipais e Court de Ténis de Valença
 
@@ -627,7 +629,7 @@ O presente Regulamento entra em vigor após aprovação da Assembleia Municipal,
 
 Por último, torna público que o presente projeto de regulamento acima transcrito para além de ser publicado na 2.ª série do Diário da República e na página do Município, também será afixado nos lugares públicos do estilo.
 
-E eu, Paula Cristina Pinheiro Vasconcelos Mateus, Chefe da Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
+E eu, [nome], Chefe da Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
 
 6 de outubro de 2026. - O Presidente da Câmara Municipal, José Manuel Vaz Carpinteira.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 229/2024/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 36, a p. 113, de 20 de fevereiro de 2024, o [Despacho (extrato) n.º 1924/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/1924-2024-853137097), referente à delegação de competências na chefe de divisão de Compras e Património da Universidade Aberta, Jesuína Franco, para autorizar a adjudicação das despesas com viagens e alojamentos, procede-se à seguinte retificação:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 36, a p. 113, de 20 de fevereiro de 2024, o [Despacho (extrato) n.º 1924/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/1924-2024-853137097), referente à delegação de competências na chefe de divisão de Compras e Património da Universidade Aberta, [nome], para autorizar a adjudicação das despesas com viagens e alojamentos, procede-se à seguinte retificação:
 
 Onde se lê:
 
@@ -95,7 +97,7 @@ Onde se lê:
 
 deve ler-se:
 
-"A Administradora, Valentina Matoso."
+"A Administradora, [nome]."
 
 20 de fevereiro de 2024. - A Administradora, Valentina Matoso.
 

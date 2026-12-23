@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 778/2005 - AP. - Por deliberação de 15 de Dezembro de 2004 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Maria La Salete Peixoto Albuquerque de Carvalho, assistente graduada de clínica geral do Centro de Saúde de Vizela - autorizado o pedido de licença sem vencimento de longa duração por cinco anos, com efeitos a 23 de Dezembro de 2004. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+[nome], assistente graduada de clínica geral do Centro de Saúde de Vizela - autorizado o pedido de licença sem vencimento de longa duração por cinco anos, com efeitos a 23 de Dezembro de 2004. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 12 de Janeiro de 2005. - O Coordenador, Carlos de Carvalho Moreira.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ h) Valorizar e reutilizar o património público, através do objeto da interven
 
 ###### Artigo 3.º — Localização e gestão
 
-1 - O Cowork Cávado funcionará na Rua do Carmo, n.º 31-33, 4700-309, Braga.
+1 - O Cowork Cávado funcionará na Rua [morada]-33, [morada], Braga.
 
 2 - A gestão do Cowork Cávado está a cargo da Comunidade Intermunicipal do Cávado.
 

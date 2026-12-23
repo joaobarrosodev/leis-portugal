@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 748/2002 (2.ª série)
 
-Portaria n.º 748/2002 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Armada exonerar, a contar de 23 de Março de 2002, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 28 de Julho, o 10582, CTEN MN Rui Manuel dos Santos Martins, dos cargos SC-004 Medical Advisor e SJ-414 Medical Plans Officer, sendo na mesma data substituído pelo 10085, CTEN MN Egídio José Jorge Pedro, no Quartel-General Regional Sul do Atlântico.
+Portaria n.º 748/2002 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Armada exonerar, a contar de 23 de Março de 2002, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 28 de Julho, o [número], CTEN MN [nome], dos cargos SC-004 Medical Advisor e SJ-414 Medical Plans Officer, sendo na mesma data substituído pelo [número], CTEN MN [nome], no Quartel-General Regional Sul do Atlântico.
 
 23 de Abril de 2002. - O Chefe do Estado-Maior-General das Forças Armadas, Manuel José Alvarenga de Sousa Santos, general. - O Chefe do Estado-Maior da Armada, interino, Luís M. L. Mota e Silva, vice-almirante.

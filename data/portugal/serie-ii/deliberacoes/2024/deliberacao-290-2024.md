@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 1.1.2 - Competência para a autorização de despesas até ao limite de 30.000,00 €.
 
-1.2 - Delegar, com a faculdade de subdelegar, na Vogal do Conselho Diretivo Margarida Sofia de Sousa Guerreiro de Almeida Matias:
+1.2 - Delegar, com a faculdade de subdelegar, na Vogal do Conselho Diretivo [nome]:
 
 1.2.1 - Todas as competências para o exercício dos poderes de direção, excluindo o disciplinar, relacionadas com as áreas:
 
@@ -128,7 +130,7 @@ validation:
 
 1.2.2 - Competência para a autorização de despesas até ao limite de 20.000,00 €.
 
-1.3 - Delegar, com a faculdade de subdelegar, no Vogal do Conselho Diretivo Luís Miguel Ribeiro Engrossa:
+1.3 - Delegar, com a faculdade de subdelegar, no Vogal do Conselho Diretivo [nome]:
 
 1.3.1 - Todas as competências necessárias para o exercício dos poderes de direção, excluindo os de natureza disciplinar, relacionadas com as áreas de sistemas e tecnologias de informação e comunicação, de aplicação transversal e abrangente, ao nível de toda a orgânica do INPI, com a supervisão direta no que concerne ao Departamento de Sistemas Informáticos (DSI), bem como os recursos respeitantes a projetos nessas áreas tecnológicas, ainda que realizados em colaboração ou parceria com outras entidades, nacionais ou internacionais.
 
@@ -136,29 +138,29 @@ validation:
 
 1.3.3 - Competência para a autorização de despesas até ao limite de 20.000,00 €.
 
-1.4 - Designar a Vogal do Conselho Diretivo Margarida Sofia de Sousa Guerreiro de Almeida Matias para substituir a Presidente do Conselho Diretivo, nas suas ausências, faltas e impedimentos.
+1.4 - Designar a Vogal do Conselho Diretivo [nome] para substituir a Presidente do Conselho Diretivo, nas suas ausências, faltas e impedimentos.
 
 1.5 - Determinar que, nas ausências, faltas e impedimentos de um dos vogais do Conselho Diretivo, as competências nele delegadas são exercidas pela Presidente do Conselho Diretivo.
 
 2 - O Conselho Diretivo subdelega nos seguintes dirigentes intermédios:
 
-2.1 - No Diretor da Direção de Marcas e Patentes, André Filipe do Espírito Santo Robalo:
+2.1 - No Diretor da Direção de Marcas e Patentes, [nome]:
 
 2.2.1 - As competências decisórias que foram delegadas na Presidente do Conselho Diretivo, Ana Margarida Rebelo de Andrade Moura Soares Bandeira, quanto a essa Direção, concretamente no âmbito dos direitos da propriedade industrial.
 
-2.3 - Na Diretora da Direção de Organização e Gestão, Maria Fernanda Alves Pimenta:
+2.3 - Na Diretora da Direção de Organização e Gestão, [nome]:
 
 2.3.1 - As competências decisórias próprias do funcionamento corrente do INPI que foram delegadas na Presidente do Conselho Diretivo, Ana Margarida Rebelo de Andrade Moura Soares Bandeira, para as áreas de Recursos Humanos;
 
-2.3.2 - As competências decisórias próprias do funcionamento corrente do INPI que foram delegadas na Vogal do Conselho Diretivo, Margarida Sofia de Sousa Guerreiro de Almeida Matias, para as áreas de Gestão Financeira, podendo autorizar a realização de despesas de funcionamento até ao limite de 10.000 euros;
+2.3.2 - As competências decisórias próprias do funcionamento corrente do INPI que foram delegadas na Vogal do Conselho Diretivo, [nome], para as áreas de Gestão Financeira, podendo autorizar a realização de despesas de funcionamento até ao limite de 10.000 euros;
 
-2.3.3 - As competências decisórias próprias do funcionamento corrente do INPI que foram delegadas na Vogal do Conselho Diretivo, Margarida Sofia de Sousa Guerreiro de Almeida Matias, para a área de Apoio ao Cliente.
+2.3.3 - As competências decisórias próprias do funcionamento corrente do INPI que foram delegadas na Vogal do Conselho Diretivo, [nome], para a área de Apoio ao Cliente.
 
-2.3.4 - Nas ausências, faltas e impedimentos da Diretora de Organização e Gestão, Maria Fernanda Alves Pimenta, as competências nela delegadas, constantes do n.º 2.2.2. da presente Deliberação, são exercidas pela Chefe do Departamento de Recursos Financeiros, Cecília Pedro Gomes.
+2.3.4 - Nas ausências, faltas e impedimentos da Diretora de Organização e Gestão, [nome], as competências nela delegadas, constantes do n.º 2.2.2. da presente Deliberação, são exercidas pela Chefe do Departamento de Recursos Financeiros, [nome].
 
-2.4 - No Diretor da Direção de Extinção de Direitos, Rui Jorge Pereira Solnado Tavares da Cruz:
+2.4 - No Diretor da Direção de Extinção de Direitos, [nome]:
 
-2.4.1 - As competências decisórias que foram delegadas na Vogal do Conselho Diretivo Margarida Sofia de Sousa Guerreiro de Almeida Matias, quanto a essa Direção, concretamente no âmbito dos pedidos de invalidades e dos pedidos de declaração de caducidade.
+2.4.1 - As competências decisórias que foram delegadas na Vogal do Conselho Diretivo [nome], quanto a essa Direção, concretamente no âmbito dos pedidos de invalidades e dos pedidos de declaração de caducidade.
 
 3 - É revogado o [Aviso n.º 1126/2024](https://diariodarepublica.pt/dr/detalhe/aviso/1126-2024-837096585), de 18 de janeiro, publicado no Diário da República n.º 13, 2.ª série, de 18 de janeiro.
 

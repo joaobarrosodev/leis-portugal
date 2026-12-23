@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Considerando os Estatutos da Fundação Universidade do Minho, em anexo ao [Decr
 
 Considerando a Despacho RT-33/2024 relativo à aplicação de overheads, que revoga o Despacho RT-10/2023;
 
-De harmonia com o disposto no n.º 3 do artigo 4.º do Regulamento do Conselho de Gestão e ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho de Gestão, em reunião de 26 de fevereiro de 2025, deliberou delegar na Vice-Reitora Professora Doutora Sandra Cristina Almeida Paiva, tendo em vista uma gestão mais eficiente, a competência para a prática dos atos a seguir indicados, para as tipologias de projetos previstas nos pontos 2.2, 2.3 e 2.4 do Despacho RT-33/2024: Redes e Cooperação Académica, excetuando-se os projetos institucionais de mobilidade internacional, de Investigação ou de Desenvolvimento (I&D) e Interação com a Sociedade, com exceção das ações de formação.
+De harmonia com o disposto no n.º 3 do artigo 4.º do Regulamento do Conselho de Gestão e ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho de Gestão, em reunião de 26 de fevereiro de 2025, deliberou delegar na [nome], tendo em vista uma gestão mais eficiente, a competência para a prática dos atos a seguir indicados, para as tipologias de projetos previstas nos pontos 2.2, 2.3 e 2.4 do Despacho RT-33/2024: Redes e Cooperação Académica, excetuando-se os projetos institucionais de mobilidade internacional, de Investigação ou de Desenvolvimento (I&D) e Interação com a Sociedade, com exceção das ações de formação.
 
 a) Propor o overhead a aplicar às dimensões dos projetos da Unidade de Governo e Administração (UGA) que se enquadrem na alínea b) do ponto 3.3 e ponto 3.4 do Despacho RT-33/2024;
 
@@ -110,7 +112,7 @@ c) Deliberar sobre os pedidos de alteração de responsabilidade de dimensões;
 
 d) Deliberar sobre os pedidos de encerramento de dimensões.
 
-2 - Adicionalmente, deliberou delegar na Vice-Reitora Professora Doutora Sandra Cristina Almeida Paiva, a competência para a abertura de dimensões no âmbito dos programas de emprego científico.
+2 - Adicionalmente, deliberou delegar na [nome], a competência para a abertura de dimensões no âmbito dos programas de emprego científico.
 
 3 - A isenção ou redução de overhead, tal como previsto no ponto 3.6 do despacho RT-33/2024 apenas poderá ser deliberada em Conselho de Gestão.
 

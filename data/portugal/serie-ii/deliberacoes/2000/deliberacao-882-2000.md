@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 882/2000
 
-Deliberação n.º 882/2000. - A sociedade Alcon Portugal - Produtos e Equipamentos Oftalmológicos, Lda., é titular da autorização de introdução no mercado do medicamento Oftalmolosa Cusí Blefárida, pomada oftálmica, na apresentação em embalagens de 3g, consubstanciada na autorização com o registo n.º 8816306.
+Deliberação n.º 882/2000. - A sociedade Alcon Portugal - Produtos e Equipamentos Oftalmológicos, Lda., é titular da autorização de introdução no mercado do medicamento [nome], pomada oftálmica, na apresentação em embalagens de 3g, consubstanciada na autorização com o registo n.º 8816306.
 
-A titular da AIM vem solicitar o seu cancelamento, uma vez que deixou de comercializar o medicamento Oftalmolosa Cusí Blefárida, pomada oftálmica, na apresentação em embalagens de 3g.
+A titular da AIM vem solicitar o seu cancelamento, uma vez que deixou de comercializar o medicamento [nome], pomada oftálmica, na apresentação em embalagens de 3g.
 
-Assim, a pedido da sociedade Alcon Portugal - Produtos e Equipamentos Oftalmológicos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Oftalmolosa Cusí Blefárida, pomada oftálmica, na apresentação em embalagens de 3g, consubstanciada no registo n.º 8816306, e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade Alcon Portugal - Produtos e Equipamentos Oftalmológicos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], pomada oftálmica, na apresentação em embalagens de 3g, consubstanciada no registo n.º 8816306, e anular o respectivo registo no INFARMED.
 
 7 de Junho de 2000. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, vogal - Rosário Sobral, vogal.

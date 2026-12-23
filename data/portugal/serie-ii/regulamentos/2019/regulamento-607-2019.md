@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Preâmbulo
 
 O concelho de Sever do Vouga tem ainda alguns produtores de gado tradicional, embora o mesmo tenha diminuído de forma acentuada nos últimos anos.
 
-Há ainda uma parte da população que se dedica à agricultura mesmo que parcialmente e à criação de gado bovino de raça arouquesa que é a mais utilizada na confeção da Vitela Assada à Moda de Sever do Vouga, um dos pratos mais representativos da gastronomia do nosso município, que até promove um evento anual denominado "Festa da Lampreia e da Vitela" atraindo a Sever do Vouga milhares de visitantes, não se limitando essa procura à altura do evento gastronómico, mas durante todo o ano.
+Há ainda uma parte da população que se dedica à agricultura mesmo que parcialmente e à criação de gado bovino de raça arouquesa que é a mais utilizada na confeção da [nome] à Moda de Sever do Vouga, um dos pratos mais representativos da gastronomia do nosso município, que até promove um evento anual denominado "Festa da [nome]" atraindo a Sever do Vouga milhares de visitantes, não se limitando essa procura à altura do evento gastronómico, mas durante todo o ano.
 
 Sabendo-se que a produção de gado bovino de raça arouquesa é bastante insuficiente, não só no nosso concelho, como na região e tendo em conta que existe até uma feira anual "Feira do Santiago", na qual são atribuídos prémios aos produtores de gado de melhor qualidade, mas onde cada vez menos produtores severenses estão presentes;
 

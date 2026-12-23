@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de Oficiais TMMEL
 
 ALF GRAD TEN, o:
 
-TEN/TMMEL 133145-A, Ricardo Godinho Soares Vieira - CFMTFA
+TEN/TMMEL [número], [nome] - CFMTFA
 
 Conta a antiguidade e os efeitos administrativos desde 01OUT08.
 
 Preenche vaga em aberto no respectivo Quadro.
 
-É colocado na respectiva lista de antiguidade imediatamente à esquerda do TEN/TMMEL 120536-G Vitor Manuel Marques Serra.
+É colocado na respectiva lista de antiguidade imediatamente à esquerda do TEN/TMMEL [número] [nome].
 
 Mantém o escalão remuneratório em que se encontra.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2525395:por
 title: Portaria n.º 240/2008
 short_title: null
-summary: Promoção ao posto de capitão-tenente da classe DE Marinha do primeiro-tenente António Jorge Oliveira Marques
+summary: Promoção ao posto de capitão-tenente da classe DE Marinha do primeiro-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 240/2008
 
-Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, o primeiro-tenente da classe de Marinha 22191 António Jorge Oliveira Marques (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Outubro de 2007, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o número 2 do artigo 175.º e para efeitos do número 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida em 21 de Fevereiro de 2007, resultante da promoção ao posto imediato do 21086 capitão-tenente da classe de Marinha Jorge Manuel Guerreiro, ficando colocado no 1º escalão do novo posto.
+Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, o primeiro-tenente da classe de Marinha [número] [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Outubro de 2007, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o número 2 do artigo 175.º e para efeitos do número 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida em 21 de Fevereiro de 2007, resultante da promoção ao posto imediato do [número] capitão-tenente da classe de Marinha [nome], ficando colocado no 1º escalão do novo posto.
 
-Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do 25190 capitão-tenente da classe de Marinha Rui Miguel Pinto da Silva.
+Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-tenente da classe de Marinha [nome].
 
 25 de Fevereiro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

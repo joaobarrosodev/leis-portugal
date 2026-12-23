@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 No parágrafo respeitante à designação dos vogais do júri, onde se lê:
 
-«Maria Manuela Tavares dos Santos Silva, Professora Associada com Agregação na Faculdade de Letras da Universidade de Lisboa.»
+«[nome], Professora Associada com Agregação na Faculdade de Letras da Universidade de Lisboa.»
 
 deve ler-se:
 
-«Maria Manuela Tavares dos Santos Silva, Professora Associada na Faculdade de Letras da Universidade de Lisboa.»
+«[nome], Professora Associada na Faculdade de Letras da Universidade de Lisboa.»
 
 (Não carece de verificação prévia do Tribunal de Contas.)
 

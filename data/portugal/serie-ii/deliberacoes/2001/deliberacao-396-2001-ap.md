@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 396/2001 - AP. - Por deliberação do conselho de administração desta Unidade Local de Saúde de 17 de Janeiro de 2001:
 
-Concedido, a partir de 1 de Janeiro de 2001, o regime de exclusividade, com o horário de quarenta e duas horas semanais, à assistente graduada de neurologia Belina Rosa Gonçalves Nunes. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Concedido, a partir de 1 de Janeiro de 2001, o regime de exclusividade, com o horário de quarenta e duas horas semanais, à assistente graduada de neurologia [nome]. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 19 de Janeiro de 2001. - O Vogal Executivo, Pedro Esteves.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1658/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 31 de Julho de 2001:
 
-Clara Joaquina Cerqueira Soares Montenegro - nomeada, precedendo concurso, enfermeira especialista, área de saúde materna e obstétrica, e por urgente conveniência de serviço, a partir de 21 de Agosto de 2001. (Não carece de visto nem anotação do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, enfermeira especialista, área de saúde materna e obstétrica, e por urgente conveniência de serviço, a partir de 21 de Agosto de 2001. (Não carece de visto nem anotação do Tribunal de Contas.)
 
 16 de Agosto de 2001. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

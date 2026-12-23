@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Declaração de Retificação n.º 441/2022
 
-Por ter saído com inexatidão a [Deliberação (extrato) n.º 548/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/548-2022-182712579), publicada no Diário da República, 2.ª série, n.º 83, de 29 de abril de 2022, retifica-se que, no primeiro parágrafo, onde se lê «foi cessada a licença sem remuneração para o exercício de funções em organismos internacionais que a Exma. Senhora Juíza Desembargadora Dra. Maria José de Almeida Costeira vem exercendo desde 16 de setembro de 2016» deve ler-se «foi cessada, com efeitos a 31 de agosto de 2022, a licença sem remuneração para o exercício de funções em organismos internacionais que a Exma. Senhora Juíza Desembargadora Dra. Maria José de Almeida Costeira vem exercendo desde 16 de setembro de 2016».
+Por ter saído com inexatidão a [Deliberação (extrato) n.º 548/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/548-2022-182712579), publicada no Diário da República, 2.ª série, n.º 83, de 29 de abril de 2022, retifica-se que, no primeiro parágrafo, onde se lê «foi cessada a licença sem remuneração para o exercício de funções em organismos internacionais que a Exma. Senhora Juíza Desembargadora Dra. [nome] vem exercendo desde 16 de setembro de 2016» deve ler-se «foi cessada, com efeitos a 31 de agosto de 2022, a licença sem remuneração para o exercício de funções em organismos internacionais que a Exma. Senhora Juíza Desembargadora Dra. [nome] vem exercendo desde 16 de setembro de 2016».
 
-4 de maio de 2022. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+4 de maio de 2022. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome].
 
 315289953

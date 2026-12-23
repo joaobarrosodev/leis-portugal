@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ III - Decisão
 
 Pelo exposto, o Tribunal Constitucional decide ter por verificada a constitucionalidade e a legalidade do referendo local que a Assembleia Municipal de Vizela, na sua reunião ordinária de 16 de dezembro de 2019, deliberou realizar.
 
-Lisboa, 8 de janeiro de 2020. - Gonçalo Almeida Ribeiro - Lino Rodrigues Ribeiro - Joana Fernandes Costa - Mariana Canotilho - Claudio Monteiro - Maria José Rangel de Mesquita - Pedro Machete - João Pedro Caupers - Fernando Vaz Ventura - José Teles Pereira - Maria de Fátima Mata-Mouros - Manuel da Costa Andrade.
+Lisboa, 8 de janeiro de 2020. - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

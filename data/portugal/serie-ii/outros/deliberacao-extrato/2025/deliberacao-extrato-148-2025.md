@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Por deliberação da Secção Permanente do Conselho Superior do Ministério Público, de 15 de janeiro de 2025, foram autorizados a prestarem serviço, ao abrigo do disposto no artigo 191.º da [Lei n.º 68/2019](https://diariodarepublica.pt/dr/detalhe/lei/68-2019-124220738), de 27 de agosto, os seguintes magistrados do Ministério Público jubilados, com efeitos a partir de 01/01/2025:
 
-Lic. José Manuel de Pinho Sousa Coelho, Procurador-Geral-Adjunto em exercício de funções como Inspetor do Ministério Público, até 11/02/2025;
+Lic. [nome], Procurador-Geral-Adjunto em exercício de funções como Inspetor do Ministério Público, até 11/02/2025;
 
-Lic. Manuel Eduardo de Matos Santa, Procurador-Geral-Adjunto em exercício de funções como Inspetor do Ministério Público, até 31/12/2025.
+Lic. [nome], Procurador-Geral-Adjunto em exercício de funções como Inspetor do Ministério Público, até 31/12/2025.
 
 24 de janeiro de 2025. - A Secretária-Geral da Procuradoria-Geral da República, Carla Botelho.
 

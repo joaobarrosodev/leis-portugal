@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 293/2003 (2.ª série)
 
-Portaria n.º 293/2003 (2.ª série). - Considerando que o licenciado Luís Armando Marques Mendes Barata é titular da categoria de reverificador da carreira técnica superior aduaneira da Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo, desde 7 de Setembro de 1995, e exerceu em comissão de serviço o cargo de subdirector-geral do Ordenamento do Território e Desenvolvimento Urbano, de 7 de Setembro de 1995 a 6 de Setembro de 1998;
+Portaria n.º 293/2003 (2.ª série). - Considerando que o licenciado [nome] é titular da categoria de reverificador da carreira técnica superior aduaneira da Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo, desde 7 de Setembro de 1995, e exerceu em comissão de serviço o cargo de subdirector-geral do Ordenamento do Território e Desenvolvimento Urbano, de 7 de Setembro de 1995 a 6 de Setembro de 1998;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

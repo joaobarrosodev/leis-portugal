@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,15 +104,15 @@ Assim, de harmonia com o disposto no n.º 3 do artigo 95.º do RJIES, no n.º 2 
 
 1 - Delegar, nos seguintes responsáveis de Unidades Culturais:
 
-Ana Sandra Castro Meneses, Diretora do Arquivo Distrital de Braga;
+[nome], Diretora do Arquivo Distrital de Braga;
 
-Márcia Carolina Ferreira Oliveira, Diretora da Biblioteca Pública de Braga;
+[nome], Diretora da Biblioteca Pública de Braga;
 
-António Gonçalves Costa, Diretor do Museu Nogueira da Silva e da Casa Museu de Monção;
+[nome], Diretor do Museu [nome] e da Casa Museu de Monção;
 
-Álvaro Iriarte Sanromán, Diretor do Centro de Estudos Lusíadas;
+[nome], Diretor do Centro de Estudos Lusíadas;
 
-Helena Paula Abreu Carvalho, Responsável da Unidade de Arqueologia;
+[nome], Responsável da Unidade de Arqueologia;
 
 a competência para, no âmbito da respetiva missão, praticarem os atos a seguir indicados:
 

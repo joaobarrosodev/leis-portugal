@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:107006777:por
 title: Regulamento n.º 249/2017
 short_title: null
-summary: Regulamento do Prémio Municipal de Arquitetura Diogo Castilho
+summary: Regulamento do Prémio Municipal de Arquitetura [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,21 +110,21 @@ validation:
 
 # Regulamento n.º 249/2017
 
-Manuel Augusto Soares Machado, Presidente da Câmara Municipal de Coimbra, torna público, nos termos e para efeitos das disposições conjugadas na alínea t), do n.º 1, do artigo 35.º e artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o teor do Regulamento do Prémio Municipal de Arquitetura Diogo Castilho, aprovado pela Assembleia Municipal na sua sessão ordinária de 10 de março de 2017, sob proposta da Câmara Municipal, aprovada na reunião ordinária de 20 de fevereiro de 2017.
+Manuel Augusto Soares Machado, Presidente da Câmara Municipal de Coimbra, torna público, nos termos e para efeitos das disposições conjugadas na alínea t), do n.º 1, do artigo 35.º e artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o teor do Regulamento do Prémio Municipal de Arquitetura [nome], aprovado pela Assembleia Municipal na sua sessão ordinária de 10 de março de 2017, sob proposta da Câmara Municipal, aprovada na reunião ordinária de 20 de fevereiro de 2017.
 
 O presente Regulamento entra em vigor 15 dias após a sua publicação no Diário da República.
 
 20 de abril de 2017. - O Presidente da Câmara Municipal, Manuel Augusto Soares Machado.
 
-Regulamento do Prémio Municipal de Arquitetura Diogo de Castilho
+Regulamento do Prémio Municipal de Arquitetura [nome]
 
 Nota justificativa
 
-O Prémio Municipal de Arquitetura Diogo de Castilho foi proposto por deliberação da Câmara Municipal, em reunião de 4 de maio de 1995, e a sua criação foi aprovada pela Assembleia Municipal, em sessão de 5 maio do mesmo ano, com o objetivo de promover e incentivar a qualidade arquitetónica de novas edificações, assim como a recuperação e reabilitação de imóveis que contribuíssem significativamente para a valorização e salvaguarda do património arquitetónico de Coimbra.
+O Prémio Municipal de Arquitetura [nome] foi proposto por deliberação da Câmara Municipal, em reunião de 4 de maio de 1995, e a sua criação foi aprovada pela Assembleia Municipal, em sessão de 5 maio do mesmo ano, com o objetivo de promover e incentivar a qualidade arquitetónica de novas edificações, assim como a recuperação e reabilitação de imóveis que contribuíssem significativamente para a valorização e salvaguarda do património arquitetónico de Coimbra.
 
-O Prémio Municipal de Arquitetura Diogo de Castilho foi alterado por deliberação da Câmara Municipal, em reunião de 7 de fevereiro de 2011, e a sua modificação foi aprovada pela Assembleia Municipal, em sessão de 2 março do mesmo ano, com o objetivo de salvaguardar as atribuições do Município de Coimbra, no âmbito do ordenamento do território e da promoção da qualidade urbana e arquitetónica da cidade.
+O Prémio Municipal de Arquitetura [nome] foi alterado por deliberação da Câmara Municipal, em reunião de 7 de fevereiro de 2011, e a sua modificação foi aprovada pela Assembleia Municipal, em sessão de 2 março do mesmo ano, com o objetivo de salvaguardar as atribuições do Município de Coimbra, no âmbito do ordenamento do território e da promoção da qualidade urbana e arquitetónica da cidade.
 
-Pretendeu-se, agora, adequar e atualizar o Regulamento do Prémio Municipal de Arquitetura Diogo de Castilho em vigor face à evolução legislativa, nomeadamente, no que se refere à definição dos projetos e à qualificação exigida para a feitura dos mesmos; o regime jurídico que estabelece a qualificação profissional exigível aos técnicos responsáveis pela elaboração e subscrição de projetos, pela fiscalização de obra e pela direção de obra, aprovado pela [Lei n.º 31/2009](https://diariodarepublica.pt/dr/detalhe/lei/31-2009-491903), de 3 de julho, na sua atual redação; e substituição da terminologia quanto aos tipos de obras (edificações novas, recuperação, reabilitação) pelos termos utilizados no regime jurídico da urbanização e edificação (obras de construção, de reconstrução, de alteração e de ampliação), aprovado pelo [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, na redação vigente.
+Pretendeu-se, agora, adequar e atualizar o Regulamento do Prémio Municipal de Arquitetura [nome] em vigor face à evolução legislativa, nomeadamente, no que se refere à definição dos projetos e à qualificação exigida para a feitura dos mesmos; o regime jurídico que estabelece a qualificação profissional exigível aos técnicos responsáveis pela elaboração e subscrição de projetos, pela fiscalização de obra e pela direção de obra, aprovado pela [Lei n.º 31/2009](https://diariodarepublica.pt/dr/detalhe/lei/31-2009-491903), de 3 de julho, na sua atual redação; e substituição da terminologia quanto aos tipos de obras (edificações novas, recuperação, reabilitação) pelos termos utilizados no regime jurídico da urbanização e edificação (obras de construção, de reconstrução, de alteração e de ampliação), aprovado pelo [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, na redação vigente.
 
 Esta alteração passou, também, por uma ponderação dos interesses em presença, visando uma adequada conciliação, no que respeita, sobretudo, aos superiores interesses da gestão e valorização do património arquitetónico, no quadro do ordenamento e da qualificação territorial. Assim, com esta iniciativa continua a promover-se a qualidade arquitetónica do espaço construído, a qualidade de vida, a participação ativa da população e a superior importância e representatividade do património arquitetónico construído, domínios nos quais o Município de Coimbra tem relevantes responsabilidades, no apoio à promoção e dignificação do ambiente urbano.
 
@@ -130,11 +132,11 @@ Foi, ainda, dado cumprimento às normas do Código do Procedimento Administrativ
 
 ###### Artigo 1.º — Lei habilitante
 
-O Regulamento do Prémio Municipal de Arquitetura Diogo de Castilho é estabelecido ao abrigo do disposto nos artigos 112.º e 241.º da Constituição da República Portuguesa, no Código do Procedimento Administrativo, e nas alíneas e) e n), do n.º 2, do artigo 23.º, na alínea g), do n.º 1, do artigo 25.º, e na alínea k), do n.º 1, do artigo 33.º, todos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+O Regulamento do Prémio Municipal de Arquitetura [nome] é estabelecido ao abrigo do disposto nos artigos 112.º e 241.º da Constituição da República Portuguesa, no Código do Procedimento Administrativo, e nas alíneas e) e n), do n.º 2, do artigo 23.º, na alínea g), do n.º 1, do artigo 25.º, e na alínea k), do n.º 1, do artigo 33.º, todos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 ###### Artigo 2.º — Objeto e âmbito
 
-O Prémio Municipal de Arquitetura Diogo de Castilho destina-se a premiar obras cuja conceção e qualidade arquitetónica sejam relevantes exemplos na realidade edificada do Município, sendo relativas a:
+O Prémio Municipal de Arquitetura [nome] destina-se a premiar obras cuja conceção e qualidade arquitetónica sejam relevantes exemplos na realidade edificada do Município, sendo relativas a:
 
 a) Obras de construção, de reconstrução, de alteração e de ampliação, cujo projeto mereça destaque pelo respeito do património edificado;
 
@@ -142,7 +144,7 @@ b) Arranjos urbanísticos e de tratamento de espaços exteriores de uso público
 
 ###### Artigo 3.º — Natureza do Prémio
 
-1 - O Prémio Municipal de Arquitetura Diogo de Castilho tem natureza pecuniária.
+1 - O Prémio Municipal de Arquitetura [nome] tem natureza pecuniária.
 
 2 - O valor do Prémio é definido pela Câmara Municipal para cada edição do concurso e é atribuído aos arquitetos projetistas da obra selecionada.
 
@@ -160,11 +162,11 @@ b) Arranjos urbanísticos e de tratamento de espaços exteriores de uso público
 
 ###### Artigo 5.º — Publicidade
 
-A edição bienal para atribuição do Prémio Municipal de Arquitetura Diogo de Castilho é publicitada pelos meios mais adequados, designadamente, através da página eletrónica do Município de Coimbra.
+A edição bienal para atribuição do Prémio Municipal de Arquitetura [nome] é publicitada pelos meios mais adequados, designadamente, através da página eletrónica do Município de Coimbra.
 
 ###### Artigo 6.º — Condições de admissão
 
-1 - Podem concorrer ao Prémio Municipal de Arquitetura Diogo de Castilho, nas condições do presente Regulamento, arquitetos na qualidade de autores de projetos de arquitetura de obras de construção, de reconstrução, de alteração e de ampliação, bem como de arranjos urbanísticos e de tratamento de espaços exteriores de uso público, relativos a obras concluídas até ao ano civil anterior ao da atribuição do Prémio.
+1 - Podem concorrer ao Prémio Municipal de Arquitetura [nome], nas condições do presente Regulamento, arquitetos na qualidade de autores de projetos de arquitetura de obras de construção, de reconstrução, de alteração e de ampliação, bem como de arranjos urbanísticos e de tratamento de espaços exteriores de uso público, relativos a obras concluídas até ao ano civil anterior ao da atribuição do Prémio.
 
 2 - No âmbito do presente Regulamento e para efeitos de concurso, entende-se por obras concluídas as edificações que tenham obtido autorização de utilização, bem como os arranjos urbanísticos e de tratamento de espaços exteriores de uso público recebidos pelo Município de Coimbra até ao último dia do ano civil anterior ao da edição do Prémio.
 
@@ -198,7 +200,7 @@ h) Fotocópia da declaração semestral da Ordem dos Arquitetos atualizada, pass
 
 ###### Artigo 7.º — Condições de exclusão
 
-Para efeitos do Prémio Municipal de Arquitetura Diogo de Castilho, são motivos de exclusão:
+Para efeitos do Prémio Municipal de Arquitetura [nome], são motivos de exclusão:
 
 a) As candidaturas que não apresentem qualquer dos elementos instrutórios definidos no artigo 6.º do presente Regulamento;
 
@@ -206,7 +208,7 @@ b) As obras cujos autores dos projetos tenham qualquer relação de colaboraçã
 
 ###### Artigo 8.º — Composição e constituição do Júri
 
-1 - O Júri do Prémio Municipal de Arquitetura Diogo de Castilho é constituído por:
+1 - O Júri do Prémio Municipal de Arquitetura [nome] é constituído por:
 
 a) Presidente da Câmara Municipal de Coimbra ou Vereador com competência delegada;
 
@@ -230,7 +232,7 @@ e) Um arquiteto representante do Departamento de Arquitetura da Faculdade de Ci�
 
 ###### Artigo 9.º — Apuramento e atribuição do Prémio
 
-1 - Os processos de candidatura ao Prémio Municipal de Arquitetura Diogo de Castilho devem ser formalizados até ao último dia útil do mês de maio do ano ímpar, devendo ser entregues pessoalmente nos serviços de atendimento ao público da Câmara Municipal de Coimbra.
+1 - Os processos de candidatura ao Prémio Municipal de Arquitetura [nome] devem ser formalizados até ao último dia útil do mês de maio do ano ímpar, devendo ser entregues pessoalmente nos serviços de atendimento ao público da Câmara Municipal de Coimbra.
 
 2 - Na primeira quinzena do mês de junho do ano ímpar, o Júri procede à seleção das obras a concurso, por mérito absoluto, e à imediata exclusão das que não apresentem qualidade bastante.
 
@@ -260,7 +262,7 @@ Todas as dúvidas e omissões que surjam na aplicação ou interpretação do pr
 
 ###### Artigo 11.º — Norma revogatória
 
-1 - Com a entrada em vigor do presente Regulamento, é revogado o Regulamento do Prémio Municipal de Arquitetura Diogo Castilho, aprovado pela Assembleia Municipal, em sessão de 2 de março de 2011, por proposta da Câmara Municipal, aprovada em reunião de 7 de fevereiro do mesmo ano.
+1 - Com a entrada em vigor do presente Regulamento, é revogado o Regulamento do Prémio Municipal de Arquitetura [nome], aprovado pela Assembleia Municipal, em sessão de 2 de março de 2011, por proposta da Câmara Municipal, aprovada em reunião de 7 de fevereiro do mesmo ano.
 
 2 - São ainda revogadas todas as demais disposições regulamentares, ordens de serviço, normas e despachos internos que contrariem o disposto no presente Regulamento.
 

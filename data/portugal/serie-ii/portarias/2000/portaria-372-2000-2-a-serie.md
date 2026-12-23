@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 372/2000 (2.ª série)
 
-Portaria n.º 372/2000 (2.ª série). - Mandam o Chefe do Estado-Maior General das Forças Armadas e o Chefe do Estado-Maior da Armada exonerar a contar de 31 de Janeiro de 2000, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o 83375, 1SAR TF António Augusto Candeias da Piedade, do cargo "SE-2255 - cook (Ex E-0004)" sendo na mesma data substituído pelo 416885, 2 SAR TF, José Victor Silva Teixeira, no Quartel-General Regional Sul do Atlântico.
+Portaria n.º 372/2000 (2.ª série). - Mandam o Chefe do Estado-Maior General das Forças Armadas e o Chefe do Estado-Maior da Armada exonerar a contar de 31 de Janeiro de 2000, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o [número], 1SAR TF [nome], do cargo "SE-2255 - cook (Ex E-0004)" sendo na mesma data substituído pelo [número], 2 SAR TF, [nome], no Quartel-General Regional Sul do Atlântico.
 
 2 de Março de 2000. - O Chefe do Estado-Maior General das Forças Armadas, Gabriel Augusto do Espírito Santo, general. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

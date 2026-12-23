@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 364/2025/2
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 60, de 26 de março de 2025, o [Aviso (extrato) n.º 8103/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8103-2025-912464363), referente à consolidação de mobilidades intercategorias na carreira de encarregada operacional, retifica-se que, no sumário e no segundo parágrafo, onde se lê «Paula Cristina Ferreira Silva Carvalho Saraiva» deve ler-se «Paula Cristina Ferreira Silva Carvalho».
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 60, de 26 de março de 2025, o [Aviso (extrato) n.º 8103/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8103-2025-912464363), referente à consolidação de mobilidades intercategorias na carreira de encarregada operacional, retifica-se que, no sumário e no segundo parágrafo, onde se lê «[nome]» deve ler-se «[nome]».
 
 27 de março de 2025. - A Vereadora, Dr.ª Célia Correia.
 

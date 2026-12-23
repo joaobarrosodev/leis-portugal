@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -330,7 +332,7 @@ Esteja recenseado no concelho de Oleiros há pelo menos 3 (três) meses;
 
 Tenha idade até 27 anos inclusive;
 
-Tenham frequentado o ensino secundário no Agrupamento de Escolas Padre António de Andrade, em Oleiros, salvo se se verificar a inexistência de oferta da área pretendida entre 10.º e 12.º ano, naquela instituição;
+Tenham frequentado o ensino secundário no Agrupamento de Escolas [nome], em Oleiros, salvo se se verificar a inexistência de oferta da área pretendida entre 10.º e 12.º ano, naquela instituição;
 
 Se matricule em cursos conducentes ao grau de licenciatura, com ou sem mestrado integrado, e aos graus de mestrado e doutoramento;
 
@@ -348,7 +350,7 @@ a) Apresentação de cartão de cidadão do/a requerente e dos restantes element
 
 b) Atestado, passado pela Junta de Freguesia, que comprove a composição do agregado familiar e a sua residência própria e permanente no concelho há mais de 3 (três) meses, bem como o recenseamento no concelho de Oleiros há pelo menos 3 (três) meses;
 
-c) Declaração por parte do Agrupamento de Escolas Padre António de Andrade de que frequentou o secundário naquela instituição ou declaração a atestar da inexistência de oferta da área pretendida entre 10.º e 12.º ano, quando aplicável;
+c) Declaração por parte do Agrupamento de Escolas [nome] de que frequentou o secundário naquela instituição ou declaração a atestar da inexistência de oferta da área pretendida entre 10.º e 12.º ano, quando aplicável;
 
 d) Declaração sobre compromisso de honra sobre a veracidade dos elementos e documentos constantes da candidatura e de que não usufrui de outro tipo de apoio para o mesmo fim;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Esta equipa irá funcionar em articulação com os recursos existentes no quadro
 
 d) Coordenador de equipa:
 
-Designa-se como coordenador de equipa, o especialista de sistemas e tecnologias de informação Jorge Miguel de Sousa Ferreira, com estatuto remuneratório de direção intermédia de 2.º grau;
+Designa-se como coordenador de equipa, o especialista de sistemas e tecnologias de informação [nome], com estatuto remuneratório de direção intermédia de 2.º grau;
 
 e) Recursos humanos e financeiros:
 
@@ -160,7 +162,7 @@ Esta equipa irá funcionar em articulação com os recursos existentes no quadro
 
 d) Coordenador de equipa:
 
-Designa-se como coordenador de equipa, o especialista de sistemas e tecnologias de informação Rui Sérgio Lopes Fernandes, com estatuto remuneratório de direção intermédia de 1.º grau;
+Designa-se como coordenador de equipa, o especialista de sistemas e tecnologias de informação [nome], com estatuto remuneratório de direção intermédia de 1.º grau;
 
 e) Recursos humanos e financeiros:
 

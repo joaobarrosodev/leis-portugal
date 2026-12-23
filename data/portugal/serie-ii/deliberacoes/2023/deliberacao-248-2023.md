@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Na sequência do Procedimento Concursal para ocupação de 4 postos de trabalho na categoria de enfermeiro especialista em Enfermagem de Saúde Infantil e Pediátrica, da carreira especial de enfermagem e de enfermagem do mapa de pessoal do CHTS, aberto pelo [Aviso n.º 12753/2022](https://diariodarepublica.pt/dr/detalhe/aviso/12753-2022-185229308), publicado no Diário da República, 2.ª série, n.º 122 de 27 de junho de 2022 e Declaração de retificação n.º 623-A/2022, publicada no Diário da República, 2.ª série, n.º 133 de 12 de julho de 2022 e por Deliberação do Conselho de Administração do Centro Hospitalar Tâmega e Sousa, E. P. E., de 5 de dezembro de 2022, celebram contrato de trabalho para a categoria de enfermeiro especialista em Enfermagem de Saúde Infantil e Pediátrica, da carreira de enfermagem, do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E. P. E., os seguintes enfermeiros, na respetiva data efeito e vinculo, ficando exonerados da categoria anterior:
 
-Maria Irene de Sousa Gonçalves, Contrato de Trabalho em Funções Públicas, com efeitos a 6 de dezembro de 2022;
+[nome], Contrato de Trabalho em Funções Públicas, com efeitos a 6 de dezembro de 2022;
 
-Alexandra Patrícia Magalhães Ferreira, Contrato Individual de Trabalho, com efeitos a 6 de dezembro de 2022;
+[nome], Contrato Individual de Trabalho, com efeitos a 6 de dezembro de 2022;
 
-Daniela de Conceição Duarte Moreira, Contrato Individual de Trabalho, com efeitos a 6 de dezembro de 2022;
+[nome], Contrato Individual de Trabalho, com efeitos a 6 de dezembro de 2022;
 
-Cristiana Raquel Monteiro Marques, Contrato Individual de Trabalho, com efeitos a 6 de dezembro de 2022.
+[nome], Contrato Individual de Trabalho, com efeitos a 6 de dezembro de 2022.
 
 20 de fevereiro de 2023. - O Presidente do Conselho de Administração, Dr. Carlos Alberto Silva.
 

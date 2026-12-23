@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Nos termos do disposto no n.º 3 do artigo 95.º do Regime Jurídico das Institu
 | Unidade Orgânica \| Serviço \| Projeto ou Atividade | Responsável | Forma<br>de constituição | Valor anual<br>(euros) | Valor inicial<br>(euros) |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
-| Departamento de Ciências da Terra... | Prof. Doutor Alcides José Sousa Castilho Pereira. | Cheque | 3 000 | 1 000 |
-| Departamento de Engenharia Civil... | Prof. Doutor Nuno Eduardo da Cruz Simões. | Cheque | 5 000 | 1 000 |
-| Departamento de Engenharia Informática. | Prof. Doutor Jorge Manuel de Oliveira Henriques. | Cheque | 6 000 | 1 500 |
-| Departamento de Engenharia Mecânica | Prof. Doutor Adélio Manuel Rodrigues Gaspar. | Cheque | 5 000 | 1 500 |
-| Departamento de Engenharia Química... | Prof. Doutor Marco Paulo Seabra dos Reis. | Cheque | 5 000 | 1 000 |
-| Departamento de Física... | Prof. Doutor João Carlos Lopes Carvalho | Cheque | 2 250 | 350 |
-| Departamento de Química... | Prof. Doutor Artur José Monteiro Valente | Cheque | 3 000 | 1 000 |
+| Departamento de Ciências da Terra... | Prof. [nome]. | Cheque | 3 000 | 1 000 |
+| Departamento de Engenharia Civil... | Prof. [nome]. | Cheque | 5 000 | 1 000 |
+| Departamento de Engenharia Informática. | Prof. [nome]. | Cheque | 6 000 | 1 500 |
+| Departamento de Engenharia Mecânica | Prof. [nome]. | Cheque | 5 000 | 1 500 |
+| Departamento de Engenharia Química... | Prof. [nome]. | Cheque | 5 000 | 1 000 |
+| Departamento de Física... | Prof. [nome] | Cheque | 2 250 | 350 |
+| Departamento de Química... | Prof. [nome] | Cheque | 3 000 | 1 000 |
 | Total... |  |  | 27 000 | 7 350 |
 
 2 - Autorizar os/as responsáveis identificados/as no número anterior a realizar e pagar despesas através de fundo de maneio constituído, por conta das seguintes rubricas orçamentais:

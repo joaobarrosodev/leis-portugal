@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1270/2011
 
-Por ter saído com inexactidão o despacho n.º 9996/2011, publicado no Diário da República, 2.ª série, n.º 152, de 9 de Agosto de 2011, a p. 32888, referente à licença sabática da Prof.ª Doutora Maria Adelaide Teles de Menezes Correia Leitão, rectifica-se que onde se lê «1.º semestre do ano lectivo 2011/2012» deve ler-se «2.º semestre do ano lectivo de 2011-2012».
+Por ter saído com inexactidão o despacho n.º 9996/2011, publicado no Diário da República, 2.ª série, n.º 152, de 9 de Agosto de 2011, a p. [número], referente à licença sabática da Prof.ª [nome], rectifica-se que onde se lê «1.º semestre do ano lectivo 2011/2012» deve ler-se «2.º semestre do ano lectivo de 2011-2012».
 
 10 de Agosto de 2011. - A Secretária-Coordenadora, Dr.ª Ana Paula Carreira.
 

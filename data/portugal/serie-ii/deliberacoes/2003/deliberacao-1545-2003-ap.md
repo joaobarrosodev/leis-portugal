@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 1545/2003 - AP
 
-Deliberação n.º 1545/2003 - AP. - Por deliberação do conselho de administração do Hospital Ortopédico Sant'Iago do Outão de 19 de Setembro de 2003:
+Deliberação n.º 1545/2003 - AP. - Por deliberação do conselho de administração do Hospital Ortopédico Sant'[nome] de 19 de Setembro de 2003:
 
-Artur Fernando Lage de Miranda Lemos, chefe de serviço de anestesiologia deste Hospital, com efeitos a partir de 25 de Setembro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], chefe de serviço de anestesiologia deste Hospital, com efeitos a partir de 25 de Setembro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 7 de Outubro de 2003. - O Director, Alfredo Lacerda Cabral.

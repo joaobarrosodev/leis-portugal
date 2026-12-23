@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -303,11 +305,11 @@ A estrutura nuclear corresponde ao Departamento de Administração Geral, dirigi
 
 1 - A organização interna dos serviços municipais é composta por:
 
-A. Número Máximo de Estruturas Nucleares (1):
+[nome] (1):
 
 Departamento de Administração Geral, que compreende os serviços das áreas: financeira, recursos humanos, jurídicos, administrativos, desenvolvimento económico e social, qualidade, controlo de gestão e auditoria.
 
-B. Número Máximo de Estruturas Flexíveis (5):
+[nome] (5):
 
 A dotação máxima de Unidades Orgânicas Flexíveis é fixada em 5, correspondente à seguinte estrutura:
 
@@ -321,7 +323,7 @@ Divisão da Educação, Cultura e Desporto;
 
 Divisão Financeira e do Património.
 
-C. Número Máximo de Estruturas Flexíveis (5):
+[nome] (5):
 
 A dotação máxima de Subunidades Orgânicas é fixada em 5, correspondente à seguinte estrutura:
 
@@ -335,7 +337,7 @@ Subunidade Orgânica de Apoio Administrativo à Divisão de Obras Municipais;
 
 Subunidade Orgânica de Tesouraria.
 
-D. Número Máximo de Equipas de Projecto:
+[nome]:
 
 Nos termos do Artigo 11.º do A dotação máxima de Equipas de Projecto é fixada em (2), correspondente à seguinte estrutura:
 

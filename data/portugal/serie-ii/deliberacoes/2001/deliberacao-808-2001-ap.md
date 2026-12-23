@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Deliberação n.º 808/2001 - AP
 
-Deliberação n.º 808/2001 - AP. - Por deliberação do conselho de administração do Hospital José Joaquim Fernandes - Beja de 21 de Março de 2001:
+Deliberação n.º 808/2001 - AP. - Por deliberação do conselho de administração do Hospital José [nome] - Beja de 21 de Março de 2001:
 
-Maria Luísa Cruz Palma Caeiro Bacala, enfermeira graduada - autorizada licença sem vencimento por 90 dias, nos seguintes períodos:
+[nome], enfermeira graduada - autorizada licença sem vencimento por 90 dias, nos seguintes períodos:
 
 De 1 de Junho a 30 de Junho de 2001.
 

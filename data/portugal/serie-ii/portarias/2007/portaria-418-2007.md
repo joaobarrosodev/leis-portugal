@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2115013:por
 title: Portaria n.º 418/2007
 short_title: null
-summary: Reconhecimento da Fundação D. Bosco - Projecto Vida
+summary: Reconhecimento da Fundação [nome] - Projecto Vida
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -70,8 +72,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:69889533:por
-  label: Extinta a Fundação D. Bosco - Projeto Vida reconhecida pela presente, pelo(a) Despacho n.º 8260/2015 - Diário da
-    República n.º 146/2015, Série II de 2015-07-29
+  label: Extinta a Fundação [nome] - Projeto Vida reconhecida pela presente, pelo(a) Despacho n.º 8260/2015 - Diário da República
+    n.º 146/2015, Série II de 2015-07-29
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/8260-2015-69889533
   date: '2015-07-29'
 - type: cites
@@ -96,6 +98,6 @@ validation:
 
 Nos termos do disposto no artigo 158.º, n.º 2, do Código Civil, conjugado com o artigo 17.º do [Decreto-Lei n.º 215/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1987-421775), de 29 de Maio, e ao abrigo do despacho n.º 10 493/2005 (2.ª série), de 24 de Abril, de delegação de competências, publicado no Diário da República, 2.ª série, n.º 91, de 11 de Maio de 2005:
 
-Manda o Governo, pelo Subsecretário de Estado da Administração Interna, reconhecer a Fundação D. Bosco - Projecto Vida.
+Manda o Governo, pelo Subsecretário de Estado da Administração Interna, reconhecer a Fundação [nome] - Projecto Vida.
 
 31 de Março de 2007. - O Subsecretário de Estado da Administração Interna, Fernando António Portela Rocha de Andrade.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 658/2004 - AP. - Por deliberação de 7 de Agosto de 2003 do conselho de administração deste Hospital:
 
-Carlos Alfredo Botelho de Paulo Martins, chefe de serviço de radiologia do quadro de pessoal deste Hospital, com o horário de trinta e cinco horas semanais - autorizada a passagem ao regime de dedicação exclusiva, com o horário de quarenta e duas horas semanais, com efeitos a 15 de Setembro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], chefe de serviço de radiologia do quadro de pessoal deste Hospital, com o horário de trinta e cinco horas semanais - autorizada a passagem ao regime de dedicação exclusiva, com o horário de quarenta e duas horas semanais, com efeitos a 15 de Setembro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 2 de Março de 2004. - O Director, Serafim Machado e Sousa.

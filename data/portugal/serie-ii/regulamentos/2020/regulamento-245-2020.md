@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Regulamento de ciclo de estudos conducente ao grau de doutor em Doenças Tropica
 
 ###### Artigo 1.º — Criação
 
-A Universidade Nova de Lisboa (UNL), através da unidade orgânica Instituto de Higiene e Medicina Tropical (IHMT-NOVA), e em colaboração com a Fundação Oswaldo Cruz, Brasil (Fiocruz), através do ciclo de estudos de doutoramento em Doenças Tropicais e Saúde Global, Registado na Direção Geral do Ensino Superior com (n.º R/A - Cr 130/2014 de 08-04-2015) conferirá o grau de doutor em Doenças Tropicais e Saúde Global, doravante designado ciclo de estudos.
+A Universidade Nova de Lisboa (UNL), através da unidade orgânica Instituto de Higiene e Medicina Tropical (IHMT-NOVA), e em colaboração com a Fundação [nome], Brasil (Fiocruz), através do ciclo de estudos de doutoramento em Doenças Tropicais e Saúde Global, Registado na Direção Geral do Ensino Superior com (n.º R/A - Cr 130/2014 de 08-04-2015) conferirá o grau de doutor em Doenças Tropicais e Saúde Global, doravante designado ciclo de estudos.
 
 ###### Artigo 2.º — Programas de pós-graduação da Fiocruz colaboradores
 

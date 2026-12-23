@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ Deliberação n.º 435/2004 - AP. - Por deliberação de sessão de 13 de Fevere
 
 Auxiliar de acção médica:
 
-Ana Alexandra Vieira Torres - em 17 de Março de 2003.
+[nome] - em 17 de Março de 2003.
 
-Ana Filipa Carrilho Lopes - em 20 de Março de 2003.
+[nome] - em 20 de Março de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,15 +96,15 @@ validation:
 
 # Edital n.º 18/2005 (2.ª série) - AP
 
-Edital n.º 18/2005 (2.ª série) - AP. - Alteração ao limite de intervenção do Plano de Pormenor Castanheira/Vala do Carregado (Zona Industrial). - Maria da Luz Beja Gameiro Ferreira Rosinha, presidente da Câmara Municipal de Vila Franca de Xira:
+Edital n.º 18/2005 (2.ª série) - AP. - Alteração ao limite de intervenção do Plano de [nome]/Vala do Carregado (Zona Industrial). - Maria da Luz Beja Gameiro Ferreira Rosinha, presidente da Câmara Municipal de Vila Franca de Xira:
 
-Faz saber, em cumprimento do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações introduzidas pelo artigo 1.º da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e nos termos do n.º 2 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que a Assembleia Municipal de Vila Franca de Xira, na sua sessão extraordinária de 25 de Novembro de 2004, sob proposta da Câmara Municipal aprovada na sua reunião de 10 de Novembro de 2004, aprovou a alteração ao limite de intervenção do Plano de Pormenor Castanheira/Vala do Carregado (zona industrial).
+Faz saber, em cumprimento do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações introduzidas pelo artigo 1.º da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e nos termos do n.º 2 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que a Assembleia Municipal de Vila Franca de Xira, na sua sessão extraordinária de 25 de Novembro de 2004, sob proposta da Câmara Municipal aprovada na sua reunião de 10 de Novembro de 2004, aprovou a alteração ao limite de intervenção do Plano de [nome]/Vala do Carregado (zona industrial).
 
-Os interessados devem dirigir, por escrito, as suas sugestões, bem como a apresentação de informações sobre quaisquer questões que possam ser consideradas no âmbito do respectivo procedimento, ao vereador Ramiro Matos, Departamento de Planeamento, Gestão e Qualificação Urbana, sito na Rua de Joaquim Pedro Monteiro, 35 e 37, em Vila Franca de Xira, dentro do prazo de 30 dias, contados da data da publicação do presente edital na 2.ª série do Diário da República.
+Os interessados devem dirigir, por escrito, as suas sugestões, bem como a apresentação de informações sobre quaisquer questões que possam ser consideradas no âmbito do respectivo procedimento, ao vereador [nome], Departamento de Planeamento, Gestão e Qualificação Urbana, sito na Rua [morada] e 37, em Vila Franca de Xira, dentro do prazo de 30 dias, contados da data da publicação do presente edital na 2.ª série do Diário da República.
 
 Para constar se publica o presente edital e outros de igual teor, que vão ser afixados nos locais do costume, publicado na 2.ª série do Diário da República e num jornal de expansão nacional e regional.
 
-E eu, Maria Paula Cordeiro Ascensão, directora do Departamento de Administração Geral, o subscrevi.
+E eu, [nome], directora do Departamento de Administração Geral, o subscrevi.
 
 3 de Dezembro de 2004. - A Presidente da Câmara, Maria da Luz Beja Gameiro Ferreira Rosinha.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Portaria n.º 391/2002 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Antónia Leonor Liberal Fernandes, técnica superior principal, da carreira técnica superior, cessou, em 30 de Setembro de 1999, o exercício de funções dirigentes no cargo de vogal da Direcção Regional do Norte, do Serviço de Prevenção e Tratamento da Toxicodependência, cargo equiparado, para todos os efeitos legais, ao cargo de director de serviços, nos termos do artigo 9.º do [Decreto-Lei n.º 43/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1994-516491), de 17 de Fevereiro, com a redacção dada pelo [Decreto-Lei n.º 67/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-1995-230332), de 8 de Abril:
+Considerando que a licenciada [nome], técnica superior principal, da carreira técnica superior, cessou, em 30 de Setembro de 1999, o exercício de funções dirigentes no cargo de vogal da Direcção Regional do Norte, do Serviço de Prevenção e Tratamento da Toxicodependência, cargo equiparado, para todos os efeitos legais, ao cargo de director de serviços, nos termos do artigo 9.º do [Decreto-Lei n.º 43/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1994-516491), de 17 de Fevereiro, com a redacção dada pelo [Decreto-Lei n.º 67/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-1995-230332), de 8 de Abril:
 
 Manda o Governo, pelos Ministros da Saúde e da Reforma do Estado e da Administração Pública, o seguinte:
 

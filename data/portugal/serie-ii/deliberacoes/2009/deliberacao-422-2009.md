@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -539,7 +541,7 @@ d) Constituem excepção às alíneas anteriores os silos, depósitos de água o
 
 1 - As Áreas Industriais integradas na classe dos Solos de Urbanização Programada destinam-se exclusivamente às actividades industriais e suas funções complementares.
 
-2 - Como Solos de Urbanização Programada - Áreas Industriais Associadas, é proposta a Área Industrial de Portela de Unhais.
+2 - Como Solos de Urbanização Programada - Áreas Industriais Associadas, é proposta a Área Industrial de [nome].
 
 3 - Para a Área referida no número anterior, aplicam-se as seguintes disposições:
 
@@ -631,7 +633,7 @@ Espaços afectos à estrutura ecológica urbana
 
 ###### Artigo 22.º — Noção
 
-1 - Os Espaços Afectos à Estrutura Ecológica Urbana destinam-se a promover a melhoria das condições ambientais e paisagísticas dos aglomerados populacionais, bem como a satisfazer as necessidades da população em actividades de recreio e lazer ao ar livre, sem prejuízo da legislação relativa à RAN e REN.
+1 - Os Espaços Afectos à Estrutura Ecológica Urbana destinam-se a promover a melhoria das condições ambientais e paisagísticas dos aglomerados populacionais, bem como a satisfazer as necessidades da população em actividades de recreio e lazer ao ar livre, sem prejuízo da legislação relativa à [nome].
 
 2 - Estes espaços constituem locais privilegiados para actividades de animação e lazer da população, pelo que preferencialmente são os locais escolhidos para a instalação de mobiliário e equipamento que satisfaça aquelas necessidades.
 
@@ -1089,7 +1091,7 @@ aa) 24 - Igreja Paroquial de Janeiro de Baixo;
 
 bb) 25 - Capela de Santo Cristo em Janeiro de Baixo;
 
-cc) 26 - Capela de S. Sebastião.
+cc) 26 - [nome].
 
 4 - As intervenções a realizar nestes imóveis têm que se harmonizar com as características originais do edifício, não comprometendo a integridade deste, quer do ponto de vista estético, quer do ponto de vista volumétrico.
 
@@ -1165,7 +1167,7 @@ n) XIII - Galerias em Malhadas
 
 o) XIV - Mina na Cova da Moura
 
-p) XV - Fragmentos de Cerâmica, Ferro e Telhas em Maria Gomes
+p) XV - Fragmentos de Cerâmica, Ferro e Telhas em [nome]
 
 q) XVI - Mina em Vale Serrão
 
@@ -1189,7 +1191,7 @@ bb) XXV - Fragmentos de Cerâmica datados do bronze Final nos Penedos de Fajão
 
 cc) XXVI - Mina de Algares
 
-dd) XXVII - Fragmentos de Cerâmica no Penedo Portelo
+dd) XXVII - Fragmentos de Cerâmica no [nome]
 
 ee) XXVIII - Conjunto de Minas em Vale do Gato
 
@@ -1203,7 +1205,7 @@ ii) XXXII - Mina na Ribeira de Adurão
 
 jj) XXXIII - Fragmentos de Sílex e Cerâmica na Cova de Iria
 
-ll) XXXIV - Chã de S. Miguel
+ll) XXXIV - [nome]
 
 mm) XXXV - Mina no Seixo
 

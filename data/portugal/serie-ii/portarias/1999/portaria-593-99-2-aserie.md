@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -75,8 +77,8 @@ relationships:
 - type: amended_by
   target: pt:dre:632425:por
   label: "Mantida a zona especial de proteção do bem imóvel Casal de Santa Maria (conjunto edificado e zona envolvente), também\
-    \ denominado «Parque de Serralves» ou «Quinta do Riba de Ave» (primitiva Quinta do Conde de Vizela - Carlos Alberto Cabral),\
-    \ pelo DEC.31-G/2012.31.12.2012.PCM, DR.IS [252-2ºSupl] de 31.12.2012\02\0"
+    \ denominado «Parque de Serralves» ou «Quinta do Riba de Ave» (primitiva Quinta do Conde de Vizela - [nome]), pelo DEC.31-G/2012.31.12.2012.PCM,\
+    \ DR.IS [252-2ºSupl] de 31.12.2012\02\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto/31-g-2012-632425
   date: '2012-12-31'
 article_structure:

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,19 +168,19 @@ Outras experiências consideradas de relevância.
 
 11 - O júri terá a seguinte constituição:
 
-Presidente - José Joaquim dos Penedos de Amendoeira Martins, professor-adjunto da Escola Superior de Enfermagem de Santarém.
+Presidente - [nome], professor-adjunto da Escola Superior de Enfermagem de Santarém.
 
 Vogais efectivos:
 
-Joaquim Manuel Dias Duarte, professor-adjunto da Escola Superior de Enfermagem de Santarém.
+[nome], professor-adjunto da Escola Superior de Enfermagem de Santarém.
 
-Ilda Maques Rodrigues de Brito Gonçalves, professora-adjunta da Escola Superior de Enfermagem de Santarém.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Santarém.
 
 Vogais suplentes:
 
-José Troeira Lourenço, professor-adjunto da Escola Superior de Enfermagem de Santarém.
+[nome], professor-adjunto da Escola Superior de Enfermagem de Santarém.
 
-Maria João Pessegueiro Falcão Carvalho Lameira Esparteiro, professora-adjunta da Escola Superior de Enfermagem de Santarém.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Santarém.
 
 12 - Ao júri reserva-se a possibilidade de solicitar informações complementares, se tal considerar necessário.
 

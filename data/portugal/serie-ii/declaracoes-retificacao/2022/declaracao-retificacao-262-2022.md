@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 262/2022
 
-Por ter saído inexata a publicação no Diário da República, 2.ª série, n.º 32, de 15 de fevereiro de 2022, do Aviso n.º 3107/2022, relativamente à consolidação definitiva da mobilidade na categoria da trabalhadora da Agência Nacional para a Qualificação e o Ensino Profissional, no mapa de pessoal da Câmara Municipal de Almada, Maria Alexandrina Guimarães Dolores Águas, na carreira e categoria de técnico superior, retifica-se que onde se lê «Associação Nacional para a Qualificação e o Ensino Profissional» deve ler-se «Agência Nacional para a Qualificação e o Ensino Profissional».
+Por ter saído inexata a publicação no Diário da República, 2.ª série, n.º 32, de 15 de fevereiro de 2022, do Aviso n.º 3107/2022, relativamente à consolidação definitiva da mobilidade na categoria da trabalhadora da Agência Nacional para a Qualificação e o Ensino Profissional, no mapa de pessoal da Câmara Municipal de Almada, [nome], na carreira e categoria de técnico superior, retifica-se que onde se lê «Associação Nacional para a Qualificação e o Ensino Profissional» deve ler-se «Agência Nacional para a Qualificação e o Ensino Profissional».
 
 23 de fevereiro de 2022. - A Vereadora dos Serviços Municipais de Recursos Humanos, Higiene Urbana, Ação e Intervenção Social e Educação, Maria Teodolinda Monteiro Silveira.
 

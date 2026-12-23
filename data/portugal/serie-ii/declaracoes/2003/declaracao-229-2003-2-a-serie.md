@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,13 +101,13 @@ Assembleia Municipal de Vila Franca de Xira
 
 Acta em minuta
 
-Sessão ordinária, realizada no Centro de Convívio Álvaro Pinheiro, no Sobralinho, aos 18 dias do mês de Setembro de 2002.
+Sessão ordinária, realizada no Centro de Convívio [nome], no Sobralinho, aos 18 dias do mês de Setembro de 2002.
 
 Assunto da ordem do dia, objecto de deliberação:
 
 Ponto n.º 7 da ordem do dia - Plano de Pormenor de Povos/Castanheira - Área Industrial - Alteração em regime simplificado.
 
-Aberto o período de discussão, intervieram o vereador Ramiro Matos, Orlando Silva e António Ventura Reis.
+Aberto o período de discussão, intervieram o vereador [nome], Orlando Silva e António Ventura Reis.
 
 O ponto n.º 7 da ordem do dia foi aprovado por unanimidade pela Assembleia Municipal de Vila Franca de Xira.
 

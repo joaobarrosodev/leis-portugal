@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ f) UTP 6 - Relva, Feteiras e Candelária;
 
 g) UTP 7 - Mosteiros, Sete Cidades e Ginetes;
 
-h) UTP 8 - Pilar da Bretanha, Ajuda da Bretanha e Remédios;
+h) UTP 8 - Pilar da Bretanha, Ajuda da [nome];
 
 i) UTP 9 - Santa Bárbara, Santo António e Capelas;
 
@@ -340,7 +342,7 @@ f) UTP 6 - Relva, Feteiras e Candelária;
 
 g) UTP 7 - Mosteiros, Sete Cidades e Ginetes;
 
-h) UTP 8 - Pilar da Bretanha, Ajuda da Bretanha e Remédios;
+h) UTP 8 - Pilar da Bretanha, Ajuda da [nome];
 
 i) UTP 9 - Santa Bárbara, Santo António e Capelas;
 

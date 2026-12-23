@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,29 +90,29 @@ Por ter saído com inexactidão o aviso n.º 13561/2011, no Diário da Repúblic
 
 «6 - Composição do júri
 
-Presidente - Eduardo José de Brito Luís
+Presidente - [nome]
 
 Vogais efectivos
 
-João Luís Reis Nunes dos Santos, que substituirá o Presidente nas suas faltas e impedimentos e Carla Maria Fonseca Tomás
+[nome], que substituirá o Presidente nas suas faltas e impedimentos e [nome]
 
 Vogais suplentes
 
-José Manuel Dias Teixeira e Pedro Rosa Afonso.»
+[nome].»
 
 deve ler-se:
 
 «6 - Composição do júri:
 
-Presidente - João Luís Reis Nunes dos Santos.
+Presidente - [nome].
 
 Vogais efectivos:
 
-Carla Maria Fonseca Tomás, que substituirá o Presidente nas suas faltas e impedimentos, e Pedro Rosa Afonso.
+[nome], que substituirá o Presidente nas suas faltas e impedimentos, e [nome].
 
 Vogais suplentes:
 
-José Manuel Dias Teixeira e Maria Isabel Faina Domingues.
+[nome].
 
 1 de Julho de 2011. - O Presidente da CAP, Eduardo José de Brito Luís.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 780/2004
 
-Deliberação n.º 780/2004. - A firma IREX - Promoção e Comercialização de Produtos Farmacêuticos, Lda., titular da autorização de introdução no mercado (AIM) do medicamento Aciclovir Irex, creme, 50 mg/g, concedida em 27 de Agosto de 1990, consubstanciada na autorização com os registos n.os 9755421 e 9755405, requereu ao INFARMED a revogação dos mesmos.
+Deliberação n.º 780/2004. - A firma IREX - Promoção e Comercialização de Produtos Farmacêuticos, Lda., titular da autorização de introdução no mercado (AIM) do medicamento [nome], creme, 50 mg/g, concedida em 27 de Agosto de 1990, consubstanciada na autorização com os registos n.os [número] e [número]05, requereu ao INFARMED a revogação dos mesmos.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140 do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento supramencionado e anular os respectivos registos no INFARMED.
 

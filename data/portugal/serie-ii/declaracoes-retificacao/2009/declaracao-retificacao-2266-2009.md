@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Por ter sido publicado com inexactidão o júri do procedimento concursal do [Aviso n.º 15147/2009](https://diariodarepublica.pt/dr/detalhe/aviso/15147-2009-1664064), publicado no Diário da República n.º 166, de 27 de Agosto de 2009, assim no ponto 15. Composição do Júri:
 
-Presidente: «Onde se lê»: Sónia Cristina Titã Ribeiro, Técnica Superior na área de Recursos Naturais e Ambiente, do mapa de pessoal da Câmara Municipal de Alter do Chão. «Deverá ler-se»: Engenheiro José Lourenço Calado Motaco, Técnico Superior na área dos Recursos Naturais e Ambiente do mapa de pessoal do Município de Alter do Chão.
+Presidente: «Onde se lê»: [nome], Técnica Superior na área de Recursos Naturais e Ambiente, do mapa de pessoal da Câmara Municipal de Alter do Chão. «Deverá ler-se»: Engenheiro [nome], Técnico Superior na área dos Recursos Naturais e Ambiente do mapa de pessoal do Município de Alter do Chão.
 
-Vogais efectivos:... «Onde se lê» José Lourenço Calado Motaco, Técnico Superior na área de Recursos Naturais e Ambiente, «deverá ler-se»: Sónia Cristina Tita Ribeiro Técnica Superior, na área de Recursos Naturais e Ambiente ambos do Mapa de pessoal do Município de Alter do Chão.
+Vogais efectivos:... «Onde se lê» [nome], Técnico Superior na área de Recursos Naturais e Ambiente, «deverá ler-se»: [nome], na área de Recursos Naturais e Ambiente ambos do Mapa de pessoal do Município de Alter do Chão.
 
 28 de Agosto de 2009. - O Presidente da Câmara, Joviano Martins Vitorino.
 

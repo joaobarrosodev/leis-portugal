@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,67 +108,67 @@ Manda o Chefe do Estado-Maior da Força Aérea que os oficiais em regime de cont
 
 Tenente:
 
-ALF PSI 135598-J, Carlos Alberto Ventura Belindro - CPSIFA.
+ALF PSI [número], [nome] - CPSIFA.
 
-ALF JUR 135689 F, Catarina Inês Canhoto Valério - SJD.
+ALF JUR [número] F, [nome] - SJD.
 
-ALF JUR 135675-F, Joana Morais de Azevedo Teixeira Vieira - DJFA.
+ALF JUR [número], [nome] - DJFA.
 
-ALF RHL-OFI 135668-C, Sónia Margarida Gonçalves de Oliveira - CRFA.
+ALF RHL-OFI [número], [nome] - CRFA.
 
-ALF RHL-OFI 135669-A, Michelle Rego Pereira - CRFA.
+ALF RHL-OFI [número], [nome] - CRFA.
 
-ALF RHL-OFI 135687-K, Maria Dulce Alves Martins - CPSIFA.
+ALF RHL-OFI [número], [nome] - CPSIFA.
 
-ALF RHL-OFI 135673-K, Sílvia Patrícia Pereira Estêvão Lourenço - AFA.
+ALF RHL-OFI [número], [nome] - AFA.
 
-ALF RHL-OFI 135670-E, David Manuel Ferreira Cavaco - GCEMFA.
+ALF RHL-OFI [número], [nome] - GCEMFA.
 
-ALF RHL-OFI 135671-C, Eliana Catarina Guedes Ribeiro - GCEMFA.
+ALF RHL-OFI [número], [nome] - GCEMFA.
 
-ALF RHL-OFI 135672-A, Emílio Alexandre Monteiro Alves - CRFA.
+ALF RHL-OFI [número], [nome] - CRFA.
 
-ALF RHL-OFI 135674-H, João Pedro Branco de Almeida da Silva Alves - SDFA.
+ALF RHL-OFI [número], [nome] - SDFA.
 
-ALF RHL-OFI 135277-G, Nelma Catarina Martins Pires - DEP.
+ALF RHL-OFI [número], [nome] - DEP.
 
-ALF TOPS 135682-J, Irina Moniz da Silva - CA.
+ALF TOPS [número], [nome] - CA.
 
-ALF TOPS 135712-D, Cátia Sofia Guerra Antunes - CA.
+ALF TOPS [número], [nome] - CA.
 
-ALF TOPS 135615-B, Ana Carina Ferreirinha Mendonça - CA.
+ALF TOPS [número], [nome] - CA.
 
-ALF TOPS 135600-D, Daniel Cardoso Botelho Vinhais Pereira - CA.
+ALF TOPS [número], [nome] - CA.
 
-ALF TOPS 135681-L, Marcelo de Almeida Silveira - CA.
+ALF TOPS [número], [nome] - CA.
 
-ALF TOPS 135614-D, Tiago Ferreira Lourenço - BA 1.
+ALF TOPS [número], [nome] - BA 1.
 
-ALF TOPS 135597-L, José Eduardo Martins Felgueiras - BA 5.
+ALF TOPS [número], [nome] - BA 5.
 
-ALF TOPS 135596-B, Alexandra Paula Rodrigues - BA 11.
+ALF TOPS [número], [nome] - BA 11.
 
-ALF TOPS 135599-G, Carlos Costa Campos - CA.
+ALF TOPS [número], [nome] - CA.
 
-ALF TMMA 135591-A, Tiago João Vieira Duarte Silva - BA 11.
+ALF TMMA [número], [nome] - BA 11.
 
-ALF TMMA 135593-H, Pedro Jorge Ruas Balixa - BA 6.
+ALF TMMA [número], [nome] - BA 6.
 
-ALF TMMA 135589-K, Catarina Andreia Rodrigues Paula Aboim - BA 1.
+ALF TMMA [número], [nome] - BA 1.
 
-ALF TMMA 135592-K, Carlos Manuel Guerra Granjeiro - BA 5.
+ALF TMMA [número], [nome] - BA 5.
 
-ALF TMMEL 135620-J, Micaelo Filipe Cacheira Barata - DI.
+ALF TMMEL [número], [nome] - DI.
 
-ALF TMAEQ 135611-K, Tiago Luís de Oliveira Regala - BA 5.
+ALF TMAEQ [número], [nome] - BA 5.
 
-ALF TMAEQ 135612-H, Ricardo Jorge Silva Domingues - CT.
+ALF TMAEQ [número], [nome] - CT.
 
-ALF TMAEQ 135590-C, José Afonso Cristal Pires - CFMTFA.
+ALF TMAEQ [número], [nome] - CFMTFA.
 
-ALF TMAEQ 135588-A, Gabriel Alexandre Batista Cabrinhas - DMSA.
+ALF TMAEQ [número], [nome] - DMSA.
 
-ALF TABST 135621-G, Ana Teresa Costa Galveia - DGMFA.
+ALF TABST [número], [nome] - DGMFA.
 
 Contam a antiguidade desde 1 de dezembro de 2012.
 
@@ -174,6 +176,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-4 de dezembro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+4 de dezembro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206576134

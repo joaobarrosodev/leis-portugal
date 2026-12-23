@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Declaração n.º 115/2004 (2.ª série)
 
-Declaração n.º 115/2004 (2.ª série). - Por despacho do Ministro da Administração Interna de 31 de Março, foi punido com a pena de 15 dias de suspensão, cf. por violação da alínea a) do n.º 1 e das alíneas c) e d) do n.º 2 do artigo 11.º, do n.º 1 do artigo 12.º e da alínea a) do n.º 1 e do n.º 2 do artigo 14.º e do n.º 1 do artigo 17.º, todos do RDGNR ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), e das normas constantes do Código Deontológico do Serviço Policial, aprovado pela [Resolução do Conselho de Ministros n.º 37/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/37-2002-254790), de 28 de Fevereiro, p. e p. pelas disposições conjugadas dos artigos 20.º e 27.º, alínea c), e 30.º, alínea b), dos n.os 1 e 2 do artigo 41.º e do artigo 42.º do RDGNR, o soldado de infantaria n.º 1990969, Nélson David Mayer Alkayin Santos de Lemos, da Brigada Territorial n.º 2 da Guarda Nacional Republicana. Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento.
+Declaração n.º 115/2004 (2.ª série). - Por despacho do Ministro da Administração Interna de 31 de Março, foi punido com a pena de 15 dias de suspensão, cf. por violação da alínea a) do n.º 1 e das alíneas c) e d) do n.º 2 do artigo 11.º, do n.º 1 do artigo 12.º e da alínea a) do n.º 1 e do n.º 2 do artigo 14.º e do n.º 1 do artigo 17.º, todos do RDGNR ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), e das normas constantes do Código Deontológico do Serviço Policial, aprovado pela [Resolução do Conselho de Ministros n.º 37/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/37-2002-254790), de 28 de Fevereiro, p. e p. pelas disposições conjugadas dos artigos 20.º e 27.º, alínea c), e 30.º, alínea b), dos n.os 1 e 2 do artigo 41.º e do artigo 42.º do RDGNR, o soldado de infantaria n.º [número], [nome], da Brigada Territorial n.º 2 da Guarda Nacional Republicana. Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento.
 
 28 de Abril de 2004. - Pelo Chefe do Estado-Maior, José Manuel da Costa Pereira, coronel de infantaria/SubCEM.

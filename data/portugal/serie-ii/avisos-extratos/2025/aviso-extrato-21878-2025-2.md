@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:933766712:por
 title: Aviso (extrato) n.º 21878/2025/2
 short_title: null
-summary: Consolidação definitiva da mobilidade intercarreiras de David Filipe dos Santos Pinto.
+summary: Consolidação definitiva da mobilidade intercarreiras de [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Aviso (extrato) n.º 21878/2025/2
 
-Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da parte preambular da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por deliberação da Comissão Executiva Metropolitana, de 22 de julho de 2025, tomada sobre a Proposta n.º 109/CEML/2025, de 11 de julho e nos termos do disposto no artigo n.º 99-A da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, aditado pela [Lei n.º 42/2016](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), de 28 de dezembro, foi consolidada definitivamente a mobilidade intercarreiras do Assistente Técnico David Filipe dos Santos Pinto na carreira/categoria de Técnico Superior, na 2.ª posição remuneratória, nível 16, da tabela de remuneração única, a que corresponde a remuneração de € 1442.57, ficando vinculado com contrato de trabalho em funções públicas por tempo indeterminado, no mapa de pessoal da Área Metropolitana de Lisboa, com efeitos a 1 de setembro de 2025.
+Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da parte preambular da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por deliberação da Comissão Executiva Metropolitana, de 22 de julho de 2025, tomada sobre a Proposta n.º 109/CEML/2025, de 11 de julho e nos termos do disposto no artigo n.º 99-A da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, aditado pela [Lei n.º 42/2016](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), de 28 de dezembro, foi consolidada definitivamente a mobilidade intercarreiras do Assistente Técnico [nome] na carreira/categoria de Técnico Superior, na 2.ª posição remuneratória, nível 16, da tabela de remuneração única, a que corresponde a remuneração de € 1442.57, ficando vinculado com contrato de trabalho em funções públicas por tempo indeterminado, no mapa de pessoal da Área Metropolitana de Lisboa, com efeitos a 1 de setembro de 2025.
 
 26 de agosto de 2025. - O Primeiro-Secretário da Comissão Executiva Metropolitana de Lisboa, Carlos Humberto de Carvalho.
 

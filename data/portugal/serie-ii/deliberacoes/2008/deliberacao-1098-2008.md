@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1160010:por
 title: Deliberação n.º 1098/2008
 short_title: null
-summary: Nomeação da Dr.ª Maria Armanda Moreira Sousa Coelho para directora do bloco operatório 1
+summary: Nomeação da Dr.ª [nome] para directora do bloco operatório 1
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1098/2008
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Médio Ave, E.P.E. de 5 de Novembro de 2007, foi nomeada Directora do Bloco Operatório 1 a Dra. Maria Armanda Moreira Sousa Coelho, Chefe de Serviço Hospitalar de Anestesiologia, com efeitos a partir da data da respectiva deliberação.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Médio Ave, E.P.E. de 5 de Novembro de 2007, foi nomeada Directora do Bloco Operatório 1 a Dra. [nome], Chefe de Serviço Hospitalar de Anestesiologia, com efeitos a partir da data da respectiva deliberação.
 
 3 de Abril de 2008. - O Presidente do Conselho de Administração, José Maria Dias.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -717,8 +719,8 @@ Mais declara que lhe foi disponibilizada a informação prevista nos artigos 13.
 | Averbamento de inumação, exumação e trasladação | 5,00€ |
 | Licença de construção/reparação de sepultura/jazigo | 5,00 € |
 | Concessão de Espaços | |
-| Concessão de Terreno Sepultura Perpétua Normal | 350,00 € |
-| Concessão de Terreno Sepultura Perpétua Dupla | 750,00 € |
+| Concessão de Terreno Sepultura [nome] | 350,00 € |
+| Concessão de Terreno Sepultura [nome] | 750,00 € |
 | Serviços Funerários | |
 | Inumação (taxa municipal) | 54,08 € |
 | Exumação (taxa municipal) | 54,08 € |

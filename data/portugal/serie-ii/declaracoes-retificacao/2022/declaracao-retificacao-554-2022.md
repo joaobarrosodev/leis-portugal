@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 554/2022
 
-No [Aviso n.º 10980/2022](https://diariodarepublica.pt/dr/detalhe/aviso/10980-2022-184108511), publicado no Diário da República, 2.ª série, n.º 104, de 30 de maio, onde se lê «Designação de José Luís Nunes Catalão como chefe de equipa multidisciplinar de projeto do Gabinete de Planeamento, Auditoria Interna e Qualidade (GABPHC)» deve ler-se «Designação de José Luís Nunes Catalão como chefe de equipa multidisciplinar de projeto do Gabinete de Promoção e Divulgação do Património Histórico e Cultural (GABPHC)».
+No [Aviso n.º 10980/2022](https://diariodarepublica.pt/dr/detalhe/aviso/10980-2022-184108511), publicado no Diário da República, 2.ª série, n.º 104, de 30 de maio, onde se lê «Designação de [nome] como chefe de equipa multidisciplinar de projeto do Gabinete de Planeamento, Auditoria Interna e Qualidade (GABPHC)» deve ler-se «Designação de [nome] como chefe de equipa multidisciplinar de projeto do Gabinete de Promoção e Divulgação do Património Histórico e Cultural (GABPHC)».
 
 A Vice-Presidente da Câmara com competência delegada pelo Despacho n.º 27/2022/GAP de 15/02.
 

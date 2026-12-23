@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,33 +110,33 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-António Jorge Branco Antunes
+[nome]
 
-José Orlando Sousa Mano
+[nome]
 
-José Pedro Branquinho Branco
+[nome]
 
 Representantes dos agricultores:
 
-Alfredo Benedito de Magalhães e Menezes Ancede e Fonseca
+[nome]
 
-Fernando Azevedo
+[nome]
 
 Representante das Zonas de Caça Turísticas
 
-Francisco Javier Olazabal Rebelo Valente
+[nome]
 
 Representante das organizações não governamentais do ambiente:
 
-António Fernando Lemos Pinto
+[nome]
 
 Autarca de freguesia:
 
-Artur José André Xavier
+[nome]
 
 Representante da Direcção-Geral dos Recursos Florestais:
 
-José Abílio da Soledade Ribeiro da Silva
+[nome]
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,13 +166,13 @@ Residência na região ou disponibilidade para nela se fixar, com vista à parti
 
 14 - O júri nomeado para o presente concurso tem a seguinte constituição:
 
-Presidente - Margarida Maria Bagina Coelho, professora-adjunta da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Portalegre.
+Presidente - [nome], professora-adjunta da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Portalegre.
 
 Vogais:
 
-Maria João Alfaiate Correia Cordeiro, professora-adjunta de nomeação definitiva da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Beja.
+[nome], professora-adjunta de nomeação definitiva da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Beja.
 
-Maria João Burrica Ramos Pinheiro da Silva, professora-adjunta da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Beja.
+[nome], professora-adjunta da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Beja.
 
 15 - Nos termos do disposto no despacho conjunto n.º 373/2000, de 1 de Março, publicado no Diário da República, 2.ª série, n.º 77, de 31 de Março de 2000, faz-se constar a seguinte menção: "Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação."
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -157,7 +159,7 @@ Subsídio anual por turma/curso
 |  | Artes do Espetáculo - Luz, Som e Efeitos Cénicos... | 3 |
 |  | Instrumentista de Cordas e de Tecla... | 5 |
 |  | Instrumentista de Jazz... | 5 |
-|  | Instrumentista de Sopro e de Percussão... | 5 |
+|  | [nome]... | 5 |
 |  | Intérprete de Dança Contemporânea... | 3 |
 |  | Intérprete/Ator/Atriz... | 3 |
 |  | Técnico/a de Produção e Tecnologias da Música... | 4 |
@@ -181,7 +183,7 @@ Subsídio anual por turma/curso
 |  | Técnico/a de Cantaria Artística... | 4 |
 |  | Técnico/a de Construção de Instrumentos Musicais... | 4 |
 |  | Técnico/a de Ourivesaria... | 4 |
-|  | Técnico/a de Ourivesaria de Pratas Graúdas/Cinzelador/a... | 4 |
+|  | Técnico/a de Ourivesaria de [nome]/Cinzelador/a... | 4 |
 |  | Técnico/a de Pintura Decorativa... | 4 |
 |  | Técnico/a de Vidro Artístico... | 4 |
 | 225 - História e Arqueologia... | Assistente de Arqueólogo/a... | 2 |

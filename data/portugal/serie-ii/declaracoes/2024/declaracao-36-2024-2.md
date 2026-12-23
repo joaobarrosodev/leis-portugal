@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 36/2024/2
 
-Declara-se que fica sem efeito a inclusão de João Alexandre Monteiro Silva Antunes, assistente operacional da Universidade Nova de Lisboa, publicada no Diário da República, n.º 4, 2.ª série, de 5 de janeiro de 2024 ([Aviso n.º 255/2024](https://diariodarepublica.pt/dr/detalhe/aviso/255-2024-836147199)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], assistente operacional da Universidade Nova de Lisboa, publicada no Diário da República, n.º 4, 2.ª série, de 5 de janeiro de 2024 ([Aviso n.º 255/2024](https://diariodarepublica.pt/dr/detalhe/aviso/255-2024-836147199)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 30 de abril de 2024. - O Diretor Central, Vasco Sérgio Costa.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1741/2002 - AP. - Por deliberação do conselho de administração do Hospital do Montijo de 4 de Junho de 2002:
 
-Noélia Dorisa Vinagreiro Valério, enfermeira do nível 1 - exonerada, a seu pedido, com efeitos a 24 de Julho de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira do nível 1 - exonerada, a seu pedido, com efeitos a 24 de Julho de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Julho de 2002. - A Administradora-Delegada, Ana Maria Nunes.

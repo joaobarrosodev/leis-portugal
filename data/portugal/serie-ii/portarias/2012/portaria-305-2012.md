@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1741709:por
 title: Portaria n.º 305/2012
 short_title: null
-summary: Passagem à situação de reserva do GEN NIM 04997464, José Luís Pinto Ramalho
+summary: Passagem à situação de reserva do GEN NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 305/2012
 
-Manda o Chefe do Estado-Maior do Exército que o Gen NIM 04997464 José Luís Pinto Ramalho, transite para a:
+Manda o Chefe do Estado-Maior do Exército que o [nome] [número] [nome], transite para a:
 
 Situação de reserva
 

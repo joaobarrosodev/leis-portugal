@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 92/2000 (2.ª série)
 
-Declaração n.º 92/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Braga, declarou a utilidade pública e atribuiu carácter urgente à expropriação de uma percela de terreno com a área de 537 m2, sita na Portela, freguesia de Morreira, identificada na plana anexa, a destacar do prédio rústico pertencente a herdeiros de Joaquim de Oliveira, inscrito na matriz daquela freguesia sob o artigo 302.º e descrito no registo predial sob o n.º 14 704 no livro B-46, a fl. 76.
+Declaração n.º 92/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Braga, declarou a utilidade pública e atribuiu carácter urgente à expropriação de uma percela de terreno com a área de 537 m2, sita na Portela, freguesia de Morreira, identificada na plana anexa, a destacar do prédio rústico pertencente a herdeiros de [nome], inscrito na matriz daquela freguesia sob o artigo [número].º e descrito no registo predial sob o n.º 14 704 no livro B-46, a fl. 76.
 
 A expropriação destina-se à construção de um caminho vicinal (arruamento) entre a EN 101 e o lugar do Rio, na freguesia da Morreira.
 

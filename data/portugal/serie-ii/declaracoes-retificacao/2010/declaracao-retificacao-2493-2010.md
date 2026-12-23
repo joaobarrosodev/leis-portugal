@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2493/2010
 
-Por ter saído com incorrecção a deliberação (extracto) n.º 1761/2010, publicada no Diário da República, 2.ª série, do n.º 191, de 30 de Setembro de 2010, rectifica-se que onde se lê «Licenciada Ana Isabel Cosme Neves Lobo, Técnica Superior, no cargo de Directora do Núcleo de Gestão da Dívida da Unidade de Identificação e Qualificação» deve ler-se «Licenciada Ana Isabel Cosme Neves Lobo, técnica superior, no cargo de directora do Núcleo de Gestão da Dívida da Unidade de Contribuintes».
+Por ter saído com incorrecção a deliberação (extracto) n.º 1761/2010, publicada no Diário da República, 2.ª série, do n.º 191, de 30 de Setembro de 2010, rectifica-se que onde se lê «Licenciada [nome], Técnica Superior, no cargo de Directora do Núcleo de Gestão da Dívida da Unidade de Identificação e Qualificação» deve ler-se «Licenciada [nome], técnica superior, no cargo de directora do Núcleo de Gestão da Dívida da Unidade de Contribuintes».
 
 22 de Novembro de 2010. - Pelo Conselho Directivo, o Presidente, Edmundo Martinho.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3357309:por
 title: Portaria n.º 858/2011
 short_title: null
-summary: Passagem à situação de reforma do COR ENGEL RES-QPfe 039634-G, João António Silvares de Matos Carvalho
+summary: Passagem à situação de reforma do COR ENGEL RES-QPfe [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,12 +92,12 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de Oficiais ENGEL
 
-CORENGEL RES-QPfe039634-G João António Silvares de Matos Carvalho - MOB
+CORENGEL RES-QPfe039634-G [nome] - MOB
 
 Conta esta situação desde 15DEZ2011.
 
 Transita para o ARQC desde a mesma data.
 
-15 de Dezembro de 2011. - Por delegação do Comandante de Pessoal da Força Aérea após delegação do Chefe do Estado-Maior da Força Aérea, O Director Interino, José Alberto Fangueiro da Mata, Cor/Pilav.
+15 de Dezembro de 2011. - Por delegação do Comandante de Pessoal da Força Aérea após delegação do Chefe do Estado-Maior da Força Aérea, O Director Interino, [nome], Cor/Pilav.
 
 205491147

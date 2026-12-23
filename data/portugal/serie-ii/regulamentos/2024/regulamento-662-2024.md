@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ No âmbito da consulta pública suprarreferida, foram, ainda, consultadas as seg
 
 1 - ACRA (Associação de consumidores da Região dos Açores);
 
-2 - Núcleo empresarial das Flores e Corvo da Câmara do Comércio e Indústria da Horta;
+2 - Núcleo empresarial das Flores e [nome];
 
 3 - Associação dos Industriais de Construção Civil e Obras Públicas dos Açores;
 
@@ -198,7 +200,7 @@ O presente Regulamento de Taxas é elaborado ao abrigo do Artigo 241.º da Const
 
 O presente Regulamento é aplicável aos factos geradores da obrigação tributária ocorridos na área do Município das Lajes das Flores.
 
-###### Artigo 4.º — Aplicação do IVA e do Imposto do Selo
+###### Artigo 4.º — Aplicação do [nome]
 
 Às taxas previstas neste regulamento acresce o Imposto sobre o Valor Acrescentado (IVA) ou o Imposto do Selo à taxa legal, quando legalmente devidos, com exceção dos bilhetes de Piscina, Pavilhão e Polidesportivo cujo IVA está incluído.
 
@@ -1457,7 +1459,7 @@ Tabela Geral de Taxas
 | 80.º Autorização de substituição de forma ou objeto de caução para execução de infraestruturas urbanísticas | 45,00 € |
 | 81.º Atribuição ou alteração de número de polícia | 30,00 € |
 | 82.º Averbamentos em procedimento de licenciamento, de comunicação prévia, de legalização ou de autorização de utilização, quando não especificada em procedimento específico | 30,00 € |
-| 83.º Plantas de localização/extratos PMOT’s, cartas REN e RAN - Formato até A3, por cada | 8,00 € |
+| 83.º Plantas de localização/extratos PMOT’s, cartas [nome] - Formato até A3, por cada | 8,00 € |
 | 84.º Cópias autenticadas de peças desenhadas |  |
 | 1 - Em A4: |  |
 | a) Pela primeira | 6,00 € |

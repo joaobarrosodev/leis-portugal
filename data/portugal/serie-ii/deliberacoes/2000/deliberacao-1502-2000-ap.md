@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,15 +102,15 @@ validation:
 
 Deliberação n.º 1502/2000 - AP. - Por deliberação de 8 de Agosto de 2000 do conselho de administração, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, conjugado com o n.º 10 do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, foram nomeados provisoriamente, precedendo concurso, na categoria de auxiliar de apoio e vigilância, da carreira de serviços gerais, do quadro de pessoal do Hospital Garcia de Orta, os seguintes funcionários com efeitos a partir da publicação em Diário da República:
 
-Ana Cristina Jesus Nascimento Barreiros.
+[nome].
 
-Ana Pires Mendes Soares.
+[nome].
 
-Anabela Castro Dias Lourenço.
+[nome].
 
-José Henrique Vieira Dias da Silva.
+[nome].
 
-Victor Manuel Louro da Rocha.
+[nome].
 
 As nomeações efectuaram-se ao abrigo do artigo 41.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, e do n.º 1 dos artigos 6.º e 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Isenta de fiscalização prévia do Tribunal de Contas.)
 

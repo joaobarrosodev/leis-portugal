@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Portaria n.º 1297/2003 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos da alínea a) do n.º 3 do artigo 1.º, do artigo 2.º e do artigo 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, conjugado com o n.º 3 do artigo 27.º do [Decreto-Lei n.º 48/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1993-657443), de 26 de Fevereiro:
 
-1 - Nomear o primeiro-sargento SAS 048520-K, Paulo Guilherme Nobre Pinto, para o cargo "AGK O3A 0020 Administration Specialist" na NAEW&CF E3A componentes em Geilenkirchen, Alemanha, em substituição do sargento-ajudante SAS 037972-H, Cipriano da Silva Mendes, que fica exonerado do referido cargo pela presente portaria na data em que o militar agora nomeado assuma funções.
+1 - Nomear o primeiro-sargento SAS [número], [nome], para o cargo "AGK O3A 0020 Administration Specialist" na NAEW&CF E3A componentes em Geilenkirchen, Alemanha, em substituição do sargento-ajudante SAS [número], [nome], que fica exonerado do referido cargo pela presente portaria na data em que o militar agora nomeado assuma funções.
 
 2 - A presente portaria produz efeitos a partir de 1 de Setembro de 2003.
 

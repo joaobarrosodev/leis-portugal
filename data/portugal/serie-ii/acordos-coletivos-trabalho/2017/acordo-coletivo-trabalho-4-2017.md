@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -883,13 +885,13 @@ Pelas Associações Sindicais:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Carlos Fernando Costa Martins, na qualidade Membro da Direção Nacional e Mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de janeiro de 2014.
+[nome], na qualidade Membro da Direção Nacional e Mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de janeiro de 2014.
 
-José Manuel Salgado Félix, na qualidade de Membro da Direcção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direcção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Fernando Gonçalves Fraga, Vice-Secretário-Geral, na qualidade de Mandatário.
+[nome], Vice-Secretário-Geral, na qualidade de Mandatário.
 
 Depositado em 11 de janeiro de 2017, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 4/2017, a fl. 43 do livro n.º 2.
 

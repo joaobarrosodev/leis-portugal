@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração, de 18 de Março de 2008:
 
-Isabel Maria Coelho dos Santos Carvalho, enfermeira graduada - nomeada definitivamente precedendo concurso, enfermeira especialista em enfermagem na comunidade, do quadro de pessoal deste Hospital.
+[nome], enfermeira graduada - nomeada definitivamente precedendo concurso, enfermeira especialista em enfermagem na comunidade, do quadro de pessoal deste Hospital.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

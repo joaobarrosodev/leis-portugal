@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2169,7 +2171,7 @@ Odivelas: Um Mosteiro Cistersiense (Colecção Patrimónios) - 7,50
 
 Diálogo de Gerações (Colecção Patrimónios) - 7,50
 
-António Lino (1914-1996): Catálogo de exposição - 10,00
+[nome] (1914-1996): Catálogo de exposição - 10,00
 
 ###### Artigo 118.º — (Cedência das Instalações - Sem Equipamento Audiovisual)
 

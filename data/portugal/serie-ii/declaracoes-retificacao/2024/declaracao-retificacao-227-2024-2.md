@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ Onde se lê:
 
 "Designo, no uso das competências que me são conferidas [...]
 
-Jorge Manuel Rodrigues Candeias, para o cargo de Chefe de Divisão de Promoção do Desporto e Juventude (cargo de direção intermédia de 2.º grau);
+[nome], para o cargo de Chefe de Divisão de Promoção do Desporto e Juventude (cargo de direção intermédia de 2.º grau);
 
 [...]"
 
@@ -101,7 +103,7 @@ deve ler-se:
 
 "Designo, no uso das competências que me são conferidas [...]
 
-Jorge Miguel Rodrigues Candeias, para o cargo de Chefe de Divisão de Promoção do Desporto e Juventude (cargo de direção intermédia de 2.º grau);
+[nome], para o cargo de Chefe de Divisão de Promoção do Desporto e Juventude (cargo de direção intermédia de 2.º grau);
 
 [...]"
 
@@ -109,17 +111,7 @@ e onde se lê:
 
 "Nota Curricular
 
-Cargo: Chefe de Divisão de Promoção do Desporto e Juventude, em regime de substituição.
-
-Jorge Manuel Rodrigues Candeias, [...]"
-
-deve ler-se:
-
-"Nota Curricular
-
-Cargo: Chefe de Divisão de Promoção do Desporto e Juventude, em regime de substituição.
-
-Jorge Miguel Rodrigues Candeias, [...]".
+[…]
 
 29 de novembro de 2023. - O Presidente da Câmara Municipal, Rogério Bacalhau Coelho.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ validation:
 
 # Deliberação n.º 963/2025
 
-Ao abrigo das disposições conjugadas dos n.º 1 e n.º 3 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro de 2015, e do n.º 1 do artigo 52.º e do n.º 1 e 3 do artigo 58.º do Estatuto da Ordem dos Médicos (EOM), aprovado pela [Lei n.º 9/2024](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), de 19 de janeiro, o Conselho Nacional da Ordem dos Médicos deliberou designar de entre os respetivos membros, como Secretária a Dra. Augusta Cipriano e como Tesoureiro o Dr. Luís Cunha Miranda, e ainda proceder à delegação de competências naqueles nos seguintes termos:
+Ao abrigo das disposições conjugadas dos n.º 1 e n.º 3 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro de 2015, e do n.º 1 do artigo 52.º e do n.º 1 e 3 do artigo 58.º do Estatuto da Ordem dos Médicos (EOM), aprovado pela [Lei n.º 9/2024](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), de 19 de janeiro, o Conselho Nacional da Ordem dos Médicos deliberou designar de entre os respetivos membros, como Secretária a Dra. [nome] e como Tesoureiro o Dr. [nome], e ainda proceder à delegação de competências naqueles nos seguintes termos:
 
-1 - À Secretária, Dra. Augusta Cipriano:
+1 - À Secretária, Dra. [nome]:
 
 1.1 - O despacho dos assuntos da gestão corrente e do expediente remetidos ao Conselho Nacional, podendo assinar a correspondência com o exterior, em representação institucional da Ordem dos Médicos;
 
 1.2 - Autorizar a prática de atos correntes relativos às funções específicas do Conselho Nacional sobre as quais tenha havido orientação prévia e, também, de grupos de trabalho, comissões, serviços ou programas que funcionem na sua dependência direta.
 
-2 - Ao Tesoureiro, Dr. Luís Cunha Miranda:
+2 - Ao Tesoureiro, Dr. [nome]:
 
 2.1 - As competências para aprovação de despesas, celebração de contratos de aquisição de bens e/ou prestações de serviços até ao montante de €5.000,00 (cinco mil euros) cada, nomeadamente com vista à aquisição de viagens e transferes, marcação de hotéis e outras que se mostrem necessárias ao estrito desempenho das funções por parte dos membros e/ou colaboradores da Ordem dos Médicos que, ao abrigo das funções do Departamento Internacional, tenham de efetuar para cumprimento das obrigações deste departamento, incluindo os poderes de negociar nos termos e condições que considerar mais vantajosas as referidas aquisições, podendo assinar tudo quanto for necessário aos mencionados fins;
 

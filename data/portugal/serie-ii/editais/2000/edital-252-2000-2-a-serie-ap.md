@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 # Edital n.º 252/2000 (2.ª série) - AP
 
-Edital n.º 252/2000 (2.ª série) - AP. - Vítor Manuel Domingues Lourenço, vice-presidente da Câmara Municipal do concelho de Leiria:
+Edital n.º 252/2000 (2.ª série) - AP. - [nome], vice-presidente da Câmara Municipal do concelho de Leiria:
 
 Torna público que, em cumprimento da deliberação tomada em reunião de 22 de Março de 2000 e do artigo 118.º do Código do Procedimento Administrativo, se submete a apreciação pública, pelo prazo de 30 dias a contar da data da publicação do presente edital, o projecto de Regulamento de Cedência e Utilização da Piscina Municipal da Maceira, que se publica em anexo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,15 +113,15 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição e ao abrigo dos n.os 2 e 6 do artigo 21.º dos Estatutos do ICP-ANACOM, aprovados pelo [Decreto-Lei n.º 309/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2001-576886), de 7 de Dezembro, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o licenciado Álvaro Cordeiro Dâmaso do cargo de presidente do conselho de administração do ICP - Autoridade Nacional de Comunicações (ICP-ANACOM), para o qual havia sido nomeado pela resolução n.º 61/2002 (2.ª série), de 24 de Julho.
+1 - Exonerar, a seu pedido, o licenciado [nome] do cargo de presidente do conselho de administração do ICP - Autoridade Nacional de Comunicações (ICP-ANACOM), para o qual havia sido nomeado pela resolução n.º 61/2002 (2.ª série), de 24 de Julho.
 
-2 - Exonerar o Prof. Doutor Pedro Duarte Neves do cargo de vogal do conselho de administração do ICP - Autoridade Nacional de Comunicações (ICP-ANACOM), para o qual havia sido nomeado pela resolução n.º 88/2004 (2.ª série), de 18 de Agosto.
+2 - Exonerar o Prof. [nome] do cargo de vogal do conselho de administração do ICP - Autoridade Nacional de Comunicações (ICP-ANACOM), para o qual havia sido nomeado pela resolução n.º 88/2004 (2.ª série), de 18 de Agosto.
 
-3 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, o Prof. Doutor Pedro Duarte Neves para o cargo de presidente do conselho de administração do ICP - Autoridade Nacional de Comunicações (ICP-ANACOM).
+3 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, o Prof. [nome] para o cargo de presidente do conselho de administração do ICP - Autoridade Nacional de Comunicações (ICP-ANACOM).
 
-4 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, a Dr.ª Maria Teresa Rodrigues Xavier Pintado Maury para o cargo de vogal do conselho de administração do ICP - Autoridade Nacional de Comunicações (ICP-ANACOM).
+4 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, a Dr.ª [nome] para o cargo de vogal do conselho de administração do ICP - Autoridade Nacional de Comunicações (ICP-ANACOM).
 
-5 - Determinar que, ao abrigo do disposto no artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, o Prof. Doutor Pedro Duarte Neves é requisitado ao Banco de Portugal.
+5 - Determinar que, ao abrigo do disposto no artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, o Prof. [nome] é requisitado ao Banco de Portugal.
 
 6 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação.
 

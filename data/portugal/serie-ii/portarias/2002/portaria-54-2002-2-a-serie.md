@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Portaria n.º 54/2002 (2.ª série). - Por portaria de 10 de Dezembro de 2001 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de major e reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugado com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro, o:
 
-CAP CAV (REF) 31430357, Alfredo Manuel Coelho e Campos Ghira.
+CAP CAV (REF) [número], [nome].
 
 Com a aplicação da citada lei compete-lhe a correcção da antiguidade conforme se indica:
 
@@ -109,7 +111,7 @@ Capitão, com a antiguidade de 1 de Julho de 1964;
 
 Major, com a antiguidade de 1 de Janeiro de 1974.
 
-Fica intercalado na escala de antiguidade da sua arma à esquerda do então major de cavalaria 50457611, Rúben de Almeida Mendes Domingues, e à direita do major de cavalaria 51033211, Carlos José de Campos Andrade.
+Fica intercalado na escala de antiguidade da sua arma à esquerda do então major de cavalaria [número], [nome], e à direita do major de cavalaria [número], [nome].
 
 Considerando a antiguidade no posto de major (1 de Janeiro de 1974), a data desde quando foi desligado da efectividade do serviço pela passagem à situação de reserva (18 de Novembro de 1980) e a data desde quando transitou para a situação de reforma (1 de Janeiro de 1991), tem direito à remuneração pelo seu posto no 2.º escalão, índice 335, nos termos da alínea a) do n.º 2 do artigo 2.º do [Decreto-Lei n.º 408/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1990-543708), de 31 de Dezembro.
 

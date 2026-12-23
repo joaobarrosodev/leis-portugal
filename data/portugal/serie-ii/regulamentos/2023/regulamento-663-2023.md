@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:214252886:por
 title: Regulamento n.º 663/2023
 short_title: null
-summary: Aprovação do regulamento de funcionamento da Academia Sénior de Parreira e Chouto da União das Freguesias de Parreira
-  e Chouto
+summary: Aprovação do regulamento de funcionamento da Academia Sénior de [nome] da União das Freguesias de Parreira e Chouto
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +99,7 @@ validation:
 
 Introdução
 
-Tem como objetivo a criação e dinamização da Academia Sénior de Parreira e Chouto da União das Freguesias de Parreira e Chouto organizar regularmente atividades culturais, recreativas e de convívio, para maiores de 50 anos;
+Tem como objetivo a criação e dinamização da Academia Sénior de [nome] da União das Freguesias de Parreira e Chouto organizar regularmente atividades culturais, recreativas e de convívio, para maiores de 50 anos;
 
 Pretendemos assim oferecer condições para que o envelhecimento ativo e saudável seja uma realidade acessível a todos os residentes da freguesia. O combate ao isolamento e exclusão social dos mais velhos é uma das nossas principais preocupações e pretendemos proporcionar aos seniores condições de bem-estar social e psicológico.
 
@@ -106,13 +107,13 @@ Pretendemos assim oferecer condições para que o envelhecimento ativo e saudáv
 
 Pertença
 
-A Academia Sénior de Parreira e Chouto está agregada à União das Freguesias de Parreira e Chouto, com sede em Rua do Bairro Novo n.º 28 e com o n.º de identificação fiscal 510838600.
+A Academia Sénior de [nome] está agregada à União das Freguesias de Parreira e Chouto, com sede em Rua do Bairro Novo n.º 28 e com o n.º de identificação fiscal 510838600.
 
 ### Capítulo II — 2.º
 
 Divisa
 
-A Academia Sénior de Parreira e Chouto adota como as cor(es) o(s) verde, azul, Amarelo, castanho e como logótipo o sinal gráfico em baixo representado
+A Academia Sénior de [nome] adota como as cor(es) o(s) verde, azul, Amarelo, castanho e como logótipo o sinal gráfico em baixo representado
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/06/112000000/0036300366.pdf)
 
@@ -120,7 +121,7 @@ A Academia Sénior de Parreira e Chouto adota como as cor(es) o(s) verde, azul, 
 
 Objetivos
 
-A Academia Sénior de Parreira e Chouto tem como principais objetivos:
+A Academia Sénior de [nome] tem como principais objetivos:
 
 a) Oferecer aos alunos, um espaço de vida socialmente organizado e adaptado às suas idades, para que possam viver de acordo com a sua personalidade e a sua relação social;
 
@@ -140,11 +141,11 @@ g) Desenvolver ações de formação social, pessoal e profissional para toda a 
 
 Organização e Recursos Humanos
 
-1 - A Direção da União das Freguesias de Parreira e Chouto é o órgão político da Academia Sénior de Parreira e Chouto, e deve nomear um Coordenador ou responsável pela atividade da Academia Sénior.
+1 - A Direção da União das Freguesias de Parreira e Chouto é o órgão político da Academia Sénior de [nome], e deve nomear um Coordenador ou responsável pela atividade da Academia Sénior.
 
-2 - Compete ao Coordenador ou responsável desenvolver as atividades regulares da Academia Sénior de Parreira e Chouto, promover novos serviços; representar a Academia Sénior e manter o bom relacionamento entre todos.
+2 - Compete ao Coordenador ou responsável desenvolver as atividades regulares da Academia Sénior de [nome], promover novos serviços; representar a Academia Sénior e manter o bom relacionamento entre todos.
 
-3 - A Academia Sénior de Parreira e Chouto conta com a participação de professores e colaboradores voluntários ao abrigo da [Lei n.º 71/98](https://diariodarepublica.pt/dr/detalhe/lei/71-1998-223016) de 3 de novembro sobre o voluntariado.
+3 - A Academia Sénior de [nome] conta com a participação de professores e colaboradores voluntários ao abrigo da [Lei n.º 71/98](https://diariodarepublica.pt/dr/detalhe/lei/71-1998-223016) de 3 de novembro sobre o voluntariado.
 
 4 - A Academia Sénior conta também com o apoio logístico e administrativo da União das Freguesias de Parreira e Chouto.
 
@@ -152,9 +153,9 @@ Organização e Recursos Humanos
 
 Instalações
 
-1 - A Academia Sénior de Parreira e Chouto tem a sua sede na Rua do Bairro Novo, n.º 28, 2140-519 Parreira.
+1 - A Academia Sénior de [nome] tem a sua sede na Rua do Bairro Novo, n.º 28, 2140-519 Parreira.
 
-2 - A Academia Sénior de Parreira e Chouto utiliza nas suas atividades as seguintes instalações:
+2 - A Academia Sénior de [nome] utiliza nas suas atividades as seguintes instalações:
 
 3 - Edifício da sede da junta de freguesia, delegação da junta de freguesia, salão de convívio da Parreira e salão de convívio do Chouto.
 
@@ -166,7 +167,7 @@ Instalações
 
 Capacidade de admissão:
 
-A Academia Sénior de Parreira e Chouto admite, pelo menos 30 alunos de ambos os sexos.
+A Academia Sénior de [nome] admite, pelo menos 30 alunos de ambos os sexos.
 
 7.º
 
@@ -186,7 +187,7 @@ Condições de admissão:
 
 Serviços prestados:
 
-A Academia Sénior de Parreira e Chouto organiza os seguintes serviços de animação sociocultural:
+A Academia Sénior de [nome] organiza os seguintes serviços de animação sociocultural:
 
 a) Aulas teóricas e práticas de diversas disciplinas;
 
@@ -204,11 +205,11 @@ f) As atividades socioculturais que os alunos desejarem.
 
 Horários
 
-1 - As aulas de Academia Sénior de Parreira e Chouto funcionam de segunda a sexta-feira das 9.30h às 18.00h com interrupção para almoço entre as 12.30h-14.00h;
+1 - As aulas de Academia Sénior de [nome] funcionam de segunda a sexta-feira das 9.30h às 18.00h com interrupção para almoço entre as 12.30h-14.00h;
 
 2 - As restantes atividades podem funcionar durante toda a semana, em horários a combinar com os alunos;
 
-3 - A Academia Sénior de Parreira e Chouto funciona durante todo o ano, sendo as aulas interrompidas no Natal, no Carnaval, na Páscoa e nos meses de agosto e setembro;
+3 - A Academia Sénior de [nome] funciona durante todo o ano, sendo as aulas interrompidas no Natal, no Carnaval, na Páscoa e nos meses de agosto e setembro;
 
 4 - O período letivo de cada ano civil inicia-se em outubro e termina em julho.
 
@@ -216,7 +217,7 @@ Horários
 
 Mensalidade (Comparticipação do utente)
 
-1 - A mensalidade da Academia Sénior de Parreira e Chouto será deliberada pela junta de freguesia;
+1 - A mensalidade da Academia Sénior de [nome] será deliberada pela junta de freguesia;
 
 2 - No início de cada ano o aluno pagará o valor do seguro de acidentes escolar.
 
@@ -232,7 +233,7 @@ Mensalidade (Comparticipação do utente)
 
 Receitas
 
-São receitas da Academia Sénior de Parreira e Chouto:
+São receitas da Academia Sénior de [nome]:
 
 a) As mensalidades dos alunos;
 
@@ -254,7 +255,7 @@ a) Manter um bom relacionamento com os outros alunos, professores, funcionários
 
 b) Pagar atempadamente as mensalidades e o seguro escolar.
 
-c) Participar ativamente nas atividades da Academia Sénior de Parreira e Chouto que lhe agradem.
+c) Participar ativamente nas atividades da Academia Sénior de [nome] que lhe agradem.
 
 d) Cumprir o regulamento, os valores e ideário da instituição.
 
@@ -268,7 +269,7 @@ a) Direito a conhecer o regulamento da Academia Sénior.
 
 b) Receber um recibo dos valores entregues.
 
-c) Direito a participar e abandonar a Academia Sénior de Parreira e Chouto por vontade própria.
+c) Direito a participar e abandonar a Academia Sénior de [nome] por vontade própria.
 
 d) Direito a participar ativamente nas atividades da Academia Sénior.
 
@@ -278,7 +279,7 @@ f) Direito a reclamar ou indicar sugestões sobre os serviços prestados.
 
 14.º
 
-Deveres da Academia Sénior de Parreira e Chouto
+Deveres da Academia Sénior de [nome]
 
 1 - São deveres da Academia Sénior:
 
@@ -298,7 +299,7 @@ f) Criar um meio de identificação dos alunos.
 
 Omissões
 
-Todas as questões que surjam durante a frequência do utente na Academia Sénior de Parreira e Chouto serão resolvidas de acordo com a legislação e com o executivo da União das Freguesias de Parreira e Chouto.
+Todas as questões que surjam durante a frequência do utente na Academia Sénior de [nome] serão resolvidas de acordo com a legislação e com o executivo da União das Freguesias de Parreira e Chouto.
 
 16.º
 

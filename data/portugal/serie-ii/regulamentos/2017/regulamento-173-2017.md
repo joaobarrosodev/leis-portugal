@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:106833355:por
 title: Regulamento n.º 173/2017
 short_title: null
-summary: Regulamento do Mercado Municipal Polivalente Osmaro Ferreira de Tábua
+summary: Regulamento do Mercado Municipal Polivalente [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,21 +134,21 @@ validation:
 
 # Regulamento n.º 173/2017
 
-Mário de Almeida Loureiro, Presidente da Câmara Municipal de Tábua, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º, do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, torna público, para os devidos efeitos, que a Assembleia Municipal de Tábua na sua Sessão Ordinária de 27 de fevereiro de 2017, no uso da competência atribuída pelo disposto na alínea g) do n.º 1 do artigo 25.º, ex vi alínea ccc) do n.º 1 do artigo 33.º, ambos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua versão atual, aprovou o Regulamento do Mercado Municipal Polivalente Osmaro Ferreira de Tábua, sob proposta da Câmara Municipal de Tábua aprovada na Reunião Ordinária de 09 de fevereiro de 2017, em conformidade com o disposto no n.º 1 do artigo 70.º do Anexo ao [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), de 16 de janeiro, e no uso da competência que lhe confere o artigo 33.º, n.º 1, alínea k) do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+Mário de Almeida Loureiro, Presidente da Câmara Municipal de Tábua, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º, do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, torna público, para os devidos efeitos, que a Assembleia Municipal de Tábua na sua Sessão Ordinária de 27 de fevereiro de 2017, no uso da competência atribuída pelo disposto na alínea g) do n.º 1 do artigo 25.º, ex vi alínea ccc) do n.º 1 do artigo 33.º, ambos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua versão atual, aprovou o Regulamento do Mercado Municipal Polivalente [nome], sob proposta da Câmara Municipal de Tábua aprovada na Reunião Ordinária de 09 de fevereiro de 2017, em conformidade com o disposto no n.º 1 do artigo 70.º do Anexo ao [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), de 16 de janeiro, e no uso da competência que lhe confere o artigo 33.º, n.º 1, alínea k) do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
-Mais torna público que o projeto de Regulamento do Mercado Municipal Polivalente Osmaro Ferreira de Tábua, foi objeto de consulta pública pelo período de 30 dias úteis, de acordo com o plasmado nos artigos 99.º, 100.º e 101.º, do Código do Procedimento Administrativo, aprovado em Anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
+Mais torna público que o projeto de Regulamento do Mercado Municipal Polivalente [nome], foi objeto de consulta pública pelo período de 30 dias úteis, de acordo com o plasmado nos artigos 99.º, 100.º e 101.º, do Código do Procedimento Administrativo, aprovado em Anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
 
 Para constar publica-se o presente, que vai ser afixado no edifício dos Paços do Concelho e nos lugares públicos do costume, no Diário da República 2.ª série e na página eletrónica www.cm-tabua.pt.
 
-Regulamento do Mercado Municipal Polivalente Osmaro Ferreira de Tábua
+Regulamento do Mercado Municipal Polivalente [nome]
 
 Preâmbulo
 
-O Código Regulamentar de Tábua, que disciplina atualmente a ocupação, organização e funcionamento do Mercado Municipal Polivalente Osmaro Ferreira de Tábua, encontra-se desajustado da atual realidade social e económica, face à alteração operada pela entrada em vigor do [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), de 16 de janeiro - Regime Jurídico de Acesso e Exercício de Atividades de Comércio, Serviços e Restauração (RJACSR), pelo que se procedeu à integral revisão das normas que regulavam o Mercado Municipal Polivalente Osmaro Ferreira de Tábua.
+O Código Regulamentar de Tábua, que disciplina atualmente a ocupação, organização e funcionamento do Mercado Municipal Polivalente [nome], encontra-se desajustado da atual realidade social e económica, face à alteração operada pela entrada em vigor do [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), de 16 de janeiro - Regime Jurídico de Acesso e Exercício de Atividades de Comércio, Serviços e Restauração (RJACSR), pelo que se procedeu à integral revisão das normas que regulavam o Mercado Municipal Polivalente [nome].
 
 No âmbito das atribuições cometidas aos Municípios no domínio do equipamento rural e urbano, e existindo a necessidade de introduzir novas regras disciplinadoras de organização, funcionamento, limpeza e segurança interior, justifica-se que o Município de Tábua disponha deste Regulamento Municipal, instrumento que permita aos ocupantes e utilizadores do Mercado Municipal um melhor desempenho da sua atividade, com a consequente melhoria da sua prestação, onde a defesa do consumidor e a proteção do ambiente, nomeadamente a relativa a aspetos higieno-sanitários constituem aspetos privilegiados, apresentando a metodologia e análise de perigos e pontos críticos de controlo - HACCP, e estabelecendo com rigor os princípios que são aplicáveis em todas as fases de produção de alimentos, incluindo, a industrialização e manipulação dos alimentos, bem como os serviços de distribuição e manuseamento, e a utilização do alimento pelo consumidor.
 
-Assim, com o presente Regulamento procura-se disciplinar o funcionamento do Mercado Municipal Polivalente Osmaro Ferreira de Tábua, e definir o regime de atribuição dos locais de venda. No que se refere às penalidades, tornou-se imperioso atualizar as coimas e demais sanções, adaptando-as ao regime jurídico e contraordenacional em vigor, por forma a criar uma maior justiça equitativa.
+Assim, com o presente Regulamento procura-se disciplinar o funcionamento do Mercado Municipal Polivalente [nome], e definir o regime de atribuição dos locais de venda. No que se refere às penalidades, tornou-se imperioso atualizar as coimas e demais sanções, adaptando-as ao regime jurídico e contraordenacional em vigor, por forma a criar uma maior justiça equitativa.
 
 Em articulação com o RJACSR, este Regulamento constitui um instrumento facilitador do enquadramento legal do acesso e exercício de determinadas atividades económicas, oferecendo uma maior segurança jurídica aos operadores económicos e potenciar um ambiente mais favorável ao acesso e exercício das atividades em causa.
 
@@ -164,7 +166,7 @@ O presente Regulamento é elaborado ao abrigo do disposto no artigo 241.º, da C
 
 ###### Artigo 2.º — Objeto
 
-1 - O presente Regulamento define o regime de organização, funcionamento, disciplina, limpeza e segurança interior dos locais de venda do Mercado Municipal Polivalente Osmaro Ferreira de Tábua (doravante designado por Mercado Municipal).
+1 - O presente Regulamento define o regime de organização, funcionamento, disciplina, limpeza e segurança interior dos locais de venda do Mercado Municipal Polivalente [nome] (doravante designado por Mercado Municipal).
 
 2 - Este Regulamento não isenta os titulares dos locais de venda do Mercado do cumprimento de todas as normas legais de natureza nacional ou comunitária que sejam aplicáveis ao exercício da sua atividade comercial.
 
@@ -624,7 +626,7 @@ j) Zelar pela manutenção e limpeza do espaço cedido, removendo todos os resí
 
 k) Não ter comportamentos lesivos que ponham em causa os direitos e legítimos interesses dos consumidores;
 
-l) Cumprir as demais obrigações fixadas no regulamento do Mercado Municipal Polivalente Osmaro Ferreira de Tábua.
+l) Cumprir as demais obrigações fixadas no regulamento do Mercado Municipal Polivalente [nome].
 
 ###### Artigo 36.º — Proibições
 
@@ -722,7 +724,7 @@ q) Zelar pela higiene e limpeza diária das instalações do Mercado;
 
 r) Cumprir e fazer cumprir o determinado no presente Regulamento e demais legislação aplicável;
 
-s) Exercer as demais competências previstas no Regulamento do Mercado Municipal Polivalente Osmaro Ferreira de Tábua.
+s) Exercer as demais competências previstas no Regulamento do Mercado Municipal Polivalente [nome].
 
 ### CAPÍTULO IX — Inspeção sanitária
 

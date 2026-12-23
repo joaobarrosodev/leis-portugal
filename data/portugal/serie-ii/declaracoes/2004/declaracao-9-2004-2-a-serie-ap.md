@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +89,8 @@ validation:
 
 # Declaração n.º 9/2004 (2.ª série) - AP
 
-Declaração n.º 9/2004 (2.ª série) - AP. - Por despacho de 28 de Novembro de 2003 do conselho executivo da Escola Secundária c/3.º Ciclo de Henriques Nogueira:
+Declaração n.º 9/2004 (2.ª série) - AP. - Por despacho de 28 de Novembro de 2003 do conselho executivo da Escola Secundária c/3.º Ciclo de [nome]:
 
-Maria Clotilde do Nascimento Pereira Mendes, auxiliar de acção educativa, designada encarregada do pessoal auxiliar de apoio, em regime de substituição, nos termos do artigo 40.º do [Decreto-Lei n.º 515/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/515-1999-643091) de 24 de Novembro, com efeitos a 1 de Abril de 2003.
+[nome], auxiliar de acção educativa, designada encarregada do pessoal auxiliar de apoio, em regime de substituição, nos termos do artigo 40.º do [Decreto-Lei n.º 515/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/515-1999-643091) de 24 de Novembro, com efeitos a 1 de Abril de 2003.
 
 4 de Fevereiro de 2004. - A Presidente do Conselho Executivo, Maria da Conceição Monteiro Milheiro de Vilhena.

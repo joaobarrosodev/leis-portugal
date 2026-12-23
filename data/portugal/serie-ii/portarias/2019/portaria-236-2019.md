@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:122056793:por
 title: Portaria n.º 236/2019
 short_title: null
-summary: Classifica como monumento de interesse público a Cervejaria Solmar, incluindo o património móvel integrado, sita
-  na Rua das Portas de Santo Antão, 106 a 108 A, Lisboa, freguesia de Arroios, concelho e distrito de Lisboa
+summary: Classifica como monumento de interesse público a [nome], incluindo o património móvel integrado, sita na Rua das
+  Portas de Santo Antão, 106 a 108 A, Lisboa, freguesia de Arroios, concelho e distrito de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,15 +97,15 @@ validation:
 
 # Portaria n.º 236/2019
 
-Propriedade dos irmãos galegos António e Manuel Paramés, a Cervejaria Solmar foi inaugurada em 1956, no piso térreo do antigo Palácio Povolide situado na Rua das Portas de Santo Antão - um importante eixo de entrada e saída na cidade; rua próspera com séculos de história onde se construíram importantes edifícios religiosos e civis, nomeadamente, conventos, igrejas, casas nobres, lojas, cafés, restaurantes, teatros, cinemas e clubes noturnos.
+Propriedade dos irmãos galegos [nome], a [nome] foi inaugurada em 1956, no piso térreo do antigo Palácio Povolide situado na Rua das Portas de Santo Antão - um importante eixo de entrada e saída na cidade; rua próspera com séculos de história onde se construíram importantes edifícios religiosos e civis, nomeadamente, conventos, igrejas, casas nobres, lojas, cafés, restaurantes, teatros, cinemas e clubes noturnos.
 
-A pedido dos proprietários, tendo em vista a criação de um espaço moderno, sofisticado e elegante, o projeto de arquitetura, encomendado em 1954 aos arquitetos Luís Bevilacqua, Francisco Botelho e Luís Curado, fez surgir um interior orgânico, dinâmico nas formas e policromo, onde se articulam o espaço da cervejaria e do restaurante - este disposto em dois pisos - com o do café e da tabacaria, que se sucedem a um pequeno espaço de esplanada escondido por trás da fachada principal do edifício.
+A pedido dos proprietários, tendo em vista a criação de um espaço moderno, sofisticado e elegante, o projeto de arquitetura, encomendado em 1954 aos arquitetos [nome], [nome], fez surgir um interior orgânico, dinâmico nas formas e policromo, onde se articulam o espaço da cervejaria e do restaurante - este disposto em dois pisos - com o do café e da tabacaria, que se sucedem a um pequeno espaço de esplanada escondido por trás da fachada principal do edifício.
 
-Conjugando materiais diversificados de qualidade, com inspiração na temática marinha sublimemente enfatizada pelo enorme painel de azulejos, da autoria de Pedro Jorge Pinto, que recria o fundo do mar num cenário quase cinematográfico, o ambiente interior do estabelecimento ajusta-se na perfeição à marisqueira de renome que os seus proprietários quiseram e conseguiram promover. Incontornável é também a referência ao elaborado plano de cores dos elementos arquitetónicos, ao desenho da iluminação interior concebido pela Philips e ao depurado mobiliário concebido por José Espinho, designer da fábrica Olaio.
+Conjugando materiais diversificados de qualidade, com inspiração na temática marinha sublimemente enfatizada pelo enorme painel de azulejos, da autoria de [nome], que recria o fundo do mar num cenário quase cinematográfico, o ambiente interior do estabelecimento ajusta-se na perfeição à marisqueira de renome que os seus proprietários quiseram e conseguiram promover. Incontornável é também a referência ao elaborado plano de cores dos elementos arquitetónicos, ao desenho da iluminação interior concebido pela Philips e ao depurado mobiliário concebido por [nome], designer da fábrica Olaio.
 
-O conjunto descrito, característico da época em que o estabelecimento foi fundado, confere à Cervejaria Solmar uma distinção singular no panorama da arquitetura e do design português, em estreita relação com a memória coletiva de vivência recreativa que está associada ao local onde surgiu.
+O conjunto descrito, característico da época em que o estabelecimento foi fundado, confere à [nome] uma distinção singular no panorama da arquitetura e do design português, em estreita relação com a memória coletiva de vivência recreativa que está associada ao local onde surgiu.
 
-A classificação da Cervejaria Solmar, incluindo o património móvel integrado, sita na Rua das Portas de Santo Antão, 106 a 108 A, Lisboa, freguesia de Arroios, concelho e distrito de Lisboa, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem; ao génio do respetivo criador; ao interesse do bem como testemunho notável de vivências históricas, complementado pelos valores da memória coletiva, antiguidade e originalidade; ao valor estético, técnico e material intrínseco do bem; à conceção arquitetónica, artística e singularidade do bem; à sua importância do ponto de vista da investigação histórica; e às circunstâncias suscetíveis de acarretarem diminuição ou perda de perenidade ou da integridade do bem.
+A classificação da [nome], incluindo o património móvel integrado, sita na Rua das Portas de Santo Antão, 106 a 108 A, Lisboa, freguesia de Arroios, concelho e distrito de Lisboa, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem; ao génio do respetivo criador; ao interesse do bem como testemunho notável de vivências históricas, complementado pelos valores da memória coletiva, antiguidade e originalidade; ao valor estético, técnico e material intrínseco do bem; à conceção arquitetónica, artística e singularidade do bem; à sua importância do ponto de vista da investigação histórica; e às circunstâncias suscetíveis de acarretarem diminuição ou perda de perenidade ou da integridade do bem.
 
 Foram cumpridos os procedimentos de audição dos interessados, previstos no artigo 27.º da referida Lei e no artigo 25.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, de acordo com o disposto no Código do Procedimento Administrativo.
 
@@ -113,7 +115,7 @@ Ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo único — Classificação
 
-É classificada como monumento de interesse público a Cervejaria Solmar, incluindo o património móvel integrado, sita na Rua das Portas de Santo Antão, 106 a 108 A, Lisboa, freguesia de Arroios, concelho e distrito de Lisboa, conforme planta constante do anexo à portaria, da qual faz parte integrante.
+É classificada como monumento de interesse público a [nome], incluindo o património móvel integrado, sita na Rua das Portas de Santo Antão, 106 a 108 A, Lisboa, freguesia de Arroios, concelho e distrito de Lisboa, conforme planta constante do anexo à portaria, da qual faz parte integrante.
 
 29 de março de 2019. - A Secretária de Estado da Cultura, Ângela Carvalho Ferreira.
 

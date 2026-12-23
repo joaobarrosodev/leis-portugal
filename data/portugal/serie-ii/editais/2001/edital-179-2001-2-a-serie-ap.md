@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,13 +196,13 @@ Presidente do conselho directivo da Escola Secundária de Estarreja;
 
 Presidente do conselho directivo da Escola E. B. 2,3 Professor Dr. Egas Moniz, Avanca;
 
-Presidente do conselho directivo da Escola E. B. 2,3 Padre Donaciano Abreu Freire, Estarreja;
+Presidente do conselho directivo da Escola E. B. 2,3 [nome], Estarreja;
 
 Presidente do conselho directivo da Escola E. B. 1,2,3 de Pardilhó;
 
 Delegado de saúde do concelho de Estarreja;
 
-Dr. António Amador Silva Esteves.
+Dr. [nome].
 
 2 - Poderá ainda fazer parte do Conselho Municipal de Segurança um conjunto de cidadãos de reconhecida idoneidade a designar pela Assembleia Municipal até ao número de cinco elementos.
 

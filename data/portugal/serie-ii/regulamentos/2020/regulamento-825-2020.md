@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:144152848:por
 title: Regulamento n.º 825/2020
 short_title: null
-summary: Regulamento do Museu de Arte Contemporânea de Elvas - Coleção António Cachola
+summary: Regulamento do Museu de Arte Contemporânea de Elvas - Coleção [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,23 +92,23 @@ validation:
 
 # Regulamento n.º 825/2020
 
-Dr. Carlos Alexandre Henriques Saldanha, Diretor do Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 8 de abril de 2019:
+Dr. [nome], Diretor do Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 8 de abril de 2019:
 
-Torna público, nos termos e para efeitos do disposto no artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e do artigo 139.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o teor do Regulamento do Museu de Arte Contemporânea de Elvas - Coleção António Cachola aprovado pela Assembleia Municipal na sua sessão de 2 de setembro de 2020, sob proposta da Câmara Municipal, aprovada na reunião ordinária de 22 de julho de 2020.
+Torna público, nos termos e para efeitos do disposto no artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e do artigo 139.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o teor do Regulamento do Museu de Arte Contemporânea de Elvas - Coleção [nome] aprovado pela Assembleia Municipal na sua sessão de 2 de setembro de 2020, sob proposta da Câmara Municipal, aprovada na reunião ordinária de 22 de julho de 2020.
 
 3 de setembro de 2020. - O Diretor de Departamento, Dr. Carlos Alexandre Henriques Saldanha.
 
-Regulamento Museu de Arte Contemporânea de Elvas - Coleção António Cachola
+Regulamento Museu de Arte Contemporânea de Elvas - Coleção [nome]
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Leis Habilitantes
 
-O presente Regulamento do Museu de Arte Contemporânea de Elvas - Coleção António Cachola, adiante designada por Regulamento, é elaborado ao abrigo e nos termos do disposto no artigo 241.º da Constituição da República Portuguesa; no artigo 135.º e seguintes do Código do Procedimento Administrativo; no artigo 4.º, no n.º 1 do artigo 23.º, na alínea g) do n.º 1 do artigo 25.º e na alínea k) do n.º 1 do artigo 33.º do Regime Jurídico das Autarquias Locais aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual e a Lei Quadro n.º 47/2004, de 19 de agosto.
+O presente Regulamento do Museu de Arte Contemporânea de Elvas - Coleção [nome], adiante designada por Regulamento, é elaborado ao abrigo e nos termos do disposto no artigo 241.º da Constituição da República Portuguesa; no artigo 135.º e seguintes do Código do Procedimento Administrativo; no artigo 4.º, no n.º 1 do artigo 23.º, na alínea g) do n.º 1 do artigo 25.º e na alínea k) do n.º 1 do artigo 33.º do Regime Jurídico das Autarquias Locais aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual e a Lei Quadro n.º 47/2004, de 19 de agosto.
 
 ###### Artigo 2.º — Âmbito e aplicação
 
-O presente Regulamento disciplina formas relativas à estrutura, organização e gestão do Museu de Arte Contemporânea de Elvas - Coleção António Cachola, adiante designado por MACE - CAC, a sua relação com a Câmara Municipal de Elvas, adiante designada por CME, com o colecionador António Cachola e com o público que o visita.
+O presente Regulamento disciplina formas relativas à estrutura, organização e gestão do Museu de Arte Contemporânea de Elvas - Coleção [nome], adiante designado por MACE - CAC, a sua relação com a Câmara Municipal de Elvas, adiante designada por CME, com o colecionador [nome] e com o público que o visita.
 
 ### CAPÍTULO II — Perfil do Museu
 
@@ -116,7 +118,7 @@ O presente Regulamento tem como objeto o MACE - CAC, enquanto instituição da C
 
 ###### Artigo 4.º — Identificação
 
-1 - O Museu designa-se Museu de Arte Contemporânea de Elvas - Coleção António Cachola.
+1 - O Museu designa-se Museu de Arte Contemporânea de Elvas - Coleção [nome].
 
 2 - O MACE está integrado na Subunidade Orgânica Flexível Museus e Património da Divisão de Cultura e Turismo da CME.
 
@@ -130,15 +132,15 @@ O MACE - CAC situa-se na Rua da Cadeia, freguesia de Assunção, Elvas.
 
 2 - O M de Museu é desenhado a partir da silhueta do corpo do Museu que assenta sobre o E do E de Elvas.
 
-3 - As siglas CAC que acompanham o logotipo representam as iniciais da Coleção António Cachola.
+3 - As siglas CAC que acompanham o logotipo representam as iniciais da Coleção [nome].
 
 ###### Artigo 7.º — Missão e Vocação
 
 O MACE - CAC, instituição com tutela municipal, foi inaugurado em 2007, estando, desde 2015, inserido na Rede Portuguesa de Museus. Instalado num edifício de grande valor patrimonial, numa cidade reconhecida como Património Mundial pela UNESCO, tem como missão elevar a oferta cultural de Elvas, contribuindo para a descentralização do acesso à arte contemporânea, assim como prosseguir com a política de promoção de Elvas através do museu, da sua coleção e das suas exposições, quer a nível nacional quer a nível internacional mediante a circulação das obras de arte.
 
-A Coleção António Cachola
+A Coleção [nome]
 
-Esta coleção é considerada uma das mais importantes coleções privadas portuguesas e mantém-se em constante atualização. Em 2016, a Coleção António Cachola recebeu o Prémio «A» ao Colecionismo Privado da Fundación ARCO (Madrid). Dedica-se, em exclusivo, à produção artística visual portuguesa, sem balizas disciplinares ou temáticas, conta com mais de 800 obras, dando especial enfoque aos artistas portugueses que começaram a produzir na década de 1980 e acompanhando as criações contemporâneas nacionais até aos nossos dias.
+Esta coleção é considerada uma das mais importantes coleções privadas portuguesas e mantém-se em constante atualização. Em 2016, a Coleção [nome] recebeu o Prémio «A» ao Colecionismo Privado da Fundación ARCO (Madrid). Dedica-se, em exclusivo, à produção artística visual portuguesa, sem balizas disciplinares ou temáticas, conta com mais de 800 obras, dando especial enfoque aos artistas portugueses que começaram a produzir na década de 1980 e acompanhando as criações contemporâneas nacionais até aos nossos dias.
 
 ###### Artigo 8.º — Objetivos
 
@@ -188,7 +190,7 @@ k) Reunir todo o tipo de documentação, literária, gráfica e audiovisual rela
 
 a) Depósito;
 
-b) Aquisição/compra, uma vez que, de acordo com a cláusula 4.ª, alínea 2.ª, parágrafo 1.º, do Protocolo de Acordo entre a CME e o Dr. António Cachola foi garantido o crescimento dos fundos do MACE pelo compromisso assumido pelo Colecionador;
+b) Aquisição/compra, uma vez que, de acordo com a cláusula 4.ª, alínea 2.ª, parágrafo 1.º, do Protocolo de Acordo entre a CME e o Dr. [nome] foi garantido o crescimento dos fundos do MACE pelo compromisso assumido pelo Colecionador;
 
 c) Doação;
 
@@ -334,7 +336,7 @@ Tipos de Público
 
 ###### Artigo 16.º — Coleção MACE
 
-O acervo museológico é composto por objectos de arte da Colecção António Cachola, pertencentes a diferentes categorias, a saber, pintura, desenho, gravura, escultura, instalação, multimédia, fotografia e performance, perfazendo um total de mais de oito centenas de peças. A coleção é, exclusivamente, constituída por objetos de proveniência nacional, produzidos por artistas portugueses e datados a partir dos anos 80 do século xx.
+O acervo museológico é composto por objectos de arte da [nome], pertencentes a diferentes categorias, a saber, pintura, desenho, gravura, escultura, instalação, multimédia, fotografia e performance, perfazendo um total de mais de oito centenas de peças. A coleção é, exclusivamente, constituída por objetos de proveniência nacional, produzidos por artistas portugueses e datados a partir dos anos 80 do século xx.
 
 ###### Artigo 17.º — Cedência Temporária de Peças
 
@@ -350,9 +352,9 @@ b) Divulgação - as entidades interessadas comprometem-se a realizar uma boa di
 
 1 - A cedência de peças que integram a coleção do museu ficará dependente do preenchimento de um formulário que a entidade interessada na cedência das peças deve requerer junto do MACE - CAC.
 
-2 - O formulário de cedência para exposições temporárias deverá ser enviado com a devida antecedência antes do início da exposição, a fim de ser devidamente analisado pelo museu e pelo colecionador António Cachola.
+2 - O formulário de cedência para exposições temporárias deverá ser enviado com a devida antecedência antes do início da exposição, a fim de ser devidamente analisado pelo museu e pelo colecionador [nome].
 
-3 - A proposta de empréstimo será assinada pelo Responsável Técnico do MACE desde que previamente validada pelo colecionador, António Cachola, enquanto proprietário das obras de arte.
+3 - A proposta de empréstimo será assinada pelo Responsável Técnico do MACE desde que previamente validada pelo colecionador, [nome], enquanto proprietário das obras de arte.
 
 4 - O levantamento da peça far-se-á apenas se a comodatária fizer prova da execução de um seguro contra todos os riscos, desde o seu levantamento no museu até ao retorno ao local.
 
@@ -362,11 +364,11 @@ b) Divulgação - as entidades interessadas comprometem-se a realizar uma boa di
 
 ###### Artigo 19.º — Programação Museológica
 
-Cabe ao Museu elaborar um Plano de Atividades, com parecer do colecionador António Cachola, integrado no plano geral da Subunidade Orgânica Flexível Museus e Património da Divisão de Cultura e Turismo da CME e submeter à aprovação do eleito com competências delegadas.
+Cabe ao Museu elaborar um Plano de Atividades, com parecer do colecionador [nome], integrado no plano geral da Subunidade Orgânica Flexível Museus e Património da Divisão de Cultura e Turismo da CME e submeter à aprovação do eleito com competências delegadas.
 
 ###### Artigo 20.º — Exposições
 
-O Museu tem como política expositiva a realização de exposições temporárias e/ou de longa duração a partir da Coleção António Cachola e através do estabelecimento de protocolos com outras instituições de semelhante tipologia.
+O Museu tem como política expositiva a realização de exposições temporárias e/ou de longa duração a partir da Coleção [nome] e através do estabelecimento de protocolos com outras instituições de semelhante tipologia.
 
 ### CAPÍTULO VI — Serviço Educativo
 

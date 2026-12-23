@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 205/2016
 
-Tendo presente as Resoluções 1386 (2001) e 2120 (2013), do Conselho de Segurança das Nações Unidas, a Organização do Tratado do Atlântico Norte (OTAN) foi autorizada a estabelecer uma operação para o Afeganistão, com vista à manutenção da segurança em Cabul e áreas circundantes, permitindo a atuação das organizações governamentais e não-governamentais empenhadas em tarefas de reconstrução e de apoio humanitário no Afeganistão, e também no sentido de apoiar as Afghan National Security Forces (ANSF), de forma a dotar o Governo Afegão das ferramentas essenciais ao estabelecimento de um clima de segurança sustentável.
+Tendo presente as Resoluções 1386 (2001) e 2120 (2013), do Conselho de Segurança das Nações Unidas, a Organização do Tratado do Atlântico Norte (OTAN) foi autorizada a estabelecer uma operação para o Afeganistão, com vista à manutenção da segurança em Cabul e áreas circundantes, permitindo a atuação das organizações governamentais e não-governamentais empenhadas em tarefas de reconstrução e de apoio humanitário no Afeganistão, e também no sentido de apoiar as [nome] (ANSF), de forma a dotar o Governo Afegão das ferramentas essenciais ao estabelecimento de um clima de segurança sustentável.
 
 A partir de 1 de janeiro de 2015, a OTAN foi incumbida de conduzir uma nova missão, essencialmente de treino, aconselhamento e assistência, no Teatro de Operações do Afeganistão, designada por Resolute Support Mission.
 

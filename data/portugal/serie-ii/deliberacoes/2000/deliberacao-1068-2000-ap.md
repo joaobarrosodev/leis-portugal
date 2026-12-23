@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1068/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 29 de Maio de 2000:
 
-Nomeado, precedendo concurso, assistente de cirurgia geral, da carreira médica, Dr. Carlos Manuel São Marcos Santos, com o regime de trabalho de dedicação exclusiva, 42 horas semanais. Esta nomeação foi autorizada por urgente conveniência de serviço, a partir de 1 de Junho de 2000. (Não carece de visto nem anotação do Tribunal de Contas.)
+Nomeado, precedendo concurso, assistente de cirurgia geral, da carreira médica, Dr. [nome], com o regime de trabalho de dedicação exclusiva, 42 horas semanais. Esta nomeação foi autorizada por urgente conveniência de serviço, a partir de 1 de Junho de 2000. (Não carece de visto nem anotação do Tribunal de Contas.)
 
 30 de Maio de 2000. - O Director, Albano Quintino Granja Tamegão.

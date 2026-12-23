@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ Para os devidos efeitos se rectifica o Aviso desta Câmara Municipal publicado n
 
 Processo A:
 
-Vogais Efectivos: «...Ângela Maria Mendes Gonçalves Marques, adjunta do Gabinete de Apoio Pessoal que substituirá o Presidente nas faltas e impedimentos...».
+Vogais Efectivos: «...[nome], adjunta do Gabinete de Apoio Pessoal que substituirá o Presidente nas faltas e impedimentos...».
 
 «Processo B:
 
-Presidente: Fernando António Prata Durães, Chefe da Divisão de Serviços Urbanos;
+Presidente: [nome], Chefe da Divisão de Serviços Urbanos;
 
-Vogais Efectivos: João Manuel Nunes Mendes, Director do DAGF que substituirá o Presidente nas faltas e impedimentos e Ângela Maria Mendes Gonçalves Marques adjunta do Gabinete de Apoio Pessoal;
+Vogais Efectivos: [nome], Director do DAGF que substituirá o Presidente nas faltas e impedimentos e [nome] adjunta do Gabinete de Apoio Pessoal;
 
-Vogais suplentes: Ana Sofia Abreu Rodrigues e Maria Carolina Amaral Antunes da Rocha Mota Mendes, técnicas superiores.» e não o que por lapso foi publicado.
+Vogais suplentes: [nome], técnicas superiores.» e não o que por lapso foi publicado.
 
 3 de Agosto de 2009. - O Presidente da Câmara, Mário Américo Franco Alves.
 

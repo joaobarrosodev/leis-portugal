@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:912690422:por
 title: Deliberação n.º 467/2025
 short_title: null
-summary: Renovação da comissão de serviço do mestre Pedro Jorge Salgado no cargo de chefe de departamento da Delegação Distrital
-  de Leiria.
+summary: Renovação da comissão de serviço do mestre [nome] no cargo de chefe de departamento da Delegação Distrital de Leiria.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +90,13 @@ validation:
 
 Pelo Aviso 15611/2021, de 19 de agosto, publicado no Diário da República n.º 161, 2.ª série, de 19.08. 2021, e divulgado na Bolsa de Emprego Público com o código de oferta OE202108/0427, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 2.º grau para provimento do cargo de Delegado Distrital de Leiria da Direção Regional de Mobilidade e dos Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P.
 
-Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15.01, na sua versão atual, por deliberação do Conselho Diretivo do IMT, I. P. foi designado o mestre Pedro Jorge Salgado, em comissão de serviço pelo período de três anos, renovável, no cargo de Delegado Distrital de Leiria da Direção Regional de Mobilidade e dos Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P., com efeitos a partir de 17 de março de 2022, publicada no Diário da República n.º 60, Série II, de 25.03.2022, como Deliberação 384/2022, de 25 de março.
+Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15.01, na sua versão atual, por deliberação do Conselho Diretivo do IMT, I. P. foi designado o mestre [nome], em comissão de serviço pelo período de três anos, renovável, no cargo de Delegado Distrital de Leiria da Direção Regional de Mobilidade e dos Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P., com efeitos a partir de 17 de março de 2022, publicada no Diário da República n.º 60, Série II, de 25.03.2022, como Deliberação 384/2022, de 25 de março.
 
 Considerando que, nos termos do Estatuto do Pessoal Dirigente, a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo como referência o processo de avaliação do dirigente cessante, assim como de relatório de demonstração das atividades prosseguidas e dos resultados obtidos,
 
 Considerando que o dirigente em apreço cumpriu o estipulado e apresentou o relatório de demonstração das atividades prosseguidas e resultados obtidos, o qual foi objeto de análise circunstanciada.
 
-Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do Estatuto do Pessoal Dirigente, o Conselho Diretivo por Deliberação IMT-CD/2025/434 de 12 de março de 2025, autorizou a renovação a comissão de serviço do mestre Pedro Jorge Salgado, no cargo de Chefe de Departamento da Delegação Distrital de Leiria, com efeitos a 17 de março de 2025.
+Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do Estatuto do Pessoal Dirigente, o Conselho Diretivo por Deliberação IMT-CD/2025/434 de 12 de março de 2025, autorizou a renovação a comissão de serviço do mestre [nome], no cargo de Chefe de Departamento da Delegação Distrital de Leiria, com efeitos a 17 de março de 2025.
 
 20 de março de 2025. - O Presidente do Conselho Diretivo, João Jesus Caetano. - 17 de março de 2025. - A Vogal do Conselho Diretivo, Maria da Luz Rodrigues António. - 17 de março de 2025. - O Vogal do Conselho Diretivo, Pedro Miguel Guerreiro da Silva.
 

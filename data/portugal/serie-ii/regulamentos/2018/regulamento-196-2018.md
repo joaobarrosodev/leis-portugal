@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -223,7 +225,7 @@ a) Arganil - Santa Casa da Misericórdia de Arganil;
 
 b) Côja - Município de Arganil;
 
-c) Pomares - Cáritas Diocesana de Coimbra;
+c) Pomares - [nome];
 
 d) Pombeiro da Beira - Município de Arganil;
 
@@ -265,7 +267,7 @@ de elementos do Agregado Familiar
 
 6 - O pagamento da comparticipação familiar poderá ser reduzido ou suspenso, caso se conclua pela especial onerosidade do encargo, designadamente no caso de famílias abrangidas pelo regime de rendimento social de inserção, mediante aprovação da Câmara Municipal, apoiado em informação técnica do Serviço de Ação Social do Município;
 
-7 - Após a admissão é automaticamente assegurada a frequência das crianças nos períodos de interrupção letiva e férias (Natal, Carnaval, Páscoa e Férias de Verão - julho e setembro), salvo manifestação em contrário pelo encarregado de educação, através de comunicação escrita, com a antecedência mínima de 8 dias do início da interrupção letiva;
+7 - Após a admissão é automaticamente assegurada a frequência das crianças nos períodos de interrupção letiva e férias (Natal, Carnaval, [nome] - julho e setembro), salvo manifestação em contrário pelo encarregado de educação, através de comunicação escrita, com a antecedência mínima de 8 dias do início da interrupção letiva;
 
 8 - Poderão ser admitidas crianças nas atividades de animação e apoio à família, apenas, para frequência de Atividades na Piscina Municipal, caso estas ocorram em horário pós atividades educativas, devendo referir isso, no Formulário de Inscrição/Candidatura.
 

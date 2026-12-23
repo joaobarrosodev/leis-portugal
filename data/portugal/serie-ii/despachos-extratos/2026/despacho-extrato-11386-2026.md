@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,25 +87,25 @@ validation:
 
 Torna-se público que por meu despacho de 14. 01. 2026, foi autorizada a abertura do concurso documental para recrutamento de um Professor Coordenador Principal para o Departamento de Matemática do Instituto Superior de Engenharia Lisboa, correspondente a um posto de trabalho previsto no mapa de pessoal da Universidade Politécnica de Lisboa/Instituto Superior de Engenharia de Lisboa do ano 2026, sendo designadas as seguintes individualidades para integrarem o júri:
 
-Presidente: Doutor João Manuel Ferreira Calado, Professor Coordenador Principal do Instituto Superior de Engenharia de Lisboa da Universidade Politécnica de Lisboa, por delegação de competências do Sr. Reitor da Universidade Politécnica de Lisboa.
+Presidente: Doutor [nome], Professor Coordenador Principal do Instituto Superior de Engenharia de Lisboa da Universidade Politécnica de Lisboa, por delegação de competências do Sr. Reitor da Universidade Politécnica de Lisboa.
 
 Vogais efetivos:
 
-Doutor José Augusto Mendes Ferreira, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutora Ana Leonor Mestre Vicente Silvestre, Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
 
-Doutor Feliz Manuel Barrão Minhós, Professor Catedrático Aposentado da Escola de Ciências e Tecnologia da Universidade de Évora;
+Doutor [nome], Professor Catedrático Aposentado da Escola de Ciências e Tecnologia da Universidade de Évora;
 
-Doutor Delfim Fernando Marado Torres, Professor Catedrático do Departamento de Matemática da Universidade de Aveiro;
+Doutor [nome], Professor Catedrático do Departamento de Matemática da Universidade de Aveiro;
 
-Doutor Rui da Assunção Esteves Pimenta, Professor Coordenador Principal da Escola Superior de Saúde da Universidade Técnica do Porto.
+Doutor [nome], Professor Coordenador Principal da Escola Superior de Saúde da Universidade Técnica do Porto.
 
 Vogais suplentes:
 
-Doutora Maria do Rosário Grossinho, Professora Catedrática do Instituto Superior de Economia e Gestão da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática do Instituto Superior de Economia e Gestão da Universidade de Lisboa;
 
-Doutora Adélia da Costa Sequeira dos Ramos Silva, Professora Catedrática Aposentada do Instituto Superior Técnico da Universidade de Lisboa.
+Doutora [nome], Professora Catedrática Aposentada do Instituto Superior Técnico da Universidade de Lisboa.
 
 9 de setembro de 2026. - O Reitor da Universidade Politécnica de Lisboa, Prof. Doutor António José da Cruz Belo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,9 +113,9 @@ O Regime do Contrato de Trabalho em Funções Públicas, doravante abreviadament
 
 Atendendo às especificidades dos serviços que a Junta de Freguesia de Alcoentre presta aos seus munícipes e utentes, aos meios disponíveis para a prossecução dos objetivos, e ainda aos interesses legítimos dos trabalhadores, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública entre:
 
-A Junta de Freguesia de Alcoentre, adiante designado por EEP, aqui representado pelo seu Presidente António Manuel da Conceição Loureiro, com poderes para o ato, e o
+A Junta de Freguesia de Alcoentre, adiante designado por EEP, aqui representado pelo seu Presidente [nome], com poderes para o ato, e o
 
-Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionarias e Afins, adiante designado por STAL, aqui representado por João Carlos Quintino Samina Coelho e Alexandra Margarida Cardoso Rebeca Vital, na qualidade de dirigentes Nacionais do STAL mandatários em substituição dos representantes legais estatutariamente definidos, com poderes para o ato.
+Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionarias e Afins, adiante designado por STAL, aqui representado por [nome], na qualidade de dirigentes Nacionais do STAL mandatários em substituição dos representantes legais estatutariamente definidos, com poderes para o ato.
 
 ### CAPÍTULO I — Âmbito e vigência
 
@@ -511,13 +513,13 @@ Alcoentre, 11 de março de 2014.
 
 Pelo Empregador Público:
 
-António Manuel da Conceição Loureiro, Presidente da Junta de Freguesia de Alcoentre.
+[nome], Presidente da Junta de Freguesia de Alcoentre.
 
 Pela Associação Sindical:
 
 STAL - Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionarias e Afins:
 
-João Carlos Quintino Samina Coelho e Alexandra Margarida Cardoso Rebeca Vital, dirigentes nacionais do STAL, na qualidade de mandatários.
+[nome], dirigentes nacionais do STAL, na qualidade de mandatários.
 
 Depositado em 26 de julho de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 238/ 2016, a fls. 37, do Livro n.º 2.
 

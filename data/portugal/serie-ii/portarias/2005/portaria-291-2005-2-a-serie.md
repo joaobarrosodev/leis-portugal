@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 291/2005 (2.ª série)
 
-Portaria n.º 291/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 216.º do EMFAR, os capitães-de-fragata da classe de administração naval 816873, José Arnaldo Teixeira Alves (adido ao quadro), e 306172, Júlio César Barbosa Soares Lopes (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 28 de Fevereiro de 2005, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data resultante da passagem à situação de reserva do 90769, capitão-de-mar-e-guerra da classe de administração naval Manuel António Lopes, ficando colocados no 1.º escalão do novo posto.
+Portaria n.º 291/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 216.º do EMFAR, os capitães-de-fragata da classe de administração naval [número], [nome] (adido ao quadro), e [número], [nome] (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 28 de Fevereiro de 2005, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data resultante da passagem à situação de reserva do [número], capitão-de-mar-e-guerra da classe de administração naval [nome], ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 305772, capitão-de-mar-e-guerra da classe de administração naval Agnelo António Caldeira Marques Monteiro de Macedo.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-de-mar-e-guerra da classe de administração naval [nome].
 
 3 de Março de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

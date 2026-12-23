@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Deliberação n.º 984/2004. - 1 - O conselho administrativo da Faculdade de Belas-Artes da Universidade de Lisboa, em reunião de 22 de Junho de 2004, sob a presidência do presidente do conselho directivo e com a presença dos vogais, deliberou, ao abrigo do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo, delegar a competência para autorizar despesas de bens e serviços contratualizados no âmbito da Faculdade de Belas-Artes e efectuar os respectivos pagamentos num dos membros do conselho administrativo.
 
-2 - Em obediência ao princípio da desconcentração administrativa, que permite aos órgãos dirigentes da administração libertar-se de tarefas da gestão corrente a fim de poderem mais eficazmente prosseguir as atribuições que estão a seu cargo e ao abrigo do n.º 2 do artigo 35.º do Código do Procedimento Administrativo e do artigo 29.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, delega-se em Bernardina do Amparo Gomes da Costa Vilharinho, tesoureira da Faculdade de Belas-Artes, a competência para a emissão dos meios de pagamento.
+2 - Em obediência ao princípio da desconcentração administrativa, que permite aos órgãos dirigentes da administração libertar-se de tarefas da gestão corrente a fim de poderem mais eficazmente prosseguir as atribuições que estão a seu cargo e ao abrigo do n.º 2 do artigo 35.º do Código do Procedimento Administrativo e do artigo 29.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, delega-se em [nome], tesoureira da Faculdade de Belas-Artes, a competência para a emissão dos meios de pagamento.
 
 O presente despacho entra em vigor na presente data.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Portaria n.º 847/2000 (2.ª série). - Por portaria de 15 de Maio de 2000 do GEN CEME, nos termos do artigo 68.º do EMFAR, conjugado com o n.º 23.º da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, é graduado no posto de alferes o seguinte militar:
 
-ASPOF GRAD FARM 17685493, Carla Beatriz Rodrigues Veiros - conta a graduação no posto de alferes desde 15 de Maio de 2000, data a partir da qual tem direito aos vencimentos de alferes em RC.
+[nome] [número], [nome] - conta a graduação no posto de alferes desde 15 de Maio de 2000, data a partir da qual tem direito aos vencimentos de alferes em RC.
 
 15 de Maio de 2000. - O Chefe da Repartição, Mário Augusto Mourato Cabrita, COR ART.

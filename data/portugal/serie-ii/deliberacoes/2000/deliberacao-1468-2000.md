@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 1468/2000. - I - De acordo com o disposto no artigo 6.º, n.º 4, do [Decreto-Lei n.º 122/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-1999-534791), de 19 de Abril, e nos artigos 35.º a 41.º do Código do Procedimento Administrativo, conjugados com os artigos 17.º e 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, o conselho administrativo decide delegar as seguintes competências:
 
-1 - Na presidente, licenciada Joana Maria Cabrita Jerónimo Orvalho Silva, a competência para:
+1 - Na presidente, licenciada [nome], a competência para:
 
 1.1 - Praticar os actos previstos no artigo 6.º, n.º 1, do [Decreto-Lei n.º 122/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-1999-534791), de 19 de Abril;
 
@@ -100,7 +102,7 @@ Deliberação n.º 1468/2000. - I - De acordo com o disposto no artigo 6.º, n.�
 
 1.3 - Visar os documentos de despesa.
 
-2 - No vogal licenciado José Miguel da Conceição Fragoeiro a competência para:
+2 - No vogal licenciado [nome] a competência para:
 
 2.1 - Autorizar despesas com aquisição de bens e serviços até ao montante de 10 000 contos;
 
@@ -108,7 +110,7 @@ Deliberação n.º 1468/2000. - I - De acordo com o disposto no artigo 6.º, n.�
 
 2.3 - Visar os documentos de despesa.
 
-3 - No vogal licenciado Adelino Vieira Pereira a competência para:
+3 - No vogal licenciado [nome] a competência para:
 
 3.1 - Autorizar despesas com aquisição de bens e serviços e pagamentos até ao montante de 500 contos;
 
@@ -126,4 +128,4 @@ Deliberação n.º 1468/2000. - I - De acordo com o disposto no artigo 6.º, n.�
 
 II - Esta deliberação produz efeitos a 28 de Agosto de 2000, considerando-se ratificados todos os actos praticados no seu âmbito desde a referida data.
 
-25 de Setembro de 2000. - A Presidente, Joana Maria Cabrita Jerónimo Orvalho Silva. - Os Vogais: José Miguel da Conceição Fragoeiro - Adelino Vieira Pereira.
+25 de Setembro de 2000. - A Presidente, Joana Maria Cabrita Jerónimo Orvalho Silva. - Os Vogais: [nome] - [nome].

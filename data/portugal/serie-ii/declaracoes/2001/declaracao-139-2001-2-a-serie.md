@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 139/2001 (2.ª série)
 
-Declaração n.º 139/2001 (2.ª série). - Para os devidos efeitos se declara que Ana Cristina Vale Peres de Almeida, única candidata no concurso interno de acesso geral para o preenchimento de dois lugares vagos de técnico superior de informática de 1.ª classe da carreira de técnico superior de informática (de dotação global de lugares de técnico superior de informática de 2.ª classe até principal) do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 287, de 14 de Dezembro de 2001, foi retirada da lista de classificação final por ter desistido de ser provida no lugar a que tinha direito de acordo com a sua ordenação, considerando-se, desta forma, deserto o referido concurso.
+Declaração n.º 139/2001 (2.ª série). - Para os devidos efeitos se declara que [nome], única candidata no concurso interno de acesso geral para o preenchimento de dois lugares vagos de técnico superior de informática de 1.ª classe da carreira de técnico superior de informática (de dotação global de lugares de técnico superior de informática de 2.ª classe até principal) do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 287, de 14 de Dezembro de 2001, foi retirada da lista de classificação final por ter desistido de ser provida no lugar a que tinha direito de acordo com a sua ordenação, considerando-se, desta forma, deserto o referido concurso.
 
 9 de Abril de 2001. - O Director de Serviços de Administração Geral, Abel Carlos R. Santos Martins.

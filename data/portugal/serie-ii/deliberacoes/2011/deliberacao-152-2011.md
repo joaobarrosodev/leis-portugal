@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2148423:por
 title: Deliberação n.º 152/2011
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas com Jorge Manuel Morais da Silva
+summary: Celebração de contrato de trabalho em funções públicas com [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 152/2011
 
-Para os devidos efeitos torna-se público que Jorge Manuel Morais da Silva, com contrato de trabalho em funções públicas por tempo indeterminado, em período de estágio na carreira de Especialista de Informática, categoria de Especialista de Informática, grau 1, nível 2, foi aprovado após dispensa do mesmo, passando a auferir pela posição remuneratória da categoria de Especialista de Informática, grau 1, nível 2, escalão 1, Índice 480, com efeitos a 19 de Julho de 2010.
+Para os devidos efeitos torna-se público que [nome], com contrato de trabalho em funções públicas por tempo indeterminado, em período de estágio na carreira de Especialista de Informática, categoria de Especialista de Informática, grau 1, nível 2, foi aprovado após dispensa do mesmo, passando a auferir pela posição remuneratória da categoria de Especialista de Informática, grau 1, nível 2, escalão 1, Índice 480, com efeitos a 19 de Julho de 2010.
 
 10/12/2010. - O Presidente do Conselho Directivo do IDT, I. P., João Castel-Branco Goulão.
 

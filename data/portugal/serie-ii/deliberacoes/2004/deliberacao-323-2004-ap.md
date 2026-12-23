@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ Deliberação n.º 323/2004 - AP. - Por despacho do presidente do conselho de ad
 
 Ratificadas as renovações dos contratos de trabalho a termo certo, celebrados ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com as alterações introduzidas pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo período de três meses, com os elementos a seguir indicados, a partir de 1 de Novembro de 2003:
 
-Alexandre José Carvalho Bompastor.
+[nome].
 
-Francisco José Morim Ferreira.
+[nome].
 
-Leonel Castro Pinheiro.
+[nome].
 
 19 de Janeiro de 2004. - O Presidente do Conselho de Administração, Pedro dos Reis Pedroso de Lima.

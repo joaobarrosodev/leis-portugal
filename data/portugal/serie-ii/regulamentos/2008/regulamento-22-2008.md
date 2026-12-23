@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Este cartão é um título pessoal e intransmissível, não podendo ser utilizad
 
 ###### Artigo 4.º — Processo de Candidatura
 
-As candidaturas serão formalizadas na Divisão de Acção Social da Câmara Municipal de Loulé e Juntas de Freguesia, pelo preenchimento da ficha de adesão, mediante a apresentação dos seguintes documentos:
+As candidaturas serão formalizadas na Divisão de Acção Social da Câmara Municipal de [nome] de Freguesia, pelo preenchimento da ficha de adesão, mediante a apresentação dos seguintes documentos:
 
 a) Fotocópia do Bilhete de Identidade;
 

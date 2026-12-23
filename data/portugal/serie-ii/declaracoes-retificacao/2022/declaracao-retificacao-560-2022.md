@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,45 +92,45 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 «Torna-se público que por meu despacho de 29.10.2021, foi autorizada a abertura do concurso documental para recrutamento de um Professor Adjunto, na área disciplinar de Comunicação Corporativa/Relações Públicas correspondente a um posto de trabalho previsto no mapa de pessoal do Instituto Politécnico de Lisboa/Escola Superior de Comunicação Social do ano 2021, sendo designadas as seguintes individualidades para integrarem o júri:
 
-Presidente: André do Couto Sendin, Presidente da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
+Presidente: [nome], Presidente da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
 
 Vogais Efetivos:
 
-Teresa Augusta Ruão Correia Pinto, Professora Associada, do Instituto de Ciências Sociais da Universidade do Minho;
+[nome], Professora Associada, do Instituto de Ciências Sociais da Universidade do Minho;
 
-Sónia Margarida Pedro Sebastião, Professora Associada com Agregação, do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa;
+[nome], Professora Associada com Agregação, do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa;
 
-Catarina Duff Burnay, Professora Associada da Faculdade de Ciências Humanas, da Universidade Católica Portuguesa;
+[nome], Professora Associada da Faculdade de Ciências Humanas, da Universidade Católica Portuguesa;
 
-Ana Mafalda Gonçalves Eiró Gomes, Professora Coordenadora, da Escola Superior de Comunicação Social, do Instituto Politécnico de Lisboa.
+[nome], Professora Coordenadora, da Escola Superior de Comunicação Social, do Instituto Politécnico de Lisboa.
 
 Vogais Suplentes:
 
-Maria Lucília Marcos, Professora Associada com Agregação, da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
+[nome], Professora Associada com Agregação, da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
 
-Maria João Anastácio Centeno, Professora Coordenadora, da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.»
+[nome], Professora Coordenadora, da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.»
 
 deve ler-se:
 
 «Torna-se público que por meu despacho de 29.10.2021, foi autorizada a abertura do concurso documental para recrutamento de um Professor Adjunto, na área disciplinar de Relações Públicas e Comunicação Organizacional correspondente a um posto de trabalho previsto no mapa de pessoal do Instituto Politécnico de Lisboa/Escola Superior de Comunicação Social do ano 2021, sendo designadas as seguintes individualidades para integrarem o júri:
 
-Presidente: André do Couto Sendin, presidente da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa, por delegação de competências do presidente do Instituto Politécnico de Lisboa.
+Presidente: [nome], presidente da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa, por delegação de competências do presidente do Instituto Politécnico de Lisboa.
 
 Vogais Efetivos:
 
-Teresa Augusta Ruão Correia Pinto, professora associada do Instituto de Ciências Sociais da Universidade do Minho;
+[nome], professora associada do Instituto de Ciências Sociais da Universidade do Minho;
 
-Sónia Margarida Pedro Sebastião, professora catedrática do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa;
+[nome], professora catedrática do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa;
 
-Catarina Duff Burnay, professora associada da Faculdade de Ciências Humanas, da Universidade Católica Portuguesa;
+[nome], professora associada da Faculdade de Ciências Humanas, da Universidade Católica Portuguesa;
 
-Ana Mafalda Gonçalves Eiró Gomes, professora coordenadora da Escola Superior de Comunicação Social, do Instituto Politécnico de Lisboa.
+[nome], professora coordenadora da Escola Superior de Comunicação Social, do Instituto Politécnico de Lisboa.
 
 Vogais Suplentes:
 
-Nelson Costa Ribeiro, professor associado com agregação da Faculdade de Ciências Humanas da Universidade Católica Portuguesa;
+[nome], professor associado com agregação da Faculdade de Ciências Humanas da Universidade Católica Portuguesa;
 
-Maria João Anastácio Centeno, professora coordenadora da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.»
+[nome], professora coordenadora da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.»
 
 7 de junho de 2022. - O Presidente Substituto do IPL, Prof. Doutor António José da Cruz Belo.
 

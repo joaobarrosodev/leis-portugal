@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -408,7 +410,7 @@ Disposições finais
 
 O presente regulamento entra em vigor no dia seguinte ao da publicação na 2.ª série do DR.
 
-Foi aprovado em reunião de Assembleia de Freguesia em 08/07/2008 - Presidente Dr. Victor Paula Branco
+Foi aprovado em reunião de Assembleia de Freguesia em 08/07/2008 - Presidente Dr. [nome]
 
 1 de Agosto de 2008. - O Presidente, Pedro Silva.
 

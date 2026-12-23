@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,23 +90,23 @@ validation:
 
 Deliberação n.º 353/2005 - AP. - Por deliberação de 25 de Novembro de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, foram autorizadas concessões de regime de horário acrescido, para o Centro de Saúde do Seixal, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, conjugado com o estabelecido no despacho n.º 3/92, de 5 de Fevereiro, do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, n.º 46, de 24 de Fevereiro de 1992, tendo o regime de trabalho referido sido atribuído aos profissionais a seguir indicados, com efeitos a 7 de Janeiro de 2005:
 
-Ana Paula Realista Carvalho Rodrigues - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Anabela Martins Silva Pessanha - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Daniel Esteves da Silva - enfermeiro especialista.
+[nome] - enfermeiro especialista.
 
-Maria Ascensão Castanheira Fonseca - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Rosa Gonçalves Silva Delgado - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria de Lurdes da Cruz Mariano Leal - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Miriam Rodrigues Gonçalves Almeida - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Olívia Lourenço de Matos - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Conceição Lima Alexandre Gonçalves - enfermeira graduada.
+[nome] - enfermeira graduada.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

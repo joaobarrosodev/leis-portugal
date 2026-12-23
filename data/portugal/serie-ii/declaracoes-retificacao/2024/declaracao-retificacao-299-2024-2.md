@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 1713/2024](https:
 
 | Nome | Carreira/Categoria | Posição remuneratória | Nível remuneratório | Remuneração |
 | --- | --- | --- | --- | --- |
-| Alice Arminda Oliveira | Assistente Operacional | 4.ª | 8 | 908,77 € |
-| Ana Maria Simões dos Santos | Assistente Operacional | 2.ª | 6 | 817,22 € |
+| [nome] | Assistente Operacional | 4.ª | 8 | 908,77 € |
+| [nome] | Assistente Operacional | 2.ª | 6 | 817,22 € |
 
 deve ler-se:
 
 | Nome | Carreira/Categoria | Posição remuneratória | Nível remuneratório | Remuneração |
 | --- | --- | --- | --- | --- |
-| Maria de Fátima Carvalho de Sousa | Assistente Operacional | 4.ª | 8 | 908,77 € |
-| Maria Leonor da Silva Batista dos Reis | Assistente Operacional | 2.ª | 6 | 817,22 € |
+| [nome] | Assistente Operacional | 4.ª | 8 | 908,77 € |
+| [nome] | Assistente Operacional | 2.ª | 6 | 817,22 € |
 
 8 de abril de 2024. - O Presidente do Conselho Diretivo, Fernando Celso Vicente de Campos Serafino, Tenente-General.
 

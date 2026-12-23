@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,11 +104,11 @@ validation:
 
 # Portaria n.º 301/2013
 
-O Mercado Municipal de Matosinhos foi construído em 1944, segundo projeto da ARS Arquitetos (Fortunato Cabral, Morais Soares e Cunha Leão) datado de 1936 e revisto em 1939. O edifício, cuja fachada se desenvolve perpendicularmente ao bordo da doca de Leixões, abre para uma grande praça axial à principal artéria de Matosinhos, impondo-se pelas suas grandes dimensões como um ícone da zona das instalações portuárias.
+O Mercado Municipal de Matosinhos foi construído em 1944, segundo projeto da ARS Arquitetos ([nome], [nome]) datado de 1936 e revisto em 1939. O edifício, cuja fachada se desenvolve perpendicularmente ao bordo da doca de Leixões, abre para uma grande praça axial à principal artéria de Matosinhos, impondo-se pelas suas grandes dimensões como um ícone da zona das instalações portuárias.
 
 O edifício foi disposto em dois pisos, o inferior destinado ao mercado de peixe e o superior aos restantes produtos, aproveitando o declive do terreno. A cobertura da ampla nave é constituída por uma abóbada em betão apoiada em arcos parabólicos em ferro e cimento, que constituem a estrutura de todo o edifício, num sistema projetado de modo a reduzir ao máximo a utilização do ferro, material de custo muito inflacionado na época dominada pelos conflitos da II Guerra Mundial.
 
-A obra, que implicou algumas inovações técnicas introduzidas pelo empreiteiro Luís José de Oliveira e pelo Engenheiro Luís José de Oliveira Júnior, permaneceu durante anos como demonstração exemplar das possibilidades da arquitetura moderna na Península Ibérica, apoiando-se na aplicação de novos materiais como o betão armado. As boas acessibilidades, a luminosidade e as linhas arquitetónicas modernas foram, durante décadas, motivo de reconhecimento deste projeto arrojado e pioneiro.
+A obra, que implicou algumas inovações técnicas introduzidas pelo empreiteiro [nome] e pelo Engenheiro [nome], permaneceu durante anos como demonstração exemplar das possibilidades da arquitetura moderna na Península Ibérica, apoiando-se na aplicação de novos materiais como o betão armado. As boas acessibilidades, a luminosidade e as linhas arquitetónicas modernas foram, durante décadas, motivo de reconhecimento deste projeto arrojado e pioneiro.
 
 A classificação do Mercado Municipal de Matosinhos reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

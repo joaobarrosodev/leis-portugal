@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Considerando o elenco de competências dos titulares dos cargos de direção sup
 
 Considerando a Deliberação n.º 4.1/CD/2024, de 1 de fevereiro de 2024, publicada no Diário da República, de 26 de fevereiro de 2024, 2.ª série, Parte C, sob a designação [Deliberação n.º 260/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/260-2024-853692185), que procedeu à delegação de competências do conselho diretivo da APA, I. P., nos seus membros;
 
-Considerando o Despacho n.º 10294-E/2024, de 30 de agosto, do Gabinete da Ministra do Ambiente e Energia, publicado no Diário da República n.º 168, suplemento 2.ª série, que designa, em regime de substituição, para exercer o cargo de Presidente do Conselho Diretivo da APA, I. P., o licenciado José Carlos Pimenta Machado da Silva, com efeitos a 2 de setembro de 2024;
+Considerando o Despacho n.º 10294-E/2024, de 30 de agosto, do Gabinete da Ministra do Ambiente e Energia, publicado no Diário da República n.º 168, suplemento 2.ª série, que designa, em regime de substituição, para exercer o cargo de Presidente do Conselho Diretivo da APA, I. P., o licenciado [nome], com efeitos a 2 de setembro de 2024;
 
 O Conselho Diretivo, no âmbito das competências próprias constantes do artigo 21.º da Lei - Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e da Lei Orgânica da APA, I. P., em conjugação com os artigos 44.º a 50.º do Código do Procedimento Administrativo, sem prejuízo do direito de avocação, deliberou, na sua reunião de 5 de setembro de 2024, o seguinte:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 547/2009
 
-Por ter sido publicado com inexactidão no Diário da República n.º 22, 2.ª série, de 02.02.2009, despacho (extracto) n.º 4041/2009, rectifica-se que, onde se lê Rosalina Maria Tavares Martins Andreia Cristina Aleixo Garcia" deve ler-se "Rosalina Maria Tavares Martins e Andrea Cristina Aleixo Garcia" e onde se lê "com efeitos a partir de 1 de Dezembro de 2008" deve ler-se "com efeitos a partir de 1 de Agosto de 2008".
+Por ter sido publicado com inexactidão no Diário da República n.º 22, 2.ª série, de 02.02.2009, despacho (extracto) n.º 4041/2009, rectifica-se que, onde se lê [nome]" deve ler-se "[nome]" e onde se lê "com efeitos a partir de 1 de Dezembro de 2008" deve ler-se "com efeitos a partir de 1 de Agosto de 2008".
 
 11 de Fevereiro de 2009. - A Directora, Maria Isabel Lopes Afonso Pereira Leitão.

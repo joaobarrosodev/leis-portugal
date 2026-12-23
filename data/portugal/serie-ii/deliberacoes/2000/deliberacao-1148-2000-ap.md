@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1148/2000 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 30 de Maio de 2000:
 
-António Pereira Teixeira Pinto, chefe de serviço da carreira médica de saúde pública - autorizada a cessação do regime de exclusividade, com efeitos a 15 de Junho de 2000.
+[nome], chefe de serviço da carreira médica de saúde pública - autorizada a cessação do regime de exclusividade, com efeitos a 15 de Junho de 2000.
 
 16 de Junho de 2000. - A Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

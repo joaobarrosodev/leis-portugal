@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -658,7 +660,7 @@ k) Manter atualizado o registo informativo dos beneficiários dos apoios atribu�
 
 Compete ao Serviço de Cultura:
 
-a) Gerir os equipamentos culturais da responsabilidade da Freguesia, organizando e coordenando as atividades e utilização dos mesmos, bem como os recursos humanos e materiais a eles afetos, designadamente a Biblioteca Manoel Chaves Caminha, incumbindo-lhe:
+a) Gerir os equipamentos culturais da responsabilidade da Freguesia, organizando e coordenando as atividades e utilização dos mesmos, bem como os recursos humanos e materiais a eles afetos, designadamente a Biblioteca [nome], incumbindo-lhe:
 
 i) Organizar o espólio da Biblioteca;
 

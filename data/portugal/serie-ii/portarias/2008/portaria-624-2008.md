@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3088537:por
 title: Portaria n.º 624/2008
 short_title: null
-summary: Ingresso na especialidade ENGEL do ALFG 130805-L, Pedro Filipe Rodrigues Santos
+summary: Ingresso na especialidade ENGEL do ALFG [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Quadro de oficiais ENGEL:
 
 ALFERES, o:
 
-ALFG ENGEL 130805-L, Pedro Filipe Rodrigues Santos, DE.
+ALFG ENGEL [número], [nome], DE.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2006.
 

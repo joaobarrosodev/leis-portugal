@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -834,7 +836,7 @@ Código ... Designação
 
 1094 ... Império Arag - Seguros de Protecção Jurídica, S. A.
 
-1097 ... Gan Portugal Seguros, S. A.
+1097 ... [nome], S. A.
 
 1112 ... Auto Gere - Companhia Portuguesa de Seguros, S. A.
 
@@ -844,7 +846,7 @@ Código ... Designação
 
 1127 ... Cares - Companhia de Seguros de Assistência, S. A.
 
-1123 ... Victoria Seguros, S. A.
+1123 ... [nome], S. A.
 
 1129 ... AXA Portugal - Companhia de Seguros, S. A.
 

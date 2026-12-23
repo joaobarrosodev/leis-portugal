@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Portaria n.º 642/2012
 
-A Capela da Rainha Santa Isabel foi mandada edificar em 1633 por Tomé Nunes, cónego da Sé de Coimbra.
+A Capela da Rainha Santa Isabel foi mandada edificar em 1633 por [nome], cónego da Sé de Coimbra.
 
 Apresenta um erudito modelo octogonal, de gosto maneirista, cuja planta circular possui espaço interior único coberto por cúpula. As oito faces são marcadas por pilastras, e a fachada principal tem ao centro portal de moldura retangular com cornija saliente encimada por nicho.
 

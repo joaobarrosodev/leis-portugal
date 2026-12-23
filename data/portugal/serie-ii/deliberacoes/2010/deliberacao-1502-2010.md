@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ Ficha de publicitação
 
 Entidade Adjudicante - Município de Estarreja - NIF - 501 190 082.
 
-Adjudicatário: Cipriano Pereira de Carvalho & Filhos, LDA e Edibeiras - Edifícios e Obras Públicas das Beiras, LDA.
+Adjudicatário: [nome] & Filhos, LDA e Edibeiras - Edifícios e Obras Públicas das Beiras, LDA.
 
-Outras entidades convidadas: Carlos Dias Martins, Lda.; FDO Construções, S. A.; Casais, Engenharia e Construção, S. A.; Sá Machado e Filhos, Lda.; dst, Domingos da Silva Teixeira, S. A.; Cipriano Pereira de Carvalho & Filhos, Lda. e Vidal Pereira & Gomes, Lda.
+Outras entidades convidadas: [nome], Lda.; FDO Construções, S. A.; Casais, Engenharia e Construção, S. A.; [nome], Lda.; dst, [nome], S. A.; [nome] & Filhos, Lda. e [nome] & Gomes, Lda.
 
 Objecto do contrato: Empreitada de Obra Pública - Ampliação da Escola Básica Integrada com Jardim de Infância Padre Donaciano Abreu Freire na Freguesia de Beduído.
 

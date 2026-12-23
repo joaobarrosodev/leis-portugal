@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ Concurso interno geral de acesso para a categoria de enfermeiro especialista de 
 
 Por deliberação do Conselho de Administração da Maternidade Dr. Alfredo da Costa de 21 de Fevereiro de 2008:
 
-Catarina Alexandra Neves Alves, Enfermeira Graduada, escalão 1 - índice 128 com nomeação definitiva do quadro de pessoal dos Hospitais da Universidade de Coimbra, foi nomeada para a Categoria de Enfermeira Graduada, escalão 1 - índice 128 do quadro de pessoal da Maternidade Dr. Alfredo da Costa.
+[nome], Enfermeira Graduada, escalão 1 - índice 128 com nomeação definitiva do quadro de pessoal dos Hospitais da Universidade de Coimbra, foi nomeada para a Categoria de Enfermeira Graduada, escalão 1 - índice 128 do quadro de pessoal da Maternidade Dr. Alfredo da Costa.
 
-Mónica Maria da Silva Morais, Enfermeira, escalão 1 - índice 114 em regime de contrato administrativo de provimento na Maternidade Dr. Alfredo da Costa, foi nomeada para a Categoria de Enfermeira, escalão 1 - índice 114 do mesmo quadro de pessoal.
+[nome], Enfermeira, escalão 1 - índice 114 em regime de contrato administrativo de provimento na Maternidade Dr. Alfredo da Costa, foi nomeada para a Categoria de Enfermeira, escalão 1 - índice 114 do mesmo quadro de pessoal.
 
-Ana Isabel de Almeida Esteves, Enfermeira Graduada, escalão 1 - índice 128 com nomeação definitiva do quadro de pessoal do Hospital de Santa Maria, foi nomeada para a Categoria de Enfermeira Graduada, escalão 1 - índice 128 do quadro de pessoal da Maternidade Dr. Alfredo da Costa
+[nome], Enfermeira Graduada, escalão 1 - índice 128 com nomeação definitiva do quadro de pessoal do Hospital de Santa Maria, foi nomeada para a Categoria de Enfermeira Graduada, escalão 1 - índice 128 do quadro de pessoal da Maternidade Dr. Alfredo da Costa
 
-Rita Marisa dos Santos Batista Alves, Enfermeira Graduada, escalão 1 - índice 128 com nomeação definitiva do quadro de pessoal do Instituto Português de Oncologia Francisco Gentil de Coimbra, E.P.E., foi nomeada para a Categoria de Enfermeira Graduada, escalão 1 - índice 128 do quadro de pessoal da Maternidade Dr. Alfredo da Costa.
+[nome], Enfermeira Graduada, escalão 1 - índice 128 com nomeação definitiva do quadro de pessoal do Instituto Português de Oncologia Francisco Gentil de Coimbra, E.P.E., foi nomeada para a Categoria de Enfermeira Graduada, escalão 1 - índice 128 do quadro de pessoal da Maternidade Dr. Alfredo da Costa.
 
-Cristina Isabel Duarte Guerreiro Valério, Enfermeira, escalão 1 - índice 114 em regime de contrato administrativo de provimento na Maternidade Dr. Alfredo da Costa, para a Categoria de Enfermeira, escalão 1 - índice 114 do mesmo quadro de pessoal.
+[nome], Enfermeira, escalão 1 - índice 114 em regime de contrato administrativo de provimento na Maternidade Dr. Alfredo da Costa, para a Categoria de Enfermeira, escalão 1 - índice 114 do mesmo quadro de pessoal.
 
 Estas nomeações produzem efeito à data da aceitação da referida nomeação.
 

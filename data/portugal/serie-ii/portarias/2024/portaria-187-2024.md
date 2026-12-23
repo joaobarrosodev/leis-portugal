@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:840689154:por
 title: Portaria n.º 187/2024
 short_title: null
-summary: Substitui a planta anexa à portaria que fixou a zona especial de proteção do «Mosteiro e Cruzeiro de Leça do Balio»
+summary: Substitui a planta anexa à portaria que fixou a zona especial de proteção do «Mosteiro e [nome]»
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 O Decreto de 16 de junho de 1910, publicado no Diário do Governo, n.º 136, de 23 de junho de 1910, procedeu à classificação de centenas de bens como monumentos nacionais, ordenados de forma sistemática, segundo tipologias.
 
-Assim, pelo referido decreto governamental o «Mosteiro de Leça do Balio, compreendendo a lâmina sepulcral de bronze» e o «Cruzeiro de Leça do Balio» foram classificados como monumentos nacionais.
+Assim, pelo referido decreto governamental o «Mosteiro de Leça do Balio, compreendendo a lâmina sepulcral de bronze» e o «[nome]» foram classificados como monumentos nacionais.
 
-Pela portaria de 21 de setembro de 1957, publicada no Diário do Governo, 2.ª série, n.º 24, de 29 de janeiro de 1958, foi fixada a zona especial de proteção do «Mosteiro e Cruzeiro de Leça do Balio», a qual inclui uma zona non aedificandi.
+Pela portaria de 21 de setembro de 1957, publicada no Diário do Governo, 2.ª série, n.º 24, de 29 de janeiro de 1958, foi fixada a zona especial de proteção do «Mosteiro e [nome]», a qual inclui uma zona non aedificandi.
 
 Foi recentemente levantada a questão relativamente à inexatidão da planta anexa à referida portaria de fixação da zona especial de proteção, por não identificar todo o Mosteiro de Leça do Balio, mas apenas a igreja.
 
@@ -104,7 +106,7 @@ No uso das competências delegadas pelo [Despacho n.º 7052/2022](https://diario
 
 ###### Artigo único — Substitui a planta anexa à portaria de 21 de setembro de 1957, publicada no Diário do Governo, 2.ª série, n.º 24, de 29 de janeiro de 1958
 
-É substituída a planta anexa à portaria de 21 de setembro de 1957, publicada no Diário do Governo, 2.ª série, n.º 24, de 29 de janeiro de 1958, relativa à fixação da zona especial de proteção do «Mosteiro e Cruzeiro de Leça do Balio», em Leça do Balio, União das Freguesias de Custóias, Leça do Balio e Guifões, concelho de Matosinhos, distrito do Porto, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É substituída a planta anexa à portaria de 21 de setembro de 1957, publicada no Diário do Governo, 2.ª série, n.º 24, de 29 de janeiro de 1958, relativa à fixação da zona especial de proteção do «Mosteiro e [nome]», em Leça do Balio, União das Freguesias de Custóias, Leça do Balio e Guifões, concelho de Matosinhos, distrito do Porto, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 9 de janeiro de 2024. - A Secretária de Estado da Cultura, Isabel Alexandra Rodrigues Cordeiro.
 

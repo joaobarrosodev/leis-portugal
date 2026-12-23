@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2977447:por
 title: Portaria n.º 732/2012
 short_title: null
-summary: Portaria de passagem à reserva do TGEN 014563-H António Carvalho
+summary: Portaria de passagem à reserva do TGEN [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais PILAV
 
-TGEN PILAV ADCN 014563-H, António Carlos Mimoso Carvalho - EMGFA
+TGEN PILAV ADCN [número], [nome] - EMGFA
 
 Conta esta situação desde 19 de setembro de 2012.
 

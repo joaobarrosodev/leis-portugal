@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -130,29 +132,29 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 Representantes dos caçadores:
 
-Aristides Miguel Pinheiro Cadavez.
+[nome].
 
-Manuel Agostinho Beça de Sousa.
+[nome].
 
 Representantes dos agricultores:
 
-Álvaro Júlio da Silva Correia.
+[nome].
 
-Maria Teresa Fernandes Rodrigues Martins.
+[nome].
 
 Autarca de freguesia:
 
-José Carlos.
+[nome].
 
 Representante da Autoridade Florestal Nacional:
 
-Armando José Pereira.
+[nome].
 
 Representante do Instituto da Conservação da Natureza e da Biodiversidade:
 
 > Alterado pelo/a [Portaria n.º 1062/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1062-2009-3227987), publicado em 2009-10-23.
 
-José João Martins Lourenço.
+[nome].
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 

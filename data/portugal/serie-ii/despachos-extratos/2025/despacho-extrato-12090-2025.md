@@ -4,8 +4,7 @@ id: pt:dre:939532532:por
 title: Despacho (extrato) n.º 12090/2025
 short_title: null
 summary: Autoriza após conclusão do período experimental a manutenção do contrato de trabalho em funções públicas por tempo
-  indeterminado na categoria de especialista de sistemas e ­tecnologias de informação com Nuno Miguel Antunes Bairrão Caldeira
-  Barrocas.
+  indeterminado na categoria de especialista de sistemas e tecnologias de informação com [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +85,7 @@ validation:
 
 # Despacho (extrato) n.º 12090/2025
 
-Por despacho do Presidente do Instituto Politécnico de Lisboa de 20.02.2025, foi autorizado o contrato de trabalho em funções públicas por tempo indeterminado em período experimental, com Nuno Miguel Antunes Bairrão Caldeira Barrocas, como Especialista de Sistemas e Tecnologias de Informação, na sequência de procedimento concursal comum, com efeitos a partir de 01.03.2025, auferindo o vencimento correspondente à posição 1.ª, nível 24 da tabela remuneratória única.
+Por despacho do Presidente do Instituto Politécnico de Lisboa de 20.02.2025, foi autorizado o contrato de trabalho em funções públicas por tempo indeterminado em período experimental, com [nome], como Especialista de Sistemas e Tecnologias de Informação, na sequência de procedimento concursal comum, com efeitos a partir de 01.03.2025, auferindo o vencimento correspondente à posição 1.ª, nível 24 da tabela remuneratória única.
 
 06.03.2025. - A Administradora do IPL, Dr.ª Sílvia Sousa Alves.
 

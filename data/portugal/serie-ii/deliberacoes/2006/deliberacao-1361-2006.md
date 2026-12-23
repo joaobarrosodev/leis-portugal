@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1361/2006
 
-Por despacho de 26 de Agosto de 2006 do director desta Faculdade, proferido por delegação, foi concedida equiparação a bolseiro no País à Doutora Alexandra Matias Pereira da Cunha Coelho de Macedo, professora auxiliar, nos períodos de 27 a 30 de Setembro e de 25 a 28 de Outubro de 2006.
+Por despacho de 26 de Agosto de 2006 do director desta Faculdade, proferido por delegação, foi concedida equiparação a bolseiro no País à Doutora [nome], professora auxiliar, nos períodos de 27 a 30 de Setembro e de 25 a 28 de Outubro de 2006.
 
 13 de Setembro de 2006. - Pelo Secretário, (Assinatura ilegível.)

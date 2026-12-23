@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 544/2010
 
-Por eleição do Conselho Geral Transitório de dia 27 de Maio de 2009, tomou posse como Director, no dia 16 de Junho de 2009, Joaquim Manuel Lopes Correia, de acordo com o [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.
+Por eleição do Conselho Geral Transitório de dia 27 de Maio de 2009, tomou posse como Director, no dia 16 de Junho de 2009, [nome], de acordo com o [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.
 
-Data: 30 de Junho de 2009. - Nome: Joaquim Sebastião Marques de Matos Rosa, Cargo: Presidente do Conselho Geral Transitório.
+Data: 30 de Junho de 2009. - Nome: [nome]: Presidente do Conselho Geral Transitório.
 
 203030999

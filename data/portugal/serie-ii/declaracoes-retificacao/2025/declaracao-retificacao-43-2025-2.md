@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por ter saído com inexatidão o Despacho n.º 531/2025, publicado no Diário da
 
 Onde se lê:
 
-«Assim, por despacho do Diretor Executivo da DE-SNS, I. P., de 30 de dezembro de 2024, é designada, em regime de substituição, a licenciada Carla Marisa Guerra Antunes, [...], com efeitos a 1 de janeiro de 2025.»
+«Assim, por despacho do Diretor Executivo da DE-SNS, I. P., de 30 de dezembro de 2024, é designada, em regime de substituição, a licenciada [nome], [...], com efeitos a 1 de janeiro de 2025.»
 
 deve ler-se:
 
-«Assim, por despacho do Diretor Executivo da DE-SNS, I. P., de 30 de dezembro de 2024, é designada, em regime de substituição, a licenciada Carla Marisa Guerra Antunes, [...]., com efeitos a 15 de janeiro de 2025.»
+«Assim, por despacho do Diretor Executivo da DE-SNS, I. P., de 30 de dezembro de 2024, é designada, em regime de substituição, a licenciada [nome], [...]., com efeitos a 15 de janeiro de 2025.»
 
 13 de janeiro de 2025. - O Diretor Executivo do Serviço Nacional de Saúde, António Gandra d’Almeida.
 

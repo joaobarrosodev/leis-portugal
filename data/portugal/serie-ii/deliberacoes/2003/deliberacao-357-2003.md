@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,6 +110,6 @@ Assim, tendo em conta o estabelecido no n.º 1 do artigo 23.º da [Lei n.º 43/9
 
 6 - Ao abrigo do entendimento correcto e preciso do artigo 21.º da Lei de Televisão, a Alta Autoridade para a Comunicação Social promoverá, nos termos das suas atribuições e competências, a aplicação concreta da lei, de molde a fazer respeitar as cominações, os princípios e os valores que cumpre proteger neste fundamental sector de regulação.
 
-Esta directiva foi aprovada por unanimidade, com votos a favor de Sebastião Lima Rego (relator), Armando Torres Paulo (presidente), Artur Portela, José Garibaldi (vice-presidente), Manuela Matos, Maria de Lurdes Monteiro e José Manuel Mendes.
+Esta directiva foi aprovada por unanimidade, com votos a favor de [nome] (relator), [nome] (presidente), [nome], [nome] (vice-presidente), [nome], [nome].
 
 12 de Fevereiro de 2003. - O Presidente, Armando Torres Paulo.

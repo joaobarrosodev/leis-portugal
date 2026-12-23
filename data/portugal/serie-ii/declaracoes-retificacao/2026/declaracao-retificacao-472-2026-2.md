@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,29 +95,29 @@ Onde se lê:
 
 1 - «Composição do júri do procedimento:
 
-Presidente - Maria Luísa Jesus Afonso - Vogal da Comissão Administrativa Provisória;
+Presidente - [nome] - Vogal da Comissão Administrativa Provisória;
 
-1.º Vogal efetivo - Fernando José Geraldes Longo, Psicólogo escolar que substituirá o Presidente nas suas ausências e impedimentos;
+1.º Vogal efetivo - [nome], Psicólogo escolar que substituirá o Presidente nas suas ausências e impedimentos;
 
-2.º Vogal efetivo - Vanda Maria Simões Bernardo - Coordenadora Escolar;
+2.º Vogal efetivo - [nome] - Coordenadora Escolar;
 
-1.º Vogal suplente - Cristina Alexandra Lapa da Fonseca Santos - Vogal da Comissão Administrativa Provisória;
+1.º Vogal suplente - [nome] - Vogal da Comissão Administrativa Provisória;
 
-2.º Vogal suplente - Helena Isabel Assunção Correia, Coordenadora dos Diretores de Turma do 3.º ciclo.»
+2.º Vogal suplente - [nome], Coordenadora dos Diretores de Turma do 3.º ciclo.»
 
 deve ler-se:
 
 2 - «Composição do júri do procedimento:
 
-Presidente - Fernando José Geraldes Longo, Psicólogo escolar do agrupamento de Escolas de São João da Talha;
+Presidente - [nome], Psicólogo escolar do agrupamento de Escolas de São João da Talha;
 
-1.º Vogal efetivo - Filipa Alexandra Brito dos Santos, Psicólogo escolar do Agrupamento de Escolas de Santa Iria da Azoia, que substituirá o Presidente nas suas ausências e impedimentos;
+1.º Vogal efetivo - [nome], Psicólogo escolar do Agrupamento de Escolas de Santa Iria da Azoia, que substituirá o Presidente nas suas ausências e impedimentos;
 
-2.º Vogal efetivo - Vanda Maria Simões Bernardo - Coordenadora Escolar do Agrupamento de Escolas de São João da Talha;
+2.º Vogal efetivo - [nome] - Coordenadora Escolar do Agrupamento de Escolas de São João da Talha;
 
-1.º Vogal suplente - Cristina Alexandra Lapa da Fonseca Santos - Vogal da Comissão Administrativa Provisória Agrupamento de Escolas de São João da Talha;
+1.º Vogal suplente - [nome] - Vogal da Comissão Administrativa Provisória Agrupamento de Escolas de São João da Talha;
 
-2.º Vogal suplente - Helena Isabel Assunção Correia, Coordenadora dos Diretores de Turma do 3.º ciclo Agrupamento de Escolas de São João da Talha.»
+2.º Vogal suplente - [nome], Coordenadora dos Diretores de Turma do 3.º ciclo Agrupamento de Escolas de São João da Talha.»
 
 28 de maio de 2026. - O Presidente da Comissão Administrativa Provisória, Fernando Jorge Morais de Almeida.
 

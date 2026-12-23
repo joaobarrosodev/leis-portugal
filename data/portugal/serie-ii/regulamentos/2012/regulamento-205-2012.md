@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2397295:por
 title: Regulamento n.º 205/2012
 short_title: null
-summary: Regulamento da Concessão de Pesca Desportiva da Albufeira de Póvoa e Meadas, na ribeira de Nisa
+summary: Regulamento da Concessão de Pesca Desportiva da Albufeira de [nome], na ribeira de Nisa
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,29 +92,29 @@ validation:
 
 # Regulamento n.º 205/2012
 
-Regulamento da Concessão de Pesca Desportiva da Albufeira de Póvoa e Meadas, na Ribeira de Nisa
+Regulamento da Concessão de Pesca Desportiva da Albufeira de [nome], na Ribeira de Nisa
 
 Dr. António Manuel Grincho Ribeiro, Presidente da Câmara Municipal de Castelo de Vide:
 
-Torna público, nos termos do artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, na sua atual redação, que a referida Câmara Municipal em reunião ordinária realizada no passado dia 2 de maio, aprovou o Regulamento da Concessão de Pesca Desportiva da Albufeira de Póvoa e Meadas, na Ribeira de Nisa, a que a Assembleia Municipal conferiu beneplácito na sessão realizada no passado dia 9 de maio.
+Torna público, nos termos do artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, na sua atual redação, que a referida Câmara Municipal em reunião ordinária realizada no passado dia 2 de maio, aprovou o Regulamento da Concessão de Pesca Desportiva da Albufeira de [nome], na Ribeira de Nisa, a que a Assembleia Municipal conferiu beneplácito na sessão realizada no passado dia 9 de maio.
 
 Estando assim cumpridos todos os requisitos necessários, a seguir de publica o referido Regulamento.
 
 22 de maio de 2012. - O Presidente da Câmara, António Manuel Grincho Ribeiro.
 
-Regulamento da Concessão de Pesca Desportiva da Albufeira de Póvoa e Meadas, na Ribeira de Nisa
+Regulamento da Concessão de Pesca Desportiva da Albufeira de [nome], na Ribeira de Nisa
 
 ### CAPÍTULO I — Localização, extensão, limites e âmbito de aplicação
 
 ###### Artigo 1.º — Localização, extensão, limites e âmbito de aplicação
 
-1 - A concessão de pesca desportiva, cuja entidade responsável e titular do respetivo alvará é a Câmara Municipal de Castelo de Vide abrange toda a extensão da Albufeira de Póvoa e Meadas, identificada na planta síntese do respetivo POA como área de utilização livre, situada nas freguesias de São João Batista e Santiago Maior, no Concelho de Castelo de Vide, Alto Alentejo.
+1 - A concessão de pesca desportiva, cuja entidade responsável e titular do respetivo alvará é a Câmara Municipal de Castelo de Vide abrange toda a extensão da Albufeira de [nome], identificada na planta síntese do respetivo POA como área de utilização livre, situada nas freguesias de São João Batista e Santiago Maior, no Concelho de Castelo de Vide, Alto Alentejo.
 
 2 - A área da concessão é assinalada com tabuletas de acordo com o modelo previsto na legislação em vigor (Portaria n.º 22724/1967, de 16 de julho).
 
 ###### Artigo 2.º — Comissão gestora
 
-1 - A administração da concessão é assegurada por uma comissão de gestão, formada pelo vereador do Pelouro do Ambiente da Câmara Municipal, ao qual cabe a presidência, pelos presidentes das Juntas de Freguesia de São João Batista, Santiago Maior e Nossa Senhora da Graça de Póvoa e Meadas, por um representante da Associação Desportiva de Castelo de Vide (ADCV) e um outro da Associação Cultural e Desportiva de Póvoa e Meadas (ACDPM).
+1 - A administração da concessão é assegurada por uma comissão de gestão, formada pelo vereador do Pelouro do Ambiente da Câmara Municipal, ao qual cabe a presidência, pelos presidentes das Juntas de Freguesia de São João Batista, Santiago Maior e Nossa Senhora da Graça de Póvoa e Meadas, por um representante da Associação Desportiva de Castelo de Vide (ADCV) e um outro da Associação Cultural e Desportiva de [nome] (ACDPM).
 
 2 - Em caso de empate em qualquer votação, o Presidente tem voto de qualidade.
 
@@ -132,7 +134,7 @@ d ) Promover a atividade turística e o enriquecimento da oferta das atividades 
 
 ###### Artigo 4.º — Licenciamento
 
-1 - Para que os interessados possam pescar na área de concessão de pesca desportiva da Albufeira de Póvoa e Meadas, será necessário munirem-se da respetiva licença especial diária, modelo da Autoridade Florestal Nacional (AFN), a qual poderá ser adquirida no edifício das Juntas de Freguesia de Castelo de Vide (Rua Alexandre Herculano, 27, 29) da Junta de Freguesia de N. S.ª Graça de Póvoa e Meadas (Rua Nova, 10 em Póvoa e Meadas) ou no Posto de Turismo da Câmara Municipal de Castelo de Vide, (Praça D. Pedro V) durante o horário de expediente, ou noutros locais atempadamente designados e divulgados pela comissão de gestão da área de concessão.
+1 - Para que os interessados possam pescar na área de concessão de pesca desportiva da Albufeira de [nome], será necessário munirem-se da respetiva licença especial diária, modelo da Autoridade Florestal Nacional (AFN), a qual poderá ser adquirida no edifício das Juntas de Freguesia de Castelo de Vide (Rua Alexandre Herculano, 27, 29) da Junta de Freguesia de N. S.ª [nome] (Rua Nova, 10 em Póvoa e Meadas) ou no Posto de Turismo da Câmara Municipal de Castelo de Vide, (Praça D. Pedro V) durante o horário de expediente, ou noutros locais atempadamente designados e divulgados pela comissão de gestão da área de concessão.
 
 2 - A licença referida no ponto anterior será concedida aos interessados, após apresentação do Bilhete de Identidade ou Cartão de Cidadão, da respetiva licença oficial válida para o concelho de Castelo de Vide e do pagamento das taxas estipuladas para esta concessão.
 
@@ -150,7 +152,7 @@ d ) Portadores do Cartão Social Municipal - Gratuito
 
 e) Menores de 14 anos - Gratuito
 
-f ) Sócios da Associação Desportiva de Castelo de Vide e da Associação Cultural e Desportiva de Póvoa e Meadas, com quotas regularizadas - Gratuito
+f ) Sócios da Associação Desportiva de Castelo de Vide e da Associação Cultural e Desportiva de [nome], com quotas regularizadas - Gratuito
 
 2 - A receita das taxas reverte a favor da Câmara Municipal, sem prejuízo do disposto no § 3.º do artigo 55.º do Decreto-Lei n.º 44623, de 10 de outubro de 1962, na sua atual redação.
 
@@ -184,7 +186,7 @@ f ) Sócios da Associação Desportiva de Castelo de Vide e da Associação Cult
 
 9 - Os pescadores que utilizem barcos e os que estiverem dentro de água, são sempre obrigados a deslocarem-se à margem para efeitos de fiscalização, quando para tal forem solicitados.
 
-10 - Os pescadores e organizadores de convívios/concursos de pesca deverão pautar-se por uma conduta de zelo e respeito pelos valores ambientais e de proteção da biodiversidade existente em torno da Barragem de Póvoa e Meadas.
+10 - Os pescadores e organizadores de convívios/concursos de pesca deverão pautar-se por uma conduta de zelo e respeito pelos valores ambientais e de proteção da biodiversidade existente em torno da Barragem de [nome].
 
 11 - O não cumprimento do estipulado no ponto anterior, assim como a produção de resíduos de qualquer tipo sem a devida remoção, para além de estar sujeita à legislação aplicável nesses casos, poderá implicar a suspensão temporária ou definitiva da atividade piscatória, de acordo com a avaliação produzida pela comissão gestora.
 
@@ -240,7 +242,7 @@ e) Outra informação relevante.
 
 3 - Em todos os casos omissos, vigorarão as disposições constantes da «Legislação da Pesca em Águas Interiores».
 
-## ANEXO I — Concursos/Convívios de Pesca Desportiva na Albufeira de Póvoa e Meadas Castelo de Vide
+## ANEXO I — Concursos/Convívios de Pesca Desportiva na Albufeira de [nome] Castelo de Vide
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2012/05/105000000/1964019641.pdf)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 4084/2005 - AP
 
-Deliberação n.º 4084/2005 - AP. - Por deliberação do conselho de administração de 4 de Abril de 2005, foi autorizada, a pedido, a exoneração da função pública, ao abrigo do disposto no artigo 29.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, aos enfermeiros do quadro deste Hospital Ana Belén Moya Amezcua e Pablo Contreras Romo, com efeitos a 1 de Maio de 2005.
+Deliberação n.º 4084/2005 - AP. - Por deliberação do conselho de administração de 4 de Abril de 2005, foi autorizada, a pedido, a exoneração da função pública, ao abrigo do disposto no artigo 29.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, aos enfermeiros do quadro deste Hospital Ana [nome], com efeitos a 1 de Maio de 2005.
 
 21 de Novembro de 2005. - Pelo Conselho de Administração, o Vogal Executivo, Lourenço Braga.

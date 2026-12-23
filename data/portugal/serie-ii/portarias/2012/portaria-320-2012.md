@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 9878-B/2012, de 20 de julho, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, cessar a demora na promoção, de acordo com o previsto no n.º 3 do artigo 62.º, e promover por diuturnidade ao posto de primeiro-tenente, em conformidade com o previsto na alínea d) do artigo 216.º do mesmo estatuto, os segundos-tenentes graduados em primeiro-tenente da classe de Médicos Navais:
 
-7100106 Carla Cristina Clemente Rodrigues Pinto
+[número] [nome]
 
-7100206 Alípio Garcia Pestana Araújo
+[número] [nome]
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 23 de junho de 2010, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele estatuto, deixando de estar graduados no posto de primeiro-tenente, ficando colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 7100605 primeiro-tenente da classe de Médicos Navais Luís Filipe Vasconcelos Farinha e à direita da 20100 primeiro-tenente da classe de Médicos Navais Sónia Lopes Pereira.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] primeiro-tenente da classe de Médicos Navais [nome] e à direita da [número] primeiro-tenente da classe de Médicos Navais [nome].
 
 27-07-2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

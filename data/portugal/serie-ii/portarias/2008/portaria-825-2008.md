@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,12 +87,12 @@ validation:
 
 Manda S. Ex.ª o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 02-08-2008, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Alferes a seguir mencionados:
 
-- ALF RC NIM 09598199 Sandra Marisa Lourenço Gomes Pimenta - DHCM/MusMil LISBOA;
+- ALF RC NIM [número] [nome] - DHCM/MusMil LISBOA;
 
-- ALF RC NIM 09299496 Lucas Lopes Fernandes - IMPE;
+- ALF RC NIM [número] [nome] - IMPE;
 
-- ALF RC NIM 08168097 Sónia de Fátima Sousa Mendonça - Brig. Mec/CCS;
+- ALF RC NIM [número] [nome] - Brig. Mec/CCS;
 
-- ALF RC NIM 07530096 Sandra Luzia Esteves Oliveira - IO.
+- ALF RC NIM [número] [nome] - IO.
 
-23 de Setembro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+23 de Setembro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

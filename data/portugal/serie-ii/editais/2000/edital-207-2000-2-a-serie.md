@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,14 +146,14 @@ a) Mestrado ou frequência de mestrado adequado.
 
 Júri do concurso:
 
-Presidente - Mestre Natália de São José Sobral Vieira, professora-coordenadora da Escola Superior de Educação de Viseu.
+Presidente - Mestre [nome], professora-coordenadora da Escola Superior de Educação de Viseu.
 
 Vogais efectivos:
 
-Mestre Joaquim Rodrigues Bento, professor-adjunto da Escola Superior de Educação de Viseu.
+Mestre [nome], professor-adjunto da Escola Superior de Educação de Viseu.
 
-Mestre Fernando Alexandre Matos Pereira Lopes, professor-adjunto da Escola Superior de Educação de Viseu.
+Mestre [nome], professor-adjunto da Escola Superior de Educação de Viseu.
 
-Vogal suplente - Mestre João Paulo Rodrigues Balula, professor-adjunto da Escola Superior de Educação de Viseu.
+Vogal suplente - Mestre [nome], professor-adjunto da Escola Superior de Educação de Viseu.
 
 1 de Março de 2000. - O Presidente, João Pedro Barros.

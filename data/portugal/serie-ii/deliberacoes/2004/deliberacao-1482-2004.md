@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1482/2004
 
-Deliberação n.º 1482/2004. - O conselho administrativo da Faculdade de Medicina Dentária da Universidade de Lisboa, em reunião de 20 de Abril de 2004, deliberou, para melhor agilizar a gestão corrente da Faculdade, delegar no director Prof. Doutor António Vasconcelos Tavares e no secretário Dr. Dário Teixeira Vilela a autorização de despesas até aos valores de Euro 1000 e Euro 500, respectivamente.
+Deliberação n.º 1482/2004. - O conselho administrativo da Faculdade de Medicina Dentária da Universidade de Lisboa, em reunião de 20 de Abril de 2004, deliberou, para melhor agilizar a gestão corrente da Faculdade, delegar no director Prof. [nome] e no secretário Dr. [nome] a autorização de despesas até aos valores de Euro 1000 e Euro 500, respectivamente.
 
 3 de Dezembro de 2004. - O Director, António Vasconcelos Tavares.

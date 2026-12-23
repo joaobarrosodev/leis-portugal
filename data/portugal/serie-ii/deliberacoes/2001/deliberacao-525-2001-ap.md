@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,100 +88,100 @@ Deliberação n.º 525/2001 - AP. - Por deliberação do conselho de administra�
 
 Autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, pelo período de seis meses, a partir de 1 de Fevereiro de 2001, aos seguintes enfermeiros:
 
-Alice Margarida Lopes Carvalho.
+[nome].
 
-Ana Isabel R. Marques.
+[nome].
 
-Brigite Lopes Sousa.
+[nome].
 
-Carla Isabel F. Martins.
+[nome].
 
-Carmen Leonor B. Veríssimo.
+[nome].
 
-Cecília Maria Bento Silva.
+[nome].
 
-Evangelina Ribeiro Semeão.
+[nome].
 
-Irenea Lara Moniz Fernandes.
+[nome].
 
-Ivo Nelson Batista Gomes.
+[nome].
 
-José Augusto G. Coincas.
+[nome].
 
-José Carlos Machado Ramalhete.
+[nome].
 
-José Miguel Jesus Silva.
+[nome].
 
-Lurdes Maria B. Cordeiro.
+[nome].
 
-Marcos Salvador S. Fernandes.
+[nome].
 
-Maria Conceição M. Feliciano.
+[nome].
 
-Maria Fátima Rodrigues Silva.
+[nome].
 
-Maria Helena G. Martins Soares.
+[nome].
 
-Maria Isabel Inácio Cunha.
+[nome].
 
-Maria João Silva C. Santos.
+[nome].
 
-Maria Lídia F. Rocha Corado.
+[nome].
 
-Maria Nazaré F. S. Gomes Gameiro.
+[nome].
 
-Maria Ondina Pinto Ferreira.
+[nome].
 
-Marina Isabel Ramos Carvalho.
+[nome].
 
-Mário José Paulo Silva Bem.
+[nome].
 
-Miguel Ângelo S. Bento Sousa.
+[nome].
 
-Miguela Oliveira.
+[nome].
 
-Rui Pedro Fernandes Silva.
+[nome].
 
-Susana Isabel Lima Nobre.
+[nome].
 
-Tânia Raquel Marques Rato.
+[nome].
 
-Verónica Rita Dias Coutinho.
+[nome].
 
 Autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, pelo período de seis meses, a partir de 1 de Março de 2001, aos seguintes enfermeiros:
 
-Ana Sofia E. S. Bernardo.
+[nome].
 
-Cláudia Margarida M. Borges.
+[nome].
 
-Élia Maria Silva Ferreira.
+[nome].
 
-Fernanda Maria M. Pereira Lucas.
+[nome].
 
-Isabel Maria S. Teixeira Almeida.
+[nome].
 
-Maria do Carmo Sousa Santos.
+[nome].
 
-Maria Fátima G. M. Coincas.
+[nome].
 
-Maria Isolina C. Brites.
+[nome].
 
-Maria Lurdes Alves Leal.
+[nome].
 
-Maria Raquel E. Pereira.
+[nome].
 
-Matilde Fernandes Fialho Oliveira.
+[nome].
 
-Paula Alexandra B. Rito.
+[nome].
 
-Sandra Cristina N. D. Santos.
+[nome].
 
-Sílvia Maria R. Borges.
+[nome].
 
-Sónia Catarina S. Ferreira.
+[nome].
 
-Sónia Cristina C. Salvador.
+[nome].
 
-Sónia Ventura Ângelo.
+[nome].
 
 12 de Fevereiro de 2001. - O Presidente do Conselho de Administração, Vasco Rui Rodrigues de Noronha Trancoso.

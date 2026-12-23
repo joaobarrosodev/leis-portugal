@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -163,9 +165,9 @@ ii) Tenha ferido gravemente ou morto um outro animal fora da propriedade do dete
 
 iii) Tenha sido declarado voluntariamente, pelo seu detentor, à Junta de Freguesia da sua área de residência, que tem um carácter e comportamento agressivos;
 
-iv) Tenha sido considerado pela autoridade competente como um risco para a segurança de ­pessoas ou animais, devido ao seu comportamento agressivo ou especificidade fisiológica.
+iv) Tenha sido considerado pela autoridade competente como um risco para a segurança de pessoas ou animais, devido ao seu comportamento agressivo ou especificidade fisiológica.
 
-b) Animal Potencialmente Perigoso - Qualquer animal que, devido às suas características da espécie, comportamento agressivo, tamanho ou potência da mandíbula, possa causar lesão ou morte a pessoas ou outros animais, nomeadamente os cães pertencentes às raças incluídas na [Portaria n.º 422/2004](https://diariodarepublica.pt/dr/detalhe/portaria/422-2004-222996), de 24 de abril; - Cão de Fila Brasileiro; Dogue Argentino; Pit Bull Terrier; Rottweiler; ­Staffordhire Terrier Americano; Staffordshire Bull Terrier; Tosa Inu, bem como os cruzamentos de primeira geração destas, os cruzamentos destas entre si ou cruzamentos destas com outras raças, obtendo assim uma tipologia semelhante a algumas raças aqui referidas;
+b) Animal Potencialmente Perigoso - Qualquer animal que, devido às suas características da espécie, comportamento agressivo, tamanho ou potência da mandíbula, possa causar lesão ou morte a pessoas ou outros animais, nomeadamente os cães pertencentes às raças incluídas na [Portaria n.º 422/2004](https://diariodarepublica.pt/dr/detalhe/portaria/422-2004-222996), de 24 de abril; - [nome]; Dogue Argentino; Pit Bull Terrier; Rottweiler; [nome]; Staffordshire Bull Terrier; Tosa Inu, bem como os cruzamentos de primeira geração destas, os cruzamentos destas entre si ou cruzamentos destas com outras raças, obtendo assim uma tipologia semelhante a algumas raças aqui referidas;
 
 c) Ofensas graves à integridade física - Ofensas ao corpo ou saúde de uma pessoa de forma a:
 
@@ -223,7 +225,7 @@ x) Dejetos de animais - Excrementos provenientes da defeção de animais na via 
 
 ###### Artigo 3.º — Classificação dos cães e gatos
 
-Para os efeitos do presente regulamento, os cães e gatos classificam-se nas seguintes ­categorias:
+Para os efeitos do presente regulamento, os cães e gatos classificam-se nas seguintes categorias:
 
 a) Cão de companhia;
 
@@ -329,7 +331,7 @@ c) Documento que certifique a formalização de um seguro de responsabilidade ci
 
 3 - A licença pode ser solicitada pela autoridade competente, a qualquer momento, devendo o detentor, aquando das deslocações dos seus animais, estar sempre acompanhado da mesma.
 
-4 - O detentor fica obrigado à afixação no alojamento, em local visível, de placa de aviso da ­presença e perigosidade do animal.
+4 - O detentor fica obrigado à afixação no alojamento, em local visível, de placa de aviso da presença e perigosidade do animal.
 
 ###### Artigo 11.º — Licença e detenção de outros animais perigosos ou potencialmente perigosos
 
@@ -367,7 +369,7 @@ O detentor de qualquer animal perigoso ou potencialmente perigoso está obrigado
 
 a) Está esterilizado;
 
-b) Não foi sujeito à esterilização, dentro do prazo determinado pela autoridade competente, ­conforme atestado por médico veterinário.
+b) Não foi sujeito à esterilização, dentro do prazo determinado pela autoridade competente, conforme atestado por médico veterinário.
 
 ### CAPÍTULO IV — SISTEMA DE INFORMAÇÃO DE ANIMAIS DE COMPANHIA (SIAC)
 
@@ -393,7 +395,7 @@ O Sistema de Informação de Animais de Companhia estabelece as exigências em m
 
 2 - Por despacho do diretor-geral de Alimentação e Veterinária, pode ser determinada a obrigatoriedade de identificação, nos termos do presente decreto-lei, de qualquer das espécies referidas na parte B do anexo I dos Regulamentos mencionados no número anterior ou de outras espécies de animais detidos para fins de companhia, com fundamento na necessidade de implementar medidas de natureza sanitária para combate a surtos de doenças epizoóticas ou zoonoses.
 
-3 - A obrigação de identificação, pela marcação e registo, abrange os animais nascidos em ­território nacional ou nele presente por período igual ou superior 120 dias.
+3 - A obrigação de identificação, pela marcação e registo, abrange os animais nascidos em território nacional ou nele presente por período igual ou superior 120 dias.
 
 ###### Artigo 21.º — Competências da Freguesia
 
@@ -477,7 +479,7 @@ e) Encerramento de estabelecimento cujo funcionamento esteja sujeito a autoriza�
 
 f) Suspensão de autorizações, licenças e alvarás;
 
-g) Suspensão do acesso ao SIAC, do titular ou detentor do animal de companhia, do médico ­veterinário ou outra entidade.
+g) Suspensão do acesso ao SIAC, do titular ou detentor do animal de companhia, do médico veterinário ou outra entidade.
 
 ###### Artigo 28.º — Instrução dos processos e destino das coimas
 

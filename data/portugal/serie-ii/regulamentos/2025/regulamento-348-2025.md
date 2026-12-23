@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Regulamento de Utilização do Espaço INCASTRO - Centro de Ideias e Negócios
 
 Nota Justificativa
 
-Considerando, por um lado, a evolução do quadro de acolhimento do IN Castro - Centro de Ideias e Negócios ao longo dos últimos anos por parte dos projetos empresariais ali sediados e, por outro lado, a transformação observada no perfil de empresa que procura soluções de acolhimento em Castro Verde, surgindo cada vez mais empresas consolidadas, sendo necessário um ajuste às regras de funcionamento do Centro de forma a que valorize a desejável compatibilidade entre uma dinâmica de incubação (da ideia à formalização, constituição e arranque), uma postura proativa de captação, atração e acolhimento de empresas do exterior e que enquadre de forma justa a tipologia de cada beneficiário à carteira de serviços disponível no Centro INCastro.
+Considerando, por um lado, a evolução do quadro de acolhimento do [nome] - Centro de Ideias e Negócios ao longo dos últimos anos por parte dos projetos empresariais ali sediados e, por outro lado, a transformação observada no perfil de empresa que procura soluções de acolhimento em Castro Verde, surgindo cada vez mais empresas consolidadas, sendo necessário um ajuste às regras de funcionamento do Centro de forma a que valorize a desejável compatibilidade entre uma dinâmica de incubação (da ideia à formalização, constituição e arranque), uma postura proativa de captação, atração e acolhimento de empresas do exterior e que enquadre de forma justa a tipologia de cada beneficiário à carteira de serviços disponível no Centro INCastro.
 
-Nessa medida, procede-se à alteração ao Regulamento de utilização do espaço INCastro e atualização do respetivo tarifário, de modo a corresponder às necessidades dos utilizadores e do serviço municipal ali prestado, integrando de melhor forma o IN Castro numa efetiva estratégia de promoção do desenvolvimento económico.
+Nessa medida, procede-se à alteração ao Regulamento de utilização do espaço INCastro e atualização do respetivo tarifário, de modo a corresponder às necessidades dos utilizadores e do serviço municipal ali prestado, integrando de melhor forma o [nome] numa efetiva estratégia de promoção do desenvolvimento económico.
 
 A alteração ao Regulamento pretende prever e enquadrar o modo de acolhimento por tempo indeterminado, de empresas de interesse estratégico para o concelho, empresários perfeitamente consolidados no seu mercado de atuação que necessitem de um espaço de trabalho ou que se tratem de projetos empresariais que, tendo completado com sucesso os períodos de pré-incubação e incubação, pretendam continuar domiciliadas no Centro, quando se verifique a sua consolidação efetiva no mercado.
 
 Assim, considerando que incumbe à Câmara Municipal de Castro Verde gerir as instalações, equipamentos, serviços, integrados no património do município, nos termos do artigo 33.º, n.º 1, alínea ee) da Lei n.º 75/7013, de 12 de setembro, no uso da competência prevista pelo artigo 241.º da Constituição da República Portuguesa e conferida pela alínea g) do n.º 1 do artigo 25.º e alínea k) do n.º 1 do artigo 33.º ambos do Regime Jurídico das Autarquias Locais, aprovado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, bem como nos termos dos artigos 96.º a 101.º do Código de Procedimento Administrativo ([Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, na sua atual redação) é elaborado o presente Projeto de Alteração do Regulamento do INCASTRO - Centro de Ideias e Negócios, de acordo com as normas legais supra mencionadas e pelos motivos explanados na presente nota justificativa, que depois de aprovado pelo órgão executivo será submetido a participação procedimental e consulta pública.
 
-###### Artigo 1.º — Alteração ao Regulamento de utilização do IN Castro
+###### Artigo 1.º — Alteração ao Regulamento de utilização do [nome]
 
 1 - Os artigos 6.º, 7.º, 8.º, 11.º, 14.º, 17.º, 18.º, 20.º são alterados.
 
@@ -350,7 +352,7 @@ iii) Empresa cujo volume de negócios anual ou balanço total do ano anterior fo
 
 5 - O pagamento dos valores pecuniários devidos pelos utilizadores não domiciliados será pago nos termos que o Município de Castro Verde venha a definir para o efeito em função da natureza de cada solicitação.
 
-###### Artigo 18.º — Período Máximo de Domiciliação
+###### Artigo 18.º — Período [nome]
 
 1 - A domiciliação de utilizadores no Centro não deve exceder:
 

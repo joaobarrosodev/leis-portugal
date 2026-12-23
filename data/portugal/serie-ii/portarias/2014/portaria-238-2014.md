@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2671577:por
 title: Portaria n.º 238/2014
 short_title: null
-summary: Concede a medalha naval de Vasco da Gama ao chairman da Vodafone Group, PLC, Gerhard Johannes Kleisterlee
+summary: Concede a medalha naval de Vasco da Gama ao chairman da Vodafone Group, PLC, [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Assim, ao abrigo do disposto no artigo 3.º do Decreto-Lei n.º 49052 de 11 de j
 
 ###### Artigo único
 
-É concedida a Medalha Naval de "Vasco da Gama" ao Chairman da Vodafone Group, PLC, Senhor Gerhard Johannes Kleisterlee.
+É concedida a Medalha Naval de "Vasco da Gama" ao Chairman da Vodafone Group, PLC, Senhor [nome].
 
 18 de março de 2014. - O Almirante Chefe do Estado-Maior da Armada, Luís Manuel Fourneaux Macieira Fragoso, almirante.
 

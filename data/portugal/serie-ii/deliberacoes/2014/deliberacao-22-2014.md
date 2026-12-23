@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,9 +117,9 @@ c) Unidade de Gestão do Centro de Conferência de Faturas (UCF).
 
 3 - Ao Vice-Presidente do Conselho Diretivo, Dr Rui Santos Ivo, fica, ainda, atribuída a responsabilidade de coordenação e gestão dos Sistemas e Tecnologias de Informação e Comunicação.
 
-4 - Ao Vogal do Conselho Diretivo, Dr. Alexandre Lourenço, fica atribuída a responsabilidade de coordenação e gestão do Departamento de Gestão e Financiamento de Prestações de Saúde (DPS).
+4 - Ao Vogal do Conselho Diretivo, Dr. [nome], fica atribuída a responsabilidade de coordenação e gestão do Departamento de Gestão e Financiamento de Prestações de Saúde (DPS).
 
-5 - Ao Vogal do Conselho Diretivo, Dr. Paulo Vasconcelos, fica atribuída a responsabilidade de coordenação e gestão do Departamento de Gestão Financeira (DFI).
+5 - Ao Vogal do Conselho Diretivo, Dr. [nome], fica atribuída a responsabilidade de coordenação e gestão do Departamento de Gestão Financeira (DFI).
 
 6 - De acordo com as áreas de gestão identificadas, o Conselho Diretivo delibera delegar, em matéria de gestão de recursos humanos, os poderes necessários em matéria de direção, gestão e disciplina do pessoal, exercendo em relação aos trabalhadores e dirigentes intermédios as seguintes competências:
 

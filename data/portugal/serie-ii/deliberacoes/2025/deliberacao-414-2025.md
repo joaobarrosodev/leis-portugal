@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 Subdelegação de competências no responsável do Serviço de Recursos Humanos e do Serviço Jurídico e de Contencioso, da Unidade Local de Saúde de Castelo Branco, E. P. E. (ULSCB)
 
-1 - Nos termos do artigo 71.º/2 do Capítulo IV dos Estatutos da Unidades Locais de Saúde constantes no [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04.08, com respeito pelo [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03.10 e, dos artigos 44.º e seguintes do Código do Procedimento Administrativo aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/09, o Presidente do Conselho de Administração, Prof. Doutor Rui Manuel Amaro Alves, no âmbito do ponto 1.3. a) e o Conselho de Administração no âmbito do ponto 11 da delegação de competências publicada no DRE, [Deliberação n.º 215/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/215-2025-906944100), de 11.02, subdelegam no Responsável do Serviço de Recursos Humanos, Dr. José António Manso Basílio, as seguintes competências:
+1 - Nos termos do artigo 71.º/2 do Capítulo IV dos Estatutos da Unidades Locais de Saúde constantes no [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04.08, com respeito pelo [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03.10 e, dos artigos 44.º e seguintes do Código do Procedimento Administrativo aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/09, o Presidente do Conselho de Administração, Prof. Doutor Rui Manuel Amaro Alves, no âmbito do ponto 1.3. a) e o Conselho de Administração no âmbito do ponto 11 da delegação de competências publicada no DRE, [Deliberação n.º 215/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/215-2025-906944100), de 11.02, subdelegam no Responsável do Serviço de Recursos Humanos, Dr. [nome], as seguintes competências:
 
 Serviço de Recursos Humanos
 
@@ -135,7 +137,7 @@ j) Justificar e injustificar as faltas do pessoal, com exceção das do pessoal 
 
 Serviço Jurídico e de Contencioso
 
-2 - Nos termos do artigo 71.º/2 do Capítulo IV dos Estatutos da Unidades Locais de Saúde constantes no [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04.08, com respeito pelo [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03.10 e, dos artigos 44.º e seguintes do Código do Procedimento Administrativo aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/09, o Presidente do Conselho de Administração, Prof. Doutor Rui Manuel Amaro Alves, no âmbito do ponto 1.3. c) da delegação de competências publicada no DRE. [Deliberação n.º 215/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/215-2025-906944100), de 11.02, subdelega no Responsável do Serviço Jurídico e de Contencioso, Dr. José António Manso Basílio, as seguintes competências:
+2 - Nos termos do artigo 71.º/2 do Capítulo IV dos Estatutos da Unidades Locais de Saúde constantes no [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04.08, com respeito pelo [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03.10 e, dos artigos 44.º e seguintes do Código do Procedimento Administrativo aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/09, o Presidente do Conselho de Administração, Prof. Doutor Rui Manuel Amaro Alves, no âmbito do ponto 1.3. c) da delegação de competências publicada no DRE. [Deliberação n.º 215/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/215-2025-906944100), de 11.02, subdelega no Responsável do Serviço Jurídico e de Contencioso, Dr. [nome], as seguintes competências:
 
 2.1 - Praticar todos os atos relativos à gestão corrente funcional do Serviço Jurídico e de Contencioso e os atos inerentes à área do Serviço Jurídico e de Contencioso da ULSCB, designadamente:
 
@@ -167,6 +169,6 @@ b) Direção e controlo dos atos praticados pelo subdelegado, bem como, a sua re
 
 Em todos os atos praticados no exercício das competências aqui subdelegadas, o subdelegado deverá, em cumprimento do disposto no artigo 48.º do Código do Procedimento Administrativo (CPA), referir essa qualidade, pela utilização da expressão por extenso “Por subdelegação de competências” ou de forma abreviada “subdelegação” e, proferir assinatura com a respetiva identificação do cargo nos termos do Decreto-Lei n.º 135/1999, de 22.04.
 
-12.03.2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. José António Basílio.
+12.03.2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. [nome].
 
 318804891

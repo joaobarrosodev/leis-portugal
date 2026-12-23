@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 4022/2005 - AP. - Por deliberação do conselho de administração do Hospital Amato Lusitano - Castelo Branco de 22 de Junho de 2005:
 
-Tânia Patrícia Costa Dias, técnica de 2.ª classe, área de terapia da fala - autorizada a renovação do horário em regime de tempo acrescido a partir de 1 de Agosto e até 31 de Dezembro de 2005.
+[nome], técnica de 2.ª classe, área de terapia da fala - autorizada a renovação do horário em regime de tempo acrescido a partir de 1 de Agosto e até 31 de Dezembro de 2005.
 
 18 de Novembro de 2005. - A Vogal Executiva, Maria do Céu Madeira.

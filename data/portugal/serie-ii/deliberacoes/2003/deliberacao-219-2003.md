@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 219/2003. - Por despacho de 6 de Dezembro de 2002 da administradora do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia do Porto, S. A.:
 
-Maria Helena Almeida Brás Cunha, assistente graduada de radiologia do quadro de pessoal deste Centro, em regime de tempo completo de trinta e cinco horas semanais - autorizada a sua passagem ao regime especial de prestação de trabalho designado por semana de quatro dias, ao abrigo do disposto no [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome], assistente graduada de radiologia do quadro de pessoal deste Centro, em regime de tempo completo de trinta e cinco horas semanais - autorizada a sua passagem ao regime especial de prestação de trabalho designado por semana de quatro dias, ao abrigo do disposto no [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 27 de Janeiro de 2003. - Pelo Conselho de Administração, Marta Araújo.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 75/2000 (2.ª série)
 
-Declaração n.º 75/2000 (2.ª série). - Convertidas em definitivas a nomeação provisória do técnico profissional de 2.ª classe Cristiano António Ferreira Reguengo, desde 25 de Janeiro de 2000, e a nomeação em comissão de serviço dos técnicos profissionais de 2.ª classe António Luís Morais Dias e Carla Sofia Martins Aparício Martins, desde 1 de Fevereiro de 2000.
+Declaração n.º 75/2000 (2.ª série). - Convertidas em definitivas a nomeação provisória do técnico profissional de 2.ª classe [nome], desde 25 de Janeiro de 2000, e a nomeação em comissão de serviço dos técnicos profissionais de 2.ª classe [nome], desde 1 de Fevereiro de 2000.
 
 17 de Fevereiro de 2000. - A Directora-Geral, Maria Lucília Mendes da Silva Simões.

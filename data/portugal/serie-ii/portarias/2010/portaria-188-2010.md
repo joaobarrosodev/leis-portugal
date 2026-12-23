@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,119 +98,119 @@ Por Portaria de 29 de Outubro de 2009 de S. Ex.ª o major-general director de Ad
 
 Infantaria
 
-Tenente 10467799, Carlos Miguel Clemente Narciso
+Tenente [número], [nome]
 
-Tenente 16756498, Nuno Gonçalo Jacinto Marçal
+Tenente [número], [nome]
 
-Tenente 12818099, João Carlos Lopes Polho
+Tenente [número], [nome]
 
-Tenente 08119398, Paulo Alexandre Martins Cardoso Soares
+Tenente [número], [nome]
 
-Tenente 18577999, Pedro Álvaro Flores da Silva
+Tenente [número], [nome]
 
-Tenente 13842099, Ricardo Jorge Parcelas Araújo e Silva
+Tenente [número], [nome]
 
-Tenente 09060699, Amílcar Dias Fernandes
+Tenente [número], [nome]
 
-Tenente 19697899, Jorge Emanuel Ferreira Louro
+Tenente [número], [nome]
 
-Tenente 12229400, João Miguel Nunes Lobão Dias Afonso
+Tenente [número], [nome]
 
-Tenente 08033099, Eduardo Jorge Mirandela da Costa Vieira
+Tenente [número], [nome]
 
-Tenente 15834099, Adolfo Henrique de Assis Ferreira dos Reis
+Tenente [número], [nome]
 
-Tenente 07030796, Nuno Miguel Rosário de Almeida
+Tenente [número], [nome]
 
 Artilharia
 
-Tenente 14205299, Pedro Miguel Russo de Carvalho Dias
+Tenente [número], [nome]
 
-Tenente 19434299, Sónia Liliana Mancilha Valente Baldaia
+Tenente [número], [nome]
 
-Tenente 07763098, Emanuel Alves de Sousa
+Tenente [número], [nome]
 
-Tenente 16976299, Ricardo Filipe Almendra Lopes
+Tenente [número], [nome]
 
-Tenente 17815499, Nuno Miguel Lopes da Silva
+Tenente [número], [nome]
 
-Tenente 14661499, Carlos Fernando Costa Bica Lopes de Almeida
+Tenente [número], [nome]
 
 Cavalaria
 
-Tenente 18706097, Antero de Aguiar Marques Teixeira
+Tenente [número], [nome]
 
-Tenente 18966596, José Manuel Costa da Silva Barradas
+Tenente [número], [nome]
 
 Engenharia
 
-Tenente 11788299, João Pedro Coixão dos Reis Bento
+Tenente [número], [nome]
 
-Tenente 18164499, Ricardo João Neto Pereira
+Tenente [número], [nome]
 
 Transmissões
 
-Tenente 10424798, Pedro Miguel Martins Grifo
+Tenente [número], [nome]
 
-Tenente 18650899, Jorge Miguel de Almeida Nobre Marques
+Tenente [número], [nome]
 
-Tenente 09189699, Paulo Jorge de Matos Maia Margarido
+Tenente [número], [nome]
 
-Tenente 07374699, Pedro Manuel Monteiro Fernandes
+Tenente [número], [nome]
 
-Tenente 08228697, João Daniel Gaioso Fernandes
+Tenente [número], [nome]
 
 Administração militar
 
-Tenente 07685399, Carlos Alberto Pires Ferreira de Souto e Castro
+Tenente [número], [nome]
 
-Tenente 10291699, Tiago Miguel Marques Vilela da Costa
+Tenente [número], [nome]
 
-Tenente 04279198, Pedro José da Silva Pereira de Pinho
+Tenente [número], [nome]
 
-Tenente 05918597, Hugo Ricardo Miranda Leitão
+Tenente [número], [nome]
 
-Tenente 08570197, Raquel Sofia Moreira Tomé
+Tenente [número], [nome]
 
 Material
 
-Tenente 13088397, Marco Paulo Moreira dos Santos
+Tenente [número], [nome]
 
-Tenente 00603697, Mauro André Marta Ramos Alves Paulo
+Tenente [número], [nome]
 
 Medicina
 
-Tenente 17440999, Hélder Alexandre Correia Dores
+Tenente [número], [nome]
 
-Tenente 18503898, Ana Rita dos Reis Herculano
+Tenente [número], [nome]
 
-Tenente 12204597, António João Sant'anna Gandra Leite D' Almeida
+Tenente [número], [nome] D' Almeida
 
-Tenente 02230099, Miguel Faria Simões Ferreira
+Tenente [número], [nome]
 
-Tenente 11259099, Ricardo Miguel Mimoso Ferreira
+Tenente [número], [nome]
 
-Tenente 14164399, Carlos Manuel Proença Antunes
+Tenente [número], [nome]
 
 Farmácia
 
-Tenente 01187499, Inês Milheiro Nunes Martins
+Tenente [número], [nome]
 
-Tenente 11144996, Ana Catarina de Pinho Oliveira
+Tenente [número], [nome]
 
 Medicina veterinária
 
-Tenente 00028299, Ricardo Manuel Martins de Matos
+Tenente [número], [nome]
 
-Tenente 08015895, Francisco Miguel Miranda de Carvalho Morais de Medeiros
+Tenente [número], [nome]
 
-Tenente 02171099, Pedro Miguel Tomás Silva
+Tenente [número], [nome]
 
-Tenente 05349297, André Filipe Ferreira Dias da Fonseca
+Tenente [número], [nome]
 
 Medicina dentária
 
-Tenente 12257697, Gil Rua da Silva Leitão Borges
+Tenente [número], [nome]
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de Outubro de 2009, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ O [Aviso n.º 20118/2023](https://diariodarepublica.pt/dr/detalhe/aviso/20118-20
 
 Onde se lê:
 
-«Paulo José Gonçalves Peixoto (4698), Técnico Superior, Posição Remuneratória 2.ª;»
+«[nome] (4698), Técnico Superior, Posição Remuneratória 2.ª;»
 
 deve ler-se:
 
-«Paulo José Gonçalves Peixoto (4698), Técnico Superior, Posição Remuneratória 3.ª;»
+«[nome] (4698), Técnico Superior, Posição Remuneratória 3.ª;»
 
 9 de janeiro de 2024. - A Vice-Presidente e Vereadora do Pelouro dos Recursos Humanos, Dr.ª Maria do Sameiro Macedo Araújo.
 

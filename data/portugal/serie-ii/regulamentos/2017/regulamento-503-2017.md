@@ -43,7 +43,9 @@ legal_status_basis:
     provenance: 'DRE repealed_by: pt:dre:182605236:por'
     detail: Revogado, a partir de 28.04.2022, o presente regulamento, pelo(a) Regulamento n.º 404/2022 - Diário da República
       n.º 81/2022, Série II de 2022-04-27
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -183,7 +185,7 @@ Financiamento Base, relativo à composição e ao mérito da unidade, a indexar 
 
 Financiamento Programático, a atribuir em função das propostas específicas e justificadas dos painéis de avaliação e das disponibilidades orçamentais da FCT, I. P.
 
-A avaliação assume o preconizado em memorandos e documentos internacionais de relevo, como a Declaração de São Francisco da American Society for Cell Biology, sobre a avaliação da atividade de investigação e desenvolvimento, de dezembro de 2012, e as Recomendações da Comissão sobre Autorregulação Profissional em Ciência da Deutsche Forschungsgemeinschaft (DFG), de setembro de 2013, e tem em conta as objeções à utilização direta de indicadores bibliométricos expressas no Manifesto de Leiden sobre a utilização de métricas na avaliação científica, de abril de 2015, de modo a consolidar na comunidade científica portuguesa o entendimento de que o conteúdo das publicações científicas e a sua apropriação académica, científica, social ou económica, é muito mais importante do que as métricas de publicação ou a sua apreciação em função das entidades que as publicaram.
+A avaliação assume o preconizado em memorandos e documentos internacionais de relevo, como a Declaração de São Francisco da American Society for [nome], sobre a avaliação da atividade de investigação e desenvolvimento, de dezembro de 2012, e as Recomendações da Comissão sobre Autorregulação Profissional em Ciência da [nome] (DFG), de setembro de 2013, e tem em conta as objeções à utilização direta de indicadores bibliométricos expressas no Manifesto de Leiden sobre a utilização de métricas na avaliação científica, de abril de 2015, de modo a consolidar na comunidade científica portuguesa o entendimento de que o conteúdo das publicações científicas e a sua apropriação académica, científica, social ou económica, é muito mais importante do que as métricas de publicação ou a sua apreciação em função das entidades que as publicaram.
 
 As unidades de I&D, base da organização do sistema científico e tecnológico, são atores fundamentais para o desenvolvimento e o bem-estar, devendo ser consideradas pelo todo da sua contribuição no plano da formação, da investigação e da partilha do conhecimento, cumprindo exigências crescentes no plano da responsabilidade social científica e tecnológica e assumindo o seu papel num envolvimento cada vez mais próximo da sociedade em contexto de colaboração e co-responsabilização com os demais parceiros sociais.
 

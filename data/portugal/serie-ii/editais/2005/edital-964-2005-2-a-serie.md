@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,16 +170,16 @@ Presidente - Luís Miguel Salvador Machado Gomes, presidente da ESEnfAH.
 
 Vogais efectivos:
 
-Ana Paula Sousa Santos Espada, professora-coordenadora da ESEnfPDL.
+[nome], professora-coordenadora da ESEnfPDL.
 
-Nélia de Fátima Pinheiro Vaz, professora-coordenadora da ESEnfAH.
+[nome], professora-coordenadora da ESEnfAH.
 
-Maria Filomena Vieira Brito de Azevedo Vieira Gomes, professora-coordenadora da ESEnfAH.
+[nome], professora-coordenadora da ESEnfAH.
 
 Vogais suplentes:
 
-Maria José Garoupa Albergaria Bicudo, professora-coordenadora da ESEnfPDL.
+[nome], professora-coordenadora da ESEnfPDL.
 
-Maria Lisete Borges de Meneses Parreira de Bruges, professora-coordenadora da ESEnfAH.
+[nome], professora-coordenadora da ESEnfAH.
 
 5 de Dezembro de 2005. - O Presidente do Conselho Directivo, Luís Miguel Salvador Machado Gomes.

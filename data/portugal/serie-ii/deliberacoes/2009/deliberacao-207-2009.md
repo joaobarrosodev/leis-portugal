@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1400359:por
 title: Deliberação n.º 207/2009
 short_title: null
-summary: Nomeação na categoria de especialista de informática, grau 1, nível 2, da licenciada Sílvia Maria Nogueira Ribeiro
+summary: Nomeação na categoria de especialista de informática, grau 1, nível 2, da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P. em sessão de 27 de Novembro de 2008:
 
-Licenciada Sílvia Maria Nogueira Ribeiro - reclassificada na categoria de especialista de informática, grau 1, nível 2, da carreira de especialista de informática do quadro de pessoal único do INML, I. P., ao abrigo do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, após parecer prévio da Secretaria-Geral do Ministério da Justiça e aprovação em estágio, com efeitos à data da presente deliberação. (Não carece de fiscalização prévia do Tribunal de Contas).
+Licenciada [nome] - reclassificada na categoria de especialista de informática, grau 1, nível 2, da carreira de especialista de informática do quadro de pessoal único do INML, I. P., ao abrigo do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, após parecer prévio da Secretaria-Geral do Ministério da Justiça e aprovação em estágio, com efeitos à data da presente deliberação. (Não carece de fiscalização prévia do Tribunal de Contas).
 
 22 de Dezembro de 2008. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

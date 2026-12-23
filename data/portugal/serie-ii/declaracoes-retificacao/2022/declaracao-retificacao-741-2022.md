@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ Por ter saído com inexatidão o [Despacho n.º 10059/2022](https://diariodarepu
 
 «2 - Suplência:
 
-Designo como meu suplente, nos termos legais, o diretor de alfândega adjunto, José PaulGarcia Rodrigues [...]»
+Designo como meu suplente, nos termos legais, o diretor de alfândega adjunto, [nome] [...]»
 
 deve ler-se:
 
 «2 - Suplência:
 
-Designo como meu suplente, nos termos legais, o diretor de alfândega adjunto, José Paulo Garcia Rodrigues [...]»
+Designo como meu suplente, nos termos legais, o diretor de alfândega adjunto, [nome] [...]»
 
 16 de agosto de 2022. - O Chefe de Divisão, Manuel Pinheiro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 561/2003 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 24 de Fevereiro de 2003:
 
-Maria Glória Marques da Silva, enfermeira especialista, do quadro de pessoal desta Maternidade - autorizada a prática do regime de horário acrescido de quarenta e duas horas com início em 10 de Março de 2003 e término em 10 de Junho do mesmo ano.
+[nome], enfermeira especialista, do quadro de pessoal desta Maternidade - autorizada a prática do regime de horário acrescido de quarenta e duas horas com início em 10 de Março de 2003 e término em 10 de Junho do mesmo ano.
 
 26 de Fevereiro de 2003. - O Administrador-Delegado, Leonel Rodrigues.

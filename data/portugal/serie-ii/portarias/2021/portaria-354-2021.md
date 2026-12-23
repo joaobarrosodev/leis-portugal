@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,9 +139,9 @@ Nestes termos, em conformidade com o disposto no n.º 1 do artigo 22.º do [Decr
 
 1 - Ficam os Agrupamentos de Escolas autorizados a assumir os encargos plurianuais decorrentes da aquisição de serviços de transporte escolar dos alunos com necessidades especiais, relativos ao ano letivo 2021/2022, não podendo exceder em cada ano económico os seguintes montantes, por Agrupamento de Escola, incluindo IVA à taxa legal em vigor:
 
-a) Ano de 2021: Agrupamento de Escolas D. Maria II, Braga - 117 936,00 (euro); Agrupamento de Escolas Eugénio de Andrade, Porto - 105 206,25 (euro); Agrupamento de Escolas de Maximinos, Braga - 80 496,00 (euro); Agrupamento de Escolas Rodrigues de Freitas, Porto - 80 400,00 (euro); Agrupamento de Escolas Terras de Larus, Seixal - 145 380,06 (euro); Agrupamento de Escolas Manuel Ferreira Patrício, Évora - 67 183,14 (euro);
+a) Ano de 2021: Agrupamento de Escolas D. Maria II, Braga - 117 936,00 (euro); Agrupamento de Escolas [nome], Porto - 105 206,25 (euro); Agrupamento de Escolas de Maximinos, Braga - 80 496,00 (euro); Agrupamento de Escolas [nome], Porto - 80 400,00 (euro); Agrupamento de Escolas Terras de Larus, Seixal - 145 380,06 (euro); Agrupamento de Escolas [nome], Évora - 67 183,14 (euro);
 
-b) Ano de 2022: Agrupamento de Escolas D. Maria II, Braga - 205 027,20 (euro); Agrupamento de Escolas Eugénio de Andrade, Porto - 191 746,88 (euro); Agrupamento de Escolas de Maximinos, Braga - 139 939,20 (euro); Agrupamento de Escolas Rodrigues de Freitas, Porto - 168 000,00 (euro); Agrupamento de Escolas Terras de Larus, Seixal - 260 761,06 (euro); Agrupamento de Escolas Manuel Ferreira Patrício, Évora - 110 096,82 (euro).
+b) Ano de 2022: Agrupamento de Escolas D. Maria II, Braga - 205 027,20 (euro); Agrupamento de Escolas [nome], Porto - 191 746,88 (euro); Agrupamento de Escolas de Maximinos, Braga - 139 939,20 (euro); Agrupamento de Escolas [nome], Porto - 168 000,00 (euro); Agrupamento de Escolas Terras de Larus, Seixal - 260 761,06 (euro); Agrupamento de Escolas [nome], Évora - 110 096,82 (euro).
 
 2 - As importâncias fixadas na alínea b) do n.º 1 da presente portaria podem ser acrescidas dos saldos que se apurarem na execução do ano económico anterior.
 

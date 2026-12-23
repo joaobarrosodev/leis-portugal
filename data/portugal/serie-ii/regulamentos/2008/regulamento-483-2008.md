@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1657,7 +1659,7 @@ TxL ind (t) = Q (m3/dia) * TxL(t) / ((EPV200 *10^-3)* n.º hab.equi./fogo)
 
 Valores máximos de concentração de parâmetros característicos de águas residuais industriais para rejeição em colectores públicos de águas residuais:
 
-1 - Com excepção de casos particulares a definir pela entidade gestora, as águas residuais industriais rejeitadas nos sistemas de drenagem, emissários e interceptores, por qualquer Utilizador, não podem conter quaisquer substâncias indicadas na Tabela seguinte, em concentrações superiores, para cada substância, ao Valor Máximo de Concentração - VMC - indicado.
+1 - Com excepção de casos particulares a definir pela entidade gestora, as águas residuais industriais rejeitadas nos sistemas de drenagem, emissários e interceptores, por qualquer Utilizador, não podem conter quaisquer substâncias indicadas na Tabela seguinte, em concentrações superiores, para cada substância, ao Valor [nome] - VMC - indicado.
 
 TABELA 1
 

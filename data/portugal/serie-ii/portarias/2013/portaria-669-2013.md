@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2442849:por
 title: Portaria n.º 669/2013
 short_title: null
-summary: Promoção a coronel do tenente-coronel NIM 14651184, António Regadas
+summary: Promoção a coronel do tenente-coronel NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 669/2013
 
-Manda o General Chefe do Estado-Maior do Exército, por portaria de 4 de outubro de 2013, promover ao posto de coronel, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º e 242.º do referido Estatuto, o tenente-coronel Infantaria, 14651184, António Alcino da Silva Regadas.
+Manda o General Chefe do Estado-Maior do Exército, por portaria de 4 de outubro de 2013, promover ao posto de coronel, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º e 242.º do referido Estatuto, o tenente-coronel Infantaria, [número], [nome].
 
 O referido oficial conta a antiguidade do novo posto desde 30 de setembro de 2013, nos termos do disposto na alínea b) do n.º 1 do artigo 175.º do EMFAR, ficando integrado na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
@@ -111,7 +113,7 @@ Tem direito ao vencimento pelo novo posto desde o dia seguinte ao da publicaçã
 
 Fica na situação de quadro, ao abrigo do artigo 172.º do EMFAR.
 
-Fica posicionado na lista geral de antiguidades do seu quadro especial à esquerda do coronel infantaria, 15372686, Nuno Correia Barrento de Lemos Pires.
+Fica posicionado na lista geral de antiguidades do seu quadro especial à esquerda do coronel infantaria, [número], [nome].
 
 A presente promoção é efetuada ao abrigo do disposto no n.º 7 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro (Orçamento do Estado para 2013) e na sequência da autorização concedida pelo [Despacho n.º 7178/2013](https://diariodarepublica.pt/dr/detalhe/despacho/7178-2013-962481), de 24 de maio, de Suas Excelências os Ministros de Estado e das Finanças e da Defesa Nacional, publicado no Diário da República, 2.ª série, n.º 107, de 04 de junho de 2013.
 

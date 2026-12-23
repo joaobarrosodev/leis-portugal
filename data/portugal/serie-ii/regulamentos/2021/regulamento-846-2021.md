@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -439,6 +441,6 @@ Licenças de gatos - 5,00 (euro).
 
 Espaço Cultural - 3,00 (euro) Hora.
 
-1 de abril de 2021. - Pela Junta de Freguesia de Sesimbra (Santiago): Laura Pinto Correia, Presidente - José Manuel Martelo Correia Lopes, Secretário - Maria Lurdes Almeida Pereira, Tesoureira.
+1 de abril de 2021. - Pela Junta de Freguesia de Sesimbra (Santiago): [nome], Presidente - [nome], Secretário - [nome], Tesoureira.
 
 314513501

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -426,7 +428,7 @@ b) O alinhamento do conjunto de edificações desde que a faixa definida não te
 
 2 - Nos termos do disposto na alínea i) do n.º 1 e n.º 3 do artigo 6.º-A do Regime Jurídico da Urbanização e da Edificação, consideram-se obras de escassa relevância urbanística as seguintes:
 
-a) As obras situadas fora dos perímetros urbanos definidos em sede do PDM de Gouveia, da área de intervenção do P.U. de Gouveia e demais zonas abrangidas por planos de urbanização de pormenor e ou abrangidos por loteamentos, que consistam em construções ligeiras de um só piso, respeitantes a explorações agrícolas ou pecuárias, entende-se por construções ligeiras as edificações sumárias e autónomas, tais como barracões (casa de arrumos), telheiros, alpendres, arrecadações, capoeiras, abrigos para animais domésticos, de estimação, de caça ou de guarda, com área igual ou inferior a 20 m2, com pé-direito de 2,50 metros de altura e altura máxima de 3,00 metros. Caso estas edificações se insiram em área de PNSE, REN e RAN, necessitam da respetiva autorização;
+a) As obras situadas fora dos perímetros urbanos definidos em sede do PDM de Gouveia, da área de intervenção do P.U. de Gouveia e demais zonas abrangidas por planos de urbanização de pormenor e ou abrangidos por loteamentos, que consistam em construções ligeiras de um só piso, respeitantes a explorações agrícolas ou pecuárias, entende-se por construções ligeiras as edificações sumárias e autónomas, tais como barracões (casa de arrumos), telheiros, alpendres, arrecadações, capoeiras, abrigos para animais domésticos, de estimação, de caça ou de guarda, com área igual ou inferior a 20 m2, com pé-direito de 2,50 metros de altura e altura máxima de 3,00 metros. Caso estas edificações se insiram em área de PNSE, [nome], necessitam da respetiva autorização;
 
 b) As churrasqueiras com uma área coberta inferior ou igual a 15 m2;
 
@@ -550,7 +552,7 @@ i) Peças escritas - formato PDF, DOC DOCX, ou outros que sejam previamente acor
 
 ii) Peças desenhadas - formato DWG, DWF, DGN, SHP, DXF, ou outros que sejam previamente acordados com os serviços municipais;
 
-iii) As plantas de implantação (edificações) ou de síntese (loteamentos) devem estar georreferenciados com ligação à rede geodésica nacional, recorrendo ao Sistema de Coordenadas Lisboa Hayford Gauss IGeoE.
+iii) As plantas de implantação (edificações) ou de síntese (loteamentos) devem estar georreferenciados com ligação à rede geodésica nacional, recorrendo ao Sistema de Coordenadas Lisboa [nome] IGeoE.
 
 4 - Devem ainda ser juntos ao pedido os elementos complementares que se mostrem necessários à correta compreensão do mesmo, nomeadamente:
 
@@ -758,7 +760,7 @@ c) Apresentem um pé-direito máximo de 2,60 m, em casos de tetos horizontais e 
 
 ###### Artigo 24.º — Alinhamentos
 
-1 - Sem prejuízo do estipulado por demais legislação aplicável, os alinhamentos para construções de novas edificações, dentro dos aglomerados urbanos e centros urbanos, definidos na planta de ordenamento do PDM e PU de Gouveia, são definidos:
+1 - Sem prejuízo do estipulado por demais legislação aplicável, os alinhamentos para construções de novas edificações, dentro dos aglomerados urbanos e centros urbanos, definidos na planta de ordenamento do PDM e [nome], são definidos:
 
 a) Pelo alinhamento preexistente, determinado por edifícios contíguos fisicamente consolidados, implantados em ambos os lados da parcela na respetiva frente urbana;
 
@@ -1034,7 +1036,7 @@ Nas situações referidas no artigo 88.º do Regime Jurídico da Urbanização e
 
 Zona A - Aglomerado Urbano coincidente com o perímetro da cidade de Gouveia definido no PDM e PU, onde se incluem as áreas urbanizáveis, áreas de terciário e espaço industrial até ao limite da EN17;
 
-Zona B - Área urbana ou urbanizável do aglomerado de Vila Nova de Tazem, São Paio, Cativelos, Nespereira, Vinhó e Arcozelo da Serra, bem como restantes áreas urbanas ou urbanizáveis e Área de Terciário (contigua à EN17 junto ao cruzamento entre a EN17 e a EN 330), conforme delimitação dos perímetros constantes no PDM Gouveia;
+Zona B - Área urbana ou urbanizável do aglomerado de Vila Nova de Tazem, São Paio, Cativelos, Nespereira, Vinhó e Arcozelo da Serra, bem como restantes áreas urbanas ou urbanizáveis e Área de Terciário (contigua à EN17 junto ao cruzamento entre a EN17 e a EN 330), conforme delimitação dos perímetros constantes no PDM [nome];
 
 Zona C - Restantes áreas do concelho.
 

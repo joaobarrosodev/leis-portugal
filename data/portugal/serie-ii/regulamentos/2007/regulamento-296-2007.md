@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,15 +143,15 @@ a) Que a figura das zonas de estacionamento de duração limitada, instituída p
 
 b) Que nos termos do disposto no artigo 70.º, n.º 2, do Código da Estrada "os parques e zonas de estacionamento podem ser afectos a veículos de determinada categoria e ter utilização limitada no tempo, bem como sujeita ao pagamento de uma taxa, nos termos fixados em regulamento";
 
-c) Que, nos termos do disposto na cláusula 10.ª do contrato escrito de empreitada, que tem por objecto a execução da empreitada de construção do Centro Cultural de Ílhavo, celebrado em 29 de Abril de 2005 entre o município de Ílhavo e o consórcio constituído pelas sociedades J. Gomes - Sociedade de Construções do Cavado, S. A., e Alexandre Barbosa Borges, S. A., na redacção que lhe foi dada pela adenda outorgada entre ambos os outorgantes, em 26 de Julho de 2005, foi acordado que o município de Ílhavo deveria promover, até à recepção provisória da obra, a exploração e assinatura de um contrato de direito de exploração do parque de estacionamento do Centro Cultural de Ílhavo, incluindo o direito de exploração de zona de parqueamento à superfície;
+c) Que, nos termos do disposto na cláusula 10.ª do contrato escrito de empreitada, que tem por objecto a execução da empreitada de construção do Centro Cultural de Ílhavo, celebrado em 29 de Abril de 2005 entre o município de Ílhavo e o consórcio constituído pelas sociedades [nome] - Sociedade de Construções do Cavado, S. A., e [nome], S. A., na redacção que lhe foi dada pela adenda outorgada entre ambos os outorgantes, em 26 de Julho de 2005, foi acordado que o município de Ílhavo deveria promover, até à recepção provisória da obra, a exploração e assinatura de um contrato de direito de exploração do parque de estacionamento do Centro Cultural de Ílhavo, incluindo o direito de exploração de zona de parqueamento à superfície;
 
 d) Que, nos termos do disposto na cláusula 11.ª do aludido contrato de empreitada, nele se consideram integrados, em tudo quanto por ele não for explícita ou implicitamente contrariado, o projecto, o caderno de encargos e os demais elementos patentes a concurso;
 
-e) Que, nos termos do disposto nas condições de execução da referida empreitada, "como forma do pagamento da empreitada a Câmara Municipal" entregou à empresa vencedora do concurso (o referido consórcio constituído pelas sociedades J. Gomes Sociedade de Construções do Cavado, S. A., e Alexandre Barbosa Borges, S. A.) "a exploração por 50 anos do parque de estacionamento que fica na cave, bem como a exploração do estacionamento à superfície";
+e) Que, nos termos do disposto nas condições de execução da referida empreitada, "como forma do pagamento da empreitada a Câmara Municipal" entregou à empresa vencedora do concurso (o referido consórcio constituído pelas sociedades [nome], S. A., e [nome], S. A.) "a exploração por 50 anos do parque de estacionamento que fica na cave, bem como a exploração do estacionamento à superfície";
 
 f) Que, de acordo com o que dispõe a cláusula 2.1 do caderno de encargos da dita empreitada "a concessão não poderá ser transmitida, total ou parcialmente, sem a autorização expressa da Câmara Municipal de Ílhavo";
 
-g) Que, por comunicação de 19 de Fevereiro de 2007, o consórcio J. Gomes - Sociedade de Construções do Cavado, S. A./Alexandre Barbosa Borges, S. A., requereu à Câmara Municipal de Ílhavo autorização para transmitir para a sociedade ILLIPARK - Parques de Estacionamento. Lda., os direitos de exploração do parque de estacionamento do Centro Cultural de Ílhavo, bem como a exploração do estacionamento à superfície;
+g) Que, por comunicação de 19 de Fevereiro de 2007, o consórcio [nome] - Sociedade de Construções do Cavado, S. A./[nome], S. A., requereu à Câmara Municipal de Ílhavo autorização para transmitir para a sociedade ILLIPARK - Parques de Estacionamento. Lda., os direitos de exploração do parque de estacionamento do Centro Cultural de Ílhavo, bem como a exploração do estacionamento à superfície;
 
 h) Que, por deliberação de 26 de Fevereiro de 2007, a Câmara Municipal de Ílhavo concedeu ao consórcio requerente a autorização solicitada;
 

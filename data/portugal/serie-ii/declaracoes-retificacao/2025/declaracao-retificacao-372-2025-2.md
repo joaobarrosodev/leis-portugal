@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ Retificação do Despacho n.º 3238/2025, referente à nomeação em comissão d
 
 Por ter sido publicado com inexatidão, no Diário da República, 2.ª série, n.º 50, de 12 de março de 2025, o teor do texto do Despacho n.º 3238/2025, retifica-se que onde se lê:
 
-«Face ao exposto, à análise global dos documentos apresentados pelo candidato e à proposta apresentada pelo júri, nomeio a Dr.ª Maria de Fátima Matos da Rosa, para o cargo de Chefe de Unidade de Serviço Jurídico, com efeitos a partir da presente data.»
+«Face ao exposto, à análise global dos documentos apresentados pelo candidato e à proposta apresentada pelo júri, nomeio a Dr.ª [nome], para o cargo de Chefe de Unidade de Serviço Jurídico, com efeitos a partir da presente data.»
 
 deve ler-se:
 
-«Face ao exposto, à análise global dos documentos apresentados pelo candidato e à proposta apresentada pelo júri, nomeio a Dr.ª Maria de Fátima Matos da Rosa, para o cargo de Chefe de Unidade de Serviço Jurídico, em comissão de serviço pelo período de três anos, com efeitos a partir da presente data.
+«Face ao exposto, à análise global dos documentos apresentados pelo candidato e à proposta apresentada pelo júri, nomeio a Dr.ª [nome], para o cargo de Chefe de Unidade de Serviço Jurídico, em comissão de serviço pelo período de três anos, com efeitos a partir da presente data.
 
-A nomeada, Maria de Fátima Matos da Rosa, fica autorizada a optar pelo vencimento base da sua categoria de origem, nos termos previstos no n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual.»
+A nomeada, [nome], fica autorizada a optar pelo vencimento base da sua categoria de origem, nos termos previstos no n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual.»
 
 31 de março de 2025. - A Presidente da Câmara, Ilda Maria Pinto Rodrigues Joaquim.
 

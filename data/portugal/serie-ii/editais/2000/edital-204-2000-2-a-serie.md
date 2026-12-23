@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,16 +144,16 @@ b) Ter experiência no ensino superior politécnico.
 
 Júri do concurso:
 
-Presidente - Prof.ª Doutora Maria Avelina Martins Ferreira Rainho, professora-coordenadora da área científica de Matemática da Escola Superior de Educação de Viseu.
+Presidente - Prof.ª [nome], professora-coordenadora da área científica de Matemática da Escola Superior de Educação de Viseu.
 
 Vogais efectivos:
 
-Mestre António Augusto Gaspar Ribeiro, professor-adjunto da área científica de Matemática da Escola Superior de Educação de Viseu.
+Mestre [nome], professor-adjunto da área científica de Matemática da Escola Superior de Educação de Viseu.
 
-Mestre José Luís Menezes Correia, professor-adjunto da área científica de Matemática da Escola Superior de Educação de Viseu.
+Mestre [nome], professor-adjunto da área científica de Matemática da Escola Superior de Educação de Viseu.
 
 Vogal suplente:
 
-Prof.ª Doutora Maria Paula Martins de Oliveira Carvalho, professora-coordenadora da área científica de Ciências da Natureza.
+Prof.ª [nome], professora-coordenadora da área científica de Ciências da Natureza.
 
 1 de Março de 2000. - O Presidente, João Pedro de Barros.

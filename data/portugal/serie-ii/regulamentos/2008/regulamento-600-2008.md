@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -532,7 +534,7 @@ Esgotados que estejam os critérios de apreciação definidos no Artigo 12.º de
 
 2 - Nesta Zona poderá ser obrigatória a instrução do projecto de loteamento ou de construção ou recuperação do edifício existente, com um projecto de tratamento das áreas livres que equacione os aspectos ambiental, funcional e de circulação e estacionamento, e que contribua para a qualificação do ambiente urbano, devendo as obrigações estabelecidas neste projecto constar do respectivo alvará de loteamento, quando for o caso e ficar concluídas até à data de concessão daquela licença.
 
-3 - A qualquer construção será exigida a realização das infra-estruturas próprias e, no caso de loteamentos, sê-lo-á, também, a construção da totalidade das infra-estruturas colectivas, ou sejam, Rede de Abastecimento de Águas e Redes de Saneamento e de Águas Pluviais, ficando as infra-estruturas eléctricas, de iluminação pública, telefónica e de gás, sujeitas às exigências das entidades competentes.
+3 - A qualquer construção será exigida a realização das infra-estruturas próprias e, no caso de loteamentos, sê-lo-á, também, a construção da totalidade das infra-estruturas colectivas, ou sejam, Rede de Abastecimento de [nome], ficando as infra-estruturas eléctricas, de iluminação pública, telefónica e de gás, sujeitas às exigências das entidades competentes.
 
 4 - Todas as infra-estruturas a construir pelos requerentes ficarão preparadas para ligação às redes públicas existentes ou a criar.
 

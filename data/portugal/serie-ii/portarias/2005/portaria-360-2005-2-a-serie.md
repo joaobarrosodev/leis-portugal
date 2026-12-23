@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 360/2005 (2.ª série)
 
-Portaria n.º 360/2005 (2.ª série). - Louvo o almirante José Manuel Garcia Mendes Cabeçadas pela forma exemplar, extraordinariamente competente, notável e dedicada como tem vindo a desempenhar as funções de Chefe do Estado-Maior-General das Forças Armadas.
+Portaria n.º 360/2005 (2.ª série). - Louvo o almirante [nome] pela forma exemplar, extraordinariamente competente, notável e dedicada como tem vindo a desempenhar as funções de Chefe do Estado-Maior-General das Forças Armadas.
 
 Oficial distinto, dotado de uma excelente formação moral, esmerada educação, nobreza de carácter e grande patriotismo, o almirante Cabeçadas confirmou as qualidades profissionais e humanas que vem revelando ao longo de uma brilhante carreira militar de mais de 43 anos - as quais foram, aliás, determinantes na escolha para os altos cargos que já ocupou e ocupa -, demonstrando uma grande lucidez, coerência e ponderação na tomada de decisões no exercício das exigentes funções de Chefe do Estado-Maior-General das Forças Armadas.
 
@@ -98,8 +100,8 @@ Igualmente de realçar, pela extraordinária importância que tem para a credibi
 
 Também no comando operacional das forças nacionais destacadas foi determinante a acção de comando firme, esclarecida e decidida do almirante Cabeçadas, deste modo garantindo o êxito e o prestígio obtido pelas Forças Armadas Portuguesas nos teatros de operações de Timor-Leste, da Bósnia e do Afeganistão em missões de apoio à paz e de ajuda humanitária, que são uma componente essencial da afirmação externa de Portugal no mundo contemporâneo. É particularmente de realçar neste âmbito o enorme cuidado colocado pelo almirante Cabeçadas nas directivas visando a preparação da força nacional destacada que integra desde o princípio de 2005 a força da OTAN no Kosovo, a preparação das forças portuguesas que participam na Força de Resposta da OTAN e das que poderão participar em operações integrando grupos multinacionais da União Europeia, bem como a participação nacional na Missão de Treino da OTAN no Iraque, uma participação que dá seguimento ao cuidado que vinha sendo posto no acompanhamento da situação naquele país.
 
-Pelo que fica expresso, é extremamente grato ao Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar considerar como altamente meritórios, extraordinários, excepcionalmente relevantes e distintíssimos os serviços prestados pelo almirante José Manuel Garcia Mendes Cabeçadas, que dão honra e lustre às Forças Armadas, à defesa nacional e ao País.
+Pelo que fica expresso, é extremamente grato ao Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar considerar como altamente meritórios, extraordinários, excepcionalmente relevantes e distintíssimos os serviços prestados pelo almirante [nome], que dão honra e lustre às Forças Armadas, à defesa nacional e ao País.
 
-Atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de ouro de serviços distintos o almirante José Manuel Garcia Mendes Cabeçadas.
+Atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de ouro de serviços distintos o almirante [nome].
 
 8 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

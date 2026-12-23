@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2478724:por
 title: Portaria n.º 830/2008
 short_title: null
-summary: Exoneração do brigadeiro-general Carlos Branco
+summary: Exoneração do brigadeiro-general [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,6 +99,6 @@ Ao abrigo do disposto nos artigos 41.º, n.º 1, e 44.º, n.º 1, da [Lei n.º 2
 
 Manda o Governo, pelo Ministro da Defesa Nacional, o seguinte:
 
-Exonerar o brigadeiro-general Carlos Manuel Martins Branco do cargo que desempenhava na missão ISAF, no Afeganistão, e para o qual foi nomeado, ao abrigo da Portaria n.º 1197/2007, de 4 de Outubro, publicada no Diário da República, 2.ª série, n.º 249, de 27 de Dezembro de 2007, em virtude de, na presente data, terminar as respectivas funções, cessando nesta mesma data, nos termos do artigo 70.º, n.º 1, alínea a), do Estatuto dos Militares das Forças Armadas, a sua graduação no actual posto.
+Exonerar o brigadeiro-general [nome] do cargo que desempenhava na missão ISAF, no Afeganistão, e para o qual foi nomeado, ao abrigo da Portaria n.º 1197/2007, de 4 de Outubro, publicada no Diário da República, 2.ª série, n.º 249, de 27 de Dezembro de 2007, em virtude de, na presente data, terminar as respectivas funções, cessando nesta mesma data, nos termos do artigo 70.º, n.º 1, alínea a), do Estatuto dos Militares das Forças Armadas, a sua graduação no actual posto.
 
 31 de Julho de 2008. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

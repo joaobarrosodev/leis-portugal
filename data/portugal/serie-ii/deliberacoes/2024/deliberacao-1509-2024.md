@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:896828788:por
 title: Deliberação n.º 1509/2024
 short_title: null
-summary: Cessação, a pedido do próprio, da nomeação em regime de substituição do licenciado Pedro Manuel Ribeiro Carvalho
-  de Valério Vilia no cargo de diretor do Departamento de Sistemas de Informação.
+summary: Cessação, a pedido do próprio, da nomeação em regime de substituição do licenciado [nome] no cargo de diretor do
+  Departamento de Sistemas de Informação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Nos termos do disposto na Orgânica e nos Estatutos da Agência para a Integraç
 
 Assim, ao abrigo do n.º 2 do artigo 5.º, do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com a alínea a) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e com o n.º 6 do artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o conselho diretivo da AIMA, IP, na sua sessão de 13 de setembro 2024, delibera:
 
-Cessar, a pedido do próprio, a nomeação em regime de substituição do licenciado, Pedro Manuel Ribeiro Carvalho de Valério Vilia, no cargo de Diretor do Departamento de Sistemas de Informação (DSI), da AIMA IP, com efeitos a partir de 31 de outubro de 2024.
+Cessar, a pedido do próprio, a nomeação em regime de substituição do licenciado, [nome], no cargo de Diretor do Departamento de Sistemas de Informação (DSI), da AIMA IP, com efeitos a partir de 31 de outubro de 2024.
 
 28 de outubro de 2024. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

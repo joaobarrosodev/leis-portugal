@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 # Portaria n.º 457/2012
 
-Os Concheiros de Muge, que compreendem os Concheiros da Moita do Sebastião, do Cabeço da Amoreira e do Cabeço da Arruda, encontram-se classificados como monumento nacional pelo [Decreto n.º 16/2011](https://diariodarepublica.pt/dr/detalhe/decreto/16-2011-673416), de 25 de maio.
+Os Concheiros de Muge, que compreendem os [nome], do [nome], encontram-se classificados como monumento nacional pelo [Decreto n.º 16/2011](https://diariodarepublica.pt/dr/detalhe/decreto/16-2011-673416), de 25 de maio.
 
 A zona especial de proteção (ZEP) abrange o troço do vale da ribeira de Muge, em que foram localizados em finais do século xix os concheiros mesolíticos, por se considerar que estes importantes sítios arqueológicos só podem ser compreendidos e usufruídos pelos numerosos visitantes que os procuram se enquadrados no seu contexto ecológico. Assim, embora a sua envolvente imediata já tenha sido fortemente antropizada, através da plantação de extensos arrozais no leito de cheia da ribeira de Muge, a concentração da exploração agrícola na orizicultura permitiu a regeneração do coberto vegetal natural na envolvente imediata do vale, que se aproxima muito do que existia durante o período em que se formaram os concheiros.
 

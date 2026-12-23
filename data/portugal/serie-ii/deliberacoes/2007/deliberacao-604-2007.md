@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 604/2007
 
-Por deliberação do conselho de administração de 14 de Março de 2007, foram José Manuel Pereira Aguiar, Paula Maria Alves Mendonça Teixeira e Delmina da Conceição Afonso, enfermeiros-chefes, nomeados adjuntos do enfermeiro-director dos serviços de enfermagem. (Isento de fiscalização prévia do Tribunal de Contas)
+Por deliberação do conselho de administração de 14 de Março de 2007, foram [nome], [nome], enfermeiros-chefes, nomeados adjuntos do enfermeiro-director dos serviços de enfermagem. (Isento de fiscalização prévia do Tribunal de Contas)
 
 19 de Março de 2007. - O Vogal Executivo, Nuno Valença Pinto Ferreira.

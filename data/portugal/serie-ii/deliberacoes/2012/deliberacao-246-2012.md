@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1765852:por
 title: Deliberação n.º 246/2012
 short_title: null
-summary: O conselho de diretivo delega na licenciada Maria Manuela das Neves Nunes, nomeada para o exercício do cargo de diretora
-  do Departamento de Instalações e Equipamentos da ARSLVT, I. P., diversas competências
+summary: O conselho de diretivo delega na licenciada [nome], nomeada para o exercício do cargo de diretora do Departamento
+  de Instalações e Equipamentos da ARSLVT, I. P., diversas competências
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,9 +117,9 @@ validation:
 
 # Deliberação n.º 246/2012
 
-No uso das faculdades conferidas pelo n.º 3 do artigo 1.º e n.º 4 do artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de maio, pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e republicada em anexo ao [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de abril, artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, alínea f) do artigo 14.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro e artigos 109.º e 110.º do Código dos Contratos Públicos, e em conformidade com o disposto nos artigos 36.º e 37.º do Código de Procedimento Administrativo, o Conselho de Diretivo delega na Licenciada Maria Manuela das Neves Nunes, nomeada para o exercício do cargo de Diretora do Departamento de Instalações e Equipamentos, as seguintes competências:
+No uso das faculdades conferidas pelo n.º 3 do artigo 1.º e n.º 4 do artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de maio, pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e republicada em anexo ao [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de abril, artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, alínea f) do artigo 14.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro e artigos 109.º e 110.º do Código dos Contratos Públicos, e em conformidade com o disposto nos artigos 36.º e 37.º do Código de Procedimento Administrativo, o Conselho de Diretivo delega na Licenciada [nome], nomeada para o exercício do cargo de Diretora do Departamento de Instalações e Equipamentos, as seguintes competências:
 
-1 - O Conselho de Diretivo delega na Licenciada Maria Manuela das Neves Nunes, nomeada para o exercício do cargo de Diretora do Departamento de Instalações e Equipamentos, as seguintes competências:
+1 - O Conselho de Diretivo delega na Licenciada [nome], nomeada para o exercício do cargo de Diretora do Departamento de Instalações e Equipamentos, as seguintes competências:
 
 1.1 - Autorizar deslocações em serviço em território nacional, decorrentes das funções e competências próprias dos seus profissionais;
 

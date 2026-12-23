@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,135 +108,135 @@ No uso da competência prevista na alínea b) do n.º 1 do artigo 70.º do Estat
 
 «1 - A passagem à situação de disponibilidade dos trabalhadores da carreira de investigação e fiscalização do SEF inframencionados:
 
-Sandra Maria de Sousa Trindade Oliveira.
+[nome].
 
-Manuel Joaquim Preto.
+[nome].
 
-Luís Paulo Ribeiro Gouveia.
+[nome].
 
-Cláudia Cristina Seabra Martins Rocha.
+[nome].
 
-António Paulo Felgueiras da Costa.
+[nome].
 
-Francisco José Bonifácio Coelho.
+[nome].
 
-Eduardo José da Costa Esteves de Sá.
+[nome].
 
-António Jorge Andrade Martins.
+[nome].
 
-António Rodrigues Teixeira.
+[nome].
 
-Luís da Costa Rodrigues.
+[nome].
 
-Jaime João Carneiro Martins.
+[nome].
 
-Mário Carlos Alves das Neves.
+[nome].
 
-Adriano António Rodrigues Azevedo.
+[nome].
 
-António Luís André Cotocuanda.
+[nome].
 
-José Martins Aleixo.
+[nome].
 
-Hélio Pereira Morais.
+[nome].
 
-Augusto Paulo da Silva Moreira.
+[nome].
 
-Fernando Joaquim Neto Simões.
+[nome].
 
-Jorge Manuel Ferreira Silva.
+[nome].
 
-Maria de Fátima Machado Grilo.
+[nome].
 
-José Manuel Simões Batista.
+[nome].
 
-Francisco José Ramos Fernandes.
+[nome].
 
-Luís Fernando da Cunha Batista.
+[nome].
 
-Rui Manuel Anselmo Melro.
+[nome].
 
-João Carlos Marques Fernandes.
+[nome].
 
-Arnaldo Manuel Conde Guedes Oliveira Moreira.
+[nome].
 
-João Manuel Teixeira Gomes.
+[nome].
 
-Maria Agonia Castro Gonçalves Alvernaz.
+[nome].
 
-Carlos Alberto Morais.
+[nome].
 
-Carlos Manuel Pinheiro Martins.
+[nome].
 
-António José Carreiro Preto.
+[nome].
 
-António Manuel Borges Braz.
+[nome].
 
-Jaime Paulo Cerqueira Neves.
+[nome].
 
-Romualdo Cristo Lopes Belo dos Santos.
+[nome].
 
-Fernando Jorge Matos Fernandes.
+[nome].
 
-Nuno Miguel Silva Matos.
+[nome].
 
-Lúcio Manuel Silva Realinho.
+[nome].
 
-Paulo Jorge Silva Henriques.
+[nome].
 
-Luís Filipe Soares de Frias.
+[nome].
 
-Luís Filipe da Fonseca Quelhas.
+[nome].
 
-Maria Isabel Geria Serralheiro Salgado.
+[nome].
 
-António Joaquim Fonseca Ramalho.
+[nome].
 
-José Domingos Ramalho Salvador.
+[nome].
 
-Sónia Maria Maio Rei.
+[nome].
 
-Luís Manuel Sobral Cristóvão.
+[nome].
 
-Claudia Henriqueta F. B. Faria Van Der Heijden.
+[nome].
 
-Cristina Isabel Gatões Batista.
+[nome].
 
-Marina Maria Santos Nogueira Portugal.
+[nome].
 
-Ana Isabel Almeida Silva Correia.
+[nome].
 
-Maria da Graça Lima Neves Pais Almeida.
+[nome].
 
-Albertino Almeida Lourenço.
+[nome].
 
-António Jorge Nunes Portas.
+[nome].
 
-Nelson Luís Garção Gonçalves.
+[nome].
 
-João António Batista Dias.
+[nome].
 
-Gisela Margarida Machado Mota Oliveira.
+[nome].
 
-Maria Lurdes Correia Rosa Calado.
+[nome].
 
-Hélder Manuel Soares Rato.
+[nome].
 
-Acácio Patrício Pereira.
+[nome].
 
-Leonel Rodrigues Amado.
+[nome].
 
-Rui Jorge Nunes Duarte Afonso.
+[nome].
 
-Ema Paula Santos Pacheco.
+[nome].
 
-Maria Conceição Marra Bértolo.
+[nome].
 
-Luís Fernando Almeida Leal.
+[nome].
 
-Maria Alexandra Duarte Príncipe Ceia.
+[nome].
 
-Fernando Santos Amaral.»
+[nome].»
 
 2.º A presente declaração de retificação entra em vigor na data de entrada em vigor do [Despacho n.º 10549-A/2023](https://diariodarepublica.pt/dr/detalhe/despacho/10549-a-2023-222832805), de 13 de outubro, publicado no Diário da República, 2.ª série, n.º 199, suplemento, de 13 de outubro de 2023.
 

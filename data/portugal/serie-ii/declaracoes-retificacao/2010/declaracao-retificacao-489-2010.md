@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 489/2010
 
-Por ter saído com inexactidão o despacho n.º 3790/2010 no Diário da República, 2.ª série, n.º 42, de 2 de Março de 2010, a p. 9146, rectifica-se que onde se lê «Maria Helena Cavaleiro Costa Brandão Moura Ramos, posição 11.ª» deve ler-se «Maria Helena Cavaleiro Costa Brandão Moura Ramos, posição 13.ª», onde se lê «Maria de Lourdes Franquera Castro e Sousa, posição 11.ª» deve ler-se «Maria de Lurdes Franquera Castro e Sousa, posição 13.ª» e onde se lê «Júlio Guilherme Dias, posição 5.ª» deve ler-se «Júlio Guilherme Dias, posição 6.ª».
+Por ter saído com inexactidão o despacho n.º 3790/2010 no Diário da República, 2.ª série, n.º 42, de 2 de Março de 2010, a p. 9146, rectifica-se que onde se lê «[nome], posição 11.ª» deve ler-se «[nome], posição 13.ª», onde se lê «[nome], posição 11.ª» deve ler-se «[nome], posição 13.ª» e onde se lê «[nome], posição 5.ª» deve ler-se «[nome], posição 6.ª».
 
 2 de Março de 2010. - O Presidente, Alfredo Rodrigues Marques.
 

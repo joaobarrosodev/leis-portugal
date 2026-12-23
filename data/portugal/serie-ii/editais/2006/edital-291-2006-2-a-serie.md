@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,15 +146,15 @@ Presidente - Prof. Doutor Luciano Rodrigues de Almeida, presidente do Instituto 
 
 Vogais efectivos:
 
-Prof.ª Doutora Ana Maria Baptista Oliveira Dias Malva Vaz, professora-coordenadora da Escola Superior de Saúde Dr. Lopes Dias, do Instituto Politécnico de Castelo Branco.
+Prof.ª [nome], professora-coordenadora da Escola Superior de Saúde Dr. [nome], do Instituto Politécnico de Castelo Branco.
 
-Prof.ª Doutora Maria dos Anjos Coelho Rodrigues Dixe, professora-coordenadora da Escola Superior de Saúde do Instituto Politécnico de Leiria.
+Prof.ª [nome], professora-coordenadora da Escola Superior de Saúde do Instituto Politécnico de Leiria.
 
 Vogais suplentes:
 
-Prof. Doutor Baltazar Ricardo Monteiro, professor-adjunto da Escola Superior de Saúde do Instituto Politécnico de Leiria.
+Prof. [nome], professor-adjunto da Escola Superior de Saúde do Instituto Politécnico de Leiria.
 
-Prof. Doutor José Carlos Rodrigues Gomes, professor-adjunto da Escola Superior de Saúde do Instituto Politécnico de Leiria.
+Prof. [nome], professor-adjunto da Escola Superior de Saúde do Instituto Politécnico de Leiria.
 
 14 - Na ausência ou impedimento do presidente do júri, este será substituído nos termos legais.
 

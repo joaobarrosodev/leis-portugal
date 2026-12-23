@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 42/2002 (2.ª série) - AP
 
-Declaração n.º 42/2002 (2.ª série) - AP. - Para os devidos efeitos se declara que Clara Isabel Antunes Castanheiro, técnica de radiologia do Hospital de Santo André, Leiria, cessou o regime de acumulação de funções a partir de 31 de Outubro de 2002.
+Declaração n.º 42/2002 (2.ª série) - AP. - Para os devidos efeitos se declara que [nome], técnica de radiologia do Hospital de Santo André, Leiria, cessou o regime de acumulação de funções a partir de 31 de Outubro de 2002.
 
 12 de Novembro de 2002. - A Administradora-Delegada, Maria de Jesus Marques.

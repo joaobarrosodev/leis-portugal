@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,11 +109,11 @@ Esta alteração foi registada em 22 de Abril de 2004, com o n.º 02.18.24.03/01
 
 ## ANEXO
 
-7 - Alteração ao quadro de pessoal - aprovado por maioria, com as abstenções dos Srs. Agostinho Neves, Engenheiro António Aidos, Nélson Ramos, Jorge Bordonhos, Manuel Lima e Virgílio Rodrigues. Votou contra o Sr. Guilherme Cruz.
+7 - Alteração ao quadro de pessoal - aprovado por maioria, com as abstenções dos Srs. [nome], Engenheiro [nome], [nome], [nome], [nome]. Votou contra o Sr. [nome].
 
 8 - Alteração ao Plano de Pormenor da Zona Industrial de Campia - lote A2 - aprovado por unanimidade.
 
-9 - Estatutos da grande área metropolitana de Viseu - aprovado por maioria, com as abstenções dos Srs. Virgílio Rodrigues, Dr. Mário Pereira, Alberto Correia, Celestino Vaz, Júlio Silva e Agostinho Neves.
+9 - Estatutos da grande área metropolitana de Viseu - aprovado por maioria, com as abstenções dos Srs. [nome], Dr. [nome], [nome], [nome], [nome].
 
 No final da presente reunião, quando eram 18 horas, procedeu-se à leitura em voz alta da presente minuta, tendo a mesma sido aprovada por unanimidade para efeitos imediatos, sendo assinada pela mesa da Assembleia.
 

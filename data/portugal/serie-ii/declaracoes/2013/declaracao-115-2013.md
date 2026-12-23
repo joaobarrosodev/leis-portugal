@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:962526:por
 title: Declaração n.º 115/2013
 short_title: null
-summary: Declaração de conclusão do período experimental - Ana Rita Ferreira e Carla Maria Estrela da Rocha Melo
+summary: Declaração de conclusão do período experimental - [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Declaração de conclusão do período experimental
 
-Para efeitos do disposto no n.º 6 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, por força do disposto no artigo 73.º do Regime, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, torna-se público que as trabalhadoras Ana Rita Carvalho Ferreira e Carla Maria Estrela da Rocha Melo concluíram, com sucesso, o período experimental na carreira e categoria de técnico superior, com a avaliação final de 16 valores, na sequência da celebração com este Instituto de contrato de trabalho em funções públicas por tempo indeterminado.
+Para efeitos do disposto no n.º 6 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, por força do disposto no artigo 73.º do Regime, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, torna-se público que as trabalhadoras [nome] concluíram, com sucesso, o período experimental na carreira e categoria de técnico superior, com a avaliação final de 16 valores, na sequência da celebração com este Instituto de contrato de trabalho em funções públicas por tempo indeterminado.
 
 A presente declaração de conclusão do período experimental foi homologada por despacho de 4 de outubro de 2012 do vice-presidente deste Instituto.
 

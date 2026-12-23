@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 488/2003. - Devidamente homologada por deliberação de 12 de Março de 2003 do conselho de administração do Hospital Pedro Hispano, S. A., publica-se, para os devidos efeitos, a classificação final do internato complementar de cirurgia geral (época de Janeiro) do seguinte médico (isento de fiscalização prévia do Tribunal de Contas):
 
-José Manuel Gil Cardoso Soares Oliveira - 19,2 valores.
+[nome] - 19,2 valores.
 
 17 de Março de 2003. - A Administradora, Cristina Fiúza Branco.

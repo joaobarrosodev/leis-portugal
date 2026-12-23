@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -550,7 +552,7 @@ QUADRO N.º 2
 |  | 10 |  |  |  |  | 4 | 4 |  |
 | SD |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | 4 |  |  |
-| Tópicos de Probabilidade/Probability Topics | Est | 1.º | 1.º Semestre | 84 | AD | 22 | 3 | Obrigatória/Mandatory |
+| Tópicos de Probabilidade/[nome] | Est | 1.º | 1.º Semestre | 84 | AD | 22 | 3 | Obrigatória/Mandatory |
 |  | 12 |  |  |  |  | 3 | 4 |  |
 | SD |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | 3 |  |  |
@@ -558,7 +560,7 @@ QUADRO N.º 2
 |  | 20 |  |  |  |  | 4 | 5 |  |
 | SD |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | 6 |  |  |
-| Opção 1/Option 1 | OL ou Apl | 1.º | 1.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional |
+| Opção 1/[nome] 1 | OL ou Apl | 1.º | 1.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional |
 |  | 10 |  |  |  |  | 4 | 4 |  |
 | SD |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | 4 |  |  |
@@ -578,15 +580,15 @@ QUADRO N.º 2
 |  | 20 |  |  |  |  | 5 | 5 |  |
 | SD |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | 5 |  |  |
-| Opção 2/Option 2 | OL ou Est ou Apl | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional |
+| Opção 2/[nome] 2 | OL ou Est ou Apl | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional |
 |  | 10 |  |  |  |  | 4 | 4 |  |
 | SD |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | 4 |  |  |
-| Opção 3/Option 3 | OL ou Est ou Apl | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional |
+| Opção 3/[nome] 3 | OL ou Est ou Apl | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional |
 |  | 10 |  |  |  |  | 4 | 4 |  |
 | SD |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | 4 |  |  |
-| Opção 4/Option 4 | OL ou Est ou Apl | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional |
+| Opção 4/[nome] 4 | OL ou Est ou Apl | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional |
 |  | 10 |  |  |  |  | 4 | 4 |  |
 | SD |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | 4 |  |  |
@@ -606,11 +608,11 @@ QUADRO N.º 2
 |  | 20 |  |  |  |  | 5 | 5 |  |
 | SD |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | 5 |  |  |
-| Opção 5/Option 5 | OL ou Apl | 2.º | 1.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional |
+| Opção 5/[nome] 5 | OL ou Apl | 2.º | 1.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional |
 |  | 10 |  |  |  |  | 4 | 4 |  |
 | SD |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | 4 |  |  |
-| Opção 6/Option 6 | OL ou Apl | 2.º | 1.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional |
+| Opção 6/[nome] 6 | OL ou Apl | 2.º | 1.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional |
 |  | 10 |  |  |  |  | 4 | 4 |  |
 | SD |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | 4 |  |  |
@@ -619,7 +621,7 @@ QUADRO N.º 2
 | SD |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |
 
-Unidades Curriculares Opcionais/Optional Curricular Units
+Unidades Curriculares Opcionais/[nome]
 
 QUADRO N.º 3
 
@@ -627,7 +629,7 @@ QUADRO N.º 3
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total(5) | Contacto/Contact Hours (6) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | T | TP | PL | TC | S | E | OT | O | Horas totais de contacto/Total Contact Hours |  |  |  |  |  |  |  |  |
-| Opção 1/Option 1 | Estatística Computacional/Computational Statistics | Apl | 1.º | 1.º Semestre | 84 | AD | 28 | 3 | Optativa/Optional (a) |  |  |  |  |  |  |  |
+| Opção 1/[nome] 1 | Estatística Computacional/Computational Statistics | Apl | 1.º | 1.º Semestre | 84 | AD | 28 | 3 | Optativa/Optional (a) |  |  |  |  |  |  |  |
 |  |  | 10 |  |  |  |  | 6 | 8 |  |  |  |  |  |  |  |  |
 |  | SD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |
@@ -643,11 +645,11 @@ QUADRO N.º 3
 |  |  | 10 |  |  |  |  | 4 | 4 |  |  |  |  |  |  |  |  |
 |  | SD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |
-|  | Opção Livre 1/Free Option 1 | OL ou Apl | 1.º | 1.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional (a) |  |  |  |  |  |  |  |
+|  | Opção Livre 1/[nome] 1 | OL ou Apl | 1.º | 1.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional (a) |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | 10 |  |  |  |  | 4 | 4 |  |  |  |
 |  |  |  |  |  |  | SD |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  | 4 |  |  |  |  |
-| Opção 2/Option 2 | Métodos Não Paramétricos/Non-Parametric Methods | Est | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional (b) |  |  |  |  |  |  |  |
+| Opção 2/[nome] 2 | Métodos Não Paramétricos/Non-Parametric Methods | Est | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional (b) |  |  |  |  |  |  |  |
 |  |  | 10 |  |  |  | 4 | 4 |  |  |  |  |  |  |  |  |  |
 | SD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |  |
@@ -659,11 +661,11 @@ QUADRO N.º 3
 |  | 10 |  |  |  |  | 4 | 4 |  |  |  |  |  |  |  |  |  |
 | SD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |  |
-| Opção Livre 2/Free Option 2 | OL ou Est ou Apl | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional b) |  |  |  |  |  |  |  |  |
+| Opção Livre 2/[nome] 2 | OL ou Est ou Apl | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional b) |  |  |  |  |  |  |  |  |
 |  | 10 |  |  |  |  | 4 | 4 |  |  |  |  |  |  |  |  |  |
 | SD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |  |
-| Opção 3/Option 3 | Métodos Não Paramétricos/Non-Parametric Methods | Est | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional (c) |  |  |  |  |  |  |  |
+| Opção 3/[nome] 3 | Métodos Não Paramétricos/Non-Parametric Methods | Est | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional (c) |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | 10 |  |  |  | 4 | 4 |  |  |  |  |
 |  |  |  |  |  |  | SD |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  | 4 |  |  |  |  |
@@ -675,11 +677,11 @@ QUADRO N.º 3
 |  |  | 10 |  |  |  |  | 4 | 4 |  |  |  |  |  |  |  |  |
 |  | SD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |
-|  | Opção Livre 2/Free Option 2 | OL ou Est ou Apl | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional (c) |  |  |  |  |  |  |  |
+|  | Opção Livre 2/[nome] 2 | OL ou Est ou Apl | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional (c) |  |  |  |  |  |  |  |
 |  |  | 10 |  |  |  |  | 4 | 4 |  |  |  |  |  |  |  |  |
 |  | SD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |
-| Opção 4/Option 4 | Métodos Não Paramétricos/Non-Parametric Methods | Est | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional (d) |  |  |  |  |  |  |  |
+| Opção 4/[nome] 4 | Métodos Não Paramétricos/Non-Parametric Methods | Est | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional (d) |  |  |  |  |  |  |  |
 |  |  |  | 10 |  |  |  | 4 | 4 |  |  |  |  |  |  |  |  |
 |  | SD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |
@@ -691,11 +693,11 @@ QUADRO N.º 3
 |  |  | 10 |  |  |  |  | 4 | 4 |  |  |  |  |  |  |  |  |
 |  | SD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |
-|  | Opção Livre 2/Free Option 2 | OL ou Est ou Apl | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional (d) |  |  |  |  |  |  |  |
+|  | Opção Livre 2/[nome] 2 | OL ou Est ou Apl | 1.º | 2.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional (d) |  |  |  |  |  |  |  |
 |  |  | 10 |  |  |  |  | 4 | 4 |  |  |  |  |  |  |  |  |
 |  | SD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |
-| Opção 5/Option 5 | Estatística Computacional/Computational Statistics | Apl | 1.º | 1.º Semestre | 84 | AD | 28 | 3 | Optativa/Optional (e) |  |  |  |  |  |  |  |
+| Opção 5/[nome] 5 | Estatística Computacional/Computational Statistics | Apl | 1.º | 1.º Semestre | 84 | AD | 28 | 3 | Optativa/Optional (e) |  |  |  |  |  |  |  |
 |  |  | 10 |  |  |  |  | 6 | 8 |  |  |  |  |  |  |  |  |
 |  | SD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |
@@ -711,11 +713,11 @@ QUADRO N.º 3
 |  |  | 10 |  |  |  |  | 4 | 4 |  |  |  |  |  |  |  |  |
 |  | SD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |
-|  | Opção Livre 1/Free Option 1 | OL ou Apl | 1.º | 1.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional (e) |  |  |  |  |  |  |  |
+|  | Opção Livre 1/[nome] 1 | OL ou Apl | 1.º | 1.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional (e) |  |  |  |  |  |  |  |
 |  |  | 10 |  |  |  |  | 4 | 4 |  |  |  |  |  |  |  |  |
 |  | SD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |
-| Opção 6/Option 6 | Estatística Computacional/Computational Statistics | Apl | 1.º | 1.º Semestre | 84 | AD | 28 | 3 | Optativa/Optional (f) |  |  |  |  |  |  |  |
+| Opção 6/[nome] 6 | Estatística Computacional/Computational Statistics | Apl | 1.º | 1.º Semestre | 84 | AD | 28 | 3 | Optativa/Optional (f) |  |  |  |  |  |  |  |
 |  |  | 10 |  |  |  |  | 6 | 8 |  |  |  |  |  |  |  |  |
 |  | SD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |
@@ -731,22 +733,22 @@ QUADRO N.º 3
 |  |  | 10 |  |  |  |  | 4 | 4 |  |  |  |  |  |  |  |  |
 |  | SD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |
-|  | Opção Livre 1/Free Option 1 | OL ou Apl | 1.º | 1.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional (f) |  |  |  |  |  |  |  |
+|  | Opção Livre 1/[nome] 1 | OL ou Apl | 1.º | 1.º Semestre | 84 | AD | 22 | 3 | Optativa/Optional (f) |  |  |  |  |  |  |  |
 |  |  | 10 |  |  |  |  | 4 | 4 |  |  |  |  |  |  |  |  |
 |  | SD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |
 
-(a) O estudante deverá realizar 3 ECTS de entre as UC opcionais indicadas na lista da Opção 1 ou outras das mesmas áreas científicas que venham a ser aprovadas pelo Conselho Científico da NOVA FCT/The student must complete 3 ECTS from among the curricular units that integrate the Option 1 list, or others from the same scientific areas that may be approved by the Scientific Council of NOVA FCT.
+(a) O estudante deverá realizar 3 ECTS de entre as UC opcionais indicadas na lista da Opção 1 ou outras das mesmas áreas científicas que venham a ser aprovadas pelo Conselho Científico da NOVA FCT/The student must complete 3 ECTS from among the curricular units that integrate the [nome] 1 list, or others from the same scientific areas that may be approved by the Scientific Council of NOVA FCT.
 
-(b) O estudante deverá realizar 3 ECTS de entre as UC opcionais indicadas na lista da Opção 2 ou outras das mesmas áreas científicas que venham a ser aprovadas pelo Conselho Científico da NOVA FCT/The student must complete 3 ECTS from among the curricular units that integrate the Option 2 list, or others from the same scientific areas that may be approved by the Scientific Council of NOVA FCT.
+(b) O estudante deverá realizar 3 ECTS de entre as UC opcionais indicadas na lista da Opção 2 ou outras das mesmas áreas científicas que venham a ser aprovadas pelo Conselho Científico da NOVA FCT/The student must complete 3 ECTS from among the curricular units that integrate the [nome] 2 list, or others from the same scientific areas that may be approved by the Scientific Council of NOVA FCT.
 
-(c) O estudante deverá realizar 3 ECTS de entre as UC opcionais indicadas na lista da Opção 3 ou outras das mesmas áreas científicas que venham a ser aprovadas pelo Conselho Científico da NOVA FCT/The student must complete 3 ECTS from among the curricular units that integrate the Option 3 list, or others from the same scientific areas that may be approved by the Scientific Council of NOVA FCT.
+(c) O estudante deverá realizar 3 ECTS de entre as UC opcionais indicadas na lista da Opção 3 ou outras das mesmas áreas científicas que venham a ser aprovadas pelo Conselho Científico da NOVA FCT/The student must complete 3 ECTS from among the curricular units that integrate the [nome] 3 list, or others from the same scientific areas that may be approved by the Scientific Council of NOVA FCT.
 
-(d) O estudante deverá realizar 3 ECTS de entre as UC opcionais indicadas na lista da Opção 4 ou outras das mesmas áreas científicas que venham a ser aprovadas pelo Conselho Científico da NOVA FCT/The student must complete 3 ECTS from among the curricular units that integrate the Option 4 list, or others from the same scientific areas that may be approved by the Scientific Council of NOVA FCT.
+(d) O estudante deverá realizar 3 ECTS de entre as UC opcionais indicadas na lista da Opção 4 ou outras das mesmas áreas científicas que venham a ser aprovadas pelo Conselho Científico da NOVA FCT/The student must complete 3 ECTS from among the curricular units that integrate the [nome] 4 list, or others from the same scientific areas that may be approved by the Scientific Council of NOVA FCT.
 
-(e) O estudante deverá realizar 3 ECTS de entre as UC opcionais indicadas na lista da Opção 5 ou outras das mesmas áreas científicas que venham a ser aprovadas pelo Conselho Científico da NOVA FCT/The student must complete 3 ECTS from among the curricular units that integrate the Option 5 list, or others from the same scientific areas that may be approved by the Scientific Council of NOVA FCT.
+(e) O estudante deverá realizar 3 ECTS de entre as UC opcionais indicadas na lista da Opção 5 ou outras das mesmas áreas científicas que venham a ser aprovadas pelo Conselho Científico da NOVA FCT/The student must complete 3 ECTS from among the curricular units that integrate the [nome] 5 list, or others from the same scientific areas that may be approved by the Scientific Council of NOVA FCT.
 
-(f) O estudante deverá realizar 3 ECTS de entre as UC opcionais indicadas na lista da Opção 6 ou outras das mesmas áreas científicas que venham a ser aprovadas pelo Conselho Científico da NOVA FCT/The student must complete 3 ECTS from among the curricular units that integrate the Option 6 list, or others from the same scientific areas that may be approved by the Scientific Council of NOVA FCT.
+(f) O estudante deverá realizar 3 ECTS de entre as UC opcionais indicadas na lista da Opção 6 ou outras das mesmas áreas científicas que venham a ser aprovadas pelo Conselho Científico da NOVA FCT/The student must complete 3 ECTS from among the curricular units that integrate the [nome] 6 list, or others from the same scientific areas that may be approved by the Scientific Council of NOVA FCT.
 
 (1) Designação
 

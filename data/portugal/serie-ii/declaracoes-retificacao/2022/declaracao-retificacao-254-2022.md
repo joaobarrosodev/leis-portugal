@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter saído com inexatidão o [Aviso n.º 3935/2022](https://diariodarepublica.pt/dr/detalhe/aviso/3935-2022-179551942), publicado no Diário da República, 2.ª série, n.º 38, de 23 de fevereiro de 2022, referente ao procedimento concursal para provimento do cargo de direção intermédia de 3.º grau para o Gabinete de Recuperação do Centro Histórico, retifica-se o mesmo:
 
-Assim, onde se lê «Hélder José Faria Cortez» deve ler-se «Hélder José Faia Cortez».
+Assim, onde se lê «[nome]» deve ler-se «[nome]».
 
 10 de março de 2022. - A Chefe da Divisão de Recursos Humanos, Joana Isabel Monteiro.
 

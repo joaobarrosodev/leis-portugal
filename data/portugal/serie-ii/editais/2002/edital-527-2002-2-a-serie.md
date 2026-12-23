@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Edital n.º 527/2002 (2.ª série). - Nuno Manuel Grilo de Oliveira, presidente do Instituto Politécnico de Portalegre, torna público que, nos termos do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho:
 
-1 - Se encontra aberto, por um prazo de 30 dias a partir da data de publicação no Diário da República, concurso de provas públicas para recrutamento de um professor-adjunto para a área científica de Engenharia na vertente de Electrotecnia e Máquinas Eléctricas, na Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Portalegre.
+1 - Se encontra aberto, por um prazo de 30 dias a partir da data de publicação no Diário da República, concurso de provas públicas para recrutamento de um professor-adjunto para a área científica de Engenharia na vertente de [nome], na Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Portalegre.
 
 2 - Prazo de validade - o concurso é válido para o lugar em referência, caducando com o preenchimento do mesmo.
 
@@ -148,9 +150,9 @@ g) Trabalhos de investigação técnicos ou didácticos realizados - os elemento
 
 10 - Os critérios de selecção e ordenação dos candidatos terão em conta:
 
-a) Discussão de dois temas estritamente relacionados com a área de Electrotecnia e Máquinas Eléctricas, sorteados pelo júri, nos termos dos números seguintes;
+a) Discussão de dois temas estritamente relacionados com a área de [nome], sorteados pelo júri, nos termos dos números seguintes;
 
-b) Discussão de um estudo, proposto pelo candidato, que constitua uma actualização ou uma análise crítica original sobre tema compreendido na área de Electrotecnia e Máquinas Eléctricas;
+b) Discussão de um estudo, proposto pelo candidato, que constitua uma actualização ou uma análise crítica original sobre tema compreendido na área de [nome];
 
 c) Apreciação e discussão do curriculum vitae do candidato.
 
@@ -176,14 +178,14 @@ Presidente - Doutor Nuno Manuel Grilo de Oliveira, professor-adjunto, de nomeaç
 
 Vogais efectivos:
 
-Prof. Doutor Carlos Manuel Pereira Cabrita, professor auxiliar da Universidade da Beira Interior, Departamento de Electromecânica.
+Prof. [nome], professor auxiliar da Universidade da Beira Interior, Departamento de Electromecânica.
 
-Prof. Doutor Alexandre Borges de Miranda, professor auxiliar da Universidade da Beira Interior, Departamento de Electromecânica.
+Prof. [nome], professor auxiliar da Universidade da Beira Interior, Departamento de Electromecânica.
 
-Prof. Doutor Armando Pires, professor-coordenador sem agregação, de nomeação definitiva, da Escola Superior de Tecnologia do Instituto Politécnico de Setúbal.
+Prof. [nome], professor-coordenador sem agregação, de nomeação definitiva, da Escola Superior de Tecnologia do Instituto Politécnico de Setúbal.
 
-Prof. José Manuel Guerreiro Gonçalves, professor-adjunto da Escola Superior de Tecnologia de Faro, da Universidade do Algarve.
+Prof. [nome], professor-adjunto da Escola Superior de Tecnologia de Faro, da Universidade do Algarve.
 
-Mestre José Lopes de Carvalho, professor-coordenador sem agregação, de nomeação definitiva, da Escola Superior de Tecnologia e Gestão de Portalegre, área de Engenharia.
+Mestre [nome], professor-coordenador sem agregação, de nomeação definitiva, da Escola Superior de Tecnologia e Gestão de Portalegre, área de Engenharia.
 
 21 de Janeiro de 2002. - O Presidente do Instituto Politécnico de Portalegre, Nuno Manuel Grilo de Oliveira.

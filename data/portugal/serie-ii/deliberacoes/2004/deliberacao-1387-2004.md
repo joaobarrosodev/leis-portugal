@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1387/2004. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 21 de Outubro de 2004:
 
-Ana Maria Amaral, enfermeira gradudada do quadro de pessoal do extinto Hospital de São Teotónio, Viseu - autorizada a acumulação de funções como docente na Escola Superior de Enfermagem de Viseu, no período compreendido entre 29 de Novembro de 2004 e 4 de Fevereiro de 2005. (Isento de visto do Tribunal de Contas.)
+[nome], enfermeira gradudada do quadro de pessoal do extinto Hospital de São Teotónio, Viseu - autorizada a acumulação de funções como docente na Escola Superior de Enfermagem de Viseu, no período compreendido entre 29 de Novembro de 2004 e 4 de Fevereiro de 2005. (Isento de visto do Tribunal de Contas.)
 
 9 de Novembro de 2004. - O Administrador da Área de Recursos Humanos, Luís Botelho.

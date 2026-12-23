@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Portaria n.º 652/2000 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que o licenciado Paulo Henrique Serpa Marques Anastácio, do quadro de pessoal da Secretaria-Geral do ex-Ministério do Planeamento e da Administração do Território, provido no cargo de chefe de divisão do Gabinete Jurídico do Instituto Português da Juventude, reúne os requisitos legais para acesso à categoria de assessor principal e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do necessário lugar:
+Considerando que o licenciado [nome], do quadro de pessoal da Secretaria-Geral do ex-Ministério do Planeamento e da Administração do Território, provido no cargo de chefe de divisão do Gabinete Jurídico do Instituto Português da Juventude, reúne os requisitos legais para acesso à categoria de assessor principal e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do necessário lugar:
 
 Manda o Governo, pelos Ministros do Equipamento Social, do Planeamento e da Reforma do Estado e da Administração Pública, que seja criado no quadro de pessoal da Secretaria-Geral do ex-Ministério do Planeamento e da Administração do Território, a que se refere o mapa anexo I ao [Decreto-Lei n.º 272/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1991-681593), de 7 de Agosto, alterado pela [Portaria n.º 304/92](https://diariodarepublica.pt/dr/detalhe/portaria/304-1992-198307), de 6 de Abril, um lugar de assessor principal da carreira de consultor jurídico, a extinguir quando vagar.
 

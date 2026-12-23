@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2525701:por
 title: Deliberação n.º 675/2008
 short_title: null
-summary: Nomeação de Alexandra Araújo Marques da Silva Couto na categoria de Assistente de Pediatria
+summary: Nomeação de [nome] na categoria de Assistente de Pediatria
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração da Maternidade Dr. Alfredo da Costa de 21-02-2008, proferida por competência própria:
 
-Alexandra Araújo Marques da Silva Couto, Assistente Convidada a tempo parcial de 30 % da Faculdade de Medicina de Lisboa, em regime de contrato administrativo de provimento, nomeada definitivamente na categoria de Assistente de Pediatria da carreira médica hospitalar, escalão 1 - indíce 120 do quadro de pessoal da Maternidade Dr. Alfredo da Costa, em regime de tempo completo de 35 horas semanais, com produção de efeitos à data de aceitação da nomeação.
+[nome], Assistente Convidada a tempo parcial de 30 % da Faculdade de Medicina de Lisboa, em regime de contrato administrativo de provimento, nomeada definitivamente na categoria de Assistente de Pediatria da carreira médica hospitalar, escalão 1 - indíce 120 do quadro de pessoal da Maternidade Dr. Alfredo da Costa, em regime de tempo completo de 35 horas semanais, com produção de efeitos à data de aceitação da nomeação.
 
 26 de Fevereiro de 2008. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

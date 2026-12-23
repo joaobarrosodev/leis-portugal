@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,34 +96,34 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 TOCART:
 
-ASPOFG TOCART 135276 J, David Leite Dias, BA4.
+ASPOFG TOCART [número] J, [nome], BA4.
 
-ASPOFG TOCART 135278 E, Hélio Ramos Cruz, BA5.
+ASPOFG TOCART [número] E, [nome], BA5.
 
-ASPOFG TOCART 135272 F, Ricardo Daniel Sousa Santos, BA5.
+ASPOFG TOCART [número] F, [nome], BA5.
 
-ASPOFG TOCART 135275 L, Mónica Patrícia Baião Lopes, BA11.
+ASPOFG TOCART [número] L, [nome], BA11.
 
-ASPOFG TOCART 135273 D, Nuno Ricardo De Oliveira dos Santos Assunção, BA4.
+ASPOFG TOCART [número] D, [nome], BA4.
 
-ASPOFG TOCART 135270 K, Rodrigo Alexandre Marques Ferreira, BA4.
+ASPOFG TOCART [número] K, [nome], BA4.
 
-ASPOFG TOCART 135271 H, Mafalda Sofia Santos Monteiro, BA4.
+ASPOFG TOCART [número] H, [nome], BA4.
 
-ASPOFG TOCART 135106 A, Mariana Andreia Lopes Ferreira da Silva, BA1.
+ASPOFG TOCART [número] A, [nome], BA1.
 
 TODCI:
 
-ASPOFG TODCI 135282 C, Pedro Miguel Pereira Tavares, COFA.
+ASPOFG TODCI [número] C, [nome], COFA.
 
-ASPOFG TODCI 135274 B, Pedro Miguel Campos Couto, COFA.
+ASPOFG TODCI [número] B, [nome], COFA.
 
-ASPOFG TODCI 135104 E, Sónia Rodrigues Martins, COFA.
+ASPOFG TODCI [número] E, [nome], COFA.
 
-ASPOFG TODCI 134009 D, António Moisés Dos Santos Freire, COFA.
+ASPOFG TODCI [número] D, [nome], COFA.
 
-ASPOFG TODCI 135105 C, Francisco Luís Carvalho Ferreira, COFA.
+ASPOFG TODCI [número] C, [nome], COFA.
 
 Contam a antiguidade e os efeitos administrativos desde 7 de Julho de 2007.
 
-29 de Agosto de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, Jorge Manuel da Silva Fernandes Lessa, MGEN/PILAV.
+29 de Agosto de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], MGEN/PILAV.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,16 +138,16 @@ e) Trabalhos de investigação, técnicos ou didácticos, realizados. Os element
 
 9 - O júri do concurso tem a seguinte constituição:
 
-Presidente - Prof. Doutor Jorge Alberto Guerra Justino.
+Presidente - Prof. [nome].
 
 Vogais:
 
-Prof. Doutor António Paula-Brito, professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Prof. [nome], professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Prof. Doutor José Alves, professor-coordenador com agregação da ESEG - IPG.
+Prof. [nome], professor-coordenador com agregação da ESEG - IPG.
 
-Prof. Doutor João Pimentel, professor-coordenador com agregação da ESEV - IPV.
+Prof. [nome], professor-coordenador com agregação da ESEV - IPV.
 
-Prof. Doutor Pedro Sarmento, professor associado com agregação da FMH - UTL.
+Prof. [nome], professor associado com agregação da FMH - UTL.
 
 9 de Fevereiro de 2000. - O Presidente, Jorge Alberto Guerra Justino.

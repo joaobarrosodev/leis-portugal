@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Mais faz saber que nos termos e para os efeitos do artigo 118.º do Código do P
 
 Para constar se publica o presente e outros de igual teor que vão ser afixados nos lugares públicos do costume.
 
-E eu Maria Fernanda Mota Grilo Andrade Gomes, Assistente Técnico da Secção de Taxas e Licenças do Departamento Administrativo e Financeiro, o subscrevi.
+E eu [nome], Assistente Técnico da Secção de Taxas e Licenças do Departamento Administrativo e Financeiro, o subscrevi.
 
 26 de Junho de 2009. - A Presidente da Câmara, Maria Amélia Macedo Antunes.
 

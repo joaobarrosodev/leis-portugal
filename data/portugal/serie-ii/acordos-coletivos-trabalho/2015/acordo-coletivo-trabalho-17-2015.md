@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,9 +111,9 @@ Considerando que o SINTAP - Sindicato dos Trabalhadores da Administração Públ
 
 De acordo com o n.º 3, com o n.º 6 do artigo 364.º e com a alínea a) do n.º 2 do artigo 27.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, é livremente e de boa-fé celebrado o presente Acordo Coletivo de Empregador Público entre:
 
-Duarte Luís F. Caldeira Ferreira, na qualidade de Presidente da Junta de Freguesia de São Martinho, com sede em Caminho de São Martinho, n.º 61, 9000-273 Funchal, João Cunha e Silva, Vice-Presidente do Governo Regional da Madeira, na qualidade de membro do governo regional responsável pela área da Administração Pública e José Manuel Ventura Garcês, Secretário Regional do Plano e Finanças, na qualidade de membro do governo regional responsável pela área das finanças;
+[nome], na qualidade de Presidente da Junta de Freguesia de São Martinho, com sede em Caminho de São Martinho, n.º 61, 9000-273 Funchal, João Cunha e Silva, Vice-Presidente do Governo Regional da Madeira, na qualidade de membro do governo regional responsável pela área da Administração Pública e José Manuel Ventura Garcês, Secretário Regional do Plano e Finanças, na qualidade de membro do governo regional responsável pela área das finanças;
 
-Ricardo Jorge Teixeira de Freitas, na qualidade de Secretário Nacional do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades de Fins Públicos, respetivamente, com sede na Rua Damasceno Monteiro, n.º 114, 1170-113 Lisboa, Pessoa Coletiva n.º 501094644;
+[nome], na qualidade de Secretário Nacional do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades de Fins Públicos, respetivamente, com sede na Rua Damasceno Monteiro, n.º 114, 1170-113 Lisboa, Pessoa Coletiva n.º 501094644;
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -605,11 +607,11 @@ João Cunha e Silva; Vice-presidente do Governo Regional da Madeira, responsáve
 
 José Manuel Ventura Garcês, Secretário Regional do Plano e Finanças, responsável pela área das Finanças
 
-Duarte Luís F. Caldeira Ferreira, Presidente da Junta de Freguesia de São Martinho.
+[nome], Presidente da Junta de Freguesia de São Martinho.
 
 Pela Associação Sindical:
 
-Ricardo Jorge Teixeira de Freitas, na qualidade de Membro da Direção Nacional e Mandatário do SINTAP
+[nome], na qualidade de Membro da Direção Nacional e Mandatário do SINTAP
 
 Depositado em 4 de março de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 10/2015, a fls. 34 do Livro n.º 1.
 

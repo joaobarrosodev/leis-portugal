@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ Regulamento de Utilização do Pavilhão Gimnodesportivo do CSD de Câmara de Lo
 
 Preâmbulo
 
-Considerando que a 13 de novembro de 2017 foi celebrado um acordo de colaboração entre o Município de Câmara de Lobos e o Centro Social e Desportivo de Câmara de Lobos, adiante designado por CSD de Câmara de Lobos, através de um Contrato-Programa de Desenvolvimento Desportivo com o prévio conhecimento e autorização do Governo Regional, de 28 de abril de 2017, com vista a definir a gestão e utilização do Pavilhão Gimnodesportivo sito na rua Frei Pedro da Guarda, 51-A, sítio da Torre, freguesia e concelho de Câmara de Lobos;
+Considerando que a 13 de novembro de 2017 foi celebrado um acordo de colaboração entre o Município de Câmara de Lobos e o Centro Social e Desportivo de Câmara de Lobos, adiante designado por CSD de Câmara de Lobos, através de um Contrato-Programa de Desenvolvimento Desportivo com o prévio conhecimento e autorização do Governo Regional, de 28 de abril de 2017, com vista a definir a gestão e utilização do Pavilhão Gimnodesportivo sito na rua [nome], 51-A, sítio da Torre, freguesia e concelho de Câmara de Lobos;
 
 Considerando que para uma melhor prossecução do interesse público se torna indispensável a fixação de normas de funcionamento, cedência e utilização do referido pavilhão sob a gestão partilhada do Município de Câmara de Lobos e do CSD de Câmara de Lobos de acordo com os direitos e obrigações constantes no referido Contrato-Programa, por forma a obter uma adequada ocupação daquele espaço, da justa definição de prioridades na utilização, processo de requisição e dos deveres e competências dos utentes/utilizadores e dos funcionários e/ou entidades incumbidas de zelar por aquela infraestrutura, procurando evitar-se eventuais conflitos;
 

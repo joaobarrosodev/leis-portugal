@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,9 +87,9 @@ validation:
 
 Manda o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 09-12-2008, nos termos da alínea a) do N.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Alferes a seguir mencionados:
 
-ALF RC NIM 13922397, Carlos Alberto de Albuquerque e Clemente - RI 14;
+ALF RC NIM [número], [nome] - RI 14;
 
-ALF RC NIM 08378698, Nuno Rodrigo Meneses Pereira da Silva - EPI.
+ALF RC NIM [número], [nome] - EPI.
 
 Por subdelegação do Major General DARH, após subdelegação do Tenente General AGE, por delegação do General CEME.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 134/2009
 
 Por ter saído com inexactidão procede-se à rectificação do texto do aviso publicado com o n.º 30615/2008, na II serie do Diário da República n.º 251, de 30 de Dezembro de 2008:
 
-Assim, onde se lê «Ana Isabel da Silva Brito, com a categoria de auxiliar dos serviços gerais,» deverá ler-se «Ana Isabel da Silva Brito, com a categoria de auxiliar administrativo,».
+Assim, onde se lê «[nome], com a categoria de auxiliar dos serviços gerais,» deverá ler-se «[nome], com a categoria de auxiliar administrativo,».
 
 30 de Dezembro de 2008. - O Presidente da Câmara, Paulo Caldas.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -189,27 +191,27 @@ h) Outras experiências consideradas relevantes.
 
 14.1 - Área científica de Enfermagem de Saúde Pública:
 
-Presidente - Professora-adjunta Maria do Céu Machado Nunes Portela.
+Presidente - Professora-adjunta [nome].
 
 Vogais efectivos:
 
-Professora-adjunta Maria Teresa Figueiredo Marques Ferreira.
+Professora-adjunta [nome].
 
-Professora-adjunta Maria Noélia Gambóia dos Santos Silva.
+Professora-adjunta [nome].
 
-Vogal suplente - Professora-adjunta Maria Fátima Vieira Ramos.
+Vogal suplente - Professora-adjunta [nome].
 
 14.2 - Área científica de Saúde Mental e Psiquiátrica:
 
-Presidente - Professora-adjunta Arlete dos Anjos Canhoto Abreu.
+Presidente - Professora-adjunta [nome].
 
 Vogais efectivos:
 
-Professora-adjunta Lúcia Maria Lemos Vaz Velho.
+Professora-adjunta [nome].
 
-Professora-adjunta Lina Maria Cardoso Maslarov.
+Professora-adjunta [nome].
 
-Vogal suplente - Professora-adjunta Francisca Caeiro Roberto Manso.
+Vogal suplente - Professora-adjunta [nome].
 
 14.3 - O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2438269:por
 title: Portaria n.º 360/2009
 short_title: null
-summary: Promoção ao posto de COR do TCOR ENGAER 076442-G, António Pedro Fernandes Costa
+summary: Promoção ao posto de COR do TCOR ENGAER [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de Oficiais ENGAER
 
 Coronel:
 
-TCOR ENGAER Q 076442-G António Pedro Fernandes Costa AFA
+TCOR ENGAER Q [número] [nome]
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do COR ENGAER 018576-A Humberto Feio Nunes Gonçalo, verificada em 10 de Setembro de 2008.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do COR ENGAER [número] [nome], verificada em 10 de Setembro de 2008.
 
 Conta a antiguidade e os efeitos administrativos desde 10 de Setembro de 2008.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1431/2006
 
-Por deliberação do conselho de administração de 1 de Agosto de 2006, foi a Maria Virgínia Muxagata Santos, auxiliar de acção médica, da carreira dos serviços gerais, na situação de licença sem vencimento de longa duração, autorizada a cessação da referida licença e subsequente regresso ao serviço a partir de 16 de Agosto de 2006. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 1 de Agosto de 2006, foi a [nome], auxiliar de acção médica, da carreira dos serviços gerais, na situação de licença sem vencimento de longa duração, autorizada a cessação da referida licença e subsequente regresso ao serviço a partir de 16 de Agosto de 2006. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 12 de Setembro de 2006. - O Presidente do Conselho de Administração, Amílcar Salomão Pires Salgado.

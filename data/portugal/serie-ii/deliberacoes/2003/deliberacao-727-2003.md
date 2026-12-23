@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 727/2003
 
-Deliberação n.º 727/2003. - 1 - Nos termos conjugados do n.º 1 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos Estatutos do Instituto das Estradas de Portugal, aprovados em anexo ao [Decreto-Lei n.º 227/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2002-425887), de 30 de Outubro, na sequência da deliberação do conselho de administração tomada em reunião realizada em 9 de Abril de 2003, são delegadas no director do Gabinete Jurídico, licenciado Jorge Manuel dos Santos Sarmento, as competências para a prática dos seguintes actos:
+Deliberação n.º 727/2003. - 1 - Nos termos conjugados do n.º 1 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos Estatutos do Instituto das Estradas de Portugal, aprovados em anexo ao [Decreto-Lei n.º 227/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2002-425887), de 30 de Outubro, na sequência da deliberação do conselho de administração tomada em reunião realizada em 9 de Abril de 2003, são delegadas no director do Gabinete Jurídico, licenciado [nome], as competências para a prática dos seguintes actos:
 
 a) Assinar o expediente, despacho e correspondência relativos a assuntos correntes e da gestão técnica e administrativa do respectivo Gabinete;
 

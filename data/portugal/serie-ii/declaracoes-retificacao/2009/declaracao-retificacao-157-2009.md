@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 157/2009
 
-Por ter saído com inexactidão no Aviso (extracto n.º 313/2009) do Diário da República, 2.ª Série n.º 4 de 7 de Janeiro, rectifica-se onde se lê Dina Mercedes Almeida Fernandes Ferreira deve ler-se Dina Mercedes Almeida Leandro Fernandes Ferreira e onde se lê Maria Madalena Alves Lourenço C. G. Pinto deve ler-se Maria Madalena Alves Lourenço Carrasco Guerreiro Pinto.
+Por ter saído com inexactidão no Aviso (extracto n.º 313/2009) do Diário da República, 2.ª Série n.º 4 de 7 de Janeiro, rectifica-se onde se lê [nome] deve ler-se [nome] e onde se lê [nome] deve ler-se [nome].
 
 14 de Janeiro de 2009. - A Presidente do Conselho Executivo, Ana Maria Cansado Fevereiro.

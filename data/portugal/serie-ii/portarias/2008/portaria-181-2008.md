@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,32 +98,32 @@ Quadro de Oficiais PILAV
 
 Tenente, os:
 
-TENG PILAV 125844 D Luís Filipe Coelho Rodigues da Silva BA5 (*)
+TENG PILAV [número] D [nome] BA5 (*)
 
-ALF PILAV 130694 E Jorge Manuel Teixeira Bernardes BA5
+ALF PILAV [número] E [nome] BA5
 
-TENG PILAV 128156 K Frederico Alexandre Gomes de Sousa BA6 (*)
+TENG PILAV [número] K [nome] BA6 (*)
 
-ALF PILAV 130775 E Rui Pedro de Sousa Silva BA6
+ALF PILAV [número] E [nome] BA6
 
-ALF PILAV 130703 H João Filipe Rocha Teixeira BA11
+ALF PILAV [número] H [nome] BA11
 
-ALF PILAV 130701 A José Ricardo Tomé Ribeiro BA1
+ALF PILAV [número] A [nome] BA1
 
-ALF PILAV 129868 C Nuno Miguel Afonso Louro BA11
+ALF PILAV [número] C [nome] BA11
 
-ALF PILAV 130700 C Bruna Abigaíl Fernandes Oliveira BA6
+ALF PILAV [número] C [nome] BA6
 
-ALF PILAV 130759 C Gonçalo Bernardo Barreiro Duarte BA11
+ALF PILAV [número] C [nome] BA11
 
-ALF PILAV 130777 A João Miguel Afonso Quarenta BA6
+ALF PILAV [número] A [nome] BA6
 
-ALF PILAV 130776 C Francisco Lírio Gomes Peres BA11
+ALF PILAV [número] C [nome] BA11
 
-ALF PILAV 130727 E Robert Borges Teixeira BA6
+ALF PILAV [número] E [nome] BA6
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT07.
 
 Os militares assinalados com (*) mantêm o escalão remuneratório em que se encontram e os restantes são integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-7 de Dezembro de 2007. - Por Delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+7 de Dezembro de 2007. - Por Delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

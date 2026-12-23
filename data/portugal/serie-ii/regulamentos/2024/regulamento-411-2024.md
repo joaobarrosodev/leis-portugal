@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -512,7 +514,7 @@ c) [...]
 
 3 - [...]
 
-4 - As obrigações constantes do presente artigo aplicam -se, com as devidas adaptações aos demais procedimentos constantes do presente Regulamento que sigam a tramitação de mera comuni­cação prévia ou de autorização.
+4 - As obrigações constantes do presente artigo aplicam -se, com as devidas adaptações aos demais procedimentos constantes do presente Regulamento que sigam a tramitação de mera comunicação prévia ou de autorização.
 
 ###### Artigo 50.º — [...]
 
@@ -942,7 +944,7 @@ No caso de estabelecimentos de restauração e bebidas, apenas se permite a colo
 
 ###### Artigo 4.º — Condicionantes supletivas na ocupação do espaço público com esplanadas
 
-Para além do cumprimento das condições enumeradas no presente regulamento, nomeadamente as especificadas para a ARDU, a ocupação de espaço público com esplanadas no Centro Histórico - Zona Especial de Proteção à Sé de Viseu/Zona Especial de Proteção ao Edifício do Antigo Seminário, atual Museu Grão Vasco, rege-se, ainda, pelas seguintes condições específicas:
+Para além do cumprimento das condições enumeradas no presente regulamento, nomeadamente as especificadas para a ARDU, a ocupação de espaço público com esplanadas no Centro Histórico - Zona Especial de Proteção à Sé de Viseu/Zona Especial de Proteção ao Edifício do Antigo Seminário, atual Museu [nome], rege-se, ainda, pelas seguintes condições específicas:
 
 1 - Guarda-sóis: deverão integrar estrutura metálica e tecido tipo lona, obrigatoriamente à cor branca. Preconiza-se a geometria quadrada, com 2,00 a 3,00 m de lado, sendo possível a inscrição do nome do estabelecimento a que dá apoio, nas abas laterais, desde que o tamanho da letra não exceda os 0,10 m de altura. Soluções diferenciadas da preconizada, deixarão de ficar sujeitas a Mera Comunicação Prévia, sujeitando-se a Autorização.
 
@@ -950,7 +952,7 @@ Para além do cumprimento das condições enumeradas no presente regulamento, no
 
 3 - O pedido deste tipo de ocupação deverá vir acompanhado de planta esquemática.
 
-4 - O mobiliário tipo (mesas e cadeiras) para esta zona específica, deverá ter como bitola a cadeira do Mestre Gonçalo Rodrigues dos Santos, com tampo em chapa ou madeira (podendo ser utilizada almofada para revestimento do tampo), e mesas em chapa, de linha metálica idêntica à cadeira, com tampo quadrado ou retangular de dimensão compreendida entre os 0,50 e os 0,70 m. Será admissível, de igual forma, a opção para esses modelos em inox, com pintura final, ou alumínio com tratamento final, devendo sempres a imagem do mobiliário ser equivalente à obtida em base de ferro pintado, devendo a cor do mobiliário a instalar ser previamente articulada com os técnicos da entidade gestora da zona e/ou fiscalização, visando garantir um adequado enquadramento harmonioso no local. Nestes casos, e cumprindo os demais parâmetros do presente regulamento, o procedimento aplicável é o da Mera Comunicação Prévia.
+4 - O mobiliário tipo (mesas e cadeiras) para esta zona específica, deverá ter como bitola a cadeira do Mestre [nome], com tampo em chapa ou madeira (podendo ser utilizada almofada para revestimento do tampo), e mesas em chapa, de linha metálica idêntica à cadeira, com tampo quadrado ou retangular de dimensão compreendida entre os 0,50 e os 0,70 m. Será admissível, de igual forma, a opção para esses modelos em inox, com pintura final, ou alumínio com tratamento final, devendo sempres a imagem do mobiliário ser equivalente à obtida em base de ferro pintado, devendo a cor do mobiliário a instalar ser previamente articulada com os técnicos da entidade gestora da zona e/ou fiscalização, visando garantir um adequado enquadramento harmonioso no local. Nestes casos, e cumprindo os demais parâmetros do presente regulamento, o procedimento aplicável é o da Mera Comunicação Prévia.
 
 5 - Por forma a não ser prejudicada a sobrevivência económica dos operadores, o esforço estético a que se refere o número anterior, deverá ser implementado de forma gradual, consoante o mobiliário existente venha a ser substituído por razões de desgaste, e, sempre que possível.
 
@@ -1128,7 +1130,7 @@ No âmbito do presente Regulamento, é devida caução para as situações indic
 
 ###### Artigo 13.º — Isenções e Reduções
 
-As reduções e isenções de taxas aplicáveis ao presente Regulamento são as previstas no Regula­mento e Tabela de Taxas, Licenças e Outras Receitas do Município de Viseu.
+As reduções e isenções de taxas aplicáveis ao presente Regulamento são as previstas no Regulamento e Tabela de Taxas, Licenças e Outras Receitas do Município de Viseu.
 
 ###### Artigo 14.º — Centro Histórico
 
@@ -1280,7 +1282,7 @@ c) em caso de proximidade de cruzamento ou entroncamento com outras vias de comu
 
 2 - Sem prejuízo do disposto nos artigos anteriores, os condicionamentos previstos nas alíneas do n.º 1 do presente artigo não são aplicáveis aos meios de publicidade relativos a serviços de interesse público e a casos especiais em que se reconheça não ser afetado o interesse público da viação, designadamente aos meios de publicidade de interesse cultural ou turístico, bem como os que se destinem a identificar edifícios ou estabelecimentos públicos ou particulares, desde que tal publicidade seja afixada ou inscrita nesses mesmos edifícios ou estabelecimentos e cumpram os critérios constantes do Anexo I.
 
-3 - Sem prejuízo do disposto nos artigos anteriores e no n.º 1 do presente artigo, é proibida a afixa­ção ou inscrição de mensagens publicitárias nas rotundas, quer dentro, quer fora das áreas urbanas.
+3 - Sem prejuízo do disposto nos artigos anteriores e no n.º 1 do presente artigo, é proibida a afixação ou inscrição de mensagens publicitárias nas rotundas, quer dentro, quer fora das áreas urbanas.
 
 #### SECÇÃO II — LICENCIAMENTO E COMUNICAÇÕES
 
@@ -1356,7 +1358,7 @@ e) O endereço do estabelecimento ou armazém e o respetivo nome ou insígnia;
 
 f) A identificação das características e da localização do mobiliário urbano a colocar, com os elementos genéricos já anteriormente referidos e respeitando as especificações técnicas constantes dos anexos ao presente Regulamento;
 
-g) Declaração do titular da exploração de que respeita integralmente as obrigações legais e regula­mentares sobre a ocupação do espaço público.
+g) Declaração do titular da exploração de que respeita integralmente as obrigações legais e regulamentares sobre a ocupação do espaço público.
 
 3 - No caso em que o equipamento referido no n.º 1 do presente artigo não respeitar as características e limites constantes do Anexo II, a utilização do espaço público encontra-se sujeita ao procedimento de autorização a ser sujeita a decisão do Presidente da Câmara, nos termos do previsto no [Decreto-Lei n.º 48/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581), de 1 de abril.
 
@@ -1536,7 +1538,7 @@ i) Eliminar quaisquer danos em bens públicos resultantes da afixação ou inscr
 
 2 - A segurança, a vigilância e o bom funcionamento dos suportes publicitários e demais equipamentos incumbem ao titular da licença.
 
-3 - As obrigações constantes do presente artigo aplicam-se, com as devidas adaptações aos demais procedimentos constantes do presente Regulamento que sigam a tramitação de mera comuni­cação prévia ou de autorização.
+3 - As obrigações constantes do presente artigo aplicam-se, com as devidas adaptações aos demais procedimentos constantes do presente Regulamento que sigam a tramitação de mera comunicação prévia ou de autorização.
 
 ###### Artigo 38.º — Conservação, manutenção e segurança
 
@@ -1552,7 +1554,7 @@ i) Eliminar quaisquer danos em bens públicos resultantes da afixação ou inscr
 
 6 - Sem prejuízo das obrigações legais, ao nível de comportamentos ambientalmente corretos, que impendem sobre a generalidade dos cidadãos relativamente à higiene e limpeza pública, constitui obrigação do titular da licença a manutenção das mesmas no espaço circundante.
 
-7 - As obrigações constantes do presente artigo aplicam -se, com as devidas adaptações aos demais procedimentos constantes do presente Regulamento que sigam a tramitação de mera comuni­cação prévia ou autorização.
+7 - As obrigações constantes do presente artigo aplicam -se, com as devidas adaptações aos demais procedimentos constantes do presente Regulamento que sigam a tramitação de mera comunicação prévia ou autorização.
 
 ###### Artigo 39.º — Atualização de dados
 
@@ -1572,7 +1574,7 @@ c) Declaração em que o requerente assume o pagamento das taxas eventualmente v
 
 3 - Quando esteja em causa a transmissão de uma licença “mortis causa“ aos documentos referidos na alínea a) do número anterior deve ser junta a habilitação de herdeiros.
 
-4 - As obrigações constantes do presente artigo aplicam -se, com as devidas adaptações aos demais procedimentos constantes do presente Regulamento que sigam a tramitação de mera comuni­cação prévia ou de autorização.
+4 - As obrigações constantes do presente artigo aplicam -se, com as devidas adaptações aos demais procedimentos constantes do presente Regulamento que sigam a tramitação de mera comunicação prévia ou de autorização.
 
 ###### Artigo 41.º — Cessação de ocupação do espaço público
 
@@ -1756,7 +1758,7 @@ c) Em violação das regras do presente Regulamento;
 
 7 - A restituição do bem pode ser expressamente solicitada à Câmara Municipal de Viseu, no prazo de 15 dias, após a notificação prevista no número anterior, sendo paga aquando da apresentação do pedido, todas as quantias devidas com a remoção.
 
-8 - Caso o infrator não proceda à diligência referida no número anterior dentro do prazo regula­mentar, verifica -se a perda do bem a favor do município, o qual lhe dá, consoante o caso, o destino que for mais adequado.
+8 - Caso o infrator não proceda à diligência referida no número anterior dentro do prazo regulamentar, verifica -se a perda do bem a favor do município, o qual lhe dá, consoante o caso, o destino que for mais adequado.
 
 9 - A decisão de restituição do bem deve ser tomada, se for o caso, por consideração do disposto no artigo 48.º-A do [Decreto-Lei n.º 433/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/433-1982-376273), na sua atual redação.
 
@@ -2398,7 +2400,7 @@ c) No caso de estabelecimentos de restauração e bebidas, apenas se permite a c
 
 ###### Artigo 4.º — Condicionantes supletivas na ocupação do espaço público com esplanadas
 
-Para além do cumprimento das condições enumeradas no presente regulamento, nomeadamente as especificadas para a ARDU, a ocupação de espaço público com esplanadas no Centro Histórico - Zona Especial de Proteção à Sé de Viseu/Zona Especial de Proteção ao Edifício do Antigo Seminário, atual Museu Grão Vasco, rege-se, ainda, pelas seguintes condições específicas:
+Para além do cumprimento das condições enumeradas no presente regulamento, nomeadamente as especificadas para a ARDU, a ocupação de espaço público com esplanadas no Centro Histórico - Zona Especial de Proteção à Sé de Viseu/Zona Especial de Proteção ao Edifício do Antigo Seminário, atual Museu [nome], rege-se, ainda, pelas seguintes condições específicas:
 
 1 - Guarda-sóis: deverão integrar estrutura metálica e tecido tipo lona, obrigatoriamente à cor branca. Preconiza-se a geometria quadrada, com 2,00 a 3,00 m de lado, sendo possível a inscrição do nome do estabelecimento a que dá apoio, nas abas laterais, desde que o tamanho da letra não exceda os 0,10 m de altura. Soluções diferenciadas da preconizada, deixarão de ficar sujeitas a Mera Comunicação Prévia, sujeitando-se a Autorização.
 
@@ -2406,7 +2408,7 @@ Para além do cumprimento das condições enumeradas no presente regulamento, no
 
 3 - O pedido deste tipo de ocupação deverá vir acompanhado de planta esquemática.
 
-4 - O mobiliário tipo (mesas e cadeiras) para esta zona específica, deverá ter como bitola a cadeira do Mestre Gonçalo Rodrigues dos Santos, com tampo em chapa ou madeira (podendo ser utilizada almofada para revestimento do tampo), e mesas em chapa, de linha metálica idêntica à cadeira, com tampo quadrado ou retangular de dimensão compreendida entre os 0,50 e os 0,70 m. Será admissível, de igual forma, a opção para esses modelos em inox, com pintura final, ou alumínio com tratamento final, devendo sempre a imagem do mobiliário ser equivalente à obtida em base de ferro pintado, devendo a cor do mobiliário a instalar ser previamente articulada com os técnicos da entidade gestora da zona e/ou fiscalização, visando garantir um adequado enquadramento harmonioso no local. Nestes casos, e cumprindo os demais parâmetros do presente regulamento, o procedimento aplicável é o da Mera Comunicação Prévia.
+4 - O mobiliário tipo (mesas e cadeiras) para esta zona específica, deverá ter como bitola a cadeira do Mestre [nome], com tampo em chapa ou madeira (podendo ser utilizada almofada para revestimento do tampo), e mesas em chapa, de linha metálica idêntica à cadeira, com tampo quadrado ou retangular de dimensão compreendida entre os 0,50 e os 0,70 m. Será admissível, de igual forma, a opção para esses modelos em inox, com pintura final, ou alumínio com tratamento final, devendo sempre a imagem do mobiliário ser equivalente à obtida em base de ferro pintado, devendo a cor do mobiliário a instalar ser previamente articulada com os técnicos da entidade gestora da zona e/ou fiscalização, visando garantir um adequado enquadramento harmonioso no local. Nestes casos, e cumprindo os demais parâmetros do presente regulamento, o procedimento aplicável é o da Mera Comunicação Prévia.
 
 5 - Por forma a não ser prejudicada a sobrevivência económica dos operadores, o esforço estético a que se refere o número anterior, deverá ser implementado de forma gradual, consoante o mobiliário existente venha a ser substituído por razões de desgaste, e, sempre que possível.
 

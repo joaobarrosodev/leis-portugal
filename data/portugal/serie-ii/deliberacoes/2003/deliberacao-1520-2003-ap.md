@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1520/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 4 de Setembro de 2003:
 
-Raquel Martinez Fernández, enfermeira de nível 1 do quadro do Hospital de D. Estefânia - autorizado o regime de trabalho de horário acrescido (quarenta e duas horas semanais), ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, por um ano, prorrogável até ao limite de três anos, com efeitos a 1 de Outubro de 2003.
+[nome], enfermeira de nível 1 do quadro do Hospital de D. Estefânia - autorizado o regime de trabalho de horário acrescido (quarenta e duas horas semanais), ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, por um ano, prorrogável até ao limite de três anos, com efeitos a 1 de Outubro de 2003.
 
 10 de Outubro de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

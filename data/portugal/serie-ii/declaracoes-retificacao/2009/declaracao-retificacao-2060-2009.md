@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2060/2009
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 21034/2007, no Diário da República n.º 175, 2.ª série, de 11/09/2007, a p. 26454, rectifica-se que onde se lê "Maria do Rosário da Silva Prates, equiparada a professora adjunta (...)", deve ler-se "Maria do Rosário da Silva Prates, encarregada de trabalhos (...)".
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 21034/2007, no Diário da República n.º 175, 2.ª série, de 11/09/2007, a p. [número], rectifica-se que onde se lê "[nome], equiparada a professora adjunta (...)", deve ler-se "[nome], encarregada de trabalhos (...)".
 
 13 de Agosto de 2009. - A Administradora, Ângela Noiva Gonçalves.
 

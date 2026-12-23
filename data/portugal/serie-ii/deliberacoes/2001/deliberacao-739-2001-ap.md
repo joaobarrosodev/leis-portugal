@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 739/2001 - AP. - Por deliberações do conselho de administra
 
 Autorizada a rescisão do contrato de trabalho a termo certo com as seguintes enfermeiras:
 
-Márcia Martins Guimarães - com efeitos a partir de 21 de Novembro de 2000.
+[nome] - com efeitos a partir de 21 de Novembro de 2000.
 
-Carla Alexandra Rodrigues Santos - com efeitos a partir de 13 de Fevereiro de 2001.
+[nome] - com efeitos a partir de 13 de Fevereiro de 2001.
 
 15 de Março de 2001. - O Administrador-Delegado, Carlos Alberto.

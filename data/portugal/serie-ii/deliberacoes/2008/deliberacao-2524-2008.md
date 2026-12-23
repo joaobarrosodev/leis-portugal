@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1311716:por
 title: Deliberação n.º 2524/2008
 short_title: null
-summary: Autorizado o regime de trabalho designado por semana de quatro dias ao assistente de ortopedia Paulo Miguel Meixieira
-  Duarte Carvalho
+summary: Autorizado o regime de trabalho designado por semana de quatro dias ao assistente de ortopedia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia de Gaia/Espinho, E.P.E. de 26/06/08:
 
-Paulo Miguel Meixieira Duarte Carvalho, Assistente de Ortopedia - autorizado a praticar o regime de trabalho designado por semana de quatro dias, com efeitos 08/09/2008.
+[nome], Assistente de Ortopedia - autorizado a praticar o regime de trabalho designado por semana de quatro dias, com efeitos 08/09/2008.
 
 11 de Setembro de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

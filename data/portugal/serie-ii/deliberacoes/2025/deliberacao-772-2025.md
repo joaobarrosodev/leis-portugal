@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:921730272:por
 title: Deliberação n.º 772/2025
 short_title: null
-summary: Delegação de competências do Conselho Geral no Dr. Ivo de Almeida e no Dr. Nuno Ricardo Guilherme.
+summary: Delegação de competências do Conselho Geral no Dr. [nome] e no Dr. [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 772/2025
 
-O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 4 de junho de 2025, deliberou, ao abrigo das disposições conjugadas do n.º 1 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 2 do artigo 46.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, com a redação conferida pela [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, delegar nos Senhores Vogais do Conselho Geral, Dr. Ivo de Almeida e Dr. Nuno Ricardo Guilherme, as competências conferidas ao Conselho Geral pelas alíneas a), b) e c), do n.º 2, do artigo 1.º do Regulamento de Organização e Funcionamento do Sistema de Acesso ao Direito e aos Tribunais na Ordem dos Advogados - [Regulamento n.º 6/2025](https://diariodarepublica.pt/dr/detalhe/regulamento/6-2025-901997988), publicado no Diário da República, 2.ª série, n.º 2, de 3 de janeiro de 2025, para proceder à nomeação, notificação e substituição de Advogado, para decidir das vicissitudes criadas na plataforma informática pelos Advogados, com exceção da prevista no artigo 55.º, n.º 1, alínea m), do EOA, para recusar nova nomeação decorrente de inviabilidade da ação ou de falta de colaboração do beneficiário, bem como para homologar despesas no âmbito do Sistema de Acesso ao Direito e aos Tribunais (SADT) e para decidir os pedidos de inscrição tardia no âmbito da candidatura ao SADT.
+O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 4 de junho de 2025, deliberou, ao abrigo das disposições conjugadas do n.º 1 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 2 do artigo 46.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, com a redação conferida pela [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, delegar nos Senhores Vogais do Conselho Geral, Dr. [nome]. [nome], as competências conferidas ao Conselho Geral pelas alíneas a), b) e c), do n.º 2, do artigo 1.º do Regulamento de Organização e Funcionamento do Sistema de Acesso ao Direito e aos Tribunais na Ordem dos Advogados - [Regulamento n.º 6/2025](https://diariodarepublica.pt/dr/detalhe/regulamento/6-2025-901997988), publicado no Diário da República, 2.ª série, n.º 2, de 3 de janeiro de 2025, para proceder à nomeação, notificação e substituição de Advogado, para decidir das vicissitudes criadas na plataforma informática pelos Advogados, com exceção da prevista no artigo 55.º, n.º 1, alínea m), do EOA, para recusar nova nomeação decorrente de inviabilidade da ação ou de falta de colaboração do beneficiário, bem como para homologar despesas no âmbito do Sistema de Acesso ao Direito e aos Tribunais (SADT) e para decidir os pedidos de inscrição tardia no âmbito da candidatura ao SADT.
 
 9 de junho de 2025. - O Presidente do Conselho Geral, João Massano.
 

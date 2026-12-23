@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Esta alteração foi registada em 29 de Março de 2004, com o n.º 03.11.07.00/0
 
 "Acta da 4.ª Sessão Ordinária da Assembleia Municipal de Odivelas
 
-Aos 26 dias do mês de Setembro de 2002, pelas 15 horas e 30 minutos, reuniu a Assembleia Municipal de Odivelas, em sessão ordinária, nas instalações dos Paços do Concelho, sitas na Quinta da Memória, em Odivelas, sob a presidência de Susana de Fátima Carvalho Amador e secretariada pelos 1.º e 2.º secretários, José Manuel Tudela e Alcina dos Prazeres Lourenço Gomes Trindade, com a seguinte ordem de trabalhos:
+Aos 26 dias do mês de Setembro de 2002, pelas 15 horas e 30 minutos, reuniu a Assembleia Municipal de Odivelas, em sessão ordinária, nas instalações dos Paços do Concelho, sitas na Quinta da Memória, em Odivelas, sob a presidência de [nome] e secretariada pelos 1.º e 2.º secretários, [nome], com a seguinte ordem de trabalhos:
 
 Ponto 10 - Alteração ao PDM sujeita a regime simplificado - Bairro da Milharada.
 
@@ -139,12 +141,12 @@ Ou seja, não se pretende alterar a realidade física presente no terreno nem a 
 
 7 - Posto isto e dando cumprimento ao estabelecido na mesma deliberação (4) da Câmara Municipal, julga-se estar em condições e dever ser a referida alteração ao PDM submetida a deliberação da Assembleia Municipal.
 
-O Chefe da Divisão do PDM, Luís Grave, arquitecto."
+O Chefe da Divisão do PDM, [nome], arquitecto."
 
 O ponto foi posto à discussão e, não se registando intervenções, foi colocado à votação, tendo sido aprovado por unanimidade.
 
 Nada mais havendo a tratar, a Sr.ª Presidente declarou encerrada a reunião pelas 20 horas e 10 minutos, dela se tendo lavrado minuta, a qual, depois de lida pelo 1.º secretário e aprovada pela Assembleia, foi assinada pelo 1.º secretário, pelo 2.º secretário e pela Sr.ª Presidente.
 
-Com base na supra-referida minuta foi lavrada a presente acta que, depois de lida pelo 1.º secretário, José Manuel Tudela, e aprovada pela Assembleia Municipal, vai ser assinada pelo 1.º secretário acima referido, pelo 2.º secretário, Alcina Trindade, e pela Sr.ª Presidente, Susana de Fátima Carvalho Amador."
+Com base na supra-referida minuta foi lavrada a presente acta que, depois de lida pelo 1.º secretário, [nome], e aprovada pela Assembleia Municipal, vai ser assinada pelo 1.º secretário acima referido, pelo 2.º secretário, [nome], e pela Sr.ª Presidente, [nome]."
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2004/04/102000000/0674206743.pdf)

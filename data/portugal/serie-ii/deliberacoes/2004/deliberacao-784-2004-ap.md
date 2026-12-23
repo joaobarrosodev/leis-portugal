@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 784/2004 - AP. - Por deliberação de 9 de Fevereiro de 2004 do conselho de administração dda Administração Regional de Saúde do Centro:
 
-Gina Maria Nunes Barros, auxiliar de acção médica principal, pertencente ao quadro de pessoal do Hospital de Egas Moniz, S. A., em Lisboa - autorizada a sua transferência na mesma categoria, escalão 6, índice 249, para lugar no quadro da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Coimbra, aprovado pela portaria n.º 722-B/96, de 31 de Dezembro, para o Centro de Saúde de Penela. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de acção médica principal, pertencente ao quadro de pessoal do Hospital de Egas Moniz, S. A., em Lisboa - autorizada a sua transferência na mesma categoria, escalão 6, índice 249, para lugar no quadro da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Coimbra, aprovado pela portaria n.º 722-B/96, de 31 de Dezembro, para o Centro de Saúde de Penela. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 29 de Março de 2004. - Pelo Coordenador, a Directora de Serviços, Adelaide Maria Carvalho China.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Edital n.º 12/2006 (2.ª série) - AP. - Regulamento sobre o Licenciamento das 
 
 Para conhecimento geral, publica-se o presente edital, e outros de igual teor, o qual vai ser afixado no átrio do edifício dos Paços do Município, em todos os edifícios sede das juntas de freguesia e nos demais lugares públicos do costume.
 
-E eu, Lucinda Maria Silva Simões, directora do Departamento de Administração Geral e Finanças, o subscrevi.
+E eu, [nome], directora do Departamento de Administração Geral e Finanças, o subscrevi.
 
 28 de Novembro de 2005. - O Presidente da Câmara, Luís Manuel da Silva Azevedo.
 

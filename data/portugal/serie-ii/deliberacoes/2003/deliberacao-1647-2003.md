@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 1647/2003. - Por deliberação de 16 de Setembro de 2003 do conselho de administração deste Centro:
 
-Idalina Cardoso Furtado, enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 18 de Setembro de 2003, pelo período de seis meses.
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 18 de Setembro de 2003, pelo período de seis meses.
 
-Maria Isabel Martins Vidal Correia, enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 19 de Setembro de 2003, pelo período de um ano.
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 19 de Setembro de 2003, pelo período de um ano.
 
 Por deliberação de 10 de Setembro de 2003 do conselho de administração deste Centro:
 
-Maria Clara Patrício Machado, enfermeira especialista, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2003, pelo período de três meses.
+[nome], enfermeira especialista, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2003, pelo período de três meses.
 
 6 de Outubro de 2003. - O Administrador Hospitalar, Carlos Gante.

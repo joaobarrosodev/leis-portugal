@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -504,7 +506,7 @@ Sistema de Controlo e Gestão da Assiduidade
 
 A UAlg pretende implementar um Sistema de Controlo e Gestão de Assiduidade, (doravante designado por SGA), e aprovou um Regulamento Interno de Duração e Organização do Tempo de Trabalho do Pessoal não Docente da Universidade do Algarve, (doravante designado por Regulamento ou RIGA) sendo todas as operações de tratamento de dados pessoais realizadas de acordo com as seguintes informações:
 
-1 - Responsável pelo tratamento: UAlg, com o NIPC 505 387 271, com sede em Campus da Penha, 8005-139, Faro, telefone 289 800 100; fax 289 800 061 e email info@ualg.pt.
+1 - Responsável pelo tratamento: UAlg, com o NIPC 505 387 271, com sede em Campus da Penha, 8005-139, Faro, telefone [número]; fax [número] e email info@ualg.pt.
 
 2 - Contactos do Encarregado da Proteção de Dados: o responsável pelo tratamento dispõe ainda dos seguintes contactos específicos para efeitos de proteção de dados pessoais - correio eletrónico do Encarregado da Proteção de Dados: rgpd@ualg.pt.
 

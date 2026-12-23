@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1716/2002 - AP
 
-Deliberação n.º 1716/2002 - AP. - Por deliberação de 26 de Junho de 2002 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a acumulação de funções à enfermeira Aldina Maria Pereira da Silva para a Sub-Região de Saúde Braga, Centro de Saúde de Vizela, do Hospital da Nossa Senhora de Oliveira - Guimarães, em regime de dezoito horas semanais, com efeitos a 3 de Abril de 2002. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+Deliberação n.º 1716/2002 - AP. - Por deliberação de 26 de Junho de 2002 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a acumulação de funções à enfermeira [nome] para a Sub-Região de Saúde Braga, Centro de Saúde de Vizela, do Hospital da Nossa Senhora de Oliveira - Guimarães, em regime de dezoito horas semanais, com efeitos a 3 de Abril de 2002. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 16 de Julho de 2002. - O Coordenador, José Manuel de Barros Guerra.

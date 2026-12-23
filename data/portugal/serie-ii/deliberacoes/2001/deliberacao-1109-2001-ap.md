@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,18 +100,18 @@ Deliberação n.º 1109/2001 - AP. - Por deliberação do conselho de administra
 
 Nomes .............................. Escalão .. Índice
 
-Lúcia Maria Torres dos Santos Gil ....... 1 ... 110
+[nome] ....... 1 ... 110
 
-Brigite Miguel Agostinho ................ 1 ... 110
+[nome] ................ 1 ... 110
 
-Sandra Manuela Brígida Barata ........... 1 ... 110
+[nome] ........... 1 ... 110
 
-Sandra Maria Gonçalves Augusto Miguel ... 1 ... 110
+[nome] ... 1 ... 110
 
-Andrea Maria de Jesus Lopes ............. 1 ... 110
+[nome] ............. 1 ... 110
 
-Anabela Brás dos Santos ................. 1 ... 110
+[nome] ................. 1 ... 110
 
-Graça Maria dos Santos Lucas ............ 1 ... 110
+[nome] ............ 1 ... 110
 
 11 de Maio de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Despacho Conjunto n.º 252/2005
 
-Despacho conjunto n.º 252/2005. - 1 - Ao abrigo do disposto no n.º 3 do artigo 20.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, é exonerado, a seu pedido, o licenciado Luís Alberto Abranches Pereira da Veiga do cargo de vogal do conselho de administração do Instituto de Formação Turística.
+Despacho conjunto n.º 252/2005. - 1 - Ao abrigo do disposto no n.º 3 do artigo 20.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, é exonerado, a seu pedido, o licenciado [nome] do cargo de vogal do conselho de administração do Instituto de Formação Turística.
 
 2 - Os efeitos do presente despacho conjunto reportam-se à data de 1 de Março de 2005.
 

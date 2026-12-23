@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 747/2004 - AP. - Por deliberação de 17 de Março de 2004 do conselho de administração do Hospital Distrital de Lagos:
 
-Rui Manuel Serrão Pacheco, enfermeiro graduado - autorizado, por um ano, a passar ao regime de horário acrescido, com vista a prestar serviço, durante o período de sete horas semanais, na auditoria do sistema de classificação de doentes para o SIGSS, nos serviços de medicina e cirurgia, a partir de 1 de Abril de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro graduado - autorizado, por um ano, a passar ao regime de horário acrescido, com vista a prestar serviço, durante o período de sete horas semanais, na auditoria do sistema de classificação de doentes para o SIGSS, nos serviços de medicina e cirurgia, a partir de 1 de Abril de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Março de 2004. - O Conselho de Administração: (Assinaturas ilegíveis.)

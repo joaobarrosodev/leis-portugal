@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1187503:por
 title: Deliberação n.º 765/2013
 short_title: null
-summary: Delegação de competências na diretora da Direção de Serviços Académicos do ISCTE-IUL, licenciada Sandra Teresa Fialho
-  Ramalho Salgado
+summary: Delegação de competências na diretora da Direção de Serviços Académicos do ISCTE-IUL, licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Delegação de competências
 
-Deliberação do Conselho de Gestão - Nos termos no n.º 6 do artigo 34.º, dos Estatutos do ISCTE - Instituto Universitário de Lisboa, publicados pelo Despacho normativo n.º 11/2011, de 14 de abril e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, na redação conferida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, delega-se, sem prejuízo do poder de avocação, na Licenciada Sandra Teresa Fialho Ramalho Salgado, Diretora da Direção de Serviços Académicos do ISCTE-IUL, e no âmbito destes serviços, as competências para a prática dos atos abrangidos por esta deliberação e que a seguir se enumeram:
+Deliberação do Conselho de Gestão - Nos termos no n.º 6 do artigo 34.º, dos Estatutos do ISCTE - Instituto Universitário de Lisboa, publicados pelo Despacho normativo n.º 11/2011, de 14 de abril e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, na redação conferida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, delega-se, sem prejuízo do poder de avocação, na Licenciada [nome], Diretora da Direção de Serviços Académicos do ISCTE-IUL, e no âmbito destes serviços, as competências para a prática dos atos abrangidos por esta deliberação e que a seguir se enumeram:
 
 I - Atos de gestão
 

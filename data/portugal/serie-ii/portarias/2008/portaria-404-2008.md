@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1230043:por
 title: Portaria n.º 404/2008
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ PILAV 082163-C Joaquim Pedro Simões Gaspar
+summary: Promoção ao posto de TCOR do MAJ PILAV [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de Oficiais PILAV
 
 Tenente-coronel:
 
-MAJ ...PILAV Q 082163-C, Joaquim Pedro Simões Gaspar - BA4
+MAJ ...PILAV Q [número], [nome] - BA4
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR PILAV 059623-L Leonardo Victor Cordeiro de Oliveira, verificada em 23MAR08.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR PILAV [número] [nome], verificada em 23MAR08.
 
 Conta a antiguidade e os efeitos administrativos desde 23MAR08.
 

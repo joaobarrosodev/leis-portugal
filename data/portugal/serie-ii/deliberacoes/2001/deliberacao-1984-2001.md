@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1984/2001
 
-Deliberação n.º 1984/2001. - O conselho de administração do INFARMED, Instituto Nacional da Farmácia e do Medicamento, deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela SÁTIS, Lda., de harmonização de datas de autorização de introdução no mercado dos medicamentos Imagopaqueb, solução injectável de 438 mg/ml, AIM de 10 de Novembro de 1998, Imagopaqueb, solução injectável de 548 mg/ml, AIM de 10 de Novembro de 1998, e Imagopaqueb, solução injectável de 658 mg/ml, AIM de 10 de Novembro de 1998, Imagopaqueb, solução injectável de 768 mg/ml, AIM de 10 de Novembro de 1998, e Imagopaque Unique Soft Packb, solução injectável, 38,4 mg/50 ml, AIM de 10 de Novembro de 1998, Imagopaque Unique Soft Packb, solução injectável de 32,9 mg/50 ml, AIM de 10 de Novembro de 1998, e Imagopaque Unique Soft Packb, solução injectável de 27,4 mg/50 ml, AIM de 10 de Novembro de 1998, que consiste na renúncia a parte do prazo de validade daquelas autorizações. Em conformidade, submeterá uma renovação das autorizações de introdução no mercado dos indicados medicamentos até 10 de Agosto de 2003, que serão válidas apenas até 1 de Abril de 2005, devendo a SÁTIS, Lda., requerer outras renovações, nos termos do artigo 13.º citado, até 1 de Janeiro de 2005, sob pena de caducidade.
+Deliberação n.º 1984/2001. - O conselho de administração do INFARMED, Instituto Nacional da Farmácia e do Medicamento, deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela SÁTIS, Lda., de harmonização de datas de autorização de introdução no mercado dos medicamentos Imagopaqueb, solução injectável de 438 mg/ml, AIM de 10 de Novembro de 1998, Imagopaqueb, solução injectável de 548 mg/ml, AIM de 10 de Novembro de 1998, e Imagopaqueb, solução injectável de 658 mg/ml, AIM de 10 de Novembro de 1998, Imagopaqueb, solução injectável de 768 mg/ml, AIM de 10 de Novembro de 1998, e [nome], solução injectável, 38,4 mg/50 ml, AIM de 10 de Novembro de 1998, [nome], solução injectável de 32,9 mg/50 ml, AIM de 10 de Novembro de 1998, e [nome], solução injectável de 27,4 mg/50 ml, AIM de 10 de Novembro de 1998, que consiste na renúncia a parte do prazo de validade daquelas autorizações. Em conformidade, submeterá uma renovação das autorizações de introdução no mercado dos indicados medicamentos até 10 de Agosto de 2003, que serão válidas apenas até 1 de Abril de 2005, devendo a SÁTIS, Lda., requerer outras renovações, nos termos do artigo 13.º citado, até 1 de Janeiro de 2005, sob pena de caducidade.
 
 5 de Setembro de 2001. - O Conselho de Administração: Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

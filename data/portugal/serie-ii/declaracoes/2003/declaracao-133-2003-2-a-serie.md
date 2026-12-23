@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Declaração n.º 133/2003 (2.ª série):
 
-Maria do Céu Amaral Ramos - convertida em definitiva, em 8 de Fevereiro de 2003, a sua nomeação como técnica profissional de 2.ª classe, área de arquivo, provisória, do Tribunal da Comarca de Bragança, nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, conjugado com o n.º 3 do artigo 4.º do Estatuto dos Funcionários da Justiça aprovado pelo [Decreto-Lei n.º 343/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1999-428653), de 26 de Agosto.
+[nome] - convertida em definitiva, em 8 de Fevereiro de 2003, a sua nomeação como técnica profissional de 2.ª classe, área de arquivo, provisória, do Tribunal da Comarca de Bragança, nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, conjugado com o n.º 3 do artigo 4.º do Estatuto dos Funcionários da Justiça aprovado pelo [Decreto-Lei n.º 343/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1999-428653), de 26 de Agosto.
 
 12 de Março de 2003. - A Directora de Serviços, Helena Almeida.

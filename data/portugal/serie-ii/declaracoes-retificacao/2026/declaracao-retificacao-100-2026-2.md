@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Retiﬁca o [Aviso (extrato) n.º 30464/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/30464-2025-986438889), publicado no Diário da República, 2.ª série, n.º 241, de 16 de dezembro de 2025
 
-Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 30464/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/30464-2025-986438889), no Diário da República, 2.ª série, n.º 241, de 16 de dezembro de 2025, relativo à consolidação deﬁnitiva, no mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, da mobilidade na categoria da técnica superior Rute Marina Teixeira Simões, retiﬁca-se que onde se lê «entre 3.ª e 4.ª posição remuneratória, nível remuneratório 28 da Tabela Remuneratória Única» deve ler-se «correspondente à 5.ª posição remuneratória, nível 34 da Tabela Remuneratória Única».
+Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 30464/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/30464-2025-986438889), no Diário da República, 2.ª série, n.º 241, de 16 de dezembro de 2025, relativo à consolidação deﬁnitiva, no mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, da mobilidade na categoria da técnica superior [nome], retiﬁca-se que onde se lê «entre 3.ª e 4.ª posição remuneratória, nível remuneratório 28 da Tabela Remuneratória Única» deve ler-se «correspondente à 5.ª posição remuneratória, nível 34 da Tabela Remuneratória Única».
 
 8 de janeiro de 2026. - O Chefe da Divisão de Apoio e Desenvolvimento Organizacional, Sérgio Miguel Pimpão Manso.
 

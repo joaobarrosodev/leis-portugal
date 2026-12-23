@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ As candidaturas podem ser:
 
 Remetidas através de correio registado, com aviso de receção, com a indicação exterior
 
-«Concurso para recrutamento de dois/duas investigadores/as auxiliares na área científica das Ciências da Vida e da Saúde», para o endereço da FCT, I. P., Av. D. Carlos I, 126, 1249-074 Lisboa, relevando como data de entrega a data do respetivo registo.
+«Concurso para recrutamento de dois/duas investigadores/as auxiliares na área científica das Ciências da Vida e da Saúde», para o endereço da FCT, I. P., Av. [morada], [morada] Lisboa, relevando como data de entrega a data do respetivo registo.
 
 Entregues pessoalmente no Setor de Arquivo e Expediente Geral da FCT, no mesmo endereço, no período compreendido entre as 10:00 e as 12:30 e entre as 14:00 e as 17:00. Formalizadas através do preenchimento do formulário eletrónico, disponível na página da FCT, em https://www.fct.pt/sobre/recrutamento-e-aquisicao-de-servicos/recrutamento/, até ao termo do prazo.
 
@@ -171,17 +173,17 @@ As condições de trabalho e as regalias sociais são as genericamente vigentes 
 
 12 - Membros do júri:
 
-Presidente: Maria Madalena dos Santos Alves, Presidente da FCT, I. P.;
+Presidente: [nome], Presidente da FCT, I. P.;
 
 Vogais:
 
-Francisco João Duarte Cordeiro Correia dos Santos, Vice-Presidente da FCT, I. P.;
+[nome], Vice-Presidente da FCT, I. P.;
 
-Maria Paula Pires dos Santos Diogo, Vogal da FCT, I. P.;
+[nome], Vogal da FCT, I. P.;
 
-Mónica Bettencourt Dias, Investigadora Principal do Gulbenkian Institute for Molecular Medicine;
+[nome], Investigadora Principal do Gulbenkian Institute for Molecular Medicine;
 
-Cláudia Margarida Gonçalves Cavadas, Professora Associada com Agregação da Faculdade de Farmácia, Universidade de Coimbra.
+[nome], Professora Associada com Agregação da Faculdade de Farmácia, Universidade de Coimbra.
 
 13 - Método(s) e critérios de seleção
 

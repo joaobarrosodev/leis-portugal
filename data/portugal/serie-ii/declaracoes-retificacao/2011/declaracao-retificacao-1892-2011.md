@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1892/2011
 
-Por ter saído com inexactidão o aviso n.º 22087/2011, publicado no Diário da República, 2.ª série, n.º 215, de 9 de Novembro de 2011, rectifica-se que, a p. 44467, onde se lê «Carolina Marques Silva [...] Agrupamento de Escolas Roque Gameiro,» deve ler-se «Carolina Marques Silva [...] Agrupamento Vertical de Escolas de São João da Madeira,».
+Por ter saído com inexactidão o aviso n.º 22087/2011, publicado no Diário da República, 2.ª série, n.º 215, de 9 de Novembro de 2011, rectifica-se que, a p. [número], onde se lê «[nome] [...] Agrupamento de Escolas [nome],» deve ler-se «[nome] [...] Agrupamento Vertical de Escolas de São João da Madeira,».
 
 30 de Novembro de 2011. - O Vogal do Conselho Directivo, Norberto Sequeira da Rosa.
 

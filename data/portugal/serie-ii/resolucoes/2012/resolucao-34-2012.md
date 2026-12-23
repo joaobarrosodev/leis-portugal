@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -145,7 +147,7 @@ Assim:
 
 Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo ii ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, alterado pelos Decretos-Leis n.os 50-A/2007, de 28 de fevereiro, [18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, [176/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2009-493009), de 4 de agosto, e [136/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2010-306579), de 27 de dezembro, dos n.os 2 e 3 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado em anexo ao [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, retificado pela Declaração de Retificação n.º 2/2012, de 25 de janeiro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro de Estado e das Finanças e do Ministro da Saúde, José Rianço Josué e João Maria Roxo Vaz Rico, Maria Lopes André Jorge Bernardes (diretora clínica) e Ilda Ferreira Baptista Marmelo da Silva Veiga (enfermeira-diretora), respetivamente para os cargos de presidente e de vogais executivos do conselho de administração do Hospital Distrital de Santarém, E. P. E., cuja idoneidade, experiência e competências profissionais para o desempenho dos cargos são evidenciados nas respetivas sinopses curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
+1 - Nomear, sob proposta do Ministro de Estado e das Finanças e do Ministro da Saúde, José Rianço Josué e João Maria Roxo Vaz Rico, [nome] (diretora clínica) e [nome] (enfermeira-diretora), respetivamente para os cargos de presidente e de vogais executivos do conselho de administração do Hospital Distrital de Santarém, E. P. E., cuja idoneidade, experiência e competências profissionais para o desempenho dos cargos são evidenciados nas respetivas sinopses curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
 
 2 - Determinar que a presente resolução produz efeitos no dia seguinte ao da sua publicação.
 
@@ -153,51 +155,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo ii ao [Dec
 
 ## ANEXO — Notas curriculares
 
-Dr. José Rianço Josué.
-
-Licenciatura em Economia, no Instituto Superior de Economia (ISE/Lisboa), diplomado em Administração Hospitalar pela Escola Nacional de Saúde Pública (1986-1988), pós-graduação em Comunicação e Marketing em Saúde, Universidade Lusíada (2005-2006).
-
-Programa de Alta Direção de Instituições de Saúde, ministrado na AESE, Escola de Direção e Negócios, em 2006; Curso Avançado de Gestão de Entidades Públicas (CAGEP) pelo Instituto Nacional de Administração, em 2007.
-
-1978-1987 - Responsável/Chefia dos Serviços de Logística do Hospital do Barreiro.
-
-1988-1994 - Administrador Hospitalar no Hospital de São Bernardo em Setúbal.
-
-1994-2002 - nomeado Administrador-Delegado no Conselho de Administração do Hospital Distrital de Santarém.
-
-2002-2005 - Vogal Executivo do Conselho de Administração do Centro Hospitalar do Médio Tejo.
-
-2005 (março a junho) - nomeado Presidente do Conselho de Administração do CHMT.
-
-2005-2012 - Presidente do Conselho de Administração do Hospital de Santarém, E. P. E.
-
-Como docente convidado lecionou:
-
-1990 a 1994 - Cursos de Administração Hospitalar da ENSP na disciplina de Aprovisionamento e Gestão de Materiais.
-
-2001 a 2003 - 1.º, 2.º e 3.º Cursos de Pós-Graduação em Administração de Serviços de Saúde na Universidade Moderna, no módulo da Análise Estatística e Controlo de Gestão.
-
-2010 - Curso de Pós-Graduação em Administração e Gestão de Instituições de Saúde, na Escola Superior de Tecnologia de Abrantes, no módulo de Administração, Sistemas e Políticas de Saúde.
-
-Sob a responsabilidade da Direção-Geral das Contribuições e Impostos frequentou cursos de Contabilidade Geral, de Contabilidade Analítica e de Fiscalidade.
-
-Participou em dezenas de cursos, estágios, seminários, conferências, jornadas, entre outras, em muitos dos quais como preletor, de que destaca: O 1.º Encontro Nacional de Aprovisionamento Hospitalar; O Controlo de Gestão em Unidades Hospitalares; A Nova Lei de Gestão Hospitalar; O Plano Oficial de Contabilidade do Ministério da Saúde; A Gestão de Stocks e o Aprovisionamento na Administração Pública; Auditoria e Controlo Interno na Administração Pública.
-
-Dr. João Maria Roxo Vaz Rico.
-
-Licenciatura em Direito pela Faculdade de Direito da Universidade de Lisboa (1979-1984), pós-graduação em Administração Hospitalar pela Escola Nacional de Saúde Pública, (1984-1986), frequência do II Mestrado em Bioética organizado pelo Centro de Bioética da Faculdade de Medicina de Lisboa.
-
-Funções de administração hospitalar no ex-Hospital Distrital de Abrantes (1986), integração no quadro único de administradores hospitalares, (1988), provimento como administrador hospitalar de 2.ª classe no quadro de pessoal do Hospital Distrital de Mirandela (1991), provimento como administrador hospitalar de 3.ª classe no quadro de pessoal do ex-Hospital Distrital de Abrantes, (2000), provimento como administrador hospitalar de 2.ª classe, no quadro de pessoal do ex-Hospital Distrital de Abrantes (2007).
-
-1986 a 1990 - atividade no Hospital Distrital de Abrantes.
-
-1990 a 2002 - Direção de Pessoal do Hospital Distrital de Abrantes.
-
-2002 a 2005 - Gestor do Serviço de Gestão de Recursos Humanos do Centro Hospitalar.
-
-2005 a 2007 - vogal do Conselho de Administração do Centro Hospitalar do Médio Tejo.
-
-2007 a 2008 - Direção da Unidade de Abrantes, e a Direção de Recursos Humanos do Centro Hospitalar do Médio Tejo.
+[…]
 
 1 de junho de 2012 - Adjunto para a Gestão, no âmbito do Departamento de Urgência e Cuidados Intensivos do Centro Hospitalar do Médio Tejo, E. P. E.
 
@@ -211,7 +169,7 @@ Docente dos Cursos de Mestrado em Enfermagem na Escola Superior de Sande de Port
 
 Formador na área de gestão organização/direito, tendo colaborado em diversas atividades de formação organizadas pelos Centro de Emprego de Abrantes, e pelo Centro de Formação Profissional de Tomar, do IEFP.
 
-Dr.ª Maria Lopes André Jorge Bernardes.
+Dr.ª [nome].
 
 Licenciatura em Medicina, na Faculdade de Medicina da Universidade do Porto.
 
@@ -245,9 +203,9 @@ Em 2005 teve a oportunidade de frequentar com aprovação o 2.º PADIS da AESE.
 
 Esteve nomeada para júri de avaliação final de internato como vogal, enquanto orientadora de formação de internos e nomeada pela Ordem dos Médicos e pelo Ministério da Saúde em 1998, 1999, 2003, 2004 e 2010.
 
-Enfermeira Ilda Ferreira Baptista Marmelo da Silva Veiga.
+Enfermeira [nome].
 
-Curso de Enfermagem Geral na Escola de Enfermagem de Santarém, em 1980, licenciatura em enfermagem, com o Curso de Estudos Superiores Especializados em Administração de Serviços de Enfermagem, pela Escola Superior de Enfermagem Maria Fernanda Resende, Lisboa, em 1997; Enfermeira-Chefe desde 2001; Enfermeira-Diretora e Vogal do Conselho de Administração do Hospital Distrital de Santarém, E. P. E., desde 2005 até ao presente.
+Curso de Enfermagem Geral na Escola de Enfermagem de Santarém, em 1980, licenciatura em enfermagem, com o Curso de Estudos Superiores Especializados em Administração de Serviços de Enfermagem, pela Escola Superior de Enfermagem [nome], Lisboa, em 1997; Enfermeira-Chefe desde 2001; Enfermeira-Diretora e Vogal do Conselho de Administração do Hospital Distrital de Santarém, E. P. E., desde 2005 até ao presente.
 
 Iniciou funções em 1980 no Hospital Distrital de Santarém, tendo exercido enfermagem de cuidados gerais desde 1980 a 1984, nos serviços de Medicina (2 anos) e Cirurgia (2 anos).
 

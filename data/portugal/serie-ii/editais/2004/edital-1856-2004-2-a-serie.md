@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,39 +98,39 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Eduardo Guimarães de Oliveira Fernandes, professor catedrático da Faculdade de Engenharia da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia da Universidade do Porto.
 
-Doutor Eduardo Alberto Baptista Maldonado, professor catedrático da Faculdade de Engenharia da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia da Universidade do Porto.
 
-Doutor Rui Manuel Baptista Ganho, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Doutor Carlos Alberto Diogo Soares Borrego, professor catedrático da Universidade de Aveiro.
+Doutor [nome], professor catedrático da Universidade de Aveiro.
 
-Doutor Domingos Xavier Filomeno Carlos Viegas, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor João Alexandre Medina Corte Real, professor catedrático da Universidade de Évora.
+Doutor [nome], professor catedrático da Universidade de Évora.
 
-Doutor Diamantino Freitas Gomes Durão, professor catedrático da Universidade Lusíada.
+Doutor [nome], professor catedrático da Universidade Lusíada.
 
-Doutor Joaquim José Delgado Domingos, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Jorge Carreira Gonçalves Calado, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor António Franco de Oliveira Falcão, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Luís Manuel Braga da Costa Campos, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Carlos Alberto Mota Soares, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor José Carlos Fernandes Pereira, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Henrique José de Figueiredo Garcia Pereira, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Manuel Frederico Tojal de Valsassina Heitor, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Manuel José Moreira de Freitas, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Francisco Carlos da Graça Nunes Correia, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

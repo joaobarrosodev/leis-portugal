@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -673,7 +675,7 @@ A cobrança é efectuada por dois turnos, no mês seguinte àquele em que foi fe
 
 O turno 1 - compreende as freguesias e anexas de: Poço do Canto, Ranhados, Outeiro de Gatos, Aveloso, Marialva, Alcarva, Longroiva, Prova, Fontelonga, Valflor, Casteição, carvalhal, Paipenela, Rabaçal, Gateira, Relva, Chãos, Enxameia, Pestana, Areola, Sapateira, Quintãs, Cornalheira e Vale do Pereiro e a cobrança será feita nos primeiros 17 dias úteis do mês (1 dia por freguesia ou anexa pela ordem descrita)
 
-O turno 2 - compreende as anexas e freguesias de: Cancelos, Sequeiros, Vale do Porco, Coriscada, Barreira e Mêda e a cobrança será efectuada: no 1.º dia útil nas anexas de Cancelos, Sequeiros e Vale do Porco, no 2.º dia útil na freguesia da Coriscada, no 3.º dia útil na freguesia da Barreira, e nos seguintes 15 dias úteis na freguesia de Mêda.
+O turno 2 - compreende as anexas e freguesias de: Cancelos, Sequeiros, Vale do Porco, Coriscada, Barreira e Mêda e a cobrança será efectuada: no 1.º dia útil nas anexas de Cancelos, Sequeiros e Vale [morada].º dia útil na freguesia da Coriscada, no 3.º dia útil na freguesia da Barreira, e nos seguintes 15 dias úteis na freguesia de Mêda.
 
 2 - Nos restantes dias do mês o pagamento poderá ser efectuado na Secção de Águas do Município de Mêda.
 

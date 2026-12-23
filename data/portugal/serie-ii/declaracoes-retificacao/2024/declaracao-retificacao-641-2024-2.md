@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por ter sido publicado com inexatidão o Despacho n.º 8753/2023 no Diário da R
 
 Onde se lê:
 
-"João Pedro Pereira Lopes Ferreira, em regime de tempo parcial 30 % no período de 01/03/2023 a 31/07/2023"
+"[nome], em regime de tempo parcial 30 % no período de 01/03/2023 a 31/07/2023"
 
 deve ler-se:
 
-"João Pedro Pereira Lopes Ferreira, em regime de tempo parcial 30 % no período de 01/03/2022 a 31/07/2022"
+"[nome], em regime de tempo parcial 30 % no período de 01/03/2022 a 31/07/2022"
 
 31 de julho de 2024. - O Presidente, João Miguel Raimundo Peres Moutão.
 

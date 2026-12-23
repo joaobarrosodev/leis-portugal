@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:869608374:por
 title: Aviso (extrato) n.º 12744/2024/2
 short_title: null
-summary: Conclusão, com sucesso, do período experimental na carreira e categoria de técnico superior da trabalhadora Maria
-  Liliana Matias Rodrigues e na carreira e categoria de assistente técnico da trabalhadora Leila Vaz Fernandes.
+summary: Conclusão, com sucesso, do período experimental na carreira e categoria de técnico superior da trabalhadora [nome]
+  e na carreira e categoria de assistente técnico da trabalhadora [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Aviso (extrato) n.º 12744/2024/2
 
-Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º nos n.os4 a 6 do artigo 46.º, ambos da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, que aprova a Lei Geral do Trabalho em Funções Públicas (LTFP), na sua redação atual, torna-se público a conclusão com sucesso do período experimental na carreira e categoria de técnico superior a trabalhadora Maria Liliana Matias Rodrigues e na carreira e categoria de assistente técnico a trabalhadora Leila Vaz Fernandes, homologado a 22 de abril de 2024.
+Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º nos n.os4 a 6 do artigo 46.º, ambos da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, que aprova a Lei Geral do Trabalho em Funções Públicas (LTFP), na sua redação atual, torna-se público a conclusão com sucesso do período experimental na carreira e categoria de técnico superior a trabalhadora [nome] e na carreira e categoria de assistente técnico a trabalhadora [nome], homologado a 22 de abril de 2024.
 
 24 de maio de 2024. - A Presidente do Conselho Diretivo, Filipa Henriques de Jesus.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por não ter sido publicado o relatório junto do despacho, no Diário da Repúb
 
 Relatório a que se refere o n.º 3 do artigo 15.º do Estatuto da Carreira Docente Universitária, anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325) de 16 de Julho
 
-A Comissão Coordenadora do conselho científico do Instituto Superior Técnico, da Universidade Técnica de Lisboa, aprovou, por unanimidade, em 16 de Julho de 2008, a proposta respeitante à contratação do Doutor Carlos Alberto Gonçalves Nogueira, como Professor Auxiliar Convidado a 0 %, com efeitos a partir de 15 de Setembro de 2008, válido por um período de um ano.
+A Comissão Coordenadora do conselho científico do Instituto Superior Técnico, da Universidade Técnica de Lisboa, aprovou, por unanimidade, em 16 de Julho de 2008, a proposta respeitante à contratação do Doutor [nome], como Professor Auxiliar Convidado a 0 %, com efeitos a partir de 15 de Setembro de 2008, válido por um período de um ano.
 
-A proposta veio acompanhada pelos pareceres previstos no n.º 2 do artigo 15.º do Estatuto da Carreira Docente Universitária, os quais foram subscritos pelo Professor Catedrático Doutor Rui Manuel Amaral de Almeida, Professores Associados Doutor Luís Manuel Guerra da Silva Rosa e Rui Mário Correia da Silva Vilar, todos deste Instituto.
+A proposta veio acompanhada pelos pareceres previstos no n.º 2 do artigo 15.º do Estatuto da Carreira Docente Universitária, os quais foram subscritos pelo Professor Catedrático [nome], Professores Associados Doutor [nome], todos deste Instituto.
 
-Com base no parecer favorável e fundamentado na análise do curriculum vitae, o conselho científico foi de parecer que o Doutor Carlos Alberto Gonçalves Nogueira, preenche as condições adequadas ao exercício da docência na categoria mencionada.
+Com base no parecer favorável e fundamentado na análise do curriculum vitae, o conselho científico foi de parecer que o Doutor [nome], preenche as condições adequadas ao exercício da docência na categoria mencionada.
 
 15 de Setembro de 2008. - O Presidente Adjunto para os Assuntos Científicos, Afonso Barbosa.
 

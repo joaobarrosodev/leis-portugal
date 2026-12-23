@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,19 +105,19 @@ Assim:
 
 Ao abrigo do disposto no artigo 10.º, no n.º 1 do artigo 13.º e no n.º 1 do artigo 18.º dos Estatutos da PARPÚBLICA - Participações Públicas (SGPS), S. A., aprovados pelo [Decreto-Lei n.º 209/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2000-580779), de 2 de Setembro, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear para o cargo de presidente da mesa da assembleia geral da PARPÚBLICA - Participações Públicas (SGPS), S. A., o licenciado José Emílio Castelo Branco.
+1 - Nomear para o cargo de presidente da mesa da assembleia geral da PARPÚBLICA - Participações Públicas (SGPS), S. A., o licenciado [nome].
 
-2 - Nomear para o cargo de vice-presidente da mesa da assembleia geral da PARPÚBLICA - Participações Públicas (SGPS), S. A., o licenciado José Clemente Gomes.
+2 - Nomear para o cargo de vice-presidente da mesa da assembleia geral da PARPÚBLICA - Participações Públicas (SGPS), S. A., o licenciado [nome].
 
-3 - Nomear para o cargo de secretário da mesa da assembleia geral da PARPÚBLICA - Participações Públicas (SGPS), S. A., a licenciada Maria Luísa Silva Rilho.
+3 - Nomear para o cargo de secretário da mesa da assembleia geral da PARPÚBLICA - Participações Públicas (SGPS), S. A., a licenciada [nome].
 
-4 - Nomear para o cargo de presidente do conselho de administração da PARPÚBLICA - Participações Públicas (SGPS), S. A., o licenciado João Manuel de Castro Plácido Pires.
+4 - Nomear para o cargo de presidente do conselho de administração da PARPÚBLICA - Participações Públicas (SGPS), S. A., o licenciado [nome].
 
-5 - Nomear para o cargo de vogal do conselho de administração da PARPÚBLICA - Participações Públicas (SGPS), S. A., o licenciado António José Gomes da Silva Albuquerque.
+5 - Nomear para o cargo de vogal do conselho de administração da PARPÚBLICA - Participações Públicas (SGPS), S. A., o licenciado [nome].
 
-6 - Nomear para o cargo de vogal não executivo do conselho de administração da PARPÚBLICA - Participações Públicas (SGPS), S. A., o licenciado Mário Alberto Duarte Donas.
+6 - Nomear para o cargo de vogal não executivo do conselho de administração da PARPÚBLICA - Participações Públicas (SGPS), S. A., o licenciado [nome].
 
-7 - Nomear para o cargo de fiscal único da sociedade e para o cargo de fiscal suplente, respectivamente, o licenciado José Manuel da Silva, revisor oficial de contas n.º 445, e o licenciado Manuel José Farinha Valente, revisor oficial de contas n.º 968.
+7 - Nomear para o cargo de fiscal único da sociedade e para o cargo de fiscal suplente, respectivamente, o licenciado [nome], revisor oficial de contas n.º [número], e o licenciado [nome], revisor oficial de contas n.º [número].
 
 8 - Determinar que a presente resolução produz efeitos a partir do dia seguinte ao da sua publicação.
 

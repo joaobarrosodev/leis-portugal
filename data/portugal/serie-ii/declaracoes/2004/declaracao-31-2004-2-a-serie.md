@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Certidão
 
 Maria Antonieta Felício Patinha de Assunção Batista, 1.ª secretária da Assembleia Municipal de Aljustrel, certifica que na acta da sessão ordinária desta Assembleia Municipal realizada em 30 de Setembro de 2002 consta uma deliberação do seguinte teor:
 
-"O n.º 5, 'Apreciação e aprovação da alteração do Plano de Pormenor da Encosta de Nossa Senhora do Castelo', também foi introduzido pelo Sr. Presidente da Câmara. À semelhança dos outros, e após o esclarecimento de algumas questões postas por alguns dos membros desta Assembleia, foi posto à votação, tendo sido aprovado por maioria, com quatro abstenções do grupo PS. Deste grupo fez prévia declaração de não participar na discussão o membro Alberto Maria de Abreu Cunha por não ter tido tempo para apreciar o respectivo documento."
+"O n.º 5, 'Apreciação e aprovação da alteração do Plano de Pormenor da Encosta de Nossa Senhora do Castelo', também foi introduzido pelo Sr. Presidente da Câmara. À semelhança dos outros, e após o esclarecimento de algumas questões postas por alguns dos membros desta Assembleia, foi posto à votação, tendo sido aprovado por maioria, com quatro abstenções do grupo PS. Deste grupo fez prévia declaração de não participar na discussão o membro [nome] por não ter tido tempo para apreciar o respectivo documento."
 
 Paços do Concelho de Aljustrel, 3 de Outubro de 2002. - A 1.ª Secretária da Assembleia Municipal, Maria Antonieta Felício Patinha de Assunção Batista.
 

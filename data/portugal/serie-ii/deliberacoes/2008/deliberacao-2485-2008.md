@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ validation:
 
 Ao abrigo dos n.os 3 e 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o conselho de administração do Hospital de Magalhães Lemos delibera:
 
-1 - Delegar no presidente do conselho de administração, licenciado António Alfredo de Sá Leuschner Fernandes, competência para a prática dos seguintes actos:
+1 - Delegar no presidente do conselho de administração, licenciado [nome], competência para a prática dos seguintes actos:
 
 1.1 - Autorizar as despesas com empreitadas de obras públicas, locação e aquisição de bens e serviços até ao montante de (euro) 125 000, nos termos dos n.os 1 e 2 do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 
@@ -138,7 +140,7 @@ Ao abrigo dos n.os 3 e 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://d
 
 1.2.4 - Autorizar a utilização de veículo próprio em serviço oficial, nos termos do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de Abril, desde que fundamentada.
 
-2 - Delegar na vogal executiva, licenciada Margarida Madalena Martins França, competência para a prática dos seguintes actos:
+2 - Delegar na vogal executiva, licenciada [nome], competência para a prática dos seguintes actos:
 
 2.1 - Autorizar as despesas com empreitadas de obras públicas, locação e aquisição de bens e serviços até ao montante de (euro) 125 000, nos termos dos n.os 1 e 2 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 
@@ -180,7 +182,7 @@ Ao abrigo dos n.os 3 e 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://d
 
 2.4.16 - Assinar a correspondência ou expediente necessário à execução das decisões proferidas nos processos relativos a assuntos de pessoal, bem como autorizar as publicações na imprensa e no Diário da República.
 
-3 - Delegar no director clínico, licenciado Joaquim da Silva Ramos, competência para a prática dos seguintes actos:
+3 - Delegar no director clínico, licenciado [nome], competência para a prática dos seguintes actos:
 
 3.1 - Avaliar as sugestões e reclamações apresentadas pelos utentes e decorrentes de actos clínicos e adoptar as medidas adequadas à sua resolução;
 
@@ -208,7 +210,7 @@ Ao abrigo dos n.os 3 e 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://d
 
 3.5.8 - Visar as folhas de assiduidade.
 
-4 - Delegar no enfermeiro director, licenciado João Ernesto Teles Pires, competência para a prática dos seguintes actos:
+4 - Delegar no enfermeiro director, licenciado [nome], competência para a prática dos seguintes actos:
 
 4.1 - Autorizar a realização de estágios e visitas de estudo aos serviços de enfermagem do Hospital;
 

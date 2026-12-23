@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1034/2011
 
-Por ter saído com inexactidão o anexo ao despacho (extracto) n.º 7890/2011, do director-adjunto do Centro de Estudos Judiciários, juiz desembargador Benjamim Magalhães Barbosa, respeitante ao regulamento interno de funcionamento, atendimento e horário de trabalho do Centro de Estudos Judiciários, publicado no Diário da República, 2.ª série, n.º 106, de 1 de Junho de 2011, rectifica-se que onde se lê:
+Por ter saído com inexactidão o anexo ao despacho (extracto) n.º 7890/2011, do director-adjunto do Centro de Estudos Judiciários, juiz desembargador [nome], respeitante ao regulamento interno de funcionamento, atendimento e horário de trabalho do Centro de Estudos Judiciários, publicado no Diário da República, 2.ª série, n.º 106, de 1 de Junho de 2011, rectifica-se que onde se lê:
 
 «Artigo 2.º
 

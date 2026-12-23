@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 139/2009
 
-Por ter saído com inexactidão no [Despacho (extracto) n.º 1154/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/1154-2009-3412625), publicado no Diário da República, 2.ª série, n.º 8 de 13 de Janeiro, relativo à homologação de contratos administrativos de serviço docente referente ao ano lectivo 2007-2008, rectifica-se que onde se lê «Marta Isabel dos Santos Vieira - 100» deve ler-se «Marta Isabel dos Santos Vieira - 110».
+Por ter saído com inexactidão no [Despacho (extracto) n.º 1154/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/1154-2009-3412625), publicado no Diário da República, 2.ª série, n.º 8 de 13 de Janeiro, relativo à homologação de contratos administrativos de serviço docente referente ao ano lectivo 2007-2008, rectifica-se que onde se lê «[nome] - 100» deve ler-se «[nome] - 110».
 
 13 de Janeiro de 2009. - A Presidente do Conselho Executivo, Sandra Isabel Loureiro Alves Marques.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 1 - O Conselho Directivo, nos termos e para os efeitos da alínea e) do n.º 3 do artigo 5.º do [Decreto-Lei n.º 132/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2007-521028), de 27 de Abril, que aprovou a Orgânica do Instituto Nacional da Propriedade Industrial, I. P. (INPI) e em conformidade com os artigos 35.º a 41º do Código do Procedimento Administrativo, delibera o seguinte:
 
-1.1 - Delegar na Presidente do Conselho Directivo Maria Leonor Mendes da Trindade:
+1.1 - Delegar na Presidente do Conselho [nome]:
 
 1.1.1 - Todas as competências para o exercício dos poderes de direcção, excluindo o disciplinar, relativamente às áreas Internacional, Gestão Financeira, Recursos Humanos, Atendimento e Apoio ao Cliente, Sistemas Informáticos e Assuntos Jurídicos;
 
 1.1.2 - Autorização de despesas até ao limite de (euro) 20.000;
 
-1.1.3 - Nos casos de ausência, falta ou impedimento do Vogal Telmo Vilela, a sua substituição nas competências delegadas;
+1.1.3 - Nos casos de ausência, falta ou impedimento do Vogal [nome], a sua substituição nas competências delegadas;
 
-1.2 - Delegar no Vogal do Conselho Directivo Telmo Vilela:
+1.2 - Delegar no Vogal do Conselho [nome]:
 
 1.2.1 - Todas as competências para o exercício dos poderes de direcção, excluindo o disciplinar, relacionadas com as áreas de Atribuição e Gestão dos Direitos de Propriedade Industrial, Promoção da Inovação e Academia, Informação, Qualidade, Contrafacção e Enforcement e Oposição e Contencioso Jurídico.
 
@@ -108,6 +110,6 @@ validation:
 
 3 - A presente deliberação produz efeitos a partir da sua assinatura.
 
-17 de Outubro de 2011. - Pelo Conselho Directivo, a Presidente do Conselho Directivo, Maria Leonor Mendes da Trindade.
+17 de Outubro de 2011. - Pelo Conselho Directivo, a Presidente do Conselho Directivo, [nome].
 
 205370587

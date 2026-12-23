@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -207,15 +209,15 @@ Presidente: Prof.ª Doutora Maria de Fátima de Sousa Basto Vieira, Vice-Reitora
 
 Vogais:
 
-Doutor Licínio Carlos Viana da Silva Lima, Professor Catedrático do Instituto de Educação da Universidade do Minho;
+Doutor [nome], Professor Catedrático do Instituto de Educação da Universidade do Minho;
 
-Doutor Jorge Adelino Costa, Professor Catedrático do Departamento de Educação e Psicologia da Universidade de Aveiro;
+Doutor [nome], Professor Catedrático do Departamento de Educação e Psicologia da Universidade de Aveiro;
 
-Doutor Luís Miguel de Figueiredo Silva de Carvalho, Professor Catedrático do Instituto de Educação da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Instituto de Educação da Universidade de Lisboa;
 
-Doutora Maria Amélia Costa Lopes, Professora Catedrática da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto;
+Doutora [nome], Professora Catedrática da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto;
 
-Doutora Isabel Maria Alves e Menezes Figueiredo, Professora Catedrática da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.
+Doutora [nome], Professora Catedrática da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.
 
 10 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove ativamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

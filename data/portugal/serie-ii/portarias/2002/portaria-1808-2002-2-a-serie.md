@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,22 +94,22 @@ validation:
 
 Portaria n.º 1808/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada que os seguintes candidatos licenciados em Medicina sejam aumentados ao efectivo da Marinha e graduados no posto de subtenente a contar desde 8 de Novembro de 2002, de harmonia com o disposto no n.º 4 do artigo 242.º do EMFAR posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, e no n.º 23 da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, data a partir da qual lhes é devido o respectivo vencimento, de acordo com o n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do respectivo posto de graduação:
 
-7100502, Tiago de Sousa Pimentel e Silva Nunes.
+[número], [nome].
 
-7100602, José da Assunção Gonçalves.
+[número], [nome].
 
-7100402, Alexandre Miguel Semedo Roque Ambrósio.
+[número], [nome].
 
-7100102, David Joffe de Figueiredo Pereira Botelho.
+[número], [nome].
 
-7100302, João Miguel dos Santos Araújo Fernandes Barbosa.
+[número], [nome].
 
-7100902, Catarina Alexandra Pires Coelho.
+[número], [nome].
 
-7100802, José Alexandre Dias Ramalho Croca.
+[número], [nome].
 
-7100702, Andreia Mamede Dias Martins.
+[número], [nome].
 
-7100202, Inês Maria Tanganho do Nascimento.
+[número], [nome].
 
 26 de Novembro de 2002. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

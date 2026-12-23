@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -250,11 +252,11 @@ Os veículos ligeiros de passageiros, definidos na alínea a) do n.º 2 do artig
 
 a) Parque de veículos ligeiros junto do edifício dos Paços de Concelho, Serviços Técnicos;
 
-b) Parque de veículos ligeiros junto do edifício do Picadeiro D'El Rey;
+b) Parque de veículos ligeiros junto do edifício do [nome];
 
 c) Parque de ciclomotores, veículos ligeiros de mercadorias e mistos e pesados de mercadorias e especiais (máquinas industriais), junto às Oficinas Municipais;
 
-d) Parque de ciclomotores, veículos ligeiros de mercadorias e mistos e pesados de mercadorias e especiais (máquinas industriais), junto ao Pavilhão Multiusos de Vilar Formoso e ao Edifício do Centro de Apoio Agro Ambiental da Ribeira de Toirões.
+d) Parque de ciclomotores, veículos ligeiros de mercadorias e mistos e pesados de mercadorias e especiais (máquinas industriais), junto ao Pavilhão Multiusos de [nome] e ao Edifício do Centro de Apoio Agro Ambiental da Ribeira de Toirões.
 
 2 - Só em situações excecionais e devidamente fundamentadas se procede de modo diverso, sempre com autorização do Presidente da Câmara ou do Vereador com competência delegada.
 

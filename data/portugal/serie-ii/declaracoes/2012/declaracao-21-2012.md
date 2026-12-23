@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho de S. Ex.ª o Ministro da Administração Interna de 06 de janeiro de 2012.
 
-Mário Sérgio de Novais Pacheco, Mestre Florestal Principal n.º 1985066, do Comando Territorial de Faro da Guarda Nacional Republicana, foi autorizado o averbamento e uso da placa «Vontade, Dedicação e Competência» com que foi agraciado pela Direção-Geral das Florestas.
+[nome], Mestre Florestal Principal n.º 1985066, do Comando Territorial de Faro da Guarda Nacional Republicana, foi autorizado o averbamento e uso da placa «Vontade, Dedicação e Competência» com que foi agraciado pela Direção-Geral das Florestas.
 
 31 de janeiro de 2012. - O Diretor de Justiça e Disciplina, Armindo da Costa Caio, coronel.
 

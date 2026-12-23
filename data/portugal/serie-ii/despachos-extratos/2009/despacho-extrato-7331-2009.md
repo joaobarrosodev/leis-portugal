@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2533616:por
 title: Despacho (extracto) n.º 7331/2009
 short_title: null
-summary: Regresso de licença sem vencimento, permanecendo em mobilidade especial, de Maria de Fátima Carvalho de Oliveira
-  Martins
+summary: Regresso de licença sem vencimento, permanecendo em mobilidade especial, de [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +86,6 @@ validation:
 
 Por despacho da Secretária-Geral do Ministério de 3 de Fevereiro de 2009:
 
-Maria de Fátima Carvalho de Oliveira Martins, assistente técnica colocada em situação de mobilidade especial, nos termos do despacho n.º 29 172/2007, de 27 de Novembro, publicado no Diário da República, 2.ª série, n.º 246, de 21 de Dezembro de 2007 - autorizado o regresso da situação de licença sem vencimento de longa duração, permanecendo a trabalhadora na situação de mobilidade especial, na fase de transição, com efeitos à data do referido despacho.
+[nome], assistente técnica colocada em situação de mobilidade especial, nos termos do despacho n.º 29 172/2007, de 27 de Novembro, publicado no Diário da República, 2.ª série, n.º 246, de 21 de Dezembro de 2007 - autorizado o regresso da situação de licença sem vencimento de longa duração, permanecendo a trabalhadora na situação de mobilidade especial, na fase de transição, com efeitos à data do referido despacho.
 
 4 de Março de 2009. - A Secretária-Geral-Adjunta, Maria Isabel Salgado.

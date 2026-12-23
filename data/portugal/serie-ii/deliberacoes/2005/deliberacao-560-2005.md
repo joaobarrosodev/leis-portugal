@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 560/2005. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 23 de Março de 2005:
 
-Ana Paula Dias da Silva Soares, técnica de 2.ª classe, área de contabilidade, do quadro do Hospital de Santa Marta, S. A. - promovida a técnica de 1.ª classe, área de contabilidade, do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
+[nome], técnica de 2.ª classe, área de contabilidade, do quadro do Hospital de Santa Marta, S. A. - promovida a técnica de 1.ª classe, área de contabilidade, do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
 
-Susana Paula Trindade Ferreira Paulino, técnica de 2.ª classe, área de contabilidade, do quadro do Hospital de Santa Marta, S. A. - promovida a técnica de 1.ª classe, área de contabilidade, do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
+[nome], técnica de 2.ª classe, área de contabilidade, do quadro do Hospital de Santa Marta, S. A. - promovida a técnica de 1.ª classe, área de contabilidade, do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
 
 28 de Março de 2005. - Pelo Conselho de Administração, a Presidente, Teresa Sustelo.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 2122/2001. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 24 de Setembro de 2001:
 
-Dr. Adérito da Conceição Salvador dos Santos, a exercer funções como juiz auxiliar na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - nomeado, em comissão permanente de serviço, juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo.
+Dr. [nome], a exercer funções como juiz auxiliar na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - nomeado, em comissão permanente de serviço, juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo.
 
-Dr. Rui Manuel Pires Ferreira Botelho, a exercer funções como juiz auxiliar na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - nomeado, em comissão permanente de serviço, juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo.
+Dr. [nome], a exercer funções como juiz auxiliar na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - nomeado, em comissão permanente de serviço, juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo.
 
-Dr. António Bernardino Peixoto Madureira, procurador-geral-adjunto - nomeado, em comissão permanente de serviço, juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo.
+Dr. [nome], procurador-geral-adjunto - nomeado, em comissão permanente de serviço, juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo.
 
 (Prazo para a posse: cinco dias.)
 

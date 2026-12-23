@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2677673:por
 title: Deliberação n.º 1307/2012
 short_title: null
-summary: Redução de horário do Dr. Setelio Rua
+summary: Redução de horário do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1307/2012
 
-Por deliberação do conselho de administração do Hospital do Litoral Alentejano, E. P. E., de 18 de setembro de 2012, no uso da competência delegada, foi autorizada ao Dr. Setelio Sampaio Pinto Rua, assistente de cirurgia geral, a mudança das 42 horas semanais com dedicação exclusiva para um horário de 35 horas semanais sem exclusividade, a partir de 1 de novembro de 2012. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Hospital do Litoral Alentejano, E. P. E., de 18 de setembro de 2012, no uso da competência delegada, foi autorizada ao Dr. [nome], assistente de cirurgia geral, a mudança das 42 horas semanais com dedicação exclusiva para um horário de 35 horas semanais sem exclusividade, a partir de 1 de novembro de 2012. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 19 de setembro de 2012. - A Presidente do Conselho de Administração, Adelaide Belo.
 

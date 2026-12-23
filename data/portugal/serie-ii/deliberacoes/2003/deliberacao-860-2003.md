@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 860/2003
 
-Deliberação n.º 860/2003. - Aos 21 dias do mês de Abril de 2003, de acordo com a vontade expressa pelo Estado Português, devidamente representado pela licenciada Maria Isabel Rodrigues Medeira Silva Ressurreição, nos termos do despacho conjunto dos Secretários de Estado do Tesouro e Finanças e dos Transportes de 28 de Março de 2003, na qualidade de accionista único da TRANSTEJO - Transportes do Tejo, S. A., sociedade com sede na Rua Áurea, 181, 4.º, em Lisboa, número de identificação de pessoa colectiva 500723770, matriculada na Conservatória do Registo Comercial sob o n.º 4371/930608, com o capital social de Euro 53 000 000;
+Deliberação n.º 860/2003. - Aos 21 dias do mês de Abril de 2003, de acordo com a vontade expressa pelo Estado Português, devidamente representado pela licenciada [nome], nos termos do despacho conjunto dos Secretários de Estado do Tesouro e Finanças e dos Transportes de 28 de Março de 2003, na qualidade de accionista único da TRANSTEJO - Transportes do Tejo, S. A., sociedade com sede na Rua Áurea, 181, 4.º, em Lisboa, número de identificação de pessoa colectiva 500723770, matriculada na Conservatória do Registo Comercial sob o n.º 4371/930608, com o capital social de Euro 53 000 000;
 
 Considerando que:
 
@@ -116,19 +118,19 @@ ao abrigo do disposto no n.º 1 do artigo 54.º do Código das Sociedades Comerc
 
 De conformidade com o previsto pelo n.º 4 do artigo 7.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407), de 26 de Agosto, na redacção dada pelas Leis n.os [39-B/94](https://diariodarepublica.pt/dr/detalhe/lei/39-b-1994-233945), de 27 de Dezembro, [28/95](https://diariodarepublica.pt/dr/detalhe/lei/28-1995-434626), de 18 de Agosto, e [12/96](https://diariodarepublica.pt/dr/detalhe/lei/12-1996-571650), de 18 de Abril, fica autorizado:
 
-1 - O presidente do conselho de administração da TRANSTEJO, S. A., Dr. João Paulo Farinha Franco a exercer os seguintes cargos:
+1 - O presidente do conselho de administração da TRANSTEJO, S. A., Dr. [nome] a exercer os seguintes cargos:
 
 Presidente do conselho de administração da SOFLUSA, S. A., com efeitos a partir da data da assembleia geral que o elegeu, por haver conveniência em que as empresas tenham uma gestão comum dado que se dedicam à mesma actividade e a TRANSTEJO é detentora da totalidade do capital social da SOFLUSA, S. A.;
 
 Gerente da Saros, Corretores de Seguros, S. A., empresa em que a SOFLUSA detêm uma quota de 50%.
 
-2 - O vogal do conselho de administração da TRANSTEJO, S. A., engenheiro Alberto Manuel Batista Grossinho, a exercer os seguintes cargos:
+2 - O vogal do conselho de administração da TRANSTEJO, S. A., engenheiro [nome], a exercer os seguintes cargos:
 
 Vogal do conselho de administração da SOFLUSA, S. A., com efeitos a partir da data da assembleia geral que o elegeu, por haver conveniência em que as empresas tenham uma gestão comum dado que se dedicam à mesma actividade e a TRANSTEJO é detentora da totalidade do capital social da SOFLUSA, S. A.;
 
 Presidente do conselho de administração da OTLIS, A. C. E., na sua formulação actual ou com o novo âmbito que venha a ter de acordo com as orientações tutelares.
 
-3 - O vogal do conselho de administração da TRANSTEJO, S. A., Dr. Alexandre de Aragão Cabral Pacheco Botelho a exercer os seguintes cargos:
+3 - O vogal do conselho de administração da TRANSTEJO, S. A., Dr. [nome] a exercer os seguintes cargos:
 
 Vogal do conselho de administração da SOFLUSA, S. A., com efeitos a partir da data da assembleia geral que o elegeu, por haver conveniência em que as empresas tenham uma gestão comum dado que se dedicam à mesma actividade e a TRANSTEJO é detentora da totalidade do capital social da SOFLUSA, S. A.;
 

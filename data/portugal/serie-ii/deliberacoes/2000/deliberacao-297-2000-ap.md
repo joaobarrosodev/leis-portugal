@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 297/2000 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 6 de Janeiro de 2000, no uso das competências delegadas:
 
-José Paulo Ribas Guimarães dos Santos - nomeado, definitivamente, precedido de concurso, no lugar de assistente de ginecologia do serviço da Clínica Oncológica I, da carreira médica hospitalar, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação do novo lugar.
+[nome] - nomeado, definitivamente, precedido de concurso, no lugar de assistente de ginecologia do serviço da Clínica Oncológica I, da carreira médica hospitalar, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação do novo lugar.
 
-Duarte Marcelo Cruz Lourenço - nomeado, definitivamente, precedido de concurso, no lugar de enfermeiro especialista, área de enfermagem médico-cirúrgica, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação do novo lugar.
+[nome] - nomeado, definitivamente, precedido de concurso, no lugar de enfermeiro especialista, área de enfermagem médico-cirúrgica, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação do novo lugar.
 
 (Isentos de declaração de conformidade do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2716/2009
 
-Por ter saído com inexactidão o aviso n.º 13909/2009, publicado no Diário da República, 2.ª série, n.º 151, de 6 de Agosto de 2009, rectifica-se que, a p. 31458, onde se lê «Ana Maria Guerreiro Dores, técnica de 1.ª classe,» deve ler-se «Ana Maria Guerreiro Dores, técnica superior,».
+Por ter saído com inexactidão o aviso n.º 13909/2009, publicado no Diário da República, 2.ª série, n.º 151, de 6 de Agosto de 2009, rectifica-se que, a p. [número], onde se lê «[nome], técnica de 1.ª classe,» deve ler-se «[nome], técnica superior,».
 
 30 de Outubro de 2009. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2581/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 185, de 23 de Setembro de 2009, a p. 38846, o despacho (extracto) n.º 21449/2009, referente aos licenciados Carla Maria Cerqueira Ribeiro Castro, Telma Maria Rodrigues Silva, Casimiro Firmino Dias Campos, Jorge Manuel Monteiro Osório de Figueiredo e Paulo Alexandre dos Santos Pereira Gonçalves e ao mestre Paulo José Correia Bernardes, rectifica-se que onde se lê «considerando rescindido o contrato na categoria de especialista de informática de grau 2, nível 1,» deve ler-se «considerando-se rescindido o contrato na categoria de especialista de informática de grau 1, nível 2,».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 185, de 23 de Setembro de 2009, a p. [número], o despacho (extracto) n.º 21449/2009, referente aos licenciados [nome], [nome], [nome], [nome] e ao mestre [nome], rectifica-se que onde se lê «considerando rescindido o contrato na categoria de especialista de informática de grau 2, nível 1,» deve ler-se «considerando-se rescindido o contrato na categoria de especialista de informática de grau 1, nível 2,».
 
 13 de Outubro de 2009. - O Director de Serviços, Luís Carlos Ferreira Fernandes.
 

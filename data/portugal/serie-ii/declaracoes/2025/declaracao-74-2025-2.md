@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ O presente procedimento entra em vigor no dia útil seguinte à sua publicação
 
 Deliberação
 
-Cândida Isabel da Conceição Lopes, Técnica Superior da Câmara Municipal de Almeirim;
+[nome], Técnica Superior da Câmara Municipal de Almeirim;
 
 Certifica que:
 
@@ -147,7 +149,7 @@ Proposta aprovada por unanimidade e por minuta.
 
 Por ser verdade e pedida, passo a presente que faço autenticar nos termos legais.
 
-Paços do Concelho de Almeirim, dezassete de fevereiro de dois mil e vinte e cinco. - A Técnica Superior, Cândida Isabel da Conceição Lopes.
+Paços do Concelho de Almeirim, dezassete de fevereiro de dois mil e vinte e cinco. - A Técnica Superior, [nome].
 
 Identificadores das imagens e respetivos endereços do sítio do SNIT
 

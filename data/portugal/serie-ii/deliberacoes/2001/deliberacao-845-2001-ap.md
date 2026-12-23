@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 845/2001 - AP. - Por deliberação do conselho de administra�
 
 Renovados os contratos de trabalho a termo certo, por um período de seis meses, com efeitos a partir de 21 de Fevereiro de 2001, com as seguintes enfermeiras:
 
-Daniela Maria da Costa Balbeira.
+[nome].
 
-Maria Eulália Gomes Pereira.
+[nome].
 
-Marta Nazaré de Sousa Ribeiro.
+[nome].
 
-Paula Francisca Couto Rodrigues.
+[nome].
 
-Susana Cristina Martins Carneiro.
+[nome].
 
 27 de Março de 2001. - O Administrador-Delegado, Carlos Alberto.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,28 +88,28 @@ Deliberação n.º 241/2005 - AP. - Por deliberação de 7 de Dezembro de 2004 d
 
 Centro de Saúde do Marco de Canaveses:
 
-Bruno Roberto Silva Chamusca - início em 30 de Agosto de 2004.
+[nome] - início em 30 de Agosto de 2004.
 
-Liliana Manuela Barbosa Soares - início em 30 de Agosto de 2004.
+[nome] - início em 30 de Agosto de 2004.
 
-Vera Lúcia Freitas Santos - início em 30 de Agosto de 2004.
+[nome] - início em 30 de Agosto de 2004.
 
-Vítor Pinto Santos - início em 30 de Agosto de 2004.
+[nome] - início em 30 de Agosto de 2004.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Ana Cristina Silva Araújo - início em 18 de Agosto de 2004.
+[nome] - início em 18 de Agosto de 2004.
 
-David Maia Lopes - início em 18 de Agosto de 2004.
+[nome] - início em 18 de Agosto de 2004.
 
-José Manuel Sousa - início em 18 de Agosto de 2004.
+[nome] - início em 18 de Agosto de 2004.
 
-Liliana Afonso Oliveira - início em 18 de Agosto de 2004.
+[nome] - início em 18 de Agosto de 2004.
 
-Márcia Alexandra Soares Moreira - início em 18 de Agosto de 2004.
+[nome] - início em 18 de Agosto de 2004.
 
 Centro de Saúde de Penafiel e Termas de São Vicente/Unidade Termas de São Vicente:
 
-Joana Andreia Cardoso Vieira - início em 27 de Setembro de 2004.
+[nome] - início em 27 de Setembro de 2004.
 
 5 de Janeiro de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

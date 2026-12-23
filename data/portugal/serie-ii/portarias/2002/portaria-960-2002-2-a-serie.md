@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,20 +84,20 @@ validation:
 
 # Portaria n.º 960/2002 (2.ª série)
 
-Portaria n.º 960/2002 (2.ª série). - Louvo o coronel de cavalaria NIM 08528664, António Marques Simões Pinto, pela forma meritória e competente como exerceu funções, durante cerca de oito anos, na Direcção-Geral de Política de Defesa Nacional.
+Portaria n.º 960/2002 (2.ª série). - Louvo o coronel de cavalaria NIM [número], [nome], pela forma meritória e competente como exerceu funções, durante cerca de oito anos, na Direcção-Geral de Política de Defesa Nacional.
 
-Ao longo deste período, o coronel Marques Pinto envolveu-se em diferentes áreas de trabalho, o que lhe permitiu adquirir perspectivas e experiências sólidas sobre a generalidade dos domínios da política de defesa a cargo da DGPDN.
+Ao longo deste período, o coronel [nome] envolveu-se em diferentes áreas de trabalho, o que lhe permitiu adquirir perspectivas e experiências sólidas sobre a generalidade dos domínios da política de defesa a cargo da DGPDN.
 
 A sua acção interessada e diligente fez-se particularmente sentir nas tarefas que desempenhou na área do planeamento estratégico de defesa, colaborando na concepção e implementação de novos procedimentos no quadro do Ciclo Bienal de Planeamento de Forças, bem como no âmbito do Processo de Planeamento de Forças NATO.
 
 Na área das EUROFORÇAS, que acompanhou praticamente desde a sua génese, integrou regularmente as delegações portuguesas presentes nas reuniões internacionais do Grupo Interministerial de Alto Nível (CIMIN) e do subgrupo EUROFOR, participando activamente na preparação das mesmas, contribuindo ao mesmo tempo com o seu trabalho empenhado e metódico para a sustentação das posições nacionais.
 
-Também em matéria de gestão de crises, teve o coronel Marques Pinto papel de relevo, quer ao nível do estatuto e da preparação do sistema precaucionário nacional quer ao nível da coordenação do envolvimento da DGPDN em vários exercícios nacionais e internacionais realizados neste domínio, situações em que sempre demonstrou possuir assinaláveis capacidades de organização e liderança.
+Também em matéria de gestão de crises, teve o coronel [nome] papel de relevo, quer ao nível do estatuto e da preparação do sistema precaucionário nacional quer ao nível da coordenação do envolvimento da DGPDN em vários exercícios nacionais e internacionais realizados neste domínio, situações em que sempre demonstrou possuir assinaláveis capacidades de organização e liderança.
 
-Pessoa de índole franca e generosa, exemplo de camaradagem leal e desinteressada, o coronel Marques Pinto logrou, através da afabilidade e da correcção das suas atitudes, o respeito e a consideração daqueles que com ele privaram durante a sua colocação na DGPDN.
+Pessoa de índole franca e generosa, exemplo de camaradagem leal e desinteressada, o coronel [nome] logrou, através da afabilidade e da correcção das suas atitudes, o respeito e a consideração daqueles que com ele privaram durante a sua colocação na DGPDN.
 
 Ao cessar a sua colaboração na DGPDN, que coincide, aliás, com o termo da sua carreira militar, é-lhe devido o público reconhecimento dos serviços aqui prestados que qualifico de extraordinários, relevantes e distintos.
 
-Assim, manda o Ministro de Estado e da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o coronel de cavalaria NIM 08528664, na situação de reforma, António Marques Simões Pinto.
+Assim, manda o Ministro de Estado e da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o coronel de cavalaria NIM [número], na situação de reforma, [nome].
 
 17 de Maio de 2002. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

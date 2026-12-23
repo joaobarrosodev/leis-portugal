@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Declaração de Retificação n.º 82/2025/2
 
-Nos termos do disposto nos n.os 2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o Despacho n.º 336/2025, que procede à designação de Hélder António Serra Leal para exercer o cargo de subdiretor-geral da Autoridade Tributária e Aduaneira ― Área da Relação com o Contribuinte, publicado no Diário da República, 2.ª série, n.º 5, de 8 de janeiro de 2025, saiu com inexatidão, que, mediante declaração da entidade emitente, se retifica:
+Nos termos do disposto nos n.os 2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o Despacho n.º 336/2025, que procede à designação de [nome] para exercer o cargo de subdiretor-geral da Autoridade Tributária e Aduaneira ― Área da Relação com o Contribuinte, publicado no Diário da República, 2.ª série, n.º 5, de 8 de janeiro de 2025, saiu com inexatidão, que, mediante declaração da entidade emitente, se retifica:
 
 1 - Onde se lê:
 
@@ -104,11 +106,11 @@ deve ler-se:
 
 2 - Onde se lê:
 
-«1 - Designo, [...], o mestre Hélder António Serra Leal [...].»
+«1 - Designo, [...], o mestre [nome] [...].»
 
 deve ler-se:
 
-«1 - Designo, [...], o licenciado Hélder António Serra Leal [...].»
+«1 - Designo, [...], o licenciado [nome] [...].»
 
 22 de janeiro de 2025. - A Secretária de Estado dos Assuntos Fiscais, Cláudia Maria dos Reis Duarte Melo de Carvalho.
 

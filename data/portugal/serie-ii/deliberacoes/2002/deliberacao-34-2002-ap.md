@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,17 +90,17 @@ Autorizado o regime de horário acrescido com efeitos a 12 de Novembro de 2001 a
 
 Técnicos superiores de saúde - ramo de farmácia:
 
-Isabel Maria Osório Ribeiro Coimbra Pinto de Oliveira.
+[nome].
 
-Maria da Graça Pinto dos Santos Carvalho.
+[nome].
 
 Técnica de diagnóstico e terapêutica - ramo de farmácia:
 
-Daniela Cristina Rodrigues Almeida Morais.
+[nome].
 
-Isabel Cristina Dinis dos Santos Cabral.
+[nome].
 
-Maria da Graça Pinto Ranito Magalhães da Silva.
+[nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

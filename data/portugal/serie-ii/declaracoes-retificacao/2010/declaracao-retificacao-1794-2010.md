@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,17 +92,17 @@ Por ter sido publicado com inexactidão o despacho n.º 10 796/2010, publicado n
 
 «Vogais suplentes:
 
-1.º Vogal - Rui Manuel Neto e Matos, Subdirector da Escola Superior de Educação e Ciências Sociais
+1.º Vogal - [nome], Subdirector da Escola Superior de Educação e Ciências Sociais
 
-2.º Vogal - Maria Lourdes Fianho António Pereira, Técnica Superior.»
+2.º Vogal - [nome], Técnica Superior.»
 
 deve ler-se:
 
 «Vogais suplentes:
 
-1.º vogal - Rui Manuel Neto e Matos, subdirector da Escola Superior de Educação e Ciências Sociais.
+1.º vogal - [nome], subdirector da Escola Superior de Educação e Ciências Sociais.
 
-2.º vogal - Maria Lourdes Fianho António Pereira, coordenadora técnica.».
+2.º vogal - [nome], coordenadora técnica.».
 
 26 de Agosto de 2010. - O Presidente, em exercício, José Manuel Silva.
 

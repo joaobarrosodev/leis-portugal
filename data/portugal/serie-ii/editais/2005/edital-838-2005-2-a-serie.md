@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,18 +192,18 @@ As classificações serão atribuídas pelo júri numa mesma escala.
 
 11 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Doutor José Américo Dias Pinto, professor-coordenador do ISEC.
+Presidente - Doutor [nome], professor-coordenador do ISEC.
 
 Vogais efectivos:
 
-Doutor Fernando José Pimentel Lopes, professor-coordenador do ISEC.
+Doutor [nome], professor-coordenador do ISEC.
 
-Mestre Dulce Helena Carvalho Coelho, professora-adjunta do ISEC.
+Mestre [nome], professora-adjunta do ISEC.
 
 Vogais suplentes:
 
-Mestre Manuel Maria Abranches Travassos Valdez, professor-adjunto do ISEC.
+Mestre [nome], professor-adjunto do ISEC.
 
-Mestre António Lopes de Campos, professor-adjunto do ISEC.
+Mestre [nome], professor-adjunto do ISEC.
 
 20 de Setembro de 2005. - O Presidente, José Manuel Torres Farinha.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,31 +88,31 @@ Declaração de rectificação n.º 108/2010
 
 Por ter sido publicado com inexactidão o aviso n.º 99/2010 no Diário da República, 2.ª série, n.º 2, de 5 de Janeiro de 2010, rectifica-se que onde se lê:
 
-«Dra. Lorena Simon Alonso - 19,6 valores
+«Dra. [nome] - 19,6 valores
 
-Dr. Rui Miguel Martins Ribeiro - 19,4 valores
+Dr. [nome] - 19,4 valores
 
-Dra. Teresa Marina Rodrigues Leonardo - 19,4 valores
+Dra. [nome] - 19,4 valores
 
-Dr. Rui Manuel Sebastião Borralho - 18,8 valores
+Dr. [nome] - 18,8 valores
 
-Dra. Edna Luna de La Cerda Mesquita Ribeiro Leite - 19,7 valores
+Dra. [nome] - 19,7 valores
 
-Dr. José Luís Bernardino Rocha. - 18,0 valores»
+Dr. [nome]. - 18,0 valores»
 
 deve ler-se:
 
-«Dr.ª Edna Luna de La Cerda Mesquita Ribeiro Leite - 19,7 valores.
+«Dr.ª [nome] - 19,7 valores.
 
-Dr.ª Lorena Simon Alonso - 19,6 valores.
+Dr.ª [nome] - 19,6 valores.
 
-Dr. Rui Miguel Martins Ribeiro - 19,4 valores.
+Dr. [nome] - 19,4 valores.
 
-Dr.ª Teresa Marina Rodrigues Leonardo - 19,4 valores.
+Dr.ª [nome] - 19,4 valores.
 
-Dr. Rui Manuel Sebastião Borralho - 18,8 valores.
+Dr. [nome] - 18,8 valores.
 
-Dr. José Luís Bernardino Rocha. - 18 valores.»
+Dr. [nome]. - 18 valores.»
 
 15 de Janeiro de 2010. - Pelo Conselho de Administração, a Vogal Executiva, Isabel Paixão.
 

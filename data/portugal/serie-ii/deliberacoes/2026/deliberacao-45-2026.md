@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1009134393:por
 title: Deliberação n.º 45/2026
 short_title: null
-summary: Designação, em regime de substituição, do licenciado Jorge Miguel Alves da Cunha Teles no cargo de coordenador da
-  Unidade de Gestão de Fundos na Saúde.
+summary: Designação, em regime de substituição, do licenciado [nome] no cargo de coordenador da Unidade de Gestão de Fundos
+  na Saúde.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Com a vacatura do cargo de Coordenador da Unidade de Gestão de Fundos na Saúde
 
 Assim, o Conselho Diretivo da ACSS, na reunião de 08 de janeiro deliberou:
 
-1 - Designar, em regime de substituição, o licenciado Jorge Miguel Alves da Cunha Teles, no cargo de Coordenador da Unidade de Gestão de Fundos na Saúde da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
+1 - Designar, em regime de substituição, o licenciado [nome], no cargo de Coordenador da Unidade de Gestão de Fundos na Saúde da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
 
 2 - A presente nomeação produz efeitos a 10 de janeiro de 2026.
 
@@ -113,32 +115,6 @@ Assim, o Conselho Diretivo da ACSS, na reunião de 08 de janeiro deliberou:
 
 ## ANEXO — Nota curricular
 
-Dados pessoais:
-
-Nome: Jorge Miguel Alves da Cunha Teles
-
-Data de nascimento: [data].
-
-Nacionalidade: Portuguesa
-
-Habilitações académicas e Formação Complementar mais relevante:
-
-1996 - Licenciatura em Gestão de Empresas, pela Universidade Portucalense - Infante D. Henrique;
-
-1993 - Curso de Bacharelato em Contabilidade e Administração, pelo Instituto Superior de Contabilidade e Administração do Porto - ISCAP;
-
-Inscrito na Ordem dos Contabilistas Certificados, com o n.º 28.081;
-
-De 01/01/2023 a 31/10/2025 - Coordenador da Unidade de Gestão Financeira da Administração Regional de Saúde do Norte, I. P.;
-
-2012/2022 - Técnico Superior no Departamento de Estudos e Planeamento da ARS Norte, I. P., com funções no âmbito do acompanhamento de projetos de investimento; Criação de um sistema de contabilidade analítica para acompanhamento da execução económica dos ACES da região; Colaboração com o Departamento de Contratualização na elaboração dos Orçamentos dos ACES e respetivo acompanhamento; Elaboração de mapas mensais relativos à situação económica da ARS Norte para reporte ao Conselho Diretivo;
-
-2003/2011 - Nomeado (pelo Despacho 1477/2003 (2.ª série), de 21/01/2003, do Secretário de Estado Adjunto do Ministro da Saúde), para o cargo de chefe de projeto (equiparado a chefe de divisão) do Programa Operacional do Norte do Quadro Comunitário de Apoio III - Medida 3.8 Saúde, em comissão de serviço; Representação da ARS Norte em várias Unidades de Gestão e Comissões de Seleção do Programa Operacional Saúde XXI; Representação da ARS Norte em várias Unidades de Gestão do Programa Operacional da Região Norte; Coordenação das atividades relacionadas com o PIDDAC da ARS Norte, nomeadamente no que se refere à sua elaboração e acompanhamento; Análise e acompanhamento das candidaturas das instituições da região norte ao Programa Operacional Saúde XXI; Coordenação de todas as atividades técnicas relacionadas com o QREN, tendo em vista a aprovação de candidaturas no domínio da Saúde; Membro da Comissão Técnica de Avaliação do Programa Modelar; Nomeado na categoria de Técnico Superior de 1.ª classe;
-
-1997/2003 - Consultor da Direção de Serviços de Gestão Financeira da Administração Regional de Saúde do Norte;
-
-Representante da ARS Norte no Grupo de Implementação da Contabilidade Analítica nos Hospitais, criado pelo Instituto de Gestão Informática e Financeira do Ministério da Saúde; Nomeado na categoria de Técnico Superior de 2.ª classe;
-
-1996/1997 - Sócio-Gerente/Consultor da empresa de consultoria de gestão Maxplano - Serviços Empresariais e Qualidade, L.da; Consultor do Gabinete de Auditoria da Administração Regional de Saúde do Norte.
+[…]
 
 319950669

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,53 +84,53 @@ validation:
 
 # Deliberação n.º 1335-C/2007
 
-Por deliberação do Conselho de Administração de 27 de Abril de 2007, Carlos Manuel Brandão Flores, chefe de serviço de Psiquiatria, nomeado Director do Departamento de Ambulatório;
+Por deliberação do Conselho de Administração de 27 de Abril de 2007, [nome], chefe de serviço de Psiquiatria, nomeado Director do Departamento de Ambulatório;
 
-Elisa Maria Fernandes Justo, enfermeira chefe, nomeada Enfermeira Responsável do Departamento de Ambulatório;
+[nome], enfermeira chefe, nomeada Enfermeira Responsável do Departamento de Ambulatório;
 
-Mário Jorge Aguiar Peixoto Coentro, Chefe de Serviço de Psiquiatria, nomeado Director do Departamento de Meios Complementares de Diagnóstico e Terapêutica;
+[nome], Chefe de Serviço de Psiquiatria, nomeado Director do Departamento de Meios Complementares de Diagnóstico e Terapêutica;
 
-José João Silva, Enfermeiro Chefe, nomeado Enfermeiro Responsável do Departamento de Meios Complementares de Diagnóstico e Terapêutica e do Serviço de Reabilitação Psicossocial;
+[nome], Enfermeiro Chefe, nomeado Enfermeiro Responsável do Departamento de Meios Complementares de Diagnóstico e Terapêutica e do Serviço de Reabilitação Psicossocial;
 
-José Maria Leão Ferreira Queirós, Chefe de Serviço de Psiquiatria, nomeado Director do Departamento de Internamento;
+[nome], Chefe de Serviço de Psiquiatria, nomeado Director do Departamento de Internamento;
 
-José Manuel Pereira Aguiar, Enfermeiro Chefe, nomeado Enfermeiro Responsável do Departamento de Internamento e do Serviço de Intervenção Intensiva;
+[nome], Enfermeiro Chefe, nomeado Enfermeiro Responsável do Departamento de Internamento e do Serviço de Intervenção Intensiva;
 
-Maria Helena Rocha Ribeiro da Silva, Chefe de Serviço de Psiquiatria, nomeada Directora do Serviço Porto;
+[nome], Chefe de Serviço de Psiquiatria, nomeada Directora do Serviço Porto;
 
-Maria de Lurdes Leitão Nogueira, Enfermeira Chefe, nomeada Enfermeira Responsável do Serviço Porto;
+[nome], Enfermeira Chefe, nomeada Enfermeira Responsável do Serviço Porto;
 
-Henrique Jorge Ramos Pereira, Chefe de Serviço de Psiquiatria, nomeado Director do Serviço Matosinhos;
+[nome], Chefe de Serviço de Psiquiatria, nomeado Director do Serviço Matosinhos;
 
-Ana Maria Neto de Sá Oliveira Nunes, Enfermeira Chefe, nomeada Enfermeira Responsável do Serviço Matosinhos;
+[nome], Enfermeira Chefe, nomeada Enfermeira Responsável do Serviço Matosinhos;
 
-Manuel Miguel Bartilotti Martins de Matos, Chefe de Serviço de Psiquiatria, nomeado Director do Serviço Santo Tirso;
+[nome], Chefe de Serviço de Psiquiatria, nomeado Director do Serviço Santo Tirso;
 
-Delmina da Conceição Afonso, Enfermeira Chefe, nomeada Enfermeira Responsável do Serviço Santo Tirso e do Serviço de Intervenção Intensiva;
+[nome], Enfermeira Chefe, nomeada Enfermeira Responsável do Serviço Santo Tirso e do Serviço de Intervenção Intensiva;
 
-Teresa Maria Madureira Salgado Rodrigues, Assistente Hospitalar Graduada de Psiquiatria, nomeada Directora do Serviço de Psicogeriatria;
+[nome], Assistente Hospitalar Graduada de Psiquiatria, nomeada Directora do Serviço de Psicogeriatria;
 
-Carlos Manuel Monteiro Ferreira, Enfermeiro Chefe, nomeado Enfermeiro Responsável do Serviço de Psicogeriatria;
+[nome], Enfermeiro Chefe, nomeado Enfermeiro Responsável do Serviço de Psicogeriatria;
 
-Marieta Kuski Vaz Osório Leão Rosas, Assistente Hospitalar Graduada de Psiquiatria, nomeada Directora do Serviço de Intervenção Intensiva;
+[nome], Assistente Hospitalar Graduada de Psiquiatria, nomeada Directora do Serviço de Intervenção Intensiva;
 
-António Barbedo Oliveira, Chefe de Serviço de Psiquiatria, nomeado Responsável do Serviço de Formação e Investigação;
+[nome], Chefe de Serviço de Psiquiatria, nomeado Responsável do Serviço de Formação e Investigação;
 
-Helena Maria Vieira da Silva, Enfermeira Chefe, nomeada Enfermeira Responsável do Serviço de Formação e Investigação;
+[nome], Enfermeira Chefe, nomeada Enfermeira Responsável do Serviço de Formação e Investigação;
 
-Isabel Maria dos Santos Oliveira Grilo, Técnica Superior de Saúde Principal, nomeada Responsável da Unidade Funcional de Farmácia;
+[nome], Técnica Superior de Saúde Principal, nomeada Responsável da Unidade Funcional de Farmácia;
 
-Maria Adelaide Ferreira Giesteira, Assistente Hospitalar de Medicina Interna, nomeada Responsável da Unidade Funcional de Medicina Interna;
+[nome], Assistente Hospitalar de Medicina Interna, nomeada Responsável da Unidade Funcional de Medicina Interna;
 
-Ana Paula Andrade Correia de Mesquita Guimarães, Assistente Hospitalar Graduada de Neurologia, nomeada Responsável da Unidade Funcional de Neurologia;
+[nome], Assistente Hospitalar Graduada de Neurologia, nomeada Responsável da Unidade Funcional de Neurologia;
 
-Odete Luisa Vicente de Sousa, Técnica de Diagnostico e Terapêutica Especialista, nomeada Responsável da Unidade Funcional de Nutrição, Dietética e Alimentação;
+[nome], Técnica de Diagnostico e Terapêutica Especialista, nomeada Responsável da Unidade Funcional de Nutrição, Dietética e Alimentação;
 
-Maria Filomena Batista Martins dos Santos, Assessora Superior de Saúde, nomeada Responsável da Unidade Funcional de Psicologia;
+[nome], Assessora Superior de Saúde, nomeada Responsável da Unidade Funcional de Psicologia;
 
-José Fernando dos Santos Almeida, Assistente Hospitalar Graduado de Psiquiatria, nomeado Responsável da Unidade Funcional de Psiquiatria e Psicologia Forense;
+[nome], Assistente Hospitalar Graduado de Psiquiatria, nomeado Responsável da Unidade Funcional de Psiquiatria e Psicologia Forense;
 
-Maria de Fátima Andrade Silva Palma Lourenço, Assessora Principal de Serviço Social, nomeada Responsável da Unidade Funcional de Serviço Social.
+[nome], Assessora Principal de Serviço Social, nomeada Responsável da Unidade Funcional de Serviço Social.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

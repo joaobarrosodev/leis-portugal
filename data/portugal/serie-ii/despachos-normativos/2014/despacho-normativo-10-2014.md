@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -189,9 +191,9 @@ c) Estabelecer associações com outras instituições de ensino superior para e
 
 O património da Universidade de Évora é constituído pelo conjunto dos bens e direitos que lhe foram transmitidos pelo Estado e por outras entidades, públicas e privadas, bem como pelos bens por si adquiridos.
 
-###### Artigo 5.º — Fundação Luis de Molina
+###### Artigo 5.º — Fundação [nome]
 
-A Universidade de Évora é apoiada nas suas atividades pela Fundação Luis de Molina, criada em 1996 ao abrigo de anteriores Estatutos, com a sede em Évora, fundação pública de direito privado sujeita ao regime das fundações públicas de direito público, nos termos da [Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/lei/24-2012-179571), de 9 de julho.
+A Universidade de Évora é apoiada nas suas atividades pela Fundação [nome], criada em 1996 ao abrigo de anteriores Estatutos, com a sede em Évora, fundação pública de direito privado sujeita ao regime das fundações públicas de direito público, nos termos da [Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/lei/24-2012-179571), de 9 de julho.
 
 ###### Artigo 6.º — Serviços de Ação Social
 
@@ -1345,7 +1347,7 @@ c) O Hospital Veterinário;
 
 d) A Orquestra da Universidade de Évora;
 
-e) A Universidade Popular Túlio Espanca;
+e) A Universidade Popular [nome];
 
 f) O Centro de Tecnologias Educativas;
 

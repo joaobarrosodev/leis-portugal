@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 1463/2000. - Torna-se pública, após deliberação do conselho de administração do Hospital Infante D. Pedro - Aveiro de 9 de Novembro de 2000, a lista de classificação final da única candidata ao concurso interno geral de acesso para provimento de uma vaga de enfermeiro especialista em enfermagem médico-cirúrgica (concurso D) do quadro de pessoal deste Hospital, conforme aviso publicado no Diário da República, 2.ª série, n.º 129, de 3 de Junho de 2000:
 
-Marília Maria Batista Maranhão Rodrigues - 13,09 valores.
+[nome] - 13,09 valores.
 
 Da homologação cabe recurso com efeito suspensivo, a interpor para o membro do Governo competente, no prazo de 10 dias a contar da data da publicação ou afixação da lista, de acordo com o estabelecido no n.º 1 do artigo 39.º do [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro.
 

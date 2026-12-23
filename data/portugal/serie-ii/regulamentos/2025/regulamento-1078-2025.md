@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:935740562:por
 title: Regulamento n.º 1078/2025
 short_title: null
-summary: Aprova o Regulamento do Fundo de Apoio ao Sucesso Académico ― Professor Doutor António Simões ― da Faculdade de Psicologia
+summary: Aprova o Regulamento do Fundo de Apoio ao Sucesso Académico ― Professor Doutor [nome] ― da Faculdade de Psicologia
   e de Ciências da Educação da Universidade de Coimbra.
 jurisdiction: portugal
 territory: null
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ validation:
 
 # Regulamento n.º 1078/2025
 
-Fundo de Apoio ao Sucesso Académico - Professor Doutor António Simões
+Fundo de Apoio ao Sucesso Académico - Professor Doutor [nome]
 
 ###### Artigo 1.º — Objeto
 
-O Fundo de Apoio ao Sucesso Académico - Professor Doutor António Simões (Fundo) é instituído pela Faculdade de Psicologia e de Ciências da Educação da Universidade de Coimbra (FPCEUC), em associação com o mecenas e ilustre Professor Doutor António Simões, Professor Aposentado desta Unidade Orgânica.
+O Fundo de Apoio ao Sucesso Académico - Professor Doutor [nome] (Fundo) é instituído pela Faculdade de Psicologia e de Ciências da Educação da Universidade de Coimbra (FPCEUC), em associação com o mecenas e ilustre Professor Doutor [nome], Professor Aposentado desta Unidade Orgânica.
 
 ###### Artigo 2.º — Finalidades
 
@@ -191,7 +193,7 @@ O valor obtido é dividido por 12 meses e pelo número de elementos do agregado 
 
 4 - Havendo alterações significativas da situação socioeconómica do agregado, ocorridas em data posterior à do período de referência dos rendimentos declarados, o/a candidato/a deve solicitar que seja alterado o período de referência para o cálculo do rendimento per capita mensal do agregado familiar.
 
-5 - A Comissão de Avaliação solicita aos Serviços de Ação Social da Universidade de Coimbra (SASUC) informação sobre se o/a estudante consta como aluno/a bolseiro/a da UC, e se beneficia de apoios já concedidos por entidades parceiras, como o Fundo Solidário Next (Instituto Justiça e Paz) ou o Fundo de Ação Social António Luís Gomes (Associação Académica de Coimbra).
+5 - A Comissão de Avaliação solicita aos Serviços de Ação Social da Universidade de Coimbra (SASUC) informação sobre se o/a estudante consta como aluno/a bolseiro/a da UC, e se beneficia de apoios já concedidos por entidades parceiras, como o Fundo Solidário Next (Instituto Justiça e Paz) ou o Fundo de Ação Social [nome] (Associação Académica de Coimbra).
 
 ###### Artigo 8.º — Decisão
 
@@ -215,7 +217,7 @@ O/A estudante beneficiário do Fundo que preste falsas declarações ou apresent
 
 ###### Artigo 13.º — Proteção de Dados
 
-1 - A FPCEUC, enquanto entidade gestora do Fundo de Apoio ao Sucesso Académico - Professor Doutor António Simões, é responsável pela recolha e tratamento dos dados pessoais disponibilizados pelos/as candidatos/as ao Fundo, garantindo a segurança e confidencialidade exigidas pela legislação relativa à proteção de dados pessoais.
+1 - A FPCEUC, enquanto entidade gestora do Fundo de Apoio ao Sucesso Académico - Professor Doutor [nome], é responsável pela recolha e tratamento dos dados pessoais disponibilizados pelos/as candidatos/as ao Fundo, garantindo a segurança e confidencialidade exigidas pela legislação relativa à proteção de dados pessoais.
 
 2 - A FPCEUC respeita o direito à privacidade e assegura que a recolha, tratamento e conservação dos dados pessoais são efetuados apenas no contexto da atribuição do Fundo e para finalidades relacionadas com a sua gestão, garantindo ainda que não procede a qualquer transmissão a terceiros de dados pessoais para outros fins.
 
@@ -233,7 +235,7 @@ O presente regulamento entra em vigor na data da sua publicação no Diário da 
 
 11 de setembro de 2025. - A Diretora, Maria Paula Barbas de Albuquerque Paixão.
 
-Formulário de Candidatura ao Fundo de Apoio ao Sucesso Académico Professor Doutor António Simões
+Formulário de Candidatura ao Fundo de Apoio ao Sucesso Académico Professor Doutor [nome]
 
 ###### Artigo 5.º do Regulamento — Informação legal
 
@@ -245,7 +247,7 @@ O Encarregado de Proteção de Dados da UC poderá ser contactado através de ep
 
 Nome:
 
-Residência*:
+[nome]*:
 
 * Deverá anexar-se o comprovativo de residência
 

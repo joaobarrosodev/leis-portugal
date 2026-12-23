@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,6 +97,6 @@ Nos termos da alínea b) do n.º 1 do Artigo 159.º do EMFAR, conjugado com o [D
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2013/07/128000000/2110121101.pdf)
 
-6 de junho de 2013. - Por subdelegação do Diretor de Administração de Recursos Humanos, após subdelegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, Jorge Ferreira de Brito, coronel de infantaria.
+6 de junho de 2013. - Por subdelegação do Diretor de Administração de Recursos Humanos, após subdelegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, [nome], coronel de infantaria.
 
 207068622

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 A Quinta Grande, no núcleo antigo da Damaia, pertencia aos Condes de Coculim quando nela foi construído, no primeiro terço do século XVIII, o magnífico palacete que agora se classifica. A sua importância para a história local está relacionada não apenas com o interesse arquitetónico da casa desta típica quinta de veraneio dos arredores de Lisboa, mas igualmente com a relação que a mesma estabelecia com os moradores do local, nomeadamente através da cedência da capela particular da casa (entretanto demolida) para a celebração de uma festa pública anual em honra da padroeira, Nossa Senhora da Conceição, depois da propriedade ter passado para a posse dos Condes da Lousã, em meados do século XIX.
 
-A casa segue a tipologia habitual das residências de campo da região lisboeta, com arquitetura clássica e depurada e detalhes graciosos. Destaca-se no conjunto o revestimento azulejar das fachadas este e sul, esta última com terraço flanqueado por dois torrões. Entre os vãos destas fachadas correm painéis de azulejos azuis e brancos com composições harmoniosas de temas bucólicos ao estilo da oficina de Bartolomeu Antunes, datáveis de meados do século XVIII, completando o programa iconográfico principal, um tradicional «Triunfo das Virtudes».
+A casa segue a tipologia habitual das residências de campo da região lisboeta, com arquitetura clássica e depurada e detalhes graciosos. Destaca-se no conjunto o revestimento azulejar das fachadas este e sul, esta última com terraço flanqueado por dois torrões. Entre os vãos destas fachadas correm painéis de azulejos azuis e brancos com composições harmoniosas de temas bucólicos ao estilo da oficina de [nome], datáveis de meados do século XVIII, completando o programa iconográfico principal, um tradicional «Triunfo das Virtudes».
 
 A classificação da Casa da antiga Quinta Grande, também denominada Quinta dos Condes da Lousã, reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bem; o seu valor estético e material intrínseco; a sua conceção arquitetónica, urbanística e paisagística; a sua extensão e o que nela se reflete do ponto de vista da memória coletiva; as circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade ou integridade.
 

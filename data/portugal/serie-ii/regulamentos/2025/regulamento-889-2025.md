@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -161,7 +163,7 @@ validation:
 
 # Regulamento n.º 889/2025
 
-Regulamento de Adesão e Utilização do Sistema de Transporte Flexível a Pedido “Ir e Vir” da Comunidade Intermunicipal Viseu Dão Lafões
+Regulamento de Adesão e Utilização do Sistema de Transporte Flexível a Pedido “Ir e Vir” da Comunidade Intermunicipal Viseu [nome]
 
 Nota Justificativa
 
@@ -263,7 +265,7 @@ n) “Website”: o sítio da Internet desenvolvido pela CIM Viseu Dão Lafões,
 
 1 - Todos os operadores a que se refere o n.º 2 do Artigo 4.º podem requerer a adesão ao Ir e Vir através do preenchimento do formulário de adesão constante do Anexo I ao Regulamento.
 
-2 - O formulário preenchido deve ser remetido por correio eletrónico para a CIM Viseu Dão Lafões, para o endereço irevir@cimvdl.pt ou por via postal dirigida à Unidade de Mobilidade e Transportes para a morada: Rua Dr. Ricardo Mota, 16, 3460-613 Tondela, devendo ser indicados os meios de contacto para efeitos da execução da Prestação de Serviços, nomeadamente contacto telefónico e de correio eletrónico, para garantir o cumprimento do disposto no Artigo 8.º
+2 - O formulário preenchido deve ser remetido por correio eletrónico para a CIM Viseu Dão Lafões, para o endereço [número] ou por via postal dirigida à Unidade de Mobilidade e Transportes para a morada: [morada] para efeitos da execução da Prestação de Serviços, nomeadamente contacto telefónico e de correio eletrónico, para garantir o cumprimento do disposto no Artigo 8.º
 
 3 - A CIM Viseu Dão Lafões procede à verificação do preenchimento dos requisitos de adesão ao Ir e Vir no prazo de 15 (quinze) dias úteis após a data de recebimento do formulário referido no número anterior.
 
@@ -323,7 +325,7 @@ c) Os pontos de paragem nos quais devem ser deixados os Clientes.
 
 4 - No caso em que exista mais do que um Operador Aderente estacionado na praça de táxis mais próxima do ponto de origem da reserva, a CIM Viseu Dão Lafões seleciona, de entre esses, os Operadores Aderentes a contactar segundo o critério do Operador Aderente que tiver realizado menor número de quilómetros no mês em causa até obter a aceitação, por um deles, para a realização da viagem.
 
-5 - A não aceitação de um serviço, incluindo, nos termos do n.º 5 do artigo anterior, a falta de resposta a um contacto da CIM Viseu Dão Lafões, determina a não consideração desse Operador Aderente para efeitos da seleção pela CIM Viseu Dão Lafões dos Operadores Aderentes a contactar para efeitos do agendamento da reserva seguinte.
+5 - A não aceitação de um serviço, incluindo, nos termos do n.º 5 do artigo anterior, a falta de resposta a um contacto da CIM Viseu Dão Lafões, determina a não consideração desse Operador Aderente para efeitos da seleção pela CIM Viseu [nome] a contactar para efeitos do agendamento da reserva seguinte.
 
 6 - Sem prejuízo do disposto no número seguinte, sempre que forem agendadas novas reservas cujo ponto de origem determine o contacto, nos termos do n.º 2, a Operadores Aderentes estacionados numa praça de táxis já anteriormente acionada, a CIM Viseu Dão Lafões deve contactar, de entre esses, o Operador Aderente seguinte na lista gerada pela Plataforma Informática de Gestão, segundo o critério do Operador Aderente que tiver realizado menor número de quilómetros no mês em causa, àquele que aceitou o último serviço ou que haja recusado em último lugar a sua realização, caso não tenha sido realizado o serviço.
 
@@ -448,7 +450,7 @@ d) Assegurar aos Clientes com mobilidade condicionada a satisfação dos seus di
 
 5 - Os Operadores Aderentes devem cumprir a todo o momento o disposto na legislação nacional e comunitária relativa à proteção da privacidade e dos dados pessoais, nomeadamente o Regulamento Geral sobre a Proteção de Dados (Regulamento (UE) do Parlamento Europeu e do Conselho, de 27 de abril de 2016), bem como as deliberações que contenham recomendações da Comissão Nacional de Proteção dos Dados Pessoais.
 
-#### SECÇÃO II — DIREÇÃO E FISCALIZAÇÃO DA PRESTAÇÃO DE SERVIÇOS PELA CIM VISEU DÃO LAFÕES
+#### SECÇÃO II — DIREÇÃO E FISCALIZAÇÃO DA PRESTAÇÃO DE SERVIÇOS PELA CIM VISEU [nome]
 
 ###### Artigo 14.º — Direção e fiscalização pela CIM Viseu Dão Lafões
 
@@ -746,7 +748,7 @@ Emissão de fatura.
 
 9 - O Cliente pode, ainda, a qualquer momento, apresentar participação junto da autoridade de controlo competente em Portugal (“Comissão Nacional de Proteção de Dados” ou “CNPD”) relativamente ao tratamento que a CIM Viseu Dão Lafões faz dos seus dados pessoais.
 
-10 - O contacto do Encarregado de Proteção de Dados da CIM Viseu Dão Lafões é ricardoriquito@cimvdl.pt, para o qual podem ser endereçadas as dúvidas e/ou queixas relativamente ao tratamento de dados pessoais dos Clientes.
+10 - O contacto do Encarregado de Proteção de Dados da CIM Viseu Dão Lafões é [número], para o qual podem ser endereçadas as dúvidas e/ou queixas relativamente ao tratamento de dados pessoais dos Clientes.
 
 ###### Artigo 33.º — Apoio ao Cliente
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1839805:por
 title: Declaração n.º 235/2008
 short_title: null
-summary: Expropriação de uma parcela de terreno propriedade de Florinda Martins Moreira
+summary: Expropriação de uma parcela de terreno propriedade de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 235/2008
 
-Torna-se público que a Assembleia Municipal de Paredes, por deliberação tomada em sua sessão ordinária acontecida em 2008. Fevereiro. 23, sob proposta da Câmara Municipal, deliberou declarar a Utilidade Pública e atribuir o carácter de urgência com a consequente autorização de posse administrativa imediata, à expropriação de uma parcela de terreno delimitada e identificada na planta anexa, a qual se destina à implementação da obra designada por "Via Rota dos Móveis", PU.". A parcela a expropriar é propriedade de Florinda Martins Moreira, situa-se na freguesia de Rebordosa, no Concelho de Paredes, está inscrita na Matriz Urbana sob o artigo dois mil e setenta e um, e inscrita na Conservatória do Registo Predial de Paredes sob o número zero, zero, três, oito, um, barra, dois, zero, zero, sete, oito, oito, com a área a expropriar de cento e trinta metros quadrados (expropriação parcial).
+Torna-se público que a Assembleia Municipal de Paredes, por deliberação tomada em sua sessão ordinária acontecida em 2008. Fevereiro. 23, sob proposta da Câmara Municipal, deliberou declarar a Utilidade Pública e atribuir o carácter de urgência com a consequente autorização de posse administrativa imediata, à expropriação de uma parcela de terreno delimitada e identificada na planta anexa, a qual se destina à implementação da obra designada por "Via Rota dos Móveis", PU.". A parcela a expropriar é propriedade de [nome], situa-se na freguesia de Rebordosa, no Concelho de Paredes, está inscrita na Matriz Urbana sob o artigo dois mil e setenta e um, e inscrita na Conservatória do Registo Predial de Paredes sob o número zero, zero, três, oito, um, barra, dois, zero, zero, sete, oito, oito, com a área a expropriar de cento e trinta metros quadrados (expropriação parcial).
 
 A deliberação de expropriação foi proferida ao abrigo do teor conjugado da alínea c) do n.º 7 do artigo 64.º e alínea r) do n.º 1 do artigo 53.º, ambos da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886) de 18 de Setembro, como também da alínea a) do artigo 18.º da Lei 159/99 de 14 de Setembro, capítulo V da Lei 2110 de 19 de Agosto de 1961, e ainda do teor dos n.º s 2 e 3 do artigo 14.º, do n.º 1 do artigo 15.º e do n.º 1 do artigo 19.º do Código das Expropriações em vigor ([Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885) de 18 de Setembro), fundamentando-se ainda nos restantes justificativos, de facto e de direito, integrantes do concernente processo administrativo.
 

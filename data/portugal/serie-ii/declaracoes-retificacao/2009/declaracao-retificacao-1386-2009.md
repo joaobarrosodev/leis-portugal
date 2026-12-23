@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1386/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª Série, n.º 95, de 18 de Maio de 2009, as pág. 19 418, o despacho n.11921/2009 referente à constituição do júri das provas para obtenção do título de agregado requeridas pelo Doutor José Fernandes Fontes Castelo Branco, rectifica-se que onde se lê "Doutor José Carlos Gaspar Venâncio, Professor Catedrático do Departamento de Sociologia da Faculdade de Letras da Universidade da Beira Interior" deve ler-se "Doutor José Carlos Gaspar Venâncio, Professor Catedrático do Departamento de Sociologia da Faculdade de Ciências Sociais e Humanas da Universidade da Beira Interior".
+Por ter sido publicado com inexactidão no Diário da República, 2.ª Série, n.º 95, de 18 de Maio de 2009, as pág. 19 418, o despacho n.11921/2009 referente à constituição do júri das provas para obtenção do título de agregado requeridas pelo Doutor [nome] Castelo Branco, rectifica-se que onde se lê "Doutor [nome], Professor Catedrático do Departamento de Sociologia da Faculdade de Letras da Universidade da Beira Interior" deve ler-se "Doutor [nome], Professor Catedrático do Departamento de Sociologia da Faculdade de Ciências Sociais e Humanas da Universidade da Beira Interior".
 
 18 de Maio de 2009. - O Reitor, Carlos António Alves dos Reis.
 

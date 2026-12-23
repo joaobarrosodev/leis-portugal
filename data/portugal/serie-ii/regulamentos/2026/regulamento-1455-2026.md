@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ A gestão e coordenação do projeto “Mais Próximo de Si” objeto do present
 
 ###### Artigo 4.º — Âmbito de aplicação
 
-O projeto “Mais Próximo de Si” é de âmbito global na Freguesia de Aljustrel, incluindo as zonas periféricas (Bairro do Plano; Vale D’Oca; Bairro de S. João, Carregueiro, Corte Vicente Anes e Bairro de Algares de Baixo e Algares de Cima).
+O projeto “Mais Próximo de Si” é de âmbito global na Freguesia de Aljustrel, incluindo as zonas periféricas (Bairro do Plano; Vale D’Oca; Bairro de S. João, Carregueiro, Corte [nome]).
 
 ### CAPÍTULO II — CONDIÇÕES DE ACESSO
 

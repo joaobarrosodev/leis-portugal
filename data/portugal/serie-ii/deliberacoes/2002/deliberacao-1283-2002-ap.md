@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1283/2002 - AP. - Por deliberação do conselho de administração deste Centro de 16 de Abril de 2002:
 
-João Luís Henriques Pereira, chefe de serviço de cirurgia, do quadro de pessoal deste Centro, de nomeação definitiva - autorizado a praticar o regime de dedicação exclusiva de quarenta e duas horas a partir de 1 de Maio de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], chefe de serviço de cirurgia, do quadro de pessoal deste Centro, de nomeação definitiva - autorizado a praticar o regime de dedicação exclusiva de quarenta e duas horas a partir de 1 de Maio de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Maio de 2002. - O Administrador-Delegado, Carlos Manuel Gregório dos Santos.

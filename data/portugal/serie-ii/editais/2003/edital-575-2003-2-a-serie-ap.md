@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -406,7 +408,7 @@ Elaborado pelos serviços (DU)
 
 3.1 - Através do ofício n.º 00172/2000, de 8 de Junho de 2000, o presidente da Junta de Freguesia de Buarcos propôs a aprovação do projecto de placa toponímica em azulejo com cercadura e floral de Buarcos, solicitando à Câmara Municipal da Figueira da Foz um apoio financeiro.
 
-Eduardo Serafim Martins Carvalho, presidente da Junta de Freguesia de Buarcos, apresentou o esboço/desenho que pretende ver aprovado para as placas geodésicas e toponímicas da freguesia, que se pretendem em azulejo com cercadura e floral de Buarcos, tendo em vista melhorar o aspecto toponímico da freguesia.
+[nome], presidente da Junta de Freguesia de Buarcos, apresentou o esboço/desenho que pretende ver aprovado para as placas geodésicas e toponímicas da freguesia, que se pretendem em azulejo com cercadura e floral de Buarcos, tendo em vista melhorar o aspecto toponímico da freguesia.
 
 Deliberação - a proposta de placas geodésicas e toponímicas foi aprovada por unanimidade, tendo a Comissão deliberado enviar o processo ao executivo municipal para cumprimento do disposto na alínea v) do n.º 1 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro. Relativamente ao apoio financeiro solicitado a Comissão de Toponímia entende que se trata de matéria que ultrapassa as suas atribuições, devendo ser reequacionado pelo presidente da Junta de Freguesia de Buarcos, eventualmente, no orçamento daquela autarquia para o ano 2000.
 

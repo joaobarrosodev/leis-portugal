@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Deliberação n.º 892/2001 - AP. - Por deliberação do conselho de administração de 31 de Maio de 1999:
 
-Abílio Manuel Dias Gonçalves, assistente de medicina interna, com o regime de trabalho de dedicação exclusiva, trinta e cinco horas - autorizado a praticar o regime de trabalho de dedicação exclusiva, quarenta e duas horas, com efeitos a 1 de Abril de 1999.
+[nome], assistente de medicina interna, com o regime de trabalho de dedicação exclusiva, trinta e cinco horas - autorizado a praticar o regime de trabalho de dedicação exclusiva, quarenta e duas horas, com efeitos a 1 de Abril de 1999.
 
 Por deliberação do conselho de administração de 4 de Janeiro de 2001:
 
-Agostinho da Silva Fernandes, assistente de pediatria, com o regime de trabalho de dedicação exclusiva de trinta e cinco horas - autorizado a praticar o regime de trabalho de dedicação exclusiva, quarenta e duas horas, com efeitos a 1 de Fevereiro de 2001.
+[nome], assistente de pediatria, com o regime de trabalho de dedicação exclusiva de trinta e cinco horas - autorizado a praticar o regime de trabalho de dedicação exclusiva, quarenta e duas horas, com efeitos a 1 de Fevereiro de 2001.
 
 Por deliberação do conselho de administração de 7 de Março de 2001:
 
-Maria Lucília Machado Conceição, assistente de cirurgia geral, com o regime de trabalho de dedicação exclusiva de trinta e Cinco horas - autorizada a praticar o regime de trabalho de dedicação exclusiva, quarenta e duas horas, com efeitos a 1 de Março de 2001.
+[nome], assistente de cirurgia geral, com o regime de trabalho de dedicação exclusiva de trinta e Cinco horas - autorizada a praticar o regime de trabalho de dedicação exclusiva, quarenta e duas horas, com efeitos a 1 de Março de 2001.
 
 16 de Abril de 2001. - O Presidente do Conselho de Administração, Fernando Alberto Gonçalves Pereira.

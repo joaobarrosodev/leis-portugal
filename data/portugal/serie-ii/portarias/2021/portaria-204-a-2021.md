@@ -4,7 +4,7 @@ id: pt:dre:164091794:por
 title: Portaria n.º 204-A/2021
 short_title: null
 summary: Autoriza a Casa Pia de Lisboa, I. P., a proceder à repartição de encargos plurianuais relativos à empreitada de obras
-  públicas «Recuperação da Capela do Palácio dos Marqueses de Niza - CED Maria Pia»
+  públicas «Recuperação da [nome] - [nome]»
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 # Portaria n.º 204-A/2021
 
-A Casa Pia de Lisboa, I. P., mediante concurso público, procedeu à contratação da empreitada de obras públicas «Recuperação da Capela do Palácio dos Marqueses de Niza - CED Maria Pia», com o valor de (euro) 419 297,97 (quatrocentos e dezanove mil, duzentos e noventa e sete euros e noventa e sete cêntimos), acrescidos de IVA à taxa legal, perspetivando o desenvolvimento e conclusão dos trabalhos durante o ano de 2020.
+A Casa Pia de Lisboa, I. P., mediante concurso público, procedeu à contratação da empreitada de obras públicas «Recuperação da [nome] - [nome]», com o valor de (euro) 419 297,97 (quatrocentos e dezanove mil, duzentos e noventa e sete euros e noventa e sete cêntimos), acrescidos de IVA à taxa legal, perspetivando o desenvolvimento e conclusão dos trabalhos durante o ano de 2020.
 
 Contudo, por fatores exógenos à vontade e responsabilidade das partes, os trabalhos respeitantes à empreitada em apreço não lograram ter o desenvolvimento inicialmente espectável e, por esse motivo, afigurou-se impossível que os mesmos terminassem no ano de 2020. Neste contexto, importa proceder à alteração da programação e distribuição dos encargos inicialmente previstos.
 
@@ -124,13 +126,13 @@ Considerando que as condições de atribuição do financiamento são definidas 
 
 Considerando que o financiamento aprovado tem um valor global de (euro) 335 438,38 (trezentos e trinta e cinco mil, quatrocentos e trinta e oito euros e trinta e oito cêntimos), acrescidos de IVA à taxa legal, e reveste a modalidade de financiamento a fundo perdido, correspondente a 80 % do investimento elegível do projeto para a realização da empreitada;
 
-Considerando que o respetivo procedimento de contratação da empreitada de obras públicas «Recuperação da Capela do Palácio dos Marqueses de Niza - CED Maria Pia», passa a compreender pagamentos em dois anos, o que prefigura a assunção de compromisso plurianual, nos termos do disposto na alínea b) do artigo 3.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, republicada em anexo à [Lei n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/lei/22-2015-66773610), de 17 de março, a assunção de compromisso plurianual carece de prévia autorização conferida por portaria dos membros do Governo responsáveis pela área das finanças e da tutela.
+Considerando que o respetivo procedimento de contratação da empreitada de obras públicas «Recuperação da [nome] - [nome]», passa a compreender pagamentos em dois anos, o que prefigura a assunção de compromisso plurianual, nos termos do disposto na alínea b) do artigo 3.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, republicada em anexo à [Lei n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/lei/22-2015-66773610), de 17 de março, a assunção de compromisso plurianual carece de prévia autorização conferida por portaria dos membros do Governo responsáveis pela área das finanças e da tutela.
 
 Assim:
 
 Em conformidade com o disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, e ainda tendo presente a alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e os n.os 1 e 3 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, manda o Governo, pela Secretária de Estado do Orçamento, pelo Secretário de Estado do Tesouro e pela Secretária de Estado da Inclusão das Pessoas com Deficiência, no uso das competências que lhe foram delegadas, o seguinte:
 
-1 - Fica a Casa Pia de Lisboa, I. P., autorizada a proceder à repartição de encargos plurianuais relativos à empreitada de obras públicas «Recuperação da Capela do Palácio dos Marqueses de Niza - CED Maria Pia», no montante global de (euro) 419 297,97 (quatrocentos e dezanove mil, duzentos e noventa e sete euros e noventa e sete cêntimos), acrescido de IVA à taxa legal, sujeito a comparticipação do Fundo de Reabilitação e Conservação Patrimonial no montante de (euro) 335 438,38 (trezentos e trinta e cinco mil, quatrocentos e trinta e oito euros e trinta e oito cêntimos), a que acresce IVA à taxa legal em vigor.
+1 - Fica a Casa Pia de Lisboa, I. P., autorizada a proceder à repartição de encargos plurianuais relativos à empreitada de obras públicas «Recuperação da [nome] - [nome]», no montante global de (euro) 419 297,97 (quatrocentos e dezanove mil, duzentos e noventa e sete euros e noventa e sete cêntimos), acrescido de IVA à taxa legal, sujeito a comparticipação do Fundo de Reabilitação e Conservação Patrimonial no montante de (euro) 335 438,38 (trezentos e trinta e cinco mil, quatrocentos e trinta e oito euros e trinta e oito cêntimos), a que acresce IVA à taxa legal em vigor.
 
 2 - Os encargos resultantes do disposto no número anterior não podem exceder, em cada ano económico, os seguintes montantes, aos quais acresce IVA à taxa legal em vigor:
 

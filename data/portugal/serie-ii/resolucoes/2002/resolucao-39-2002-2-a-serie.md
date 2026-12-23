@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,6 +116,6 @@ Resolução n.º 39/2002 (2.ª série). - Considerando que, nos termos do artigo
 
 Assim:
 
-Nos termos da alínea e) do artigo 199.º da Constituição e ao abrigo do artigo 27.º da Lei Orgânica do Banco de Portugal, na actual redacção, o Conselho de Ministros resolve nomear, sob proposta do Ministro das Finanças, o licenciado José Agostinho Martins de Matos para o cargo de vice-governador do Banco de Portugal.
+Nos termos da alínea e) do artigo 199.º da Constituição e ao abrigo do artigo 27.º da Lei Orgânica do Banco de Portugal, na actual redacção, o Conselho de Ministros resolve nomear, sob proposta do Ministro das Finanças, o licenciado [nome] para o cargo de vice-governador do Banco de Portugal.
 
 2 de Maio de 2002. - O Primeiro-Ministro, José Manuel Durão Barroso.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,12 +160,12 @@ g) Documento comprovativo de terem satisfeito a Lei do Serviço Militar.
 
 9 - O júri é constituído por:
 
-Presidente - Mestre Otília da Encarnação Costa e Sousa, professora-adjunta do quadro da Escola Superior de Educação de Lisboa.
+Presidente - Mestre [nome], professora-adjunta do quadro da Escola Superior de Educação de Lisboa.
 
 Vogais:
 
-Mestre Maria Júlia Soares Guimarães Lello, professora-adjunta do quadro da Escola Superior de Educação de Lisboa.
+Mestre [nome], professora-adjunta do quadro da Escola Superior de Educação de Lisboa.
 
-Mestre João Sant'Ana de Matos, professor-adjunto da Escola Superior de Educação de Beja.
+Mestre [nome], professor-adjunto da Escola Superior de Educação de Beja.
 
 9 de Junho de 2000. - A Presidente do Conselho Directivo, Amália da Conceição Garrido Bárrios.

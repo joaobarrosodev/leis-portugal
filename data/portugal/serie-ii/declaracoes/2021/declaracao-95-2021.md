@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Alteração do PDM de Peniche por adaptação ao PORNB
 
-Ana Rita Trindade Petinga, vice-presidente da Câmara Municipal de Peniche, no exercício de funções de presidente, torna público que, a Câmara Municipal de Peniche, em reunião ordinária pública, realizada em 21 de junho de 2021, deliberou por unanimidade aprovar a alteração ao Plano Diretor Municipal de Peniche, através de uma alteração por adaptação ao Plano de Ordenamento da Reserva Natural das Berlengas (PORNB), em cumprimento do artigo 78.º da Lei de Bases Gerais da Política Pública de Solos, de Ordenamento do Território e de Urbanismo - [Lei n.º 31/2014](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), de 30 de maio, conjugado com a dinâmica prevista nas disposições do artigo 121.º do Regime Jurídico dos Instrumentos de Gestão Territorial - [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, conforme proposta aprovada na referida reunião.
+[nome], vice-presidente da Câmara Municipal de Peniche, no exercício de funções de presidente, torna público que, a Câmara Municipal de Peniche, em reunião ordinária pública, realizada em 21 de junho de 2021, deliberou por unanimidade aprovar a alteração ao Plano Diretor Municipal de Peniche, através de uma alteração por adaptação ao Plano de Ordenamento da Reserva Natural das Berlengas (PORNB), em cumprimento do artigo 78.º da Lei de Bases Gerais da Política Pública de Solos, de Ordenamento do Território e de Urbanismo - [Lei n.º 31/2014](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), de 30 de maio, conjugado com a dinâmica prevista nas disposições do artigo 121.º do Regime Jurídico dos Instrumentos de Gestão Territorial - [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, conforme proposta aprovada na referida reunião.
 
 Torna ainda público, que a referida alteração incide sobre o regulamento, planta de ordenamento - regimes de proteção e salvaguarda dos recursos e valores naturais da Reserva Natural das Berlengas, à escala de 1:5000.
 
@@ -106,7 +108,7 @@ Mais se informa que, nos termos do disposto no n.º 4 do artigo 121.º do Regime
 
 Certidão
 
-Josselène Cristina Oliveira Nunes Teodoro, Chefe da Divisão de Administração e Finanças do Município de Peniche:
+[nome], Chefe da Divisão de Administração e Finanças do Município de Peniche:
 
 Certifico que, na minuta da ata da reunião ordinária da Câmara Municipal de Peniche, realizada no dia vinte e um de junho de dois mil e vinte e um, aprovada nos termos do número três do artigo quinquagésimo sétimo do Anexo I da Lei número setenta e cinco barra dois mil e treze, de doze de setembro, por unanimidade, arquivada nesta divisão a meu cargo, se encontra lavrada a seguinte deliberação, tomadas por votação nominal:
 

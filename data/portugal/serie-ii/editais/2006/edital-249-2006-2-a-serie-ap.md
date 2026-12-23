@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Edital n.º 249/2006 (2.ª série) - AP. - Alterações ao Regulamento Municipal
 
 Para constar se publica o presente edital, que vai ser afixado nos lugares públicos habituais.
 
-E eu, Maria Águeda Simões Almeida Matos, directora de departamento de Obras Municipais, com competências subdelegadas, o subscrevi.
+E eu, [nome], directora de departamento de Obras Municipais, com competências subdelegadas, o subscrevi.
 
 12 de Abril de 2006. - O Vereador, com competências delegadas, Lídio Lopes.
 
 Proposta de alteração da tabela de taxas e tarifas
 
-Considerando que a empresa municipal Figueira Parques vai iniciar a sua operação de exploração dos parcómetros da zona urbana da Figueira da Foz, torna-se necessário incluir um valor de taxa máxima diária na tabela já em vigor [será, assim, incluída uma alínea d) no n.º 1 do artigo 15.º e alterada a ordem das alíneas a partir desta];
+Considerando que a empresa municipal [nome] vai iniciar a sua operação de exploração dos parcómetros da zona urbana da Figueira da Foz, torna-se necessário incluir um valor de taxa máxima diária na tabela já em vigor [será, assim, incluída uma alínea d) no n.º 1 do artigo 15.º e alterada a ordem das alíneas a partir desta];
 
 Considerando a indicação dada pelo presidente da Câmara, quanto ao funcionamento das sentinas;
 

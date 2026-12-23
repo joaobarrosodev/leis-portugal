@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Deliberação n.º 428/2025
 
-Com a cessação do mandato do diretor da Escola Superior de Educação e Ciências Sociais, de Leiria, Professor Pedro Gil Frade Morouço, por renúncia, e a sua substituição, nos termos estatutariamente previstos, pela Professora Dina dos Santos Tavares, na qualidade de diretora interina, com início dia 28 de fevereiro de 2025, teve lugar a caducidade da delegação de competências constante da [Deliberação n.º 1250/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/1250-2024-888687062), publicada no Diário da República, 2.ª série, n.º 185, de 24 de setembro de 2024, por mudança de titularidade do órgão delegado, nos termos da alínea b) do artigo 50.º do Código do Procedimento Administrativo (CPA).
+Com a cessação do mandato do diretor da Escola Superior de Educação e Ciências Sociais, de Leiria, Professor [nome], por renúncia, e a sua substituição, nos termos estatutariamente previstos, pela Professora [nome], na qualidade de diretora interina, com início dia 28 de fevereiro de 2025, teve lugar a caducidade da delegação de competências constante da [Deliberação n.º 1250/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/1250-2024-888687062), publicada no Diário da República, 2.ª série, n.º 185, de 24 de setembro de 2024, por mudança de titularidade do órgão delegado, nos termos da alínea b) do artigo 50.º do Código do Procedimento Administrativo (CPA).
 
 Nos termos dos n.os2, 3 e 4 do artigo 43.º dos Estatutos do Instituto Politécnico de Leiria e do n.º 3 do artigo 95.º do Regime Jurídico das Instituições de Ensino Superior (RJIES), na sua redação atual, e considerando:
 
@@ -117,15 +119,15 @@ As normas constantes dos artigos 44.º a 50.º do Código do Procedimento Admini
 
 O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 06 de março de 2025, delibera:
 
-1 - Delegar na diretora interina da Escola Superior de Educação e Ciências Sociais, de Leiria, Professora Dina dos Santos Tavares, com a faculdade de subdelegar, a competência para autorizar a aquisição de bens e serviços enquadráveis no fundo de maneio da respetiva escola.
+1 - Delegar na diretora interina da Escola Superior de Educação e Ciências Sociais, de Leiria, Professora [nome], com a faculdade de subdelegar, a competência para autorizar a aquisição de bens e serviços enquadráveis no fundo de maneio da respetiva escola.
 
-2 - Delegar na diretora da Escola Superior de Educação e Ciências Sociais, de Leiria, Professora Dina dos Santos Tavares, com a faculdade de subdelegar, a movimentação das contas bancárias abertas em nome do Instituto Politécnico de Leiria e afetas ao respetivo fundo de maneio.
+2 - Delegar na diretora da Escola Superior de Educação e Ciências Sociais, de Leiria, Professora [nome], com a faculdade de subdelegar, a movimentação das contas bancárias abertas em nome do Instituto Politécnico de Leiria e afetas ao respetivo fundo de maneio.
 
 3 - Nos termos do n.º 3 do artigo 42.º do CPA, a presente delegação é extensiva aos subdiretores da escola, quando no exercício de funções em regime de suplência.
 
 4 - A delegação de competências é efetuada sem prejuízo dos poderes de avocação e superintendência, devendo os atos praticados ao abrigo desta deliberação fazer menção do uso da competência delegada, nos termos do artigo 48.º do CPA.
 
-5 - Consideram-se ratificados todos os atos praticados, no âmbito dos poderes agora delegados, pela diretora interina da ESECS, Professora Dina dos Santos Tavares, desde a data de início de funções, a 28 de fevereiro de 2025, até à publicação da presente deliberação no Diário da República.
+5 - Consideram-se ratificados todos os atos praticados, no âmbito dos poderes agora delegados, pela diretora interina da ESECS, Professora [nome], desde a data de início de funções, a 28 de fevereiro de 2025, até à publicação da presente deliberação no Diário da República.
 
 6 de março de 2025. - O Conselho de Gestão: Carlos Manuel da Silva Rabadão, presidente - Pedro António Amado de Assunção, vice-presidente - Paula Marisa Lopes Gomes, administradora - Cláudia Andreia Cunha Belém Toneca, administradora dos Serviços de Ação Social.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Esta alteração foi registada em 6 de Agosto de 2003, com o n.º 04.12.14.00/03
 
 ## ANEXO
 
-Aos 28 dias do mês de Abril do ano 2003, nesta cidade de Portalegre e sala polivalente n.º 1 da Biblioteca Municipal, reuniu a Assembleia Municipal de Portalegre, sob a presidência da Sr.ª Engenheira Maria Alexandra Marques Gueifão Carrilho Barata, com a presença dos Srs. José Manuel Marques de Mato Rosa, Dr. Fernando Santos Caetano, José Manuel Pinheiro Barradas, Elisa Celeste Cassola Ribeiro, Dr. João Filipe Gonçalves Jesus, Engenheiro José Manuel Reboredo Pinto Leite, Luís David Trindade Moreira Testa, Dr. António José Calado Carreiras, José Chambel Tomé, Altino José Pinheiro Barradas, Manuel Alberto Bagina Garcia, Dr.ª Maria Luísa Galiano Tavares Moreira, Manuel Jesus Nicolau Marques, Francisco Fonseca Almeida, Alfredo Ventura Nunes, João Manuel Nogueira Falcato, Dr. António Manuel Lameira Dias, Valentim Manuel Mourato Nunes, José Cardoso Castanho, António Joaquim André Tavares Oliveira, Dr.ª Maria da Piedade Falcão Murta e José Maria Videira Fitas.
+Aos 28 dias do mês de Abril do ano 2003, nesta cidade de Portalegre e sala polivalente n.º 1 da Biblioteca Municipal, reuniu a Assembleia Municipal de Portalegre, sob a presidência da Sr.ª Engenheira [nome], com a presença dos Srs. [nome], Dr. [nome], [nome], [nome], Dr. [nome], Engenheiro [nome], [nome], Dr. [nome], [nome], [nome], [nome], Dr.ª [nome], [nome], [nome], [nome], [nome], Dr. [nome], [nome], [nome], [nome], Dr.ª [nome].
 
 18 - Plano de Pormenor da Avenida do Brasil/alteração
 

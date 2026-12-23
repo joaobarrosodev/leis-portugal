@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,9 +135,9 @@ Assim:
 
 Nos termos dos artigos 5.º e 12.º dos Estatutos constantes do anexo ii ao [Decreto-Lei n.º 238/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2012-191571), de 31 de outubro, dos n.os 2 e 3 do artigo 13.º e do n.º 8 do artigo 28.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado em anexo ao [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e retificado pela Declaração de Retificação n.º 2/2012, de 25 de janeiro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Saúde, Maria Joaquina Rodrigues Sobral de Matos, Pierpaolo Cusati, (diretor clínico na área hospitalar), Mário Paulino Pires Moreira (diretor clínico na área dos cuidados de saúde primários), Maria Cristina Soares Fiúza Branco e Maria de Jesus Bernardino Palminha Gonçalves (enfermeira-diretora), respetivamente, para os cargos de presidente e de vogais do conselho de administração do Unidade Local de Saúde do Litoral Alentejano, E. P. E., cuja idoneidade, experiência e competências profissionais para o desempenho dos cargos são evidenciados nas respetivas sinopses curriculares que constam do anexo à presente resolução e da qual fazem parte integrante.
+1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Saúde, [nome], [nome], (diretor clínico na área hospitalar), [nome] (diretor clínico na área dos cuidados de saúde primários), [nome] (enfermeira-diretora), respetivamente, para os cargos de presidente e de vogais do conselho de administração do Unidade Local de Saúde do Litoral Alentejano, E. P. E., cuja idoneidade, experiência e competências profissionais para o desempenho dos cargos são evidenciados nas respetivas sinopses curriculares que constam do anexo à presente resolução e da qual fazem parte integrante.
 
-2 - Determinar que os nomeados Pierpaolo Cusati, Mário Paulino Pires Moreira e Maria Cristina Soares Fiúza Branco são autorizados a optar pelo vencimento do lugar de origem.
+2 - Determinar que os nomeados [nome], [nome] são autorizados a optar pelo vencimento do lugar de origem.
 
 3 - Determinar que a presente resolução produz efeitos no dia seguinte ao da sua publicação.
 
@@ -143,115 +145,19 @@ Nos termos dos artigos 5.º e 12.º dos Estatutos constantes do anexo ii ao [Dec
 
 ## ANEXO — Notas curriculares
 
-Maria Joaquina Rodrigues Sobral de Matos
-
-Habilitações literárias e académicas:
-
-Licenciatura em Economia pela Universidade Nova de Lisboa (1985);
-
-Pós-graduação em Administração Hospitalar pela Escola Nacional de Saúde Pública (1987).
-
-Síntese da atividade profissional:
-
-Maternidade do Dr. Alfredo da Costa - administradora dos Serviços Financeiros e Gestão de Doentes (1987-1990);
-
-Secretaria de Estado da Administração da Saúde - assessora para a área económico-financeira (1990-1991);
-
-Hospital Distrital de Faro - administradora-delegada (1991-1994);
-
-Sanatório Carlos Vasconcelos Porto/São Braz de Alportel - administradora (gestão corrente) (1991-1992);
-
-Hospital de Egas Moniz - administradora dos Serviços Financeiros (1994-1997) e administradora-delegada em substituição (1997);
-
-Companhia de Racionalização e Organização dos Serviços de Saúde (CROSS) - consultora em regime de acumulação de funções com o sector privado (1994-1996);
-
-Secretaria de Estado da Saúde - assessora para a área económico-financeira (1996-1997);
-
-Instituto de Gestão Informática e Financeira - vogal do conselho de administração para a área informática (1997-1999);
-
-Hospital de Santa Marta - administradora dos Serviços Financeiros (1999-2002);
-
-Hospital D. Estefânia - administradora dos Serviços Financeiros em regime de acumulação de funções públicas (2000-2002);
-
-Hospital de Santa Marta, S. A. - apoio aos Serviços Financeiros em regime de prestadora de serviços;
-
-Lisbon United Kingdom Hospital (Lukh)/British Hospital (Campo de Ourique):
-
-Diretora-geral, em regime de acumulação de funções privadas (2001-2004);
-
-Presidente do conselho de administração (2004-2006).
-
-British Hospital Lisbon XXI (Torres de Lisboa):
-
-Administradora do conselho de administração e presidente da comissão executiva, com licença sem vencimento da função pública (2003-2004);
-
-Administradora-delegada, com licença sem vencimento da função pública (2005) e com contrato de cedência especial (2006);
-
-Secretaria de Estado da Saúde - assessora para a área económico-financeira (2007-2008), com autorização de acumulação de funções privadas.
-
-Vice-presidente do conselho de administração do Serviço de Utilização Comum dos Hospitais (SUCH) (2008-2010);
-
-Presidente do Somos Compras, ACE (2008-2010);
-
-Serviços Partilhados do Ministério da Saúde (SPMS, EPE) - vogal do conselho de administração (2010-2011);
-
-Secretaria de Estado da Saúde - adjunta (desde agosto 2011 até à presente data).
-
-Outras atividades:
-
-Fundação Oriente/Fundação para a Saúde - colaboradora (2000-2004) e elemento do conselho de administração (2004-2007);
-
-Coordenadora das Comissões do Euro e da Task Force do Ano 2000 (1998-1999);
-
-Associação Portuguesa de Administradores Hospitalares (APAH) - vogal da direção (1994-2001);
-
-Universidade Católica Portuguesa - tem lecionado módulos na área económico-financeira dos pós-graduação GUS, PGOM e PAGS (desde 1997 até à presente data);
-
-Universidade Autónoma de Lisboa - lecionou o módulo de análise económico-financeira no pós-graduação de GSAC (2001 e 2002);
-
-Preletora em diversos eventos;
-
-Pastoral da Saúde - colaboradora (desde 1997 até à presente data).
-
-Pierpaolo Cusati
-
-Identificação:
-
-Data de nascimento - [data];
-
-Nacionalidade - italiana;
-
-Estado civil - casado.
-
-Formação académica:
-
-1989 - conclusão do ensino secundário no Liceu Socrate de Roma;
-
-1997 - licenciatura em Medicina e Cirurgia na Faculdade de Medicina da Universidade de Roma concluída com a média de 110 (nota máxima 110). Discussão da tese de licenciatura com o título: «A expressão de moléculas de adesão celular no endotélio de corações transplantados. Avaliação imunohistoquímica em biópsias endomiocárdicas» (Orientador: Prof. P. Gallo);
-
-De 8 de setembro de 1997 a 8 de março de 1998 - estágio prático semestral em medicina e cirurgia;
-
-Maio de 1998 - exame de habilitação para o exercício da profissão médica com a classificação de 99 (nota máxima:110);
-
-1998 - serviço civil;
-
-1998-1999 a 2002-2003 - especialização em Anatomia Patológica na Escola de Especialização em Anatomia Patológica da Faculdade de Medicina da Universidade de Trieste (diretor Prof. Furio Silvestri), cuja duração é de cinco anos, de acordo com a normativa vigente;
-
-Participação ativa nos grupos de trabalho relativos aos projetos de investigação financiados pelo Ministério Italiano da Educação, em colaboração com a Universidade de Udine;
-
-Participação ativa em congressos, cursos e seminários em Itália e na Croácia;
+[…]
 
 14 de novembro de 2003 - conclusão da especialização em Anatomia Patológica, com a discussão da tese «Angiogénese e linfangiogénese nos melanomas» (Orientador: Prof. G. Stanta), obtendo a classificação de 50 com distinção (nota máxima 50).
 
 Experiência profissional:
 
-De 9 de fevereiro de 2004 a 30 de setembro de 2006 - serviço como médico assistente efetivo do serviço de anatomia patológica (chefe de serviço: Dr. S. Fiaccavento, posteriormente Dr. F. Zorzi) na Fondazione Ospedaliera Poliambulanza (Fundação Hospitalar Poliambulanza), em Brescia. A partir de outubro de 2004, exerceu contemporaneamente a função de médico responsável pelo Controlo de Qualidade do mesmo serviço;
+De 9 de fevereiro de 2004 a 30 de setembro de 2006 - serviço como médico assistente efetivo do serviço de anatomia patológica (chefe de serviço: Dr. S. Fiaccavento, posteriormente Dr. F. Zorzi) na [nome] (Fundação Hospitalar Poliambulanza), em Brescia. A partir de outubro de 2004, exerceu contemporaneamente a função de médico responsável pelo Controlo de Qualidade do mesmo serviço;
 
 De 2 de novembro de 2006 ao presente - diretor do serviço de anatomia patológica no Hospital do Litoral Alentejano;
 
 De novembro 2010 ao presente - contrato de prestação de serviço como médico especialista de Anatomia Patológica no serviço de A. P. do Hospital do Espírito Santo de Évora.
 
-Mário Paulino Pires Moreira
+[nome]
 
 Local e data de nascimento - Santa Catarina (Lisboa), [data];
 
@@ -265,7 +171,7 @@ Acontecimentos curriculares académicos mais importantes:
 
 1981 - termina a licenciatura em Medicina, na Faculdade de Ciências Médicas de Lisboa;
 
-1983 - termina o estágio policlínico no Hospital de Egas Moniz, aguardando o exame do Internato Complementar na Clínica Universitária de Medicina I (Prof. Sales Luís);
+1983 - termina o estágio policlínico no Hospital de Egas Moniz, aguardando o exame do Internato Complementar na Clínica Universitária de Medicina I (Prof. [nome]);
 
 1985 - exame do Internato Complementar. Colocado em agosto no Centro de Saúde de Alcácer do Sal, na carreira médica de clínica geral;
 
@@ -347,7 +253,7 @@ Comunicações cientificas:
 
 Médicos Sentinela, tendo colaborado num estudo sobre «Utilização de Exames Laboratoriais de Sangue em Clínica Geral»;
 
-Copublicou os artigos«Craneofaringeomas - Aspetos Clínicos e Terapêuticos» e «Necrose Asséptica da Cabeça do Fémur em Hipercortisolismos», na revista do Hospital Egas Moniz, artigos que foram apresentados nas I Jornadas do mesmo Hospital;
+Copublicou os artigos«Craneofaringeomas - Aspetos Clínicos e Terapêuticos» e «[nome] em Hipercortisolismos», na revista do Hospital Egas Moniz, artigos que foram apresentados nas I Jornadas do mesmo Hospital;
 
 Coapresentou em Coimbra na Sociedade Portuguesa de Endocrinologia a comunicação «Necrose asséptica da cabeça do fémur na Síndrome de Cushing. A propósito de três casos».
 
@@ -373,13 +279,13 @@ Maio de 1993 a maio de 1994 - Doenças Oncológicas.
 
 Alguns agradecimentos:
 
-1989 - Dr. Almeida Gonçalves, vogal médico da ARS de Setúbal - intervenção enquanto autoridade de saúde na atitude tomada aquando da poluição das águas da Barragem de Vale de Gaio;
+1989 - Dr. [nome], vogal médico da ARS de Setúbal - intervenção enquanto autoridade de saúde na atitude tomada aquando da poluição das águas da Barragem de Vale de Gaio;
 
-1994 - Dr.ª Fátima Sá, coordenadora da Sub-Região de Saúde de Setúbal - elevada competência profissional e técnica, bem patente na forma como superintendeu as atividade inerentes ao cargo de diretor do Centro de Saúde de Alcácer do Sal;
+1994 - Dr.ª [nome], coordenadora da Sub-Região de Saúde de Setúbal - elevada competência profissional e técnica, bem patente na forma como superintendeu as atividade inerentes ao cargo de diretor do Centro de Saúde de Alcácer do Sal;
 
-1999 - Prof. Doutor Martins e Silva, diretor da Faculdade de Medicina de Lisboa - agradecimento da sua participação nos trabalhos de campo do grupo de alunos da cadeira de Antropologia Médica; Agradecimento nominal dos alunos.
+1999 - Prof. [nome], diretor da Faculdade de Medicina de Lisboa - agradecimento da sua participação nos trabalhos de campo do grupo de alunos da cadeira de Antropologia Médica; Agradecimento nominal dos alunos.
 
-Maria Cristina Soares Fiúza Branco, nascida a [data], em Ponte de Lima.
+[nome], nascida a [data], em Ponte de Lima.
 
 Licenciada em Direito pela Faculdade de Direito da Universidade de Coimbra, 1989-1994.
 
@@ -391,7 +297,7 @@ Programa Avançado em Gestão Empresarial Hospitalar, Escola de Gestão do Insti
 
 MBA Executivo, Escola de Gestão do Porto, 2006-2007.
 
-Administradora hospitalar no Hospital Geral de Santo António/ Centro Hospitalar do Porto, EPE: administradora do Departamento de Ortofisiatria; administradora do Departamento de Gestão da Qualidade, Risco, Higiene, Saúde e Segurança; coordenadora do Gabinete de Gestão de Projetos Financiados. Elemento de vários grupos de trabalho no âmbito do CHP, EPE; Cocoordenadora institucional do Projeto Internacional DUQuE - Deepening Our Understanding of Quality Management in Europe; Elemento dos Grupos de trabalho para revisão do Regulamento Interno do CHP, E. P. E. - 2006 e 2012; colaboradora permanente da publicação institucional trimestral Século XXI; elemento integrante de várias comissões de escolha/análise de processos de aquisição de bens, serviços e obras, contratação de pessoas, e instrutora de processos de averiguações/ disciplinares. administradora do Centro de Formação e do Hospital de Dia Polivalente (2005-2006).
+Administradora hospitalar no Hospital Geral de Santo António/ Centro Hospitalar do Porto, EPE: administradora do Departamento de Ortofisiatria; administradora do Departamento de Gestão da Qualidade, Risco, Higiene, Saúde e Segurança; coordenadora do Gabinete de Gestão de Projetos Financiados. Elemento de vários grupos de trabalho no âmbito do CHP, EPE; Cocoordenadora institucional do Projeto Internacional DUQuE - [nome] of Quality Management in Europe; Elemento dos Grupos de trabalho para revisão do Regulamento Interno do CHP, E. P. E. - 2006 e 2012; colaboradora permanente da publicação institucional trimestral Século XXI; elemento integrante de várias comissões de escolha/análise de processos de aquisição de bens, serviços e obras, contratação de pessoas, e instrutora de processos de averiguações/ disciplinares. administradora do Centro de Formação e do Hospital de Dia Polivalente (2005-2006).
 
 Administradora hospitalar no Centro Hospitalar de Vila Nova de Gaia, 2005 (janeiro a setembro), responsável pelo Serviço de Aprovisionamento.
 
@@ -405,11 +311,11 @@ Participou com preletora/conferencista em alguns eventos, destacando em 2011 as 
 
 Orientadora de estágios de alunos do Curso de Administração Hospitalar (2006-2012); orientadora de trabalhos científicos realizados por alunos no âmbito do Curso de Administração Hospitalar (2009-2012) e arguente de trabalho científico realizado no âmbito do Curso de Administração Hospitalar (dezembro 2004).
 
-Maria de Jesus Bernardino Palminha Gonçalves
+[nome]
 
 1 - Dados biográficos:
 
-Maria de Jesus Bernardino Palminha Gonçalves, 49 anos de idade, residente em Santiago do Cacém.
+[nome], 49 anos de idade, residente em Santiago do Cacém.
 
 Membro da Ordem dos Enfermeiros com o n.º 5-E-12292.
 

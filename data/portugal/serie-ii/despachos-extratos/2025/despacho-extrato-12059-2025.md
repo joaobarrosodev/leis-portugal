@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 242/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Júnior da Silva Leonel | 28/12/1979 |
-| Alvaro Andre Pereira da Costa Junior | 28/02/1995 |
-| Matheus Santos Vieira | 24/05/1996 |
-| Ramdas de Souza Lopes | 02/12/1965 |
-| Kelves Martins de Freitas Marinho | 11/09/1997 |
-| Cinara Rocha da Silva | 27/07/1974 |
-| Claudio Roberto Noronha | 13/06/1976 |
-| Patricia Santana Silva dos Santos | 07/06/1983 |
-| Gilberto Aguiar dos Santos | 30/07/1979 |
-| Isamara de Souza Correia | 29/09/1998 |
-| Marcus Vinicius Fernandes Barbosa | 07/11/1993 |
-| Juliana de Jesus Silva | 07/01/1978 |
-| Rafael Cardoso Pereira | 06/12/1982 |
-| Larissa Kellen Antunes Moreschi | 20/08/1997 |
-| Emilly da Silva Santos | 09/12/1998 |
-| Camila Ferreira de Faria Barbosa | 06/05/1987 |
-| Renata Priscila Alves da Silva | 27/11/1983 |
-| Miria Freitas Maia | 03/05/1999 |
-| Pablo Silva Queiroz | 26/05/1996 |
-| Jovanda Maria Guimaraes Azevedo | 27/12/1987 |
-| Raphael Calafange Marques Pereira | 22/02/1982 |
-| Mayane Jesus da Silva | 15/10/1990 |
-| Flávia Lopes Gonçalves | 14/02/1982 |
-| Dayana de Oliveira | 23/10/1988 |
-| Rafael Santos Felix | 21/09/1987 |
-| Vitor Matheus Dallagnolo | 05/07/1994 |
-| Henrique Tanus Leporage | 30/10/1984 |
-| Rodrigo de Lima Castro | 16/02/1993 |
-| Jamile Lima Santana | 12/06/1978 |
-| Jackson Carmo de Souza | 23/02/1984 |
-| Yuri Ferreira de Aguiar Rodrigues | 20/01/1992 |
-| Jacob Salvador da Cruz | 28/02/1983 |
-| Valdemir Correa Moreira | 26/04/1981 |
-| Angela Mirtes Silva Santos Moreira | 05/03/1979 |
-| Gabriela Passos Selau | 03/09/1996 |
-| Leonardo Pereira | 13/12/1995 |
-| Rodrigo Dias Duarte Cardoso | 26/01/1995 |
-| Lucas Normando Souza Chaves da Silva | 08/04/1997 |
-| Breno Linhares da Silva | 24/09/1997 |
-| Daniel Rodrigues | 21/08/1975 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 4 de setembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

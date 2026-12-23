@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Dr. Davide Amado, Presidente da Junta de Freguesia de Alcântara: Torna público
 
 8 de maio de 2016. - O Presidente da Junta de Freguesia de Alcântara, Dr. Davide Amado.
 
-Regulamento de Funcionamento da Piscina do Alvito
+Regulamento de Funcionamento da Piscina [nome]
 
 ###### Artigo 1.º — Propriedade e Gestão
 

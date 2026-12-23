@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Portaria n.º 372/2005 (2.ª série). - A Revista de Artilharia foi fundada em 1904, tendo o seu primeiro número sido publicado em Julho desse mesmo ano.
 
-Do editorial de apresentação, da autoria do presidente da sua primeira comissão de redacção, coronel de artilharia Zephyrino Norberto Gonçalves Brandão, merecem especial relevo os seguintes excertos:
+Do editorial de apresentação, da autoria do presidente da sua primeira comissão de redacção, coronel de artilharia [nome], merecem especial relevo os seguintes excertos:
 
 "Era uma necessidade impreterivel uma publicação periodica, por meio da qual os officiaes de artilharia não só communicassem uns aos outros seus estudos sobre as matérias tão complexas e tão diffíceis da arma, a que se dedicam, senão também déssem ao paiz, a quem leal e briosamente servem, um testemunho indubitavel da sua aplicação e capacidade. Impunha-se; todos a reconheciam.
 

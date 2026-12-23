@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1340/2006
 
-Por deliberação do conselho de administração de 2 de Agosto de 2006, foi homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de assistente graduado de pediatria de Luís Filipe Lopes Martins Pinheiro Torres, assistente de pediatria do quadro deste Hospital.
+Por deliberação do conselho de administração de 2 de Agosto de 2006, foi homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de assistente graduado de pediatria de [nome], assistente de pediatria do quadro deste Hospital.
 
 12 de Setembro de 2006. - O Presidente do Conselho de Administração, António Manuel Marques Luís.

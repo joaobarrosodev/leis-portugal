@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 751/2006
 
-Deliberação n.º 751/2006. - Em 17 de Março de 2006, a sociedade Leo Farmacêutica, Lda., titular de autorização de introdução no mercado (AIM) do medicamento Innohep 20 000 UI/ml, tinzaparina sódica, solução injectável, procedeu à recolha de vários lotes, várias apresentações, cujos folhetos informativos não correspondem à dosagem respectiva, mas sim à dosagem de 10 000 UI/ml.
+Deliberação n.º 751/2006. - Em 17 de Março de 2006, a sociedade [nome], Lda., titular de autorização de introdução no mercado (AIM) do medicamento Innohep 20 000 UI/ml, tinzaparina sódica, solução injectável, procedeu à recolha de vários lotes, várias apresentações, cujos folhetos informativos não correspondem à dosagem respectiva, mas sim à dosagem de 10 000 UI/ml.
 
 A firma em questão informou que em Portugal foram distribuídos os seguintes lotes de três apresentações do medicamento Innohepb 20 000 UI/ml:
 
@@ -110,15 +112,15 @@ Lote S0679C, val. 11/2006;
 
 Lote S1109D, val. 5/2007.
 
-Em 28 de Abril de 2006, a sociedade Leo Farmacêutica, Lda., apresentou no INFARMED o relatório de reconciliação da recolha efectuada.
+Em 28 de Abril de 2006, a sociedade [nome], Lda., apresentou no INFARMED o relatório de reconciliação da recolha efectuada.
 
-O fabricante do medicamento Innohep 20 000 UI/ml, tinzaparina sódica, solução injectável, Laboratoires Leo, S. A., procedeu ao reprocessamento dos lotes mencionados.
+O fabricante do medicamento Innohep 20 000 UI/ml, tinzaparina sódica, solução injectável, [nome], S. A., procedeu ao reprocessamento dos lotes mencionados.
 
 O reprocessamento consistiu na substituição do folheto informativo, acrescentando ao número de lote a letra A, por forma a distinguir as embalagens reprocessadas das embalagens recolhidas.
 
-Em 11 de Fevereiro de 2006 a sociedade Leo Farmacêutica, Lda., apresentou no INFARMED o certificado de libertação dos lotes reprocessados, em que o farmacêutico responsável do fabricante Laboratoires Leo, S. A., declara e confirma o cumprimento das obrigações legais e técnicas relativamente aos lotes em causa, do medicamento Innohep 20 000 UI/ml, tinzaparina sódica, solução injectável.
+Em 11 de Fevereiro de 2006 a sociedade [nome], Lda., apresentou no INFARMED o certificado de libertação dos lotes reprocessados, em que o farmacêutico responsável do fabricante [nome], S. A., declara e confirma o cumprimento das obrigações legais e técnicas relativamente aos lotes em causa, do medicamento Innohep 20 000 UI/ml, tinzaparina sódica, solução injectável.
 
-Em 28 de Abril de 2006 a sociedade Leo Farmacêutica, Lda., solicita autorização para a reintrodução no mercado de 1221 embalagens sem defeitos, distribuídas pelos lotes abaixo mencionados, do medicamento Innohep 20 000 UI/ml, tinzaparina sódica, solução injectável, conforme declarado pela farmacêutico responsável do fabricante Laboratoires Leo, S. A:
+Em 28 de Abril de 2006 a sociedade [nome], Lda., solicita autorização para a reintrodução no mercado de 1221 embalagens sem defeitos, distribuídas pelos lotes abaixo mencionados, do medicamento Innohep 20 000 UI/ml, tinzaparina sódica, solução injectável, conforme declarado pela farmacêutico responsável do fabricante [nome], S. A:
 
 1) Innohep 0,5ml (10 000 UI) x 2 seringas, AIM 2816684:
 
@@ -134,7 +136,7 @@ Lote S0679CA, val. 11/2006;
 
 Lote S1109DA, val. 5/2007.
 
-Em face do exposto, mediante solicitação da sociedade Leo Farmacêutica, Lda., tendo em conta a documentação apresentada e mencionada na presente deliberação, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 1, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, delibera autorizar a reintrodução no circuito normal de comercialização dos seguintes lotes do medicamento Innohep 20 000 UI/ml, tinzaparina sódica, solução injectável, cujo titular de AIM é a sociedade Leo Farmacêutica, Lda.:
+Em face do exposto, mediante solicitação da sociedade [nome], Lda., tendo em conta a documentação apresentada e mencionada na presente deliberação, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 1, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, delibera autorizar a reintrodução no circuito normal de comercialização dos seguintes lotes do medicamento Innohep 20 000 UI/ml, tinzaparina sódica, solução injectável, cujo titular de AIM é a sociedade [nome], Lda.:
 
 1 Innohep 0,5 ml (10 000 UI) x 2 seringas, AIM 2816684:
 
@@ -150,6 +152,6 @@ Lote S0679CA, val. 11/2006;
 
 Lote S1109DA, val. 5/2007.
 
-A presente deliberação deve ser notificada à sociedade Leo Farmacêutica, Lda., bem como ser objecto de publicação na 2.ª série do Diário da República.
+A presente deliberação deve ser notificada à sociedade [nome], Lda., bem como ser objecto de publicação na 2.ª série do Diário da República.
 
 25 de Maio de 2006. - O Conselho de Administração: Vasco A. J. Maria, presidente - Hélder Mota Filipe, vice-presidente - Luísa Carvalho, vice-presidente - Emília Alves da Silva, vogal - Fernando Bello, vogal.

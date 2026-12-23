@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ validation:
 
 # Portaria n.º 173/2013
 
-A Faculdade de Economia da Universidade do Porto é uma obra já consolidada no âmbito do percurso histórico da arquitetura moderna portuguesa, e que se impõe na cidade, tanto pela escala como, e sobretudo, pela importância institucional. A sua instalação integra-se na expansão da Universidade para os limites Nordeste do Porto, junto à Circunvalação e ao então recém-construído Hospital de São João, zona onde se constituirá paulatinamente um grande núcleo de equipamentos públicos. Com esta obra de regime pretendia-se um edifício de grande prestígio e qualidade, aspirações que o arquiteto Viana de Lima concretizou através da aplicação de uma estética modernista reveladora de grande maturidade e segurança.
+A Faculdade de Economia da Universidade do Porto é uma obra já consolidada no âmbito do percurso histórico da arquitetura moderna portuguesa, e que se impõe na cidade, tanto pela escala como, e sobretudo, pela importância institucional. A sua instalação integra-se na expansão da Universidade para os limites Nordeste do Porto, junto à Circunvalação e ao então recém-construído Hospital de São João, zona onde se constituirá paulatinamente um grande núcleo de equipamentos públicos. Com esta obra de regime pretendia-se um edifício de grande prestígio e qualidade, aspirações que o arquiteto [nome] concretizou através da aplicação de uma estética modernista reveladora de grande maturidade e segurança.
 
 A coerência formal e a qualidade arquitetónica do imóvel são o melhor testemunho da mestria do seu criador, um dos mais destacados e influentes autores da Arquitetura Portuguesa da segunda metade do século XX, que conseguiu conduzir o projeto a bom porto num quadro pontuado por muitas alterações, motivadas por um acompanhamento estreito da conceção e da obra por parte das entidades responsáveis. Apesar de «forçado» a adotar uma organização volumétrica mais contida, desenvolvida em torno da articulação dos volumes de tendência horizontal e pátios interiores, Viana de Lima realizou aqui uma das suas mais notáveis obras, pelo rigor geométrico do desenho, pelo equilíbrio das formas e pela funcionalidade.
 
-Como acontece noutros projetos do autor (Hospital de Bragança ou Bloco Costa Cabral, por exemplo) também aqui vemos o domínio na utilização dos componentes modulares - proporcionalidade e repetição - derivados dos conceitos corbusianos. Ao rigor da métrica, elemento que harmoniza todas as partes do edifício, alia-se o domínio da composição geométrica e a articulação de formas contrastantes: alternância de volumes cegos e densos com grandes vãos envidraçados, articulação de elementos horizontais e verticais, incluindo o obelisco de José Rodrigues que assinala a entrada principal, varandas, lajes e palas que funcionam como singularidades dinâmicas projetando-se a partir da rigorosa planimetria dominante e muros que avançam e recuam, criando um expressivo jogo de luz e sombra.
+Como acontece noutros projetos do autor (Hospital de Bragança ou Bloco Costa Cabral, por exemplo) também aqui vemos o domínio na utilização dos componentes modulares - proporcionalidade e repetição - derivados dos conceitos corbusianos. Ao rigor da métrica, elemento que harmoniza todas as partes do edifício, alia-se o domínio da composição geométrica e a articulação de formas contrastantes: alternância de volumes cegos e densos com grandes vãos envidraçados, articulação de elementos horizontais e verticais, incluindo o obelisco de [nome] que assinala a entrada principal, varandas, lajes e palas que funcionam como singularidades dinâmicas projetando-se a partir da rigorosa planimetria dominante e muros que avançam e recuam, criando um expressivo jogo de luz e sombra.
 
 A pureza geométrica dos volumes, aliada à utilização intensiva do betão à vista, confere ao edifício uma monumentalidade serena, isto é, uma impressão de solidez clássica que se prolonga por todo o interior, reveladora também da adaptação da arquitetura a um espaço representativo e institucional. O amplo átrio principal, virado a oeste, marca o tom e funciona como plataforma de distribuição, permitindo o aceso direto a praticamente todos os espaços importantes do piso, criando um sentido de unidade e continuidade. No interior destaca-se ainda o jogo de transparências que exterioriza os espaços, criando efeitos de surpresa, desafogo e fluência, e permitindo contrariar a sensação potencialmente opressiva de densidade e fechamento causada pelos muros betonados.
 

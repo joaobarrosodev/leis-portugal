@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:915631595:por
 title: Deliberação n.º 571/2025
 short_title: null
-summary: Renova a comissão de serviço do licenciado José Manuel de Almeida Cunha Coelho no cargo de delegado distrital de
-  Viseu.
+summary: Renova a comissão de serviço do licenciado [nome] no cargo de delegado distrital de Viseu.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,13 +98,13 @@ validation:
 
 Pelo [Aviso n.º 15611/2021](https://diariodarepublica.pt/dr/detalhe/aviso/15611-2021-169832455), de 19 de agosto, publicado na 2.ª série do Diário da República e divulgado na Bolsa de Emprego Público com o código de oferta OE202108/04528, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 2.º grau, para provimento do cargo de Delegado/a Distrital de Viseu da Direção Regional de Mobilidade e dos Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.).
 
-Concluído o respetivo procedimento concursal e mediante proposta fundamentada do júri do mesmo, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, o Conselho Diretivo do IMT, I. P. deliberou designar o licenciado José Manuel de Almeida Cunha Coelho, em comissão de serviço pelo período de três anos, renovável, no cargo de Delegado Distrital de Viseu, com produção de efeitos a partir de 15 de março de 2022, cessando funções na mesma data o anterior titular, com publicação no Diário da República n.º 57, 2.ª série, de 22.03.2022, como [Deliberação n.º 354/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/354-2022-180863402).
+Concluído o respetivo procedimento concursal e mediante proposta fundamentada do júri do mesmo, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, o Conselho Diretivo do IMT, I. P. deliberou designar o licenciado [nome], em comissão de serviço pelo período de três anos, renovável, no cargo de Delegado Distrital de Viseu, com produção de efeitos a partir de 15 de março de 2022, cessando funções na mesma data o anterior titular, com publicação no Diário da República n.º 57, 2.ª série, de 22.03.2022, como [Deliberação n.º 354/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/354-2022-180863402).
 
 Considerando que, nos termos do EPD, a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo como referência o processo de avaliação do dirigente cessante, assim como de relatório de demonstração das atividades prosseguidas e dos resultados obtidos,
 
 Considerando que o dirigente em apreço cumpriu o estipulado e apresentou o relatório de demonstração das atividades prosseguidas e resultados obtidos, o qual foi objeto de análise circunstanciada.
 
-Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do EPD, o Conselho Diretivo por Deliberação IMT-CD/2025/540, de 2 de abril de 2025, renova a comissão de serviço do licenciado José Manuel de Almeida Cunha Coelho no cargo de Delegado Distrital de Viseu, com efeitos a 15 de março de 2025.
+Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do EPD, o Conselho Diretivo por Deliberação IMT-CD/2025/540, de 2 de abril de 2025, renova a comissão de serviço do licenciado [nome] no cargo de Delegado Distrital de Viseu, com efeitos a 15 de março de 2025.
 
 8 de abril de 2025. - O Conselho Diretivo: João Jesus Caetano, presidente - Maria da Luz Rodrigues António, vogal - Pedro Miguel Guerreiro da Silva, vogal.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração de rectificação n.º 1273/2011
 
 Para os devidos efeitos torna-se público que no aviso n.º 13596/2011, publicado no Diário da República, 2.ª série, n.º 125, de 1 de Julho de 2011, no n.º 14 (referência B), onde se lê «Prova de Conhecimentos teórica oral com a duração máxima de 30 minutos» deve ler-se «Prova de conhecimentos teórica escrita com a duração máxima de 90 minutos».
 
-28 de Julho de 2011. - O Vereador, em regime de permanência (despacho de delegação de competências n.º 679/2011 P, de 11 de Fevereiro), Ricardo Cardoso.
+28 de Julho de 2011. - O Vereador, em regime de permanência (despacho de delegação de competências n.º 679/2011 P, de 11 de Fevereiro), [nome].
 
 305002319

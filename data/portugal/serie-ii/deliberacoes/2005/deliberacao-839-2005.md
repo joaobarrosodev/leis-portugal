@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Deliberação n.º 839/2005. - Considerando que a sociedade CIOFAR - Comércio de Especialidades Farmacêuticas, Lda., com sede social na Avenida do 1.º de Maio, 14, rés-do-chão, 6000 Castelo Branco, requereu, em 27 de Dezembro de 1984, a obtenção de alvará para instalar um armazém de medicamentos especializados, ao abrigo dos artigos 99.º e 100.º do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, para instalações sitas na Rua de Cruz de Montalvão, 6000 Castelo Branco.
 
-Considerando que, por despacho superior de 22 de Outubro de 1985, a sociedade CIOFAR - Comércio de Especialidades Farmacêuticas, Lda., foi autorizada a instalar o armazém de medicamentos especializados na Rua de Cruz de Montalvão, 6000 Castelo Branco;
+Considerando que, por despacho superior de 22 de Outubro de 1985, a sociedade CIOFAR - Comércio de Especialidades Farmacêuticas, Lda., foi autorizada a instalar o armazém de medicamentos especializados na Rua [morada] Castelo Branco;
 
 Considerando que a sociedade CIOFAR - Comércio de Especialidades Farmacêuticas, Lda., não deu cumprimento ao disposto no artigo 16.º do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, para obtenção da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano;
 

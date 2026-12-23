@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais ADMAER:
 
 Tenente-coronel:
 
-MAJ ADMAER 079247-A, João Carlos Marques Serrão Guedes Jorge, IAEFA.
+MAJ ADMAER [número], [nome], IAEFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ADMAER 032209-B, Gil Manuel Araújo Barbeitos de Sousa, verificada em 1 de Abril de 2005.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ADMAER [número], [nome], verificada em 1 de Abril de 2005.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Abril de 2005.
 

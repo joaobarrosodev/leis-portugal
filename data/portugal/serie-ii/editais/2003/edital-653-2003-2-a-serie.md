@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,19 +192,19 @@ g) Nota biográfica.
 
 12 - O júri do presente concurso terá a seguinte constituição:
 
-Presidente - Jorge Manuel Gonçalves Rodrigues, professor-coordenador da Escola Superior de Enfermagem de Viseu.
+Presidente - [nome], professor-coordenador da Escola Superior de Enfermagem de Viseu.
 
 Vogais efectivos:
 
-Lídia do Rosário Cabral, professora-coordenadora da Escola Superior de Enfermagem de Viseu.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Viseu.
 
-Aida Maria de Oliveira Cruz Mendes, professora-coordenadora da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca, de Coimbra.
+[nome], professora-coordenadora da Escola Superior de Enfermagem do Dr. [nome], de Coimbra.
 
 Vogais suplentes:
 
-Manuel Alves Rodrigues, professor-coordenador da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca, de Coimbra.
+[nome], professor-coordenador da Escola Superior de Enfermagem do Dr. [nome], de Coimbra.
 
-Maria do Carmo Cabral Garcia de Andrade, professora-adjunta da Escola Superior de Enfermagem de Viseu.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viseu.
 
 O presidente do júri será substituído nas suas faltas e impedimentos pela 1.ª vogal efectiva.
 

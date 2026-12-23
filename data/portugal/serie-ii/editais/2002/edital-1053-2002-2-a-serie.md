@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Edital n.º 1053/2002 (2.ª série)
 
-Edital n.º 1053/2002 (2.ª série). - Por despacho do presidente da Escola de Engenharia da Universidade do Minho de 29 de Agosto de 2002, proferido por delegação de competência conferida pelo despacho RT-31/02, de 22 de Julho, publicado no Diário da República, 2.ª série, n.º 195, de 24 de Agosto de 2002, são designados, nos termos do artigo 9.º do [Decreto-Lei n.º 283/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-1983-452538), de 21 de Junho, para fazerem parte do júri para apreciação do pedido de equivalência ao grau de mestre requerido pela licenciada Anastasia Mostaschou os seguintes professores:
+Edital n.º 1053/2002 (2.ª série). - Por despacho do presidente da Escola de Engenharia da Universidade do Minho de 29 de Agosto de 2002, proferido por delegação de competência conferida pelo despacho RT-31/02, de 22 de Julho, publicado no Diário da República, 2.ª série, n.º 195, de 24 de Agosto de 2002, são designados, nos termos do artigo 9.º do [Decreto-Lei n.º 283/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-1983-452538), de 21 de Junho, para fazerem parte do júri para apreciação do pedido de equivalência ao grau de mestre requerido pela licenciada [nome] os seguintes professores:
 
-Presidente - Doutor Mário Duarte de Araújo, professor catedrático do Departamento de Engenharia Têxtil da Escola de Engenharia da Universidade do Minho.
+Presidente - Doutor [nome], professor catedrático do Departamento de Engenharia Têxtil da Escola de Engenharia da Universidade do Minho.
 
 Vogais:
 
-Doutor Mário Lino Barata Raposo, professor catedrático do Departamento de Gestão e Economia da Universidade da Beira Interior.
+Doutor [nome], professor catedrático do Departamento de Gestão e Economia da Universidade da Beira Interior.
 
-Doutor Luís Manuel Meneses Guimarães de Almeida, professor catedrático do Departamento de Engenharia Têxtil da Escola de Engenharia da Universidade do Minho.
+Doutor [nome], professor catedrático do Departamento de Engenharia Têxtil da Escola de Engenharia da Universidade do Minho.
 
 29 de Agosto de 2002. - O Presidente, António Sérgio Pouzada.

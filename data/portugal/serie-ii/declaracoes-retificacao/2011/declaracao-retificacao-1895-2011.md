@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1895/2011
 
-No Diário da República, 2.ª série, n.º 224, de 22 de Novembro de 2011, a p. 46 176, foi publicado o aviso n.º 22929/2011 sobre a conclusão do período experimental do contrato realizado com Maria dos Anjos Bentes Matado, o qual passamos a rectificar.
+No Diário da República, 2.ª série, n.º 224, de 22 de Novembro de 2011, a p. 46 176, foi publicado o aviso n.º 22929/2011 sobre a conclusão do período experimental do contrato realizado com [nome], o qual passamos a rectificar.
 
 Onde se lê «CTTI celebrado em 05-07-2010, conforme publicado no DR n.º 203 de 19-10-2010.» deve ler-se «CTTI celebrado em 15 de Dezembro de 2010, conforme publicado no Diário da República, 2.ª série, n.º 27, de 8 de Fevereiro de 2011.».
 

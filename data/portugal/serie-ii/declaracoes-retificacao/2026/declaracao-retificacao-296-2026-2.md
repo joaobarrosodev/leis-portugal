@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,11 +132,11 @@ deve ler-se:
 
 No capítulo «XII. Constituição do júri», onde se lê:
 
-«Doutora Marta Maria Anjos Galego de Mendonça, Professora Associada do Departamento de Filosofia da Faculdade de Ciências Sociais e Humanas/NOVA School of Science and Technology da Universidade Nova de Lisboa;»
+«Doutora [nome], Professora Associada do Departamento de Filosofia da Faculdade de Ciências Sociais e Humanas/NOVA School of Science and Technology da Universidade Nova de Lisboa;»
 
 deve ler-se:
 
-«Doutora Marta Maria Anjos Galego de Mendonça, Professora Associada do Departamento de Filosofia da Faculdade de Ciências Sociais e Humanas/NOVA School of Social Sciences and Humanities da Universidade Nova de Lisboa;»
+«Doutora [nome], Professora Associada do Departamento de Filosofia da Faculdade de Ciências Sociais e Humanas/NOVA School of Social Sciences and Humanities da Universidade Nova de Lisboa;»
 
 Publique-se no Diário da República.
 

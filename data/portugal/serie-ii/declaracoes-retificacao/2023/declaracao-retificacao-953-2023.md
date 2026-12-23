@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Despacho n.º 11930/2023](https://diariodarepublica.pt/dr/detalhe/despacho/11930-2023-224683723) no Diário da República, 2.ª série, n.º 227, de 23 de novembro de 2023, a p. 189, retifica-se que onde se lê:
 
-«Autorizada a contratação, precedendo concurso documental, da Doutora Maria Margarida Sousa Gonçalves Rei, mediante a celebração de contrato de trabalho em funções públicas por tempo indeterminado, em período experimental, por três anos, para o mapa de pessoal da Faculdade de Medicina da Universidade de Lisboa, na Categoria de Investigador Auxiliar, escalão 01, índice 195, da tabela aplicável à carreira de investigação científica, em regime de tempo integral.»
+«Autorizada a contratação, precedendo concurso documental, da Doutora [nome], mediante a celebração de contrato de trabalho em funções públicas por tempo indeterminado, em período experimental, por três anos, para o mapa de pessoal da Faculdade de Medicina da Universidade de Lisboa, na Categoria de Investigador Auxiliar, escalão 01, índice 195, da tabela aplicável à carreira de investigação científica, em regime de tempo integral.»
 
 deve ler-se:
 
-«Autorizada a contratação, precedendo concurso documental, da Doutora Maria Margarida Sousa Gonçalves Rei, mediante a celebração de contrato de trabalho em funções públicas por tempo indeterminado, em período experimental, por três anos, para o mapa de pessoal da Faculdade de Medicina da Universidade de Lisboa, na categoria de investigador auxiliar, escalão 1, índice 195, da tabela aplicável à carreira de investigação científica, em regime de exclusividade.»
+«Autorizada a contratação, precedendo concurso documental, da Doutora [nome], mediante a celebração de contrato de trabalho em funções públicas por tempo indeterminado, em período experimental, por três anos, para o mapa de pessoal da Faculdade de Medicina da Universidade de Lisboa, na categoria de investigador auxiliar, escalão 1, índice 195, da tabela aplicável à carreira de investigação científica, em regime de exclusividade.»
 
 5 de dezembro de 2023. - O Diretor, Prof. Doutor João Eurico Cabral da Fonseca.
 

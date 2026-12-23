@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Declaração n.º 3/2000 (2.ª série) - AP. - Por deliberação do conselho de administração deste Hospital de 10 de Fevereiro de 2000:
 
-Autorizada a prorrogação de horário acrescido de 42 horas semanais, à enfermeira, Maria Belém Oliveira Gonçalves Coimbra, por mais um ano, a partir de 1 de Fevereiro de 2000.
+Autorizada a prorrogação de horário acrescido de 42 horas semanais, à enfermeira, [nome], por mais um ano, a partir de 1 de Fevereiro de 2000.
 
 Autorizada a atribuição de regime de horário acrescido de 42 horas semanais, às enfermeiras abaixo mencionadas, por um ano, com início a 15 de Fevereiro de 2000:
 
-Ana Luísa Penicheiro de Jesus Correia.
+[nome].
 
-Maria de Fátima de Loureiro Ribeiro Marques.
+[nome].
 
-Maria Helena da Encarnação Moreira.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

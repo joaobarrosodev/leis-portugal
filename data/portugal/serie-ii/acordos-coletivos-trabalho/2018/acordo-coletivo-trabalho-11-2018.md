@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -414,17 +416,17 @@ Pela Freguesia de Santiago do Escoural:
 
 O Presidente da Junta de Freguesia de Santiago do Escoural, Duarte Manuel Vicente da Luz.
 
-A Secretária da Junta de Freguesia de Santiago do Escoural, Maria Joana Peniche Gingão.
+A Secretária da Junta de Freguesia de Santiago do Escoural, [nome].
 
-O Tesoureiro da Junta de Freguesia de Santiago do Escoural, António Olímpio Sobral Contador.
+O Tesoureiro da Junta de Freguesia de Santiago do Escoural, [nome].
 
 Pela associação sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Vitor Manuel Carrasco, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-Carlos Alexandre Charneca Leal, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 23 de outubro de 2017, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 149/2017, a fls. 67 do Livro n.º 2.
 

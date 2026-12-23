@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 # Deliberação n.º 931/2012
 
-Torna-se público que, na sequência da publicação da nova Lei Orgânica da Casa Pia de Lisboa, IP, e de se aguardar ainda a aprovação dos estatutos da CPL, que regularão a sua estrutura orgânica e funcionamento dos órgãos, por deliberação do Conselho Diretivo da Casa Pia de Lisboa, IP, de 3 de abril de 2012, foi determinada a anulação do procedimento concursal para provimento do cargo de direção intermédia de 1.º grau, para a direção do CED de Santa Catarina, publicitado pela deliberação n.º 1092/2011, publicada na 2.ª série do Diário da República de 2 de maio de 2011, retificada pela declaração de retificação n.º 904/2011, da 2.ª série do DR de 25 de maio de 2011.
+Torna-se público que, na sequência da publicação da nova Lei Orgânica da Casa Pia de Lisboa, IP, e de se aguardar ainda a aprovação dos estatutos da CPL, que regularão a sua estrutura orgânica e funcionamento dos órgãos, por deliberação do Conselho Diretivo da Casa Pia de Lisboa, IP, de 3 de abril de 2012, foi determinada a anulação do procedimento concursal para provimento do cargo de direção intermédia de 1.º grau, para a direção do [nome], publicitado pela deliberação n.º 1092/2011, publicada na 2.ª série do Diário da República de 2 de maio de 2011, retificada pela declaração de retificação n.º 904/2011, da 2.ª série do DR de 25 de maio de 2011.
 
 18 de junho de 2012. - O Diretor dos Serviços Partilhados, Álvaro Eduardo da Costa Amaral.
 

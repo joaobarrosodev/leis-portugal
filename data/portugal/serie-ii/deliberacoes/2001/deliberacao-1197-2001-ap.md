@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Deliberação n.º 1197/2001 - AP. - Por deliberação do conselho de administra
 
 Deliberado nomear nas funções de director de Serviço, os seguintes médicos:
 
-Dr. António José Peixoto Meireles, director do Serviço de Ortopedia, com efeitos a 20 de Abril de 2001.
+Dr. [nome], director do Serviço de Ortopedia, com efeitos a 20 de Abril de 2001.
 
-Dr.ª Maria Alcina Coelho Saraiva, directora do Serviço de Pneumologia, com efeitos a 20 de Abril de 2001.
+Dr.ª [nome], directora do Serviço de Pneumologia, com efeitos a 20 de Abril de 2001.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

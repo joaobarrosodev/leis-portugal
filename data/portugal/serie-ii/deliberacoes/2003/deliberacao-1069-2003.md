@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -406,7 +408,7 @@ Temas Actuais em Física ... Semestral ... 4 ... 6 ... Física.
 
 Optativas da Química
 
-Cinética Química e Mecanismos Reaccionais ... Semestral ... 4 ... 6 ... Química.
+[nome] ... Semestral ... 4 ... 6 ... Química.
 
 Colóides e Superfícies ... Semestral ... 4 ... 6 ... Química.
 
@@ -452,7 +454,7 @@ Relatividade e Cosmologia ... Semestral ... 4 ... 6 ... Física.
 
 Optativas da Química
 
-Cinética Química e Mecanismos Reaccionais ... Semestral ... 4 ... 6 ... Química.
+[nome] ... Semestral ... 4 ... 6 ... Química.
 
 Colóides e Superfícies ... Semestral ... 4 ... 6 ... Química.
 
@@ -474,7 +476,7 @@ Arqueologia Industrial ... Semestral ... 3 ... 5 ... Arqueologia.
 
 Astrofísica ... Semestral ... 4 ... 6 ... Física.
 
-Cinética Química e Mecanismos Reaccionais ... Semestral ... 4 ... 6 ... Química.
+[nome] ... Semestral ... 4 ... 6 ... Química.
 
 Colóides e Superfícies ... Semestral ... 4 ... 6 ... Química.
 
@@ -546,7 +548,7 @@ Relatividade e Cosmologia ... Semestral ... 4 ... 6 ... Física.
 
 Optativas da Química
 
-Cinética Química e Mecanismos Reaccionais ... Semestral ... 4 ... 6 ... Química.
+[nome] ... Semestral ... 4 ... 6 ... Química.
 
 Colóides e Superfícies ... Semestral ... 4 ... 6 ... Química.
 
@@ -564,7 +566,7 @@ Optativas interdisciplinares
 
 Astrofísica ... Semestral ... 4 ... 6 ... Física.
 
-Cinética Química e Mecanismos Reaccionais ... Semestral ... 4 ... 6 ... Química.
+[nome] ... Semestral ... 4 ... 6 ... Química.
 
 Colóides e Superfícies ... Semestral ... 4 ... 6 ... Química.
 

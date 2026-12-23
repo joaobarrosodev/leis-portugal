@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 56/2000 - AP. - Por deliberações dos conselhos de administração das Regiões de Saúde do Alentejo e de Lisboa e Vale do Tejo, respectivamente, de 15 e 14 de Outubro de 1999:
 
-Maria Gabriela Pereira Baptista, enfermeira graduada - transferida, por urgente conveniência de serviço do quadro de pessoal da Administração Regional de Saúde do Alentejo, para o quadro de pessoal deste Centro, com efeitos a 18 de Outubro de 1999. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada - transferida, por urgente conveniência de serviço do quadro de pessoal da Administração Regional de Saúde do Alentejo, para o quadro de pessoal deste Centro, com efeitos a 18 de Outubro de 1999. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 29 de Novembro de 1999. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

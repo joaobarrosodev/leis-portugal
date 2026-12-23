@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,27 +92,27 @@ Por ter sido publicado com inexatidão o [Despacho n.º 2502/2024](https://diari
 
 1.º Onde se lê:
 
-"Doutora Alcinda Maria Do Sarmento Costa Reis, Professora Adjunta da Escola Superior de Saúde do Instituto Politécnico de Santarém"
+"Doutora [nome], Professora Adjunta da Escola Superior de Saúde do Instituto Politécnico de Santarém"
 
 deve ler-se:
 
-"Doutora Alcinda Maria Do Sarmento Sacramento Costa Reis, Professora Adjunta da Escola Superior de Saúde do Instituto Politécnico de Santarém";
+"Doutora [nome], Professora Adjunta da Escola Superior de Saúde do Instituto Politécnico de Santarém";
 
 2.º Onde se lê:
 
-"Doutora Cláudia Margarida Balula Chaves, Professora Coordenadora da Escola Superior de Saúde de Viseu, substituindo o Sr. Presidente em caso de ausência e impedimentos"
+"Doutora [nome], Professora Coordenadora da Escola Superior de Saúde de Viseu, substituindo o Sr. Presidente em caso de ausência e impedimentos"
 
 deve ler-se:
 
-"Doutora Cláudia Margarida Correia Balula Chaves, Professora Coordenadora da Escola Superior de Saúde de Viseu, substituindo o Sr. Presidente em caso de ausência e impedimentos"; e
+"Doutora [nome], Professora Coordenadora da Escola Superior de Saúde de Viseu, substituindo o Sr. Presidente em caso de ausência e impedimentos"; e
 
 3.º Onde se lê:
 
-"Doutora Elizabete Maria das Neves Borges, Professora Coordenadora da Escola Superior de Enfermagem do Porto"
+"Doutora [nome], Professora Coordenadora da Escola Superior de Enfermagem do Porto"
 
 deve ler-se:
 
-"Doutora Elisabete Maria das Neves Borges, Professora Coordenadora da Escola Superior de Enfermagem do Porto".
+"Doutora [nome], Professora Coordenadora da Escola Superior de Enfermagem do Porto".
 
 11 de março de 2024. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

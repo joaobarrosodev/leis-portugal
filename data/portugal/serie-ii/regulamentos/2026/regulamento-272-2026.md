@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1074832527:por
 title: Regulamento n.º 272/2026
 short_title: null
-summary: Regulamento de Utilização e Funcionamento do Pavilhão Desportivo de Lamelas.
+summary: Regulamento de Utilização e Funcionamento do Pavilhão Desportivo [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,11 +127,11 @@ validation:
 
 # Regulamento n.º 272/2026
 
-Regulamento de Utilização e Funcionamento do Pavilhão Desportivo de Lamelas
+Regulamento de Utilização e Funcionamento do Pavilhão Desportivo [nome]
 
 Pedro Maciel Neto Oliveira, Presidente da Junta de Freguesia da União das Freguesias de Lamelas e Guimarei, faz público, nos termos e para os efeitos do disposto nos artigos 98.º, 100.º , 101.º e 139.º do Código do Procedimento Administrativo (CPA), que:
 
-1 - Nos termos do disposto no artigo 112.º, n.º 7, e no artigo 241.º da Constituição da República Portuguesa, e ao abrigo do artigo 16.º, alínea h), do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, torna-se público que a Assembleia de Freguesia da União das Freguesias de Lamelas e Guimarei, em sessão extraordinária realizada em 27/02/2026, aprovou, sob proposta da Junta de Freguesia, o Regulamento de Utilização e Funcionamento do Pavilhão Desportivo de Lamelas.
+1 - Nos termos do disposto no artigo 112.º, n.º 7, e no artigo 241.º da Constituição da República Portuguesa, e ao abrigo do artigo 16.º, alínea h), do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, torna-se público que a Assembleia de Freguesia da União das Freguesias de Lamelas e Guimarei, em sessão extraordinária realizada em 27/02/2026, aprovou, sob proposta da Junta de Freguesia, o Regulamento de Utilização e Funcionamento do Pavilhão Desportivo [nome].
 
 2 - O Regulamento foi precedido de:
 
@@ -151,9 +153,9 @@ c) Divulgação em órgão de comunicação social local.
 
 4 - Findo o prazo legal, não foram apresentadas sugestões, observações ou reclamações, conforme informação do responsável pela direção do procedimento, elaborada nos termos do artigo 101.º, n.º 5, do CPA.
 
-5 - Concluído o procedimento regulamentar e verificada a conformidade formal e material do texto, foi aprovado o Regulamento de Utilização e Funcionamento do Pavilhão Desportivo de Lamelas, que se publica em anexo e que entra em vigor no dia seguinte ao da sua publicação, de acordo com o disposto no artigo 139.º do Código do Procedimento Administrativo e no artigo 56.º do Regime Jurídico das Autarquias Locais.
+5 - Concluído o procedimento regulamentar e verificada a conformidade formal e material do texto, foi aprovado o Regulamento de Utilização e Funcionamento do Pavilhão Desportivo [nome], que se publica em anexo e que entra em vigor no dia seguinte ao da sua publicação, de acordo com o disposto no artigo 139.º do Código do Procedimento Administrativo e no artigo 56.º do Regime Jurídico das Autarquias Locais.
 
-6 - Com a entrada em vigor do novo Regulamento, consideram-se revogadas todas as normas, deliberações, instruções, protocolos ou autorizações anteriores que contrariem ou disciplinem de forma diferente a utilização e funcionamento do Pavilhão Desportivo de Lamelas.
+6 - Com a entrada em vigor do novo Regulamento, consideram-se revogadas todas as normas, deliberações, instruções, protocolos ou autorizações anteriores que contrariem ou disciplinem de forma diferente a utilização e funcionamento do Pavilhão Desportivo [nome].
 
 Para constar e surtir efeitos legais, se publica o presente Edital e o Regulamento anexo, que será disponibilizado na sede da Junta de Freguesia e no sítio institucional da União das Freguesias de Lamelas e Guimarei.
 
@@ -167,15 +169,15 @@ Em Portugal, o direito de todos à cultura física e ao desporto encontra consag
 
 No âmbito das autarquias locais, o Regime Jurídico das Autarquias Locais ([Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro) inclui expressamente, entre as atribuições das freguesias, a promoção de iniciativas de natureza desportiva e recreativa, reconhecendo o papel de proximidade destas entidades na dinamização comunitária e no apoio à prática desportiva das populações. A União das Freguesias de Lamelas e Guimarei tem assumido este compromisso com sentido de responsabilidade e continuidade, promovendo condições para que a sua comunidade disponha de espaços adequados ao desenvolvimento regular de atividades físicas, sejam estas de natureza informal, escolar ou associativa.
 
-O Pavilhão Desportivo de Lamelas constitui, neste contexto, um equipamento estruturante ao serviço da população, dos clubes e associações, das escolas e dos praticantes individuais, pelo que a sua correta utilização exige um enquadramento regulamentar claro, objetivo e coerente com os princípios da legalidade, igualdade, proporcionalidade, imparcialidade e prossecução do interesse público. A experiência acumulada demonstra que o uso adequado de infraestruturas desportivas públicas depende de regras transparentes que definam os critérios de cedência, a ordem de prioridades, os deveres dos utilizadores, as normas de segurança, as condições de funcionamento e o regime tarifário. Sem este quadro, tornam-se mais frequentes os conflitos de agendamento, a utilização indevida dos espaços, a degradação acelerada das instalações e a impossibilidade de assegurar padrões mínimos de segurança e conservação.
+O Pavilhão Desportivo [nome] constitui, neste contexto, um equipamento estruturante ao serviço da população, dos clubes e associações, das escolas e dos praticantes individuais, pelo que a sua correta utilização exige um enquadramento regulamentar claro, objetivo e coerente com os princípios da legalidade, igualdade, proporcionalidade, imparcialidade e prossecução do interesse público. A experiência acumulada demonstra que o uso adequado de infraestruturas desportivas públicas depende de regras transparentes que definam os critérios de cedência, a ordem de prioridades, os deveres dos utilizadores, as normas de segurança, as condições de funcionamento e o regime tarifário. Sem este quadro, tornam-se mais frequentes os conflitos de agendamento, a utilização indevida dos espaços, a degradação acelerada das instalações e a impossibilidade de assegurar padrões mínimos de segurança e conservação.
 
-A legislação setorial, nomeadamente o Regime Jurídico das Instalações Desportivas de Uso Público ([Decreto-Lei n.º 141/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2009-494551), de 16 de junho) e o Regime Jurídico da Responsabilidade Técnica pela Direção e Orientação de Atividades Físicas e Desportivas ([Lei n.º 39/2012](https://diariodarepublica.pt/dr/detalhe/lei/39-2012-174777), de 28 de agosto), impõe ainda a existência de regulamentos próprios que assegurem condições adequadas de funcionamento, supervisão técnica, higiene e segurança. A aprovação de um regulamento específico para o Pavilhão Desportivo de Lamelas constitui, por isso, não apenas uma exigência legal, mas igualmente uma necessidade administrativa para garantir o bom uso do equipamento, a equidade no acesso e a sustentabilidade da gestão.
+A legislação setorial, nomeadamente o Regime Jurídico das Instalações Desportivas de Uso Público ([Decreto-Lei n.º 141/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2009-494551), de 16 de junho) e o Regime Jurídico da Responsabilidade Técnica pela Direção e Orientação de Atividades Físicas e Desportivas ([Lei n.º 39/2012](https://diariodarepublica.pt/dr/detalhe/lei/39-2012-174777), de 28 de agosto), impõe ainda a existência de regulamentos próprios que assegurem condições adequadas de funcionamento, supervisão técnica, higiene e segurança. A aprovação de um regulamento específico para o Pavilhão Desportivo [nome] constitui, por isso, não apenas uma exigência legal, mas igualmente uma necessidade administrativa para garantir o bom uso do equipamento, a equidade no acesso e a sustentabilidade da gestão.
 
 A utilização corrente do pavilhão implica custos permanentes e significativos para a União das Freguesias de Lamelas e Guimarei, nomeadamente consumos energéticos, abastecimento de água, limpeza diária e extraordinária, manutenção preventiva e corretiva, substituição de equipamentos, seguros obrigatórios e afetação de recursos humanos. Por conseguinte, a definição de um regime tarifário equilibrado e socialmente justo, com isenções para entidades locais e valores adequados para utilizações externas ou de maior intensidade, visa assegurar uma recuperação parcial dos custos operacionais, sem comprometer o direito ao desporto nem a acessibilidade económica dos utilizadores. Tal opção visa assegurar a sustentabilidade económica do equipamento, contribuindo para a recuperação parcial dos custos operacionais, sem comprometer o acesso da comunidade à prática desportiva. Este Regulamento respeita, assim, o princípio do equilíbrio económico e financeiro das autarquias, previsto no artigo 26.º da Lei das Finanças Locais, e permite uma gestão eficiente dos recursos públicos. Portanto, a ponderação prevista no artigo 99.º do Código do Procedimento Administrativo demonstra que os benefícios sociais, culturais, sanitários e comunitários associados à dinamização desportiva superam claramente os custos inerentes ao funcionamento da instalação, justificando plenamente a aprovação da medida regulamentar.
 
-Nestes termos, a Junta de Freguesia da União das Freguesias de Lamelas e Guimarei, em reunião ordinária de 19 de novembro de 2025 deliberou desencadear o procedimento regulamentar conducente à elaboração e aprovação do presente Regulamento de Utilização e Funcionamento do Pavilhão Desportivo de Lamelas. O início do procedimento foi publicitado na página institucional da Junta de Freguesia, através de edital, em cumprimento do artigo 98.º do Código do Procedimento Administrativo. Decorrido o prazo legal para constituição de interessados, não foram apresentadas contribuições.
+Nestes termos, a Junta de Freguesia da União das Freguesias de Lamelas e Guimarei, em reunião ordinária de 19 de novembro de 2025 deliberou desencadear o procedimento regulamentar conducente à elaboração e aprovação do presente Regulamento de Utilização e Funcionamento do Pavilhão Desportivo [nome]. O início do procedimento foi publicitado na página institucional da Junta de Freguesia, através de edital, em cumprimento do artigo 98.º do Código do Procedimento Administrativo. Decorrido o prazo legal para constituição de interessados, não foram apresentadas contribuições.
 
-Assim, ao abrigo dos artigos 112.º, n.º 7, e 241.º da Constituição da República Portuguesa, dos artigos 7.º, alínea f), 9.º, alínea f), e 16.º, alínea h), todos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, da [Lei n.º 5/2007](https://diariodarepublica.pt/dr/detalhe/lei/5-2007-522787), de 16 de janeiro, e dos artigos 98.º a 101.º do Código do Procedimento Administrativo, a União das Freguesias de Lamelas e Guimarei elabora e aprova o presente Regulamento de Utilização e Funcionamento do Pavilhão Desportivo de Lamelas, que estabelece o regime aplicável ao acesso, gestão, cedência, funcionamento e utilização do equipamento, assegurando a sua preservação, segurança, sustentabilidade e disponibilidade ao serviço da comunidade.
+Assim, ao abrigo dos artigos 112.º, n.º 7, e 241.º da Constituição da República Portuguesa, dos artigos 7.º, alínea f), 9.º, alínea f), e 16.º, alínea h), todos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, da [Lei n.º 5/2007](https://diariodarepublica.pt/dr/detalhe/lei/5-2007-522787), de 16 de janeiro, e dos artigos 98.º a 101.º do Código do Procedimento Administrativo, a União das Freguesias de Lamelas e Guimarei elabora e aprova o presente Regulamento de Utilização e Funcionamento do Pavilhão Desportivo [nome], que estabelece o regime aplicável ao acesso, gestão, cedência, funcionamento e utilização do equipamento, assegurando a sua preservação, segurança, sustentabilidade e disponibilidade ao serviço da comunidade.
 
 Este Regulamento foi aprovado pela Assembleia de Freguesia, em sessão extraordinária de 27/02/2026 sob proposta da Junta de Freguesia, aprovada em reunião de 6 de fevereiro de 2026 após submissão a consulta pública pelo prazo de 30 dias, nos termos dos artigos 100.º e 101.º do Código do Procedimento Administrativo, mediante publicação nos órgãos de comunicação social, no sítio institucional da Junta de Freguesia e por afixação nos locais de estilo. Não tendo sido apresentadas sugestões ou contributos, procede-se à sua publicação integral, nos termos e para os efeitos do artigo 139.º do Código do Procedimento Administrativo.
 
@@ -183,11 +185,11 @@ Este Regulamento foi aprovado pela Assembleia de Freguesia, em sessão extraordi
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento estabelece o regime de funcionamento, gestão, acesso, cedência e utilização do Pavilhão Desportivo de Lamelas, definindo os direitos e deveres dos utilizadores, as competências da entidade gestora e as condições de segurança, conservação e exploração do equipamento, o qual é propriedade e se encontra sob administração da Junta de Freguesia da União das Freguesias de Lamelas e Guimarei.
+O presente Regulamento estabelece o regime de funcionamento, gestão, acesso, cedência e utilização do Pavilhão Desportivo [nome], definindo os direitos e deveres dos utilizadores, as competências da entidade gestora e as condições de segurança, conservação e exploração do equipamento, o qual é propriedade e se encontra sob administração da Junta de Freguesia da União das Freguesias de Lamelas e Guimarei.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
-1 - O presente Regulamento aplica-se a todas as atividades desenvolvidas no Pavilhão Desportivo de Lamelas, abrangendo a nave desportiva, balneários, sanitários, zonas técnicas, áreas de apoio, zonas de circulação bancadas, arrecadações, zonas exteriores diretamente afetas ao equipamento e quaisquer espaços complementares necessários ao seu funcionamento.
+1 - O presente Regulamento aplica-se a todas as atividades desenvolvidas no Pavilhão Desportivo [nome], abrangendo a nave desportiva, balneários, sanitários, zonas técnicas, áreas de apoio, zonas de circulação bancadas, arrecadações, zonas exteriores diretamente afetas ao equipamento e quaisquer espaços complementares necessários ao seu funcionamento.
 
 2 - Estão sujeitos ao presente Regulamento todos os utilizadores, individuais ou coletivos, designadamente clubes e associações, escolas, entidades públicas ou privadas, grupos informais e praticantes individuais, bem como quaisquer promotores de eventos, técnicos, árbitros, dirigentes, colaboradores, visitantes ou público autorizado que, a qualquer título, acedam ao equipamento.
 
@@ -197,7 +199,7 @@ O presente Regulamento estabelece o regime de funcionamento, gestão, acesso, ce
 
 ###### Artigo 3.º — Finalidades
 
-O Pavilhão Desportivo de Lamelas destina-se a prosseguir as seguintes finalidades:
+O Pavilhão Desportivo [nome] destina-se a prosseguir as seguintes finalidades:
 
 a) Promover a prática regular, segura e acessível de atividades físicas e desportivas, em contexto formal ou informal;
 
@@ -217,7 +219,7 @@ h) Incentivar estilos de vida ativos e saudáveis, contribuindo para a coesão s
 
 ###### Artigo 4.º — Instalações
 
-1 - Integram o Pavilhão Desportivo de Lamelas todas as infraestruturas, áreas e equipamentos afetos à prática desportiva e às atividades complementares, em especial:
+1 - Integram o Pavilhão Desportivo [nome] todas as infraestruturas, áreas e equipamentos afetos à prática desportiva e às atividades complementares, em especial:
 
 a) A nave ou recinto principal destinado à prática de modalidades desportivas, treino e competição;
 
@@ -239,7 +241,7 @@ h) Todas as demais estruturas, equipamentos fixos e móveis, sistemas técnicos 
 
 ###### Artigo 5.º — Propriedade e gestão
 
-1 - O Pavilhão Desportivo de Lamelas é propriedade da Junta de Freguesia da União das Freguesias de Lamelas e Guimarei, competindo-lhe a sua administração, gestão patrimonial e tutela de interesse público.
+1 - O Pavilhão Desportivo [nome] é propriedade da Junta de Freguesia da União das Freguesias de Lamelas e Guimarei, competindo-lhe a sua administração, gestão patrimonial e tutela de interesse público.
 
 2 - A gestão, administração, vigilância, manutenção, conservação e exploração do equipamento competem à Junta de Freguesia, podendo estas funções ser exercidas diretamente, através de trabalhadores afetos ao serviço, ou por entidades, colaboradores ou prestadores de serviços especialmente designados para o efeito.
 
@@ -253,7 +255,7 @@ h) Todas as demais estruturas, equipamentos fixos e móveis, sistemas técnicos 
 
 ###### Artigo 6.º — Competências da entidade gestora
 
-Compete à Junta de Freguesia da União das Freguesias de Lamelas e Guimarei, enquanto entidade gestora do Pavilhão Desportivo de Lamelas:
+Compete à Junta de Freguesia da União das Freguesias de Lamelas e Guimarei, enquanto entidade gestora do Pavilhão Desportivo [nome]:
 
 a) Definir e aprovar os horários de funcionamento, incluindo períodos especiais, interrupções e encerramentos temporários;
 
@@ -273,7 +275,7 @@ h) Adotar medidas preventivas e corretivas adequadas para garantir a preservaç�
 
 ###### Artigo 7.º — Princípios de utilização
 
-A utilização do Pavilhão Desportivo de Lamelas rege-se pelos seguintes princípios:
+A utilização do Pavilhão Desportivo [nome] rege-se pelos seguintes princípios:
 
 a) Legalidade e prossecução do interesse público, assegurando que todas as atividades desenvolvidas no recinto obedecem ao ordenamento jurídico vigente e se orientam para a satisfação das necessidades coletivas;
 
@@ -289,7 +291,7 @@ f) Promoção da prática desportiva e da atividade física, reforçando o papel
 
 ###### Artigo 8.º — Ética e Conduta Desportiva
 
-1 - O comportamento de todos os utilizadores, praticantes, dirigentes, treinadores, árbitros, colaboradores, visitantes e espetadores no Pavilhão Desportivo de Lamelas deve pautar-se, em permanência, por princípios de respeito mútuo, urbanidade, fair play, integridade, desportivismo e boa educação, promovendo-se um ambiente seguro, inclusivo e digno da prática desportiva.
+1 - O comportamento de todos os utilizadores, praticantes, dirigentes, treinadores, árbitros, colaboradores, visitantes e espetadores no Pavilhão Desportivo [nome] deve pautar-se, em permanência, por princípios de respeito mútuo, urbanidade, fair play, integridade, desportivismo e boa educação, promovendo-se um ambiente seguro, inclusivo e digno da prática desportiva.
 
 2 - São estritamente proibidos atos de violência física ou verbal, insultos, ameaças, provocações, comportamentos abusivos ou qualquer forma de assédio, bem como atitudes discriminatórias de natureza racial, étnica, religiosa, linguística, política, sexual, de género ou outra, estando igualmente proibidas todas as condutas qualificadas como racistas, xenófobas ou intolerantes nos termos da [Lei n.º 39/2009](https://diariodarepublica.pt/dr/detalhe/lei/39-2009-493201), de 30 de julho, alterada e republicada pela [Lei n.º 40/2023](https://diariodarepublica.pt/dr/detalhe/lei/40-2023-217571940) (RJSED).
 
@@ -299,7 +301,7 @@ f) Promoção da prática desportiva e da atividade física, reforçando o papel
 
 ###### Artigo 9.º — Painel informativo e publicitação
 
-1 - No átrio de entrada do Pavilhão Desportivo de Lamelas deve estar afixado, em local visível e de fácil leitura, um painel informativo contendo obrigatoriamente:
+1 - No átrio de entrada do Pavilhão Desportivo [nome] deve estar afixado, em local visível e de fácil leitura, um painel informativo contendo obrigatoriamente:
 
 a) A versão integral e atualizada do presente Regulamento;
 
@@ -321,7 +323,7 @@ e) Os contactos da entidade gestora e demais informações relevantes para os ut
 
 ###### Artigo 10.º — Horário de funcionamento
 
-1 - O horário de funcionamento do Pavilhão Desportivo de Lamelas é fixado pela Junta de Freguesia da União das Freguesias de Lamelas e Guimarei, sendo publicitado no local e no sítio institucional da Freguesia.
+1 - O horário de funcionamento do Pavilhão Desportivo [nome] é fixado pela Junta de Freguesia da União das Freguesias de Lamelas e Guimarei, sendo publicitado no local e no sítio institucional da Freguesia.
 
 2 - O horário pode ser diferenciado para períodos letivos, férias escolares, fins de semana, feriados, competições oficiais, eventos especiais ou outras utilizações pontuais, devendo a entidade gestora assegurar a respetiva divulgação com antecedência adequada.
 
@@ -331,7 +333,7 @@ e) Os contactos da entidade gestora e demais informações relevantes para os ut
 
 ###### Artigo 11.º — Períodos de utilização
 
-1 - A utilização dos espaços do Pavilhão Desportivo de Lamelas processa-se em períodos temporais previamente definidos pela Junta de Freguesia, observando-se, por regra, as seguintes unidades de utilização:
+1 - A utilização dos espaços do Pavilhão Desportivo [nome] processa-se em períodos temporais previamente definidos pela Junta de Freguesia, observando-se, por regra, as seguintes unidades de utilização:
 
 a) Períodos de treino:
 
@@ -353,7 +355,7 @@ i) De acordo com o horário previamente autorizado pela Junta de Freguesia, pode
 
 ###### Artigo 12.º — Encerramentos
 
-1 - O Pavilhão Desportivo de Lamelas encontra-se encerrado ao público nas seguintes situações:
+1 - O Pavilhão Desportivo [nome] encontra-se encerrado ao público nas seguintes situações:
 
 a) Feriados nacionais e municipais;
 
@@ -375,7 +377,7 @@ f) Por determinação fundamentada da Junta de Freguesia, sempre que razões de 
 
 ###### Artigo 13.º — Segurança, higiene e manutenção
 
-1 - O Pavilhão Desportivo de Lamelas deve cumprir, de forma permanente, todas as normas legais e regulamentares aplicáveis em matéria de segurança, higiene, saúde e condições técnicas das instalações, designadamente as previstas no Regime Jurídico das Instalações Desportivas de Uso Público, aprovado pelo [Decreto-Lei n.º 141/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2009-494551), de 16 de junho, bem como demais regulamentação complementar.
+1 - O Pavilhão Desportivo [nome] deve cumprir, de forma permanente, todas as normas legais e regulamentares aplicáveis em matéria de segurança, higiene, saúde e condições técnicas das instalações, designadamente as previstas no Regime Jurídico das Instalações Desportivas de Uso Público, aprovado pelo [Decreto-Lei n.º 141/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2009-494551), de 16 de junho, bem como demais regulamentação complementar.
 
 2 - A Junta de Freguesia assegura a realização regular de ações de limpeza, desinfeção e conservação das instalações, bem como a execução de operações de manutenção preventiva e corretiva dos equipamentos e infraestruturas técnicas, incluindo sistemas elétricos, de climatização, iluminação, ventilação, segurança contra incêndios, sinalização de emergência e vias de evacuação.
 
@@ -423,7 +425,7 @@ d) Promover condições que garantam um ambiente seguro, inclusivo e livre de qu
 
 ###### Artigo 16.º — Recursos humanos
 
-1 - A Junta de Freguesia assegura os recursos humanos indispensáveis ao funcionamento regular e seguro do Pavilhão Desportivo de Lamelas, incluindo vigilância, abertura e fecho das instalações, limpeza, assistência aos utilizadores e verificação técnica dos equipamentos e infraestruturas.
+1 - A Junta de Freguesia assegura os recursos humanos indispensáveis ao funcionamento regular e seguro do Pavilhão Desportivo [nome], incluindo vigilância, abertura e fecho das instalações, limpeza, assistência aos utilizadores e verificação técnica dos equipamentos e infraestruturas.
 
 2 - Os trabalhadores, colaboradores ou prestadores de serviços designados pela Junta de Freguesia atuam, para todos os efeitos, como representantes da entidade gestora, competindo-lhes zelar pelo cumprimento do presente Regulamento, pela salvaguarda das condições de segurança e pelo bom uso das instalações, podendo emitir instruções que se revelem necessárias para o normal funcionamento do equipamento.
 
@@ -435,7 +437,7 @@ d) Promover condições que garantam um ambiente seguro, inclusivo e livre de qu
 
 ###### Artigo 17.º — Equipamentos e materiais
 
-1 - Os equipamentos, materiais e infraestruturas existentes no Pavilhão Desportivo de Lamelas constituem propriedade da Junta de Freguesia da União das Freguesias de Lamelas e Guimarei, destinando-se exclusivamente às atividades expressamente autorizadas pela entidade gestora.
+1 - Os equipamentos, materiais e infraestruturas existentes no Pavilhão Desportivo [nome] constituem propriedade da Junta de Freguesia da União das Freguesias de Lamelas e Guimarei, destinando-se exclusivamente às atividades expressamente autorizadas pela entidade gestora.
 
 2 - A utilização de qualquer equipamento encontra-se sujeita a autorização prévia do colaborador responsável em funções no recinto, devendo os utilizadores assegurar o seu manuseamento adequado, prudente e compatível com a natureza da atividade a realizar.
 
@@ -453,7 +455,7 @@ d) Promover condições que garantam um ambiente seguro, inclusivo e livre de qu
 
 ###### Artigo 18.º — Utilizadores
 
-1 - O Pavilhão Desportivo de Lamelas pode ser utilizado por:
+1 - O Pavilhão Desportivo [nome] pode ser utilizado por:
 
 a) Clubes e associações desportivas legalmente constituídas;
 
@@ -475,7 +477,7 @@ f) Praticantes individuais, nos termos a definir pela Junta de Freguesia.
 
 ###### Artigo 19.º — Âmbito da utilização
 
-1 - O Pavilhão Desportivo de Lamelas destina-se, prioritariamente, à prática de atividades físicas e desportivas de caráter formativo, recreativo ou competitivo, assegurando condições adequadas à realização de treinos, jogos, eventos federativos, atividades escolares e demais ações de desenvolvimento desportivo.
+1 - O Pavilhão Desportivo [nome] destina-se, prioritariamente, à prática de atividades físicas e desportivas de caráter formativo, recreativo ou competitivo, assegurando condições adequadas à realização de treinos, jogos, eventos federativos, atividades escolares e demais ações de desenvolvimento desportivo.
 
 2 - Podem ser igualmente autorizadas utilizações para fins culturais, recreativos, formativos, comunitários ou de interesse público, desde que compatíveis com a natureza do equipamento, não comprometam a integridade das instalações nem coloquem em causa a segurança dos utilizadores.
 
@@ -485,7 +487,7 @@ f) Praticantes individuais, nos termos a definir pela Junta de Freguesia.
 
 ###### Artigo 20.º — Ordem de prioridades
 
-1 - A atribuição de horários e a cedência do Pavilhão Desportivo de Lamelas obedecem a critérios de interesse público, equidade e racionalidade na afetação dos recursos, observando-se a seguinte ordem de prioridades:
+1 - A atribuição de horários e a cedência do Pavilhão Desportivo [nome] obedecem a critérios de interesse público, equidade e racionalidade na afetação dos recursos, observando-se a seguinte ordem de prioridades:
 
 a) Atividades promovidas, organizadas ou diretamente executadas pela Junta de Freguesia, incluindo iniciativas de caráter desportivo, recreativo, cultural ou comunitário;
 
@@ -515,7 +517,7 @@ i) Grupos informais de praticantes e utilizadores individuais.
 
 ###### Artigo 21.º — Cedência e pedidos
 
-1 - A utilização do Pavilhão Desportivo de Lamelas carece sempre de pedido prévio dirigido à Junta de Freguesia da União das Freguesias de Lamelas e Guimarei, mediante preenchimento de formulário próprio, constante do Anexo I ao presente Regulamento e dele parte integrante, devendo o mesmo conter, obrigatoriamente:
+1 - A utilização do Pavilhão Desportivo [nome] carece sempre de pedido prévio dirigido à Junta de Freguesia da União das Freguesias de Lamelas e Guimarei, mediante preenchimento de formulário próprio, constante do Anexo I ao presente Regulamento e dele parte integrante, devendo o mesmo conter, obrigatoriamente:
 
 a) Identificação da entidade e do responsável;
 
@@ -559,7 +561,7 @@ b) Utilização pontual: até 7 dias úteis antes da data pretendida.
 
 ###### Artigo 22.º — Regras de utilização
 
-1 - Todos os utilizadores devem adotar comportamentos compatíveis com a natureza, finalidade e segurança do Pavilhão Desportivo de Lamelas, observando, designadamente, os seguintes deveres:
+1 - Todos os utilizadores devem adotar comportamentos compatíveis com a natureza, finalidade e segurança do Pavilhão Desportivo [nome], observando, designadamente, os seguintes deveres:
 
 a) Cumprir rigorosamente os horários atribuídos, incluindo tempos de preparação, montagem e desocupação;
 
@@ -631,7 +633,7 @@ d) Responsabilidade contraordenacional ou criminal, quando aplicável, incluindo
 
 ###### Artigo 23.º — Limitações e condições especiais de utilização
 
-1 - A utilização do Pavilhão Desportivo de Lamelas pode ser limitada, condicionada, restringida ou suspensa, total ou parcialmente, sempre que tal se mostre necessário para salvaguarda do interesse público, nomeadamente quando:
+1 - A utilização do Pavilhão Desportivo [nome] pode ser limitada, condicionada, restringida ou suspensa, total ou parcialmente, sempre que tal se mostre necessário para salvaguarda do interesse público, nomeadamente quando:
 
 a) Estejam em causa razões de segurança, higiene, manutenção ou integridade das instalações;
 
@@ -679,7 +681,7 @@ d) Eventual responsabilidade civil, contraordenacional ou criminal do infrator.
 
 ###### Artigo 24.º — Utilização dos balneários
 
-1 - Os balneários destinam-se exclusivamente aos praticantes, equipas, árbitros, técnicos e demais agentes desportivos devidamente autorizados a utilizar o Pavilhão Desportivo de Lamelas, sendo proibido o acesso de pessoas alheias à atividade, salvo autorização expressa e prévia da Junta de Freguesia.
+1 - Os balneários destinam-se exclusivamente aos praticantes, equipas, árbitros, técnicos e demais agentes desportivos devidamente autorizados a utilizar o Pavilhão Desportivo [nome], sendo proibido o acesso de pessoas alheias à atividade, salvo autorização expressa e prévia da Junta de Freguesia.
 
 2 - A utilização dos balneários apenas é permitida durante o período correspondente à utilização autorizada do recinto desportivo, devendo os mesmos ser desocupados até 15 (quinze) minutos após o termo da sessão, salvo motivo atendível e autorização expressa da entidade gestora.
 
@@ -703,7 +705,7 @@ e) Danificar, remover ou utilizar indevidamente equipamentos de duche, torneiras
 
 ###### Artigo 25.º — Limpeza e conservação
 
-1 - Os utilizadores são responsáveis por manter o Pavilhão Desportivo de Lamelas em adequado estado de limpeza e arrumação, devendo assegurar que, após cada utilização, o espaço é deixado sem resíduos, equipamentos fora do lugar, materiais abandonados ou quaisquer objetos estranhos à sua organização.
+1 - Os utilizadores são responsáveis por manter o Pavilhão Desportivo [nome] em adequado estado de limpeza e arrumação, devendo assegurar que, após cada utilização, o espaço é deixado sem resíduos, equipamentos fora do lugar, materiais abandonados ou quaisquer objetos estranhos à sua organização.
 
 2 - Sempre que a atividade desenvolvida implique produção extraordinária de resíduos, sujidade ou desgaste excecional das instalações, a entidade utilizadora deve informar previamente a Junta de Freguesia, podendo esta fixar condições especiais de limpeza, reforço de meios ou cobrança de taxa adicional.
 
@@ -733,7 +735,7 @@ e) Danificar, remover ou utilizar indevidamente equipamentos de duche, torneiras
 
 ###### Artigo 27.º — Policiamento e autorizações
 
-1 - As entidades utilizadoras do Pavilhão Desportivo de Lamelas são integralmente responsáveis por assegurar o policiamento, vigilância ou presença de forças de segurança sempre que a natureza do evento, a legislação aplicável ou a Junta de Freguesia o exijam, nomeadamente no âmbito do Regime Jurídico da Segurança e Combate ao Racismo, à Xenofobia e à Intolerância nos Espetáculos Desportivos ([Lei n.º 39/2009](https://diariodarepublica.pt/dr/detalhe/lei/39-2009-493201), de 30 de julho, na redação da [Lei n.º 40/2023](https://diariodarepublica.pt/dr/detalhe/lei/40-2023-217571940)).
+1 - As entidades utilizadoras do Pavilhão Desportivo [nome] são integralmente responsáveis por assegurar o policiamento, vigilância ou presença de forças de segurança sempre que a natureza do evento, a legislação aplicável ou a Junta de Freguesia o exijam, nomeadamente no âmbito do Regime Jurídico da Segurança e Combate ao Racismo, à Xenofobia e à Intolerância nos Espetáculos Desportivos ([Lei n.º 39/2009](https://diariodarepublica.pt/dr/detalhe/lei/39-2009-493201), de 30 de julho, na redação da [Lei n.º 40/2023](https://diariodarepublica.pt/dr/detalhe/lei/40-2023-217571940)).
 
 2 - Compete igualmente às entidades utilizadoras garantir a obtenção prévia das licenças, comunicações, pareceres ou autorizações necessárias para a realização de eventos, iniciativas ou atividades sujeitas a regime jurídico próprio, designadamente:
 
@@ -753,7 +755,7 @@ e) Autorizações relacionadas com a venda ou consumo de bens sujeitos a regime 
 
 ###### Artigo 28.º — Bilhética e controlo de acessos
 
-1 - Sempre que a entidade utilizadora pretenda proceder à cobrança de entradas para jogos, espetáculos, torneios, eventos culturais, recreativos ou quaisquer outras iniciativas realizadas no Pavilhão Desportivo de Lamelas, deve solicitar autorização prévia e expressa à Junta de Freguesia, indicando obrigatoriamente:
+1 - Sempre que a entidade utilizadora pretenda proceder à cobrança de entradas para jogos, espetáculos, torneios, eventos culturais, recreativos ou quaisquer outras iniciativas realizadas no Pavilhão Desportivo [nome], deve solicitar autorização prévia e expressa à Junta de Freguesia, indicando obrigatoriamente:
 
 a) O modelo de bilhética a adotar;
 
@@ -793,7 +795,7 @@ f) O respeito pelas regras de segurança e evacuação.
 
 ###### Artigo 29.º — Publicidade e captação de imagem e som
 
-1 - A afixação, difusão, exibição, distribuição ou colocação de publicidade comercial, institucional ou promocional no interior do Pavilhão Desportivo de Lamelas carece de autorização prévia da Junta de Freguesia da União das Freguesias de Lamelas e Guimarei.
+1 - A afixação, difusão, exibição, distribuição ou colocação de publicidade comercial, institucional ou promocional no interior do Pavilhão Desportivo [nome] carece de autorização prévia da Junta de Freguesia da União das Freguesias de Lamelas e Guimarei.
 
 2 - É expressamente proibida a instalação de estruturas, lonas, cartazes, painéis, roll-ups, equipamentos audiovisuais ou quaisquer elementos publicitários que obstruam passagens, saídas de emergência, sinalética de segurança, zonas técnicas, equipamentos de socorro, áreas de circulação ou a visibilidade dos utilizadores.
 
@@ -873,7 +875,7 @@ c) Cancelamento do evento ou atividade programada.
 
 ###### Artigo 33.º — Regime de taxas
 
-1 - A utilização do Pavilhão Desportivo de Lamelas está sujeita ao pagamento das taxas previstas na Tabela de Taxas aprovada pela Junta de Freguesia da União das Freguesias de Lamelas e Guimarei, a qual integra o presente Regulamento como Anexo II, dele fazendo parte integrante.
+1 - A utilização do Pavilhão Desportivo [nome] está sujeita ao pagamento das taxas previstas na Tabela de Taxas aprovada pela Junta de Freguesia da União das Freguesias de Lamelas e Guimarei, a qual integra o presente Regulamento como Anexo II, dele fazendo parte integrante.
 
 2 - A Tabela de Taxas define os valores aplicáveis às diversas modalidades de utilização, designadamente:
 
@@ -919,7 +921,7 @@ d) A responsabilidade integral por eventuais custos administrativos ou despesas 
 
 ###### Artigo 34.º — Caução
 
-1 - A Junta de Freguesia pode exigir, previamente à utilização do Pavilhão Desportivo de Lamelas, a constituição de uma caução, a prestar mediante depósito ou cheque caução, pelo responsável da entidade utilizadora ou pelo utilizador individual, no montante a fixar pela entidade gestora em função da natureza da atividade e do risco associado.
+1 - A Junta de Freguesia pode exigir, previamente à utilização do Pavilhão Desportivo [nome], a constituição de uma caução, a prestar mediante depósito ou cheque caução, pelo responsável da entidade utilizadora ou pelo utilizador individual, no montante a fixar pela entidade gestora em função da natureza da atividade e do risco associado.
 
 2 - A caução destina-se a garantir a cobertura de eventuais danos causados às instalações, equipamentos ou materiais, bem como a assegurar o cumprimento das demais obrigações decorrentes do presente Regulamento e das condições específicas da cedência.
 
@@ -1003,7 +1005,7 @@ e) A possibilidade de apresentação de exposição escrita ou pedido de reaprec
 
 ###### Artigo 37.º — Impedimento de acesso
 
-1 - Pode ser impedido de aceder ou permanecer no Pavilhão Desportivo de Lamelas qualquer indivíduo ou entidade que:
+1 - Pode ser impedido de aceder ou permanecer no Pavilhão Desportivo [nome] qualquer indivíduo ou entidade que:
 
 a) Tenha praticado infração grave, nos termos definidos no artigo anterior;
 
@@ -1061,7 +1063,7 @@ b) Pela Junta de Freguesia, mediante deliberação fundamentada, nos casos em qu
 
 ###### Artigo 39.º — Casos omissos
 
-Os casos omissos no presente Regulamento serão resolvidos por deliberação da Junta de Freguesia da União das Freguesias das Lamelas e Guimarei, aplicando-se subsidiariamente a legislação vigente em matéria de instalações desportivas, segurança, responsabilidade civil, atividade administrativa e demais regimes jurídicos conexos, devendo a decisão observar os princípios da legalidade, proporcionalidade, igualdade, racionalidade e prossecução do interesse público inerente ao funcionamento do Pavilhão Desportivo de Lamelas.
+Os casos omissos no presente Regulamento serão resolvidos por deliberação da Junta de Freguesia da União das Freguesias das Lamelas e Guimarei, aplicando-se subsidiariamente a legislação vigente em matéria de instalações desportivas, segurança, responsabilidade civil, atividade administrativa e demais regimes jurídicos conexos, devendo a decisão observar os princípios da legalidade, proporcionalidade, igualdade, racionalidade e prossecução do interesse público inerente ao funcionamento do Pavilhão Desportivo [nome].
 
 ###### Artigo 40.º — Falsas declarações
 
@@ -1091,7 +1093,7 @@ d) Demais legislação, regulamentos ou normas técnicas aplicáveis às condiç
 
 1 - No âmbito da aplicação do presente Regulamento, a Junta de Freguesia da União das Freguesias de Lamelas e Guimarei assegura o cumprimento integral do Regulamento (UE) 2016/679, de 27 de abril (Regulamento Geral sobre a Proteção de Dados - RGPD), e da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, que assegura a sua execução na ordem jurídica interna.
 
-2 - A recolha, tratamento, conservação e eliminação de dados pessoais necessários à gestão das utilizações do Pavilhão Desportivo de Lamelas serão efetuadas exclusivamente para finalidades legítimas, específicas e explícitas, designadamente:
+2 - A recolha, tratamento, conservação e eliminação de dados pessoais necessários à gestão das utilizações do Pavilhão Desportivo [nome] serão efetuadas exclusivamente para finalidades legítimas, específicas e explícitas, designadamente:
 
 a) Gestão administrativa das cedências e reserva dos espaços;
 
@@ -1115,7 +1117,7 @@ d) Segurança das instalações e dos utilizadores.
 
 ###### Artigo 43.º — Norma transitória
 
-1 - As entidades e utilizadores que, à data da entrada em vigor do presente Regulamento, se encontrem a utilizar o Pavilhão Desportivo de Lamelas ao abrigo de autorizações, protocolos ou cedências anteriores dispõem de um prazo de 30 (trinta) dias para se adaptar ao novo regime.
+1 - As entidades e utilizadores que, à data da entrada em vigor do presente Regulamento, se encontrem a utilizar o Pavilhão Desportivo [nome] ao abrigo de autorizações, protocolos ou cedências anteriores dispõem de um prazo de 30 (trinta) dias para se adaptar ao novo regime.
 
 2 - Os contratos, protocolos, autorizações ou cedências em vigor consideram-se automaticamente ajustados ao presente Regulamento, produzindo efeitos nos respetivos termos, mediante comunicação escrita da Junta de Freguesia às entidades abrangidas, sem necessidade de celebração de novos atos ou títulos administrativos, salvo quando a natureza da alteração exija formalização própria.
 
@@ -1123,7 +1125,7 @@ d) Segurança das instalações e dos utilizadores.
 
 ###### Artigo 44.º — Revogação
 
-1 - Com a entrada em vigor do presente Regulamento, consideram-se expressamente revogadas todas as normas, instruções internas, deliberações, orientações, despachos ou comunicações administrativas que contrariem, direta ou indiretamente, o regime aqui estabelecido para a utilização e funcionamento do Pavilhão Desportivo de Lamelas.
+1 - Com a entrada em vigor do presente Regulamento, consideram-se expressamente revogadas todas as normas, instruções internas, deliberações, orientações, despachos ou comunicações administrativas que contrariem, direta ou indiretamente, o regime aqui estabelecido para a utilização e funcionamento do Pavilhão Desportivo [nome].
 
 2 - São igualmente revogados todos os protocolos, autorizações, cedências de utilização, acordos de cooperação, parcerias ou demais atos administrativos anteriores cujo conteúdo seja incompatível, total ou parcialmente, com o presente Regulamento, independentemente da data da sua emissão.
 
@@ -1141,7 +1143,7 @@ d) Segurança das instalações e dos utilizadores.
 
 O presente Regulamento entra em vigor no dia seguinte ao da sua publicação no Diário da República, sem prejuízo da sua publicitação por edital e divulgação no sítio institucional da União das Freguesias de Lamelas e Guimarei.
 
-## ANEXO I — Formulário de Cedência de Utilização do Pavilhão Desportivo de Lamelas
+## ANEXO I — Formulário de Cedência de Utilização do Pavilhão Desportivo [nome]
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1074832527/1074832447.png) |
 | --- |
@@ -1151,9 +1153,9 @@ O presente Regulamento entra em vigor no dia seguinte ao da sua publicação no 
 
 ## ANEXO II — Tabela de taxas
 
-Pavilhão Desportivo de Lamelas
+Pavilhão Desportivo [nome]
 
-A utilização do Pavilhão Desportivo de Lamelas está sujeita ao pagamento das taxas previstas na presente Tabela, aprovada nos termos do Regulamento, sem prejuízo das isenções e reduções aplicáveis. Os valores constantes são devidos por cada utilização, salvo indicação expressa em contrário.
+A utilização do Pavilhão Desportivo [nome] está sujeita ao pagamento das taxas previstas na presente Tabela, aprovada nos termos do Regulamento, sem prejuízo das isenções e reduções aplicáveis. Os valores constantes são devidos por cada utilização, salvo indicação expressa em contrário.
 
 1 - Utilização regular (treinos)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,9 +154,9 @@ Representar o HDFF, EPE, na outorga de contratos e assinar em representação do
 
 Exercer as responsabilidades e competências inerentes aos pelouros dos vogais na ausência ou impedimento destes.
 
-Delegar no Vogal, Dr. José António Albino Gonçalves e Silva os poderes para, no âmbito das áreas de atividades e serviços, praticarem as competências necessárias à realização de despesa com empreitadas de obras, locação e aquisição de bens e serviços até ao montante de 300.000(euro).
+Delegar no Vogal, Dr. [nome] os poderes para, no âmbito das áreas de atividades e serviços, praticarem as competências necessárias à realização de despesa com empreitadas de obras, locação e aquisição de bens e serviços até ao montante de 300.000(euro).
 
-As competências do Presidente do Conselho de Administração, nas suas ausências ou impedimentos, serão exercidas pelo Vogal Dr.º José António Albino Gonçalves e Silva.
+As competências do Presidente do Conselho de Administração, nas suas ausências ou impedimentos, serão exercidas pelo Vogal Dr.º [nome].
 
 Os membros do Conselho de Administração podem subdelegar no pessoal de direção e chefia as competências atribuídas, nos termos do artigo 36.º do Código do Procedimento Administrativo, com exceção das previstas nas alíneas a) a j) do n.º 1 do artigo 7.º do anexo II do Decreto-Lei n. 233/2005, de 29 de dezembro.
 

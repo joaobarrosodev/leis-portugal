@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 681/2010
 
-Para os devidos efeitos, torna-se público que o aviso n.º 288/2010, inserto no Diário da República, 2.ª série, n.º 3, de 6 de Janeiro de 2010, foi publicado com incorrecção. Assim, rectifica-se que onde se lê «Graciete Maria Pereiro Romão, Assistente Operacional» deve ler-se «Graciete Maria Pereiro Romão, técnica superior».
+Para os devidos efeitos, torna-se público que o aviso n.º 288/2010, inserto no Diário da República, 2.ª série, n.º 3, de 6 de Janeiro de 2010, foi publicado com incorrecção. Assim, rectifica-se que onde se lê «[nome], Assistente Operacional» deve ler-se «[nome], técnica superior».
 
 9 de Fevereiro de 2010. - O Presidente da Câmara, José Joaquim Gameiro de Sousa Gomes.
 

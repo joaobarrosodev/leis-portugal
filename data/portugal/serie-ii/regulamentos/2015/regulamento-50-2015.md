@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -175,7 +177,7 @@ O presente regulamento aplica-se a toda a área do Município de Avis.
 
 a) Entidade Gestora: Entidade a quem compete a gestão dos sistemas de distribuição pública de água, nos termos estabelecidos na legislação aplicável, adiante designada por EG.
 
-b) b) Águas do Norte Alentejano: Entidade responsável pelo abastecimento em alta de água para abastecimento público, adiante designada por AdNA.
+b) b) [nome]: Entidade responsável pelo abastecimento em alta de água para abastecimento público, adiante designada por AdNA.
 
 c) ERSAR: Entidade Reguladora dos Serviços de Águas e Resíduos.
 

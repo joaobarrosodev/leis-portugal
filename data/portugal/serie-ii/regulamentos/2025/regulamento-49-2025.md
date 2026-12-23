@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,9 +127,9 @@ Nos termos dos n.º 1, do artigo 7.º-A, da [Lei n.º 39/2009](https://diariodar
 
 O presente Regulamento de Funcionamento Geral dos Recintos Desportivos de Acesso Público, visa responder ao disposto na [Lei n.º 39/2009](https://diariodarepublica.pt/dr/detalhe/lei/39-2009-493201), de 30 de julho, na sua redação atual, que estabelece o regime jurídico da segurança e combate ao racismo, à xenofobia e à intolerância nos espetáculos desportivos, ou atos com eles relacionados, de forma a possibilitar a realização dos mesmos com segurança e de acordo com os princípios éticos inerentes à sua prática.
 
-1 - O Município de Vila Nova da Barquinha é o proprietário e entidade gestora do Parque Desportivo Municipal, composto pelo Estádio Municipal da Atalaia, sito na freguesia de Atalaia e concelho de Vila Nova da Barquinha, pelo Pavilhão Desportivo Municipal Manuel Maia, sito na freguesia e concelho de Vila Nova da Barquinha, e pelo Centro Municipal de Atividade Física Aquagym de Vila Nova da Barquinha, sito na freguesia e concelho de Vila Nova da Barquinha
+1 - O Município de Vila Nova da Barquinha é o proprietário e entidade gestora do Parque Desportivo Municipal, composto pelo Estádio Municipal da Atalaia, sito na freguesia de Atalaia e concelho de Vila Nova da Barquinha, pelo Pavilhão Desportivo Municipal [nome], sito na freguesia e concelho de Vila Nova da Barquinha, e pelo Centro Municipal de Atividade Física Aquagym de Vila Nova da Barquinha, sito na freguesia e concelho de Vila Nova da Barquinha
 
-2 - No Estádio Municipal da Atalaia e no Pavilhão Desportivo Municipal Manuel Maia ocorrem, com regularidade, competições desportivas, as quais podem apresentar risco reduzido ou normal. O Centro Municipal de Atividade Física Aquagym de Vila Nova da Barquinha não recebe competições desportivas logo não apresenta risco.
+2 - No Estádio Municipal da Atalaia e no Pavilhão Desportivo Municipal [nome] ocorrem, com regularidade, competições desportivas, as quais podem apresentar risco reduzido ou normal. O Centro Municipal de Atividade Física Aquagym de Vila Nova da Barquinha não recebe competições desportivas logo não apresenta risco.
 
 3 - Constitui preocupação do Município de Vila Nova da Barquinha eliminar qualquer forma de violência, racismo, xenofobia e intolerância nos espetáculos desportivos promovidos no Parque Desportivo Municipal de Vila Nova da Barquinha.
 
@@ -197,7 +199,7 @@ São propriedade do Município de Vila nova da Barquinha:
 
 O Estádio Municipal da Atalaia que se localiza na Rua Patriarca D. José, Atalaia 2260-039 Vila Nova da Barquinha.
 
-O Pavilhão Desportivo Municipal Manuel Maia que se localiza na Rua Dona Maria II, 2260-434 Vila Nova da Barquinha.
+O Pavilhão Desportivo Municipal [nome] que se localiza na Rua Dona Maria II, 2260-434 Vila Nova da Barquinha.
 
 O Centro Municipal de Atividade Física Aquagym de Vila Nova da Barquinha que se localiza na Rua do Poço Novo Moita do Norte 2260-572 Vila Nova da Barquinha.
 
@@ -205,7 +207,7 @@ O Centro Municipal de Atividade Física Aquagym de Vila Nova da Barquinha que se
 
 1 - O Estádio Municipal da Atalaia é um recinto desportivo, de categoria N1, abreviadamente designado EMA, é composto pelo campo de futebol em relvado sintético, uma pista de atletismo e pela bancada, que inclui cadeiras, bar, instalações sanitárias, armazém e por zonas de paragem e estacionamento de viaturas, bem como cabine de imprensa para a comunicação social, e no edifício uma zona que serve de balneários e apoio à atividade desportiva.
 
-2 - O Pavilhão Desportivo Municipal Manuel Maia é um recinto desportivo fechado de categoria N3 que dispõe de um campo de jogos Indoor com bancada, de uma sala de ginástica e no edifício uma zona que serve de balneários e apoio à atividade desportiva e por uma zona de estacionamento de viaturas.
+2 - O Pavilhão Desportivo Municipal [nome] é um recinto desportivo fechado de categoria N3 que dispõe de um campo de jogos Indoor com bancada, de uma sala de ginástica e no edifício uma zona que serve de balneários e apoio à atividade desportiva e por uma zona de estacionamento de viaturas.
 
 3 - O Centro Municipal de Atividade Física Aquagym de Vila Nova da Barquinha é composto por dois recintos desportivos independentes e fechados (Piscina Tejo e Piscina Zêzere) de categoria N3 que não dispõe de bancada, a piscina Tejo dispões de uma sala ginásio e no edifício uma zona que serve de balneários e apoio à atividade desportiva. A Piscina Zêzere dispões no edifício uma zona que serve de balneários e apoio à atividade desportiva. Ambas dispõem de uma zona de estacionamento de viaturas.
 
@@ -217,7 +219,7 @@ São abrangidos pelo presente regulamento os seguintes recintos desportivos:
 
 a) Estádio Municipal da Atalaia, que permite competições desportivas nas modalidades de futebol de onze, futebol de sete e atletismo.
 
-b) O Pavilhão Desportivo Municipal Manuel Maia, que permite competições desportivas nas modalidades de Futsal, Basquetebol, Andebol, Danças de salão e ginástica.
+b) O Pavilhão Desportivo Municipal [nome], que permite competições desportivas nas modalidades de Futsal, Basquetebol, Andebol, Danças de salão e ginástica.
 
 c) O Centro Municipal de Atividade Física Aquagym de Vila Nova da Barquinha, que permite competições desportivas nas modalidades de Natação e Natação Sincronizada.
 
@@ -267,7 +269,7 @@ e) Dois Duches para funcionários com 3,52 m2;
 
 f) Sala da Direção com 19,38 m2;
 
-3 - Área total coberta ocupada no Pavilhão Desportivo Municipal Manuel Maia:
+3 - Área total coberta ocupada no Pavilhão Desportivo Municipal [nome]:
 
 - Edifício do Pavilhão Desportivo Municipal, com 1 pisos, com área coberta de 1858,32 m2:
 
@@ -339,7 +341,7 @@ v) Receção é de 40,92 m2;
 
 1 - A bancada do Estádio Municipal da Atalaia tem capacidade para 250 lugares sentados, em cadeiras individuais e não numeradas, sendo identificados os lugares restritos em contexto pandémico.
 
-2 - A bancada do Pavilhão Desportivo Municipal Manuel Maia tem capacidade para 230 lugares sentados sem cadeiras individuais, sendo identificados lugares restritos em contexto pandémico.
+2 - A bancada do Pavilhão Desportivo Municipal [nome] tem capacidade para 230 lugares sentados sem cadeiras individuais, sendo identificados lugares restritos em contexto pandémico.
 
 ###### Artigo 9.º — Acesso público
 
@@ -415,7 +417,7 @@ Os planos de evacuação (PE) dos recintos identificados constam dos documentos 
 
 1 - O Estádio Municipal da Atalaia tem a lotação de 250 espetadores, aplicando-se a alínea b), do n.º 2, do artigo 10.º-A da [Lei n.º 39/2009](https://diariodarepublica.pt/dr/detalhe/lei/39-2009-493201), de 30 de julho, na sua redação atual.
 
-2 - O Pavilhão Desportivo Municipal Manuel Maia tem lotação de 230 espetadores, aplicando-se a alínea b) do n.º 2, do artigo 10.º-A da [Lei n.º 39/2009](https://diariodarepublica.pt/dr/detalhe/lei/39-2009-493201), de 30 de julho, na sua redação atual.
+2 - O Pavilhão Desportivo Municipal [nome] tem lotação de 230 espetadores, aplicando-se a alínea b) do n.º 2, do artigo 10.º-A da [Lei n.º 39/2009](https://diariodarepublica.pt/dr/detalhe/lei/39-2009-493201), de 30 de julho, na sua redação atual.
 
 3 - Se o nível de risco assim o exigir, o promotor do espetáculo desportivo identifica o Gestor de Segurança nos termos do presente regulamento comunicando ao proprietário e à APCVD.
 

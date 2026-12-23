@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,37 +92,37 @@ Faz-se público que, no âmbito do procedimento concursal nacional de habilitaç
 
 Onde se lê:
 
-«Ana Filipa Assunção Margalho - Aprovado
+«[nome] - Aprovado
 
-David Madeira Carvalho Rasteiro - Não Compareceu
+[nome] - Não Compareceu
 
-Diogo André Abreu Esteves Godinho Lopes Bogalhão Casal - Aprovado
+[nome] - Aprovado
 
-Fernando Nuno Godinho Silva Rebelo - Aprovado
+[nome] - Aprovado
 
-Hugo Idílio Pestana Freitas - Aprovado
+[nome] - Aprovado
 
-Maria Leonor Rios Vieira da Costa - Aprovado
+[nome] - Aprovado
 
-Susete Alexandra Sá Pires - Aprovado»
+[nome] - Aprovado»
 
 deve ler-se:
 
-«Ana Filipa Assunção Margalho - Aprovado
+«[nome] - Aprovado
 
-Carla Susana Lopes Pinheiro Silva - Aprovado
+[nome] - Aprovado
 
-David Madeira Carvalho Rasteiro - Não Compareceu
+[nome] - Não Compareceu
 
-Diogo André Abreu Esteves Godinho Lopes Bogalhão Casal - Aprovado
+[nome] - Aprovado
 
-Fernando Nuno Godinho Silva Rebelo - Aprovado
+[nome] - Aprovado
 
-Hugo Idílio Pestana Freitas - Aprovado
+[nome] - Aprovado
 
-Maria Leonor Rios Vieira da Costa - Aprovado
+[nome] - Aprovado
 
-Susete Alexandra Sá Pires - Aprovado»
+[nome] - Aprovado»
 
 10 de agosto de 2022. - O Vogal do Conselho Diretivo, Tiago Jorge Gonçalves.
 

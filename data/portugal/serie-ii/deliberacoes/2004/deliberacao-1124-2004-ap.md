@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1124/2004 - AP. - Por deliberação do conselho de administração deste Hospital de 14 de Maio de 2004:
 
-Dr. Carlos Jorge Soeiro Fidalgo de Matos, assistente graduado de obstetricia/ginecologia do quadro deste Hospital - concedida a exoneração do lugar que ocupava, com efeitos reportados a partir de 3 de Maio de 2004.
+Dr. [nome], assistente graduado de obstetricia/ginecologia do quadro deste Hospital - concedida a exoneração do lugar que ocupava, com efeitos reportados a partir de 3 de Maio de 2004.
 
 18 de Maio de 2004. - O Administrador Executivo, Carlos Oliveira.

@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 A [Resolução do Conselho de Ministros n.º 65/2020](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-2020-141377979), de 28 de agosto, determinou a implementação de um regime excecional de apoio aos lesados do incêndio que afetou o Centro de Apoio à Criação de Empresas do Vale do Sousa e Baixo Tâmega, doravante «CACE», tendo em conta que as empresas, que aí têm sede ou estabelecimento, têm um importante papel em termos de volume de emprego no concelho, que ascende a cerca de 400 postos de trabalho.
 
-A [Portaria n.º 261/2020](https://diariodarepublica.pt/dr/detalhe/portaria/261-2020-147664206), de 5 de novembro, veio dar execução ao regime excecional de medidas de apoio às entidades empregadoras, aos trabalhadores e às pessoas em situação de desemprego, lesadas pelo incêndio ocorrido em 13 de julho de 2020 que afetou as empresas com sede ou estabelecimento no CACE do Vale do Sousa e Baixo Tâmega, previstas nos n.os 2 e 5 a 9 da [Resolução do Conselho de Ministros n.º 65/2020](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-2020-141377979), de 28 de agosto.
+A [Portaria n.º 261/2020](https://diariodarepublica.pt/dr/detalhe/portaria/261-2020-147664206), de 5 de novembro, veio dar execução ao regime excecional de medidas de apoio às entidades empregadoras, aos trabalhadores e às pessoas em situação de desemprego, lesadas pelo incêndio ocorrido em 13 de julho de 2020 que afetou as empresas com sede ou estabelecimento no CACE do Vale do [nome], previstas nos n.os 2 e 5 a 9 da [Resolução do Conselho de Ministros n.º 65/2020](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-2020-141377979), de 28 de agosto.
 
 A concretização deste desiderato assenta na intervenção das entidades públicas vocacionadas para a proteção e promoção do emprego e da formação profissional, em regime de colaboração, por forma a otimizar os respetivos recursos, designadamente, entre o Município de Castelo de Paiva e o Instituto do Emprego e da Formação Profissional, I. P. (IEFP, I. P.), desde já, reinstalação provisória das empresas em espaço adequado ao desenvolvimento das respetivas atividades, pelo período máximo de 36 anos.
 

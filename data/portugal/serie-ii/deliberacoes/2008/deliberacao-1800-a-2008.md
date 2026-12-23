@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ Os elementos que permitem o acesso à Área Reservada do Portal da Ordem dos Adv
 
 Os elementos de acesso à Área Reservada do Portal da Ordem dos Advogados (nome de utilizador e palavra passe) cujos pedidos sejam recebidos pelo Conselho Geral após o dia 16 de Julho de 2008, serão entregues presencialmente aos Advogados requerentes nos serviços do Departamento Informático do Conselho Geral, após as 17h00 do dia útil seguinte à data do registo de entrada de recepção do referido pedido.
 
-Após o dia 16 de Julho de 2008, os pedidos de elementos podem ser apresentados directamente nos serviços do Departamento Informático do Conselho Geral, ou por meio de fax para o n.º 21 886 2403.
+Após o dia 16 de Julho de 2008, os pedidos de elementos podem ser apresentados directamente nos serviços do Departamento Informático do Conselho Geral, ou por meio de fax para o n.º 21 [número].
 
 A título excepcional e durante o prazo de apresentação de candidatura ao sistema de acesso ao direito e aos tribunais, os serviços do Departamento Informático do Conselho Geral poderão também assegurar a entrega dos elementos de acesso à Área Reservada (nome de utilizador e palavra passe) aos Advogados Estagiários, a pedido destes, observando-se neste caso, os termos e prazos acima definidos.
 

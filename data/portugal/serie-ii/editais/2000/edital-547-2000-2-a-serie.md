@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Edital n.º 547/2000 (2.ª série)
 
-Edital n.º 547/2000 (2.ª série). - Abílio Lima de Carvalho, professor catedrático e presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
+Edital n.º 547/2000 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
 
 1 - Nos termos do disposto nos artigos 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, se encontra aberto concurso documental, pelo prazo de 30 dias a partir da data da publicação do presente edital no Diário da República, para preenchimento de uma vaga de professor-adjunto do quadro de pessoal docente da Escola Superior de Educação, aprovado pela [Portaria n.º 366/96](https://diariodarepublica.pt/dr/detalhe/portaria/366-1996-406705), de 19 de Agosto, para o grupo disciplinar de Matemática, Ciências e Tecnologia, disciplina de Física e Química.
 
@@ -142,16 +144,16 @@ b) Experiência docente ao nível da formação inicial de professores do ensino
 
 10 - Das decisões finais proferidas pelo júri não cabe recurso, excepto quando arguidas de vício de forma.
 
-11 - As candidaturas deverão ser entregues ou remetidas pelo correio, sob registo e com aviso de recepção, para o Instituto Politécnico de Viana do Castelo, Rua da Escola Industrial e Comercial Nun'Álvares, ao Jardim de D. Fernando, apartado 51, 4901-909 Viana do Castelo.
+11 - As candidaturas deverão ser entregues ou remetidas pelo correio, sob registo e com aviso de recepção, para o Instituto Politécnico de Viana do Castelo, Rua da Escola Industrial e Comercial Nun'Álvares, ao Jardim de [nome], apartado 51, 4901-909 Viana do Castelo.
 
 12 - O júri terá a seguinte constituição:
 
-Presidente - Doutor José Henrique da Costa Portela, professor-coordenador e presidente do conselho directivo da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
+Presidente - Doutor [nome], professor-coordenador e presidente do conselho directivo da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
 
 Vogais efectivos:
 
-Mestra Maria dos Anjos Inocêncio Teixeira de Faria, professora-adjunta de nomeação definitiva da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
+[nome], professora-adjunta de nomeação definitiva da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
 
-Mestra Maria Luísa Vieira das Neves, professora-adjunta de nomeação definitiva da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
+[nome], professora-adjunta de nomeação definitiva da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
 
 21 de Julho de 2000. - Pelo Presidente, (Assinatura ilegível.)

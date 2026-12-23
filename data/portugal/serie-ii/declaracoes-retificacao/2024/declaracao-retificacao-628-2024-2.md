@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 628/2024/2
 
-No Diário da República, 2.ª série, n.º 125, de 1 de julho de 2024, foi publicado com inexatidão o [Aviso n.º 13351/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/13351-2024-870296860), relativo a denúncia de contrato de trabalho em funções públicas do técnico superior Vítor Manuel Gonçalves Teresa.
+No Diário da República, 2.ª série, n.º 125, de 1 de julho de 2024, foi publicado com inexatidão o [Aviso n.º 13351/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/13351-2024-870296860), relativo a denúncia de contrato de trabalho em funções públicas do técnico superior [nome].
 
 Assim, onde se lê:
 

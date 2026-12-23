@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,8 +91,8 @@ validation:
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 233, de 2 de Dezembro de 2008, páginas n.os 48660 e 48661, o [Despacho (extracto) n.º 30951/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/30951-2008-1130961), novamente se publica o seguinte:
 
-Onde se lê: "Hugo Rodrigues Serralheiro Henriques"
+Onde se lê: "[nome]"
 
-Deve ler-se " Hugo Rodrigo Serralheiro Henriques".
+Deve ler-se " [nome]".
 
 19 de Dezembro de 2008. - A Subdirectora-Geral, no uso de competência delegada, Marta Abreu.

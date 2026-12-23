@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Para constar se publica o presente, a que vai ser dada a publicidade legal.
 
 7 de Fevereiro 2005. - O Presidente da Câmara, José Joaquim Gameiro de Sousa Gomes.
 
-Projecto de Alteração ao Regulamento do Prémio para os Melhores Alunos "Dr. António do Carmo Cláudio"
+Projecto de Alteração ao Regulamento do Prémio para os Melhores Alunos "Dr. [nome]"
 
 Preâmbulo
 
@@ -102,13 +104,13 @@ Dos jovens espera-se empenhamento nos caminhos que foram convidados a traçar, m
 
 Para os que se esforçam por chegar mais longe fica a palavra de apoio do seu município e o gesto simbólico de um prémio que visa essencialmente reconhecer o seu esforço.
 
-Ao atribuir o nome Dr. António do Carmo Cláudio ao prémio para os melhores alunos, a Câmara Municipal de Almeirim quer homenagear em vida um Homem simples que é hoje uma referência de cidadania e determinação para os jovens. O Dr. António Cláudio é o exemplo de que não é preciso nascer-se em berço de ouro para se fazer muito pela sociedade.
+Ao atribuir o nome Dr. [nome] ao prémio para os melhores alunos, a Câmara Municipal de Almeirim quer homenagear em vida um Homem simples que é hoje uma referência de cidadania e determinação para os jovens. O Dr. [nome] é o exemplo de que não é preciso nascer-se em berço de ouro para se fazer muito pela sociedade.
 
 Assim, usando da competência conferida pela alínea a) do n.º 6 do artigo 64.º da Lei 169/99, de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Câmara Municipal de Almeirim propõe à Assembleia Municipal o Regulamento que segue e a aprovação do respectivo prémio.
 
 ###### Artigo 1.º
 
-O presente Regulamento estabelece as normas de atribuição do Prémio "Dr. António do Carmo Cláudio" a estudantes, matriculados nos estabelecimentos escolares do Concelho (EB 2,3 de Febo Moniz, EB 2,3 de Fazendas de Almeirim e Escola Secundária de Marquesa de Alorna) no ensino, não recorrente, em todas as áreas leccionadas.
+O presente Regulamento estabelece as normas de atribuição do Prémio "Dr. [nome]" a estudantes, matriculados nos estabelecimentos escolares do Concelho (EB 2,3 de Febo Moniz, EB 2,3 de Fazendas de Almeirim e Escola Secundária de Marquesa de Alorna) no ensino, não recorrente, em todas as áreas leccionadas.
 
 ###### Artigo 2.º
 
@@ -184,7 +186,7 @@ Da deliberação do júri cabe reclamação para a Câmara Municipal de Almeirim
 
 ###### Artigo 10.º
 
-A Câmara Municipal de Almeirim reserva-se o direito de não atribuir o Prémio "Dr. António do Carmo Cláudio" correspondente a qualquer ano, por motivo justificado.
+A Câmara Municipal de Almeirim reserva-se o direito de não atribuir o Prémio "Dr. [nome]" correspondente a qualquer ano, por motivo justificado.
 
 ###### Artigo 11.º
 

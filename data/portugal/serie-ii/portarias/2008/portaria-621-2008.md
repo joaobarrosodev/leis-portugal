@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ Quadro de oficiais PILAV:
 
 ALF, os:
 
-ALFG PILAV 131535-J, Ayaz Manuel Flores Lakhani, AFA.
+ALFG PILAV [número], [nome], AFA.
 
-ALFG PILAV 131424-G, Luís Manuel do Bem Nunes da Rocha, AFA.
+ALFG PILAV [número], [nome], AFA.
 
-ALFG PILAV 130702-K, Pedro Gonçalo Pereira Bernardo de Lemos Martins, AFA.
+ALFG PILAV [número], [nome], AFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2007.
 

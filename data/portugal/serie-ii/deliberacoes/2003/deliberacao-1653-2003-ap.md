@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1653/2003 - AP. - Por deliberação dos conselhos de administração da Administração Regional de Saúde do Centro e da Administração Regional de Saúde de Lisboa e Vale do Tejo, de 22 de Agosto e de 3 de Setembro de 2003, respectivamente:
 
-Maria Leonor Pinto Teixeira Fernandes, enfermeira graduada do quadro de pessoal da Sub-Região de Saúde de Lisboa, Centro de Saúde do Cacém - autorizada a transferência na mesma categoria para a Sub-Região de Saúde de Viseu, Centro de Saúde de Sernancelhe, com efeitos a 1 de Janeiro de 2004.
+[nome], enfermeira graduada do quadro de pessoal da Sub-Região de Saúde de Lisboa, Centro de Saúde do Cacém - autorizada a transferência na mesma categoria para a Sub-Região de Saúde de Viseu, Centro de Saúde de Sernancelhe, com efeitos a 1 de Janeiro de 2004.
 
 11 de Novembro de 2003. - O Coordenador, José Manuel Henriques Mota de Faria.

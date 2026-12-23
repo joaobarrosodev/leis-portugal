@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 763/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 7 de Janeiro de 2005:
 
-Luiz Fernando dos Reis Ferreira, técnico de 2.ª classe de cardiopneumologia - ratificado o despacho do conselho de administração do Hospital de Sousa Martins, Guarda, de 2 de Junho de 2004, que renovou o contrato de trabalho a termo certo, com início a 19 de Julho de 2004.
+[nome], técnico de 2.ª classe de cardiopneumologia - ratificado o despacho do conselho de administração do Hospital de Sousa Martins, Guarda, de 2 de Junho de 2004, que renovou o contrato de trabalho a termo certo, com início a 19 de Julho de 2004.
 
 10 de Fevereiro de 2005. - A Presidente do Conselho de Administração, Isabel Maria Raposo Garção Pires.

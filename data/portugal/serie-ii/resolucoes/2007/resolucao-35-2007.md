@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2427206:por
 title: Resolução n.º 35/2007
 short_title: null
-summary: Renova o mandato do licenciado Rui Carlos Alvarez Carp para o cargo de vogal do conselho directivo do Instituto de
-  Seguros de Portugal
+summary: Renova o mandato do licenciado [nome] para o cargo de vogal do conselho directivo do Instituto de Seguros de Portugal
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,6 +103,6 @@ Considerando o termo do mandato de um dos vogais do conselho directivo do ISP, n
 
 Assim:
 
-Ao abrigo do disposto no artigo 9.º do Estatuto do Instituto de Seguros de Portugal, aprovado pelo [Decreto-Lei n.º 289/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2001-603511), de 13 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 195/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2002-647508), de 25 de Setembro, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve renovar, sob proposta do Ministro de Estado e das Finanças, o mandato do licenciado Rui Carlos Alvarez Carp no cargo de vogal do conselho directivo do Instituto de Seguros de Portugal.
+Ao abrigo do disposto no artigo 9.º do Estatuto do Instituto de Seguros de Portugal, aprovado pelo [Decreto-Lei n.º 289/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2001-603511), de 13 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 195/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2002-647508), de 25 de Setembro, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve renovar, sob proposta do Ministro de Estado e das Finanças, o mandato do licenciado [nome] no cargo de vogal do conselho directivo do Instituto de Seguros de Portugal.
 
 12 de Julho de 2007. - O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.

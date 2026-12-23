@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ Sem por em causa a dinâmica Associativa e Institucional que saudamos, numa pers
 
 2 - Os utilizadores obrigam-se a respeitar as normas técnicas de instalação das estruturas e não utilizar qualquer equipamento que seja suscetível de causar dano a essas estruturas.
 
-3 - As entidades requerentes, em particular as IPSS, Associações do Concelho, Comissões Fabriqueiras, Juntas de Freguesia e outras Comissões e Mordomias, numa ótica de incrementação e dinamização do espírito Institucional e Associativo do Concelho, devem participar e cooperar com o Município, através de representação institucional, nos seus principais eventos institucionais, nomeadamente, na Celebração do Corpo de Deus, Comemoração Institucional do 25 de Abril, Comemoração Institucional do Feriado Municipal e outros eventos de cariz Institucional de relevante interesse para o Município, sem prejuízo dos deveres que cada entidade já possui ou possa assumir, através de celebração pontual de protocolo com a Câmara Municipal de Almeida.
+3 - As entidades requerentes, em particular as IPSS, Associações do Concelho, Comissões Fabriqueiras, Juntas de Freguesia e outras Comissões e Mordomias, numa ótica de incrementação e dinamização do espírito Institucional e Associativo do Concelho, devem participar e cooperar com o Município, através de representação institucional, nos seus principais eventos institucionais, nomeadamente, na Celebração do Corpo [nome], Comemoração Institucional do 25 de Abril, Comemoração Institucional do Feriado Municipal e outros eventos de cariz Institucional de relevante interesse para o Município, sem prejuízo dos deveres que cada entidade já possui ou possa assumir, através de celebração pontual de protocolo com a Câmara Municipal de Almeida.
 
 4 - Os trabalhadores ao serviço das entidades utilizadoras deverão ser portadores de cartão que os identifique ao serviço do(a) requerente.
 

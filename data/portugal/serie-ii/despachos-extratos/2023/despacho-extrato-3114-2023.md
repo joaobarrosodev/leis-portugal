@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Despacho (extrato) n.º 3114/2023
 
-Por despacho de 10-02-2023, de Sua Exa. o Diretor Nacional, é nomeado em comissão de serviço, por um período de 3 anos, para o desempenho de funções no cargo de Chefe de Divisão de Equipamentos do Departamento de Logística, da Direção Nacional, o Técnico Superior M/002253 António Vaz Carreto, com efeitos a 12-01-2023, nos termos do artigo 59.º da [Lei n.º 53/2007](https://diariodarepublica.pt/dr/detalhe/lei/53-2007-641142), de 31 de agosto, que aprova a Lei Orgânica da Polícia de Segurança Pública.
+Por despacho de 10-02-2023, de Sua Exa. o Diretor Nacional, é nomeado em comissão de serviço, por um período de 3 anos, para o desempenho de funções no cargo de Chefe de Divisão de Equipamentos do Departamento de Logística, da Direção Nacional, o Técnico Superior M/[número] [nome], com efeitos a 12-01-2023, nos termos do artigo 59.º da [Lei n.º 53/2007](https://diariodarepublica.pt/dr/detalhe/lei/53-2007-641142), de 31 de agosto, que aprova a Lei Orgânica da Polícia de Segurança Pública.
 
 15-02-2023. - O Diretor do DRH, Dr. Manuel João, técnico superior.
 

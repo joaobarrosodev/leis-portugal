@@ -4,7 +4,7 @@ id: pt:dre:1471900:por
 title: Declaração de Rectificação n.º 867/2011
 short_title: null
 summary: Rectifica a classificação da profissionalização em serviço publicada pelo despacho n.º 5423/2011, no Diário da República,
-  2.ª série, n.º 62, de 29 de Março de 2011, de Carla Martinha Leal Fernandes Rushworth Maul
+  2.ª série, n.º 62, de 29 de Março de 2011, de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de rectificação n.º 867/2011
 
-Por ter sido publicado com inexactidão o despacho n.º 5423/2011, no Diário da República, 2.ª série, n.º 62, de 29 de Março de 2011, dados referentes à docente Carla Martinha Leal Fernandes Rushworth Maul, que realizou a profissionalização em serviço ao abrigo do disposto no n.º 3 do artigo 14.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho, rectifica-se que onde se lê «Carla Martinha Leal Fernandes Rushwork Maul» deve ler-se «Carla Martinha Leal Fernandes Rushworth Maul».
+Por ter sido publicado com inexactidão o despacho n.º 5423/2011, no Diário da República, 2.ª série, n.º 62, de 29 de Março de 2011, dados referentes à docente [nome], que realizou a profissionalização em serviço ao abrigo do disposto no n.º 3 do artigo 14.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 9 de Maio de 2011. - O Director-Geral, Mário Agostinho Alves Pereira.
 

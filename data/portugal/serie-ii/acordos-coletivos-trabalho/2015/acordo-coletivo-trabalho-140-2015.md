@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ O Empregador Público, representado por:
 
 Eng.º António Cardoso Barbosa, Presidente da Câmara Municipal de Vieira do Minho; e
 
-Sr. Fernando Gonçalves Fraga, Vice-Secretário Geral do
+Sr. [nome], Vice-Secretário Geral do
 
 SINTAP - Sindicato dos Trabalhadores da Administração Pública com Fins Públicos, na qualidade de mandatário.
 
@@ -577,7 +579,7 @@ António Cardoso Barbosa, Presidente da Câmara Municipal de Vieira do Minho.
 
 Pela Associação Sindical:
 
-Fernando Gonçalves Fraga, Vice-Secretário Geral do SINTAP Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
+[nome], Vice-Secretário Geral do SINTAP Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
 
 Depositado em 30 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 147/2015, a fls. 54 do Livro n.º 1.
 

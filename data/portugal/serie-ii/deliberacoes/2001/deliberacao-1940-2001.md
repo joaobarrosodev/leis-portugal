@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,19 +86,19 @@ validation:
 
 Deliberação n.º 1940/2001. - Concurso n.º 2/TSS/2001 (assessor superior da carreira de técnico superior de saúde), publicado no Diário da República, 2.ª série, n.º 75, de 29 de Março de 2001. - Por deliberação do conselho de administração de 18 de Outubro de 2001, é alterada a composição do júri do concurso em título da forma como segue:
 
-Presidente - Maria Fátima Morão Paiva Cardoso, assessora superior dos Hospitais da Universidade de Coimbra.
+Presidente - [nome], assessora superior dos Hospitais da Universidade de Coimbra.
 
 Vogais efectivos:
 
-Maria Teresa Simões Pardo de Oliveira, assessora superior dos Hospitais da Universidade de Coimbra.
+[nome], assessora superior dos Hospitais da Universidade de Coimbra.
 
-Maria Isabel Marques Carvalho Abrunhosa, assessora superior do Hospital Distrital de Macedo de Cavaleiros.
+[nome], assessora superior do Hospital Distrital de Macedo de Cavaleiros.
 
 Vogais suplentes:
 
-Maria do Rosário Neves Laranjeira Novais, assessora superior do Instituto Nacional de Saúde Dr. Ricardo Jorge, Lisboa.
+[nome], assessora superior do Instituto Nacional de Saúde Dr. Ricardo Jorge, Lisboa.
 
-Maria José Benevides Prata Barão, assessora superior da Sub-Região de Saúde de Castelo Branco.
+[nome], assessora superior da Sub-Região de Saúde de Castelo Branco.
 
 A vogal efectiva indicada em primeiro lugar substituirá a presidente nas suas faltas ou impedimentos.
 

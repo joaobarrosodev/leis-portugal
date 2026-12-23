@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ A gestão do Fundo é atribuída a um conselho administrativo, ao qual compete, 
 
 O Fundo funciona junto da Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos, que lhe presta apoio administrativo e logístico, sendo esta Direção-Geral responsável, entre outras tarefas, pela receção e análise das candidaturas, pela tramitação de todo o procedimento administrativo e pela concretização dos pagamentos dos apoios concedidos.
 
-Assim, face ao exposto e nos termos do disposto na alínea a) do n.º 1 do artigo 7.º e do artigo 9.º do [Decreto-Lei n.º 311/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/311-1999-426690), de 10 de agosto, republicado pelo [Decreto-Lei n.º 61/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2014-25344003), de 23 de abril e alterado pelo [Decreto-Lei n.º 52/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2017-107090962), de 26 de maio, conjugado com o disposto nos n.os 1 e 4 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, alterado pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, por deliberação do Conselho Administrativo do Fundo de Compensação Salarial dos Profissionais da Pesca, de 27 de outubro de 2022, foi delegado no Presidente do Fundo, o Diretor-Geral de Recursos Naturais, Segurança e Serviços Marítimos, mestre José Carlos Dias Simão, a competência para a prática dos seguintes atos:
+Assim, face ao exposto e nos termos do disposto na alínea a) do n.º 1 do artigo 7.º e do artigo 9.º do [Decreto-Lei n.º 311/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/311-1999-426690), de 10 de agosto, republicado pelo [Decreto-Lei n.º 61/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2014-25344003), de 23 de abril e alterado pelo [Decreto-Lei n.º 52/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2017-107090962), de 26 de maio, conjugado com o disposto nos n.os 1 e 4 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, alterado pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, por deliberação do Conselho Administrativo do Fundo de Compensação Salarial dos Profissionais da Pesca, de 27 de outubro de 2022, foi delegado no Presidente do Fundo, o Diretor-Geral de Recursos Naturais, Segurança e Serviços Marítimos, mestre [nome], a competência para a prática dos seguintes atos:
 
 a) Realizar as audiências prévias, a que se refere o artigo 121.º do Código do Procedimento Administrativo;
 

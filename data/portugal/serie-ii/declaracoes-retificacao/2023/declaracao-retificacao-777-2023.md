@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,17 +93,17 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Assim, onde se lê:
 
-«19025472 - Susana Marta Lopes Almeida - Inv Prin Han ou Agre.
+«[número] - [nome] - [nome] ou Agre.
 
-19025480 - Ulrich Wahl - Inv Prin Han ou Agre.»
+[número] - [nome] - [nome] ou Agre.»
 
 deve ler-se:
 
-«19025472 - Susana Marta Lopes Almeida - Inv Prin Han ou Agre.
+«[número] - [nome] - [nome] ou Agre.
 
-19025475 - Rosa Maria Salgueiro Marques - Investigadora auxiliar
+[número] - [nome] - Investigadora auxiliar
 
-19025480 - Ulrich Wahl - Inv Prin Han ou Agre.»
+[número] - [nome] - [nome] ou Agre.»
 
 29 de setembro de 2023. - A Vice-Presidente para a Gestão Administrativa, Prof.ª Helena Geirinhas Ramos.
 

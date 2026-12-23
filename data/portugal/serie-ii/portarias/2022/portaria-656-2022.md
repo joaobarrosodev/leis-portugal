@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ A Casa das Cortes constitui um solar de fundação seiscentista e tipologia mane
 
 No interior, destaca-se uma série de salas em sequência, com tetos de masseira e conversadeiras, incluindo um salão decorado com armário-oratório de talha dourada com quatro pinturas em tábua que, juntamente com outros elementos distribuídos pela casa, justifica a excecionalidade do património móvel integrado deste solar.
 
-A Capela de São Pedro, implantada numa cota inferior à casa, e coeva da sua construção, é antecedida por alpendre com telheiro e púlpito em granito, possuindo no interior altar com frontal de madeira policromada e pedra tumular de Pedro Fernandes, presumível instituidor da propriedade.
+A Capela de São Pedro, implantada numa cota inferior à casa, e coeva da sua construção, é antecedida por alpendre com telheiro e púlpito em granito, possuindo no interior altar com frontal de madeira policromada e pedra tumular de [nome], presumível instituidor da propriedade.
 
 O conjunto, que sofreu algumas obras de reforma e ampliação no século xviii, permanece habitado pela família dos primeiros proprietários, conservando igualmente as características agrícolas ancestrais que nortearam a sua edificação, sendo de realçar a sua condição de testemunho intacto da arquitetura senhorial e da paisagem minhota.
 

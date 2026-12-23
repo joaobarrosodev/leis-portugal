@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -353,13 +355,13 @@ Porto, 12 de março de 2014.
 
 Pela Entidade Empregadora Pública,
 
-Junta de Freguesia de Campanhã, o Presidente - Ernesto Fortunato Neves dos Santos.
+Junta de Freguesia de Campanhã, o Presidente - [nome].
 
 Pela Associação Sindical,
 
 Pelo Sindicato do Quadros Técnicos do Estado e Entidades Com Fins Públicos:
 
-Jorge Manuel do Vale Alves Pereira (Vice-Presidente) e Maria Manuela Brito da Cruz e Silva (Dirigente).
+[nome] (Vice-Presidente) e [nome] (Dirigente).
 
 Depositado em 18 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 438/2015, a fls. 93 do Livro n.º 1.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -213,17 +215,17 @@ Presidente: Prof. Doutor Jorge Manuel Moreira Gonçalves, Vice-Reitor da Univers
 
 Vogais:
 
-Prof. Doutor António Beça Gonçalves Porto, professor catedrático da Faculdade de Ciências da Universidade do Porto;
+Prof. Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade do Porto;
 
-Prof. Doutor Ernesto Jorge Fernandes Costa, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Prof. [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Prof. Doutor João Paulo Marques da Silva, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa;
+Prof. [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa;
 
-Prof. Doutor José Augusto Legatheaux Martins, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Prof. [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Prof. Doutor José Júlio Alves Alferes, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Prof. [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Prof. Doutor Paulo Jorge Esteves Veríssimo, professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
+Prof. [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
 
 VIII - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove ativamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

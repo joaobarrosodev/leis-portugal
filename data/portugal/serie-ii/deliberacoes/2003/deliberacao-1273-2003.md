@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1273/2003. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 10 de Julho de 2003:
 
-Rui Miguel Ferreira Horta, auxiliar de apoio e vigilância do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - exonerado, por ter optado pelo regime de contrato individual de trabalho por tempo indeterminado, da categoria de assistente administrativo, com efeitos a partir de 1 de Agosto de 2003.
+[nome], auxiliar de apoio e vigilância do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - exonerado, por ter optado pelo regime de contrato individual de trabalho por tempo indeterminado, da categoria de assistente administrativo, com efeitos a partir de 1 de Agosto de 2003.
 
 7 de Agosto de 2003. - O chefe de Repartição de Pessoal, António Martins da Silva.

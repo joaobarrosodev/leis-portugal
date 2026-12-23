@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1611048:por
 title: Deliberação n.º 854/2012
 short_title: null
-summary: Nomeação, em regime de substituição, do engenheiro Paulo Renato Marques Pinto para o lugar de coordenador do Gabinete
-  de Sistemas e Tecnologias de Informação
+summary: Nomeação, em regime de substituição, do engenheiro [nome] para o lugar de coordenador do Gabinete de Sistemas e Tecnologias
+  de Informação
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,9 +119,9 @@ No desenvolvimento do citado diploma, o [Decreto-Lei n.º 34/2012](https://diari
 
 Importa pois, proceder à nomeação dos titulares dos cargos de direção intermédia de 2.º grau a fim de garantir o normal funcionamento das unidades nucleares criadas.
 
-Considerando que o Engenheiro Paulo Renato Marques Pinto, do mapa de pessoal do Instituto Nacional de Emergência Médica (INEM), I. P., é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenador do Gabinete de Sistemas e Tecnologias de Informação, como resulta da súmula curricular anexa à presente Deliberação,
+Considerando que o Engenheiro [nome], do mapa de pessoal do Instituto Nacional de Emergência Médica (INEM), I. P., é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenador do Gabinete de Sistemas e Tecnologias de Informação, como resulta da súmula curricular anexa à presente Deliberação,
 
-Nos termos e ao abrigo do disposto nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril, e [64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, o Conselho Diretivo nomeia, em regime de substituição, o Engenheiro Paulo Renato Marques Pinto para o lugar de Coordenador do Gabinete de Sistemas e Tecnologias de Informação, do mapa de pessoal do Instituto Nacional de Emergência Médica (INEM), I. P.
+Nos termos e ao abrigo do disposto nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril, e [64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, o Conselho Diretivo nomeia, em regime de substituição, o Engenheiro [nome] para o lugar de Coordenador do Gabinete de Sistemas e Tecnologias de Informação, do mapa de pessoal do Instituto Nacional de Emergência Médica (INEM), I. P.
 
 A presente nomeação produz efeitos a 29 de maio de 2012.
 
@@ -127,7 +129,7 @@ A presente nomeação produz efeitos a 29 de maio de 2012.
 
 Súmula curricular
 
-Nome: Paulo Renato Marques Pinto.
+Nome: [nome].
 
 Data de nascimento: [data].
 

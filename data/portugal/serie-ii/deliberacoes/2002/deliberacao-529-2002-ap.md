@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 529/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 7 de Dezembro de 2001, foi autorizada a atribuição do regime de horário acrescido, quarenta e duas horas semanais, pelo período de um ano, com início em 8 de Janeiro de 2002, aos enfermeiros a seguir identificados, da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Águas Santas:
 
-Carmen Maria Ferreira da Rocha, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Cremilde do Carmo Rodrigues Mota Vieira, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Pedro Alexandre Moutinho de Oliveira, enfermeiro.
+[nome], enfermeiro.
 
 29 de Janeiro de 2002. - Pelo Coordenador, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

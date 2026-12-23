@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -96,10 +98,10 @@ validation:
 
 # Despacho (extrato) n.º 5976/2024
 
-Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, por despacho, datado de 15 de abril de 2024, do Presidente do Grupo Parlamentar do CHEGA, Deputado Pedro Pinto, são nomeados, com efeitos a 18 de abril de 2024:
+Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, por despacho, datado de 15 de abril de 2024, do Presidente do Grupo Parlamentar do CHEGA, Deputado [nome], são nomeados, com efeitos a 18 de abril de 2024:
 
-Carolina Marinho Pereira, para o cargo de assessora jurídica;
+[nome], para o cargo de assessora jurídica;
 
-Isabella Sales Baltazar, para o cargo de assessor;
+[nome], para o cargo de assessor;
 
-João Maria Charneca Condesso, para o cargo de assessor financeiro.
+[nome], para o cargo de assessor financeiro.

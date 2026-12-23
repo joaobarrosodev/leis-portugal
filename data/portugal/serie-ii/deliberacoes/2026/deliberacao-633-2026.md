@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1128499584:por
 title: Deliberação n.º 633/2026
 short_title: null
-summary: Designação em regime de substituição da licenciada Sara Luísa Simões Gameiro de Sousa Figueiredo, como chefe da Divisão
-  de Recursos Humanos.
+summary: Designação em regime de substituição da licenciada [nome], como chefe da Divisão de Recursos Humanos.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +92,15 @@ validation:
 
 # Deliberação n.º 633/2026
 
-Designação em regime de substituição da Lic. Sara Luísa Simões Gameiro de Sousa Figueiredo, como Chefe da Divisão de Recursos Humanos
+Designação em regime de substituição da Lic. [nome], como Chefe da Divisão de Recursos Humanos
 
-Em cumprimento do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna -se público, que o Conselho Diretivo, na sua reunião de 16 de dezembro de 2025, ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, deliberou proceder à designação em regime de substituição, da Lic. Sara Luísa Simões Gameiro de Sousa Figueiredo, no cargo de Dirigente Intermédio de 2.º Grau, Chefe da Divisão de Recursos Humanos (DivRH), do Instituto Português do Mar e da Atmosfera, I. P., com efeitos a 1 de janeiro de 2026.
+Em cumprimento do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna -se público, que o Conselho Diretivo, na sua reunião de 16 de dezembro de 2025, ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, deliberou proceder à designação em regime de substituição, da Lic. [nome], no cargo de Dirigente Intermédio de 2.º Grau, Chefe da Divisão de Recursos Humanos (DivRH), do Instituto Português do Mar e da Atmosfera, I. P., com efeitos a 1 de janeiro de 2026.
 
 Em cumprimento do disposto no n.º 11 do citado preceito legal, publicita-se a nota relativa ao currículo académico e profissional da designada:
 
 Dados Pessoais:
 
-Nome: Sara Luísa Simões Gameiro de Sousa Figueiredo
+Nome: [nome]
 
 Data de nascimento: [data]
 

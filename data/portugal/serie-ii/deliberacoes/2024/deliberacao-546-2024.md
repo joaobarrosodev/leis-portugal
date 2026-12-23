@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,17 +105,17 @@ Por conseguinte, em reunião realizada no passado dia 14 de março de 2024, ao a
 
 2 - A equipa tem como objetivo executar o Plano Plurianual de Investimentos para 2024-2026, preparar os Planos de Obras anuais e elaborar os respetivos relatórios finais de concretização, bem como assegurar a dimensão de empreitadas das candidaturas a financiamentos externos.
 
-3 - Designar o Eng.º Hélder António Carvalho Sousa para coordenador da equipa multidisciplinar, sendo que para efeitos remuneratórios é equiparado ao cargo de direção intermédia de 3.º grau, nos termos do previsto no artigo 3.º dos Estatutos.
+3 - Designar o Eng.º [nome] para coordenador da equipa multidisciplinar, sendo que para efeitos remuneratórios é equiparado ao cargo de direção intermédia de 3.º grau, nos termos do previsto no artigo 3.º dos Estatutos.
 
 4 - A equipa é constituída pelos seguintes colaboradores do mapa de pessoal da CPL, I. P.
 
-Engenheiro António José Lopes Santos;
+Engenheiro [nome];
 
-Arquiteto Alfredo Serafim Campos Soares Pereira da Silva;
+Arquiteto [nome];
 
-Arquiteto Alexandre Manuel De Sousa Soares Pereira Louro;
+Arquiteto [nome];
 
-Dr.ª Vanda Maria Cotrim Aires Marques.
+Dr.ª [nome].
 
 2 de abril de 2024. - O Vogal do Conselho Diretivo, José Manuel Martins Lucas.
 

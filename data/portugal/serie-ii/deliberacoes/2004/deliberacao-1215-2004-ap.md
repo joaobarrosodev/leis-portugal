@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1215/2004 - AP. - Por deliberação do conselho de administração de 3 de Junho de 2004:
 
-Sónia Maria Mangericão Leite Gonçalves, assistente principal de saúde, ramo de psicologia clínica - autorizada equiparação a bolseiro no País a tempo parcial, pelo período de quatro meses, com início a partir de 1 de Junho de 2004, de acordo com o disposto no n.º 1 do artigo 1.º do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de Agosto. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente principal de saúde, ramo de psicologia clínica - autorizada equiparação a bolseiro no País a tempo parcial, pelo período de quatro meses, com início a partir de 1 de Junho de 2004, de acordo com o disposto no n.º 1 do artigo 1.º do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de Agosto. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 11 de Junho de 2004. - O Vogal Executivo, Nuno Valença Ferreira.

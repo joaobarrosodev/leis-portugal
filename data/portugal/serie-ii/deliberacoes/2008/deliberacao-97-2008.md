@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,19 +162,19 @@ c) Curriculum vitae (três exemplares);
 
 10 - Composição do júri:
 
-Presidente - António Augusto Peres Cunha Barata - Administrador Hospitalar
+Presidente - [nome] - Administrador Hospitalar
 
 Vogais efectivos:
 
-Maria José Bastos Ferreira Braga Veiga - Chefe de Secção
+[nome] - Chefe de Secção
 
-Adosinda Maria Carvalho Gomes Sousa - Assistente Administrativo Especialista
+[nome] - Assistente Administrativo Especialista
 
 Vogais suplentes:
 
-Josefina Silva Vieira Costa Varandas - Assistente Administrativo Especialista
+[nome] - Assistente Administrativo Especialista
 
-Maria Madalena da Rocha Fernandes - Assistente Administrativo Especialista
+[nome] - Assistente Administrativo Especialista
 
 11 - O presidente do júri, nas suas faltas e impedimentos, será substituído pelo 1.º vogal efectivo.
 

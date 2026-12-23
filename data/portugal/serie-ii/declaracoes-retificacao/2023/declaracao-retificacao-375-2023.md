@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Declaração de retificação do [Aviso n.º 7741/2023](https://diariodarepublic
 
 Tendo a publicação do [Aviso n.º 7741/2023](https://diariodarepublica.pt/dr/detalhe/aviso/7741-2023-211800038), no Diário da República, 2.ª série, n.º 74, de 14 de abril de 2023, referente à conclusão com sucesso do período experimental para ocupação de seis postos de trabalho, saído com inexatidão, declara-se que o referido aviso deve ter a seguinte redação:
 
-Onde se lê «Conclusão do período experimental para ocupação de seis postos de trabalho na carreira e categoria de assistente operacional» deve ler-se «Conclusão do período experimental para ocupação de seis postos de trabalho na carreira e categoria de assistente operacional e técnico superior» e onde se lê «Ana Isabel Milhanas Machado, Assistente Operacional, obteve a avaliação final de 19,48 valores» deve ler-se «Ana Isabel Milhanas Machado, técnica superior, obteve a avaliação final de 19,48 valores».
+Onde se lê «Conclusão do período experimental para ocupação de seis postos de trabalho na carreira e categoria de assistente operacional» deve ler-se «Conclusão do período experimental para ocupação de seis postos de trabalho na carreira e categoria de assistente operacional e técnico superior» e onde se lê «[nome], Assistente Operacional, obteve a avaliação final de 19,48 valores» deve ler-se «[nome], técnica superior, obteve a avaliação final de 19,48 valores».
 
 24 de abril de 2023. - O Presidente da Junta de Freguesia, Pedro Costa.
 

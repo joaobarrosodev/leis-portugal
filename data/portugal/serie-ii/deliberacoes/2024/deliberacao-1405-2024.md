@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -204,7 +206,7 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 3 - Delegar no presidente do conselho diretivo, Rui Manuel da Costa Martinho, com a faculdade de subdelegar, as competências para, conjuntamente com outro membro do conselho diretivo, autorizar as despesas e o pagamento previstas nos n.os1.1 a 1.3 até aos limites de € 249 000,00, € 299 000,00 e € 997 000, 00, respetivamente, ao abrigo do n.º 3 do artigo 38.º da LQIP.
 
-4 - Delegar no vice-presidente e no vogal do conselho diretivo, respetivamente, Nuno Alexandre Baltazar de Sousa Moreira e Hugo Alberto Cordeiro Lobo com a faculdade de subdelegar, as competências para, individualmente:
+4 - Delegar no vice-presidente e no vogal do conselho diretivo, respetivamente, [nome] com a faculdade de subdelegar, as competências para, individualmente:
 
 4.1 - Autorizar as despesas com a aquisição de bens e serviços, no âmbito do orçamento de funcionamento, de acordo com as suas atribuições e competências e outorgar ou denunciar os contratos de aquisição de bens e serviços, até ao limite de € 100 000,00, nos termos da alínea b) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, conjugado com o n.º 3 do artigo 109.º do CCP;
 
@@ -212,17 +214,17 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 4.3 - Autorizar as despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, até ao limite de € 500 000,00, nos termos da alínea b) do n.º 3 do artigo 17.º do mesmo [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), conjugado com o n.º 3 do artigo 109.º do CCP.
 
-5 - Delegar no vice-presidente e no vogal do conselho diretivo, respetivamente, Nuno Alexandre Baltazar de Sousa Moreira e Hugo Alberto Cordeiro Lobo com a faculdade de subdelegar, as competências para, conjuntamente com outro membro do conselho diretivo, movimentar as contas bancárias tituladas pelo IFAP, I. P., no IGCP, E. P.E ou em outras instituições bancárias, para sacar e endossar cheques, emitir ordens de transferência e, em geral, assinar e praticar tudo o necessário ao mencionado fim de movimentação dessas contas.
+5 - Delegar no vice-presidente e no vogal do conselho diretivo, respetivamente, [nome] com a faculdade de subdelegar, as competências para, conjuntamente com outro membro do conselho diretivo, movimentar as contas bancárias tituladas pelo IFAP, I. P., no IGCP, E. P.E ou em outras instituições bancárias, para sacar e endossar cheques, emitir ordens de transferência e, em geral, assinar e praticar tudo o necessário ao mencionado fim de movimentação dessas contas.
 
-6 - Delegar no vice-presidente e no vogal do conselho diretivo, respetivamente, Nuno Alexandre Baltazar de Sousa Moreira e Hugo Alberto Cordeiro Lobo com a faculdade de subdelegar, as competências para, conjuntamente com outro membro do conselho diretivo, autorizar as despesas previstas nos n.os4.1. a 4.3. até aos limites de € 150 000,00, € 250 000,00 e € 750 000,00, respetivamente, ao abrigo do n.º 3 do artigo 38.º da LQIP.
+6 - Delegar no vice-presidente e no vogal do conselho diretivo, respetivamente, [nome] com a faculdade de subdelegar, as competências para, conjuntamente com outro membro do conselho diretivo, autorizar as despesas previstas nos n.os4.1. a 4.3. até aos limites de € 150 000,00, € 250 000,00 e € 750 000,00, respetivamente, ao abrigo do n.º 3 do artigo 38.º da LQIP.
 
-7 - Delegar no presidente, no vice-presidente e no vogal do conselho diretivo, respetivamente, Rui Manuel da Costa Martinho, Nuno Alexandre Baltazar de Sousa Moreira e Hugo Alberto Cordeiro Lobo com a faculdade de subdelegar, as competências para individualmente:
+7 - Delegar no presidente, no vice-presidente e no vogal do conselho diretivo, respetivamente, Rui Manuel da Costa Martinho, [nome] com a faculdade de subdelegar, as competências para individualmente:
 
 7.1 - Autorizar deslocações em serviço de trabalhadores que exercem funções públicas no IFAP, I. P., bem como, todas as correspondentes despesas associadas a essas deslocações, designadamente ajudas de custo, despesas de transporte e despesas de alojamento e refeições, se for o caso, nos termos do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril, na sua redação atual, e do [Decreto-Lei n.º 192/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1995-484656), de 26 de julho, na sua redação atual;
 
 7.2 - Autorizar a prestação e o pagamento de trabalho extraordinário, nos termos do n.º 2 do artigo 120.º da Lei Geral de Trabalho em Funções Públicas (LTFP), aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual.
 
-8 - Subdelegar no presidente, no vice-presidente e no vogal do conselho diretivo, respetivamente, Rui Manuel da Costa Martinho, Nuno Alexandre Baltazar de Sousa Moreira e Hugo Alberto Cordeiro Lobo com a faculdade de subdelegar, as competências para individualmente:
+8 - Subdelegar no presidente, no vice-presidente e no vogal do conselho diretivo, respetivamente, Rui Manuel da Costa Martinho, [nome] com a faculdade de subdelegar, as competências para individualmente:
 
 8.1 - Autorizar o uso de telemóvel, nos termos do disposto no n.º 6 da [Resolução do Conselho de Ministros n.º 112/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/112-2002-173075), de 24 de agosto;
 
@@ -230,7 +232,7 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 8.3 - Autorizar, em casos excecionais de representação, que os encargos com o alojamento e alimentação inerentes a deslocações em território nacional, em serviço público possam ser satisfeitos contra documento comprovativo das despesas efetuadas, não havendo, nesse caso, lugar ao abono de ajudas de custo, nos termos do artigo 33.º do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril, na sua redação atual, conjugado com a [Resolução do Conselho de Ministros n.º 51/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/51-2006-660728), de 5 de maio;
 
-9 - Delegar no vice-presidente do conselho diretivo, Nuno Alexandre Baltazar de Sousa Moreira, com a faculdade de subdelegar, as competências para:
+9 - Delegar no vice-presidente do conselho diretivo, [nome], com a faculdade de subdelegar, as competências para:
 
 9.1 - Dirigir e acompanhar as atividades desenvolvidas pelo Departamento de Apoios ao Investimento (DAI), pelo Departamento de Controlo (DCO), pelo Departamento de Gestão e Controlo Integrado (DGI) e pelo Departamento de Sistemas de Informação (DSI) e a superintendência do Plano de Recuperação e Resiliência (PRR);
 
@@ -256,7 +258,7 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 9.12 - Autorizar as aquisições e renovações de licenças de software informático até ao limite de € 10 000,00, nos termos do n.º 4 do artigo 4.º-A do [Decreto-Lei n.º 107/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2012-551977), de 18 de maio, aditado pela [Lei n.º 83-C/2013](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), de 31 de dezembro;
 
-10 - Delegar no vogal do conselho diretivo, Hugo Alberto Cordeiro Lobo, com a faculdade de subdelegar, as competências para:
+10 - Delegar no vogal do conselho diretivo, [nome], com a faculdade de subdelegar, as competências para:
 
 10.1 - Dirigir e acompanhar as atividades desenvolvidas pelo Gabinete de Planeamento Estratégico (GPE), pelo Departamento de Apoios de Mercado (DAM), pelo Departamento de Administração e Gestão de Recursos (DGR) e pelo Departamento Financeiro (DFI) e as atividades relativas ao IFAP, I. P. enquanto Autoridade de Certificação do MAR 2020 e 2030;
 
@@ -294,15 +296,15 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 10.18 - Autorizar alterações orçamentais, que se revelem necessárias, nos termos e de acordo com a lei do orçamento e a lei de execução do orçamento.
 
-11 - Subdelegar no vogal do conselho diretivo, Hugo Alberto Cordeiro Lobo, com a faculdade de subdelegar, as competências para autorizar a assunção de compromissos plurianuais nos termos da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, que aprova as regras aplicáveis à assunção de compromissos e aos pagamentos em atraso das entidades públicas, na sua redação atual, conjugada com o artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, na sua redação atual.
+11 - Subdelegar no vogal do conselho diretivo, [nome], com a faculdade de subdelegar, as competências para autorizar a assunção de compromissos plurianuais nos termos da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, que aprova as regras aplicáveis à assunção de compromissos e aos pagamentos em atraso das entidades públicas, na sua redação atual, conjugada com o artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, na sua redação atual.
 
 12 - Designar, nos termos do artigo 42.º do CPA, os seguintes substitutos dos elementos do conselho diretivo:
 
-12.1 - O Presidente, Rui Manuel da Costa Martinho é substituído pelo Vice-Presidente, Nuno Alexandre Baltazar de Sousa Moreira;
+12.1 - O Presidente, Rui Manuel da Costa Martinho é substituído pelo Vice-Presidente, [nome];
 
-12.2 - O Vice-Presidente, Nuno Alexandre Baltazar de Sousa Moreira é substituído pelo Vogal, Hugo Alberto Cordeiro Lobo;
+12.2 - O Vice-Presidente, [nome] é substituído pelo Vogal, [nome];
 
-12.3 - O Vogal, Hugo Alberto Cordeiro Lobo é substituído pelo Presidente, Rui Manuel da Costa Martinho.
+12.3 - O Vogal, [nome] é substituído pelo Presidente, Rui Manuel da Costa Martinho.
 
 13 - Determinar que a presente deliberação entra em vigor no dia seguinte ao da sua publicação e produz efeitos a 2 de abril de 2024, sendo que em relação às matérias das alíneas 1.13, 9.10 e 10.10 produz efeitos a 16 de agosto de 2024, ficando ratificados todos os atos praticados no âmbito das competências abrangidas pela presente deliberação, desde aquelas datas até à sua entrada em vigor.
 

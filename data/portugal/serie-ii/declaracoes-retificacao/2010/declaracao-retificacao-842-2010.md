@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 842/2010
 
 Rectifica-se o aviso n.º 7996/2010, publicado no Diário da República, 2.ª série, n.º 77, de 21 de Abril de 2010. Assim, no n.º 16, onde se lê «Junta de Freguesia de Machico e disponibilizada na página electrónica www.jf-machico.pt» deve ler-se «Município de Machico e disponibilizada na página electrónica www.cm-machico.pt».
 
-No n.º 20, onde se lê «Presidente - Nélio Fernando Nunes Alves - Vereador» deve ler-se «Presidente - António Joaquim da Silva Ferreira, chefe de divisão».
+No n.º 20, onde se lê «Presidente - [nome] - Vereador» deve ler-se «Presidente - [nome], chefe de divisão».
 
 21 de Abril de 2010. - O Presidente da Câmara, Emanuel Sabino Vieira Gomes.
 

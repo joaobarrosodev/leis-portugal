@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 15/2000 - AP. - Por deliberação do conselho de administração de 21 de Outubro de 1999:
 
-Carla Maria Rodrigues Parente de Brito Machado da Silva, enfermeira especialista, área de enfermagem de reabilitação, e Maria Manuela Gonçalves Brito, enfermeira especialista, área de enfermagem médico-cirúrgica - autorizadas a praticar o regime de trabalho de horário acrescido, 42 horas semanais, com início em 1 de Dezembro de 1999, por um período de seis meses, que poderá ser prorrogado mediante avaliação global de desempenho e de resultado.
+[nome], enfermeira especialista, área de enfermagem de reabilitação, e [nome], enfermeira especialista, área de enfermagem médico-cirúrgica - autorizadas a praticar o regime de trabalho de horário acrescido, 42 horas semanais, com início em 1 de Dezembro de 1999, por um período de seis meses, que poderá ser prorrogado mediante avaliação global de desempenho e de resultado.
 
-2 de Dezembro de 1999. - A Enfermeira-Directora do Serviço de Enfermagem, Maria Manuela Magalhães Pontes.
+2 de Dezembro de 1999. - A Enfermeira-Directora do Serviço de Enfermagem, [nome].

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,9 +120,9 @@ Nos termos das disposições legais em vigor, nomeadamente o [Decreto-Lei n.º 7
 
 1 - O presente regulamento visa estabelecer as normas regulamentares do Programa Doutoral conjunto em Química Sustentável, desenvolvendo e complementando os regulamentos gerais internos dos Terceiros Ciclos de Estudos da Universidade Nova de Lisboa, Universidade do Porto e Universidade de Aveiro.
 
-2 - A Universidade Nova de Lisboa, através da sua Faculdade de Ciências e Tecnologia e do Instituto de Tecnologia Química Biológica António Xavier, a Universidade do Porto, através das suas Faculdades de Ciências e de Farmácia e do Instituto de Ciências Biomédicas de Abel Salazar, e a Universidade de Aveiro instituíram o Programa Doutoral conjunto em Química Sustentável, abaixo designado abreviadamente por Programa.
+2 - A Universidade Nova de Lisboa, através da sua Faculdade de Ciências e Tecnologia e do Instituto de Tecnologia Química Biológica [nome], a Universidade do Porto, através das suas Faculdades de Ciências e de Farmácia e do Instituto de Ciências Biomédicas de Abel Salazar, e a Universidade de Aveiro instituíram o Programa Doutoral conjunto em Química Sustentável, abaixo designado abreviadamente por Programa.
 
-3 - Colaboram neste Programa as seguintes unidades de investigação: na Universidade de Aveiro, o Centro de Investigação em Materiais Cerâmicos e Compósitos - CICECO, a Unidade de Investigação Química Orgânica, Produtos Naturais e Agroalimentares - QOPNA, e o Centro de Estudos do Ambiente e do Mar - CESAM; na Universidade Nova de Lisboa, o Instituto de Tecnologia Química e Biológica António Xavier - ITQB; na Universidade do Porto o Centro de Investigação em Química - CIQUP, bem como o REQUIMTE - Laboratório Associado para a Química Verde, unidade da Universidade Nova de Lisboa e da Universidade do Porto.
+3 - Colaboram neste Programa as seguintes unidades de investigação: na Universidade de Aveiro, o Centro de Investigação em Materiais Cerâmicos e Compósitos - CICECO, a Unidade de Investigação Química Orgânica, Produtos Naturais e Agroalimentares - QOPNA, e o Centro de Estudos do Ambiente e do Mar - CESAM; na Universidade Nova de Lisboa, o Instituto de Tecnologia Química e Biológica [nome] - ITQB; na Universidade do Porto o Centro de Investigação em Química - CIQUP, bem como o REQUIMTE - Laboratório Associado para a Química Verde, unidade da Universidade Nova de Lisboa e da Universidade do Porto.
 
 ###### Artigo 2.º — Atribuição do grau
 

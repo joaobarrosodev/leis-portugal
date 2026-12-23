@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3097320:por
 title: Portaria n.º 658/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional, 2.ª classe, ao capitão-de-fragata Pedro Alexandre Rodeia Ribeiro
+summary: Concessão da medalha da defesa nacional, 2.ª classe, ao capitão-de-fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Portaria n.º 658/2011
 
-Louvo o capitão-de-fragata, NII 20185, Pedro Alexandre Rodeia Ribeiro pelo zelo e forma honrosa como, desde 26 de Outubro de 2009, desempenhou as exigentes funções de assessor militar no meu Gabinete, assegurando a ligação à Marinha.
+Louvo o capitão-de-fragata, NII [número], [nome] pelo zelo e forma honrosa como, desde 26 de Outubro de 2009, desempenhou as exigentes funções de assessor militar no meu Gabinete, assegurando a ligação à Marinha.
 
-O conhecimento e experiência adquiridos pelo comandante Pedro Alexandre Rodeia Ribeiro ao longo de uma carreira diversificada conferem-lhe uma visão transversal sobre toda a Marinha, tendo a sua participação no acompanhamento dos processos relacionados com esse ramo emitido competentes e bem fundamentados pareceres, revelando uma elevada competência técnico-profissional, contribuindo para os respectivos processos de decisão de forma rigorosa e sempre oportuna.
+O conhecimento e experiência adquiridos pelo comandante [nome] ao longo de uma carreira diversificada conferem-lhe uma visão transversal sobre toda a Marinha, tendo a sua participação no acompanhamento dos processos relacionados com esse ramo emitido competentes e bem fundamentados pareceres, revelando uma elevada competência técnico-profissional, contribuindo para os respectivos processos de decisão de forma rigorosa e sempre oportuna.
 
-O comandante Pedro Alexandre Rodeia Ribeiro desenvolveu um trabalho muito meritório e digno de registo. A sua sólida formação moral e intelectual, primando por uma atitude de grande determinação e espírito de iniciativa, permitiu-lhe afirmar-se como uma referência de dinamismo, capacidade de organização e vontade de bem servir.
+O comandante [nome] desenvolveu um trabalho muito meritório e digno de registo. A sua sólida formação moral e intelectual, primando por uma atitude de grande determinação e espírito de iniciativa, permitiu-lhe afirmar-se como uma referência de dinamismo, capacidade de organização e vontade de bem servir.
 
 Preparou e coordenou diversas actividades de natureza protocolar, visitas e deslocações presididas ou com a participação do Ministro da Defesa Nacional, tendo revelado uma especial perspicácia para percepcionar a essência das várias envolventes, com grande sentido prático e objectivo, atenção aos detalhes e grande consistência de actuação.
 
@@ -98,11 +100,11 @@ Supervisionou as actividades relacionadas com o Centro de Mensagens, assim como 
 
 Acompanhou ainda importantes dossiers, designadamente no âmbito dos sistemas de busca e salvamento, mas também de outros processos conduzidos no âmbito interno do Ministério da Defesa Nacional.
 
-A par da sua excelência profissional, patente na eficácia do seu desempenho, é também com grande satisfação que sublinho o sentido humano, a sensibilidade e fácil relacionamento pessoal do comandante Pedro Alexandre Rodeia Ribeiro, cativando as pessoas de forma natural e contribuindo para um excelente ambiente no Gabinete.
+A par da sua excelência profissional, patente na eficácia do seu desempenho, é também com grande satisfação que sublinho o sentido humano, a sensibilidade e fácil relacionamento pessoal do comandante [nome], cativando as pessoas de forma natural e contribuindo para um excelente ambiente no Gabinete.
 
-Pelas razões expostas, é muito grato ao Ministro da Defesa Nacional reconhecer publicamente o elevado nível de desempenho do comandante Pedro Alexandre Rodeia Ribeiro, que, com elevada competência técnica e relevantes qualidades pessoais, contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões expostas, é muito grato ao Ministro da Defesa Nacional reconhecer publicamente o elevado nível de desempenho do comandante [nome], que, com elevada competência técnica e relevantes qualidades pessoais, contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 2.ª classe, ao capitão-de-fragata Pedro Alexandre Rodeia Ribeiro.
+Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 2.ª classe, ao capitão-de-fragata [nome].
 
 16 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

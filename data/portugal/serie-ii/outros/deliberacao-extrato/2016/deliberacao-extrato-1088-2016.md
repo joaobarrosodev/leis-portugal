@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -250,19 +252,19 @@ E) Mantêm-se as Equipas de Comunicação e Recursos Humanos com os dirigentes a
 
 F) São designados:
 
-a) Chefe de Equipa de Relações Internacionais: Cláudia Isabel Silvério Gonçalves Barroso;
+a) Chefe de Equipa de Relações Internacionais: [nome];
 
-b) Diretor de Sistemas de Informação: Gil Alexandre Oliveira Vieira;
+b) Diretor de Sistemas de Informação: [nome];
 
-c) Chefe de Equipa de Infraestruturas Tecnológicas: Pedro Miguel Soares da Silva;
+c) Chefe de Equipa de Infraestruturas Tecnológicas: [nome];
 
-d) Chefe de Equipa de Governo Eletrónico: Paulo Alexandre da Silva Pacheco Lobo;
+d) Chefe de Equipa de Governo Eletrónico: [nome];
 
-e) Chefe de Equipa de Projetos e Políticas de Tecnologias de Informação e Comunicação (TIC): Maria Isabel da Costa Baía;
+e) Chefe de Equipa de Projetos e Políticas de Tecnologias de Informação e Comunicação (TIC): [nome];
 
-f) Chefe de Equipa de Plataformas de Licenciamento: Jorge Manuel Coutinho Cabrita de Sousa;
+f) Chefe de Equipa de Plataformas de Licenciamento: [nome];
 
-g) Chefe de Equipa de Simplificação e Participação Pública: Ana Sofia Fernandes Figueiredo Martins.
+g) Chefe de Equipa de Simplificação e Participação Pública: [nome].
 
 G) Nos termos do n.º 5 do artigo 1.º da Portaria n.º 92/2010, de 12 de fevereiro, determina-se que o Diretor de Sistemas de Informação e a Chefe de Equipa de Simplificação e Participação Pública são equiparados, para efeitos de remuneração, a cargo de direção intermédia de 1.º grau e os restantes a cargo de direção intermédia de 2.º grau.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 659/2015
 
-O monumental pórtico do antigo Convento de São Domingos, atribuído a Nicolau Chanterene e oriundo da demolida Igreja de São Domingos, constitui um dos mais destacados portais do renascimento português. Datado dos anos 30 do século XVI, e atribuído à fase eborense de Chanterene, a última e mais notável etapa da sua carreira artística, dá acesso desde 1940 ao cemitério público instalado em 1839 na cerca do antigo Convento de Nossa Senhora dos Remédios de Évora, fundado no início do século XVII junto à Porta de Alconchel, fora das muralhas da cidade, e entregue à autarquia após a extinção das Ordens Religiosas.
+O monumental pórtico do antigo Convento de São Domingos, atribuído a [nome] e oriundo da demolida Igreja de São Domingos, constitui um dos mais destacados portais do renascimento português. Datado dos anos 30 do século XVI, e atribuído à fase eborense de Chanterene, a última e mais notável etapa da sua carreira artística, dá acesso desde 1940 ao cemitério público instalado em 1839 na cerca do antigo Convento de Nossa Senhora dos Remédios de Évora, fundado no início do século XVII junto à Porta de Alconchel, fora das muralhas da cidade, e entregue à autarquia após a extinção das Ordens Religiosas.
 
 A classificação do Pórtico do antigo Convento de São Domingos reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio do respetivo criador, ao seu interesse como testemunho simbólico ou religioso, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

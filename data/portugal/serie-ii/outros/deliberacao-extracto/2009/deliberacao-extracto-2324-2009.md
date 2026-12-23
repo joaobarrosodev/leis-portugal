@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,61 +94,61 @@ validation:
 
 Em 15 de Julho de 2009, o conselho de administração do Centro Hospitalar de Lisboa Central, E.P.E. deliberou, na sequência de concurso interno de acesso limitado, celebrar contrato de trabalho em funções públicas, por tempo indeterminado, com os Assistentes Técnicos infra, ao abrigo do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, ficando posicionados entre a 4.ª e a 5.ª posição, nível remuneratório entre 9 e 10, com efeitos reportados a 1 de Julho de 2009:
 
-Alexandra Isabel Ruas Belchior.
+[nome].
 
-Maria João Martins Paulo Afonso.
+[nome].
 
-Cristina Maria Corêta Miguel Marques Soares.
+[nome].
 
-Ana Maria Martins Cabrita de Almeida Ramos.
+[nome].
 
-Marina Carla Francisco Manuel.
+[nome].
 
-Carla Alexandra Torres do Carmo Almeida.
+[nome].
 
-Graciete de Fátima Codesso Fernandes da Silva.
+[nome].
 
-Elsa Cristina de Matos Mendes Duarte.
+[nome].
 
-José Pedro Pereira Lopes.
+[nome].
 
-José Luís Dias Almeida.
+[nome].
 
-Ana Paula Vilela Martins.
+[nome].
 
-Maria Paula Santos Cordeiro Godinho.
+[nome].
 
-António Manuel Ribeiro Marreiros.
+[nome].
 
-Carla Alexandra dos Reis Loureiro Rodrigues Freire.
+[nome].
 
-Manuel José Carvalho Baptista.
+[nome].
 
-Maria de Fátima Lourenço Carvalho Salvado.
+[nome].
 
-Maria Mercês Pestana Serra Pinheiro Feio.
+[nome].
 
-Paulo Manuel Costa Vello Fernandez.
+[nome].
 
-Maria José Serra dos Santos Marques.
+[nome].
 
-Cristina Isabel Reis Tavares.
+[nome].
 
-Maria Joaquina dos Reis Henriques Moura Madeira.
+[nome].
 
 Posicionados entre a 5.ª e a 6.ª posição, nível remuneratório entre 10 e 11:
 
-Lúcia Maria Lopes Moreira Figueiredo.
+[nome].
 
-Marina Ferreira Moreira.
+[nome].
 
 Posicionados entre a 6.ª e 7.ª posição, nível remuneratório entre 11 e 12:
 
-Maria Rosa Ferreira Garcia.
+[nome].
 
-Maria Inocência Ganâncio Marques.
+[nome].
 
-Maria Leonor Dias Viegas Galamba.
+[nome].
 
 3 de Agosto de 2009. - A Directora da Área Administrativa de Recursos Humanos, Teresa Alvim.
 

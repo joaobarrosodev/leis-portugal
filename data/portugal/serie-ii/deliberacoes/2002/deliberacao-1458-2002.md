@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1458/2002. - Por deliberação de 12 de Setembro de 2002 do conselho directivo:
 
-José Pinto Rodrigues, Mariana Pais Agostinho Santos, Leónida dos Santos Nunes Coelho, Carlos José Pacheco Brás e Albertino Ribeiro Silva, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação da Guarda - nomeados assistentes administrativos especialistas do mesmo quadro, remunerados pelo escalão 6, índice 280, ficando, com a presente nomeação, posicionados no escalão 4, índice 305, considerando-se exonerados dos lugares anteriores a partir de 29 de Agosto de 2002, por ter sido declarada a urgente conveniência de serviço.
+[nome], [nome], [nome], [nome], do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação da Guarda - nomeados assistentes administrativos especialistas do mesmo quadro, remunerados pelo escalão 6, índice 280, ficando, com a presente nomeação, posicionados no escalão 4, índice 305, considerando-se exonerados dos lugares anteriores a partir de 29 de Agosto de 2002, por ter sido declarada a urgente conveniência de serviço.
 
-Maria Luísa Sousa Castanheira Saraiva, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeada assistente administrativa especialista do mesmo quadro, remunerada pelo escalão 4, índice 245, ficando, com a presente nomeação, posicionada no escalão 2, índice 270, considerando-se exonerada do lugar anterior a partir de 29 de Agosto de 2002, por ter sido declarada a urgente conveniência de serviço.
+[nome], do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeada assistente administrativa especialista do mesmo quadro, remunerada pelo escalão 4, índice 245, ficando, com a presente nomeação, posicionada no escalão 2, índice 270, considerando-se exonerada do lugar anterior a partir de 29 de Agosto de 2002, por ter sido declarada a urgente conveniência de serviço.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

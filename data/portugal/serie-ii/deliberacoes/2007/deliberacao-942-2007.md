@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:817756:por
 title: Deliberação n.º 942/2007
 short_title: null
-summary: Autorização de acumulação de funções públicas dos enfermeiros Maria José Raposo Espanhol de Brito e Jorge Miguel
-  Olho Azul do Rosário
+summary: Autorização de acumulação de funções públicas dos enfermeiros [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,11 +84,11 @@ validation:
 
 # Deliberação n.º 942/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 3 de Abril de 2007, foi autorizada a acumulação de funções públicas na Escola Superior de Saúde de Beja aos seguintes enfermeiros do quadro de pessoal do Hospital José Joaquim Fernandes, Beja:
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 3 de Abril de 2007, foi autorizada a acumulação de funções públicas na Escola Superior de Saúde de Beja aos seguintes enfermeiros do quadro de pessoal do Hospital José [nome], Beja:
 
-Enfermeira especialista Maria José Raposo Espanhol de Brito.
+Enfermeira especialista [nome].
 
-Enfermeiro graduado Jorge Miguel Olho Azul do Rosário.
+Enfermeiro graduado [nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

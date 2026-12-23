@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ relationships:
   source: null
 - type: corrected_by
   target: pt:dre:106613776:por
-  label: Declarada a retificação à área objeto da exclusão ao cadastro do Aproveitamento Hidroagrícola do Mira pelo(a) Declaração
+  label: Declarada a retificação à área objeto da exclusão ao cadastro do Aproveitamento Hidroagrícola [nome] pelo(a) Declaração
     de Retificação n.º 181/2017 - Diário da República n.º 54/2017, Série II de 2017-03-16
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao-retificacao/181-2017-106613776
   date: '2017-03-16'
@@ -104,7 +106,7 @@ validation:
 
 # Declaração n.º 5/2017
 
-Paula Sarmento, Presidente do Instituto da Conservação da Natureza e das Florestas, I. P., faz saber que, nos termos do disposto n.º 3 do artigo 121.º do Regime Jurídico dos Instrumentos de Gestão Territorial, o Conselho Diretivo, em reunião ordinária realizada no dia 1 de abril de 2016, deliberou, por unanimidade, aprovar a alteração por adaptação nos termos propostos, mediante mera declaração, das folhas 2/6 das plantas de condicionantes e de síntese do Plano de Ordenamento do Parque Natural do Sudoeste Alentejano e Costa Vicentina, aprovado pela [Resolução do Conselho de Ministros n.º 11-B/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-b-2011-337243), de 4 de fevereiro, de forma a adaptar-se à alteração do âmbito de aplicação territorial do Regulamento Definitivo do Aproveitamento Hidroagrícola do Mira, publicado no Diário da República, 2.ª série, n.º 224, de 19 de novembro de 2014, ocorrida por força do despacho de 20 de julho de 2015, da então Ministra da Agricultura e do Mar, que determinou a exclusão de 20,5062 ha ao cadastro do Aproveitamento Hidroagrícola do Mira (AHM), exarado ao abrigo do disposto nos n.os 1 e 3 do artigo 101.º do [Decreto-Lei n.º 269/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-1982-394557), de 10 de julho.
+Paula Sarmento, Presidente do Instituto da Conservação da Natureza e das Florestas, I. P., faz saber que, nos termos do disposto n.º 3 do artigo 121.º do Regime Jurídico dos Instrumentos de Gestão Territorial, o Conselho Diretivo, em reunião ordinária realizada no dia 1 de abril de 2016, deliberou, por unanimidade, aprovar a alteração por adaptação nos termos propostos, mediante mera declaração, das folhas 2/6 das plantas de condicionantes e de síntese do Plano de Ordenamento do Parque Natural do Sudoeste Alentejano e Costa Vicentina, aprovado pela [Resolução do Conselho de Ministros n.º 11-B/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-b-2011-337243), de 4 de fevereiro, de forma a adaptar-se à alteração do âmbito de aplicação territorial do Regulamento Definitivo do Aproveitamento Hidroagrícola [nome], publicado no Diário da República, 2.ª série, n.º 224, de 19 de novembro de 2014, ocorrida por força do despacho de 20 de julho de 2015, da então Ministra da Agricultura e do Mar, que determinou a exclusão de 20,5062 ha ao cadastro do Aproveitamento Hidroagrícola [nome] (AHM), exarado ao abrigo do disposto nos n.os 1 e 3 do artigo 101.º do [Decreto-Lei n.º 269/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-1982-394557), de 10 de julho.
 
 01/04/2016. - A Presidente do Conselho Diretivo, Paula Sarmento.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 52/2005. - Concurso interno geral de ingresso para o provimento de um lugar na categoria de assistente de radiologia do quadro de pessoal do Hospital Dr. Francisco Zagalo, Ovar, aberto pelo aviso n.º 8657/2004, publicado no Diário da República, 2.ª série, n.º 206, de 1 de Setembro de 2004. - Após a recepção da confirmação de cabimento orçamental pela Direcção-Geral do Orçamento e a homologação pelo conselho de administração deste Hospital em 6 de Janeiro de 2005, torna-se pública a lista de classificação final:
 
-1.º Salomé da Costa Araújo - 16,41 valores.
+1.º [nome] - 16,41 valores.
 
-2.º Mário Jorge Pureza Isaías - 14,31 valores.
+2.º [nome] - 14,31 valores.
 
 Da homologação cabe recurso, a interpor no prazo de 10 dias úteis a contar desta publicação.
 

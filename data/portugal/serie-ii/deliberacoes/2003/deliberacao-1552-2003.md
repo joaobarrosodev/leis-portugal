@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1552/2003. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 22 de Setembro de 2003:
 
-Dr. José Alberto Guedes Poças Falcão, juiz de direito, jubilado, em comissão de serviço no Tribunal Administrativo de Círculo do Porto, ao abrigo da [Lei n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/lei/3-2000-514813), de 20 de Março - dada por finda, com efeitos imediatos, a referida comissão de serviço.
+Dr. [nome], juiz de direito, jubilado, em comissão de serviço no Tribunal Administrativo de Círculo do Porto, ao abrigo da [Lei n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/lei/3-2000-514813), de 20 de Março - dada por finda, com efeitos imediatos, a referida comissão de serviço.
 
 23 de Setembro de 2003. - O Presidente, Manuel Fernando dos Santos Serra.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:784615:por
 title: Deliberação n.º 2941/2009
 short_title: null
-summary: Redução de uma hora do seu horário semanal à assistente graduada de medicina interna Dr.ª Ana Maria Franco Dias Ferreira
-  Reis
+summary: Redução de uma hora do seu horário semanal à assistente graduada de medicina interna Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Por despacho de 2 de Outubro de 2009 da vogal do conselho de administração:
 
-Ana Maria Franco Dias Ferreira Reis, assistente graduada de medicina interna, a exercer funções no Hospital Curry Cabral, autorizada a redução de uma hora do seu horário semanal (de 41 horas para 40 horas semanais), ao abrigo do n.º 15 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, na redacção dada pelo [Decreto-Lei n.º 44/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2007-517839), de 23 de Fevereiro, com início a 13 de Outubro de 2009.
+[nome], assistente graduada de medicina interna, a exercer funções no Hospital Curry Cabral, autorizada a redução de uma hora do seu horário semanal (de 41 horas para 40 horas semanais), ao abrigo do n.º 15 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, na redacção dada pelo [Decreto-Lei n.º 44/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2007-517839), de 23 de Fevereiro, com início a 13 de Outubro de 2009.
 
 19 de Outubro de 2009. - A Chefe de Divisão da Gestão de Recursos Humanos, Ana Maria Correia Lopes.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1196/2001 - AP. - Por deliberação do conselho de administração de 24 de Maio de 2001:
 
-Maria Teresa Pereira da Costa Rocha, auxiliar de acção médica principal do quadro de pessoal deste Hospital, na situação de licença sem vencimento de longa duração desde 15 de Dezembro de 1990 - autorizado o seu pedido de regresso ao serviço, nos termos do disposto nos n.os 1 e 3 do artigo 82.º e do artigo 83.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 18 de Junho de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de acção médica principal do quadro de pessoal deste Hospital, na situação de licença sem vencimento de longa duração desde 15 de Dezembro de 1990 - autorizado o seu pedido de regresso ao serviço, nos termos do disposto nos n.os 1 e 3 do artigo 82.º e do artigo 83.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 18 de Junho de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 7 de Junho de 2001. - Pelo Administrador Hospitalar, o Director do Serviço de Gestão de Recursos Humanos, Fernando Neto.

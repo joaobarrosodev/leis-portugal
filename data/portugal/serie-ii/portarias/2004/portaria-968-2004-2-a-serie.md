@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Portaria n.º 968/2004 (2.ª série). - Manda o almirante chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por diuturnidade, ao posto de segundo-tenente os seguintes subtenentes da classe de técnicos superiores navais em regime de contrato:
 
-9100601 STEN TSN RC, Carlos Alberto Antunes Pereira.
+[número] [nome], [nome].
 
-9100401 STEN TSN RC, Mara Lisa Miranda Saramago.
+[número] [nome], [nome].
 
-9100501 STEN TSN RC, Dulce Maria Salema Rodrigues.
+[número] [nome], [nome].
 
 Satisfazem as condições gerais e especiais de promoção fixadas e previstas no artigo 299.º conjugado com o artigo 56.º e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 13 de Julho de 2004, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto n.º 2 do artigo 68.º do referido Estatuto.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9100301 segundo-tenente da classe do técnicos superiores navais em regime de contrato, Rui Miguel de Azevedo Colaço de Carvalho.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] segundo-tenente da classe do técnicos superiores navais em regime de contrato, [nome].
 
 10 de Agosto de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

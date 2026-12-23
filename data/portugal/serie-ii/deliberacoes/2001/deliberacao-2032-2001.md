@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Deliberação n.º 2032/2001
 
-Deliberação n.º 2032/2001. - Deliberação sobre a transmissão do alvará para o exercício de radiodifusão sonora da Ediberto Lima - Produções em Vídeo e Filme, Lda. para Baodad Comunicaciones, S. A.
+Deliberação n.º 2032/2001. - Deliberação sobre a transmissão do alvará para o exercício de radiodifusão sonora da Ediberto Lima - Produções em Vídeo e Filme, Lda. para [nome], S. A.
 
-1 - Em 20 de Setembro de 2001, deu entrada na Alta Autoridade para a Comunicação Social (AACS), um pedido de autorização de transmissão do alvará na frequência de 96.2 MHz, do concelho do Barreiro, da Ediberto Lima - Produções em Vídeo e Filme, Lda., a favor de Baodad Comunicaciones, S. A., de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto.
+1 - Em 20 de Setembro de 2001, deu entrada na Alta Autoridade para a Comunicação Social (AACS), um pedido de autorização de transmissão do alvará na frequência de 96.2 MHz, do concelho do Barreiro, da Ediberto Lima - Produções em Vídeo e Filme, Lda., a favor de [nome], S. A., de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto.
 
 2 - A AACS, para cumprimento desta sua atribuição, analisou de acordo com o estipulado no [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, os seguintes documentos:
 
@@ -110,7 +112,7 @@ c) Cópia do alvará para o exercício de radiodifusão sonora, no concelho do B
 
 d) Cópia da licença radioeléctrica para serviço de radiodifusão sonora, passada pelo Instituto das Comunicações de Portugal, para emitir em FM, na frequência de 96.2 MHz;
 
-2.2 - Da entidade adquirente, Baodad Comunicaciones, S. A.:
+2.2 - Da entidade adquirente, [nome], S. A.:
 
 a) Cópia dos respectivos estatutos;
 
@@ -126,22 +128,22 @@ f) Estatuto editorial.
 
 3 - Da análise dos referidos elementos, conclui-se que:
 
-3.1 - Ediberto Lima - Produções em Vídeo e Filme, Lda., deseja transmitir o seu alvará que detém há mais de três anos, para a Baodad Comunicaciones, S. A., pelo que se encontra preenchido o requisito temporal estabelecido no n.º 1 do artigo 15.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio.
+3.1 - Ediberto Lima - Produções em Vídeo e Filme, Lda., deseja transmitir o seu alvará que detém há mais de três anos, para a [nome], S. A., pelo que se encontra preenchido o requisito temporal estabelecido no n.º 1 do artigo 15.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio.
 
-3.2 - A Baodad Comunicaciones, S. A., é uma pessoa colectiva, satisfazendo assim o exigido pelo disposto no n.º 1 do artigo 2.º do decreto-lei acima referido.
+3.2 - A [nome], S. A., é uma pessoa colectiva, satisfazendo assim o exigido pelo disposto no n.º 1 do artigo 2.º do decreto-lei acima referido.
 
-3.3 - A Boadad Comunicaciones, S. A., e os seus associados não detêm participação em mais de cinco operadores de radiodifusão, respeitando assim o referido no n.º 1 do artigo 3.º do citado decreto-lei.
+3.3 - A [nome], S. A., e os seus associados não detêm participação em mais de cinco operadores de radiodifusão, respeitando assim o referido no n.º 1 do artigo 3.º do citado decreto-lei.
 
-3.4 - A Baodad Comunicaciones, S. A., propõe-se emitir com a de designação MFM, um tempo de emissão de 24 horas diárias cumprindo o exigido pelo artigo 4.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio. De acordo com as linhas gerais de programação divulgadas, esta inclui, designadamente, informação local, regional e geral, espaços recreativos culturais, musicais e desportivos, nos termos previstos nos n.os 1 e 2 do artigo 12.º-B da [Lei n.º 2/97](https://diariodarepublica.pt/dr/detalhe/lei/2-1997-582407), de 18 de Janeiro.
+3.4 - A [nome], S. A., propõe-se emitir com a de designação MFM, um tempo de emissão de 24 horas diárias cumprindo o exigido pelo artigo 4.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio. De acordo com as linhas gerais de programação divulgadas, esta inclui, designadamente, informação local, regional e geral, espaços recreativos culturais, musicais e desportivos, nos termos previstos nos n.os 1 e 2 do artigo 12.º-B da [Lei n.º 2/97](https://diariodarepublica.pt/dr/detalhe/lei/2-1997-582407), de 18 de Janeiro.
 
 3.5 - A grelha de programas que se propõem emitir, as linhas gerais de programação e o respectivo horário são ajustados a este tipo de operador.
 
-3.6 - De acordo com o seu estatuto editorial, a Baodad Comunicaciones, S. A., a emitir com a denominação de MFM, assume-se uma emissora ideologicamente independente, livre e autónoma de qualquer poder instituído, enquadrando o seu exercício nos limites legalmente estabelecidos, pautando-se pelo garante do rigor, pluralismo informativo e princípios éticos e deontológicos, cumprindo assim com o estabelecido no n.º 4 do artigo 8.º da [Lei n.º 2/97](https://diariodarepublica.pt/dr/detalhe/lei/2-1997-582407), de 18 de Janeiro.
+3.6 - De acordo com o seu estatuto editorial, a [nome], S. A., a emitir com a denominação de MFM, assume-se uma emissora ideologicamente independente, livre e autónoma de qualquer poder instituído, enquadrando o seu exercício nos limites legalmente estabelecidos, pautando-se pelo garante do rigor, pluralismo informativo e princípios éticos e deontológicos, cumprindo assim com o estabelecido no n.º 4 do artigo 8.º da [Lei n.º 2/97](https://diariodarepublica.pt/dr/detalhe/lei/2-1997-582407), de 18 de Janeiro.
 
 3.7 - Analisada a documentação enviada para apreciação, conforme legislação aplicável, verifica-se que a empresa apresenta um projecto de viabilidade económica e financeira sustentado em pressupostos credíveis, com demonstração de resultados previsíveis a cinco anos e rácios de actividade claramente positivos.
 
-3.8 - Nestes termos, a Alta Autoridade para a Comunicação Social, analisado o processo relativo ao pedido de transmissão do alvará para o exercício de radiodifusão sonora na frequência de 96.2 MHz, do concelho do Barreiro, da Ediberto Lima - Produções em Vídeo e Filme, Lda., a favor de Baodad Comunicaciones, S. A., delibera, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, autorizar a transmissão do referido alvará.
+3.8 - Nestes termos, a Alta Autoridade para a Comunicação Social, analisado o processo relativo ao pedido de transmissão do alvará para o exercício de radiodifusão sonora na frequência de 96.2 MHz, do concelho do Barreiro, da Ediberto Lima - Produções em Vídeo e Filme, Lda., a favor de [nome], S. A., delibera, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, autorizar a transmissão do referido alvará.
 
-Esta transmissão foi aprovada por unanimidade com votos a favor de Fátima Resende (relatora), Armando Torres Paulo (presidente), Sebastião Lima Rego, José Garibaldi, Joel Frederico da Silveira, Maria de Lurdes Monteiro, Carlos Veiga Pereira e José Manuel Mendes.
+Esta transmissão foi aprovada por unanimidade com votos a favor de [nome] (relatora), [nome] (presidente), [nome], [nome], [nome], [nome], [nome].
 
 24 de Outubro de 2001. - O Presidente, Armando Torres Paulo.

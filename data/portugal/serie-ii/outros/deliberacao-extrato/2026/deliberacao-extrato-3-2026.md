@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -251,6 +253,6 @@ b) Formular opiniões ou recomendações sobre questões relacionadas com a apli
 
 O presente Código de Conduta entra em vigor no dia seguinte ao da publicação no Diário da República da deliberação que o aprove, sendo também publicitado na página da Internet do Conselho Superior da Magistratura.
 
-22 de dezembro de 2025. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+22 de dezembro de 2025. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome].
 
 319925786

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -259,6 +261,6 @@ Para mais fácil identificação, os elementos a controlar devem ser portadores 
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2009/04/077000000/1598815990.pdf)
 
-3 de Abril de 2009. - O Presidente da Comissão de Admissão, José Manuel Pinheiro Serôdio Fernandes, MGEN/PILAV.
+3 de Abril de 2009. - O Presidente da Comissão de Admissão, [nome], MGEN/PILAV.
 
 201685321

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1119817819:por
 title: Regulamento n.º 515/2026
 short_title: null
-summary: Aprova o Regulamento Municipal para a Utilização e Funcionamento do Cine Teatro Elisa Tavares Bonacho.
+summary: Aprova o Regulamento Municipal para a Utilização e Funcionamento do [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ validation:
 
 # Regulamento n.º 515/2026
 
-Regulamento para a Utilização e Funcionamento do Cine Teatro Elisa Tavares Bonacho
+Regulamento para a Utilização e Funcionamento do [nome]
 
-António Carlos da Costa Camilo, na qualidade de presidente da Câmara Municipal da Golegã, torna público que, a Assembleia Municipal de Golegã, na sua sessão ordinária do dia vinte e nove de abril de dois mil e vinte e seis, nos termos da alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou o Regulamento para a Utilização e Funcionamento do Cine Teatro Elisa Tavares Bonacho, sob proposta desta Câmara Municipal, aprovada na sua reunião pública ordinária de dezasseis de janeiro de dois mil e vinte e seis, após terem sido cumpridas as formalidades legais do Código do Procedimento administrativo.
+António Carlos da Costa Camilo, na qualidade de presidente da Câmara Municipal da Golegã, torna público que, a Assembleia Municipal de Golegã, na sua sessão ordinária do dia vinte e nove de abril de dois mil e vinte e seis, nos termos da alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou o Regulamento para a Utilização e Funcionamento do [nome], sob proposta desta Câmara Municipal, aprovada na sua reunião pública ordinária de dezasseis de janeiro de dois mil e vinte e seis, após terem sido cumpridas as formalidades legais do Código do Procedimento administrativo.
 
 Para os efeitos legais é feita a publicação do referido Regulamento.
 
@@ -113,7 +115,7 @@ Para os efeitos legais é feita a publicação do referido Regulamento.
 
 Preâmbulo
 
-O Cine-Teatro Elisa Tavares Bonacho, adiante designado abreviadamente por Cineteatro, constitui-se como um equipamento cultural, concebido para a realização de atividades do cariz artístico, individuais ou coletivas, nomeadamente palestras, conferências, espetáculos musicais, teatro, cinema, exposições, e outros eventos de natureza análoga.
+O [nome], adiante designado abreviadamente por Cineteatro, constitui-se como um equipamento cultural, concebido para a realização de atividades do cariz artístico, individuais ou coletivas, nomeadamente palestras, conferências, espetáculos musicais, teatro, cinema, exposições, e outros eventos de natureza análoga.
 
 Este, foi objeto de projeto de requalificação recente, mantendo-se a traça do edifício e modernizando-se o seu interior, adaptando-o às necessidades técnicas atuais, reforçando-se assim o seu propósito social.
 
@@ -127,7 +129,7 @@ Atente-se ainda que está em causa, acima de qualquer outro fator, a promoção 
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento estabelece as normas de utilização e funcionamento do Cine-Teatro Elisa Tavares Bonacho, doravante designado por Cineteatro.
+O presente regulamento estabelece as normas de utilização e funcionamento do [nome], doravante designado por Cineteatro.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -263,7 +265,7 @@ Na sua polivalência, o Cineteatro rege-se por princípios universais de funcion
 
 ###### Artigo 12.º — Autorização de utilização
 
-A autorização de utilização de qualquer espaço do Cineteatro Elisa Tavares Bonacho depende de prévia autorização do Presidente da Câmara Municipal da Golegã ou do Vereador com competências delegadas, mediante proposta da Divisão Municipal de Turismo, Cultura e Desporto da Câmara Municipal da Golegã, a quem cumpre o planeamento, gestão e programação do equipamento, nos termos do presente Regulamento.
+A autorização de utilização de qualquer espaço do [nome] depende de prévia autorização do Presidente da Câmara Municipal da Golegã ou do Vereador com competências delegadas, mediante proposta da Divisão Municipal de Turismo, Cultura e Desporto da Câmara Municipal da Golegã, a quem cumpre o planeamento, gestão e programação do equipamento, nos termos do presente Regulamento.
 
 ###### Artigo 13.º — Programação de atividades
 

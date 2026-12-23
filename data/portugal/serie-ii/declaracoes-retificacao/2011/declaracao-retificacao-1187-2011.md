@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1187/2011
 
-No Diário da República, 2.ª série, n.º 112, de 9 de Junho de 2011, foi publicado com inexactidão o aviso n.º 12 540/2011, referente à nomeação, em cargo de direcção intermédia de 4.º grau, da licenciada Filomena Maria Fonseca Correia Martins. Assim, rectifica-se que onde se lê «A fim de prover o cargo de Direcção Intermédia de 4.º Grau - Gabinete Administrativo e Recrutamento de Pessoal, da Divisão de Pessoal, foram cumpridos os procedimentos legais para recrutamento e selecção para cargos de Direcção Intermédia» deve ler-se «A fim de prover o cargo de direcção intermédia do 4.º grau - Gabinete de Formação e Desenvolvimento de Pessoal, da Divisão de Pessoal, foram cumpridos os procedimentos legais para recrutamento e selecção para cargos de direcção intermédia.».
+No Diário da República, 2.ª série, n.º 112, de 9 de Junho de 2011, foi publicado com inexactidão o aviso n.º 12 540/2011, referente à nomeação, em cargo de direcção intermédia de 4.º grau, da licenciada [nome]. Assim, rectifica-se que onde se lê «A fim de prover o cargo de Direcção Intermédia de 4.º Grau - Gabinete Administrativo e Recrutamento de Pessoal, da Divisão de Pessoal, foram cumpridos os procedimentos legais para recrutamento e selecção para cargos de Direcção Intermédia» deve ler-se «A fim de prover o cargo de direcção intermédia do 4.º grau - Gabinete de Formação e Desenvolvimento de Pessoal, da Divisão de Pessoal, foram cumpridos os procedimentos legais para recrutamento e selecção para cargos de direcção intermédia.».
 
 14 de Julho de 2011. - A Presidente do Conselho de Administração (em substituição), Maria Amélia Pardal.
 

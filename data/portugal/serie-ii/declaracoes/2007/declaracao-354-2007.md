@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1214238:por
 title: Declaração n.º 354/2007
 short_title: null
-summary: Reeleição do Vice-Presidente do Supremo Tribunal de Justiça, Juiz Conselheiro Manuel Maria Duarte Soares
+summary: Reeleição do Vice-Presidente do Supremo Tribunal de Justiça, Juiz Conselheiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 Por eleição realizada no dia 22 de Novembro de 2007:
 
-Juiz Conselheiro Manuel Maria Duarte Soares - reeleito vice-presidente do Supremo Tribunal de Justiça, nos termos dos artigos 40º e 44º da lei nº 3/99, de 13 de Janeiro.
+Juiz Conselheiro [nome] - reeleito vice-presidente do Supremo Tribunal de Justiça, nos termos dos artigos 40º e 44º da lei nº 3/99, de 13 de Janeiro.
 
 4 de Dezembro de 2007. - O Administrador, Pedro dos Santos Gonçalves Antunes.

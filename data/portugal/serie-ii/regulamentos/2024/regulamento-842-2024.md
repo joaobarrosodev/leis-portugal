@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1712,7 +1714,7 @@ t) Exercer as demais funções, procedimentos, tarefas ou atribuições que lhe 
 
 a) Assegurar a limpeza e conservação dos edifícios, equipamentos e viaturas municipais mediante planeamento e procedimentos operacionais e administrativos adequados;
 
-b) Assegurar a gestão e manutenção do Teleférico da Rocha do Navio e do Guincho do Cais da Fajã do Mar;
+b) Assegurar a gestão e manutenção do Teleférico da [nome];
 
 c) Providenciar a segurança e vigilância dos edifícios municipais;
 
@@ -1788,7 +1790,7 @@ b) Realizar todas as funções intrínsecas no âmbito de serralharia civil, ele
 
 c) Exercer funções de conservação e limpeza de toda a frota automóvel e equipamentos do Município;
 
-d) Conservar, reparar e manter os equipamentos em perfeitas condições de operacionalidade, com especial cuidado quanto ao Teleférico da Rocha do Navio;
+d) Conservar, reparar e manter os equipamentos em perfeitas condições de operacionalidade, com especial cuidado quanto ao Teleférico da [nome];
 
 e) Operacionalizar a gestão do parque de viaturas do Município, promovendo e estabelecendo os mecanismos de controlo, regras de utilização, de conservação e de funcionamento;
 

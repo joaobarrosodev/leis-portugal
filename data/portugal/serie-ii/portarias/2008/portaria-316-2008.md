@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1153958:por
 title: Portaria n.º 316/2008
 short_title: null
-summary: Promoção a coronel do tenente-coronel NIM 18748681, Paulo Renato Faro Geada
+summary: Promoção a coronel do tenente-coronel NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,12 +87,12 @@ validation:
 
 Por Portaria de 03 de Janeiro de 2008 do Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea e) do n.º 1 do 217.º, e 242.º do referido Estatuto, o:
 
-TCOR CAV 18748681 - Paulo Renato Faro Geada.
+TCOR CAV [número] - [nome].
 
 Este oficial conta a antiguidade do novo posto, desde 31 de Dezembro de 2007, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do Decreto-Lei 328/99, de 18 de Agosto.
 
 É promovido para o Quadro.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do COR CAV 18293078 - Luís Rodrigues da Silva.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do COR CAV [número] - [nome].
 
 30 de Janeiro de 2008. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.

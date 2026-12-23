@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Deliberação n.º 1246/2004. - Delegação de competências. - Ao abrigo do dis
 
 Ao presidente do conselho de administração a gestão corrente e a coordenação das áreas médicas, das Comissões Departamental, de Ética, de Humanização e Qualidade dos Serviços, de Catástrofe e Emergência Interna, do Serviço de Auditoria Interna, dos Gabinetes de Provedor de Utente, de Relações Públicas e o Serviço Social e, na ausência ou impedimento dos vogais executivos, a responsabilidade pelos serviços do Hospital que lhes estão distribuídos;
 
-Ao administrador António José Albino Freire a gestão corrente e coordenação dos Serviços de Gestão Financeira e Orçamental, de Aprovisionamento e Gestão de Stocks, Farmacêutico, de Gestão de Recursos Humanos, Saúde Ocupacional e Assessoria Jurídica;
+Ao administrador [nome] a gestão corrente e coordenação dos Serviços de Gestão Financeira e Orçamental, de Aprovisionamento e Gestão de Stocks, Farmacêutico, de Gestão de Recursos Humanos, Saúde Ocupacional e Assessoria Jurídica;
 
-Ao administrador Alfredo Vicente Pereira a gestão corrente e coordenação dos Serviços de Planeamento e Informação de Gestão, de Conservação, Instalações e Equipamentos, de Logística Geral, de Gestão de Utentes, de Sistemas de Informação e Telecomunicações e Gabinete de Planeamento e Controlo de Investimentos.
+Ao administrador [nome] a gestão corrente e coordenação dos Serviços de Planeamento e Informação de Gestão, de Conservação, Instalações e Equipamentos, de Logística Geral, de Gestão de Utentes, de Sistemas de Informação e Telecomunicações e Gabinete de Planeamento e Controlo de Investimentos.
 
 2 - Delegar, nos termos do n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, em cada um dos administradores executivos, a prática dos actos necessários ao exercício dos poderes pertencentes ao conselho de administração, em situações que não excedam o valor ou a responsabilidade de Euro 125 000.
 
@@ -138,7 +140,7 @@ Ao administrador Alfredo Vicente Pereira a gestão corrente e coordenação dos 
 
 4.4 - Designar os júris e delegar a competência para proceder à audiência prévia nos procedimentos cujo valor não exceda o agora delegado.
 
-5 - Delegar no administrador António José Albino Freire a competência, em matéria de recursos humanos, para a prática dos seguintes actos:
+5 - Delegar no administrador [nome] a competência, em matéria de recursos humanos, para a prática dos seguintes actos:
 
 5.1 - Todos os actos subsequentes à abertura de concursos, excepto no que se refere aos concursos referentes às carreiras de pessoal da carreira de técnico de diagnóstico e terapêutica e de pessoal de enfermagem e de auxiliar de acção médica, salvo decidir dos recursos hierárquicos interpostos e homologar as listas de classificação final;
 
@@ -194,7 +196,7 @@ Ao administrador Alfredo Vicente Pereira a gestão corrente e coordenação dos 
 
 6 - A delegação das competências referidas não prejudica a necessidade de informação pelo administrador não executivo ao administrador executivo, relativamente ao pessoal das áreas ou serviços da sua responsabilidade ou matérias sujeitas ao parecer da direcção técnica.
 
-7 - Delegar no administrador executivo António José Albino Freire as competências para a prática dos seguintes actos:
+7 - Delegar no administrador executivo [nome] as competências para a prática dos seguintes actos:
 
 7.1 - Autorizar a constituição de fundos permanentes das dotações do orçamento, com excepção das rubricas referentes a pessoal, até ao limite de um duodécimo;
 
@@ -208,4 +210,4 @@ Ao administrador Alfredo Vicente Pereira a gestão corrente e coordenação dos 
 
 10 - A presente deliberação produz efeitos desde 1 de Junho de 2004, ficando por este meio ratificados todos os actos entretanto praticados no âmbito dos poderes agora delegados.
 
-30 de Setembro de 2004. - O Conselho de Administração: Alberto Conde Moreno, presidente - A. J. Albino Freire, administrador - Alfredo Vicente Pereira, administrador - J. Mendes do Vale, director clínico - Ana Paula Fernandes, enfermeira-directora.
+30 de Setembro de 2004. - O Conselho de Administração: Alberto Conde Moreno, presidente - A. J. Albino Freire, administrador - Alfredo Vicente Pereira, administrador - [nome], director clínico - [nome], enfermeira-directora.

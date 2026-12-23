@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho de S. Ex.ª o Ministro da Administração Interna de 06 de janeiro de 2012.
 
-João Armindo de Ascensão Fontes, Cabo-Mor de Inf.ª n.º 1810159, do Comando Territorial de Vila Real da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha de Mérito Grau Cobre com que foi agraciado pela Câmara Municipal de Vila Pouca de Aguiar.
+[nome], Cabo-Mor de Inf.ª n.º 1810159, do Comando Territorial de Vila Real da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha de Mérito Grau Cobre com que foi agraciado pela Câmara Municipal de Vila Pouca de Aguiar.
 
 31 de janeiro de 2012. - O Diretor de Justiça e Disciplina, Armindo da Costa Caio, coronel.
 

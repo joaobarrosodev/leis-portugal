@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1370689:por
 title: Despacho (extracto) n.º 5090/2009
 short_title: null
-summary: Colocação na Embaixada de Portugal em Budapeste do primeiro-secretário de embaixada Hérnan Amado
+summary: Colocação na Embaixada de Portugal em Budapeste do primeiro-secretário de embaixada [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Despacho (extracto) n.º 5090/2009
 
-Despacho Ministerial de 26 de Janeiro de 2009, determinando que o Primeiro Secretário de Embaixada, do quadro I do Ministério dos Negócios Estrangeiros - pessoal diplomático, Hérnan Leandro Amado seja colocado na Embaixada de Portugal em Budapeste.
+Despacho Ministerial de 26 de Janeiro de 2009, determinando que o Primeiro Secretário de Embaixada, do quadro I do Ministério dos Negócios Estrangeiros - pessoal diplomático, [nome] seja colocado na Embaixada de Portugal em Budapeste.
 
 30 de Janeiro de 2009. - O Director, Francisco Guerra Tavares.

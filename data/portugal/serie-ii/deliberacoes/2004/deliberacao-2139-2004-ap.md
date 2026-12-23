@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2139/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 7 de Outubro de 2004:
 
-Isabel Maria dos Santos Salgueiro, enfermeira graduada do Centro de Saúde de Moimenta da Beira - autorizada a equiparação parcial a bolseiro, com dezoito horas por semana, exceptuando o período de férias escolares, para a realização do estágio do curso de especialização em Enfermagem de Saúde Materna e Obstétrica na Escola Superior de Enfermagem de Viseu, no período compreendido entre 20 de Setembro de 2004 e 1 de Julho de 2005.
+[nome], enfermeira graduada do Centro de Saúde de Moimenta da Beira - autorizada a equiparação parcial a bolseiro, com dezoito horas por semana, exceptuando o período de férias escolares, para a realização do estágio do curso de especialização em Enfermagem de Saúde Materna e Obstétrica na Escola Superior de Enfermagem de Viseu, no período compreendido entre 20 de Setembro de 2004 e 1 de Julho de 2005.
 
 20 de Outubro de 2004. - O Coordenador, José Manuel Henriques Mota de Faria.

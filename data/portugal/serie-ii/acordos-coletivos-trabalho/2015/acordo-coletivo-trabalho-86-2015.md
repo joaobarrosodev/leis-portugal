@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ O Presidente da Câmara Municipal de Boticas, Fernando Queiroga, Presidente da C
 
 e
 
-O SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por Fernando Gonçalves Fraga, Vice-Secretário-Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
+O SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por [nome], Vice-Secretário-Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -591,7 +593,7 @@ Fernando Queiroga, Presidente da Câmara Municipal de Boticas.
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos:
 
-Fernando Gonçalves Fraga, Vice-Secretário-Geral do SINTAP, na qualidade de mandatário.
+[nome], Vice-Secretário-Geral do SINTAP, na qualidade de mandatário.
 
 Depositado em 05 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 83/2015, a fls. 45 do Livro n.º 1.
 

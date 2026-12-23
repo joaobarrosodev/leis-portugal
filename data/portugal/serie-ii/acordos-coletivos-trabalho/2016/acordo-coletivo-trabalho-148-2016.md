@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,23 +121,23 @@ e as Associações Sindicais:
 
 Pelo STAAE-ZN - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares da Educação da Zona Norte:
 
-António Albano Gonçalves Teixeira, na qualidade de Vice-Presidente do STAAE-ZN.
+[nome], na qualidade de Vice-Presidente do STAAE-ZN.
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Fernando Gonçalves Fraga, Vice-Secretário Geral, na qualidade de mandatário do SINTAP.
+[nome], Vice-Secretário Geral, na qualidade de mandatário do SINTAP.
 
 Pelo STFPN - Sindicatos dos Trabalhadores em Funções Públicas e Sociais do Norte:
 
-Helena Sofia Pinheiro Peixoto, membro da Direção, na qualidade de mandatária do STFPN e João Oliveira Lourenço, membro da Direção, na qualidade de mandatário do STFPN.
+[nome], membro da Direção, na qualidade de mandatária do STFPN e [nome], membro da Direção, na qualidade de mandatário do STFPN.
 
 Pelo SNPM - Sindicato Nacional das Polícias Municipais:
 
-Augusto Manuel Vilela dos Santos, delegado do SNPM na Polícia Municipal de Cabeceiras de Basto, na qualidade de mandatário do Sindicato Nacional das Polícias Municipais.
+[nome], delegado do SNPM na Polícia Municipal de Cabeceiras de Basto, na qualidade de mandatário do Sindicato Nacional das Polícias Municipais.
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionária e Afins:
 
-João José Pereira Oliveira, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL, e Manuel Joaquim Ferreira Sousa, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL, e [nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -611,27 +613,27 @@ Pelas Associações Sindicais:
 
 Pelo STAAE-ZN - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares da Educação da Zona Norte:
 
-António Albano Gonçalves Teixeira, na qualidade de Vice-Presidente do STAAE-ZN.
+[nome], na qualidade de Vice-Presidente do STAAE-ZN.
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Fernando Gonçalves Fraga, Vice-Secretário Geral, na qualidade de mandatário do SINTAP.
+[nome], Vice-Secretário Geral, na qualidade de mandatário do SINTAP.
 
 Pelo STFPN - Sindicatos dos Trabalhadores em Funções Públicas e Sociais do Norte:
 
-Helena Sofia Pinheiro Peixoto, membro da Direção, na qualidade de mandatária do STFPN.
+[nome], membro da Direção, na qualidade de mandatária do STFPN.
 
-João Oliveira Lourenço, membro da Direção, na qualidade de mandatário do STFPN.
+[nome], membro da Direção, na qualidade de mandatário do STFPN.
 
 Pelo SNPM - Sindicato Nacional das Polícias Municipais:
 
-Augusto Manuel Vilela dos Santos, delegado do SNPM na Polícia Municipal de Cabeceiras de Basto, na qualidade de mandatário do Sindicato Nacional das Polícias Municipais.
+[nome], delegado do SNPM na Polícia Municipal de Cabeceiras de Basto, na qualidade de mandatário do Sindicato Nacional das Polícias Municipais.
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionária e Afins:
 
-João José Pereira Oliveira, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-Manuel Joaquim Ferreira Sousa, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 5 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 8/2016, a fls. 3 do livro n.º 2.
 

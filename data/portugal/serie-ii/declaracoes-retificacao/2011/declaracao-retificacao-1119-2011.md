@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1119/2011
 
-Tendo verificado haver uma incorrecção no despacho (extracto) n.º 19328/2010, publicado no Diário da República, 2.ª série, n.º 252, de 31 de Dezembro de 2010, despacho onde deleguei competências na delegada regional de Lisboa, Dr.ª Oriana Lourenço, determino a sua rectificação nos seguintes termos:
+Tendo verificado haver uma incorrecção no despacho (extracto) n.º 19328/2010, publicado no Diário da República, 2.ª série, n.º 252, de 31 de Dezembro de 2010, despacho onde deleguei competências na delegada regional de Lisboa, Dr.ª [nome], determino a sua rectificação nos seguintes termos:
 
 Onde se lê «As competências conferidas pelo presente despacho e referidas nos n.os 1.2 e 1.3 podem ser subdelegadas no director do Núcleo de Apoio Técnico da Delegação Regional de Lisboa, com excepção das alíneas a) e c) do n.º 1.2.» deve ler-se «As competências conferidas pelo presente despacho e referidas no n.os 1.2 e 1.3 podem ser subdelegadas no director do Núcleo de Apoio Técnico da Delegação Regional de Lisboa, com excepção da alínea b) do n.º 1.2».
 

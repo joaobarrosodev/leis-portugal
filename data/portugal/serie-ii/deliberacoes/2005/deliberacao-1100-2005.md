@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1100/2005. - Devidamente homologada por deliberação de 5 de Julho de 2005 do conselho de administração deste Centro, publica-se, para os devidos efeitos, a classificação da prova de avaliação final global do internato complementar na área de radioterapia, realizada neste Centro em 1 de Julho de 2005, tendo o candidato adquirido o grau de assistente de radioterapia:
 
-Fátima Maria Raposo Amaral - 18,6 valores.
+[nome] - 18,6 valores.
 
-27 de Julho de 2005. - Pelo Serviço de Gestão de Recursos Humanos, o Administrador Hospitalar, Carlos Gante.
+27 de Julho de 2005. - Pelo Serviço de Gestão de Recursos Humanos, o Administrador Hospitalar, [nome].

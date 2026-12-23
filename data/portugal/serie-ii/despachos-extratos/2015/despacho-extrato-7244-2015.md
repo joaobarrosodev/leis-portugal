@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:67641534:por
 title: Despacho (extrato) n.º 7244/2015
 short_title: null
-summary: Autorização da licença sem remuneração de longa duração do assistente técnico Gilberto Fernandes Paulo
+summary: Autorização da licença sem remuneração de longa duração do assistente técnico [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -96,4 +98,4 @@ validation:
 
 # Despacho (extrato) n.º 7244/2015
 
-Por meu despacho de 22 de junho de 2015, foi concedida ao assistente técnico Gilberto Fernandes Paulo, licença sem remuneração, a seu pedido, por um período de 24 meses, nos termos dos artigos 280.º e 281.º da Lei n.º 35/2014, de 20 de junho, com efeitos a partir de 11 de junho de 2015.
+Por meu despacho de 22 de junho de 2015, foi concedida ao assistente técnico [nome], licença sem remuneração, a seu pedido, por um período de 24 meses, nos termos dos artigos 280.º e 281.º da Lei n.º 35/2014, de 20 de junho, com efeitos a partir de 11 de junho de 2015.

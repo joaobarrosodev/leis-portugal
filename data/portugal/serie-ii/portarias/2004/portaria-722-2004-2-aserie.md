@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Portaria n.º 722/2004 (2.ª série). - A Câmara Municipal de Vila Franca de Xira solicitou a cessão definitiva de uma parcela de terreno que se encontra concessionada à TER TIR - Terminais de PortugS. A., em Alverca, com a área de 1142,35 m2, destinada à construção da nova variante de Alverca.
 
-A parcela a ceder é desanexada do prédio adquirido por escritura de 29 de Dezembro de 1978, que se encontra inscrito, actualmente, na matriz rústica sob o artigo 9 da secção X (parte), descrito na conservatória do registo predial na ficha n.º 00628/200788 e registado pela inscrição G2.
+A parcela a ceder é desanexada do prédio adquirido por escritura de 29 de Dezembro de 1978, que se encontra inscrito, actualmente, na matriz rústica sob o artigo 9 da secção X (parte), descrito na conservatória do registo predial na ficha n.º [número] e registado pela inscrição G2.
 
 Assim:
 

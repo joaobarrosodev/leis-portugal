@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -173,7 +175,7 @@ u) Sepulturas temporárias - as destinadas a inumações por um período de trê
 
 1 - O presente regulamento aplica-se ao cemitério paroquial da freguesia de Arcozelo.
 
-2 - O cemitério paroquial, propriedade da Junta da Freguesia, é situado em terreno confrontado com a Rua Padre Nunes de Campos; Avenida João Paulo II; Alameda Padre José Ferreira Branco e Feira de Levante.
+2 - O cemitério paroquial, propriedade da Junta da Freguesia, é situado em terreno confrontado com a Rua Padre Nunes de Campos; Avenida João Paulo II; Alameda [nome].
 
 ###### Artigo 2.º — Fins
 
@@ -483,7 +485,7 @@ Nos registos dos cemitérios far-se-ão os averbamentos correspondentes às tras
 
 1 - A alteração do concessionário só é permitida com a morte deste ou incapacidade física ou mental comprovada por declaração médica.
 
-2 - A alteração deverá ser requerida em impresso de modelo próprio e apenas poderá ser autorizada a favor de novo concessionário recenseado e residente em Arcozelo, o qual deverá ser herdeiro do concessionário anterior em linha reta.
+2 - A alteração deverá ser requerida em impresso de modelo próprio e apenas poderá ser autorizada a favor de novo concessionário recenseado e residente em [morada], o qual deverá ser herdeiro do concessionário anterior em linha reta.
 
 3 - Caso não seja possível a alteração nos moldes do n.º anterior, por falta de sucessores hereditários, devidamente comprovada, poderá a Junta de Freguesia excecionalmente autorizar a alteração para concessionário residente fora da freguesia de Arcozelo, caducando a concessão logo que os cadáveres possuam condições para serem trasladados.
 
@@ -557,7 +559,7 @@ Deliberada a concessão, a Junta notificará os interessados para, no prazo de t
 
 1 - A alteração do concessionário só é permitida com a morte deste ou incapacidade física ou mental comprovada por declaração médica.
 
-2 - A alteração deverá ser requerida em impresso de modelo próprio e apenas poderá ser autorizada a favor de novo concessionário recenseado e residente em Arcozelo, o qual deverá ser herdeiro do concessionário anterior.
+2 - A alteração deverá ser requerida em impresso de modelo próprio e apenas poderá ser autorizada a favor de novo concessionário recenseado e residente em [morada], o qual deverá ser herdeiro do concessionário anterior.
 
 3 - Caso não seja possível a alteração nos moldes do n.º anterior, por falta de sucessores hereditários, devidamente comprovada, poderá a Junta de Freguesia excecionalmente autorizar a alteração para concessionário residente fora da Freguesia de Arcozelo.
 

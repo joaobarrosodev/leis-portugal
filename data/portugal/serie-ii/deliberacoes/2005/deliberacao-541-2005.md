@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,12 +92,12 @@ validation:
 
 # Deliberação n.º 541/2005
 
-Deliberação n.º 541/2005. - Considerando que a sociedade Ferraz Lynce, S. A., com sede social na Rua de Consiglieri Pedroso, 123, Queluz de Baixo, 2745-557 Barcarena, é detentora da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, concedida ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A034/2003, de 12 de Agosto, para as instalações sitas na Zona Industrial da Abrunheira, São Pedro de Penaferrim, 2711-901 Sintra;
+Deliberação n.º 541/2005. - Considerando que a sociedade [nome], S. A., com sede social na Rua de Consiglieri Pedroso, 123, Queluz de Baixo, 2745-557 Barcarena, é detentora da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, concedida ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A034/2003, de 12 de Agosto, para as instalações sitas na Zona Industrial da Abrunheira, São Pedro de Penaferrim, 2711-901 Sintra;
 
-Considerando que a sociedade Ferraz Lynce, S. A., requereu a transferência de instalações para Sintra Business Park, edifício 4, Zona Industrial da Abrunheira, Sintra, tendo sido concedida autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano para a morada anteriormente referida;
+Considerando que a sociedade [nome], S. A., requereu a transferência de instalações para Sintra Business Park, edifício 4, Zona Industrial da Abrunheira, Sintra, tendo sido concedida autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano para a morada anteriormente referida;
 
-Considerando que, em 4 de Junho de 2004, a sociedade Ferraz Lynce, S. A., remeteu o original da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo A034/2003, de 12 de Agosto, com fundamento na cessação da actividade na morada acima identificada:
+Considerando que, em 4 de Junho de 2004, a sociedade [nome], S. A., remeteu o original da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo A034/2003, de 12 de Agosto, com fundamento na cessação da actividade na morada acima identificada:
 
-Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e no artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar a autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano com o registo A034/2002, de 12 de Agosto, concedida à sociedade Ferraz Lynce, S. A., para as instalações sitas na Zona Industrial da Abrunheira, São Pedro de Penaferrim, 2711-901 Sintra, freguesia de São Pedro de Penaferrim, concelho de Sintra, distrito de Lisboa.
+Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e no artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar a autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano com o registo A034/2002, de 12 de Agosto, concedida à sociedade [nome], S. A., para as instalações sitas na Zona Industrial da Abrunheira, São Pedro de Penaferrim, 2711-901 Sintra, freguesia de São Pedro de Penaferrim, concelho de Sintra, distrito de Lisboa.
 
 31 de Março de 2005. - O Conselho de Administração: Rui Santos Ivo, presidente - Manuel M. Neves Dias, vogal - Alexandra Bordalo, vogal.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1519/2010
 
-Por ter saído com inexactidão o aviso (extracto) n.º 9941/2010, publicado no Diário da República, 2.ª série, n.º 98, de 20 de Maio de 2010, relativo às nomeações, em regime de substituição, no cargo de chefe do Serviço de Finanças, rectifica-se que onde se lê «Direcção de Serviços de Gestão de Recursos Humanos, 10 de Janeiro de 2010 - O Director de Serviços, Laudelino Pinheiro» deve ler-se «Direcção de Serviços de Gestão de Recursos Humanos, 10 de Maio de 2010. - O Director de Serviços, Laudelino Pinheiro.».
+Por ter saído com inexactidão o aviso (extracto) n.º 9941/2010, publicado no Diário da República, 2.ª série, n.º 98, de 20 de Maio de 2010, relativo às nomeações, em regime de substituição, no cargo de chefe do Serviço de Finanças, rectifica-se que onde se lê «Direcção de Serviços de Gestão de Recursos Humanos, 10 de Janeiro de 2010 - O Director de Serviços, [nome]» deve ler-se «Direcção de Serviços de Gestão de Recursos Humanos, 10 de Maio de 2010. - O Director de Serviços, Laudelino Pinheiro.».
 
 19 de Julho de 2010. - O Director de Serviços, Laudelino Pinheiro.
 

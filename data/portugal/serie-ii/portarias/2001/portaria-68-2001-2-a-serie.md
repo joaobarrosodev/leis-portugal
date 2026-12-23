@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 68/2001 (2.ª série)
 
-Portaria n.º 68/2001 (2.ª série). - Considerando que o licenciado José Ferreira Dias Correia foi nomeado em comissão de serviço para o cargo de chefe de divisão no extinto Secretariado Nacional de Reabilitação, em 1 de Março de 1994, e que se mantém em regime de gestão corrente;
+Portaria n.º 68/2001 (2.ª série). - Considerando que o licenciado [nome] foi nomeado em comissão de serviço para o cargo de chefe de divisão no extinto Secretariado Nacional de Reabilitação, em 1 de Março de 1994, e que se mantém em regime de gestão corrente;
 
 Considerando que o funcionário reúne os requisitos necessários para o provimento na categoria de assessor principal da carreira técnica superior e requereu a criação do correspondente lugar;
 

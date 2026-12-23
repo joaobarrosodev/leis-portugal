@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,7 +133,7 @@ e) Cooperar com outros serviços e organismos da Administração Pública, bem c
 
 f) Acompanhar a execução física dos Projetos Integrados da Componente 12 - Bioeconomia Sustentável do Plano de Recuperação e Resiliência.
 
-2 - Designar o Doutor José Tomás Veiga Soares de Albergaria no cargo de Chefe de Divisão de Economia Circular e Estratégias de Sustentabilidade do Departamento de Estratégia e Análise Económica (DEAE).
+2 - Designar o Doutor [nome] no cargo de Chefe de Divisão de Economia Circular e Estratégias de Sustentabilidade do Departamento de Estratégia e Análise Económica (DEAE).
 
 3 - O designado possui o perfil adequado à prossecução das atribuições e objetivos dos serviços e é dotado da necessária competência e aptidão para o exercício das respetivas funções, conforme resulta da respetiva nota curricular, anexa à presente deliberação.
 
@@ -143,33 +145,6 @@ A presente deliberação produz efeitos a 1 de março de 2026.
 
 Síntese Curricular
 
-Dados pessoais
-
-Nome: José Tomás Veiga Soares de Albergaria Data de nascimento: [data] Nacionalidade: portuguesa
-
-Habilitações académicas
-
-Doutoramento em Engenharia do Ambiente, pela Faculdade de Engenharia da Universidade do Porto, concluído em 2010;
-
-Mestrado em Engenharia do Ambiente, pela Faculdade de Engenharia da Universidade do Porto, concluído em 2003;
-
-Licenciatura em Engenharia Química, pelo Instituto Superior de Engenharia do Porto, concluída em 1999.
-
-Atividade profissional
-
-Desde junho de 2023: Técnico superior no Departamento de Estratégia e Análise Económica (DEAE) da APA, nas áreas da Economia Circular, da Bioeconomia Sustentável e da Informação Ambiental. Tem colaborado na elaboração da proposta de Plano de Ação para a Economia Circular 2025-2030, na monitorização do Plano de Ação para a Bioeconomia Sustentável, no acompanhamento dos três Projetos Integrados (setores do calçado, resina natural, e têxtil e vestuário) da Componente 12 - Bioeconomia Sustentável do Plano de Recuperação e Resiliência, na elaboração dos Relatórios do Estado do Ambiente de 2024 e 2025 e no acompanhamento do Regulamento Europeu das Matérias-Primas Críticas, nomeadamente a sua componente de circularidade. Tem também acompanhado os desenvolvimentos comunitários e internacionais nas matérias de Economia Circular, Bioeconomia Sustentável e Informação Ambiental, quer através da participação de reuniões da rede EIONET (nomeadamente dos grupos “Circular Economy and Resource Use“ e “State of the Environment”) quer na elaboração de contributos para a elaboração de documentos estratégicos como o “Circular Economy Act”, a Estratégia Europeia para a Bioeconomia, o “Circular economy country profile 2024 - Portugal” ou os “G20 High-Level Principles on Bioeconomy”.
-
-De maio de 2021 a maio de 2023: Técnico superior na Divisão de Responsabilidade Ambiental e Solos Contaminados (DRASC) do Departamento de Resíduos (DRES) da APA, colaborando na emissão de pareceres no âmbito da avaliação da necessidade de Relatórios de Base, operações de remediação do solo, planos de desativação, e no desenvolvimento de Guias Técnicos e Recomendações no âmbito da prevenção da contaminação e remediação do solo e análise de risco, na esfera de competências da Divisão. Acompanhou os desenvolvimentos comunitários em matérias de solos contaminados, participando também em fóruns europeus dedicados ao mesmo tema, nomeadamente a rede europeia Nicole - Network for Industrially co-ordinated sustainable land management in Europe.
-
-De janeiro de 2003 a abril de 2021: Investigador no Laboratório Associado Requimte - Rede de Química e Tecnologia, desenvolvendo investigação científica na área da contaminação de solos tendo publicado cerca de 30 artigos em revistas internacionais com revisão por pares, editado um livro científico, orientado três teses de mestrado e participado em quatro júris de provas públicas para atribuição do grau de doutor.
-
-De fevereiro de 2001 a agosto de 2003: Equiparado a Assistente de 1.º triénio no Departamento de Engenharia Química do Instituto Superior de Engenharia do Porto.
-
-De janeiro de 1999 a abril de 2021: Técnico Superior no Instituto Superior de Engenharia do Porto, desenvolvendo atividade de apoio técnico nos Laboratórios do Departamento de Engenharia Química do Instituto Superior de Engenharia do Porto.
-
-Tabela de afetação de trabalhadores a que se refere o Ponto 4 da presente Deliberação
-
-| ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1076923183/1076923009.png) |
-| --- |
+[…]
 
 319977330

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -186,7 +188,7 @@ Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Admin
 
 1.25 - Autorizar a atribuição de telemóvel, nos termos do n.º 6 da [Resolução do Conselho de Ministros n.º 112/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/112-2002-173075), de 1 de Agosto;
 
-1.26 - Decidir sobre queixas e reclamações apresentadas pelos utentes e seus familiares, sem prejuízo das competências delegadas no Vogal Executivo, Dr. António Pina;
+1.26 - Decidir sobre queixas e reclamações apresentadas pelos utentes e seus familiares, sem prejuízo das competências delegadas no Vogal Executivo, Dr. [nome];
 
 1.27 - Autorizar despesas com empreitadas de obras públicas, locações e aquisições de bens e serviços, qualquer que seja a sua natureza, até ao montante de (euro) 100.000,00 e escolher o tipo de procedimento a adoptar;
 
@@ -204,7 +206,7 @@ Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Admin
 
 1.34 - Assegurar, sem prejuízo das competências que estes venham a subdelegar, as ausências e impedimentos dos Vogais Executivos.
 
-2 - No Vogal Executivo, Francisco Manuel Dionísio Serra:
+2 - No Vogal Executivo, [nome]:
 
 2.1 - A responsabilidade pelas áreas do planeamento e controlo de gestão, serviços financeiros, sistemas e tecnologias de informação e centro de formação, investigação e conhecimento;
 
@@ -232,7 +234,7 @@ Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Admin
 
 2.13 - Autorizar a realização de estágios profissionais, com recurso a financiamento do IEFP e os correspondentes encargos para o Hospital;
 
-2.14 - Executa os actos da competência do Vogal Executivo, Dr. António Pina, nas suas ausências e impedimentos;
+2.14 - Executa os actos da competência do Vogal Executivo, Dr. [nome], nas suas ausências e impedimentos;
 
 2.15 - Autorizar a inscrição e participação de trabalhadores em funções públicas em estágios, congressos, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes, realizadas no País ou no estrangeiro, em regime de comissão gratuita de serviço, após cumprimento das disposições legais e regulamentares;
 
@@ -246,9 +248,9 @@ Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Admin
 
 2.20 - Autorizar a prestação de trabalho extraordinário, de acordo com as determinações legais em vigor e tendo em conta os limites definidos pelo conselho de administração.
 
-2.21 - Assegurar, sem prejuízo das competências que estes venham a subdelegar, as ausências e impedimentos do Vogal Executivo, António Miguel Ventura Pina.
+2.21 - Assegurar, sem prejuízo das competências que estes venham a subdelegar, as ausências e impedimentos do Vogal Executivo, [nome].
 
-3 - No Vogal Executivo, António Miguel Ventura Pina:
+3 - No Vogal Executivo, [nome]:
 
 3.1 - A responsabilidade pelos serviços gerais/área hoteleira, segurança e tratamento de resíduos, expediente e arquivo geral e recepção/encaminhamento do utente, com supervisão do gabinete do utente, higiene e segurança no trabalho;
 
@@ -264,9 +266,9 @@ Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Admin
 
 3.7 - Autorizar, ao pessoal afecto às áreas da sua responsabilidade, deslocações em serviço no território nacional, bem como o pagamento de ajudas de custo, e o transporte em veículo oficial, em transporte público ou a utilização em automóvel próprio.
 
-3.8 - Assegurar, sem prejuízo das competências que estes venham a subdelegar, as ausências e impedimentos do Vogal Executivo, Francisco Manuel Dionísio Serra.
+3.8 - Assegurar, sem prejuízo das competências que estes venham a subdelegar, as ausências e impedimentos do Vogal Executivo, [nome].
 
-4 - Na Directora Clínica, Maria Helena Marques Pereira Branco Gomes, sem prejuízo das competências próprias que lhe são atribuídas pelo artigo 9.º dos Estatutos anexos ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro:
+4 - Na Directora Clínica, [nome], sem prejuízo das competências próprias que lhe são atribuídas pelo artigo 9.º dos Estatutos anexos ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro:
 
 4.1 - A responsabilidade pelas áreas e serviços assistenciais e pelas Comissões Técnicas;
 
@@ -304,7 +306,7 @@ Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Admin
 
 4.18 - Autorizar a prestação de trabalho extraordinário, de acordo com as determinações legais em vigor e tendo em conta os limites definidos pelo conselho de administração.
 
-5 - Na Enfermeira Directora Maria Filomena do Rosário Rafael Martins, sem prejuízo das competências próprias que lhe são atribuídas pelo artigo 10.º dos Estatutos anexos ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro:
+5 - Na Enfermeira [nome], sem prejuízo das competências próprias que lhe são atribuídas pelo artigo 10.º dos Estatutos anexos ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro:
 
 5.1 - A responsabilidade nas áreas do pessoal de enfermagem e do pessoal auxiliar que exerça funções em serviços assistenciais;
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:887665741:por
 title: Declaração n.º 71/2024/2
 short_title: null
-summary: Renovação da nomeação da Dr.ª Iria de Fátima Teixeira Pinto de Oliveira como juíza de paz.
+summary: Renovação da nomeação da Dr.ª [nome] como juíza de paz.
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ A requerente exerce funções de juiz de paz desde 10 de setembro de 2008.
 
 O serviço prestado pela requerente no último quinquénio, encontrando-se atualmente em exercício de funções no Julgado de Paz do Porto, foi objeto de avaliação positiva, tendo sido reconhecida a sua aptidão para o exercício das funções de juiz de paz.
 
-Assim, ao abrigo do disposto no n.º 3 do artigo 25.º da Lei dos Julgados de Paz, o Conselho dos Julgados de Paz deliberou renovar a nomeação da Dr.ª Iria de Fátima Teixeira Pinto de Oliveira como juíza de paz no Julgado de Paz do Porto, com efeitos a 10 de setembro de 2024.
+Assim, ao abrigo do disposto no n.º 3 do artigo 25.º da Lei dos Julgados de Paz, o Conselho dos Julgados de Paz deliberou renovar a nomeação da Dr.ª [nome] como juíza de paz no Julgado de Paz do Porto, com efeitos a 10 de setembro de 2024.
 
 Sem necessidade de nova posse.
 

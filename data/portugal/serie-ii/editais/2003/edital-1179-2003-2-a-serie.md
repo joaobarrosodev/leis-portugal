@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,10 +186,10 @@ f) Trabalhos de investigação técnicos ou didácticos e outros elementos que p
 
 Professor-adjunto licenciado Júlio César Duarte Ferrolho, presidente do conselho directivo do Instituto Superior de Contabilidade e Administração de Lisboa, que presidirá.
 
-Professor-coordenador mestre Ilídio Duarte Rodrigues do Instituto Superior de Contabilidade e Administração de Lisboa.
+Professor-coordenador mestre [nome] Superior de Contabilidade e Administração de Lisboa.
 
-Professor-coordenador mestre David Pina Antunes dos Santos do Instituto Superior de Contabilidade e Administração de Lisboa.
+Professor-coordenador mestre [nome] Superior de Contabilidade e Administração de Lisboa.
 
-Professor-adjunto licenciado António da Rocha Andrade do Instituto Superior de Contabilidade e Administração de Aveiro.
+Professor-adjunto licenciado [nome] Superior de Contabilidade e Administração de Aveiro.
 
 20 de Outubro de 2003. - Presidente do Conselho Directivo, Júlio César Duarte Ferrolho.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:900360720:por
 title: Despacho (extrato) n.º 14884/2024
 short_title: null
-summary: Designação da assessora Olímpia Lopes Duarte Ribeiro para o Gabinete de Apoio aos Magistrados Judiciais do Tribunal
-  Judicial da Comarca de Lisboa.
+summary: Designação da assessora [nome] para o Gabinete de Apoio aos Magistrados Judiciais do Tribunal Judicial da Comarca
+  de Lisboa.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Considerando que:
 
 Neste enfoque, e de acordo com as normas anteriormente aduzidas e nos termos do artigo 30.º, n.º 1, do [Decreto-Lei n.º 49/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2014-571615), de 27 de março, determino que a técnica superior inframencionada seja designada, em regime de comissão de serviço, com efeitos a 01 de setembro de 2024, no cargo de Assessora do Gabinete de Apoio aos Magistrados Judiciais:
 
-Olímpia Lopes Duarte Ribeiro - Tribunal Judicial da Comarca de Lisboa.
+[nome] - Tribunal Judicial da Comarca de Lisboa.
 
 O estatuto remuneratório dos designados corresponde à quarta posição remuneratória da carreira geral de técnico superior, nos termos definidos no artigo 31.º do [Decreto-Lei n.º 49/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2014-571615), de 27 de março.
 

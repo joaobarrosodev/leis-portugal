@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,23 +88,23 @@ validation:
 
 # Declaração de Retificação n.º 578/2026/2
 
-Por ter sido publicado com inexatidão o Despacho n.º 8428/2026, no Diário da República, 2.ª série, n.º 127, de 3 de julho de 2026, referente à designação, em regime de substituição, para o cargo de comandante regional de Emergência e Proteção Civil do Alentejo, do licenciado Simão Luís Pechirra Velez, mostra-se necessário proceder à sua retificação.
+Por ter sido publicado com inexatidão o Despacho n.º 8428/2026, no Diário da República, 2.ª série, n.º 127, de 3 de julho de 2026, referente à designação, em regime de substituição, para o cargo de comandante regional de Emergência e Proteção Civil do Alentejo, do licenciado [nome], mostra-se necessário proceder à sua retificação.
 
 Assim, onde se lê:
 
-«Sumário: Designação, em regime de substituição, para o cargo de Comandante Regional de Emergência e Proteção Civil do Alentejo, do licenciado Simão Luís Pechirra Velez.»
+«Sumário: Designação, em regime de substituição, para o cargo de Comandante Regional de Emergência e Proteção Civil do Alentejo, do licenciado [nome].»
 
 deve ler-se:
 
-«Sumário: Designação, em regime de substituição, para o cargo de 2.º comandante regional de Emergência e Proteção Civil do Alentejo, do licenciado Simão Luís Pechirra Velez.»
+«Sumário: Designação, em regime de substituição, para o cargo de 2.º comandante regional de Emergência e Proteção Civil do Alentejo, do licenciado [nome].»
 
 Onde se lê:
 
-«2 - Deste modo, ao abrigo das disposições combinadas da alínea b) do n.º 3 do artigo 15.º e do artigo 22.º do [Decreto-Lei n.º 45/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2019-121748967), de 1 de abril, na sua atual redação, e alínea c) do n.º 2 do Despacho n.º 14837-A/2022, publicado no Diário da República, 2.ª série, n.º 250, de 29 de dezembro, designo, em regime de substituição, para o cargo de Comandante Regional de Emergência e Proteção Civil do Alentejo, o licenciado Simão Luís Pechirra Velez, cuja competência técnica, aptidão, experiência profissional e formação são evidenciadas na respetiva nota curricular, publicada em anexo ao presente despacho, da qual faz parte integrante.»
+«2 - Deste modo, ao abrigo das disposições combinadas da alínea b) do n.º 3 do artigo 15.º e do artigo 22.º do [Decreto-Lei n.º 45/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2019-121748967), de 1 de abril, na sua atual redação, e alínea c) do n.º 2 do Despacho n.º 14837-A/2022, publicado no Diário da República, 2.ª série, n.º 250, de 29 de dezembro, designo, em regime de substituição, para o cargo de Comandante Regional de Emergência e Proteção Civil do Alentejo, o licenciado [nome], cuja competência técnica, aptidão, experiência profissional e formação são evidenciadas na respetiva nota curricular, publicada em anexo ao presente despacho, da qual faz parte integrante.»
 
 deve ler-se:
 
-«2 - Deste modo, ao abrigo das disposições combinadas da alínea b) do n.º 3 do artigo 15.º e do artigo 22.º do [Decreto-Lei n.º 45/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2019-121748967), de 1 de abril, na sua atual redação, e alínea c) do n.º 2 do Despacho n.º 14837-A/2022, publicado no Diário da República, 2.ª série, n.º 250, de 29 de dezembro, designo, em regime de substituição, para o cargo de 2.º Comandante Regional de Emergência e Proteção Civil do Alentejo, o licenciado Simão Luís Pechirra Velez, cuja competência técnica, aptidão, experiência profissional e formação são evidenciadas na respetiva nota curricular, publicada em anexo ao presente despacho, do qual faz parte integrante.»
+«2 - Deste modo, ao abrigo das disposições combinadas da alínea b) do n.º 3 do artigo 15.º e do artigo 22.º do [Decreto-Lei n.º 45/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2019-121748967), de 1 de abril, na sua atual redação, e alínea c) do n.º 2 do Despacho n.º 14837-A/2022, publicado no Diário da República, 2.ª série, n.º 250, de 29 de dezembro, designo, em regime de substituição, para o cargo de 2.º Comandante Regional de Emergência e Proteção Civil do Alentejo, o licenciado [nome], cuja competência técnica, aptidão, experiência profissional e formação são evidenciadas na respetiva nota curricular, publicada em anexo ao presente despacho, do qual faz parte integrante.»
 
 3 de julho de 2026. - O Presidente, José Manuel Moura.
 

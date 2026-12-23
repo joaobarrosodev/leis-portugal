@@ -4,7 +4,7 @@ id: pt:dre:2791957:por
 title: Declaração de Rectificação n.º 2838/2009
 short_title: null
 summary: Rectificação ao despacho (extracto) n.º 2029/2008, publicado no Diário da República, 2.ª série, n.º 12, de 17 de
-  Janeiro de 2008, referente a Rui Manuel Oliveira da Silva Coentro
+  Janeiro de 2008, referente a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Declaração de rectificação n.º 2838/2009
 
-Por ter saído com inexactidão a publicação do despacho (extracto) n.º 2029/2008, de Rui Manuel Oliveira da Silva Coentro, publicado no Diário da República, 2.ª série, n.º 12, de 17 de Janeiro de 2008, a p. 2403, rectifica-se que onde se lê «com efeitos a partir de 2007/12/20 e validade até 2009/12/19.» deve ler-se «com efeitos a partir de 4 de Dezembro de 2007 e validade até 3 de Dezembro de 2009.».
+Por ter saído com inexactidão a publicação do despacho (extracto) n.º 2029/2008, de [nome], publicado no Diário da República, 2.ª série, n.º 12, de 17 de Janeiro de 2008, a p. 2403, rectifica-se que onde se lê «com efeitos a partir de 2007/12/20 e validade até 2009/12/19.» deve ler-se «com efeitos a partir de 4 de Dezembro de 2007 e validade até 3 de Dezembro de 2009.».
 
-9 de Novembro 2009. - O Vice-Presidente, José Freitas Santos.
+9 de Novembro 2009. - O Vice-Presidente, [nome].
 
 202560948

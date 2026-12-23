@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 834/2001 - AP. - Por deliberação de 20 de Fevereiro de 2001 do conselho de administração deste Centro:
 
-Maria Isabel Martins, enfermeira graduada, nível 1, do quadro do CHC - nomeada definitivamente enfermeira graduada, nível 1, escalão 1, índice 125, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 19 de Março de 2001, mediante prévia aprovação em concurso.
+[nome], enfermeira graduada, nível 1, do quadro do CHC - nomeada definitivamente enfermeira graduada, nível 1, escalão 1, índice 125, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 19 de Março de 2001, mediante prévia aprovação em concurso.
 
-Isabel Maria Pinto Lopes, enfermeira graduada, nível 1, do quadro do CHC - nomeada definitivamente enfermeira graduada, nível 1, escalão 1, índice 125, do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome], enfermeira graduada, nível 1, do quadro do CHC - nomeada definitivamente enfermeira graduada, nível 1, escalão 1, índice 125, do quadro deste Centro, mediante prévia aprovação em concurso.
 
-Sónia Cristina Pessoa Lopes Querido, enfermeira graduada, nível 1, do quadro dos HUC - nomeada definitivamente enfermeira graduada, nível 1, escalão 1, índice 125, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 19 de Março de 2001, mediante prévia aprovação em concurso.
+[nome], enfermeira graduada, nível 1, do quadro dos HUC - nomeada definitivamente enfermeira graduada, nível 1, escalão 1, índice 125, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 19 de Março de 2001, mediante prévia aprovação em concurso.
 
-Adelaide Maria Vale Fonseca Pires, enfermeira, nível 1, do quadro dos HUC - nomeada definitivamente enfermeira, nível 1, escalão 2, índice 115, do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome], enfermeira, nível 1, do quadro dos HUC - nomeada definitivamente enfermeira, nível 1, escalão 2, índice 115, do quadro deste Centro, mediante prévia aprovação em concurso.
 
-Filipa Jesus Ribeiro Manaia, enfermeira, nível 1, do quadro dos HUC - nomeada definitivamente enfermeira, nível 1, escalão 2, índice 115, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 19 de Março de 2001, mediante prévia aprovação em concurso.
+[nome], enfermeira, nível 1, do quadro dos HUC - nomeada definitivamente enfermeira, nível 1, escalão 2, índice 115, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 19 de Março de 2001, mediante prévia aprovação em concurso.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

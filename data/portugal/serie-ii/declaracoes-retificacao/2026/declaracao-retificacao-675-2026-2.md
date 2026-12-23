@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ Torna-se público que, por ter saído com lapso a data de homologação da avali
 
 Assim:
 
-1 - No [Aviso (extrato) n.º 8356/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8356-2026-1084096779), publicado no Diário da República, 2.ª série, n.º 71, de 13 de abril de 2026, do trabalhador Davide Gabriel Luís Rebelo:
+1 - No [Aviso (extrato) n.º 8356/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8356-2026-1084096779), publicado no Diário da República, 2.ª série, n.º 71, de 13 de abril de 2026, do trabalhador [nome]:
 
 Onde se lê «por deliberação do Conselho de Administração, no dia 16 de março de 2026» deve ler-se «por deliberação do Conselho de Administração, no dia 19 de março de 2026».
 
-2 - No [Aviso (extrato) n.º 8357/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8357-2026-1084096780), publicado no Diário da República, 2.ª série, n.º 71, de 13 de abril de 2026, do trabalhador André Diogo de Jesus Correia:
+2 - No [Aviso (extrato) n.º 8357/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8357-2026-1084096780), publicado no Diário da República, 2.ª série, n.º 71, de 13 de abril de 2026, do trabalhador [nome]:
 
 Onde se lê «por deliberação do Conselho de Administração, no dia 16 de março de 2026» deve ler-se «por deliberação do Conselho de Administração, no dia 19 de março de 2026».
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 26 de setembro de 2013, ingressar no Quadro Permanente da Arma de cavalaria no posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, o seguinte militar:
 
-Tenente RC aluno, 09071799, Miguel Renato Azambujo Fernandes - 13,65
+Tenente RC aluno, [número], [nome] - 13,65
 
 Este oficial conta a antiguidade no posto de Alferes desde 01 de outubro de 2013.
 

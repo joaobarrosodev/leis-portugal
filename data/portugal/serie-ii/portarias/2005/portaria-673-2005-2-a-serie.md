@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,48 +86,48 @@ validation:
 
 Portaria n.º 673/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º, conjugado com a alínea a) do artigo 304.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante a oficial os seguintes cadetes da classe de técnicos superiores navais em regime de contrato:
 
-9103205, CAD TSN RC João Henrique Estácio Marques Correia.
+[número], CAD TSN RC [nome].
 
-9102405, CAD TSN RC Luís Alexandre do Carmo Cabrita Branco.
+[número], CAD TSN RC [nome].
 
-9103005, CAD TSN RC Daniel Fernando Gomes Neto.
+[número], CAD TSN RC [nome].
 
-9102705, CAD TSN RC Carlos Miguel Baleco Rebelo.
+[número], CAD TSN RC [nome].
 
-9102905, CAD TSN RC Mário Pedro dos Santos de Simas.
+[número], CAD TSN RC [nome].
 
-9102805, CAD TSN RC Eduardo José Romão Neves.
+[número], CAD TSN RC [nome].
 
-9101905, CAD TSN RC Brigite Adelaide do Rosário Vicente.
+[número], CAD TSN RC [nome].
 
-9101305, CAD TSN RC Sandra Patrícia Veigas Campaniço.
+[número], CAD TSN RC [nome].
 
-9328597, 2.º SARG CAD TSN RC Floriano Guerreiro da Silva.
+[número], 2.º SARG CAD TSN RC [nome].
 
-9101605, CAD TSN RC Cristiana Graça Teles dos Santos.
+[número], CAD TSN RC [nome].
 
-9101705, CAD TSN RC Natacha Cristina Mendonça Fernandes.
+[número], CAD TSN RC [nome].
 
-9102305, CAD TSN RC Ana Isabel Corguinho Rocha.
+[número], CAD TSN RC [nome].
 
-9101505, CAD TSN RC Sara Sofia Matias Reino.
+[número], CAD TSN RC [nome].
 
-9102105, CAD TSN RC Catarina Lopes Martins.
+[número], CAD TSN RC [nome].
 
-9101405, CAD TSN RC Ana Cristina Martins Queiroz.
+[número], CAD TSN RC [nome].
 
-9102605, CAD TSN RC Francisco da Costa Dinis.
+[número], CAD TSN RC [nome].
 
-9102205, CAD TSN RC Olívia Maria César de Sousa Cafum Boieiro.
+[número], CAD TSN RC [nome].
 
-9103105, CAD TSN RC Marco Noel Ferreira Monteiro.
+[número], CAD TSN RC [nome].
 
-9102005, CAD TSN RC Márcia Alexandra Tavares Domingues.
+[número], CAD TSN RC [nome].
 
-9101805, CAD TSN RC Carla Filipa Costa Moura.
+[número], CAD TSN RC [nome].
 
 que concluíram com aproveitamento o curso de formação básica de oficiais, a contar de 11 de Maio de 2005, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9100205, aspirante da classe de técnicos superiores navais em regime de contrato Sofia Maria Mendes Dias.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número], aspirante da classe de técnicos superiores navais em regime de contrato [nome].
 
 31 de Maio de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

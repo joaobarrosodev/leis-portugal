@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2033/2002 - AP. - Por deliberação de 17 de Setembro de 2002 do conselho de administração:
 
-Otília de Lourdes Mendes Veiga, chefe de secção, escalão 5, índice 430, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - nomeada em regime de comissão de serviço chefe de repartição (área de gestão de doentes), escalão 1, índice 460, do mesmo Subgrupo Hospitalar.
+[nome], chefe de secção, escalão 5, índice 430, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - nomeada em regime de comissão de serviço chefe de repartição (área de gestão de doentes), escalão 1, índice 460, do mesmo Subgrupo Hospitalar.
 
 25 de Setembro de 2002. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

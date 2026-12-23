@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:860450440:por
 title: Deliberação n.º 462/2024
 short_title: null
-summary: Nomeação da licenciada Rosa Maria Fernandes Rodrigues, em regime de substituição, como coordenadora da Unidade de
-  Apoio à Gestão das Lojas AIMA Sul e Ilhas I.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora da Unidade de Apoio à Gestão das Lojas
+  AIMA Sul e Ilhas I.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Rosa Maria Fernandes Rodrigues, em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas I (UAGLASI I), na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas, do Departamento de Acesso Omnicanal da AIMA, I. P.
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas I (UAGLASI I), na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas, do Departamento de Acesso Omnicanal da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído, à Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas I (UAGLASI I), o cargo de dirigente intermédio de 3.º grau.
 
@@ -111,16 +113,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 20
 
 Nota Curricular
 
-Rosa Maria Rodrigues Fernandes
-
-Nascida em 1972, em Moçambique. Licenciada em Relações Internacionais pela Universidade Autónoma de Lisboa.
-
-Coordenadora do Balcão - Núcleo Regional de Atendimento Instrução Processual - DRLVTA agora Loja AIMA Lisboa I, responsável pela gestão e coordenação da Equipa afeta ao Balcão, gestão de conflitos com os utentes e público em geral, tendo em vista a redução do número de reclamações, bem como a resposta aos pedidos de informação dos requerentes. Sendo também decisora de processos em SIGAP. (2023 - ao presente)
-
-Exerceu funções como Técnica Superior na Direção de Serviços de Relações Internacionais - SGMAI, no apoio à definição e à execução da política de relações internacionais e cooperação no âmbito do MAI, sem prejuízo das atribuições próprias do Ministério dos Negócios Estrangeiros, assegurando a coordenação das relações externas e da política de cooperação entre todos os serviços e organismos do MAI, bem como representando o Estado Português em reuniões coordenando as demais necessidades que dai são adjacentes. (2022 - 2023)
-
-Exerceu funções de Técnica Superior de Coordenação no Balcão de Atendimento da Direção Regional de Lisboa acumuladas com as funções que foi designada a desempenhar, ao integrar o Grupo de Trabalho IMEX/Integração no âmbito da Presidência Portuguesa da União Europeia, Gestão, organização, planeamento e programação de atividades do Setor SEF em Movimento, Gestão e organização do funcionamento do Posto de Atendimento de Entrecampos-Study in Lisbon Lounge e outras funções inerentes às funções inerentes ao cargo. (2020 - 2022)
-
-Desempenhou também funções na OIM como Coordenadora de Operações do Programa de Retorno Voluntário para Cidadãos da Guiné-Bissau, no âmbito da Resolução do Conselho de Ministros n.º 90/ 99 de 22 de julho de 1999, com ênfase para o Programa de Retorno e Reintegração de Quadros Africanos Qualificados - Fase III, financiado pela EU e Programa Piloto de Retorno Voluntário.
+[…]
 
 317526638

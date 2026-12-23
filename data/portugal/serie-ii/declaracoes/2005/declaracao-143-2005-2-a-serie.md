@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 143/2005 (2.ª série)
 
-Declaração n.º 143/2005 (2.ª série). - Por ter sido publicado no Diário da República, 2.ª série, n.º 106, de 2 de Junho de 2005, o despacho (extracto) n.º 12 311/2005, referente à licenciada Ana Cristina Arrabaça Miranda Queiroga Perdigão, declara-se a anulação do referido despacho, por já ter sido publicado no Diário da República, 2.ª série, n.º 101, de 25 de Maio de 2005 [despacho (extracto) n.º 11 767/2005]. (Isento de fiscalização prévia do Tribunal de Contas.)
+Declaração n.º 143/2005 (2.ª série). - Por ter sido publicado no Diário da República, 2.ª série, n.º 106, de 2 de Junho de 2005, o despacho (extracto) n.º 12 311/2005, referente à licenciada [nome], declara-se a anulação do referido despacho, por já ter sido publicado no Diário da República, 2.ª série, n.º 101, de 25 de Maio de 2005 [despacho (extracto) n.º 11 767/2005]. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Junho de 2005. - O Presidente do Conselho Directivo, Júlio César Ferrolho.

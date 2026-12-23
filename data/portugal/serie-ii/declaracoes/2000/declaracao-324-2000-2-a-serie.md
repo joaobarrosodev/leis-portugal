@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 324/2000 (2.ª série). - Torna-se público que, por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 21 de Setembro de 2000, proferida por competência própria, foi abatida à lista de classificação final do concurso externo de provimento para o preenchimento de 15 lugares vagos de assistente da carreira médica de saúde pública, aviso n.º 3384/2000, publicado no Diário da República, 2.ª série, n.º 44, de 22 de Fevereiro de 2000, da clínica:
 
-10.ª classificada - Dr.ª Marina de Sousa Pinto Soares Baptista, que desistiu do provimento.
+10.ª classificada - Dr.ª [nome], que desistiu do provimento.
 
 22 de Setembro de 2000. - A Presidente do Conselho de Administração, Ana Jorge.

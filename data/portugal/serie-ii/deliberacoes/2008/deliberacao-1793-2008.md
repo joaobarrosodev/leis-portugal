@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1449114:por
 title: Deliberação n.º 1793/2008
 short_title: null
-summary: Equiparação a bolseiro da enfermeira Ana Dora Parreira Eduardo Guerreiro da Veiga
+summary: Equiparação a bolseiro da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 04/06/2008:
 
-Ana Dora Parreira Eduardo Guerreiro da Veiga, Enfermeira Chefe, deste Hospital - autorizada equiparação a bolseiro, a tempo parcial, no período de 08/05/2008 a 31/07/2009, no âmbito do Mestrado em Infecção em Cuidados de Saúde.
+[nome], Enfermeira Chefe, deste Hospital - autorizada equiparação a bolseiro, a tempo parcial, no período de 08/05/2008 a 31/07/2009, no âmbito do Mestrado em Infecção em Cuidados de Saúde.
 
 23 de Junho de 2008. - A Chefe de Repartição, Maria Noémia R. Sequeira Santos.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 614/2004 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Vila Flor:
 
-Ana Cristina Pinto Martins, enfermeira - início em 2 de Dezembro de 2003.
+[nome], enfermeira - início em 2 de Dezembro de 2003.
 
 Centro de Saúde de Macedo de Cavaleiros:
 
-Susana Bela Tasca Afonso, enfermeira - início em 24 de Novembro de 2003.
+[nome], enfermeira - início em 24 de Novembro de 2003.
 
 Centro de Saúde de Miranda do Douro:
 
-Sílvia de Fátima Gaspar Telo, enfermeira - início em 6 de Janeiro de 2004.
+[nome], enfermeira - início em 6 de Janeiro de 2004.
 
 27 de Fevereiro de 2004. - O Coordenador, A. Manuel Subtil.

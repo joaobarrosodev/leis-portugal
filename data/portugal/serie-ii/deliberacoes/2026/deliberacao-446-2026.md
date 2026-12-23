@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Delegação de competências no âmbito da Plataforma eContas (Tribunal de Contas)
 
-O Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., em reunião de 11 de março de 2026, considerando a necessidade de assegurar o cumprimento do disposto nas Condições de Utilização da plataforma de serviços online do Tribunal de Contas (eContas), nos termos e para os efeitos do disposto no artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, no artigo 6.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, no artigo 71.º n.º 1 do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, que aprovou o Novo Estatuto do Serviço Nacional de Saúde, usando da faculdade que lhe foi conferida pelo n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, deliberou delegar as competências no Diretor do Serviço de Compras, Nuno Miguel Capela Fragoso, as competências para, no âmbito dos processos de contratação pública, remeter na plataforma de serviços online do Tribunal de Contas (eContas), ou outras que este Tribunal venha a adotar, os atos/contratos que de acordo com a lei e normas regulamentares estejam sujeitos a fiscalização prévia e/ou concomitante do Tribunal de Contas, bem como a comunicação no âmbito das medidas especiais de contratação pública (MECP).
+O Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., em reunião de 11 de março de 2026, considerando a necessidade de assegurar o cumprimento do disposto nas Condições de Utilização da plataforma de serviços online do Tribunal de Contas (eContas), nos termos e para os efeitos do disposto no artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, no artigo 6.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, no artigo 71.º n.º 1 do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, que aprovou o Novo Estatuto do Serviço Nacional de Saúde, usando da faculdade que lhe foi conferida pelo n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, deliberou delegar as competências no Diretor do Serviço de Compras, [nome], as competências para, no âmbito dos processos de contratação pública, remeter na plataforma de serviços online do Tribunal de Contas (eContas), ou outras que este Tribunal venha a adotar, os atos/contratos que de acordo com a lei e normas regulamentares estejam sujeitos a fiscalização prévia e/ou concomitante do Tribunal de Contas, bem como a comunicação no âmbito das medidas especiais de contratação pública (MECP).
 
 1 de abril de 2026. - A Presidente do Conselho de Administração, Carla Alexandra de Menezes Moutinho Henriques Gonçalo Catarino.
 

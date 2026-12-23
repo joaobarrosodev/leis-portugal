@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -209,19 +211,19 @@ Onde se lê:
 
 «23 - O Júri é composto por:
 
-Referências n.os 1 e 2 - José Garcia Leão, presidente da Junta de Freguesia, que preside, sendo vogais efectivos Maria Teresa Gomes Figueiredo Gomes, Secretária, que substitui o presidente nas suas faltas e impedimentos e Maria Isabel Santos Fernandes Franco, assistente técnica, sendo vogais suplentes Amândio Coelho Monteiro, 2.º vogal do executivo e Maria Teresa Soares Santos, assistente técnica.
+Referências n.os 1 e 2 - [nome], presidente da Junta de Freguesia, que preside, sendo vogais efectivos [nome], Secretária, que substitui o presidente nas suas faltas e impedimentos e [nome], assistente técnica, sendo vogais suplentes [nome], 2.º vogal do executivo e [nome], assistente técnica.
 
-Referências n.os 3 a 9 - José Garcia Leão, presidente da Junta de Freguesia, que preside, sendo vogais efectivos Amândio Coelho Monteiro, 2.º vogal do executivo, que substitui o presidente nas suas faltas e impedimentos e Maria Isabel Santos Fernandes Franco, assistente técnica, sendo vogais suplentes Maria Teresa Gomes Figueiredo Gomes Figueiredo, secretária e Maria Teresa Soares Santos, assistente técnica.»
+Referências n.os 3 a 9 - [nome], presidente da Junta de Freguesia, que preside, sendo vogais efectivos [nome], 2.º vogal do executivo, que substitui o presidente nas suas faltas e impedimentos e [nome], assistente técnica, sendo vogais suplentes [nome], secretária e [nome], assistente técnica.»
 
 deve ler-se:
 
 «23 - O júri é composto por:
 
-Referências n.os 1 e 2 - José Garcia Leão, presidente da Junta de Freguesia, que preside, sendo vogais efectivos Maria Teresa Gomes Figueiredo Gomes, Secretária, que substitui o presidente nas suas faltas e impedimentos e Jorge Manuel Garcias de Sousa, 1.º vogal, sendo vogais suplentes Maria Isabel Santos Fernandes Franco, assistente técnico e Maria Teresa Soares Santos, assistente técnica.
+Referências n.os 1 e 2 - [nome], presidente da Junta de Freguesia, que preside, sendo vogais efectivos [nome], Secretária, que substitui o presidente nas suas faltas e impedimentos e [nome], 1.º vogal, sendo vogais suplentes [nome], assistente técnico e [nome], assistente técnica.
 
-Referências n.os 3 a 9 - José Garcia Leão, presidente da Junta de Freguesia, que preside, sendo vogais efectivos Amândio Coelho Monteiro, 2.º vogal do executivo, que substitui o presidente nas suas faltas e impedimentos e Maria Isabel Santos Fernandes Franco, assistente técnica, sendo vogais suplentes Maria Teresa Gomes Figueiredo Gomes Figueiredo, secretária, e Maria Teresa Soares Santos, assistente técnica.»
+Referências n.os 3 a 9 - [nome], presidente da Junta de Freguesia, que preside, sendo vogais efectivos [nome], 2.º vogal do executivo, que substitui o presidente nas suas faltas e impedimentos e [nome], assistente técnica, sendo vogais suplentes [nome], secretária, e [nome], assistente técnica.»
 
-Os concursos serão secretariados pela funcionária Assistente Técnica Maria Isabel Santos Fernandes Franco.
+Os concursos serão secretariados pela funcionária Assistente Técnica [nome].
 
 21 de Dezembro de 2010. - O Presidente, José Júlio Garcia Leão.
 

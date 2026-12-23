@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Edital n.º 77/2001 (2.ª série) - AP. - José Martins Caeiro, presidente da Ju
 
 Faz público, para conhecimento geral, que na reunião extraordinária e privada da Junta de Freguesia realizada em 14 de Dezembro foram tomadas as seguintes deliberações:
 
-Oferta de uma lembrança à funcionária Maria Odília da Silva Andrade Tavares, recentemente aposentada e como reconhecimento pelos bons serviços prestados durante os seus 36 anos de exercício;
+Oferta de uma lembrança à funcionária [nome], recentemente aposentada e como reconhecimento pelos bons serviços prestados durante os seus 36 anos de exercício;
 
 Alteração do quadro de pessoal da Junta;
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1124912019:por
 title: Aviso (extrato) n.º 11971/2026/2
 short_title: null
-summary: Procedimento concursal comum para o preenchimento de um posto de trabalho no Agrupamento de Escolas Luísa Todi, mediante
+summary: Procedimento concursal comum para o preenchimento de um posto de trabalho no Agrupamento de Escolas [nome], mediante
   celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de técnico superior.
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -97,6 +99,6 @@ validation:
 
 # Aviso (extrato) n.º 11971/2026/2
 
-Procedimento concursal comum para o preenchimento de um posto de trabalho no Agrupamento de Escolas Luísa Todi, mediante celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de Técnico Superior
+Procedimento concursal comum para o preenchimento de um posto de trabalho no Agrupamento de Escolas [nome], mediante celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de Técnico Superior
 
-Nos termos das disposições conjugadas dos artigos 30.º e 33.º, ambos da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada em anexo pela Lei n.º 35/2014, de 20 de junho, na sua atual redação, e do artigo 11.º da Portaria n.º 233/2022, de 9 de setembro (doravante designada por Portaria), torna-se público que, por despacho da Diretora do Agrupamento de Escolas Luísa Todi, Fernanda Cristina Baltazar de Lemos, de 05/05/2026, no uso das competências que lhe foram subdelegadas pelo Despacho n.º 4240-C/2026, de 31/03/2026, da Senhora Secretária de Estado da Administração Escolar, publicado na 2.ª série do Diário da República, n.º 63, de 31/03/2026, se encontra aberto, pelo prazo de 10 (dez) dias úteis, a contar do dia seguinte à publicação do presente aviso, o procedimento concursal comum para o preenchimento de um posto de trabalho não ocupado, mediante celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de Técnico Superior, a afetar no Agrupamento de Escolas Luísa Todi, na área funcional de Terapeuta da Fala.
+Nos termos das disposições conjugadas dos artigos 30.º e 33.º, ambos da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada em anexo pela Lei n.º 35/2014, de 20 de junho, na sua atual redação, e do artigo 11.º da Portaria n.º 233/2022, de 9 de setembro (doravante designada por Portaria), torna-se público que, por despacho da Diretora do Agrupamento de Escolas [nome], [nome], de 05/05/2026, no uso das competências que lhe foram subdelegadas pelo Despacho n.º 4240-C/2026, de 31/03/2026, da Senhora Secretária de Estado da Administração Escolar, publicado na 2.ª série do Diário da República, n.º 63, de 31/03/2026, se encontra aberto, pelo prazo de 10 (dez) dias úteis, a contar do dia seguinte à publicação do presente aviso, o procedimento concursal comum para o preenchimento de um posto de trabalho não ocupado, mediante celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de Técnico Superior, a afetar no Agrupamento de Escolas [nome], na área funcional de Terapeuta da Fala.

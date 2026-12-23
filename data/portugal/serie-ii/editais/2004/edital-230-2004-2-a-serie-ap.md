@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Torno público, para efeitos do disposto no artigo 91.º da [Lei n.º 169/99](ht
 
 Para constar se publica este e outros de igual teor que vão ser afixados nos lugares de estilo.
 
-E eu, José Carlos Teixeira dos Santos, chefe da Divisão Administrativa e Financeira, o subscrevi.
+E eu, [nome], chefe da Divisão Administrativa e Financeira, o subscrevi.
 
 2 de Março de 2004. - O Presidente da Câmara, António José Lima Costa.
 
@@ -132,7 +134,7 @@ Preâmbulo
 
 O [Decreto-Lei n.º 264/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2002-448163), de 25 de Novembro, transferiu para as câmaras municipais competências em matérias consultivas, informativas e de licenciamento, até então cometidas aos governos civis.
 
-De acordo com o artigo 53.º do [Decreto-Lei n.º 310/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693), de 18 de Dezembro, que regula o Regime Jurídico do Licenciamento do Exercício e da Fiscalização da Actividade de Exploração de Máquinas Automáticas, Mecânicas, Eléctricas e Electrónicas de Diversão, o exercício desta actividade deverá ser objecto de regulamentação municipal.
+De acordo com o artigo 53.º do [Decreto-Lei n.º 310/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693), de 18 de Dezembro, que regula o Regime Jurídico do Licenciamento do Exercício e da Fiscalização da Actividade de Exploração de Máquinas Automáticas, Mecânicas, [nome], o exercício desta actividade deverá ser objecto de regulamentação municipal.
 
 É esse o escopo do presente Regulamento Municipal, através do qual se estabelecem as condições de exercício de tal actividade, cumprindo-se, assim, aquele normativo legal.
 
@@ -146,7 +148,7 @@ O presente Regulamento tem como lei habilitante os Decretos-Leis n.os [264/2002]
 
 ###### Artigo 2.º — Âmbito e objecto
 
-O presente Regulamento estabelece o Regime do Exercício da Actividade de Exploração de Máquinas Automáticas, Mecânicas, Eléctricas e Electrónicas de Diversão na área do município de São João da Pesqueira.
+O presente Regulamento estabelece o Regime do Exercício da Actividade de Exploração de Máquinas Automáticas, Mecânicas, [nome] na área do município de São João da Pesqueira.
 
 ###### Artigo 3.º — Definições
 

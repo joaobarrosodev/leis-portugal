@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 217/2003 - AP. - 1 - Ao abrigo e nos termos dos n.os 1 e 2 do artigo 13.º do Regulamento dos Internatos Complementares, aprovado pela [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho, e dos n.os 4 e 5 do Despacho da Ministra da Saúde n.º 12 095/99, de 27 de Maio, publicado no Diário da República, 2.ª série, n.º 145, de 24 de Junho, o conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, em reunião de 19 de Dezembro de 2002, deliberou:
 
-2 - Exonerar, a seu pedido, o Dr. Fernando Manuel Pinto Salgado do exercício do cargo de director do internato complementar de clínica geral da Sub-Região de Saúde de Lisboa e das Unidades B e C.
+2 - Exonerar, a seu pedido, o Dr. [nome] do exercício do cargo de director do internato complementar de clínica geral da Sub-Região de Saúde de Lisboa e das Unidades B e C.
 
 3 - A presente deliberação produz efeitos a partir da sua data.
 

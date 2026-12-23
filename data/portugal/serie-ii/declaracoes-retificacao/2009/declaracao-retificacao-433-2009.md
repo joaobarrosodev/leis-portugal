@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 433/2009
 
-Para os devidos efeitos se torna público que, no aviso n.º 1600/2009, publicado no Diário da República, 2.ª série, n.º 11, de 16 de Janeiro de 2009, onde se lê «Duarte Manuel da Silva Guerreiro Patrício, técnico superior de desporto de 2.ª classe» deve ler-se «Duarte Manuel da Silva Guerreiro Patrício, técnico superior de 2.ª classe (área de ensino/educação)» e no aviso n.º 1602/2009, publicado no Diário da República, 2.ª série, n.º 11, de 16 de Janeiro de 2009, onde se lê «Vasco de Soares Brito Santana» deve ler-se «Vasco de Brito Soares Santana».
+Para os devidos efeitos se torna público que, no aviso n.º 1600/2009, publicado no Diário da República, 2.ª série, n.º 11, de 16 de Janeiro de 2009, onde se lê «[nome], técnico superior de desporto de 2.ª classe» deve ler-se «[nome], técnico superior de 2.ª classe (área de ensino/educação)» e no aviso n.º 1602/2009, publicado no Diário da República, 2.ª série, n.º 11, de 16 de Janeiro de 2009, onde se lê «[nome]» deve ler-se «[nome]».
 
 30 de Janeiro de 2009. - O Vereador dos Recursos Humanos, Manuel Joaquim Martins Frederico.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,9 +103,9 @@ validation:
 
 Por portaria de 24 de Maio de 2011 de S. Exa o Tenente-General Ajudante-General do Exército, no âmbito da delegação de competências conferida pelo [Despacho n.º 2202/2011](https://diariodarepublica.pt/dr/detalhe/despacho/2202-2011-1125043) de 19 de Janeiro de S. Exa o General Chefe do Estado-Maior do Exército e publicado no Diário da República, 2.ª série, n.º 21 de 31 de Janeiro de 2011 (pp. 5884 e 5885), ingressaram na categoria de Oficiais, em Regime de Contrato, nos termos da alínea a) do n.º 1 do artigo 296.º do Estatuto dos Militares das Forças Armadas (EMFAR) aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000) de 25 de Junho, com as alterações introduzidas pela [Lei n.º 25/2000](https://diariodarepublica.pt/dr/detalhe/lei/25-2000-324143) de 23 de Agosto e pelos Decretos-Lei n.º 197-A/2003 de 30 de Agosto, 70/2005 de 17 de Março e 166/2005 de 23 de Setembro, conjugado com o Despacho n.º 98/11/MEF, de 23/03/2011, de S. Exa o Ministro de Estado e das Finanças, conforme o artigo 36.º da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942) de 31 de Dezembro, os seguintes militares:
 
-Aspirante a oficial 13302403 Paulo Jorge Dias Guerreiro - 15,84
+Aspirante a oficial [número] [nome] - 15,84
 
-Aspirante a oficial 06874505 Fátima Patrícia Fernandes Macedo - 15,78
+Aspirante a oficial [número] [nome] - 15,78
 
 Estes Oficiais contam a antiguidade desde 08 de Fevereiro de 2011, data a partir da qual lhes são devidos os respectivos vencimentos no posto.
 

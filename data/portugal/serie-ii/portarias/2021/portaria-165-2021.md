@@ -4,8 +4,8 @@ id: pt:dre:162022041:por
 title: Portaria n.º 165/2021
 short_title: null
 summary: Autoriza a Infraestruturas de Portugal, S. A., a proceder à repartição de encargos relativos ao contrato para a empreitada
-  da «Linha da Beira Alta - troço Guarda/Vilar Formoso (2.ª fase) - empreitada de modernização do subtroço Cerdeira (excl.)-Vilar
-  Formoso (excl.), trabalhos de via, catenária, obras de contenção, caminho de cabos e RCT+TP»
+  da «Linha da Beira Alta - troço Guarda/[nome] (2.ª fase) - empreitada de modernização do subtroço Cerdeira (excl.)-[nome]
+  (excl.), trabalhos de via, catenária, obras de contenção, caminho de cabos e RCT+TP»
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 Considerando que a Infraestruturas de Portugal, S. A. tem a seu cargo a administração e gestão da infraestrutura ferroviária nacional;
 
-Considerando que, nesse âmbito, lançou um procedimento ao abrigo do Código dos Contratos Públicos tendo em vista a contratação para a empreitada «Linha da Beira Alta - troço Guarda/Vilar Formoso (2.ª fase) - empreitada de modernização do subtroço Cerdeira (excl.)-Vilar Formoso (excl.), trabalhos de via, catenária, obras de contenção, caminho de cabos e RCT+TP»;
+Considerando que, nesse âmbito, lançou um procedimento ao abrigo do Código dos Contratos Públicos tendo em vista a contratação para a empreitada «Linha da Beira Alta - troço Guarda/[nome] (2.ª fase) - empreitada de modernização do subtroço Cerdeira (excl.)-[nome] (excl.), trabalhos de via, catenária, obras de contenção, caminho de cabos e RCT+TP»;
 
 Para o efeito, e ao abrigo do n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, foi concedida pelo Secretário de Estado do Orçamento e pelo Secretário de Estado das Infraestruturas, a autorização para assunção dos encargos orçamentais estimados, através de [Portaria n.º 68/2020](https://diariodarepublica.pt/dr/detalhe/portaria/68-2020-128227379), de 7 de janeiro, publicada no Diário da República, 2.ª série, n.º 12, de 17 de janeiro de 2020, num total de (euro) 60 000 000,00, com a repartição de encargos a executar entre os anos de 2021 e 2022.
 
@@ -116,7 +118,7 @@ A reprogramação dos encargos plurianuais em apreço não ultrapassa o prazo de
 
 Assim, manda o Governo, pelo Secretário de Estado das Infraestruturas, ao abrigo da competência delegada, e de acordo com o disposto nos n.os 9 e 10 do artigo 46.º do [Decreto-Lei n.º 84/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583) de 28 de junho, o seguinte:
 
-1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato para a empreitada da «Linha da Beira Alta - troço Guarda/Vilar Formoso (2.ª fase) - empreitada de modernização do subtroço Cerdeira (excl.)-Vilar Formoso (excl.), trabalhos de via, catenária, obras de contenção, caminho de cabos e RCT+TP», até ao montante global de (euro) 42 897 168,84, com financiamento europeu e candidatura aprovada, sujeito a um financiamento máximo nacional de (euro) 13 460 917,10, não devendo a comparticipação pública nacional ultrapassar um cofinanciamento de 31,38 %.
+1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato para a empreitada da «Linha da Beira Alta - troço Guarda/[nome] (2.ª fase) - empreitada de modernização do subtroço Cerdeira (excl.)-[nome] (excl.), trabalhos de via, catenária, obras de contenção, caminho de cabos e RCT+TP», até ao montante global de (euro) 42 897 168,84, com financiamento europeu e candidatura aprovada, sujeito a um financiamento máximo nacional de (euro) 13 460 917,10, não devendo a comparticipação pública nacional ultrapassar um cofinanciamento de 31,38 %.
 
 2 - Os encargos orçamentais decorrentes da execução do contrato acima referido são repartidos da seguinte forma, não podendo exceder estes valores em cada ano económico:
 

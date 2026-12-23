@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1039036:por
 title: Deliberação n.º 499/2008
 short_title: null
-summary: Nomeados definitivamente para a categoria de técnicos de 2.ª classe de radiologia João Carlos Rodrigues Nunes e Susana
-  Maria da Cruz Figueiredo
+summary: Nomeados definitivamente para a categoria de técnicos de 2.ª classe de radiologia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Por deliberação do conselho de administração do Hospital de Sousa Martins - Guarda de 31 de Janeiro de 2008:
 
-João Carlos Rodrigues Nunes e Susana Maria da Cruz Figueiredo - nomeados definitivamente, precedendo concurso interno de ingresso, para a categoria de técnicos de 2.ª classe de radiologia da carreira técnica de diagnostico e terapêutica do quadro de pessoal deste Hospital, ao abrigo dos: Decretos-Leis n.os [564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, e [427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a que corresponde o escalão 1, índice 114, da estrutura remuneratória da referida carreira.
+[nome] - nomeados definitivamente, precedendo concurso interno de ingresso, para a categoria de técnicos de 2.ª classe de radiologia da carreira técnica de diagnostico e terapêutica do quadro de pessoal deste Hospital, ao abrigo dos: Decretos-Leis n.os [564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, e [427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a que corresponde o escalão 1, índice 114, da estrutura remuneratória da referida carreira.
 
 O cabimento orçamental para esta nomeação foi confirmado por despacho da directora da Direcção-Geral do Orçamento de 11. de Dezembro de 2007.
 

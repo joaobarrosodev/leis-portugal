@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -511,7 +513,7 @@ p) Responder pelos atos e omissões por si praticados e assumir os prejuízos ca
 
 a) A não comparência à feira, nomeadamente para a realização de uma feira por mês noutro concelho, mediante requerimento escrito dirigido ao presidente da Câmara Municipal;
 
-b) Por motivo de doença, devidamente comprovado através de atestado médico, entregue no prazo máximo de cinco dias úteis na Secção de Taxas, Expediente e Águas da Câmara Municipal;
+b) Por motivo de doença, devidamente comprovado através de atestado médico, entregue no prazo máximo de cinco dias úteis na Secção de Taxas, Expediente e [nome];
 
 c) Por motivo de férias, no máximo de 30 dias úteis por ano, devendo para o efeito o interessado apresentar comunicação nesse sentido ao presidente da Câmara com antecedência mínima de 30 dias.
 
@@ -557,7 +559,7 @@ b) Em Portomar, nos dias 11 e 30 de cada mês, em espaço criado para o efeito.
 
 1 - Compete à Câmara Municipal decidir e determinar a periodicidade e os locais onde se realizam as feiras do Município, bem como autorizar a realização das feiras em espaços públicos ou privados, depois de ouvidas as entidades representativas dos interesses em causa, nomeadamente as associações representativas dos feirantes e dos consumidores, as quais dispõem de um prazo de resposta de 15 dias.
 
-2 - Os pedidos de autorização de feiras são requeridos por via eletrónica, www.cm-mira.pt, no balcão único eletrónico dos serviços, através de um modelo de formulário adequado, ou poderá ser entregue na Secção de Taxas, Expediente e Águas da Câmara Municipal, com uma antecedência mínima de 25 dias sobre a data da sua instalação ou realização, devendo conter, designadamente:
+2 - Os pedidos de autorização de feiras são requeridos por via eletrónica, www.cm-mira.pt, no balcão único eletrónico dos serviços, através de um modelo de formulário adequado, ou poderá ser entregue na Secção de Taxas, Expediente e [nome], com uma antecedência mínima de 25 dias sobre a data da sua instalação ou realização, devendo conter, designadamente:
 
 a) A identificação completa do requerente;
 

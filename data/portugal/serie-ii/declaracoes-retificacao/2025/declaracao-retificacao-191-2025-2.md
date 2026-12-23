@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,17 +92,17 @@ validation:
 
 # Declaração de Retificação n.º 191/2025/2
 
-Declaração de retificação do aviso de designação de Nuno Miguel Marques Libório para cargo de direção intermédia de 2.º grau da Divisão de Educação, Cultura e Ação Social
+Declaração de retificação do aviso de designação de [nome] para cargo de direção intermédia de 2.º grau da Divisão de Educação, Cultura e Ação Social
 
-Por ter saído com inexatidão o [Aviso n.º 691/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/691-2025-902718921), publicado no Diário da República, 2.ª série, n.º 5, de 8 de janeiro de 2025, referente à designação de Nuno Miguel Marques Libório para cargo de direção intermédia de 2.º grau da Divisão de Educação, Cultura e Ação Social, procede-se à sua retificação:
+Por ter saído com inexatidão o [Aviso n.º 691/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/691-2025-902718921), publicado no Diário da República, 2.ª série, n.º 5, de 8 de janeiro de 2025, referente à designação de [nome] para cargo de direção intermédia de 2.º grau da Divisão de Educação, Cultura e Ação Social, procede-se à sua retificação:
 
 Assim, onde se lê:
 
-«Torna-se público, para cumprimento do disposto no n.º 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, que por meu Despacho n.º 32, de 13 de dezembro de 2024, designei Nuno Miguel Marques Libório para exercer o cargo de responsável da Divisão de Obras, Urbanismo e Ambiente, em regime de comissão de serviço, pelo período de três anos, cujo conteúdo se transcreve:»
+«Torna-se público, para cumprimento do disposto no n.º 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, que por meu Despacho n.º 32, de 13 de dezembro de 2024, designei [nome] para exercer o cargo de responsável da Divisão de Obras, Urbanismo e Ambiente, em regime de comissão de serviço, pelo período de três anos, cujo conteúdo se transcreve:»
 
 deve ler-se:
 
-«Torna-se público, para cumprimento do disposto no n.º 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, que por meu Despacho n.º 32, de 13 de dezembro de 2024, designei Nuno Miguel Marques Libório para exercer o cargo de responsável da Divisão de Educação, Cultura e Ação Social, em regime de comissão de serviço, pelo período de três anos, cujo conteúdo se transcreve:”
+«Torna-se público, para cumprimento do disposto no n.º 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, que por meu Despacho n.º 32, de 13 de dezembro de 2024, designei [nome] para exercer o cargo de responsável da Divisão de Educação, Cultura e Ação Social, em regime de comissão de serviço, pelo período de três anos, cujo conteúdo se transcreve:”
 
 Do presente deverá ser dado publicidade nos termos legais.
 

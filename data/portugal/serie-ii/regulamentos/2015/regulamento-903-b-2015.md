@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1846,7 +1848,7 @@ Estas auditorias e inspeções podem incluir, por exemplo:
 
 . Análise técnica e detalhada desses sistemas nos ambientes proporcionados pela entidade exploradora.
 
-4 - A entidade exploradora tem de proceder à correção no prazo de 48 horas de qualquer vulnerabilidade de severidade alta (7,0 + CVSS (Common Vulnerability Scoring System scale)) encontrada durante as auditorias de segurança. Caso uma medida de segurança impeça que as vulnerabilidades sejam diretamente corrigidas, a entidade exploradora deve sugerir soluções temporárias para impedir que estas vulnerabilidades relevantes sejam exploradas. O plano de ação associado a esta situação, a elaborar pela entidade exploradora, deve ser ser enviado ao SRIJ.
+4 - A entidade exploradora tem de proceder à correção no prazo de 48 horas de qualquer vulnerabilidade de severidade alta (7,0 + CVSS ([nome] System scale)) encontrada durante as auditorias de segurança. Caso uma medida de segurança impeça que as vulnerabilidades sejam diretamente corrigidas, a entidade exploradora deve sugerir soluções temporárias para impedir que estas vulnerabilidades relevantes sejam exploradas. O plano de ação associado a esta situação, a elaborar pela entidade exploradora, deve ser ser enviado ao SRIJ.
 
 8.2 - Testes de Segurança
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2399732:por
 title: Portaria n.º 340/2010
 short_title: null
-summary: Promove ao posto de capitão-de-mar-e-guerra da classe de marinha o capitão-de-fragata Luís Pedro Correia Policarpo
+summary: Promove ao posto de capitão-de-mar-e-guerra da classe de marinha o capitão-de-fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 216.º do EMFAR, o capitão-de-fragata da classe de Marinha:
 
-23482 Luís Pedro Correia Policarpo (adido ao quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 11 de Março de 2010, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do 1975 capitão-de-mar-e-guerra da classe de Marinha José Luís Branco Seabra de Melo, ficando colocado na 1.ª posição remuneratória do novo posto.
+[número] [nome] (adido ao quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 11 de Março de 2010, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do 1975 capitão-de-mar-e-guerra da classe de Marinha [nome], ficando colocado na 1.ª posição remuneratória do novo posto.
 
-Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do 23883 capitão-de-mar-e-guerra da classe de Marinha Paulo Jorge Narciso Ramalho da Silva.
+Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-de-mar-e-guerra da classe de Marinha [nome].
 
 Ministério da Defesa Nacional - Marinha, 04-05-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

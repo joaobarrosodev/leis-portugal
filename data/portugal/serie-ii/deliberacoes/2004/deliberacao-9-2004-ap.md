@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 9/2004 - AP. - Por deliberação de 5 de Dezembro de 2003 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo:
 
-Maria Hortência Peres Madaleno, enfermeira graduada do Centro de Saúde de Palmela - autorizada a licença sem vencimento de longa duração, ao abrigo dos artigos 78.º e 83.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, e pelo [Decreto-Lei n.º 157/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2001-314193), de 11 de Maio, com efeitos a 2 de Janeiro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do Centro de Saúde de Palmela - autorizada a licença sem vencimento de longa duração, ao abrigo dos artigos 78.º e 83.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, e pelo [Decreto-Lei n.º 157/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2001-314193), de 11 de Maio, com efeitos a 2 de Janeiro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 10 de Dezembro de 2003. - O Chefe de Divisão de Gestão de Recursos Humanos, Agostinho Ribeiro Silva.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,11 +124,11 @@ Este prémio tem como objetivo motivar o desenvolvimento pessoal e educacional d
 
 ###### Artigo 1.º — Âmbito e Natureza
 
-A atribuição dos prémios de Mérito Escolar destina-se a reconhecer as aptidões e atitudes dos estudantes do 1.º, 2.º e 3.º ciclos e secundário das escolas do Agrupamento de Escolas Josefa de Óbidos, que sejam residentes nesta freguesia e que tenham um comportamento escolar irrepreensível e um aproveitamento escolar excecional, em colaboração com a Direção Executiva do referido agrupamento.
+A atribuição dos prémios de Mérito Escolar destina-se a reconhecer as aptidões e atitudes dos estudantes do 1.º, 2.º e 3.º ciclos e secundário das escolas do Agrupamento de Escolas [nome], que sejam residentes nesta freguesia e que tenham um comportamento escolar irrepreensível e um aproveitamento escolar excecional, em colaboração com a Direção Executiva do referido agrupamento.
 
 ###### Artigo 2.º — Conceito
 
-Os prémios de Mérito Escolar visam valorizar o melhor aluno de cada ciclo e secundário, que residam na Freguesia de Santa Maria, São Pedro e Sobral da Lagoa e que frequentem as escolas pertencentes ao Agrupamento de Escolas Josefa de Óbidos.
+Os prémios de Mérito Escolar visam valorizar o melhor aluno de cada ciclo e secundário, que residam na Freguesia de Santa Maria, São Pedro e Sobral da Lagoa e que frequentem as escolas pertencentes ao Agrupamento de Escolas [nome].
 
 ###### Artigo 3.º — Objetivos
 
@@ -140,7 +142,7 @@ Os prémios de Mérito Escolar visam valorizar o melhor aluno de cada ciclo e se
 
 1 - São elegíveis para o Prémio de Mérito Escolar todos os estudantes que, cumulativamente, cumpram com os seguintes requisitos:
 
-a) Frequentem o 1.º, 2.º, 3.º ciclos ou ensino secundário do Agrupamento de Escolas Josefa de Óbidos;
+a) Frequentem o 1.º, 2.º, 3.º ciclos ou ensino secundário do Agrupamento de Escolas [nome];
 
 b) Residam na Freguesia de Santa Maria, São Pedro e Sobral da Lagoa;
 
@@ -168,7 +170,7 @@ d) Do ensino secundário que apresente média igual ou superior a 17 valores no 
 
 ###### Artigo 7.º — Apuramento dos alunos vencedores
 
-Será a Direção Executiva do Agrupamento de Escolas Josefa de Óbidos que, segundo os critérios acima referidos, indicará o nome do melhor aluno apurado de cada ciclo e secundário, para receber o prémio de Mérito Escolar.
+Será a Direção Executiva do Agrupamento de Escolas [nome] que, segundo os critérios acima referidos, indicará o nome do melhor aluno apurado de cada ciclo e secundário, para receber o prémio de Mérito Escolar.
 
 ###### Artigo 8.º — Prémios
 
@@ -186,9 +188,9 @@ d) Melhor aluno do Secundário - 250,00€ (duzentos e cinquenta euros);
 
 1 - Os prémios serão entregues pela Junta de Freguesia de Santa Maria, São Pedro e Sobral da Lagoa, no final do ano letivo, em data a confirmar.
 
-2 - A entrega dos prémios ocorrerá em sessão pública, a realizar em parceria com o Agrupamento de Escolas Josefa de Óbidos.
+2 - A entrega dos prémios ocorrerá em sessão pública, a realizar em parceria com o Agrupamento de Escolas [nome].
 
-3 - A Junta de Freguesia de Santa Maria, São Pedro e Sobral da Lagoa divulga a identidade dos alunos premiados e procede à sua publicitação nos lugares de estilo, Agrupamento de Escolas Josefa de Óbidos e nos meios de comunicação social da freguesia.
+3 - A Junta de Freguesia de Santa Maria, São Pedro e Sobral da Lagoa divulga a identidade dos alunos premiados e procede à sua publicitação nos lugares de estilo, Agrupamento de Escolas [nome] e nos meios de comunicação social da freguesia.
 
 ###### Artigo 10.º — Disposições finais
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1293/2003. - Por deliberação de 11 de Junho de 2003 do conselho de administração:
 
-Fernanda Cremilde Sousa Pinto, enfermeira especialista do quadro de pessoal da Unidade Local de Saúde de Matosinhos, S. A. - nomeada, em regime de substituição, enfermeira-chefe, com efeitos reportados a 4 de Agosto de 2003, enquanto durar a comissão de serviço como enfermeiro-director do Hospital de Vila Nova de Famalicão do enfermeiro-chefe Victor Manuel Freire Silva. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira especialista do quadro de pessoal da Unidade Local de Saúde de Matosinhos, S. A. - nomeada, em regime de substituição, enfermeira-chefe, com efeitos reportados a 4 de Agosto de 2003, enquanto durar a comissão de serviço como enfermeiro-director do Hospital de Vila Nova de Famalicão do enfermeiro-chefe [nome]. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 8 de Agosto de 2003. - A Administradora, Cristina Fiuza Branco.

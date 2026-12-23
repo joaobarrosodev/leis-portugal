@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2239/2009
 
-João Carlos Gomes Nunes, director da Escola Secundária Luís de Freitas Branco, nos termos do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, nomeio adjunto o professor do grupo de recrutamento 550 João Manuel Branco da Fonseca Gomes, com efeitos a 1 de Junho de 2009, por um mandato de quatro anos.
+[nome], director da Escola Secundária Luís de Freitas Branco, nos termos do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, nomeio adjunto o professor do grupo de recrutamento 550 [nome], com efeitos a 1 de Junho de 2009, por um mandato de quatro anos.
 
 24 de Julho de 2009. - O Director, João Carlos Gomes Nunes.
 

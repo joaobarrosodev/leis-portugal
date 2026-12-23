@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3018769:por
 title: Declaração de Rectificação n.º 2773/2009
 short_title: null
-summary: Rectificação da classificação profissional da docente Cármen Augusta de Oliveira Mesquita, publicada com inexactidão
-  no Diário da República, 2.ª série, n.º 163, de 17 de Julho de 1995
+summary: Rectificação da classificação profissional da docente [nome], publicada com inexactidão no Diário da República, 2.ª
+  série, n.º 163, de 17 de Julho de 1995
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 2773/2009
 
-Por terem sido publicados com inexactidão dados relativos à classificação profissional atribuída à docente Cármen Augusta de Oliveira Mesquita nos termos do disposto no n.º 3 do artigo 14.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, publicada no Diário da República, 2.ª série, n.º 163, de 17 de Julho de 1995, rectifica-se que onde se lê «com aproveitamento, no ano lectivo de 1994-1995, o curso de Qualificação em Ciências da Educação» deve ler-se «com aproveitamento, no ano lectivo de 1993-1994, o curso de Qualificação em Ciências da Educação».
+Por terem sido publicados com inexactidão dados relativos à classificação profissional atribuída à docente [nome] nos termos do disposto no n.º 3 do artigo 14.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, publicada no Diário da República, 2.ª série, n.º 163, de 17 de Julho de 1995, rectifica-se que onde se lê «com aproveitamento, no ano lectivo de 1994-1995, o curso de Qualificação em Ciências da Educação» deve ler-se «com aproveitamento, no ano lectivo de 1993-1994, o curso de Qualificação em Ciências da Educação».
 
 4 de Novembro de 2009. - O Director-Geral, Jorge Sarmento Morais.
 

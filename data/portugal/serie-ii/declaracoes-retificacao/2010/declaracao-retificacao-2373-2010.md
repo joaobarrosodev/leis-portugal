@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Por ter saído com inexactidão o aviso n.º 23196/2010, publicado no Diário da
 
 30 - Palma - Chefe do Gabinete de Emergências e Riscos Ambientais;
 
-1.º Vogal efectivo: Rui Manuel de Figueiredo Simões - Técnico Superior
+1.º Vogal efectivo: [nome] - Técnico Superior
 
-2.º Vogal efectivo: Pedro Manuel Ducla Soares Sottomayor Cardia - Técnico Superior;
+2.º Vogal efectivo: [nome] - Técnico Superior;
 
-1.º Vogal suplente: Ana Lília Gomes Martins - Técnica Superior
+1.º Vogal suplente: [nome] - Técnica Superior
 
-2.º Vogal suplente: Rita Carvalho - Chefe da Divisão de Gestão de Recursos Humanos»
+2.º Vogal suplente: [nome] - Chefe da Divisão de Gestão de Recursos Humanos»
 
 deve ler-se:
 
@@ -106,15 +108,15 @@ deve ler-se:
 
 30 - O júri terá a constituição que a seguir se refere, sendo o respectivo presidente substituído nas suas faltas e ou impedimentos pelo 1.º vogal efectivo:
 
-Presidente - Maria do Carmo Ramalho Figueira Palma, chefe do Gabinete de Emergências e Riscos Ambientais.
+Presidente - [nome], chefe do Gabinete de Emergências e Riscos Ambientais.
 
-1.º vogal efectivo - Rui Manuel de Figueiredo Simões, técnico superior.
+1.º vogal efectivo - [nome], técnico superior.
 
-2.º vogal efectivo - Pedro Manuel Ducla Soares Sottomayor Cardia, técnico superior.
+2.º vogal efectivo - [nome], técnico superior.
 
-1.º vogal suplente - Ana Lília Gomes Martins, técnica superior.
+1.º vogal suplente - [nome], técnica superior.
 
-2.º vogal suplente - Rita Carvalho, chefe da Divisão de Gestão de Recursos Humanos.
+2.º vogal suplente - [nome], chefe da Divisão de Gestão de Recursos Humanos.
 
 12 de Novembro de 2010. - A Directora, Fernanda da Piedade Martins Chilrito Mendes Bernardo.
 

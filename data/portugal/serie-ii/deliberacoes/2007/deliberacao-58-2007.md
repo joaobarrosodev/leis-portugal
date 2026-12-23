@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,12 +84,12 @@ validation:
 
 # Deliberação n.º 58/2007
 
-Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 21 de Dezembro de 2006, foi a assistente administrativa especialista do quadro de pessoal da Secretaria-Geral do Ministério da Administração Interna Maria Fernanda Correia Cardoso nomeada em idêntica categoria do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 2, índice 280, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 21 de Dezembro de 2006, foi a assistente administrativa especialista do quadro de pessoal da Secretaria-Geral do Ministério da Administração Interna [nome] nomeada em idêntica categoria do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 2, índice 280, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 21 de Dezembro de 2006, foi a assistente administrativa principal do quadro de pessoal da Direcção-Geral dos Registos e Notariado Ana Cristina dos Santos Silva nomeada na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 1, índice 269, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 21 de Dezembro de 2006, foi a assistente administrativa principal do quadro de pessoal da Direcção-Geral dos Registos e Notariado [nome] nomeada na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 1, índice 269, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 21 de Dezembro de 2006, foi a assistente administrativa principal do quadro de pessoal do ex-Centro Regional de Segurança Social do Norte Ondina Maria da Silva Paiva Pinto nomeada na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 1, índice 269, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 21 de Dezembro de 2006, foi a assistente administrativa principal do quadro de pessoal do ex-Centro Regional de Segurança Social do Norte [nome] nomeada na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 1, índice 269, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 21 de Dezembro de 2006, foi a assistente administrativa principal do quadro de pessoal do ex-Centro Regional de Segurança Social do Norte Patrícia Isabel Rodrigues Fão nomeada na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 1, índice 269, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 21 de Dezembro de 2006, foi a assistente administrativa principal do quadro de pessoal do ex-Centro Regional de Segurança Social do Norte [nome] nomeada na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 1, índice 269, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 22 de Dezembro de 2006. - A Directora de Carreiras e Desenvolvimento, Isabel Grilo.

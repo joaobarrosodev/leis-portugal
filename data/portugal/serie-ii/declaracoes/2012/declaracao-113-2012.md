@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Declaração n.º 113/2012
 
-O Conselho de Acompanhamento dos Julgados de Paz delibera deferir o requerimento da Sr.ª Juíza de Paz Dr.ª Paula Isabel Soares de Jorge Oliveira Veiga da Silva, Juíza de Paz do Julgado de Paz de Agrupamento de concelhos de Aguiar da Beira, Penalva do Castelo, Sátão, Trancoso e Vila Nova de Paiva, exonerando-a com efeitos a partir de 18 de junho de 2012, conforme requereu.
+O Conselho de Acompanhamento dos Julgados de Paz delibera deferir o requerimento da Sr.ª [nome].ª [nome], Juíza de Paz do Julgado de Paz de Agrupamento de concelhos de Aguiar da Beira, Penalva do Castelo, Sátão, Trancoso e Vila Nova de Paiva, exonerando-a com efeitos a partir de 18 de junho de 2012, conforme requereu.
 
-4 de junho de 2012. - O Presidente, J. O. Cardona Ferreira, Juiz Conselheiro.
+4 de junho de 2012. - O Presidente, [nome], Juiz Conselheiro.
 
 206159057

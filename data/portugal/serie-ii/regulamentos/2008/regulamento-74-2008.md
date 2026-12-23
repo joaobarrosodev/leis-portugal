@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -243,7 +245,7 @@ d) EDP/CENEL;
 
 e) CTT - Correios de Portugal, S.A;
 
-f) Comando dos Bombeiros Voluntários de Manteigas;
+f) Comando dos Bombeiros Voluntários [nome];
 
 g) Direcção-Geral de Viação da Guarda;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ Tendo presente o disposto no artigo 95.º n.º 2 e 3 da [Lei n.º 62/2007](https
 
 2 - Consideram-se ratificados todos os actos praticados pelo Reitor abrangidos pela presente deliberação, desde 30 de Julho de 2009.
 
-28 de Março de 2011. - O Conselho de Gestão: Prof. Doutor Fernando Ramôa Ribeiro, reitor - Prof. Doutor António Palma dos Reis, vice-reitor - Prof. Doutor Eduardo Lopes Rodrigues, administrador - Hermínio Adães Ribeiro - Dr.ª Maria José Cunha.
+28 de Março de 2011. - O Conselho de Gestão: Prof. Doutor Fernando Ramôa Ribeiro, reitor - Prof. [nome], vice-reitor - Prof. Doutor Eduardo Lopes Rodrigues, administrador - [nome] - Dr.ª [nome].
 
 204529589

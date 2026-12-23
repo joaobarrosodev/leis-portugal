@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ Deliberação n.º 3203/2005 - AP. - Por deliberação do conselho de administra
 
 Sede da Sub-Região de Saúde de Bragança:
 
-Lúcia de Fátima Inocêncio Afonso Santos, assistente administrativa - início em 21 de Maio de 2005.
+[nome], assistente administrativa - início em 21 de Maio de 2005.
 
 Centro de Saúde de Torre de Moncorvo:
 
-Amadeu Martins Teixeira, assistente administrativo - início em 1 de Junho de 2005.
+[nome], assistente administrativo - início em 1 de Junho de 2005.
 
 Centro de Saúde de Vinhais:
 
-Cristina Filomena da Costa Leite Samões, assistente administrativa - início em 13 de Junho de 2005.
+[nome], assistente administrativa - início em 13 de Junho de 2005.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

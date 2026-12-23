@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ validation:
 
 Nos termos do n.º 3 do artigo 25.º da [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, na sua redação atual e tendo sido aprovado pelo Senhor Presidente do ISAVE - Instituto Superior de Saúde o Regulamento dos Regimes de Reingresso e de Mudança de Par/Instituição Curso, vem a SINTDEI - Sociedade Internacional de Desenvolvimento, Ensino e Investigação, Lda., entidade instituidora do ISAVE - Instituto Superior de Saúde, proceder à respetiva publicação.
 
-20 de junho de 2022. - O Gerente da SINTDEI, Fausto José Robalo Amaro.
+20 de junho de 2022. - O Gerente da SINTDEI, [nome].
 
 Regulamento dos Regimes de Reingresso e de Mudança de Par/Instituição Curso
 
@@ -377,7 +379,7 @@ B - Documentação referente ao requisito habilitacional:
 
 Estudantes que ingressaram no ensino superior português através do concurso nacional de acesso:
 
-Ficha ENES com a classificação das provas de ingresso exigidas para o(s) curso(s) a que se pretende candidatar;
+[nome] com a classificação das provas de ingresso exigidas para o(s) curso(s) a que se pretende candidatar;
 
 Estudantes com ensino secundário estrangeiro, sem exames nacionais:
 

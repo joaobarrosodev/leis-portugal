@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,27 +90,27 @@ Declaração de rectificação n.º 867/2010
 
 No Diário da República, 2.ª série, n.º 57, de 23 de Março de 2010, a pp. 14708 a 14710, foi publicado o aviso relativo à abertura de procedimento concursal comum para contratação por tempo determinado na modalidade de contrato de trabalho em funções públicas para preenchimento de um posto de trabalho da carreira/categoria de técnico superior, tendo-se verificado que no n.º 13 daquele aviso, na parte relativa à composição do júri, consta, por lapso, o seguinte:
 
-«Presidente - António José Santos Pereira, Chefe de Divisão de Obras Municipais e Manutenção.
+«Presidente - [nome], Chefe de Divisão de Obras Municipais e Manutenção.
 
-Vogais efectivos - Cátia Sofia Lóios Susano, Chefe de Divisão de Administração Urbanística, que substitui o presidente do júri nas suas faltas e impedimentos e Joana Teresa Janeiro Ramos, Técnica Superior.
+Vogais efectivos - [nome], Chefe de Divisão de Administração Urbanística, que substitui o presidente do júri nas suas faltas e impedimentos e [nome], Técnica Superior.
 
-Vogais suplentes - Maria da Assunção Veríssimo Gomes Pereira, técnica superior e Abílio Gonçalo Ribeiro do Brito, Técnico Superior.»
+Vogais suplentes - [nome], técnica superior e [nome], Técnico Superior.»
 
 Devendo ler-se:
 
-«Presidente - Paulo Sérgio Mestre Simão, chefe da Divisão de Gestão Financeira.
+«Presidente - [nome], chefe da Divisão de Gestão Financeira.
 
 Vogais efectivos:
 
-Maria da Assunção Veríssimo Gomes Pereira, técnica superior, que substitui o presidente do júri nas suas faltas e impedimentos.
+[nome], técnica superior, que substitui o presidente do júri nas suas faltas e impedimentos.
 
-Ricardo Jorge Martins Moita Gutierres, técnico superior.
+[nome], técnico superior.
 
 Vogais suplentes:
 
-Cátia Sofia Lóios Susano, chefe da Divisão de Administração Urbanística.
+[nome], chefe da Divisão de Administração Urbanística.
 
-José Carlos Trindade Nunes, coordenador técnico.»
+[nome], coordenador técnico.»
 
 9 de Abril de 2010. - O Presidente da Câmara, José Fernandes Estevens.
 

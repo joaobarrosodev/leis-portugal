@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -70,8 +72,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2929625:por
-  label: "Declarada a extinção da Fundação Académica Professor Doutor Montalvão Marques, reconhecida pela presente portaria,\
-    \ pelo DESP.13078/2010.13.08.2010.SEPCM-PCM, DR.IIS [157] de 13.08.2010\0\0"
+  label: "Declarada a extinção da Fundação Académica Professor Doutor [nome], reconhecida pela presente portaria, pelo DESP.13078/2010.13.08.2010.SEPCM-PCM,\
+    \ DR.IIS [157] de 13.08.2010\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/13078-2010-2929625
   date: '2010-08-13'
 - type: cites
@@ -96,6 +98,6 @@ validation:
 
 Portaria n.º 176/2000 (2.ª série). - Nos termos do disposto nos artigos 158.º, n.º 2, do Código Civil e 17.º do [Decreto-Lei n.º 215/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1987-421775), de 29 de Maio, e ao abrigo do despacho de delegação de competências n.º 24 662/99 (2.ª série), publicado no Diário da República, 2.ª série, n.º 290, de 15 de Dezembro de 1999:
 
-Manda o Governo, pelo Secretário de Estado da Administração Interna, reconhecer a Fundação Académica Prof. Doutor Montalvão Marques.
+Manda o Governo, pelo Secretário de Estado da Administração Interna, reconhecer a Fundação Académica Prof. [nome].
 
 27 de Dezembro de 1999. - O Secretário de Estado da Administração Interna, Luís Manuel dos Santos Silva Patrão.

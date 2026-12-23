@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1675/2001
 
-Deliberação n.º 1675/2001. - Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo despacho do Secretário de Estado da Saúde de 11 de Setembro de 2001, o conselho de administração do Hospital de Garcia de Orta delega e subdelega na enfermeira directora, Angelina Conceição Silva Pereira Francisco, as seguintes competências:
+Deliberação n.º 1675/2001. - Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo despacho do Secretário de Estado da Saúde de 11 de Setembro de 2001, o conselho de administração do Hospital de Garcia de Orta delega e subdelega na enfermeira directora, [nome], as seguintes competências:
 
 1 - Por delegação:
 
@@ -98,4 +100,4 @@ Deliberação n.º 1675/2001. - Ao abrigo do disposto no n.º 2 do artigo 5.º d
 
 3 - A presente deliberação produz efeitos desde a data em que foi tomada e com ela ficam ratificados todos os actos que, no âmbito dos poderes delegados e subdelegados, tenham sido praticados pela enfermeira-directora.
 
-25 de Setembro de 2001. - O Conselho de Administração: João Afonso Pires Dias Urbano, director - Margarida Eugénia Alves Garcia Bentes, administradora-delegada - Álvaro Eiras Carvalho, director clínico.
+25 de Setembro de 2001. - O Conselho de Administração: [nome], director - Margarida Eugénia Alves Garcia Bentes, administradora-delegada - [nome], director clínico.

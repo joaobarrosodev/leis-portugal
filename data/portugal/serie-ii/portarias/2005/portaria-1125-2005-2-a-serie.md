@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Portaria n.º 1125/2005 (2.ª série)
 
-Portaria n.º 1125/2005 (2.ª série). - Passados que estão 53 anos da sua promoção a oficial, continua o vice-almirante António Emílio de Almeida Azevedo Barreto Ferraz Sacchetti a servir a Marinha, que devotadamente abraçou, com a máxima competência, zelo e uma notável atitude de dádiva pessoal.
+Portaria n.º 1125/2005 (2.ª série). - Passados que estão 53 anos da sua promoção a oficial, continua o vice-almirante [nome] a servir a Marinha, que devotadamente abraçou, com a máxima competência, zelo e uma notável atitude de dádiva pessoal.
 
 Assim foi, ao longo da sua extensa e diversificada carreira militar em que ocupou cargos da maior responsabilidade e relevância. Assim foi, também, no exercício das suas funções académicas de docente universitário. Assim foi, ainda, no desempenho das múltiplas actividades cívicas em que decidiu intervir.
 
 Em todas as circunstâncias, interna e externamente, fomentou a cultura da maritimidade de Portugal e a imprescindibilidade da sua ligação prioritária ao mar como elemento essencial ao desenvolvimento do Estado e à sua afirmação na cena internacional. Dotado de uma invejável cultura histórica e naval e de muito sólida erudição nas áreas da estratégia e das relações internacionais, soube sempre utilizar os seus conhecimentos, de forma equilibrada, em análises, conferências e obras bem estruturadas e fundamentadas relativas aos contínuos desenvolvimentos da ordem internacional, constituindo-se como uma referência nestas matérias.
 
-O vice-almirante Ferraz Sacchetti é um cidadão, um académico, um militar e um marinheiro de eleição, referencial das virtudes militares, mas também dos mais nobres e elevados valores cívicos, pelos quais sempre pugnou.
+O vice-almirante [nome] é um cidadão, um académico, um militar e um marinheiro de eleição, referencial das virtudes militares, mas também dos mais nobres e elevados valores cívicos, pelos quais sempre pugnou.
 
-Pelo que antecede e por tanto que fica por enumerar, muito me apraz testemunhar o meu profundo apreço, consideração e estima pelo vice-almirante António Emílio de Almeida Azevedo Barreto Ferraz Sacchetti pela extraordinária competência, zelo, desvelo e elevação com que permanentemente defendeu a maritimidade do País, considerando os seus serviços como relevantes e muito meritórios, os quais contribuíram, de maneira saliente, para a eficiência, desenvolvimento e prestígio da Marinha, pelo que, nos termos do artigo 3.º do [Decreto n.º 49052](https://diariodarepublica.pt/dr/detalhe/decreto/49052-1969-200818), de 11 de Junho de 1969, lhe concedo a medalha naval de Vasco da Gama.
+Pelo que antecede e por tanto que fica por enumerar, muito me apraz testemunhar o meu profundo apreço, consideração e estima pelo vice-almirante [nome] pela extraordinária competência, zelo, desvelo e elevação com que permanentemente defendeu a maritimidade do País, considerando os seus serviços como relevantes e muito meritórios, os quais contribuíram, de maneira saliente, para a eficiência, desenvolvimento e prestígio da Marinha, pelo que, nos termos do artigo 3.º do [Decreto n.º 49052](https://diariodarepublica.pt/dr/detalhe/decreto/49052-1969-200818), de 11 de Junho de 1969, lhe concedo a medalha naval de Vasco da Gama.
 
 10 de Novembro de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

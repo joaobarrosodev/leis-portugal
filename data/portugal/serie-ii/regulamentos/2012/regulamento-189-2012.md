@@ -38,7 +38,9 @@ legal_status_basis:
     detail: É revogado o [Regulamento n.º 189/2012] - Regulamento da prática dos atos de engenharia pelos membros da OET -
       Ordem dos Engenheiros Técnicos, com as últimas alterações e republicação operadas pelo [Regulamento n.º 442/2013], publicado
       no Diário da República, 2.ª série, n.º 225, de 20 de novembro de
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -691,7 +693,7 @@ Sistemas de acesso fixo baseados em fibra ótica e cobre
 
 Redes de comunicação de dados locais, LAN - Equipamentos Ativos
 
-Redes de comunicação de dados metropolitanas e públicas, MAN e WAN - equipamentos ativos
+Redes de comunicação de dados metropolitanas e públicas, [nome] - equipamentos ativos
 
 Instalação de infraestruturas de telecomunicações em edifícios (ITED) e urbanizações (ITUR) - equipamentos passivos
 

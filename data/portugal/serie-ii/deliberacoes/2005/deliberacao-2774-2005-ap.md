@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Deliberação n.º 2774/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 16 de Junho de 2005, foram autorizadas as prorrogações do regime de trabalho de horário acrescido, quarenta e duas horas semanais, por um ano, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, às seguintes enfermeiras:
 
-Maria Irene Alves Rodrigues Velha, enfermeira graduada - efeitos a 7 de Junho de 2005.
+[nome], enfermeira graduada - efeitos a 7 de Junho de 2005.
 
-Maria Sofia Castro Loureiro Penha Coutinho dos Santos Costa, enfermeira graduada - efeitos a 1 de Agosto de 2005.
+[nome], enfermeira graduada - efeitos a 1 de Agosto de 2005.
 
 1 de Julho de 2005. - Pelo Conselho de Administração, o Vogal Executivo, Sentieiro de Almeida.

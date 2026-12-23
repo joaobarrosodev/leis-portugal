@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Declaração de Retificação n.º 1109/2025/2
 
-Nos termos do disposto nos n.os2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que a [Portaria n.º 664/2025/2](https://diariodarepublica.pt/dr/detalhe/portaria/664-2025-946586660), de 18 de novembro, publicada no Diário da República, 2.ª série, n.º 223, de 18 de novembro de 2025, que procede à nomeação do 00199093, Coronel INF Marco Paulo Machado Custódio para o cargo «121.150.001 - Adido de Defesa em Maputo», em Moçambique, saiu com inexatidão que, mediante declaração da entidade emitente, assim se retifica:
+Nos termos do disposto nos n.os2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que a [Portaria n.º 664/2025/2](https://diariodarepublica.pt/dr/detalhe/portaria/664-2025-946586660), de 18 de novembro, publicada no Diário da República, 2.ª série, n.º 223, de 18 de novembro de 2025, que procede à nomeação do [número], Coronel INF [nome] para o cargo «121.150.001 - Adido de Defesa em Maputo», em Moçambique, saiu com inexatidão que, mediante declaração da entidade emitente, assim se retifica:
 
 No preâmbulo, onde se lê:
 
@@ -112,11 +114,11 @@ deve ler-se:
 
 No n.º 2, onde se lê:
 
-«Nomear o 00199093, Coronel INF Marco Paulo Machado Custódio para o cargo ‘121.150.001 - Adido de Defesa em Maputo’, em Moçambique.»
+«Nomear o [número], Coronel INF [nome] para o cargo ‘121.150.001 - Adido de Defesa em Maputo’, em Moçambique.»
 
 deve ler-se:
 
-«Nomear o 00199093, Coronel INF Marco Paulo Machado Custódio para o cargo ‘121.150.001 - Adido de Defesa em Maputo’, em Moçambique, acumulando com idênticas funções em Adis Abeba, Kigali, Pretória.»
+«Nomear o [número], Coronel INF [nome] para o cargo ‘121.150.001 - Adido de Defesa em Maputo’, em Moçambique, acumulando com idênticas funções em Adis Abeba, Kigali, Pretória.»
 
 27 de novembro de 2025. - O Ministro de Estado e dos Negócios Estrangeiros, Paulo Artur dos Santos de Castro de Campos Rangel. - 24 de novembro de 2025. - O Secretário de Estado Adjunto e da Defesa Nacional, Álvaro António Magalhães Ferrão de Castelo Branco.
 

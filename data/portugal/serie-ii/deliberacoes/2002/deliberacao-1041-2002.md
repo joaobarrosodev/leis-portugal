@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1041/2002
 
-Deliberação n.º 1041/2002. - A firma Laboratórios Químico-Farmacêuticos Chibret Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Cefoxil, pó e solvente para solução injectável, 1000 mg/10 ml, concedida em 6 de Abril de 1992, consubstanciada na autorização com o registo n.º 2085686.
+Deliberação n.º 1041/2002. - A firma Laboratórios Químico-Farmacêuticos [nome]., é titular da autorização de introdução no mercado (AIM) do medicamento Cefoxil, pó e solvente para solução injectável, 1000 mg/10 ml, concedida em 6 de Abril de 1992, consubstanciada na autorização com o registo n.º 2085686.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Cefoxil, pó e solvente para solução injectável, 1000 mg/10 ml, na apresentação de frasco de 1 g+frasco de 10 ml solvente.
 
-Assim, a pedido da sociedade Laboratórios Químico-Farmacêuticos Chibret Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Cefoxil, pó e solvente para solução injectável, 1000 mg/10 ml, consubstanciada no registo n.º 2085686, e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade Laboratórios Químico-Farmacêuticos [nome]., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Cefoxil, pó e solvente para solução injectável, 1000 mg/10 ml, consubstanciada no registo n.º 2085686, e anular o respectivo registo no INFARMED.
 
 27 de Maio de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

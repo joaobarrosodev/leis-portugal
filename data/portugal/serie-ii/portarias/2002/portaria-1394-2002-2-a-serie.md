@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,14 +84,14 @@ validation:
 
 # Portaria n.º 1394/2002 (2.ª série)
 
-Portaria n.º 1394/2002 (2.ª série). - O Dr. Manuel César Beirão da Cunha Rego termina, a seu pedido, no próximo dia 1 de Setembro, a comissão de serviço como director-geral de Infra-Estruturas, deste Ministério.
+Portaria n.º 1394/2002 (2.ª série). - O Dr. [nome] termina, a seu pedido, no próximo dia 1 de Setembro, a comissão de serviço como director-geral de Infra-Estruturas, deste Ministério.
 
-Os méritos da acção do Dr. Cunha Rego à frente da Direcção-Geral de Infra-Estruturas foram oportunamente reconhecidos pelo meu antecessor, através do louvor n.º 500/2002, publicado no Diário da República, 2.ª série, n.º 96, de 24 de Abril de 2002. No entanto, estando prestes a terminar a sua comissão de serviço, quero, como Ministro de Estado e da Defesa Nacional, realçar e dar público testemunho do inexcedível zelo, total dedicação, lealdade, intocável honestidade e enorme competência com que exerceu o importante e sensível cargo de director-geral de Infra-Estruturas, do Ministério da Defesa Nacional.
+Os méritos da acção do Dr. [nome] à frente da Direcção-Geral de Infra-Estruturas foram oportunamente reconhecidos pelo meu antecessor, através do louvor n.º 500/2002, publicado no Diário da República, 2.ª série, n.º 96, de 24 de Abril de 2002. No entanto, estando prestes a terminar a sua comissão de serviço, quero, como Ministro de Estado e da Defesa Nacional, realçar e dar público testemunho do inexcedível zelo, total dedicação, lealdade, intocável honestidade e enorme competência com que exerceu o importante e sensível cargo de director-geral de Infra-Estruturas, do Ministério da Defesa Nacional.
 
-Pelas razões apontadas, considero os serviços prestados pelo Dr. Manuel César Beirão da Cunha Rego como extraordinários, relevantes e distintíssimos, devendo por isso ser apontado, à comunidade nacional, como exemplo de competência e dedicação à causa pública.
+Pelas razões apontadas, considero os serviços prestados pelo Dr. [nome] como extraordinários, relevantes e distintíssimos, devendo por isso ser apontado, à comunidade nacional, como exemplo de competência e dedicação à causa pública.
 
 Assim:
 
-Manda o Ministro de Estado e da Defesa Nacional, nos termos do artigo 22.º do artigo 31.º e do n.º 1 do artigo 62.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de ouro de serviços distintos o Dr. Manuel César Beirão da Cunha Rego.
+Manda o Ministro de Estado e da Defesa Nacional, nos termos do artigo 22.º do artigo 31.º e do n.º 1 do artigo 62.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de ouro de serviços distintos o Dr. [nome].
 
 28 de Agosto de 2002. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

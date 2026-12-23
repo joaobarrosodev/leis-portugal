@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 830/2001 - AP. - Por deliberação do conselho de administração deste Centro de 20 de Fevereiro de 2001:
 
-César Luís Silva Castanheira, técnico de 1.ª classe de radioterapia, do quadro de pessoal deste Centro, de nomeação definitiva - autorizado a praticar o regime de horário acrescido (quarenta e duas horas semanais), pelo período de um ano, a partir de 17 de Março de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de 1.ª classe de radioterapia, do quadro de pessoal deste Centro, de nomeação definitiva - autorizado a praticar o regime de horário acrescido (quarenta e duas horas semanais), pelo período de um ano, a partir de 17 de Março de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 9 de Março de 2001. - Pelo Conselho de Administração, a Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

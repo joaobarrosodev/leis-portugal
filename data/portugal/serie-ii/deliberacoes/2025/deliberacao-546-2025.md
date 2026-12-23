@@ -4,7 +4,7 @@ id: pt:dre:915072135:por
 title: Deliberação n.º 546/2025
 short_title: null
 summary: Designa, em regime de comissão de serviço, pelo período de dois anos, no cargo de consultor sénior de sistemas e
-  tecnologias de informação, o mestre António Manuel Pacheco David.
+  tecnologias de informação, o mestre [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,13 +99,13 @@ Considerando a necessidade de assegurar o desenvolvimento do Plano Estratégico 
 
 Considerando a previsão do cargo de consultor de sistemas e tecnologias de informação no mapa de pessoal da AIMA, IP, aprovado para o corrente ano, nos termos do disposto na Portaria n.º 431/2023, de 13 de dezembro;
 
-Considerando que o Mestre António Manuel Pacheco David, especialista de sistemas e tecnologias de informação, do mapa de pessoal do Instituto de Informática, IP, possui mais de dez anos de experiência profissional na área dos sistemas e tecnologias de informação, evidenciando a competência técnica especializada, a aptidão e a formação adequada ao perfil pretendido para o exercício do cargo.
+Considerando que o Mestre [nome], especialista de sistemas e tecnologias de informação, do mapa de pessoal do Instituto de Informática, IP, possui mais de dez anos de experiência profissional na área dos sistemas e tecnologias de informação, evidenciando a competência técnica especializada, a aptidão e a formação adequada ao perfil pretendido para o exercício do cargo.
 
 O conselho diretivo da AIMA, IP, na sua sessão de 5 de março de 2025, deliberou por unanimidade:
 
-1 - Designar, ao abrigo do disposto no artigo 14.º [Decreto-Lei n.º 88/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2023-222583134), de 10 de outubro, o Mestre António Manuel Pacheco David, para exercer, em regime de comissão de serviço, pelo período de dois anos, o cargo de consultor sénior de sistemas e tecnologias de informação, com a remuneração correspondente ao nível 68, da Tabela Remuneratória Única dos trabalhadores que exercem funções públicas.
+1 - Designar, ao abrigo do disposto no artigo 14.º [Decreto-Lei n.º 88/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2023-222583134), de 10 de outubro, o Mestre [nome], para exercer, em regime de comissão de serviço, pelo período de dois anos, o cargo de consultor sénior de sistemas e tecnologias de informação, com a remuneração correspondente ao nível 68, da Tabela Remuneratória Única dos trabalhadores que exercem funções públicas.
 
-2 - Tendo ainda presente que nos termos do [Decreto-Lei n.º 65/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2021-168697988), de 30 de julho, as entidades devem designar um responsável de segurança para a gestão do conjunto das medidas adotadas em matéria de requisitos de segurança e de notificação de incidentes, nos termos do Regime Jurídico da Segurança do Ciberespaço e da sua Regulamentação, designar ao abrigo do n.º 1 do artigo 5.º, do citado decreto-lei, o Mestre António Manuel Pacheco David como responsável de cibersegurança e ponto de contacto permanente da AIMA, IP.
+2 - Tendo ainda presente que nos termos do [Decreto-Lei n.º 65/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2021-168697988), de 30 de julho, as entidades devem designar um responsável de segurança para a gestão do conjunto das medidas adotadas em matéria de requisitos de segurança e de notificação de incidentes, nos termos do Regime Jurídico da Segurança do Ciberespaço e da sua Regulamentação, designar ao abrigo do n.º 1 do artigo 5.º, do citado decreto-lei, o Mestre [nome] como responsável de cibersegurança e ponto de contacto permanente da AIMA, IP.
 
 3 - A presente deliberação produz efeitos a 1 de abril de 2025.
 

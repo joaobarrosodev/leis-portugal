@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1673429:por
 title: Deliberação n.º 502/2011
 short_title: null
-summary: Delegação de competências na licenciada Maria Cristina Ricardo Inês Fangueiro
+summary: Delegação de competências na licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,7 +210,7 @@ Em reunião de 2011/02/03, o Conselho Directivo da Casa Pia de Lisboa, I. P., no
 
 1.6 - Assinar todo o tipo de certidões e declarações no âmbito das suas competências.
 
-2 - No licenciado José Manuel Martins Lucas:
+2 - No licenciado [nome]:
 
 2.1 - A delegação de competências nas matérias específicas da sua área de responsabilidade compreende:
 
@@ -258,7 +260,7 @@ Em reunião de 2011/02/03, o Conselho Directivo da Casa Pia de Lisboa, I. P., no
 
 2.6 - Assinar todo o tipo de certidões e declarações no âmbito das suas competências.
 
-3 - Na licenciada Maria Manuela Machado Araújo:
+3 - Na licenciada [nome]:
 
 3.1 - A delegação de competências nas matérias específicas das áreas da sua responsabilidade compreende:
 
@@ -336,7 +338,7 @@ Em reunião de 2011/02/03, o Conselho Directivo da Casa Pia de Lisboa, I. P., no
 
 3.7 - Assinar todo o tipo de certidões e declarações no âmbito das suas competências.
 
-4 - Ao abrigo do disposto no artigo 41.º do Código do Procedimento Administrativo, o Conselho Directivo deliberou que, na ausência, falta ou impedimento da sua Presidente, compete ao Vice-Presidente José Manuel Martins Lucas, assegurar a sua substituição e ambos os Vice-Presidentes, em igualdade de circunstâncias, serão substituídos pela Presidente Maria Cristina Ricardo Inês Fangueiro.
+4 - Ao abrigo do disposto no artigo 41.º do Código do Procedimento Administrativo, o Conselho Directivo deliberou que, na ausência, falta ou impedimento da sua Presidente, compete ao Vice-Presidente [nome], assegurar a sua substituição e ambos os Vice-Presidentes, em igualdade de circunstâncias, serão substituídos pela Presidente Maria Cristina Ricardo Inês Fangueiro.
 
 5 - Todas as delegações previstas nos números anteriores incluem os substitutos dos delegados.
 

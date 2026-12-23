@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1889/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 11 de Julho de 2002:
 
-António Francisco Mendes Pedro, técnico superior de saúde, ramo de psicologia clínica, do quadro de pessoal do Hospital de D. Estefânia - autorizado a reinício de funções após cessação de licença sem vencimento por um ano, ao abrigo do disposto no artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos reportados a 23 de Julho de 2002.
+[nome], técnico superior de saúde, ramo de psicologia clínica, do quadro de pessoal do Hospital de D. Estefânia - autorizado a reinício de funções após cessação de licença sem vencimento por um ano, ao abrigo do disposto no artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos reportados a 23 de Julho de 2002.
 
 21 de Agosto de 2002. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

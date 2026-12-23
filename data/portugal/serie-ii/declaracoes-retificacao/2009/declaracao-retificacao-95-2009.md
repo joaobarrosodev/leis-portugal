@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 95/2009
 
-Por ter havido inexactidão no Despacho (extracto) n.º 21621/2008, publicado no Diário da República, 2.ª Série, n.º 154, de 11 de Agosto de 2008, a página 35508, onde se lê "...Jerónima Nunes Camilo...", deve ler-se "... Jerónima Nunes Coelho Camilo...".
+Por ter havido inexactidão no Despacho (extracto) n.º 21621/2008, publicado no Diário da República, 2.ª Série, n.º 154, de 11 de Agosto de 2008, a página [número], onde se lê "...[nome]...", deve ler-se "... [nome]...".
 
 29 de Novembro de 2008. - A Subdirectora-Geral, Julieta Nunes.

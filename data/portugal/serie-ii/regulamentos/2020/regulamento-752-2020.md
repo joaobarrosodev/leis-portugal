@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 O Conselho Técnico-Científico da Escola Superior de Tecnologia e Gestão (ESTG) do Instituto Politécnico do Porto (IPP), considerando a necessidade de proceder à alteração do seu regimento, atendendo às alterações introduzidas nos Estatutos da ESTG, homologados pelo [Despacho n.º 9618/2019](https://diariodarepublica.pt/dr/detalhe/despacho/9618-2019-125602955), de 23 de outubro, do Presidente do Instituto Politécnico do Porto, reunido em vinte e dois de julho de dois mil e vinte, elaborou e aprovou por unanimidade o presente Regimento, nos termos conjugados do artigo 20.º, n.º 3 do Código do Procedimento Administrativo (CPA - [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro), e do artigo 59.º, n.º 1, alínea a) dos Estatutos do IPP, homologados pelo [Despacho Normativo n.º 5/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/5-2009-2021988), de 02/02, alterados pelo [Despacho Normativo n.º 6/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/6-2016-75076033), de 20 de julho e [Despacho Normativo n.º 17/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-2019-122609762), de 19 de junho, e ainda do artigo 21.º, n.º 1, alínea b) dos Estatutos da ESTG, homologados pelo [Despacho n.º 9618/2019](https://diariodarepublica.pt/dr/detalhe/despacho/9618-2019-125602955), de 23 de outubro, o qual foi objeto de audiência dos interessados, nos termos do n.º 1 do artigo 100.º do CPA, do n.º 3 do artigo 110.º do Regime Jurídico das Instituições de Ensino Superior ([Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10/09) e do artigo 8.º, n.º 6, dos Estatutos da ESTG.
 
-24 de julho de 2020. - A Presidente do Conselho Técnico-Científico da ESTG|IPP, Prof.ª Doutora Amélia Carvalho.
+24 de julho de 2020. - A Presidente do Conselho Técnico-Científico da ESTG|IPP, Prof.ª [nome].
 
 Regimento do Conselho Técnico-Científico da Escola Superior de Tecnologia e Gestão do Instituto Politécnico do Porto
 

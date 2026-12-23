@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 1883/2004 - AP. - Por deliberação de 9 de Junho de 2004 do 
 
 Centro de Saúde dos Carvalhos:
 
-Rute Sofia Pereira Martins - início em 24 de Março de 2004.
+[nome] - início em 24 de Março de 2004.
 
 Centro de Saúde da Maia e Águas Santas/Unidade da Maia:
 
-Cátia Madalena Couto Sanfins - início em 5 de Abril de 2004.
+[nome] - início em 5 de Abril de 2004.
 
 Centro de Saúde de Negrelos:
 
-Ana Filipa Silva Lento - início em 29 de Março de 2004.
+[nome] - início em 29 de Março de 2004.
 
 7 de Setembro de 2004. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

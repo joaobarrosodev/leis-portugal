@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,23 +98,23 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutora Maria Amélia Botelho de Paulo Martins Campos Loução, professora catedrática da Faculdade de Ciências da Universidade de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutora Helena Maria Oliveira Freitas, professora catedrática da Universidade de Coimbra.
+Doutora [nome], professora catedrática da Universidade de Coimbra.
 
-Doutor Mário José Gouveia Pinto Rodrigues de Carvalho, professor catedrático da Universidade de Évora.
+Doutor [nome], professor catedrático da Universidade de Évora.
 
-Doutora Ana Maria Beja Neves Nazaré Pereira, professora catedrática da Universidade de Trás-os-Montes e Alto Douro.
+Doutora [nome], professora catedrática da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutora Maria Manuela Coelho Cabral Ferreira Chaves, professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutora Joana Maria Canelhas Palminha Duclos, professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Mário Fernandes Lousã, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Pedro Jorge Cravo Aguiar Pinto, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor António Maria Marques Mexia, professor associado com agregação do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado com agregação do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

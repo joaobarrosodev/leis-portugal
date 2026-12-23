@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:915602174:por
 title: Declaração de Retificação n.º 415/2025/2
 short_title: null
-summary: Retifica o Aviso n.º 9673­‑A/2025/2, de 7 de abril, publicado no Diário da República, 2.ª série, n.º 70, suplemento,
+summary: Retifica o Aviso n.º 9673‑A/2025/2, de 7 de abril, publicado no Diário da República, 2.ª série, n.º 70, suplemento,
   de 9 de abril de 2025.
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,12 +121,12 @@ deve ler-se:
 
 2 - No anexo C, onde se lê:
 
-| Especialidade de TS: | Efetivos:Presidente: TCOR/TS 081445-J Paulo Estragadinho (DS);Vogal: MAJ/TS 126109-G Liliana Casimiro (DS);Vogal: CAP/PSI 135687-K Maria Martins (AFA).Reserva:CAP/TS 120679-G Pedro Duarte (BA1). |
+| Especialidade de TS: | Efetivos:Presidente: TCOR/TS [número] [nome] (DS);Vogal: MAJ/TS [número] [nome] (DS);Vogal: CAP/PSI [número] [nome] (AFA).Reserva:CAP/TS [número] [nome] (BA1). |
 | --- | --- |
 
 deve ler-se:
 
-| Especialidade de TS: | Efetivos:Presidente: COR/MED 129038-L Manuela Tátá (DS);Vogal: TCOR/TS 081445-J Paulo Estragadinho (DS);Vogal: CAP/PSI 135687-K Maria Martins (AFA).Reserva:MAJ/TS 126109-G Liliana Casimiro (DS). |
+| Especialidade de TS: | Efetivos:Presidente: COR/MED [número] [nome] (DS);Vogal: TCOR/TS [número] [nome] (DS);Vogal: CAP/PSI [número] [nome] (AFA).Reserva:MAJ/TS [número] [nome] (DS). |
 | --- | --- |
 
 3 - No parágrafo 18. do Anexo C, são aditados os seguintes pontos:

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 1201/2001 (2.ª série)
 
-Portaria n.º 1201/2001 (2.ª série). - O Instituto de Solidariedade e Segurança Social solicitou a cedência de uma parcela de terreno com a área de 5500 m2, a destacar do antigo Forte de São João de Deus, em Bragança, que se encontra inscrita na matriz predial da freguesia da Sé, sob o n.º 2245 e descrita na Conservatória do Registo Predial de Bragança sob o n.º 13 406, a fl. 17 v.º do livro B-31.
+Portaria n.º 1201/2001 (2.ª série). - O Instituto de Solidariedade e Segurança Social solicitou a cedência de uma parcela de terreno com a área de 5500 m2, a destacar do antigo Forte de São João de Deus, em Bragança, que se encontra inscrita na matriz predial da freguesia da Sé, sob o n.º [número] e descrita na Conservatória do Registo Predial de Bragança sob o n.º [número] 406, a fl. 17 v.º do livro B-31.
 
 Assim:
 

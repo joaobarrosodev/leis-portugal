@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Declaração n.º 268/2003 (2.ª série)
 
-Declaração n.º 268/2003 (2.ª série). - Declara-se que fica sem efeito a inclusão de Carlos Manuel Gonçalves Macedo, docente da Escola dos 2.º e 3.º Ciclos do Ensino Básico de Palmeira, no Diário da República, 2.ª série, n.º 200, de 27 de Agosto de 1999, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declaração n.º 268/2003 (2.ª série). - Declara-se que fica sem efeito a inclusão de [nome], docente da Escola dos 2.º e 3.º Ciclos do Ensino Básico de Palmeira, no Diário da República, 2.ª série, n.º 200, de 27 de Agosto de 1999, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Fernando Santos Carvalho, docente da Escola Secundária de Carolina Micha"elis, no Diário da República, 2.ª série, n.º 100, de 30 de Abril de 2003, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], docente da Escola Secundária de Carolina Micha"elis, no Diário da República, 2.ª série, n.º 100, de 30 de Abril de 2003, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 19 de Agosto de 2003. - O Administrador, António Tomás Correia.

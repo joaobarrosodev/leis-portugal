@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 99/2004
 
-Deliberação n.º 99/2004. - 1 - Ao abrigo dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o conselho de administração do Hospital de Santa Maria delega na enfermeira-directora Ana Paula Dias Costa Fernandes os seguintes poderes:
+Deliberação n.º 99/2004. - 1 - Ao abrigo dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o conselho de administração do Hospital de Santa Maria delega na enfermeira-directora [nome] os seguintes poderes:
 
 1.1 - Praticar todos os actos subsequentes à abertura de concursos referentes à carreira de pessoal de enfermagem e de auxiliar de acção médica, dependentes da Direcção de Enfermagem, excepto a decisão dos recursos hierárquicos interpostos e a homologação das listas de classificação final;
 
@@ -98,4 +100,4 @@ Deliberação n.º 99/2004. - 1 - Ao abrigo dos artigos 35.º, 36.º e 37.º do 
 
 2 - A presente deliberação produz efeitos reportados a 17 de Novembro de 2003 e com ela ficam ratificados todos os actos que no uso dos poderes delegados tenham sido praticados entretanto pela enfermeira-directora.
 
-30 de Dezembro de 2003. - O Conselho de Administração: Luís Alves Monteiro, presidente - António P. Silva Torres, administrador - A. J. Albino Freire, administrador - J. Mendes do Vale, director clínico.
+30 de Dezembro de 2003. - O Conselho de Administração: Luís Alves Monteiro, presidente - António P. Silva Torres, administrador - A. J. Albino Freire, administrador - [nome], director clínico.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,141 +106,141 @@ Onde se lê:
 
 «Referência A12 - Genética Médica
 
-Presidente: Cláudia Patrícia Falcão e Silva Alves dos Reis - Assistente Hospitalar Genética Médica, Unidade Local de Saúde de Santo António, E. P. E
+Presidente: [nome] - Assistente Hospitalar Genética Médica, Unidade Local de Saúde de Santo António, E. P. E
 
 Vogais Efetivos:
 
-Ana Verónica Coelho Varela, Assistente de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Isabel Cristina Taveira Silva, Assistente de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
 
 Vogais Suplentes:
 
-Ana Gonçalves Paula Fidalgo Faria, Assistente Graduada de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduada de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Sílvia Margarida Correia de Castro, Assistente de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;»
+[nome], Assistente de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;»
 
 deve ler-se:
 
 «Referência A12 - Genética Médica
 
-Presidente: Cláudia Patrícia Falcão e Silva Alves dos Reis - Assistente Hospitalar Genética Médica, Unidade Local de Saúde de Santo António, E. P. E.
+Presidente: [nome] - Assistente Hospitalar Genética Médica, Unidade Local de Saúde de Santo António, E. P. E.
 
 Vogais Efetivos:
 
-Ana Verónica Coelho Varela, Assistente de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Isabel Cristina Taveira Silva, Assistente de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
 
 Vogais Suplentes:
 
-Ana Paula Gonçalves Fidalgo Faria, Assistente Graduada de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduada de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Sílvia Margarida Correia de Castro, Assistente de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;»
+[nome], Assistente de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;»
 
 Onde se lê:
 
 «Referência A13 - Ginecologia/Obstetrícia
 
-Presidente: Fernando Manuel Nogueira Guerreiro, Assistente Graduado Sénior de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;
+Presidente: [nome], Assistente Graduado Sénior de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;
 
 Vogais Efetivos:
 
-João José Guedes Dias, Assistente Graduado Sénior de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduado Sénior de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Ana Paula Cabrita Silva, Assistente Graduado de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduado de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;
 
 Vogais Suplentes:
 
-Maria Amália Dias Pacheco de Oliveira, Assistente Graduado de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduado de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Pedro Manuel Guedes Clarinha, Assistente Graduado de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;»
+[nome], Assistente Graduado de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;»
 
 deve ler-se:
 
 «Referência A13 - Ginecologia/Obstetrícia
 
-Presidente: Fernando Manuel Nogueira Guerreiro, Assistente Graduado Sénior de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;
+Presidente: [nome], Assistente Graduado Sénior de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;
 
 Vogais Efetivos:
 
-João José Guegues Dias, Assistente Graduado Sénior de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduado Sénior de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Ana Paula Cabrita Silva, Assistente Graduado de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduado de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;
 
 Vogais Suplentes:
 
-Maria Amália Dias Pacheco de Oliveira, Assistente Graduado de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduado de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Pedro Manuel Guedes Clarinha, Assistente Graduado de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;»
+[nome], Assistente Graduado de Ginecologia e Obstetrícia da Unidade Local de Saúde do Algarve, E. P. E.;»
 
 Onde se lê:
 
 «Referência A16 - Medicina do Trabalho
 
-Presidente: Ulisses Saturnino Brito, Assistente Graduado Sénior de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
+Presidente: [nome], Assistente Graduado Sénior de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Vogais Efetivos: Giovanni Cerullo, Assistente Graduado de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
+Vogais Efetivos: [nome], Assistente Graduado de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Sílvia Margarida Correia de Castro, Assistente Graduada de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduada de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
 
 Vogais Suplentes:
 
-Ana Paula Gonçalves Fidalgo Faria, Assistente Graduada de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduada de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Nuno Filipe Costa Bernardino Vieira, Assistente Graduado de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;»
+[nome], Assistente Graduado de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;»
 
 deve ler-se:
 
 «Referência A16 - Medicina do Trabalho
 
-Presidente: Ulisses Saturnino Duarte de Brito, Assistente Graduado Sénior de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
+Presidente: [nome], Assistente Graduado Sénior de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Vogais Efetivos: Giovanni Cerullo, Assistente Graduado de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
+Vogais Efetivos: [nome], Assistente Graduado de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Sílvia Margarida Correia de Castro, Assistente Graduada de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduada de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
 
 Vogais Suplentes:
 
-Ana Paula Gonçalves Fidalgo Faria, Assistente Graduada de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduada de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Nuno Filipe Costa Bernardino Vieira, Assistente Graduado de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;»
+[nome], Assistente Graduado de Medicina Interna da Unidade Local de Saúde do Algarve, E. P. E.;»
 
 Onde se lê:
 
 «Referência A31 - Pneumologia
 
-Presidente: Ulisses Saturnino Duarte Brito, Assistente Graduado Sénior de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
+Presidente: [nome], Assistente Graduado Sénior de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
 
 Vogal efetivo:
 
-Isabel Ruivo Santos, Assistente Graduada de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduada de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Lígia Helena Alves Silva Campos Pires Vicente, Assistente Graduada de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduada de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
 
 Vogal Suplente
 
-Bruno Miguel Martinho Santos, Assistente Graduado de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduado de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Pedro Filipe Ferreira Americano, Assistente Hospitalar de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;»
+[nome], Assistente Hospitalar de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;»
 
 deve ler-se:
 
 «Referência A31 - Pneumologia
 
-Presidente: Ulisses Saturnino Duarte de Brito, Assistente Graduado Sénior de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
+Presidente: [nome], Assistente Graduado Sénior de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
 
 Vogal efetivo:
 
-Isabel Ruivo Santos, Assistente Graduada de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduada de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Lígia Helena Alves Silva Campos Pires Vicente, Assistente Graduada de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduada de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
 
 Vogal Suplente
 
-Bruno Miguel Martinho Santos, Assistente Graduado de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
+[nome], Assistente Graduado de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;
 
-Pedro Filipe Ferreira Americano, Assistente Hospitalar de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;»
+[nome], Assistente Hospitalar de Pneumologia da Unidade Local de Saúde do Algarve, E. P. E.;»
 
 9 de maio de 2025. - A Diretora do Serviço de Capital Humano, Sílvia Cabrita.
 

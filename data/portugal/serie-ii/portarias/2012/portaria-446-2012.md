@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 446/2012
 
-A Igreja do Espírito Santo de Portel terá sido edificada em meados do século xvi por iniciativa de D. Teodósio I, duque de Bragança, a par das obras de ampliação do Hospital do Espírito Santo, que lhe fica anexo.
+A Igreja do Espírito Santo de Portel terá sido edificada em meados do século xvi por iniciativa de [nome] I, duque de Bragança, a par das obras de ampliação do Hospital do Espírito Santo, que lhe fica anexo.
 
 O templo constitui um exemplar típico da arquitetura chã, apresentando uma marcada diferença programática entre a fachada maneirista, relativamente simples e austera, e a campanha decorativa da nave, modificada no século xviii. No interior destaca-se a diferenciação entre a nave e a cabeceira, separadas por gradeamento de ferro, a abóbada de nervuras quinhentista, a coleção de imaginária barroca e a edificação de dois altares sobrepostos na capela-mor, ambos em talha dourada e policromada, sendo o do piso inferior, em estilo rococó, destinado à população e o superior, de modelo joanino, aos doentes internados no hospital.
 

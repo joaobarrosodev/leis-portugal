@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2727349:por
 title: Despacho (extracto) n.º 8844/2010
 short_title: null
-summary: Cessação de funções de Natércia Rodrigues Barreto, da categoria de técnico de apoio parlamentar de 1.ª, e do licenciado
-  Francisco de Paula Melo de Azevedo e Silva, da categoria de assessor do Gabinete de Apoio do Grupo Parlamentar do Partido
-  Social Democrata
+summary: Cessação de funções de [nome], da categoria de técnico de apoio parlamentar de 1.ª, e do licenciado [nome], da categoria
+  de assessor do Gabinete de Apoio do Grupo Parlamentar do Partido Social Democrata
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +91,9 @@ validation:
 
 Por despacho de 5 de Maio de 2010 do Presidente do Grupo Parlamentar do Partido Social Democrata:
 
-Natércia Rodrigues Barreto - exonerada, a seu pedido, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, da categoria de técnico de apoio parlamentar de 1.ª do Gabinete de Apoio do Grupo Parlamentar do Partido Social Democrata, com efeitos a partir do dia 30 de Junho de 2010.
+[nome] - exonerada, a seu pedido, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, da categoria de técnico de apoio parlamentar de 1.ª do Gabinete de Apoio do Grupo Parlamentar do Partido Social Democrata, com efeitos a partir do dia 30 de Junho de 2010.
 
-Licenciado Francisco de Paula Melo de Azevedo e Silva - exonerado, a seu pedido, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, da categoria de assessor do Gabinete de Apoio do Grupo Parlamentar do Partido Social Democrata, com efeitos a partir do dia 31 de Maio de 2010.
+Licenciado [nome] - exonerado, a seu pedido, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, da categoria de assessor do Gabinete de Apoio do Grupo Parlamentar do Partido Social Democrata, com efeitos a partir do dia 31 de Maio de 2010.
 
 17 de Maio de 2010. - A Secretária-Geral, Adelina Sá Carvalho.
 

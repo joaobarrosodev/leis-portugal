@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 3018/2009
 
-Por ter sido publicado com exactidão no Diário da República, 2.ª série, n.º 230, de 26 de Novembro de 2009, a pp. 48 418 e 48 419, o aviso n.º.21 424/2009, rectifica-se que onde se lê «Vogais suplentes: Isabel Maria da Silva Mendes, assistente técnico - 2.º vogal suplente.» deve ler-se «Vogais suplentes: Ana Isabel Duarte Charrua Guerreiro - 2.º vogal suplente.».
+Por ter sido publicado com exactidão no Diário da República, 2.ª série, n.º 230, de 26 de Novembro de 2009, a pp. 48 418 e 48 419, o aviso n.º.21 424/2009, rectifica-se que onde se lê «Vogais suplentes: [nome], assistente técnico - 2.º vogal suplente.» deve ler-se «Vogais suplentes: [nome] - 2.º vogal suplente.».
 
 7 de Dezembro de 2009. - O Presidente, José Pereira Miguel.
 

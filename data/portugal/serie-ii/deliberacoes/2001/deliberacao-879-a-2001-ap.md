@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Deliberação n.º 879-A/2001 - AP. - Nos termos do disposto no n.º 3 do artigo 92.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, nos artigos 3.º e 4.º do Código do Procedimento Administrativo, no artigo 18.º, n.º 3, do Regimento da CML e ainda na deliberação n.º 507/CM/99, a Câmara deliberou aprovar em minuta a acta referente à proposta em anexo (n.º 153/2001).
 
-E eu José Bastos, chefe da Divisão de Apoio aos Órgãos Municipais, mandei lavrar.
+E eu [nome], chefe da Divisão de Apoio aos Órgãos Municipais, mandei lavrar.
 
 26 de Abril de 2001. - O Vereador substituto do Presidente, António Abreu.
 

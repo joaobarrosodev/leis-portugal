@@ -4,7 +4,7 @@ id: pt:dre:114758561:por
 title: Portaria n.º 133/2018
 short_title: null
 summary: Autoriza a Agência Portuguesa do Ambiente, I. P., a efetuar a repartição de encargos relativos ao contrato da empreitada
-  de «Estabilização das Arribas da Nazaré»
+  de «Estabilização das Arribas [nome]»
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,15 +110,15 @@ A Agência Portuguesa do Ambiente, I. P. (APA, I. P.), nos termos do [Decreto-Le
 
 No domínio da gestão integrada das zonas costeiras, a APA, I. P., detém a atribuição de promover e coordenar a elaboração de planos anuais de ação para o litoral, identificando e sistematizando as propostas de intervenção das diversas entidades com competências sobre as zonas costeiras.
 
-A celebração de um contrato de empreitada para a "Estabilização das Arribas da Nazaré", nos termos do supra citado diploma legal, na medida em que as obras em causa são vitais para os visitantes e utentes da zona, face ao alto grau de vulnerabilidade e elevado risco a que estão expostas. A não execução das intervenções de estabilização pode originar derrocada de materiais, pondo em risco a segurança de pessoas e bens.
+A celebração de um contrato de empreitada para a "Estabilização das Arribas [nome]", nos termos do supra citado diploma legal, na medida em que as obras em causa são vitais para os visitantes e utentes da zona, face ao alto grau de vulnerabilidade e elevado risco a que estão expostas. A não execução das intervenções de estabilização pode originar derrocada de materiais, pondo em risco a segurança de pessoas e bens.
 
-A empreitada "Estabilização das Arribas da Nazaré" integra a operação com o código POSEUR-02-1809-FC-000036, contratada com o Programa Operacional Sustentabilidade e Eficiência no Uso dos Recursos, pelo que tem financiamento comunitário assegurado em 85 %.
+A empreitada "Estabilização das Arribas [nome]" integra a operação com o código POSEUR-02-1809-FC-000036, contratada com o Programa Operacional Sustentabilidade e Eficiência no Uso dos Recursos, pelo que tem financiamento comunitário assegurado em 85 %.
 
 Considerando que o referido contrato irá dar lugar a encargos orçamentais em mais do que um ano económico pelo que, nos termos do disposto no n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, conjugado com o n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, a assunção dos encargos plurianuais daí decorrentes depende de autorização prévia conferida através de portaria.
 
 Assim, manda o Governo, pelo Secretário de Estado do Orçamento, ao abrigo da competência que lhe foi delegada pelo Ministro das Finanças, constante da alínea c) do n.º 3 do [Despacho n.º 3485/2016](https://diariodarepublica.pt/dr/detalhe/despacho/3485-2016-73825252), de 25 de fevereiro de 2016, publicado no Diário da República n.º 48, 2.ª série, de 9 de março e pela Secretária de Estado do Ordenamento do Território e Conservação da Natureza, ao abrigo da competência que lhe foi delegada pelo Ministro do Ambiente, constante da alínea d) do n.º 5 e subalínea i) da alínea a) do n.º 3 do [Despacho n.º 7590/2017](https://diariodarepublica.pt/dr/detalhe/despacho/7590-2017-108062702), de 18 de agosto, publicado no Diário da República, 2.ª série, n.º 165, de 28 de agosto, o seguinte:
 
-1 - Fica a Agência Portuguesa do Ambiente, I. P. (APA I. P.), autorizada a efetuar a repartição de encargos relativos ao contrato da empreitada de "Estabilização das Arribas da Nazaré".
+1 - Fica a Agência Portuguesa do Ambiente, I. P. (APA I. P.), autorizada a efetuar a repartição de encargos relativos ao contrato da empreitada de "Estabilização das Arribas [nome]".
 
 2 - Os encargos decorrentes do contrato, num montante previsto de 1.250.000,00 euros, ao qual acresce I.V.A. à taxa legal em vigor, distribuem-se da seguinte forma:
 

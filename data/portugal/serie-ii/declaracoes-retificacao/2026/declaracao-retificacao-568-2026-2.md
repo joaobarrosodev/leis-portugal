@@ -4,8 +4,7 @@ id: pt:dre:1143141445:por
 title: Declaração de Retificação n.º 568/2026/2
 short_title: null
 summary: Retifica o Aviso n.º 15554/2026/2, de 23 de junho, respeitante à contratação em funções públicas, com dedicação exclusiva,
-  em período experimental, do Doutor Nuno Miguel de Carvalho Mateus, como investigador auxiliar, na Universidade de Trás-os-Montes
-  e Alto Douro.
+  em período experimental, do Doutor [nome], como investigador auxiliar, na Universidade de Trás-os-Montes e Alto Douro.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

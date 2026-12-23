@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,13 +100,13 @@ validation:
 
 # Deliberação n.º 566/2022
 
-Assunção de encargos plurianuais para o Fornecimento de água aos Edifícios do Campus do ISCTE - Instituto Universitário de Lisboa e da Residência Universitária Professor José Pinto Peixoto
+Assunção de encargos plurianuais para o Fornecimento de água aos Edifícios do Campus do ISCTE - Instituto Universitário de Lisboa e da Residência Universitária Professor [nome]
 
 O ISCTE - Instituto Universitário de Lisboa, necessita contratar fornecimento de água aos edifícios do campus do ISCTE - Instituto Universitário de Lisboa, para manter a normalidade do funcionamento das escolas, unidades de investigação, serviços gerais e reitoria.
 
 Considerando que a referida aquisição tem associada uma dotação de global de 439 425,47 (euro) (quatrocentos e trinta e nove mil quatrocentos e vinte e cinco euros e quarenta e sete cêntimos), já com impostos e taxas, repartidos da seguinte forma:
 
-Residência Universitária José Pinto Peixoto - 40 817,67 (euro); e
+Residência Universitária [nome] - 40 817,67 (euro); e
 
 Edifícios do ISCTE (I e II) - 398 607,80 (euro).
 

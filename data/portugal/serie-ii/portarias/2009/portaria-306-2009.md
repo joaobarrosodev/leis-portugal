@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,72 +98,72 @@ Tenente:
 
 a. PIL-OFI:
 
-ALF PIL-OFI 130773 J Ricardo Fernando Bezerra Pinheiro AFA
+ALF PIL-OFI [número] J [nome]
 
-ALF PIL-OFI 131452 B Vitor Hugo dos Santos Barbosa BA11
+ALF PIL-OFI [número] B [nome] BA11
 
-ALF PIL-OFI 132144 H João Veríssimo Figueiredo Pinho BA11
+ALF PIL-OFI [número] H [nome] BA11
 
-ALF PIL-OFI 132873 F Luís Ricardo Medeiros Ferreira de Almeida AFA
+ALF PIL-OFI [número] F [nome]
 
-ALF PIL-OFI 132876 L António Octávio Silva Menici Malheiro BA1
+ALF PIL-OFI [número] L [nome] BA1
 
-ALF PIL-OFI 132881 G Jorge Portela Marchão BA11
+ALF PIL-OFI [número] G [nome] BA11
 
-ALF PIL-OFI 132882 E Bruno Manuel Gomes Cardoso Ribeiro BA1
+ALF PIL-OFI [número] E [nome] BA1
 
-ALF PIL-OFI 132840 K Igor Estevao Ramalho BA6
+ALF PIL-OFI [número] K [nome] BA6
 
-ALF PIL-OFI 132868 K José Manuel da Costa Araújo BA6
+ALF PIL-OFI [número] K [nome] BA6
 
-ALF PIL-OFI 132878 G João Pedro Vieira Martinho BA6
+ALF PIL-OFI [número] G [nome] BA6
 
-ALF PIL-OFI 132875 B André Tiago Neves de Araújo BA6
+ALF PIL-OFI [número] B [nome] BA6
 
-ALF PIL-OFI 132796 J João Diogo Neves BA6
+ALF PIL-OFI [número] J [nome] BA6
 
 b. TOCART:
 
-ALF TOCART 132893 L Tiago Alexandre Rebelo de Sousa Pinto BA6
+ALF TOCART [número] L [nome] BA6
 
-ALF TOCART 132857 D Alexandre José de Sousa Félix BA4
+ALF TOCART [número] D [nome] BA4
 
-ALF TOCART 132856 F Catarina Teodoro Abalada de Carvalho BA11
+ALF TOCART [número] F [nome] BA11
 
-ALF TOCART 132863 J Francisco Eduardo Gomes Casais BA5
+ALF TOCART [número] J [nome] BA5
 
-ALF TOCART 132859 L Marta Susana Nascimento Jesus BA4
+ALF TOCART [número] L [nome] BA4
 
 c. RHL-OFI:
 
-ALF RHL-OFI 132866 C Nuno Miguel Marques Ferreira HFA
+ALF RHL-OFI [número] C [nome]
 
-ALF RHL-OFI 132854 K Vera Sofia Carrageta Pinto GCEMFA
+ALF RHL-OFI [número] K [nome]
 
-ALF RHL-OFI 132867 A Luís Filipe dos Santos Ferraz DI
+ALF RHL-OFI [número] A [nome]
 
-ALF RHL-OFI 132864 G Vanina Chantal de Oliveira Marques Marto Marcelino DINST
+ALF RHL-OFI [número] G [nome]
 
-ALF RHL-OFI 132850 G Magda Alexandra Girão Ferrão CRM
+ALF RHL-OFI [número] G [nome]
 
-ALF RHL-OFI 132862 L Joana Rita Cardão Gomes SGERMDN
+ALF RHL-OFI [número] L [nome]
 
-ALF RHL-OFI 132865 E João Carlos de Matos e Costa Afonso CTA
+ALF RHL-OFI [número] E [nome]
 
-ALF RHL-OFI 132845 L Susana Alexandra Rebosa da Fonseca CRM
+ALF RHL-OFI [número] L [nome]
 
-ALF RHL-OFI 132844 B Sofia do Rosário Bolota Henriques Galopim MUSAR
+ALF RHL-OFI [número] B [nome]
 
-ALF RHL-OFI 132860 D Ana Maria Gonçalves da Silva DA
+ALF RHL-OFI [número] D [nome] DA
 
-ALF RHL-OFI 132849 C Raquel Sofia Nunes Vacas GCEMFA
+ALF RHL-OFI [número] C [nome]
 
-ALF RHL-OFI 132861 B Elsa Catarina Figueiredo Pajote CFMTFA
+ALF RHL-OFI [número] B [nome]
 
-ALF RHL-OFI 132852 C Íris Patricia Maia da Silva CRM
+ALF RHL-OFI [número] C [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 24JUL08.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-29 de Agosto de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, Jorge Manuel da Silva Fernandes Leça, MGEN/PILAV.
+29 de Agosto de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], MGEN/PILAV.

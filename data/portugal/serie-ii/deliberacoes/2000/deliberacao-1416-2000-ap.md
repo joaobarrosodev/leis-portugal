@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1416/2000 - AP. - Por deliberação de 29 de Junho de 2000 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Manuel António Gomes Ventura, técnico superior de 2.ª classe, do quadro de pessoal do Serviço de Prevenção e Tratamento da Toxicodependência/Direcção Regional do Centro - autorizada a acumulação de funções no Centro de Saúde de Celas, no regime de nove horas semanais.
+[nome], técnico superior de 2.ª classe, do quadro de pessoal do Serviço de Prevenção e Tratamento da Toxicodependência/Direcção Regional do Centro - autorizada a acumulação de funções no Centro de Saúde de Celas, no regime de nove horas semanais.
 
-Elias de Miranda Paiva, enfermeiro graduado do quadro de pessoal do Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais - autorizada a acumulação de funções no Centro de Saúde de Mira, no regime de dezoito horas semanais.
+[nome], enfermeiro graduado do quadro de pessoal do Centro de Medicina de Reabilitação da Região Centro - [nome] - autorizada a acumulação de funções no Centro de Saúde de Mira, no regime de dezoito horas semanais.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

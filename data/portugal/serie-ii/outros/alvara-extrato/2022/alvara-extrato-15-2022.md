@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ Ordem do Infante D. Henrique
 
 Grã-Cruz
 
-Embaixadora Maria Clara Nunes Pinto Capelo Ramos Nunes dos Santos.
+[nome].
 
 Ordem de Camões
 
 Grande-Colar
 
-S. Ex.ª o Presidente da República Democrática de Timor-Leste José Ramos Horta.
+S. Ex.ª o Presidente da República Democrática de [nome].
 
 Por alvará de 27 de outubro de 2022:
 
@@ -102,13 +104,13 @@ Ordem do Infante D. Henrique
 
 Comendador
 
-Álvaro da Graça de Castro Feijó.
+[nome].
 
 Ordem do Mérito
 
 Grã-Cruz
 
-Dr.ª Maria Manuela Morgado.
+Dr.ª [nome].
 
 Por alvará de 21 de outubro de 2022:
 
@@ -116,7 +118,7 @@ Ordem de Camões
 
 Grã-Cruz
 
-Dr. João Vale de Almeida.
+Dr. [nome].
 
 Por Alvará de 17 de outubro de 2022:
 
@@ -124,7 +126,7 @@ Ordem do Infante D. Henrique
 
 Cavaleiro
 
-Comissário António Relvas Pereira.
+[nome].
 
 Por Alvará de 14 de outubro de 2022:
 
@@ -132,7 +134,7 @@ Ordem do Infante D. Henrique
 
 Grande-Colar
 
-S. A. S. Príncipe Alberto II.
+[nome].
 
 Por alvará de 7 de outubro de 2022:
 
@@ -148,7 +150,7 @@ Ordem Militar de Avis
 
 Grande-Oficial
 
-Coronel Diná Joana Ferreira Gonçalves de Azevedo.
+Coronel [nome].
 
 Por alvará de 3 de outubro de 2022:
 
@@ -156,11 +158,11 @@ Ordem do Mérito
 
 Grande-Oficial
 
-Superintendente-chefe Pedro Alberto Nunes Teixeira.
+Superintendente-chefe [nome].
 
 Comendador
 
-Dr. Miguel Corte-Real de Brito e Abreu.
+Dr. [nome].
 
 Por alvará de 25 de setembro de 2022:
 
@@ -168,7 +170,7 @@ Ordem do Mérito
 
 Comendador
 
-João Borges Pires.
+[nome].
 
 Por alvará de 21 de setembro de 2022:
 
@@ -176,7 +178,7 @@ Ordem do Infante D. Henrique
 
 Grande-Oficial
 
-Dr. Adriano Eurico Nogueira Jordão.
+Dr. [nome].
 
 Por Alvará de 10 de setembro de 2022:
 
@@ -184,7 +186,7 @@ Ordem do Infante D. Henrique
 
 Grã-Cruz
 
-Dr. José Carlos Torres Matos de Vasconcelos.
+Dr. [nome].
 
 Por alvará de 1 de setembro de 2022:
 
@@ -192,7 +194,7 @@ Ordem do Infante D. Henrique
 
 Membro-Honorário
 
-Associação Humanitária Bombeiros Voluntários Salvação Pública e Cruz Branca de Vila Real.
+Associação Humanitária Bombeiros Voluntários Salvação Pública e [nome] de Vila Real.
 
 Ordem do Mérito
 
@@ -216,7 +218,7 @@ Ordem do Mérito
 
 Grã-Cruz
 
-Embaixador Fahad Salim Alsabah, de nacionalidade kowaitiana.
+[nome], de nacionalidade kowaitiana.
 
 9 de novembro de 2022. - A Secretária-Geral das Ordens, Ana Cristina Baptista.
 

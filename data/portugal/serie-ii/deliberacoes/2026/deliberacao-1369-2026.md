@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,8 +123,8 @@ Nos termos e nos limites definidos pelos Estatutos, são constituídos os núcle
 | Núcleo de Fiscalização de Beneficiários e Contribuintes LVT II (NFBC LVT II) | 2.º Grau | UFBC |
 | Núcleo de Fiscalização de Beneficiários e Contribuintes Alentejo e Algarve (NFBC AA) | 2.º Grau | UFBC |
 | Unidade de Fiscalização de Equipamentos Sociais (UFES) | 2.º Grau | DF |
-| Núcleo de Fiscalização de Equipamentos Sociais Norte (NFES Norte) | 2.º Grau | UFES |
-| Setor de Fiscalização de Equipamentos Sociais Norte (SFES Norte) | 4.º Grau | NFES Norte |
+| Núcleo de Fiscalização de Equipamentos Sociais Norte ([nome]) | 2.º Grau | UFES |
+| Setor de Fiscalização de Equipamentos Sociais Norte ([nome]) | 4.º Grau | [nome] |
 | Núcleo de Fiscalização de Equipamentos Sociais Centro (NFES Centro) | 2.º Grau | UFES |
 | Setor de Fiscalização de Equipamentos Sociais Centro (SFES Centro) | 4.º Grau | NFES Centro |
 | Núcleo de Fiscalização de Equipamentos Sociais LVT (NFES LVT) | 2.º Grau | UFES |

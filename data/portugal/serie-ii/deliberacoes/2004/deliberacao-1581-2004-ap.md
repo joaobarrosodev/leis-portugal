@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1581/2004 - AP. - Por deliberação de 2 de Julho de 2004 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Florinda Dias Silva Batista do Carmo - autorizada a renovação do contrato de trabalho a termo certo na categoria de auxiliar de acção médica, por um período de três meses, com início em 15 de Junho de 2004, para o Centro de Saúde de Pampilhosa da Serra. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a renovação do contrato de trabalho a termo certo na categoria de auxiliar de acção médica, por um período de três meses, com início em 15 de Junho de 2004, para o Centro de Saúde de Pampilhosa da Serra. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 23 de Julho de 2004. - Pelo Coordenador, a Directora de Serviços, Adelina Maria Carvalho China.

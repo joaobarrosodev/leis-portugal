@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1083043966:por
 title: Aviso (extrato) n.º 8079/2026/2
 short_title: null
-summary: Autorização da consolidação definitiva da mobilidade na categoria da assistente técnica, Anabela de Jesus Mendes
-  Oliveira.
+summary: Autorização da consolidação definitiva da mobilidade na categoria da assistente técnica, [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +90,7 @@ validation:
 
 Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na redação atual, torna-se público que nos termos do previsto nos artigos 99.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela referida [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), foi autorizada a consolidação definitiva da mobilidade na categoria no Mapa de Pessoal desta Câmara Municipal, da trabalhadora da Câmara Municipal da Amadora:
 
-Anabela de Jesus Mendes Oliveira, posicionada entre a 3.ª e a 4.ª posição, nível remuneratório 28, da carreira e categoria de técnico superior, com efeitos a 01-03-2026.
+[nome], posicionada entre a 3.ª e a 4.ª posição, nível remuneratório 28, da carreira e categoria de técnico superior, com efeitos a 01-03-2026.
 
 26/03/2026. - A Secretária-Geral da Câmara Municipal de Almada, Elsa Maria Alves Correia Henriques.
 

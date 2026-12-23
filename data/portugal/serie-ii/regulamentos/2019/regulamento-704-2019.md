@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,11 +140,11 @@ l) Rua Victor Cordon;
 
 m) Travessa da Cameleira;
 
-n) Terreiro D. João V.
+n) Terreiro [nome]
 
 O artigo 22.º do mesmo diploma dita, no seu n.º 1, alínea d), que "o período máximo de estacionamento nesta zona é de duas horas, exceto no Largo General Humberto Delgado e na Alameda da EPI, cuja limitação é de cinco horas".
 
-Atenta a elevada procura de público que se faz sentir quer no Edifício Municipal de Serviços quer no complexo que alberga os Juízos e Unidade do Tribunal Judicial da Comarca de Lisboa Oeste que funcionam em Mafra, e, bem ainda, os serviços do Instituto dos Registos e Notariado, I. P., sitos na Av. 25 de abril, e que sobrecarregam quer tal artéria, quer o Terreiro D. João V, é necessário adequar o aludido Regulamento, designadamente para flexibilizar o limite horário definido como máximo para certas zonas de estacionamento de duração limitada, previsto na mencionada alínea d) do n.º 1 do artigo 22.º, fazendo-o incidir também sobre a Av. 25 de abril e o Terreiro D. João V;
+Atenta a elevada procura de público que se faz sentir quer no Edifício Municipal de Serviços quer no complexo que alberga os Juízos e Unidade do Tribunal Judicial da Comarca de Lisboa Oeste que funcionam em Mafra, e, bem ainda, os serviços do Instituto dos Registos e Notariado, I. P., sitos na Av. 25 de abril, e que sobrecarregam quer tal artéria, quer o Terreiro [nome] V, é necessário adequar o aludido Regulamento, designadamente para flexibilizar o limite horário definido como máximo para certas zonas de estacionamento de duração limitada, previsto na mencionada alínea d) do n.º 1 do artigo 22.º, fazendo-o incidir também sobre a Av. 25 de abril e o Terreiro [nome] V;
 
 Compete à Câmara Municipal, nos termos das alíneas k), ee), qq) e rr), do n.º 1 do artigo 33.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, diploma legal que aprovou, entre outros, o Regime Jurídico das Autarquias Locais, a elaboração e correspondente submissão a aprovação da Assembleia Municipal dos projetos de regulamentos externos; criar, construir e gerir instalações, equipamentos, serviços, redes de circulação, de transportes, de energia, de distribuição de bens e recursos físicos integrados no património do município ou colocados, por lei, sob administração municipal; administrar o domínio público municipal e deliberar sobre o estacionamento de veículos nas vias públicas e demais lugares públicos, respetivamente.
 
@@ -322,7 +324,7 @@ l) Rua Victor Cordon;
 
 m) Travessa da Cameleira;
 
-n) Terreiro D. João V.
+n) Terreiro [nome]
 
 3 - A zona de estacionamento referida na alínea b) do n.º 1 situa-se no Largo dos Condes e na Rua Prudêncio Franco da Trindade, na Vila da Ericeira, conforme Anexo II, do presente regulamento.
 
@@ -338,7 +340,7 @@ b) Aos sábados: entre as 09h00 e as 13h00;
 
 c) Em dias de feriado nacional ou municipal o estacionamento é gratuito;
 
-d) O período máximo de estacionamento nesta zona é de duas horas, exceto no Largo General Humberto Delgado, na Alameda da EPI, na Avenida 25 de abril e no Terreiro D. João V, cuja limitação é de cinco horas.
+d) O período máximo de estacionamento nesta zona é de duas horas, exceto no Largo General Humberto Delgado, na Alameda da EPI, na Avenida 25 de abril e no Terreiro [nome] V, cuja limitação é de cinco horas.
 
 2 - A utilização do estacionamento de duração limitada na Vila da Ericeira, fica sujeita às seguintes condições e horários:
 

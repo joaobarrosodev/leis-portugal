@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ Nota Justificativa
 
 O Regulamento de Acesso a Bolsas a Estudantes do Ensino Superior ([Regulamento n.º 1066/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/1066-2023-222547455)), foi publicado no Diário da República, 2.ª série, n.º 195, de 9 de outubro de 2023, doravante Regulamento.
 
-A conjuntura socioeconómica dos agregados familiares residentes no Funchal, tem sido sucessivamente agravada pelo aumento do custo de vida, em especial, os encargos com a frequência de estudantes no ensino superior, nomeadamente, com os custos associados ao alojamento dos estudantes deslocados da Região Autónoma da Madeira, condicionando deste modo o direito de acesso à educação.
+A conjuntura socioeconómica dos agregados familiares residentes no [morada], tem sido sucessivamente agravada pelo aumento do custo de vida, em especial, os encargos com a frequência de estudantes no ensino superior, nomeadamente, com os custos associados ao alojamento dos estudantes deslocados da Região Autónoma da Madeira, condicionando deste modo o direito de acesso à educação.
 
 O incremento de políticas sociais de educação que promovam a igualdade de oportunidades, representa um investimento futuro em matéria de empregabilidade, melhoria do tecido económico e, consequentemente, na qualidade de vida dos munícipes do Funchal.
 

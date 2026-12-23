@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:899459:por
 title: Declaração de Rectificação n.º 2583/2010
 short_title: null
-summary: Rectificação da portaria de promoção do MAJG TPAA 023177-A, António Malhão
+summary: Rectificação da portaria de promoção do MAJG TPAA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Declaração de rectificação n.º 2583/2010
 
-Por ter saído com inexactidão a portaria n.º 696/2010, publicada no Diário da República, 2.ª série, n.º 184, de 21 de Setembro de 2010, rectifica-se que onde se lê «Fica na situação de supranumerário em relação ao respectivo quadro, nos termos da alínea e) do n.º 2 do artigo 174.º do EMFAR» deve ler-se «Preenche vaga no respectivo quadro especial, por aplicação do [Decreto-Lei n.º 261/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/261-2009-490690), de 28 de Setembro, desde 1 de Janeiro de 2010», relativamente ao MAJG TPAA 023177-A, António dos Santos Malhão, CRFA.
+Por ter saído com inexactidão a portaria n.º 696/2010, publicada no Diário da República, 2.ª série, n.º 184, de 21 de Setembro de 2010, rectifica-se que onde se lê «Fica na situação de supranumerário em relação ao respectivo quadro, nos termos da alínea e) do n.º 2 do artigo 174.º do EMFAR» deve ler-se «Preenche vaga no respectivo quadro especial, por aplicação do [Decreto-Lei n.º 261/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/261-2009-490690), de 28 de Setembro, desde 1 de Janeiro de 2010», relativamente ao MAJG TPAA [número], [nome], CRFA.
 
-27 de Setembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+27 de Setembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204045556

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1201630200:por
 title: Deliberação n.º 1362/2026
 short_title: null
-summary: Designa, em regime de substituição, João Paulo Abreu de Magalhães para o cargo de diretor técnico do Centro de Educação
-  e Desenvolvimento de Santa Catarina.
+summary: Designa, em regime de substituição, [nome] para o cargo de diretor técnico do Centro de Educação e Desenvolvimento
+  de Santa Catarina.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,11 +101,11 @@ Considerando que, nos termos do artigo 1.º, n.º 1, dos Estatutos da Casa Pia d
 
 Considerando que, nos termos do artigo 2.º, n.os 5 e 6, dos mesmos Estatutos, os diretores executivos dos Centros de Educação e Desenvolvimento podem ser coadjuvados por diretores técnicos, cargos de direção intermédia de 3.º grau, recrutados de entre trabalhadores com vínculo de emprego público por tempo indeterminado, licenciados, com competência técnica e aptidão para o exercício de funções de coordenação e controlo e que reúnam, no mínimo, quatro anos de experiência profissional;
 
-Considerando que João Paulo Abreu de Magalhães reúne os requisitos legalmente exigidos para o provimento do cargo e possui a competência técnica e a aptidão adequadas ao exercício das respetivas funções;
+Considerando que [nome] reúne os requisitos legalmente exigidos para o provimento do cargo e possui a competência técnica e a aptidão adequadas ao exercício das respetivas funções;
 
 Nos termos do disposto no n.º 1 do artigo 27.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, conjugado com o artigo 9.º-A, n.º 3, do [Decreto-Lei n.º 77/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2012-553937), de 26 de março, na sua redação atual, e com o artigo 1.º, n.º 1, o artigo 2.º, n.os 5 e 6, o artigo 4.º e o anexo I dos Estatutos, o Conselho Diretivo da Casa Pia de Lisboa, I. P., na sua reunião de 23 de outubro de 2026, deliberou:
 
-1 - Designar, em regime de substituição, João Paulo Abreu de Magalhães para o cargo de Diretor Técnico do Centro de Educação e Desenvolvimento de Santa Catarina, cargo de direção intermédia de 3.º grau, com efeitos a 1 de novembro de 2026.
+1 - Designar, em regime de substituição, [nome] para o cargo de Diretor Técnico do Centro de Educação e Desenvolvimento de Santa Catarina, cargo de direção intermédia de 3.º grau, com efeitos a 1 de novembro de 2026.
 
 2 - Nos termos do n.º 3 do artigo 31.º do EPD, o designado fica autorizado a optar pela remuneração base da sua situação jurídico-funcional de origem.
 
@@ -113,22 +115,6 @@ Nos termos do disposto no n.º 1 do artigo 27.º do Estatuto do Pessoal Dirigent
 
 ## ANEXO — Nota curricular
 
-João Paulo Abreu de Magalhães
-
-É licenciado em Serviço Social pela Universidade Católica Portuguesa desde 2007 e possui pós-graduação em Intervenção Sócio-Jurídica com Crianças e Jovens em Risco, pela Faculdade de Ciências Sociais e Humanas da Universidade Lusófona, frequentada em 2008 e 2009.
-
-Desde 2011, exerce funções no Centro Educativo da Bela Vista, da Direção-Geral de Reinserção e Serviços Prisionais, como técnico gestor de caso e de programas, integrado na carreira de técnico superior desde 2008.
-
-Entre 2008 e 2011 exerceu funções de técnico superior na Direção de Serviços Financeiros da Direção-Geral de Reinserção Social, sendo responsável pela preparação dos orçamentos de funcionamento e pela gestão financeira dos serviços desconcentrados e de projetos cofinanciados.
-
-Entre 2002 e 2008 exerceu funções de assistente administrativo principal na Direção de Serviços Financeiros do Instituto de Reinserção Social.
-
-Entre 1992 e 2002 exerceu funções administrativas no Hospital de São Francisco Xavier, nas áreas da urgência geral e admissão de utentes. A partir de janeiro de 2001 desempenhou funções de coordenador administrativo no Gabinete de Apoio à Urgência, com responsabilidades no controlo de escalas e na elaboração de procedimentos e modelos de suporte à pré-faturação.
-
-Entre 1985 e 1992 foi monitor de jovens na Associação Unidos de Cabo Verde, no âmbito de um projeto dos Programas de Luta Contra a Pobreza, desenvolvendo atividades de apoio à aprendizagem, acompanhamento de crianças, colónias de férias e alfabetização de adultos.
-
-Frequentou ações de formação em gestão de caso, avaliação do risco de reincidência criminal, intervenção com famílias vulneráveis e crianças e jovens, gestão de equipas e de projetos, procedimentos disciplinares, auditoria interna da qualidade, gestão de tesouraria, regime jurídico da função pública e intervenção na crise, entre outras áreas.
-
-Participou em grupos de trabalho relativos a projetos cofinanciados pela Comissão Europeia, à monitorização do esforço de trabalho, à elaboração de regulamentos e manuais de gestão, à promoção de competências parentais e ao voluntariado nos centros educativos.
+[…]
 
 320063671

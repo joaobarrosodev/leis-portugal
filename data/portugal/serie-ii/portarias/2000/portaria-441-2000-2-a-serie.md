@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,15 +102,15 @@ Quadro de oficiais TMMEL:
 
 Major:
 
-CAP TMMEL Q 036499-B, José da Costa Gonçalves - DE.
+CAP TMMEL Q [número], [nome] - DE.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TMMEL 002983-B, Armando Rosa do Rego Bayam, verificada em 11 de Outubro de 1999.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TMMEL [número], [nome], verificada em 11 de Outubro de 1999.
 
 Conta a antiguidade e os efeitos administrativos desde 11 de Outubro de 1999.
 
-CAP TMMEL Q 045145-C Gustavo José Mendes da Silva - DE.
+CAP TMMEL Q [número] [nome] - DE.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ TMMEL 008335-G, José Maria Lopes Cardoso Rebeca, verificada em 31 de Outubro de 1999.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ TMMEL [número], [nome], verificada em 31 de Outubro de 1999.
 
 Conta a antiguidade e os efeitos administrativos desde 31 de Outubro de 1999.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -207,19 +209,19 @@ g) Cinco exemplares do plano de gestão para discutir na prova prática.
 
 24 - Composição e identificação do júri - O júri do presente procedimento de recrutamento tem a composição seguinte:
 
-Presidente - Prof.ª Doutora Luísa Maria Correia Lopes Lobato, Assistente Graduada Sénior de Nefrologia do Centro Hospitalar Universitário do Porto, EPE.
+Presidente - Prof.ª [nome], Assistente Graduada Sénior de Nefrologia do Centro Hospitalar Universitário do Porto, EPE.
 
 Vogais Efetivos:
 
-Dr. Gil Duarte Freitas Gomes Silva, Assistente Graduado Sénior de Nefrologia do Hospital Dr. Nélio Mendonça - Funchal.
+Dr. [nome], Assistente Graduado Sénior de Nefrologia do Hospital Dr. Nélio Mendonça - Funchal.
 
-Dr. Fernando Coelho das Neves, Assistente Graduado Sénior de Nefrologia do Hospital Centro Hospitalar Universitário Lisboa Norte EPE.
+Dr. [nome], Assistente Graduado Sénior de Nefrologia do Hospital Centro Hospitalar Universitário Lisboa Norte EPE.
 
 Vogais Suplentes:
 
-Dr. Ernesto Fernando Rocha, Assistente Graduado Sénior de Nefrologia da Unidade Local de Saúde de Castelo Branco, EPE.
+Dr. [nome], Assistente Graduado Sénior de Nefrologia da Unidade Local de Saúde de Castelo Branco, EPE.
 
-Dr. Idalécio Silva Bernardo, Assistente Graduado Sénior de Nefrologia do Centro Hospitalar Universitário do Algarve, EPE.
+Dr. [nome], Assistente Graduado Sénior de Nefrologia do Centro Hospitalar Universitário do Algarve, EPE.
 
 25 - O primeiro vogal efetivo substitui o presidente nas suas faltas e impedimentos.
 

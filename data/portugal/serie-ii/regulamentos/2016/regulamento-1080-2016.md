@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1849,7 +1851,7 @@ Em cada reunião são tratados cerca de 22 assuntos;
 
 Existem 2 vereadores a receber senhas de presença (61,06(euro)), tendo-se calculado o custo por minuto dividindo o valor da senha de presença pelos 120 minutos da reunião;
 
-Tem 1 funcionário afeto à reunião de Câmara, nomeadamente, Ana Maria Alves Martins - Técnico de Informática - Divisão Administrativa e Financeira (Expediente Geral e Arquivo), que secretaria a reunião.
+Tem 1 funcionário afeto à reunião de Câmara, nomeadamente, [nome] - Técnico de Informática - Divisão Administrativa e Financeira (Expediente Geral e Arquivo), que secretaria a reunião.
 
 Para além disso, ainda intervém:
 

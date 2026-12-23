@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TMMEL:
 
 Major:
 
-CAP TMMEL Q (040419-F) Carlos Alberto Ferreira Alves, BALUM.
+CAP TMMEL Q ([número]) [nome], BALUM.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TMMEL (008863-D) Artur de Jesus Freire, verificada em 15 de Março de 2004.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TMMEL ([número]) [nome], verificada em 15 de Março de 2004.
 
 Conta a antiguidade e os efeitos administrativos desde 15 de Março de 2004.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1106/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 10 de Abril de 2001, foi autorizado o regime de trabalho acrescido, quarenta e duas horas semanais, a partir de 1 de Maio de 2001, aos seguintes enfermeiros:
 
-Elisabete Alves das Dores, Maria de Fátima Teixeira Ribeiro Costa, Aurora Fátima Jesus Sousa Covelo Abreu, Maria Fátima Coelho Seixas Magalhães, António Acácio Vieira Ribeiro, Maria Idalina Escaleira Varandas, Carlos António Teixeira dos Santos, Luís Sousa Ribeiro, Maria Elisabete Martins Teixeira, Maria Teixeira Dias Amorim, Maria Elisabete Teixeira Cerqueira Mota, Ana Emília Teixeira Mendes, Manuela Maria Silva Pinto, Maria Teresa Dias Ferreira, Isabel Costa, Maria Eugénia Moreira Fernandes, Maria Fátima Teixeira Sousa, Miguel Ângelo Cunha Ferreira Lima, Maria Lurdes Pinheiro Seixas, Fernando Paulo Magalhães Pinto, Marco António Ribeiro Marques Vieira, Hermínio Augusto Borges e Ana Paula Bento Pinto Rocha Almeida.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome].
 
 14 de Maio de 2001. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

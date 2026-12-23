@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1154788976:por
 title: Despacho (extrato) n.º 9937/2026
 short_title: null
-summary: Nomeação na categoria de agente principal ― agente M/154332, Carlos Filipe Teixeira Silva.
+summary: Nomeação na categoria de agente principal ― agente M/[número], [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 9937/2026
 
-Em cumprimento do Despacho n.º 204/MAI/XXV/2026, de Sua Excelência o Ministro da Administração Interna, é nomeado, na sequência do Concurso n.º 08/2023, na categoria de Agente Principal, o Agente M/142359 M/154332 Carlos Filipe Teixeira Silva, do CM Porto, ocupando o seu lugar n.º 1, na lista de classificação final, com a antiguidade reportada a 07-11-2023 e efeitos remuneratórios a 29-11-2023.
+Em cumprimento do Despacho n.º 204/MAI/XXV/2026, de Sua Excelência o Ministro da Administração Interna, é nomeado, na sequência do Concurso n.º 08/2023, na categoria de Agente Principal, o Agente M/[número] M/[número] [nome], do CM Porto, ocupando o seu lugar n.º 1, na lista de classificação final, com a antiguidade reportada a 07-11-2023 e efeitos remuneratórios a 29-11-2023.
 
 03-08-2026. - O Diretor do DRH, Luís Filipe Jorge de Almeida Guerra, superintendente.
 

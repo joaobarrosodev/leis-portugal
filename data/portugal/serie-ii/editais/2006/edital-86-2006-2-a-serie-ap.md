@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,7 +168,7 @@ Torna público ainda que o presente Regulamento entrará em vigor 15 dias após 
 
 Para constar se publica o presente e outros de igual teor que vão ser afixados nos lugares públicos do costume.
 
-E eu, Susana Vinhas Rodrigues, chefe de divisão de Gestão Administrativa da DAF, o subscrevi.
+E eu, [nome], chefe de divisão de Gestão Administrativa da DAF, o subscrevi.
 
 17 de Janeiro de 2006. - A Presidente da Câmara, Maria Amélia Antunes.
 
@@ -1884,7 +1886,7 @@ b) Por cada folha ... 2,59
 
 12.3 - Plantas de condicionantes, por colecção completa ... 14,48
 
-13 - Extractos da planta da RAN, REN e PDM (por cada) ... 2,5
+13 - Extractos da planta da RAN, [nome] (por cada) ... 2,5
 
 14 - Fornecimento de cartografia digital mais 15% (custos administrativos):
 

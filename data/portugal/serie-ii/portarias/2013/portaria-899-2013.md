@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2967263:por
 title: Portaria n.º 899/2013
 short_title: null
-summary: Concede a medalha de coragem, abnegação e humanidade, grau ouro, ao cabo CM Abel José Júlio
+summary: Concede a medalha de coragem, abnegação e humanidade, grau ouro, ao cabo CM [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ O Almirante Autoridade Marítima Nacional, nos termos definidos na [Portaria n.�
 
 ###### Artigo único
 
-É concedida a medalha de coragem, abnegação e humanidade, grau ouro, ao 241381 Cabo CM Abel José Júlio, pelo importante serviço prestado na salvação de náufragos no dia 10 de abril de 2013.
+É concedida a medalha de coragem, abnegação e humanidade, grau ouro, ao [número] Cabo CM [nome], pelo importante serviço prestado na salvação de náufragos no dia 10 de abril de 2013.
 
 29-11-2013. - O Almirante Autoridade Marítima Nacional, José Carlos Torrado Saldanha Lopes, almirante.
 

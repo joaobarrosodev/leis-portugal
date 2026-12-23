@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 1912/2001 - AP. - Por deliberação do conselho de administra
 
 De 1 de Outubro de 2001 a 31 de Março de 2002:
 
-Helena Maria Alves Pinheiro Garcia Fernandes Ortiga Carneiro - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Margarida Maria Nunes Soares da Costa - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria Bernardina Costa Silva Campos Almeida - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria da Conceição da Nova Ramos - enfermeira graduada.
+[nome] - enfermeira graduada.
 
 10 de Outubro de 2001. - O Director, Jorge Manuel Simões Guerra e Paz.

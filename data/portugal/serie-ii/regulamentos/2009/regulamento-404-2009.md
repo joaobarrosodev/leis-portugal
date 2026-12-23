@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Regulamento dos Fundos de Compensação do NDT - A da UP12 do Plano Director Mun
 
 O artigo 125.º n.º 1 do regime jurídico dos instrumentos de gestão territorial aprovado pelo [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na versão republicada pelo [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), de 20 de Fevereiro, prevê a possibilidade de constituição de fundos de compensação destinados, designadamente, à liquidação das compensações devidas em virtude da execução de plano urbanístico.
 
-Por sua vez, o regulamento do Plano de Urbanização da UP12 prevê a criação de um fundo de compensação para cada unidade de execução (que no caso corresponde a cada uma das subunidades de planeamento e gestão definidas pelo PU e delimitadas na respectiva planta de zonamento), administrado pela Câmara Municipal de Lagoa conjuntamente com os particulares interessados.
+Por sua vez, o regulamento do Plano de Urbanização [morada] prevê a criação de um fundo de compensação para cada unidade de execução (que no caso corresponde a cada uma das subunidades de planeamento e gestão definidas pelo PU e delimitadas na respectiva planta de zonamento), administrado pela Câmara Municipal de Lagoa conjuntamente com os particulares interessados.
 
 Aos fundos de compensação serão consignadas as prestações devidas pelos proprietários de terrenos localizados em qualquer das subunidades operativas de planeamento e gestão das NDT (ou unidades de execução), especialmente os que, de acordo com os critérios de perequação previstos no artigo 49.º do Regulamento do Plano, se encontrem favorecidos na distribuição, em concreto, de direitos de edificação em função do desenho urbano, ou por não procederem a cedências ou cederem terrenos para o município em área inferior à média estabelecida no Plano.
 

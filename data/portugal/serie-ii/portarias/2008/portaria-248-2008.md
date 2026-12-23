@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:993297:por
 title: Portaria n.º 248/2008
 short_title: null
-summary: Nomeação do cabo-adjunto Luciano Fernandes Amaral
+summary: Nomeação do cabo-adjunto [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Considerando a necessidade de reforço em recursos humanos, para a estrutura da 
 
 Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional:
 
-1.º Nomear o Cabo-adjunto MMT RC (128459-C) Luciano Fernandes do Amaral.
+1.º Nomear o Cabo-adjunto MMT RC ([número]) [nome].
 
 2.º A comissão de serviço do militar mencionado no n.º 1 inicia-se em 1 de Setembro de 2007 e terminará em 7 de Janeiro de 2008.
 

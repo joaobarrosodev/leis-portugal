@@ -4,7 +4,7 @@ id: pt:dre:2189311:por
 title: Deliberação n.º 1137/2008
 short_title: null
 summary: Passagem ao regime de tempo parcial de vinte e quatro horas semanais do assistente eventual de ginecologia/obstetrícia
-  José Manuel Lourenço Reis
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Por deliberação do Conselho de Administração da Maternidade Dr. Alfredo da Costa de 01-04-2008, proferido por competência própria:
 
-Autorizada a José Manuel Lourenço Reis - Médico com o grau de Assistente de Ginecologia/Obstetrícia, a passagem ao regime de tempo parcial de 24 horas semanais, com produção de efeitos a partir de 08 de Abril de 2008, nos termos do número 1 do artigo 11.º. do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237) de 18 de Agosto.
+Autorizada a [nome] - Médico com o grau de Assistente de Ginecologia/Obstetrícia, a passagem ao regime de tempo parcial de 24 horas semanais, com produção de efeitos a partir de 08 de Abril de 2008, nos termos do número 1 do artigo 11.º. do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237) de 18 de Agosto.
 
 10 de Abril de 2008. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

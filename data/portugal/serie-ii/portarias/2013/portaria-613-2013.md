@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,11 +99,11 @@ validation:
 
 # Portaria n.º 613/2013
 
-O Mercado do Bolhão, um dos espaços coletivos mais emblemáticos da cidade do Porto, teve a sua primeira edificação em meados do século XIX, na praça então lançada sobre o extenso lameiro onde brotava a Fonte do Bolhão, em obras que decorriam a par do rasgamento da Rua Sá da Bandeira. Este primeiro mercado, muito precário, foi substituído pelo atual edifício, com projeto do arquiteto António Correia da Silva, datado de 1914, durante a primeira vereação republicana do Porto, à qual a cidade ficou a dever alguns dos seus mais arrojados projetos de urbanização.
+O Mercado do Bolhão, um dos espaços coletivos mais emblemáticos da cidade do Porto, teve a sua primeira edificação em meados do século XIX, na praça então lançada sobre o extenso lameiro onde brotava a Fonte do Bolhão, em obras que decorriam a par do rasgamento da Rua Sá da Bandeira. Este primeiro mercado, muito precário, foi substituído pelo atual edifício, com projeto do arquiteto [nome], datado de 1914, durante a primeira vereação republicana do Porto, à qual a cidade ficou a dever alguns dos seus mais arrojados projetos de urbanização.
 
-Ocupando um quarteirão alongado do centro da baixa portuense, o atual Mercado do Bolhão funciona como elemento estruturador da malha urbana, relacionando o espaço interior com as lojas voltadas para as ruas envolventes. O projeto, bem sucedido na intenção de revestir a praça do mercado já existente numa estrutura dignificante para a cidade, segue a lição francesa de Julien Gaudet, teórico maior da prestigiada arquitetura Beaux Arts, embora Correia da Silva tenha sabido conjugar nele as linhas arquitetónicas e a gramática decorativa de inspiração neoclássica tardia com uma tendência racional e modernista, expressa na conjugação dos novos materiais, como o betão armado, o vidro e as estruturas metálicas, com as coberturas em madeira e as tradicionais cantarias de granito.
+Ocupando um quarteirão alongado do centro da baixa portuense, o atual Mercado do Bolhão funciona como elemento estruturador da malha urbana, relacionando o espaço interior com as lojas voltadas para as ruas envolventes. O projeto, bem sucedido na intenção de revestir a praça do mercado já existente numa estrutura dignificante para a cidade, segue a lição francesa de [nome], teórico maior da prestigiada arquitetura Beaux Arts, embora [nome] tenha sabido conjugar nele as linhas arquitetónicas e a gramática decorativa de inspiração neoclássica tardia com uma tendência racional e modernista, expressa na conjugação dos novos materiais, como o betão armado, o vidro e as estruturas metálicas, com as coberturas em madeira e as tradicionais cantarias de granito.
 
-A monumentalidade do edifício é acentuada pelos torreões cilíndricos dispostos nas esquinas, contrastando com a horizontalidade das fachadas, a principal rematada por um frontão brasonado ladeado por alegorias do Comércio e da Agricultura atribuídas a Bento Cândido da Silva. O interior desenvolve-se em pavimento e galerias superiores articuladas por escadarias em torno do amplo espaço central, subdividido em dois pátios ocupados por bancadas com cobertura de ardósia através de uma galeria coberta, construída já nos anos quarenta, e que faz a ligação entre as ruas Alexandre Braga e Sá da Bandeira (entradas nascente e poente do mercado).
+A monumentalidade do edifício é acentuada pelos torreões cilíndricos dispostos nas esquinas, contrastando com a horizontalidade das fachadas, a principal rematada por um frontão brasonado ladeado por alegorias do Comércio e da Agricultura atribuídas a [nome]. O interior desenvolve-se em pavimento e galerias superiores articuladas por escadarias em torno do amplo espaço central, subdividido em dois pátios ocupados por bancadas com cobertura de ardósia através de uma galeria coberta, construída já nos anos quarenta, e que faz a ligação entre as ruas [nome] (entradas nascente e poente do mercado).
 
 Para além do valor arquitetónico do edifício, bom exemplo da aplicação nacional do estilo eclético Beaux Arts, e que se conserva inalterado, o Mercado do Bolhão constitui um testemunho sociológico das tradicionais formas de comércio (as feiras) e da sua possível conjugação com o comércio moderno, integrando-se num dos quarteirões urbanos mais dinâmicos do Porto, e constituindo importante fator identitário da cidade.
 

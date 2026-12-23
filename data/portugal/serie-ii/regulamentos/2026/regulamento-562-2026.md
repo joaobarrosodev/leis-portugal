@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -214,9 +216,9 @@ Pela Junta de Freguesia:
 
 O Presidente: João Luis Parente da Silva
 
-O Secretário: José Fernandes Martins Machado
+O Secretário: [nome]
 
-A Tesoureira: Ana Paula Fernandes Rodrigues
+A Tesoureira: [nome]
 
 Aprovação pela Assembleia de Freguesia
 
@@ -224,11 +226,11 @@ O Regulamento que antecede, foi aprovado por maioria na sua sessão Ordinária, 
 
 Pela Mesa da Assembleia de Freguesia:
 
-O Presidente: - Fernando Manuel Afonso de Oliveira
+O Presidente: - [nome]
 
-O 1.º Secretário: Elisabete Cristina Torre Martins
+O 1.º Secretário: [nome]
 
-O 2.º Secretário: Daniela Marques Araújo
+O 2.º Secretário: [nome]
 
 5 de maio de 2026. - O Presidente da Junta de Cardielos, João Luis Parente da Silva.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:73864787:por
 title: Portaria n.º 67/2016
 short_title: null
-summary: Alteração da nomeação do COR José Rui de Sousa Pacheco
+summary: Alteração da nomeação do COR [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,13 +114,13 @@ validation:
 
 # Portaria n.º 67/2016
 
-Através da [Portaria n.º 844/2013](https://diariodarepublica.pt/dr/detalhe/portaria/844-2013-2585693), de 1 de novembro, publicada no Diário da República, 2.ª série, n.º 234, de 3 de dezembro de 2013, foi nomeado o Coronel PILAV (070880-B) José Rui de Sousa Pacheco para o cargo «Adido de Defesa» junto da Embaixada de Portugal em Maputo, República de Moçambique, acumulando com idênticas funções em Pretória, República da África do Sul, com a duração normal da missão de serviço de três anos.
+Através da [Portaria n.º 844/2013](https://diariodarepublica.pt/dr/detalhe/portaria/844-2013-2585693), de 1 de novembro, publicada no Diário da República, 2.ª série, n.º 234, de 3 de dezembro de 2013, foi nomeado o Coronel PILAV ([número]) [nome] para o cargo «Adido de Defesa» junto da Embaixada de Portugal em Maputo, República de Moçambique, acumulando com idênticas funções em Pretória, República da África do Sul, com a duração normal da missão de serviço de três anos.
 
 Com a entrada em vigor da [Portaria n.º 780/2015](https://diariodarepublica.pt/dr/detalhe/portaria/780-2015-70510001), de 28 de setembro, publicada no Diário da República, 2.ª série, n.º 200, de 13 de outubro de 2015, o Adido de Defesa junto da Embaixada de Portugal em Maputo manteve a acumulação de funções em Pretória e passou ainda a acumular as funções de Adido de Defesa não residente em Adis Abeba, República Democrática Federal da Etiópia. Como tal, impõe-se a alteração da nomeação efetuada através da referida [Portaria n.º 639/2015](https://diariodarepublica.pt/dr/detalhe/portaria/639-2015-70042536), de forma a prever esta nova acumulação de funções.
 
 Assim, manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, ao abrigo do disposto nos artigos 1.º, 2.º, 3.º, 8.º e 9.º do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, e pela [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de dezembro, e atendendo ainda ao disposto na [Portaria n.º 780/2015](https://diariodarepublica.pt/dr/detalhe/portaria/780-2015-70510001), de 28 de setembro, o seguinte:
 
-1 - Alterar a nomeação do Coronel PILAV (070880-B) José Rui de Sousa Pacheco, efetuada através da [Portaria n.º 844/2013](https://diariodarepublica.pt/dr/detalhe/portaria/844-2013-2585693), de 1 de novembro, publicada no Diário da República, 2.ª série, n.º 234, de 3 de dezembro de 2013, mantendo a acumulação de funções em Pretória, República da África do Sul, e passando a acumular as funções de Adido de Defesa em Adis Abeba, República Democrática Federal da Etiópia.
+1 - Alterar a nomeação do Coronel PILAV ([número]) [nome], efetuada através da [Portaria n.º 844/2013](https://diariodarepublica.pt/dr/detalhe/portaria/844-2013-2585693), de 1 de novembro, publicada no Diário da República, 2.ª série, n.º 234, de 3 de dezembro de 2013, mantendo a acumulação de funções em Pretória, República da África do Sul, e passando a acumular as funções de Adido de Defesa em Adis Abeba, República Democrática Federal da Etiópia.
 
 2 - A alteração prevista na presente portaria tem efeitos a partir de 1 de fevereiro de 2016, mantendo-se o termo da missão de serviço do nomeado a 30 de setembro de 2016.
 

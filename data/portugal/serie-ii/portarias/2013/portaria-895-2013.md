@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2967259:por
 title: Portaria n.º 895/2013
 short_title: null
-summary: Concede a medalha de filantropia e dedicação, grau prata, ao capitão-tenente SEU Nuno Galhardo Leitão
+summary: Concede a medalha de filantropia e dedicação, grau prata, ao capitão-tenente SEU [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ O Almirante Autoridade Marítima Nacional, nos termos definidos na [Portaria n.�
 
 ###### Artigo único
 
-É concedida a medalha de filantropia e dedicação, grau prata, ao 76288 Capitão-tenente SEU Nuno Galhardo Leitão, pelos muito importantes serviços prestados ao Instituto de Socorros a Náufragos.
+É concedida a medalha de filantropia e dedicação, grau prata, ao [número] Capitão-tenente SEU [nome], pelos muito importantes serviços prestados ao Instituto de Socorros a Náufragos.
 
 29 de novembro de 2013. - O Almirante Autoridade Marítima Nacional, José Carlos Torrado Saldanha Lopes, almirante.
 

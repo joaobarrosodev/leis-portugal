@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ Ponto n.º 7 - Alteração ao PDM
 
 O documento respectivo foi previamente endereçado aos eleitos, pelo que foi concedida a palavra ao Sr. Presidente da Câmara Municipal para a apresentação formal.
 
-Tomando a palavra, Sérgio Carrinho, socorrendo-se do mapa respectivo, fez a explicação que julgou basilar e útil, considerando os terrenos sitos na Chamusca e o terreno sito na Carregueira.
+Tomando a palavra, [nome], socorrendo-se do mapa respectivo, fez a explicação que julgou basilar e útil, considerando os terrenos sitos na Chamusca e o terreno sito na Carregueira.
 
 Assim a proposta à DGOT era, no caso chamusquense, para loteamentos, pretensões que já foram expressas pelos privados em 1979. No caso da Carregueira, substituia-se terreno de equipamento por terreno para urbanização.
 

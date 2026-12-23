@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2348/2010
 
-Por ter havido inexactidões no despacho n.º 12 144/2010, publicado no Diário da República, 2.ª série, n.º 145, de 28 de Julho de 2010, a p. 40 396, referente à celebração de contratos de trabalho em funções públicas por tempo indeterminado, rectifica-se que onde se lê «Maria de Lurdes Amaral Marques da Mota» deve ler-se «Maria de Lurdes Amaral Marques de Lemos Mota».
+Por ter havido inexactidões no despacho n.º 12 144/2010, publicado no Diário da República, 2.ª série, n.º 145, de 28 de Julho de 2010, a p. 40 396, referente à celebração de contratos de trabalho em funções públicas por tempo indeterminado, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 9 de Novembro de 2010. - A Directora de Serviços, Isabel Cordeiro Ferreira.
 

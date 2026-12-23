@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ O [Decreto n.º 129/77](https://diariodarepublica.pt/dr/detalhe/decreto/129-1977
 
 Embora não seja conhecida com exatidão a data da instituição da Misericórdia de Abrantes, sabe-se que a Irmandade foi inicialmente instalada, nos primeiros anos do século xvi, numa casa que fazia parte do conjunto do Hospital do Salvador, fundado em finais do século xv na zona do celeiro real da cidade, do qual resta ainda um dos mais completos conjuntos de talhas quatrocentistas existentes no país. O hospital foi anexado à Misericórdia em 1532, quando já decorria a construção da igreja, concluída em 1548, cronologia bem patente nas suas características estruturais maneiristas.
 
-O templo, com fachada vazada por magnífico portal de volta perfeita de linguagem quinhentista, onde pontua um dos mais antigos baixos-relevos conhecidos representando a Senhora da Misericórdia, sofreu uma atualização estética barroca da qual resultou o retábulo em talha dourada, de estilo nacional. Apesar desta campanha decorativa, ainda se conservam nas suas paredes as notáveis tábuas que formavam o antigo retábulo quinhentista, atribuído ao denominado Mestre de Abrantes, bem como o púlpito, de meados do século xvi, e os altares laterais com telas seiscentistas do pintor abrantino Manuel Henriques. Merece ainda destaque a Tribuna dos Mesários, acessível a partir da Sala do Definitório.
+O templo, com fachada vazada por magnífico portal de volta perfeita de linguagem quinhentista, onde pontua um dos mais antigos baixos-relevos conhecidos representando a Senhora da Misericórdia, sofreu uma atualização estética barroca da qual resultou o retábulo em talha dourada, de estilo nacional. Apesar desta campanha decorativa, ainda se conservam nas suas paredes as notáveis tábuas que formavam o antigo retábulo quinhentista, atribuído ao denominado Mestre de Abrantes, bem como o púlpito, de meados do século xvi, e os altares laterais com telas seiscentistas do pintor abrantino [nome]. Merece ainda destaque a Tribuna dos Mesários, acessível a partir da Sala do Definitório.
 
 O conjunto do Cartório e sala do Definitório, formando a Casa do Despacho, volta a sua frontaria para um claustro no qual se destaca a cisterna, que poderá remontar a finais do século xvi. Em torno deste pátio organizam-se igualmente os edifícios do antigo hospital, incluindo o núcleo de fundação quatrocentista e os acrescentos posteriores. O Definitório, antecedido pela sala do Cartório, compõe seguramente um dos espaços mais singulares do conjunto, integrando a mesa e os bancos setecentistas, de formato circular, onde se reuniam os definidores, bem como o revestimento azulejar do século xviii, ainda integrável na denominada Grande Produção Joanina.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1232824:por
 title: Aviso (extracto) n.º 7781/2009
 short_title: null
-summary: Celebrado contrato administrativo de provimento com o licenciado José Manuel Pueyo Rodrigues Carvalho
+summary: Celebrado contrato administrativo de provimento com o licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho de 30.01.2009 do Sr. Reitor da Universidade Nova de Lisboa:
 
-Licenciado José Manuel Pueyo Rodrigues Carvalho - celebrado contrato administrativo de provimento, por conveniência urgente de serviço como Assistente convidado, com efeitos a partir de 01.02.2009, por um ano, com direito ao vencimento mensal correspondente a 60 % do escalão 3, índice 155, a que se refere o anexo 1 ao Dec-Lei n.º 408/89 de 18/11, alterado pelo Dec-Lei n.º 373/99, de 18.09.
+Licenciado [nome] - celebrado contrato administrativo de provimento, por conveniência urgente de serviço como Assistente convidado, com efeitos a partir de 01.02.2009, por um ano, com direito ao vencimento mensal correspondente a 60 % do escalão 3, índice 155, a que se refere o anexo 1 ao Dec-Lei n.º 408/89 de 18/11, alterado pelo Dec-Lei n.º 373/99, de 18.09.
 
 (Isento de fiscalização prévia do T.C.)
 

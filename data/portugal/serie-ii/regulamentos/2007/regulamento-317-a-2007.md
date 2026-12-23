@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,9 +142,9 @@ Artigo1.º
 
 1 - O presente Regulamento aplica-se à área de intervenção do Plano de Pormenor da Central Fotovoltaica, adiante designado por Plano ou PPCF, destina-se a disciplinar o uso, a ocupação e a transformação do solo para a sua área de intervenção, nos termos do disposto no [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na redacção que lhe foi introduzida pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, e demais legislação aplicável.
 
-2 - O PPCF adopta a modalidade simplificada de Projecto de Intervenção em Espaço Rural, localizado no prédio rústico n.º 1, secção I - Tapada Dr. Garcia -, freguesia da Amareleja, abrange uma área com cerca de 114 ha, delimitada na planta de implantação e restantes peças gráficas do Plano. Esta é confrontada:
+2 - O PPCF adopta a modalidade simplificada de Projecto de Intervenção em Espaço Rural, localizado no prédio rústico n.º 1, secção I - Tapada Dr. [nome] -, freguesia da Amareleja, abrange uma área com cerca de 114 ha, delimitada na planta de implantação e restantes peças gráficas do Plano. Esta é confrontada:
 
-A sul, com a herdade de Garrochais, aeródromo CIFKA Duarte e parte do barranco do Escaravelho;
+A sul, com a herdade de Garrochais, aeródromo CIFKA [nome] e parte do barranco do Escaravelho;
 
 A norte, com parte do perímetro florestal da Amareleja;
 
@@ -224,7 +226,7 @@ v) Fases, na escala de 1/5000, identificada pelo número II-21.
 
 ###### Artigo 4.º — Servidões e restrições de utilidade pública
 
-Das servidões administrativas e outras restrições de utilidade pública ao uso do solo presentes na área de intervenção, devem ser respeitadas as restrições ao uso das áreas de domínio hídrico, de acordo com a legislação aplicável. Assim, como o próprio barranco do Escaravelho que integra a Reserva Ecológica de Moura e ainda o sítio da Rede Natura 2000 e ZPE Moura/Mourão/Barrancos e a Reserva Ecológica Nacional - sistema de cabeceiras de linhas de água.
+Das servidões administrativas e outras restrições de utilidade pública ao uso do solo presentes na área de intervenção, devem ser respeitadas as restrições ao uso das áreas de domínio hídrico, de acordo com a legislação aplicável. Assim, como o próprio barranco do Escaravelho que integra a Reserva Ecológica [nome] e ainda o sítio da Rede Natura 2000 e ZPE [nome]/Mourão/Barrancos e a Reserva Ecológica Nacional - sistema de cabeceiras de linhas de água.
 
 ### CAPÍTULO II — Disposições gerais relativas ao uso do solo
 
@@ -352,7 +354,7 @@ c) Na eventualidade de suspensão da obra devido a trabalhos arqueológicos ser�
 
 2 - No que respeita à planta de ordenamento, a área do Plano de Pormenor passa a ficar afecta à Central Fotovoltaica.
 
-3 - No que respeita à planta de condicionantes, permanecem o barranco do Escaravelho, integrado na Reserva Ecológica de Moura, domínio hídrico, Rede Natura 2000 e ZPE Moura/Mourão/Barrancos e Reserva Ecológica Nacional - sistema de cabeceiras de linhas de água.
+3 - No que respeita à planta de condicionantes, permanecem o barranco do Escaravelho, integrado na Reserva Ecológica [nome], domínio hídrico, Rede Natura 2000 e ZPE [nome]/Mourão/Barrancos e Reserva Ecológica Nacional - sistema de cabeceiras de linhas de água.
 
 ###### Artigo 16.º — Vigência
 

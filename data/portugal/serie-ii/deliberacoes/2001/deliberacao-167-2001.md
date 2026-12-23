@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 167/2001. - Por deliberação do conselho de administração da Região de Saúde de Lisboa e Vale do Tejo de 19 de Dezembro de 2000 e pareceres favoráveis dos conselhos de administração do Hospital Rainha Santa Isabel - Torres Novas e do Hospital de São Francisco Xavier:
 
-Carlos António Pinto Alves Silva, auxiliar de acção médica do Hospital de São Francisco Xavier - transferido para o quadro do Hospital Rainha Santa Isabel - Torres Novas. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de acção médica do Hospital de São Francisco Xavier - transferido para o quadro do Hospital Rainha Santa Isabel - Torres Novas. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 19 de Janeiro de 2001. - O Presidente do Conselho de Administração, José Manuel Bento Sampaio.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ O Combined Joint Special Operations Task Force, designado por Task Force Takuba 
 
 Na Cimeira de Pau, em França, realizada em 13 de janeiro de 2020, os Chefes de Estado presentes reafirmaram o envolvimento político e o apoio dos países do G5 Sahel, tendo aprovado o projeto de implementação da Força-Tarefa para o Sahel.
 
-As atividades da referida missão são conduzidas em estreita coordenação com outras forças envolvidas no apoio às FAMa, nomeadamente com os parceiros do G5 Sahel, a missão da Organização das Nações Unidas (MINUSMA) e as missões da União Europeia (EUTM Mali, EUCAP Mali e EUCAP Níger).
+As atividades da referida missão são conduzidas em estreita coordenação com outras forças envolvidas no apoio às FAMa, nomeadamente com os parceiros do G5 Sahel, a missão da Organização das Nações Unidas (MINUSMA) e as missões da União Europeia (EUTM Mali, [nome]).
 
 Portugal assumiu o compromisso em participar no Quartel-General do Combined Joint Special Operations Task Force para a fase de planeamento e preparação da missão, e em participar na TF Takuba no combate à ameaça terrorista da região do Sahel. O estatuto dos militares das Forças Armadas envolvidos em missões humanitárias e de paz fora do território nacional, no quadro dos compromissos internacionais assumidos por Portugal, está definido no [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dre/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual.
 

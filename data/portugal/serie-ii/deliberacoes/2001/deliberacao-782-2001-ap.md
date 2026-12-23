@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 782/2001 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 8 de Março de 2001:
 
-Maria Margarida Tinoco Matos Beja, Maria da Conceição Saúde Saraiva de Carvalho, Maria Margarida Filipe Nunes Vicente, Álvaro Branco Calado, Maria da Conceição dos Santos Pesquita França e Carlos Miguel Carmona da Mota, assistentes da carreira técnica superior de saúde do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - promovidas, precedendo concurso, à categoria de assistentes principais, no ramo de psicologia clínica, da carreira técnica superior de saúde do mesmo quadro, com efeitos à data da publicação.
+[nome], [nome], [nome], [nome], [nome], assistentes da carreira técnica superior de saúde do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - promovidas, precedendo concurso, à categoria de assistentes principais, no ramo de psicologia clínica, da carreira técnica superior de saúde do mesmo quadro, com efeitos à data da publicação.
 
 15 de Março de 2001. - A Presidente da Direcção Regional, Maria da Luz Vaz Patto.

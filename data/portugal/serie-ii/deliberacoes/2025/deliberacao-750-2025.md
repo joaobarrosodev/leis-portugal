@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,12 +136,12 @@ i) Autorizar a saída de bens, equipamentos ou materiais, para utilização exte
 
 E onde se lê:
 
-«Leiria, 06 de março de 2025. O Conselho de Gestão. - O Presidente, Carlos Manuel da Silva Rabadão. - O Vice-Presidente, Pedro António Amado de Assunção. - A Administradora, Paula Marisa Lopes Gomes. - A Administradora dos Serviços de Ação Social, Cláudia Andreia Cunha Belém Toneca.»
+«Leiria, 06 de março de 2025. O Conselho de Gestão. - O Presidente, [nome]. - O Vice-Presidente, [nome]. - A Administradora, [nome]. - A Administradora dos Serviços de Ação Social, [nome].»
 
 deve ler-se:
 
 «06 de março de 2025. - O Conselho de Gestão. - O Presidente, Carlos Manuel da Silva Rabadão. - O Vice-Presidente, Pedro António Amado de Assunção. - O Vice-Presidente, José Manuel Couceiro Barosa Correia Frade. - A Administradora, Paula Marisa Lopes Gomes. - A Administradora dos Serviços de Ação Social, Cláudia Andreia Cunha Belém Toneca.»
 
-8 de maio de 2025. - O Conselho de Gestão: O Presidente, Carlos Manuel da Silva Rabadão. - O Vice-Presidente, Pedro António Amado de Assunção. - O Vice-Presidente, José Manuel Couceiro Barosa Correia Frade. - A Administradora, Paula Marisa Lopes Gomes. - A Administradora dos Serviços de Ação Social, Cláudia Andreia Cunha Belém Toneca.
+8 de maio de 2025. - O Conselho de Gestão: O Presidente, [nome]. - O Vice-Presidente, Pedro António Amado de Assunção. - O Vice-Presidente, José Manuel Couceiro Barosa Correia Frade. - A Administradora, Paula Marisa Lopes Gomes. - A Administradora dos Serviços de Ação Social, Cláudia Andreia Cunha Belém Toneca.
 
 319125067

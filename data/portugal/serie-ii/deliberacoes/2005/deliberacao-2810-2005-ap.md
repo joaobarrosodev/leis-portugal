@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2810/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 27 de Junho de 2005, com efeitos a 20 de Junho de 2005:
 
-Laurinda Maria da Silva Guimarães Lemos, chefe de serviço de anestesiologia - autorizada a transferência do quadro de pessoal do Hospital Senhora da Oliveira, S. A., Guimarães, para idêntico lugar do quadro de pessoal do Hospital de São José de Fafe, com efeitos a 20 de Junho de 2005, com exoneração das anteriores funções a partir dessa data.
+[nome], chefe de serviço de anestesiologia - autorizada a transferência do quadro de pessoal do Hospital Senhora da Oliveira, S. A., Guimarães, para idêntico lugar do quadro de pessoal do Hospital de São José de Fafe, com efeitos a 20 de Junho de 2005, com exoneração das anteriores funções a partir dessa data.
 
 8 de Julho de 2005. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -296,7 +298,7 @@ h) Atividades promovidas por grupos de Munícipes.
 
 ###### Artigo 10.º — Utilização livre
 
-1 - O CDMFP pode ser utilizado por todos os menores de idade, residentes na Fonte da Prata, em horários específicos a fixar pela Câmara Municipal.
+1 - O CDMFP pode ser utilizado por todos os menores de idade, residentes na [morada], em horários específicos a fixar pela Câmara Municipal.
 
 2 - Para efeitos do disposto no número anterior os pais ou tutores legais dos menores de idade devem proceder à sua inscrição ou renovação.
 

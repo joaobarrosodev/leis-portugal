@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Quadro de oficiais ENGAER:
 
 Tenente-coronel:
 
-MAJ ENGAER Q 071779-H, Daniel José das Dores Oliveira Santos - DMA.
+MAJ ENGAER Q [número], [nome] - DMA.
 
-MAJ ENGAER Q 070969-H, José António Dias Mota Belo - DMA.
+MAJ ENGAER Q [número], [nome] - DMA.
 
-Preenchem as vagas em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR ENGAER 021041-C, Jorge Manuel Patrício Narciso, e do TCOR ENGAER 023207-G, João António Casimiro de Oliveira Carvalho, verificadas respectivamente em 11 e 15 de Janeiro de 2001.
+Preenchem as vagas em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR ENGAER [número], [nome], e do TCOR ENGAER [número], [nome], verificadas respectivamente em 11 e 15 de Janeiro de 2001.
 
 Contam a antiguidade e os efeitos administrativos respectivamente desde 11 e 15 de Janeiro de 2001.
 

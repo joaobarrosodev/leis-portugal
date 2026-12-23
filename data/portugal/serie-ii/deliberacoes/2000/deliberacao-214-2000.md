@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ validation:
 
 Deliberação n.º 214/2000. - Delegação de poderes nos dirigentes dos serviços regionais. - 1 - No uso dos poderes que lhe são concedidos pelo artigo 11.º do [Decreto-Lei n.º 260/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1993-346485), de 23 de Julho, o conselho directivo delibera o seguinte:
 
-1 - Delegar na directora dos Serviços de Gestão Financeira, licenciada Maria Áurea Beato Rodrigues Serrano, a competência para:
+1 - Delegar na directora dos Serviços de Gestão Financeira, licenciada [nome], a competência para:
 
 1.1.1 - Visar documentos de receita e de despesa;
 
@@ -152,7 +154,7 @@ Deliberação n.º 214/2000. - Delegação de poderes nos dirigentes dos serviç
 
 1.2 - Subdelegar na mesma directora de serviços a competência delegada pelo conselho directivo do Instituto de Gestão Financeira da Segurança Social para visar as contas e orçamentos das IPSS.
 
-1.3 - Delegar no director dos Serviços de Administração, licenciado António Pimentel de Aguiar, a competência para:
+1.3 - Delegar no director dos Serviços de Administração, licenciado [nome], a competência para:
 
 1.3.1 - Autorizar a realização de despesas com empreitadas de obras públicas até ao montante do ajuste directo, nos termos do [Decreto-Lei n.º 59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março;
 
@@ -182,7 +184,7 @@ Deliberação n.º 214/2000. - Delegação de poderes nos dirigentes dos serviç
 
 1.3.14 - Autorizar a realização bem como o pagamento de ajudas de custo ou de horas extraordinárias a que houver lugar;
 
-1.4 - Delegar na directora dos Serviços de Gestão de Pessoal, licenciada Zélia Maria da Silva Brito, a competência para:
+1.4 - Delegar na directora dos Serviços de Gestão de Pessoal, licenciada [nome], a competência para:
 
 1.4.1 - Autorizar o pagamento dos vencimentos, dos complementos de pensões de aposentação e de sobrevivência, dos reembolsos de benefícios da ADSE, das despesas de acidentes em serviço e de outras remunerações;
 
@@ -244,7 +246,7 @@ Deliberação n.º 214/2000. - Delegação de poderes nos dirigentes dos serviç
 
 1.4.30 - Autorizar o pagamento de emolumentos fixados pelo Tribunal de Contas, nos termos do [Decreto-Lei n.º 65/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-1996-444688), de 31 de Maio.
 
-1.5 - Delegar no director dos Serviços Jurídicos e de Contra-Ordenações, licenciado Manuel Alves de Almeida, a competência para:
+1.5 - Delegar no director dos Serviços Jurídicos e de Contra-Ordenações, licenciado [nome], a competência para:
 
 1.5.1 - Constituir mandatários forenses, concedendo-lhes poderes forenses gerais e especiais, estes de qualquer natureza, para intervirem em representação do Centro Regional nas acções em que seja autor ou réu ou, por qualquer forma, interessado ou parte;
 
@@ -274,7 +276,7 @@ Deliberação n.º 214/2000. - Delegação de poderes nos dirigentes dos serviç
 
 1.5.14 - Passar certidões ao abrigo do alínea g) do n.º 1 do artigo 33.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
 
-1.6 - Delegar no director de Serviços de Contribuintes, licenciado António Manuel Jesus Rodrigues, a competência para:
+1.6 - Delegar no director de Serviços de Contribuintes, licenciado [nome], a competência para:
 
 1.6.1 - Emitir certidões de dívida ao Centro Regional para fundamentar a sua exigência judicial;
 
@@ -290,7 +292,7 @@ Deliberação n.º 214/2000. - Delegação de poderes nos dirigentes dos serviç
 
 1.6.7 - Autorizar o cancelamento de hipotecas legais sobre imóveis constituídas a favor do Centro Regional.
 
-1.7 - Delegar na directora dos Serviços de Acção Social, licenciada Otília Maria Tomás Soares de Queiroz, a competência para:
+1.7 - Delegar na directora dos Serviços de Acção Social, licenciada [nome], a competência para:
 
 1.7.1 - Autorizar o funcionamento provisório dos estabelecimentos de fins lucrativos;
 

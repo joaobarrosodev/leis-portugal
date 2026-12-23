@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 6/2002 (2.ª série)
 
-Declaração n.º 6/2002 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 02.05.02.00/02.01.P.P., em 17 de Dezembro de 2001, o Plano de Pormenor de Recuperação da Tapada das Figueiras, no município de Castelo Branco, ratificado pela [Resolução do Conselho de Ministros n.º 164-A/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/164-a-2001-449969), publicada no Diário da República, 1.ª série-B, n.º 279, de 3 de Dezembro de 2001.
+Declaração n.º 6/2002 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 02.05.02.00/02.01.P.P., em 17 de Dezembro de 2001, o Plano de Pormenor de Recuperação da [nome], no município de Castelo Branco, ratificado pela [Resolução do Conselho de Ministros n.º 164-A/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/164-a-2001-449969), publicada no Diário da República, 1.ª série-B, n.º 279, de 3 de Dezembro de 2001.
 
 21 de Dezembro de 2001. - Pelo Director-Geral, o Subdirector-Geral, José Dinis Freire.

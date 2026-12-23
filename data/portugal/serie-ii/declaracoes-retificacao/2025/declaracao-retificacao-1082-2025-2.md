@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 28396/2025/2](htt
 
 Assim, onde se lê:
 
-«É concedida ao Sargento-Mor Operador de Comunicações, NIP 064957-A, Paulo Jorge Pereira Fernandes, a Medalha de Ouro de Serviços Distintos.»
+«É concedida ao Sargento-Mor Operador de Comunicações, NIP [número], [nome], a Medalha de Ouro de Serviços Distintos.»
 
 deve ler-se:
 
-«É concedida ao Sargento-Mor Operador de Comunicações, NIP 064957-A, Paulo Jorge Pereira Fernandes, a Medalha de Prata de Serviços Distintos.»
+«É concedida ao Sargento-Mor Operador de Comunicações, NIP [número], [nome], a Medalha de Prata de Serviços Distintos.»
 
 17 de novembro de 2025. - A Secretária-Geral das Ordens, Ana Cristina Baptista.
 

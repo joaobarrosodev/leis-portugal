@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -622,9 +624,9 @@ d) Exercer a fiscalização e aplicar as sanções previstas na lei e neste Regu
 
 1 - Na área da Freguesia do Beato, é permitida a venda ambulante mediante o procedimento previsto neste Regulamento, nos seguintes locais:
 
-a) Calçada do Carrascal, em frente ao campo de jogos do Vitória Clube de Lisboa;
+a) Calçada do Carrascal, em frente ao campo de jogos do [nome];
 
-b) Largo da Madre de Deus e ruas adjacentes, incluindo a Mata da Madre de Deus;
+b) Largo da Madre de Deus e ruas adjacentes, incluindo a [nome];
 
 c) Rua Aquiles Machado - Rua Professor Mira Fernandes;
 

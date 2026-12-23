@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182033239:por
 title: Portaria n.º 451/2022
 short_title: null
-summary: Concessão da Medalha de Serviços Distintos, grau prata, ao Coronel Henrique José Cabrita Gonçalves Mateus
+summary: Concessão da Medalha de Serviços Distintos, grau prata, ao Coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 451/2022
 
-Louvo, por proposta do diretor-geral de Política de Defesa Nacional, o 01585486, Coronel de Cavalaria Henrique José Cabrita Gonçalves Mateus, pelas extraordinárias qualidades e virtudes pessoais exibidas no desempenho das funções de assessor da Direção de Serviços de Cooperação no Domínio da Defesa (DCD) da Direção-Geral de Política de Defesa Nacional (DGPDN) e, de coordenador da área bilateral daquela subunidade orgânica, desde 11 de novembro de 2019.
+Louvo, por proposta do diretor-geral de Política de Defesa Nacional, o [número], Coronel de [nome], pelas extraordinárias qualidades e virtudes pessoais exibidas no desempenho das funções de assessor da Direção de Serviços de Cooperação no Domínio da Defesa (DCD) da Direção-Geral de Política de Defesa Nacional (DGPDN) e, de coordenador da área bilateral daquela subunidade orgânica, desde 11 de novembro de 2019.
 
-Enquanto gestor dos Programas de Formação em Portugal dos alunos e formandos dos Países Africanos de Língua Oficial Portuguesa e de Timor-Leste e do Programa de Assistência Hospitalar em Portugal, o Coronel Henrique Mateus destacou-se pela sua profunda lealdade, reconhecida competência e elevado espírito de iniciativa, constituindo-se como um interlocutor muito respeitado e prestigiado junto das estruturas dos Ministérios da Defesa Nacional e das Forças Armadas responsáveis, em Portugal e nos Países Africanos de Língua Oficial Portuguesa e em Timor-Leste.
+Enquanto gestor dos Programas de Formação em Portugal dos alunos e formandos dos Países Africanos de Língua Oficial Portuguesa e de Timor-Leste e do Programa de Assistência Hospitalar em Portugal, o Coronel [nome] destacou-se pela sua profunda lealdade, reconhecida competência e elevado espírito de iniciativa, constituindo-se como um interlocutor muito respeitado e prestigiado junto das estruturas dos Ministérios da Defesa Nacional e das Forças Armadas responsáveis, em Portugal e nos Países Africanos de Língua Oficial Portuguesa e em Timor-Leste.
 
-Como gestor dos Programas-Quadro de Cooperação no Domínio da Defesa (CDD) com Moçambique e com Timor-Leste, países de enorme exigência considerando o efetivo de assessores militares portugueses presentes no terreno e a dimensão do investimento nacional que neles é feito, o Coronel Henrique Mateus revelou extraordinária dedicação e competência profissional, pautando a sua atuação por uma criteriosa utilização dos recursos afetos às suas áreas de trabalho e sabendo gerir com elevado rigor, sentido de necessidade e prioridade as diversas solicitações, num contexto orçamental difícil e exigente.
+Como gestor dos Programas-Quadro de Cooperação no Domínio da Defesa (CDD) com Moçambique e com Timor-Leste, países de enorme exigência considerando o efetivo de assessores militares portugueses presentes no terreno e a dimensão do investimento nacional que neles é feito, o Coronel [nome] revelou extraordinária dedicação e competência profissional, pautando a sua atuação por uma criteriosa utilização dos recursos afetos às suas áreas de trabalho e sabendo gerir com elevado rigor, sentido de necessidade e prioridade as diversas solicitações, num contexto orçamental difícil e exigente.
 
 Merece, igualmente, destaque o seu desempenho como coordenador da área bilateral da DCD, tendo evidenciado, nas mais diversas circunstâncias, grande frontalidade, elevados dotes de carácter, excecional espírito de missão e de dedicação à causa pública, fazendo justiça à confiança em si depositada e contribuindo para que os objetivos da CDD fossem alcançados.
 
-Pela atividade desenvolvida, extraordinário desempenho e pela afirmação constante das suas excecionais qualidades pessoais e militares, é o Coronel de Cavalaria NIM 01585486 Henrique José Cabrita Gonçalves Mateus merecedor de público reconhecimento pela ação que desenvolveu de forma altamente honrosa e brilhante, devendo os serviços por si prestados, dos quais resultou honra e lustre para a Defesa Nacional e para Portugal, serem considerados extraordinários, relevantes e distintos.
+Pela atividade desenvolvida, extraordinário desempenho e pela afirmação constante das suas excecionais qualidades pessoais e militares, é o Coronel de Cavalaria NIM [número] [nome] merecedor de público reconhecimento pela ação que desenvolveu de forma altamente honrosa e brilhante, devendo os serviços por si prestados, dos quais resultou honra e lustre para a Defesa Nacional e para Portugal, serem considerados extraordinários, relevantes e distintos.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau prata, ao 01585486, Coronel de Cavalaria Henrique José Cabrita Gonçalves Mateus.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau prata, ao [número], Coronel de [nome].
 
 25 de março de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

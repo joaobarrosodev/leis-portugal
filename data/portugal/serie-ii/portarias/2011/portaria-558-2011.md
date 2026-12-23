@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,31 +102,31 @@ Quadro de Oficiais PILAV
 
 Alferes, os:
 
-ASPOFG PILAV 132920 A João Miguel Chaveiro dos Santos Janeiro AFA
+ASPOFG PILAV [número] A [nome]
 
-ASPOFG PILAV 132954 F João Tiago Bento Soares AFA
+ASPOFG PILAV [número] F [nome]
 
-ASPOFG PILAV 133573 B António Manuel Moura Alves AFA
+ASPOFG PILAV [número] B [nome]
 
-ASPOFG PILAV 133596 A Maurício André Correia Rodrigues AFA
+ASPOFG PILAV [número] A [nome]
 
-ASPOFG PILAV 133601 A Pedro Miguel Barardo Leal AFA
+ASPOFG PILAV [número] A [nome]
 
-ASPOFG PILAV 133752 B Mário Jorge Fernandes Viana AFA
+ASPOFG PILAV [número] B [nome]
 
-ASPOFG PILAV 133754 J Vitor Bruno dos Santos Silva AFA
+ASPOFG PILAV [número] J [nome]
 
-ASPOFG PILAV 133756 E Bruno Miguel Pires Rombo AFA
+ASPOFG PILAV [número] E [nome]
 
-ASPOFG PILAV 133759 K Alexandre Miguel Godinho Pinto Marvão AFA
+ASPOFG PILAV [número] K [nome]
 
-ASPOFG PILAV 133761 A Dário Gil Cabral Mendonça AFA
+ASPOFG PILAV [número] A [nome]
 
-ASPOFG PILAV 133769 G Luís Carlos Matias Moura AFA
+ASPOFG PILAV [número] G [nome]
 
-ASPOFG PILAV 133771 J Henrique dos Reis Fernandes AFA
+ASPOFG PILAV [número] J [nome]
 
-ASPOFG PILAV 133774 C Nuno Miguel Antunes Sebastião Tavares Belo AFA
+ASPOFG PILAV [número] C [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 01 de Outubro de 2010.
 

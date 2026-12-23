@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Declaração de rectificação n.º 412/2011
 
 Nos avisos (extractos) n.os 1814/2011 e 1815/2011, respectivamente, publicados no Diário da República, 2.ª série, n.º 12, de 18 de Janeiro de 2011:
 
-Onde, por lapso, se lê «Sara Isabel Cerqueira Soares Pinto, contratada com efeitos a 02/11/2010, [...]. Assistente Operacional (área de Auxiliar Acção Educativa), [...], com a remuneração correspondente à 1.ª posição, nível 5, da tabela remuneratória única;» deve ler-se «Sara Isabel Cerqueira Soares Pinto, contratada com efeitos a 2 de Novembro de 2010, [...]. Assistente operacional (área de auxiliar de acção educativa), [...], com a remuneração correspondente à 5.ª posição, nível 5, da tabela remuneratória única;»;
+Onde, por lapso, se lê «[nome], contratada com efeitos a 02/11/2010, [...]. Assistente Operacional (área de Auxiliar Acção Educativa), [...], com a remuneração correspondente à 1.ª posição, nível 5, da tabela remuneratória única;» deve ler-se «[nome], contratada com efeitos a 2 de Novembro de 2010, [...]. Assistente operacional (área de auxiliar de acção educativa), [...], com a remuneração correspondente à 5.ª posição, nível 5, da tabela remuneratória única;»;
 
-Onde se lê «Teresa de Jesus da Silva Gonçalves Antunes, Andreia Carina Silva Oliveira Fernandes e José António da Costa, contratados com efeitos a 02/11/2010, [...]. Assistente Operacional, [...], com a remuneração correspondente à 2.ª posição, nível 2, da tabela remuneratória única.» deve ler-se «Teresa de Jesus da Silva Gonçalves Antunes, Andreia Carina Silva Oliveira Fernandes e José António da Costa, contratados com efeitos a 2 de Novembro de 2010, [...]. Assistente operacional, [...], com a remuneração correspondente à 1.ª posição, nível 1, da tabela remuneratória única.»;
+Onde se lê «[nome], [nome], contratados com efeitos a 02/11/2010, [...]. Assistente Operacional, [...], com a remuneração correspondente à 2.ª posição, nível 2, da tabela remuneratória única.» deve ler-se «[nome], [nome], contratados com efeitos a 2 de Novembro de 2010, [...]. Assistente operacional, [...], com a remuneração correspondente à 1.ª posição, nível 1, da tabela remuneratória única.»;
 
-Onde se lê «Dora Bela Fernandes Almeida, contratada com efeitos a 15/12/2010, [...] da carreira geral de Assistente Operacional, com a remuneração correspondente à 2.ª posição, nível 2, da tabela remuneratória única.» deve ler-se «Dora Bela Fernandes Almeida, contratada com efeitos a 15 de Dezembro de 2010, [...] da carreira geral de assistente operacional, com a remuneração correspondente à 1.ª posição, nível 1, da tabela remuneratória única.»; e
+Onde se lê «[nome], contratada com efeitos a 15/12/2010, [...] da carreira geral de Assistente Operacional, com a remuneração correspondente à 2.ª posição, nível 2, da tabela remuneratória única.» deve ler-se «[nome], contratada com efeitos a 15 de Dezembro de 2010, [...] da carreira geral de assistente operacional, com a remuneração correspondente à 1.ª posição, nível 1, da tabela remuneratória única.»; e
 
-Onde se lê «Maria Adelina da Silva Afonso, contratada com efeitos a 28/12/2010, [...], da carreira geral de Assistente Operacional, com a remuneração correspondente à 2.ª posição, nível 2, da tabela remuneratória única.» deve ler-se «Maria Adelina da Silva Afonso, contratada com efeitos a 28 de Dezembro de 2010, [...], da carreira geral de assistente operacional, com a remuneração correspondente à 1.ª posição, nível 1, da tabela remuneratória única.».
+Onde se lê «[nome], contratada com efeitos a 28/12/2010, [...], da carreira geral de Assistente Operacional, com a remuneração correspondente à 2.ª posição, nível 2, da tabela remuneratória única.» deve ler-se «[nome], contratada com efeitos a 28 de Dezembro de 2010, [...], da carreira geral de assistente operacional, com a remuneração correspondente à 1.ª posição, nível 1, da tabela remuneratória única.».
 
 20 de Janeiro de 2011. - O Presidente da Câmara, José Lopes Gonçalves Barbosa.
 

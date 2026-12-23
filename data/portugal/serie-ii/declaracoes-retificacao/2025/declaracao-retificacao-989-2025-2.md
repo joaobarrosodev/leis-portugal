@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +97,9 @@ Retifica os avisos publicados no Diário da República, relativos a alterações
 
 1 - Retifica os avisos abaixo indicados, publicados no Diário da República, relativos a alteração de posição remuneratória de trabalhadores.
 
-1.1 - Para os devidos efeitos se declara que o [Aviso n.º 26517/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/26517-2025-941565836), publicado no Diário da República, n.º 204, de 22 de outubro, saiu com inexatidão, que assim se retifica, sendo que os nomes António Fernando Marinho Teixeira e Patrocínia Correia Vieira não devem ser considerados.
+1.1 - Para os devidos efeitos se declara que o [Aviso n.º 26517/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/26517-2025-941565836), publicado no Diário da República, n.º 204, de 22 de outubro, saiu com inexatidão, que assim se retifica, sendo que os nomes [nome] não devem ser considerados.
 
-1.2 - Para os devidos efeitos se declara que o [Aviso n.º 26516/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/26516-2025-941565835), publicado no Diário da República, n.º 204, de 22 de outubro, saiu com inexatidão, que assim se retifica, sendo que o nome Joaquim Soares Meneses não deve ser considerado.
+1.2 - Para os devidos efeitos se declara que o [Aviso n.º 26516/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/26516-2025-941565835), publicado no Diário da República, n.º 204, de 22 de outubro, saiu com inexatidão, que assim se retifica, sendo que o nome [nome] não deve ser considerado.
 
 23 de outubro de 2025. - O Presidente da Junta de Freguesia do Lumiar, Ricardo Mexia.
 

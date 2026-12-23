@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -165,7 +167,7 @@ validation:
 
 Nos termos do artigo 118.º da Lei n.º 442/91, de 15 de Novembro, alterada pela [Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/lei/6-1996-621342), de 31 de Janeiro publica-se o Projecto de Regulamento Municipal de Urbanização e Edificação do Concelho de Vila Pouca de Aguiar, aprovado pela Câmara Municipal na sua reunião ordinária de 17 de Janeiro de 2011, com vista à sua apreciação pública, pelo prazo de 30 (trinta) dias, contados da data da sua publicação.
 
-Durante este período poderão os interessados consultar o presente projecto do Regulamento Municipal de Urbanização e Edificação do concelho de Vila Pouca de Aguiar, bem como os anexos que dele fazem parte integrante, na página da internet (www.cm-vpaguiar.pt) ou na Divisão Municipal de Planeamento Urbanístico. Nos termos e para os efeitos do n.º 2 do citado artigo 118.º do Código do Procedimento Administrativo convidam-se todos os interessados a dirigir, por escrito, eventuais sugestões e ou reclamações, dentro do citado período, ao Presidente da Câmara Municipal de Vila Pouca de Aguiar, para a sede da Câmara Municipal na Rua Dr. Henrique Ferreira Botelho, n.º 5450-027, Vila Pouca de Aguiar; por fax para o n.º 259419106 ou para o endereço electrónico do município - geral@cm-vpaguiar.pt.
+Durante este período poderão os interessados consultar o presente projecto do Regulamento Municipal de Urbanização e Edificação do concelho de Vila Pouca de Aguiar, bem como os anexos que dele fazem parte integrante, na página da internet (www.cm-vpaguiar.pt) ou na Divisão Municipal de Planeamento Urbanístico. Nos termos e para os efeitos do n.º 2 do citado artigo 118.º do Código do Procedimento Administrativo convidam-se todos os interessados a dirigir, por escrito, eventuais sugestões e ou reclamações, dentro do citado período, ao Presidente da Câmara Municipal de Vila Pouca de Aguiar, para a sede da Câmara Municipal na Rua Dr. Henrique Ferreira Botelho, n.º 5450-027, Vila Pouca de Aguiar; por fax para o n.º [número] ou para o endereço electrónico do município - geral@cm-vpaguiar.pt.
 
 Projecto do Regulamento Municipal de Urbanização e Edificação do Concelho de Vila Pouca de Aguiar
 
@@ -1473,7 +1475,7 @@ A) Disposições gerais:
 
 B) Rebocos:
 
-1 - É interdita a utilização de rebocos irregulares, do tipo Tirolês ou Carapinha Grossa, ainda que em pequenas superfícies na pintura ou caiação dos rebocos das paredes exteriores ou muros de vedação.
+1 - É interdita a utilização de rebocos irregulares, do tipo Tirolês ou [nome], ainda que em pequenas superfícies na pintura ou caiação dos rebocos das paredes exteriores ou muros de vedação.
 
 2 -Na pintura ou caiação dos rebocos das paredes exteriores ou muros de vedação, é apenas permitida a utilização de cores claras, sem brilho, podendo a câmara municipal recusar o emprego de uma determinada cor por não se enquadrar na envolvência.
 

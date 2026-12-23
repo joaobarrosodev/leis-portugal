@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:928162723:por
 title: Deliberação n.º 1013/2025
 short_title: null
-summary: Nomeia Maria Alice Lopes de Figueiredo Paulo para o cargo de chefe de divisão da Divisão Sub-Regional de Viseu.
+summary: Nomeia [nome] para o cargo de chefe de divisão da Divisão Sub-Regional de Viseu.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1013/2025
 
-De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal, através do [Aviso (extrato) n.º 8778/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8778-2025-913427349), publicado na 2.ª série do Diário da República, n.º 65, de 02-04-2025 e na Bolsa de Emprego Público com o código BEP OE202504/0213, com vista ao preenchimento do cargo de direção intermédia de 2.º grau, para a Divisão Sub-Regional de Viseu da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata Maria Alice Lopes de Figueiredo Paulo, por preencher os requisitos legais exigidos e possuir o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos da Divisão Sub-Regional de Viseu, conforme evidencia a nota curricular que se anexa. O Conselho Diretivo, deliberou, assim, nos termos dos n. os 9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Chefe de Divisão Sub-Regional de Viseu, Maria Alice Lopes de Figueiredo Paulo, em comissão de serviço, com efeitos a 01 de agosto de 2025, pelo período de três anos, renovável por iguais períodos de tempo.
+De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal, através do [Aviso (extrato) n.º 8778/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8778-2025-913427349), publicado na 2.ª série do Diário da República, n.º 65, de 02-04-2025 e na Bolsa de Emprego Público com o código BEP OE202504/0213, com vista ao preenchimento do cargo de direção intermédia de 2.º grau, para a Divisão Sub-Regional de Viseu da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata [nome], por preencher os requisitos legais exigidos e possuir o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos da Divisão Sub-Regional de Viseu, conforme evidencia a nota curricular que se anexa. O Conselho Diretivo, deliberou, assim, nos termos dos n. os 9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Chefe de Divisão Sub-Regional de Viseu, [nome], em comissão de serviço, com efeitos a 01 de agosto de 2025, pelo período de três anos, renovável por iguais períodos de tempo.
 
 Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/445-2024-859718352), de 9 de abril, publicada no Diário da República n.º 70, 2.ª série.
 
@@ -102,40 +104,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 ## ANEXO — Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Maria Alice Lopes de Figueiredo Paulo;
-
-Data de nascimento: [data].
-
-2 - Habilitações literárias:
-
-Mestrado em Administração e Gestão Pública (2.º Ciclo), pela Universidade de Aveiro - Departamento de Ciências Sociais, Políticas e do Território;
-
-Licenciatura em Engenharia Civil, pela Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
-
-Pós-graduação em Direito do Ordenamento, do Urbanismo e do Ambiente, pelo CEDOUA, na Faculdade de Direito da Universidade de Coimbra.
-
-Outras Formações Relevantes:
-
-Curso de Alta Direção em Administração Pública (CADAP), pelo Instituto Nacional de Administração (INA);
-
-3 - Experiência profissional:
-
-Desde 1.04.2012 é Chefe da Divisão Sub-Regional de Viseu da Comissão de Coordenação e Desenvolvimento Regional do Centro (CCDRC, I. P.);
-
-No triénio 2019-2022 foi delegada-adjunta da Delegação Distrital de Viseu da Ordem dos Engenheiros;
-
-De 6.12.2006 a 30.3.2012 foi Técnica Superior da Divisão Sub-Regional de Viseu - CCDRC;
-
-De 28.7.1992 a 5.12.2006 foi Técnica Superior do Gabinete de Apoio Técnico de VISEU (CCRC/GAT);
-
-Entre 25.9.1989 e 31.8.1991 exerceu funções docentes na Escola Secundária de Emídio Navarro, em Viseu.
-
-Outras aptidões e competências:
-
-Membro de júri, na qualidade de presidente para provimento de titular de cargo de direção intermédia de 2.º grau;
-
-Membro de júri na qualidade de vogal efetivo para acesso geral na carreira técnica superior; Orientadora de estágios no âmbito do PEPAC - Programa de Estágios Profissionais na Administração Central.
+[…]
 
 319380809

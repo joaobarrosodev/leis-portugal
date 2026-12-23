@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração de Retificação n.º 536/2024/2
 
-Por ter sido publicado com inexatidão o Aviso (extrato) n.º 7164/2024/2, referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado e em regime de tenure do Doutor Filipe Pimentel Amarante dos Santos, como professor associado, no Diário da República, 2.ª série, n.º 66, de 3 de abril de 2024, retifica-se que onde se lê "com direito ao vencimento mensal de 3.867,03€, correspondente ao escalão 1, índice 220, do nível remuneratório entre 61 e 62 da tabela remuneratória única," deve ler-se "com direito ao vencimento mensal de 4042,79 €, correspondente ao escalão 2, índice 230, do nível remuneratório entre 64 e 65 da tabela remuneratória única".
+Por ter sido publicado com inexatidão o Aviso (extrato) n.º 7164/2024/2, referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado e em regime de tenure do Doutor [nome], como professor associado, no Diário da República, 2.ª série, n.º 66, de 3 de abril de 2024, retifica-se que onde se lê "com direito ao vencimento mensal de 3.867,03€, correspondente ao escalão 1, índice 220, do nível remuneratório entre 61 e 62 da tabela remuneratória única," deve ler-se "com direito ao vencimento mensal de 4042,79 €, correspondente ao escalão 2, índice 230, do nível remuneratório entre 64 e 65 da tabela remuneratória única".
 
 2 de julho de 2024. - O Diretor da Faculdade, Prof. Doutor José Júlio Alves Alferes.
 

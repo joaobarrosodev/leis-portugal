@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 774/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 22 de Março de 2000:
 
-Sandra Paula Marques do Rego, enfermeira - nomeada enfermeira, nível 1, do quadro do Hospital de Santa Marta. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira - nomeada enfermeira, nível 1, do quadro do Hospital de Santa Marta. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 26 de Abril de 2000. - A Directora, Manuela Lima.

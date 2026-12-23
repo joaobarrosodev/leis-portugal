@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Assim, onde se lê:
 
 «Nomeação do administrador da Universidade do Porto
 
-Nos termos do disposto nos artigos 80.º, n.º 2 e 38.º, n.º 1, alínea k) dos Estatutos da Universidade do Porto, conjugados com o disposto nos artigos 123.º, n.º 2 e 92.º, n.º 1, alínea l) do Regime Jurídico das Instituições de Ensino Superior, ao que acresce o previsto no Regulamento de Dirigentes Superiores desta Instituição, renovo a comissão de serviço como administrador da Universidade do Porto, ao Dr. João Carlos Ferreira Ribeiro.
+Nos termos do disposto nos artigos 80.º, n.º 2 e 38.º, n.º 1, alínea k) dos Estatutos da Universidade do Porto, conjugados com o disposto nos artigos 123.º, n.º 2 e 92.º, n.º 1, alínea l) do Regime Jurídico das Instituições de Ensino Superior, ao que acresce o previsto no Regulamento de Dirigentes Superiores desta Instituição, renovo a comissão de serviço como administrador da Universidade do Porto, ao Dr. [nome].
 
 O presente despacho produz efeitos a 22 de junho de 2022 e vigorará até ao termo do meu mandato enquanto reitor, que ocorrerá a 21 de junho de 2026.»
 
@@ -100,7 +102,7 @@ deve ler-se:
 
 «Nomeação do diretor do Centro de Recursos e Serviços Comuns da Universidade do Porto
 
-Ao abrigo do disposto na alínea k) do n.º 1 do artigo 38.º dos Estatutos da Universidade do Porto, conjugado com o disposto na alínea l) do n.º 1 do artigo 92.º do Regime Jurídico das Instituições de Ensino Superior e com o disposto no n.º 1 do artigo 10.º do Regulamento de Dirigentes Superiores da Universidade do Porto, nomeio o Dr. João Carlos Ferreira Ribeiro como diretor do Centro de Recursos e Serviços Comuns da Universidade do Porto, em acumulação com o cargo de Administrador da Universidade do Porto, de acordo com o Despacho n.º GR.08/ 06/2022.
+Ao abrigo do disposto na alínea k) do n.º 1 do artigo 38.º dos Estatutos da Universidade do Porto, conjugado com o disposto na alínea l) do n.º 1 do artigo 92.º do Regime Jurídico das Instituições de Ensino Superior e com o disposto no n.º 1 do artigo 10.º do Regulamento de Dirigentes Superiores da Universidade do Porto, nomeio o Dr. [nome] como diretor do Centro de Recursos e Serviços Comuns da Universidade do Porto, em acumulação com o cargo de Administrador da Universidade do Porto, de acordo com o Despacho n.º GR.08/ 06/2022.
 
 O presente despacho produzirá efeitos a 22 de junho de 2022 e vigorará até ao termo do meu mandato enquanto reitor, que ocorrerá em 21 de junho de 2026.»
 

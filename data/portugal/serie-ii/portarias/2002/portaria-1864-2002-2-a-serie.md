@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 1864/2002 (2.ª série)
 
-Portaria n.º 1864/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército exonerar do cargo de promotor de justiça do 1.º Tribunal Militar Territorial de Lisboa o TCOR QEO/INF RES NIM 19913264, Joaquim Sabino Reino, com efeitos desde 2 de Setembro de 2002, data em que transitou para a situação de reforma, nos termos do disposto na alínea a) do n.º 2 do artigo 160.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, em razão do despacho daquela data do chefe da Repartição de Pessoal Militar Permanente da Direcção de Administração e Mobilização do Pessoal, proferido no uso de competência subdelegada, que homologou o parecer da Junta Hospitalar de Inspecção do Hospital Militar Principal, que, em sessão de 25 de Junho de 2002, julgou este oficial "Incapaz de todo o serviço militar, com 37% de desvalorização".
+Portaria n.º 1864/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército exonerar do cargo de promotor de justiça do 1.º Tribunal Militar Territorial de Lisboa o TCOR QEO/INF RES NIM [número], [nome], com efeitos desde 2 de Setembro de 2002, data em que transitou para a situação de reforma, nos termos do disposto na alínea a) do n.º 2 do artigo 160.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, em razão do despacho daquela data do chefe da Repartição de Pessoal Militar Permanente da Direcção de Administração e Mobilização do Pessoal, proferido no uso de competência subdelegada, que homologou o parecer da Junta Hospitalar de Inspecção do Hospital Militar Principal, que, em sessão de 25 de Junho de 2002, julgou este oficial "Incapaz de todo o serviço militar, com 37% de desvalorização".
 
 3 de Dezembro de 2002. - O Chefe do Estado-Maior do Exército, José Manuel da Silva Viegas, general.

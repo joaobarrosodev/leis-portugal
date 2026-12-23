@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2547242:por
 title: Deliberação n.º 3079/2009
 short_title: null
-summary: Redução de horário do enfermeiro Carlos Simões
+summary: Redução de horário do enfermeiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 3079/2009
 
-Por deliberação do conselho de administração deste Hospital de 24 de Setembro de 2009, autorizada a redução de 1 hora semanal por cada triénio de exercício efectivo, por exercer funções na unidade de Internamento de Psiquiatria há mais de 3 anos, ao abrigo do Decreto Lei n.º 437/91 de 8 de Novembro, no n.º 3 do artigo 57.º, ao enfermeiro Carlos Cristiano Brito Simões, a partir de 9 de Novembro de 2009.
+Por deliberação do conselho de administração deste Hospital de 24 de Setembro de 2009, autorizada a redução de 1 hora semanal por cada triénio de exercício efectivo, por exercer funções na unidade de Internamento de Psiquiatria há mais de 3 anos, ao abrigo do Decreto Lei n.º 437/91 de 8 de Novembro, no n.º 3 do artigo 57.º, ao enfermeiro [nome], a partir de 9 de Novembro de 2009.
 
-2 de Novembro de 2009. - A Técnica Superior, Maria Noémia R. S. Santos.
+2 de Novembro de 2009. - A Técnica Superior, [nome].
 
 202542317

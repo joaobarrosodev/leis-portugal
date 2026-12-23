@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -401,7 +403,7 @@ São aplicáveis aos atos que configurem deferimento tácito, as taxas previstas
 
 3 - Nos procedimentos de comunicação prévia a autoliquidação de taxas e o pagamento das mesmas deve ocorrer no prazo de 65 dias, contados do termo do prazo para a notificação.
 
-4 - Para os efeitos previstos na alínea g) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, o pagamento das taxas devidas deve ser efetuado em qualquer Balcão Único do Município do Barreiro, ou através de transferência bancária para a instituição BPI, IBAN PT50 0010 0000 23884960101 85, à ordem de Município do Barreiro.
+4 - Para os efeitos previstos na alínea g) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, o pagamento das taxas devidas deve ser efetuado em qualquer Balcão Único do Município do Barreiro, ou através de transferência bancária para a instituição BPI, IBAN [número] 85, à ordem de Município do Barreiro.
 
 ###### Artigo 20.º — Erros na liquidação das taxas
 

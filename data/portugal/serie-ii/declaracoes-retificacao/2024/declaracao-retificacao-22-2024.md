@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por ter sido publicado com inexatidão o Aviso n.º 20240/2023, no Diário da Re
 
 Onde se lê:
 
-«Em cumprimento do disposto na alínea b), do n.º 1, do artigo 4.º, da Lei n.º 35/2014, de 20 de junho, na sua redação atual, torna-se público que, na sequência de procedimento concursal comum por tempo indeterminado, aberto pelo Aviso n.º 23286/2022, publicado no Diário da República, 2.ª série, n.º 228, de 7 de dezembro de 2022, e consequente deliberação da Câmara Municipal, em reunião ordinária de 18/07/2022, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com o trabalhador, Rui Daniel dos Reis Cerqueira, com efeitos ao dia 15/07/2023, integrado na carreira/categoria de Especialista de Informática - estagiário»
+«Em cumprimento do disposto na alínea b), do n.º 1, do artigo 4.º, da Lei n.º 35/2014, de 20 de junho, na sua redação atual, torna-se público que, na sequência de procedimento concursal comum por tempo indeterminado, aberto pelo Aviso n.º 23286/2022, publicado no Diário da República, 2.ª série, n.º 228, de 7 de dezembro de 2022, e consequente deliberação da Câmara Municipal, em reunião ordinária de 18/07/2022, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com o trabalhador, [nome], com efeitos ao dia 15/07/2023, integrado na carreira/categoria de Especialista de Informática - estagiário»
 
 deve ler-se:
 
-«Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º, da Lei n.º 35/2014, de 20 de junho, na sua redação atual, torna-se público que, na sequência de procedimento concursal comum por tempo indeterminado, aberto pelo Aviso n.º 23286/2022, publicado no Diário da República, 2.ª série, n.º 235, de 7 de dezembro de 2022, e consequente deliberação da Câmara Municipal, em reunião ordinária de 18/07/2022, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com o trabalhador, Rui Daniel dos Reis Cerqueira, com efeitos ao dia 15/09/2023, integrado na carreira/categoria de Especialista de Informática - estagiário».
+«Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º, da Lei n.º 35/2014, de 20 de junho, na sua redação atual, torna-se público que, na sequência de procedimento concursal comum por tempo indeterminado, aberto pelo Aviso n.º 23286/2022, publicado no Diário da República, 2.ª série, n.º 235, de 7 de dezembro de 2022, e consequente deliberação da Câmara Municipal, em reunião ordinária de 18/07/2022, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com o trabalhador, [nome], com efeitos ao dia 15/09/2023, integrado na carreira/categoria de Especialista de Informática - estagiário».
 
 15 de dezembro de 2023. - A Vereadora do Pelouro do Ordenamento do Território, Urbanismo e Modernização Administrativa, Eng.ª Michele Alves.
 

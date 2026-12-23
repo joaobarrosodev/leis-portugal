@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -252,7 +254,7 @@ Também as regras prudenciais que pautam a actuação destas entidades sofrem a 
 
 Finalmente, a temática do controlo interno e em especial da política de governo da entidade gestora é objecto de um especial destaque e desenvolvimento, convergindo na necessidade de produzir anualmente um relatório sobre essas práticas e sobre o controlo interno.
 
-Assim, ao abrigo do disposto no n.º 3 do artigo 10.º, no n.º 3 do artigo 26.º, no n.º 5 do artigo 32.º, no n.º 4 do artigo 40.º e do artigo 44.º, todos do Decreto-Lei n.º 357-C/2007, de 31 de Outubro e no n.º 1 do artigo 369.º do Código dos Valores Mobiliários, submetido o projecto de Regulamento a consulta pública e depois de ouvidos o Banco de Portugal, o Instituto de Gestão do Crédito Público, I.P., a Interbolsa - Sociedade Gestora de Sistemas de Liquidação e de Sistemas Centralizados de Valores Mobiliários, S. A., a Euronext Lisbon - Sociedade Gestora de Mercados Regulamentados, S. A., o OMIP - Operador do Mercado Ibérico de Energia (pólo português), S. A., a OMIClear - Sociedade de Compensação de Mercados de Energia S. A., o OPEX - Sociedade Gestora de Mercado de Valores Mobiliários Não Regulamentado, S. A., a Direcção do Pexsettle e a MTS Portugal - Sociedade Gestora do Mercado Especial de Dívida Pública, SGMR, S. A., o Conselho Directivo da CMVM aprovou o seguinte Regulamento:
+Assim, ao abrigo do disposto no n.º 3 do artigo 10.º, no n.º 3 do artigo 26.º, no n.º 5 do artigo 32.º, no n.º 4 do artigo 40.º e do artigo 44.º, todos do Decreto-Lei n.º 357-C/2007, de 31 de Outubro e no n.º 1 do artigo 369.º do Código dos Valores Mobiliários, submetido o projecto de Regulamento a consulta pública e depois de ouvidos o Banco de Portugal, o Instituto de Gestão do Crédito Público, I.P., a Interbolsa - Sociedade Gestora de Sistemas de Liquidação e de Sistemas Centralizados de Valores Mobiliários, S. A., a [nome] - Sociedade Gestora de Mercados Regulamentados, S. A., o OMIP - Operador do Mercado Ibérico de Energia (pólo português), S. A., a OMIClear - Sociedade de Compensação de Mercados de Energia S. A., o OPEX - Sociedade Gestora de Mercado de Valores Mobiliários Não Regulamentado, S. A., a Direcção do Pexsettle e a MTS Portugal - Sociedade Gestora do Mercado Especial de Dívida Pública, SGMR, S. A., o Conselho Directivo da CMVM aprovou o seguinte Regulamento:
 
 ### Capítulo I — Âmbito e Registo
 

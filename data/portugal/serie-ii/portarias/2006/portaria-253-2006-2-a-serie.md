@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 253/2006 (2.ª série)
 
-Portaria n.º 253/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por diuturnidade, ao posto de segundo-tenente, em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto, o subtenente da classe de técnicos de saúde 407385, STEN TS Vítor Manuel Jacinto Pereira (adido ao quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 10 de Dezembro de 2005, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, nos termos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocado no 1.º escalão do novo posto e continuando na situação de adido ao quadro, de acordo com o artigo 191.º do EMFAR.
+Portaria n.º 253/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por diuturnidade, ao posto de segundo-tenente, em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto, o subtenente da classe de técnicos de saúde [número], [nome] (adido ao quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 10 de Dezembro de 2005, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, nos termos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocado no 1.º escalão do novo posto e continuando na situação de adido ao quadro, de acordo com o artigo 191.º do EMFAR.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 427883, segundo-tenente da classe de técnicos de saúde José Rui dos Santos Ganilha.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número], segundo-tenente da classe de técnicos de saúde [nome].
 
 6 de Janeiro de 2006. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

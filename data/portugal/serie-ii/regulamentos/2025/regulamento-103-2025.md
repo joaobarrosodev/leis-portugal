@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -151,7 +153,7 @@ O presente Regulamento é elaborado e aprovado ao abrigo do disposto no n.º 7 d
 
 ###### Artigo 2.º — Objeto e Âmbito de Aplicação
 
-1 - O presente Regulamento estabelece o apoio municipal para a elaboração de projetos destinados a agregados familiares em situação de insuficiência económica, residentes no Funchal, bem como o reconhecimento da isenção de taxas municipais devidas pela emissão do alvará de licença ou admissão da comunicação prévia, referentes à realização de operações urbanísticas, nomeadamente, de construção, reconstrução, ampliação, alteração, legalização, que incidam sobre prédios urbanos (moradias unifamiliares, geminadas ou em banda e terrenos para construção), ou prédios rústicos, localizados no Município do Funchal, designado por Pedido de Elaboração de Projeto (PEP).
+1 - O presente Regulamento estabelece o apoio municipal para a elaboração de projetos destinados a agregados familiares em situação de insuficiência económica, residentes no [morada], bem como o reconhecimento da isenção de taxas municipais devidas pela emissão do alvará de licença ou admissão da comunicação prévia, referentes à realização de operações urbanísticas, nomeadamente, de construção, reconstrução, ampliação, alteração, legalização, que incidam sobre prédios urbanos (moradias unifamiliares, geminadas ou em banda e terrenos para construção), ou prédios rústicos, localizados no Município do Funchal, designado por Pedido de Elaboração de Projeto (PEP).
 
 2 - O presente Regulamento aplica-se às construções existentes e novas edificações, com fins habitacionais.
 

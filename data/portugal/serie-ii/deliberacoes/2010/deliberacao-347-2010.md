@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1333469:por
 title: Deliberação n.º 347/2010
 short_title: null
-summary: Exoneração de funções públicas do enfermeiro graduado Diego Sevilla Medinilla
+summary: Exoneração de funções públicas do enfermeiro graduado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 347/2010
 
-Por despacho do Presidente do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 11 de Janeiro de 2010, foi aceite o pedido de exoneração de funções públicas de Diego Sevilla Medinilla, Enfermeiro Graduado, do mapa de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E., ao abrigo do artigo 32.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro, com efeitos a 1 de Fevereiro de 2010.
+Por despacho do Presidente do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 11 de Janeiro de 2010, foi aceite o pedido de exoneração de funções públicas de [nome], Enfermeiro Graduado, do mapa de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E., ao abrigo do artigo 32.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro, com efeitos a 1 de Fevereiro de 2010.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

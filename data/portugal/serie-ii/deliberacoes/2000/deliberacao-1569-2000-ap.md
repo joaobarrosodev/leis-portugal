@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1569/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 10 de Agosto de 2000:
 
-José Henrique da Costa Ferreira, técnico superior de informática de 2.ª classe, do quadro de pessoal deste Hospital - nomeado, precedendo concurso público, técnico superior de informática de 1.ª classe, do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com efeitos a partir de 11 de Agosto de 2000, com exoneração das anteriores funções nesta data. (Isenta de visto do Tribunal de Contas.)
+[nome], técnico superior de informática de 2.ª classe, do quadro de pessoal deste Hospital - nomeado, precedendo concurso público, técnico superior de informática de 1.ª classe, do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com efeitos a partir de 11 de Agosto de 2000, com exoneração das anteriores funções nesta data. (Isenta de visto do Tribunal de Contas.)
 
 17 de Agosto de 2000. - O Presidente do Conselho de Administração, Jorge Manuel Oliveira Santos.

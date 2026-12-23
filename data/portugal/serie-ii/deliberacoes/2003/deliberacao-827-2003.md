@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 827/2003
 
-Deliberação n.º 827/2003. - A imperiosa necessidade de manter o normal funcionamento de áreas determinantes à actividade do Hospital no período compreendido entre a cessação de funções do administrador-delegado Dr. Luiz Caldeira Pinto e a nomeação para o referido cargo do Dr. João Manuel Alves Silveira Ribeiro obrigou os responsáveis dos Serviços de Recursos Humanos, Gestão de Doentes e da Área dos Meios Complementares de Diagnóstico e Terapêutica à continuação da prática de actos para os quais tinham delegações de competências concedidas pelo administrador cessante e que originariamente pertenciam ao conselho de administração.
+Deliberação n.º 827/2003. - A imperiosa necessidade de manter o normal funcionamento de áreas determinantes à actividade do Hospital no período compreendido entre a cessação de funções do administrador-delegado Dr. [nome] e a nomeação para o referido cargo do Dr. [nome] obrigou os responsáveis dos Serviços de Recursos Humanos, Gestão de Doentes e da Área dos Meios Complementares de Diagnóstico e Terapêutica à continuação da prática de actos para os quais tinham delegações de competências concedidas pelo administrador cessante e que originariamente pertenciam ao conselho de administração.
 
 Relativamente ao Serviço de Aprovisionamento e ao Serviço Financeiro, cujos responsáveis foram nomeados por deliberação deste conselho de administração, verificou-se igualmente a prática de actos que asseguraram a normal gestão nas respectivas áreas, actos esses identificáveis nos despachos de delegação de competências dos administradores cessantes nestes dirigentes e outros que em momento imediatamente anterior desempenhavam essas funções.
 
-Porque tal actuação visou apenas e só garantir a normal actividade dos serviços em referência, delibera o conselho de administração ratificar todos os actos praticados nas circunstâncias atrás referidas de 24 de Março a 5 de Agosto de 2002 pelos responsáveis dos serviços e áreas citados, respectivamente Dr.ª Maria da Conceição Coelho da Cruz Costa Oliveira, Dr.ª Maria Isabel Borges Duarte Guerreiro, Dr.ª Marina Judite Peres da Silva, Dr.ª Maria de Fátima Rodrigues de Jesus e Dr. António Martins Moço.
+Porque tal actuação visou apenas e só garantir a normal actividade dos serviços em referência, delibera o conselho de administração ratificar todos os actos praticados nas circunstâncias atrás referidas de 24 de Março a 5 de Agosto de 2002 pelos responsáveis dos serviços e áreas citados, respectivamente Dr.ª [nome], Dr.ª [nome], Dr.ª [nome], Dr.ª [nome]. [nome].
 
-18 de Dezembro de 2002. - O Presidente do Conselho de Administração, E. Coelho Rosa. - O Director Clínico, J. A. Correia da Cunha. - A Enfermeira Directora, M. P. Silvestre Coelho.
+18 de Dezembro de 2002. - O Presidente do Conselho de Administração, E. Coelho Rosa. - O Director Clínico, [nome]. - A Enfermeira Directora, [nome].

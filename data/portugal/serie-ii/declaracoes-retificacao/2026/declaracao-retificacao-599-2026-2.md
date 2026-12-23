@@ -4,7 +4,7 @@ id: pt:dre:1146592475:por
 title: Declaração de Retificação n.º 599/2026/2
 short_title: null
 summary: Retificação do Aviso (extrato) n.º 12418/2026/2, publicado no Diário da República, 2.ª série, n.º 100, de 25 de maio
-  de 2026 ― concessão de licença sem remuneração à trabalhadora Maria Susana Marques Pinto Cruz dos Santos.
+  de 2026 ― concessão de licença sem remuneração à trabalhadora [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,11 +101,11 @@ Nos termos do artigo 174.º do Código do Procedimento Administrativo, aprovado 
 
 Onde se lê:
 
-«pelo período de dois anos, com efeitos a partir de 02 de maio de 2026, à trabalhadora Maria Susana Marques Pinto Cruz dos Santos, integrada na carreira e categoria de Assistente Técnica»
+«pelo período de dois anos, com efeitos a partir de 02 de maio de 2026, à trabalhadora [nome], integrada na carreira e categoria de Assistente Técnica»
 
 deve ler-se:
 
-«pelo período de um ano, com efeitos a partir de 02 de maio de 2026, à trabalhadora Maria Susana Marques Pinto Cruz dos Santos, integrada na carreira e categoria de Assistente Técnica»
+«pelo período de um ano, com efeitos a partir de 02 de maio de 2026, à trabalhadora [nome], integrada na carreira e categoria de Assistente Técnica»
 
 29 de junho de 2026. - O Presidente da Junta da União das Freguesias de Lordelo do Ouro e Massarelos, Pedro Teichgräber.
 

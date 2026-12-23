@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 647/2007
 
-O Instituto de Gestão Financeira e Infra-Estruturas da Justiça, I. P., solicitou a cessão, a título definitivo, do prédio urbano sito na Rua de Gomes Freire, em Lisboa, composto por um conjunto de 12 edifícios implantados numa área de 11 064 m2, que se encontra inscrito na matriz predial da freguesia de São Jorge de Arroios sob o artigo 2102 e omisso na respectiva conservatória do registo predial, confrontando a norte com a Rua da Escola Superior de Medicina Veterinária, a sul com o edifício dos Serviços de Identificação e Polícia Judiciária, a nascente com as traseiras dos prédios com frente para a Rua da Escola Superior de Medicina Veterinária e a poente com a Rua de Gomes Freire, com duas entradas sem número, cujas instalações se encontravam afectas à Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
+O Instituto de Gestão Financeira e Infra-Estruturas da Justiça, I. P., solicitou a cessão, a título definitivo, do prédio urbano sito na Rua de Gomes Freire, em Lisboa, composto por um conjunto de 12 edifícios implantados numa área de 11 064 m2, que se encontra inscrito na matriz predial da freguesia de São Jorge de Arroios sob o artigo [número] e omisso na respectiva conservatória do registo predial, confrontando a norte com a Rua da Escola Superior de Medicina Veterinária, a sul com o edifício dos Serviços de Identificação e Polícia Judiciária, a nascente com as traseiras dos prédios com frente para a Rua da Escola Superior de Medicina Veterinária e a poente com a Rua de Gomes Freire, com duas entradas sem número, cujas instalações se encontravam afectas à Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
 
 O referido imóvel destina-se à instalação dos serviços da Directoria Nacional e da Directoria de Lisboa da Polícia Judiciária, em cumprimento de um dos objectivos estabelecidos pelo XVII Governo Constitucional para a área da justiça, designadamente a modernização do sistema judicial e a criação de novos equipamentos para os serviços da justiça.
 
@@ -118,7 +120,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao Instituto de Gestão Financeira e Infra-Estruturas da Justiça, I. P., do prédio urbano sito na Rua de Gomes Freire, em Lisboa, composto por um conjunto de 12 edifícios implantados numa área de 11 064 m2, que se encontra inscrito na matriz predial da freguesia de São Jorge de Arroios sob o artigo 2102 e omisso na respectiva conservatória do registo predial, confrontando a norte com a Rua da Escola Superior de Medicina Veterinária, a sul com o edifício dos Serviços de Identificação e Polícia Judiciária, a nascente com as traseiras dos prédios com frente para a Rua da Escola Superior de Medicina Veterinária e a poente com a Rua de Gomes Freire, com duas entradas sem número.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao Instituto de Gestão Financeira e Infra-Estruturas da Justiça, I. P., do prédio urbano sito na Rua de Gomes Freire, em Lisboa, composto por um conjunto de 12 edifícios implantados numa área de 11 064 m2, que se encontra inscrito na matriz predial da freguesia de São Jorge de Arroios sob o artigo [número] e omisso na respectiva conservatória do registo predial, confrontando a norte com a Rua da Escola Superior de Medicina Veterinária, a sul com o edifício dos Serviços de Identificação e Polícia Judiciária, a nascente com as traseiras dos prédios com frente para a Rua da Escola Superior de Medicina Veterinária e a poente com a Rua de Gomes Freire, com duas entradas sem número.
 
 2.º Reconhecer o interesse público da cessão, em virtude de o imóvel se destinar à instalação dos serviços da Directoria Nacional e da Directoria de Lisboa da Polícia Judiciária.
 

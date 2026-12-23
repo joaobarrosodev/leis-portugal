@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ Atento o exposto, propõe-se a V. Ex.ª que seja submetido à Câmara Municipal,
 
 Tem competência para decidir sobre este assunto a Exm.ª Câmara Municipal ao abrigo do estatuído na alínea q) do n.º 1 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a nova redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504) de 11 de Janeiro, conjugado com o n.º 5 do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 06 de Fevereiro".
 
-Sobre este assunto recaiu, em 2009-02-27, o acordo do Sr. Director do Departamento de Obras Municipais e Transportes, Eng.º Valdemar Magalhães de Sousa.
+Sobre este assunto recaiu, em 2009-02-27, o acordo do Sr. Director do Departamento de Obras Municipais e Transportes, Eng.º [nome].
 
 O Senhor Presidente da Câmara Municipal, Dr. Fernando Horácio Moreira Pereira de Melo, proferiu o seguinte despacho:
 

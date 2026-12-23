@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 809/2001 - AP
 
-Deliberação n.º 809/2001 - AP. - Por deliberação do conselho de administração de 21 de Março de 2001, foi autorizada a prática de regime de horário acrescido ao enfermeiro Joaquim Jorge Ferreira Ramos, pelo período de seis meses, com início em 1 de Abril de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 809/2001 - AP. - Por deliberação do conselho de administração de 21 de Março de 2001, foi autorizada a prática de regime de horário acrescido ao enfermeiro [nome], pelo período de seis meses, com início em 1 de Abril de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Março de 2001. - A Administradora-Delegada, Isabel Tavares Branco.

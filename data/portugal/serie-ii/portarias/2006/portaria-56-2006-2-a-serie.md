@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais NAV:
 
 Major:
 
-CAP NAV ADCN 050018-G, Vasco Nuno Ribeiro dos Santos, EMGFA.
+CAP NAV ADCN [número], [nome], EMGFA.
 
-CAP NAV Q 062297-E, José Alberto da Silva Nogueira, BA 6.
+CAP NAV Q [número], [nome], BA 6.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ NAV 045066-K, Luís Filipe da Silva Neto, verificada em 20 de Outubro de 2005.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ NAV [número], [nome], verificada em 20 de Outubro de 2005.
 
 Contam a antiguidade e os efeitos administrativos desde 20 de Outubro de 2005.
 

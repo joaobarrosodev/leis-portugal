@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -627,15 +629,15 @@ O presente regulamento entra em vigor no ano letivo de 2015-2016.
 
 a) Residência da Penha, situada no Campus Universitário da Penha da Universidade do Algarve, em Faro, com 106 camas em quartos duplos e individuais de ocupação feminina. Dispõe ainda de um quarto adaptado para Estudantes com Necessidades Educativas Especiais (ENEE);
 
-b) Residência Albacor, situada na Rua Brites de Almeida, n.º 25, no centro de Faro, com 67 camas em quartos duplos e individuais de ocupação feminina;
+b) Residência Albacor, situada na Rua [morada], no centro de Faro, com 67 camas em quartos duplos e individuais de ocupação feminina;
 
-c) Residência de Berlim, situada na Rua de Berlim, n.º 79, próximo do Campus da Penha, com 43 camas em quartos individuais de ocupação masculina;
+c) Residência de Berlim, situada na Rua [morada], próximo do Campus da Penha, com 43 camas em quartos individuais de ocupação masculina;
 
 d) Residência Ferragial - Lote 16, situada na Rua D. Teresa Ramalho Ortigão, junto à Polícia de Segurança Pública de Faro, com 84 camas em apartamentos, com 7 quartos duplos por apartamento de ocupação feminina;
 
 e) Residência Ferragial Lote 17, situada na Rua D. Teresa Ramalho Ortigão, junto à Policia de Segurança Publica de Faro, com 84 camas em apartamentos, com 7 quartos duplos por apartamento de ocupação masculina;
 
-f) Residência Edifício Oásis, situada na Estrada Nacional 125, 7.º A; 9.º A; 11.º A e 13.º A, com 28 camas em apartamentos, com 2 quartos duplos e 1 triplo, por apartamento de ocupação feminina;
+f) Residência Edifício Oásis, situada na Estrada [morada] A; 9.º A; 11.º A e 13.º A, com 28 camas em apartamentos, com 2 quartos duplos e 1 triplo, por apartamento de ocupação feminina;
 
 g) Residência Lote E, situada na Rua das Hortênsias com 56 camas em apartamentos, com 7 quartos duplos por apartamento de ocupação feminina e 28 camas em apartamentos, com 7 quartos duplos por apartamento, de ocupação masculina;
 

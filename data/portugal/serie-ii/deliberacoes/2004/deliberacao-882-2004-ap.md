@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 882/2004 - AP. - Por deliberação do presidente do conselho de administração da Administração Regional de Saúde do Norte de 18 de Março de 2004:
 
-Margarida Maria da Silva Moutinho e Rosa Branca Azevedo Oliveira Vieira - autorizadas as renovações dos contratos de trabalho a termo certo, celebrados ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, na categoria de cozinheira e com efeitos a 29 de Fevereiro e 2 de Março de 2004, respectivamente. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizadas as renovações dos contratos de trabalho a termo certo, celebrados ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, na categoria de cozinheira e com efeitos a 29 de Fevereiro e 2 de Março de 2004, respectivamente. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 15 de Abril de 2004. - Pelo Conselho de Administração, o Vogal Executivo, Luís Matias.

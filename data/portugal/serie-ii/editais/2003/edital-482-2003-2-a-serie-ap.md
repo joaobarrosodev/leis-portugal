@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,6 +110,6 @@ O citado Regulamento entra em vigor 15 dias após a data da publicação do pres
 
 Para conhecimento geral, publica-se o presente edital e outros de igual teor, edital que também vai ser afixado no átrio do edifício dos Paços do Município, em todos os edifícios sede das juntas de freguesia e nos demais lugares públicos do costume.
 
-E eu, Lucinda Simões, chefe da Divisão Administrativa e Financeira, o subscrevi.
+E eu, [nome], chefe da Divisão Administrativa e Financeira, o subscrevi.
 
 14 de Maio de 2003. - O Presidente da Câmara, Luís Manuel da Silva Azevedo.

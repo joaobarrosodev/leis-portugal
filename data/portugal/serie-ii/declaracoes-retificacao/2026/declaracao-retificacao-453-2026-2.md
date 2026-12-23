@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 82, de 28 de abril de 2026, o Despacho n.º 5521/2026, de 22 de abril, retifica-se que onde se lê:
 
-«nomeio como consultora da Casa Civil a licenciada Rita Isabel Teixeira Cerqueira, com efeitos a 2 de maio de 2026, fixando-lhe os abonos previstos nos n.os1 e 2 do artigo 20.º do referido diploma em 80 % dos abonos de idêntica natureza estabelecidos para o cargo de assessor»
+«nomeio como consultora da Casa Civil a licenciada [nome], com efeitos a 2 de maio de 2026, fixando-lhe os abonos previstos nos n.os1 e 2 do artigo 20.º do referido diploma em 80 % dos abonos de idêntica natureza estabelecidos para o cargo de assessor»
 
 deve ler-se:
 
-«nomeio como consultora da Casa Civil a licenciada Rita Isabel Teixeira Cerqueira, com efeitos a 1 de junho de 2026, fixando-lhe os abonos previstos nos n.os1 e 2 do artigo 20.º do referido diploma em 100 % dos abonos de idêntica natureza estabelecidos para o cargo de assessor».
+«nomeio como consultora da Casa Civil a licenciada [nome], com efeitos a 1 de junho de 2026, fixando-lhe os abonos previstos nos n.os1 e 2 do artigo 20.º do referido diploma em 100 % dos abonos de idêntica natureza estabelecidos para o cargo de assessor».
 
 20 de maio de 2026. - A Secretária-Geral, Ana Cristina Baptista.
 

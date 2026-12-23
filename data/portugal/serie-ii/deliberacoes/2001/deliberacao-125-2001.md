@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ validation:
 
 Deliberação n.º 125/2001. - 1 - Ao abrigo do artigo 8.º, n.º 3, dos Estatutos do INPI - Instituto Nacional da Propriedade Industrial (aprovados pelo [Decreto-Lei n.º 400/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/400-1998-191557), de 17 de Dezembro, e alterados pelo [Decreto-Lei n.º 520/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/520-1999-632392), de 10 de Dezembro), bem como dos artigos 35.º a 41.º do Código do Procedimento Administrativo, de acordo com a sua estrutura orgânica, aprovada pela [Portaria n.º 939/99](https://diariodarepublica.pt/dr/detalhe/portaria/939-1999-692217) (2.ª série), de 26 de Agosto de 1999 (e publicada no Diário da República, 2.ª série, n.º 208, de 6 de Setembro), e tendo em conta os regulamentos internos em vigor, o conselho de administração delibera delegar, com o poder de subdelegar, nos termos e para os efeitos do artigo 8.º, n.º 1, alínea c), dos Estatutos:
 
-1.1 - No presidente do conselho de administração, Dr. Jaime Serrão Andrez, e sem prejuízo do que se dispõe no artigo 12.º dos Estatutos, todas as competências para dirigir as Direcções de Patentes e de Informática (incluindo, nomeadamente, o exercício dos poderes de direcção propriamente dito, de supervisão e excluindo o do poder disciplinar), para promover e coordenar as relações com a Comissão de Fiscalização e para dirigir o processo de Modernização Administrativa do INPI.
+1.1 - No presidente do conselho de administração, Dr. [nome], e sem prejuízo do que se dispõe no artigo 12.º dos Estatutos, todas as competências para dirigir as Direcções de Patentes e de Informática (incluindo, nomeadamente, o exercício dos poderes de direcção propriamente dito, de supervisão e excluindo o do poder disciplinar), para promover e coordenar as relações com a Comissão de Fiscalização e para dirigir o processo de Modernização Administrativa do INPI.
 
 1.1.1 - Quanto à Direcção de Patentes, decidirá, entre o mais, no âmbito dos correspondentes direitos privativos de propriedade industrial (designadamente em matéria de patentes, modelos de utilidade, desenhos ou modelos e topografias de produtos semicondutores), em especial no que se refira à sua constituição, modificação ou extinção.
 
-1.2 - Na vogal do conselho de administração, Dr.ª Maria Leonor Mendes da Trindade, todas as competências para dirigir as Direcções de Estudos e de Políticas de Inovação, de Organização e Gestão e de Informação (incluindo, nomeadamente, o exercício dos poderes de direcção propriamente dito, de supervisão e excluindo o do poder disciplinar).
+1.2 - Na vogal do conselho de administração, Dr.ª [nome], todas as competências para dirigir as Direcções de Estudos e de Políticas de Inovação, de Organização e Gestão e de Informação (incluindo, nomeadamente, o exercício dos poderes de direcção propriamente dito, de supervisão e excluindo o do poder disciplinar).
 
 1.2.1 - No âmbito da sua competência em sede de Recursos Humanos decidirá, entre o mais, acerca da gestão corrente de assuntos relativos a todo o pessoal ao serviço do INPI, qualquer que seja a origem e natureza da sua relação laboral.
 
-1.3 - No vogal do conselho de administração Dr. Carlos Maria Blasques da Rosa Leal todas as competências para dirigir a Direcção de Marcas (incluindo, nomeadamente, o exercício dos poderes de direcção propriamente dito, de supervisão e excluindo o do poder disciplinar), decidindo, entre o mais, no âmbito de direitos privativos de propriedade industrial, de registo nacional, comunitário e internacional, referentes a sinais distintivos do comércio (designadamente marcas, nomes e insígnias de estabelecimento, logótipos, recompensas, denominações de origem e indicações geográficas), em especial no que se refira à sua constituição, modificação ou extinção.
+1.3 - No vogal do conselho de administração Dr. [nome] todas as competências para dirigir a Direcção de Marcas (incluindo, nomeadamente, o exercício dos poderes de direcção propriamente dito, de supervisão e excluindo o do poder disciplinar), decidindo, entre o mais, no âmbito de direitos privativos de propriedade industrial, de registo nacional, comunitário e internacional, referentes a sinais distintivos do comércio (designadamente marcas, nomes e insígnias de estabelecimento, logótipos, recompensas, denominações de origem e indicações geográficas), em especial no que se refira à sua constituição, modificação ou extinção.
 
 2 - É revogada uma deliberação de 10 de Fevereiro de 2000 do conselho de administração sobre delegações de competências, publicada sob o n.º 274/2000, no Diário da República, 2.ª série, n.º 74, de 28 de Março, do mesmo ano.
 

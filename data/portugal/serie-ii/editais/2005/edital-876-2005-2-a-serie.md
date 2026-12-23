@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,18 +162,18 @@ Presidente - presidente do Instituto Politécnico de Lisboa ou em quem este dele
 
 Vogais efectivos:
 
-Doutor Carlos Manuel Pereira Cabrita, professor catedrático do quadro da Universidade da Beira Interior.
+Doutor [nome], professor catedrático do quadro da Universidade da Beira Interior.
 
-Doutora Zita Maria Almeida do Vale, professora-coordenadora com agregação do quadro do Instituto Superior de Engenharia do Porto.
+Doutora [nome], professora-coordenadora com agregação do quadro do Instituto Superior de Engenharia do Porto.
 
-Doutor José Américo Dias Pinto, professor-coordenador do quadro do Instituto Superior de Engenharia de Coimbra.
+Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Coimbra.
 
-Doutor Victor Manuel Fernandes Mendes, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Doutor José Carlos Lourenço Quadrado, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Licenciado Constantino Sopa Soares, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Licenciado [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Vogal suplente - Mestre Fernando Manuel Fernandes Melício, professor-coordenador do quadro de Instituto Superior de Engenharia de Lisboa.
+Vogal suplente - Mestre [nome], professor-coordenador do quadro de Instituto Superior de Engenharia de Lisboa.
 
 27 de Setembro de 2005. - A Presidente do Conselho Directivo, Maria Ana Carvalho Viana Baptista.

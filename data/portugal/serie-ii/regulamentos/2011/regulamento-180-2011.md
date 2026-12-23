@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -8858,7 +8860,7 @@ f) As associações ou fundações culturais, sociais, religiosas ou recreativas
 
 a) O prédio construído, reconstruído, alterado ou ampliado se destine a habitação própria e permanente, por um período de 10 anos;
 
-b) O prédio construído, reconstruído, alterado ou ampliado se situe na área interior delimitada, a Sul, pelo Rio Douro e nos restantes quadrantes pelas Ruas D. Pedro V, Vilar, D. Manuel II, Rosário, Boa Hora, Aníbal Cunha, Boavista, Barão Forrester, Serpa Pinto, Constituição, Santos Pousada, Fernandes Tomás, Ferreira Cardoso, Joaquim António Aguiar, Duque de Saldanha, Gomes Freire, Alameda das Fontaínhas e Calçada da Corticeira, incluindo os terrenos localizados no exterior desta área que confrontem com os arruamentos indicados.
+b) O prédio construído, reconstruído, alterado ou ampliado se situe na área interior delimitada, a Sul, pelo Rio Douro e nos restantes quadrantes pelas Ruas D. Pedro V, Vilar, [nome], Rosário, Boa Hora, [nome], Boavista, [nome], [nome], Constituição, [nome], [nome], [nome], [nome], Duque de Saldanha, [nome], Alameda das [nome], incluindo os terrenos localizados no exterior desta área que confrontem com os arruamentos indicados.
 
 2 - Se os beneficiários da isenção prevista no número anterior pretenderem vender o prédio, antes de decorrido o mencionado período de 10 anos, ou atribuir outro destino que não o de habitação própria e permanente, perdem o direito à isenção, sujeitando-se ao pagamento das respectivas taxas.
 
@@ -11252,7 +11254,7 @@ Existem, no entanto, duas excepções àquele sentido: a primeira, em que a taxa
 
 Cemitérios
 
-Na generalidade as taxas devidas pela prestação de serviços nos cemitérios municipais (Agramonte e Prado do Repouso) suportam um coeficiente de benefício que se faz reflectir na esfera do particular e que está intrinsecamente associado ao serviço prestado pelo município num contexto de escassez de espaços públicos afectos à actividade cemiterial.
+Na generalidade as taxas devidas pela prestação de serviços nos cemitérios municipais ([nome]) suportam um coeficiente de benefício que se faz reflectir na esfera do particular e que está intrinsecamente associado ao serviço prestado pelo município num contexto de escassez de espaços públicos afectos à actividade cemiterial.
 
 Não obstante, existem taxas sobre as quais recai um coeficiente de incentivo/desincentivo, consoante a tipologia de serviço que é prestado e as opções políticas definidas em matéria de higiene pública e de gestão dos cemitérios municipais.
 
@@ -11444,7 +11446,7 @@ Fundamentação: Esta isenção fundamenta-se na promoção de actividades de in
 
 a) O prédio construído, reconstruído, alterado ou ampliado se destine a habitação própria e permanente, por um período de 10 anos;
 
-b) O prédio construído, reconstruído, alterado ou ampliado se situe na área interior delimitada, a Sul, pelo Rio Douro e nos restantes quadrantes pelas Ruas D. Pedro V, Vilar, D. Manuel II, Rosário, Boa Hora, Aníbal Cunha, Boavista, Barão Forrester, Serpa Pinto, Constituição, Santos Pousada, Fernandes Tomás, Ferreira Cardoso, Joaquim António Aguiar, Duque de Saldanha, Gomes Freire, Alameda das Fontaínhas e Calçada da Corticeira, incluindo os terrenos localizados no exterior desta área que confrontem com os arruamentos indicados.
+b) O prédio construído, reconstruído, alterado ou ampliado se situe na área interior delimitada, a Sul, pelo Rio Douro e nos restantes quadrantes pelas Ruas D. Pedro V, Vilar, [nome], Rosário, Boa Hora, [nome], Boavista, [nome], [nome], Constituição, [nome], [nome], [nome], [nome], Duque de Saldanha, [nome], Alameda das [nome], incluindo os terrenos localizados no exterior desta área que confrontem com os arruamentos indicados.
 
 Fundamentação: A fundamentação desta isenção radica na intenção de promoção e incentivo à habitação própria e permanente dos jovens e no objectivo de reabilitação dos prédios situados dentro da zona delimitada no presente artigo, com vista à revitalização e rejuvenescimento desta área que se encontra fortemente abandonada.
 

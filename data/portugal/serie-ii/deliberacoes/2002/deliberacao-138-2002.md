@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 138/2002
 
-Deliberação n.º 138/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/DOLI/98, de 9 de Janeiro de 2002, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Castro Rodrigues, sita na Rua do Capitão Leitão, 21-A, freguesia de Almada, concelho de Almada, distrito de Setúbal, formulado em 10 de Janeiro de 2001, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, e considerando que:
+Deliberação n.º 138/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/DOLI/98, de 9 de Janeiro de 2002, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia [nome], sita na Rua [morada], freguesia de Almada, concelho de Almada, distrito de Setúbal, formulado em 10 de Janeiro de 2001, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, e considerando que:
 
 Para o local pretendido não existe aberto concurso para instalação de farmácia (n.º 16.º, n.º 1, da citada portaria);
 
@@ -98,6 +100,6 @@ Que não houve qualquer outra candidatura à pretendida transferência;
 
 Que foram ouvidas a ARS e a Câmara Municipal interessadas, tendo os respectivos pareceres sido favoráveis à transferência;
 
-delibera deferir o pedido de transferência da Farmácia Castro Rodrigues, para o Centro Comercial Almada Forum, Estrada do Caminho Municipal, 1001, localidade de Vale de Mourelos, freguesia do Feijó, concelho de Almada, distrito de Setúbal, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+delibera deferir o pedido de transferência da Farmácia [nome], para o Centro Comercial Almada Forum, Estrada do Caminho Municipal, 1001, localidade de Vale de Mourelos, freguesia do Feijó, concelho de Almada, distrito de Setúbal, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
 30 de Janeiro de 2002. - O Presidente do Conselho de Administração, Vasco Maria.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 774/2006. - Por deliberação do conselho científico da Escola Superior de Enfermagem de Ponta Delgada reunido em 28 de Abril de 2006:
 
-Maria José Garoupa Albergaria Bicudo, professora-coordenadora - autorizada a dispensa de serviço docente no período compreendido entre 28 de Abril e 22 de Julho de 2006, ao abrigo do artigo 36.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
+[nome], professora-coordenadora - autorizada a dispensa de serviço docente no período compreendido entre 28 de Abril e 22 de Julho de 2006, ao abrigo do artigo 36.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
 31 de Maio de 2006. - A Presidente do Conselho Directivo, Maria Amélia Meireles Lima da Costa Peres Correia.

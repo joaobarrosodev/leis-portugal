@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Faz-se público que, o Conselho de Administração do Centro Hospitalar Universi
 
 1:
 
-1.1 - Na Presidente, Ana Paula Mecheiro de Almeida Martins Silvestre Correia
+1.1 - Na Presidente, [nome]
 
 1.1.1 - O Conselho Estratégico.
 
@@ -125,7 +127,7 @@ Faz-se público que, o Conselho de Administração do Centro Hospitalar Universi
 
 1.1.9 - Gabinete Jurídico.
 
-1.1.10 - Parque de Saúde Pulido Valente.
+1.1.10 - Parque de Saúde [nome].
 
 1.2 - E, ainda:
 
@@ -193,7 +195,7 @@ Faz-se público que, o Conselho de Administração do Centro Hospitalar Universi
 
 2:
 
-2.1 - No Vogal executivo e Diretor Clínico, Rui António Rocha Tato Marinho
+2.1 - No Vogal executivo e Diretor Clínico, [nome]
 
 2.1.1 - Direção Clínica.
 
@@ -285,7 +287,7 @@ Faz-se público que, o Conselho de Administração do Centro Hospitalar Universi
 
 3:
 
-3.1 - No Vogal executivo e Enfermeiro Diretor, José Alexandre dos Santos Abrantes
+3.1 - No Vogal executivo e Enfermeiro Diretor, [nome]
 
 3.1.1 - Direção de Enfermagem.
 
@@ -325,7 +327,7 @@ Faz-se público que, o Conselho de Administração do Centro Hospitalar Universi
 
 4:
 
-4.1 - Na Vogal executiva, Catarina Duarte Galhardo Baptista
+4.1 - Na Vogal executiva, [nome]
 
 4.1.1 - Área de Contratualização Interna/externa e Controlo de Gestão.
 
@@ -367,11 +369,11 @@ Faz-se público que, o Conselho de Administração do Centro Hospitalar Universi
 
 4.2.1.10 - Autorizar a participação de trabalhadores em júris de concursos noutras instituições;
 
-4.2.1.11 - Substituir o Vogal André Filipe de Sousa da Trindade Ferreira, nas suas ausências e impedimentos.
+4.2.1.11 - Substituir o Vogal [nome], nas suas ausências e impedimentos.
 
 5:
 
-5.1 - No Vogal executivo, André Filipe de Sousa da Trindade Ferreira
+5.1 - No Vogal executivo, [nome]
 
 5.1.1 - Área dos Planos de Investimento.
 
@@ -417,7 +419,7 @@ Faz-se público que, o Conselho de Administração do Centro Hospitalar Universi
 
 5.2.1.14 - Autorizar a assistência médica de grande especialização no estrangeiro, nos termos da legislação em vigor;
 
-5.2.1.15 - Substituir a Vogal Catarina Duarte Galhardo Baptista, nas suas ausências e impedimentos.
+5.2.1.15 - Substituir a Vogal [nome], nas suas ausências e impedimentos.
 
 5.2.2 - Relativamente às áreas e serviços sob a sua gestão:
 
@@ -435,13 +437,13 @@ Faz-se público que, o Conselho de Administração do Centro Hospitalar Universi
 
 6 - O Conselho de Administração pode delegar nos Vogais, as áreas e pelouros não mencionados na presente deliberação cuja competência não se encontre legal ou regulamentarmente atribuída, bem como aquelas que gestionariamente venham a ser criadas/definidas de caráter transitório ou permanente, integradas ou não, ainda que em anexo, ao regulamento interno do CHULN, e dele fazendo parte integrante.
 
-7 - A vogal Executiva, Dr.ª Catarina Galhardo Baptista, fica imbuída dos poderes de delegação de assinatura, quando a tal houver lugar, no que respeita às competências constantes de 1.4.
+7 - A vogal Executiva, Dr.ª [nome], fica imbuída dos poderes de delegação de assinatura, quando a tal houver lugar, no que respeita às competências constantes de 1.4.
 
 8 - Ficam os membros do Conselho de Administração autorizados a subdelegar as competências acima delegadas no pessoal dirigente e de chefia que deles depende, nos termos do disposto no artigo 46.º do Novo Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e de harmonia com o disposto no artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, que aprovou o Estatuto do Serviço Nacional de Saúde, na sua redação atual, das mesmas devendo ser dado conhecimento ao Conselho de Administração, mensalmente, mediante a apresentação de uma listagem dos despachos proferidos ao abrigo da presente delegação.
 
 9 - As competências acima delegadas compreendem os poderes para representar o CHULN na outorga dos respetivos contratos, quando a estes houver lugar, nos termos dos artigos 76.º e 71.º n.º 2, ambos do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto.
 
-10 - As competências da presidente do conselho de administração, nas suas ausências ou impedimentos, são exercidas pelo vogal e diretor clínico, Rui António Rocha Tato Marinho, pelo vogal e enfermeiro diretor, José Alexandre dos Santos Abrantes, pela vogal executiva, Catarina Duarte Galhardo Baptista, e pelo vogal executivo, André Filipe de Sousa da Trindade Ferreira, por esta respetiva ordem na ausência ou impedimento do vogal que o precede.
+10 - As competências da presidente do conselho de administração, nas suas ausências ou impedimentos, são exercidas pelo vogal e diretor clínico, [nome], pelo vogal e enfermeiro diretor, [nome], pela vogal executiva, [nome], e pelo vogal executivo, [nome], por esta respetiva ordem na ausência ou impedimento do vogal que o precede.
 
 11 - A presente deliberação produz efeitos à data de 19 de junho de 2023.
 

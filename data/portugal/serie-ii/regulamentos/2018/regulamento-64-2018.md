@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ validation:
 
 # Regulamento n.º 64/2018
 
-A Egas Moniz - Cooperativa de Ensino Superior, CRL, entidade instituidora da Escola Superior de Saúde Egas Moniz (ESSEM), ao abrigo do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, torna público a alteração ao [Regulamento n.º 270/2014](https://diariodarepublica.pt/dr/detalhe/regulamento/270-2014-25709563), de 27 de junho, publicado no Diário da República n.º 122 referente ao Concurso Especial de Acesso e Ingresso de Estudantes Internacionais na ESSEM, após aprovação pelos órgãos competentes deste estabelecimento de ensino.
+A Egas Moniz - Cooperativa de Ensino Superior, CRL, entidade instituidora da Escola Superior de Saúde [nome] (ESSEM), ao abrigo do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, torna público a alteração ao [Regulamento n.º 270/2014](https://diariodarepublica.pt/dr/detalhe/regulamento/270-2014-25709563), de 27 de junho, publicado no Diário da República n.º 122 referente ao Concurso Especial de Acesso e Ingresso de Estudantes Internacionais na ESSEM, após aprovação pelos órgãos competentes deste estabelecimento de ensino.
 
 12 de janeiro de 2018. - O Presidente da Direção, José João Baltazar Mendes.
 
@@ -119,7 +121,7 @@ Regulamento do Concurso Especial de Acesso e Ingresso de Estudantes Internaciona
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento disciplina o concurso especial de acesso e ingresso do estudante internacional à Escola Superior de Saúde Egas Moniz, adiante designada por ESSEM, ao abrigo do disposto no artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na sua redação atual.
+O presente Regulamento disciplina o concurso especial de acesso e ingresso do estudante internacional à Escola Superior de Saúde [nome], adiante designada por ESSEM, ao abrigo do disposto no artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na sua redação atual.
 
 ###### Artigo 2.º — Âmbito
 

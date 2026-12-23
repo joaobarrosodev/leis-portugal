@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,9 +104,9 @@ Considerando que:
 
 Neste enfoque, dando cumprimento ao ponto n.º 8-C e 8-D da ata 2/2025 de 31/03/2025 da Sessão do Conselho Administrativo do C.S.M., renovam-se as Comissões de serviço, com efeitos a 01 de maio de 2025, no cargo de Assessores dos Gabinetes de Apoio aos Magistrados Judiciais:
 
-Adriana Isabel Reis Carvalho Morão - Tribunal Judicial da Comarca de Lisboa Norte
+[nome] - Tribunal Judicial da Comarca de Lisboa Norte
 
-Bárbara Dourado Mendes Mourão Sacur - Tribunal Judicial da Comarca de Lisboa Oeste
+[nome] - Tribunal Judicial da Comarca de Lisboa Oeste
 
 O estatuto remuneratório dos designados corresponde à quarta posição remuneratória da carreira geral de técnico superior, nos termos definidos no artigo 31.º do [Decreto-Lei n.º 49/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2014-571615), de 27 de março.
 

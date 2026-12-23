@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:225353960:por
 title: Despacho (extrato) n.º 12543/2023
 short_title: null
-summary: Exonera da Polícia de Segurança Pública o agente principal M/154909, Tiago Rebelo de Pina
+summary: Exonera da Polícia de Segurança Pública o agente principal M/[número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 12543/2023
 
-Por ter consolidado a mobilidade na categoria, no mapa de pessoal do Instituto de Informática, é exonerado da PSP, o Agente Principal M/154909 Tiago Rebelo de Pina, do Comando Metropolitano do Porto, com efeitos a 01-10-2023.
+Por ter consolidado a mobilidade na categoria, no mapa de pessoal do Instituto de Informática, é exonerado da PSP, o Agente Principal M/[número] [nome], do Comando Metropolitano do Porto, com efeitos a 01-10-2023.
 
 21-11-2023. - O Diretor do DRH, Dr. Manuel João, técnico superior.
 

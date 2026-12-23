@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Considerando a recente aposentação do vice presidente do Instituto Politécnico de Lisboa, Professor Doutor Manuel Mendes da Cruz, a quem tinham sido delegadas pelo Conselho de Gestão competências para autorizar despesas e pagamentos através da deliberação tomada na sua reunião de 29 de dezembro de 2010, publicada no Diário da República, 2.ª série, n.º 85, de 03 de maio, sob o n.º 1098/2011;
 
-Considerando que, por despacho do Presidente do IPL n.º 17-IPL/2012 foi nomeado como vice presidente do Instituto o professor Coordenador Manuel de Almeida Correia que substitui o Professor Manuel Mendes da Cruz no Conselho de Gestão;
+Considerando que, por despacho do Presidente do IPL n.º 17-IPL/2012 foi nomeado como vice presidente do Instituto o professor Coordenador [nome] que substitui o Professor Manuel Mendes da Cruz no Conselho de Gestão;
 
 Considerando a necessidade de manter a dinâmica de celeridade e eficácia nos processos de autorização de despesas e de pagamentos relativos aos compromissos assumidos pelo Instituto, designadamente no que respeita a aquisição de bens e serviços;
 
@@ -104,6 +106,6 @@ O Conselho de Gestão do Instituto Politécnico de Lisboa na sua reunião de 29.
 
 Deliberou, ainda, ratificar todos os atos que se inseriram no âmbito da presente delegação que tenham sido praticados pelo professor Manuel Almeida Correia, desde a sua nomeação até à presente data.
 
-29 de fevereiro de 2012. - O Conselho de Gestão: Luís Manuel Vicente Ferreira - Manuel Almeida Correia - António José Carvalho Marques.
+29 de fevereiro de 2012. - O Conselho de Gestão: [nome] - Manuel Almeida Correia - [nome].
 
 205832416

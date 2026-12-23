@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1192,7 +1194,7 @@ b) O adjudicatário deverá estar identificado como fornecedor do Município de 
 
 2 - Os titulares de cargos políticos, dirigentes ou responsáveis que assumam compromissos em violação do previsto na presente lei incorrem em responsabilidade civil, criminal, disciplinar e financeira, sancionatória e ou reintegratória, nos termos do n.º 1 do artigo 11.º da Lei dos Compromissos e Pagamentos em Atraso.
 
-###### Artigo 82.º — Assunção de Compromissos
+###### Artigo 82.º — [nome]
 
 1 - Os titulares de cargos políticos, dirigentes e responsáveis não podem assumir compromissos que excedam os fundos disponíveis, conforme o previsto na alínea f) do artigo 3.º da Lei dos Compromissos e Pagamentos em Atraso;
 
@@ -1848,7 +1850,7 @@ g) Assegurar a gestão dos armazéns em articulação com as Unidades Orgânicas
 
 3 - Após conferência e validação dos bens e documentos, os mesmos deverão ser lançados na aplicação informática de Gestão de Stocks e reportados à Secção de Contabilidade, Património e Aprovisionamento.
 
-###### Artigo 134.º — Saída de Bens
+###### Artigo 134.º — [nome]
 
 1 - Os Serviços elaboram as requisições internas de material de stock mediante as suas necessidades, remetendo-as para a Secção de Contabilidade, Património e Aprovisionamento a fim de ser verificada a existência em stock.
 

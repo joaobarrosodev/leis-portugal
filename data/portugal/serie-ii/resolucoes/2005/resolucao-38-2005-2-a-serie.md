@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Assim:
 
 Ao abrigo do artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear como coordenador nacional da Estratégia de Lisboa o Prof. Doutor José Carlos das Dores Zorrinho, o qual fica na dependência directa do Primeiro-Ministro.
+1 - Nomear como coordenador nacional da Estratégia de Lisboa o Prof. [nome], o qual fica na dependência directa do Primeiro-Ministro.
 
 2 - Definir as seguintes missões do coordenador da Estratégia de Lisboa:
 

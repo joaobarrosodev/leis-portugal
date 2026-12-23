@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 439/2000 (2.ª série)
 
-Edital n.º 439/2000 (2.ª série). - Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
+Edital n.º 439/2000 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
 
 1 - Está aberto concurso documental para o recrutamento de um professor-adjunto para a Escola Superior de Tecnologia e Gestão de Mirandela deste Instituto para o Departamento de Informática e Comunicações, área científica de Sistemas de Informação, Especialização em Gestão de Informação, pelo prazo de 30 dias seguidos a partir da publicação do presente edital no Diário da República, a que poderão concorrer:
 
@@ -156,12 +158,12 @@ Entrevista.
 
 7 - O júri terá a seguinte constituição:
 
-Presidente - Prof. Doutor Luís Amaral, professor associado da Universidade do Minho.
+Presidente - Prof. [nome], professor associado da Universidade do Minho.
 
 Vogais:
 
-Prof. Doutor José Afonso Moreno Bulas Cruz, professor associado da Universidade de Trás-os-Montes e Alto Douro.
+Prof. [nome], professor associado da Universidade de Trás-os-Montes e Alto Douro.
 
-Prof. Doutor Joaquim José Borges Gouveia, professor associado da Universidade de Aveiro.
+Prof. [nome], professor associado da Universidade de Aveiro.
 
 6 de Junho de 2000. - O Presidente, Dionísio Afonso Gonçalves.

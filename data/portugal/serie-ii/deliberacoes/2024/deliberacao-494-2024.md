@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:860667396:por
 title: Deliberação n.º 494/2024
 short_title: null
-summary: Nomeação da licenciada Maria Cristina Dinis Gonçalves, em regime de substituição, como coordenadora da Unidade de
-  Apoio à Gestão das Lojas AIMA Norte e Centro III.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora da Unidade de Apoio à Gestão das Lojas
+  AIMA Norte e Centro III.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Maria Cristina Dinis Gonçalves, em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Norte e Centro III (UAGLANC III), na dependência hierárquica da Direção de Serviços de Gestão das Lojas AIMA Norte e Centro, do Departamento de Acesso Omnicanal da AIMA, I. P.
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Norte e Centro III (UAGLANC III), na dependência hierárquica da Direção de Serviços de Gestão das Lojas AIMA Norte e Centro, do Departamento de Acesso Omnicanal da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído, à Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Norte e Centro III (UAGLANC III), o cargo de dirigente intermédio de 3.º grau.
 
@@ -111,22 +113,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 Nota curricular
 
-Maria Cristina Dinis Gonçalves, nascida a [data], em Bragança
-
-Licenciada em Psicologia pelo ISLA - Instituto Superior de Línguas e Administração (2008)
-
-Técnica Superior na AIMA - Agência para a Integração, Migrações e Asilo, (01/11/2023 até à presente data);
-
-Técnica Superior no Serviço de Estrangeiros e Fronteiras (2019-2023);
-
-Assistente Técnica no Serviço de Estrangeiros e Fronteiras (2009-2019);
-
-Especialista Adjunta Estagiária no Serviço de Estrangeiros e Fronteiras (2004-2008);
-
-Técnica profissional de 2.ª Classe - Serviço de Estrangeiros e Fronteiras (2000-2004);
-
-[Louvor n.º 315/2015](https://diariodarepublica.pt/dr/detalhe/louvor/315-2015-67637603), de 19 de junho de 2015, por proposta do Sr. Diretor Nacional do Serviço de Estrangeiros e Fronteiras (SEF)
-
-Formadora na área social - diversas entidades (2017 a 2023); Assistente Administrativa no Centro Regional de Segurança Social de Bragança (1998 a 2000); Técnica de contabilidade (1995-1998).
+[…]
 
 317537143

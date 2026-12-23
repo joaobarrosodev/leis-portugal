@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 773/2026/2
 
-Por ter saído com inexatidão o [Aviso n.º 16869/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/16869-2026-1144687329) (Diário da República, 2.ª série, n.º 129, de 7 de julho de 2026), retifica-se que a publicação referente a «Adélia Maria Silva Neto Amorim, Técnica Superior de 2.ª Classe» não deve ser considerada sob o título «JUSTIÇA», mas sim sob «TRIBUNAL DE CONTAS».
+Por ter saído com inexatidão o [Aviso n.º 16869/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/16869-2026-1144687329) (Diário da República, 2.ª série, n.º 129, de 7 de julho de 2026), retifica-se que a publicação referente a «[nome], Técnica Superior de 2.ª Classe» não deve ser considerada sob o título «JUSTIÇA», mas sim sob «TRIBUNAL DE CONTAS».
 
 31 de agosto de 2026. - A Diretora-Adjunta, Ana Brígida Nunes.
 

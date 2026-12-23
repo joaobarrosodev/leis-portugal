@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 163/2016
 
-A Ponte de Parada, sobre o rio Cávado, liga os concelhos de Amares e Vieira do Minho nos lugares de Aldeia e Dornas. Construída em 1908-1909, de acordo com o sistema Hennebique, cuja concessionária em Portugal era a empresa construtora Moreira de Sá & Malevez, é, atualmente, a segunda ponte mais antiga em betão armado existente no nosso país e uma das mais antigas da Europa.
+A Ponte de Parada, sobre o rio Cávado, liga os concelhos de Amares e Vieira do Minho nos lugares de Aldeia e Dornas. Construída em 1908-1909, de acordo com o sistema Hennebique, cuja concessionária em Portugal era a empresa construtora [nome] & Malevez, é, atualmente, a segunda ponte mais antiga em betão armado existente no nosso país e uma das mais antigas da Europa.
 
 Lançada sobre um vale encaixado entre as serras de São Mamede e do Couto, é constituída por duas costelas em arco, ligadas entre si nas secções onde assentam os montantes que sustentam as vigas do tabuleiro, destinado a vencer um vão de 33 metros. Os encontros, assentes na rocha, são em alvenaria de granito, reforçada em 1961. A ponte encontra-se enquadrada por uma impressionante paisagem de montanha.
 

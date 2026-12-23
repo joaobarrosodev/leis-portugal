@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:849173:por
 title: Deliberação n.º 3223/2008
 short_title: null
-summary: Cessação da comissão de serviço da licenciada Paula Cristina Nunes Leitão Valente Venâncio Monsanto
+summary: Cessação da comissão de serviço da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do conselho directivo do Instituto Nacional de Medicina Legal, I. P., em sessão de 20 de Novembro de 2008:
 
-Licenciada Paula Cristina Nunes Leitão Valente Venâncio Monsanto - autorizada a cessação da comissão de serviço no cargo de directora do Serviço de Toxicologia Forense da Delegação do Centro do INML, I. P., a seu pedido, com efeitos a 24 de Novembro de 2008. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Licenciada [nome] - autorizada a cessação da comissão de serviço no cargo de directora do Serviço de Toxicologia Forense da Delegação do Centro do INML, I. P., a seu pedido, com efeitos a 24 de Novembro de 2008. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 24 de Novembro de 2008. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

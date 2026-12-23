@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ Nos termos do n.º 1 do artigo 27.º da Lei Orgânica do Banco de Portugal, apro
 
 4 de setembro de 2014. - Pelo Primeiro-Ministro, Paulo Sacadura Cabral Portas, Vice-Primeiro-Ministro.
 
-António Varela
+[nome]
 
 Formação e experiência académica:
 
@@ -147,7 +149,7 @@ Atividade Profissional:
 
 - Integrou a representação em Lisboa do banco de investimento da UBS AG, inicialmente como Executive Director e, a partir de 2007, como Managing Director (2000-2009);
 
-- Sucessivamente Diretor, Diretor Central Adjunto, Diretor Central e Diretor Geral Adjunto do Banco Comercial Português, tendo dirigido a prestação de serviços financeiros (Corporate e Project Finance) daquele Grupo (Banco Cisf e Millenium Investment Bank, de que foi membro da Comissão Diretiva) (1995-2000);
+- Sucessivamente Diretor, Diretor Central Adjunto, Diretor Central e Diretor Geral Adjunto do Banco Comercial Português, tendo dirigido a prestação de serviços financeiros (Corporate e Project Finance) daquele Grupo (Banco [nome], de que foi membro da Comissão Diretiva) (1995-2000);
 
 - Vogal do primeiro Conselho Diretivo da CMVM - Comissão do Mercado de Valores Mobiliários (1991-1995);
 
@@ -157,7 +159,7 @@ Atividade Profissional:
 
 - Ao longo da carreira diversas atividades em Consultoria, Conferências, e cargos pro-bono.
 
-Hélder Rosalino
+[nome]
 
 Formação e experiência académica:
 
@@ -165,7 +167,7 @@ Formação e experiência académica:
 
 Atividade Profissional:
 
-- É quadro do Banco de Portugal desde 1994, exercendo presentemente as funções de Diretor do departamento responsável pela emissão monetária e pela gestão da Filial e da Rede Regional do Banco. É membro efetivo do Comité da Emissão de Notas do Banco Central Europeu, sendo ainda representante do Banco de Portugal no Euro Coin Subcommittee da Comissão Europeia e na European Banknote Conferece.
+- É quadro do Banco de Portugal desde 1994, exercendo presentemente as funções de Diretor do departamento responsável pela emissão monetária e pela gestão da Filial e da Rede Regional do Banco. É membro efetivo do Comité da Emissão de Notas do Banco Central Europeu, sendo ainda representante do Banco de Portugal no Euro [nome] da Comissão Europeia e na European [nome].
 
 - Anteriormente foi Diretor do departamento de gestão de recursos humanos do Banco de Portugal, assumindo em simultâneo as responsabilidades pelo planeamento estratégico, pela comunicação interna e pelo desenvolvimento organizacional. Foi ainda presidente da Comissão de Acompanhamento dos Planos de Pensões do Banco de Portugal e da Comissão de Gestão do Fundo Social dos Empregados do Banco de Portugal, entre outras responsabilidades técnicas e de gestão exercidas em vários departamentos do Banco nos últimos 20 anos.
 

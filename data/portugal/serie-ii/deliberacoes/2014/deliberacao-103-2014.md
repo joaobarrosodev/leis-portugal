@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1128250:por
 title: Deliberação n.º 103/2014
 short_title: null
-summary: Designação da licenciada Lúcia Conceição Ferreira de Sousa para o cargo de coordenadora - dirigente intermédio de
-  2.º grau, do Gabinete de Recuperação de Crédito
+summary: Designação da licenciada [nome] para o cargo de coordenadora - dirigente intermédio de 2.º grau, do Gabinete de Recuperação
+  de Crédito
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,13 +119,13 @@ Assim, e considerando:
 
 A necessidade de assegurar a regularidade do exercício de funções do Gabinete de Recuperação de Crédito, até à concretização dos procedimentos necessários ao recrutamento para o respetivo cargo de dirigente intermédio de 2.º grau do IHRU, IP;
 
-Que a técnica superior Lúcia Conceição Ferreira de Sousa possui:
+Que a técnica superior [nome] possui:
 
 a. Licenciatura em Gestão e mais de seis anos de experiência profissional na carreira para cujo provimento é exigível uma licenciatura;
 
 b. Experiência profissional em funções de direção intermédia e reconhecida competência e aptidão para o exercício de funções de direção, coordenação e controlo, correspondendo ao perfil pretendido e evidenciado na nota curricular em anexo à presente Deliberação, da qual faz parte integrante;
 
-Designo, em regime de substituição, para o cargo de direção intermédia de 2.º Grau - Coordenadora do Gabinete de Recuperação de Crédito - a Licenciada Lúcia Conceição Ferreira de Sousa, nos termos dos artigos 20.º, 21.º e 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com as alterações introduzidas pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril e [64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro.
+Designo, em regime de substituição, para o cargo de direção intermédia de 2.º Grau - Coordenadora do Gabinete de Recuperação de Crédito - a Licenciada [nome], nos termos dos artigos 20.º, 21.º e 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com as alterações introduzidas pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril e [64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro.
 
 A presente deliberação produz efeitos a 01 de janeiro de 2014.
 
@@ -131,78 +133,6 @@ A presente deliberação produz efeitos a 01 de janeiro de 2014.
 
 ## ANEXO — Nota curricular
 
-Nome: Lúcia Conceição Ferreira de Sousa
-
-Data de Nascimento: [data]
-
-Estado Civil: Casada
-
-Habilitações literárias: Licenciatura em Gestão de Empresas, pela Universidade Lusíada;
-
-Formação Profissional:
-
-"Como Falar em Público" ano 2013;
-
-"O Novo Código dos Contratos Públicos" ano 2008;
-
-"Ação de Formação Profissional de Inglês" ano 2008
-
-"O Novo Regime Jurídico do Arrendamento Urbano" ano 2006;
-
-"Gestão de Crédito e Controlo de Gestão e Performance" ano 1999;
-
-Atividade profissional:
-
-De junho 2012 a dezembro 2013
-
-Análise e Tratamento dos processos do Gabinete de Recuperação de Crédito;
-
-Negociação com os promotores das soluções que se revelem adequadas para cada caso;
-
-Elaboração de propostas a apresentar para decisão superior;
-
-Análise mensal dos indicadores de crédito vencido;
-
-Avaliação dos promotores a reportar à central de risco de crédito do Banco de Portugal;
-
-Elaboração com a Direção de Gestão Financeira dos relatórios trimestrais e anuais do crédito do IHRU;
-
-De setembro de 2007 a maio 2012
-
-Responsável pela elaboração dos relatórios de incumprimento e provisões do risco geral de crédito do ex-INH;
-
-Implementação e monitorização do "Tableau de Bord" do crédito, análise de desvios e apresentação de propostas de correção;
-
-Responsável pela informação de crédito a fornecer aos auditores externos;
-
-De setembro de 1996 a junho de 2007
-
-Responsável pela área de Crédito a Empresas, Cooperativas e Câmaras da Direção de Gestão Financeira do ex-INH. Reportando ao Diretor Financeiro.
-
-Coordenação de uma equipa de Técnicos (14), a quem competia a gestão e acompanhamento de todo o crédito concedido pelo Instituto;
-
-Promover a divulgação interna da informação pertinente à gestão em articulação com as outras áreas de negócio;
-
-Colaboração com elementos a fornecer para a elaboração do relatório de atividades;
-
-Verificação dos pressupostos legais de concessão dos financiamentos do INH e na vertente financeira, aplicáveis aos contratos financiados por outras Instituições de Crédito;
-
-De julho 1994 a setembro 1996
-
-Apoio na elaboração do orçamento do IGAPHE;
-
-Análise das candidaturas do Incentivo ao Arrendamento a Jovens;
-
-1988 a 1989
-
-Professora do ensino secundário às disciplinas de Contabilidade Geral e Documentação e Legislação Comercial.
-
-Trabalhos a destacar:
-
-Em 06/05/1999 Elaborou, em conjunto com o Diretor Financeiro, o Manual de procedimentos a implementar no setor de crédito.
-
-Em 13/04/1998 Participou como Membro do Júri do PRÉMIO INH. O Júri tem como função eleger os melhores empreendimentos de habitação, analisando-os numa ótica de Custo Vs. Qualidade. O Júri é constituído por representantes da Ordem dos Engenheiros, Ordem dos Arquitetos, do LNEC, da Associação de Municípios e de Associações de Industriais do Sector;
-
-Em 29/02/1996 Integrou a equipa para a implementação e desenvolvimento do software do Sistema de Gestão de Contratos do ex-INH.
+[…]
 
 207548694

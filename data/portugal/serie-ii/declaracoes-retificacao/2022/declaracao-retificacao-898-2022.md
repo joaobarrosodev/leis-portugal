@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 192, de 4 de outubro de 2022, o [Despacho n.º 11712/2022](https://diariodarepublica.pt/dr/detalhe/despacho/11712-2022-201834427), retifica-se onde se lê:
 
-«Presidente - Doutor Nuno Paulo Ferreira Henriques, professor coordenador do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.»
+«Presidente - Doutor [nome], professor coordenador do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.»
 
 deve ler-se:
 
-«Presidente - mestre especialista Nuno Paulo Ferreira Henriques, professor coordenador do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.»
+«Presidente - mestre especialista [nome], professor coordenador do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.»
 
 18 de outubro de 2022. - O Vice-Presidente do Instituto Politécnico de Lisboa, Prof. Doutor António José da Cruz Belo.
 

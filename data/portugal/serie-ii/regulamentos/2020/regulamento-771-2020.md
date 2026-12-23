@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ Estes eram os principais motivos para a Direção da Egas Moniz sentir, de há m
 
 Para este adiamento muito contribuiu que os dois estatutos do ensino superior particular e cooperativo, tanto o de 1989 como o de 1994, bem como o atual regime jurídico das instituições de ensino superior, de 2007, criassem expectativas quanto à implementação da regulação do regime do pessoal docente e de investigação das instituições privadas que, até agora, ainda não foi aprovado.
 
-Contudo, considerando a alteração do reconhecimento de interesse público do Instituto Superior de Ciências da Saúde Egas Moniz, operada pelo [Decreto-Lei n.º 155/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2017-114420279), de 28 de dezembro, para Instituto Universitário Egas Moniz, que veio introduzir um conjunto de novas exigências pedagógicas e científicas, tanto ao nível da avaliação e acreditação institucional, como por força do novo enquadramento legal, não era saudável adiar por mais tempo a aprovação no IUEM de um regulamento de carreira docente universitária.
+Contudo, considerando a alteração do reconhecimento de interesse público do Instituto Superior de Ciências da Saúde [nome], operada pelo [Decreto-Lei n.º 155/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2017-114420279), de 28 de dezembro, para Instituto Universitário Egas Moniz, que veio introduzir um conjunto de novas exigências pedagógicas e científicas, tanto ao nível da avaliação e acreditação institucional, como por força do novo enquadramento legal, não era saudável adiar por mais tempo a aprovação no IUEM de um regulamento de carreira docente universitária.
 
 Até porque o próprio desenvolvimento científico do País e a formação e atração de recursos humanos altamente qualificados, designadamente aqueles habilitados com o grau de doutor, vieram nivelar os critérios de recrutamento, seleção e promoção pelas boas práticas internacionais.
 
@@ -134,7 +136,7 @@ Neste âmbito, consideram-se como grandes orientações do regulamento da carrei
 
 Foram estes os desafios e as premissas que estiveram na origem do regulamento de carreira docente universitária no IUEM, o qual, respeitando o regime legal em vigor, contempla, designadamente, as especificidades do Instituto e da respetiva entidade instituidora, nomeadamente, a sua história, a sua natureza cooperativa, a sua missão e os valores que fazem dele uma instituição ímpar no panorama do ensino superior português.
 
-Assim, vem a Egas Moniz - Cooperativa de Ensino Superior, CRL, adiante designada, abreviadamente, por Egas Moniz, de conformidade com os seus estatutos, como entidade instituidora do Instituto Universitario Egas Moniz, que é uma instituição orientada para a criação, transmissão e difusão da cultura, do saber e da ciência e tecnologia, de conformidade com o estatuído no [Decreto-Lei n.º 155/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2017-114420279), de 28 de dezembro, que procedeu à alteração do seu reconhecimento público, que, adiante, é designado, abreviadamente, por IUEM ou Instituto.
+Assim, vem a Egas Moniz - Cooperativa de Ensino Superior, CRL, adiante designada, abreviadamente, por Egas Moniz, de conformidade com os seus estatutos, como entidade instituidora do Instituto Universitario [nome], que é uma instituição orientada para a criação, transmissão e difusão da cultura, do saber e da ciência e tecnologia, de conformidade com o estatuído no [Decreto-Lei n.º 155/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2017-114420279), de 28 de dezembro, que procedeu à alteração do seu reconhecimento público, que, adiante, é designado, abreviadamente, por IUEM ou Instituto.
 
 E considerando o disposto na Lei de Bases do Sistema Educativo - [Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de Outubro - nomeadamente nos seus artigo 11.º, n.º 2 c), 18.º e 57.º, no Regime Jurídico das Instituições do Ensino Superior - [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro - nomeadamente nos seus artigos 1.º, 52.º, 53.º e 138.º e seguintes e ainda o Estatuto da Carreira Docente Universitária - [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de novembro - nomeadamente nos seus artigos 63.º, 74.º-A, 83.º-A;
 

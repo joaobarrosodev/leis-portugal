@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1528618:por
 title: Deliberação n.º 3177/2009
 short_title: null
-summary: Reinício de funções do assistente técnico João Luís Carvalho Loureiro
+summary: Reinício de funções do assistente técnico [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P. (INML, I. P.), proferida em sessão de 12.10.2009:
 
-João Luís Carvalho Loureiro, assistente técnico da carreira geral de assistente técnico, em regime de mobilidade especial na Secretaria-Geral do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas, autorizado o reinício de funções a título transitório, no INML, I. P. - Gabinete Médico-Legal de Aveiro, nos termos do artigo 33.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, em regime de mobilidade interna na categoria, pelo prazo de um ano, com efeitos a partir de 16.11.2009.
+[nome], assistente técnico da carreira geral de assistente técnico, em regime de mobilidade especial na Secretaria-Geral do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas, autorizado o reinício de funções a título transitório, no INML, I. P. - Gabinete Médico-Legal de Aveiro, nos termos do artigo 33.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, em regime de mobilidade interna na categoria, pelo prazo de um ano, com efeitos a partir de 16.11.2009.
 
 17 de Novembro de 2009. - O Director do Departamento de Administração Geral, Carlos Dias.
 

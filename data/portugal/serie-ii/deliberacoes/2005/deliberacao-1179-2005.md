@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1179/2005. - Por deliberação de 6 de Julho de 2005 do conselho científico da Escola Superior de Educação do Instituto Politécnico de Viseu:
 
-Dr. Luís Filipe Bandeira Calheiros, professor-adjunto do Instituto Politécnico de Viseu - Escola Superior de Educação - autorizada a dispensa de serviço ao abrigo do artigo 36.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, no período de 1 de Fevereiro a 31 de Julho de 2006.
+Dr. [nome], professor-adjunto do Instituto Politécnico de Viseu - Escola Superior de Educação - autorizada a dispensa de serviço ao abrigo do artigo 36.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, no período de 1 de Fevereiro a 31 de Julho de 2006.
 
 9 de Agosto de 2005. - A Chefe de Divisão, Raquel Margarida Cortez Vaz.

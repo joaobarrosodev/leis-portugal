@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836524296:por
 title: Portaria n.º 15/2024
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 2.ª classe, ao Tenente-Coronel Carlos André Rodrigues da Silva Costa
-  Carneiro
+summary: Louva e concede a Medalha da Defesa Nacional, 2.ª classe, ao Tenente-Coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +88,9 @@ validation:
 
 # Portaria n.º 15/2024
 
-Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o 106833-E, Tenente-Coronel, Engenheiro Eletrotécnico, Carlos André Rodrigues da Silva Costa Carneiro, pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais demonstradas, ao longo dos últimos anos, nas funções que lhe foram confiadas na Direção-Geral de Recursos da Defesa Nacional.
+Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o [número], Tenente-Coronel, Engenheiro Eletrotécnico, [nome], pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais demonstradas, ao longo dos últimos anos, nas funções que lhe foram confiadas na Direção-Geral de Recursos da Defesa Nacional.
 
-O Tenente-Coronel Carlos Carneiro é um experiente oficial superior, de distinta educação e sólida formação militar e humana, metódico, com elevado espírito de missão que granjeia unânime admiração, de enorme competência e reconhecida craveira intelectual, irrepreensível sentido de dever, que tem superado, com brio e devoção, todos os desafios que lhe foram colocados, desenvolvendo uma valiosa ação na preparação, acompanhamento, execução e coordenação das tarefas e dos projetos sob a sua responsabilidade.
+O Tenente-Coronel [nome] é um experiente oficial superior, de distinta educação e sólida formação militar e humana, metódico, com elevado espírito de missão que granjeia unânime admiração, de enorme competência e reconhecida craveira intelectual, irrepreensível sentido de dever, que tem superado, com brio e devoção, todos os desafios que lhe foram colocados, desenvolvendo uma valiosa ação na preparação, acompanhamento, execução e coordenação das tarefas e dos projetos sob a sua responsabilidade.
 
 Merece também particular relevo a sua capacidade de relacionamento com os diferentes interlocutores das entidades que integram o Ministério da Defesa Nacional, que se revelou essencial para a prossecução das suas atividades, permitindo, deste modo, um forte impulso para a consolidação de importantes áreas de atuação da Defesa Nacional.
 
@@ -97,9 +98,9 @@ Em particular, salienta-se o seu extraordinário desempenho ao nível da coorden
 
 Destacam-se, ainda, as suas funções na qualidade de representante nacional da parceria NSPA/COMMIT, assim como as de perito aeronáutico nas auditorias de certificação NATO AQAP realizadas às empresas do tecido empresarial nacional, cuja experiência e sólidos conhecimentos técnicos muito contribuíram para a prossecução dos interesses da Defesa Nacional.
 
-Pelas razões expostas, manifesto o meu reconhecimento público pelas excecionais qualidades pessoais e profissionais evidenciadas no desempenho das suas funções pelo Tenente-Coronel Carlos Carneiro, que tem contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões expostas, manifesto o meu reconhecimento público pelas excecionais qualidades pessoais e profissionais evidenciadas no desempenho das suas funções pelo Tenente-Coronel [nome], que tem contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), na sua redação atual, concedo a Medalha da Defesa Nacional, 2.ª classe, ao 106833-E, Tenente-Coronel, Engenheiro Eletrotécnico, Carlos André Rodrigues da Silva Costa Carneiro.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), na sua redação atual, concedo a Medalha da Defesa Nacional, 2.ª classe, ao [número], Tenente-Coronel, Engenheiro Eletrotécnico, [nome].
 
 4 de dezembro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

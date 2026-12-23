@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1354/2001 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 18 de Junho de 2001:
 
-Carlos Alberto Guerra Lameiras - nomeado definitivamente para a categoria de técnico de 2.ª classe da carreira de engenheiro técnico do quadro de pessoal deste Hospital, a que corresponde o índice 285, escalão 1, da estrutura remuneratória da referida carreira. Esta nomeação produz efeitos a 6 de Março de 2001, data da reunião do júri de avaliação e classificação do estágio, na qual deliberou estarem preenchidos os requisitos bastantes para a dispensa do estágio.
+[nome] - nomeado definitivamente para a categoria de técnico de 2.ª classe da carreira de engenheiro técnico do quadro de pessoal deste Hospital, a que corresponde o índice 285, escalão 1, da estrutura remuneratória da referida carreira. Esta nomeação produz efeitos a 6 de Março de 2001, data da reunião do júri de avaliação e classificação do estágio, na qual deliberou estarem preenchidos os requisitos bastantes para a dispensa do estágio.
 
 20 de Junho de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

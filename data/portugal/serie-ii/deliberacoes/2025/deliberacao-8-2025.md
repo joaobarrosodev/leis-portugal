@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -361,7 +363,7 @@ Participação em fóruns internacionais sobre estatística representando Portug
 
 Cooperação para o desenvolvimento dos sistemas estatísticos de outros países, em particular dos países de língua portuguesa, quer a nível bilateral, quer no quadro da CPLP, respeitando compromissos assumidos.
 
-A execução do Plano de Atividades para 2025 do INE e das EDC prevê 791 trabalhadores/as: - INE: 687 trabalhadores/as (técnicos superiores especialistas em estatística, assistentes técnicos e assistentes operacionais), de acordo com o mapa de pessoal 2025. - EDC: 104 trabalhadores/as no seu conjunto afetos à função estatística.
+A execução do Plano de Atividades para 2025 do [nome] prevê 791 trabalhadores/as: - INE: 687 trabalhadores/as (técnicos superiores especialistas em estatística, assistentes técnicos e assistentes operacionais), de acordo com o mapa de pessoal 2025. - EDC: 104 trabalhadores/as no seu conjunto afetos à função estatística.
 
 A execução do presente Plano de Atividades envolverá um custo total orçamentado em 46,519 milhões de euros:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 673/2026/2
 
-Por ter sido publicado com inexatidão, procede-se à retificação do Despacho n.º 9618/2026, publicado no Diário da República, 2.ª série, n.º 146, de 30 de julho de 2026, relativo à designação em comissão de serviço do licenciado António Miguel Viegas Simão, para exercer o cargo de diretor de Serviços de Comunicação e Informática.
+Por ter sido publicado com inexatidão, procede-se à retificação do Despacho n.º 9618/2026, publicado no Diário da República, 2.ª série, n.º 146, de 30 de julho de 2026, relativo à designação em comissão de serviço do licenciado [nome], para exercer o cargo de diretor de Serviços de Comunicação e Informática.
 
 Assim, onde se lê «Direção de Serviços Jurídicos e de Contencioso» deve ler-se «Direção de Serviços de Comunicação e Informática».
 

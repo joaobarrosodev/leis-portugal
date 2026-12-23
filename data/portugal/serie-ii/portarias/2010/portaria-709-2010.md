@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1519321:por
 title: Portaria n.º 709/2010
 short_title: null
-summary: Abate ao quadro do 1SAR INF 30171893, Luís Carvalho
+summary: Abate ao quadro do 1SAR INF [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Portaria n.º 709/2010
 
-Por portaria de 09 de Setembro de 2010 do Ajudante General do Exército, no uso da delegação de competências conferida pelo [Despacho n.º 4316/2007](https://diariodarepublica.pt/dr/detalhe/despacho/4316-2007-2526910) de 22 de Setembro de 2006 de S. Ex.ª o GEN CEME, inserto no Diário da República, 2.ª série, n.º 49, de 9 de Março de 2007, é abatido aos Quadros Permanentes o 1SAR INF NIM 30171893 Luís Filipe André de Carvalho da UALE, nos termos do n.º 7 do Artigo 206.º conjugado com a alínea e) do n.º 1 do Artigo 170.º, ambos do EMFAR, a partir de 02 de Agosto de 2010, por o ter requerido.
+Por portaria de 09 de Setembro de 2010 do Ajudante General do Exército, no uso da delegação de competências conferida pelo [Despacho n.º 4316/2007](https://diariodarepublica.pt/dr/detalhe/despacho/4316-2007-2526910) de 22 de Setembro de 2006 de S. Ex.ª o GEN CEME, inserto no Diário da República, 2.ª série, n.º 49, de 9 de Março de 2007, é abatido aos Quadros Permanentes o 1SAR INF NIM [número] [nome], nos termos do n.º 7 do Artigo 206.º conjugado com a alínea e) do n.º 1 do Artigo 170.º, ambos do EMFAR, a partir de 02 de Agosto de 2010, por o ter requerido.
 
 DARH em Porto, 21 de Setembro de 2010. - O Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
 

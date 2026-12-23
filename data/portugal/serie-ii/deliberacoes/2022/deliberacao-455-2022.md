@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Nos termos e para os efeitos do disposto no artigo 44.º do Código do Procedime
 
 I - Quanto aos pelouros operacionais:
 
-Na presidente, Catarina Maria Alves Arizmendi Filipe, supervisionar e coordenar a gestão de todos os Serviços da ULSLA, E. P. E. e, em especial, dos seguintes Serviços, Gabinetes/unidades e Comissões de Apoio Técnico, praticando para tal os atos considerados necessários:
+Na presidente, [nome], supervisionar e coordenar a gestão de todos os Serviços da ULSLA, E. P. E. e, em especial, dos seguintes Serviços, Gabinetes/unidades e Comissões de Apoio Técnico, praticando para tal os atos considerados necessários:
 
 a) Serviço de Gestão de Recursos Humanos;
 
@@ -132,7 +134,7 @@ m) Em articulação com outros membros:
 
 i) Gabinete de Planeamento e Controlo de Gestão, em articulação com a direção clínica.
 
-No vogal executivo, Pedro Filipe Figueira Machado Ruas, supervisionar e coordenar a gestão dos seguintes Serviços, Gabinetes/Unidades e Comissões de Apoio Técnico, praticando para tal os atos considerados necessários:
+No vogal executivo, [nome], supervisionar e coordenar a gestão dos seguintes Serviços, Gabinetes/Unidades e Comissões de Apoio Técnico, praticando para tal os atos considerados necessários:
 
 a) Serviço de Gestão Financeira e Patrimonial;
 
@@ -150,7 +152,7 @@ g) Em articulação com outros membros:
 
 i) Apoio à Gestão dos Serviços Farmacêuticos em articulação com o Diretor Clínico para a área dos Cuidados de Saúde Hospitalares.
 
-No vogal executivo com funções de diretor clínico para a área dos Cuidados de Saúde Hospitalares, José António Santana de Sousa e Costa, supervisionar e coordenar a gestão dos seguintes Serviços, Gabinetes/Unidades e Comissões de Apoio Técnico:
+No vogal executivo com funções de diretor clínico para a área dos Cuidados de Saúde Hospitalares, [nome], supervisionar e coordenar a gestão dos seguintes Serviços, Gabinetes/Unidades e Comissões de Apoio Técnico:
 
 i) Todos os Serviços e Unidades integrados nos Cuidados de Saúde Hospitalares;
 
@@ -196,7 +198,7 @@ x) Unidade Coordenadora Funcional da Diabetes, em articulação com a vogal exec
 
 xi) Conselho Técnico dos Técnicos Superiores de Diagnóstico Terapêutico, em articulação com a vogal executiva, diretora clínica da área dos cuidados de saúde primários.
 
-Na vogal executiva com funções de diretora clínica para a área dos cuidados de saúde primários Maria Cecília Gil Lopes, supervisionar e coordenar a gestão dos seguintes Departamentos, Serviços, Gabinetes/Unidades e Comissões de Apoio Técnico:
+Na vogal executiva com funções de diretora clínica para a área dos cuidados de saúde primários [nome], supervisionar e coordenar a gestão dos seguintes Departamentos, Serviços, Gabinetes/Unidades e Comissões de Apoio Técnico:
 
 a) Departamento de Cuidados de Saúde Primários;
 
@@ -236,7 +238,7 @@ x) Serviço Social, em articulação com o vogal executivo, diretor clínico da 
 
 xi) Conselho Coordenador da Avaliação do Desempenho da carreira médica, em articulação com o vogal executivo, diretor clínico da área dos cuidados de saúde hospitalares.
 
-No vogal executivo e enfermeiro diretor, José Manuel Lúcio Chora, sem prejuízo das competências próprias previstas no artigo 10.º dos estatutos, supervisionar e coordenar a gestão dos seguintes Serviços, Gabinetes/Unidades e Comissões de Apoio Técnico:
+No vogal executivo e enfermeiro diretor, [nome], sem prejuízo das competências próprias previstas no artigo 10.º dos estatutos, supervisionar e coordenar a gestão dos seguintes Serviços, Gabinetes/Unidades e Comissões de Apoio Técnico:
 
 a) Direção de Enfermagem;
 
@@ -270,7 +272,7 @@ c) Gabinete de Comunicação e Imagem.
 
 II - Quanto aos poderes delegados:
 
-Na presidente, Catarina Maria Alves Arizmendi Filipe:
+Na presidente, [nome]:
 
 i) Outorgar individualmente, contratos, protocolos, memorandos, propostas ou praticar atos necessários à execução de deliberações do Conselho de Administração subscrevendo os documentos necessários e convenientes à prossecução desses fins;
 
@@ -282,7 +284,7 @@ iv) Autorizar a despesa inerente ao recurso à prestação de cuidados no exteri
 
 v) Decidir sobre queixas apresentadas pelos utentes e seus familiares e em articulação com as direções clínicas e de enfermagem;
 
-vi) Acionar, em articulação com o Vogal Executivo Pedro Filipe Figueira Machado Ruas, o Plano de Emergência Interna e de Catástrofe;
+vi) Acionar, em articulação com o Vogal Executivo [nome], o Plano de Emergência Interna e de Catástrofe;
 
 vii) No âmbito da gestão de recursos humanos e da formação:
 
@@ -318,7 +320,7 @@ Autorizar a anulação de faturas, por proposta do Gabinete Jurídico e Contenci
 
 Autorizar os reembolsos das quantias devidas pela ULSLA, E. P. E., indevidamente cobradas.
 
-No vogal executivo, Pedro Filipe Figueira Machado Ruas:
+No vogal executivo, [nome]:
 
 i) Acionar em articulação com a Presidente do Conselho de Administração, o Plano de Emergência Interna e de Catástrofe;
 
@@ -364,7 +366,7 @@ Tomar as medidas necessárias para o regular funcionamento dos equipamentos;
 
 Garantir a tomada de decisões que visem a concretização do estipulado no plano de eficiência energética.
 
-No vogal executivo e diretor clínico para a área de cuidados hospitalares, José António Santana de Sousa e Costa, sem prejuízo das competências próprias previstas no artigo 9.º dos estatutos, no âmbito das suas competências são lhe ainda delegados os seguintes poderes:
+No vogal executivo e diretor clínico para a área de cuidados hospitalares, [nome], sem prejuízo das competências próprias previstas no artigo 9.º dos estatutos, no âmbito das suas competências são lhe ainda delegados os seguintes poderes:
 
 i) Autorizar a afetação e movimentação de pessoal médico hospitalar e de clínica geral no serviço de urgência;
 
@@ -374,7 +376,7 @@ iii) Autorizar o recurso à prestação de cuidados no exterior, assinando os te
 
 iv) Autorizar as desmarcações de doentes e alterações de marcações de solicitação de recursos técnicos aplicáveis no seu tratamento e assistência.
 
-Na vogal executiva e diretora clínica para a área de cuidados de saúde primários, Maria Cecília Gil Lopes, sem prejuízo das competências próprias previstas no artigo 9.º dos estatutos, no âmbito das suas competências são lhe ainda delegados os seguintes poderes:
+Na vogal executiva e diretora clínica para a área de cuidados de saúde primários, [nome], sem prejuízo das competências próprias previstas no artigo 9.º dos estatutos, no âmbito das suas competências são lhe ainda delegados os seguintes poderes:
 
 i) Autorizar a afetação e movimentação de pessoal médico da área dos cuidados de saúde primários;
 
@@ -384,7 +386,7 @@ iii) Autorizar o recurso à prestação de cuidados no exterior, assinando os te
 
 iv) Autorizar as desmarcações de doentes e alterações de marcações de solicitação de recursos técnicos aplicáveis no seu tratamento e assistência;
 
-No vogal executivo e enfermeiro diretor, José Manuel Lúcio Chora, no âmbito dos cuidados de enfermagem primários e hospitalares:
+No vogal executivo e enfermeiro diretor, [nome], no âmbito dos cuidados de enfermagem primários e hospitalares:
 
 i) Autorizar a afetação e movimentação de pessoal de enfermagem e, de assistentes operacionais na ULSLA, E. P. E.;
 
@@ -404,7 +406,7 @@ e) Autorizar a participação em júris de concursos externos e propor os júris
 
 f) Autorizar a atribuição do Estatuto de Trabalhador-estudante, nos termos da lei e efetuar o respetivo acompanhamento.
 
-É delegada competência para a autorização de despesa acima do montante de 100.000,00(euro) (cem mil euros) e até ao montante de 250.000,00(euro) (duzentos e cinquenta mil euros - inclusive), conjuntamente, na Presidente, Catarina Maria Alves Arizmendi Filipe, e no vogal executivo Pedro Filipe Figueira Machado Ruas, ou na ausência de um destes, conjuntamente, com outro vogal executivo do Conselho de Administração.
+É delegada competência para a autorização de despesa acima do montante de 100.000,00(euro) (cem mil euros) e até ao montante de 250.000,00(euro) (duzentos e cinquenta mil euros - inclusive), conjuntamente, na Presidente, [nome], e no vogal executivo [nome], ou na ausência de um destes, conjuntamente, com outro vogal executivo do Conselho de Administração.
 
 O Conselho de Administração determina ainda que:
 

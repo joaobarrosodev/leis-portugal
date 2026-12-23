@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 700/2004 - AP. - Por deliberação dos conselhos de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo e da Administração Regional de Saúde do Centro de 28 de Janeiro e de 2 de Março de 2004, respectivamente:
 
-Maria da Graça Duarte Ribeiro, enfermeira graduada do quadro de pessoal do Hospital de Curry Cabral - autorizada a transferência na mesma categoria para a Sub-Região de Saúde de Viseu, Centro de Saúde de Sátão.
+[nome], enfermeira graduada do quadro de pessoal do Hospital de Curry Cabral - autorizada a transferência na mesma categoria para a Sub-Região de Saúde de Viseu, Centro de Saúde de Sátão.
 
 19 de Março de 2004. - O Coordenador, José Manuel Henriques Mota de Faria.

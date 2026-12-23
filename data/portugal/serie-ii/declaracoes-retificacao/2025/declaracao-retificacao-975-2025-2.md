@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,13 +107,13 @@ Assim, onde se lê:
 
 «Por meu despacho de 27 de junho de 2025, foi autorizada a renovação da comissão de serviço para o exercício de funções no Conselho Superior da Magistratura, pelo período de três anos, dos oficiais de justiça infra designados, ao abrigo da alínea a) do n.º 1 do artigo 54.º do Estatuto dos Funcionários de Justiça, aprovado pelo [Decreto-Lei n.º 343/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1999-428653), de 26 de agosto, ex vi do artigo 21.º, n.º 1, da [Lei n.º 36/2007](https://diariodarepublica.pt/dr/detalhe/lei/36-2007-636932), de 14 de agosto:
 
-Ana Cristina Santos da Cunha, escrivã auxiliar definitiva, com efeitos a 1 de março de 2025;»
+[nome], escrivã auxiliar definitiva, com efeitos a 1 de março de 2025;»
 
 deve ler-se:
 
 «Por meu despacho de 27 de junho de 2025, foi autorizada a renovação da comissão de serviço para o exercício de funções no Conselho Superior da Magistratura, pelo período de três anos, dos oficiais de justiça infra designados, ao abrigo da alínea a) do n.º 1 do artigo 54.º do Estatuto dos Funcionários de Justiça, aprovado pelo [Decreto-Lei n.º 343/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1999-428653), de 26 de agosto, ex vi do artigo 21.º, n.º 1, da [Lei n.º 36/2007](https://diariodarepublica.pt/dr/detalhe/lei/36-2007-636932), de 14 de agosto:
 
-Ana Catarina Santos da Cunha, escrivã auxiliar definitiva, com efeitos a 1 de março de 2025;»
+[nome], escrivã auxiliar definitiva, com efeitos a 1 de março de 2025;»
 
 24 de setembro de 2025. - O Vice-Presidente do Conselho Superior da Magistratura, Luís Azevedo Mendes.
 

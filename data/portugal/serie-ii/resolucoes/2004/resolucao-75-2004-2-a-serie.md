@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Resolução n.º 75/2004 (2.ª série). - Os Estatutos da Entidade Reguladora dos Serviços Energéticos (ERSE), aprovados pelo [Decreto-Lei n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2002-303200), de 12 de Abril, prevêem no seu artigo 28.º que o conselho de administração é composto por um presidente e dois vogais, devendo ser nomeados por resolução do Conselho de Ministros, sob proposta do Ministro da Economia, por um período de cinco anos.
 
-Um dos vogais do conselho de administração da ERSE, o engenheiro João José Esteves Santana, nomeado para o exercício do cargo nos termos da resolução do Conselho de Ministros n.º 21/99, de 28 de Janeiro, publicada na 2.ª série do Diário da República, de 17 de Fevereiro de 1999, cessou o seu mandato, por decurso do respectivo prazo de cinco anos, no passado dia 1 de Fevereiro, pelo que importa proceder à nomeação do seu substituto.
+Um dos vogais do conselho de administração da ERSE, o engenheiro [nome], nomeado para o exercício do cargo nos termos da resolução do Conselho de Ministros n.º 21/99, de 28 de Janeiro, publicada na 2.ª série do Diário da República, de 17 de Fevereiro de 1999, cessou o seu mandato, por decurso do respectivo prazo de cinco anos, no passado dia 1 de Fevereiro, pelo que importa proceder à nomeação do seu substituto.
 
 Considerando o disposto no artigo 5.º do Estatuto dos Gestores Públicos, aprovado pelo Decreto-Lei n.º 464/82, de 9 de Dezembro:
 
@@ -100,7 +102,7 @@ Assim:
 
 Nos termos do disposto na alínea g) do artigo 199.º da Constituição, o Conselho de Ministros, sob proposta do Ministro da Economia, resolve:
 
-1 - Nomear como vogal do conselho de administração da ERSE, pelo período de cinco anos, a licenciada Maria Margarida Corrêa de Aguiar.
+1 - Nomear como vogal do conselho de administração da ERSE, pelo período de cinco anos, a licenciada [nome].
 
 2 - Determinar que a presente resolução produz efeitos no dia seguinte ao da sua publicação.
 

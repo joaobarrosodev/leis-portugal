@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1669,7 +1671,7 @@ Compete ao Serviço de Ambiente:
 
 7) Avaliar situações de incomodidade sonora no âmbito das competências municipais e assegurar o cumprimento do Regulamento Geral sobre o Ruído;
 
-8) Colaborar na fiscalização das áreas de RAN e REN com o objectivo de assegurar a sua preservação;
+8) Colaborar na fiscalização das áreas de [nome] com o objectivo de assegurar a sua preservação;
 
 9) Assegurar a salvaguarda do património natural e paisagístico susceptível de degradação ou perda pelo exercício da actividade económica ou praticas urbanas incorrectas;
 

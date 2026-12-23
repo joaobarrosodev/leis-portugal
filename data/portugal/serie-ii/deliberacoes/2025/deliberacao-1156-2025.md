@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,13 +105,13 @@ Confirmação da delegação de competências do CD nos seus membros, assim como
 
 a) Despacho da Presidente do Conselho Diretivo da AMA, Ana Sofia Rodrigues dos Reis Mota; Despacho n.º 4332/2025, publicado no Diário da República, 2.ª série, n.º 68, de 7 de abril de 2025;
 
-b) Despacho conjunto da Presidente do Conselho Diretivo da AMA, Ana Sofia Rodrigues dos Reis Mota e do Vogal do Conselho Diretivo da AMA João Carlos Roque Fernandes; Despacho n.º 4333/2025, publicado no Diário da República, 2.ª série, n.º 68, de 7 de abril de 2025;
+b) Despacho conjunto da Presidente do Conselho Diretivo da AMA, Ana Sofia Rodrigues dos Reis Mota e do Vogal do Conselho Diretivo da [nome]; Despacho n.º 4333/2025, publicado no Diário da República, 2.ª série, n.º 68, de 7 de abril de 2025;
 
-c) Despacho do Vogal do Conselho Diretivo da AMA, João Carlos Roque Fernandes; Despacho n.º 4370/2025, publicado no Diário da República, 2.ª série, n.º 69, de 8 de abril de 2025;
+c) Despacho do Vogal do Conselho Diretivo da AMA, [nome]; Despacho n.º 4370/2025, publicado no Diário da República, 2.ª série, n.º 69, de 8 de abril de 2025;
 
-d) Despacho da Vogal do Conselho Diretivo da AMA, Mónica Catarina Pinheiro Letra; Despacho n.º 4371/2025, publicado no Diário da República, 2.ª série, n.º 69, de 8 de abril de 2025;
+d) Despacho da Vogal do Conselho Diretivo da AMA, [nome]; Despacho n.º 4371/2025, publicado no Diário da República, 2.ª série, n.º 69, de 8 de abril de 2025;
 
-e) Despacho da Vogal do Conselho Diretivo da AMA, Mónica Catarina Pinheiro Letra; Despacho n.º 9410/2025, publicado no Diário da República, 2.ª série, n.º 152, de 8 de agosto de 2025.
+e) Despacho da Vogal do Conselho Diretivo da AMA, [nome]; Despacho n.º 9410/2025, publicado no Diário da República, 2.ª série, n.º 152, de 8 de agosto de 2025.
 
 3 - Levando em consideração o n.º 2 do artigo 2.º (com a epígrafe, alteração de designação), do [Decreto-Lei n.º 96/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2025-932837040), de 21 de agosto, o qual refere que «Todas as referências feitas à AMA, I. P., constantes do [Decreto-Lei n.º 43/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2012-542864), de 23 de fevereiro, demais atos legislativos, regulamentares ou de outra natureza, consideram-se feitas à ARTE, I. P.», todas as menções à AMA, I. P. mencionadas na deliberação e nos despachos acima identificados, consideram-se efetuados na ARTE, I. P.
 

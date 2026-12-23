@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1240/2003. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 4 de Julho de 2003:
 
-Dr. Jorge Barranha Sobral - nomeado, precedendo concurso público, chefe de serviço de ORL do quadro de pessoal do Hospital de São Teotónio, S. A. (Isento de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome] - nomeado, precedendo concurso público, chefe de serviço de ORL do quadro de pessoal do Hospital de São Teotónio, S. A. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 8 de Julho de 2003. - O Chefe de Repartição de Pessoal, António Martins da Silva.

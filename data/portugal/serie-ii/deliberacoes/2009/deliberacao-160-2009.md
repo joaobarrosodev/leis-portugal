@@ -4,7 +4,7 @@ id: pt:dre:2371719:por
 title: Deliberação n.º 160/2009
 short_title: null
 summary: Nomeação para enfermeiro especialista, área de enfermagem de saúde infantil e pediátrica da carreira de enfermagem,
-  da enfermeira Amada Cristina Caleiro Matias Nascimento
+  da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 160/2009
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., datada de 23 de Dezembro de 2008, Amada Cristina Caleiro Matias Nascimento, foi nomeada na categoria de Enfermeiro Especialista, área de enfermagem de saúde infantil e pediátrica da carreira de Enfermagem, precedente concurso n.º 04/08, Interno de Acesso Limitado para provimento de um lugar na categoria de Enfermeiro Especialista, área de enfermagem de saúde infantil e pediátrica da carreira de Enfermagem, do quadro residual de pessoal do Hospital do Barlavento Algarvio, aprovado por Portaria n.º 375/03, publicada em Diário da República n.º 77, IIª Série de 1 de Abril, com efeitos à data da publicação do Diário da República.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., datada de 23 de Dezembro de 2008, [nome], foi nomeada na categoria de Enfermeiro Especialista, área de enfermagem de saúde infantil e pediátrica da carreira de Enfermagem, precedente concurso n.º 04/08, Interno de Acesso Limitado para provimento de um lugar na categoria de Enfermeiro Especialista, área de enfermagem de saúde infantil e pediátrica da carreira de Enfermagem, do quadro residual de pessoal do Hospital do Barlavento Algarvio, aprovado por Portaria n.º 375/03, publicada em Diário da República n.º 77, IIª Série de 1 de Abril, com efeitos à data da publicação do Diário da República.
 
 (Isento de Fiscalização Prévia do Tribunal de Contas)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 644/2005
 
-Deliberação n.º 644/2005. - Por deliberação de 12 de Abril de 2005 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada uma licença sem vencimento até 90 dias, ao abrigo do n.º 2 do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), ao técnico de 1.ª classe de fisioterapia da carreira de técnico de diagnóstico e terapêutica João Manuel da Cruz Martins, no período de 4 de Abril a 13 de Maio de 2005.
+Deliberação n.º 644/2005. - Por deliberação de 12 de Abril de 2005 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada uma licença sem vencimento até 90 dias, ao abrigo do n.º 2 do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), ao técnico de 1.ª classe de fisioterapia da carreira de técnico de diagnóstico e terapêutica [nome], no período de 4 de Abril a 13 de Maio de 2005.
 
 5 de Abril de 2005. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

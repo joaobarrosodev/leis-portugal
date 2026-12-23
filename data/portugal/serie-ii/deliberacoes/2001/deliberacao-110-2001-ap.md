@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 110/2001 - AP. - Por deliberação do conselho de administração do Hospital Distrital de Lagos de 18 de Dezembro de 2000:
 
-Lina Maria Gomes Ramos Malveiro, em regime de contrato de trabalho a termo certo, ao abrigo do ESNS - nomeada, provisoriamente, após concurso externo de ingresso, técnica profissional de 2.ª classe do quadro de pessoal do Hospital Distrital de Lagos. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], em regime de contrato de trabalho a termo certo, ao abrigo do ESNS - nomeada, provisoriamente, após concurso externo de ingresso, técnica profissional de 2.ª classe do quadro de pessoal do Hospital Distrital de Lagos. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 19 de Dezembro de 2000. - O Administrador-Delegado, Vítor Carvalho Mota.

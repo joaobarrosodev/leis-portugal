@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,15 +116,15 @@ Quadro de Oficiais ENGEL
 
 Tenente:
 
-ALF ENGEL 135432 K Marco André Lourenço Nunes - DMSA
+ALF ENGEL [número] K [nome] - DMSA
 
-ALF ENGEL 134724 B David Freire Lazera - DMSA
+ALF ENGEL [número] B [nome] - DMSA
 
 Quadro de Oficiais ADMAER
 
 Tenente:
 
-ALF ADMAER 135395 A Nélson Brandão Ferreira - DFFA
+ALF ADMAER [número] A [nome] - DFFA
 
 2 - As presentes promoções são realizadas ao abrigo do n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfazerem necessidades de cariz operacional da Força Aérea, nomeadamente de desempenho de funções de comando e chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional, e que são indispensáveis para o cumprimento da missão.
 
@@ -132,6 +134,6 @@ ALF ADMAER 135395 A Nélson Brandão Ferreira - DFFA
 
 5 - São integrados na posição 1 da estrutura remuneratória do respetivo posto, de acordo com o n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-31 de dezembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+31 de dezembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207695369

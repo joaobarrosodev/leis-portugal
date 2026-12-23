@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,39 +104,13 @@ Considerando:
 
 Assim, ao abrigo dos artigos 4.º e 5.º, n.º 5, dos Estatutos do Instituto do Emprego e Formação Profissional, I. P., aprovados pela [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, o Conselho Diretivo delibera designar, para a Delegação Regional do Centro, em regime de substituição e até à conclusão do respetivo procedimento concursal para recrutamento e provimento, sem prejuízo do direito de opção pelo vencimento ou retribuição base da função, cargo ou categoria de origem, conforme previsto no artigo 31.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, a seguinte trabalhadora, que detêm a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo:
 
-A doutora, Lídia Preciosa Franco Antunes de Matos Almeida, no cargo de Subdiretora de Centro do Centro de Emprego e Formação Profissional de Leiria.
+A doutora, [nome], no cargo de Subdiretora de Centro do Centro de Emprego e Formação Profissional de Leiria.
 
 A presente deliberação produz efeitos a 15 de outubro de 2026.
 
 Nota curricular
 
-Lídia Preciosa Franco Antunes de Matos Almeida
-
-Nascida a [data]
-
-Formação Académica e Específica:
-
-Doutoramento em Psicologia, Especialidade em Psicologia da Educação, pela Faculdade de Psicologia e de Ciências da Educação da Universidade de Coimbra em regime de associação com a Faculdade de Psicologia da Universidade de Lisboa.
-
-Mestrado (parte Curricular) em Psicologia Clínica Cognitiva, Comportamental e Sistémica, pela Faculdade de Psicologia e de Ciências da Educação da Universidade de Coimbra.
-
-Licenciatura em Psicologia pela Faculdade de Psicologia e de Ciências da Educação da Universidade de Coimbra.
-
-Programa de Formação em Gestão Pública (FORGEP) promovido pelo INA - Instituto Nacional de Administração, I. P.
-
-Experiência Profissional:
-
-Técnica Superior no Centro de Emprego e Formação Profissional de Leiria, do Instituto do Emprego e Formação Profissional, I. P. (desde 2016).
-
-Diretora do Centro de Emprego e Formação Profissional de Leiria do IEFP, I. P., em comissão de serviço (2015-2016).
-
-Diretora do Centro de Emprego e Formação Profissional de Leiria do IEFP, I. P., em regime de substituição (2012-2015).
-
-Diretora do Centro de Emprego de Leiria do IEFP, I. P., em regime de substituição (2012). Coordenadora do Núcleo de Acolhimento do Centro de Emprego de Leiria do IEFP, I. P., em comissão de serviço (2003 a 2007).
-
-Conselheira de Orientação Profissional do IEFP, I. P., (1997 a 2003 e 2007 a 2011) Psicóloga no Projeto HERCULES/AVE (Iniciativa Comunitária Emprego/Eixo Integra) na Sol do Ave - Associação para o Desenvolvimento Integrado do Vale do Ave (1996 - 1997). Psicóloga - Estágio no Serviço de Reeducação e Ensino da Direção-Geral de Reinserção e Serviços Prisionais - E. P. Regional de Guimarães (1995-1996). Psicóloga Clínica (1995 -1997) Formadora (1995 - 1996) e formadora interna no IEFP.IP desde 1997.
-
-Outras Experiências Relevantes: Autora e coautora de publicações na área do trabalho.
+[…]
 
 18-11-2026. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

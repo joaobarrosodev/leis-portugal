@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Onde se lê:
 
 «Por despacho de 05/10/2025 da presidente do Instituto Politécnico de Setúbal:
 
-Cátia Marina Caldeira Ferreira - autorizado o Contratação de trabalho em funções públicas a termo resolutivo certo, como Assistente convidado, em regime de Tempo parcial a 30 %, para exercer funções na Escola Superior de Educação, com a remuneração mensal de 366,99 €; assistente convidado a 30 % correspondente ao escalão 1, índice 100, pelo período de 01/10/2025 a 31/08/2026.»
+[nome] - autorizado o Contratação de trabalho em funções públicas a termo resolutivo certo, como Assistente convidado, em regime de Tempo parcial a 30 %, para exercer funções na Escola Superior de Educação, com a remuneração mensal de 366,99 €; assistente convidado a 30 % correspondente ao escalão 1, índice 100, pelo período de 01/10/2025 a 31/08/2026.»
 
 deve ler-se:
 
 «Por despacho de 05/10/2025 da presidente do Instituto Politécnico de Setúbal:
 
-Cátia Marina Caldeira Ferreira - autorizado o Contratação de trabalho em funções públicas a termo resolutivo certo, como Assistente convidado, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Educação, com a remuneração mensal de 366,99 €; assistente convidado a 30 % correspondente ao escalão 1, índice 100, pelo período de 07/10/2025 a 31/08/2026, considerando-se sem efeito a situação jurídico-funcional anterior.»
+[nome] - autorizado o Contratação de trabalho em funções públicas a termo resolutivo certo, como Assistente convidado, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Educação, com a remuneração mensal de 366,99 €; assistente convidado a 30 % correspondente ao escalão 1, índice 100, pelo período de 07/10/2025 a 31/08/2026, considerando-se sem efeito a situação jurídico-funcional anterior.»
 
 17 de novembro de 2025. - A Administradora, Dr.ª Célia Costa.
 

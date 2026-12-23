@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Para os devidos efeitos se faz público que esta Câmara Municipal em sua reuni�
 
 2 - A aquisição visa apetrechar toda a escola com mobiliário escolar, para o normal e correcto funcionamento da escola.
 
-Mais foi deliberado aprovar o Caderno de Encargos, Programa de Concurso, a lista das empresas a convidar e nomear o Júri do Concurso, nos termos propostos, ratificando o despacho da Sr.ª Vereadora Dr.ª Isabel Guerreiro, datado de 28/05/2010.
+Mais foi deliberado aprovar o Caderno de Encargos, Programa de Concurso, a lista das empresas a convidar e nomear o Júri do Concurso, nos termos propostos, ratificando o despacho da Sr.ª Vereadora Dr.ª [nome], datado de 28/05/2010.
 
 18 de Agosto de 2010. - O Presidente da Câmara, Manuel António da Luz.
 

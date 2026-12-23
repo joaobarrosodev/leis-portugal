@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 280/2013
 
-A Igreja de Nossa Senhora da Luz de Tavira constitui a única igreja-salão (hallenckirche) da região, sendo cronologicamente situável entre as suas congéneres manuelinas, datadas do primeiro quartel de Quinhentos, e as dos anos 50 do mesmo século. Anteriormente atribuída ao arquiteto régio Miguel de Arruda, são hoje cada vez mais importantes os indícios que apontam para a autoria de André de Pilarte, formado no grande estaleiro manuelino dos Jerónimos e principal responsável pela existência de um foco renascentista centrado em Tavira.
+A Igreja de Nossa Senhora da Luz de Tavira constitui a única igreja-salão (hallenckirche) da região, sendo cronologicamente situável entre as suas congéneres manuelinas, datadas do primeiro quartel de Quinhentos, e as dos anos 50 do mesmo século. Anteriormente atribuída ao arquiteto régio [nome], são hoje cada vez mais importantes os indícios que apontam para a autoria de [nome], formado no grande estaleiro manuelino dos Jerónimos e principal responsável pela existência de um foco renascentista centrado em Tavira.
 
 A fachada principal, muito alterada na sequência do terramoto de 1755, exibe ainda o cenográfico portal da empreitada original, aberto para o amplo rossio fronteiro. Elemento de grande importância para a história do templo, mas também para a História da Arte algarvia, é o portal sul, que constitui um dos principais portais manuelinos do Sotavento algarvio, apesar da sua execução tardia.
 

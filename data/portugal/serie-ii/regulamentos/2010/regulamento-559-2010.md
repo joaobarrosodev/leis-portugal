@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ De acordo com o artigo 29.º-A do [Decreto-Lei n.º 185/81](https://diariodarepu
 
 Nestes termos, ao abrigo da alínea o) do n.º 1 do artigo 92.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e alínea n) do n.º 2 do artigo 27.º dos Estatutos do IPS, promovida a discussão pública do presente regulamento e ouvido o conselho científico-Pedagógico do IPS, aprovo o Regulamento dos Concursos para a Contratação do Pessoal da Carreira Docente do Instituto Politécnico de Santarém, constante do anexo a este despacho e que dele faz parte integrante.
 
-IPS, 18 de Junho de 2010. - O Presidente, Professor-Coordenador com Agregação Jorge Alberto Guerra Justino.
+IPS, 18 de Junho de 2010. - O Presidente, Professor-Coordenador com Agregação [nome].
 
 ## ANEXO — Regulamento dos Concursos para a Contratação do Pessoal da Carreira Docente do Instituto Politécnico de Santarém
 

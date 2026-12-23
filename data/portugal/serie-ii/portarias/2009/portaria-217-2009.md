@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1395211:por
 title: Portaria n.º 217/2009
 short_title: null
-summary: Graduação em major do capitão SAR NIM 03280275, Constâncio Gusmão
+summary: Graduação em major do capitão SAR NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Por portaria de 13 de Novembro de 2008 do general Chefe do Estado-Maior do Exército, foi graduado no posto de major capelão titular, nos termos da alínea c) do n.º 3 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415) de 26 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444) de 6 de Março, o:
 
-CAP SAR 03280275 - Constâncio José da Costa Gusmão.
+CAP SAR [número] - [nome].
 
 Conta a graduação no posto de major desde 25 de Outubro de 2008, data a partir da qual lhe são devidos os respectivos vencimentos.
 

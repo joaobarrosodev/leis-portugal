@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1244712:por
 title: Deliberação n.º 1265/2011
 short_title: null
-summary: Delegação de competências no director de serviços de Administração de Recursos, licenciado Sérgio Cunha Silva
+summary: Delegação de competências no director de serviços de Administração de Recursos, licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Delegação de Competências
 
 Atendendo à necessidade de conferir uma maior celeridade relativa ao processo de autorização para a contratação por ajuste directo simplificado, previsto no artigo 128.º e segs. do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro e para a realização de despesas de baixo valor não superior a (euro) 5 000, torna-se necessária a adopção de medidas que simplifiquem e agilizem os mencionados procedimentos.
 
-Assim, nos termos da alínea b) do n.º 2 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, articulada com o n.º 4 do artigo 5.º do [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho e com os artigos 35.º a 40.º do Código do Procedimento Administrativo, o Conselho Directivo do Instituto da Mobilidade e dos Transportes Terrestres, I. P. por Deliberação de 19 de Maio de 2011, delega, sem poderes de subdelegação, no Director de Serviços de Administração de Recursos, licenciado Sérgio Cunha Silva, a competência para, decidir contratar, adjudicar e realizar despesas de valor que não exceda (euro) 5 000.
+Assim, nos termos da alínea b) do n.º 2 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, articulada com o n.º 4 do artigo 5.º do [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho e com os artigos 35.º a 40.º do Código do Procedimento Administrativo, o Conselho Directivo do Instituto da Mobilidade e dos Transportes Terrestres, I. P. por Deliberação de 19 de Maio de 2011, delega, sem poderes de subdelegação, no Director de Serviços de Administração de Recursos, licenciado [nome], a competência para, decidir contratar, adjudicar e realizar despesas de valor que não exceda (euro) 5 000.
 
 19 de Maio de 2011. - O Conselho Directivo: Carlos Alberto do Maio Correia, presidente - Maria Isabel de Jesus da Silva Marques Vicente, vice-presidente - Ana Isabel Silva Pereira de Miranda Vieira de Freitas, vogal.
 

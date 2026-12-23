@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista n.º 181/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Gabrielle Brasil Leite Santana | 11/12/1999 |
-| Clei Ferreira de Oliveira | 22/12/1982 |
-| Francisco Derlan Venancio do Nascimento | 17/03/1989 |
-| Francisco Renato da Silva Leal Filho | 27/10/1986 |
-| Kassia Mara Silva do Nascimento | 13/01/1992 |
-| Antonio Cleilton Mesquita da Silva | 11/12/1995 |
-| Antonia Neuma Negreiros de Lima Silva | 05/05/1990 |
-| Gildean Campos Rocha | 01/04/1985 |
-| Wellington da Silva Coelho | 16/09/1992 |
-| Flavio da Silva Leite | 08/10/1979 |
-| Elaine Gonçalves de Souza | 03/07/1984 |
-| Antônio Maria da Luz Paixão | 09/02/1979 |
-| Thaís Gonçalves da Silva | 21/11/1992 |
-| Leonardo Ferreira Damasceno Silva | 04/06/1980 |
-| Antonio Carlos Miguel | 04/12/1986 |
-| Elton Junio Ribeiro Julio | 18/11/1982 |
-| Fernanda Cristina Binda | 12/05/1989 |
-| Karita Rafaela Costa | 20/05/1981 |
-| Eduardo Lôredo Peixoto | 02/09/1970 |
-| Bruno Leonardo Alves de Araújo | 10/01/1981 |
-| Dione Arantes de Souza | 19/12/1986 |
-| Bruna Soares Rodrigues Choma | 04/05/1995 |
-| Robson Cordeiro da Silva | 27/06/1992 |
-| Ruan Guthiery Silva | 24/03/1991 |
-| Luisa Uller | 01/03/1985 |
-| Draulio Chaves Custodio Filho | 22/12/1986 |
-| Priscila Pauleto Ruiz Souza | 09/05/1983 |
-| Jose Holanda Cavalcanti Júnior | 30/12/1978 |
-| Anna Luiza Prates Ramos | 09/09/1997 |
-| Kananda Albuquerque da Silva | 03/04/1996 |
-| Joao Gabriel Buccioli Nardoni Luiz | 17/01/2001 |
-| Marcos Alves Andrade | 04/02/1986 |
-| Joeve Alves de Oliveira | 14/09/1964 |
-| Victor Assini Pestana | 10/10/1991 |
-| Livia Barbosa e Silva | 30/09/2001 |
-| Irene Souza Ribeiro | 16/08/1978 |
-| Anna Julia Martins Almeida | 19/10/2003 |
-| Ana Paula Silva Candido | 23/03/1985 |
-| Thadeu Santos Rodrigues | 19/11/1981 |
-| Silvio Righetto Neto | 08/05/1972 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 02-09-2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

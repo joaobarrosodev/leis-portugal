@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Para os devidos efeitos, torna-se público que o [Aviso n.º 6095/2026/2](https:
 
 Assim, onde se lê:
 
-«Luís Manuel do Nascimento - posição 3, nível 10»
+«[nome] - posição 3, nível 10»
 
 deve ler-se:
 

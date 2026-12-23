@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1330211:por
 title: Deliberação n.º 1780/2007
 short_title: null
-summary: Autoriza licença sem vencimento por um ano à enfermeira graduada Júlia Maria dos Santos Sousa Martinho
+summary: Autoriza licença sem vencimento por um ano à enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 1780/2007
 
-Por deliberação do conselho de administração de 12 de Julho de 2007, foi autorizada a passagem à situação de licença sem vencimento pelo período de um ano a Júlia Maria dos Santos Sousa Martinho, enfermeira graduada do quadro de pessoal do Hospital Nossa Senhora da Assunção - Seia, ao abrigo do n.º 1 do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pelo [Decreto-Lei n.º 169/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2006-538820), de 17 de Agosto, com início a 10 de Agosto de 2007.
+Por deliberação do conselho de administração de 12 de Julho de 2007, foi autorizada a passagem à situação de licença sem vencimento pelo período de um ano a [nome], enfermeira graduada do quadro de pessoal do Hospital Nossa Senhora da Assunção - Seia, ao abrigo do n.º 1 do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pelo [Decreto-Lei n.º 169/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2006-538820), de 17 de Agosto, com início a 10 de Agosto de 2007.
 
 21 de Agosto de 2007. - O Presidente do Conselho de Administração, Eduardo Martins Alves da Silva.

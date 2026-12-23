@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ A Medalha de Ouro do Município de Baião será atribuída pela Câmara Municipa
 
 3 - A Medalha será pendente de uma fita de três centímetros de largura com as cores da bandeira do município.
 
-4 - Aos agraciados com a Medalha de Ouro será entregue um diploma que lhes outorga o título de "Cidadão e ou Instituição Honorário de Baião"
+4 - Aos agraciados com a Medalha de Ouro será entregue um diploma que lhes outorga o título de "Cidadão e ou Instituição Honorário [nome]"
 
 ### CAPÍTULO III — Medalha de Prata do Município de Baião
 
@@ -180,7 +182,7 @@ A Medalha de Prata do Município de Baião será atribuída pela Câmara Municip
 
 3 - A Medalha será pendente de uma fita de três centímetros de largura com as cores da bandeira do município.
 
-4 - Aos agraciados com a Medalha de prata será entregue um diploma que lhes outorga o título de "Cidadão e ou Instituição Honorário de Baião"
+4 - Aos agraciados com a Medalha de prata será entregue um diploma que lhes outorga o título de "Cidadão e ou Instituição Honorário [nome]"
 
 ### CAPÍTULO IV — Medalha de Mérito do Município de Baião
 
@@ -240,7 +242,7 @@ A Medalha de Mérito Social será atribuída a pessoas singulares ou colectivas 
 
 2 - A Medalha será pendente de uma fita de três centímetros de largura com as cores da bandeira do município.
 
-3 - Aos agraciados com a Medalha de Mérito será entregue um diploma que lhes outorga o título de "Cidadão e ou Instituição Honorário de Baião"
+3 - Aos agraciados com a Medalha de Mérito será entregue um diploma que lhes outorga o título de "Cidadão e ou Instituição Honorário [nome]"
 
 ### CAPÍTULO V — Medalha de Distinção Profissional ao Serviço do Município
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso n.º 19296/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/19296-2024-886307323), no Diário da República, 2.ª série, n.º 168, de 30 de agosto de 2024, retifica-se o mesmo.
 
-Assim, onde se lê "Célia Maria dos S. de Almeida Rosa, da carreira e categoria de assistente técnica, do mapa de pessoal do Instituto Nacional de Administração, I. P., em comissão de serviço no Sistema de Informações da República (SRIP), desde 1 de janeiro de 2009, " deve ler-se "Célia Maria dos S. de Almeida Rosa, da carreira e categoria de assistente técnica, do mapa de pessoal do Instituto Nacional de Administração, I. P., em comissão de serviço no Sistema de Informações da República (SRIP), desde 1 de fevereiro de 2009,".
+Assim, onde se lê "[nome], da carreira e categoria de assistente técnica, do mapa de pessoal do Instituto Nacional de Administração, I. P., em comissão de serviço no Sistema de Informações da República (SRIP), desde 1 de janeiro de 2009, " deve ler-se "[nome], da carreira e categoria de assistente técnica, do mapa de pessoal do Instituto Nacional de Administração, I. P., em comissão de serviço no Sistema de Informações da República (SRIP), desde 1 de fevereiro de 2009,".
 
 26 de setembro de 2024. - A Presidente do Conselho Diretivo, Luísa Neto.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2179909:por
 title: Declaração de Rectificação n.º 1545/2011
 short_title: null
-summary: Rectifica o despacho de delegação de competências para a presidência de júri das provas de doutoramento de Manuel
-  Luís Monteiro Judas
+summary: Rectifica o despacho de delegação de competências para a presidência de júri das provas de doutoramento de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +88,15 @@ Declaração de rectificação n.º 1545/2011
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 189, de 30 de Setembro de 2011, a p. 39208, o despacho n.º 13160/2011, rectifica-se que onde se lê:
 
-«Manuel Luís Monteiro Judas, Letras - área de Filosofia, na especialidade de Filosofia Moderna.
+«[nome], Letras - área de Filosofia, na especialidade de Filosofia Moderna.
 
-Maria Luísa Portocarrero Ferreira da Silva - Professora Catedrática da Faculdade de Letras da Universidade de Coimbra»
+[nome] - Professora Catedrática da Faculdade de Letras da Universidade de Coimbra»
 
 deve ler-se:
 
-«Manuel Luís Monteiro Judas - Letras, área de Filosofia, na especialidade de Filosofia Moderna.
+«[nome] - Letras, área de Filosofia, na especialidade de Filosofia Moderna.
 
-António Manuel Martins - professor catedrático da Faculdade de Letras da Universidade de Coimbra.»
+[nome] - professor catedrático da Faculdade de Letras da Universidade de Coimbra.»
 
 30 de Setembro de 2011. - O Reitor, João Gabriel Monteiro de Carvalho e Silva.
 

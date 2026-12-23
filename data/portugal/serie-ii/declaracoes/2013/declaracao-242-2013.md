@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 242/2013
 
-Por despacho deo Ministro da Administração Interna, de 23 de setembro de 2013, foi aplicada a pena disciplinar de 120 dias de suspensão, nos termos das disposições conjugadas dos artigos 27.º, alínea c), 30.º, 38.º, 39.º, 41.º, n.os 1 e 2, alínea b), todos do Regulamento de Disciplina da Guarda Nacional Republicana, suspensa na sua execução pelo período de dois anos, ao abrigo do preceito do artigo 44 do RDGNR, o guarda n.º 2041166, Carlos Eduardo Nogueira da Costa, do Comando Territorial de Viana do Castelo da Guarda Nacional Republicana.
+Por despacho deo Ministro da Administração Interna, de 23 de setembro de 2013, foi aplicada a pena disciplinar de 120 dias de suspensão, nos termos das disposições conjugadas dos artigos 27.º, alínea c), 30.º, 38.º, 39.º, 41.º, n.os 1 e 2, alínea b), todos do Regulamento de Disciplina da Guarda Nacional Republicana, suspensa na sua execução pelo período de dois anos, ao abrigo do preceito do artigo 44 do RDGNR, o guarda n.º [número], [nome], do Comando Territorial de Viana do Castelo da Guarda Nacional Republicana.
 
 (Esta declaração é feita nos termos do artigo 36.º, n.º 2, e 106.º, n.º 4, ambos do RDGNR - [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro.)
 

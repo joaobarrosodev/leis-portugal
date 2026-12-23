@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,9 +117,9 @@ Esta deliberação foi aprovada por unanimidade, com 30 votos a favor, 0 votos c
 
 Mais deliberou a Assembleia Municipal, e por unanimidade, com 26 votos a favor, 0 votos contra e 0 abstenções, aprovar esta deliberação, em minuta, para produzir efeitos imediatos, nos termos do que dispõe o n.º 3 do artigo 92.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro.
 
-E eu, Jorge António Tavares de São José, 1.º Secretário da Assembleia Municipal, a subscrevi, redigi e assino.
+E eu, [nome], 1.º Secretário da Assembleia Municipal, a subscrevi, redigi e assino.
 
-A Presidente da Assembleia Municipal, (Assinatura ilegível.) - O 1.º Secretário da Assembleia Municipal, Jorge António Tavares de São José. - O 2.º Secretário da Assembleia Municipal, (Assinatura ilegível.)
+A Presidente da Assembleia Municipal, (Assinatura ilegível.) - O 1.º Secretário da Assembleia Municipal, [nome]. - O 2.º Secretário da Assembleia Municipal, (Assinatura ilegível.)
 
 ## ANEXO — Regulamento do Plano Director Municipal de Anadia
 
@@ -151,7 +153,7 @@ Número máximo de pisos nos aglomerados urbanos (n):
 
 Anadia, Arcos, Curia, Famalicão, Malaposta e Sangalhos - quatro pisos acima da cota de soleira.
 
-Amoreira da Gândara, Moita, Mogofores, Paredes do Bairro e Vilarinho do Bairro - três pisos acima da cota de soleira.
+Amoreira da Gândara, Moita, Mogofores, Paredes do Bairro e [nome] - três pisos acima da cota de soleira.
 
 Restantes aglomerados urbanos - dois pisos acima da cota de soleira, admitindo-se excepcionalmente três pisos em casos devidamente justificados.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ O Prémio PNED 'Investigação sobre Ética no Desporto" é publicitado mediante
 
 ###### Artigo 5.º — Apresentação
 
-1 - Os trabalhos devem ser enviados em formato digital para o seguinte endereço eletrónico: evd@pned.pt, com pedido de comprovativo de receção.
+1 - Os trabalhos devem ser enviados em formato digital para o seguinte endereço eletrónico: [número], com pedido de comprovativo de receção.
 
 2 - A candidatura deve ser acompanhada pelos seguintes documentos (disponíveis no site do PNED):
 
@@ -206,7 +208,7 @@ Para todos os efeitos considera-se que, a partir do momento em que apresenta a d
 
 ###### Artigo 15.º — Esclarecimento de dúvidas
 
-Para esclarecimento de dúvidas pode ser contactado o PNED, através do seguinte correio eletrónico: evd@pned.pt, devendo ser referido no Assunto "Prémio de Investigação/ano - dúvidas"
+Para esclarecimento de dúvidas pode ser contactado o PNED, através do seguinte correio eletrónico: [número], devendo ser referido no Assunto "Prémio de Investigação/ano - dúvidas"
 
 ###### Artigo 16.º — Omissões
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1259/2003. - Devidamente homologada por deliberação de 24 de Julho de 2003 do conselho de administração deste Centro, publica-se, para os devidos efeitos, a classificação da prova de avaliação final global do internato complementar na área de radioterapia, realizada neste Centro em 16 de Julho de 2003, tendo o candidato adquirido o grau de assistente:
 
-Guy Pedro Nunes Oliveira da Silva Vieira - 17,9 valores.
+[nome] - 17,9 valores.
 
 1 de Agosto de 2003. - O Administrador Hospitalar, Carlos Gante.

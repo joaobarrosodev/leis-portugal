@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 55/2000. - Por deliberação de 28 de Dezembro de 1999 do conselho directivo deste Centro Regional:
 
-Luís Manuel da Palma Nero, Márcia Cristina Costa Gomes Serrano, Maria Josefina Barradas Porto, Raul José Baptista Cunha, Francisca Teresa Fragoso Raminho, Maria Margarida Afonso dos Santos, Ana Paula Santos David Gomes Pinto, Hélia Edith Cadete Campina, Maria Susana Berenguer Gonçalves Soares, Ana Celina Caetano Dias, Manuela de Jesus Serafim Marques Almeida, Ofélia Maria Sousa Cevadinha, Ana Maria Oliveira Almeida, Cidália Silva Ferreira Tomé, Maria João Teixeira Dias Anjos, Rosa Maria Morais Carvalho, Mónica Isabel Marques da Palma Gonçalves, Lúcia Maria de Almeida Amaral, Aldina Francisca Delgadinho Pacheco, Noélia Maria Reis Vargas Branco de Oliveira, Cristina Maria Pimentel Afonso, Ana Isabel Parreira Pinela, Maria Júlia Silva, Maria João Mendes Chouriço Marques e Paula Maria Ribeiro de Melo - autorizada a celebração de contratos administrativos de provimento como técnicos superiores de 2.ª classe de serviço social estagiários, precedido de concurso, nos termos da alínea c) do artigo 15.º do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - autorizada a celebração de contratos administrativos de provimento como técnicos superiores de 2.ª classe de serviço social estagiários, precedido de concurso, nos termos da alínea c) do artigo 15.º do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho.
 
 3 de Janeiro de 2000. - O Vogal do Conselho Directivo, Jorge Manuel do Nascimento Botelho.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:115235691:por
 title: Regulamento n.º 259/2018
 short_title: null
-summary: Regulamento de Concessão de Benefícios aos Bombeiros Voluntários de Alvito
+summary: Regulamento de Concessão de Benefícios aos Bombeiros Voluntários [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,17 +116,17 @@ Os Bombeiros Voluntários protegem vidas e bens, todos os dias e todas as horas,
 
 Os Bombeiros Voluntários são um exemplo de altruísmo e de cidadania; são por isso credores do reconhecimento da comunidade e das instituições que a representam.
 
-O Município de Alvito, no âmbito das suas competências, nomeadamente da Proteção Civil, alínea j) do artigo 23.º do [Decreto-Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2013-513620) de 12 de setembro, apoia a Associação Humanitária dos Bombeiros Voluntários de Alvito, contribuindo assim para que a Associação cumpra com zelo, competência e dedicação a sua Missão.
+O Município de Alvito, no âmbito das suas competências, nomeadamente da Proteção Civil, alínea j) do artigo 23.º do [Decreto-Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2013-513620) de 12 de setembro, apoia a Associação Humanitária dos Bombeiros Voluntários [nome], contribuindo assim para que a Associação cumpra com zelo, competência e dedicação a sua Missão.
 
 Importa ainda expressar publicamente o apreço, respeito, estima e consideração que nos merecem os Homens e Mulheres, os Bombeiros, pois são eles e elas que corporizam e dão vida à Associação, quantas vezes com sacrifício das suas próprias vidas. Assim justifica-se um normativo que estabeleça o reconhecimento e a diferenciação positiva para o exercício deste Serviço de Voluntariado.
 
-No uso da competência regulamentar decorrente do artigo 241.º da Constituição da República Portuguesa e do estabelecido na alínea j) do artigo 23.º, alíneas u) e k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e n.º 2 do artigo 16.º da [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro, a Câmara Municipal de Alvito, em reunião de 14 de dezembro, a Assembleia Municipal de Alvito, em sessão de 29 de dezembro aprovam o presente "Regulamento de Concessão de Benefícios aos Bombeiros Voluntários de Alvito".
+No uso da competência regulamentar decorrente do artigo 241.º da Constituição da República Portuguesa e do estabelecido na alínea j) do artigo 23.º, alíneas u) e k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e n.º 2 do artigo 16.º da [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro, a Câmara Municipal de Alvito, em reunião de 14 de dezembro, a Assembleia Municipal de Alvito, em sessão de 29 de dezembro aprovam o presente "Regulamento de Concessão de Benefícios aos Bombeiros Voluntários [nome]".
 
 ### CAPÍTULO I — Objetivo, definição e âmbito
 
 ###### Artigo 1.º — Objetivo
 
-O presente regulamento tem por objetivo definir, no âmbito das políticas sociais do município, um conjunto de direitos e regalias inerentes ao exercício de voluntariado no Corpo Ativo dos Bombeiros Voluntários de Alvito.
+O presente regulamento tem por objetivo definir, no âmbito das políticas sociais do município, um conjunto de direitos e regalias inerentes ao exercício de voluntariado no Corpo Ativo dos Bombeiros Voluntários [nome].
 
 ###### Artigo 2.º — Definição
 
@@ -214,7 +216,7 @@ Os Bombeiros Voluntários que integram qualquer um dos quadros referidos no arti
 
 ###### Artigo 8.º — Distinções
 
-1 - As distinções honoríficas a conceder pela Câmara Municipal de Alvito, sob proposta do Comandante dos Bombeiros Voluntários de Alvito e da Direção da Associação compreendem as seguintes modalidades:
+1 - As distinções honoríficas a conceder pela Câmara Municipal de Alvito, sob proposta do Comandante dos Bombeiros Voluntários [nome] e da Direção da Associação compreendem as seguintes modalidades:
 
 Medalha Municipal de Coragem e Abnegação;
 

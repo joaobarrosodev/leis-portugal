@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -204,11 +206,11 @@ d) Elaborar uma proposta de composição da Direção, a ser submetida à Comiss
 
 ###### Artigo 6.º — Grupos de Investigação
 
-1 - Cada Grupo de investigação é constituído pelo/a Líder de Grupo e por uma equipa com capacidade humana e material continuada, com contribuições científicas relevantes para desenvolver projetos de investigação, podendo ser constituída por investigadores/as doutorados/as, estudantes de doutoramento, estudantes de mestrado, médicos/as e técnicos de investigação.
+1 - Cada Grupo de investigação é constituído pelo/a [nome] e por uma equipa com capacidade humana e material continuada, com contribuições científicas relevantes para desenvolver projetos de investigação, podendo ser constituída por investigadores/as doutorados/as, estudantes de doutoramento, estudantes de mestrado, médicos/as e técnicos de investigação.
 
 2 - Os Grupos de investigação devem promover a captação de financiamento externo nacional e internacional, demonstrar produtividade científica, incluindo publicações científicas em revistas internacionais de referência, e contribuir para a missão do CNC-UC.
 
-3 - O/a Líder de Grupo é investigador/a doutorado/a e é nomeado pela Direção, sob proposta dos membros doutorados do Grupo.
+3 - O/a [nome] é investigador/a doutorado/a e é nomeado pela Direção, sob proposta dos membros doutorados do Grupo.
 
 4 - Os/as Líderes de Grupo fazem parte da Comissão Coordenadora.
 
@@ -238,7 +240,7 @@ d) Participar nas atividades científicas organizadas pelo CNC-UC e/ou pela UC, 
 
 7 - Os/as Líderes de Grupo devem desenvolver a sua atividade de investigação na UC.
 
-8 - Um grupo de investigação pode mudar de nome ou ser extinto por decisão da Direção, após ouvir o/a Líder de Grupo, o/a Coordenador de Área e a Comissão Externa de Aconselhamento.
+8 - Um grupo de investigação pode mudar de nome ou ser extinto por decisão da Direção, após ouvir o/a [nome], o/a Coordenador de Área e a Comissão Externa de Aconselhamento.
 
 9 - A proposta de um novo Grupo de investigação deve ser aprovada pela Direção, após ouvir o/a Coordenador de Área e a Comissão Externa de Aconselhamento.
 

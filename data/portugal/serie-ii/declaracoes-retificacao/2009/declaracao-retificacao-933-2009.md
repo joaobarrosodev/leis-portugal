@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,10 +89,10 @@ Declaração de rectificação n.º 933/2009
 
 Por ter saído com inexactidão o despacho (extracto) n.º 4301/2009, publicado no Diário da República, 2.ª série, n.º 24, de 4 de Fevereiro de 2009, página 5070, rectifica -se que onde se lê:
 
-"Determino que Rui Manuel de Sousa Vinagre Lopes, técnico de informática do quadro de pessoal da DGAED, seja nomeado, precedendo reclassificação profissional, em comissão extraordinária de serviço, por seis meses, especialista de informática do grau 1, nível. 2, com efeitos à data de assinatura."
+"Determino que [nome], técnico de informática do quadro de pessoal da DGAED, seja nomeado, precedendo reclassificação profissional, em comissão extraordinária de serviço, por seis meses, especialista de informática do grau 1, nível. 2, com efeitos à data de assinatura."
 
 Deve ler -se:
 
-"Determino que Rui Manuel de Sousa Vinagre Lopes, técnico de informática do quadro de pessoal da DGAED, seja nomeado, precedendo reclassificação profissional, em comissão extraordinária de serviço, por seis meses, especialista de informática do grau 1, nível 3, 2.º escalão, com efeitos à data de assinatura."
+"Determino que [nome], técnico de informática do quadro de pessoal da DGAED, seja nomeado, precedendo reclassificação profissional, em comissão extraordinária de serviço, por seis meses, especialista de informática do grau 1, nível 3, 2.º escalão, com efeitos à data de assinatura."
 
 11 de Março de 2009. - O Director-Geral, Carlos Alberto Viegas Filipe, vice-almirante.

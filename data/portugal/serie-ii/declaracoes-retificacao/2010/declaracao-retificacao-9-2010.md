@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,6 +97,6 @@ deve ler-se:
 
 «5.4 - Para cumprimento do estabelecido nas alíneas a) e b) do n.º 5 do artigo 6.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, o recrutamento para constituição de relações jurídicas de emprego público por tempo determinado inicia-se sempre de entre trabalhadores que não pretendam conservar a qualidade de sujeitos de relações jurídicas de emprego público constituídas por tempo indeterminado ou se encontrem colocados em situação de mobilidade especial. Nos termos do despacho do presidente do IST, de 26 de Novembro de 2009, proferido por delegação de competências, ao abrigo do despacho reitoral n.º 16 901/2009, publicado no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009, em caso de impossibilidade da ocupação do posto de trabalho de entre trabalhadores com relação jurídica de emprego público estabelecida, o procedimento concursal é igualmente aberto a trabalhadores sem relação jurídica de emprego público previamente estabelecida.»
 
-22 de Dezembro de 2009. - O Membro do Conselho de Gestão, Miguel Ayala Botto.
+22 de Dezembro de 2009. - O Membro do Conselho de Gestão, [nome].
 
 202725442

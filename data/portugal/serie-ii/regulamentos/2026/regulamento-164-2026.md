@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ A 29 de novembro de 2024, foi publicado o [Decreto-Lei n.º 97/2024](https://dia
 
 Nos termos do que prevê o artigo 5.º do citado diploma a ANACOM deve aprovar, por regulamento, as instruções técnicas aplicáveis à implantação de pontos de acesso sem fios de área reduzida, tendo em consideração, nomeadamente, as especificidades das infraestruturas de suporte, a sua localização, bem como a necessidade de ocultação dos referidos pontos de acesso e da cablagem destinada ao fornecimento de energia elétrica e de ligação a redes de comunicações eletrónicas.
 
-Na concretização das referidas instruções técnicas atendeu-se ao disposto no Regulamento de Execução (UE) 2020/1070, da Comissão, de 20 de julho de 2020, que estabelece especificações físicas e técnicas para a instalação de pontos de acesso sem fios de área reduzida nos termos do Código Europeu das Comunicações Eletrónicas, às orientações técnicas constantes da norma EN 62232:2022 e às boas práticas internacionais reconhecidas, nomeadamente, pela GSMA e pelo Small Cell Forum.
+Na concretização das referidas instruções técnicas atendeu-se ao disposto no Regulamento de Execução (UE) 2020/1070, da Comissão, de 20 de julho de 2020, que estabelece especificações físicas e técnicas para a instalação de pontos de acesso sem fios de área reduzida nos termos do Código Europeu das Comunicações Eletrónicas, às orientações técnicas constantes da norma EN 62232:2022 e às boas práticas internacionais reconhecidas, nomeadamente, pela GSMA e pelo [nome].
 
 Por deliberação de 26 de agosto de 2025, o Conselho de Administração da ANACOM aprovou um projeto de regulamento que, nos termos previstos no artigo 10.º dos Estatutos da ANACOM, nos artigos 99.º e 101.º do Código do Procedimento Administrativo e para os efeitos previstos no artigo 10.º da Lei das Comunicações Eletrónicas, submeteu a procedimento de consulta pública, mediante publicação no sítio da ANACOM na Internet e na 2.ª série do Diário da República, n.º 174, de 10 de setembro de 2025, através do [Aviso n.º 22408/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/22408-2025-934746995).
 
@@ -151,13 +153,13 @@ c) Ponto de acesso sem fios de área reduzida da classe E0: estação de base r�
 
 d) Integração visual proporcional: princípio de adequação estética segundo o qual os pontos de acesso devem apresentar volume reduzido, formas discretas, cablagem não intrusiva e cores compatíveis com o ambiente urbano envolvente;
 
-e) P.I.R.E. - Potência Isotrópica Radiada Equivalente: o produto da potência fornecida à antena e do ganho da antena numa dada direção relativamente a uma antena isotrópica (ganho absoluto ou isotrópico).
+e) P.I.R.E. - Potência [nome]: o produto da potência fornecida à antena e do ganho da antena numa dada direção relativamente a uma antena isotrópica (ganho absoluto ou isotrópico).
 
 ###### Artigo 4.º — Instruções de implantação dos pontos de acesso sem fios de área reduzida
 
 1 - Na implantação de pontos de acesso sem fios de área reduzida destinados a integrar redes públicas de comunicações eletrónicas devem ser observadas as instruções previstas no anexo ao presente regulamento que dele constitui parte integrante.
 
-2 - Nas situações que não se encontrem previstas no presente regulamento são aplicáveis, sempre que possível, as orientações técnicas constantes da norma EN 62232:2022, bem como as boas práticas internacionais reconhecidas, nomeadamente as promovidas pela GSMA e pelo Small Cell Forum.
+2 - Nas situações que não se encontrem previstas no presente regulamento são aplicáveis, sempre que possível, as orientações técnicas constantes da norma EN 62232:2022, bem como as boas práticas internacionais reconhecidas, nomeadamente as promovidas pela GSMA e pelo [nome].
 
 3 - A ANACOM pode emitir orientações complementares de natureza técnica ou procedimental que se afigurem necessárias para clarificar aspetos de execução do regulamento com o objetivo de promover abordagens uniformes na sua implementação.
 

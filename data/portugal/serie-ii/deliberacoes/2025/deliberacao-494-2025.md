@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Subdelegação de competências na Diretora do Serviço de Planeamento e Controlo de Gestão
 
-Ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no artigo 7.º, n.º 3 dos Estatutos constantes do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04-08-2022, alterado pelo [Decreto-Lei n.º 102/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2023-223906278) de 07-11-2023, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do sector público empresarial e ainda nos termos da delegação de competências do Conselho de Administração da Unidade Local de Saúde da Lezíria, E. P. E., deliberada em reunião de 23 de janeiro de 2025, o Vogal Executivo do Conselho de Administração, Dr. Hugo Filipe Patrício da Costa, subdelega, sem faculdade de subdelegar, à exceção do ponto 4, na Diretora do Serviço de Planeamento e Controlo de Gestão, Dr.ª Susana Margarida Agostinho dos Santos, os seguintes poderes, nos termos e com as limitações expressas na presente decisão:
+Ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no artigo 7.º, n.º 3 dos Estatutos constantes do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04-08-2022, alterado pelo [Decreto-Lei n.º 102/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2023-223906278) de 07-11-2023, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do sector público empresarial e ainda nos termos da delegação de competências do Conselho de Administração da Unidade Local de Saúde da Lezíria, E. P. E., deliberada em reunião de 23 de janeiro de 2025, o Vogal Executivo do Conselho de Administração, Dr. [nome], subdelega, sem faculdade de subdelegar, à exceção do ponto 4, na Diretora do Serviço de Planeamento e Controlo de Gestão, Dr.ª [nome], os seguintes poderes, nos termos e com as limitações expressas na presente decisão:
 
 1 - Aprovar os horários de trabalho dos trabalhadores, dentro do que estiver superiormente definido e desde que estes cumpram todos os requisitos legais;
 

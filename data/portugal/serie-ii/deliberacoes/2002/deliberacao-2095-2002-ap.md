@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2095/2002 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 18 de Setembro de 2002, proferida por competência delegada:
 
-Óscar Puerto Bellido, enfermeiro desta Maternidade - autorizado o regime de horário acrescido de quarenta e duas horas, com efeitos a partir de 2 de Outubro de 2002.
+[nome], enfermeiro desta Maternidade - autorizado o regime de horário acrescido de quarenta e duas horas, com efeitos a partir de 2 de Outubro de 2002.
 
 25 de Setembro de 2002. - O Administrador-Delegado, Leonel Rodrigues.

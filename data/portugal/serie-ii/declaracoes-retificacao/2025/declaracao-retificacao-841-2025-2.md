@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,8 +104,8 @@ deve ler-se:
 
 | Serviço/entidade em que exerce funções | Trabalhadores | Cargo/Carreira | Vínculo | Atribuição principal | Serviço/Entidade integrador |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| Gabinete do Ministro da Economia | João Marcos da Fonseca | Técnico Superior | CTFP por tempo indeterminado | Apoio à Direção | GEE |  |
-| Câmara Municipal do Montijo | João Manuel Cebolas Batista Barreta | Técnico Superior | CTFP por tempo indeterminado | Promover o planeamento das atividades do Ministério, bem como o acompanhamento da programação da | GEE | » |
+| Gabinete do Ministro da Economia | [nome] | Técnico Superior | CTFP por tempo indeterminado | Apoio à Direção | GEE |  |
+| Câmara Municipal do Montijo | [nome] | Técnico Superior | CTFP por tempo indeterminado | Promover o planeamento das atividades do Ministério, bem como o acompanhamento da programação da | GEE | » |
 
 deve ler-se:
 
@@ -111,8 +113,8 @@ deve ler-se:
 
 | Serviço/entidade em que exerce funções | Trabalhadores | Cargo/Carreira | Vínculo | Atribuição principal | Serviço/Entidade integrador |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| Gabinete do Ministro da Economia | João Marcos da Fonseca | Técnico Superior | CTFP por tempo indeterminado | Apoio à Direção | DGE |  |
-| Câmara Municipal do Montijo | João Manuel Cebolas Batista Barreta | Técnico Superior | CTFP por tempo indeterminado | Promover o planeamento das atividades do Ministério, bem como o acompanhamento da programação da atividade dos seus serviços e organismos; | DGE | » |
+| Gabinete do Ministro da Economia | [nome] | Técnico Superior | CTFP por tempo indeterminado | Apoio à Direção | DGE |  |
+| Câmara Municipal do Montijo | [nome] | Técnico Superior | CTFP por tempo indeterminado | Promover o planeamento das atividades do Ministério, bem como o acompanhamento da programação da atividade dos seus serviços e organismos; | DGE | » |
 
 5 de setembro de 2025. - A Diretora-Geral, Maria Helena do Carmo Sanches.
 

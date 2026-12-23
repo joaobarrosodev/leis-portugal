@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,8 +91,8 @@ validation:
 
 Portaria n.º 1014/2004 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes desde 19 de Junho de 2004, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, aprovado pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes graduados em seguida mencionados:
 
-ALF GRAD SP lic. Direito RC (08697995) Estela Maria Serôdio Pereira.
+ALF GRAD SP lic. Direito RC ([número]) [nome].
 
-ALF GRAD EF lic. Ed. Física RC (29950293) Paulo Alexandre da Silva Esperança.
+ALF GRAD EF lic. Ed. Física RC ([número]) [nome].
 
-30 de Agosto de 2004. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Rui Garcia Simões, TCOR INF.
+30 de Agosto de 2004. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], TCOR INF.

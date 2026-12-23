@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ validation:
 
 # Declaração de Retificação n.º 542/2024/2
 
-Por ter publicada com inexatidão a [Declaração de Retificação n.º 491/2024/2](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/491-2024-871763536), no Diário da República, 2.ª série, n.º 134, de 12 de julho de 2024, ao [Edital n.º 880/2024](https://diariodarepublica.pt/dr/detalhe/edital/880-2024-870159386), de 28 de junho, retifica-se que onde se lê: "Doutora Maria Raquel Múrias dos Santos Aires Barros, Professora Catedrática do Departamento de Bioengenharia do Instituto Superior Técnico." deve ler-se "Doutora Maria Amélia Alves Rangel Dionísio, Professora Associada do Departamento de Engenharia de Recurso Minerais e Energéticos do Instituto Superior Técnico.".
+Por ter publicada com inexatidão a [Declaração de Retificação n.º 491/2024/2](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/491-2024-871763536), no Diário da República, 2.ª série, n.º 134, de 12 de julho de 2024, ao [Edital n.º 880/2024](https://diariodarepublica.pt/dr/detalhe/edital/880-2024-870159386), de 28 de junho, retifica-se que onde se lê: "Doutora [nome], Professora Catedrática do Departamento de Bioengenharia do Instituto Superior Técnico." deve ler-se "Doutora [nome], Professora Associada do Departamento de Engenharia de Recurso Minerais e Energéticos do Instituto Superior Técnico.".
 
 Atendendo ao facto de o [Edital n.º 880/2024](https://diariodarepublica.pt/dr/detalhe/edital/880-2024-870159386), de 28 de junho, ter já sido também objeto de correção pela anterior [Declaração de Retificação n.º 491/2024/2](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/491-2024-871763536), de 12 de julho, procede-se em anexo à republicação integral da versão atualizada do [Edital n.º 880/2024](https://diariodarepublica.pt/dr/detalhe/edital/880-2024-870159386), nos termos do n.º 4 do artigo 11.º do Regulamento de Publicação de Atos.
 
@@ -399,15 +401,15 @@ Presidente: Presidente do Instituto Superior Técnico, Professor Doutor Rogério
 
 Vogais:
 
-Doutora Mónica Bettencourt Carvalho Dias, Investigadora Principal, Instituto Gulbenkian de Ciência
+Doutora [nome], Investigadora Principal, Instituto Gulbenkian de Ciência
 
-Doutor António Manuel Antunes Fiúza, Professor Catedrático Emérito, Faculdade de Engenharia, Universidade do Porto
+Doutor [nome], Professor Catedrático Emérito, Faculdade de Engenharia, Universidade do Porto
 
-Doutora Maria Cristina Mendes da Ponte, Professora Catedrática, Faculdade de Ciências Sociais e Humanas/NOVA School of Social Sciences and Humanities, Universidade de Nova de Lisboa
+Doutora [nome], Professora Catedrática, Faculdade de Ciências Sociais e Humanas/NOVA School of Social Sciences and Humanities, Universidade de Nova de Lisboa
 
-Doutor Amílcar de Oliveira Soares, Professor Catedrático, Instituto Superior Técnico, Universidade de Lisboa
+Doutor [nome], Professor Catedrático, Instituto Superior Técnico, Universidade de Lisboa
 
-Doutora Maria Amélia Alves Rangel Dionísio, Professora Associada do Departamento de Engenharia de Recurso Minerais e Energéticos do Instituto Superior Técnico
+Doutora [nome], Professora Associada do Departamento de Engenharia de Recurso Minerais e Energéticos do Instituto Superior Técnico
 
 ## ANEXO — Declaração sob compromisso de honra
 

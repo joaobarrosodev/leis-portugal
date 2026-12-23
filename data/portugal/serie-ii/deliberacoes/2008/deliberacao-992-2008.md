@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:956803:por
 title: Deliberação n.º 992/2008
 short_title: null
-summary: Passagem ao regime de trabalho designado por semana de quatro dias ao assistente graduado de pediatria Dr. Jorge
-  Augusta da Silva Romariz
+summary: Passagem ao regime de trabalho designado por semana de quatro dias ao assistente graduado de pediatria Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +86,6 @@ validation:
 
 Por deliberações do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia de Gaia/Espinho, E.P.E. de 06/03/08:
 
-Jorge Augusto da Silva Romariz, Assistente Graduado de Pediatria - autorizado a praticar o regime de trabalho designado por semana de quatro dias, com efeitos 01/05/2008.
+[nome], Assistente Graduado de Pediatria - autorizado a praticar o regime de trabalho designado por semana de quatro dias, com efeitos 01/05/2008.
 
 25 de Março de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

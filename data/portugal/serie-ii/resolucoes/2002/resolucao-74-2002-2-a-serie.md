@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Assim:
 
 Nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, os licenciados Francisco José Cardoso dos Reis, Carlos Alberto Clemente Frazão, Fernando Jorge de Castro Moreira da Silva, Carlos José Bento Nunes e Elsa Maria de Roncon Santos, respectivamente presidente, vice-presidente e vogais do conselho de administração da Rede Ferroviária Nacional - REFER, E. P.
+1 - Exonerar, a seu pedido, os licenciados [nome], [nome], [nome], [nome], respectivamente presidente, vice-presidente e vogais do conselho de administração da Rede Ferroviária Nacional - REFER, E. P.
 
 2 - Determinar a produção de efeitos da presente resolução a partir da data da sua aprovação.
 

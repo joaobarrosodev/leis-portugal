@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,11 +113,11 @@ b) Experiência de trabalho com crianças e jovens - 18 valores;»
 
 e, no n.º 14 - Composição e identificação do júri, onde se lê:
 
-«2.ª Vogal Suplente: Maria Alexandra da Purificação Rodrigues Neto Costa, Técnica Superior (Administração Pública, Ciências Políticas e Sociais) - CML/DE/Divisão de Apoio Socioeducativo.»
+«2.ª Vogal Suplente: [nome], Técnica Superior (Administração Pública, Ciências Políticas e Sociais) - CML/DE/Divisão de Apoio Socioeducativo.»
 
 deve ler-se:
 
-«2.ª Vogal Suplente: Maria Alexandra da Purificação Rodrigues Neto Costa, Técnica Superior (Engenharia Alimentar) - CML/DE/Divisão de Apoio Socioeducativo.»
+«2.ª Vogal Suplente: [nome], Técnica Superior (Engenharia Alimentar) - CML/DE/Divisão de Apoio Socioeducativo.»
 
 Competência Subdelegada - Despacho n.º 3/DMRH/2022, de 3 de janeiro, publicado no Boletim Municipal n.º 1455, de 6 de janeiro de 2022.
 

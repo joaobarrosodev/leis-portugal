@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,24 +88,24 @@ Deliberação n.º 380/2005 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Aldoar - R. R. E. de Serpa Pinto:
 
-Sílvia Alexandra Castanheira Ferreira - início em 12 de Agosto de 2004.
+[nome] - início em 12 de Agosto de 2004.
 
 Centro de Saúde de Amarante:
 
-Clara Augusta Ferraz Barbosa - início em 17 de Agosto de 2004.
+[nome] - início em 17 de Agosto de 2004.
 
-Marta Cristina Silva Pereira - início em 10 de Agosto de 2004.
+[nome] - início em 10 de Agosto de 2004.
 
 Centro de Saúde de Campanhã:
 
-Ana Rosa Alves Ferreira Fernandes - início em 10 de Agosto de 2004.
+[nome] - início em 10 de Agosto de 2004.
 
-Rosa Conceição Pinto Alves Coutinho - início em 10 de Agosto de 2004.
+[nome] - início em 10 de Agosto de 2004.
 
 Centro de Saúde do Castelo da Maia:
 
-Elisabete Duarte Ferreira Bastos - início em 24 de Agosto de 2004.
+[nome] - início em 24 de Agosto de 2004.
 
-Maria Dulce Gomes Sousa Pereira - início em 24 de Agosto de 2004.
+[nome] - início em 24 de Agosto de 2004.
 
 14 de Janeiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

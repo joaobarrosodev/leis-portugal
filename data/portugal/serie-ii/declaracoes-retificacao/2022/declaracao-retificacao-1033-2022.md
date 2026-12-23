@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,37 +88,37 @@ Por ter sido publicado com inexatidão o Aviso n.º 22730/2022, no Diário da Re
 
 «21 - Constituição do júri:
 
-a) Presidente - Dr. Manuel António Fernandes Sardinha, Diretor do Departamento de Psiquiatria e Saúde Mental da ULSNA, EPE;
+a) Presidente - Dr. [nome], Diretor do Departamento de Psiquiatria e Saúde Mental da ULSNA, EPE;
 
 b) Vogais efetivos:
 
-Dr.ª Catarina Sofia Freire Agostinho, Diretora do Serviço de Psiquiatria e Saúde Mental da ULSNA, EPE;
+Dr.ª [nome], Diretora do Serviço de Psiquiatria e Saúde Mental da ULSNA, EPE;
 
-Dr.ª Beatriz Ferreira Pinheiro Farias Martins, Assistente de psiquiatria do Serviço de Psiquiatria e Saúde Mental da ULSNA, EPE;
+Dr.ª [nome], Assistente de psiquiatria do Serviço de Psiquiatria e Saúde Mental da ULSNA, EPE;
 
 c) Vogais suplentes:
 
-Dr.ª Maria Suarez Gomez, Assistente de psiquiatria do Serviço de Psiquiatria e Saúde Mental da ULSNA, EPE;
+Dr.ª [nome], Assistente de psiquiatria do Serviço de Psiquiatria e Saúde Mental da ULSNA, EPE;
 
-Dr.ª Maria Alice Azevedo Carvalho, Adjunta para a Gestão do Departamento de Psiquiatria e Saúde Mental.»
+Dr.ª [nome], Adjunta para a Gestão do Departamento de Psiquiatria e Saúde Mental.»
 
 deve ler-se:
 
 «21 - Constituição do júri:
 
-a) Presidente - Dr. Manuel António Fernandes Sardinha, diretor do Departamento de Psiquiatria e Saúde Mental da ULSNA, E. P. E.;
+a) Presidente - Dr. [nome], diretor do Departamento de Psiquiatria e Saúde Mental da ULSNA, E. P. E.;
 
 b) Vogais efetivos:
 
-Dr.ª Catarina Sofia Freire Agostinho, diretora do Serviço de Psiquiatria e Saúde Mental da ULSNA, E. P. E.;
+Dr.ª [nome], diretora do Serviço de Psiquiatria e Saúde Mental da ULSNA, E. P. E.;
 
-Dr.ª Beatriz Ferreira Pinheiro Farias Martins, assistente de psiquiatria do Serviço de Psiquiatria e Saúde Mental da ULSNA, E. P. E.;
+Dr.ª [nome], assistente de psiquiatria do Serviço de Psiquiatria e Saúde Mental da ULSNA, E. P. E.;
 
 c) Vogais suplentes:
 
-Dr.ª Maria Suarez Gomez, assistente de psiquiatria do Serviço de Psiquiatria e Saúde Mental da ULSNA, E. P. E.;
+Dr.ª [nome], assistente de psiquiatria do Serviço de Psiquiatria e Saúde Mental da ULSNA, E. P. E.;
 
-Dr.ª Flávia Severino Polido, assistente de psiquiatria do Centro Hospitalar Universitário do Algarve, E. P. E.»
+Dr.ª [nome], assistente de psiquiatria do Centro Hospitalar Universitário do Algarve, E. P. E.»
 
 30 de novembro de 2022. - O Presidente do Conselho de Administração, Joaquim Filomeno Duarte Araújo.
 

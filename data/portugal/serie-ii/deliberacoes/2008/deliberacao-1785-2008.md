@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1449104:por
 title: Deliberação n.º 1785/2008
 short_title: null
-summary: Delegação de competências nos licenciados Maria Joaquina Ruas Madeira, José Manuel Martins Lucas e Maria Manuela
-  Machado Araújo
+summary: Delegação de competências nos licenciados [nome], [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -175,7 +176,7 @@ No uso dos poderes conferidos pelos n.os 3 e 4 do artigo 5.º do [Decreto-Lei n.
 
 1.2.9 - Outorgar os contratos escritos, em conformidade com o previsto nos artigos 120.º do [Decreto-Lei n.º 55/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1999-165241), de 2 de Março, e 62.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 
-2 - No licenciado José Manuel Martins Lucas
+2 - No licenciado [nome]
 
 2.1 - Coordenar e superintender as áreas financeira, de aprovisionamento, logística, organização e informática, de educação pré-escolar, ensino básico e secundário e formação inicial qualificante de dupla certificação, emitindo instruções referentes a matérias relativas às atribuições dos respectivos serviços, tendo em conta os objectivos gerais definidos:
 
@@ -227,7 +228,7 @@ No uso dos poderes conferidos pelos n.os 3 e 4 do artigo 5.º do [Decreto-Lei n.
 
 2.3.2 - Elaborar e executar planos anuais e plurianuais de equipamento em função das necessidades previstas e da evolução tecnológica, bem como autorizar as aquisições resultantes da sua execução;
 
-3 - Na licenciada Maria Manuela Machado Araújo:
+3 - Na licenciada [nome]:
 
 3.1 - Coordenar e superintender as áreas de recursos humanos, projectos e obras, imobiliário e assuntos jurídicos, emitindo instruções referentes a matérias relativas às atribuições dos respectivos serviços, tendo em conta os objectivos gerais definidos;
 

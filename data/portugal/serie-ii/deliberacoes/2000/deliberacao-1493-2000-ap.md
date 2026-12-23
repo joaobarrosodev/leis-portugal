@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1493/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 12 de Julho de 2000:
 
-Inês Leite Costa Duarte, Rute Alexandra Anacleto Taborda, Sónia Alexandra Borda d'Água Pestana, Maria João Rego da Silva Jorge, Cátia Alexandra Pereira Teixeira Palma, Miguel Filipe Sousa Pereira, Susana Marques da Costa, Sandra Cristina Magalhães de Seixas Faleiro, Maria Helena Lopes Martins, Aníbal Miguel Amor Figueiredo, Dulce Marina Jorge Patrício, Sílvia Rute Arrais Ferreira, Sandra Cristina Rodrigues Chança, Helena Isabel da Cruz Gonçalves, Nuno Alexandre Gonçalves Pinto, Sílvia Cristina Marques de Sá, Tânia Cristina Vasconcelos de Meneses, Sara Romão da Fonseca - nomeados precedendo concurso, enfermeiros de nível 1, escalão 1, índice 107, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos a 1 de Agosto de 2000, por ter sido declarada a urgente conveniência de serviço.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados precedendo concurso, enfermeiros de nível 1, escalão 1, índice 107, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos a 1 de Agosto de 2000, por ter sido declarada a urgente conveniência de serviço.
 
 16 de Agosto de 2000. - Pelo Conselho de Administração, a Enfermeira-Directora, Amélia Cepa Matias.

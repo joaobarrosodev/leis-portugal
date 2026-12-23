@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Edital n.º 623/2003 (2.ª série) - AP. - Victor Manuel Barão Martelo, presidente da Câmara Municipal de Reguengos de Monsaraz:
 
-Torna público, em cumprimento do preceituado no artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, alterado pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, que fica patente, para discussão pública, o projecto de Loteamento Urbano sito na Zona Industrial em Reguengos de Monsaraz, lote n.º 29, descrito na Conservatória do Registo Predial de Reguengos de Monsaraz sob o n.º 01788/270192 e inscrito na matriz predial urbana sob o artigo 3644.
+Torna público, em cumprimento do preceituado no artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, alterado pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, que fica patente, para discussão pública, o projecto de Loteamento Urbano sito na Zona Industrial em Reguengos de Monsaraz, lote n.º 29, descrito na Conservatória do Registo Predial de Reguengos de Monsaraz sob o n.º [número] e inscrito na matriz predial urbana sob o artigo [número].
 
 A consulta decorrerá na Secção de Administração Urbanística desta Câmara Municipal, durante 15 dias contados a partir do 1.º dia útil ao da publicação do presente edital no Diário da República.
 

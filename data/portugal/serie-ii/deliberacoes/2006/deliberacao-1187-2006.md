@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1187/2006
 
-Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 24 de Agosto de 2006, foram nomeadas na categoria de técnico superior de 1.ª classe do mesmo quadro de pessoal, remuneradas pelo escalão 1, índice 460, com efeitos reportados à data da deliberação do conselho directivo, Maria Luísa Leitão Azinhais de Melo, Alda Mendes Martins Sabino e Sandra Maria da Costa Batista e Simas, técnicas superiores de 2.ª classe do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., considerando-se exoneradas dos anteriores lugares a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 24 de Agosto de 2006, foram nomeadas na categoria de técnico superior de 1.ª classe do mesmo quadro de pessoal, remuneradas pelo escalão 1, índice 460, com efeitos reportados à data da deliberação do conselho directivo, [nome], [nome], técnicas superiores de 2.ª classe do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., considerando-se exoneradas dos anteriores lugares a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 28 de Agosto de 2006. - A Directora de Carreiras e Desenvolvimento, Isabel Grilo.

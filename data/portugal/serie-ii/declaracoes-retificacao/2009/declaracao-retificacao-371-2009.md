@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 371/2009
 
-Para os devidos efeitos, torna-se público que o aviso n.º 30759, publicado no Diário da República n.º 525, 2.ª Série, de 31 de Dezembro de 2008, saiu com inexactidão. Assim, onde se lê «...Maria Luísa da Silva Soares Ramos, Vera Lúcia Faineira Charneca e Ricardo Jorge Moncóvio Correia Fortunato, para a categoria de principal, da carreira de assistente administrativo, do grupo de pessoal administrativo, os quais ficam posicionados no 1.º escalão, índice 222...» deve ler-se «...Vera Lúcia Faineira Charneca e Ricardo Jorge Moncóvio Correia Fortunato, para a categoria de principal da carreira de assistente administrativo, do grupo de pessoal administrativo, os quais ficam posicionados no 1.º escalão, índice 222 e Maria Luísa da Silva Soares Ramos, para a categoria de principal, da carreira assistente administrativo, do grupo de pessoal administrativo, a qual fica posicionada, no 2.º escalão, índice 233...».
+Para os devidos efeitos, torna-se público que o aviso n.º 30759, publicado no Diário da República n.º 525, 2.ª Série, de 31 de Dezembro de 2008, saiu com inexactidão. Assim, onde se lê «...[nome], [nome], para a categoria de principal, da carreira de assistente administrativo, do grupo de pessoal administrativo, os quais ficam posicionados no 1.º escalão, índice 222...» deve ler-se «...[nome], para a categoria de principal da carreira de assistente administrativo, do grupo de pessoal administrativo, os quais ficam posicionados no 1.º escalão, índice 222 e [nome], para a categoria de principal, da carreira assistente administrativo, do grupo de pessoal administrativo, a qual fica posicionada, no 2.º escalão, índice 233...».
 
 28 de Janeiro de 2009. - O Presidente da Câmara, Álvaro Joaquim Gomes Pedro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Deliberação n.º 1375/2004. - Ao abrigo do disposto nos n.os 2, 4 e 5 do despacho n.º 22 013/2004 (2.ª série), de 13 de Outubro, do Secretário de Estado da Agricultura e Alimentação, publicado na Diário da República, 2.ª série, n.º 153, de 27 de Outubro de 2004, nos artigos 35.º e 36.º do Código de Procedimento Administrativo e no n.º 6 do artigo 7.º do [Decreto-Lei n.º 106/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1997-381752), de 2 de Maio, o conselho administrativo, na sua reunião de 12 de Novembro de 2004, deliberou o seguinte:
 
-1 - Subdelegar na directora de serviços de Gestão e Administração, Dr.ª Aida Sebastião Palminha, as seguintes competências:
+1 - Subdelegar na directora de serviços de Gestão e Administração, Dr.ª [nome], as seguintes competências:
 
 1.1 - Autorizar as despesas resultantes de indemnizações a terceiros ou da recuperação de bens afectos ao serviço danificados por acidentes com intervenção de terceiros, até ao limite de Euro 4987,98;
 
 1.2 - Autorizar o processamento de despesas resultantes de acidentes em serviço, até ao limite de Euro 4987,98.
 
-2 - Manter na directora de serviços de Gestão e Administração, Dr.ª Aida Sebastião Palminha, a delegação de competências constante no n.º 2 da deliberação n.º 526/2004, de 27 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 100, de 28 de Abril.
+2 - Manter na directora de serviços de Gestão e Administração, Dr.ª [nome], a delegação de competências constante no n.º 2 da deliberação n.º 526/2004, de 27 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 100, de 28 de Abril.
 
 3 - As anteriores subdelegação e delegação de competências têm lugar sem prejuízo das competências próprias que, como directora de serviços, lhe estejam atribuídas.
 
@@ -102,4 +104,4 @@ Deliberação n.º 1375/2004. - Ao abrigo do disposto nos n.os 2, 4 e 5 do despa
 
 5 - A presente deliberação ratificada todos os actos praticados pela directora de serviço de Gestão e Administração, no âmbito das competências subdelegadas, desde 21 de Julho de 2004.
 
-12 de Novembro de 2004. - O Conselho Administrativo: Carlos Manuel de Agrela Pinheiro - Fernando Manuel d'Almeida Bernardo.
+12 de Novembro de 2004. - O Conselho Administrativo: [nome] - [nome].

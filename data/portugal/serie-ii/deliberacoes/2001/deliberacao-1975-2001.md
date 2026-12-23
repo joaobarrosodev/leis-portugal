@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1975/2001
 
-Deliberação n.º 1975/2001. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela Ciclum Farma Unipessoal Lda., de harmonização de datas de autorização de introdução no mercado dos medicamentos Tramadol Ciclumd, cápsulas de 50 mg, AIM de 30 de Abril de 1997, Tramadol ciclumd, supositórios, de 100 mg, AIM de 30 de Abril de 1997, Tramadol ciclumd, solução injectável de 50 mg/ml, AIM de 30 de Abril de 1997, Tramadol ciclumd, solução injectável de 100 mg/ 2 ml, AIM de 30 de Abril de 1997, Tramadol ciclumd, solução oral de 100 mg/ml, de 31 de Outubro de 1996, que consiste na renúncia a parte do prazo de validade de cada uma daquelas autorizações. Em conformidade, a autorização de introdução no mercado do indicado medicamento será válida apenas até 31 de Outubro de 2001, devendo a Ciclum Farma Unipessoal Lda., requerer a sua renovação, nos termos do artigo 13.º citado, até 31 de Julho de 2001, sob pena de caducidade.
+Deliberação n.º 1975/2001. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela [nome]., de harmonização de datas de autorização de introdução no mercado dos medicamentos [nome], cápsulas de 50 mg, AIM de 30 de Abril de 1997, Tramadol ciclumd, supositórios, de 100 mg, AIM de 30 de Abril de 1997, Tramadol ciclumd, solução injectável de 50 mg/ml, AIM de 30 de Abril de 1997, Tramadol ciclumd, solução injectável de 100 mg/ 2 ml, AIM de 30 de Abril de 1997, Tramadol ciclumd, solução oral de 100 mg/ml, de 31 de Outubro de 1996, que consiste na renúncia a parte do prazo de validade de cada uma daquelas autorizações. Em conformidade, a autorização de introdução no mercado do indicado medicamento será válida apenas até 31 de Outubro de 2001, devendo a [nome]., requerer a sua renovação, nos termos do artigo 13.º citado, até 31 de Julho de 2001, sob pena de caducidade.
 
 17 de Julho de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

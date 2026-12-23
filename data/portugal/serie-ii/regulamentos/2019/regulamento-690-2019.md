@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ validation:
 
 # Regulamento n.º 690/2019
 
-Ana Lisa Rocha Moutinho, Vice-Presidente da Escola Superior de Negócios Atlântico, vem, no âmbito das suas competências, dar a conhecer o Regulamento que disciplina as Provas Especialmente Adequadas Destinadas a Avaliar a Capacidade para a Frequência do Ensino Superior dos Maiores de 23 anos dos cursos ministrados na Escola, considerando o [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de março, alterado e republicado pelo [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010) de 16 de julho e pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro e no âmbito do n.º 5 do artigo 12 da [Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de outubro (Lei de Bases do Sistema Educativo), alteradas pelas [Lei n.º 115/97](https://diariodarepublica.pt/dr/detalhe/lei/115-1997-653145), de 19 de setembro e 49/2005, de 30 de agosto.
+[nome], Vice-Presidente da Escola Superior de Negócios Atlântico, vem, no âmbito das suas competências, dar a conhecer o Regulamento que disciplina as Provas Especialmente Adequadas Destinadas a Avaliar a Capacidade para a Frequência do Ensino Superior dos Maiores de 23 anos dos cursos ministrados na Escola, considerando o [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de março, alterado e republicado pelo [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010) de 16 de julho e pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro e no âmbito do n.º 5 do artigo 12 da [Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de outubro (Lei de Bases do Sistema Educativo), alteradas pelas [Lei n.º 115/97](https://diariodarepublica.pt/dr/detalhe/lei/115-1997-653145), de 19 de setembro e 49/2005, de 30 de agosto.
 
 21 de novembro de 2018. - A Vice-Presidente da Escola Superior de Negócios Atlântico, Ana Lisa Rocha Moutinho.
 

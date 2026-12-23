@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1468214:por
 title: Deliberação n.º 836/2007
 short_title: null
-summary: Promoção de Ana Rosa Ribeiro
+summary: Promoção de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 836/2007
 
-Por deliberação do conselho de administração do Hospital de Santa Marta de 18 de Abril de 2007, Ana Rosa de Freitas Ribeiro, técnica superior de 2.ª classe de serviço social do quadro deste Hospital, foi promovida a técnica superior de 1.ª classe de serviço social do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
+Por deliberação do conselho de administração do Hospital de Santa Marta de 18 de Abril de 2007, [nome], técnica superior de 2.ª classe de serviço social do quadro deste Hospital, foi promovida a técnica superior de 1.ª classe de serviço social do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
 
 20 de Abril de 2007. - O Vogal Executivo, Daniel Ferro.

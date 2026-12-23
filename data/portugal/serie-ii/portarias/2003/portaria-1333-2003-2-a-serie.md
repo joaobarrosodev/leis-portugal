@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,39 +89,39 @@ Portaria n.º 1333/2003 (2.ª série). - Por portaria de 1 de Outubro de 2003 do
 
 Engenharia:
 
-TEN AL ENG 00743793, João Francisco Alves Esteves, EPE - 15,47.
+TEN AL ENG [número], [nome], EPE - 15,47.
 
-TEN AL ENG 12926496, Ernesto da Fonseca, EPE - 15,26.
+TEN AL ENG [número], [nome], EPE - 15,26.
 
-TEN AL ENG 14093195, João Pedro Santos Mascarenhas Andrade Pé, EPE - 15,19.
+TEN AL ENG [número], [nome], EPE - 15,19.
 
-TEN AL ENG 19417096, Diana Martins Branco Morais, EPE - 14,35.
+TEN AL ENG [número], [nome], EPE - 14,35.
 
-TEN AL ENG 12774596, Miguel Henrique Dias Sereno, EPE - 14,17.
+TEN AL ENG [número], [nome], EPE - 14,17.
 
-TEN AL ENG 11971396, Manuel António Domingues Carvalho Mateus, EPE - 14,07.
+TEN AL ENG [número], [nome], EPE - 14,07.
 
-TEN AL ENG 09295395, Paulo Jorge Vieira Varanda, EPE - 13,99.
+TEN AL ENG [número], [nome], EPE - 13,99.
 
 Transmissões:
 
-TEN AL TM 07807095, Luís Alves Batista, CTm/BMI - 14,42.
+TEN AL TM [número], [nome], CTm/BMI - 14,42.
 
-TEN AL TM 06262395, Raul Carvalho Morgado, CTm/BAI - 14,10.
+TEN AL TM [número], [nome], CTm/BAI - 14,10.
 
-TEN AL TM 26353093, Andreia Margarida Viseu Pinto de Figueiredo, CTm/BMI - 14,00.
+TEN AL TM [número], [nome], CTm/BMI - 14,00.
 
-TEN AL TM 07509196, Paulo Miguel Ramires dos Santos, CTm/BAI - 13,67.
+TEN AL TM [número], [nome], CTm/BAI - 13,67.
 
-TEN AL TM 11866594, Paulo Jorge da Silva Carvalho, EPT - 13,33.
+TEN AL TM [número], [nome], EPT - 13,33.
 
-TEN AL TM 17491694, Pedro Miguel Ramires Gil dos Santos, EPT - 13,24.
+TEN AL TM [número], [nome], EPT - 13,24.
 
-TEN AL TM 20658893, Paulo da Silva Santos, EPT - 12,87.
+TEN AL TM [número], [nome], EPT - 12,87.
 
 Material:
 
-TEN AL MAT 00970396, Tiago José Moura da Costa, EMEL - 12,89.
+TEN AL MAT [número], [nome], EMEL - 12,89.
 
 Contam a antiguidade no posto de alferes desde 1 de Outubro de 2001.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ Para os devidos efeitos se rectifica a deliberação/Extracto n.º 257/2009, ins
 
 Onde se lê:
 
-«Maria Rosália Cardoso Oliveira Gomes, Telefonista do quadro de pessoal desta ARS, Sub-Região de Saúde de Santarém, Serviço de Âmbito Sub-Regional, autorizada a passagem à situação de mobilidade especial e de licença extraordinária.»
+«[nome], Telefonista do quadro de pessoal desta ARS, Sub-Região de Saúde de Santarém, Serviço de Âmbito Sub-Regional, autorizada a passagem à situação de mobilidade especial e de licença extraordinária.»
 
 deve ler-se:
 
-«Maria Rosália Cardoso Oliveira Gomes, Telefonista do quadro de pessoal desta ARS, Sub-Região de Saúde de Santarém, Serviço de Âmbito Sub-Regional, autorizada a passagem à situação de mobilidade especial»
+«[nome], Telefonista do quadro de pessoal desta ARS, Sub-Região de Saúde de Santarém, Serviço de Âmbito Sub-Regional, autorizada a passagem à situação de mobilidade especial»
 
 30 de Janeiro de 2009. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.

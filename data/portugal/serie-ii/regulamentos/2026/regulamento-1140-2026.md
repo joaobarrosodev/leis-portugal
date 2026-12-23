@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -706,7 +708,7 @@ b) Do dia, destinando-se a situações pontuais de indisposição, devidamente f
 
 a) Alimentação tradicional (com recurso a alimentos triturados/papas);
 
-b) Método BLW (Baby-Led Weaning), baseado na autonomia da criança na exploração dos alimentos.
+b) Método BLW ([nome]), baseado na autonomia da criança na exploração dos alimentos.
 
 8 - A opção pela metodologia de introdução alimentar será articulada entre a equipa pedagógica e os pais ou as pessoas que exerçam responsabilidades parentais, garantindo coerência, segurança e bem-estar da criança.
 

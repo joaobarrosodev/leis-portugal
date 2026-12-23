@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -448,7 +450,7 @@ Fornecimento de:
 
 1 - Regulamento do PDM e planta de ordenamento ... 31,41
 
-2 - Extracto da planta da RAN e REN
+2 - Extracto da planta da [nome]
 
 3 - Cópia da planta de síntese de alvará de loteamento ... 8,18
 
@@ -922,7 +924,7 @@ Por metro quadrado ou fracção e por dia ... 0,32
 
 Utilização de espaços em instalações e equipamentos municipais:
 
-1 - Auditório Fernando Lopes Graça:
+1 - Auditório [nome]:
 
 a) Bilhetes de ingresso:
 
@@ -934,7 +936,7 @@ b) Utilização do auditório - por hora ou fracção ... 132,29
 
 c) Utilização das cabinas de tradução do auditório - por hora ou fracção ... 52,92
 
-2 - Sala polivalente do Fórum Municipal "Romeu Correia" - por hora ou fracção ... 50,27
+2 - Sala polivalente do Fórum Municipal "[nome]" - por hora ou fracção ... 50,27
 
 3 - Auditório do Complexo Municipal dos Desportos "Cidade de Almada" - por hora ou fracção ... 50,27
 
@@ -1676,7 +1678,7 @@ n) UNOP 14 - Aroeira ... 40,00
 
 3 - Por metro quadrado de área de ocupação de edificações industriais, o valor da tara é obtido pela aplicação do índice 0,50 ao valor base definido no ponto 1.
 
-4 - Em operações urbanísticas desenvolvidas no âmbito do Pólo Tecnológico de Empresas de Inovação do Parque de Ciências e Tecnologia Almada/Setúbal (Madan Parque) - isento
+4 - Em operações urbanísticas desenvolvidas no âmbito do Pólo Tecnológico de Empresas de Inovação do Parque de Ciências e Tecnologia Almada/Setúbal ([nome]) - isento
 
 5 - Nas operações urbanísticas em áreas em que as infra-estruturas não estejam asseguradas pelo loteador ou em lotes constituídos ao abrigo do artigo 6.º, n.os 4 e 5, do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, na redacção dada pelo Decreto-Lei n.º 177/01, de 4 de Junho, para além do ponto 1 acresce a aplicação do índice 0,85 do referido ponto 1 em função da área edificável no lote.
 

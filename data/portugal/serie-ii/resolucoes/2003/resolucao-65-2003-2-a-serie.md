@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Prorrogar a nomeação do ministro plenipotenciário de 1.ª classe Dr. Alberto Maria Gonçalves Vieira Borges como presidente da autoridade nacional, com o estatuto de encarregado de missão junto do Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, para as questões do Tratado de Proibição Total de Ensaios Nucleares, com efeitos a partir de 29 de Agosto de 2003.
+1 - Prorrogar a nomeação do ministro plenipotenciário de 1.ª classe Dr. [nome] como presidente da autoridade nacional, com o estatuto de encarregado de missão junto do Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, para as questões do Tratado de Proibição Total de Ensaios Nucleares, com efeitos a partir de 29 de Agosto de 2003.
 
 2 - O encarregado de missão é equiparado a subdirector-geral para efeitos remuneratórios e de representação.
 

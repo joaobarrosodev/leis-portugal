@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ validation:
 
 # Deliberação n.º 784/2001
 
-Deliberação n.º 784/2001. - Considerando que a sociedade Davi Farmacêutica, Lda., é titular da autorização de introdução no mercado do medicamento Cromex 2%, colírio, na apresentação de frascos de 10 ml, consubstanciada na autorização com o registo n.º 9526301;
+Deliberação n.º 784/2001. - Considerando que a sociedade [nome], Lda., é titular da autorização de introdução no mercado do medicamento Cromex 2%, colírio, na apresentação de frascos de 10 ml, consubstanciada na autorização com o registo n.º 9526301;
 
 Considerando que o Instituto Nacional da Farmácia e do Medicamento (INFARMED) recebeu um alerta de uma farmácia sita na cidade de Vila Nova de Gaia comunicando que tinha detectado uma embalagem do medicamento Cromex, colírio, lote G 073, validade Março de 2002, com precipitação, sendo este medicamento uma solução aquosa, de acordo com o descrito na sua autorização de introdução no mercado;
 
 Considerando que a referida farmácia recebeu uma reclamação de um utente referindo ardor e dor ao colocar o referido colírio;
 
-Considerando que em 27 de Março de 2001 o INFARMED recebeu outros dois alertas, provenientes um de uma farmácia sita na cidade de Coimbra e outro de uma farmácia do Algarve, referindo que tinham detectado uma embalagem do lote n.º 92 039 de Cromex 2%, colírio, solução 10 ml, validade 2001, da firma Davi Farmacêutica, Lda., com precipitação;
+Considerando que em 27 de Março de 2001 o INFARMED recebeu outros dois alertas, provenientes um de uma farmácia sita na cidade de Coimbra e outro de uma farmácia do Algarve, referindo que tinham detectado uma embalagem do lote n.º 92 039 de Cromex 2%, colírio, solução 10 ml, validade 2001, da firma [nome], Lda., com precipitação;
 
 Considerando que no seguimento dos alertas o INFARMED procedeu ao registo das ocorrências;
 
@@ -110,8 +112,8 @@ Considerando que, em face do exposto, se conclui que o produto apresenta risco p
 
 O conselho de administração do INFARMED delibera suspender por um prazo de 90 dias a autorização de introdução no mercado do medicamento Cromex, com o registo n.º 9526301 no INFARMED, cuja substância activa é cromoglicato de sódio.
 
-A presente deliberação deve ser notificada à sociedade Davi Farmacêutica, Lda., bem como os seus fundamentos, para efeito de suprir as deficiências que lhe deram origem, conforme previsto no n.º 2 do artigo 15.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro.
+A presente deliberação deve ser notificada à sociedade [nome], Lda., bem como os seus fundamentos, para efeito de suprir as deficiências que lhe deram origem, conforme previsto no n.º 2 do artigo 15.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro.
 
 Mais delibera que a presente deliberação seja comunicada à Comissão Europeia, ao Comité Permanente dos Medicamentos para Uso Humano, à Agência Europeia de Avaliação dos Medicamentos, às autoridades competentes dos restantes Estados membros da União Europeia e à Organização Mundial de Saúde.
 
-29 de Março de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidenter - C. Laranjeira Henriques, vogal - Emília Alves, vogal.
+29 de Março de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - [nome], vice-presidenter - C. Laranjeira Henriques, vogal - Emília Alves, vogal.

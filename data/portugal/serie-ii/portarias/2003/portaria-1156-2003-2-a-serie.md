@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -71,7 +73,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:67486597:por
-  label: Exonerada Maria Manuel Godinho pela Portaria n.º 452/2015 - Diário da República n.º 115/2015, Série II de 2015-06-16
+  label: Exonerada [nome] pela Portaria n.º 452/2015 - Diário da República n.º 115/2015, Série II de 2015-06-16
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/452-2015-67486597
   date: '2015-06-16'
 - type: cites
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 1156/2003 (2.ª série). - Pela portaria n.º 222/2001, de 31 de Janeiro, publicada no Diário da República, 2.ª série, n.º 37, de 13 de Fevereiro de 2001, e de acordo com o n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril, foi constituída a comissão de acompanhamento do Fundo dos Acidentes de Trabalho.
 
-Foram nomeados para essa comissão o Dr. José Clemente Geraldes, como representante do Ministério do Trabalho e da Solidariedade, e o Dr. Albertino Silva, como representante da Associação Portuguesa de Seguradores.
+Foram nomeados para essa comissão o Dr. [nome], como representante do Ministério do Trabalho e da Solidariedade, e o Dr. [nome], como representante da Associação Portuguesa de Seguradores.
 
 Revelando-se necessário proceder às substituições, haverá que alterar a constituição da comissão do Fundo dos Acidentes de Trabalho.
 
@@ -104,8 +106,8 @@ Assim:
 
 Manda o Governo, pela Ministra de Estado e das Finanças, nos termos do n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril, que a comissão de acompanhamento do Fundo dos Acidentes de Trabalho passe a integrar:
 
-a) A Dr.ª Maria Manuel Godinho, como representante do Ministério da Segurança Social e do Trabalho;
+a) A Dr.ª [nome], como representante do Ministério da Segurança Social e do Trabalho;
 
-b) O Dr. Tomé Pedroso, como representante da Associação Portuguesa de Seguradores.
+b) O Dr. [nome], como representante da Associação Portuguesa de Seguradores.
 
 21 de Agosto de 2003. - A Ministra de Estado e das Finanças, Maria Manuela Dias Ferreira Leite.

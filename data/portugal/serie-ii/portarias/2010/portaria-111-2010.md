@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1332855:por
 title: Portaria n.º 111/2010
 short_title: null
-summary: Concessão da medalha da defesa nacional de 4.ª classe ao sargento-chefe de infantaria, NIM 19817283, João Carlos
-  Andrade Madeira de Morais
+summary: Concessão da medalha da defesa nacional de 4.ª classe ao sargento-chefe de infantaria, NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +88,11 @@ validation:
 
 # Portaria n.º 111/2010
 
-Atento o louvor concedido pelo director-geral de Política de Defesa Nacional ao sargento-chefe de infantaria, NIM 19817283, João Carlos Andrade Madeira de Morais, em 15 de Setembro de 2009;
+Atento o louvor concedido pelo director-geral de Política de Defesa Nacional ao sargento-chefe de infantaria, NIM [número], [nome], em 15 de Setembro de 2009;
 
-Considerando que os serviços prestados pelo sargento-chefe de infantaria João Carlos Andrade Madeira de Morais satisfazem os requisitos expressos no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro:
+Considerando que os serviços prestados pelo sargento-chefe de infantaria [nome] satisfazem os requisitos expressos no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro:
 
-Concedo, sob proposta do director-geral de Política de Defesa Nacional, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, a medalha da defesa nacional de 4.ª classe ao sargento-chefe de infantaria, NIM 19817283, João Carlos Andrade Madeira de Morais.
+Concedo, sob proposta do director-geral de Política de Defesa Nacional, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, a medalha da defesa nacional de 4.ª classe ao sargento-chefe de infantaria, NIM [número], [nome].
 
 22 de Janeiro de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

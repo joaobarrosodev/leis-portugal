@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,10 +89,10 @@ Declaração de rectificação n.º 189/2009
 
 Por ter saído com inexactidão o aviso (extracto) n.º 1190/2009 publicado no Diário da República, 2.ª série, n.º 8 de 13 e Janeiro de 2009 rectifica-se que onde se lê:
 
-«Por deliberação do conselho de administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., de 23 de Dezembro de 2008, foi autorizada a nomeação de Custódia de Fátima Correia Lopes e Paula Virgínia Viegas de Cintra Duarte, na sequência de concurso interno de acesso limitado, para provimento de dois lugares de técnico profissional principal da carreira de secretário-recepcionista do quadro residual de pessoal do Hospital Distrital de Lagos, considerando-se exoneradas da anterior categoria à data da aceitação de nomeação do novo lugar.
+«Por deliberação do conselho de administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., de 23 de Dezembro de 2008, foi autorizada a nomeação de [nome], na sequência de concurso interno de acesso limitado, para provimento de dois lugares de técnico profissional principal da carreira de secretário-recepcionista do quadro residual de pessoal do Hospital Distrital de Lagos, considerando-se exoneradas da anterior categoria à data da aceitação de nomeação do novo lugar.
 
 Deve ler-se:
 
-«Por deliberação do conselho de administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., de 23 de Dezembro de 2008, foi autorizada a nomeação de Custódia de Fátima Correia Lopes e Paula Virgínia Viegas de Cintra Duarte, na sequência de concurso interno de acesso limitado, para provimento de dois lugares de técnico profissional principal da carreira de secretário-recepcionista do quadro residual de pessoal do Hospital Distrital de Lagos, com efeitos a 31 de Dezembro de 2008.
+«Por deliberação do conselho de administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., de 23 de Dezembro de 2008, foi autorizada a nomeação de [nome], na sequência de concurso interno de acesso limitado, para provimento de dois lugares de técnico profissional principal da carreira de secretário-recepcionista do quadro residual de pessoal do Hospital Distrital de Lagos, com efeitos a 31 de Dezembro de 2008.
 
 15 de Janeiro de 2009. - A Vogal Executiva, Conceição Saúde.

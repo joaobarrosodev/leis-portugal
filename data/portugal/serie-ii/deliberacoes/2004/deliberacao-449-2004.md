@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 449/2004
 
-Deliberação n.º 449/2004. - Delegação de competências. - 1 - Nos termos dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do artigo 22.º, n.º 3, do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, o director do serviço de urologia do Hospital de Curry Cabral, Prof. Doutor Alberto Rodrigues Matos Ferreira, delega no assistente hospitalar graduado do serviço de urologia Dr. Jorge Barbosa Rocha Mendes a competência para a prática dos seguintes actos:
+Deliberação n.º 449/2004. - Delegação de competências. - 1 - Nos termos dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do artigo 22.º, n.º 3, do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, o director do serviço de urologia do Hospital de Curry Cabral, Prof. [nome], delega no assistente hospitalar graduado do serviço de urologia Dr. [nome] a competência para a prática dos seguintes actos:
 
 1.1 - Definir a organização da prestação de cuidados de saúde e emitir orientações, na observância das normas emitidas pelas entidades competentes;
 

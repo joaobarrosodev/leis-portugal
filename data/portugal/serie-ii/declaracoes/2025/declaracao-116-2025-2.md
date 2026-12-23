@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,30 +102,30 @@ Aquisição de Terrenos
 
 |  | Proprietário | Matriz | Registo Predial | Área | Encargos | Valor/m2 | Plano de Urbanização |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 3 | José da Silva Figueiredo | Rua António Viana - Aver-o-Mar | - | - | 6 760,00 | 172 109,60 € | 25,46 € | Zonas Verdes Urbanas: V1 - Parque da Cidade |
-| 5 | Maria de Fátima Gomes da Costa | Rua José André, 64 - Aver-o-Mar - 91 954 20 10 | 2831 R / UFAAT | - | 8 016,00 | 204 087,36 € | 25,46 € | Zonas Verdes Urbanas: V1 - Parque da Cidade |
-| Maria Alexandra Costa Ferreira | Rua José André, 64 - Aver-o-Mar |  |  |  |  |  |  |  |
-| Carlos Alberto Costa Ferreira | Rua Souto D’Aires, 60 - 4485-465 Malta |  |  |  |  |  |  |  |
-| 7/8 | Maria Morim Giesteira Ferreira | Rua dos Limbados, 401, Aver-o-Mar | 2199 R UFPBA | 1198 / Beiriz | 5 032,80 | 128 135,09 € | 25,46 € | Zonas Verdes Urbanas: V1 - Parque da Cidade |
-| Manuel Morim Giesteira | Rua dos Limbados, 397, Aver-o-Mar |  |  |  |  |  |  |  |
-| Zina Erika Rabaldo Tavares | Rua da Baixa Verde, 287, Deby, Recife, Pernanbuco |  |  |  |  |  |  |  |
-| 16 | Maria Gomes Giesteira / Albino Gomes Morim | Rua da Morincheira, 116 - Aver-o-Mar | 54 R / UFAAT |  | 2 984,00 | 75 972,64 € | 25,46 € | Zonas Verdes Urbanas: V1 - Parque da Cidade |
-| 46 | Olívia Martins de Freitas Moreira | Rua da Azenha do Grilo, 157, Forjães, Esposende | 53 R / UFAAT | 3320 / Aver-o-Mar | 105,00 | 2 673,30 € | 25,46 € | Zonas Verdes Urbanas: V1 - Parque da Cidade |
-| Maria Martins Moreira | Rua Cidade de Barcelos, 11, r/c dto. Fração H |  |  |  |  |  |  |  |
-| Fernanda Martins Moreira da Silva Magalhães | Rua Professor Saleiro, 12-A, Marinhas, Esposende |  |  |  |  |  |  |  |
-| Sónia Martins Dourado Moreira Viana | Rua da Azenha do Grilo, 157, Forjães, Esposende |  |  |  |  |  |  |  |
-| Maria Alzira Martins Maciel Moreira | Rua dos Artesãos, 12, Esposende |  |  |  |  |  |  |  |
-| Sérgio Martins Maciel Moreira | Rua dos Artesãos, 12, Esposende |  |  |  |  |  |  |  |
-| Francisca Martins Maciel Moreira | Rua dos Artesãos, 12, Esposende |  |  |  |  |  |  |  |
+| 3 | [nome] | [morada] | - | - | 6 760,00 | 172 109,60 € | 25,46 € | Zonas Verdes Urbanas: V1 - Parque da Cidade |
+| 5 | [nome] | [morada] | 2831 R / UFAAT | - | 8 016,00 | 204 087,36 € | 25,46 € | Zonas Verdes Urbanas: V1 - Parque da Cidade |
+| [nome] | Rua [morada] - Aver-o-Mar |  |  |  |  |  |  |  |
+| [nome] | [morada] |  |  |  |  |  |  |  |
+| 7/8 | [nome] | Rua [morada], Aver-o-Mar | 2199 R UFPBA | 1198 / Beiriz | 5 032,80 | 128 135,09 € | 25,46 € | Zonas Verdes Urbanas: V1 - Parque da Cidade |
+| [nome] | Rua [morada], Aver-o-Mar |  |  |  |  |  |  |  |
+| [nome] | Rua [morada], Deby, Recife, Pernanbuco |  |  |  |  |  |  |  |
+| 16 | [nome] / [nome] | Rua [morada] - Aver-o-Mar | 54 R / UFAAT |  | 2 984,00 | 75 972,64 € | 25,46 € | Zonas Verdes Urbanas: V1 - Parque da Cidade |
+| 46 | [nome] | Rua [morada], Forjães, Esposende | 53 R / UFAAT | 3320 / Aver-o-Mar | 105,00 | 2 673,30 € | 25,46 € | Zonas Verdes Urbanas: V1 - Parque da Cidade |
+| [nome] | Rua [morada] Fração H |  |  |  |  |  |  |  |
+| [nome] | Rua [morada], Marinhas, Esposende |  |  |  |  |  |  |  |
+| [nome] | Rua [morada], Forjães, Esposende |  |  |  |  |  |  |  |
+| [nome] | Rua [morada], Esposende |  |  |  |  |  |  |  |
+| [nome] | Rua [morada], Esposende |  |  |  |  |  |  |  |
+| [nome] | Rua [morada], Esposende |  |  |  |  |  |  |  |
 | 69 | Ignorado | - | - | - | 333,00 | 8 478,18 € | 25,46 € | Zonas Verdes Urbanas: V1 – Parque da Cidade |
-| 70 | Olívia Martins de Freitas Moreira | Rua da Azenha do Grilo, 157, Forjães, Esposende | - | - | 4 187,00 | 106 601,02 € | 25,46 € | Zonas Verdes Urbanas: V1 – Parque da Cidade |
-| Maria Martins Moreira | Rua Cidade de Barcelos, 11, r/c dto. Fração H |  |  |  |  |  |  |  |
-| Fernanda Martins Moreira da Silva Magalhães | Rua Professor Saleiro, 12-A, Marinhas, Esposende |  |  |  |  |  |  |  |
-| Sónia Martins Dourado Moreira Viana | Rua da Azenha do Grilo, 157, Forjães, Esposende |  |  |  |  |  |  |  |
-| Maria Alzira Martins Maciel Moreira | Rua dos Artesãos, 12, Esposende |  |  |  |  |  |  |  |
-| Sérgio Martins Maciel Moreira | Rua dos Artesãos, 12, Esposende |  |  |  |  |  |  |  |
-| Francisca Martins Maciel Moreira | Rua dos Artesãos, 12, Esposende |  |  |  |  |  |  |  |
-| 179 | José Moreira da Torre |  | 72 R / UFAAT | 2295 / Aver-o-Mar | 5 632,00 | 143 390,72 € | 25,46 € | Zonas Verdes Urbanas: V1 – Parque da Cidade |
+| 70 | [nome] | Rua [morada], Forjães, Esposende | - | - | 4 187,00 | 106 601,02 € | 25,46 € | Zonas Verdes Urbanas: V1 – Parque da Cidade |
+| [nome] | Rua [morada] Fração H |  |  |  |  |  |  |  |
+| [nome] | Rua [morada], Marinhas, Esposende |  |  |  |  |  |  |  |
+| [nome] | Rua [morada], Forjães, Esposende |  |  |  |  |  |  |  |
+| [nome] | Rua [morada], Esposende |  |  |  |  |  |  |  |
+| [nome] | Rua [morada], Esposende |  |  |  |  |  |  |  |
+| [nome] | Rua [morada], Esposende |  |  |  |  |  |  |  |
+| 179 | [nome] |  | 72 R / UFAAT | 2295 / Aver-o-Mar | 5 632,00 | 143 390,72 € | 25,46 € | Zonas Verdes Urbanas: V1 – Parque da Cidade |
 |  |  |  | Total |  | 33 049,80 | 841 447,91 € |  |  |
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/926483341/926483532.png) |

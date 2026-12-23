@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -357,23 +359,23 @@ Classificação Final = (DTCP 40 %) + (DP 40 %) + (OA 20 %)
 
 14 - Júri - Por despacho do Presidente do Instituto Politécnico de Lisboa, de 24 de janeiro de 2023, publicado pelo Despacho n.º 1793/2023, publicado no Diário da República, 2.ª série, n.º 25, de 03 de fevereiro e retificado pela [Declaração de Retificação n.º 196/2023](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/196-2023-208323668), publicada no Diário da República, 2.ª série, n.º 48, de 08 de março, o júri terá a seguinte composição:
 
-Presidente: Maria Beatriz Dias Fernandes, Professora Coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa do Instituto Politécnico de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
+Presidente: [nome], Professora Coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa do Instituto Politécnico de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
 
 Vogais Efetivos:
 
-Rui Jorge Dias Costa, Professor Coordenador da Escola Superior de Saúde da Universidade de Aveiro;
+[nome], Professor Coordenador da Escola Superior de Saúde da Universidade de Aveiro;
 
-Madalena Ramos Lopes Gomes da Silva, Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Setúbal;
+[nome], Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Setúbal;
 
-Nuno do Carmo Antunes Cordeiro, Professor Coordenador da Escola Superior de Saúde Dr. Lopes Dias do Instituto Politécnico de Castelo Branco;
+[nome], Professor Coordenador da Escola Superior de Saúde Dr. [nome] do Instituto Politécnico de Castelo Branco;
 
-Maria Isabel Monsanto Pombas de Sousa Coutinho, Professora Coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa;
+[nome], Professora Coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa;
 
 Vogais Suplentes:
 
-Rui Miguel Monteiro Soles Gonçalves, Professor Coordenador da Escoa Superior de Tecnologia da Saúde do Instituto Politécnico de Coimbra;
+[nome], Professor Coordenador da Escoa Superior de Tecnologia da Saúde do Instituto Politécnico de Coimbra;
 
-Maria Cristina Damas Argel de Melo, Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico do Porto.
+[nome], Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico do Porto.
 
 15 - Admissão, avaliação e ordenação dos candidatos - Terminado o prazo de candidaturas o júri reúne-se para deliberar sobre a admissão e proceder à avaliação e ordenação dos candidatos à luz dos critérios mencionados no ponto 13 do presente Edital.
 

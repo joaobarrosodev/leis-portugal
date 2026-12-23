@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,11 +116,11 @@ validation:
 
 # Declaração de Retificação n.º 904/2022
 
-Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º 200, de 17 de outubro de 2022, o [Despacho (extrato) n.º 12124/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/12124-2022-202281100), de 17 de outubro, referente à renovação da comissão de serviço de Paula Cristina Lopes Silva Antunes no cargo de direção intermédia de 3.º grau como coordenadora do Núcleo de Contabilidade, procede-se à republicação do mesmo e consequente retificação do ato:
+Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º 200, de 17 de outubro de 2022, o [Despacho (extrato) n.º 12124/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/12124-2022-202281100), de 17 de outubro, referente à renovação da comissão de serviço de [nome] no cargo de direção intermédia de 3.º grau como coordenadora do Núcleo de Contabilidade, procede-se à republicação do mesmo e consequente retificação do ato:
 
 «[Despacho (extrato) n.º 12124/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/12124-2022-202281100), de 17 de outubro
 
-Por despacho de 28 de setembro de 2022 do presidente do Instituto Superior Técnico, no uso das suas competências, foi renovada a comissão de serviço de Paula Cristina Lopes Silva Antunes no cargo de direção intermédia de 3.º grau como coordenadora do Núcleo de Contabilidade, a partir de 1 de outubro de 2022, nos termos do n.º 1 do artigo 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril, [64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, [68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, e [128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 3 de setembro.
+Por despacho de 28 de setembro de 2022 do presidente do Instituto Superior Técnico, no uso das suas competências, foi renovada a comissão de serviço de [nome] no cargo de direção intermédia de 3.º grau como coordenadora do Núcleo de Contabilidade, a partir de 1 de outubro de 2022, nos termos do n.º 1 do artigo 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril, [64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, [68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, e [128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 3 de setembro.
 
 10 de outubro de 2022. - A Vice-Presidente para a Gestão Administrativa, Prof.ª Helena Maria dos Santos Geirinhas Ramos.»
 

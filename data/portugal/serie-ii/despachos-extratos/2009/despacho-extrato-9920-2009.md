@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,15 +99,15 @@ validation:
 
 Por despacho de 12 de Fevereiro de 2009, do Director de Pessoal, Interino, por subdelegação de competências, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com os trabalhadores abaixo indicados, na categoria de assistente operacional, da carreira de assistente operacional, do Mapa de Pessoal da Força Aérea, com efeitos a 1 de Abril de 2009, precedendo concurso interno de ingresso, publicado no [Aviso n.º 27779/2008](https://diariodarepublica.pt/dr/detalhe/aviso/27779-2008-1281309), do D.R. 2.ª série, n.º 226 de 20-11-2008, ficando posicionados na segunda posição remuneratória da categoria constante no anexo III do [Decreto Regulamentar n.º 14/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-2008-454506), de 31 de Julho, e no nível remuneratório dois da tabela Remuneratória Única, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de Dezembro:
 
-Vítor Manuel Pereira Carvalhinho
+[nome]
 
-Fátima Andreia Gonçalves Silva
+[nome]
 
-Diana de Sousa Oliveira
+[nome]
 
-Ricardo Manuel da Costa Sobreira
+[nome]
 
-Maria do Céu Gonçalves da Silva Belo
+[nome]
 
 2 de Abril de 2009. - O Chefe da Repartição, José Manuel Pereira Martins.
 

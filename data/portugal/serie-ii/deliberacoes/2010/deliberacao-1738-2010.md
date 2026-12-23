@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1813182:por
 title: Deliberação n.º 1738/2010
 short_title: null
-summary: Autorizada a acumulação de funções públicas ao técnico superior Brás Manuel da Conceição Palma
+summary: Autorizada a acumulação de funções públicas ao técnico superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 15 de Setembro de 2010:
 
-Brás Manuel da Conceição Palma, Técnico Superior do mapa de pessoal da ex-Sub-Região de Saúde de Beja, integrada nesta Unidade Local de Saúde do Baixo Alentejo, E. P. E., foi autorizada a acumulação de funções públicas no Instituto Nacional de Estatística.
+[nome], Técnico Superior do mapa de pessoal da ex-Sub-Região de Saúde de Beja, integrada nesta Unidade Local de Saúde do Baixo Alentejo, E. P. E., foi autorizada a acumulação de funções públicas no Instituto Nacional de Estatística.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

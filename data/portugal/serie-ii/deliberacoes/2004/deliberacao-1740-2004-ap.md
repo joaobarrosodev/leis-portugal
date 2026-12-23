@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1740/2004 - AP. - Por deliberação de 21 de Julho de 2004 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Rui Manuel Lopes da Silveira - autorizado o contrato de trabalho a termo certo como motorista, para o Projecto Autoestima, pelo período de três meses, trinta e cinco horas semanais, sendo remunerado pelo escalão 1, com efeitos a 23 de Agosto de 2004.
+[nome] - autorizado o contrato de trabalho a termo certo como motorista, para o Projecto Autoestima, pelo período de três meses, trinta e cinco horas semanais, sendo remunerado pelo escalão 1, com efeitos a 23 de Agosto de 2004.
 
 4 de Agosto de 2004. - Pelo Conselho de Administração, o Presidente, José Avides Moreira.

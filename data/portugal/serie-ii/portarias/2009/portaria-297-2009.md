@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,94 +98,94 @@ Capitão:
 
 Quadro de Oficiais TINF
 
-TEN TINF 111867-G Mário Miguel Reis Pereira DINFA
+TEN TINF [número] [nome]
 
-TEN TINF 111873-A Elisabete de Almeida Martins Pereira BA1
+TEN TINF [número] [nome] BA1
 
-TEN TINF 057629-J António José Barata Batista CFMTFA
+TEN TINF [número] [nome]
 
 Quadro de Oficiais TOCC
 
-TEN TOCC 118946-J Fernando Manuel Ferreira da Silva COFA
+TEN TOCC [número] [nome]
 
 Quadro de Oficiais TOMET
 
-TEN TOMET 073156-A José Luis Mateus Feliz BA11
+TEN TOMET [número] [nome] BA11
 
 Quadro de Oficiais TOCART
 
-TEN TOCART 064982-B Paulo Alexandre Lopes Fernandes COFA
+TEN TOCART [número] [nome]
 
-TEN TOCART 070792-K Fernando Paulo Rodrigues Pereira DGMFA
+TEN TOCART [número] [nome]
 
-TEN TOCART 059804-G Manuel Teixeira Pereira COFA
+TEN TOCART [número] [nome]
 
 Quadro de Oficiais TODCI
 
-TEN TODCI 066511-J Alexandre de Jesus Fonseca Cardoso COFA
+TEN TODCI [número] [nome]
 
-TEN TODCI 126151-H Alexandre Miguel da Costa Cardoso Ribeiro COFA
+TEN TODCI [número] [nome]
 
 Quadro de Oficiais TMMA
 
-TEN TMMA 062109-K Rogério Fernandes Afonso Martinho BA5
+TEN TMMA [número] [nome] BA5
 
-TEN TMMA 057288-J Hilário Leal Pestana BA11
+TEN TMMA [número] [nome] BA11
 
 Quadro de Oficiais TMMT
 
-TEN TMMT 057601-J Joaquim José Cabral Brigas DMA
+TEN TMMT [número] [nome]
 
 Quadro de Oficiais TMMEL
 
-TEN TMMEL 040514-A Luís Filipe Dias Pereira Fernandes Soares BA1
+TEN TMMEL [número] [nome] BA1
 
-TEN TMMEL 062254-A António José Belo Graveto CFMTFA
+TEN TMMEL [número] [nome]
 
 Quadro de Oficiais TMAEQ
 
-TEN TMAEQ 123650-E Paula Alexandra Veiga Gonçalves BA6
+TEN TMAEQ [número] [nome] BA6
 
-TEN TMAEQ 125832-L Osvaldo José Ferreira Silva CTA
+TEN TMAEQ [número] [nome]
 
 Quadro de Oficiais TABST
 
-TEN TABST 073144-H Jorge Manuel do Nascimento Teixeira BA5
+TEN TABST [número] [nome] BA5
 
-TEN TABST 057354-L Cândido Manuel Ferreira Rosa DGMFA
+TEN TABST [número] [nome]
 
-TEN TABST 120273-B Carlos Manuel Dias de Abreu CFMTFA
+TEN TABST [número] [nome]
 
-TEN TABST 057204-H César Manuel Tomas Fernandes BA4
+TEN TABST [número] [nome] BA4
 
 Quadro de Oficiais TPAA
 
-TEN TPAA 117454-B Ricardo Noel Fernandes da Silva BALUM
+TEN TPAA [número] [nome]
 
-TEN TPAA 060375-K Orlando Lopes Antunes Peres DGMFA
+TEN TPAA [número] [nome]
 
-TEN TPAA 129999-K Raúl do Carmo Cabral Gonçalves Figueiredo Ribeiro CASO
+TEN TPAA [número] [nome]
 
-TEN TPAA 057506-C João Manuel dos Santos Quintas CFMTFA
+TEN TPAA [número] [nome]
 
-TEN TPAA 120308-J Dora Maria Moreira Soares DP
+TEN TPAA [número] [nome]
 
-TEN TPAA 078659-E António Manuel Peva Soares AT1
+TEN TPAA [número] [nome] AT1
 
 Quadro de Oficiais PA
 
-TEN PA 060409-H Francisco José de Almeida Filipe BA11
+TEN PA [número] [nome] BA11
 
-TEN PA 057245-E Francisco António Marreiros Bernardo DGMFA
+TEN PA [número] [nome]
 
-TEN PA 077589-E José Luís Gonçalo dos Reis BA5
+TEN PA [número] [nome] BA5
 
-TEN PA 074258-K Joaquim Gasalho Morais Troncão CTA
+TEN PA [número] [nome]
 
-TEN PA 120320-H Sérgio Rafael Soares Agostinho BA1
+TEN PA [número] [nome] BA1
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT08.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12 do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-1 de Outubro de 2008. - Por Delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal, Victor Manuel Lourenço Morato, TGEN/PILAV.
+1 de Outubro de 2008. - Por Delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal, [nome], TGEN/PILAV.

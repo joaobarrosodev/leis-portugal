@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 562/2000
 
-Deliberação n.º 562/2000. - Considerando a necessidade de imprimir maior celeridade e eficácia às decisões administrativas com base num sistema de desconcentração de poderes e no uso da faculdade que a lei confere, o conselho administrativo da Direcção-Geral das Florestas delega e subdelega no seu presidente e vogal, respectivamente engenheiro Carlos José Egreja Morais e engenheira Maria Teresa Franco Alves da Silva, as competências para a prática dos actos de administração corrente constantes do n.º 3 do artigo 5.º do [Decreto Regulamentar n.º 11/97](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/11-1997-380349), de 30 de Abril, bem como as que lhe foram subdelegadas pelo despacho n.º 4628/2000, de 16 de Fevereiro, do Secretário de Estado do Desenvolvimento Rural, publicado no Diário da República, 2.ª série, n.º 49, de 28 de Fevereiro de 2000.
+Deliberação n.º 562/2000. - Considerando a necessidade de imprimir maior celeridade e eficácia às decisões administrativas com base num sistema de desconcentração de poderes e no uso da faculdade que a lei confere, o conselho administrativo da Direcção-Geral das Florestas delega e subdelega no seu presidente e vogal, respectivamente engenheiro [nome] e engenheira [nome], as competências para a prática dos actos de administração corrente constantes do n.º 3 do artigo 5.º do [Decreto Regulamentar n.º 11/97](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/11-1997-380349), de 30 de Abril, bem como as que lhe foram subdelegadas pelo despacho n.º 4628/2000, de 16 de Fevereiro, do Secretário de Estado do Desenvolvimento Rural, publicado no Diário da República, 2.ª série, n.º 49, de 28 de Fevereiro de 2000.
 
 Consideram-se ratificados os actos praticados pelo presidente e vogal, no âmbito dos poderes agora subdelegados pelo conselho administrativo, desde 28 de Outubro de 1999.
 
-11 de Abril de 2000. - Pelo Conselho Administrativo: Carlos José Egreja Morais - Maria Teresa Franco Alves da Silva - Pedro Marques Alves Lecercle Sirvoicar - António José Figueiredo Leite.
+11 de Abril de 2000. - Pelo Conselho Administrativo: [nome] - [nome] - [nome] - [nome].

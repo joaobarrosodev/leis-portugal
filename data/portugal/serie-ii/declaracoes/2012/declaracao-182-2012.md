@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 182/2012
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 18 de julho de 2012, foi aplicada a medida estatutária de Dispensa de Serviço, nos termos do artigo 83.º do atual Estatuto dos Militares da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 297/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), de 14 de outubro, ao Sargento-Ajudante n.º 1890342 - Luís Gonzaga Prada Pereira, do Comando Territorial do Porto da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 18 de julho de 2012, foi aplicada a medida estatutária de Dispensa de Serviço, nos termos do artigo 83.º do atual Estatuto dos Militares da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 297/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), de 14 de outubro, ao Sargento-Ajudante n.º [número] - [nome], do Comando Territorial do Porto da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do artigo 36.º, n.º 2, do RD/GNR - [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 01 de setembro)
 

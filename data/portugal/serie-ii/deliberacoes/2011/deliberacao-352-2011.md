@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:917448:por
 title: Deliberação n.º 352/2011
 short_title: null
-summary: Nomeação, em comissão de serviço, da procuradora-geral-adjunta licenciada Maria Teresa Samuel Naia
+summary: Nomeação, em comissão de serviço, da procuradora-geral-adjunta licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação do Conselho Superior do Ministério Público de 25 de Janeiro de 2011:
 
-Licenciada Maria Teresa Samuel Naia, procuradora-geral-adjunta - nomeada, em comissão de serviço, coordenadora do Tribunal Central Administrativo Norte.
+Licenciada [nome], procuradora-geral-adjunta - nomeada, em comissão de serviço, coordenadora do Tribunal Central Administrativo Norte.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

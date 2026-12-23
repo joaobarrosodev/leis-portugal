@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,31 +91,31 @@ Nomeados definitivamente precedendo concurso para a categoria de Assistente Admi
 
 Pessoal pertencente ao quadro de pessoal do Hospital
 
-. Cláudia Susana Fernandes Amaral Costa - escalão 1 índice - 222
+. [nome] - escalão 1 índice - 222
 
-. Maria José Cardoso Fonseca Marques Dinis - escalão 5 - índice 269
+. [nome] - escalão 5 - índice 269
 
-. Elisabete Maria Proença Santiago - escalão 1 - índice 220
+. [nome] - escalão 1 - índice 220
 
-. Rosa Maria de Jesus Dias - escalão 1 índice - 222
+. [nome] - escalão 1 índice - 222
 
-. Maria Luísa Reis Gomes Santos - escalão 1 índice - 222
+. [nome] - escalão 1 índice - 222
 
-. Dorinda Maria Matias Morgado - escalão 1 índice - 222
+. [nome] - escalão 1 índice - 222
 
-. Julieta Augusta Marques Gonçalves - escalão 1 índice - 222
+. [nome] - escalão 1 índice - 222
 
-. Susete Carvalho Henriques da Cruz - escalão 1 índice - 222
+. [nome] - escalão 1 índice - 222
 
-. Susana Maria Pissarra da Costa - escalão 1 índice - 222
+. [nome] - escalão 1 índice - 222
 
-. Elisa Cândida Nobre - escalão 1 índice - 222
+. [nome] - escalão 1 índice - 222
 
 Os mesmos considerar-se-ão exonerados da anterior categoria à data da aceitação do novo lugar
 
 Pessoal não pertencente ao quadro de pessoal do Hospital (admissão)
 
-. Ana Paula Nunes Pinto - escalão 1 índice - 222
+. [nome] - escalão 1 índice - 222
 
 Os mesmos considerar-se-ão exonerados da anterior categoria à data da aceitação do novo lugar
 

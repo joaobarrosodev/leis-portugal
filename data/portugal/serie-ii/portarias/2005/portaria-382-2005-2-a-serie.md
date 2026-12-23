@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 382/2005 (2.ª série)
 
-Portaria n.º 382/2005 (2.ª série). - Louvo o coronel Fernando Celso Vicente Campos Serafino pela elevada competência técnica e pela dedicação com que tem vindo a exercer desde há cerca de 20 meses as importantes funções de director-geral de Armamento e Equipamentos de Defesa.
+Portaria n.º 382/2005 (2.ª série). - Louvo o coronel [nome] pela elevada competência técnica e pela dedicação com que tem vindo a exercer desde há cerca de 20 meses as importantes funções de director-geral de Armamento e Equipamentos de Defesa.
 
 Depois de, no âmbito das funções então desempenhadas no meu Gabinete, ter tido uma acção relevante na preparação e elaboração da Lei de Programação Militar, o coronel Serafino foi chamado a coordenar, no âmbito das competências próprias da Direcção-Geral, os diversos programas de reequipamento das Forças Armadas, confirmando as qualidades profissionais e humanas que vem revelando ao longo de uma brilhante carreira militar.
 
@@ -94,8 +96,8 @@ Com a acção decidida e esclarecida do coronel Serafino enquanto director-geral
 
 Tão importante quanto as realizações concretas acima referidas, a acção do coronel Serafino na Direcção-Geral fica marcada pelo modo como disciplinou o procedimento concursal e optimizou todos os processos internos, pelo inovador recurso à consultoria externa para o estabelecimento de modelos científicos de apoio à decisão, pela segurança e sustentação jurídica de todas as decisões, pela actividade de coordenação, nomeadamente com a Secretaria-Geral do Ministério da Defesa Nacional, em suma, a conduta do coronel Serafino revelou e confirmou qualidades em muito elevado grau de profissionalismo e competência.
 
-Pelo que aqui fica dito, é-me muito grato, como Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, louvar o coronel Fernando Celso Vicente de Campos Serafino pela forma muito competente, exemplar honestidade, lealdade, espírito de sacrifício e dedicação com que vem exercendo as funções de director-geral de Armamento e Equipamentos de Defesa, confirmando as qualidades que me levaram a escolhê-lo para o cargo e que me levam a considerar que os serviços prestados por este oficial, de quem o País muito tem a esperar, foram extraordinários, relevantes e distintíssimos, deles resultando honra e lustre para a defesa nacional e para o País.
+Pelo que aqui fica dito, é-me muito grato, como Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, louvar o coronel [nome] pela forma muito competente, exemplar honestidade, lealdade, espírito de sacrifício e dedicação com que vem exercendo as funções de director-geral de Armamento e Equipamentos de Defesa, confirmando as qualidades que me levaram a escolhê-lo para o cargo e que me levam a considerar que os serviços prestados por este oficial, de quem o País muito tem a esperar, foram extraordinários, relevantes e distintíssimos, deles resultando honra e lustre para a defesa nacional e para o País.
 
-Atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de serviços distintos de ouro o coronel Fernando Celso Vicente Campos Serafino.
+Atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de serviços distintos de ouro o coronel [nome].
 
 11 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

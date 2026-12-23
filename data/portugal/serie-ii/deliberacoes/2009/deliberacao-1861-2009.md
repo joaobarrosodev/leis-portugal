@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,34 +92,34 @@ Por deliberação do Conselho de Administração deste Hospital de 19.03.2009, a
 
 Enfermeiros Especialistas:
 
-Arlete Rodrigues Lourenço - 1 hora;
+[nome] - 1 hora;
 
-Cláudia Sofia Rosa Figueira - 4 horas;
+[nome] - 4 horas;
 
-Elisabete da Glória Fonseca Martinho - 2 horas;
+[nome] - 2 horas;
 
-Francisca Rosa Barbosa Grazina da Silva - 2 horas;
+[nome] - 2 horas;
 
-Gonçalo Antunes Santos Borralho - 2 horas;
+[nome] - 2 horas;
 
-Hirondina Maria Carmo C. Espírito S. Carvalho - 3 horas;
+[nome] - 3 horas;
 
-Luís Manuel Agostinho Catarino - 2 horas;
+[nome] - 2 horas;
 
-Maria da Graça Caetano Mestre - 5 horas;
+[nome] - 5 horas;
 
-Orlando José Santos Rocha Vilar - 1 hora;
+[nome] - 1 hora;
 
-Paulo Alexandre Fernandes Pires - 1 hora;
+[nome] - 1 hora;
 
-Susana Luísa Moita Flores - 3 horas;
+[nome] - 3 horas;
 
 Enfermeiros:
 
-Carlos Alexandre Pereira Palma - 1 hora.
+[nome] - 1 hora.
 
-Carlos Cristiano Brito Simões - 1 hora;
+[nome] - 1 hora;
 
-15 de Junho de 2009. - A Técnica Superior, Maria Noémia R. S. Santos.
+15 de Junho de 2009. - A Técnica Superior, [nome].
 
 201945501

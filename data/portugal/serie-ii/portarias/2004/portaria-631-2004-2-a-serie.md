@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais TMAEQ:
 
 ALF:
 
-ASPOFG TMAEQ (123650-E) Paula Alexandra Veiga Gonçalves, BA 6.
+ASPOFG TMAEQ ([número]) [nome], BA 6.
 
 ALF GRAD TEN:
 
-TEN TMAEQ (125832-L) Osvaldo José Ferreira Silva, BA 11.
+TEN TMAEQ ([número]) [nome], BA 11.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2003.
 

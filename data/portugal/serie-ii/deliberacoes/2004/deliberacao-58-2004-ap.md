@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,30 +86,30 @@ validation:
 
 Deliberação n.º 58/2004 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 24 de Novembro de 2003, foi autorizada a prática do regime de horário acrescido (quarenta e duas horas semanais), em regime experimental durante seis meses, com início em 1 de Dezembro de 2003, aos seguintes profissionais desta Maternidade:
 
-Semoa Filomena da Silva Simão, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Anacleta Maria Lima Gaspar Pequeno, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Carla Sofia Gomes de Oliveira Colimão, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Eulália Luísa Correia, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Fernanda Trindade Santos Lopes, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Ivone da Conceição Marques, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Paula Isabel da Costa Correia, enfermeira.
+[nome], enfermeira.
 
-Cristina Isabel Duarte Guerreiro Valério, enfermeira (CAP).
+[nome], enfermeira (CAP).
 
-Diana Madaleno Ribeiro da Silva, enfermeira (CAP).
+[nome], enfermeira (CAP).
 
-Esmeralda Garcia Velarde, enfermeira (CAP).
+[nome], enfermeira (CAP).
 
-Joana Francisco Domingos Eduardo Cutendana, enfermeira (CAP).
+[nome], enfermeira (CAP).
 
-Maria Isabel Ruivo Veredas, enfermeira (CAP).
+[nome], enfermeira (CAP).
 
-Remédios Agudo Regajo, enfermeira (CAP).
+[nome], enfermeira (CAP).
 
 3 de Dezembro de 2003. - O Vogal do Conselho de Administração, Amândio Antunes.

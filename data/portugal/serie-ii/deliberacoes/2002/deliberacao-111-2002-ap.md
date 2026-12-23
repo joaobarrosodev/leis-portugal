@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 111/2002 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 28 de Novembro de 2001:
 
-Teresa Maria Roberto Rodrigues Vaz, educadora, do quadro de vinculação de Leiria - nomeada educadora de infância do quadro do Hospital de Santa Marta, considerando-se exonerada do anterior lugar, a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], educadora, do quadro de vinculação de Leiria - nomeada educadora de infância do quadro do Hospital de Santa Marta, considerando-se exonerada do anterior lugar, a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Dezembro de 2001. - A Administradora-Delegada, Isabel Pinto Monteiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 3934/2005 - AP
 
-Deliberação n.º 3934/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 20 de Julho de 2005, foi autorizada a renovação da comissão de serviço do Dr. José Augusto Rodrigues de Almeida, no cargo de chefe de divisão de gestão financeira, do quadro de pessoal da Sub-Região de Saúde de Vila Real, com efeitos a 22 de Janeiro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 3934/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 20 de Julho de 2005, foi autorizada a renovação da comissão de serviço do Dr. [nome], no cargo de chefe de divisão de gestão financeira, do quadro de pessoal da Sub-Região de Saúde de Vila Real, com efeitos a 22 de Janeiro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 14 de Novembro de 2005. - Pelo Coordenador, o Director de Serviços da Administração Geral, Virgílio Lopes Miguel.

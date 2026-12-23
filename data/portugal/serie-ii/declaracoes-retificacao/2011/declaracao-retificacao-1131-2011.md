@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ deve ler-se:
 
 «7.4 - A prova de conhecimentos (PC) assumirá a forma oral [...]».
 
-Onde se lê «António José da Silva Fernandes, chefe da Divisão Administrativa» deve ler-se «António José da Silva Fernandes, chefe da Divisão Municipal de Administração e Desenvolvimento Social» e onde se lê «[Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro» deve ler-se «[Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, alterada e republicada pela [Portaria n.º 145-A/2011](https://diariodarepublica.pt/dr/detalhe/portaria/145-a-2011-515400), de 6 de Abril».
+Onde se lê «[nome], chefe da Divisão Administrativa» deve ler-se «[nome], chefe da Divisão Municipal de Administração e Desenvolvimento Social» e onde se lê «[Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro» deve ler-se «[Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, alterada e republicada pela [Portaria n.º 145-A/2011](https://diariodarepublica.pt/dr/detalhe/portaria/145-a-2011-515400), de 6 de Abril».
 
 Acrescenta-se o n.º 16, com a seguinte redacção:
 

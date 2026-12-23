@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Declara-se que fica sem efeito a inclusão do subscritor abaixo referido, na res
 
 Aviso n.º 27598/2026/2 (DR n.º 215, 2.ª série, de 5 de novembro de 2026)
 
-António Jorge Celestino, Assistente Operacional da Direção-Geral da Administração e do Emprego Público
+[nome], Assistente Operacional da Direção-Geral da Administração e do Emprego Público
 
 2026-11-27. - O Diretor Central, Vasco Sérgio Costa.
 

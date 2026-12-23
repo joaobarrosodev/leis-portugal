@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 3122/2008
 
-Foi deliberado deferir a proposta apresentada pelo Exmo. Presidente do S.T.J. e do C.S.M., no sentido de autorização para a nomeação de 3 Juízes Conselheiros Jubilados, 2 para as Secções Cíveis e 1 para as Secções Criminais do Supremo Tribunal de Justiça, ao abrigo do disposto no art. 67.º, n.os 3, 4 e 5, da Lei 26/2008, de 27 de Junho, a saber: os Exmo.s Juízes Dr. Abílio Vasconcelos de Carvalho, Fernando Costa Soares (para as Secções Cíveis) e Dr. João Manuel Sousa Fonte (para as Secções Criminais).
+Foi deliberado deferir a proposta apresentada pelo Exmo. Presidente do S.T.J. e do C.S.M., no sentido de autorização para a nomeação de 3 Juízes Conselheiros Jubilados, 2 para as Secções Cíveis e 1 para as Secções Criminais do Supremo Tribunal de Justiça, ao abrigo do disposto no art. 67.º, n.os 3, 4 e 5, da Lei 26/2008, de 27 de Junho, a saber: os Exmo.s Juízes Dr. [nome], [nome] (para as Secções Cíveis) e Dr. [nome] (para as Secções Criminais).
 
-19 de Novembro de 2008. - A Juíza-Secretária, Maria João Sousa e Faro.
+19 de Novembro de 2008. - A Juíza-Secretária, [nome].

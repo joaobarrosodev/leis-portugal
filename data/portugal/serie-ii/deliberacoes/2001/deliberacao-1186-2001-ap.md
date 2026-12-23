@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 1186/2001 - AP. - Por deliberação do conselho de administração de 7 de Dezembro de 2000:
 
-Cláudia Maria Marques Cotrim Simões, auxiliar de apoio e vigilância - celebrado contrato de trabalho a termo certo, ao abrigo dos n.os 2 e 3 do artigo 18.º-A do SNS, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, alterado pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo prazo de três meses, eventualmente renovável por um único e igual período, e o vencimento correspondente ao índice 132 do anexo I ao [Decreto Regulamentar n.º 30-C/98](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/30-c-1998-265708), de 31 de Dezembro, e anexo II à circular, série A, n.º 1271, de 17 de Abril de 2000, da Direcção-Geral do Orçamento, a partir de 7 de Dezembro de 2000.
+[nome], auxiliar de apoio e vigilância - celebrado contrato de trabalho a termo certo, ao abrigo dos n.os 2 e 3 do artigo 18.º-A do SNS, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, alterado pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo prazo de três meses, eventualmente renovável por um único e igual período, e o vencimento correspondente ao índice 132 do anexo I ao [Decreto Regulamentar n.º 30-C/98](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/30-c-1998-265708), de 31 de Dezembro, e anexo II à circular, série A, n.º 1271, de 17 de Abril de 2000, da Direcção-Geral do Orçamento, a partir de 7 de Dezembro de 2000.
 
 31 de Maio de 2001. - O Administrador Hospitalar, Fernando Neto.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 21359/2024/2](https://diari
 
 Onde se lê:
 
-«[...] Elisabete Silvestre Ramos [...]»
+«[...] [nome] [...]»
 
 deve ler-se:
 
-«[...] Elisabete Silvestre Santos [...]»
+«[...] [nome] [...]»
 
 15 de novembro de 2024. - A Diretora do Departamento Financeiro e de Recursos Gerais, Marlene Diniz.
 

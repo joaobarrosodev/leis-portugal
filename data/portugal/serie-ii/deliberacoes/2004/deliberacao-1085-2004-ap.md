@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1085/2004 - AP. - Por deliberação de 18 de Maio de 2004 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Isabel Cristina Cordeiro Galrão de Sousa - autorizada a renovação do contrato de trabalho a termo certo como técnica de 2.ª classe, pelo período de três meses, em trinta e cinco horas semanais, sendo remunerada pelo escalão 1, com efeitos a partir de 1 de Maio de 2004.
+[nome] - autorizada a renovação do contrato de trabalho a termo certo como técnica de 2.ª classe, pelo período de três meses, em trinta e cinco horas semanais, sendo remunerada pelo escalão 1, com efeitos a partir de 1 de Maio de 2004.
 
 25 de Maio de 2004. - Pelo Conselho de Administração, José R. Rodrigues.

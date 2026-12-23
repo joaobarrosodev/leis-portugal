@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,17 +102,17 @@ Capitão:
 
 Quadro de oficiais PILAV:
 
-TEN PILAV (119298-B) Nuno Gonçalo Caseiro Miguel, BA 11.
+TEN PILAV ([número]) [nome], BA 11.
 
-TEN PILAV (119304-L) Gonçalo Paleta Allen Revez, BA 1.
+TEN PILAV ([número]) [nome], BA 1.
 
-TEN PILAV (119345-H) João Manuel Borba Meira, BA 6.
+TEN PILAV ([número]) [nome], BA 6.
 
-TEN PILAV (119295-H) Nuno Miguel Fernandes Alves, BA 11.
+TEN PILAV ([número]) [nome], BA 11.
 
-TEN PILAV (111595-C) Pedro Miguel de Freitas Gonçalves, BA 11.
+TEN PILAV ([número]) [nome], BA 11.
 
-TEN PILAV (111452-C) Luís Carlos Frutuoso da Silva, BA 11.
+TEN PILAV ([número]) [nome], BA 11.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2004.
 

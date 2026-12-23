@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,13 +126,13 @@ validation:
 
 Nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 37.º do Código do Procedimento Administrativo (CPA), do [Decreto-Lei n.º 269/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2007-636710), de 26 de Julho, que aprovou a orgânica do INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P. (INFARMED, I. P.), dos estatutos do INFARMED, I. P., aprovados pela Portaria n.º 810/2007, de 27 de Julho, dos despachos de subdelegação de competências do Secretário de Estado da Saúde, de 17 de Outubro de 2007, publicado sob o n.º 25478/2007, no Diário da República, 2.ª série, n.º 215, de 8 de Novembro de 2007, e do Secretário de Estado Adjunto e da Saúde, de 1 de Abril de 2008, publicado sob o n.º 10726/2008 no Diário da República, 2.ª série, n.º 72, de 11 de Abril de 2008, o Conselho Directivo do INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P. (INFARMED), delibera:
 
-1 - Subdelegar, com a faculdade de subdelegar, nos termos do n.º 2 do artigo 36.º do CPA, e tendo presente o conteúdo dos referidos despachos de subdelegação de competências do Secretário de Estado da Saúde e do Secretário de Estado Adjunto da Saúde, de 17 de Outubro de 2007 e 1 de Abril de 2008, respectivamente, no seu Presidente, Prof. Doutor Vasco António de Jesus Maria, e, nos casos de ausência, falta ou impedimento deste, no seu Vice-Presidente Prof. Doutor Hélder Dias Mota Filipe, no âmbito da comparticipação de medicamentos, a competência para a prática dos seguintes actos:
+1 - Subdelegar, com a faculdade de subdelegar, nos termos do n.º 2 do artigo 36.º do CPA, e tendo presente o conteúdo dos referidos despachos de subdelegação de competências do Secretário de Estado da Saúde e do Secretário de Estado Adjunto da Saúde, de 17 de Outubro de 2007 e 1 de Abril de 2008, respectivamente, no seu Presidente, Prof. [nome], e, nos casos de ausência, falta ou impedimento deste, no seu Vice-Presidente Prof. [nome], no âmbito da comparticipação de medicamentos, a competência para a prática dos seguintes actos:
 
 a) Decidir no âmbito de procedimento simplificado e nos termos do n.º 1 do artigo 5.º do [Decreto-Lei n.º 118/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-1992-302737), de 25 de Junho, os pedidos de comparticipação de medicamentos resultantes da adequação da dimensão das embalagens dos medicamentos, nos termos previstos na [Portaria n.º 1471/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1471-2004-219566), de 21 de Dezembro;
 
 b) Decidir a descomparticipação de embalagens de medicamentos por aplicação da [Portaria n.º 1471/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1471-2004-219566), de 21 de Dezembro.
 
-2 - Subdelegar, com a faculdade de subdelegar, nos termos do n.º 2 do artigo 36.º do CPA, e tendo presente o conteúdo dos referido despacho de subdelegação de competências Secretário de Estado Adjunto da Saúde, de 1 de Abril de 2008, no seu Presidente, Prof. Doutor Vasco António de Jesus Maria, e, nos casos de ausência, falta ou impedimento deste, no seu Vice-Presidente Prof. Doutor Hélder Dias Mota Filipe, no âmbito da comparticipação de medicamentos, a competência para a prática dos seguintes actos:
+2 - Subdelegar, com a faculdade de subdelegar, nos termos do n.º 2 do artigo 36.º do CPA, e tendo presente o conteúdo dos referido despacho de subdelegação de competências Secretário de Estado Adjunto da Saúde, de 1 de Abril de 2008, no seu Presidente, Prof. [nome], e, nos casos de ausência, falta ou impedimento deste, no seu Vice-Presidente Prof. [nome], no âmbito da comparticipação de medicamentos, a competência para a prática dos seguintes actos:
 
 a) Autorizar a prestação e o pagamento do trabalho extraordinário e em dias de descanso semanal, complementar e feriados, nos termos da alínea d) do n.º 3 do artigo 27.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, com a redacção introduzida pelo [Decreto-Lei n.º 169/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2006-538820), de 17 de Agosto, para além dos limites fixados nos n.º s 1 e 2 da citada disposição legal e com a observância do disposto no n.º 1 do artigo 30.º do mesmo diploma;
 

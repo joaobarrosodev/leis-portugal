@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2399722:por
 title: Portaria n.º 335/2010
 short_title: null
-summary: Concessão de medalha da defesa nacional de 2.ª classe ao tenente-coronel ART João Alberto Cabecinha Quaresma Furtado
-  de Almeida
+summary: Concessão de medalha da defesa nacional de 2.ª classe ao tenente-coronel ART [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,19 +88,19 @@ validation:
 
 # Portaria n.º 335/2010
 
-Louvo o tenente-coronel ART NIM 04626886, João Alberto Cabecinha Quaresma Furtado de Almeida, pela forma muito competente e dinâmica como, durante três anos, tem vindo a exercer funções na área de ensino de administração, no Instituto de Estudos Superiores Militares (IESM).
+Louvo o tenente-coronel ART NIM [número], [nome], pela forma muito competente e dinâmica como, durante três anos, tem vindo a exercer funções na área de ensino de administração, no Instituto de Estudos Superiores Militares (IESM).
 
-A excepcional competência profissional e pedagógica do tenente-coronel Furtado de Almeida, como professor responsável por leccionar matérias da área de ensino de administração, nomeadamente administração de recursos humanos nas organizações e comando e liderança e organização militar, aos diversos cursos ministrados no IESM, dos três ramos das Forças Armadas e da Guarda Nacional Republicana, bem como à componente específica do curso de promoção a oficial superior do Exército e a outros cursos de curta duração, tem-se reflectido no manifesto interesse despertado nas audiências a que se dirigiu.
+A excepcional competência profissional e pedagógica do tenente-coronel [nome], como professor responsável por leccionar matérias da área de ensino de administração, nomeadamente administração de recursos humanos nas organizações e comando e liderança e organização militar, aos diversos cursos ministrados no IESM, dos três ramos das Forças Armadas e da Guarda Nacional Republicana, bem como à componente específica do curso de promoção a oficial superior do Exército e a outros cursos de curta duração, tem-se reflectido no manifesto interesse despertado nas audiências a que se dirigiu.
 
-O tenente-coronel Furtado de Almeida, denotando muito bons dotes de carácter, tem pautado sempre a sua actividade pela clareza e rigor conceptual, evidenciando uma natural aptidão para a docência, sustentada num conjunto muito vasto de conhecimentos que possui.
+O tenente-coronel [nome], denotando muito bons dotes de carácter, tem pautado sempre a sua actividade pela clareza e rigor conceptual, evidenciando uma natural aptidão para a docência, sustentada num conjunto muito vasto de conhecimentos que possui.
 
-Oficial dotado de grande lealdade e de boa capacidade de adaptação à natureza das tarefas, o tenente-coronel Furtado de Almeida demonstrou ainda grande perseverança para melhorar as suas competências de docente e assinalável espírito de sacrifício ao, cumulativamente com as funções de docência e na qualidade de assessor do presidente do grupo, ter participado com exemplar rigor e elevado sentido de responsabilidade nas actividades do Grupo de Trabalho para a Reestruturação das Carreiras dos Militares dos Quadros Permanentes, bem como em acções decorrentes da directiva n.º 1/2009 do Departamento de Ensino.
+Oficial dotado de grande lealdade e de boa capacidade de adaptação à natureza das tarefas, o tenente-coronel [nome] demonstrou ainda grande perseverança para melhorar as suas competências de docente e assinalável espírito de sacrifício ao, cumulativamente com as funções de docência e na qualidade de assessor do presidente do grupo, ter participado com exemplar rigor e elevado sentido de responsabilidade nas actividades do Grupo de Trabalho para a Reestruturação das Carreiras dos Militares dos Quadros Permanentes, bem como em acções decorrentes da directiva n.º 1/2009 do Departamento de Ensino.
 
-Em todas as actividades em que esteve envolvido, o tenente-coronel Furtado de Almeida pautou sempre a sua acção pela clareza de propósitos, capacidade de análise e de decisão, reveladoras de um elevado potencial e aptidão para organizar, chefiar ou comandar, que o apontam como um oficial particularmente dotado para o desempenho de cargos de grande responsabilidade.
+Em todas as actividades em que esteve envolvido, o tenente-coronel [nome] pautou sempre a sua acção pela clareza de propósitos, capacidade de análise e de decisão, reveladoras de um elevado potencial e aptidão para organizar, chefiar ou comandar, que o apontam como um oficial particularmente dotado para o desempenho de cargos de grande responsabilidade.
 
-Pelas exemplares qualidades de abnegação, de lealdade e pelo elevado espírito de cooperação demonstrados nas múltiplas actividades em que participou, o tenente-coronel Furtado de Almeida tornou-se credor do reconhecimento público, exercendo com notabilidade as suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Instituto de Estudos Superiores Militares e do Ministério da Defesa Nacional.
+Pelas exemplares qualidades de abnegação, de lealdade e pelo elevado espírito de cooperação demonstrados nas múltiplas actividades em que participou, o tenente-coronel [nome] tornou-se credor do reconhecimento público, exercendo com notabilidade as suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Instituto de Estudos Superiores Militares e do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe ao tenente-coronel ART João Alberto Cabecinha Quaresma Furtado de Almeida.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe ao tenente-coronel ART [nome].
 
 2 de Março de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

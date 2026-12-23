@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:222110743:por
 title: Portaria n.º 511/2023
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 2.ª classe, ao Capitão-de-Fragata Diogo Inácio da Rocha Guerreiro de
-  Oliveira
+summary: Louva e concede a Medalha da Defesa Nacional, 2.ª classe, ao Capitão-de-Fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,17 +88,17 @@ validation:
 
 # Portaria n.º 511/2023
 
-Louvo, por proposta do diretor-geral de Política de Defesa Nacional, o 23289, Capitão-de-Fragata Diogo Inácio da Rocha Guerreiro de Oliveira, pelas elevadas qualidades profissionais e pela forma extremamente competente como desempenhou as funções de assessor na Direção de Serviços de Planeamento Estratégico de Defesa (DPED) da Direção-Geral de Política de Defesa Nacional (DGPDN), ao longo de cinco anos.
+Louvo, por proposta do diretor-geral de Política de Defesa Nacional, o [número], Capitão-de-Fragata [nome], pelas elevadas qualidades profissionais e pela forma extremamente competente como desempenhou as funções de assessor na Direção de Serviços de Planeamento Estratégico de Defesa (DPED) da Direção-Geral de Política de Defesa Nacional (DGPDN), ao longo de cinco anos.
 
-O Capitão-de-Fragata Diogo Guerreiro de Oliveira revelou elevada competência nos trabalhos no âmbito do planeamento estratégico de defesa e da edificação de capacidades, áreas de elevada complexidade que exigem conhecimentos técnicos especializados. Neste âmbito deu relevantes contributos, procurando imprimir um maior alinhamento e sincronização entre os ciclos de planeamento nacional e da Organização do Tratado do Atlântico Norte (OTAN) e o processo equivalente da União Europeia.
+O Capitão-de-Fragata [nome] revelou elevada competência nos trabalhos no âmbito do planeamento estratégico de defesa e da edificação de capacidades, áreas de elevada complexidade que exigem conhecimentos técnicos especializados. Neste âmbito deu relevantes contributos, procurando imprimir um maior alinhamento e sincronização entre os ciclos de planeamento nacional e da Organização do Tratado do Atlântico Norte (OTAN) e o processo equivalente da União Europeia.
 
-Ainda no âmbito da Aliança, importa destacar o extraordinário desempenho do Capitão-de-Fragata Diogo Oliveira no processo de atribuição dos objetivos de capacidades e na revisão do planeamento de defesa, procurando mais transparência, coerência e eficácia na definição da posição nacional nos exames bilaterais e multilaterais, e na preparação dos contributos iniciais para a respetiva orientação política.
+Ainda no âmbito da Aliança, importa destacar o extraordinário desempenho do Capitão-de-Fragata [nome] no processo de atribuição dos objetivos de capacidades e na revisão do planeamento de defesa, procurando mais transparência, coerência e eficácia na definição da posição nacional nos exames bilaterais e multilaterais, e na preparação dos contributos iniciais para a respetiva orientação política.
 
-Em virtude das suas competências, o Capitão-de-Fragata Guerreiro de Oliveira manteve ainda uma cooperação frequente e profícua com o Instituto da Defesa Nacional e com o Instituto Universitário Militar, participando em ações de formação, seminários e na orientação ou arguição de trabalhos de auditores.
+Em virtude das suas competências, o Capitão-de-Fragata [nome] manteve ainda uma cooperação frequente e profícua com o Instituto da Defesa Nacional e com o Instituto Universitário Militar, participando em ações de formação, seminários e na orientação ou arguição de trabalhos de auditores.
 
-Pelas relevantes qualidades pessoais, constante afirmação de elevados dotes de caráter e extraordinário desempenho, considero de toda a justiça dar público testemunho da forma como o Capitão-de-Fragata Diogo Inácio da Rocha Guerreiro de Oliveira desempenhou as suas funções na DGPDN, pautando a sua ação por um vincado sentido de serviço público, e contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas relevantes qualidades pessoais, constante afirmação de elevados dotes de caráter e extraordinário desempenho, considero de toda a justiça dar público testemunho da forma como o Capitão-de-Fragata [nome] desempenhou as suas funções na DGPDN, pautando a sua ação por um vincado sentido de serviço público, e contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 2.ª classe, ao 23289, Capitão-de-Fragata Diogo Inácio da Rocha Guerreiro de Oliveira.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 2.ª classe, ao [número], Capitão-de-Fragata [nome].
 
 21 de setembro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

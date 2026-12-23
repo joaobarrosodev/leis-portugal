@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1473/2009
 
-Por ter saído com inexactidão, no DR 2.ª série n.º 93, de 14 de Maio, o [Aviso n.º 9540/2009](https://diariodarepublica.pt/dr/detalhe/aviso/9540-2009-2884399), rectifica-se que onde se lê «Vanda Alice Dias Pereira, especialista de informática de grau 2, nível 1» deve ler-se «Vanda Alice Dias Pereira, especialista de informática de grau 2, nível 2»
+Por ter saído com inexactidão, no DR 2.ª série n.º 93, de 14 de Maio, o [Aviso n.º 9540/2009](https://diariodarepublica.pt/dr/detalhe/aviso/9540-2009-2884399), rectifica-se que onde se lê «[nome], especialista de informática de grau 2, nível 1» deve ler-se «[nome], especialista de informática de grau 2, nível 2»
 
 19 de Maio de 2009. - O Director-Geral, Luís Pinto.
 

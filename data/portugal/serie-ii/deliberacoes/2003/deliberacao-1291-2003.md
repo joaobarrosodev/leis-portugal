@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1291/2003. - Por deliberação de 31 de Julho de 2003 do conselho de administração deste Centro:
 
-Ludovina Lisboa Branco Ferreira Pessoa e Maria Cândida Monteiro Vaz, enfermeiras-chefes, nível 2, do quadro deste Centro - autorizadas a praticar o regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Agosto de 2003, pelo período de um ano.
+[nome], enfermeiras-chefes, nível 2, do quadro deste Centro - autorizadas a praticar o regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Agosto de 2003, pelo período de um ano.
 
-Carlos Manuel Videira Correia Góis, enfermeiro especialista, nível 2, do quadro deste Centro - autorizado a praticar o regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Agosto de 2003, pelo período de seis meses.
+[nome], enfermeiro especialista, nível 2, do quadro deste Centro - autorizado a praticar o regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Agosto de 2003, pelo período de seis meses.
 
-Maria Júlia de Jesus Carvalho, enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Agosto de 2003, pelo período de seis meses.
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais), a partir de 1 de Agosto de 2003, pelo período de seis meses.
 
 8 de Agosto de 2003. - O Administrador, Carlos Manuel Gregório Santos.

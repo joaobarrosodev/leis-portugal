@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 Portaria n.º 2000/2000 (2.ª série). - O Centro Regional de Segurança Social do Norte solicitou a cessão dos imóveis do Estado Português situados no Porto, na Avenida da Boavista, 1278 e 1294, para os destinar à instalação dos seus serviços.
 
-Aqueles imóveis estão inscritos na matriz predial urbana da freguesia de Massarelos sob os artigos 2173 e 2172, respectivamente, e registados na 2.ª Conservatória do Registo Predial do Porto. O imóvel n.º 1278 está descrito na referida Conservatória sob o n.º 19 873, a fl. 88 do livro B-69, ficha n.º 275/20000328. O imóvel n.º 1294 está descrito sob o n.º 19 872, a fl. 87 v.º do livro B-69, e inscrito sob o n.º 32 199, a fl. 27 v.º do livro G-38.
+Aqueles imóveis estão inscritos na matriz predial urbana da freguesia de Massarelos sob os artigos [número], respectivamente, e registados na 2.ª Conservatória do Registo Predial do Porto. O imóvel n.º 1278 está descrito na referida Conservatória sob o n.º 19 873, a fl. 88 do livro B-69, ficha n.º 275/20000328. O imóvel n.º 1294 está descrito sob o n.º 19 872, a fl. 87 v.º do livro B-69, e inscrito sob o n.º 32 199, a fl. 27 v.º do livro G-38.
 
 Os imóveis situam-se na zona de protecção de um imóvel, também propriedade do Estado, designado por "Edifício no gaveto da Avenida da Boavista e Rua dos Belos Ares", no Porto, classificado de imóvel de interesse público, pelo [Decreto-Lei n.º 28/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-1982-600772), de 26 de Fevereiro, e na de outro (antigo edifício do Externato dos Maristas) em vias de classificação, pelo que se encontram abrangidos pelo disposto na [Lei n.º 13/85](https://diariodarepublica.pt/dr/detalhe/lei/13-1985-182874), de 6 de Julho - Lei do Património Cultural. Assim, foi consultado o Instituto Português do Património Arquitectónico (IPPAR), nos termos da citada lei.
 

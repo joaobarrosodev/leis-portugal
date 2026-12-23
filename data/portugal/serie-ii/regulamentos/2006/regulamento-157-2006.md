@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ a) Fotocópia do bilhete de identidade;
 
 b) Currículo escolar e profissional do candidato;
 
-c) Ficha ENES (exames nacionais do ensino secundário) para os candidatos titulares de 12.º ano de escolaridade.
+c) [nome] (exames nacionais do ensino secundário) para os candidatos titulares de 12.º ano de escolaridade.
 
 3 - A inscrição implica o pagamento de uma taxa a definir pelo presidente do conselho directivo da ESTAL.
 

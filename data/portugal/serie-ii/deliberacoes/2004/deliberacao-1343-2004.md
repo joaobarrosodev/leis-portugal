@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1343/2004
 
-Deliberação n.º 1343/2004. - A firma Merck Sharp & Dohme, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
+Deliberação n.º 1343/2004. - A firma [nome] & Dohme, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
 Vioxx, comprimido 12,5 mg, concedida em 16 de Outubro de 1999;
 

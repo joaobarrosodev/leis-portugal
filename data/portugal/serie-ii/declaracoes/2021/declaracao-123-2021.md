@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -295,15 +297,15 @@ Distinguem-se as seguintes unidades operativas de planeamento e gestão, as quai
 
 Plano de Pormenor de Salvaguarda e Valorização do Centro Histórico de Góis (PP1);
 
-Plano de Pormenor de Expansão Nascente de Góis (PP2);
+Plano de Pormenor de Expansão Nascente [nome] (PP2);
 
-Plano de Pormenor de Recuperação e Requalificação das Zonas Industriais Urbanas de Góis (PP3);
+Plano de Pormenor de Recuperação e Requalificação das Zonas Industriais Urbanas [nome] (PP3);
 
 Plano de Pormenor de Expansão Habitacional da Quinta do Baião (PP4);
 
 Plano de Pormenor de Expansão Habitacional Norte de Góis (PP5);
 
-Plano de Pormenor de Expansão Habitacional Poente de Góis (PP6);
+Plano de Pormenor de Expansão Habitacional Poente [nome] (PP6);
 
 Várzea Grande;
 
@@ -515,7 +517,7 @@ O Plano Diretor Municipal de Góis entra em vigor no dia seguinte à sua publica
 
 Identificadores das imagens e respetivos endereços do sítio do SNIT (conforme o disposto no artigo 14.º da Portaria n.º 245/2011)
 
-60414 - [http://ssaigt.dgterritorio.pt/i/POrd_60414_0606_PO_Alf_int.jpg](http://ssaigt.dgterritorio.pt/i/POrd_60414_0606_PO_Alf_int.jpg)
+[número] - [http://ssaigt.dgterritorio.pt/i/POrd_[número]_PO_[nome]_int.jpg](http://ssaigt.dgterritorio.pt/i/POrd_60414_0606_PO_Alf_int.jpg)
 
 60416 - [http://ssaigt.dgterritorio.pt/i/PCond_60416_0606_CO_Alb_int.jpg](http://ssaigt.dgterritorio.pt/i/PCond_60416_0606_CO_Alb_int.jpg)
 

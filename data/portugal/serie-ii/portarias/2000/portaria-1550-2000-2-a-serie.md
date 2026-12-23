@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,22 +94,22 @@ validation:
 
 Portaria n.º 1550/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada ingressar os cadetes da classe de fuzileiros em serviço efectivo normal:
 
-9600400, CADSEN FZ Pedro Alexandre Ramos Afonso Magro;
+[número], CADSEN FZ [nome];
 
-9600200, CADSEN FZ Ricardo Filipe Joaquim de Carvalho;
+[número], CADSEN FZ [nome];
 
-9600800, CADSEN FZ Luís Filipe Mano Gomes;
+[número], CADSEN FZ [nome];
 
-9601100, CADSEN FZ Pedro José Bentes da Luz Patacas;
+[número], CADSEN FZ [nome];
 
-9601000, CADSEN FZ Ricardo Telmo Rodrigues Trigó;
+[número], CADSEN FZ [nome];
 
-9601300, CADSEN FZ Romão Inácio Barradas Serrano;
+[número], CADSEN FZ [nome];
 
-9600900, CADSEN FZ Tomé Tiago Teixeira Lopes;
+[número], CADSEN FZ [nome];
 
 no serviço efectivo em regime de voluntariado, no posto de aspirante, a contar de 29 de Junho de 2000, em conformidade com o previsto na alínea a) do 1 do artigo 371.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, data a partir da qual conta a respectiva antiguidade, auferindo a retribuição monetária fixada no artigo 2.º do [Decreto-Lei n.º 158/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-1992-275444), de 21 de Julho, a actualizar em conformidade com a legislação aplicável.
 
-Estes oficiais após a sua promoção deverão ser colocados na lista de antiguidades do seu posto e classe, à esquerda do 9600699, aspirante da classe de fuzileiros em regime de voluntariado António Fernando Magalhães Costa.
+Estes oficiais após a sua promoção deverão ser colocados na lista de antiguidades do seu posto e classe, à esquerda do [número], aspirante da classe de fuzileiros em regime de voluntariado [nome].
 
 28 de Setembro de 2000. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

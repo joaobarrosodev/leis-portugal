@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 124, de 28 de junho de 2024, o [Edital n.º 885/2024](https://diariodarepublica.pt/dr/detalhe/edital/885-2024-870159391), retifica-se que onde se lê:
 
-"Doutor João Carlos dos Santos Silva e Pereira de Lima, Professor Catedrático, Faculdade de Ciência e Tecnologia/NOVA School of Science and Technology, Universidade Nova de Lisboa."
+"Doutor [nome], Professor Catedrático, Faculdade de Ciência e Tecnologia/NOVA School of Science and Technology, Universidade Nova de Lisboa."
 
 deve ler-se:
 
-"Doutor Luís Guilherme da Silva Arnaut Moreira, Professor Catedrático, Departamento de Química, Universidade de Coimbra."
+"Doutor [nome], Professor Catedrático, Departamento de Química, Universidade de Coimbra."
 
 21 de outubro de 2024. - O Administrador, Nuno Alexandre de Brito Pedroso.
 

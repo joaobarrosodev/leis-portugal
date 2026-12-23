@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,111 +94,111 @@ Ao abrigo do artigo 8.º do Decreto-Lei n.º 233/09, de 15 de setembro, manda o 
 
 Marinha:
 
-1 - Tânia Filipa Santos Ferreira - 20312.
+1 - [nome] - [número].
 
-2 - Catarina de Sousa Matos Aresta - 20412.
+2 - [nome] - [número].
 
-3 - Ricardo André Fernandes Gaspar Alberto - 20812.
+3 - [nome] - [número].
 
-4 - Filipa Afonso Marracho - 21112.
+4 - [nome] - [número].
 
-5 - Raquel do Carmo Monteiro Pinto - 21212.
+5 - [nome] - [número].
 
-6 - Ana Beatriz Abreu Rodrigues de Pão - 21312.
+6 - [nome] - [número].
 
-7 - António Pedro Padilha Pina Lopes Ferreira - 21512.
+7 - [nome] - [número].
 
-8 - Gonçalo Alegre de Matos Moura - 21912.
+8 - [nome] - [número].
 
-9 - Octavian Macari - 22012.
+9 - [nome] - [número].
 
-10 - Inês Sofia Pereira Pacheco Severino - 22112.
+10 - [nome] - [número].
 
-11 - Maria Helena Chagas dos Reis Bouças - 22312.
+11 - [nome] - [número].
 
-12 - Carolina Sofia Bento Baltazar - 22712.
+12 - [nome] - [número].
 
-13 - Guilherme Santos do Nascimento - 22912.
+13 - [nome] - [número].
 
-14 - André Pires Fernandes - 23012.
+14 - [nome] - [número].
 
-15 - João Manuel Aguiar Alves de Sá - 23212.
+15 - [nome] - [número].
 
-16 - Manuel José Pimentel Prestelo de Morais Abrantes - 23312.
+16 - [nome] - [número].
 
-17 - Ricardo Filipe Gameiro Alves - 23412.
+17 - [nome] - [número].
 
-18 - Miguel Pereira Ribeiro - 23512.
+18 - [nome] - [número].
 
-19 - Pedro Filipe Correia Rodrigues - 23612.
+19 - [nome] - [número].
 
-20 - Filipe Gonçalves Dias - 23712.
+20 - [nome] - [número].
 
-21 - Diogo do Rosário Sá Durão - 23812.
+21 - [nome] - [número].
 
-22 - José Diogo Furtado Raimundo Vieira Duque - 23912.
+22 - [nome] - [número].
 
-23 - João Mário Teixeira Barreto 1GRT L RC - 9348010.
+23 - [nome] 1GRT L RC - [número].
 
-24 - Válter Rodrigues Luís Bastos Muller - 24012.
+24 - [nome] - [número].
 
-25 - Luís Plácido Alves Vaz - 24212.
+25 - [nome] - [número].
 
-26 - Nuno Ricardo Sá Amaro de Jesus Lourenço - 24112.
+26 - [nome] - [número].
 
-27 - João Rafael Ferreira Sintra - 24312.
+27 - [nome] - [número].
 
-28 - Daniel José Gamboa Campos Calheiros de Brito - 24412.
+28 - [nome] - [número].
 
-29 - Fernando José Lopes Cardoso - 21812.
+29 - [nome] - [número].
 
 Administração naval:
 
-1 - Pedro Miguel Gomes Machado Coimbra - 20112.
+1 - [nome] - [número].
 
-2 - Filipe da Silva Torres - 21612.
+2 - [nome] - [número].
 
-3 - Marco André Dias Ferreira Gonçalves - 21712.
+3 - [nome] - [número].
 
-4 - Nuno Filipe Santos Ludovico da Costa - 22212.
+4 - [nome] - [número].
 
-5 - Inês Patrícia Gomes Diogo - 22812.
+5 - [nome] - [número].
 
 Engenheiros navais:
 
-1 - Sofia Azevedo Goulão - 20612 - EN-AEL.
+1 - [nome] - [número] - EN-AEL.
 
-2 - Henrique Vieira da Silva - 20912 - EN-MEC.
+2 - [nome] - [número] - EN-MEC.
 
-3 - Rodolfo Miguel Pandaio dos Santos Carapau - 21412 - EN-AEL.
+3 - [nome] - [número] - EN-AEL.
 
-4 - Vasco André Pereira Lopes - 22412 - EN-MEC.
+4 - [nome] - [número] - EN-MEC.
 
-5 - Alexandre Valério Rodrigues - 22512 - EN-AEL.
+5 - [nome] - [número] - EN-AEL.
 
-6 - Rui Pedro Oliveira Arrifana Horta - 22612 - EN-MEC.
+6 - [nome] - [número] - EN-MEC.
 
-7 - Hugo da Silva Ferreira - 23112 - EN-MEC.
+7 - [nome] - [número] - EN-MEC.
 
-8 - Filipe André Gomes Costa - 24512 - EN-MEC.
+8 - [nome] - [número] - EN-MEC.
 
 Fuzileiros:
 
-1 - Carlos Filipe Dias Tomaz - 20212.
+1 - [nome] - [número].
 
-2 - Tiago Miguel Peixinho da Silva Francisco - 20712.
+2 - [nome] - [número].
 
-3 - Pedro Miguel Gonçalves Rodrigues - 21012.
+3 - [nome] - [número].
 
 2.º Adotar como patrono para os referidos cursos, de acordo com o disposto no artigo 178.º do Regulamento da Escola Naval, o "D. Maria II":
 
 D. Maria II
 
-Quando, a 4 de abril de 1819, nasceu no Rio de Janeiro D. Maria da Glória, futura Rainha D. Maria II, filha do então Infante D. Pedro, que seria o Rei D. Pedro IV de Portugal, e da arquiduquesa Dona Leopoldina de Áustria, o Reino encontrava-se ainda a recuperar da devastação provocada pelas Invasões Francesas, que tinha motivado a deslocação, em 1808, da Casa Real Portuguesa para o Brasil. A possibilidade dessa colónia caminhar para a independência, levam D. João VI, avô de D. Maria, a retardar o regresso da Corte à Europa. Contudo, em 1821, apesar desta divisão de interesses e vontades, agravada pelo conflito entre liberais e absolutistas, que lacerava a própria Casa Real, a Coroa acaba por regressar a Portugal.
+Quando, a 4 de abril de 1819, nasceu no Rio de Janeiro [nome], futura Rainha [nome], filha do então [nome], que seria o Rei [nome] de Portugal, e da arquiduquesa [nome], o Reino encontrava-se ainda a recuperar da devastação provocada pelas Invasões Francesas, que tinha motivado a deslocação, em 1808, da Casa Real Portuguesa para o Brasil. A possibilidade dessa colónia caminhar para a independência, levam [nome], avô de [nome], a retardar o regresso da Corte à Europa. Contudo, em 1821, apesar desta divisão de interesses e vontades, agravada pelo conflito entre liberais e absolutistas, que lacerava a própria Casa Real, a Coroa acaba por regressar a Portugal.
 
-É nesta complicada teia política e com apenas sete anos, que o seu pai abdica, em abril de 1826, do trono de Portugal a seu favor, numa tentativa de evitar o confronto entre as fações liberais e absolutistas que dividiam, na época, o Reino e a Europa. Neste sentido, estava previsto que a futura rainha, logo que tivesse maior idade, casasse com o seu tio, D. Miguel, entretanto nomeado, em julho de 1826 regente e lugar-tenente do Reino. Contudo, após este assumir a regência ao chegar a Lisboa, em janeiro de 1828, o projeto de matrimónio depressa foi esquecido. Perante a perspetiva de fracasso do acordo, D. Maria, que tinha permanecido no Brasil, viajou para a Europa em julho de 1828, mas com os grupos políticos entretanto em confronto, viu-se impossibilitada de entrar no seu futuro Reino. Só a 23 de setembro de 1834, com o fim da Guerra Civil e já com quinze anos de idade, é que pisa pela primeira vez solo português e inicia o seu reinado.
+É nesta complicada teia política e com apenas sete anos, que o seu pai abdica, em abril de 1826, do trono de Portugal a seu favor, numa tentativa de evitar o confronto entre as fações liberais e absolutistas que dividiam, na época, o Reino e a Europa. Neste sentido, estava previsto que a futura rainha, logo que tivesse maior idade, casasse com o seu tio, [nome], entretanto nomeado, em julho de 1826 regente e lugar-tenente do Reino. Contudo, após este assumir a regência ao chegar a Lisboa, em janeiro de 1828, o projeto de matrimónio depressa foi esquecido. Perante a perspetiva de fracasso do acordo, [nome], que tinha permanecido no Brasil, viajou para a Europa em julho de 1828, mas com os grupos políticos entretanto em confronto, viu-se impossibilitada de entrar no seu futuro Reino. Só a 23 de setembro de 1834, com o fim da Guerra Civil e já com quinze anos de idade, é que pisa pela primeira vez solo português e inicia o seu reinado.
 
-Casa em 1 de dezembro 1834 com Augusto de Leuchtenberg, neto da Imperatriz Josefina, primeira mulher de Napoleão Bonaparte, mas este viria a falecer logo em março do ano seguinte. Volta a casar em 9 de abril de 1836, com Fernando de Saxe-Coburgo-Gotha, irmão de Leopoldo I, rei dos Belgas e primo do príncipe Alberto, marido da Rainha Vitória da Inglaterra.
+Casa em 1 de dezembro 1834 com [nome], neto da [nome], primeira mulher de [nome], mas este viria a falecer logo em março do ano seguinte. Volta a casar em 9 de abril de 1836, com [nome], irmão de Leopoldo I, rei dos Belgas e primo do príncipe [nome], marido da Rainha [nome].
 
 Ao longo de quase todo o reinado sucederam-se graves acontecimentos políticos, tendo D. Maria II, logo de início, se deparado com um reino mergulhado em antagonismos ideológicos e ambições rivais que originavam fraturas sociais e crises políticas profundas.
 
@@ -206,7 +208,7 @@ Apesar de todas as dificuldades, esta também foi uma época em que se deu uma m
 
 D. Maria II foi cognominada de A Boa Mãe, em face da aprimorada educação que dispensou aos seus sete filhos ou de A Educadora, devido às grandes reformas que tiveram lugar durante o seu reinado no campo do Ensino e da Educação.
 
-Entre essas alterações destaca-se a criação de um ensino técnico e politécnico e a profunda reforma do ensino naval com a instituição da moderna Escola Naval. Esta reforma iniciou-se em 1836, após a Revolução Setembrista ter colocado no poder Sá da Bandeira e Passos Manuel, os quais deram início a uma série de mudanças estruturais. É neste âmbito que, em 11 de janeiro de 1837, foi criada a Escola Politécnica, em substituição da Academia Real da Marinha, situação que originaria, nos anos seguintes, um aceso debate entre aqueles que queriam dar maior ênfase na teoria e os que consideravam mais importante a formação no campo da liderança e do comando de um navio de guerra, perto das lides marítimas e da hierarquia da Marinha.
+Entre essas alterações destaca-se a criação de um ensino técnico e politécnico e a profunda reforma do ensino naval com a instituição da moderna Escola Naval. Esta reforma iniciou-se em 1836, após a Revolução Setembrista ter colocado no poder [nome], os quais deram início a uma série de mudanças estruturais. É neste âmbito que, em 11 de janeiro de 1837, foi criada a Escola Politécnica, em substituição da Academia Real da Marinha, situação que originaria, nos anos seguintes, um aceso debate entre aqueles que queriam dar maior ênfase na teoria e os que consideravam mais importante a formação no campo da liderança e do comando de um navio de guerra, perto das lides marítimas e da hierarquia da Marinha.
 
 É então nomeada uma comissão que acaba por propor o fim do modelo existente, incluindo a extinção da Academia Real dos Guardas-Marinhas e a criação de um novo modelo de ensino. Assim, por decreto de D. Maria II promulgado a 23 de abril de 1845, nascia a "Escola Naval", cuja respetiva estrutura e normas de funcionamento foram promulgadas alguns dias depois, mais concretamente a 19 de maio. A nova escola dos futuros oficiais de Marinha a situar no Terreiro do Paço, na antiga Ribeira das Naus, local simbólico associado aos Descobrimentos e às Navegações Portuguesas, seria chefiada por um diretor, dotado de largos poderes administrativos e disciplinares, acompanhado de um corpo docente estabilizado, formado por oficiais e civis dotados de elevado prestígio académico e científico.
 

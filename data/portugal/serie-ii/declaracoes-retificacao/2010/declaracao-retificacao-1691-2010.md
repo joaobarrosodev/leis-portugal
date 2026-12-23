@@ -4,7 +4,7 @@ id: pt:dre:3121780:por
 title: Declaração de Rectificação n.º 1691/2010
 short_title: null
 summary: Rectificação ao despacho (extracto) n.º 6990/2010, publicado no Diário da República, 2.ª série, n.º 76, de 20 de
-  Abril de 2010, de Maria João Paula Magalhães Marques
+  Abril de 2010, de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1691/2010
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 6990/2010, no Diário da República, 2.ª série, n.º 76, de 20 de Abril de 2010, rectifica-se que onde se lê «Maria João Paula Magalhães Marques, no nível remuneratório 19 e subnível remuneratório 78» deve ler-se «Maria João Paula Magalhães Marques, no nível remuneratório 22 e subnível remuneratório 21».
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 6990/2010, no Diário da República, 2.ª série, n.º 76, de 20 de Abril de 2010, rectifica-se que onde se lê «[nome], no nível remuneratório 19 e subnível remuneratório 78» deve ler-se «[nome], no nível remuneratório 22 e subnível remuneratório 21».
 
 (Isento de fiscalização do Tribunal de Contas.)
 

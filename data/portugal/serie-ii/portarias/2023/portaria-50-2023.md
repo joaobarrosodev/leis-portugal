@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:207133071:por
 title: Portaria n.º 50/2023
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 4.ª Classe, à assistente técnica Maria de Fátima de Jesus Antunes
+summary: Louva e concede a Medalha da Defesa Nacional, 4.ª Classe, à assistente técnica [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 50/2023
 
-Louvo a assistente técnica Maria de Fátima de Jesus Antunes pela extraordinária dedicação, competência, serenidade e zelo como desempenhou, por mais de uma década, as funções de apoio técnico-administrativo aos vários Gabinetes dos Ministros e Secretários de Estado da Defesa Nacional.
+Louvo a assistente técnica [nome] pela extraordinária dedicação, competência, serenidade e zelo como desempenhou, por mais de uma década, as funções de apoio técnico-administrativo aos vários Gabinetes dos Ministros e Secretários de Estado da Defesa Nacional.
 
-Na sua longa carreira, a assistente técnica Maria de Fátima de Jesus Antunes, demonstrou sempre elevadas qualidades pessoais, evidenciadas na extrema educação e promoção de excelentes relações humanas, e profissionais, patentes na competência e brio dedicados em proveito do serviço.
+Na sua longa carreira, a assistente técnica [nome], demonstrou sempre elevadas qualidades pessoais, evidenciadas na extrema educação e promoção de excelentes relações humanas, e profissionais, patentes na competência e brio dedicados em proveito do serviço.
 
 Destacam-se, ainda, das suas características pessoais e profissionais, a integridade, a lealdade, a sensatez, a correção e o rigor com que sempre executou as suas tarefas nas áreas da correspondência e arquivo, evidenciando, permanentemente, um elevado sentido de responsabilidade e espírito de missão, que lhe mereceram diversos louvores e distinções atribuídos pelos meus antecessores, que dessa forma testemunharam e reconheceram a excelência dos seus serviços.
 
-Pelas razões anteriormente expostas importa, no final da sua carreira de 48 anos, reconhecer e dar público louvor pelos serviços prestados pela assistente técnica Maria de Fátima de Jesus Antunes, que muito contribuíram para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões anteriormente expostas importa, no final da sua carreira de 48 anos, reconhecer e dar público louvor pelos serviços prestados pela assistente técnica [nome], que muito contribuíram para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, de 4.ª classe, à Assistente Técnica Maria de Fátima de Jesus Antunes.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, de 4.ª classe, à Assistente Técnica [nome].
 
 31 de janeiro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

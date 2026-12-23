@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Ao abrigo do disposto no n.º 4 do artigo 9.º, do [Despacho Normativo n.º 35-A/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/35-a-2008-1116545), de 29 de Julho, declara-se sem efeito o aviso (extracto) n.º 14044/2009, publicado no Diário da República, 2.ª série, n.º 153, de 10 de Agosto de 2009, por ter sido publicado em duplicado.
 
-12 de Agosto de 2009. - O Delegado Regional, António Marciano Graça Lopes.
+12 de Agosto de 2009. - O Delegado Regional, [nome].
 
 202187943

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Onde se lê:
 
 [...]
 
-Filipe Cassiano Nunes dos Santos, professor catedrático da Faculdade de Direito da Universidade de Coimbra;»
+[nome], professor catedrático da Faculdade de Direito da Universidade de Coimbra;»
 
 deve ler-se:
 
@@ -103,7 +105,7 @@ deve ler-se:
 
 [...]
 
-Carolina de Castro Nunes Vicente Cunha, professora associada da Faculdade de Direito da Universidade de Coimbra;»
+[nome], professora associada da Faculdade de Direito da Universidade de Coimbra;»
 
 20 de dezembro de 2022. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena da Silva Matos.
 

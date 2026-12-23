@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,51 +95,51 @@ Ao abrigo do disposto no artigo 174.º do Código do Procedimento Administrativo
 
 1 - Onde se lê:
 
-«3.ª classe, 9601309, 1TEN M João Pedro Ferreira dos Santos.
+«3.ª classe, [número], 1TEN M [nome].
 
 [...]
 
-4.ª classe, 932097, 1SAR C Luís Manuel Pinheiro Pinto.
+4.ª classe, [número], 1SAR C [nome].
 
 [...]
 
-4.ª classe, 9326102, 1SAR CM Pedro Miguel dos Santos Quitério.
+4.ª classe, [número], 1SAR CM [nome].
 
 [...]
 
-4.ª classe, 9325718, 1MAR C Tiago Serra Miguéis de Vasconcelos.
+4.ª classe, [número], 1MAR C [nome].
 
 [...]
 
-4.ª classe, 9303023, 2MAR SNL João Pedro Oliveira Pontinha.
+4.ª classe, [número], 2MAR SNL [nome].
 
 [...]
 
-4.ª classe, 9807619, 2MAR FZ João Daniel da Conceição Romão.»
+4.ª classe, [número], 2MAR FZ [nome].»
 
 deve ler-se:
 
-«3.ª classe, 9601309, 1TEN M João Pedro Ferreira dos Santos Bica.
+«3.ª classe, [número], 1TEN M [nome].
 
 [...]
 
-4.ª classe, 9326097, 1SAR C Luís Manuel Pinheiro Pinto.
+4.ª classe, [número], 1SAR C [nome].
 
 [...]
 
-4.ª classe, 9329102, 1SAR CM Pedro Miguel dos Santos Quitério.
+4.ª classe, [número], 1SAR CM [nome].
 
 [...]
 
-4.ª classe, 9304115, 1MAR C Tiago Serra Miguéis de Vasconcelos.
+4.ª classe, [número], 1MAR C [nome].
 
 [...]
 
-4.ª classe, 9303923, 2MAR SNL João Pedro Oliveira Pontinha.
+4.ª classe, [número], 2MAR SNL [nome].
 
 [...]
 
-4.ª classe, 9807619, 1MAR FZ João Daniel da Conceição Romão.»
+4.ª classe, [número], 1MAR FZ [nome].»
 
 2 - Publique-se no Diário da República.
 

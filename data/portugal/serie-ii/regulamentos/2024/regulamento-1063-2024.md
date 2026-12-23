@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -191,7 +193,7 @@ Com o presente decreto-lei, assegura-se o financiamento para o sistema de transp
 
 6 - Em face do exposto, no que concerne à ponderação dos custos e benefícios das medidas projetadas, exigida pelo artigo 99.º do Código do Procedimento Administrativo, aprovado em Anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, considera-se que os benefícios decorrentes da execução do presente regulamento são claramente superiores aos custos que lhe estão associados, estando em causa, designadamente, a promoção e salvaguarda dos interesses da população abrangida, assim se cumprindo as atribuições que estão cometidas à CIM do Ave.
 
-7 - O Projeto de alteração ao Regulamento Intermunicipal foi aprovado pelo Conselho Intermunicipal da CIM do Ave em deliberação de 05 de junho de 2024, sob proposta do Secretariado Executivo Intermunicipal.
+7 - O Projeto de alteração ao Regulamento Intermunicipal foi aprovado pelo Conselho Intermunicipal da [nome] em deliberação de 05 de junho de 2024, sob proposta do Secretariado Executivo Intermunicipal.
 
 O projeto foi publicitado, para efeitos de consulta pública, através do sítio institucional da CIM do Ave na Internet e publicado no N.º 125 na 2.ª serie do Diário da República, 01 de julho de 2024, nos termos estatuídos nos artigos 98.º, n. º1, e 101.º, ambos do Código do Procedimento Administrativo e remetido aos interessados para efeitos de audiência prévia, nos termos do artigo 100.º também do Código do Procedimento Administrativo.
 
@@ -199,13 +201,13 @@ Foi recebida a pronúncia das seguintes entidades: Município da Póvoa de Lanho
 
 Nos termos do disposto no artigo 141.º do Código do Procedimento Administrativo, ao presente Regulamento é atribuída eficácia retroativa, produzindo efeitos a partir de janeiro, em virtude de não impor deveres, encargos, ónus, sujeições ou sanções, nem causar prejuízos nem restringir direitos ou interesses legalmente protegidos.
 
-É aprovado pelo Conselho Intermunicipal da CIM do Ave de 04 de setembro de 2024, sob proposta do Secretariado Executivo Intermunicipal, a alteração ao regulamento intermunicipal que estabelece as condições de atribuição de subsidiação da população em geral que realiza viagens regulares na CIM do Ave, com a seguinte redação:
+É aprovado pelo Conselho Intermunicipal da [nome] de 04 de setembro de 2024, sob proposta do Secretariado Executivo Intermunicipal, a alteração ao regulamento intermunicipal que estabelece as condições de atribuição de subsidiação da população em geral que realiza viagens regulares na CIM do Ave, com a seguinte redação:
 
 ###### Artigo 1.º — Objeto
 
 1 - O presente Regulamento define e regula os subsídios, doravante designados "Apoios à Mobilidade CIM do Ave", a atribuir aos passageiros de serviços públicos de transportes rodoviários inter-regionais, intermunicipais e municipais de passageiros, bem como as regras relativas à realização do respetivo pagamento.
 
-2 - O presente Regulamento constitui a implementação na Comunidade Intermunicipal da CIM do Ave ("CIM do Ave") do Programa de Incentivo ao Transporte Público Coletivo de Passageiros (Incentiva+TP), aprovado pelo [Decreto-Lei n.º 21/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2024-856211138), de 19 de março.
+2 - O presente Regulamento constitui a implementação na Comunidade Intermunicipal da [nome] ("CIM do Ave") do Programa de Incentivo ao Transporte Público Coletivo de Passageiros (Incentiva+TP), aprovado pelo [Decreto-Lei n.º 21/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2024-856211138), de 19 de março.
 
 ###### Artigo 2.º — Habilitação legal
 
@@ -253,7 +255,7 @@ b) Âmbito Intermunicipal, isto é, títulos de transporte válidos entre parage
 
 c) Âmbito Inter-regional, isto é, títulos de transporte válidos entre paragens com início ou termo, localizados no território de um Município da CIM do Ave e termo ou início, respetivamente, no território de outras Comunidades Intermunicipais e Área Metropolitana do Porto, excetuando-se o Passe Normal Mensal que abrange a CIM do Ave e a CIM do Cávado previsto no Anexo 1, em que um dos passes terá início e termo na CIM do Cávado.
 
-3 - Podem ser aditados ou retirados títulos de transporte ao âmbito de aplicação dos Apoios à Mobilidade CIM do Ave, nos termos do presente Regulamento, a todo o tempo, por deliberação do Conselho Intermunicipal da CIM do Ave.
+3 - Podem ser aditados ou retirados títulos de transporte ao âmbito de aplicação dos Apoios à Mobilidade CIM do Ave, nos termos do presente Regulamento, a todo o tempo, por deliberação do Conselho Intermunicipal da [nome].
 
 4 - Exclui-se do âmbito do presente Regulamento os Passes Estudante.
 
@@ -267,9 +269,9 @@ c) Âmbito Inter-regional, isto é, títulos de transporte válidos entre parage
 
 2 - Para o ano de 2024, os valores de subsídio aos passageiros são os constantes do Anexo 1 ao presente Regulamento e que dele faz parte integrante.
 
-3 - Para os anos subsequentes, os valores de subsidiação aos passageiros constantes do Anexo 1 ao presente Regulamento e que dele faz parte integrante poderão ser atualizados por deliberação do Conselho Intermunicipal da CIM do Ave;
+3 - Para os anos subsequentes, os valores de subsidiação aos passageiros constantes do Anexo 1 ao presente Regulamento e que dele faz parte integrante poderão ser atualizados por deliberação do Conselho Intermunicipal da [nome];
 
-4 - Os valores de subsídio aos passageiros constantes do Anexo 1 ao presente Regulamento podem ser modificados ou suspensos, a todo o tempo, por deliberação do Conselho Intermunicipal da CIM do Ave.
+4 - Os valores de subsídio aos passageiros constantes do Anexo 1 ao presente Regulamento podem ser modificados ou suspensos, a todo o tempo, por deliberação do Conselho Intermunicipal da [nome].
 
 5 - Os valores de subsídio resultantes da aplicação dos números anteriores são arredondados ao múltiplo de cinco cêntimos mais próximo.
 
@@ -377,7 +379,7 @@ A CIM do Ave pode celebrar com os operadores abrangidos pelo Regulamento acordos
 
 ###### Artigo 13.º — Omissões
 
-Todas as lacunas, dúvidas ou omissões resultantes da aplicação do presente Regulamento são resolvidas por decisão do Secretariado Executivo da CIM do Ave, sem prejuízo de, quando este o entender, submeter a questão a deliberação do Conselho Intermunicipal da CIM do Ave.
+Todas as lacunas, dúvidas ou omissões resultantes da aplicação do presente Regulamento são resolvidas por decisão do Secretariado Executivo da [nome], sem prejuízo de, quando este o entender, submeter a questão a deliberação do Conselho Intermunicipal da [nome].
 
 ###### Artigo 14.º — Revogação
 
@@ -387,7 +389,7 @@ Todas as lacunas, dúvidas ou omissões resultantes da aplicação do presente R
 
 O Regulamento com a redação dada pelo presente regulamento produz efeitos desde 01 de janeiro de 2024, sendo aplicável a todos os títulos de transporte suscetíveis de ser utilizados a partir dessa data.
 
-19 de setembro de 2024. - O Presidente do Conselho Intermunicipal da CIM do Ave, Domingos Bragança Salgado.
+19 de setembro de 2024. - O Presidente do Conselho Intermunicipal da [nome], Domingos Bragança Salgado.
 
 ## ANEXO 1 — Subsídio "Apoios à Mobilidade CIM do Ave"
 
@@ -407,46 +409,46 @@ Serviços de Transporte Público Rodoviário de Passageiros
 | Cabeceiras de Basto | Passe Normal Mensal | Municipal | 50 % | População residente em Cabeceiras de Basto | janeiro a dezembro |  |  |  | 50 % |
 |  | Passe Normal Mensal | Intermunicipal | 50 % | População residente em Cabeceiras de Basto | janeiro a dezembro |  |  |  | 50 % |
 |  | Passe Normal Mensal | Inter-regional | 50 % | População residente em Cabeceiras de Basto | janeiro a dezembro |  |  |  | 50 % |
-|  | Passe Normal Mensal | Inter-regional<br>(CIM do Ave e CIM do Cávado) 2 | 60 % | População residente em Cabeceiras de Basto | janeiro a dezembro |  |  |  | 60 % |
+|  | Passe Normal Mensal | Inter-regional<br>([nome]) 2 | 60 % | População residente em Cabeceiras de Basto | janeiro a dezembro |  |  |  | 60 % |
 | Fafe | Passe Normal Mensal | Urbano | 50 % | População residente em Fafe | janeiro a dezembro |  |  |  | 50 % |
-|  | Passe Normal Mensal | Municipal | (i) 50 % | (i) População residente em Fafe | (i) janeiro a dezembro | (ii) 50 % | (ii) Jovens residentes em Fafe até aos 18 anos 3 | (ii) julho e agosto | (i) 50 %<br>(ii) 100 % |
+|  | Passe Normal Mensal | Municipal | (i) 50 % | (i) População residente em Fafe | (i) janeiro a dezembro | (ii) 50 % | (ii) Jovens residentes em [morada] até aos 18 anos 3 | (ii) julho e agosto | (i) 50 %<br>(ii) 100 % |
 |  | Passe Normal Mensal | Intermunicipal | 50 % | População residente em Fafe | janeiro a dezembro |  |  |  | 50 % |
 |  | Passe Normal Mensal | Inter-regional | 50 % | População residente em Fafe | janeiro a dezembro |  |  |  | 50 % |
-|  | Passe Normal Mensal | Inter-regional<br>(CIM do Ave e CIM do Cávado) 2 | 60 % | População residente em Fafe | janeiro a dezembro |  |  |  | 60 % |
+|  | Passe Normal Mensal | Inter-regional<br>([nome]) 2 | 60 % | População residente em Fafe | janeiro a dezembro |  |  |  | 60 % |
 | Guimarães | Passe Normal Mensal | Municipal | 50 % | População residente em Guimarães | janeiro a dezembro |  |  |  | 50 % |
 |  | Passe Normal Mensal | Intermunicipal | 50 % | População residente em Guimarães | janeiro a dezembro |  |  |  | 50 % |
 |  | Passe Normal Mensal | Inter-regional | 50 % | População residente em Guimarães | janeiro a dezembro |  |  |  | 50 % |
-|  | Passe Normal Mensal | Inter-regional<br>(CIM do Ave e CIM do Cávado) 2 | 60 % | População residente em Guimarães | janeiro a dezembro |  |  |  | 60 % |
+|  | Passe Normal Mensal | Inter-regional<br>([nome]) 2 | 60 % | População residente em Guimarães | janeiro a dezembro |  |  |  | 60 % |
 | Mondim de Basto | Passe Normal Mensal | Municipal | 50 % | População residente em Mondim de Basto | janeiro a dezembro |  |  |  | 50 % |
 |  | Passe Normal Mensal | Intermunicipal | 50 % | População residente em Mondim de Basto | janeiro a dezembro |  |  |  | 50 % |
 |  | Passe Normal Mensal | Inter-regional | 50 % | População residente em Mondim de Basto | janeiro a dezembro |  |  |  | 50 % |
-|  | Passe Normal Mensal | Inter-regional<br>(CIM do Ave e CIM do Cávado) 2 | 60 % | População residente em Mondim de Basto | janeiro a dezembro |  |  |  | 60 % |
+|  | Passe Normal Mensal | Inter-regional<br>([nome]) 2 | 60 % | População residente em Mondim de Basto | janeiro a dezembro |  |  |  | 60 % |
 | Póvoa de Lanhoso | Passe Normal Mensal | Municipal | (i) 50 % | (i) População residente na Póvoa de Lanhoso | (i) janeiro a dezembro | (iii) 20 % | (iii) Residentes na Póvoa de Lanhoso 4 | (iii) janeiro a dezembro | (i) 50 % (iii) 70 % |
 |  | Passe Normal Mensal | Intermunicipal | (i) 50 % | (i) População residente na Póvoa de Lanhoso | (i) janeiro a dezembro | (iii) 20 %(iv) 50 % | (iii) Residentes na Póvoa de Lanhoso 4(iv) Residentes na Póvoa de Lanhoso com um grau de incapacidade igual ou superior a 60 % 3 | (iii); (iv) janeiro a dezembro | (i) 50 %(iii) 70 % (iv) 100 % |
 |  | Passe Normal Mensal | Inter-regional | (i) 50 % | (i) População residente na Póvoa de Lanhoso | (i) janeiro a dezembro |  |  |  |  |
-|  | Passe Normal Mensal | Inter-regional<br>(CIM do Ave e CIM do Cávado) 2 | 60 % | População residente na Póvoa de Lanhoso | janeiro a dezembro |  |  |  | 60 % |
+|  | Passe Normal Mensal | Inter-regional<br>([nome]) 2 | 60 % | População residente na Póvoa de Lanhoso | janeiro a dezembro |  |  |  | 60 % |
 | Vieira do Minho | Passe Normal Mensal | Municipal | 50 % | População residente em Vieira do Minho | janeiro a dezembro |  |  |  | 50 % |
 |  | Passe Normal Mensal | Intermunicipal | 50 % | População residente em Vieira do Minho | janeiro a dezembro |  |  |  | 50 % |
 |  | Passe Normal Mensal | Inter-regional | 50 % | População residente em Vieira do Minho | janeiro a dezembro |  |  |  | 50 % |
-|  | Passe Normal Mensal | Inter-regional<br>(CIM do Ave e CIM do Cávado) 2 | 60 % | População residente em Vieira do Minho | janeiro a dezembro |  |  |  | 60 % |
-| Vizela | Passe Normal Mensal | Municipal | (i) 50 % | (i) População residente em Vizela | (i) janeiro a dezembro | 30 % | (v) Seniores residentes em Vizela com idade igual ou superior a 60 anos até inclusive 64 anos | (v) janeiro a dezembro | (i) 50 %<br>(v) 80 % |
+|  | Passe Normal Mensal | Inter-regional<br>([nome]) 2 | 60 % | População residente em Vieira do Minho | janeiro a dezembro |  |  |  | 60 % |
+| Vizela | Passe Normal Mensal | Municipal | (i) 50 % | (i) População residente em Vizela | (i) janeiro a dezembro | 30 % | (v) Seniores residentes em [morada] com idade igual ou superior a 60 anos até inclusive 64 anos | (v) janeiro a dezembro | (i) 50 %<br>(v) 80 % |
 |  | Passe Normal Mensal | Intermunicipal | 50 % | População residente em Vizela | janeiro a dezembro |  |  |  | 50 % |
 |  | Passe Normal Mensal | Inter-regional | 50 % | População residente em Vizela | janeiro a dezembro |  |  |  | 50 % |
-|  | Passe Normal Mensal | Inter-regional<br>(CIM do Ave e CIM do Cávado) 2 | 60 % | População residente em Vizela | janeiro a dezembro |  |  |  | 60 % |
-| Vila Nova de Famalicão | Passe Normal Mensal/Passe Famalicão | Municipal | 50 % | População residente em Vila Nova de Famalicão | janeiro a dezembro |  |  |  | 50 % |
+|  | Passe Normal Mensal | Inter-regional<br>([nome]) 2 | 60 % | População residente em Vizela | janeiro a dezembro |  |  |  | 60 % |
+| Vila Nova de Famalicão | Passe Normal Mensal/Passe Famalicão | Municipal | 50 % | População residente em [morada]| janeiro a dezembro |  |  |  | 50 % |
 |  | Passe Normal Mensal | Intermunicipal | 50 % | População residente em Vila Nova de Famalicão | janeiro a dezembro |  |  |  | 50 % |
 |  | Passe Normal Mensal | Inter-regional | 50 % | População residente em Vila Nova de Famalicão | janeiro a dezembro |  |  |  | 50 % |
-|  | Passe Normal Mensal | Inter-regional (CIM do Ave e CIM do Cávado) 2 | 60 % | População residente em Vila Nova de Famalicão | janeiro a dezembro |  |  |  | 60 % |
-| Fafe | Passe Sénior | Urbano/Municipal |  |  |  | 100 % | Seniores residentes em Fafe com idade igual ou superior a 65 anos 3 | janeiro a dezembro | 100 % |
+|  | Passe Normal Mensal | Inter-regional ([nome]) 2 | 60 % | População residente em [morada]| janeiro a dezembro |  |  |  | 60 % |
+| Fafe | Passe Sénior | Urbano/Municipal |  |  |  | 100 % | Seniores residentes em [morada] com idade igual ou superior a 65 anos 3 | janeiro a dezembro | 100 % |
 | Póvoa de Lanhoso | Passe Sénior | Municipal |  |  |  | 65 % | Seniores residentes na Póvoa de Lanhoso com idade igual ou superior a 65 anos 5 | janeiro a dezembro | 65 % |
-| Vizela | Passe Sénior | Municipal |  |  |  | 80 % | Seniores residentes em Vizela com idade igual ou superior a 65 anos | janeiro a dezembro | 80 % |
+| Vizela | Passe Sénior | Municipal |  |  |  | 80 % | Seniores residentes em [morada] com idade igual ou superior a 65 anos | janeiro a dezembro | 80 % |
 | Póvoa de Lanhoso | Passe Pessoas com Mobilidade Condicionada (PPMC) | Municipal |  |  |  | 100 % | Residentes na Póvoa de Lanhoso com um grau de incapacidade igual ou superior a 60 % 3 | janeiro a dezembro | 100 % |
 | Cabeceiras de Basto | Pré-comprado<br>10 viagens (PC10) | Municipal | (i) 50 % | (i) População residente em Cabeceiras de Basto | (i) janeiro a dezembro | 50 % | (vi) Seniores residentes em Cabeceiras de Basto com idade igual ou superior a 60 anos 3 6 | (vi) janeiro a dezembro | (i) 50 %<br>(vi) 100 % |
 |  | Pré-comprado 10 viagens (PC10) | Intermunicipal | 50 % | População residente em Cabeceiras de Basto | janeiro a dezembro |  |  |  | 50 % |
 |  | Pré-comprado 10 viagens (PC10) | Inter-regional | 50 % | População residente em Cabeceiras de Basto | janeiro a dezembro |  |  |  | 50 % |
-| Fafe | Pré-comprado 10 viagens (PC10) | Municipal |  |  |  | 50 % | Estudantes do Ensino Superior residentes em Fafe | janeiro a dezembro | 50 % |
-|  | Pré-comprado 10 viagens (PC10) | Intermunicipal |  |  |  | 50 % | Estudantes do Ensino Superior residentes em Fafe | janeiro a dezembro | 50 % |
-|  | Pré-comprado 10 viagens (PC10) | Inter-regional |  |  |  | 50 % | Estudantes do Ensino Superior residentes em Fafe | janeiro a dezembro | 50 % |
+| Fafe | Pré-comprado 10 viagens (PC10) | Municipal |  |  |  | 50 % | Estudantes do Ensino Superior residentes em [morada] | janeiro a dezembro | 50 % |
+|  | Pré-comprado 10 viagens (PC10) | Intermunicipal |  |  |  | 50 % | Estudantes do Ensino Superior residentes em [morada] | janeiro a dezembro | 50 % |
+|  | Pré-comprado 10 viagens (PC10) | Inter-regional |  |  |  | 50 % | Estudantes do Ensino Superior residentes em [morada] | janeiro a dezembro | 50 % |
 | Mondim de Basto | Pré-comprado 10 viagens (PC10) | Municipal | 50 % | População residente em Mondim de Basto | janeiro a dezembro |  |  |  | 50 % |
 |  | Pré-comprado 10 viagens (PC10) | Intermunicipal | 50 % | População residente em Mondim de Basto | janeiro a dezembro |  |  |  | 50 % |
 |  | Pré-comprado 10 viagens (PC10) | Inter-regional | (i) 50 % | (i) População residente em Mondim de Basto | (i) janeiro a dezembro | 50 % | (vii) Estudantes do Ensino Superior residentes em Mondim de Basto que utilizam a linha 9404 - Mondim de Basto "" Vila Real (duas vezes por semana) 3 | (vii) janeiro a dezembro (excetua-se o mês de agosto) | (i) 50 %<br>(vii) 100 % |
@@ -518,46 +520,46 @@ m) Montante de subsídio a atribuir por Título, por outras entidades (designada
 | Cabeceiras de Basto | Passe Normal Mensal | Municipal | 50 % | População residente em Cabeceiras de Basto | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |
 | Passe Normal Mensal | Intermunicipal | 50 % | População residente em Cabeceiras de Basto | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |  |
 | Passe Normal Mensal | Inter-regional | 50 % | População residente em Cabeceiras de Basto | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |  |
-| Passe Normal Mensal | Inter-regional (CIM do Ave e CIM<br>do Cávado)2 | 60 % | População residente em Cabeceiras de Basto | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 60 % |  |
+| Passe Normal Mensal | Inter-regional ([nome])2 | 60 % | População residente em Cabeceiras de Basto | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 60 % |  |
 | Fafe | Passe Normal Mensal | Urbano | 50 % | População residente em Fafe | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |
-|  | Passe Normal Mensal | Municipal | (i) 50 % | (i) População residente em Fafe | (i) Comprovativo de domicílio fiscal; Cartão de cidadão | (ii) 50 % | (ii) Jovens residentes em Fafe até aos 18 anos 3 | (ii) Comprovativo de domicílio fiscal; Cartão de cidadão | (i) 50 %<br>(ii) 100 % |
+|  | Passe Normal Mensal | Municipal | (i) 50 % | (i) População residente em Fafe | (i) Comprovativo de domicílio fiscal; Cartão de cidadão | (ii) 50 % | (ii) Jovens residentes em [morada] até aos 18 anos 3 | (ii) Comprovativo de domicílio fiscal; Cartão de cidadão | (i) 50 %<br>(ii) 100 % |
 |  | Passe Normal Mensal | Intermunicipal | 50 % | População residente em Fafe | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |
 |  | Passe Normal Mensal | Inter-regional | 50 % | População residente em Fafe | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |
-|  | Passe Normal Mensal | Inter-regional (CIM do Ave e CIM<br>do Cávado) 2 | 60 % | População residente em Fafe | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 60 % |
+|  | Passe Normal Mensal | Inter-regional ([nome]) 2 | 60 % | População residente em Fafe | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 60 % |
 | Guimarães | Passe Normal Mensal | Municipal | 50 % | População residente em Guimarães | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |
 | Passe Normal Mensal | Intermunicipal | 50 % | População residente em Guimarães | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |  |
 | Passe Normal Mensal | Inter-regional | 50 % | População residente em Guimarães | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |  |
-| Passe Normal Mensal | Inter-regional (CIM do Ave e CIM<br>do Cávado) 2 | 60 % | População residente em Guimarães | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 60 % |  |
+| Passe Normal Mensal | Inter-regional ([nome]) 2 | 60 % | População residente em Guimarães | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 60 % |  |
 | Mondim de Basto | Passe Normal Mensal | Municipal | 50 % | População residente em Mondim de Basto | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |
 | Passe Normal Mensal | Intermunicipal | 50 % | População residente em Mondim de Basto | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |  |
 | Passe Normal Mensal | Inter-regional | 50 % | População residente em Mondim de Basto | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |  |
-| Passe Normal Mensal | Inter-regional (CIM do Ave e CIM<br>do Cávado) 2 | 60 % | População residente em Mondim de Basto | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 60 % |  |
+| Passe Normal Mensal | Inter-regional ([nome]) 2 | 60 % | População residente em Mondim de Basto | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 60 % |  |
 | Póvoa de Lanhoso | Passe Normal Mensal | Municipal | (i) 50 % | (i) População residente na Póvoa de Lanhoso | (i) Comprovativo de domicílio fiscal; Cartão de cidadão | (iii) 20 % | (iii) Residentes na Póvoa de Lanhoso 4 | (iii) Comprovativo de domicílio fiscal; Cartão de cidadão | (i) 50 %<br>(iii) 70 % |
 | Passe Normal Mensal | Intermunicipal | (i) 50 % | (i) População residente na Póvoa de Lanhoso | (i) Comprovativo de domicílio fiscal; Cartão de cidadão | (iii) 20 %(iv) 50 % | (iii) Residentes na Póvoa de Lanhoso 4(iv) Residentes na Póvoa de Lanhoso com um grau de incapacidade igual ou superior a 60 % 3 | (iii) Comprovativo de domicílio fiscal; Cartão de cidadão(iv) Cartão Municipal de Pessoa com deficiência ou outro do-<br>cumento equivalente; Comprovativo de domicílio fiscal; Cartão de cidadão | (i) 50 %<br>(iii) 70 %<br>(iv) 100 % |  |
 | Passe Normal Mensal | Inter-regional | (i) 50 % | (i) População residente na Póvoa de Lanhoso | (i) Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  |  |  |
-| Passe Normal Mensal | Inter-regional (CIM do Ave e CIM<br>do Cávado) 2 | 60 % | População residente na Póvoa de Lanhoso | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 60 % |  |
+| Passe Normal Mensal | Inter-regional ([nome]) 2 | 60 % | População residente na Póvoa de Lanhoso | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 60 % |  |
 | Vieira do Minho | Passe Normal Mensal | Municipal | 50 % | População residente em Vieira do Minho | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |
 |  | Passe Normal Mensal | Intermunicipal | 50 % | População residente em Vieira do Minho | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |
 |  | Passe Normal Mensal | Inter-regional | 50 % | População residente em Vieira do Minho | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |
-|  | Passe Normal Mensal | Inter-regional (CIM do Ave e CIM<br>do Cávado) | 60 % | População residente em Vieira do Minho | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 60 % |
-| Vizela | Passe Normal Mensal | Municipal | (i) 50 % | (i) População residente em Vizela | (i) Comprovativo de domicílio fiscal; Cartão de cidadão | 30 % | (v) Seniores residentes em Vizela com idade igual ou superior a 60 anos até inclusive 64 anos | (v) Comprovativo de domicílio fiscal; Cartão de cidadão | (i) 50 %<br>(v) 80 % |
+|  | Passe Normal Mensal | Inter-regional ([nome]) | 60 % | População residente em Vieira do Minho | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 60 % |
+| Vizela | Passe Normal Mensal | Municipal | (i) 50 % | (i) População residente em Vizela | (i) Comprovativo de domicílio fiscal; Cartão de cidadão | 30 % | (v) Seniores residentes em [morada] com idade igual ou superior a 60 anos até inclusive 64 anos | (v) Comprovativo de domicílio fiscal; Cartão de cidadão | (i) 50 %<br>(v) 80 % |
 | Passe Normal Mensal | Intermunicipal | 50 % | População residente em Vizela | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |  |
 | Passe Normal Mensal | Inter-regional | 50 % | População residente em Vizela | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |  |
-| Passe Normal Mensal | Inter-regional (CIM do Ave e CIM<br>do Cávado) 2 | 60 % | População residente em Vizela | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 60 % |  |
+| Passe Normal Mensal | Inter-regional ([nome]) 2 | 60 % | População residente em Vizela | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 60 % |  |
 | Vila Nova de Famalicão | Passe Normal Mensal/Passe Famalicão | Municipal | 50 % | População residente em Vila Nova de Famalicão | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |
 | Passe Normal Mensal | Intermunicipal | 50 % | População residente em Vila Nova de Famalicão | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |  |
 | Passe Normal Mensal | Inter-regional | 50 % | População residente em Vila Nova de Famalicão | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |  |
-| Passe Normal Mensal | Inter-regional (CIM do Ave e CIM<br>do Cávado) 2 | 60 % | População residente em Vila Nova de Famalicão | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 60 % |  |
-| Fafe | Passe Sénior | Urbano/Municipal |  |  |  | 100 % | Seniores residentes em Fafe com idade igual ou superior a 65 anos 3 | Cartão Municipal do idoso ou outro documento equivalente; Comprovativo de domicílio fiscal; Cartão de cidadão | 100 % |
+| Passe Normal Mensal | Inter-regional ([nome]) 2 | 60 % | População residente em [morada]| Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 60 % |  |
+| Fafe | Passe Sénior | Urbano/Municipal |  |  |  | 100 % | Seniores residentes em [morada] com idade igual ou superior a 65 anos 3 | Cartão Municipal do idoso ou outro documento equivalente; Comprovativo de domicílio fiscal; Cartão de cidadão | 100 % |
 | Póvoa de Lanhoso | Passe Sénior | Municipal |  |  |  | 65 % | Seniores residentes na Póvoa de Lanhoso com idade igual ou superior a 65 anos 5 | Cartão Municipal do idoso ou outro documento equivalente; Comprovativo de domicílio fiscal; Cartão de cidadão | 65 % |
-| Vizela | Passe Sénior | Municipal |  |  |  | 80 % | Seniores residentes em Vizela com idade igual ou superior a 65 anos | Cartão Municipal do idoso ou outro documento equivalente; Comprovativo de domicílio fiscal; Cartão de cidadão | 80 % |
+| Vizela | Passe Sénior | Municipal |  |  |  | 80 % | Seniores residentes em [morada] com idade igual ou superior a 65 anos | Cartão Municipal do idoso ou outro documento equivalente; Comprovativo de domicílio fiscal; Cartão de cidadão | 80 % |
 | Póvoa de Lanhoso | Passe Pessoas com Mobilidade Condicionada (PPMC) | Municipal |  |  |  | 100 % | Residentes na Póvoa de Lanhoso com um grau de incapacidade igual ou superior a 60 % 3 | Cartão Municipal de Pessoa com deficiência ou outro documento equivalente; Comprovativo de domicílio fiscal; Cartão de cidadão | 100 % |
 | Cabeceiras de Basto | Pré-comprado 10 viagens (PC10) | Municipal | (i) 50 % | (i) População residente em Cabeceiras de Basto | (i) Comprovativo de domicílio fiscal; Cartão de cidadão | 50 % | (vi) Seniores residentes em Cabeceiras de Basto com idade igual ou superior a 60 anos 36 | (vi) Comprovativo de domicílio fiscal; Cartão de cidadão | (i) 50 %<br>(vi) 100 % |
 | Pré-comprado 10 viagens (PC10) | Intermunicipal | 50 % | População residente em Cabeceiras de Basto | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |  |
 | Pré-comprado 10 viagens (PC10) | Inter-regional | 50 % | População residente em Cabeceiras de Basto | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |  |
-| Fafe | Pré-comprado 10 viagens (PC10) | Municipal |  |  |  | 50 % | Estudantes do Ensino Superior residentes em Fafe | Comprovativo de matrícula no Ensino Superior; Comprovativo de domicílio fiscal; Cartão de cidadão | 50 % |
-| Pré-comprado 10 viagens (PC10) | Intermunicipal |  |  |  | 50 % | Estudantes do Ensino Superior residentes em Fafe | Comprovativo de matrícula no Ensino Superior; Comprovativo de domicílio fiscal; Cartão de cidadão | 50 % |  |
-| Pré-comprado 10 viagens (PC10) | Inter-regional |  |  |  | 50 % | Estudantes do Ensino Superior residentes em Fafe | Comprovativo de matrícula no Ensino Superior; Comprovativo de domicílio fiscal; Cartão de cidadão | 50 % |  |
+| Fafe | Pré-comprado 10 viagens (PC10) | Municipal |  |  |  | 50 % | Estudantes do Ensino Superior residentes em [morada] | Comprovativo de matrícula no Ensino Superior; Comprovativo de domicílio fiscal; Cartão de cidadão | 50 % |
+| Pré-comprado 10 viagens (PC10) | Intermunicipal |  |  |  | 50 % | Estudantes do Ensino Superior residentes em [morada] | Comprovativo de matrícula no Ensino Superior; Comprovativo de domicílio fiscal; Cartão de cidadão | 50 % |  |
+| Pré-comprado 10 viagens (PC10) | Inter-regional |  |  |  | 50 % | Estudantes do Ensino Superior residentes em [morada] | Comprovativo de matrícula no Ensino Superior; Comprovativo de domicílio fiscal; Cartão de cidadão | 50 % |  |
 | Mondim de Basto | Pré-comprado 10 viagens (PC10) | Municipal | 50 % | População residente em Mondim de Basto | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |
 | Pré-comprado 10 viagens (PC10) | Intermunicipal | 50 % | População residente em Mondim de Basto | Comprovativo de domicílio fiscal; Cartão de cidadão |  |  |  | 50 % |  |
 | Pré-comprado 10 viagens (PC10) | Inter-regional | (i) 50 % | (i) População residente em Mondim de Basto | (i) Comprovativo de domicílio fiscal; Cartão de cidadão | 50 % | (vii) Estudantes do Ensino Superior residentes em Mondim de Basto que utilizam a linha 9404 - Mondim de Basto "" Vila Real (duas vezes por semana) 3 | (vii) Comprovativo de matrícula no Ensino Superior; Comprovativo de domicílio fiscal; Cartão de cidadão | (i) 50 %<br>(vii) 100 % |  |

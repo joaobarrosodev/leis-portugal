@@ -4,7 +4,7 @@ id: pt:dre:919368838:por
 title: Declaração n.º 108/2025/2
 short_title: null
 summary: Procede à alteração por adaptação do Plano de Pormenor da Praia Grande às restrições de utilidade pública em vigor,
-  designadamente a REN e RAN.
+  designadamente a [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Declaração n.º 108/2025/2
 
-Basílio Adolfo de Mendonça Horta da Franca, Presidente da Câmara Municipal de Sintra, declara, nos termos do artigo 121.º do Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT), publicado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, na sua redação atual, que por deliberação da Câmara Municipal, na Reunião Ordinária de 20 de fevereiro de 2024, através da Proposta n.º 118-P/2024, foi aprovada a alteração do Plano de Pormenor da Praia Grande, publicado pela [Deliberação n.º 873/2016](https://diariodarepublica.pt/dr/detalhe/deliberacao/873-2016-74509292), de 23 de maio, com as alterações introduzidas pela [Deliberação n.º 1022/2016](https://diariodarepublica.pt/dr/detalhe/deliberacao/1022-2016-74763041), de 22 de junho e [Aviso n.º 14949/2019](https://diariodarepublica.pt/dr/detalhe/aviso/14949-2019-124981281), de 25 de setembro, por adaptação às restrições de utilidade pública REN e RAN, em vigor.
+Basílio Adolfo de Mendonça Horta da Franca, Presidente da Câmara Municipal de Sintra, declara, nos termos do artigo 121.º do Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT), publicado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, na sua redação atual, que por deliberação da Câmara Municipal, na Reunião Ordinária de 20 de fevereiro de 2024, através da Proposta n.º 118-P/2024, foi aprovada a alteração do Plano de Pormenor da Praia Grande, publicado pela [Deliberação n.º 873/2016](https://diariodarepublica.pt/dr/detalhe/deliberacao/873-2016-74509292), de 23 de maio, com as alterações introduzidas pela [Deliberação n.º 1022/2016](https://diariodarepublica.pt/dr/detalhe/deliberacao/1022-2016-74763041), de 22 de junho e [Aviso n.º 14949/2019](https://diariodarepublica.pt/dr/detalhe/aviso/14949-2019-124981281), de 25 de setembro, por adaptação às restrições de utilidade pública [nome], em vigor.
 
 As referidas adaptações incidiram sobre a Planta de Condicionantes do Plano.
 

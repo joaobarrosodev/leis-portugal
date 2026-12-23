@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 574/2002 - AP. - Por deliberação de 25 de Janeiro de 2002 do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência:
 
-Maria Margarida Lobo do Amaral Campos Gil, Pedro Alexandre de Sousa Ribeiro de Oliveira, Jorge José Lopes Zacarias, Cristiana Clara Fonseca Margarido, Cristina Maria Nogueira Roma, Maria Constantina Soares Pinto, Fernanda Maria Mendes Pinto Sousa e Emídio Abrantes Rodrigues, técnicos superiores de 2.ª classe da carreira técnica superior de serviço social, do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - nomeados definitivamente, precedendo concurso, na categoria de técnicos superiores de 1.ª classe, da carreira técnica superior de serviço social, do mesmo quadro de pessoal, considerando-se exonerados do cargo anterior, com efeitos à data da publicação. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], técnicos superiores de 2.ª classe da carreira técnica superior de serviço social, do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - nomeados definitivamente, precedendo concurso, na categoria de técnicos superiores de 1.ª classe, da carreira técnica superior de serviço social, do mesmo quadro de pessoal, considerando-se exonerados do cargo anterior, com efeitos à data da publicação. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Janeiro de 2002. - A Presidente, Maria da Luz Vaz Patto.

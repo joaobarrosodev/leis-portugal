@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Município de Tavira, representado pela Presidente da Câmara Municipal, Ana Pau
 
 E a Associação Sindical:
 
-STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas, neste ato representado por Rosa Maria dos Santos Batista Franco, na qualidade de mandatária e Vitor Adélio Silva Cunha, na qualidade de mandatário;
+STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas, neste ato representado por [nome], na qualidade de mandatária e [nome], na qualidade de mandatário;
 
 O qual se rege pelas cláusulas seguintes:
 
@@ -610,7 +612,7 @@ Ana Paula Fernandes Martins, Presidente da Câmara Municipal.
 
 Pela Associação Sindical:
 
-STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas, neste ato representado por Rosa Maria dos Santos Batista Franco, na qualidade de mandatária e Vitor Adélio Silva Cunha, na qualidade de mandatário.
+STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas, neste ato representado por [nome], na qualidade de mandatária e [nome], na qualidade de mandatário.
 
 Depositado em 22 de novembro de 2021, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 54/2021, a fls. 32 do Livro n.º 3.
 

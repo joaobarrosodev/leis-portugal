@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Considerando, a entrada em vigor, em 21 de fevereiro de 2026, do [Decreto-Lei n.
 
 Nos termos do artigo 10.º do [Decreto-Lei n.º 42/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2026-1051282280), de 16 de fevereiro, os cargos ocupados em comissão de serviço/regime de substituição, nas diversas unidades orgânicas da Delegação Regional do Algarve, cessaram automaticamente, com efeitos a 21 de fevereiro de 2026.
 
-Decorrente, do mesmo artigo, manteve-se em exercício de funções no cargo de Diretor de Serviços da Direção de Serviços de Emprego e Formação Profissional da Delegação Regional do Algarve, o licenciado António Manuel dos Santos Palma, que agora cessa funções, com efeitos a 31 de agosto de 2026.
+Decorrente, do mesmo artigo, manteve-se em exercício de funções no cargo de Diretor de Serviços da Direção de Serviços de Emprego e Formação Profissional da Delegação Regional do Algarve, o licenciado [nome], que agora cessa funções, com efeitos a 31 de agosto de 2026.
 
 2026-09-03. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

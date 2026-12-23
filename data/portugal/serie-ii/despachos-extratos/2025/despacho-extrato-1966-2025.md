@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista n.º 01/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Vanessa Correia da Silva | 27/01/1985 |
-| Maura de Mello Sampaio | 24/03/1961 |
-| Maxsuel Oliveira da Silva | 23/02/1994 |
-| Camila Ribeiro Lindolpho | 12/04/1981 |
-| Juliana da Silva Teixeira Rangel | 21/12/1992 |
-| Darlison da Silva Silva | 01/10/1998 |
-| Noemi Araújo Fontes | 04/07/2001 |
-| Leila Cristina Tito de Araujo | 16/06/1968 |
-| Simone Rossi Soares de Miranda | 28/06/1979 |
-| Mayuki Costa Izumi | 26/11/1993 |
-| Rafaela da Vitoria Schimitel | 04/12/1994 |
-| Yan José Cajueiro Carvalho | 16/08/1977 |
-| Seliomar Gomes Filho | 29/01/1984 |
-| Lorenzzo Soares Sotero Silva | 30/06/1995 |
-| Samuel Ferreira da Rocha | 31/08/1979 |
-| Josue Oliveira Ribeiro | 07/05/1987 |
-| Elielma Ferreira | 03/12/1992 |
-| Max Erico Sousa de Freitas | 20/12/1996 |
-| Mario Panagiotis Amorim Bokos | 17/07/1994 |
-| Mariana Barros Rodrigues | 04/10/1991 |
-| Suyane Alves Pereira | 21/10/1999 |
-| Leonardo Alo Maciel | 22/01/1990 |
-| Erica Rodrigues Barbosa | 01/05/1983 |
-| Alvaro Alves dos Santos Martins | 08/02/1999 |
-| Jefferson Silva Saraiva | 26/07/1980 |
-| Geonice Coelho da Silva | 25/02/1978 |
-| Vanessa Bernardes Almeida Assis | 17/10/1986 |
-| Neylon Bernardes Almeida Assis | 28/03/1978 |
-| Mariana Goncalves Dias | 14/04/1984 |
-| Otoniel Batista de Araujo | 16/10/1972 |
-| Andreia Machado de Araujo | 01/05/1981 |
-| Thiago Irineu Lima de Holanda | 22/05/1984 |
-| Luiza Helena Lopes Izidorio | 18/04/1991 |
-| Aguinaldo Pereira de Araújo | 07/12/1973 |
-| Caroline Nogueira Flores | 31/03/1996 |
-| Debora Karina Araujo Branchini | 19/10/1982 |
-| Gean Lucas Alves | 07/06/1996 |
-| Quézia Fabiana da Costa Silva | 05/10/1979 |
-| Patricia Cespede Monteiro | 26/05/1979 |
-| Paulo de Tarso Vieira Ribeiro | 15/08/1981 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 31 de janeiro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

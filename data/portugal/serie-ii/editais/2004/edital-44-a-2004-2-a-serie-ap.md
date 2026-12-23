@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ Esta deliberação entra em vigor no dia útil imediatamente seguinte à sua pub
 
 E para constar se faz publicar o presente edital, que vai ser afixado nos lugares de estilo do município.
 
-E eu, José António Cunha, director do Departamento de Gestão Financeira, o subscrevi.
+E eu, [nome], director do Departamento de Gestão Financeira, o subscrevi.
 
 8 de Janeiro de 2004. - O Presidente da Câmara, António d'Orey Capucho.
 
@@ -1352,17 +1354,17 @@ b) Por mês ... 15,74
 
 7 - Com ocupação de casas para habitação - por cada 30 m2 ou fracção e por mês ... 1,41
 
-8 - Com ocupação do campo de aquecimento e boxes anexas ao Hipódromo Manuel Possolo - por mês ... 80,29
+8 - Com ocupação do campo de aquecimento e boxes anexas ao [nome] - por mês ... 80,29
 
 9 - Com depósito de materiais, maquinarias, produtos acabados e semiacabados - por metro quadrado ou fracção e por mês ... 4,81
 
-10 - Utilização, com celebração de casamentos e baptizados, da Capela de São Sebastião, anexa ao Museu Condes Castro Guimarães:
+10 - Utilização, com celebração de casamentos e baptizados, da Capela de São Sebastião, anexa ao Museu [nome]:
 
 a) Por casamento ... 174,53
 
 b) Por baptizado ... 87,27
 
-11 - Utilização para celebração de casamentos civis na Sala das Sessões do Edifício dos Paços do Concelho e na Sala Vermelha do Museu-Biblioteca Condes Castro Guimarães ... 174,53
+11 - Utilização para celebração de casamentos civis na Sala das Sessões do Edifício dos Paços do Concelho e na Sala Vermelha do Museu-Biblioteca [nome] ... 174,53
 
 12 - Utilização de imóveis municipais:
 

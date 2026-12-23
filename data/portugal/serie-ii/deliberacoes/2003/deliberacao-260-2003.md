@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,43 +86,43 @@ validation:
 
 Deliberação n.º 260/2003. - Por deliberação de 19 de Novembro de 2002 do conselho de administração deste Centro:
 
-Sofia Patrícia Rodrigues Santos - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Sandra Margarida Santos Geraldo - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Leonor Maria Ferreira Fernandes Ribeiro - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Rui Jorge Simões Carnoto - nomeado provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeado provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Dora Maria Mota Gaspar - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Alda Maria Garrido Augusto - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Hélder Miguel Sequeira Faria - nomeado provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeado provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Cristina Margarida Martins Pereira - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Helena Maria Neves Ribeiro - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Paula Cristina Mateus Rodrigues Mendes - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Ana Mónica Mendes dos Santos Abrantes - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Gonçalo João Ventura Lemos - nomeado provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeado provisoriamente, e por conveniência de serviço, com efeitos a 2 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Maria José Oliveira Pauseiro - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 16 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 16 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Maria Alice Melo Ferreira - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 16 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 16 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Maria de Fátima Lopes Patriarca Pires - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 16 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 16 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Liliana Isabel Mendes Neto - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 16 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 16 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Hélder Rodrigo Martins Gonçalves - nomeado provisoriamente, e por conveniência de serviço, com efeitos a 16 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeado provisoriamente, e por conveniência de serviço, com efeitos a 16 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Ângela Marta Carvalho Reis da Vinha - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 16 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente, e por conveniência de serviço, com efeitos a 16 de Dezembro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Nélia Luísa Brás Pelicano Carvalho - nomeada provisoriamente auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 137, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 4/2016
 
-Declara-se que fica sem efeito a declaração n.º 252/2011, referente a Maria Armanda Ferreira Nascimento Pedro Almeida, professora do Agrupamento Escolas de Silgueiros, publicada no Diário da República, n.º 174, 2.ª série, de 9 de setembro de 2011 (aviso n.º 17703/2011), ficando assim represtinada a inclusão da mesma na lista de aposentados publicada no Diário da República, n.º 109, 2.ª série, de 5 de junho de 2009 (aviso n.º 10588/2009)
+Declara-se que fica sem efeito a declaração n.º 252/2011, referente a [nome], professora do Agrupamento Escolas de Silgueiros, publicada no Diário da República, n.º 174, 2.ª série, de 9 de setembro de 2011 (aviso n.º 17703/2011), ficando assim represtinada a inclusão da mesma na lista de aposentados publicada no Diário da República, n.º 109, 2.ª série, de 5 de junho de 2009 (aviso n.º 10588/2009)
 
 2015-12-29. - O Diretor Central, Serafim R. Amorim.
 

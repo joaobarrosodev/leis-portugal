@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1184372028:por
 title: Regulamento n.º 1421/2026
 short_title: null
-summary: Regulamento da Unidade Local de Proteção Civil de Agualva e Mira Sintra (ULPCAMS).
+summary: Regulamento da Unidade Local de Proteção Civil de [nome] (ULPCAMS).
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,18 +101,18 @@ validation:
 
 # Regulamento n.º 1421/2026
 
-Considerando que a Unidade Local de Proteção Civil de Agualva e Mira Sintra (ULPCAMS) foi criada com o objetivo de promover uma cultura de segurança na Freguesia, reforçando a prevenção, preparação e capacidade de resposta a ocorrências que afetem a população, o património e o ambiente.
+Considerando que a Unidade Local de Proteção Civil de [nome] (ULPCAMS) foi criada com o objetivo de promover uma cultura de segurança na Freguesia, reforçando a prevenção, preparação e capacidade de resposta a ocorrências que afetem a população, o património e o ambiente.
 
 Considerando que a sua criação resultou de uma necessidade identificada ao longo dos anos, tendo em conta a crescente complexidade dos fenómenos meteorológicos extremos, a necessidade de apoio de proximidade aos agentes de proteção civil e a experiência acumulada pela Junta de Freguesia em ações como a remoção de escombros após incêndios urbanos, a monitorização das ribeiras em períodos de forte pluviosidade, o levantamento e registo de árvores caídas e a reposição de contentores de resíduos após episódios de ventos fortes.
 
 Considerando que face à evolução das necessidades operacionais, ao reforço das competências locais e à revisão recente do regulamento, torna-se necessária a atualização da sua constituição, bem como a definição das equipas e grupos operacionais que a compõem.
 
-Regulamento da Unidade Local de Proteção Civil de Agualva e Mira Sintra (ULPCAMS)
+Regulamento da Unidade Local de Proteção Civil de [nome] (ULPCAMS)
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1184372028/1184372111.png) |
 | --- |
 
-Regulamento da Unidade Local de Proteção Civil de Agualva e Mira Sintra (ULPCAMS)
+Regulamento da Unidade Local de Proteção Civil de [nome] (ULPCAMS)
 
 Regulamento da ULPCAMS
 
@@ -128,7 +130,7 @@ O presente regulamento é elaborado nos termos dos artigos 112.º e 241.º da Co
 
 ###### Artigo 3.º — Objeto
 
-A Unidade Local de Proteção Civil de Agualva e Mira Sintra (ULPCAMS) corresponde ao território da Freguesa.
+A Unidade Local de Proteção Civil de [nome] (ULPCAMS) corresponde ao território da Freguesa.
 
 ###### Artigo 4.º — Objetivos
 
@@ -150,15 +152,15 @@ Constituem princípios específicos aplicáveis à atividade de proteção civil
 
 ###### Artigo 6.º
 
-A Unidade Local de Proteção Civil de Agualva e Mira Sintra é Presidida pela Presidente da Junta de Freguesia, que a representa.
+A Unidade Local de Proteção Civil de [nome] é Presidida pela Presidente da Junta de Freguesia, que a representa.
 
 ###### Artigo 7.º — Comissão da ULPCAMS
 
-1 - A Comissão da Unidade Local de Proteção Civil de Agualva e Mira Sintra (ULPCAMS) Coordenada pela respetiva Presidente, integra:
+1 - A Comissão da Unidade Local de Proteção Civil de [nome] (ULPCAMS) Coordenada pela respetiva Presidente, integra:
 
 1.1 - Associação Humanitária dos Bombeiros Voluntários de Agualva-Cacém
 
-1.2 - Junta de Freguesia de Agualva e Mira Sintra
+1.2 - Junta de Freguesia de [nome]
 
 1.3 - Unidade de Saúde
 

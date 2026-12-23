@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Para os devidos efeitos, declara-se que o [Aviso n.º 13012/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/13012-2025-918823407), publicado no Diário da República, 2.ª série, n.º 97, de 21 de maio de 2025, saiu com a seguinte incorreção, que assim se retifica:
 
-Onde se lê «Sandra Silva Pereira» deve ler-se «Sandra Afonso Pereira».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 21 de maio de 2025. - O Presidente da Câmara, Eng.º António Cardoso Barbosa.
 

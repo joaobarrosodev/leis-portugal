@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Este plano foi registado em 23 de Julho de 2004, com o n.º 03.15.12.00/01-04.PP
 
 Certidão
 
-Alberto Manuel de Sousa Pereira, primeiro-secretário da mesa da Assembleia Municipal, certifico que a presente fotocópia, constituída por duas folhas simples e três plantas, é reprodução autêntica da proposta n.º 36/2004/DHU/DIPU, "Alteração ao Plano de Pormenor da Herdade da Mitrena, nos termos do disposto no artigo 97.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro," aprovada em minuta, na sessão extraordinária da Assembleia Municipal de Setúbal, realizada no dia 30 de Março de 2004.
+[nome], primeiro-secretário da mesa da Assembleia Municipal, certifico que a presente fotocópia, constituída por duas folhas simples e três plantas, é reprodução autêntica da proposta n.º 36/2004/DHU/DIPU, "Alteração ao Plano de Pormenor da Herdade da Mitrena, nos termos do disposto no artigo 97.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro," aprovada em minuta, na sessão extraordinária da Assembleia Municipal de Setúbal, realizada no dia 30 de Março de 2004.
 
 Vai por mim assinada e autênticada com o selo branco em uso nesta Assembleia Municipal.
 

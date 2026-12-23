@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,35 +89,35 @@ Declaração de rectificação n.º 145/2010
 
 Por ter havido inexactidão na publicação do despacho n.º 24 615/2009, inserto no Diário da República, 2.ª série, n.º 217, de 9 de Novembro de 2009, rectifica-se que onde se lê:
 
-«Maria Conceição Paiva Marques Madeira - 2.ª Conservatória do Registo Civil de Coimbra [...]
+«[nome] - 2.ª Conservatória do Registo Civil de Coimbra [...]
 
 ...
 
-Maria Manuela Pereira Oliveira Machado - 1.ª Conservatória do Registo Predial de Constância [...]
+[nome] - 1.ª Conservatória do Registo Predial de Constância [...]
 
 ...
 
-Vanda Maria Silva Leitão Barbosa - 4.ª Conservatória do Registo Predial do Porto [...]
+[nome] - 4.ª Conservatória do Registo Predial do Porto [...]
 
 ...
 
-Graça Maria Costa Almeida Lopes - Conservatória do Registo Civil de Ovar [...]»
+[nome] - Conservatória do Registo Civil de Ovar [...]»
 
 deve ler-se:
 
-«Maria Conceição Paiva Marques Madeira - 2.ª Conservatória do Registo Predial de Coimbra [...]
+«[nome] - 2.ª Conservatória do Registo Predial de Coimbra [...]
 
 ...
 
-Maria Manuela Pereira Oliveira Machado - 1.ª Conservatória do Registo Predial do Porto [...]
+[nome] - 1.ª Conservatória do Registo Predial do Porto [...]
 
 ...
 
-Vanda Maria Silva Leitão Barbosa - 4.ª Conservatória do Registo Civil do Porto [...]
+[nome] - 4.ª Conservatória do Registo Civil do Porto [...]
 
 ...
 
-Graça Maria Costa Almeida Lopes - Conservatória do Registo Predial de Gondomar [...]»
+[nome] - Conservatória do Registo Predial de Gondomar [...]»
 
 7 de Janeiro de 2010. - O Director, Luís Miguel Santos.
 

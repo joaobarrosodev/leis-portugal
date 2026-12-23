@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1527/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 10 de Outubro de 2002:
 
-Maria Fernanda Pedrosa Cardoso, assistente administrativa, escalão 6, índice 240, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Leiria - nomeada, na sequência de concurso de provimento, para o mesmo quadro de pessoal, na categoria de assistente administrativo principal, escalão 5, índice 260, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa, escalão 6, índice 240, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Leiria - nomeada, na sequência de concurso de provimento, para o mesmo quadro de pessoal, na categoria de assistente administrativo principal, escalão 5, índice 260, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
-Marta Luísa Alves Boarqueiro Silvério, assistente administrativa, escalão 1, índice 192, do quadro de pessoal da Escola Básica dos 2.º e 3.º Ciclos Frei Estêvão Martins de Alcobaça - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Leiria, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa, escalão 1, índice 192, do quadro de pessoal da Escola Básica dos 2.º e 3.º Ciclos [nome] - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Leiria, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

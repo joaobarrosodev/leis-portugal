@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 Portaria n.º 1814/2002 (2.ª série). - Considerando que o [Decreto-Lei n.º 157/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-1999-331179), de 10 de Maio, permite ao pessoal oriundo dos ex-Serviços Médico-Sociais a exercer funções nos centros de saúde optar pela transição para o regime da função pública, nas condições previstas no [Decreto-Lei n.º 295/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-1990-557437), de 21 de Setembro;
 
-Considerando que a Dr.ª Maria Celeste da Piedade Pires Martins Leitão, médica assistente de estomatologia oriunda dos ex-Serviços Médico-Sociais, a exercer funções no Centro de Saúde da Penha de França, optou, através de declaração escrita, pela transição para o regime da função pública e possui a habilitação profissional exigida pelo [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, para ser integrada na categoria de assistente de estomatologia, da carreira médica hospitalar:
+Considerando que a Dr.ª [nome], médica assistente de estomatologia oriunda dos ex-Serviços Médico-Sociais, a exercer funções no Centro de Saúde da Penha de França, optou, através de declaração escrita, pela transição para o regime da função pública e possui a habilitação profissional exigida pelo [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, para ser integrada na categoria de assistente de estomatologia, da carreira médica hospitalar:
 
 Assim:
 

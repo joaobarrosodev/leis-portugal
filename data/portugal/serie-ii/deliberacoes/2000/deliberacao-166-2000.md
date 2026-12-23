@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 166/2000. - Por deliberação do conselho de administração do Instituto Português de Oncologia de Francisco Gentil - Centro Regional do Porto de 16 de Dezembro de 1999, no uso das competências delegadas:
 
-Maria José Neves Mendes Leite Silva, auxiliar de apoio e vigilância do quadro de pessoal deste Centro - reclassificada para a categoria de assistente administrativa, escalão 1, índice 190, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
+[nome], auxiliar de apoio e vigilância do quadro de pessoal deste Centro - reclassificada para a categoria de assistente administrativa, escalão 1, índice 190, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
 
 31 de Janeiro de 2000. - O Administrador-Delegado, Manuel Andrade.

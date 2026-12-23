@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1154/2006
 
-Por deliberação do conselho de administração do Hospital de Nossa Senhora do Rosário, E. P. E., Barreiro, de 10 de Agosto de 2006, Fátima Maria Santos Costa Cabanas, Ana Cristina Castro Rosa Rendeiro e Ana Maria Cabrita Frota Fernandes foram nomeadas definitivamente e na sequência de concurso interno de acesso limitado técnicas de diagnóstico e terapêutica principais, área de análises clínicas e de saúde pública, do quadro de pessoal deste Hospital, nos termos da alínea a) do n.º 1 do artigo 34.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a partir da data da aceitação.
+Por deliberação do conselho de administração do Hospital de Nossa Senhora do Rosário, E. P. E., Barreiro, de 10 de Agosto de 2006, [nome], [nome] foram nomeadas definitivamente e na sequência de concurso interno de acesso limitado técnicas de diagnóstico e terapêutica principais, área de análises clínicas e de saúde pública, do quadro de pessoal deste Hospital, nos termos da alínea a) do n.º 1 do artigo 34.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a partir da data da aceitação.
 
 16 de Agosto de 2006. - A Administradora Executiva, Izabel Pinto Monteiro.

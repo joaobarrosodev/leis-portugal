@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1248/2012
 
-O conselho de administração da Parque Escolar, E. P. E., em 30 de agosto de 2012, deliberou, na sequência da renúncia, em 27 de agosto de 2012, do engenheiro Luís Mateus Ventura Viegas às funções de diretor da Coordenação S3, da Delegação Sul, autorizar o diretor-geral da Delegação Sul, Dr. Filipe António Alves da Silva, a subdelegar nos diretores de projeto da Coordenação S3 as competências por si subdelegáveis nos diretores coordenadores, nos termos constantes da delegação de competências aprovada por deliberação do conselho de administração de 10 de julho de 2012, publicada no Diário da República, 2.ª série, n.º 147, sob a deliberação n.º 1050/2012, de 31 de julho de 2012, bem como a ratificar os atos que, sem terem subdelegação de competências válida para o efeito, os referidos diretores de projeto eventualmente tenham praticado desde a data da renúncia.
+O conselho de administração da Parque Escolar, E. P. E., em 30 de agosto de 2012, deliberou, na sequência da renúncia, em 27 de agosto de 2012, do engenheiro [nome] às funções de diretor da Coordenação S3, da Delegação Sul, autorizar o diretor-geral da Delegação Sul, Dr. Filipe António Alves da Silva, a subdelegar nos diretores de projeto da Coordenação S3 as competências por si subdelegáveis nos diretores coordenadores, nos termos constantes da delegação de competências aprovada por deliberação do conselho de administração de 10 de julho de 2012, publicada no Diário da República, 2.ª série, n.º 147, sob a deliberação n.º 1050/2012, de 31 de julho de 2012, bem como a ratificar os atos que, sem terem subdelegação de competências válida para o efeito, os referidos diretores de projeto eventualmente tenham praticado desde a data da renúncia.
 
 31 de agosto de 2012. - A Secretária-Geral, Leonor Maria Barros de Castro Relvas de Assunção, no uso de competência delegada.
 

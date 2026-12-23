@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -272,7 +274,7 @@ s) Participações recebidas em sede de discussão pública e Relatório de Pond
 
 1 - Encontra-se em vigor o seguinte plano municipal, que se rege pela respectiva normativa específica publicada no Diário da República:
 
-a) Plano de Pormenor da Zona Industrial e de Armazenagem de Gandra, publicado no Diário da República através da Resolução de Conselho de Ministros n.º 15/2004, de 1 de Março;
+a) Plano de Pormenor da Zona Industrial e de Armazenagem [nome], publicado no Diário da República através da Resolução de Conselho de Ministros n.º 15/2004, de 1 de Março;
 
 2 - Encontram-se ainda em vigor os seguintes planos sectoriais, cujas orientações e regras foram acolhidas no âmbito do plano e que se regem pela respectiva normativa específica publicada no Diário da República:
 
@@ -374,7 +376,7 @@ iii) Imóvel em Vias de Classificação:
 
 Pousada de S. Teotónio;
 
-Gravuras Rupestres da Tapada de Ozão;
+Gravuras [nome];
 
 Conjunto da Igreja e Convento de N. Sr.ª do Mosteiro.
 
@@ -482,7 +484,7 @@ d) Espaço Natural:
 
 i) Florestas e Matagais Naturais;
 
-ii) Matos e Vegetação Pioneira;
+ii) [nome];
 
 iii) Rios.
 
@@ -616,7 +618,7 @@ A construção de edificações para habitação, comércio, serviços, indústr
 
 ###### Artigo 15.º — Emparcelamento
 
-1 - A área sujeita a emparcelamento rural encontra-se em solo sob o regime da RAN e da REN e Rede Natura 2000 pelo que as condições de utilização e construção devem obedecer à lei em vigor.
+1 - A área sujeita a emparcelamento rural encontra-se em solo sob o regime da [nome] 2000 pelo que as condições de utilização e construção devem obedecer à lei em vigor.
 
 2 - Sem prejuízo no definido pela legislação referida no ponto anterior, são, cumulativamente, condições de utilização e construção:
 
@@ -632,7 +634,7 @@ d) Qualquer intervenção nesta área deverá recolher o parecer da entidade com
 
 ###### Artigo 16.º — Caracterização
 
-A Estrutura Ecológica em Meio Rural compreende o conjunto de áreas, valores e sistemas fundamentais para a protecção e valorização ambiental dos espaços enquadráveis em solo rural, integrando as áreas delimitadas no âmbito da Rede Natura 2000, da RAN, da REN e do Regime Florestal Parcial, e os espaços complementares, por forma a valorizar as suas potencialidades biofísicas de forma a constituir uma rede que assegure o equilíbrio ecológico do concelho.
+A Estrutura Ecológica em Meio Rural compreende o conjunto de áreas, valores e sistemas fundamentais para a protecção e valorização ambiental dos espaços enquadráveis em solo rural, integrando as áreas delimitadas no âmbito da Rede Natura 2000, da RAN, da [nome], e os espaços complementares, por forma a valorizar as suas potencialidades biofísicas de forma a constituir uma rede que assegure o equilíbrio ecológico do concelho.
 
 ###### Artigo 17.º — Composição e Delimitação
 
@@ -688,13 +690,13 @@ Sem prejuízo da aplicação do regime em vigor, são admitidos usos de fruiçã
 
 ###### Artigo 23.º — Caracterização
 
-O Espaço Agrícola Complementar é constituído por áreas cujas características do solo, não sendo as mais favoráveis para a prática agrícola, apresentam predominantemente o uso agrícola, em sistemas de complementaridade com outras funções silvo-pastoris, agro-florestais e de enquadramento, e ou áreas que se encontram simultaneamente submetidas ao regime da REN e Rede Natura 2000.
+O Espaço Agrícola Complementar é constituído por áreas cujas características do solo, não sendo as mais favoráveis para a prática agrícola, apresentam predominantemente o uso agrícola, em sistemas de complementaridade com outras funções silvo-pastoris, agro-florestais e de enquadramento, e ou áreas que se encontram simultaneamente submetidas ao regime da [nome] 2000.
 
 ###### Artigo 24.º — Usos
 
 1 - O Espaço Agrícola Complementar é preferencialmente destinado a actividades agrícolas, agro-florestais, e pastoris, admitindo-se excepcionalmente outros usos, designadamente: habitacionais, de comércio e serviços, industriais, turísticos, de equipamentos e infraestruturas, e pecuários.
 
-2 - Qualquer solicitação para esta categoria de espaço deverá observar a legislação em vigor para os regimes da REN e da Rede Natura 2000.
+2 - Qualquer solicitação para esta categoria de espaço deverá observar a legislação em vigor para os regimes da [nome] 2000.
 
 ###### Artigo 25.º — Regime de Edificabilidade
 
@@ -778,7 +780,7 @@ O Espaço Florestal de Produção é constituído por áreas do espaço floresta
 
 ###### Artigo 29.º — Usos
 
-O uso preferencial é o uso florestal, admitindo funções de enquadramento a outros usos, como silvo-pastorícia, agricultura de montanha, caça, pesca, recreio e estética da paisagem, no quadro da regulamentação da REN, RAN e Regime Florestal Parcial, quando aplicáveis, sem prejuízo do disposto no PROFAM e PMDFCI. São ainda admitidos usos habitacionais, de comércio e serviços, industriais, turísticos, de equipamentos e infraestruturas, e pecuários.
+O uso preferencial é o uso florestal, admitindo funções de enquadramento a outros usos, como silvo-pastorícia, agricultura de montanha, caça, pesca, recreio e estética da paisagem, no quadro da regulamentação da REN, [nome], quando aplicáveis, sem prejuízo do disposto no PROFAM e PMDFCI. São ainda admitidos usos habitacionais, de comércio e serviços, industriais, turísticos, de equipamentos e infraestruturas, e pecuários.
 
 ###### Artigo 30.º — Regime de Edificabilidade
 
@@ -826,7 +828,7 @@ i) Índice máximo de implantação de 0,10.
 
 ###### Artigo 31.º — Vias e Infraestruturas
 
-São aplicáveis, com as devidas adaptações, as disposições do artigo 26.º e dos regimes da RAN, REN e do Regime Florestal Parcial.
+São aplicáveis, com as devidas adaptações, as disposições do artigo 26.º e dos regimes da RAN, [nome].
 
 ##### SUBSECÇÃO IV.4.2 — Espaço Florestal de Protecção e Conservação
 
@@ -836,7 +838,7 @@ O Espaço Florestal de Protecção e Conservação é constituído por áreas cu
 
 ###### Artigo 33.º — Usos
 
-O uso preferencial é o florestal, submetido às funções de protecção e conservação dos ecossistemas e a permanência e intensificação dos processos biológicos indispensáveis ao enquadramento equilibrado das actividades económicas. Admite-se funções de enquadramento a outros usos, como silvo-pastorícia, agricultura de montanha, caça, pesca, recreio e estética da paisagem, no quadro da regulamentação da REN, RAN e Regime Florestal Parcial, quando aplicáveis, sem prejuízo do disposto no PROFAM e PMDFCI.
+O uso preferencial é o florestal, submetido às funções de protecção e conservação dos ecossistemas e a permanência e intensificação dos processos biológicos indispensáveis ao enquadramento equilibrado das actividades económicas. Admite-se funções de enquadramento a outros usos, como silvo-pastorícia, agricultura de montanha, caça, pesca, recreio e estética da paisagem, no quadro da regulamentação da REN, [nome], quando aplicáveis, sem prejuízo do disposto no PROFAM e PMDFCI.
 
 ###### Artigo 34.º — Regime de Edificabilidade
 
@@ -868,7 +870,7 @@ O uso preferencial é o florestal, submetido às funções de protecção e cons
 
 ###### Artigo 37.º — Espaço Natural
 
-1 - O Espaço Natural é constituído por uma área de estrutura linear dominada pelo Rio Minho, com uma reentrância na Ribeira da Veiga de Mira, em que se privilegia a protecção, conservação, gestão racional, e capacidade de renovação dos recursos naturais e a salvaguarda dos valores naturais paisagísticos.
+1 - O Espaço Natural é constituído por uma área de estrutura linear dominada pelo Rio Minho, com uma reentrância na Ribeira da [nome], em que se privilegia a protecção, conservação, gestão racional, e capacidade de renovação dos recursos naturais e a salvaguarda dos valores naturais paisagísticos.
 
 2 - Tem como objectivo principal a protecção dos espaços naturais e de paisagem, a preservação e ou requalificação das respectivas características ecológicas, assim como dos seus valores de fauna e flora, contra as formas de degradação dos recursos naturais que ponham em causa a manutenção do equilíbrio ecológico, sendo prioritária a implementação das medidas necessárias para manter ou restabelecer os habitats naturais e as populações de espécies da flora e fauna selvagens num estado favorável.
 
@@ -876,17 +878,17 @@ O uso preferencial é o florestal, submetido às funções de protecção e cons
 
 1 - As Unidades de Conservação são constituídas por habitats que pelas suas características foram agrupados de forma a preconizar uma gestão integrada e eficaz do território:
 
-a) Unidade de Conservação Rios constituída pelos mosaicos de habitats Rios Colinos, Grandes Rios e Margens rochosas.
+a) Unidade de Conservação Rios constituída pelos mosaicos de habitats [nome], Grandes Rios e Margens rochosas.
 
-b) Unidade de Conservação Matos e Vegetação Pioneira constituída pelos mosaicos de habitats Matos Colinos Xisto e Matos colinos Granito;
+b) Unidade de Conservação [nome] constituída pelos mosaicos de habitats [nome] colinos Granito;
 
-c) Unidade de Conservação de Habitat Florestas e Matagais Naturais constituída pelos mosaicos de habitats Mosaico Serial Colino, Bosques Mistos, Bosques Louriçal, Bosques Palustres, Bosques palustres Lagoas e Bosques de Carvalhos.
+c) Unidade de Conservação de Habitat Florestas e Matagais Naturais constituída pelos mosaicos de habitats Mosaico [nome], Bosques Mistos, Bosques Louriçal, Bosques Palustres, Bosques palustres Lagoas e Bosques de Carvalhos.
 
 2 - Com o objectivo de manter e ou promover a conservação dos valores naturais de interesse comunitário, são ainda de promover, nas áreas integradas na Rede Natura 2000, as seguintes acções, actividades e usos do solo:
 
 a) Na Unidade de Conservação Rios, manter e recuperar habitats contíguos;
 
-b) Nas Unidades de Conservação Florestas e Matagais Naturais e Matos e Vegetação Pioneira, condicionar o pastoreio;
+b) Nas Unidades de Conservação Florestas e Matagais Naturais e [nome], condicionar o pastoreio;
 
 c) No Mosaico de habitats Bosques Mistos, condicionar a expansão do uso agrícola.
 
@@ -1256,7 +1258,7 @@ e) No caso de construções em banda ou de edifícios geminados, o comprimento t
 
 ###### Artigo 61.º — Caracterização e Identificação
 
-Caracterizam-se por serem as áreas verdes integradas no tecido urbano da sede do Concelho que, sem prejuízo do regime jurídico da REN, da RAN e da Rede Natura 2000, deverão ser objecto de qualificação, arranjos paisagísticos, com o objectivo de se criarem condições atractivas para usos e funções relacionados com a cultura, desporto e lazer, consentâneas com a salvaguarda e conservação do património natural.
+Caracterizam-se por serem as áreas verdes integradas no tecido urbano da sede do Concelho que, sem prejuízo do regime jurídico da REN, da [nome] 2000, deverão ser objecto de qualificação, arranjos paisagísticos, com o objectivo de se criarem condições atractivas para usos e funções relacionados com a cultura, desporto e lazer, consentâneas com a salvaguarda e conservação do património natural.
 
 ###### Artigo 62.º — Regime
 
@@ -1454,7 +1456,7 @@ Este Regulamento entra em vigor à data da sua publicação no Diário da Repúb
 
 ###### Artigo 77.º — Plano em Vigor
 
-Encontra-se em vigor o Plano de Pormenor da Zona Industrial e de Armazenagem de Gandra que se rege pela normativa específica publicada no Diário da República.
+Encontra-se em vigor o Plano de Pormenor da Zona Industrial e de Armazenagem [nome] que se rege pela normativa específica publicada no Diário da República.
 
 ###### Artigo 78.º — Norma Revogatória
 

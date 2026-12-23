@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 942/2003 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 26 de Junho de 2003:
 
-Francisco Manuel Lourenço Marques, Luís Manuel Lopes Rito Martins, Maria da Conceição Novais Pinto Neves, Maria Luísa Fino Ramalho, Maria Teresa Marques da Costa Gonçalves Pereira, Rui Arménio Conceição Morais Paulo e Zeferino Rústico Silvestre, técnicos de diagnóstico e terapêutica, área de radiologia - autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Julho de 2003.
+[nome], [nome], [nome], [nome], [nome], [nome], técnicos de diagnóstico e terapêutica, área de radiologia - autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Julho de 2003.
 
 4 de Julho de 2003. - A Administradora-Delegada, Maria do Rosário Sabino.

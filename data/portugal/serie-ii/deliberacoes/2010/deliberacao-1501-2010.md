@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 # Deliberação n.º 1501/2010
 
-Na sequência do Despacho de S. Exa. o Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, de 16.06.2010, que determinou a renovação da comissão de serviço da Dr.ª Maria Rosa Tobias Sá, como Presidente, continuando a Doutora Maria de Fátima de Sousa Calouro e o Doutor Nuno Figueira Boavida Canada, como Vogais, do Conselho Directivo do INRB, I. P.;
+Na sequência do Despacho de S. Exa. o Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, de 16.06.2010, que determinou a renovação da comissão de serviço da Dr.ª [nome], como Presidente, continuando a Doutora [nome] e o Doutor [nome], como Vogais, do Conselho Directivo do INRB, I. P.;
 
 Nos termos do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro;
 
@@ -128,7 +130,7 @@ Tendo presente o Despacho de S. Ex.ª o Ministro da Agricultura, do Desenvolvime
 
 E de acordo com o n.º 4 do artigo 5.º do [Decreto-Lei n.º 356/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/356-2007-628851), de 29 de Outubro, o Conselho Directivo do INRB, I. P., reunido no dia 10 de Agosto de 2010 deliberou:
 
-1 - Delegar na Presidente do Conselho Directivo do INRB, I. P., Maria Rosa Tobias Sá, as competências necessárias para dirigir a respectiva actividade e para a prática dos seguintes actos:
+1 - Delegar na Presidente do Conselho Directivo do INRB, I. P., [nome], as competências necessárias para dirigir a respectiva actividade e para a prática dos seguintes actos:
 
 1.1 - Elaborar e submeter à aprovação do membro do Governo da Tutela, os planos anuais e plurianuais de actividades, bem como os respectivos relatórios de execução e o balanço social, nos termos da lei aplicável;
 
@@ -154,7 +156,7 @@ E de acordo com o n.º 4 do artigo 5.º do [Decreto-Lei n.º 356/2007](https://d
 
 1.12 - Exercer os demais poderes e praticar os demais actos de gestão, que não estejam atribuídos a outro órgão, decorrentes da aplicação da lei e dos Estatutos do INRB, I. P., e necessários ao bom funcionamento dos serviços.
 
-2 - Delegar nos Vogais do Conselho Directivo do INRB, I. P., Maria de Fátima de Sousa Calouro, Directora do INIA, e Nuno Figueira Boavida Canada, Director do LNIV, as competências necessárias para a prática dos seguintes actos, no âmbito dos respectivos Departamentos:
+2 - Delegar nos Vogais do Conselho Directivo do INRB, I. P., [nome], Directora do INIA, e [nome], Director do LNIV, as competências necessárias para a prática dos seguintes actos, no âmbito dos respectivos Departamentos:
 
 2.1 - Acompanhar e avaliar sistematicamente a actividade desenvolvida no Departamento, responsabilizando os diferentes serviços pela utilização dos meios disponíveis e pela obtenção dos resultados, e propor e definição e implementação de medidas e programas de desenvolvimento do serviço, avaliando-o e corrigindo-o, em função dos indicadores de gestão recolhidos;
 

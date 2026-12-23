@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 14/2010
 
-Por ter saído com inexactidão a deliberação n.º 2475/2009, publicada na 2.ª série do Diário da República, n.º 190, de 30 de Setembro de 2009, rectifica-se que onde se lê «Sandra Vaz de Fátima Nobre» deve ler-se «Sandra de Fátima Nobre Vaz».
+Por ter saído com inexactidão a deliberação n.º 2475/2009, publicada na 2.ª série do Diário da República, n.º 190, de 30 de Setembro de 2009, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 29 de Outubro de 2009. - O Vogal do Conselho Directivo, Joaquim Grave Ramalho.
 

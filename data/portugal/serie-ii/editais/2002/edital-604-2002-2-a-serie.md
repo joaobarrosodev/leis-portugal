@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 604/2002 (2.ª série)
 
-Edital n.º 604/2002 (2.ª série). - 1 - Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que, autorizado por seu despacho de 19 de Fevereiro de 2002, se encontra aberto, pelo prazo de 30 dias seguidos a contar da data da publicação deste edital no Diário da República, concurso documental para admissão de um assistente do 1.º triénio, para o Departamento de Ciências Sociais, área científica de Gestão, para integrar o corpo docente da Escola Superior de Tecnologia e Gestão de Mirandela (ESTIG-Mirandela), deste Instituto Politécnico.
+Edital n.º 604/2002 (2.ª série). - 1 - [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que, autorizado por seu despacho de 19 de Fevereiro de 2002, se encontra aberto, pelo prazo de 30 dias seguidos a contar da data da publicação deste edital no Diário da República, concurso documental para admissão de um assistente do 1.º triénio, para o Departamento de Ciências Sociais, área científica de Gestão, para integrar o corpo docente da Escola Superior de Tecnologia e Gestão de Mirandela (ESTIG-Mirandela), deste Instituto Politécnico.
 
 2 - Ao referido concurso são admitidos candidatos com licenciatura adequada e informação final de Bom ou com informação inferior, desde que disponham de currículo científico ou profissional relevante.
 
@@ -148,12 +150,12 @@ h) Certidão do registo criminal.
 
 9 - O júri terá a seguinte constituição:
 
-Presidente - João Batista da Costa Carvalho, professor associado da Universidade do Minho.
+Presidente - [nome], professor associado da Universidade do Minho.
 
 Vogais:
 
-Adriano Martins dos Santos, professor-adjunto da ESTIG-Mirandela, do Instituto Politécnico de Bragança.
+[nome], professor-adjunto da ESTIG-Mirandela, do Instituto Politécnico de Bragança.
 
-Maria da Graça Bento F. Madureira, professora-adjunta da ESTIG-Mirandela, do Instituto Politécnico de Bragança.
+[nome], professora-adjunta da ESTIG-Mirandela, do Instituto Politécnico de Bragança.
 
 28 de Fevereiro de 2002. - O Presidente, Dionísio Afonso Gonçalves.

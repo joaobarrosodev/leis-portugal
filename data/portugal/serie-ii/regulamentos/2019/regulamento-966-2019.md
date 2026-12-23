@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -425,7 +427,7 @@ Todos os dados constantes dos processos individuais dos candidatos e beneficiár
 
 O presente Regulamento entra em vigor no 1.º dia útil seguinte ao da sua publicação no Diário da República.
 
-## ANEXO A — Valor Máximo de Renda por Tipologia
+## ANEXO A — Valor [nome] por Tipologia
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2019/12/243000000/0035300363.pdf)
 

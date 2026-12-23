@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 694/2005 (2.ª série)
 
-Portaria n.º 694/2005 (2.ª série). - Manda o Governo da República Portuguesa, pelo Ministro de Estado e dos Negócios Estrangeiros e pelo Ministro da Defesa Nacional, por proposta do almirante-chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, com a nova redacção que lhe foi dada pelas Portarias n.º 1108/2000, de 27 de Novembro, e 743/2004, de 30 de Junho, exonerar o primeiro-sargento R (335386) António Rui Velez Osório de Valdoleiros, do cargo de amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixada de Portugal em Pretória, República da África do Sul, cargo para o qual foi nomeado pela portaria n.º 1888/2001 (2.ª série), de 6 de Novembro, dos Ministros dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 271, de 22 de Novembro de 2001.
+Portaria n.º 694/2005 (2.ª série). - Manda o Governo da República Portuguesa, pelo Ministro de Estado e dos Negócios Estrangeiros e pelo Ministro da Defesa Nacional, por proposta do almirante-chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, com a nova redacção que lhe foi dada pelas Portarias n.º 1108/2000, de 27 de Novembro, e 743/2004, de 30 de Junho, exonerar o primeiro-sargento R ([número]) [nome], do cargo de amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixada de Portugal em Pretória, República da África do Sul, cargo para o qual foi nomeado pela portaria n.º 1888/2001 (2.ª série), de 6 de Novembro, dos Ministros dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 271, de 22 de Novembro de 2001.
 
 A presente portaria produz efeitos desde 1 de Março de 2005. (Isenta de visto do Tribunal de Contas.)
 

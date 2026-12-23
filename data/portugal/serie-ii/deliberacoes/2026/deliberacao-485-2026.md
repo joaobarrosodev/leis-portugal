@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1087366208:por
 title: Deliberação n.º 485/2026
 short_title: null
-summary: Delegação de competências do conselho de gestão no vice-reitor Prof. Doutor Pedro Alves Costa.
+summary: Delegação de competências do conselho de gestão no vice-reitor Prof. [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Deliberação do Conselho de Gestão
 
-Delegação de Competências do Conselho de Gestão no Vice-Reitor, Professor Doutor Pedro Alves Costa
+Delegação de Competências do Conselho de Gestão no Vice-Reitor, Professor Doutor [nome]
 
 Ao abrigo do disposto no n.º 3 do artigo 95.º do Regime Jurídico das Instituições de Ensino Superior, aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, e no n.º 3 do artigo 40.º dos Estatutos do Estabelecimento de Ensino da Universidade do Porto, homologados pelo [Despacho Normativo n.º 10/2025](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/10-2025-933551306), de 29 de agosto, conjugados com o disposto no n.º 1 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro (CCP), na redação atualmente em vigor, na alínea b) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, e nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e com vista a uma gestão mais eficiente, em reunião de 26 de março de 2025, deliberou o Conselho de Gestão da U.Porto delegar no Vice - Reitor, Professor Doutor Pedro Alves Costa, a competência para:
 

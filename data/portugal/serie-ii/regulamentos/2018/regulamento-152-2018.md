@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ validation:
 
 # Regulamento n.º 152/2018
 
-Por força do artigo 101.º do Código do Procedimento Administrativo e do artigo 110.º, n.º 3, da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, e obtido o parecer favorável do Colégio de Diretores, o Projeto de regulamento relativo às carreiras, ao recrutamento e aos contratos de trabalho dos docentes em regime de contrato de trabalho da Universidade Nova de Lisboa é submetido a consulta pública, para recolha de sugestões, procedendo-se, para o efeito, à publicação de aviso na 2.ª série do Diário da República e à difusão na página institucional da Universidade Nova de Lisboa, na internet. Os interessados devem dirigir as sugestões, por escrito, para o Gabinete da Administradora, utilizando o endereço eletrónico [administracao.secretariado@unl.pt], no prazo de 30 dias, a contar da data da publicação do aviso no Diário da República.
+Por força do artigo 101.º do Código do Procedimento Administrativo e do artigo 110.º, n.º 3, da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, e obtido o parecer favorável do Colégio de Diretores, o Projeto de regulamento relativo às carreiras, ao recrutamento e aos contratos de trabalho dos docentes em regime de contrato de trabalho da Universidade Nova de Lisboa é submetido a consulta pública, para recolha de sugestões, procedendo-se, para o efeito, à publicação de aviso na 2.ª série do Diário da República e à difusão na página institucional da Universidade Nova de Lisboa, na internet. Os interessados devem dirigir as sugestões, por escrito, para o Gabinete da Administradora, utilizando o endereço eletrónico [[número]], no prazo de 30 dias, a contar da data da publicação do aviso no Diário da República.
 
 Ao abrigo do n.º 3 do artigo 134.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, que aprova o regime jurídico das instituições de ensino superior, bem como dos n.os 4 e 5 do artigo 4.º do [Decreto-Lei n.º 20/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2017-106499600), de 21 de fevereiro, e no exercício da competência prevista na alínea b) do n.º 1 do artigo 21.º dos Estatutos da Universidade Nova de Lisboa, publicados em anexo ao [Despacho Normativo n.º 2/2017](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-2017-107006489), de 11 de maio, aprovo o seguinte Projeto de regulamento, bem como os respetivos anexos que dele fazem parte integrante.
 

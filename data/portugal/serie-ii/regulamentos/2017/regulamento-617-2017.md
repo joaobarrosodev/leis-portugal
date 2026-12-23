@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,9 +103,9 @@ validation:
 
 Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior
 
-Nos termos do Artigo 8.º n.º 14 dos Estatutos da Escola Superior de Educação João de Deus aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior, datado de 27 de julho de 2009, ouvido o Conselho Técnico-Científico no dia 4 de novembro de 2016 - ata n.º 137 - e ainda nos termos e para os efeitos do disposto no artigo 25.º n.º 3 da [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512) de 19 de junho, vem o Diretor da Escola Superior de Educação João de Deus, promover a publicação, na 2.ª série do Diário da República, do Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior.
+Nos termos do Artigo 8.º n.º 14 dos Estatutos da Escola Superior de Educação [nome] aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior, datado de 27 de julho de 2009, ouvido o Conselho Técnico-Científico no dia 4 de novembro de 2016 - ata n.º 137 - e ainda nos termos e para os efeitos do disposto no artigo 25.º n.º 3 da [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512) de 19 de junho, vem o Diretor da Escola Superior de Educação [nome], promover a publicação, na 2.ª série do Diário da República, do Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior.
 
-22 de novembro de 2017. - O Diretor da Escola Superior de Educação João de Deus, António de Deus Ramos Ponces de Carvalho.
+22 de novembro de 2017. - O Diretor da Escola Superior de Educação [nome], António de Deus Ramos Ponces de Carvalho.
 
 ###### Artigo 1.º — Objeto
 
@@ -111,11 +113,11 @@ O presente Regulamento disciplina os regimes de reingresso e de mudança de par 
 
 ###### Artigo 2.º — Âmbito
 
-O disposto no presente Regulamento aplica-se aos ciclos de estudos conducentes ao diploma de técnico superior profissional, ao grau de licenciado, e ao grau de mestre através de um ciclo de estudos integrado de mestrado, adiante todos genericamente designados por cursos, em funcionamento na Escola Superior de Educação João de Deus (ESEJD).
+O disposto no presente Regulamento aplica-se aos ciclos de estudos conducentes ao diploma de técnico superior profissional, ao grau de licenciado, e ao grau de mestre através de um ciclo de estudos integrado de mestrado, adiante todos genericamente designados por cursos, em funcionamento na Escola Superior de Educação [nome] (ESEJD).
 
 ###### Artigo 3.º — Conceito de reingresso
 
-Reingresso é o ato pelo qual um estudante, após interrupção dos seus estudos, na Escola Superior de Educação João de Deus, se matricula nesta instituição e se inscreve no mesmo curso ou em curso que lhe tenha sucedido.
+Reingresso é o ato pelo qual um estudante, após interrupção dos seus estudos, na Escola Superior de Educação [nome], se matricula nesta instituição e se inscreve no mesmo curso ou em curso que lhe tenha sucedido.
 
 ###### Artigo 4.º — Requerimento de reingresso
 

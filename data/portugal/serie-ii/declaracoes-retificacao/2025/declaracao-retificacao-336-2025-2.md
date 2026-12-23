@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Ordem Militar de Cristo
 
 Grã-Cruz
 
-Juíza conselheira Lucília Maria das Neves Franco Morgadinho Gago.»
+Juíza conselheira [nome].»
 
 deve ler-se:
 
@@ -107,7 +109,7 @@ Ordem Militar de Cristo
 
 Grã-Cruz
 
-Procuradora-Geral Adjunta Lucília Maria das Neves Franco Morgadinho Gago.»
+[nome].»
 
 13 de março de 2025. - A Secretária-Geral das Ordens, Ana Cristina Baptista.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:905831217:por
 title: Declaração n.º 11/2025/2
 short_title: null
-summary: Renovação da nomeação da Dr.ª Maria de Ascensão Ribeiro Pires Arriaga como juíza de paz.
+summary: Renovação da nomeação da Dr.ª [nome] como juíza de paz.
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 11/2025/2
 
-Nos termos do n.º 3 do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, na redação resultante da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31 de julho, o Conselho dos Julgados de Paz deliberou renovar a nomeação da Dr.ª Maria de Ascensão Ribeiro Pires Arriaga como juíza de paz, mantendo-se em funções de inspeção, avaliação e apoio ao Conselho dos Julgados de Paz até oportuna análise da situação.
+Nos termos do n.º 3 do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, na redação resultante da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31 de julho, o Conselho dos Julgados de Paz deliberou renovar a nomeação da Dr.ª [nome] como juíza de paz, mantendo-se em funções de inspeção, avaliação e apoio ao Conselho dos Julgados de Paz até oportuna análise da situação.
 
 Sem necessidade de nova posse.
 

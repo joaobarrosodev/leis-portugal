@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 A Ensigaia - Educação e Formação, Sociedade Unipessoal, Lda., entidade instituidora do ISLA - Instituto Politécnico de Gestão e Tecnologia, procede, nos termos do n.º 3 do artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na redação dada pelo [Decreto-Lei n.º 62/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2018-115924012), de 6 de agosto, à publicação do Regulamento do Estudante Internacional.
 
-2 de outubro de 2019. - A Gerência, Manuel de Almeida Damásio.
+2 de outubro de 2019. - A Gerência, [nome].
 
 ISLA - Instituto Politécnico de Gestão e Tecnologia
 

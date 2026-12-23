@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 4/2016
 
-José Agostinho Ribau Esteves, Presidente da Câmara Municipal de Aveiro, faz público, que por seu despacho de 1 de setembro de 2015, e de acordo com o disposto no n.º 1 do artigo 34.º e no n.º 2 do artigo 36.º, ambos do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e nos artigos 44.º e seguintes do Código do Procedimento Administrativo, delegou e subdelegou competências nos Senhores Vereadores Engª. Carla Raquel Castro da Rocha Madureira, Jorge Manuel Mengo Ratola, Dr. Luís Miguel Capão Filipe e Dr.ª Maria do Rosário Lopes Carvalho. Mais faz público que o referido Despacho de Delegação e Subdelegação de Competências se encontra disponível para consulta no Gabinete de Atendimento Integrado da Câmara Municipal de Aveiro, sito no Cais da Fonte Nova, em Aveiro, e no sítio eletrónico do Município de Aveiro em www.cm-aveiro.pt.
+José Agostinho Ribau Esteves, Presidente da Câmara Municipal de Aveiro, faz público, que por seu despacho de 1 de setembro de 2015, e de acordo com o disposto no n.º 1 do artigo 34.º e no n.º 2 do artigo 36.º, ambos do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e nos artigos 44.º e seguintes do Código do Procedimento Administrativo, delegou e subdelegou competências nos Senhores Vereadores Engª. [nome], [nome], Dr. [nome].ª [nome]. Mais faz público que o referido Despacho de Delegação e Subdelegação de Competências se encontra disponível para consulta no Gabinete de Atendimento Integrado da Câmara Municipal de Aveiro, sito no Cais da Fonte Nova, em Aveiro, e no sítio eletrónico do Município de Aveiro em www.cm-aveiro.pt.
 
 14 de dezembro de 2015. - O Presidente da Câmara Municipal de Aveiro, José Agostinho Ribau Esteves, eng.º
 

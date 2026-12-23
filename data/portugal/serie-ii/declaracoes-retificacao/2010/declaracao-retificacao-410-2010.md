@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2046021:por
 title: Declaração de Rectificação n.º 410/2010
 short_title: null
-summary: Rectifica o aviso n.º 1821/2010, referente à cessação da nomeação em regime de substituição do licenciado Rogério
-  Manuel Aroso Peixoto Rodrigues
+summary: Rectifica o aviso n.º 1821/2010, referente à cessação da nomeação em regime de substituição do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 410/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 18, de 27 de Janeiro de 2010, a p. 3911, o aviso n.º 1821/2010, referente à cessação da nomeação em regime de substituição do licenciado Rogério Manuel Aroso Peixoto Rodrigues no cargo de direcção intermédia do 1.º grau, director de Serviços de Arquitectura, Segurança e Qualidade, rectifica-se que onde se lê «com efeitos a 31.12.2009» deve ler-se «com efeitos a 1.1.2010».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 18, de 27 de Janeiro de 2010, a p. 3911, o aviso n.º 1821/2010, referente à cessação da nomeação em regime de substituição do licenciado [nome] no cargo de direcção intermédia do 1.º grau, director de Serviços de Arquitectura, Segurança e Qualidade, rectifica-se que onde se lê «com efeitos a 31.12.2009» deve ler-se «com efeitos a 1.1.2010».
 
 18 de Fevereiro de 2010. - A Subdirectora-Geral, Maria Júlia Fonseca Cardoso Neves Murta Ladeira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 886/2000 - AP
 
-Deliberação n.º 886/2000 - AP. - Por deliberação de 27 de Março de 2000 do conselho de administração da Maternidade de Júlio Dinis, e despacho de 8 de Março de 2000 da directora de Serviço de Saúde da Sub-Região de Saúde do Porto:
+Deliberação n.º 886/2000 - AP. - Por deliberação de 27 de Março de 2000 do conselho de administração da Maternidade de [nome], e despacho de 8 de Março de 2000 da directora de Serviço de Saúde da Sub-Região de Saúde do Porto:
 
-Margarida Ferreira Matos Barbosa, enfermeira, nível 1 - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 11 de Maio de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Castelo da Maia, em regime de 18 horas semanais, escalão 1, da carreira de enfermagem.
+[nome], enfermeira, nível 1 - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 11 de Maio de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Castelo da Maia, em regime de 18 horas semanais, escalão 1, da carreira de enfermagem.
 
 15 de Maio de 2000. - A Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

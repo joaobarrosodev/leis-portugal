@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -171,7 +173,7 @@ e) Em situações de manifesto interesse público ou da Instituição, exista pr
 | Perfil genético para efeito de paternidade de golfinhos (por amostra) | PCR/STR | 75,00 |
 | Perfil genético para efeito de paternidade de animais exóticos | PCR/STR | 75,00 |
 
-Legenda. - ISSR - Inter Simple Sequence Repeat; PCR - Amplificação de ácidos nucleicos por reação em cadeia de polimerase; STR - Short tandem repeat.
+Legenda. - ISSR - Inter [nome]; PCR - Amplificação de ácidos nucleicos por reação em cadeia de polimerase; STR - Short tandem repeat.
 
 2 - Unidade Estratégica de Investigação e Serviços de Produção e Saúde Animal
 
@@ -208,7 +210,7 @@ Legenda. - ISSR - Inter Simple Sequence Repeat; PCR - Amplificação de ácidos 
 
 Nota. - Aos valores indicados para a necrópsia acresce o custo de remoção e incineração dos cadáveres.
 
-2.1.2 - Encefalopatias Espongiformes Transmissíveis
+2.1.2 - [nome]
 
 | Designação | Técnica | Preço (euros) |
 | --- | --- | --- |
@@ -217,9 +219,9 @@ Nota. - Aos valores indicados para a necrópsia acresce o custo de remoção e i
 | Encefalopatias espongiformes transmissíveis (EET) | Histopatologia | 35,00 |
 | Encefalopatias espongiformes transmissíveis (EET) - pesquisa de PrPres | Imunohistoquímica | 40,00 |
 | Encefalopatias espongiformes transmissíveis (EET) - Pesquisa de PrPres | Western Immunoblotting | 55,00 |
-| Encefalopatias espongiformes transmissíveis (EET) - Pesquisa de PrPres BSE e Prpres scrapie. | Western Immunoblotting discriminatório | 150,00 |
+| Encefalopatias espongiformes transmissíveis (EET) - Pesquisa de [nome] scrapie. | Western Immunoblotting discriminatório | 150,00 |
 | Pesquisa de antigénio GFAP em músculo (EET) | ELISA | 25,00 |
-| Encefalopatia espongiforme bovina (BSE) - Pesquisa de PrPres BSE Clássica, BSE-H e BSE-L | Western Immunoblotting discriminatório | 60,00 |
+| Encefalopatia espongiforme bovina (BSE) - Pesquisa de [nome], BSE-H e BSE-L | Western Immunoblotting discriminatório | 60,00 |
 
 2.1.3 - Exame Histopatológico
 
@@ -279,16 +281,16 @@ Nota. - Aos valores indicados para a necrópsia acresce o custo de remoção e i
 
 | Método | Técnica | Preço (euros) |
 | --- | --- | --- |
-| Babesia gibsoni (Babesiose canina) - exame microscópico | Coloração Giemsa | 12,00 |
+| Babesia gibsoni (Babesiose canina) - exame microscópico | [nome] | 12,00 |
 | Babesia gibsoni (Babesiose canina) - pesquisa de anticorpos | IFI | 25,00 |
 | Dirofilaria immitis (Dirofilariose) - pesquisa de microfilárias | Teste de filtração | 20,00 |
 | Dirofilaria immitis (Dirofilariose) - pesquisa de antigénio | ELISA | 35,00 |
 | Ehrlichia canis (Ehrliquiose canina) - pesquisa de anticorpos | IFI | 25,00 |
-| Leishmania infantum (Leishmaniose) - exame microscópico | Coloração Giemsa | 12,00 |
+| Leishmania infantum (Leishmaniose) - exame microscópico | [nome] | 12,00 |
 | Leishmania infantum (Leishmaniose) - pesquisa de anticorpos | IFI | 25,00 |
 | Leishmania infantum (Leishmaniose) - pesquisa de anticorpos | ELISA | 25,00 |
 | Leishmania infantum (Leishmaniose) - pesquisa de DNA | PCR | 35,00 |
-| Trypanosoma evansi (Surra) - exame microscópico | Coloração Giemsa | 12,00 |
+| Trypanosoma evansi (Surra) - exame microscópico | [nome] | 12,00 |
 
 2.2.2 - Equinos
 
@@ -333,7 +335,7 @@ Nota. - Aos valores indicados para a necrópsia acresce o custo de remoção e i
 
 | Método | Técnica | Preço (euros) |
 | --- | --- | --- |
-| Larvas Anisakidae - identificação espécie | PCR-RFLP | 35,00 |
+| [nome] - identificação espécie | PCR-RFLP | 35,00 |
 
 2.2.6 - Várias espécies
 
@@ -343,10 +345,10 @@ Nota. - Aos valores indicados para a necrópsia acresce o custo de remoção e i
 | Identificação morfológica de parasitas | Exame microscópico | 15,00 |
 | Ovos/Oocistos nas fezes - análise coprológica qualitativa (identificação) | Técnica de flutuação | 15,00 |
 | Ovos/Oocistos nas fezes - análise coprológica quantitativa (contagem) | Mc Master | 20,00 |
-| Hemoparasitas - exame microscópico | Coloração Giemsa | 12,00 |
+| Hemoparasitas - exame microscópico | [nome] | 12,00 |
 | Ácaros da sarna - exame microscópico | Exame microscópico | 15,00 |
 | Cryptosporidium spp. (Criptosporidiose) e Giardia spp. (Giardiose) - pesquisa de oocistos e quistos nas fezes | Imunofluorescência Direta | 35,00 |
-| Cryptosporidium spp. (Criptosporidiose) - pesquisa de oocistos nas fezes | Coloração Ziehl-Neelson | 15,00 |
+| Cryptosporidium spp. (Criptosporidiose) - pesquisa de oocistos nas fezes | [nome] | 15,00 |
 | Giardia spp. (Giardiose) - pesquisa de quistos nas fezes | Análise coprológica | 12,00 |
 | Fasciola hepatica (Fasciolose) - pesquisa de ovos nas fezes | Sedimentação | 12,00 |
 | Quisto hidático - exames macro e microscópico | Exame macro e microscópico | 12,00 |
@@ -372,7 +374,7 @@ Nota. - Aos valores indicados para a necrópsia acresce o custo de remoção e i
 | Brucella spp. - isolamento | Cultural | 40,00 |
 | Brucella spp. - identificação e tipificação | Bioquímico/PCR | 45,00 |
 | Brucella spp. - pesquisa de anticorpos | Fixação do complemento | 6,00 |
-| Brucella spp. - pesquisa de anticorpos | Rosa de Bengala | 2,00 |
+| Brucella spp. - pesquisa de anticorpos | [nome] | 2,00 |
 | Brucella spp. (leite e soro) - pesquisa de anticorpos | ELISA indireta | 10,00 |
 | Brucella canis - pesquisa de anticorpos | RSAT | 15,00 |
 | Brucella canis - pesquisa de anticorpos | SAT | 15,00 |
@@ -399,7 +401,7 @@ Nota. - Aos valores indicados para a necrópsia acresce o custo de remoção e i
 | Mycoplasma mycoides subsp. mycoides SC - pesquisa de anticorpos | Fixação do complemento | 10,00 |
 | Salmonella spp. - pesquisa | ISO 6579 | 30,00 |
 | Salmonella spp. - serotipia (esquema Kauffmann-White) | Aglutinação rápida e lenta | 50,00 |
-| Diferenciação entre estirpes vacinais e de campo de Salmonella Enteritidis | PCR em tempo real | 20,00 |
+| Diferenciação entre estirpes vacinais e de campo de [nome] | PCR em tempo real | 20,00 |
 | Diferenciação entre estirpes vacinais e de campo | Concentração inibitória mínima | 20,00 |
 | Taylorella equigenitalis - pesquisa e identificação | Cultural | 25,00 |
 | Serotipia de Escherichia coli STEC | Aglutinação rápida e lenta | 50,00 |
@@ -425,33 +427,33 @@ Nota. - Aos valores indicados para a necrópsia acresce o custo de remoção e i
 | Método | Técnica | Preço (euros) |
 | --- | --- | --- |
 | Adenovirus - pesquisa | PCR | 35,00 |
-| Bornavírus Aviário (ABV) - pesquisa | RT-PCR | 35,00 |
+| [nome] (ABV) - pesquisa | RT-PCR | 35,00 |
 | Circovírus das aves - pesquisa de DNA | PCR | 35,00 |
 | Reovírus (ARV) - pesquisa de anticorpos | ELISA | 8,00 |
 | Reovírus (ARV) - pesquisa de RNA | RT-PCR | 35,00 |
-| Vírus da Anemia Infeciosa das Galinhas - pesquisa | PCR | 35,00 |
-| Vírus da Bronquite Infeciosa (IBV) - pesquisa de RNA | RT-PCR | 35,00 |
-| Vírus da Bronquite Infeciosa (IBV) - pesquisa de anticorpos | ELISA | 8,00 |
+| Vírus da [nome] - pesquisa | PCR | 35,00 |
+| Vírus da [nome] (IBV) - pesquisa de RNA | RT-PCR | 35,00 |
+| Vírus da [nome] (IBV) - pesquisa de anticorpos | ELISA | 8,00 |
 | Vírus da Doença de Gumboro (IBDV) - pesquisa de anticorpos | ELISA | 8,00 |
 | Vírus da Doença de Gumboro (IBDV) - pesquisa de RNA | RT-PCR | 35,00 |
-| Vírus da Doença de Marek (MDV) - pesquisa | PCR | 35,00 |
+| Vírus da Doença [nome] (MDV) - pesquisa | PCR | 35,00 |
 | Vírus da Doença de Newcastle (NDV) | Inoculação de ovos | 60,00 |
 | Vírus da Doença de Newcastle (Paramixovírus aviário-1) - pesquisa de RNA | RT-PCR | 35,00 |
 | Vírus da Doença de Newcastle (Paramixovírus aviário-1) - titulação de anticorpos | HI | 10,00 |
 | Vírus da Encefalomielite Aviária - pesquisa | RT-PCR | 35,00 |
-| Vírus da Febre Hemorrágica da Crimeia e do Congo (CCHFV) - pesquisa de RNA | RT-PCR | 35,00 |
+| Vírus da Febre [nome] (CCHFV) - pesquisa de RNA | RT-PCR | 35,00 |
 | Vírus da Gripe Aviária (AIV) - pesquisa de anticorpos | ELISA | 10,00 |
 | Vírus da Gripe Aviária (AIV) - pesquisa de RNA | RT-PCR | 35,00 |
 | Vírus da Gripe Aviária (AIV) - pesquisa de RNA (grupo 5 animais) | RT-PCR | 35,00 |
 | Vírus da Gripe Aviária (AIV) - pesquisa de anticorpos | HI | 15,00 |
-| Vírus da Necrose do Proventrículo das Galinhas | RT-PCR | 35,00 |
-| Vírus da Rinotraqueite Infecciosa dos Perús (Síndrome da cabeça inchada das galinhas) (TRT) | RT-PCR | 35,00 |
+| Vírus da [nome] | RT-PCR | 35,00 |
+| Vírus da [nome] (Síndrome da cabeça inchada das galinhas) (TRT) | RT-PCR | 35,00 |
 | Vírus do Síndrome da Queda da Postura (EDS) - pesquisa | PCR | 35,00 |
 | Vírus Leucose Aviária - pesquisa | PCR | 35,00 |
 | Vírus Varíola Aviária - pesquisa | PCR | 35,00 |
-| Vírus da Laringotraqueite Infecciosa (ILT) - pesquisa | PCR | 35,00 |
-| Vírus da Febre do Nilo Ocidental (WNV) - pesquisa de RNA | RT-PCR | 40,00 |
-| Vírus da Febre do Nilo Ocidental (WNV) - pesquisa de anticorpos IgG | ELISA | 40,00 |
+| Vírus da [nome] (ILT) - pesquisa | PCR | 35,00 |
+| Vírus da Febre do [nome] (WNV) - pesquisa de RNA | RT-PCR | 40,00 |
+| Vírus da Febre do [nome] (WNV) - pesquisa de anticorpos IgG | ELISA | 40,00 |
 
 2.5.2 - Ruminantes
 
@@ -460,29 +462,29 @@ Nota. - Aos valores indicados para a necrópsia acresce o custo de remoção e i
 | Coronavírus dos Ruminantes - pesquisa de anticorpos | ELISA | 10,00 |
 | Vírus Capripox - pesquisa de DNA | PCR | 35,00 |
 | Vírus Capripox - pesquisa de anticorpos | ELISA | 10,00 |
-| Vírus da Diarreia Viral dos Bovinos (BVDV/BDV) - pesquisa de antigénio | ELISA | 15,00 |
-| Vírus da Diarreia Viral dos Bovinos (BVDV/BDV) - pesquisa de RNA | RT-PCR | 35,00 |
-| Vírus da Diarreia Viral dos Bovinos (BVDV/BDV) - pesquisa de anticorpos | ELISA | 10,00 |
-| Vírus da Febre Catarral Maligna (SA-MCFV) - pesquisa de DNA | PCR | 35,00 |
-| Vírus da Leucose Bovina Enzoótica (BLV) - pesquisa de DNA/RNA | RT-PCR | 35,00 |
-| Vírus da Leucose Bovina Enzoótica (BLV) - pesquisa de anticorpos | ELISA | 10,00 |
+| Vírus da Diarreia [nome] dos Bovinos (BVDV/BDV) - pesquisa de antigénio | ELISA | 15,00 |
+| Vírus da Diarreia [nome] dos Bovinos (BVDV/BDV) - pesquisa de RNA | RT-PCR | 35,00 |
+| Vírus da Diarreia [nome] dos Bovinos (BVDV/BDV) - pesquisa de anticorpos | ELISA | 10,00 |
+| Vírus da Febre [nome] (SA-MCFV) - pesquisa de DNA | PCR | 35,00 |
+| Vírus da [nome] (BLV) - pesquisa de DNA/RNA | RT-PCR | 35,00 |
+| Vírus da [nome] (BLV) - pesquisa de anticorpos | ELISA | 10,00 |
 | Vírus da Língua Azul/Febre Catarral dos Ovinos (Ac-BTV/FCO) - pesquisa de anticorpos | ELISA | 10,00 |
 | Vírus da Língua Azul/Febre Catarral dos Ovinos (BTV/FCO) - pesquisa de RNA | RT-PCR | 35,00 |
 | Vírus da Língua Azul/Febre Catarral dos Ovinos (BTV/FCO) - pesquisa de RNA (grupo de 5 animais) | RT-PCR | 45,00 |
 | Vírus da Língua Azul (BTV) - tipificação | RT-PCR | 35,00 |
-| Vírus da Doença Hemorrágica Epizoótica (DHE) - pesquisa de RNA | RT-PCR | 35,00 |
-| Vírus da Doença Hemorrágica Epizoótica (DHE) - pesquisa de anticorpos | ELISA | 15,00 |
+| Vírus da Doença [nome] (DHE) - pesquisa de RNA | RT-PCR | 35,00 |
+| Vírus da Doença [nome] (DHE) - pesquisa de anticorpos | ELISA | 15,00 |
 | Vírus da Parainfluenza Bovina (PI3) - pesquisa de RNA | RT-PCR | 35,00 |
 | Vírus da Parainfluenza Bovina (PI3) - pesquisa de anticorpos | ELISA | 10,00 |
-| Vírus da Rinotraqueíte Infeciosa Bovina (IBRV) - pesquisa de anticorpos | ELISA | 10,00 |
-| Vírus da Rinotraqueíte Infeciosa Bovina (IBRV) - pesquisa de anticorpos | SN | 25,00 |
-| Vírus da Rinotraqueíte Infeciosa Bovina (IBRV) - pesquisa de anticorpos gB | ELISA | 10,00 |
-| Vírus da Rinotraqueíte Infeciosa Bovina (IBRV) - pesquisa de anticorpos gE | ELISA | 10,00 |
-| Vírus da Rinotraqueíte Infeciosa Bovina (IBRV/BoHV-1) - pesquisa de DNA | PCR | 35,00 |
-| Vírus do Adenocarcinoma Pulmonar dos Ovinos/Jaagsiekte Sheep Retrovirus - pesquisa de DNA/RNA | PCR | 35,00 |
-| Vírus do Ectima Contagioso - pesquisa de DNA | PCR | 35,00 |
-| Vírus do Tumor Enzoótico Nasal dos Caprinos (ENTV 2) - pesquisa de RNA | RT-PCR | 35,00 |
-| Vírus do Tumor Enzoótico Nasal dos Ovinos (ENTV 1) - pesquisa de RNA | RT-PCR | 35,00 |
+| Vírus da [nome] (IBRV) - pesquisa de anticorpos | ELISA | 10,00 |
+| Vírus da [nome] (IBRV) - pesquisa de anticorpos | SN | 25,00 |
+| Vírus da [nome] (IBRV) - pesquisa de anticorpos gB | ELISA | 10,00 |
+| Vírus da [nome] (IBRV) - pesquisa de anticorpos gE | ELISA | 10,00 |
+| Vírus da [nome] (IBRV/BoHV-1) - pesquisa de DNA | PCR | 35,00 |
+| Vírus do Adenocarcinoma Pulmonar dos Ovinos/[nome] - pesquisa de DNA/RNA | PCR | 35,00 |
+| Vírus do [nome] - pesquisa de DNA | PCR | 35,00 |
+| Vírus do [nome] (ENTV 2) - pesquisa de RNA | RT-PCR | 35,00 |
+| Vírus do [nome] (ENTV 1) - pesquisa de RNA | RT-PCR | 35,00 |
 | Vírus Herpes dos Bovinos (BHV) - pesquisa de DNA | PCR | 35,00 |
 | Vírus Maedi-Visna/Vírus da Artrite Encefalite Caprina (MVV/CAEV) - pesquisa de DNA/RNA | PCR | 35,00 |
 | Vírus Maedi-Visna/Vírus da Artrite Encefalite Caprina (MVV/CAEV) - pesquisa de anticorpos | ELISA | 10,00 |
@@ -495,7 +497,7 @@ Nota. - Aos valores indicados para a necrópsia acresce o custo de remoção e i
 
 | Método | Técnica | Preço (euros) |
 | --- | --- | --- |
-| Adenovírus tipo 1 dos Canídeos (Hepatite Infeciosa - CAV) -pesquisa de DNA | PCR | 35,00 |
+| Adenovírus tipo 1 dos Canídeos (Hepatite [nome] - CAV) -pesquisa de DNA | PCR | 35,00 |
 | Adenovírus tipo 2 dos Canídeos (Tosse do canil - CAV) - pesquisa de DNA | PCR | 35,00 |
 | Calicivírus dos Felídeos (FCV) - pesquisa de RNA | RT-PCR | 35,00 |
 | Coronavírus dos Canídeos (CCoV) - pesquisa de anticorpos | ELISA | 10,00 |
@@ -523,25 +525,25 @@ Nota. - Aos valores indicados para a necrópsia acresce o custo de remoção e i
 
 | Método | Técnica | Preço (euros) |
 | --- | --- | --- |
-| Vírus da Arterite Viral Equina (EAV) - pesquisa de RNA | RT-PCR | 35,00 |
-| Vírus da Arterite Viral Equina (EAV) - pesquisa de anticorpos | ELISA | 15,00 |
-| Vírus da Arterite Viral Equina (EAV) - titulação de anticorpos | SN | 25,00 |
-| Vírus da Anemia Infeciosa dos Equinos (EIAV) - pesquisa de anticorpos | ELISA | 15,00 |
-| Vírus da Anemia Infeciosa dos Equinos (EIAV) - pesquisa de RNA | RT-PCR | 15,00 |
-| Vírus da Anemia Infeciosa dos Equinos (EIAV) - pesquisa de anticorpos pelo “Teste de Coggins “ | AGID | 15,00 |
-| Vírus da Anemia Infeciosa dos Equinos (EIAV) - pesquisa de DNA | PCR | 35,00 |
-| Vírus da Febre do Nilo Ocidental (WNV) - pesquisa de RNA | RT-PCR | 42,00 |
-| Vírus da Febre do Nilo Ocidental (WNV) - pesquisa de anticorpos IgG | ELISA | 40,00 |
-| Vírus da Febre do Nilo Ocidental (WNV) - pesquisa de anticorpos IgM | ELISA | 40,00 |
-| Vírus da Gripe Equina - pesquisa de RNA | RT-PCR | 35,00 |
-| Vírus da Gripe Equina - pesquisa de anticorpos | HI | 15,00 |
-| Vírus da Gripe Equina - pesquisa de anticorpos | ELISA | 10,00 |
-| Vírus da Peste Equina (AHSV) - pesquisa de anticorpos | ELISA | 15,00 |
-| Vírus da Peste Equina (AHSV) - pesquisa de RNA | PCR | 35,00 |
+| Vírus da [nome] (EAV) - pesquisa de RNA | RT-PCR | 35,00 |
+| Vírus da [nome] (EAV) - pesquisa de anticorpos | ELISA | 15,00 |
+| Vírus da [nome] (EAV) - titulação de anticorpos | SN | 25,00 |
+| Vírus da [nome] (EIAV) - pesquisa de anticorpos | ELISA | 15,00 |
+| Vírus da [nome] (EIAV) - pesquisa de RNA | RT-PCR | 15,00 |
+| Vírus da [nome] (EIAV) - pesquisa de anticorpos pelo “Teste de Coggins “ | AGID | 15,00 |
+| Vírus da [nome] (EIAV) - pesquisa de DNA | PCR | 35,00 |
+| Vírus da Febre do [nome] (WNV) - pesquisa de RNA | RT-PCR | 42,00 |
+| Vírus da Febre do [nome] (WNV) - pesquisa de anticorpos IgG | ELISA | 40,00 |
+| Vírus da Febre do [nome] (WNV) - pesquisa de anticorpos IgM | ELISA | 40,00 |
+| Vírus da Gripe [nome] - pesquisa de RNA | RT-PCR | 35,00 |
+| Vírus da Gripe [nome] - pesquisa de anticorpos | HI | 15,00 |
+| Vírus da Gripe [nome] - pesquisa de anticorpos | ELISA | 10,00 |
+| Vírus da [nome] (AHSV) - pesquisa de anticorpos | ELISA | 15,00 |
+| Vírus da [nome] (AHSV) - pesquisa de RNA | PCR | 35,00 |
 | Vírus da Rinopneumonia dos Equinos 1 (EHV 1) - pesquisa de anticorpos | SN | 25,00 |
 | Vírus da Rinopneumonia dos Equinos 1 e 4 (EHV 1 e 4) - pesquisa de anticorpos | ELISA | 15,00 |
 | Vírus da Rinopneumonia dos Equinos 1 e 4 (EHV 1 e 4) - pesquisa de DNA | PCR | 35,00 |
-| Vírus do Exantema Coital dos Equinos (EHV3) | PCR | 35,00 |
+| Vírus do [nome] (EHV3) | PCR | 35,00 |
 | Vírus Herpes dos Equinos (EHV) - pesquisa de DNA | PCR | 35,00 |
 | Vírus das Encefalites dos Equinos - pesquisa de RNA | RT-PCR | Preço sob consulta |
 
@@ -549,24 +551,24 @@ Nota. - Aos valores indicados para a necrópsia acresce o custo de remoção e i
 
 | Método | Técnica | Preço (euros) |
 | --- | --- | --- |
-| Vírus da Doença Hemorrágica Viral dos Coelhos (RHDV) - pesquisa de RNA | RT-PCR | 35,00 |
-| Vírus da Doença Hemorrágica Viral dos Coelhos (RHDV) - pesquisa de anticorpos | ELISA | 10,00 |
-| Vírus da Doença Hemorrágica Viral dos Coelhos (RHDV2) - pesquisa de RNA | RT-PCR | 35,00 |
+| Vírus da Doença [nome] (RHDV) - pesquisa de RNA | RT-PCR | 35,00 |
+| Vírus da Doença [nome] (RHDV) - pesquisa de anticorpos | ELISA | 10,00 |
+| Vírus da Doença [nome] (RHDV2) - pesquisa de RNA | RT-PCR | 35,00 |
 | Vírus da Mixomatose - pesquisa de anticorpos | ELISA | 10,00 |
 | Vírus da Mixomatose - pesquisa de DNA | PCR | 35,00 |
-| Vírus do Síndrome da Lebre Castanha Europeia (EBHSV) - pesquisa de RNA | PCR | 35,00 |
+| Vírus do [nome] Europeia (EBHSV) - pesquisa de RNA | PCR | 35,00 |
 
 2.5.6 - Peixes e Crustáceos
 
 | Método | Técnica | Preço (euros) |
 | --- | --- | --- |
-| Vírus da Anemia Infeciosa do Salmão (ISAV) - pesquisa de RNA | RT-PCR | 40,00 |
-| Vírus da Necrose Hematopoiética Epizoótica (EHNV) - pesquisa de DNA | PCR | 40,00 |
-| Vírus da Necrose Hematopoiética Infeciosa (IHNV) - pesquisa de RNA | RT-PCR | 40,00 |
+| Vírus da [nome] (ISAV) - pesquisa de RNA | RT-PCR | 40,00 |
+| Vírus da [nome] (EHNV) - pesquisa de DNA | PCR | 40,00 |
+| Vírus da [nome] (IHNV) - pesquisa de RNA | RT-PCR | 40,00 |
 | Vírus da necrose pancreática infeciosa do Salmão (IPNV) - pesquisa de RNA | RT-PCR | 40,00 |
-| Vírus da Septicémia Hemorrágica Viral (VHSV) - pesquisa de RNA | RT-PCR | 40,00 |
-| Vírus da Virémia Primaveril da Carpa (SVCV) - pesquisa de RNA | RT-PCR | 40,00 |
-| Vírus Herpes da Carpa Koi (KHV) - pesquisa de DNA | PCR | 40,00 |
+| Vírus da [nome] (VHSV) - pesquisa de RNA | RT-PCR | 40,00 |
+| Vírus da [nome] (SVCV) - pesquisa de RNA | RT-PCR | 40,00 |
+| Vírus [nome] (KHV) - pesquisa de DNA | PCR | 40,00 |
 | Vírus da Doença da Mancha Branca (WSSV) - pesquisa de DNA | PCR | 40,00 |
 | Vírus da Doença da Cabeça Amarela (YHV) - pesquisa RNA | RT-PCR | 40,00 |
 | Vírus da Síndrome de Taura (TSV) - pesquisa RNA | RT-PCR | 40,00 |
@@ -589,7 +591,7 @@ Nota. - Aos valores indicados para a necrópsia acresce o custo de remoção e i
 | Vírus da Doença de Aujeszky (ADV) - pesquisa de DNA | PCR | 35,00 |
 | Vírus da Doença Vesiculosa dos Suínos (SVDV) - pesquisa de anticorpos | ELISA | 10,00 |
 | Vírus da Doença Vesiculosa dos Suínos (SVDV) - pesquisa de RNA | RT-PCR | 35,00 |
-| Vírus da Gastroenterite Infecciosa Transmissível (TGE) - pesquisa de RNA | RT-PCR | 35,00 |
+| Vírus da [nome] (TGE) - pesquisa de RNA | RT-PCR | 35,00 |
 | Vírus da Gripe Suína (SIV) - pesquisa de anticorpos | ELISA | 10,00 |
 | Vírus da Gripe Suína (SIV) - pesquisa de anticorpos | HI | 15,00 |
 | Vírus da Gripe Suína (H1N1) - pesquisa de RNA | RT-PCR | 35,00 |
@@ -603,7 +605,7 @@ Nota. - Aos valores indicados para a necrópsia acresce o custo de remoção e i
 
 | Método | Técnica | Preço (euros) |
 | --- | --- | --- |
-| Astrovirus (Perús) - pesquisa de RNA | RT-PCR | 35,00 |
+| Astrovirus ([nome]) - pesquisa de RNA | RT-PCR | 35,00 |
 | Identificação molecular de vírus | PCR | 35,00 |
 | Caracterização molecular de vírus (genótipos/subtipos/patotipos/serotipos) | RT-PCR/Sequenciação | Preço sob consulta |
 | Coronavírus - pesquisa de RNA | RT-PCR | 35,00 |
@@ -613,8 +615,8 @@ Nota. - Aos valores indicados para a necrópsia acresce o custo de remoção e i
 | Poliomavírus - pesquisa de RNA | RT-PCR | 35,00 |
 | Rotavírus - pesquisa de anticorpos | ELISA | 10,00 |
 | Rotavírus - pesquisa de RNA | RT-PCR | 35,00 |
-| Vírus da Doença Epizoótica Hemorrágica (VDHE - Veados) - pesquisa de RNA | RT-PCR | 35,00 |
-| Vírus da Estomatite Vesicular (VSV) - pesquisa de RNA | RT-PCR | 35,00 |
+| Vírus da Doença [nome] (VDHE - Veados) - pesquisa de RNA | RT-PCR | 35,00 |
+| Vírus da [nome] (VSV) - pesquisa de RNA | RT-PCR | 35,00 |
 | Vírus da Febre do Vale do Rift (RVFV) - pesquisa de anticorpos | ELISA | 10,00 |
 | Vírus da Febre do Vale do Rift (RVFV) - pesquisa de RNA | RT-PCR | 35,00 |
 | Vírus da Influenza A - pesquisa de RNA | RT-PCR | 35,00 |
@@ -628,7 +630,7 @@ Nota. - Aos valores indicados para a necrópsia acresce o custo de remoção e i
 | Paramixovírus em Répteis - pesquisa de RNA | RT-PCR | 35,00 |
 | Material de referência (soros e outros) |  | Preço sob consulta |
 
-Legenda. - AGID - Agar gel imunodifusão; DNA - Ácido desoxirribonucleico; ELISA - Ensaio imunoenzimático; EN -English; FAT - Teste de imunofluorescência; FAVN - Teste de seroneutralização e imunofluorescência; HI - Inibição da hemaglutinação; IFI - Imunofluorescência indireta; ISO - International Organization for Standardization; PrP - Proteína priónica celular; PrPres - Proteína priónica resistente; PCR - Amplificação de ácidos nucleicos por reação em cadeia de polimerase; qPCR - Amplificação de ácidos nucleicos por reação em cadeia de polimerase em tempo real; RFLP - Restriction fragment length polymorphism; RSAT - Rapid Slide Agglutination Test; REA - Restriction Enzyme Analysi; RNA - Ácido ribonucleico; RT-PCR - Transcrição reversa seguida de amplificação de ácidos nucleicos por reação em cadeia de polimerase; SAT - Slide Agglutination Test; SN - Seroneutralização.
+Legenda. - AGID - Agar gel imunodifusão; DNA - Ácido desoxirribonucleico; ELISA - Ensaio imunoenzimático; EN -English; FAT - Teste de imunofluorescência; FAVN - Teste de seroneutralização e imunofluorescência; HI - Inibição da hemaglutinação; IFI - Imunofluorescência indireta; ISO - International Organization for Standardization; PrP - Proteína priónica celular; PrPres - Proteína priónica resistente; PCR - Amplificação de ácidos nucleicos por reação em cadeia de polimerase; qPCR - Amplificação de ácidos nucleicos por reação em cadeia de polimerase em tempo real; RFLP - Restriction fragment length polymorphism; RSAT - [nome]; REA - [nome]; RNA - Ácido ribonucleico; RT-PCR - Transcrição reversa seguida de amplificação de ácidos nucleicos por reação em cadeia de polimerase; SAT - [nome]; SN - Seroneutralização.
 
 3 - Unidade Estratégica de Investigação e Serviços de Sistemas Agrários Florestais e Sanidade Vegetal
 
@@ -685,7 +687,7 @@ Nota. - A este valor da consulta fitossanitária acresce o valor das análises e
 | Deteção de Phytophthora spp. | Morfologia | 40,00 |
 | Identificação e confirmação de Phytophthora sp. | PCR-DNA barcoding | 120,00 |
 | Deteção de fungos fitopatogénicos de Vitis sp. | Morfologia | 40,00 |
-| Identificação e confirmação de fungos fitopatogénicos de Vitis sp. | PCR-DNA Barcoding | 120,00 |
+| Identificação e confirmação de fungos fitopatogénicos de Vitis sp. | [nome] | 120,00 |
 
 3.1.5 - Nematologia
 
@@ -868,7 +870,7 @@ Nota. - A este valor da consulta fitossanitária acresce o valor das análises e
 | CM1: Humidade, preparação da amostra, granulometria (<1 mm), cálcio, magnésio, reatividade e valor neutralizante | Programa analítico | 88,00 |
 | Material de referência (soros e outros) |  | Preço sob consulta |
 
-Legenda. - AAAc-EDTA - Acidic ammonium acetate-Ethylene Diaminetetra Acetic Acid; AR - Águas de Rega; CaCl2 - Cloreto de Cálcio; CM - Corretivos Minerais; CO - Corretivos Orgânicos; DNA - Ácido desoxirribonucleico; EAA - Espectroscopia de Emissão Atómica; EAM UV/Vis - Espectrometria de Absorção Molecular na Região Ultravioleta-Visível; EEA - Espectrometria de Absorção Atómica; EAA-FG - Espectrometria de Absorção Atómica-Forno de Grafite; EEC - Espectroscopia de Emissão por Chama; ELISA - Ensaio imunoenzimático; EN -English; ICP-OES - Inductively coupled plasma - optical emission spectrometry; ISO - International Organization for Standardization; MV - Material Vegetal; NP - Norma Portuguesa; PCR - Amplificação de ácidos nucleicos por reação em cadeia de polimerase; rt-PCR - Amplificação de ácidos nucleicos por reação em cadeia de polimerase em tempo real; T - Terras; v/v - volume/volume; mm - milímetro.
+Legenda. - AAAc-EDTA - Acidic ammonium acetate-[nome]; AR - Águas de Rega; CaCl2 - Cloreto de Cálcio; CM - Corretivos Minerais; CO - Corretivos Orgânicos; DNA - Ácido desoxirribonucleico; EAA - Espectroscopia de Emissão Atómica; EAM UV/Vis - Espectrometria de Absorção Molecular na Região Ultravioleta-Visível; EEA - Espectrometria de Absorção Atómica; EAA-FG - [nome]; EEC - Espectroscopia de Emissão por Chama; ELISA - Ensaio imunoenzimático; EN -English; ICP-OES - Inductively coupled plasma - optical emission spectrometry; ISO - International Organization for Standardization; MV - Material Vegetal; NP - Norma Portuguesa; PCR - Amplificação de ácidos nucleicos por reação em cadeia de polimerase; rt-PCR - Amplificação de ácidos nucleicos por reação em cadeia de polimerase em tempo real; T - Terras; v/v - volume/volume; mm - milímetro.
 
 4 - Unidade Estratégica de Investigação e Serviços de Tecnologia e Segurança Alimentar
 
@@ -919,8 +921,8 @@ Legenda. - AAAc-EDTA - Acidic ammonium acetate-Ethylene Diaminetetra Acetic Acid
 | Microensaios de panificação | Método interno | 10,00 |
 | Pigmentos carotenoides | EN ISO 11052 | 20,00 |
 | Proteína bruta - Método Kjeldahl | NP EN ISO 20483 | 15,00 |
-| Proteína e Humidade - Método NIR (Near Infrared Spectroscopy) | NP EN 15948 | 3,00 |
-| Teste de sedimentação SDS | Dick e Quick, 1983 adaptado | 10,00 |
+| Proteína e Humidade - [nome] ([nome]) | NP EN 15948 | 3,00 |
+| Teste de sedimentação SDS | [nome], 1983 adaptado | 10,00 |
 | Vitreosidade | EN ISO 15585 adaptado | 7,50 |
 
 4.3 - Alimentação Animal
@@ -973,7 +975,7 @@ Legenda. - AAAc-EDTA - Acidic ammonium acetate-Ethylene Diaminetetra Acetic Acid
 | Serotipia de Escherichia coli STEC | Aglutinação rápida e lenta | 50,00 |
 | Escherichia coli STEC - Fatores virulência | PCR/qPCR | 150,00 |
 | Contagem de microrganismo a 30º | EN ISO 4833 | 12,00 |
-| Deteção de enterotoxinas estafilocócicas | Método ELFA/ VIDAS SET2 | 50,00 |
+| Deteção de enterotoxinas estafilocócicas | [nome]/ VIDAS SET2 | 50,00 |
 | Contagem de células somáticas | Método automatizado (EN ISO 13366-2) | 12,00 |
 | Contagem de Enterobacteriaceae | ISO 21528-2 | 30,00 |
 | Pesquisa de Brucella spp. | Método cultural | 40,00 |
@@ -994,7 +996,7 @@ Legenda. - AAAc-EDTA - Acidic ammonium acetate-Ethylene Diaminetetra Acetic Acid
 | Dióxido de enxofre total | OIV-MA-AS323-04A | 2,50 |
 | Azoto Assimilável (Amónia + PAN) | Método Enzimático (Método Interno) | 6,50 |
 | Amónia | Método Enzimático (Método Interno) | 3,50 |
-| Nitrogénio Amínico Primário (PAN) | Método Enzimático (Método Interno) | 3,50 |
+| [nome] (PAN) | Método Enzimático (Método Interno) | 3,50 |
 | Ácido L-Málico | OIV-MA-A-313-11 | 3,50 |
 
 4.5.1.2 - Vinhos
@@ -1115,6 +1117,6 @@ Nota:
 | Prova de escala | Método Interno | 41,50 |
 | Material de referência (soros e outros) |  | Preço sob consulta |
 
-Legenda. - ELISA - Ensaio imunoenzimático; EN - English; FAAS - Flame Atomic Absorption Spectrometry; GC-ECD - Gas chromatography-Electron capture detector; GC-FID - Gas chromatography-flame ionization detector; GC-MS - Gas chromatography-mass spectrometry; HPLC - High performance liquid chromatography; HPLC-DAD - High-performance Liquid Chromatography-Diode Array Detection; HPLC-FI -High performance liquid chromatography-fluorimetry; ISO - International Organization for Standardization; LC/MS-MS - Liquid Chromatography with tandem mass spectrometry; LC-TOF-MS - Liquid Chromatography time-of-flight mass spectrometric; NP - Norma Portuguesa; OIV - International Organisation of Vine and Wine; PAT - Proteínas Animais Transformadas; PCB - Policlorobifenilos; PCR - Amplificação de ácidos nucleicos por reação em cadeia de polimerase; qPCR - Amplificação de ácidos nucleicos por reação em cadeia de polimerase em tempo real; rt-PCR - Amplificação de ácidos nucleicos por reação em cadeia de polimerase em tempo real; STEC - Shiga toxin-producing Escherichia coli; Z-ETA-AAS - Z-Electrothermal Atomization Atomic Absorption Spectrometry
+Legenda. - ELISA - Ensaio imunoenzimático; EN - English; FAAS - [nome]; GC-ECD - Gas chromatography-Electron capture detector; GC-FID - Gas chromatography-flame ionization detector; GC-MS - Gas chromatography-mass spectrometry; HPLC - High performance liquid chromatography; HPLC-DAD - [nome]; HPLC-FI -High performance liquid chromatography-fluorimetry; ISO - International Organization for Standardization; LC/MS-MS - [nome] with tandem mass spectrometry; LC-TOF-MS - [nome] time-of-flight mass spectrometric; NP - Norma Portuguesa; OIV - International Organisation of Vine and Wine; PAT - Proteínas Animais Transformadas; PCB - Policlorobifenilos; PCR - Amplificação de ácidos nucleicos por reação em cadeia de polimerase; qPCR - Amplificação de ácidos nucleicos por reação em cadeia de polimerase em tempo real; rt-PCR - Amplificação de ácidos nucleicos por reação em cadeia de polimerase em tempo real; STEC - Shiga toxin-producing Escherichia coli; Z-ETA-AAS - Z-[nome]
 
 317502012

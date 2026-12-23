@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,15 +119,15 @@ validation:
 
 O Conselho Directivo, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, com a redacção dada pelo [Decreto-Lei n.º 157/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2009-492396), de 10 de Julho, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, IP, abreviadamente designado por IEFP, IP, e do estabelecido nos n.os 1 e 2 do artigo 35.º do Código do Procedimento Administrativo, delibera delegar em cada um dos Delegados Regionais a seguir indicados:
 
-Licenciado Manuel Joaquim Lopes Ramos - região Norte;
+Licenciado [nome] - região Norte;
 
-Licenciado Armando Manuel Nunes da Silva - região Centro;
+Licenciado [nome] - região Centro;
 
-Licenciada Catarina Isabel Santos Silva Campos - região Lisboa e Vale do Tejo;
+Licenciada [nome] - região Lisboa e Vale do Tejo;
 
-Licenciada Ana Maria Férias Paixão Duarte - região Alentejo;
+Licenciada [nome] - região Alentejo;
 
-Licenciada Maria Fernanda Fontes Ferreira dos Santos - região Algarve;
+Licenciada [nome] - região Algarve;
 
 competência para, no âmbito das respectivas regiões, exercerem os seguintes poderes:
 
@@ -287,7 +289,7 @@ e) O cumprimento das instruções emanadas do Conselho Directivo;
 
 5.5 - A presente delegação de competências é de aplicação imediata, considerando-se expressamente ratificados pelo Conselho Directivo os actos que se mostrem conformes, praticados pelos delegados até à presente data;
 
-5.6 - São ainda considerados expressamente ratificados pelo Conselho Directivo os actos praticados pelos licenciados Avelino de Araújo Leite e Alberto Eduardo da Silva e Melo, respectivamente e inclusive até 14 de Julho de 2010 e 13 de Setembro de 2010, desde que esses actos se mostrem conformes com a presente delegação de competências.
+5.6 - São ainda considerados expressamente ratificados pelo Conselho Directivo os actos praticados pelos licenciados [nome], respectivamente e inclusive até 14 de Julho de 2010 e 13 de Setembro de 2010, desde que esses actos se mostrem conformes com a presente delegação de competências.
 
 25 de Maio de 2011. - A Directora de Serviços, Maria Teresa Gonçalves de Matos Vitorino.
 

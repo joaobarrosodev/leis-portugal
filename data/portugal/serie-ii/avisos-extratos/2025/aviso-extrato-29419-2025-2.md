@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -97,34 +99,34 @@ Aviso (extrato)  n.º 29419/2025/2
 
 No cumprimento do disposto no artigo 4.º da Lei n.º 35/2014, de 20 de junho, torna-se público que os trabalhadores abaixo identificados, concluíram, com sucesso, o período experimental de função, na categoria de técnico superior, da carreira de técnico superior, após procedimento concursal com vista à constituição de reservas de recrutamento, aberto pelo Aviso (extrato) n.º 12679/2024/2, publicado na 2.ª série do Diário da República n.º 118, de 20 de junho - Referência DRH/TS/04/2024:
 
-Ana Isabel Finuras Pinto
+[nome]
 
-Ana Sofia Silva Santos
+[nome]
 
-Andreia Vanessa Dias Verdingola
+[nome]
 
-Carla Gabriela Correia
+[nome]
 
-Catarina Lourenço Pereira Lopes
+[nome]
 
-Cecília Fernanda Almeida Barreto Marques
+[nome]
 
-Dina Isabel Vitorino Fadista
+[nome]
 
-Elsa Maria Costa Curto Carvalho Pereira
+[nome]
 
-Jorciley Quaresma Sousa Neto
+[nome]
 
-Maria Margarida Reis Martins Duarte
+[nome]
 
-Marina Dores Miguel
+[nome]
 
-Miguel Ângelo Montes Borges Silva
+[nome]
 
-Mónica Alexandra Silva Vaz Tristão Ramos
+[nome]
 
-Paula Cristina Freire Gloria
+[nome]
 
-Priscila Prates Dias Gomes Figueira
+[nome]
 
-Telma Alexandra Graça Revez
+[nome]

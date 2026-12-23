@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 270/2009
 
-Por ter saído com inexactidão o despacho (extracto) n.º 3134/2009 (2.ª série), relativo ao pedido de equiparação a bolseiro fora do País da Prof. Doutora Maria Irene de Oliveira Monteiro Jesus, publicado no Diário da República, 2.ª série, n.º 16, de 23 de Janeiro de 2009, a. p. 3492, rectifica-se que onde se lê "de 14 a 17 de Fevereiro de 2009" deve ler-se "de 14 a 17 de Janeiro de 2009".
+Por ter saído com inexactidão o despacho (extracto) n.º 3134/2009 (2.ª série), relativo ao pedido de equiparação a bolseiro fora do País da Prof. [nome], publicado no Diário da República, 2.ª série, n.º 16, de 23 de Janeiro de 2009, a. p. 3492, rectifica-se que onde se lê "de 14 a 17 de Fevereiro de 2009" deve ler-se "de 14 a 17 de Janeiro de 2009".
 
 23 de Janeiro de 2009. - O Presidente do Conselho Directivo, José Manuel Correia Neves de Sousa Lobo.

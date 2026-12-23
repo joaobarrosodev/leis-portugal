@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 1881/2004 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Rio Tinto e São Pedro da Cova/Unidade de Saúde de Rio Tinto:
 
-Ana Isabel Vilaça Costa Pinto - início em 29 de Março de 2004.
+[nome] - início em 29 de Março de 2004.
 
-Carla Cristina Faria Nunes - início em 29 de Março de 2004.
+[nome] - início em 29 de Março de 2004.
 
 27 de Agosto de 2004. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

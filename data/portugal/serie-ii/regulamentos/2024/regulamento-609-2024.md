@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -183,7 +185,7 @@ b) As provas de avaliação de conhecimentos e competências a que se refere a a
 
 1 - A prioridade no preenchimento das vagas e sequência da colocação é aplicada da seguinte forma:
 
-1.º Preferência regional para residentes na RAM, em 50 %;
+1.º Preferência regional para residentes na [morada], em 50 %;
 
 2.º Inclusão dos candidatos sem vaga na prioridade anterior na lista geral;
 

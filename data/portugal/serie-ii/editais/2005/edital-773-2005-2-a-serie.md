@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,19 +184,19 @@ A discriminação explicativa da fórmula encontra-se afixada no placard do átr
 
 16 - O júri, constituído nos termos do artigo 21.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, é constituído por:
 
-Presidente - Graça Maria Feio da Gama Pereira Antunes de Carvalho, professora-coordenadora e presidente do conselho directivo da Escola Superior de Saúde de Portalegre.
+Presidente - [nome], professora-coordenadora e presidente do conselho directivo da Escola Superior de Saúde de Portalegre.
 
 Vogais efectivos:
 
-Francisco Alberto Mourato Vidinha, professor-coordenador e presidente do conselho científico da Escola Superior de Saúde de Portalegre.
+[nome], professor-coordenador e presidente do conselho científico da Escola Superior de Saúde de Portalegre.
 
-Olga Joaquina Vaz Batista Louro, professora-adjunta para a vertente de Fundamentos de Enfermagem, da Escola Superior de Saúde de Portalegre.
+[nome], professora-adjunta para a vertente de Fundamentos de Enfermagem, da Escola Superior de Saúde de Portalegre.
 
-João Claudino Junceiro, professor-adjunto de nomeação definitiva, para a vertente de Saúde Mental, da Escola Superior de Saúde de Portalegre.
+[nome], professor-adjunto de nomeação definitiva, para a vertente de Saúde Mental, da Escola Superior de Saúde de Portalegre.
 
 Vogais suplentes:
 
-Manuel de Jesus Garção do Espírito Santo, professor-adjunto da Escola Superior de Saúde de Portalegre.
+[nome], professor-adjunto da Escola Superior de Saúde de Portalegre.
 
 No caso de impedimento, o presidente do júri é substituído pelo 1.º vogal efectivo.
 

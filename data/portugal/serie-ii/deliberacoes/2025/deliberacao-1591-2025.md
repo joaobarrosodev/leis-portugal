@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -197,7 +199,7 @@ Informação
 
 Foi efetuado o Relatório correspondente à Discussão Pública da Alteração ao PDM, no qual constam identificadas as 3 diferenças:
 
-Planta de Ordenamento (alteração aos perímetros urbanos de São Domingos de Ana Loura e São Bento do Ameixial;
+Planta de Ordenamento (alteração aos perímetros urbanos de São Domingos de [nome] do Ameixial;
 
 Regulamento com a introdução do artigo 115.º-A;
 
@@ -215,7 +217,7 @@ Proposta
 
 Face ao exposto na presente informação, sugere-se que a Câmara Municipal de Estremoz delibere sobre a pretensão em apreço (Alteração do PDM de Estremoz) e a remeta para aprovação da Assembleia Municipal de Estremoz, nos termos do artigo 90.º do RJIGT - Regime Jurídico dos Instrumentos de Gestão Territorial.”
 
-Concluídas as intervenções acerca da proposta apresentada, e nos termos do disposto na alínea c) do n.º 1, do artigo 6.º, da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, o Presidente da Assembleia Municipal colocou-a a votação, tendo sido aprovada por maioria, com 14 (catorze) votos a favor dos Deputados Municipais, Ricardo Catarino, Paula Caeiro, Vítor Caldeira, Margarida Morgado, Ana Paula Basílio, em substituição de Tiago Pardal, João Cunha, em substituição de Dina Letras, Hugo Dias, Alice Véstia, Joaquim Véstias, Pedro Ramalho e Sérgio Carvalho, do PS, António Maria Broa, do MIPA, António Serrano, do VAI e Óscar Fonseca, do JPG e 15 (quinze) abstenções de Carla Brás, em substituição de Ana Paula Marques, Helena Mourinha, Edgar Bento, Vicente Pimentão, Domingos Cunha, Mariano Dias, José Filipe Duarte do MiETZ, Noel Moreira e Nuno Mourinha, da CDU, João Coruche Mendes, do PPD/PSD, Sara Fonseca, do CDS-PP, Rui Coronha, do CHEGA, Piedade Almeida, do Nós Cidadãos e dos Deputados Municipais Independentes, Luís Marino e Luciano Cardoso.
+Concluídas as intervenções acerca da proposta apresentada, e nos termos do disposto na alínea c) do n.º 1, do artigo 6.º, da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, o Presidente da Assembleia Municipal colocou-a a votação, tendo sido aprovada por maioria, com 14 (catorze) votos a favor dos Deputados Municipais, Ricardo Catarino, [nome], [nome], [nome], [nome], em substituição de [nome], [nome], em substituição de [nome], [nome], [nome], [nome], [nome], do PS, [nome], do MIPA, [nome], do VAI e [nome], do JPG e 15 (quinze) abstenções de [nome], em substituição de [nome], [nome], [nome], [nome], [nome], [nome], [nome] do MiETZ, [nome], da CDU, [nome], do PPD/PSD, [nome], do CDS-PP, [nome], do CHEGA, [nome], do Nós Cidadãos e dos Deputados Municipais Independentes, [nome].
 
 Aprovada em minuta nos termos do n.º 3, do artigo 57.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
@@ -261,7 +263,7 @@ dd) Carta de Património do Concelho à escala 1:10.000, complementar da Planta 
 
 e) Planta de Condicionantes, desdobrada em:
 
-i) Planta de Condicionantes do Concelho - Planta das servidões administrativas e restrições de utilidade pública, salvo RAN e REN, à escala 1:10.000;
+i) Planta de Condicionantes do Concelho - Planta das servidões administrativas e restrições de utilidade pública, salvo [nome], à escala 1:10.000;
 
 ii) Planta de Condicionantes do Concelho - Reserva Ecológica Nacional (REN), à escala 1:10.000;
 
@@ -1671,7 +1673,7 @@ a) A elaboração de um PIER intermunicipal, que abranja a globalidade da Serra 
 
 b) A ponderação, na sequência de PIER, de uma eventual classificação como paisagem protegida.
 
-###### Artigo 112.º-A — UOPG I - PIER Quinta do Carmo
+###### Artigo 112.º-A — UOPG I - [nome]
 
 1 - Esta UOPG corresponde ao Plano de Intervenção no Espaço Rústico (PIER) da Quinta do Carmo e tem como objetivos:
 

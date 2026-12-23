@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ Por despacho de 9 de Agosto de 2010 do subdirector-geral, rectifica-se a lista u
 
 «Candidatos aprovados:
 
-1.º Hélder António da Costa Graça - 14,60 valores
+1.º [nome] - 14,60 valores
 
-2.º Ana Maria Fernandes - 13,76 valores»
+2.º [nome] - 13,76 valores»
 
 deve ler-se:
 
-«1.º Ana Maria Fernandes - 13,76 valores.
+«1.º [nome] - 13,76 valores.
 
-Hélder António da Costa Graça, candidato retirado da lista unitária, ao abrigo da alínea c) do n.º 2 e do n.º 3 do artigo 37.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro.»
+[nome], candidato retirado da lista unitária, ao abrigo da alínea c) do n.º 2 e do n.º 3 do artigo 37.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro.»
 
 8 de Setembro de 2010. - O Subdirector-Geral, Abel Martins.
 

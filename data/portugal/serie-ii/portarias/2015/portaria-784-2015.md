@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 784/2015
 
-Considerando que a Direção-Geral do Tesouro e Finanças (DGTF) pretende lançar um procedimento para prestação de serviços de apoio jurídico e de contencioso relativamente ao patrocínio e acompanhamento dos processos ainda pendentes em juízo relacionados com os litígios a que se reporta a cláusula 15.ª do Acordo Quadro celebrado entre o Estado Português e o Banco BIC, relativo à reprivatização do BPN, incluindo todas as entidades do espectro do antigo Banco BPN, S. A. (atualmente Banco BIC, S. A.), a Parvalorem, S. A., a Parups, S. A., Parparticipadas, S. A., Banco Efisa, S. A., BPN Serviços, S. A., BPN Imofundos, S. A., BPN Gestão de Ativos, S. A. (atualmente Patris, Gestão de Ativos, S. A.), BPN ACE e BPN, SGPS, S. A.
+Considerando que a Direção-Geral do Tesouro e Finanças (DGTF) pretende lançar um procedimento para prestação de serviços de apoio jurídico e de contencioso relativamente ao patrocínio e acompanhamento dos processos ainda pendentes em juízo relacionados com os litígios a que se reporta a cláusula 15.ª do Acordo Quadro celebrado entre o Estado Português e o Banco BIC, relativo à reprivatização do BPN, incluindo todas as entidades do espectro do antigo Banco BPN, S. A. (atualmente Banco BIC, S. A.), a Parvalorem, S. A., a Parups, S. A., Parparticipadas, S. A., Banco Efisa, S. A., BPN Serviços, S. A., BPN Imofundos, S. A., BPN Gestão de Ativos, S. A. (atualmente Patris, Gestão de Ativos, S. A.), BPN [nome], SGPS, S. A.
 
 Considerando que, de acordo com o estabelecido da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, alterada e republicada pela [Lei n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/lei/22-2015-66773610), de 17 de março, a assunção de compromissos plurianuais, independentemente da sua forma jurídica, está sujeita a autorização prévia por decisão conjunta dos membros do Governo responsáveis pela área das finanças e da tutela.
 

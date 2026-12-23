@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,30 +98,30 @@ Alferes:
 
 Oficiais PIL RC:
 
-ASPOF PIL-OFI 134929 F, Marcelo Baleia Freire, CFMTFA.
+[nome] [número] F, [nome], CFMTFA.
 
-ASPOF PIL-OFI 134931 H, Nuno Miguel Silva e Sousa, CFMTFA.
+[nome] [número] H, [nome], CFMTFA.
 
-ASPOF PIL-OFI 134934 B, Luís Manuel de Melo Ramos, CFMTFA.
+[nome] [número] B, [nome], CFMTFA.
 
-ASPOF PIL-OFI 134925 C, João Filipe Bacalhau Roussado, .CFMTFA
+[nome] [número] C, [nome], .CFMTFA
 
-ASPOF PIL-OFI 134924 E, Luís Miguel Singeis Neto Rosindo, CFMTFA.
+[nome] [número] E, [nome], CFMTFA.
 
-ASPOF PIL-OFI 134932 F, Tiago Daniel de Almeida Tavares, CFMTFA.
+[nome] [número] F, [nome], CFMTFA.
 
-ASPOF PIL-OFI 134933 D, Diogo Marino Silva de Carvalho, CFMTFA.
+[nome] [número] D, [nome], CFMTFA.
 
-ASPOF PIL-OFI 134926 A, Bernardo Miguel dos Santos Campeão, CFMTFA.
+[nome] [número] A, [nome], CFMTFA.
 
-ASPOF PIL-OFI 134936 J, Sérgio André Assis Sardo, CFMTFA.
+[nome] [número] J, [nome], CFMTFA.
 
-ASPOF PIL-OFI 134935 L, Pedro Miguel Botelho Milheiro, CFMTFA.
+[nome] [número] L, [nome], CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Dezembro de 2007.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-28 de Setembro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+28 de Setembro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 202396826

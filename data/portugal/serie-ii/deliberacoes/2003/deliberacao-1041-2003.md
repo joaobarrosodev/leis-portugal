@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1041/2003. - Por deliberações dos conselhos de administração do Hospital Distrital da Figueira da Foz e do Hospital de São Teotónio - Viseu de 15 e de 21 de Novembro de 2002, respectivamente, e por despacho autorizador do presidente da Administração Regional da Saúde do Centro de 4 de Dezembro de 2002:
 
-Celina Maria Peixoto Ladeira, enfermeira graduada do Hospital de São Teotónio - Viseu - autorizada a transferência para idêntico lugar do quadro de pessoal deste Hospital, com efeitos a 1 de Março de 2003.
+[nome], enfermeira graduada do Hospital de São Teotónio - Viseu - autorizada a transferência para idêntico lugar do quadro de pessoal deste Hospital, com efeitos a 1 de Março de 2003.
 
 26 de Junho de 2003. - O Administrador, Vítor Morais.

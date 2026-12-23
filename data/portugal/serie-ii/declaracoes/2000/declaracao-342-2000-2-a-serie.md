@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 342/2000 (2.ª série). - Por eleição realizada no dia 18 de Outubro de 2000:
 
-Conselheiro Manuel Fernando dos Santos Serra - reeleito presidente do Supremo Tribunal Administrativo, nos termos dos artigos 16.º e 17.º do Estatuto dos Tribunais Administrativos e Fiscais.
+Conselheiro [nome] - reeleito presidente do Supremo Tribunal Administrativo, nos termos dos artigos 16.º e 17.º do Estatuto dos Tribunais Administrativos e Fiscais.
 
 19 de Outubro de 2000. - O Secretário de Tribunal Superior, José Carlos Lufinha de Vasconcelos.

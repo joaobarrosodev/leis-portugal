@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1125717138:por
 title: Aviso (extrato) n.º 12418/2026/2
 short_title: null
-summary: Concessão de licença sem remuneração à trabalhadora Maria Susana Marques Pinto Cruz dos Santos.
+summary: Concessão de licença sem remuneração à trabalhadora [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 12418/2026/2
 
-Para os devidos efeitos, nos termos dos artigos 280.º e 281.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, torna-se público que, por deliberação do Executivo da União das Freguesias de Lordelo do Ouro e Massarelos, de 25 de fevereiro de 2026, foi concedida licença sem remuneração, pelo período de dois anos, com efeitos a partir de 02 de maio de 2026, à trabalhadora Maria Susana Marques Pinto Cruz dos Santos, integrada na carreira e categoria de Assistente Técnica.
+Para os devidos efeitos, nos termos dos artigos 280.º e 281.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, torna-se público que, por deliberação do Executivo da União das Freguesias de Lordelo do Ouro e Massarelos, de 25 de fevereiro de 2026, foi concedida licença sem remuneração, pelo período de dois anos, com efeitos a partir de 02 de maio de 2026, à trabalhadora [nome], integrada na carreira e categoria de Assistente Técnica.
 
 06/05/2026. - O Presidente da União das Freguesias de Lordelo do Ouro e Massarelos, Pedro Jorge Ribeiro Teichgräber.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter saído com inexatidão o [Despacho n.º 1971/2022](https://diariodarepub
 
 Onde se lê:
 
-«Nestes termos, designo o júri responsável pelo acompanhamento e a avaliação final da assistente graduada, com o grau de especialista em Imunohemoterapia, Teresa Conceição Martins Gomes Varela, durante o período experimental, iniciado em 04 de janeiro de 2022 e com a duração de 180 dias:»
+«Nestes termos, designo o júri responsável pelo acompanhamento e a avaliação final da assistente graduada, com o grau de especialista em Imunohemoterapia, [nome], durante o período experimental, iniciado em 04 de janeiro de 2022 e com a duração de 180 dias:»
 
 deve ler-se:
 
-«Nestes termos, designo o júri responsável pelo acompanhamento e a avaliação final da assistente graduada, com o grau de especialista em Imuno-hemoterapia, Teresa Conceição Martins Gomes Varela, durante o período experimental, iniciado em 04 de janeiro de 2022 e com a duração de 90 dias:»
+«Nestes termos, designo o júri responsável pelo acompanhamento e a avaliação final da assistente graduada, com o grau de especialista em Imuno-hemoterapia, [nome], durante o período experimental, iniciado em 04 de janeiro de 2022 e com a duração de 90 dias:»
 
 18 de março de 2022. - A Diretora-Geral da Saúde, Maria da Graça Gregório de Freitas.
 

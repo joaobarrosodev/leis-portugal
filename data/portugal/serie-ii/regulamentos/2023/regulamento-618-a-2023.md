@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -232,7 +234,7 @@ h) Estacionar veículos na via pública por período ininterrupto superior a 30 
 
 3 - O dono da obra é responsável pela adoção de todas as medidas de limpeza do local e segurança de terceiros, incluindo o recurso às autoridades policiais para regulação e manutenção da fluidez e da segurança da circulação pedonal e rodoviária.
 
-4 - Na área delimitada a norte pela Avenida Vasco da Gama (inclusive), a sul pelo limite sul da cidade, a nascente pela Estrada Nacional n.º 13 (inclusive) e a poente pela praia, é autorizada a circulação, paragem e estacionamento de veículos pesados, para ações de carga e descarga, no período das 00.00 horas e as 10.00 horas.
+4 - Na área delimitada a norte pela Avenida Vasco da Gama (inclusive), a sul pelo limite sul da cidade, a nascente pela Estrada [morada] (inclusive) e a poente pela praia, é autorizada a circulação, paragem e estacionamento de veículos pesados, para ações de carga e descarga, no período das 00.00 horas e as 10.00 horas.
 
 ###### Artigo 7.º — Restrições à circulação
 
@@ -278,7 +280,7 @@ i) Largo Eça de Queirós;
 
 j) Largo Elísio da Nova;
 
-k) Passeio Alegre;
+k) [nome];
 
 l) Praça 5 de Outubro;
 
@@ -542,7 +544,7 @@ Com os limites decorrentes do horário de funcionamento definido para o local, o
 
 ###### Artigo 34.º — Definição
 
-1 - O presente capítulo aplica-se aos Parques de Estacionamento cobertos, propriedade do Município da Póvoa de Varzim, designadamente o Parque de Estacionamento subterrâneo limitado pelas ruas Gomes de Amorim, Serpa Pinto, da Fábrica e Elias Garcia e o Parque do Antigo Quartel Militar.
+1 - O presente capítulo aplica-se aos Parques de Estacionamento cobertos, propriedade do Município da Póvoa de Varzim, designadamente o Parque de Estacionamento subterrâneo limitado pelas ruas [nome], [nome], da Fábrica e [nome] e o Parque do Antigo Quartel Militar.
 
 2 - No acesso aos Parques será facultada informação sobre o número de lugares vagos, sobre as taxas horárias em vigor e horários de funcionamento.
 
@@ -784,7 +786,7 @@ c) Desencadear as ações necessárias para eventual remoção dos veículos em 
 
 d) Manter a segurança do Parque e vigiar as entradas e saídas.
 
-#### SECÇÃO II — Parque de Estacionamento subterrâneo limitado pelas ruas Gomes de Amorim, Serpa Pinto, da Fábrica e Elias Garcia
+#### SECÇÃO II — Parque de Estacionamento subterrâneo limitado pelas ruas [nome], [nome], da Fábrica e [nome]
 
 ###### Artigo 53.º — Disposições Gerais
 
@@ -808,9 +810,9 @@ d) Manter a segurança do Parque e vigiar as entradas e saídas.
 
 2 - Em casos devidamente fundamentados, o Município da Póvoa de Varzim reserva-se no direito de diminuir ou aumentar o número de lugares.
 
-###### Artigo 56.º — Moradores no Bairro da Matriz
+###### Artigo 56.º — Moradores no [morada]
 
-1 - Os moradores no Bairro da Matriz, desde que cumpridos os requisitos enunciados nos números seguintes, têm direito ao estacionamento de um veículo automóvel ligeiro.
+1 - Os moradores no [morada], desde que cumpridos os requisitos enunciados nos números seguintes, têm direito ao estacionamento de um veículo automóvel ligeiro.
 
 2 - O direito ao estacionamento materializa-se pela aquisição de Cartão de Residente, nos termos previstos, subsidiariamente, no Capítulo II, da presente Parte, do presente Regulamento.
 
@@ -934,7 +936,7 @@ a) Regulamento municipal sobre bloqueamento, remoção, depósito e abandono de 
 
 b) Regulamento de utilização de lugares públicos de estacionamento pago com duração limitada;
 
-c) Regulamento do parque de estacionamento subterrâneo para viaturas ligeiras, limitado pelas ruas Gomes de Amorim, Serpa Pinto, da fábrica e Elias Garcia;
+c) Regulamento do parque de estacionamento subterrâneo para viaturas ligeiras, limitado pelas ruas [nome], [nome], da fábrica e [nome];
 
 d) Regulamento municipal do parque de estacionamento do antigo quartel militar.
 

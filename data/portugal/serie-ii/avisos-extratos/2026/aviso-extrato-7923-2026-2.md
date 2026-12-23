@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,23 +91,23 @@ validation:
 
 Em cumprimento do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torno público que cessaram a relação jurídica de emprego público, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, do mapa de pessoal deste Município, os seguintes trabalhadores:
 
-Serafim Gabriel Araújo Malta, na Carreira e Categoria de Técnico Superior, posicionado entre a 1.ª e a 2.ª posição remuneratória e nível remuneratório 20, com efeitos a 01 de dezembro de 2025, por motivo de denúncia de contrato de trabalho;
+[nome], na Carreira e Categoria de Técnico Superior, posicionado entre a 1.ª e a 2.ª posição remuneratória e nível remuneratório 20, com efeitos a 01 de dezembro de 2025, por motivo de denúncia de contrato de trabalho;
 
-Alzira dos Santos Martins Pessoa, na Carreira e Categoria de Assistente Operacional, posicionada na 3.ª posição remuneratória e nível remuneratório 7, desligada do serviço a 01 de dezembro de 2025, por motivo de aposentação;
+[nome], na Carreira e Categoria de Assistente Operacional, posicionada na 3.ª posição remuneratória e nível remuneratório 7, desligada do serviço a 01 de dezembro de 2025, por motivo de aposentação;
 
-Elsa Maria Gomes de Matos, na Carreira e Categoria de Assistente Operacional, posicionada na 1.ª posição remuneratória e nível remuneratório 5, com efeitos a 01 de janeiro de 2026, por motivo de consolidação definitiva de mobilidade noutro órgão ou serviço;
+[nome], na Carreira e Categoria de Assistente Operacional, posicionada na 1.ª posição remuneratória e nível remuneratório 5, com efeitos a 01 de janeiro de 2026, por motivo de consolidação definitiva de mobilidade noutro órgão ou serviço;
 
-José Santos Sargaço, na Carreira e Categoria de Assistente Operacional, posicionado na 4.ª posição remuneratória e nível remuneratório 8, desligado do serviço a 01 de janeiro de 2026, por motivo de aposentação.
+[nome], na Carreira e Categoria de Assistente Operacional, posicionado na 4.ª posição remuneratória e nível remuneratório 8, desligado do serviço a 01 de janeiro de 2026, por motivo de aposentação.
 
-Eduardo Augusto Sequeira Correia, na Carreira e Categoria de Assistente Técnico, posicionado na 11.ª posição remuneratória e nível remuneratório 17, desligado do serviço a 01 de fevereiro de 2026, por motivo de aposentação.
+[nome], na Carreira e Categoria de Assistente Técnico, posicionado na 11.ª posição remuneratória e nível remuneratório 17, desligado do serviço a 01 de fevereiro de 2026, por motivo de aposentação.
 
-Rosa Maria Rodrigues Baptista Neves, na Carreira e Categoria de Assistente Operacional, posicionada na 4.ª posição remuneratória e nível remuneratório 8, desligada do serviço a 01 de março de 2026, por motivo de aposentação;
+[nome], na Carreira e Categoria de Assistente Operacional, posicionada na 4.ª posição remuneratória e nível remuneratório 8, desligada do serviço a 01 de março de 2026, por motivo de aposentação;
 
-Rosa Maria Jesus Oliveira, na Carreira e Categoria de Assistente Operacional, posicionada na 4.ª posição remuneratória e nível remuneratório 8, desligada do serviço a 17 de março de 2026, por motivo de aposentação.
+[nome], na Carreira e Categoria de Assistente Operacional, posicionada na 4.ª posição remuneratória e nível remuneratório 8, desligada do serviço a 17 de março de 2026, por motivo de aposentação.
 
-Ermelinda Jesus Gomes Cera, na Carreira de Assistente Técnica e Categoria de Coordenadora Técnica, posicionada na 3.ª posição remuneratória e nível remuneratório 20, desligada do serviço a 01 de abril de 2026, por motivo de aposentação.
+[nome], na Carreira de Assistente Técnica e Categoria de Coordenadora Técnica, posicionada na 3.ª posição remuneratória e nível remuneratório 20, desligada do serviço a 01 de abril de 2026, por motivo de aposentação.
 
-Idília da Cruz Andrade Neto, na Carreira e Categoria de Assistente Operacional, posicionada na 5.ª posição remuneratória e nível remuneratório 9, desligada do serviço a 01 de abril de 2026, por motivo de aposentação.
+[nome], na Carreira e Categoria de Assistente Operacional, posicionada na 5.ª posição remuneratória e nível remuneratório 9, desligada do serviço a 01 de abril de 2026, por motivo de aposentação.
 
 31 de março de 2026. - A Presidente da Câmara, Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira.
 

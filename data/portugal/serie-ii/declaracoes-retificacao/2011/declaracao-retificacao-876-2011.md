@@ -4,7 +4,7 @@ id: pt:dre:2057352:por
 title: Declaração de Rectificação n.º 876/2011
 short_title: null
 summary: Rectifica o despacho de nomeação do director da Escola Superior de Gestão e Tecnologia deste Instituto, professor-adjunto
-  Ilídio Tomás Lopes
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,13 +87,13 @@ validation:
 
 Declaração de rectificação n.º 876/2011
 
-Por ter sido publicado com inexactidão no Diário da República 2.ª série, n.º 93, de 13 de Maio de 2011, o despacho n.º 7315/2011, rectifica-se: onde se lê «homologa a eleição do Professor Adjunto, Ilídio Tomás Lopes» deve ler -se «foi homologada a eleição do professor-adjunto Ilídio Tomás Lopes».
+Por ter sido publicado com inexactidão no Diário da República 2.ª série, n.º 93, de 13 de Maio de 2011, o despacho n.º 7315/2011, rectifica-se: onde se lê «homologa a eleição do Professor Adjunto, [nome]» deve ler -se «foi homologada a eleição do professor-adjunto [nome]».
 
 Republica-se em anexo o referido despacho.
 
 ## ANEXO — Republicação do despacho n.º 7315/2011, publicado no Diário da República, 2.ª série, n.º 93, de 13 de Maio de 2011
 
-Por despacho de 8 de Abril de 2011, do presidente deste Instituto, e nos termos do disposto na alínea i) do n.º 2 do artigo 27.º dos Estatutos do Instituto Politécnico de Santarém, foi homologada a eleição do professor-adjunto Ilídio Tomás Lopes como director da Escola Superior de Gestão e Tecnologia de Santarém, de acordo com o resultado das eleições realizadas em 5 de Abril de 2011.
+Por despacho de 8 de Abril de 2011, do presidente deste Instituto, e nos termos do disposto na alínea i) do n.º 2 do artigo 27.º dos Estatutos do Instituto Politécnico de Santarém, foi homologada a eleição do professor-adjunto [nome] como director da Escola Superior de Gestão e Tecnologia de Santarém, de acordo com o resultado das eleições realizadas em 5 de Abril de 2011.
 
 (Não carece de visto ou anotação do Tribunal de Contas).
 

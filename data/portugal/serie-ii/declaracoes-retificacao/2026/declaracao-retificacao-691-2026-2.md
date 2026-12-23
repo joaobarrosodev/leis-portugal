@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Nos termos alínea f) do n.º 3 do artigo 5.º do [Decreto-Lei n.º 43-B/2024](h
 
 Onde se lê:
 
-«[...] designo, pelo período de três anos, em regime de comissão de serviço, Eduardo Albano Duque Correia Diniz, técnico superior do Instituto da Vinha e do Vinho, I. P., [...]»
+«[...] designo, pelo período de três anos, em regime de comissão de serviço, [nome], técnico superior do Instituto da Vinha e do Vinho, I. P., [...]»
 
 deve ler-se:
 
-«[...] designo, pelo período de três anos, em regime de comissão de serviço, Eduardo Albano Duque Correia Diniz, técnico superior do Gabinete de Planeamento, Políticas e Administração Geral,»
+«[...] designo, pelo período de três anos, em regime de comissão de serviço, [nome], técnico superior do Gabinete de Planeamento, Políticas e Administração Geral,»
 
 6 de agosto de 2026. - O Ministro de Estado e dos Negócios Estrangeiros, Paulo Artur dos Santos de Castro de Campos Rangel.
 

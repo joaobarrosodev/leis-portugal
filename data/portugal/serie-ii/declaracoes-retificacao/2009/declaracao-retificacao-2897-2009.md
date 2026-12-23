@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Declaração de rectificação n.º 2897/2009
 
-Por ter sido publicado com inexactidão o despacho n.º 24 961/2009, de 4 de Novembro, publicado no Diário da República, 2.ª série, n.º 221, de 13 de Novembro de 2009, que nomeia a licenciada Carla Maria Silva Fernandes para exercer funções de assessoria no Gabinete do Ministro das Obras Públicas, Transportes e Comunicações, a seguir se rectifica:
+Por ter sido publicado com inexactidão o despacho n.º 24 961/2009, de 4 de Novembro, publicado no Diário da República, 2.ª série, n.º 221, de 13 de Novembro de 2009, que nomeia a licenciada [nome] para exercer funções de assessoria no Gabinete do Ministro das Obras Públicas, Transportes e Comunicações, a seguir se rectifica:
 
 Assim, no n.º 1, onde se lê:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -198,7 +200,7 @@ A cobrança destas taxas encontra fundamento no Regime Geral das Taxas das Autar
 
 3 - Considera-se urgente o pedido cuja emissão seja requerida para prazo inferior ao prazo normal de emissão praticado pela Junta de Freguesia.
 
-4 - Os documentos referidos no número anterior podem também ser requeridos através da Internet no e-mail da Junta de Freguesia de Santa Cruz da Graciosa, jfscruzgraciosa@gmail.com, identificando-se corretamente, esclarecendo o tipo de documento pretendido e qual a finalidade.
+4 - Os documentos referidos no número anterior podem também ser requeridos através da Internet no e-mail da Junta de Freguesia de Santa Cruz da Graciosa, [número], identificando-se corretamente, esclarecendo o tipo de documento pretendido e qual a finalidade.
 
 5 - A fórmula de cálculo é a seguinte:
 

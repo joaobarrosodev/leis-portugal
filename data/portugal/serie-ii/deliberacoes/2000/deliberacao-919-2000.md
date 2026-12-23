@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 919/2000. - Ao abrigo do disposto nos n.os 2 e 4 do despacho n.º 4625/2000 (2.ª série), do Secretário de Estado dos Mercados Agrícolas e da Qualidade Alimentar, publicado no Diário da República, 2.ª série, n.º 49, de 28 de Fevereiro de 2000, e nos artigos 35.º e 36.º do Código do Procedimento Administrativo, o conselho administrativo do Laboratório Nacional de Investigação Veterinária, em reunião de 2 de Março de 2000, deliberou o seguinte:
 
-1 - Subdelegar no presidente do conselho administrativo, Dr. Alexandre José Galo, as seguintes competências:
+1 - Subdelegar no presidente do conselho administrativo, Dr. [nome], as seguintes competências:
 
 1.1 - Autorizar despesas com locação e aquisição de bens e serviços, a que se refere a alínea c) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, conjugado com o n.º 3 do artigo 28.º do mesmo diploma, até ao limite de 50 000 contos;
 
@@ -108,4 +110,4 @@ Deliberação n.º 919/2000. - Ao abrigo do disposto nos n.os 2 e 4 do despacho 
 
 4 - A presente deliberação ratifica todos os actos praticados, no âmbito dos poderes subdelegados, entre 28 de Outubro e a data da publicação desta deliberação.
 
-2 de Março de 2000. - O Conselho Administrativo: Alexandre José Galo - Maria Inácia Aleixo Vacas de Carvalho Corrêa de Sá - Maria Helena Ribeiro de Magalhães Cardoso de Oliveira Margato.
+2 de Março de 2000. - O Conselho Administrativo: [nome] - [nome] - [nome].

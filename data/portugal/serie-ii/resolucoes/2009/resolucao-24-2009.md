@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,8 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2601590:por
-  label: "Exonerados, com efeitos a partir de 26.04.2011, os Lics. Isilda Maria Prazeres dos Santos Varges Gomes, Maria Isabel\
-    \ Coelho Santos e Miguel Bernardo Ginestal Machado Monteiro Albuquerque, respectivamente, dos cargos de governador civil\
-    \ dos distritos de Faro, Porto e Viseu, pela RES.4/2011.29.04.2011.PCM, DR.IIS [83] de 29.04.2011\01\0"
+  label: "Exonerados, com efeitos a partir de 26.04.2011, os Lics. [nome], [nome], respectivamente, dos cargos de governador\
+    \ civil dos distritos de Faro, Porto e Viseu, pela RES.4/2011.29.04.2011.PCM, DR.IIS [83] de 29.04.2011\01\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/4-2011-2601590
   date: '2011-04-29'
 - type: amended_by
@@ -129,79 +130,79 @@ Nos termos das alíneas d) e e) do artigo 199.º da Constituição, o Conselho d
 
 1 - Sob proposta do Ministro da Administração Interna, nos termos do n.º 1 do artigo 3.º do [Decreto-Lei n.º 252/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-1992-584790), de 19 de Novembro, exonerar:
 
-a) Custódio das Neves Lopes Ramos, do cargo de governador civil de Aveiro;
+a) [nome], do cargo de governador civil de Aveiro;
 
-b) Major-general Manuel Soares Monge, do cargo de governador civil de Beja;
+b) Major-general [nome], do cargo de governador civil de Beja;
 
-c) José Ferreira Lopes, do cargo de governador civil de Braga;
+c) [nome], do cargo de governador civil de Braga;
 
-d) Licenciado Vítor Fernando da Silva Simões Alves, do cargo de governador civil de Bragança;
+d) Licenciado [nome], do cargo de governador civil de Bragança;
 
-e) Licenciada Maria Alzira de Lima Serrasqueiro, do cargo de governador civil de Castelo Branco;
+e) Licenciada [nome], do cargo de governador civil de Castelo Branco;
 
-f) Licenciado Henrique José Lopes Fernandes, do cargo de governador civil de Coimbra;
+f) Licenciado [nome], do cargo de governador civil de Coimbra;
 
-g) Licenciada Fernanda de Sousa Gonçalves Carvalho Ramos, do cargo de governador civil de Évora;
+g) Licenciada [nome], do cargo de governador civil de Évora;
 
-h) Coronel Carlos Silva Gomes, do cargo de governador civil de Faro;
+h) Coronel [nome], do cargo de governador civil de Faro;
 
-i) Licenciada Maria do Carmo Pires Almeida Borges, do cargo de governador civil da Guarda;
+i) Licenciada [nome], do cargo de governador civil da Guarda;
 
-j) Prof. Doutor José Humberto Paiva de Carvalho, do cargo de governador civil de Leiria;
+j) Prof. [nome], do cargo de governador civil de Leiria;
 
-l) Licenciado Jorge Monteiro Andrew, do cargo de governador civil de Lisboa;
+l) Licenciado [nome], do cargo de governador civil de Lisboa;
 
-m) Licenciado Jaime da Conceição Cordas Estorninho, do cargo de governador civil de Portalegre;
+m) Licenciado [nome], do cargo de governador civil de Portalegre;
 
-n) Licenciado Agostinho Moreira Gonçalves, do cargo de governador civil do Porto;
+n) Licenciado [nome], do cargo de governador civil do Porto;
 
-o) Licenciado Joaquim Adriano Botas Castanho, do cargo de governador civil de Santarém;
+o) Licenciado [nome], do cargo de governador civil de Santarém;
 
-p) Licenciado Mário José Ribeiro Pinto Cristóvão, do cargo de governador civil de Setúbal;
+p) Licenciado [nome], do cargo de governador civil de Setúbal;
 
-q) Licenciado José Joaquim Pita Guerreiro, do cargo de governador civil de Viana do Castelo;
+q) Licenciado [nome], do cargo de governador civil de Viana do Castelo;
 
-r) Licenciado Alexandre António Alves Chaves, do cargo de governador civil de Vila Real;
+r) Licenciado [nome], do cargo de governador civil de Vila Real;
 
-s) Licenciado Alcídio Martins Faustino, do cargo de governador civil de Viseu.
+s) Licenciado [nome], do cargo de governador civil de Viseu.
 
 2 - Nos termos da mesma disposição, e sob proposta do Ministro da Administração Interna, nomear:
 
-a) José Barbosa Mota, para o cargo de governador civil de Aveiro;
+a) [nome], para o cargo de governador civil de Aveiro;
 
-b) Major-general Manuel Soares Monge, para o cargo de governador civil de Beja;
+b) Major-general [nome], para o cargo de governador civil de Beja;
 
-c) Licenciado Fernando Ribeiro Moniz, para o cargo de governador civil de Braga;
+c) Licenciado [nome], para o cargo de governador civil de Braga;
 
-d) Jorge Manuel Nogueiro Gomes, para o cargo de governador civil de Bragança;
+d) [nome], para o cargo de governador civil de Bragança;
 
-e) Licenciada Maria Alzira de Lima Serrasqueiro, para o cargo de governador civil de Castelo Branco;
+e) Licenciada [nome], para o cargo de governador civil de Castelo Branco;
 
-f) Licenciado Henrique José Lopes Fernandes, para o cargo de governador civil de Coimbra;
+f) Licenciado [nome], para o cargo de governador civil de Coimbra;
 
-g) Licenciada Fernanda de Sousa Gonçalves Carvalho Ramos, para o cargo de governador civil de Évora;
+g) Licenciada [nome], para o cargo de governador civil de Évora;
 
-h) Licenciada Isilda Maria Prazeres dos Santos Varges Gomes, para o cargo de governador civil de Faro;
+h) Licenciada [nome], para o cargo de governador civil de Faro;
 
-i) Licenciado António José Santinho Pacheco, para o cargo de governador civil da Guarda;
+i) Licenciado [nome], para o cargo de governador civil da Guarda;
 
-j) Prof. Doutor José Humberto Paiva de Carvalho, para o cargo de governador civil de Leiria;
+j) Prof. [nome], para o cargo de governador civil de Leiria;
 
-l) Licenciado António Bento da Silva Galamba, para o cargo de governador civil de Lisboa;
+l) Licenciado [nome], para o cargo de governador civil de Lisboa;
 
-m) Jaime da Conceição Cordas Estorninho, para o cargo de governador civil de Portalegre;
+m) [nome], para o cargo de governador civil de Portalegre;
 
-n) Licenciada Maria Isabel Coelho Santos, para o cargo de governador civil do Porto;
+n) Licenciada [nome], para o cargo de governador civil do Porto;
 
-o) Licenciada Sónia Isabel Fernandes Sanfona Cruz Mendes, para o cargo de governador civil de Santarém;
+o) Licenciada [nome], para o cargo de governador civil de Santarém;
 
-p) Licenciado Manuel Luís Macaísta Malheiros, para o cargo de governador civil de Setúbal;
+p) Licenciado [nome], para o cargo de governador civil de Setúbal;
 
-q) Licenciado José Joaquim Pita Guerreiro, para o cargo de governador civil de Viana do Castelo;
+q) Licenciado [nome], para o cargo de governador civil de Viana do Castelo;
 
-r) Licenciado Alexandre António Alves Chaves, para o cargo de governador civil de Vila Real;
+r) Licenciado [nome], para o cargo de governador civil de Vila Real;
 
-s) Licenciado Miguel Bernardo Ginestal Machado Monteiro Albuquerque, para o cargo de governador civil de Viseu.
+s) Licenciado [nome], para o cargo de governador civil de Viseu.
 
 3 - Estabelecer que a presente resolução produz efeitos a partir de 19 de Novembro de 2009.
 

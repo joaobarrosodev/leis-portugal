@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,67 +86,67 @@ validation:
 
 Por deliberação do Conselho de Administração desta Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 24 de Maio de 2011, foi aprovada a lista de enfermeiros em regime de contrato de trabalho em funções públicas, reposicionados na primeira posição remuneratória, da tabela anexa ao Decreto-Lei n.º.122/2010, de 11 de Novembro, em cumprimento do disposto na alínea a) do n.º.2 do artigo 5.º do mesmo diploma, com efeitos a 1 de Janeiro de 2011:
 
-Alexandra Cristina Gamito Madeira
+[nome]
 
-Ângelo Miguel V. G. Santos
+[nome]
 
-Carla Virgínia Oliveira Andrade Espada
+[nome]
 
-Cláudia Marisa Guerreiro Pacheco
+[nome]
 
-Edite Jesus Manhita Vieira
+[nome]
 
-Eduardo Luís Casaca Pelado
+[nome]
 
-Elisabete Sofia Lampreia Matias Reis
+[nome]
 
-Eugénia Suzana Ramos Tareco
+[nome]
 
-Fátima Maria Pereira Conceição Cano
+[nome]
 
-Fernanda Isabel Mestre Grou
+[nome]
 
-Francisco Manuel Guedelha Mestre
+[nome]
 
-Idália Jesus Gavino Baleizão Marcelo
+[nome]
 
-Leonor Maria Ramos Clérigo Tome
+[nome]
 
-Liliana Maria Povoa Lança
+[nome]
 
-Maria Cidália Saturnino Rato
+[nome]
 
-Maria do Céu Seita Monge
+[nome]
 
-Maria Edviges Pereira Canário Luzia
+[nome]
 
-Maria Eulália Fialho Neto
+[nome]
 
-Maria Margarida Agua Doce Camacho Dionísio
+[nome]
 
-Mariana Francisca G. Tacão
+[nome]
 
-Mariana José Borrelfo Galado Valente
+[nome]
 
-Maribela Matos Teixeira Guedelha Gavião
+[nome]
 
-Marta Isabel Ribeiro Carocinho
+[nome]
 
-Mónica do Carmo Palma Oliveira Graça
+[nome]
 
-Nuno Miguel Lopes Ruivo
+[nome]
 
-Paula Cristina B. Camilo Horta
+[nome]
 
-Rui Miguel Lourenço Simões
+[nome]
 
-Sandra Cristina Cardador Pirocas
+[nome]
 
-Sandra Cristina Pereira Lindeza Matos
+[nome]
 
-Sérgio Paulo Peceguina Franco do Carmo Rita
+[nome]
 
-Sónia Isabel Rodrigues Seara Barbosa
+[nome]
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por despacho de 10 de outubro de 2022 do vice-presidente do Instituto Politécnico de Setúbal, em regime de suplência da presidente, ao abrigo do [Despacho n.º 5884/2022](https://diariodarepublica.pt/dr/detalhe/despacho/5884-2022-183378138), publicado no Diário da República, 2.ª série, n.º 92, de 12 de maio:
 
-Bruno Miguel da Silva Estrelo Futre - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 50 %, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico, com a remuneração mensal de (euro) 552,18, correspondente ao escalão 1, índice 100, pelo período de 11/10/2022 a 19/03/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 50 %, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico, com a remuneração mensal de (euro) 552,18, correspondente ao escalão 1, índice 100, pelo período de 11/10/2022 a 19/03/2023.
 
 11 de janeiro de 2023. - A Administradora, Doutora Lurdes Pedro.
 

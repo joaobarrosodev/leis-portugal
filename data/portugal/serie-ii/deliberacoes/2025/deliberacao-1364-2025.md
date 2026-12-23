@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Subdelegação de competências para movimentação de contas bancárias tituladas pelo Turismo de Portugal, I. P.
 
-1 - Ao abrigo do disposto no artigo 21.º do [Decreto-Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2004-240375), de 15 de janeiro, na sua atual redação, que aprovou a Lei-Quadro dos Institutos Públicos, o Conselho Diretivo deliberou, em reunião de 21 de outubro de 2025, mandatar a Diretora Coordenadora da Direção Financeira e de Tecnologias, Dra. Ana Sofia Ferreira Pires da Silva, para, em conjunto com qualquer um dos membros do Conselho Diretivo, movimentar as contas bancárias tituladas pelo Turismo de Portugal, I. P. podendo, para o efeito sacar cheques e assinar quaisquer documentos tendentes à movimentação de fundos depositados na Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E., ou em qualquer instituição de crédito.
+1 - Ao abrigo do disposto no artigo 21.º do [Decreto-Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2004-240375), de 15 de janeiro, na sua atual redação, que aprovou a Lei-Quadro dos Institutos Públicos, o Conselho Diretivo deliberou, em reunião de 21 de outubro de 2025, mandatar a Diretora Coordenadora da Direção Financeira e de Tecnologias, Dra. [nome], para, em conjunto com qualquer um dos membros do Conselho Diretivo, movimentar as contas bancárias tituladas pelo Turismo de Portugal, I. P. podendo, para o efeito sacar cheques e assinar quaisquer documentos tendentes à movimentação de fundos depositados na Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E., ou em qualquer instituição de crédito.
 
 2 - Mais deliberou que o Turismo de Portugal, I. P. se vincula com duas assinaturas, sendo uma delas, necessariamente, a de um dos membros do Conselho Diretivo.
 

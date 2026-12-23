@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -411,7 +413,7 @@ Armindo Moreira Palma Jacinto, Presidente da Câmara Municipal de Idanha-a-Nova.
 
 Pela Associação Sindical:
 
-Rosa Maria Medalhas Fernandes, Mandatária do SINDEL.
+[nome], Mandatária do SINDEL.
 
 Depositado em 11 de fevereiro 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 107/2016, a fls. 19 do Livro n.º 2.
 

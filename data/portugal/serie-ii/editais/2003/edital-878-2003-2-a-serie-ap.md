@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,9 +124,9 @@ Nota justificativa
 
 O Regulamento dos Mercados Municipais do Município de Coimbra tem disciplinado a ocupação, exploração, utilização e a gestão dos mercados municipais permanentes e de levante, encontrando-se actualmente desajustado às necessidades do concelho.
 
-Também a recente conclusão das obras do novo mercado municipal D. Pedro V, bem como a necessidade de introduzir novas regras disciplinadoras da organização e funcionamento dos mercados municipais no concelho são outras das razões subjacentes à elaboração da presente proposta de Regulamento.
+Também a recente conclusão das obras do novo mercado municipal [nome] V, bem como a necessidade de introduzir novas regras disciplinadoras da organização e funcionamento dos mercados municipais no concelho são outras das razões subjacentes à elaboração da presente proposta de Regulamento.
 
-Procurou-se, então, introduzir novos aspectos relacionados, designadamente, com a possibilidade de delegação da gestão do mercado municipal D. Pedro V; a redefinição dos grupos de produtos comercializáveis, a introdução de regras mais concretas e claras em termos de titularidade e caducidade das concessões; a adaptação da forma de venda de bilhetes a produtores no que respeita à venda antecipada; a introdução de regras mais exigentes quanto ao controlo sanitário dos operadores, bem como a introdução de novas regras em matéria de prevenção e eliminação de pragas.
+Procurou-se, então, introduzir novos aspectos relacionados, designadamente, com a possibilidade de delegação da gestão do mercado municipal [nome] V; a redefinição dos grupos de produtos comercializáveis, a introdução de regras mais concretas e claras em termos de titularidade e caducidade das concessões; a adaptação da forma de venda de bilhetes a produtores no que respeita à venda antecipada; a introdução de regras mais exigentes quanto ao controlo sanitário dos operadores, bem como a introdução de novas regras em matéria de prevenção e eliminação de pragas.
 
 Ainda a introdução de regras mais rigorosas e de melhor adaptação à realidade existente nos mercados, nomeadamente criando obrigações em termos de uso da via aérea, quando exista, de transporte de partes de animais e a redefinição do regime sancionatório, através do reforço da tipologia e alargamento das infracções e agravamento das respectivas sanções, são alguns dos motivos que justificam proceder a nova regulamentação.
 

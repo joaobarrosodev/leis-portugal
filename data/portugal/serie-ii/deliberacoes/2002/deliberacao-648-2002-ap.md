@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,14 +90,14 @@ Autorizadas as renovações dos contratos de trabalho a termo certo, pelo perío
 
 Centro de Saúde da Carvalhosa:
 
-Maria Sónia Vasquez Viña - início em 19 de Janeiro de 2002.
+[nome] - início em 19 de Janeiro de 2002.
 
 Centro de Saúde de Paredes:
 
-Ermelinda Manuela Teixeira Pinheiro - início em 12 de Fevereiro de 2002.
+[nome] - início em 12 de Fevereiro de 2002.
 
 Centro de Saúde de Vila do Conde:
 
-Helga Alexandra Barros Viana Martins - início em 22 de Janeiro de 2002.
+[nome] - início em 22 de Janeiro de 2002.
 
 9 de Fevereiro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

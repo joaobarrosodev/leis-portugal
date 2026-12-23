@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 249/2023
 
-Por ter saído publicado com inexatidão o [Despacho (extrato) n.º 1068/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/1068-2023-206399114), publicado no Diário da República, 2.ª série, n.º 16, de 23 de janeiro de 2023, retifica-se que no texto, onde se lê «Elisabete Alexandra Amador Nunes, na carreira/categoria de Técnico Superior» deve ler-se «Elisabete Alexandra Amador Nunes, na carreira de especialista de informática, categoria de especialista de informática, grau 1, nível 2».
+Por ter saído publicado com inexatidão o [Despacho (extrato) n.º 1068/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/1068-2023-206399114), publicado no Diário da República, 2.ª série, n.º 16, de 23 de janeiro de 2023, retifica-se que no texto, onde se lê «[nome], na carreira/categoria de Técnico Superior» deve ler-se «[nome], na carreira de especialista de informática, categoria de especialista de informática, grau 1, nível 2».
 
 16 de fevereiro de 2023. - O Presidente do Conselho Diretivo, Fernando Celso Vicente de Campos Serafino, Tenente-General.
 

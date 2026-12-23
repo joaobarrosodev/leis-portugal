@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Preâmbulo
 
 O Regime do Contrato de Trabalho em Funções Públicas (doravante abreviadamente denominado "RCTFP", aprovado pelo pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho.
 
-Atendendo às especificidades dos serviços que o Município da Amadora presta aos seus munícipes e utentes, aos meios disponíveis para a prossecução dos objetivos, e ainda aos interesses legítimos dos trabalhadores, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública entre o Município da Amadora, representada pela Sr.ª Presidente, Carla Tavares, e a Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos (FESAP), neste ato representada pelo Secretário-Geral, Sr. Jorge Nobre dos Santos e pelo Vice-Secretário-Geral, Sr. José Joaquim Abraão.
+Atendendo às especificidades dos serviços que o Município da Amadora presta aos seus munícipes e utentes, aos meios disponíveis para a prossecução dos objetivos, e ainda aos interesses legítimos dos trabalhadores, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública entre o Município da Amadora, representada pela Sr.ª Presidente, Carla Tavares, e a Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos (FESAP), neste ato representada pelo Secretário-Geral, Sr. [nome] e pelo Vice-Secretário-Geral, Sr. [nome].
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -646,9 +648,9 @@ Pela Associação Sindical:
 
 FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-Jorge Manuel Soares Nobre dos Santos, na qualidade de Secretário-Geral.
+[nome], na qualidade de Secretário-Geral.
 
-José Joaquim Abraão, na qualidade de Vice-Secretário-Geral.
+[nome], na qualidade de Vice-Secretário-Geral.
 
 Depositado em 10 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 236/2015, a fls. 65 do Livro n.º 1.
 

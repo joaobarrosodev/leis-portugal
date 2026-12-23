@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,21 +156,21 @@ Presidente - Reitor da Universidade dos Açores.
 
 Vogais:
 
-Doutor Joaquim Alberto da Cruz e Silva, professor catedrático aposentado do Instituto de Investigação Científica e Tropical.
+Doutor [nome], professor catedrático aposentado do Instituto de Investigação Científica e Tropical.
 
-Doutor Jean Voegelé, directeur de recherches aposentado do Institut National de Recherche Agronomique.
+Doutor [nome], directeur de recherches aposentado do Institut National de Recherche Agronomique.
 
-Doutor Vasco Manuel Verdasca da Silva Garcia, professor catedrático do Departamento de Biologia da Universidade dos Açores.
+Doutor [nome], professor catedrático do Departamento de Biologia da Universidade dos Açores.
 
-Doutor Jorge Quina Ribeiro Araújo, professor catedrático da Universidade de Évora.
+Doutor [nome], professor catedrático da Universidade de Évora.
 
-Doutor António Manuel de Frias Martins, professor catedrático do Departamento de Biologia da Universidade dos Açores.
+Doutor [nome], professor catedrático do Departamento de Biologia da Universidade dos Açores.
 
-Doutor José Alberto de Oliveira Alves Quartau, professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutor José Estevam da Silveira Matos, professor catedrático do Departamento de Ciências Agrárias da Universidade dos Açores.
+Doutor [nome], professor catedrático do Departamento de Ciências Agrárias da Universidade dos Açores.
 
-Doutor Rúben Antunes Capela, professor catedrático da Universidade da Madeira.
+Doutor [nome], professor catedrático da Universidade da Madeira.
 
 E para constar se lavrou o presente edital, que vai ser publicado e afixado nos lugares de estilo.
 

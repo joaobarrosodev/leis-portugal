@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1546,7 +1548,7 @@ Deverão ser privilegiados os pavimentos permeáveis e semipermeáveis de fácil
 
 2.3 - Superfícies vegetais sobre lajes
 
-O projeto e execução de superfícies vegetais sobre lajes deverá ser realizado de acordo com as "Normas Tecnológicas de Jardinería y Paisajismo", salvo se entrar em vigor norma portuguesa que regule a matéria. O projeto deve estar instruído na especialidade de espaços exteriores, sendo alvo de apreciação pelos serviços técnicos municipais.
+O projeto e execução de superfícies vegetais sobre lajes deverá ser realizado de acordo com as "Normas Tecnológicas de [nome]", salvo se entrar em vigor norma portuguesa que regule a matéria. O projeto deve estar instruído na especialidade de espaços exteriores, sendo alvo de apreciação pelos serviços técnicos municipais.
 
 2.4 - Diversos
 
@@ -3234,7 +3236,7 @@ Deverão ser privilegiados os pavimentos permeáveis e semipermeáveis de fácil
 
 2.3 - Superfícies vegetais sobre lajes
 
-O projeto e execução de superfícies vegetais sobre lajes deverá ser realizado de acordo com as "Normas Tecnológicas de Jardinería y Paisajismo", salvo se entrar em vigor norma portuguesa que regule a matéria. O projeto deve estar instruído na especialidade de espaços exteriores, sendo alvo de apreciação pelos serviços técnicos municipais.
+O projeto e execução de superfícies vegetais sobre lajes deverá ser realizado de acordo com as "Normas Tecnológicas de [nome]", salvo se entrar em vigor norma portuguesa que regule a matéria. O projeto deve estar instruído na especialidade de espaços exteriores, sendo alvo de apreciação pelos serviços técnicos municipais.
 
 2.4 - Diversos
 

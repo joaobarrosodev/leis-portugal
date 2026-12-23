@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 261/2001
 
-Deliberação n.º 261/2001. - A firma SCHERING - Plough Farma, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Viraferon, solução injectável 5 MUI/ml, concedida em 25 de Novembro de 1995, consubstanciada na autorização com o registo n.º 2324689.
+Deliberação n.º 261/2001. - A firma SCHERING - [nome], Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Viraferon, solução injectável 5 MUI/ml, concedida em 25 de Novembro de 1995, consubstanciada na autorização com o registo n.º 2324689.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de comercializar o medicamento Viraferon, solução injectável 5 MUI/ml, na apresentação de frasco 5 ml.
 
-Assim, a pedido da sociedade SCHERING - Plough Farma, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Viraferon, solução injectável 5 MUI/ ml, consubstanciada no registo n.º 2324689 e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade SCHERING - [nome], Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Viraferon, solução injectável 5 MUI/ ml, consubstanciada no registo n.º 2324689 e anular o respectivo registo no INFARMED.
 
 12 de Janeiro de 2001. - O Conselho de Administração: (Assinaturas ilegíveis.)

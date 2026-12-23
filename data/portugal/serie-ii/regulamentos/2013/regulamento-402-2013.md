@@ -4,7 +4,7 @@ id: pt:dre:1250939:por
 title: Regulamento n.º 402/2013
 short_title: null
 summary: Altera o Regulamento Pedagógico do 1.º Ciclo de Estudos do Curso de Licenciatura em Enfermagem da Escola Superior
-  de Enfermagem Dr. José Timóteo Montalvão Machado
+  de Enfermagem Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,13 +118,13 @@ validation:
 
 # Regulamento n.º 402/2013
 
-Regulamento Pedagógico do 1.º Ciclo de Estudos do Curso de Licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+Regulamento Pedagógico do 1.º Ciclo de Estudos do Curso de Licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. [nome]
 
 Alteração ao [Regulamento n.º 624/2011](https://diariodarepublica.pt/dr/detalhe/regulamento/624-2011-1134489), de 6 de dezembro
 
-Tendo-se procedido à alteração do regulamento pedagógico do 1.º Ciclo de estudos do Curso de Licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado, publicado no Diário da República, 2.ª série,n.º 233, de 6 de dezembro de 2011, republica-se na íntegra o referido regulamento com as alterações previstas no regime jurídico instituído pelos Decretos-Lei n.º 107/2008 de 25 de junho.
+Tendo-se procedido à alteração do regulamento pedagógico do 1.º Ciclo de estudos do Curso de Licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. [nome], publicado no Diário da República, 2.ª série,n.º 233, de 6 de dezembro de 2011, republica-se na íntegra o referido regulamento com as alterações previstas no regime jurídico instituído pelos Decretos-Lei n.º 107/2008 de 25 de junho.
 
-Regulamento Pedagógico do 1.º Ciclo de Estudos do Curso de Licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+Regulamento Pedagógico do 1.º Ciclo de Estudos do Curso de Licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. [nome]
 
 ### CAPÍTULO I — Disposições Gerais
 
@@ -132,7 +134,7 @@ O presente regulamento visa incrementar o previsto no regime jurídico instituí
 
 ###### Artigo 2.º — Âmbito e aplicação
 
-Este regulamento aplica-se ao 1.º ciclo de estudos do Curso de Licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado (ESEDJTMM), estabelecendo um conjunto de normas e orientações gerais sobre o processo pedagógico e as relações entre os membros da comunidade escolar, tendo em vista a promoção da qualidade pedagógica.
+Este regulamento aplica-se ao 1.º ciclo de estudos do Curso de Licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM), estabelecendo um conjunto de normas e orientações gerais sobre o processo pedagógico e as relações entre os membros da comunidade escolar, tendo em vista a promoção da qualidade pedagógica.
 
 ###### Artigo 3.º — Conceitos
 

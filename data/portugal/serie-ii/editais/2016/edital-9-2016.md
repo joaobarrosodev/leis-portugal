@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -171,15 +173,15 @@ Presidente: Reitora da Universidade de Évora, Doutora Ana Costa Freitas.
 
 Vogais:
 
-Doutor António Manuel Hipólito Firmino da Costa, Professor Catedrático do Instituto Superior de Ciências do Trabalho e da Empresa - Instituto Universitário de Lisboa;
+Doutor [nome], Professor Catedrático do Instituto Superior de Ciências do Trabalho e da Empresa - Instituto Universitário de Lisboa;
 
-Doutor João Alfredo dos Reis Peixoto, Professor Catedrático do Instituto Superior de Economia e Gestão da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Instituto Superior de Economia e Gestão da Universidade de Lisboa;
 
-Doutor João Miguel Trancoso Vaz Teixeira Lopes, Professor Catedrático da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Universidade do Porto;
 
-Doutora Ana Maria Carapelho Romão Leston Bandeira, Professora Associada da Academia Militar;
+Doutora [nome], Professora Associada da Academia Militar;
 
-Doutora Maria Filomena Ferreira Mendes, Professora Associada da Universidade de Évora.
+Doutora [nome], Professora Associada da Universidade de Évora.
 
 3.2 - A Reitora poderá delegar a presidência do júri nos termos do n.º 2 do artigo 4.º, do Regulamento.
 

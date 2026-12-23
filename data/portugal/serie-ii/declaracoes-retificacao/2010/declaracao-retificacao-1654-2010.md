@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ deve ler-se:
 
 «f) Quando a construção do ramal de ligação à rede de distribuição de águas, conforme previsto no n.º 1 do artigo 9.º, for superior a 30 m lineares, o preço é fixado, caso a caso, por despacho do presidente.»
 
-Na coluna da observação do artigo 24.º, «Cine Teatro Marques Duque», n.º 1, alínea a), do capítulo viii, «Exploração de bens de utilidade pública», da tabela de outras receitas municipais, onde se lê:
+Na coluna da observação do artigo 24.º, «[nome]», n.º 1, alínea a), do capítulo viii, «Exploração de bens de utilidade pública», da tabela de outras receitas municipais, onde se lê:
 
 «Custo social assegurado pelo município: 0,54(euro).»
 

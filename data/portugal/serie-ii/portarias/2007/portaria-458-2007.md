@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2383301:por
 title: Portaria n.º 458/2007
 short_title: null
-summary: Abate ao QP do TEN/MED NIM 00985395, Pedro Manuel Roçadas Gomes
+summary: Abate ao QP do TEN/[nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 458/2007
 
-Por portaria de 3 de Abril de 2007 do Chefe do Estado-Maior do Exército, foi abatido ao quadro permanente das Forças Armadas, nos termos da alínea c) do n.º 1 do artigo 170.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com redacção, renumeração e republicação do [Decreto-Lei n.º 197-A/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2001-571969), de 30 de Agosto, alterado pelo [Decreto-Lei n.º 166/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2005-147857), de 23 de Setembro, o TEN/MED NIM 00985395, Pedro Manuel Roçadas Gomes, apresentado no Hospital Militar Regional n.º 1.
+Por portaria de 3 de Abril de 2007 do Chefe do Estado-Maior do Exército, foi abatido ao quadro permanente das Forças Armadas, nos termos da alínea c) do n.º 1 do artigo 170.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com redacção, renumeração e republicação do [Decreto-Lei n.º 197-A/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2001-571969), de 30 de Agosto, alterado pelo [Decreto-Lei n.º 166/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2005-147857), de 23 de Setembro, o TEN/[nome] [número], [nome], apresentado no Hospital Militar Regional n.º 1.
 
 Deve ser considerado nesta situação desde 22 de Março de 2007.
 

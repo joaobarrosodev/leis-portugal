@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,21 +105,21 @@ Declara-se que fica sem efeito a inclusão dos subscritores abaixo referidos, na
 
 [Aviso n.º 6158/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/6158-2025-909652645) (Diário da República, 2.ª série, n.º 46, de 6 de março de 2025).
 
-Augusto Carlos Mamede Ramos Monteiro, técnico superior do Município de Maia;
+[nome], técnico superior do Município de Maia;
 
 [Aviso n.º 9209/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/9209-2025-913816472) (Diário da República, 2.ª série, n.º 68, de 7 de abril de 2025).
 
-Lígia Maria Jesus Jardim Gorgulho, técnica auxiliar de saúde do Serviço de Saúde da Região Autónoma da Madeira, E. P. E.;
+[nome], técnica auxiliar de saúde do Serviço de Saúde da Região Autónoma da Madeira, E. P. E.;
 
 [Aviso n.º 11595/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/11595-2025-917105585) (Diário da República, 2.ª série, n.º 87, de 7 de maio de 2025).
 
-Emília Maria Lança Guerreiro Costa, assistente operacional do Turismo de Portugal, I. P.;
+[nome], assistente operacional do Turismo de Portugal, I. P.;
 
 [Aviso n.º 14452/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/14452-2025-920673569) (Diário da República, 2.ª série, n.º 109, de 6 de junho de 2025).
 
-Teresa Maria Pereira Lages, assistente operacional do Instituto Mercados Públicos do Imobiliário e da Construção;
+[nome], assistente operacional do Instituto Mercados Públicos do Imobiliário e da Construção;
 
-Joaquim Silva Ferreira, assistente operacional do Município de Abrantes.
+[nome], assistente operacional do Município de Abrantes.
 
 2025-06-30. - O Diretor Central, Vasco Sérgio Costa.
 

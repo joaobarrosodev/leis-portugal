@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Portaria n.º 469/2004 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 3, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Maria Teresa Maneira Frescata, assistente principal da carreira técnica superior de saúde, a exercer, em regime de gestão corrente, o cargo de chefe de divisão no Subgrupo Hospitalar dos Capuchos e Desterro, reúne os requisitos necessários para acesso à categoria de assessor superior da carreira técnica superior de saúde e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar:
+Considerando que a licenciada [nome], assistente principal da carreira técnica superior de saúde, a exercer, em regime de gestão corrente, o cargo de chefe de divisão no Subgrupo Hospitalar dos Capuchos e Desterro, reúne os requisitos necessários para acesso à categoria de assessor superior da carreira técnica superior de saúde e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Saúde, que seja criado no quadro de pessoal do Subgrupo Hospitalar dos Capuchos e Desterro, aprovado pela [Portaria n.º 10/95](https://diariodarepublica.pt/dr/detalhe/portaria/10-1995-367244), de 6 de Janeiro, um lugar de assessor superior da carreira técnica superior de saúde, ramo de farmácia, a extinguir quando vagar.
 

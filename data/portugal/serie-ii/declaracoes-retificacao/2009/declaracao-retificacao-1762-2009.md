@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1762/2009
 
-Por ter saído com inexactidão no despacho n.º 9087/2009, publicado no Diário da República, n.º 64 de 1 de Abril de 2009, onde se lê " Maria da Glória Vieira de Carvalho Baptista Reis, de ler-se " Maria da Glória Vieira de Carvalho"
+Por ter saído com inexactidão no despacho n.º 9087/2009, publicado no Diário da República, n.º 64 de 1 de Abril de 2009, onde se lê " [nome], de ler-se " [nome]"
 
 Referência do Acto: 20 158/5919, publicado no Diário da República, n.º 64 2.ª série de 1 de Abril de 2009
 

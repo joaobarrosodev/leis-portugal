@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181459053:por
 title: Portaria n.º 422/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 3.ª classe, a Paula Cristina da Silva Lourenço Simões Alves
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 3.ª classe, a [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Revelou sempre total disponibilidade no desempenho das suas funções, demonstra
 
 Tendo acumulado as funções de secretária pessoal com as funções de apoio aos membros do Gabinete com grande empenho, demonstrou sempre enorme competência e zelo, forte sentido de serviço público, revelando ainda grande dinamismo e afabilidade, fatores que muito contribuíram para a excelência das relações humanas e profissionais do Gabinete do Secretário de Estado Adjunto e da Defesa Nacional, bem como para a relação profícua com os restantes gabinetes ministeriais do Governo.
 
-Pelas qualidades demonstradas, considero ser de inteira justiça dar público testemunho do apreço e forma excecionalmente meritória como Paula Cristina Alves soube sempre interpretar e executar as tarefas que lhe foram cometidas, de cuja ação resultou um importante apoio para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas qualidades demonstradas, considero ser de inteira justiça dar público testemunho do apreço e forma excecionalmente meritória como [nome] soube sempre interpretar e executar as tarefas que lhe foram cometidas, de cuja ação resultou um importante apoio para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
 Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 3.ª classe, a Paula Cristina da Silva Lourenço Simões Alves.
 

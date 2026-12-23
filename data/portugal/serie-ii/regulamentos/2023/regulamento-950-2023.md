@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -431,7 +433,7 @@ b) Dados dos titulares de responsabilidades parentais: Nome, NIF, grau de parent
 
 7 - Os titulares singulares têm direito ao acesso, retificação, oposição e apagamento dos dados fornecidos, com as limitações previstas no RGPD, bem como à reclamação junto da Comissão Nacional de Proteção de Dados ou outra entidade de controlo competente.
 
-8 - Qualquer reclamação deverá ser dirigida ao Encarregado de Proteção de Dados da Câmara Municipal de Odivelas, através dos seguintes meios: endereço eletrónico protecaodedados@cm-odivelas.pt, via endereço postal para a morada Avenida Amália Rodrigues, n.º 27, 6.º piso, Urbanização da Ribeirada, 2675-432 Odivelas, ou contacto telefónico 219320912.
+8 - Qualquer reclamação deverá ser dirigida ao Encarregado de Proteção de Dados da Câmara Municipal de Odivelas, através dos seguintes meios: endereço eletrónico protecaodedados@cm-odivelas.pt, via endereço postal para a morada Avenida Amália Rodrigues, n.º 27, 6.º piso, Urbanização da Ribeirada, 2675-432 Odivelas, ou contacto telefónico [número].
 
 ###### Artigo 23.º — Pedidos de esclarecimentos e reclamações
 

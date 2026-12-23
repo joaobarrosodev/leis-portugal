@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Regulamento n.º 858/2021
 
-Isaltino Afonso Morais, licenciado em Direito, presidente da Câmara Municipal de Oeiras:
+[nome], licenciado em Direito, presidente da Câmara Municipal de Oeiras:
 
 Faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 09, realizada em 13 de julho de 2021, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 16 de junho de 2021, o Regulamento Municipal de Atribuição de Bolsas de Estudo a Docentes e que seguidamente se transcreve:
 
@@ -204,7 +206,7 @@ g) Comprovativos de quaisquer rendimentos que, não tendo sido abrangidos pela d
 
 4 - Os candidatos podem anexar outras informações adicionais que considerem relevantes para apreciação da sua candidatura.
 
-5 - Quando, por motivos não imputáveis ao candidato, o mesmo não consiga entregar todos os documentos previstos no presente artigo dentro do prazo de candidatura, a mesma poderá ser admitida condicionalmente, caso em que poderão ser entregues os documentos em falta no prazo máximo de 10 dias úteis, para o correio eletrónico de@oeiras.pt, sob pena de indeferimento liminar da respetiva candidatura.
+5 - Quando, por motivos não imputáveis ao candidato, o mesmo não consiga entregar todos os documentos previstos no presente artigo dentro do prazo de candidatura, a mesma poderá ser admitida condicionalmente, caso em que poderão ser entregues os documentos em falta no prazo máximo de 10 dias úteis, para o correio eletrónico [número], sob pena de indeferimento liminar da respetiva candidatura.
 
 ### CAPÍTULO III — Análise e decisão
 
@@ -288,7 +290,7 @@ Classificação B = (0,2 x B1) + (0,25 x B2) + (0,3 x B3) + (1,5 x B4) + (1 x B5
 
 2 - Não havendo alteração ao projeto de decisão, a decisão definitiva é proferida no prazo de 5 dias úteis.
 
-3 - Qualquer reclamação deve ser apresentada por escrito no prazo de 15 dias úteis, a contar da data da publicitação, devendo ser dirigida ao Presidente da Câmara Municipal e entregues no Departamento de Educação ou através do endereço de@oeiras.pt.
+3 - Qualquer reclamação deve ser apresentada por escrito no prazo de 15 dias úteis, a contar da data da publicitação, devendo ser dirigida ao Presidente da Câmara Municipal e entregues no Departamento de Educação ou através do endereço [número].
 
 ### CAPÍTULO IV — Condições de atribuição e manutenção das bolsas de estudo
 

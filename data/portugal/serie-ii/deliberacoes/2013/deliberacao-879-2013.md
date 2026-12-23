@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ validation:
 
 Delegação de competências
 
-Nos termos dos n.os 1 e 2 do artigo 35.º e dos artigos 36.º e 37.º do Código do Procedimento Administrativo e no âmbito das competências referidas no artigo 3.º do [Decreto-Lei n.º 22/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2012-543922), de 30 de janeiro, bem como, no uso das competências conferidas pelo artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com a nova redação do [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de abril, artigo 3.º do Decreto-Lei n.º.40/2011, de 22 de março, artigos 109.º e 110.º do Código dos Contratos Públicos aprovado pelo Decreto-Lei n.18/2008, de 29 de janeiro, o Conselho Diretivo delibera delegar na diretora executiva do Agrupamento de Centros de Saúde do Alentejo Central - Dra. Teresa Maria Miguens de Sousa Machado Caldas de Almeida, as competências para a prática dos seguintes atos no âmbito do serviço desconcentrado:
+Nos termos dos n.os 1 e 2 do artigo 35.º e dos artigos 36.º e 37.º do Código do Procedimento Administrativo e no âmbito das competências referidas no artigo 3.º do [Decreto-Lei n.º 22/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2012-543922), de 30 de janeiro, bem como, no uso das competências conferidas pelo artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com a nova redação do [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de abril, artigo 3.º do Decreto-Lei n.º.40/2011, de 22 de março, artigos 109.º e 110.º do Código dos Contratos Públicos aprovado pelo Decreto-Lei n.18/2008, de 29 de janeiro, o Conselho Diretivo delibera delegar na diretora executiva do Agrupamento de Centros de Saúde do Alentejo Central - Dra. [nome], as competências para a prática dos seguintes atos no âmbito do serviço desconcentrado:
 
 No âmbito da gestão dos recursos humanos do agrupamento de centros de saúde (ACES):
 

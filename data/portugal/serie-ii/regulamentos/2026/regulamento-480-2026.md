@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2342,7 +2344,7 @@ b) Implementar ações de proteção dos sistemas dunares;
 
 c) Articular com a Capitania do Porto de Peniche sobre gestão de águas balneares e proteção dos sistemas dunares;
 
-d) Propor medidas de melhoria das águas balneares e coordenar as candidaturas, campanhas, e ações necessárias à atribuição dos galardões das Bandeiras Azul, da Praia Acessível e da Praia Saudável;
+d) Propor medidas de melhoria das águas balneares e coordenar as candidaturas, campanhas, e ações necessárias à atribuição dos galardões das Bandeiras Azul, da [nome];
 
 e) Emitir pareceres sobre concessões, eventos e atividades a realizar em águas balneares;
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ O presente Regulamento visa igualmente definir um conjunto de regras mais adequa
 
 Não há custos a apontar.
 
-Este regulamento esteve em consulta pública por 30 dias e foi aprovado por despacho da Presidente do ISEP, Prof.ª Doutora Maria João Viamonte, nos termos do previstos na alínea b) do n.º 1 do artigo 12.º dos Estatutos do ISEP ([Despacho n.º 2863/2018](https://diariodarepublica.pt/dr/detalhe/despacho/2863-2018-114885168), de 20 de março).
+Este regulamento esteve em consulta pública por 30 dias e foi aprovado por despacho da Presidente do ISEP, Prof.ª [nome], nos termos do previstos na alínea b) do n.º 1 do artigo 12.º dos Estatutos do ISEP ([Despacho n.º 2863/2018](https://diariodarepublica.pt/dr/detalhe/despacho/2863-2018-114885168), de 20 de março).
 
 1 de outubro de 2020. - A Presidente do ISEP, Doutora Maria João Viamonte.
 

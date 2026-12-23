@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Deliberação n.º 479/2010
 
-Luís Miguel Carraça Franco (Dr.), na qualidade de Presidente da Câmara Municipal de Alcochete, torna públicas, nos termos e para efeitos do disposto no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, as deliberações tomadas pela autarquia à qual preside nas suas reuniões de, respectivamente, 11/11/2009 e 23/12/2009, as quais passa a transcrever conforme patentes em Acta:
+[nome] (Dr.), na qualidade de Presidente da Câmara Municipal de Alcochete, torna públicas, nos termos e para efeitos do disposto no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, as deliberações tomadas pela autarquia à qual preside nas suas reuniões de, respectivamente, 11/11/2009 e 23/12/2009, as quais passa a transcrever conforme patentes em Acta:
 
 Reunião de Câmara de 2009.11.11:
 
@@ -148,7 +150,7 @@ Construção do centro escolar de S. Francisco;
 
 Construção do centro escolar da Quebrada.
 
-Pelo senhor Vereador José Luís Alfélua foi apresentada a seguinte proposta:
+Pelo senhor [nome] foi apresentada a seguinte proposta:
 
 «De acordo com a informação técnica da Divisão de Obras Municipais e Rede Viária, n.º 200/09, referente ao supra mencionado assunto, propõe-se à aprovação da Câmara Municipal o seguinte:
 

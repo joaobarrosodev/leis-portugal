@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1121/2006
 
-Por deliberação do conselho de administração do Centro Hospitalar do Médio Tejo, E. P. E., de 6 de Julho de 2006, Paula Cristina da Costa Damas e Sara Maria Velez Andrade foram nomeadas, mediante concurso, técnicas principais de cardiopneumologia do Centro Hospitalar do Médio Tejo, E. P. E. (Unidade de Torres Novas).
+Por deliberação do conselho de administração do Centro Hospitalar do Médio Tejo, E. P. E., de 6 de Julho de 2006, [nome] foram nomeadas, mediante concurso, técnicas principais de cardiopneumologia do Centro Hospitalar do Médio Tejo, E. P. E. (Unidade de Torres Novas).
 
 27 de Julho de 2006. - O Vogal Executivo, João M. R. Vaz Rico.

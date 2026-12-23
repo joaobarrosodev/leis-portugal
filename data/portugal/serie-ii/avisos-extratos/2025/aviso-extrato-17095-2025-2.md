@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,122 +97,122 @@ Caraterização dos postos de trabalho: Funções de natureza executiva, de car�
 
 | Município | Nome dos profissionais | Carreira/Categoria | Nível Remuneratório | Data produção efeitos |
 | --- | --- | --- | --- | --- |
-| Alcanena | Graziela Laurinda Mendes Baptista | Assistente operacional | 5 | 01/10/2023 |
-| Alcanena | Maria Fernanda de Magalhães dos Santos | Assistente operacional | 5 | 01/10/2023 |
-| Alcanena | Maria Isabel Coelho Faustino Martins | Assistente operacional | 5 | 01/10/2023 |
-| Alcanena | Maria Lurdes Fonseca Reis Costa | Assistente operacional | 5 | 01/10/2023 |
-| Alcanena | Paulo Alexandre Costa Fonseca | Assistente operacional | 5 | 01/10/2023 |
-| Almada | Ana Paula Silva Figueiredo | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Ana Maria Luz Candeias Santos | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Ana Paula Moita Cruz | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Anabela Maria Leonor Vultos | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Anabela Vieira Firmino Martins | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Andrea Olívia Franco Teixeira | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | António Nelson Batista Ximenes Aguiar | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Aurora Maria Correia Salvador | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Cláudia Fernandes Sousa | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Cláudia Maria Martins Ramos Zacarias | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Deolinda Efigénia Paulo Pinheiro | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Fernanda Conceição Cordeiro Santos | Assistente operacional | 7 | 01/10/2023 |
-| Amadora | Fernando Alberto Lopes de Oliveira Mendes | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Helder Rodrigues Verdades | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Isabel Maria Fernandes Campos | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | João Pedro Freire Dias | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | José Carlos Tavares Rodrigues | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Maria Céu Antunes Simões | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Maria Conceição Cabrita Dolores Soares Pimenta | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Maria Conceição Lopes Chorão Moreira | Assistente operacional | 6 | 01/10/2023 |
-| Amadora | Maria Fátima Mantas Alves Santos | Assistente operacional | 7 | 01/10/2023 |
-| Amadora | Maria Lurdes Dias Ferreira | Assistente operacional | 6 | 01/10/2023 |
-| Amadora | Maria Manuela Abranches Sá Silveira Teixeira | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Olga Santos Bunicenha Leal | Assistente operacional | 5 | 01/10/2023 |
-| Amadora | Olívia Prazeres Lourenço Maciel | Assistente operacional | 6 | 01/10/2023 |
-| Amadora | Sónia Helena Varela Monteiro | Assistente operacional | 5 | 01/10/2023 |
-| Chamusca | Ana Maria Ferreira Rocha Antunes | Assistente operacional | 5 | 01/05/2024 |
-| Chamusca | Clarisse Andreia Ferreira Nunes | Assistente operacional | 5 | 01/05/2024 |
-| Chamusca | Inês Margarida Oliveira Garcia | Assistente operacional | 5 | 01/05/2024 |
-| Chamusca | Mafalda Maria Lopes Ferreira Teodósio | Assistente operacional | 5 | 01/05/2024 |
-| Chamusca | Maria Conceição Branco António | Assistente operacional | 5 | 01/05/2024 |
-| Chamusca | Maria Vitória Braz Amaro Santos Guilherme | Assistente operacional | 5 | 01/05/2024 |
-| Chamusca | Paulo Jorge Fernandes Serrandario | Assistente operacional | 5 | 01/05/2024 |
-| Chamusca | Susana Cristina Ferreira André | Assistente operacional | 5 | 01/05/2024 |
-| Chamusca | Vera Isabel Azevedo Cunha | Assistente operacional | 5 | 01/05/2024 |
-| Loures | Aida Maria Alvina Castro Soromenho Sousa | Assistente operacional | 5 | 01/10/2024 |
-| Loures | Cremilde da Costa | Assistente operacional | 6 | 01/10/2024 |
-| Loures | Edite Maria Neves Alves Pereira | Assistente operacional | 5 | 01/10/2024 |
-| Loures | Elisabete Maria Rodrigues Santos Silva | Assistente operacional | 5 | 01/10/2024 |
-| Loures | Filomena Maria Rodrigues Martins Pinho Ferreira | Assistente operacional | 5 | 01/10/2024 |
-| Loures | Helena Maria Moraes Santos Correia Tomás | Assistente operacional | 5 | 01/10/2024 |
-| Loures | Jorge Cavaco Nunes | Assistente operacional | 5 | 01/10/2024 |
-| Loures | Júlia América Cardoso Pereira Oliveira | Assistente operacional | 5 | 01/10/2024 |
-| Loures | Luís Miguel Pinho Jorge | Assistente operacional | 5 | 01/10/2024 |
-| Loures | Maria Alice Simões Martins Monteiro | Assistente operacional | 9 | 01/10/2024 |
-| Loures | Maria Lurdes Magalhães Santos Marques | Assistente operacional | 5 | 01/10/2024 |
-| Loures | Mónica Isabel Ramos Hilário | Assistente operacional | 5 | 01/10/2024 |
-| Loures | Orlando Francisco Caldeira | Assistente operacional | 5 | 01/10/2024 |
-| Loures | Paula Alexandra Assunção Marques Teixeira | Assistente operacional | 5 | 01/10/2024 |
-| Loures | Paula Cristina Mesquita Gomes Coelho | Assistente operacional | 5 | 01/10/2024 |
-| Loures | Raul Filipe Moreira Abreu | Assistente operacional | 5 | 01/10/2024 |
-| Loures | Rita Rosado Gerardo | Assistente operacional | 5 | 01/10/2024 |
-| Loures | Ruben Filipe Rosado Ramos | Assistente operacional | 5 | 01/10/2024 |
-| Loures | Sónia Alexandra Mendes Gato | Assistente operacional | 5 | 01/10/2024 |
-| Loures | Zélia Celina Trindade Lima | Assistente operacional | 5 | 01/10/2024 |
-| Mação | Ana Maria Marques Eira | Assistente operacional | 6 | 01/11/2023 |
-| Mação | Cláudia Cristina Jesus Alves | Assistente operacional | 5 | 01/11/2023 |
-| Mação | Marta Isabel Santos Rosa | Assistente operacional | 5 | 01/11/2023 |
-| Mação | Olívia Marques Cristóvão Alves | Assistente operacional | 6 | 01/11/2023 |
-| Montijo | Élia Lucrécia Veríssimo Chambel | Assistente operacional | 5 | 01/10/2023 |
-| Montijo | João Paulo Santos Galvão | Assistente operacional | 5 | 01/10/2023 |
-| Montijo | Maria Clara Torres Soares Neto | Assistente operacional | 5 | 01/10/2023 |
-| Montijo | Mariana de Lourdes Ferreira Serrano de Jesus | Assistente operacional | 5 | 01/10/2023 |
-| Montijo | Sónia Ronise Morgado dos Santos Gil | Assistente operacional | 5 | 01/10/2023 |
-| Peniche | Ana Sofia Santos Ferreira | Assistente operacional | 5 | 01/03/2024 |
-| Peniche | Isabel Maria Inácio Correia | Assistente operacional | 5 | 01/03/2024 |
-| Peniche | João Carlos Carmo Carapeto | Assistente operacional | 5 | 01/03/2024 |
-| Peniche | Maria Teresa Pitau Félix | Assistente operacional | 5 | 01/03/2024 |
-| Peniche | Otília Maria Vieira Figueiredo Nunes | Assistente operacional | 5 | 01/03/2024 |
-| Peniche | Paula Alexandra Henriques Teixeira | Assistente operacional | 5 | 01/03/2024 |
-| Rio Maior | Adriana José Fernandes | Assistente operacional | 5 | 01/03/2024 |
-| Rio Maior | Amílcar Santos Ribeiro | Assistente operacional | 11 | 01/03/2024 |
-| Rio Maior | Ana Bela Conceição Carvalho Gonçalves | Assistente operacional | 6 | 01/03/2024 |
-| Rio Maior | Ana Isabel Martins Clemente | Assistente operacional | 5 | 01/03/2024 |
-| Rio Maior | Cláudia Isabel Carvalho Gonçalves | Assistente operacional | 5 | 01/03/2024 |
-| Rio Maior | Maria Fátima Lopes Vieira David | Assistente operacional | 5 | 01/03/2024 |
-| Rio Maior | Mariana Justino Faustino | Assistente operacional | 5 | 01/03/2024 |
-| Rio Maior | Sandra Margarida Duarte Santos | Assistente operacional | 5 | 01/03/2024 |
-| Rio Maior | Vânia Sofia Cordeiro de Jesus | Assistente operacional | 5 | 01/03/2024 |
-| Salvaterra de Magos | Ana Isabel Oliveira Sousa | Assistente operacional | 5 | 01/01/2024 |
-| Salvaterra de Magos | Carla Susana Pinheiro Ferreira | Assistente operacional | 5 | 01/01/2024 |
-| Salvaterra de Magos | Isabel Maria Almeida Travessa Fernandes | Assistente operacional | 5 | 01/01/2024 |
-| Salvaterra de Magos | Joaquim António Dores Vinagre | Assistente operacional | 5 | 01/01/2024 |
-| Salvaterra de Magos | Maria José Gomes Oliveira | Assistente operacional | 5 | 01/01/2024 |
-| Salvaterra de Magos | Maria Lurdes Ramalho Conceição | Assistente operacional | 5 | 01/01/2024 |
-| Salvaterra de Magos | Maria Manuel Silva Ferreira Cardoso Caçador | Assistente operacional | 5 | 01/01/2024 |
-| Salvaterra de Magos | Maria Teresa Esperança Ribeiro | Assistente operacional | 7 | 01/01/2024 |
-| Salvaterra de Magos | Ofélia Maria Potra | Assistente operacional | 5 | 01/01/2024 |
-| Salvaterra de Magos | Paulina Maria Oliveira Lobo Ferreira | Assistente operacional | 5 | 01/01/2024 |
-| Santarém | Ana Paula Madeira Frois | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Ana Rosa Mendes Ferreira | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Ana Teresa Rodrigues Antunes Santos | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Beatriz Margarida Carlos Dias Picoto Duque | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Carla Maria de Matos Gomes da Costa | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Cláudia Madalena Mendes Duarte | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Dário João Neves Raimundo | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Francisco Miguel Torrinha Tomé | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Isabel Maria de Jesus Marques Soeiro | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Isabel Maria Encarnação Gargate Silva | Assistente operacional | 6 | 01/11/2023 |
-| Santarém | Lénia Fátima Silva Martins | Assistente operacional | 10 | 01/11/2023 |
-| Santarém | Lisete Maria Oliveira Martinho Oliveira | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Maria Augusta Menino Monteiro Pedro Diogo | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Maria Bernardina Ribeiro Correia Barreiros | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Maria Manuela Cordeiro Duarte Parreira | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Maria Manuela Delfina Silvestre Cravina | Assistente operacional | 6 | 01/11/2023 |
-| Santarém | Maria Virgínia Ferreira Fernandes Malaca | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Paulo Jorge Ferreira Batista | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Sandra Isabel Martins da Silva | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Susana Isabel da Silva Ferreira | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Vera Lisa Petulante Jorge | Assistente operacional | 5 | 01/11/2023 |
-| Santarém | Vítor Manuel Gomes Oliveira | Assistente operacional | 5 | 01/11/2023 |
+| Alcanena | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Alcanena | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Alcanena | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Alcanena | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Alcanena | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Almada | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 7 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 6 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 7 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 6 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 6 | 01/10/2023 |
+| Amadora | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Chamusca | [nome] | Assistente operacional | 5 | 01/05/2024 |
+| Chamusca | [nome] | Assistente operacional | 5 | 01/05/2024 |
+| Chamusca | [nome] | Assistente operacional | 5 | 01/05/2024 |
+| Chamusca | [nome] | Assistente operacional | 5 | 01/05/2024 |
+| Chamusca | [nome] | Assistente operacional | 5 | 01/05/2024 |
+| Chamusca | [nome] | Assistente operacional | 5 | 01/05/2024 |
+| Chamusca | [nome] | Assistente operacional | 5 | 01/05/2024 |
+| Chamusca | [nome] | Assistente operacional | 5 | 01/05/2024 |
+| Chamusca | [nome] | Assistente operacional | 5 | 01/05/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 6 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 9 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Loures | [nome] | Assistente operacional | 5 | 01/10/2024 |
+| Mação | [nome] | Assistente operacional | 6 | 01/11/2023 |
+| Mação | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Mação | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Mação | [nome] | Assistente operacional | 6 | 01/11/2023 |
+| Montijo | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Montijo | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Montijo | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Montijo | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Montijo | [nome] | Assistente operacional | 5 | 01/10/2023 |
+| Peniche | [nome] | Assistente operacional | 5 | 01/03/2024 |
+| Peniche | [nome] | Assistente operacional | 5 | 01/03/2024 |
+| Peniche | [nome] | Assistente operacional | 5 | 01/03/2024 |
+| Peniche | [nome] | Assistente operacional | 5 | 01/03/2024 |
+| Peniche | [nome] | Assistente operacional | 5 | 01/03/2024 |
+| Peniche | [nome] | Assistente operacional | 5 | 01/03/2024 |
+| Rio Maior | [nome] | Assistente operacional | 5 | 01/03/2024 |
+| Rio Maior | [nome] | Assistente operacional | 11 | 01/03/2024 |
+| Rio Maior | [nome] | Assistente operacional | 6 | 01/03/2024 |
+| Rio Maior | [nome] | Assistente operacional | 5 | 01/03/2024 |
+| Rio Maior | [nome] | Assistente operacional | 5 | 01/03/2024 |
+| Rio Maior | [nome] | Assistente operacional | 5 | 01/03/2024 |
+| Rio Maior | [nome] | Assistente operacional | 5 | 01/03/2024 |
+| Rio Maior | [nome] | Assistente operacional | 5 | 01/03/2024 |
+| Rio Maior | [nome] | Assistente operacional | 5 | 01/03/2024 |
+| Salvaterra de Magos | [nome] | Assistente operacional | 5 | 01/01/2024 |
+| Salvaterra de Magos | [nome] | Assistente operacional | 5 | 01/01/2024 |
+| Salvaterra de Magos | [nome] | Assistente operacional | 5 | 01/01/2024 |
+| Salvaterra de Magos | [nome] | Assistente operacional | 5 | 01/01/2024 |
+| Salvaterra de Magos | [nome] | Assistente operacional | 5 | 01/01/2024 |
+| Salvaterra de Magos | [nome] | Assistente operacional | 5 | 01/01/2024 |
+| Salvaterra de Magos | [nome] | Assistente operacional | 5 | 01/01/2024 |
+| Salvaterra de Magos | [nome] | Assistente operacional | 7 | 01/01/2024 |
+| Salvaterra de Magos | [nome] | Assistente operacional | 5 | 01/01/2024 |
+| Salvaterra de Magos | [nome] | Assistente operacional | 5 | 01/01/2024 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 6 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 10 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 6 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
+| Santarém | [nome] | Assistente operacional | 5 | 01/11/2023 |
 
 7 de maio de 2025. - O Vogal do Conselho Diretivo da ARSLVT, I. P., Nuno Venade.
 

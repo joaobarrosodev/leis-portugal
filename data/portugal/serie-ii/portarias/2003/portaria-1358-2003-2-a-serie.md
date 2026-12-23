@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,12 +99,12 @@ validation:
 
 # Portaria n.º 1358/2003 (2.ª série)
 
-Portaria n.º 1358/2003 (2.ª série). - Pela [Portaria n.º 301/76](https://diariodarepublica.pt/dr/detalhe/portaria/301-1976-428015), de 15 de Maio, foram expropriados a Valentina Roldan Dourado os prédios rústicos denominados "Herdade do Moninho", inscrito na matriz predial rústica sob o artigo 1 da secção I-II, com a área de 673,7125 ha, e "Herdade do Corcho", inscrito na matriz predial rústica sob o artigo 3 da secção P, com a área de 345,5625 ha, e não 8,4125 ha, como se lê na referida portaria, ambos da freguesia e concelho de Mértola.
+Portaria n.º 1358/2003 (2.ª série). - Pela [Portaria n.º 301/76](https://diariodarepublica.pt/dr/detalhe/portaria/301-1976-428015), de 15 de Maio, foram expropriados a [nome] os prédios rústicos denominados "Herdade do Moninho", inscrito na matriz predial rústica sob o artigo [número] da secção I-II, com a área de 673,7125 ha, e "Herdade do Corcho", inscrito na matriz predial rústica sob o artigo [número] da secção P, com a área de 345,5625 ha, e não 8,4125 ha, como se lê na referida portaria, ambos da freguesia e concelho de Mértola.
 
-Rafael Fernando Barbosa Centeno, Maria do Amparo Barbosa Centeno Moura, Maria Manuela Barbosa Centeno, Maria Isabel Barbosa Centeno e Maria de Conceição Barbosa Centeno do Cazal Ribeiro de Carvalho, legítimos herdeiros da expropriada requereram a reversão de 373,3625 ha do prédio rústico "Herdade do Moninho" e 97,5240 ha do prédio rústico "Herdade do Corcho", nos termos do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro.
+[nome], [nome], [nome], [nome], legítimos herdeiros da expropriada requereram a reversão de 373,3625 ha do prédio rústico "Herdade do Moninho" e 97,5240 ha do prédio rústico "Herdade do Corcho", nos termos do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro.
 
-Organizado e instruído o processo administrativo, verificou-se que, entre os requerentes e os rendeiros do Estado nas áreas referidas, foram celebrados contratos de arrendamento com o mesmo objecto e que os referidos rendeiros, Francisco Vítor da Palma Guerreiro e João Fernando Palma Ferreira, declararam salvaguardados os seus direitos como rendeiros e os que lhes pudessem ser conferidos pelo [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro.
+Organizado e instruído o processo administrativo, verificou-se que, entre os requerentes e os rendeiros do Estado nas áreas referidas, foram celebrados contratos de arrendamento com o mesmo objecto e que os referidos rendeiros, [nome], declararam salvaguardados os seus direitos como rendeiros e os que lhes pudessem ser conferidos pelo [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro.
 
-Nestes termos, manda o Governo, pelo Primeiro-Ministro e pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, nos termos do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, reverter as áreas de 373,3625 ha e 97,5240 ha dos prédios rústicos "Herdade do Moninho", inscrito na matriz predial rústica sob o artigo 1 da secção I-II, e "Herdade do Corcho", inscrito na matriz predial rústica sob o artigo 3 da secção P, respectivamente, derrogando-se a parte correspondente da [Portaria n.º 301/76](https://diariodarepublica.pt/dr/detalhe/portaria/301-1976-428015), de 15 de Maio, que expropriou.
+Nestes termos, manda o Governo, pelo Primeiro-Ministro e pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, nos termos do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, reverter as áreas de 373,3625 ha e 97,5240 ha dos prédios rústicos "Herdade do Moninho", inscrito na matriz predial rústica sob o artigo [número] da secção I-II, e "Herdade do Corcho", inscrito na matriz predial rústica sob o artigo [número] da secção P, respectivamente, derrogando-se a parte correspondente da [Portaria n.º 301/76](https://diariodarepublica.pt/dr/detalhe/portaria/301-1976-428015), de 15 de Maio, que expropriou.
 
 14 de Outubro de 2003. - O Primeiro-Ministro, José Manuel Durão Barroso. - O Ministro da Agricultura, Desenvolvimento Rural e Pescas, Armando José Cordeiro Sevinate Pinto.

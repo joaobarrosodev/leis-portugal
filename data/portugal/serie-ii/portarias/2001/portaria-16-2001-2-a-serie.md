@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 16/2001 (2.ª série)
 
-Portaria n.º 16/2001 (2.ª série). - A Câmara Municipal de Vinhais solicitou a cedência do antigo Posto Fiscal de Cisterna, sito no lugar de Tapada, freguesia de Quirás, concelho de Vinhais, inscrito na matriz predial urbana da freguesia de Quirás sob o artigo 272, descrito na Conservatória do Registo Predial de Vinhais sob o n.º 00183/130598 e registado a favor do Estado pela inscrição G-1.
+Portaria n.º 16/2001 (2.ª série). - A Câmara Municipal de Vinhais solicitou a cedência do antigo Posto Fiscal de Cisterna, sito no lugar de Tapada, freguesia de Quirás, concelho de Vinhais, inscrito na matriz predial urbana da freguesia de Quirás sob o artigo [número], descrito na Conservatória do Registo Predial [nome] sob o n.º [número] e registado a favor do Estado pela inscrição G-1.
 
 Assim:
 

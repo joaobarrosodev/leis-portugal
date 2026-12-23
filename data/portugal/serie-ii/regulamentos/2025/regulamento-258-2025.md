@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,11 +136,11 @@ Nota Justificativa
 
 As práticas culturais são indispensáveis ao desenvolvimento equilibrado da sociedade e reconhecidas como uma condição elementar da educação/formação e vivência social dos cidadãos, considerando-se assim fundamental e estruturante, independentemente da idade, sexo, condição social, habilitações académicas ou demais fatores de diversidade.
 
-O Centro Cultural Gil Vicente, adiante designado CCGV, enquanto espaço privilegiado para a prática cultural, constitui-se como local de difusão e de promoção de atividades no âmbito do que acima se refere. Tem como finalidade a apresentação ao público de eventos de qualidade nas diversas áreas culturais, nomeadamente, música, teatro, dança, cinema, entre outras, bem como qualquer outro tipo de iniciativas de caráter didático e/ou social, como por exemplo, conferências, reuniões, encontros ou congressos. Nesse sentido, o CCGV é também utilizado para eventos levados a cabo por entidades terceiras, que possam, de alguma forma, contribuir para a dinamização cultural, social e artística do município.
+O Centro Cultural Gil [nome], adiante designado CCGV, enquanto espaço privilegiado para a prática cultural, constitui-se como local de difusão e de promoção de atividades no âmbito do que acima se refere. Tem como finalidade a apresentação ao público de eventos de qualidade nas diversas áreas culturais, nomeadamente, música, teatro, dança, cinema, entre outras, bem como qualquer outro tipo de iniciativas de caráter didático e/ou social, como por exemplo, conferências, reuniões, encontros ou congressos. Nesse sentido, o CCGV é também utilizado para eventos levados a cabo por entidades terceiras, que possam, de alguma forma, contribuir para a dinamização cultural, social e artística do município.
 
 Trata-se de uma infraestrutura composta por um diversificado conjunto de espaços e dotada de vários equipamentos técnicos, tendo em vista não só a dinamização do sector cultural, como o acesso em condições de igualdade por toda a população.
 
-O Centro Cultural Gil Vicente, assim chamado em homenagem e perpetuação da relação histórica e afetiva de Gil Vicente, à Vila e Concelho de Sardoal, a qual se reflete ainda na memória coletiva do povo e na sua tradição cultural, assenta em três grandes vetores:
+O Centro Cultural Gil [nome], assim chamado em homenagem e perpetuação da relação histórica e afetiva de [nome], à Vila e Concelho de Sardoal, a qual se reflete ainda na memória coletiva do povo e na sua tradição cultural, assenta em três grandes vetores:
 
 a) Promoção e apresentação de programas culturais de carácter regular;
 
@@ -156,7 +158,7 @@ Tem por base o disposto no artigo 241.º da Constituição da República Portugu
 
 ###### Artigo 1.º — Objeto
 
-§ Único - O presente Regulamento estabelece as normas de utilização e funcionamento do Centro Cultural Gil Vicente (CCGV), propriedade do Município de Sardoal, infraestrutura que visa desenvolver e facilitar o acesso à cultura, informação, educação e ao lazer, contribuindo para dinamizar e elevar o nível cultural e qualidade de vida dos cidadãos do concelho de Sardoal.
+§ Único - O presente Regulamento estabelece as normas de utilização e funcionamento do Centro Cultural Gil [nome] (CCGV), propriedade do Município de Sardoal, infraestrutura que visa desenvolver e facilitar o acesso à cultura, informação, educação e ao lazer, contribuindo para dinamizar e elevar o nível cultural e qualidade de vida dos cidadãos do concelho de Sardoal.
 
 ###### Artigo 2.º — Finalidade
 

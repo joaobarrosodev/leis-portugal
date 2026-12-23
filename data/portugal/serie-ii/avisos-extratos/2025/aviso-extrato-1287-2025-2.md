@@ -4,7 +4,7 @@ id: pt:dre:903592228:por
 title: Aviso (extrato) n.º 1287/2025/2
 short_title: null
 summary: Consolidação da mobilidade intercarreiras, na carreira geral unicategorial de «técnico superior», no mapa de pessoal
-  da Autoridade para as Condições do Trabalho (ACT), da trabalhadora Janete Cristina Rocha Torrinha Coelho.
+  da Autoridade para as Condições do Trabalho (ACT), da trabalhadora [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Aviso (extrato) n.º 1287/2025/2
 
-Nos termos da alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, após a emissão dos pareceres prévios favoráveis do Secretário de Estado do Trabalho, de 26 de novembro de 2024, e do Diretor de Departamento de Regimes Jurídicos de Emprego da Direção-Geral da Administração e do Emprego Público (DGAEP), de 22 de dezembro de 2024, foi autorizada a consolidação definitiva da mobilidade intercarreiras, na carreira geral unicategorial de «Técnico Superior», no mapa de pessoal da Autoridade para as Condições do Trabalho (ACT), da trabalhadora Janete Cristina Rocha Torrinha Coelho, nos termos dos n.os1 e 3 do artigo 99.º-A da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, ficando integrada na 1.ª posição da referida carreira, no nível remuneratório 16 da Tabela Remuneratória Única (TRU), com efeitos a 01 de janeiro de 2024, tendo sido celebrado o respetivo contrato em funções públicas por tempo indeterminado.
+Nos termos da alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, após a emissão dos pareceres prévios favoráveis do Secretário de Estado do Trabalho, de 26 de novembro de 2024, e do Diretor de Departamento de Regimes Jurídicos de Emprego da Direção-Geral da Administração e do Emprego Público (DGAEP), de 22 de dezembro de 2024, foi autorizada a consolidação definitiva da mobilidade intercarreiras, na carreira geral unicategorial de «Técnico Superior», no mapa de pessoal da Autoridade para as Condições do Trabalho (ACT), da trabalhadora [nome], nos termos dos n.os1 e 3 do artigo 99.º-A da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, ficando integrada na 1.ª posição da referida carreira, no nível remuneratório 16 da Tabela Remuneratória Única (TRU), com efeitos a 01 de janeiro de 2024, tendo sido celebrado o respetivo contrato em funções públicas por tempo indeterminado.
 
 8 de janeiro de 2025. - A Subinspetora-Geral da ACT, Cristina Maria Gonçalves Rodrigues.
 

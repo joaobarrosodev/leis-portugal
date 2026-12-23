@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,7 +210,7 @@ j) Decidir recursos hierárquicos de decisões proferidas ao abrigo da [Lei n.º
 
 3 - Nos casos de ausência, falta ou impedimento, o Presidente do Conselho Diretivo, Pedro Portugal Gaspar é substituído, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do Conselho Diretivo.
 
-4 - Atribuir ao Vogal do Conselho Diretivo, César Nuno da Costa Teixeira, os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
+4 - Atribuir ao Vogal do Conselho Diretivo, [nome], os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
 
 a) Departamento de Sistemas de Informação (DSI):
 
@@ -260,9 +262,9 @@ e) Autorizar a inscrição e a participação de funcionários, agentes e outros
 
 f) Autorizar a realização de despesas até ao limite de 20.000 € (vinte mil euros), incluindo no âmbito da celebração de contratos públicos de empreitada, aquisição ou locação de bens e serviços, ou outros, ao abrigo dos artigos 36.º, 73.º e 109.º, n.os1 e 3, do Código dos Contratos Públicos e do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual.
 
-7 - Nos casos de ausência, falta ou impedimento, o Vogal do Conselho Diretivo, César Nuno da Costa Teixeira, é substituído, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do conselho diretivo ou pelo Presidente do conselho diretivo.
+7 - Nos casos de ausência, falta ou impedimento, o Vogal do Conselho Diretivo, [nome], é substituído, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do conselho diretivo ou pelo Presidente do conselho diretivo.
 
-8 - Atribuir ao Vogal do Conselho Diretivo, Paulo Jorge da Silva Henriques, os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
+8 - Atribuir ao Vogal do Conselho Diretivo, [nome], os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
 
 a) Departamento Jurídico (DJUR):
 
@@ -320,9 +322,9 @@ e) Autorizar a inscrição e a participação de funcionários, agentes e outros
 
 f) Autorizar a realização de despesas até ao limite de 20.000€ (vinte mil euros), incluindo no âmbito da celebração de contratos públicos de empreitada, aquisição ou locação de bens e serviços, ou outros, ao abrigo dos artigos 36.º, 73.º e 109.º, n.os1 e 3, do Código dos Contratos Públicos e do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual;
 
-11 - Nos casos de ausência, falta ou impedimento, o Vogal do Conselho Diretivo, Paulo Jorge da Silva Henriques, é substituído, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do Conselho Diretivo ou pelo Presidente do Conselho Diretivo.
+11 - Nos casos de ausência, falta ou impedimento, o Vogal do Conselho Diretivo, [nome], é substituído, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do Conselho Diretivo ou pelo Presidente do Conselho Diretivo.
 
-12 - Atribuir à Vogal do Conselho Diretivo, Vera Mónica Egreja Correia Barracho, os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
+12 - Atribuir à Vogal do Conselho Diretivo, [nome], os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
 
 a) Departamento de Integração de Migrantes (DIM):
 
@@ -364,7 +366,7 @@ e) Autorizar a inscrição e a participação de funcionários, agentes e outros
 
 f) Autorizar a realização de despesas até ao limite de 20.000€ (vinte mil euros), incluindo no âmbito da celebração de contratos públicos de empreitada, aquisição ou locação de bens e serviços, ou outros, ao abrigo dos artigos 36.º, 73.º e 109.º, n.os1 e 3, do Código dos Contratos Públicos e do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual.
 
-14 - Nos casos de ausência, falta ou impedimento, a Vogal do Conselho Diretivo, Vera Mónica Egreja Correia Barracho, é substituída, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do conselho diretivo ou pelo Presidente do conselho diretivo.
+14 - Nos casos de ausência, falta ou impedimento, a Vogal do Conselho Diretivo, [nome], é substituída, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do conselho diretivo ou pelo Presidente do conselho diretivo.
 
 15 - A presente Deliberação produz efeitos a partir da data da sua assinatura, considerando-se ratificados, nos termos do artigo 164.º do Código do Procedimento Administrativo, todos os atos individualmente praticados desde o dia 7 de outubro de 2025, pelos membros do Conselho Diretivo, quer no âmbito das competências próprias do conselho diretivo quer no âmbito das competências ora delegadas.
 

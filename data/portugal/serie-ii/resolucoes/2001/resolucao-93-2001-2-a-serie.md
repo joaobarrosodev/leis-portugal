@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2082700:por
 title: Resolução n.º 93/2001 (2.ª série)
 short_title: null
-summary: Nomeia a licenciada Ana Paula Teixeira Feio Vale gestora do Fundo Europeu para os Refugiados (FER)
+summary: Nomeia a licenciada [nome] gestora do Fundo Europeu para os Refugiados (FER)
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Considerando que o Programa EQUAL, na sua vertente de integração de requerente
 
 Considerando a necessidade de se garantir a coerência e complementaridade na aplicação dos vários fundos comunitários e uma eficaz coordenação nas acções a desenvolver;
 
-Considerando que através do anexo IV da [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio, foi nomeada a licenciada Ana Paula Teixeira Feio Vale, gestora da Intervenção Estrutural de Iniciativa Comunitária EQUAL, com o estatuto de encarregada de missão, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a fim de proceder, junto do Ministro do Trabalho e da Solidariedade, à gestão técnica, administrativa e financeira da referida intervenção;
+Considerando que através do anexo IV da [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio, foi nomeada a licenciada [nome], gestora da Intervenção Estrutural de Iniciativa Comunitária EQUAL, com o estatuto de encarregada de missão, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a fim de proceder, junto do Ministro do Trabalho e da Solidariedade, à gestão técnica, administrativa e financeira da referida intervenção;
 
 Considerando que através do anexo IV da referida [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio, foi criada a estrutura de apoio técnico à gestora e à unidade de gestão da Iniciativa Comunitária EQUAL;
 
@@ -128,7 +130,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nos termos do n.º 2 do artigo 3.º do [Decreto-Lei n.º 218/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2001-522873) de 4 de Agosto, a gestora da Intervenção Estrutural de Iniciativa Comunitária EQUAL, licenciada Ana Paula Teixeira Feio Vale, é nomeada gestora do Fundo Europeu para os Refugiados (FER), exercendo a missão nos termos determinados pela [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio.
+1 - Nos termos do n.º 2 do artigo 3.º do [Decreto-Lei n.º 218/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2001-522873) de 4 de Agosto, a gestora da Intervenção Estrutural de Iniciativa Comunitária EQUAL, licenciada [nome], é nomeada gestora do Fundo Europeu para os Refugiados (FER), exercendo a missão nos termos determinados pela [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio.
 
 2 - A gestora assegura a gestão técnica, administrativa e financeira do FER, a título gratuito.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Portaria n.º 998/2000 (2.ª série)
 
-Portaria n.º 998/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada ingressar os aspirantes da classe de técnicos superiores navais em regime de voluntariado graduados em subtenente 9100299, Susana Maria Bonifácio Ramos, 9100199, Raquel Sabino dos Reis Poucochinho, 4100399, Válter Manuel Malcata Carreiro, 9100499, Mónica Carla Gonçalves Pereira, 9100399, Isabel Cristina dos Santos Gonçalves, no serviço efectivo em regime de contrato, no posto de subtenente, a contar de 28 de Maio de 2000, em conformidade com o previsto no artigo 5.º e na alínea a) do n.º 1 do artigo 371.º, ambos do Estatuto dos Militares das Forças Armadas, posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, data a partir da qual constam a respectiva antiguidade e lhes são devidos os vencimentos do posto, ficando colocados no 1.º escalão.
+Portaria n.º 998/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada ingressar os aspirantes da classe de técnicos superiores navais em regime de voluntariado graduados em subtenente [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], no serviço efectivo em regime de contrato, no posto de subtenente, a contar de 28 de Maio de 2000, em conformidade com o previsto no artigo 5.º e na alínea a) do n.º 1 do artigo 371.º, ambos do Estatuto dos Militares das Forças Armadas, posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, data a partir da qual constam a respectiva antiguidade e lhes são devidos os vencimentos do posto, ficando colocados no 1.º escalão.
 
-Estes oficiais, após o seu ingresso no regime de contrato, deverão ser colocados na lista de antiguidade dos seus postos e classes à esquerda do subtenente da classe de técnicos superiores navais do ramo de organização e administração em regime de contrato Ana Cristina Sequeira Pereira.
+Estes oficiais, após o seu ingresso no regime de contrato, deverão ser colocados na lista de antiguidade dos seus postos e classes à esquerda do subtenente da classe de técnicos superiores navais do ramo de organização e administração em regime de contrato [nome].
 
 5 de Julho de 2000. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

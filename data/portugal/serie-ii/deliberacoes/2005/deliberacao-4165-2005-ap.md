@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 4165/2005 - AP
 
-Deliberação n.º 4165/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 15 de Novembro de 2005, foi autorizada a ratificação do contrato de trabalho a termo certo, celebrado por um período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde de Bragança, Centro de Saúde de Alfândega da Fé de Liliana Isabel Ramalho Amado, enfermagem, com início em 10 de Agosto de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 4165/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 15 de Novembro de 2005, foi autorizada a ratificação do contrato de trabalho a termo certo, celebrado por um período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde de Bragança, Centro de Saúde de Alfândega da Fé de [nome], enfermagem, com início em 10 de Agosto de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Novembro de 2005. - A Coordenadora, Berta Nunes.

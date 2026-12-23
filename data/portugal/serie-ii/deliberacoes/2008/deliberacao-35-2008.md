@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1625479:por
 title: Deliberação n.º 35/2008
 short_title: null
-summary: Nomeação da comissão de avaliação curricular para progressão do Dr. Carlos Alberto Correia Voabil
+summary: Nomeação da comissão de avaliação curricular para progressão do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Por deliberação do Conselho de administração do Centro Hospitalar do Baixo Alentejo, E.P.E. de 7 de Novembro de 2007:
 
-Nomeados elementos da comissão de avaliação curricular, com vista à progressão à categoria de assistente graduado do Dr. Carlos Alberto Correia Voabil, Assistente de Cirurgia Geral do quadro de pessoal do Hospital José Joaquim Fernandes, Beja, nos termos da alínea b), n.º 1 do artigo 23º. do Decreto-Lei nº.73/90, de 6 de Março, os seguintes médicos:
+Nomeados elementos da comissão de avaliação curricular, com vista à progressão à categoria de assistente graduado do Dr. [nome], Assistente de Cirurgia Geral do quadro de pessoal do Hospital José [nome], Beja, nos termos da alínea b), n.º 1 do artigo 23º. do Decreto-Lei nº.73/90, de 6 de Março, os seguintes médicos:
 
-Presidente do Júri: Dr. José Paulo Caimoto Jácome, Chefe de Serviço de Cirurgia Geral.
+Presidente do Júri: Dr. [nome], Chefe de Serviço de Cirurgia Geral.
 
-1º.Vogal: Dr. Luís Gabriel Sequeira Pereira, Assistente Graduado de Cirurgia Geral;
+1º.Vogal: Dr. [nome], Assistente Graduado de Cirurgia Geral;
 
-2º. Vogal: Dr. Maria Fátima Santos Caratão, Assistente Graduada de Cirurgia Geral.
+2º. Vogal: Dr. [nome], Assistente Graduada de Cirurgia Geral.
 
 13 de Dezembro de 2007. - O Presidente do Conselho de Administração, Rui Sousa Santos.

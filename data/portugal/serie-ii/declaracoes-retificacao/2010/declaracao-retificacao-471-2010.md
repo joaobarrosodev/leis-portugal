@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,21 +96,21 @@ Presidente: Reitor da Universidade de Lisboa
 
 Vogais:
 
-Professor Doutor Diogo José Paredes Leite de Campos, Professor Catedrático do 4.º grupo, Ciências Jurídicas da Faculdade de Direito da Universidade de Coimbra.
+Professor Doutor [nome], Professor Catedrático do 4.º grupo, Ciências Jurídicas da Faculdade de Direito da Universidade de Coimbra.
 
-Professor Doutor Guilherme Freire Falcão de Oliveira, Professor Catedrático do 4.º grupo, Ciências Jurídicas da Faculdade de Direito da Universidade de Coimbra.
+Professor Doutor [nome], Professor Catedrático do 4.º grupo, Ciências Jurídicas da Faculdade de Direito da Universidade de Coimbra.
 
-Professor Doutor Jorge Ferreira Sinde Monteiro, Professor Catedrático do 4.º grupo, Ciências Jurídicas da Faculdade de Direito da Universidade de Coimbra.
+Professor Doutor [nome], Professor Catedrático do 4.º grupo, Ciências Jurídicas da Faculdade de Direito da Universidade de Coimbra.
 
-Professor Doutor António Joaquim de Matos Pinto Monteiro, Professor Catedrático do 4.º grupo, Ciências Jurídicas da Faculdade de Direito da Universidade de Coimbra.
+Professor Doutor [nome], Professor Catedrático do 4.º grupo, Ciências Jurídicas da Faculdade de Direito da Universidade de Coimbra.
 
-Professor Doutor João Calvão da Silva, Professor Catedrático do 4.º grupo, Ciências Jurídicas da Faculdade de Direito da Universidade de Coimbra.
+Professor Doutor [nome], Professor Catedrático do 4.º grupo, Ciências Jurídicas da Faculdade de Direito da Universidade de Coimbra.
 
-Professor Doutor António Manuel da Rocha Menezes Cordeiro, Professor Catedrático do 4.º grupo, Ciências Jurídicas da Faculdade de Direito da Universidade de Lisboa.
+Professor Doutor [nome], Professor Catedrático do 4.º grupo, Ciências Jurídicas da Faculdade de Direito da Universidade de Lisboa.
 
-Professora Doutora Maria Fernanda dos Santos Martins da Palma, Professora Catedrática do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Lisboa.
+Professora [nome], Professora Catedrática do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Lisboa.
 
-Professor Doutor Pedro Nuno Tavares Romano e Soares Martinez, Professor Catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Lisboa.»
+Professor Doutor [nome], Professor Catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Lisboa.»
 
 deve ler-se:
 
@@ -118,23 +120,23 @@ Presidente - reitor da Universidade de Lisboa.
 
 Vogais:
 
-Prof. Doutor Diogo José Paredes Leite de Campos, professor catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Coimbra.
+Prof. [nome], professor catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Coimbra.
 
-Prof. Doutor Guilherme Freire Falcão de Oliveira, professor catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Coimbra.
+Prof. [nome], professor catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Coimbra.
 
-Prof. Doutor Jorge Ferreira Sinde Monteiro, professor catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Coimbra.
+Prof. [nome], professor catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Coimbra.
 
-Prof. Doutor António Joaquim de Matos Pinto Monteiro, professor catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Coimbra.
+Prof. [nome], professor catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Coimbra.
 
-Prof. Doutor João Calvão da Silva, professor catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Coimbra.
+Prof. [nome], professor catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Coimbra.
 
-Prof. Doutor António Manuel da Rocha Menezes Cordeiro, professor catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Lisboa.
+Prof. [nome], professor catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Lisboa.
 
-Prof. Doutor Miguel Fernando Pessanha Teixeira de Sousa, professor catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Lisboa.
+Prof. [nome], professor catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Lisboa.
 
-Prof.ª Doutora Maria Fernanda dos Santos Martins da Palma, professora catedrática do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Lisboa.
+Prof.ª [nome], professora catedrática do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Lisboa.
 
-Prof. Doutor Pedro Nuno Tavares Romano e Soares Martinez, professor catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Lisboa.»
+Prof. [nome], professor catedrático do 4.º grupo, Ciências Jurídicas, da Faculdade de Direito da Universidade de Lisboa.»
 
 1 de Março de 2010. - O Reitor, António Sampaio da Nóvoa.
 

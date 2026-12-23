@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1029/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 17 de Maio de 2000:
 
-Raquel Maria Cavaleiro Ferreira, assistente hospitalar graduada de pedopsiquiatria do quadro do Hospital de D. Estefânia - autorizada a licença sem vencimento de longa duração, ao abrigo do disposto na alínea c) do n.º 1 do artigo 73.º, cojugado com os artigos 78.º e 79.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 1 de Junho de 2000.
+[nome], assistente hospitalar graduada de pedopsiquiatria do quadro do Hospital de D. Estefânia - autorizada a licença sem vencimento de longa duração, ao abrigo do disposto na alínea c) do n.º 1 do artigo 73.º, cojugado com os artigos 78.º e 79.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 1 de Junho de 2000.
 
 6 de Junho de 2000. - O Presidente do Conselho de Administração, A. Trigueiros Sampaio.

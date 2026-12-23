@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 383/2004 - AP. - Por deliberação do conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde de 21 de Janeiro de 2004:
 
-Paula Maria Lopes da Silva - nomeada, precedendo concurso interno de acesso geral, para a categoria de técnico superior principal de serviço social da carreira de pessoal técnico superior do quadro de pessoal deste Centro Hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso interno de acesso geral, para a categoria de técnico superior principal de serviço social da carreira de pessoal técnico superior do quadro de pessoal deste Centro Hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 26 de Janeiro de 2004. - O Presidente do Conselho de Administração, Pedro dos Reis Pedroso de Lima.

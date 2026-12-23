@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -167,7 +169,7 @@ Para os devidos efeitos legais se torna público que, no seguimento da aprovaç�
 
 Nos termos da alínea d) do n.º 4 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019) de 22/09, alterado e republicado pelo Decreto-Lei n.º 46/09 de 20/02, é agora publicado o regulamento, as plantas de condicionantes e dos aglomerados urbanos do Plano Director Municipal de Elvas.
 
-Data: Elvas, 20 de Janeiro de 2010. - Cargo: Vice Presidente, Nome: Nuno Miguel Fernandes Mocinha.
+Data: Elvas, 20 de Janeiro de 2010. - Cargo: Vice Presidente, Nome: [nome].
 
 Regulamento
 
@@ -797,7 +799,7 @@ a) A Zona de Protecção às Muralhas de Elvas,
 
 b) A Zona de Protecção ao Caminho Coberto Forte de St.ª Luzia-Muralhas de Elvas,
 
-c) Jardim em frente à Igreja/Santuário S. Jesus da Piedade,
+c) Jardim em frente à Igreja/[nome],
 
 d) Área proposta a candidatura a Património Mundial.
 
@@ -921,7 +923,7 @@ c) Nas zonas de relevo, práticas agrícolas e ou florestais que contribuam para
 
 1 - As unidades territoriais de conservação da Natureza correspondem aos Sítios de Caia, n.º PTCON0030, Guadiana/Juromenha, n.ºPTCON0032 e São Mamede, n.º PTCON0007 que integram a Rede Natura 2000 e, às Zonas de Protecção Especial de Vila Fernando, código PTZPE0053, S. Vicente, código PTZPE0054 e Torre da Bolsa, código PTZPE00__.
 
-2 - As unidades territoriais de conservação da Natureza compreendem ainda as Important Bird Áreas (IBA) ou Zonas Importantes para Aves, segundo os critérios de carácter científico adoptados pela BirdLife Internacional (Costa, et al., 2003), Albufeira do Caia e Caia, que constituem áreas com importância para a conservação de aves aquáticas.
+2 - As unidades territoriais de conservação da Natureza compreendem ainda as [nome] (IBA) ou Zonas Importantes para Aves, segundo os critérios de carácter científico adoptados pela BirdLife Internacional (Costa, et al., 2003), Albufeira do Caia e Caia, que constituem áreas com importância para a conservação de aves aquáticas.
 
 3 - Aplicam-se nestas áreas as disposições decorrentes da legislação em vigor.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -438,13 +440,13 @@ Vasco Ilídio Alves Cordeiro, na qualidade de Presidente do Governo Regional dos
 
 Sérgio Humberto Rocha de Ávila, na qualidade de Vice-Presidente do Governo Regional dos Açores.
 
-João Manuel de Arriaga Gonçalves, na qualidade de Secretário-Geral da Presidência do Governo.
+[nome], na qualidade de Secretário-Geral da Presidência do Governo.
 
 Pela Associação Sindical:
 
-Maria Helena Rodrigues, na qualidade de Presidente do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos - STE.
+[nome], na qualidade de Presidente do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos - STE.
 
-Ana Cristina Sampaio Simas e Leonor da Conceição de Almeida Rocha, dirigentes na qualidade de mandatárias do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos - STE.
+[nome], dirigentes na qualidade de mandatárias do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos - STE.
 
 Depositado em 24 de novembro de 2014, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 149/2014, a fl. 30 do livro n.º 1.
 

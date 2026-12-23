@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,29 +92,29 @@ validation:
 
 Por despacho de 22 de Dezembro de 2011, do Chefe da Repartição de Sargentos e Praças, por subdelegação do Contra-almirante Director do Serviço de Pessoal, ingressam na categoria de sargentos dos quadros permanentes, no posto de segundo-sargento da classe de manobras, ficando no quadro, nos termos do n.º 1 e n.º 3 do artigo 260.º do Estatuto dos militares das Forças Armadas, ([Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto), os militares a seguir indicados:
 
-503903, primeiro-marinheiro - M Carlos Duarte de Almeida Rodrigues;
+[número], primeiro-marinheiro - M [nome];
 
-9345703, primeiro-marinheiro - M Rafael da Silva Ramos Gonçalves;
+[número], primeiro-marinheiro - M [nome];
 
-414299, cabo - M Carlos Alberto Cardoso Luís;
+[número], cabo - M [nome];
 
-806496, cabo - M Miguel José das Dores Pinheiro;
+[número], cabo - M [nome];
 
-9314899, cabo - M Bruno Miguel Teodoro Castro;
+[número], cabo - M [nome];
 
-9315902, cabo - M Fausto Venâncio Faria;
+[número], cabo - M [nome];
 
-9318195, cabo - M Vítor Hugo Pinheiro Cardoso;
+[número], cabo - M [nome];
 
-9330096, cabo - M João António Marques Andrade;
+[número], cabo - M [nome];
 
-9319797, cabo - M Valter Carlos das Neves Silva;
+[número], cabo - M [nome];
 
-9312400, cabo - M Ângelo Miguel Pascoal Delgado.
+[número], cabo - M [nome].
 
 Conta antiguidade desde 1 de Outubro de 2011, data a partir da qual têm direito ao vencimento no posto, ficando integrados na 1.ª posição da estrutura remuneratória do posto de segundo-sargento, conforme previsto no n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09 de 14 de Outubro.
 
-Ficam posicionados na lista de antiguidade do seu QE, à esquerda do 9334001, segundo-sargento M Jorge Alexandre Pereira Esteves, pela ordem indicada.
+Ficam posicionados na lista de antiguidade do seu QE, à esquerda do [número], segundo-sargento M [nome], pela ordem indicada.
 
 22 de Dezembro de 2011. - O Chefe da Repartição de Sargentos e Praças, Luís António de Oliveira Belo Fabião, capitão-de-mar-e-guerra.
 

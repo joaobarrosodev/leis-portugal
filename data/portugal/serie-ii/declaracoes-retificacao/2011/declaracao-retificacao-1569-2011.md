@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Declaração de rectificação n.º 1569/2011
 
 Rectifica-se o que por inexactidão foi publicado no anexo n.º 3 do despacho n.º 11529/2011, inserido no Diário da República, 2.ª série, n.º 172, de 7 de Setembro de 2011. Assim, onde se lê:
 
-«Engenharia Biológica - Coordenador - Duarte Miguel de Franca Teixeira dos Prazeres, n.º 3392»
+«Engenharia Biológica - Coordenador - [nome], n.º 3392»
 
 deve ler-se:
 
-«Engenharia Biológica - Coordenador - Maria Raquel Murias dos Santos Aires Barros, n.º 2662»
+«Engenharia Biológica - Coordenador - [nome], n.º 2662»
 
 18 de Setembro de 2011. - O Presidente, António Cruz Serra.
 

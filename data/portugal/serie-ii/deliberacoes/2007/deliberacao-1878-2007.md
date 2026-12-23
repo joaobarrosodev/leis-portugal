@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1310694:por
 title: Deliberação n.º 1878/2007
 short_title: null
-summary: Cessação do regime de exclusividade de quarenta e duas horas semanais de Njila Yakalage Barreira Amaral
+summary: Cessação do regime de exclusividade de quarenta e duas horas semanais de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 1878/2007
 
-Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 28 de Agosto de 2007, proferida por competência própria, Njila Yakalage Barreira Amaral, interna do internato médico de ginecologia/obstetrícia, com regime de dedicação exclusiva de quarenta e duas horas semanais ao abrigo do n.º 1 do artigo 12.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, e do n.º 5 do artigo 15.º do mesmo diploma, com a nova redacção introduzida pelo [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, cessa a prática do referido regime de exclusividade com efeitos reportados a 1 de Setembro de 2007, mantendo porém o período de carência de três anos após conclusão do exame da especialidade, por ter ocupado vaga em estabelecimento especialmente carenciado.
+Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 28 de Agosto de 2007, proferida por competência própria, [nome], interna do internato médico de ginecologia/obstetrícia, com regime de dedicação exclusiva de quarenta e duas horas semanais ao abrigo do n.º 1 do artigo 12.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, e do n.º 5 do artigo 15.º do mesmo diploma, com a nova redacção introduzida pelo [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, cessa a prática do referido regime de exclusividade com efeitos reportados a 1 de Setembro de 2007, mantendo porém o período de carência de três anos após conclusão do exame da especialidade, por ter ocupado vaga em estabelecimento especialmente carenciado.
 
 6 de Setembro de 2007. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

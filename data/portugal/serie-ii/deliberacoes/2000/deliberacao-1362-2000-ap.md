@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1362/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 21 de Junho de 2000:
 
-Manuel de Almeida Correia, técnico principal de radiologia, do quadro do Hospital de Santa Marta, a exercer funções em regime de comissão de serviço, na Escola Superior de Tecnologia da Saúde de Lisboa - promovido a técnico especialista de radiologia do quadro do mesmo Hospital, (sem prejuízo de se manter na situação de comissão de serviço na Escola Superior de Tecnologia da Saúde), com efeitos a partir de 21 de Junho de 2000 por ter sido declarada a urgente conveniência de serviço, considerando-se exonerado do anterior lugar a partir da mesma data.
+[nome], técnico principal de radiologia, do quadro do Hospital de Santa Marta, a exercer funções em regime de comissão de serviço, na Escola Superior de Tecnologia da Saúde de Lisboa - promovido a técnico especialista de radiologia do quadro do mesmo Hospital, (sem prejuízo de se manter na situação de comissão de serviço na Escola Superior de Tecnologia da Saúde), com efeitos a partir de 21 de Junho de 2000 por ter sido declarada a urgente conveniência de serviço, considerando-se exonerado do anterior lugar a partir da mesma data.
 
-Maria Elisabete Loureiro Isidro Manso, técnica principal de radiologia do quadro do Hospital de Santa Marta, em regime de tempo completo, trinta e cinco horas semanais - promovida a técnica especialista de radiologia do quadro do mesmo Hospital, em regime de tempo completo, trinta e cinco horas semanais, com efeitos a partir de 21 de Junho de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada da anterior categoria a partir da mesma data.
+[nome], técnica principal de radiologia do quadro do Hospital de Santa Marta, em regime de tempo completo, trinta e cinco horas semanais - promovida a técnica especialista de radiologia do quadro do mesmo Hospital, em regime de tempo completo, trinta e cinco horas semanais, com efeitos a partir de 21 de Junho de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada da anterior categoria a partir da mesma data.
 
-Sandra Cristina Furtado Antas, técnica de fisioterapia de 2.ª classe, do quadro do Hospital de Santa Marta, em regime de tempo completo, trinta e cinco horas semanais - promovida a técnica de fisioterapia de 1.ª classe, do quadro do mesmo Hospital, em regime de tempo completo, trinta e cinco horas semanais, com efeitos a partir de 21 de Junho de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada da anterior categoria a partir da mesma data.
+[nome], técnica de fisioterapia de 2.ª classe, do quadro do Hospital de Santa Marta, em regime de tempo completo, trinta e cinco horas semanais - promovida a técnica de fisioterapia de 1.ª classe, do quadro do mesmo Hospital, em regime de tempo completo, trinta e cinco horas semanais, com efeitos a partir de 21 de Junho de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada da anterior categoria a partir da mesma data.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

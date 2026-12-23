@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 2091/2011
 
-Faz-se público que, conforme [Despacho n.º 52/2011](https://diariodarepublica.pt/dr/detalhe/despacho/52-2011-1621356), de 10 de Outubro de 2011, do Sr. Presidente da Câmara, proferido no uso da competência que lhe confere a alínea a) do n.º 2, do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, observados todos os requisitos legais exigidos, nomeou a técnica superior, Maria de Fátima da Silva Pereira, responsável do grupo de trabalho da qualidade (GTQ), com efeitos a partir de 10 de Outubro de 2011, tal como a seguir se publica.
+Faz-se público que, conforme [Despacho n.º 52/2011](https://diariodarepublica.pt/dr/detalhe/despacho/52-2011-1621356), de 10 de Outubro de 2011, do Sr. Presidente da Câmara, proferido no uso da competência que lhe confere a alínea a) do n.º 2, do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, observados todos os requisitos legais exigidos, nomeou a técnica superior, [nome], responsável do grupo de trabalho da qualidade (GTQ), com efeitos a partir de 10 de Outubro de 2011, tal como a seguir se publica.
 
 12 de Outubro de 2011. - O Vereador com competência delegada, Dr. Domingos Ribeiro Pereira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,42 +88,42 @@ Deliberação n.º 1628/2002. - Por deliberação de 23 de Outubro de 2002 do co
 
 Centro de Saúde de Arcozelo:
 
-Paulo Alexandre Azevedo Pereira Santos - início em 15 de Junho de 2002.
+[nome] - início em 15 de Junho de 2002.
 
 Centro de Saúde de Barão do Corvo:
 
-Maria Esmeralda Covas Amador Almeida - início em 11 de Junho de 2002.
+[nome] - início em 11 de Junho de 2002.
 
 Centro de Saúde da Boa Nova:
 
-Maria Salomé Peres Oliveira Alves Pimenta - início em 1 de Julho de 2002.
+[nome] - início em 1 de Julho de 2002.
 
 Centro de Saúde do Bonfim:
 
-Teresa Maria Araújo Pinto Carneiro Kreisch - início em 18 de Junho de 2002.
+[nome] - início em 18 de Junho de 2002.
 
 Centro de Saúde da Maia:
 
-Carla Cristina Abreu Faria Freitas Morna - início em 8 de Julho de 2002.
+[nome] - início em 8 de Julho de 2002.
 
 Centro de Saúde de Oliveira do Douro:
 
-Cláudia Airosa Pereira Santos - início em 12 de Junho de 2002.
+[nome] - início em 12 de Junho de 2002.
 
 Centro de Saúde de Penafiel:
 
-Ana Dulce Sousa Castanheira - início em 28 de Junho de 2002.
+[nome] - início em 28 de Junho de 2002.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Luísa Maria Afonso Veiga Fernandes - início em 13 de Junho de 2002.
+[nome] - início em 13 de Junho de 2002.
 
 Centro de Saúde de Soares dos Reis:
 
-Helena Maria Milheiro Leite Pinto - início em 12 de Junho de 2002.
+[nome] - início em 12 de Junho de 2002.
 
 Centro de Saúde de Vila do Conde:
 
-Alice Maria Rodrigues Sousa - início em 12 de Junho de 2002.
+[nome] - início em 12 de Junho de 2002.
 
 7 de Novembro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

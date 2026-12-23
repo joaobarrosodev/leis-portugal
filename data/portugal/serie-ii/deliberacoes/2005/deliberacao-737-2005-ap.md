@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 737/2005 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Trofa:
 
-Carla Sofia Leite Ferreira - com início em 22 de Setembro de 2004.
+[nome] - com início em 22 de Setembro de 2004.
 
-Margarida Maria Ferreira Sousa - com início em 28 de Setembro de 2004.
+[nome] - com início em 28 de Setembro de 2004.
 
 7 de Fevereiro de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

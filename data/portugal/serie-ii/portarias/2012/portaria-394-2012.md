@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:832059:por
 title: Portaria n.º 394/2012
 short_title: null
-summary: Promove ao posto de segundo-tenente da classe do serviço técnico o subtenente Nuno Miguel Guedes Figueiras (no quadro)
+summary: Promove ao posto de segundo-tenente da classe do serviço técnico o subtenente [nome] (no quadro)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 9878-B/2012, de 20 de julho, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea e) do artigo 216.º do mesmo estatuto, o subtenente da classe do Serviço Técnico:
 
-6306592 Nuno Miguel Guedes Figueiras
+[número] [nome]
 
 (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 13 de agosto de 2012, data a partir da qual lhe conta a respetiva antiguidade de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele estatuto. A promoção produz efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos do n.º 1 e n.º 3 do artigo 20.º-A da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, aditado pela [Lei n.º 20/2012](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), de 14 de maio, ficando colocado na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 9100905 segundo-tenente da classe do Serviço Técnico Edgar Filipe Vaz Mendonça e à direita do 9101804 segundo-tenente da classe do Serviço Técnico Filipe Jorge da Silva Batista Reis.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] segundo-tenente da classe do Serviço Técnico [nome] e à direita do [número] segundo-tenente da classe do Serviço Técnico [nome].
 
 13-08-2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

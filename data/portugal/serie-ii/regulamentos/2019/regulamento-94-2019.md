@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -802,7 +804,7 @@ c) Toda e qualquer construção que envolva uma sobrecarga dos níveis de servi�
 
 ###### Artigo 17.º — Autoliquidação e cedências em comunicação prévia
 
-1 - A autoliquidação de taxas é feita mediante crédito da conta com IBAN: PT50 0035 0684 00000797 830 36, à ordem do Município de Resende, ou na Tesouraria Municipal.
+1 - A autoliquidação de taxas é feita mediante crédito da conta com IBAN: [número] 36, à ordem do Município de Resende, ou na Tesouraria Municipal.
 
 2 - A realização do instrumento previsto no n.º 3 do artigo 44.º do RJUE, sempre que a ele haja lugar, é condição de eficácia da admissão da comunicação prévia.
 

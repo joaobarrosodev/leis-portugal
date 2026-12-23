@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1800,9 +1802,9 @@ Câmara Municipal de Guimarães
 
 Divisão de Serviços Urbanos
 
-Telef.: 253421210
+Telef.: [número]
 
-Fax: 253515134
+Fax: [número]
 
 Email: dsua@cm-guimaraes.pt
 

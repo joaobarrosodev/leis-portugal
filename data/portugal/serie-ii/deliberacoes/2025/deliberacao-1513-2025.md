@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -200,7 +202,7 @@ Destaca-se o carácter participativo, inclusivo e colaborativo que pautou a comp
 
 4.1 - Enquadramento Geográfico
 
-O Montijo tem uma área de, aproximadamente, 348,62 km2, distribuída numa pequena área de malha urbana, junto ao rio Tejo, e numa área descontínua territorialmente desta, com características próximas da Lezíria. O concelho é composto por cinco freguesias: Canha, Sarilhos Grandes, União de Freguesias (UF) de Atalaia e Alto do Estanqueiro-Jardia, UF de Montijo e Afonsoeiro e UF de Pegões. Faz fronteira a Norte com os concelhos de Alcochete, Benavente e Coruche, a Este e a Sul com os concelhos de Montemor- o-Novo, Vendas Novas e Palmela e a Oeste com o concelho da Moita.
+O Montijo tem uma área de, aproximadamente, 348,62 km2, distribuída numa pequena área de malha urbana, junto ao rio Tejo, e numa área descontínua territorialmente desta, com características próximas da Lezíria. O concelho é composto por cinco freguesias: [nome], Sarilhos Grandes, União de Freguesias (UF) de Atalaia e Alto do Estanqueiro-Jardia, UF de Montijo e Afonsoeiro e UF de Pegões. Faz fronteira a Norte com os concelhos de Alcochete, Benavente e Coruche, a Este e a Sul com os concelhos de Montemor- o-Novo, Vendas Novas e Palmela e a Oeste com o concelho da Moita.
 
 O concelho oferece acesso à capital através do Terminal Fluvial do Montijo e dos acessos rodoviários à A33.
 
@@ -330,15 +332,15 @@ A ação municipal nos determinantes sociais da saúde, plasmada no Plano de Des
 
 Neste âmbito, a UMSEAPC tem potenciado a articulação na área da Saúde, compreendendo várias linhas de atuação em desenvolvimento:
 
-Transferência de Competências da Saúde para o Município, mediante o Auto de Transferência N.º ARSLVT/029/2023, em vigor desde outubro de 2023, onde o município assume as competências de gestão, manutenção e conservação do edificado e equipamento fixo não médico, nomeadamente da UCSP Montijo, UCSP Montijo Rural, USF Afonsoeiro e USP Arnaldo Sampaio (USPAS), bem como os serviços de apoio logístico, acrescendo a USF Aldegalega, tais como a Vigilância e Limpeza das unidades de saúde, e outros serviços de apoio à segurança, viaturas e respetivos encargos, sistemas de deteção de incêndios e extintores, desinfestação, arranjos exteriores, manutenção de elevadores e sistemas de aquecimento, ar condicionado e AVAC, prevendo-se ainda a gestão de recursos humanos inseridos na carreira de assistentes operacionais, ainda com transferência pendente pelo Ministério. Foi constituída a Comissão de Acompanhamento e Monitorização com assento da presidência do Município e do Conselho de Administração da ULSAR.
+Transferência de Competências da Saúde para o Município, mediante o Auto de Transferência N.º ARSLVT/029/2023, em vigor desde outubro de 2023, onde o município assume as competências de gestão, manutenção e conservação do edificado e equipamento fixo não médico, nomeadamente da UCSP Montijo, UCSP Montijo Rural, USF Afonsoeiro e USP [nome] (USPAS), bem como os serviços de apoio logístico, acrescendo a USF Aldegalega, tais como a Vigilância e Limpeza das unidades de saúde, e outros serviços de apoio à segurança, viaturas e respetivos encargos, sistemas de deteção de incêndios e extintores, desinfestação, arranjos exteriores, manutenção de elevadores e sistemas de aquecimento, ar condicionado e AVAC, prevendo-se ainda a gestão de recursos humanos inseridos na carreira de assistentes operacionais, ainda com transferência pendente pelo Ministério. Foi constituída a Comissão de Acompanhamento e Monitorização com assento da presidência do Município e do Conselho de Administração da ULSAR.
 
 De salientar ainda a participação no planeamento, onde se inclui a implementação do Conselho Municipal de Saúde, em março de 2025 e a elaboração da Estratégia Municipal de Saúde, aqui em desenvolvimento. Também na gestão e na realização de investimentos relativos a novas unidades de prestação de cuidados de saúde, nomeadamente na sua construção, equipamento e manutenção.
 
 O compromisso do Montijo é visível nos vários projetos municipais promotores de saúde em áreas transversais como mobilidade, envelhecimento ativo, saúde mental, alimentação, inclusão social ou educação ambiental, desenvolvidos e registados no Atlas dos Municípios Saudáveis. Estes projetos contribuem para uma atuação concertada em eixos estratégicos alinhados com o PLS da ULSAR e as prioridades municipais para o desenvolvimento da saúde e bem-estar. Estas ações demonstram o compromisso do município com os pilares da Governação Local para a Saúde, consolidando a integração do Montijo no movimento Cidades Saudáveis.
 
-O Programa de Envelhecimento Ativo do Montijo, implementado desde 1998, promove a integração social e a valorização da população sénior através de ações nas áreas da literacia em saúde, mobilidade, cultura, bem-estar e desporto destinadas à população com mais de 50 anos. O programa inclui conferências e ações de sensibilização sobre prevenção de doenças, contacto regular com profissionais de saúde e oportunidades para a prática de atividades físicas como dança, caminhadas e desporto, combatendo o sedentarismo e fomentando a mobilidade. Os seus principais objetivos passam por promover um envelhecimento ativo e saudável, reforçar a coesão social e melhorar o bem-estar da população acima dos 50 anos. De salientar que contempla respostas em todas as freguesias com planos de atividades promotores da saúde e prevenção das situações de isolamento social e solidão na população sénior do Montijo, através da Academia Sénior de Pegões e Canha, Academia Sénior de Atalaia, Alto Estanqueiro e Jardia, Academia Sénior de Sarilhos Grandes, Gabinete Sénior e Universidade Sénior nas freguesias de Montijo e Afonsoeiro.
+O Programa de Envelhecimento Ativo do Montijo, implementado desde 1998, promove a integração social e a valorização da população sénior através de ações nas áreas da literacia em saúde, mobilidade, cultura, bem-estar e desporto destinadas à população com mais de 50 anos. O programa inclui conferências e ações de sensibilização sobre prevenção de doenças, contacto regular com profissionais de saúde e oportunidades para a prática de atividades físicas como dança, caminhadas e desporto, combatendo o sedentarismo e fomentando a mobilidade. Os seus principais objetivos passam por promover um envelhecimento ativo e saudável, reforçar a coesão social e melhorar o bem-estar da população acima dos 50 anos. De salientar que contempla respostas em todas as freguesias com planos de atividades promotores da saúde e prevenção das situações de isolamento social e solidão na população sénior do Montijo, através da Academia Sénior de [nome], Academia Sénior [nome], Alto Estanqueiro e Jardia, Academia Sénior de Sarilhos Grandes, Gabinete Sénior e Universidade Sénior nas freguesias de Montijo e Afonsoeiro.
 
-O Município do Montijo tem parcerias para o desenvolvimento de Ações Comunitárias Promotoras da Saúde, nomeadamente com as diversas unidades funcionais da ULSAR (Unidade de Saúde Pública Arnaldo Sampaio, Unidades de Saúde Familiar e Unidades de Cuidados de Saúde Personalizados do concelho de Montijo). São também desenvolvidas parcerias com a Liga Portuguesa Contra o Cancro e a Associação Portuguesa de Apoio à Mulher com o Cancro da Mama (APAMCM) tendo em vista a prevenção do cancro da mama e outras doenças oncológicas. A Câmara Municipal mantém ainda uma estreita relação com o Grupo de Ativistas em Movimento (GAT), para a prevenção das Doenças Sexualmente Transmissíveis; com o Lions Club Portugal - Núcleo do Montijo e com a empresa Essilor, para a realização de rastreios oftalmológicos; com a Clínica CUF Montijo, para a sensibilização e informação à comunidade; entre outras parcerias em desenvolvimento nas áreas da saúde oral, prevenção das dependências e de comportamentos de risco, prevenção da diabetes, promoção da alimentação saudável e do exercício físico, prevenção das demências e outras áreas alinhadas com as prioridades da lista inicial de problemas identificados, particularmente no que diz respeito aos fatores de risco, consentâneos com a saúde e bem-estar das populações.
+O Município do Montijo tem parcerias para o desenvolvimento de Ações Comunitárias Promotoras da Saúde, nomeadamente com as diversas unidades funcionais da ULSAR (Unidade de Saúde Pública [nome], Unidades de Saúde Familiar e Unidades de Cuidados de Saúde Personalizados do concelho de Montijo). São também desenvolvidas parcerias com a Liga Portuguesa Contra o Cancro e a Associação Portuguesa de Apoio à Mulher com o Cancro da Mama (APAMCM) tendo em vista a prevenção do cancro da mama e outras doenças oncológicas. A Câmara Municipal mantém ainda uma estreita relação com o Grupo de Ativistas em Movimento (GAT), para a prevenção das Doenças Sexualmente Transmissíveis; com o Lions Club Portugal - Núcleo do Montijo e com a empresa Essilor, para a realização de rastreios oftalmológicos; com a Clínica CUF Montijo, para a sensibilização e informação à comunidade; entre outras parcerias em desenvolvimento nas áreas da saúde oral, prevenção das dependências e de comportamentos de risco, prevenção da diabetes, promoção da alimentação saudável e do exercício físico, prevenção das demências e outras áreas alinhadas com as prioridades da lista inicial de problemas identificados, particularmente no que diz respeito aos fatores de risco, consentâneos com a saúde e bem-estar das populações.
 
 O Banco Local de Voluntariado, assume um papel transversal, com potencial para congregar voluntários e iniciativas de voluntariado no concelho, em estreita articulação com as necessidades sociais e de saúde no concelho de Montijo.
 
@@ -352,7 +354,7 @@ Vigilância Epidemiológica: No âmbito da vigilância epidemiológica, a USPAS 
 
 Execução local dos Programas Nacionais da Direção-Geral da Saúde: A USPAS participa ativamente na implementação dos programas nacionais de Saúde Oral, Saúde Escolar e de Vacinação, entre outros, garantindo a sua execução a nível local.
 
-Programas do ACES (Cuidados de Saúde Primário da ULSAR): A USPAS colabora no Programa de Prevenção e Controlo de Infeções e de Resistência aos Antimicrobianos (PPCIRA), nas iniciativas de Sustentabilidade Ambiental e na gestão de Resíduos Hospitalares. Participa nos Programas de Rastreio do Cancro do Colo do Útero (CCU) e do Cancro do Cólon e Reto (CCR), bem como no programa Viver Mais com Saber, focado na literacia em saúde.
+Programas do ACES (Cuidados de Saúde Primário da ULSAR): A USPAS colabora no Programa de Prevenção e Controlo de Infeções e de Resistência aos Antimicrobianos (PPCIRA), nas iniciativas de Sustentabilidade Ambiental e na gestão de Resíduos Hospitalares. Participa nos Programas de Rastreio do Cancro do Colo do Útero (CCU) e do Cancro do [nome] (CCR), bem como no programa Viver Mais com Saber, focado na literacia em saúde.
 
 Articulação com programas e projetos a nível municipal: No âmbito municipal, a USPAS colaborou e/ou colabora em diversos programas de promoção da saúde e bem-estar comunitário. Estes incluem iniciativas de mobilidade (Ciclovia do Montijo, Semana Europeia de Mobilidade), programas de atividade física (Programa de Envelhecimento Ativo, Trabalhador Ativo, Walk n’Run Montijo) e projetos de saúde mental e apoio social (Espaço Informação Mulheres, Loucamente, MOV’ARTE, UniBairro E9G, Trilhos Criativos, Saúde Mental Saúde Global).
 
@@ -372,12 +374,12 @@ A atividade operacional da USPAS contribui para o alcance de 10 ODS: 2-Erradicar
 | UCSP Montijo Rural |
 | USF Afonsoeiro |
 | USF Aldegalega |
-| USP Arnaldo Sampaio |
+| USP [nome] |
 | Hospital do Montijo |
 
-É de salientar que, a nível de empreitadas de conservação e manutenção do edificado, encontra-se em execução a intervenção na USP Arnaldo Sampaio e na USF Afonsoeiro. Estão igualmente previstas empreitadas a realizar na UCSP Montijo Rural - polo de Pegões e Canha - e na UCSP Montijo. Adicionalmente, encontra-se em fase de elaboração o projeto de execução referente à nova USF das Areias com localização no Bairro das Areias.
+É de salientar que, a nível de empreitadas de conservação e manutenção do edificado, encontra-se em execução a intervenção na USP [nome] e na USF Afonsoeiro. Estão igualmente previstas empreitadas a realizar na UCSP Montijo Rural - polo de Pegões e Canha - e na UCSP Montijo. Adicionalmente, encontra-se em fase de elaboração o projeto de execução referente à nova USF das Areias com localização no Bairro das Areias.
 
-O município do Montijo conta ainda com a UCSCP St. Isidro que, de momento, não tem profissionais de saúde em funções.
+O município do Montijo conta ainda com a UCSCP St. [nome] que, de momento, não tem profissionais de saúde em funções.
 
 O seguinte quadro permite observar a geolocalização dos recursos mencionados no quadro anterior.
 
@@ -391,17 +393,17 @@ Rede Educativa Pública
 | Nome | Nível de educação/ensino | Freguesia |
 | --- | --- | --- |
 | Agrupamento de Escolas de Montijo |  |  |
-| EB D. Pedro Varela (escola sede) | 2.º CEB3.º CEB | União das Freguesias de Montijo e Afonsoeiro |
-| EB Ary dos Santos | Pré-escolar1.º CEB | União das Freguesias de Montijo e Afonsoeiro |
-| EB Joaquim de Almeida | Pré-escolar1.º CEB | União das Freguesias de Montijo e Afonsoeiro |
+| [nome] | 2.º CEB3.º CEB | União das Freguesias de Montijo e Afonsoeiro |
+| [nome] | Pré-escolar1.º CEB | União das Freguesias de Montijo e Afonsoeiro |
+| [nome] | Pré-escolar1.º CEB | União das Freguesias de Montijo e Afonsoeiro |
 | EB Luís de Camões | 1.º CEB | União das Freguesias de Montijo e Afonsoeiro |
 | EB Liberdade | Pré-escolar1.º CEB | União das Freguesias de Montijo e Afonsoeiro |
-| EB Caneira | Pré-escolar1.º CEB | União das Freguesias de Montijo e Afonsoeiro |
-| Agrupamento de Escolas Poeta Joaquim Serra |  |  |
-| Escola Secundária com 3.º CEB Poeta Joaquim Serra (escola sede) | 3.º CEBEnsino secundário | União das Freguesias de Montijo e Afonsoeiro |
+| [nome] | Pré-escolar1.º CEB | União das Freguesias de Montijo e Afonsoeiro |
+| [nome] |  |  |
+| [nome] | 3.º CEBEnsino secundário | União das Freguesias de Montijo e Afonsoeiro |
 | EB Esteval | Pré-escolarEnsino básico(1.º, 2.º e 3.º CEB) | União das Freguesias de Montijo e Afonsoeiro |
-| EB Areias | Pré-escolar1.º CEB | União das Freguesias de Montijo e Afonsoeiro |
-| EB Rosa dos Ventos | Pré-escolar1.º CEB | União das Freguesias de Montijo e Afonsoeiro |
+| [nome] | Pré-escolar1.º CEB | União das Freguesias de Montijo e Afonsoeiro |
+| [nome] | Pré-escolar1.º CEB | União das Freguesias de Montijo e Afonsoeiro |
 | EB Afonsoeiro | Pré-escolar1.º CEB | União das Freguesias de Montijo e Afonsoeiro |
 | EB Novos Trilhos | Pré-escolar1.º CEB | União das freguesias de Atalaia e Alto Estanqueiro-Jardia |
 | EB Alto Estanqueiro | Pré-escolar1.º CEB | União das freguesias de Atalaia e Alto Estanqueiro-Jardia |
@@ -409,18 +411,18 @@ Rede Educativa Pública
 | JI Sarilhos | Pré-Escolar | Sarilhos Grandes |
 | EB Sarilhos Grandes | 1.º CEB | Sarilhos Grandes |
 | EB Lançada | 1.º CEB | Sarilhos Grandes |
-| Agrupamento de Escolas de Pegões, Canha e Santo Isidro |  |  |
-| EB Pegões, Canha e Santo Isidro (escola sede) | 2.º CEB3.º CEB | União das freguesias de Pegões |
+| [nome] |  |  |
+| [nome] | 2.º CEB3.º CEB | União das freguesias de Pegões |
 | EB Pegões Cruzamento | 1.º CEB | União das freguesias de Pegões |
-| EB Foros do Trapo | 1.º CEB | União das freguesias de Pegões |
+| [nome] | 1.º CEB | União das freguesias de Pegões |
 | EB Pegões Velhos | 1.º CEB | União das freguesias de Pegões |
-| EB Canha | Pré-escolar1.º CEB | Freguesia de Canha |
-| EB Foros da Craveira | 1.º CEB | União das freguesias de Pegões |
-| EB Craveiras do Norte | Pré-escolar1.º CEB | União das freguesias de Pegões |
+| [nome] | Pré-escolar1.º CEB | Freguesia de Canha |
+| [nome] | 1.º CEB | União das freguesias de Pegões |
+| [nome] | Pré-escolar1.º CEB | União das freguesias de Pegões |
 | JI Pegões Velhos | Pré-escolar | União das freguesias de Pegões |
 | JI Pegões Gare | Pré-escolar | União das freguesias de Pegões |
 | Escola não agrupada |  |  |
-| Escola Secundária Jorge Peixinho | 3.º CEBEnsino Secundário | União das freguesias de Montijo e Afonsoeiro |
+| [nome] | 3.º CEBEnsino Secundário | União das freguesias de Montijo e Afonsoeiro |
 | Outros |  |  |
 | Escola Profissional do Montijo | Ensino Profissional | União das freguesias de Montijo e Afonsoeiro |
 
@@ -431,7 +433,7 @@ Campos de Futebol
 | Nome | Freguesia |
 | --- | --- |
 | Campo de Futebol Municipal da Liberdade | União das freguesias de Montijo e Afonsoeiro |
-| Campo de Futebol Municipal do Areias | União das freguesias de Montijo e Afonsoeiro |
+| [nome] | União das freguesias de Montijo e Afonsoeiro |
 | Campo de Futebol Municipal do Esteval | União das freguesias de Montijo e Afonsoeiro |
 | Campo de Futebol anexo ao Campo de Futebol Municipal da Liberdade | União das freguesias de Montijo e Afonsoeiro |
 | Campo de Futebol Municipal do Afonsoeiro | União das freguesias de Montijo e Afonsoeiro |
@@ -454,25 +456,25 @@ Polidesportivos Municipais
 
 | Nome | Freguesia |
 | --- | --- |
-| Minipolidesportivo Janelas do Parque | União das freguesias de Montijo e Afonsoeiro |
+| [nome] | União das freguesias de Montijo e Afonsoeiro |
 | Polidesportivo do Parque Municipal | União das freguesias de Montijo e Afonsoeiro |
 | Polidesportivo do Bairro da Liberdade | União das freguesias de Montijo e Afonsoeiro |
-| Polidesportivo do Bairro do Areias | União das freguesias de Montijo e Afonsoeiro |
-| Polidesportivo do Bairro da Caneira | União das freguesias de Montijo e Afonsoeiro |
+| [nome] | União das freguesias de Montijo e Afonsoeiro |
+| [nome] | União das freguesias de Montijo e Afonsoeiro |
 | Polidesportivo anexo ao Pavilhão Desportivo n.º 1 | União das freguesias de Montijo e Afonsoeiro |
 | Polidesportivo do Parque Urbano das Piscinas | União das freguesias de Montijo e Afonsoeiro |
 | Campo de Ténis do Parque Urbano das Piscinas | União das freguesias de Montijo e Afonsoeiro |
 | Polidesportivo do Esteval | União das freguesias de Montijo e Afonsoeiro |
-| Polidesportivo da Praça Paz da Bela Vista - Afonsoeiro | União das freguesias de Montijo e Afonsoeiro |
+| [nome] | União das freguesias de Montijo e Afonsoeiro |
 | Polidesportivo do Afonsoeiro | União das freguesias de Montijo e Afonsoeiro |
 | Polidesportivo de Sarilhos Grandes | Freguesia de Sarilhos Grandes |
 | Polidesportivo do Alto Estanqueiro/Jardia | União de Freguesias de Atalaia e Alto Estanqueiro-Jardia |
-| Polidesportivo da Atalaia | União de Freguesias de Atalaia e Alto Estanqueiro-Jardia |
-| Polidesportivo das Faias | União de Freguesias de Pegões |
-| Polidesportivo de Sto Isidro | União de Freguesias de Pegões |
-| Polidesportivo Urbanização Garden | União de Freguesias de Pegões |
-| Polidesportivo de Pegões Padre José Esteves | União de Freguesias de Pegões |
-| Polidesportivo de Canha | Freguesia de Canha |
+| [nome] | União de Freguesias de Atalaia e Alto Estanqueiro-Jardia |
+| [nome] | União de Freguesias de Pegões |
+| [nome] | União de Freguesias de Pegões |
+| [nome] | União de Freguesias de Pegões |
+| [nome] | União de Freguesias de Pegões |
+| [nome] | Freguesia de Canha |
 
 Salas Desportivas/Ginásios Municipais
 
@@ -484,11 +486,11 @@ Salas Desportivas/Ginásios Municipais
 
 | Nome | Freguesia |
 | --- | --- |
-| Corredor Verde da Mundet | União das freguesias de Montijo e Afonsoeiro |
+| [nome] | União das freguesias de Montijo e Afonsoeiro |
 | Jardim da Praceta do Minho com Parque Infantil | União das freguesias de Montijo e Afonsoeiro |
-| Jardim do Parque do Saldanha com Parque Infantil | União das freguesias de Montijo e Afonsoeiro |
-| Jardim Vale Salgueiro | União das freguesias de Montijo e Afonsoeiro |
-| Parque Municipal Carlos Hidalgo Gomes de Loureiro com Parque Infantil | União das freguesias de Montijo e Afonsoeiro |
+| [nome] | União das freguesias de Montijo e Afonsoeiro |
+| [nome] | União das freguesias de Montijo e Afonsoeiro |
+| [nome] | União das freguesias de Montijo e Afonsoeiro |
 | Parque Urbano das Piscinas com Parque Infantil | União das freguesias de Montijo e Afonsoeiro |
 
 4.6.5 - Intervenção
@@ -514,7 +516,7 @@ Salas Desportivas/Ginásios Municipais
 | Centro de Convívio Reformados, Pensionistas e Idosos do Montijo |
 | Centro de Emprego do Montijo |
 | Centro Local de Apoio à Integração do Migrante |
-| Centro Paroquial Ação Social Padre Manuel Gonçalves |
+| Centro Paroquial Ação Social [nome] |
 | Centro Social e Paroquial Nossa Senhora da Atalaia |
 | Centro Social S. Pedro do Afonsoeiro |
 | Comissão de Proteção de Crianças e Jovens |
@@ -865,7 +867,7 @@ A abordagem na perspetiva da Saúde em todas as Políticas, que perpassa todo o 
 
 1 - Constitution of the world health organization 1.
 
-2 - Wilkinson Richard, Marmot Michael. Les déterminants sociaux de la santé: les faits. Bureau régional de l’oms pour l’europe; 2004. 40 p.
+2 - [nome], [nome]. Les déterminants sociaux de la santé: les faits. Bureau régional de l’oms pour l’europe; 2004. 40 p.
 
 3 - Kivimäki m, batty gd, pentti j, nyberg st, lindbohm j v., ervasti j, et al. Modifications to residential neighbourhood characteristics and risk of 79 common health conditions: a prospective cohort study. Lancet public health. 2021 jun 1;6(6):e396-407.
 
@@ -968,7 +970,7 @@ https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2024-836
 | Saúde | Centro Hospitalar Barreiro/Montijo |
 | Saúde | Cruz Vermelha Portuguesa - delegação de Montijo |
 | Saúde | ULS Arco Ribeirinho |
-| Saúde | Unidade de Saúde Pública Arnaldo Sampaio |
+| Saúde | Unidade de Saúde Pública [nome] |
 | Saúde | UCC Montijo/Alcochete |
 | Saúde | Clínica CUF Montijo |
 | Saúde | Rede Portuguesa de Municípios Saudáveis |
@@ -980,7 +982,7 @@ https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2024-836
 | Social | Santa Casa da Misericórdia de Montijo |
 | Social | Santa Casa da Misericórdia de Canha |
 | Social | Projeto Rede Intercultural; Santa Casa da Misericórdia de Canha |
-| Social | União Mutualista Nossa Senhora Conceição |
+| Social | União Mutualista Nossa Senhora [nome] |
 | Social | Centro Comunitário + Cidadão (União Mutualista N S Conceição) |
 | Social | Centro Social São Pedro Afonsoeiro - Lar Residencial |
 | Social | ABRIGO - Associação Portuguesa de Apoio à Criança |
@@ -1016,21 +1018,21 @@ https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2024-836
 | Social | Residência Sénior Anos de Ouro |
 | Escolas | Associação para a Formação Profissional e Desenvolvimento/Escola Profissional do Montijo |
 | Escolas | Agrupamento de Escolas de Montijo |
-| Escolas | Escola Secundária Jorge Peixinho |
-| Escolas | EB D. Pedro Varela |
+| Escolas | Escola Secundária Jorge [nome] |
+| Escolas | EB D. [nome] |
 | Escolas | EB Caneira |
-| Escolas | EB Joaquim de Almeida |
+| Escolas | EB [nome] |
 | Escolas | EB Luís de Camões |
-| Escolas | EB Ary dos Santos |
+| Escolas | EB [nome] |
 | Escolas | EB Liberdade |
-| Escolas | Agrupamento de Escolas Poeta Joaquim Serra |
+| Escolas | Agrupamento de Escolas [nome] |
 | Escolas | EB do Esteval |
 | Escolas | EB de Areias |
 | Escolas | EB Novos Trilhos |
-| Escolas | EB Rosa dos Ventos |
+| Escolas | EB [nome] |
 | Escolas | EB Alto Estanqueiro |
 | Escolas | EB do Afonsoeiro |
-| Escolas | ES com 3.º CEB Poeta Joaquim Serra |
+| Escolas | ES com 3.º [nome] |
 | Escolas | EB Jardia |
 | Escolas | JI Sarilhos |
 | Escolas | EB Sarilhos Grandes |
@@ -1045,7 +1047,7 @@ https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2024-836
 | Escolas | EB Foros da Craveira |
 | Escolas | JI Pegões Velhos |
 | Escolas | JI Pegões Gare |
-| Escolas | ES com 3.º CEB Jorge Peixinho |
+| Escolas | ES com 3.º CEB [nome] |
 
 2 - Análise dos Questionários aplicados para a priorização de problemas
 

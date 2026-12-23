@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3681602:por
 title: Declaração de Rectificação n.º 250/2009
 short_title: null
-summary: Rectifica o aviso (extracto) n.º 1095/2009, referente Anabela Machado Correia Sanches da Silva, publicado no Diário
-  da República, 2.ª série, n.º 8, de 13 de Janeiro de 2009, a p. 1176
+summary: Rectifica o aviso (extracto) n.º 1095/2009, referente [nome], publicado no Diário da República, 2.ª série, n.º 8,
+  de 13 de Janeiro de 2009, a p. 1176
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 Declaração de rectificação n.º 250/2009
 
-Por ter saído com inexactidão o aviso (extracto) n.º 10925/2009, publicado no Diário da República, 2.ª série, n.º 8, de 13 de Janeiro de 2009, a p. 1176, rectifica-se que onde se lê «foi autorizada a transferência [...], com efeitos a 9 de Dezembro da técnica superior de 1.ª classe Anabela Machado Correia Sanches da Silva,» deve ler-se «foi autorizada a transferência [...], com efeitos a 31 de Dezembro, da técnica superior de 1.ª classe Anabela Machado Correia Sanches da Silva,».
+Por ter saído com inexactidão o aviso (extracto) n.º 10925/2009, publicado no Diário da República, 2.ª série, n.º 8, de 13 de Janeiro de 2009, a p. 1176, rectifica-se que onde se lê «foi autorizada a transferência [...], com efeitos a 9 de Dezembro da técnica superior de 1.ª classe [nome],» deve ler-se «foi autorizada a transferência [...], com efeitos a 31 de Dezembro, da técnica superior de 1.ª classe [nome],».
 
 14 de Janeiro de 2009. - O Director de Serviços, Laudelino Pinheiro.

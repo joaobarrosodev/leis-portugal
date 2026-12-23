@@ -4,8 +4,7 @@ id: pt:dre:2371721:por
 title: Deliberação n.º 162/2009
 short_title: null
 summary: Nomeação para enfermeiro especialista, área de enfermagem de médico-cirúrgico, da carreira de enfermagem, dos enfermeiros
-  Suzel Maria da Conceição Costa Poucochinho, Maria Leonor de Sousa Figueiredo Marques Luís, Liliana Manuela Fonseca Duarte
-  Beato e Filipe Miguel Bento Beato
+  [nome], [nome], [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +87,13 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., datada de 12 de Dezembro de 2008, foram nomeados na categoria de Enfermeiro Especialista, área de enfermagem de médico-cirúrgico da carreira de Enfermagem, precedente concurso n.º 03/08, Interno de Acesso Limitado para provimento de quatro lugares na categoria de Enfermeiro Especialista, área de enfermagem de médico-cirúrgico da carreira de Enfermagem, do quadro residual de pessoal do Hospital do Barlavento Algarvio, aprovado por Portaria n.º 375/03, publicada no Diário da República n.º 77, 2.ª série de 1 de Abril, com efeitos à data da publicação do Diário da República:
 
-Suzel Maria da Conceição Costa Poucochinho, posicionada no escalão 3, índice 175
+[nome], posicionada no escalão 3, índice 175
 
-Maria Leonor Sousa Figueiredo Marques Luís, posicionada no escalão 4, índice 190
+[nome], posicionada no escalão 4, índice 190
 
-Liliana Manuela Fonseca Duarte Beato, posicionada no escalão 1, índice 153
+[nome], posicionada no escalão 1, índice 153
 
-Filipe Miguel Bento Beato, posicionado no escalão 1, índice 153
+[nome], posicionado no escalão 1, índice 153
 
 (Isento de Fiscalização Prévia do Tribunal de Contas)
 

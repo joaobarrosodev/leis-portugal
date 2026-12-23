@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Na sua sessão de 22 de Dezembro de 2010, a Comissão de Acesso aos Documentos Administrativos (CADA) reconheceu o fundado interesse em continuar a contar com o pessoal que aqui exerce funções, em mobilidade, durante o ano de 2011, se se verificasse, por parte do mesmo, manifestação de vontade nesse sentido.
 
-Os Senhores Drs. Sérgio Manuel Pratas e David Paulo Lira Caldeira, ambos assessores jurídicos da CADA, a Senhora Dr.ª Maria Amélia Dias Pinela Antunes, a Senhora D. Florinda Maria de Sam Bento Ribeiro e o Senhor José Zeferino Álvaro Almeida, todos escrivães-adjuntos, exercendo funções nesta Comissão, e o Senhor Joaquim Paulo Silvério Duarte Silva, agente principal da Polícia de Segurança Pública, desempenhando na CADA as funções de motorista, manifestaram o seu interesse na prorrogação da sua actual situação de mobilidade durante o ano de 2011.
+Os Senhores Drs. [nome], ambos assessores jurídicos da CADA, a Senhora Dr.ª [nome], a Senhora [nome] e o Senhor [nome], todos escrivães-adjuntos, exercendo funções nesta Comissão, e o Senhor [nome], agente principal da Polícia de Segurança Pública, desempenhando na CADA as funções de motorista, manifestaram o seu interesse na prorrogação da sua actual situação de mobilidade durante o ano de 2011.
 
 Face ao exposto, e de acordo com o artigo 41.º da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de Dezembro (Orçamento de Estado para 2011), a CADA delibera que, durante o ano de 2011, os referidos trabalhadores continuem a exercer funções nesta Comissão, em regime de mobilidade.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 810/2004 - AP. - Por deliberação de 31 de Março de 2004 do conselho de administração:
 
-Licenciada Maria de Fátima Gonçalves Moreira - nomeada coordenadora da Unidade de Apoio à Comunidade e de Enfermagem do Centro de Saúde de Vila Nova de Famalicão, com efeitos a 5 de Abril de 2004. (Isento de fiscalização prévia. Não são devidos emolumentos.)
+Licenciada [nome] - nomeada coordenadora da Unidade de Apoio à Comunidade e de Enfermagem do Centro de Saúde de Vila Nova de Famalicão, com efeitos a 5 de Abril de 2004. (Isento de fiscalização prévia. Não são devidos emolumentos.)
 
 7 de Abril de 2004. - O Coordenador, Carlos de Carvalho Moreira.

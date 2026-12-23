@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 583/2006
 
-Deliberação n.º 583/2006. - Considerando que a firma Laboratório Lux, Lda., sita na Rua de António José de Almeida, 161-167, em Coimbra, se encontra encerrada desde Maio de 2001, por deliberação do conselho de administração do INFARMED de 3 de Maio de 2001;
+Deliberação n.º 583/2006. - Considerando que a firma Laboratório Lux, Lda., sita na Rua [morada]-167, em Coimbra, se encontra encerrada desde Maio de 2001, por deliberação do conselho de administração do INFARMED de 3 de Maio de 2001;
 
 Considerando que foram realizadas reuniões com o INFARMED, tendo sido discutida a viabilidade da empresa, a conservação do alvará, bem como o acesso às instalações do Laboratório Lux;
 
@@ -98,7 +100,7 @@ Considerando que a firma Laboratório Lux, Lda., solicitou a prorrogação do pe
 
 Considerando a complexidade das diligências necessárias ao processo e aos actos realizados pela firma no sentido da viabilização do Laboratório Lux:
 
-Pelo exposto, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea h), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, delibera prorrogar pelo período de 180 dias o prazo de suspensão do alvará de fabrico n.º 30, emitido em 1926, da firma Laboratório Lux, Lda., sita na Rua de António José de Almeida, 161-167, em Coimbra.
+Pelo exposto, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea h), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, delibera prorrogar pelo período de 180 dias o prazo de suspensão do alvará de fabrico n.º 30, emitido em 1926, da firma Laboratório Lux, Lda., sita na Rua [morada]-167, em Coimbra.
 
 A presente deliberação produz efeitos desde 5 de Fevereiro de 2006.
 

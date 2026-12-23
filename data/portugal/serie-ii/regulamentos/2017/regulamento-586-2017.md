@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Novembro de 2016
 
 Revisto e aditado em agosto de 2017
 
-Informam-se todos os interessados que a versão de projeto «Regulamento de Tarifas 2017 da Via Navegável do Douro», a aplicar no ano de 2018, se encontra em fase de consulta pública, nos termos do disposto no artigo 101.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, pelo que todos os comentários, sugestões e contributos em relação ao mesmo devem ser remetidos à APDL, até ao 30.º dia útil após publicação neste Diário da República, para o endereço de correio eletrónico correio@apdl.pt ou por correio normal, para a morada da APDL (Avenida da Liberdade, 4450-718 Leça da Palmeira), com a referência Regulamento de Tarifas 2017 da Via Navegável do Douro - Pronúncia.
+Informam-se todos os interessados que a versão de projeto «Regulamento de Tarifas 2017 da Via Navegável do Douro», a aplicar no ano de 2018, se encontra em fase de consulta pública, nos termos do disposto no artigo 101.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, pelo que todos os comentários, sugestões e contributos em relação ao mesmo devem ser remetidos à APDL, até ao 30.º dia útil após publicação neste Diário da República, para o endereço de correio eletrónico correio@apdl.pt ou por correio normal, para a morada da APDL (Avenida [morada]-718 Leça da Palmeira), com a referência Regulamento de Tarifas 2017 da Via Navegável do Douro - Pronúncia.
 
 Os demais documentos associados a este processo encontram-se disponíveis para download nos sites apdl.pt e douro.apdl.pt.
 
@@ -246,7 +248,7 @@ Tarifas de circulação
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2017/11/213000000/2496024970.pdf)
 
-3 - Para efeitos do presente tarifário são considerados cais de classe A: o cais de Entre-os-Rios, o cais de Bitetos, o cais comercial de Lamego, o cais da Régua, o cais do Pinhão e o cais de Barca d'Alva.
+3 - Para efeitos do presente tarifário são considerados cais de classe A: o cais de Entre-os-Rios, o cais de Bitetos, o cais comercial de Lamego, o cais da Régua, o cais do Pinhão e o cais de Barca [nome].
 
 As restantes infraestruturas fluviais (cais fluvial, embarcadouro, porto fluvial e outras plataformas de acostagem) são considerados cais da classe B.
 
@@ -364,7 +366,7 @@ Tarifa de Utilização da Via: nova tarifa que pretende ressarcir os gastos com 
 
 Tarifa de Acostagem: nova tarifa que pretende ressarcir os gastos com a manutenção e conservação das infraestruturas e equipamentos fluviais, bem como a gestão das acostagens e estacionamentos.
 
-No horizonte da aplicação desta nova política tarifária, ou seja no final dos quatro anos da sua implementação progressiva, será alcançado o resultado operacional positivo de 222.384 (euro), o que garante que os encargos com o funcionamento e manutenção corrente da via navegável é suportada pelos operadores turísticos e utilizadores. Contudo, o resultado após depreciações e amortizações ainda é negativo, na ordem dos 1,5 milhões de euros, isto sem incluir as amortizações dos investimentos em curso no âmbito da candidatura DIW - Douro Inland Waterway, o que significa que se o nível tarifário tivesse sido fixado para recuperar os investimentos na via navegável teríamos de ter um agravamento das tarifas propostas na ordem dos 200 %.
+No horizonte da aplicação desta nova política tarifária, ou seja no final dos quatro anos da sua implementação progressiva, será alcançado o resultado operacional positivo de 222.384 (euro), o que garante que os encargos com o funcionamento e manutenção corrente da via navegável é suportada pelos operadores turísticos e utilizadores. Contudo, o resultado após depreciações e amortizações ainda é negativo, na ordem dos 1,5 milhões de euros, isto sem incluir as amortizações dos investimentos em curso no âmbito da candidatura DIW - Douro [nome], o que significa que se o nível tarifário tivesse sido fixado para recuperar os investimentos na via navegável teríamos de ter um agravamento das tarifas propostas na ordem dos 200 %.
 
 A política tarifária agora proposta é para ser acompanhada e revista ao longo dos quatro anos, mas o seu objetivo estratégico de obter um resultado operacional positivo é crucial para a sustentabilidade de exploração da VND - Via Navegável do Douro.
 
@@ -722,7 +724,7 @@ Na definição desta tarifa procedeu-se à classificação dos cais em duas cate
 
 Classe A: cais com elevada procura, onde importa promover uma maior rotatividade, através de menores tempos de acostagem, por forma a garantir a sua disponibilidade a todas as embarcações que os demandem.
 
-Incluem-se nesta categoria os cais de Entre-os-Rios, Bitetos, Régua, Lamego, Pinhão e Barca d'Alva;
+Incluem-se nesta categoria os cais de Entre-os-Rios, Bitetos, Régua, Lamego, [nome];
 
 Classe B: cais com baixa procura, onde importa incrementar o número de acostagens de modo a rentabilizar a infraestrutura e a libertar os cais principais.
 
@@ -844,7 +846,7 @@ Ano 2017: Orçamento da APDL-VND, acrescido de estimativa de Gastos Gerais de Ge
 
 2018 a 2020: assumiu-se um pressuposto de crescimento dos gastos em 2 % ao ano, exceto nos Gastos com o pessoal e nos Gastos de depreciação e amortização, em que se prevê a manutenção do valor de 2017
 
-Não foram consideradas as amortizações decorrentes do investimento em curso no âmbito do projeto Douro Inland Waterway 2020
+Não foram consideradas as amortizações decorrentes do investimento em curso no âmbito do projeto Douro [nome] 2020
 
 Como se pode constatar, com esta proposta tarifária o objetivo de equilíbrio operacional da VND é alcançado, através de um incremento gradual da receita distribuído equitativamente ao longo de quatro anos.
 
@@ -872,7 +874,7 @@ Assim sendo, parece-nos que os encargos resultantes do tarifário agora proposto
 
 V - Auscultação dos operadores da VND sobre a nova política tarifária
 
-A nova política tarifária para a Via Navegável do Douro (VND), que se destina a garantir o equilíbrio de exploração da via, através da recuperação dos custos de exploração, foi apresentada publicamente no dia 14 de julho de 2016, no Auditório José Lima Torres, sito no Centro de Formação da APDL, em Leça da Palmeira, na sequência do convite endereçado em 8 de julho de 2016 a todos os interessados, os operadores da VND.
+A nova política tarifária para a Via Navegável do Douro (VND), que se destina a garantir o equilíbrio de exploração da via, através da recuperação dos custos de exploração, foi apresentada publicamente no dia 14 de julho de 2016, no Auditório [nome], sito no Centro de Formação da APDL, em Leça da Palmeira, na sequência do convite endereçado em 8 de julho de 2016 a todos os interessados, os operadores da VND.
 
 Em cumprimento do disposto no artigo 100.º do Código do Procedimento Administrativo, no dia 15 de Julho de 2016, foi o projeto do regulamento submetido a audiência dos interessados, para o que lhes foi remetida a apresentação PowerPoint, exibida na reunião do dia 14 de julho, e fixada a data de 30 de setembro de 2016, como data limite para que se pudessem pronunciar sobre o seu conteúdo.
 
@@ -890,7 +892,7 @@ Esta informação sobre a flexibilização introduzida na aplicação da políti
 
 Por facilidade de exposição, foram agrupados no anexo 2 o convite da APDL, a apresentação PowerPoint de apresentação da política tarifária e respetiva divulgação, bem como toda a correspondência trocada entre os operadores da VND e a APDL.
 
-Considerando que a versão de novembro de 2016 do projeto de Regulamento, foi revista e aditada, a APDL entende, nos termos da alínea c) do artigo 10.º dos respetivos Estatutos (aprovados pelo Decreto-Lei n.º 335/1998, de 3 de novembro) e do artigo 101.º do Código de Procedimento Administrativo (CPA, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro), submeter esta nova versão do projeto de Regulamento acima identificado a escrutínio público, pelo que todos os comentários, sugestões e contributos em relação ao mesmo devem ser remetidos à APDL, até ao 30.º dia útil após publicação neste Diário da República, para o endereço de correio eletrónico correio@apdl.pt ou por correio normal, para a morada da APDL (Avenida da Liberdade, 4450-718 Leça da Palmeira), com a referência Regulamento de Tarifas 2017 da Via Navegável do Douro - Pronúncia.
+Considerando que a versão de novembro de 2016 do projeto de Regulamento, foi revista e aditada, a APDL entende, nos termos da alínea c) do artigo 10.º dos respetivos Estatutos (aprovados pelo Decreto-Lei n.º 335/1998, de 3 de novembro) e do artigo 101.º do Código de Procedimento Administrativo (CPA, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro), submeter esta nova versão do projeto de Regulamento acima identificado a escrutínio público, pelo que todos os comentários, sugestões e contributos em relação ao mesmo devem ser remetidos à APDL, até ao 30.º dia útil após publicação neste Diário da República, para o endereço de correio eletrónico correio@apdl.pt ou por correio normal, para a morada da APDL (Avenida [morada]-718 Leça da Palmeira), com a referência Regulamento de Tarifas 2017 da Via Navegável do Douro - Pronúncia.
 
 Os demais documentos associados a este processo encontram-se disponíveis para download nos sites apdl.pt e douro.apdl.pt.
 

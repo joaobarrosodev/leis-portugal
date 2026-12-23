@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -153,7 +155,7 @@ g) Gabinete de Qualidade;
 
 h) Gabinete de Marketing e Comunicação.
 
-2 - Ao Vogal do Conselho Diretivo, Dr. Júlio Paulo Candeias Pedro, fica atribuída a responsabilidade de coordenação e gestão dos seguintes departamentos, unidades orgânicas e áreas funcionais:
+2 - Ao Vogal do Conselho Diretivo, Dr. [nome], fica atribuída a responsabilidade de coordenação e gestão dos seguintes departamentos, unidades orgânicas e áreas funcionais:
 
 a) Departamento de Gestão de Recursos Humanos;
 
@@ -229,7 +231,7 @@ f) Autorizar a utilização de veículo o próprio em serviço oficial, nos term
 
 g) Autorizar, caso a caso, e mediante fundamentação adequada, a condução de viaturas oficiais por trabalhadores, nos termos do disposto no [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de dezembro.
 
-h) Autorizar a utilização de veículos próprios da frota do INEM nos termos previsto no Regulamento de Uso de Veículos do INEM, aprovado pela deliberação n.º 3/2011, do Conselho Diretivo.
+h) Autorizar a utilização de veículos próprios da frota do INEM nos termos previsto no Regulamento de Uso de Veículos [nome], aprovado pela deliberação n.º 3/2011, do Conselho Diretivo.
 
 i) Autorizar a aquisição de fardamentos, resguardos e calçados, findo os períodos legais de duração.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 471/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 11 de Fevereiro de 2000 e após proposta do director clínico do Hospital de São Gonçalo:
 
-Nomeado adjunto do director clínico, o Dr. Joaquim Manuel Teixeira Carvalho, assistente de cirurgia geral, ao abrigo do n.º 4, artigo 12.º do [Decreto Regulamentar n.º 3/88](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1988-138480), de 22 de Janeiro, a fim de assumir funções de responsável pela área do serviço de urgência.
+Nomeado adjunto do director clínico, o Dr. [nome], assistente de cirurgia geral, ao abrigo do n.º 4, artigo 12.º do [Decreto Regulamentar n.º 3/88](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1988-138480), de 22 de Janeiro, a fim de assumir funções de responsável pela área do serviço de urgência.
 
 22 de Fevereiro de 2000. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

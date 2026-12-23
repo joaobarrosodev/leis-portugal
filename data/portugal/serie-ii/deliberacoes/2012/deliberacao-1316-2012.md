@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1584374:por
 title: Deliberação n.º 1316/2012
 short_title: null
-summary: Autorizada a acumulação de funções públicas à assistente graduada de cirurgia geral Emília de Jesus Antunes Ferreira
-  Duro
+summary: Autorizada a acumulação de funções públicas à assistente graduada de cirurgia geral [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Deliberação n.º 1316/2012
 
-Por deliberação do conselho de administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 13 de setembro de 2012, foi autorizada a acumulação de funções públicas a Emília de Jesus Antunes Ferreira Duro, assistente graduada de cirurgia geral, na Escola Superior de Saúde de Beja do Instituto Politécnico de Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 13 de setembro de 2012, foi autorizada a acumulação de funções públicas a [nome], assistente graduada de cirurgia geral, na Escola Superior de Saúde de Beja do Instituto Politécnico de Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 19 de setembro de 2012. - A Presidente do Conselho de Administração, Margarida Rebelo da Silveira.
 

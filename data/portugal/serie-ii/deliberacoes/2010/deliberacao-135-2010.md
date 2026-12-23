@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Em reunião realizada a 12 de Janeiro de 2010, o Conselho de Curadores determinou, nos termos do n.º 5 do artigo 8.º dos Estatutos da Fundação Universidade de Aveiro, publicados em Anexo ao [Decreto-Lei n.º 97/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2009-607752), de 27 de Abril, por sorteio, os mandatos dos Curadores, que ficam atribuídos da seguinte forma:
 
-Mandato de cinco anos: Dr. Francisco Luís Murteira Nabo, Drª Maria Isabel Torres Baptista Parreira Jonet e Dr. Ricardo Espírito Santo Silva Salgado.
+Mandato de cinco anos: Dr. Francisco Luís Murteira Nabo, Drª [nome] e Dr. [nome].
 
-Mandato de três anos: Professor Doutor Joaquim Renato Araújo e Dr. José Silva Lopes
+Mandato de três anos: Professor Doutor [nome]. [nome]
 
 12 de Janeiro de 2010. - O Presidente do Conselho de Curadores, Francisco Luís Murteira Nabo.
 

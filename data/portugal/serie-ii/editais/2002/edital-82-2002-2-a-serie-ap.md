@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Edital n.º 82/2002 (2.ª série) - AP. - José Joaquim Gameiro de Sousa Gomes, presidente da Câmara Municipal de Almeirim:
 
-Torna público que o Regulamento para a Venda de Lotes de Terreno no Loteamento de Paço dos Negros foi aprovado em reunião ordinária de Câmara Municipal de 19 de Novembro de 2001 e pela Assembleia Municipal em sessão ordinária de 28 de Dezembro de 2001, após ter sido submetido a apreciação pública nos termos do artigo 118.º do Código do Procedimento Administrativo, publicado no Diário da República, 2.ª série, n.º 37, apêndice n.º 19, de 13 de Fevereiro de 2001.
+Torna público que o Regulamento para a Venda de Lotes de Terreno no Loteamento de [nome] foi aprovado em reunião ordinária de Câmara Municipal de 19 de Novembro de 2001 e pela Assembleia Municipal em sessão ordinária de 28 de Dezembro de 2001, após ter sido submetido a apreciação pública nos termos do artigo 118.º do Código do Procedimento Administrativo, publicado no Diário da República, 2.ª série, n.º 37, apêndice n.º 19, de 13 de Fevereiro de 2001.
 
 Estando cumpridos todos os requisitos necessários, a seguir se publica o mencionado Regulamento, para efeitos de publicação legal, o qual entra em vigor 15 dias após a sua publicação no Diário da República.
 
 9 de Janeiro de 2002. - O Presidente da Câmara, José Joaquim Gameiro de Sousa Gomes.
 
-Regulamento para a Venda de Lotes de Terreno no Loteamento de Paço dos Negros
+Regulamento para a Venda de Lotes de Terreno no Loteamento de [nome]
 
 ### CAPÍTULO I — Condições gerais
 
@@ -218,7 +220,7 @@ São aplicáveis à adjudicação directa, definida na condição anterior, com 
 
 17.ª
 
-A Zona de Serviços de Paço dos Negros rege-se pelas condições gerais expressas no capítulo I deste Regulamento e pelas condições técnicas especiais seguintes:
+A Zona de Serviços de [nome] rege-se pelas condições gerais expressas no capítulo I deste Regulamento e pelas condições técnicas especiais seguintes:
 
 1) As áreas de implantação de construção deverão respeitar as constantes da planta de pormenor anexa;
 

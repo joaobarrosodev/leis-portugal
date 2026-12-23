@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,13 +128,13 @@ Considerando:
 
 Assim, pela derrogação da alínea b) do n.º 3 e n.º 6 do artigo 364.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho por inconstitucionalidade e, a fim do cumprimento do n.º 4 do artigo 368.º da mencionada Lei, bem assim, ao abrigo do disposto no n.º 2 do artigo 14.º da Lei Geral do Trabalho em Funções Públicas aprovada pelo artigo 2.º da Lei 35/2014 de 20/6, no seu Anexo que dela faz parte integrante é celebrado o presente Acordo Coletivo de Empregador Público cuja eficácia se entende como retroativa à data referida no considerando 1.º, entre:
 
-Natalina Tavares de Moura, Presidente da Junta de Freguesia de S. Vicente; e
+[nome], Presidente da Junta de Freguesia de S. Vicente; e
 
 Pelo Sindicato dos Trabalhadores do Município de Lisboa:
 
-José Vitor dos Reis, Presidente da Direção;
+[nome], Presidente da Direção;
 
-Delfino Navalho Serras, Comissão Executiva.
+[nome], Comissão Executiva.
 
 ### CAPÍTULO I — Âmbito e vigência
 
@@ -532,13 +534,13 @@ Lisboa, 1 de março de 2016.
 
 Pelo Empregador Público:
 
-Natalina Tavares de Moura, Presidente da Junta de Freguesia de São Vicente.
+[nome], Presidente da Junta de Freguesia de São Vicente.
 
 Pela Associação Sindical:
 
-José Vítor dos Reis, Presidente do STML.
+[nome], Presidente do STML.
 
-Delfino Navalho Serras, Membro da Direção Executiva do STML.
+[nome], Membro da Direção Executiva do STML.
 
 Depositado em 29 de junho de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 317/2016, a fls. 34 do Livro n.º 2.
 

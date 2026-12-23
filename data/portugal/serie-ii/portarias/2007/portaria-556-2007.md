@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2924071:por
 title: Portaria n.º 556/2007
 short_title: null
-summary: Promoção ao posto de COR do TCOR PILAV (032138-K) Joaquim Epifânio Santana Santos
+summary: Promoção ao posto de COR do TCOR PILAV ([número]) [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais PILAV:
 
 Coronel:
 
-TCOR PILAV Q (032138-K) Joaquim Epifânio Santana Santos, COFA.
+TCOR PILAV Q ([número]) [nome], COFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PILAV (035192-L) Carlos Barata dos Santos, verificada em 1 de Maio de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PILAV ([número]) [nome], verificada em 1 de Maio de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Maio de 2007.
 

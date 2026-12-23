@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 2346/2009
 
-Por ter sido publicado com inexactidão o [Despacho n.º 20435/2009](https://diariodarepublica.pt/dr/detalhe/despacho/20435-2009-1516783) publicado em 10 de Setembro de 2009, Diário da Republica n.º 176 (2.ª série), de 10 de Setembro de 2009, rectifica-se que, onde se lê: «nomeio para subdirectora a professora do quadro do grupo 420, Perpétua Maria de Sousa Franco» deve ler-se: «nomeio para subdirectora a professora do quadro do grupo 420, Perpétua Maria da Silva Franco».
+Por ter sido publicado com inexactidão o [Despacho n.º 20435/2009](https://diariodarepublica.pt/dr/detalhe/despacho/20435-2009-1516783) publicado em 10 de Setembro de 2009, Diário da Republica n.º 176 (2.ª série), de 10 de Setembro de 2009, rectifica-se que, onde se lê: «nomeio para subdirectora a professora do quadro do grupo 420, [nome]» deve ler-se: «nomeio para subdirectora a professora do quadro do grupo 420, [nome]».
 
 14 de Setembro de 2009. - A Directora, Maria Teresa Maio Santos Milhanas Serrenho.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2243027:por
 title: Deliberação n.º 2982/2009
 short_title: null
-summary: Autoriza a licença sem vencimento de longa duração a Ana Paula Repas dos Santos Ladeira, assistente de ginecologia/obstetrícia
+summary: Autoriza a licença sem vencimento de longa duração a [nome], assistente de ginecologia/obstetrícia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 29 de Setembro de 2009.
 
-Ana Paula Repas dos Santos Ladeira, assistente de Ginecologia/Obstetrícia, do mapa de pessoal do Hospital José Joaquim Fernandes, Beja, autorizada a licença sem vencimento de longa duração, ao abrigo do estatuto do serviço nacional de saúde por remissão dos artigos 15.º e 16.º do [Decreto-Lei n.º 183/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2008-453991), de 4 de Setembro, a partir de 1 de Novembro de 2009. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de Ginecologia/Obstetrícia, do mapa de pessoal do Hospital José [nome], Beja, autorizada a licença sem vencimento de longa duração, ao abrigo do estatuto do serviço nacional de saúde por remissão dos artigos 15.º e 16.º do [Decreto-Lei n.º 183/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2008-453991), de 4 de Setembro, a partir de 1 de Novembro de 2009. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 23 de Outubro de 2009. - O Presidente do Conselho de Administração, Rui Sousa Santos.
 

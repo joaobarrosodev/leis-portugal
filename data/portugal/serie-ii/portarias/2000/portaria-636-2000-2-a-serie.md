@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais MED:
 
 Tenente-coronel:
 
-MAJ MED Q 064554-A, Manuel Jacinto - BA5.
+MAJ MED Q [número], [nome] - BA5.
 
-MAJ MED Q 064567-C, Eduardo Manuel Nunes Torpes Santana - HFA.
+MAJ MED Q [número], [nome] - HFA.
 
-Preenchem as vagas em aberto no respectivo quadro especial pela promoção ao posto imediato dos TCOR MED 018584-B, Fernando Alberto Mendonça Costa da Cruz, e 018588-E, João Pedro Azevedo de Oliveira, verificadas, respectivamente, em 18 de Outubro de 1999 e 31 de Janeiro de 2000.
+Preenchem as vagas em aberto no respectivo quadro especial pela promoção ao posto imediato dos TCOR MED [número], [nome], e [número], [nome], verificadas, respectivamente, em 18 de Outubro de 1999 e 31 de Janeiro de 2000.
 
 Contam a antiguidade e os efeitos administrativos, o primeiro desde 18 de Outubro de 1999 e o segundo desde 31 de Janeiro de 2000.
 

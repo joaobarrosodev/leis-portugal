@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,15 +100,15 @@ Neste contexto e com o objectivo de promover a dinamização do plano nacional d
 
 1 - É criada uma equipa de coordenação do plano nacional de leitura, constituída pelos seguintes elementos:
 
-Isabel Alçada, que coordena e assegura a representação externa da equipa;
+[nome], que coordena e assegura a representação externa da equipa;
 
-Maria Teresa Carmo Soares Calçada, em representação do Ministério da Educação;
+[nome], em representação do Ministério da Educação;
 
-Jorge Martins, em representação do Ministério da Cultura;
+[nome], em representação do Ministério da Cultura;
 
-Ana Madureira, em representação do Ministério da Cultura;
+[nome], em representação do Ministério da Cultura;
 
-Maria Alexandra Ferreira da Silva e Lorena, em representação do Ministro dos Assuntos Parlamentares.
+[nome], em representação do Ministro dos Assuntos Parlamentares.
 
 2 - A equipa de coordenação do plano nacional de leitura tem as seguintes competências:
 
@@ -122,7 +124,7 @@ e) Identificar as instituições e parcerias susceptíveis de colaborar no desen
 
 f) Apresentar um relatório anual de execução do plano.
 
-3 - A coordenação da referida equipa é assegurada por Isabel Alçada, coadjuvada por Maria Teresa Carmo Soares Calçada.
+3 - A coordenação da referida equipa é assegurada por [nome], coadjuvada por [nome].
 
 3.1 - São competências da coordenadora da equipa:
 

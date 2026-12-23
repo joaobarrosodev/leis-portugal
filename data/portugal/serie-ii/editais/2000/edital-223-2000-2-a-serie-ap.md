@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Edital n.º 223/2000 (2.ª série) - AP. - Joaquim Pinto Ferreira Canário, presidente da Câmara Municipal de Castelo de Vide:
 
-Torna público, de harmonia com a deliberação da Câmara tomada em reunião ordinária realizada no dia 5 de Abril findo, e nos termos do disposto no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, que a partir da publicação do presente edital no Diário da República e pelo prazo de 30 dias, irá decorrer inquérito público, para recolha de sugestões sobre o projecto de Regulamento da Concessão do Exclusivo de Pesca Desportiva na Albufeira Criada pela Barragem de Póvoa e Meadas, na Ribeira de Nisa.
+Torna público, de harmonia com a deliberação da Câmara tomada em reunião ordinária realizada no dia 5 de Abril findo, e nos termos do disposto no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, que a partir da publicação do presente edital no Diário da República e pelo prazo de 30 dias, irá decorrer inquérito público, para recolha de sugestões sobre o projecto de Regulamento da Concessão do Exclusivo de Pesca Desportiva na Albufeira Criada pela Barragem de [nome], na Ribeira de Nisa.
 
 O projecto de regulamento poderá ser consultado na Secção de Expediente Geral todos os dias úteis e durante o horário normal de expediente.
 
@@ -108,7 +110,7 @@ Para constar e devidos efeitos se passou o presente edital e outros de igual teo
 
 15 de Maio de 2000. - Pelo Presidente da Câmara, o Vice-Presidente, Joaquim Pinto Ferreira Canário.
 
-Projecto de Regulamento da Concessão do Exclusivo de Pesca Desportiva na Albufeira Criada pela Barragem de Póvoa e Meadas, na Ribeira de Nisa.
+Projecto de Regulamento da Concessão do Exclusivo de Pesca Desportiva na Albufeira Criada pela Barragem de [nome], na Ribeira de Nisa.
 
 ###### Artigo 1.º
 
@@ -116,7 +118,7 @@ A concessão de pesca desportiva, cujo responsável e titular do respectivo alva
 
 ###### Artigo 2.º
 
-1 - A administração da concessão é assegurada por uma comissão de gestão formada por um elemento da Câmara Municipal, que presidirá, por um representante da Associação Desportiva de Castelo de Vide, um do Clube de Pesca Desportiva do Alto Alentejo e outro da Associação Cultural e Desportiva de Póvoa e Meadas.
+1 - A administração da concessão é assegurada por uma comissão de gestão formada por um elemento da Câmara Municipal, que presidirá, por um representante da Associação Desportiva de Castelo de Vide, um do Clube de Pesca Desportiva do Alto Alentejo e outro da Associação Cultural e Desportiva de [nome].
 
 2 - Em caso de empate, o presidente tem voto de qualidade.
 
@@ -128,7 +130,7 @@ Para pescar na zona de concessão é obrigatório, conforme o estipulado no § 6
 
 A licença especial diária será passada aos pescadores mediante apresentação do bilhete de identidade, da licença de pesca válida para o concelho de Castelo de Vide e do pagamento das seguintes taxas:
 
-Sócios da Associação Desportiva de Castelo de Vide, do Clube de Pesca Desportiva do Alto Alentejo e da Associação Cultural e Desportiva de Póvoa e Meadas, desde que em pleno gozo dos seus direitos - grátis;
+Sócios da Associação Desportiva de Castelo de Vide, do Clube de Pesca Desportiva do Alto Alentejo e da Associação Cultural e Desportiva de [nome], desde que em pleno gozo dos seus direitos - grátis;
 
 Outros pescadores - 100$.
 
@@ -142,9 +144,9 @@ No Posto de Turismo de Castelo de Vide das 9 horas às 12 horas e 30 minutos e d
 
 Na Associação Desportiva de Castelo de Vide, Rua de Alexandre Herculano, em Castelo de Vide, das 18 às 22 horas;
 
-No Clube de Pesca Desportiva do Alto Alentejo, Praça do Município, 4, em Portalegre, das 9 horas às 12 horas e 30 minutos e das 14 horas às 17 horas e 30 minutos;
+No Clube de Pesca Desportiva do Alto Alentejo, Praça [morada], em Portalegre, das 9 horas às 12 horas e 30 minutos e das 14 horas às 17 horas e 30 minutos;
 
-Na Associação Cultural e Desportiva de Póvoa e Meadas, Largo do Rossio, em Póvoa e Meadas, das 17 às 22 horas.
+Na Associação Cultural e Desportiva de [nome], Largo do Rossio, em Póvoa e Meadas, das 17 às 22 horas.
 
 c) Todos os pescadores que infrinjam o determinado no artigo 4.º ficam sujeitos às penalidades previstas na legislação da pesca em vigor e os sócios das associações ficam igualmente sujeitos às sanções previstas nos respectivos estatutos.
 
@@ -152,7 +154,7 @@ c) Todos os pescadores que infrinjam o determinado no artigo 4.º ficam sujeitos
 
 1 - Sob proposta da comissão de gestão, a Câmara Municipal fixará anualmente, por edital a submeter à aprovação da DGF, a taxa ou taxas das licenças especiais diárias para os participantes em concursos ou convívios.
 
-2 - Nos concursos e convívios promovidos por entidades alheias à concessão os sócios da Associação Desportiva de Castelo de Vide, do Clube de Pesca Desportiva do Alto Alentejo e da Associação Cultural e Desportiva de Póvoa e Meadas pagarão metade do custo da taxa de inscrição prevista nos respectivos regulamentos.
+2 - Nos concursos e convívios promovidos por entidades alheias à concessão os sócios da Associação Desportiva de Castelo de Vide, do Clube de Pesca Desportiva do Alto Alentejo e da Associação Cultural e Desportiva de [nome] pagarão metade do custo da taxa de inscrição prevista nos respectivos regulamentos.
 
 ###### Artigo 6.º
 
@@ -246,4 +248,4 @@ Podem fiscalizar as disposições deste Regulamento todas as entidades previstas
 
 2 - Neste Regulamento podem vir a ser introduzidas as alterações que se julgarem necessárias, depois de aprovadas superiormente e autorizadas pela Direcção-Geral das Florestas.
 
-O Presidente da Câmara, Joaquim Pinto Ferreira Canário. - O Presidente da Direcção da Associação Desportiva de Castelo de Vide, (Assinatura ilegível.) - O Presidente da Direcção do Clube de Pesca Desportiva do Alto Alentejo, (Assinatura ilegível.). - O Presidente da Direcção da Associação Cultural e Desportiva de Póvoa e Meadas, (Assinatura ilegível.)
+O Presidente da Câmara, Joaquim Pinto Ferreira Canário. - O Presidente da Direcção da Associação Desportiva de Castelo de Vide, (Assinatura ilegível.) - O Presidente da Direcção do Clube de Pesca Desportiva do Alto Alentejo, (Assinatura ilegível.). - O Presidente da Direcção da Associação Cultural e Desportiva de [nome], (Assinatura ilegível.)

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Deliberação n.º 1384/2006
 
-Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 23 de Agosto de 2006 e ao abrigo dos artigos 29.º e 30.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 25 de Janeiro, na redacção introduzida pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, conjugados com o disposto no [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, foi nomeado na categoria de chefe de serviço da carreira médica de clínica geral o Dr. Álvaro Redondo Moreira de Sousa, para ocupar um lugar vago existente no quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Vila Real, Centro de Saúde de Vila Pouca de Aguiar, com efeitos a partir de 17 de Agosto de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 23 de Agosto de 2006 e ao abrigo dos artigos 29.º e 30.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 25 de Janeiro, na redacção introduzida pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, conjugados com o disposto no [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, foi nomeado na categoria de chefe de serviço da carreira médica de clínica geral o Dr. [nome], para ocupar um lugar vago existente no quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Vila Real, Centro de Saúde de Vila Pouca de Aguiar, com efeitos a partir de 17 de Agosto de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Setembro de 2006. - O Director de Serviços de Administração Geral, Virgílio Joaquim Lopes Miguel.

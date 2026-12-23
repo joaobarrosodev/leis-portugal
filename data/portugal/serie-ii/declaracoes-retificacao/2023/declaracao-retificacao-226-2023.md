@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 226/2023
 
-Torna-se público que no [Aviso n.º 4182/2023](https://diariodarepublica.pt/dr/detalhe/aviso/4182-2023-207863562), publicado no Diário da República, 2.ª série, n.º 41, de 27 de fevereiro de 2023, relativo à lista dos docentes providos no quadro de zona pedagógica do Agrupamento de Escolas de Condeixa-a-Nova no ano letivo 2022-2023, retifica-se que onde se lê «Helena Maria Rodrigues e André de Sousa, Grupo 300 - QZP 04» deve ler-se «Helena Maria Ferreira Rodrigues e André de Sousa, Grupo 300 - QZP 07».
+Torna-se público que no [Aviso n.º 4182/2023](https://diariodarepublica.pt/dr/detalhe/aviso/4182-2023-207863562), publicado no Diário da República, 2.ª série, n.º 41, de 27 de fevereiro de 2023, relativo à lista dos docentes providos no quadro de zona pedagógica do Agrupamento de Escolas de Condeixa-a-Nova no ano letivo 2022-2023, retifica-se que onde se lê «[nome], Grupo 300 - QZP 04» deve ler-se «[nome], Grupo 300 - QZP 07».
 
 28 de fevereiro de 2023. - O Diretor, Dr. Avelino Ferreira dos Santos.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1139824401:por
 title: Deliberação n.º 730/2026
 short_title: null
-summary: Recondução da Prof.ª Adriana Maria Alves Guerreiro nas funções de diretora do Agrupamento de Escolas Gil Vicente
-  para o quadriénio de 2026-2030.
+summary: Recondução da Prof.ª [nome] nas funções de diretora do Agrupamento de Escolas [nome] para o quadriénio de 2026-2030.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Deliberação n.º 730/2026
 
-Ana Maria Ferreira Azevedo da Silva, Presidente do Conselho Geral do Agrupamento de Escolas Gil Vicente, Lisboa, no uso das competências que lhe são conferidas pelo [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na redação dada pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, informa que, nos termos do disposto no Artigo 25.º daquele normativo legal, em reunião realizada no dia 27 de maio de 2026, o Conselho Geral deliberou, por maioria absoluta sobre o universo total da sua composição, em voto secreto, a recondução da professora Adriana Maria Alves Guerreiro nas funções de Diretora do Agrupamento de Escolas Gil Vicente, para o quadriénio 2026/2030, com efeitos a partir de 31 de julho de 2026.
+Ana Maria Ferreira Azevedo da Silva, Presidente do Conselho Geral do Agrupamento de Escolas [nome], Lisboa, no uso das competências que lhe são conferidas pelo [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na redação dada pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, informa que, nos termos do disposto no Artigo 25.º daquele normativo legal, em reunião realizada no dia 27 de maio de 2026, o Conselho Geral deliberou, por maioria absoluta sobre o universo total da sua composição, em voto secreto, a recondução da professora [nome] nas funções de Diretora do Agrupamento de Escolas [nome], para o quadriénio 2026/2030, com efeitos a partir de 31 de julho de 2026.
 
 27 de maio de 2026. - A Presidente do Conselho Geral, Ana Maria Ferreira Azevedo da Silva.
 

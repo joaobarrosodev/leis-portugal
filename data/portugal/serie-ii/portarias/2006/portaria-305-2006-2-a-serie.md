@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,20 +87,20 @@ validation:
 
 Portaria n.º 305/2006 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 3 de Janeiro de 2006, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes em seguida mencionados:
 
-ALF SP secretariado RC (04170999) Iva Alexandra Henri Ramos.
+ALF SP secretariado RC ([número]) [nome].
 
-ALF SP secretariado RC (26563193) Luís Filipe Fernandes de Sousa.
+ALF SP secretariado RC ([número]) [nome].
 
-ALF TP cond. auto RC (05704798) Marco Alexandre da Cruz Semião.
+ALF TP cond. auto RC ([número]) [nome].
 
-ALF A antiaérea RC (19211399) Marco Paulo Valentim Nascimento.
+ALF A antiaérea RC ([número]) [nome].
 
-ALF SP secretariado RC (02950800) Marta Andreia Conceição Rodrigues.
+ALF SP secretariado RC ([número]) [nome].
 
-ALF C CC RC (10059998) Paulo César Courinha Caeiro Morais Bravo.
+ALF C CC RC ([número]) [nome].
 
-ALF C CC RC (17465699) Rui Manuel da Silva Rocha Pinto.
+ALF C CC RC ([número]) [nome].
 
-ALF C PE RC (11783198) Tiago Soares de Albergaria Duarte.
+ALF C PE RC ([número]) [nome].
 
-4 de Janeiro de 2006. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, José Manuel P. Esperança da Silva, COR INF.
+4 de Janeiro de 2006. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

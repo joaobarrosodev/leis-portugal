@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicada com inexatidão a [Deliberação n.º 1041/2026](https://
 
 Assim, onde se lê:
 
-«4) Delegar no Diretor Luís Manuel Roque Pedro, que também usa o nome abreviado de Luís Roque Pedro, e na Técnica Especialista Maria Matilde Fernandes Pisco, que também usa o nome abreviado Matilde Amaral, ambos trabalhadores da Delegação do Porto, os poderes para, individualmente, operar/executar o SIAV, em representação da ANACOM, como Gestores de Entidade.»
+«4) Delegar no Diretor [nome], que também usa o nome abreviado de [nome], e na Técnica [nome], que também usa o nome abreviado [nome], ambos trabalhadores da Delegação do Porto, os poderes para, individualmente, operar/executar o SIAV, em representação da ANACOM, como Gestores de Entidade.»
 
 deve ler-se:
 
-«4) Delegar no Diretor Luís Manuel Roque Pedro, que também usa o nome abreviado de Luís Roque Pedro, e na Técnica Especialista Maria Matilde Fernandes Pisco Amaral, que também usa o nome abreviado Matilde Amaral, ambos trabalhadores da Delegação do Porto, os poderes para, individualmente, operar/executar o SIAV, em representação da ANACOM, como Gestores de Entidade.»
+«4) Delegar no Diretor [nome], que também usa o nome abreviado de [nome], e na Técnica [nome], que também usa o nome abreviado [nome], ambos trabalhadores da Delegação do Porto, os poderes para, individualmente, operar/executar o SIAV, em representação da ANACOM, como Gestores de Entidade.»
 
 9 de setembro de 2026. - A Presidente do Conselho de Administração, Sandra Marisa Santas Noites Maximiano.
 

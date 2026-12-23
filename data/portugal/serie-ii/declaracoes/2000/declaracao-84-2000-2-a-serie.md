@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,8 +74,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1016265:por
-  label: Confirmado o estatuto de utilidade pública da Fundação Luís de Molina, FP, pelo DESP.15858/2013.05.12.2013.MPAP-PCM,
-    DR.IIS [236] de 05.12.2013
+  label: Confirmado o estatuto de utilidade pública da Fundação [nome], FP, pelo DESP.15858/2013.05.12.2013.MPAP-PCM, DR.IIS
+    [236] de 05.12.2013
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/15858-2013-1016265
   date: '2013-12-05'
 - type: cites
@@ -104,7 +106,7 @@ Associação para o Museu da Ciência e Indústria, com sede no Porto.
 
 Centro do Património da Estremadura, com sede na Batalha;
 
-Fundação Luís de Molina, com sede em Évora.
+Fundação [nome], com sede em Évora.
 
 Rancho Regional os Esticadinhos de Cantanhede, com sede em Cantanhede.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1331/2002. - Devidamente homologada por deliberação de 7 de Agosto de 2002 do conselho de administração da Unidade Local de Saúde de Matosinhos, publica-se, para os devidos efeitos, a classificação final do internato complementar de oftalmologia (época de Julho) da seguinte médica:
 
-Paula Alexandra Ribeiro Tenedório - 18,4 valores. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - 18,4 valores. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Agosto de 2002. - O Vogal Executivo, Pedro Esteves.

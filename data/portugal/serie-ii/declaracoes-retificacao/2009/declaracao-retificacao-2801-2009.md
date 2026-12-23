@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Homologação da lista unitária de ordenação final dos candidatos para a cate
 
 Nota. - As candidatas com a mesma pontuação foram posicionadas de acordo com os seguintes parâmetros: experiência profissional, habilitações literárias e idade.
 
-A referida lista foi homologada por despacho da directora Maria Catarina Lopes Paiva em 16 de Setembro de 2009.
+A referida lista foi homologada por despacho da directora [nome] em 16 de Setembro de 2009.
 
 6 de Novembro de 2009. - A Directora, Maria Catarina Lopes Paiva.
 

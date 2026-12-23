@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1796200:por
 title: Portaria n.º 39/2011
 short_title: null
-summary: Promove ao posto de primeiro-tenente da classe de marinha a segundo-tenente Sofia Vitoriano Saldanha Junceiro
+summary: Promove ao posto de primeiro-tenente da classe de marinha a segundo-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de primeiro-tenente em conformidade com o previsto na alínea d) do artigo 216.º do mesmo Estatuto, a segundo-tenente da classe de Marinha:
 
-22100 Sofia Vitoriano Saldanha Junceiro
+[número] [nome]
 
 (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Outubro de 2010, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocada na 1.ª posição remuneratória do novo posto.
 
-Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda da 21100 primeiro-tenente da classe de Marinha Isabel Maria Morais Gonçalves Bué e à direita do 21700 primeiro-tenente da classe de Marinha Hugo Filipe Bravo da Guia.
+Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda da [número] primeiro-tenente da classe de Marinha [nome] e à direita do [número] primeiro-tenente da classe de Marinha [nome].
 
 Ministério da Defesa Nacional - Marinha, 23-12-2010. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

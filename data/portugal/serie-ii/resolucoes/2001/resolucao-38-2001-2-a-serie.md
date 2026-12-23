@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,14 +80,13 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2289847:por
-  label: "Exonerado João Manuel dos Reis Duarte Rodrigues pela RES.125/2001(2ªSÉRIE).2001.09.27.PCM, DR.IIS [242] de 18/Out/2001\0\
-    \0"
+  label: "Exonerado [nome] pela RES.125/2001(2ªSÉRIE).2001.09.27.PCM, DR.IIS [242] de 18/Out/2001\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/125-2001-2289847
   date: '2001-09-27'
 - type: amended_by
   target: pt:dre:3014240:por
-  label: "Exonerados o Dr. António Luís Neto, o Dr. Rui Manuel Martins Coelho Valente e a Drª Maria da Piedade Brito Monteiro\
-    \ Valente, pela RES.69/2002(2ªSÉRIE).2002.07.11.PCM DR.IIS [199] de 29/Ago/2002\0\0"
+  label: "Exonerados o Dr. [nome], o Dr. [nome] e a Drª [nome], pela RES.69/2002(2ªSÉRIE).2002.07.11.PCM DR.IIS [199] de 29/Ago/2002\0\
+    \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/69-2002-3014240
   date: '2002-07-11'
 - type: cites
@@ -116,11 +117,11 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 1 - Nomear o conselho de administração do ICEP, com a seguinte constituição:
 
-a) Presidente, o licenciado António Luís Neto;
+a) Presidente, o licenciado [nome];
 
-b) Vice-presidentes, o engenheiro Diogo Mendonça Rodrigues Tavares e o licenciado Rui Manuel Martins Coelho Valente;
+b) Vice-presidentes, o engenheiro [nome] e o licenciado [nome];
 
-c) Vogais, a licenciada Maria da Piedade Brito Monteiro Valente, o licenciado João Manuel dos Reis Duarte Rodrigues, o embaixador António Manuel Syder Santiago e o engenheiro Manuel Augusto Braga Lino.
+c) Vogais, a licenciada [nome], o licenciado [nome], o embaixador [nome] e o engenheiro [nome].
 
 2 - A presente resolução produz efeitos desde a data da sua aprovação.
 

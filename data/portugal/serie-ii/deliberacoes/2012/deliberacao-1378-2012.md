@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Delegação de competências para emissão de certidões no âmbito do ficheiro nacional de matrículas
 
-1 - Ao abrigo do disposto nos artigos 4.º, n.º 5, 10.º, n.º 1 e 16.º, alínea h) do Estatuto do ISP, aprovado pelo [Decreto-Lei n.º 289/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2001-603511), de 13 de novembro, o Conselho Diretivo delibera delegar no Dr. Rui Manuel Lopes Fidalgo os poderes para:
+1 - Ao abrigo do disposto nos artigos 4.º, n.º 5, 10.º, n.º 1 e 16.º, alínea h) do Estatuto do ISP, aprovado pelo [Decreto-Lei n.º 289/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2001-603511), de 13 de novembro, o Conselho Diretivo delibera delegar no Dr. [nome] os poderes para:
 
 a) Emitir certidões com informações constantes do registo previsto no artigo 76.º do [Decreto-Lei n.º 291/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/291-2007-640637), de 21 de agosto, incluindo certidões que atestem a inexistência de informações naquele registo;
 

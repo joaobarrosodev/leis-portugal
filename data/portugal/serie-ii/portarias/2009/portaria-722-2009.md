@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2657438:por
 title: Portaria n.º 722/2009
 short_title: null
-summary: Promove a tenente-coronel o major NIM 02840884, José Cordeiro
+summary: Promove a tenente-coronel o major NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Por portaria de 05 de Maio de 2009 do major-general director de Administração de Recursos Humanos, no uso da subdelegação de competências do Exmo. TGEN Ajudante-General do Exército por delegação de S.Ex.ª o general Chefe do Estado-Maior do Exército conferida pelo [Despacho n.º 4316/2007](https://diariodarepublica.pt/dr/detalhe/despacho/4316-2007-2526910) de 31 de Janeiro e publicado no Diário da República, 2.º série, n.º 49, de 9 de Março de 2007, foi promovido ao posto de tenente-coronel, nos termos do n.º 1 do artigo 183.º e da alínea b) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea d) do n.º 1 do 217.º, e 241.º do referido Estatuto, o:
 
-MAJ SGPQ 02840884 - José Carlos Marques Cordeiro
+MAJ SGPQ [número] - [nome]
 
 Este oficial conta a antiguidade do novo posto, desde 16 de Janeiro de 2009, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do Decreto-Lei 328/99, de 18 de Agosto.
 
 É promovido para o Quadro.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do TCOR SGPQ 18127884 - Manuel José Moutinho.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do TCOR SGPQ [número] - [nome].
 
 29 de Maio de 2009. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
 

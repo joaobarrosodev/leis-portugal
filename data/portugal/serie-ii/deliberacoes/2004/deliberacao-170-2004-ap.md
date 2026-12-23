@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 170/2004 - AP. - Por deliberação de 3 de Dezembro de 2003 do conselho de administração da Administração Regional de Saúde do Centro - autorizada a celebração de contrato de trabalho a termo certo das seguintes profissionais:
 
-Teresa Maria Jerónimo da Silva, enfermeira de nível 1 - autorizada a celebração de contrato a termo certo, por um período de três meses, com início em 19 de Dezembro de 2003, para o Centro de Saúde de Penacova.
+[nome], enfermeira de nível 1 - autorizada a celebração de contrato a termo certo, por um período de três meses, com início em 19 de Dezembro de 2003, para o Centro de Saúde de Penacova.
 
-Joana Rita Fernandes Lucas, assistente administrativa - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 22 de Dezembro de 2003, para o Centro de Saúde de Fernão de Magalhães.
+[nome], assistente administrativa - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 22 de Dezembro de 2003, para o Centro de Saúde de Fernão de Magalhães.
 
 (Isento de fiscalização do Tribunal de Contas.)
 

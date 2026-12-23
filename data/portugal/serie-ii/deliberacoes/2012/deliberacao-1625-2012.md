@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 FGA - Subdelegação de poderes no diretor para aprovação de processos de sinistros e de reembolsos judiciais e extrajudiciais e para validação de indemnizações e autorização de despesas
 
-1 - Nos termos da deliberação do Conselho Diretivo do Instituto de Seguros de Portugal (ISP), de 13 de setembro de 2012, sobre delegação de poderes para aprovação de processos de sinistros e de reembolsos, judiciais e extrajudiciais e para validação de indemnizações, autorização de despesas e pagamentos do Fundo de Garantia Automóvel (FGA), o membro do Conselho Diretivo com o pelouro do FGA, Filipe Alexandre Aleman Ferreira Serrano, subdelega no diretor do FGA, Dr. José Carlos Simões Ferreira Marques, com a faculdade de os subdelegar na respetiva estrutura hierárquica, os poderes para aprovar a regularização de sinistros e reembolsos, decorrentes de processos extrajudiciais ou judiciais, bem como para validar as correspondentes indemnizações e autorizar a realização de despesas de gestão e despesas gerais, com os seguintes limites, e sem prejuízo do disposto na referida deliberação:
+1 - Nos termos da deliberação do Conselho Diretivo do Instituto de Seguros de Portugal (ISP), de 13 de setembro de 2012, sobre delegação de poderes para aprovação de processos de sinistros e de reembolsos, judiciais e extrajudiciais e para validação de indemnizações, autorização de despesas e pagamentos do Fundo de Garantia Automóvel (FGA), o membro do Conselho Diretivo com o pelouro do FGA, [nome], subdelega no diretor do FGA, Dr. [nome], com a faculdade de os subdelegar na respetiva estrutura hierárquica, os poderes para aprovar a regularização de sinistros e reembolsos, decorrentes de processos extrajudiciais ou judiciais, bem como para validar as correspondentes indemnizações e autorizar a realização de despesas de gestão e despesas gerais, com os seguintes limites, e sem prejuízo do disposto na referida deliberação:
 
 a) Plafom decisório em sinistros, contencioso de sinistros, reembolsos e contencioso de reembolsos: 100 000 (euro).
 

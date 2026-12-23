@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -234,11 +236,11 @@ Presidente do conselho de administração - Dr. António Alfredo de Sá Leuschne
 
 Os vogais executivos:
 
-Dr. José Alberto Oliveira Castro Peixoto.
+Dr. [nome].
 
-Dr. Joaquim da Silva Ramos, diretor clínico; e
+Dr. [nome], diretor clínico; e
 
-Enfermeiro João Ernesto Teles Pires, enfermeiro-diretor.
+Enfermeiro [nome], enfermeiro-diretor.
 
 4 de dezembro de 2012. - O Presidente do Conselho de Administração, António Alfredo de Sá Leuschner Fernandes.
 

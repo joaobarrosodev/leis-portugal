@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 57/2013
 
-Declara-se que fica sem efeito a inclusão de Cristina Maria Silva Rebelo Fernandes, professora do Agrupamento de Escolas de Lamaçães, publicada no Diário da República, n.º 130, 2.ª série, de 6 de julho de 2012 (aviso n.º 9257/2012) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professora do Agrupamento de Escolas de Lamaçães, publicada no Diário da República, n.º 130, 2.ª série, de 6 de julho de 2012 (aviso n.º 9257/2012) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 28 de fevereiro de 2013. - O Diretor Central, Serafim R. Amorim.
 

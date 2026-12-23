@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1624296:por
 title: Portaria n.º 25/2008
 short_title: null
-summary: Portaria de ingresso na especialidade PILAV do ALFG PILAV 129815-B, Elói Carlos Araújo Lopes
+summary: Portaria de ingresso na especialidade PILAV do ALFG PILAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida mencionado, que concluiu o curso de Licenciatura em Ciências Militares Aeronáuticas da especialidade de Piloto Aviador em 08 Set 06, tenha o posto e ingresse no quadro que lhe vai indicado, desde 09 Set 06, nos termos do n.º 1 e 2 do artigo 213º e do artigo 248º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 Jun, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 Ago.
 
-Quadro de Oficiais PILAV ALF, o:
+Quadro de Oficiais [nome], o:
 
-ALFG PILAV 129815 B Elói Carlos Araújo Lopes BA 11.
+ALFG PILAV [número] B [nome] 11.
 
 Conta a antiguidade e os efeitos administrativos desde 01 Out 05.
 

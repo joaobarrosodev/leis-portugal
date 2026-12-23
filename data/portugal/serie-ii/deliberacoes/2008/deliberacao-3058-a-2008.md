@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,7 +141,7 @@ iv) Documento comprovativo da manutenção do contrato administrativo de provime
 
 6 - A opção pelos estabelecimentos, nos termos do número anterior, terá lugar no dia 10 de Dezembro, nos seguintes locais:
 
-a) Em Lisboa - na Administração Central do Sistema de Saúde, I.P., Av. da República, n.º 61, 1064-808 Lisboa;
+a) Em Lisboa - na Administração Central do Sistema de Saúde, I.P., Av. [morada], [morada] Lisboa;
 
 b) Em Coimbra - na Administração Regional de Saúde do Centro, I.P., Av. Fernão de Magalhães, n.º 481 - 2.º andar, 3000-177 Coimbra;
 

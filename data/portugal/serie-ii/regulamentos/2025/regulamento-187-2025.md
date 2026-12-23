@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,11 +104,11 @@ validation:
 
 # Regulamento n.º 187/2025
 
-A Universidade de Lisboa (ULISBOA), através do Instituto Superior de Ciências Sociais e Políticas (ISCSP), e a Universidade Nova de Lisboa (UNL), através da Faculdade de Ciências Sociais e Humanas (FCSH) e da Faculdade de Direito (Nova School of Law, NSL), construíram um novo programa de doutoramento em Estudos de Género. Coordenado pelos três professores que foram responsáveis pela sua criação e desenho - respetivamente, Anália Torres, Manuel Lisboa e Teresa Pizarro Beleza - iniciou a sua primeira edição no ano de 2018/2019. Nos termos do Protocolo celebrado entre as três instituições, o Curso fica sedeado rotativamente, a cada dois anos, no ISCSP, na FCSH e na NSL. O processo de acreditação decorreu nos termos legais exigidos e o Curso tem funcionado de acordo com o modelo acreditado, obedecendo ainda ao acordado no Protocolo assinado entre os Diretores das três Faculdades responsáveis pela sua criação, ouvidos os respetivos Conselhos Científicos (Protocolo, 2018).
+A Universidade de Lisboa (ULISBOA), através do Instituto Superior de Ciências Sociais e Políticas (ISCSP), e a Universidade Nova de Lisboa (UNL), através da Faculdade de Ciências Sociais e Humanas (FCSH) e da Faculdade de Direito (Nova School of Law, NSL), construíram um novo programa de doutoramento em Estudos de Género. Coordenado pelos três professores que foram responsáveis pela sua criação e desenho - respetivamente, [nome], [nome] - iniciou a sua primeira edição no ano de 2018/2019. Nos termos do Protocolo celebrado entre as três instituições, o Curso fica sedeado rotativamente, a cada dois anos, no ISCSP, na FCSH e na NSL. O processo de acreditação decorreu nos termos legais exigidos e o Curso tem funcionado de acordo com o modelo acreditado, obedecendo ainda ao acordado no Protocolo assinado entre os Diretores das três Faculdades responsáveis pela sua criação, ouvidos os respetivos Conselhos Científicos (Protocolo, 2018).
 
 Os órgãos legal e estatutariamente competentes de ambas as instituições aprovam as presentes normas regulamentares do Doutoramento.
 
-23 de janeiro de 2025. - O Presidente do ISCSP, Prof. Cat. Ricardo Ramos Pinto.
+23 de janeiro de 2025. - O Presidente do ISCSP, Prof. Cat. [nome].
 
 Normas regulamentares do doutoramento em Estudos de Género
 

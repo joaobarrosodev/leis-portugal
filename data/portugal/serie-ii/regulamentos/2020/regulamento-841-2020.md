@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -392,7 +394,7 @@ e) «Competências específicas da profissão», as competências definidas pelo
 
 4 - A OET admite os oriundos dos países da Comunidade dos Países de Língua Portuguesa (CPLP) e de Macau titulares de um grau académico superior estrangeiro num domínio da engenharia que estejam inscritos numa organização congénere nacional ou estrangeira, com acordo de reciprocidade com a OET ou que possuam habilitações académica e profissional equiparadas às dos Engenheiros Técnicos.
 
-5 - A OET admite os membros de uma associação congénere nacional ou estrangeira que integre a Fédération Européenne des Associations Nationales d'Ingénieurs (FEANI) ou da Fédération Mondial des Organisations d'Ingenieurs (FMOI), com acordo de reciprocidade com a OET ou que possuam habilitações académica e profissional equiparadas às dos Engenheiros Técnicos;
+5 - A OET admite os membros de uma associação congénere nacional ou estrangeira que integre a [nome] (FEANI) ou da [nome] (FMOI), com acordo de reciprocidade com a OET ou que possuam habilitações académica e profissional equiparadas às dos Engenheiros Técnicos;
 
 6 - A OET admite os nacionais ou estrangeiros titulares de um grau académico superior estrangeiro que tenham tido reconhecimento automático ou de nível do seu grau em Portugal, condicionada ao reconhecimento por parte da OET como sendo um curso habilitante para os fins profissionais de acesso à profissão de Engenheiro Técnico realizada nos termos do artigo 7.º do presente regulamento.
 

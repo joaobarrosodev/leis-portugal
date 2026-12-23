@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ m) Dirigir e coordenar a atividade relativa aos processos de elaboração, monit
 
 n) Dirigir e coordenar os processos relacionados com a área tecnológica do IAVE no âmbito da transição digital da avaliação externa;
 
-o) Representar Portugal no PISA Governing Board, no Working Party do PISA-VET e na General Assembly da IEA;
+o) Representar Portugal no PISA Governing Board, no Working Party do PISA-VET e na General [nome];
 
 p) Representar o IAVE na celebração de protocolos de cooperação, nacionais e internacionais;
 
@@ -156,7 +158,7 @@ s) Assegurar o cumprimento dos procedimentos inerentes aos regimes de proteção
 
 Ficam desde já ratificados todos os atos que, no âmbito das competências ora delegadas, tenham sido por si praticados desde 8 de fevereiro de 2024.
 
-- Na vogal Anabela Serrão, com efeitos a 8 de fevereiro de 2024, são delegadas competências de coordenação e de gestão na área funcional dos estudos internacionais, a quem compete:
+- Na vogal [nome], com efeitos a 8 de fevereiro de 2024, são delegadas competências de coordenação e de gestão na área funcional dos estudos internacionais, a quem compete:
 
 - Área funcional dos estudos internacionais:
 
@@ -184,7 +186,7 @@ e) Coordenar as equipas pedagógicas e as equipas de codificação dos estudos i
 
 - OCDE.
 
-- Compete ainda à vogal Anabela Serrão:
+- Compete ainda à vogal [nome]:
 
 a) Coordenar e gerir projetos no âmbito da avaliação externa nacional e internacional em articulação com entidades do ensino superior;
 
@@ -192,7 +194,7 @@ b) Preparar, coordenar e supervisionar a gestão do PISA for Schools - OCDE em P
 
 Ficam desde já ratificados os atos que, no âmbito das competências ora delegadas, tenham sido por si praticados desde 8 de fevereiro de 2024.
 
-- No vogal Manuel Carvalho Gomes, com efeitos a 8 de fevereiro de 2024, são delegadas competências de coordenação e de gestão nas áreas funcionais dos recursos humanos e da formação de professores e supervisão da classificação das provas de avaliação externa, a quem compete:
+- No vogal [nome], com efeitos a 8 de fevereiro de 2024, são delegadas competências de coordenação e de gestão nas áreas funcionais dos recursos humanos e da formação de professores e supervisão da classificação das provas de avaliação externa, a quem compete:
 
 - Na área funcional dos recursos humanos:
 
@@ -234,7 +236,7 @@ c) Aprovar os relatórios de atividades da formação de professores e da superv
 
 d) Aprovar as candidaturas aos programas europeus no domínio da formação.
 
-- Compete ainda ao vogal Manuel Carvalho Gomes:
+- Compete ainda ao vogal [nome]:
 
 a) Coordenar a organização de conferências, seminários, workshops ou outros eventos promovidos pelo IAVE ou por parceiros, no âmbito da avaliação;
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ O presente regulamento interno tem por objeto a organização e o funcionamento 
 
 ###### Artigo 3.º — Princípios de Funcionamento dos Serviços
 
-O funcionamento dos Serviços que constituem a estrutura orgânica da CIM do Ave, desenvolve-se no quadro jurídico definido pela [Lei n.º 77/2015](https://diariodarepublica.pt/dr/detalhe/lei/77-2015-69889522), de 29 de julho e pelos Estatutos da CIM do Ave, devendo orientar-se pelos seguintes princípios:
+O funcionamento dos Serviços que constituem a estrutura orgânica da CIM do Ave, desenvolve-se no quadro jurídico definido pela [Lei n.º 77/2015](https://diariodarepublica.pt/dr/detalhe/lei/77-2015-69889522), de 29 de julho e pelos Estatutos da [nome], devendo orientar-se pelos seguintes princípios:
 
 a) Prossecução dos objetivos de natureza política, social e económica definidos pelos órgãos da CIM do Ave;
 
@@ -289,7 +291,7 @@ a) Unidade Administrativa e Financeira, doravante também designada (UAF);
 
 b) Unidade de Planeamento Estratégico/Estudos e Projetos, doravante também designada (UPEEP).
 
-c) Unidade de Mobilidade e Transportes, doravante também designada (UMT/AT Ave);
+c) Unidade de Mobilidade e Transportes, doravante também designada (UMT/AT [nome]);
 
 d) Unidade de Inovação e Valorização Económica de Recursos Territoriais, doravante também designada (UIVERT)
 
@@ -379,7 +381,7 @@ j) Proceder ao controlo efetivo da assiduidade, pontualidade e cumprimento do pe
 
 1 - A CIM DO AVE dispõe de mapa de pessoal aprovado anualmente, conjuntamente com a proposta anual de orçamento, que indica o número de postos de trabalho, bem como a caraterização dos mesmos.
 
-2 - Os mapas de pessoal são aprovados, mantidos ou alterados pela Assembleia Intermunicipal da CIM DO AVE e tornados públicos por afixação no órgão ou serviço e inserção em página eletrónica, ondem devem permanecer.
+2 - Os mapas de pessoal são aprovados, mantidos ou alterados pela Assembleia Intermunicipal da [nome] e tornados públicos por afixação no órgão ou serviço e inserção em página eletrónica, ondem devem permanecer.
 
 ###### Artigo 16.º — Afetação de Pessoal e Chefias
 

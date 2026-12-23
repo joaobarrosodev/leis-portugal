@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 87/2006. - Por deliberação do conselho de administração deste Centro Hospitalar de 30 de Dezembro de 2005:
 
-Luísa Filipa Gonçalves Neiva Soares, Ana Cristina Azevedo Alves Brito Ferreira, José Paulo Coelho Orfão, Maria Fátima Cancela Figueiredo Martins, Ana Paula Guedes Rego Felgueiras, Paula Conceição Oliveira Leite Faria Paixão, Sónia Maria Pereira Oliveira, Maria Filomena Rocha Páris Vasconcelos Sousa, Maria Manuela Alves Vila Viana, Ana Paula Aguiar Gomes Araújo, Gracinda Gonçalves Ferreira, Olinda Manuela Martins Ferreira, Júlia Maria Silva Gaivoto, Maria Cristina Gonçalves Teixeira Barreiros, Maria Fátima Rodrigues Faria Sampaio, Olga Maria Torres Silva Rodrigues Rego, Licínio Nuno Mendes Castro, Noémia Dulce Aguiar Gomes Araújo Paço, Conceição Jesus Malheiro Viana, Carla Maria Fátima Lucas Silva Rocha, Filomena de Jesus Gomes Ferreira Fernandes, Paula Cristina Martins Lima, Maria Lurdes Morais Carvalho Costa, Maria Teresa Fernandes Melo, Florbela Ribeiro Rocha, Maria Teresa Vieira Passos, Maria Conceição Barbosa Tenedório, Carla Alexandra Nobre Castro Moura, Maria Estrela Pereira Cunha Amorim, Carla Susana Pereira Soto Maior, Maria Conceição Gonçalves Pereira, Carlos Jorge Vieira Marques Oliveira, Maria João Rio Ferreira Lima, Maria Celeste Gandrachão Alves, Lúcia de Fátima Pinto Felgueiras, Maria Lurdes Pereira Cerqueira, Maria Isabel Nogueira Costa Viana, Natércia Conceição Silva Araújo, Maria José Martins Pereira Brandão Dantas, Sandra Maria Lomba Verde Oliveira, Maria Conceição Amorim Barbosa, Maria Carla Costa Gonçalves, Maria Agonia Silva Cadilha Madalena, Elisabete Regina Rocha Outão Lima Moreira, Maria Isabel Barros Cunha Ribeiro, Francisco José Correia Torres Sampaio, Marco Paulo Mendes da Palma, Otília Maria Cancelinha Massa, Beatriz Moreira da Cruz, Maria Fernanda Gomes Oliveira da Silva, Rosina Margarida da Fonseca Vieira, Maria José Almeida Correia, Carla Filomena Monteiro Matias Lopes Lages, Maria Teresa Lourenço Paço Viana e Paulo Alexandre Cunha Caldas dos Santos - nomeados na categoria de assistente administrativo especialista, da carreira de assistente administrativo, precedendo concurso, ficando exonerados da anterior categoria na data de aceitação da presente nomeação.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados na categoria de assistente administrativo especialista, da carreira de assistente administrativo, precedendo concurso, ficando exonerados da anterior categoria na data de aceitação da presente nomeação.
 
 4 de Janeiro de 2006. - O Director da Gestão de Recursos Humanos, Amadeu Martins M. Antas.

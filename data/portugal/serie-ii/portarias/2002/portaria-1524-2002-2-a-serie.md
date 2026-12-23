@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,19 +87,19 @@ validation:
 
 Portaria n.º 1524/2002 (2.ª série). - Por portaria de 1 de Outubro de 2002 do GEN CEME, ingressaram nos QP da arma de engenharia e foram promovidos aos postos de alferes e tenente, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-TEN AL (15803595) João Manuel Pinto Correia - AM - 15,49.
+TEN AL ([número]) [nome] - AM - 15,49.
 
-TEN AL (31268291) Gabriel de Jesus Gomes - AM - 15,03.
+TEN AL ([número]) [nome] - AM - 15,03.
 
-TEN AL (17867695) Ana Maria Carvalho Ferreira da Silva - AM - 14,97.
+TEN AL ([número]) [nome] - AM - 14,97.
 
-TEN AL (01744894) Aníbal Fernandes do Nascimento - AM - 14,71.
+TEN AL ([número]) [nome] - AM - 14,71.
 
-TEN AL (27436993) Alexandre Fernando Mendes Rodrigues - AM - 14,61.
+TEN AL ([número]) [nome] - AM - 14,61.
 
-TEN AL (02996994) Sérgio Miguel Pires Trindade - AM - 14,24.
+TEN AL ([número]) [nome] - AM - 14,24.
 
-TEN AL (11632695) Fernando Jorge Dias Malta - AM - 14,19.
+TEN AL ([número]) [nome] - AM - 14,19.
 
 Contam a antiguidade no posto de alferes desde 1 de Outubro de 2000.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,39 +90,39 @@ Para os devidos efeitos rectifica-se a composição do júri do concurso documen
 
 Onde se lê:
 
-«Presidente - Prof.ª Doutora Maria de Lurdes Correia Fernandes, vice-reitora da Universidade do Porto.
+«Presidente - Prof.ª [nome], vice-reitora da Universidade do Porto.
 
 Vogais:
 
-Professor Doutor Carlos Alberto Henggeler de Carvalho Antunes, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Professor Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Professor Doutor Luís António Tadeu dos Santos Almeida, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Professor Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Professora Doutora Zulema Paula do Perpétuo Socorro Lopes Pereira, professora catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Professora [nome], professora catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Professor Doutor Joaquim José Borges Gouveia, professor catedrático da Universidade de Aveiro.
+Professor Doutor [nome], professor catedrático da Universidade de Aveiro.
 
-Professor Doutor Rui Manuel Campos Guimarães, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Professor Doutor [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
-Professor Doutor José Manuel Araújo Baptista Mendonça, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Professor Doutor [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
-Professor Doutor José António Sarsfield Pereira Cabral, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.»
+Professor Doutor [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.»
 
 deve ler-se:
 
-«Presidente - Prof.ª Doutora Maria de Lurdes Correia Fernandes, vice-reitora da Universidade do Porto.
+«Presidente - Prof.ª [nome], vice-reitora da Universidade do Porto.
 
 Vogais:
 
-Prof. Doutor Carlos Alberto Henggeler de Carvalho Antunes, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Prof. [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Prof.ª Doutora Zulema Paula do Perpétuo Socorro Lopes Pereira, professora catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Prof.ª [nome], professora catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Prof. Doutor Joaquim José Borges Gouveia, professor catedrático da Universidade de Aveiro.
+Prof. [nome], professor catedrático da Universidade de Aveiro.
 
-Prof. Doutor José Manuel Araújo Baptista Mendonça, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Prof. [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
-Prof. Doutor José António Sarsfield Pereira Cabral, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.»
+Prof. [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.»
 
 14 de Junho de 2011. - O Reitor, José C. D. Marques dos Santos.
 

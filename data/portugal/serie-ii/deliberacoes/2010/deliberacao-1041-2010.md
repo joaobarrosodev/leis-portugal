@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,11 +113,11 @@ Deliberação da comissão directiva
 
 Ao abrigo do disposto na alínea aa) do artigo 45.º do [Decreto-Lei n.º 312/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-2007-640354), de 17 de Setembro, na redacção dada pelo [Decreto-Lei n.º 74/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2008-249865), de 22 de Abril, e pelo [Decreto-Lei n.º 99/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2009-607729), de 28 de Abril, e do artigo 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e no uso das competências delegadas pelo [Despacho n.º 255/2010](https://diariodarepublica.pt/dr/detalhe/despacho/255-2010-1998290), de 14 de Dezembro de 2009, do Ministro das Obras Públicas, Transportes e Comunicações, publicado no Diário da República, 2.ª série, n.º 3, de 6 de Janeiro de 2010, a Comissão Directiva do POVT delibera o seguinte:
 
-1 - Subdelegar todas as competências relativas à gestão do Programa Operacional da Cultura, delegadas na Comissão Directiva do POVT, através do [Despacho n.º 255/2010](https://diariodarepublica.pt/dr/detalhe/despacho/255-2010-1998290), do Senhor Ministro das Obras Públicas, Transportes e Comunicações, na Presidente da Comissão Directiva, Helena Pinheiro de Azevedo e, na sua ausência ou impedimento, na Vogal Executiva da Comissão Directiva, Ana Maria dos Santos Barata da Silva.
+1 - Subdelegar todas as competências relativas à gestão do Programa Operacional da Cultura, delegadas na Comissão Directiva do POVT, através do [Despacho n.º 255/2010](https://diariodarepublica.pt/dr/detalhe/despacho/255-2010-1998290), do Senhor Ministro das Obras Públicas, Transportes e Comunicações, na Presidente da Comissão Directiva, [nome] e, na sua ausência ou impedimento, na Vogal Executiva da Comissão Directiva, [nome].
 
-2 - Subdelegar na Presidente da Comissão Directiva, Helena Pinheiro de Azevedo, a autorização de abertura de procedimentos e realização de despesas no âmbito da Assistência Técnica do referido Programa, previstas nas alíneas d), e) e f) do n.º 1 do referido Despacho, até ao montante de 25.000(euro) (sem IVA).
+2 - Subdelegar na Presidente da Comissão Directiva, [nome], a autorização de abertura de procedimentos e realização de despesas no âmbito da Assistência Técnica do referido Programa, previstas nas alíneas d), e) e f) do n.º 1 do referido Despacho, até ao montante de 25.000(euro) (sem IVA).
 
-3 - Subdelegar na Chefe de Projecto, Ana Maria Lavadinho Telo Gama Feijó, competências para a prática dos seguintes actos:
+3 - Subdelegar na Chefe de Projecto, [nome], competências para a prática dos seguintes actos:
 
 a) Verificar a despesa elegível apresentada pelos executores e apresentar proposta para validação da mesma pela Presidente da Comissão Directiva;
 
@@ -123,7 +125,7 @@ b) Assegurar o registo dos pagamentos aos beneficiários no Homebanking, depois 
 
 c) Assegurar a gestão da correspondência corrente, nomeadamente a assinatura da correspondência a expedir e despachar a correspondência recebida.
 
-5 - Nos termos da presente deliberação ficam ratificados todos os actos que, no âmbito das competências agora subdelegadas, tenham sido praticados pela Presidente da Comissão Directiva, Helena Pinheiro de Azevedo, e pela Chefe de Projecto, Ana Maria Lavadinho Telo Gama Feijó, desde a data de 26 de Outubro de 2009.
+5 - Nos termos da presente deliberação ficam ratificados todos os actos que, no âmbito das competências agora subdelegadas, tenham sido praticados pela Presidente da Comissão Directiva, [nome], e pela Chefe de Projecto, [nome], desde a data de 26 de Outubro de 2009.
 
 3 de Fevereiro de 2010. - A Presidente da Comissão Directiva do Programa Operacional Valorização do Território, Helena Pinheiro de Azevedo.
 

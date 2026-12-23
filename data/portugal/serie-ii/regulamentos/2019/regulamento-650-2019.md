@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -422,7 +424,7 @@ Para além das expressamente previstas na legislação que regula a instalação
 
 ###### Artigo 24.º — (Patrocínios)
 
-À Nazaré Qualifica, E. M., Unipessoal, Lda. compete a angariação de patrocínios para o evento assumindo custos, até ao limite do valor angariado.
+À [nome], E. M., Unipessoal, Lda. compete a angariação de patrocínios para o evento assumindo custos, até ao limite do valor angariado.
 
 ###### Artigo 25.º — (Disposição transitória)
 

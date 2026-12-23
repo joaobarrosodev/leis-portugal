@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Considerando que entre a data da publicação daquele despacho e a presente data
 
 Considerando que a referida empreitada se encontra atualmente em execução, tendo sido adjudicada pelo preço contratual de 1.255.705,54 Euros, ao qual acresce IVA à taxa de 6 %, e que o respetivo prazo de execução de 300 dias, a contar da data da sua consignação, que ocorreu em 3 de janeiro de 2022, foi prorrogado até 8 de março de 2023;
 
-Considerando que a referida empreitada foi inserida no projeto Residência Estudantil da Carvalhosa, no âmbito do Programa Nacional de Alojamento para o Ensino Superior, apoiado pelo Plano de Recuperação e Resiliência e pelos Fundos Europeus NextGeneration EU, designadamente ao abrigo do Contrato-Programa de Financiamento celebrado com a Agência Nacional Erasmus+ Educação e Formação, para a realização do referido projeto;
+Considerando que a referida empreitada foi inserida no projeto Residência Estudantil [nome], no âmbito do Programa Nacional de Alojamento para o Ensino Superior, apoiado pelo Plano de Recuperação e Resiliência e pelos Fundos Europeus NextGeneration EU, designadamente ao abrigo do Contrato-Programa de Financiamento celebrado com a Agência Nacional Erasmus+ Educação e Formação, para a realização do referido projeto;
 
 Considerando que é necessário adequar a extensão de encargos ao prazo atual de execução da empreitada e à origem atual das verbas por onde serão satisfeitos os referidos encargos;
 

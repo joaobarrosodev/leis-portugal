@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -76,8 +78,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1238562:por
-  label: "Exonerado José Alexandre Lebre Teotónio do cargo de vogal pela RES.148/2000(2ªSÉRIE).2000.10.19.PCM DR.IIS [262]\
-    \ de 13/Nov/2000\0\0"
+  label: "Exonerado [nome] do cargo de vogal pela RES.148/2000(2ªSÉRIE).2000.10.19.PCM DR.IIS [262] de 13/Nov/2000\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/148-2000-1238562
   date: '2000-10-19'
 article_structure:

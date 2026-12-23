@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2484957:por
 title: Declaração de Rectificação n.º 2067/2010
 short_title: null
-summary: Rectifica o aviso n.º 12 779/2010, referente ao júri das provas de doutoramento em História requeridas por Luísa
-  Fernanda Guerreiro Martins
+summary: Rectifica o aviso n.º 12 779/2010, referente ao júri das provas de doutoramento em História requeridas por [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,29 +88,29 @@ validation:
 
 # Declaração de rectificação n.º 2067/2010
 
-Por ter sido divulgado com algumas incorrecções o aviso n.º 12 779/2010, publicado no Diário da República, 2.ª série, n.º 122, de 25 de Junho de 2010, referente ao júri das provas de doutoramento em História requeridas por Luísa Fernanda Guerreiro Martins, volta a publicar-se na íntegra o referido Júri:
+Por ter sido divulgado com algumas incorrecções o aviso n.º 12 779/2010, publicado no Diário da República, 2.ª série, n.º 122, de 25 de Junho de 2010, referente ao júri das provas de doutoramento em História requeridas por [nome], volta a publicar-se na íntegra o referido Júri:
 
 «Por despacho de 8 de Junho de 2010 do director da Escola de Ciências Sociais da Universidade de Évora:
 
-Constituído, nos termos do ponto 8.2 do artigo 8.º do Regulamento de Atribuição do Grau de Doutor pela Universidade de Évora e do artigo 29.º, n.º 2, do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março, pela forma seguinte o júri das provas de doutoramento em História requeridas por Luísa Fernanda Guerreiro Martins:
+Constituído, nos termos do ponto 8.2 do artigo 8.º do Regulamento de Atribuição do Grau de Doutor pela Universidade de Évora e do artigo 29.º, n.º 2, do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março, pela forma seguinte o júri das provas de doutoramento em História requeridas por [nome]:
 
 Presidente - director da Escola de Ciências Sociais da Universidade de Évora.
 
 Vogais:
 
-Doutor Hélder Adegar Teixeira Dias Fonseca, professor catedrático da Escola de Ciências Sociais da Universidade de Évora.
+Doutor [nome], professor catedrático da Escola de Ciências Sociais da Universidade de Évora.
 
-Doutora Ana Cristina Ribeiro Marques Roque, investigadora auxiliar do Instituto de Investigação Científica Tropical.
+Doutora [nome], investigadora auxiliar do Instituto de Investigação Científica Tropical.
 
-Doutora Amélia Mata de Matos Neves de Souto, professora auxiliar do Centro de Estudos Africanos da Universidade Eduardo Mondlane (Moçambique).
+Doutora [nome], professora auxiliar do Centro de Estudos Africanos da Universidade Eduardo Mondlane (Moçambique).
 
-Doutor Eduardo da Conceição Medeiros, professor auxiliar aposentado da Escola de Ciências Sociais da Universidade de Évora.
+Doutor [nome], professor auxiliar aposentado da Escola de Ciências Sociais da Universidade de Évora.
 
-Doutor Fernando Manuel dos Santos Martins, professor auxiliar da Escola de Ciências Sociais da Universidade de Évora.
+Doutor [nome], professor auxiliar da Escola de Ciências Sociais da Universidade de Évora.
 
-Doutor José Maciel Honrado Morais Santos, professor auxiliar da Faculdade de Letras da Universidade do Porto.
+Doutor [nome], professor auxiliar da Faculdade de Letras da Universidade do Porto.
 
-Doutor Manuel Leão Marques Lobato, professor auxiliar do Instituto de Investigação Científica Tropical.»
+Doutor [nome], professor auxiliar do Instituto de Investigação Científica Tropical.»
 
 18 de Agosto de 2010. - A Directora, Margarida Cabral.
 

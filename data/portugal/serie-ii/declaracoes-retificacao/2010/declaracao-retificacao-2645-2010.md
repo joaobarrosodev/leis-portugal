@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Declaração de rectificação n.º 2645/2010
 
-Aos 23 de Setembro de 2010 foi publicada, no Diário da República, 2.ª série, n.º 186, de 23 de Setembro de 2010, a declaração n.º 189/2010 referente a declaração de utilidade pública com carácter urgente e consequente autorização de tomada de posse administrativa, de uma parcela de terreno destinada a construção da Escola EBI/JI do Estádio do Mar - (processo n.º 07/08/SJ), bem identificada na planta cadastral anexa ao referido aviso, dela constando por lapso que os artigos da matriz e freguesia são Rústicos, quando os artigos correctos são Urbanos e não mencionando como interessada a arrendatária habitacional, D. Cristina Maria de Oliveira Matos e marido, e o proprietário Dr. Joaquim Albino Godinho da Silva, nos termos abaixo referenciados no mapa a seguir referenciado:
+Aos 23 de Setembro de 2010 foi publicada, no Diário da República, 2.ª série, n.º 186, de 23 de Setembro de 2010, a declaração n.º 189/2010 referente a declaração de utilidade pública com carácter urgente e consequente autorização de tomada de posse administrativa, de uma parcela de terreno destinada a construção da Escola EBI/JI do Estádio do Mar - (processo n.º 07/08/SJ), bem identificada na planta cadastral anexa ao referido aviso, dela constando por lapso que os artigos da matriz e freguesia são Rústicos, quando os artigos correctos são Urbanos e não mencionando como interessada a arrendatária habitacional, [nome] e marido, e o proprietário Dr. [nome], nos termos abaixo referenciados no mapa a seguir referenciado:
 
-Obra «Construção da Escola, EBI/JI Estádio do Mar, Cruz de Pau»
+Obra «Construção da Escola, EBI/JI Estádio do Mar, [nome]»
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/12/249000000/6267062670.pdf)
 

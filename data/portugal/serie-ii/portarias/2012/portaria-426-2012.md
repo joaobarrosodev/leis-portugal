@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O campo da Batalha de Aljubarrota e área envolvente, também designado Campo Mi
 
 O imóvel classificado compreende duas posições, estando a primeira situada no lugar da Quinta do Fidalgo, freguesia e concelho da Batalha, e a segunda no lugar de São Jorge, freguesia da Calvaria de Cima e concelho de Porto de Mós, ambos no distrito de Leiria.
 
-Deste singular conjunto patrimonial destaca-se a capela trecentista dedicada à Virgem Maria e a São Jorge, bem como os vestígios arqueológicos medievais, testemunho material único, em toda a Europa, dos dispositivos defensivos utilizados na época. São igualmente de relevar os vestígios de ocupação do local desde o Paleolítico Superior, os valores inerentes da paisagem enquanto contexto e património militar e ainda a dimensão imaterial e memorial associada às implicações simbólicas e políticas da Batalha de Aljubarrota.
+Deste singular conjunto patrimonial destaca-se a capela trecentista dedicada à [nome] e a São Jorge, bem como os vestígios arqueológicos medievais, testemunho material único, em toda a Europa, dos dispositivos defensivos utilizados na época. São igualmente de relevar os vestígios de ocupação do local desde o Paleolítico Superior, os valores inerentes da paisagem enquanto contexto e património militar e ainda a dimensão imaterial e memorial associada às implicações simbólicas e políticas da Batalha de Aljubarrota.
 
 As zonas especiais de proteção que agora são fixadas visam proteger e valorizar o campo de batalha classificado como monumento nacional, em ambas as posições, assegurando o seu enquadramento paisagístico e a proteção dos elementos patrimoniais que o compõem, nomeadamente os naturais e os arqueológicos, pela importância que tiveram na definição do complexo sistema defensivo posto em prática por D. Nuno Álvares Pereira e na forma como determinaram, de forma eficaz, o sucesso do prélio.
 

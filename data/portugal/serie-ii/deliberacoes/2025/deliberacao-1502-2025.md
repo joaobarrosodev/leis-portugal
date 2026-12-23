@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:960336738:por
 title: Deliberação n.º 1502/2025
 short_title: null
-summary: Nomeia, para o exercício de funções em regime de substituição, a licenciada Maria Salomé de Sousa Quinteiro Ribeiro
-  como coordenadora da Academia AIMA, cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços
-  de Recursos Humanos (DSRH), do Departamento Financeiro e de Recursos Humanos (DFRH), da AIMA, IP.
+summary: Nomeia, para o exercício de funções em regime de substituição, a licenciada [nome] como coordenadora da Academia
+  AIMA, cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços de Recursos Humanos (DSRH),
+  do Departamento Financeiro e de Recursos Humanos (DFRH), da AIMA, IP.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Nos termos do disposto na Orgânica da Agência para a Integração, Migrações
 
 Assim, o conselho diretivo da AIMA, IP, na sua sessão de 4 de novembro de 2025, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo, ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, deliberou:
 
-1 - Proceder à nomeação da licenciada, Maria Salomé de Sousa Quinteiro Ribeiro, em regime de substituição, como Coordenadora da Academia AIMA, cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços de Recursos Humanos (DSRH), do Departamento Financeiro e de Recursos Humanos (DFRH), da AIMA, IP.
+1 - Proceder à nomeação da licenciada, [nome], em regime de substituição, como Coordenadora da Academia AIMA, cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços de Recursos Humanos (DSRH), do Departamento Financeiro e de Recursos Humanos (DFRH), da AIMA, IP.
 
 2 - A nomeada possui os requisitos legais exigidos, bem como capacidades adequadas e experiência profissional, evidenciados na síntese curricular em anexo à presente deliberação, da qual faz parte integrante.
 
@@ -110,24 +112,6 @@ Assim, o conselho diretivo da AIMA, IP, na sua sessão de 4 de novembro de 2025,
 
 Nota curricular
 
-Dados Pessoais:
-
-Nome: Maria Salomé de Sousa Quinteiro Ribeiro.
-
-Data de nascimento: [data].
-
-Formação académica:
-
-Pós-graduação em Gestão de Dinheiros Públicos, pelo Instituto Sócrates da Universidade Autónoma de Lisboa; Licenciatura em Gestão, pela Universidade Autónoma de Lisboa.
-
-Formação Complementar relevante:
-
-Curso de Formação em Gestão Pública (FORGEP) pelo INA - Instituto Nacional de Administração, I. P. (2017).
-
-Experiência profissional:
-
-De 2015 à presente data, Chefe de Divisão na Autoridade de Segurança Alimentar, com responsabilidade pela coordenação de atividades formativas, elaboração e monitorização de instrumentos de gestão.
-
-Entre 2001 e 2015, desempenhou funções de técnica superior na Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território e na Agência Portuguesa do Ambiente, I. P.
+[…]
 
 319824649

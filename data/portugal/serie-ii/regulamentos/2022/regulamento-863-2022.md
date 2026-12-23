@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -247,9 +249,9 @@ a) Presencialmente na sede da Junta de Freguesia, durante o horário de funciona
 
 b) Nas Sessões de Esclarecimento do Orçamento Participativo;
 
-c) Via correio eletrónico para o seguinte endereço: jfreg.fronteira@gmail.com;
+c) Via correio eletrónico para o seguinte endereço: [número];
 
-d) Através de correio postal, à Junta de Freguesia para a seguinte morada: Rua Frei Manuel Cardoso, 39 7460-141 Fronteira
+d) Através de correio postal, à Junta de Freguesia para a seguinte morada: [morada]
 
 5 - Não são consideradas válidas as propostas entregues por outras vias nem as que excedam o prazo previsto para esse efeito.
 
@@ -315,7 +317,7 @@ i) Contrariem ou sejam incompatíveis com planos e projetos da Junta de Freguesi
 
 3 - Da lista provisória de propostas admitidas e excluídas cabe reclamação, no prazo de 10 dias úteis a contar da data da sua divulgação.
 
-4 - A reclamação dos resultados deve ser efetuada em formulário próprio, entregue pessoalmente na sede ou delegação da Junta de Freguesia de Fronteira ou por correio eletrónico para o seguinte endereço: jfreg.fronteira@gmail.com
+4 - A reclamação dos resultados deve ser efetuada em formulário próprio, entregue pessoalmente na sede ou delegação da Junta de Freguesia de Fronteira ou por correio eletrónico para o seguinte endereço: [número]
 
 5 - Cabe à Comissão de Acompanhamento analisar as reclamações e emitir um parecer sobre as mesmas, num período máximo de 10 dias úteis, após o término do período de reclamação, assim como notificar os reclamantes da decisão final.
 

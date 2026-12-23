@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -431,7 +433,7 @@ Pela Associação Sindical:
 
 Sindicato Nacional dos Técnicos Superiores de Saúde das Áreas de Diagnóstico e Terapêutica:
 
-Luís Alberto Pinho Dupont e Júlio Manuel Coimbra Carvalho, na qualidade de mandatários.
+[nome], na qualidade de mandatários.
 
 Depositado em 10 de julho de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 27/2015, a fl. 37 do livro n.º 1.
 

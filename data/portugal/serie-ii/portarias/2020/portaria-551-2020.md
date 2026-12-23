@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ O Fundo Ambiental (FA), criado pelo [Decreto-Lei n.º 42-A/2016](https://diariod
 
 Considerando que o Programa de Estabilização Económica e Social, aprovado pela [Resolução do Conselho de Ministros n.º 41/2020](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/41-2020-135391594), de 4 de junho, publicado no Diário da República, 1.ª série, n.º 110-A, de 6 de junho de 2020, prevê, no anexo i da referida Resolução, da qual faz parte integrante, no seu ponto 2.5.4.2, a execução de diversas intervenções dirigidas à operação da Soflusa, S. A., por via do financiamento do Fundo Ambiental, para o biénio 2020-2021;
 
-Considerando que a Soflusa, S. A., é a entidade responsável pelas diversas obras em infraestruturas e intervenções em navios que dizem respeito a beneficiações nos terminais do Barreiro e do Terreiro do Paço, reforço do sistema de bilhética e controlo de acessos, recuperação de infraestruturas marítimas e grandes beneficiações na frota de navios:
+Considerando que a Soflusa, S. A., é a entidade responsável pelas diversas obras em infraestruturas e intervenções em navios que dizem respeito a beneficiações nos terminais do [nome], reforço do sistema de bilhética e controlo de acessos, recuperação de infraestruturas marítimas e grandes beneficiações na frota de navios:
 
 Assim:
 
@@ -116,7 +118,7 @@ Nos termos do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](ht
 
 ###### Artigo 1.º
 
-Ficam o Fundo Ambiental e a Soflusa, S. A., autorizados a efetuar a repartição de encargos relativos às diversas obras em infraestruturas e intervenções em navios que dizem respeito a beneficiações nos terminais do Barreiro e do Terreiro do Paço, reforço do sistema de bilhética e controlo de acessos, recuperação de infraestruturas marítimas e grandes beneficiações na frota de navios.
+Ficam o Fundo Ambiental e a Soflusa, S. A., autorizados a efetuar a repartição de encargos relativos às diversas obras em infraestruturas e intervenções em navios que dizem respeito a beneficiações nos terminais do [nome], reforço do sistema de bilhética e controlo de acessos, recuperação de infraestruturas marítimas e grandes beneficiações na frota de navios.
 
 ###### Artigo 2.º
 

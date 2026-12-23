@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,24 +95,24 @@ Onde se lê:
 | Nome | Posição remuneratória |
 | --- | --- |
 |  |  |
-| Ana Maria Francisco Guerreiro... | 7.ª |
-| Eunice Andreia Carrada Barros... | 7.ª |
-| Maria da Graça das Neves Rodrigues Martins... | 8.ª |
-| Miriam Deodata António Marques Martins Marques... | 7.ª |
-| Mónica de Jesus Galhofa Pinto... | 7.ª |
-| Monica Sofia Luz Vidal do Carmo... | 7.ª |
+| [nome] | 7.ª |
+| [nome] | 7.ª |
+| [nome] | 8.ª |
+| [nome] | 7.ª |
+| [nome] | 7.ª |
+| [nome] | 7.ª |
 
 deve ler-se:
 
 | Nome | Posição remuneratória |
 | --- | --- |
 |  |  |
-| Ana Maria Francisco Guerreiro... | 1.ª |
-| Eunice Andreia Carrada Barros... | 1.ª |
-| Maria da Graça das Neves Rodrigues Martins... | 2.ª |
-| Miriam Deodata António Marques Martins Marques... | 1.ª |
-| Mónica de Jesus Galhofa Pinto... | 1.ª |
-| Monica Sofia Luz Vidal do Carmo... | 1.ª |
+| [nome] | 1.ª |
+| [nome] | 1.ª |
+| [nome] | 2.ª |
+| [nome] | 1.ª |
+| [nome] | 1.ª |
+| [nome] | 1.ª |
 
 29 de setembro de 2023. - A Vice-Presidente do Conselho Diretivo, Catarina Marcelino.
 

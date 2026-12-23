@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:221846125:por
 title: Louvor (extrato) n.º 389/2023
 short_title: null
-summary: Louva o Dr. Paulo Dias da Silva pelo desempenho das suas funções na Administração Regional de Saúde de Lisboa e Vale
-  do Tejo, I. P.
+summary: Louva o Dr. [nome] pelo desempenho das suas funções na Administração Regional de Saúde de Lisboa e Vale do Tejo,
+  I. P.
 jurisdiction: portugal
 territory: null
 document_type: louvor-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Louvor (extrato) n.º 389/2023
 
-No termo do meu mandato, é-me grato louvar o Senhor Dr. Paulo Dias da Silva, pelas elevadas qualidades intelectuais, humanas e morais sempre demonstradas e que fazem dele um exemplo de dedicação ao serviço público e de profissional na sua área de atividade.
+No termo do meu mandato, é-me grato louvar o Senhor Dr. [nome], pelas elevadas qualidades intelectuais, humanas e morais sempre demonstradas e que fazem dele um exemplo de dedicação ao serviço público e de profissional na sua área de atividade.
 
 Manifesto também especial reconhecimento e público louvor, pela capacidade de liderança, dedicação e trabalho pioneiro desenvolvido na área da proteção de dados, enquanto Encarregado de Proteção de Dados da ARSLVT, I. P. e na Prevenção da Violência Contra os Profissionais de Saúde, de que foi o primeiro Ponto Focal Regional de Lisboa e Vale do Tejo.
 

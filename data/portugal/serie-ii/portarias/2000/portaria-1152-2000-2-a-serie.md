@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 1152/2000 (2.ª série)
 
-Portaria n.º 1152/2000 (2.ª série). - Considerando que o licenciado Manuel Joaquim Ferreira Maduro Roxo, inspector da carreira de inspecção superior do quadro de pessoal do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, cessou, em 2 de Setembro de 1999, o exercício de funções dirigentes no cargo de subinspector-geral do Trabalho;
+Portaria n.º 1152/2000 (2.ª série). - Considerando que o licenciado [nome], inspector da carreira de inspecção superior do quadro de pessoal do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, cessou, em 2 de Setembro de 1999, o exercício de funções dirigentes no cargo de subinspector-geral do Trabalho;
 
 Considerando que o mesmo teria direito à criação do lugar de inspector principal, com efeitos reportados a 8 de Junho de 1993, por aplicação da alínea a) do n.º 2 a redacção primitiva do artigo do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Junho, com fundamento na cessação, naquela data, da comissão de serviço em que se encontrava nomeado à data da publicação do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 7 de Fevereiro, nos termos do seu artigo 3.º, mantido em vigor por força da alínea b) do artigo 40.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 

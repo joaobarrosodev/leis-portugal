@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1141133:por
 title: Portaria n.º 299/2008
 short_title: null
-summary: Promoção ao posto de TEN do TENG TABST 132085-J, Andreia Issá de Castro Rocha
+summary: Promoção ao posto de TEN do TENG TABST [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,8 +94,8 @@ Quadro de oficiais TABST
 
 Tenente o:
 
-TENG TABST 132085-J, Andreia Issá de Castro Rocha - CLAFA.
+TENG TABST [número], [nome] - CLAFA.
 
 Conta a antiguidade e os efeitos administrativos desde 01OUT07. Mantém o escalão remuneratório em que se encontra.
 
-6 de Dezembro de 2007. - O Comandante do Pessoal, Victor Manuel Lourenço Morato, TGEN/PILAV.
+6 de Dezembro de 2007. - O Comandante do Pessoal, [nome], TGEN/PILAV.

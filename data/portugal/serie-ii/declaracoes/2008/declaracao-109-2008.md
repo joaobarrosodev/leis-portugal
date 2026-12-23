@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3651189:por
 title: Declaração n.º 109/2008
 short_title: null
-summary: Punição aplicada ao militar da GNR primeiro-sargento n.º 1950575, João Alexandre Martins de Carvalho Ideias
+summary: Punição aplicada ao militar da GNR primeiro-sargento n.º [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Rectificação à Declaração de 18 de Fevereiro de 2008
 
 Por despacho de SS. Ex.ª o Ministro de Estado e da Administração Interna de 30 de Janeiro de 2008.
 
-Foi punido com a pena de 140 (cento e quarenta) dias de suspensão, por violação dos artigos 11.º e 12.º, n.os 1 e 2, al. b), do RDGNR, de determinações superiores relacionadas com a utilização de armas de fogo, de disposições da Lei Orgânica da GNR (cf. o artigo 30.º, n.º 1), do Estatuto do Militar da GNR (cf. 13, n.º 1 e 3) e do Código Deontológico do Serviço Policial (cf. artigos 1.º, 2.º, n.os 1 a 3, 3.º, n.º 1, 7.º, n.º 1, 8.º, n.os 1 e 3), o 1.º Sargento n.º 1950575 - João Alexandre Martins de Carvalho Ideias, do Grupo Territorial de Setúbal da Brigada n.º 2 da Guarda Nacional Republicana.
+Foi punido com a pena de 140 (cento e quarenta) dias de suspensão, por violação dos artigos 11.º e 12.º, n.os 1 e 2, al. b), do RDGNR, de determinações superiores relacionadas com a utilização de armas de fogo, de disposições da Lei Orgânica da GNR (cf. o artigo 30.º, n.º 1), do Estatuto do Militar da GNR (cf. 13, n.º 1 e 3) e do Código Deontológico do Serviço Policial (cf. artigos 1.º, 2.º, n.os 1 a 3, 3.º, n.º 1, 7.º, n.º 1, 8.º, n.os 1 e 3), o 1.º Sargento n.º [número] - [nome], do Grupo Territorial de Setúbal da Brigada n.º 2 da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
 

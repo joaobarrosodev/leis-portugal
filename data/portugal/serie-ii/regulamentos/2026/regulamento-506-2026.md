@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Regulamento de suspensão do artigo 12.º do Regulamento do Projeto Hortas Verdes
 
-Carlos Jorge Pedro Simões Palheira Vereador com funções atribuídas em matéria de Espaços Verdes, no uso da competência prevista na alínea t) do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, que lhe foi delegada através do Despacho n.º 136/2025, de 11-11-2025, publicitado pelo Edital n.º 1916/2025, no Diário da República, 2.ª série, n.º 236, de 09-12-2025, torna público que a Assembleia Municipal de Leiria, em sua sessão ordinária de 27 de abril de 2026, no exercício da competência prevista na alínea g) do n.º 1 do artigo 25.º do Anexo I à citada Lei, aprovou, sob proposta da Câmara Municipal de Leiria, aprovada em sua reunião ordinária 20 de abril de 2026, o Regulamento de suspensão do artigo 12.º do Regulamento do Projeto Hortas Verdes, com o teor que se segue.
+[nome] com funções atribuídas em matéria de Espaços Verdes, no uso da competência prevista na alínea t) do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, que lhe foi delegada através do Despacho n.º 136/2025, de 11-11-2025, publicitado pelo Edital n.º 1916/2025, no Diário da República, 2.ª série, n.º 236, de 09-12-2025, torna público que a Assembleia Municipal de Leiria, em sua sessão ordinária de 27 de abril de 2026, no exercício da competência prevista na alínea g) do n.º 1 do artigo 25.º do Anexo I à citada Lei, aprovou, sob proposta da Câmara Municipal de Leiria, aprovada em sua reunião ordinária 20 de abril de 2026, o Regulamento de suspensão do artigo 12.º do Regulamento do Projeto Hortas Verdes, com o teor que se segue.
 
 Mais torna público que esta suspensão ao regulamento entra em vigor no dia seguinte ao da sua publicação no Diário da República, reportando os seus efeitos a 1 de fevereiro de 2026, podendo também ser consultada na Internet, no sítio institucional do Município de Leiria, em www.cm-leiria.pt.
 

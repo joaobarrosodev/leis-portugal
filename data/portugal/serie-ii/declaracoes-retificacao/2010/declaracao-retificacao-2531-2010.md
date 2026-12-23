@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2986292:por
 title: Declaração de Rectificação n.º 2531/2010
 short_title: null
-summary: Rectifica a data de início do contrato por tempo indeterminado de Luís Filipe Caleira dos Santos Cardoso
+summary: Rectifica a data de início do contrato por tempo indeterminado de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 2531/2010
 
-Por não ter sido publicada correctamente a data de início do contrato, no Diário da República, 2.ª série, n.º 226, de 22 de Novembro de 2010, a p. 57 193, relativa ao despacho (extracto) n.º 17498/2010, rectifica-se que onde se lê «Luís Filipe Caleira dos Santos Cardoso - 06-10-2010» deve ler-se «Bruno Miguel Simões Carvalho Cardeira - 22-10-2010».
+Por não ter sido publicada correctamente a data de início do contrato, no Diário da República, 2.ª série, n.º 226, de 22 de Novembro de 2010, a p. 57 193, relativa ao despacho (extracto) n.º 17498/2010, rectifica-se que onde se lê «[nome] - 06-10-2010» deve ler-se «[nome] - 22-10-2010».
 
-26 de Novembro de 2010. - O Membro do Conselho de Gestão, Miguel Ayala Botto.
+26 de Novembro de 2010. - O Membro do Conselho de Gestão, [nome].
 
 204005525

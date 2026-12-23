@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1608519:por
 title: Deliberação n.º 1254/2007
 short_title: null
-summary: Requisição de Maria Luísa Vieira
+summary: Requisição de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1254/2007
 
-Por deliberações do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., e do director-geral de Reinserção Social, foi autorizada a requisição, nos termos do artigo 6.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, da assessora Maria Luísa dos Santos Serra Veiga Vieira para exercer funções de igual categoria neste Instituto, pelo período de um ano, com efeitos a partir de 15 de Junho de 2007.
+Por deliberações do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., e do director-geral de Reinserção Social, foi autorizada a requisição, nos termos do artigo 6.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, da assessora [nome] para exercer funções de igual categoria neste Instituto, pelo período de um ano, com efeitos a partir de 15 de Junho de 2007.
 
 31 de Maio de 2007. - A Directora de Carreiras e Desenvolvimento, Isabel Grilo.

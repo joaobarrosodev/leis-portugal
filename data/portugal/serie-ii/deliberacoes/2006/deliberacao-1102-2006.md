@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Por deliberação do conselho de administração de 12 de Maio de 2006, foram autorizados os pedidos de equiparação a bolseiro fora do País, nos termos do artigo 1.º do [Decreto-Lei n.º 282/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1989-618509), de 23 de Agosto, às seguintes internas:
 
-Emília Maria Valente da Costa, interna do internato complementar de pediatria médica - no período de 1 de Outubro a 31 de Dezembro de 2006.
+[nome], interna do internato complementar de pediatria médica - no período de 1 de Outubro a 31 de Dezembro de 2006.
 
-Telma Alexandra da Fonseca Pereira Barbosa, interna do internato complementar de psiquiatria da infância e da adolescência - no período de 1 de Outubro a 31 de Dezembro de 2006.
+[nome], interna do internato complementar de psiquiatria da infância e da adolescência - no período de 1 de Outubro a 31 de Dezembro de 2006.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

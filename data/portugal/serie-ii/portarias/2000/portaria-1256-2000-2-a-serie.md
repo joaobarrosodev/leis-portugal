@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -75,8 +77,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:3689381:por
-  label: "Exonerado João Baptista Nabeiro Canelas, pela PORT.1798/2002(2ªSÉRIE).2002.11.14.MDN, DR.IIS [280] de 4/Dez/2002\0\
-    \0"
+  label: "Exonerado [nome], pela PORT.1798/2002(2ªSÉRIE).2002.11.14.MDN, DR.IIS [280] de 4/Dez/2002\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/1798-2002-3689381
   date: '2002-11-14'
 - type: cites
@@ -99,6 +100,6 @@ validation:
 
 # Portaria n.º 1256/2000 (2.ª série)
 
-Portaria n.º 1256/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o coronel tirocinado de artilharia (09063164) João Baptista Nabeiro Canelas para o cargo de Chefe de Estado-Maior e chefe da Delegação Portuguesa no Estado-Maior da EUROFOR, em Florença, Itália, em substituição do coronel de cavalaria (05384463) Rogério da Silva Guilherme, que fica exonerado do cargo de chefe da Divisão de Logística pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Outubro de 2000. (Isenta de visto do Tribunal de Contas.)
+Portaria n.º 1256/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o coronel tirocinado de artilharia ([número]) [nome] para o cargo de Chefe de Estado-Maior e chefe da Delegação Portuguesa no Estado-Maior da EUROFOR, em Florença, Itália, em substituição do coronel de cavalaria ([número]) [nome], que fica exonerado do cargo de chefe da Divisão de Logística pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Outubro de 2000. (Isenta de visto do Tribunal de Contas.)
 
 11 de Agosto de 2000. - O Ministro dos Negócios Estrangeiros, Jaime José Matos da Gama. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

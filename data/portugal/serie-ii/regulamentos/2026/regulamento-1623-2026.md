@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,7 +141,7 @@ iii) Tenha sido declarado, pelo seu detentor voluntariamente, à Autoridade Sani
 
 iv) Tenha sido considerado pela autoridade competente como um risco para a segurança de pessoas ou animais, devido ao seu comportamento agressivo ou especificidade fisiológica;
 
-e) «Animal potencialmente perigoso», qualquer animal que, devido à sua tipologia racial, ao comportamento agressivo, ao tamanho ou à potência de mandíbula, possa causar lesão ou morte a pessoas ou a outros animais, bem como danos a bens, nomeadamente os cães pertencentes às raças Cão de Fila Brasileiro, Dogo Argentino, Pit Bull Terrier, Rottweiler, American Staffordshire Terrier, Staffordshire Bull Terrier e Tosa Inu, bem como os cruzamentos de primeira geração destas entre si ou cruzamentos destas com outras raças, obtendo assim uma tipologia semelhante à das raças acima referidas;
+e) «Animal potencialmente perigoso», qualquer animal que, devido à sua tipologia racial, ao comportamento agressivo, ao tamanho ou à potência de mandíbula, possa causar lesão ou morte a pessoas ou a outros animais, bem como danos a bens, nomeadamente os cães pertencentes às raças [nome], Dogo Argentino, Pit Bull Terrier, Rottweiler, American Staffordshire Terrier, Staffordshire Bull Terrier e Tosa Inu, bem como os cruzamentos de primeira geração destas entre si ou cruzamentos destas com outras raças, obtendo assim uma tipologia semelhante à das raças acima referidas;
 
 f) «Animal suspeito de raiva», qualquer animal suscetível de estar infetado com a doença da raiva e que seja considerado como tal por um médico veterinário, perante observação de sinais ou alterações comportamentais;
 

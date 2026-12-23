@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Cristina Lasalete Cardoso Vieira, Presidente da Câmara Municipal de Marco de Canaveses:
 
-Torna púbico, nos termos do previsto pelo artigo 25.º n.º 1 t)e artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, que a Assembleia Municipal do Marco de Canaveses aprovou na sessão Ordinária, realizada no dia 11 de setembro do corrente ano, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º do Anexo I da Lei n.º 75/ 2013, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 10 de setembro de 2021, após cumprimento integral dos trâmites procedimentais de acordo com o Código do Procedimento Administrativo, na sua redação atual, a versão final do Regulamento do "Consurso Macoenses como Nós".
+Torna púbico, nos termos do previsto pelo artigo 25.º n.º 1 t)e artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, que a Assembleia Municipal do Marco de Canaveses aprovou na sessão Ordinária, realizada no dia 11 de setembro do corrente ano, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º do Anexo I da Lei n.º 75/ 2013, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 10 de setembro de 2021, após cumprimento integral dos trâmites procedimentais de acordo com o Código do Procedimento Administrativo, na sua redação atual, a versão final do Regulamento do "[nome] como Nós".
 
 Assim, dando cumprimento ao disposto no artigo 139.º do CPA e n.º 2 do artigo 119.º, da Constituição da República Portuguesa, publica-se, na íntegra, a versão final do Regulamento do "Concurso Marcoenses como Nós".
 

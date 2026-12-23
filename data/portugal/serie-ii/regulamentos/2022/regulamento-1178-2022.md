@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,9 +164,9 @@ a) Na sede da Junta de Freguesia no horário normal de funcionamento;
 
 b) Nas Sessões de Esclarecimento do OP;
 
-c) Via correio eletrónico para: jfav@net.vodafone.pt
+c) Via correio eletrónico para: [número]
 
-d) Através de correio postal, dirigido à JFAV, para Rua Cândido dos Reis, 2860-048 Alhos Vedros.
+d) Através de correio postal, dirigido à JFAV, para Rua [morada]-048 Alhos Vedros.
 
 6 - Não serão consideradas as propostas entregues por outra qualquer via e fora do tempo determinado para o efeito.
 
@@ -202,7 +204,7 @@ i) A proposta não deverá ser demasiado genérica ou muito abrangente, podendo 
 
 ###### Artigo 8.º — Reclamação da Lista Provisória de Projetos a Votação
 
-1 - Qualquer cidadão admitido à participação pode reclamar da lista provisória de projetos a votação propostas, através do preenchimento de um formulário específico para o efeito, que estará disponível na Junta de Freguesia de Alhos Vedros, assim como online, através da página eletrónica jfav@net.vodafone.pt
+1 - Qualquer cidadão admitido à participação pode reclamar da lista provisória de projetos a votação propostas, através do preenchimento de um formulário específico para o efeito, que estará disponível na Junta de Freguesia de Alhos Vedros, assim como online, através da página eletrónica [número]
 
 2 - Os membros do Executivo da Junta de Freguesia, da Comissão de Acompanhamento, da Assembleia de Freguesia, bem como os trabalhadores da Junta de Freguesia, e familiares dos órgãos referidos, estão impedidos de apresentar reclamações no âmbito do Orçamento Participativo da Junta de Freguesia de Alhos Vedros.
 
@@ -210,9 +212,9 @@ i) A proposta não deverá ser demasiado genérica ou muito abrangente, podendo 
 
 a) Na sede da Junta de Freguesia, nos períodos normais de funcionamento;
 
-b) Via correio eletrónico para: jfav@net.vodafone.pt
+b) Via correio eletrónico para: [número]
 
-c) Através do Correio postal dirigido à Junta de Freguesia de Alhos Vedros, Rua Cândido dos Reis 2860-048 Alhos Vedros (contando para o cumprimento do prazo de entrega a data do carimbo de correio).
+c) Através do Correio postal dirigido à Junta de Freguesia de Alhos Vedros, Rua [morada]-048 Alhos Vedros (contando para o cumprimento do prazo de entrega a data do carimbo de correio).
 
 ###### Artigo 9.º — Votação dos Projetos
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Edital n.º 266/2006 (2.ª série) - AP. - A Câmara Municipal de Vinhais, na sua reunião ordinária de 13 de Março de 2006, deliberou submeter a discussão pública a presente alteração do Regulamento Municipal para Apoio Social à Habitação, em cumprimento do artigo 118.º do Código do Procedimento Administrativo.
 
-As sugestões podem ser apresentadas, durante o prazo de 30 dias contados da publicação deste edital no Diário da República, presencialmente, na Divisão Administrativa e Financeira, Paços do Município, Rua das Freiras, 13, 5320-326 Vinhais, todos os dias úteis das 9 às 16 horas, por correio, por fax, através do número de telefone 273771108 ou pelo endereço electrónico c.m.vinhaisgmail.telepac.pt.
+As sugestões podem ser apresentadas, durante o prazo de 30 dias contados da publicação deste edital no Diário da República, presencialmente, na Divisão Administrativa e Financeira, Paços do Município, Rua das Freiras, 13, 5320-326 Vinhais, todos os dias úteis das 9 às 16 horas, por correio, por fax, através do número de telefone [número] ou pelo endereço electrónico c.m.vinhaisgmail.telepac.pt.
 
 Para constar se publica este edital e outros de igual teor, que vão ser afixados nos lugares de estilo.
 

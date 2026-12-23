@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:116536742:por
 title: Declaração n.º 38/2018
 short_title: null
-summary: Eleição do Juiz Conselheiro António Joaquim Piçarra para Presidente do Supremo Tribunal de Justiça
+summary: Eleição do Juiz Conselheiro [nome] para Presidente do Supremo Tribunal de Justiça
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 38/2018
 
-Por eleição realizada no dia 18 de setembro de 2018, foi o Exmo. Senhor Juiz Conselheiro António Joaquim Piçarra eleito Presidente do Supremo Tribunal de Justiça, nos termos do artigo 59.º da [Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514), de 26 de agosto (Lei de Organização do Sistema Judiciário).
+Por eleição realizada no dia 18 de setembro de 2018, foi o Exmo. Senhor [nome] eleito Presidente do Supremo Tribunal de Justiça, nos termos do artigo 59.º da [Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514), de 26 de agosto (Lei de Organização do Sistema Judiciário).
 
 19 de setembro de 2018. - O Administrador do Supremo Tribunal de Justiça, Paulo Barreto.
 

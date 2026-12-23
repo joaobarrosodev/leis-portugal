@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Regulamento n.º 110/2017
 
-Ao abrigo do disposto no [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937) de 18 de março, a Escola Superior de Saúde Egas Moniz (ESSEM), torna público a alteração ao Regulamento do Concurso de Acesso e Ingresso aos Cursos Técnicos Superiores Profissionais. Após aprovação pelo Diretor da ESSEM, a Egas Moniz - Cooperativa de Ensino Superior, Crl., sua entidade instituidora, manda publicar o referido Regulamento.
+Ao abrigo do disposto no [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937) de 18 de março, a Escola Superior de Saúde [nome] (ESSEM), torna público a alteração ao Regulamento do Concurso de Acesso e Ingresso aos Cursos Técnicos Superiores Profissionais. Após aprovação pelo Diretor da ESSEM, a Egas Moniz - Cooperativa de Ensino Superior, Crl., sua entidade instituidora, manda publicar o referido Regulamento.
 
 13 de fevereiro de 2017. - O Presidente da Direção, José João Baltazar Mendes.
 
@@ -108,7 +110,7 @@ Regulamento do Concurso de Acesso e Ingresso aos Cursos Técnicos Superiores Pro
 
 ###### Artigo 1.º — Âmbito
 
-1 - O presente Regulamento estabelece as condições de acesso e ingresso na Escola Superior de Saúde Egas Moniz (ESSEM) para os Cursos Técnicos Superiores Profissionais (CTeSP), bem como as normas para a realização das provas especialmente adequadas à avaliação da capacidade para a frequência dos referidos cursos, conforme estabelecido no DL n.º 43/2014 de 18 de março e no DL n.º 63/2016 de 13 de setembro.
+1 - O presente Regulamento estabelece as condições de acesso e ingresso na Escola Superior de Saúde [nome] (ESSEM) para os Cursos Técnicos Superiores Profissionais (CTeSP), bem como as normas para a realização das provas especialmente adequadas à avaliação da capacidade para a frequência dos referidos cursos, conforme estabelecido no DL n.º 43/2014 de 18 de março e no DL n.º 63/2016 de 13 de setembro.
 
 2 - Este Regulamento contempla um edital, a publicar anualmente, que estipulará o número de vagas disponíveis de acordo com o limite de vagas definido no momento do registo do respetivo curso, prazos de candidatura, datas de realização das provas, reclamação, propinas, matrícula e inscrição.
 

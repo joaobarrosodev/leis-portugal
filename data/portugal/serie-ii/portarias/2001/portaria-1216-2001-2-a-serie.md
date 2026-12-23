@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 # Portaria n.º 1216/2001 (2.ª série)
 
-Portaria n.º 1216/2001 (2.ª série). - Louvo o licenciado João Dória Nóbrega Teotónio Pereira, primeiro-secretário de embaixada, do quadro do Ministério dos Negócios Estrangeiros, pela forma notável e muito dedicada como exerceu as funções de adjunto diplomático do meu Gabinete.
+Portaria n.º 1216/2001 (2.ª série). - Louvo o licenciado [nome], primeiro-secretário de embaixada, do quadro do Ministério dos Negócios Estrangeiros, pela forma notável e muito dedicada como exerceu as funções de adjunto diplomático do meu Gabinete.
 
-O Dr. Teotónio Pereira demonstrou, no desempenho das tarefas que lhe foram cometidas, excelentes qualidades de trabalho, sólida formação profissional e elevada dedicação, tudo isto num contexto de grande afabilidade e agradável trato.
+O Dr. [nome] demonstrou, no desempenho das tarefas que lhe foram cometidas, excelentes qualidades de trabalho, sólida formação profissional e elevada dedicação, tudo isto num contexto de grande afabilidade e agradável trato.
 
 No seu desempenho é de destacar não só o apoio ao planeamento das viagens oficiais do Ministro da Defesa Nacional, mas também a preparação das apresentações e intervenções ao nível das reuniões ministeriais na NATO, na UEO, e no âmbito do Conselho dos Assuntos Gerais da União Europeia.
 
@@ -102,10 +104,10 @@ Pessoa frontal e distinta, de vincada personalidade, dotado de sólidos dotes de
 
 A sua discrição, bom senso e boa disposição constituíram factores determinantes na criação de um são, agradável e motivador ambiente de trabalho entre os membros do meu Gabinete.
 
-Pelo que aqui fica expresso é muito grato ao Ministro da Defesa Nacional reconhecer publicamente as excelentes qualidades pessoais e profissionais patenteadas pelo Dr. João Teotónio Pereira e considerar os serviços por si prestados como extraordinários, relevantes e muito distintos dos quais resultaram honra e lustre para as Forças Armadas, a Defesa Nacional e para o País.
+Pelo que aqui fica expresso é muito grato ao Ministro da Defesa Nacional reconhecer publicamente as excelentes qualidades pessoais e profissionais patenteadas pelo Dr. [nome] e considerar os serviços por si prestados como extraordinários, relevantes e muito distintos dos quais resultaram honra e lustre para as Forças Armadas, a Defesa Nacional e para o País.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do artigo 30.º e do n.º 1 do artigo 62.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o licenciado João Dória Nóbrega Teotónio Pereira.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do artigo 30.º e do n.º 1 do artigo 62.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o licenciado [nome].
 
 29 de Junho de 2001. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

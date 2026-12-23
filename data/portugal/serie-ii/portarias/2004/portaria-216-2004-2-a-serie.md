@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Portaria n.º 216/2004 (2.ª série)
 
-Portaria n.º 216/2004 (2.ª série). - Manda o Chefe do Estado-Maior-General das Forças Armadas, nos termos do artigo 286.º, n.º 1, do Código de Justiça Militar, ouvido o Chefe do Estado-Maior da Força Aérea, nomear o major-general ADMAER Manuel António Lourenço de Campos Almeida promotor de justiça ad hoc junto do Supremo Tribunal Militar para o processo n.º 1/R/1/FA/04, pendente nesse Tribunal, com efeitos a partir da data da presente portaria. (Não carece de visto do Tribunal de Contas.)
+Portaria n.º 216/2004 (2.ª série). - Manda o Chefe do Estado-Maior-General das Forças Armadas, nos termos do artigo 286.º, n.º 1, do Código de Justiça Militar, ouvido o Chefe do Estado-Maior da Força Aérea, nomear o major-general ADMAER [nome] promotor de justiça ad hoc junto do Supremo Tribunal Militar para o processo n.º 1/R/1/FA/04, pendente nesse Tribunal, com efeitos a partir da data da presente portaria. (Não carece de visto do Tribunal de Contas.)
 
 28 de Janeiro de 2004. - O Chefe do Estado-Maior-General das Forças Armadas, José Manuel Garcia Mendes Cabeçadas, almirante.

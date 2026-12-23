@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +89,8 @@ Declaração de rectificação n.º 686/2011
 
 Passagem à situação de reforma
 
-Por ter saído com inexactidão o despacho n.º 5093/2011, publicado no Diário da República, 2.ª série, n.º 59, de 24 de Março de 2011, a p. 13764, rectifica-se que fique sem efeito a transição para a reforma do 1 SAR NIM 03052287, Fernando António de Oliveira Tavares.
+Por ter saído com inexactidão o despacho n.º 5093/2011, publicado no Diário da República, 2.ª série, n.º 59, de 24 de Março de 2011, a p. [número], rectifica-se que fique sem efeito a transição para a reforma do 1 SAR NIM [número], [nome].
 
-28 de Março de 2011. - Por delegação do Director de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, Jorge Ferreira de Brito, COR INF.
+28 de Março de 2011. - Por delegação do Director de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, [nome], COR INF.
 
 204543471

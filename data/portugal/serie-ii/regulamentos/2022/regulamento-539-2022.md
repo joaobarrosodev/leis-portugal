@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -200,7 +202,7 @@ a) As candidaturas aos apoios anuais deverão ser apresentadas entre 1 de janeir
 
 b) As candidaturas aos apoios de atividades pontuais ao abrigo deste regulamento de apoio podem ser concretizadas em qualquer altura do ano civil sendo que, no mínimo, devem ser apresentadas com a antecipação temporal de um mês sob a data efetiva da realização da atividade;
 
-c) As candidaturas ao abrigo deste regulamento de apoio devem ser apresentadas preferencialmente com recurso a via eletrónica (jf.coriscada@gmail.com) ou em formato papel.
+c) As candidaturas ao abrigo deste regulamento de apoio devem ser apresentadas preferencialmente com recurso a via eletrónica ([número]) ou em formato papel.
 
 ###### Artigo 7.º — Processo de candidaturas
 

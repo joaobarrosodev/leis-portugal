@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -280,16 +282,16 @@ Elenco de seminários e disciplinas e respectivos responsáveis:
 
 1 - Disciplina:
 
-1.1 - Teoria da Literatura e Metodologia do Trabalho Científico - Prof.ª Doutora Maria Luísa Malato da Costa Borralho.
+1.1 - Teoria da Literatura e Metodologia do Trabalho Científico - Prof.ª [nome].
 
 2 - Seminários:
 
-2.1 - Teatro Francês Clássico: Incidências Portuguesas - Prof.ª Doutora Cristina Alexandra Monteiro de Marinho.
+2.1 - Teatro Francês Clássico: Incidências Portuguesas - Prof.ª [nome].
 
-2.2 - Literaturas do Imaginário: Os Casos Francês e Português - Prof.ª Doutora Maria do Nascimento Oliveira Carneiro.
+2.2 - Literaturas do Imaginário: Os Casos Francês e Português - Prof.ª [nome].
 
-2.3 - Poéticas Finisseculares e Seus Desenvolvimentos (Séculos XIX e XX) - Prof.ª Doutora Maria João Pinto Coelho Reynaud.
+2.3 - [nome] (Séculos XIX e XX) - Prof.ª [nome].
 
-2.4 - O Romance (Português e Francês) nos Séculos XIX e XX - Prof.ª Doutora Maria de Fátima Aires Pereira Marinho Saraiva (coordenadora).
+2.4 - O Romance (Português e Francês) nos Séculos XIX e XX - Prof.ª [nome] (coordenadora).
 
-2.5 - Poéticas e Poesias (Portuguesas e Francesas) do Século XX - Prof.ª Doutora Ana Paula Coutinho Mendes.
+2.5 - Poéticas e Poesias (Portuguesas e Francesas) do Século XX - Prof.ª [nome].

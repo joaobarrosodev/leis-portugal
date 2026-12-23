@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1087,6 +1089,6 @@ O presente Regulamento entra em vigor no dia seguinte ao da sua publicação.
 
 É revogado o [Regulamento n.º 466/2019](https://diariodarepublica.pt/dr/detalhe/regulamento/466-2019-122418978), publicado Diário da República, 2.ª série, n.º 102, de 28 de maio de 2019.
 
-26 de janeiro de 2024. - O Presidente, Prof. Cat. Ricardo Ramos Pinto.
+26 de janeiro de 2024. - O Presidente, Prof. Cat. [nome].
 
 317399882

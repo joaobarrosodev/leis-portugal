@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por ter sido publicado com inexatidão, retifica-se o despacho de conclusão com
 
 Assim, onde se lê:
 
-«Por despacho de 07-11-2026, foi determinada a conclusão com sucesso do período experimental da trabalhadora Sónia Maria Prates Nunes, referente ao procedimento concursal aberto pelo Aviso n.º 19497/2024, publicado no Diário da República, 2.ª série n.º 169, de 02 de setembro de 2024, para a carreira/categoria de Assistente Operacional, posto de trabalho DASCD-13;»
+«Por despacho de 07-11-2026, foi determinada a conclusão com sucesso do período experimental da trabalhadora [nome], referente ao procedimento concursal aberto pelo Aviso n.º 19497/2024, publicado no Diário da República, 2.ª série n.º 169, de 02 de setembro de 2024, para a carreira/categoria de Assistente Operacional, posto de trabalho DASCD-13;»
 
 deve ler-se:
 
-«Por despacho de 07-11-2025, foi determinada a conclusão com sucesso do período experimental da trabalhadora Sónia Maria Prates Nunes, referente ao procedimento concursal aberto pelo Aviso n.º 19497/2024, publicado no Diário da República, 2.ª série, n.º 169, de 2 de setembro de 2024, para a carreira/categoria de assistente operacional, posto de trabalho DASCD-13;»
+«Por despacho de 07-11-2025, foi determinada a conclusão com sucesso do período experimental da trabalhadora [nome], referente ao procedimento concursal aberto pelo Aviso n.º 19497/2024, publicado no Diário da República, 2.ª série, n.º 169, de 2 de setembro de 2024, para a carreira/categoria de assistente operacional, posto de trabalho DASCD-13;»
 
 28 de janeiro de 2026. - O Presidente da Câmara, Nuno José Silva Guilherme Henriques de Azevedo.
 

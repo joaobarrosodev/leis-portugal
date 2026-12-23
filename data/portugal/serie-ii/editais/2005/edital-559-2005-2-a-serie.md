@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,10 +174,10 @@ Presidente - Prof. Doutor João Pedro Antas de Barros, presidente do Instituto P
 
 Vogais efectivos:
 
-Prof. Doutor Fernando Pires Santana, professor catedrático da FCT/Universidade Nova de Lisboa.
+Prof. [nome], professor catedrático da FCT/Universidade Nova de Lisboa.
 
 Professor-coordenador Luís Manuel Vicente Ferreira, presidente do Instituto Politécnico de Lisboa.
 
-Prof.ª Doutora Maria Paula Baptista da Costa Antunes, professora associada da FCT/Universidade Nova de Lisboa.
+Prof.ª [nome], professora associada da FCT/Universidade Nova de Lisboa.
 
 14 de Abril de 2005. - O Presidente, João Pedro de Barros.

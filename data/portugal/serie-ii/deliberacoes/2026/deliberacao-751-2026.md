@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 751/2026
 
-Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde de Barcelos/Esposende, E. P. E., de 18/06/2026 e nos termos do estabelecido no artigo 99.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) de 4 de agosto, foi designado o Dr. Pedro Ricardo Sousa André, em regime de comissão de serviço, para o cargo de Diretor do Serviço de Sistemas de Informação e Transição Digital desta ULS, com efeitos a 29 de junho de 2026, na sequência do procedimento de manifestação de interesse individual conducente ao recrutamento de Diretor(a) do Serviço de Sistemas de Informação e Transição Digital, aberto pelo [Aviso n.º 15904/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/15904-2025-922704132), publicado no DR, 2.ª série, n.º 122, de 27 de junho de 2025.
+Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde de Barcelos/Esposende, E. P. E., de 18/06/2026 e nos termos do estabelecido no artigo 99.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) de 4 de agosto, foi designado o Dr. [nome], em regime de comissão de serviço, para o cargo de Diretor do Serviço de Sistemas de Informação e Transição Digital desta ULS, com efeitos a 29 de junho de 2026, na sequência do procedimento de manifestação de interesse individual conducente ao recrutamento de Diretor(a) do Serviço de Sistemas de Informação e Transição Digital, aberto pelo [Aviso n.º 15904/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/15904-2025-922704132), publicado no DR, 2.ª série, n.º 122, de 27 de junho de 2025.
 
 30 de junho de 2026. - O Presidente do Conselho de Administração, Tiago Jorge Carvalho Gonçalves.
 

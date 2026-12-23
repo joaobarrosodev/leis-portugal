@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Edital n.º 220/2001 (2.ª série) - AP. - José Pereira da Cunha, presidente da Câmara Municipal do Entroncamento:
 
-Faço saber que esta Câmara Municipal, em sua reunião de 5 de Março do corrente ano, deliberou desafectar do domínio público a parcela de terreno com a área de 7485 m2, sita na Urbanização do Casal do Grilo, na freguesia e concelho do Entroncamento, que fica a confrontar de norte com lote 9 da Urbanização do Casal do Grilo e Rua de José Francisco Cunha Saldanha; do sul com lote 8 e Rua de Arlindo Freitas Gonçalves; de nascente com Fernanda e Violante, L.da, e a poente com terreno público, omisso na matriz e descrito no Conservatória do Registo Predial do Entroncamento sob parte do n.º 03711, com o valor de 112 275 000$.
+Faço saber que esta Câmara Municipal, em sua reunião de 5 de Março do corrente ano, deliberou desafectar do domínio público a parcela de terreno com a área de 7485 m2, sita na Urbanização do [nome], na freguesia e concelho do Entroncamento, que fica a confrontar de norte com lote 9 da Urbanização do [nome] e Rua de José Francisco Cunha Saldanha; do sul com lote 8 e Rua de Arlindo Freitas Gonçalves; de nascente com [nome], L.da, e a poente com terreno público, omisso na matriz e descrito no Conservatória do Registo Predial do Entroncamento sob parte do n.º 03711, com o valor de 112 275 000$.
 
 Para os efeitos citados e de acordo com a aludida deliberação camarária, são convidados os interessados que tiveram quaisquer reclamações a opor contra a pretensão para as apresentarem na secretaria da Câmara Municipal, por escrito, dentro do prazo de 20 dias, a contar da afixação dos éditos.
 

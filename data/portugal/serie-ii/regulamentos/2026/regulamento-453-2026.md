@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -628,6 +630,6 @@ Em tudo o que se revelar omisso neste regulamento, devem as comissões eleitorai
 
 As presentes alterações ao regulamento eleitoral entram em vigor no dia seguinte ao da sua publicitação na 2.ª série do Diário da República, e deve ser, nessa mesma data, publicitado no sítio eletrónico da Ordem dos Arquitetos.
 
-11 de abril de 2026. - O Presidente da Assembleia de Delegados da Ordem dos Arquitetos, Arq.° Jorge Teixeira.
+11 de abril de 2026. - O Presidente da Assembleia de Delegados da Ordem dos Arquitetos, Arq.° [nome].
 
 319988176

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter saído com inexatidão o [Aviso n.º 25651/2024/2](https://diariodarepub
 
 Aquando da identificação dos candidatos, onde se lê:
 
-«Telma Sofia Raposo Portugal»
+«[nome]»
 
 deve ler-se:
 
-«Telma Sofia Raposo Portugal Palma Rodrigues»
+«[nome]»
 
 3 de dezembro de 2024. - O Vogal do Conselho Diretivo, Telmo Jorge Alves de Carvalho.
 

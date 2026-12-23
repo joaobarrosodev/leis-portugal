@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1725925:por
 title: Portaria n.º 424/2012
 short_title: null
-summary: Exoneração do cargo A4 «Post NR 214 LCC, Obsolescence and Maturity Programe Manager» do major ENG MAT Manuel Fortunato
-  Mendes Marques e nomeação no mesmo cargo do capitão MAT João Osvaldo Pereira da Silva
+summary: Exoneração do cargo A4 «Post NR 214 LCC, Obsolescence and [nome]» do major ENG [nome] e nomeação no mesmo cargo do
+  capitão [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 # Portaria n.º 424/2012
 
-1 - Seja exonerado do cargo A4 - «Post NR 214 LCC, Obsolescence and Maturity Programe Manager» - na NAHEMA («NATO Helicopter for the 1990s Design and Development, Production and Logistics Management Agency»), por ter terminado a sua missão, o major ENG MAT, NIM 01405085, Manuel Fortunato Mendes Marques, nomeado para o referido cargo pela portaria n.º 712/2008, de 10 de julho, publicada no Diário da República, 2.ª série, n.º 150, de 5 de agosto de 2008.
+1 - Seja exonerado do cargo A4 - «Post NR 214 LCC, Obsolescence and [nome]» - na NAHEMA («NATO Helicopter for the 1990s Design and Development, Production and Logistics Management Agency»), por ter terminado a sua missão, o major [nome], NIM [número], [nome], nomeado para o referido cargo pela portaria n.º 712/2008, de 10 de julho, publicada no Diário da República, 2.ª série, n.º 150, de 5 de agosto de 2008.
 
-2 - Sob proposta do Chefe do Estado-Maior do Exército, ao abrigo das disposições conjugadas da alínea b) do n.º 3 do artigo 1.º, dos artigos 2.º e 5.º e do n.º 1 do artigo 6.º, todos do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, que seja nomeado o capitão MAT, NIM 12556995, João Osvaldo Pereira da Silva para o cargo A4 na NAHEMA - «Post NR 214 LCC, Obsolescence and Maturity Programe Manager», sem prejuízo do disposto nos números seguintes.
+2 - Sob proposta do Chefe do Estado-Maior do Exército, ao abrigo das disposições conjugadas da alínea b) do n.º 3 do artigo 1.º, dos artigos 2.º e 5.º e do n.º 1 do artigo 6.º, todos do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, que seja nomeado o capitão MAT, NIM [número], [nome] para o cargo A4 na NAHEMA - «Post NR 214 LCC, Obsolescence and [nome]», sem prejuízo do disposto nos números seguintes.
 
 3 - Os encargos decorrentes da presente nomeação são integralmente assumidos pelo orçamento da NAHEMA.
 

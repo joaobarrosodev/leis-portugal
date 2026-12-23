@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 318/2020
 
-A Torre da Lapa, implantada no cimo de uma falésia na localidade algarvia de Ferragudo, terá sido erguida em meados do século xvi, provavelmente no reinado de D. João III. Estrategicamente localizada a leste da desembocadura do rio Arade, a estrutura fazia parte do conjunto de atalaias a partir das quais se vigiava, nas épocas medieval e moderna, este litoral vulnerável e historicamente acossado por corsários.
+A Torre da Lapa, implantada no cimo de uma falésia na localidade algarvia de Ferragudo, terá sido erguida em meados do século xvi, provavelmente no reinado de [nome]. Estrategicamente localizada a leste da desembocadura do rio Arade, a estrutura fazia parte do conjunto de atalaias a partir das quais se vigiava, nas épocas medieval e moderna, este litoral vulnerável e historicamente acossado por corsários.
 
 A torre, de planta circular, é uma construção singela, rematada pela plataforma destinada aos facheiros e levantada em alvenaria de pedra, originalmente oca e rebocada com argamassas de cal que não foram aplicadas na sua recente reconstrução, em parte conjetural, devido ao estado de grande degradação em que se encontrava. O processo de ruína terá começado na primeira metade do século xix, paralelamente a uma radical alteração dos dispositivos de defesa da costa. O monumento apresenta-se, hoje em dia, como um dos poucos exemplares desta tipologia conservados na costa ocidental do Algarve, e constitui seguramente um marco na paisagem local.
 

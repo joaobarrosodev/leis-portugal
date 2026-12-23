@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 73/2004 (2.ª série)
 
-Declaração n.º 73/2004 (2.ª série). - Declara-se que fica sem efeito a inclusão de Arlindo Ferreira Pereira, técnico de exploração postal e de gestão, letra K, no Diário da República, 2.ª série, n.º 145, de 26 de Junho de 1998, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declaração n.º 73/2004 (2.ª série). - Declara-se que fica sem efeito a inclusão de [nome], técnico de exploração postal e de gestão, letra K, no Diário da República, 2.ª série, n.º 145, de 26 de Junho de 1998, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 Declara-se que fica sem efeito a inclusão de Antão do Espírito Santo, auxiliar de secretaria de 1.ª classe da Câmara Municipal de Baucau (Timor), no Diário da República, 2.ª série, n.º 175, de 31 de Julho de 2000, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Despacho n.º 13982/2022](https://diariodarepublica.pt/dr/detalhe/despacho/13982-2022-204310068), de 5 de dezembro, inserto no Diário da República, 2.ª série, n.º 233, a p. 119, retifica-se que, onde se lê:
 
-«Daniel Manuel Lopes Serrano Ribeiro, técnico superior - 17,40 valores»
+«[nome], técnico superior - 17,40 valores»
 
 deve ler-se:
 
-«David Manuel Lopes Serrano Ribeiro, técnico superior - 17,40 valores»
+«[nome], técnico superior - 17,40 valores»
 
 26 de janeiro de 2023. - A Diretora de Gestão de Recursos Humanos, Paula Caires da Luz.
 

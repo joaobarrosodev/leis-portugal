@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Assim, como decorre do documento anexo, no domínio da DMU são criadas duas Div
 
 No que respeita às alterações introduzidas na actual Divisão de Feiras e Mercados, trata-se de explicitar melhor o seu conteúdo funcional e de fazer reflectir este na própria denominação da Divisão, conforme se constata da leitura do documento anexo.
 
-O Presidente da Câmara. - Rui Fernando da Silva Rio.
+O Presidente da Câmara. - [nome].
 
 Gabinete de Estudos e Planeamento
 

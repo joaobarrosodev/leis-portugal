@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Portaria n.º 1227/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do do artigo 68.º conjugado com a alínea a) do artigo 304.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante a oficial os seguintes cadetes da classe de técnicos superiores navais em regime de contrato concluíram com aproveitamento o curso de formação básica de oficiais, a contar de 11 de Novembro de 2005, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR:
 
-9103705, CAD TSN RC Sérgio Miguel Pereira da Silva.
+[número], CAD TSN RC [nome].
 
-9103405, CAD TSN RC Susana das Neves Pereira da Silva.
+[número], CAD TSN RC [nome].
 
-9103805, CAD TSN RC Nélson Rodrigo Rocha Gomes.
+[número], CAD TSN RC [nome].
 
-9103505 CAD TSN RC Marta Isabel Costa Ferreira Mateus.
+[número] CAD TSN RC [nome].
 
-9103605, CAD TSN RC Hugo César da Cruz Lourenço Ferreira.
+[número], CAD TSN RC [nome].
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9101805, aspirante da classe de técnicos superiores navais em regime de contrato Carla Filipa Costa Moura.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], aspirante da classe de técnicos superiores navais em regime de contrato [nome].
 
 22 de Novembro de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

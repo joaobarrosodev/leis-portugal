@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Dando-se cumprimento ao disposto no [Decreto-Lei n.º 411/98](https://diariodare
 
 ###### Artigo 1.º — Competência territorial
 
-1 - Os Cemitérios de Pedroso destinam-se à inumação dos cadáveres cujo óbito se tenha sido verificado na área territorial desta Freguesia.
+1 - [nome] destinam-se à inumação dos cadáveres cujo óbito se tenha sido verificado na área territorial desta Freguesia.
 
 2 - Poderão ainda ser inumados nos Cemitérios de Pedroso, quando for caso disso e observadas as disposições legais e regulamentares:
 
@@ -120,7 +122,7 @@ b) Os cadáveres não abrangidos na alínea anterior, mediante autorização do 
 
 ###### Artigo 2.º — Horário de funcionamento
 
-1 - Os Cemitérios de Pedroso terão o seguinte horário de funcionamento:
+1 - [nome] terão o seguinte horário de funcionamento:
 
 a) De 1 de abril a 30 de setembro - de Segunda-feira a Domingo, das 8 horas às 19 horas, ininterruptamente;
 

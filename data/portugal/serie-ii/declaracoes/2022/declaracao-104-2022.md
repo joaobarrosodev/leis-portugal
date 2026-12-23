@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:187212599:por
 title: Declaração n.º 104/2022
 short_title: null
-summary: Declara ficar sem efeito a inclusão de Diogo João Silva Jesus, Eduardo Jorge Carvalho Rocha e Liliana Margarida Silva
-  Roriz na lista de nomeação na categoria de agente principal
+summary: Declara ficar sem efeito a inclusão de [nome], [nome] na lista de nomeação na categoria de agente principal
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +90,11 @@ validation:
 
 Declara que fica sem efeito a inclusão dos ex-polícias abaixo identificados, na lista de nomeação na categoria de Agente Principal, publicada no Diário da República n.º 99, 2.ª série, de 23 de maio de 2022 ([Despacho (extrato) n.º 6508/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/6508-2022-183796764)), em virtude de terem sido exonerados da PSP à data indicada:
 
-Diogo João Silva Jesus M/154914 em 16-08-2021;
+[nome] M/[número] em 16-08-2021;
 
-Eduardo Jorge Carvalho Rocha M/155967 em 14-10-2019;
+[nome] M/[número] em 14-10-2019;
 
-Liliana Margarida Silva Roriz M/156316 em 05-07-2021.
+[nome] M/[número] em 05-07-2021.
 
 20-07-2022. - O Diretor do DRH, Dr. Manuel João, técnico superior.
 

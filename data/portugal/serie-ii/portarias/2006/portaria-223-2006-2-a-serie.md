@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Portaria n.º 223/2006 (2.ª série)
 
-Portaria n.º 223/2006 (2.ª série). - Louvo o coronel NAV (NIP 018569-J) Armando António Boavista Vieira Marques pela forma altamente competente, dedicada e prestigiante para o País como desempenhou as funções de conselheiro militar na Delegação de Portugal junto da Organização do Tratado do Atlântico Norte (OTAN) no período compreendido entre 1 de Novembro de 2001 e 31 de Outubro de 2004.
+Portaria n.º 223/2006 (2.ª série). - Louvo o coronel NAV (NIP [número]) [nome] pela forma altamente competente, dedicada e prestigiante para o País como desempenhou as funções de conselheiro militar na Delegação de Portugal junto da Organização do Tratado do Atlântico Norte (OTAN) no período compreendido entre 1 de Novembro de 2001 e 31 de Outubro de 2004.
 
-Estando-lhe cometida, entre outras, a responsabilidade de assegurar a representação nacional no Comité de Infra-Estruturas e nas reuniões preparatórias do Comité Principal de Recursos (SRB), cujas actividades se situam no âmbito das competências da Direcção-Geral de Infra-Estruturas do Ministério da Defesa Nacional, o coronel Vieira Marques revelou um apurado sentido de responsabilidade e um elevado espírito de missão, conhecimentos técnico-profissinais de excelente qualidade e uma atitude determinada, dinâmica e equilibrada, o que permitiu encontrar argumentação e soluções que defenderam bem os interesses nacionais em jogo.
+Estando-lhe cometida, entre outras, a responsabilidade de assegurar a representação nacional no Comité de Infra-Estruturas e nas reuniões preparatórias do Comité Principal de Recursos (SRB), cujas actividades se situam no âmbito das competências da Direcção-Geral de Infra-Estruturas do Ministério da Defesa Nacional, o coronel [nome] revelou um apurado sentido de responsabilidade e um elevado espírito de missão, conhecimentos técnico-profissinais de excelente qualidade e uma atitude determinada, dinâmica e equilibrada, o que permitiu encontrar argumentação e soluções que defenderam bem os interesses nacionais em jogo.
 
 Saliento a forma eficiente que imprimiu ao seu desempenho no Comité de Infra-Estruturas a propósito dos processos de obtenção de fundos comuns OTAN para a execução de variados projectos em território nacional, designadamente o de recuperação urgente do sistema de oleodutos de Porto Santo, o da implementação da componente nacional do broadcast ship-shore system (BRASS) e o de recuperação e modernização de um hangar da Base Aérea do Montijo.
 
 Apraz-me também registar o seu superior desempenho no seio do SRB, em que demonstrou um excelente poder de análise das situações e grande espírito de iniciativa, materializados em pareceres e propostas de posições nacionais em matérias tão relevantes como a racionalização da partilha de cost-shares para os orçamentos da Aliança, a revisão dos critérios de elegibilidade para o financiamento comum e, entre outras, a aprovação da "Capability Package 9B5052" que inclui projectos de interesse militar na área de Tancos/Santa Margarida.
 
-O coronel Vieira Marques é um militar leal, sensato e coerente nas suas atitudes, que sabe pautar toda a sua acção pelo rigor, pela qualidade e pela oportunidade, pelo que é muito grato ao Ministro da Defesa Nacional reconhecer publicamente o elevado nível do seu desempenho e as excelentes qualidades pessoais e profissionais que, comprovadamente, demonstrou e considerar os serviços por si prestados como extraordinários, relevantes e muito distintos, dos quais resultaram honra e lustre para a defesa nacional e para o País.
+O coronel [nome] é um militar leal, sensato e coerente nas suas atitudes, que sabe pautar toda a sua acção pelo rigor, pela qualidade e pela oportunidade, pelo que é muito grato ao Ministro da Defesa Nacional reconhecer publicamente o elevado nível do seu desempenho e as excelentes qualidades pessoais e profissionais que, comprovadamente, demonstrou e considerar os serviços por si prestados como extraordinários, relevantes e muito distintos, dos quais resultaram honra e lustre para a defesa nacional e para o País.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 16.º, ambos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos de prata ao coronel NAV Armando António Boavista Vieira Marques.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 16.º, ambos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos de prata ao coronel NAV [nome].
 
 19 de Dezembro de 2005. - O Ministro da Defesa Nacional, Luís Filipe Marques Amado.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Regulamento n.º 10/2018
 
-Fernando Fidalgo Caçoilo, licenciado em engenharia mecânica, presidente da Câmara Municipal de Ílhavo, faz público que a Assembleia Municipal de Ílhavo, em sessão extraordinária, realizada a 21 de julho de 2017, nos termos da alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 12 de julho de 2017, aprovou o Regulamento Municipal do Cartão Jovem de Ílhavo:
+[nome], licenciado em engenharia mecânica, presidente da Câmara Municipal de Ílhavo, faz público que a Assembleia Municipal de Ílhavo, em sessão extraordinária, realizada a 21 de julho de 2017, nos termos da alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 12 de julho de 2017, aprovou o Regulamento Municipal do Cartão Jovem de Ílhavo:
 
 Regulamento Municipal do Cartão Jovem de Ílhavo
 
@@ -145,7 +147,7 @@ A apresentação do presente Regulamento, mostra-se claramente como uma mais-val
 
 Em consequência, foi elaborado o projeto de Regulamento Municipal do Cartão Jovem de Ílhavo, que, após aprovação em reunião de Executivo Municipal de 17 de maio de 2017, foi publicado no Boletim Municipal e na internet, no sítio institucional do Município, e divulgado através de edital nos locais de estilo do Município, com o objetivo de ser submetido a consulta pública, pelo período de 30 dias úteis, para recolha de sugestões dos interessados.
 
-Finda esta, verificou-se a apresentação de contributos pelo Dr. Hugo Miguel Monteiro Lacerda, tendo sido elaborada a redação final do Projeto e submetida a mesma à aprovação da Câmara Municipal de 12 de julho de 2017 e posteriormente remetida, para os mesmos efeitos, à Assembleia Municipal, nos termos e para os efeitos previstos na alínea g) do n.º 1 do Artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, após a devida ponderação que o aprovou em 21/07/2017, seguindo-se a publicação do presente Regulamento no Diário da República, no Boletim Municipal e na internet, no sítio institucional do Município, conforme disposto no Artigo 139.º do CPA.
+Finda esta, verificou-se a apresentação de contributos pelo Dr. [nome], tendo sido elaborada a redação final do Projeto e submetida a mesma à aprovação da Câmara Municipal de 12 de julho de 2017 e posteriormente remetida, para os mesmos efeitos, à Assembleia Municipal, nos termos e para os efeitos previstos na alínea g) do n.º 1 do Artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, após a devida ponderação que o aprovou em 21/07/2017, seguindo-se a publicação do presente Regulamento no Diário da República, no Boletim Municipal e na internet, no sítio institucional do Município, conforme disposto no Artigo 139.º do CPA.
 
 ## PARTE I — Disposições gerais
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1583/2010
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 11 354/2010, de 12 de Julho, rectifica-se que onde se lê «com o Doutor António José Leitão das Neves Almeida, como professor catedrático do 1.º grupo de Ciências Farmacêuticas» deve ler-se «com o Doutor António José Leitão das Neves Almeida, como professor catedrático do 3.º grupo de Ciências Farmacêuticas».
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 11 354/2010, de 12 de Julho, rectifica-se que onde se lê «com o Doutor [nome], como professor catedrático do 1.º grupo de Ciências Farmacêuticas» deve ler-se «com o Doutor [nome], como professor catedrático do 3.º grupo de Ciências Farmacêuticas».
 
 31 de Julho de 2010. - O Secretário-Coordenador, Alfredo Ferreira Moita.
 

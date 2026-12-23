@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 140/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de 7 de Dezembro de 2001:
 
-Maria Antónia Silva Barbosa, enfermeira especialista do quadro de pessoal do Hospital Central e Especializado de Crianças Maria Pia - autorizada a sua transferência para o quadro de pessoal deste Hospital, com efeitos a 1 de Janeiro de 2002. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira especialista do quadro de pessoal do Hospital Central e Especializado de Crianças [nome] - autorizada a sua transferência para o quadro de pessoal deste Hospital, com efeitos a 1 de Janeiro de 2002. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 14 de Dezembro de 2001. - A Administradora-Delegada, Isabel Tavares Branco.

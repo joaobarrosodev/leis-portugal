@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2581258:por
 title: Deliberação n.º 1385/2012
 short_title: null
-summary: Redução de horário da enfermeira Carla Sílvia Neves Nova Fernandes
+summary: Redução de horário da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por deliberação de 20 de setembro de 2012 do conselho de administração do Centro Hospitalar Póvoa de Varzim/Vila do Conde, E. P. E.:
 
-Carla Sílvia Neves Nova Fernandes, enfermeira em regime de contrato de trabalho em funções públicas por tempo indeterminado - concedida a redução de horário de trabalho para 20 horas semanais, com efeitos a 17 de setembro de 2012, nos termos do n.º 3 do artigo 57.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de novembro, o qual ainda se mantém em vigor nos termos do artigo 28.º do [Decreto-Lei n.º 248/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), de 22 de setembro.
+[nome], enfermeira em regime de contrato de trabalho em funções públicas por tempo indeterminado - concedida a redução de horário de trabalho para 20 horas semanais, com efeitos a 17 de setembro de 2012, nos termos do n.º 3 do artigo 57.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de novembro, o qual ainda se mantém em vigor nos termos do artigo 28.º do [Decreto-Lei n.º 248/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), de 22 de setembro.
 
 28 de setembro de 2012. - O Presidente do Conselho de Administração, António Henrique Machado Capelas.
 

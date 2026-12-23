@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,7 +204,7 @@ c) A contrato, em função de acordo reduzido a escrito estabelecido por prazo n
 
 ###### Artigo 5.º — Regime de estacionamento
 
-1 - Na área do município de Moimenta da Beira fixa-se o regime de estacionamento fixo nas freguesias de Alvite, Ariz, Cabaços, Caria, Castelo, Leomil, Moimenta da Beira, Nagosa, Paçô Peravelha, Rua, Segões, Sever e Vilar e nos seguintes locais: Vila Cova, São Martinho e Soutosa de acordo com a licença.
+1 - Na área do município de Moimenta da Beira fixa-se o regime de estacionamento fixo nas freguesias de Alvite, Ariz, Cabaços, Caria, Castelo, Leomil, Moimenta da Beira, Nagosa, [nome], Rua, Segões, Sever e Vilar e nos seguintes locais: Vila Cova, São Martinho e Soutosa de acordo com a licença.
 
 2 - Pode a Câmara Municipal, no uso das suas competências próprias em matéria de ordenação do trânsito, alterar, dentro da área para que os contingentes são fixados, os locais onde os veículos podem estacionar, quer no regime de praça livre, quer no regime de praça condicionada, quer no regime de estacionamento fixo, quer no regime de estacionamento de escala.
 

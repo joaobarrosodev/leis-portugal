@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181459062:por
 title: Portaria n.º 431/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 4.ª classe, ao assistente operacional João Carlos Paixão Patrício
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 4.ª classe, ao assistente operacional [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,15 +84,15 @@ validation:
 
 # Portaria n.º 431/2022
 
-Louvo o assistente operacional João Carlos Paixão Patrício pela forma competente e eficiente como desempenhou as funções de meu motorista pessoal.
+Louvo o assistente operacional [nome] pela forma competente e eficiente como desempenhou as funções de meu motorista pessoal.
 
 Pessoa correta, de elevado trato, com uma disponibilidade permanente para o serviço, desempenhou a sua função com grande perícia, segurança e zelo, garantindo o cumprimento de todas as missões atribuídas de modo irrepreensível. Elemento disciplinado e discreto, pautou sempre a sua conduta por elevada sensatez e simpatia.
 
-O assistente operacional João Patrício, dotado de uma sólida formação cívica, lidou com todas as situações previstas e imprevistas demonstrando capacidade de adaptação, inabalável lealdade e alto sentido do dever. Merece especial destaque a sua ação no apoio à preparação e realização das deslocações para os mais diversos eventos, cerimónias e atividades públicas, tendo ficado patente o seu elevado profissionalismo e abnegação.
+O assistente operacional [nome], dotado de uma sólida formação cívica, lidou com todas as situações previstas e imprevistas demonstrando capacidade de adaptação, inabalável lealdade e alto sentido do dever. Merece especial destaque a sua ação no apoio à preparação e realização das deslocações para os mais diversos eventos, cerimónias e atividades públicas, tendo ficado patente o seu elevado profissionalismo e abnegação.
 
-Pelo exposto, é de inteira justiça manifestar o meu reconhecimento público pelos serviços prestados pelo assistente operacional João Patrício, pela sua elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, devendo os serviços por si prestados ser reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelo exposto, é de inteira justiça manifestar o meu reconhecimento público pelos serviços prestados pelo assistente operacional [nome], pela sua elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, devendo os serviços por si prestados ser reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dre/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao assistente operacional João Carlos Paixão Patrício.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dre/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao assistente operacional [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

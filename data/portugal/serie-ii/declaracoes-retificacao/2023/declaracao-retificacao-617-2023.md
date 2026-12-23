@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 617/2023
 
-Por ter sido publicado com inexatidão o [Aviso n.º 11804/2023](https://diariodarepublica.pt/dr/detalhe/aviso/11804-2023-214618900), publicado no Diário da República, 2.ª série, n.º 119, de 21 de junho de 2023, procede-se à sua retificação: onde se lê «Teresa Isabel Azevedo Ferreira Trancoso Gonçalves, para a posição 6.ª e nível 32» deve ler-se «Teresa Isabel Azevedo Ferreira Trancoso Gonçalves, Técnico Superior, para a posição 6.ª e nível 32» e onde se lê «Luís Miguel Caetano David, Assistente Técnico, para a posição 3.ª e nível 20» deve ler-se «Luís Miguel Caetano David, Coordenador Técnico, para a posição 3.ª e nível 20».
+Por ter sido publicado com inexatidão o [Aviso n.º 11804/2023](https://diariodarepublica.pt/dr/detalhe/aviso/11804-2023-214618900), publicado no Diário da República, 2.ª série, n.º 119, de 21 de junho de 2023, procede-se à sua retificação: onde se lê «[nome], para a posição 6.ª e nível 32» deve ler-se «[nome], Técnico Superior, para a posição 6.ª e nível 32» e onde se lê «[nome], Assistente Técnico, para a posição 3.ª e nível 20» deve ler-se «[nome], Coordenador Técnico, para a posição 3.ª e nível 20».
 
 19 de julho de 2023. - O Presidente da Câmara Municipal, Jorge Manuel Fernandes de Abreu.
 

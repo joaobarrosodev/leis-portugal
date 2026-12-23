@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ validation:
 
 # Regulamento n.º 484/2019
 
-Ana Lisa Rocha Moutinho, Vice-Presidente da Escola Superior de Negócios Atlântico, vem, no âmbito das suas competências, e sob proposta dos órgãos legais e estatutariamente competente dar a conhecer o novo Regulamento do Estudante Internacional, considerando as alterações introduzidas ao [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, diploma que regula o Estatuto do Estudante Internacional, pelo [Decreto-Lei n.º 62/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2018-115924012), de 06 de agosto.
+[nome], Vice-Presidente da Escola Superior de Negócios Atlântico, vem, no âmbito das suas competências, e sob proposta dos órgãos legais e estatutariamente competente dar a conhecer o novo Regulamento do Estudante Internacional, considerando as alterações introduzidas ao [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, diploma que regula o Estatuto do Estudante Internacional, pelo [Decreto-Lei n.º 62/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2018-115924012), de 06 de agosto.
 
 21 de novembro de 2018. - A Vice-Presidente da Escola Superior de Negócios Atlântico, Ana Lisa Rocha Moutinho.
 

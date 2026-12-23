@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2154258:por
 title: Portaria n.º 67/2008
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ TPAA 043323-D Rui Alberto Gomes Bento Roque
+summary: Promoção ao posto de TCOR do MAJ TPAA [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,12 +94,12 @@ Quadro de Oficiais TPAA
 
 Tenente-coronel:
 
-MAJ TPAA Q 043323-D Rui Alberto Gomes Bento Roque - DP.
+MAJ TPAA Q [número] [nome] - DP.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TPAA 037529-C Jorge Manuel da Graça Vieira, verificada em 24 de Dezembro de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TPAA [número] [nome], verificada em 24 de Dezembro de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 24 de Dezembro de 2007.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do nº 1 do artigo 12º do Decreto-Lei nº 328/99, de 18 de Agosto.
 
-26 de Dezembro de 2007. - O Comandante, por delegação do Chefe do Estado-Maior da Força Aérea, Victor Manuel Lourenço Morato, TGEN/PILAV.
+26 de Dezembro de 2007. - O Comandante, por delegação do Chefe do Estado-Maior da Força Aérea, [nome], TGEN/PILAV.

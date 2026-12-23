@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -345,9 +347,9 @@ k) Certidão comprovativa de não dívida à Segurança Social e de não dívida
 | APARO - Associação de Pensionistas Aposentados e Reformados do Oeste | Guia | Guia |
 | Associação de Promoção Social, Desportiva Recreativa e Cultural de Moita do Boi | Moita do Boi | Louriçal |
 | ARCUDE - Associação Recreativa Cultural e Desportiva do Grou | Grou | Guia |
-| CATL - AE Guia - Caritas Coimbra | Coimbra | Santo António dos Olivais |
+| CATL - AE Guia - [nome] | Coimbra | Santo António dos Olivais |
 | Cercipom - Cooperativa de Ensino e Reabilitação de Cidadãos Inadaptados de Pombal - Centro de Atividades e Capacitação para a Inclusão Social (CACI) e Lar Residencial | Guia | Guia |
-| Centro de Dia Maris Stella - Centro Social e Paroquial da Ilha - Obra Social da Sagrada Família | Guia | Ilha |
+| Centro de Dia [nome] - Centro Social e Paroquial da Ilha - Obra Social da Sagrada Família | Guia | Ilha |
 | Centro Recreativo Folclórico e Artístico de Antões | Antões | Guia |
 | CKG - Clube de Karate-Do de Guia | Guia | Guia |
 | CLUCAPO - Clube de Caçadores e Pescadores do Oeste | Guia | Guia |

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2262900:por
 title: Portaria n.º 17/2011
 short_title: null
-summary: Promove ao posto de primeiro-tenente da classe de médicos navais o segundo-tenente Gabriel Manuel Paiva de Oliveira
+summary: Promove ao posto de primeiro-tenente da classe de médicos navais o segundo-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Portaria n.º 17/2011
 
-Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de primeiro-tenente em conformidade com o previsto na alínea d) do artigo 216.º do mesmo Estatuto, o segundo-tenente da classe de Médicos Navais 20799, Gabriel Manuel Paiva de Oliveira (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Outubro de 2009, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocado no 1.º escalão do novo posto.
+Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de primeiro-tenente em conformidade com o previsto na alínea d) do artigo 216.º do mesmo Estatuto, o segundo-tenente da classe de Médicos Navais [número], [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Outubro de 2009, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocado no 1.º escalão do novo posto.
 
-Este oficial uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda da 20599 primeiro-tenente da classe de Médicos Navais André Aires Ferreira de Barros e à direita do 20299 primeiro-tenente da classe de Médicos Navais Gonçalo dos Santos Matias.
+Este oficial uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda da [número] primeiro-tenente da classe de Médicos Navais [nome] e à direita do [número] primeiro-tenente da classe de Médicos Navais [nome].
 
 14-12-2010. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

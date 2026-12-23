@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,30 +86,30 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente em conformidade com o previsto na alínea e) do artigo 216º do mesmo Estatuto, os seguintes subtenentes da classe de Serviço Técnico:
 
-6300391 Sérgio Manuel Damião Lopes
+[número] [nome]
 
-6301091 Romão Carlos Falcão dos Santos
+[número] [nome]
 
-851388 Paulo Jorge Gomes Lopes
+[número] [nome]
 
-6201891 Paulo Alexandre de Sousa Falé
+[número] [nome]
 
-901488 José Duarte Coelho Paixão
+[número] [nome]
 
-708390 José Luís de Figueiredo Pereira
+[número] [nome]
 
-635694 João Miguel Almeida Abrantes
+[número] [nome]
 
-909290 Arlindo Esteves Gameiro
+[número] [nome]
 
-6202091 Samuel Marcos Moreira Pereira
+[número] [nome]
 
-335989 José Augusto Cabete de Oliveira
+[número] [nome]
 
-900590 Ilídio António Dionísio Nunes
+[número] [nome]
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56º e 227º do mencionado Estatuto, a contar de 01 de Outubro de 2007, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do número 1 do artigo 175º e para efeitos do número 2 do artigo 68º, ambos do mesmo Estatuto, ficando colocados no 1º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados, à esquerda do 352290 segundo-tenente da classe de Serviço Técnico Pedro Jorge Alves Estrada.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados, à esquerda do [número] segundo-tenente da classe de Serviço Técnico [nome].
 
 17 de Dezembro de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1744813:por
 title: Deliberação n.º 629/2008
 short_title: null
-summary: Nomeação de Bárbara Maria Rodrigues Xavier como chefe de serviço de medicina interna
+summary: Nomeação de [nome] como chefe de serviço de medicina interna
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração, de 06/02/2008:
 
-Bárbara Maria Rodrigues Xavier, nomeada com a categoria de Chefe de Serviço de Medicina Interna, da carreira médica hospitalar, do ex-quadro de pessoal deste Hospital, mediante prévia aprovação em concurso, ficando exonerada do lugar que ocupava anteriormente.
+[nome], nomeada com a categoria de Chefe de Serviço de Medicina Interna, da carreira médica hospitalar, do ex-quadro de pessoal deste Hospital, mediante prévia aprovação em concurso, ficando exonerada do lugar que ocupava anteriormente.
 
 A nomeação é definitiva e feita de acordo com a alínea c) do n.º 1, artigo 23º e artigos 30º e 31º. do Dec.-Lei n.º 73/90, de 6 de Março.
 

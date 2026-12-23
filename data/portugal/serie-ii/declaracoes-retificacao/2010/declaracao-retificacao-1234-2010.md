@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ Declaração de rectificação n.º 1234/2010
 
 Por despacho do inspector-geral do Trabalho, de 11 de Março de 2010, foi alterado o júri do procedimento concursal comum para o recrutamento de um posto de trabalho na carreira/categoria de técnico superior para a área de relações internacionais, publicado no Diário da República, 2.ª série, n.º 3, de 6 de Janeiro de 2010, de p. 384 a p. 386, que passa a ter a seguinte constituição:
 
-«Presidente - Rosalinda Maria Nunes da Cunha Gomes Rodrigues da Silva, chefe de divisão.
+«Presidente - [nome], chefe de divisão.
 
-1.ª vogal efectiva - Maria Isabel Cabral Cordovil, técnica superior, que substitui a presidente nas suas faltas e impedimentos.
+1.ª vogal efectiva - [nome], técnica superior, que substitui a presidente nas suas faltas e impedimentos.
 
-2.ª vogal efectiva - Helena Maria Paiva e Serra, directora.
+2.ª vogal efectiva - [nome], directora.
 
-1.ª vogal suplente - Maria José Vieira Gomes Cruz Cesário Cardoso, subdirectora.
+1.ª vogal suplente - [nome], subdirectora.
 
-2.ª vogal suplente - Ana Paula Carvalho de Oliveira Serrano Faria Marques, técnica superior.»
+2.ª vogal suplente - [nome], técnica superior.»
 
 11 de Junho de 2010. - A Subinspectora-Geral, Isabel Maria Canha Delgado Figueiredo Vilar.
 

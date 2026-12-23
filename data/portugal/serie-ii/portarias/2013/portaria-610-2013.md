@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1315037:por
 title: Portaria n.º 610/2013
 short_title: null
-summary: Nomeia o capitão-de-fragata da classe de marinha Artur Manuel Simas Silva para o cargo de capitão do porto da Póvoa
-  de Varzim e de Vila do Conde
+summary: Nomeia o capitão-de-fragata da classe de marinha [nome] para o cargo de capitão do porto da Póvoa de Varzim e de
+  Vila do Conde
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 610/2013
 
-Manda o Almirante Autoridade Marítima Nacional, nomear o 26387 Capitão-de-fragata da classe de Marinha Artur Manuel Simas Silva para o cargo de capitão do Porto da Póvoa de Varzim e de Vila do Conde, em substituição do 25087 Capitão-de-fragata da classe de Marinha Humberto Renato da Silva Rocha, que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Manda o Almirante Autoridade Marítima Nacional, nomear o [número] Capitão-de-fragata da classe de Marinha [nome] para o cargo de capitão do Porto da Póvoa de Varzim e de Vila do Conde, em substituição do [número] Capitão-de-fragata da classe de Marinha [nome], que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 9 de setembro de 2013. - O Almirante Autoridade Marítima Nacional, José Carlos Torrado Saldanha Lopes, almirante.
 

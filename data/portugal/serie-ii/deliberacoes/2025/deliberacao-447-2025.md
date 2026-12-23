@@ -4,8 +4,7 @@ id: pt:dre:912293622:por
 title: Deliberação n.º 447/2025
 short_title: null
 summary: Subdelegação de competências do diretor do Departamento de Instalações e Sistemas de Informação do Instituto do Emprego
-  e da Formação Profissional, I. P., no diretor de Serviços de Instalações, licenciado Miguel Correia de Brito e Nunes dos
-  Santos.
+  e da Formação Profissional, I. P., no diretor de Serviços de Instalações, licenciado [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +97,7 @@ validation:
 
 # Deliberação n.º 447/2025
 
-O Diretor do Departamento de Instalações e Sistemas de Informação, o mestre Rodrigo João de Oliveira de Campos Ramos, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 143/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2012-179782), de 11 de julho, na sua redação atual, que aprovou a orgânica do Instituto do Emprego e da Formação Profissional, I. P., abreviadamente designado por IEFP, I. P., e do estabelecido no artigo 46.º do Código do Procedimento Administrativo, no uso das competências delegadas, subdelega no Diretor de Serviços de Instalações, Licenciado Miguel Correia de Brito e Nunes dos Santos, competência para:
+O Diretor do Departamento de Instalações e Sistemas de Informação, o mestre [nome], sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 143/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2012-179782), de 11 de julho, na sua redação atual, que aprovou a orgânica do Instituto do Emprego e da Formação Profissional, I. P., abreviadamente designado por IEFP, I. P., e do estabelecido no artigo 46.º do Código do Procedimento Administrativo, no uso das competências delegadas, subdelega no Diretor de Serviços de Instalações, Licenciado [nome], competência para:
 
 1 - No âmbito geral:
 

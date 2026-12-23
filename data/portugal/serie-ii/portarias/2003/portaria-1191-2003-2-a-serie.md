@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1191/2003 (2.ª série)
 
-Portaria n.º 1191/2003 (2.ª série). - Manda o Chefe do Estado-Marior do Exército reconduzir, nos termos das disposições conjugadas dos artigos 233.º, n.os 1 e 2, 236.º e 237.º, todos do Código de Justiça Militar, na titularidade do cargo de juiz presidente do Tribunal Militar Territorial de Tomar, o COR CAV RES NIM 05887966, Joaquim Canteiro Capão.
+Portaria n.º 1191/2003 (2.ª série). - Manda o Chefe do Estado-Marior do Exército reconduzir, nos termos das disposições conjugadas dos artigos 233.º, n.os 1 e 2, 236.º e 237.º, todos do Código de Justiça Militar, na titularidade do cargo de juiz presidente do Tribunal Militar Territorial de Tomar, o COR CAV RES NIM [número], [nome].
 
 Inicia a comissão de serviço (biénio) em 22 de Setembro de 2003 e termina-a, previsivelmente, em 21 de Setembro de 2005.
 

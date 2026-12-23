@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,34 +88,34 @@ Deliberação n.º 371/2001 - AP. - Por deliberação do conselho de administra�
 
 Com efeitos a 1 de Dezembro de 2000:
 
-Isabel Fernandes da Anunciação.
+[nome].
 
 Com efeitos a 1 de Janeiro de 2001:
 
-Ana Maria Silva Cristina Afonso.
+[nome].
 
-Carla Cristina Rodrigues Ramos.
+[nome].
 
-Carla Sandra Pereira Mendes.
+[nome].
 
-Carlos Alberto Mendes Balau.
+[nome].
 
-Florbela Assunção Queiroz Durão.
+[nome].
 
-José Emanuel da Fonseca Conceição Santos.
+[nome].
 
-Luís Miguel Guerreiro Lourenço.
+[nome].
 
-Maria Antónia Agostinho Moedas Araújo.
+[nome].
 
-Maria Dulce Pereira Santos.
+[nome].
 
-Sandra Isabel Domingos Leitão Pereira.
+[nome].
 
-Sofia Alexandra Domingos Baptista.
+[nome].
 
 Com efeitos a 1 de Fevereiro de 2001:
 
-Ana Maria Teixeira Andrade Quintal.
+[nome].
 
 19 de Janeiro de 2001. - O Administrador Hospitalar, Carlos Viegas.

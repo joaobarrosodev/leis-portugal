@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,15 +102,15 @@ Mais foi deliberado aprovar a proposta de procedimento, da qual faz parte o cade
 
 Na proposta de procedimento aprovada, encontra-se designado, para condução do procedimento, o seguinte Júri:
 
-Presidente - José Fernandes, chefe de divisão Serviços Municipais e Ambiente
+Presidente - [nome], chefe de divisão Serviços Municipais e Ambiente
 
-1.º vogal - Neuza José dos Reis Morins, chefe de divisão de Economia e Finanças
+1.º vogal - [nome], chefe de divisão de Economia e Finanças
 
-2.º vogal - Patrícia Alexandra Vala Carreira, técnica superior do Ambiente.
+2.º vogal - [nome], técnica superior do Ambiente.
 
-1.º vogal suplente - Eng.ª Marina do Carmo Carreira
+1.º vogal suplente - Eng.ª [nome]
 
-2.º vogal suplente - Eng.º Paulo Jorge Conceição Pinto
+2.º vogal suplente - Eng.º [nome]
 
 Nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, serão convidadas as seguintes entidades:
 

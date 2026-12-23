@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Subdelegação de competências da vogal executiva do conselho de administração no Diretor do Serviço de Gestão Financeira
 
-Nos termos dos artigos 44.º a 49.º do Código do Procedimento Administrativo e do artigo 71.º, n.º 2, do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, e ao abrigo da delegação de competências conferida pelo Conselho de Administração da Unidade Local de Saúde de Lisboa Ocidental, E. P. E. (ULSLO), em 2 de fevereiro de 2024, subdelego no Diretor do Serviço de Gestão Financeira, Dr. Sérgio Paulo da Conceição Vicente, as seguintes competências, no âmbito das funções do respetivo serviço e de acordo com a legislação e regulamentação aplicáveis:
+Nos termos dos artigos 44.º a 49.º do Código do Procedimento Administrativo e do artigo 71.º, n.º 2, do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, e ao abrigo da delegação de competências conferida pelo Conselho de Administração da Unidade Local de Saúde de Lisboa Ocidental, E. P. E. (ULSLO), em 2 de fevereiro de 2024, subdelego no Diretor do Serviço de Gestão Financeira, Dr. [nome], as seguintes competências, no âmbito das funções do respetivo serviço e de acordo com a legislação e regulamentação aplicáveis:
 
 a) Emitir notificações para cobrança de valores devidos à ULS Lisboa Ocidental, E. P. E.;
 

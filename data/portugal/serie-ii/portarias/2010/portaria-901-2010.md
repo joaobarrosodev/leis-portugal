@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1574735:por
 title: Portaria n.º 901/2010
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ TPAA 045045-G, Alcides Manuel Lopes de Oliveira
+summary: Promoção ao posto de TCOR do MAJ TPAA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,14 +98,14 @@ Quadro de Oficiais TPAA
 
 Tenente-coronel:
 
-MAJ TPAA Q045045-G, Alcides Manuel Lopes de Oliveira - SAF
+MAJ TPAA Q045045-G, [nome] - SAF
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TPAA 018296-G Manuel Francisco Afonso Domingos, verificada em 17 Out. 2010.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TPAA [número] [nome], verificada em 17 Out. 2010.
 
 Conta a antiguidade e os efeitos administrativos desde 17 Out. 2010.
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 Out.
 
-Alfragide, 17 de Outubro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Alfragide, 17 de Outubro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 203975168

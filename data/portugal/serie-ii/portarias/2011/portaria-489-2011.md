@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 # Portaria n.º 489/2011
 
-Declara-se que fica sem efeito a transição para a reforma nos termos da alínea c) do n.º 1 do Artigo 159.º do EMFAR, conjugado com o Dec Lei n.º 166/05 do MGen NIM 60011068 João Gilberto Mascarenhas Souza Soares da Motta, constante da Portaria n.º 90/2011 Publicado no Diário da República, 2.ª série, n.º 06 de 10 de Janeiro de 2011, em virtude de ter sido revogado o acto que lhe concedeu a reforma.
+Declara-se que fica sem efeito a transição para a reforma nos termos da alínea c) do n.º 1 do Artigo 159.º do EMFAR, conjugado com o Dec Lei n.º 166/05 do MGen NIM [número] [nome], constante da Portaria n.º 90/2011 Publicado no Diário da República, 2.ª série, n.º 06 de 10 de Janeiro de 2011, em virtude de ter sido revogado o acto que lhe concedeu a reforma.
 
-04 de Abril de 2011. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, Jorge Ferreira de Brito, COR INF.
+04 de Abril de 2011. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, [nome], COR INF.
 
 204550989

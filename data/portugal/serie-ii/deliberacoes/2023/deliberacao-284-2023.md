@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 284/2023
 
-Nos termos e ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e no uso da faculdade conferida pelo n.º 3 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e de harmonia com o disposto na alínea c), do n.º 1 do artigo 12.º da Portaria n.º 60/2021, de 16 de março, o Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., por deliberação datada de 02 de fevereiro de 2023, designa o licenciado Paulo Filipe de Almeida e Silva Diz, Diretor Executivo do Agrupamento de Centros de Saúde de Entre Douro e Vouga II - Aveiro Norte, para a direção do Centro Académico Clínico Egas Moniz.
+Nos termos e ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e no uso da faculdade conferida pelo n.º 3 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e de harmonia com o disposto na alínea c), do n.º 1 do artigo 12.º da Portaria n.º 60/2021, de 16 de março, o Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., por deliberação datada de 02 de fevereiro de 2023, designa o licenciado [nome], Diretor Executivo do Agrupamento de Centros de Saúde de Entre Douro e Vouga II - Aveiro Norte, para a direção do Centro Académico Clínico Egas Moniz.
 
 A presente deliberação produz efeitos desde a data de produção de efeitos do despacho de designação do dirigente para a direção executiva do ACES Aveiro Norte, ficando por este meio ratificados todos os atos que no âmbito destas competências tenham, entretanto, sido praticados.
 

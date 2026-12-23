@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 112/2006
 
-Para os devidos efeitos, declara-se que Joana Margarida Valente Couto da Costa Abreu, 1.ª classificada no concurso interno de acesso limitado para a categoria de técnico superior de 1.ª classe do quadro do ex-Centro Nacional de Informação Geográfica, aberto por aviso afixado em 3 de Novembro de 2005, é retirada da lista de classificação final por ter recusado o provimento no lugar.
+Para os devidos efeitos, declara-se que [nome], 1.ª classificada no concurso interno de acesso limitado para a categoria de técnico superior de 1.ª classe do quadro do ex-Centro Nacional de Informação Geográfica, aberto por aviso afixado em 3 de Novembro de 2005, é retirada da lista de classificação final por ter recusado o provimento no lugar.
 
 4 de Julho de 2006. - O Presidente, Arménio dos Santos Castanheira.

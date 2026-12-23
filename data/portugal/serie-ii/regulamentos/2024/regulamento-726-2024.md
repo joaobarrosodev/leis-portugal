@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -266,7 +268,7 @@ i) Vendedor Ambulante - a pessoa singular ou coletiva que exerce de forma habitu
 
 Serão organizadas anualmente na área do Município de Castro Verde, as seguintes feiras:
 
-a) Feira de São Sebastião ou do Pau Roxo, em Castro Verde, no dia 20 de janeiro;
+a) Feira de São Sebastião ou do [nome], em Castro Verde, no dia 20 de janeiro;
 
 b) Feira de Maio, em Castro Verde, no dia 5 de maio;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Por ter saído inexata a publicação no Diário da República, 2.ª série, n.�
 | Nome | Data de nascimento |
 | --- | --- |
 | […] | […] |
-| Rodrigo Vinicius Pereira Sagaz de Camargo | 28/01/1987 |
+| [nome] | [data] |
 | […] | […] |
 
 deve ler-se:
@@ -108,7 +110,7 @@ deve ler-se:
 | Nome | Data de nascimento |
 | --- | --- |
 | […] | […] |
-| Rodrigo Vinicius Pereira Sagaz de Camargo | 28/01/1997 |
+| [nome] | [data] |
 | […] | […] |
 
 15 de novembro de 2024. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.

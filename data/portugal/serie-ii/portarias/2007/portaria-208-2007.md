@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1919565:por
 title: Portaria n.º 208/2007
 short_title: null
-summary: Extinção da Fundação Infante D. Pedro
+summary: Extinção da Fundação [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,10 +91,10 @@ validation:
 
 Nos termos do disposto no artigo 192.º, n.º 2, alínea a), do Código Civil, as fundações podem ser extintas pela entidade competente para o respectivo reconhecimento quando o seu fim se haja tornado impossível.
 
-Considerando que, efectivamente, se tornou impossível a prossecução dos fins estatutários da Fundação Infante D. Pedro, determino a sua extinção, ao abrigo da norma do Código Civil anteriormente citada e no uso dos poderes que me são conferidos por despacho de delegação de competências n.º 10 493/2005 (2.ª série), de 24 de Abril, publicado no Diário da República, 2.ª série, n.º 91, de 11 de Maio de 2005.
+Considerando que, efectivamente, se tornou impossível a prossecução dos fins estatutários da Fundação [nome], determino a sua extinção, ao abrigo da norma do Código Civil anteriormente citada e no uso dos poderes que me são conferidos por despacho de delegação de competências n.º 10 493/2005 (2.ª série), de 24 de Abril, publicado no Diário da República, 2.ª série, n.º 91, de 11 de Maio de 2005.
 
-Nos termos da última parte do artigo 193.º do Código Civil, nomeio como membros da comissão liquidatária o Prof. Doutor Rui de Alarcão, indicado pela Fundação Infante D. Pedro, o Dr. Carlos Manuel de Sousa Encarnação, indicado pela Câmara Municipal de Coimbra, e a sociedade Cravo, Fortes, Antão & Associados, SROC, representada pelo Dr. Domingos José da Silva Cravo, por mim indicada, que praticarão os actos meramente conservatórios, os actos necessários à liquidação do património fundacional e à ultimação dos negócios pendentes.
+Nos termos da última parte do artigo 193.º do Código Civil, nomeio como membros da comissão liquidatária o Prof. [nome], indicado pela Fundação [nome], o Dr. [nome], indicado pela Câmara Municipal de Coimbra, e a sociedade [nome], Fortes, Antão & Associados, SROC, representada pelo Dr. [nome], por mim indicada, que praticarão os actos meramente conservatórios, os actos necessários à liquidação do património fundacional e à ultimação dos negócios pendentes.
 
-O remanescente do património fundacional deverá reverter para a entidade instituidora, Câmara Municipal de Coimbra, em cumprimento do disposto no n.º 2 do artigo 20.º dos estatutos da Fundação Infante D. Pedro e 1.ª parte do n.º 2 do artigo 160.º do Código Civil.
+O remanescente do património fundacional deverá reverter para a entidade instituidora, Câmara Municipal de Coimbra, em cumprimento do disposto no n.º 2 do artigo 20.º dos estatutos da Fundação [nome] e 1.ª parte do n.º 2 do artigo 160.º do Código Civil.
 
 30 de Janeiro de 2007. - O Subsecretário de Estado da Administração Interna, Fernando António Portela Rocha de Andrade.

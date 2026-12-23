@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -372,6 +374,6 @@ O/a Diretor e a Direção eleitos do CIEG tomam posse perante o/a Presidente do 
 
 Parecer favorável do Conselho Científico em 6 de fevereiro de 2020.
 
-Aprovado pelo Presidente do ISCSP, Professor Associado com Agregação, Ricardo Ramos Pinto em 23 de dezembro de 2020.
+Aprovado pelo Presidente do ISCSP, Professor Associado com Agregação, [nome] em 23 de dezembro de 2020.
 
 313874364

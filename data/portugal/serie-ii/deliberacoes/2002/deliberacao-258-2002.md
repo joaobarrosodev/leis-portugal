@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,6 +104,6 @@ O quadro legal entretanto instituído ([Lei n.º 4/2001](https://diariodarepubli
 
 No uso das competências atribuídas pelo artigo 4.º, n.º 3, da [Lei n.º 4/2001](https://diariodarepublica.pt/dr/detalhe/lei/4-2001-386239), de 23 de Fevereiro, a Alta Autoridade para a Comunicação Social delibera, nos termos do artigo 4.º, n.º 2, da [Lei n.º 4/2001](https://diariodarepublica.pt/dr/detalhe/lei/4-2001-386239), de 23 de Fevereiro, classificar como temática musical a Rádio Regional de Lisboa, S. A.
 
-Esta deliberação foi aprovada por maioria com votos a favor de José Garibaldi (relator), Armando Torres Paulo (presidente), Artur Portela, Sebastião Lima Rego, Fátima Resende, Jorge Pegado Liz e José Manuel Mendes, contra de Maria de Lurdes Monteiro e abstenção de Joel Frederico da Silveira.
+Esta deliberação foi aprovada por maioria com votos a favor de [nome] (relator), [nome] (presidente), [nome], [nome], [nome], [nome], contra de [nome] e abstenção de [nome].
 
 27 de Fevereiro de 2002. - O Presidente, Armando Torres Paulo.

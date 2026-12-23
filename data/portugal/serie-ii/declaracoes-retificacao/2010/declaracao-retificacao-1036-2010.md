@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ Nesta conformidade, procede-se à republicação nos seguintes termos:
 
 5 - Âmbito de recrutamento - pelo despacho do Secretário de Estado da Administração Pública n.º 169/2009/SEAP, de 11 de Fevereiro, sobre o qual o Ministro de Estado e das Finanças exarou despacho de concordância com o n.º 121/09/MEF, de 27 de Fevereiro, nos termos do n.º 6 do artigo 6.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, foi autorizado o recrutamento de entre pessoas com relação jurídica de emprego público por tempo determinado ou determinável ou sem relação jurídica de emprego público previamente estabelecida.
 
-6 - Local de trabalho: GPEARI/MCTES, sito na Rua das Praças, 13-B, Lisboa.
+6 - Local de trabalho: GPEARI/MCTES, sito na Rua [morada], Lisboa.
 
 7 - Nível habilitacional e caracterização do posto de trabalho a ocupar:
 
@@ -211,7 +213,7 @@ CF = 70 % AC + 30 % EPS = 100 %
 
 21 - Composição do júri:
 
-21.1 - O júri do concurso é presidido pelo director de serviços José Alexandre Silva Paredes, tendo como vogais efectivos a técnica superior Joana Netto de Miranda Duarte e o técnico superior Nélson Lourenço e como suplentes a técnica superior Aldina Martins Carvalho e a directora de serviços Elisa Maria Gonzalez Parada.
+21.1 - O júri do concurso é presidido pelo director de serviços [nome], tendo como vogais efectivos a técnica superior [nome] e o técnico superior [nome] e como suplentes a técnica superior [nome] e a directora de serviços [nome].
 
 21.2 - O presidente do júri será substituído, nas suas faltas e impedimentos, pelo vogal efectivo identificado em primeiro lugar.
 

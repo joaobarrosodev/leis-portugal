@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 549/2025/2
 
-Considerando que o Despacho n.º 1371/2025, de 30 de janeiro, que exonera, a seu pedido, o técnico especialista Doutor Ricardo Manuel de Magalhães Pinheiro Alves das funções de assessoria financeira do Gabinete do Secretário de Estado Adjunto e da Defesa Nacional, contém uma inexatidão no seu n.º 2, ao abrigo do disposto do artigo 174.º do Código do Procedimento Administrativo, determino o seguinte:
+Considerando que o Despacho n.º 1371/2025, de 30 de janeiro, que exonera, a seu pedido, o técnico especialista [nome] das funções de assessoria financeira do Gabinete do Secretário de Estado Adjunto e da Defesa Nacional, contém uma inexatidão no seu n.º 2, ao abrigo do disposto do artigo 174.º do Código do Procedimento Administrativo, determino o seguinte:
 
 1 - Onde se lê «O presente despacho produz efeitos a 13 de janeiro de 2025» deve ler-se «O presente despacho produz efeitos a 14 de janeiro de 2025».
 

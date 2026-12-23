@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205639925:por
 title: Despacho n.º 55/2023
 short_title: null
-summary: Designa como adjunto do Gabinete da Secretária de Estado das Pescas o licenciado António José Luz Teixeira de Almeida
+summary: Designa como adjunto do Gabinete da Secretária de Estado das Pescas o licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Despacho n.º 55/2023
 
-1 - Ao abrigo do disposto na alínea b) do n.º 1 do artigo 3.º, nos n.os 1, 2 e 3 do artigo 11.º e do artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como adjunto do meu Gabinete, o licenciado António José Luz Teixeira de Almeida, técnico superior do mapa de pessoal do Instituto de Financiamento da Agricultura e Pescas, IFAP, I. P., com efeitos a 2 de novembro de 2022.
+1 - Ao abrigo do disposto na alínea b) do n.º 1 do artigo 3.º, nos n.os 1, 2 e 3 do artigo 11.º e do artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como adjunto do meu Gabinete, o licenciado [nome], técnico superior do mapa de pessoal do Instituto de Financiamento da Agricultura e Pescas, IFAP, I. P., com efeitos a 2 de novembro de 2022.
 
 2 - O designado substitui o chefe do Gabinete nas suas ausências e impedimentos, nos termos do disposto do n.º 4 do artigo 5.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro.
 
@@ -104,28 +106,6 @@ validation:
 
 Nota curricular
 
-António José Luz Teixeira de Almeida.
-
-Nascimento: [data].
-
-Habilitações académicas:
-
-Licenciatura em Direito (menção jurídico-jurídicas) - Faculdade de Direito da Universidade de Lisboa;
-
-Pós-graduação Ciências Jurídico-Ambientais - Faculdade de Direito da Universidade de Lisboa.
-
-Experiência profissional:
-
-Advocacia - (inscrição suspensa - artigo 82.º da [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro);
-
-Técnico superior no Instituto de Financiamento da Agricultura e Pescas, IFAP, I. P. - funções na Direção Jurídica;
-
-Técnico especialista no Gabinete do Secretário de Estado Adjunto, da Agricultura e das Pescas no XVII Governo Constitucional;
-
-Técnico especialista no Gabinete do Secretário de Estado da Agricultura e Pescas no XVIII Governo Constitucional;
-
-Adjunto no Gabinete do Secretário de Estado da Agricultura e Alimentação no XXI Governo Constitucional;
-
-Técnico superior no Instituto da Vinha e do Vinho IVV, I. P. (em mobilidade) - funções de apoio ao conselho diretivo.
+[…]
 
 316001471

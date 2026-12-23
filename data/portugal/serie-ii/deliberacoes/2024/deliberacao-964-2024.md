@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Alteração à [Deliberação n.º 445/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/445-2024-859718352), publicada no Diário da República n.º 70, 2.ª série, de 9 de abril de 2024, de delegação de competências do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
 
-Ao abrigo das disposições conjugadas do artigo 44.º do Código do Procedimento Administrativo e do n.º 2 do artigo 9.º do anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, que aprova a Lei Orgânica das Comissões de Coordenação e Desenvolvimento Regional, I. P., o Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P., na sequência da avocação de competências constante da reunião de 13 de abril de 2024, e atentas as competências previstas nos respetivos Estatutos, aprovados em anexo à Portaria n.º 405/2023, de 5 de dezembro, delega, sem prejuízo de posterior avocação e com a faculdade de subdelegação, respetivamente, na Presidente, Dra. Isabel Damasceno, no Vice-Presidente, Professor Doutor Eduardo Anselmo Castro e no Vice-Presidente, Dr. José Morgado Ribeiro, as seguintes competências, alterando a sua [Deliberação n.º 445/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/445-2024-859718352), publicada no Diário da República n.º 70, 2.ª série, de 9 de abril de 2024:
+Ao abrigo das disposições conjugadas do artigo 44.º do Código do Procedimento Administrativo e do n.º 2 do artigo 9.º do anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, que aprova a Lei Orgânica das Comissões de Coordenação e Desenvolvimento Regional, I. P., o Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P., na sequência da avocação de competências constante da reunião de 13 de abril de 2024, e atentas as competências previstas nos respetivos Estatutos, aprovados em anexo à Portaria n.º 405/2023, de 5 de dezembro, delega, sem prejuízo de posterior avocação e com a faculdade de subdelegação, respetivamente, na Presidente, Dra. [nome], no Vice-Presidente, Professor Doutor [nome] e no Vice-Presidente, Dr. [nome], as seguintes competências, alterando a sua [Deliberação n.º 445/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/445-2024-859718352), publicada no Diário da República n.º 70, 2.ª série, de 9 de abril de 2024:
 
 1 - [...]
 

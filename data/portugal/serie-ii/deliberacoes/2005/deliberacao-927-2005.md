@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 # Deliberação n.º 927/2005
 
-Deliberação n.º 927/2005. - A empresa MEPHA - Investigação, Desenvolvimento e Fabricação Farmacêutica, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Aciclovir Mepha, 200 mg, comprimidos, Aciclovir Mepha, 400 mg, comprimidos, e Aciclovir Mepha, 800 mg, comprimidos, consubstanciada na autorização com os registos n.os 2998888, 4502886, 4502985, 2998987, 4503082, 4503181, 2999084, 4503280 e 4503389, concedida em 28 de Setembro de 1999, e para a qual solicitou a revogação das respectivas AIM.
+Deliberação n.º 927/2005. - A empresa MEPHA - Investigação, Desenvolvimento e Fabricação Farmacêutica, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], 200 mg, comprimidos, [nome], 400 mg, comprimidos, e [nome], 800 mg, comprimidos, consubstanciada na autorização com os registos n.os [número], [número], [número], [número], [número], 4503181, 2999084, 4503280 e 4503389, concedida em 28 de Setembro de 1999, e para a qual solicitou a revogação das respectivas AIM.
 
-Assim, nos termos das disposições conjugadas do artigo 15.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com a redacção introduzida pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, o conselho de administração do INFARMED delibera revogar as AIM dos medicamentos Aciclovir Mepha, 200 mg, comprimidos, Aciclovir Mepha, 400 mg, comprimidos, e Aciclovir Mepha, 800 mg, comprimidos, e, em consequência, anular os respectivos registos no INFARMED, devendo os serviços competentes actuar em conformidade com a presente deliberação, praticando todos os actos conducentes à sua plena concretização.
+Assim, nos termos das disposições conjugadas do artigo 15.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com a redacção introduzida pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, o conselho de administração do INFARMED delibera revogar as AIM dos medicamentos [nome], 200 mg, comprimidos, [nome], 400 mg, comprimidos, e [nome], 800 mg, comprimidos, e, em consequência, anular os respectivos registos no INFARMED, devendo os serviços competentes actuar em conformidade com a presente deliberação, praticando todos os actos conducentes à sua plena concretização.
 
 9 de Junho de 2005. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente.

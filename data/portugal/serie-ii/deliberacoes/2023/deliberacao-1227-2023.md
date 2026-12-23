@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,10 +104,10 @@ Nos termos do disposto no n.º 3 do artigo 95.º do Regime Jurídico das Institu
 | Unidade Orgânica \| Serviço \|Projeto ou Atividade | Responsável | Forma de constituição | Valor anual<br>-<br>(euros) | Valor inicial<br>-<br>(euros) |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
-| IT0285 - Campus Figueira 2023. | Dr. Nuno Ricardo Furtado Dias Mendonça... | Cheque... | 5 000 | 500 |
-| Projeto MIA Portugal... | Dr.ª Ana Sofia Paulo Varanda... | Cheque... | 2 500 | 1000 |
-| IT0139 - Análises COVID -Laboratório UC. | Prof. Doutora Ana Miguel Duarte Matos Silva... | Cheque... | 1 000 | 100 |
-| Faculdade de Letras... | Prof. Doutor Albano António Cabral Figueiredo... | Cheque... | 22 000 | 11 500 |
+| IT0285 - Campus Figueira 2023. | Dr. [nome]... | Cheque... | 5 000 | 500 |
+| Projeto [nome]... | Dr.ª [nome]... | Cheque... | 2 500 | 1000 |
+| IT0139 - Análises COVID -Laboratório UC. | Prof. [nome]... | Cheque... | 1 000 | 100 |
+| Faculdade de Letras... | Prof. [nome]... | Cheque... | 22 000 | 11 500 |
 | Total... | 30 500 | 13 100 |  |  |
 
 2 - Autorizar os/as responsáveis identificados/as no número anterior a realizar e pagar despesas através de fundo de maneio constituído, por conta das seguintes rubricas orçamentais:

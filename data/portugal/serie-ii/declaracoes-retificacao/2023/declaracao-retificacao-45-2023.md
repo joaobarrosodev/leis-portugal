@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 45/2023
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 112, de 9 de junho, o Aviso n.º 11848/2022, retifica-se que onde se lê «Alcina Silva Braz - Mobilidade Intercarreiras, tendo-lhe sido atribuída a Posição Remuneratória 2 e Nível Remuneratório 15 da TRU, com efeitos a 1 de Maio de 2015» deve-se ler «Alcina Silva Braz - Mobilidade Intercarreiras, tendo-lhe sido atribuída a Posição Remuneratória 3 e Nível Remuneratório 19 da TRU, com efeitos a 1 de Maio de 2015».
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 112, de 9 de junho, o Aviso n.º 11848/2022, retifica-se que onde se lê «[nome] - Mobilidade Intercarreiras, tendo-lhe sido atribuída a Posição Remuneratória 2 e Nível Remuneratório 15 da TRU, com efeitos a 1 de Maio de 2015» deve-se ler «[nome] - Mobilidade Intercarreiras, tendo-lhe sido atribuída a Posição Remuneratória 3 e Nível Remuneratório 19 da TRU, com efeitos a 1 de Maio de 2015».
 
 3 de janeiro de 2023. - O Primeiro-Secretário Executivo Intermunicipal, Domingos Carvas.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -862,11 +864,11 @@ Unidades funcionais do ACES GL IX
 
 USF Alhmouro - Av.ª Infante D. Henrique, 39-41, 2635-367 Rio de Mouro.
 
-USF da Natividade - Rua Eng.º Santos Nunes, n.º 12/13, 2725-444 Mem Martins.
+USF da Natividade - Rua [morada]/13, [morada] Mem Martins.
 
-USF - Albasaúde - Bairro da Tabaqueira, Albarraque, 2635-101 Rio de Mouro.
+USF - Albasaúde - Bairro da Tabaqueira, Albarraque, [morada] Rio de Mouro.
 
-UCSP - Rio Mouro -Av.ª Infante D. Henrique, 39-41, 2635-367 Rio de Mouro.
+UCSP - [nome] -Av.ª Infante D. Henrique, 39-41, 2635-367 Rio de Mouro.
 
 UCSP - Algueirão - Estrada de Mem Martins, 247, 2725-391 Mem Martins.
 

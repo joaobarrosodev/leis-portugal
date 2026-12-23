@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2655404:por
 title: Portaria n.º 596/2010
 short_title: null
-summary: Passagem à situação de reserva do TCOR INF NIM 17842480, António Sérgio da Costa Santos
+summary: Passagem à situação de reserva do TCOR INF NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 596/2010
 
-Manda o Chefe do Estado-Maior do Exército que o TCOR INF NIM 17842480 António Sérgio da Costa Santos, transite para:
+Manda o Chefe do Estado-Maior do Exército que o TCOR INF NIM [número] [nome], transite para:
 
 Situação de reserva nos termos da alínea b) do n.º 1 do Artigo 152.º do EMFAR, conjugado com o n.º 2 do Artigo 3.º do Decreto-Lei n.º 166/05 de 23 de Setembro, devendo ser considerado nesta situação desde 26 de Fevereiro de 2010.
 

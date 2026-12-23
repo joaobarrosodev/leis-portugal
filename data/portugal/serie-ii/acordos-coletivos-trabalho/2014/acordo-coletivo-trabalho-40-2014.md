@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -447,7 +449,7 @@ Angra do Heroísmo, 27 de fevereiro de 2014.
 
 Pela Entidade Empregadora Pública: Sérgio Humberto Rocha de Ávila, Vice-Presidente do Governo Regional - Luís Mendes Cabral, Secretário Regional da Saúde.
 
-Pela Associação Sindical: Jorge Nobre dos Santos, Secretário-Geral da FESAP - José Joaquim Abraão, Vice-Secretário-Geral da FESAP - Francisco José Duarte Pimentel, Secretário Nacional da FESAP.
+Pela Associação Sindical: [nome], Secretário-Geral da FESAP - [nome], Vice-Secretário-Geral da FESAP - [nome], Secretário Nacional da FESAP.
 
 Depositado em 21 de março de 2014, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 41/2014, a fls. 12 do Livro n.º 1.
 

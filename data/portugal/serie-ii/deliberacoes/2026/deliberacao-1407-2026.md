@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Considerando que o artigo 27.º do Estatuto do Pessoal Dirigente dos Serviços e
 
 O Conselho Diretivo, via Deliberação IMT-CD/2026/1794-B, em reunião de 29 de outubro de 2026, deliberou:
 
-1 - Designar, em regime de substituição, de acordo com o estabelecido no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, aplicável aos institutos públicos, por força do disposto no n.º 2 do respetivo artigo 1.º, a mestre Joana Feio Ferreira de Sá, para exercer o cargo de chefe do Departamento de Transporte de Mercadorias, cargo de direção intermédia de 2.º grau, de acordo com o estabelecido no n.º 2 do artigo 10.º da Orgânica do IMT, I. P., aprovada em Anexo ao [Decreto-Lei n.º 179/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2026-1167595460), de 7 de setembro, por reunir os requisitos legais aplicáveis e deter a competência técnica, a aptidão, a experiência profissional e a formação adequadas ao exercício daquele cargo, como evidencia a nota curricular em anexo;
+1 - Designar, em regime de substituição, de acordo com o estabelecido no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, aplicável aos institutos públicos, por força do disposto no n.º 2 do respetivo artigo 1.º, a mestre [nome], para exercer o cargo de chefe do Departamento de Transporte de Mercadorias, cargo de direção intermédia de 2.º grau, de acordo com o estabelecido no n.º 2 do artigo 10.º da Orgânica do IMT, I. P., aprovada em Anexo ao [Decreto-Lei n.º 179/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2026-1167595460), de 7 de setembro, por reunir os requisitos legais aplicáveis e deter a competência técnica, a aptidão, a experiência profissional e a formação adequadas ao exercício daquele cargo, como evidencia a nota curricular em anexo;
 
 2 - Autorizar a ora designada a optar pela remuneração base da categoria de origem;
 
@@ -105,36 +107,6 @@ O Conselho Diretivo, via Deliberação IMT-CD/2026/1794-B, em reunião de 29 de 
 
 Nota curricular
 
-Habilitações Académicas e formação complementar:
-
-Pós-Graduação em Mobilidade do Futuro, ISCTE - Instituto Universitário de Lisboa, 2024 (30 ECTS).
-
-Pós-Graduação em Avaliação e Gestão da Atividade Imobiliária, Coimbra Business School - Instituto Superior de Contabilidade e Administração de Coimbra, frequentada entre 2016 e 2017 (60 ECTS).
-
-Mestrado em Urbanismo e Ordenamento do Território, Instituto Superior Técnico, Universidade de Lisboa, 2013.
-
-Licenciatura em Geografia, Universidade de Lisboa, 2009.
-
-Curso “Efficient and Effective Project Management for EU Funded Projects”, European School Education Platform, Palermo, 2026.
-
-Curso de Avaliação de Máquinas e Equipamentos, Coimbra Business School - Instituto Superior de Contabilidade e Administração de Coimbra, 2020.
-
-Certificado de Competências Pedagógicas (CCP), CAP n.º F607153/2013.
-
-Experiência profissional mais relevante:
-
-Técnica superior na Direção de Serviços de Estudos, Avaliação e Prospetiva do Instituto da Mobilidade e dos Transportes, I. P., com intervenção nas áreas do transporte de mercadorias, logística e digitalização e representação do Instituto junto de instituições, grupos e fóruns europeus e internacionais, designadamente eDANOS, Expert Group on Urban Mobility (EGUM) e União para o Mediterrâneo, na componente da logística. Responsável técnica pela implementação nacional do Regulamento eFTI e por matérias conexas, designadamente e-CMR, fiscalização, ADR e RID. Responsável pela preparação, gestão e acompanhamento de projetos e candidaturas europeias, incluindo eFTI4EU, eFTI4LIVE e eFTIConnect. Assegurou a preparação e o arranque do Plano Nacional de Transporte de Mercadorias e Logística - 2024 a 2026.
-
-Técnica superior no Departamento de Mobilidade e Transportes da Câmara Municipal de Setúbal, onde desenvolveu e acompanhou estudos, planos e projetos nas áreas do planeamento territorial, mobilidade e transportes, incluindo análises custo-benefício, produção de indicadores, análise territorial, de redes e de fluxos e produção de informação de suporte ao planeamento de transportes. Responsável pela monitorização e gestão do contrato de concessão do estacionamento tarifado, nas vertentes técnica, material e financeira. Elaboração de regulamentação municipal nas áreas da mobilidade e dos transportes, designadamente Regulamento Municipal de Utilização e Funcionamento do Interface de Transportes de Setúbal - 2022 a 2023.
-
-Técnica superior no Instituto Nacional para a Reabilitação, I. P., com funções de análise e seleção de candidaturas a investimentos financiados pelo Plano de Recuperação e Resiliência e de acompanhamento técnico da respetiva execução - 2022.
-
-Assessora na Associação Nacional de Avaliadores Imobiliários, responsável pela gestão de projetos cofinanciados pelo Portugal 2020 e COMPETE 2020, designadamente no âmbito do SIAC. Responsável pela representação europeia junto da TEGoVA e pela articulação institucional com a CMVM e o Banco de Portugal, no âmbito da definição de políticas e procedimentos para o setor, bem como pelo apoio técnico na avaliação e gestão de ativos - 2016 a 2021.
-
-Consultora na Ecosphere Consult, na preparação, planeamento e acompanhamento de projetos nas áreas do ambiente, ordenamento do território e desenvolvimento sustentável, incluindo a elaboração de estudos técnicos - 2014 a 2016.
-
-Investigadora da Fundação para a Ciência e a Tecnologia (FCT), no Departamento de Engenharia Florestal da Universidade de Trás-os-Montes e Alto Douro, desenvolvendo atividades de investigação nas áreas do ambiente e gestão florestal, análise estatística e modelação espacial - 2012 a 2014.
-
-Investigadora da Fundação para a Ciência e a Tecnologia (FCT), na Universidade de Coimbra, integrada em projeto de investigação, desenvolvendo atividades de análise de informação geográfica e estatística, modelação espacial e integração de bases de dados - 2011 a 2012.
+[…]
 
 320069495

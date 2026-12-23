@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1779/2002 - AP. - Por despacho da administradora-delegada do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 17 de Julho de 2002, no uso das competências delegadas:
 
-Maria Amélia Lopes Afonso, técnica de 1.ª classe de análises clínicas e saúde pública - passa a licença sem vencimento de longa duração a partir de 2 de Julho de 2002, ao abrigo do artigo 47.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome], técnica de 1.ª classe de análises clínicas e saúde pública - passa a licença sem vencimento de longa duração a partir de 2 de Julho de 2002, ao abrigo do artigo 47.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março. (Isento de declaração de conformidade do Tribunal de Contas.)
 
-22 de Julho de 2002. - O Administrador Hospitalar, J. M. Aguiar Coelho.
+22 de Julho de 2002. - O Administrador Hospitalar, [nome].

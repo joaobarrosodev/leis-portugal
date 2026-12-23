@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,17 +94,17 @@ Assim, onde se lê:
 
 «Foram celebrados contratos de trabalho por tempo indeterminado, com início a 27 de Dezembro de 2010, nos termos da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, para a Posição Remuneratória 3, Nível Remuneratório 3 - 583,58(euro), com os seguintes trabalhadores:
 
-Joaquim Anacleto Alves Rodrigues;
+[nome];
 
-Carlos Paulo de Jesus Sousa Dias.»
+[nome].»
 
 deve ler-se:
 
 «Foram celebrados contratos de trabalho por tempo indeterminado, com início a 27 de Dezembro de 2010, nos termos da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, para a posição remuneratória 2, nível remuneratório 2 - (euro) 532,08, com os seguintes trabalhadores:
 
-Joaquim Anacleto Alves Rodrigues.
+[nome].
 
-Carlos Paulo de Jesus Sousa Dias.»
+[nome].»
 
 12 de Janeiro de 2011. - O Presidente da Câmara, Joaquim Carlos Dias Valente.
 

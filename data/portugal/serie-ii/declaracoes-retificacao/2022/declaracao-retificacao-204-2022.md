@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 204/2022
 
-Por ter sido publicado com inexatidão no [Despacho n.º 2926/2021](https://diariodarepublica.pt/dr/detalhe/despacho/2926-2021-159607161), publicado no Diário da República, 2.ª série, n.º 54, de 18 de março de 2021, dados referentes à homologação da classificação profissional do docente Rui Miguel Alves Coelho de Barros, na sequência da conclusão do Curso de Profissionalização em Serviço, no grupo de recrutamento 550 - Informática, retifica-se que onde se lê «Rui Manuel Alves Coelho de Barros» deve ler-se «Rui Miguel Alves Coelho de Barros».
+Por ter sido publicado com inexatidão no [Despacho n.º 2926/2021](https://diariodarepublica.pt/dr/detalhe/despacho/2926-2021-159607161), publicado no Diário da República, 2.ª série, n.º 54, de 18 de março de 2021, dados referentes à homologação da classificação profissional do docente [nome], na sequência da conclusão do Curso de Profissionalização em Serviço, no grupo de recrutamento 550 - Informática, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 23 de fevereiro de 2022. - A Subdiretora-Geral da Administração Escolar, Joana Maria Cachopas Fialho Gião.
 

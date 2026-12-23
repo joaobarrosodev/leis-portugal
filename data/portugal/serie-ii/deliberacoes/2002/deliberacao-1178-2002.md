@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 # Deliberação n.º 1178/2002
 
-Deliberação n.º 1178/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento -, relativamente ao pedido de transferência formulado pela proprietária da Farmácia Anunciada, sita na Rua do Vigário, 72-74, freguesia de Santo Estêvão, Lisboa, para a Rua de Alfredo Lopes Vilaverde, 17, freguesia de Paço de Arcos, Oeiras, nos termos da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro, e considerando que:
+Deliberação n.º 1178/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento -, relativamente ao pedido de transferência formulado pela proprietária da Farmácia Anunciada, sita na Rua [morada]-74, freguesia de Santo Estêvão, Lisboa, para a Rua [morada], freguesia de Paço de Arcos, Oeiras, nos termos da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro, e considerando que:
 
-Em 27 de Abril de 2001, a proprietária da Farmácia Pinharanda veio, ao abrigo da citada portaria, requerer a transferência da sua farmácia para a mesma Rua de Alfredo Lopes Vilaverde, 15, lojas 2 e 3, freguesia de Paço de Arcos, Oeiras;
+Em 27 de Abril de 2001, a proprietária da Farmácia Pinharanda veio, ao abrigo da citada portaria, requerer a transferência da sua farmácia para a mesma Rua [morada], lojas 2 e 3, freguesia de Paço de Arcos, Oeiras;
 
 A Farmácia Pinharanda tem alvará há mais de cinco anos;
 
@@ -106,8 +108,8 @@ Em sede de audiência prévia a proprietária da Farmácia Anunciada nada disse 
 
 deliberou:
 
-a) Deferir o pedido de autorização de transferência da Farmácia Pinharanda para a Rua de Alfredo Lopes Vilaverde, 15, lojas 2 e 3, freguesia de Paço de Arcos, Oeiras [n.º 16.º, n.º 5, alínea a), da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, aplicável por força do n.º 5.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro, e do n.º 6.º deste mesmo diploma];
+a) Deferir o pedido de autorização de transferência da Farmácia Pinharanda para a Rua [morada], lojas 2 e 3, freguesia de Paço de Arcos, Oeiras [n.º 16.º, n.º 5, alínea a), da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, aplicável por força do n.º 5.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro, e do n.º 6.º deste mesmo diploma];
 
-b) Indeferir, consequentemente, o pedido de transferência para a Rua de Alfredo Lopes Vilaverde, 17, freguesia de Paço de Arcos, Oeiras, formulado por parte da proprietária da Farmácia Anunciada.
+b) Indeferir, consequentemente, o pedido de transferência para a Rua [morada], freguesia de Paço de Arcos, Oeiras, formulado por parte da proprietária da Farmácia Anunciada.
 
 21 de Junho de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1826,7 +1828,7 @@ b) Por cada folha ... 2,59
 
 12.3 - Plantas de condicionantes, por colecção completa ... 14,48
 
-13 - Extractos da planta da RAN, REN e PDM (por cada) ... 2,50
+13 - Extractos da planta da RAN, [nome] (por cada) ... 2,50
 
 14 - Fornecimento de cartografia digital + 15% (custos administrativos):
 

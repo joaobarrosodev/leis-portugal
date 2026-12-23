@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais TS:
 
 Capitão:
 
-CAPG TS Q 072065-J, Amândio Manuel Carvalho de Almeida, BA 5.
+CAPG TS Q [número], [nome], BA 5.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2005.
 
-Fica colocado na respectiva lista de antiguidade à esquerda do CAP TS 040383-A, António José Cunha Correia.
+Fica colocado na respectiva lista de antiguidade à esquerda do CAP TS [número], [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

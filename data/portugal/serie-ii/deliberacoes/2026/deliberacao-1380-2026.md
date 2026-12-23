@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Designação, em regime de substituição, para o cargo de Diretor do Departamen
 
 No âmbito do processo de reestruturação do Instituto de Informática, I. P. e da publicação dos Estatutos através da [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), de 26 de maio, foram criadas as unidades nucleares, entre as quais se encontra o Departamento de Soluções Transversais e Suporte, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente.
 
-Nos termos das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado Sérgio Augusto Bernardes Duarte, para exercer, em regime de substituição, o cargo de Diretor do Departamento de Soluções Transversais e Suporte.
+Nos termos das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado [nome], para exercer, em regime de substituição, o cargo de Diretor do Departamento de Soluções Transversais e Suporte.
 
 A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
@@ -103,8 +105,6 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota Curricular
 
-Sérgio Augusto Bernardes Duarte é Mestre em Sistemas e Tecnologias de Informação pela Universidade de Coimbra e licenciado em Engenharia Informática pelo Instituto Politécnico da Guarda. É Diretor de Departamento no Instituto de Informática, I. P. do MTSSS, onde coordena áreas de transformação digital, incluindo postos de trabalho, automação (RPA), inteligência artificial, contact centers, infraestruturas tecnológicas, comunicações unificadas e gestão de serviços de IT.
-
-Possui vasta experiência na Administração Pública e nas tecnologias de informação, com forte ligação à Segurança Social. Foi docente no Instituto Politécnico da Guarda durante mais de duas décadas e desempenhou funções de liderança no Laboratório de Internet e Informática Aplicada. Foi ainda gestor executivo da ADSI, responsável pelo projeto “Guarda Digital”, e exerceu atividade de investigação no CISUC, com várias publicações científicas.
+[…]
 
 320065488

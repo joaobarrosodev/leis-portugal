@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 492/2002 - AP. - Por deliberação de 2 de Janeiro de 2002 do
 
 Autorizada a prorrogação do horário acrescido (quarenta e duas horas semanais), por um período de seis meses, com início em 1 de Janeiro de 2002, aos farmacêuticos abaixo designados:
 
-Adriano Nélson Fernandes Castro Gomes.
+[nome].
 
-Celeste Conceição Marques Oliveira Melo e Silva.
+[nome].
 
-Maria Paula Pinto Martins Salazar Costa Reis.
+[nome].
 
 24 de Janeiro de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

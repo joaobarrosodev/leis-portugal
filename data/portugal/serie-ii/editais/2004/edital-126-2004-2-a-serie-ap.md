@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ Data de contrato - 13 de Fevereiro de 2003.
 
 2.4 - Construção de ponto de água em Vale do Rio - Salgueiro:
 
-F. Martins - Construções e Obras Públicas, Lda. - número de identificação fiscal 503061174;
+[nome] - Construções e Obras Públicas, Lda. - número de identificação fiscal [número];
 
 Valor - 8680 euros, mais IVA - preço global;
 

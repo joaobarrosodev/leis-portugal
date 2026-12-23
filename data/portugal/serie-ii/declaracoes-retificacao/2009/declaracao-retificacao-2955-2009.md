@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,15 +196,15 @@ d) A constituição do conselho de gestão do IPS em 8 de Maio de 2009:
 
 1 - Delego a competência para a prática dos seguintes actos desde que, em todos os casos, esteja assegurada a prévia cabimentação orçamental, nos presidentes dos conselhos directivos e directores das escolas do IPS:
 
-Presidente do conselho directivo da Escola Superior de Tecnologia de Setúbal, Prof. Doutor Octávio Páscoa Dias;
+Presidente do conselho directivo da Escola Superior de Tecnologia de Setúbal, Prof. [nome];
 
-Presidente do conselho directivo da Escola Superior de Educação de Setúbal, Professor Fernando Miguel de Matos Vasconcelos Almeida;
+Presidente do conselho directivo da Escola Superior de Educação de Setúbal, Professor [nome];
 
-Presidente do conselho directivo da Escola Superior de Ciências Empresariais de Setúbal, Prof. Doutor Pedro Miguel de Jesus Calado Dominguinhos;
+Presidente do conselho directivo da Escola Superior de Ciências Empresariais de Setúbal, Prof. [nome];
 
-Director da Escola Superior de Tecnologia do Barreiro, Prof. Doutor João Carlos Vinagre Nascimento dos Santos;
+Director da Escola Superior de Tecnologia do Barreiro, Prof. [nome];
 
-Directora da Escola Superior de Saúde de Setúbal, Professora Fernanda Venâncio Dores Pestana:
+Directora da Escola Superior de Saúde de Setúbal, Professora [nome]:
 
 a) Decidir em matéria de duração e organização do tempo de trabalho, nos termos dos artigos 117.º a 193.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, com excepção do trabalho extraordinário;
 

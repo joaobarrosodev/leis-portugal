@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º e de acordo com o artigo 129.º e o número 1 do artigo 213.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressarem na categoria de oficial na classe de Engenheiros Navais os seguintes guardas-marinhas graduados:
 
-23301 Manuel Jorge Pereira da Fonte
+[número] [nome]
 
-24001 Miguel Barata Correia Pinheiro Simões
+[número] [nome]
 
 no posto de guarda-marinha, a contar de 01 de Outubro de 2007, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os respectivos vencimentos, do novo posto, para efeitos do número 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto.
 
-Estes militares tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe respectivamente, à esquerda do 21602 guarda-marinha da classe de Engenheiros Navais Jorge Manuel Coutinho dos Santos e à direita do 22102 guarda-marinha da classe de Engenheiros Navais Paulo José Gonçalves Mesquita.
+Estes militares tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe respectivamente, à esquerda do [número] guarda-marinha da classe de Engenheiros Navais [nome] e à direita do [número] guarda-marinha da classe de Engenheiros Navais [nome].
 
 5 de Novembro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -270,19 +272,19 @@ h) Documentos comprovativos dos elementos que os candidatos considerem relevante
 
 13 - O júri terá a seguinte composição:
 
-Presidente - Maria Gorete Mendonça dos Reis, professora-adjunta, subdirectora da Escola Superior de Enfermagem da Madeira.
+Presidente - [nome], professora-adjunta, subdirectora da Escola Superior de Enfermagem da Madeira.
 
 Vogais efectivos:
 
-Maria José Gouveia Gomes Abreu, chefe de repartição da Secretaria Regional dos Assuntos Sociais e Parlamentares.
+[nome], chefe de repartição da Secretaria Regional dos Assuntos Sociais e Parlamentares.
 
-Maria Lúcia Gregório Alves Ferreira, chefe de secção da Escola Superior de Enfermagem da Madeira.
+[nome], chefe de secção da Escola Superior de Enfermagem da Madeira.
 
 Vogais suplentes:
 
-Ana Maria Granito Vieira da Luz, chefe de repartição do Centro Hospitalar do Funchal.
+[nome], chefe de repartição do Centro Hospitalar do Funchal.
 
-Cecília Rita Pereira Lira, assistente administrativa especialista da Escola Superior de Enfermagem da Madeira.
+[nome], assistente administrativa especialista da Escola Superior de Enfermagem da Madeira.
 
 14 - Nos seus impedimentos e falhas, o presidente do júri será substituído pelo 1.º vogal efectivo.
 

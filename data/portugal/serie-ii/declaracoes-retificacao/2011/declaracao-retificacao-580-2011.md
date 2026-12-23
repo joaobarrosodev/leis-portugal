@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 580/2011
 
 Por ter sido publicado com inexactidão na deliberação (extracto) n.º 643/2011, publicada no Diário da República, 2.ª série, n.º 47, de 8 de Março de 2011, rectifica-se que onde se lê:
 
-«Por deliberação de 29 de Novembro de 2011 da Sr.ª Ministra da Saúde (...) para exercerem funções de enfermeiros, nos seguintes Centros de Saúde,
+«Por deliberação de 29 de Novembro de 2011 da Sr.ª [nome] (...) para exercerem funções de enfermeiros, nos seguintes Centros de Saúde,
 
 Monforte
 
-Ana Cristina Lopes Mourão»
+[nome]»
 
 deve ler-se:
 
@@ -98,7 +100,7 @@ deve ler-se:
 
 Monforte:
 
-Ana Filipa Lopes Mourão»
+[nome]»
 
 15 de Março de 2011. - O Presidente do Conselho de Administração, António Henriques Martins Guerreiro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 330/2006 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 7 de Fevereiro de 2006, proferida por competência própria, nos termos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na nova redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, por força do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto:
 
-Maria Cidália da Silva Baltazar, enfermeira graduada, em enfermagem de saúde materna e obstétrica, escalão 7, índice 249, com nomeação definitiva do quadro de pessoal da Sub-Região de Saúde de Lisboa - nomeada definitivamente para a categoria de enfermeira especialista em enfermagem de saúde materna e obstétrica, escalão 7, índice 250, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, com produção de efeitos à data da aceitação.
+[nome], enfermeira graduada, em enfermagem de saúde materna e obstétrica, escalão 7, índice 249, com nomeação definitiva do quadro de pessoal da Sub-Região de Saúde de Lisboa - nomeada definitivamente para a categoria de enfermeira especialista em enfermagem de saúde materna e obstétrica, escalão 7, índice 250, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, com produção de efeitos à data da aceitação.
 
 13 de Fevereiro de 2006. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

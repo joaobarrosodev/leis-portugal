@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Por ter sido publicado com inexatidão o Despacho n.º 1848/2025, de 4 de fevere
 
 Onde se lê:
 
-«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, no n.º 4 do artigo 4.º, nos números 1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, aplicável ex vi o n.º 5 do artigo 12.º do [Decreto-Lei n.º 45/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2019-121748967), de 1 de abril, designo a licenciada Lurdes da Conceição Fernandes Cordeiro, integrada na carreira de Técnico Superior do mapa de pessoal desta Autoridade Nacional de Emergência e Proteção Civil, para exercer funções de técnica especialista no meu Gabinete, nas suas áreas de especialidade.»
+«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, no n.º 4 do artigo 4.º, nos números 1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, aplicável ex vi o n.º 5 do artigo 12.º do [Decreto-Lei n.º 45/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2019-121748967), de 1 de abril, designo a licenciada [nome], integrada na carreira de Técnico Superior do mapa de pessoal desta Autoridade Nacional de Emergência e Proteção Civil, para exercer funções de técnica especialista no meu Gabinete, nas suas áreas de especialidade.»
 
 deve ler-se:
 
-«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, no n.º 4 do artigo 4.º, nos números 1, 2 e 3 do artigo 11.º, no artigo 12.º e no n.º 6 do artigo 13.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, aplicável ex vi o n.º 5 do artigo 12.º do [Decreto-Lei n.º 45/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2019-121748967), de 1 de abril, designo a licenciada Lurdes da Conceição Fernandes Cordeiro, integrada na carreira de Técnico Superior do mapa de pessoal desta Autoridade Nacional de Emergência e Proteção Civil, para exercer funções de técnica especialista no meu Gabinete, nas suas áreas de especialidade, com o estatuto remuneratório equivalente ao do adjunto de gabinete.»
+«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, no n.º 4 do artigo 4.º, nos números 1, 2 e 3 do artigo 11.º, no artigo 12.º e no n.º 6 do artigo 13.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, aplicável ex vi o n.º 5 do artigo 12.º do [Decreto-Lei n.º 45/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2019-121748967), de 1 de abril, designo a licenciada [nome], integrada na carreira de Técnico Superior do mapa de pessoal desta Autoridade Nacional de Emergência e Proteção Civil, para exercer funções de técnica especialista no meu Gabinete, nas suas áreas de especialidade, com o estatuto remuneratório equivalente ao do adjunto de gabinete.»
 
 A presente retificação produz os seus efeitos à data do ato retificado.
 

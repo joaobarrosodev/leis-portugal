@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2205/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 109, de 5 de Junho de 2009, p. 22 848, o despacho (extracto) n.º 13 317/2009 (2.ª série), relativo à Doutora Ana Maria Fité Alves Diniz, rectifica-se que onde se lê «como professora auxiliar convidada» deve ler-se «como professora auxiliar».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 109, de 5 de Junho de 2009, p. 22 848, o despacho (extracto) n.º 13 317/2009 (2.ª série), relativo à Doutora [nome], rectifica-se que onde se lê «como professora auxiliar convidada» deve ler-se «como professora auxiliar».
 
 27 de Agosto de 2009. - O Secretário, João Mendes Jacinto.
 

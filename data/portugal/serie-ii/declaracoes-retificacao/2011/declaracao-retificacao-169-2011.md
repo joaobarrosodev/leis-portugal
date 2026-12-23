@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Declaração de rectificação n.º 169/2011
 
 Para os devidos efeitos se declara que o despacho n.º 483/2011, de 23 de Dezembro de 2010, publicado no Diário da República, 2.ª série, n.º 6, de 10 de Janeiro de 2011, saiu com a seguinte inexactidão, que assim se rectifica:
 
-No n.º 1, onde se lê «É conferida permissão genérica de condução de viaturas oficiais afectas ao Gabinete de Planeamento Estratégico e Relações Internacionais do Ministério das Obras Públicas, Transportes e Comunicações, ao seu director, Prof. Doutor Manuel José de Matos Passos.» deve ler-se «É conferida permissão genérica de condução de viaturas oficiais afectas ao Gabinete de Planeamento Estratégico e Relações Internacionais do Ministério das Obras Públicas, Transportes e Comunicações, ao seu director, Prof. Doutor José Manuel de Matos Passos.».
+No n.º 1, onde se lê «É conferida permissão genérica de condução de viaturas oficiais afectas ao Gabinete de Planeamento Estratégico e Relações Internacionais do Ministério das Obras Públicas, Transportes e Comunicações, ao seu director, Prof. [nome].» deve ler-se «É conferida permissão genérica de condução de viaturas oficiais afectas ao Gabinete de Planeamento Estratégico e Relações Internacionais do Ministério das Obras Públicas, Transportes e Comunicações, ao seu director, Prof. [nome].».
 
 13 de Janeiro de 2011. - A Secretária-Geral, Isabel Maria Marques de Carvalho Pimentel da Silva.
 

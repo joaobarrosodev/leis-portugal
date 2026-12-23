@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 108/2015
 
-A Quinta de Sá constitui uma propriedade senhorial típica da aristocracia rural dos séculos xvii-xviii na Ribeira Lima, unindo a vertente residencial com uma exploração agrícola extensa e bem organizada. A ela se liga a memória de António de Araújo de Azevedo, descendente do primeiro senhor de Sá, nomeado Conde da Barca por D. João VI após ter acompanhado a Família Real na fuga para o Brasil, onde exerceu diversos postos políticos da maior importância.
+A Quinta de Sá constitui uma propriedade senhorial típica da aristocracia rural dos séculos xvii-xviii na Ribeira Lima, unindo a vertente residencial com uma exploração agrícola extensa e bem organizada. A ela se liga a memória de [nome], descendente do primeiro senhor de Sá, nomeado Conde da Barca por [nome] após ter acompanhado a Família Real na fuga para o Brasil, onde exerceu diversos postos políticos da maior importância.
 
 A casa principal, em granito, possui dois pisos, o térreo certamente ainda seiscentista e o superior acrescentado no século xviii, como sucedeu em muitas casas nobres do Minho, à medida que as famílias viam o seu património enriquecido com os proventos da exploração mineira no Brasil.
 

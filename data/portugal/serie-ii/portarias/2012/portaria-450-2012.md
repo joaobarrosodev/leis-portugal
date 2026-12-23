@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ validation:
 
 # Portaria n.º 450/2012
 
-A Igreja de Santo Ildefonso, matriz de Almodôvar, foi erguida em finais do século xvi para substituir um tempo primitivo doado por D. Dinis à Ordem de Santiago.
+A Igreja de Santo Ildefonso, matriz de Almodôvar, foi erguida em finais do século xvi para substituir um tempo primitivo doado por [nome] à Ordem de Santiago.
 
-Edificada sob projeto do arquiteto régio Nicolau de Frias, e integrando uma tipologia comum aos templos alentejanos da época, esta igreja-salão de fachadas austeras é composta por três naves abobadadas à mesma altura. A capela-mor quinhentista foi substituída por uma nova abside em meados de Oitocentos, numa importante campanha barroca patrocinada por D. João V e da qual também fazem parte os retábulos dos altares laterais, da mão do entalhador eborense Sebastião de Abreu do Ó.
+Edificada sob projeto do arquiteto régio [nome], e integrando uma tipologia comum aos templos alentejanos da época, esta igreja-salão de fachadas austeras é composta por três naves abobadadas à mesma altura. A capela-mor quinhentista foi substituída por uma nova abside em meados de Oitocentos, numa importante campanha barroca patrocinada por [nome] V e da qual também fazem parte os retábulos dos altares laterais, da mão do entalhador eborense [nome]
 
 Pela sua monumentalidade, valor arquitetónico e interesse decorativo, esta igreja apresenta-se como uma das mais importantes do Baixo Alentejo.
 

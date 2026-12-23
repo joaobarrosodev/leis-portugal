@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2602499:por
 title: Deliberação n.º 2873/2008
 short_title: null
-summary: Nomeação definitiva de Maria de Nazaré Lima Esteves Lopes Loureiro na categoria de técnico profissional especialista
-  principal da carreira de técnico-adjunto de biblioteca e documentação
+summary: Nomeação definitiva de [nome] na categoria de técnico profissional especialista principal da carreira de técnico-adjunto
+  de biblioteca e documentação
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho de Administração de 14 de Outubro de 2008:
 
-Maria de Nazaré Lima Esteves Lopes Loureiro, técnica-profissional especialista da carreira de técnico-adjunto de biblioteca e documentação deste Hospital - nomeada definitivamente, precedendo concurso, na categoria de técnico-profissional especialista principal, escalão 2, índice 326, da carreira de técnico-adjunto de biblioteca e documentação, ficando exonerada do lugar que ocupa, com efeitos à data da aceitação de nomeação do novo lugar.
+[nome], técnica-profissional especialista da carreira de técnico-adjunto de biblioteca e documentação deste Hospital - nomeada definitivamente, precedendo concurso, na categoria de técnico-profissional especialista principal, escalão 2, índice 326, da carreira de técnico-adjunto de biblioteca e documentação, ficando exonerada do lugar que ocupa, com efeitos à data da aceitação de nomeação do novo lugar.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1095311383:por
 title: Regulamento n.º 458/2026
 short_title: null
-summary: Submete a criação do Regulamento Municipal do Selo de Residente no Sítio da Nazaré a período de consulta pública.
+summary: Submete a criação do Regulamento Municipal do Selo de Residente no [morada] a período de consulta pública.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Regulamento n.º 458/2026
 
-Torna-se público que a Câmara Municipal da Nazaré deliberou, na sua reunião de 21 de abril de 2026, submeter a período de consulta pública, pelo prazo de 30 dias úteis, o projeto de criação do Regulamento Municipal do Selo de Residente no Sítio da Nazaré, nos termos do estatuído no artigo 101.º do Novo Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
+Torna-se público que a Câmara Municipal da Nazaré deliberou, na sua reunião de 21 de abril de 2026, submeter a período de consulta pública, pelo prazo de 30 dias úteis, o projeto de criação do Regulamento Municipal do Selo de Residente no [morada], nos termos do estatuído no artigo 101.º do Novo Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
 
 O prazo da consulta pública é contado da data da publicação do respetivo Aviso na 2.ª série do Diário da República.
 

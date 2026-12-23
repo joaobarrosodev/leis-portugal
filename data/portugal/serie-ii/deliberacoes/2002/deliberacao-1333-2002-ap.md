@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1333/2002 - AP. - Por deliberação do conselho de administração de 7 de Maio de 2002:
 
-Dr. João Carlos Alves Conceição - autorizada a progressão a assistente graduado de ortopedia, por se encontrar habilitado com o grau de consultor após o respectivo concurso de habilitação na área de ortopedia, com efeitos a 22 de Fevereiro de 2002, conforme publicação no Diário da República, 2.ª série, n.º 45, de 22 de Fevereiro de 2002.
+Dr. [nome] - autorizada a progressão a assistente graduado de ortopedia, por se encontrar habilitado com o grau de consultor após o respectivo concurso de habilitação na área de ortopedia, com efeitos a 22 de Fevereiro de 2002, conforme publicação no Diário da República, 2.ª série, n.º 45, de 22 de Fevereiro de 2002.
 
 17 de Maio de 2002. - O Administrador-Delegado, José Duarte da Costa.

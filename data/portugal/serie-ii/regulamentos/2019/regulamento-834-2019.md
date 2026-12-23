@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,7 +164,7 @@ Apoios e modalidades a conceder
 
 1.4 - Aos alunos com necessidades educativas especiais que frequentam o ensino básico e o secundário, que residam a menos de 4 km;
 
-1.5 - A comparticipação do transporte aos alunos referidos no ponto 1.3. será conjugada com a atribuição do "passe 4_18@escola.tp".»
+1.5 - A comparticipação do transporte aos alunos referidos no ponto 1.3. será conjugada com a atribuição do "passe 4_[número]".»
 
 2 - O artigo 7.º do Regulamento para Atribuição de Transportes Escolares passa a ter a seguinte redação:
 
@@ -198,7 +200,7 @@ Apoios e modalidades a conceder
 
 1.4 - Aos alunos com necessidades educativas especiais que frequentam o ensino básico e o secundário, que residam a menos de 4 km;
 
-1.5 - A comparticipação do transporte aos alunos referidos no ponto 1.3. será conjugada com a atribuição do "passe 4_18@escola.tp".
+1.5 - A comparticipação do transporte aos alunos referidos no ponto 1.3. será conjugada com a atribuição do "passe 4_[número]".
 
 ###### Artigo 3.º — Utilização de Circuitos Especiais - Apoios e modalidades a conceder
 

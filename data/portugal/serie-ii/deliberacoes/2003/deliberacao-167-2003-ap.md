@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 167/2003 - AP. - Por deliberação do conselho de administração de 13 de Novembro de 2002:
 
-Nuno Vasco Meca Lopes - nomeado definitivamente, precedendo concurso, técnico de informática, grau 1, nível 1, do quadro de pessoal deste Hospital, com a remuneração mensal correspondente ao 1.º escalão, índice 320. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado definitivamente, precedendo concurso, técnico de informática, grau 1, nível 1, do quadro de pessoal deste Hospital, com a remuneração mensal correspondente ao 1.º escalão, índice 320. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Novembro de 2002. - O Administrador-Delegado, Nuno Valença Ferreira.

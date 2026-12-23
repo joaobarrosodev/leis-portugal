@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1589/2000 - AP. - Por deliberação de 10 de Agosto de 2000 do conselho de administração:
 
-Arciolinda Sancha do Livramento Carvalho de Barros, Filomena Maria Macedo de Melo e Pinto e Marina de Sousa Costa de Paula Campos - nomeadas definitivamente, em resultado de concurso, técnicas de fisioterapia principal, do quadro deste Centro.
+[nome], [nome] - nomeadas definitivamente, em resultado de concurso, técnicas de fisioterapia principal, do quadro deste Centro.
 
 21 de Agosto de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

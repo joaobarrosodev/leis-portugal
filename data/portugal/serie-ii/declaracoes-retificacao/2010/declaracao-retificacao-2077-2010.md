@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 2077/2010
 
 Tendo sido publicado com redacção incorrecta, rectifica-se o aviso n.º 19682/2010, publicado no Diário da República, 2.ª série, n.º 194, de 6 de Outubro de 2010.
 
-Assim onde se lê «Carlos Alberto Serrão de Abreu Lobo Matos;» deve ler-se «Alberto Carlos Serrão de Abreu Lobo Matos;»
+Assim onde se lê «[nome];» deve ler-se «[nome];»
 
 6 de Outubro de 2010. - Por delegação de competências do Presidente da Câmara, despacho de 23 de Outubro de 2009, a Vereadora do Pelouro dos Recursos Humanos, Ana Pífaro.
 

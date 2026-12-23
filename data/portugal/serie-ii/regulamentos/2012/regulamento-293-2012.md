@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Regulamento n.º 293/2012
 
-Isaltino Afonso Morais, Licenciado em Direito, Presidente da Câmara Municipal de Oeiras
+[nome], Licenciado em Direito, Presidente da Câmara Municipal de Oeiras
 
 Faz público que, a Assembleia Municipal de Oeiras aprovou na 3.ª Reunião da sessão ordinária n.º 2 realizada em 15 de maio de 2012, nos termos do preceituado na alínea a) do n.º 2 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, com as alterações introduzidas pela Lei n.º 5-A/02, de 11 de janeiro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 4 de abril de 2012, o Regulamento Municipal de Valorização e Salvaguarda do Bairro Residencial de Nova Oeiras, que seguidamente se transcreve:
 

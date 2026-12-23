@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -290,7 +292,7 @@ Especificação de campos e conteúdo de ficheiro aaaamm_[ENTIDADE]_caracteriza_
 | CPE | Código de Ponto de Entrega do Produtor | A20 |
 | Tecnologia | Tecnologia de produção de acordo com a taxonomia adotada pela GGS | A20 |
 | Pot_CEP | Potência Instalada aparente (kVA) da Instalação do Produtor decorrente da licença de produção | I7: >0 |
-| Pot_Ligacao | Potência de ligação aparente (kVA) da Instalação do Produtor | I7: >0 |
+| [nome] | Potência de ligação aparente (kVA) da Instalação do Produtor | I7: >0 |
 | Data_ini | Data de início da atividade de produção que consta na licença de exploração emitida pela DGEG | A8: [aaaammdd] |
 | Data_fim | Data de fim da atividade de produção (se existente) | A8: [aaaammdd] |
 | Elegivel_TS | Classificação de elegibilidade do centro eletroprodutor ao pagamento da tarifa social | A1: [S;N] |
@@ -310,7 +312,7 @@ A linha 1 do ficheiro deve conter carimbo que identifica a data de criação do 
 
 A linha 2 deve conter a identificação dos campos, conforme tabela abaixo, com utilização do separador “;”:
 
-Ano;Mes;Cod_CRIA_Agente;Cod_UF_CEP;Ref_Doc;Data_Doc;Valor_Fat_CPE;Energia_p_kWh;Obs.
+Ano;Mes;Cod_CRIA_Agente;Cod_UF_CEP;Ref_Doc;Data_Doc;Valor_[nome];Energia_p_kWh;Obs.
 
 As linhas 3 a (n-1) devem conter a informação da Tabela 3, com utilização do separador “;”.
 
@@ -329,7 +331,7 @@ Especificação de campos e conteúdo de ficheiro aaaamm_GGS_fat_prod.v
 | CPE | Código de Ponto de Entrega do Produtor | A20 |
 | Ref_Doc | Referência do documento | A20 |
 | Data_Doc | Data de emissão do documento | A8: [aaaammdd] |
-| Valor_Fat_CPE | Valor do custo de financiamento da tarifa social faturado ao centro eletroprodutor | F12.2: ≥0 |
+| Valor_[nome] | Valor do custo de financiamento da tarifa social faturado ao centro eletroprodutor | F12.2: ≥0 |
 | Energia_p_kWh | Quantidade de energia ativa (kWh) injetada na rede pelo centro eletroprodutor no mês de reporte, no referencial de produção | I10: ≥0 |
 | Obs | Campo para outras observações | A50 |
 
@@ -345,7 +347,7 @@ A linha 1 do ficheiro deve conter carimbo que identifica a data de criação do 
 
 A linha 2 deve conter a identificação dos campos, conforme tabela abaixo, com utilização do separador “;”:
 
-Ano;Mes;Cod_CRIA_Agente;Cod_UP_Agente;Ref_Doc;Data_Doc;Valor_Fat_Agente;Energia_c_kWh;Obs.
+Ano;Mes;Cod_CRIA_Agente;Cod_UP_Agente;Ref_Doc;Data_Doc;Valor_[nome];Energia_c_kWh;Obs.
 
 As linhas 3 a (n-1) devem conter a informação da Tabela 4, com utilização do separador “;”.
 
@@ -363,7 +365,7 @@ Especificação de campos e conteúdo de ficheiro aaaamm_GGS_fat_cons.v
 | Cod_UP_Agente | Código da Unidade de Programação do Agente de Mercado (atribuído pelo GGS) | A12 |
 | Ref_Doc | Referência do documento | A20 |
 | Data_Doc | Data de emissão do documento | A8: [aaaammdd] |
-| Valor_Fat_Agente | Valor do custo de financiamento da tarifa social faturado ao agente Comercializador ou Consumidor agente de mercado | F12.2: ≥0 |
+| Valor_[nome] | Valor do custo de financiamento da tarifa social faturado ao agente Comercializador ou Consumidor agente de mercado | F12.2: ≥0 |
 | Energia_c_kWh | Quantidade de energia ativa (kWh) faturada a comercializador ou a agente de mercado consumidor, no referencial de consumo | I10: ≥0 |
 | Obs | Campo para outras observações | A50 |
 

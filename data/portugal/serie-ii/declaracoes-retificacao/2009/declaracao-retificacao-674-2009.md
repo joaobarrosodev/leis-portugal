@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração de rectificação n.º 674/2009
 
-Por ter sido publicado com inexactidão o [Despacho n.º 6271/2009](https://diariodarepublica.pt/dr/detalhe/despacho/6271-2009-1040634), publicado no Diário da República, 2.ª Série, n.º 39, de 25 de Fevereiro de 2009, relativo à nomeação da Docente Maria Leonor Barreto Mexias Quadrado Filipe, como Professora Titular do Quadro do Agrupamento de Escolas de Alcácer do Sal, do Departamento de Educação Pré-Escolar, onde se lê "Escola Secundária de Alcácer do Sal" deve ler-se "Agrupamento de Escolas de Alcácer do Sal".
+Por ter sido publicado com inexactidão o [Despacho n.º 6271/2009](https://diariodarepublica.pt/dr/detalhe/despacho/6271-2009-1040634), publicado no Diário da República, 2.ª Série, n.º 39, de 25 de Fevereiro de 2009, relativo à nomeação da Docente [nome], como Professora Titular do Quadro do Agrupamento de Escolas de Alcácer do Sal, do Departamento de Educação Pré-Escolar, onde se lê "Escola Secundária de Alcácer do Sal" deve ler-se "Agrupamento de Escolas de Alcácer do Sal".
 
 25 de Fevereiro de 2009. - O Presidente do Conselho Executivo, Vítor Manuel Lagarto Mateus.

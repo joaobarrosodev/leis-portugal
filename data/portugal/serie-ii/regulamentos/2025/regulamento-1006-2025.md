@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -203,7 +205,7 @@ Cada entidade mediada só se pode fazer representar por um representante legal.
 
 ###### Artigo 11.º — Iniciativa do procedimento
 
-1 - O pedido de tentativa deve ser formulado por escrito e assinado conjuntamente pelos mediados, sendo o documento digitalizado e enviado para o endereço eletrónico da Entidade Mediadora do Conflito (conciliacao@impic.pt) ou, caso se verifique o disposto no n.º 2 do artigo 9.º, por via postal registada.
+1 - O pedido de tentativa deve ser formulado por escrito e assinado conjuntamente pelos mediados, sendo o documento digitalizado e enviado para o endereço eletrónico da Entidade Mediadora do Conflito ([número]) ou, caso se verifique o disposto no n.º 2 do artigo 9.º, por via postal registada.
 
 2 - No caso de o pedido ser apresentado apenas por um dos mediados, a sua aceitação ficará dependente da submissão de uma declaração que comprove a concordância do outro mediado, no próprio requerimento, ou no prazo máximo nos três dias subsequentes, à apresentação do mesmo.
 

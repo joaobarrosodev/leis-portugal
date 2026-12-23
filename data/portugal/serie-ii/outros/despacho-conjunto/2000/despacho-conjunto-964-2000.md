@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Despacho conjunto n.º 964/2000. - Considerando o disposto no artigo 1.º do [Decreto-Lei n.º 392/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/392-1999-670992), de 1 de Outubro;
 
-Considerando que a licenciada Maria Otília Marques Bacelar, assessora do quadro de pessoal do Departamento de Estudos, Prospectiva e Planeamento do Ministério do Trabalho e da Solidariedade, exerceu, na situação de requisitada à República ao abrigo do artigo 66.º do Estatuto Orgânico de Macau, aprovado pela [Lei n.º 1/76](https://diariodarepublica.pt/dr/detalhe/lei/1-1976-507618), de 17 de Fevereiro, na redacção dada pela [Lei n.º 23-A/96](https://diariodarepublica.pt/dr/detalhe/lei/23-a-1996-316169), de 29 de Julho, funções de direcção e chefia na Administração do território de Macau, de forma ininterrupta, no período compreendido entre 20 de Novembro de 1989 e 2 de Janeiro de 1998;
+Considerando que a licenciada [nome], assessora do quadro de pessoal do Departamento de Estudos, Prospectiva e Planeamento do Ministério do Trabalho e da Solidariedade, exerceu, na situação de requisitada à República ao abrigo do artigo 66.º do Estatuto Orgânico de Macau, aprovado pela [Lei n.º 1/76](https://diariodarepublica.pt/dr/detalhe/lei/1-1976-507618), de 17 de Fevereiro, na redacção dada pela [Lei n.º 23-A/96](https://diariodarepublica.pt/dr/detalhe/lei/23-a-1996-316169), de 29 de Julho, funções de direcção e chefia na Administração do território de Macau, de forma ininterrupta, no período compreendido entre 20 de Novembro de 1989 e 2 de Janeiro de 1998;
 
 Considerando ainda que, nos termos do n.º 1 do artigo 2.º e do n.º 1 do artigo 3.º do [Decreto-Lei n.º 392/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/392-1999-670992), reúne os requisitos necessários para acesso à categoria de assessor principal, tendo requerido, ao abrigo do artigo 4.º do citado diploma, a criação do necessário lugar:
 

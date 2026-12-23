@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 554/2002 (2.ª série)
 
-Edital n.º 554/2002 (2.ª série). - Maria de Fátima Carvalho Rosado, directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que:
+Edital n.º 554/2002 (2.ª série). - [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que:
 
 1 - Autorizado por seu despacho de 15 de Janeiro de 2002, se encontra aberto, pelo prazo de 30 dias consecutivos contados a partir da data da publicação do presente edital no Diário da República, concurso documental para o recrutamento de um professor-adjunto do mapa de pessoal da Escola Superior de Tecnologia da Saúde de Coimbra, para disciplinas no âmbito de Sistemas de Informação, Informática, Electrónica e Instrumentação, Processamento de Sinais e Imagem, das licenciaturas ministradas na Escola Superior de Tecnologia da Saúde de Coimbra, em conformidade com o artigo 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, e os artigos 5.º, 7.º, n.º 1, 15.º, 16.º, n.º 1, 17.º, 20.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e o artigo 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Julho.
 
@@ -180,12 +182,12 @@ i) Certidão da parte curricular do mestrado.
 
 12 - O júri terá a seguinte constituição:
 
-Presidente - Francisco José Cerqueira Alves, professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
+Presidente - [nome], professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 Vogais:
 
-Adelino Manuel Moreira Santos, professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
+[nome], professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
 
-Margarida Tenente Santos Pocinho, professora-adjunta da Escola Superior de Tecnologia da Saúde de Coimbra.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 4 de Fevereiro de 2002. - A Directora, Maria de Fátima Carvalho Rosado.

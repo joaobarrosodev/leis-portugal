@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 62, de 28 de março de 2025, o [Despacho (extrato) n.º 3926/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/3926-2025-912846526), procede-se à retificação do mesmo, nos seguintes termos:
 
-No n.º 1, onde se lê «Manuel José Gonçalves Pimenta» deve ler-se «Manuel José Pimenta Gonçalves».
+No n.º 1, onde se lê «[nome]» deve ler-se «[nome]».
 
 1 de abril de 2025. - O Presidente do Conselho Superior dos Tribunais Administrativos e Fiscais, Jorge Miguel Barroso de Aragão Seia.
 

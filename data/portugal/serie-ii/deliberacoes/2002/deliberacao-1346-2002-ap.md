@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1346/2002 - AP. - Por deliberação do conselho de administração de 17 de Maio de 2002:
 
-Nono Ruíz Fontoura Carapinha, assistente administrativo principal - autorizada a transição, nos termos do artigo 23.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, após parecer favorável da comissão de avaliação, constituída nos termos do n.º 6 do referido decreto-lei, para técnico de informática-adjunto, nível 2, escalão 1, índice 235, ficando exonerado da categoria anterior a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativo principal - autorizada a transição, nos termos do artigo 23.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, após parecer favorável da comissão de avaliação, constituída nos termos do n.º 6 do referido decreto-lei, para técnico de informática-adjunto, nível 2, escalão 1, índice 235, ficando exonerado da categoria anterior a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Maio de 2002. - O Director, Alfredo Lacerda Cabral.

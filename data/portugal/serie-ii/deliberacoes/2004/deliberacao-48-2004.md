@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 48/2004:
 
-Maria Angelina Lameirão Santos e Maria da Graça Ribeiro Oliveira Rodrigues Amorim - nomeadas, respectivamente, assistente graduada de patologia clínica e assistente de obstetrícia/ginecologia do quadro de pessoal do Hospital de São Gonçalo, S. A., de acordo com o disposto no artigo 30.º e na alínea b) do n.º 2 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Agosto, e no parecer favorável das comissões de avaliação curricular nomeadas para o efeito, homologado pelo conselho de administração em 2 de Dezembro de 2003. (Não carece de visto nem anotação do Tribunal de Contas.)
+[nome] - nomeadas, respectivamente, assistente graduada de patologia clínica e assistente de obstetrícia/ginecologia do quadro de pessoal do Hospital de São Gonçalo, S. A., de acordo com o disposto no artigo 30.º e na alínea b) do n.º 2 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Agosto, e no parecer favorável das comissões de avaliação curricular nomeadas para o efeito, homologado pelo conselho de administração em 2 de Dezembro de 2003. (Não carece de visto nem anotação do Tribunal de Contas.)
 
 18 de Dezembro de 2003. - O Presidente do Conselho de Administração, Carlos Alberto Vaz.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Para cumprimento daquele preceito legal, tornou-se necessário proceder a uma re
 
 Assim, o conselho diretivo nacional, sob proposta do conselho coordenador dos colégios, e ouvido o conselho de admissão e qualificação, elaborou e reviu, nos termos do disposto na alínea z) do n.º 3 do artigo 40.º, na alínea m) do n.º 3 do artigo 43.º, na alínea e) do n.º 3 do artigo 45.º e no artigo 127.º, todos do Estatuto da Ordem dos Engenheiros (EOE), a proposta de adequação do Regulamento das Especializações a qual é publicada para consulta pública dos interessados nos termos do disposto no n.º 1 do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
 
-No âmbito da consulta pública, as sugestões devem ser comunicadas por correio eletrónico para: consulta.publica@ordemdosengenheiros.pt ou entregues pessoalmente na sede da Ordem, na Av. António Augusto de Aguiar, n.º 3D, 1069-030 Lisboa (A/C do Secretário-Geral).
+No âmbito da consulta pública, as sugestões devem ser comunicadas por correio eletrónico para: [número] ou entregues pessoalmente na sede da Ordem, na Av. António Augusto de Aguiar, n.º 3D, 1069-030 Lisboa (A/C do Secretário-Geral).
 
 Ainda nos termos do n.º 5 do artigo 45.º da referida [Lei n.º 2/2013](https://diariodarepublica.pt/dr/detalhe/lei/2-2013-588802), de 10 de janeiro, o presente Regulamento deve ser remetido ao Ministro do Planeamento e Infraestruturas para homologação da Tutela administrativa, depois de aprovado pela Assembleia de Representantes, de acordo com a alínea f) do artigo 39.º do EOE.
 

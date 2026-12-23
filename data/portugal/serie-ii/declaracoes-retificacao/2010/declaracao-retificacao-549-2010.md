@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 549/2010
 
-Por ter havido omissão na publicação do texto da deliberação (extracto) n.º 149/2009, deve a mesma ser rectificada. Assim, rectifica-se que onde se lê «com a redacção dada pelo Decreto-lei nº 210/91, de 12 de Junho, à Drª Maria Júlia Guimarães Couto Aroso» deve ler-se «com a redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, à Dr.ª Maria Júlia Guimarães Couto Aroso, com efeitos a 2 de Dezembro de 1996».
+Por ter havido omissão na publicação do texto da deliberação (extracto) n.º 149/2009, deve a mesma ser rectificada. Assim, rectifica-se que onde se lê «com a redacção dada pelo Decreto-lei nº 210/91, de 12 de Junho, à Drª [nome]» deve ler-se «com a redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, à Dr.ª [nome], com efeitos a 2 de Dezembro de 1996».
 
 12 de Março de 2010. - O Presidente do Conselho de Administração, José Luís Costa Catarino.
 

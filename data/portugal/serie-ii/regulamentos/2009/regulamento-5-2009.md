@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Referente ao assunto em epígrafe, e tendo em consideração a Postura de Trâns
 
 É colocada sinalização de sentido único nas seguintes ruas:
 
-Rua das Mós, entre a Rua Cimo de Vila e a Rua Pedro e Francisco Figueiredo;
+Rua das Mós, entre a Rua Cimo de Vila e a Rua Pedro e [nome];
 
 Rua das Mós, entre a Rua do Aqueduto e a Rua 5 de Outubro;
 
@@ -186,4 +188,4 @@ Av. Comandante Coutinho Lanhoso, lado norte, junto à Clínica N.ª Sr.ª da Gui
 
 Na Rua Trás-os-Arcos, junto à saída do Lar de S. Domingos, pertencente à Ordem Terceira de S. Francisco, fica reservado o estacionamento para 1 viatura à referida instituição.
 
-3 de Novembro de 2008. - O Técnico, Fernando Carvalho.
+3 de Novembro de 2008. - O Técnico, [nome].

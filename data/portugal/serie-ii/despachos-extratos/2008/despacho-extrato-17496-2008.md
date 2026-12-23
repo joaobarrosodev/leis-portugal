@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3289972:por
 title: Despacho (extracto) n.º 17496/2008
 short_title: null
-summary: Nomeação de docentes para a categoria de professor titular do Agrupamento de Escolas D. Carlos I
+summary: Nomeação de docentes para a categoria de professor titular do Agrupamento de Escolas [nome] I
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Despacho (extracto) n.º 17496/2008
 
-Por despacho da Presidente do Conselho Executivo, e no uso da competência delegada no 1.1 do [Despacho n.º 23731/2006](https://diariodarepublica.pt/dr/detalhe/despacho/23731-2006-1961206), e de acordo com a alínea a) do artigo 2.º e o n.º 1 do artigo 22.º do [Decreto-Lei n.º 200/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2007-520607), de 22 de Maio, são providos os docentes de nomeação definitiva para a categoria de Professor Titular do quadro do Agrupamento de Escolas D. Carlos I - 171554, com efeitos a 1 de Setembro de 2007, os professores abaixo mencionados:
+Por despacho da Presidente do Conselho Executivo, e no uso da competência delegada no 1.1 do [Despacho n.º 23731/2006](https://diariodarepublica.pt/dr/detalhe/despacho/23731-2006-1961206), e de acordo com a alínea a) do artigo 2.º e o n.º 1 do artigo 22.º do [Decreto-Lei n.º 200/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2007-520607), de 22 de Maio, são providos os docentes de nomeação definitiva para a categoria de Professor Titular do quadro do Agrupamento de Escolas [nome] I - [número], com efeitos a 1 de Setembro de 2007, os professores abaixo mencionados:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/06/123000000/2811328114.pdf)
 

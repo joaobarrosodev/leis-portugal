@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1181/2005 - AP. - Por deliberação do conselho de administração de 1 de Março de 2005:
 
-Francisco José Gonçalves Etelvino, operador de lavandaria, na situação de licença sem vencimento de longa duração - autorizada a cessação da licença sem vencimento, com efeitos reportados a 7 de Março de 2005, reocupando lugar no quadro de pessoal do Centro Hospitalar das Caldas da Rainha. (Isento de visto do Tribunal de Contas.)
+[nome], operador de lavandaria, na situação de licença sem vencimento de longa duração - autorizada a cessação da licença sem vencimento, com efeitos reportados a 7 de Março de 2005, reocupando lugar no quadro de pessoal do Centro Hospitalar das Caldas da Rainha. (Isento de visto do Tribunal de Contas.)
 
 16 de Março de 2005. - O Presidente do Conselho de Administração, Vasco Rui Rodrigues de Noronha Trancoso.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 39/2015
 
-Por despacho de S. Ex.ª a Ministra da Administração Interna, de 22 de dezembro de 2014, o Sargento-Ajudante de Infantaria n.º 1950068 Luís Miguel Morais Alves, da Unidade de Apoio Geral/CARI, da Guarda Nacional Republicana, foi autorizado a aceitar e usar o Distintivo de Bronze, alusivo ao tempo de embarque e ao tempo de navegação, com que foi agraciado pelo Ministério da Defesa Nacional Marinha, Comando Naval.
+Por despacho de S. Ex.ª a Ministra da Administração Interna, de 22 de dezembro de 2014, o Sargento-Ajudante de Infantaria n.º [número] [nome], da Unidade de Apoio Geral/CARI, da Guarda Nacional Republicana, foi autorizado a aceitar e usar o Distintivo de Bronze, alusivo ao tempo de embarque e ao tempo de navegação, com que foi agraciado pelo Ministério da Defesa Nacional Marinha, Comando Naval.
 
 26 de janeiro de 2015. - O Diretor de Justiça e Disciplina, José Fernando Magalhães Gaspar, Coronel.
 

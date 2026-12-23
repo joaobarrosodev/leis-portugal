@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Por portaria de 3 de Outubro de 2011 de S. Exa. o Chefe do Estado-Maior do Exército, após Despacho de 3 de Outubro de 2011 de S. Exa. o Secretário de Estado Adjunto e da Defesa Nacional exarado sobre Oficio da DGPRM, ingressaram no Quadro Permanente do Serviço de Material e foram promovidos ao posto de alferes e tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Tenente aluno 15885504, Carlos Daniel dos Santos Teixeira - 13,74
+Tenente aluno [número], [nome] - 13,74
 
-Tenente aluno 12376401, Jaime Miguel Bento Coelho - 12,87
+Tenente aluno [número], [nome] - 12,87
 
 Contam a antiguidade no posto de Alferes desde 01 de Outubro de 2009.
 

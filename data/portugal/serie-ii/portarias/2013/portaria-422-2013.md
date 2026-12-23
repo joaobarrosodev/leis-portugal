@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ validation:
 
 # Portaria n.º 422/2013
 
-O antiquíssimo Mosteiro de Santo Estêvão de Vilela terá sido fundado cerca do ano 1000, na sequência da doação deste território a D. Paio Guterres, instituidor do cenóbio, pelo conde D. Henrique. Inicialmente habitado por uma comunidade dúplice vivendo sob a Regra Beneditina, o mosteiro recebeu mais tarde os cónegos regrantes de Santo Agostinho, unindo-se à Congregação de Santa Cruz de Coimbra em finais de Quinhentos e passando em 1612 para a dependência do Convento da Serra do Pilar. A atual igreja, setecentista, veio substituir o primitivo templo românico, o mesmo acontecendo em relação à casa conventual, reconstruída na época moderna.
+O antiquíssimo Mosteiro de Santo Estêvão de Vilela terá sido fundado cerca do ano 1000, na sequência da doação deste território a [nome], instituidor do cenóbio, pelo conde [nome]. Inicialmente habitado por uma comunidade dúplice vivendo sob a Regra Beneditina, o mosteiro recebeu mais tarde os cónegos regrantes de Santo Agostinho, unindo-se à Congregação de Santa Cruz de Coimbra em finais de Quinhentos e passando em 1612 para a dependência do Convento da Serra do Pilar. A atual igreja, setecentista, veio substituir o primitivo templo românico, o mesmo acontecendo em relação à casa conventual, reconstruída na época moderna.
 
-Inspirado na estrutura maneirista do Mosteiro de Moreira da Maia, embora integrando elementos barrocos, a igreja de Vilela, antecedida por adro com cruzeiro, apresenta fachada seccionada por pilastras que definem a base das torres sineiras, de cobertura piramidal, e aberta por portal de verga reta coroado por volutas invertidas a eixo com o janelão do coro, o nicho com a imagem de Santo Agostinho e o frontão triangular, com cruz no vértice e óculo no tímpano. No interior, remodelado no século XVIII, destaca-se o retábulo-mor, de talha dourada neoclássica e pormenores rococó de grande qualidade, certamente reaproveitados de uma estrutura anterior, semelhantes aos frontais dos altares colaterais, e ainda alguma imaginária de boa qualidade.
+Inspirado na estrutura maneirista do Mosteiro de [nome], embora integrando elementos barrocos, a igreja de Vilela, antecedida por adro com cruzeiro, apresenta fachada seccionada por pilastras que definem a base das torres sineiras, de cobertura piramidal, e aberta por portal de verga reta coroado por volutas invertidas a eixo com o janelão do coro, o nicho com a imagem de Santo Agostinho e o frontão triangular, com cruz no vértice e óculo no tímpano. No interior, remodelado no século XVIII, destaca-se o retábulo-mor, de talha dourada neoclássica e pormenores rococó de grande qualidade, certamente reaproveitados de uma estrutura anterior, semelhantes aos frontais dos altares colaterais, e ainda alguma imaginária de boa qualidade.
 
 O complexo conventual desenvolve-se em três alas que formam com a igreja um pátio central fechado, sendo que a ala mais antiga apresenta fachada com portal rococó profusamente decorado e brasonado, e a ala paralela à igreja se destaca pelo corpo central voltado para o pátio, mais saliente, rasgado ao nível do andar superior por uma galeria aberta por cinco arcos redondos e antecedida por escadaria de lanços convergentes.
 

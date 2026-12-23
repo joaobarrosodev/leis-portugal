@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3233218:por
 title: Portaria n.º 609/2008
 short_title: null
-summary: Passagem à situação de reserva do CAP TOCC 004777-F, António Marranita Sant'Águeda
+summary: Passagem à situação de reserva do CAP TOCC [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais TOCC:
 
-CAP TOCC Q 004777-F António Marranita Sant'Águeda, COFA
+CAP TOCC Q [número] [nome], COFA
 
 Conta esta situação desde 1 de Maio de 2008.
 
-5 de Maio de 2008. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Américo Vilarinho Fernandes Alves, MGEN/PILAV.
+5 de Maio de 2008. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.

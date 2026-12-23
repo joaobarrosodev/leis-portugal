@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,48 +127,12 @@ A [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), 
 
 Assim, ao abrigo do disposto no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, republicada em anexo ao [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, alterada pelo [Decreto-Lei n.º 123/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2012-178817), de 20 de junho, pela [Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/lei/24-2012-179571), de 9 de julho e pela [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro e no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, republicada em anexo à [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, o Conselho Diretivo, em reunião de 08 de março de 2013, deliberou, por unanimidade, nomear, em regime de substituição, por urgente conveniência de serviço, a dirigente seguinte, a qual reúne os requisitos legais e é detentora de aptidão técnica para o exercício de funções de direção e de coordenação:
 
-a) A licenciada Luísa Maria Figueiredo Pinheiro Zuzarte Reis, técnica superior afeta ao mapa de pessoal da Inspeção Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território, no cargo de Diretora do Departamento de Planeamento e Assuntos Internacionais, com efeitos a 15/03/2013.
+a) A licenciada [nome], técnica superior afeta ao mapa de pessoal da Inspeção Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território, no cargo de Diretora do Departamento de Planeamento e Assuntos Internacionais, com efeitos a 15/03/2013.
 
 8 de março de 2013. - O Diretor Administrativo e Financeiro, Rui Simões Almeida.
 
 ## ANEXO — Nota Curricular
 
-Departamento de Planeamento e Assuntos Internacionais
-
-Nota curricular - Luísa Maria Figueiredo Pinheiro Zuzarte Reis
-
-Data de nascimento: [data]
-
-Habilitações académicas:
-
-Pós-Graduação na Especialidade de Ordenamento do Território e Planeamento Ambiental, correspondente à área curricular do Mestrado em Ordenamento do Território e Planeamento Ambiental pela Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa, 1996
-
-Licenciatura em Engenharia do Ambiente pela Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa, em 1998
-
-Habilitações profissionais:
-
-Frequência do curso "Diploma de Especialização em Políticas Públicas" - Direção-Geral de Qualificação dos Trabalhadores em Funções Públicas - INA, em 2012/2013
-
-Curso de Especialização em "Ordenamento e Gestão da Rede Natura 2000" - Instituto Superior de Agronomia da Universidade Técnica de Lisboa, em 2012
-
-CAGEP - Curso Avançado de Gestão Pública, em 2008
-
-Atividade profissional:
-
-2012-2013: Inspetora na Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território (IGAMAOT) do Ministério da Agricultura, do Mar, do Ambiente e do Ordenamento do Território (MAMAOT);
-
-2007-2012: Subdiretora-geral na Agência Portuguesa do Ambiente (APA);
-
-2001-2007: Diretora de Serviços do Departamento de Planeamento e Assuntos Internacionais no Instituto dos Resíduos - Ministério do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional;
-
-2000-2001: Coordenadora da Unidade de Intervenção C da Inspeção-Geral do Ambiente (IGA);
-
-1999-2000: técnica superior de 1.ª classe da Inspeção-Geral do Ambiente (IGA).
-
-1992-1999: técnica superior da Direção Regional do Ambiente de Lisboa e Vale do Tejo (DRALVT).
-
-1988-1992: técnica superior da Comissão de Coordenação da Região de Lisboa e Vale do Tejo (CCRLVT).
-
-Experiência profissional mais relevante - Desempenhou funções de dirigente intermédio, desde 2001 e dirigente superior, desde 2007, em organismos dos Ministérios com a tutela do ambiente, do ordenamento do território e desenvolvimento regional, respetivamente no Instituto dos Resíduos e na Agência Portuguesa do Ambiente, com responsabilidades nos domínios do planeamento estratégico, assuntos internacionais, programação de fundos estruturais e sistemas de informação.
+[…]
 
 207170503

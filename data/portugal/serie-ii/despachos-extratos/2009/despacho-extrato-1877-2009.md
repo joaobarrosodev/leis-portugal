@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2371129:por
 title: Despacho (extracto) n.º 1877/2009
 short_title: null
-summary: Contrato como professor auxiliar de Miguel Tavares Coimbra
+summary: Contrato como professor auxiliar de [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Despacho (extracto) n.º 1877/2009
 
-Por despacho do Director da Faculdade de Ciências da Universidade do Porto, de 4 de Dezembro de 2008, no uso de delegação, foi o Professor Auxiliar Convidado Miguel Tavares Coimbra, contratado, por conveniência urgente de serviço, como professor auxiliar, além do quadro, desta Faculdade, com efeitos a partir de 29 de Dezembro de 2008 e válido pelo período de cinco anos, considerando-se rescindido o contrato anterior a partir da mesma data (Não carece de visto do Tribunal de Contas. Não são devidos emolumentos.)
+Por despacho do Director da Faculdade de Ciências da Universidade do Porto, de 4 de Dezembro de 2008, no uso de delegação, foi o Professor Auxiliar Convidado [nome], contratado, por conveniência urgente de serviço, como professor auxiliar, além do quadro, desta Faculdade, com efeitos a partir de 29 de Dezembro de 2008 e válido pelo período de cinco anos, considerando-se rescindido o contrato anterior a partir da mesma data (Não carece de visto do Tribunal de Contas. Não são devidos emolumentos.)
 
 5 de Janeiro de 2009. - A Chefe de Divisão de Alunos e de Recursos Humanos, Prazeres Freitas.

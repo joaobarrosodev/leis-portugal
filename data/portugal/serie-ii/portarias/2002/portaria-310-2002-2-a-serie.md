@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 310/2002 (2.ª série)
 
-Portaria n.º 310/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar os recrutas Jorge Manuel David Rosa Reis (9314199), Daniel da Cruz Neves (9302201), Pedro Ricardo Gamboa Pereira (9601801), Lázaro Emanuel dos Santos Montezo (9601901), Ivo Miguel Romaneiro Pinto (9602001), Cláudio Rui Marques Palheira (9602101), José Luís Filipe dos Reis (9602200), Tiago Filipe Troncão Moreira Freire (9602301), António José Baleiras Mendes (9602401), João Rui Morais Batista (9602501), Miguel Ângelo Martins Luís (9602601), João Filipe Coelho Gomes da Silva (9602701), Gonçalo Nuno Russo de Jesus Francisco (9602801), José Manuel Oliveira Rodrigues (9602901) e Sérgio Filipe Martins Serra (9603001), no serviço efectivo em regime de voluntariado, no posto de cadete da classe de fuzileiros, a contar de 3 de Setembro de 2001, em conformidade com o previsto no n.º 1 do artigo 43.º do Regulamento da Lei do Serviço Militar, aprovado pelo [Decreto-Lei n.º 289/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2000-615041), de 14 de Novembro, data a partir da qual lhes é contada a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
+Portaria n.º 310/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar os recrutas [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]) e [nome] ([número]), no serviço efectivo em regime de voluntariado, no posto de cadete da classe de fuzileiros, a contar de 3 de Setembro de 2001, em conformidade com o previsto no n.º 1 do artigo 43.º do Regulamento da Lei do Serviço Militar, aprovado pelo [Decreto-Lei n.º 289/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2000-615041), de 14 de Novembro, data a partir da qual lhes é contada a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
 Estes militares, tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,7 +143,7 @@ Não existe possibilidade de substituição do nível habilitacional por formaç
 
 5 - Os demais requisitos de admissão e a forma de apresentação das candidaturas constam do aviso de abertura do procedimento concursal publicado integralmente na Bolsa de Emprego Público (BEP) em www.bep.gov.pt e no sítio da Internet da Câmara Municipal de Seia em www.cm-seia.pt, que deverá ser previamente consultado.
 
-6 - Quaisquer esclarecimentos adicionais relativos a este procedimento concursal serão prestados, todos os dias úteis, das 09H30 às 17H00, pelo Serviço de Atendimento dos Recursos Humanos, através do endereço eletrónico recursoshumanos@cm-seia.pt ou através do número de telefone 238310230.
+6 - Quaisquer esclarecimentos adicionais relativos a este procedimento concursal serão prestados, todos os dias úteis, das 09H30 às 17H00, pelo Serviço de Atendimento dos Recursos Humanos, através do endereço eletrónico recursoshumanos@cm-seia.pt ou através do número de telefone [número].
 
 9 de outubro de 2024. - O Presidente da Câmara, António Luciano da Silva Ribeiro.
 

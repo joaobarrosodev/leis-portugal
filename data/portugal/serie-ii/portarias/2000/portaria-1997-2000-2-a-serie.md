@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Portaria n.º 1997/2000 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 3, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que em 6 de Julho de 2000 cessou o exercício de funções dirigentes o licenciado Júlio Carneiro Araújo, assistente graduado da carreira médica de clínica geral do quadro de pessoal da Sub-Região de Saúde de Viana do Castelo, à data director dos Serviços de Saúde da Sub-Região de Saúde de Viana do Castelo:
+Considerando que em 6 de Julho de 2000 cessou o exercício de funções dirigentes o licenciado [nome], assistente graduado da carreira médica de clínica geral do quadro de pessoal da Sub-Região de Saúde de Viana do Castelo, à data director dos Serviços de Saúde da Sub-Região de Saúde de Viana do Castelo:
 
 Manda o Governo, pelos Ministros da Saúde e da Reforma do Estado e da Administração Pública, o seguinte:
 

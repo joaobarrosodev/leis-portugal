@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2908344:por
 title: Declaração de Rectificação n.º 409/2009
 short_title: null
-summary: Rectificação ao aviso n.º 255/2009 - Nomeação em comissão de serviço de Cipriana do Rosário Militão dos Santos Paulino
+summary: Rectificação ao aviso n.º 255/2009 - Nomeação em comissão de serviço de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,17 +92,17 @@ validation:
 
 # Declaração de rectificação n.º 409/2009
 
-Nomeação em comissão de serviço extraordinária de Cipriana do Rosário Militão dos Santos Paulino
+Nomeação em comissão de serviço extraordinária de [nome]
 
 Para os devidos efeitos informa-se da rectificação ao aviso n.º 255/2009, publicado no Diário da República, 2.ª série, n.º 3 de 06 de Janeiro de 2009;
 
 Assim onde se lê:
 
-"Nomeação em comissão de serviço de Cipriana do Rosário Militão dos Santos Paulino"
+"Nomeação em comissão de serviço de [nome]"
 
 deve ler-se:
 
-"Reclassificação profissional de Cipriana do Rosário Militão dos Santos Paulino"
+"Reclassificação profissional de [nome]"
 
 E assim onde se lê:
 

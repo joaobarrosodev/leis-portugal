@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ validation:
 
 Deliberação n.º 713/2006. - Competências, delegações e subdelegações. - 1 - Ao abrigo do disposto no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o conselho administrativo da Flotilha, reunido em 15 de Maio de 2006, deliberou:
 
-a) Revogar o conteúdo da deliberação n.º 9 deste conselho administrativo, correspondendo assim a motivos de natureza interna inerentes ao comando da Zona Marítima do Norte, relativo à delegação de competências para autorizar despesas no ex-comandante capitão-de-mar-e-guerra Aniceto Garcia Esteves;
+a) Revogar o conteúdo da deliberação n.º 9 deste conselho administrativo, correspondendo assim a motivos de natureza interna inerentes ao comando da Zona Marítima do Norte, relativo à delegação de competências para autorizar despesas no ex-comandante capitão-de-mar-e-guerra [nome];
 
-b) Delegar no novo comandante da Zona Marítima do Norte, capitão-de-mar-e-guerra Febo Nuno de Oliveira Vargas de Matos, a competência para autorizar despesas, no âmbito do comando da Zona Marítima do Norte:
+b) Delegar no novo comandante da Zona Marítima do Norte, capitão-de-mar-e-guerra [nome], a competência para autorizar despesas, no âmbito do comando da Zona Marítima do Norte:
 
 1) Com locação e aquisição de bens e serviços até ao limite de Euro 4987,97, de acordo com o previsto na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 

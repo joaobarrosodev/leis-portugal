@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -75,8 +77,8 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1382957:por
-  label: "Exonerado José Pedro Álvaro Pessoa e Costa nomeado pelo presente diploma, pela RES.91/2001(2ªSÉRIE).2001.07.26.PCM\
-    \ DR.IIS [184] DE 09/AGO/2001\0\0"
+  label: "Exonerado [nome] nomeado pelo presente diploma, pela RES.91/2001(2ªSÉRIE).2001.07.26.PCM DR.IIS [184] DE 09/AGO/2001\0\
+    \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/91-2001-1382957
   date: '2001-07-26'
 - type: cites
@@ -111,7 +113,7 @@ Importa neste momento proceder à nomeação do gestor do eixo prioritário n.º
 
 Assim, nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, por urgente conveniência de serviço, o licenciado José Pedro Álvaro Pessoa e Costa gestor do eixo prioritário n.º 2 da Intervenção Operacional da Sociedade da Informação, o qual tem o estatuto de encarregado de missão, nos termos do artigo 37.º da Lei 49/99, de 22 de Junho.
+1 - Nomear, por urgente conveniência de serviço, o licenciado [nome] gestor do eixo prioritário n.º 2 da Intervenção Operacional da Sociedade da Informação, o qual tem o estatuto de encarregado de missão, nos termos do artigo 37.º da Lei 49/99, de 22 de Junho.
 
 2 - Ao gestor referido no número anterior compete prestar ao gestor da Intervenção Operacional da Sociedade da Informação todo o apoio que lhe for solicitado no âmbito do exercício das competências que a este cabem.
 

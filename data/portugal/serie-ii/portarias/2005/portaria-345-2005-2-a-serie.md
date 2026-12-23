@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Portaria n.º 345/2005 (2.ª série)
 
-Portaria n.º 345/2005 (2.ª série). - O Prof. Doutor Adriano José Alves Moreira tem dedicado grande parte da sua vida à reflexão sobre a evolução da política internacional e a posição estratégica de Portugal no mundo. Ao longo de uma vida pública e académica verdadeiramente excepcional, teve também a oportunidade de, a par dessa reflexão, desempenhar importantes funções ao serviço do Estado Português, no País e no estrangeiro.
+Portaria n.º 345/2005 (2.ª série). - O Prof. [nome] tem dedicado grande parte da sua vida à reflexão sobre a evolução da política internacional e a posição estratégica de Portugal no mundo. Ao longo de uma vida pública e académica verdadeiramente excepcional, teve também a oportunidade de, a par dessa reflexão, desempenhar importantes funções ao serviço do Estado Português, no País e no estrangeiro.
 
-O Prof. Doutor Adriano Moreira mantém uma extraordinária capacidade de análise da conjuntura e de prospectiva que é respeitada em todos os quadrantes da vida nacional. O seu vibrante e insubstituível contributo para o debate público sobre as questões estratégicas e de defesa e a sua inultrapassável dedicação à causa pública são certamente fruto das suas excepcionais capacidades intelectuais, mas, mais do que isso, como o testemunham as inúmeras gerações de estudantes que tiveram o privilégio de beneficiar do seu imenso saber, reflectem um indeclinável amor a Portugal.
+O Prof. [nome] mantém uma extraordinária capacidade de análise da conjuntura e de prospectiva que é respeitada em todos os quadrantes da vida nacional. O seu vibrante e insubstituível contributo para o debate público sobre as questões estratégicas e de defesa e a sua inultrapassável dedicação à causa pública são certamente fruto das suas excepcionais capacidades intelectuais, mas, mais do que isso, como o testemunham as inúmeras gerações de estudantes que tiveram o privilégio de beneficiar do seu imenso saber, reflectem um indeclinável amor a Portugal.
 
-Nestas circunstâncias, cumpre destacar a total disponibilidade com que o Prof. Doutor Adriano Moreira se prontificou, sempre que solicitado, a dar o seu avisado conselho em matérias de tão decisiva importância para o País como, entre outras, a definição do Conceito Estratégico de Defesa Nacional, a modernização das nossas Forças Armadas, a reforma do ensino superior militar ou a delicada especificidade portuguesa na política euro-atlântica.
+Nestas circunstâncias, cumpre destacar a total disponibilidade com que o Prof. [nome] se prontificou, sempre que solicitado, a dar o seu avisado conselho em matérias de tão decisiva importância para o País como, entre outras, a definição do Conceito Estratégico de Defesa Nacional, a modernização das nossas Forças Armadas, a reforma do ensino superior militar ou a delicada especificidade portuguesa na política euro-atlântica.
 
-Pelo que fica expresso, é extremamente grato ao Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar considerar como altamente meritórios os serviços prestados pelo Prof. Doutor Adriano Moreira e que deles resultam honra e lustre às Forças Armadas, à Defesa Nacional e ao País.
+Pelo que fica expresso, é extremamente grato ao Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar considerar como altamente meritórios os serviços prestados pelo Prof. [nome] e que deles resultam honra e lustre às Forças Armadas, à Defesa Nacional e ao País.
 
-Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da Defesa Nacional de 1.ª classe o Prof. Doutor Adriano José Alves Moreira.
+Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da Defesa Nacional de 1.ª classe o Prof. [nome].
 
 11 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1383/2000 - AP
 
-Deliberação n.º 1383/2000 - AP. - Por deliberação de 4 de Julho de 2000 do conselho de administração, foi autorizada a licença sem vencimento por 90 dias à auxiliar de acção médica Célia do Carmo Ganchinho Barradas a partir de 5 de Julho de 2000. (Não carece de visto do Tribunal de Contas.)
+Deliberação n.º 1383/2000 - AP. - Por deliberação de 4 de Julho de 2000 do conselho de administração, foi autorizada a licença sem vencimento por 90 dias à auxiliar de acção médica [nome] a partir de 5 de Julho de 2000. (Não carece de visto do Tribunal de Contas.)
 
 17 de Julho de 2000. - O Chefe da Repartição de Administração de Pessoal, Marcelino Gonçalves.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3750/2005 - AP. - Por deliberação do conselho de administração do Centro Hospitalar das Caldas da Rainha, de 15 de Setembro de 2005:
 
-Maria Fernanda Rodrigues Silva, enfermeira especialista de saúde pública - autorizado o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Outubro de 2005.
+[nome], enfermeira especialista de saúde pública - autorizado o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Outubro de 2005.
 
 19 de Outubro de 2005. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

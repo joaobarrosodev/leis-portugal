@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1798221:por
 title: Despacho (extracto) n.º 486/2009
 short_title: null
-summary: Reclassificação na categoria de auxiliar administrativo da carreira de auxiliar administrativo - Angélica Maria Coelho
-  Rasteiro Canhão
+summary: Reclassificação na categoria de auxiliar administrativo da carreira de auxiliar administrativo - [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +90,6 @@ validation:
 
 Por despacho do Director Regional Adjunto de Agricultura e Pescas do Alentejo, de 18 de Dezembro de 2008:
 
-Angélica Maria Coelho Rasteiro Canhão, Auxiliar Agrícola da carreira de Auxiliar Agrícola, reclassificada, nos termos do artigo 7.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na categoria de Auxiliar Administrativo da carreira de Auxiliar Administrativo do mapa de pessoal da Direcção Regional de Agricultura e Pescas do Alentejo, ficando posicionada no escalão 2, índice 137. (Isento de fiscalização prévia do Tribunal de Contas).
+[nome], Auxiliar Agrícola da carreira de Auxiliar Agrícola, reclassificada, nos termos do artigo 7.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na categoria de Auxiliar Administrativo da carreira de Auxiliar Administrativo do mapa de pessoal da Direcção Regional de Agricultura e Pescas do Alentejo, ficando posicionada no escalão 2, índice 137. (Isento de fiscalização prévia do Tribunal de Contas).
 
 18 de Dezembro de 2008. - O Director Regional-Adjunto, Ricardo Manuel Gomes Mira Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º É autorizado, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao município de Santiago do Cacém, de uma parcela de terreno, com a área de 50 000 m2, a destacar da herdade denominada "Porto de Sines", sita na freguesia de Santo André, do referido concelho, inscrita na matriz predial rústica com o artigo 28 da secção H, e artigo urbano 220, que se encontra descrita na Conservatória do Registo Predial sob o n.º 1226, a fl. 39 do livro B-9, e inscrita sob o n.º 26 937, fl. 127 v.º do livro G-31, a favor do Estado Português.
+1.º É autorizado, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao município de Santiago do Cacém, de uma parcela de terreno, com a área de 50 000 m2, a destacar da herdade denominada "Porto de Sines", sita na freguesia de Santo André, do referido concelho, inscrita na matriz predial rústica com o artigo [número] da secção H, e artigo urbano [número], que se encontra descrita na Conservatória do Registo Predial sob o n.º [número], a fl. 39 do livro B-9, e inscrita sob o n.º 26 937, fl. 127 v.º do livro G-31, a favor do Estado Português.
 
 2.º É reconhecido o interesse público da cessão, uma vez que a parcela de terreno se destina à construção de um cemitério.
 

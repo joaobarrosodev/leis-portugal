@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2152764:por
 title: Portaria n.º 50/2009
 short_title: null
-summary: Promoção a tenente-coronel do major NIM 02577085, Paulo Guilherme Soares Gonçalves Roda
+summary: Promoção a tenente-coronel do major NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,12 +91,12 @@ validation:
 
 Por portaria de 17 de Janeiro de 2008 do major-general director de Administração de Recursos Humanos, no uso da subdelegação de competências do TGEN ajudante-general do Exército por delegação do general Chefe do Estado-Maior do Exército conferida pelo despacho n.º 4316/2007, de 31 de Janeiro, e publicado no Diário da República, 2.ª série, n.º 49, de 9 de Março de 2007, foi promovido ao posto de tenente-coronel, nos termos do n.º 1 do artigo 183.º e da alínea b) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea d) do n.º 1 do 217.º, e 241.º do referido Estatuto, o:
 
-MAJ ART 02577085, Paulo Guilherme Soares Gonçalves Roda.
+MAJ ART [número], [nome].
 
 Este oficial conta a antiguidade do novo posto, desde 31 de Dezembro de 2007, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 Mantém a situação de adido ao quadro pelo que nos termos do artigo 191.º do EMFAR não encerra vaga.
 
-Fica posicionado na lista geral de antiguidades do seu quadro especial à esquerda do TCOR ART 18968289, Carlos Manuel Branco Valentim.
+Fica posicionado na lista geral de antiguidades do seu quadro especial à esquerda do TCOR ART [número], [nome].
 
 12 de Fevereiro de 2008. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -484,7 +486,7 @@ c) (euro)2.000,00 a (euro)3.740,98, para as pessoas singulares, ou até (euro)10
 
 É proibido:
 
-a) Aplicar resíduos orgânicos, estrumes, chorumes, águas residuais e lamas de depuração nos prédios que se situem a Norte e a Este do troço da Via Vitorino Nemésio entre a rotunda da Boavista e a rotunda do Bairro de Nossa Senhora de Fátima;
+a) Aplicar resíduos orgânicos, estrumes, chorumes, águas residuais e lamas de depuração nos prédios que se situem a Norte e a Este do troço da Via [nome] entre a rotunda da Boavista e a rotunda do Bairro de Nossa Senhora de Fátima;
 
 b) Aplicar resíduos orgânicos, estrumes, chorumes, águas residuais e lamas de depuração a menos de 300 m a Sul e a Oeste do troço referido na alínea anterior.
 

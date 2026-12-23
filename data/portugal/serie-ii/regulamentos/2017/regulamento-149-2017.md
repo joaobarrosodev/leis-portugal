@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ Entende-se por estudos postdoc um programa individual de investigação realizad
 
 2 - O pagamento a que se refere o número anterior pode ser dispensado, parcial ou totalmente, se o investigador postdoc contribuir para projetos de investigação ou exercer uma atividade relevante para a FDUNL.
 
-Aprovado pelo Conselho Científico da FDUNL, em 16 de julho de 2014, e homologado pela Diretora da FDUNL, Professora Doutora Teresa Pizarro Beleza, em 4 de setembro de 2014.
+Aprovado pelo Conselho Científico da FDUNL, em 16 de julho de 2014, e homologado pela Diretora da FDUNL, Professora [nome], em 4 de setembro de 2014.
 
 4 de setembro de 2014. - A Diretora, Teresa Pizarro Beleza.
 

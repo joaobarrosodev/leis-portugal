@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 537/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 20 de Fevereiro de 2002:
 
-Alda Maria Vieira Frangolho, técnica de diagnóstico e terapêutica-fisioterapia - autorizada a renovação dos contratos de trabalho a termo certo, por mais três meses, ao abrigo do disposto no [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a 27 de Agosto de 2002.
+[nome], técnica de diagnóstico e terapêutica-fisioterapia - autorizada a renovação dos contratos de trabalho a termo certo, por mais três meses, ao abrigo do disposto no [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a 27 de Agosto de 2002.
 
 2 de Abril de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

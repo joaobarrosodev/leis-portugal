@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 889/2004 - AP. - Por deliberação do conselho de administração de 18 de Março de 2004:
 
-Ricardo Alexandre da Silva Santos, administrador hospitalar do 4.º grau - nomeado administrador hospitalar de 2.ª classe, em regime de substituição, por impedimento do titular do cargo, com efeitos a partir de 1 de Abril de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], administrador hospitalar do 4.º grau - nomeado administrador hospitalar de 2.ª classe, em regime de substituição, por impedimento do titular do cargo, com efeitos a partir de 1 de Abril de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 26 de Março de 2004. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.

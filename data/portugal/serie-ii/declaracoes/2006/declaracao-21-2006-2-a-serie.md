@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 # Declaração n.º 21/2006 (2.ª série)
 
-Declaração n.º 21/2006 (2.ª série). - Substituição do representante da Associação Nacional de Municípios Portugueses no Conselho de Acompanhamento da Criação e Instalação dos Julgados de Paz. - Para os efeitos previstos na alínea e) do n.º 2 do artigo 65.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, declara-se que a Associação Nacional de Municípios Portugueses designou a vereadora da Câmara Municipal de Oeiras Elisabete Oliveira como sua representante no Conselho de Acompanhamento da Criação e Instalação dos Julgados de Paz, com efeitos a 5 de Fevereiro de 2006.
+Declaração n.º 21/2006 (2.ª série). - Substituição do representante da Associação Nacional de Municípios Portugueses no Conselho de Acompanhamento da Criação e Instalação dos Julgados de Paz. - Para os efeitos previstos na alínea e) do n.º 2 do artigo 65.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, declara-se que a Associação Nacional de Municípios Portugueses designou a vereadora da Câmara Municipal de Oeiras [nome] como sua representante no Conselho de Acompanhamento da Criação e Instalação dos Julgados de Paz, com efeitos a 5 de Fevereiro de 2006.
 
 7 de Fevereiro de 2006. - A Secretária-Geral, Adelina Sá Carvalho.

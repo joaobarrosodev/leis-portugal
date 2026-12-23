@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1575/2010
 
 O aviso n.º 14579/2010, inserto no Diário da República, 2.ª série, n.º 141, de 22 de Julho de 2010, foi publicado com inexactidões, pelo que se procede à sua rectificação.
 
-Assim, onde se lê «foram celebrados contratos de trabalho em funções públicas por tempo indeterminado, com Hugo Ricardo Monteiro Constantino, Raquel Cristina Campos Salgueiro [...] com efeitos a 1 de Julho de 2010 e com Sara Cristina Alves Gonçalves e Luís Daniel Figueira Gonçalves dos Santos [...] com efeitos a 5 de Julho de 2010» deve ler-se «foram celebrados contratos de trabalho em funções públicas, por tempo indeterminado, com Hugo Ricardo Monteiro Constantino, Sara Cristina Alves Gonçalves [...] com efeitos a 1 de Julho de 2010, e com Raquel Cristina Campos Salgueiro e Luís Daniel Figueira Gonçalves dos Santos [...] com efeitos a 5 de Julho de 2010».
+Assim, onde se lê «foram celebrados contratos de trabalho em funções públicas por tempo indeterminado, com [nome], [nome] [...] com efeitos a 1 de Julho de 2010 e com [nome] [...] com efeitos a 5 de Julho de 2010» deve ler-se «foram celebrados contratos de trabalho em funções públicas, por tempo indeterminado, com [nome], [nome] [...] com efeitos a 1 de Julho de 2010, e com [nome] [...] com efeitos a 5 de Julho de 2010».
 
 28 de Julho de 2010. - A Vereadora do Pelouro dos Recursos Humanos, Modernização Administrativa e Acção Social, Corália de Almeida Loureiro.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2190420:por
 title: Deliberação n.º 701/2007
 short_title: null
-summary: Nomeação em regime de substituição como encarregada de sector de Ana Isabel Palma Serafim Rosa Ramos
+summary: Nomeação em regime de substituição como encarregada de sector de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 701/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 20 de Março de 2007, foi Ana Isabel Palma Serafim Rosa Ramos, auxiliar de acção médica principal do quadro de pessoal do Hospital José Joaquim Fernandes - Beja, nomeada encarregada de sector em regime de substituição, enquanto durar a ausência ou impedimento do respectivo titular, nos termos do disposto no n.º 1 do artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a partir de 20 de Março de 2007. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 20 de Março de 2007, foi [nome], auxiliar de acção médica principal do quadro de pessoal do Hospital José [nome] - Beja, nomeada encarregada de sector em regime de substituição, enquanto durar a ausência ou impedimento do respectivo titular, nos termos do disposto no n.º 1 do artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a partir de 20 de Março de 2007. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 29 de Março de 2007. - O Presidente do Conselho de Administração, Rui Sousa Santos.

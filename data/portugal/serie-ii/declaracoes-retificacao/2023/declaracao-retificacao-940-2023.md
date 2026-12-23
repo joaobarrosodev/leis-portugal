@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Declaração de Retificação n.º 940/2023
 
-Por meu despacho de 14 de novembro de 2023, proferido no uso da competência delegada pelo Exmo. Tenente-General, Comandante-Geral, foi promovido ao posto de Sargento-ajudante, por antiguidade, em vagas de 2021, o Primeiro-Sargento de Infantaria (1970661) Mário Alexandre da Silva Galhoz.
+Por meu despacho de 14 de novembro de 2023, proferido no uso da competência delegada pelo Exmo. Tenente-General, Comandante-Geral, foi promovido ao posto de Sargento-ajudante, por antiguidade, em vagas de 2021, o Primeiro-Sargento de Infantaria ([número]) [nome].
 
-Assim, relativamente ao [Despacho n.º 12537/2023](https://diariodarepublica.pt/dr/detalhe/despacho/12537-2023-225353950), publicado no Diário da República, 2.ª série, n.º 236, de 7 de dezembro de 2023, onde se lê «Sargento-ajudante de Infantaria (1970661) Mário Alexandre da Silva Galhoz» deve ler-se «Primeiro-Sargento de Infantaria (1970661) Mário Alexandre da Silva Galhoz».
+Assim, relativamente ao [Despacho n.º 12537/2023](https://diariodarepublica.pt/dr/detalhe/despacho/12537-2023-225353950), publicado no Diário da República, 2.ª série, n.º 236, de 7 de dezembro de 2023, onde se lê «Sargento-ajudante de Infantaria ([número]) [nome]» deve ler-se «Primeiro-Sargento de Infantaria ([número]) [nome]».
 
 7 de dezembro de 2023. - O Comandante do Comando da Administração dos Recursos Internos, António Manuel de Oliveira Bogas, Major-General.
 

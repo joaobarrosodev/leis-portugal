@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ validation:
 
 # Regulamento n.º 275/2012
 
-José António Alves Rosado, Vereador da Câmara Municipal de Santiago do Cacém, no uso da competência delegada que lhe é conferida pelo despacho 042/GAP/2009, de 5 de novembro e pela alínea b) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, na redação vigente e em cumprimento do disposto no artigo n.º 91.º da mesma [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), torna público o Regulamento Municipal de Abastecimento de Água de Santiago do Cacem, aprovado pela Câmara Municipal de Santiago do Cacém em reunião ordinária de 08/06/2012 e pela Assembleia Municipal em sessão de 29/06/2012.
+José António Alves Rosado, Vereador da Câmara Municipal de Santiago do Cacém, no uso da competência delegada que lhe é conferida pelo despacho 042/GAP/2009, de 5 de novembro e pela alínea b) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, na redação vigente e em cumprimento do disposto no artigo n.º 91.º da mesma [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), torna público o Regulamento Municipal de Abastecimento de Água de [nome], aprovado pela Câmara Municipal de Santiago do Cacém em reunião ordinária de 08/06/2012 e pela Assembleia Municipal em sessão de 29/06/2012.
 
 O mesmo Regulamento foi, nos termos da lei, publicitado, nos seguintes locais:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,11 +104,11 @@ Para os devidos efeitos, declara-se que o [Despacho n.º 11088/2023](https://dia
 
 Onde se lê:
 
-«Ao abrigo das disposições conjugadas da alínea a) do n.º 2 do artigo 35.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, dos n.os 1 do artigo 20.º e, 1 e 2 do artigo 27.º, ambos da já referida [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), e da alínea b) do artigo 19.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, designo em regime de substituição o técnico superior, Dr. Carlos Alberto Costa Rodrigues, Dirigente intermédia de 3.º grau dos Serviços de Educação, com efeitos a partir de 1 de setembro de 2023.»
+«Ao abrigo das disposições conjugadas da alínea a) do n.º 2 do artigo 35.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, dos n.os 1 do artigo 20.º e, 1 e 2 do artigo 27.º, ambos da já referida [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), e da alínea b) do artigo 19.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, designo em regime de substituição o técnico superior, Dr. [nome], Dirigente intermédia de 3.º grau dos Serviços de Educação, com efeitos a partir de 1 de setembro de 2023.»
 
 deve ler-se:
 
-«Ao abrigo das disposições conjugadas da alínea a) do n.º 2 do artigo 35.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, dos n.os 1 do artigo 20.º e, 1 e 2 do artigo 27.º, ambos da já referida [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), e da alínea b) do artigo 19.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, designo em regime de substituição o técnico superior, Dr. Carlos Alberto Costa Gonçalves, Dirigente intermédio de 3.º grau dos Serviços de Educação, com efeitos a partir de 1 de setembro de 2023.»
+«Ao abrigo das disposições conjugadas da alínea a) do n.º 2 do artigo 35.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, dos n.os 1 do artigo 20.º e, 1 e 2 do artigo 27.º, ambos da já referida [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), e da alínea b) do artigo 19.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, designo em regime de substituição o técnico superior, Dr. [nome], Dirigente intermédio de 3.º grau dos Serviços de Educação, com efeitos a partir de 1 de setembro de 2023.»
 
 30 de outubro de 2023. - O Presidente da Câmara, Eng.º António Cardoso Barbosa.
 

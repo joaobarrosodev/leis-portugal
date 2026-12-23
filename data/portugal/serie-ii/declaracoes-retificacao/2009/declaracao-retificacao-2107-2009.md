@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Por ter sido publicado com inexactidão o despacho n.º 17 675/2009 no Diário d
 
 Onde se lê
 
-A Professora Titular do Grupo 200 - Maria Albertina Dores Benta Taveira
+A Professora Titular do Grupo 200 - [nome]
 
 deve ler-se
 
-A Professora Titular do Grupo 200 - Maria Albertina Dores Bento Taveira
+A Professora Titular do Grupo 200 - [nome]
 
 24 de Agosto de 2009. - O Director, Eduardo José Alves Carreira da Fonseca.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -355,7 +357,7 @@ Paul do Mar, 30 de outubro de 2014.
 
 Pelo Empregador Público:
 
-Paulo Rafael Correia Garcês, Presidente da Junta de Freguesia do Paul do Mar.
+[nome], Presidente da Junta de Freguesia do Paul do Mar.
 
 Dr. João Cunha e Silva, Vice-Presidente do Governo Regional da Madeira.
 
@@ -363,7 +365,7 @@ Dr. José Manuel Ventura Garçês, Secretário Regional do Plano e Finanças.
 
 Pela Associação Sindical:
 
-António João Mendonça Monteiro e Maritza Moreira Abreu Pereira na qualidade de membros da direção e mandatários do STAL.
+[nome] na qualidade de membros da direção e mandatários do STAL.
 
 Depositado em 02 de dezembro de 2014, ao abrigo do artigo 365.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho sob o n.º 154/2014, a fls. 31 do Livro n.º 1.
 

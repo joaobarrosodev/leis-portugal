@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,25 +92,25 @@ validation:
 
 # Edital n.º 1365/2003 (2.ª série)
 
-Edital n.º 1365/2003 (2.ª série). - Por despacho de 6 de Novembro de 2003 do reitor da Universidade Técnica de Lisboa, Prof. J. D. Lopes da Silva, é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental aberto pelo edital n.º 695/2003 (2.ª série), publicado no Diário da República, 2.ª série, n.º 129, de 4 de Junho de 2003, para provimento de um lugar de professor catedrático para o Departamento de Produção Agrícola e Animal, área científica de Produção Animal, do Instituto Superior de Agronomia, nos seguintes termos:
+Edital n.º 1365/2003 (2.ª série). - Por despacho de 6 de Novembro de 2003 do reitor da Universidade Técnica de Lisboa, Prof. [nome], é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental aberto pelo edital n.º 695/2003 (2.ª série), publicado no Diário da República, 2.ª série, n.º 129, de 4 de Junho de 2003, para provimento de um lugar de professor catedrático para o Departamento de Produção Agrícola e Animal, área científica de Produção Animal, do Instituto Superior de Agronomia, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Arnaldo Alves Dias da Silva, professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor Nuno Manuel Vasconcelos Tavares Moreira, professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor José Antunes Afonso de Almeida, professor catedrático da Universidade de Évora.
+Doutor [nome], professor catedrático da Universidade de Évora.
 
-Doutor Luís Manuel dos Anjos Ferreira, professor catedrático da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
 
-Doutor António José Saraiva de Almeida Monteiro, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Rogério Albino Neves de Castro, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Jorge Ferro Silva Meneses, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Para além do presente Regulamento, constitui elemento fundamental a planta de i
 
 ###### Artigo 3.º — Delimitação da área de intervenção
 
-A área de intervenção do Plano é de cerca de 40 000 m2, sendo delimitada a norte pela Estrada da Raposeira, a sul confina com a propriedade de Maria José Andrade e Silva, a nascente com o troço urbano da EN 246 e a poente com a propriedade de João José Ferreira da Silva.
+A área de intervenção do Plano é de cerca de 40 000 m2, sendo delimitada a norte pela Estrada da Raposeira, a sul confina com a propriedade de [nome], a nascente com o troço urbano da EN 246 e a poente com a propriedade de [nome].
 
 II - Disposições regulamentares
 

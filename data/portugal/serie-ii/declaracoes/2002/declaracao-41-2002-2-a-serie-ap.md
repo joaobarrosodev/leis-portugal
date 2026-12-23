@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 41/2002 (2.ª série) - AP. - Por despacho do conselho de administração do Hospital de Cândido de Figueiredo, Tondela, de 19 de Novembro de 2002:
 
-Maria Fernanda Almeida São João Antunes e Maria Manuela Soares Moita Gonçalves, enfermeiras-chefes, e Maria Paula Pereira da Silva Carvalho Riquito, enfermeira, todas desta instituição - autorizada a prorrogação do regime de horário acrescido de quarenta e duas horas semanais por mais um ano, com efeitos a 16 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiras-chefes, e [nome], enfermeira, todas desta instituição - autorizada a prorrogação do regime de horário acrescido de quarenta e duas horas semanais por mais um ano, com efeitos a 16 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 22 de Novembro de 2002. - O Administrador-Delegado, José Manuel Lopes Martins.

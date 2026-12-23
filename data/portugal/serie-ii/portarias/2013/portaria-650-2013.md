@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,45 +91,45 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 26 de setembro de 2013, ingressar no Quadro Permanente da Arma de infantaria no posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Aspirante aluno, 02180104, Bruno Alexandre Bento Morgado - 14,84
+Aspirante aluno, [número], [nome] - 14,84
 
-Aspirante aluno, 12677210, Márcio Emanuel da Fonseca Batista - 14,38
+Aspirante aluno, [número], [nome] - 14,38
 
-Aspirante aluno, 09137009, Pedro Gonçalves Marques - 14,33
+Aspirante aluno, [número], [nome] - 14,33
 
-Aspirante aluno, 02774005, Paulo Jorge Cabral de Sousa - 14,00
+Aspirante aluno, [número], [nome] - 14,00
 
-Aspirante aluno, 02146809, Pedro Nelson Morais Fernandes - 13,92
+Aspirante aluno, [número], [nome] - 13,92
 
-Aspirante aluno, 07532909, Rafael José Batista Massano - 13,83
+Aspirante aluno, [número], [nome] - 13,83
 
-Aspirante aluno, 13927402, José António Ferreira da Silva - 13,71
+Aspirante aluno, [número], [nome] - 13,71
 
-Aspirante aluno, 19060710, João Pedro Oliveira Correia - 13,69
+Aspirante aluno, [número], [nome] - 13,69
 
-Aspirante aluno, 10628010, Henrique Miguel Botas Martins - 13,52
+Aspirante aluno, [número], [nome] - 13,52
 
-Aspirante aluno, 15115810, Valdo Cardeira da Silva - 13,29
+Aspirante aluno, [número], [nome] - 13,29
 
-Aspirante aluno, 16682904, João Paulo Vieira Chaves - 13,25
+Aspirante aluno, [número], [nome] - 13,25
 
-Aspirante aluno, 16158210, Martinho Martins Pinto - 13,20
+Aspirante aluno, [número], [nome] - 13,20
 
-Aspirante aluno, 17789810, Ricardo Filipe Figueiras Marçal - 13,13
+Aspirante aluno, [número], [nome] - 13,13
 
-Aspirante aluno, 02921505, José Alberto Figueira da Silva - 13,01
+Aspirante aluno, [número], [nome] - 13,01
 
-Aspirante aluno, 19291710, Luís Filipe da Silva Araújo - 12,98
+Aspirante aluno, [número], [nome] - 12,98
 
-Aspirante aluno, 14559210, João Pedro de Almeida Lopes - 12,94
+Aspirante aluno, [número], [nome] - 12,94
 
-Aspirante aluno, 06230810, João Pedro da Silva Medronho - 12,90
+Aspirante aluno, [número], [nome] - 12,90
 
-Aspirante aluno, 02424506, José Manuel Moniz Cunha - 12,78
+Aspirante aluno, [número], [nome] - 12,78
 
-Aspirante aluno, 11065509, Nuno Filipe Lopes Ribeiro - 12,50
+Aspirante aluno, [número], [nome] - 12,50
 
-Aspirante aluno, 18540110, Henrique Manuel Rodrigues Bastos - 11,98
+Aspirante aluno, [número], [nome] - 11,98
 
 Os referidos militares contam a antiguidade no posto de Alferes, desde 01 de outubro de 2013, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados na primeira posição da estrutura remuneratória do posto de Alferes, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

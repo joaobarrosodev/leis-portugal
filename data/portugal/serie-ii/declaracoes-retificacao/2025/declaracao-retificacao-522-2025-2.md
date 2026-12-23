@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,27 +88,27 @@ Por ter sido publicado com inexatidão o Despacho n.º 4836/2025, no Diário da 
 
 «Vogais Efetivos:
 
-Susana Custódio, Professora Associada da Faculdade de Ciências da Universidade de Lisboa;
+[nome], Professora Associada da Faculdade de Ciências da Universidade de Lisboa;
 
-Leonardo Azevedo Guerra Raposo Pereira, Professor Associado com Agregação do Instituto Superior Técnico da Universidade de Lisboa;
+[nome], Professor Associado com Agregação do Instituto Superior Técnico da Universidade de Lisboa;
 
-Luís Manuel Henriques Marques Matias, Professor Associado com Agregação, da Faculdade de Ciências da Universidade Lisboa;
+[nome], Professor Associado com Agregação, da Faculdade de Ciências da Universidade Lisboa;
 
-Carlos Sousa Oliveira, Professor Catedrático Jubilado, do Instituto Superior Técnico, da Universidade de Lisboa.»
+[nome], Professor Catedrático Jubilado, do Instituto Superior Técnico, da Universidade de Lisboa.»
 
 deve ler-se:
 
 «Vogais efetivos:
 
-Susana Custódio, professora associada da Faculdade de Ciências da Universidade de Lisboa;
+[nome], professora associada da Faculdade de Ciências da Universidade de Lisboa;
 
-Leonardo Azevedo Guerra Raposo Pereira, professor associado com agregação do Instituto Superior Técnico da Universidade de Lisboa;
+[nome], professor associado com agregação do Instituto Superior Técnico da Universidade de Lisboa;
 
-Maria Ana de Carvalho Viana Baptista, professora coordenadora principal do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa;
+[nome], professora coordenadora principal do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa;
 
-Luís Manuel Henriques Marques Matias, professor associado com agregação da Faculdade de Ciências da Universidade Lisboa;
+[nome], professor associado com agregação da Faculdade de Ciências da Universidade Lisboa;
 
-Carlos Sousa Oliveira, professor catedrático jubilado do Instituto Superior Técnico da Universidade de Lisboa.»
+[nome], professor catedrático jubilado do Instituto Superior Técnico da Universidade de Lisboa.»
 
 19 de maio de 2025. - O Presidente do Instituto Politécnico de Lisboa, Prof. Doutor António José da Cruz Belo.
 

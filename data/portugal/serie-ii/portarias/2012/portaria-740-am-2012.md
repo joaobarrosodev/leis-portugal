@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ validation:
 
 # Portaria n.º 740-AM/2012
 
-O conjunto formado pela casa, capela, jardins e portais da Quinta da Bouça-Cova foi mandado edificar na primeira metade do século XVIII pela família Castro Pereira. Desde 1958 a quinta alberga o Seminário Seráfico dos Frades Menores Capuchinhos.
+O conjunto formado pela casa, capela, jardins e portais da Quinta da Bouça-Cova foi mandado edificar na primeira metade do século XVIII pela família [nome]. Desde 1958 a quinta alberga o Seminário Seráfico dos Frades Menores Capuchinhos.
 
-O elemento principal do conjunto é a casa de planta em L e linhas barrocas, onde se destaca a grande escadaria, a distribuição simétrica dos vãos com molduras recortadas, bem como os tectos em estuque e os lambris de azulejo no interior. A capela, dedicada a Nossa Senhora Mãe dos Homens, terá sido reedificada quando da construção do solar, cerca de 1726, sendo então devotada a Santa Quitéria. O espaço envolvente, delimitado por muro com portão coroado por brasão de armas, integra dois jardins, um deles setecentista, e uma sumptuosa fonte de gosto barroco.
+O elemento principal do conjunto é a casa de planta em L e linhas barrocas, onde se destaca a grande escadaria, a distribuição simétrica dos vãos com molduras recortadas, bem como os tectos em estuque e os lambris de azulejo no interior. A capela, dedicada a Nossa Senhora [nome], terá sido reedificada quando da construção do solar, cerca de 1726, sendo então devotada a Santa Quitéria. O espaço envolvente, delimitado por muro com portão coroado por brasão de armas, integra dois jardins, um deles setecentista, e uma sumptuosa fonte de gosto barroco.
 
 A classificação do conjunto formado pela casa, capela, jardins e portais da Quinta da Bouça-Cova reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético do bem e a sua concepção arquitectónica e paisagística.
 

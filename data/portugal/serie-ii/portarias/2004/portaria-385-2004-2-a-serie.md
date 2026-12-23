@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 385/2004 (2.ª série)
 
-Portaria n.º 385/2004 (2.ª série). - Louvo o coronel de infantaria NIM 00996472, Fernando José Reis, pela forma competente, eficiente, digna, prestigiante e altamente meritória como desempenhou as suas variadas funções no Instituto de Acção Social das Forças Armadas (IASFA).
+Portaria n.º 385/2004 (2.ª série). - Louvo o coronel de infantaria NIM [número], [nome], pela forma competente, eficiente, digna, prestigiante e altamente meritória como desempenhou as suas variadas funções no Instituto de Acção Social das Forças Armadas (IASFA).
 
 Oficial possuidor de elevada e irrepreensível postura ética, de assinalável capacidade de trabalho e de reconhecidos atributos técnico-profissionais, associados a uma grande disponibilidade, constituiu-se num colaborador de excepção cujo contributo se revestiu de alto valor para o IASFA.
 
@@ -96,8 +98,8 @@ Devido à sua formação específica, foi chamado pela Defesa Nacional, após no
 
 Militar frontal, de vincada personalidade e dedicação, dotado de sólidos dotes de carácter e elevado espírito de missão, a sua conduta foi, em todas as circunstâncias, pautada pelo rigor, correcção e lealdade. A discrição, bom senso e afabilidade constituíram factores determinantes na criação de um são, agradável e motivador ambiente de trabalho com todos aqueles que com ele tiveram o privilégio de contactar.
 
-Pelo que aqui fica expresso, é muito grato ao Ministro de Estado e da Defesa Nacional reconhecer publicamente as excelentes qualidades pessoais e profissionais patenteadas pelo coronel de infantaria Fernando Reis e considerar os serviços por si prestados como extraordinários, relevantes e distintos, dos quais resultaram honra e lustre para as Forças Armadas, para a Defesa Nacional e para o País.
+Pelo que aqui fica expresso, é muito grato ao Ministro de Estado e da Defesa Nacional reconhecer publicamente as excelentes qualidades pessoais e profissionais patenteadas pelo coronel de infantaria [nome] e considerar os serviços por si prestados como extraordinários, relevantes e distintos, dos quais resultaram honra e lustre para as Forças Armadas, para a Defesa Nacional e para o País.
 
-Assim, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do n.º 2 do artigo 38.º e dos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos o coronel de infantaria Fernando José Reis.
+Assim, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do n.º 2 do artigo 38.º e dos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos o coronel de infantaria [nome].
 
 26 de Março de 2004. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

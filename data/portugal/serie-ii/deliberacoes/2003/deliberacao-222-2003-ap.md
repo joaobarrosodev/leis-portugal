@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 222/2003 - AP
 
-Deliberação n.º 222/2003 - AP. - Por deliberação de 9 de Outubro de 2002 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a atribuição de gratificação mensal à assistente administrativa especialista a Maria Belo Pereira Baguinho, pelas funções exercidas de secretariado ao delegado regional de saúde do Norte e ao coordenador do Centro Regional de Saúde Pública, nos termos do n.º 4 do artigo 11.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, aditado pelo artigo 6.º do [Decreto-Lei n.º 393/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-1990-565270), de 11 de Dezembro.
+Deliberação n.º 222/2003 - AP. - Por deliberação de 9 de Outubro de 2002 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a atribuição de gratificação mensal à assistente administrativa especialista a [nome], pelas funções exercidas de secretariado ao delegado regional de saúde do Norte e ao coordenador do Centro Regional de Saúde Pública, nos termos do n.º 4 do artigo 11.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, aditado pelo artigo 6.º do [Decreto-Lei n.º 393/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-1990-565270), de 11 de Dezembro.
 
 3 de Janeiro de 2003. - Pelo Conselho de Administração, o Vogal, José R. Rodrigues.

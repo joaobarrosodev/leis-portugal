@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1224545:por
 title: Deliberação n.º 653/2010
 short_title: null
-summary: Concede licença sem vencimento por um ano a Maria Cristina Machado Costa
+summary: Concede licença sem vencimento por um ano a [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 653/2010
 
-Por deliberação do Conselho Directivo do Instituto da Droga e da Toxicodependência, IP de 18/12/2008, foi concedida licença sem vencimento por um ano, ao abrigo do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, à trabalhadora Maria Cristina Machado Costa, com a categoria de Técnica Superior, com efeitos a 1 de Janeiro de 2009.
+Por deliberação do Conselho Directivo do Instituto da Droga e da Toxicodependência, IP de 18/12/2008, foi concedida licença sem vencimento por um ano, ao abrigo do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, à trabalhadora [nome], com a categoria de Técnica Superior, com efeitos a 1 de Janeiro de 2009.
 
-Data: 20/11/2009. - Nome: Dr. Adelino Vale Ferreira, Cargo: Delegado da Delegação Regional do Norte do IDT, IP.
+Data: 20/11/2009. - Nome: [nome]: Delegado da Delegação Regional do Norte do IDT, IP.
 
 203108994

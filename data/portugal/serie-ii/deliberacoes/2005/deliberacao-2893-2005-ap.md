@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 2893/2005 - AP
 
-Deliberação n.º 2893/2005 - AP. - Por despacho de 7 de Junho de 2005 do vogal do conselho de administração da Administração Regional de Saúde do Norte, foi ratificado o contrato de trabalho a termo certo celebrado com o médico Jean Paul Carreira Pinto, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses e que teve o seu início em 2 de Fevereiro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 2893/2005 - AP. - Por despacho de 7 de Junho de 2005 do vogal do conselho de administração da Administração Regional de Saúde do Norte, foi ratificado o contrato de trabalho a termo certo celebrado com o médico [nome], ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses e que teve o seu início em 2 de Fevereiro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 6 de Julho de 2005. - O Coordenador, Álvaro Redondo Moreira de Sousa.

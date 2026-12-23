@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 575/2001 - AP. - Por deliberação do conselho de administração deste Centro de 17 de Outubro de 2000:
 
-Maria Manuela Simões Henriques, técnica de 2.ª classe de anatomia patológica, citológica e tanatológica, do quadro de pessoal dos HUC - nomeada, por conveniência de serviço, com efeitos a partir de 1 de Fevereiro de 2001, mediante prévia aprovação em concurso, na categoria de técnico de 2.ª classe de anatomia patológica, citológica e tanatológica, escalão 1, índice 110, da carreira de técnico de diagnóstico e terapêutica do quadro deste Centro. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de 2.ª classe de anatomia patológica, citológica e tanatológica, do quadro de pessoal dos HUC - nomeada, por conveniência de serviço, com efeitos a partir de 1 de Fevereiro de 2001, mediante prévia aprovação em concurso, na categoria de técnico de 2.ª classe de anatomia patológica, citológica e tanatológica, escalão 1, índice 110, da carreira de técnico de diagnóstico e terapêutica do quadro deste Centro. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 5 de Janeiro de 2001. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

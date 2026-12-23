@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ validation:
 
 # Regulamento n.º 520/2014
 
-O ISLA - Santarém, Educação e Cultura, Sociedade Unipessoal Lda., entidade instituidora do ISLA - Instituto Superior de Gestão e Administração de Santarém, cujo interesse público é reconhecido pelo [Decreto-Lei n.º 86/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2013-497403), de 26 de junho, procede, nos termos do n.º 1 do artigo 10.º, do n.º 2 do artigo 11.º e do n.º 3 do artigo 24.º do [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março, à alteração do [Regulamento n.º 372/2014](https://diariodarepublica.pt/dr/detalhe/regulamento/372-2014-56057968), de 13 de agosto, dos Cursos Técnicos Superiores Profissionais.
+O ISLA - Santarém, Educação e Cultura, Sociedade [nome]., entidade instituidora do ISLA - Instituto Superior de Gestão e Administração de Santarém, cujo interesse público é reconhecido pelo [Decreto-Lei n.º 86/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2013-497403), de 26 de junho, procede, nos termos do n.º 1 do artigo 10.º, do n.º 2 do artigo 11.º e do n.º 3 do artigo 24.º do [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março, à alteração do [Regulamento n.º 372/2014](https://diariodarepublica.pt/dr/detalhe/regulamento/372-2014-56057968), de 13 de agosto, dos Cursos Técnicos Superiores Profissionais.
 
-12 de setembro de 2014. - O Diretor, Domingos Martinho. - O Gerente, Manuel de Almeida Damásio.
+12 de setembro de 2014. - O Diretor, Domingos Martinho. - O Gerente, [nome].
 
 Regulamento dos Cursos Técnicos Superiores Profissionais
 

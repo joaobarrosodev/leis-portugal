@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ Preambulo
 
 A atribuição a Portugal da responsabilidade pela organização do UEFA Euro 2004TM assume inegável interesse nacional, expressamente reconhecido pela [Resolução do Conselho de Ministros n.º 117/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/117-1998-241455), de 3 de Setembro, não só pela importância do próprio evento desportivo, mas também pela possibilidade que representa de projecção externa da imagem do País.
 
-No protocolo celebrado com a Union des Associations Européennes de Football (UEFA), a cidade de Faro comprometeu-se a tomar as medidas necessárias para garantir, na sua área de intervenção territorial, a protecção dos direitos comerciais inerentes ao evento.
+No protocolo celebrado com a Union des [nome] (UEFA), a cidade de Faro comprometeu-se a tomar as medidas necessárias para garantir, na sua área de intervenção territorial, a protecção dos direitos comerciais inerentes ao evento.
 
 A legislação em vigor em matéria de publicidade é ainda insuficiente para desmotivar a tendência, cada vez mais acentuada, de determinadas entidades que, por qualquer razão, não estão autorizadas a associar, directa ou indirectamente, a um determinado evento os seus produtos, marcas ou outros sinais distintivos de comércio, dele se possam aproveitar para, através de publicidade parasitária, obter a visibilidade e os benefícios promocionais dos patrocinadores oficiais, que suportam avultadas quantias para obter esse estatuto de exclusividade.
 

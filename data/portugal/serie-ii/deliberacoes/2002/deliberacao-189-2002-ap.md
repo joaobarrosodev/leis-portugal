@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 189/2002 - AP. - Por deliberação de 11 de Dezembro de 2001 do conselho de administração:
 
-Autorizada renovação do contrato de exercício de funções em regime de acumulação entre este Hospital e a Carla Maria Correia Alves da Costa, pertencente ao quadro de pessoal da Administração Regional de Saúde-Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Trofa, por um período de seis meses, eventualmente renováveis, com início em 30 de Outubro de 2001 e horário semanal de dezoito horas, ao abrigo do artigo 31.º, n.º 1 e seguintes do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na redacção dada pelo [Decreto-Lei n.º 407/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/407-1991-288873), de 17 de Outubro, com observância do disposto no artigo 8.º do [Decreto-Lei n.º 413/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1998-285557), de 23 de Dezembro, e ainda do regime da circular normativa n.º 16/94 do DRHS, para exercer funções de enfermeira especialista, área de saúde materna/obstétrica. (Isenta de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
+Autorizada renovação do contrato de exercício de funções em regime de acumulação entre este Hospital e a [nome], pertencente ao quadro de pessoal da Administração Regional de Saúde-Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Trofa, por um período de seis meses, eventualmente renováveis, com início em 30 de Outubro de 2001 e horário semanal de dezoito horas, ao abrigo do artigo 31.º, n.º 1 e seguintes do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na redacção dada pelo [Decreto-Lei n.º 407/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/407-1991-288873), de 17 de Outubro, com observância do disposto no artigo 8.º do [Decreto-Lei n.º 413/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1998-285557), de 23 de Dezembro, e ainda do regime da circular normativa n.º 16/94 do DRHS, para exercer funções de enfermeira especialista, área de saúde materna/obstétrica. (Isenta de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 
 12 de Dezembro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

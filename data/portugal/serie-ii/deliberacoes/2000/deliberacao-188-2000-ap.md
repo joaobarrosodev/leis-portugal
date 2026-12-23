@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 188/2000 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 20 de Dezembro de 1999, proferida por competência delegada:
 
-Deliberado renovar o regime de horário acrescido à enfermeira especialista do quadro de pessoal desta Maternidade, Maria de Lurdes Monteiro Colaço, com efeitos a partir de 10 de Novembro de 1999 e término em 9 de Junho de 2000.
+Deliberado renovar o regime de horário acrescido à enfermeira especialista do quadro de pessoal desta Maternidade, [nome], com efeitos a partir de 10 de Novembro de 1999 e término em 9 de Junho de 2000.
 
-Deliberado renovar o regime de horário acrescido à enfermeira graduada do quadro de pessoal desta Maternidade, Ana Cristina Gomes Lopes Pereira Nero, com efeitos a partir de 2 de Dezembro de 1999 e término em 9 de Junho de 2000.
+Deliberado renovar o regime de horário acrescido à enfermeira graduada do quadro de pessoal desta Maternidade, [nome], com efeitos a partir de 2 de Dezembro de 1999 e término em 9 de Junho de 2000.
 
 22 de Dezembro de 1999. - O Administrador-Delegado, Leonel Rodrigues.

@@ -4,7 +4,7 @@ id: pt:dre:203158521:por
 title: Deliberação (extrato) n.º 1206/2022
 short_title: null
 summary: Designação no cargo de coordenadora do Núcleo de Gestão da Qualificação, do Centro de Emprego e Formação Profissional
-  de Aveiro, da licenciada Carla Alexandra Mendes Antunes
+  de Aveiro, da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,27 +89,13 @@ validation:
 
 # Deliberação (extrato) n.º 1206/2022
 
-Nos termos e ao abrigo do previsto no n.º 6 do artigo 5.º dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 319/2012, de 12 de outubro, alterada pela Portaria n.º 191/2015, de 29 de junho, e no n.º 11 do artigo 21.º do Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Conselho Diretivo, na sua reunião de 9 de setembro de 2022, deliberou designar, em regime de comissão de serviço, a licenciada, Carla Alexandra Mendes Antunes, como Coordenadora de Núcleo do Núcleo de Gestão da Qualificação, Nível 2, do Centro de Emprego e Formação Profissional de Aveiro, da Delegação Regional do Centro, cargo de direção intermédia de 2.º grau, com efeitos a 10 de setembro de 2022.
+Nos termos e ao abrigo do previsto no n.º 6 do artigo 5.º dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 319/2012, de 12 de outubro, alterada pela Portaria n.º 191/2015, de 29 de junho, e no n.º 11 do artigo 21.º do Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Conselho Diretivo, na sua reunião de 9 de setembro de 2022, deliberou designar, em regime de comissão de serviço, a licenciada, [nome], como Coordenadora de Núcleo do Núcleo de Gestão da Qualificação, Nível 2, do Centro de Emprego e Formação Profissional de Aveiro, da Delegação Regional do Centro, cargo de direção intermédia de 2.º grau, com efeitos a 10 de setembro de 2022.
 
 A presente designação é fundamentada no facto de, em sede de procedimento concursal, a mestre, ter revelado comprovada experiência profissional na área de atuação do cargo, formação profissional nas áreas de interesse do lugar a prover, forte motivação, sentido de organização e capacidade de liderança, conforme evidencia a respetiva nota curricular em anexo:
 
 Nota curricular
 
-Carla Alexandra Mendes Antunes, é licenciada em Ciências Sociais - Área Vocacional de Psicologia Social pela Universidade Aberta (2007), pós-graduada em Gestão da Formação pela Webstudy - Centro de Formação, Lda. (2016) e detentora do Certificado de Competências Pedagógicas (2007).
-
-Desempenha, desde 15 de abril de 2019, em regime de substituição, o cargo de Coordenadora de Núcleo do Núcleo da Qualificação do Centro de Emprego e Formação Profissional de Aveiro da Delegação Regional do Centro. É Técnica Superior desde junho de 2013 no Instituto do Emprego e Formação Profissional, IP que integrou em abril de 2000 como Técnica Administrativa. No seu percurso no IEFP, IP, tendo também desenvolvido funções quer na área administrativa e financeira quer na do emprego, especializou a sua atividade essencialmente no desenvolvimento, gestão e acompanhamento técnico pedagógico de ações de formação profissional, locais e/ou descentradas, das modalidades de Aprendizagem, Educação e Formação de Jovens, Educação e Formação de Adultos, Formação em Competências Básicas, Formação Modular, Vida Ativa, e Português para Todos, no que respeita a grupos, equipas, espaços e parcerias formativos, apoios sociais aos formandos, formação prática em contexto de trabalho, provas de avaliação final e certificação.
-
-Integrou a equipa de acompanhamento técnico-pedagógico e financeiro das ações externalizadas (Aprendizagem) do plano de formação do Centro de Emprego e Formação Profissional do Barlavento.
-
-Entre janeiro de 2014 e julho de 2016 foi Chefe do Gabinete de Apoio à Presidência do Município de Lagoa (Algarve), responsável pelo Gabinete de Comunicação e Imagem do Município, pelo pelouro da Modernização Administrativa e Simplex Autárquico e implementação do Balcão Único Municipal.
-
-Integrou, de janeiro de 2014 até maio de 2016, com funções de moderação, a Comissão para a Igualdade e Cidadania do Município de Lagoa.
-
-Integrou, de junho de 2015 a maio de 2016, a equipa fixa de interlocução do Município de Lagoa com o projeto de cooperação internacional LGE Local Gender Equality promovido pelo Centro de Estudos Sociais da Universidade de Coimbra.
-
-Integrou, de abril de 2006 a abril de 2010, a Comissão de Proteção de Crianças e Jovens de Lagoa na qualidade de elemento designado pela Assembleia Municipal de Lagoa (Algarve).
-
-Ao nível da participação pública foi Tesoureiro da Junta de Freguesia de Lagoa (Algarve) (2009/2013), 2.º Secretário da Mesa da Assembleia Municipal de Lagoa (Algarve) e 1.º Secretário da Mesa da Assembleia de Freguesia de Carvoeiro (2001/2005).
+[…]
 
 2022-10-27. - A Diretora do Departamento de Recursos Humanos, Ana Paula Gonçalves Antunes.
 

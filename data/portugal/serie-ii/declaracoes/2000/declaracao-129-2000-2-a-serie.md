@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 129/2000 (2.ª série)
 
-Declaração n.º 129/2000 (2.ª série). - Para os devidos efeitos se declara que Margarida Emília Nunes Caldeira, candidata classificada em 2.º lugar no concurso interno de acesso geral para o provimento de 18 lugares vagos na categoria de técnico superior de 1.ª classe da carreira de técnico superior (dotação global de técnico superior de 2.ª classe até principal) do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 86, de 13 de Abril de 1999, foi retirada da lista de classificação final, por ter recusado ser provida no lugar a que tem direito de acordo com a sua ordenação.
+Declaração n.º 129/2000 (2.ª série). - Para os devidos efeitos se declara que [nome], candidata classificada em 2.º lugar no concurso interno de acesso geral para o provimento de 18 lugares vagos na categoria de técnico superior de 1.ª classe da carreira de técnico superior (dotação global de técnico superior de 2.ª classe até principal) do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 86, de 13 de Abril de 1999, foi retirada da lista de classificação final, por ter recusado ser provida no lugar a que tem direito de acordo com a sua ordenação.
 
 4 de Abril de 2000. - O Director de Serviços de Administração Geral, Abel Carlos R. Santos Martins.

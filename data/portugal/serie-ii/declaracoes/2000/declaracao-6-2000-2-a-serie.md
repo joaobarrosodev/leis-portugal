@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Declaração n.º 6/2000 (2.ª série). - Para efeitos do disposto no [Decreto-Lei n.º 13/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-1994-509198), de 15 de Janeiro, declara-se que:
 
-1 - Por despacho de 5 de Março de 1999 do vice-presidente da JAE, engenheiro Carlos Leitão, foi aprovado o estudo prévio da EN 238 - variante entre Ferreira do Zêzere (próx.) e a EN 110.
+1 - Por despacho de 5 de Março de 1999 do vice-presidente da JAE, engenheiro [nome], foi aprovado o estudo prévio da EN 238 - variante entre Ferreira do Zêzere (próx.) e a EN 110.
 
 2 - O referido estudo prévio estará patente durante 30 dias nos Serviços Regionais de Estradas de Lisboa e na Direcção de Estradas do Distrito de Santarém.
 

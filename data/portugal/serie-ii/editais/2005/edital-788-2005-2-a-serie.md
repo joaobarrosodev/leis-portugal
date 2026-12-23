@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -276,19 +278,19 @@ e) Outros documentos que o candidato entenda dever apresentar para apreciação 
 
 14 - A constituição do júri será a seguinte:
 
-Presidente - Professor-adjunto Luís Filipe Pires Fernandes, vice-presidente do conselho directivo da Escola Superior de Educação do Instituto Politécnico de Bragança.
+Presidente - Professor-adjunto [nome], vice-presidente do conselho directivo da Escola Superior de Educação do Instituto Politécnico de Bragança.
 
 Vogais efectivos:
 
-Dr. António Cândido Alves, secretário da Escola Superior de Educação do Instituto Politécnico de Bragança.
+Dr. [nome], secretário da Escola Superior de Educação do Instituto Politécnico de Bragança.
 
-Mestre João Sérgio Pina de Carvalho Sousa, professor-adjunto da Escola Superior de Educação do Instituto Politécnico de Bragança.
+Mestre [nome], professor-adjunto da Escola Superior de Educação do Instituto Politécnico de Bragança.
 
 Vogais suplentes:
 
-Dr. Márcio Rogério Campelo Carvalho, especialista de informática do grau 1 da Escola Superior de Educação do Instituto Politécnico de Bragança.
+Dr. [nome], especialista de informática do grau 1 da Escola Superior de Educação do Instituto Politécnico de Bragança.
 
-Maria Fátima Lopes Catumba, técnica profissional especialista principal da Escola Superior de Educação do Instituto Politécnico de Bragança.
+[nome], técnica profissional especialista principal da Escola Superior de Educação do Instituto Politécnico de Bragança.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

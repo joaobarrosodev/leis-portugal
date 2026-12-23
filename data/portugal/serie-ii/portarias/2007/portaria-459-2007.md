@@ -4,7 +4,7 @@ id: pt:dre:2516145:por
 title: Portaria n.º 459/2007
 short_title: null
 summary: Ingresso no QP, promoção e passagem a reforma extraordinária por reconstituição de carreira do CAP GRAD MIL (DFA)
-  NIM 09960668, João Manuel de Morais Lamas da Silva
+  NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Portaria n.º 459/2007
 
-Por portaria de 13 de Fevereiro de 2007 do chefe do Estado-Maior do Exército, ingressou no quadro permanente do quadro especial de infantaria o CAP GRAD MIL INF (DFA) 09960668, João Manuel de Morais Lamas da Silva, desde 8 de Maio de 1997, data da declaração de opção pelo serviço activo em regime que dispense plena validez, ao abrigo do n.º 2 do artigo 7.º do [Decreto-Lei n.º 210/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1973-421985), de 9 de Maio, no posto de alferes com antiguidade reportada a 1 de Novembro de 1971 e à reconstituição de carreira, de acordo com a alínea a) do n.º 1 do artigo 54.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, conjugado com a [Portaria n.º 94/76](https://diariodarepublica.pt/dr/detalhe/portaria/94-1976-507658), e para execução do acórdão de 19 de Dezembro de 2001, reformado pelo Acórdão de 6 de Maio de 2004, do Tribunal Central Administrativo, com promoção aos seguintes postos:
+Por portaria de 13 de Fevereiro de 2007 do chefe do Estado-Maior do Exército, ingressou no quadro permanente do quadro especial de infantaria o CAP GRAD MIL INF (DFA) [número], [nome], desde 8 de Maio de 1997, data da declaração de opção pelo serviço activo em regime que dispense plena validez, ao abrigo do n.º 2 do artigo 7.º do [Decreto-Lei n.º 210/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1973-421985), de 9 de Maio, no posto de alferes com antiguidade reportada a 1 de Novembro de 1971 e à reconstituição de carreira, de acordo com a alínea a) do n.º 1 do artigo 54.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, conjugado com a [Portaria n.º 94/76](https://diariodarepublica.pt/dr/detalhe/portaria/94-1976-507658), e para execução do acórdão de 19 de Dezembro de 2001, reformado pelo Acórdão de 6 de Maio de 2004, do Tribunal Central Administrativo, com promoção aos seguintes postos:
 
 Tenente, com antiguidade de 1 de Dezembro de 1972;
 
@@ -120,7 +122,7 @@ Tenente-coronel, com antiguidade de 1 de Julho de 1992;
 
 Coronel, com antiguidade de 13 de Outubro de 1998.
 
-Fica intercalado na lista geral de antiguidade da sua arma, à esquerda do então COR INF 03862868, Emídio dos Santos Garcia, promovido com a mesma antiguidade.
+Fica intercalado na lista geral de antiguidade da sua arma, à esquerda do então COR INF [número], [nome], promovido com a mesma antiguidade.
 
 Tem direitos administrativos desde 8 de Maio de 1997 (data em que apresentou requerimento de opção pelo serviço activo em regime que dispense plena validez), em conformidade com o despacho de 27 de Março de 2002 do Ministro da Defesa Nacional, conjugado com o [Decreto-Lei n.º 43/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1976-506028), de 20 de Janeiro.
 

@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 # Portaria n.º 740-J/2012
 
-O Palácio da Rosa ergue-se no vetusto bairro da Mouraria, adossado a um lance da Cerca Fernandina de Lisboa, no local onde algumas notícias situam a antiga casa do alcaide mouro. A frontaria do edifício está alinhada com uma fachada lateral da igreja paroquial de São Lourenço, de origem tercentista, cuja evolução arquitectónica se viria a articular intimamente com a palaciana.
+O Palácio da Rosa ergue-se no vetusto bairro da Mouraria, adossado a um lance da Cerca [nome], no local onde algumas notícias situam a antiga casa do alcaide mouro. A frontaria do edifício está alinhada com uma fachada lateral da igreja paroquial de São Lourenço, de origem tercentista, cuja evolução arquitectónica se viria a articular intimamente com a palaciana.
 
-A feição atual do palácio, provavelmente construído no século XVII sobre uma casa nobre quinhentista que pertenceu ao morgado de São Lourenço, resulta da profunda intervenção arquitetónica de finais de Novecentos realizada a expensas de João Xavier de Lima, cuja família (Viscondes de Vila Nova de Cerveira, Marqueses de Ponte de Lima e Marqueses de Castelo Melhor) foi proprietária do imóvel desde a sua fundação e até ao século XX.
+A feição atual do palácio, provavelmente construído no século XVII sobre uma casa nobre quinhentista que pertenceu ao morgado de São Lourenço, resulta da profunda intervenção arquitetónica de finais de Novecentos realizada a expensas de [nome], cuja família (Viscondes de Vila Nova de Cerveira, Marqueses de Ponte de Lima e Marqueses de Castelo Melhor) foi proprietária do imóvel desde a sua fundação e até ao século XX.
 
 As fachadas do edifício principal caracterizam-se por grande sobriedade e depuração, seguramente resultado das intervenções pós-terramoto de 1755, destacando-se o portal nobre de linguagem barroca e rococó. O interior é rico em exemplares de arte decorativas, incluindo estuques, pinturas e frescos de gosto romântico e pompeiano, e um excelente património azulejar de épocas diferenciadas, de que é exemplo o revestimento azulejar azul e branco do pátio interno, executado na Fábrica da Viúva Lamego entre 1904 e 1906.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Deliberação n.º 1438/2026
 
-Ao abrigo dos art.os 44 a 49 do Código do Procedimento Administrativo e do [Despacho (extrato) n.º 2674/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/2674-2025-908938874), publicado na 2.ª série do Diário da República (n.º 40), de 26-02-2025, a Vogal Executiva do Conselho de Administração da Unidade Local de Saúde de Lisboa Ocidental, E. P. E., Dr.ª Maria Armanda Morato Bravo Moura, subdelegou competências na Diretora do Serviço de Gestão de Compras da mesma Unidade Local de Saúde, Dr.ª Andrea Mónica Fernandes Oliveira Malta, que vem agora subdelegar algumas das competências que lhe foram subdelegadas nos seguintes termos:
+Ao abrigo dos art.os 44 a 49 do Código do Procedimento Administrativo e do [Despacho (extrato) n.º 2674/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/2674-2025-908938874), publicado na 2.ª série do Diário da República (n.º 40), de 26-02-2025, a Vogal Executiva do Conselho de Administração da Unidade Local de Saúde de Lisboa Ocidental, E. P. E., Dr.ª [nome], subdelegou competências na Diretora do Serviço de Gestão de Compras da mesma Unidade Local de Saúde, Dr.ª [nome], que vem agora subdelegar algumas das competências que lhe foram subdelegadas nos seguintes termos:
 
-1 - Na Coordenadora da Unidade de Material de Consumo Administrativo, Hoteleiro, Prestação de Serviços, Imobilizado e Obras Públicas, Manutenção e Conservação, Reparações e Assistências Técnicas da Unidade Local de Saúde de Lisboa Ocidental, E. P. E., Dr.ª Sónia Cristina dos Santos Azevedo:
+1 - Na Coordenadora da Unidade de Material de Consumo Administrativo, Hoteleiro, Prestação de Serviços, Imobilizado e Obras Públicas, Manutenção e Conservação, Reparações e Assistências Técnicas da Unidade Local de Saúde de Lisboa Ocidental, E. P. E., Dr.ª [nome]:
 
 1.1 - Autorizar a realização de despesas com a aquisição Material de Consumo Administrativo, Hoteleiro, Prestação de Serviços, Imobilizado e Obras Públicas, Manutenção e Conservação, Reparações e Assistências Técnicas, até ao montante de 10 000,00 € (dez mil euros);
 
@@ -98,7 +100,7 @@ Ao abrigo dos art.os 44 a 49 do Código do Procedimento Administrativo e do [Des
 
 1.4 - Indicar quem a substitui nas suas ausências e impedimentos, após concordância da ora subdelegante.
 
-2 - No Coordenador da Unidade de Consumo Clínico e Ajudas Técnicas da Unidade Local de Saúde de Lisboa Ocidental, E. P. E., Dr. Mário André Pinheiro de Magalhães Macedo, as seguintes competências:
+2 - No Coordenador da Unidade de Consumo Clínico e Ajudas Técnicas da Unidade Local de Saúde de Lisboa Ocidental, E. P. E., Dr. [nome], as seguintes competências:
 
 2.1 - Autorizar a realização de despesas com a aquisição de material de Consumo Clínico e Ajudas Técnicas até ao montante de 10 000,00 € (dez mil euros);
 

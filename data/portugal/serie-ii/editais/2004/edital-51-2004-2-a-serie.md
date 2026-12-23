@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,14 +160,14 @@ E=entrevista.
 
 12 - O júri que apreciará as candidaturas foi designado pelo conselho científico da ESTGOH, tendo a seguinte constituição:
 
-Presidente - Mestre José Manuel da Cunha Torres, professor-adjunto do Instituto Superior de Engenharia de Coimbra e presidente do conselho científico da ESTGOH.
+Presidente - Mestre [nome], professor-adjunto do Instituto Superior de Engenharia de Coimbra e presidente do conselho científico da ESTGOH.
 
 Vogais efectivos:
 
-Doutor Lusitano Moreira Martins dos Santos, professor associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor José Alfeu Almeida de Sá Marques, professor auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Vogal suplente - Doutora Maria Rita Lacerda Morgado Fernandes de Carvalho Mesquita David, professora auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Vogal suplente - Doutora [nome], professora auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 19 de Janeiro de 2004. - O Presidente, José Manuel Torres Farinha.

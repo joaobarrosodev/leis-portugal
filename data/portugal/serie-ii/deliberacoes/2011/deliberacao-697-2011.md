@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2299804:por
 title: Deliberação n.º 697/2011
 short_title: null
-summary: Delegação de competências do conselho administrativo do ISEC no vice-presidente, professor-adjunto Victor José Dias
-  de Almeida Magalhães, no período de 12 a 21 de Março de 2011
+summary: Delegação de competências do conselho administrativo do ISEC no vice-presidente, professor-adjunto [nome], no período
+  de 12 a 21 de Março de 2011
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

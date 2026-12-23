@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ O [Regulamento n.º 738/2023](https://diariodarepublica.pt/dr/detalhe/regulament
 
 O presente regulamento tem por objeto, em complemento ao já definido no Regulamento Geral de Acesso, definir o conteúdo funcional da competência setorial da dor orofacial e disfunção temporomandibular, indicar as respetivas competências técnico-científicas diferenciadas e específicas ou as técnicas específicas, definir a formação, a carga horária e as áreas de formação e/ou conteúdos programáticos na área setorial da competência, definir o processo de acesso à atribuição da competência setorial e do processo de acesso especial.
 
-O termo Dor Orofacial (DOF) é definido por várias academias como a dor sentida nos tecidos moles e/ou duros da face, e cavidade oral. Inclui classicamente toda a região do corpo acima do pescoço, à frente das orelhas, abaixo da linha das sobrancelhas e na cavidade oral. Atualmente, e cada vez mais, existem “escolas” ou academias (American Academy of Orofacial Pain - AAOP, International Classification of Orofacial Pain - ICOP) que, incluem a restante região do crânio e do pescoço no termo DOF. A DOF pode surgir tanto em tecidos duros (dentes, ossos e articulações), como em tecidos moles de estruturas da região (pele, vasos sanguíneos, glândulas ou músculos), ou pode ainda ter origem em estruturas distantes (região cervical por exemplo) e manifestar-se na face através de fenómenos de dor referida. Os tipos de DOF mais frequentes são (por ordem decrescente): as dores de origem odontogénica ou das estruturas dentoalveolares; logo seguidas das Disfunções Temporomandibulares; as cefaleias (que podem ser de vários tipos, sendo as mais frequentes as cefaleias tipo tensão e as enxaquecas) e as neuropatias\nevralgias. Estudos de base populacional indicam que a DOF afeta uma proporção relevante de adultos, com prevalências estimadas entre os 22 e 26 %. A dor de origem não-odontogénica representa 10 % das consultas de urgência em medicina dentária. (De Rossi SS. Orofacial pain: a primer. Dent Clin North Am. 2013 Jul;57(3):383-92. doi: 10.1016/j.cden.2013.04.001. Epub 2013 Jun 4. PMID: 23809298)
+O termo Dor Orofacial (DOF) é definido por várias academias como a dor sentida nos tecidos moles e/ou duros da face, e cavidade oral. Inclui classicamente toda a região do corpo acima do pescoço, à frente das orelhas, abaixo da linha das sobrancelhas e na cavidade oral. Atualmente, e cada vez mais, existem “escolas” ou academias (American Academy of Orofacial Pain - AAOP, International Classification of Orofacial Pain - ICOP) que, incluem a restante região do crânio e do pescoço no termo DOF. A DOF pode surgir tanto em tecidos duros (dentes, ossos e articulações), como em tecidos moles de estruturas da região (pele, vasos sanguíneos, glândulas ou músculos), ou pode ainda ter origem em estruturas distantes (região cervical por exemplo) e manifestar-se na face através de fenómenos de dor referida. Os tipos de DOF mais frequentes são (por ordem decrescente): as dores de origem odontogénica ou das estruturas dentoalveolares; logo seguidas das Disfunções Temporomandibulares; as cefaleias (que podem ser de vários tipos, sendo as mais frequentes as cefaleias tipo tensão e as enxaquecas) e as neuropatias\nevralgias. Estudos de base populacional indicam que a DOF afeta uma proporção relevante de adultos, com prevalências estimadas entre os 22 e 26 %. A dor de origem não-odontogénica representa 10 % das consultas de urgência em medicina dentária. (De [nome]. Orofacial pain: a primer. [nome] Am. 2013 Jul;57(3):383-92. doi: 10.1016/j.cden.2013.04.001. Epub 2013 Jun 4. PMID: [número])
 
 As Disfunções Temporomandibulares (DTM) são um conjunto complexo de condições clínicas que afetam o Sistema Estomatognático (SE), mas que integram o grande grupo das perturbações músculo-esqueléticas. Caracterizam-se por dor orofacial muscular, articular e/ou nos tecidos circundantes, com interferência ou possível limitação nos movimentos da mandíbula. O estudo OPPERA - Orofacial Pain:Prospective Evaluation and Risk Assessment - (maior estudo epidemiológico e de caracterização da DTM) calculou uma taxa média anual de incidência de DTM entre os 3,2 %-3,9 %, com um pico de prevalência nos indivíduos com idades entre os 35-40 anos (7 %) e uma prevalência superior no género feminino num rácio de 4:1. As DTM apresentam frequentemente uma multiplicidade de sinais e sintomas, muitos deles sobreponíveis a outras patologias.
 
@@ -276,7 +278,7 @@ iv) Corticosteróides.
 
 v) Anti-inflamatórios não esteróides.
 
-vi) Relaxantes Musculares.
+vi) [nome].
 
 vii) Antidepressivos.
 
@@ -294,7 +296,7 @@ xiii) Infiltrações diagnósticas e/ou terapêuticas
 
 1 - Anestésicos tópicos e locais
 
-2 - Toxina Botulínica
+2 - [nome]
 
 3 - Ácido Hialurónico de diversos pesos moleculares
 
@@ -344,7 +346,7 @@ Os requisitos de acesso à competência setorial de Dor Orofacial e Disfunção 
 
 8 - A formação obtida por candidatos no estrangeiro poderá ser reconhecida para efeitos de acesso à competência setorial se ficar demonstrado que cumpre com os critérios fixados no presente regulamento e seja lecionada por uma entidade formadora admitida ao abrigo deste regulamento ou ainda mediante a exibição de certificado de reconhecimento da formação emitido ao abrigo do [Decreto-Lei n.º 66/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2018-116068880), de 16 de agosto.
 
-9 - Para efeitos do número anterior, considera-se como idónea a titularidade de diplomas internacionais, incluindo exames de academias internacionais/ou equivalentes, designadamente da AAOP - American Academy of Orofacial Pain; EACD - European Academy of Craniomandibular Disorders (EACD), Certificado de especialista em OFP pelo ABOP - American Board of Orofacial Pain, Dawson Academy, ou outros Masters ou Pós Graduações Internacionais Universitários de Instituições Europeias, desde que se encontrem em conformidade com os requisitos de formação previstos no n.º 1 do artigo 4.º
+9 - Para efeitos do número anterior, considera-se como idónea a titularidade de diplomas internacionais, incluindo exames de academias internacionais/ou equivalentes, designadamente da AAOP - American Academy of Orofacial Pain; EACD - European Academy of [nome] (EACD), Certificado de especialista em OFP pelo ABOP - American Board of Orofacial Pain, Dawson Academy, ou outros Masters ou Pós Graduações Internacionais Universitários de Instituições Europeias, desde que se encontrem em conformidade com os requisitos de formação previstos no n.º 1 do artigo 4.º
 
 ###### Artigo 5.º — Casos Clínicos
 
@@ -358,7 +360,7 @@ c) 2 (dois) casos de bruxismo do adulto;
 
 d) 2 (dois) casos de bruxismo da criança;
 
-e) 2 (dois) casos de cefaleias primárias segundo a ICHD3 (The International Classification of Headache Disorders);
+e) 2 (dois) casos de cefaleias primárias segundo a ICHD3 (The International Classification of [nome]);
 
 f) 2 (dois) casos de cefaleias secundárias ou Neuropatias segundo a ICHD3;
 
@@ -482,7 +484,7 @@ As Disfunções Temporomandibulares (DTM) são consideradas um grupo heterogéne
 
 Classificação:
 
-Peck CC, Goulet JP, Lobbezoo F, Schiffman EL, Alstergren P, Anderson GC, de Leeuw R, Jensen R, Michelotti A, Ohrbach R, Petersson A, List T. Expanding the taxonomy of the diagnostic criteria for temporomandibular disorders. J Oral Rehabil. 2014 Jan;41(1):2-23. doi: 10.1111/joor.12132. PMID: 24443898; PMCID: PMC4520529. - Traduzida pela Sociedade Portuguesa de Disfunção Temporomandibular e Dor Orofacial.
+Peck CC, Goulet JP, Lobbezoo F, Schiffman EL, Alstergren P, [nome], de Leeuw R, Jensen R, Michelotti A, Ohrbach R, Petersson A, List T. Expanding the taxonomy of the diagnostic criteria for temporomandibular disorders. J Oral Rehabil. 2014 Jan;41(1):2-23. doi: 10.1111/joor.12132. PMID: 24443898; PMCID: PMC4520529. - Traduzida pela Sociedade Portuguesa de Disfunção Temporomandibular e Dor Orofacial.
 
 Condições Dolorosas da região Orofacial
 
@@ -660,7 +662,7 @@ Disfunções Temporomandibulares
 
 2.5.1 - Discinésia Orofacial
 
-2.5.2 - Distonia Oromandibular
+2.5.2 - [nome]
 
 2.6 - Mialgia mastigatória atribuída a perturbações centrais ou sistémicas
 
@@ -696,7 +698,7 @@ Classificação quanto ao risco:
 
 2 - Fator de risco (quando associado e como comorbilidade em condições patológicas primárias)
 
-3 - Fator protetivo (como mecanismo de defesa em condições patológicas de base, como SAHOS e Refluxo Gastroesofágico).
+3 - Fator protetivo (como mecanismo de defesa em condições patológicas de base, como [nome]).
 
 Classificação de acordo com o tipo de atividade muscular
 
@@ -786,7 +788,7 @@ PARTE III - Dor Orofacial
 
 - Classificação de Dor Orofacial segundo as principais guidelines internacionais (ICOP; IHS) e descrição/características/diagnóstico e abordagem da cada uma das suas entidades nosológicas
 
-- Dores Neuropáticas: Nevralgia do Trigémio e do Glossofaríngeo e outras
+- Dores Neuropáticas: [nome] e outras
 
 - Dor Orofacial de origem dentária: pulpar, periodontal, síndrome do dente fraturado, etc.
 
@@ -806,9 +808,9 @@ PARTE IV - Abordagem e Tratamento Multidisciplinar
 
 - Estudo dos principais fármacos utilizados em DTM e DOF: Analgésicos opióides e não opióides; Aine’s e corticoesteróides; Relaxantes musculares; Ansiolíticos; Antidepressivos; Anticonvulsivantes/estabilizadores da membrana; Triptanos.
 
-- Goteiras Oclusais: tipos, indicações e técnicas de confeção; A Goteira de estabilização Oclusal e a Goteira de Reposicionamento Anterior
+- [nome]: tipos, indicações e técnicas de confeção; A Goteira de estabilização Oclusal e a Goteira de Reposicionamento Anterior
 
-- A Utilização da Toxina Botulínica em DTM e dor orofacial: técnicas e procedimentos.
+- A Utilização da [nome] em DTM e dor orofacial: técnicas e procedimentos.
 
 - Viscossuplementação com ácido Hialurónico: Técnicas e procedimentos.
 

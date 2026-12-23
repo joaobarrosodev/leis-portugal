@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Por ter sido publicado indevidamente o despacho (extracto) n.º 18576/2009 no Di
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 
-19 de Agosto de 2009. - O Chefe da Repartição, Carlos Manuel Mira Martins, COR TM
+19 de Agosto de 2009. - O Chefe da Repartição, [nome], COR TM
 
 202226636

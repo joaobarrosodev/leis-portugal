@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -210,7 +212,7 @@ O prazo máximo de execução, para a operação urbanística é de 4 anos.
 
 1 - O prazo para pagamento das taxas relativas a operações urbanísticas sujeitas a comunicação prévia deverá ocorrer no prazo máximo de 90 dias após a sua apresentação;
 
-2 - O pagamento das taxas resultantes da autoliquidação deverá ser realizado à ordem de Câmara Municipal de Ribeira Grande para o IBAN PT50 0010 0000 2046 2180 1021 0 do Banco BPI, devendo ser indicada a referência ao procedimento a que respeita e o nome ou denominação social do respetivo titular.
+2 - O pagamento das taxas resultantes da autoliquidação deverá ser realizado à ordem de Câmara Municipal de Ribeira Grande para o IBAN [número] do Banco BPI, devendo ser indicada a referência ao procedimento a que respeita e o nome ou denominação social do respetivo titular.
 
 3 - O comprovativo do pagamento das taxas deverá ser anexado ao processo pelo titular juntamente com a comunicação de início dos trabalhos;
 

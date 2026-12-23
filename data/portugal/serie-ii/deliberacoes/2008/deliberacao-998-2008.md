@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:956813:por
 title: Deliberação n.º 998/2008
 short_title: null
-summary: Aprovação pela assembleia municipal do Plano de Pormenor de Moitas Venda, no concelho de Alcanena
+summary: Aprovação pela assembleia municipal do Plano de Pormenor de [nome], no concelho de Alcanena
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 998/2008
 
-António José Ferreira Branco, torna público que, a Assembleia Municipal de Alcanena, órgão deliberativo a que preside, aprovou, por unanimidade, na sua sessão ordinária, realizada em 29 de Fevereiro de 2008, precedendo proposta da Câmara Municipal tomada na reunião ordinária, realizada em 11 do mesmo mês de Fevereiro, o plano de pormenor de Moitas Venda, nos termos do disposto no [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219) de 19 de Setembro.
+António José Ferreira Branco, torna público que, a Assembleia Municipal de Alcanena, órgão deliberativo a que preside, aprovou, por unanimidade, na sua sessão ordinária, realizada em 29 de Fevereiro de 2008, precedendo proposta da Câmara Municipal tomada na reunião ordinária, realizada em 11 do mesmo mês de Fevereiro, o plano de pormenor de [nome], nos termos do disposto no [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219) de 19 de Setembro.
 
 A presente publicação é feita nos temos da alínea d) do n.º 4 do artigo 148.º da legislação acima invocada.
 
@@ -98,9 +100,9 @@ Faz parte integrante desta publicação, a deliberação da Assembleia Municipal
 
 13 de Março de 2008. - O Presidente da Assembleia Municipal, António José Ferreira Branco.
 
-Plano de Pormenor de Moitas Venda Deliberação da Assembleia Municipal
+Plano de Pormenor de [nome] da Assembleia Municipal
 
-Aprovar o Plano de Pormenor de Moitas Venda, nos termos do disposto no número um do artigo septuagésimo nono do Decreto-Lei número trezentos e oitenta/noventa e nove, de vinte e dois de Setembro, republicado em anexo ao Decreto-Lei número trezentos e dezasseis/dois mil e sete, de dezanove de Setembro.
+Aprovar o Plano de Pormenor de [nome], nos termos do disposto no número um do artigo septuagésimo nono do Decreto-Lei número trezentos e oitenta/noventa e nove, de vinte e dois de Setembro, republicado em anexo ao Decreto-Lei número trezentos e dezasseis/dois mil e sete, de dezanove de Setembro.
 
 O presente plano apresenta os seguintes dados numéricos totais:
 
@@ -266,13 +268,13 @@ Regulamento
 
 ###### Artigo 1.º — Âmbito Territorial
 
-O Plano de Pormenor de Moitas Venda, Concelho de Alcanena, adiante designado por Plano de Pormenor, abrange uma área com cerca de 25 550 m2, identificada na Planta de Enquadramento.
+O Plano de Pormenor de [nome], Concelho de Alcanena, adiante designado por Plano de Pormenor, abrange uma área com cerca de 25 550 m2, identificada na Planta de Enquadramento.
 
 ###### Artigo 2.º — Objectivos
 
 O Plano de Pormenor tem como objectivos:
 
-1 - Concretizar a organização espacial de uma área confinante com o aglomerado de Moitas Venda, definindo a forma da sua ocupação urbana, designadamente de localização das redes de acessibilidade, implantação e tipologia do edificado e seus parâmetros de edificabilidade, localização dos equipamentos e espaços verdes e traçado base das infraestruturas urbanísticas;
+1 - Concretizar a organização espacial de uma área confinante com o aglomerado de [nome], definindo a forma da sua ocupação urbana, designadamente de localização das redes de acessibilidade, implantação e tipologia do edificado e seus parâmetros de edificabilidade, localização dos equipamentos e espaços verdes e traçado base das infraestruturas urbanísticas;
 
 2 - Consignar para a sua área de intervenção a alteração ao definido no PDM de Alcanena, em vigor, ratificado em RCM n.º 98/94, de 6 de Outubro, relativamente à sua classificação do uso de solo e respectivos parâmetros de edificabiliade;
 
@@ -356,7 +358,7 @@ Na área de intervenção do Plano de Pormenor aplicam-se todas as servidões ad
 
 ###### Artigo 7.º — Reserva Ecológica Nacional
 
-Em processo complementar ao presente Plano é proposta a reclassificação de uma área da REN do Concelho de Alcanena, por forma a integrar o espaço urbano consignado no presente Plano de Pormenor.
+Em processo complementar ao presente Plano é proposta a reclassificação de uma área da [nome] de Alcanena, por forma a integrar o espaço urbano consignado no presente Plano de Pormenor.
 
 ###### Artigo 8.º — Protecção a azinheiras
 
@@ -468,4 +470,4 @@ A área de intervenção do Plano de Pormenor é integralmente propriedade munic
 
 ###### Artigo 20.º — Entrada em vigor
 
-O presente Plano de Pormenor de Moitas Venda entra em vigor no dia seguinte ao da sua publicação no Diário da República.
+O presente Plano de Pormenor de [nome] entra em vigor no dia seguinte ao da sua publicação no Diário da República.

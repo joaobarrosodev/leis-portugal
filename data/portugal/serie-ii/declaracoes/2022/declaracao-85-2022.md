@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ validation:
 
 Para efeitos do disposto no n.º 16 do artigo 32.º do Estatuto das Estradas da Rede Rodoviária Nacional (EERRN), aprovado pela [Lei n.º 34/2015](https://diariodarepublica.pt/dr/detalhe/lei/34-2015-67085601), de 27 de abril, declara-se que:
 
-1 - Sob proposta do Município de Pombal e após pronúncia da Administração Rodoviária, Infraestruturas de Portugal, S. A. (I. P., S. A.), o Conselho Diretivo do Instituto da Mobilidade e dos Transportes, I. P., na reunião de 8/03/2022, deliberou aprovar ao abrigo do n.º 14 do artigo 32.º do Estatuto das Estradas da Rede Rodoviária Nacional (EERRN), a alteração do limite da zona non aedificandi (ZNA) do Nó de Ligação do IC8 (km 37+935) à antiga EN237 (municipalizada), no Parque Industrial Manuel da Mota (PIMM), na Freguesia de Pombal, Concelho de Pombal, eliminando a zona non aedificandi (ZNA) prevista na alínea e) do n.º 8 do artigo 32.º do EERRN, mantendo as ZNA previstas nas alíneas a) e d) do mesmo número e artigo do EERRN.
+1 - Sob proposta do Município de Pombal e após pronúncia da Administração Rodoviária, Infraestruturas de Portugal, S. A. (I. P., S. A.), o Conselho Diretivo do Instituto da Mobilidade e dos Transportes, I. P., na reunião de 8/03/2022, deliberou aprovar ao abrigo do n.º 14 do artigo 32.º do Estatuto das Estradas da Rede Rodoviária Nacional (EERRN), a alteração do limite da zona non aedificandi (ZNA) do Nó de Ligação do IC8 (km 37+935) à antiga EN237 (municipalizada), no Parque Industrial [nome] (PIMM), na Freguesia de Pombal, Concelho de Pombal, eliminando a zona non aedificandi (ZNA) prevista na alínea e) do n.º 8 do artigo 32.º do EERRN, mantendo as ZNA previstas nas alíneas a) e d) do mesmo número e artigo do EERRN.
 
-2 - A zona de servidão non aedificandi a que se refere o n.º 8 do artigo 32.º do EERRN, do Nó de Ligação de Ligação do IC8 (km 37+935) à antiga EN237 (municipalizada), no Parque Industrial Manuel da Mota (PIMM), na Freguesia de Pombal, Concelho de Pombal, é a que consta da peça desenhada abaixo.
+2 - A zona de servidão non aedificandi a que se refere o n.º 8 do artigo 32.º do EERRN, do Nó de Ligação de Ligação do IC8 (km 37+935) à antiga EN237 (municipalizada), no Parque Industrial [nome] (PIMM), na Freguesia de Pombal, Concelho de Pombal, é a que consta da peça desenhada abaixo.
 
 8 de março de 2022. - O Conselho Diretivo: Eduardo Elísio Silva Peralta Feio, presidente - Maria da Luz Rodrigues António, vogal - Pedro Miguel Guerreiro Silva, vogal.
 
 ## ANEXO
 
-1 planta (a cores) referente à alteração do limite da zona de servidão non aedificandi do Nó de Ligação de Ligação do IC8 (km 37+935) à antiga EN237 (municipalizada), no Parque Industrial Manuel da Mota (PIMM), na Freguesia de Pombal, Concelho de Pombal
+1 planta (a cores) referente à alteração do limite da zona de servidão non aedificandi do Nó de Ligação de Ligação do IC8 (km 37+935) à antiga EN237 (municipalizada), no Parque Industrial [nome] (PIMM), na Freguesia de Pombal, Concelho de Pombal
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/05/095000000/0011000111.pdf)
 

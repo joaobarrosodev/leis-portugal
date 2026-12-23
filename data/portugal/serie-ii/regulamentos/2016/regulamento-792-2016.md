@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -286,7 +288,7 @@ dd) Lamas: mistura de água e de partículas sólidas, separadas dos diversos ti
 
 ee) Local de Consumo: ponto da rede predial de distribuição de água, através do qual o imóvel é ou pode ser abastecido nos termos do contrato de abastecimento, do Regulamento e da legislação em vigor, normalmente associado a um contador de água;
 
-ff) Marco de Incêndio (MI): equipamento de combate a incêndio instalado de forma saliente relativamente ao nível do pavimento;
+ff) [nome] (MI): equipamento de combate a incêndio instalado de forma saliente relativamente ao nível do pavimento;
 
 gg) Medidor de Caudal: dispositivo que tem por finalidade a determinação do volume de água residual produzido podendo, conforme os modelos, fazer a leitura do caudal instantâneo e do volume utilizado, ou apenas deste, e ainda registar esses volumes. Será de tipo mecânico ou eletromagnético e possuirá, eventualmente, dispositivo de alimentação de energia e emissão de dados;
 
@@ -2272,7 +2274,7 @@ O Utilizador industrial é obrigado a apresentar, sempre que solicitado pela Ent
 
 ###### Artigo 17.º — Conteúdo
 
-As infrações às disposições constantes destas Normas constituem contraordenação punível com admoestação ou coima, de acordo com o previsto no Regulamento de Distribuição de Água e Drenagem de Aguas Residuais do Município de Gondomar.
+As infrações às disposições constantes destas Normas constituem contraordenação punível com admoestação ou coima, de acordo com o previsto no Regulamento de Distribuição de Água e Drenagem de [nome] do Município de Gondomar.
 
 ###### Artigo 18.º — Processo de Admoestação
 

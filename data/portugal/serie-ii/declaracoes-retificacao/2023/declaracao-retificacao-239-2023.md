@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,37 +95,37 @@ Onde se lê:
 
 «h) Na área científica de Saúde Animal:
 
-Presidente: Investigador Coordenador Aposentado Carlos Carmona Belo, INIAV
+Presidente: Investigador Coordenador Aposentado [nome], INIAV
 
 Vogais:
 
-Professor Catedrático Luís Tavares FMV/ULisboa
+Professor Catedrático [nome]/ULisboa
 
-Professor Catedrático Miguel Viveiros, IHMT/UNL
+Professor Catedrático [nome], IHMT/UNL
 
-Professora Catedrática Isabel Sá Nogueira, FCT/UNL
+Professora Catedrática [nome], FCT/UNL
 
-Professora Catedrática Cecília Leão, UMinho
+Professora Catedrática [nome], UMinho
 
-Professora Catedrática Jubilada Fátima Gartner, ICBAS/UPorto»
+Professora Catedrática [nome], ICBAS/UPorto»
 
 deve ler-se:
 
 «h) Na área científica de Saúde Animal:
 
-Presidente: Investigador Coordenador Aposentado Carlos Carmona Belo, INIAV.
+Presidente: Investigador Coordenador Aposentado [nome], INIAV.
 
 Vogais:
 
-Professor Catedrático Luís Manuel Madeira de Carvalho, FMV/ULisboa.
+Professor Catedrático [nome], FMV/ULisboa.
 
-Professora Catedrática Aposentada Maria da Conceição Peleteiro, FMV/ULisboa.
+Professora Catedrática [nome], FMV/ULisboa.
 
-Professor Catedrático José Manuel Sánchez-Vizcaíno, Universisad Compultense de Madrid.
+Professor Catedrático [nome], [nome].
 
-Professor Catedrático Luís Tavares FMV/ULisboa.
+Professor Catedrático [nome]/ULisboa.
 
-Professora Catedrática Fátima Gartner, ICBAS/UPorto.»
+Professora Catedrática [nome], ICBAS/UPorto.»
 
 7 de março de 2023. - Pelo Conselho Diretivo, o Presidente, Nuno Canada.
 

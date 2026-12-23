@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,23 +84,23 @@ validation:
 
 # Declaração de rectificação n.º 546/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 181, de 8 de Novembro de 2010, a p. 55 151, o aviso n.º 22645/2010, rectifica-se que onde se lê «Professor Doutor Henrique Lecour, professor catedrático jubilado da Faculdade de Medicina, Universidade do Porto» deve ler-se «Prof. Doutor Henrique Lecour, professor catedrático convidado do Instituto das Ciências da Saúde da Universidade Católica Portuguesa».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 181, de 8 de Novembro de 2010, a p. 55 151, o aviso n.º 22645/2010, rectifica-se que onde se lê «Professor Doutor [nome], professor catedrático jubilado da Faculdade de Medicina, Universidade do Porto» deve ler-se «Prof. [nome], professor catedrático convidado do Instituto das Ciências da Saúde da Universidade Católica Portuguesa».
 
-Neste sentido, republica-se a composição do júri das provas de habilitação científica para o exercício de funções de coordenação científica, requeridas pelo investigador principal Doutor José Manuel Alves Correia Costa:
+Neste sentido, republica-se a composição do júri das provas de habilitação científica para o exercício de funções de coordenação científica, requeridas pelo investigador principal Doutor [nome]:
 
-«Presidente - Prof. Doutor José Manuel Lage Campelo Calheiros, professor catedrático e vogal do conselho directivo do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., designado pelo presidente do conselho directivo do INSA, I. P.
+«Presidente - Prof. [nome], professor catedrático e vogal do conselho directivo do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., designado pelo presidente do conselho directivo do INSA, I. P.
 
 Vogais:
 
-Prof. Doutor Henrique Lecour, professor catedrático convidado do Instituto das Ciências da Saúde da Universidade Católica Portuguesa.
+Prof. [nome], professor catedrático convidado do Instituto das Ciências da Saúde da Universidade Católica Portuguesa.
 
-Prof. Doutor Carlos Alberto da Silva Lopes, professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
+Prof. [nome], professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
 
-Prof. Doutor António Luís Mittermayer Madureira Rodrigues Rocha, professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
+Prof. [nome], professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
 
-Prof. Doutor Virgílio Estólio do Rosário, professor catedrático do Instituto de Higiene e Medicina Tropical da Universidade Nova de Lisboa.
+Prof. [nome], professor catedrático do Instituto de Higiene e Medicina Tropical da Universidade Nova de Lisboa.
 
-Doutora Maria Teresa d'Avillez Paixão, investigadora-coordenadora do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.»
+Doutora [nome], investigadora-coordenadora do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.»
 
 2 de Março de 2011. - O Presidente, José Pereira Miguel.
 

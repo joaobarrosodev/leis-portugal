@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 652/2010
 
-Para os devidos efeitos, rectifica-se o aviso n.º 22 738/2009, publicado no Diário da República, 2.ª série, n.º 243, de 17 de Dezembro de 2009. Assim, onde se lê «Paulo Alexandre Lameirinhas Martins» deve ler-se «José Dinis da Silva Ramos».
+Para os devidos efeitos, rectifica-se o aviso n.º 22 738/2009, publicado no Diário da República, 2.ª série, n.º 243, de 17 de Dezembro de 2009. Assim, onde se lê «[nome]» deve ler-se «[nome]».
 
 19 de Março de 2010. - O Director Municipal, Rui M. Pereira.
 

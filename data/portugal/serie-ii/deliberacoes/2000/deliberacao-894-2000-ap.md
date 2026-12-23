@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 894/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 5 de Abril de 2000:
 
-Nomeados, precedendo concurso, assistentes hospitalares de pediatria médica, do quadro do Hospital de D. Estefânia, Maria da Graça Ferreira Henriques e Sousa Santos, escalão 1, índice 118, Luís Manuel Varandas, escalão 1, índice 118, Raul do Carmo Teixeira Barbosa da Silva, escalão 4, índice 138, e Maria de Fátima Mendes de Abreu António, escalão 3, índice 133. As presentes nomeações produzem efeitos a 1 de Maio de 2000, por ter sido declarada a urgente conveniência de serviço. (Isento de fiscalização prévia do Tribunal de Contas.)
+Nomeados, precedendo concurso, assistentes hospitalares de pediatria médica, do quadro do Hospital de D. Estefânia, [nome], escalão 1, índice 118, [nome], escalão 1, índice 118, [nome], escalão 4, índice 138, e [nome], escalão 3, índice 133. As presentes nomeações produzem efeitos a 1 de Maio de 2000, por ter sido declarada a urgente conveniência de serviço. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 10 de Maio de 2000. - O Presidente do Conselho de Administração, Alberto Trigueiros Sampaio.

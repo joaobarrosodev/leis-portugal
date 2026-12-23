@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,30 +94,30 @@ Onde se lê:
 
 «Vogais efetivos:
 
-Doutor António Carlos dos Santos, professor associado da Universidade Autónoma de Lisboa.
+Doutor [nome], professor associado da Universidade Autónoma de Lisboa.
 
-Doutora Clotilde Paulina da Silva Celorico Palma, professora coordenadora do Instituto Superior de Contabilidade e Administração de Lisboa do Instituto Politécnico de Lisboa.
+Doutora [nome], professora coordenadora do Instituto Superior de Contabilidade e Administração de Lisboa do Instituto Politécnico de Lisboa.
 
-Doutor Eugénio Pereira Lucas, professor coordenador da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria.
+Doutor [nome], professor coordenador da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria.
 
-Doutora Helena Pereira de Melo, professora associada da Faculdade de Direito da Universidade NOVA de Lisboa.
+Doutora [nome], professora associada da Faculdade de Direito da Universidade NOVA de Lisboa.
 
-Doutor Jorge Bacelar Gouveia, professor catedrático da Faculdade de Direito da Universidade NOVA de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Direito da Universidade NOVA de Lisboa.
 
-Doutor Paulo Manuel Cunha da Costa Otero, professor catedrático da Faculdade de Direito da Universidade de Lisboa.»
+Doutor [nome], professor catedrático da Faculdade de Direito da Universidade de Lisboa.»
 
 deve ler-se:
 
 «Vogais efetivos:
 
-Doutora Clotilde Paulina da Silva Celorico Palma, professora coordenadora do Instituto Superior de Contabilidade e Administração de Lisboa do Instituto Politécnico de Lisboa.
+Doutora [nome], professora coordenadora do Instituto Superior de Contabilidade e Administração de Lisboa do Instituto Politécnico de Lisboa.
 
-Doutor Eugénio Pereira Lucas, professor coordenador da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria.
+Doutor [nome], professor coordenador da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria.
 
-Doutora Helena Pereira de Melo, professora associada da Faculdade de Direito da Universidade NOVA de Lisboa.
+Doutora [nome], professora associada da Faculdade de Direito da Universidade NOVA de Lisboa.
 
-Doutor Paulo Manuel Cunha da Costa Otero, professor catedrático da Faculdade de Direito da Universidade de Lisboa.»
+Doutor [nome], professor catedrático da Faculdade de Direito da Universidade de Lisboa.»
 
-2 novembro de 2022. - O Presidente, substituto, do Instituto Politécnico de Lisboa, Prof. Doutor António José da Cruz Belo.
+2 novembro de 2022. - O Presidente, substituto, do Instituto Politécnico de Lisboa, Prof. [nome].
 
 315845612

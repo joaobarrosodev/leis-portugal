@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:940448977:por
 title: Deliberação n.º 1304/2025
 short_title: null
-summary: Designa, em regime de substituição, o mestre Miguel de Andrade Fraga Girão de Sousa para o cargo de chefe de divisão
-  do Gabinete de Planeamento, Programação e Estatística.
+summary: Designa, em regime de substituição, o mestre [nome] para o cargo de chefe de divisão do Gabinete de Planeamento,
+  Programação e Estatística.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei
 
 Considerando que o cargo de Chefe de Divisão do Gabinete de Planeamento, Programação e Estatística vai ficar vago e atenta a importância das competências que lhe estão cometidas, torna-se necessário proceder à designação de Chefe de Divisão, em regime de substituição, no referido cargo, de forma a assegurar o funcionamento eficiente daquela unidade orgânica;
 
-Considerando que o mestre Miguel de Andrade Fraga Girão de Sousa possui mais de quatro anos de experiência profissional em carreira para cujo provimento é exigível uma licenciatura, é reconhecidamente dotado de competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular deste cargo, conforme resulta da nota curricular, anexa à presente deliberação, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., na sua reunião de 18 de setembro de 2025, deliberou:
+Considerando que o mestre [nome] possui mais de quatro anos de experiência profissional em carreira para cujo provimento é exigível uma licenciatura, é reconhecidamente dotado de competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular deste cargo, conforme resulta da nota curricular, anexa à presente deliberação, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., na sua reunião de 18 de setembro de 2025, deliberou:
 
-1 - Designar o mestre Miguel de Andrade Fraga Girão de Sousa, técnico superior do mapa de pessoal do Camões - Instituto da Cooperação e da Língua, I. P, para exercer, em regime de substituição, o cargo de Chefe de Divisão do Gabinete de Planeamento, Programação e Estatística.
+1 - Designar o mestre [nome], técnico superior do mapa de pessoal do Camões - Instituto da Cooperação e da Língua, I. P, para exercer, em regime de substituição, o cargo de Chefe de Divisão do Gabinete de Planeamento, Programação e Estatística.
 
 2 - A presente designação produz efeitos a 1 de outubro de 2025.
 
@@ -101,6 +103,6 @@ Considerando que o mestre Miguel de Andrade Fraga Girão de Sousa possui mais de
 
 Nota curricular
 
-Miguel de Andrade Fraga Girão de Sousa - Nasceu em Lisboa, a 27 de abril de 1976; licenciado em Direito pela Faculdade de Direito da Universidade de Lisboa (1994-1999); pós-graduação em Assessoria Jurídica de Empresas pela Universidade Católica Portuguesa de Lisboa (2001); pós graduação em Relações Internacionais pelo Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa na vertente de Sistemas Internacionais (2002-2003); pós graduação em Gestão Pública (2003-2004) e diploma de especialização em Cooperação para o Desenvolvimento (2006), ambos pelo Instituto Nacional de Administração em Oeiras; auditor no Curso de Gestão Civil de Crises do Instituto de Defesa Nacional (IDN) em Lisboa (2013); Mestre em Relações Internacionais no Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa (2012-2013); ingressou na função pública em julho de 2004 na Direção de Serviços dos Assuntos Europeus e Multilaterais do Instituto Português de Apoio ao Desenvolvimento (IPAD) onde exerceu funções até abril de 2008; de abril de 2008 a Setembro de 2010 foi Conselheiro Político, de Protocolo e Informação Pública na Missão da União Europeia para a Reforma do Setor da Segurança na Guiné-Bissau; de setembro de 2010 a setembro de 2012 foi coordenador geográfico de Timor-Leste na Direção de Programação Financeira e Planeamento do IPAD; de setembro de 2012 a julho de 2013 exerceu funções na Divisão de Planeamento da Cooperação do Camões - Instituto da Cooperação e da Língua (CICL), coordenando os assuntos de Timor-Leste e Moçambique; de agosto de 2013 a dezembro de 2017 ocupou o posto de Conselheiro para a Cooperação junto da Embaixada de Portugal em Maputo; de janeiro de 2018 a agosto de 2018 assumiu as funções de coordenador geográfico de Cabo Verde na Divisão de Programação da Cooperação do CICL e de coordenador do Secretariado Permanente da Comissão Interministerial para a Cooperação e do Fórum da Cooperação para o Desenvolvimento; de setembro de 2018 até março de 2022 ocupou o lugar de Chefe de Divisão do Gabinete de Planeamento, Programação e Estatística do CICL e de abril de 2022 até agosto de 2025 desempenhou funções como Adido para a Cooperação junto da Embaixada de Portugal em Luanda. Participou nas Missões de Observação Eleitoral à República da Guiné-Bissau (2005), República Democrática do Congo (2006), República do Togo (2007), República da Zâmbia (2011) e República de Moçambique (2014).
+[…]
 
 319655059

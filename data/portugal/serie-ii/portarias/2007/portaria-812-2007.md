@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:982050:por
 title: Portaria n.º 812/2007
 short_title: null
-summary: Promoção ao posto de MAJ do CAP PA 049921-J, José Carlos Chorão Rodrigues, e do CAP PA 049919-G, José António Monteiro
-  Vicente
+summary: Promoção ao posto de MAJ do CAP PA [número], [nome], e do CAP PA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +102,11 @@ Quadro de oficiais PA:
 
 Major:
 
-CAP PA ADCN 049921-J, José Carlos Chorão Rodrigues, EMGFA.
+CAP PA ADCN [número], [nome], EMGFA.
 
-CAP PA Q 049919-G, José António Monteiro Vicente, CFMTFA.
+CAP PA Q [número], [nome], CFMTFA.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ PA 024536-E, Manuel dos Santos Campos, verificada em 4 de Setembro de 2006.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ PA [número], [nome], verificada em 4 de Setembro de 2006.
 
 Contam a antiguidade e os efeitos administrativos desde 4 de Setembro de 2006.
 

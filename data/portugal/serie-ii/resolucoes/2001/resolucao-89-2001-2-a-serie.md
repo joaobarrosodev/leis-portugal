@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ O júri procedeu à publicação daquela data limite para entrega das propostas 
 
 O acto público de admissão das propostas decorreu em 5 de Junho de 2001, de acordo com o disposto no n.º 1 do artigo 14.º do caderno de encargos.
 
-Ao concurso apresentou-se um concorrente, com a denominação de Teixeira Duarte - Engenharia e Construções, S. A.
+Ao concurso apresentou-se um concorrente, com a denominação de [nome] - Engenharia e Construções, S. A.
 
 O n.º 1 do artigo 100.º do Código do Procedimento Administrativo estabelece o dever de audiência dos interessados em momento prévio ao da decisão.
 

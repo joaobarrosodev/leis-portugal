@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 3320/2005 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 21 de Julho de 2005 e parecer prévio favorável do Departamento de Modernização e Recursos da Saúde de 16 de Julho de 2005:
 
-Maria Manuela Maia da Silva, auxiliar de acção médica do quadro desta instituição - reclassificada na categoria de telefonista, escalão 3, índice 151, da carreira de telefonista, nos termos do n.º 1 do artigo 7.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com efeitos à data do referido despacho.
+[nome], auxiliar de acção médica do quadro desta instituição - reclassificada na categoria de telefonista, escalão 3, índice 151, da carreira de telefonista, nos termos do n.º 1 do artigo 7.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com efeitos à data do referido despacho.
 
 2 de Setembro de 2005. - O Vogal Executivo do Conselho de Administração, António Paraíso de Almeida Machado.

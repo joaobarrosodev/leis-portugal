@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de administração do Centro Hospitalar do Porto, E. P. E. de 02-04-2009, no uso de competência delegada, autorizada a colocação na situação de mobilidade especial voluntária, de acordo com o estipulado no ponto 4 do artigo 11.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575) de 7 de Dezembro, com as alterações introduzidas pela Lei n.º. 11/2008 de 20 de Fevereiro, aos funcionários a seguir mencionados:
 
-Marieta Luísa Pereira Bernardino
+[nome]
 
 Vínculo - Nomeação definitiva
 
@@ -98,7 +100,7 @@ Categoria - Assistente Técnico
 
 Nível 12 subnível 138 (1.084,76 Euros)
 
-António Ribeiro da Silva
+[nome]
 
 Vínculo - Nomeação definitiva
 
@@ -108,7 +110,7 @@ Categoria - Assistente Operacional
 
 Nível 7 subnível 87 (817,01 Euros)
 
-Bruno Miguel Moreira Santos Rodrigues Silva
+[nome]
 
 Vínculo - Nomeação definitiva
 
@@ -118,7 +120,7 @@ Categoria - Assistente Operacional
 
 Nível 1 subnível 132 (487,46 Euros)
 
-Diossilda Conceição Lourenço Cardoso
+[nome]
 
 Vinculo - Nomeação definitiva
 
@@ -128,7 +130,7 @@ Categoria - Assistente Operacional
 
 Nível 2 subnível 72 (549,25 Euros)
 
-Eduardo Vieira de Almeida
+[nome]
 
 Vinculo - Nomeação definitiva
 
@@ -138,7 +140,7 @@ Categoria - Assistente Operacional
 
 Nível 1 subnível 222 (518,35 Euros)
 
-Francelino Neves Barbosa
+[nome]
 
 Vinculo - Nomeação definitiva
 
@@ -148,7 +150,7 @@ Categoria - Assistente Operacional
 
 Nível 2 subnível 72 (549,25 Euros)
 
-José Alberto Monteiro Silva Duarte
+[nome]
 
 Vínculo - Nomeação definitiva
 
@@ -158,7 +160,7 @@ Categoria - Assistente Operacional
 
 Nível 1 subnível 132 (487,46 Euros)
 
-Madalena da Conceição Morgado Marinho
+[nome]
 
 Vínculo - Nomeação definitiva
 
@@ -168,7 +170,7 @@ Categoria - Assistente Operacional
 
 Nível 8 subnível 171 (889,10 Euros)
 
-Manuel Ferreira Sousa Cruz
+[nome]
 
 Vínculo - Nomeação definitiva
 
@@ -178,7 +180,7 @@ Categoria - Assistente Operacional
 
 Nível 8 subnível 114 (871,93 Euros)
 
-Manuel Poisa Gomes
+[nome]
 
 Vínculo - Nomeação definitiva
 
@@ -188,7 +190,7 @@ Categoria - Assistente Operacional
 
 Nível 2 subnível 72 (549,25 Euros)
 
-Manuel Teixeira Dias Costa
+[nome]
 
 Vínculo - Nomeação definitiva
 
@@ -198,7 +200,7 @@ Categoria - Assistente Operacional
 
 Nível 6 subnível 45 (748,35 Euros)
 
-Maria da Piedade Soares Cardoso
+[nome]
 
 Vínculo - Nomeação definitiva
 
@@ -208,7 +210,7 @@ Categoria - Assistente Operacional
 
 Nível 8 subnível 114 (871,93 Euros)
 
-Maria Oliveira da Silva
+[nome]
 
 Vínculo - Nomeação definitiva
 
@@ -218,7 +220,7 @@ Categoria - Assistente Operacional
 
 Nível 7 subnível 36 (799,84 Euros)
 
-Rui Marinho de Oliveira
+[nome]
 
 Vínculo - Nomeação definitiva
 

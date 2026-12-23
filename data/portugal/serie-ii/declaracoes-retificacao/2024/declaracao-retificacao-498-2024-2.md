@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-"Doutora Maria João Correia Colunas Pereira, Professora Catedrática do Departamento de Engenharia de Recursos Minerais e Energéticos do lnstituto Superior Técnico."
+"Doutora [nome], Professora Catedrática do Departamento de Engenharia de Recursos Minerais e Energéticos do lnstituto Superior Técnico."
 
 deve ler-se:
 
-"Doutora Maria Raquel Múrias dos Santos Aires Barros, professora catedrática do Departamento de Bioengenharia do lnstituto Superior Técnico."
+"Doutora [nome], professora catedrática do Departamento de Bioengenharia do lnstituto Superior Técnico."
 
 1 de julho de 2024. - O Administrador, Nuno Alexandre de Brito Pedroso.
 

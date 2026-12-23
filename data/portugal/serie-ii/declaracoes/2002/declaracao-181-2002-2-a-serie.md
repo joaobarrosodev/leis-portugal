@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 181/2002 (2.ª série):
 
-Luís Paulo Mendes Pereira da Costa, técnico superior do Ministério da Cultura, candidato classificado no concurso interno de acesso misto para técnico superior principal do quadro do Instituto da Conservação da Natureza (referência D), cujo aviso n.º 15 403/2000 foi publicado no Diário da República, 2.ª série, n.º 256, de 6 de Novembro de 2000 - considerado anulado o despacho de nomeação por promoção publicado no Diário da República, 2.ª série, n.º 68, de 21 de Março de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico superior do Ministério da Cultura, candidato classificado no concurso interno de acesso misto para técnico superior principal do quadro do Instituto da Conservação da Natureza (referência D), cujo aviso n.º 15 403/2000 foi publicado no Diário da República, 2.ª série, n.º 256, de 6 de Novembro de 2000 - considerado anulado o despacho de nomeação por promoção publicado no Diário da República, 2.ª série, n.º 68, de 21 de Março de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 17 de Maio de 2002. - O Director de Serviços Administrativos e Financeiros, Jacinto M. Bernardo.

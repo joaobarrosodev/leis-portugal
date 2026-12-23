@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:921363070:por
 title: Deliberação n.º 749/2025
 short_title: null
-summary: Renovação da equipa multidisciplinar Produtos e Serviços Digitais, mantendo a licenciada Ana Ribeiro Cruz como chefe
-  de equipa.
+summary: Renovação da equipa multidisciplinar Produtos e Serviços Digitais, mantendo a licenciada [nome] como chefe de equipa.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Deliberação n.º 749/2025
 
-Ao abrigo do disposto no artigo 1.º, n.º 4 e artigo 3.º dos Estatutos do Instituto de Informática I. P., aprovados pela Portaria n.º 138/2012, de 2 de abril, o Conselho Diretivo do Instituto de Informática, I. P., deliberou, em reunião de 27 de março de 2025, a renovação da equipa multidisciplinar Produtos e Serviços Digitais, mantendo a licenciada Ana Ribeiro Cruz como Chefe de Equipa com efeitos a 1 de maio de 2025 e pelo período de 12 meses.
+Ao abrigo do disposto no artigo 1.º, n.º 4 e artigo 3.º dos Estatutos do Instituto de Informática I. P., aprovados pela Portaria n.º 138/2012, de 2 de abril, o Conselho Diretivo do Instituto de Informática, I. P., deliberou, em reunião de 27 de março de 2025, a renovação da equipa multidisciplinar Produtos e Serviços Digitais, mantendo a licenciada [nome] como Chefe de Equipa com efeitos a 1 de maio de 2025 e pelo período de 12 meses.
 
 3 de junho de 2025. - O Presidente do Conselho Diretivo do Instituto de Informática, I. P., Luís Farrajota.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,6 +108,6 @@ Os interessados deverão dirigir, por escrito, as suas sugestões ao presidente 
 
 Para constar se publica o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, Isabel Maria Henriques Alves Louro, Chefe de Secção, na ausência da Chefe da Divisão Administrativa e Financeira, o subscrevi.
+E eu, [nome], Chefe de Secção, na ausência da Chefe da Divisão Administrativa e Financeira, o subscrevi.
 
 25 de Março de 2003. - O Presidente da Câmara, Luís Manuel da Silva Azevedo.

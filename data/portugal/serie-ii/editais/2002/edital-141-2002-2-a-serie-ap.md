@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Para conhecimento geral se publica o presente edital e outros de igual teor que 
 
 Certidão
 
-Francisco António Rato Chagas, chefe da Divisão Administrativa e Financeira, da Câmara Municipal de Vila Viçosa:
+[nome], chefe da Divisão Administrativa e Financeira, da Câmara Municipal de Vila Viçosa:
 
 Certifico que da acta n.º 31/2001, referente à reunião ordinária da Câmara Municipal, realizada no dia 5 de Dezembro do ano 2001, a qual foi aprovada por unanimidade e em minuta, consta a deliberação do seguinte teor.
 
@@ -124,7 +126,7 @@ Por ser verdade passo a presente certidão que assino e faço autenticar com o s
 
 Certidão
 
-António José Calado Peixoto, 2.º secretário da Assembleia Municipal:
+[nome], 2.º secretário da Assembleia Municipal:
 
 Certifico que na 1.ª sessão ordinária da Assembleia Municipal, realizada a 15 de Fevereiro de 2002, nos Paços do Município, consta a deliberação do seguinte teor:
 

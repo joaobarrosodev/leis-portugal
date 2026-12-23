@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,11 +150,11 @@ i) Leitos dos Cursos de Água
 
 ii) Reserva Ecológica Nacional
 
-iii) Áreas Excluídas de REN
+iii) Áreas Excluídas [nome]
 
 II. Rede Natura 2000
 
-i) Zona Especial de Conservação de Fernão Ferro/Lagoa de Albufeira
+i) Zona Especial de Conservação de [nome]/Lagoa de Albufeira
 
 d) Recursos Agrícolas e Florestais
 
@@ -160,7 +162,7 @@ I. Reserva Agrícola Nacional (RAN)
 
 i) Reserva Agrícola Nacional
 
-ii) Áreas Excluídas de RAN
+ii) Áreas Excluídas [nome]
 
 II. Sobreiros
 

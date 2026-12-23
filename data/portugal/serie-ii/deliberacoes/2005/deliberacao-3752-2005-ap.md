@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,19 +90,19 @@ validation:
 
 Deliberação n.º 3752/2005 - AP. - Por deliberação do conselho de administração do Centro Hospitalar de 17 de Junho de 2005, ratificada por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 7 de Outubro de 2005, foram celebrados contratos de trabalho a termo certo, com efeitos desde 19 de Setembro até 18 de Dezembro de 2005, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, entre este Centro Hospitalar e as seguintes enfermeiras:
 
-Cristiana Paulo Tomás.
+[nome].
 
-Joana Mendes Micaelo.
+[nome].
 
-Joana Reis Sobreiro.
+[nome].
 
-Lúcia Fernandes Jacinto.
+[nome].
 
-Sónia Pereira Carvalho.
+[nome].
 
-Teresa Maria Guerra de Almeida.
+[nome].
 
-Patrícia Alexandra Maneta Vieira.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

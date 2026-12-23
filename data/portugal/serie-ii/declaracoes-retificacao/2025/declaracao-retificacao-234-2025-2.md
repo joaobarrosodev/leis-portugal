@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 234/2025/2
 
-No Diário da República, 2.ª série, n.º 71, de 10 de abril de 2024, foi publicado com inexatidão o [Aviso n.º 7561/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/7561-2024-859921904), relativo à consolidação da mobilidade intercarreiras para a carreira e categoria de técnico superior da assistente técnica Regina Maria Varela Dias Caseiro.
+No Diário da República, 2.ª série, n.º 71, de 10 de abril de 2024, foi publicado com inexatidão o [Aviso n.º 7561/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/7561-2024-859921904), relativo à consolidação da mobilidade intercarreiras para a carreira e categoria de técnico superior da assistente técnica [nome].
 
 Assim, onde se lê:
 

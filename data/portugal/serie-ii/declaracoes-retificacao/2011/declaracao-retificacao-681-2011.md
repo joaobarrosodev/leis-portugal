@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2062633:por
 title: Declaração de Rectificação n.º 681/2011
 short_title: null
-summary: Rectificação de regime de trabalho de tempo parcial de Valério José da Conceição Silva
+summary: Rectificação de regime de trabalho de tempo parcial de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 681/2011
 
-Por terem sido mandadas publicar com inexactidão as deliberações (extracto) n.º 800/2011 e 801/2011, no Diário da República, 2.ª série, n.º 62, de 29 de Março de 2011, rectifica-se que onde se lê «Valério José da Conceição Silva [...] autorizado a passar ao regime de trabalho de tempo parcial de 17,5 horas, a partir de 1 de Abril de 2011, pelo período de três anos.» deve ler-se «Valério José da Conceição Silva [...] autorizado a passar ao regime de trabalho de tempo parcial de 17,5 horas, a partir de 1 de Maio de 2011, pelo período de três anos.».
+Por terem sido mandadas publicar com inexactidão as deliberações (extracto) n.º 800/2011 e 801/2011, no Diário da República, 2.ª série, n.º 62, de 29 de Março de 2011, rectifica-se que onde se lê «[nome] [...] autorizado a passar ao regime de trabalho de tempo parcial de 17,5 horas, a partir de 1 de Abril de 2011, pelo período de três anos.» deve ler-se «[nome] [...] autorizado a passar ao regime de trabalho de tempo parcial de 17,5 horas, a partir de 1 de Maio de 2011, pelo período de três anos.».
 
-31 de Março de 2011. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+31 de Março de 2011. - A Técnica Superior de Recursos Humanos, [nome].
 
 204539721

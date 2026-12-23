@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração de rectificação n.º 2925/2009
 
 Para os devidos efeitos se torna público que o aviso n.º 18 188/2009, publicado na 2.ª série do Diário da República, n.º 200, de 15 de Outubro de 2009, saiu com incorrecção. Assim, no ponto 9.3, alínea b), onde se lê «Referência D» deve ler-se «Referência C».
 
-Paços do Município de Coimbra, 16 de Outubro de 2009. - (Por subdelegação), A Directora Municipal para a Administração e Finanças, (Dr.ª Maria Isabel Fraústo Antunes de Azevedo Veiga Ferrão).
+Paços do Município de Coimbra, 16 de Outubro de 2009. - (Por subdelegação), A Directora Municipal para a Administração e Finanças, (Dr.ª [nome]).
 
 302589411

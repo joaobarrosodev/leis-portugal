@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ O trânsito nas freguesias referidas no presente Regulamento passa a obedecer, p
 
 E obrigatória a paragem (stop):
 
-1) No entroncamento do Caminho da Cruz com a Rua da Escola 1.º Ciclo;
+1) No entroncamento do Caminho da Cruz com a Rua [morada].º Ciclo;
 
 2) No entroncamento da Rua da Emissora com a EN 13;
 
@@ -300,7 +302,7 @@ l1) No entroncamento da Rua da Terra Nova com a Rua do Corgo;
 
 21) No entroncamento da Rua da Seixosa com a Rua de Santa Luzia e Rua da Esqueireira;
 
-22) No entroncamento da Rua de Ervelho com a Rua da Balagota e EN 13, nos dois sentidos;
+22) No entroncamento da Rua de Ervelho com a Rua [morada], nos dois sentidos;
 
 23) No entroncamento da Travessa da Boavista com a Rua da Boavista e Rua da Esqueireira;
 
@@ -420,21 +422,21 @@ Aproximação de passagem de nível sem guarda:
 
 É proibido circular a mais de 40 km por hora:
 
-1) Na Estrada Municipal 506, no sentido ascendente e no lugar de Loureiros;
+1) Na Estrada [morada], no sentido ascendente e no lugar de Loureiros;
 
-2) Na Estrada Municipal 506, no lugar da Costinha, no sentido ascendente;
+2) Na Estrada [morada], no lugar da Costinha, no sentido ascendente;
 
-3) Na Estrada Municipal 506, no lugar de Fujacos, sentido descendente;
+3) Na Estrada [morada], no lugar de Fujacos, sentido descendente;
 
-4) Na Estrada Municipal 506, no lugar da Cruz, sentido descendente.
+4) Na Estrada [morada], no lugar da Cruz, sentido descendente.
 
 ###### Artigo 25.º
 
 É obrigatória a paragem (stop):
 
-1) No entroncamento da Estrada de Selhães com a Estrada Municipal 506;
+1) No entroncamento da Estrada de Selhães com a Estrada [morada];
 
-2) No entroncamento da EM 508 com a Estrada Municipal 506.
+2) No entroncamento da EM 508 com a Estrada [morada].
 
 ###### Artigo 26.º
 

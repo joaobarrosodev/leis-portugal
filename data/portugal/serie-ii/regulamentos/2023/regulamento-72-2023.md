@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -252,7 +254,7 @@ TOM = [tme x vhe + tm x CMerc + cCI + d] x m2
 
 Feira quinzenal - 2/mês;
 
-Mercado Estefânia - 3/semana.
+[nome] - 3/semana.
 
 2 - As taxas a aplicar pela ocupação de quiosques, constam da tabela do anexo A e tem a sua origem no estipulado na cláusula terceira do Protocolo assinado entre a Câmara Municipal de Sintra e a ex-Freguesia de Santa Maria e São Miguel em 10 de novembro 1992, e regular-se-á exclusivamente pela Tabela de Taxas e Licenças do Município de Sintra e suas atualizações sucessivas.
 

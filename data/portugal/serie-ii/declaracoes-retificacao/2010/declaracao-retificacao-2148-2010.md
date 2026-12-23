@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2148/2010
 
-Para os devidos efeitos por ter saído com inexactidão, rectifica-se que, no aviso n.º 16118/2010, publicado no Diário da República, 2.ª série, n.º 156, de 12 de Agosto 2010, e concretamente no que respeita ao conteúdo descrito no referido aviso, onde se lê «Carlos Daniel Correia Lopes Batista» deve ler-se «Carlos Daniel Correia Lopes Batista Lóia».
+Para os devidos efeitos por ter saído com inexactidão, rectifica-se que, no aviso n.º 16118/2010, publicado no Diário da República, 2.ª série, n.º 156, de 12 de Agosto 2010, e concretamente no que respeita ao conteúdo descrito no referido aviso, onde se lê «[nome]» deve ler-se «[nome]».
 
 8 de Outubro de 2010. - O Vereador do Pelouro dos Recursos Humanos, Paulo Alves Machado.
 

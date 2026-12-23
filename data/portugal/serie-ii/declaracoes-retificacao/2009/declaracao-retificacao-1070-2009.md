@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ Declaração de rectificação n.º 1070/2009
 
 Por ter saído com inexactidão no despacho n.º 24890/2008 publicado no Diário da República n.º 193 2.ª série de 6 -10-2008 onde se lê:
 
-«Maria Celeste Domingos Monteiro Contente - grupo 320.
+«[nome] - grupo 320.
 
-José António Valadas Abreu - grupo 540.»
+[nome] - grupo 540.»
 
 deve ler-se:
 
-«Maria Celeste Domingos Monteiro Contente - grupo 300.
+«[nome] - grupo 300.
 
-José António Valadas Abreu - grupo 530.».
+[nome] - grupo 530.».
 
 23 de Março de 2009. - O Presidente do Conselho Executivo, Francisco Manuel Guerreiro Tonim.
 

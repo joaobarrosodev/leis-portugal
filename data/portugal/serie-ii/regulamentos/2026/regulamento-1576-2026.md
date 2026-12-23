@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -371,7 +373,7 @@ Tabela Geral de Taxas e Outras Receitas
 | --- | --- |
 | Registo Geral | 5,00 € |
 | Cat. A - Companhia | 5,00 € |
-| Cat. B - Cão de Fins Económicos | 5,00 € |
+| Cat. B - [nome] | 5,00 € |
 | Cat. C/D/F - Militares/Ciência/Guia | Isento |
 | Cat. E - Cão de Caça | 5,00 € |
 | Cat. G/H - Potencialmente Perigoso/Perigoso | 15,00 € |
@@ -491,7 +493,7 @@ Parâmetros de Cálculo: Taxa N de referência = 5,00 €.
 | --- | --- | --- | --- |
 | Registo Geral | 5,00 € | Base regulamentar sem ajustamentos | 5,00 € |
 | Cat. A - Companhia | 5,00 € | Equivalência à Taxa N de Profilaxia | 5,00 € |
-| Cat. B - Cão de Fins Económicos | 5,00 € | Equivalência à Taxa N de Profilaxia | 5,00 € |
+| Cat. B - [nome] | 5,00 € | Equivalência à Taxa N de Profilaxia | 5,00 € |
 | Cat. C/D/F - Militares/Ciência/Guia | 5,00 € | Isenção Integral por Interesse Público | Isento |
 | Cat. E - Cão de Caça | 5,00 € | Equivalência à Taxa N de Profilaxia | 5,00 € |
 | Cat. G/H - Potencialmente perigoso/perigoso | 5,00 € | Majoração/Critério de Desincentivo | 15,00 € |

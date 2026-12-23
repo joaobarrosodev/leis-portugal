@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1166,7 +1168,7 @@ Observacões:
 
 3.ª A afixação deverá ser feita sob orientação de um técnico municipal.
 
-###### Artigo 79.º — Complexo Desportivo de Valbom
+###### Artigo 79.º — Complexo Desportivo [nome]
 
 Campo relvado:
 
@@ -1266,7 +1268,7 @@ Cada período de quatro horas ... 100,00
 
 Cada dia ou extra ... 75,00
 
-###### Artigo 81.º — Centro Cultural de Rio Tinto Amália Rodrigues
+###### Artigo 81.º — Centro Cultural de Rio Tinto [nome]
 
 Anfiteatro:
 
@@ -1370,6 +1372,6 @@ Observação. - Acresce a esta taxa, o preço cobrado à Câmara Municipal, pela
 
 Para constar e devidos efeitos se publica o presente edital e outros de igual teor que vão ser afixados nos lugares públicos deste município de Gondomar.
 
-E eu, Manuela Ferreira Bessa, Chefe de Repartição da Divisão dos Serviços Administrativos, o subscrevo.
+E eu, [nome], Chefe de Repartição da Divisão dos Serviços Administrativos, o subscrevo.
 
 5 de Janeiro de 2004. - O Presidente da Câmara, Valentim Loureiro.

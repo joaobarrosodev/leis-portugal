@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 519/2002. - Por deliberação de 1 de Março de 2002 do conselho directivo:
 
-Carla da Silva Magalhães e Vasconcelos, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - Delegação de Braga - nomeada técnica superior de 1.ª classe do mesmo quadro, remunerada pelo escalão 2, índice 415, ficando com a presente nomeação posicionada no escalão 1, índice 460, considerando-se exonerada do lugar anterior a partir da aceitação do novo lugar. (Nao carece de fiscalização prévia do Tribunal de Contas.)
+[nome], do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - Delegação de Braga - nomeada técnica superior de 1.ª classe do mesmo quadro, remunerada pelo escalão 2, índice 415, ficando com a presente nomeação posicionada no escalão 1, índice 460, considerando-se exonerada do lugar anterior a partir da aceitação do novo lugar. (Nao carece de fiscalização prévia do Tribunal de Contas.)
 
 15 de Março de 2002. - O Director de Recursos Humanos, Rui Corrêa de Mello.

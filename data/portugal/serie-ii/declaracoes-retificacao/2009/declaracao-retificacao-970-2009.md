@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Declaração de rectificação n.º 970/2009
 
-Por ter saído com inexactidão o [Aviso (extracto) n.º 1737/2009](https://diariodarepublica.pt/dr/detalhe/aviso-extracto/1737-2009-1914097) a p. 2886, publicado em D.R. 2.ª série n.º 13 de 20 de Janeiro de 2009 rectifica-se que onde se lê «com efeitos a 22 de Dezembro, do assistente administrativo principal Carlos Manuel Fernando Reduto, nos termos da alínea a) do n.º 1 do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro» deve ler-se «com efeitos a 22 de Dezembro, do assistente administrativo principal Carlos Manuel Fernandes Reduto, nos termos da alínea a) do n.º 1 do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro.»
+Por ter saído com inexactidão o [Aviso (extracto) n.º 1737/2009](https://diariodarepublica.pt/dr/detalhe/aviso-extracto/1737-2009-1914097) a p. 2886, publicado em D.R. 2.ª série n.º 13 de 20 de Janeiro de 2009 rectifica-se que onde se lê «com efeitos a 22 de Dezembro, do assistente administrativo principal [nome], nos termos da alínea a) do n.º 1 do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro» deve ler-se «com efeitos a 22 de Dezembro, do assistente administrativo principal [nome], nos termos da alínea a) do n.º 1 do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro.»
 
 19 de Março de 2009. - O Director de Serviços, Laudelino Pinheiro.
 

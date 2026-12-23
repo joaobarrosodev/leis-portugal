@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1147/2006
 
-Por deliberação do conselho de administração de 25 de Maio de 2006, foi a José Luís Lupi Nogueira Freire, assistente de ortopedia, autorizada a passagem a assistente graduado de ortopedia, após concurso de habilitação ao grau de consultor da carreira médica hospitalar, com efeitos a partir de 16 de Agosto de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 25 de Maio de 2006, foi a [nome], assistente de ortopedia, autorizada a passagem a assistente graduado de ortopedia, após concurso de habilitação ao grau de consultor da carreira médica hospitalar, com efeitos a partir de 16 de Agosto de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Junho de 2006. - O Vogal do Conselho de Administração, Ricardo Silva Santos.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1935658:por
 title: Deliberação n.º 418/2010
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com Maria Inmaculada António Ignácia
-  como técnica de 1.ª classe de ACSP
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome] como técnica de 1.ª classe
+  de ACSP
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +85,8 @@ validation:
 
 # Deliberação n.º 418/2010
 
-Por deliberação de 17.02.2010 do Conselho de Administração deste Hospital, e precedendo concurso, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com Maria Inmaculada António Ignácia, na categoria de Técnica de 1.ª classe de Análises Clínicas e de Saúde Pública da carreira de técnico de diagnóstico e terapêutica do mapa deste Hospital, com efeitos à data da publicação.
+Por deliberação de 17.02.2010 do Conselho de Administração deste Hospital, e precedendo concurso, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com [nome], na categoria de Técnica de 1.ª classe de Análises Clínicas e de Saúde Pública da carreira de técnico de diagnóstico e terapêutica do mapa deste Hospital, com efeitos à data da publicação.
 
-18.02.2010. - A técnica superior de Recursos Humanos, Jacinta Charneca.
+18.02.2010. - A técnica superior de Recursos Humanos, [nome].
 
 202932843

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1899/2002 - AP. - Por deliberação do conselho de administração de 18 de Julho de 2002:
 
-Carla Isabel Vaz Tavares de Figueiredo Capelo, técnica superior de saúde, ramo de Farmácia, contratada deste Hospital - rescindido a seu pedido e por mútuo acordo o contrato a termo certo, a partir de 31 de Julho de 2002, inclusive.
+[nome], técnica superior de saúde, ramo de Farmácia, contratada deste Hospital - rescindido a seu pedido e por mútuo acordo o contrato a termo certo, a partir de 31 de Julho de 2002, inclusive.
 
 28 de Agosto de 2002. - O Director, Álvaro de Castro.

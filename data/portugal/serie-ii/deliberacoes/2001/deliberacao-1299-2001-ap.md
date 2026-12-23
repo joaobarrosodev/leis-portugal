@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1299/2001 - AP. - Por deliberação de 8 de Junho de 2001 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Sónia Margarida Brites Araújo Monteiro, enfermeira do quadro de pessoal da Sub-Região de Saúde de Vila Real, Centro de Saúde de Mesão Frio - autorizada a transferência com a mesma categoria, para lugar do quadro de pessoal da Sub-Região de Saúde de Viseu, Centro de Saúde de Lamego.
+[nome], enfermeira do quadro de pessoal da Sub-Região de Saúde de Vila Real, Centro de Saúde de Mesão Frio - autorizada a transferência com a mesma categoria, para lugar do quadro de pessoal da Sub-Região de Saúde de Viseu, Centro de Saúde de Lamego.
 
-Francisco José Duarte Simão, José Serafim da Silva Moreira e Lurdes Beatriz Pereira Cristão, enfermeiros graduados do Centro de Saúde de S. João da Pesqueira - autorizada a prorrogação da prática do regime de trabalho de horário acrescido por mais um ano, com início em 1 de Maio de 2001.
+[nome], [nome], enfermeiros graduados do Centro de Saúde de S. João da Pesqueira - autorizada a prorrogação da prática do regime de trabalho de horário acrescido por mais um ano, com início em 1 de Maio de 2001.
 
-Cristina Alexandra Lopes Requeijo Dias e José Álvaro Aparício Alexandre, enfermeiros especialistas, Isabel Maria dos Santos Salgueiro e Rita Maria Quitais de Castro Frias, enfemeiras graduadas, e Branca Cristina Rodrigues Ribeiro Coutinho e Cristina Isabel Carvalho Santos Lemos, enfermeiras, a exercerem funções no Centro de Saúde de Moimenta da Beira - autorizada a prática do regime de trabalho de horário acrescido, pelo período de seis meses, com início em 1 de Julho de 2001.
+[nome], enfermeiros especialistas, [nome], enfemeiras graduadas, e Branca [nome], enfermeiras, a exercerem funções no Centro de Saúde de Moimenta da Beira - autorizada a prática do regime de trabalho de horário acrescido, pelo período de seis meses, com início em 1 de Julho de 2001.
 
 22 de Junho de 2001. - O Coordenador, Fernando Alberto Tomás Nascimento Girão.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Considerando o disposto no artigo 47.º dos Estatutos da Universidade de Lisboa 
 
 2 - Delegar esta competência, até ao montante de (euro)199.519,16,nos membros do Conselho Administrativo:
 
-João Manuel da Silva Roquete, Diretor, que preside;
+[nome], Diretor, que preside;
 
-Vítor Rodrigues Marques, Vogal, Chefe dos Serviços Administrativos;
+[nome], Vogal, Chefe dos Serviços Administrativos;
 
-João José Geraldes Santana Branco, Vogal, Coordenador dos Serviços Técnico-Desportivos.
+[nome], Vogal, Coordenador dos Serviços Técnico-Desportivos.
 
 3 - Determinar que todas as ordens de pagamento que se enquadrem no âmbito da presente deliberação devem, obrigatoriamente, ser assinadas em conjunto, por dois membros do Conselho Administrativo do Estádio Universitário de Lisboa.
 

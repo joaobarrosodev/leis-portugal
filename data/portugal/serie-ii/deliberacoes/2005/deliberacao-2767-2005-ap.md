@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,12 +92,12 @@ Deliberação n.º 2767/2005 - AP. - Por deliberação do conselho de administra
 
 Efeitos a 5 de Junho de 2005:
 
-Maria Alice Cabral Silva Capelo, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Luísa Brito Costa Pereira, enfermeira graduada.
+[nome], enfermeira graduada.
 
 Efeitos a 31 de Julho de 2005:
 
-Florival Manuel Loureiro Coutinho, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
 1 de Julho de 2005. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

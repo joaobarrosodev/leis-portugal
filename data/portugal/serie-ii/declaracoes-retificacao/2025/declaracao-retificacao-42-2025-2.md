@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Por ter saído com inexatidão o Despacho n.º 574/2025, publicado no Diário da República, 2.ª série, n.º 8, de 13 de janeiro de 2025, retifica-se que onde se lê:
 
-«40598 SCH CM José Francisco Mata Chainça 08-12-2024»
+«[número] SCH CM [nome] 08-12-2024»
 
 deve ler-se:
 
-«405982 SCH CM José Francisco Mata Chaiça 08-12-2024»
+«[número] SCH CM [nome] 08-12-2024»
 
 Com a delegação de competência conferida no ponto 9) da alínea a) do n.º 1 do Despacho n.º 13774/2024, de 14 de novembro, do diretor de Pessoal, publicado no Diário da República, 2.ª série n.º 226, de 21 de novembro de 2024.
 
-14 de janeiro de 2025. - O Chefe da Repartição de Situações e Efetivos, António Pedro Nolasco Crespo, Capitão-de-Fragata.
+14 de janeiro de 2025. - O Chefe da Repartição de Situações e Efetivos, [nome], Capitão-de-Fragata.
 
 318565625

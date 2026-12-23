@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -256,9 +258,9 @@ Cedência do Auditório do Centro de Animação Termal do Gerês - Desconto 30 %
 
 Entrada no Museu da Geira (Campo do Gerês) - Desconto 30 %
 
-Entrada no Museu Etnográfico de Vilarinho da Furna (Campo do Gerês) - Desconto 30 %
+Entrada no Museu Etnográfico de [nome] (Campo do Gerês) - Desconto 30 %
 
-Cedência da Sala de Reuniões do Museu Etnográfico de Vilarinho da Furna - Desconto 30 %
+Cedência da Sala de Reuniões do Museu Etnográfico de [nome] - Desconto 30 %
 
 Passeios proporcionados pela Embarcação "Rio Caldo" - Desconto 30 %
 
@@ -274,6 +276,6 @@ Fornecimento de impressões e cópias simples - Desconto 30 %
 
 Descontos/Benefícios Concedidos pelas Entidades Aderentes:
 
-Associação Cultural, Desportiva e Recreativa de Paradela - Valdosende - Piscina de Paradela - Valdosende - Desconto 30 %
+Associação Cultural, Desportiva e Recreativa [nome] - Valdosende - Piscina de Paradela - Valdosende - Desconto 30 %
 
 310636567

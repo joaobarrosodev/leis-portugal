@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1024/2003 (2.ª série)
 
-Portaria n.º 1024/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército reconduzir, nos termos das disposições conjugadas dos artigos 258.º, 233.º, n.º 2, e 259.º, todos do Código de Justiça Militar, na titularidade do cargo de defensor oficioso do 1.º Tribunal Militar Territorial de Lisboa, o MAJ SGE NIM 14381378, Manuel Fernando Pinto Ferrador.
+Portaria n.º 1024/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército reconduzir, nos termos das disposições conjugadas dos artigos 258.º, 233.º, n.º 2, e 259.º, todos do Código de Justiça Militar, na titularidade do cargo de defensor oficioso do 1.º Tribunal Militar Territorial de Lisboa, o MAJ SGE NIM [número], [nome].
 
 Inicia a comissão de serviço (biénio) em 16 de Julho de 2003 e termina-a em 15 de Julho de 2005.
 

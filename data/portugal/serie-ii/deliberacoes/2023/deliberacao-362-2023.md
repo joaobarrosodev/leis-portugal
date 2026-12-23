@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,23 +138,23 @@ i) Assegurar as relações internacionais e comunitárias do IPQ, I. P., e a sua
 
 a) No Presidente do Conselho Diretivo, João Miguel de Almeida Martinho Martins Pimentel, a competência, com faculdade de subdelegação, para autorizar a realização de despesas, nos termos da lei e dos procedimentos em vigor, até ao montante de 199.519,16 (euro), incluindo-se também, até esse limite, a prática de todos os atos que dependem do órgão competente para a decisão de contratar;
 
-b) Em cada uma das Vogais do Conselho Diretivo, Ana Isabel Ramalho de Bettencourt Furtado Roçadas Ramalho de Matos Almeida e Maria João de Vasconcelos Morais Coelho Graça, a competência, com faculdade de subdelegação, para autorizar a realização de despesas, nos termos da lei e dos procedimentos em vigor, até ao limite de 99.759,58 (euro), incluindo -se, até esse limite, a prática de todos os atos que dependem do órgão competente para a decisão de contratar.
+b) Em cada uma das Vogais do Conselho Diretivo, [nome], a competência, com faculdade de subdelegação, para autorizar a realização de despesas, nos termos da lei e dos procedimentos em vigor, até ao limite de 99.759,58 (euro), incluindo -se, até esse limite, a prática de todos os atos que dependem do órgão competente para a decisão de contratar.
 
 3 - No âmbito da gestão das unidades orgânicas do Instituto:
 
 a) Delegar no Presidente do Conselho Diretivo, João Miguel de Almeida Martinho Martins Pimentel com faculdade de subdelegação, as competências inerentes à gestão do Departamento de Administração Geral (DAG) e do Núcleo de Tecnologias da Informação (NTI);
 
-b) Delegar na Vogal do Conselho Diretivo, Ana Isabel Ramalho de Bettencourt Furtado Roçadas Ramalho de Matos Almeida, com faculdade de subdelegação, as competências inerentes à gestão do Departamento de Assuntos Europeus e Sistema Português da Qualidade (DAESPQ), da Assessoria Jurídica (NJURI), da Gestão da Qualidade (GQ), bem como as competências para praticar os atos que decorram dos procedimentos de atribuição dos Prémios "Excelência", designadamente o PEX/SPQ;
+b) Delegar na Vogal do Conselho Diretivo, [nome], com faculdade de subdelegação, as competências inerentes à gestão do Departamento de Assuntos Europeus e Sistema Português da Qualidade (DAESPQ), da Assessoria Jurídica (NJURI), da Gestão da Qualidade (GQ), bem como as competências para praticar os atos que decorram dos procedimentos de atribuição dos Prémios "Excelência", designadamente o PEX/SPQ;
 
-c) Delegar na Vogal do Conselho Diretivo, Maria João de Vasconcelos Morais Coelho Graça, com faculdade de subdelegação, as competências inerentes à gestão do Departamento de Normalização (DNOR), do Departamento de Metrologia (DMET), e da Unidade de Identidade e Inovação (UII), assim como a homologação/anulação dos documentos normativos nacionais.
+c) Delegar na Vogal do Conselho Diretivo, [nome], com faculdade de subdelegação, as competências inerentes à gestão do Departamento de Normalização (DNOR), do Departamento de Metrologia (DMET), e da Unidade de Identidade e Inovação (UII), assim como a homologação/anulação dos documentos normativos nacionais.
 
-4 - Na Diretora de Departamento de Metrologia (DMET), Maria Isabel de Araújo Godinho, na Diretora de Departamento de Assuntos Europeus e Sistema Português da Qualidade (DAESPQ), Ana Maria Felgueiras de Oliveira Sousa Rodrigues e na Diretora de Departamento de Administração Geral (DAG), Clara Susana Pereira da Silva Santos, com faculdade de subdelegação, as seguintes competências no âmbito dos respetivos Departamentos e relativamente aos seus colaboradores:
+4 - Na Diretora de Departamento de Metrologia (DMET), [nome], na Diretora de Departamento de Assuntos Europeus e Sistema Português da Qualidade (DAESPQ), [nome] e na Diretora de Departamento de Administração Geral (DAG), [nome], com faculdade de subdelegação, as seguintes competências no âmbito dos respetivos Departamentos e relativamente aos seus colaboradores:
 
 a) Aprovar deslocações em serviço dentro do território nacional;
 
 b) Assinar a correspondência e o expediente necessário à mera instrução dos processos, com vista ao bom funcionamento das respetivas unidades orgânicas.
 
-5 - Na Diretora de Departamento de Administração Geral, Clara Susana Pereira da Silva Santos, com faculdade de subdelegação, as seguintes competências:
+5 - Na Diretora de Departamento de Administração Geral, [nome], com faculdade de subdelegação, as seguintes competências:
 
 a) Autorizar a despesa, nos termos do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, designadamente, com a aquisição de bens e serviços, até ao limite de 5 000(euro), condicionada à prévia verificação de cabimentação orçamental, e em cumprimento da lei e dos procedimentos em vigor;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 656/2007
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 123, de 28 de Junho de 2007, a p. 18 262, a portaria n.º 475/2007, que promoveu a capitão-de-mar-e-guerra o capitão-de-fragata da classe de marinha Paulo José de Almeida Borges Gaspar, anula-se e considera-se sem efeito a referida portaria.
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 123, de 28 de Junho de 2007, a p. 18 262, a portaria n.º 475/2007, que promoveu a capitão-de-mar-e-guerra o capitão-de-fragata da classe de marinha [nome], anula-se e considera-se sem efeito a referida portaria.
 
 29 de Junho de 2007. - O Chefe do Gabinete, José Montenegro, contra-almirante.

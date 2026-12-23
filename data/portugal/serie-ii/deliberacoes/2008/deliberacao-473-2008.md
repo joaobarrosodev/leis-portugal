@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1921200:por
 title: Deliberação n.º 473/2008
 short_title: null
-summary: Permuta entre a assistente administrativa especialista Rosa Maria Palaia Azedo Serra e a assistente administrativa
-  principal Catarina Alexandra Pereira de Carvalho Costa
+summary: Permuta entre a assistente administrativa especialista [nome] e a assistente administrativa principal [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação de 17 de Dezembro de 2007, do Conselho Directivo da Administração Regional de Saúde do Centro, I. P.:
 
-Autorizada a permuta do assistente administrativo especialista Rosa Maria Palaia Azedo Serra, colocada no Centro de Saúde de Eiras, com a Assistente Administrativo Principal Catarina Alexandra Pereira de Carvalho Costa, colocada nos Serviços de Âmbito Sub-Regional, do quadro de pessoal da Administração Regional de Saúde do Centro, I. P., com efeitos a 01 de Fevereiro de 2008.
+Autorizada a permuta do assistente administrativo especialista [nome], colocada no Centro de Saúde de Eiras, com a Assistente Administrativo Principal [nome], colocada nos Serviços de Âmbito Sub-Regional, do quadro de pessoal da Administração Regional de Saúde do Centro, I. P., com efeitos a 01 de Fevereiro de 2008.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

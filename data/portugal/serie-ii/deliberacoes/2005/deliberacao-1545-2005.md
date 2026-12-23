@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1545/2005
 
-Deliberação n.º 1545/2005. - Por deliberação de 31 de Maio de 2005 do conselho de administração do Hospital Garcia de Orta, S A., foi autorizada a cessação do regime de horário acrescido, nos termos do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a partir de 18 de Novembro de 2005, à enfermeira graduada do quadro público deste Hospital Mónica Sofia Domingues Martins.
+Deliberação n.º 1545/2005. - Por deliberação de 31 de Maio de 2005 do conselho de administração do Hospital Garcia de Orta, S A., foi autorizada a cessação do regime de horário acrescido, nos termos do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a partir de 18 de Novembro de 2005, à enfermeira graduada do quadro público deste Hospital Mónica [nome].
 
 4 de Novembro de 2005. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

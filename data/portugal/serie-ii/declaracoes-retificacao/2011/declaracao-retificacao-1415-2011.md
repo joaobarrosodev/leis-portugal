@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1415/2011
 
-Declara-se que por ter sido publicado com inexactidão o despacho (extracto) n.º 11437/2011 no Diário da República, 2.ª série, n.º 172, de 7 de Setembro de 2011, rectifica-se que onde se lê «ao Doutor Vítor Manuel Pacheco Gamboa, como professor auxiliar, em regime de tempo integral,» deve ler-se «ao Doutor Vítor Manuel Pacheco Gamboa, como professor auxiliar, em regime de tempo integral, com exclusividade,».
+Declara-se que por ter sido publicado com inexactidão o despacho (extracto) n.º 11437/2011 no Diário da República, 2.ª série, n.º 172, de 7 de Setembro de 2011, rectifica-se que onde se lê «ao Doutor [nome], como professor auxiliar, em regime de tempo integral,» deve ler-se «ao Doutor [nome], como professor auxiliar, em regime de tempo integral, com exclusividade,».
 
 8 de Setembro de 2011. - A Directora de Serviços de Recursos Humanos, Sílvia Cabrita.
 

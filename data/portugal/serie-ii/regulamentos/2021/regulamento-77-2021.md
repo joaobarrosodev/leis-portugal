@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -173,7 +175,7 @@ f) Permitir ao consumidor identificar de forma simples e imediata a origem local
 
 ###### Artigo 3.º — Titularidade da marca
 
-A marca Terras de Trás-os-Montes é um distintivo de garantia da região de produção/ transformação dos produtos ou prestação de serviços, cuja propriedade está devidamente registada como marca da união europeia no EUIPO - European Union Intellectual Property Office na forma representada no Anexo I, pertencente à Comunidade Intermunicipal das Terras de Trás-os-Montes, adiante designada por CIM-TTM, com sede na Rua Visconde da Bouça, apartado 238, 5300-318, Bragança; Telefone 273327680; endereço de e-mail: geral@cim-ttm.pt.
+A marca Terras de Trás-os-Montes é um distintivo de garantia da região de produção/ transformação dos produtos ou prestação de serviços, cuja propriedade está devidamente registada como marca da união europeia no EUIPO - European Union Intellectual Property Office na forma representada no Anexo I, pertencente à Comunidade Intermunicipal das Terras de Trás-os-Montes, adiante designada por CIM-TTM, com sede na Rua Visconde da Bouça, apartado 238, 5300-318, Bragança; Telefone [número]; endereço de e-mail: geral@cim-ttm.pt.
 
 ###### Artigo 4.º — Entidade Gestora
 

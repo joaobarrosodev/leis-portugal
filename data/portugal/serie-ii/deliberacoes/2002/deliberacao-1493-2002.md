@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ validation:
 
 # Deliberação n.º 1493/2002
 
-Deliberação n.º 1493/2002. - I - Nos termos dos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e ao abrigo do artigo 21.º dos Estatutos aprovados pelo [Decreto-Lei n.º 299-B/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-b-1998-349923), de 29 de Setembro, o conselho de administração do Instituto Nacional do Transporte Ferroviário delega no seu vogal engenheiro António Vasco Guimarães da Silva, com a faculdade de subdelegação, a competência para a prática de todos os actos relativos à instrução e conclusão dos processos de aquisição de explosivos para a realização das obras na Rede Ferroviária Nacional.
+Deliberação n.º 1493/2002. - I - Nos termos dos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e ao abrigo do artigo 21.º dos Estatutos aprovados pelo [Decreto-Lei n.º 299-B/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-b-1998-349923), de 29 de Setembro, o conselho de administração do Instituto Nacional do Transporte Ferroviário delega no seu vogal engenheiro [nome], com a faculdade de subdelegação, a competência para a prática de todos os actos relativos à instrução e conclusão dos processos de aquisição de explosivos para a realização das obras na Rede Ferroviária Nacional.
 
 II - Consideram-se ratificados todos os actos entretanto praticados no âmbito da presente delegação de competências.
 
-26 de Setembro de 2002. - O Conselho de Administração: Maurício Besel Levy - Raul António Vilaça e Moura - António Vasco Guimarães da Silva.
+26 de Setembro de 2002. - O Conselho de Administração: [nome] - [nome] - [nome].

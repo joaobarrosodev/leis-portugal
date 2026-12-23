@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:216305803:por
 title: Portaria n.º 401/2023
 short_title: null
-summary: Participação Nacional na European Union Military Partnership Mission in Niger (EUMPM Níger) em 2023
+summary: Participação Nacional na European Union Military Partnership Mission in Niger ([nome]) em 2023
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,9 +108,9 @@ Em 30 de junho de 2022, na conclusão da revisão estratégica global das missõ
 
 Por carta datada de 30 de novembro de 2022, o Ministro dos Negócios Estrangeiros e da Cooperação da República do Níger convidou a UE a destacar para o Níger uma missão de parceria militar, no âmbito da PCSD da UE, a fim de contribuir para o reforço da capacidade militar das Forças Armadas do Níger, no intuito de apoiar o país na luta contra os grupos armados terroristas, na observância das disposições legais em matéria de direitos humanos e do direito internacional humanitário.
 
-Nesse sentido, a 12 de dezembro de 2022, o Conselho aprovou o conceito de gestão de crises para uma eventual missão de parceria militar da PCSD no Níger, com o objetivo de apoiar e reforçar as capacidades da República do Níger na sua luta contra grupos armados terroristas, na observância das disposições legais em matéria de direitos humanos e do direito internacional humanitário, estabelecendo o mandato inicial da European Union Military Partnership Mission in Niger (EUMPM Níger) até 12 de dezembro de 2025.
+Nesse sentido, a 12 de dezembro de 2022, o Conselho aprovou o conceito de gestão de crises para uma eventual missão de parceria militar da PCSD no Níger, com o objetivo de apoiar e reforçar as capacidades da República do Níger na sua luta contra grupos armados terroristas, na observância das disposições legais em matéria de direitos humanos e do direito internacional humanitário, estabelecendo o mandato inicial da European Union Military Partnership Mission in Niger ([nome]) até 12 de dezembro de 2025.
 
-O estatuto dos militares das Forças Armadas envolvidos em missões humanitárias e de paz, fora do território nacional, no quadro dos compromissos internacionais assumidos por Portugal, está definido no [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual, e aplica-se aos militares das Forças Armadas envolvidos na EUMPM Níger.
+O estatuto dos militares das Forças Armadas envolvidos em missões humanitárias e de paz, fora do território nacional, no quadro dos compromissos internacionais assumidos por Portugal, está definido no [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual, e aplica-se aos militares das Forças Armadas envolvidos na [nome].
 
 O Conselho Superior de Defesa Nacional emitiu parecer favorável sobre a participação de Portugal na referida missão, nos termos da alínea g) do n.º 1 do artigo 17.º da Lei de Defesa Nacional, aprovada pela [Lei Orgânica n.º 1-B/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/52-2009-492378), de 7 de julho, na sua redação atual.
 
@@ -116,13 +118,13 @@ A presente decisão do Governo foi comunicada à Assembleia da República, nos t
 
 Assim, nos termos do n.º 1 do artigo 12.º e da alínea f) do n.º 3 do artigo 14.º da Lei de Defesa Nacional, aprovada pela [Lei Orgânica n.º 1-B/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/52-2009-492378), de 7 de julho, na sua redação atual, e nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual, manda o Governo, pela Ministra da Defesa Nacional, o seguinte:
 
-1 - Autorizo o Chefe do Estado-Maior-General das Forças Armadas a empregar e sustentar em 2023, como contributo de Portugal para a EUMPM Níger, um efetivo de 1 (um) militar para exercer funções no Estado-Maior da missão, por um período de até 6 (seis) meses, a partir de julho de 2023.
+1 - Autorizo o Chefe do Estado-Maior-General das Forças Armadas a empregar e sustentar em 2023, como contributo de Portugal para a [nome], um efetivo de 1 (um) militar para exercer funções no Estado-Maior da missão, por um período de até 6 (seis) meses, a partir de julho de 2023.
 
 2 - A participação nacional identificada no número anterior fica na dependência direta do Chefe do Estado-Maior-General das Forças Armadas.
 
 3 - Nos termos do n.º 5 da [Portaria n.º 87/99](https://diariodarepublica.pt/dr/detalhe/portaria/87-1999-1165762), publicada no Diário da República, 2.ª série, n.º 23, de 28 de janeiro de 1999, os militares que integram a participação nacional prevista no n.º 1 desempenham funções em território considerado de classe C.
 
-4 - Os encargos decorrentes da participação nacional na EUMPM Níger são suportados pela dotação orçamental inscrita para as Forças Nacionais Destacadas de 2023.
+4 - Os encargos decorrentes da participação nacional na [nome] são suportados pela dotação orçamental inscrita para as Forças Nacionais Destacadas de 2023.
 
 5 - A presente portaria produz efeitos desde 22 de maio de 2023.
 

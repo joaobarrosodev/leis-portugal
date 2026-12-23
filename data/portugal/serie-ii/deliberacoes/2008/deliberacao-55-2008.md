@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1993092:por
 title: Deliberação n.º 55/2008
 short_title: null
-summary: Autorizada licença sem vencimento de longa duração da Dr.ª Maria da Conceição Caeiro Galó, assistente graduada de
-  ginecologia/obstetrícia
+summary: Autorizada licença sem vencimento de longa duração da Dr.ª [nome], assistente graduada de ginecologia/obstetrícia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de administração do Centro Hospitalar do Baixo Alentejo, EPE de 6 de Setembro de 2007.
 
-Maria da Conceição Caeiro Galó, assistente graduada de ginecologia/obstetrícia do quadro de pessoal do Hospital José Joaquim Fernandes, Beja, autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 78º. do Decreto-Lei nº.100/1999, de 31 de Março, a partir de 1 de Janeiro de 2008.
+[nome], assistente graduada de ginecologia/obstetrícia do quadro de pessoal do Hospital José [nome], Beja, autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 78º. do Decreto-Lei nº.100/1999, de 31 de Março, a partir de 1 de Janeiro de 2008.
 
 (Não carece de fiscalização prévia do Tribunal de Contas).
 

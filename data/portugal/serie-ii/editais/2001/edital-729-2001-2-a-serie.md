@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,19 +152,19 @@ h) Curriculum vitae detalhado e quaisquer outros documentos que facilitem a form
 
 8 - A constituição do júri é a seguinte:
 
-Presidente - José Alberto Gomes Machado, professor associado.
+Presidente - [nome], professor associado.
 
 Vogais efectivos:
 
-Hermínia Maria Vasconcelos Vilar, professora auxiliar.
+[nome], professora auxiliar.
 
-Filipe Manuel Themudo Barata, professor associado.
+[nome], professor associado.
 
 Vogais suplentes:
 
-Mafalda Sousa Soares da Cunha, professora auxiliar.
+[nome], professora auxiliar.
 
-Jorge Manuel Forte de Oliveira, professor associado.
+[nome], professor associado.
 
 9 - A lista dos candidatos admitidos e a lista de classificação final serão afixadas nos seguintes locais:
 

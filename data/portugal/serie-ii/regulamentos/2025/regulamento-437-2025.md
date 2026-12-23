@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Nos termos do n.º 1 do artigo 3.º do [Decreto-Lei n.º 31/2012](https://diario
 
 Constituem, designadamente, atribuições do INR, I. P. o desenvolvimento da formação e investigação na área da reabilitação, bem como a dinamização da cooperação com parceiros sociais e com outras entidades públicas e privadas com responsabilidades sociais e representativas da sociedade civil, em conformidade com o previsto nas alíneas c) e e) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 31/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2012-543729), de 9 de fevereiro.
 
-O INR, I. P. promove e atribui, desde 1995, o Prémio para as Ciências Sociais e Humanas - Maria Cândida da Cunha, atualmente designado por Prémio para as Ciências Sociais e Humanas, com o objetivo de premiar o melhor trabalho académico, no domínio da inclusão das pessoas com deficiência.
+O INR, I. P. promove e atribui, desde 1995, o Prémio para as Ciências Sociais e Humanas - [nome], atualmente designado por Prémio para as Ciências Sociais e Humanas, com o objetivo de premiar o melhor trabalho académico, no domínio da inclusão das pessoas com deficiência.
 
 À data do décimo aniversário da ratificação da Convenção das Nações Unidas sobre os Direitos das Pessoas com Deficiência e, bem assim, o tempo decorrido e a experiência acumulada, o INR, I. P. procedeu à revisão e atualização do regulamento deste Prémio, visando estimular o interesse de mais investigadores e aumentar o número de candidaturas. Com efeito, num quadro de acordos de parcerias e face ao contexto nacional, pretendeu-se, também, estimular a participação da sociedade civil e potenciar os objetivos do Prémio.
 

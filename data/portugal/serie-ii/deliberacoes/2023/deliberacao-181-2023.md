@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:207600257:por
 title: Deliberação n.º 181/2023
 short_title: null
-summary: Designação, em regime de substituição, do licenciado João Tapadas Esteves, no cargo de coordenador do Núcleo de Atendimento
-  Público da Direção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo do Instituto da Mobilidade e dos Transportes,
-  I. P.
+summary: Designação, em regime de substituição, do licenciado [nome], no cargo de coordenador do Núcleo de Atendimento Público
+  da Direção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo do Instituto da Mobilidade e dos Transportes, I.
+  P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Considerando que o n.º 1 do artigo 27.º da [Lei n.º 2/2004](https://diariodar
 
 Considerando que o Núcleo de Atendimento Público integrado na Direção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo, do Instituto da Mobilidade e dos Transportes, I. P. foi criado pela [Deliberação n.º 1340/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/1340-2022-204650462), do Conselho Diretivo, de 23 de novembro de 2022, publicada na 2.º série do Diário da República, n.º 238, de 13 de dezembro e importa garantir o normal funcionamento desta unidade orgânica de nível III.
 
-O Conselho Diretivo do IMT, I. P., em reunião ordinária, realizada no dia 21 de dezembro de 2022, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, verificando-se todos os requisitos legais exigidos, procede à designação, em regime de substituição, do licenciado, João Tapadas Esteves, técnico superior do mapa de pessoal do IMT, I. P., no cargo de Coordenador do Núcleo de Atendimento Público da Direção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo do Instituto da Mobilidade e dos Transportes, I. P., cargo de direção intermédia de 3.º grau, com efeitos a 1 de fevereiro de 2023.
+O Conselho Diretivo do IMT, I. P., em reunião ordinária, realizada no dia 21 de dezembro de 2022, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, verificando-se todos os requisitos legais exigidos, procede à designação, em regime de substituição, do licenciado, [nome], técnico superior do mapa de pessoal do IMT, I. P., no cargo de Coordenador do Núcleo de Atendimento Público da Direção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo do Instituto da Mobilidade e dos Transportes, I. P., cargo de direção intermédia de 3.º grau, com efeitos a 1 de fevereiro de 2023.
 
 O designado possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotado da necessária competência e aptidão para o exercício do cargo, conforme resulta do respetivo resumo curricular, anexo à presente deliberação, podendo exercer a opção prevista no n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro.
 
@@ -112,30 +114,6 @@ O designado possui o perfil, experiência e conhecimentos adequados à prossecu�
 
 Nota curricular
 
-I - Dados pessoais
-
-Nome: João Tapadas Esteves
-
-Data de nascimento: [data]
-
-II - Formação académica e Profissional:
-
-Licenciatura em Turismo pela Universidade Lusófona de Humanidades e Tecnologias.
-
-A Falsificação de cartas de condução e o tráfico e viciação de veículos;
-
-Veículos - Homologações e Transformações; Metodologias e Equipamento de Inspeção Automóvel;
-
-Desenvolvimento de Competências de Fiscalização na Área de Inspeção de Veículos, Escolas de Condução e Centros de Exame.
-
-III - Experiência Profissional
-
-Técnico Superior no Núcleo de Veículos, da Direção Regional de Lisboa e Vale do Tejo do Instituto da Mobilidade e dos Transportes, I. P.;
-
-Em 2003 ingressou na Direção-Geral de Viação, passando pelas áreas de atendimento, condutores e área de veículos;
-
-Entre 2002 e 2003, exerceu funções na loja do cidadão dos Restauradores da Direção-Geral dos Registos e Notariado;
-
-Início de funções no Ministério da Defesa Nacional de 1989 a 2001 - funções de apoio administrativo.
+[…]
 
 316153971

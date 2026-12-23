@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr
 
 A requerente exerce funções de juiz de paz desde 20/01/2010. O serviço prestado pela requerente no último quinquénio, nos Julgado de Paz de Belmonte Fundão e Covilhã, foi objecto de recente avaliação, tendo sido reconhecida a sua aptidão para o exercício das funções de juiz de paz ([Deliberação n.º 35/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/35-2020-128071407)).
 
-Assim, ao abrigo do disposto no n.º 3 do artigo 25.º da Lei dos Julgados de Paz, o Conselho dos Julgados de Paz delibera renovar a nomeação do Dr José João de Ávila Benarús da Silva Brum, como juiz de paz no Julgado de Paz de Belmonte, Fundão e Covilhã com efeitos reportados a 20/01/2021.
+Assim, ao abrigo do disposto no n.º 3 do artigo 25.º da Lei dos Julgados de Paz, o Conselho dos Julgados de Paz delibera renovar a nomeação do Dr [nome], como juiz de paz no Julgado de Paz de Belmonte, Fundão e Covilhã com efeitos reportados a 20/01/2021.
 
 Sem necessidade de nova posse.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:902986260:por
 title: Regulamento n.º 67/2025
 short_title: null
-summary: Aprova o Regulamento Municipal do Polidesportivo das Termas do Carvalhal.
+summary: Aprova o Regulamento Municipal do Polidesportivo das Termas [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 # Regulamento n.º 67/2025
 
-Regulamento Municipal do Polidesportivo das Termas do Carvalhal
+Regulamento Municipal do Polidesportivo das Termas [nome]
 
-No uso das competências que se encontram previstas na alínea g), do n.º 1 do artigo 25.º, do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, e nos termos do artigo 139.º do Código do Procedimento Administrativo, torna-se público que o Regulamento Municipal do Polidesportivo das Termas do Carvalhal foi aprovado em reunião de Câmara Municipal, realizada em 13/12/2024 e em sessão ordinária da Assembleia Municipal, realizada em 23/12/2024, nos termos que a seguir se transcreve, publicando-se na íntegra o texto do referido Regulamento
+No uso das competências que se encontram previstas na alínea g), do n.º 1 do artigo 25.º, do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, e nos termos do artigo 139.º do Código do Procedimento Administrativo, torna-se público que o Regulamento Municipal do Polidesportivo das Termas [nome] foi aprovado em reunião de Câmara Municipal, realizada em 13/12/2024 e em sessão ordinária da Assembleia Municipal, realizada em 23/12/2024, nos termos que a seguir se transcreve, publicando-se na íntegra o texto do referido Regulamento
 
 23 de dezembro de 2024. - O Presidente da Câmara Municipal, Dr. Paulo Martins de Almeida.
 
@@ -100,13 +102,13 @@ Preâmbulo
 
 No uso dos poderes regulamentares conferidos às autarquias locais, pelos artigos 114.º e 241.º da Constituição da República Portuguesa e da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro nomeadamente no seu artigo 33.º n.º 1 alíneas k), o), p), r), u) v), ff), e no artigo 25.º n.º 1 alínea g), a Câmara Municipal de Castro Daire em reunião de 13/12/2024 e a Assembleia Municipal em Reunião de 23/12/2024 aprovam o presente Regulamento.
 
-Elabora-se o Regulamento Municipal do Polidesportivo das Termas do Carvalhal, com respeito pelos princípios da legalidade, igualdade e imparcialidade, e de acordo com os princípios consignados nos artigos 97.º, 98.º, 99.º, 100.º e 101.º da Lei do Código do Procedimento Administrativo.
+Elabora-se o Regulamento Municipal do Polidesportivo das Termas [nome], com respeito pelos princípios da legalidade, igualdade e imparcialidade, e de acordo com os princípios consignados nos artigos 97.º, 98.º, 99.º, 100.º e 101.º da Lei do Código do Procedimento Administrativo.
 
 Nota justificativa
 
-Pela importância que o Polidesportivo das Termas do Carvalhal assume como estrutura vocacionada para proporcionar o acesso à salutar prática do desporto, sente-se a necessidade de regulamentar a utilização deste espaço. Impõe-se, pois, definir as regras de funcionamento e cedência de utilização, não só em ordem à boa ocupação daquele espaço, mas também à justa definição de prioridades na utilização, deveres e competências dos funcionários incumbidos de zelar por esta infraestruturas.
+Pela importância que o Polidesportivo das Termas [nome] assume como estrutura vocacionada para proporcionar o acesso à salutar prática do desporto, sente-se a necessidade de regulamentar a utilização deste espaço. Impõe-se, pois, definir as regras de funcionamento e cedência de utilização, não só em ordem à boa ocupação daquele espaço, mas também à justa definição de prioridades na utilização, deveres e competências dos funcionários incumbidos de zelar por esta infraestruturas.
 
-Neste sentido, na reunião do Executivo Municipal de 25 de outubro de 2024, foi deliberada a abertura de procedimento e participação procedimental, bem como a constituição de interessados no processo, para a alteração do Regulamento Municipal do Polidesportivo das Termas do Carvalhal e a respetiva publicitação, pelo prazo de 10 dias, no portal do Município de Castro Daire, nos termos do artigo 98.º n.º 1 do CPA.
+Neste sentido, na reunião do Executivo Municipal de 25 de outubro de 2024, foi deliberada a abertura de procedimento e participação procedimental, bem como a constituição de interessados no processo, para a alteração do Regulamento Municipal do Polidesportivo das Termas [nome] e a respetiva publicitação, pelo prazo de 10 dias, no portal do Município de Castro Daire, nos termos do artigo 98.º n.º 1 do CPA.
 
 O Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro que entrou em vigor a 8 de abril de 2015, veio estabelecer o procedimento do regulamento administrativo, bem como o dever de se publicitar o início do procedimento com vista a possibilitar a constituição de interessados e a apresentação de contributos, pelos cidadãos, no âmbito da elaboração de projetos de regulamentos ou de projetos de alteração/revisão de regulamentos.
 
@@ -120,19 +122,19 @@ Uma vez que a natureza da matéria não o justifica, não haverá lugar a consul
 
 ###### Artigo 1.º — Objeto e Âmbito
 
-1 - O presente estabelece as normas regulamentares referentes à gestão, utilização e funcionamento das instalações do Polidesportivo das Termas do Carvalhal.
+1 - O presente estabelece as normas regulamentares referentes à gestão, utilização e funcionamento das instalações do Polidesportivo das Termas [nome].
 
-2 - O Polidesportivo das Termas do Carvalhal é uma infraestrutura vocacionada para a realização de atividades desportivas e que permite, simultaneamente, o desenvolvimento de atividades na vertente de lazer, recreação e formação.
+2 - O Polidesportivo das Termas [nome] é uma infraestrutura vocacionada para a realização de atividades desportivas e que permite, simultaneamente, o desenvolvimento de atividades na vertente de lazer, recreação e formação.
 
 ### CAPÍTULO II — GESTÃO E FUNCIONAMENTO
 
 ###### Artigo 2.º — Gestão e Funcionamento
 
-1 - A Gestão e Funcionamento do Polidesportivo das Termas do Carvalhal será assegurada pelos serviços do Município de Castro Daire.
+1 - A Gestão e Funcionamento do Polidesportivo das Termas [nome] será assegurada pelos serviços do Município de Castro Daire.
 
 ###### Artigo 3.º — Horário de funcionamento
 
-1 - O Polidesportivo das Termas do Carvalhal estará disponível todos os dias, das 09 às 21 horas.
+1 - O Polidesportivo das Termas [nome] estará disponível todos os dias, das 09 às 21 horas.
 
 a) Ao Município reserva-se o direito de alterar o horário normal de funcionamento sempre que se justificar.
 
@@ -156,7 +158,7 @@ b) Sempre que não existam condições para o normal funcionamento do polidespor
 
 ###### Artigo 5.º — Entidades Utilizadoras
 
-1 - Podem utilizar as instalações do Polidesportivo das Termas do Carvalhal as seguintes entidades:
+1 - Podem utilizar as instalações do Polidesportivo das Termas [nome] as seguintes entidades:
 
 a) Município de Castro Daire;
 
@@ -186,7 +188,7 @@ Desde que as características e as condições técnicas assim o permitam e daí
 
 ###### Artigo 8.º — Procedimento
 
-1 - A utilização do Polidesportivo das Termas do Carvalhal é gratuita devendo, no entanto, ser efetuada reserva, através de meio eletrónico disponibilizado para o efeito, atendendo ao seguinte:
+1 - A utilização do Polidesportivo das Termas [nome] é gratuita devendo, no entanto, ser efetuada reserva, através de meio eletrónico disponibilizado para o efeito, atendendo ao seguinte:
 
 a) Até ao final do mês de agosto de cada ano, no caso de se tratar de utilização regular;
 
@@ -196,7 +198,7 @@ c) Até ao 1.º dia útil antes do início das atividades, no caso de se tratar 
 
 2 - Exceções:
 
-Só em casos excecionais poderá ser autorizada a utilização do Polidesportivo das Termas do Carvalhal quando for solicitado fora dos prazos anteriormente definidos.
+Só em casos excecionais poderá ser autorizada a utilização do Polidesportivo das Termas [nome] quando for solicitado fora dos prazos anteriormente definidos.
 
 ###### Artigo 9.º — Cancelamento de utilização
 
@@ -206,7 +208,7 @@ Só em casos excecionais poderá ser autorizada a utilização do Polidesportivo
 
 3 - O cancelamento nos termos acima referidos não dá direito a qualquer indemnização.
 
-4 - A título excecional, sempre que alguma iniciativa do Município tenha que se realizar no Polidesportivo das Termas do Carvalhal poderá ser determinada a suspensão das atividades.
+4 - A título excecional, sempre que alguma iniciativa do Município tenha que se realizar no Polidesportivo das Termas [nome] poderá ser determinada a suspensão das atividades.
 
 ###### Artigo 10.º — Condições da utilização
 
@@ -216,15 +218,15 @@ Só em casos excecionais poderá ser autorizada a utilização do Polidesportivo
 
 ###### Artigo 11.º — Responsabilidade pela utilização
 
-As entidades utilizadoras/utentes do Polidesportivo das Termas do Carvalhal são civilmente responsáveis por qualquer danos causados a atletas, a materiais e equipamentos que utilizem, quando resultem do uso indevido dos mesmos ou conduta imprópria.
+As entidades utilizadoras/utentes do Polidesportivo das Termas [nome] são civilmente responsáveis por qualquer danos causados a atletas, a materiais e equipamentos que utilizem, quando resultem do uso indevido dos mesmos ou conduta imprópria.
 
 ###### Artigo 12.º — Policiamento e autorizações
 
-As entidades/utentes que utilizam o Polidesportivo das Termas do Carvalhal são responsáveis pelo seu policiamento durante a realização de eventos que o determinam, assim como, pela obtenção de licenças ou autorizações necessárias à realização das iniciativas que delas careçam.
+As entidades/utentes que utilizam o Polidesportivo das Termas [nome] são responsáveis pelo seu policiamento durante a realização de eventos que o determinam, assim como, pela obtenção de licenças ou autorizações necessárias à realização das iniciativas que delas careçam.
 
 ###### Artigo 13.º — Obrigações gerais da entidade utilizadora/ utilizadores
 
-1 - As entidades/utilizadores que obtenham autorização para utilizar as instalações do Polidesportivo das Termas do Carvalhal ficam obrigadas, nomeadamente:
+1 - As entidades/utilizadores que obtenham autorização para utilizar as instalações do Polidesportivo das Termas [nome] ficam obrigadas, nomeadamente:
 
 a) A respeitar e cumprir as regras constantes do presente regulamento e legislação em vigor;
 
@@ -232,7 +234,7 @@ b) A acatar, rigorosamente, as instruções que forem dadas pelo pessoal de serv
 
 c) A utilizar efetivamente as instalações, conforme reserva referida no artigo 8.º e de acordo com o escalonamento estabelecido;
 
-d) A apresentar, sempre que solicitado por funcionários afetos ao Polidesportivo das Termas do Carvalhal, os elementos de identificação de praticantes, técnicos, dirigentes, juízes, médicos, paramédicos e outros agentes que acompanhem diretamente a respetiva atividade desportiva;
+d) A apresentar, sempre que solicitado por funcionários afetos ao Polidesportivo das Termas [nome], os elementos de identificação de praticantes, técnicos, dirigentes, juízes, médicos, paramédicos e outros agentes que acompanhem diretamente a respetiva atividade desportiva;
 
 e) A zelar pela conservação dos materiais e equipamentos que utilizarem;
 

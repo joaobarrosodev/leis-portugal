@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,28 +88,28 @@ Deliberação n.º 4005/2005 - AP. - Por despacho de 7 de Novembro de 2005 da vo
 
 Centro de Saúde de Amarante:
 
-Carina Mendes Teixeira - início em 9 de Agosto de 2005.
+[nome] - início em 9 de Agosto de 2005.
 
-Elisabete Costa Machado - início em 9 de Agosto de 2005.
+[nome] - início em 9 de Agosto de 2005.
 
-Liliana Carina Matos Teixeira - início em 8 de Agosto de 2005.
+[nome] - início em 8 de Agosto de 2005.
 
 Centro de Saúde de Campanhã:
 
-Ana Elisabete Freitas Paiva - início em 4 de Agosto de 2005.
+[nome] - início em 4 de Agosto de 2005.
 
-Elisabete Fernanda Mota Gonçalves - início em 4 de Agosto de 2005.
+[nome] - início em 4 de Agosto de 2005.
 
-Luísa Rodrigues Melo - início em 4 de Agosto de 2005.
+[nome] - início em 4 de Agosto de 2005.
 
-Maria Teresa Martins Costa Silva - início em 1 de Agosto de 2005.
+[nome] - início em 1 de Agosto de 2005.
 
 Centro de Saúde de Vila do Conde e Modivas - Unidade de Vila do Conde:
 
-Cláudia Andreia Fernandes Pires - início em 22 de Agosto de 2005.
+[nome] - início em 22 de Agosto de 2005.
 
-Maria Isabel Ferraz Azevedo - início em 2 de Agosto de 2005.
+[nome] - início em 2 de Agosto de 2005.
 
-Tiago Castro Ribeiro Campos Monteiro - início em 18 de Julho de 2005.
+[nome] - início em 18 de Julho de 2005.
 
 21 de Novembro de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

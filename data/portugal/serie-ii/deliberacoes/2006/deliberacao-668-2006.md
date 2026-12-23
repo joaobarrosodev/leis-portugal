@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 668/2006. - Por deliberação do conselho de administração 
 
 Autorizadas as prorrogações do regime de horário acrescido (quarenta e duas horas semanais) aos enfermeiros-chefes do quadro deste Hospital abaixo indicados pelo período de três meses, a partir das datas adiante mencionadas:
 
-Maria da Graça Silva Quaresma Pessoa - 1 de Março de 2006.
+[nome] - 1 de Março de 2006.
 
-Mário Alberto Matos Duque - 1 de Março de 2006.
+[nome] - 1 de Março de 2006.
 
-Armandina do Carmo Antunes - 10 de Março de 2006.
+[nome] - 10 de Março de 2006.
 
 6 de Abril de 2006. - Pelo Conselho de Administração, a Enfermeira-Directora, Ana Soares.

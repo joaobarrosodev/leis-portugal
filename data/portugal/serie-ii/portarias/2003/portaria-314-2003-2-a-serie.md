@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 314/2003 (2.ª série). - Pela [Portaria n.º 721/75](https://diariodarepublica.pt/dr/detalhe/portaria/721-1975-311430) (2.ª série), de 4 de Dezembro, foi expropriado à Sociedade Agrícola Vale d'Ouro, S. A., o prédio denominado "Vale d'Águia" inscrito sob o artigo matricial 1, secção F, da freguesia de Figueira de Cavaleiros, concelho de Ferreira do Alentejo, com a área de 414,60 ha.
 
-Organizado e instruído o processo administrativo, na sequência do pedido de reversão do lote n.º 7 com a área de 16,3250 ha, que se encontra livre em virtude da resolução de contrato do rendeiro Joaquim Manuel Capela Fialho, confirma-se haver enquadramento legal do pedido ao abrigo do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, conforme parecer da auditoria jurídica n.º 7/97, de 13 de Janeiro de 1997, homologado por despacho ministerial de 15 de Janeiro de 1997.
+Organizado e instruído o processo administrativo, na sequência do pedido de reversão do lote n.º 7 com a área de 16,3250 ha, que se encontra livre em virtude da resolução de contrato do rendeiro [nome], confirma-se haver enquadramento legal do pedido ao abrigo do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, conforme parecer da auditoria jurídica n.º 7/97, de 13 de Janeiro de 1997, homologado por despacho ministerial de 15 de Janeiro de 1997.
 
 Nestes termos:
 

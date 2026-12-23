@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,45 +88,45 @@ Deliberação n.º 1254/2005. - Por deliberação do conselho de administração
 
 Enfermeiras-chefes:
 
-Maria Fátima Sousa Campos.
+[nome].
 
-Maria Helena Ferreira Vieira Domingues.
+[nome].
 
 Enfermeiros especialistas:
 
-Ana Paula Macedo Camilo.
+[nome].
 
-Cristina Maria Teixeira Chaves Serrano.
+[nome].
 
-Lúcia Marques Afonso Monteiro.
+[nome].
 
-Maria Alexandra Gomes Costa.
+[nome].
 
-Maria Carmo Castro Gambôa Correia.
+[nome].
 
-Maria Fernanda Dias Vieira.
+[nome].
 
 Enfermeiros graduados:
 
-Ana Paula Morais Machado Silva.
+[nome].
 
-Arlindo Manuel Ferreira Cruz.
+[nome].
 
-Ema Adosinda Oliveira Silva.
+[nome].
 
-Emília Maria Pinheiro Cardoso Mendes.
+[nome].
 
-Laura Maria Conceição Pinto.
+[nome].
 
-Maria Albertina Tomás Mota Freitas.
+[nome].
 
-Maria Fátima Gomes Nogueira.
+[nome].
 
-Maria Manuela Castro Costa Póvoa.
+[nome].
 
-Maria Manuela Constantino Jesus Pereira Conceição.
+[nome].
 
-Rui Manuel Lebreiro Gaspar Araújo.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

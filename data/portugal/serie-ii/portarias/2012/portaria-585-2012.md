@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,127 +106,127 @@ Tenente:
 
 Quadro de Oficiais NAV
 
-ALF NAV Q 133189-C Rita Soares de Sousa Branco BA11
+ALF NAV Q [número] [nome] BA11
 
-ALF NAV Q 133224-E Bruno Barão Maia BA11
+ALF NAV Q [número] [nome] BA11
 
 Quadro de Oficiais TINF
 
-ALF TINF Q 133915-L Rui Pedro Alves Pereira CFMTFA
+ALF TINF Q [número] [nome]
 
-ALF TINF Q 131026-H Nuno Miguel Sampaio de Melo DCSI
+ALF TINF Q [número] [nome]
 
 Quadro de Oficiais TOCC
 
-ALF TOCC Q 130943-K Mário Tiago Carreira Serrano CFMTFA
+ALF TOCC Q [número] [nome]
 
-ALF TOCC Q 133179-F Filipe António Ribeiro Paiva BA11
+ALF TOCC Q [número] [nome] BA11
 
-ALF TOCC Q 133506-F Filipa Isabel Carneiro Ferreira Aires CA
+ALF TOCC Q [número] [nome]
 
 Quadro de Oficiais TOMET
 
-ALF TOMET Q 134418-J Rui Pedro Marcolino Carvalho CA
+ALF TOMET Q [número] [nome]
 
-ALF TOMET Q 128113-F António Miguel Martins Rodrigues BA5
+ALF TOMET Q [número] [nome] BA5
 
 Quadro de Oficiais TOCART
 
-ALF TOCART Q 134433-B Carlos Alberto Coelho Marinho BA5
+ALF TOCART Q [número] [nome] BA5
 
-ALF TOCART Q 131346-A Rogério Filipe Rodrigues Furtado BA11
+ALF TOCART Q [número] [nome] BA11
 
-ALF TOCART Q 134434-L Marco António Guerreiro da Silva CA
+ALF TOCART Q [número] [nome]
 
-ALF TOCART Q 132066-B Marta Cristina Valente Ribeiro Coimbra BA4
+ALF TOCART Q [número] [nome] BA4
 
 Quadro de Oficiais TODCI
 
-ALF TODCI Q 132426-J Miguel Cândido de Figueiredo Brás CA
+ALF TODCI Q [número] [nome]
 
-ALF TODCI Q 135104-E Sonia Rodrigues Martins Araújo CA
+ALF TODCI Q [número] [nome]
 
-ALF TODCI Q 132427-G Ricardo Miguel Correia Vaz Saleiro CA
+ALF TODCI Q [número] [nome]
 
-ALF TODCI Q 131389-E Daniel Rui Vaz Pinto Serrano CA
+ALF TODCI Q [número] [nome]
 
-ALF TODCI Q 133534-A Luís Filipe Simões Vaz CA
+ALF TODCI Q [número] [nome]
 
-ALF TODCI Q 132813-B Luís António Ruivo Malheiro CA
+ALF TODCI Q [número] [nome]
 
-ALF TODCI Q 133505-H Tiago Jorge dos Santos Prudêncio CA
+ALF TODCI Q [número] [nome]
 
 Quadro de Oficiais TMMA
 
-ALF TMMA Q 133919-C Ana Luísa Viana de Meneses CFMTFA
+ALF TMMA Q [número] [nome]
 
-ALF TMMA Q 133928-B Ruben Ramos Pedro BA11
+ALF TMMA Q [número] [nome] BA11
 
-ALF TMMA Q 132101-D Susana Isabel Cardoso Teixeira BA6
+ALF TMMA Q [número] [nome] BA6
 
-ALF TMMA Q 130242-G Pedro Miguel Martins Carvalho BA5
+ALF TMMA Q [número] [nome] BA5
 
 Quadro de Oficiais TMMT
 
-ALF TMMT Q 135595-D Carlos Miguel Freixo Calaixo DAT
+ALF TMMT Q [número] [nome]
 
 Quadro de Oficiais TMMEL
 
-ALF TMMEL Q 096639-J Vasco Manuel dos Santos Abreu CFMTFA
+ALF TMMEL Q [número] [nome]
 
-ALF TMMEL Q 134743-J Cláudio Alexandre Ferreira BA11
+ALF TMMEL Q [número] [nome] BA11
 
-ALF TMMEL Q 131350-K Gonçalo Coimbra Mendes Lavado BA11
+ALF TMMEL Q [número] [nome] BA11
 
 Quadro de Oficiais TMAEQ
 
-ALF TMAEQ Q 132094-H Natércia Maria Veríssimo Teixeira BA6
+ALF TMAEQ Q [número] [nome] BA6
 
-ALF TMAEQ Q 131878-A Ana Lúcia Manique Marques BA11
+ALF TMAEQ Q [número] [nome] BA11
 
-ALF TMAEQ Q 135613-F Alfredo Hugo Chaves de Campos BA1
+ALF TMAEQ Q [número] [nome] BA1
 
 Quadro de Oficiais TMI
 
-ALF TMI Q 133926-F Filipe José Rodrigues de Barros DI
+ALF TMI Q [número] [nome]
 
 Quadro de Oficiais TABST
 
-ALF TABST Q 132767-E Ricardo Jorge de Sousa Correia CA
+ALF TABST Q [número] [nome]
 
-ALF TABST Q 133520-A Helder Francisco de Almeida e Paiva AM1
+ALF TABST Q [número] [nome] AM1
 
-ALF TABST Q 132083-B Marta Alexandra Lourenço Ferreira BALUM
+ALF TABST Q [número] [nome]
 
 Quadro de Oficiais TPAA
 
-ALF TPAA Q 133058-G Otilia Margarida Rodrigues Manso BA4
+ALF TPAA Q [número] [nome] BA4
 
-ALF TPAA Q 135717-E Iolanda de Fátima Dias Rodrigues CFMTFA
+ALF TPAA Q [número] [nome]
 
-ALF TPAA Q 132673-C Eunice Marques da Rocha Barreto CFMTFA
+ALF TPAA Q [número] [nome]
 
-ALF TPAA Q 134405-G Bruno Daniel Pacheco Pinto DP
+ALF TPAA Q [número] [nome]
 
-ALF TPAA Q 133139-G Vera Lúcia Caldeira Monteiro CA
+ALF TPAA Q [número] [nome]
 
-ALF TPAA Q 133142-G Cristina Maria Sa Novais GAEMFA
+ALF TPAA Q [número] [nome]
 
 Quadro de Oficiais TS
 
-ALF TS Q 129736-J Filipe Gabriel Gouveia Garcia BA1
+ALF TS Q [número] [nome] BA1
 
 Quadro de Oficiais PA
 
-ALF PA Q 133509-L Cláudio Filipe Carvalho Marques DGMFA
+ALF PA Q [número] [nome]
 
-ALF PA Q 127693-L Ricardo Manuel Marques Rodrigues CFMTFA
+ALF PA Q [número] [nome]
 
-ALF PA Q 135270-K Rodrigo Alexandre Marques Ferreira AFA
+ALF PA Q [número] [nome]
 
-ALF PA Q 131005-E Nelson Manuel Nunes Cardoso AT1
+ALF PA Q [número] [nome] AT1
 
-ALF PA Q 132687-C Júlia Carvalho de Sousa Pinto BA6
+ALF PA Q [número] [nome] BA6
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2012.
 
@@ -232,6 +234,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de outubro.
 
-1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea o Comandante, [nome], TGEN/PILAV.
 
 206436669

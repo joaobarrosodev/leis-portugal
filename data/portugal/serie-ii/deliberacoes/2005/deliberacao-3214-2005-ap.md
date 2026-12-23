@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 3214/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 5 de Agosto de 2005:
 
-Luís Ricardo Ferreira de Sousa Barbosa, enfermeiro - ratificada a celebração do contrato individual de trabalho, ao abrigo do n.º 3 do artigo 18.º e dos n.os 3 e 4 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção e aditamentos dados pelos Decretos-Leis n.º 53/98, de 11 de Março, e 68/2000, de 26 de Abril, e da [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), de 27 de Agosto, eventualmente renovável por mais três meses, com efeitos a 1 de Junho de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro - ratificada a celebração do contrato individual de trabalho, ao abrigo do n.º 3 do artigo 18.º e dos n.os 3 e 4 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção e aditamentos dados pelos Decretos-Leis n.º 53/98, de 11 de Março, e 68/2000, de 26 de Abril, e da [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), de 27 de Agosto, eventualmente renovável por mais três meses, com efeitos a 1 de Junho de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 28 de Março de 2005. - O Vogal Executivo, Nuno Valença Ferreira.

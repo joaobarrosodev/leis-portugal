@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 552/2022
 
-Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 7193/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/7193-2022-184382366) no Diário da República, 2.ª série, n.º 108, de 3 de junho de 2022, retifica-se que onde se lê «com a remuneração mensal de 3.611,83 (euro), correspondente ao Escalão 2, Índice 210» deve ler-se «com a remuneração mensal de 3776 (euro), correspondente ao escalão 2, índice 230», para o docente João Miguel Guerreiro Dias Alves Lourenço.
+Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 7193/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/7193-2022-184382366) no Diário da República, 2.ª série, n.º 108, de 3 de junho de 2022, retifica-se que onde se lê «com a remuneração mensal de 3.611,83 (euro), correspondente ao Escalão 2, Índice 210» deve ler-se «com a remuneração mensal de 3776 (euro), correspondente ao escalão 2, índice 230», para o docente [nome].
 
 9 de junho de 2022. - A Administradora, Doutora Lurdes Pedro.
 

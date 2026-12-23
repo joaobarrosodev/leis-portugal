@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -217,7 +219,7 @@ a) Gabinetes de trabalho;
 
 b) Refeitório;
 
-c) Sala Dr. Paulino Mota Tavares - Centro de Estudos Inesianos;
+c) Sala Dr. [nome] - Centro de Estudos Inesianos;
 
 ###### Artigo 8.º — Serviços prestados
 
@@ -653,7 +655,7 @@ i) Valor histórico.
 
 11 - Ser parceiro no planeamento das atividades, que devem ser articuladas com o Plano Anual de Atividades de Cooperação da Rede de Bibliotecas de Montemor-o-Velho.
 
-12 - Realização de reuniões SABE são uma forma de cooperação, que promovem a articulação entre as bibliotecas e os estabelecimentos de ensino, desde o ensino pré-escolar ao ensino secundário, facilitando a comunicação entre todos. Nesta sequência, foi criado, no ano letivo 2008/2009, o Grupo de Trabalho das Bibliotecas do Município de Montemor-o-Velho (GTBMMV), que é constituído pelos seguintes elementos: Biblioteca Municipal Afonso Duarte - Bibliotecária (coordenadora SABE), Bibliotecas Escolares - Professoras Bibliotecárias e Rede de Bibliotecas Escolares - Coordenadora Interconcelhia.
+12 - Realização de reuniões SABE são uma forma de cooperação, que promovem a articulação entre as bibliotecas e os estabelecimentos de ensino, desde o ensino pré-escolar ao ensino secundário, facilitando a comunicação entre todos. Nesta sequência, foi criado, no ano letivo 2008/2009, o Grupo de Trabalho das Bibliotecas do Município de Montemor-o-Velho (GTBMMV), que é constituído pelos seguintes elementos: Biblioteca Municipal Afonso Duarte - Bibliotecária (coordenadora SABE), Bibliotecas Escolares - [nome] e Rede de Bibliotecas Escolares - Coordenadora Interconcelhia.
 
 ### CAPÍTULO IX — Disposições finais
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205639881:por
 title: Despacho n.º 32/2023
 short_title: null
-summary: Designa para exercer funções de técnico especialista o licenciado Miguel André Horta Pereira da Silva Pinto
+summary: Designa para exercer funções de técnico especialista o licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 # Despacho n.º 32/2023
 
-1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os 1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de técnico especialista do meu Gabinete o licenciado Miguel André Horta Pereira da Silva Pinto, técnico jurista assessor do quadro da Autoridade Tributária e Aduaneira (AT).
+1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os 1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de técnico especialista do meu Gabinete o licenciado [nome], técnico jurista assessor do quadro da Autoridade Tributária e Aduaneira (AT).
 
 2 - Os encargos com a remuneração do designado são assegurados pela AT e pelo orçamento do meu Gabinete, nos termos dos n.os 12 e 13 do artigo 13.º do mesmo decreto-lei.
 
@@ -111,32 +113,6 @@ validation:
 
 ## ANEXO — Nota curricular
 
-Percurso profissional:
-
-Ingressou no quadro da Direção-Geral das Contribuições e Impostos em 1983. Exerceu, entre aquele ano e 1999, funções nos serviços locais e centrais, na qualidade de técnico tributário e técnico superior;
-
-Foi funcionário da Comissão Europeia entre 1999 e 2008, tendo trabalhado na Direção-Geral da Fiscalidade e União Aduaneira, designadamente na harmonização do IVA;
-
-Foi subdiretor-geral da Autoridade Tributária e Aduaneira entre 2012 e 2016;
-
-Foi eleito em julho de 2016 como secretário executivo da Organização Intraeuropeia de Administrações Fiscais (IOTA), com sede em Budapeste/Hungria, tendo exercido essa função até ao final de setembro de 2019;
-
-Foi conselheiro fiscal na Representação Permanente de Portugal junto da União Europeia em dois períodos distintos, de setembro de 2008 a dezembro de 2011 e de outubro de 2019 a setembro de 2022.
-
-Percurso académico:
-
-Concluiu a licenciatura em Direito na Faculdade de Direito da Universidade de Lisboa em 1985;
-
-Concluiu o mestrado em Integração Europeia e Desenvolvimento, na Universidade Livre de Bruxelas (Vrije Universiteit Brussel) em 2011;
-
-Frequentou e foi aprovado na parte escolar do mestrado em Ciências Jurídicas da Universidade Autónoma de Lisboa em 1998.
-
-Outras atividades:
-
-Foi assistente do Instituto Superior de Contabilidade e Administração de Lisboa (ISCAL), tendo lecionado várias cadeiras de Direito Fiscal e Fiscalidade;
-
-Foi monitor de formação profissional e possui certificação como formador profissional pelo IEFP;
-
-É autor e coautor de artigos e livros técnicos sobre impostos e fiscalidade.
+[…]
 
 315982949

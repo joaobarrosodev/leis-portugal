@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Declaração de retificação ao [Aviso n.º 29498/2025/2](https://diariodarepub
 
 José Damião Lopes Guedes Melo, presidente da Câmara Municipal de Tarouca, faz pública a seguinte retificação ao aviso supra identificado:
 
-Onde se lê «Valdemar de Carvalho Pereira» deve ler-se «José Damião Lopes Guedes Melo».
+Onde se lê «[nome]» deve ler-se «José Damião Lopes Guedes Melo».
 
 2 de dezembro de 2025. - O Presidente da Câmara, José Damião Lopes Guedes Melo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 636/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 31 de Dezembro de 2003:
 
-Sara Patrícia Coelho Santos, técnica superior de 2.ª classe - ratificada a renovação do contrato de trabalho a termo certo, celebrado pelo período de três meses, em regime de trinta e cinco horas semanais, com efeitos a partir de 1 de Julho de 2003, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, serviços de âmbito sub-regional.
+[nome], técnica superior de 2.ª classe - ratificada a renovação do contrato de trabalho a termo certo, celebrado pelo período de três meses, em regime de trinta e cinco horas semanais, com efeitos a partir de 1 de Julho de 2003, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, serviços de âmbito sub-regional.
 
 3 de Março de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

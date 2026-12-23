@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ No Diário da República, 2.ª série, n.º 15, de 21 de Janeiro de 2011, foi pu
 
 Assim rectifica-se que:
 
-Na referência n.º 2 - júri do procedimento, técnico superior - educação física, onde se lê «mestre Pedro Miguel Monteiro» deve ler-se «mestre Pedro Miguel Monteiro Rodrigues»;
+Na referência n.º 2 - júri do procedimento, técnico superior - educação física, onde se lê «mestre [nome]» deve ler-se «mestre [nome]»;
 
-Na referência n.º 3 - júri do procedimento, técnico superior - arqueologia, onde se lê «Doutor Paulo Amaral, arqueólogo do Instituto de Gestão do Património Arquitectónico e Arqueológico, I. P.» deve ler-se «Dr. Paulo Gomes do Amaral, arqueólogo da Direcção Regional de Cultura do Norte»;
+Na referência n.º 3 - júri do procedimento, técnico superior - arqueologia, onde se lê «Doutor [nome], arqueólogo do Instituto de Gestão do Património Arquitectónico e Arqueológico, I. P.» deve ler-se «Dr. [nome], arqueólogo da Direcção Regional de Cultura do Norte»;
 
-Na referência n.º 7 - júri do procedimento, técnico superior - turismo, onde se lê «Dr. Júlio Meirinhos Santeiro» deve ler-se «Dr. Júlio Meirinhos Santana».
+Na referência n.º 7 - júri do procedimento, técnico superior - turismo, onde se lê «Dr. [nome]» deve ler-se «Dr. [nome]».
 
 21 de Janeiro de 2011. - O Presidente da Câmara, António Guilherme Sá de Moraes Machado.
 

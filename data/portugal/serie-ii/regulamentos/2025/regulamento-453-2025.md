@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1591,7 +1593,7 @@ a) Assegurar a gestão, manutenção e beneficiação contínua de equipamentos 
 
 b) Assegurar o relacionamento institucional entre o Município e outras instituições, controlando os protocolos e contratos de utilização de instalações, visando a rentabilização dos recursos e a equidade no acesso da população;
 
-c) Propor e executar a programação cultural no Teatro Bernardim Ribeiro;
+c) Propor e executar a programação cultural no Teatro [nome];
 
 d) Executar os pedidos internos e externos em termos de sonorização de espetáculos, seminários, exposições, festas populares e outros eventos de índole cultural;
 
@@ -2701,7 +2703,7 @@ a) Articular ações e eventos que contribuam para a promoção e dinamização 
 
 b) Gerir e manter o Parque de Feiras e Exposições de Estremoz;
 
-c) Promover a organização da FIAPE e da Cozinha dos Ganhões enquanto eventos âncora da marca “VIVE ESTREMOZ” e certames de promoção do desenvolvimento socioeconómico e turístico do concelho;
+c) Promover a organização da [nome] enquanto eventos âncora da marca “VIVE ESTREMOZ” e certames de promoção do desenvolvimento socioeconómico e turístico do concelho;
 
 d) Elaborar e propor um calendário anual de eventos;
 
@@ -2773,7 +2775,7 @@ Todos os casos omissos ou de difícil interpretação serão definidos e aclarad
 
 Com a entrada em vigor do presente Regulamento é revogado o Regulamento de Organização dos Serviços do Município de Estremoz, publicado através do [Aviso n.º 10178/2020](https://diariodarepublica.pt/dr/detalhe/aviso/10178-2020-137444281), na 2.ª série do Diário da República (Parte H) n.º 131 de 08/07/2020 e retificado pela [Declaração de Retificação n.º 637/2020](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/637-2020-143437579), publicada na 2.ª série do Diário da República (Parte H) n.º 185 de 22/09/2020.
 
-20 de março de 2025. - O Presidente da Câmara Municipal José Daniel Pena Sádio.
+20 de março de 2025. - O Presidente da Câmara Municipal [nome].
 
 ## ANEXO I — Organograma dos serviços da Câmara Municipal de Estremoz
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 746/2004 - AP. - Por deliberação de 11 de Fevereiro de 2004 do conselho de administração deste Hospital:
 
-Gildásio Martins dos Santos, assistente de cirurgia geral do quadro deste Hospital - nomeado, em comissão de serviço, director do serviço de urgência, com efeitos a partir de 1 de Fevereiro de 2004.
+[nome], assistente de cirurgia geral do quadro deste Hospital - nomeado, em comissão de serviço, director do serviço de urgência, com efeitos a partir de 1 de Fevereiro de 2004.
 
-Irene dos Anjos Furtado da Silva Gonçalves, assistente graduada de medicina interna do quadro deste Hospital - nomeada, em comissão de serviço, directora do serviço de oncologia médica, com efeitos a partir de 11 de Fevereiro de 2004.
+[nome], assistente graduada de medicina interna do quadro deste Hospital - nomeada, em comissão de serviço, directora do serviço de oncologia médica, com efeitos a partir de 11 de Fevereiro de 2004.
 
 Por deliberação de 27 de Fevereiro de 2004 do conselho de administração deste Hospital:
 
-Carlos Miguel Guerreiro Basílio, assistente graduado de neurologia do quadro deste Hospital - nomeado, em comissão de serviço, director do serviço de neurologia, com efeitos a partir de 1 de Março de 2004.
+[nome], assistente graduado de neurologia do quadro deste Hospital - nomeado, em comissão de serviço, director do serviço de neurologia, com efeitos a partir de 1 de Março de 2004.
 
 9 de Março de 2004. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

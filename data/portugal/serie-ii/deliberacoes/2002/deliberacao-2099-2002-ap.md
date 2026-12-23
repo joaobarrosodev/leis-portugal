@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 2099/2002 - AP. - Por deliberação de 12 de Setembro de 2002 do conselho de administração da Administração Regional de Saúde do Centro, por subdelegação, foram ratificadas as renovações dos contratos de trabalho a termo certo, pelo período de três meses, com início em 6 de Agosto de 2002, aos médicos de clínica geral a seguir mencionados:
 
-José Carlos Oliveira Costa - Centro de Saúde de Celas.
+[nome] - Centro de Saúde de Celas.
 
-Júlio Miguel Lopez Capon - Centro de Saúde de Soure.
+[nome] - Centro de Saúde de Soure.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 96/2001 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 13 de Novembro de 2000, proferida por competência própria e tendo sido declarada a urgente conveniência de serviço:
 
-Maria Francisca Antão Pais de Almeida, assistente eventual de anestesiologia, a exercer funções no Hospital de Reynaldo dos Santos em regime de contrato administrativo de provimento, ao abrigo do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril - nomeada assistente de anestesiologia da carreira médica hospitalar, escalão 1, índice 120, do NSR, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso, com efeitos a partir de 1 de Dezembro de 2000.
+[nome], assistente eventual de anestesiologia, a exercer funções no Hospital de Reynaldo dos Santos em regime de contrato administrativo de provimento, ao abrigo do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril - nomeada assistente de anestesiologia da carreira médica hospitalar, escalão 1, índice 120, do NSR, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso, com efeitos a partir de 1 de Dezembro de 2000.
 
-Maria da Conceição Marques Leal da Silva Pedro, assistente eventual de anestesiologia, a exercer funções no Hospital de Pulido Valente, em regime de contrato administrativo de provimento celebrado nos termos do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril - nomeada assistente de anestesiologia da carreira médica hospitalar, escalão 1, índice 120, do NSR, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso, com efeitos a partir de 1 de Dezembro de 2000.
+[nome], assistente eventual de anestesiologia, a exercer funções no Hospital de Pulido Valente, em regime de contrato administrativo de provimento celebrado nos termos do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril - nomeada assistente de anestesiologia da carreira médica hospitalar, escalão 1, índice 120, do NSR, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso, com efeitos a partir de 1 de Dezembro de 2000.
 
 [Processos isentos de fiscalização prévia do Tribunal de Contas, nos termos do disposto na alínea b) do n.º 1 do artigo 114.º da Lei n.º 98/98, de 26 de Agosto.]
 

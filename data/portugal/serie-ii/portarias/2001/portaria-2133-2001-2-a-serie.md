@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,13 +114,13 @@ Quadro de oficiais ENGAER:
 
 Capitão:
 
-TEN ENGAER Q 099813-D, José Afonso Garcia Gustavo - DMA.
+TEN ENGAER Q [número], [nome] - DMA.
 
-TEN ENGAER Q 100874-K, Ana Rita Duarte Gomes Simões Baltazar - DMA.
+TEN ENGAER Q [número], [nome] - DMA.
 
-TEN ENGAER Q 086084-A, João Rui Ramos Nogueira - DMA.
+TEN ENGAER Q [número], [nome] - DMA.
 
-TEN ENGAER Q 066456-B, Luís António Monteiro Pessanha - DMA.
+TEN ENGAER Q [número], [nome] - DMA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2001.
 

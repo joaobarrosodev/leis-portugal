@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -278,7 +280,7 @@ No caso do artigo n.º 12.º, será uma taxa onde está incluída apenas o servi
 
 Aluguer de equipamento público:
 
-O aluguer do Cine Teatro Lagoense - Francisco Amaral d'Almeida e do Auditório Municipal, o seu custo é apurado tendo em conta o custo diário de amortização dos equipamentos, que é de 36,55 (euro) e de 54,63 (euro), respectivamente. Em todos os casos o Município irá suportar parte do seu custo. Os custos de amortização desses espaços foram retirados dos custos indirectos, visto estarem a ser imputados directamente.
+O aluguer do Cine Teatro Lagoense - [nome], o seu custo é apurado tendo em conta o custo diário de amortização dos equipamentos, que é de 36,55 (euro) e de 54,63 (euro), respectivamente. Em todos os casos o Município irá suportar parte do seu custo. Os custos de amortização desses espaços foram retirados dos custos indirectos, visto estarem a ser imputados directamente.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2009/10/209000000/4389843911.pdf)
 

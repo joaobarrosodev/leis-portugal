@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 7295/2026
 
-Declara-se que, ao abrigo do n.º 2 do artigo 24.º dos Estatutos da ESML (Despacho n.º 4405/2023 de 11 de 2023, publicado no Diário da República 2.ª série n.º 71 de 11 de abril) foram nomeados o professor adjunto Sérgio Coelho Henriques e a professora adjunta convidada Maria Inês Ferreira Pires de Andrade, como Subdiretores da Escola Superior de Música de Lisboa, do Instituto Politécnico de Lisboa, com efeitos a 25 de março de 2026.
+Declara-se que, ao abrigo do n.º 2 do artigo 24.º dos Estatutos da ESML (Despacho n.º 4405/2023 de 11 de 2023, publicado no Diário da República 2.ª série n.º 71 de 11 de abril) foram nomeados o professor adjunto [nome] e a professora adjunta convidada [nome], como Subdiretores da Escola Superior de Música de Lisboa, do Instituto Politécnico de Lisboa, com efeitos a 25 de março de 2026.
 
 25 de março de 2026. - O Presidente da ESML, Prof. Doutor Carlos Marecos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1510/2003 - AP. - Por deliberação do conselho de administração de 11 de Julho de 2002, ratificada pelo conselho de administração da Administração Regional de Saúde do Norte em 14 de Maio de 2003:
 
-Eduardo Pinto Ferreira e Pureza Conceição Rodrigues Silva, auxiliares de acção médica - autorizadas as renovações dos contratos de trabalho a termo certo, pelo prazo de três meses, renovável por um único e igual período, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a 24 de Julho de 2002. (Não carecem de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliares de acção médica - autorizadas as renovações dos contratos de trabalho a termo certo, pelo prazo de três meses, renovável por um único e igual período, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a 24 de Julho de 2002. (Não carecem de fiscalização prévia do Tribunal de Contas.)
 
 18 de Setembro de 2003. - O Administrador-Delegado, Luís António Castanheira Nunes.

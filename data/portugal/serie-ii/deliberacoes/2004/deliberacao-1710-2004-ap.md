@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1710/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 17 de Junho de 2004, por delegação:
 
-Dinora Andreia Naia Figueiredo - contratada, em regime de contrato de trabalho a termo certo, pelo período de três meses, com a categoria de auxiliar de apoio e vigilância, para o Centro de Saúde de Viseu n.º 2, com efeitos a partir de 12 de Julho de 2004.
+[nome] - contratada, em regime de contrato de trabalho a termo certo, pelo período de três meses, com a categoria de auxiliar de apoio e vigilância, para o Centro de Saúde de Viseu n.º 2, com efeitos a partir de 12 de Julho de 2004.
 
 5 de Agosto de 2004. - O Coordenador, José Manuel Henriques Mota de Faria.

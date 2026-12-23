@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Por [Despacho n.º 12522/2021](https://diariodarepublica.pt/dr/detalhe/despacho/12522-2021-176408197), de Sua Exa a Ministra da Administração Interna, publicado no Diário da República, 2.ª série, n.º 247, parte C, de 23 de dezembro de 2021, foi autorizada a promoção de 1197 polícias à categoria de Agente Principal, do mapa de pessoal com funções policiais da Polícia de Segurança Pública.
 
-Decorridos os prazos legais do procedimento concursal n.º 09/2022, por despacho de Sua Excelência o Diretor Nacional da PSP, Superintendente-chefe Manuel Augusto Magina da Silva, datado de 6 de maio de 2022, são promovidos na categoria de Agente Principal, os 1197 agentes a seguir indicados, nos termos das disposições conjugadas dos artigos 72.º 74.º, 77.º e 92.º, todos do [Decreto-Lei n.º 243/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2015-70737912), de 19 de outubro e artigos 20.º a 23.º da [Portaria n.º 330-A/2016](https://diariodarepublica.pt/dr/detalhe/portaria/330-a-2016-105583350), de 20 de dezembro, ficando posicionados na 1.ª posição remuneratória, nível 15, da Tabela Remuneratória Única/PSP, para a categoria de Agente Principal.
+Decorridos os prazos legais do procedimento concursal n.º 09/2022, por despacho de Sua Excelência o Diretor Nacional da PSP, Superintendente-chefe [nome], datado de 6 de maio de 2022, são promovidos na categoria de Agente Principal, os 1197 agentes a seguir indicados, nos termos das disposições conjugadas dos artigos 72.º 74.º, 77.º e 92.º, todos do [Decreto-Lei n.º 243/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2015-70737912), de 19 de outubro e artigos 20.º a 23.º da [Portaria n.º 330-A/2016](https://diariodarepublica.pt/dr/detalhe/portaria/330-a-2016-105583350), de 20 de dezembro, ficando posicionados na 1.ª posição remuneratória, nível 15, da Tabela Remuneratória Única/PSP, para a categoria de Agente Principal.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/05/099000000/0008300102.pdf)
 

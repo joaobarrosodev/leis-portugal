@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -952,7 +954,7 @@ b) Sem fins lucrativos - 19,57 (euro)
 
 ###### Artigo 48.º — Inspecção de ascensores, monta-cargas, escadas mecânicas e tapetes rolantes
 
-1 - Além dos fundamentos anteriormente referidos no presente Regulamento, as taxas do presente artigo são também estabelecidas nos termos da alínea d) do n.º 7 do artigo 64.º da LAL e do [Decreto-Lei n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de Dezembro.
+1 - Além dos fundamentos anteriormente referidos no presente Regulamento, as taxas do presente artigo são também estabelecidas nos termos da alínea d) do n.º 7 do artigo 64.º da [nome] n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de Dezembro.
 
 2 - Pela realização de inspecção periódica ou extraordinária de ascensor, montacargas, escada mecânica ou tapete rolante - 103,00 (euro).
 
@@ -1550,7 +1552,7 @@ Além dos fundamentos anteriormente referidos no presente Regulamento, as taxas 
 
 ###### Artigo 109.º — Fundamento Legal
 
-Além dos fundamentos anteriormente referidos no presente Regulamento, as taxas da presente Secção são também estabelecidas nos termos das alíneas b) do n.º 7 do artigo 64.º da LAL e do [Decreto-Lei n.º 280/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2007-637402), de 7 de Agosto.
+Além dos fundamentos anteriormente referidos no presente Regulamento, as taxas da presente Secção são também estabelecidas nos termos das alíneas b) do n.º 7 do artigo 64.º da [nome] n.º 280/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2007-637402), de 7 de Agosto.
 
 ###### Artigo 110.º — Ocupação utilização ou aproveitamento do subsolo
 
@@ -1616,7 +1618,7 @@ b) Meio-dia (de manhã até às 13h, ou de tarde das 14h às 19h) - 12,21 (euro)
 
 c) À noite (a partir das 20h), por hora - 12,21 (euro).
 
-2 - Pela cedência do espaço do Auditório do Paço da Cultura, são devidos os seguintes preços, consoante seja, por:
+2 - Pela cedência do espaço do Auditório do [nome], são devidos os seguintes preços, consoante seja, por:
 
 a) Um dia - 71,53 (euro);
 

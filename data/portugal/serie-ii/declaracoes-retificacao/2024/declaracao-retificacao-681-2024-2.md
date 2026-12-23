@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,37 +94,37 @@ Onde se lê "[...], os Guardas abaixo mencionados:":
 
 | Posto | Arma/Serviço | NM | Nome | Data reserva |
 | --- | --- | --- | --- | --- |
-| Cabo-Chefe | INF | 1920306 | Vítor Manuel Reis Pereira Rita | 20/12/2023 |
-| Cabo-Chefe | INF | 1930433 | Mário João Gomes Peça | 20/12/2023 |
-| Cabo-Chefe | INF | 1930274 | Paulo Manuel da Silva Ferreira | 30/12/2023 |
-| Cabo-Chefe | INF | 1910075 | João Manuel Leal Marques | 01/12/2023 |
-| Cabo-Chefe | INF | 1920751 | Jorge Manuel Romana Abreu | 26/12/2023 |
-| Cabo-Chefe | CAV | 1930416 | Armindo Leitão Nicolau | 22/12/2023 |
-| Cabo | MAT | 1910691 | João Carlos Brás Lopes | 31/12/2023 |
-| Cabo | INF | 1920790 | Manuel Lebres Magalhães | 20/12/2023 |
-| Cabo | INF | 1910606 | Jorge Manuel Mateus Esteves | 19/12/2023 |
-| Cabo | INF | 1920117 | Miguel João Rosado Alves | 31/12/2023 |
-| Cabo | INF | 1920168 | Júlio Mendes de Carvalho | 25/12/2023 |
-| Cabo | INF | 1920112 | Valdemar Silva Ferreira Tomé | 29/12/2023 |
-| Cabo | INF | 1920235 | José Manuel da Silva Oliveira | 22/12/2023 |
+| Cabo-Chefe | INF | [número] | [nome] | 20/12/2023 |
+| Cabo-Chefe | INF | [número] | [nome] | 20/12/2023 |
+| Cabo-Chefe | INF | [número] | [nome] | 30/12/2023 |
+| Cabo-Chefe | INF | [número] | [nome] | 01/12/2023 |
+| Cabo-Chefe | INF | [número] | [nome] | 26/12/2023 |
+| Cabo-Chefe | CAV | [número] | [nome] | 22/12/2023 |
+| Cabo | MAT | [número] | [nome] | 31/12/2023 |
+| Cabo | INF | [número] | [nome] | 20/12/2023 |
+| Cabo | INF | [número] | [nome] | 19/12/2023 |
+| Cabo | INF | [número] | [nome] | 31/12/2023 |
+| Cabo | INF | [número] | [nome] | 25/12/2023 |
+| Cabo | INF | [número] | [nome] | 29/12/2023 |
+| Cabo | INF | [número] | [nome] | 22/12/2023 |
 
 deve ler-se:
 
 | Posto | Arma/Serviço | NM | Nome | Data reserva |
 | --- | --- | --- | --- | --- |
-| Cabo-Mor | INF | 1920306 | Vítor Manuel Reis Pereira Rita | 20/12/2023 |
-| Cabo-Mor | INF | 1930433 | Mário João Gomes Peça | 20/12/2023 |
-| Cabo-Mor | INF | 1930274 | Paulo Manuel da Silva Ferreira | 30/12/2023 |
-| Cabo-Mor | INF | 1910075 | João Manuel Leal Marques | 01/12/2023 |
-| Cabo-Mor | INF | 1920751 | Jorge Manuel Romana Abreu | 26/12/2023 |
-| Cabo-Mor | CAV | 1930416 | Armindo Leitão Nicolau | 22/12/2023 |
-| Cabo-Chefe | MAT | 1910691 | João Carlos Brás Lopes | 31/12/2023 |
-| Cabo-Chefe | INF | 1920790 | Manuel Lebres Magalhães | 20/12/2023 |
-| Cabo-Chefe | INF | 1910606 | Jorge Manuel Mateus Esteves | 19/12/2023 |
-| Cabo-Chefe | INF | 1920117 | Miguel João Rosado Alves | 31/12/2023 |
-| Cabo-Chefe | INF | 1920168 | Júlio Mendes de Carvalho | 25/12/2023 |
-| Cabo-Chefe | INF | 1920112 | Valdemar Silva Ferreira Tomé | 29/12/2023 |
-| Cabo-Chefe | INF | 1920235 | José Manuel da Silva Oliveira | 22/12/2023 |
+| Cabo-Mor | INF | [número] | [nome] | 20/12/2023 |
+| Cabo-Mor | INF | [número] | [nome] | 20/12/2023 |
+| Cabo-Mor | INF | [número] | [nome] | 30/12/2023 |
+| Cabo-Mor | INF | [número] | [nome] | 01/12/2023 |
+| Cabo-Mor | INF | [número] | [nome] | 26/12/2023 |
+| Cabo-Mor | CAV | [número] | [nome] | 22/12/2023 |
+| Cabo-Chefe | MAT | [número] | [nome] | 31/12/2023 |
+| Cabo-Chefe | INF | [número] | [nome] | 20/12/2023 |
+| Cabo-Chefe | INF | [número] | [nome] | 19/12/2023 |
+| Cabo-Chefe | INF | [número] | [nome] | 31/12/2023 |
+| Cabo-Chefe | INF | [número] | [nome] | 25/12/2023 |
+| Cabo-Chefe | INF | [número] | [nome] | 29/12/2023 |
+| Cabo-Chefe | INF | [número] | [nome] | 22/12/2023 |
 
 7 de agosto de 2024. - O Diretor de Departamento de Recursos Humanos, Rui Jorge Ferreira Lima Letras, Brigadeiro-General.
 

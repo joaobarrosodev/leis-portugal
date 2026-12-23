@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,10 +138,10 @@ Presidente - Doutor José Manuel Torres Farinha, presidente do Instituto Polité
 
 Vogais:
 
-Doutor Joaquim dos Santos Rebelo, professor-coordenador do Instituto Superior de Engenharia de Coimbra.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Coimbra.
 
-Engenheiro Luís Fernando Loureiro Tavares, professor-coordenador do Instituto Superior de Engenharia do Porto.
+Engenheiro [nome], professor-coordenador do Instituto Superior de Engenharia do Porto.
 
-Doutor Vítor Carlos Trindade Abrantes Almeida, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
 14 de Fevereiro de 2002. - O Presidente, José Manuel Torres Farinha.

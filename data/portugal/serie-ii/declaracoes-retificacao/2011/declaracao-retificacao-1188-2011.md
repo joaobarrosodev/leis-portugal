@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1188/2011
 
-Por ter saído com inexactidão o aviso n.º 12221/2011, publicado no Diário da República, 2.ª série, n.º 109, de 6 de Junho de 2011, rectifica-se que onde se lê «[...] Ângela Maria Fernandes Duarte.» deve ler-se «[...] Ângela Maria Fernandes Duarte Lopes.».
+Por ter saído com inexactidão o aviso n.º 12221/2011, publicado no Diário da República, 2.ª série, n.º 109, de 6 de Junho de 2011, rectifica-se que onde se lê «[...] [nome].» deve ler-se «[...] [nome].».
 
 19 de Julho de 2011. - O Secretário-Geral, A. Mira dos Santos.
 

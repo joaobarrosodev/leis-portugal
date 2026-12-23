@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 Portugal, como membro da União Europeia (UE), tem satisfeito os compromissos internacionais assumidos, pela UE, no âmbito militar nomeadamente através de missões de carácter humanitário e de manutenção de paz.
 
-Mantendo-se o quadro de instabilidade e de violência e considerando a necessidade de viabilizar a consolidação do processo de reconstrução e de restabelecimento de um ambiente de segurança, o Conselho da União Europeia através da Acção Comum 2007/677/PESC, de 15 de Outubro, aprovou o estabelecimento de uma Missão PESD no Chade e na Republica Centro Africana, a EUFOR TCHAD/RCA.
+Mantendo-se o quadro de instabilidade e de violência e considerando a necessidade de viabilizar a consolidação do processo de reconstrução e de restabelecimento de um ambiente de segurança, o Conselho da União Europeia através da Acção Comum 2007/677/PESC, de 15 de Outubro, aprovou o estabelecimento de uma Missão PESD no Chade e na Republica Centro Africana, a [nome]/RCA.
 
 Portugal participa com um contingente constituído por dois militares, colocados no Operational Head Quarter (OHQ).
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Despacho n.º 12/2023
 
-Nos termos da alínea c) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por meu despacho de 12 de dezembro de 2022, procedi à renovação da comissão de serviço de Ana Cristina de Castro Ramos Fraga, por um período de três anos, no cargo de Coordenadora da Área de Bibliotecas da Faculdade de Ciências da Universidade de Lisboa, cargo equiparado a Dirigente Intermédio de 2.º Grau, nos termos do previsto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, com opção pelo vencimento da carreira de origem, nos termos do n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com efeitos a partir de 01 de novembro de 2022.
+Nos termos da alínea c) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por meu despacho de 12 de dezembro de 2022, procedi à renovação da comissão de serviço de [nome], por um período de três anos, no cargo de Coordenadora da Área de Bibliotecas da Faculdade de Ciências da Universidade de Lisboa, cargo equiparado a Dirigente Intermédio de 2.º Grau, nos termos do previsto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, com opção pelo vencimento da carreira de origem, nos termos do n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com efeitos a partir de 01 de novembro de 2022.
 
 12 de dezembro de 2022. - O Diretor da Faculdade de Ciências da Universidade de Lisboa, Luís Manuel Pinto da Rocha Afonso Carriço.
 

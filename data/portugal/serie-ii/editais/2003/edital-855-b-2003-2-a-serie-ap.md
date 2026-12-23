@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Edital n.º 855-B/2003 (2.ª série) - AP. - José Manuel Almeida de Medeiros, vereador da Câmara Municipal de Ponta Delgada, com competências delegadas pela presidente da Câmara, torna público que, tendo-se constatado um erro na descrição dos artigos matriciais relativamente à parcela com o n.º 51 no mapa de expropriações do projecto da 2.ª fase da construção da radial do Pico do Funcho, a que se refere o edital publicado no Diário da República, 2.ª série, n.º 31, de 5 de Agosto de 2003, procedeu-se à sua correcção:
 
-A parcela referenciada com o n.º 51 abrange dois artigos matriciais, o artigo 51 e o artigo 52 e não apenas o artigo 51, ambos da secção D. Assim sendo, tem-se, segundo as cadernetas prediais cedidas por Antero Mateus de Oliveira:
+A parcela referenciada com o n.º 51 abrange dois artigos matriciais, o artigo 51 e o artigo 52 e não apenas o artigo 51, ambos da secção D. Assim sendo, tem-se, segundo as cadernetas prediais cedidas por [nome]:
 
 A área do prédio identificada com o artigo matricial 51 é de 2000 m2, sendo a área a integrar no domínio público por esta edilidade de 327,715 m2;
 

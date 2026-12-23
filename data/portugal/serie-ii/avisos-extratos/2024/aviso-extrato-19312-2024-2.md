@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,25 +95,25 @@ validation:
 
 No cumprimento do disposto do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que as trabalhadoras abaixo identificadas concluíram, com sucesso, o período experimental de função na categoria de assistente técnico da carreira de assistente técnico, após procedimento concursal com vista à constituição de reservas de recrutamento, aberto pelo [Aviso (extrato) n.º 11136/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11136-2023-214118818), publicado na 2.ª série do Diário da República, 7 de junho de 2023 - referência DRH/AT/02/2023:
 
-Aldina Maria Lopes Ferreira Amaral;
+[nome];
 
-Alexandra Margarida Cunha Taco;
+[nome];
 
-Ana Isabel Heitor Parente;
+[nome];
 
-Ana Vitória Fonseca Figueiredo;
+[nome];
 
-Carla Margarida Ferreira Lopes Conceição;
+[nome];
 
-Elisabete Manuela Gaspar Inácio;
+[nome];
 
-Lina Maria Silva Rechena;
+[nome];
 
-Paula Cristina Abreu Vitória Loureiro;
+[nome];
 
-Vanda Leonor Fernandes Gonçalves;
+[nome];
 
-Vera Lúcia Trindade Souto.
+[nome].
 
 16 de agosto de 2024. - A Vice-Presidente do Conselho Diretivo, Catarina Marcelino.
 

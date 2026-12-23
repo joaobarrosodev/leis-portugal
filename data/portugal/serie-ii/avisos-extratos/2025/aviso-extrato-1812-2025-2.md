@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ validation:
 
 # Aviso (extrato) n.º 1812/2025/2
 
-Nos termos e para os efeitos previstos no n.º 2 do artigo 33.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, conjugada com a alínea a) ii) do n.º 1 e com o n.º 4, ambos do artigo 11.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que, por despacho do Reitor da Universidade de Trás-os-Montes e Alto Douro, de 07 de janeiro de 2025, se encontra aberto o procedimento concursal comum para o desempenho de funções no âmbito do projeto de investigação “WASTELESS - Waste Quantification Solutions To Limit Environmental Stress”, financiado pela Comissão Europeia através do programa Horizonte Europa (Grant Agreement n.º 101084222), para a ocupação, em regime de contrato de trabalho em funções públicas a termo resolutivo certo, pelo período de 12 meses, para 1 (um) posto de trabalho na carreira/categoria de técnico superior, o qual se encontra previsto e não ocupado, no Mapa de Pessoal desta Universidade.
+Nos termos e para os efeitos previstos no n.º 2 do artigo 33.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, conjugada com a alínea a) ii) do n.º 1 e com o n.º 4, ambos do artigo 11.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que, por despacho do Reitor da Universidade de Trás-os-Montes e Alto Douro, de 07 de janeiro de 2025, se encontra aberto o procedimento concursal comum para o desempenho de funções no âmbito do projeto de investigação “WASTELESS - [nome]”, financiado pela Comissão Europeia através do programa Horizonte Europa (Grant Agreement n.º 101084222), para a ocupação, em regime de contrato de trabalho em funções públicas a termo resolutivo certo, pelo período de 12 meses, para 1 (um) posto de trabalho na carreira/categoria de técnico superior, o qual se encontra previsto e não ocupado, no Mapa de Pessoal desta Universidade.
 
 1 - Entidade que realiza o procedimento: Universidade de Trás-os-Montes e Alto Douro.
 
-2 - Caracterização do posto de trabalho: No seguimento do projeto de investigação “WASTELESS - Waste Quantification Solutions To Limit Environmental Stress”, financiado pela Comissão Europeia através do programa Horizonte Europa (Grant Agreement n.º 101084222), o técnico desempenhará as seguintes tarefas:
+2 - Caracterização do posto de trabalho: No seguimento do projeto de investigação “WASTELESS - [nome]”, financiado pela Comissão Europeia através do programa Horizonte Europa (Grant Agreement n.º 101084222), o técnico desempenhará as seguintes tarefas:
 
 Sintetizar os materiais necessários à execução do projeto;
 

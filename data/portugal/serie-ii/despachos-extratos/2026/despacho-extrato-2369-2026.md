@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,23 +87,23 @@ validation:
 
 Por despacho do Presidente do Instituto Politécnico de Lisboa de 05.02.2026, foram autorizados os contratos de trabalho em funções públicas a termo resolutivo certo com categoria de Assistente Convidado, no período de 09.02.2026 a 24.07.2026, para a Escola Superior de Educação de Lisboa, auferindo o vencimento correspondente ao índice 100 da tabela do pessoal docente do ensino superior politécnico aos docentes:
 
-Rita Maria Balsa Carvalho Pinho, em regime de tempo parcial 50 %;
+[nome], em regime de tempo parcial 50 %;
 
-João Carlos Nunes Terroso, em regime de tempo parcial 35 %;
+[nome], em regime de tempo parcial 35 %;
 
-Carina Paiva Ferreira, em regime de tempo parcial 30 %;
+[nome], em regime de tempo parcial 30 %;
 
-Marta Joana Duarte Botelho de Almeida, em regime de tempo parcial 20 %;
+[nome], em regime de tempo parcial 20 %;
 
-Débora Raquel Moreira Pinto, em regime de tempo parcial 20 %;
+[nome], em regime de tempo parcial 20 %;
 
-Carmo Isabel Venâncio Matos Aleixo, em regime de tempo parcial 15 %;
+[nome], em regime de tempo parcial 15 %;
 
-Aida dos Santos Cardoso, em regime de tempo parcial 15 %;
+[nome], em regime de tempo parcial 15 %;
 
-Marta Ramíres Cores, em regime de tempo parcial 15 %;
+[nome], em regime de tempo parcial 15 %;
 
-Daniel Krzysztof Osika, em regime de tempo parcial 10 %.
+[nome], em regime de tempo parcial 10 %.
 
 12-02-2026. - A Administradora do IPL, Dr.ª Sílvia Sousa Alves.
 

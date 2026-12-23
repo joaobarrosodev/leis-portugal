@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1439/2009
 
-Por ter saído com inexactidão o aviso n.º 4960/2009, publicado no Diário da República, 2.ª série, n.º 46, de 6 de Março de 2009, rectifica-se que, a p. 8 635, onde se lê «Ana Maria Silva Morbey Vidal Conceição, técnica especialista principal,» deve ler-se «Ana Maria Silva Morbey Vidal Conceição, engenheira técnica civil especialista principal,».
+Por ter saído com inexactidão o aviso n.º 4960/2009, publicado no Diário da República, 2.ª série, n.º 46, de 6 de Março de 2009, rectifica-se que, a p. 8 635, onde se lê «[nome], técnica especialista principal,» deve ler-se «[nome], engenheira técnica civil especialista principal,».
 
 29 de Maio de 2009. - O Vogal do Conselho Directivo, Norberto Rosa.
 

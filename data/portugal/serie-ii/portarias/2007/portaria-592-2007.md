@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3087424:por
 title: Portaria n.º 592/2007
 short_title: null
-summary: Promoção a coronel do tenente-coronel (NIM 05690881) Manuel António Francisco Lopes Calado
+summary: Promoção a coronel do tenente-coronel (NIM [número]) [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,12 +91,12 @@ validation:
 
 Por portaria de 4 de Junho de 2007 do Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 217.º, n.º 1, alínea e), e 242.º do referido Estatuto, o seguinte militar:
 
-TCOR INF (05690881) Manuel António Francisco Lopes Calado.
+TCOR INF ([número]) [nome].
 
 Este oficial conta a antiguidade do novo posto desde 2 de Março de 2007, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 É promovido para o quadro.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR INF (12282483) José António Coelho Rebelo.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR INF ([número]) [nome].
 
 19 de Junho de 2007. - O Chefe da Repartição, José Manuel P. Esperança da Silva, COR INF.

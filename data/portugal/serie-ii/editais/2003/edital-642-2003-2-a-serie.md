@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -196,11 +198,11 @@ c) Comprovativo a que se refere o artigo 2.º do [Decreto-Lei n.º 319/99](https
 
 14 - O júri tem a seguinte composição:
 
-Presidente - Maria Augusta Pereira da Mata, professora-adjunta.
+Presidente - [nome], professora-adjunta.
 
-Vogais efectivos - Maria Filomena Grelo Sousa e Maria José Almendra Rodrigues Gomes, professoras-adjuntas.
+Vogais efectivos - [nome], professoras-adjuntas.
 
-Vogais suplentes - Lucília de Lurdes Gonçalves e José Joaquim Miranda Nunes, professores-adjuntos.
+Vogais suplentes - [nome], professores-adjuntos.
 
 Todos os elementos do júri pertencem ao quadro de pessoal docente desta Escola.
 

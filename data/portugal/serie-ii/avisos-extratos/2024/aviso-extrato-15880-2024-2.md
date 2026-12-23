@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:874082280:por
 title: Aviso (extrato) n.º 15880/2024/2
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com a trabalhadora Marília Teresa
-  Figueira Andrade.
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com a trabalhadora [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, na sequência de procedimento concursal a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 99, de 23 de maio de 2022, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com efeitos a 10 de janeiro de 2024, com a seguinte trabalhadora:
 
-Marília Teresa Figueira Andrade, com a remuneração base de 821,83€, correspondente à 1.ª posição, 5.º nível da tabela remuneratória única atualizada nos termos do [Decreto-Lei n.º 108/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2023-224615906), de 22 de novembro, da carreira/categoria de assistente operacional.
+[nome], com a remuneração base de 821,83€, correspondente à 1.ª posição, 5.º nível da tabela remuneratória única atualizada nos termos do [Decreto-Lei n.º 108/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2023-224615906), de 22 de novembro, da carreira/categoria de assistente operacional.
 
 9 de julho de 2024. - O Reitor, Prof. Doutor José Sílvio Moreira Fernandes.
 

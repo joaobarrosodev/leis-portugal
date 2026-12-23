@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Deliberação n.º 626/2006. - Por deliberação do conselho de administração 
 
 Nomeados directores de serviço, cessando a gestão corrente em que se encontravam, ao abrigo do disposto no n.º 2 do artigo 41.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, e nos artigos 29.º e seguintes do regulamento interno deste Hospital, com efeitos à data da deliberação, os médicos abaixo designados:
 
-Dr. Carlos Manuel Carvalho Santos, cirurgia geral.
+Dr. [nome], cirurgia geral.
 
-Dr. Joaquim Ferreira Carvalho Ribeiro, ortopedia.
+Dr. [nome], ortopedia.
 
-Dr. Pedro José Ferreira Guimarães de Freitas, pediatria/neonatologia.
+Dr. [nome], pediatria/neonatologia.
 
 18 de Abril de 2006. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

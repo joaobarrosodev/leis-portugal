@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -797,7 +799,7 @@ c) A reposição dos Fundos de Maneio será efetuada na Tesouraria Municipal at�
 
 3 - Os documentos referidos nos números anteriores são remetidos à Secção de Património e Aprovisionamento que providenciará o respetivo registo nas fichas de existências.
 
-###### Artigo 58.º — Saída de Bens
+###### Artigo 58.º — [nome]
 
 1 - A saída de bens dos armazéns, só é permitida mediante a apresentação da correspondente requisição interna, devidamente visada pelo responsável da Unidade Orgânica requisitante ou quem ele tenha delegado.
 

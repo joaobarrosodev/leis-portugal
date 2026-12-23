@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Delegação de competências
 
-Nos termos do disposto no n.º 1 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, a Direção Executiva da Entidade Reguladora para a Comunicação Social delega na licenciada Maria João Magalhães Caldeira, Diretora do Departamento de Gestão, a competência para autorizar as despesas e respetivo pagamento com a aquisição de bens e serviços correntes e de capital até ao montante de (euro) 500,00 (quinhentos euros), excluindo IVA.
+Nos termos do disposto no n.º 1 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, a Direção Executiva da Entidade Reguladora para a Comunicação Social delega na licenciada [nome], Diretora do Departamento de Gestão, a competência para autorizar as despesas e respetivo pagamento com a aquisição de bens e serviços correntes e de capital até ao montante de (euro) 500,00 (quinhentos euros), excluindo IVA.
 
 A presente delegação de competências produz efeitos a partir da data da sua publicação no Diário da República, sendo ratificados, nos termos do artigo 164.º do Código do Procedimento Administrativo, os atos praticados no âmbito das matérias por ela abrangidas, desde o dia 7 de novembro de 2023.
 

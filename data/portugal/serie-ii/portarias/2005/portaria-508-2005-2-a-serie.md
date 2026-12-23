@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,30 +86,30 @@ validation:
 
 Portaria n.º 508/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º, conjugado com a alínea a) do artigo 304.º, do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante a oficial os seguintes cadetes da classe de técnicos superiores navais em regime de contrato que concluíram com aproveitamento o curso de formação básica de oficiais, a contar de 18 de Março de 2005, data a partir da qual contam a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR:
 
-9100405, CAD TSN RC Susana Cristina Pereira da Rocha.
+[número], CAD TSN RC [nome].
 
-9100105, CAD TSN RC Ana Maria Oliveira Vilas Boas Tavares.
+[número], CAD TSN RC [nome].
 
-9101005, CAD TSN RC Jorge Manuel Calçada Pereira Marques.
+[número], CAD TSN RC [nome].
 
-9101105, CAD TSN RC Luís Filipe Ferreira Batista.
+[número], CAD TSN RC [nome].
 
-9100505, CAD TSN RC Ana Sofia Pereira Serra.
+[número], CAD TSN RC [nome].
 
-9100705, CAD TSN RC Marlene Rodrigues Domingues.
+[número], CAD TSN RC [nome].
 
-9101205, CAD TSN RC Arcílio Leocádio Marques Silva.
+[número], [nome].
 
-9100305, CAD TSN RC Catarina Renata Sepúlveda Tirado Fradique.
+[número], CAD TSN RC [nome].
 
-9100605, CAD TSN RC Cátia Sofia Ferreira da Silva.
+[número], CAD TSN RC [nome].
 
-9100905, CAD TSN RC Edgar Filipe Vaz Mendonça.
+[número], CAD TSN RC [nome].
 
-9100805, CAD TSN RC Cátia Sofia Campeão Rosado.
+[número], CAD TSN RC [nome].
 
-9100205, CAD TSN RC Sofia Maria Mendes Dias.
+[número], CAD TSN RC [nome].
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9103604, aspirante da classe de técnicos superiores navais em regime de contrato Ana Filipa Viegas dos Santos.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], aspirante da classe de técnicos superiores navais em regime de contrato [nome].
 
 8 de Abril de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,13 +140,13 @@ Deliberação n.º 1755/2003. - Delegação de competências. - Ao abrigo do dis
 
 Ao presidente do conselho de administração a gestão corrente e a coordenação das áreas médicas, órgãos de apoio técnico e outras comissões, incluindo o Gabinete de Catástrofes, o sector de auditoria e o serviço social, e, na ausência ou impedimentos dos vogais executivos, a responsabilidade por todas as áreas e serviços do Hospital;
 
-Ao administrador António José Albino Freire a responsabilidade pela gestão corrente e coordenação das áreas do Serviço de Informação e Gestão de Utentes, Serviço Financeiro, Serviço Farmacêutico e Serviço de Sistemas de Informação;
+Ao administrador [nome] a responsabilidade pela gestão corrente e coordenação das áreas do Serviço de Informação e Gestão de Utentes, Serviço Financeiro, Serviço Farmacêutico e Serviço de Sistemas de Informação;
 
-Ao administrador António Pedro da Silva Torres a responsabilidade pela gestão corrente e coordenação das áreas do Serviço de Aprovisionamento, Serviço de Instalações e Equipamentos, Serviço Hoteleiro, Serviço de Recursos Humanos e Centro de Formação.
+Ao administrador [nome] a responsabilidade pela gestão corrente e coordenação das áreas do Serviço de Aprovisionamento, Serviço de Instalações e Equipamentos, Serviço Hoteleiro, Serviço de Recursos Humanos e Centro de Formação.
 
 3 - Delegar no presidente do conselho de administração a competência para a prática dos actos necessários ao exercício dos poderes pertencentes ao conselho de administração, em situações que não excedam o valor ou a responsabilidade de Euro 125 000.
 
-4 - Delegar no administrador António Pedro Silva Torres a competência, em matéria de recursos humanos, para a prática dos seguintes actos:
+4 - Delegar no administrador [nome] a competência, em matéria de recursos humanos, para a prática dos seguintes actos:
 
 4.1 - Todos os actos subsequentes à abertura de concursos, salvo decidir dos recursos hierárquicos interpostos e homologar as listas de classificação final;
 
@@ -198,7 +200,7 @@ Ao administrador António Pedro da Silva Torres a responsabilidade pela gestão 
 
 4.26 - Assinar a correspondência ou expediente necessário à execução das decisões proferidas nos processos relativos a assuntos de pessoal, bem como autorizar publicações na imprensa diária e no Diário da República.
 
-5 - Subdelegar no administrador António Pedro Silva Torres a competência em matéria de pessoal para a prática dos seguintes actos:
+5 - Subdelegar no administrador [nome] a competência em matéria de pessoal para a prática dos seguintes actos:
 
 5.1 - Conferir posse ao pessoal dirigente e de chefia, ao abrigo do artigo 10.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro;
 
@@ -224,7 +226,7 @@ Ao administrador António Pedro da Silva Torres a responsabilidade pela gestão 
 
 7.5 - Conceder adiantamentos a empreiteiros e a fornecedores de bens e serviços desde que cumpridos os condicionamentos previstos nos n.os 1, 2 e 3 do artigo 72.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e no artigo 214.º do [Decreto-Lei n.º 55/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1999-165241), de 2 de Março.
 
-8 - Delegar e subdelegar no administrador executivo António José Albino Freire as competências para à prática dos seguintes actos:
+8 - Delegar e subdelegar no administrador executivo [nome] as competências para à prática dos seguintes actos:
 
 8.1 - Autorizar a constituição de fundos permanentes das dotações do orçamento, com excepção das rubricas referentes a pessoal, até ao limite de um duodécimo;
 
@@ -246,4 +248,4 @@ Ao administrador António Pedro da Silva Torres a responsabilidade pela gestão 
 
 10 - A delegação de competências determinada não exclui a competência do conselho para tomar resoluções sobre os mesmos assuntos.
 
-6 de Novembro de 2003. - O Conselho de Administração: Luís Alves Monteiro, presidente - A. J. Albino Freire, administrador - António P. Silva Torres, administrador - J. A. Correia da Cunha, director clínico - M. P. Silvestre Coelho, enfermeira-directora.
+6 de Novembro de 2003. - O Conselho de Administração: Luís Alves Monteiro, presidente - A. J. Albino Freire, administrador - António P. Silva Torres, administrador - [nome], director clínico - [nome], enfermeira-directora.

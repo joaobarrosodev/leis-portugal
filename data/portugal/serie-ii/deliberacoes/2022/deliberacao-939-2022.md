@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:200201723:por
 title: Deliberação n.º 939/2022
 short_title: null
-summary: Nomeação do Dr. Henrique Carvalho dos Santos para o cargo de presidente do conselho clínico e de saúde do Agrupamento
-  de Centros de Saúde do Algarve III - Sotavento, com efeitos a 27 de março de 2022
+summary: Nomeação do Dr. [nome] para o cargo de presidente do conselho clínico e de saúde do Agrupamento de Centros de Saúde
+  do Algarve III - Sotavento, com efeitos a 27 de março de 2022
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ validation:
 
 # Deliberação n.º 939/2022
 
-Nos termos do previsto no artigo 25.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, alterado e republicado pelo [Decreto-Lei n.º 137/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2013-500071) de 7 de outubro, com as alterações introduzidas pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133) de 14 de outubro, o Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., em reunião datada de 19 de maio de 2022 e sob proposta da Diretora Executiva do Agrupamento de Centros de Saúde do Algarve III - Sotavento, nomeou, pelo período de três anos, o Dr. Henrique Carvalho dos Santos, Assistente Graduado da especialidade de Medicina Geral e Familiar, para o cargo de Presidente do Conselho Clínico e de Saúde do Agrupamento de Centros de Saúde do Algarve III - Sotavento, com efeitos a 27 de março de 2022, ratificando todos os atos praticados até à data, atendendo a que detém o perfil e as qualificações adequadas ao exercício das funções inerentes ao cargo e atendendo a que tem experiência profissional na área de cuidados de saúde primários, tendo exercido vários cargos, nomeadamente o cargo de Presidente do Conselho Clínico e de Saúde do ACES Sotavento, desde 27 de março de 2019, cuja nota biográfica evidencia o perfil:
+Nos termos do previsto no artigo 25.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, alterado e republicado pelo [Decreto-Lei n.º 137/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2013-500071) de 7 de outubro, com as alterações introduzidas pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133) de 14 de outubro, o Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., em reunião datada de 19 de maio de 2022 e sob proposta da Diretora Executiva do Agrupamento de Centros de Saúde do Algarve III - Sotavento, nomeou, pelo período de três anos, o Dr. [nome], Assistente Graduado da especialidade de Medicina Geral e Familiar, para o cargo de Presidente do Conselho Clínico e de Saúde do Agrupamento de Centros de Saúde do Algarve III - Sotavento, com efeitos a 27 de março de 2022, ratificando todos os atos praticados até à data, atendendo a que detém o perfil e as qualificações adequadas ao exercício das funções inerentes ao cargo e atendendo a que tem experiência profissional na área de cuidados de saúde primários, tendo exercido vários cargos, nomeadamente o cargo de Presidente do Conselho Clínico e de Saúde do ACES Sotavento, desde 27 de março de 2019, cuja nota biográfica evidencia o perfil:
 
-Henrique Carvalho dos Santos nascido a 19 de novembro do ano de 1955. Conclui a licenciatura em Medicina pela Faculdade de Medicina de Lisboa com a classificação de 15 (quinze) valores em 1981. Inscrito na Ordem dos Médicos com a cédula profissional n.º 24400. Em 1994 conclui o Internato Médico de Medicina Geral Familiar obtendo o grau de Generalista. Em 1995 obtém o grau de Consultor da Carreira Médica de Clínica Geral.
+[nome] nascido a 19 de novembro do ano de 1955. Conclui a licenciatura em Medicina pela Faculdade de Medicina de Lisboa com a classificação de 15 (quinze) valores em 1981. Inscrito na Ordem dos Médicos com a cédula profissional n.º [número]. Em 1994 conclui o Internato Médico de Medicina Geral Familiar obtendo o grau de Generalista. Em 1995 obtém o grau de Consultor da Carreira Médica de Clínica Geral.
 
 Desde 1985 exerce funções como Médico Especialista em Medicina Geral e Familiar na região do Algarve no Centro de Saúde de Tavira - extensão da Luz de Tavira.
 
-Em 1997 inicia funções como Médico na área de Reabilitação e Formação Profissional e apoio médico aos utentes com Multideficiência, na Unidade de Internamento do Centro de Reabilitação e Formação Profissional da Fundação Irene Rolo sediada em Tavira;
+Em 1997 inicia funções como Médico na área de Reabilitação e Formação Profissional e apoio médico aos utentes com Multideficiência, na Unidade de Internamento do Centro de Reabilitação e Formação Profissional da Fundação [nome] sediada em Tavira;
 
 Desde 2004 exerce funções médicas nos Lares de S. José e da Misericórdia de Tavira;
 
@@ -120,7 +122,7 @@ Em 27 de março de 2019 tomou posse como Presidente do Conselho Clínico e de Sa
 
 Formação profissional relevante:
 
-1999 - Espanha: Huelva - Curso de Soporte Vital Avanzado a Las Emergencias y Catástrofes;
+1999 - Espanha: Huelva - Curso de [nome] a Las Emergencias y Catástrofes;
 
 2003 - Programa Nacional de Controlo de Asma;
 

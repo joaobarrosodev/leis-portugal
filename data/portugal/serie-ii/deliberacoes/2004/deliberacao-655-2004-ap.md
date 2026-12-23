@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 655/2004 - AP. - Por deliberação do conselho de administração de 17 de Fevereiro de 2004:
 
-Maria Elisa da Silva Lopes, técnica principal de análises clínicas e de saúde pública - autorizada a acumulação de funções neste Hospital, em regime de dezanove horas semanais, com início em 1 de Março de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica principal de análises clínicas e de saúde pública - autorizada a acumulação de funções neste Hospital, em regime de dezanove horas semanais, com início em 1 de Março de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Fevereiro de 2004. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,25 +111,25 @@ validation:
 
 Edital n.º 172/2004 (2.ª série) - AP. - Telmo Henrique Correia Daniel Faria, presidente da Câmara Municipal de Óbidos:
 
-Faz publico que no uso das competências que lhe são atribuídas pela [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e depois de cumpridas as formalidades legais do artigo 118.º do Código do Procedimento Administrativo, foi aprovada por unanimidade, em reunião extraordinária do executivo camarário realizada a 26 de Setembro de 2003, e aprovada por maioria, em sessão da Assembleia Municipal realizada em 29 de Setembro de 2003, a proposta de Regulamento de Composição José Joaquim dos Santos.
+Faz publico que no uso das competências que lhe são atribuídas pela [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e depois de cumpridas as formalidades legais do artigo 118.º do Código do Procedimento Administrativo, foi aprovada por unanimidade, em reunião extraordinária do executivo camarário realizada a 26 de Setembro de 2003, e aprovada por maioria, em sessão da Assembleia Municipal realizada em 29 de Setembro de 2003, a proposta de Regulamento de Composição [nome].
 
 Para geral conhecimento se publica este e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
 29 de Janeiro de 2004. - O Presidente da Câmara, Telmo Henrique Correia Daniel Faria.
 
-Regulamento do Prémio de Composição José Joaquim dos Santos para Jovens Músicos
+Regulamento do Prémio de Composição [nome] para Jovens Músicos
 
 I - Organização
 
-1 - A Câmara Municipal de Óbidos institui o prémio José Joaquim dos Santos, de composição, destinado a distinguir e promover obras de composição elaboradas por jovens compositores portugueses, recém-licenciados residentes em Portugal ou no estrangeiro, ou estrangeiros residentes em Portugal.
+1 - A Câmara Municipal de Óbidos institui o prémio [nome], de composição, destinado a distinguir e promover obras de composição elaboradas por jovens compositores portugueses, recém-licenciados residentes em Portugal ou no estrangeiro, ou estrangeiros residentes em Portugal.
 
-2 - O prémio José Joaquim dos Santos, de composição, de periodicidade anual, contemplará a composição de obras musicais com formações instrumentais centradas no cravo, podendo, no entanto, ser associado a outros instrumentos ou voz.
+2 - O prémio [nome], de composição, de periodicidade anual, contemplará a composição de obras musicais com formações instrumentais centradas no cravo, podendo, no entanto, ser associado a outros instrumentos ou voz.
 
 II - Condições de admissão dos concorrentes
 
 3 - Podem candidatar-se todos os músicos referidos no n.º 1, nascidos entre 1968 e 1983.
 
-4 - Para efeitos de inscrição no prémio José Joaquim dos Santos, os jovens compositores devem enviar ao secretariado do concurso os seguintes documentos:
+4 - Para efeitos de inscrição no prémio [nome], os jovens compositores devem enviar ao secretariado do concurso os seguintes documentos:
 
 Boletim de inscrição devidamente preenchido;
 
@@ -147,7 +149,7 @@ III - Das obras em especial
 
 6.1 - As obras a apresentar deverão ter uma duração entre dez minutos (mínimo) e quinze minutos (máximo).
 
-7 - As composições deverão ser entregues em papel e suporte digital, juntamente com três cópias (em papel) e deverão ser entregues ou enviadas pelo correio, ao secretariado do prémio José Joaquim dos Santos de composição, para a Câmara Municipal de Óbidos, Largo de São Pedro, 2510-086 Óbidos, sob pseudónimo, até dia 30 de Setembro de 2003.
+7 - As composições deverão ser entregues em papel e suporte digital, juntamente com três cópias (em papel) e deverão ser entregues ou enviadas pelo correio, ao secretariado do prémio [nome] de composição, para a Câmara Municipal de Óbidos, Largo de São Pedro, 2510-086 Óbidos, sob pseudónimo, até dia 30 de Setembro de 2003.
 
 8 - Juntamente com o original e cópias deverá ser apresentado um sobrescrito fechado, contendo no interior os elementos referidos no n.º 4, ostentando no exterior o pseudónimo escolhido:
 
@@ -181,9 +183,9 @@ VI - Outras disposições
 
 19 - A divulgação do prémio, bem como da obra premiada, será feita através da imprensa.
 
-20 - O secretariado do prémio José Joaquim dos Santos é contactável pelo telefone: 262955000; fax: 262955001, correio electrónico cultura@cm-óbidos.pt e morada: Paços do Concelho, Largo de São Pedro, 2510-086 Óbidos.
+20 - O secretariado do prémio [nome] é contactável pelo telefone: [número]; fax: [número], correio electrónico cultura@cm-óbidos.pt e morada: [morada].
 
-21 - A direcção do prémio José Joaquim dos Santos é da responsabilidade do presidente da Câmara Municipal de Óbidos.
+21 - A direcção do prémio [nome] é da responsabilidade do presidente da Câmara Municipal de Óbidos.
 
 22 - Os casos omissos não contemplados no presente Regulamento serão resolvidos pelo júri.
 

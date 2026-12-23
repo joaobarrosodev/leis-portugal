@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -155,4 +157,4 @@ c) ...
 
 2 - O presente Regulamento entra em vigor no dia posterior ao da sua publicação no Diário da República.
 
-17 de Julho de 2000. - O Conselho Directivo: Fernando Teixeira dos Santos (presidente) - Luís Lopes Laranjo (vice-presidente).
+17 de Julho de 2000. - O Conselho Directivo: [nome] (presidente) - [nome] (vice-presidente).

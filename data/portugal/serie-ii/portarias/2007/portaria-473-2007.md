@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3287654:por
 title: Portaria n.º 473/2007
 short_title: null
-summary: Promoção de Andreia Mamede Dias Martins Santos Rocha ao posto de primeiro-tenente
+summary: Promoção de [nome] ao posto de primeiro-tenente
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 473/2007
 
-Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de primeiro-tenente, em conformidade com o previsto na alínea d) do artigo 216.º do mesmo Estatuto, o 7100702, segundo-tenente da classe de médicos navais Andreia Mamede Dias Martins Santos Rocha (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 24 de Janeiro de 2007, data a partir da qual lhe é contada a respectiva antiguidade e lhe são devidos os vencimentos no novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocada no 1.º escalão do novo posto.
+Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de primeiro-tenente, em conformidade com o previsto na alínea d) do artigo 216.º do mesmo Estatuto, o [número], segundo-tenente da classe de médicos navais [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 24 de Janeiro de 2007, data a partir da qual lhe é contada a respectiva antiguidade e lhe são devidos os vencimentos no novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocada no 1.º escalão do novo posto.
 
-Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do 7100802, primeiro-tenente da classe de médicos navais Gustavo José Alexandre Dias Ramalho Croca.
+Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do [número], primeiro-tenente da classe de médicos navais [nome].
 
 22 de Maio de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

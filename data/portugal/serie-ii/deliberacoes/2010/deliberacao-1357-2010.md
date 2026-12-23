@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2656014:por
 title: Deliberação n.º 1357/2010
 short_title: null
-summary: Passagem ao regime de horário em tempo parcial de 25 horas semanais da assistente técnica Rute Bertine Pinto Reis
+summary: Passagem ao regime de horário em tempo parcial de 25 horas semanais da assistente técnica [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 21.07.2010:
 
-Rute Bertine Pinto Reis, Assistente Técnico do Mapa de Pessoal deste Hospital, autorizado o regime horário de tempo parcial de 25 horas semanais, nos termos da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/9, a partir de 26.07.2010.
+[nome], Assistente Técnico do Mapa de Pessoal deste Hospital, autorizado o regime horário de tempo parcial de 25 horas semanais, nos termos da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/9, a partir de 26.07.2010.
 
 23.07.2010. - A Presidente do Conselho de Administração, Ana Paula Gonçalves.
 

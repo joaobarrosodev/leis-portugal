@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ Resolução n.º 8/2002 (2.ª série). - A questão de Timor Leste constitui uma
 
 Assim:
 
-Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve prorrogar, tendo em conta a relevância política da questão de Timor Leste, a nomeação do embaixador Leonardo Charles de Zaffiri Duarte Mathias como encarregado de missão junto do Ministro dos Negócios Estrangeiros por mais seis meses a partir de 2 de Dezembro de 2001, nos termos do n.º 1 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho.
+Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve prorrogar, tendo em conta a relevância política da questão de Timor Leste, a nomeação do embaixador [nome] como encarregado de missão junto do Ministro dos Negócios Estrangeiros por mais seis meses a partir de 2 de Dezembro de 2001, nos termos do n.º 1 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho.
 
 10 de Janeiro de 2002. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

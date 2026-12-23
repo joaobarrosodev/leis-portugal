@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ validation:
 
 # Portaria n.º 107/2014
 
-O primitivo templo de São Bartolomeu, pequena ermida da comenda da Ordem de São Bento de Avis, foi possivelmente fundado no século XV, agregado à Igreja Matriz de Borba. A nova igreja, que veio na época a constituir o maior templo edificado do centro da vila, uma vez que a matriz estava implantada fora do perímetro urbano, foi edificada em finais do século XVI pelo mestre João Fernandes, prolongando-se a obra pelos primeiros anos do século XVII.
+O primitivo templo de São Bartolomeu, pequena ermida da comenda da Ordem de São Bento de Avis, foi possivelmente fundado no século XV, agregado à Igreja Matriz de Borba. A nova igreja, que veio na época a constituir o maior templo edificado do centro da vila, uma vez que a matriz estava implantada fora do perímetro urbano, foi edificada em finais do século XVI pelo mestre [nome], prolongando-se a obra pelos primeiros anos do século XVII.
 
 O atual templo apresenta estrutura de gosto clássico e linhas austeras, composto por nave única coberta por abóbada de nervuras de três tramos e capela-mor. A fachada é marcada pela disposição de dois contrafortes emoldurando o portal quinhentista, cujo remate foi truncado pela abertura de uma janela aberta no século XVIII, encimada por nicho com imagem do padroeiro.
 
-O interior encontra-se revestido por azulejos de tapete seiscentistas, de padrão de maçarocas, destacando-se o magnífico conjunto de pinturas maneiristas de brutesco que decoram a abóbada da nave, composto por medalhões alusivos à vida de São Bartolomeu e ferroneries em composições de gosto flamengo. O programa decorativo da capela-mor é mais tardio, e resulta de uma campanha de obras executada c.l730, integrando telas alusivas a passagens testamentárias e um novo retábulo de talha dourada, executado em 1733 por Manuel Nunes, entalhador lisboeta radicado em Vila Viçosa.
+O interior encontra-se revestido por azulejos de tapete seiscentistas, de padrão de maçarocas, destacando-se o magnífico conjunto de pinturas maneiristas de brutesco que decoram a abóbada da nave, composto por medalhões alusivos à vida de São Bartolomeu e ferroneries em composições de gosto flamengo. O programa decorativo da capela-mor é mais tardio, e resulta de uma campanha de obras executada c.l730, integrando telas alusivas a passagens testamentárias e um novo retábulo de talha dourada, executado em 1733 por [nome], entalhador lisboeta radicado em Vila Viçosa.
 
 A classificação da Igreja de São Bartolomeu, paroquial de São Bartolomeu, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu valor estético, técnico e material intrínseco, e à sua conceção arquitetónica e urbanística.
 

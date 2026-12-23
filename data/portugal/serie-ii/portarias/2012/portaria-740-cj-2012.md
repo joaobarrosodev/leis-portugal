@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ validation:
 
 # Portaria n.º 740-CJ/2012
 
-O Hotel Ritz, inaugurado em 1952, é ainda hoje a imagem mais emblemática da hotelaria de luxo em Lisboa. O projeto, que veio colmatar a falta de uma infraestrutura do género na capital do país, foi entregue a Porfírio Pardal Monteiro que, embora falecido antes da conclusão dos trabalhos, teve neste edifício uma das suas obras mais emblemáticas.
+O Hotel Ritz, inaugurado em 1952, é ainda hoje a imagem mais emblemática da hotelaria de luxo em Lisboa. O projeto, que veio colmatar a falta de uma infraestrutura do género na capital do país, foi entregue a [nome] que, embora falecido antes da conclusão dos trabalhos, teve neste edifício uma das suas obras mais emblemáticas.
 
 O hotel foi erguido num ponto privilegiado de Lisboa, em zona central sobranceira ao Parque Eduardo VII, proporcionando amplas panorâmicas da cidade e do rio Tejo. O edifício principal estrutura-se como um grande paralelepípedo de arestas marcadas e linhas puras, com cobertura em terraço, evidenciando claramente a influência do modernismo internacional. As fachadas são quase integralmente vazadas por janelas com varandas retangulares muito profundas, dando-lhes o aspeto de uma imensa grelha quadriculada rica em jogos de luz e sombra, e reforçando a tendência geométrica do projeto. Este corpo assenta por sua vez num edifício de dois pisos, aproveitando o desnivelamento do terreno, que dá acesso a um terraço inferior ajardinado com um largo espelho d'água retangular. Uma das características arquitetónicas mais marcantes do conjunto é, de resto, a forma como o edifício inferior, destinado ao restaurante e a diversos serviços, funciona como plataforma de apoio do volume dos quartos, através de imponentes pilares de sustentação.
 
-A importância do projeto fica patente também na extensa lista de nomes do panorama artístico nacional que nele participaram. Artistas plásticos como Almada Negreiros, Jorge Vieira, Lagoa Henriques, Querubim Lapa, Estrela Faria, Sarah Afonso, Carlos Botelho, Noronha da Costa, Helena Vieira da Silva ou Jorge Barradas, entre outros, realizaram obras para o hotel, sendo de realçar a harmonia resultante desta diversidade de colaborações. O património integrado do Hotel Ritz constitui sem dúvida um dos mais importantes conjuntos de arte portuguesa de meados do século XX, contribuindo de maneira fundamental para a preservação dos ambientes e efeitos cénicos que formalizam a conceção global do programa inicial, e para a conservação da imagem e memória do edifício.
+A importância do projeto fica patente também na extensa lista de nomes do panorama artístico nacional que nele participaram. Artistas plásticos como Almada Negreiros, [nome], Lagoa Henriques, [nome], [nome], [nome], [nome], Noronha da Costa, [nome] ou [nome], entre outros, realizaram obras para o hotel, sendo de realçar a harmonia resultante desta diversidade de colaborações. O património integrado do Hotel Ritz constitui sem dúvida um dos mais importantes conjuntos de arte portuguesa de meados do século XX, contribuindo de maneira fundamental para a preservação dos ambientes e efeitos cénicos que formalizam a conceção global do programa inicial, e para a conservação da imagem e memória do edifício.
 
 O Hotel Ritz, cuja monumentalidade, absolutamente excecional no momento da sua construção, permanece marcante no contexto urbanístico lisboeta, ocupando igualmente um lugar central no percurso estético do seu prestigiado arquiteto e na história da arquitetura portuguesa modernista.
 

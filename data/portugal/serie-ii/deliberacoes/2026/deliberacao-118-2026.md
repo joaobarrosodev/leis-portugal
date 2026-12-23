@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1033398831:por
 title: Deliberação n.º 118/2026
 short_title: null
-summary: Designação do Paulo Jorge Nunes Gonçalves Carmona, em regime de substituição, para o cargo de coordenador da Unidade
-  de Informática do Instituto da Vinha e do Vinho, I. P.
+summary: Designação do [nome], em regime de substituição, para o cargo de coordenador da Unidade de Informática do Instituto
+  da Vinha e do Vinho, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 118/2026
 
-Em cumprimento do disposto no n.º 1 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, torna-se público que, considerando a necessidade de garantir o regular funcionamento da Unidade de Informática, deliberou o Conselho Diretivo do Instituto da Vinha e do Vinho, I. P. designar, em regime de substituição e por urgente conveniência de serviço, o Engenheiro Agrónomo Paulo Jorge Nunes Gonçalves Carmona, o qual preenche os requisitos legais exigidos e possui o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos dessa unidade orgânica, para o cargo de Coordenador da Unidade de Informática, cargo de direção intermédia de 2.º grau, até à conclusão do procedimento concursal previsto no n.º 1 do artigo 20.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
+Em cumprimento do disposto no n.º 1 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, torna-se público que, considerando a necessidade de garantir o regular funcionamento da Unidade de Informática, deliberou o Conselho Diretivo do Instituto da Vinha e do Vinho, I. P. designar, em regime de substituição e por urgente conveniência de serviço, o Engenheiro [nome], o qual preenche os requisitos legais exigidos e possui o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos dessa unidade orgânica, para o cargo de Coordenador da Unidade de Informática, cargo de direção intermédia de 2.º grau, até à conclusão do procedimento concursal previsto no n.º 1 do artigo 20.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
 
 A presente deliberação produz efeitos a partir de 01 de fevereiro de 2026.
 
@@ -95,42 +97,6 @@ A presente deliberação produz efeitos a partir de 01 de fevereiro de 2026.
 
 ## ANEXO — Nota Curricular
 
-1 - Dados pessoais:
-
-Nome: Paulo Jorge Nunes Gonçalves Carmona.
-
-Nacionalidade: Portuguesa.
-
-Data de Nascimento: [data].
-
-Cédula Ordem dos Engenheiros: 45 264
-
-2 - Habilitações académicas:
-
-(1997) Licenciatura em Engenharia Agronómica, do Instituto Superior de Agronomia, Universidade de Lisboa.
-
-(1998) Pós-Graduação em Sistemas de Informação Geográfica, na Università Degli Studi di Siena, Siena (Itália).
-
-(2001-2003) Grau de Estudos Avançados, na Universidade da Extremadura, Departamento de Geografia, Estudos Territoriais, Planeamento Urbano, Ambiente, Geografia Física, Geografia Humana e Geotecnologia (Espanha).
-
-Doutorando na área científica de Planeamento Territorial e Desenvolvimento Sustentável. Construção de Bases de Dados Georreferenciadas, na Universidade da Extremadura, Departamento de Geografia, (Espanha).
-
-3 - Experiência profissional:
-
-Desde 2017 técnico superior da ASAE, com funções de gestor de projetos de dados, perito em metodologias de dados, coordenação técnica e desenvolvimento da base de dados do Plano Nacional de Colheita de Amostras (PNCA), responsável pela compilação, harmonização e análise de dados para planos de controlo oficiais nacionais e europeus.
-
-Representou Portugal e a ASAE como perito em plataformas científicas da EFSA - European Food Safety Authority, nomeadamente: (2025) Membro ativo do Advisory Group on Data (AGoD); (2019-2025) Integrante da rede EFSA Network on Food Consumption Data.
-
-(2021-2025) Formador (Tutor) certificado pela EFSA, desde 2021, para a iniciativa European Food Risk Assessment (EUFORA), lecionando matérias como a linguagem SSD2, a codificação Foodex2, a metodologia EUMenu e as respetivas ferramentas (Catalogue Browser, ICT tool), com intervenções em workshops internacionais (ex.: Food Safety Authority of Ireland, ANSES-França e BfR-Alemanha).
-
-(2017-2025) Professor Convidado na Faculdade de Farmácia da Universidade de Coimbra, no âmbito de Mestrados em Segurança Alimentar, lecionando o módulo do Plano Nacional de Colheita de Amostras (PNCA), bases de dados associadas e gestão dos dados.
-
-(2019-2025) Professor Convidado na Faculdade de Farmácia da Universidade de Lisboa, no âmbito de Mestrado de Qualidade Alimentar e Saúde, na UC de Toxicologia dos Alimentos, fraudes bases de dados associadas, Planos Oficiais de Controlo, construção e arquitetura de planeamento, execução e análise estatística dos resultados.
-
-2005-2017 Técnico superior e coordenador da Unidade de Tecnologias de Informação Geográfica no Gabinete Municipal de Proteção Civil, do Município de Portalegre.
-
-1999-2004 Engenheiro na empresa Maps geosystems Portugal, L.da, com funções: execução e coordenação de projetos de orto retificação e vectorização e Sistemas de Informação Geográfica (SIG).
-
-1994-1998 Consultor na Estação Zootécnica Nacional, em projetos de investigação, nomeadamente: “Geo-environmental Dynamics of Pantanal-Chaco: Multitemporal Study and Previsional Modelling”; e no desenvolvimento de atividades de investigação de deteção remota e SIG.
+[…]
 
 319958178

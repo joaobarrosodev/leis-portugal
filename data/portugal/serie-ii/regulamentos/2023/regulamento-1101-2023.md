@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:222832533:por
 title: Regulamento n.º 1101/2023
 short_title: null
-summary: Aprova a alteração ao Regulamento de Atribuição de Incentivos à Formação de Quadros Superiores - João Verde
+summary: Aprova a alteração ao Regulamento de Atribuição de Incentivos à Formação de Quadros Superiores - [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,25 +92,25 @@ validation:
 
 # Regulamento n.º 1101/2023
 
-António José Fernandes Barbosa, Presidente da Câmara Municipal de Monção, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, torna público que a Assembleia Municipal de Monção, na sua sessão ordinária de 28 de fevereiro de 2023, no uso da competência prevista na alínea g) do n.º 1 do artigo 25.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou a alteração ao Regulamento de Atribuição de Incentivos à Formação de Quadros Superiores - João Verde, sob proposta da Câmara Municipal de Monção aprovada na reunião ordinária de 24 de janeiro de 2023, no uso da competência que lhe confere a alínea k) do n.º 1 do artigo 33.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+António José Fernandes Barbosa, Presidente da Câmara Municipal de Monção, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, torna público que a Assembleia Municipal de Monção, na sua sessão ordinária de 28 de fevereiro de 2023, no uso da competência prevista na alínea g) do n.º 1 do artigo 25.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou a alteração ao Regulamento de Atribuição de Incentivos à Formação de Quadros Superiores - [nome], sob proposta da Câmara Municipal de Monção aprovada na reunião ordinária de 24 de janeiro de 2023, no uso da competência que lhe confere a alínea k) do n.º 1 do artigo 33.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
-Mais torna público que o projeto de alteração ao Regulamento de Atribuição de Incentivos à Formação de Quadros Superiores - João Verde foi objeto de audiência dos interessados e consulta pública pelo período de 30 dias, nos termos previsto nos artigos 100.º 101.º do Código do Procedimento Administrativo, e publicado na 2.ª série do Diário da República de 31 de outubro de 2022.
+Mais torna público que o projeto de alteração ao Regulamento de Atribuição de Incentivos à Formação de Quadros Superiores - [nome] foi objeto de audiência dos interessados e consulta pública pelo período de 30 dias, nos termos previsto nos artigos 100.º 101.º do Código do Procedimento Administrativo, e publicado na 2.ª série do Diário da República de 31 de outubro de 2022.
 
 A referida alteração ao Regulamento entrará em vigor 10 dias após a sua publicação no Diário da República. Para conhecimento geral publica-se este edital e outros de igual teor, que vão ser afixados no edifício do Loreto e nos habituais locais de estilo do concelho de Monção, no Diário da República e no sítio da Internet do Município de Monção.
 
 29 de setembro de 2023. - O Presidente da Câmara Municipal, António José Fernandes Barbosa.
 
-Alteração ao Regulamento de Atribuição de Incentivos à Formação de Quadros Superiores - João Verde
+Alteração ao Regulamento de Atribuição de Incentivos à Formação de Quadros Superiores - [nome]
 
 Nota justificativa
 
-O Regulamento de Atribuição de Incentivos à Formação de Quadro Superiores - João Verde foi aprovado por deliberação da assembleia municipal de Monção, tomada na sua sessão ordinária de 30 de junho de 2015, após cumprimento do período de inquérito público previsto no artigo 118.º do Código de Procedimento Administrativo.
+O Regulamento de Atribuição de Incentivos à Formação de Quadro Superiores - [nome] foi aprovado por deliberação da assembleia municipal de Monção, tomada na sua sessão ordinária de 30 de junho de 2015, após cumprimento do período de inquérito público previsto no artigo 118.º do Código de Procedimento Administrativo.
 
 Nos termos do disposto na alínea g) do n.º 1 do artigo 25.º do Regime Jurídico das Autarquias Locais, aprovado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, compete à assembleia municipal, mediante proposta da Câmara, aprovar as posturas e os regulamentos com eficácia externa do município, incluindo-se nesse âmbito o efetuar qualquer alteração aos regulamentos vigentes.
 
 Pretendem-se introduzir alterações pontuais ao conteúdo do regulamento municipal em causa, clarificando alguns pontos e simplificando e tornando mais célere o procedimento concursal para atribuição das bolsas de estudo.
 
-Os artigos 2.º, n.º 2, 3.º, alínea a), 4.º, n.º 1, alínea b), 6.º, n.º 1, 8.º, n.º 1, 14.º, n.º 2 e 15.º, n.º 1 do Regulamento de Atribuição de Incentivos à Formação de Quadro Superiores - João Verde, passam a ter a seguinte redação:
+Os artigos 2.º, n.º 2, 3.º, alínea a), 4.º, n.º 1, alínea b), 6.º, n.º 1, 8.º, n.º 1, 14.º, n.º 2 e 15.º, n.º 1 do Regulamento de Atribuição de Incentivos à Formação de Quadro Superiores - [nome], passam a ter a seguinte redação:
 
 «Artigo 2.º
 
@@ -116,7 +118,7 @@ Objeto e âmbito
 
 1 - [...]
 
-2 - A atribuição de Incentivos à Formação de Quadros Superiores - "João Verde" destina-se a apoiar estudantes com escassos recursos económicos, residentes no concelho de Monção, que ingressem ou frequentem instituições de ensino superior, nos termos do n.º 2 do artigo 1.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, em ciclos de estudos conducentes aos graus de licenciado ou de mestre apenas quando conferido após um ciclo de estudos integrado, bem como ao ciclo de estudos que atribui o diploma de técnico superior profissional (CTESP).
+2 - A atribuição de Incentivos à Formação de Quadros Superiores - "[nome]" destina-se a apoiar estudantes com escassos recursos económicos, residentes no concelho de Monção, que ingressem ou frequentem instituições de ensino superior, nos termos do n.º 2 do artigo 1.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, em ciclos de estudos conducentes aos graus de licenciado ou de mestre apenas quando conferido após um ciclo de estudos integrado, bem como ao ciclo de estudos que atribui o diploma de técnico superior profissional (CTESP).
 
 Artigo 3.º
 
@@ -124,7 +126,7 @@ Definições
 
 Para efeitos do presente Regulamento entende-se por:
 
-a) "Incentivo à Formação de Quadros Superiores - "João Verde", adiante designado por bolsa de estudo", uma prestação pecuniária anual para comparticipação nos encargos com a frequência de um curso conducente à atribuição do grau de licenciado ou de mestre apenas quando conferido após um ciclo de estudos integrado, bem como aos cursos técnicos superiores profissionais, em instituição de ensino superior, atribuída pelo Município, sempre que o agregado familiar em que o estudante se integra não disponha de um nível mínimo adequado de recursos financeiros;
+a) "Incentivo à Formação de Quadros Superiores - "[nome]", adiante designado por bolsa de estudo", uma prestação pecuniária anual para comparticipação nos encargos com a frequência de um curso conducente à atribuição do grau de licenciado ou de mestre apenas quando conferido após um ciclo de estudos integrado, bem como aos cursos técnicos superiores profissionais, em instituição de ensino superior, atribuída pelo Município, sempre que o agregado familiar em que o estudante se integra não disponha de um nível mínimo adequado de recursos financeiros;
 
 b) [...]
 

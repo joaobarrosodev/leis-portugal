@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 2590/2023](https://diariodarepublica.pt/dr/detalhe/despacho/2590-2023-207752790), publicado no Diário da República, 2.ª série, n.º 39, de 23 de fevereiro, retifica-se o mesmo.
 
-Assim, onde se lê «Delegação e Subdelegação de competências no Senhor Vereador Luís Miguel Calha,» deve ler-se «Delegação e Subdelegação de competências do Senhor Presidente da Câmara no Senhor Vereador Luís Miguel Calha».
+Assim, onde se lê «Delegação e Subdelegação de competências no Senhor [nome],» deve ler-se «Delegação e Subdelegação de competências do Senhor Presidente da Câmara no Senhor [nome]».
 
 27 de fevereiro de 2023. - O Presidente da Câmara, Álvaro Manuel Balseiro Amaro.
 

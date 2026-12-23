@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 17/2002 - AP. - Por deliberação dos conselhos de administração do Hospital de Santa Marta e do Instituto de Gestão Informática e Financeira da Saúde, respectivamente, de 3 e 25 de Outubro de 2001:
 
-Raquel Lucas Ramalho Reis, técnica superior de 2.ª classe do quadro do Instituto de Gestão Informática e Financeira da Saúde - autorizada a acumular idênticas funções, no Hospital de Santa Marta, na base das doze horas semanais, com efeitos a partir de 25 de Outubro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica superior de 2.ª classe do quadro do Instituto de Gestão Informática e Financeira da Saúde - autorizada a acumular idênticas funções, no Hospital de Santa Marta, na base das doze horas semanais, com efeitos a partir de 25 de Outubro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 23 de Novembro de 2001. - A Administradora-Delegada, Isabel Pinto Monteiro.

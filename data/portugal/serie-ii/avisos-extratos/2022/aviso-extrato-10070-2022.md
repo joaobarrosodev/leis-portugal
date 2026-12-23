@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ validation:
 
 No cumprimento do disposto do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que as trabalhadoras abaixo identificadas concluíram, com sucesso, o período experimental na categoria e carreira de assistente técnico, após procedimento concursal com vista à constituição de reserva de recrutamento, aberto pelo do [Aviso n.º 7179/2019](https://diariodarepublica.pt/dr/detalhe/aviso/7179-2019-122157411), publicado no Diário da República, 2.ª série, n.º 79, de 23 de abril - referência DRH/AT/5/2019:
 
-Maria Idília Figueiredo André Ferreira;
+[nome];
 
-Sara Patrícia Oliveira Flamengo.
+[nome].
 
 29 de abril de 2022. - A Vice-Presidente do Conselho Diretivo, Catarina Marcelino.
 

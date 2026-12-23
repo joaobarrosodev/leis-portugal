@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Aviso (extracto) n.º 7447/2009
 
-Nos termos do disposto no artigo 22.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, e no artigo 5.º da Portaria n.º 604/2008, de 9 de Julho, torna-se público que se encontra aberto, pelo prazo de 10 dias úteis, a contar do dia seguinte ao da publicação do presente aviso no Diário da República, um concurso para provimento do lugar de director do Agrupamento de Escolas D. Pedro I.
+Nos termos do disposto no artigo 22.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, e no artigo 5.º da Portaria n.º 604/2008, de 9 de Julho, torna-se público que se encontra aberto, pelo prazo de 10 dias úteis, a contar do dia seguinte ao da publicação do presente aviso no Diário da República, um concurso para provimento do lugar de director do Agrupamento de Escolas [nome]
 
 1 - Os requisitos da admissão são os estipulados nos pontos 3 e 4 do artigo 21.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, e no artigo 2.º da Portaria n.º 604/2008, de 9 de Julho.
 
@@ -112,7 +114,7 @@ d) Demonstrar o conhecimento das necessidades de formação do pessoal docente e
 
 e) Apresentar propostas que estabeleçam metas dinamizadoras do agrupamento e que o promovam perante a comunidade.
 
-2 - A formalização da candidatura é efectuada através de apresentação de um requerimento de candidatura a concurso, em modelo próprio, disponibilizado na página electrónica do Agrupamento de Escolas D. Pedro I de Alcobaça (http://agdpedroial.ccems.pt) e nos Serviços Administrativos da Escola sede;
+2 - A formalização da candidatura é efectuada através de apresentação de um requerimento de candidatura a concurso, em modelo próprio, disponibilizado na página electrónica do Agrupamento de Escolas [nome] I de Alcobaça (http://agdpedroial.ccems.pt) e nos Serviços Administrativos da Escola sede;
 
 3 - Ao requerimento serão anexos os seguintes elementos:
 
@@ -122,11 +124,11 @@ b) Projecto de Intervenção relativo à escola, que contemple a identificação
 
 Todos os documentos devem ser entregues nos Serviços Administrativos da escola sede do agrupamento ou enviados por correio registado com aviso de recepção, ao cuidado do Presidente do Conselho Geral Transitório, para a Escola Secundária com 2.º e 3.º Ciclos D. Pedro I - Alcobaça, Rua Fernão de Magalhães, s/ n.º, 2460-045 Alcobaça.
 
-4 - A análise das candidaturas é feita conforme o estipulado no Regulamento para a eleição de director do Agrupamento de Escolas D. Pedro I - Alcobaça, disponível na página electrónica do Agrupamento e nos Serviços Administrativos. Serão ouvidos, em entrevista, os três primeiros seleccionados que, após análise de todas as orientações acima propostas, se considere reunirem condições para o provimento do lugar de director do Agrupamento.
+4 - A análise das candidaturas é feita conforme o estipulado no Regulamento para a eleição de director do Agrupamento de Escolas [nome] I - Alcobaça, disponível na página electrónica do Agrupamento e nos Serviços Administrativos. Serão ouvidos, em entrevista, os três primeiros seleccionados que, após análise de todas as orientações acima propostas, se considere reunirem condições para o provimento do lugar de director do Agrupamento.
 
 5 - Enquadramento legal - [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, [Portaria n.º 604](https://diariodarepublica.pt/dr/detalhe/portaria/604-1916-612214) /2008, de 9 de Julho e Código de Procedimento Administrativo.
 
-6 - As listas dos candidatos admitidos e excluídos serão afixadas na Escola sede do Agrupamento D. Pedro I de Alcobaça, no prazo de 10 dias úteis após a data limite da apresentação das candidaturas e divulgados no mesmo dia na página electrónica da escola, sendo esta a forma de notificação dos candidatos.
+6 - As listas dos candidatos admitidos e excluídos serão afixadas na Escola sede do Agrupamento [nome] I de Alcobaça, no prazo de 10 dias úteis após a data limite da apresentação das candidaturas e divulgados no mesmo dia na página electrónica da escola, sendo esta a forma de notificação dos candidatos.
 
 30 de Março de 2009. - A Presidente do Conselho Geral Transitório, Maria da Graça Nunes Metelo e Silva.
 

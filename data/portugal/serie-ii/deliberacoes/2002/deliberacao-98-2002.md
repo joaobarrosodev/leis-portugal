@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 98/2002
 
-Deliberação n.º 98/2002. - Subdelegação de competências no subdirector administrativo do HMR2. - 1 - Ao abrigo da autorização que me é concedida pelo n.º 2 do despacho n.º 21 197/2001, de 26 de Junho, do tenente-general comandante da Região Militar do Norte, publicado no Diário da República, 2.ª série, n.º 236, de 11 de Outubro de 2001, subdelego no subdirector administrativo, TCOR de AM António Manuel Ferrer de Carvalho, competência para autorizar despesas com empreitadas de obras públicas e aquisição de bens e serviços, até 1000 contos.
+Deliberação n.º 98/2002. - Subdelegação de competências no subdirector administrativo do HMR2. - 1 - Ao abrigo da autorização que me é concedida pelo n.º 2 do despacho n.º 21 197/2001, de 26 de Junho, do tenente-general comandante da Região Militar do Norte, publicado no Diário da República, 2.ª série, n.º 236, de 11 de Outubro de 2001, subdelego no subdirector administrativo, [nome], competência para autorizar despesas com empreitadas de obras públicas e aquisição de bens e serviços, até 1000 contos.
 
 2 - Este despacho produz efeitos a partir de 19 de Junho de 2001, ficando por este meio ratificados todos os actos entretanto praticados.
 
-8 de Novembro de 2001. - O Director, Carlos Manuel Armas da Silveira Gonçalves, COR/médico.
+8 de Novembro de 2001. - O Director, [nome], COR/médico.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1750954:por
 title: Deliberação n.º 1707/2008
 short_title: null
-summary: Nomeação como director de serviço de ginecologia/obstetrícia de Jorge Freitas de Araújo, assistente graduado de ginecologia/obstetrícia
+summary: Nomeação como director de serviço de ginecologia/obstetrícia de [nome], assistente graduado de ginecologia/obstetrícia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar do Baixo Alentejo, E.P.E. de 5 de Junho de 2008.
 
-Jorge Freitas de Araújo, Assistente Graduado de Ginecologia/Obstetrícia, nomeado em Comissão de Serviço como Director de Serviço de Ginecologia/Obstetrícia.
+[nome], Assistente Graduado de Ginecologia/Obstetrícia, nomeado em Comissão de Serviço como Director de Serviço de Ginecologia/Obstetrícia.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,20 +86,20 @@ validation:
 
 Deliberação n.º 1277/2005. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 3 de Agosto de 2005, foram autorizadas as prorrogações do regime de horário acrescido (quarenta e duas horas semanais) aos enfermeiros-chefes do quadro deste Hospital abaixo indicados, pelo período de três meses, a partir das datas adiante mencionadas:
 
-João Luís Brito Lobato - 1 de Agosto de 2005.
+[nome] - 1 de Agosto de 2005.
 
-Lucinda Maria Valério Pacheco - 1 de Agosto de 2005.
+[nome] - 1 de Agosto de 2005.
 
-Mónica Alexandra Miranda Pereira - 1 de Agosto de 2005.
+[nome] - 1 de Agosto de 2005.
 
-Anabela David Caetano Madaleno - 13 de Agosto de 2005.
+[nome] - 13 de Agosto de 2005.
 
-Maria Clara Oliveira Vital - 21 de Agosto de 2005.
+[nome] - 21 de Agosto de 2005.
 
-Maria da Graça Quaresma Pessoa - 1 de Setembro de 2005.
+[nome] - 1 de Setembro de 2005.
 
-Mário Alberto Matos Duque - 1 de Setembro de 2005.
+[nome] - 1 de Setembro de 2005.
 
-Armandina do Carmo Antunes - 10 de Setembro de 2005.
+[nome] - 10 de Setembro de 2005.
 
 7 de Setembro de 2005. - Pelo Conselho de Administração, o Administrador, A. Santos Silva.

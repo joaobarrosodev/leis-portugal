@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1193/2003 (2.ª série)
 
-Portaria n.º 1193/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos das disposições conjugadas dos artigos 233.º, n.os 1 e 2, e 237.º, n.º 1, ambos do Código de Justiça Militar, para a titularidade do cargo de juiz vogal do Tribunal Militar Territorial de Elvas, o TCOR ART NIM 17313982, Edmundo José Henriques Melo do Cruzeiro.
+Portaria n.º 1193/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos das disposições conjugadas dos artigos 233.º, n.os 1 e 2, e 237.º, n.º 1, ambos do Código de Justiça Militar, para a titularidade do cargo de juiz vogal do Tribunal Militar Territorial de Elvas, o TCOR ART NIM [número], [nome].
 
 Inicia a comissão de serviço (biénio) em 15 de Setembro de 2003 e termina-a, previsivelmente, em 14 de Setembro de 2005.
 

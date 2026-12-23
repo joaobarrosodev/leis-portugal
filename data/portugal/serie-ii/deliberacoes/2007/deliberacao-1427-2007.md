@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Por deliberações do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 3 de Maio de 2007:
 
-Foram José Esteves de Sousa e Júlio António Monteiro Antunes nomeados técnicos especialistas de radiologia, 1.º escalão, índice 175, com efeitos a 3 de Maio de 2007.
+Foram [nome] nomeados técnicos especialistas de radiologia, 1.º escalão, índice 175, com efeitos a 3 de Maio de 2007.
 
-Foi Elsa Maria Gonçalves Silva nomeada técnica de 1.ª classe de radiologia, 1.º escalão, índice 128, com efeitos a 3 de Maio de 2007.
+Foi [nome] nomeada técnica de 1.ª classe de radiologia, 1.º escalão, índice 128, com efeitos a 3 de Maio de 2007.
 
-Foi Maria de Fátima Sousa Monteiro Walgode nomeada técnica especialista dietista, 1.º escalão, índice 175, com efeitos a 3 de Maio de 2007.
+Foi [nome] nomeada técnica especialista dietista, 1.º escalão, índice 175, com efeitos a 3 de Maio de 2007.
 
 7 de Maio de 2007. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

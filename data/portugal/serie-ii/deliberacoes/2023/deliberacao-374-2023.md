@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Nomeação de Diretor do Serviço de Logística
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E. P. E., de 15/03/2023, nomeia-se o Sr. Dr. José Pedro Meireles Martins, para o cargo de Diretor do Serviço de Logística, na sequência do processo de acolhimento de manifestação de interesse individual conducente ao recrutamento de Diretor(a) de Serviço de Logística, aberto por [Aviso n.º 20118/2022](https://diariodarepublica.pt/dr/detalhe/aviso/20118-2022-202511349), publicado no Diário da República, 2.ª série, n.º 204, de 21 de outubro de 2022.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E. P. E., de 15/03/2023, nomeia-se o Sr. Dr. [nome], para o cargo de Diretor do Serviço de Logística, na sequência do processo de acolhimento de manifestação de interesse individual conducente ao recrutamento de Diretor(a) de Serviço de Logística, aberto por [Aviso n.º 20118/2022](https://diariodarepublica.pt/dr/detalhe/aviso/20118-2022-202511349), publicado no Diário da República, 2.ª série, n.º 204, de 21 de outubro de 2022.
 
 20 de março de 2023. - O Presidente do Conselho de Administração, Dr. Carlos Alberto Silva.
 

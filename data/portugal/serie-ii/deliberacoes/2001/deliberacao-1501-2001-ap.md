@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1501/2001 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 4 de Julho de 2001, no uso das competências delegadas:
 
-Maria Alcina Fernandes Ramos Barbosa Ferreira Leite - promovida, precedendo de concurso, ao lugar de técnico especialista de 1.ª classe de análises clínicas e saúde pública, da carreira técnica de diagnóstico e terapêutica, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação do novo lugar.
+[nome] - promovida, precedendo de concurso, ao lugar de técnico especialista de 1.ª classe de análises clínicas e saúde pública, da carreira técnica de diagnóstico e terapêutica, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação do novo lugar.
 
-Maria Cristina Ferreira Alves - promovida, precedendo de concurso, ao lugar de técnico de 1.ª classe de radiologia, da carreira técnica de diagnóstico e terapêutica, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação do novo lugar.
+[nome] - promovida, precedendo de concurso, ao lugar de técnico de 1.ª classe de radiologia, da carreira técnica de diagnóstico e terapêutica, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação do novo lugar.
 
 (Isentos de declaração de conformidade do Tribunal de Contas.)
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 16/2025/2
 
-Declara-se que fica sem efeito a inclusão de Cremilde Santos Moreira Damião Valente, educadora de infância do Agrupamento de Escolas Aqua Alba, Agualva, Sintra, publicada no Diário da República, 2.ª série, n.º 6, de 9 de janeiro de 2025 ([Aviso n.º 786/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/786-2025-902793228)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], educadora de infância do Agrupamento de Escolas Aqua Alba, Agualva, Sintra, publicada no Diário da República, 2.ª série, n.º 6, de 9 de janeiro de 2025 ([Aviso n.º 786/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/786-2025-902793228)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2025-01-31. - O Diretor Central, Vasco Sérgio Costa.
 

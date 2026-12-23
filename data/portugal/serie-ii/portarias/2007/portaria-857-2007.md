@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2673378:por
 title: Portaria n.º 857/2007
 short_title: null
-summary: Promoção a alferes do aspirante a oficial ASP RC NIM 15953096, António José Boaventura Simões
+summary: Promoção a alferes do aspirante a oficial ASP RC NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Portaria n.º 857/2007
 
-Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes desde 10 de Julho de 2007, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, o aspirante a oficial ASP RC NIM 15953096, António José Boaventura Simões, EPT.
+Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes desde 10 de Julho de 2007, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, o aspirante a oficial ASP RC NIM [número], [nome], EPT.
 
-10 de Setembro de 2007. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, José Manuel P. Esperança da Silva, COR INF.
+10 de Setembro de 2007. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

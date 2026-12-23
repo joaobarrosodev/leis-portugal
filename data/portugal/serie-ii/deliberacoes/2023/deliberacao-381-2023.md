@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ Considerando que é igualmente necessária a atribuição aos membros da Direç�
 
 Considerando que se torna necessária a publicação dessa delegação de competências no Diário da República, o Conselho Diretivo delibera, ao abrigo do disposto no artigo 44.º do Código do Procedimento Administrativo, do n.º 3 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, que aprovou a Lei-Quadro dos Institutos Públicos, com a redação dada pelo [Decreto-Lei n.º 123/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2012-178817), de 20 de junho e n.º 3 do artigo 5.º do [Decreto-Lei n.º 129/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2015-69773245), de 22 de junho, o seguinte:
 
-1 - Atribuir a José Eduardo Rebordão Costa Amorim, Cristina Isabel Amaro Mestre Revez, Débora Samuel Toledano Esaguy, Maria Helena Guerreiro Soares, Maria Olinda Bonifácio Canarias Godinho, Natália de Jesus Lopes da Silva, Raquel Alexandra Toscano Fernandes Costa, competências de modo a permitir a submissão dos atos do Turismo de Portugal sujeitos a fiscalização prévia ou concomitante do Tribunal de Contas, importa, nos termos das citadas regras de utilização determinadas por aquele tribunal, delegar expressamente nos técnicos do Departamento de Contratação Pública supra indicados essa competência a fim de procederem à sua inscrição na respetiva plataforma, na qualidade de «Utilizador autorizado - por delegação de competência».
+1 - Atribuir a [nome], [nome], [nome], [nome], [nome], [nome], [nome], competências de modo a permitir a submissão dos atos do Turismo de Portugal sujeitos a fiscalização prévia ou concomitante do Tribunal de Contas, importa, nos termos das citadas regras de utilização determinadas por aquele tribunal, delegar expressamente nos técnicos do Departamento de Contratação Pública supra indicados essa competência a fim de procederem à sua inscrição na respetiva plataforma, na qualidade de «Utilizador autorizado - por delegação de competência».
 
-2 - Atribuir a Ana Sofia Ferreira Pires da Silva (Turismo de Portugal, Fundo de Apoio ao Turismo e ao Cinema e Fundo de Garantia de Viagens e Turismo), Gonçalo Filipe Cardoso Rombo (Turismo de Portugal, Fundo de Apoio ao Turismo e ao Cinema e Fundo de Garantia de Viagens e Turismo), Raquel Maria dos Santos Matos (Turismo de Portugal), Maria Cristina Saraiva Encarnação Sousa (Turismo de Portugal), Diogo Moreira Alves Serra Afonso (Turismo de Portugal, Fundo de Apoio ao Turismo e ao Cinema e Fundo de Garantia de Viagens e Turismo), Sara Margarida Serra Seco (Turismo de Portugal, Fundo de Apoio ao Turismo e ao Cinema), Lúcia do Rosário Neves Marques (Turismo de Portugal, Fundo de Apoio ao Turismo e ao Cinema e Fundo de Garantia de Viagens e Turismo), Ana Paula Rodrigues Letras (Turismo de Portugal), competências a fim de procederem à sua inscrição e submissão da prestação de contas na plataforma econtas do Tribunal de Contas.
+2 - Atribuir a [nome] (Turismo de Portugal, Fundo de Apoio ao Turismo e ao Cinema e Fundo de Garantia de Viagens e Turismo), [nome] (Turismo de Portugal, Fundo de Apoio ao Turismo e ao Cinema e Fundo de Garantia de Viagens e Turismo), [nome] (Turismo de Portugal), [nome] (Turismo de Portugal), [nome] (Turismo de Portugal, Fundo de Apoio ao Turismo e ao Cinema e Fundo de Garantia de Viagens e Turismo), [nome] (Turismo de Portugal, Fundo de Apoio ao Turismo e ao Cinema), [nome] (Turismo de Portugal, Fundo de Apoio ao Turismo e ao Cinema e Fundo de Garantia de Viagens e Turismo), [nome] (Turismo de Portugal), competências a fim de procederem à sua inscrição e submissão da prestação de contas na plataforma econtas do Tribunal de Contas.
 
 3 - A presente deliberação produz efeitos imediatos.
 

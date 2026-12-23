@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,10 +142,10 @@ Análise do curriculum vitae.
 
 9 - A composição do júri foi aprovada em conselho científico da ESTG em 11 de Julho de 2000 e será a seguinte:
 
-Prof.-coordenador Carlos Baptista da Costa.
+Prof.-coordenador [nome].
 
-Prof.-coordenador António Afonso da Silva Carvalho.
+Prof.-coordenador [nome].
 
-Prof. Doutor João Baptista da Costa Carvalho.
+Prof. [nome].
 
 8 de Agosto de 2000. - O Presidente em Exercício, Jorge Manuel Monteiro Mendes.

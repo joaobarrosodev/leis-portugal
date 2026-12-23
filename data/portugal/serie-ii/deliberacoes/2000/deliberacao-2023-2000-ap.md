@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 2023/2000 - AP. - Por deliberação do conselho de administração de 30 de Outubro de 2000:
 
-Sandra Cristina Lima da Costa - nomeada provisoriamente, técnica de fisioterapia de 2.ª classe, escalão 1, índice 110, da carreira de pessoal técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 872/92](https://diariodarepublica.pt/dr/detalhe/portaria/872-1992-234905), de 8 de Setembro e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada provisoriamente, técnica de fisioterapia de 2.ª classe, escalão 1, índice 110, da carreira de pessoal técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 872/92](https://diariodarepublica.pt/dr/detalhe/portaria/872-1992-234905), de 8 de Setembro e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Outubro de 2000. - O Presidente, José Alberto Oliveira Castro Peixoto.

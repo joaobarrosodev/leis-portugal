@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 740-EQ/2012
 
-A Casa Arte Nova de Pombal, erguida nos Anos 30 do século XX sob projeto do arquiteto suíço Ernesto Korrodi, é um edifício paradigmático da época da sua construção e do estilo que representa. Destaca-se pelas fachadas de grande cenografia, onde os elementos decorativos de gosto Arte Nova se submetem perfeitamente à singular estrutura arquitectónica marcada por composições de linhas curvas.
+A Casa Arte Nova de Pombal, erguida nos Anos 30 do século XX sob projeto do arquiteto suíço [nome], é um edifício paradigmático da época da sua construção e do estilo que representa. Destaca-se pelas fachadas de grande cenografia, onde os elementos decorativos de gosto Arte Nova se submetem perfeitamente à singular estrutura arquitectónica marcada por composições de linhas curvas.
 
 A qualidade do conjunto é notória também nos detalhes, sendo de salientar os ornamentos das fachadas modelados em minucioso trabalho de cantaria e ferro forjado, muito característicos da obra de Korrodi, bem como os azulejos vegetalistas de grande riqueza cromática e padrão diversificado que estão igualmente presentes no interior.
 

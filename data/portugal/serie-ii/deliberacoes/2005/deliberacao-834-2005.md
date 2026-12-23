@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,17 +100,17 @@ Considerando que através do aviso n.º 14 847-CJ/2001 (2.ª série), publicado 
 
 Considerando que através do aviso n.º 10 720/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 240, de 17 de Outubro de 2002, se tornou pública a lista de classificação final dos candidatos admitidos ao concurso público para instalação de nova farmácia no Aglomerado do Alto de Algés, freguesia de Linda-a-Velha, concelho de Oeiras, distrito de Lisboa;
 
-Considerando que o Dr. Nuno Manuel de Azevedo Alcântara Guerreiro, candidato classificado em 1.º lugar no presente concurso, não apresentou o processo de instalação da nova farmácia no prazo legalmente previsto para o efeito;
+Considerando que o Dr. [nome], candidato classificado em 1.º lugar no presente concurso, não apresentou o processo de instalação da nova farmácia no prazo legalmente previsto para o efeito;
 
-Considerando que a Dr.ª Paula Cristina Soares de Almeida Rosa, candidata classificada em 2.º lugar no presente concurso, apresentou uma exposição, à qual anexa uma certidão emitida pela Câmara Municipal de Oeiras, de 15 de Maio de 2003, apreciada pelo parecer GJUC/259, de 8 de Maio de 2003;
+Considerando que a Dr.ª [nome], candidata classificada em 2.º lugar no presente concurso, apresentou uma exposição, à qual anexa uma certidão emitida pela Câmara Municipal de Oeiras, de 15 de Maio de 2003, apreciada pelo parecer GJUC/259, de 8 de Maio de 2003;
 
 Considerando que a referida certidão informa que a proposta de abertura de uma nova farmácia foi indicada tendo como pressuposto a edificação de uma zona habitacional (zona do Almarjão);
 
 Considerando o referido parecer do GJUC que a situação relatada indicia que a abertura do concurso foi deliberada com base num pressuposto de facto errado e que era convicção da Câmara Municipal de Oeiras que a urbanização se encontrava em construção, pelo que este erro, por si só, seria suficiente para fundamentar a anulação do concurso;
 
-Considerando que a Dr.ª Paula Cristina Soares de Almeida Rosa, candidata classificada em 2.º lugar no presente concurso, não apresentou o processo de instalação da nova farmácia devidamente instruído no prazo legalmente previsto para o efeito;
+Considerando que a Dr.ª [nome], candidata classificada em 2.º lugar no presente concurso, não apresentou o processo de instalação da nova farmácia devidamente instruído no prazo legalmente previsto para o efeito;
 
-Considerando que, no dia 30 de Outubro de 2003, foi notificada a Dr.ª Isabel Fernandes de Carvalho, candidata classificada em 3.º lugar no presente concurso;
+Considerando que, no dia 30 de Outubro de 2003, foi notificada a Dr.ª [nome], candidata classificada em 3.º lugar no presente concurso;
 
 Considerando que a referida candidata apresentou diversas exposições a este Instituto, nas quais manifesta a impossibilidade de instalação de nova farmácia no Aglomerado do Alto de Algés, freguesia de Linda-a-Velha, concelho de Oeiras, demonstrando tal facto com a junção de fotografias do local, que caracteriza como um descampado, onde não existem quaisquer condições para a instalação e funcionamento de uma farmácia;
 

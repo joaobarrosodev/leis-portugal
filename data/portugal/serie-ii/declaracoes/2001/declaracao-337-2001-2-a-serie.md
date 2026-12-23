@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 337/2001 (2.ª série)
 
-Declaração n.º 337/2001 (2.ª série). - De ter sido declarada nula, por deliberação do conselho de administração do Hospital de Garcia de Orta de 16 de Outubro de 2001, a nomeação na categoria de chefe de serviço de medicina interna da Dr.ª Ana Maria Monteiro Freire Cruz França, em consequência do despacho do Secretário de Estado da Saúde, de 24 de Setembro de 2001, que concedeu provimento ao recurso hierárquico interposto do acto de homologaçlão da lista de classificação final relativa ao concurso aberto para aquela categoria, por aviso publicado no Diário da República, 2.ª série, de 7 de Dezembro de 1999.
+Declaração n.º 337/2001 (2.ª série). - De ter sido declarada nula, por deliberação do conselho de administração do Hospital de Garcia de Orta de 16 de Outubro de 2001, a nomeação na categoria de chefe de serviço de medicina interna da Dr.ª [nome], em consequência do despacho do Secretário de Estado da Saúde, de 24 de Setembro de 2001, que concedeu provimento ao recurso hierárquico interposto do acto de homologaçlão da lista de classificação final relativa ao concurso aberto para aquela categoria, por aviso publicado no Diário da República, 2.ª série, de 7 de Dezembro de 1999.
 
 26 de Outubro de 2001. - A Administradora-Delegada, Margarida Bentes.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Deliberação n.º 2319/2013
 
-Considerando os termos do n.º 2 e 3 do artigo 4.º do Regimento do Conselho Geral foi nomeado 1.º vogal, Maria Margarida Ferreira Marques a quem incube substituir o Presidente nas ausências e impedimentos, assumindo a qualidade de Vice-Presidente.
+Considerando os termos do n.º 2 e 3 do artigo 4.º do Regimento do Conselho Geral foi nomeado 1.º vogal, [nome] a quem incube substituir o Presidente nas ausências e impedimentos, assumindo a qualidade de Vice-Presidente.
 
-Foi nomeado 2.º vogal, Fernando Luís Lopes Machado a quem incube apoiar o Presidente na preparação e condução das reuniões.
+Foi nomeado 2.º vogal, [nome] a quem incube apoiar o Presidente na preparação e condução das reuniões.
 
 27 de novembro de 2013. - O Presidente do Conselho Geral, Carlos Lopes.
 

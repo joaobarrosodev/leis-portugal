@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -181,7 +183,7 @@ Os prestadores de serviços de navegação aérea podem obter orientações sobr
 
 a) Manual de Treino de Factores Humanos (OACI Doc. 9683);
 
-b) Circular da OACI publicada sob a forma de Human Factors Digest;
+b) Circular da OACI publicada sob a forma de [nome];
 
 c) Documentação publicada pelo EUROCONTROL através do HRT;
 

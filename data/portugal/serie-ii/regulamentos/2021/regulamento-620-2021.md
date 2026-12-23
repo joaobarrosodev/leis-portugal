@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -343,7 +345,7 @@ f) Tenha que ser divulgada pelo(s) participante(s), Júri ou Organização no cu
 
 ###### Artigo 12.º — Interpretação, aplicação e força maior
 
-1 - Quaisquer dúvidas relativas à interpretação e aplicação do presente Regulamento são exclusivamente esclarecidas pela Organização, pelo telefone 289 800 097 ou pelo e-mail ideiasemcaixa@ualg.pt.
+1 - Quaisquer dúvidas relativas à interpretação e aplicação do presente Regulamento são exclusivamente esclarecidas pela Organização, pelo telefone [número] ou pelo e-mail ideiasemcaixa@ualg.pt.
 
 2 - Os vencedores devem dar início ao usufruto dos prémios do n.º 2 do artigo 7.º no prazo de 12 (doze) meses após a data de divulgação dos mesmos, sob pena deste direito caducar.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 # Deliberação n.º 1717/2007
 
-Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 1 de Agosto de 2007, foram Sílvia Maria Galeano dos Santos e Paula Suzana Lopes Craveiro, assistentes administrativas do quadro do pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nomeadas na categoria de assistente administrativo principal do mesmo quadro de pessoal, remuneradas pelo escalão 1, índice 222, com efeitos à data da deliberação do conselho directivo, considerando-se exoneradas do anterior lugar a partir da data da aceitação do novo lugar. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 1 de Agosto de 2007, foram [nome], assistentes administrativas do quadro do pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nomeadas na categoria de assistente administrativo principal do mesmo quadro de pessoal, remuneradas pelo escalão 1, índice 222, com efeitos à data da deliberação do conselho directivo, considerando-se exoneradas do anterior lugar a partir da data da aceitação do novo lugar. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 13 de Agosto de 2007. - A Directora, Isabel Grilo.

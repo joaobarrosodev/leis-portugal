@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 103/2002
 
-Deliberação n.º 103/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela LABESFAL - Laboratórios Almiro, S. A., de harmonização de datas de autorização de introdução no mercado do medicamento Cefalminb, pó para solução injectável IM/VI, 500 mg e 1000 mg, pó e solvente para solução injectável IM, 1000 mg e pó para solução para perfusão, 2000 mg, AIM de 30 de Maio de 1997, que consiste na renúncia a parte do prazo de validade daquela autorização. Em conformidade, a autorização de introdução no mercado do medicamento indicado será válida até 30 de Abril de 2002, devendo a LABESFAL - Laboratórios Almiro, S. A., requerer a sua renovação, nos termos do artigo 13.º citado, até 30 de Janeiro de 2002, sob pena de caducidade.
+Deliberação n.º 103/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela LABESFAL - [nome], S. A., de harmonização de datas de autorização de introdução no mercado do medicamento Cefalminb, pó para solução injectável IM/VI, 500 mg e 1000 mg, pó e solvente para solução injectável IM, 1000 mg e pó para solução para perfusão, 2000 mg, AIM de 30 de Maio de 1997, que consiste na renúncia a parte do prazo de validade daquela autorização. Em conformidade, a autorização de introdução no mercado do medicamento indicado será válida até 30 de Abril de 2002, devendo a LABESFAL - [nome], S. A., requerer a sua renovação, nos termos do artigo 13.º citado, até 30 de Janeiro de 2002, sob pena de caducidade.
 
 15 de Janeiro de 2002. - O Conselho de Administração: Vasco Maria, presidente. - Rogério Gaspar, vice-presidente. - Emília Alves, vogal.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Portaria n.º 2137/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 Quadro de oficiais ADMAER:
 
-TCOR ADMAER Q 016617-A, José Luís Ferreira Gomes Botelho - EMFA.
+TCOR ADMAER Q [número], [nome] - EMFA.
 
 Conta esta situação desde 7 de Outubro de 2001.
 
-8 de Outubro de 2001. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director de Pessoal, interino, Jorge Manuel Antunes de Andrade, COR/PILAV.
+8 de Outubro de 2001. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director de Pessoal, interino, [nome], COR/PILAV.

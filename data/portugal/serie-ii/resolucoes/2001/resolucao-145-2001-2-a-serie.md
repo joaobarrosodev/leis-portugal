@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 1 - Autorizar a Direcção-Geral do Património, ao abrigo do n.º 2 do artigo 1.º do [Decreto-Lei n.º 27/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-1979-393642), de 22 de Fevereiro, com a redacção dada pelo [Decreto-Lei n.º 227/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1985-183014), de 4 de Julho, a adquirir, mediante a celebração de um contrato de locação financeira, o imóvel sito em 2012 Massachusetts Avenue N. W. Washington D. C., constituído por um edifício e terreno de 0,22 acres (0,0890 ha), identificados como lote 3 do quadrado 95 nos registos do escritório do agrimensor do distrito de Colúmbia, com dispensa da realização da oferta pública prevista no n.º 3 da [Resolução do Conselho de Ministros n.º 20/83](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/20-1983-308559), de 31 de Janeiro, pela importância global de USD 9 300 000,00, equivalente a PTE 2 074 644 042 (Euro10 348 280,85), correspondente à soma do valor do imóvel de USD 6 800 000,00, equivalente a PTE 1 516 944 030 (Euro7 566 484,92), acrescido de:
 
-a) USD 218 050,00, equivalente a PTE 48 642 595 (Euro242 628,24), para pagamento de impostos, de transferências e de registo "Closing Coats";
+a) USD 218 050,00, equivalente a PTE 48 642 595 (Euro242 628,24), para pagamento de impostos, de transferências e de registo "[nome]";
 
 b) USD 2 000 000,00, equivalente a PTE 446 160 009 (Euro2 225 436,74), para obras de renovação;
 

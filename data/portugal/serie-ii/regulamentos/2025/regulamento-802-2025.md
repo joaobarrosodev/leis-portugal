@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 A ISLA - Santarém, Educação e Cultura, Sociedade Unipessoal, L.da, Entidade Instituidora do ISLA Santarém - Instituto Politécnico, nos termos do n.º 4 do artigo 40.º-F do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387) de 2 de março, na sua redação atual, procede à publicação do Regulamento dos Cursos Técnicos Superiores Profissionais.
 
-2 de junho de 2025. - O Gerente, Manuel de Almeida Damásio.
+2 de junho de 2025. - O Gerente, [nome].
 
 Regulamento dos Cursos Técnicos Superiores Profissionais
 

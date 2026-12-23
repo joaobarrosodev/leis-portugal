@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Ao abrigo da alínea h) do n.º 1 do artigo 4.º do [Decreto-Lei n.º 162/2007](
 
 Onde se lê:
 
-«Maria Rosário Carvalho Pato Silva Ferreira, Directora da Escola Secundária de Pedro, nomeia para o cargo de Adjunta da Directora, ao abrigo do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, Isaura Augusta Matos Henriques Antunes, com início no dia 15 de Junho de 2009.»
+«[nome], Directora da Escola Secundária de Pedro, nomeia para o cargo de Adjunta da Directora, ao abrigo do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, [nome], com início no dia 15 de Junho de 2009.»
 
 deve ler-se:
 
-«Maria do Rosário de Carvalho Pato e Silva Ferreira, Directora da Escola Secundária de Pedro Alexandrino, nomeia para o cargo de Adjunta da Directora, ao abrigo do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, Isaura Augusta de Matos Henriques Antunes, com início no dia 15 de Junho de 2009.»
+«[nome], Directora da Escola Secundária de Pedro Alexandrino, nomeia para o cargo de Adjunta da Directora, ao abrigo do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, [nome], com início no dia 15 de Junho de 2009.»
 
 24 de Agosto de 2009. - A Directora, Maria do Rosário de Carvalho Pato e Silva Ferreira.
 

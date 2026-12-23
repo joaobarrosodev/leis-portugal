@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:865809612:por
 title: Deliberação n.º 694/2024
 short_title: null
-summary: Renovação da designação da coordenadora de equipa de projeto do Programa Regional de Lisboa 2030, Carla Maria Escudero
-  Antunes.
+summary: Renovação da designação da coordenadora de equipa de projeto do Programa Regional de Lisboa 2030, [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +122,7 @@ Nos termos do disposto no n.º 22 da RCM n.º 14/2023, de 10 de fevereiro, aos c
 
 Assim, nos termos do n.º 10 do citado artigo 14.º do DL n.º 5/2023, de 25 de janeiro, a Comissão Diretiva da autoridade de gestão do Programa Operacional Regional de Lisboa 2030, reunida em 13 de dezembro de 2023, deliberou o seguinte:
 
-1 - Renovar a designação da coordenadora de equipa de projeto do Programa Regional de Lisboa 2030, Carla Maria Escudero Antunes, na sequência da consolidação de mobilidade na categoria em lugar do mapa de pessoal da CCDR LVT, I. P.;
+1 - Renovar a designação da coordenadora de equipa de projeto do Programa Regional de Lisboa 2030, [nome], na sequência da consolidação de mobilidade na categoria em lugar do mapa de pessoal da CCDR LVT, I. P.;
 
 2 - A coordenadora mantém o reporte à Comissão Diretiva e o exercício de funções na área de comunicação para o encerramento do Programa Operacional Lisboa 2020 e implementação do Programa Lisboa 2030, bem como para apoio às demais tarefas de encerramento e arranque dos supra aludidos períodos de programação, remunerada pelo montante equivalente ao nível 53 da Tabela Remuneratória Única dos trabalhadores que exercem funções públicas, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua atual redação;
 

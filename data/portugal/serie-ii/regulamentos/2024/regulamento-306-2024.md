@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:856212803:por
 title: Regulamento n.º 306/2024
 short_title: null
-summary: Aprova o Regulamento do Prémio Literário Irene Lisboa.
+summary: Aprova o Regulamento do Prémio Literário [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Regulamento n.º 306/2024
 
-Regulamento do Prémio Literário Irene Lisboa
+Regulamento do Prémio Literário [nome]
 
 Carlos Manuel Jorge Alves, Vice-Presidente, em substituição do Presidente da Câmara Municipal de Arruda dos Vinhos
 
@@ -104,9 +106,9 @@ Regulamento
 
 Preâmbulo
 
-A língua e a literatura portuguesas constituem veículos privilegiados da nossa identidade e cultura. Através das mesmas é reconhecida a universalidade do nosso povo. Também às autarquias, cabe a sua preservação e proliferação. Neste âmbito, o Município de Arruda dos Vinhos promove o concurso literário Irene Lisboa, destinado a galardoar trabalhos de reconhecida qualidade, nas áreas de conto, poesia ou pedagogia.
+A língua e a literatura portuguesas constituem veículos privilegiados da nossa identidade e cultura. Através das mesmas é reconhecida a universalidade do nosso povo. Também às autarquias, cabe a sua preservação e proliferação. Neste âmbito, o Município de Arruda dos Vinhos promove o concurso literário [nome], destinado a galardoar trabalhos de reconhecida qualidade, nas áreas de conto, poesia ou pedagogia.
 
-A escolha da Patrona do concurso deve-se à importância do nome, da obra e do contributo de Irene Lisboa no contexto da Literatura e da Pedagogia em Portugal, e porque Arruda dos Vinhos é o concelho da sua naturalidade.
+A escolha da Patrona do concurso deve-se à importância do nome, da obra e do contributo de [nome] no contexto da Literatura e da Pedagogia em Portugal, e porque Arruda dos Vinhos é o concelho da sua naturalidade.
 
 Nos termos do disposto no artigo 98.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que aprovou o novo Código do Procedimento Administrativo, procedeu-se à publicação do início do procedimento de elaboração e participação, na internet, no sítio do Município de Arruda dos Vinhos, não tendo daí resultado qualquer apresentação de contributos ou constituição de interessados para a elaboração do presente regulamento.
 
@@ -116,7 +118,7 @@ O presente regulamento foi aprovado nos termos do disposto na alínea g) do n.º
 
 ###### Artigo 1.º — Âmbito
 
-O presente regulamento estabelece as condições e os critérios do Prémio Literário Irene Lisboa.
+O presente regulamento estabelece as condições e os critérios do Prémio Literário [nome].
 
 ###### Artigo 2.º — Objetivos
 
@@ -124,7 +126,7 @@ São objetivos deste concurso:
 
 a) Galardoar obras de reconhecida qualidade;
 
-b) Divulgar o nome de Irene Lisboa, promovendo o interesse pela sua obra;
+b) Divulgar o nome de [nome], promovendo o interesse pela sua obra;
 
 c) Valorizar a Língua Portuguesa;
 
@@ -134,7 +136,7 @@ e) Valorizar a expressão literária.
 
 ###### Artigo 3.º — Periodicidade e Modalidades
 
-O Prémio Literário Irene Lisboa galardoará anualmente, e de forma alternada, obras publicadas nas seguintes modalidades:
+O Prémio Literário [nome] galardoará anualmente, e de forma alternada, obras publicadas nas seguintes modalidades:
 
 a) Conto
 
@@ -152,7 +154,7 @@ c) Pedagogia
 
 ###### Artigo 5.º — Formalização das Candidaturas
 
-1 - De cada obra concorrente, deverão ser enviados cinco exemplares para a Biblioteca Municipal Irene Lisboa (rua Cândido dos Reis, n.º 69, 2630-233, Arruda dos Vinhos), mencionando a candidatura ao Prémio Literário Irene Lisboa.
+1 - De cada obra concorrente, deverão ser enviados cinco exemplares para a Biblioteca Municipal Irene Lisboa (rua [nome], n.º 69, 2630-233, Arruda dos Vinhos), mencionando a candidatura ao Prémio Literário [nome].
 
 2 - As obras deverão ser enviadas até ao dia 20 de dezembro do ano anterior a que respeita o concurso.
 
@@ -186,7 +188,7 @@ Os casos omissos no presente Regulamento são resolvidos por despacho do Preside
 
 ###### Artigo 11.º — Revogação
 
-Com a entrada em vigor do presente Regulamento, fica revogado o anterior Regulamento do Prémio Literário Irene Lisboa, aprovado em Assembleia Municipal de 08/09/2014.
+Com a entrada em vigor do presente Regulamento, fica revogado o anterior Regulamento do Prémio Literário [nome], aprovado em Assembleia Municipal de 08/09/2014.
 
 ###### Artigo 12.º — Entrada em Vigor
 

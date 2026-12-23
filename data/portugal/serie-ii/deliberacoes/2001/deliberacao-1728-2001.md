@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1728/2001
 
-Deliberação n.º 1728/2001. - A firma Rhône-Poulenc Rorer, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Loperan, cápsula dura de 2 mg, concedida em 22 de Agosto de 1978, consubstanciada na autorização com os registos n.os 9479402 e 9479410.
+Deliberação n.º 1728/2001. - A firma [nome], Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Loperan, cápsula dura de 2 mg, concedida em 22 de Agosto de 1978, consubstanciada na autorização com os registos n.os 9479402 e 9479410.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Loperan, cápsula dura de 2 mg, nas apresentações de blister de 10 unidades e de blister de 20 unidades.
 
-Assim, a pedido da sociedade Rhône-Poulenc Rorer, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho da administração do INFARMED delibera revogar a AIM do medicamento Loperan, cápsula dura de 2 mg, consubstanciada nos registos n.os 9479402 e 9479410, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade [nome], Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho da administração do INFARMED delibera revogar a AIM do medicamento Loperan, cápsula dura de 2 mg, consubstanciada nos registos n.os 9479402 e 9479410, e anular os respectivos registos no INFARMED.
 
 17 de Setembro de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

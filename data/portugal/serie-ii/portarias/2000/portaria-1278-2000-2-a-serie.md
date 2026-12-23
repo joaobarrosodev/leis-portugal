@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Portaria n.º 1278/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exérc
 
 Passagem à situação de reseva:
 
-SAJ INF 09814367, José Alberto da Cunha Pereira - nos termos da alínea c) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 5 de Junho de 2000, fica com a remuneração mensal de 296 079$00. Conta 43 anos, 4 meses e 27 dias de serviço, nos termos do artigo 45.º do EMFAR.
+SAJ INF [número], [nome] - nos termos da alínea c) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 5 de Junho de 2000, fica com a remuneração mensal de 296 079$00. Conta 43 anos, 4 meses e 27 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
-30 de Junho de 2000. - Por delegação do Chefe do Estado-Maior do Exército, o Ajudante-General, José Pedro da Cruz, tenente-general.
+30 de Junho de 2000. - Por delegação do Chefe do Estado-Maior do Exército, o Ajudante-General, [nome], tenente-general.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação (extrato) n.º 498/2022
 
-Por deliberação do Plenário Ordinário do Conselho Superior da Magistratura, de 5 de abril de 2022, foi o Exmo. Senhor Juiz Desembargador do Tribunal da Relação do Porto, Dr. João Pedro Nunes Maldonado, nomeado como inspetor judicial do Conselho Superior da Magistratura, em comissão de serviço ordinária, de natureza judicial, por um período de três anos, nos exatos termos dos artigos 61.º, n.º 2, alínea b) e 63.º, n.º 1 do Estatuto dos Magistrados Judiciais, na redação introduzida pela [Lei n.º 67/2019](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), de 27 de agosto, com efeitos a partir de 1 de maio de 2022.
+Por deliberação do Plenário Ordinário do Conselho Superior da Magistratura, de 5 de abril de 2022, foi o Exmo. Senhor Juiz Desembargador do Tribunal da Relação do Porto, Dr. [nome], nomeado como inspetor judicial do Conselho Superior da Magistratura, em comissão de serviço ordinária, de natureza judicial, por um período de três anos, nos exatos termos dos artigos 61.º, n.º 2, alínea b) e 63.º, n.º 1 do Estatuto dos Magistrados Judiciais, na redação introduzida pela [Lei n.º 67/2019](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), de 27 de agosto, com efeitos a partir de 1 de maio de 2022.
 
-11 de abril de 2022. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+11 de abril de 2022. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome].
 
 315220883

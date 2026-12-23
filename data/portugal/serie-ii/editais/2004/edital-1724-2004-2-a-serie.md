@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,13 +154,13 @@ d) Experiência de docência no ensino superior artístico.
 
 11 - O júri é constituído por:
 
-Presidente - Prof. Doutor Joaquim Manuel Lima de Carvalho, professor catedrático desta Faculdade.
+Presidente - Prof. [nome], professor catedrático desta Faculdade.
 
 Vogais:
 
-Prof.ª Doutora Isabel Maria Sabino Correia, professora associada desta Faculdade.
+Prof.ª [nome], professora associada desta Faculdade.
 
-Prof.ª Doutora Maria Matilde Marçalo Sousa Barrocas, professora associada desta Faculdade.
+Prof.ª [nome], professora associada desta Faculdade.
 
 12 - O presidente do júri será substituído, nas suas ausências e impedimentos, pelo 1.º vogal efectivo.
 

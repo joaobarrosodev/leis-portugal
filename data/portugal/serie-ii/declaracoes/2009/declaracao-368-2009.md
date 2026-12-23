@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1423705:por
 title: Declaração n.º 368/2009
 short_title: null
-summary: Punido com a pena disciplinar de reforma compulsiva, o Soldado n.º 2041164 - Carlos Miguel Rodrigues Lourenço, do
-  Comando Territorial de Braga
+summary: Punido com a pena disciplinar de reforma compulsiva, o Soldado n.º [número] - [nome], do Comando Territorial de Braga
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Declaração n.º 368/2009
 
-Por despacho de do Secretário de Estado da Administração Interna, de 7 de Setembro de 2009, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do Dever de Zelo e Dever de Isenção, previstos respectivamente no n.º 1, na alínea b), do n.º 2, do artigo 12.º, do n.º 1, do artigo 13.º ambos do Regulamento de Disciplina da Guarda, conjugados com o n.º 1, do artigo 8.º e n.º 1, do artigo 10.º, ambos do Estatuto dos Militares da GNR, o Soldado n.º 2041164 - Carlos Miguel Rodrigues Lourenço, do Comando Territorial de Braga da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
+Por despacho de do Secretário de Estado da Administração Interna, de 7 de Setembro de 2009, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do Dever de Zelo e Dever de Isenção, previstos respectivamente no n.º 1, na alínea b), do n.º 2, do artigo 12.º, do n.º 1, do artigo 13.º ambos do Regulamento de Disciplina da Guarda, conjugados com o n.º 1, do artigo 8.º e n.º 1, do artigo 10.º, ambos do Estatuto dos Militares da GNR, o Soldado n.º [número] - [nome], do Comando Territorial de Braga da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
 
 18 de Setembro de 2009. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, tenente-coronel de infantaria.
 

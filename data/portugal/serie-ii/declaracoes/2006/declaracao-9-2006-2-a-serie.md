@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Declaração n.º 9/2006 (2.ª série)
 
-Declaração n.º 9/2006 (2.ª série). - Por ter sido publicado com inexactidão o despacho conjunto n.º 1103/2005 (2.ª série), no Diário da República, 2.ª série, n.º 249, de 29 de Dezembro de 2005, a p. 18 089, referente à renovação da nomeação, em comissão de serviço, do licenciado António Raul da Costa Tôrres Capaz Coelho, para o cargo de secretário-geral do Ministério da Ciência, Tecnologia e Ensino Superior, rectifica-se que onde se lê "tendo em conta o n.º 3 do artigo 9.º do [Decreto-Lei n.º 205/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2002-657223), de 7 de Outubro" deve ler-se "tendo em conta o n.º 1 do artigo 5.º do [Decreto-Lei n.º 111/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2003-553420), de 4 de Junho".
+Declaração n.º 9/2006 (2.ª série). - Por ter sido publicado com inexactidão o despacho conjunto n.º 1103/2005 (2.ª série), no Diário da República, 2.ª série, n.º 249, de 29 de Dezembro de 2005, a p. 18 089, referente à renovação da nomeação, em comissão de serviço, do licenciado [nome], para o cargo de secretário-geral do Ministério da Ciência, Tecnologia e Ensino Superior, rectifica-se que onde se lê "tendo em conta o n.º 3 do artigo 9.º do [Decreto-Lei n.º 205/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2002-657223), de 7 de Outubro" deve ler-se "tendo em conta o n.º 1 do artigo 5.º do [Decreto-Lei n.º 111/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2003-553420), de 4 de Junho".
 
 2 de Janeiro de 2006. - O Secretário-Geral, António Raul Capaz Coelho.

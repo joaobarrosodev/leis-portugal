@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Para efeitos do disposto nos n.os 2 e 3 do artigo 122.º, do regime jurídico ci
 
 As restantes peças desenhadas que acompanham o PDMS não são alteradas, uma vez que não há qualquer alteração nos limites dos perímetros urbanos.
 
-Mais torna público, que nos termos do artigo 94.º e do n.º 2 do artigo 193.º, ambos do RJIGT, a quinta correção material ao PDMS fica disponível nos sítios eletrónicos, respetivamente do Município de Sernancelhe e do Sistema Nacional de Informação Territorial (SNIT), através da ligação eletrónica a esse portal, assim como na Divisão Técnica de Obras e Urbanismo, localizada no edifício dos Paços do Concelho, sito na rua Dr. Oliveira Serrão, Sernancelhe.
+Mais torna público, que nos termos do artigo 94.º e do n.º 2 do artigo 193.º, ambos do RJIGT, a quinta correção material ao PDMS fica disponível nos sítios eletrónicos, respetivamente do Município de Sernancelhe e do Sistema Nacional de Informação Territorial (SNIT), através da ligação eletrónica a esse portal, assim como na Divisão Técnica de Obras e Urbanismo, localizada no edifício dos Paços do Concelho, sito na rua Dr. [nome], Sernancelhe.
 
 A quinta correção material ao PDMS entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 

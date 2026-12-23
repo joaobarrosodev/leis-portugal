@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Ajuste directo para a elaboração do projecto de execução da obra da EB 1/ JI
 
 Abertura (Proposta n.º 318/2009)
 
-Foi presente uma proposta referente ao assunto identificado em epígrafe, apresentada pelo Sr. Vereador Gabriel Oliveira, cujo teor se transcreve de seguida:
+Foi presente uma proposta referente ao assunto identificado em epígrafe, apresentada pelo Sr. [nome], cujo teor se transcreve de seguida:
 
 "Considerando que:
 
@@ -123,7 +125,7 @@ Nestes termos, propõe-se que a Câmara Municipal da Amadora delibere:
 
 A presente deliberação, n.º 312/CMA/2009, foi aprovada, por unanimidade, em minuta nos termos do n.º 3 do artigo 92.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na sua actual redacção.
 
-Na votação não estava presente o Sr. Vereador Carlos Reis.
+Na votação não estava presente o Sr. [nome].
 
 7 de Agosto de 2009. - O Presidente da Câmara, Joaquim Moreira Raposo.
 

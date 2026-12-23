@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1064/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 16 de Julho de 2003:
 
-Edite Cristina Marques Lourenço Duarte, técnica superior de 2.ª classe de serviço social do quadro do Centro Distrital de Solidariedade e Segurança Social - nomeada técnica superior de 2.ª classe da carreira técnica superior de serviço social, escalão 2, índice 415, do quadro do Hospital de D. Estefânia.
+[nome], técnica superior de 2.ª classe de serviço social do quadro do Centro Distrital de Solidariedade e Segurança Social - nomeada técnica superior de 2.ª classe da carreira técnica superior de serviço social, escalão 2, índice 415, do quadro do Hospital de D. Estefânia.
 
 25 de Julho de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

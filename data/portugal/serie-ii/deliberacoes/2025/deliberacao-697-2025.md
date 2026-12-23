@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ a) O artigo 8.º do Regulamento passa a ter a seguinte redação:
 
 Utilização de recinto desportivo
 
-1 - A Junta de Freguesia da Ajuda tem a gestão do recinto Polidesportivo “Eduardo Bairrada”.
+1 - A Junta de Freguesia da Ajuda tem a gestão do recinto Polidesportivo “[nome]”.
 
 2 - As taxas a pagar pela utilização do recinto desportivo estão previstas no anexo III ao presente Regulamento.
 

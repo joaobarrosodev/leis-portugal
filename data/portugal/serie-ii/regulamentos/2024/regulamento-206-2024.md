@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,7 +143,7 @@ Estrutura Funcional
 
 2 - São valências da Unidade de Saúde dos SASUTAD, a Psicologia Clínica e a Nutrição Clínica.
 
-3 - Sem prejuízo de outros locais que possam vir a ser definidos, as consultas de Psicologia Clínica e de Nutrição Clínica são disponibilizadas nas instalações da Unidade de Saúde - SASUTAD, sediada na Residência Universitária de Codessais, Rua Diogo Dias Ferreira, 5000-559 Vila Real, em formato presencial. A teleconsulta poderá ocorrer em casos excecionais, devidamente autorizados, desde que requerida pelo utente e respeitando as boas práticas para teleconsulta.
+3 - Sem prejuízo de outros locais que possam vir a ser definidos, as consultas de Psicologia Clínica e de Nutrição Clínica são disponibilizadas nas instalações da Unidade de Saúde - SASUTAD, sediada na Residência Universitária de Codessais, Rua [morada]-559 Vila Real, em formato presencial. A teleconsulta poderá ocorrer em casos excecionais, devidamente autorizados, desde que requerida pelo utente e respeitando as boas práticas para teleconsulta.
 
 4 - As consultas de Medicina Geral e Familiar e de Enfermagem são asseguradas ao abrigo de Acordo Protocolar estabelecido entre a UTAD e o ACES Douro I Marão Douro Norte.
 

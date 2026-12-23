@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:223206714:por
 title: Regulamento n.º 1145/2023
 short_title: null
-summary: Aprovação do Regulamento Geral do Espaço Trancoso Invest
+summary: Aprovação do Regulamento Geral do Espaço [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,21 +101,21 @@ validation:
 
 # Regulamento n.º 1145/2023
 
-Amílcar José Nunes Salvador, Presidente da Câmara Municipal de Trancoso, torna público, no cumprimento do disposto no artigo 139.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que a Assembleia Municipal de Trancoso, aprovou a versão final do «Regulamento Geral do Espaço Trancoso Invest», em sessão de vinte e nove de setembro de dois mil e vinte e três, no âmbito da respetiva competência, conforme o disposto na alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, mediante proposta desta Câmara Municipal, tomada em reunião do dia vinte e seis de setembro do ano dois mil e vinte e três.
+Amílcar José Nunes Salvador, Presidente da Câmara Municipal de Trancoso, torna público, no cumprimento do disposto no artigo 139.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que a Assembleia Municipal de Trancoso, aprovou a versão final do «Regulamento Geral do Espaço [nome]», em sessão de vinte e nove de setembro de dois mil e vinte e três, no âmbito da respetiva competência, conforme o disposto na alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, mediante proposta desta Câmara Municipal, tomada em reunião do dia vinte e seis de setembro do ano dois mil e vinte e três.
 
 O Regulamento foi objeto de consulta pública, enquanto projeto, nos termos do artigo 101.º, do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, materializado através da sua publicação no Diário da República, 2.ª série, número cento e cinquenta e seis, de onze de agosto do ano dois mil e vinte e três, não existindo qualquer apresentação de contributos, pelo que se determina a publicação do presente Regulamento, para entrar em vigor no dia útil imediatamente a seguir à sua publicação no Diário da República.
 
 Para constar e devidos efeitos, será afixado Edital nos Paços do Município, publicado na 2.ª série do Diário da República e no sítio da Internet em www.cm-trancoso.pt.
 
-Regulamento Geral do Espaço Trancoso Invest
+Regulamento Geral do Espaço [nome]
 
 Preâmbulo
 
-O presente Regulamento estabelece as condições para a utilização e todos os procedimentos de todo o funcionamento do espaço Trancoso Invest.
+O presente Regulamento estabelece as condições para a utilização e todos os procedimentos de todo o funcionamento do espaço [nome].
 
-O espaço Trancoso Invest é um edifício vocacionado para a instalação de empresas, que pretendam iniciar ou dar continuidade a uma atividade empresarial, com especial foco no Agroalimentar, turismo e indústrias criativas.
+O espaço [nome] é um edifício vocacionado para a instalação de empresas, que pretendam iniciar ou dar continuidade a uma atividade empresarial, com especial foco no Agroalimentar, turismo e indústrias criativas.
 
-O município de Trancoso pretende, com a abertura do espaço Trancoso Invest, criar as condições técnicas e físicas favoráveis à instalação de novas empresas, daqui resultando um impacto positivo e significativo para o desenvolvimento económico do concelho e da região.
+O município de Trancoso pretende, com a abertura do espaço [nome], criar as condições técnicas e físicas favoráveis à instalação de novas empresas, daqui resultando um impacto positivo e significativo para o desenvolvimento económico do concelho e da região.
 
 Assim, no uso do poder regulamentar conferido às Autarquias locais pelos artigos 112.º e 241.º da Constituição da República Portuguesa, bem como das atribuições que estão cometidas aos Municípios, nos termos do n.º 1 e alínea m) do n.º 2, do artigo 23.º do Regime Jurídico das Autarquias Locais (RJAL), aprovado e publicado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, elaborou-se o presente Regulamento.
 
@@ -121,11 +123,11 @@ Assim, no uso do poder regulamentar conferido às Autarquias locais pelos artigo
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento define as condições para a utilização e todos os procedimentos de funcionamento do espaço Trancoso Invest.
+O presente Regulamento define as condições para a utilização e todos os procedimentos de funcionamento do espaço [nome].
 
 ###### Artigo 2.º — Entidade Gestora e Competências
 
-1 - A Câmara Municipal de Trancoso é a entidade gestora do espaço Trancoso Invest.
+1 - A Câmara Municipal de Trancoso é a entidade gestora do espaço [nome].
 
 2 - Compete à Câmara Municipal de Trancoso, com a faculdade de delegação no Presidente da Câmara e subdelegação em Vereador, nomeadamente:
 
@@ -141,9 +143,9 @@ e) Celebrar protocolos de cooperação empresariais, com «marcas comerciais», 
 
 ###### Artigo 3.º — Objetivo
 
-1 - O espaço Trancoso Invest tem por objetivo apoiar empreendedores e empresários no processo de desenvolvimento sustentado de ideias de negócio - com um foco específico no Agroalimentar, bem como no turismo e indústrias criativas - que contribuam para o desenvolvimento e rejuvenescimento do tecido empresarial do Município de Trancoso;
+1 - O espaço [nome] tem por objetivo apoiar empreendedores e empresários no processo de desenvolvimento sustentado de ideias de negócio - com um foco específico no Agroalimentar, bem como no turismo e indústrias criativas - que contribuam para o desenvolvimento e rejuvenescimento do tecido empresarial do Município de Trancoso;
 
-2 - O espaço Trancoso Invest permite o apoio à instalação de novas empresas, dando-lhes condições técnicas e físicas, facilitando o contacto com um conjunto alargado de entidades parceiras de interesse nas áreas mencionadas anteriormente, designadamente instituições de ensino, investigação e desenvolvimento, com vista a usufruir de vantagens, sinergias e complementaridade.
+2 - O espaço [nome] permite o apoio à instalação de novas empresas, dando-lhes condições técnicas e físicas, facilitando o contacto com um conjunto alargado de entidades parceiras de interesse nas áreas mencionadas anteriormente, designadamente instituições de ensino, investigação e desenvolvimento, com vista a usufruir de vantagens, sinergias e complementaridade.
 
 ### CAPÍTULO II — Localização, instalações, serviços e horário de funcionamento
 
@@ -153,15 +155,15 @@ e) Celebrar protocolos de cooperação empresariais, com «marcas comerciais», 
 
 2 - A utilização dos espaços e dos serviços descritos no presente capítulo são gratuitos durante o período de incubação da empresa, sem prejuízo do disposto no artigo 13.º n.º 3 do presente Regulamento;
 
-3 - Qualquer esclarecimento sobre o funcionamento das instalações e/ou serviços do espaço Trancoso Invest devem ser remetidas através dos seguintes contactos: trancosoinvest@cm-trancoso.pt ou geral@cm-trancoso.pt.
+3 - Qualquer esclarecimento sobre o funcionamento das instalações e/ou serviços do espaço [nome] devem ser remetidas através dos seguintes contactos: trancosoinvest@cm-trancoso.pt ou geral@cm-trancoso.pt.
 
 ###### Artigo 5.º — Localização
 
-1 - As instalações do espaço Trancoso Invest situam-se no Largo do Pelourinho, na Zona Histórica da cidade de Trancoso.
+1 - As instalações do espaço [nome] situam-se no Largo do Pelourinho, na Zona Histórica da cidade de Trancoso.
 
 ###### Artigo 6.º — Instalações e equipamentos de apoio à atividade
 
-1 - O edifício Trancoso Invest é composto pelos seguintes espaços:
+1 - O edifício [nome] é composto pelos seguintes espaços:
 
 a) Espaços de acolhimento empresarial de natureza individual (salas de escritório);
 
@@ -179,7 +181,7 @@ e) Instalações sanitárias;
 
 ###### Artigo 7.º — Serviços de apoio à atividade
 
-1 - As empresas instaladas no espaço Trancoso Invest têm acesso aos seguintes serviços de apoio à atividade:
+1 - As empresas instaladas no espaço [nome] têm acesso aos seguintes serviços de apoio à atividade:
 
 a) Serviços administrativos: receção e encaminhamento de clientes e visitantes; receção e distribuição interna de correspondência postal; reserva de equipamentos e salas;
 
@@ -199,9 +201,9 @@ f) Serviços de impressão e reprodução de documentos.
 
 ###### Artigo 8.º — Horário de Funcionamento
 
-1 - O horário de funcionamento do espaço Trancoso Invest é das 9h às 17.30h, com intervalo de almoço das 12h30 às 14h00, de 2.ª a 6.ª feira;
+1 - O horário de funcionamento do espaço [nome] é das 9h às 17.30h, com intervalo de almoço das 12h30 às 14h00, de 2.ª a 6.ª feira;
 
-2 - O acesso ao espaço Trancoso Invest fora do horário normal de funcionamento, só é permitido aos colaboradores e responsáveis das empresas aí instaladas, devidamente autorizados, devendo, por razões de segurança manter os acessos ao edifício fechados;
+2 - O acesso ao espaço [nome] fora do horário normal de funcionamento, só é permitido aos colaboradores e responsáveis das empresas aí instaladas, devidamente autorizados, devendo, por razões de segurança manter os acessos ao edifício fechados;
 
 3 - As empresas devem indicar à Câmara Municipal de Trancoso a lista atualizada dos seus colaboradores e quais os que podem utilizar a chave do respetivo espaço, sem prejuízo da implementação de acesso através de chave digital;
 
@@ -211,7 +213,7 @@ f) Serviços de impressão e reprodução de documentos.
 
 ###### Artigo 9.º — Candidatos
 
-1 - Com um foco específico na fileira do agroalimentar, turismo e indústrias criativas, ao espaço Trancoso Invest podem candidatar-se os seguintes grupo-alvo:
+1 - Com um foco específico na fileira do agroalimentar, turismo e indústrias criativas, ao espaço [nome] podem candidatar-se os seguintes grupo-alvo:
 
 a) Pessoas singulares que pretendam desenvolver um negócio inovador nas áreas mencionadas, com o intuito de criarem e gerirem as suas próprias start-ups;
 
@@ -245,7 +247,7 @@ f) Plano de Negócios, Estudo de viabilidade técnica-económica-financeira e/ou
 
 4 - A viabilidade e classificação das candidaturas são avaliadas por um júri constituído por 3 elementos designados por despacho do Presidente da Câmara Municipal;
 
-5 - Mediante marcação prévia, através dos contactos disponibilizados no artigo 4.º do presente Regulamento, o candidato poderá realizar uma visita guiada às instalações do espaço Trancoso Invest.
+5 - Mediante marcação prévia, através dos contactos disponibilizados no artigo 4.º do presente Regulamento, o candidato poderá realizar uma visita guiada às instalações do espaço [nome].
 
 ###### Artigo 11.º — Critérios de seleção
 
@@ -296,7 +298,7 @@ Caso sejam evidenciadas políticas que impliquem responsabilidade social, como i
 
 1 - Consideram-se elegíveis os projetos com pontuação superior a 50 pontos;
 
-2 - Os projetos serão selecionados até ao limite da capacidade física do espaço Trancoso Invest, por ordem de classificação;
+2 - Os projetos serão selecionados até ao limite da capacidade física do espaço [nome], por ordem de classificação;
 
 3 - No prazo máximo de 15 dias após a receção das candidaturas, os candidatos serão informados por carta registada da admissão, exclusão ou necessidade de suprimento das mesmas;
 
@@ -322,7 +324,7 @@ Caso sejam evidenciadas políticas que impliquem responsabilidade social, como i
 
 1 - Os espaços individuais destinam-se exclusivamente à instalação dos empreendedores para a realização e execução do seu objeto social ou atividade;
 
-2 - A empresa instalada no edifício do espaço Trancoso Invest, é responsável pela aquisição dos seus equipamentos, materiais e matérias-primas necessárias à prossecução da sua atividade;
+2 - A empresa instalada no edifício do espaço [nome], é responsável pela aquisição dos seus equipamentos, materiais e matérias-primas necessárias à prossecução da sua atividade;
 
 3 - A gestão dos espaços individuais é da inteira responsabilidade dos respetivos empreendedores, bem como a sua manutenção e bom estado de utilização;
 
@@ -336,11 +338,11 @@ Caso sejam evidenciadas políticas que impliquem responsabilidade social, como i
 
 3 - Se a empresa instalada não proceder, no prazo estabelecido, às reparações determinadas pela entidade gestora, esta poderá mandar executar as reparações, exigindo-lhe, de seguida, os custos correspondentes;
 
-4 - A falta de reparação, por parte da empresa instalada, das reparações determinadas nos termos dos números anteriores ou o não pagamento atempado, nos prazos e termos fixados, poderá constituir fundamento para a imediata resolução do contrato de comodato das instalações do espaço Trancoso Invest e consequente entrega das instalações livres de pessoas e bens.
+4 - A falta de reparação, por parte da empresa instalada, das reparações determinadas nos termos dos números anteriores ou o não pagamento atempado, nos prazos e termos fixados, poderá constituir fundamento para a imediata resolução do contrato de comodato das instalações do espaço [nome] e consequente entrega das instalações livres de pessoas e bens.
 
 ###### Artigo 16.º — Desocupação dos espaços
 
-1 - A empresa deverá desocupar o espaço que lhe foi atribuído no edifício do Trancoso Invest quando:
+1 - A empresa deverá desocupar o espaço que lhe foi atribuído no edifício do [nome] quando:
 
 a) Se verificar a infração de qualquer obrigação constante do presente Regulamento ou Contrato de Comodato;
 
@@ -398,7 +400,7 @@ e) A utilizar os espaços cedidos apenas e só para a finalidade e atividade con
 
 f) A não permitir a utilização dos espaços cedidos por elementos estranhos a ela e por outras empresas;
 
-g) A divulgar pelos meios adequados a atividade o espaço Trancoso Invest, junto da população da área do Município de Trancoso e do setor empresarial local e nacional.
+g) A divulgar pelos meios adequados a atividade o espaço [nome], junto da população da área do Município de Trancoso e do setor empresarial local e nacional.
 
 ### CAPÍTULO VI — Disposições finais
 

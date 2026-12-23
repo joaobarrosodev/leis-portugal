@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 392/2006 - AP. - Por deliberação do conselho de administração de 1 de Março de 2006:
 
-Cláudia Patrícia Alexandre Cristóvão Gouveia, interna do internato complementar de pediatria - autorizada a licença parental de dois meses, ao abrigo do n.º 1 do artigo 43.º da [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), de 27 de Agosto, a partir de 1 de Abril de 2006.
+[nome], interna do internato complementar de pediatria - autorizada a licença parental de dois meses, ao abrigo do n.º 1 do artigo 43.º da [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), de 27 de Agosto, a partir de 1 de Abril de 2006.
 
 24 de Março de 2006. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

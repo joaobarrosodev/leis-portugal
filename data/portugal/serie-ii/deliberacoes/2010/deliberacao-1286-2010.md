@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,9 +121,9 @@ Delegação de competências
 
 Considerando:
 
-a) A ausência do Vice-Presidente, Professor Luís Filipe Marinho Lima Santos, nos dias 8 a 16 de Julho de 2010, por motivo de férias;
+a) A ausência do Vice-Presidente, Professor [nome], nos dias 8 a 16 de Julho de 2010, por motivo de férias;
 
-b) A ausência do Vice-Presidente, Professor José Manuel Silva, nos dias 12 a 16 de Julho de 2010, por motivo de baixa médica;
+b) A ausência do Vice-Presidente, Professor [nome], nos dias 12 a 16 de Julho de 2010, por motivo de baixa médica;
 
 c) A ausência do Presidente, Professor Nuno André Oliveira Mangas Pereira, nos dias 15 e 16 de Julho de 2010, por motivos de serviço;
 
@@ -137,7 +139,7 @@ h) O disposto no artigo 23.º do [Decreto-Lei n.º 155/92](https://diariodarepub
 
 i) As normas constantes dos artigos 35.º a 41.º do Código do Procedimento Administrativo;
 
-O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 8 de Julho de 2010, deliberou delegar no Presidente do Instituto Politécnico de Leiria, Professor Nuno André Oliveira Mangas Pereira, no período de 9 a 14 de Julho de 2010, e no Vice-Presidente, Professor João Paulo dos Santos Marques, no período de 15 e 16 de Julho de 2010, a competência para autorizar despesas e pagamentos até ao limite legalmente atribuído ao Conselho de Gestão.
+O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 8 de Julho de 2010, deliberou delegar no Presidente do Instituto Politécnico de Leiria, Professor Nuno André Oliveira Mangas Pereira, no período de 9 a 14 de Julho de 2010, e no Vice-Presidente, Professor [nome], no período de 15 e 16 de Julho de 2010, a competência para autorizar despesas e pagamentos até ao limite legalmente atribuído ao Conselho de Gestão.
 
 A presente deliberação produz efeitos desde a data da sua assinatura.
 

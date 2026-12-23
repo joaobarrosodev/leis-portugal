@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1574/2002 - AP. - Por deliberação dos conselhos de administração do Hospital Distrital da Figueira da Foz e do Centro Regional de Oncologia de Coimbra e por despacho autorizador do presidente do conselho de administração da Administração Regional de Saúde de Coimbra de 14 de Junho de 2002:
 
-Autorizada a permuta entre as enfermeiras Catarina Alexandra Rodrigues Domingues Silva, do quadro de pessoal do Centro Regional de Oncologia de Coimbra, e Helena Veríssimo Mendes, do quadro de pessoal do Hospital Distrital da Figueira da Foz, com efeitos a 4 de Julho de 2002. (Não carece de visto do Tribunal de Contas.)
+Autorizada a permuta entre as enfermeiras [nome], do quadro de pessoal do Centro Regional de Oncologia de Coimbra, e [nome], do quadro de pessoal do Hospital Distrital da Figueira da Foz, com efeitos a 4 de Julho de 2002. (Não carece de visto do Tribunal de Contas.)
 
 28 de Junho de 2002. - O Presidente do Conselho de Administração, Fernando Alberto Gonçalves Pereira.

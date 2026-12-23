@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:905324290:por
 title: Deliberação n.º 143/2025
 short_title: null
-summary: Delegação de competências do conselho de gestão nos vogais Prof. Doutor José Luís Zêzere e Prof. Doutor Ricardo Garcia.
+summary: Delegação de competências do conselho de gestão nos vogais Prof. [nome]. Doutor [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 O Conselho de Gestão do Instituto de Geografia e Ordenamento do Território da Universidade de Lisboa, deliberou por unanimidade na sua reunião de 20 de janeiro de 2025, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro:
 
-1 - Autorizar a realização de despesas no âmbito da investigação até ao montante de €5.000,00 (cinco mil euros) no vogal José Luis Zêzere, diretor do Centro de Estudos Geográficos;
+1 - Autorizar a realização de despesas no âmbito da investigação até ao montante de €5.000,00 (cinco mil euros) no vogal [nome], diretor do Centro de Estudos Geográficos;
 
-2 - Autorizar a realização de despesas no âmbito do Ensino até ao montante de €5.000,00 (cinco mil euros) no vogal Ricardo Garcia, Vice-Presidente do IGOT;
+2 - Autorizar a realização de despesas no âmbito do Ensino até ao montante de €5.000,00 (cinco mil euros) no vogal [nome], Vice-Presidente do IGOT;
 
 3 - Determinar que todas as ordens de pagamento que se enquadrem no âmbito da presente delegação de competências devem, obrigatoriamente, ser assinadas em conjunto, por no mínimo de dois vogais do Conselho de Gestão.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ validation:
 
 # Regulamento n.º 494/2010
 
-Na falta do Presidente da Câmara Municipal de Albufeira, o Vice-Presidente Dr. José Carlos Martins Rolo.
+Na falta do Presidente da Câmara Municipal de Albufeira, o Vice-Presidente Dr. [nome].
 
 Faz público, no uso das competências que lhe são atribuídas pela alínea v) do n.º 1 do artº. 68º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a nova redacção conferida pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro e para cumprimento do disposto no n.º 1 do artº 91º do mesmo diploma que, em reunião de Câmara realizada no dia 18 de Maio do corrente ano, foi deliberado,
 
@@ -132,7 +134,7 @@ No uso da competência que está cometida às câmaras municipais, nos termos do
 
 Para constar e devidos efeitos se publica o presente regulamento, cujo edital vai ser afixado nos locais de costume e na página da Internet do Município.
 
-Paços do Município de Albufeira, aos 24 do mês de Maio de 2010. - Na falta do Presidente da Câmara, o Vice-Presidente, Dr. José Carlos Martins Rolo.
+Paços do Município de Albufeira, aos 24 do mês de Maio de 2010. - Na falta do Presidente da Câmara, o Vice-Presidente, Dr. [nome].
 
 Regulamento Tarifário da Prestação dos Serviços de Abastecimento de Água, Colecta de Águas Residuais e Recolha de Resíduos Sólidos do Município de Albufeira para o Ano de 2010.
 

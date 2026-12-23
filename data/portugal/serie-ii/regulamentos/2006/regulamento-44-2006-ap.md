@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Proposta de Regulamento de Apoio Social e Incentivo à Fixação de Pessoas e Fa
 
 Considerando que é cada vez mais imprescindível a intervenção dos municípios no âmbito da acção social, com vista, por um lado, à progressiva inserção social e melhoria das condições de vida dos estratos sociais mais carenciados ou dependentes e, por outro, à fixação da população num território com tendência para o despovoamento, o Município de Manteigas pretende implementar medidas de apoio social e incentivo à fixação de pessoas e famílias do concelho.
 
-Assim, o município irá continuar a actuar ao nível da acção social e da educação, no sentido de promover melhores condições de vida aos indivíduos e às famílias, como vem acontecendo há já alguns anos, através de várias medidas e acções de que são exemplo o Cartão Municipal do Idoso e o Cartão Júnior Municipal, que contempla a atribuição de bolsas de estudo para a frequência do ensino superior, e os apoios concedidos ao nível da habitação social, através do Programa Especial de Recuperação de Imóveis Degradados (PERID) e do Programa de Apoio à Pintura de Fachada (PAPF), bem como do Programa de Apoio à Fixação de Empresas, ao Emprego e ao Investimento.
+Assim, o município irá continuar a actuar ao nível da acção social e da educação, no sentido de promover melhores condições de vida aos indivíduos e às famílias, como vem acontecendo há já alguns anos, através de várias medidas e acções de que são exemplo o Cartão Municipal do Idoso e o Cartão [nome], que contempla a atribuição de bolsas de estudo para a frequência do ensino superior, e os apoios concedidos ao nível da habitação social, através do Programa Especial de Recuperação de Imóveis Degradados (PERID) e do Programa de Apoio à Pintura de Fachada (PAPF), bem como do Programa de Apoio à Fixação de Empresas, ao Emprego e ao Investimento.
 
 Ambiciona-se com as presentes medidas desenvolver uma acção social ainda mais activa, tendo subjacentes princípios como o reconhecimento da igualdade de oportunidades, forma de combater as desigualdades sociais e económicas, a lógica da responsabilidade e o desenvolvimento de medidas territoriais que potenciem os recursos e as competências locais.
 
@@ -140,7 +142,7 @@ c) Que forneçam todos os meios legais de prova actualizados que lhes sejam soli
 
 1 - A atribuição de auxílio económico para aquisição de manuais escolares diz respeito aos alunos dos escalões A e B do 1.º Ciclo do Ensino Básico.
 
-2 - Os custos dos manuais escolares dos alunos do 1.º CEB, inseridos no escalão A, serão integralmente suportados pelo município e os dos alunos, inseridos no escalão B, serão comparticipados em 50%, de acordo com a relação de auxílios económicos, remetida pelo Agrupamento de Escolas de Manteigas, no início de cada ano lectivo.
+2 - Os custos dos manuais escolares dos alunos do 1.º CEB, inseridos no escalão A, serão integralmente suportados pelo município e os dos alunos, inseridos no escalão B, serão comparticipados em 50%, de acordo com a relação de auxílios económicos, remetida pelo Agrupamento de Escolas [nome], no início de cada ano lectivo.
 
 3 - Os encarregados de educação, cujos educandos se encontrem inseridos nos escalões A e B, deverão requerer o auxílio no Gabinete de Acção Social, Educação e Saúde da Câmara Municipal de Manteigas, até ao dia 30 de Setembro de cada ano civil, apresentando os comprovativos das despesas com os manuais escolares.
 
@@ -170,7 +172,7 @@ a) Diploma e prémio surpresa;
 
 b) Entrada gratuita, durante um ano, em todas as infra-estruturas geridas pela Câmara e eventos da sua iniciativa.
 
-c) Aquisição de livros na Feira do Livro de Manteigas até 50 euros por aluno.
+c) Aquisição de livros na Feira do Livro [nome] até 50 euros por aluno.
 
 3 - Para efeitos de atribuição dos prémios escolares, a Câmara Municipal solicitará, em tempo útil, a informação necessária aos estabelecimentos de ensino do concelho.
 

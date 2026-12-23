@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -175,7 +177,7 @@ e) Caixas de correio postal para uso das organizações sem fins lucrativos que 
 
 f) Endereços eletrónicos para uso das organizações sem fins lucrativos que tenham a sua sede social nas Freguesias da Charneca de Caparica e da Sobreda ou nelas desenvolvam atividades de natureza social ou académica.
 
-2 - O espaço multiusos está situado na Praceta do Vale Linhoso, n.º 2 - B, Sobreda, e disponibiliza:
+2 - O espaço multiusos está situado na Praceta [morada] - B, Sobreda, e disponibiliza:
 
 a) Uma sala para reuniões, para uso coletivo, até ao máximo de 4 pessoas;
 

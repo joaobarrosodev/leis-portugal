@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -592,11 +594,11 @@ O MMC não se responsabiliza pelos danos ou furto de peças expostas, devendo os
 
 5 - Nos casos previstos no n.º 3 do presente artigo cabe ao proponente a assunção dos encargos relativos ao seguro.
 
-### CAPÍTULO VII — Centro de Documentação Margarida Ribeiro
+### CAPÍTULO VII — Centro de Documentação [nome]
 
 ###### Artigo 33.º — Definição
 
-1 - Ao Centro de Documentação foi atribuído o nome de Margarida Ribeiro, investigadora e precursora no estudo da história local.
+1 - Ao Centro de Documentação foi atribuído o nome de [nome], investigadora e precursora no estudo da história local.
 
 2 - O Centro de Documentação aglutina toda a informação que resulta da investigação do MMC, bem como a documentação, independentemente do seu suporte, que sobre o Concelho exista ou venha a fazer-se, e também a documentação que, não tendo a ver direta ou indiretamente com o Concelho, possa ser considerada potenciadora do conhecimento sobre aspetos ligados à investigação sobre Coruche.
 
@@ -686,13 +688,13 @@ Período de inverno: 9 h 30 m às 13 h e 14 h 30 m às 17 h.
 
 6 - As importâncias a pagar pela utilização das imagens de espécimes do MMC atende à finalidade a que as mesmas se destinam e são cobradas no Balcão Único, após a concessão de autorização, e anteriormente à cedência, nos termos da Tabela de Taxas da CMC.
 
-### CAPÍTULO VIII — Auditório José Labaredas
+### CAPÍTULO VIII — Auditório [nome]
 
 ###### Artigo 40.º — Objeto
 
-1 - Ao auditório do MMC foi atribuído o nome de José Labaredas, promotor da cultura coruchense.
+1 - Ao auditório do MMC foi atribuído o nome de [nome], promotor da cultura coruchense.
 
-2 - O Auditório José Labaredas comporta 78 lugares sentados e destina-se fundamentalmente a apoiar atividades culturais e educativas promovidas pelo MMC, pela Câmara Municipal e ações realizadas por outras entidades, as quais sejam consideradas pelo Presidente da Câmara de interesse para o Município.
+2 - O Auditório [nome] comporta 78 lugares sentados e destina-se fundamentalmente a apoiar atividades culturais e educativas promovidas pelo MMC, pela Câmara Municipal e ações realizadas por outras entidades, as quais sejam consideradas pelo Presidente da Câmara de interesse para o Município.
 
 3 - Pode ser também usado por outras entidades em ações que, pelo seu conteúdo ou modo de execução, não contrariem os objetivos da instituição municipal, não ofereçam riscos à segurança do património guardado no MMC, nem impliquem encargos a suportar direta ou indiretamente pela Câmara, salvo em casos que esta, por decisão expressa, considere justificados.
 

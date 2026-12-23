@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,15 +119,15 @@ As normas constantes dos artigos 44.º a 50.º do Código do Procedimento Admini
 
 O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 5 de junho de 2025, delibera:
 
-1 - Delegar no diretor da Escola Superior de Educação e Ciências Sociais, de Leiria, Professor José Carlos Laranjo Marques, com a faculdade de subdelegar, a competência para autorizar a aquisição de bens e serviços enquadráveis no fundo de maneio da respetiva escola.
+1 - Delegar no diretor da Escola Superior de Educação e Ciências Sociais, de Leiria, Professor [nome], com a faculdade de subdelegar, a competência para autorizar a aquisição de bens e serviços enquadráveis no fundo de maneio da respetiva escola.
 
-2 - Delegar no diretor da Escola Superior de Educação e Ciências Sociais, de Leiria, Professor José Carlos Laranjo Marques, com a faculdade de subdelegar, a movimentação das contas bancárias abertas em nome do Instituto Politécnico de Leiria e afetas ao respetivo fundo de maneio.
+2 - Delegar no diretor da Escola Superior de Educação e Ciências Sociais, de Leiria, Professor [nome], com a faculdade de subdelegar, a movimentação das contas bancárias abertas em nome do Instituto Politécnico de Leiria e afetas ao respetivo fundo de maneio.
 
 3 - Nos termos do n.º 3 do artigo 42.º do CPA, a presente delegação é extensiva aos subdiretores da escola, quando no exercício de funções em regime de suplência.
 
 4 - A delegação de competências é efetuada sem prejuízo dos poderes de avocação e superintendência, devendo os atos praticados ao abrigo desta deliberação fazer menção do uso da competência delegada, nos termos do artigo 48.º do CPA.
 
-5 - Consideram-se ratificados todos os atos praticados, no âmbito dos poderes agora delegados, pelo diretor da ESECS, Professor José Carlos Laranjo Marques, desde a data da posse, a 7 de maio de 2025, até à publicação da presente deliberação no Diário da República.
+5 - Consideram-se ratificados todos os atos praticados, no âmbito dos poderes agora delegados, pelo diretor da ESECS, Professor [nome], desde a data da posse, a 7 de maio de 2025, até à publicação da presente deliberação no Diário da República.
 
 5 de junho de 2025. - O Conselho de Gestão: Carlos Manuel da Silva Rabadão, presidente - Pedro António Amado de Assunção, vice-presidente - José Manuel Couceiro Barosa Correia Frade, vice-presidente - Paula Marisa Lopes Gomes, administradora - Cláudia Andreia Cunha Belém Toneca, administradora dos Serviços de Ação Social.
 

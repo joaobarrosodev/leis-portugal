@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,16 +144,16 @@ b) Experiência no ensino superior politécnico.
 
 Júri do concurso:
 
-Presidente - Doutor Alberto Antas de Barros, professor-coordenador da Escola Superior de Comunicação Social de Lisboa.
+Presidente - Doutor [nome], professor-coordenador da Escola Superior de Comunicação Social de Lisboa.
 
 Vogais efectivos:
 
-Dr. Jorge Manuel Fraga de Mendonça, professor-adjunto da Escola Superior de Educação de Viseu.
+Dr. [nome], professor-adjunto da Escola Superior de Educação de Viseu.
 
-Mestra Dulce Ricardina Mendes de Barros, professora-adjunta da Escola Superior de Educação de Viseu.
+[nome], professora-adjunta da Escola Superior de Educação de Viseu.
 
 Vogal suplente:
 
-Mestre Francisco Rúbio, professor-adjunto da Escola Superior de Coimbra.
+Mestre [nome], professor-adjunto da Escola Superior de Coimbra.
 
 1 de Março de 2000. - O Presidente, João Pedro de Barros.

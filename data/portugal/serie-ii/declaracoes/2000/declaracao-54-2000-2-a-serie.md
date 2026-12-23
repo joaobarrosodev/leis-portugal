@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 54/2000 (2.ª série)
 
-Declaração n.º 54/2000 (2.ª série). - Para os devidos efeitos se declara que Graciosa Pereira Quintas Guedes Carvalho e Elisabete Monteiro da Silva Pica, candidatas classificadas em 3.º e 8.º lugares, respectivamente, no concurso interno de ingresso para o preenchimento de seis lugares vagos na categoria de auxiliar administrativo do grupo de pessoal auxiliar do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 124, de 28 de Maio de 1999, foram retiradas da lista de classificação final, por terem recusado a aceitação dos lugares a que tinham direito de acordo com a sua ordenação.
+Declaração n.º 54/2000 (2.ª série). - Para os devidos efeitos se declara que Graciosa [nome], candidatas classificadas em 3.º e 8.º lugares, respectivamente, no concurso interno de ingresso para o preenchimento de seis lugares vagos na categoria de auxiliar administrativo do grupo de pessoal auxiliar do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 124, de 28 de Maio de 1999, foram retiradas da lista de classificação final, por terem recusado a aceitação dos lugares a que tinham direito de acordo com a sua ordenação.
 
 21 de Fevereiro de 2000. - O Director de Serviços de Administração Geral, Abel Carlos R. Santos Martins.

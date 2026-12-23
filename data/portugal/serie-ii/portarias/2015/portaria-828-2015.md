@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:70900617:por
 title: Portaria n.º 828/2015
 short_title: null
-summary: Fixa a zona especial de proteção, com restrições, do Palácio dos Condes de Figueira, nas freguesias de Santa Maria
-  Maior e São Vicente, Lisboa, concelho e distrito de Lisboa, revogando a Portaria n.º 783/2015, de 7 de outubro
+summary: Fixa a zona especial de proteção, com restrições, do [nome], nas freguesias de Santa Maria Maior e São Vicente, Lisboa,
+  concelho e distrito de Lisboa, revogando a Portaria n.º 783/2015, de 7 de outubro
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,9 +125,9 @@ validation:
 
 # Portaria n.º 828/2015
 
-O Palácio dos Condes de Figueira encontra-se classificado como monumento de interesse público (MIP), conforme [Portaria n.º 740-BO/2012](https://diariodarepublica.pt/dr/detalhe/portaria/740-bo-2012-2213880), publicada no Diário da República, 2.ª série, n.º 248 (suplemento), de 24 de dezembro.
+O [nome] encontra-se classificado como monumento de interesse público (MIP), conforme [Portaria n.º 740-BO/2012](https://diariodarepublica.pt/dr/detalhe/portaria/740-bo-2012-2213880), publicada no Diário da República, 2.ª série, n.º 248 (suplemento), de 24 de dezembro.
 
-O Palácio dos Condes de Figueira, antigo palácio da família Mendonça, é uma estrutura adossada à cerca fernandina de Lisboa, remontando a finais do século XV, e ampliada, ao longo dos séculos XVII e XVIII, por sucessivas fases construtivas, integrando soluções construtivas tardo-medievais, modernas e pombalinas.
+O [nome], antigo palácio da família Mendonça, é uma estrutura adossada à cerca fernandina de Lisboa, remontando a finais do século XV, e ampliada, ao longo dos séculos XVII e XVIII, por sucessivas fases construtivas, integrando soluções construtivas tardo-medievais, modernas e pombalinas.
 
 O presente diploma define uma zona especial de proteção (ZEP) que tem em consideração a localização do imóvel, na Colina do Castelo de Lisboa, o seu enquadramento urbanístico de matriz medieval e a acidentada topografia do território.
 
@@ -141,7 +143,7 @@ Ao abrigo do disposto no n.º 2 do artigo 43.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo primeiro — Zona especial de proteção
 
-1 - É fixada a zona especial de proteção (ZEP) do Palácio dos Condes de Figueira, nas freguesias de Santa Maria Maior e São Vicente, Lisboa, concelho e distrito de Lisboa, classificado como monumento de interesse público (MIP) pela [Portaria n.º 740-BO/2012](https://diariodarepublica.pt/dr/detalhe/portaria/740-bo-2012-2213880), publicada no Diário da República, 2.ª série, n.º 248 (suplemento), de 24 de dezembro, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+1 - É fixada a zona especial de proteção (ZEP) do [nome], nas freguesias de Santa Maria Maior e São Vicente, Lisboa, concelho e distrito de Lisboa, classificado como monumento de interesse público (MIP) pela [Portaria n.º 740-BO/2012](https://diariodarepublica.pt/dr/detalhe/portaria/740-bo-2012-2213880), publicada no Diário da República, 2.ª série, n.º 248 (suplemento), de 24 de dezembro, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 2 - Nos termos do n.º 1 do artigo 43.º do referido decreto-lei, nomeadamente das alíneas b), c) i), c) iii), d) e e), são fixadas as seguintes restrições:
 
@@ -155,7 +157,7 @@ Excetuam-se do previsto no ponto anterior as obras realizadas no espaço públic
 
 - Abertura de valas novas ou intervenções em traçados não cadastrados: a escavação será realizada por um arqueólogo, seguindo as metodologias específicas da ciência arqueológica.
 
-No que concerne aos vestígios da Cerca Medieval Cristã, a avaliação referida é fundamentada no princípio da preservação da integridade patrimonial da antiga estrutura militar.
+No que concerne aos vestígios da Cerca [nome], a avaliação referida é fundamentada no princípio da preservação da integridade patrimonial da antiga estrutura militar.
 
 b) Bens imóveis, ou grupos de bens imóveis
 

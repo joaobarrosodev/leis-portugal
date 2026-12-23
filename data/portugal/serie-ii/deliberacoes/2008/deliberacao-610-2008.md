@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1743660:por
 title: Deliberação n.º 610/2008
 short_title: null
-summary: Delegação de poderes do conselho directivo do Instituto de Segurança Social, I. P., no vogal Luís Ferro da Silva
-  Meneses
+summary: Delegação de poderes do conselho directivo do Instituto de Segurança Social, I. P., no vogal [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ No quadro das orientações definidas pelo Programa de Reestruturação da Admin
 
 Efectivamente, tendo transitado para a esfera da responsabilidade do ISS, I.P., não só as atribuições de natureza operativa até agora prosseguidas pelo Departamento de Acordos Internacionais das Segurança Social, I. P. (DAISS) e pelo Centro Nacional de Protecção contra os Riscos Profissionais (CNPRP), como as atribuições que até agora eram prosseguidas, em matéria de processos tutelares cíveis, pelo Instituto de Reinserção Social, I. P., adequou-se a estrutura deste organismo não só às novas responsabilidades mas também à Lei Quadro dos institutos públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, na sua redacção actual, dotando-o do enquadramento jurídico facilitador da implementação dos princípios definidos no PRACE. Ficaram, assim, alterados os pressupostos em que assentou a distribuição anterior pelos membros do conselho directivo das zonas de intervenção deste organismo. Daí a necessidade de se proceder à redistribuição das áreas a que antes se havia procedido, o que sucedeu pela deliberação n.º 8/2007, de 16 de Agosto de 2007, do Conselho Directivo, amplamente divulgada pela Intranet deste organismo.
 
-1 - Nestes termos, ao abrigo do preceituado no artigo 35.º, n.º 1 do CPA e do artigo 5.º, n.º 4 da orgânica do ISS, I. P., aprovada pelo Decreto-Lei nº. 214/2007, de 29 de Maio, o Conselho Directivo delibera delegar no Vogal Luís Ferro da Silva Meneses os poderes necessários para, no âmbito do artigo 16.º dos respectivos estatutos, aprovados pela Portaria n.º 638/2007, de 30 de Maio, coordenar a actividade desenvolvida pelo Gabinete de Planeamento (GP), desse modo emitindo as instruções que achar por necessárias e convenientes ao funcionamento dos respectivos serviços, tomando as medidas concretas que julgar como mais adequadas ao cumprimento dos objectivos em causa, aprovando os respectivos plano anual e relatório de actividades e despachando e decidindo todos os processos e assuntos relativos às atribuições versadas nas alíneas a) a i) do mesmo artigo, nos termos legalmente assinalados, neles incluindo a elaboração, a gestão e o controlo da parte do orçamento anual relativa aos projectos a inscrever e inscritos no PIDDAC do Programa PO17-Serviços e Equipamentos Sociais, bem como para proceder às alterações orçamentais para que está legalmente habilitado e à avaliação final da respectiva execução.
+1 - Nestes termos, ao abrigo do preceituado no artigo 35.º, n.º 1 do CPA e do artigo 5.º, n.º 4 da orgânica do ISS, I. P., aprovada pelo Decreto-Lei nº. 214/2007, de 29 de Maio, o Conselho Directivo delibera delegar no Vogal [nome] os poderes necessários para, no âmbito do artigo 16.º dos respectivos estatutos, aprovados pela Portaria n.º 638/2007, de 30 de Maio, coordenar a actividade desenvolvida pelo Gabinete de Planeamento (GP), desse modo emitindo as instruções que achar por necessárias e convenientes ao funcionamento dos respectivos serviços, tomando as medidas concretas que julgar como mais adequadas ao cumprimento dos objectivos em causa, aprovando os respectivos plano anual e relatório de actividades e despachando e decidindo todos os processos e assuntos relativos às atribuições versadas nas alíneas a) a i) do mesmo artigo, nos termos legalmente assinalados, neles incluindo a elaboração, a gestão e o controlo da parte do orçamento anual relativa aos projectos a inscrever e inscritos no PIDDAC do Programa PO17-Serviços e Equipamentos Sociais, bem como para proceder às alterações orçamentais para que está legalmente habilitado e à avaliação final da respectiva execução.
 
 2 - No que concerne ao Gabinete de Gestão da Informação (GGI) e com fundamento nos mesmos preceitos legais, são-lhe delegados também os poderes necessários para coordenar a respectiva actividade, que visa a definição dos requisitos para o desenvolvimento dos sistemas de informação, a implementação de novos sistemas, a melhoria da qualidade dos dados e a sua utilização para apoio à decisão, para emitir as instruções que entender por necessárias e convenientes à boa consecução das atribuições dessa unidade orgânica e para praticar todos os actos relacionados com as matérias que integram as competências enunciadas nas alíneas a) a n) do n.º 2 do artigo 17.º dos estatutos do ISS, I. P., bem como para aprovar o respectivo plano de acção anual e o relatório de actividades.
 

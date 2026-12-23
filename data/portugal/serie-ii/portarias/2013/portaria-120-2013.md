@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 120/2013
 
-O Castelo de D. Chica, também conhecido como Castelo de Palmeira, constitui um exemplo paradigmático das habitações burguesas de província construídas no início do século XX por Ernesto Korrodi, bom intérprete do ecletismo historicista. Desenhado em 1915, o projeto reúne uma série de referências de inspiração medieval e renascentista que, juntamente com a utilização de elementos decorativos em ferro prefiguradores da Arte Nova, respondem aos anseios nobilitadores da burguesia oitocentista, alicerçada ao mesmo tempo na tradição e no progresso.
+O Castelo de D. Chica, também conhecido como Castelo de Palmeira, constitui um exemplo paradigmático das habitações burguesas de província construídas no início do século XX por [nome], bom intérprete do ecletismo historicista. Desenhado em 1915, o projeto reúne uma série de referências de inspiração medieval e renascentista que, juntamente com a utilização de elementos decorativos em ferro prefiguradores da Arte Nova, respondem aos anseios nobilitadores da burguesia oitocentista, alicerçada ao mesmo tempo na tradição e no progresso.
 
 A casa e os jardins, onde se incluem um lago com canais artificiais e gruta de estalactites fingidas, são o resultado da fusão entre o programa original de Korrodi, nunca integralmente construído, e uma série de intervenções posteriores. A feição acastelada do imóvel é conseguida através da conjugação de elementos como a torre ameada, os vãos redondos e ogivais e o acentuado jogo de volumes, destacando-se ainda a ampla diversidade de materiais e linguagens utilizadas, misturando referências populares e eruditas. A mata exibe vegetação exótica, em parte oriunda do Brasil, para além de muitas variedades nacionais, num conjunto com valor paisagístico de exceção.
 

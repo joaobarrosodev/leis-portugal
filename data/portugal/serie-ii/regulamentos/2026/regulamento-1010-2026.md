@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -786,7 +788,7 @@ j) Manter atualizado e em funcionamento o sítio na web do Município;
 
 k) Executar os procedimentos de manutenção interna (de hardware e software) e controlar a execução daqueles que competirem a entidades externas;
 
-l) Zelar pelo bom funcionamento técnico do Espaço Internet de Góis;
+l) Zelar pelo bom funcionamento técnico do Espaço Internet [nome];
 
 m) Cooperar com outros serviços municipais no âmbito do SIG;
 

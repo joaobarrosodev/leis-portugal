@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,19 +156,19 @@ c) Mestrado, diploma de estudos graduados ou licenciatura adequada ao leccioname
 
 14 - O júri será constituído pelos seguintes elementos:
 
-Presidente - Prof. José Pedro Micael Franco Caiado, presidente do conselho científico da Escola Superior de Teatro e Cinema.
+Presidente - Prof. [nome], presidente do conselho científico da Escola Superior de Teatro e Cinema.
 
 Vogais efectivos:
 
-Professor José Manuel Raposo da Silva Peixoto, professor-adjunto da Escola Superior de Teatro e Cinema.
+Professor [nome], professor-adjunto da Escola Superior de Teatro e Cinema.
 
-Prof.ª Doutora Maria João Reis e Sousa de Matos, professora coordenadora da Escola Superior de Teatro e Cinema.
+Prof.ª [nome], professora coordenadora da Escola Superior de Teatro e Cinema.
 
-Professor José Manuel da Cunha Pedrosa Topa, professor-adjunto da Escola Superior de Música e das Artes do Espectáculo do Instituto Politécnico do Porto.
+Professor [nome], professor-adjunto da Escola Superior de Música e das Artes do Espectáculo do Instituto Politécnico do Porto.
 
 Vogal suplente:
 
-Professora Maria Natália Rodrigues de Matos, professora-adjunta da Escola Superior de Teatro e Cinema.
+Professora [nome], professora-adjunta da Escola Superior de Teatro e Cinema.
 
 15 - O presidente do júri será substituído, na sua falta ou impedimento, pelo 1.º vogal efectivo.
 
@@ -174,4 +176,4 @@ Professora Maria Natália Rodrigues de Matos, professora-adjunta da Escola Super
 
 17 - Menção a que se refere o despacho conjunto n.º 373/2000, de 1 de Março: "Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação."
 
-13 de Dezembro de 2001. - O presidente do Conselho Directivo, Daniel António Levy del-Negro Fernandes.
+13 de Dezembro de 2001. - O presidente do Conselho Directivo, Daniel António Levy del-[nome].

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:55135398:por
 title: Regulamento n.º 351/2014
 short_title: null
-summary: Estatuto do Estudante Internacional da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+summary: Estatuto do Estudante Internacional da Escola Superior de Enfermagem Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,13 +108,13 @@ validation:
 
 # Regulamento n.º 351/2014
 
-Regulamento do Estatuto do Estudante Internacional da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado (ESEDJTMM)
+Regulamento do Estatuto do Estudante Internacional da Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM)
 
 Preâmbulo
 
 O [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, veio regular o estatuto do estudante internacional a que se refere o n.º 7 do artigo 16.º da [Lei n.º 37/2003](https://diariodarepublica.pt/dr/detalhe/lei/37-2003-656107), de 22 de agosto, alterada pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, prevendo, no artigo 14.º, a aprovação, pelo órgão competente das instituições de ensino superior, de um regulamento de aplicação das suas disposições.
 
-Assim, nos termos daquele artigo 14.º e ao abrigo das competências atribuídas pela alínea a) do n.º 2 do artigo 110.º conjugada com a alínea o) do n.º 1 do artigo 92.º, ambos da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro (RJIES) e ao abrigo das competências descritas na alínea i) do n.º 2 do artigo 12.º conjugada com a alínea g) do n.º 3 do artigo 12.º, ambas consignadas nos estatutos da ESEDJTMM publicados em [Aviso n.º 17765/2009](https://diariodarepublica.pt/dr/detalhe/aviso/17765-2009-2418604) no Diário da República, 2.ª série, n.º 196 de 9 de outubro de 2009, ouvido o Conselho Técnico-Científico-Pedagógico, foi aprovado, por meu despacho de 21 de março de 2014, o Regulamento do Estatuto do Estudante Internacional da Escola superior de Enfermagem José Timóteo Montalvão Machado, o qual se publica em anexo.
+Assim, nos termos daquele artigo 14.º e ao abrigo das competências atribuídas pela alínea a) do n.º 2 do artigo 110.º conjugada com a alínea o) do n.º 1 do artigo 92.º, ambos da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro (RJIES) e ao abrigo das competências descritas na alínea i) do n.º 2 do artigo 12.º conjugada com a alínea g) do n.º 3 do artigo 12.º, ambas consignadas nos estatutos da ESEDJTMM publicados em [Aviso n.º 17765/2009](https://diariodarepublica.pt/dr/detalhe/aviso/17765-2009-2418604) no Diário da República, 2.ª série, n.º 196 de 9 de outubro de 2009, ouvido o Conselho Técnico-Científico-Pedagógico, foi aprovado, por meu despacho de 21 de março de 2014, o Regulamento do Estatuto do Estudante Internacional da Escola superior de Enfermagem [nome], o qual se publica em anexo.
 
 18 de março de 2014. - A Presidente do Conselho de Direção da ESEDJTMM, Maria Inês Pereira Dias.
 
@@ -122,7 +124,7 @@ Assim, nos termos daquele artigo 14.º e ao abrigo das competências atribuídas
 
 ###### Artigo 1.º — Objeto e âmbito
 
-O presente diploma regulamenta a aplicação do estatuto do estudante internacional, conforme [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, ao Curso de Licenciatura em Enfermagem (CLE) ministrado na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado (ESEDJTMM).
+O presente diploma regulamenta a aplicação do estatuto do estudante internacional, conforme [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, ao Curso de Licenciatura em Enfermagem (CLE) ministrado na Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM).
 
 ###### Artigo 2.º — Estudante Internacional
 

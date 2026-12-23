@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Deliberação n.º 848/2001 - AP. - Por deliberação do conselho de administração de 31 de Janeiro de 2001, foi autorizada a prática de regime de horário acrescido, a partir de 1 de Fevereiro de 2001, às seguintes enfermeiras-chefes:
 
-Maria da Luz Martins de Pêra Macias Alonso.
+[nome].
 
-Maria Lucínia Coutinho Oliveira.
+[nome].
 
-Teresa da Silva Vieira Ferreira.
+[nome].
 
-Lúcia Maria Oliveira Dias Monteiro.
+[nome].
 
-Maria Emília Castro Oliveira Correia.
+[nome].
 
-Por deliberação do conselho de administração de 17 de Janeiro de 2001, foi autorizada a prática de regime de horário acrescido, com efeitos a 1 de Janeiro de 2001, à enfermeira-supervisora Maria Helena Ferraz Nunes Dias Padrão.
+Por deliberação do conselho de administração de 17 de Janeiro de 2001, foi autorizada a prática de regime de horário acrescido, com efeitos a 1 de Janeiro de 2001, à enfermeira-supervisora [nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

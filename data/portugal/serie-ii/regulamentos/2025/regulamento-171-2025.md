@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -398,7 +400,7 @@ c) Adotar no seu funcionamento as regras, orientações técnicas e procedimento
 
 d) Representar o órgão ou serviço em assuntos da sua especialidade e tomada de opções de índole técnica, enquadradas por diretivas ou orientações Secretariado Executivo Intermunicipal.
 
-2 - Acompanhamento e gestão financeira do CDCT e da DLBC Costeira (GAL Costeiro Litoral Norte).
+2 - Acompanhamento e gestão financeira do CDCT e da DLBC Costeira ([nome]).
 
 3 - Compete ainda a esta Equipa Multidisciplinar, assegurar outras atribuições ou competências que lhe sejam superiormente cometidas em matérias da sua área de intervenção.
 

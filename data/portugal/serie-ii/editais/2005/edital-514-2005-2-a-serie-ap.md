@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 514/2005 (2.ª série) - AP
 
-Edital n.º 514/2005 (2.ª série) - AP. - David Pereira Catarino, presidente da Câmara Municipal de Ourém, faz público que, por deliberação tomada na reunião ordinária desta Câmara Municipal realizada no dia 18 de Julho do ano em curso, tenciona desafectar do domínio público e integrar no domínio privado do município, uma parcela de terreno com a área de 365 m2, pertencente ao antigo traçado da Estrada Municipal 1005, a confrontar a norte com Manuel Rodrigues Ferreira Dias, a sul com António Ferreira Dias, a nascente com Manuel Rodrigues Ferreira, e a poente com Manuel Rodrigues Ferreira, sito em Fonte Santa, freguesia de Matas, concelho de Ourém, identificada na planta anexa.
+Edital n.º 514/2005 (2.ª série) - AP. - David Pereira Catarino, presidente da Câmara Municipal de Ourém, faz público que, por deliberação tomada na reunião ordinária desta Câmara Municipal realizada no dia 18 de Julho do ano em curso, tenciona desafectar do domínio público e integrar no domínio privado do município, uma parcela de terreno com a área de 365 m2, pertencente ao antigo traçado da Estrada Municipal 1005, a confrontar a norte com [nome], a sul com [nome], a nascente com [nome], e a poente com [nome], sito em Fonte Santa, freguesia de Matas, concelho de Ourém, identificada na planta anexa.
 
 Mais faz saber que qualquer reclamação a apresentar terá que dar entrada no Departamento de Administração e Planeamento (Serviço de Património) deste município, no prazo de 30 dias a contar da data da publicação na 2.ª série do Diário da República.
 

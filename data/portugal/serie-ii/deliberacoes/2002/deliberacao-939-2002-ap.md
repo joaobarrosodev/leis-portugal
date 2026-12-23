@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 939/2002 - AP. - Por deliberações do conselho de administração deste Centro Hospitalar de 21 de Março de 2002:
 
-Lúcia Trindade Nunes Rodrigues - nomeada assistente graduada de pediatria, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, com efeitos a 15 de Fevereiro de 2002.
+[nome] - nomeada assistente graduada de pediatria, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, com efeitos a 15 de Fevereiro de 2002.
 
-Jacinto Américo Silva Torres - nomeado assistente graduado de pediatria, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, com efeitos a 15 de Fevereiro de 2002.
+[nome] - nomeado assistente graduado de pediatria, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, com efeitos a 15 de Fevereiro de 2002.
 
-Maria Manuela Lameiras Rodrigues Mateus - nomeada assistente graduada de pediatria, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, com efeitos a 15 de Fevereiro de 2002.
+[nome] - nomeada assistente graduada de pediatria, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, com efeitos a 15 de Fevereiro de 2002.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

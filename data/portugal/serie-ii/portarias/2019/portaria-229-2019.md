@@ -4,8 +4,8 @@ id: pt:dre:121894176:por
 title: Portaria n.º 229/2019
 short_title: null
 summary: Autoriza o Metropolitano de Lisboa, E. P. E., a proceder à repartição dos encargos relativos ao contrato de «Fornecimento
-  e Instalação de UPS's (Uninterrupted Power Suply) e respetivos grupos de baterias de alimentação aos diversos sistemas do
-  Metropolitano de Lisboa, E. P. E. - Proc. 20/2018-ML-DL»
+  e Instalação de UPS's ([nome]) e respetivos grupos de baterias de alimentação aos diversos sistemas do Metropolitano de
+  Lisboa, E. P. E. - Proc. 20/2018-ML-DL»
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 # Portaria n.º 229/2019
 
-Considerando que o Metropolitano de Lisboa, E. P. E. (ML) necessita contratar o «Fornecimento e Instalação de UPS's (Uninterrupted Power Suply) e respetivos grupos de baterias de alimentação aos diversos sistemas do Metropolitano de Lisboa, E. P. E. - Proc. 20/2018-ML-DL», prevendo-se um prazo de execução de 1 de fevereiro até 31 de dezembro de 2019;
+Considerando que o Metropolitano de Lisboa, E. P. E. (ML) necessita contratar o «Fornecimento e Instalação de UPS's ([nome]) e respetivos grupos de baterias de alimentação aos diversos sistemas do Metropolitano de Lisboa, E. P. E. - Proc. 20/2018-ML-DL», prevendo-se um prazo de execução de 1 de fevereiro até 31 de dezembro de 2019;
 
 Considerando que, nos termos do n.º 5 do artigo 2.º da [Lei n.º 91/2001](https://diariodarepublica.pt/dr/detalhe/lei/91-2001-516051), de 20 de agosto (Lei de Enquadramento Orçamental), com a redação dada pela [Lei n.º 151/2015](https://diariodarepublica.pt/dr/detalhe/lei/151-2015-70262477), de 11 de setembro, o ML, assumiu a natureza de Entidade Pública Reclassificada e foi integrado no setor público administrativo, equiparado a serviço e fundo autónomo;
 
@@ -129,7 +131,7 @@ Nos termos do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](ht
 
 ###### Artigo 1.º
 
-Fica o Metropolitano de Lisboa, E. P. E., autorizado a proceder à repartição dos encargos relativos ao contrato de «Fornecimento e Instalação de UPS's (Uninterrupted Power Suply) e respetivos grupos de baterias de alimentação aos diversos sistemas do Metropolitano de Lisboa, E. P. E. - Proc. 20/2018-ML-DL», até ao montante global de (euro) 800.000,00 (oitocentos mil euros), ao qual acresce IVA à taxa legal em vigor, ratificando-se, concomitantemente, os atos respeitantes ao procedimento de contratação praticados para o efeito, desde 1 de janeiro de 2018;
+Fica o Metropolitano de Lisboa, E. P. E., autorizado a proceder à repartição dos encargos relativos ao contrato de «Fornecimento e Instalação de UPS's ([nome]) e respetivos grupos de baterias de alimentação aos diversos sistemas do Metropolitano de Lisboa, E. P. E. - Proc. 20/2018-ML-DL», até ao montante global de (euro) 800.000,00 (oitocentos mil euros), ao qual acresce IVA à taxa legal em vigor, ratificando-se, concomitantemente, os atos respeitantes ao procedimento de contratação praticados para o efeito, desde 1 de janeiro de 2018;
 
 ###### Artigo 2.º
 

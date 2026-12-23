@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Decorrido o prazo fixado no Aviso n.º 17/2021, datado de 29 de abril de 2021, o
 
 Para constar se passou o presente e outros de igual teor que vão ser afixados nos lugares de estilo, no sítio da Internet do Município, publicado num jornal local e no Diário da República.
 
-E eu Maria Otília Santos Pires Caetano, Chefe da Divisão de Gestão Patrimonial e Instalações Municipais, o subscrevi.
+E eu [nome], Chefe da Divisão de Gestão Patrimonial e Instalações Municipais, o subscrevi.
 
 27 de maio de 2022. - O Presidente da Câmara, Leopoldo Martins Rodrigues.
 
@@ -434,7 +436,7 @@ c) Fazer entrega imediata ao responsável do CCT dos objetos achados no CCT.
 
 ###### Artigo 31.º — Dos utentes
 
-1 - O acesso dos utentes ao CCT é feito através da rua Poeta João Roiz.
+1 - O acesso dos utentes ao CCT é feito através da rua [nome].
 
 2 - Os utentes devem acatar as indicações dos funcionários afetos à Entidade Responsável/Gestora do CCT, sem prejuízo de reclamação que ao caso couber para o respetivo superior hierárquico, devendo em especial dar uso prudente e adequado às instalações do CCT, abstendo-se de praticar atos que danifiquem ou sejam suscetíveis de prejudicar as referidas instalações, bem como os respetivos equipamentos.
 

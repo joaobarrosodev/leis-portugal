@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 618/2001 - AP. - Por deliberação do conselho de administração do Hospital Rainha Santa Isabel - Torres Novas de 19 de Fevereiro de 2001 e parecer favorável do coordenador da Sub-Região de Saúde de Santarém de 14 de Dezembro de 2000:
 
-Cristina Maria Gameiro Gonçalves das Neves, técnica de 1.ª classe de radiologia da Sub-Região de Saúde de Santarém - transferida para o quadro de pessoal do Hospital Rainha Santa Isabel - Torres Novas a partir de 1 de Março de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de 1.ª classe de radiologia da Sub-Região de Saúde de Santarém - transferida para o quadro de pessoal do Hospital Rainha Santa Isabel - Torres Novas a partir de 1 de Março de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 1 de Março de 2001. - O Presidente do Conselho de Administração, José Manuel Bento Sampaio.

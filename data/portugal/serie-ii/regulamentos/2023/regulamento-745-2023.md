@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,7 +182,7 @@ b) Um representante do Parque de Ciência e Inovação da Região de Aveiro;
 
 c) Um representante da Comunidade Intermunicipal da Região de Aveiro;
 
-d) Um representante da AIDA CCI - Câmara de Comércio e Indústria do Distrito de Aveiro;
+d) Um representante da [nome] - Câmara de Comércio e Indústria do Distrito de Aveiro;
 
 e) Um representante da Inova-Ria - Associação de Empresas para uma Rede de Inovação em Aveiro.
 

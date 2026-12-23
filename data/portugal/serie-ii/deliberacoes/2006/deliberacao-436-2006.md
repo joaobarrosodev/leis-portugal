@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 436/2006
 
-Deliberação n.º 436/2006. - Por deliberação do conselho de administração do Hospital Garcia de Orta, E. P. E., de 14 de Fevereiro de 2006, foi autorizado o pedido de licença sem vencimento ao abrigo do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, à assistente graduada de neurologia Dr.ª Élia Maria Bernardino Gomes Baeta, com efeitos a 24 de Abril de 2006.
+Deliberação n.º 436/2006. - Por deliberação do conselho de administração do Hospital Garcia de Orta, E. P. E., de 14 de Fevereiro de 2006, foi autorizado o pedido de licença sem vencimento ao abrigo do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, à assistente graduada de neurologia Dr.ª [nome], com efeitos a 24 de Abril de 2006.
 
 22 de Março de 2006. - O Presidente do Conselho de Administração, Álvaro Carvalho.

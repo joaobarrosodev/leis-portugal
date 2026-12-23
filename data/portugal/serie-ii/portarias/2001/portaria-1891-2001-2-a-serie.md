@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1 - Autorizar, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo, ao município da Guarda, do terreno com a área de 7000 m2, a desanexar do imóvel denominado por antigo Convento de São Francisco, na cidade da Guarda, para instalação de uma sala de espectáculos, inscrito na matriz predial urbana da freguesia da Sé sob o artigo 1793, descrito na Conservatória do Registo Predial da Guarda sob o n.º 45 476, a fl. 72 v.º do livro B-100, e inscrito a favor do Estado.
+1 - Autorizar, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo, ao município da Guarda, do terreno com a área de 7000 m2, a desanexar do imóvel denominado por antigo Convento de São Francisco, na cidade da Guarda, para instalação de uma sala de espectáculos, inscrito na matriz predial urbana da freguesia da Sé sob o artigo [número], descrito na Conservatória do Registo Predial da Guarda sob o n.º [número] 476, a fl. 72 v.º do livro B-100, e inscrito a favor do Estado.
 
 2 - Reconhecer o interesse público da cessão uma vez que se destina à instalação de uma sala de espectáculos.
 

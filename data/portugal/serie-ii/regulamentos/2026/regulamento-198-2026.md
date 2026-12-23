@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1063935595:por
 title: Regulamento n.º 198/2026
 short_title: null
-summary: Proposta do Regulamento Interno Museu de Arqueologia e Etnografia de Elvas António Tomás Pires.
+summary: Proposta do Regulamento Interno Museu de Arqueologia e Etnografia de [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,17 +118,17 @@ validation:
 
 # Regulamento n.º 198/2026
 
-José António Rondão Almeida, Presidente da Câmara Municipal de Elvas, faz público para efeitos de consulta Pública e de acordo com o Artigo 100.º e 101° do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 04/2015, de 7 de Janeiro, a Proposta de Regulamento Interno Museu de Arqueologia e Etnografia de Elvas António Tomás Pires, aprovado pela Câmara Municipal em reunião ordinária do Órgão realizada em 11 de Fevereiro de 2026, podendo as sugestões e/ou propostas de alteração ser apresentadas, no prazo de 30 (trinta) dias úteis após a respetiva publicação no Diário da República e site www.cm-elvas.pt,os interessados devem se dirigir ao Presidente da Câmara Municipal de Elvas, por escrito e durante o período de consulta pública, as suas sugestões para a morada: Câmara Municipal de Elvas, Rua Isabel Maria Picão, Apartado 70, 7350 -953 Elvas ou entrega-las no Balcão de Atendimento (balcão único) da Câmara Municipal de Elvas, ou enviá-las através do correio eletrónico: geral@cm-elvas.pt
+José António Rondão Almeida, Presidente da Câmara Municipal de Elvas, faz público para efeitos de consulta Pública e de acordo com o Artigo 100.º e 101° do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 04/2015, de 7 de Janeiro, a Proposta de Regulamento Interno Museu de Arqueologia e Etnografia de [nome], aprovado pela Câmara Municipal em reunião ordinária do Órgão realizada em 11 de Fevereiro de 2026, podendo as sugestões e/ou propostas de alteração ser apresentadas, no prazo de 30 (trinta) dias úteis após a respetiva publicação no Diário da República e site www.cm-elvas.pt,os interessados devem se dirigir ao Presidente da Câmara Municipal de Elvas, por escrito e durante o período de consulta pública, as suas sugestões para a morada: Câmara Municipal de Elvas, Rua Isabel Maria Picão, Apartado 70, 7350 -953 Elvas ou entrega-las no Balcão de Atendimento (balcão único) da Câmara Municipal de Elvas, ou enviá-las através do correio eletrónico: geral@cm-elvas.pt
 
 18 de fevereiro de 2026. - O Presidente da Câmara Municipal de Elvas, José António Rondão Almeida.
 
 Proposta de Regulamento Interno
 
-Museu de Arqueologia e Etnografia de Elvas António Tomás Pires
+Museu de Arqueologia e Etnografia de [nome]
 
 Preâmbulo
 
-O Museu de Arqueologia e Etnografia de Elvas António Tomás Pires, fundado em 1880 e tutelado pela Câmara Municipal de Elvas, constitui um equipamento cultural de caráter permanente, sem fins lucrativos, ao serviço da sociedade e do desenvolvimento cultural do território, assumindo como função a salvaguarda, estudo, valorização e divulgação do património cultural material e imaterial do concelho de Elvas.
+O Museu de Arqueologia e Etnografia de [nome], fundado em 1880 e tutelado pela Câmara Municipal de Elvas, constitui um equipamento cultural de caráter permanente, sem fins lucrativos, ao serviço da sociedade e do desenvolvimento cultural do território, assumindo como função a salvaguarda, estudo, valorização e divulgação do património cultural material e imaterial do concelho de Elvas.
 
 Decorridos vários anos desde a sua reabertura ao público e consolidado o seu funcionamento regular, revela-se necessário estabelecer um quadro normativo que sistematize as regras relativas à organização, funcionamento e gestão do museu, bem como à sua relação com os públicos.
 
@@ -140,7 +142,7 @@ O presente Regulamento Interno é elaborado ao abrigo do disposto no artigo 241.
 
 ###### Artigo 2 — Objeto
 
-O presente Regulamento Interno tem por objeto estabelecer as normas gerais relativas à organização, funcionamento e gestão do Museu de Arqueologia e Etnografia de Elvas António Tomás Pires, adiante designado por MAEE, bem como as regras aplicáveis à utilização dos seus espaços museológicos e à relação com o público.
+O presente Regulamento Interno tem por objeto estabelecer as normas gerais relativas à organização, funcionamento e gestão do Museu de Arqueologia e Etnografia de [nome], adiante designado por MAEE, bem como as regras aplicáveis à utilização dos seus espaços museológicos e à relação com o público.
 
 ###### Artigo 3 — Âmbito de aplicação
 
@@ -214,7 +216,7 @@ O presente Regulamento Interno tem por objeto estabelecer as normas gerais relat
 
 2 - As matérias relativas à incorporação, desincorporação, documentação, conservação, empréstimo e acesso ao acervo museológico regem-se por políticas museológicas específicas, aprovadas pelos órgãos competentes.
 
-3 - A incorporação de bens culturais nas coleções do MAEE obedece ao disposto na Política de Incorporações do Museu de Arqueologia e Etnografia de Elvas António Tomás Pires, documento autónomo que estabelece os respetivos princípios, critérios e procedimentos.
+3 - A incorporação de bens culturais nas coleções do MAEE obedece ao disposto na Política de Incorporações do Museu de Arqueologia e Etnografia de [nome], documento autónomo que estabelece os respetivos princípios, critérios e procedimentos.
 
 ###### Artigo 12 — Instrumentos de gestão
 

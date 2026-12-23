@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,34 +96,34 @@ Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida menci
 
 a) JUR:
 
-ASPOFG JUR 138366-D Pedro Ruben Mateus Figueira Garcia - CFMTFA.
+ASPOFG JUR [número] [nome] - CFMTFA.
 
 b) PSI:
 
-ASPOFG PSI 138307-J Filipa De Sousa Bonifácio F. Henriques - CPSIFA.
+ASPOFG PSI [número] [nome] - CPSIFA.
 
 c) RHL-OFI:
 
-ASPOFG RHL-OFI 138303-F Inês Inácio Sabido Borges -CZAA.
+[nome] [número] [nome] -CZAA.
 
-ASPOFG RHL-OFI 138525-K Ana Filipa dos Santos Cruz -CRFA.
+[nome] [número] [nome] -CRFA.
 
-ASPOFG RHL-OFI 138304-D Madalena Maria Lopes S. de Carvalho - SDFA.
+[nome] [número] [nome] - SDFA.
 
-ASPOFG RHL-OFI 138305-B Joana Serrano Maia Pita - BA6.
+[nome] [número] [nome] - BA6.
 
-ASPOFG RHL-OFI 138300-A André Filipe de Matos e Pires -BA5.
+[nome] [número] [nome] -BA5.
 
-ASPOFG RHL-OFI 138302-H Renato Bruno Geraldes Padrão Ribeiro - DS.
+[nome] [número] [nome] - DS.
 
-ASPOFG RHL-OFI 138308-G Jorge André Antunes Castanheira -CZAA.
+[nome] [número] [nome] -CZAA.
 
-ASPOFG RHL-OFI 138301-K Diana Machado Lopes - BA4.
+[nome] [número] [nome] - BA4.
 
 Contam a antiguidade e os efeitos administrativos desde 12 de abril de 2013.
 
 Mantêm a posição remuneratória em que se encontram.
 
-6 de maio de 2013. - Por subdelegação do Comandante do Pessoal da Força Aérea, e após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, José Alberto Fangueiro da Mata, MGEN/PILAV.
+6 de maio de 2013. - Por subdelegação do Comandante do Pessoal da Força Aérea, e após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, [nome], MGEN/PILAV.
 
 206945892

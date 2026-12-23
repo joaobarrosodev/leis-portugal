@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, ao abrigo do n.º 1 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e atento o disposto nas resoluções n.os 124/2001 (2.ª série), de 18 de Outubro, e 59/2003 (2.ª série), de 19 de Agosto, o Conselho de Ministros resolve:
 
-1 - Prorrogar a nomeação do ministro plenipotenciário de 2.ª classe Dr. João Nugent Ramos Pinto como encarregado de missão junto do Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas para as questões relativas à Comunidade dos Países de Língua Portuguesa, com efeitos a partir de 13 de Setembro de 2003.
+1 - Prorrogar a nomeação do ministro plenipotenciário de 2.ª classe Dr. [nome] como encarregado de missão junto do Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas para as questões relativas à Comunidade dos Países de Língua Portuguesa, com efeitos a partir de 13 de Setembro de 2003.
 
 2 - Determinar que a missão terá o seu termo a 12 de Setembro de 2004.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -163,7 +165,7 @@ f) Promover a formação inicial e contínua dos voluntários, visando o aperfei
 
 g) Elaborar os modelos de documentos necessários à implementação do Programa;
 
-h) Solicitar a emissão do documento de identificação do voluntário à CASES - Cooperativa António Sérgio para a Economia Social e assegurar que este é entregue ao voluntário;
+h) Solicitar a emissão do documento de identificação do voluntário à CASES - Cooperativa [nome] para a Economia Social e assegurar que este é entregue ao voluntário;
 
 i) Receber o cartão de identificação do voluntário nos casos de suspensão ou cessação da prestação do trabalho voluntário;
 

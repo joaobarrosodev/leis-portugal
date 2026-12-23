@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1430/2006
 
-Por deliberação do conselho de administração de 1 de Setembro de 2006, foi a Cristina Maria Medeiros Ferreira Moura, enfermeira graduada do quadro de pessoal do Hospital Distrital de Chaves, autorizada a passagem à situação de licença sem vencimento por um período de um ano, ao abrigo do n.º 1 do artigo 76.º e do artigo 77.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 8 de Setembro de 2006.
+Por deliberação do conselho de administração de 1 de Setembro de 2006, foi a [nome], enfermeira graduada do quadro de pessoal do Hospital Distrital de Chaves, autorizada a passagem à situação de licença sem vencimento por um período de um ano, ao abrigo do n.º 1 do artigo 76.º e do artigo 77.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 8 de Setembro de 2006.
 
 12 de Setembro de 2006. - O Presidente do Conselho de Administração, Amílcar Salomão Pires Salgado.

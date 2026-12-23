@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:868409431:por
 title: Deliberação n.º 771/2024
 short_title: null
-summary: Nomeia, em regime de substituição, a licenciada Madalena Maria Ribeiro Magalhães Oliveira, como coordenadora de unidade
-  da Unidade de Auditoria.
+summary: Nomeia, em regime de substituição, a licenciada [nome], como coordenadora de unidade da Unidade de Auditoria.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 22 de abril de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação, em regime de substituição, da licenciada Madalena Magalhães Oliveira, Coordenadora da Unidade de Auditoria (UA), da Direção de Serviços de Proteção de Dados, Auditoria e Prevenção da Corrupção, da AIMA, I. P.
+1 - Proceder à nomeação, em regime de substituição, da licenciada [nome], Coordenadora da Unidade de Auditoria (UA), da Direção de Serviços de Proteção de Dados, Auditoria e Prevenção da Corrupção, da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Coordenadora da Coordenadora da Unidade de Auditoria (UA), o cargo de dirigente intermédio de 3.º grau.
 
@@ -111,42 +112,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 22 de abril de 2024
 
 Nota curricular
 
-Dados biográficos:
-
-Nome: Madalena Maria Ribeiro Magalhães Oliveira;
-
-Data de nascimento: [data];
-
-Nacionalidade: portuguesa.
-
-Habilitações académicas:
-
-Mestre em Auditoria (2017) pelo Instituto Superior de Contabilidade e Administração do Porto, com Especialização em Contratação Pública das Autarquias Locais (2013) pela Fundação para os Estudos e Formação Autárquica, Pós-Graduada em Gestão da Qualidade dos Serviços Municipais e Freguesias (2009) pelo Instituto Superior de Educação e Ciências de Lisboa e Licenciada em Administração Pública, Regional e Local (2003) pelo Instituto Superior Politécnico de Gaya.
-
-Especializações e formação relevante:
-
-Curso de Estudos e Formação para Altos Dirigentes da Administração Local (2022) pela FEFAL, Curso Intensivo de Auditoria Interna (2021) pelo IGAP, O Modelo de Excelência da EFQM (2018) pela APQ, Preparação Pedagógica de Formadores (2011) pelo CEFA e Técnicos de Recursos Humanos (2004) pela AEP.
-
-Experiência profissional:
-
-Técnica superior, na Direção de Serviços de Proteção de Dados, Auditoria e Prevenção da Corrupção da Agência para a Integração, Migrações e Asilo - AIMA, I. P.
-
-Técnica superior, na Câmara Municipal da Maia (2008-2024).
-
-Responsável pela conceção, implementação e manutenção do Sistema de Gestão da Qualidade na Câmara Municipal da Maia, supervisão das práticas de Compliance e das normas de Gestão Documental (2008-2024).
-
-Responsável pelo processo de Gestão do Risco do Município da Maia (2015-2024).
-
-Coordenadora do Gabinete Centro Cultural e Desportivo da Câmara Municipal da Maia (20042008).
-
-Consultora no ACM - Alto Comissariado para as Migrações (2021-2022).
-
-Coautora do artigo científico “ISO Standards and Audit: A Case Study About ISO 31000 in Organizational Auditing and Assurance in the Digital Age” (2019).
-
-Oradora convidada, sobre temáticas relacionadas com a Gestão do Risco (2018-2019).
-
-Formadora no IGAP, INCURSO e CICCOPN (2018-2024).
-
-Membro da Direção do Centro Cultural e Desportivo da Câmara Municipal da Maia (2017-2024).
+[…]
 
 317743207

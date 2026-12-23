@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ Quadro de Oficiais PILAV
 
 ALF, os:
 
-ALFG PILAV 130771 B Pedro Manuel Amaro Sampaio Hilário, AFA
+ALFG PILAV [número] B [nome], AFA
 
-ALFG PILAV 131444 A Guilherme Alexandre Monteiro Borges Lopes Guerra, AFA
+ALFG PILAV [número] A [nome], AFA
 
-ALFG PILAV 131449 B Pedro Alves Luís, AFA
+ALFG PILAV [número] B [nome], AFA
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2007.
 

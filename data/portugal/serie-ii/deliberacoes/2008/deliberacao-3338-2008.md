@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1005856:por
 title: Deliberação n.º 3338/2008
 short_title: null
-summary: Transferência da assistente administrativa especialista Maria Graciosa Neres Mendes
+summary: Transferência da assistente administrativa especialista [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 05-11-08, do Conselho Directivo da Administração Regional de Saúde do Centro, IP:
 
-Maria Graciosa Néres Mendes, assistente administrativo especialista, pertencente ao quadro de pessoal do Centro de Saúde de Castelo Branco, autorizada a transferência, para o quadro de pessoal do Centro de Saúde de Fernão de Magalhães.
+[nome], assistente administrativo especialista, pertencente ao quadro de pessoal do Centro de Saúde de Castelo Branco, autorizada a transferência, para o quadro de pessoal do Centro de Saúde de Fernão de Magalhães.
 
 (Não carece de fiscalização prévia do TC)
 

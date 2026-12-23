@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,11 +148,11 @@ Alteração ao «Regulamento do Museu Municipal de Faro»
 
 Preâmbulo
 
-Por deliberação de Câmara, de 22 de fevereiro de 1894, foi criado o Museu Archeológico e Lapidar Infante D. Henrique, Museu Municipal, inaugurado em 4 de março de 1894, com um acervo inicial exclusivamente arqueológico.
+Por deliberação de Câmara, de 22 de fevereiro de 1894, foi criado o Museu [nome] Infante D. Henrique, Museu Municipal, inaugurado em 4 de março de 1894, com um acervo inicial exclusivamente arqueológico.
 
 Em 1914, o Museu foi transferido para a Igreja do antigo Convento dos Capuchos, aí permanecendo até 1973. É durante este período que as suas coleções se diversificam, passando de um museu exclusivamente arqueológico para um museu de cidade, com múltiplas incorporações e doações.
 
-Em 1960, o Município de Faro, adquire o antigo Convento de Nossa Senhora da Assunção, classificado desde 1948 como Monumento Nacional, para aí instalar o Museu Municipal. A transferência do espólio começa em 1971 e a abertura definitiva do Museu acontece no ano de 1981. Em 1998, inicia-se um novo ciclo na vida desta centenária instituição e constitui-se uma equipa multidisciplinar, visando a confirmação do papel do Museu na sociedade, tendo-se afirmado como um Museu de referência: premiado em 2005 (Prémio de Melhor Museu Português pelo triénio 2002-2005); em 2017, recebeu a Menção Honrosa pelo prémio SOS AZULEJO 2016 na categoria Investigação em História de Arte; em 2018, o Prémio Transporte de Património (Prémios APOM 2018). Nesse ano, o mosaico romano do Deus Oceano é classificado como Tesouro Nacional e em 2020 é conferido o Prémio trabalho de Museologia atribuído pela Associação Portuguesa de Museologia (APOM). Recebeu ainda nos anos de 2017, 2018, 2019 e 2020 o certificado de excelência do Tripadvisor. Face ao exposto, entendeu-se por imprescindível a criação de um instrumento normativo objetivo e flexível, o que será alcançado através da adoção de um Regulamento.
+Em 1960, o Município de Faro, adquire o antigo Convento de Nossa Senhora da Assunção, classificado desde 1948 como Monumento Nacional, para aí instalar o Museu Municipal. A transferência do espólio começa em 1971 e a abertura definitiva do Museu acontece no ano de 1981. Em 1998, inicia-se um novo ciclo na vida desta centenária instituição e constitui-se uma equipa multidisciplinar, visando a confirmação do papel do Museu na sociedade, tendo-se afirmado como um Museu de referência: premiado em 2005 (Prémio de Melhor Museu Português pelo triénio 2002-2005); em 2017, recebeu a Menção Honrosa pelo prémio SOS AZULEJO 2016 na categoria Investigação em História de Arte; em 2018, o Prémio Transporte de Património (Prémios APOM 2018). Nesse ano, o mosaico romano do [nome] é classificado como Tesouro Nacional e em 2020 é conferido o Prémio trabalho de Museologia atribuído pela Associação Portuguesa de Museologia (APOM). Recebeu ainda nos anos de 2017, 2018, 2019 e 2020 o certificado de excelência do Tripadvisor. Face ao exposto, entendeu-se por imprescindível a criação de um instrumento normativo objetivo e flexível, o que será alcançado através da adoção de um Regulamento.
 
 Assim, no uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa, segundo a alínea k) Elaborar e submeter à aprovação da assembleia municipal os projetos de regulamentos externos do município, bem como aprovar regulamentos internos, nos termos dos artigos 25.º, n.º 1, alínea g) e 33.º, n.º 1 alínea k) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, que estabelece o Regime Jurídico das Autarquias Locais, das Entidades Intermunicipais e do Associativismo Autárquico, nos termos da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de dezembro, alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro e pela [Lei n.º 117/2009](https://diariodarepublica.pt/dr/detalhe/lei/117-2009-482146) de 29 de dezembro, Regime Geral das Taxas das Autarquias Locais, da [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528) de 3 de setembro que estabelece o Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais, é criado o novo Regulamento do Museu Municipal de Faro.
 
@@ -166,7 +168,7 @@ Ao abrigo do disposto no artigo 241.º da Constituição da República Portugues
 
 ###### Artigo 2.º — Âmbito
 
-O presente Regulamento define as regras relativas à estrutura, gestão e funcionamento, bem como à relação com o público que visita o Museu Municipal de Faro, antigo Museu Archeológico e Lapidar Infante D. Henrique, doravante designado apenas por Museu, localizado no Largo Afonso III, n.º 14, em Faro.
+O presente Regulamento define as regras relativas à estrutura, gestão e funcionamento, bem como à relação com o público que visita o Museu Municipal de Faro, antigo Museu [nome] Infante D. Henrique, doravante designado apenas por Museu, localizado no Largo Afonso III, n.º 14, em Faro.
 
 ###### Artigo 3.º — Definição
 

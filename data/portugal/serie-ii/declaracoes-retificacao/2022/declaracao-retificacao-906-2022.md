@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Certifica que, na reunião ordinária da Câmara Municipal, realizada no dia 27 
 
 «189 - Alteração ao Plano Diretor Municipal de Vouzela - Alteração à deliberação n.º 254 tomada na reunião ordinária de 16 de julho de 2021.
 
-Tendo presente uma informação do Gabinete de Planeamento e Gestão Urbanística da autarquia e por nos ter sido indicado pela CCDRC, a Câmara deliberou por maioria, com as abstenções dos Senhores Vereadores eleitos pelo PS, Catarina Meneses e Tiago Marques, proceder à retificação da deliberação acima identificada sujeitando o procedimento de alteração ao Plano Diretor Municipal à Avaliação Ambiental Estratégica.
+Tendo presente uma informação do Gabinete de Planeamento e Gestão Urbanística da autarquia e por nos ter sido indicado pela CCDRC, a Câmara deliberou por maioria, com as abstenções dos Senhores Vereadores eleitos pelo PS, [nome], proceder à retificação da deliberação acima identificada sujeitando o procedimento de alteração ao Plano Diretor Municipal à Avaliação Ambiental Estratégica.
 
 Pelo exposto a deliberação passa a ter a seguinte redação:
 

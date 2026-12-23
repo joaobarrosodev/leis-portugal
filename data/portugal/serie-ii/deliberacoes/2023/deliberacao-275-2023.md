@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Considerando que, por [Deliberação n.º 1098-A/2022](https://diariodarepublica
 
 Considerando que, atenta a sua especificidade, se revela adequado que as competências de instrução dos processos de contraordenação e de decisão de aplicação de coimas e eventuais sanções acessórias, no setor da ferrovia, sejam desenvolvidas pelo Gabinete Jurídico e de Contencioso, o Conselho Diretivo do IMT, I. P. delibera:
 
-1 - Delegar, na chefe do Gabinete Jurídico e de Contencioso, licenciada Sofia Gonçalves Henriques Fernandes, as competências e poderes para, no âmbito das contraordenações previstas no [Decreto-Lei n.º 85/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2020-145102352), de 13 de outubro, e no [Decreto-Lei n.º 91/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), de 20 de outubro, promover a instrução dos processos de contraordenação, aplicar as correspondentes coimas, decidir o arquivamento, bem como decidir a restituição e devolução das verbas relativas a coimas e cauções e, ainda, proceder ao envio a tribunal das impugnações judiciais e execuções.
+1 - Delegar, na chefe do Gabinete Jurídico e de Contencioso, licenciada [nome], as competências e poderes para, no âmbito das contraordenações previstas no [Decreto-Lei n.º 85/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2020-145102352), de 13 de outubro, e no [Decreto-Lei n.º 91/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), de 20 de outubro, promover a instrução dos processos de contraordenação, aplicar as correspondentes coimas, decidir o arquivamento, bem como decidir a restituição e devolução das verbas relativas a coimas e cauções e, ainda, proceder ao envio a tribunal das impugnações judiciais e execuções.
 
 A presente delegação é conferida sem prejuízo das demais competências delegadas e subdelegadas, ao abrigo da [Deliberação n.º 1098-A/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/1098-a-2022-202233706), publicada em suplemento à 2.ª série do Diário da República, n.º 199, de 14 de outubro.
 

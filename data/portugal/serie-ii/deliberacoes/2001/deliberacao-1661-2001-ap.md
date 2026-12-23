@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Deliberação n.º 1661/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 9 de Agosto de 2001:
 
-Maria das Dores Martins Pinheiro, assistente graduada de anestesiologia, da carreira médica hospitalar, do quadro de pessoal do Hospital de Santa Maria Maior, Barcelos - nomeada, precedendo concurso público, assistente de anestesiologia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
+[nome], assistente graduada de anestesiologia, da carreira médica hospitalar, do quadro de pessoal do Hospital de Santa Maria Maior, Barcelos - nomeada, precedendo concurso público, assistente de anestesiologia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
 
-Maria Celeste da Silva Castelão, assistente eventual de ginecologia/obstetrícia, ao abrigo do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, colocada no Hospital de Santo André - Leiria - nomeada, precedendo concurso público, assistente de ginecologia/obstetrícia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
+[nome], assistente eventual de ginecologia/obstetrícia, ao abrigo do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, colocada no Hospital de Santo André - Leiria - nomeada, precedendo concurso público, assistente de ginecologia/obstetrícia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
 
 14 de Agosto de 2001. - O Chefe de Repartição, António Martins da Silva.

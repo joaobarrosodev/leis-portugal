@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1266/2006
 
-Pelo aviso n.º 8800/2006, publicado no Diário da República, 2.ª série, n.º 162, de 23 de Agosto, foi publicitada pela Sub-Região de Saúde de Coimbra a abertura de concurso público para provimento de sete vagas de assistente/assistente graduado de clínica geral, nos Centros de Saúde de Celas (quatro lugares), Fernão de Magalhães (um lugar) e Santa Clara (dois lugares), autorizada por deliberação do conselho de administração desta Administração Regional de Saúde de 15 de Março do corrente ano.
+Pelo aviso n.º 8800/2006, publicado no Diário da República, 2.ª série, n.º 162, de 23 de Agosto, foi publicitada pela Sub-Região de Saúde de Coimbra a abertura de concurso público para provimento de sete vagas de assistente/assistente graduado de clínica geral, nos Centros de Saúde de Celas (quatro lugares), [nome] (um lugar) e Santa Clara (dois lugares), autorizada por deliberação do conselho de administração desta Administração Regional de Saúde de 15 de Março do corrente ano.
 
 A dilação verificada entre as datas de autorização de abertura deste concurso e da respectiva publicação no Diário da República e a reorganização entretanto iniciada nos cuidados de saúde primários com a implementação das unidades de saúde familiares tornam inoportuno e inconveniente, neste momento, o prosseguimento deste concurso.
 

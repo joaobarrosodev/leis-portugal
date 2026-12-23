@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,119 +88,119 @@ Deliberação n.º 3763/2005 - AP. - Por deliberação de 13 de Outubro de 2005 
 
 Enfermeiros-chefes:
 
-Carla Maria Macieira Antunes Dias.
+[nome].
 
-Isabel Pina Martins Gomes Oliveira.
+[nome].
 
-Maria Helena Mira Trigueiros Sampaio Foreid.
+[nome].
 
-Maria Jesus Bernardino Palminha Gonçalves.
+[nome].
 
-Maria Vitória Gonçalves Monteiro.
+[nome].
 
 Enfermeiros especialistas:
 
-Maria Helena Cabecinha Guerreiro Lucas.
+[nome].
 
-Susana Maria Garlito Sanches.
+[nome].
 
-Vítor Manuel Marques Mendes.
+[nome].
 
 Enfermeiros graduados:
 
-Amaro Silva Pinto.
+[nome].
 
-Ana Cristina Duarte Pereira.
+[nome].
 
-Ana Cristina V. Guerreiro.
+[nome].
 
-Ana Teresa Lourenço Raposo.
+[nome].
 
-Anabela Luz Francisco.
+[nome].
 
-António Manuel F. César.
+[nome].
 
-Carlos Miguel Morais Ribeiro da Rocha.
+[nome].
 
-Célia Maria Arsénio Pereira Gonçalves Nicolau.
+[nome].
 
-Célia Maria Lopes Glaziou Silva.
+[nome].
 
-Delmira Cristina F. C. S. Lino.
+[nome].
 
-Dulcínia Silva Bento Correia.
+[nome].
 
-Emília Maria Correia Espada Ludovico.
+[nome].
 
-Ercília Gloria Sota Gonçalves.
+[nome].
 
-Felicidade Sofia Amado Matos Mendes.
+[nome].
 
-Gisele Maria Borralho Silva Martins.
+[nome].
 
-Isaura Maria Gonçalves Albino Marques Matos.
+[nome].
 
-Isaurinda José G. M. S. Salema.
+[nome].
 
-Leonor Alexandra Assis Costa Santiago.
+[nome].
 
-Maria Gabriel Coelho Carrasco.
+[nome].
 
-Maria da Graça Mira Candeia Carvalhinho Ventura.
+[nome].
 
-Maria do Carmo Costa Almeida.
+[nome].
 
-Maria Helena Marques Silva Pereira Neves.
+[nome].
 
-Maria João Pacheco Batista.
+[nome].
 
-Maria João Silva Lopes Sabido.
+[nome].
 
-Maria José Venturinha Freire.
+[nome].
 
-Maria Manuela Seita Carrasco.
+[nome].
 
-Maria Margarida S. P. Farto Silva.
+[nome].
 
-Maria Rosalina Aragão.
+[nome].
 
-Maria Teresa Banza Fura.
+[nome].
 
-Maria Teresinha Correia Silva.
+[nome].
 
-Maribel Susana Pereira Menano Sobral.
+[nome].
 
-Nuno Alexandre Colaço Cabo.
+[nome].
 
-Pedro Miguel dos Santos Mendes.
+[nome].
 
-Sandra Isabel Moura Espada.
+[nome].
 
-Solange Marisa Frieza.
+[nome].
 
-Sónia Maria Sobral Pereira.
+[nome].
 
-Teresa Cristina Beja S. S. Piedade.
+[nome].
 
-Teresa Maria Ribeiro da Silva.
+[nome].
 
 Enfermeiros:
 
-Ana Lúcia Calado Mendes Bica.
+[nome].
 
-Ana Rita Gago Martins da Silva.
+[nome].
 
-Anabela Carapinha Saúde Silva.
+[nome].
 
-Aníbal Miguel Amor Figueiredo.
+[nome].
 
-Corina Andreia Carvalho Pires.
+[nome].
 
-Elsa Maria Sobral Gonçalves.
+[nome].
 
-Tamara Verbeeck Francisco.
+[nome].
 
-Vanessa Sofia Miguéis Gomes.
+[nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

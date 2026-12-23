@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E.P.E. de, 31/01/2008, são dadas por findas, com efeitos a 31/01/2008, as comissões de serviço como adjuntos do Director Clínico, os seguintes médicos:
 
-Alcino Sérgio da Silva Branco, Carlos Luís Marinho Centeno da Costa e Maria Cassilda Neves Cidade Costa.
+[nome], [nome].
 
 6 de Fevereiro de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

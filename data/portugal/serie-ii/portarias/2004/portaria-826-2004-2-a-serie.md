@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 826/2004 (2.ª série)
 
-Portaria n.º 826/2004 (2.ª série). - Considerando que a licenciada Alice da Fonseca Caldeira Cabral, técnica superior principal de serviço social, exerceu o cargo de chefe de divisão, de 3 de Dezembro de 1996 a 31 de Maio de 2001, no ex-Centro Regional de Segurança Social do Alentejo e reúne os requisitos necessários para provimento na categoria de assessor de serviço social da carreira técnica superior de serviço social;
+Portaria n.º 826/2004 (2.ª série). - Considerando que a licenciada [nome], técnica superior principal de serviço social, exerceu o cargo de chefe de divisão, de 3 de Dezembro de 1996 a 31 de Maio de 2001, no ex-Centro Regional de Segurança Social do Alentejo e reúne os requisitos necessários para provimento na categoria de assessor de serviço social da carreira técnica superior de serviço social;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

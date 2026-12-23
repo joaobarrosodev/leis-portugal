@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -179,7 +181,7 @@ b) No caso dos regimes de mudança de par instituição/curso:
 
 i) Fotocópia do bilhete de identidade/cartão do cidadão/passaporte;
 
-ii) Ficha ENES - exames nacionais do ensino secundário;
+ii) [nome] - exames nacionais do ensino secundário;
 
 iii) Certificado de habilitações do ensino secundário;
 

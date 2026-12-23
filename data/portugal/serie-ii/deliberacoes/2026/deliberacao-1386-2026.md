@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Designação, em regime de substituição, para o cargo de Diretor do Departamen
 
 No âmbito do processo de reestruturação do Instituto de Informática, I. P. e da publicação dos Estatutos através da [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), de 26 de maio, foram criadas as unidades nucleares, entre as quais se encontra o Departamento de Arquitetura, Transformação e Inovação, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente.
 
-Nos termos das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado Paulo Jorge da Silva Antunes, para exercer, em regime de substituição, o cargo de Diretor do Departamento de Arquitetura, Transformação e Inovação.
+Nos termos das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado [nome], para exercer, em regime de substituição, o cargo de Diretor do Departamento de Arquitetura, Transformação e Inovação.
 
 A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
@@ -103,22 +105,6 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota Curricular
 
-Paulo Jorge da Silva Antunes, nascido a [data], licenciado em Tecnologias e Sistemas de Informação pela Universidade do Minho.
-
-É técnico do mapa de pessoal do Instituto Informática (II, I. P.), do Ministério do Trabalho e da Solidariedade Social (MTSSS).
-
-Desde 2017 desempenha funções de Diretor do Departamento de Arquitetura e Desenvolvimento, responsável por definir, planear, normalizar, e controlar a arquitetura de sistemas, a estratégia tecnológica, o teste e acreditação de soluções aplicacionais e a visão tecnológica do planeamento estratégico de sistemas de informação, da gestão da qualidade, da segurança de informação e da gestão de riscos.
-
-Entre 2007 e 2017 desempenhou as funções de Coordenador da Área de Desenvolvimento no Instituto Informática (II, I. P.), a qual é responsável por estabelecer a arquitetura técnica e tecnológica de sistemas de informação, por definir e implementar soluções de cariz transversal e/ou tecnológico, por prestar suporte técnico às equipas de projeto na vertente de desenvolvimento aplicacional, por assegurar a evolução e o apoio nas metodologias e ferramentas de desenvolvimento adotadas pela organização, e por participar ativamente na definição e implementação da estratégia tecnológica ao nível das diferentes ferramentas e peças arquiteturais de sistema de informação.
-
-No II, I. P. acumula também a Gestão de Recursos Técnicos, gerindo competências e alocação nas diferentes disciplinas do ciclo de vida de desenvolvimento.
-
-Participa no projeto de Certificação de Qualidade para as Normas ISO 9001, ISO 27 001 e ISO 20 000, assumindo atualmente a responsabilidade pelo macro processo Gestão de Entregas.
-
-Assumiu a gestão de projetos transversais tecnológicos integrados no Sistema de Informação da Segurança Social (SISS) e colaborou na definição e implementação do Plano de Continuidade de Negócio da Segurança Social (PCN).
-
-Desempenhou funções de programador, arquiteto de software e coordenador técnico em equipas de desenvolvimento aplicacional.
-
-Desempenhou funções de consultor de sistemas de informação em projetos nas áreas de banca e finanças.
+[…]
 
 320065566

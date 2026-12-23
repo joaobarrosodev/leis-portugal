@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,23 +117,23 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 Representantes dos caçadores:
 
-João António de Sousa Palhas.
+[nome].
 
-José Manuel Oliveira Gomes.
+[nome].
 
 Representantes dos agricultores:
 
-António Joaquim Santos Rodrigues.
+[nome].
 
-Rodrigo Cabral de Sousa Vinagre.
+[nome].
 
 Autarca de freguesia:
 
-Zeferino Ventura Pereira.
+[nome].
 
 Representante da Direcção Regional de Agricultura do Ribatejo e Oeste:
 
-João Sanches.
+[nome].
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Portaria n.º 49/2009
 
-Por deliberação do conselho directivo do Instituto Portuário e dos Transportes Marítimos, I. P., de 5 de Maio de 2008, foi adjudicada ao consórcio constituído pelas empresas Irmãos Cavaco, S. A., e OFM - Obras Públicas, Ferroviárias e Marítimas, S. A., a empreitada de reabilitação/reconstrução do molhe-cais do porto da Ericeira, no montante de (euro) 12 081 972,21, com IVA incluído.
+Por deliberação do conselho directivo do Instituto Portuário e dos Transportes Marítimos, I. P., de 5 de Maio de 2008, foi adjudicada ao consórcio constituído pelas empresas [nome], S. A., e OFM - Obras Públicas, Ferroviárias e Marítimas, S. A., a empreitada de reabilitação/reconstrução do molhe-cais do porto da Ericeira, no montante de (euro) 12 081 972,21, com IVA incluído.
 
 A obra, que teve início em 26 de Maio de 2008, tem a sua conclusão prevista para Janeiro de 2010.
 

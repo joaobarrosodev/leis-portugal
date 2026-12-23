@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -220,7 +222,7 @@ d) Documento oficial emitido pela Escola de origem que comprove que o curso de p
 
 e) Um dos seguintes documentos, consoante a situação do estudante:
 
-i) Comprovativo de aprovação no(s) exame(s) nacional(ais) do ensino secundário português correspondente(s) à(s) prova(s) de ingresso exigida(s) para acesso ao curso a que se candidata (Ficha ENES);
+i) Comprovativo de aprovação no(s) exame(s) nacional(ais) do ensino secundário português correspondente(s) à(s) prova(s) de ingresso exigida(s) para acesso ao curso a que se candidata ([nome]);
 
 ii) Comprovativo de aprovação nos exames finais de âmbito nacional, das disciplinas terminais do ensino secundário estrangeiro homólogas das provas de ingresso exigidas para acesso ao curso a que se candidata;
 

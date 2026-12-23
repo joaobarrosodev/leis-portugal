@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2149/2009
 
-Por despacho de 23 de Junho de 2009 do Senhor Director Regional Adjunto, Dr. António Leite, foi homologado o resultado eleitoral pelo qual tomou posse, como Director deste Agrupamento, o professor titular do grupo 200, Alberto Tavares Morais Soares, em reunião do conselho geral transitório, no dia 8 de Julho, conforme o previsto no n.º 1 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril.
+Por despacho de 23 de Junho de 2009 do Senhor Director Regional Adjunto, Dr. [nome], foi homologado o resultado eleitoral pelo qual tomou posse, como Director deste Agrupamento, o professor titular do grupo 200, [nome], em reunião do conselho geral transitório, no dia 8 de Julho, conforme o previsto no n.º 1 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril.
 
 15 de Julho de 2009. - O Presidente do Conselho Geral Transitório, António Bastos Teixeira.
 

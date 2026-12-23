@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Jacinto Aguiar Agostinho, Presidente da Junta,
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Mário Henriques dos Santos, na qualidade de mandatários do SINTAP.
+[nome], na qualidade de mandatários do SINTAP.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -497,10 +499,10 @@ Jacinto Aguiar Agostinho, Presidente da Junta de Freguesia de Olhalvo.
 
 Pela Associação Sindical:
 
-Mário Henriques dos Santos, na qualidade de mandatário do SINTAP.
+[nome], na qualidade de mandatário do SINTAP.
 
 Depositado em 27 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 136/2015, a fls. 52 do livro n.º 1.
 
-29 de outubro de 2015. - A Subdiretora-Geral, no âmbito de competência delegada ([Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, n.º 210, de 30 de outubro), Sílvia Cristina Palma Jesus Gonçalves Esteves.
+29 de outubro de 2015. - A Subdiretora-Geral, no âmbito de competência delegada ([Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, n.º 210, de 30 de outubro), [nome].
 
 209076831

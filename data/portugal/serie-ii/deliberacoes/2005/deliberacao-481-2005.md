@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,7 +164,7 @@ O plano de estudos do mestrado consta do anexo II a este Regulamento. Eventuais 
 
 Coordenação
 
-O mestrado será coordenado pela comissão de mestrados do Departamento de Sociologia e os seus coordenadores científicos serão os Profs. Doutores António Pedro Dores, Manuel João Ramos e Santos Bessa, cabendo-lhes, respectivamente, as seguintes competências:
+O mestrado será coordenado pela comissão de mestrados do Departamento de Sociologia e os seus coordenadores científicos serão os Profs. Doutores [nome], [nome], cabendo-lhes, respectivamente, as seguintes competências:
 
 a) Comissão de mestrados:
 
@@ -368,7 +370,7 @@ Disciplinas ... Horas ... UC
 
 1.º semestre
 
-1 - Risco e Trauma: Vertentes Representacionais e Epidemiológicas ... 45 ... 3
+1 - Risco e Trauma: Vertentes [nome] ... 45 ... 3
 
 2 - Trauma e Ciências de Saúde ... 60 ... 4
 

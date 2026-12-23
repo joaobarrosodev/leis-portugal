@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:67072209:por
 title: Declaração n.º 86/2015
 short_title: null
-summary: Correção material da 1.ª Revisão do PDM de Pombal
+summary: Correção material da 1.ª Revisão do PDM [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ a) [...];
 
 b) [...];
 
-c) Nível III - Abiúl, Almagreira, Carriço, Carnide, Ilha, Mata Mourisca, Pelariga, Redinha; Santiago de Litém, São Simão de Litém, Vermoil, Vila Cã, Ranhas, Ramalhais, Assanha da Paz/Barros da Paz, Silveirinhas, Vieirinhos e Marinha da Guia/Caxaria/Vale de Leside;
+c) Nível III - Abiúl, Almagreira, Carriço, Carnide, Ilha, Mata Mourisca, Pelariga, Redinha; Santiago de Litém, São Simão de Litém, Vermoil, Vila Cã, Ranhas, Ramalhais, Assanha da Paz/[nome], Silveirinhas, Vieirinhos e Marinha da Guia/Caxaria/Vale de Leside;
 
 d) [...].
 

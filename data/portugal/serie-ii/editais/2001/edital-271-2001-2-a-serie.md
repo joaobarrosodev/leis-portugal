@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,16 +156,16 @@ c) Mérito científico e pedagógico dos candidatos, adequado à área científi
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Alberto Augusto Antas de Barros Júnior, presidente do Instituto Politécnico de Lisboa. Por subdelegação de funções: José António Mendes Viegas Soares, presidente do conselho científico da Escola Superior de Comunicação Social.
+Presidente - Alberto Augusto Antas de Barros Júnior, presidente do Instituto Politécnico de Lisboa. Por subdelegação de funções: [nome], presidente do conselho científico da Escola Superior de Comunicação Social.
 
 Vogais efectivos:
 
-Maria Leonor Ribeiro Fonseca Calixto Machado de Sousa, professora catedrática da Faculdade de Ciências Sociais e Humanas, da Universidade Nova de Lisboa.
+[nome], professora catedrática da Faculdade de Ciências Sociais e Humanas, da Universidade Nova de Lisboa.
 
-Filipe da Costa Silva Pinto Furtado, professor catedrático da Faculdade de Ciências Sociais e Humanas, da Universidade Nova de Lisboa.
+[nome], professor catedrático da Faculdade de Ciências Sociais e Humanas, da Universidade Nova de Lisboa.
 
-José Orlando Strecht Ribeiro, professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Lisboa.
+[nome], professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Lisboa.
 
-Vogal suplente - Maria Teresa Pinto Coelho, professora associada da Faculdade de Ciências Sociais e Humanas, da Universidade Nova de Lisboa.
+Vogal suplente - [nome], professora associada da Faculdade de Ciências Sociais e Humanas, da Universidade Nova de Lisboa.
 
 1 de Março de 2001. - O Presidente do Conselho Directivo, Fernando Leopoldo Severino Otero.

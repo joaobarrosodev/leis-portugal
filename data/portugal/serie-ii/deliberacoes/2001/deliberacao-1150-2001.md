@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1150/2001
 
-Deliberação n.º 1150/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/GJU/172, de 28 de Maio de 2001, da comissão de avaliação de transferências, relativa ao pedido de transferência da Farmácia Nunes Feijão, sita na Rua das Janelas Verdes, 90, na freguesia de Santos-o-Velho, concelho de Lisboa, distrito de Lisboa, formulado em 26 de Janeiro de 2001, ao abrigo do n.º 2.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro, delibera deferir o pedido de transferência da Farmácia Nunes Feijão, para a Urbanização das Três Oliveiras, lote 22, rés-do-chão, direito, Vila Chã, freguesia de Santo António da Charneca, concelho do Barreiro, distrito de Setúbal, ao abrigo dos n.os 1.º a 6.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro.
+Deliberação n.º 1150/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/GJU/172, de 28 de Maio de 2001, da comissão de avaliação de transferências, relativa ao pedido de transferência da Farmácia [nome], sita na Rua [morada], na freguesia de Santos-o-Velho, concelho de Lisboa, distrito de Lisboa, formulado em 26 de Janeiro de 2001, ao abrigo do n.º 2.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro, delibera deferir o pedido de transferência da Farmácia [nome], para a Urbanização das Três Oliveiras, lote 22, rés-do-chão, direito, Vila Chã, freguesia de Santo António da Charneca, concelho do Barreiro, distrito de Setúbal, ao abrigo dos n.os 1.º a 6.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro.
 
 28 de Junho de 2001. - Pelo Conselho de Administração, o Presidente, Miguel Andrade.

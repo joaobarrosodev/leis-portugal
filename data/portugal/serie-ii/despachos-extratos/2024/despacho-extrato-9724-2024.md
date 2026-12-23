@@ -4,7 +4,7 @@ id: pt:dre:885207598:por
 title: Despacho (extrato) n.º 9724/2024
 short_title: null
 summary: Consolidação definitiva da mobilidade na categoria e celebração de contrato de trabalho em funções públicas por tempo
-  indeterminado com a trabalhadora Vanda Cristina Infante de Sousa, assistente operacional.
+  indeterminado com a trabalhadora [nome], assistente operacional.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Despacho (extrato) n.º 9724/2024
 
-Em cumprimento do disposto na alínea b), do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e por meu despacho de 8 de agosto 2024, após anuência do Senhor Administrador dos Serviços de Ação Social da Universidade de Lisboa, foi consolidada definitivamente a mobilidade na categoria da assistente operacional Vanda Cristina Infante de Sousa, ficando colocada na 1.ª posição remuneratória da carreira e categoria de assistente técnica, no nível 5 da Tabela Remuneratória Única, tendo sido celebrado o respetivo contrato de trabalho em funções públicas por tempo indeterminado, com efeitos a 1 de junho de 2024.
+Em cumprimento do disposto na alínea b), do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e por meu despacho de 8 de agosto 2024, após anuência do Senhor Administrador dos Serviços de Ação Social da Universidade de Lisboa, foi consolidada definitivamente a mobilidade na categoria da assistente operacional [nome], ficando colocada na 1.ª posição remuneratória da carreira e categoria de assistente técnica, no nível 5 da Tabela Remuneratória Única, tendo sido celebrado o respetivo contrato de trabalho em funções públicas por tempo indeterminado, com efeitos a 1 de junho de 2024.
 
 8 de agosto de 2024. - O Secretário-Adjunto da Procuradoria-Geral da República, Rui Dias Fernandes.
 

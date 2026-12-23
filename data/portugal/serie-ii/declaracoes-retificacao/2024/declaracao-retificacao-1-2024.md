@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 12880/2023](ht
 
 No sumário, onde se lê:
 
-«[...] da Major da Guarda Nacional da República Ana Filipa Meleiro Bernardo»
+«[...] da Major da Guarda Nacional da República [nome]»
 
 deve ler-se:
 
-«[...] da Major da Guarda Nacional Republicana Ana Filipa Meleiro Bernardo, como especialista do Núcleo de Assessoria Técnica da Procuradoria-Geral da República.»
+«[...] da Major da Guarda Nacional [nome], como especialista do Núcleo de Assessoria Técnica da Procuradoria-Geral da República.»
 
 No texto, onde se lê:
 

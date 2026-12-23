@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ No uso da competência conferida pela alínea g) do n.º 1 do artigo 25.º do re
 
 ###### Artigo 1.º — Âmbito e objeto
 
-1 - O presente regulamento estabelece as regras de comparticipação municipal no transporte escolar do aluno residente em Barrancos, que se encontre a frequentar estabelecimento de ensino secundário em Moura.
+1 - O presente regulamento estabelece as regras de comparticipação municipal no transporte escolar do aluno residente em [morada], que se encontre a frequentar estabelecimento de ensino secundário em Moura.
 
 2 - A comparticipação prevista no presente regulamento abrange também o aluno que se encontre a frequentar o estabelecimento de ensino secundário profissional em Moura, desde que não seja beneficiário de subsídio de transporte ou equivalente.
 

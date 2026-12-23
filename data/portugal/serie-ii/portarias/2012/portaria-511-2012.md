@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,25 +99,25 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 26 de setembro de 20012, ingressar no Quadro Permanente da Arma de Cavalaria no posto de Alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Aspirante Aluno 03866809, Mauro Daniel Pires Covas - 14,37
+Aspirante Aluno [número], [nome] - 14,37
 
-Aspirante Aluno 11791604, Frederico Ferreira Santos - 14,05
+Aspirante Aluno [número], [nome] - 14,05
 
-Aspirante Aluno 14336306, Pedro Miguel da Costa Julio - 13,73
+Aspirante Aluno [número], [nome] - 13,73
 
-Aspirante Aluno 08155301, Daniel José Oliveira Fernandes - 13,66
+Aspirante Aluno [número], [nome] - 13,66
 
-Aspirante Aluno 11998305, Cristina Isabel Abelho Borralho - 13,61
+Aspirante Aluno [número], [nome] - 13,61
 
-Aspirante Aluno 05282406, João Miguel Martins Ferreira dos Santos - 13,21
+Aspirante Aluno [número], [nome] - 13,21
 
-Aspirante Aluno 16685106, Sandra Sofia Nunes Amaro - 12,95
+Aspirante Aluno [número], [nome] - 12,95
 
-Aspirante Aluno 05616905, Vasco Rafael Caridade Monteiro - 12,79
+Aspirante Aluno [número], [nome] - 12,79
 
-Aspirante Aluno 17464904, Bruno Manuel Sousa Ferreira - 12,68
+Aspirante Aluno [número], [nome] - 12,68
 
-Aspirante Aluno 13663305, Diogo José Silva Carrilho - 12,51
+Aspirante Aluno [número], [nome] - 12,51
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de outubro de 2012, nos termos do disposto na alínea a) do n.º 1 do artigo 175.º do EMFAR, ficando integrados na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

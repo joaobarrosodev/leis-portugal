@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ validation:
 
 Por ter saído com inexatidão o Despacho n.º 8750/2024, publicado no Diário da República, 2.ª série, n.º 150, de 5 de agosto de 2024, retifica-se que onde se lê:
 
-"1 - Manda o General Chefe do Estado-Maior do Exército, promover ao posto de Sargento-Ajudante, nos termos do disposto no n.º 1 do artigo 183.º do Estatuto dos Militares das Forças Armadas, aprovado em anexo ao [Decreto-Lei n.º 90/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2015-67348942), de 29 de maio, na sua redação atual, conjugado com o n.º 1 do artigo 3.º e n.º 2 do artigo 1.º ambos do [Decreto-Lei n.º 114-E/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716), de 7 de dezembro, que procede à recomposição de carreiras dos Deficientes das Forças Armadas, o Sargento-Ajudante Graduado de Infantaria com o Número de Identificação Militar 51982911, Brito António de Figueiredo.
+"1 - Manda o General Chefe do Estado-Maior do Exército, promover ao posto de Sargento-Ajudante, nos termos do disposto no n.º 1 do artigo 183.º do Estatuto dos Militares das Forças Armadas, aprovado em anexo ao [Decreto-Lei n.º 90/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2015-67348942), de 29 de maio, na sua redação atual, conjugado com o n.º 1 do artigo 3.º e n.º 2 do artigo 1.º ambos do [Decreto-Lei n.º 114-E/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716), de 7 de dezembro, que procede à recomposição de carreiras dos Deficientes das Forças Armadas, o Sargento-Ajudante Graduado de Infantaria com o Número de Identificação Militar [número], [nome].
 
 2 - A atribuição da presente promoção produz efeitos à data de assinatura do presente despacho, e não confere ao militar o direito ao pagamento de quaisquer retroativos, nos termos do disposto no n.º 2 do artigo 3.º do [Decreto-Lei n.º 114-E/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716), de 7 de dezembro."
 
 deve ler-se:
 
-"1 - Manda o General Chefe do Estado-Maior do Exército promover ao posto de Sargento-Ajudante, com antiguidade reportada a 16 de março de 1981, nos termos do disposto no n.º 1 do artigo 183.º do Estatuto dos Militares das Forças Armadas, aprovado em anexo ao [Decreto-Lei n.º 90/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2015-67348942), de 29 de maio, na sua redação atual, conjugado com o n.º 1 do artigo 3.º e o n.º 2 do artigo 1.º, ambos do [Decreto-Lei n.º 114-E/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716), de 7 de dezembro, que procede à recomposição de carreiras dos Deficientes das Forças Armadas, o Sargento-Ajudante Graduado de Infantaria com o número de identificação militar 51982911, Brito António de Figueiredo.
+"1 - Manda o General Chefe do Estado-Maior do Exército promover ao posto de Sargento-Ajudante, com antiguidade reportada a 16 de março de 1981, nos termos do disposto no n.º 1 do artigo 183.º do Estatuto dos Militares das Forças Armadas, aprovado em anexo ao [Decreto-Lei n.º 90/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2015-67348942), de 29 de maio, na sua redação atual, conjugado com o n.º 1 do artigo 3.º e o n.º 2 do artigo 1.º, ambos do [Decreto-Lei n.º 114-E/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716), de 7 de dezembro, que procede à recomposição de carreiras dos Deficientes das Forças Armadas, o Sargento-Ajudante Graduado de Infantaria com o número de identificação militar [número], [nome].
 
 2 - A atribuição da presente promoção produz efeitos à data de assinatura do presente despacho, e não confere ao militar o direito ao pagamento de quaisquer retroativos, nos termos do disposto no n.º 2 do artigo 3.º do [Decreto-Lei n.º 114-E/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716), de 7 de dezembro."
 

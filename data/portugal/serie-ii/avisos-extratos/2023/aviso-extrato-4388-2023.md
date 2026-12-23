@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:207987372:por
 title: Aviso (extrato) n.º 4388/2023
 short_title: null
-summary: Renovação da passagem ao regime de tempo integral do Doutor Corrado Andini
+summary: Renovação da passagem ao regime de tempo integral do Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Aviso (extrato) n.º 4388/2023
 
-Por despacho do Reitor da Universidade da Madeira, Professor Doutor José Manuel Cunha Leal Molarinho Carmo, datado de 23/09/2021, foi autorizada a renovação da passagem ao regime de tempo integral do contrato de trabalho em funções públicas por tempo indeterminado em regime de tenure, do Doutor Corrado Andini, Professor Associado, da Faculdade de Ciências Sociais da Universidade da Madeira, com efeitos a 01 de outubro de 2021, nos termos do n.º 2 do artigo 67.º do Estatuto da Carreira Docente Universitária.
+Por despacho do Reitor da Universidade da Madeira, Professor Doutor José Manuel Cunha Leal Molarinho Carmo, datado de 23/09/2021, foi autorizada a renovação da passagem ao regime de tempo integral do contrato de trabalho em funções públicas por tempo indeterminado em regime de tenure, do Doutor [nome], Professor Associado, da Faculdade de Ciências Sociais da Universidade da Madeira, com efeitos a 01 de outubro de 2021, nos termos do n.º 2 do artigo 67.º do Estatuto da Carreira Docente Universitária.
 
 14 de fevereiro de 2023. - O Reitor, Prof. Doutor Sílvio Moreira Fernandes.
 

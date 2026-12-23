@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,17 +100,17 @@ Considerando que:
 
 A Equipa Multidisciplinar de Desenvolvimento Económico e Social, Modernização e Suporte é composta pelos seguintes elementos:
 
-João Paulo Moita dos Santos - Chefe de Equipa, equiparado para efeitos remuneratórios, conforme deliberado pela Assembleia Municipal na sua sessão ordinária de 21 de dezembro de 2012, a titular de cargo de direção intermédia de 2.º grau - Chefe de Divisão Municipal;
+[nome] - Chefe de Equipa, equiparado para efeitos remuneratórios, conforme deliberado pela Assembleia Municipal na sua sessão ordinária de 21 de dezembro de 2012, a titular de cargo de direção intermédia de 2.º grau - Chefe de Divisão Municipal;
 
-Ana Maria Alves Figueiredo Oliveira da Silva, Cristina Manuela Pereira Carvalho, José António Cardoso, Maria João Pombo Moutinho Machado, Maria Otília Sousa Lopes, Mónica Alejandra Cheganças Ramos e Pedro Manuel Vieira de Melo Cabral, Técnicos Superiores;
+[nome], [nome], [nome], [nome], [nome], [nome], Técnicos Superiores;
 
-Anabela Mendes Moura Silva, José Jorge Vilaça Garcia Balsa e Maria Armanda Xavier Ferreira, Coordenadores Técnicos;
+[nome], [nome], Coordenadores Técnicos;
 
-Ana Carla Oliveira Costa, Conceição Rosa Martins Sousa, Dina Maria Ferraz Figueira Fonseca, Frederico Diogo Ferreira Gomes, Isabel Maria Neves da Fonseca Soares, Manuela Maria Ferreira Rego, Maria Clara Soeiro Frias Martins, Natália Gonçalves Santos Neves e Rui Alberto Costa Carvalho, Assistentes Técnicos;
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], Assistentes Técnicos;
 
-Ana Cristina Morais Macedo Pinto, José Manuel Pereira Soares, José Mário Lopes Miranda, Assistentes Operacionais.
+[nome], [nome], [nome], Assistentes Operacionais.
 
-Marcos António Neves da Fonseca, Técnico de Informática.
+[nome], Técnico de Informática.
 
 9 de janeiro de 2013. - O Presidente da Câmara, Dr. João Joaquim Saraiva Ribeiro.
 

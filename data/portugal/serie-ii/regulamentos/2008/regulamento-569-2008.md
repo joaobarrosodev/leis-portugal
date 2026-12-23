@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Considerando a existência de um espaço municipal vocacionado para este tipo de
 
 Considerou esta autarquia ser perfeitamente justificada e oportuna a abertura da Creche Casa da Criança, um espaço ao serviço dos munícipes, com horário alargado, das 8h00 às 19h00, que acolhe crianças de várias freguesias do concelho, permitindo assim aos pais desenvolver as suas actividades profissionais.
 
-Fica assim cumprido mais um dos desejos da Dr.ª Maria José Costa Alves, doadora do espaço à autarquia, que pretendia que nesse local funcionasse um espaço destinado às crianças.
+Fica assim cumprido mais um dos desejos da Dr.ª [nome], doadora do espaço à autarquia, que pretendia que nesse local funcionasse um espaço destinado às crianças.
 
 ###### Artigo 1.º — Definição
 
@@ -138,7 +140,7 @@ Fica assim cumprido mais um dos desejos da Dr.ª Maria José Costa Alves, doador
 
 1 - A admissão de utentes é da competência da Câmara Municipal de Sernancelhe, tendo em conta designadamente os seguintes critérios de prioridade:
 
-a) Filho de Funcionário da Câmara;
+a) [nome];
 
 b) Falta ou incapacidade dos pais;
 

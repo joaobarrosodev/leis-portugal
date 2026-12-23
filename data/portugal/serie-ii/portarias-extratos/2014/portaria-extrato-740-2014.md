@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:56884292:por
 title: Portaria (extrato) n.º 740/2014
 short_title: null
-summary: Passagem à situação de reserva do TCOR INF 00056185 Paulo Jorge dos Santos Veloso
+summary: Passagem à situação de reserva do TCOR INF [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 ###### Artigo único
 
-Manda o Chefe do Estado-Maior do Exército que o TCor Inf 00056185 Paulo Jorge dos Santos Veloso, transite para a situação de reserva nos termos da alínea b) do n.º 1 do Artigo 152.º do EMFAR, conjugado com o n.º 2 do Artigo 3.º do DL-166/05 de 23set, conjugado com a alínea e) do n.º 2 do Artigo 83.º da [Lei n.º 83-C/2013](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), devendo ser considerado nesta situação desde 18 de julho de 2014.
+Manda o Chefe do Estado-Maior do Exército que o TCor Inf [número] [nome], transite para a situação de reserva nos termos da alínea b) do n.º 1 do Artigo 152.º do EMFAR, conjugado com o n.º 2 do Artigo 3.º do DL-166/05 de 23set, conjugado com a alínea e) do n.º 2 do Artigo 83.º da [Lei n.º 83-C/2013](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), devendo ser considerado nesta situação desde 18 de julho de 2014.
 
 26 de agosto de 2014. - Por delegação do Chefe do Estado-Maior do Exército, o Vice-Chefe do Estado Maior do Exército, António Carlos de Sá Campos Gil, tenente-general.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -304,7 +306,7 @@ Morada: ___
 
 Código Postal ___ - ___ Localidade ___
 
-Aluno com necessidades educativas especiais: Sim ___ Não ___
+Aluno com necessidades educativas especiais: [nome] ___
 
 Escalão Abono Família ___
 

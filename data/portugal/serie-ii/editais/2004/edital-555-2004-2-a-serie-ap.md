@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -458,6 +460,6 @@ Nota. - As taxas são acumuláveis; o responsável pagará o custo da remoção.
 
 ## ANEXO III — [(ver documento original)](https://files.diariodarepublica.pt/2s/2004/08/199104000/0003700041.pdf)
 
-## ANEXO IV — Modelo de cartão de residente na ZEDLUO
+## ANEXO IV — Modelo de cartão de residente na [morada]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2004/08/199104000/0003700041.pdf)

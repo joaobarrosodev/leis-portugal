@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1154234337:por
 title: Deliberação n.º 901/2026
 short_title: null
-summary: Designação, em regime de substituição, do mestre Sérgio Manuel dos Santos Tavares Alves como coordenador do Núcleo
-  de Apoio ao Contribuinte da Guarda.
+summary: Designação, em regime de substituição, do mestre [nome] como coordenador do Núcleo de Apoio ao Contribuinte da Guarda.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,41 +122,13 @@ O Conselho Diretivo, ao abrigo da competência prevista na alínea g) do n.º 1,
 
 1 - Fazer cessar o regime de substituição transitória tal como previsto nos termos da [Deliberação n.º 34/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/34-2026-1005800740), de 1 de julho;
 
-2 - Designar, em regime de substituição, Sérgio Manuel dos Santos Tavares Alves, como coordenador do Núcleo de Apoio ao Contribuinte da Guarda, por possuir os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas ao exercício dos cargos a prover, conforme evidenciado pela nota curricular anexa à presente deliberação, sendo autorizada a opção pelo vencimento de origem.
+2 - Designar, em regime de substituição, [nome], como coordenador do Núcleo de Apoio ao Contribuinte da Guarda, por possuir os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas ao exercício dos cargos a prover, conforme evidenciado pela nota curricular anexa à presente deliberação, sendo autorizada a opção pelo vencimento de origem.
 
 3 - A presente deliberação produz efeitos a 13 de julho de 2026.
 
 Nota curricular
 
-Sérgio Manuel dos Santos Tavares Alves.
-
-Mestre em Tecnologias e Sistemas de Informação, pela UBI - Universidade da Beira Interior, licenciado em Engenharia Informática, pelo IPG – Instituto Politécnico da Guarda, Bacharel em Ciências da Computação, pelo IPG - Instituto Politécnico da Guarda é ainda detentor de uma Pós-Graduação em Gestão - Administração Pública, pelo IPG - Instituto Politécnico da Guarda.
-
-Chefe Equipa de Conta Corrente, C. Distrital Segurança Social Guarda - ISS,IP, de 11/2012 até à presente data;
-
-Chefe Equipa de Programas e Apoio Técnico, C. Distrital Segurança Social Guarda - ISS,IP, de 02/2008 a 10/2012;
-
-Diretor Núcleo -Área Funcional Contribuintes, C. Distrital Segurança Social Guarda - ISS,IP, de 06/2004 a 01/2008;
-
-Programador de Informática, Serviço Sub-Regional da Segurança Social da Guarda, de 09/2001 a 05/2004;
-
-Programador de Informática, Centro Regional de Segurança Social do Centro - Coimbra, de 02/2000 a 08/200;
-
-Engenheiro Informático, na empresa de Informática, S. A. S-Soluções e Análise de Sistemas, de 1998 a 2000.
-
-Formador Informática, no Instituto do Emprego e Formação Profissional da Guarda (IEFP), de 1998 a 1999 lecionando várias disciplinas na área de Informática.
-
-Realizou o Curso FORGEP - Programa de Formação em Gestão Pública, INA - Instituto Nacional de Administração, IP.
-
-Participou em congressos, conferências e ações de formação em diversas áreas, designadamente Regulamento Geral das Infrações Tributárias, Associação Empresarial de Portugal (AEP); ReCap: Orientação para os Resultados - Técnico Superior, INA - Instituto Nacional de Administração, IP.; Seminário de Alta Direção para Chefias, INA - Instituto Nacional de Administração, IP; 5.º Congresso Nacional de Administração Pública: Modernização Desenvolvimento e Competitividade, INA - Instituto Nacional de Administração, IP; Auditor de Sistemas Integrados de Gestão: Qualidade Ambiente e Segurança, Instituto Politécnico da Guarda lecionado pela SGS; 2.ª jornada INA para Chefias e Quadros e Administrativos, INA - Instituto Nacional de Administração, IP; Curso de Especialização em Gestão e Administração Pública, Bestcenter - Estudos, Formação e Consultoria, L.da; Novo Código do Procedimento Administrativo, Departamento Recursos Humanos, I.S.S - I. P.; GIL - Gestão Ilícitos Criminais, Departamento Recursos Humanos, I.S.S - I. P.; Código de Procedimento e de Processo Tributário, Departamento Recursos Humanos, I.S.S - I. P.; Regime da Insolvência e das Medidas Especiais para a Recuperação de Empresas, Departamento Recursos Humanos, I.S.S - I. P.; Regime Excecional e Temporário de Regularização de Dividas, Departamento Recursos Humanos, I.S.S - I. P.; Gestor de Contribuinte - Nível formação IV, Departamento Recursos Humanos, I.S.S - I. P.; Código das Sociedades Comerciais, Significado - Entidade Formadora Certificada; Código Contratos Públicos e os seus efeitos na tramitação da Contratação Pública, INA - Instituto Nacional de Administração, IP.
-
-Grupo trabalho implementação da CAF - Estrutura Comum de Avaliação”, Centro Distrital da Guarda.
-
-Universidade de Coventry - Inglaterra, Estágio Final de Curso com média de 17 Valores.
-
-Intercâmbio Erasmus – San Sebastian - Espanha, Curso Intensivo Internacional sobre o “Uso da Internet em Aplicações Empresariais”.
-
-Formador certificado pelo IEFP com o CAP n.º EDF4535/99DC.
+[…]
 
 27 de julho de 2026. - O Presidente do Conselho Diretivo do Instituto de Gestão Financeira da Segurança Social, I. P., Nuno Venes.
 

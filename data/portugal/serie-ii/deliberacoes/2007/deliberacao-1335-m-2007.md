@@ -1,7 +1,7 @@
 ---
 schema_version: '1.0'
 id: pt:dre:1066424:por
-title: Deliberação n.º 1335-M/2007
+title: Deliberação n.º 1335-M/[número]
 short_title: null
 summary: Deliberação de 23 de Março de 2007 do conselho de administração da Universidade do Porto que cede direito de superfície
   de terrenos identificados na mesma deliberação à UPTEC - Associação de Transferência de Tecnologia da Asprela
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
   errors: []
 ---
 
-# Deliberação n.º 1335-M/2007
+# Deliberação n.º 1335-M/[número]
 
 Considerando que a UPTEC - Associação de Transferência de Tecnologia da Asprela:
 
@@ -131,17 +133,17 @@ O conselho administrativo, órgão de governo que, nos termos da lei e dos estat
 
 A Universidade do Porto, cede à UPTEC - Associação de Transferência de Tecnologia da Asprela, associação privada, sem fins lucrativos n.º 507847695, com sede no Edifício da Reitoria da Universidade do Porto sito à Praça Gomes Teixeira, no Porto o direito de superfície das seguintes parcelas de terreno melhor identificadas na planta em anexo a este protocolo, a qual passa a fazer parte integrante do mesmo:
 
-a) 186,38 m2 de uma parcela (7A) de terreno para construção, com a área total de 15000 m2, sita no Lugar da Bouça, freguesia de Paranhos, concelho do Porto, a confrontar de Norte e Nascente com terrenos do Estado, Sul com a Rua Dionísio Santos Silva e Universidade Católica e Poente com a Rua António Bernardino de Almeida, inscrita na matriz predial sob o artigo 12455, descrita na 1.ª Conservatória do Registo Predial do Porto sob o n.º 22520, adquirida pela Direcção-Geral das Construções Escolares por escritura pública de 18 de Janeiro de 1978 do 4.º Cartório Notarial do Porto;
+a) 186,38 m2 de uma parcela (7A) de terreno para construção, com a área total de 15000 m2, sita no Lugar da Bouça, freguesia de Paranhos, concelho do Porto, a confrontar de Norte e Nascente com terrenos do Estado, Sul com a Rua Dionísio Santos Silva e Universidade Católica e Poente com a Rua António Bernardino de Almeida, inscrita na matriz predial sob o artigo [número], descrita na [número].ª Conservatória do Registo Predial do Porto sob o n.º 22520, adquirida pela Direcção-Geral das Construções Escolares por escritura pública de 18 de Janeiro de 1978 do 4.º Cartório Notarial do Porto;
 
-b) 1,09 m2 de uma parcela (9) de terreno para construção, com a área total de 10288 m2, sita no Lugar do Ribeiro, freguesia de Paranhos, concelho do Porto, a confrontar do Norte e Poente com terrenos do Estado, Sul e Nascente com a Rua da Asprela, inscrita na matriz predial sob o artigo 12457, descrito na 1.ª Conservatória do Registo Predial do Porto sob o n.º 2669 da freguesia de Paranhos, adquirida pela Direcção-Geral das Construções Escolares por escritura pública de 27 de Janeiro de 1977 do 6.º Cartório Notarial do Porto.
+b) 1,09 m2 de uma parcela (9) de terreno para construção, com a área total de 10288 m2, sita no Lugar do Ribeiro, freguesia de Paranhos, concelho do Porto, a confrontar do Norte e Poente com terrenos do Estado, Sul e Nascente com a Rua da Asprela, inscrita na matriz predial sob o artigo [número], descrito na [número].ª Conservatória do Registo Predial do Porto sob o n.º 2669 da freguesia de Paranhos, adquirida pela Direcção-Geral das Construções Escolares por escritura pública de 27 de Janeiro de 1977 do 6.º Cartório Notarial do Porto.
 
-c) 363,39 m2 de uma parcela (2A) de terreno para construção, com a área total de 1060 m2, sita no Lugar do Ribeiro ou da Bouça, freguesia de Paranhos, concelho do Porto, a confrontar de Nascente e Sul com terrenos do Estado, Norte e Poente com caminho, inscrita na matriz predial sob o artigo 12450, descrita na 1.ª Conservatória do Registo Predial do Porto sob o n.º 1406 da freguesia de Paranhos, adquirida pela Direcção-Geral das Construções Escolares por escritura pública de 27 de Janeiro de 1978 do 4.º Cartório Notarial do Porto.
+c) 363,39 m2 de uma parcela (2A) de terreno para construção, com a área total de 1060 m2, sita no Lugar do Ribeiro ou da Bouça, freguesia de Paranhos, concelho do Porto, a confrontar de Nascente e Sul com terrenos do Estado, Norte e Poente com caminho, inscrita na matriz predial sob o artigo [número], descrita na [número].ª Conservatória do Registo Predial do Porto sob o n.º 1406 da freguesia de Paranhos, adquirida pela Direcção-Geral das Construções Escolares por escritura pública de 27 de Janeiro de 1978 do 4.º Cartório Notarial do Porto.
 
-d) 40,15 m2 de uma parcela (11A) de terreno para construção, com a área total de 1075 m2, sita no Lugar da Bouça, freguesia de Paranhos, concelho do Porto, a confrontar do Norte e Sul com Francisco da Silva Moutinho do Nascente com Herdeiros de Carlos Ferreira da Costa, e do Poente com a Rua da Asprela, inscrita na matriz predial sob o artigo 12645, descrita na 1.ª Conservatória do Registo Predial do Porto sob o n.º 3509, da freguesia de Paranhos, adquirida pela Direcção-Geral das Construções Escolares por escritura pública de 26 de Janeiro de 1978 do 4.º Cartório Notarial do Porto.
+d) 40,15 m2 de uma parcela (11A) de terreno para construção, com a área total de 1075 m2, sita no Lugar da Bouça, freguesia de Paranhos, concelho do Porto, a confrontar do Norte e Sul com [nome] com Herdeiros de [nome], e do Poente com a Rua da Asprela, inscrita na matriz predial sob o artigo [número], descrita na [número].ª Conservatória do Registo Predial do Porto sob o n.º 3509, da freguesia de Paranhos, adquirida pela Direcção-Geral das Construções Escolares por escritura pública de 26 de Janeiro de 1978 do 4.º Cartório Notarial do Porto.
 
-e) 21,17 m2 de uma parcela (13C) de terreno para construção, com a área total de 4354 m2, sita no Lugar do Ribeiro, freguesia de Paranhos, concelho do Porto, a confrontar do Norte e Poente com a Rua da Asprela, Sul com Ribeiro e Nascente com terrenos do Estado, inscrita na matriz predial sob o artigo 12460, descrita na 1.ª Conservatória do Registo Predial do Porto sob o n.º 2668 da freguesia de Paranhos, adquirida pela Direcção-Geral das Construções Escolares por escritura pública de 27 de Janeiro de 1977 do 4.º Cartório Notarial do Porto. Registada a favor da Universidade do Porto.
+e) 21,17 m2 de uma parcela (13C) de terreno para construção, com a área total de 4354 m2, sita no Lugar do Ribeiro, freguesia de Paranhos, concelho do Porto, a confrontar do Norte e Poente com a Rua da Asprela, Sul com [nome] com terrenos do Estado, inscrita na matriz predial sob o artigo [número], descrita na [número].ª Conservatória do Registo Predial do Porto sob o n.º 2668 da freguesia de Paranhos, adquirida pela Direcção-Geral das Construções Escolares por escritura pública de 27 de Janeiro de 1977 do 4.º Cartório Notarial do Porto. Registada a favor da Universidade do Porto.
 
-f) 521,64 m2 de uma parcela (1) de terreno para construção, com a área total de 2568,99 m2, sita no Lugar da Asprela, em Paranhos, no Porto, a confrontar do Norte, Sul, Nascente e Poente com o Estado, inscrita na matriz predial sob o artigo 12709, descrita na 1.ª Conservatória do Registo Predial do Porto sob o n.º 3294 da freguesia de Paranhos. Esta parcela de terreno, não obstante estar registada a favor do Estado, está sob a gestão da Universidade do Porto nos termos do Despacho 113/MEC/86, publicado no Diário da República, 2.ª série, n.º 138, de 19 de Junho.
+f) 521,64 m2 de uma parcela (1) de terreno para construção, com a área total de 2568,99 m2, sita no Lugar da Asprela, em Paranhos, no Porto, a confrontar do Norte, Sul, Nascente e Poente com o Estado, inscrita na matriz predial sob o artigo [número], descrita na [número].ª Conservatória do Registo Predial do Porto sob o n.º 3294 da freguesia de Paranhos. Esta parcela de terreno, não obstante estar registada a favor do Estado, está sob a gestão da Universidade do Porto nos termos do Despacho 113/MEC/86, publicado no Diário da República, 2.ª série, n.º 138, de 19 de Junho.
 
 2.ª
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Substituição do representante do Grupo Parlamentar do Partido Socialista no Conselho de Acompanhamento dos Julgados de Paz
 
-Para os efeitos previstos na alínea b) do n.º 2 do artigo 65.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, declara-se que a Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias da Assembleia da República designou a Deputada Sónia Isabel Fernandes Sanfona Cruz Mendes como representante do Grupo Parlamentar do Partido Socialista, em virtude da cessação de funções do Deputado Marcos Perestrello.
+Para os efeitos previstos na alínea b) do n.º 2 do artigo 65.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, declara-se que a Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias da Assembleia da República designou a [nome] como representante do Grupo Parlamentar do Partido Socialista, em virtude da cessação de funções do Deputado [nome].
 
 3 de Abril de 2008. - A Secretária-Geral, em substituição, Teresa Xardoné.

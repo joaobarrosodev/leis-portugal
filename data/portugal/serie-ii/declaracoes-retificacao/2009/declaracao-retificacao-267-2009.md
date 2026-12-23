@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 267/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 123 de 27 de Julho de 2008 o [Despacho (extracto) n.º 17496/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/17496-2008-3289972), onde lê que a professora Ana Paula Meira Coelho Mateus Folgosa, provida na categoria de Professora Titular do Departamento de Línguas pertence ao Grupo 330, deve ler-se que pertence ao Grupo 220 e onde se lê que a professora Helena Paula Afonso pertence ao Grupo 300 deve ler-se 320.
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 123 de 27 de Julho de 2008 o [Despacho (extracto) n.º 17496/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/17496-2008-3289972), onde lê que a professora [nome], provida na categoria de Professora Titular do Departamento de Línguas pertence ao Grupo 330, deve ler-se que pertence ao Grupo 220 e onde se lê que a professora [nome] pertence ao Grupo 300 deve ler-se 320.
 
 23 de Janeiro de 2009. - A Presidente da Comissão Administrativa Provisória, Helena Paula Afonso.

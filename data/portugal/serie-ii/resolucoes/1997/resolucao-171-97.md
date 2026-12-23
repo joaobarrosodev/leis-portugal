@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: not_in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,14 +85,13 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2376978:por
-  label: "Prorrogada por mais 12 meses a nomeação de Alberto Maria Gonçalves Vieira Borges nomeado pelo presente diploma,\
-    \ pela RES.173/98(2ªSÉRIE).1998.10.08.PCM DR.IIS [248] DE 27/OUT/1998\0\0"
+  label: "Prorrogada por mais 12 meses a nomeação de [nome] nomeado pelo presente diploma, pela RES.173/98(2ªSÉRIE).1998.10.08.PCM\
+    \ DR.IIS [248] DE 27/OUT/1998\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/173-1998-2376978
   date: '1998-10-08'
 - type: amended_by
   target: pt:dre:1987058:por
-  label: "Prorrogada a nomeação de Alberto Maria Gonçalves Vieira Borges pela RES.141/99(2ªSÉRIE).1999.10.08.PCM DR.IIS [247]\
-    \ DE 22/OUT/1999\0\0"
+  label: "Prorrogada a nomeação de [nome] pela RES.141/99(2ªSÉRIE).1999.10.08.PCM DR.IIS [247] DE 22/OUT/1999\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/141-1999-1987058
   date: '1999-10-08'
 - type: repealed_by

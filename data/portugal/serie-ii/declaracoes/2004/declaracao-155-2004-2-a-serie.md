@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Declaração n.º 155/2004 (2.ª série). - Por despacho do Secretário de Estado da Administração Interna de 13 de Novembro de 2001:
 
-Luís Carlos da Silva Antunes, soldado de infantaria n.º 1940418, da Brigada Territorial n.º 4 da Guarda Nacional Republicana - punido com a pena de 12 dias de suspensão, cf. por violação da alínea a) dos n.os 1 e 2 do artigo 9.º do Regulamento de Disciplina da Guarda Nacional Republicana ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), por inobservância do n.º 6 da circular n.º 7237, de 25 de Julho de 1996, da 3.ª REP/CG/GNR e do n.º 1 do artigo 81.º, do CE, aprovado pelo [Decreto-Lei n.º 144/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-1994-269595), de 3 de Maio, com as alterações do [Decreto-Lei n.º 2/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1998-223835), de 3 de Janeiro. (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento.)
+[nome], soldado de infantaria n.º [número], da Brigada Territorial n.º 4 da Guarda Nacional Republicana - punido com a pena de 12 dias de suspensão, cf. por violação da alínea a) dos n.os 1 e 2 do artigo 9.º do Regulamento de Disciplina da Guarda Nacional Republicana ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), por inobservância do n.º 6 da circular n.º 7237, de 25 de Julho de 1996, da 3.ª REP/CG/GNR e do n.º 1 do artigo 81.º, do CE, aprovado pelo [Decreto-Lei n.º 144/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-1994-269595), de 3 de Maio, com as alterações do [Decreto-Lei n.º 2/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1998-223835), de 3 de Janeiro. (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento.)
 
 30 de Abril de 2004. - Pelo Chefe do Estado-Maior, José Manuel da Costa Pereira, coronel de infantaria.

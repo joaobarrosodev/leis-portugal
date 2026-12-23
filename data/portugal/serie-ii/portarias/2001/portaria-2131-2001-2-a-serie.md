@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,17 +114,17 @@ Quadro de oficiais ENGEL:
 
 Capitão:
 
-TEN ENGEL Q 083356-J, Delfim Zambujo das Dores - AFA.
+TEN ENGEL Q [número], [nome] - AFA.
 
-TEN ENGEL Q 100853-G, Pedro Miguel Rodrigues dos Santos - DE.
+TEN ENGEL Q [número], [nome] - DE.
 
-TEN ENGEL Q 100860-K, António João Sousa Marques - DE.
+TEN ENGEL Q [número], [nome] - DE.
 
-TEN ENGEL ADCN 082174-J, Paulo Alexandre Leandro dos Santos - OGMA-SA.
+TEN ENGEL ADCN [número], [nome] - OGMA-SA.
 
-TEN ENGEL Q 086036-A, Paulo Jorge Macedo Fernandes da Conceição Gonçalves - DE.
+TEN ENGEL Q [número], [nome] - DE.
 
-TEN ENGEL Q 088112-A, Sérgio Manuel Silvestre da Cruz - DE.
+TEN ENGEL Q [número], [nome] - DE.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2001.
 

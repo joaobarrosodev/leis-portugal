@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Plano de Pormenor da Área de Desenvolvimento Turístico I - Zona UZ 2 (antigos 
 
 O presidente da Assembleia Municipal apresentou o processo em epígrafe questionando os Deputados se queriam intervir.
 
-Silvina Queiroz (PCP-PEV) referiu que era uma declaração de voto avant la lettre.
+[nome] (PCP-PEV) referiu que era uma declaração de voto avant la lettre.
 
 Na sequência de outras posições tomadas nesta Assembleia, referiu que não compreendia como é que, tendo sido expropriados uma série de proprietários, com o fim de utilidade pública, cessando a referida utilidade, que era a fábrica, os terrenos fossem agora vendidos para empreendimentos turísticos. Na sequência dessa lógica votava contra, mas não necessitava de qualquer esclarecimento.
 

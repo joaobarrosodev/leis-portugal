@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1335/2007
 
-Por deliberação do conselho de administração de 12 de Junho de 2007, Maria Amélia Fonseca Pereira, chefe de serviço de medicina interna, foi nomeada directora do serviço de medicina interna, pelo um período de três anos, com efeitos a 12 de Junho de 2007.
+Por deliberação do conselho de administração de 12 de Junho de 2007, [nome], chefe de serviço de medicina interna, foi nomeada directora do serviço de medicina interna, pelo um período de três anos, com efeitos a 12 de Junho de 2007.
 
 5 de Junho de 2007. - A Vogal do Conselho de Administração, Isabel Bento.

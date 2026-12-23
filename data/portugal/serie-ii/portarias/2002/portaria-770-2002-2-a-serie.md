@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 770/2002 (2.ª série)
 
-Portaria n.º 770/2002 (2.ª série). - Considerando que a licenciada Lucrécia de Jesus Carneiro da Silva, assessora da carreira técnica superior, no exercício de funções dirigentes desde 14 de Abril de 1994, no cargo de chefe da Divisão de Apoio Técnico da Administração Regional de Saúde do Alentejo, Sub-Região de Saúde de Évora, reúne os requisitos legais para o provimento na categoria de assessor principal e requereu a criação do respectivo lugar;
+Portaria n.º 770/2002 (2.ª série). - Considerando que a licenciada [nome], assessora da carreira técnica superior, no exercício de funções dirigentes desde 14 de Abril de 1994, no cargo de chefe da Divisão de Apoio Técnico da Administração Regional de Saúde do Alentejo, Sub-Região de Saúde de Évora, reúne os requisitos legais para o provimento na categoria de assessor principal e requereu a criação do respectivo lugar;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

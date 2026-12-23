@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Procedimento concursal comum para constituição de relação jurídica de emprego público, em regime de contrato de trabalho em funções públicas por tempo indeterminado - Diversos Postos de Trabalho
 
-1 - Maria da Graça Resende Pinto Ferreira, Presidente da Junta de Freguesia de Santa Clara, torna público, no uso da competência que é conferida pela alínea a) do n.º 1, do artigo 18.º, do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro (na redação atual), e para efeitos do disposto nos n.s 1 e 2 do artigo 33.º, do Anexo da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho (adiante LTFP) e no artigo 11.º da [Portaria n.º 125-A/2019](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), de 30 de abril, na redação da Portaria 12-A/2021, de 11 de janeiro (adiante Portaria), e após deliberação da Junta de Freguesia, datada 6 de julho de 2022, se encontram abertos, pelo prazo de 10 (dez) dias úteis, contados da data da publicação do extrato no Diário da República e do aviso na BEP, procedimentos concursais comuns para constituição de relação jurídica de emprego público em regime de contrato de trabalho em funções públicas por tempo indeterminado, para preenchimento dos seguintes postos de trabalho previstos e não ocupados do mapa de pessoal da Freguesia de Santa Clara.
+1 - [nome], Presidente da Junta de Freguesia de Santa Clara, torna público, no uso da competência que é conferida pela alínea a) do n.º 1, do artigo 18.º, do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro (na redação atual), e para efeitos do disposto nos n.s 1 e 2 do artigo 33.º, do Anexo da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho (adiante LTFP) e no artigo 11.º da [Portaria n.º 125-A/2019](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), de 30 de abril, na redação da Portaria 12-A/2021, de 11 de janeiro (adiante Portaria), e após deliberação da Junta de Freguesia, datada 6 de julho de 2022, se encontram abertos, pelo prazo de 10 (dez) dias úteis, contados da data da publicação do extrato no Diário da República e do aviso na BEP, procedimentos concursais comuns para constituição de relação jurídica de emprego público em regime de contrato de trabalho em funções públicas por tempo indeterminado, para preenchimento dos seguintes postos de trabalho previstos e não ocupados do mapa de pessoal da Freguesia de Santa Clara.
 
 2 - Postos de trabalho:
 

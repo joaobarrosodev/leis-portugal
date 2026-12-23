@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ Tendo sido publicada com inexatidão a [Deliberação n.º 1113/2024](https://di
 
 Onde se lê:
 
-"Por deliberação do Conselho Diretivo do Instituto Nacional de Medicina Legal e Ciências Forenses, I. P. em sessão de 25 de julho de 2024, foi renovada a comissão de serviço de Helena Maria de Sousa Ferreira e Teixeira no cargo de Diretora do Departamento de Investigação, Formação e Documentação do INMLCF, I. P., com efeitos a partir de 25 de julho de 2024, pelo período de três anos, nos termos das disposições conjugadas dos artigos 23.º e 24.º n.º 1, do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual.
+"Por deliberação do Conselho Diretivo do Instituto Nacional de Medicina Legal e Ciências Forenses, I. P. em sessão de 25 de julho de 2024, foi renovada a comissão de serviço de [nome] no cargo de Diretora do Departamento de Investigação, Formação e Documentação do INMLCF, I. P., com efeitos a partir de 25 de julho de 2024, pelo período de três anos, nos termos das disposições conjugadas dos artigos 23.º e 24.º n.º 1, do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual.
 
 (Isento de fiscalização prévia do Tribunal de Contas)."
 
 deve ler-se:
 
-"Por deliberação do Conselho Diretivo do Instituto Nacional de Medicina Legal e Ciências Forenses, I. P. em sessão de 25 de julho de 2024, foi renovada a comissão de serviço de Helena Maria de Sousa Ferreira e Teixeira no cargo de Diretora do Departamento de Investigação, Formação e Documentação do INMLCF, I. P., com efeitos a partir de 5 de novembro de 2024, pelo período de três anos, nos termos das disposições conjugadas dos artigos 23.º e 24.º n.º 1, do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual.
+"Por deliberação do Conselho Diretivo do Instituto Nacional de Medicina Legal e Ciências Forenses, I. P. em sessão de 25 de julho de 2024, foi renovada a comissão de serviço de [nome] no cargo de Diretora do Departamento de Investigação, Formação e Documentação do INMLCF, I. P., com efeitos a partir de 5 de novembro de 2024, pelo período de três anos, nos termos das disposições conjugadas dos artigos 23.º e 24.º n.º 1, do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)"
 

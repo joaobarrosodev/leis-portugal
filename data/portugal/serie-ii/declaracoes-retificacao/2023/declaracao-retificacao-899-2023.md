@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,21 +98,21 @@ Assim, onde se lê:
 
 Vogais efetivos:
 
-Alcides José Castilho Pereira, professor catedrático da Universidade de Coimbra.
+[nome], professor catedrático da Universidade de Coimbra.
 
-Helena Margarida Nunes Pereira, professora catedrática aposentada da Universidade de Lisboa.
+[nome], professora catedrática aposentada da Universidade de Lisboa.
 
-António Maria Marques Mexia, professor catedrático da Universidade de Lisboa.
+[nome], professor catedrático da Universidade de Lisboa.
 
-Maria Teresa Marques Ferreira, professora catedrática da Universidade de Lisboa.
+[nome], professora catedrática da Universidade de Lisboa.
 
-Maria de Fátima Nunes Carvalho, professora coordenadora principal do Instituto Politécnico de Beja.
+[nome], professora coordenadora principal do Instituto Politécnico de Beja.
 
 Vogais suplentes:
 
-Ana Costa Freitas, professora catedrática aposentada da Universidade de Évora.
+[nome], professora catedrática aposentada da Universidade de Évora.
 
-Luís Miguel Cortez Mesquita de Brito, professor coordenador principal do Instituto Politécnico de Viana do Castelo»
+[nome], professor coordenador principal do Instituto Politécnico de Viana do Castelo»
 
 deve ler-se:
 
@@ -118,21 +120,21 @@ deve ler-se:
 
 [...]
 
-Helena Maria de Oliveira Freitas, professora catedrática da Universidade de Coimbra.
+[nome], professora catedrática da Universidade de Coimbra.
 
-Joaquim Marques Ferreira dos Santos, professor catedrático da Universidade de Coimbra.
+[nome], professor catedrático da Universidade de Coimbra.
 
-Fernando Silva Oliveira Baptista, professor catedrático aposentado da Universidade de Lisboa.
+[nome], professor catedrático aposentado da Universidade de Lisboa.
 
-Helena Cristina Ferreira Machado, professora catedrática da Universidade do Minho.
+[nome], professora catedrática da Universidade do Minho.
 
-Artur Fernando Arede Correia Cristóvão, professor catedrático aposentado da Universidade de Trás-os-Montes e Alto Douro.
+[nome], professor catedrático aposentado da Universidade de Trás-os-Montes e Alto Douro.
 
 Vogais suplentes:
 
-Maria Manuel Clementino, Professora Catedrática da Universidade de Coimbra.
+[nome], Professora Catedrática da Universidade de Coimbra.
 
-Ricardo Manuel Neves Vieira, Professor Coordenador Principal do Instituto Politécnico de Leiria.»
+[nome], Professor Coordenador Principal do Instituto Politécnico de Leiria.»
 
 15 de novembro de 2023. - O Vice-Presidente do Instituto Politécnico de Coimbra, Daniel Jorge Roque Martins Gomes.
 

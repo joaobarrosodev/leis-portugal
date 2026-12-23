@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ validation:
 
 # Deliberação n.º 474/2011
 
-Ao abrigo do disposto nos números 1 e 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e em harmonia com os artigos 43.º e 45.º dos Estatutos da Universidade de Lisboa, constantes de anexo ao [Despacho Normativo n.º 36/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/36-2008-2658980), do Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 148, de 1 de Agosto de 2008, o Conselho de Gestão da Universidade de Lisboa, em reunião realizada no dia 31 de Janeiro de 2011, sob a presidência do Reitor, Prof. Doutor António Manuel Seixas Sampaio da Nóvoa, e com a presença dos vogais, Prof. Doutor Carlos Manuel Baptista Lobo, Vice-Reitor e do Dr. Luís Pedro Gomes Costa Paulitos, Administrador, ao abrigo do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos artigos 38.º e 109.º do código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2009-603187), de 29 de Janeiro, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo, deliberou:
+Ao abrigo do disposto nos números 1 e 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e em harmonia com os artigos 43.º e 45.º dos Estatutos da Universidade de Lisboa, constantes de anexo ao [Despacho Normativo n.º 36/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/36-2008-2658980), do Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 148, de 1 de Agosto de 2008, o Conselho de Gestão da Universidade de Lisboa, em reunião realizada no dia 31 de Janeiro de 2011, sob a presidência do Reitor, Prof. Doutor António Manuel Seixas Sampaio da Nóvoa, e com a presença dos vogais, Prof. Doutor Carlos Manuel Baptista Lobo, Vice-Reitor e do Dr. [nome], Administrador, ao abrigo do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos artigos 38.º e 109.º do código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2009-603187), de 29 de Janeiro, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo, deliberou:
 
 1 - Delegar:
 
-a) Na coordenadora da gestão administrativa e financeira dos Museus da Politécnica, licenciada Sandra Clara Calheiros Mendes Marques, a competência para autorizar despesas com a aquisição de bens e serviços nos Museus da Politécnica até ao montante de 10.000,00 (euro).
+a) Na coordenadora da gestão administrativa e financeira dos Museus da Politécnica, licenciada [nome], a competência para autorizar despesas com a aquisição de bens e serviços nos Museus da Politécnica até ao montante de 10.000,00 (euro).
 
 2 - O Conselho de Gestão deliberou em consequência revogar a alínea d) do n.º 1 da deliberação n.º 212/2011, publicada no Diário da República, 2.ª série, n.º 15, de 21 de Janeiro
 

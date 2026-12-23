@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1025/2000. - Por deliberação de 20 de Julho de 2000 do conselho directivo:
 
-Alexandra Leonor Fernandes dos Santos, técnica de 2.ª classe no quadro do Hospital de São Pedro - Vila Real - nomeada, após concurso, provisoriamente, em comissão de serviço e pelo período de um ano, findo o qual a nomeação se converterá automaticamente em definitiva, na categoria de técnica de 2.ª classe da área funcional de esperometria da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal deste Centro Nacional, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de 2.ª classe no quadro do Hospital de São Pedro - Vila Real - nomeada, após concurso, provisoriamente, em comissão de serviço e pelo período de um ano, findo o qual a nomeação se converterá automaticamente em definitiva, na categoria de técnica de 2.ª classe da área funcional de esperometria da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal deste Centro Nacional, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 20 de Julho de 2000. - Pelo Conselho Directivo, o Vice-Presidente, Joaquim Coelho Lima.

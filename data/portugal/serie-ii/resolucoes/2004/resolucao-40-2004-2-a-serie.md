@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Resolução n.º 40/2004 (2.ª série). - I - Ao abrigo do disposto nos n.os 2 e
 
 1.7 - Obras.
 
-2 - Na vice-presidente do conselho directivo, professora-adjunta Marília Oliveira Inácio Henriques:
+2 - Na vice-presidente do conselho directivo, professora-adjunta [nome]:
 
 2.1 - Secção/Serviços académicos (assuntos académicos);
 
@@ -118,7 +120,7 @@ Resolução n.º 40/2004 (2.ª série). - I - Ao abrigo do disposto nos n.os 2 e
 
 2.4 - Serviços sociais.
 
-3 - Na vice-presidente do conselho directivo, professora-adjunta Maria Adelaide Mota de Oliveira:
+3 - Na vice-presidente do conselho directivo, professora-adjunta [nome]:
 
 3.1 - Biblioteca;
 
@@ -128,7 +130,7 @@ Resolução n.º 40/2004 (2.ª série). - I - Ao abrigo do disposto nos n.os 2 e
 
 3.4 - Assessoria à gestão financeira.
 
-4 - No representante do pessoal não docente, técnico profissional especialista principal Manuel Luís Rodrigues Catrola André:
+4 - No representante do pessoal não docente, técnico profissional especialista principal [nome]:
 
 4.1 - Núcleo técnico:
 
@@ -146,7 +148,7 @@ Gabinete de desenho;
 
 Parque de máquinas.
 
-II - Ao abrigo do disposto no artigo 41.º do Código do Procedimento Administrativo, determina-se que, em caso de ausência ou impedimento temporário, a substituição do presidente do conselho directivo e o despacho de todos os assuntos não objecto da presente delegação e que pela sua natureza ou carácter de urgência o exija, serão assegurados pela vice-presidente, professora-adjunta Marília Oliveira Inácio Henriques, a quem são conferidos, para o efeito, os poderes necessários.
+II - Ao abrigo do disposto no artigo 41.º do Código do Procedimento Administrativo, determina-se que, em caso de ausência ou impedimento temporário, a substituição do presidente do conselho directivo e o despacho de todos os assuntos não objecto da presente delegação e que pela sua natureza ou carácter de urgência o exija, serão assegurados pela vice-presidente, professora-adjunta [nome], a quem são conferidos, para o efeito, os poderes necessários.
 
 III - O presente despacho produz efeitos com a sua publicação no Diário da República, considerando-se ratificados todos os actos praticados pela presidente, pelas vice-presidentes e pelo vogal do conselho directivo, nas matérias delegadas, desde 2 de Janeiro do corrente ano até à data da publicação.
 

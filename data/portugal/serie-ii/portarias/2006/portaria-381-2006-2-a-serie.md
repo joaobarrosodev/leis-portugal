@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,13 +104,13 @@ validation:
 
 # Portaria n.º 381/2006 (2.ª série)
 
-Portaria n.º 381/2006 (2.ª série). - A Câmara Municipal de Chaves solicitou a cedência do imóvel designado por Antigo Posto Fiscal de Vilarinho da Raia, sito no lugar de Cesteiro, freguesia de Vilarelho da Raia, concelho de Chaves, distrito de Vila Real.
+Portaria n.º 381/2006 (2.ª série). - A Câmara Municipal de Chaves solicitou a cedência do imóvel designado por Antigo Posto Fiscal de [nome], sito no lugar de Cesteiro, freguesia de Vilarelho da Raia, concelho de Chaves, distrito de Vila Real.
 
 Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo ao município de Chaves do prédio urbano inscrito na matriz predial da freguesia de Vilarelho da Raia sob o artigo 450, registado na Conservatória do Registo Predial de Chaves com a descrição 00677/101194 e inscrito a favor do Estado Português pela inscrição G-1.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo ao município de Chaves do prédio urbano inscrito na matriz predial da freguesia de Vilarelho da Raia sob o artigo [número], registado na Conservatória do Registo Predial de Chaves com a descrição 00677/101194 e inscrito a favor do Estado Português pela inscrição G-1.
 
 2.º Reconhecer o interesse público da cessão, uma vez que o imóvel se destina à instalação de um centro interpretativo de paisagem em área protegida.
 

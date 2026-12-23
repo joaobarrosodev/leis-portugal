@@ -4,7 +4,7 @@ id: pt:dre:1008893:por
 title: Deliberação n.º 2008/2012
 short_title: null
 summary: Nomeação, em regime de substituição, do coordenador do Núcleo de Gestão Administrativa e Financeira do Centro de
-  Emprego e Formação Profissional de Portalegre, mestre João Carlos Dinis Candeias
+  Emprego e Formação Profissional de Portalegre, mestre [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,28 +97,12 @@ validation:
 
 # Deliberação n.º 2008/2012
 
-Ao abrigo do disposto no artigo 14.º, n.º 2 do [Decreto-Lei n.º 143/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2012-179782), de 11 de julho, que estabeleceu a nova orgânica do Instituto do Emprego e da Formação Profissional, I. P. (IEFP, I. P.) e no artigo 5.º, n.º 6 da Portaria n.º 319/2012, de 12 de outubro, que aprovou os Estatutos do IEFP, I. P., e do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), com a redação da [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), por deliberação do Conselho Diretivo de 22 de novembro de 2012, e até à conclusão do procedimento concursal para recrutamento e provimento do referido cargo, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, conforme previsto no artigo 31.º do EPD, foi nomeado, em regime de substituição, Coordenador do Núcleo de Gestão Administrativa e Financeira do Centro de Emprego e Formação Profissional de Portalegre, o mestre João Carlos Dinis Candeias, que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo, com efeitos a 4 de dezembro de 2012.
+Ao abrigo do disposto no artigo 14.º, n.º 2 do [Decreto-Lei n.º 143/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2012-179782), de 11 de julho, que estabeleceu a nova orgânica do Instituto do Emprego e da Formação Profissional, I. P. (IEFP, I. P.) e no artigo 5.º, n.º 6 da Portaria n.º 319/2012, de 12 de outubro, que aprovou os Estatutos do IEFP, I. P., e do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), com a redação da [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), por deliberação do Conselho Diretivo de 22 de novembro de 2012, e até à conclusão do procedimento concursal para recrutamento e provimento do referido cargo, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, conforme previsto no artigo 31.º do EPD, foi nomeado, em regime de substituição, Coordenador do Núcleo de Gestão Administrativa e Financeira do Centro de Emprego e Formação Profissional de Portalegre, o mestre [nome], que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo, com efeitos a 4 de dezembro de 2012.
 
 12 de dezembro de 2012. - O Vogal do Conselho Diretivo, Francisco d'Aguiar.
 
 Nota curricular
 
-João Carlos Dinis Candeias, nascido em [data], em Portalegre.
-
-Mestre em Organização e Sistemas de Informação pela Universidade de Évora em maio de 2000, Bacharel em Contabilidade, pela Escola Superior de Tecnologia e Gestão de Portalegre em julho de 1998 e Licenciado em Economia pela Universidade Católica Portuguesa em março de 1994.
-
-Desde 12 de setembro de 2007 exerce o cargo de Coordenador do Núcleo de Planeamento Avaliação e Certificação do Centro de Formação Profissional de Portalegre do IEFP.
-
-Entre janeiro de 2003 e setembro de 2007, exerceu o cargo de Coordenador do Núcleo de Planeamento Organização e Promoção do Centro de Formação Profissional de Portalegre do IEFP.
-
-Entre novembro de 2002 e janeiro de 2003, exerceu funções como Técnico Superior, no Centro de Formação Profissional de Portalegre do IEFP.
-
-Entre novembro de 1999 e novembro de 2002, foi docente da Escola Superior de Tecnologia e Gestão de Portalegre.
-
-Entre março de 1998 e novembro de 1999, exerceu o cargo de Coordenador do Núcleo de Serviços de Gestão do Centro de Formação Profissional de Portalegre do IEFP.
-
-Entre fevereiro de 1995 e de março de 1998, exerceu funções como Técnico Superior, no Centro de Formação Profissional de Portalegre do IEFP.
-
-Desde dezembro de 2002, é assistente convidado, no Instituto Politécnico de Portalegre onde leciona as disciplinas de Contabilidade do Setor Público e Introdução à Economia.
+[…]
 
 206597357

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º 12, de 17 de janeiro de 2023, o [Despacho n.º 835/2023](https://diariodarepublica.pt/dr/detalhe/despacho/835-2023-206166539), que publicou a Estrutura Organizacional e Regulamento Orgânico dos Serviços da Comunidade Intermunicipal da Região de Coimbra (CIM-RC), procede-se agora à retificação do mesmo. Assim, no n.º 2 do artigo 5.º da Estrutura Organizacional dos Serviços da Comunidade Intermunicipal da Região de Coimbra, onde se lê «A remuneração do cargo de direção intermédia de 3.º grau fixa-se na 5.ª posição remuneratória da carreira geral de técnico superior» deve ler-se «A remuneração do cargo de direção intermédia de 3.º grau fixa-se na 6.ª posição remuneratória da carreira geral de técnico superior».
 
-22 de fevereiro do 2023. - O 1.º Secretário Executivo Intermunicipal da CIM-RC, Jorge Brito.
+22 de fevereiro do 2023. - O 1.º Secretário Executivo Intermunicipal da CIM-RC, [nome].
 
 316197241

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 8/2025/2
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 167, de 29 de agosto de 2024, referente ao contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, na categoria de professor associado da Doutora Maria Alfredo Ferreira Freitas Lopes Moreira, [Despacho (extrato) n.º 10154/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/10154-2024-886180634), retifica-se que onde se lê «[...] a partir de 19/12/2023, com direito à remuneração base de 3.925,04€ [...]» deve ler-se «[...] a partir de 01/01/2024, com direito à remuneração base de 4042,79 € [...]».
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 167, de 29 de agosto de 2024, referente ao contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, na categoria de professor associado da Doutora [nome], [Despacho (extrato) n.º 10154/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/10154-2024-886180634), retifica-se que onde se lê «[...] a partir de 19/12/2023, com direito à remuneração base de 3.925,04€ [...]» deve ler-se «[...] a partir de 01/01/2024, com direito à remuneração base de 4042,79 € [...]».
 
 19 de dezembro de 2024. - A Diretora de Serviços, Aleida Lopes Vaz Carvalho.
 

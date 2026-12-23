@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2796/2009
 
-Mediante declaração da entidade emitente e em virtude de ter sido publicado com inexactidão o despacho (extracto) n.º 22158/2009 no Diário da República, 2.ª série, n.º 193, de 6 de Outubro de 2009, rectifica-se que onde se lê «Maria de Lurdes Marques Almeida, [...] pelo período de 20 anos, com início em 2 de Março de 2009.» deve ler-se «Maria de Lurdes Marques Almeida, [...] pelo período de 20 anos, com início em 3 de Março de 2009.».
+Mediante declaração da entidade emitente e em virtude de ter sido publicado com inexactidão o despacho (extracto) n.º 22158/2009 no Diário da República, 2.ª série, n.º 193, de 6 de Outubro de 2009, rectifica-se que onde se lê «[nome], [...] pelo período de 20 anos, com início em 2 de Março de 2009.» deve ler-se «[nome], [...] pelo período de 20 anos, com início em 3 de Março de 2009.».
 
 27 de Outubro de 2009. - O Secretário-Geral, João Nabais.
 

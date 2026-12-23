@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido alterada a composição do respectivo júri, rectifica-se o [Aviso 
 
 Assim, onde se lê:
 
-"Vogais suplentes: Licenciado José Carlos Magalhães, técnico superior, e Licenciada Teresa Paulo Nobrega Gomes Nogueira Malça, técnica superior"
+"Vogais suplentes: Licenciado [nome], técnico superior, e Licenciada [nome], técnica superior"
 
 Deve ler-se:
 
-"Vogais suplentes: Licenciado José Carlos Magalhães, técnico superior e Licenciado Manuel Augusto Barbosa de Sousa, técnico superior".
+"Vogais suplentes: Licenciado [nome], técnico superior e Licenciado [nome], técnico superior".
 
 4 de Setembro de 2009. - O Presidente do Conselho Directivo, António Crisóstomo Teixeira.
 

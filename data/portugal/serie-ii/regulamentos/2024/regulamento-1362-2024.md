@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ a) Empresa Ferroviária: uma empresa, detentora de licença, cuja atividade prin
 
 b) Gestor do Parque Ferroviário (GPF): empresa designada pela APSS, S. A., e identificada no seu sítio da internet, para; efetuar a gestão ferroviária de entradas e saídas de comboios no Parque (excluindo a execução da manobra dos comboios a cargo dos operadores ferroviários), interlocução com a Infraestruturas de Portugal, S. A., através do Centro de Comando Operacional de Lisboa (CCO de Lisboa), com os operadores ferroviários e com os Terminais;
 
-c) Terminais Portuários: infraestruturas situadas no Porto de Setúbal operadas por empresas terceiras que se destinam ao transporte de mercadorias abrangidas pelo Parque, designadamente: Terminal Multiusos Zona 1, Terminal Multiusos Zona 2, Terminal Roll-on Roll-Off Coelho da Mota/Autoeuropa, conforme Anexo I;
+c) Terminais Portuários: infraestruturas situadas no Porto de Setúbal operadas por empresas terceiras que se destinam ao transporte de mercadorias abrangidas pelo Parque, designadamente: Terminal Multiusos Zona 1, Terminal Multiusos Zona 2, Terminal [nome]/Autoeuropa, conforme Anexo I;
 
 d) Parque: o Parque Ferroviário do Porto de Setúbal, constituído por infraestrutura ferroviária que integra o domínio público do Estado sob administração da APSS, S. A., entre o portão de entrada da rede ferroviária nacional e os portões de entrada dos Terminais Portuários, excluindo os ramais no interior dos Terminais Portuários, sito na freguesia de São Sebastião, concelho de Setúbal, com as características indicadas no Anexo I.
 
@@ -168,7 +170,7 @@ d) Parque: o Parque Ferroviário do Porto de Setúbal, constituído por infraest
 
 2 - O Gestor da Infraestrutura disponibiliza ao público a descrição do Parque na internet, bem como informações que sejam oportunas.
 
-3 - Os contactos do GPF, disponível 24 (vinte e quatro) horas por dia, todos os dias do ano, são realizados através do correio eletrónico gpfapss@captrain.pt ou, se adequado, através do telefone 916 408 218.
+3 - Os contactos do GPF, disponível 24 (vinte e quatro) horas por dia, todos os dias do ano, são realizados através do correio eletrónico [número] ou, se adequado, através do telefone [número].
 
 ###### Artigo 5.º — Condições gerais de acesso
 
@@ -311,31 +313,31 @@ ii) Caso a Empresa Ferroviária pretenda realizar manobras de parqueamento, auto
 
 a) Gestor do Parque Ferroviário do Porto de Setúbal
 
-Telefone 916 408 218
+Telefone [número]
 
 b) CCO de Lisboa
 
-Telefone 918 912 830/211 021 519
+Telefone [número]/[número]
 
 c) MEDWAY
 
-Telefone 912 172 724/ 914 877 641
+Telefone [número]/ [número]
 
 d) CAPTRAIN
 
-Telefone 925 983 204
+Telefone [número]
 
 e) Terminal Multiúsos Zona 1 - TERSADO
 
-Telefone 962 060 305/962 035 492
+Telefone [número]/[número]
 
 f) Terminal Multiúsos Zona 2 - SADOPORT
 
-Telefone 961 741 364/910 702 506
+Telefone [número]/[número]
 
 g) Terminal RO-RO/AUTOEUROPA
 
-Telefone 936 626 139/938 644 432
+Telefone [número]/[número]
 
 ###### Artigo 10.º — Condições técnicas
 

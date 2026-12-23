@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ Gyno-Terazol, creme vaginal 8 mg/g, concedida em 24 de Julho de 1991, consubstan
 
 Gyno-Terazol, creme vaginal 4 mg/g, concedida em 24 de Julho de 1991, consubstanciada na autorização com o registo n.º 8792804;
 
-Gyno-Terazol 3, óvulo 80 mg, concedida em 24 de Julho de 1991, consubstanciada na autorização com o registo n.º 8792911;
+Gyno-Terazol 3, óvulo 80 mg, concedida em 24 de Julho de 1991, consubstanciada na autorização com o registo n.º [número];
 
-Gyno-Terazol Combipack, creme vaginal+óvulo 8 mg/g+80 mg, concedida em 24 de Julho de 1991, consubstanciada na autorização com o registo n.º 8792945;
+[nome], creme vaginal+óvulo 8 mg/g+80 mg, concedida em 24 de Julho de 1991, consubstanciada na autorização com o registo n.º 8792945;
 
 requereu ao INFARMED a revogação dos mesmos.
 

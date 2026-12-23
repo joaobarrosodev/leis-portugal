@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,23 +86,23 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Sérgio Paulo Peceguina Franco Carmo Rita, Enfermeiro, na Associação Humanitária Lar D. Ana Pacheco em Saboia e na Cercicoa em Almodôvar;
+[nome], Enfermeiro, na Associação Humanitária Lar [nome] em Saboia e na Cercicoa em Almodôvar;
 
-Isabel Maria Sevinate Espinho, Técnica Superior de Serviço Social, no Agrupamento de Escolas n.º 1 de Beja - Escola Secundária Diogo de Gouveia;
+[nome], Técnica Superior de Serviço Social, no Agrupamento de Escolas n.º 1 de Beja - Escola Secundária Diogo de Gouveia;
 
-Maria do Carmo Inverno Geadas, Enfermeira, no Laboratório de Análises Synlab Alentejo, S. A., em Moura;
+[nome], Enfermeira, no Laboratório de Análises Synlab Alentejo, S. A., em Moura;
 
-João Francisco Felgueiras Lemos, Médico Interno em Formação Específica de Ortopedia, no Hospital de Barcelos;
+[nome], Médico Interno em Formação Específica de Ortopedia, no Hospital de Barcelos;
 
-Sandra Manuela Guerreiro Albino, Enfermeira, no Laboratório Germano de Sousa em Alfundão e Figueira de Cavaleiros;
+[nome], Enfermeira, no Laboratório Germano de Sousa em Alfundão e Figueira de Cavaleiros;
 
-Aurélio José Lourenço Oliveira da Silva, Assistente Graduado de Urologia, no Centro Hospitalar e Universitário Lisboa Norte - Hospital de Santa Maria;
+[nome], Assistente Graduado de Urologia, no Centro Hospitalar e Universitário Lisboa Norte - Hospital de Santa Maria;
 
-Maria dos Anjos Direitinho Pomares, Enfermeira, na Santa Casa da Misericórdia de Alvito;
+[nome], Enfermeira, na Santa Casa da Misericórdia de Alvito;
 
-Mónica Marisa Galanducho Pinto, Técnica Superior de Diagnóstico e Terapêutica de Farmácia, nas instalações do hipermercado Pingo Doce de Serpa/Moura;
+[nome], Técnica Superior de Diagnóstico e Terapêutica de Farmácia, nas instalações do hipermercado Pingo Doce de Serpa/Moura;
 
-Alexandra Isabel Feio dos Anjos Baptista, Enfermeira, na Escola Profissional de Cuba.
+[nome], Enfermeira, na Escola Profissional de Cuba.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

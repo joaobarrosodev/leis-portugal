@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Delegação de poderes
 
-Nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega na licenciada Maria João Magalhães Caldeira, Diretora do Departamento de Gestão, a competência de autorizar as despesas e respetivo pagamento com a aquisição de bens e serviços correntes e de capital até ao montante de (euro) 500,00 (quinhentos euros), excluindo o IVA.
+Nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega na licenciada [nome], Diretora do Departamento de Gestão, a competência de autorizar as despesas e respetivo pagamento com a aquisição de bens e serviços correntes e de capital até ao montante de (euro) 500,00 (quinhentos euros), excluindo o IVA.
 
-10 de novembro de 2011. - O Conselho Regulador da ERC: Carlos Magno - Alberto Arons de Carvalho - Luísa Roseira - Raquel Alexandra Brízida Castro - Rui Gomes.
+10 de novembro de 2011. - O Conselho Regulador da ERC: [nome] - [nome] - [nome] - [nome] - [nome].
 
 205976808

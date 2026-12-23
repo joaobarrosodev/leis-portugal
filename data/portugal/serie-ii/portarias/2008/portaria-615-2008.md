@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1448842:por
 title: Portaria n.º 615/2008
 short_title: null
-summary: Ingresso nos quadros permanentes de Cátia Alexandra Santiago Ferreira
+summary: Ingresso nos quadros permanentes de [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º e de acordo com o artigo 129.º e o número 1 do artigo 213.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar na categoria de oficial na classe de Engenheiros Navais a seguinte guarda-marinha graduada:
 
-24501 Cátia Alexandra Santiago Ferreira
+[número] [nome]
 
 no posto de guarda-marinha, a contar de 01 de Outubro de 2007, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, para efeitos do número 2 do artigo 68.º do EMFAR, ficando colocada no 1.º escalão do novo posto.
 
-Esta militar, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe, respectivamente, à esquerda do 21402 guarda-marinha da classe de Engenheiros Navais Fernando Miguel Falua dos Santos e à direita da 21902 guarda-marinha da classe de Engenheiros Navais Mariana Batista Duarte.
+Esta militar, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe, respectivamente, à esquerda do [número] guarda-marinha da classe de Engenheiros Navais [nome] e à direita da [número] guarda-marinha da classe de Engenheiros Navais [nome].
 
 24 de Junho de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

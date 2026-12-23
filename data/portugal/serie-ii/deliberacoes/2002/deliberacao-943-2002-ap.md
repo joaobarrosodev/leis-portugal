@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,191 +88,191 @@ Deliberação n.º 943/2002 - AP. - Por deliberação do conselho de administra�
 
 A partir de 1 de Março de 2002:
 
-Manuela Maria Ferreira Rios.
+[nome].
 
-Cândida Otelinda Guedes Silva Andrade.
+[nome].
 
-Eduarda Maria France dos Santos.
+[nome].
 
-Alcina Gomes Osório.
+[nome].
 
-Ana Maria Augusto Pinto Campos.
+[nome].
 
-Ana Marisa Silva Duarte Bessa.
+[nome].
 
-Ana Paula Conceição Alves Nunes Corria Régua.
+[nome].
 
-Ana Sofia Silva Duarte Tomé.
+[nome].
 
-Anabela Julieta Pires Rego Lopes.
+[nome].
 
-Anabela Santos Nogueira Ribeiro.
+[nome].
 
-Anabela Soares Vieira Costa.
+[nome].
 
-Ângela Manuela Sousa Moreira.
+[nome].
 
-Antónia Maria Conceição Ferreira Fonseca Silva.
+[nome].
 
-Aurora Maria Moreira Barbosa.
+[nome].
 
-Beatriz Gabriela Dias.
+[nome].
 
-Cândida Conceição Monteiro.
+[nome].
 
-Carla Marisa Carvalho Sampaio.
+[nome].
 
-Carlos Filipe Mateus Marques.
+[nome].
 
-Célia Maria Guedes Ferreira Silva.
+[nome].
 
-Clara Isabel Silva Costa Gonçalves.
+[nome].
 
-Cláudia Alexandra Matos Vale Rego Costa.
+[nome].
 
-Cláudia Maria de Sousa Ribeiro.
+[nome].
 
-Cristina Maria Novais Ribeiro.
+[nome].
 
-Custódia Maria Afonso Santos Silva.
+[nome].
 
-Elisa Teresa Matos.
+[nome].
 
-Elizabeth Alexandra Prim Amorim.
+[nome].
 
-Felisbela da Conceição Cardoso Marques.
+[nome].
 
-Fernanda Margarida Pinho Lopes.
+[nome].
 
-Hermenegilda Augusta Sobral Barbosa.
+[nome].
 
-Hermengarda Oliveira Urbano.
+[nome] Urbano.
 
-Hernâni Jorge C. Correia Silva.
+[nome].
 
-Irlandina Ilda Gonçalo.
+[nome].
 
-Isabel Correia Gomes.
+[nome].
 
-Isilda Maria Ferreira Couto.
+[nome].
 
-João Carlos Morais Coutinho.
+[nome].
 
-Joaquina Maria Alves Marques Souto.
+[nome].
 
-Jorge Manuel Oliveira Monteiro.
+[nome].
 
-Judite Cristina Moreira Pacheco.
+[nome].
 
-Juventina Conceição Torrado.
+[nome].
 
-Luciana Teresa M. Azevedo Oliveira.
+[nome].
 
-Luísa Maria Coelho Barbosa.
+[nome].
 
-Madalena Maria Silva Rubalinho.
+[nome].
 
-Margarida Maria Rodrigues Costa Faria.
+[nome].
 
-Margarida Rodrigues Pereira.
+[nome].
 
-Maria Adelaide Silva.
+[nome].
 
-Maria Augusta Cunha Castro Silva.
+[nome].
 
-Maria Carlos Madureira Sousa Campos Pereira.
+[nome].
 
-Maria Celeste Oliveira Mota Martins Rito.
+[nome].
 
-Maria Céu Fernandes Braga Santos.
+[nome].
 
-Maria Conceição Correia Duarte Torres.
+[nome].
 
-Maria Conceição Moreira Pinto.
+[nome].
 
-Maria Dores Monteiro Veloso T. Costa.
+[nome].
 
-Maria Emília Ferreira Mota.
+[nome].
 
-Maria Fátima Jesus Pinto Moura.
+[nome].
 
-Maria Fátima Mesquita Sousa.
+[nome].
 
-Maria Fernanda Pinhel Portela Sousa Correia Sousa.
+[nome].
 
-Maria Fernanda Silva Rodrigues Morais.
+[nome].
 
-Maria Fernanda Sousa Topete Silva.
+[nome].
 
-Maria Filomena Alves Guimarães.
+[nome].
 
-Maria Glória Martins Silva Pala.
+[nome].
 
-Maria Glória Ribeiro.
+[nome].
 
-Maria José Conceição Ribeiro.
+[nome].
 
-Maria José Oliveira Silva Sousa.
+[nome].
 
-Maria Luísa Gonzalez Oliveira.
+[nome].
 
-Maria Lurdes Silva Laranjeira Paiva.
+[nome].
 
-Maria Paula Andrade Teixeira Almeida.
+[nome].
 
-Maria Rosa Teixeira Dixe Carvalho Martins.
+[nome].
 
-Maria Rosário Martins Silva.
+[nome].
 
-Maria Sameiro Gonçalves Lopes.
+[nome].
 
-Maria Santos Fernandes.
+[nome].
 
-Marília Sofia Sousa Alves Costa.
+[nome].
 
-Olga Maria Oliveira Almeida.
+[nome].
 
-Olinda Margarida Rodrigues Sousa Faria Rego.
+[nome].
 
-Paula Marina Costa Vasconcelos Barbosa.
+[nome].
 
-Paula Marisa Moreira Ribeiro Guerra.
+[nome].
 
-Paulo Eduardo Costa Lima Poças.
+[nome].
 
-Paulo Norberto Pires Santos.
+[nome].
 
-Pedro Miguel Lopes Rodrigues.
+[nome].
 
-Rosa Arminda Oliveira Sá.
+[nome].
 
-Rosa Maria Gomes Miranda.
+[nome].
 
-Rosa Maria Santos Lima.
+[nome].
 
-Rosa Maria Silva Tavares Rodrigues Couto.
+[nome].
 
-Sónia Amélia Rocha Martins.
+[nome].
 
-Teresa Maria Cunha Cascarejo.
+[nome].
 
-Tina Cidália Pinto Silva Almeida.
+[nome].
 
-Zelinda Oliveira Raquel R. Silva.
+[nome].
 
 A partir de 1 de Abril de 2002:
 
-Helena Maria Rocha Hilário Cardoso.
+[nome].
 
-Manuela Maria Silva Santos Costa.
+[nome].
 
-Maria Carolina Macieirinha Gomes.
+[nome].
 
-Sofia Isabel Macário Dias Osório.
+[nome].
 
-Cláudia Cristina Alvarez Esmeriz Garcia.
+[nome].
 
-Vanessa Cristina Barreira Covas Malta.
+[nome].
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

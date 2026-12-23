@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 1774/2010
 
 Para os devidos efeitos se rectifica a deliberação (extracto) n.º 1492/2010, inserida no Diário da República, 2.ª série, n.º 164, de 24 de Agosto de 2010.
 
-Assim, onde se lê «Maria Morais Wenderly Gomes» deve ler-se «Mariana Morais Wenderly Gomes».
+Assim, onde se lê «[nome]» deve ler-se «[nome]».
 
 25 de Agosto de 2010. - O Presidente do Conselho Directivo, João Pedro Pimentel.
 

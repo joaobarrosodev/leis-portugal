@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 825/2004 - AP. - Por deliberação do conselho de administra�
 
 Serviços de âmbito sub-regional:
 
-António Alvarinho Guedes Ferreira - início em 3 de Fevereiro de 2003.
+[nome] - início em 3 de Fevereiro de 2003.
 
-Hélder Filipe Coimbra Machado - início em 3 de Fevereiro de 2004.
+[nome] - início em 3 de Fevereiro de 2004.
 
 Centro de Saúde de Penafiel:
 
-Maria Gorete Silva Rocha Cruz - início em 3 de Fevereiro de 2004.
+[nome] - início em 3 de Fevereiro de 2004.
 
 Centro de Saúde de Marco de Canaveses:
 
-Raquel Emília Sousa Pereira Soares - início em 17 de Fevereiro de 2004.
+[nome] - início em 17 de Fevereiro de 2004.
 
 16 de Abril de 2004. - Pela Coordenadora, a Directora de Serviços, Maria Elisa F. Silva Nata.

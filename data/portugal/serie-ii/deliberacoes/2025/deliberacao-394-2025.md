@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:910933036:por
 title: Deliberação n.º 394/2025
 short_title: null
-summary: Designação, em regime de substituição, da mestre Natália de Freitas Mendes como diretora do Departamento de Gestão
-  e Administração.
+summary: Designação, em regime de substituição, da mestre [nome] como diretora do Departamento de Gestão e Administração.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,63 +120,13 @@ O cargo de Diretor do Departamento de Gestão e Administração do IGFSS, I. P.,
 
 O Conselho Diretivo do IGFSS, I. P., em reunião ordinária de 21 de fevereiro de 2025, ao abrigo da competência prevista na alínea g) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, do disposto no artigo 16.º e no artigo 27.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, delibera:
 
-1 - Nomear, em regime de substituição, a mestre Natália de Freitas Mendes como diretora do Departamento de Gestão e Administração do IGFSS, I. P., cargo de direção intermédia de 1.º grau, a qual possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas ao exercício do cargo a prover, conforme evidenciado pela nota curricular anexa à presente deliberação;
+1 - Nomear, em regime de substituição, a mestre [nome] como diretora do Departamento de Gestão e Administração do IGFSS, I. P., cargo de direção intermédia de 1.º grau, a qual possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas ao exercício do cargo a prover, conforme evidenciado pela nota curricular anexa à presente deliberação;
 
 2 - A presente deliberação produz efeitos imediatos.
 
 Nota Curricular
 
-Natália Freitas Mendes, nascida em Paris a [data].
-
-Mestre em Economia e Políticas Públicas, pelo Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa, em 3 de dezembro 2012.
-
-Licenciatura em Gestão de Empresas pelo Instituto Politécnico de Bragança, da Escola Superior de Tecnologia e Gestão, em agosto de 2005.
-
-Bacharel em Gestão de Empresas pelo Instituto Politécnico de Bragança, da Escola Superior de Tecnologia e Gestão, em julho de 2004.
-
-Desde 13 de janeiro de 2020 Diretora da Direção de Administração e Infraestruturas, integrada no Departamento de Gestão e Administração.
-
-De 13 de setembro de 2019 a 12 de janeiro de 2020 Chefe de Divisão na Divisão de Coordenação Financeira, na Direção-Geral de Reinserção e Serviços Prisionais.
-
-De 1 de abril de 2016 a 12 de setembro de 2019 Chefe de Divisão na Divisão de Planeamento e Compras Públicas, na Direção-Geral de Reinserção e Serviços Prisionais.
-
-De 15 a 30 de março de 2016 técnica superior no Serviço de Intervenção nos Comportamento Aditivos e nas Dependências (SICAD).
-
-De 01 de dezembro de 2013 a 14 de março de 2016 Chefe da Divisão de Contratação e Logística, no Instituto de conservação da Natureza e das Florestas, I. P.
-
-De 01 de janeiro a 30 de novembro de 2013 desempenho de funções de técnica superior, na área de implementação e coordenação de práticas inerentes a metodologias decorrentes de um regime de autonomia administrativa, no Serviço de Intervenção nos Comportamento Aditivos e nas Dependências.
-
-Responsável pelo Núcleo de Gestão Económica e Financeira, no Instituto da Droga e da Toxicodependência, I. P., de 03 de junho de 2011 a 31 de dezembro de 2012.
-
-Responsável pela Equipa de compras e Património, no Instituto da Droga e da Toxicodependência, I. P., de 01 de janeiro de 2009 a 02 de junho de 2011.
-
-Desempenho funções de técnica superior, no Instituto da Droga e da Toxicodependência, I. P., de 22 de maio de 2007 a 31 de dezembro de 2008.
-
-Técnica superior estagiária, no Instituto da Droga e da Toxicodependência, I. P., de 21 de maio de 2006 a 21 de maio de 2007.
-
-Estagiária num Gabinete de contabilidade, estágio para a Ordem dos Técnicos Oficiais de Contas, de 5 de setembro de 2005 a 10 de janeiro de 2006.
-
-Formadora interna na Instituto de Gestão Financeira de Segurança Social, I. P., na área da Contração Pública, Gestão de Contratos.
-
-Formadora no Instituto Superior de Ciências Policiais e Segurança Interna, no 6.º Curso de Direção e Estratégia policial (CDEP), na área da Contração Pública.
-
-Formadora interna na Direção Geral de Reinserção e Serviços Prisionais, na área da Contração Pública, Plataforma de Contratação Pública, BASE.GOV.
-
-Formadora interna no Instituto da Droga e da Toxicodependência, I. P., na área do Código de Contração Pública, entre julho de 2009 e novembro de 2010.
-
-Designada Gestor de Energia e Recursos (GER) do Instituto de Gestão Financeira da Segurança Social, I. P., em 28 de janeiro de 2022, em cumprimento do disposto na [Resolução do Conselho de Ministros n.º 104/2020](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/104-2020-149220156), de 24 de novembro.
-
-Membro do Conselho Coordenador da Avaliação (CCA) para o biénio 2019/2020.
-
-Gestora de processo adjunta no Conselho da Qualidade.
-
-Detentora da Especialização em Compras e Contratação Pública.
-
-Detentora de Certificado Competências Pedagógicas (Formação Pedagógica inicial de Formadores).
-
-Conclusão com aproveitamento do Programa de Formação em Gestão Pública (FORGEP), ministrado pelo ISCTE - Instituto Universitário de Lisboa.
-
-Participação em Congressos, Conferências e formação em diversas áreas, designadamente, Controlo de Gestão, Código dos Contratos Públicos, SNC-AP, Gestão Patrimonial na Administração Pública, Código do Procedimento Administrativo, Segurança contra incêndio e Evacuação de Emergência, Gestão de Energia para Edifícios de Serviços da Administração Pública Central, Acessibilidade - ETP, execução do orçamento nos serviços públicos, Liderança.
+[…]
 
 27 de fevereiro de 2025. - O Presidente do Conselho Diretivo do Instituto de Gestão Financeira da Segurança Social, I. P., Nuno Venes.
 

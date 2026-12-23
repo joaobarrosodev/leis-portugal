@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:214315095:por
 title: Deliberação n.º 602/2023
 short_title: null
-summary: Nomeação, em regime de substituição, da técnica superior Dr.ª Cláudia Alexandra Durão Vaz de Sousa Catarina para
-  o cargo de coordenadora da Unidade de Gestão de Recursos Humanos desta ARS Algarve, I. P.
+summary: Nomeação, em regime de substituição, da técnica superior Dr.ª [nome] para o cargo de coordenadora da Unidade de Gestão
+  de Recursos Humanos desta ARS Algarve, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,35 +89,15 @@ validation:
 
 # Deliberação n.º 602/2023
 
-Considerando a cessação da Comissão de Serviço da Dr.ª Sílvia Isabel Cavaco Ferro, como Coordenadora da Unidade de Gestão de Recursos Humanos desta Administração Regional de Saúde do Algarve, IP (ARS), a 31 de março do corrente ano, a pedido da própria;
+Considerando a cessação da Comissão de Serviço da Dr.ª [nome], como Coordenadora da Unidade de Gestão de Recursos Humanos desta Administração Regional de Saúde do Algarve, IP (ARS), a 31 de março do corrente ano, a pedido da própria;
 
 Considerando que a Unidade de Gestão de Recursos Humanos, unidade orgânica flexível criada pelo Conselho Diretivo desta Administração Regional de Saúde, através da deliberação (extrato) 1117/2012, publicada no Diário da República de 14/08, ao abrigo do disposto no n.º 3 do artigo 1.º articulado com o n.º 2 do artigo 2 e alíneas a) a i) do n.º 1 do artigo 5 da Portaria n.º 156/2012, de 22 de maio, é dirigida por coordenador, cargo de direção intermédia de 2.º Grau;
 
-O Conselho Diretivo, deliberou em reunião datada de 6 de abril de 2023, nomear em regime de substituição a técnica superior, Dr.ª Cláudia Alexandra Durão Vaz de Sousa Catarina, licenciada em Gestão de Recursos Humanos, e possuidora de competência técnica e vasta experiência na área, no cargo de Coordenadora da Unidade de Gestão de Recursos Humanos desta ARS Algarve, I. P., ao abrigo do disposto nos números 1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com as subsequentes alterações, e com efeitos a 1 de abril de 2023, ratificando todos os atos praticados.
+O Conselho Diretivo, deliberou em reunião datada de 6 de abril de 2023, nomear em regime de substituição a técnica superior, Dr.ª [nome], licenciada em Gestão de Recursos Humanos, e possuidora de competência técnica e vasta experiência na área, no cargo de Coordenadora da Unidade de Gestão de Recursos Humanos desta ARS Algarve, I. P., ao abrigo do disposto nos números 1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com as subsequentes alterações, e com efeitos a 1 de abril de 2023, ratificando todos os atos praticados.
 
 Nota Curricular
 
-Cláudia Alexandra Durão Vaz de Sousa Catarina
-
-Data de nascimento: [data]
-
-Formação académica na área, designadamente Licenciatura em Gestão de Recursos Humanos, pelo ISMAG/ISHT;
-
-Experiência profissional:
-
-À data, Técnica Superior do mapa de pessoal da Administração Regional de Saúde do Algarve, a ocupar um posto de trabalho na Unidade de Gestão de Recursos Humanos onde desenvolveu aptidões nos domínios do recrutamento e seleção das várias carreiras profissionais, avaliação de desempenho das várias carreiras profissionais e especificas da saúde, mobilidade de pessoal, mapas de pessoal;
-
-Membro dinamizador no processo de Descongelamento de todas as carreiras na Administração Regional de Saúde Algarve, IP, promovido pela Lei que aprovou o Orçamento de Estado para o ano 2018;
-
-Membro da unidade de gestão de recursos humanos indicado para prestar apoio aos procedimentos concursais de promoção nas carreiras especiais;
-
-Membro da unidade de gestão de recursos humanos, indicado para acompanhar o processo de reversão do Centro de Medicina Física e de Reabilitação do Sul, para a gestão da ARS Algarve IP, na área de pessoal;
-
-Elemento para a área de recursos humanos, indicado para integrar o grupo de trabalho no âmbito do projeto de rentabilização do Laboratório Regional de Saúde Pública do Algarve - Dr.ª Laura Aires, e atribuição da sua gestão ao atual Instituto Português do Sangue e da Transplantação, IP;
-
-Elemento indicado para a área de Recursos humanos no grupo de trabalho constituído, para atribuição das competências dos Serviços de Urgência Básica do Algarve, ao atual Centro Hospitalar Universitário do Algarve, EPE;
-
-Coordenadora de Estágios no âmbito do Projeto PEPAP;
+[…]
 
 14 de novembro de 2000 - Nomeada Assessora do Sr. Coordenador da então Sub-Região de Saúde de Faro, para a área de Recursos Humanos e Coordenadora da Área de Pessoal;
 

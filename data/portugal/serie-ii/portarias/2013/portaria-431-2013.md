@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3226121:por
 title: Portaria n.º 431/2013
 short_title: null
-summary: Prorrogação, da comissão de serviço do Capitão-de-Fragata Paulo Jorge de Oliveira Cavaleiro Ângelo
+summary: Prorrogação, da comissão de serviço do Capitão-de-Fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 431/2013
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, ouvido o General Chefe do Estado-Maior-General das Forças Armadas, nos termos do n.º 2 do artigo 6.º, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, prorrogar até 30 de abril de 2014, a comissão de serviço do (20085) capitão-de-fragata Paulo Jorge de Oliveira Cavaleiro Ângelo, no cargo "OPS/432 - Staff Officer, Education and Training and Exercises", no International Military Staff, em Bruxelas, Reino da Bélgica, para que foi nomeado pela Portaria n.º 233/2011, de 20 de dezembro de 2010, publicada no Diário da República, 2.ª série, n.º 14, de 20 de janeiro de 2011, corrigida pela [Declaração de Retificação n.º 267/2012](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/267-2012-1936787), publicada no Diário da República, 2.ª série, n.º 38, de 22 de fevereiro.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, ouvido o General Chefe do Estado-Maior-General das Forças Armadas, nos termos do n.º 2 do artigo 6.º, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, prorrogar até 30 de abril de 2014, a comissão de serviço do ([número]) capitão-de-fragata [nome], no cargo "OPS/432 - Staff Officer, Education and Training and Exercises", no International Military Staff, em Bruxelas, Reino da Bélgica, para que foi nomeado pela Portaria n.º 233/2011, de 20 de dezembro de 2010, publicada no Diário da República, 2.ª série, n.º 14, de 20 de janeiro de 2011, corrigida pela [Declaração de Retificação n.º 267/2012](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/267-2012-1936787), publicada no Diário da República, 2.ª série, n.º 38, de 22 de fevereiro.
 
 A presente portaria produz efeitos a partir de 16 de janeiro de 2014. (Isenta de visto do Tribunal de Contas.)
 

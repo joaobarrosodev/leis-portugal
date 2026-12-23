@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,39 +110,39 @@ Quadro de Oficiais PILAV
 
 Tenente:
 
-ALF PILAV Q 133613-E Carlos Alberto Ferreira Fonseca, CPESFA
+ALF PILAV Q [número] [nome], CPESFA
 
-ALF PILAV Q 133539-B Nelson Filipe Duro Matos, BA6
+ALF PILAV Q [número] [nome], BA6
 
-ALF PILAV Q 133612-G Alexandre Vieira dos Santos Gil, CPESFA
+ALF PILAV Q [número] [nome], CPESFA
 
-ALF PILAV Q 133618-F Miguel Flausino Pereira Branco, BA11
+ALF PILAV Q [número] [nome], BA11
 
-ALF PILAV Q 132974-L Mário Miguel Nunes Gonçalves, BA11
+ALF PILAV Q [número] [nome], BA11
 
-ALF PILAV Q 133769-G Luís Carlos Matias Moura, BA6
+ALF PILAV Q [número] [nome], BA6
 
-ALF PILAV Q 133771-J Henrique dos Reis Fernandes, BA6
+ALF PILAV Q [número] [nome], BA6
 
-ALF PILAV Q 133596-A Maurício André Correia Rodrigues, BA11
+ALF PILAV Q [número] [nome], BA11
 
-ALF PILAV Q 133601-A Pedro Miguel Barardo Leal, BA6
+ALF PILAV Q [número] [nome], BA6
 
-ALF PILAV Q 133774-C Nuno Miguel Antunes Sebastião Tavares Belo, BA11
+ALF PILAV Q [número] [nome], BA11
 
-ALF PILAV Q 132920-A João Miguel Chaveiro dos Santos Janeiro, BA11
+ALF PILAV Q [número] [nome], BA11
 
-ALF PILAV Q 133752-B Mário Jorge Fernandes Viana, BA6
+ALF PILAV Q [número] [nome], BA6
 
-ALF PILAV Q 133754-J Vítor Bruno dos Santos Silva, BA11
+ALF PILAV Q [número] [nome], BA11
 
-ALF PILAV Q 133756-E Bruno Miguel Pires Rombo, BA6
+ALF PILAV Q [número] [nome], BA6
 
-ALF PILAV Q 133573-B António Manuel Moura Alves, BA11
+ALF PILAV Q [número] [nome], BA11
 
-ALF PILAV Q 133759-K Alexandre Miguel Godinho Pinto Marvão, BA6
+ALF PILAV Q [número] [nome], BA6
 
-ALF PILAV Q 132954-F João Tiago Bento Soares, BA6
+ALF PILAV Q [número] [nome], BA6
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2012.
 
@@ -148,6 +150,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de outubro.
 
-1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206439828

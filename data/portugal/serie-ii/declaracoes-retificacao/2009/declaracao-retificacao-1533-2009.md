@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1533/2009
 
-Para os devidos efeitos se declara que, o [Aviso n.º 10636/2009](https://diariodarepublica.pt/dr/detalhe/aviso/10636-2009-3001362), publicado no Diário da República - 2.ª Série, n.º 109, de 5 de Junho, continha a seguinte incorrecção, que a seguir se rectifica. Onde se lê "José Alberto Pereira Vieira", deverá ler-se: "José Alberto Pereira".
+Para os devidos efeitos se declara que, o [Aviso n.º 10636/2009](https://diariodarepublica.pt/dr/detalhe/aviso/10636-2009-3001362), publicado no Diário da República - 2.ª Série, n.º 109, de 5 de Junho, continha a seguinte incorrecção, que a seguir se rectifica. Onde se lê "[nome]", deverá ler-se: "[nome]".
 
 9 de Junho de 2009. - O Presidente da Câmara, Francisco Ivo de Lima Portela.
 

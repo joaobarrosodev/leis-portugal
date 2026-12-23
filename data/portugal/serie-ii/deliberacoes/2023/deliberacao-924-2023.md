@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Nomeação de Coordenador da Coordenação do Internato Médico de Medicina Geral e Familiar da Zona Norte
 
-Nos termos e ao abrigo do disposto no n.º 2 do artigo 13.º da Portaria n.º 79/2018, de 16 de março, o Conselho Diretivo deste instituto faz saber que, em reunião de 1 de setembro de 2023, deliberou reconduzir a Dr.ª Maria da Luz Rodrigues Loureiro Amorim, Assistente Graduada Sénior de Medicina Geral e Familiar, no cargo de Coordenadora do Internato Médico de Medicina Geral e Familiar da Zona Norte, por um período de 3 anos, com efeitos à data de 6 de julho de 2023, em função de reconhecida competência e experiência profissional para o exercício das inerentes funções, conforme resulta da nota curricular que se publica em anexo.
+Nos termos e ao abrigo do disposto no n.º 2 do artigo 13.º da Portaria n.º 79/2018, de 16 de março, o Conselho Diretivo deste instituto faz saber que, em reunião de 1 de setembro de 2023, deliberou reconduzir a Dr.ª [nome], Assistente Graduada Sénior de Medicina Geral e Familiar, no cargo de Coordenadora do Internato Médico de Medicina Geral e Familiar da Zona Norte, por um período de 3 anos, com efeitos à data de 6 de julho de 2023, em função de reconhecida competência e experiência profissional para o exercício das inerentes funções, conforme resulta da nota curricular que se publica em anexo.
 
 Nota Curricular
 
-Maria da Luz Rodrigues Loureiro Amorim, Assistente Graduada Sénior de Medicina Geral e Familiar (MGF), colocada no ACES Santo Tirso/Trofa. É natural de Bragança, onde viveu até ao ingresso no ensino superior, está inscrita na Secção Regional do Norte da Ordem dos Médicos com o n.º 32501. É membro do colégio de especialidade de MGF desde 1995. Obteve a classificação de 19,5 valores na avaliação final do internato médico. Ficou colocada com vínculo definitivo em 1997 no Centro de Saúde de Rio Tinto. Foi delegada da Secção Regional do Norte da Ordem dos Médicos (OM) no Centro de Saúde de Rio Tinto, no triénio de 1999/2001. Foi orientadora de formação entre janeiro de 2000 e junho de 2008. Em 2002, progrediu à categoria de Assistente Graduada, tendo obtido o grau de Consultor em 2006 e Assistente Graduada Sénior desde 2023. Exerceu as funções de Coordenadora da Unidade de Saúde de Brás-Oleiro entre junho de 2002 e junho de 2008, assumindo, concomitantemente, em janeiro de 2005, as funções de Coordenadora da Unidade de Cuidados Médicos do Centro de Saúde de Rio Tinto, por um período de 3 anos. Em 2004, assumiu as funções de Diretora de Internato de MGF, cargo que exerceu, até à sua primeira nomeação como Coordenadora do Internato de MGF em 2008. Presidente e membro de júris de Avaliação. Foi membro da comissão que elaborou o primeiro programa formativo do internato de MGF, publicado em portaria de Diário da República, em março de 2009. Desde 2015, é Presidente da Comissão Regional de Internatos Médicos da Zona Norte. Foi membro da Comissão Estatutária para a Pós-Graduação do Conselho Regional do Norte (CRNOM), no triénio 2017-2019. Formadora em cursos para médicos internos e orientadores de formação. Palestrante em reuniões científicas. Realizou cursos de Gestão de Unidade de Saúde, Gestão de Recursos Humanos, Formação Pedagógica de Formadores com certificação, Curso de formação em princípios éticos na investigação e cuidados de saúde primários, entre outros. Tem Pós-Graduação em Governação e Políticas Públicas em Saúde, na Universidade Católica do Porto. Membro de comissões, equipas de trabalho para a elaboração e publicação de documentos É membro da Associação Portuguesa de MGF. É membro honorário da AIMGFZN. É membro do Conselho Nacional do Internatos médicos. É Vice-Presidente do CRNOM desde fevereiro de 2023.
+[…]
 
 08/09/2023. - A Vice-Presidente do Conselho Diretivo, Maria Clara Castro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,41 +90,41 @@ Onde se lê:
 
 «16 - Composição do júri: O júri, nomeado pelo Despacho n.º 5299/2025, de 8 de maio de 2025, é constituído pelos seguintes elementos:
 
-Presidente: Doutora Maria Margarida Ferreira Correia de Oliveira, Professora Coordenadora da Escola Superior Agrária, do Instituto Politécnico de Santarém.
+Presidente: Doutora [nome], Professora Coordenadora da Escola Superior Agrária, do Instituto Politécnico de Santarém.
 
 Vogais Efetivos:
 
-Doutora Ana Maria Gomes de Sousa Neves, Professora Coordenadora Aposentada, da Escola Superior Agrária de Santarém do Instituto Politécnico de Santarém;
+Doutora [nome], Professora Coordenadora Aposentada, da Escola Superior Agrária de Santarém do Instituto Politécnico de Santarém;
 
-Doutor Luís Filipe Castanheira Narciso, Professor Associado Aposentado da Faculdade de Ciências, da Universidade de Lisboa;
+Doutor [nome], Professor Associado Aposentado da Faculdade de Ciências, da Universidade de Lisboa;
 
-Doutor Amílcar António Teiga Teixeira, Professor Coordenador da Escola Superior Agrária, do Instituto Politécnico de Bragança;
+Doutor [nome], Professor Coordenador da Escola Superior Agrária, do Instituto Politécnico de Bragança;
 
-Doutora Ana Margarida Paulino Violante Pombo, Professora Coordenadora da Escola Superior de Turismo e Tecnologia do Mar, do Instituto Politécnico de Leiria.
+Doutora [nome], Professora Coordenadora da Escola Superior de Turismo e Tecnologia do Mar, do Instituto Politécnico de Leiria.
 
 Vogais Suplentes:
 
-Doutora Maria Teresa Marques Ferreira, Professora Catedrática do Instituto Superior de Agronomia, da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática do Instituto Superior de Agronomia, da Universidade de Lisboa;
 
-Doutora Marília Oliveira Inácio Henriques, Professora Coordenadora da Escola Superior Agrária, do Instituto Politécnico de Santarém.»
+Doutora [nome], Professora Coordenadora da Escola Superior Agrária, do Instituto Politécnico de Santarém.»
 
 deve ler-se:
 
 «16 - Composição do júri: O júri, nomeado pelo Despacho n.º 5299/2025, de 8 de maio de 2025, é constituído pelos seguintes elementos:
 
-Presidente de júri (por delegação de competências do Presidente deste Instituto): Doutora Marília Oliveira Inácio Henriques, Professora Coordenadora da Escola Superior Agrária, do Instituto Politécnico de Santarém;
+Presidente de júri (por delegação de competências do Presidente deste Instituto): Doutora [nome], Professora Coordenadora da Escola Superior Agrária, do Instituto Politécnico de Santarém;
 
-Doutora Ana Maria Gomes de Sousa Neves, Professora Coordenadora Aposentada, da Escola Superior Agrária de Santarém do Instituto Politécnico de Santarém;
+Doutora [nome], Professora Coordenadora Aposentada, da Escola Superior Agrária de Santarém do Instituto Politécnico de Santarém;
 
-Doutor Luís Filipe Castanheira Narciso, Professor Associado Aposentado da Faculdade de Ciências, da Universidade de Lisboa;
+Doutor [nome], Professor Associado Aposentado da Faculdade de Ciências, da Universidade de Lisboa;
 
-Doutor Amílcar António Teiga Teixeira, Professor Coordenador da Escola Superior Agrária, do Instituto Politécnico de Bragança;
+Doutor [nome], Professor Coordenador da Escola Superior Agrária, do Instituto Politécnico de Bragança;
 
-Doutora Ana Margarida Paulino Violante Pombo, Professora Coordenadora da Escola Superior de Turismo e Tecnologia do Mar, do Instituto Politécnico de Leiria.
+Doutora [nome], Professora Coordenadora da Escola Superior de Turismo e Tecnologia do Mar, do Instituto Politécnico de Leiria.
 
 Vogais Suplentes:
 
-Doutora Maria Teresa Marques Ferreira, Professora Catedrática do Instituto Superior de Agronomia, da Universidade de Lisboa.»
+Doutora [nome], Professora Catedrática do Instituto Superior de Agronomia, da Universidade de Lisboa.»
 
 13 de abril de 2026. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

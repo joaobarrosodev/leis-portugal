@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Quadro de Oficiais TOCART
 
 Alferes graduado em Tenente, o:
 
-TEN RHL-OFI 133508 B, Marcos Pacheco Rodrigues - AFA.
+TEN RHL-OFI [número] B, [nome] - AFA.
 
 Alferes graduada em Tenente, a:
 
-TEN TOCC 134430 H, Cristina Colaço Ferreira Cardoso Ribeiro - AFA.
+TEN TOCC [número] H, [nome] - AFA.
 
 Alferes, o:
 
-1SAR OPCART 126224 G, Reinaldo Augusto Mendes Peres Baptista da Costa - AFA.
+1SAR OPCART [número] G, [nome] - AFA.
 
 Contam a antiguidade e os efeitos administrativos desde 01 de outubro de 2011.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Nos termos do n.º 3, do artigo 14.º do [Decreto-Lei n.º 64/2006](https://diar
 
 Manda a Gerência da entidade instituidora do Instituto Superior de Gestão e Administração de Leiria (ISLA-Leiria) que se publique a alteração ao [Regulamento n.º 83/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/83-2006-3001858), publicado no Diário da República, 2.ª série, de 6 de junho de 2006, das Provas especialmente adequadas destinadas a avaliar a capacidade para frequência do Ensino Superior dos Maiores de 23 Anos, nos termos constantes do anexo ao presente despacho.
 
-10 de fevereiro de 2016. - O Gerente, Manuel de Almeida Damásio.
+10 de fevereiro de 2016. - O Gerente, [nome].
 
 ## ANEXO — Regulamento das Provas de Admissão para Maiores de 23 Anos
 

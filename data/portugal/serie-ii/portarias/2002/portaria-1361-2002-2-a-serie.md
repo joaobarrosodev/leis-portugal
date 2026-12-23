@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,22 +95,22 @@ validation:
 
 Portaria n.º 1361/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes desde 9 de Julho de 2002, nos termos dos artigos 373.º e 374.º, n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e os efeitos administrativos desde a mesma data, os aspirantes a oficial em seguida mencionados:
 
-ASP I atirador RC 05872700, Carlos Alberto Vieira Lopes.
+ASP I atirador RC [número], [nome].
 
-ASP I atirador RC 10394400, Florival José Lopes Severino.
+ASP I atirador RC [número], [nome].
 
-ASP C transm. cav. RC 02003598, Frederico Miguel dos Santos Sardinha.
+ASP C transm. cav. RC [número], [nome].
 
-ASP SM técn. man. mat. aut. RC 16324098, Hugo Filipe Neto Sebastião.
+ASP SM técn. man. mat. aut. RC [número], [nome].
 
-ASP I atirador RC 15186900, Hugo Miguel Pereira Gonçalves.
+ASP I atirador RC [número], [nome].
 
-ASP SM rec. transm. RC 04276396, Lúcia Cristina Fidalgo Ferreira.
+ASP SM rec. transm. RC [número], [nome].
 
-ASP SM técn. mer. electr. RC 11416898, Luís Filipe Pinto Bizarro.
+ASP SM técn. mer. electr. RC [número], [nome].
 
-ASP I atirador RC 14519899, Marcelino Andrés Rodrigues Pinheiro.
+ASP I atirador RC [número], [nome].
 
-ASP SM rec. transm. RC 09944999, Telma Cristina da Silva F. Coelho.
+ASP SM rec. transm. RC [número], [nome].
 
-19 de Agosto de 2002. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Manuel Cardoso Ferreira, COR INF CMD.
+19 de Agosto de 2002. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF CMD.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1624037:por
 title: Deliberação n.º 24/2008
 short_title: null
-summary: Nomeação de Maria Luísa Pereira Soares da Silva e de António de Sousa Cepa na categoria de chefe de serviço de psiquiatria
-  da carreira médica hospitalar
+summary: Nomeação de [nome] na categoria de chefe de serviço de psiquiatria da carreira médica hospitalar
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de administração de 22 de Novembro de 2007:
 
-Maria Luísa Pereira Soares da Silva e António de Sousa Cepa, assistentes graduados de psiquiatria da carreira médica hospitalar deste Hospital - nomeados definitivamente, precedendo concurso, na categoria de chefe de serviço de psiquiatria, escalão 1, índice 175, da carreira médica hospitalar, no regime de trabalho de tempo completo, ficando exonerados do lugar que ocupam, com efeitos à data da aceitação do novo lugar.
+[nome], assistentes graduados de psiquiatria da carreira médica hospitalar deste Hospital - nomeados definitivamente, precedendo concurso, na categoria de chefe de serviço de psiquiatria, escalão 1, índice 175, da carreira médica hospitalar, no regime de trabalho de tempo completo, ficando exonerados do lugar que ocupam, com efeitos à data da aceitação do novo lugar.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Quadro de oficiais ENGAER:
 
 Tenente:
 
-TENG ENGAER (112091-D) João Pedro Baptista Pereira da Silva, DMA.
+TENG ENGAER ([número]) [nome], DMA.
 
-TENG ENGAER (112090-F) Carlos Manuel Baptista Pereira da Silva, AFA.
+TENG ENGAER ([número]) [nome], AFA.
 
-TENG ENGAER (125454-F) José António Canastreiro Costa, DMA.
+TENG ENGAER ([número]) [nome], DMA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2002.
 

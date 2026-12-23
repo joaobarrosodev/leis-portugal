@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 582/2022
 
-Por ter sido publicado com inexatidão o [Aviso n.º 11316/2022](https://diariodarepublica.pt/dr/detalhe/aviso/11316-2022-184382282), no Diário da República, 2.ª série, n.º 108, de 3 de junho de 2022, procede-se à sua retificação, e assim, onde se lê «Andrea Manuel Nóbrega Rego do grupo de recrutamento 500 e pertencente ao quadro do Agrupamento de Escolas Dr.ª Laura Aires-Quarteira» deve ler-se «Andrea Manuel Nóbrega Rego do grupo de recrutamento 500 e pertencente ao Quadro de Zona Pedagógica 10 - Nomeação Definitiva».
+Por ter sido publicado com inexatidão o [Aviso n.º 11316/2022](https://diariodarepublica.pt/dr/detalhe/aviso/11316-2022-184382282), no Diário da República, 2.ª série, n.º 108, de 3 de junho de 2022, procede-se à sua retificação, e assim, onde se lê «[nome] do grupo de recrutamento 500 e pertencente ao quadro do Agrupamento de Escolas Dr.ª [nome]» deve ler-se «[nome] do grupo de recrutamento 500 e pertencente ao Quadro de Zona Pedagógica 10 - Nomeação Definitiva».
 
 17 de junho de 2022. - O Diretor do Agrupamento, Armando Ribeiro Félix.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -271,7 +273,7 @@ Para efeitos do disposto no presente regulamento, entende-se por:
 
 1 - Todos os operadores a que se refere o n.º 2 do Artigo 5.º podem requerer a adesão ao Sistema de Transporte Flexível através do preenchimento do formulário de adesão constante do Anexo I ao presente Regulamento.
 
-2 - O formulário preenchido deve ser remetido por correio eletrónico para a Comunidade Intermunicipal do Alto Alentejo, para o endereço transportes@cimaa.pt ou por via postal dirigida à Comunidade Intermunicipal do Alto Alentejo para a seguinte morada: Rua 19 de junho, n.º 26, 7300-155 Portalegre, indicando os meios de contacto para efeitos da execução da Prestação de Serviços, nomeadamente contacto telefónico e correio eletrónico, para garantir o cumprimento o disposto no artigo 7.º
+2 - O formulário preenchido deve ser remetido por correio eletrónico para a Comunidade Intermunicipal do Alto Alentejo, para o endereço [número] ou por via postal dirigida à Comunidade Intermunicipal do Alto Alentejo para a seguinte morada: [morada] para efeitos da execução da Prestação de Serviços, nomeadamente contacto telefónico e correio eletrónico, para garantir o cumprimento o disposto no artigo 7.º
 
 3 - A CIMAA procede à verificação do preenchimento dos requisitos de adesão ao Sistema de Transporte Flexível no prazo de 10 (dez) dias úteis após a data de recebimento do formulário referido no número anterior.
 
@@ -297,7 +299,7 @@ b) Caso a notificação referida no número anterior seja realizada por correio 
 
 ###### Artigo 8.º — Reserva das viagens
 
-1 - As reservas das viagens serão realizadas através de contacto telefónico para o n.º 800 500 506 ou através de plataforma publicitada pela CIMAA, ambos os casos até às 15h00 do dia útil anterior ao da realização da viagem.
+1 - As reservas das viagens serão realizadas através de contacto telefónico para o n.º [número] ou através de plataforma publicitada pela CIMAA, ambos os casos até às 15h00 do dia útil anterior ao da realização da viagem.
 
 2 - Os Clientes podem também, em alternativa ao previsto no número anterior, solicitar a reserva das viagens presencialmente no atendimento ao público do município e juntas de freguesia abrangidas pelos serviços de transporte flexível a pedido, no horário de funcionamento destas entidades, devendo também neste modo a reserva ser realizada até às 15h00 do dia útil anterior ao da realização da viagem.
 
@@ -726,7 +728,7 @@ k) Usar cinto de segurança.
 
 2 - A linha telefónica de apoio estará disponível todos os dias úteis no período compreendido entre as 9h e as 13h e entre as 14h - 17h.
 
-3 - Poderão ainda utilizar como canal de apoio o seguinte endereço de email transportes@cimaa.pt devendo para o efeito indicar os seguintes dados: nome, contacto telefónico, morada de residência, motivo de contacto. Caso se encontrem a reportar uma ocorrência relativamente a um dos serviços deverão ainda indicar: data e hora da ocorrência, paragem de origem, paragem de destino e descrição da ocorrência.
+3 - Poderão ainda utilizar como canal de apoio o seguinte endereço de email [número] devendo para o efeito indicar os seguintes dados: nome, contacto telefónico, morada de residência, motivo de contacto. Caso se encontrem a reportar uma ocorrência relativamente a um dos serviços deverão ainda indicar: data e hora da ocorrência, paragem de origem, paragem de destino e descrição da ocorrência.
 
 ###### Artigo 30.º — Penalidades
 
@@ -920,9 +922,9 @@ O tratamento dos dados constantes no presente formulário respeitará a legisla�
 
 Titulares dos dados: São titulares dos dados pessoais as pessoas singulares que utilizem o serviço de Transporte Público a Pedido do Alto Alentejo, disponibilizado pela CIMAA, bem como os seus encarregados de educação, no caso de menores de idade;
 
-Responsável pelo tratamento dos dados: Comunidade Intermunicipal do Alto Alentejo, com sede na Rua 19 de Junho, n.º 26 7300-155 Portalegre; e-mail geral: geral@cimaa.pt; número de telefone: 245 301 440;
+Responsável pelo tratamento dos dados: Comunidade Intermunicipal do Alto Alentejo, com sede na Rua 19 de Junho, n.º 26 7300-155 Portalegre; e-mail geral: geral@cimaa.pt; número de telefone: [número];
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados da CIMAA, com sede na Rua 19 de Junho, n.º 26 7300-155 Portalegre; e-mail: servicos.juridicos@cimaa.pt;
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados da CIMAA, com sede na Rua 19 de Junho, n.º 26 7300-155 Portalegre; e-mail: [número];
 
 Finalidades do tratamento: Gestão da prestação do serviço de Transporte Público a Pedido do Alto Alentejo; Desenvolvimento de estatísticas sobre a utilização do serviço; Avaliação da qualidade do serviço, através de inquéritos de satisfação;
 
@@ -936,7 +938,7 @@ Transmissão de dados pessoais: Os dados pessoais constantes do presente formul�
 
 Prazo de conservação dos dados pessoais: Os dados pessoais serão tratados pela CIMAA durante o período de execução do contrato de prestação de serviços de transporte e, após o termo deste período, pelo tempo estritamente necessário ao cumprimento das obrigações legais, a que a CIMAA estiver adstrita, período após o qual serão eliminados;
 
-Direitos dos titulares dos dados: Os titulares dos dados têm direito de acesso (artigo 15.º, do RGPD), de retificação (artigo 16.º, do RGPD), de apagamento (artigo 17.º, do RGPD), de limitação do tratamento (artigo 18.º, do RGPD), de obter informação sobre os destinatários dos dados, através do responsável pelo tratamento (artigo 19.º, do RGPD), de portabilidade dos dados (artigo 20.º, do RGPD), de oposição (artigo 21.º, do RGPD) e de retirar o consentimento, a qualquer momento, sem comprometer a licitude do tratamento efetuado com base no consentimento previamente dado. Têm ainda direito a receber uma resposta do responsável pelo tratamento nos prazos legais e a serem informados de qualquer violação de dados, bem como, direito a apresentar reclamação perante a Comissão Nacional de Proteção de Dados (CNPD) através do sítio www.cnpd.pt., ou por carta dirigida para a Av. D. Carlos I, 134, 1.º, 1200-651 Lisboa e os contactos de telefone: 213 928 400, Fax: 213 976 832, e-mail geral@cnpd.pt ou de recorrer aos tribunais comuns.·Outras informações: A comunicação dos dados pessoais neste procedimento é necessária para a prossecução das finalidades a que o mesmo se destina. Caso não forneça os dados o seu pedido ou pretensão não poderá ser tratado. Não existem decisões automatizadas, nem a definição de perfis. Para além do cumprimento da obrigação legal de tratamento para arquivo, não haverá tratamento posterior dos dados pessoais para finalidades distintas das que presidiram à recolha. Qualquer violação de dados pessoais suscetível de implicar um elevado risco para os direitos e liberdades das pessoas singulares será levada a conhecimento do titular no prazo legal.
+Direitos dos titulares dos dados: Os titulares dos dados têm direito de acesso (artigo 15.º, do RGPD), de retificação (artigo 16.º, do RGPD), de apagamento (artigo 17.º, do RGPD), de limitação do tratamento (artigo 18.º, do RGPD), de obter informação sobre os destinatários dos dados, através do responsável pelo tratamento (artigo 19.º, do RGPD), de portabilidade dos dados (artigo 20.º, do RGPD), de oposição (artigo 21.º, do RGPD) e de retirar o consentimento, a qualquer momento, sem comprometer a licitude do tratamento efetuado com base no consentimento previamente dado. Têm ainda direito a receber uma resposta do responsável pelo tratamento nos prazos legais e a serem informados de qualquer violação de dados, bem como, direito a apresentar reclamação perante a Comissão Nacional de Proteção de Dados (CNPD) através do sítio www.cnpd.pt., ou por carta dirigida para a Av. [morada], [morada] Lisboa e os contactos de telefone: [número], Fax: [número], e-mail geral@cnpd.pt ou de recorrer aos tribunais comuns.·Outras informações: A comunicação dos dados pessoais neste procedimento é necessária para a prossecução das finalidades a que o mesmo se destina. Caso não forneça os dados o seu pedido ou pretensão não poderá ser tratado. Não existem decisões automatizadas, nem a definição de perfis. Para além do cumprimento da obrigação legal de tratamento para arquivo, não haverá tratamento posterior dos dados pessoais para finalidades distintas das que presidiram à recolha. Qualquer violação de dados pessoais suscetível de implicar um elevado risco para os direitos e liberdades das pessoas singulares será levada a conhecimento do titular no prazo legal.
 
 ## ANEXO VI — (Imagem identificativa das paragens afetas ao serviço público de transporte flexível a pedido)
 
@@ -951,14 +953,14 @@ Direitos dos titulares dos dados: Os titulares dos dados têm direito de acesso 
 | Arronches | Perna Chã, Várzea Grande, Recanto, Hortas de Cima, Hortas de Baixo, Cova dos Defuntos, Esperança, Nave Fria, Pombal, Mosteiros, Arronches | Municipal e Intermunicipal |
 | Avis | Aldeia Velha, Courela dos Borregos, Termo da Seda, Benavila, Valongo, Cabeço da Murta, Casas Novas, Figueira de Barros, Ervideira, Torrinha, Samarra, Casas Alta, Pisão de Cima, Pisão de Baixo, Covões, Maranhão, Camões, Alcórrego, Montinho, Avis | Municipal e Intermunicipal |
 | Campo Maior | Nossa Senhor dos Degolados, Ouguela, Meia Légua, Aroeira, Vale de Águia, Godinha, Campo Maior | Municipal e Intermunicipal |
-| Castelo de Vide | Senhora da Luz, Póvoa e Meadas, Zona Industrial, Ribeira de Vide, Amieira, Ribeiro da Fonte, Castelo de Vide | Municipal e Intermunicipal |
+| Castelo de Vide | Senhora da Luz, Póvoa e Meadas, Zona Industrial, Ribeira de Vide, Amieira, [nome], Castelo de Vide | Municipal e Intermunicipal |
 | Crato | Vale do Peso, Gáfete, Monte da Pedra, Aldeia da Mata, Flor da Rosa, Gáfete, Aldeia da Mata, Crato, Pisão | Municipal e Intermunicipal |
 | Elvas | Cucos, Aldeia do Pombal, Casas Novas, Posto Fiscal do Caia, Alentisca, Vila Boim, Terrugem, Vila Fernando, Santa Eulália, São Vicente, Barbacena, Boa Fé, Elvas | Municipal e Intermunicipal |
 | Fronteira | Cabeço de Vide, Sulfúrea, Vale da Seda, Vale de Maceira, Fronteira | Municipal e Intermunicipal |
-| Gavião | Cadafaz, Domingos da Vinha, Areia, Arriacha Cimeira, Arriacha Fundeira, Torre Cimeira, Torre Fundeira, Vale Pedro Dias, Vilar da Mó, Furtado, Vale de Coelho, Alvisquer, Outeiro Cimeiro, Outeiro Fundeiro, Belver, Degracia Cimeira, Degracia Fundeira, Atalaia, Amieira Cova, Castelo Cernado, Comenda, Vale Feteira, Ferraria, Vale da Vinha, Vale de Junco, Vale S. João, Vale Bordalo, Vale Gaviões, Vale da Madeira, Monte dos Pereiros, Moinho do Torrão, São Bartolomeu, Monte Velho, Gavião | Municipal e Intermunicipal |
+| Gavião | Cadafaz, [nome], Areia, Arriacha Cimeira, Arriacha Fundeira, Torre Cimeira, Torre Fundeira, Vale [nome], Vilar da Mó, Furtado, Vale de Coelho, Alvisquer, Outeiro Cimeiro, Outeiro Fundeiro, Belver, Degracia Cimeira, Degracia Fundeira, Atalaia, Amieira Cova, Castelo Cernado, Comenda, Vale Feteira, Ferraria, Vale da Vinha, Vale de Junco, Vale S. João, Vale Bordalo, Vale Gaviões, Vale da Madeira, Monte dos Pereiros, Moinho do Torrão, São Bartolomeu, Monte Velho, Gavião | Municipal e Intermunicipal |
 | Marvão | Beirã, Barretos, Fonte Salgueiro de Cima, Vale do Milho, Ranginha, Cabeçudos, Água da Cuba, Abegoa, Ramila de Baixo, Marvão, Jardim, Portagem, Ponte Velha, São Salvador da Aramenha, Olhos d’Água, Carriçal, Escusa, Prado, Ribeirinha, Alvarrões, Carris, Rasa, Porto de Espada, Galegos, Pitaranha, Laginha, Porto Roque - Fronteira, Monte Baixo, Santo António das Areias | Municipal e Intermunicipal |
 | Monforte | Vaiamonte, Torre Palma, Torre Figueira, Assumar, Monte Janela, Monte Octávio, Prazeres, Santo Aleixo, Monforte | Municipal e Intermunicipal |
-| Nisa | Montalvão, Salavessa, Pé da Serra, Vinagra, Monte do Arneiro, Monte do Duque, Monte do Pardo, Albarrol, Falagueira, Monte Claro, Chão da Velha, Velada, Cacheiro, Amieira do Tejo, Arez, Alpalhão, Tolosa, Nisa | Municipal e Intermunicipal |
+| Nisa | Montalvão, Salavessa, Pé da Serra, Vinagra, Monte do Arneiro, Monte do Duque, Monte do Pardo, Albarrol, Falagueira, Monte Claro, [nome], Velada, Cacheiro, Amieira do Tejo, Arez, Alpalhão, Tolosa, Nisa | Municipal e Intermunicipal |
 | Ponte de Sor | Foros do Arrão, Foros do Arrão de Baixo, Terra Preta, Farinha Branca, Courelas da Peta, Pedra Furada, Foros de Mocho, Arneiro, Pinheiro, Fazenda, Vale do Bispo Fundeiro, Torre das Vargens, Vale da Bica, Galveias, Ponte de Sor | Municipal e Intermunicipal |
 | Sousel | Almadafe, Casa Branca, Cano, Santo Amaro, Sousel | Municipal e Intermunicipal |
 | Portalegre | Portalegre | Intermunicipal |

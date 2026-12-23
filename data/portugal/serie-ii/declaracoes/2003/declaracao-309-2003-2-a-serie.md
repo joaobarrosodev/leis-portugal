@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Declaração n.º 309/2003 (2.ª série). - Nos termos do disposto no n.º 1 do 
 
 Associação de Estudantes do I. P. da Guarda - Euro 5500,27.
 
-Associação C. Copituna d'Oppidana - Euro 2275.
+Associação [nome] - Euro 2275.
 
 ESTG - Projecto Egiecocar - Euro 350.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,13 +84,13 @@ validation:
 
 # Portaria n.º 153/2005 (2.ª série)
 
-Portaria n.º 153/2005 (2.ª série). - Através da portaria n.º 448/2004, de 6 de Abril, publicada no Diário da República, 2.ª série, n.º 93, de 20 de Abril de 2004, o tenente-coronel João Manuel de Sousa Meneses Ormonde Mendes foi nomeado para o cargo de perito nacional destacado da equipa instaladora da Agência Europeia de Armamento, Investigação e Capacidades Militares.
+Portaria n.º 153/2005 (2.ª série). - Através da portaria n.º 448/2004, de 6 de Abril, publicada no Diário da República, 2.ª série, n.º 93, de 20 de Abril de 2004, o tenente-coronel [nome] foi nomeado para o cargo de perito nacional destacado da equipa instaladora da Agência Europeia de Armamento, Investigação e Capacidades Militares.
 
 Considerando que, de acordo com o disposto no artigo 1.º da Decisão do Conselho da União Europeia de 17 de Novembro de 2003, o mandato da equipa instaladora da Agência termina em 31 de Dezembro de 2004:
 
 Manda o Governo, pelos Ministros de Estado, da Defesa Nacional e dos Assuntos do Mar e dos Negócios Estrangeiros e das Comunidades Portuguesas, o seguinte:
 
-1.º O tenente-coronel João Manuel de Sousa Meneses Ormonde Mendes é exonerado do cargo de perito nacional destacado da equipa instaladora da Agência Europeia de Armamento, Investigação e Capacidades Militares.
+1.º O tenente-coronel [nome] é exonerado do cargo de perito nacional destacado da equipa instaladora da Agência Europeia de Armamento, Investigação e Capacidades Militares.
 
 2.º A presente portaria produz efeitos reportados ao dia 31 de Dezembro de 2004.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ De forma a promover e valorizar o rico património Histórico-cultural da Vila d
 
 ###### Artigo 1.º — Âmbito
 
-O presente regulamento aplica-se à realização das visitas guiadas turísticas nos Centros Históricos de Almeida, Castelo Mendo e Castelo Bom; Vilar Formoso Fronteira da Paz - Memorial aos Refugiados e ao Cônsul Aristides de Sousa Mendes, BA 101, Estação Ferroviária de Vilar Formoso e antigo Edifício da Alfandega; Freineda - Aposentos do General Wellington e Malhada Sorda - Esnoga, regendo-se a sua realização pelas normas que constam no presente documento.
+O presente regulamento aplica-se à realização das visitas guiadas turísticas nos Centros Históricos [nome], Castelo Mendo e Castelo Bom; [nome] - Memorial aos Refugiados e ao Cônsul Aristides de Sousa Mendes, BA 101, Estação Ferroviária de [nome] e antigo Edifício da Alfandega; Freineda - Aposentos do General [nome] - Esnoga, regendo-se a sua realização pelas normas que constam no presente documento.
 
 ###### Artigo 2.º — Definição
 
@@ -142,7 +144,7 @@ Todos os interessados poderão agendar as visitas guiadas turísticas todos os d
 
 ###### Artigo 7.º — Marcações
 
-1 - As marcações devem ser remetidas para a Divisão de Turismo, por via e-mail turismo.almeida@cm-almeida.pt. ou por telefone 271149451.
+1 - As marcações devem ser remetidas para a Divisão de Turismo, por via e-mail [número]. ou por telefone [número].
 
 2 - A marcação da visita guiada turística deve ser realizada dentro do horário de funcionamento dos serviços.
 
@@ -154,15 +156,15 @@ Todos os interessados poderão agendar as visitas guiadas turísticas todos os d
 
 6 - Eventuais ocorrências, por parte do serviço responsável pelas visitas guiadas turísticas, poderão obrigar à desmarcação da visita, inclusive no próprio dia.
 
-7 - O atraso na hora da chegada deve ser comunicado a Divisão de Turismo ou ao Técnico responsável pela visita. É necessário ter em conta o horário de abertura e fecho dos polos turísticos (Museu Histórico Militar, CEAMA, CI-RFAR e Vilar Formoso Fronteira da Paz - Memorial aos Refugiados e ao Cônsul Aristides de Sousa Mendes.
+7 - O atraso na hora da chegada deve ser comunicado a Divisão de Turismo ou ao Técnico responsável pela visita. É necessário ter em conta o horário de abertura e fecho dos polos turísticos (Museu Histórico Militar, CEAMA, [nome] - Memorial aos Refugiados e ao Cônsul Aristides de Sousa Mendes.
 
 ###### Artigo 8.º — Custos
 
-1 - As visitas guiadas turísticas realizadas aos Centros Históricos de Almeida, Castelo Mendo e Castelo Bom são gratuitas. No entanto, as visitas guiadas turísticas com degustação acarretam um custo.
+1 - As visitas guiadas turísticas realizadas aos Centros Históricos [nome], Castelo Mendo e Castelo Bom são gratuitas. No entanto, as visitas guiadas turísticas com degustação acarretam um custo.
 
-2 - Visita guiada turística à Freineda - Gabinete e Aposentos do Tenente-General Lorde Wellington e à Malhada Sorda - Esnoga, são gratuitas.
+2 - Visita guiada turística à Freineda - Gabinete e Aposentos do Tenente-General [nome] e à Malhada Sorda - Esnoga, são gratuitas.
 
-3 - As entradas aos polos turísticos: Museu Histórico Militar, CEAMA e Vilar Formoso Fronteira da Paz Memorial aos Refugiados e ao Cônsul Aristides de Sousa Mendes, acarretam custos.
+3 - As entradas aos polos turísticos: Museu Histórico Militar, [nome] aos Refugiados e ao Cônsul Aristides de Sousa Mendes, acarretam custos.
 
 ###### Artigo 9.º — Casos omissos
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,19 +90,19 @@ validation:
 
 Para os devidos efeitos se faz público que, na sequência da publicação no Diário da República 2.ª série n.º 96 de 18/05/2022, do novo Regulamento de Organização dos Serviços do Município da Moita, foram nomeados, conforme despacho do Sr. Presidente, em regime de substituição em cargo dirigente, os seguintes licenciados com efeitos a 26/05/2022, nos termos do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15/01 na sua redação atual:
 
-Nuno Miguel Batista da Silva, no cargo de Diretor de Departamento Ambiente, Estratégia, Inovação e Urbanismo; Sandra Marisa Nunes da Costa, no cargo de Diretora do Departamento de Gestão e Valorização Territorial;
+[nome], no cargo de Diretor de Departamento Ambiente, Estratégia, Inovação e Urbanismo; [nome], no cargo de Diretora do Departamento de Gestão e Valorização Territorial;
 
-Anabela da Silva Regula, no cargo de Chefe de Divisão de Cultura, Património e História Local; Jorge Paulo Vasques Loureiro, no cargo de Chefe da Divisão de Estratégia; Mariana Adélia Risso Pais André, no cargo de Chefe da Divisão de Águas e Saneamento; Tiago Manuel da Silva Fatia, no cargo de Chefe da Divisão de Desporto e Juventude; Paula Graciete Raimundo Branco, no cargo de Chefe da Divisão de Manutenção de Equipamentos e Instalações Municipais; Carlos Manuel Vicente da Silva, no cargo de Chefe da Divisão de Inovação e Modernização Administrativa; Rita Susana da Silva Guimarães Neves e Sá, no cargo de Chefe da Divisão de Resíduos e Ambiente Urbano; Jorge Humberto Noé Quinteiro Gonçalves, no cargo de Chefe da Divisão de Gestão Financeira; Antínia Andreia Andrade de Morais, no cargo de Chefe da Divisão de Pessoal, Recrutamento e Formação;
+[nome], no cargo de Chefe de Divisão de Cultura, Património e História Local; [nome], no cargo de Chefe da Divisão de Estratégia; [nome], no cargo de Chefe da Divisão de Águas e Saneamento; [nome], no cargo de Chefe da Divisão de Desporto e Juventude; [nome], no cargo de Chefe da Divisão de Manutenção de Equipamentos e Instalações Municipais; [nome], no cargo de Chefe da Divisão de Inovação e Modernização Administrativa; [nome], no cargo de Chefe da Divisão de Resíduos e Ambiente Urbano; [nome], no cargo de Chefe da Divisão de Gestão Financeira; [nome], no cargo de Chefe da Divisão de Pessoal, Recrutamento e Formação;
 
-Diogo Andresen de Albuquerque d/Orey, Chede da Divisão de Obras, Estudos e Projetos, com efeitos a 27/05/2022;
+[nome] d/Orey, Chede da Divisão de Obras, Estudos e Projetos, com efeitos a 27/05/2022;
 
-Maria da Conceição Grave Ribeiro, no cargo de Diretora de Departamento de Administração Geral; Anabela Araújo Franqueira, no cargo de Diretora do Departamento de Educação, Desenvolvimento Social e Cultura, com efeitos a 01/06/2022;
+[nome], no cargo de Diretora de Departamento de Administração Geral; [nome], no cargo de Diretora do Departamento de Educação, Desenvolvimento Social e Cultura, com efeitos a 01/06/2022;
 
-Ana Isabel Vasques Noé Fera, no cargo de Chefe da Divisão de Desenvolvimento Educativo, com efeitos a 01/06/2022;
+[nome], no cargo de Chefe da Divisão de Desenvolvimento Educativo, com efeitos a 01/06/2022;
 
 Nomeações em regime de substituição no cargo de direção intermédia de 3.º grau, com efeitos a 01/06/2022:
 
-Ana Rita dos Santos Teixeira, Chefe de Gabinete de Aprovisionamento; Carla Sofia Paiva Martins, Chefe de Gabinete de Informação Geográfica; Maria José Brito de Moura, Chefe do Gabinete de Intervenção Social, Saúde e Habitação.
+[nome], Chefe de Gabinete de Aprovisionamento; [nome], Chefe de Gabinete de Informação Geográfica; [nome], Chefe do Gabinete de Intervenção Social, Saúde e Habitação.
 
 6 de junho de 2022. - O Presidente da Câmara, Carlos Edgar Rodrigues Albino.
 

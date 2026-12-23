@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,43 +87,43 @@ validation:
 
 Portaria n.º 470/2000 (2.ª série). - Por portaria de 13 de Março de 2000 do general CEME, foram graduados no posto de aspirante a oficial aluno, nos termos do artigo 69.º do EMFAR e do despacho n.º 43/CEME/99, de 1 de Março, os militares a seguir indicados:
 
-SAJ INF 05928884, Américo Cardoso Camelo.
+SAJ INF [número], [nome].
 
-SAJ ART 12408181, António Valentim Barros da Silva.
+SAJ ART [número], [nome].
 
-SAJ ART 19168585, Vítor Manuel Tavares Pinto.
+SAJ ART [número], [nome].
 
-SAJ TM 01676584, Armando Tavares de Almeida Agostinho.
+SAJ TM [número], [nome].
 
-SAJ MAT 09701983, Manuel Fernando Teixeira Machado.
+SAJ MAT [número], [nome].
 
-SAJ SGE 06479885, Rui Manuel Fonseca Seixas.
+SAJ SGE [número], [nome].
 
-SAJ SGE 10398583, Luso de Jesus Machado dos Santos.
+SAJ SGE [número], [nome].
 
-1SAR TM 00777984, Rui Manuel Oliveira Ferreira.
+1SAR TM [número], [nome].
 
-1SAR TM 10789787, Carlos Manuel Martins Prada.
+1SAR TM [número], [nome].
 
-1SAR TM 11055484, Adérito Augusto Valente da Fonseca.
+1SAR TM [número], [nome].
 
-1SAR TM 11669386, João Manuel Guerra Batista.
+1SAR TM [número], [nome].
 
-1SAR MAT 02831387, Rui Manuel Ferreira Lopes.
+1SAR MAT [número], [nome].
 
-1SAR MAT 09709486, Jorge Paulo Vieira Silvestre.
+1SAR MAT [número], [nome].
 
-1SAR MAT 17848587, Manuel José Moura Dias.
+1SAR MAT [número], [nome].
 
-1SAR SGE 01588883, Francisco José Merca Pereira.
+1SAR SGE [número], [nome].
 
-1SAR SGE 06036884, João de Oliveira e Cunha.
+1SAR SGE [número], [nome].
 
-1SAR SGE 09155985, Paulo José Belo Furtado.
+1SAR SGE [número], [nome].
 
-1SAR SGE 15300487, Fernando Manuel Freitas Lopes.
+1SAR SGE [número], [nome].
 
-1SAR SGE 16530384, Carlos Manuel Delgado Paulo.
+1SAR SGE [número], [nome].
 
 Contam a graduação desde 13 de Março de 2000, sem prejuízo do regime remuneratório mais favorável.
 

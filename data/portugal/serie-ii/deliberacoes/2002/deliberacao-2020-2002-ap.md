@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2020/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 2 de Agosto de 2002:
 
-Maria João Eugénio Avides Sarmento Pestana Vasconcelos, assistente graduada da carreira médica de clínica geral na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Foz do Douro - autorizada a passagem ao regime de trabalho de dedicação exclusiva de quarenta e duas horas semanais, a partir de 9 de Setembro de 2002.
+[nome], assistente graduada da carreira médica de clínica geral na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Foz do Douro - autorizada a passagem ao regime de trabalho de dedicação exclusiva de quarenta e duas horas semanais, a partir de 9 de Setembro de 2002.
 
 1 de Outubro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

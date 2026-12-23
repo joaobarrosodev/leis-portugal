@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ Portaria n.º 1581/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 Quadro de oficiais TOCC:
 
-TCOR TOCC ADCN 004496-C, António José Vieira Louro, PR.
+TCOR TOCC ADCN [número], [nome], PR.
 
 Conta esta situação desde 8 de Novembro de 2003.
 
-20 de Novembro de 2003. - O Chefe do Estado-Maior da Força Aérea, interino, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+20 de Novembro de 2003. - O Chefe do Estado-Maior da Força Aérea, interino, [nome], TGEN/PILAV.

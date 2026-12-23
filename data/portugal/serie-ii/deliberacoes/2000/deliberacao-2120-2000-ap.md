@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2120/2000 - AP. - Por deliberação de 31 de Outubro de 2000 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria Fernanda da Silva Leite Gouvêa, assistente graduada da carreira médica de clínica geral, pertencente ao quadro de pessoal da Administração Regional de Saúde do Alentejo/Sub-Região de Saúde de Portalegre, Centro de Saúde de Ponte de Sor - autorizada a sua transferência para um lugar do quadro aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, publicada no Diário da República, 1.ª série-B, n.º 302, de 31 de Dezembro de 1996, Centro de Saúde de Celas, vago e nunca provido. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduada da carreira médica de clínica geral, pertencente ao quadro de pessoal da Administração Regional de Saúde do Alentejo/Sub-Região de Saúde de Portalegre, Centro de Saúde de Ponte de Sor - autorizada a sua transferência para um lugar do quadro aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, publicada no Diário da República, 1.ª série-B, n.º 302, de 31 de Dezembro de 1996, Centro de Saúde de Celas, vago e nunca provido. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Novembro de 2000. - A Coordenadora Sub-Regional, Maria Hermínia Simões.

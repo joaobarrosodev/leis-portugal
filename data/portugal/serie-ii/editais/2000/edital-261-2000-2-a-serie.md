@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,27 +98,27 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutora Maria da Graça Ribeiro de Sousa Guedes, professora catedrática da Faculdade de Ciências do Desporto e Educação Física da Universidade do Porto.
+Doutora [nome], professora catedrática da Faculdade de Ciências do Desporto e Educação Física da Universidade do Porto.
 
-Doutor António Teixeira Marques, professor catedrático da Faculdade de Ciências do Desporto e de Educação Física da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Ciências do Desporto e de Educação Física da Universidade do Porto.
 
-Doutor Henrique Rodrigo Guerra de Melo Barreiros, professor catedrático da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
-Doutor Francisco Manuel dos Santos Madeira, professor catedrático da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
-Doutora Maria José Cabrita Lucas Laires, professora catedrática da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
-Doutor João Manuel Cunha da Silva Abrantes, professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
-Doutor Carlos Alberto Ferreira Neto, professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
-Doutor João Manuel Pardal Barreiros, professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
-Doutor Mário Adriano Bandeira Godinho, professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
-Doutor Pedro Luís Camecelha de Pezarat Correia, professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
-Doutora Maria Manuela Vasconcelos Hasse de Almeida e Silva, professora associada da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutora [nome], professora associada da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

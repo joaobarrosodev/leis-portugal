@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutora Angela Garcia Codoñer, professora catedrática da Escuela Tecnica Superior de Arquitectura de Valência, da Universidade Politécnica de Valência.
+Doutora [nome], professora catedrática da Escuela Tecnica Superior de Arquitectura de Valência, da Universidade Politécnica de Valência.
 
-Doutor Luis Badosa Conill, professor catedrático da Faculdade de Belas-Artes do País Basco.
+Doutor [nome], professor catedrático da Faculdade de Belas-Artes do País Basco.
 
-Doutor Joaquim Pereira Pinto Vieira, professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
 
-Doutora Maria Clara Teles Mendes, professora catedrática da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
 
-Doutor Jorge Novais Telles Faria Corrêa Bastos, professor catedrático da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
 
-Doutora Maria João Pestana Noronha Gamito, professora associada com agregação da Faculdade de Belas-Artes da Universidade de Lisboa.
+Doutora [nome], professora associada com agregação da Faculdade de Belas-Artes da Universidade de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,9 +113,9 @@ validation:
 
 # Regulamento n.º 644/2017
 
-Ao abrigo do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 11 de março o Instituto Superior de Ciências da Saúde Egas Moniz torna público a alteração ao Regulamento do Concurso Especial de Acesso e Ingresso para Estudantes Internacionais, publicado no Diário da República n.º 122, [Aviso n.º 7555/2014](https://diariodarepublica.pt/dr/detalhe/aviso/7555-2014-25709562), de 27 de junho.
+Ao abrigo do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 11 de março o Instituto Superior de Ciências da Saúde [nome] torna público a alteração ao Regulamento do Concurso Especial de Acesso e Ingresso para Estudantes Internacionais, publicado no Diário da República n.º 122, [Aviso n.º 7555/2014](https://diariodarepublica.pt/dr/detalhe/aviso/7555-2014-25709562), de 27 de junho.
 
-Ouvidos os órgãos académicos e após aprovação pelo Diretor do Instituto Superior de Ciências da Saúde Egas Moniz, a Egas Moniz -
+Ouvidos os órgãos académicos e após aprovação pelo Diretor do Instituto Superior de Ciências da Saúde [nome], a Egas Moniz -
 
 Cooperativa de Ensino Superior, CRL., sua entidade instituidora, manda publicar o referido Regulamento.
 
@@ -125,7 +127,7 @@ para Estudantes Internacionais
 
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - O presente Regulamento define as regras que devem orientar o acesso e ingresso dos estudantes internacionais ao Instituto Superior de Ciências da Saúde Egas Moniz (ISCSEM), no âmbito do estabelecido no [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na sua redação atual.
+1 - O presente Regulamento define as regras que devem orientar o acesso e ingresso dos estudantes internacionais ao Instituto Superior de Ciências da Saúde [nome] (ISCSEM), no âmbito do estabelecido no [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na sua redação atual.
 
 2 - O disposto no presente Regulamento aplica-se aos ciclos de estudo conducentes ao grau de licenciado e aos ciclos de estudos integrados conducentes ao grau de mestre, adiante genericamente designados por cursos.
 

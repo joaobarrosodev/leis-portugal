@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,14 +93,14 @@ Por ter sido mandada publicar com inexactidão a deliberação (extracto) n.º 1
 
 «Por deliberação do Conselho de Administração do Hospital de Faro, E. P. E., de 19.05.2010:
 
-Paulo Caniceiro Rama Tinoco [...] autorizado a acumular funções privadas na Clínica de Radiologia Fernando Sancho Lda., nos termos do artigo 28.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27/2.»
+[nome] [...] autorizado a acumular funções privadas na Clínica de Radiologia [nome]., nos termos do artigo 28.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27/2.»
 
 deve ler-se:
 
 «Por deliberação do conselho de administração do Hospital de Faro, E. P. E., de 2 de Setembro de 2010:
 
-Paulo Caniceiro Rama Tinoco [...] autorizado a acumular funções públicas na Escola Superior de Saúde de Faro, da Universidade do Algarve, nos termos do artigo 27.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro.
+[nome] [...] autorizado a acumular funções públicas na Escola Superior de Saúde de Faro, da Universidade do Algarve, nos termos do artigo 27.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro.
 
-23 de Setembro de 2010. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+23 de Setembro de 2010. - A Técnica Superior de Recursos Humanos, [nome].
 
 203753121

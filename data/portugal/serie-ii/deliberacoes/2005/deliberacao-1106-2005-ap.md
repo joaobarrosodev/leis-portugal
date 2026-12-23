@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 1106/2005 - AP. - Por deliberação do conselho de administra
 
 Serviços de Âmbito Sub-Regional:
 
-Elisabete Sousa Reis - início em 6 de Dezembro de 2004.
+[nome] - início em 6 de Dezembro de 2004.
 
-Fernando Miguel Loureiro Santos Silva - início em 8 de Outubro de 2004.
+[nome] - início em 8 de Outubro de 2004.
 
-Maria Arminda Oliveira Silva Airosa - início em 23 de Novembro de 2004.
+[nome] - início em 23 de Novembro de 2004.
 
-Nélson Pinto Leite Almeida Casal - início em 23 de Novembro de 2004.
+[nome] - início em 23 de Novembro de 2004.
 
 28 de Fevereiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

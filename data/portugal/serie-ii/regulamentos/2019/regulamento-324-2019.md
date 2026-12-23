@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -868,7 +870,7 @@ j) Contactos e horários de atendimento de cada uma das instalações.
 
 1 - A Entidade Gestora dispõe de locais de atendimento ao público e de serviço de atendimento telefónico - pelos números gerais 21 445 95 00
 
-(Ecoparque de Trajouce) e 21 005 63 60 (Ecoparque da Abrunheira) ou pela Linha Verde n.º 800 206 759 - através do qual os utilizadores particulares a podem contactar diretamente. Dispõe ainda, para contato indireto, do seguinte endereço eletrónico residuos@tratolixo.pt.
+(Ecoparque de Trajouce) e 21 005 63 60 (Ecoparque da Abrunheira) ou pela Linha Verde n.º 800 206 759 - através do qual os utilizadores particulares a podem contactar diretamente. Dispõe ainda, para contato indireto, do seguinte endereço eletrónico [número].
 
 2 - O atendimento aos utilizadores particulares é efetuado nos dias úteis das 9h00 às 13h00 e das 14h00 às 16h00.
 

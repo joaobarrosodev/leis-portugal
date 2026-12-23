@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -266,7 +268,7 @@ k) Avaliação e monitorização do Orçamento Participativo.
 
 1 - A apreciação técnica das propostas é levada a cabo por uma comissão de analise técnica (CAT), constituída por técnicos dos serviços da Câmara Municipal da Moita, de diferentes domínios de interesse e áreas de atuação, nomeada anualmente por despacho do Presidente de Câmara da Moita.
 
-2 - Esta CAT analisa, avalia e verifica a conformidade das propostas com as presentes Regras, bem como a respetiva viabilidade técnica, decidindo sobre a sua admissão ou exclusão para a fase de votação.
+2 - [nome] analisa, avalia e verifica a conformidade das propostas com as presentes Regras, bem como a respetiva viabilidade técnica, decidindo sobre a sua admissão ou exclusão para a fase de votação.
 
 3 - Caso a CAT constate que existem propostas idênticas relativamente ao seu conteúdo ou geograficamente próximas, poderá a mesma tomar a iniciativa de integrá-las num só projeto, sendo que, para este efeito, deverá auscultar previamente os proponentes das propostas em causa (designadamente propostas que beneficiem o mesmo local/espaço).
 

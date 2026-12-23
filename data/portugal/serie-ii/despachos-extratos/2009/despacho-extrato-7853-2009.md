@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1207435:por
 title: Despacho (extracto) n.º 7853/2009
 short_title: null
-summary: Delegação de competências no director da Escola Superior de Saúde Dr. Lopes Dias deste Instituto para a presidência
-  dos júris de concursos de provas públicas
+summary: Delegação de competências no director da Escola Superior de Saúde Dr. [nome] deste Instituto para a presidência dos
+  júris de concursos de provas públicas
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Despacho (extracto) n.º 7853/2009
 
-Por despacho da Presidente do Instituto Politécnico de Castelo Branco, de 06 de Março de 2009, nos termos do n.º 4 do artigo 22.º do Estatuto da Carreira do Pessoal Docente do Ensino Superior Politécnico, aprovado pelo [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678) de 1 de Julho, delego no Director da Escola Superior de Saúde Dr. Lopes Dias deste Instituto, Professor Coordenador Carlos Manuel Leitão Maia a presidência do júri dos concursos de provas públicas para recrutamento de um Professor-Adjunto na área científica de Análises Clínicas e de Saúde Pública - vertente de Hematologia Clínica; um Professor-Adjunto na área científica de Análises Clínicas e de Saúde Pública - vertente de Microbiologia Clínica; dois Professores-Adjuntos na área científica de Cardiopneumologia; dois Professores-Adjuntos na área científica de Fisioterapia; dois Professores-Adjuntos na área científica de Radiologia, concursos autorizados por meu despacho de 12 de Fevereiro de 2009.
+Por despacho da Presidente do Instituto Politécnico de Castelo Branco, de 06 de Março de 2009, nos termos do n.º 4 do artigo 22.º do Estatuto da Carreira do Pessoal Docente do Ensino Superior Politécnico, aprovado pelo [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678) de 1 de Julho, delego no Director da Escola Superior de Saúde Dr. [nome] deste Instituto, Professor Coordenador [nome] a presidência do júri dos concursos de provas públicas para recrutamento de um Professor-Adjunto na área científica de Análises Clínicas e de Saúde Pública - vertente de Hematologia Clínica; um Professor-Adjunto na área científica de Análises Clínicas e de Saúde Pública - vertente de Microbiologia Clínica; dois Professores-Adjuntos na área científica de Cardiopneumologia; dois Professores-Adjuntos na área científica de Fisioterapia; dois Professores-Adjuntos na área científica de Radiologia, concursos autorizados por meu despacho de 12 de Fevereiro de 2009.
 
 11 de Março de 2009. - A Administradora, Maria Eduarda S. M. Pereira N. Rodrigues.

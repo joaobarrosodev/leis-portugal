@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,7 +204,7 @@ b) Fomento de novas modalidades desportivas.
 
 A definição dos apoios a atribuir às associações culturais terá ainda em conta os seguintes critérios:
 
-a) Número de participantes, residentes na UF, em ações culturais;
+a) Número de participantes, residentes na [morada], em ações culturais;
 
 b) Ações de apoio à formação de novos públicos;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 9/2002 - AP. - Por deliberação do conselho de administraç�
 
 Autorizada a atribuição do regime de horário acrescido, de quarenta e duas horas semanais, pelo período de um ano, com início em 12 de Novembro de 2001, aos enfermeiros a seguir indicados da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Soares dos Reis:
 
-José da Silva Pereira, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
-Luzia Fernanda Machado dos Santos Alves Marques Coelho, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria de Lurdes da Fonseca Loureiro, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Manuela da Silva Pinto, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Margarida Cabral Torres Horta, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Rosa Vasconcelos Pereira, enfermeira especialista.
+[nome], enfermeira especialista.
 
 22 de Novembro de 2001. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

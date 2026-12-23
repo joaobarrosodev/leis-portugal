@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1992222:por
 title: Deliberação n.º 48/2008
 short_title: null
-summary: Progressão à categoria de assistente graduada de neurologia de Ana Paula Luciano Leitão Carvalho
+summary: Progressão à categoria de assistente graduada de neurologia de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 29.11.2007 do Conselho de administração deste Hospital:
 
-Drª. Ana Paula Luciano Leitão de Almeida Soares Henriques de Carvalho, Assistente de Neurologia do quadro de pessoal deste Hospital - homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de Assistente Graduada da carreira médica hospitalar, nos termos do nº. 4 do artigo. 23º do Decreto-Lei 73/90 de 6/3 na redacção dada pelo artigo. 1º do Decreto-Lei nº. 210/91 de 12/6 aplicado por força do arº 30º do Decreto-Lei 73/90 de 6/3, com efeitos a partir de 08.09.2006, data a partir da qual completou oito anos de antiguidade na categoria de Assistente.
+Drª. [nome], Assistente de Neurologia do quadro de pessoal deste Hospital - homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de Assistente Graduada da carreira médica hospitalar, nos termos do nº. 4 do artigo. 23º do Decreto-Lei 73/90 de 6/3 na redacção dada pelo artigo. 1º do Decreto-Lei nº. 210/91 de 12/6 aplicado por força do arº 30º do Decreto-Lei 73/90 de 6/3, com efeitos a partir de 08.09.2006, data a partir da qual completou oito anos de antiguidade na categoria de Assistente.
 
 (Isento de fiscalização prévia do TC)
 

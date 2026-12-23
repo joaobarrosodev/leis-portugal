@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1145/2001 - AP. - Por deliberação do conselho de administração de 23 de Maio de 2001:
 
-Isabel Cristina Giadas Freitas - autorizada a renovação do contrato de trabalho a termo certo, como auxiliar de apoio e vigilância, pelo período de seis meses, com efeitos a partir de 31 de Julho de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a renovação do contrato de trabalho a termo certo, como auxiliar de apoio e vigilância, pelo período de seis meses, com efeitos a partir de 31 de Julho de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 25 de Maio de 2001. - O Director, Alfredo Lacerda Cabral.

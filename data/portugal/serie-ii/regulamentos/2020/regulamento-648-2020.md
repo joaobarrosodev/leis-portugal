@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,7 +154,7 @@ d) Área de Venda - toda a área destinada à venda de produtos, onde os comprad
 
 O Mercado Municipal localiza-se na vila de Fornos de Algodres na seguinte morada:
 
-Largo do Mercado, 6370-142 Fornos de Algodres.
+Largo [morada]-142 Fornos de Algodres.
 
 ###### Artigo 4.º — Periocidade e Horário de Funcionamento
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Declaração de rectificação n.º 1047/2011
 
-Construção da Escola, EBI/JI Estádio do Mar, Cruz de Pau
+Construção da Escola, EBI/JI Estádio do Mar, [nome]
 
-Aos 27 de Dezembro de 2010 foi publicada no Diário da República, 2.ª série, n.º 249, a declaração n.º 2645/2010, referente a declaração de utilidade pública, com carácter urgente, de uma parcela de terreno destinada à construção da nova escola da Cruz de Pau (processo n.º 07/08/SJ), relativa à declaração n.º 189/2010, publicada no Diário da República, 2.ª série, de 23 Setembro de 2010, dela constando por lapso o artigo da CRP n.º 02247/151297, actualmente excluído, serve o presente para rectificar o lapso acima referenciado.
+Aos 27 de Dezembro de 2010 foi publicada no Diário da República, 2.ª série, n.º 249, a declaração n.º 2645/2010, referente a declaração de utilidade pública, com carácter urgente, de uma parcela de terreno destinada à construção da nova escola da [nome] (processo n.º 07/08/SJ), relativa à declaração n.º 189/2010, publicada no Diário da República, 2.ª série, de 23 Setembro de 2010, dela constando por lapso o artigo da CRP n.º 02247/151297, actualmente excluído, serve o presente para rectificar o lapso acima referenciado.
 
 15 de Junho de 2011. - O Presidente da Câmara, Guilherme Manuel Lopes Pinto.
 

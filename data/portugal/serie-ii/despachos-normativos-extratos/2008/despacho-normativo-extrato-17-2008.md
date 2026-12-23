@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1973320:por
 title: Despacho Normativo (extracto) n.º 17/2008
 short_title: null
-summary: Envio de despacho de nomeação referente ao capitão TMMA 073082-D Miguel Alves Corticeiro Neves
+summary: Envio de despacho de nomeação referente ao capitão TMMA [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-normativo-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Despacho normativo (extracto) n.º 17/2008
 
-Por despacho de 04 de Fevereiro de 2008 do Director-Geral de Política de Defesa Nacional, no uso das competências subdelegadas pelo [Despacho n.º 15781/2007](https://diariodarepublica.pt/dr/detalhe/despacho/15781-2007-2535064), de 8 de Março, do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar, publicado no Diário da República - 2.ª série, n.º 140, de 23 de Julho de 2007 e nos termos do artigo 4º do Estatuto dos Militares em acções de Cooperação Técnico-Militar concretizadas em território estrangeiro, aprovado pelo [Decreto-Lei n.º 238/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1996-188492), de 13 de Dezembro, foi nomeado o Capitão TMMA 073082-D Miguel Alves Corticeiro Neves, por um período de trinta e oito (38) dias, para desempenhar funções de Assessoria Técnica no âmbito do Projecto n.º 10 - Escola Militar de Formação Aeronáutica, inscrito no Programa-Quadro da Cooperação Técnico-Militar com a República de Angola.
+Por despacho de 04 de Fevereiro de 2008 do Director-Geral de Política de Defesa Nacional, no uso das competências subdelegadas pelo [Despacho n.º 15781/2007](https://diariodarepublica.pt/dr/detalhe/despacho/15781-2007-2535064), de 8 de Março, do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar, publicado no Diário da República - 2.ª série, n.º 140, de 23 de Julho de 2007 e nos termos do artigo 4º do Estatuto dos Militares em acções de Cooperação Técnico-Militar concretizadas em território estrangeiro, aprovado pelo [Decreto-Lei n.º 238/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1996-188492), de 13 de Dezembro, foi nomeado o Capitão TMMA [número] [nome], por um período de trinta e oito (38) dias, para desempenhar funções de Assessoria Técnica no âmbito do Projecto n.º 10 - Escola Militar de Formação Aeronáutica, inscrito no Programa-Quadro da Cooperação Técnico-Militar com a República de Angola.
 
 22 de Fevereiro de 2008. - O Subdirector-Geral, Mário Rui Correia Gomes.

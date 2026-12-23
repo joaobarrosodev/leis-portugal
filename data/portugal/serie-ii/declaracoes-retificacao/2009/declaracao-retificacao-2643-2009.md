@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ Declaração de rectificação n.º 2643/2009
 
 Para os devidos efeitos, se torna público que, relativamente ao conteúdo do aviso n.º 18 628/2009, publicado na 2.ª série do Diário da República, n.º 204, de 21 de Outubro de 2009, deve ser alterado o seguinte. Nas 11.ª e 2.ª linhas, onde se lê:
 
-«Margarida da Conceição Lacerda Barreiros Tavares - 12,38 valores;
+«[nome] - 12,38 valores;
 
-Pedro António Pinto Cabaços - 15 valores.»
+[nome] - 15 valores.»
 
 deve ler-se:
 
-«Pedro António Pinto Cabaços - 15 valores;
+«[nome] - 15 valores;
 
-Margarida da Conceição Lacerda Barreiros Tavares - 12,38 valores.»
+[nome] - 12,38 valores.»
 
 21 de Outubro de 2009. - O Presidente da Câmara, António Baptista Ribeiro.
 

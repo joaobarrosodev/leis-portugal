@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1490174:por
 title: Deliberação n.º 2981/2008
 short_title: null
-summary: Transferência de Adélia Martins Fernandes do Rosário
+summary: Transferência de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação de 29.08.2008 do Conselho de Administração do Hospital Central de Faro e 17.10.2008 da Administradora da Universidade Aberta:
 
-Adélia Martins Fernandes do Rosário, Assistente Administrativa Principal do quadro de pessoal não docente da Universidade Aberta - transferida para idêntica categoria do quadro deste Hospital, ficando exonerada do cargo anterior à data da aceitação do lugar.
+[nome], Assistente Administrativa Principal do quadro de pessoal não docente da Universidade Aberta - transferida para idêntica categoria do quadro deste Hospital, ficando exonerada do cargo anterior à data da aceitação do lugar.
 
 (Isento de fiscalização prévia do TC.)
 
-29 de Outubro de 2008. - A Técnica Superior de 1.ª Classe de Recursos Humanos, Jacinta Charneca.
+29 de Outubro de 2008. - A Técnica Superior de 1.ª Classe de Recursos Humanos, [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ Deliberação n.º 1749/2004 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Carvalhosa e Foz do Douro/US de Carvalhosa:
 
-Sónia Maria Martins Sousa Passos - início em 15 de Março de 2004.
+[nome] - início em 15 de Março de 2004.
 
 Centro de Saúde da Carvalhosa e Foz do Douro/US da Foz do Douro:
 
-Carlos Miguel Cerqueira Saraiva - início em 22 de Março de 2004.
+[nome] - início em 22 de Março de 2004.
 
 Centro de Saúde da Maia e Águas Santas/US da Maia:
 
-Paula Cristina Santos Romano Silva - início em 31 de Março de 2004.
+[nome] - início em 31 de Março de 2004.
 
 Centro de Saúde de Penafiel e Termas de São Vicente/US das Termas de São Vicente:
 
-Sílvia Paula Pinto Ferreira - início em 7 de Abril de 2004.
+[nome] - início em 7 de Abril de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas/US de Vila do Conde:
 
-Maria José Silva Augusto - início em 2 de Abril de 2004.
+[nome] - início em 2 de Abril de 2004.
 
 5 de Agosto de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

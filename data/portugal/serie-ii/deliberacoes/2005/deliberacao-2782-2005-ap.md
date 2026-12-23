@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2782/2005 - AP. - Por deliberação do conselho de administração de 23 de Junho de 2005:
 
-Susete Maria Gomes Lourinho - nomeada definitivamente, após concurso interno de ingresso, assistente de ortopedia do quadro deste Hospital, rescindindo o contrato administrativo de provimento a partir de 1 de Julho de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada definitivamente, após concurso interno de ingresso, assistente de ortopedia do quadro deste Hospital, rescindindo o contrato administrativo de provimento a partir de 1 de Julho de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Junho de 2005. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.

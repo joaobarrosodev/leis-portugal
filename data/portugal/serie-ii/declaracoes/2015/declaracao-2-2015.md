@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,6 +158,6 @@ r) Tudo, sem prejuízo da circunstância de, havendo mais de um Juiz de Paz no m
 
 4 - Este Regulamento substitui o anterior, que fora publicado em 26.12.2006, e entra em vigor no dia seguinte ao da publicação na 2.ª série do Diário da República.
 
-2 de janeiro de 2015. - O Presidente, J. O. Cardona Ferreira, Juiz Conselheiro.
+2 de janeiro de 2015. - O Presidente, [nome], Juiz Conselheiro.
 
 208337909

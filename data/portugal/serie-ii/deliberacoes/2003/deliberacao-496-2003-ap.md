@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 496/2003 - AP. - Por deliberação de 20 de Fevereiro de 2003 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Jorge Alfredo de Miranda Pereira, assistente graduado da carreira médica de clínica geral, a exercer funções no Centro de Saúde de Santa Clara - autorizado a praticar o regime de dedicação exclusiva com quarenta e duas horas semanais a partir de 1 de Abril de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduado da carreira médica de clínica geral, a exercer funções no Centro de Saúde de Santa Clara - autorizado a praticar o regime de dedicação exclusiva com quarenta e duas horas semanais a partir de 1 de Abril de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 25 de Março de 2003. - O Coordenador, Fernando Lopes de Almeida.

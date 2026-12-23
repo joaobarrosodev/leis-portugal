@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ O Instituto de Informática, I. P. (II, I. P.) é um instituto público que, nos
 
 Neste âmbito, compete-lhe garantir o armazenamento dos dados constantes do Sistema de Informação da Segurança Social (SISS), nomeadamente, procedendo à preservação digital de documentos, implicando o investimento em novas tecnologias capazes de dar resposta eficiente à tipologia de dados que os serviços prestados pelo II, I. P., produzem e gerem em larga escala.
 
-Para o efeito determinou-se como imprescindível a adoção de uma solução de object storage, flexível e escalável, que permita uma integração transparente com as plataformas de storage, de ficheiro e de backup existentes no Centro de Processamento de Dados do II, I. P. Trata-se de uma solução tecnológica robusta que compreende todos os componentes necessários ao seu correto funcionamento, designadamente, switches de comunicações, racks com Power Distribution Units (PDUs) redundantes, consolas de administração centralizada em ambos os sites, monitorização avançada, com emissão de relatórios de desempenho em tempo real e análise preditiva, funcionalidade call-home, cablagem, Small Form-factor Pluggable (SFPs).
+Para o efeito determinou-se como imprescindível a adoção de uma solução de object storage, flexível e escalável, que permita uma integração transparente com as plataformas de storage, de ficheiro e de backup existentes no Centro de Processamento de Dados do II, I. P. Trata-se de uma solução tecnológica robusta que compreende todos os componentes necessários ao seu correto funcionamento, designadamente, switches de comunicações, racks com [nome] (PDUs) redundantes, consolas de administração centralizada em ambos os sites, monitorização avançada, com emissão de relatórios de desempenho em tempo real e análise preditiva, funcionalidade call-home, cablagem, Small Form-factor Pluggable (SFPs).
 
 Para cumprir os objetivos precedentemente referidos, no decurso do ano 2018, o II, I. P., procedeu ao desenvolvimento de um procedimento para aquisição de uma solução de object storage para backups, arquivo e preservação digital, tendo celebrado contrato com a empresa TOTALSTOR - Soluções de Armazenamento de Dados, S. A., em 28 de dezembro de 2018, pelo preço contratual de (euro) 296 343,49 (duzentos e noventa e seis mil, trezentos e quarenta e três euros e quarenta e nove cêntimos), acrescido de IVA à taxa legal em vigor.
 

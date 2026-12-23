@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +97,13 @@ validation:
 
 # Portaria n.º 608/2001 (2.ª série)
 
-Portaria n.º 608/2001 (2.ª série). - A Câmara Municipal de Oliveira de Azeméis pretende que lhe seja cedida, a título definitivo, a antiga Escola Preparatória de Bento Carqueja, sita na freguesia e concelho de Oliveira de Azeméis, com vista à instalação de uma academia de música e de um instituto de línguas.
+Portaria n.º 608/2001 (2.ª série). - A Câmara Municipal de Oliveira de Azeméis pretende que lhe seja cedida, a título definitivo, a antiga Escola Preparatória de [nome], sita na freguesia e concelho de Oliveira de Azeméis, com vista à instalação de uma academia de música e de um instituto de línguas.
 
 Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Câmara Municipal de Oliveira de Azeméis da antiga Escola Preparatória de Bento Carqueja, que se encontra inscrita na matriz sob o artigo 208.º da freguesia de Oliveira de Azeméis e registada na Conservatória do Registo Predial a favor do Estado sob o n.º 01831/120199 e inscrição a favor do Estado G-1.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Câmara Municipal de Oliveira de Azeméis da antiga Escola Preparatória de [nome], que se encontra inscrita na matriz sob o artigo [número].º da freguesia de Oliveira de Azeméis e registada na Conservatória do Registo Predial a favor do Estado sob o n.º [número] e inscrição a favor do Estado G-1.
 
 2.º Reconhecer o interesse público da presente cessão, uma vez que o imóvel se destina à instalação de uma academia de música e de um instituto de línguas.
 

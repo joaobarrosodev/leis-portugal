@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:885782997:por
 title: Deliberação n.º 1129/2024
 short_title: null
-summary: Nomeia, em regime de substituição, Cristina Maria de Seabra Roque da Cunha no cargo de coordenadora do Núcleo CR
-  Inove.
+summary: Nomeia, em regime de substituição, [nome] no cargo de coordenadora do Núcleo CR Inove.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +110,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 2 de maio de 2024, deliberou:
 
-1 - Nomear em regime de substituição Cristina Maria de Seabra Roque da Cunha, no cargo de Coordenadora do Núcleo CR Inove.
+1 - Nomear em regime de substituição [nome], no cargo de Coordenadora do Núcleo CR Inove.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -119,24 +120,6 @@ Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 2 de maio de 2024, de
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Cristina Maria de Seabra Roque da Cunha.
-
-Data de nascimento: [data].
-
-2 - Habilitações literárias:
-
-Licenciatura em Administração e Gestão de Empresas pela Universidade Católica Portuguesa.
-
-3 - Experiência Profissional:
-
-Desde julho de 2021, desempenha funções de assessoria ao Vice-Presidente da Comissão de Coordenação e Desenvolvimento Regional do Centro.
-
-No período de 2008 a 2021, exerceu funções na Reitoria da Universidade de Aveiro, como coordenadora do gabinete do Reitor, assessora para assuntos estratégicos, acompanhando projetos institucionais e de ligação à Região. Prestou assessoria no desenvolvimento e organização de estudos e atividades de intervenção de âmbito regional, no desenvolvimento de atividades internas e na coordenação, apoio ao desenvolvimento e implementação de um parque de ciência e tecnologia (PCI - Parque de Ciência e Inovação SA). Durante esse período, foi também assessora do Vice-Reitor para a área da cooperação, assumindo responsabilidades de assessoria no desenvolvimento e organização de estudos e atividades de intervenção de âmbito regional, no desenvolvimento de atividades internas e na coordenação, conceção, organização e gestão de candidaturas a diversos programas operacionais, bem como na ligação à incubadora e ao gabinete de transferência de conhecimento.
-
-No período de 1998 a 2008, exerceu funções na Comissão de Coordenação e Desenvolvimento Regional do Centro como Técnica Superior, responsável pela análise e acompanhamento dos projetos de investimento da Ação Integrada de Base Territorial (AIBT) do Pinhal Interior do Programa Operacional da Região Centro e técnica de análise de projetos de investimento do Sistema de Incentivos às Microempresas.
-
-No período de 1995 a 1998, exerceu funções como Técnica Superior no IAPMEI - Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento, em Aveiro, tendo assumido a responsabilidade de análise de projetos de investimento ao nível dos vários sistemas de incentivos do QCA II - Quadro Comunitário de Apoio.
+[…]
 
 318016525

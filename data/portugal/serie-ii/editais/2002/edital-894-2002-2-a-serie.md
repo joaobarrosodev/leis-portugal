@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,11 +136,11 @@ f) Quatro exemplares do curriculum vitae detalhado.
 
 10 - O júri terá a seguinte composição:
 
-Professor-coordenador Fernando Manuel Gomes de Sousa, ISEL-IPL;
+Professor-coordenador [nome], ISEL-IPL;
 
-Professor-coordenador Eurico Ribeiro Lopes, EST-IPCB;
+Professor-coordenador [nome], EST-IPCB;
 
-Professor-adjunto Joaquim Belo Lopes Filipe, EST-IPS.
+Professor-adjunto [nome], EST-IPS.
 
 11 - Os processos de candidatura devem ser entregues pessoalmente ou remetidos pelo correio, com aviso de recepção, para o Instituto Politécnico de Castelo Branco, Avenida de Pedro Álvares Cabral, 12, 6000-084 Castelo Branco.
 

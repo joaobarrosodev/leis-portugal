@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,17 +210,17 @@ Presidente - João Pedro Antas de Barros, presidente do Instituto Superior Polit
 
 Vogais efectivos:
 
-Daniel Marques da Silva, professor-coordenador da Escola Superior de Enfermagem de Viseu e presidente do conselho directivo.
+[nome], professor-coordenador da Escola Superior de Enfermagem de Viseu e presidente do conselho directivo.
 
-Alzira da Conceição Ferreira Afonso Ourives, professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
 
-Maria Luísa de Lemos Pinto Coelho, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
 
 Vogais suplentes:
 
-João Carvalho Duarte, professor-coordenador da Escola Superior de Enfermagem de Viseu.
+[nome], professor-coordenador da Escola Superior de Enfermagem de Viseu.
 
-Carlos Manuel Figueiredo Pereira, professor-coordenador da Escola Superior de Enfermagem de Viseu.
+[nome], professor-coordenador da Escola Superior de Enfermagem de Viseu.
 
 O presidente do júri será substituído, nas suas faltas e impedimentos, pelo 1.º vogal efectivo.
 

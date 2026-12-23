@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 136/2003 - AP. - Por deliberações do conselho de administração deste Centro Hospitalar de 21 de Novembro de 2002:
 
-Ana Martins Alves - nomeada chefe de equipa de urgência hospitalar A', com efeitos a partir de 21 de Novembro de 2002.
+[nome] - nomeada chefe de equipa de urgência hospitalar A', com efeitos a partir de 21 de Novembro de 2002.
 
-Maria Merlinde Fonseca Magalhães Madureira - cessação de funções de chefe de equipa de urgência hospitalar A', com efeitos a partir de 20 de Novembro de 2002.
+[nome] - cessação de funções de chefe de equipa de urgência hospitalar A', com efeitos a partir de 20 de Novembro de 2002.
 
-Maria Bárbara Mendes Costa Soeiro Parente - nomeada chefe de equipa de urgência hospitalar C', com efeitos a partir de 21 de Novembro de 2002.
+[nome] - nomeada chefe de equipa de urgência hospitalar C', com efeitos a partir de 21 de Novembro de 2002.
 
-Amílcar Manuel Ribeiro Costa Silva - cessação de funções de chefe de equipa de urgência hospitalar C', com efeitos a partir de 20 de Novembro de 2002.
+[nome] - cessação de funções de chefe de equipa de urgência hospitalar C', com efeitos a partir de 20 de Novembro de 2002.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

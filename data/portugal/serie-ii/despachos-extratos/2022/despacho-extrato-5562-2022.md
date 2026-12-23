@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:183078782:por
 title: Despacho (extrato) n.º 5562/2022
 short_title: null
-summary: Autoriza o contrato de trabalho em funções públicas a termo resolutivo certo com Celso António Fialho Peixeiro Serra
+summary: Autoriza o contrato de trabalho em funções públicas a termo resolutivo certo com [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho do Vice-Presidente do Instituto Politécnico de Beja de 27 de setembro de 2021:
 
-Celso António Fialho Peixeiro Serra - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, para o Instituto Politécnico de Beja, como assistente convidado, em regime de tempo parcial de 59,5 %, com a remuneração mensal ilíquida correspondente ao escalão 1, índice 100, com início a 4 de outubro de 2021 e termo a 28 de fevereiro de 2022.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, para o Instituto Politécnico de Beja, como assistente convidado, em regime de tempo parcial de 59,5 %, com a remuneração mensal ilíquida correspondente ao escalão 1, índice 100, com início a 4 de outubro de 2021 e termo a 28 de fevereiro de 2022.
 
 31 de março de 2022. - A Presidente do Instituto Politécnico de Beja, Maria de Fátima Nunes de Carvalho.
 

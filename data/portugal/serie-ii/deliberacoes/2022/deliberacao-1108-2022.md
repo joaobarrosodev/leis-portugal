@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:202402511:por
 title: Deliberação n.º 1108/2022
 short_title: null
-summary: Renovação da comissão de serviço da licenciada Olga Cristina Leitão da Silva Matos no cargo de chefe do Departamento
-  de Atendimento e Apoio ao Utilizador
+summary: Renovação da comissão de serviço da licenciada [nome] no cargo de chefe do Departamento de Atendimento e Apoio ao
+  Utilizador
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +97,13 @@ validation:
 
 # Deliberação n.º 1108/2022
 
-Pelo [Aviso n.º 14023/2019](https://diariodarepublica.pt/dr/detalhe/aviso/14023-2019-124539890), publicitado na 2.ª série do Diário da República n.º 172/2019, de 9 de setembro e divulgado na Bolsa de Emprego Público com a ref.ª OE201909/0152, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 2.º grau - Chefe do Departamento de Atendimento e Apoio ao Utilizador da Direção de Serviços de Sistemas de Informação do IMT, I. P., tendo a licenciada Olga Cristina Leitão da Silva Matos sido designada em comissão de serviço com efeitos a partir de 1 de dezembro de 2019, no cargo de Chefe do Departamento de Atendimento e Apoio ao Utilizador, por [Deliberação n.º 126/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/126-2020-128473350), do Conselho Diretivo do IMT, I. P., de 20 de novembro de 2019, publicada no Diário da República, 2.ª série, n.º 17, de 14 de janeiro de 2020.
+Pelo [Aviso n.º 14023/2019](https://diariodarepublica.pt/dr/detalhe/aviso/14023-2019-124539890), publicitado na 2.ª série do Diário da República n.º 172/2019, de 9 de setembro e divulgado na Bolsa de Emprego Público com a ref.ª OE201909/0152, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 2.º grau - Chefe do Departamento de Atendimento e Apoio ao Utilizador da Direção de Serviços de Sistemas de Informação do IMT, I. P., tendo a licenciada [nome] sido designada em comissão de serviço com efeitos a partir de 1 de dezembro de 2019, no cargo de Chefe do Departamento de Atendimento e Apoio ao Utilizador, por [Deliberação n.º 126/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/126-2020-128473350), do Conselho Diretivo do IMT, I. P., de 20 de novembro de 2019, publicada no Diário da República, 2.ª série, n.º 17, de 14 de janeiro de 2020.
 
 Considerando que, nos termos do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2014](https://diariodarepublica.pt/dr/detalhe/lei/2-2014-571007), de 15 de janeiro, a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo como referência o processo de avaliação do dirigente cessante, assim como de relatório de demonstração das atividades prosseguidas e dos resultados obtidos;
 
 Considerando que a dirigente em apreço cumpriu o estipulado e apresentou o relatório de demonstração das atividades prosseguidas e resultados obtidos, o qual foi objeto de análise circunstanciada.
 
-Nestes termos, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do Estatuto do Pessoal Dirigente, na sua atual redação, o Conselho Diretivo, em reunião de 21 de setembro de 2022, deliberou renovar a comissão de serviço da licenciada Olga Cristina Leitão da Silva Matos no cargo de Chefe do Departamento de Atendimento e Apoio ao Utilizador, por um período de três anos, com efeitos a partir do dia 1 de dezembro de 2022.
+Nestes termos, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do Estatuto do Pessoal Dirigente, na sua atual redação, o Conselho Diretivo, em reunião de 21 de setembro de 2022, deliberou renovar a comissão de serviço da licenciada [nome] no cargo de Chefe do Departamento de Atendimento e Apoio ao Utilizador, por um período de três anos, com efeitos a partir do dia 1 de dezembro de 2022.
 
 21 de setembro de 2022. - O Conselho Diretivo: João Jesus Caetano, presidente - Maria da Luz Rodrigues António, vogal - Pedro Miguel Guerreiro Silva, vogal.
 

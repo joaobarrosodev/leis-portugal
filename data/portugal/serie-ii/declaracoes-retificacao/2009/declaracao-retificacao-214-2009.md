@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1852324:por
 title: Declaração de Rectificação n.º 214/2009
 short_title: null
-summary: Rectificação do Despacho (extracto) n.º 1170/2009, nomeação do funcionário Luís Alexandre de Sousa Oliveira
+summary: Rectificação do Despacho (extracto) n.º 1170/2009, nomeação do funcionário [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Por ter saído com inexactidão o [Despacho (extracto) n.º 1170/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/1170-2009-3412896) de 13 de Janeiro de 2009 (2.ª série), publicado no Diário da República, 2.ª série, n.º 8, de 13 de Janeiro de 2009, a p. 1372, rectifica-se que onde se lê:
 
-«Luís Alexandre de Sousa Oliveira, técnico profissional especialista principal de biblioteca e documentação, do quadro de pessoal desta Escola, nomeado em comissão de serviço, precedendo concurso interno de ingresso, na categoria de técnico superior de 2.ª, da carreira de técnico superior de biblioteca e documentação, do quadro de pessoal desta Escola, escalão 1, índice 400, com produção de efeitos a partir de 23 de Dezembro de 2008.»
+«[nome], técnico profissional especialista principal de biblioteca e documentação, do quadro de pessoal desta Escola, nomeado em comissão de serviço, precedendo concurso interno de ingresso, na categoria de técnico superior de 2.ª, da carreira de técnico superior de biblioteca e documentação, do quadro de pessoal desta Escola, escalão 1, índice 400, com produção de efeitos a partir de 23 de Dezembro de 2008.»
 
 deve ler-se:
 
-«Luís Alexandre de Sousa Oliveira, técnico profissional especialista principal de biblioteca e documentação, do quadro de pessoal desta Escola, nomeado definitivamente, precedendo concurso interno de ingresso, na categoria de técnico superior de 2.ª, da carreira de técnico superior de biblioteca e documentação, do quadro de pessoal desta Escola, escalão 1, índice 400, com produção de efeitos a partir de 23 de Dezembro de 2008.»
+«[nome], técnico profissional especialista principal de biblioteca e documentação, do quadro de pessoal desta Escola, nomeado definitivamente, precedendo concurso interno de ingresso, na categoria de técnico superior de 2.ª, da carreira de técnico superior de biblioteca e documentação, do quadro de pessoal desta Escola, escalão 1, índice 400, com produção de efeitos a partir de 23 de Dezembro de 2008.»
 
 14 de Janeiro de 2009. - O Presidente do Conselho Directivo, Paulo José Parente Gonçalves.

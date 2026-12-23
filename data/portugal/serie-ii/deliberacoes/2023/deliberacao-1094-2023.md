@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:223472148:por
 title: Deliberação n.º 1094/2023
 short_title: null
-summary: Exonera Ana Isabel Couteiro Alexandre das funções de coordenadora do Núcleo de Apoio à Integração de Migrantes e
-  nomeia-a diretora do Departamento de Apoio e Assistência Migratória
+summary: Exonera [nome] das funções de coordenadora do Núcleo de Apoio à Integração de Migrantes e nomeia-a diretora do Departamento
+  de Apoio e Assistência Migratória
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,8 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-11-13T14:08:03Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -105,7 +108,7 @@ Com a entrada em vigor da Lei Orgânica e dos Estatutos do Alto Comissariado par
 
 Assim, o Conselho Diretivo do Alto Comissariado para as Migrações, I. P., ao abrigo do disposto nos artigos 4.º e 5.º do [Decreto-Lei n.º 31/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2014-572382), de 27 de fevereiro, do artigo 21.º, n.º 1, alínea h) da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, alterada pela [Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/lei/5-2012-544433), de 17 de janeiro, e da Portaria n.º 227/2015 de 3 de agosto, n.º 2 do artigo 1.º, deliberou:
 
-1 - Exonerar, com efeitos a 31 de agosto de 2023, Ana Isabel Couteiro Alexandre, das funções como Coordenadora do Núcleo de Apoio à Integração de Migrantes, para as quais havia sido nomeada em 1 de outubro de 2020, através da [Deliberação n.º 1145/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/1145-2020-147658037), publicada, Diário da República n.º 216/2020, Série II de 05 de novembro de 2020, e nomeando-a em regime de substituição, como Diretora do Departamento de Apoio e Assistência Migratória, na dependência hierárquica do Alto-comissário para as Migrações do ACM, I. P.
+1 - Exonerar, com efeitos a 31 de agosto de 2023, [nome], das funções como Coordenadora do Núcleo de Apoio à Integração de Migrantes, para as quais havia sido nomeada em 1 de outubro de 2020, através da [Deliberação n.º 1145/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/1145-2020-147658037), publicada, Diário da República n.º 216/2020, Série II de 05 de novembro de 2020, e nomeando-a em regime de substituição, como Diretora do Departamento de Apoio e Assistência Migratória, na dependência hierárquica do Alto-comissário para as Migrações do ACM, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Diretora do Departamento de Apoio e Assistência Migratória, o cargo de Dirigente Intermédio de 1.º grau.
 
@@ -117,36 +120,6 @@ Assim, o Conselho Diretivo do Alto Comissariado para as Migrações, I. P., ao a
 
 ## ANEXO — Nota Curricular da Diretora do Departamento de Apoio à Assistência Migratória, do ACM, I. P.
 
-Ana Isabel Couteiro Alexandre, nascida a [data], em Nisa.
-
-Habilitações Literárias:
-
-Licenciatura em Política Social pelo Instituto Superior de Ciências Sociais e Políticas;
-
-Pós-Graduação em Administração Social, pelo Instituto Superior de Serviço Social - Universidade Lusíada;
-
-1.º ano do plano de estudos do curso de mestrado em Desenvolvimento, Diversidades Locais e Desafios Mundiais, pelo ISCTE - Instituto Universitário de Lisboa.
-
-Experiência profissional:
-
-2021-até ao presente - Gestora do projeto "Coop4Int - Strengthening Migrant Integration Through Cooperation Between Portugal and Cabo Verde", coordenado pelo Alto Comissariado paras as Migrações, I. P.
-
-2020-até ao presente - Coordenadora do Núcleo de Apoio à Integração de Migrantes (Dirigente Intermédio de 2.º grau), do Departamento de Apoio e Assistência Migratória do Alto Comissariado para as Migrações, I. P.
-
-2018-2020 - Responsável pelo Centro Nacional de Apoio à Integração de Migrantes de Lisboa do Alto Comissariado para as Migrações, I. P.;
-
-2015-2018 - Coordenadora do Gabinete de Apoio ao Empreendedor Migrante do Alto Comissariado para as Migrações, I. P.;
-
-2010-2014 - Coordenadora do Projeto Promoção do Empreendedorismo Imigrante, do Alto Comissariado para as Migrações, I. P.;
-
-2009 - Gestora dos Gabinetes de Apoio à Qualificação e de Apoio ao Emprego e do Núcleo de Apoio ao Empreendedor, do Centro Nacional de Apoio ao Imigrante de Lisboa - Alto Comissariado para a Imigração e Diálogo Intercultural, I. P.;
-
-2004-2009 - Mediadora sociocultural nas áreas de acolhimento, emprego e empreendedorismo no Centro Nacional de Apoio ao Imigrante de Lisboa - Alto Comissariado para a Imigração e Diálogo Intercultural, I. P.
-
-Formação:
-
-2022 - Programa de Formação em Gestão Pública (FORGEP)
-
-2008 - Competências Pedagógicas (qualificação para o exercício da atividade de formador)
+[…]
 
 316952453

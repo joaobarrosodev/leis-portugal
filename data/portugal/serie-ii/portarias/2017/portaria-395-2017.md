@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ Nos termos do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublic
 
 ###### Artigo 1.º
 
-É autorizada a Secretaria-Geral da Administração Interna a assumir os encargos relativos à construção do Destacamento Territorial da Guarda Nacional Republicana de Alenquer, em prédio urbano, sito na Carambancha, 2580-353 Alenquer, descrito na Conservatória do Registo Predial de Alenquer sob o n.º 4688 e inscrito na respetiva matriz predial urbana sob o artigo n.º 5559, até ao montante máximo de (euro) 1.070.975,83, ao qual acresce IVA à taxa legal em vigor.
+É autorizada a Secretaria-Geral da Administração Interna a assumir os encargos relativos à construção do Destacamento Territorial da Guarda Nacional Republicana de Alenquer, em prédio urbano, sito na Carambancha, 2580-353 Alenquer, descrito na Conservatória do Registo Predial de Alenquer sob o n.º [número] e inscrito na respetiva matriz predial urbana sob o artigo n.º [número], até ao montante máximo de (euro) 1.070.975,83, ao qual acresce IVA à taxa legal em vigor.
 
 ###### Artigo 2.º
 

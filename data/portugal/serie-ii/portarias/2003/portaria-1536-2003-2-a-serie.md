@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,12 +97,12 @@ Portaria n.º 1536/2003 (2.ª série). - Nos termos do n.º 1 do artigo 145.º d
 
 A acção dos oficiais de ligação tem um papel de decisiva importância na luta contra a criminalidade organizada de natureza transnacional, com especial incidência no combate ao tráfico de estupefacientes e crimes relacionados.
 
-O inspector-chefe de escalão 4 da Polícia Judiciária, Mário José Ramos Marques, foi nomeado oficial de ligação para a EUROPOL para desempenhar funções na Unidade Europol de Droga, por despacho de 30 de Junho de 1994.
+O inspector-chefe de escalão 4 da Polícia Judiciária, [nome], foi nomeado oficial de ligação para a EUROPOL para desempenhar funções na Unidade Europol de Droga, por despacho de 30 de Junho de 1994.
 
 Decorre do preceituado no n.º 2 do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-a-2000-353541), de 9 de Novembro, que é permitida a prorrogação da comissão de serviço do referido oficial de ligação, havendo para o efeito a considerar que o mesmo adquiriu uma formação específica que o habilita a elevados níveis de desempenho, tendo assumido também uma atitude altamente profissional no exercício das suas funções.
 
 Assim, mandam as Ministras dos Negócios Estrangeiros e das Comunidades Portuguesas e da Justiça o seguinte:
 
-Ao abrigo do disposto no n.º 2 do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-a-2000-353541), de 9 de Novembro, é prorrogada a comissão de serviço de Mário José Ramos Marques, inspector-chefe de escalão 4 da Polícia Judiciária, nomeado oficial de ligação para a EUROPOL para desempenhar funções na Unidade Europol de Droga, por um período de três anos, com início em 1 de Dezembro de 2003.
+Ao abrigo do disposto no n.º 2 do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-a-2000-353541), de 9 de Novembro, é prorrogada a comissão de serviço de [nome], inspector-chefe de escalão 4 da Polícia Judiciária, nomeado oficial de ligação para a EUROPOL para desempenhar funções na Unidade Europol de Droga, por um período de três anos, com início em 1 de Dezembro de 2003.
 
 19 de Novembro de 2003. - A Ministra dos Negócios Estrangeiros e das Comunidades Portuguesas, Maria Teresa Pinto Basto Gouveia. - A Ministra da Justiça, Maria Celeste Ferreira Lopes Cardona.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Vítor Alexandre Cardoso Ferreira, Presidente da Junta de Freguesia da União de
 
 Nos termos do disposto na alínea ii) do n.º 1 do artigo 11.º da Portaria n.º 233/2022, de 09.09, por seu despacho datado de 05.05.2023, proferido após prévia autorização desta Junta de Freguesia, mediante deliberação de 04.05.2023, está aberto procedimento concursal comum com vista à ocupação de um posto de trabalho da carreira e categoria de Técnico Superior (Secretariado de Administração), do mapa de pessoal desta Freguesia, aprovado pela Assembleia de Freguesia para o ano 2023.
 
-1 - Entidade que realiza o procedimento: Freguesia da União de Freguesias de Granja Nova e Vila Chã da Beira, Rua Vale de Amoreira, N.º96 3610-042 Granja Nova (telefone 254670996; e-mail: uniaogranjanova_vilachadabeira@sapo.pt.
+1 - Entidade que realiza o procedimento: Freguesia da União de Freguesias de Granja Nova e Vila Chã da Beira, Rua Vale de Amoreira, N.º96 3610-042 Granja Nova (telefone [número]; e-mail: uniaogranjanova_[número].
 
 2 - Modalidade de vínculo de emprego público: contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial, pelo período de 1 ano, eventualmente renovável por iguais períodos, até ao limite máximo previsto no n.º 1 do artigo 60.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20.06.
 

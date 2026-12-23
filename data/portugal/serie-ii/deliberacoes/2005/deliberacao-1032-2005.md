@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1032/2005. - Por deliberação do conselho de administração do Centro Hospitalar do Médio Tejo, S. A., de 7 de Julho de 2005:
 
-Joaquim Marques Costa, assistente graduado de fisiatria/medicina física e reabilitação - nomeado, mediante concurso interno de acesso condicionado, chefe de serviço de fisiatria/medicina física e reabilitação do Centro Hospitalar do Médio Tejo, S. A. (quadro de pessoal da unidade hospitalar de Torres Novas).
+[nome], assistente graduado de fisiatria/medicina física e reabilitação - nomeado, mediante concurso interno de acesso condicionado, chefe de serviço de fisiatria/medicina física e reabilitação do Centro Hospitalar do Médio Tejo, S. A. (quadro de pessoal da unidade hospitalar de Torres Novas).
 
 12 de Julho de 2005. - O Vogal do Conselho de Administração, João M. R. Vaz Rico.

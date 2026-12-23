@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1342590:por
 title: Deliberação n.º 1785/2011
 short_title: null
-summary: Redução da carga horária semanal da Dr.ª Maria Helena da Rocha Costa e Silva Gião, do mapa de pessoal do Centro Hospitalar
-  de Setúbal, E. P. E.
+summary: Redução da carga horária semanal da Dr.ª [nome], do mapa de pessoal do Centro Hospitalar de Setúbal, E. P. E.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ validation:
 
 # Deliberação n.º 1785/2011
 
-Por deliberação do Conselho de Administração do Centro Hospitalar de Setúbal, E. P. E., de 17 de Agosto de 2011, foi a Dra. Maria Helena da Rocha Costa e Silva Gião, Assistente Graduada Sénior do mapa de pessoal deste Centro Hospitalar, autorizada a redução de uma hora a carga horária semanal, ao abrigo do n.º 15 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março com a nova redacção do [Decreto-Lei n.º 44/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2007-517839), de 23 de Fevereiro, articulado com o artigo 32.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 4 de Agosto.
+Por deliberação do Conselho de Administração do Centro Hospitalar de Setúbal, E. P. E., de 17 de Agosto de 2011, foi a Dra. [nome], Assistente Graduada Sénior do mapa de pessoal deste Centro Hospitalar, autorizada a redução de uma hora a carga horária semanal, ao abrigo do n.º 15 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março com a nova redacção do [Decreto-Lei n.º 44/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2007-517839), de 23 de Fevereiro, articulado com o artigo 32.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 4 de Agosto.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

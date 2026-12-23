@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,15 +96,15 @@ validation:
 
 # Deliberação n.º 416/2004
 
-Deliberação n.º 416/2004. - Considerando que o Instituto Nacional da Farmácia e do Medicamento (INFARMED), na sequência de uma reclamação apresentada por uma farmácia comunitária, foi alertado para o facto de estar a ser comercializado pela BEXAL - Produtos Farmacêuticos, S. A., o medicamento Piracetam Bexal, 1200 mg, 60 comprimidos revestidos, com o registo no INFARMED n.º 2335594, que apresenta comprimidos parcialmente destruídos dentro de blisters inviolados;
+Deliberação n.º 416/2004. - Considerando que o Instituto Nacional da Farmácia e do Medicamento (INFARMED), na sequência de uma reclamação apresentada por uma farmácia comunitária, foi alertado para o facto de estar a ser comercializado pela BEXAL - Produtos Farmacêuticos, S. A., o medicamento [nome], 1200 mg, 60 comprimidos revestidos, com o registo no INFARMED n.º 2335594, que apresenta comprimidos parcialmente destruídos dentro de blisters inviolados;
 
 Considerando que o lote do medicamento em causa é o lote n.º 32LP36, com validade até Janeiro de 2008;
 
-Considerando que o detentor de autorização de introdução no mercado (AIM) do medicamento Piracetam Bexal, 1200 mg, comprimidos revestidos, em Portugal, é a sociedade BEXAL - Produtos Farmacêuticos, S. A.;
+Considerando que o detentor de autorização de introdução no mercado (AIM) do medicamento [nome], 1200 mg, comprimidos revestidos, em Portugal, é a sociedade BEXAL - Produtos Farmacêuticos, S. A.;
 
 Considerando que a sociedade BEXAL - Produtos Farmacêuticos, S. A., confirmou ao INFARMED a intenção de proceder à recolha voluntária do lote de medicamento em causa:
 
-Assim, por razões de precaução e zelo pela saúde pública, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, nos termos do artigo 15.º, n.º 1, alínea d), do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, delibera ordenar a retirada do mercado do lote n.º 32LP36, com validade até Janeiro de 2008, do medicamento Piracetam Bexal, 1200 mg, comprimidos revestidos, apresentação de 60 comprimidos revestidos, com o registo no INFARMED n.º 2335594, cujo titular de AIM é a BEXAL - Produtos Farmacêuticos, S. A., bem como comunicar às entidades envolvidas no circuito de distribuição deste medicamento a suspensão da sua comercialização.
+Assim, por razões de precaução e zelo pela saúde pública, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, nos termos do artigo 15.º, n.º 1, alínea d), do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, delibera ordenar a retirada do mercado do lote n.º 32LP36, com validade até Janeiro de 2008, do medicamento [nome], 1200 mg, comprimidos revestidos, apresentação de 60 comprimidos revestidos, com o registo no INFARMED n.º 2335594, cujo titular de AIM é a BEXAL - Produtos Farmacêuticos, S. A., bem como comunicar às entidades envolvidas no circuito de distribuição deste medicamento a suspensão da sua comercialização.
 
 A presente deliberação deve ser notificada à sociedade BEXAL - Produtos Farmacêuticos, S. A.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,6 +99,6 @@ A Associação Distrital de Judo de Braga, com sede em São Victor, Braga;
 
 A Associação World Monuments Fund (Portugal), com sede em Lisboa;
 
-A Fundação Eugénio de Andrade, com sede no Porto.
+A Fundação [nome], com sede no Porto.
 
 22 de Outubro de 2001. - O Secretário-Geral, Alexandre Figueiredo.

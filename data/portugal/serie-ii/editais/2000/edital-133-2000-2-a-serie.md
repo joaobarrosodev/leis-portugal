@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,18 +90,18 @@ validation:
 
 Edital n.º 133/2000 (2.ª série). - Por despacho de 21 de Outubro de 1999 do reitor da Universidade da Madeira:
 
-Constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte, o júri das provas de doutoramento, cujo tema é "A mulher na reforma da igreja em Inglaterra: O protestantismo como factor dinamizador do processo de democratização política e dos sexos", requeridas pela Dr.ª Maria Zina Gonçalves de Abreu:
+Constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte, o júri das provas de doutoramento, cujo tema é "A mulher na reforma da igreja em Inglaterra: O protestantismo como factor dinamizador do processo de democratização política e dos sexos", requeridas pela Dr.ª [nome]:
 
 Presidente - Prof. Doutor José Manuel Castanheira da Costa, reitor da Universidade da Madeira.
 
 Vogais:
 
-Prof. Doutor Hélio Osvaldo Alves, professor catedrático da Universidade do Minho.
+Prof. [nome], professor catedrático da Universidade do Minho.
 
-Prof. Doutor João António Soares de Carvalho, professor auxiliar aposentado da Universidade de Lisboa.
+Prof. [nome], professor auxiliar aposentado da Universidade de Lisboa.
 
-Prof.ª Doutora Maria Adelaide Correia Monteiro de Freitas, professora associada da Universidade dos Açores.
+Prof.ª [nome], professora associada da Universidade dos Açores.
 
-Prof.ª Doutora Elisete Almeida, professora auxiliar da Universidade da Madeira.
+Prof.ª [nome], professora auxiliar da Universidade da Madeira.
 
 22 de Outubro de 1999. - A Administradora, Maria da Graça Moniz.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3647296:por
 title: Declaração de Rectificação n.º 1950/2011
 short_title: null
-summary: Rectifica a deliberação (extracto) n.º 2275/2011 - prorrogação de licença sem vencimento do enfermeiro-chefe Pedro
-  Gonçalves pelo período de 364 dias
+summary: Rectifica a deliberação (extracto) n.º 2275/2011 - prorrogação de licença sem vencimento do enfermeiro-chefe [nome]
+  pelo período de 364 dias
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

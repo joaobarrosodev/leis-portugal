@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1358,7 +1360,7 @@ c) Nos casos em que a flecha esteja partida ou murcha, deverá formar-se uma nov
 
 ###### Artigo 65.º — Manutenção do arvoredo em caso de penúria de água
 
-1 - Caso ocorram situações de penúria de água nos meses de Primavera e Verão, devem efetuar-se regas localizadas em caldeira, com cerca de 10 dias de intervalo, e em função das condições climatéricas.
+1 - Caso ocorram situações de penúria de água nos meses de [nome], devem efetuar-se regas localizadas em caldeira, com cerca de 10 dias de intervalo, e em função das condições climatéricas.
 
 2 - A dotação de água deve ser, aproximadamente, de 50 litros por árvore, devendo as caldeiras, abertas no começo da Primavera, manter-se cobertas com casca de pinheiro de forma a conservar a humidade.
 
@@ -1711,7 +1713,7 @@ Figura 1 - Critérios para projetar caldeiras
 
 ## ANEXO IV — Formas de atuação em situações de semiemergência e emergência
 
-Fonte bibliográfica: SARAIVA, António P., “As árvores na Cidade”, Gradiva
+Fonte bibliográfica: SARAIVA, [nome], “As árvores na Cidade”, Gradiva
 
 (artigos 47.º e 48.º)
 
@@ -1929,7 +1931,7 @@ O período de outono-inverno é o mais adequado para a maioria das podas das nos
 
 Nos tipos de poda em porte condicionado por esferoblastos (cabeças-de-salgueiro) ou prolongamentos (talões), a poda remove toda a área foliar, pelo que tem de ser obrigatoriamente realizada no período de repouso vegetativo das plantas, normalmente entre novembro e março. Há, ainda, outras vantagens na poda invernal, como sejam evitar o período de nidificação das aves, ocorrer no período de dormência da maioria dos agentes causais de pragas e doenças e, no caso das espécies de folha caduca, permitir uma melhor visualização da arquitetura da árvore.
 
-Quando se considera o período de repouso vegetativo, há que ter em atenção que algumas espécies há muito naturalizadas em Portugal como, por exemplo, Jacaranda mimosifolia D.Don e Tipuana tipu (Benth.) Kuntze têm ciclos anuais distintos, fazendo com que a época adequada de poda seja diferente, por norma desde meados de março até fim de abril, salvaguardadas as situações previstas na legislação em vigor ([Decreto-Lei n.º 140/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1999-531828), de 24 de abril, com as alterações do [Decreto-Lei n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2005-608175), de 24 de fevereiro, e do [Decreto-Lei n.º 156-A/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-a-2013-536213), de 8 de novembro).
+Quando se considera o período de repouso vegetativo, há que ter em atenção que algumas espécies há muito naturalizadas em Portugal como, por exemplo, Jacaranda mimosifolia D.[nome] tipu (Benth.) Kuntze têm ciclos anuais distintos, fazendo com que a época adequada de poda seja diferente, por norma desde meados de março até fim de abril, salvaguardadas as situações previstas na legislação em vigor ([Decreto-Lei n.º 140/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1999-531828), de 24 de abril, com as alterações do [Decreto-Lei n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2005-608175), de 24 de fevereiro, e do [Decreto-Lei n.º 156-A/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-a-2013-536213), de 8 de novembro).
 
 No caso dos sobreiros e azinheiras, a poda só é permitida na época permitida entre 1 de novembro e 31 de março do ano seguinte.
 
@@ -1997,14 +1999,14 @@ Figura 2 - Poda de formação (Michau, 1997)
 
 Figura 3 - Atarraque e desramações: cortes em local adequado e inadequado
 
-(fonte: “As árvores na cidade” de António P. Saraiva, GRADIVA, 1.ª edição, 2020)
+(fonte: “As árvores na cidade” de [nome], GRADIVA, 1.ª edição, 2020)
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/915631661/915631810.png) |
 | --- |
 
 Figura 4 - Localizações certas e erradas para um atarraque
 
-(fonte: “As árvores na cidade” de António P. Saraiva, GRADIVA, 1.ª edição, 2020)
+(fonte: “As árvores na cidade” de [nome], GRADIVA, 1.ª edição, 2020)
 
 D.2 - Poda de manutenção em árvores:
 
@@ -2177,7 +2179,7 @@ B.3 - Amarração:
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/915631661/915631813.png) |
 | --- |
 
-Figura 7 - Esquema de colocação de tutores: dois tutores por árvore devidamente alinhados com o tronco e colocados fora do torrão. Exemplo de colocação de fita elástica (retirado parcialmente do livro “As árvores na cidade” de António P. Saraiva, GRADIVA, 1.ª edição, 2020)
+Figura 7 - Esquema de colocação de tutores: dois tutores por árvore devidamente alinhados com o tronco e colocados fora do torrão. Exemplo de colocação de fita elástica (retirado parcialmente do livro “As árvores na cidade” de [nome], GRADIVA, 1.ª edição, 2020)
 
 C - Transplante de árvores:
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ As suas nascentes localizam-se no extremo poente do maior freático (lençol de 
 
 O Parque tem cerca de 18 hectares, pertencentes ao Município de Lagoa. A singularidade deste local resulta de ser possível encontrar uma interessante diversidade de ambientes representativos da paisagem mediterrânica, de que se destacam o sapal, o paúl, o matagal, uma pequena lagoa temporária, zonas agrícolas abandonadas e os planos e linhas de água.
 
-Do ponto de vista histórico-cultural ainda se encontram vestígios de atividades humanas que datam de tempos remotos. Os dois moinhos de água são os testemunhos mais eloquentes dessa atividade humana. A antiguidade de pelo menos um deles, está documentada no "Livro do Almoxarifado de Silves", do Séc. XV, que se refere a uma "[...] açenha das fontes em que fez Vicente Pirez huu moynho [...]"
+Do ponto de vista histórico-cultural ainda se encontram vestígios de atividades humanas que datam de tempos remotos. Os dois moinhos de água são os testemunhos mais eloquentes dessa atividade humana. A antiguidade de pelo menos um deles, está documentada no "Livro do Almoxarifado de Silves", do Séc. XV, que se refere a uma "[...] açenha das fontes em que fez [nome] huu moynho [...]"
 
 Acresce que a existência de espaços equipados com as características do Sítio das Fontes é fundamental para a qualidade de vida das populações ao potenciar o lazer ativo e o contacto com a natureza, acolhendo acontecimentos relevantes para a vida cultural das comunidades locais.
 

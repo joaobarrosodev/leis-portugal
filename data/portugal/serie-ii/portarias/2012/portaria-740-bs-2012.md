@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 740-BS/2012
 
-O Convento da Ribeira foi fundado em 1460 por Frei Pedro da Ameixoeira, da Ordem Terceira de São Francisco, passando a acolher religiosas cerca de 1520. O convento implanta-se no Vale do Távora, num local rodeado de campos agrícolas e matas perto de Sernancelhe.
+O Convento da Ribeira foi fundado em 1460 por [nome], da Ordem Terceira de São Francisco, passando a acolher religiosas cerca de 1520. O convento implanta-se no Vale do Távora, num local rodeado de campos agrícolas e matas perto de Sernancelhe.
 
 Destaca-se a inclusão da antiga cerca murada na classificação, exemplo raro de sobrevivência, que permite conhecer a totalidade do antigo espaço conventual. Subsistem os edifícios conventuais que, embora em mau estado de conservação, permitem ainda identificar os espaços de dormitório, refeitório, enfermaria, hospedaria e cozinha. No plano arquitetónico, o conjunto edificado está muito vinculado à tradição construtiva vernacular, sem marcas de eruditismo ou ostentação de riqueza. Porém, destaca-se o programa decorativo da igreja, com três retábulos de estilo nacional e um teto em caixotões de grande qualidade artística.
 

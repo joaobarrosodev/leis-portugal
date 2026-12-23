@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Foram aditados os artigos 15.º-A, 15.º-B, 15.º-C, 15.º-D, 15.º-E, 15.º-F, 
 
 ###### Artigo 15.º-A — Âmbito e identificação
 
-1 - A presente secção procede à integração no PPFNALT das normas do Plano de Gestão dos Riscos de Inundações (PGRI) para a Região Hidrográfica do Sado e Mira (RH6), aplicáveis na área assinalada na Planta de Implantação, nos termos do disposto na [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de abril.
+1 - A presente secção procede à integração no PPFNALT das normas do Plano de Gestão dos Riscos de Inundações (PGRI) para a Região Hidrográfica do [nome] (RH6), aplicáveis na área assinalada na Planta de Implantação, nos termos do disposto na [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de abril.
 
 2 - As normas transpostas do PGRI, constantes da presente secção, vigoram cumulativamente com as do PPFNALT, prevalecendo as mais restritivas.
 
@@ -574,7 +576,7 @@ g) No domínio hídrico deve ser salvaguardado o espaço indispensável à circu
 
 ###### Artigo 15.º-A — Âmbito e identificação
 
-1 - A presente secção procede à integração no PPFNALT das normas do Plano de Gestão dos Riscos de Inundações (PGRI) para a Região Hidrográfica do Sado e Mira (RH6), aplicáveis na área assinalada na Planta de Implantação, nos termos do disposto na [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de abril.
+1 - A presente secção procede à integração no PPFNALT das normas do Plano de Gestão dos Riscos de Inundações (PGRI) para a Região Hidrográfica do [nome] (RH6), aplicáveis na área assinalada na Planta de Implantação, nos termos do disposto na [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de abril.
 
 2 - As normas transpostas do PGRI, constantes da presente secção, vigoram cumulativamente com as do PPFNALT, prevalecendo as mais restritivas.
 

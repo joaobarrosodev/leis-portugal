@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -175,19 +177,19 @@ d) Os candidatos pertencentes aos diversos serviços da ARS do Centro, I. P., s�
 
 12 - O júri terá a seguinte composição:
 
-Presidente - António Francisco de Mendonça Lucas, técnico especialista de 1.ª classe de saúde ambiental do Centro de Saúde de São Martinho do Bispo do ACES do Baixo Mondego I.
+Presidente - [nome], técnico especialista de 1.ª classe de saúde ambiental do Centro de Saúde de São Martinho do Bispo do ACES do Baixo Mondego I.
 
 Vogais efectivos:
 
-Fernando Manuel Leal Campos, técnico especialista de 1.ª classe de saúde ambiental do Centro de Saúde de Montemor-o-Velho do ACES do Baixo Mondego II, que substituirá o presidente nas suas faltas e impedimentos.
+[nome], técnico especialista de 1.ª classe de saúde ambiental do Centro de Saúde de Montemor-o-Velho do ACES do Baixo Mondego II, que substituirá o presidente nas suas faltas e impedimentos.
 
-Fernando Mendes Afonso, técnica especialista de saúde ambiental do Centro de Saúde de Arganil do ACES do Pinhal Interior Norte I.
+[nome], técnica especialista de saúde ambiental do Centro de Saúde de Arganil do ACES do Pinhal Interior Norte I.
 
 Vogais suplentes:
 
-Fernando José Carvalho Reis, técnico especialista de saúde ambiental do Centro de Saúde de Penela do ACES do Pinhal Interior Norte II.
+[nome], técnico especialista de saúde ambiental do Centro de Saúde de Penela do ACES do Pinhal Interior Norte II.
 
-Fernando Santos Barreto, técnico especialista de saúde ambiental do Centro de Saúde de Mira do ACES do Baixo Mondego III.
+[nome], técnico especialista de saúde ambiental do Centro de Saúde de Mira do ACES do Baixo Mondego III.
 
 30 de Dezembro de 2010. - O Presidente do Conselho Directivo, João Pedro Pimentel.
 

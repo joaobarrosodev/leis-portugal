@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ No aviso a seguir indicado, deve ser considerada a seguinte retificação:
 
 Por ter saído com inexatidão o [Aviso n.º 27078/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/27078-2025-942430442), publicado no Diário da República, 2.ª série, n.º 208, de 28 de outubro de 2025, retifica-se que:
 
-Onde se lê «[…] Sandra Isabel Costa Rodrigues Paula, com início a 1 de outubro […]» deve ler-se «[…] Sandra Isabel Costa Rodrigues Figueiredo, com início a 1 de outubro de 2025 […]».
+Onde se lê «[…] [nome], com início a 1 de outubro […]» deve ler-se «[…] [nome], com início a 1 de outubro de 2025 […]».
 
 20 de fevereiro de 2026. - O Vereador, Francisco Duarte da Fonseca.
 

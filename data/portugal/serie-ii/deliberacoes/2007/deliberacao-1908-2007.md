@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Por deliberações do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 22 e de 29 de Maio de 2007:
 
-Ana Maria Henriques da Silva, assistente graduado de neurologia do quadro de pessoal deste Hospital - autorizada a acumular funções privadas em vários consultórios.
+[nome], assistente graduado de neurologia do quadro de pessoal deste Hospital - autorizada a acumular funções privadas em vários consultórios.
 
-António da Conceição Antunes, chefe de serviço de pneumologia do quadro de pessoal deste Hospital - autorizado a acumular funções públicas na Polícia de Segurança Pública.
+[nome], chefe de serviço de pneumologia do quadro de pessoal deste Hospital - autorizado a acumular funções públicas na Polícia de Segurança Pública.
 
-Maria Teresa Penetra Cerveira Louzada, assistente de medicina física e reabilitação do quadro de pessoal deste Hospital - autorizada a acumular funções privadas na DIAGNOSTICUM - Clínica de Diagnóstico da Figueira da Foz, Lda.
+[nome], assistente de medicina física e reabilitação do quadro de pessoal deste Hospital - autorizada a acumular funções privadas na DIAGNOSTICUM - Clínica de Diagnóstico da Figueira da Foz, Lda.
 
 13 de Setembro de 2007. - A Vogal do Conselho de Administração, Isabel Bento.

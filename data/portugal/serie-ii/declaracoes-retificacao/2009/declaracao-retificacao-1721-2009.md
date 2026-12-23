@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1721/2009
 
-Por ter saído com inexactidão o [Aviso n.º 11691/2009](https://diariodarepublica.pt/dr/detalhe/aviso/11691-2009-1450742), publicado no Diário da República n.º 126, de 2 de Julho de 2009, onde se lê "O Presidente, Carlos Cardoso Laje", deve ler-se "O Presidente, Carlos Cardoso Lage".
+Por ter saído com inexactidão o [Aviso n.º 11691/2009](https://diariodarepublica.pt/dr/detalhe/aviso/11691-2009-1450742), publicado no Diário da República n.º 126, de 2 de Julho de 2009, onde se lê "O Presidente, [nome]", deve ler-se "O Presidente, [nome]".
 
 14 de Julho de 2009. - O Presidente, Carlos Cardoso Lage.
 

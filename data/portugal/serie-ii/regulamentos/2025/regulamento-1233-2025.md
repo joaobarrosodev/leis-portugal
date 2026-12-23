@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -520,7 +522,7 @@ Foram alteradas as regras relativas aos dias de faltas justificadas interpoladas
 
 São, ainda, propostos pequenos ajustes de redação, mantendo-se, na sua generalidade, a versão em vigor.
 
-As alterações propostas ao Título V da Parte D (Cemitérios) têm como objetivo preencher lacunas existentes na regulamentação que rege a gestão dos cemitérios Municipais Agramonte e Prado do Repouso, em consequência do desenvolvimento e expansão demográfica no Município do Porto.
+As alterações propostas ao Título V da Parte D (Cemitérios) têm como objetivo preencher lacunas existentes na regulamentação que rege a gestão dos cemitérios Municipais [nome], em consequência do desenvolvimento e expansão demográfica no Município do Porto.
 
 Há, por isso, necessidade de definir normas claras e precisas que permitam disciplinar, tanto os métodos de gestão e atuação dos serviços cemiteriais, como a atuação dos utilizadores destas infraestruturas, sejam agentes económicos das empresas lutuosas, sejam os familiares e amigos dos falecidos.
 
@@ -802,7 +804,7 @@ Regulamento de Sinalização do Trânsito, publicado em anexo ao [Decreto Regula
 
 Código da Estrada (Artigo 70.º, n.º 2).
 
-## TÍTULO XI — FUNICULAR DOS GUINDAIS E ELEVADOR DA LADA
+## TÍTULO XI — [nome]
 
 [Lei n.º 52/2015](https://diariodarepublica.pt/dr/detalhe/lei/52-2015-67442930), de 9 de junho (Artigo 6.º e 38.º);
 
@@ -4488,7 +4490,7 @@ Artigo D-8/10.º
 
 4 - [...]
 
-5 - Os residentes na ZAAC onde exista estacionamento autorizado e devidamente sinalizado, estarão dispensados do pagamento da taxa de acesso desde que tenham os seus veículos devidamente estacionados nos locais identificados para esse efeito.
+5 - Os residentes na [morada] onde exista estacionamento autorizado e devidamente sinalizado, estarão dispensados do pagamento da taxa de acesso desde que tenham os seus veículos devidamente estacionados nos locais identificados para esse efeito.
 
 Artigo D-8/11.º
 
@@ -8346,11 +8348,11 @@ h) Outros elementos que o requerente pretenda apresentar.
 
 a) Os Bairros de iniciativa privada “O Comércio do Porto” (1899-1908): Monte Pedral; Lordelo do Ouro; Antas/Bonfim; Cooperativa “O Lar Familiar” (1955-1968); “Grupo Residencial do Grémio dos Armazenistas de Mercearia” e “Unidade Residencial de Ramalde”;
 
-b) As Colónias Operárias de iniciativa Municipal (1914-1917): Antero de Quental; Estevão de Vasconcelos; Viterbo de Campos; Dr. Manuel Laranjeira;
+b) As Colónias Operárias de iniciativa Municipal (1914-1917): Antero de Quental; [nome]; Viterbo de Campos; Dr. [nome];
 
-c) Os Bairros Operários de “Sidónio Pais/Bairro da Arrábida” (1919-1929) e o Bairro da “Companhia de Seguros Garantia” (1928-1929);
+c) Os Bairros Operários de “[nome]/Bairro da Arrábida” (1919-1929) e o Bairro da “Companhia de Seguros Garantia” (1928-1929);
 
-d) Os Bairros da época do Estado Novo de iniciativa Pública (1933-1958): Azenha, Amial, Condominhas, Ramalde, Paranhos, Costa Cabral, S. Roque da Lameira, Ilhéu, Marechal Gomes da Costa, Vilarinha, Viso e António Aroso e de iniciativa privada o bairro de “Santo Eugénio”, “Bairro Inês/ Bairro Operário Ignez”, Bloco “Empresa Industrial do Ouro.
+d) Os Bairros da época do Estado Novo de iniciativa Pública (1933-1958): Azenha, Amial, Condominhas, Ramalde, Paranhos, Costa Cabral, S. Roque da Lameira, Ilhéu, [nome], Vilarinha, [nome] e de iniciativa privada o bairro de “Santo Eugénio”, “Bairro Inês/ Bairro Operário Ignez”, Bloco “Empresa Industrial do Ouro.
 
 2 - São admitidas obras de ampliação, desde que cumpridas as seguintes condições:
 
@@ -10760,7 +10762,7 @@ b) Na Praça de D. João I;
 
 c) No Largo Amor de Perdição;
 
-d) No passeio em frente ao Jardim do Palácio de Cristal;
+d) No passeio em frente ao Jardim do [nome];
 
 e) Nos passeios com paragens de veículos de transportes pesados de passageiros, na área de dez metros para cada lado da paragem.
 
@@ -12826,7 +12828,7 @@ d) Mercado de Numismática, Filatelia e Colecionismo realiza-se nas arcadas da P
 
 e) A Feira de Campanhã realiza-se em Campanhã, aos domingos, com o número de lugares e horário a definir pelo Município;
 
-f) Mercado de Artesanato da Batalha realiza-se no Largo de Santo Ildefonso, na União de Freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, com dez lugares, de segunda-feira a sábado, entre as 10:00 horas e as 18:00 horas (outubro a março) e entre as 10:00 horas e as 20:00 horas (abril a setembro);
+f) Mercado de Artesanato [nome] realiza-se no Largo de Santo Ildefonso, na União de Freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, com dez lugares, de segunda-feira a sábado, entre as 10:00 horas e as 18:00 horas (outubro a março) e entre as 10:00 horas e as 20:00 horas (abril a setembro);
 
 g) A Feira da Pasteleira realiza-se na Rua de Afonso Paiva, com vinte lugares, aos domingos, entre as 08:00 horas e as 12:30 horas;
 
@@ -12864,7 +12866,7 @@ d) Mercado de Numismática, Filatelia e Colecionismo: moedas, selos e outros art
 
 e) Feira de Campanhã: produtos alimentares, têxteis, vestuário e artigos usados;
 
-f) Mercado de Artesanato da Batalha: artesanato;
+f) Mercado de Artesanato [nome]: artesanato;
 
 g) Feira da Pasteleira: produtos alimentares, têxteis, vestuário e calçado;
 
@@ -12892,7 +12894,7 @@ iii) Estar registado como operador comercial na Direção Geral de Alimentação
 
 iv) Ser agente económico com estabelecimento de comércio de animais de companhia, devidamente legalizado.
 
-b) No Mercado de Artesanato da Batalha cada ocupante terá de possuir carta de unidade produtiva artesanal.
+b) No Mercado de Artesanato [nome] cada ocupante terá de possuir carta de unidade produtiva artesanal.
 
 ###### Artigo D-4/14.º-S — Disposições específicas na Feira dos Passarinhos
 
@@ -12952,7 +12954,7 @@ b) Praça da República;
 
 c) Praça Dr. Francisco Sá Carneiro;
 
-d) Jardim do Passeio Alegre;
+d) Jardim do [nome];
 
 e) Pérgula do Molhe;
 
@@ -12962,7 +12964,7 @@ g) Praça da Batalha;
 
 h) Avenida Dom Afonso Henriques;
 
-i) Jardim de S. Lázaro;
+i) Jardim de [nome];
 
 j) Largo do Redondelo;
 
@@ -14811,7 +14813,7 @@ b) Permissão de acesso, em simultâneo, de número de veículos coincidente com
 
 c) Possibilidade de registo de um número de veículos coincidente com o número de lugares de estacionamento que comprovadamente detenha na sua propriedade ou em propriedade arrendada.
 
-5 - Os residentes na ZAAC onde exista estacionamento autorizado e devidamente sinalizado, estarão dispensados do pagamento da taxa de acesso desde que tenham os seus veículos devidamente estacionados nos locais identificados para esse efeito.
+5 - Os residentes na [morada] onde exista estacionamento autorizado e devidamente sinalizado, estarão dispensados do pagamento da taxa de acesso desde que tenham os seus veículos devidamente estacionados nos locais identificados para esse efeito.
 
 ###### Artigo D-8/11.º — Acesso por veículo de outras pessoas
 
@@ -15429,7 +15431,7 @@ A tudo quanto não esteja especialmente previsto no presente título aplica -se 
 
 Os casos omissos são resolvidos por despacho do Presidente da Câmara Municipal do Porto.
 
-## TÍTULO XI — FUNICULAR DOS GUINDAIS E ELEVADOR DA LADA
+## TÍTULO XI — [nome]
 
 ###### Artigo D-11/1.º — Lei habilitante
 
@@ -15491,7 +15493,7 @@ Passagem de ano - Operação em contínuo de 31 de dezembro para 1 de janeiro.
 
 ###### Artigo D-11/5.º — Títulos de transporte
 
-1 - Podem viajar no Funicular dos Guindais e Elevador da Lada os passageiros que disponham de um título de transporte válido para o efeito, de acordo como disposto no artigo 39.º do Anexo G-4 - Tabela de Preços e Outras Receitas Municipais.
+1 - Podem viajar no [nome] os passageiros que disponham de um título de transporte válido para o efeito, de acordo como disposto no artigo 39.º do Anexo G-4 - Tabela de Preços e Outras Receitas Municipais.
 
 2 - Podem viajar no Elevador da Lada sem possuir qualquer título de transporte todos os passageiros previstos no artigo D-11/2.º-A.
 
@@ -15545,7 +15547,7 @@ Sem prejuízo das competências atribuídas por lei a outras entidades, a fiscal
 
 2 - Cada um dos equipamentos poderá ter procedimentos de utilização específicos devidamente publicados no local.
 
-3 - Todas as condições de utilização e tarifário em vigor deverão estar expostas de forma adequada à sua divulgação pública no Funicular dos Guindais e Elevador da Lada, no mínimo em Português e Inglês.
+3 - Todas as condições de utilização e tarifário em vigor deverão estar expostas de forma adequada à sua divulgação pública no [nome], no mínimo em Português e Inglês.
 
 ###### Artigo D-11/13.º — Casos omissos
 
@@ -15563,7 +15565,7 @@ Os casos omissos são resolvidos por despacho do Presidente da Câmara Municipal
 
 a) Terminal Intermodal de Campanhã;
 
-b) Polo Intermodal Boavista:
+b) Polo [nome]:
 
 i) Terminal do Bom Sucesso.
 
@@ -19567,25 +19569,25 @@ O presente Anexo define as disposições e normas técnicas a aplicar à constru
 
 Consideram-se parques e jardins históricos do Município, os seguintes:
 
-a) Jardim Carrilho Videira (Jardim do Carregal);
+a) Jardim [nome] (Jardim do Carregal);
 
-b) Jardim de João Chagas (Jardim da Cordoaria);
+b) Jardim de [nome] (Jardim da Cordoaria);
 
 c) Jardim do Marquês;
 
 d) Jardim Montevideu;
 
-e) Jardim Mouzinho de Albuquerque (Rotunda da Boavista);
+e) Jardim [nome] (Rotunda da Boavista);
 
 f) Jardim Nove de Abril (Jardim Arca d’Água);
 
-g) Jardim do Passeio Alegre;
+g) Jardim do [nome];
 
-h) Jardim Teófilo Braga (Praça da República);
+h) Jardim [nome] (Praça da República);
 
 i) Jardim de São Lázaro;
 
-j) Jardins do Palácio de Cristal;
+j) Jardins do [nome];
 
 k) Quinta da Bonjóia.
 
@@ -20168,7 +20170,7 @@ O transplante de exemplares arbóreos, consiste na mudança da sua localização
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/945687467/945687676.png) |
 | --- |
 
-Fonte: “Apuntes de raíces y de transplantes”. Gerard Passola 2011.
+Fonte: “Apuntes de raíces y de transplantes”. [nome] 2011.
 
 ###### Artigo 25.º — Operação de transplante
 
@@ -20181,7 +20183,7 @@ Fonte: “Apuntes de raíces y de transplantes”. Gerard Passola 2011.
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/945687467/945687677.png) |
 | --- |
 
-Fonte: “Trasplante de Arboles Urbanos”. Dr. Daniel Ribas Torres (Aborista Certificado ISA MX-0001-A).
+Fonte: “Trasplante de Arboles Urbanos”. Dr. [nome] ([nome]-0001-A).
 
 ###### Artigo 26.º — Formação de torrão
 
@@ -20205,7 +20207,7 @@ Fonte: “Trasplante de Arboles Urbanos”. Dr. Daniel Ribas Torres (Aborista Ce
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/945687467/945687679.png) |
 | --- |
 
-Fonte: “Trasplante de Arboles Urbanos”. Dr. Daniel Ribas Torres (Aborista Certificado ISA MX-0001-A).
+Fonte: “Trasplante de Arboles Urbanos”. Dr. [nome] ([nome]-0001-A).
 
 ###### Artigo 27.º — Revestimento do torrão
 
@@ -20220,7 +20222,7 @@ Fonte: “Trasplante de Arboles Urbanos”. Dr. Daniel Ribas Torres (Aborista Ce
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/945687467/945687680.png) |
 | --- |
 
-Fonte: “Guidelines on Tree Transplanting”. Greening, Landscape and Tree Management Section.Development Bureau.The Government of the Hong Kong Special Administrative Region.September 2014.
+Fonte: “Guidelines on Tree Transplanting”. Greening, Landscape and Tree Management Section.Development Bureau.The Government of the [nome].September 2014.
 
 ###### Artigo 28.º — Remoção do torrão
 
@@ -20233,7 +20235,7 @@ Fonte: “Guidelines on Tree Transplanting”. Greening, Landscape and Tree Mana
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/945687467/945687681.png) |
 | --- |
 
-Fonte: “Guidelines on Tree Transplanting”. Greening, Landscape and Tree Management Section.Development Bureau.The Government of the Hong Kong Special Administrative Region.September 2014.
+Fonte: “Guidelines on Tree Transplanting”. Greening, Landscape and Tree Management Section.Development Bureau.The Government of the [nome].September 2014.
 
 ###### Artigo 29.º — Transporte da árvore
 
@@ -20246,7 +20248,7 @@ Fonte: “Guidelines on Tree Transplanting”. Greening, Landscape and Tree Mana
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/945687467/945687682.png) |
 | --- |
 
-Fonte: “Trasplante de grandes árboles”. Asociación y Colegio Oficial de Ingenieros Técnicos Forestales. José A. Saiz de Omeñaca et al.
+Fonte: “Trasplante de grandes árboles”. Asociación y Colegio Oficial de Ingenieros Técnicos Forestales. [nome] et al.
 
 ###### Artigo 30.º — Manutenção de árvore transplantada
 
@@ -20349,14 +20351,14 @@ d) Árvores veteranas: apenas quando se revela estritamente necessário.
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/945687467/945687683.png) |
 | --- |
 
-Fonte: Tree Pruning. European Tree Pruning Standard. Working group “Technical Standards in Treework- TeST”, June 2021 (1st edition) by European Arboricultural Satndards
+Fonte: Tree Pruning. European Tree Pruning Standard. Working group “Technical Standards in Treework- TeST”, June 2021 (1st edition) by European [nome]
 
 2 - Quando o colo do ramo não é facilmente percetível, o corte deve ser efetuado fora da zona de interferência da casca do tronco, sem o danificar, sendo o ângulo do corte mais paralelo ao tronco de forma a evitar possíveis danos, em comparação com o método do número anterior.
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/945687467/945687684.png) |
 | --- |
 
-Fonte: Tree Pruning. European Tree Pruning Standard. Working group “Technical Standards in Treework- TeST”, June 2021 (1st edition) by European Arboricultural Satndards
+Fonte: Tree Pruning. European Tree Pruning Standard. Working group “Technical Standards in Treework- TeST”, June 2021 (1st edition) by European [nome]
 
 3 - Quando existe uma codominância o corte deve ser efetuado fora da zona do tronco, sem o danificar mais próximo possível do ramo a permanecer, devendo considerar-se que:
 
@@ -20367,14 +20369,14 @@ b) Sempre que possível, a codominância deve ser reduzida através do corte de 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/945687467/945687685.png) |
 | --- |
 
-Fonte: Tree Pruning. European Tree Pruning Standard. Working group “Technical Standards in Treework- TeST”, June 2021 (1st edition) by European Arboricultural Satndards
+Fonte: Tree Pruning. European Tree Pruning Standard. Working group “Technical Standards in Treework- TeST”, June 2021 (1st edition) by European [nome]
 
 4 - Quando existe casca-inclusa o corte deve ser efetuado paralelamente ao tronco, o mais próximo possível do mesmo, sem o danificar.
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/945687467/945687686.png) |
 | --- |
 
-Fonte:Tree Pruning. European Tree Pruning Standard. Working group “Technical Standards in Treework- TeST”, June 2021 (1st edition) by European Arboricultural Satndards
+Fonte:Tree Pruning. European Tree Pruning Standard. Working group “Technical Standards in Treework- TeST”, June 2021 (1st edition) by European [nome]
 
 5 - Quando se trata de um ramo morto, o colo do ramo é formado naturalmente, pelo que:
 
@@ -20385,14 +20387,14 @@ b) Estes ramos podem ser movidos através da rotura manual dos mesmos, deixando-
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/945687467/945687687.png) |
 | --- |
 
-Fonte: Tree Pruning. European Tree Pruning Standard. Working group “Technical Standards in Treework- TeST”, June 2021 (1st edition) by European Arboricultural Satndards
+Fonte: Tree Pruning. European Tree Pruning Standard. Working group “Technical Standards in Treework- TeST”, June 2021 (1st edition) by European [nome]
 
 6 - Quando se trata da redução de um ramo lateral, é recomendada a escolha de um ramo com pelo menos um terço da dimensão da ferida do ramo suprimido.
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/945687467/945687688.png) |
 | --- |
 
-Fonte:Tree Pruning. European Tree Pruning Standard. Working group “Technical Standards in Treework- TeST”, June 2021 (1st edition) by European Arboricultural Satndards
+Fonte:Tree Pruning. European Tree Pruning Standard. Working group “Technical Standards in Treework- TeST”, June 2021 (1st edition) by European [nome]
 
 ###### Artigo 34.º — Poda de formação
 
@@ -20407,7 +20409,7 @@ Exemplo de proporção a utilizar para levantamentos de copa
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/945687467/945687689.png) |
 | --- |
 
-Fonte: Tree Pruning. European Tree Pruning Standard. Working group “Technical Standards in Treework- TeST”, June 2021 (1st edition) by European Arboricultural Satndards
+Fonte: Tree Pruning. European Tree Pruning Standard. Working group “Technical Standards in Treework- TeST”, June 2021 (1st edition) by European [nome]
 
 4 - Na poda de formação, os seguintes ramos são considerados problemáticos e devem ser removidos da copa temporária, de acordo com a seguinte prioridade:
 
@@ -20466,7 +20468,7 @@ Exemplo de poda de manutenção
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/945687467/945687690.png) |
 | --- |
 
-Fonte: Tree Pruning. European Tree Pruning Standard. Working group “Technical Standards in Treework- TeST”, June 2021 (1st edition) by European Arboricultural Satndards
+Fonte: Tree Pruning. European Tree Pruning Standard. Working group “Technical Standards in Treework- TeST”, June 2021 (1st edition) by European [nome]
 
 ###### Artigo 36.º — Poda de segurança
 
@@ -20583,7 +20585,7 @@ Exemplo de sistema de tutoragem em profundidade
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/945687467/945687691.png) |
 | --- |
 
-Fonte: Tree Planting. European Tree Planting Standard. Working group “Technical Standards in Treework- TeST”, August 2022 (1st edition) by European Arboricultural Satndar
+Fonte: Tree Planting. European Tree Planting Standard. Working group “Technical Standards in Treework- TeST”, August 2022 (1st edition) by European [nome]
 
 ## ANEXO D-1 — Ocupações do espaço público conexas aos estabelecimentos onde se realize qualquer atividade económica
 
@@ -22453,7 +22455,7 @@ Existem, no entanto, duas exceções àquele sentido: a primeira, em que a taxa 
 
 Cemitérios
 
-Na generalidade as taxas devidas pela prestação de serviços nos cemitérios municipais (Agramonte e Prado do Repouso) suportam um coeficiente de benefício que se faz refletir na esfera do particular e que está intrinsecamente associado ao serviço prestado pelo município num contexto de escassez de espaços públicos afetos à atividade cemiterial.
+Na generalidade as taxas devidas pela prestação de serviços nos cemitérios municipais ([nome]) suportam um coeficiente de benefício que se faz refletir na esfera do particular e que está intrinsecamente associado ao serviço prestado pelo município num contexto de escassez de espaços públicos afetos à atividade cemiterial.
 
 Não obstante, existem taxas sobre as quais recai um coeficiente de incentivo/desincentivo, consoante a tipologia de serviço que é prestado e as opções políticas definidas em matéria de higiene pública e de gestão dos cemitérios municipais.
 
@@ -23787,7 +23789,7 @@ b) K1 - coeficiente que traduz a influência do uso, da tipologia e da localiza�
 
 em que,
 
-Zona A - Área interior delimitada, a sul, pelo Rio Douro, e, nos restantes quadrantes, pelas Ruas D. Pedro V, Vilar, D. Manuel II, Rosário, Boa Hora, Aníbal Cunha, Boavista, Barão Forrester, Serpa Pinto, Constituição, Santos Pousada, Fernandes Tomás, Ferreira Cardoso, Joaquim António Aguiar, Duque de Saldanha, Gomes Freire, Alameda das Fontaínhas e Calçada da Corticeira.
+Zona A - Área interior delimitada, a sul, pelo Rio Douro, e, nos restantes quadrantes, pelas Ruas D. Pedro V, Vilar, [nome], Rosário, Boa Hora, [nome], Boavista, [nome], [nome], Constituição, [nome], [nome], [nome], [nome], Duque de Saldanha, [nome], Alameda das [nome].
 
 Nesta zona incluem-se ainda os terrenos localizados no exterior da área acima definida que confrontem com os arruamentos indicados.
 
@@ -32939,14 +32941,14 @@ b) A redução atribuída na alínea b) do n.º 4.1 e na alínea a) do n.º 4.2.
 | 1 - Cedência das salas de espetáculos do Teatro Rivoli: |  |
 | 1.1. - A cedência destes espaços para realização de espetáculos e outras iniciativas de caráter cultural implica o pagamento de uma percentagem da receita da bilheteira ou, em alternativa, os valores indicados no número seguinte. |  |
 | 1.2. - Pela cedência dos espaços a seguir identificados são devidos os seguintes valores: |  |
-| 1.2.1. - Grande Auditório Manoel de Oliveira: |  |
+| 1.2.1. - Grande Auditório [nome]: |  |
 | a) De segunda a sexta-feira - por dia |  |
 | a1) Manhãs, tardes ou noites | 1.855,00 € |
 | a2) Manhãs, tardes e noites | 3.092,00 € |
 | b) Sábados, domingos e feriados - por dia |  |
 | b1) Manhãs, tardes ou noites | 2.474,00 € |
 | b2) Manhãs, tardes e noites | 3.711,00 € |
-| 1.2.2. - Auditório Isabel Alves Costa: |  |
+| 1.2.2. - Auditório [nome]: |  |
 | a) De segunda a sexta-feira - por dia |  |
 | a1) Manhãs, tardes ou noites | 495,00 € |
 | a2) Manhãs, tardes e noites | 866,00 € |
@@ -32971,11 +32973,11 @@ b) A redução atribuída na alínea b) do n.º 4.1 e na alínea a) do n.º 4.2.
 | b1) Manhãs, tardes ou noites | 309,00 € |
 | b2) Manhãs, tardes e noites | 433,00 € |
 | 1.2.6. - Quando a cedência compreender dois períodos é devido o valor previsto para manhãs, tardes e noites |  |
-| 1.2.7. - O preço de cedência do Grande Auditório Manoel de Oliveira e Auditório Isabel Alves Costa inclui a cedência dos espaços dos foyers anexos: |  |
+| 1.2.7. - O preço de cedência do Grande Auditório [nome] inclui a cedência dos espaços dos foyers anexos: |  |
 | 1.2.8. - O preço de cedência dos espaços identificados nos n.os 1.2.1., 1.2.2., 1.2.3., 1.2.4. e 1.2.5., não inclui apoio técnico e de frente de casa |  |
 | 1.2.9 - No preço de cedência dos espaços identificados no ponto anterior, está incluído o equipamento afeto a cada um dos referidos espaços |  |
 | Artigo 25.º-B |  |
-| Cedência das salas de espetáculos do Teatro Campo Alegre: |  |
+| Cedência das salas de espetáculos do Teatro Campo [nome]: |  |
 | 1 - Grande Auditório: |  |
 | a) De segunda a sexta-feira - por dia |  |
 | a1) Manhãs, tardes ou noites | 1.218,00 € |
@@ -33014,7 +33016,7 @@ b) A redução atribuída na alínea b) do n.º 4.1 e na alínea a) do n.º 4.2.
 | Artigo 25.º-D |  |
 | Bilheteira do Teatro Municipal do Porto: |  |
 | 1 - Espetáculos no Teatro Municipal do Porto: |  |
-| 1.1. - Teatro Rivoli e Teatro Campo Alegre |  |
+| 1.1. - Teatro Rivoli e Teatro Campo [nome] |  |
 | a) Espetáculos internacionais | 12,00 € |
 | b) Espetáculos nacionais | 9,00 € |
 | c) Preço especial reduzido (a determinar pela Direção do TMP) | 7,00 € |
@@ -33031,7 +33033,7 @@ b) A redução atribuída na alínea b) do n.º 4.1 e na alínea a) do n.º 4.2.
 | 1.5. - Voucher “Presente!” (bilhete duplo para espetáculo à escolha) | 12,00 € |
 | 1.6. - É gratuita a entrada nos espetáculos nos casos de relevante interesse público municipal, devidamente comprovado, fundamentado e validado pelo dirigente máximo do serviço. |  |
 | 1.7 - Masterclass/ workshops (preço/ hora) | 5,00 €/ hora |
-| 1.8 - Aulas do Campus Paulo Cunha e Silva |  |
+| 1.8 - Aulas do Campus [nome] |  |
 | a) Aula avulsa 1h | 2,00 € |
 | b) Aula avulsa 1h30 | 3,00 € |
 | c) Pacote de 10 aulas 1h30 | 25,00 € |
@@ -33119,7 +33121,7 @@ b) A redução atribuída na alínea b) do n.º 4.1 e na alínea a) do n.º 4.2.
 | h) Miniatura de Carro Elétrico | 4,00 € |
 | i) Miniatura Barco Rabelo | 4,50 € |
 | j) Reprodução da Torre dos Clérigos | 4,00 € |
-| k) Íman Porto | 1,50 € |
+| k) [nome] | 1,50 € |
 | 2 - Material Promocional - por unidade |  |
 | a) Guia ‘Percursos’ | 1,00 € |
 | b) Brochura ‘Porto’ | 2,00 € |
@@ -33242,15 +33244,15 @@ b) A redução atribuída na alínea b) do n.º 4.1 e na alínea a) do n.º 4.2.
 | b) O bilhete é válido por 1 viagem. |  |
 | 7 - Porto Premium 3 em 1 - gratuito mediante exibição do cartão. |  |
 | Elevador da Lada: |  |
-| Título Lada Adulto | 2,00 € |
-| Título Lada Júnior, válido dos 4 aos 12 anos | 1,00 € |
+| Título [nome] | 2,00 € |
+| Título [nome], válido dos 4 aos 12 anos | 1,00 € |
 | Funicular do Guindais e Elevador da Lada: |  |
 | Título Combinado Adulto, válido por 1 viagem no Funicular e Elevador da Lada | 5,00 € |
 | Título Combinado Adulto, válido por ida e volta no Funicular e Elevador da Lada | 7,00 € |
 | Título Combinado Júnior, válido dos 4 aos 12 anos, por 1 viagem no Funicular e Elevador da Lada | 3,00 € |
 | Título Combinado Júnior, válido dos 4 aos 12 anos, por ida e volta no Funicular e Elevador da Lada | 4,00 € |
 | 8 - São válidas Assinaturas Andante válidas para a Zona PRT1 |  |
-| 9 - Titulares do cartão Porto. - Gratuito mediante exibição do cartão. |  |
+| 9 - Titulares do cartão [nome]. - Gratuito mediante exibição do cartão. |  |
 | 10 - Pré-registo no sítio institucional da entidade gestora do equipamento, nos termos da alínea e) do artigo D-11.º/2.º-A |  |
 | Artigo 40.º |  |
 | (Revogado.) |  |

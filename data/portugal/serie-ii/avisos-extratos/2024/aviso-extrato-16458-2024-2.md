@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -177,15 +179,15 @@ e) 5 (cinco) exemplares de um plano de gestão de um serviço ou unidade da áre
 
 20 - Composição e identificação do júri:
 
-Presidente - Dr.ª Lucília Maria Cordeiro Martinho - Assistente Graduada Sénior de Medicina Geral e Familiar - Unidade Local de Saúde de Santa Maria, E. P. E.;
+Presidente - Dr.ª [nome] - Assistente Graduada Sénior de Medicina Geral e Familiar - Unidade Local de Saúde de Santa Maria, E. P. E.;
 
-1.º vogal efetivo e substituto do Presidente do Júri nas suas faltas e impedimentos - Dr.ª Maria Violeta de Jesus Barreto Pimpão - Assistente Graduada Sénior de Medicina Geral e Familiar - Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.;
+1.º vogal efetivo e substituto do Presidente do Júri nas suas faltas e impedimentos - Dr.ª [nome] - Assistente Graduada Sénior de Medicina Geral e Familiar - Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.;
 
-2.º vogal efetivo - Dr. Hugo Ricardo Pereira Silva - Assistente Graduado Sénior de Medicina Geral e Familiar - Unidade Local de Saúde de Amadora/Sintra, E. P. E.;
+2.º vogal efetivo - Dr. [nome] - Assistente Graduado Sénior de Medicina Geral e Familiar - Unidade Local de Saúde de Amadora/Sintra, E. P. E.;
 
-1.º vogal suplente - Dr.ª Susana Costa Medeiros - Assistente Graduada Sénior de Medicina Geral e Familiar - Unidade Local de Amadora/Sintra, E. P. E.;
+1.º vogal suplente - Dr.ª [nome] - Assistente Graduada Sénior de Medicina Geral e Familiar - Unidade Local de Amadora/Sintra, E. P. E.;
 
-2.º vogal suplente - Dr.ª Paula Maria Broeiro Gonçalves - Assistente Graduada Sénior de Medicina Geral e Familiar - Unidade Local de Saúde de São José, E. P. E.
+2.º vogal suplente - Dr.ª [nome] - Assistente Graduada Sénior de Medicina Geral e Familiar - Unidade Local de Saúde de São José, E. P. E.
 
 21 - Política de igualdade: Em cumprimento do disposto na alínea h) do artigo 9.º da Constituição da República Portuguesa e no artigo 99.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, a Unidade Local de Saúde de Santa Maria, E. P. E., promove ativamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação, e assegura os princípios da igualdade de oportunidades, da imparcialidade, da boa -fé e da não discriminação, bem como da publicidade, assentando o presente processo de recrutamento na adequação dos trabalhadores às funções a desempenhar.
 

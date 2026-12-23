@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,21 +96,21 @@ Presidente - reitor da Universidade do Minho.
 
 Vogais:
 
-Doutor João Alberto Sousa Andrade, professor catedrático da Faculdade de Economia da Universidade de Coimbra;
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade de Coimbra;
 
-Doutora Maria Isabel Rebelo Teixeira Soares, professora catedrática da Faculdade de Economia da Universidade do Porto;
+Doutora [nome], professora catedrática da Faculdade de Economia da Universidade do Porto;
 
-Doutor Miguel Pedro Brito St. Aubyn, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa;
+Doutor [nome]. Aubyn, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa;
 
-Doutor Pedro Luís de Oliveira Martins Pita Barros, professor catedrático da Faculdade de Economia da Universidade Nova de Lisboa;
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade Nova de Lisboa;
 
-Doutor Cristopher Gerry, professor catedrático da Escola de Ciências Humanas da Universidade de Trás-os-Montes e Alto Douro;
+Doutor [nome], professor catedrático da Escola de Ciências Humanas da Universidade de Trás-os-Montes e Alto Douro;
 
-Doutora Maria Margarida dos Santos Proença de Almeida, professora catedrática da Escola de Economia e Gestão da Universidade do Minho;
+Doutora [nome], professora catedrática da Escola de Economia e Gestão da Universidade do Minho;
 
-Doutor José António Cadima Ribeiro, professor catedrático da Escola de Economia e Gestão da Universidade do Minho;
+Doutor [nome], professor catedrático da Escola de Economia e Gestão da Universidade do Minho;
 
-Doutor António Mendes da Silva Ferraz, professor catedrático da Escola de Economia e Gestão da Universidade do Minho.
+Doutor [nome], professor catedrático da Escola de Economia e Gestão da Universidade do Minho.
 
 3.2 - As deliberações são tomadas por maioria absoluta dos votos dos membros do júri presentes à reunião, não sendo permitidas abstenções.»
 

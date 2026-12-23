@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2178031:por
 title: Portaria n.º 677/2013
 short_title: null
-summary: Passagem à situação de reserva do MGEN COG NIM 19278675, José António Henriques Dinis
+summary: Passagem à situação de reserva do MGEN COG NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Portaria n.º 677/2013
 
-Manda o Chefe do Estado-Maior do Exército que o MGen COG NIM 19278675 José António Henriques Dinis, transite para a situação de reserva nos termos da alínea a) do n.º 1 do Art 152 EMFAR, conjugado com a alínea b) do n.º 2 do artigo 84.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), devendo ser considerado nesta situação desde 25 de junho de 2013.
+Manda o Chefe do Estado-Maior do Exército que o MGen COG NIM [número] [nome], transite para a situação de reserva nos termos da alínea a) do n.º 1 do Art 152 EMFAR, conjugado com a alínea b) do n.º 2 do artigo 84.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), devendo ser considerado nesta situação desde 25 de junho de 2013.
 
-13 de setembro de 2013. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Diretor de Administração de Recursos Humanos, Tiago Maria Ramos Chaves de Almeida e Vasconcelos, major-general.
+13 de setembro de 2013. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Diretor de Administração de Recursos Humanos, [nome], major-general.
 
 207294337

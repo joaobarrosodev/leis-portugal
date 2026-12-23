@@ -4,7 +4,7 @@ id: pt:dre:2337211:por
 title: Resolução n.º 12/2010
 short_title: null
 summary: O conselho de gestão do Instituto Politécnico de Santarém delega competências no presidente deste Instituto, Prof.
-  Doutor Jorge Alberto Guerra Justino
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

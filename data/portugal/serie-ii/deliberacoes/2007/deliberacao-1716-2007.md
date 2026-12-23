@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1781291:por
 title: Deliberação n.º 1716/2007
 short_title: null
-summary: Transferência para o quadro do IGFSS, I. P., do técnico de 1.ª classe José Barroso
+summary: Transferência para o quadro do IGFSS, I. P., do técnico de 1.ª classe [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Deliberação n.º 1716/2007
 
-Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 10 de Novembro de 2006, e por despacho do director-geral de Viação de 6 de Julho de 2007, foi transferido para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., o licenciado José Barroso, técnico superior de 1.ª classe do quadro de pessoal da Direcção-Geral de Viação, remunerado pelo escalão 1, índice 460, com efeitos a 1 de Agosto de 2007, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 10 de Novembro de 2006, e por despacho do director-geral de Viação de 6 de Julho de 2007, foi transferido para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., o licenciado [nome], técnico superior de 1.ª classe do quadro de pessoal da Direcção-Geral de Viação, remunerado pelo escalão 1, índice 460, com efeitos a 1 de Agosto de 2007, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 13 de Agosto de 2007. - A Directora, Isabel Grilo.

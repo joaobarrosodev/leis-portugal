@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1330210:por
 title: Deliberação n.º 1779/2007
 short_title: null
-summary: Autorização da prorrogação do regime de horário acrescido ao dietista principal Hermínio Carrasqueira
+summary: Autorização da prorrogação do regime de horário acrescido ao dietista principal [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1779/2007
 
-Por deliberação do conselho de administração deste Hospital de 8 de Agosto de 2007, foi autorizada a prorrogação do regime de horário acrescido ao técnico de diagnóstico e terapêutica Hermínio Dias Carrasqueira, dietista principal, com efeitos a partir de 1 de Outubro de 2007, até à contratação de novo profissional.
+Por deliberação do conselho de administração deste Hospital de 8 de Agosto de 2007, foi autorizada a prorrogação do regime de horário acrescido ao técnico de diagnóstico e terapêutica [nome], dietista principal, com efeitos a partir de 1 de Outubro de 2007, até à contratação de novo profissional.
 
 13 de Agosto de 2007. - Pelo Administrador Hospitalar, a Chefe de Repartição de Recursos Humanos, Maria Noémia Rodrigues Sequeira Santos.

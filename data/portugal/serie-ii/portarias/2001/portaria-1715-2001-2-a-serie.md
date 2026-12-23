@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,74 +92,74 @@ Portaria n.º 1715/2001 (2.ª série). - Por Portaria de 1 de Outubro de 2001 (i
 
 Infantaria:
 
-Aspirante (961019) Carlos Nuno da Maia Morgado.
+Aspirante ([número]) [nome].
 
-Aspirante (961021) Paulo Alexandre Severino José.
+Aspirante ([número]) [nome].
 
-Aspirante (950904) Vítor Hugo Machado Lima.
+Aspirante ([número]) [nome].
 
-Aspirante (961042) Hélder Manuel da Silva Costa Barros.
+Aspirante ([número]) [nome].
 
-Aspirante (950896) Paulo Jorge André Serra.
+Aspirante ([número]) [nome].
 
-Aspirante (961032) Pedro Daniel Macedo Fernandes.
+Aspirante ([número]) [nome].
 
-Aspirante grad. ten. (961036) Pedro Miguel Duarte da Graça.
+Aspirante grad. ten. ([número]) [nome].
 
-Aspirante (961037) Adriano Rodrigues Fernandes Resende.
+Aspirante ([número]) [nome].
 
-Aspirante (961024) Marco António Ferreira da Cruz.
+Aspirante ([número]) [nome].
 
-Aspirante (950889) João Fernando Clara da Fonseca.
+Aspirante ([número]) [nome].
 
-Aspirante (940181) Fernando Estaca Dias Cosme.
+Aspirante ([número]) [nome].
 
-Aspirante (950890) João Fernando de Sousa Caleiras.
+Aspirante ([número]) [nome].
 
-Aspirante (961033) João Rafael Lavado Eufrázio.
+Aspirante ([número]) [nome].
 
-Aspirante grad. subten. (950900) Miguel António Gomes Araújo.
+Aspirante grad. subten. ([número]) [nome].
 
-Aspirante (961038) Filipe da Silva Martins.
+Aspirante ([número]) [nome].
 
-Aspirante (961022) José Joaquim Machado.
+Aspirante ([número]) [nome].
 
-Aspirante (961017) Pedro Alexandre Ferreira Fialho.
+Aspirante ([número]) [nome].
 
-Aspirante (950899) Miguel Ângelo Cunha Santa Cruz Rodrigues.
+Aspirante ([número]) [nome].
 
-Aspirante (961047) Felisberto António Português Contente.
+Aspirante ([número]) [nome].
 
-Aspirante grad. ten. (950908) Luís Miguel Dias Fortunato Barreto.
+Aspirante grad. ten. ([número]) [nome].
 
 Cavalaria:
 
-Aspirante grad. ten. (961025) Pedro Miguel Rico Ramalho.
+Aspirante grad. ten. ([número]) [nome].
 
-Aspirante (950901) Luís Miguel Gomes Ferreira.
+Aspirante ([número]) [nome].
 
-Aspirante (961027) André Alexandre Dinis Cabral Costa.
+Aspirante ([número]) [nome].
 
-Aspirante grad. ten. (961039) José Carlos Almeida Ferreira.
+Aspirante grad. ten. ([número]) [nome].
 
-Aspirante (950880) João Paulo dos Santos Martinho.
+Aspirante ([número]) [nome].
 
-Aspirante (961020) Marcelo Filipe Ferreira Lourenço Pessoa.
+Aspirante ([número]) [nome].
 
 SAM:
 
-Aspirante (961023) Carlos Manuel Rodrigues Coelho.
+Aspirante ([número]) [nome].
 
 Quadro de pessoal e secretariado:
 
-Primeiro-sargento grad. asp. (846204) António José Esteves Ribeiro.
+Primeiro-sargento grad. asp. ([número]) [nome].
 
-Primeiro-sargento grad. asp. (880009) Francisco Augusto Cordeiro.
+Primeiro-sargento grad. asp. ([número]) [nome].
 
-Sargento-ajudante grad. asp. (836393) João Inácio Cabral Eusébio.
+Sargento-ajudante grad. asp. ([número]) [nome].
 
-Primeiro-sargento grad. asp. (870200) Mário Fernando Marques Morais.
+Primeiro-sargento grad. asp. ([número]) [nome].
 
-Primeiro-sargento grad. asp. (870196) António Pinho de Almeida.
+Primeiro-sargento grad. asp. ([número]) [nome].
 
 1 de Outubro de 2001. - O Chefe de Estado-Maior, interino, João Luís da Costa Martins Ares, COR. INF.

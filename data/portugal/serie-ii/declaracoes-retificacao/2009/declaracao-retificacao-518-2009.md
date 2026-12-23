@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ Declaração de rectificação n.º 518/2009
 
 Por ter sido publicado com inexactidão o despacho (extracto) n.º 6029/2007 no Diário da República, 2.ª série, n.º 59, de 23 de Março de 2007, referente à reclassificação profissional na categoria de assistente de administração escolar, do quadro de vinculação de pessoal não docente do distrito do Porto, rectifica-se que onde se lê:
 
-Isabel Joaquina Miranda Lopes Ferreira
+[nome]
 
 Auxiliar de acção educativa
 
 deve ler-se:
 
-Isabel Joaquina Miranda Lopes Ferreira
+[nome]
 
 Cozinheira
 

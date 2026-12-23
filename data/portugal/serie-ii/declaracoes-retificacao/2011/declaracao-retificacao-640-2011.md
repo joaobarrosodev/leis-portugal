@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,31 +92,31 @@ Em virtude de ter sido publicado com inexactidão, no Diário da República, 2.�
 
 «O júri será constituído pelo Reitor da Universidade Técnica de Lisboa, que preside, e pelos seguintes vogais:
 
-Doutor João Abreu de Faria Bilhim, Professor Catedrático Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa;
+Doutor [nome], Professor Catedrático Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa;
 
-Doutor Fernando dos Reis Condesso, Professor Catedrático Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa;
+Doutor [nome], Professor Catedrático Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa;
 
-Doutor Manuel Jorge Mayer de Almeida Ribeiro, Professor Associado Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa;
+Doutor [nome], Professor Associado Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa;
 
-Doutor Nuno Piçarra, Professor Associado da Faculdade de Direito da Universidade Nova de Lisboa;
+Doutor [nome], Professor Associado da Faculdade de Direito da Universidade Nova de Lisboa;
 
-Doutor Eduardo Paz Ferreira, Professor Catedrático da Faculdade de Direito da Universidade de Lisboa
+Doutor [nome], Professor Catedrático da Faculdade de Direito da Universidade de Lisboa
 
-Doutor António Cândido Macedo de Oliveira, Professor Catedrático da Escola de Direito da Universidade do Minho;»
+Doutor [nome], Professor Catedrático da Escola de Direito da Universidade do Minho;»
 
 deve ler-se:
 
 «O júri será constituído pelo reitor da Universidade Técnica de Lisboa, que preside, e pelos seguintes vogais:
 
-Doutor Fernando dos Reis Condesso, professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
 
-Doutor Manuel Jorge Mayer de Almeida Ribeiro, professor associado do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
 
-Doutor Nuno Piçarra, professor associado da Faculdade de Direito da Universidade Nova de Lisboa.
+Doutor [nome], professor associado da Faculdade de Direito da Universidade Nova de Lisboa.
 
-Doutor Eduardo Paz Ferreira, professor catedrático da Faculdade de Direito da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Direito da Universidade de Lisboa.
 
-Doutor António Cândido Macedo de Oliveira, professor catedrático da Escola de Direito da Universidade do Minho.»
+Doutor [nome], professor catedrático da Escola de Direito da Universidade do Minho.»
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

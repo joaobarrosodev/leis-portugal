@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1572/2005. - Por deliberação de 27 de Outubro de 2005 da comissão instaladora do Hospital do Litoral Alentejano:
 
-Maria João Pacheco Batista Martins, enfermeira graduada - autorizada a equiparação a bolseiro a tempo parcial (35%) para frequentar o curso complementar de formação em Enfermagem, excepto no período das pausas lectivas, a partir de 27 de Outubro de 2005, pelo período de um ano. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada - autorizada a equiparação a bolseiro a tempo parcial (35%) para frequentar o curso complementar de formação em Enfermagem, excepto no período das pausas lectivas, a partir de 27 de Outubro de 2005, pelo período de um ano. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Novembro de 2005. - O Presidente da Comissão Instaladora, Luís Duarte.

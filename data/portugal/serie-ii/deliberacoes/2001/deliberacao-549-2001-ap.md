@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,12 +84,12 @@ validation:
 
 # Deliberação n.º 549/2001 - AP
 
-Deliberação n.º 549/2001 - AP. - Por deliberação do conselho de administração do Hospital José Joaquim Fernandes - Beja de 21 de Fevereiro de 2001 (não carece de fiscalização prévia do Tribunal de Contas):
+Deliberação n.º 549/2001 - AP. - Por deliberação do conselho de administração do Hospital José [nome] - Beja de 21 de Fevereiro de 2001 (não carece de fiscalização prévia do Tribunal de Contas):
 
 Homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de assistente graduado ao assistente do quadro deste Hospital, com efeitos a partir da data da homologação, ficando exonerado da categoria que detinha a partir dessa data:
 
 Ortopedia:
 
-Rui Gonçalves Mira - aprovado.
+[nome] - aprovado.
 
 22 de Fevereiro de 2001. - O Director, Joaquim Apolino Salveano de Almeida.

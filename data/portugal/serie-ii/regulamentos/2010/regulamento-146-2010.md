@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1903,7 +1905,7 @@ Concluída qualquer obra ainda que não tenha caducado o prazo de validade da re
 
 ###### Artigo 104.º — Obras nas praias do Concelho
 
-1 - As obras de construção civil nas praias de S. Pedro de Moel, Praia da Vieira e Água de Madeiros, são suspensas do dia 1 de Julho a 31 de Agosto.
+1 - As obras de construção civil nas praias de S. Pedro de Moel, [nome], são suspensas do dia 1 de Julho a 31 de Agosto.
 
 2 - Á data do início do prazo de suspensão previsto no número anterior, todas as acções de desobstrução da via pública nos termos do artigo 100.º n.º 1 devem estar concluídas.
 

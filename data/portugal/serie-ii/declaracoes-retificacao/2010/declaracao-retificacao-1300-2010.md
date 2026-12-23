@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 1300/2010
 
 Por lapso dos nossos serviços foi publicitado por inexactidão o nome de uma docente no aviso n.º 12551/2010, publicado no Diário da República, 2.ª série, n.º 120, de 23 de Junho de 2010, p. 34351.
 
-Assim, onde consta «Marta Isabel Henriques Correia [...] Aveiro [...] 6 [...] Agrup. Escolas de Tondela [...] 18» nada deve constar.
+Assim, onde consta «[nome] [...] Aveiro [...] 6 [...] Agrup. Escolas de Tondela [...] 18» nada deve constar.
 
 28 de Junho de 2010. - A Presidente da Comissão Administrativa Provisória, Maria Helena Bernardo Gonçalves.
 

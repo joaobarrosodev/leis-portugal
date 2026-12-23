@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 567/2001 - AP. - Por deliberação de 29 de Janeiro de 2001 do conselho de administração:
 
-Maria Luísa da Costa Pinto, enfermeira especialista do quadro de pessoal deste Hospital - autorizada a exercer funções como formadora, ao abrigo da alínea b) do n.º 2 do artigo 64.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a partir de 1 de Janeiro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira especialista do quadro de pessoal deste Hospital - autorizada a exercer funções como formadora, ao abrigo da alínea b) do n.º 2 do artigo 64.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a partir de 1 de Janeiro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Fevereiro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -416,7 +418,7 @@ Artigo 68.º
 
 Autoliquidação
 
-1 - A autoliquidação prevista no presente regulamento poderá ser efetuada na conta n.º 003502070000025353015, da Caixa Geral de Depósitos, à ordem Município de Carrazeda de Ansiães.
+1 - A autoliquidação prevista no presente regulamento poderá ser efetuada na conta n.º [número], da Caixa Geral de Depósitos, à ordem Município de Carrazeda de Ansiães.
 
 2 - O depósito do valor das taxas em autoliquidação deverá ser acompanhado de menção do respetivo motivo e a identidade do depositante.
 
@@ -1486,7 +1488,7 @@ O Regulamento entra em vigor no dia seguinte à sua publicação na 2.ª série 
 
 ###### Artigo 68.º — Autoliquidação
 
-1 - A autoliquidação prevista no presente regulamento poderá ser efetuada na conta n.º 003502070000025353015, da Caixa Geral de Depósitos, à ordem Município de Carrazeda de Ansiães.
+1 - A autoliquidação prevista no presente regulamento poderá ser efetuada na conta n.º [número], da Caixa Geral de Depósitos, à ordem Município de Carrazeda de Ansiães.
 
 2 - O depósito do valor das taxas em autoliquidação deverá ser acompanhado de menção do respetivo motivo e a identidade do depositante.
 

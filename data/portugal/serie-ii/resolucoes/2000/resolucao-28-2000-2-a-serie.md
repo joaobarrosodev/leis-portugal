@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,10 +94,10 @@ validation:
 
 Resolução n.º 28/2000 (2.ª série). - Nos termos da alínea c) do n.º 1 e do n.º 5 do artigo 3.º da [Lei n.º 108/91](https://diariodarepublica.pt/dr/detalhe/lei/108-1991-674430), de 17 de Agosto, cabe ao Conselho de Ministros designar os representantes do Governo no Conselho Económico e Social.
 
-Com a cessação de funções do Dr. José António Veira da Silva, torna-se necessário proceder à nomeação de um novo representante.
+Com a cessação de funções do Dr. [nome], torna-se necessário proceder à nomeação de um novo representante.
 
 Assim, nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-Designar como representante efectivo do Governo no Conselho Económico e Social, em substituição do Dr. José António Vieira da Silva, o Dr. Luís Manuel Antunes Capucha.
+Designar como representante efectivo do Governo no Conselho Económico e Social, em substituição do Dr. [nome], o Dr. [nome].
 
 21 de Janeiro de 2000. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

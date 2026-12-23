@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,136 +92,136 @@ validation:
 
 Por deliberação do Conselho Directivo, de 31 de Outubro de 2007 e ao abrigo do [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, são exonerados da Função Pública, a seu pedido, com efeitos àquela data, os seguintes Funcionários Públicos do quadro de pessoal do Instituto de Emprego e Formação Profissional, IP:
 
-Arnaldo Manuel dos Reis Seguro de Matos, Técnico Profissional de 1ª Classe;
+[nome], Técnico Profissional de 1ª Classe;
 
-António João Raimundo Rodrigues, Monitor de Formação Profissional Especialista;
+[nome], Monitor de Formação Profissional Especialista;
 
-António Henrique Celeste João, Monitor de Formação Profissional Especialista;
+[nome], Monitor de Formação Profissional Especialista;
 
-António Francisco Moita da Cruz, Técnico Superior Principal;
+[nome], Técnico Superior Principal;
 
-Angelina Areal da Silva, Auxiliar de Limpeza;
+[nome], Auxiliar de Limpeza;
 
-Ana Maria de Jesus Oleiro Correia dos Santos, Técnica Superior Principal;
+[nome], Técnica Superior Principal;
 
-Ana Maria Carvalhido Testa Delgado Simões, Assistente Administrativa Especialista;
+[nome], Assistente Administrativa Especialista;
 
-Américo Augusto Silva Paulino, Conselheiro de Orientação Profissional Principal;
+[nome], Conselheiro de Orientação Profissional Principal;
 
-Alda Dias Nunes Colares, Assistente Administrativa Principal;
+[nome], Assistente Administrativa Principal;
 
-Alberto Manuel Fontes Mendes da Costa, Assessor;
+[nome], Assessor;
 
-Afonso Manuel de Magalhães, Operário Serralheiro Mecânico;
+[nome], Operário [nome];
 
-Adelaide Jorge Martins Ferreira de Morais, Assistente Administrativa Especialista;
+[nome], Assistente Administrativa Especialista;
 
-Ana Maria da Conceição da Silva Horta Pinto Martins, Assistente Administrativa Principal;
+[nome], Assistente Administrativa Principal;
 
-Domingos da Anunciação Araújo, Conselheiro de Orientação Profissional Principal;
+[nome], Conselheiro de Orientação Profissional Principal;
 
-Domingos dos Santos, Assistente Administrativo Principal;
+[nome], Assistente Administrativo Principal;
 
-Elisa Maria de Jesus da Noiva Vieira, Assistente Administrativa Especialista;
+[nome], Assistente Administrativa Especialista;
 
-Elvira Rosário Barreto Sousa Grilo, Telefonista;
+[nome], Telefonista;
 
-Emília Gabriela Gomes Lourenço Esteves Louro, Assistente Administrativa Principal;
+[nome], Assistente Administrativa Principal;
 
-Esmeralda Caçote Teló, Operadora de Reprografia;
+[nome], Operadora de Reprografia;
 
-Eulália Duarte Bessa, Assistente Administrativa Principal;
+[nome], Assistente Administrativa Principal;
 
-Fátima Isabel de Oliveira Gil Osório Mora, Técnica de Emprego Principal;
+[nome], Técnica de Emprego Principal;
 
-Fernando Tavares Costa, Técnico de Emprego de 1ª Classe;
+[nome], Técnico de Emprego de 1ª Classe;
 
-Francisco Dinis Melo Vasconcelos, Assessor Principal;
+[nome], Assessor Principal;
 
-Francisco da Luz Faustino, Motorista de Ligeiros;
+[nome], Motorista de Ligeiros;
 
-Francisco Manuel Batista Gonçalves Fagulha, Técnico Superior de 1ª Classe;
+[nome], Técnico Superior de 1ª Classe;
 
-Glória da Luz Silva Messias, Auxiliar de Limpeza;
+[nome], Auxiliar de Limpeza;
 
-Ilídio dos Santos Palas, Assistente Administrativo Principal;
+[nome], Assistente Administrativo Principal;
 
-Inocência Lopes Veiga Rodrigues, Assistente Administrativa;
+[nome], Assistente Administrativa;
 
-Isaura Rosa Pereira da Cruz Lima, Assessora de Serviço Social;
+[nome], Assessora de Serviço Social;
 
-Joana Rosa Cordeiro Capelas, Assistente Administrativa Principal;
+[nome], Assistente Administrativa Principal;
 
-José Joaquim Aleixo, Técnico de Emprego de 1ª Classe;
+[nome], Técnico de Emprego de 1ª Classe;
 
-José Luís Chambel de Brito, Técnico Profissional Principal;
+[nome], Técnico Profissional Principal;
 
-João Dias Martins, Auxiliar Administrativo;
+[nome], Auxiliar Administrativo;
 
-Jorge Rodrigues Simões Pinto, Técnico de Emprego Principal;
+[nome], Técnico de Emprego Principal;
 
-Luís Inácio Nogueira Ramos Lopes, Técnico de Emprego de 1ª Classe;
+[nome], Técnico de Emprego de 1ª Classe;
 
-Leolinda Filipa Freire Geadas Beja, Técnica de Emprego de 1ª Classe;
+[nome], Técnica de Emprego de 1ª Classe;
 
-Lucinda Robalo Martins, Assistente Administrativa Principal;
+[nome], Assistente Administrativa Principal;
 
-Lurdes Soares Gonçalves Monteirinho, Assistente Administrativa Especialista;
+[nome], Assistente Administrativa Especialista;
 
-Manuel da Costa Alves Machado, Encarregado de Pessoal Auxiliar;
+[nome], Encarregado de Pessoal Auxiliar;
 
-Manuel Tomás Gonçalves, Técnico de Emprego de 1ª Classe;
+[nome], Técnico de Emprego de 1ª Classe;
 
-Maria Adelaide Correia Barandas Gante, Assistente Administrativa Especialista;
+[nome], Assistente Administrativa Especialista;
 
-Maria Altina Vieira Azevedo Seixas, Assistente Administrativa Especialista;
+[nome], Assistente Administrativa Especialista;
 
-Maria do Céu Martins Barreiros Fernandes, Técnica Superior Principal;
+[nome], Técnica Superior Principal;
 
-Maria da Conceição Granja Vicente Gonçalves Vaz, Auxiliar Administrativa;
+[nome], Auxiliar Administrativa;
 
-Maria da Conceição Reboredo Coutinho Viana Freire Nogueira, Técnica de Emprego de 1ª Classe;
+[nome], Técnica de Emprego de 1ª Classe;
 
-Maria da Conceição Ribeiro Fialho, Assistente Administrativa Principal;
+[nome], Assistente Administrativa Principal;
 
-Maria da Luz Candeias Camacho Pimenta, Técnica de Emprego 1ª Classe;
+[nome], Técnica de Emprego 1ª Classe;
 
-Maria Daniela Bazenga Vieira Tomás Gonçalves, Técnica de Emprego de 1ª Classe;
+[nome], Técnica de Emprego de 1ª Classe;
 
-Maria do Rosário Silva, Técnica de Emprego de 1ª Classe;
+[nome], Técnica de Emprego de 1ª Classe;
 
-Maria Edite Pacheco, Técnica de Emprego de 1ª Classe;
+[nome], Técnica de Emprego de 1ª Classe;
 
-Maria Eugénia Nico Rego Gonçalves, Técnica Profissional Especialista;
+[nome], Técnica Profissional Especialista;
 
-Maria Felismina dos Santos Xarepe, Assistente Administrativa Especialista;
+[nome], Assistente Administrativa Especialista;
 
-Maria Fernanda de Castilho Monteiro Braz, Assessora;
+[nome], Assessora;
 
-Maria Gabriela de Mira Miranda, Assistente Administrativa Principal;
+[nome], Assistente Administrativa Principal;
 
-Maria Georgina Mendes Tomáz, Auxiliar Administrativa;
+[nome], Auxiliar Administrativa;
 
-Maria Helena de Matos Mariano Lourenço, Enfermeira do Trabalho Graduada;
+[nome], Enfermeira do Trabalho Graduada;
 
-Maria Isilda Oliveira da Cunha, Assistente Administrativa Especialista;
+[nome], Assistente Administrativa Especialista;
 
-Maria José Coelho Monteiro, Conselheira de Orientação Profissional Principal;
+[nome], Conselheira de Orientação Profissional Principal;
 
-Maria Josefina Inácio de Almeida Santo, Técnica de Emprego de 1ª Classe;
+[nome], Técnica de Emprego de 1ª Classe;
 
-Maria Luísa Martins Faleiro Ribeiro, Lavadeira;
+[nome], Lavadeira;
 
-Maria Manuela Martins Pinto Guimarães Rosa de Matos, Assistente Administrativa Principal;
+[nome], Assistente Administrativa Principal;
 
-Maria Máxima Severino, Assistente Administrativa;
+[nome], Assistente Administrativa;
 
-Maria Nazaré Serra, Assistente Administrativa;
+[nome], Assistente Administrativa;
 
-Maria José do Carmo Lopes Xavier, Assistente Administrativa Principal;
+[nome], Assistente Administrativa Principal;
 
-Odete Marinela Jacinto Albuquerque, Técnica Profissional Especialista;
+[nome], Técnica Profissional Especialista;
 
-Rosa da Purificação Cerqueira Alves e Castro, Assistente Administrativa Especialista.
+[nome], Assistente Administrativa Especialista.
 
 13 de Dezembro de 2007. - A Directora de Serviços de Pessoal, Isabel Maria Araújo Flor Brites Lopes.

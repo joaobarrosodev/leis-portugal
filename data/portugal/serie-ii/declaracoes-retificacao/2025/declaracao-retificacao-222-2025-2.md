@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso n.º 3093/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/3093-2025-905851745), no Diário da República, 2.ª série, n.º 23, de 3 de fevereiro de 2025, retifica-se o mesmo nos seguintes termos:
 
-«Nas suas faltas e impedimentos, o Presidente do Júri será substituído por Manuel António da Silva Santos, Diretor Científico do MIA Portugal e Professor Catedrático da Faculdade de Medicina da Universidade de Coimbra, que, em igual caso de impedimento, será substituído por João Ramalho Santos, Vice-Reitor e Professor Catedrático do Departamento de Ciências da Vida da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
+«Nas suas faltas e impedimentos, o Presidente do Júri será substituído por [nome], Diretor Científico do [nome] e Professor Catedrático da Faculdade de Medicina da Universidade de Coimbra, que, em igual caso de impedimento, será substituído por João Ramalho Santos, Vice-Reitor e Professor Catedrático do Departamento de Ciências da Vida da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
 
 deve ler-se:
 
-«Nas suas faltas e impedimentos, o Presidente do Júri será substituído por João Ramalho Santos, Vice-Reitor e Professor Catedrático do Departamento de Ciências da Vida da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, que, em igual caso de impedimento, será substituído por Manuel António da Silva Santos, Diretor Científico do MIA Portugal e Professor Catedrático da Faculdade de Medicina da Universidade de Coimbra.»
+«Nas suas faltas e impedimentos, o Presidente do Júri será substituído por João Ramalho Santos, Vice-Reitor e Professor Catedrático do Departamento de Ciências da Vida da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, que, em igual caso de impedimento, será substituído por [nome], Diretor Científico do [nome] e Professor Catedrático da Faculdade de Medicina da Universidade de Coimbra.»
 
 6 de fevereiro de 2025. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena da Silva Matos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -403,9 +405,9 @@ João Paulo Lopes Marçal Catarino, Presidente da Câmara Municipal de Proença-
 
 Pela Associação Sindical:
 
-José Alberto Valente Rocha, na qualidade de mandatário do STAL.
+[nome], na qualidade de mandatário do STAL.
 
-Guilhermina Maria Homem Bispo Leite Marques, na qualidade de mandatária do STAL.
+[nome], na qualidade de mandatária do STAL.
 
 Depositado em 03 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 366/2015, a fls. 83 do Livro n.º 1.
 

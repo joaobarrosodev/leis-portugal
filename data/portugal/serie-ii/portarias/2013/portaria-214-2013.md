@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1087396:por
 title: Portaria n.º 214/2013
 short_title: null
-summary: Classifica como monumento de interesse público a Oficina de Fundição Sineira de Granja Nova, na Estrada Nacional
-  226, Granja Nova, freguesia de Granja Nova, concelho de Tarouca, distrito de Viseu, e fixa a zona especial de proteção do
-  mesmo monumento
+summary: Classifica como monumento de interesse público a Oficina de [nome], na Estrada Nacional 226, Granja Nova, freguesia
+  de Granja Nova, concelho de Tarouca, distrito de Viseu, e fixa a zona especial de proteção do mesmo monumento
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +109,11 @@ validation:
 
 # Portaria n.º 214/2013
 
-A Oficina de Fundição Sineira de Granja Nova foi a primeira oficina sineira pré-moderna identificada e estudada em território nacional, constituindo assim um raro testemunho material de uma atividade de enorme complexidade e riqueza técnica e etnológica. Fundada no século XVI e apenas abandonada em 1947, após cerca de quatrocentos anos de laboração, a oficina inclui um forno em excelente estado de conservação, considerado o último exemplar histórico de forno de revérbero em Portugal, e um dos últimos a nível europeu. A sua instalação permanente em Granja Nova só se compreende à luz da proximidade dos importantes mosteiros de Santa Maria de Salzedas e de São João de Tarouca, onde foram igualmente identificadas estruturas de fundição sineira medievais.
+A Oficina de [nome] foi a primeira oficina sineira pré-moderna identificada e estudada em território nacional, constituindo assim um raro testemunho material de uma atividade de enorme complexidade e riqueza técnica e etnológica. Fundada no século XVI e apenas abandonada em 1947, após cerca de quatrocentos anos de laboração, a oficina inclui um forno em excelente estado de conservação, considerado o último exemplar histórico de forno de revérbero em Portugal, e um dos últimos a nível europeu. A sua instalação permanente em Granja Nova só se compreende à luz da proximidade dos importantes mosteiros de Santa Maria de Salzedas e de São João de Tarouca, onde foram igualmente identificadas estruturas de fundição sineira medievais.
 
 Embora a oficina não detenha qualidades relevantes do ponto de vista arquitetônico ou artístico, possui inestimável interesse histórico e científico, contribuindo para a compreensão das mentalidades, identidade e práticas sociais das comunidades ao longo dos séculos, bem como para o estudo do fabrico sineiro no geral, quer do ponto de vista técnico quer enquanto campo fecundo de significados mágicos e religiosos.
 
-A classificação da Oficina de Fundição Sineira de Granja Nova reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho simbólico, ao seu valor técnico e material intrínseco, ao que nele se reflete do ponto de vista da memória coletiva e à sua importância do ponto de vista da investigação histórica ou científica.
+A classificação da Oficina de [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho simbólico, ao seu valor técnico e material intrínseco, ao que nele se reflete do ponto de vista da memória coletiva e à sua importância do ponto de vista da investigação histórica ou científica.
 
 A zona especial de proteção (ZEP) tem em consideração a implantação urbano-rural do imóvel, no centro da aldeia de Granja Nova, e a sua fixação visa salvaguardar tanto os vestígios materiais da oficina como os eventuais vestígios arqueológicos no interior da propriedade, sempre garantindo a qualidade da sua envolvente próxima.
 
@@ -124,7 +125,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1º — Classificação
 
-É classificada como monumento de interesse público a Oficina de Fundição Sineira de Granja Nova, na Estrada Nacional 226, Granja Nova, freguesia de Granja Nova, concelho de Tarouca, distrito de Viseu, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É classificada como monumento de interesse público a Oficina de [nome], na Estrada Nacional 226, Granja Nova, freguesia de Granja Nova, concelho de Tarouca, distrito de Viseu, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2º — Zona especial de proteção
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 692/2024/2
 
-Por ter sido publicado com inexatidão, no Diário da República, 2.ª série, n.º 157, de 14 de agosto de 2024, o Despacho n.º 9309/2024, respeitante à renovação de comissões de serviço no IPG, por um período de 3 anos, no caso, do Mestre João Paulo de Sá Valbom, no cargo de coordenador do Centro de Informática do IPG, retifica-se que onde se lê "com efeitos a partir de 03 de setembro de 2024." deve ler-se "com efeitos a partir de 02 de julho de 2024".
+Por ter sido publicado com inexatidão, no Diário da República, 2.ª série, n.º 157, de 14 de agosto de 2024, o Despacho n.º 9309/2024, respeitante à renovação de comissões de serviço no IPG, por um período de 3 anos, no caso, do Mestre [nome], no cargo de coordenador do Centro de Informática do IPG, retifica-se que onde se lê "com efeitos a partir de 03 de setembro de 2024." deve ler-se "com efeitos a partir de 02 de julho de 2024".
 
 14 de agosto de 2024. - O Presidente do Instituto Politécnico da Guarda, Prof. Doutor Joaquim Manuel Fernandes Brigas.
 

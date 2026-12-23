@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2102/2004 - AP. - Por deliberação do conselho de administração do Hospital Distrital de Lagos de 6 de Outubro de 2004:
 
-Nuno Miguel Costa Fernandes, técnico de radiologia de 2.ª classe - nomeado definitivamente, precedido de concurso, técnico de radiologia de 1.ª classe do quadro de pessoal deste Hospital, ficando exonerado do lugar que ocupa à data da aceitação do novo lugar. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de radiologia de 2.ª classe - nomeado definitivamente, precedido de concurso, técnico de radiologia de 1.ª classe do quadro de pessoal deste Hospital, ficando exonerado do lugar que ocupa à data da aceitação do novo lugar. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 12 de Outubro de 2004. - O Conselho de Administração: (Assinaturas ilegíveis.)

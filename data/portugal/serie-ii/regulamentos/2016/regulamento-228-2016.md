@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:73798590:por
 title: Regulamento n.º 228/2016
 short_title: null
-summary: Regulamento de Utilização do Centro de Alto Rendimento de Remo do Pocinho - Vila Nova de Foz Côa
+summary: Regulamento de Utilização do Centro de Alto Rendimento de [nome] - Vila Nova de Foz Côa
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,23 +110,23 @@ validation:
 
 # Regulamento n.º 228/2016
 
-Eng. Gustavo de Sousa Duarte, Presidente da Câmara Municipal Vila Nova de Foz Côa, torna público, para cumprimento do disposto no artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que na sequência da proposta aprovada pela Câmara Municipal de Vila Nova de Foz Côa, em 19-02-2016, a Assembleia Municipal, na sessão ordinária de 26-02-2016, deliberou aprovar o de Regulamento de Utilização do Centro de Alto Rendimento de Remo do Pocinho - Vila Nova de Foz Côa, de acordo com o disposto na alínea g) do n.º 1 do artigo 25.º em conjugação com a alínea k) do n.º 1 do artigo 33.º, ambas do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, cujo período de apreciação pública foi divulgado através do aviso (extrato) n.º 110/2016, publicado no Diário da República, 2.ª série n.º 3, de 6 de janeiro de 2016.
+Eng. Gustavo de Sousa Duarte, Presidente da Câmara Municipal Vila Nova de Foz Côa, torna público, para cumprimento do disposto no artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que na sequência da proposta aprovada pela Câmara Municipal de Vila Nova de Foz Côa, em 19-02-2016, a Assembleia Municipal, na sessão ordinária de 26-02-2016, deliberou aprovar o de Regulamento de Utilização do Centro de Alto Rendimento de [nome] - Vila Nova de Foz Côa, de acordo com o disposto na alínea g) do n.º 1 do artigo 25.º em conjugação com a alínea k) do n.º 1 do artigo 33.º, ambas do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, cujo período de apreciação pública foi divulgado através do aviso (extrato) n.º 110/2016, publicado no Diário da República, 2.ª série n.º 3, de 6 de janeiro de 2016.
 
 26 de fevereiro de 2016. - O Presidente da Câmara Municipal, Eng. Gustavo de Sousa Duarte.
 
-Regulamento de utilização do Centro de Alto Rendimento de Remo do Pocinho - Vila Nova de Foz Côa
+Regulamento de utilização do Centro de Alto Rendimento de [nome] - Vila Nova de Foz Côa
 
 Introdução
 
 Atendendo a que um Centro de Alto Rendimento é uma unidade operativa que abrange um conjunto específico e diversificado de instalações, equipamentos desportivos e serviços de apoio multidisciplinar, cuja finalidade é a melhoria e otimização do rendimento desportivo, proporcionando aos praticantes de alto rendimento ou que integram seleções nacionais, as adequadas condições de preparação desportiva e de otimização da performance, incluindo-se nos aspetos referidos o treino, a investigação, a medicina, a psicologia, a fisioterapia e a nutrição, entre outras, acrescendo como missão atender prioritariamente às necessidades das federações desportivas e prosseguir objetivos tais como, detetar e potenciar talentos desportivos, possibilitar estágios, avaliar, controlar e otimizar o treino, a investigação científica e a monitorização de resultados.
 
-Serve o presente regulamento para estabelecer as condições de utilização e funcionamento do Centro de Alto Rendimento de Remo do Pocinho - Vila Nova de Foz Coa, propriedade do Município de Vila Nova de Foz Côa. Para este efeito, o presente regulamento tem como legislação habilitante o disposto no [Decreto-Lei n.º 272/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-2009-490957), de 1 de outubro, Portaria n.º 325/2010, de 16 de junho, artigo 241.º da Constituição da República Portuguesa, a [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro e de acordo com o disposto na alínea g) do n.º 1 do artigo 25.º e alínea k) do n.º 1 do artigo 33.º, ambos do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+Serve o presente regulamento para estabelecer as condições de utilização e funcionamento do Centro de Alto Rendimento de [nome] - Vila Nova de Foz Coa, propriedade do Município de Vila Nova de Foz Côa. Para este efeito, o presente regulamento tem como legislação habilitante o disposto no [Decreto-Lei n.º 272/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-2009-490957), de 1 de outubro, Portaria n.º 325/2010, de 16 de junho, artigo 241.º da Constituição da República Portuguesa, a [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro e de acordo com o disposto na alínea g) do n.º 1 do artigo 25.º e alínea k) do n.º 1 do artigo 33.º, ambos do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Objeto e âmbito de aplicação
 
-O presente regulamento estabelece as condições de utilização e funcionamento do Centro de Alto Rendimento de Remo do Pocinho - Vila Nova de Foz Côa, adiante designado CAR Remo, propriedade do Município de Vila Nova de Foz Côa.
+O presente regulamento estabelece as condições de utilização e funcionamento do Centro de Alto Rendimento de [nome] - Vila Nova de Foz Côa, adiante designado CAR Remo, propriedade do Município de Vila Nova de Foz Côa.
 
 ###### Artigo 2.º — Localização e designação
 
@@ -212,7 +214,7 @@ O horário de funcionamento é definido pela CGL, e afixado na receção do CAR 
 
 ###### Artigo 10.º — Composição das instalações
 
-O CAR Remo de Vila Nova de Foz Côa é constituído pelas seguintes instalações: área técnico-desportiva com ginásio, piscina coberta, sauna, gabinetes médicos, de fisioterapia e das equipas técnicas, auditório, campo de jogos polivalente exterior e armazém para embarcações; área residencial com quartos para duas pessoas e casa de banho privativa, lavandaria e tratamento de roupa; área social com refeitório, bar, esplanadas, salas de estar, biblioteca, sala de internet e jardim com percursos pedonais.
+O CAR [nome] de Foz Côa é constituído pelas seguintes instalações: área técnico-desportiva com ginásio, piscina coberta, sauna, gabinetes médicos, de fisioterapia e das equipas técnicas, auditório, campo de jogos polivalente exterior e armazém para embarcações; área residencial com quartos para duas pessoas e casa de banho privativa, lavandaria e tratamento de roupa; área social com refeitório, bar, esplanadas, salas de estar, biblioteca, sala de internet e jardim com percursos pedonais.
 
 ###### Artigo 11.º — Acesso às instalações
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Por ter saído com inexatidão o [Anúncio n.º 165/2023](https://diariodarepubl
 
 Assim, onde se lê:
 
-«Consulta Pública para efeitos de inscrição 'Vezeira de Vilar da Veiga' no Inventário Nacional do Património Cultural Imaterial»
+«Consulta Pública para efeitos de inscrição '[nome]' no Inventário Nacional do Património Cultural Imaterial»
 
 deve ler-se:
 
@@ -108,17 +110,17 @@ deve ler-se:
 
 E onde se lê:
 
-«No cumprimento do estabelecido no Artigo 14.º do [Decreto-Lei n.º 139/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2009-494544), de 15 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 149/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2015-69935162), de 4 de agosto, a Direção-Geral do Património Cultural vem por este meio divulgar o início ao processo de Consulta Pública sobre o projeto de decisão de inscrição da 'Vezeira de Vilar da Veiga' no Inventário Nacional do Património Cultural Imaterial.
+«No cumprimento do estabelecido no Artigo 14.º do [Decreto-Lei n.º 139/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2009-494544), de 15 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 149/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2015-69935162), de 4 de agosto, a Direção-Geral do Património Cultural vem por este meio divulgar o início ao processo de Consulta Pública sobre o projeto de decisão de inscrição da '[nome]' no Inventário Nacional do Património Cultural Imaterial.
 
 Nos termos do n.º 2 do Artigo 14.º do [Decreto-Lei n.º 139/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2009-494544), de 15 de junho, na redação dada pelo [Decreto-Lei n.º 149/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2015-69935162), de 4 de agosto, a presente consulta pública terá a duração de 30 dias.
 
-Os elementos constantes do processo de inventariação da «Vezeira de Vilar da Veiga» encontram-se disponíveis para consulta em linha através do sistema MatrizPCI
+Os elementos constantes do processo de inventariação da «[nome]» encontram-se disponíveis para consulta em linha através do sistema MatrizPCI
 
 (http://www.matrizpci.dgpc.pt/), sistema de informação de suporte ao Inventário Nacional do Património Cultural Imaterial.
 
 As observações em sede da presente consulta pública poderão ser apresentadas, de forma desmaterializada, através daquele sistema ou através de correio eletrónico para inpci@dgpc.pt, podendo igualmente, em alternativa, ser endereçadas, em correio registado, à Direção-Geral do Património Cultural, para o seguinte endereço: Palácio Nacional da Ajuda, 1349-021 Lisboa.
 
-Nos termos do disposto no n.º 1 do Artigo 15.º do [Decreto-Lei n.º 139/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2009-494544), de 15 de junho, na redação dada pelo [Decreto-Lei n.º 149/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2015-69935162), de 4 de agosto, a Direção-Geral do Património Cultural decide sobre o pedido de inventariação da 'Vezeira de Vilar da Veiga' no prazo de 120 dias após a conclusão do período da presente consulta pública.»
+Nos termos do disposto no n.º 1 do Artigo 15.º do [Decreto-Lei n.º 139/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2009-494544), de 15 de junho, na redação dada pelo [Decreto-Lei n.º 149/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2015-69935162), de 4 de agosto, a Direção-Geral do Património Cultural decide sobre o pedido de inventariação da '[nome]' no prazo de 120 dias após a conclusão do período da presente consulta pública.»
 
 deve ler-se:
 

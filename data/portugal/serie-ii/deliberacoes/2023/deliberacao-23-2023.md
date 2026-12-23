@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ O Conselho de Administração da Comissão do Mercado de Valores Mobiliários (C
 
 A) A prática de decisões expressas de não oposição e ainda de decisões de oposição fundamentadas na falta ou insuficiência de documentos instrutórios relativos a comunicações prévias sujeitas a oposição da CMVM previstas no Regime Geral dos Organismos de Investimento Coletivo, aprovado pelo [Decreto-Lei n.º 16/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2015-66384002), de 24 de fevereiro de 2015, na sua redação atual (RGOIC), no Regime Jurídico da Titularização de Créditos, aprovado pelo [Decreto-Lei n.º 453/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/453-1999-693810), de 5 de novembro, na sua versão atual (RJTC), e no Regime das Empresas de Investimento, aprovado pelo [Decreto-Lei n.º 109-H/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), de 10 de dezembro (REI), nas pessoas e com respeito às comunicações específicas a seguir identificadas:
 
-1 - Na Dra. Inês Drumond, vice-presidente do Conselho de Administração:
+1 - Na Dra. [nome], vice-presidente do Conselho de Administração:
 
 a) Aquisição potencial de participação qualificada em sociedades gestoras de organismos de investimento coletivo (SGOIC) autorizadas a gerir OICVM, tal como prevista no artigo 71.º-W do RGOIC;
 
@@ -156,7 +158,7 @@ f) Designação ou intenção de designação de membros do órgão de administr
 
 g) Alterações substanciais ao contrato de sociedade em matéria de denominação social e redução do capital social, relativos a EI, tal como previstas no artigo 15.º, n.º 4, do REI.
 
-2 - Nos dirigentes do Departamento de Supervisão Prudencial e Autorizações (DPA), Dra. Carla Rodrigues da Mãe e Dra. Sandra Lage, individualmente:
+2 - Nos dirigentes do Departamento de Supervisão Prudencial e Autorizações (DPA), Dra. [nome]. [nome], individualmente:
 
 a) Alterações relevantes aos documentos constitutivos de organismos de investimento coletivo (OIC) regulados pelo RGOIC, tal como previstas no artigo 25.º, n.º 2, do RGOIC;
 
@@ -180,7 +182,7 @@ j) Alterações subsequentes às condições da autorização de STC, excluindo 
 
 k) Alterações substanciais aos requisitos da autorização da EI, nomeadamente aos elementos apresentados nos termos da regulamentação da União relativa à autorização de EI, excluindo as alterações respeitantes ao contrato de sociedade em matéria de denominação social e redução do capital social, tal como previstas no artigo 15.º, n.º 4, do REI.
 
-B) A prática dos atos a seguir enumerados, nos dirigentes do Departamento de Supervisão Prudencial e Autorizações (DPA), Dra. Carla Rodrigues da Mãe e Dra. Sandra Lage, individualmente:
+B) A prática dos atos a seguir enumerados, nos dirigentes do Departamento de Supervisão Prudencial e Autorizações (DPA), Dra. [nome]. [nome], individualmente:
 
 1) A emissão de certidões nos termos do Regime de Acesso à Informação Administrativa e Ambiental e de Reutilização dos Documentos Administrativos («RAIA»), aprovado pela [Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), de 22 de agosto;
 
@@ -208,7 +210,7 @@ i) Emissão de certidões sobre a prática de qualquer dos atos acima referidos;
 
 j) Instrução dos procedimentos de todos os atos relativos a PAI da competência da CMVM e para a realização de audiência prévia, quando devida nos termos do Código do Procedimento Administrativo, ou a sua dispensa.
 
-C) A prática dos atos a seguir enumerados, na Diretora do Departamento de Supervisão Comportamental e do Investidor (DCI), Dra. Maria João Teixeira:
+C) A prática dos atos a seguir enumerados, na Diretora do Departamento de Supervisão Comportamental e do Investidor (DCI), Dra. [nome]:
 
 Decisões favoráveis e ainda de decisões não favoráveis fundamentadas na falta ou insuficiência de documentos instrutórios relativos aos seguintes atos previstos no Regime Jurídico dos Pacotes de Produtos de Investimento de Retalho e de Produtos de Investimento com base em Seguros (PRIIP), aprovado pela [Lei n.º 35/2018](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), de 20 de julho (RJPRIIP):
 
@@ -216,9 +218,9 @@ a) Aprovação de publicidade relativa a PRIIP, prevista no artigo 4.º, n.º 2,
 
 b) Renovação da aprovação de publicidade relativa a PRIIP, prevista no artigo 4.º, n.º 8, do RJPRIIP;
 
-D) A emissão de certidões para as quais a Comissão do Mercado de Valores Mobiliários seja competente, nos termos do Código do Imposto de Selo, aprovado pelo [Decreto-Lei n.º 287/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), de 12 de novembro na Diretora do Departamento de Supervisão Comportamental e do Investidor (DCI), Dra. Maria João Teixeira, no assessor do Conselho de Administração, Dr. Jorge Costa Santos e no Diretor do Departamento Financeiro, Patrimonial e Administrativo, Dr. Manuel Luz.
+D) A emissão de certidões para as quais a Comissão do Mercado de Valores Mobiliários seja competente, nos termos do Código do Imposto de Selo, aprovado pelo [Decreto-Lei n.º 287/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), de 12 de novembro na Diretora do Departamento de Supervisão Comportamental e do Investidor (DCI), Dra. [nome], no assessor do Conselho de Administração, Dr. [nome] e no Diretor do Departamento Financeiro, Patrimonial e Administrativo, Dr. [nome].
 
-E) A prática dos atos a seguir enumerados, no Diretor do Departamento de Supervisão de Mercados (DSM), Dr. José Manuel Barros:
+E) A prática dos atos a seguir enumerados, no Diretor do Departamento de Supervisão de Mercados (DSM), Dr. [nome]:
 
 1) Decisões sobre pedidos de dispensa do regime de transparência pré-negociação ao abrigo do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros (RMIF) e respetiva legislação europeia e nacional de desenvolvimento, que sejam objeto de propostas de parecer emitidas pela Autoridade Europeia dos Valores Mobiliários e Mercados (ESMA) e remetidas aos Estados-Membros para que se pronunciem, junto da ESMA, quanto ao teor das mesmas;
 
@@ -228,9 +230,9 @@ E) A prática dos atos a seguir enumerados, no Diretor do Departamento de Superv
 
 4) Decidir sobre os pedidos de isenção de aplicação dos limites às posições nos termos do artigo 57.º/1/§2 da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho de 15 de maio de 2014 relativa aos mercados de instrumentos financeiros (DMIF II), e respetivas normas nacionais de transposição, e do artigo 8.º do Regulamento Delegado (UE) 2017/591 da Comissão de 1 de dezembro de 2016, que complementa a Diretiva no que diz respeito às normas técnicas de regulamentação para a aplicação de limites às posições em derivados de mercadorias;
 
-5) Decidir sobre pedidos de parecer nos termos do disposto no artigo 19.º do Regulamento (UE) n.º 648/2012, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados do mercado de balcão, às contrapartes centrais e aos repositórios de transações (EMIR) no âmbito da participação da CMVM nos Colégios EMIR de Contrapartes Centrais não nacionais;
+5) Decidir sobre pedidos de parecer nos termos do disposto no artigo 19.º do Regulamento (UE) n.º 648/2012, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados do mercado de balcão, às contrapartes centrais e aos repositórios de transações (EMIR) no âmbito da participação da CMVM nos Colégios [nome] não nacionais;
 
-6) Decidir sobre as notificações de intenção de aplicação da isenção da obrigação de comunicação de contratos de derivados entre entidades que integrem o mesmo grupo, nos termos do terceiro parágrafo do n.º 1 do artigo 9.º do EMIR, com as alterações que lhe foram impostas pelo Regulamento (EU) 2019/834 do Parlamento Europeu e do Conselho de 20 de maio de 2019 que altera o EMIR no que diz respeito à obrigação de compensação, à suspensão da obrigação de compensação, aos requisitos de comunicação de informações, às técnicas de atenuação do risco para os contratos de derivados OTC não compensados através de uma contraparte central, ao registo e supervisão dos repositórios de transações e aos requisitos aplicáveis aos repositórios de transações (EMIR REFIT).
+6) Decidir sobre as notificações de intenção de aplicação da isenção da obrigação de comunicação de contratos de derivados entre entidades que integrem o mesmo grupo, nos termos do terceiro parágrafo do n.º 1 do artigo 9.º do EMIR, com as alterações que lhe foram impostas pelo Regulamento (EU) 2019/834 do Parlamento Europeu e do Conselho de 20 de maio de 2019 que altera o EMIR no que diz respeito à obrigação de compensação, à suspensão da obrigação de compensação, aos requisitos de comunicação de informações, às técnicas de atenuação do risco para os contratos de derivados OTC não compensados através de uma contraparte central, ao registo e supervisão dos repositórios de transações e aos requisitos aplicáveis aos repositórios de transações ([nome]).
 
 A presente deliberação substitui quaisquer outras disposições de delegações de poderes que regulem as mesmas matérias e produz efeitos a partir da data de publicação, considerando-se ratificados todos os atos praticados desde 1 de dezembro de 2022 em matéria abrangida pela presente delegação de poderes.
 

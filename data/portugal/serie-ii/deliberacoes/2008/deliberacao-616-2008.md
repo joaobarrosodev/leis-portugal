@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1743875:por
 title: Deliberação n.º 616/2008
 short_title: null
-summary: Transferência da enfermeira especialista Maria Ercília da Cruz Neto
+summary: Transferência da enfermeira especialista [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação de 12-12-07, do Conselho Directivo da Administração Regional de Saúde do Centro, IP:
 
-Maria Ercília da Cruz Neto, Enfermeira Especialista em Saúde Infantil e Pediátrica, pertencente ao quadro de pessoal do Hospital do Arcebispo João Crisóstomo de Cantanhede - autorizada a transferência, ao abrigo do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 07 de Dezembro, para o quadro de pessoal da Administração Regional Saúde do Centro, I.P- Centro de Saúde de Cantanhede. (Não carece de fiscalização prévia do TC.)
+[nome], Enfermeira Especialista em Saúde Infantil e Pediátrica, pertencente ao quadro de pessoal do Hospital do Arcebispo [nome] - autorizada a transferência, ao abrigo do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 07 de Dezembro, para o quadro de pessoal da Administração Regional Saúde do Centro, I.P- Centro de Saúde de Cantanhede. (Não carece de fiscalização prévia do TC.)
 
 29 de Janeiro de 2008. - O Presidente do Conselho Directivo, João Pedro Pimentel.

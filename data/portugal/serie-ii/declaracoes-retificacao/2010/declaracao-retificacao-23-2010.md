@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,19 +123,19 @@ Constituição da República Portuguesa, Código do Procedimento Administrativo,
 
 E da seguinte bibliografia:
 
-Marketing Management, Philip Kotler;
+Marketing Management, [nome];
 
 Mercator XXI, vários autores;
 
-Comunicação e Marketing, João Pinto e Castro, Editorial Verbo;
+Comunicação e Marketing, [nome], Editorial Verbo;
 
-Iniciação ao Jornalismo, Vítor Silva Lopes, Edição do Centro do Livro Brasileiro;
+Iniciação ao Jornalismo, [nome], Edição do Centro do Livro Brasileiro;
 
-A Comunicação Interna na Empresa, Vítor Alexandre, Edições Silabo;
+A Comunicação Interna na Empresa, [nome], Edições Silabo;
 
 Administração - Princípios de Gestão Empresarial, J. Donnelly; J. Ivancevich, Edições MCGraw - Hill;
 
-Imagem e Sucesso, Isabel Amaral;
+Imagem e Sucesso, [nome];
 
 Imagem Positiva, Justo VillaFañe, Edições Silabo.»
 

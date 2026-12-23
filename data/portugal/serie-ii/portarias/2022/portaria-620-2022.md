@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:187245607:por
 title: Portaria n.º 620/2022
 short_title: null
-summary: Nomeação do Capitão-de-Fragata José Manuel Varela Mendes
+summary: Nomeação do Capitão-de-Fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a) do n.º 3 do artigo 1.º, dos artigos 2.º, 5.º, 6.º e 7.º, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, o seguinte:
 
-1 - Nomear o 27189, Capitão-de-Fragata da Classe de Marinha José Manuel Varela Mendes para o cargo «121.500.001 - Oficial Analista», no Estado Mayor de la Defensa (EM Defesa), em Madrid, Espanha em substituição do 076313-G, Coronel técnico de manutenção de material aéreo Domingos Carlos Carreto Vaz, que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número], Capitão-de-Fragata da Classe de Marinha [nome] para o cargo «121.500.001 - Oficial Analista», no Estado Mayor de la Defensa (EM Defesa), em Madrid, Espanha em substituição do [número], Coronel técnico de manutenção de material aéreo [nome], que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual prorrogação ou antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

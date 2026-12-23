@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ validation:
 
 Regulamento do Município de Elvas para Atribuição de Apoios Económicos de Caráter Eventual a Pessoas em Situação de Vulnerabilidade e de Emergência Social
 
-Dr. Carlos Alexandre Henriques Saldanha, Diretor do Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 19 de outubro de 2021.
+Dr. [nome], Diretor do Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 19 de outubro de 2021.
 
 Torna público, nos termos e para efeitos do disposto no artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e do artigo 139.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o teor do Regulamento do Município de Elvas para atribuição de apoios económicos de caráter eventual a pessoas em situação de vulnerabilidade e de emergência social, aprovado pela Assembleia na sua sessão ordinária de 29 de fevereiro de 2024, sob proposta da Câmara Municipal, aprovada na reunião ordinária de 14 de fevereiro de 2024.
 

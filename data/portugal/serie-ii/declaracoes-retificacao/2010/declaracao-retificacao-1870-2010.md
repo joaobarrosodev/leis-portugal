@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1870/2010
 
-Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 167, de 27 de Agosto de 2010, o aviso n.º 17 035/2010, rectifica-se que, no ponto 19, onde se lê «1.º vogal efectivo Lic. Maria Margarida Pereira Costa Nascimento Costa, chefe de divisão da DSGM» deve ler-se «1.º vogal efectivo - licenciada Maria Margarida Pereira Costa Nascimento Costa, chefe de divisão da DSGM, que substituirá o presidente nas suas faltas e impedimentos» e onde se lê «2.º vogal suplente Aida Maria Basílio Henriques Mendes Costa, assistente técnica» deve ler-se «2.º vogal suplente - Juliana Patrícia Fróis de Oliveira, técnica superior».
+Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 167, de 27 de Agosto de 2010, o aviso n.º 17 035/2010, rectifica-se que, no ponto 19, onde se lê «1.º vogal efectivo Lic. [nome], chefe de divisão da DSGM» deve ler-se «1.º vogal efectivo - licenciada [nome], chefe de divisão da DSGM, que substituirá o presidente nas suas faltas e impedimentos» e onde se lê «2.º vogal suplente [nome], assistente técnica» deve ler-se «2.º vogal suplente - [nome], técnica superior».
 
 2 de Setembro de 2010. - O Secretário-Geral, João S. Batista.
 

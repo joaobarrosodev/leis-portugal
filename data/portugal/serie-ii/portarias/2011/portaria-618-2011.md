@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3285571:por
 title: Portaria n.º 618/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional, de 1.ª classe, ao licenciado Rogério Pereira Rodrigues
+summary: Concessão da medalha da defesa nacional, de 1.ª classe, ao licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 618/2011
 
-Louvo o Dr. Rogério Pereira Rodrigues pela forma empenhada, competente e exemplar como tem vindo a exercer as funções de inspector-geral na Inspecção-Geral da Defesa Nacional (IGDN).
+Louvo o Dr. [nome] pela forma empenhada, competente e exemplar como tem vindo a exercer as funções de inspector-geral na Inspecção-Geral da Defesa Nacional (IGDN).
 
-Sob coordenação do Dr. Rogério Rodrigues, a IGDN tem contribuído de forma relevante para, na prossecução das suas atribuições, a avaliação da legalidade e regularidade dos actos praticados pelas Forças Armadas, serviços e organismos do Ministério da Defesa Nacional, sujeitos à superintendência ou tutela do Ministério da Defesa Nacional.
+Sob coordenação do Dr. [nome], a IGDN tem contribuído de forma relevante para, na prossecução das suas atribuições, a avaliação da legalidade e regularidade dos actos praticados pelas Forças Armadas, serviços e organismos do Ministério da Defesa Nacional, sujeitos à superintendência ou tutela do Ministério da Defesa Nacional.
 
 A IGDN, através de um conjunto de auditorias técnicas, de desempenho e financeiras, tem efectuado de modo sistemático a avaliação da gestão e seus resultados, consubstanciado em relatórios de muita qualidade que submete à homologação do Ministro da Defesa Nacional.
 
-Com uma postura muito empenhada e dinâmica, o Dr. Rogério Rodrigues soube sempre corresponder às solicitações, dirigindo com grande rigor a IGDN, fazendo cumprir a sua missão de forma notável e contribuindo para a sua afirmação e consolidação.
+Com uma postura muito empenhada e dinâmica, o Dr. [nome] soube sempre corresponder às solicitações, dirigindo com grande rigor a IGDN, fazendo cumprir a sua missão de forma notável e contribuindo para a sua afirmação e consolidação.
 
-Pelo exposto, considero pois de elementar justiça expressar o meu público reconhecimento pela forma altamente meritória como o Dr. Rogério Pereira Rodrigues tem vindo a desempenhar as suas funções de inspector-geral da Defesa Nacional, com elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelo exposto, considero pois de elementar justiça expressar o meu público reconhecimento pela forma altamente meritória como o Dr. [nome] tem vindo a desempenhar as suas funções de inspector-geral da Defesa Nacional, com elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto nos artigos 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º do mesmo Regulamento, concedo a medalha da defesa nacional, de 1.ª classe, ao Dr. Rogério Pereira Rodrigues.
+Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto nos artigos 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º do mesmo Regulamento, concedo a medalha da defesa nacional, de 1.ª classe, ao Dr. [nome].
 
 16 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

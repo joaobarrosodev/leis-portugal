@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de rectificação n.º 1500/2009
 
-Por ter saído com inexactidão o despacho n.º 560/2009 (2.ª série) publicado no Diário da República, 2.ª série, n.º 107, de 3 de Junho de 2009, relativo à abertura do concurso documental de um lugar de professor associado, do Grupo de Ciências da Reabilitação Oral, subgrupo Prostodontia Fixa da Faculdade de Medicina Dentária da Universidade de Lisboa, onde se lê "Professor Doutor António Emílio Peixoto Vasconcelos Tavares, Professor Catedrático da Faculdade de Medicina da Universidade de Lisboa", deve ler-se "Professor Doutor António Emílio Peixoto Vasconcelos Tavares, Professor Catedrático da Faculdade de Medicina Dentária da Universidade de Lisboa".
+Por ter saído com inexactidão o despacho n.º 560/2009 (2.ª série) publicado no Diário da República, 2.ª série, n.º 107, de 3 de Junho de 2009, relativo à abertura do concurso documental de um lugar de professor associado, do Grupo de Ciências da Reabilitação Oral, subgrupo Prostodontia Fixa da Faculdade de Medicina Dentária da Universidade de Lisboa, onde se lê "Professor Doutor [nome], Professor Catedrático da Faculdade de Medicina da Universidade de Lisboa", deve ler-se "Professor Doutor [nome], Professor Catedrático da Faculdade de Medicina Dentária da Universidade de Lisboa".
 
 8 de Junho de 2009. - O Reitor, António Sampaio da Nóvoa.
 

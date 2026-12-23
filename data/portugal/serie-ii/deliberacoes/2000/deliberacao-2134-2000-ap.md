@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,26 +88,26 @@ Deliberação n.º 2134/2000 - AP. - Por deliberação do conselho de administra
 
 Nomeadas, precedendo concurso, para o quadro deste Hospital, para o lugar de enfermeiro, sendo rescindido o contrato administrativo de provimento a partir da posse:
 
-Cristina Maria Miranda Lopes.
+[nome].
 
-Ivone Marina Dias Neto.
+[nome].
 
-Paula Cristina Teixeira Antunes Serdoura.
+[nome].
 
-Sandra Maria da Silva Pimenta.
+[nome].
 
-António Manuel Pereira Machado - nomeado, precedendo concurso de acesso, para o lugar de técnico de 1.ª classe de fisioterapia, sendo exonerado do lugar que ocupava a partir da aceitação.
+[nome] - nomeado, precedendo concurso de acesso, para o lugar de técnico de 1.ª classe de fisioterapia, sendo exonerado do lugar que ocupava a partir da aceitação.
 
 Nomeadas, precedendo concurso, para o lugar de chefe de secção, área de admissão de doentes e contabilidade, respectivamente, sendo exoneradas do lugar que ocupavam a partir da aceitação:
 
-Maria Alcina Rodrigues Almeida Ferreira.
+[nome].
 
-Maria Irene Correia Dinis Oliveira.
+[nome].
 
 Nomeados, precedendo concurso, para o lugar de assistente de medicina interna, dedicação exclusiva (quarenta e duas horas):
 
-Manuel Jorge Martins Leão.
+[nome].
 
-Maria da Graça Moreira Gonçalves.
+[nome].
 
 22 de Novembro de 2000. - O Administrador-Delegado, Carlos Alberto.

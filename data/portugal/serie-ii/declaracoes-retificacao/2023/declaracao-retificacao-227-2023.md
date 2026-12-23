@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,19 +110,19 @@ Onde se lê:
 
 «Carreira Assistente Têcnico:
 
-1.º Coordenador Técnico - Maria Teresa da Costa Leite - posição a alterar 1, nível 14
+1.º Coordenador Técnico - [nome] - posição a alterar 1, nível 14
 
-2.º Assistente Técnico - Carminda Maria da Costa Cereja - posição a alterar 2, nível 7
+2.º Assistente Técnico - [nome] - posição a alterar 2, nível 7
 
-3.º Assistente Técnico - Ana Patricia Viegas Santos Pinho - posição a alterar 1, nível 5
+3.º Assistente Técnico - [nome] - posição a alterar 1, nível 5
 
 Carreira Assistente Operacional:
 
-1.º Assistente Operacional - Ângela Maria Rebelo Valente - posição a alterar 5, nível 5
+1.º Assistente Operacional - [nome] - posição a alterar 5, nível 5
 
-2.º Assistente Operacional - Ana Sofia Ferreira Tavares - posição a alterar 4, nível 4
+2.º Assistente Operacional - [nome] - posição a alterar 4, nível 4
 
-3.º Assistente Operacional - Vitor Manuel Pinho Costa - posição a alterar 4, nível 4
+3.º Assistente Operacional - [nome] - posição a alterar 4, nível 4
 
 A alteração de posicionamento remuneratório reporta-se a 1 de janeiro de 2022»
 
@@ -128,19 +130,19 @@ deve ler-se:
 
 «Carreira Assistente Técnico:
 
-1.º Coordenador Técnico - Maria Teresa da Costa Leite - posição a alterar 1, nível 15
+1.º Coordenador Técnico - [nome] - posição a alterar 1, nível 15
 
-2.º Assistente Técnico - Carminda Maria da Costa Cereja - posição a alterar 2, nível 8
+2.º Assistente Técnico - [nome] - posição a alterar 2, nível 8
 
-3.º Assistente Técnico - Ana Patrícia Viegas Santos Pinho - posição a alterar 1, nível 7
+3.º Assistente Técnico - [nome] - posição a alterar 1, nível 7
 
 Carreira Assistente Operacional:
 
-1.º Assistente Operacional - Ângela Maria Rebelo Valente - posição a alterar 1, nível 5
+1.º Assistente Operacional - [nome] - posição a alterar 1, nível 5
 
-2.º Assistente Operacional - Ana Sofia Ferreira Tavares - posição a alterar 1, nível 5
+2.º Assistente Operacional - [nome] - posição a alterar 1, nível 5
 
-3.º Assistente Operacional - Vítor Manuel Pinho Costa - posição a alterar 2, nível 6
+3.º Assistente Operacional - [nome] - posição a alterar 2, nível 6
 
 A alteração de posicionamento remuneratório reporta-se a 1 de janeiro de 2023.»
 

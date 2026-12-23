@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Por portaria de 01 de Outubro de 2009 de S. Ex.ª o General Chefe do Estado-Maior do Exército, ingressaram no Quadro Permanente do Serviço de Saúde - medicina dentária e foram promovidos ao posto de alferes e TENENTE, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Tenente aluno 07817902 Diana Elisa Gomes Correia 13,83
+Tenente aluno [número] [nome] 13,83
 
-Tenente aluno 03410902 Nicholas Andrew Fernandes 13,54
+Tenente aluno [número] [nome] 13,54
 
 Contam a antiguidade no posto de Alferes desde 01 de Outubro de 2007.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 668/2000. - Por deliberação de 18 de Maio de 2000 do conselho directivo:
 
-Lina Maria Ferreira Pereirinha Maduro, assistente administrativa do quadro de pessoal do Instituto de Reinserção Social, nomeada assistente administrativa principal do Instituto de Gestão Financeira da Segurança Social, precedendo concurso de provimento, ficando posicionada no escalão 1, índice 125, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa do quadro de pessoal do Instituto de Reinserção Social, nomeada assistente administrativa principal do Instituto de Gestão Financeira da Segurança Social, precedendo concurso de provimento, ficando posicionada no escalão 1, índice 125, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-22 de Maio de 2000. - O Assessor do Conselho Directivo, Rui Corrêa de Mello.
+22 de Maio de 2000. - O Assessor do Conselho Directivo, [nome].

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 256/2011
 
-Declara-se que fica sem efeito a inclusão de Ivone Ruth Melo Lopes Fernandes, coordenadora técnica do Município de Guimarães, no Diário da República, n.º 151, de 8 de Agosto de 2011 ([Aviso n.º 15550/2011](https://diariodarepublica.pt/dr/detalhe/aviso/15550-2011-1372346) da 2.ª série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], coordenadora técnica do Município de Guimarães, no Diário da República, n.º 151, de 8 de Agosto de 2011 ([Aviso n.º 15550/2011](https://diariodarepublica.pt/dr/detalhe/aviso/15550-2011-1372346) da 2.ª série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 2011-08-30. - O Vogal do Conselho Directivo, Norberto Sequeira da Rosa.
 

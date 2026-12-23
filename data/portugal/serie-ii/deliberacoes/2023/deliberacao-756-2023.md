@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 756/2023
 
-O Conselho de Administração (CA) do Centro de Formação Profissional da Reparação Automóvel (CEPRA), ao abrigo do disposto na alínea d) da cláusula VIII da secção I do capítulo II do protocolo que criou o CEPRA, homologado pela [Portaria n.º 16/88](https://diariodarepublica.pt/dr/detalhe/portaria/16-1988-583589), de 7 de janeiro, delibera delegar no Diretor, licenciado António José Ascensão Caldeira, competência para exercer os seguintes poderes:
+O Conselho de Administração (CA) do Centro de Formação Profissional da Reparação Automóvel (CEPRA), ao abrigo do disposto na alínea d) da cláusula VIII da secção I do capítulo II do protocolo que criou o CEPRA, homologado pela [Portaria n.º 16/88](https://diariodarepublica.pt/dr/detalhe/portaria/16-1988-583589), de 7 de janeiro, delibera delegar no Diretor, licenciado [nome], competência para exercer os seguintes poderes:
 
 1.00 - No âmbito da gestão corrente:
 

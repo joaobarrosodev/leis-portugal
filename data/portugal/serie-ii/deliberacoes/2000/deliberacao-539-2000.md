@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 539/2000. - Por deliberação do conselho de administração deste Hospital de 12 de Abril de 2000, foi homologada a lista de classificação final referente ao concurso interno geral de ingresso para provimento de dois lugares na categoria de enfermeiro, aberto pelo aviso publicado no Diário da República, 2.ª série, n.º 29, de 4 de Fevereiro de 2000, para lugares do quadro de pessoal deste Hospital, sendo:
 
-1.º Ângela Maria Oliveira Fardilha - 17,1 valores.
+1.º [nome] - 17,1 valores.
 
-2.º Francisco Manuel Medeiros Castro - 16,8 valores.
+2.º [nome] - 16,8 valores.
 
 Da presente lista nos termos legais há direito a recurso.
 

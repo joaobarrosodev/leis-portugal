@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Despacho conjunto n.º 872/2001. - A criação do gabinete para a elaboração e
 
 O desenvolvimento deste trabalho exigiu a prorrogação, por sucessivos períodos de um ano, do prazo previsto para o funcionamento do referido gabinete, uma vez que a rede constituída continuava a necessitar de alargamento e a integração orgânica do gabinete nas estruturas do Ministério da Educação ainda se não mostrara possível.
 
-A continuação do trabalho de reorganização dos serviços do Ministério da Educação e a publicação dos Decretos-Leis n.os [6/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-2001-338986) e [7/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2001-338987), de 18 de Janeiro, que aprovam a reorganização e revisão curriculares dos ensinos básico e secundário, exigem a prorrogação do período de vigência do gabinete da rede de bibliotecas escolares, mantendo a sua integração funcional no Instituto de Inovação Educacional António Aurélio da Costa Ferreira e atribuindo prioridade na sua actuação à consolidação da rede existente e ao alargamento do número de bibliotecas escolares das escolas secundárias, por forma a contribuir, nomeadamente, para a criação das condições necessárias à oferta, pelas escolas, dos cursos gerais e tecnológicos cujos planos de estudo entram em vigor no ano lectivo de 2002-2003.
+A continuação do trabalho de reorganização dos serviços do Ministério da Educação e a publicação dos Decretos-Leis n.os [6/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-2001-338986) e [7/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2001-338987), de 18 de Janeiro, que aprovam a reorganização e revisão curriculares dos ensinos básico e secundário, exigem a prorrogação do período de vigência do gabinete da rede de bibliotecas escolares, mantendo a sua integração funcional no Instituto de Inovação Educacional [nome] e atribuindo prioridade na sua actuação à consolidação da rede existente e ao alargamento do número de bibliotecas escolares das escolas secundárias, por forma a contribuir, nomeadamente, para a criação das condições necessárias à oferta, pelas escolas, dos cursos gerais e tecnológicos cujos planos de estudo entram em vigor no ano lectivo de 2002-2003.
 
 A presente redefinição das prioridades do gabinete e o peso das tarefas que lhe vêm sendo exigidas obriga, ainda, ao reajustamento e reforço da sua composição.
 
@@ -132,19 +134,19 @@ f) Conceber, elaborar e disseminar materiais de apoio à constituição e ao fun
 
 2 - O Gabinete funcionará até à passagem para a estrutura orgânica do Ministério da Educação das actividades de planeamento, coordenação e funcionamento regular da rede de bibliotecas escolares.
 
-3 - A coordenação do Gabinete é assegurada pela licenciada Maria Teresa do Carmo Soares Calçada.
+3 - A coordenação do Gabinete é assegurada pela licenciada [nome].
 
 3.1 - A coordenadora é apoiada pelos seguintes elementos:
 
-Licenciada Concepcion Fortuny Martorell;
+Licenciada [nome];
 
-Licenciada Maria Manuela Pargana Santos Silva;
+Licenciada [nome];
 
-Licenciada Rosa Maria Mira Canhoto Martins;
+Licenciada [nome];
 
-Licenciada Ana Bela Henriques Pereira Martins;
+Licenciada [nome];
 
-Licenciada Odília Martins Dionísio Rodrigues Baleiro.
+Licenciada [nome].
 
 3.2 - São competências da coordenadora:
 
@@ -156,7 +158,7 @@ c) Estabelecer os contactos com os vários parceiros e protagonistas do processo
 
 d) Assegurar a articulação com as direcções regionais de educação, tendo em vista o desenvolvimento e execução do processo.
 
-4 - O Gabinete depende do Ministério da Educação, que assegurará a necessária articulação com o Ministério da Cultura, e está integrado funcionalmente no Instituto de Inovação Educacional António Aurélio da Costa Ferreira, ao qual compete o apoio técnico no âmbito do planeamento e do ordenamento físico e a gestão orçamental das verbas que lhe são afectas.
+4 - O Gabinete depende do Ministério da Educação, que assegurará a necessária articulação com o Ministério da Cultura, e está integrado funcionalmente no Instituto de Inovação Educacional [nome], ao qual compete o apoio técnico no âmbito do planeamento e do ordenamento físico e a gestão orçamental das verbas que lhe são afectas.
 
 5 - O Ministério da Cultura, através do Instituto Português do Livro e das Bibliotecas, cooperará com o Gabinete, no âmbito do Programa Rede Nacional de Bibliotecas Públicas.
 

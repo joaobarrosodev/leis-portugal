@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 513/2004 (2.ª série)
 
-Edital n.º 513/2004 (2.ª série). - 1 - Nos termos do disposto no [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, torna-se público que, por despacho de 12 de Março de 2004 de Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, sob proposta do conselho directivo da Escola Superior de Saúde de Bragança, do Instituto Politécnico de Bragança, após parecer favorável do conselho científico, se encontra aberto, pelo prazo de 30 dias seguidos a partir da data da publicação do presente aviso, concurso documental para provimento de um lugar na categoria de assistente do 1.º triénio para o exercício de funções docentes na área de análises clínicas e de saúde pública das tecnologias da saúde.
+Edital n.º 513/2004 (2.ª série). - 1 - Nos termos do disposto no [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, torna-se público que, por despacho de 12 de Março de 2004 de [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, sob proposta do conselho directivo da Escola Superior de Saúde de Bragança, do Instituto Politécnico de Bragança, após parecer favorável do conselho científico, se encontra aberto, pelo prazo de 30 dias seguidos a partir da data da publicação do presente aviso, concurso documental para provimento de um lugar na categoria de assistente do 1.º triénio para o exercício de funções docentes na área de análises clínicas e de saúde pública das tecnologias da saúde.
 
 2 - A abertura do presente concurso precedeu declaração de cabimento orçamental expressamente assumida pelo dirigente máximo do serviço, nos termos do n.º 3 da [Resolução do Conselho de Ministros n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2002-158647).
 
@@ -178,12 +180,12 @@ c) Comprovativo a que se refere o artigo 2.º do [Decreto-Lei n.º 319/99](https
 
 15 - O júri tem a seguinte composição:
 
-Presidente - Professora-coordenadora Maria Zita Rodrigues Alves, docente da Escola Superior de Saúde de Bragança.
+Presidente - Professora-coordenadora [nome], docente da Escola Superior de Saúde de Bragança.
 
 Vogais:
 
-Professora-coordenadora Elisa da Conceição Durão Machado Caria, docente da Escola Superior de Tecnologia da Saúde de Lisboa.
+Professora-coordenadora [nome], docente da Escola Superior de Tecnologia da Saúde de Lisboa.
 
-Professor-adjunto Renato Danton Abreu, docente da Escola Superior de Tecnologia da Saúde de Lisboa.
+Professor-adjunto [nome], docente da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 12 de Março de 2004. - Pelo Presidente, (Assinatura ilegível.)

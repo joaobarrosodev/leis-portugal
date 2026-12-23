@@ -4,7 +4,7 @@ id: pt:dre:917093:por
 title: Deliberação n.º 346/2011
 short_title: null
 summary: Nomeação, em regime de substituição, no cargo de coordenador do Núcleo de Actividades de Transporte, da licenciada
-  Graça Maria Albuquerque Fernandes
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 Nomeação em regime de substituição
 
-Considerando a iminente vacatura do lugar de Coordenador do Núcleo de Actividades de Transporte, unidade orgânica de nível III, da Direcção Regional de Mobilidade e Transportes do Centro, por se atingir o fim do prazo de nomeação do respectivo titular, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, e pela Portaria n.º 545/2007, de 30 de Abril, delibera nomear a licenciada Graça Maria Albuquerque Fernandes para exercer aquele cargo, em regime de substituição, nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de Janeiro de 2010.
+Considerando a iminente vacatura do lugar de Coordenador do Núcleo de Actividades de Transporte, unidade orgânica de nível III, da Direcção Regional de Mobilidade e Transportes do Centro, por se atingir o fim do prazo de nomeação do respectivo titular, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, e pela Portaria n.º 545/2007, de 30 de Abril, delibera nomear a licenciada [nome] para exercer aquele cargo, em regime de substituição, nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de Janeiro de 2010.
 
 Deliberou ainda o Conselho Directivo autorizar, nos termos do n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto e pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, a opção da ora nomeada pelo seu vencimento de origem.
 
@@ -121,36 +123,10 @@ Mais deliberou o Conselho Directivo abrir concurso de recrutamento e selecção 
 
 A presente deliberação produz efeitos a partir de 01 de Fevereiro de 2011.
 
-13 de Janeiro de 2011. - O Vogal, Jorge Batista e Silva, Presidente do IMTT, I. P., nos termos do artigo 15.º do CPA.
+13 de Janeiro de 2011. - O Vogal, [nome], Presidente do IMTT, I. P., nos termos do artigo 15.º do CPA.
 
 Nota Curricular
 
-I - Dados pessoais
-
-Nome - Graça Maria Albuquerque Fernandes
-
-Data de nascimento - [data]
-
-II - Habilitações literárias
-
-Licenciatura em Engenharia Civil pela Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
-
-Pós Graduação em Transportes e Tráfego Urbano, professado no Departamento de Engenharia Civil da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
-
-Pós Graduação em Engenharia Viária, pela mesma faculdade.
-
-III - Experiência profissional:
-
-De Janeiro de 1987 a Maio de 1990, na ex Direcção dos Serviços Regionais de Hidráulica do Mondego;
-
-A 1 de Junho de 1990 inicia funções na Direcção-Geral de Transportes Terrestres, como engenheira estagiária;
-
-De 16 de Outubro de 1995 a 17 de Abril de 2005, chefe da Divisão de Exploração e Acompanhamento das Infra-Estruturas de Transportes da Delegação de Transportes do Centro.
-
-De 18 de Abril de 2005 a 31 de Outubro de 2007, directora de serviços da Delegação de Transportes do Centro.
-
-Em 1 de Novembro de 2007 nomeada informalmente coordenadora da subunidade de nível III, Núcleo de Actividades de Transporte da DRMTCentro.
-
-Por [Deliberação (extracto) n.º 1862/2008](https://diariodarepublica.pt/dr/detalhe/deliberacao-extracto/1862-2008-2511094), de 17-01-2008, publicada no D. R., n.º 132, 2.ª série de 10-07-2008, contratada em regime de comissão de serviço prevista no Código do Trabalho, após conclusão de procedimento de selecção, para o desempenho de funções de Coordenadora de Núcleo de Actividades de Transporte da Direcção Regional de Mobilidade e Transportes do Centro, com efeitos a partir de 01-02-2008.
+[…]
 
 204281996

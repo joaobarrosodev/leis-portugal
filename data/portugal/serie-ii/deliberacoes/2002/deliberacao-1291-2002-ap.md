@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,125 +88,125 @@ Deliberação n.º 1291/2002 - AP. - Por deliberação de 5 de Abril de 2002 do 
 
 Centro de Saúde de Arganil:
 
-Ana Cristina Rodrigues Simões Leandro Candeias.
+[nome].
 
-Débora Rute Lourenço Lima Paiva.
+[nome].
 
-Jorge Manuel Nogueira Fernandes.
+[nome].
 
-Lídia Maria Rodrigues Ferreira.
+[nome].
 
-Maria da Conceição Sousa Madeira.
+[nome].
 
-Maria Madalena Portugal Fidalgo.
+[nome].
 
-Rosa Maria Ribeiro Afonso.
+[nome].
 
 Centro de Saúde de Celas:
 
-Alice Maria Esteves Batista.
+[nome].
 
-Aliete Cristina Gomes Dias Pedrosa.
+[nome].
 
-Maria Dália Martins Menezes da Silva Santos.
+[nome].
 
-Maria Helena Pinheiro Almeida.
+[nome].
 
-Maria Isabel Mendes Roseiro Bento.
+[nome].
 
-Maria Teresa da Costa Silva de Jesus Moreira.
+[nome].
 
-Otília Gomes da Silva Antunes Fernandes.
+[nome].
 
-Rita Joana Vicente Figueira.
+[nome].
 
 Centro de Saúde de Góis:
 
-Alexandre José Ramos Vieira.
+[nome].
 
-Ângela Maria Fernandes Marques da Cunha.
+[nome].
 
-Cristina Maria Dias Baeta Contente.
+[nome].
 
-Fátima de Jesus Neves.
+[nome].
 
-Maria Cristina Machado Cera.
+[nome].
 
 Centro de Saúde da Lousã:
 
-Amélia Carvalho Lopes.
+[nome].
 
-Anabela Reis dos Santos Girão.
+[nome].
 
-Carlos Manuel Henriques das Neves.
+[nome].
 
-Maria Célia Rodrigues Lamas Jacinto.
+[nome].
 
-Maria Deonilde Moreira de Carvalho.
+[nome].
 
 Centro de Saúde de Miranda do Corvo:
 
-José Filomeno Albertino Taborda Costa.
+[nome].
 
-Lúcia Simões Batista França de Carvalho.
+[nome].
 
-Marta Alexandra Alvarinhas Coimbra Rodrigues Pereira Gaspar.
+[nome].
 
-Maria Manuela da Conceição João.
+[nome].
 
-Maria do Rosário Oliveira Agostinho.
+[nome].
 
-Rosa Maria Fonseca Martins Ribeiro.
+[nome].
 
 Centro de Saúde de Montemor-o-Velho:
 
-Antero dos Santos Cruz Lopes.
+[nome].
 
-Alamiro Azenha Saltão.
+[nome].
 
-Carmina Pessoa Cadima Cruz Lopes.
+[nome].
 
-Filomena Maria Lourenço Ferreira Lopes Garthe.
+[nome].
 
-Maria Madalena Oliveira Madaleno Azul Mendes.
+[nome].
 
 Centro de Saúde de Oliveira do Hospital:
 
-Célia Gomes Oliveira Santos.
+[nome].
 
-Domingos de Sá Rodrigues.
+[nome].
 
-José Artur Fernandes Pereira.
+[nome].
 
-José Carlos Martins Ferreira.
+[nome].
 
-Lídia Maria Pinto da Costa Marques.
+[nome].
 
-Maria Alice Marques Correia.
+[nome].
 
-Maria Lurdes Onofre Guilherme.
+[nome].
 
 Centro de Saúde de Penacova:
 
-José António de Jesus Coimbra.
+[nome].
 
-Paula Isabel Marques Ferreira.
+[nome].
 
-Maria Teresa Sousa Rodrigues Santos Costa.
+[nome].
 
-Maria Teresa Rodrigues Simões.
+[nome].
 
 Centro de Saúde de Vila Nova Poiares:
 
-António Figueiredo dos Santos.
+[nome].
 
-Bertilde Maria da Cruz Pereira Alves.
+[nome].
 
-Jaime José Oliveira Pereirinha.
+[nome].
 
-Maria João Flórido Almeida Santos.
+[nome].
 
-Nuno Filipe Gameiro Silva Girão.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

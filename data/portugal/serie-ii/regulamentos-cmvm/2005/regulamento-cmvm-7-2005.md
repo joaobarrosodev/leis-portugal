@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ Introduzem-se agora modificações intercalares não conflituantes com o process
 
 Pretendeu-se que as alterações não acarretem para os intermediários custos adicionais injustificados.
 
-Assim, depois de submetido o projecto de regulamento a consulta pública e depois de ouvidas a Associação Portuguesa de Bancos, a Associação das Sociedades Corretoras e Financeiras de Corretagem e a Associação das Sociedades Gestoras de Fundos de Investimento, de Pensões e de Patrimónios, ao abrigo do disposto nos artigos 318.º, 319.º e 320.º do Código dos Valores Mobiliários, o conselho directivo da CMVM aprovou o seguinte regulamento:
+Assim, depois de submetido o projecto de regulamento a consulta pública e depois de ouvidas a Associação Portuguesa de Bancos, a Associação das Sociedades [nome] e a Associação das Sociedades Gestoras de Fundos de Investimento, de Pensões e de Patrimónios, ao abrigo do disposto nos artigos 318.º, 319.º e 320.º do Código dos Valores Mobiliários, o conselho directivo da CMVM aprovou o seguinte regulamento:
 
 ###### Artigo 1.º — Normas alteradas
 

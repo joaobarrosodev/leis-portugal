@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1200/2006
 
-Por deliberação de 11 de Julho de 2006 do conselho de administração deste Hospital, foi Carlos Alberto Pereira Alexandre nomeado definitivamente, precedendo avaliação curricular, na categoria de assistente graduado de otorrinolaringologia, da carreira médica hospitalar, do quadro de pessoal do Hospital Garcia de Orta, E. P. E., aprovado pelas Portarias n.os 754/94, de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, 988/2000, de 14 de Outubro, e 1374/2002, de 22 de Outubro, em regime de trabalho sem dedicação exclusiva, de trinta e cinco horas semanais.
+Por deliberação de 11 de Julho de 2006 do conselho de administração deste Hospital, foi [nome] nomeado definitivamente, precedendo avaliação curricular, na categoria de assistente graduado de otorrinolaringologia, da carreira médica hospitalar, do quadro de pessoal do Hospital Garcia de Orta, E. P. E., aprovado pelas Portarias n.os 754/94, de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, 988/2000, de 14 de Outubro, e 1374/2002, de 22 de Outubro, em regime de trabalho sem dedicação exclusiva, de trinta e cinco horas semanais.
 
 6 de Agosto de 2006. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

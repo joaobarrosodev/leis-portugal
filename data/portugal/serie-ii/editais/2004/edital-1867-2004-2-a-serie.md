@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,12 +146,12 @@ d) Ter realizado estudos na área de modelação de propagação de frentes de f
 
 11 - Júri do concurso:
 
-Presidente - Prof. Doutor António Rui de Almeida Figueiredo, professor associado do Departamento de Engenharia Mecânica da Universidade de Coimbra.
+Presidente - Prof. [nome], professor associado do Departamento de Engenharia Mecânica da Universidade de Coimbra.
 
 Vogais efectivos:
 
-Mestre Raquel Pinho Ferreira Guiné, professora-adjunta de nomeação definitiva do Departamento de Engenharia das Indústrias Agro-Alimentares.
+Mestre [nome], professora-adjunta de nomeação definitiva do Departamento de Engenharia das Indústrias Agro-Alimentares.
 
-Prof.ª Doutora Dulcineia Maria de Sousa Ferreira, professora-adjunta de nomeação definitiva do Departamento de Engenharia das Indústrias Agro-Alimentares.
+Prof.ª [nome], professora-adjunta de nomeação definitiva do Departamento de Engenharia das Indústrias Agro-Alimentares.
 
 18 de Outubro de 2004. - O Presidente, João Pedro de Barros.

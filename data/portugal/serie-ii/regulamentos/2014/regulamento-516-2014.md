@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -300,13 +302,13 @@ O presente regulamento poderá ser revisto decorridos dois anos após a sua apro
 
 ###### Artigo 21.º — Disposições transitórias
 
-1 - O Diretor do Programa no 1.º Quadriénio é o Diretor do contrato com a Fundação para a Ciência e Tecnologia, o Professor Doutor Rodrigo Ferrão de Paiva Martins.
+1 - O Diretor do Programa no 1.º Quadriénio é o Diretor do contrato com a Fundação para a Ciência e Tecnologia, o Professor Doutor [nome].
 
 2 - A Coordenação da 1.ª Edição é da responsabilidade da Universidade Proponente do Programa, a Universidade Nova de Lisboa.
 
-3 - A constituição da Comissão Diretiva do Programa no 1.º Quadriénio é a que se encontra aprovada pela Fundação para a Ciência e a Tecnologia: Ana Maria Pires Pinto (UM), Luís Filipe Malheiros de Freitas Ferreira (UP), Joaquim Manuel Vieira (UA), Maria Teresa Freire Vieira (UC), Rui Alberto Lopes Miguel (UBI), Rui Mário Correia da Silva Vilar (UL) e Maria Teresa Varanda Cidade (UNL).
+3 - A constituição da Comissão Diretiva do Programa no 1.º Quadriénio é a que se encontra aprovada pela Fundação para a Ciência e a Tecnologia: [nome] (UM), [nome] (UP), [nome] (UA), [nome] (UC), [nome] (UBI), [nome] (UL) e [nome] (UNL).
 
-4 - A constituição da Comissão Consultiva Internacional do Programa no 1.º Quadriénio é a que se encontra aprovada pela Fundação para a Ciência e a Tecnologia: Jean Etourneau (Univ. Bordéus), Francesco Priolo (Univ. Catânia) e Ehrenfried Zschech (Fraunhofer Inst., Dresden).
+4 - A constituição da Comissão Consultiva Internacional do Programa no 1.º Quadriénio é a que se encontra aprovada pela Fundação para a Ciência e a Tecnologia: [nome] (Univ. Bordéus), [nome] (Univ. Catânia) e [nome] (Fraunhofer Inst., Dresden).
 
 5 - O presente regulamento entra, provisoriamente, em vigor a partir da data da sua aprovação pela Comissão Diretiva e Diretor do Programa.
 

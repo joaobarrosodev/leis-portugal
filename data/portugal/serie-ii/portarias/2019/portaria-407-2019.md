@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 407/2019
 
-Considerando que o Estado-Maior General das Forças Armadas pretende lançar um procedimento para a aquisição de serviços de impressão e afins, em regime de outsourcing, para assegurar de forma integrada um serviço de cópia, impressão e digitalização centralizada de documentos para a rede do Estado-Maior-General das Forças Armadas, onde se incluem as instalações do Reduto Gomes Freire, do Comando Operacional dos Açores, do Campus de Saúde Militar, para um período de 36 meses;
+Considerando que o Estado-Maior General das Forças Armadas pretende lançar um procedimento para a aquisição de serviços de impressão e afins, em regime de outsourcing, para assegurar de forma integrada um serviço de cópia, impressão e digitalização centralizada de documentos para a rede do Estado-Maior-General das Forças Armadas, onde se incluem as instalações do [nome], do Comando Operacional dos Açores, do Campus de Saúde Militar, para um período de 36 meses;
 
 Considerando que a referida contratação dos serviços tem execução financeira por mais do que um ano económico, e que a assunção do compromisso plurianual está sujeita a autorização prévia por decisão conjunta dos membros do Governo responsáveis pela área das finanças e da tutela;
 

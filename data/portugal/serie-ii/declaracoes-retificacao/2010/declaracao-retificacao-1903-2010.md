@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n
 
 Centro de Saúde de S. João
 
-João Carlos Lopes Penim Marques.»
+[nome].»
 
 deve ler-se:
 
@@ -99,7 +101,7 @@ deve ler-se:
 
 Centro de Saúde de S. João
 
-José Carlos Lopes Penim Marques.»
+[nome].»
 
 29 de Julho de 2010. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

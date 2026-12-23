@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Retificação do conteúdo do [Aviso n.º 21650/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/21650-2024-889313095), de 30 de setembro
 
-No sumário do [Aviso n.º 21650/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/21650-2024-889313095), de 30 de setembro, publicado no Diário da República, 2.ª série, n.º 189, de 30 de setembro de 2024, onde se lê «Divulga a instauração de processo disciplinar-processo de contraordenação de Bruno Ramos» deve ler-se «Divulga a instauração de processo disciplinar instaurado a Bruno Filipe Rei da Silva Ramos».
+No sumário do [Aviso n.º 21650/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/21650-2024-889313095), de 30 de setembro, publicado no Diário da República, 2.ª série, n.º 189, de 30 de setembro de 2024, onde se lê «Divulga a instauração de processo disciplinar-processo de contraordenação de [nome]» deve ler-se «Divulga a instauração de processo disciplinar instaurado a [nome]».
 
 22 de outubro de 2024. - A Presidente da Câmara Municipal, Maria Clara Silva.
 

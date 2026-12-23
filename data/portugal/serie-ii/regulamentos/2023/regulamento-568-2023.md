@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,7 +204,7 @@ i) Representantes de 3 entidades com atividade no setor de apoio social e de 1 a
 
 j) Um representante do Agrupamento de Escolas de Arruda dos Vinhos, designado pelo diretor do agrupamento;
 
-k) Um representante do Externato João Alberto Faria, indicado pelos responsáveis do estabelecimento;
+k) Um representante do [nome], indicado pelos responsáveis do estabelecimento;
 
 l) Um representante dos setores económicos com maior representatividade no município;
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:838307461:por
 title: Portaria n.º 139/2024
 short_title: null
-summary: Nomeação do Tenente-Coronel Hugo José Duarte Ferreira para o cargo «OJN OICR 0010 - Section Head (Information Requirements
-  Management)», no HQ Allied Joint Force Command Brunssum (JFCBS), em Brunssum, Países Baixos
+summary: Nomeação do Tenente-Coronel [nome] para o cargo «[nome] 0010 - Section Head (Information Requirements Management)»,
+  no HQ Allied Joint Force Command Brunssum (JFCBS), em Brunssum, Países Baixos
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a) do n.º 3 do artigo 1.º e dos artigos 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, na sua redação atual, o seguinte:
 
-1 - Nomear o 34184793 TCOR INF Hugo José Duarte Ferreira para o cargo «OJN OICR 0010 - Section Head (Information Requirements Management)», no HQ Allied Joint Force Command Brunssum (JFCBS), em Brunssum, Países Baixos, em substituição do 14170089 TCOR INF Jorge Manuel Varanda Pinto, que é exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número] TCOR INF [nome] para o cargo «[nome] 0010 - Section Head (Information Requirements Management)», no HQ Allied Joint Force Command Brunssum (JFCBS), em Brunssum, Países Baixos, em substituição do [número] TCOR INF [nome], que é exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

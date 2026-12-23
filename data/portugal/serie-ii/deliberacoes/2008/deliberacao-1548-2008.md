@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E.P.E., de 08/05/2008:
 
-Autorizada a licença sem vencimento de longa duração nos termos do n.º 1 do artigo 78 do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777) de 31/03, ao Assistente Administrativo António Alexandre Pinto Rodrigues, com efeitos a 19/05/2008
+Autorizada a licença sem vencimento de longa duração nos termos do n.º 1 do artigo 78 do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777) de 31/03, ao Assistente Administrativo [nome], com efeitos a 19/05/2008
 
 27 de Maio de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

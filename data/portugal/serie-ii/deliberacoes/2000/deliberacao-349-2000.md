@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ a) Valor - 13 291 537$00;
 
 b) Forma de atribuição - concurso limitado sem publicação de anúncio;
 
-c) Adjudicatário - Antero Alves de Paiva - Sociedade de Construções, Lda.
+c) Adjudicatário - [nome] - Sociedade de Construções, Lda.
 
 4 - Remodelação do pavimento do parque de estacionamento do Centro de Saúde de Bragança:
 
@@ -126,7 +128,7 @@ a) Valor - 4 742 000$00;
 
 b) Forma de atribuição - ajuste directo com consulta;
 
-c) Adjudicatário - A. Gonçalves, Lda.
+c) Adjudicatário - [nome], Lda.
 
 6 - Ampliação das redes de cablagens eléctricas e informáticas do Centro de Saúde de Vinhais:
 
@@ -134,7 +136,7 @@ a) Valor - 996 774$00;
 
 b) Forma de atribuição - ajuste directo com consulta;
 
-c) Adjudicatário - A. Gonçalves, Lda.
+c) Adjudicatário - [nome], Lda.
 
 7 - Remodelação para instalação do autoclave no Centro de Saúde de Torre de Moncorvo:
 
@@ -142,7 +144,7 @@ a) Valor - 499 000$00;
 
 b) Forma de atribuição - ajuste directo com consulta;
 
-c) Adjudicatário - Antero Alves de Paiva - Sociedade de Construções, Lda.
+c) Adjudicatário - [nome] - Sociedade de Construções, Lda.
 
 8 - Fornecimento e montagem de redes de cabos para terminais de computadores para a Extensão de Saúde de Torre D. Chama:
 
@@ -150,7 +152,7 @@ a) Valor - 494 000$00;
 
 b) Forma de atribuição - ajuste directo;
 
-c) Adjudicatário - A. Gonçalves, Lda.
+c) Adjudicatário - [nome], Lda.
 
 9 - Fornecimento e montagem de redes de cabos para terminais de computadores para a Extensão de Saúde de Sendim:
 
@@ -158,7 +160,7 @@ a) Valor - 467 257$00;
 
 b) Forma de atribuição - ajuste directo;
 
-c) Adjudicatário - A. Gonçalves, Lda.
+c) Adjudicatário - [nome], Lda.
 
 10 - Remodelação da instalação eléctrica para instalação do autoclave no Centro de Saúde de Torres de Moncorvo:
 
@@ -166,7 +168,7 @@ a) Valor - 420 100$00;
 
 b) Forma de atribuição - ajuste directo;
 
-c) Adjudicatário - A. Gonçalves, Lda.
+c) Adjudicatário - [nome], Lda.
 
 11 - Ampliação das redes de cablagens eléctricas e informáticas do Centro de Saúde de Torre de Moncorvo:
 
@@ -174,7 +176,7 @@ a) Valor - 373 080$00;
 
 b) Forma de atribuição - ajuste directo;
 
-c) Adjudicatário - A. Gonçalves, Lda.
+c) Adjudicatário - [nome], Lda.
 
 12 - Ampliação das redes de cablagens eléctricas e informáticas do Centro de Saúde de Alfândega da Fé:
 
@@ -182,7 +184,7 @@ a) Valor - 313 186$00;
 
 b) Forma de atribuição - ajuste directo;
 
-c) Adjudicatário - A. Gonçalves, Lda.
+c) Adjudicatário - [nome], Lda.
 
 13 - Ampliação das redes de cablagens eléctricas e informáticas do Centro de Saúde de Freixo de Espada à Cinta:
 
@@ -190,7 +192,7 @@ a) Valor - 195 304$00;
 
 b) Forma de atribuição - ajuste directo;
 
-c) Adjudicatário - A. Gonçalves, Lda.
+c) Adjudicatário - [nome], Lda.
 
 14 - Ampliação das redes de cablagens eléctricas e informáticas do Centro de Saúde de Mirandela:
 
@@ -198,7 +200,7 @@ a) Valor - 79 176$00;
 
 b) Forma de atribuição - ajuste directo;
 
-c) Adjudicatário - A. Gonçalves, Lda.
+c) Adjudicatário - [nome], Lda.
 
 15 - Ampliação das redes de cablagens eléctricas e informáticas da Extensão de Saúde de Carviçais:
 
@@ -206,7 +208,7 @@ a) Valor - 75 602$00;
 
 b) Forma de atribuição - ajuste directo;
 
-c) Adjudicatário - A. Gonçalves, Lda.
+c) Adjudicatário - [nome], Lda.
 
 Data de envio para publicação no Diário da República - 22 de Março de 2000.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1276/2002 - AP. - Por deliberação de 26 de Abril de 2002 do conselho de administração:
 
-Agostinho Vicente Afonso Sanches, chefe de serviço e actual director do serviço de anatomia patológica - autorizado o exercício do regime de dedicação exclusiva (quarenta e duas horas semanais), com efeitos a partir de 1 de Maio de 2002.
+[nome], chefe de serviço e actual director do serviço de anatomia patológica - autorizado o exercício do regime de dedicação exclusiva (quarenta e duas horas semanais), com efeitos a partir de 1 de Maio de 2002.
 
 3 de Maio de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

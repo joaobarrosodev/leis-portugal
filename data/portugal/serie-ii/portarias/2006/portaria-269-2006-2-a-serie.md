@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ Portaria n.º 269/2006 (2.ª série). - Por portaria de 14 de Dezembro de 2005 d
 
 ... Classificação - Valores
 
-ALF 15761500, Fernando José Cruz Caetano Pires ... 12,94
+ALF [número], [nome] ... 12,94
 
-ALF 18051700, Nuno Ricardo da Gama Vieira F. de Castro ... 12,59
+ALF [número], [nome] ... 12,59
 
-ALF 02371699, Sérgio Américo Fernandes Enes ... 12,36
+ALF [número], [nome] ... 12,36
 
-ALF 07752400, Ana Cristina Genebra Soares Garrinhas ... 12,34
+ALF [número], [nome] ... 12,34
 
 Estes oficiais contam a antiguidade do novo posto desde 1 de Outubro de 2005, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

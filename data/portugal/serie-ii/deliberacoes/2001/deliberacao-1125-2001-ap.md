@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1125/2001 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 16 de Maio de 2001:
 
-Teresa Aurora Bonito Loupa da Silva e Vítor Sérgio Gonçalves de Oliveira Matoso, técnicos de radiologia de 2.ª classe do quadro do Hospital de Santa Marta, em regime de tempo completo (trinta e cinco horas semanais) - promovidos a técnicos de radiologia de 1.ª classe, do quadro do mesmo Hospital, em regime de tempo completo (trinta e cinco horas semanais), considerando-se exonerados da anterior categoria, a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnicos de radiologia de 2.ª classe do quadro do Hospital de Santa Marta, em regime de tempo completo (trinta e cinco horas semanais) - promovidos a técnicos de radiologia de 1.ª classe, do quadro do mesmo Hospital, em regime de tempo completo (trinta e cinco horas semanais), considerando-se exonerados da anterior categoria, a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 18 de Maio de 2001. - A Administradora-Delegada, Isabel Pinto Monteiro.

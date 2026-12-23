@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -75,12 +77,12 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:numero:resolucao:22/94
-  label: EXONERADO ABEL FERNANDO VINAGRE E SILVA PELA RES 22/94IIS DA PCM DE 28-JUL DR.IIS [186] DE 12/AGO/1994.
+  label: EXONERADO [nome] PELA RES 22/94IIS DA PCM DE 28-JUL DR.IIS [186] DE 12/AGO/1994.
   source: null
   date: '1994-08-12'
 - type: amended_by
   target: pt:dre:3273789:por
-  label: "Exonerado José Casimiro dos santos Espinha pela RES.34/97(2ªSÉRIE).1997.05.21.PCM DR.IIS [134] DE 12/JUN/1997\0\0"
+  label: "Exonerado [nome] dos santos Espinha pela RES.34/97(2ªSÉRIE).1997.05.21.PCM DR.IIS [134] DE 12/JUN/1997\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/34-1997-3273789
   date: '1997-05-21'
 article_structure:

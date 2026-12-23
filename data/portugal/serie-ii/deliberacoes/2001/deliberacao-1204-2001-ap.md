@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,22 +86,22 @@ validation:
 
 Deliberação n.º 1204/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 31 de Maio de 2001, foram nomeados, precedendo concurso, assistentes administrativos especialistas da carreira do pessoal administrativo os seguintes funcionários:
 
-António Fernando Maia Leite Carvalho.
+[nome].
 
-António José Teixeira Dias.
+[nome].
 
-Filomena Martins Leitão Ribeiro.
+[nome].
 
-Lucinda Fátima Cerqueira Teixeira Carvalho.
+[nome].
 
-Maria de Fátima Monteiro Pereira.
+[nome].
 
-Maria Helena Dias Coelho.
+[nome].
 
-Maria Isabel Oliveira Mesquita Fernandes Soares.
+[nome].
 
-Maria José Peres Machado.
+[nome].
 
-Mário Carvalho Dinis.
+[nome].
 
 31 de Maio de 2001. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

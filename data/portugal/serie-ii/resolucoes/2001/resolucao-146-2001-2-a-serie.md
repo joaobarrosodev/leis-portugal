@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,15 +80,14 @@ relationships:
   date: '2005-06-05'
 - type: amended_by
   target: pt:dre:983084:por
-  label: "Renovadas as nomeações do Prof. Doutor Filipe Duarte Branco da Silva Santos, do Prof. Doutor João Manuel Dias dos\
-    \ Santos Pereira e do Prof. Doutor Luís Eugénio Caldas Veiga da Cunha, pela RES.31/2008.12.09.2008.PCM, DR.IIS [177] de\
+  label: "Renovadas as nomeações do Prof. [nome], do Prof. [nome]. [nome], pela RES.31/2008.12.09.2008.PCM, DR.IIS [177] de\
     \ 12.09.2008\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/31-2008-983084
   date: '2008-09-12'
 - type: amended_by
   target: pt:dre:73631652:por
-  label: Renovada a comissão de serviço de Filipe Duarte Branco da Silva Santos e Luís Eugénio Caldas Veiga da Cunha pelo(a)
-    Resolução n.º 5/2016 - Diário da República n.º 34/2016, Série II de 2016-02-18
+  label: Renovada a comissão de serviço de [nome] pelo(a) Resolução n.º 5/2016 - Diário da República n.º 34/2016, Série II
+    de 2016-02-18
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/5-2016-73631652
   date: '2016-02-18'
 - type: cites
@@ -117,13 +118,13 @@ Resolução n.º 146/2001 (2.ª série). - Pelo [Decreto-Lei n.º 221/97](https:
 
 Através da [Resolução do Conselho de Ministros n.º 50/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/50-1998-175354) (2.ª série), publicada em 14 de Abril de 1998, foram designados os elementos do Conselho Nacional do Ambiente e do Desenvolvimento Sustentável a que se reporta a alínea b) do artigo 3.º do [Decreto-Lei n.º 221/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1997-195800), de 20 de Agosto.
 
-Considerando que seis desses elementos - Dr. António Leal da Costa Lobo, Prof. Doutor Filipe Duarte Branco da Silva Santos, Prof. Doutor Manuel Victor Moreira Martins, Dr. Mário Salgado Baptista Coelho, Prof. Doutor José Manuel Domingos Pereira Miguel e Prof. Engenheiro Pedro Jorge Cravo de Aguiar Pinto - cessaram o seu mandato;
+Considerando que seis desses elementos - Dr. [nome], Prof. [nome], Prof. [nome], Dr. [nome], Prof. [nome]. Engenheiro [nome] - cessaram o seu mandato;
 
 Assim:
 
 Nos termos das alíneas e) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Designar, ao abrigo da alínea b) do artigo 3.º do [Decreto-Lei n.º 221/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1997-195800), de 20 de Agosto, o Prof. Doutor Filipe Duarte Branco da Silva Santos, o Prof. Doutor Manuel Victor Moreira Martins, o Prof. Doutor Victor Manuel da Silva Santos, o Prof. Doutor José Manuel Lage Campelo Calheiros, o Prof. Doutor João Manuel Dias dos Santos Pereira e o Prof. Doutor Luís Eugénio Caldas Veiga da Cunha elementos do Conselho Nacional do Ambiente e do Desenvolvimento Sustentável.
+1 - Designar, ao abrigo da alínea b) do artigo 3.º do [Decreto-Lei n.º 221/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1997-195800), de 20 de Agosto, o Prof. [nome], o Prof. [nome], o Prof. [nome], o Prof. [nome], o Prof. [nome] e o Prof. [nome] elementos do Conselho Nacional do Ambiente e do Desenvolvimento Sustentável.
 
 2 - A presente resolução produz efeitos a partir da data da sua publicação.
 

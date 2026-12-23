@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,16 +98,16 @@ Quadro de Oficiais TMMEL
 
 Tenente-coronel:
 
-MAJ TMMEL ADCN 045143-G, José António Lopes da Fonseca, GNS.
+MAJ TMMEL ADCN [número], [nome], GNS.
 
-MAJ TMMEL Q 045164-K, António Manuel Pereira Geraldes, CME.
+MAJ TMMEL Q [número], [nome], CME.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TMMEL 035838-L, Carlos Mendes da Silva, verificada em 21 de Dezembro de 2010.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TMMEL [número], [nome], verificada em 21 de Dezembro de 2010.
 
 Contam a antiguidade e os efeitos administrativos desde 21 de Dezembro de 2010.
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de Outubro.
 
-Alfragide, 21 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Alfragide, 21 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204128232

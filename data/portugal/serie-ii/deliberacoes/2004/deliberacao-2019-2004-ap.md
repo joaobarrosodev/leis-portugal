@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2019/2004 - AP. - Por despacho do Secretário de Estado Adjunto do Ministro da Saúde de 24 de Junho de 2004:
 
-Prof. Doutor Luís Manuel de Almeida Nunes, chefe de serviço da carreira médica hospitalar, do quadro do Hospital de D. Estefânia - autorizado o pedido de acumulação de funções, num total de nove horas semanais, com a Faculdade de Ciências Médicas da Universidade Nova de Lisboa, nos termos do disposto no n.º 1 e na alínea d) do n.º 3 do artigo 16.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro.
+Prof. [nome], chefe de serviço da carreira médica hospitalar, do quadro do Hospital de D. Estefânia - autorizado o pedido de acumulação de funções, num total de nove horas semanais, com a Faculdade de Ciências Médicas da Universidade Nova de Lisboa, nos termos do disposto no n.º 1 e na alínea d) do n.º 3 do artigo 16.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro.
 
 30 de Setembro de 2004. - Pelo Conselho de Administração, o Vogal Executivo, Sentieiro de Almeida.

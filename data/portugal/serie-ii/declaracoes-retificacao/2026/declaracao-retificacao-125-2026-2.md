@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-«Designação da licenciada Maria Luzia Meireles Coelho em comissão de serviço pelo período de três anos, renovável, no cargo de diretora de serviços de Fiscalização deste instituto.»
+«Designação da licenciada [nome] em comissão de serviço pelo período de três anos, renovável, no cargo de diretora de serviços de Fiscalização deste instituto.»
 
 deve ler-se:
 
-«Renovação da comissão de serviço da licenciada Maria Luzia Meireles Coelho, no cargo de diretora de Serviços de Fiscalização deste instituto.»
+«Renovação da comissão de serviço da licenciada [nome], no cargo de diretora de Serviços de Fiscalização deste instituto.»
 
 9 de fevereiro de 2026. - O Conselho Diretivo: João Jesus Caetano, presidente - Pedro Miguel Silva, vogal.
 

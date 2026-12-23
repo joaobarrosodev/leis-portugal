@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 305/2000 (2.ª série)
 
-Portaria n.º 305/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada que o candidato licenciado em Medicina 7100100, João Pedro Vieira Branco, seja aumentado ao efectivo da Marinha e graduado no posto de subtenente, a contar de 20 de Janeiro de 2000, de harmonia com o disposto no n.º 23.º da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, data a partir da qual lhe são devidos os respectivos vencimentos, de acordo com o n.º 2 do artigo 68.º do EMFAR, ficando colocado no 1.º escalão do respectivo posto de graduação.
+Portaria n.º 305/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada que o candidato licenciado em Medicina [número], [nome], seja aumentado ao efectivo da Marinha e graduado no posto de subtenente, a contar de 20 de Janeiro de 2000, de harmonia com o disposto no n.º 23.º da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, data a partir da qual lhe são devidos os respectivos vencimentos, de acordo com o n.º 2 do artigo 68.º do EMFAR, ficando colocado no 1.º escalão do respectivo posto de graduação.
 
 15 de Fevereiro de 2000. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Veira Matias, almirante.

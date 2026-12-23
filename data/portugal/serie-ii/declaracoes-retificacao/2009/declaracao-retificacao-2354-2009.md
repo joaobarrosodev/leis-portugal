@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -235,29 +237,29 @@ A bibliografia e a legislação a utilizar serão as seguintes:
 
 Bibliografia
 
-Portugal. Constituição - Constituição da República Portuguesa - Comentada. Coment. por Marcelo Rebelo de Sousa e José de Melo Alexandrino. Lisboa: Lex, 2000;
+Portugal. Constituição - Constituição da República Portuguesa - Comentada. Coment. por [nome]. Lisboa: Lex, 2000;
 
 União Europeia 2002 - versões compiladas do Tratado da União Europeia e do Tratado Que Institui a Comunidade Europeia (http://europa.eu/eur-lex/pri/pt/oj/dat/2002/c_325/c_32520021224pt00010184.pdf );
 
-Amaral, Diogo Freitas do - Curso de Direito Administrativo. 2.ª ed., Coimbra, Almedina, imp. 2003, vol. 1, pp. 210-547;
+[nome], [nome] do - Curso de Direito Administrativo. 2.ª ed., Coimbra, Almedina, imp. 2003, vol. 1, pp. 210-547;
 
-Portugal. Leis, decretos, etc. - Código do Procedimento Administrativo - Anotado. Anot. por Diogo Freitas do Amaral (et al.), 4.ª ed., Coimbra: Almedina, 2003. Pt. 1-3, pp. 31-210;
+Portugal. Leis, decretos, etc. - Código do Procedimento Administrativo - Anotado. Anot. por [nome] (et al.), 4.ª ed., Coimbra: Almedina, 2003. Pt. 1-3, pp. 31-210;
 
-Tavares, Luís Valadares, 2005 - O Novo Quadro Legal da AP: Inovação e Mudança Cultural. Oeiras, Instituto Nacional de Administração;
+Tavares, [nome], 2005 - O Novo Quadro Legal da AP: Inovação e Mudança Cultural. Oeiras, Instituto Nacional de Administração;
 
 Fontaine, Pascal 2007 - A Europa em 12 Lições, Luxemburgo, Serviço das Publicações Oficiais das Comunidades Europeias, 2007 (http://ec.europa.eu/publications/booklets/eu_glance/60/pt.pdf);
 
 United Nations General Assembly, 1987 - Report of the World Commission on Environment and Development «Our Common Future» (http://daccessdds.un.org/doc/UNDOC/GEN/N87/184/67/IMG/N8718467.pdf?OpenElemen t);
 
-United Nations 1992: Rio Declaration on Environment and Development (http://www.un.org/documents/ga/conf151/aconf15126-1annex1.htm);
+United Nations 1992: Rio [nome] on Environment and Development (http://www.un.org/documents/ga/conf151/aconf15126-1annex1.htm);
 
 United Nations 1992: Agenda 21: Earth Summit - The United Nations Programme of Action from Rio (http://www.un.org/esa/dsd/agenda21/);
 
-United Nations General Assembly 2000 - United Nations Millenium Declaration (http://www.un.org/millennium/declaration/ares552e.pdf);
+United Nations General Assembly 2000 - United Nations [nome] (http://www.un.org/millennium/declaration/ares552e.pdf);
 
 United Nations Department of Economic and Social Affairs, New York 2002 - Global Challenge Global Opportunity - Trends in Sustainable Development (http://www.un.org/esa/sustdev/publications/critical_trends_report_2002.pdf);
 
-United Nations, World Summit on Sustainable Development in Johannesburg, South Africa, 2002 - Johannesburg. Declaration on Sustainable Development. From our Origins to the Future (http://www.un.org/esa/sustdev/documents/WSSD_POI_PD/English/POI_PD.htm);
+United Nations, World Summit on Sustainable Development in Johannesburg, South Africa, 2002 - Johannesburg. [nome] on Sustainable Development. From our [nome] to the Future (http://www.un.org/esa/sustdev/documents/WSSD_POI_PD/English/POI_PD.htm);
 
 United Nations, World Summit on Sustainable Development in Johannesburg, South Africa, 2002: Johannesburg. Plan of Implementation (http://www.un.org/esa/sustdev/documents/WSSD_POI_PD/English/POIToc.htm);
 
@@ -275,21 +277,21 @@ WWF, 2008 - Living Planet Report 2008 (http://assets.panda.org/downloads/living_
 
 Agência Portuguesa do Ambiente, 2009 - Relatório do Estado de Ambiente 2007. Lisboa, 2009 (www.apambiente.pt);
 
-Henriques, António Gonçalves 2009 - Ambiente e Sustentabilidade, Instituto Superior Técnico, Mestrado em Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/introducao);
+[nome], [nome] 2009 - Ambiente e Sustentabilidade, Instituto Superior Técnico, Mestrado em Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/introducao);
 
-Henriques, António Gonçalves 2009 - História das Políticas de Ambiente, Instituto Superior Técnico, Mestrado em Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/historia-das-po liticas-de-ambiente);
+[nome], [nome] 2009 - História das Políticas de Ambiente, Instituto Superior Técnico, Mestrado em Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/historia-das-po liticas-de-ambiente);
 
-Henriques, António Gonçalves 2009 - Conceitos e Princípios das Políticas de Ambiente, Instituto Superior Técnico, Mestrado em Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/conceitos-e-pri ncipios-das-politicas-de-ambiente);
+[nome], [nome] 2009 - Conceitos e Princípios das Políticas de Ambiente, Instituto Superior Técnico, Mestrado em Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/conceitos-e-pri ncipios-das-politicas-de-ambiente);
 
-Henriques, António Gonçalves 2009 - Convenção Quadro das Nações Unidas sobre Alterações Climáticas, Instituto Superior Técnico, Mestrado em Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/ convencao-quadro-das-nacoes-unidas-sobre-alteracoes-climaticas);
+[nome], [nome] 2009 - Convenção Quadro das Nações Unidas sobre Alterações Climáticas, Instituto Superior Técnico, Mestrado em Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/ convencao-quadro-das-nacoes-unidas-sobre-alteracoes-climaticas);
 
-Henriques, António Gonçalves 2009 - Convenção das Nações Unidas sobre Diversidade Biológica, Instituto Superior Técnico, Mestrado de Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/convencao-das-n acoes-unidas-sobre-diversidade-biologica);
+[nome], [nome] 2009 - Convenção das Nações Unidas sobre Diversidade Biológica, Instituto Superior Técnico, Mestrado de Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/convencao-das-n acoes-unidas-sobre-diversidade-biologica);
 
 A Energia Eólica e o Ambiente - O Instituto do Ambiente, Fevereiro de 2002;
 
 Guia Metodológico para Avaliação de Infra-Estruturas da Rede Nacional de Transportes - Rede Eléctrica Nacional e Agência Portuguesa do Ambiente, 2006;
 
-Guia para a Avaliação de Impactes Ambientais de Estações de Tratamento de Águas Residuais - Cecília Simões, Isabel Rosmaninho, António Gonçalves Henriques, 2008;
+Guia para a Avaliação de Impactes Ambientais de Estações de Tratamento de Águas Residuais - [nome], [nome], [nome], 2008;
 
 Critérios de Boas Práticas para a Elaboração de Resumos não Técnicos - disponível no site da Agência Portuguesa do Ambiente;
 
@@ -345,7 +347,7 @@ Os critérios de apreciação dos métodos de selecção, bem como o sistema de 
 
 A classificação final dos candidatos será obtida na escala de 0 a 20 valores, considerando-se não aprovados os candidatos que obtenham classificação inferior a 9, 5 valores.
 
-Os candidatos deverão entregar o requerimento de admissão ao presente procedimento concursal pessoalmente ou através de remessa pelo correio, com registo e aviso de recepção, emitido até ao termo do prazo fixado, findo o qual não serão consideradas, para a Divisão de Gestão de Recursos Humanos, Rua da Murgueira, n.º 9/9-A, Zambujal, apartado 7585, 2611-865 Amadora, dirigido ao director-geral da Agência Portuguesa do Ambiente, devendo, para o efeito, utilizar o formulário de candidatura (obrigatório) previsto no despacho (extracto) n.º 11321/2009, publicitado no Diário da República, 2.ª série, n.º 89, de 8 de Maio de 2009, que se encontra disponível na página electrónica da Agência Portuguesa do Ambiente.
+Os candidatos deverão entregar o requerimento de admissão ao presente procedimento concursal pessoalmente ou através de remessa pelo correio, com registo e aviso de recepção, emitido até ao termo do prazo fixado, findo o qual não serão consideradas, para a Divisão de Gestão de Recursos Humanos, Rua [morada]/9-A, Zambujal, apartado 7585, [morada] Amadora, dirigido ao director-geral da Agência Portuguesa do Ambiente, devendo, para o efeito, utilizar o formulário de candidatura (obrigatório) previsto no despacho (extracto) n.º 11321/2009, publicitado no Diário da República, 2.ª série, n.º 89, de 8 de Maio de 2009, que se encontra disponível na página electrónica da Agência Portuguesa do Ambiente.
 
 O requerimento de admissão deve, obrigatoriamente, ser acompanhado dos seguintes documentos:
 
@@ -367,19 +369,19 @@ As falsas declarações serão punidas nos termos da lei.
 
 O júri terá a constituição que a seguir se refere, sendo o respectivo presidente substituído nas suas faltas e ou impedimentos pelo 1.º vogal efectivo:
 
-Presidente - Ana Cristina Corado Ferreira Russo Teixeira - chefe do Gabinete de Avaliação de Impacte Ambiental.
+Presidente - [nome] - chefe do Gabinete de Avaliação de Impacte Ambiental.
 
 Vogais efectivos:
 
-1.º João Alberto Soares Moreira de Sousa Teles - técnico superior.
+1.º [nome] - técnico superior.
 
-2.º Pedro Manuel Ducla Soares Sottomayor Cardia - técnico superior.
+2.º [nome] - técnico superior.
 
 Vogais suplentes:
 
-1.º Maria Paula Filipe Nunes da Silva Costa Paulitos - técnica superior.
+1.º [nome] - técnica superior.
 
-2.º Lúcia Maria Pinto Desterro - técnica superior.
+2.º [nome] - técnica superior.
 
 Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer discriminação.
 
@@ -469,29 +471,29 @@ c) Conhecimentos específicos sobre as áreas caracterizadoras do posto de traba
 
 Bibliografia
 
-Portugal. Constituição - Constituição da República Portuguesa - Comentada. Coment. por Marcelo Rebelo de Sousa e José de Melo Alexandrino. Lisboa, Lex, 2000;
+Portugal. Constituição - Constituição da República Portuguesa - Comentada. Coment. por [nome]. Lisboa, Lex, 2000;
 
 União Europeia 2002 - versões compiladas do Tratado da União Europeia e do Tratado Que Institui a Comunidade Europeia (http://europa.eu/eur-lex/pri/pt/oj/dat/2002/c_325/c_32520021224pt00010184.pdf );
 
-Amaral, Diogo Freitas do - Curso de Direito Administrativo. 2.ª ed., Coimbra: Almedina, imp. 2003, vol. 1, pp. 210-547;
+[nome], [nome] do - Curso de Direito Administrativo. 2.ª ed., Coimbra: Almedina, imp. 2003, vol. 1, pp. 210-547;
 
-Portugal. Leis, decretos, etc. - Código do Procedimento Administrativo - Anotado. Anot. por Diogo Freitas do Amaral (et al.), 4.ª ed., Coimbra, Almedina, 2003. Pt. 1-3, pp. 31-210;
+Portugal. Leis, decretos, etc. - Código do Procedimento Administrativo - Anotado. Anot. por [nome] (et al.), 4.ª ed., Coimbra, Almedina, 2003. Pt. 1-3, pp. 31-210;
 
-Tavares, Luís Valadares, 2005 - O Novo Quadro Legal da AP: Inovação e Mudança Cultural. Oeiras, Instituto Nacional de Administração;
+Tavares, [nome], 2005 - O Novo Quadro Legal da AP: Inovação e Mudança Cultural. Oeiras, Instituto Nacional de Administração;
 
 Fontaine, Pascal 2007 - A Europa em 12 Lições. Luxemburgo: Serviço das Publicações Oficiais das Comunidades Europeias, 2007 (http://ec.europa.eu/publications/booklets/eu_glance/60/pt.pdf);
 
 United Nations General Assembly, 1987 - Report of the World Commission on Environment and Development «Our Common Future» (http://daccessdds.un.org/doc/UNDOC/GEN/N87/184/67/IMG/N8718467.pdf?OpenElemen t);
 
-United Nations 1992: Rio Declaration on Environment and Development (http://www.un.org/documents/ga/conf151/aconf15126-1annex1.htm);
+United Nations 1992: Rio [nome] on Environment and Development (http://www.un.org/documents/ga/conf151/aconf15126-1annex1.htm);
 
 United Nations 1992: Agenda 21: Earth Summit - The United Nations Programme of Action from Rio (http://www.un.org/esa/dsd/agenda21/);
 
-United Nations General Assembly 2000 - United Nations Millenium Declaration (http://www.un.org/millennium/declaration/ares552e.pdf);
+United Nations General Assembly 2000 - United Nations [nome] (http://www.un.org/millennium/declaration/ares552e.pdf);
 
 United Nations Department of Economic and Social Affairs, New York 2002 - Global Challenge Global Opportunity - Trends in Sustainable Development (http://www.un.org/esa/sustdev/publications/critical_trends_report_2002.pdf);
 
-United Nations, World Summit on Sustainable Development in Johannesburg, South Africa, 2002 - Johannesburg Declaration on Sustainable Development. From Our Origins to the Future (http://www.un.org/esa/sustdev/documents/WSSD_POI_PD/English/POI_PD.htm);
+United Nations, World Summit on Sustainable Development in Johannesburg, South Africa, 2002 - [nome] on Sustainable Development. From [nome] to the Future (http://www.un.org/esa/sustdev/documents/WSSD_POI_PD/English/POI_PD.htm);
 
 United Nations, World Summit on Sustainable Development in Johannesburg, South Africa, 2002: Johannesburg Plan of Implementation (http://www.un.org/esa/sustdev/documents/WSSD_POI_PD/English/POIToc.htm);
 
@@ -509,21 +511,21 @@ WWF, 2008 - Living Planet Report 2008 (http://assets.panda.org/downloads/living_
 
 Agência Portuguesa do Ambiente, 2009 - Relatório do Estado de Ambiente 2007. Lisboa, 2009 (www.apambiente.pt);
 
-Henriques, António Gonçalves 2009 - Ambiente e Sustentabilidade, Instituto Superior Técnico, Mestrado em Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/introducao);
+[nome], [nome] 2009 - Ambiente e Sustentabilidade, Instituto Superior Técnico, Mestrado em Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/introducao);
 
-Henriques, António Gonçalves 2009 - História das Políticas de Ambiente, Instituto Superior Técnico, Mestrado em Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/historia-das-po liticas-de-ambiente);
+[nome], [nome] 2009 - História das Políticas de Ambiente, Instituto Superior Técnico, Mestrado em Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/historia-das-po liticas-de-ambiente);
 
-Henriques, António Gonçalves 2009 - Conceitos e Princípios das Políticas de Ambiente, Instituto Superior Técnico, Mestrado em Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/conceitos-e-pri ncipios-das-politicas-de-ambiente);
+[nome], [nome] 2009 - Conceitos e Princípios das Políticas de Ambiente, Instituto Superior Técnico, Mestrado em Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/conceitos-e-pri ncipios-das-politicas-de-ambiente);
 
-Henriques, António Gonçalves 2009 - Convenção Quadro das Nações Unidas sobre Alterações Climáticas, Instituto Superior Técnico, Mestrado em Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/ convencao-quadro-das-nacoes-unidas-sobre-alteracoes-climaticas);
+[nome], [nome] 2009 - Convenção Quadro das Nações Unidas sobre Alterações Climáticas, Instituto Superior Técnico, Mestrado em Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/ convencao-quadro-das-nacoes-unidas-sobre-alteracoes-climaticas);
 
-Henriques, António Gonçalves 2009 - Convenção das Nações Unidas sobre Diversidade Biológica, Instituto Superior Técnico, Mestrado de Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/convencao-das-n acoes-unidas-sobre-diversidade-biologica);
+[nome], [nome] 2009 - Convenção das Nações Unidas sobre Diversidade Biológica, Instituto Superior Técnico, Mestrado de Engenharia do Ambiente, Lisboa (https://fenix.ist.utl.pt/disciplinas/pa5/2008-2009/2-semestre/convencao-das-n acoes-unidas-sobre-diversidade-biologica);
 
 A Energia Eólica e o Ambiente - O Instituto do Ambiente, Fevereiro de 2002;
 
 Guia Metodológico para Avaliação de Infra-Estruturas da Rede Nacional de Transportes - Rede Eléctrica Nacional e Agência Portuguesa do Ambiente, 2006;
 
-Guia para a Avaliação de Impactes Ambientais de Estações de Tratamento de Águas Residuais - Cecília Simões, Isabel Rosmaninho, António Gonçalves Henriques, 2008;
+Guia para a Avaliação de Impactes Ambientais de Estações de Tratamento de Águas Residuais - [nome], [nome], [nome], 2008;
 
 Critérios de Boas Práticas para a Elaboração de Resumos não Técnicos - disponível no site da Agência Portuguesa do Ambiente;
 
@@ -579,7 +581,7 @@ Portaria n.º 1102/2007, de 7 de Setembro;
 
 25 - A classificação final dos candidatos será obtida na escala de 0 a 20 valores, considerando-se não aprovados os candidatos que obtenham classificação inferior a 9, 5 valores.
 
-26 - Os candidatos deverão entregar o requerimento de admissão ao presente procedimento concursal pessoalmente ou através de remessa pelo correio, com registo e aviso de recepção, emitido até ao termo do prazo fixado, findo o qual não serão consideradas, para a Divisão de Gestão de Recursos Humanos, Rua da Murgueira, 9/9-A, Zambujal, apartado 7585, 2611-865 Amadora, dirigido ao director-geral da Agência Portuguesa do Ambiente, devendo, para o efeito, utilizar o formulário de candidatura (obrigatório) previsto no despacho (extracto) n.º 11 321/2009, publicitado no Diário da República, 2.ª série, n.º 89, de 8 de Maio de 2009, que se encontra disponível na página electrónica da Agência Portuguesa do Ambiente.
+26 - Os candidatos deverão entregar o requerimento de admissão ao presente procedimento concursal pessoalmente ou através de remessa pelo correio, com registo e aviso de recepção, emitido até ao termo do prazo fixado, findo o qual não serão consideradas, para a Divisão de Gestão de Recursos Humanos, Rua [morada]/9-A, Zambujal, apartado 7585, [morada] Amadora, dirigido ao director-geral da Agência Portuguesa do Ambiente, devendo, para o efeito, utilizar o formulário de candidatura (obrigatório) previsto no despacho (extracto) n.º 11 321/2009, publicitado no Diário da República, 2.ª série, n.º 89, de 8 de Maio de 2009, que se encontra disponível na página electrónica da Agência Portuguesa do Ambiente.
 
 27 - O requerimento de admissão deve, obrigatoriamente, ser acompanhado dos seguintes documentos:
 
@@ -601,19 +603,19 @@ e) Declaração de funções relativa a cada uma das actividades desenvolvidas e
 
 31 - O júri terá a constituição que a seguir se refere, sendo o respectivo presidente substituído nas suas faltas e ou impedimentos pelo 1.º vogal efectivo:
 
-Presidente - Ana Cristina Corado Ferreira Russo Teixeira - chefe do Gabinete de Avaliação de Impacte Ambiental;
+Presidente - [nome] - chefe do Gabinete de Avaliação de Impacte Ambiental;
 
 Vogais efectivos:
 
-1.º João Alberto Soares Moreira de Sousa Teles - técnico superior.
+1.º [nome] - técnico superior.
 
-2.º Pedro Manuel Ducla Soares Sottomayor Cardia - técnico superior.
+2.º [nome] - técnico superior.
 
 Vogais suplentes:
 
-1.º Maria Paula Filipe Nunes da Silva Costa Paulitos - técnica superior.
+1.º [nome] - técnica superior.
 
-2.º Lúcia Maria Pinto Desterro - técnica superior.
+2.º [nome] - técnica superior.
 
 32 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer discriminação.
 

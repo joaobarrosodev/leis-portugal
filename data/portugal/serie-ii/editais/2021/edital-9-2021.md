@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Edital n.º 9/2021
 
-Nos termos do artigo 39.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de novembro, alterado e republicado pelo Decreto-Lei n.º 205/200, de 31 de agosto, publicado no Diário da República, 1.ª série, n.º 168, de 31 de agosto de 2009, por delegação de competências, o Diretor da Faculdade de Ciências Médicas da Universidade Nova de Lisboa, Prof. Doutor Jaime da Cunha Branco, faz saber que está aberto concurso documental, pelo prazo de 30 dias úteis, a contar do dia imediato ao da publicação deste Edital no Diário da República, para recrutamento de um (1) posto de trabalho de Professor Auxiliar na Área Disciplinar de Medicina Celular e Molecular, com experiência profissional relevante em Nutrição e Estilos de Vida. A abertura do presente procedimento concursal, assim como a nomeação do júri, foi autorizada por despacho reitoral de 30 de outubro de 2020.
+Nos termos do artigo 39.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de novembro, alterado e republicado pelo Decreto-Lei n.º 205/200, de 31 de agosto, publicado no Diário da República, 1.ª série, n.º 168, de 31 de agosto de 2009, por delegação de competências, o Diretor da Faculdade de Ciências Médicas da Universidade Nova de Lisboa, Prof. [nome], faz saber que está aberto concurso documental, pelo prazo de 30 dias úteis, a contar do dia imediato ao da publicação deste Edital no Diário da República, para recrutamento de um (1) posto de trabalho de Professor Auxiliar na Área Disciplinar de Medicina Celular e Molecular, com experiência profissional relevante em Nutrição e Estilos de Vida. A abertura do presente procedimento concursal, assim como a nomeação do júri, foi autorizada por despacho reitoral de 30 de outubro de 2020.
 
 O presente concurso é documental, tem carácter internacional e rege-se pelas disposições constantes dos artigos 37.º e seguintes do ECDU, bem como pelo Regulamento de Concursos da Carreira Docente Universitária da Universidade Nova de Lisboa, publicados em Anexo ao Regulamento n.º 3012/2015 (DR, 2.ª série, n.º 58, de 24 de março), e pelo [Despacho n.º 9086/2011](https://diariodarepublica.pt/dr/detalhe/despacho/9086-2011-2784758), de 15 de julho, alterado pelo [Regulamento n.º 609/2017](https://diariodarepublica.pt/dr/detalhe/regulamento/609-2017-114264391) de 28 de novembro, que aprova o Regulamento dos Concursos da Carreira Docente da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
 
@@ -195,15 +197,15 @@ b) Atividades desenvolvidas no âmbito da prestação de Serviços à Comunidade
 
 VII - Composição do júri:
 
-Professor Doutor Jaime da Cunha Branco - Professor Catedrático da Faculdade de Ciências Médicas da Universidade Nova de Lisboa;
+Professor Doutor [nome] - Professor Catedrático da Faculdade de Ciências Médicas da Universidade Nova de Lisboa;
 
-Professora Doutora Conceição Calhau - Professora Catedrática da Faculdade de Ciências Médicas da Universidade Nova de Lisboa;
+Professora [nome] - Professora Catedrática da Faculdade de Ciências Médicas da Universidade Nova de Lisboa;
 
-Prof.ª Doutora Rosário Monteiro - Professora Auxiliar com Agregação da Faculdade de Medicina da Universidade do Porto;
+Prof.ª [nome] - Professora Auxiliar com Agregação da Faculdade de Medicina da Universidade do Porto;
 
-Prof. Doutor Nuno Borges - Professor Associado da Faculdade de Ciências da Nutrição e Alimentação da Universidade do Porto;
+Prof. [nome] - Professor Associado da Faculdade de Ciências da Nutrição e Alimentação da Universidade do Porto;
 
-Prof. Doutor Alejandro Santos - Professor Auxiliar da Faculdade de Ciências da Nutrição e Alimentação da Universidade do Porto;
+Prof. [nome] - Professor Auxiliar da Faculdade de Ciências da Nutrição e Alimentação da Universidade do Porto;
 
 VIII - Avaliação das candidaturas:
 

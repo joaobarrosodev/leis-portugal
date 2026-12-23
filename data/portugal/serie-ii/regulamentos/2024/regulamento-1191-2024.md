@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,9 +118,9 @@ Regulamento do Museu Municipal Pedro Nunes
 
 Preâmbulo
 
-O Museu Municipal de Alcácer do Sal, Museu Municipal Pedro Nunes, é, sem dúvida, um dos mais antigos do País, tendo sido fundado em 15 de outubro de 1894, em resultado da junção do espólio arqueológico depositado na Câmara Municipal e de doações do Padre Matos Galamba e de Joaquim Correia Batista.
+O Museu Municipal de Alcácer do Sal, Museu Municipal Pedro Nunes, é, sem dúvida, um dos mais antigos do País, tendo sido fundado em 15 de outubro de 1894, em resultado da junção do espólio arqueológico depositado na Câmara Municipal e de doações do [nome].
 
-Em 1896, o acervo arqueológico foi enriquecido com a doação de António Faria Gentil do espólio da Idade do Ferro, proveniente da necrópole do Olival do Senhor dos Mártires.
+Em 1896, o acervo arqueológico foi enriquecido com a doação de [nome] do espólio da Idade do Ferro, proveniente da necrópole do Olival do Senhor dos Mártires.
 
 Durante vários anos, o espaço museológico resumiu-se a um compartimento vizinho da Sala de Sessões da Câmara Municipal, tendo, em 1914, sido instalado na Igreja do Espírito Santo, comprada para o efeito, onde ainda hoje permanece.
 
@@ -134,7 +136,7 @@ Nesse contexto, foi reabilitado e adaptado o espaço existente e concebido um no
 
 As obras de requalificação e o novo projeto museográfico do Museu Municipal Pedro Nunes pretenderam criar um espaço moderno, de reencontros com o passado e onde as pessoas que o visitam se reveem na identidade de Alcácer do Sal.
 
-Nesta nova fase da vida do Museu Municipal Pedro Nunes será dada ênfase ao grande matemático Pedro Nunes, também chamado de Petrus Nonius, o salaciense, inventor do nónio e fundador da navegação teórica, que mudou a forma como os descobridores portugueses percorriam o mundo.
+Nesta nova fase da vida do Museu Municipal Pedro Nunes será dada ênfase ao grande matemático Pedro Nunes, também chamado de [nome], o salaciense, inventor do nónio e fundador da navegação teórica, que mudou a forma como os descobridores portugueses percorriam o mundo.
 
 Com a reabilitação do Museu Municipal Pedro Nunes, criou-se um espaço museológico como um instrumento de desenvolvimento com uma perspetiva dinâmica e aberta para o futuro.
 
@@ -172,7 +174,7 @@ b) Serviço de Guardaria.
 
 1 - O Museu Municipal Pedro Nunes está instalado na antiga Igreja do Espírito Santo, propriedade do município de Alcácer do Sal, imóvel classificada como de Interesse Público, pelo [Decreto-Lei n.º 45/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-1993-656819), DR. 280, de 30 de outubro de 1993, sita na Praça Pedro Nunes, em Alcácer do Sal.
 
-2 - O endereço eletrónico oficial do Museu Municipal Pedro Nunes é: museu.nunes@m-alcacerdosal.pt
+2 - O endereço eletrónico oficial do Museu Municipal Pedro Nunes é: [número]
 
 ###### Artigo 6.º — Fim
 
@@ -424,7 +426,7 @@ f) Fichas de inventário museológico ou outros registos, quando não seja poss�
 
 5 - O regime do número anterior aplica-se aos trabalhadores e/ou prestadores de serviços do município de Alcácer do Sal, bem como ao pessoal das empresas privadas de segurança que para esse efeito sejam eventualmente contratadas.
 
-### CAPÍTULO III — NORMAS DE ACESSO AOS ESPAÇOS DO MUSEU MUNICIPAL PEDRO NUNES
+### CAPÍTULO III — NORMAS DE ACESSO AOS ESPAÇOS DO MUSEU MUNICIPAL [nome]
 
 ###### Artigo 18.º — Horário de Funcionamento e regime de acesso
 

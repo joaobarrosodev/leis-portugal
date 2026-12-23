@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,16 +170,16 @@ g) Certificado de habilitações académicas.
 
 10 - O júri é constituído por:
 
-Presidente - Doutor Carlos Manuel Neves Cardoso, professor-coordenador da Escola Superior de Educação de Lisboa.
+Presidente - Doutor [nome], professor-coordenador da Escola Superior de Educação de Lisboa.
 
 Vogais efectivos:
 
-Mestre Fernando Humberto dos Santos Serra, professor-adjunto da Escola Superior de Educação de Lisboa.
+Mestre [nome], professor-adjunto da Escola Superior de Educação de Lisboa.
 
-Mestra Isabel de Lacerda Pizarro Madureira Salgado Oliveira, professora-adjunta da Escola Superior de Educação de Lisboa.
+[nome], professora-adjunta da Escola Superior de Educação de Lisboa.
 
 Vogal suplente:
 
-Doutor Leonardo Manuel das Neves Rocha, professor-adjunto da Escola Superior de Educação de Lisboa.
+Doutor [nome], professor-adjunto da Escola Superior de Educação de Lisboa.
 
 14 de Maio de 2003. - A Presidente do Conselho Directivo, Maria de Lurdes Marquês Serrazina.

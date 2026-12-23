@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Nota Justificativa
 
 A habitação constitui-se como um dos principais pilares da condição social das populações, encontrando-se, o direito a esta, consagrado no artigo 65.º da Constituição da República Portuguesa, no qual é expresso que "[...] todos têm direito, para si e para a sua família, a uma habitação de dimensão adequada, em condições de higiene e conforto e que preserve a intimidade pessoal e a privacidade familiar", como direito fundamental que, recentemente, viu finalmente ser aprovada a respetiva Lei de Bases.
 
-A promoção de uma política de dignificação da habitação tem assumido uma prioridade forte na ação dos órgãos municipais nos últimos tempos que, para além das operações de beneficiação e requalificação dos Bairros Calouste Gulbenkian e João de Deus, tem assumido particular destaque nas alterações introduzidas nos regulamentos municipais de edificação e urbanização e na criação de Áreas de Reabilitação Urbana nas sedes de concelho e de freguesia, consagrando-se um conjunto de incentivos à requalificação urbana habitacional.
+A promoção de uma política de dignificação da habitação tem assumido uma prioridade forte na ação dos órgãos municipais nos últimos tempos que, para além das operações de beneficiação e requalificação dos Bairros [nome], tem assumido particular destaque nas alterações introduzidas nos regulamentos municipais de edificação e urbanização e na criação de Áreas de Reabilitação Urbana nas sedes de concelho e de freguesia, consagrando-se um conjunto de incentivos à requalificação urbana habitacional.
 
 Considerando ainda, que a promoção de políticas públicas de habitação não deve ser estática e deve ter a capacidade de se adaptar às necessidades sentidas em cada momento pela população. Neste sentido, o Governo, consciente do contexto geopolítico e geoeconómico atual, que se traduziu na maior taxa de inflação dos últimos anos, que se reflete no aumento do custo de vida das famílias, levou à criação, pelo Governo, através do [Decreto-Lei n.º 20-B/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-b-2023-210543863) de 22 de março de medidas excecionais de apoio às famílias, designadamente ao nível de apoios extraordinários à renda.
 

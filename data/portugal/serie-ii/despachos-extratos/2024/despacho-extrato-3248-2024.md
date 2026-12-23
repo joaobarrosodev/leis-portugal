@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,39 +87,39 @@ validation:
 
 Por despacho da Presidente do Instituto Politécnico de Beja de 10 de outubro de 2023 foram autorizados os contratos de trabalho em funções públicas a termo resolutivo certo, com a categoria de assistente convidado, para o Instituto Politécnico de Beja, auferindo a remuneração mensal ilíquida correspondente ao escalão 1, índice 100, da tabela remuneratória do pessoal docente do ensino superior politécnico, dos seguintes docentes:
 
-Alice Isabel Ragageles Paulino Diniz, em regime de tempo parcial de 45 %, no período de 13/10/2023 a 08/03/2024;
+[nome], em regime de tempo parcial de 45 %, no período de 13/10/2023 a 08/03/2024;
 
-Ana Paula Marques Pereira, em regime de tempo parcial de 35 %, no período de 13-10-2023 a 31-07-2024;
+[nome], em regime de tempo parcial de 35 %, no período de 13-10-2023 a 31-07-2024;
 
-António Manuel Felício Espírito Santo, em regime de acumulação de 20 %, no período de 10/11/2023 a 08/03/2024;
+[nome], em regime de acumulação de 20 %, no período de 10/11/2023 a 08/03/2024;
 
-António Paulo Palula Palma, em regime de tempo parcial de 50 %, no período de 13/10/2023 a 08/03/2024;
+[nome], em regime de tempo parcial de 50 %, no período de 13/10/2023 a 08/03/2024;
 
-Carla Sofia Catarino Baião, em regime de tempo parcial de 20 %, no período de 13/12/2023 a 08/03/2024;
+[nome], em regime de tempo parcial de 20 %, no período de 13/12/2023 a 08/03/2024;
 
-Eunice Jacinto Sobral, em regime de tempo parcial de 45 %, no período de 13/10/2023 a 08/03/2024;
+[nome], em regime de tempo parcial de 45 %, no período de 13/10/2023 a 08/03/2024;
 
-Fábio José Palma Eugénio, em regime de tempo parcial de 50 %, no período de 13/10/2023 a 08/03/2024;
+[nome], em regime de tempo parcial de 50 %, no período de 13/10/2023 a 08/03/2024;
 
-Henrique Emanuel Vilhena Água-Doce, em regime de tempo parcial de 59,5 %, no período de 13/10/2023 a 31/07/2024;
+[nome], em regime de tempo parcial de 59,5 %, no período de 13/10/2023 a 31/07/2024;
 
-Inês Alexandra Brás Reis Barradas, em regime de acumulação de 50 %, no período de 13/10/2023 a 31/07/2024;
+[nome], em regime de acumulação de 50 %, no período de 13/10/2023 a 31/07/2024;
 
-João Miguel Guerreiro Coelho, em regime de tempo parcial de 45 %, no período de 13/10/2023 a 31/07/2024;
+[nome], em regime de tempo parcial de 45 %, no período de 13/10/2023 a 31/07/2024;
 
-José Jorge Lampreia Branco de Anes, em regime de acumulação de 25 %, no período de 09/11/2023 a 08/03/2024;
+[nome], em regime de acumulação de 25 %, no período de 09/11/2023 a 08/03/2024;
 
-Milene Catarina Pacheco Campos, em regime de tempo parcial de 50 %, no período de 13/10/2023 a 08/03/2024;
+[nome], em regime de tempo parcial de 50 %, no período de 13/10/2023 a 08/03/2024;
 
-Ricardina Oriana Menezes de Oliveira, em regime de tempo parcial de 35 %, no período de 13/10/2023 a 08/03/2024;
+[nome], em regime de tempo parcial de 35 %, no período de 13/10/2023 a 08/03/2024;
 
-Rúben Miguel Pereira Silva Encarnação, em regime de acumulação de 50 %, no período de 13/10/2023 a 08/03/2024;
+[nome], em regime de acumulação de 50 %, no período de 13/10/2023 a 08/03/2024;
 
-Sílvia Maria Cunha de Brito Graça, em regime de tempo parcial de 30 %, no período de 13/10/2023 a 08/03/2024;
+[nome], em regime de tempo parcial de 30 %, no período de 13/10/2023 a 08/03/2024;
 
-Teresa Alexandra Silvestre Fernandes, em regime de tempo parcial de 45 %, no período de 13-10-2023 a 08-03-2024;
+[nome], em regime de tempo parcial de 45 %, no período de 13-10-2023 a 08-03-2024;
 
-Vera Filipa Sequeira Silva, em regime de tempo parcial de 35 %, no período de 13/10/2023 a 31/07/2024.
+[nome], em regime de tempo parcial de 35 %, no período de 13/10/2023 a 31/07/2024.
 
 10 de outubro de 2023. - A Presidente do Instituto Politécnico de Beja, Maria de Fátima Nunes de Carvalho.
 

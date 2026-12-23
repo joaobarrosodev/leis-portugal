@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1170049802:por
 title: Deliberação n.º 1064/2026
 short_title: null
-summary: Designa, em regime de substituição, Carla Alexandra Morais Neves para o cargo de diretora técnica do Centro de Educação
-  e Desenvolvimento D. Nuno Álvares Pereira.
+summary: Designa, em regime de substituição, [nome] para o cargo de diretora técnica do Centro de Educação e Desenvolvimento
+  D. Nuno Álvares Pereira.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,11 +101,11 @@ Considerando que, nos termos do artigo 1.º, n.º 1, dos Estatutos da Casa Pia d
 
 Considerando que, nos termos do artigo 2.º, n.os5 e 6, dos mesmos Estatutos, os diretores executivos dos Centros de Educação e Desenvolvimento podem ser coadjuvados por diretores técnicos, cargos de direção intermédia de 3.º grau, recrutados de entre trabalhadores com vínculo de emprego público por tempo indeterminado, licenciados, com competência técnica e aptidão para o exercício de funções de coordenação e controlo e que reúnam, no mínimo, quatro anos de experiência profissional;
 
-Considerando que Carla Alexandra Morais Neves reúne os requisitos legalmente exigidos para o provimento do cargo e possui a competência técnica e a aptidão adequadas ao exercício das respetivas funções;
+Considerando que [nome] reúne os requisitos legalmente exigidos para o provimento do cargo e possui a competência técnica e a aptidão adequadas ao exercício das respetivas funções;
 
 Nos termos do disposto no n.º 1 do artigo 27.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, conjugado com o artigo 9.º-A, n.º 3, do [Decreto-Lei n.º 77/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2012-553937), de 26 de março, na sua redação atual, e com o artigo 1.º, n.º 1, o artigo 2.º, n.os5 e 6, o artigo 3.º e o anexo I dos Estatutos, o Conselho Diretivo da Casa Pia de Lisboa, I. P., na sua reunião de 20 de agosto de 2026, deliberou:
 
-1 - Designar, em regime de substituição, Carla Alexandra Morais Neves para o cargo de Diretora Técnica do Centro de Educação e Desenvolvimento D. Nuno Álvares Pereira, cargo de direção intermédia de 3.º grau, com efeitos a 1 de setembro de 2026.
+1 - Designar, em regime de substituição, [nome] para o cargo de Diretora Técnica do Centro de Educação e Desenvolvimento D. Nuno Álvares Pereira, cargo de direção intermédia de 3.º grau, com efeitos a 1 de setembro de 2026.
 
 2 - Nos termos do n.º 3 do artigo 31.º do EPD, a designada fica autorizada a optar pela remuneração base da sua situação jurídico-funcional de origem.
 
@@ -113,18 +115,6 @@ Nos termos do disposto no n.º 1 do artigo 27.º do Estatuto do Pessoal Dirigent
 
 ## ANEXO — Nota curricular
 
-Carla Alexandra Morais Neves
-
-Carla Alexandra Morais Neves é licenciada em Professores do Ensino Básico - Variante de Educação Visual e Tecnológica, pela Escola Superior de Educação do Instituto Politécnico de Setúbal.
-
-Desde 2019 exerce funções docentes de Educação Visual e Tecnológica na Casa Pia de Lisboa, I. P., no Centro de Educação e Desenvolvimento D. Nuno Álvares Pereira, onde tem desempenhado funções de coordenação e gestão pedagógica, designadamente na coordenação do 3.º ciclo e de projetos, na Comissão Pedagógica Permanente, na coordenação e integração da equipa de elaboração de horários, na Equipa de Admissões, na Equipa Multidisciplinar de Apoio à Educação Inclusiva e na equipa responsável pela implementação de metodologias ativas de aprendizagem.
-
-Entre 2005 e 2019 exerceu funções docentes no Colégio do Vale, integrando diversos grupos de trabalho e equipas pedagógicas, designadamente a equipa de secretariado de exames, a Equipa Multidisciplinar de Apoio à Educação Inclusiva e equipas ligadas a metodologias e práticas pedagógicas ativas, tendo sido ainda elemento fundador e dinamizador do Núcleo de Teatro do
-
-1.º Ciclo do Ensino Básico e docente cooperante na formação inicial de futuros professores.
-
-Entre 2006 e 2018 desempenhou funções de docente cooperante e orientadora da prática pedagógica de estudantes de licenciatura e de mestrado para habilitação profissional à docência, em colaboração com o Instituto Superior de Educação e Ciências, o Instituto Piaget e a Escola Superior de Educação do Instituto Politécnico de Setúbal.
-
-Frequentou diversas ações de formação contínua nas áreas da pedagogia, inovação educativa, educação inclusiva, metodologias ativas de aprendizagem, gestão pedagógica e desenvolvimento profissional docente. Em 2015 apresentou o trabalho «Projeto Europeu MiMa - Mathematics in Making» na Conferência Internacional do Espaço Matemático em Língua Portuguesa.
+[…]
 
 320038355

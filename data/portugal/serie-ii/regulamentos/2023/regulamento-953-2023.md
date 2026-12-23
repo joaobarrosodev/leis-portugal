@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -308,7 +310,7 @@ e) Despesas de habitação relativas a incumprimento do crédito para aquisiçã
 
 Os apoios concedidos ao abrigo do presente regulamento têm caráter pontual e encontram-se sujeitos ao disposto do artigo seguinte cessando a 31 dezembro a cada ano civil.
 
-###### Artigo 9.º — Valor Máximo do Apoio
+###### Artigo 9.º — Valor [nome]
 
 1 - Em conformidade com o grau de carência económica verificado, o apoio a conceder a cada indivíduo, salvo exceções devidamente fundamentadas, poderá ter o valor máximo do salário mínimo regional em vigor naquele ano civil.
 

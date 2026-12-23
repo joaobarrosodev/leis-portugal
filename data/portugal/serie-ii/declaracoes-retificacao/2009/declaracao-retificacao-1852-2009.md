@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Tendo-se verificado um erro na publicação no Diário da República, 2.ª séri
 
 B. Estrutura curricular e plano de estudos
 
-1 - Estabelecimento de ensino: Escola Superior de Saúde Jean Piaget - Vila Nova de Gaia
+1 - Estabelecimento de ensino: Escola Superior de Saúde [nome] - Vila Nova de Gaia
 
 2 - Unidade orgânica (faculdade, escola, instituto, etc.): Não Aplicável
 
@@ -117,7 +119,7 @@ QUADRO N.º 1
 
 11 - Plano de estudos:
 
-Escola Superior de Saúde Jean Piaget - Vila Nova de Gaia
+Escola Superior de Saúde [nome] - Vila Nova de Gaia
 
 Fisioterapia
 

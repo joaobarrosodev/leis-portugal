@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 111/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 29 de Novembro de 2000:
 
-Maria Helena Terra Dias da Silva - precedendo concurso interno de acesso, nomeada chefe de serviço de anestesiologia para lugar do quadro de pessoal deste Hospital, em regime de dedicação exclusiva, quarenta e duas horas semanais. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - precedendo concurso interno de acesso, nomeada chefe de serviço de anestesiologia para lugar do quadro de pessoal deste Hospital, em regime de dedicação exclusiva, quarenta e duas horas semanais. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 14 de Dezembro de 2000. - O Director, Carlos Manuel Lopes Pinto Ribeiro.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -223,7 +225,7 @@ iii) 3 ou mais Bombeiros no agregado familiar - Redução de 50 %.
 
 3 - Benefícios em Equipamentos e Atividades Municipais:
 
-a) Beneficiar, mediante exibição de Cartão de Identificação, de desconto de 50 % no pagamento do acesso e utilização dos equipamentos de caráter cultural, desportivo/recreativo Municipais e das Termas do Carvalhal;
+a) Beneficiar, mediante exibição de Cartão de Identificação, de desconto de 50 % no pagamento do acesso e utilização dos equipamentos de caráter cultural, desportivo/recreativo Municipais e das Termas [nome];
 
 i) Este benefício é extensivo aos Cadetes, Infantes e Estagiários.
 

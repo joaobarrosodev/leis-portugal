@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1190924:por
 title: Declaração de Rectificação n.º 1487/2009
 short_title: null
-summary: Rectifica o posicionamento remuneratório da enfermeira Susete Maria Simão Honrado
+summary: Rectifica o posicionamento remuneratório da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 1487/2009
 
 Por ter saído com inexactidão a deliberação (extracto) n.º 1156/2006 - , publicado no Diário da República 2.ª série, n.º 168 de 31.08.2006 rectifica-se que onde se lê:
 
-"... Foi Susete Maria Simão Honrado..., nomeada provisoriamente, precedendo concurso, enfermeira, escalão 1, índice 114..."
+"... Foi [nome]..., nomeada provisoriamente, precedendo concurso, enfermeira, escalão 1, índice 114..."
 
 Deve ler-se:
 
-"... Foi Susete Maria Simão Honrado ..., nomeada provisoriamente, precedendo concurso, enfermeira, escalão 2, índice 119..."
+"... Foi [nome] ..., nomeada provisoriamente, precedendo concurso, enfermeira, escalão 2, índice 119..."
 
 A presente rectificação produz efeitos a 28.09.2006.
 

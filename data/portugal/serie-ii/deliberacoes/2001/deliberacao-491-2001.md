@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Coordenar a relação com a comunicação social;
 
 Definir medidas e orientações nacionais aos serviços, em articulação com os administradores-delegados regionais e com o pelouro de protecção social da cidadania na área da promoção dos direitos, protecção e respostas sociais às crianças em perigo, e definir orientações e despachar os assuntos da equipa de projecto para qualificação dos lares e outras respostas sociais para crianças e jovens em perigo.
 
-2 - Competem ao vice-presidente Manuel António Martins Alves, para além das competências que lhe advêm da lei como administador-delegado da Solidariedade e Segurança Social do Norte, e sem prejuízo das delegações de competências específicas que lhe sejam atribuídas, as seguintes áreas de actuação e coordenação nacional:
+2 - Competem ao vice-presidente [nome], para além das competências que lhe advêm da lei como administador-delegado da Solidariedade e Segurança Social do Norte, e sem prejuízo das delegações de competências específicas que lhe sejam atribuídas, as seguintes áreas de actuação e coordenação nacional:
 
 Fiscalização;
 
@@ -114,7 +116,7 @@ Sistema de verificação de incapacidade temporária (SVIT);
 
 Prestações de doença e maternidade.
 
-3 - Competem ao vice-presidente Luís Manuel Carvalho Carito, para além das competências que lhe advêm da lei, como administrador-delegado regional da Solidariedade e Segurança Social, e sem prejuízo das delegações de competências específicas que lhe sejam atribuídas, as seguintes áreas de actuação e coordenação nacional:
+3 - Competem ao vice-presidente [nome], para além das competências que lhe advêm da lei, como administrador-delegado regional da Solidariedade e Segurança Social, e sem prejuízo das delegações de competências específicas que lhe sejam atribuídas, as seguintes áreas de actuação e coordenação nacional:
 
 Lojas de solidariedade e segurança social, incluindo o poder de autorização de despesas, aquisição e contratação de serviços e empreitadas, até ao limite da delegação do Secretário de Estado da Segurança Social, e de orientar e despachar os assuntos da equipa de projecto de criação e dinamização das lojas de solidariedade e segurança social;
 
@@ -126,13 +128,13 @@ Articulação da segurança social com serviços de saúde, em articulação com
 
 Gabinete de qualidade e desenvolvimento do sistema de qualidade do ISSS.
 
-4 - Competem ao vogal José Nuno Rangel Cid Proença, para além das competências que lhe advêm da lei como administrador-delegado do Centro Nacional de Pensões, e sem prejuízo das delegações de competências específicas que lhe sejam atribuídas, as seguintes áreas de actuação e coordenação nacional:
+4 - Competem ao vogal [nome], para além das competências que lhe advêm da lei como administrador-delegado do Centro Nacional de Pensões, e sem prejuízo das delegações de competências específicas que lhe sejam atribuídas, as seguintes áreas de actuação e coordenação nacional:
 
 CNP;
 
 Serviços jurídicos (unidade jurídica).
 
-5 - Competem ao vogal Manuel da Cruz Pires, para além das competências que lhe advêm da lei como administrador-delegado regional da Solidariedade e Segurança Social de Lisboa e Vale do Tejo, e sem prejuízo das delegações de competências específicas que lhe sejam atribuídas, as seguintes áreas de actuação e coordenação nacional:
+5 - Competem ao vogal [nome], para além das competências que lhe advêm da lei como administrador-delegado regional da Solidariedade e Segurança Social de Lisboa e Vale do Tejo, e sem prejuízo das delegações de competências específicas que lhe sejam atribuídas, as seguintes áreas de actuação e coordenação nacional:
 
 Financeira e administrativa;
 
@@ -144,11 +146,11 @@ Articulação com a informática, em conjunto com o presidente;
 
 Prestações de desemprego e familiares.
 
-6 - Compete ao vogal Nuno Augusto Dias Filipe, para além das competências que lhe advêm da lei como administrador-delegado da Solidariedade e Segurança Social do Centro, e sem prejuízo das delegações de competências específicas que lhe sejam atribuídas, a seguinte área de actuação:
+6 - Compete ao vogal [nome], para além das competências que lhe advêm da lei como administrador-delegado da Solidariedade e Segurança Social do Centro, e sem prejuízo das delegações de competências específicas que lhe sejam atribuídas, a seguinte área de actuação:
 
 Auditoria.
 
-7 - Competem ao vogal José Manuel Eliseu Pinto, para além das competências que lhe advêm da lei como administrador-delegado regional da Solidariedade e Segurança Social do Alentejo, e sem prejuízo das delegações de competências específicas que lhe sejam atribuídas, as seguintes áreas de actuação:
+7 - Competem ao vogal [nome], para além das competências que lhe advêm da lei como administrador-delegado regional da Solidariedade e Segurança Social do Alentejo, e sem prejuízo das delegações de competências específicas que lhe sejam atribuídas, as seguintes áreas de actuação:
 
 Planeamento;
 
@@ -158,7 +160,7 @@ Plano e relatório de actividades;
 
 Organização e sistemas de informação.
 
-8 - Competem ao vogal José Afonso Mouralak Ribeiro de Castro, para além das competências que lhe advêm da lei, e sem prejuízo das delegações de competências específicas que lhe sejam atribuídas, as seguintes áreas de actuação:
+8 - Competem ao vogal [nome], para além das competências que lhe advêm da lei, e sem prejuízo das delegações de competências específicas que lhe sejam atribuídas, as seguintes áreas de actuação:
 
 Comissão de regulamentação da Lei de Bases da Solidariedade e Segurança Social;
 
@@ -168,7 +170,7 @@ Enquadramento e vinculação;
 
 Avaliação procedimental e normativa.
 
-9 - Competem à vogal Cristina Eva Viegas Louro, para além das competências que lhe advêm da lei, e sem prejuízo das delegações de competências específicas que lhe sejam atribuídas, as seguintes áreas de actuação e coordenação nacional:
+9 - Competem à vogal [nome], para além das competências que lhe advêm da lei, e sem prejuízo das delegações de competências específicas que lhe sejam atribuídas, as seguintes áreas de actuação e coordenação nacional:
 
 Fundos comunitários, orientação e despacho dos assuntos da equipa de projecto a criar;
 

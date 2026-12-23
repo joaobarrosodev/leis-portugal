@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -171,9 +173,9 @@ As instalações da BMS são compostas por diversas áreas funcionais, distribu�
 
 a) Átrio, que integra zona de receção, dotada de balcão de atendimento e de disponibilização de informação; espaço igualmente reservado à realização de exposições e à divulgação de eventos e novidades editoriais;
 
-b) Sala Maria Keil, que corresponde a uma sala de leitura para público infantojuvenil, dotada das seguintes áreas funcionais: serviço de atendimento e empréstimo, espaço de consulta documental, Bebeteca, sala de atividades de promoção da leitura, biblioteca de pais e espaço multimédia e audiovisual;
+b) Sala [nome], que corresponde a uma sala de leitura para público infantojuvenil, dotada das seguintes áreas funcionais: serviço de atendimento e empréstimo, espaço de consulta documental, Bebeteca, sala de atividades de promoção da leitura, biblioteca de pais e espaço multimédia e audiovisual;
 
-c) Sala Urbano Tavares Rodrigues, que corresponde a uma sala polivalente, destinada à realização de atividades, eventos e programas culturais ou outras atividades compatíveis com a natureza da BMS, nomeadamente atividades de promoção do livro e da leitura, encontros com escritores, conferências, seminários, palestras, colóquios, reuniões, workshops, formações ou similares;
+c) Sala Urbano [nome], que corresponde a uma sala polivalente, destinada à realização de atividades, eventos e programas culturais ou outras atividades compatíveis com a natureza da BMS, nomeadamente atividades de promoção do livro e da leitura, encontros com escritores, conferências, seminários, palestras, colóquios, reuniões, workshops, formações ou similares;
 
 d) Pátio interior, que corresponde a uma zona ao ar livre, destinada a leitura informal e a projetos de animação da Biblioteca; e,
 
@@ -181,11 +183,11 @@ e) Sanitários e fraldário.
 
 3) Piso 2, de acesso público, que integra:
 
-a) Sala António Lobo Antunes, que corresponde a uma sala de leitura para maiores de 15 anos, dotada de espaço de publicações periódicas, serviço de atendimento e empréstimo, espaço de consulta documental e zonas multimédia e audiovisual;
+a) Sala [nome], que corresponde a uma sala de leitura para maiores de 15 anos, dotada de espaço de publicações periódicas, serviço de atendimento e empréstimo, espaço de consulta documental e zonas multimédia e audiovisual;
 
 b) Cafetaria e esplanada;
 
-c) Sala Garcia Domingues, que corresponde a uma sala de leitura vocacionada para trabalhos de grupo, que alberga o legado documental do especialista em estudos árabes, Dr. José Garcia Domingues, e o espólio do Museu Municipal de Arqueologia; e,
+c) Sala [nome], que corresponde a uma sala de leitura vocacionada para trabalhos de grupo, que alberga o legado documental do especialista em estudos árabes, Dr. [nome], e o espólio do Museu Municipal de Arqueologia; e,
 
 d) Sanitários e fraldário.
 
@@ -557,7 +559,7 @@ j) Instalar e descarregar qualquer tipo de programa ou ficheiros nos computadore
 
 k) Utilizar leitores portáteis de música nas instalações da BMS, exceto os que se encontram equipados com auscultadores, desde que não emitam ruído que incomode terceiros;
 
-l) Manter os telefones móveis em modo de funcionamento audível (fora do modo silencioso) ou efetuar ou atender chamadas nas salas de leitura e na Sala Urbano Tavares Rodrigues;
+l) Manter os telefones móveis em modo de funcionamento audível (fora do modo silencioso) ou efetuar ou atender chamadas nas salas de leitura e na Sala Urbano [nome];
 
 m) Fumar, comer ou beber nas instalações da BMS, salvo nos espaços reservados para esse fim;
 
@@ -587,7 +589,7 @@ v) Impedir ou dificultar a verificação dos seus pertences, por parte de funcio
 
 3 - O acesso à documentação e à internet no espaço dedicado às crianças e jovens é livre, pelo que a responsabilidade pela informação consultada ou acedida pelo menor é, integralmente, do adulto responsável pelo mesmo.
 
-4 - A utilização da Sala António Lobo Antunes por menores de 16 anos, é admitida nas seguintes situações:
+4 - A utilização da Sala [nome] por menores de 16 anos, é admitida nas seguintes situações:
 
 a) Por necessidades de estudo,
 
@@ -655,7 +657,7 @@ l) Serviço de reprografia.
 
 a) Os documentos que se encontram armazenados no depósito;
 
-b) As coleções especiais, nomeadamente a coleção Dr. Garcia Domingues e outras que venham a ser incorporadas futuramente; e,
+b) As coleções especiais, nomeadamente a coleção Dr. [nome] e outras que venham a ser incorporadas futuramente; e,
 
 c) Os documentos áudio e audiovisuais, aos quais os utilizadores têm acesso apenas aos invólucros, devendo os respetivos conteúdos ser solicitados a um dos funcionários do Município de Silves afetos à BMS.
 
@@ -1191,15 +1193,15 @@ A documentação doada para integrar a coleção bibliográfica da BMS é objeto
 
 A utilização das instalações da BMS pode, nos termos da lei e da regulamentação municipal aplicável, ser objeto de cedência a particulares, para a realização de atividades, eventos e programas culturais ou outras atividades compatíveis com a natureza do equipamento.
 
-###### Artigo 74.º — Sala Urbano Tavares Rodrigues
+###### Artigo 74.º — Sala Urbano [nome]
 
-1 - A Sala Urbano Tavares Rodrigues é uma sala polivalente da BMS, que constitui um espaço privilegiado para a realização de atividades, eventos e programas culturais ou outras atividades compatíveis com a natureza da BMS, nomeadamente atividades de promoção do livro e da leitura, encontros com escritores, conferências, seminários, palestras, colóquios, reuniões, workshops, formações ou similares.
+1 - A Sala Urbano [nome] é uma sala polivalente da BMS, que constitui um espaço privilegiado para a realização de atividades, eventos e programas culturais ou outras atividades compatíveis com a natureza da BMS, nomeadamente atividades de promoção do livro e da leitura, encontros com escritores, conferências, seminários, palestras, colóquios, reuniões, workshops, formações ou similares.
 
-2 - A utilização da Sala Urbano Tavares Rodrigues destina-se prioritariamente à realização de atividades, eventos ou programas de índole cultural, organizados pelo Município de Silves.
+2 - A utilização da Sala Urbano [nome] destina-se prioritariamente à realização de atividades, eventos ou programas de índole cultural, organizados pelo Município de Silves.
 
-###### Artigo 75.º — Cedência de Utilização da Sala Urbano Tavares Rodrigues
+###### Artigo 75.º — Cedência de Utilização da Sala Urbano [nome]
 
-1 - Os particulares e as entidades privadas ou públicas que pretendam utilizar a Sala Urbano Tavares Rodrigues, para promover a realização de atividades, eventos e programas culturais ou outras atividades compatíveis com a natureza da BMS, devem apresentar requerimento dirigido ao Presidente da Câmara Municipal de Silves, com a antecedência de 10 dias úteis em relação à data de utilização pretendida, que deve conter:
+1 - Os particulares e as entidades privadas ou públicas que pretendam utilizar a Sala Urbano [nome], para promover a realização de atividades, eventos e programas culturais ou outras atividades compatíveis com a natureza da BMS, devem apresentar requerimento dirigido ao Presidente da Câmara Municipal de Silves, com a antecedência de 10 dias úteis em relação à data de utilização pretendida, que deve conter:
 
 a) A identificação do requerente, sendo que, no caso de pessoa coletiva, deve ser indicada a sua designação social, sede e número de pessoa coletiva, com identificação do seu representante legal através da indicação do respetivo nome, qualidade em que intervém, número de identificação fiscal e residência, e indicação dos respetivos contatos;
 
@@ -1219,7 +1221,7 @@ h) A menção de quaisquer outros elementos considerados relevantes para aferir 
 
 2 - O pedido de utilização referido no número anterior pressupõe a aceitação e o cumprimento das normas gerais de funcionamento das instalações da BMS.
 
-3 - Compete ao Presidente da Câmara Municipal de Silves, mediante informação do responsável da BMS, decidir sobre o pedido de utilização da Sala Urbano Tavares Rodrigues, no prazo de 10 dias úteis após a sua apresentação, e aferir do seu interesse público, classificando, em caso de conflito, os pedidos, de acordo com a seguinte ordem de prioridades:
+3 - Compete ao Presidente da Câmara Municipal de Silves, mediante informação do responsável da BMS, decidir sobre o pedido de utilização da Sala Urbano [nome], no prazo de 10 dias úteis após a sua apresentação, e aferir do seu interesse público, classificando, em caso de conflito, os pedidos, de acordo com a seguinte ordem de prioridades:
 
 a) Atividades, eventos ou programas organizados pelo Município de Silves;
 
@@ -1237,7 +1239,7 @@ g) Atividades ou eventos organizados por entidades públicas; e,
 
 h) Atividades ou eventos organizados por particulares ou entidades privadas.
 
-4 - Quando existam pedidos conflituantes de entidades do mesmo escalão de prioridade, e desde que o interesse público municipal não imponha decisão diferente em função da importância e natureza da situação concreta, constituem fatores de desempate para efeitos da cedência da utilização da Sala Urbano Tavares Rodrigues, os seguintes:
+4 - Quando existam pedidos conflituantes de entidades do mesmo escalão de prioridade, e desde que o interesse público municipal não imponha decisão diferente em função da importância e natureza da situação concreta, constituem fatores de desempate para efeitos da cedência da utilização da Sala Urbano [nome], os seguintes:
 
 a) A entidade ter sede no concelho de Silves;
 
@@ -1245,13 +1247,13 @@ b) A entidade ser titular de contrato-programa de apoio a atividades culturais o
 
 c) Em última instância, a ordem de entrada dos pedidos.
 
-5 - A decisão que recair sobre o pedido de utilização da Sala Urbano Tavares Rodrigues deve ser notificada ao interessado, devendo aquela, no caso de deferimento do pedido e da concessão de autorização de utilização, definir as condições de utilização do espaço, nomeadamente o horário de utilização autorizado e o valor da taxa cujo pagamento haja lugar pela cedência do espaço, a pagar previamente à sua utilização.
+5 - A decisão que recair sobre o pedido de utilização da Sala Urbano [nome] deve ser notificada ao interessado, devendo aquela, no caso de deferimento do pedido e da concessão de autorização de utilização, definir as condições de utilização do espaço, nomeadamente o horário de utilização autorizado e o valor da taxa cujo pagamento haja lugar pela cedência do espaço, a pagar previamente à sua utilização.
 
-6 - Em qualquer circunstância, a cedência de utilização da Sala Urbano Tavares Rodrigues fora das horas normais de funcionamento da BMS, bem como o manuseamento do equipamento audiovisual existente, está sujeito ao acompanhamento e supervisão de funcionário do Município de Silves.
+6 - Em qualquer circunstância, a cedência de utilização da Sala Urbano [nome] fora das horas normais de funcionamento da BMS, bem como o manuseamento do equipamento audiovisual existente, está sujeito ao acompanhamento e supervisão de funcionário do Município de Silves.
 
 ###### Artigo 76.º — Deveres do Utilizador
 
-1 - Sem prejuízo do cumprimento das demais obrigações constantes do presente regulamento, o beneficiário da cedência de utilização da Sala Urbano Tavares Rodrigues está sujeito aos seguintes deveres:
+1 - Sem prejuízo do cumprimento das demais obrigações constantes do presente regulamento, o beneficiário da cedência de utilização da Sala Urbano [nome] está sujeito aos seguintes deveres:
 
 a) Proceder ao pagamento tempestivo da taxa devida pela cedência de utilização do espaço;
 
@@ -1263,17 +1265,17 @@ d) Assumir a responsabilidade por qualquer dano ou prejuízo causado nos materia
 
 e) Acatar as orientações do responsável da BMS, quando relacionadas com a boa utilização dos materiais, equipamentos e instalações.
 
-2 - A fixação e exposição de cartazes, fotografias ou outros materiais e equipamentos, na Sala Urbano Tavares Rodrigues e demais instalações da BMS, carece de autorização prévia do responsável da BMS.
+2 - A fixação e exposição de cartazes, fotografias ou outros materiais e equipamentos, na Sala Urbano [nome] e demais instalações da BMS, carece de autorização prévia do responsável da BMS.
 
 ###### Artigo 77.º — Atividades de Interesse Público Municipal
 
-As atividades, eventos ou programas culturais promovidos, coorganizados ou apoiados pelo Município de Silves, sobrepõem-se, em qualquer altura ou ocasião, às atividades ou eventos desenvolvidos ou programados por terceiros, ao abrigo de uma autorização de utilização da Sala Urbano Tavares Rodrigues.
+As atividades, eventos ou programas culturais promovidos, coorganizados ou apoiados pelo Município de Silves, sobrepõem-se, em qualquer altura ou ocasião, às atividades ou eventos desenvolvidos ou programados por terceiros, ao abrigo de uma autorização de utilização da Sala Urbano [nome].
 
 ###### Artigo 78.º — Extinção da Autorização de Utilização
 
-1 - Qualquer decisão que consubstancie a autorização de utilização da Sala Urbano Tavares Rodrigues por particulares, entidades privadas ou entidades públicas, pode ser revogada a qualquer momento por despacho do Presidente da Câmara Municipal de Silves, quando imperativos de interesse público assim o imponham.
+1 - Qualquer decisão que consubstancie a autorização de utilização da Sala Urbano [nome] por particulares, entidades privadas ou entidades públicas, pode ser revogada a qualquer momento por despacho do Presidente da Câmara Municipal de Silves, quando imperativos de interesse público assim o imponham.
 
-2 - Por despacho do Presidente da Câmara Municipal de Silves pode ser declarada a caducidade da autorização de utilização da Sala Urbano Tavares Rodrigues por particulares, entidades privadas ou entidades públicas, nomeadamente nas seguintes circunstâncias:
+2 - Por despacho do Presidente da Câmara Municipal de Silves pode ser declarada a caducidade da autorização de utilização da Sala Urbano [nome] por particulares, entidades privadas ou entidades públicas, nomeadamente nas seguintes circunstâncias:
 
 a) Quando ocorra a falta de pagamento das taxas devidas pela cedência de utilização do espaço, no prazo fixado para o efeito;
 
@@ -1281,11 +1283,11 @@ b) Quando se verifique que o particular, entidade privada ou entidade pública a
 
 c) Quando se constate a utilização do espaço por outras pessoas ou entidades que não quem formulou o pedido de cedência de utilização.
 
-3 - A revogação ou declaração de caducidade da autorização de utilização da Sala Urbano Tavares Rodrigues deve ser precedida da audiência prévia do interessado, sem prejuízo do disposto nas alíneas a) e c) do n.º 1 do artigo 124.º do Código do Procedimento Administrativo.
+3 - A revogação ou declaração de caducidade da autorização de utilização da Sala Urbano [nome] deve ser precedida da audiência prévia do interessado, sem prejuízo do disposto nas alíneas a) e c) do n.º 1 do artigo 124.º do Código do Procedimento Administrativo.
 
-4 - A revogação da autorização de utilização da Sala Urbano Tavares Rodrigues, quando fundada em imperativos de interesse público, não confere o direito a qualquer indemnização ou compensação, podendo apenas haver lugar à devolução do valor da taxa paga correspondente ao período temporal não utilizado.
+4 - A revogação da autorização de utilização da Sala Urbano [nome], quando fundada em imperativos de interesse público, não confere o direito a qualquer indemnização ou compensação, podendo apenas haver lugar à devolução do valor da taxa paga correspondente ao período temporal não utilizado.
 
-5 - A declaração de caducidade da autorização de utilização da Sala Urbano Tavares Rodrigues não confere o direito a qualquer indemnização ou compensação, não havendo lugar à devolução da taxa já paga por conta da utilização daquele espaço.
+5 - A declaração de caducidade da autorização de utilização da Sala Urbano [nome] não confere o direito a qualquer indemnização ou compensação, não havendo lugar à devolução da taxa já paga por conta da utilização daquele espaço.
 
 ### CAPÍTULO IX — Acidentes Pessoais e Sinistros nas Instalações
 
@@ -1293,7 +1295,7 @@ c) Quando se constate a utilização do espaço por outras pessoas ou entidades 
 
 1 - O Município de Silves não se responsabiliza por acidentes pessoais ou sinistros resultantes de imprudência ou mau uso das instalações e/ou equipamentos da BMS.
 
-2 - O Município de Silves não se responsabiliza por qualquer acidente ou sinistro que ocorra durante a cedência de utilização da Sala Urbano Tavares Rodrigues ou de quaisquer outras instalações da BMS.
+2 - O Município de Silves não se responsabiliza por qualquer acidente ou sinistro que ocorra durante a cedência de utilização da Sala Urbano [nome] ou de quaisquer outras instalações da BMS.
 
 3 - Ficam excluídos do disposto nos números anteriores os acidentes ou sinistros que ocorram devido a deficiência ou ao mau estado de conservação do edifício ou de equipamentos cuja manutenção seja da competência do Município de Silves.
 
@@ -1305,13 +1307,13 @@ c) Quando se constate a utilização do espaço por outras pessoas ou entidades 
 
 2 - Os preços devidos pelos bens fornecidos ou serviços prestados pela BMS, que não constem da tabela referida no número anterior, são fixados por deliberação da Câmara Municipal de Silves, nos termos da lei.
 
-3 - As taxas devidas pela cedência de utilização das instalações da BMS, designadamente da Sala Urbano Tavares Rodrigues, constam da tabela geral de taxas do Regulamento de Taxas e Licenças Municipais do Município de Silves.
+3 - As taxas devidas pela cedência de utilização das instalações da BMS, designadamente da Sala Urbano [nome], constam da tabela geral de taxas do Regulamento de Taxas e Licenças Municipais do Município de Silves.
 
 ###### Artigo 81.º — Isenções
 
 1 - As isenções de preços inerentes aos bens fornecidos ou serviços prestados pela BMS constam do Regulamento de Tarifas e Preços do Município de Silves.
 
-2 - As isenções de taxas inerentes à cedência de utilização das instalações da BMS, designadamente da Sala Urbano Tavares Rodrigues, constam do Regulamento de Taxas e Licenças Municipais do Município de Silves.
+2 - As isenções de taxas inerentes à cedência de utilização das instalações da BMS, designadamente da Sala Urbano [nome], constam do Regulamento de Taxas e Licenças Municipais do Município de Silves.
 
 3 - A isenção do pagamento da taxa devida pela cedência de utilização das instalações da BMS, para a realização de atividade, evento ou programa cultural, implica a menção ao apoio do Município de Silves e a inclusão do seu logótipo em todos os meios de publicitação da iniciativa cultural a realizar.
 

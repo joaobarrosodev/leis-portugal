@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Por ter saído com inexatidão o sumário da Deliberação n.º 323/2022, publicada no Diário da República, 2.ª série, n.º 52, de 15 de março de 2022, procede-se à respetiva retificação. Assim, onde se lê:
 
-«da licenciada Angelina Maria Pereira»
+«da licenciada [nome]»
 
 deve ler-se:
 
-«da mestre Angelina Maria Pereira».
+«da mestre [nome]».
 
 16 de março de 2022. - A Diretora do Departamento de Recursos Humanos, Ana Antunes.
 

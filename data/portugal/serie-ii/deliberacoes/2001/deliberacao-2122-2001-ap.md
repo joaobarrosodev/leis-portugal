@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2122/2001 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 23 de Outubro de 2001:
 
-José António Moreira da Silva, enfermeiro graduado - autorizada a transferência do quadro de pessoal do Hospital da Senhora da Oliveira - Guimarães para idêntico lugar do quadro de pessoal do Hospital de São José de Fafe, a partir de 1 de Janeiro de 2001, com exoneração das anteriores funções a partir dessa data.
+[nome], enfermeiro graduado - autorizada a transferência do quadro de pessoal do Hospital da Senhora da Oliveira - Guimarães para idêntico lugar do quadro de pessoal do Hospital de São José de Fafe, a partir de 1 de Janeiro de 2001, com exoneração das anteriores funções a partir dessa data.
 
 19 de Novembro de 2001. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

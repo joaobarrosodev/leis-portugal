@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 160,
 
 Assim, onde se lê:
 
-«Licenciada Rita Alexandra Pereira da Silva Sequeira Linhas - Vila do Conde e Tribunal de Trabalho do Porto;
+«Licenciada [nome] - Vila do Conde e Tribunal de Trabalho do Porto;
 
-Licenciada Elsa Cristina Moreira da Silva - Barcelos e Tribunal de Trabalho de Vila Nova de Gaia;»
+Licenciada [nome] - Barcelos e Tribunal de Trabalho de Vila Nova de Gaia;»
 
 deve ler-se:
 
-«Licenciada Rita Alexandra Pereira da Silva Sequeira Linhas - Vila do Conde e Tribunal do Trabalho de Viana do Castelo;
+«Licenciada [nome] - Vila do Conde e Tribunal do Trabalho de Viana do Castelo;
 
-Licenciada Elsa Cristina Moreira da Silva - Barcelos e Tribunal do Trabalho de Santo Tirso;»
+Licenciada [nome] - Barcelos e Tribunal do Trabalho de Santo Tirso;»
 
 6 de Outubro de 2010. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.
 

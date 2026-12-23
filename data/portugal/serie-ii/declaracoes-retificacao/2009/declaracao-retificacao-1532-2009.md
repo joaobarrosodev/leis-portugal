@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ Para os devidos efeitos se declara que, o aviso n.º 2973/2009, publicado no Di�
 
 Onde se lê:
 
-Divisão de Obras Particulares e Gestão Urbanística, com o Técnico Superior (Licenciatura em Engenharia Civil), José Luís Ferreira Lima;
+Divisão de Obras Particulares e Gestão Urbanística, com o Técnico Superior (Licenciatura em Engenharia Civil), [nome];
 
-Divisão de Obras, Serviços Urbanos e Ambiente, com a Técnica Superior (Licenciatura em Engenharia Civil), Maria Luísa Nunes Marques Camacho.
+Divisão de Obras, Serviços Urbanos e Ambiente, com a Técnica Superior (Licenciatura em Engenharia Civil), [nome].
 
 Deverá ler-se:
 
-Divisão de Obras, Serviços Urbanos e Ambiente, com o Técnico Superior (Licenciatura em Engenharia Civil), José Luís Ferreira Lima;
+Divisão de Obras, Serviços Urbanos e Ambiente, com o Técnico Superior (Licenciatura em Engenharia Civil), [nome];
 
-Divisão de Obras Particulares e Gestão Urbanística, com a Técnica Superior (Licenciatura em Engenharia Civil), Maria Luísa Nunes Marques Camacho.
+Divisão de Obras Particulares e Gestão Urbanística, com a Técnica Superior (Licenciatura em Engenharia Civil), [nome].
 
 25 de Maio de 2009. - O Presidente da Câmara, Francisco Ivo de Lima Portela.
 

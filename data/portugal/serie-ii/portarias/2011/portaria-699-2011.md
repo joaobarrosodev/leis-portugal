@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3266690:por
 title: Portaria n.º 699/2011
 short_title: null
-summary: Nomeia o tenente-coronel de artilharia Hélder António da Silva Perdigão «ASP OIS 0007 - chief targetting» no Quartel-General
-  do Corpo de Destacamento Rápido da OTAN em Espanha, em Valência
+summary: Nomeia o tenente-coronel de artilharia [nome] «ASP OIS 0007 - chief targetting» no Quartel-General do Corpo de Destacamento
+  Rápido da OTAN em Espanha, em Valência
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 699/2011
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto no [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, nomear o tenente-coronel de artilharia (03452087) Hélder António da Silva Perdigão no cargo «ASP OIS 0007 - chief targetting» no Quartel-General do Corpo de Destacamento Rápido da OTAN em Espanha (NATO Rapid Deployable Corps Spain Headquarters - NRDC SP HQ), em Valência, no Reino de Espanha, em substituição do tenente-coronel de artilharia (15369685) João Luís Morgado Silveira, que fica exonerado do referido cargo pela presente portaria, na data em que o oficial agora nomeado assuma funções.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto no [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, nomear o tenente-coronel de artilharia ([número]) [nome] no cargo «ASP OIS 0007 - chief targetting» no Quartel-General do Corpo de Destacamento Rápido da OTAN em Espanha (NATO Rapid Deployable Corps Spain Headquarters - NRDC SP HQ), em Valência, no Reino de Espanha, em substituição do tenente-coronel de artilharia ([número]) [nome], que fica exonerado do referido cargo pela presente portaria, na data em que o oficial agora nomeado assuma funções.
 
 Nos termos do artigo 6.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

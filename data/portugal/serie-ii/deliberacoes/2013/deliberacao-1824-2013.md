@@ -4,8 +4,7 @@ id: pt:dre:1525015:por
 title: Deliberação n.º 1824/2013
 short_title: null
 summary: Procedimento concursal para preenchimento de dois postos de trabalho na carreira/categoria de técnicos de diagnóstico
-  e terapêutica aviso n.º 19072/2010, Diário da República, 2.ª série, n.º 188 de 27 de setembro, Baixo Mondego III, Célia
-  Azevedo
+  e terapêutica aviso n.º 19072/2010, Diário da República, 2.ª série, n.º 188 de 27 de setembro, Baixo Mondego III, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

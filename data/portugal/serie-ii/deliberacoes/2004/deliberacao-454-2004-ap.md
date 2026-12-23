@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,49 +86,49 @@ validation:
 
 Deliberação n.º 454/2004 - AP. - Por deliberação de 18 de Dezembro de 2003 do conselho de administração do Hospital do Conde do Bracial, foi autorizada a renovação do regime de horário acrescido, até 30 de Junho de 2004, dos enfermeiros abaixo indicados:
 
-Amaro Silva Pinto.
+[nome].
 
-Ana Cristina Duarte Pereira.
+[nome].
 
-Ana Cristina V. Guerreiro.
+[nome].
 
-Ana Teresa Lourenço Raposo.
+[nome].
 
-Anabela Carapinha Saúde Silva.
+[nome].
 
-António Manuel F. César.
+[nome].
 
-Delmira Cristina F. C. S. Lino.
+[nome].
 
-Emília Maria Correia Espada Ludovino.
+[nome].
 
-Ercília Glória Sota Gonçalves.
+[nome].
 
-Isaura Maria Gonçalves Albino Marques Matos.
+[nome].
 
-Isaurinda José G. M. S. Salema.
+[nome].
 
-Leonor Alexandra Assis Costa Santiago.
+[nome].
 
-Maria da Graça Mira Candeias Carvalhinho Ventura.
+[nome].
 
-Maria Helena Cabecinha Guerreiro Lucas.
+[nome].
 
-Maria João Sabido.
+[nome].
 
-Maria Margarida S. P. Farto Silva.
+[nome].
 
-Maria Teresinha Correia Silva.
+[nome].
 
-Maribel Susana Pereira Menano Sobral.
+[nome].
 
-Sandra Isabel Moura Espada.
+[nome].
 
-Susana Maria Garlito Sanches.
+[nome].
 
-Tamara Verbeeck Francisco.
+[nome].
 
-Teresa Cristina Beja S. S. Piedade.
+[nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

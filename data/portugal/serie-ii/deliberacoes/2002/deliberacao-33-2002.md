@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 # Deliberação n.º 33/2002
 
-Deliberação n.º 33/2002. - Competências do director. - O conselho de administração (CA), ao abrigo da alínea d) da cláusula VIII do protocolo que criou o Centro de Formação Profissional da Indústria de Calçado, homologado pela [Portaria n.º 488/87](https://diariodarepublica.pt/dr/detalhe/portaria/488-1987-419228), de 8 de Junho, delega no director do Centro, engenheiro Octávio Valente de Oliveira Duarte, competências para exercer os seguintes poderes:
+Deliberação n.º 33/2002. - Competências do director. - O conselho de administração (CA), ao abrigo da alínea d) da cláusula VIII do protocolo que criou o Centro de Formação Profissional da Indústria de Calçado, homologado pela [Portaria n.º 488/87](https://diariodarepublica.pt/dr/detalhe/portaria/488-1987-419228), de 8 de Junho, delega no director do Centro, engenheiro [nome], competências para exercer os seguintes poderes:
 
 1 - No âmbito da gestão corrente:
 
@@ -214,14 +216,14 @@ c) Os contratos de fornecimento (publicidade e propaganda, manutenção ou outro
 
 Exceptuam-se as seguintes situações:
 
-a) Os cheques de valor igual ou inferior a Euro 10 000 poderão ser movimentados com a assinatura do director do CFPIC, engenheiro Octávio Valente de Oliveira Duarte, em conjunto com a assinatura da chefe do Departamento Administrativo-Financeiro, Aurora Perpétua da Silva Lopes Vieira, ou da tesoureira, Maria Emília Pinho Santiago, e no impedimento de qualquer um destes elementos deverá ser utilizada a assinatura do presidente do conselho de administração, Dr. Abílio Manuel Barbosa de Sousa Rocha, ou do presidente substituto, Dr. Carlos Manuel Preguiça Fragão, ou do vogal, representante da APICCAPS, José Eugénio Leite Faria, ou do vogal, representante do SOIC, Manuel Graça Gomes da Costa;
+a) Os cheques de valor igual ou inferior a Euro 10 000 poderão ser movimentados com a assinatura do director do CFPIC, engenheiro [nome], em conjunto com a assinatura da chefe do Departamento Administrativo-Financeiro, [nome], ou da tesoureira, [nome], e no impedimento de qualquer um destes elementos deverá ser utilizada a assinatura do presidente do conselho de administração, Dr. [nome], ou do presidente substituto, Dr. [nome], ou do vogal, representante da APICCAPS, [nome], ou do vogal, representante do SOIC, [nome];
 
-b) Na conta para movimentação da delegação de Felgueiras - esta alimentada apenas pela transferência das contas da sede, no que respeita a verbas destinadas a despesas de funcionamento da delegação, sujeita à regra do fundo fixo - obrigar-se-á por duas assinaturas, devendo uma delas ser obrigatoriamente a do director, engenheiro Octávio Valente de Oliveira Duarte, a da chefe administrativo-financeiro, Aurora Perpétua da Silva Lopes Vieira, ou da coordenadora Maria de Fátima da Cunha Leite, e ou de outro responsável, Carla Marina dos Santos Durães, na referida delegação nomeada para o efeito;
+b) Na conta para movimentação da delegação de Felgueiras - esta alimentada apenas pela transferência das contas da sede, no que respeita a verbas destinadas a despesas de funcionamento da delegação, sujeita à regra do fundo fixo - obrigar-se-á por duas assinaturas, devendo uma delas ser obrigatoriamente a do director, engenheiro [nome], a da chefe administrativo-financeiro, [nome], ou da coordenadora [nome], e ou de outro responsável, [nome], na referida delegação nomeada para o efeito;
 
-c) As transferências da nossa conta para a conta de terceiros, de valor igual ou inferior a Euro 10 000, assim como as transferências colectivas de ordenados para as contas dos funcionários, as bolsas dos formandos e os serviços prestados pelos trabalhadores independentes, podem ser efectuadas pelos bancos bastando para o efeito que o respectivo pedido seja assinado pelo director do Centro, engenheiro Octávio Valente de Oliveira Duarte, conjuntamente com a assinatura da chefe do Departamento Administrativo-Financeiro, Aurora Perpétua da Silva Lopes Vieira, e ou da tesoureira Maria Emília Pinho Santiago;
+c) As transferências da nossa conta para a conta de terceiros, de valor igual ou inferior a Euro 10 000, assim como as transferências colectivas de ordenados para as contas dos funcionários, as bolsas dos formandos e os serviços prestados pelos trabalhadores independentes, podem ser efectuadas pelos bancos bastando para o efeito que o respectivo pedido seja assinado pelo director do Centro, engenheiro [nome], conjuntamente com a assinatura da chefe do Departamento Administrativo-Financeiro, [nome], e ou da tesoureira [nome];
 
 3.5 - Dar conhecimento ao CA de todos os actos abrangidos na totalidade dos n.os 1.2, 1.4, 1.5, 1.14, 1.16, 3.1 e 3.2 na primeira reunião do CA imediata à ocorrência destes actos.
 
 4 - A presente delegação de competências não pode ser subdelegada e entra imediatamente em vigor considerando-se ratificados todos os actos anteriormente praticados que se mostrem conforme a mesma.
 
-19 de Dezembro de 2001. - O Conselho de Administração: Abílio Manuel Barbosa de Sousa Rocha - Carlos Manuel Preguiça Fragão - José Eugénio Leite Faria - Manuel Graça Gomes da Costa.
+19 de Dezembro de 2001. - O Conselho de Administração: [nome] - [nome] - [nome] - [nome].

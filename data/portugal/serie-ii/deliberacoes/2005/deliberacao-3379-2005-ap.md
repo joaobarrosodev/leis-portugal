@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,14 +102,14 @@ Renovação:
 
 Técnico de diagnóstico e terapêutica:
 
-Joana Alexandra Ferreira Borges - 18 de Julho de 2005.
+[nome] - 18 de Julho de 2005.
 
 Enfermagem:
 
-Fátima Andreia Magalhães Capela - 11 de Julho de 2005.
+[nome] - 11 de Julho de 2005.
 
-Bruno Roberto Silva Chamusca - 18 de Julho de 2005.
+[nome] - 18 de Julho de 2005.
 
-Daniela Patrícia Oliveira Ventura - 18 de Julho de 2005.
+[nome] - 18 de Julho de 2005.
 
 16 de Setembro de 2005. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 # Deliberação n.º 1418/2024
 
-Nos termos do disposto no artigo n.º 25, do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, tendo em consideração as alterações conferidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, o Conselho Geral, do Agrupamento de Escolas João Villaret, Loures, deliberou, em 18 de abril de 2024, por unanimidade, a recondução para o exercício do cargo de Diretora do Agrupamento, a professora do Agrupamento de Escolas, Paula Cristina Marques Natálio, para o quadriénio 2024-2028.
+Nos termos do disposto no artigo n.º 25, do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, tendo em consideração as alterações conferidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, o Conselho Geral, do Agrupamento de Escolas [nome], Loures, deliberou, em 18 de abril de 2024, por unanimidade, a recondução para o exercício do cargo de Diretora do Agrupamento, a professora do Agrupamento de Escolas, [nome], para o quadriénio 2024-2028.
 
-A Diretora Paula Cristina Marques Natálio tomou posse no dia 18 de junho de 2024.
+A Diretora [nome] tomou posse no dia 18 de junho de 2024.
 
 20 de junho de 2024. - A Presidente do Conselho Geral, Carla Maria Mateus Pereira Domingos de Abreu.
 

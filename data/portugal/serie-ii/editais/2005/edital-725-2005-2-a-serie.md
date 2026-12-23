@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -188,12 +190,12 @@ Presidente - Professor-adjunto licenciado Júlio César Duarte Ferrolho, preside
 
 Vogais:
 
-Professora-coordenadora Doutora Cristina Maria Pinto da Silva, do Instituto Superior de Contabilidade e Administração do Porto.
+Professora-coordenadora [nome], do Instituto Superior de Contabilidade e Administração do Porto.
 
-Professor-coordenador mestre José Orlando Strecht Ribeiro, da Escola Superior de Educação de Lisboa.
+Professor-coordenador mestre [nome], da Escola Superior de Educação de Lisboa.
 
-Professor-adjunto mestre Raul Manuel das Roucas Filipe, da Escola Superior de Hotelaria e Turismo do Estoril.
+Professor-adjunto mestre [nome], da Escola Superior de Hotelaria e Turismo do Estoril.
 
-Vogal suplente - Professora-adjunta Doutora Clara Maria Laranjeiro Sarmento e Santos, do Instituto Superior de Contabilidade e Administração do Porto.
+Vogal suplente - Professora-adjunta [nome], do Instituto Superior de Contabilidade e Administração do Porto.
 
 19 de Julho de 2005. - O Presidente do Conselho Directivo, Júlio César Duarte Ferrolho.

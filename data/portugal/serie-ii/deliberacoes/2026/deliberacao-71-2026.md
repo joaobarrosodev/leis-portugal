@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 71/2026
 
-Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde de Barcelos/Esposende, E. P. E., de 09/10/2025, e nos termos do estabelecido no artigo 99.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) de 4 de agosto, foi designada a Dr.ª Catarina Andreia Abreu Magalhães, em regime de comissão de serviço, para o cargo de Diretora do Serviço de Capital Humano desta ULS, com efeitos a 2 de janeiro de 2026, na sequência do procedimento de manifestação de interesse individual conducente ao recrutamento de Diretor(a) do Serviço de Capital Humano, aberto pelo [Aviso n.º 13719/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/13719-2025-919711475), publicado no DR, 2.ª série, n.º 103, de 29 de maio de 2025.
+Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde de Barcelos/Esposende, E. P. E., de 09/10/2025, e nos termos do estabelecido no artigo 99.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) de 4 de agosto, foi designada a Dr.ª [nome], em regime de comissão de serviço, para o cargo de Diretora do Serviço de Capital Humano desta ULS, com efeitos a 2 de janeiro de 2026, na sequência do procedimento de manifestação de interesse individual conducente ao recrutamento de Diretor(a) do Serviço de Capital Humano, aberto pelo [Aviso n.º 13719/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/13719-2025-919711475), publicado no DR, 2.ª série, n.º 103, de 29 de maio de 2025.
 
 15 de janeiro de 2026. - O Presidente do Conselho de Administração, Tiago Jorge Carvalho Gonçalves.
 

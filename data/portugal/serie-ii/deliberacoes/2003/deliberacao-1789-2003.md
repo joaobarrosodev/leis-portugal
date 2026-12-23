@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Deliberação n.º 1789/2003. - 1 - Nos termos conjugados do n.º 1 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos Estatutos do Instituto das Estradas de Portugal (IEP), aprovados em anexo ao [Decreto-Lei n.º 227/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2002-425887), de 30 de Outubro, da Resolução do Conselho de Ministros n.º 76-B/2001, de 7 de Novembro, na sequência da reunião realizada em 16 de Julho de 2003 e no uso da faculdade que lhe foi conferida no n.º 1 do despacho n.º 12 463/2003 (2.ª série), de 5 de Junho, do Secretário de Estado das Obras Públicas, o conselho de administração deliberou:
 
-1.1 - Subdelegar no presidente do conselho de administração do Instituto de Estradas de Portugal (IEP), engenheiro José Luís Ribeiro dos Santos, as competências para a prática dos seguintes actos:
+1.1 - Subdelegar no presidente do conselho de administração do Instituto de Estradas de Portugal (IEP), engenheiro [nome], as competências para a prática dos seguintes actos:
 
 a) Autorizar despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, nos termos da alínea c) do n.º 3 do artigo 17.º e do n.º 2 do artigo 28.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante de Euro 2 500 000;
 
@@ -108,7 +110,7 @@ b) Autorizar despesas com empreitadas de obras públicas e aquisição de bens e
 
 c) Autorizar os procedimentos previstos nos termos do n.º 2 do artigo 79.º e do n.º 1 do artigo 205.º do referido diploma, até ao montante de Euro 500 000, bem como as inerentes despesas.
 
-1.2 - Subdelegar no vice-presidente do conselho de administração do Instituto de Estradas de Portugal (IEP), engenheiro João Manuel de Sousa Marques, no âmbito das áreas de responsabilidade relativas à conservação, exploração e segurança rodoviária e das concessões, as competências para a prática dos seguintes actos:
+1.2 - Subdelegar no vice-presidente do conselho de administração do Instituto de Estradas de Portugal (IEP), engenheiro [nome], no âmbito das áreas de responsabilidade relativas à conservação, exploração e segurança rodoviária e das concessões, as competências para a prática dos seguintes actos:
 
 a) Autorizar despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, nos termos da alínea c) do n.º 3 do artigo 17.º e do n.º 2 do artigo 28.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante de Euro 2 000 000;
 
@@ -116,7 +118,7 @@ b) Autorizar despesas com empreitadas de obras públicas e aquisição de bens e
 
 c) Autorizar os procedimentos previstos nos termos do n.º 2 do artigo 79.º e do n.º 1 do artigo 205.º do referido diploma, até ao montante de Euro 250 000, bem como as inerentes despesas.
 
-1.3 - Subdelegar no vogal do conselho de administração do Instituto de Estradas de Portugal (IEP), Doutor Rui Filipe Moura Gomes, no âmbito das áreas de responsabilidade relativas às finanças, recursos humanos, sistemas de informação, património e expropriações, as competências para a prática dos seguintes actos:
+1.3 - Subdelegar no vogal do conselho de administração do Instituto de Estradas de Portugal (IEP), Doutor [nome], no âmbito das áreas de responsabilidade relativas às finanças, recursos humanos, sistemas de informação, património e expropriações, as competências para a prática dos seguintes actos:
 
 a) Autorizar despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, nos termos da alínea c) do n.º 3 do artigo 17.º e do n.º 2 do artigo 28.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante de Euro 1 500 000;
 
@@ -124,7 +126,7 @@ b) Autorizar despesas com empreitadas de obras públicas e aquisição de bens e
 
 c) Autorizar os procedimentos previstos nos termos do n.º 2 do artigo 79.º e do n.º 1 do artigo 205.º do referido diploma, até ao montante de Euro 150 000, bem como as inerentes despesas.
 
-1.4 - Subdelegar na vogal do conselho de administração do Instituto de Estradas de Portugal (IEP), engenheira Maria Cristina da Cunha Honório Paulino Resende Elvas, no âmbito das áreas de responsabilidade relativas ao planeamento e desenvolvimento, projectos e empreendimentos, programa EURO 2004, obras de arte e estruturas especiais, as competências para a prática dos seguintes actos:
+1.4 - Subdelegar na vogal do conselho de administração do Instituto de Estradas de Portugal (IEP), engenheira [nome], no âmbito das áreas de responsabilidade relativas ao planeamento e desenvolvimento, projectos e empreendimentos, programa EURO 2004, obras de arte e estruturas especiais, as competências para a prática dos seguintes actos:
 
 a) Autorizar despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, nos termos da alínea c) do n.º 3 do artigo 17.º e do n.º 2 do artigo 28.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante de Euro 1 500 000;
 
@@ -132,7 +134,7 @@ b) Autorizar despesas com empreitadas de obras públicas e aquisição de bens e
 
 c) Autorizar os procedimentos previstos nos termos do n.º 2 do artigo 79.º e do n.º 1 do artigo 205.º do referido diploma, até ao montante de Euro 150 000, bem como as inerentes despesas.
 
-1.5 - Subdelegar nos directores coordenadores, engenheiro João Albino Correia Grade, engenheiro José Emídio Modesto de Oliveira, engenheiro José Monteiro Meliço, engenheiro Rui Manuel Esteves da Costa Manteigas e engenheiro Carlos Alberto Monteiro Bicas, no âmbito das áreas funcionais e de responsabilidades estabelecidas pela Ordem de Serviço n.º 05/2002/CA, do IEP, as competências para a prática dos seguintes actos:
+1.5 - Subdelegar nos directores coordenadores, engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome] e engenheiro [nome], no âmbito das áreas funcionais e de responsabilidades estabelecidas pela Ordem de Serviço n.º 05/2002/CA, do IEP, as competências para a prática dos seguintes actos:
 
 a) Autorizar despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, nos termos da alínea c) do n.º 3 do artigo 17.º e do n.º 2 do artigo 28.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante de Euro 1 000 000 para os directores coordenadores das áreas de conservação, exploração e segurança rodoviária e projectos e empreendimentos e até ao montante de Euro 1 750 000 para os directores coordenadores das áreas de planeamento e desenvolvimento, concessões e obras de arte e estruturas especiais;
 
@@ -140,7 +142,7 @@ b) Autorizar despesas com empreitadas de obras públicas e aquisição de bens e
 
 c) Autorizar os procedimentos previstos nos termos do n.º 2 do artigo 79.º e do n.º 1 do artigo 205.º do referido diploma, até ao montante de Euro 1 100 000, bem como as inerentes despesas.
 
-1.6 - Subdelegar nos directores de Estradas, engenheiro Joaquim Adriano Flor de Almeida Rosa, engenheiro Luís Manuel de Castro Melo, engenheiro José Alberto da Cunha Martins Peixoto, engenheiro Manuel Cordeiro Fernandes, engenheiro Albano Costa Oliveira, engenheiro José António de Almeida Gomes, engenheiro Joaquim Mendes dos Santos Bilro, engenheiro António Joaquim Simões Vasco, engenheira Maria de Jesus Coelho de Castro, engenheiro Luís António Serrano Pinelo, engenheira Ana Paula de Sousa Tavares, engenheiro Joaquim Manuel Ramos Cavalheiro, engenheiro Alcindo Duarte Cordeiro, engenheiro José Augusto Santana Gonçalves, engenheiro António Luís Rodrigues da Cruz, engenheiro Jorge Manuel da Costa Machado e engenheiro António dos Anjos Lourenço Tavares Martins, no âmbito das suas unidades e respectivas estruturas, as competências para a prática dos seguintes acto:
+1.6 - Subdelegar nos directores de Estradas, engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheira [nome], engenheiro [nome], engenheira [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome] e engenheiro [nome], no âmbito das suas unidades e respectivas estruturas, as competências para a prática dos seguintes acto:
 
 a) Autorizar despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, nos termos da alínea c) do n.º 3 do artigo 17.º e do n.º 2 do artigo 28.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante de Euro 1 325 000;
 
@@ -150,7 +152,7 @@ c) Autorizar despesas com empreitadas de obras públicas, nos termos do n.º 1 d
 
 d) Autorizar os procedimentos previstos nos termos do n.º 2 do artigo 79.º e do n.º 1 do artigo 205.º do referido diploma, até ao montante de Euro 150 000, bem como as inerentes despesas.
 
-1.7 - Subdelegar nos directores de empreendimentos engenheiro Eurico Jorge Eugénio Costa, engenheiro Luís Maria Alves Varela Martins, engenheiro Jorge Antunes Simões Bernardo, engenheiro Carlos Manuel Cruz Santinho Horta, engenheiro António Jorge Jesus Grego e engenheiro Jorge Manuel César Freire, no âmbito das suas unidades e respectivas estruturas, a competência para a prática dos seguintes actos:
+1.7 - Subdelegar nos directores de empreendimentos engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome] e engenheiro [nome], no âmbito das suas unidades e respectivas estruturas, a competência para a prática dos seguintes actos:
 
 a) Autorizar despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, nos termos da alínea c) do n.º 3 do artigo 17.º e do n.º 2 do artigo 28.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante de Euro 1 400 000;
 

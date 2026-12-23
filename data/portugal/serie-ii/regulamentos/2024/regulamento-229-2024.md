@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -424,11 +426,11 @@ O presente Regulamento e a tabela de taxas e licenças (anexo I) entram em vigor
 
 Aprovada em Reunião do Executivo em 28/12/2023:
 
-Presidente - Acácio João Lopes Fernandes; Secretária - Maria da Conceição Diniz Dantas Fiúza; Tesoureiro - Paulo Manuel Correia Martins.
+Presidente - [nome]; Secretária - [nome]; Tesoureiro - [nome].
 
 Aprovada em Assembleia de Freguesia 22/12/2023
 
-Presidente - Elisabete Maria da Costa Morgado Pires; Secretário - João Pereira Pinheiro
+Presidente - [nome]; Secretário - [nome]
 
 ## ANEXO I — Tabela Geral de Taxas e Licenças
 

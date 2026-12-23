@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -206,7 +208,7 @@ E = entrevista profissional de selecção.
 
 10.1 - De acordo com a alínea g) do artigo 27.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, os critérios de apreciação e ponderação da avaliação curricular e da entrevista profissional de selecção, bem como o sistema de classificação final, incluindo a respectiva fórmula classificativa, constam da acta das reuniões do júri do concurso, sendo a mesma facultada aos candidatos sempre que solicitada.
 
-11 - As candidaturas deverão ser formalizadas mediante requerimento, entregue pessoalmente ou remetido pelo correio, com aviso de recepção, expedido até ao termo do prazo fixado e dirigido ao presidente do conselho directivo da Escola Superior de Gestão de Santarém, Complexo Andaluz, apartado 295, 2001-904 Santarém (telefone: 243303200).
+11 - As candidaturas deverão ser formalizadas mediante requerimento, entregue pessoalmente ou remetido pelo correio, com aviso de recepção, expedido até ao termo do prazo fixado e dirigido ao presidente do conselho directivo da Escola Superior de Gestão de Santarém, Complexo Andaluz, apartado 295, 2001-904 Santarém (telefone: [número]).
 
 12 - Dos requerimentos de admissão deverão constar, obrigatoriamente:
 
@@ -260,19 +262,19 @@ f) Documentos, autênticos ou autenticados, comprovativos dos elementos que o ca
 
 17 - O júri do concurso terá a seguinte composição:
 
-Presidente - Presidente do conselho directivo da Escola Superior de Gestão de Santarém, engenheiro Jorge Manuel Xavier dos Santos Honório.
+Presidente - Presidente do conselho directivo da Escola Superior de Gestão de Santarém, engenheiro [nome].
 
 Vogais efectivos:
 
-Vice-presidente do conselho directivo da Escola Superior de Gestão de Santarém Dr. João Sanches Peres.
+Vice-presidente do conselho directivo da Escola Superior de Gestão de Santarém Dr. [nome].
 
-Secretária da Escola Superior de Gestão de Santarém Dr.ª Maria José Garcia Moreira Sousa Pereira.
+Secretária da Escola Superior de Gestão de Santarém Dr.ª [nome].
 
 Vogais suplentes:
 
-Vice-presidente do conselho directivo da Escola Superior de Gestão de Santarém Dr. Emílio Manuel Quental Mateus.
+Vice-presidente do conselho directivo da Escola Superior de Gestão de Santarém Dr. [nome].
 
-Técnica superior principal da Escola Superior de Gestão de Santarém Dr.ª Teresa de Jesus Flores Miguel Reis Ferreira.
+Técnica superior principal da Escola Superior de Gestão de Santarém Dr.ª [nome].
 
 13 de Agosto de 2004. - O Presidente, Jorge Alberto Guerra Justino.
 

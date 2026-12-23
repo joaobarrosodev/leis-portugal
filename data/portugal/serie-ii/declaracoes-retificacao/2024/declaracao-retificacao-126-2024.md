@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por ter sido publicada com inexatidão a [Deliberação n.º 132/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/132-2024-839219931) no Diário da República, 2.ª série, n.º 19, de 26 de janeiro de 2024, procede-se à respetiva retificação:
 
-Assim, onde se lê «Licenciado Pedro Manuel Domingos Costa» deve ler-se «Licenciado Pedro Manuel Domingues Costa».
+Assim, onde se lê «Licenciado [nome]» deve ler-se «Licenciado [nome]».
 
 2 de fevereiro de 2024. - O Presidente do Conselho Diretivo, João Castel-Branco Goulão.
 

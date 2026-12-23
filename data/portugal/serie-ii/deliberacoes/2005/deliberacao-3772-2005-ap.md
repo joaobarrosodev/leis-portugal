@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3772/2005 - AP. - Por despacho do conselho de administração da Administração Regional de Saúde do Norte de 28 de Setembro de 2005:
 
-Carina Isabel Martins Oliveira, Maria Fátima Pereira Novais Oliveira e Lara Isabel Novais Lopes Ferreira - autorizada a ratificação dos contratos de trabalho a termo certo, pelo período de três meses, a partir de 9 de Maio de 2005, para o exercício de funções de auxiliar de acção médica, escalão 1, índice 142.
+[nome], [nome] - autorizada a ratificação dos contratos de trabalho a termo certo, pelo período de três meses, a partir de 9 de Maio de 2005, para o exercício de funções de auxiliar de acção médica, escalão 1, índice 142.
 
 24 de Outubro de 2005. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

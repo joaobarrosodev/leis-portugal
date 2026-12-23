@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1898343:por
 title: Deliberação n.º 1836/2011
 short_title: null
-summary: Celebração de contratos de trabalho em funções públicas por tempo indeterminado com os licenciados Ana Isabel Pires
-  Sousa Silva Braga, Célia Maria Monteiro Reis de Oliveira Luís e Paulo Alexandre Gonçalves, para exercício de funções inerentes
-  à categoria de especialista de informática
+summary: Celebração de contratos de trabalho em funções públicas por tempo indeterminado com os licenciados [nome], [nome],
+  para exercício de funções inerentes à categoria de especialista de informática
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +85,7 @@ validation:
 
 # Deliberação n.º 1836/2011
 
-Por deliberação do Conselho Directivo da ARSC, IP de 06 de Setembro de 2011, foram contratados na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, precedendo concurso, com os trabalhadores Ana Isabel Pires Sousa Silva Braga, Célia Maria Monteiro Reis de Oliveira Luís e Paulo Alexandre Gonçalves, para o exercício de funções inerentes à categoria de Especialista de Informática da carreira de Especialista de Informática do Grau 1 Nível 2, produzindo efeitos a 7 de Setembro de 2011.
+Por deliberação do Conselho Directivo da ARSC, IP de 06 de Setembro de 2011, foram contratados na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, precedendo concurso, com os trabalhadores [nome], [nome], para o exercício de funções inerentes à categoria de Especialista de Informática da carreira de Especialista de Informática do Grau 1 Nível 2, produzindo efeitos a 7 de Setembro de 2011.
 
 9 de Setembro de 2011. - O Presidente do Conselho Directivo, Dr. João Pedro Pimentel.
 

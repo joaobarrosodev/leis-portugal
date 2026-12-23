@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1271594:por
 title: Portaria n.º 226/2011
 short_title: null
-summary: Classificação da Igreja de Santa Marinha em Vila Real, do Liceu Alexandre Herculano e da Escola Secundária Clara
-  de Resende, ambos no Porto, como monumentos de interesse público e fixa as respectivas zonas especiais de protecção
+summary: Classificação da Igreja de Santa Marinha em Vila Real, do [nome], ambos no Porto, como monumentos de interesse público
+  e fixa as respectivas zonas especiais de protecção
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Portaria n.º 226/2011
 
-A presente portaria procede à classificação, como monumentos de interesse público, da Igreja de Santa Marinha em Vila Real, do Liceu Alexandre Herculano e da Escola Secundária Clara de Resende, ambos no Porto.
+A presente portaria procede à classificação, como monumentos de interesse público, da Igreja de Santa Marinha em Vila Real, do [nome], ambos no Porto.
 
 De acordo com os critérios e os pressupostos de classificação previstos na [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, que estabelece as bases da política e do regime de protecção e valorização cultural, os bens imóveis possuidores de um relevante interesse cultural, nomeadamente, histórico e arquitectónico, que agora se pretendem classificar, revestem-se de interesse público exigindo a respectiva protecção e valorização, atendendo ao valor patrimonial e cultural de significado para o País, reflectindo valores de memória.
 
@@ -112,9 +114,9 @@ Assim, tendo em conta a necessidade de assegurar medidas especiais sobre o patri
 
 A classificação da Igreja de Santa Marinha, Paroquial de Vila Marim, fundamenta-se no interesse arquitectónico do edifício, obra de raiz românica cujas alterações ao longo dos séculos não colocaram em causa a sua coerência e no valor histórico e artístico das pinturas murais quinhentistas, que se destacam pelo eruditismo e qualidade técnica.
 
-A classificação do Liceu Alexandre Herculano fundamenta-se no valor arquitectónico e urbanístico do edifício, associado à genialidade do arquitecto Marques da Silva, bem como no valor histórico, social e científico, pelo lugar de destaque que ocupa na história do ensino liceal. A zona especial de protecção visa garantir a salvaguarda do contexto que estabelece com o monumento uma relação informativa e interpretativa, realçando-se neste caso a Avenida Camilo e a Casa-Oficina António Carneiro.
+A classificação do [nome] fundamenta-se no valor arquitectónico e urbanístico do edifício, associado à genialidade do arquitecto [nome], bem como no valor histórico, social e científico, pelo lugar de destaque que ocupa na história do ensino liceal. A zona especial de protecção visa garantir a salvaguarda do contexto que estabelece com o monumento uma relação informativa e interpretativa, realçando-se neste caso a Avenida Camilo e a Casa-Oficina [nome].
 
-No que concerne à classificação da Escola Secundária Clara de Resende, no Porto, esta fundamenta-se no valor estético e arquitectónico do edifício. Salienta-se a sua autenticidade e exemplaridade ao destacar-se objectivamente da mais comum linha programática das construções escolares dos anos 50 do século xx. Releva-se ainda a qualidade do património artístico integrado: o painel cerâmico da fachada do edifício da autoria do escultor Fernando Fernandes (1924-1992), reconhecido como um dos introdutores do abstraccionismo escultórico em Portugal.
+No que concerne à classificação da Escola Secundária Clara de Resende, no Porto, esta fundamenta-se no valor estético e arquitectónico do edifício. Salienta-se a sua autenticidade e exemplaridade ao destacar-se objectivamente da mais comum linha programática das construções escolares dos anos 50 do século xx. Releva-se ainda a qualidade do património artístico integrado: o painel cerâmico da fachada do edifício da autoria do escultor [nome] (1924-1992), reconhecido como um dos introdutores do abstraccionismo escultórico em Portugal.
 
 Foram cumpridos os procedimentos de audição de todos os interessados previstos no artigo 27.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, bem como nos artigos 100.º e seguintes do Código do Procedimento Administrativo e efectuadas as consultas públicas previstas no [Decreto-Lei n.º 181/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-1970-225986), de 28 de Abril.
 
@@ -128,7 +130,7 @@ São classificados como monumento de interesse público (MIP) os bens imóveis a
 
 a) A Igreja de Santa Marinha, Paroquial de Vila Marim, freguesia de Vila Marim, concelho e distrito de Vila Real;
 
-b) O Liceu Alexandre Herculano, freguesia do Bonfim, concelho e distrito do Porto;
+b) O [nome], freguesia do Bonfim, concelho e distrito do Porto;
 
 c) A Escola Secundária Clara de Resende, freguesia de Ramalde, concelho e distrito do Porto.
 
@@ -136,7 +138,7 @@ c) A Escola Secundária Clara de Resende, freguesia de Ramalde, concelho e distr
 
 a) É fixada a zona especial de protecção (ZEP) da Igreja de Santa Marinha, Paroquial de Vila Marim, identificada na alínea a) do artigo anterior, conforme planta de delimitação constante do anexo i à presente portaria, da qual faz parte integrante.
 
-b) É fixada a zona especial de protecção (ZEP) do Liceu Alexandre Herculano, identificado na alínea b) do artigo anterior, conforme planta de delimitação constante do anexo ii à presente portaria, da qual faz parte integrante.
+b) É fixada a zona especial de protecção (ZEP) do [nome], identificado na alínea b) do artigo anterior, conforme planta de delimitação constante do anexo ii à presente portaria, da qual faz parte integrante.
 
 c) É fixada a zona especial de protecção (ZEP) da Escola Secundária Clara de Resende, identificada na alínea c) do artigo anterior, conforme planta de delimitação constante do anexo iii à presente portaria, da qual faz parte integrante.
 

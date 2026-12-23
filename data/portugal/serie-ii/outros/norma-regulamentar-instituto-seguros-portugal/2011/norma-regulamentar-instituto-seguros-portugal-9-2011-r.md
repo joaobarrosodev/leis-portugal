@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:3155081:por
-  label: Dada nova redacção ao art. 14º da Noma Regul 14/2010-R de 27-out, alterada pelo presente diploma, pela NORMA REGUL.3/2012-R.20.03.2012.ISP,
+  label: Dada nova redacção ao art. 14º da [nome] 14/2010-R de 27-out, alterada pelo presente diploma, pela NORMA REGUL.3/2012-R.20.03.2012.ISP,
     DR.IIS [57] de 20.03.2012
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/norma-regulamentar-instituto-seguros-portugal/3-2012-3155081
   date: '2012-03-20'

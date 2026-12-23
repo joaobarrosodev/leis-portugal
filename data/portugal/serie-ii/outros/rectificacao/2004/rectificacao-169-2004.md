@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,8 +103,8 @@ validation:
 
 # Rectificação n.º 169/2004
 
-Rectificação n.º 169/2004. - Por lapso, a [Portaria n.º 980/2003](https://diariodarepublica.pt/dr/detalhe/portaria/980-2003-503263) (2.ª série), de 11 de Julho, contém um erro na transcrição do nome de António Urbano da Franca Fialho Pinto.
+Rectificação n.º 169/2004. - Por lapso, a [Portaria n.º 980/2003](https://diariodarepublica.pt/dr/detalhe/portaria/980-2003-503263) (2.ª série), de 11 de Julho, contém um erro na transcrição do nome de [nome].
 
-Assim, no 2.º parágrafo, rectifica-se que onde se lê "na sequência do pedido de reversão formulado por Maria Angélica Alves de Matos Fialho Pinto, Maria Beatriz da Cunha Rego Fialho Pinto e António Francisco Fialho Pinto" deve ler-se "na sequência do pedido de reversão formulado por Maria Angélica Alves de Matos Fialho Pinto, Maria Beatriz da Cunha Rego Fialho Pinto e António Urbano da Franca Fialho Pinto".
+Assim, no 2.º parágrafo, rectifica-se que onde se lê "na sequência do pedido de reversão formulado por [nome], [nome]" deve ler-se "na sequência do pedido de reversão formulado por [nome], [nome]".
 
 8 de Janeiro de 2004. - O Chefe do Gabinete, Manuel Goulart Medeiros.

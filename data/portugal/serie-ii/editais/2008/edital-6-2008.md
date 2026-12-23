@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Brasão, Bandeira e Selo
 
-Serafim Mourão Faria, Presidente da Junta de Freguesia de Alvadia, do concelho de Ribeira de Pena.
+[nome], Presidente da Junta de Freguesia de Alvadia, do concelho de Ribeira de Pena.
 
 Torna-se pública a ordenação heráldica do brasão, bandeira e selo da freguesia de Alvadia, tendo em conta o parecer da Comissão Heráldica da Associação de Arqueólogos Portugueses de 25 de Julho de 2007, que foi aprovada sob proposta da Junta de Freguesia na sessão da Assembleia de Freguesia, em 11 de Novembro de 2007.
 

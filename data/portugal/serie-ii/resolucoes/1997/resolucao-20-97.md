@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -74,14 +76,12 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2733453:por
-  label: "Exonerado Luis Filipe da Costa Figueiredo Teixeira pela RES.24/98(2ªSÉRIE).1998.03.05.PCM, DR.IIS [67] de 20/Mar/1998\0\
-    \0"
+  label: "Exonerado [nome] pela RES.24/98(2ªSÉRIE).1998.03.05.PCM, DR.IIS [67] de 20/Mar/1998\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/24-1998-2733453
   date: '1998-03-05'
 - type: amended_by
   target: pt:dre:1238561:por
-  label: "Reconduzido no cargo de vogal Fernando António Carreira da Conceição Coucelo pela RES.147/2000(2ªSÉRIE).2000.10.12.PCM\
-    \ DR.IIS [262], de 13/Nov/2000\0\0"
+  label: "Reconduzido no cargo de vogal [nome] pela RES.147/2000(2ªSÉRIE).2000.10.12.PCM DR.IIS [262], de 13/Nov/2000\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/147-2000-1238561
   date: '2000-10-12'
 article_structure:

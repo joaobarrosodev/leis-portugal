@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 419-A/2000 (2.ª série) - AP
 
-Edital n.º 419-A/2000 (2.ª série) - AP. - Plano de Pormenor do Parque Industrial de Elvas (Master Plan). - Pedro Manuel Brilha Barrena, vice-presidente da Câmara Municipal de Elvas, torna público que, nos termos do artigo 74.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, deliberou esta Câmara Municipal, na sua reunião ordinária realizada em 25 de Outubro de 2000, a elaboração do Plano de Pormenor do Parque Industrial de Elvas (Master Plan), cuja conclusão se prevê ocorrer, nos termos do n.º 1 do artigo 81.º do mesmo diploma, em Junho de 2001, com a aprovação pela assembleia municipal.
+Edital n.º 419-A/2000 (2.ª série) - AP. - Plano de Pormenor do Parque Industrial de Elvas (Master Plan). - [nome], vice-presidente da Câmara Municipal de Elvas, torna público que, nos termos do artigo 74.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, deliberou esta Câmara Municipal, na sua reunião ordinária realizada em 25 de Outubro de 2000, a elaboração do Plano de Pormenor do Parque Industrial de Elvas (Master Plan), cuja conclusão se prevê ocorrer, nos termos do n.º 1 do artigo 81.º do mesmo diploma, em Junho de 2001, com a aprovação pela assembleia municipal.
 
 Mais anuncia que, nos termos do n.º 2 do artigo 77.º e a contar da data desta publicação no Diário da República, é fixado um período de 30 dias, para quem entender pertinente, formular sugestões ou apresentar informações sobre quaisquer questões que julgue relevantes para a elaboração do Plano, as quais deverão ser formuladas em carta dirigida ao presidente da Câmara Municipal de Elvas, Rua de Isabel Maria Picão, Elvas.
 

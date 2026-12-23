@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,29 +92,29 @@ Por ter saído com inexatidão o [Edital n.º 1253/2022](https://diariodarepubli
 
 «Vogais:
 
-Doutor Mário António Cardoso Marques, Professor Catedrático da Universidade da Beira Interior;
+Doutor [nome], Professor Catedrático da Universidade da Beira Interior;
 
-Doutor António Manuel Leal Ferreira Mendonça Fonseca, Professor Catedrático da Faculdade de Desporto da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Faculdade de Desporto da Universidade do Porto;
 
-Doutora Maria Beatriz Ferreira Leite de Oliveira Pereira, Professora Catedrática da Universidade do Minho;
+Doutora [nome], Professora Catedrática da Universidade do Minho;
 
-Doutor José Manuel Fragoso Alves Diniz, Professor Catedrático da Faculdade de Motricidade Humana da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Motricidade Humana da Universidade de Lisboa;
 
-Doutora Laura Guidetti, Professora Catedrática da University of Rome Niccolò Cusano.»
+Doutora [nome], Professora Catedrática da University of Rome Niccolò Cusano.»
 
 deve ler-se:
 
 «Vogais:
 
-Doutor Francisco José Bessone Ferreira Alves, Professor Catedrático da Faculdade de Motricidade Humana da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Motricidade Humana da Universidade de Lisboa;
 
-Doutor Mário António Cardoso Marques, Professor Catedrático da Universidade da Beira Interior;
+Doutor [nome], Professor Catedrático da Universidade da Beira Interior;
 
-Doutor António Manuel Leal Ferreira Mendonça Fonseca, Professor Catedrático da Faculdade de Desporto da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Faculdade de Desporto da Universidade do Porto;
 
-Doutora Maria Beatriz Ferreira Leite de Oliveira Pereira, Professora Catedrática da Universidade do Minho;
+Doutora [nome], Professora Catedrática da Universidade do Minho;
 
-Doutora Laura Guidetti, Professora Catedrática da University of Rome Niccolò Cusano.»
+Doutora [nome], Professora Catedrática da University of Rome Niccolò Cusano.»
 
 25 de agosto de 2022. - O Reitor, Mário Lino Barata Raposo.
 

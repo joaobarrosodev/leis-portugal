@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1188/2001
 
-Deliberação n.º 1188/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/GJU/171, de 21 de Maio de 2001, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Matilde Augusta, sita na Rua do Presidente Arriaga, 39, na freguesia dos Prazeres, concelho de Lisboa, distrito de Lisboa, formulado em 21 de Março de 2000, com aditamento de 19 de Fevereiro de 2001, ao abrigo dos n.os 4 e 5 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, delibera deferir o pedido de transferência da Farmácia Matilde Augusta, para o Páteo de São João de Brito, Estrada da Torre, bloco B-4, loja 1, rés-do-chão, concelho e distrito de Lisboa, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+Deliberação n.º 1188/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/GJU/171, de 21 de Maio de 2001, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia [nome], sita na Rua [morada], na freguesia dos Prazeres, concelho de Lisboa, distrito de Lisboa, formulado em 21 de Março de 2000, com aditamento de 19 de Fevereiro de 2001, ao abrigo dos n.os 4 e 5 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, delibera deferir o pedido de transferência da Farmácia [nome], para o Páteo de São João de Brito, Estrada da Torre, bloco B-4, loja 1, rés-do-chão, concelho e distrito de Lisboa, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
-2 de Julho de 2001. - Pelo Conselho de Administração, o Presidente do Conselho de Administração, Miguel Andrade.
+2 de Julho de 2001. - Pelo Conselho de Administração, o Presidente do Conselho de Administração, [nome].

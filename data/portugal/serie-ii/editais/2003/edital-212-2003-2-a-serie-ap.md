@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -200,7 +202,7 @@ c) A afixação, inscrição ou difusão de propaganda em todos os miradouros do
 
 Freguesia de Porto Moniz - zona litoral (desde a rotunda junto à PSP, cais, aquário, parque de campismo, rotunda das piscinas municipais e piscinas), na Praça do Lyra e desta até ao posto da Polícia de Segurança Pública, na santa no jardim junto à igreja, Largo da Santa e desde este até ao cemitério;
 
-Freguesia do Seixal - no cais, desde o Avista Navios às piscinas naturais, nas piscinas naturais, no litoral da Praia da Laje, na Praia da Laje, no Chão da Ribeira e no Fanal;
+Freguesia do Seixal - no cais, desde o Avista Navios às piscinas naturais, nas piscinas naturais, no litoral da Praia da Laje, na Praia da Laje, no [nome] e no Fanal;
 
 Freguesia da Ribeira da Janela - no Fanal, na Avenida da Igreja e na Foz da Ribeira;
 

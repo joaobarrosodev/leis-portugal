@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ validation:
 
 Considerando:
 
-a) A ausência do Vice-Presidente, Professor Nuno André Oliveira Mangas Pereira, nos dias 17 a 24 de Agosto de 2009, por motivo de férias;
+a) A ausência do Vice-Presidente, Professor [nome], nos dias 17 a 24 de Agosto de 2009, por motivo de férias;
 
-b) A ausência do Presidente em exercício, Professor João Paulo dos Santos Marques, nos dias 25 de Agosto a 4 de Setembro de 2009, por motivo de férias;
+b) A ausência do Presidente em exercício, Professor [nome], nos dias 25 de Agosto a 4 de Setembro de 2009, por motivo de férias;
 
 c) A necessidade de assegurar a gestão corrente do Instituto Politécnico de Leiria durante esse período; assim como,
 
@@ -124,7 +126,7 @@ g) O disposto no artigo 23.º, n.os 1 e 2 do [Decreto-Lei n.º 155/92](https://d
 
 h) As normas constantes dos artigos 35.º a 41.º do Código do Procedimento Administrativo.
 
-O Conselho Administrativo do Instituto Politécnico de Leiria, reunido em 12 de Agosto de 2009, deliberou delegar no Presidente em exercício do Instituto Politécnico de Leiria, Professor João Paulo dos Santos Marques, no período de 17 a 24 de Agosto de 2009, e no Vice-Presidente, Professor Nuno André Oliveira Mangas Pereira, no período de 25 de Agosto a 4 de Setembro de 2009, a competência para autorizar despesas e pagamentos até ao limite legalmente atribuído ao Conselho Administrativo.
+O Conselho Administrativo do Instituto Politécnico de Leiria, reunido em 12 de Agosto de 2009, deliberou delegar no Presidente em exercício do Instituto Politécnico de Leiria, Professor [nome], no período de 17 a 24 de Agosto de 2009, e no Vice-Presidente, Professor [nome], no período de 25 de Agosto a 4 de Setembro de 2009, a competência para autorizar despesas e pagamentos até ao limite legalmente atribuído ao Conselho Administrativo.
 
 A presente deliberação produz efeitos desde a data da sua assinatura.
 

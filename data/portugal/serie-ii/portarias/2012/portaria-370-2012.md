@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,9 +103,9 @@ O «Bloco das Águas Livres» é uma obra ímpar no panorama da arquitetura habi
 
 Projetado em 1953, para integrar o plano de urbanização da zona da Praça das Águas Livres, iniciado então pela Câmara Municipal de Lisboa, o edifício tornou-se num dos mais emblemáticos da «nova» arquitetura de prédios de rendimento da capital.
 
-O edifício foi concebido por Nuno Teotónio Pereira e Bartolomeu Costa Cabral, e os jardins e espaços verdes por Gonçalo Ribeiro Telles. O programa decorativo que caracteriza as áreas de uso coletivo inclui pinturas murais, mosaicos, vitrais e relevos de Almada Negreiros, Manuel Cargaleiro, Jorge Vieira, José Escada e Frederico George.
+O edifício foi concebido por [nome], e os jardins e espaços verdes por [nome]. O programa decorativo que caracteriza as áreas de uso coletivo inclui pinturas murais, mosaicos, vitrais e relevos de Almada Negreiros, [nome], [nome], [nome].
 
-O edifício distingue-se como uma das realizações mais inovadoras de Nuno Teotónio Pereira, tanto na forma como o arquiteto projetou a vivência quotidiana das casas, em rigorosa simbiose com os princípios da Arquitetura Moderna, como no papel determinante que teve na renovação do urbanismo da cidade.
+O edifício distingue-se como uma das realizações mais inovadoras de [nome], tanto na forma como o arquiteto projetou a vivência quotidiana das casas, em rigorosa simbiose com os princípios da Arquitetura Moderna, como no papel determinante que teve na renovação do urbanismo da cidade.
 
 O Edifício designado «Bloco das Águas Livres» reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: génio dos respetivos criadores, valor técnico e conceção arquitetónica, urbanística e paisagística.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ validation:
 
 # Declaração de Retificação n.º 1073/2025/2
 
-Para os devidos efeitos, observando o disposto no n.º 2 do artigo 11.º do [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o Despacho n.º 12126/2025, de 8 de outubro, do Almirante Chefe do Estado-Maior da Armada, publicado no Diário da República, 2.ª série, n.º 199, de 15 de outubro de 2025, referente à passagem à situação de reforma do 20280, Comodoro ECN Bento Manuel Domingues, saiu com uma inexatidão, que assim se retifica:
+Para os devidos efeitos, observando o disposto no n.º 2 do artigo 11.º do [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o Despacho n.º 12126/2025, de 8 de outubro, do Almirante Chefe do Estado-Maior da Armada, publicado no Diário da República, 2.ª série, n.º 199, de 15 de outubro de 2025, referente à passagem à situação de reforma do [número], [nome], saiu com uma inexatidão, que assim se retifica:
 
 Onde se lê:
 
-«Manda o Almirante Chefe do Estado-Maior da Armada, nos termos da alínea b) do n.º 1 do artigo 161.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado em anexo ao [Decreto-Lei n.º 90/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2015-67348942), de 29 de maio, passar à situação de reforma, em 30 de outubro de 2025, o 20280, Comodoro ECN Bento Manuel Domingues.»
+«Manda o Almirante Chefe do Estado-Maior da Armada, nos termos da alínea b) do n.º 1 do artigo 161.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado em anexo ao [Decreto-Lei n.º 90/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2015-67348942), de 29 de maio, passar à situação de reforma, em 30 de outubro de 2025, o [número], [nome].»
 
 deve ler-se:
 
-«Manda o Almirante Chefe do Estado-Maior da Armada, nos termos da alínea b) do n.º 1 do artigo 161.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado em anexo ao [Decreto-Lei n.º 90/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2015-67348942), de 29 de maio, passar à situação de reforma, em 31 de outubro de 2025, o 20280, Comodoro ECN Bento Manuel Domingues.»
+«Manda o Almirante Chefe do Estado-Maior da Armada, nos termos da alínea b) do n.º 1 do artigo 161.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado em anexo ao [Decreto-Lei n.º 90/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2015-67348942), de 29 de maio, passar à situação de reforma, em 31 de outubro de 2025, o [número], [nome].»
 
 14 de novembro de 2025. - O Almirante Chefe do Estado-Maior da Armada, Jorge Nobre de Sousa, Almirante.
 

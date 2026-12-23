@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:207691272:por
 title: Portaria n.º 82/2023
 short_title: null
-summary: Concede a Medalha da Defesa Nacional, 1.ª Classe, ao Almirante António Manuel Fernandes da Silva Ribeiro
+summary: Concede a Medalha da Defesa Nacional, 1.ª Classe, ao Almirante [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,11 +84,11 @@ validation:
 
 # Portaria n.º 82/2023
 
-Ao longo de mais de 48 anos dedicados ao País, ao serviço da Marinha e das Forças Armadas Portuguesas, o Almirante António Manuel Fernandes da Silva Ribeiro desenvolveu uma brilhante e dedicada carreira militar que culminou no exercício de funções no mais alto cargo da hierarquia militar, o de Chefe do Estado-Maior-General das Forças Armadas, que desempenhou com excelso zelo e extraordinária competência.
+Ao longo de mais de 48 anos dedicados ao País, ao serviço da Marinha e das Forças Armadas Portuguesas, o Almirante [nome] desenvolveu uma brilhante e dedicada carreira militar que culminou no exercício de funções no mais alto cargo da hierarquia militar, o de Chefe do Estado-Maior-General das Forças Armadas, que desempenhou com excelso zelo e extraordinária competência.
 
-Importa publicamente reconhecer a inexcedível carreira e a excelência do desempenho evidenciados pelo Almirante António Manuel Fernandes da Silva Ribeiro, destacando os serviços por si prestados, que merecem ser particularmente sublinhados pela elevada competência, extraordinário desempenho e relevantes qualidades pessoais evidenciadas num período de particular exigência para o País e para o mundo, marcado especialmente por uma pandemia e pelo eclodir de um novo conflito na Europa, tendo a sua ação de comando contribuído significativamente para a eficiência, prestígio e cumprimento da missão das Forças Armadas e do Ministério da Defesa Nacional.
+Importa publicamente reconhecer a inexcedível carreira e a excelência do desempenho evidenciados pelo Almirante [nome], destacando os serviços por si prestados, que merecem ser particularmente sublinhados pela elevada competência, extraordinário desempenho e relevantes qualidades pessoais evidenciadas num período de particular exigência para o País e para o mundo, marcado especialmente por uma pandemia e pelo eclodir de um novo conflito na Europa, tendo a sua ação de comando contribuído significativamente para a eficiência, prestígio e cumprimento da missão das Forças Armadas e do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dre/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional de 1.ª Classe ao Almirante António Manuel Fernandes da Silva Ribeiro.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dre/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional de 1.ª Classe ao Almirante [nome].
 
 9 de fevereiro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -364,7 +366,7 @@ b) MIP - Monumento de Interesse Público:
 
 i) Solar de Vilar, anexos e jardim;
 
-ii) Paço de Fráguas;
+ii) [nome];
 
 iii) Casa do Terreiro, jardins envolventes, adega e tulha;
 
@@ -2262,7 +2264,7 @@ o) Plantas e Estudos referentes aos Recursos Ecológicos;
 
 i) Estudos que fundamentam a delimitação da REN;
 
-ii) Planta dos Sistemas da REN.
+ii) Planta dos Sistemas [nome].
 
 p) Estudos e Planta do Património;
 
@@ -2388,7 +2390,7 @@ b) MIP - Monumento de Interesse Público:
 
 i) Solar de Vilar, anexos e jardim;
 
-ii) Paço de Fráguas;
+ii) [nome];
 
 iii) Casa do Terreiro, jardins envolventes, adega e tulha;
 
@@ -2408,7 +2410,7 @@ vi) Pelourinho da Sabugosa;
 
 vii) Pelourinho de Tondela;
 
-viii) Anta da Arquinha da Moura;
+viii) [nome];
 
 ix) Estação de Arte Rupestre de Alagoa;
 
@@ -2478,7 +2480,7 @@ i) Caminho-de-Ferro.
 
 f) Telecomunicações:
 
-i) Feixes Hertzianos;
+i) [nome];
 
 ii) Telecomunicações - Centro Radioelétrico;
 
@@ -2618,7 +2620,7 @@ i) Igreja Velha de Santa Maria, classificada por [Decreto n.º 11512](https://di
 
 b) Imóvel de Interesse Público:
 
-i) Anta da Arquinha da Moura, classificada por [Decreto n.º 5/2002](https://diariodarepublica.pt/dr/detalhe/decreto/5-2002-278071), de 19/02;
+i) [nome], classificada por [Decreto n.º 5/2002](https://diariodarepublica.pt/dr/detalhe/decreto/5-2002-278071), de 19/02;
 
 ii) Estação de Arte Rupestre de Alagoa, classificada por [Decreto n.º 129/77](https://diariodarepublica.pt/dr/detalhe/decreto/129-1977-278706)de 29/09/1977;
 
@@ -2662,7 +2664,7 @@ iv) Casa da Quinta do Casal, homologado como Imóvel de Interesse Municipal, por
 
 v) Solar ou Casa de Vilar, homologado como Imóvel de Interesse Público, por despacho de 3/12/98;
 
-vi) Paço de Fráguas, despacho de 19/9/07.
+vi) [nome], despacho de 19/9/07.
 
 2 - Os bens imóveis classificados, em vias de classificação, respetivas zonas de proteção, bem como os bens imóveis inventariados e os bens imóveis a classificar, ficam sujeitos ao regime legal vigente no âmbito do Património Cultural, aplicando-se-lhes os condicionamentos daí decorrentes.
 

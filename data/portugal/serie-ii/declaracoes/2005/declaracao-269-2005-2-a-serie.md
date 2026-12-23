@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,18 +90,18 @@ validation:
 
 Declaração n.º 269/2005 (2.ª série). - Ao abrigo do disposto no n.º 3 do artigo 34.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto, e pelo despacho n.º 3/2005 - JC/SRATC, do juiz conselheiro da Secção Regional dos Açores do Tribunal de Contas, de 13 de Dezembro, o conselho administrativo do Serviço de Apoio da Secção Regional dos Açores do Tribunal de Contas e do seu Cofre Privativo passa, a partir de 1 de Janeiro de 2006, a ter a seguinte composição:
 
-Presidente - Subdirector-geral Fernando Manuel Quental Flor de Lima.
+Presidente - [nome].
 
 Vogais efectivos:
 
-Auditor-coordenador Carlos Manuel Maurício Bedo.
+Auditor-coordenador [nome].
 
-Chefe de divisão João Paulo Carvalho de Oliveira Camilo.
+Chefe de divisão [nome].
 
 Vogais substitutos:
 
-Auditor-chefe João José Branco Cordeiro de Medeiros.
+Auditor-chefe [nome].
 
-Chefe de secção José Henrique Martins Borges.
+Chefe de secção [nome].
 
 13 de Dezembro de 2005. - O Subdirector-Geral, Fernando Flor de Lima.

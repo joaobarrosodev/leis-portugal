@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2089,7 +2091,7 @@ O pagamento das coimas previstas no presente Regulamento não isenta o transgres
 
 Rua Damião de Góis, n.º 31, Loja 6, 4050-225 Porto
 
-Tel.:225 508 349/E-mail: cicap@cicap.pt/Web: http://www.cicap.pt
+Tel.:[número]/E-mail: [número]/Web: http://www.cicap.pt
 
 3 - Os utilizadores podem ainda recorrer aos serviços de conciliação e mediação das entidades de resolução alternativa de litígios, identificados no sítio da internet da Entidade Gestora.
 
@@ -2295,7 +2297,7 @@ Minuta n.º 2
 
 Valores máximos de concentração de parâmetros característicos de águas residuais industriais para rejeição em coletores públicos de águas residuais
 
-1 - Com exceção de casos particulares a definir pela Entidade Gestora, as águas residuais industriais rejeitadas nos sistemas de drenagem, emissários e intercetores, por qualquer Utilizador, não podem conter quaisquer substâncias indicadas na Tabela seguinte, em concentrações superiores, para cada substância, ao Valor Máximo de Concentração - VMC - indicado.
+1 - Com exceção de casos particulares a definir pela Entidade Gestora, as águas residuais industriais rejeitadas nos sistemas de drenagem, emissários e intercetores, por qualquer Utilizador, não podem conter quaisquer substâncias indicadas na Tabela seguinte, em concentrações superiores, para cada substância, ao Valor [nome] - VMC - indicado.
 
 TABELA 1
 

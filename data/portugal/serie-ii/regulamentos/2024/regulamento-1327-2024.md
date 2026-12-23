@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -250,6 +252,6 @@ Quando o juiz presidente da comarca verificar que o juiz em acumulação não se
 
 É revogado o regulamento aprovado pela Deliberação n.º 371/2021, publicado no Diário da República, 2.ª série, n.º 85, de 3 de maio de 2021.
 
-12 de novembro de 2024. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+12 de novembro de 2024. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome].
 
 318343158

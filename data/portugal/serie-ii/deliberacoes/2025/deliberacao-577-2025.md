@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,11 +109,11 @@ Considerando que se torna necessário garantir a celeridade e eficácia na anál
 
 Ao abrigo do disposto nos n.º 3 do artigo 27.º dos Estatutos da Autoridade Nacional de Comunicações (ANACOM), aprovados pelo [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), de 16 de março (doravante, Estatutos da ANACOM), do disposto no artigo 44.º e nos n.os1, 3 e 5 do artigo 164.º todos do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro (doravante, CPA), conjugado com o artigo 109.º do CCP, e atendendo à estrutura organizativa da ANACOM, o Conselho de Administração deliberou proceder à delegação de poderes e à ratificação de atos, nos seguintes termos:
 
-1) Delegar na Coordenadora da equipa de Compras e Balcão Único (CBU) da Direção-Geral de Pessoas e de Recursos Financeiros (DGPR), Maria de Fátima Serra Carvalho Tobias Bastos, que também usa o nome abreviado de Fátima Tobias, na Técnica Especialista Maria José Gomes, na Técnica Especialista Carla Amaral e no Técnico Especialista Rui Parreira, todos da equipa de Compras e Balcão Único (CBU) os poderes para necessários para operar/executar o Sistema Integrado de Agenciamento de Viagens (SIAV), em representação da ANACOM, como Gestor(es) de Entidade.
+1) Delegar na Coordenadora da equipa de Compras e Balcão Único (CBU) da Direção-Geral de Pessoas e de Recursos Financeiros (DGPR), [nome], que também usa o nome abreviado de [nome], na Técnica [nome], na Técnica [nome] e no Técnico [nome], todos da equipa de Compras e Balcão Único (CBU) os poderes para necessários para operar/executar o Sistema Integrado de Agenciamento de Viagens (SIAV), em representação da ANACOM, como Gestor(es) de Entidade.
 
-2) Delegar na Coordenadora da equipa CBU, Fátima Tobias, na Técnica Especialista Maria José Gomes, na Técnica Especialista Carla Amaral e no Técnico Especialista Rui Parreira, todos da equipa CBU os poderes para a prática de todos os atos necessários à realização de procedimentos de contratação de serviços de viagens e alojamento e adjudicação de propostas através do SIAV, relativamente a deslocações previamente autorizadas pelo órgão competente, cuja despesa tenha sido previamente autorizada pelo órgão competente, e sempre em execução das mesmas.
+2) Delegar na Coordenadora da equipa CBU, [nome], na Técnica [nome], na Técnica [nome] e no Técnico [nome], todos da equipa CBU os poderes para a prática de todos os atos necessários à realização de procedimentos de contratação de serviços de viagens e alojamento e adjudicação de propostas através do SIAV, relativamente a deslocações previamente autorizadas pelo órgão competente, cuja despesa tenha sido previamente autorizada pelo órgão competente, e sempre em execução das mesmas.
 
-3) Ratificar, para os devidos efeitos, todos os atos praticados que se incluam no âmbito desta delegação de poderes, pela Coordenadora da equipa CBU Fátima Tobias e pelos Técnicos Especialistas Maria José Gomes, Carla Amaral e Rui Parreira.
+3) Ratificar, para os devidos efeitos, todos os atos praticados que se incluam no âmbito desta delegação de poderes, pela Coordenadora da equipa CBU [nome] e pelos Técnicos Especialistas [nome], [nome].
 
 4) A presente deliberação produz efeitos a partir da data da sua publicação no Diário da República.
 

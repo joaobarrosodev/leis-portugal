@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 476/2000 - AP. - Por deliberação de 28 de Janeiro de 2000 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Maria Lúcia Magalhães Silva, assistente administrativa do quadro de pessoal do Hospital de São Marcos - autorizada a exercer funções em regime de requisição neste Hospital.
+[nome], assistente administrativa do quadro de pessoal do Hospital de São Marcos - autorizada a exercer funções em regime de requisição neste Hospital.
 
 17 de Fevereiro de 2000. - O Administrador Hospitalar, Américo Fernando Sereno Afonso.

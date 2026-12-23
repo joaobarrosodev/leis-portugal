@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -407,13 +409,13 @@ B: 25 %
 
 3 - A responsável pela Biblioteca Digital do IPB procede ao depósito em texto integral (1) e à disponibilização pública da dissertação, trabalho de projeto ou relatório de estágio no repositório do IPB, em conformidade com o estipulado no artigo 50.º do [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487) de 07 de Agosto.
 
-###### Artigo 17.º — Programa de Aprendizagem ao Longo da Vida ERASMUS
+###### Artigo 17.º — Programa de Aprendizagem ao Longo da [nome]
 
-4 - Os estudantes inscritos nos ciclos de estudos de Mestrado do IPB podem usufruir do programa de mobilidade de estudantes (estudos e estágios profissionais) do Programa de Aprendizagem ao Longo da Vida ERASMUS.
+4 - Os estudantes inscritos nos ciclos de estudos de Mestrado do IPB podem usufruir do programa de mobilidade de estudantes (estudos e estágios profissionais) do Programa de Aprendizagem ao Longo da [nome].
 
 5 - O estabelecimento do programa de estudos de mobilidade segue o estipulado no Regulamento do Programa de Mobilidade de Estudantes LLP-ERASMUS do IPB, com exceção do disposto no número seguinte.
 
-6 - A dissertação ou trabalho de projeto ou estágio profissional objeto de relatório final do ciclo de estudos conducente ao grau de mestre pode ser efetuado no âmbito do programa de mobilidade de estudantes (estudos e estágios profissionais) do Programa de Aprendizagem ao Longo da Vida ERASMUS, de acordo com as seguintes regras:
+6 - A dissertação ou trabalho de projeto ou estágio profissional objeto de relatório final do ciclo de estudos conducente ao grau de mestre pode ser efetuado no âmbito do programa de mobilidade de estudantes (estudos e estágios profissionais) do Programa de Aprendizagem ao Longo da [nome], de acordo com as seguintes regras:
 
 a) A aprovação da proposta de trabalho conducente à dissertação ou trabalho de projeto ou estágio profissional objeto de relatório final, bem como a respetiva orientação e coorientação, é da responsabilidade da Comissão Científica do curso do IPB.
 

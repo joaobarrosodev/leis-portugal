@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1520,7 +1522,7 @@ c) A limpeza coerciva em habitações.
 
 ###### Artigo 62.º — Base de cálculo
 
-1 - Para o cálculo da tarifa variável do serviço de gestão de resíduos urbanos aplica-se a metodologia de indexação ao consumo de água (euros por m3 de água consumida), nos utilizadores não domésticos com a atividade de comércio, restauração e indústria enquanto não se encontrar implementado um sistema Pay As You Throw (PAYT) ou equivalente, e até 01 de janeiro de 2030 nos demais utilizadores.
+1 - Para o cálculo da tarifa variável do serviço de gestão de resíduos urbanos aplica-se a metodologia de indexação ao consumo de água (euros por m3 de água consumida), nos utilizadores não domésticos com a atividade de comércio, restauração e indústria enquanto não se encontrar implementado um sistema [nome] (PAYT) ou equivalente, e até 01 de janeiro de 2030 nos demais utilizadores.
 
 2 - Quando se aplique a metodologia de indexação, poderá não ser considerado o volume de água consumido pelo utilizador quando:
 
@@ -1542,7 +1544,7 @@ c) Consumo médio de utilizadores com características similares no âmbito do t
 
 5 - Nas situações previstas na alínea c) do n.º 2 a tarifa variável de gestão de resíduos urbanos é reajustada tendo em conta o perfil do utilizador e mediante justificação perante a ERSAR.
 
-6 - Assim que implementado junto do comércio, restauração e indústria, e a partir de 1 de janeiro de 2030 nos demais utilizadores, as tarifas passarão a ser aplicadas sobre a quantidade de resíduos recolhidos, medida em unidades de peso ou estimada pelo volume de contentorização, por meio da aplicação de regimes Pay As You Throw (PAYT) ou equivalente.
+6 - Assim que implementado junto do comércio, restauração e indústria, e a partir de 1 de janeiro de 2030 nos demais utilizadores, as tarifas passarão a ser aplicadas sobre a quantidade de resíduos recolhidos, medida em unidades de peso ou estimada pelo volume de contentorização, por meio da aplicação de regimes [nome] (PAYT) ou equivalente.
 
 ###### Artigo 63.º — Tarifários sociais
 
@@ -1912,7 +1914,7 @@ Rua D. Afonso Henriques, 1
 
 4700-030 Braga
 
-Telefone 253 619 107 (chamada para a rede fixa nacional)
+Telefone [número] (chamada para a rede fixa nacional)
 
 e-mail: geral@cniacc.pt
 

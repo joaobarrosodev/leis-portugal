@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:862906296:por
 title: Deliberação n.º 553/2024
 short_title: null
-summary: Autorização para o exercício da atividade mediadora em Portugal pela entidade F. E. P. France Enfance Protégée |
-  Associação A. F. A.
+summary: Autorização para o exercício da atividade mediadora em Portugal pela entidade [nome] | Associação A. F. A.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Considerando que o Regime Jurídico do Processo de Adoção (RJPA), aprovado pela [Lei n.º 143/2015](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247), de 08 de setembro, prevê, no seu artigo 66.º, o exercício da atividade mediadora em Portugal, cujos pressupostos, condições e requisitos são estabelecidos nos artigos 67.º a 75.º do mesmo diploma legal;
 
-Considerando que a associação A.F.A. Agence Française de l’Adoption, é uma associação sem fins lucrativos com sede em França, 63 bis boulevard Bessièrs, Paris, enquadrada sob o Grupo de Interesse Público (GIP) F.E.P. France Enfance Protégée, ambos constituídos por Lei e dotados de personalidade jurídica nos termos da legislação francesa, que apresentou, junto da Autoridade Central para a Adoção Internacional portuguesa, a sua candidatura para renovação da autorização do exercício da atividade mediadora em matéria de adoção internacional em Portugal.
+Considerando que a associação A.F.A. Agence Française de l’Adoption, é uma associação sem fins lucrativos com sede em França, 63 bis boulevard Bessièrs, Paris, enquadrada sob o Grupo de Interesse Público (GIP) F.E.[nome], ambos constituídos por Lei e dotados de personalidade jurídica nos termos da legislação francesa, que apresentou, junto da Autoridade Central para a Adoção Internacional portuguesa, a sua candidatura para renovação da autorização do exercício da atividade mediadora em matéria de adoção internacional em Portugal.
 
 Considerando que de acordo com a respetiva legislação e com as suas normas constitutivas, a A.F.A. Agence Française de l’Adoption propõe-se mediar a adoção de crianças residentes em Portugal por famílias residentes em França, prestando apoio e assistência jurídica, social e psicológica aos candidatos a pais adotivos, bem como prestando aos adotados e respetivas famílias adotivas todo o tipo de assistência necessária à promoção do seu bem-estar pessoal e familiar.
 
@@ -105,7 +106,7 @@ Considerando que o Instituto da Segurança Social, I. P. é a Autoridade Central
 
 O Conselho Diretivo, em reunião de 12 de janeiro de 2024, deliberou:
 
-a) Conceder à entidade F. E. P. France Enfance Protégée, Grupo de Interesse Público (GIP), que integra a A.F.A. Agence Française de l’Adoption, associação sem fins lucrativos, constituída e com sede em Paris, França, renovação da autorização para exercer a atividade de mediação em matéria de adoção internacional em Portugal, nos termos dos artigos 66.º e seguintes do Regime Jurídico do Processo de Adoção (RJPA), aprovado pela [Lei n.º 143/2015](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247), de 08 de setembro;
+a) Conceder à entidade [nome], Grupo de Interesse Público (GIP), que integra a A.F.A. Agence Française de l’Adoption, associação sem fins lucrativos, constituída e com sede em Paris, França, renovação da autorização para exercer a atividade de mediação em matéria de adoção internacional em Portugal, nos termos dos artigos 66.º e seguintes do Regime Jurídico do Processo de Adoção (RJPA), aprovado pela [Lei n.º 143/2015](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247), de 08 de setembro;
 
 b) A atividade referida na alínea anterior pode ser exercida em todo o território nacional;
 

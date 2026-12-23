@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 22/2005 (2.ª série)
 
-Declaração n.º 22/2005 (2.ª série). - Declara-se que fica sem efeito a inclusão de Maria Fernanda Marques Nogueira, secretária técnica da ex-Direcção-Geral dos Serviços Judiciários, no Diário da República, 2.ª série, n.º 24, de 29 de Janeiro de 1999, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declaração n.º 22/2005 (2.ª série). - Declara-se que fica sem efeito a inclusão de [nome], secretária técnica da ex-Direcção-Geral dos Serviços Judiciários, no Diário da República, 2.ª série, n.º 24, de 29 de Janeiro de 1999, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 18 de Janeiro de 2005. - O Presidente do Conselho de Administração, Carlos da Silva Costa.

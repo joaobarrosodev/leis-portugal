@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ Deliberação n.º 1496/2001 - AP. - Por deliberação de 21 de Junho de 2001 do
 
 Autorizada a prática do regime de horário acrescido, com efeitos reportados a 1 de Junho de 2001, aos seguintes enfermeiros em exercício de funções no Departamento de Saúde Mental e Psiquiátrica:
 
-Maria Luís Correia Oliveira Lacueva - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria Amélia de Sousa Gomes Correia - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Hélder Abel Chaves Ferreira Lourenço - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-Maria Isabel dos Santos Ambrósio - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Sofia Martins Correia Costa - enfermeira graduada.
+[nome] - enfermeira graduada.
 
 (Isenta de visto do Tribunal de Contas.)
 

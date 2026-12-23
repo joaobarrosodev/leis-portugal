@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 160/2006
 
-Deliberação n.º 160/2006. - Nos termos da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com as alterações introduzidas pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, faz-se público que, por deliberação do conselho de administração de 7 de Setembro de 2005, foi homologada a avaliação curricular da assistente hospitalar de pediatria Dr.ª Helena Maria Vicente Sá Couto.
+Deliberação n.º 160/2006. - Nos termos da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com as alterações introduzidas pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, faz-se público que, por deliberação do conselho de administração de 7 de Setembro de 2005, foi homologada a avaliação curricular da assistente hospitalar de pediatria Dr.ª [nome].
 
 A decisão sobre a passagem à categoria de assistente graduada foi aprovada com efeitos à data em que completou oito anos de antiguidade na categoria, nos termos do n.º 4 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com as alterações introduzidas pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho. (Isento de fiscalização prévia do Tribunal de Contas.)
 

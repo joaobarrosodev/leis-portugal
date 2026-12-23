@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 1244/2005 (2.ª série)
 
-Portaria n.º 1244/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada abater ao efectivo do corpo de alunos da Escola Naval e promover ao posto de guarda-marinha da classe de administração naval, a contar de 1 de Outubro de 2005, a aspirante do curso Vice-Almirante Teixeira da Mota, por se encontrar abrangida pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto, 25599, Sara Lourenço Canastra.
+Portaria n.º 1244/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada abater ao efectivo do corpo de alunos da Escola Naval e promover ao posto de guarda-marinha da classe de administração naval, a contar de 1 de Outubro de 2005, a aspirante do curso Vice-Almirante [nome], por se encontrar abrangida pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto, [número], [nome].
 
-1 - Esta oficial, uma vez promovida, será colocada na escala de antiguidade do seu posto e classe à esquerda do 22300, guarda-marinha AN Sílvia de Jesus Martins Seno.
+1 - Esta oficial, uma vez promovida, será colocada na escala de antiguidade do seu posto e classe à esquerda do [número], guarda-marinha AN [nome].
 
 2 - Os vencimentos do novo posto são devidos a partir de 1 de Outubro de 2005, nos termos do n.º 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
 

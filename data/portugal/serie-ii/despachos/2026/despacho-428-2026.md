@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1008338850:por
 title: Despacho n.º 428/2026
 short_title: null
-summary: Atualização das normas orientadoras para a gestão da dívida pública e das ­disponibilidades de tesouraria ― proposta
+summary: Atualização das normas orientadoras para a gestão da dívida pública e das disponibilidades de tesouraria ― proposta
   2026.
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -263,7 +265,7 @@ As notações de rating atribuídas não sejam inferiores à categoria de invest
 
 Poderão também ser elegíveis como contrapartes as instituições financeiras que, não verificando os requisitos anteriormente referidos, apresentem garantias financeiras adequadas. Nestes casos, os garantes deverão obedecer aos requisitos definidos em cima.
 
-As operações que envolvam risco de crédito só podem ser contratadas ao abrigo de acordos de mitigação do risco de crédito, designadamente ISDA Master Agrements e Credit Support Annexes (CSA), no caso de operações de derivados financeiros, e Global Master Repurchase Agreements (GMRA), no caso de Operações de Reporte.
+As operações que envolvam risco de crédito só podem ser contratadas ao abrigo de acordos de mitigação do risco de crédito, designadamente [nome] (CSA), no caso de operações de derivados financeiros, e Global Master Repurchase Agreements (GMRA), no caso de Operações de Reporte.
 
 Consideram-se também contrapartes elegíveis para operações que envolvam risco de crédito as contrapartes centrais (central clearing counterparties) estabelecidas na Zona Euro que se encontrem sob a supervisão da European Securities and Markets Authority (ESMA).
 

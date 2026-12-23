@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Por despacho, n.º 932/2009-SEAP, de 14 de Julho de 2009, do Senhor Secretário de Estado e da Administração Pública:
 
-Maria Isabel da Purificação dos Santos Ferrão, Professora, afecta à Secretaria-Geral do Ministério da Educação, na situação de mobilidade especial, por opção voluntária, autorizada a passar à situação de licença extraordinária, pelo período de 15 (cinco) anos, com efeitos a 1 de Julho de 2009, nos termos do artigo 32.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com as alterações introduzidas pela [Lei n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991), de 20 de Fevereiro.
+[nome], Professora, afecta à Secretaria-Geral do Ministério da Educação, na situação de mobilidade especial, por opção voluntária, autorizada a passar à situação de licença extraordinária, pelo período de 15 (cinco) anos, com efeitos a 1 de Julho de 2009, nos termos do artigo 32.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com as alterações introduzidas pela [Lei n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991), de 20 de Fevereiro.
 
 29 de Julho de 2009. - A Directora de Serviços de Administração Geral, Maria Isabel Lopes Afonso Leitão.
 

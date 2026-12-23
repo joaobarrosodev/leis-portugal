@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:853729:por
 title: Deliberação n.º 1880/2012
 short_title: null
-summary: Autorização de acumulação de funções públicas de Maria Luísa Moreira Geada
+summary: Autorização de acumulação de funções públicas de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1880/2012
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 22 de agosto de 2012, foi autorizado a Maria Luísa Moreira Geada, Técnica de Diagnostico e Terapêutica Especialista - Dietética, o exercício de funções na Escola Superior de Saúde de Faro - Universidade do Algarve, em regime de acumulação de funções públicas, ao abrigo do artigo 27.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de fevereiro.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 22 de agosto de 2012, foi autorizado a [nome], Técnica de Diagnostico e Terapêutica Especialista - Dietética, o exercício de funções na Escola Superior de Saúde de Faro - Universidade do Algarve, em regime de acumulação de funções públicas, ao abrigo do artigo 27.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de fevereiro.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

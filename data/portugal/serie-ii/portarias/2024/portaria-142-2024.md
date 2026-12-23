@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:838307467:por
 title: Portaria n.º 142/2024
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, de 4.ª classe, ao Sargento-Ajudante Carlos Manuel Cascais Nero
+summary: Louva e concede a Medalha da Defesa Nacional, de 4.ª classe, ao Sargento-Ajudante [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 142/2024
 
-Louvo, por proposta do presidente da Comissão Portuguesa de História Militar (CPHM), o 06964291, Sargento-Ajudante SGE Carlos Manuel Cascais Nero, pela forma extraordinariamente empenhada e competente como vem desempenhando as diferentes missões que lhe têm sido atribuídas na CPHM ao longo dos últimos dois anos.
+Louvo, por proposta do presidente da Comissão Portuguesa de História Militar (CPHM), o [número], Sargento-Ajudante SGE [nome], pela forma extraordinariamente empenhada e competente como vem desempenhando as diferentes missões que lhe têm sido atribuídas na CPHM ao longo dos últimos dois anos.
 
-Detentor de notáveis qualidades pessoais e profissionais, de que se destacam o elevado sentido de missão, a sólida formação humana, a camaradagem e os extraordinários dotes de caráter, o Sargento-Ajudante Carlos Nero tem desempenhado com notável proficiência diversas funções na CPHM, em especial no gabinete de apoio e em tarefas de âmbito logístico e administrativo.
+Detentor de notáveis qualidades pessoais e profissionais, de que se destacam o elevado sentido de missão, a sólida formação humana, a camaradagem e os extraordinários dotes de caráter, o Sargento-Ajudante [nome] tem desempenhado com notável proficiência diversas funções na CPHM, em especial no gabinete de apoio e em tarefas de âmbito logístico e administrativo.
 
-O Sargento-Ajudante Carlos Nero destacou-se no apoio ao plano de atividades da CPHM, na execução dos colóquios da CPHM de 2022 e 2023, nas cerimónias do Dia da CPHM, em todos os processos administrativos e logísticos ligados às diferentes atividades da CPHM, caso da relação com as editoras ligadas às diferentes publicações e dos diferentes concursos e programas, ações em que atingiu elevados padrões de qualidade, fruto da sua elevada capacidade de coordenação com diferentes entidades e instituições e em particular com a Secretaria-Geral do Ministério da Defesa Nacional, mas também da sua dedicação, empenho e elevado conhecimento técnico-profissional.
+O Sargento-Ajudante [nome] destacou-se no apoio ao plano de atividades da CPHM, na execução dos colóquios da CPHM de 2022 e 2023, nas cerimónias do Dia da CPHM, em todos os processos administrativos e logísticos ligados às diferentes atividades da CPHM, caso da relação com as editoras ligadas às diferentes publicações e dos diferentes concursos e programas, ações em que atingiu elevados padrões de qualidade, fruto da sua elevada capacidade de coordenação com diferentes entidades e instituições e em particular com a Secretaria-Geral do Ministério da Defesa Nacional, mas também da sua dedicação, empenho e elevado conhecimento técnico-profissional.
 
-Em todas as atividades que lhe foram atribuídas na CPHM, o Sargento-Ajudante Carlos Nero confirmou as suas relevantes qualidades e virtudes morais e pessoais, bem patentes no controlo da biblioteca da CPHM e disponibilização de publicações, e em especial na execução atempada e cuidada da transferência das instalações do Palácio da Independência para o Ministério da Defesa Nacional.
+Em todas as atividades que lhe foram atribuídas na CPHM, o Sargento-Ajudante [nome] confirmou as suas relevantes qualidades e virtudes morais e pessoais, bem patentes no controlo da biblioteca da CPHM e disponibilização de publicações, e em especial na execução atempada e cuidada da transferência das instalações do Palácio da Independência para o Ministério da Defesa Nacional.
 
-Pelas razões expostas, é de toda a justiça reconhecer publicamente a excelência dos serviços prestados pelo Sargento-Ajudante Carlos Nero à CPHM, designadamente no âmbito técnico-profissional, em que revelou elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões expostas, é de toda a justiça reconhecer publicamente a excelência dos serviços prestados pelo Sargento-Ajudante [nome] à CPHM, designadamente no âmbito técnico-profissional, em que revelou elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º, na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao 06964291, Sargento-Ajudante SGE, Carlos Manuel Cascais Nero.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º, na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao [número], Sargento-Ajudante SGE, [nome].
 
 8 de janeiro de 2024. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

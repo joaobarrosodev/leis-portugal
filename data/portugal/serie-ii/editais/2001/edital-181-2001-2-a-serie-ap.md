@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 181/2001 (2.ª série) - AP
 
-Edital n.º 181/2001 (2.ª série) - AP. - Augusto Francisco Sequeira Lage, presidente da Câmara Municipal de Valpaços em exercício, torna público que a Câmara Municipal de Valpaços, no uso da competência prevista no n.º 1 do artigo 9.º do Regulamento de Transporte Público de Aluger de Veículos Automóveis Ligeiros de Passageiros do concelho de Valpaços, publicado no Diário da República, 2.ª série, de 1 de Agosto de 2000, deliberou, por unanimidade, em reunião ordinária realizada no dia 31 de Janeiro de 2001, aprovar o contingente de táxis para o concelho de Valpaços, após a audição das entidades representativas do sector.
+Edital n.º 181/2001 (2.ª série) - AP. - Augusto Francisco Sequeira Lage, presidente da Câmara Municipal de Valpaços em exercício, torna público que a Câmara Municipal de Valpaços, no uso da competência prevista no n.º 1 do artigo 9.º do Regulamento de Transporte Público de [nome] do concelho de Valpaços, publicado no Diário da República, 2.ª série, de 1 de Agosto de 2000, deliberou, por unanimidade, em reunião ordinária realizada no dia 31 de Janeiro de 2001, aprovar o contingente de táxis para o concelho de Valpaços, após a audição das entidades representativas do sector.
 
 E para constar se publica o presente edital e outros de igual teor, que vão ser afixados no lugar do costume.
 
@@ -90,7 +92,7 @@ Contingente de táxis
 
 Freguesias ... Contingente ... Número de licenças atribuídas ... Vagas Lugares a criar ... Total
 
-Água Revés e Crasto .......... 1 ... 1 ... 0 ... - ... 1
+Água [nome] .......... 1 ... 1 ... 0 ... - ... 1
 
 Alvarelhos ................... 0 ... - ... - ... 1 ... 1
 
@@ -146,7 +148,7 @@ Vales ........................ 2 ... 1 ... 1 ... - ... 2
 
 Vassal ....................... 2 ... 2 ... 0 ... - ... 2
 
-Veiga de Lila ................ 1 ... 1 ... 0 ... - ... 1
+[nome] ................ 1 ... 1 ... 0 ... - ... 1
 
 Vilarandelo .................. 2 ... 1 ... 1 ... - ... 2
 

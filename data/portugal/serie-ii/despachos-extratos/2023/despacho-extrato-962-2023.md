@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,15 +99,15 @@ Presidente: Professora Doutora Maria Joana Mesquita Cruz Barbosa de Carvalho, Vi
 
 Vogais:
 
-Professor Doutor Francisco Gomes Esteves, Professor Catedrático no Department of Psychology and Social Work of the Mid Sweden University;
+Professor Doutor [nome], Professor Catedrático no Department of Psychology and Social Work of the Mid Sweden University;
 
-Professora Doutora Maria Luísa Soares Almeida Pedroso de Lima, Professora Catedrática do ISCTE-IUL;
+Professora [nome], Professora Catedrática do ISCTE-IUL;
 
-Professor Doutor Miguel M. Gonçalves, Professor Catedrático da Escola de Psicologia da Universidade do Minho;
+Professor Doutor [nome], Professor Catedrático da Escola de Psicologia da Universidade do Minho;
 
-Professor Doutor Jorge Nuno Negreiros de Carvalho, Professor Catedrático da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto;
+Professor Doutor [nome], Professor Catedrático da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto;
 
-Professora Doutora Marina Gomes Serra de Lemos, Professora Catedrática da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.
+Professora [nome], Professora Catedrática da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.
 
 29 de dezembro de 2022. - O Reitor, António de Sousa Pereira.
 

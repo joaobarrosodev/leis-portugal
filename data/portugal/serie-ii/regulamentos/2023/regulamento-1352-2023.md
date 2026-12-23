@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ validation:
 
 # Regulamento n.º 1352/2023
 
-A Universidade NOVA de Lisboa (UNL) - através da Faculdade de Ciências e Tecnologia, Faculdade de Ciências Médicas, Instituto de Higiene e Medicina Tropical, ITQB NOVA - Instituto de Tecnologia Química e Biológica António Xavier - confere o grau de Mestre em Microbiologia Médica (MMM) cujo plano de estudos consta do regulamento n.º 673/2010 publicado no DRE 2.ª série - N.º 154 - 10 de Agosto de 2010. No entanto, em virtude das sucessivas alterações legislativas torna-se necessário alterar o referido Regulamento.
+A Universidade NOVA de Lisboa (UNL) - através da Faculdade de Ciências e Tecnologia, Faculdade de Ciências Médicas, Instituto de Higiene e Medicina Tropical, ITQB NOVA - Instituto de Tecnologia Química e Biológica [nome] - confere o grau de Mestre em Microbiologia Médica (MMM) cujo plano de estudos consta do regulamento n.º 673/2010 publicado no DRE 2.ª série - N.º 154 - 10 de Agosto de 2010. No entanto, em virtude das sucessivas alterações legislativas torna-se necessário alterar o referido Regulamento.
 
 Considerando estas necessidades, é alterado o Regulamento do 2.º Ciclo de Estudos conducente ao grau de Mestre em Microbiologia Médica (MMM), [Regulamento n.º 673/2010](https://diariodarepublica.pt/dr/detalhe/regulamento/673-2010-3199911), de 10 de agosto. O Mestrado em Microbiologia Médica (MMM) está devidamente acreditado pela Agência de Avaliação e Acreditação do Ensino Superior (A3ES), e as presentes alterações foram autorizadas pela A3ES e comunicadas à Direção-Geral do Ensino Superior, em cumprimento do disposto no [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua redação atual, e registadas pela Direção-Geral do Ensino Superior sob o n.º R/A-Ef 3114/2011/AL02, de 30.12.21. Dispõe o artigo 26.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março que as normas regulamentares do mestrado são aprovadas pelo órgão legal e estatutariamente competente de cada estabelecimento de ensino superior, sendo que sob o presente Regulamento recaiu igualmente despacho reitoral de 06.11.2023.
 
@@ -136,7 +138,7 @@ Tendo em conta o supra exposto, é aprovado o Regulamento do Curso de Mestrado e
 
 ###### Artigo 1.º — Âmbito
 
-O presente Regulamento aplica-se ao ciclo de estudos conducente ao grau de Mestre em Microbiologia Médica, no âmbito do artigo 26.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, com última alteração e republicação pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto (adiante referido por [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março), conferido pela Universidade NOVA de Lisboa (NOVA), através da Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology, Faculdade de Ciências Médicas/NOVA Medical School, Instituto de Higiene e Medicina Tropical/NOVA Institute of Hygiene and Tropical Medicine, ITQB NOVA - Instituto de Tecnologia Química e Biológica António Xavier/ITQB NOVA - Institute of Chemical and Biological Technology António Xavier.
+O presente Regulamento aplica-se ao ciclo de estudos conducente ao grau de Mestre em Microbiologia Médica, no âmbito do artigo 26.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, com última alteração e republicação pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto (adiante referido por [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março), conferido pela Universidade NOVA de Lisboa (NOVA), através da Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology, Faculdade de Ciências Médicas/NOVA Medical School, Instituto de Higiene e Medicina Tropical/NOVA Institute of Hygiene and Tropical Medicine, ITQB NOVA - Instituto de Tecnologia Química e Biológica [nome]/ITQB NOVA - Institute of Chemical and [nome].
 
 ###### Artigo 2.º — Objetivos
 
@@ -481,7 +483,7 @@ O presente regulamento entra em vigor no dia seguinte à sua publicação.
 
 Estabelecimento de ensino: Universidade NOVA de Lisboa (NOVA).
 
-Unidades orgânicas: Faculdade de Ciências Médicas | NOVA Medical School (FCM|NMS); Faculdade de Ciências e Tecnologia (FCT); Instituto de Higiene e Medicina Tropical (IHMT); Instituto de Tecnologia Química e Biológica António Xavier (ITQB).
+Unidades orgânicas: Faculdade de Ciências Médicas | NOVA Medical School (FCM|NMS); Faculdade de Ciências e Tecnologia (FCT); Instituto de Higiene e Medicina Tropical (IHMT); Instituto de Tecnologia Química e Biológica [nome] (ITQB).
 
 Curso: Microbiologia Médica Grau ou diploma: Mestre.
 
@@ -549,15 +551,15 @@ Unidades Curriculares Opcionais(b)
 |  |  |  |  |  |  |  |
 | O Papel do Microbioma na Saúde e na Doença. | BM | Semestral... | 168 | T: 20; TP: 8; S:4; OT: 2 | 6 |  |
 | Infeções Sexualmente Transmissíveis. | BM | Semestral... | 168 | T: 5; PL:30; OT: 5 | 6 |  |
-| Tuberculose e Micobactérias Atípicas | BM | Semestral... | 168 | T: 16; PL: 20;<br>S: 4; OT: 8 | 6 |  |
-| Biologia Molecular e Epidemiologia de Bactérias Patogénicas Gram-Positivas. | G | Semestral... | 168 | T: 20; PL: 28;<br>S: 8; OT: 30 | 6 |  |
+| Tuberculose e [nome] | BM | Semestral... | 168 | T: 16; PL: 20;<br>S: 4; OT: 8 | 6 |  |
+| Biologia Molecular e Epidemiologia de Bactérias [nome]. | G | Semestral... | 168 | T: 20; PL: 28;<br>S: 8; OT: 30 | 6 |  |
 | Epidemiologia Molecular do Vírus da Imunodeficiência Humana (VIH). | VM | Semestral... | 168 | T: 3; TP: 4;<br>PL: 24; S: 4; OT: 1 | 6 |  |
 | Genética Molecular Bacteriana: Novos Conceitos e Aplicações da Biologia do RNA. | G | Semestral... | 168 | T: 12; TP: 11; PL: 20; S: 8 | 6 |  |
 | Desenvolvimento e Patogénese em Microrganismos. | G | Semestral... | 168 | T: 16; PL: 28;<br>S: 12; OT: 40 | 6 |  |
 | Infeção por Legionella... | BM | Semestral... | 168 | T: 16; PL: 16; OT: 1 | 6 |  |
 | Mecanismos de Resistência aos Antibióticos. | BM | Semestral... | 168 | T: 12; PL: 24;<br>S: 4; OT: 8 | 6 |  |
 | Aplicações Terapêuticas de Tecnologias Baseadas em Ácidos Nucleicos. | G | Semestral... | 168 | T: 10; PL: 26; OT:4; O: 2 | 6 |  |
-| Leptospirose e Borreliose de Lyme: Doenças Reemergentes no Mundo Global. | BM | Semestral... | 168 | T: 8; TP: 20; PL: 12; OT: 8 | 6 |  |
+| [nome]: Doenças Reemergentes no Mundo Global. | BM | Semestral... | 168 | T: 8; TP: 20; PL: 12; OT: 8 | 6 |  |
 | Infeções Virais Emergentes e Reemergentes. | VM | Semestral... | 168 | T: 16; PL: 20; OT: 4; O: 7 | 6 |  |
 | Infeções por Vírus Citomegálico Humano. | VM | Semestral... | 168 | T: 16; PL: 16; OT: 1 | 6 |  |
 | Diagnóstico Molecular em Microbiologia Médica. | G | Semestral... | 168 | T: 13; PL: 23; OT: 8 | 6 |  |

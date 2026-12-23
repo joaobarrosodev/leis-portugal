@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 790/2000 (2.ª série)
 
-Portaria n.º 790/2000 (2.ª série). - José Carlos de Sousa Borralho sempre se empenhou com grande dedicação na sua missão de nadador-salvador, tendo resgatado numerosas vidas à fúria dos mares e arriscando por diversas vezes a sua própria segurança pessoal com assinalável bravura, espírito de sacrifício e desprezo pelo perigo. Considerando, por isso, que a sua dedicação e esta missão humanitária foi caracterizada por elevada competência e extraordinário empenhamento digno de público realce, nos termos do disposto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 4 de Outubro, concedo a medalha da cruz naval de 4.ª classe ao nadador-salvador José Carlos de Sousa Borralho.
+Portaria n.º 790/2000 (2.ª série). - [nome] sempre se empenhou com grande dedicação na sua missão de nadador-salvador, tendo resgatado numerosas vidas à fúria dos mares e arriscando por diversas vezes a sua própria segurança pessoal com assinalável bravura, espírito de sacrifício e desprezo pelo perigo. Considerando, por isso, que a sua dedicação e esta missão humanitária foi caracterizada por elevada competência e extraordinário empenhamento digno de público realce, nos termos do disposto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 4 de Outubro, concedo a medalha da cruz naval de 4.ª classe ao nadador-salvador [nome].
 
 3 de Maio de 2000. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

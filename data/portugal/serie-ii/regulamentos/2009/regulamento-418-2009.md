@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -446,7 +448,7 @@ Os levantamentos topográficos devem estar ligados à rede geodésica nacional, 
 
 Sempre que o prédio se localize nos limites de freguesias ou concelhos, no levantamento topográfico a apresentar deverá constar esse mesmo limite, o qual deverá corresponder ao limite constante da Carta Administrativa Oficial de Portugal (Instituto Geográfico de Portugal).
 
-O Sistema de projecção e Datum de todos os elementos geográficos a entregar terá de ser - Hayford de Gauss, Datum de 73, com origem altimétrica o Datum altimétrico de Cascais (Marégrafo de Cascais).
+O Sistema de projecção e Datum de todos os elementos geográficos a entregar terá de ser - [nome], Datum de 73, com origem altimétrica o Datum altimétrico de Cascais (Marégrafo de Cascais).
 
 6 - Nos pedidos de licenciamento ou comunicação prévia em que seja necessário apresentar a estimativa do custo total da obra, esta deve ser elaborada de forma parcelar, com as áreas correctamente medidas e respectivo custo unitário nos termos dos valores abaixo descriminados. Não são de admitir valores globais.
 
@@ -1408,7 +1410,7 @@ A restante informação deverá ficar nos layers começados por:
 
 Nos casos em que já exista um CD aprovado, não é exigida a entrega de uma actualização, desde que não existam alterações à planta de implantação aprovada. Para tal, bastará um Termo de Responsabilidade do técnico.
 
-7 - O Sistema de projecção e Datum de todos os elementos geográficos a entregar terá de ser - Hayford de Gauss, Datum de 73, com origem altimétrica o Datum altimétrico de Cascais (Marégrafo de Cascais).
+7 - O Sistema de projecção e Datum de todos os elementos geográficos a entregar terá de ser - [nome], Datum de 73, com origem altimétrica o Datum altimétrico de Cascais (Marégrafo de Cascais).
 
 8 - O CD a entregar deverá conter no seu exterior a indicação do nome do requerente, o local (Rua/Lugar e Freguesia), assim como o tipo de processo (Loteamento, obra particular ou informação prévia). Esta informação deverá ser escrita no próprio CD com marcador apropriado a superfícies lisas.
 

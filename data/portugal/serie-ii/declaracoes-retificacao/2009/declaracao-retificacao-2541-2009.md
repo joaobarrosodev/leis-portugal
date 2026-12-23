@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2541/2009
 
-Por ter saído com inexactidão o aviso (extracto) n.º 16912/2009, publicado no Diário da República, 2.ª série, n.º 188, de 28 de Setembro de 2009, referente ao contrato do mestre Paulo Alexandre Marques Diogo, rectifica-se que onde se lê «como professor auxiliar, com efeitos a partir de 8 de Julho de 2009, pelo período inicial de cinco anos, nas condições previstas no n.º 1 do artigo 25.º do ECDU, com direito ao vencimento mensal correspondente ao escalão 1, índice 195» deve ler-se «como assistente, com efeitos a partir de 8 de Julho de 2009, pelo período de seis anos, prorrogável nos termos da lei, nas condições previstas no artigo 26.º do ECDU, com direito ao vencimento mensal correspondente ao escalão 2, índice 145».
+Por ter saído com inexactidão o aviso (extracto) n.º 16912/2009, publicado no Diário da República, 2.ª série, n.º 188, de 28 de Setembro de 2009, referente ao contrato do mestre [nome], rectifica-se que onde se lê «como professor auxiliar, com efeitos a partir de 8 de Julho de 2009, pelo período inicial de cinco anos, nas condições previstas no n.º 1 do artigo 25.º do ECDU, com direito ao vencimento mensal correspondente ao escalão 1, índice 195» deve ler-se «como assistente, com efeitos a partir de 8 de Julho de 2009, pelo período de seis anos, prorrogável nos termos da lei, nas condições previstas no artigo 26.º do ECDU, com direito ao vencimento mensal correspondente ao escalão 2, índice 145».
 
 7 de Outubro de 2009. - O Administrador, Luís Filipe Gonçalves Gaspar.
 

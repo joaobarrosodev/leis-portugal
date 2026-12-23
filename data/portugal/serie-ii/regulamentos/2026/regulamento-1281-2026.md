@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Reconhecendo que o bem-estar pleno depende do equilíbrio psicológico e emocion
 
 Adicionalmente, inserida num território de singular beleza montanhosa e rica biodiversidade, a Academia Sénior assume um forte compromisso com a promoção da preservação do ecossistema local, a sustentabilidade e a literacia ambiental. Num contexto de alterações climáticas e necessidade de salvaguarda dos recursos naturais, a comunidade académica é reconhecida como uma guardiã fundamental do território, desenvolvendo a promoção de práticas ecológicas, a valorização do meio ambiente e a transmissão intergeracional de saberes ligados à terra.
 
-A Academia Sénior também integrará uma forte dimensão internacional através da sua articulação com o programa Erasmus+, garantindo a promoção da abertura do projeto ao espaço europeu e reforçando a sua capacidade de inovação social e educativa. Esta integração permite não apenas a qualificação das práticas existentes, mas também a construção de uma rede colaborativa entre academias de diferentes países, fomentando a aprendizagem mútua e a promoção de metodologias inovadoras de intervenção social.
+A Academia Sénior também integrará uma forte dimensão internacional através da sua articulação com o programa [nome]+, garantindo a promoção da abertura do projeto ao espaço europeu e reforçando a sua capacidade de inovação social e educativa. Esta integração permite não apenas a qualificação das práticas existentes, mas também a construção de uma rede colaborativa entre academias de diferentes países, fomentando a aprendizagem mútua e a promoção de metodologias inovadoras de intervenção social.
 
 O projeto de Regulamento foi objeto de consulta pública, nos termos dos artigos 100.º e 101.º do Código do Procedimento Administrativo, pelo prazo de 30 dias.
 
@@ -149,7 +151,7 @@ b) Combater a solidão e o isolamento social decorrentes das características ge
 
 c) Desenvolver ações e programas específicos voltados para a promoção da saúde mental, do bem-estar psicológico e do equilíbrio emocional, prevenindo quadros de ansiedade, depressão e declínio cognitivo na população adulta e sénior;
 
-d) Fomentar e incentivar a promoção ativa do voluntariado através do recrutamento de formadores e professores voluntários, valorizando a doação de competências, o espírito de cidadania ativa e a responsabilidade social partilhada na comunidade. Integrar o projeto no espaço europeu através do programa Erasmus+, visando a promoção da inovação social, intercâmbios e a partilha de boas práticas.
+d) Fomentar e incentivar a promoção ativa do voluntariado através do recrutamento de formadores e professores voluntários, valorizando a doação de competências, o espírito de cidadania ativa e a responsabilidade social partilhada na comunidade. Integrar o projeto no espaço europeu através do programa [nome]+, visando a promoção da inovação social, intercâmbios e a partilha de boas práticas.
 
 ###### Artigo 4.º — Condições Financeiras, Diferenciação de Propinas e Seguro
 
@@ -237,11 +239,11 @@ d) Ambiente e Sustentabilidade: Oficinas de hortas comunitárias, agricultura su
 
 e) Dinâmicas Intergeracionais e Inclusivas: Iniciativas conjuntas e partilha de saberes envolvendo crianças, jovens, famílias e cidadãos com necessidades especiais da comunidade.
 
-###### Artigo 10.º — Dimensão Nacional, Internacional e Eixo Erasmus+
+###### Artigo 10.º — Dimensão Nacional, Internacional e [nome]+
 
 1 - A Academia promoverá ativamente a partilha e o intercâmbio socioeducativo a nível regional e nacional, através do desenvolvimento de projetos conjuntos, visitas de estudo, encontros culturais e partilha de boas práticas com outras Academias Sénior e Universidades Sénior de Portugal.
 
-2 - Paralelamente, a instituição potenciará a sua inserção no espaço europeu através do programa Erasmus+, visando a promoção de:
+2 - Paralelamente, a instituição potenciará a sua inserção no espaço europeu através do programa [nome]+, visando a promoção de:
 
 a) Mobilidade de Seniores e Adultos: Intercâmbios culturais e de aprendizagem com instituições europeias parceiras, adaptados e acessíveis a todos os alunos admitidos;
 
@@ -249,7 +251,7 @@ b) Mobilidade de Técnicos e Formadores: Participação de equipas multidiscipli
 
 3 - Na seleção dos alunos para as vagas de mobilidade (regional, nacional ou internacional), o Conselho Pedagógico considerará critérios objetivos de assiduidade, participação ativa nas iniciativas ecológicas da Academia e adequação ao programa da viagem.
 
-4 - As mobilidades nacionais ou internacionais adotarão, sempre que aplicável, o princípio da Transição Verde (Green Transits/Green Erasmus), privilegiando práticas eco-sustentáveis ao longo dos intercâmbios.
+4 - As mobilidades nacionais ou internacionais adotarão, sempre que aplicável, o princípio da Transição Verde (Green Transits/[nome]), privilegiando práticas eco-sustentáveis ao longo dos intercâmbios.
 
 ### CAPÍTULO IV — PROMOÇÃO DO VOLUNTARIADO E CORPO DE FORMADORES
 
@@ -271,7 +273,7 @@ a) Dispor de apoio logístico, pedagógico e dos recursos materiais necessários
 
 b) Receber certificação formal pela atividade cívica e pedagógica desenvolvida;
 
-c) Prioridade no acesso a vagas de mobilidade regional, nacional ou internacional, ações de formação europeias e seminários temáticos no âmbito do programa Erasmus+;
+c) Prioridade no acesso a vagas de mobilidade regional, nacional ou internacional, ações de formação europeias e seminários temáticos no âmbito do programa [nome]+;
 
 d) Para os formadores integrados em regime de regularidade letiva, a Junta de Freguesia e a comissão técnica apoiarão o processo de emissão, renovação e validação dos benefícios adstritos ao Cartão de Voluntário da Região Autónoma da Madeira, em estreita articulação com a Associação Casa do Voluntário.
 

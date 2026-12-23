@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Portaria n.º 353/2005 (2.ª série)
 
-Portaria n.º 353/2005 (2.ª série). - A Dr.ª Maria do Rosário Mayoral Robles Machado Simões Ventura desempenhou um papel fundamental e decisivo nas indústrias de defesa.
+Portaria n.º 353/2005 (2.ª série). - A Dr.ª [nome] desempenhou um papel fundamental e decisivo nas indústrias de defesa.
 
-Dotada de sólidos conhecimentos nas áreas económicas e industriais, possuindo um vasto currículo financeiro e de administração de empresas, conhecedora dos temas de segurança e de defesa, a Dr.ª Maria do Rosário Ventura colocou todo o seu empenho na resolução dos problemas de viabilização das OGMA e de angariação de parceiros nacionais e internacionais para a EMPORDEF, conseguindo de forma exemplar e merecedora dos mais rasgados elogios apresentar, em menos de seis meses, soluções economicamente viáveis que garantem um futuro promissor às indústrias nacionais de defesa.
+Dotada de sólidos conhecimentos nas áreas económicas e industriais, possuindo um vasto currículo financeiro e de administração de empresas, conhecedora dos temas de segurança e de defesa, a Dr.ª [nome] colocou todo o seu empenho na resolução dos problemas de viabilização das OGMA e de angariação de parceiros nacionais e internacionais para a EMPORDEF, conseguindo de forma exemplar e merecedora dos mais rasgados elogios apresentar, em menos de seis meses, soluções economicamente viáveis que garantem um futuro promissor às indústrias nacionais de defesa.
 
-É assim de elementar justiça realçar as características de altíssimo profissionalismo e competência pessoal que a Dr.ª Maria do Rosário Ventura colocou no exigente cumprimento das funções de presidente do conselho de administração da OGMA e posteriormente da EMPORDEF. Estas suas características, aliadas a um elevado sentido de estado e sentido de dever para com o Ministro da Defesa Nacional, creditam-na como uma colaboradora de elevadíssimo mérito.
+É assim de elementar justiça realçar as características de altíssimo profissionalismo e competência pessoal que a Dr.ª [nome] colocou no exigente cumprimento das funções de presidente do conselho de administração da OGMA e posteriormente da EMPORDEF. Estas suas características, aliadas a um elevado sentido de estado e sentido de dever para com o Ministro da Defesa Nacional, creditam-na como uma colaboradora de elevadíssimo mérito.
 
 Assim:
 
-Manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da Defesa Nacional de 1.ª classe a Dr.ª Maria do Rosário Mayoral Robles Machado Simões Ventura.
+Manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da Defesa Nacional de 1.ª classe a Dr.ª [nome].
 
 11 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

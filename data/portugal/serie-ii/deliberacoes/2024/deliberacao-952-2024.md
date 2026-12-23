@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:873052473:por
 title: Deliberação n.º 952/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Acácio Sérgio de Oliveira da Silva Pedro no cargo de chefe da Divisão de
-  Licenciamento Agropecuário e Alimentar, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe da Divisão de Licenciamento Agropecuário e Alimentar,
+  da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 07/03/2024, deliberou:
 
-1 - Nomear em regime de substituição Acácio Sérgio de Oliveira da Silva Pedro, no cargo de Chefe da Divisão de Licenciamento Agropecuário e Alimentar.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe da Divisão de Licenciamento Agropecuário e Alimentar.
 
 2 - O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,50 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Acácio Sérgio de Oliveira da Silva Pedro;
-
-Ano de nascimento: 1969;
-
-Naturalidade: Coimbra.
-
-2 - Habilitações literárias:
-
-Bacharelato em Produção Animal, pela Escola Superior Agrária de Coimbra, concluído em 1993;
-
-Licenciatura em Gestão e Extensão Agrárias, pela Escola Superior Agrária de Coimbra, concluída em 2000.
-
-3 - Experiência profissional:
-
-1993 - Estágio realizado no INIA - Divisão de Seleção e Reprodução Animal;
-
-1994 - Docente da Escola C+S de Mira;
-
-De 1994 a 2001 - Técnico da Direção de Serviços de Planeamento e Política Agroalimentar da DRABL, a exercer as funções de assistente de inspeção e controlo sanitário em estabelecimentos de abate de ungulados domésticos, leporídeos e aves;
-
-De 2001 a 2007 - Técnico do Núcleo Técnico de Licenciamento da DRABL;
-
-De 2007 a 16/10/2016 - Técnico Superior da Divisão de Licenciamento e Apoio Laboratorial da DRAP Centro;
-
-Desde 17/10/2016, Chefe de Divisão de Licenciamento e Apoio Laboratorial da DRAP Centro.
-
-4 - Formação profissional:
-
-Curso de Formação Pedagógica de Formadores, realizado em 03/03/1998, promovido pelo Instituto para o Desenvolvimento Agrário da Região Centro;
-
-Curso ISO 22000:2005 - Sistema de Gestão da Segurança Alimentar, realizado em 11/09/2006, promovido pela FQA - Formação Qualidade e Auditoria Agroalimentar, L.da;
-
-Curso Auditing HACCP Systems, realizado em 16/10/2006, promovido por Campden & Chorleywood Food Research Association;
-
-Curso de Reengenharia de Processos Aplicada à Administração Pública, realizado em 16/12/2011, promovido pela DRAP Centro;
-
-Curso FORGEP - Programa de Formação em Gestão Pública realizado de 23/11/2020 a 16/04/2021, promovido pelo INA, I. P.;
-
-Participação em diversas ações de formação em matérias relacionadas com Inspeção Sanitária e Controlo da Qualidade Alimentar.
-
-Outras situações:
-
-Apresentou várias comunicações em colóquios e seminários relativas a licenciamento de indústrias agroalimentares e atividade pecuária e participou na elaboração de publicações, incluindo revistas.
+[…]
 
 317753202

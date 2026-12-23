@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -222,7 +224,7 @@ Fernando Jorge Loureiro de Roboredo Seara, Presidente da Câmara Municipal de Si
 
 Assim, torna-se público que o Projecto acima referido e que integra o presente Aviso para todos os efeitos legais, se encontra disponível ao público através de Edital afixado nos lugares de estilo, no Gabinete de Apoio ao Munícipe e Controlo de Processos, suas Delegações e na página da Câmara Municipal de Sintra na Internet em www.cm-sintra.pt.
 
-Os eventuais contributos podem ser endereçados ou entregues no Gabinete de Apoio ao Munícipe e Controlo de Processos, Lg.º Dr. Virgílio Horta, 2710 Sintra, através do fax 219238551 ou através do e-mail geral@cm-sintra.pt.
+Os eventuais contributos podem ser endereçados ou entregues no Gabinete de Apoio ao Munícipe e Controlo de Processos, Lg.º Dr. [nome], 2710 Sintra, através do fax [número] ou através do e-mail geral@cm-sintra.pt.
 
 9 de Julho de 2008. - O Presidente da Câmara, Fernando Jorge Loureiro de Roboredo Seara.
 
@@ -354,7 +356,7 @@ d) "Cão para investigação", cão utilizado para experimentação ou investiga
 
 e) "Cão de caça" o cão cujo dono possui carta de caçador actualizada;
 
-f) "Cão de Assistência" todo o cão devidamente treinado através de ensino especializado ministrado através de entidade reconhecida para o efeito para acompanhar pessoas deficientes, nos termos fixados pelo [Decreto-Lei n.º 74/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2007-520261), de 27 de Março;
+f) "[nome]" todo o cão devidamente treinado através de ensino especializado ministrado através de entidade reconhecida para o efeito para acompanhar pessoas deficientes, nos termos fixados pelo [Decreto-Lei n.º 74/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2007-520261), de 27 de Março;
 
 g) "Cão ou gato comunitário" - todo o cão ou gato expressamente autorizado a permanecer, mediante permissão prévia, no espaço ou na via pública limitada, cuja guarda, detenção, alimentação e cuidados médico-veterinários são assegurados por uma comunidade de moradores ou interessados no seu bem-estar objectivo;
 

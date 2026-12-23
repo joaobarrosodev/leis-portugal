@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 256/2000
 
-Deliberação n.º 256/2000. - 1 - Nos termos do artigo 35.º do [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do n.º 2 do artigo 32.º do [Decreto-Lei n.º 58/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313), de 31 de Março, alterado pelo [Decreto-Lei n.º 552/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/552-1999-655934), de 15 de Dezembro, o conselho de gestão deliberou delegar no licenciado Vítor José Amorim Rodrigues, director do Colégio Navarro de Paiva, com a faculdade de subdelegar, a competência para a prática dos seguintes actos:
+Deliberação n.º 256/2000. - 1 - Nos termos do artigo 35.º do [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do n.º 2 do artigo 32.º do [Decreto-Lei n.º 58/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313), de 31 de Março, alterado pelo [Decreto-Lei n.º 552/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/552-1999-655934), de 15 de Dezembro, o conselho de gestão deliberou delegar no licenciado [nome], director do Colégio [nome], com a faculdade de subdelegar, a competência para a prática dos seguintes actos:
 
 a) Autorizar a concessão de apoios financeiros a destinatários da acção do Instituto e sua famílias e a outras entidades até ao limite de 50 contos;
 
@@ -108,4 +110,4 @@ b) Autorizar despesas com obras e aquisições de bens e serviços até ao monta
 
 3 - São ratificados todos os actos praticados a partir de 1 de Fevereiro de 2000 e que se enquadrem no âmbito dos poderes delegados pela presente deliberação.
 
-22 de Fevereiro de 2000. - O Conselho de Gestão: João Figueiredo - Maria Clara Albino - Maria Filomena Mendes - Afonso Assis.
+22 de Fevereiro de 2000. - O Conselho de Gestão: [nome] - [nome] - [nome] - [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 286/2003 - AP. - Por deliberação do conselho de administração de 13 de Dezembro de 2002:
 
-Isabel Maria Almeida Lopes Fernandes e Guilhermina Maria Pesquita Ferreira, enfermeiras deste Hospital - renovado o regime de horário acrescido, quarenta e duas horas semanais, no período de 1 de Março a 31 de Dezembro de 2003. (Isentos de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiras deste Hospital - renovado o regime de horário acrescido, quarenta e duas horas semanais, no período de 1 de Março a 31 de Dezembro de 2003. (Isentos de fiscalização prévia do Tribunal de Contas.)
 
 9 de Janeiro de 2003. - O Director, Alfredo Lacerda Cabral.

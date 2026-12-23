@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ validation:
 
 Resolução n.º 52/2006 (2.ª série). - Nos termos dos n.os 2 e 6 do artigo 21.º dos Estatutos do ICP - Autoridade Nacional das Comunicações (ICP - ANACOM), aprovados pelo [Decreto-Lei n.º 309/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2001-576886), de 7 de Dezembro, os membros do conselho de administração são nomeados por resolução do Conselho de Ministros, sob proposta do membro do Governo responsável pela área das comunicações, para um mandato de cinco anos, não renovável.
 
-Pela resolução do Conselho de Ministros n.º 96/2004 (2.ª série), de 28 de Setembro, o Governo procedeu à nomeação do Prof. Doutor Pedro Duarte Neves no cargo de presidente do conselho de administração do ICP - ANACOM.
+Pela resolução do Conselho de Ministros n.º 96/2004 (2.ª série), de 28 de Setembro, o Governo procedeu à nomeação do Prof. [nome] no cargo de presidente do conselho de administração do ICP - ANACOM.
 
-Entretanto, o Prof. Doutor Pedro Duarte Neves solicitou ao membro do Governo responsável pela área das comunicações a exoneração do cargo para o qual havia sido nomeado, pelo que cumpre decidir sobre o referido pedido de exoneração, assegurando, no entanto, a continuidade do exercício das referidas funções até à nomeação de novo presidente daquela entidade reguladora.
+Entretanto, o Prof. [nome] solicitou ao membro do Governo responsável pela área das comunicações a exoneração do cargo para o qual havia sido nomeado, pelo que cumpre decidir sobre o referido pedido de exoneração, assegurando, no entanto, a continuidade do exercício das referidas funções até à nomeação de novo presidente daquela entidade reguladora.
 
 Assim:
 
 Ao abrigo dos n.os 2 e 6 do artigo 21.º dos Estatutos do ICP - ANACOM, aprovados pelo [Decreto-Lei n.º 309/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2001-576886), de 7 de Dezembro, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o Prof. Doutor Pedro Duarte Neves do cargo de presidente do conselho de administração do ICP - ANACOM.
+1 - Exonerar, a seu pedido, o Prof. [nome] do cargo de presidente do conselho de administração do ICP - ANACOM.
 
 2 - Determinar que a exoneração a que se refere o número anterior produz efeitos a partir da nomeação do novo presidente do conselho de administração do ICP - ANACOM.
 

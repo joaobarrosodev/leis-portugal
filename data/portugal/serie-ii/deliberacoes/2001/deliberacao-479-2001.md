@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 479/2001
 
-Deliberação n.º 479/2001. - Medicamento: Cefradil, comprimidos 1 g; pedido de autorização de introdução no mercado (processo n.º 1/26/90) apresentado pela firma LABESFAL - Laboratórios Almiro, Lda. - Promovida a audiência do requerente nos termos do artigo 100.º do Código do Procedimento Administrativo, é o processo concluso para decisão final.
+Deliberação n.º 479/2001. - Medicamento: Cefradil, comprimidos 1 g; pedido de autorização de introdução no mercado (processo n.º 1/26/90) apresentado pela firma LABESFAL - [nome], Lda. - Promovida a audiência do requerente nos termos do artigo 100.º do Código do Procedimento Administrativo, é o processo concluso para decisão final.
 
 Assim, ao abrigo do artigo 11.º, n.º 1, alínea a), do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, o conselho de administração, no uso dos poderes que lhe foram subdelegados no n.º 3.1 do despacho do Secretário de Estado da Saúde n.º 6099/2000, de 8 de Fevereiro, publicado no Diário da República, 2.ª série, n.º 65, de 17 de Março de 2000, delibera indeferir o pedido identificado em epígrafe, com os fundamentos constantes do parecer da CTM de 20 de Novembro de 2000 oportunamente enviado ao requerente na convocatória de que este foi alvo para a audiência prévia, e da proposta da DME n.º 427, de 5 de Março de 2001.
 

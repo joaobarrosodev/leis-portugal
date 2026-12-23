@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ O Regulamento (CE) n.º 549/2004, do Parlamento Europeu e do Conselho, de 10 de 
 
 Com o objectivo de proceder à harmonização dos níveis de segurança a nível europeu tendo em vista a criação de um sistema uniforme de gestão do tráfego aéreo, foram estabelecidos, pelo EUROCONTROL, regulamentos de segurança (ESARR), que Portugal, enquanto Estado signatário da Convenção Internacional de Cooperação para a Navegação Aérea, que criou a Organização Europeia para a Segurança da Navegação Aérea EUROCONTROL, está obrigado a cumprir.
 
-A EUROCONTROL Safety Regulatory Requirement 3 - ESARR 3 - estabelece a obrigatoriedade dos prestadores de serviços de gestão de tráfego aéreo disporem de um sistema de gestão da segurança como parte integrante da gestão dos seus serviços.
+A [nome] 3 - ESARR 3 - estabelece a obrigatoriedade dos prestadores de serviços de gestão de tráfego aéreo disporem de um sistema de gestão da segurança como parte integrante da gestão dos seus serviços.
 
 O Regulamento (CE) n.º 2096/2005, da Comissão, de 20 de Dezembro, ao estabelecer os requisitos comuns para a prestação de serviços de navegação aérea, faz depender a certificação dos prestadores de serviços de navegação aérea do cumprimento das disposições obrigatórias de alguns regulamentos de segurança do EUROCONTROL, designadamente a ESARR 3.
 
@@ -164,9 +166,9 @@ b) "ATFM", gestão do fluxo de tráfego aéreo;
 
 c) "ATM", gestão do tráfego aéreo;
 
-d) "ESARR" Safety Regulatory Requirement, regulamentos de segurança estabelecidos pelo EUROCONTROL;
+d) "ESARR" Safety [nome], regulamentos de segurança estabelecidos pelo EUROCONTROL;
 
-e) "ESARR 3", EUROCONTROL Safety Regulatory Requirement 3;
+e) "ESARR 3", [nome] 3;
 
 f) "EUROCONTROL", Organização Europeia para a Segurança da Navegação Aérea.
 

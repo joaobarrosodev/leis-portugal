@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,14 +148,14 @@ h) Documento comprovativo de terem satisfeito a Lei do Serviço Militar, se for 
 
 15 - O júri terá a seguinte composição:
 
-Presidente - Professora-coordenadora Ana Maria Gomes de Sousa Neves, da Escola Superior Agrária do Instituto Politécnico de Santarém.
+Presidente - Professora-coordenadora [nome], da Escola Superior Agrária do Instituto Politécnico de Santarém.
 
-1.º vogal - Professor-adjunto Luís Filipe Fonseca Ferreira, da Escola Superior Agrária do Instituto Politécnico de Santarém.
+1.º vogal - Professor-adjunto [nome], da Escola Superior Agrária do Instituto Politécnico de Santarém.
 
-2.º vogal - Professor-adjunto Manuel Mendes de Sousa Adaixo, da Escola Superior Agrária do Instituto Politécnico de Santarém.
+2.º vogal - Professor-adjunto [nome], da Escola Superior Agrária do Instituto Politécnico de Santarém.
 
-1.º vogal suplente - Professora-adjunta Maria Virgínia Martins Marcos Mira Crespo, da Escola Superior Agrária do Instituto Politécnico de Santarém.
+1.º vogal suplente - Professora-adjunta [nome], da Escola Superior Agrária do Instituto Politécnico de Santarém.
 
-2.º vogal suplente - Professora-adjunta Marília Oliveira Inácio Henriques, da Escola Superior Agrária do Instituto Politécnico de Santarém.
+2.º vogal suplente - Professora-adjunta [nome], da Escola Superior Agrária do Instituto Politécnico de Santarém.
 
 18 de Fevereiro de 2002. - O Presidente, Jorge Alberto G. Justino.

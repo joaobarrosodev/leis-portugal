@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 666/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 6 de Fevereiro de 2002, foram autorizadas a praticar o regime de horário acrescido, quarenta e duas horas semanais, as seguintes enfermeiras:
 
-Maria Lucinda Campos da Silva Maia, enfermeira graduada - de 1 de Novembro de 2001 a 30 de Abril de 2002.
+[nome], enfermeira graduada - de 1 de Novembro de 2001 a 30 de Abril de 2002.
 
-Maria de Lurdes Cardoso Faria, enfermeira graduada - de 1 de Fevereiro a 30 de Junho de 2002.
+[nome], enfermeira graduada - de 1 de Fevereiro a 30 de Junho de 2002.
 
-Maria Cândida da Silva Alves, enfermeira graduada - de 1 de Abril a 30 de Setembro de 2002.
+[nome], enfermeira graduada - de 1 de Abril a 30 de Setembro de 2002.
 
 19 de Fevereiro de 2002. - O Director, Jorge Manuel Simões Guerra e Paz.

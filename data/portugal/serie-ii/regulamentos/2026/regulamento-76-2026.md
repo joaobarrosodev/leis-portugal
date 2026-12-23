@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -572,90 +574,90 @@ Intervenções suscetíveis de apoio financeiro (Capítulo I)
 
 | Referencia | Freguesia | Morada |
 | --- | --- | --- |
-| CCS001 | Santana | Rua do Sacristão n.º 10 |
-| CCS002 | Santana | Rua do Til n.º 2 |
-| CCS003 | Santana | Rua das Magnólias n.º 13 |
-| CCS004 | Santana | Rua Dr. João Abel de Freitas n.º 2 |
-| CCS005 | Santana | Rua Pico António Fernandes n.º 48 |
-| CCS006 | Santana | Rua Pico António Fernandes n.º 46 |
-| CCS007 | Santana | Avenida Manuel Marques da Trindade n.º 11 |
-| CCS008 | Santana | ao lado de Estrada Regional de Santana 111A |
-| CCS009 | Santana | Estrada do Lombo do Curral n.º 29 |
-| CCS010 | Santana | Impasse do Til n.º 3 |
-| CCS011 | Santana | Rua Pico António Fernandes n.º 11 |
-| CCS012 | Santana | Caminho do Vinhatagal n.º 10 |
-| CCS013 | Santana | Estrada Dr. Agostinho Cardoso |
-| CCS014 | Santana | Ramal da Estrada Dr. Agostinho Cardoso n.º 7 |
-| CCS015 | Santana | Rua da Achada do Pampilhar n.º 6 |
-| CCS016 | Santana | Rua Achada do Pampilhar n.º 4 |
-| CCS017 | Santana | Rua da Igreja n.º 47 |
-| CCS018 | Santana | Rua da Igreja n.º 59 |
-| CCS019 | Santana | Rua da Igreja n.º 76 |
-| CCS020 | Santana | Rua da Igreja n.º 29 |
-| CCS021 | Santana | Rua da Igreja n.º 40 |
-| CCS022 | Santana | Vereda das Covas 2 n.º 10 |
-| CCS023 | Santana | Caminho da Achada de Simão Alves n.º 5 |
-| CCS024 | Santana | Caminho da Achada de Simão Alves n.º 15 |
-| CCS025 | Santana | Estrada das Covas n.º 21 |
-| CCS026 | Santana | Estrada das Covas n.º 32 |
-| CCS027 | Santana | Entrada do Caminho da Travessa n.º 6 |
-| CCS028 | Santana | Estrada do Parlatório n.º 14 |
-| CCS029 | Santana | Rua 2 de junho de 1564 n.º 9 |
-| CCS030 | Santana | Rua 2 de junho de 1564 n.º 14 |
-| CCS031 | Santana | Vereda do Vilão n.º 1 |
-| CCS032 | Santana | Vereda do Vilão n.º 1 |
-| CCS033 | Santana | Estrada das Eiras n.º 65 |
-| CCS034 | Santana | Caminho Rural da Feiteira de Cima n.º 40 |
-| CCS035 | Santana | Caminho Rural da Feiteira de Cima n.º 20 |
-| CCS036 | Santana | Estrada Luís Augusto Acciaiolli n.º 87 |
-| CCS037 | Santana | Estrada Luís Augusto Acciaiolli n.º 50 |
-| CCS038 | Santana | Estrada Luís Augusto Acciaiolli n.º 50 |
-| CCS039 | Santana | Estrada Luís Augusto Acciaiolli |
-| CCS040 | Santana | Estrada Luís Augusto Acciaiolli n.º 34 |
-| CCS041 | Santana | Caminho das Queimadas n.º 45 |
-| CCS042 | Santana | Caminho das Queimadas n.º 36 |
-| CCS043 | Santana | Impasse do Pico n.º 10 |
-| CCS044 | Santana | Estrada do Pico n.º 18 |
-| CCS045 | Santana | Estrada do Pinheiro n.º 22 |
-| CCS046 | Santana | Estrada do Pinheiro n.º 25 (cozinha) |
-| CCS047 | Santana | Estrada do Pinheiro n.º 25 (habitação) |
-| CCS048 | Santana | Estrada do Pinheiro n.º 25 (arrecadação) |
-| CCS049 | Santana | Estrada do Pinheiro n.º 1 |
-| CCS050 | Santana | Impasse A do Pinheiro n.º 13 |
-| CCS051 | Santana | Impasse A do Pinheiro N.º 20 |
-| CCS052 | Santana | Estrada do Caminho Chão n.º 38 |
-| CCS053 | Santana | Estrada do Caminho Chão n.º 40 |
-| CCS054 | Santana | Avenida 1 de julho n.º 44 |
-| CCS055 | Santana | Estrada do Pico Tanoeiro n.º 4 |
-| CCS056 | Santana | Estrada do Pico Tanoeiro n.º 46 |
-| CCS057 | Santana | Caminho do Cabeço do Pico Tanoeiro n.º 11 |
-| CCS058 | Santana | Avenida 1 de julho n.º 103 |
-| CCS059 | Santana | Rocha do Navio |
-| CCS060 | Santana | Rocha do Navio |
-| CCS061 | Santana | Rua do Sacristão n.º 6 |
-| CCS062 | Santana | Rua do Til n.º 4 |
-| CCS064 | Santana | Beco da Feiteira de Nuno n.º 16 |
-| CCS065 | Santana | Beco da Feiteira de Nuno n.º 18 |
-| CCS066 | Santana | Caminho das Queimadas |
-| CCS067 | Santana | Estrada da Silveira n.º 43 |
-| CCS068 | Santana | Caminho da Silveira n.º 73 |
-| CCS069 | Santana | Rua Baltazar Dias n.º 18 |
-| CCS070 | Santana | Rua Dr. Albino Menezes n.º 2 |
-| CCS071 | Santana | Rua Comandante Camacho de Freitas n.º 11 |
-| CCS072 | Santana | Rua de Santa Ana n.º 4 |
-| CCS073 | Santana | Avenida 1 de Julho n.º 94 |
-| CCA001A | Arco de São Jorge | Caminho do Lombo das Casas n.º 28 |
-| CCA002A | Arco de São Jorge | Caminho da Furna n.º 32 |
-| CCJ001A | São Jorge | Caminho do Serrado n.º 14 |
-| CCJ002A | São Jorge | Rua da Ladeira n.º 22 |
-| CCJ003A | São Jorge | Caminho Agrícola da Rocha de Baixo |
-| CCJ005A | São Jorge | Estrada da Achadinha n.º 34 |
-| CCJ006A | São Jorge | Caminho do Tanque n.º 4 |
-| CCJ007A | São Jorge | Caminho da Achada Grande n.º 22 |
-| CCJ009A | São Jorge | Estrada do Farol n.º 14 |
-| CCJ010A | São Jorge | Rua de São Pedro n.º 22 |
-| CCJ011A | São Jorge | Rua de São Pedro n.º 14 |
-| CCJ012A | São Jorge | Estrada da Fajã Alta n.º 14 |
+| CCS001 | Santana | [morada] |
+| CCS002 | Santana | [morada] |
+| CCS003 | Santana | [morada] |
+| CCS004 | Santana | [morada] |
+| CCS005 | Santana | [morada] |
+| CCS006 | Santana | [morada] |
+| CCS007 | Santana | [morada] |
+| CCS008 | Santana | [morada] |
+| CCS009 | Santana | [morada] |
+| CCS010 | Santana | [morada] |
+| CCS011 | Santana | [morada] |
+| CCS012 | Santana | [morada] |
+| CCS013 | Santana | [morada] |
+| CCS014 | Santana | [morada] |
+| CCS015 | Santana | [morada] |
+| CCS016 | Santana | [morada] |
+| CCS017 | Santana | [morada] |
+| CCS018 | Santana | [morada] |
+| CCS019 | Santana | [morada] |
+| CCS020 | Santana | [morada] |
+| CCS021 | Santana | [morada] |
+| CCS022 | Santana | [morada] |
+| CCS023 | Santana | [morada] |
+| CCS024 | Santana | [morada] |
+| CCS025 | Santana | [morada] |
+| CCS026 | Santana | [morada] |
+| CCS027 | Santana | [morada] |
+| CCS028 | Santana | [morada] |
+| CCS029 | Santana | [morada] |
+| CCS030 | Santana | [morada] |
+| CCS031 | Santana | [morada] |
+| CCS032 | Santana | [morada] |
+| CCS033 | Santana | [morada] |
+| CCS034 | Santana | [morada] |
+| CCS035 | Santana | [morada] |
+| CCS036 | Santana | [morada] |
+| CCS037 | Santana | [morada] |
+| CCS038 | Santana | [morada] |
+| CCS039 | Santana | [morada] |
+| CCS040 | Santana | [morada] |
+| CCS041 | Santana | [morada] |
+| CCS042 | Santana | [morada] |
+| CCS043 | Santana | [morada] |
+| CCS044 | Santana | [morada] |
+| CCS045 | Santana | [morada] |
+| CCS046 | Santana | [morada] |
+| CCS047 | Santana | [morada] |
+| CCS048 | Santana | [morada] |
+| CCS049 | Santana | [morada] |
+| CCS050 | Santana | [morada] |
+| CCS051 | Santana | [morada] |
+| CCS052 | Santana | [morada] |
+| CCS053 | Santana | [morada] |
+| CCS054 | Santana | [morada] |
+| CCS055 | Santana | [morada] |
+| CCS056 | Santana | [morada] |
+| CCS057 | Santana | [morada] |
+| CCS058 | Santana | [morada] |
+| CCS059 | Santana | [morada] |
+| CCS060 | Santana | [morada] |
+| CCS061 | Santana | [morada] |
+| CCS062 | Santana | [morada] |
+| CCS064 | Santana | [morada] |
+| CCS065 | Santana | [morada] |
+| CCS066 | Santana | [morada] |
+| CCS067 | Santana | [morada] |
+| CCS068 | Santana | [morada] |
+| CCS069 | Santana | [morada] |
+| CCS070 | Santana | [morada] |
+| CCS071 | Santana | [morada] |
+| CCS072 | Santana | [morada] |
+| CCS073 | Santana | [morada] |
+| CCA001A | Arco de São Jorge | [morada] |
+| CCA002A | Arco de São Jorge | [morada] |
+| CCJ001A | São Jorge | [morada] |
+| CCJ002A | São Jorge | [morada] |
+| CCJ003A | São Jorge | [morada] |
+| CCJ005A | São Jorge | [morada] |
+| CCJ006A | São Jorge | [morada] |
+| CCJ007A | São Jorge | [morada] |
+| CCJ009A | São Jorge | [morada] |
+| CCJ010A | São Jorge | [morada] |
+| CCJ011A | São Jorge | [morada] |
+| CCJ012A | São Jorge | [morada] |
 
 ## ANEXO III — Formulário de Candidatura ao Apoio às Casas Típicas de Santana
 

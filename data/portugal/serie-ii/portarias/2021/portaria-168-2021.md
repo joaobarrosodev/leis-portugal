@@ -4,7 +4,7 @@ id: pt:dre:162170177:por
 title: Portaria n.º 168/2021
 short_title: null
 summary: Autoriza o IEFP, I. P., a assumir um encargo plurianual decorrente do contrato de arrendamento do imóvel sito na
-  Rua de Valente Perfeito, 322, Vila Nova de Gaia, com a duração de cinco anos
+  Rua [morada], Vila Nova de Gaia, com a duração de cinco anos
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Considerando que se pretende celebrar um contrato de arrendamento, por cinco ano
 
 Assim, manda o Governo, pela Secretária de Estado do Orçamento e pelo Secretário de Estado Adjunto, do Trabalho e da Formação Profissional, ao abrigo do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, da alínea a) do n.º 1, do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro e do n.º 1 artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, o seguinte:
 
-1 - Fica o IEFP, I. P., autorizado a assumir um encargo plurianual decorrente do contrato de arrendamento do imóvel sito na Rua de Valente Perfeito, 322, Vila Nova de Gaia, com a duração de cinco anos, no montante máximo global de 2 100 000,00 EUR.
+1 - Fica o IEFP, I. P., autorizado a assumir um encargo plurianual decorrente do contrato de arrendamento do imóvel sito na Rua [morada], Vila Nova de Gaia, com a duração de cinco anos, no montante máximo global de 2 100 000,00 EUR.
 
 2 - Os encargos orçamentais decorrentes da execução do contrato referido no ano anterior não podem exceder, em cada ano económico, os seguintes valores:
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -625,7 +627,7 @@ Com a entrada em vigor do presente regulamento, são revogadas todas as normas p
 | 1.1.2. - Atestado para prova de vida, passe social e bolsa de estudo... | 4,00 |
 | 1.1.3. - Atestado de residência, nacionalidade, composição do agregado familiar e união de facto | 13,00 |
 | 1.1.4. - Termo de identidade, idoneidade e justificação administrativa... | 30,00 |
-| 1.1.5. - Atestado para licença de uso e porte de arma... | 35,00 |
+| 1.1.5. - Atestado para licença de uso e porte de arma... | [número],[número] |
 | 1.1.6. - Outras certidões e documentos... | 30,00 |
 | 1.1.7. - Urgência (emissão em 24 horas)... | 6,00 |
 | 2. - Certificação de fotocópias: |  |
@@ -851,7 +853,7 @@ Taxa de emissão de documentos = Tempo padrão de execução x Custo minuto da M
 | 1.1.2. - Atestado para prova de vida, passe social e bolsa de estudo... | 15 | 2,67 (euro) | 2,80 (euro) | 5,47 (euro) | 1 | 0,65 | 3,56 (euro) | 4,00 (euro) |
 | 1.1.3. - Atestado de residência, nacionalidade, composição do agregado familiar e união de facto... | 90 | 7,54 (euro) | 16,79 (euro) | 24,33 (euro) | 1 | 0,55 | 13,38 (euro) | 13,00 (euro) |
 | 1.1.4. - Termo de identidade, idoneidade e justificação administrativa | 120 | 9,49 (euro) | 22,39 (euro) | 31,88 (euro) | 1 | 0,95 | 30,28 (euro) | 30,00 (euro) |
-| 1.1.5. - Atestado para licença de uso e porte de arma... | 90 | 7,54 (euro) | 16,79 (euro) | 24,33 (euro) | 1 | 1,45 | 35,28 (euro) | 35,00 (euro) |
+| 1.1.5. - Atestado para licença de uso e porte de arma... | [número] | 7,54 (euro) | 16,79 (euro) | 24,33 (euro) | 1 | 1,45 | 35,28 (euro) | 35,00 (euro) |
 | 1.1.6. - Outras certidões e documentos... | 90 | 7,54 (euro) | 16,79 (euro) | 24,33 (euro) | 1 | 1,25 | 30,41 (euro) | 30,00 (euro) |
 | 4.1. - Licença para venda ambulante de lotarias... | 90 | 7,54 (euro) | 16,79 (euro) | 24,33 (euro) | 1,5 | 0,54 | 19,71 (euro) | 20,00 (euro) |
 | 4.2. - Licença para arrumadores de automóveis... | 90 | 7,54 (euro) | 16,79 (euro) | 24,33 (euro) | 1,5 | 0,54 | 19,71 (euro) | 20,00 (euro) |

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 354/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 13 de Janeiro de 2000:
 
-Luís Manuel da Silva Mascarenhas, assistente graduado de neurocirurgia, da carreira médica hospitalar, do quadro de pessoal deste Hospital - nomeado, precedendo concurso público, chefe de serviço de neurocirurgia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu, por urgente conveniência de serviço, com efeitos a partir de 14 de Janeiro de 2000, com exoneração das anteriores funções nesta data. (Isento de visto do Tribunal de Contas.)
+[nome], assistente graduado de neurocirurgia, da carreira médica hospitalar, do quadro de pessoal deste Hospital - nomeado, precedendo concurso público, chefe de serviço de neurocirurgia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu, por urgente conveniência de serviço, com efeitos a partir de 14 de Janeiro de 2000, com exoneração das anteriores funções nesta data. (Isento de visto do Tribunal de Contas.)
 
 25 de Janeiro de 2000. - O Chefe de Repartição de Pessoal, António Martins da Silva.

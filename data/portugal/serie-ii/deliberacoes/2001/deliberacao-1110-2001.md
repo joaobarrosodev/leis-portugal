@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -220,7 +222,7 @@ Lote ... Validade ... Fabrico ... Origem
 
 020 600 ... 1-6-2005 ... 6-2000 ... Sicla.
 
-Fluidin Adulto, xarope - Merck Farma Química, S. A.
+Fluidin Adulto, xarope - [nome], S. A.
 
 Número de lote ... Prazo de validade
 
@@ -280,7 +282,7 @@ Número de lote ... Prazo de validade
 
 1 690 401 ... Abril de 2006.
 
-Fluidin Infantil, xarope - Merck Farma Química, S. A.
+Fluidin Infantil, xarope - [nome], S. A.
 
 Número de lote ... Prazo de validade
 
@@ -322,7 +324,7 @@ Número de lote ... Prazo de validade
 
 1 621 100 ... Novembro de 2005.
 
-Fluidin Anti-Asmático, xarope - Merck Farma Química, S. A.
+[nome], xarope - [nome], S. A.
 
 Número de lote ... Prazo de validade
 
@@ -350,7 +352,7 @@ Número de lote ... Prazo de validade
 
 1 631 200 ... Dezembro de 2005.
 
-Supersan, solução oral - Merck Farma Química, S. A.
+Supersan, solução oral - [nome], S. A.
 
 Número de lote ... Prazo de validade
 
@@ -414,7 +416,7 @@ Número de lote ... Prazo de validade
 
 1 700 401 ... Abril de 2006.
 
-Toloxim, suspensão oral - Merck Farma Química, S. A.
+Toloxim, suspensão oral - [nome], S. A.
 
 Número de lote ... Prazo de validade
 
@@ -458,7 +460,7 @@ Número de lote ... Prazo de validade
 
 1 710 401 ... Abril de 2004.
 
-Otipax, soluto otológico - Merck Farma Química, S. A.
+Otipax, soluto otológico - [nome], S. A.
 
 Número de lote ... Prazo de validade
 
@@ -862,7 +864,7 @@ Número de lote ... Prazo de validade
 
 730 301 ..... Março de 2006.
 
-Supositórios Glicerina Adulto - Companhia Portuguesa de Higiene, S. A.
+[nome] - Companhia Portuguesa de Higiene, S. A.
 
 Número de lote ... Prazo de validade
 
@@ -1056,7 +1058,7 @@ Número de lote ... Prazo de validade
 
 20307E96 ... Maio de 2001.
 
-Supositórios Glicerina Infantil - Companhia Portuguesa de Higiene, S. A.
+[nome] - Companhia Portuguesa de Higiene, S. A.
 
 Número de lote ... Prazo de validade
 
@@ -1076,7 +1078,7 @@ Número de lote ... Prazo de validade
 
 20307E96 ... Maio de 2001.
 
-Supositórios de Glicerina Adulto - Sociedade Farmacêutica Gestafarma, Lda.
+[nome] - Sociedade Farmacêutica Gestafarma, Lda.
 
 Número de lote ... Data de fabrico ... Prazo de validade
 
@@ -1090,7 +1092,7 @@ Número de lote ... Data de fabrico ... Prazo de validade
 
 21 035 ... 2 de Fevereiro de 2001 ... Fevereiro de 2006.
 
-Supositórios de Glicerina Infantil - Sociedade Farmacêutica Gestafarma, Lda.
+[nome] - Sociedade Farmacêutica Gestafarma, Lda.
 
 Número de lote ... Data de fabrico ... Prazo de validade
 
@@ -1196,7 +1198,7 @@ Número de lote ... Prazo de validade
 
 10 100 ... Fevereiro de 2006.
 
-Linimento Sloan - SOFARIMEX - Indústria Química Farmacêutica
+[nome] - SOFARIMEX - Indústria Química Farmacêutica
 
 Número de lote ... Prazo de validade
 

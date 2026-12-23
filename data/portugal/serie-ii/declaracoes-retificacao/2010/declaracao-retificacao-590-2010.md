@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 590/2010
 
-Nos termos e ao abrigo do artigo 148.º do Código do Procedimento Administrativo, foi, por despacho de 15 de Março de 2010 da presidente da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, rectificada a data de produção de efeitos da nomeação da licenciada Fernanda Maria Rosa do Carmo Julião, na categoria de assessora, fazendo-se público o seguinte:
+Nos termos e ao abrigo do artigo 148.º do Código do Procedimento Administrativo, foi, por despacho de 15 de Março de 2010 da presidente da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, rectificada a data de produção de efeitos da nomeação da licenciada [nome], na categoria de assessora, fazendo-se público o seguinte:
 
 No despacho (extracto) n.º 261/2009, publicado no Diário da República 2.ª série, n.º 3, de 6 de Janeiro de 2009, com a alteração inserta na declaração de rectificação n.º 498/2009, publicada no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro de 2009, onde se lê «com efeitos a 16-09-2008» deve ler-se «com efeitos a 28-09-2002».
 

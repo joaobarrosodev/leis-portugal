@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por ter saído com inexatidão o sumário referente ao Despacho n.º 12685/2025, publicado no Diário da República, 2.ª série, n.º 209, de 29 de outubro de 2025, retifica-se que, onde se lê:
 
-«Delegação de competências para presidir ao júri de provas de agregação requeridas pela Doutora Ana Paula Gomes Ferreira.»
+«Delegação de competências para presidir ao júri de provas de agregação requeridas pela Doutora [nome].»
 
 deve ler-se:
 
-«Delegação de competências para presidir ao júri de provas de agregação requeridas pela Doutora Ana Paula Gomes Fonseca.»
+«Delegação de competências para presidir ao júri de provas de agregação requeridas pela Doutora [nome].»
 
 30 de outubro de 2025. - A Diretora dos Serviços Académicos, Isabel Simões.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Despacho (extracto) n.º 14424/2003 (2.ª série)
 
-Despacho (extracto) n.º 14 424/2003 (2.ª série). - Por despacho de 4 de Julho de 2003 do Ministro da Ciência e do Ensino Superior, e na sequência da publicação da resolução n.º 41/2003, pela qual se procede à nomeação do Prof. Doutor Pedro António Martins Mendes como gestor da Intervenção Operacional da Ciência, Técnologia, Inovação, é exonerado, a seu pedido, com efeitos a partir de 9 de Julho de 2003, do cargo de vice-presidente da Fundação para a Ciência e a Tecnologia.
+Despacho (extracto) n.º 14 424/2003 (2.ª série). - Por despacho de 4 de Julho de 2003 do Ministro da Ciência e do Ensino Superior, e na sequência da publicação da resolução n.º 41/2003, pela qual se procede à nomeação do Prof. [nome] como gestor da Intervenção Operacional da Ciência, Técnologia, Inovação, é exonerado, a seu pedido, com efeitos a partir de 9 de Julho de 2003, do cargo de vice-presidente da Fundação para a Ciência e a Tecnologia.
 
 9 de Julho de 2003. - O Secretário-Geral, António Raul Capaz Coelho.

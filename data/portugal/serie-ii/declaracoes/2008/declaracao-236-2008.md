@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Declaração n.º 236/2008
 
-Declara-se que fica sem efeito a inclusão de João Campos Cantarilho, asfaltador principal da Câmara Municipal de Alenquer, no Diário da República, 2.ª série, n.º 88, de 7 de Maio de 2008 (aviso n.º 14 106/2008), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], asfaltador principal da Câmara Municipal de Alenquer, no Diário da República, 2.ª série, n.º 88, de 7 de Maio de 2008 (aviso n.º 14 106/2008), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Jorge António Lopes Correia, professor do Agrupamento de Escolas de Tábua, no Diário da República, 2.ª série, n.º 88, de 7 Maio de 2008 (aviso n.º 14 106/2008), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professor do Agrupamento de Escolas de Tábua, no Diário da República, 2.ª série, n.º 88, de 7 Maio de 2008 (aviso n.º 14 106/2008), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Cremilde Ferreira Carvalho Fernandes Silva Bento, chefe da Divisão Administrativa da Câmara Municipal de Santarém, no Diário da República, 2.ª série, n.º 110, de 9 de Junho de 2008 (aviso n.º 17540/2008), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], chefe da Divisão Administrativa da Câmara Municipal de Santarém, no Diário da República, 2.ª série, n.º 110, de 9 de Junho de 2008 (aviso n.º 17540/2008), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 1 de Julho de 2008. - O Vogal do Conselho Directivo, Norberto Sequeira da Rosa.

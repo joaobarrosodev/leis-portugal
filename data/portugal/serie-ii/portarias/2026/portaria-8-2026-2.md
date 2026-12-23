@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:993790165:por
 title: Portaria n.º 8/2026/2
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 1.ª Classe, ao 22074792, Coronel Musa Gonçalves Paulino.
+summary: Louva e concede a Medalha da Defesa Nacional, 1.ª Classe, ao [número], Coronel [nome].
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 8/2026/2
 
-Louvo, por proposta do Diretor-Geral de Política de Defesa Nacional, o 22074792, Coronel Musa Gonçalves Paulino pelas extraordinárias qualidades e virtudes pessoais exibidas no desempenho das funções de Assessor na Direção de Serviços de Planeamento Estratégico de Defesa (DPED) da Direção-Geral de Política de Defesa Nacional (DGPDN), ao longo dos 16 meses da sua comissão.
+Louvo, por proposta do Diretor-Geral de Política de Defesa Nacional, o [número], Coronel [nome] pelas extraordinárias qualidades e virtudes pessoais exibidas no desempenho das funções de Assessor na Direção de Serviços de Planeamento Estratégico de Defesa (DPED) da Direção-Geral de Política de Defesa Nacional (DGPDN), ao longo dos 16 meses da sua comissão.
 
-O Coronel Musa Paulino demonstrou extraordinária dedicação e elevada competência profissional na monitorização e análise da situação geopolítica internacional e do ambiente estratégico, com particular incidência nas regiões euro-africana, Balcãs, Norte de África, Sahel, Médio Oriente, Moçambique e República Centro-Africana.
+O Coronel [nome] demonstrou extraordinária dedicação e elevada competência profissional na monitorização e análise da situação geopolítica internacional e do ambiente estratégico, com particular incidência nas regiões euro-africana, Balcãs, Norte de África, Sahel, Médio Oriente, Moçambique e República Centro-Africana.
 
 Soube identificar com rigor as implicações estratégicas e preparar contributos nacionais de elevada qualidade para o desenvolvimento e implementação de políticas e planos de resposta da Organização do Tratado do Atlântico Norte (NATO), da União Europeia, da Organização das Nações Unidas e de coligações multinacionais, no âmbito do combate ao terrorismo e da gestão de crises. Para o efeito, elaborou relatórios, pareceres e recomendações de grande relevância, traduzindo com clareza as repercussões, riscos e oportunidades para a Defesa Nacional.
 
@@ -96,9 +98,9 @@ Destaca-se ainda o seu contributo na preparação das propostas de Diretiva de O
 
 Militar sereno, discreto e dotado de elevado espírito de missão, participou de forma particularmente relevante na preparação de reuniões Ministeriais e de Diretores de Política de Defesa, quer no âmbito da NATO, quer no seio do Grupo de Consultas Político-Militares da Coligação contra o DAESH/ISIS.
 
-Pelas suas relevantes qualidades pessoais, pela constante afirmação de elevados dotes de carácter e pelo extraordinário desempenho técnico-profissional, considero de inteira justiça dar público testemunho da forma exemplar como o Coronel Musa Gonçalves Paulino desempenhou as suas funções na DGPDN, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas suas relevantes qualidades pessoais, pela constante afirmação de elevados dotes de carácter e pelo extraordinário desempenho técnico-profissional, considero de inteira justiça dar público testemunho da forma exemplar como o Coronel [nome] desempenhou as suas funções na DGPDN, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 1.ª Classe, ao 22074792, Coronel Musa Gonçalves Paulino.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 1.ª Classe, ao [número], Coronel [nome].
 
 18 de dezembro de 2025. - O Ministro da Defesa Nacional, Nuno Melo.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Para os devidos efeitos se declara que o [Despacho (extrato) n.º 13919/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/13919-2025-951113515), publicado no Diário da República, 2.ª série, n.º 227, de 24 de novembro de 2025, saiu com as seguintes inexatidões, que a seguir se retificam:
 
-Onde se lê «comissão de serviço do licenciado Carlos Alberto Martins Meireles» deve ler-se «comissão de serviço do licenciado Carlos Alberto Meireles Martins».
+Onde se lê «comissão de serviço do licenciado [nome]» deve ler-se «comissão de serviço do licenciado [nome]».
 
 Onde se lê «com efeitos reportados a 15 de janeiro de 2025» deve ler-se «com efeitos reportados a 1 de fevereiro de 2025».
 

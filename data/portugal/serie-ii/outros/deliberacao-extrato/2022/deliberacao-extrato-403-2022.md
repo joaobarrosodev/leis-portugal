@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ A necessidade de conciliar a coerência e a unidade organizacional, impõem a re
 
 Nestes termos, o Conselho Diretivo da Agência, I. P., reunido em 20 de dezembro de 2021, deliberou, ao abrigo do disposto no n.º 2 do artigo 1.º dos Estatutos da Agência, I. P., aprovados em Anexo à Portaria n.º 351/2013, de 4 de dezembro:
 
-1 - Transferir o Núcleo de Cooperação Territorial, criado por deliberação do Conselho Diretivo de 01 de abril de 2014 no âmbito da Unidade de Coordenação FEDER e Fundo de Coesão, para a Unidade de Política Regional, mantendo, em regime de substituição, a respetiva coordenadora, a Licenciada Graça Raquel Mendes Moreira Rocha.
+1 - Transferir o Núcleo de Cooperação Territorial, criado por deliberação do Conselho Diretivo de 01 de abril de 2014 no âmbito da Unidade de Coordenação FEDER e Fundo de Coesão, para a Unidade de Política Regional, mantendo, em regime de substituição, a respetiva coordenadora, a Licenciada [nome].
 
 2 - A presente deliberação produz efeitos ao dia 15 de janeiro de 2022
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,51 +108,51 @@ Assim, e ao abrigo das disposições conjugadas do artigo 22.º da [Lei n.º 4/2
 
 1 - Designo chefes de equipa multidisciplinar (CEM) com estatuto remuneratório equiparado a diretor de serviços:
 
-a) A Inspetora Ana Cristina Jorge Branco, Chefe da Equipa Multidisciplinar de Avaliação e Acompanhamento do Ordenamento do Território e da Conservação da Natureza (EM AOT/CN);
+a) A Inspetora [nome], Chefe da Equipa Multidisciplinar de Avaliação e Acompanhamento do Ordenamento do Território e da Conservação da Natureza (EM AOT/CN);
 
-b) A Inspetora Ana Isabel Teté Garcia, Chefe da Equipa Multidisciplinar de Cooperação Institucional e Relações Internacionais (EM CRI);
+b) A Inspetora [nome], Chefe da Equipa Multidisciplinar de Cooperação Institucional e Relações Internacionais (EM CRI);
 
-c) A Inspetora Anabela Braga Adónis, Chefe da Equipa Multidisciplinar de Auditoria Financeira e Administrativa (EM AF);
+c) A Inspetora [nome], Chefe da Equipa Multidisciplinar de Auditoria Financeira e Administrativa (EM AF);
 
-d) A Inspetora Cássia Paula da Costa Silva, Chefe da Equipa Multidisciplinar de Controlo de Gestão e Informação (EM CGI);
+d) A Inspetora [nome], Chefe da Equipa Multidisciplinar de Controlo de Gestão e Informação (EM CGI);
 
-e) A Inspetora Cristina Isabel Mendes Canheto, Chefe da Equipa Multidisciplinar de Contraordenações e Assuntos Jurídicos (EM CAJ);
+e) A Inspetora [nome], Chefe da Equipa Multidisciplinar de Contraordenações e Assuntos Jurídicos (EM CAJ);
 
-f) O Inspetor Marco Aurélio dos Santos Candeias, Chefe da Equipa Multidisciplinar de Radiações Ionizantes (EM RAD);
+f) O Inspetor [nome], Chefe da Equipa Multidisciplinar de Radiações Ionizantes (EM RAD);
 
-g) A Inspetora Isabel Maria Abreu da Silva Costa, Chefe da Equipa Multidisciplinar de Auditoria e Controlo de Apoios Nacionais e Europeus (EM AC);
+g) A Inspetora [nome], Chefe da Equipa Multidisciplinar de Auditoria e Controlo de Apoios Nacionais e Europeus (EM AC);
 
-h) A Inspetora Paula Cristina Ramos de Almeida, Chefe da Equipa Multidisciplinar Auditoria de Sistemas à Segurança Alimentar e à Regulação (EM ASR);
+h) A Inspetora [nome], Chefe da Equipa Multidisciplinar Auditoria de Sistemas à Segurança Alimentar e à Regulação (EM ASR);
 
-i) O Inspetor Rodrigo Filipe Dias Ferreira, Chefe da Equipa Multidisciplinar de Inspeção Ambiental (EM IA).
+i) O Inspetor [nome], Chefe da Equipa Multidisciplinar de Inspeção Ambiental (EM IA).
 
 2 - Designo chefes de equipa multidisciplinar (CEM) com estatuto remuneratório equiparado a chefe de divisão:
 
-a) A Inspetora Ana Filipa Arraia, Chefe da Equipa Multidisciplinar de Auditoria e Controlo de Apoios Nacionais e Europeus (CEM AC);
+a) A Inspetora [nome], Chefe da Equipa Multidisciplinar de Auditoria e Controlo de Apoios Nacionais e Europeus (CEM AC);
 
-b) A Inspetora Ana Isabel Dias Ferreira, Chefe da Equipa Multidisciplinar de Auditoria e Controlo de Apoios Nacionais e Europeus (CEM AC);
+b) A Inspetora [nome], Chefe da Equipa Multidisciplinar de Auditoria e Controlo de Apoios Nacionais e Europeus (CEM AC);
 
-c) A Inspetora Andrea Martins dos Santos, Chefe da Equipa Multidisciplinar de Inspeção do Ambiente (CEM AMB);
+c) A Inspetora [nome], Chefe da Equipa Multidisciplinar de Inspeção do Ambiente (CEM AMB);
 
-d) A Inspetora Cláudia Sofia Mónica Martins Lopes Loureiro, Chefe de Equipa Multidisciplinar Gestão de Pessoal e de Processos de Contraordenação (CEM GPP);
+d) A Inspetora [nome], Chefe de Equipa Multidisciplinar Gestão de Pessoal e de Processos de Contraordenação (CEM GPP);
 
-e) O Inspetor Fernando Jorge Salvado Alves, Chefe da Equipa Multidisciplinar do Ordenamento do Território (CEM OT);
+e) O Inspetor [nome], Chefe da Equipa Multidisciplinar do Ordenamento do Território (CEM OT);
 
-f) A Inspetora Graça Maria Pacheco Bravo, Chefe da Equipa Multidisciplinar de Radiações Ionizantes (CEM RAD);
+f) A Inspetora [nome], Chefe da Equipa Multidisciplinar de Radiações Ionizantes (CEM RAD);
 
-g) O Inspetor Laudelino Américo Torres Ribeiro, Chefe da Equipa Multidisciplinar de Gestão de Informação (CEM GI);
+g) O Inspetor [nome], Chefe da Equipa Multidisciplinar de Gestão de Informação (CEM GI);
 
-h) A Técnica Superior Maria João de Almeida Rodrigues, Chefe da Equipa Multidisciplinar de Planeamento e Controlo da Atividade Inspetiva (CEM PAMB);
+h) A Técnica Superior [nome], Chefe da Equipa Multidisciplinar de Planeamento e Controlo da Atividade Inspetiva (CEM PAMB);
 
-i) O Inspetor Pedro Gonçalves Figueiredo Santana, Chefe da Equipa Multidisciplinar de Inspeção do Ambiente (CEM AMB);
+i) O Inspetor [nome], Chefe da Equipa Multidisciplinar de Inspeção do Ambiente (CEM AMB);
 
-j) A Inspetora Susana Isabel de Oliveira Pires e Araújo, Chefe da Equipa Multidisciplinar de Inspeção do Ambiente (CEM AMB).
+j) A Inspetora [nome], Chefe da Equipa Multidisciplinar de Inspeção do Ambiente (CEM AMB).
 
 3 - Autorizo os chefes de equipa multidisciplinar, de acordo com o previsto no n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, a optar pelo vencimento base da sua função, carreira ou categoria de origem.
 
 4 - Confiro aos chefes de equipa multidisciplinar aqui designados, em conformidade com o previsto no n.º 5 do artigo 22.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de janeiro, na sua redação atual, as competências fixadas para os titulares de cargos de direção intermédia previstas no artigo 8.º e no Anexo II da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual.
 
-5 - Nas minhas ausências, faltas ou impedimentos designo a subinspetora-geral Paula Cristina Duarte Matias para me substituir.
+5 - Nas minhas ausências, faltas ou impedimentos designo a subinspetora-geral [nome] para me substituir.
 
 6 - O presente despacho produz efeitos na data da sua publicação, considerando-se ratificados todos os atos praticados pelos delegatários acima referidos, no âmbito da presente delegação, desde 1 de janeiro de 2024, nos termos do n.º 1 do artigo 139.º do Código de Procedimento Administrativo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 589/2025
 
-O Conselho Diretivo deliberou, em 20 de março de 2025, nos termos e ao abrigo do disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, autorizar o pedido de cessação de funções, em regime de substituição, da Chefe de Setor de Gestão e Desenvolvimento das Respostas Sociais, do Núcleo de Respostas Sociais, da Unidade de Desenvolvimento Social, do Centro Distrital de Aveiro, Maria João Breda Raposo, com efeitos a 31 de março de 2025.
+O Conselho Diretivo deliberou, em 20 de março de 2025, nos termos e ao abrigo do disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, autorizar o pedido de cessação de funções, em regime de substituição, da Chefe de Setor de Gestão e Desenvolvimento das Respostas Sociais, do Núcleo de Respostas Sociais, da Unidade de Desenvolvimento Social, do Centro Distrital de Aveiro, [nome], com efeitos a 31 de março de 2025.
 
 1 de abril de 2025. - Pelo Conselho Diretivo, o Presidente, Octávio Félix de Oliveira.
 

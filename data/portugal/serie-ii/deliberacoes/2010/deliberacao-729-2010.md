@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2168969:por
 title: Deliberação n.º 729/2010
 short_title: null
-summary: Delega de competências no presidente da Escola de Direito, Doutor Heinrich Ewald Hörster
+summary: Delega de competências no presidente da Escola de Direito, Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 729/2010
 
-1 - Nos termos do disposto no artigo 35º do Código do Procedimento Administrativo e no número 2 do artigo 48.º dos Estatutos da Universidade do Minho, homologados pelo [Despacho Normativo n.º 61/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-2008-975668), publicado no Diário da República, 2ª série, de 5 de Dezembro de 2008, e ainda ao abrigo do estabelecido no artigo 109º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 2 de Outubro, o Conselho de Gestão, em reunião de 01 de Abril de 2010, deliberou delegar no doutor Heinrich Ewald Hörster, Presidente da Escola de Direito, no âmbito da competência administrativa e competência de gestão das unidades orgânicas de ensino e investigação, a competência para a prática dos actos a seguir indicados:
+1 - Nos termos do disposto no artigo 35º do Código do Procedimento Administrativo e no número 2 do artigo 48.º dos Estatutos da Universidade do Minho, homologados pelo [Despacho Normativo n.º 61/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-2008-975668), publicado no Diário da República, 2ª série, de 5 de Dezembro de 2008, e ainda ao abrigo do estabelecido no artigo 109º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 2 de Outubro, o Conselho de Gestão, em reunião de 01 de Abril de 2010, deliberou delegar no doutor [nome], Presidente da Escola de Direito, no âmbito da competência administrativa e competência de gestão das unidades orgânicas de ensino e investigação, a competência para a prática dos actos a seguir indicados:
 
 a) Autorizar as despesas com deslocações em serviço ao estrangeiro no âmbito das equiparações a bolseiro de docentes por períodos até 60 dias, desde que os respectivos encargos, caso existam, sejam cabimentados por verbas de formação, intercâmbio ou de receitas próprias, provenientes de PSEC, PSET, I&D, Acções de Formação, Projectos de Ensino Pós-Graduado, colaborações de pessoal docente e FSE;
 

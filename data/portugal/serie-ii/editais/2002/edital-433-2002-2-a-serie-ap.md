@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 433/2002 (2.ª série) - AP
 
-Edital n.º 433/2002 (2.ª série) - AP. - Teresa Maria da Silva Pais Zambujo, presidente, em exercício, da Câmara Municipal de Oeiras:
+Edital n.º 433/2002 (2.ª série) - AP. - [nome], presidente, em exercício, da Câmara Municipal de Oeiras:
 
 Faz público que a Assembleia Municipal de Oeiras, em sessão ordinária realizada em 2 de Julho de 2002, aprovou, mediante proposta desta Câmara Municipal, tomada em reunião ordinária, realizada em 17 de Abril de 2002, o Regulamento sobre as Partes Comuns dos Prédios em Regime de Arrendamento Municipal, que seguidamente se transcreve:
 

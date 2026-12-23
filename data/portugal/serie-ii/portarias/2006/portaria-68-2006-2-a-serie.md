@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,83 +100,83 @@ Portaria n.º 68/2006 (2.ª série). - Manda o Chefe do Estado-Maior da Força A
 
 Quadro de oficiais NAV:
 
-TENG NAV Q 128114 D, Manuel Jeremias da Costa Dias Bravo - BA 6.
+TENG NAV Q [número] D, [nome] - BA 6.
 
 Quadro de oficiais TINF:
 
-TENG TINF Q 125822 C, Pedro Filipe Matos da Silva - DINFA.
+TENG TINF Q [número] C, [nome] - DINFA.
 
-TENG TINF Q 126161 E, André Manuel Pinheiro Castro - COFA.
+TENG TINF Q [número] E, [nome] - COFA.
 
 Quadro de oficiais TOCC:
 
-TENG TOCC Q 118947 G, Ivo Alberto Moreira Cavaco - COFA
+TENG TOCC Q [número] G, [nome] - COFA
 
-TENG TOCC Q 128120 J, Miguel Filipe Vidinhas Maria - COFA
+TENG TOCC Q [número] J, [nome] - COFA
 
 Quadro de oficiais TOMET:
 
-ALF TOMET Q 061204 K, José Manuel Carreira Alves - COFA.
+ALF TOMET Q [número] K, [nome] - COFA.
 
 Quadro de oficiais TMMA:
 
-085943 F, Luís Manuel Pereira da Silva - BA 4.
+[número] F, [nome] - BA 4.
 
-112242 J, David Manuel Bacalhau Fronteira da Silva Cordeiro - BA 11.
+[número] J, [nome] - BA 11.
 
 Quadro de oficiais TMMT:
 
-TENG TMMT Q 128146 B, João Pedro Henriques de Almeida - AT 1.
+TENG TMMT Q [número] B, [nome] - AT 1.
 
-TENG TMMT Q 120290 B, João Manuel Pragana Soares Serpa - CFMTFA.
+TENG TMMT Q [número] B, [nome] - CFMTFA.
 
-ALF TMMT Q 066415 E, Vítor Manuel Brogueira dos Reis - RT.
+ALF TMMT Q [número] E, [nome] - RT.
 
 Quadro de oficiais TMMEL:
 
-TENG TMMEL Q 126172 L, José Manuel Ferreira Garcia de Gouveia Barros - BALUM.
+TENG TMMEL Q [número] L, [nome] - BALUM.
 
-TENG TMMEL Q 125829 L, Álvaro Manuel Félix Caria - EMFA.
+TENG TMMEL Q [número] L, [nome] - EMFA.
 
-ALF TMMEL Q 074167 B, António José Marques Casqueiro - BA 11.
+ALF TMMEL Q [número] B, [nome] - BA 11.
 
 Quadro de oficiais TMAEQ:
 
-TENG TMAEQ Q 118949 C, Sandra Daniela Martins Ribeiro - EMFA.
+TENG TMAEQ Q [número] C, [nome] - EMFA.
 
 Quadro de oficiais TABST:
 
-TENG TABST Q 128135 G, Hugo Miguel da Mata Ferrão - AFA.
+TENG TABST Q [número] G, [nome] - AFA.
 
-ALF TABST Q 064738 B, Carlos Manuel Batista Dias - DA.
+ALF TABST Q [número] B, [nome] - DA.
 
-ALF TABST Q 064680 G, Fernando José Augusto Cabouco - DA.
+ALF TABST Q [número] G, [nome] - DA.
 
-TENG TABST Q 120313 E, Jorge Manuel Rodrigues da Fonseca - BA 5.
+TENG TABST Q [número] E, [nome] - BA 5.
 
-ALF TABST Q 064731 E, Manuel Mendonça Nunes - BA 4.
+ALF TABST Q [número] E, [nome] - BA 4.
 
 Quadro de oficiais TPAA:
 
-ALF TPAA Q 123648 C, Rui Pedro Martins Madeira - DP.
+ALF TPAA Q [número] C, [nome] - DP.
 
-TENG TPAA Q 128127 F, Nélson Bruno Cruz Raimundo Duque Pereira - CFMTFA.
+TENG TPAA Q [número] F, [nome] - CFMTFA.
 
-TENG TPAA Q 102371 D, Nélson Jorge da Costa Cipriano - CPSIFA.
+TENG TPAA Q [número] D, [nome] - CPSIFA.
 
-ALF TPAA Q 076197 E, António Joaquim Lopes Casadinho - DGMFA.
+ALF TPAA Q [número] E, [nome] - DGMFA.
 
-ALF TPAA Q 093411 K, Paulo Jorge Ferreira Lopes - DP.
+ALF TPAA Q [número] K, [nome] - DP.
 
 Quadro de oficiais PA:
 
-TENG PA Q 128154 C, António Jorge Cochofel Estevão - CFMTFA.
+TENG PA Q [número] C, [nome] - CFMTFA.
 
-ALF PA Q 120511 A, Hugo António Armas Seixas - BA 6.
+ALF PA Q [número] A, [nome] - BA 6.
 
-TENG PA Q 125915 G, João Alexandre da Costa Mesquita - AM 1.
+TENG PA Q [número] G, [nome] - AM 1.
 
-ALF PA Q 059635 D, António Joaquim Pinto - AFA.
+ALF PA Q [número] D, [nome] - AFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2005.
 

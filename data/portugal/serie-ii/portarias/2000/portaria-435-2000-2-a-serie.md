@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TINF:
 
 Tenente-coronel:
 
-MAJ TINF Q 018512-E, José Manuel da Silva Moreira Rato - DINFA.
+MAJ TINF Q [número], [nome] - DINFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TINF 014098-J, José Manuel Pereira Godinho, verificada em 1 de Outubro de 1999.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TINF [número], [nome], verificada em 1 de Outubro de 1999.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 1999.
 

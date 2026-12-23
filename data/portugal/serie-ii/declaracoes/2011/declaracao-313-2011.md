@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Torna-se público que o Secretário de Estado da Administração Local e Reforma Administrativa, por despacho de 10 de Novembro de 2011, no exercício das competências previstas no n.º 1 do artigo 3.º do [Decreto-Lei n.º 123/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2010-309323), de 12 de Novembro, e nos termos e para os efeitos previstos nos artigos 1.º, 2.º, 3.º e 7.º, todos do mesmo decreto-lei, sob proposta da Câmara Municipal de Penafiel, com os fundamentos de facto e de direito expostos na IT n.º I-001164-2011, de 18 de Outubro de 2011, da Direcção-Geral das Autarquias Locais, e tendo em consideração os documentos constantes do processo n.º 13.033-A.11/DMAJ, daquela Direcção-Geral, onde podem ser consultados, determinou o seguinte:
 
-1 - Fica onerada, de modo permanente e com carácter urgente, pela constituição de servidão administrativa de passagem aérea necessária à execução da obra denominada "Arranjo Urbanístico da Praceta da Alegria e Envolvente", a parcela de terreno identificada no mapa seguinte:
+1 - Fica onerada, de modo permanente e com carácter urgente, pela constituição de servidão administrativa de passagem aérea necessária à execução da obra denominada "Arranjo Urbanístico da Praceta da [nome]", a parcela de terreno identificada no mapa seguinte:
 
 Mapa de concretização dos bens a sujeitar a servidão administrativa
 
@@ -101,9 +103,9 @@ Mapa de concretização dos bens a sujeitar a servidão administrativa
 
 2 - A servidão administrativa consiste na implantação de uma passagem aérea com 88,40 m2 de área, 24,46 m de comprimento e largura variável entre os 4,60 m e os 3 m, e implica os seguintes encargos:
 
-Construção de passagem aérea, em área considerada comum de acordo com a propriedade horizontal, que estabelecerá a ligação entre o prédio urbano sito na Avenida Sacadura Cabral, descrito na Conservatória do Registo Predial sob o n.º 1361 e inscrito na matriz sob o artigo 1208, e o prédio urbano sito nas Ruas do Bom Retiro, Conde Ferreira e Joaquim Araújo, descrito na Conservatória do Registo Predial sob o n.º 5 e inscrito na matriz sob o artigo 1302;
+Construção de passagem aérea, em área considerada comum de acordo com a propriedade horizontal, que estabelecerá a ligação entre o prédio urbano sito na Avenida Sacadura Cabral, descrito na Conservatória do Registo Predial sob o n.º [número] e inscrito na matriz sob o artigo [número], e o prédio urbano sito nas Ruas do Bom Retiro, [nome], descrito na Conservatória do Registo Predial sob o n.º [número] e inscrito na matriz sob o artigo [número];
 
-Direito de passagem, com carácter permanente, pelos utentes/pessoas sobre essa ligação para se dirigirem aos serviços públicos instalados no prédio descrito na Conservatória do Registo Predial sob o n.º 5;
+Direito de passagem, com carácter permanente, pelos utentes/pessoas sobre essa ligação para se dirigirem aos serviços públicos instalados no prédio descrito na Conservatória do Registo Predial sob o n.º [número];
 
 Ocupação permanente do espaço comum dos mesmos dois prédios na zona de instalação da ligação aérea e respectivos acessórios;
 

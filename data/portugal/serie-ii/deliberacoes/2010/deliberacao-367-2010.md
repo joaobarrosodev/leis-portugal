@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2362166:por
 title: Deliberação n.º 367/2010
 short_title: null
-summary: Licença sem remuneração da técnica especialista de 1.ª classe de fisioterapia Ana Paula de Almeida Fontes
+summary: Licença sem remuneração da técnica especialista de 1.ª classe de fisioterapia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 367/2010
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, de 9 de Dezembro de 2009, foi autorizada a licença sem remuneração a Ana Paula de Almeida Fontes, técnica especialista de 1.ª classe de fisioterapia, do mapa de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E., ao abrigo do n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, com efeitos a 1 de Fevereiro de 2010. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, de 9 de Dezembro de 2009, foi autorizada a licença sem remuneração a [nome], técnica especialista de 1.ª classe de fisioterapia, do mapa de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E., ao abrigo do n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, com efeitos a 1 de Fevereiro de 2010. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 10 de Fevereiro de 2010. - A Vogal do Conselho de Administração, Dr.ª Maria da Conceição Chagas Saúde.
 

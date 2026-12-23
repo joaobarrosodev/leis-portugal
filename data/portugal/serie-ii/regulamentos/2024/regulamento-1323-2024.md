@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -173,7 +175,7 @@ e) Um representante do Ministério Público da Comarca de Leiria;
 
 f) O Comandante da Guarda Nacional Republicana (Posto da Batalha);
 
-g) O Comandante dos Bombeiros Voluntários da Batalha;
+g) O Comandante dos Bombeiros Voluntários [nome];
 
 h) Um representante do Serviço Municipal de Proteção Civil;
 
@@ -183,7 +185,7 @@ j) Um representante do Rancho Folclórico Rosas do Lena;
 
 k) Um representante da UDB - União Desportiva da Batalha;
 
-l) Um representante do Conselho de Educação do Agrupamento de Escolas da Batalha;
+l) Um representante do Conselho de Educação do Agrupamento de Escolas [nome];
 
 m) Um representante da Acilis;
 

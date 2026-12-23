@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Recondução do diretor do Agrupamento de Escolas de Mundão, Viseu
 
-Elisabete da Costa Cabral Coelho Rodrigues, presidente do Conselho Geral do Agrupamento de Escolas de Mundão, faz saber que, nos termos do disposto no [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, nomeadamente atendendo aos números 1, 2, 3 e 4 do artigo 25.º, o Conselho Geral do Agrupamento de Escolas de Mundão, deliberou dia 29 de março de 2025, por unanimidade dos elementos presentes, a recondução do professor Carlos Manuel Martins Correia, no cargo de diretor do Agrupamento de Escolas de Mundão para o quadriénio 2025-2029, iniciando-se o novo mandato no dia 21 de julho de 2025.
+Elisabete da Costa Cabral Coelho Rodrigues, presidente do Conselho Geral do Agrupamento de Escolas de Mundão, faz saber que, nos termos do disposto no [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, nomeadamente atendendo aos números 1, 2, 3 e 4 do artigo 25.º, o Conselho Geral do Agrupamento de Escolas de Mundão, deliberou dia 29 de março de 2025, por unanimidade dos elementos presentes, a recondução do professor [nome], no cargo de diretor do Agrupamento de Escolas de Mundão para o quadriénio 2025-2029, iniciando-se o novo mandato no dia 21 de julho de 2025.
 
 23 de abril de 2025. - A Presidente do Conselho Geral, Elisabete da Costa Cabral Coelho Rodrigues.
 

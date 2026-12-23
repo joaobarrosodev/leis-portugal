@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1742/2001 - AP. - Por deliberação do conselho de administração deste Hospital:
 
-Bruno Eugénio Moya dos Santos Valdez, técnico de 2.ª classe de análises clínicas e de saúde pública, a exercer funções em regime de contrato de trabalho a termo certo - autorizada a rescisão do contrato a partir de 22 de Junho de 2001.
+[nome], técnico de 2.ª classe de análises clínicas e de saúde pública, a exercer funções em regime de contrato de trabalho a termo certo - autorizada a rescisão do contrato a partir de 22 de Junho de 2001.
 
 12 de Setembro de 2001. - A Administradora-Delegada, Ana Maria Nunes.

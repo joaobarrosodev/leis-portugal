@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2682,13 +2684,13 @@ e) Necessidade de pessoal afeto aos serviços municipais.
 
 a) Casa-Museu de Camilo Castelo Branco e Centro de Estudos Camilianos;
 
-b) Museu Bernardino Machado;
+b) Museu [nome];
 
 c) Museu da Indústria Têxtil;
 
 d) Museu de Arte Sacra;
 
-e) Casa-Museu Soledade Malvar.
+e) Casa-Museu [nome].
 
 3 - O presente Livro aplica-se, igualmente, a outros museus municipais que venham, eventualmente, a ser criados, nos termos legais, pelo Município, e que ficarão afetos à RMMVNF, reunidos que estejam os requisitos exigíveis para o efeito.
 

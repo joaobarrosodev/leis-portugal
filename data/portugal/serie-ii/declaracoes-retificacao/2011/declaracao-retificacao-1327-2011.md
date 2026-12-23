@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Nos métodos de selecção, por lapso, não foi indicada a fórmula de cálculo 
 
 «AC = (HL+2HP+3EUORG+OP)/7»
 
-Na composição do júri, nos vogais efectivos, onde se lê «Alice Maria Cabeiro de Jesus Oliveira» deve ler-se «Ana Cristina Pereira Gameiro» e, nos vogais suplentes, onde se lê «Ana Cristina Pereira Gameiro» deve ler-se «João Luís Andrade dos Santos».
+Na composição do júri, nos vogais efectivos, onde se lê «[nome]» deve ler-se «[nome]» e, nos vogais suplentes, onde se lê «[nome]» deve ler-se «[nome]».
 
 17 de Agosto de 2011. - O Director, Manuel Marques de Oliveira.
 

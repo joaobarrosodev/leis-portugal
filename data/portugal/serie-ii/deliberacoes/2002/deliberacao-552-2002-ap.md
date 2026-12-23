@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 552/2002 - AP. - Por deliberação do conselho de administração de 9 de Janeiro de 2002:
 
-Jorge Paulo Monteiro Mota da Silva, assistente eventual de psiquiatria - nomeado definitivamente, precedendo concurso, assistente hospitalar de psiquiatria do quadro de pessoal deste Hospital em regime de dedicação exclusiva, com a remuneração mensal correspondente ao escalão 1, índice 120, com efeitos a 1 de Fevereiro de 2002.
+[nome], assistente eventual de psiquiatria - nomeado definitivamente, precedendo concurso, assistente hospitalar de psiquiatria do quadro de pessoal deste Hospital em regime de dedicação exclusiva, com a remuneração mensal correspondente ao escalão 1, índice 120, com efeitos a 1 de Fevereiro de 2002.
 
-Maria do Carmo Neiva Araújo, técnica profissional, área de hotelaria, do quadro de pessoal deste Hospital - nomeada definitivamente, precedendo concurso, técnica profissional principal, área de hotelaria, do quadro de pessoal deste Hospital, com efeitos a 1 de Fevereiro de 2002.
+[nome], técnica profissional, área de hotelaria, do quadro de pessoal deste Hospital - nomeada definitivamente, precedendo concurso, técnica profissional principal, área de hotelaria, do quadro de pessoal deste Hospital, com efeitos a 1 de Fevereiro de 2002.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

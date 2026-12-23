@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 Deliberação n.º 1264/2003. - Nos termos do n.º 1 do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do n.º 1 do artigo 14.º dos Estatutos do Instituto Portuário e dos Transportes Marítimos (IPTM), anexos ao [Decreto-Lei n.º 257/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-2002-448755), de 22 de Novembro, o conselho de administração deliberou o seguinte:
 
-1 - Alterar os limites das competências para autorização de despesas delegadas no seu presidente, Dr. Eduardo da Silva Martins, previstos nas alíneas e) e f) do n.º 1 da deliberação n.º 697/2003, os quais são fixados em Euro 125 000.
+1 - Alterar os limites das competências para autorização de despesas delegadas no seu presidente, Dr. [nome], previstos nas alíneas e) e f) do n.º 1 da deliberação n.º 697/2003, os quais são fixados em Euro 125 000.
 
-2 - Alterar para Euro 50 000 os limites das competências para autorização de despesas delegadas nos vogais do conselho de administração, Dr. Sérgio Rua Machado, engenheiro João do Nascimento Pereira da Mota, engenheiro António Mimoso Rodrigues Lopes, Dr. Joaquim Manuel Barros de Sousa, engenheiro David de Oliveira Assoreira e engenheiro Francisco Manuel Lopes, previstos nas alíneas c) e d) do n.º 2 da mesma deliberação, e dar a seguinte redacção ao seu n.º 2.1:
+2 - Alterar para Euro 50 000 os limites das competências para autorização de despesas delegadas nos vogais do conselho de administração, Dr. [nome], engenheiro [nome], engenheiro [nome], Dr. [nome], engenheiro [nome] e engenheiro [nome], previstos nas alíneas c) e d) do n.º 2 da mesma deliberação, e dar a seguinte redacção ao seu n.º 2.1:
 
 "2.1 - Nos casos previstos nas alíneas c) e d) e dentro dos limites nestas estabelecidos, consideram-se delegadas, ainda, as seguintes competências:
 
@@ -138,4 +140,4 @@ o) Mandar proceder à remoção de materiais quando, terminada a obra, a remoç�
 
 p) Aplicar multas contratuais nos termos legalmente previstos."
 
-19 de Julho de 2003. - O Conselho de Administração: Eduardo da Silva Martins, presidente - Sérgio Rua Machado,vogal - João do Nascimento Pereira da Mota, vogal - António Mimoso Rodrigues Lopes, vogal - Joaquim Manuel Barroso de Sousa, vogal - David de Oliveira Assoreira, vogal - Francisco Manuel Lopes, vogal.
+19 de Julho de 2003. - O Conselho de Administração: Eduardo da Silva Martins, presidente - [nome],vogal - João do Nascimento Pereira da Mota, vogal - António Mimoso Rodrigues Lopes, vogal - Joaquim Manuel Barroso de Sousa, vogal - David de Oliveira Assoreira, vogal - Francisco Manuel Lopes, vogal.

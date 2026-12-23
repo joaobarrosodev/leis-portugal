@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -265,463 +267,463 @@ Eleitos:
 
 Bastonário e Conselho Geral:
 
-Bastonária - Dra. Elina Fraga.
+Bastonária - Dra. [nome].
 
 Vice-Presidentes:
 
-Dr. Eldad Manuel Neto
+Dr. [nome]
 
-Dr. Nuno Godinho de Matos
+Dr. [nome]
 
-Dr. Rui da Silva Leal
+Dr. [nome]
 
-Dr. Pedro Tenreiro Biscaia
+Dr. [nome]
 
 Vogais:
 
-Dr. A Pires de Almeida
+Dr. A [nome]
 
-Dra. Ana Costa de Almeida
+Dra. [nome]
 
-Dra. Ana Machado Dias
+Dra. [nome]
 
-Dra. Ana Sofia de Sá Pereira
+Dra. [nome]
 
-Dra. Carla Teixeira Morgado
+Dra. [nome]
 
-Dra. Cláudia Feteira de Freitas
+Dra. [nome]
 
-Dr. José Rodrigues Lourenço
+Dr. [nome]
 
-Dr. Marcelino Pires
+Dr. [nome]
 
-Dra. Márcia Gonçalves
+Dra. [nome]
 
-Dr. Miguel Salgueiro Meira
+Dr. [nome]
 
-Dra. Mónica de Castro Quintela
+Dra. [nome]
 
-Dr. Paulo Pita Soares
+Dr. [nome]
 
-Dra. Sandra Amendoeira
+Dra. [nome]
 
-Dra. Sandra Horta e Silva
+Dra. [nome]
 
-Dr. Simplício Mendonça
+Dr. [nome]
 
-Dra. Teresa Teixeira de Sousa
+Dra. [nome]
 
 Conselho Superior:
 
-Presidente - Dr. Luís Menezes Leitão.
+Presidente - Dr. [nome].
 
 Vice-Presidentes:
 
-Dra. Paula Lourenço
+Dra. [nome]
 
-Dra. Iva Carla Vieira
+Dra. [nome]
 
-Dr. Padrão Branco
+Dr. [nome]
 
 Vogais:
 
-Dr. Aníbal Simões
+Dr. [nome]
 
-Dr. António Paracana
+Dr. [nome]
 
-Dr. António Pinheiro Gonçalves
+Dr. [nome]
 
-Dr. Artur Soveral Andrade
+Dr. [nome]
 
-Dr. Costa Amorim
+Dr. [nome]
 
-Dra. Cristina Aguiar
+Dra. [nome]
 
-Dr. Gil Teixeira
+Dr. [nome]
 
-Dr. João Paulo Pimenta
+Dr. [nome]
 
-Dr. José Manuel Mesquita
+Dr. [nome]
 
-Dr. Júlio Elvas Pinheiro
+Dr. [nome]
 
-Dr. Luciano Vilhena Pereira
+Dr. [nome]
 
-Dra. Maria Augusta Antunes
+Dra. [nome]
 
-Dra. Maria Emília Morais Carneiro
+Dra. [nome]
 
-Dr. Mira Branquinho
+Dr. [nome]
 
-Dra. Isaura Brasil
+Dra. [nome]
 
-Dr. Orlando Marcelo Curto
+Dr. [nome]
 
-Dra. Sandra Martins Leitão
+Dra. [nome]
 
-Dr. Vieira Martins
+Dr. [nome]
 
 Conselho Distrital de Lisboa:
 
-Presidente - Dr. A Jaime Martins.
+Presidente - Dr. A [nome].
 
 Vice-Presidentes:
 
-Dr. Luís Silva
+Dr. [nome]
 
-Dr. João Massano
+Dr. [nome]
 
-Dr. Rui Tavares
+Dr. [nome]
 
 Vogais:
 
-Dra. Ana Gradiz Correia
+Dra. [nome]
 
-Dra. Ana Miragaia
+Dra. [nome]
 
-Dr. Bernardo Seruca Marques
+Dr. [nome]
 
-Dra. Carla Rodrigues Dias
+Dra. [nome]
 
-Dra. Cristina Pereira
+Dra. [nome]
 
-Dra. Maria Eduarda Proença de Carvalho
+Dra. [nome]
 
-Dr. Gonçalo Areia
+Dr. [nome]
 
-Dr. João Duarte Dias
+Dr. [nome]
 
-Dr. João Sampaio
+Dr. [nome]
 
-Dr. Jorge Cardoso
+Dr. [nome]
 
-Dra. Madalena Zenha
+Dra. [nome]
 
-Dra. Maria José Lopes Branco
+Dra. [nome]
 
-Dr. Nuno Pereira da Cruz
+Dr. [nome]
 
-Dra. Olga M Ribeiro
+Dra. [nome] M Ribeiro
 
-Dr. Paulo Miguel Encarnação
+Dr. [nome]
 
-Dr. Vasco Pais Brandão
+Dr. [nome]
 
-Dra. Quitéria da Luz
+Dra. [nome]
 
 Conselho de Deontologia de Lisboa:
 
-Presidente - Dr. Rui Santos.
+Presidente - Dr. [nome].
 
 Vice-Presidentes:
 
-Dra. Teresa Alves de Azevedo
+Dra. [nome]
 
-Dr. Augusto Gomes
+Dr. [nome]
 
-Dra. Paula Cabral
+Dra. [nome]
 
 Vogais
 
-Dr. Manuel Henriques
+Dr. [nome]
 
-Dra. Isabel da Silva Mendes
+Dra. [nome]
 
-Dr. Ricardo Azevedo Saldanha
+Dr. [nome]
 
-Dr. José Bento Marques
+Dr. [nome]
 
-Dr. Esteves de Almeida
+Dr. [nome]
 
-Dr. Paulo Graça
+Dr. [nome]
 
-Dr. José Afonso Carriço
+Dr. [nome]
 
-Dra. Maria Susete Freitas
+Dra. [nome]
 
-Dr. Manuel Luís Ferreira
+Dr. [nome]
 
-Dr. Paulo da Silva Almeida
+Dr. [nome]
 
-Dr. José Castelo Filipe
+Dr. [nome]
 
-Dra. Alexandra Bordalo Gonçalves
+Dra. [nome]
 
-Dr. José Pereira da Costa
+Dr. [nome]
 
-Dr. Fernando Valente
+Dr. [nome]
 
-Dra. Ana Mendes de Carvalho
+Dra. [nome]
 
-Dra. Amélia Silva
+Dra. [nome]
 
 Conselho Distrital do Porto:
 
-Presidente - Dra. Elisabete Grangeia.
+Presidente - Dra. [nome].
 
 Vice-Presidentes:
 
-Dra. Isabel Vellozo Ferreira
+Dra. [nome]
 
-Dr. Paulo Duarte
+Dr. [nome]
 
 Vogais:
 
-Dra. Cláudia Areal
+Dra. [nome]
 
-Dr. Domingos Ferreira
+Dr. [nome]
 
-Dr. Francisco Monteiro Pacheco
+Dr. [nome]
 
-Dr. João Martins Costa
+Dr. [nome]
 
-Dr. Jorge Barros Mendes
+Dr. [nome]
 
-Dra. Lia Araújo
+Dra. [nome]
 
-Dr. Luís Louro
+Dr. [nome]
 
-Dra. Márcia Passos
+Dra. [nome]
 
-Dra. Paula Costa
+Dra. [nome]
 
-Dr. Paulo Pimenta
+Dr. [nome]
 
-Dr. Pedro Costa Azevedo
+Dr. [nome]
 
-Dr. Pedro Machado Ruivo
+Dr. [nome]
 
-Dr. Rui Teixeira e Melo
+Dr. [nome]
 
-Dra. Suzana Fernandes da Costa
+Dra. [nome]
 
 Conselho de Deontologia do Porto:
 
-Presidente - Dr. António Ferreira de Cima.
+Presidente - Dr. [nome].
 
 Vice-Presidentes:
 
-Dra. Maria Manuel Marques
+Dra. [nome]
 
-Dr. Nuno Cerejeira Namora
+Dr. [nome]
 
 Vogais:
 
-Dr. Pedro Ferreira Gomes
+Dr. [nome]
 
-Dr. Miguel Ferreira
+Dr. [nome]
 
-Dr. Rui Morais Ferreira
+Dr. [nome]
 
-Dr. Luís Cerquinho da Fonseca
+Dr. [nome]
 
-Dr. Francisco Vellozo Ferreira
+Dr. [nome]
 
-Dr. António Marques Mendes
+Dr. [nome]
 
-Dra. Paula Alexandra Ferreira
+Dra. [nome]
 
-Dr. Miguel Martins Costa
+Dr. [nome]
 
-Dra. Maria José Castro Lopes
+Dra. [nome]
 
-Dr. Carlos Gomes de Faria
+Dr. [nome]
 
-Dra. Filipa Abreu de Sousa
+Dra. [nome]
 
-Dr. Gustavo Pimenta
+Dr. [nome]
 
 Conselho Distrital de Coimbra:
 
-Presidente - Dr. Amaro Jorge.
+Presidente - Dr. [nome].
 
 Vice-Presidente:
 
-Dr. A Crespos Couto
+Dr. A [nome]
 
 Vogais:
 
-Dra. Céu Abreu
+Dra. [nome]
 
-Dra. Graziela Antunes
+Dra. [nome]
 
-Dr. J Miranda Pires
+Dr. J [nome]
 
-Dr. Nunes da Costa
+Dr. [nome]
 
-Dra. Manuela Garcia
+Dra. [nome]
 
-Dr. Manuel Pacheco
+Dr. [nome]
 
-Dra. Marta Ávila
+Dra. [nome]
 
-Dr. Miguel Garrido
+Dr. [nome]
 
-Dra. Paula Fernando
+Dra. [nome]
 
 Conselho de Deontologia de Coimbra:
 
-Presidente - Dr. Rui Magalhães.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dra. Maria José Vicente
+Dra. [nome]
 
-Dr. Luís Filipe Pereira
+Dr. [nome]
 
-Dra. Fernanda Conceição
+Dra. [nome]
 
-Dra. Lígia Carneiro
+Dra. [nome]
 
-Dr. Luís Pessoa Gaspar
+Dr. [nome]
 
-Dr. Filipe Veiga De Oliveira
+Dr. [nome]
 
-Dr. Francisco Mesquita
+Dr. [nome]
 
-Dr. Vítor Gonzalêz Ribeiro
+Dr. [nome]
 
-Dra. Joana Couto de Sousa
+Dra. [nome]
 
 Conselho Distrital de Évora:
 
-Presidente - Dr. Carlos Florentino.
+Presidente - Dr. [nome].
 
 Vice-Presidente:
 
-Dra. Maria João Adegas
+Dra. [nome]
 
 Vogais:
 
-Dr. Rui Sampaio da Silva
+Dr. [nome]
 
-Dra. Maria da Graça Rodrigues
+Dra. [nome]
 
-Dr. A Bispo Chambel
+Dr. A [nome]
 
-Dr. Tiago Falcão e Silva
+Dr. [nome]
 
-Dr. Dinis Poupinha
+Dr. [nome]
 
-Dra. Maria de Lurdes Évora
+Dra. [nome]
 
 Conselho de Deontologia de Évora:
 
-Presidente - Dr. H M Moreira Testa.
+Presidente - Dr. H M [nome].
 
 Vice-Presidente:
 
-Dr. Mendonça Costa
+Dr. [nome]
 
 Vogais:
 
-Dr. António Espada
+Dr. [nome]
 
-Dra. Isabel Gonçalves Silva
+Dra. [nome]
 
-Dra. Ana Fonseca e Silva
+Dra. [nome]
 
 Conselho Distrital de Faro:
 
-Presidente - Dr. José Leiria.
+Presidente - Dr. [nome].
 
 Vice-Presidente:
 
-Dr. João Aires de Goes
+Dr. [nome]
 
 Vogais:
 
-Dra. Cristina Seruca Salgado
+Dra. [nome]
 
-Dr. João Carlos Correia
+Dr. [nome]
 
-Dr. Filipe Pires Cabral
+Dr. [nome]
 
-Dra. Leónia Norte
+Dra. [nome]
 
-Dra. Marilyn Tomás
+Dra. [nome]
 
 Conselho de Deontologia de Faro:
 
-Presidente - Dr. José Pedro Magalhães.
+Presidente - Dr. [nome].
 
 Vice-Presidente:
 
-Dra. Gilda Barreto
+Dra. [nome]
 
 Vogais:
 
-Dra. Anatília Mascarenhas
+Dra. [nome]
 
-Dr. Vieira da Motta
+Dr. [nome]
 
-Dra. Marina Esteves
+Dra. [nome]
 
 Conselho Distrital da Madeira:
 
-Presidente - Dr. Martins de Araújo.
+Presidente - Dr. [nome].
 
 Vice-Presidente:
 
-Dr. Raúl Faria
+Dr. [nome]
 
 Vogais:
 
-Dr. Ricardo Pereira
+Dr. [nome]
 
-Dra. Magna Escórcio
+Dra. [nome]
 
-Dr. Cristóvão de Turck Nunes
+Dr. [nome]
 
-Dra. Reina Neto Pinto
+Dra. [nome]
 
 Conselho Distrital dos Açores:
 
-Presidente - Dr. Elias Pereira.
+Presidente - Dr. [nome].
 
 Vice-Presidente:
 
-Dra. Clara Monjardino
+Dra. [nome]
 
 Vogais:
 
-Dr. Jorge Delfim
+Dr. [nome]
 
-Dr. Vítor Soares
+Dr. [nome]
 
-Dr. Nuno Goulart Almeida
+Dr. [nome]
 
-Dr. Paulo Jorge Botelho
+Dr. [nome]
 
 Conselho de Deontologia dos Açores:
 
-Presidente - Dra. Rosa Ponte.
+Presidente - Dra. [nome].
 
 Vice-Presidente:
 
-Dr. N A Peixoto Xavier
+Dr. N A [nome]
 
 Vogais:
 
-Dr. Marco Silva
+Dr. [nome]
 
-Dra. Emília Medeiros Teves
+Dra. [nome]
 
-Dr. Mário Garcia Pereira
+Dr. [nome]
 
 Caixa de Previdência dos Advogados e Solicitadores:
 
-Presidente - Dr. José Ferreira de Almeida.
+Presidente - Dr. [nome].
 
 Vice-Presidente:
 
-Dra. Maria de Lourdes da Silva
+Dra. [nome]
 
 Vogais:
 
-Dr. Victor Alves Coelho
+Dr. [nome]
 
-Dr. António Correia
+Dr. [nome]
 
 20 de dezembro de 2013. - O Bastonário da Ordem dos Advogados e Presidente da Assembleia Geral da Ordem dos Advogados, António Marinho e Pinto.
 

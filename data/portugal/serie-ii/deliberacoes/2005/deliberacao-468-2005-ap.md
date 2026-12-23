@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 468/2005 - AP
 
-Deliberação n.º 468/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 7 de Janeiro de 2005, foi ratificado o despacho do conselho de administração do Hospital de Sousa Martins, Guarda, de 29 de Setembro de 2004, que celebrou o contrato de trabalho a termo certo com a auxiliar de acção médica Dulce Rodrigues Morgado Jarmelo, com efeitos a 8 de Outubro de 2004.
+Deliberação n.º 468/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 7 de Janeiro de 2005, foi ratificado o despacho do conselho de administração do Hospital de Sousa Martins, Guarda, de 29 de Setembro de 2004, que celebrou o contrato de trabalho a termo certo com a auxiliar de acção médica [nome], com efeitos a 8 de Outubro de 2004.
 
 20 de Janeiro de 2005. - A Presidente do Conselho de Administração, Isabel Maria Raposo Garção Pires.

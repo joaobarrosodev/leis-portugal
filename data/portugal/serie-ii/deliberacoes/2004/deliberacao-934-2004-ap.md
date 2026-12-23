@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 934/2004 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Macedo de Cavaleiros:
 
-Susana Bela Tasca Afonso (enfermagem) - início em 24 de Fevereiro de 2004.
+[nome] (enfermagem) - início em 24 de Fevereiro de 2004.
 
 Centro de Saúde de Vila Flor:
 
-Ana Cristina Pinto Martins (enfermagem) - início em 2 de Março de 2004.
+[nome] (enfermagem) - início em 2 de Março de 2004.
 
 22 de Abril de 2004. - O Coordenador, A. Manuel Subtil.

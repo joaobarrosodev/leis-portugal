@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,41 +90,41 @@ Por ter saído com inexactidão o despacho (extracto) n.º 4564/2010, publicado 
 
 «Por meu despacho de 06 de Agosto de 2009:
 
-Ezequiel António Marques Pessoa - autorizada a renovação da contratação em regime de comissão de serviço, como equiparado a Assistente do 2.º triénio, em tempo integral, de 01 de Janeiro de 2009 a 31 de Dezembro de 2011.
+[nome] - autorizada a renovação da contratação em regime de comissão de serviço, como equiparado a Assistente do 2.º triénio, em tempo integral, de 01 de Janeiro de 2009 a 31 de Dezembro de 2011.
 
-José Manuel Tátá Falé - autorizada a renovação da contratação em regime de comissão de serviço, como equiparado a Assistente do 2.º triénio, em tempo integral, de 18 de Setembro de 2009 a 17 de Setembro de 2011.
+[nome] - autorizada a renovação da contratação em regime de comissão de serviço, como equiparado a Assistente do 2.º triénio, em tempo integral, de 18 de Setembro de 2009 a 17 de Setembro de 2011.
 
-Maria Isilda Lopes Rebelo - autorizada a renovação da contratação em regime de comissão de serviço, em tempo integral, de 02 de Outubro de 2008 a 01 de Outubro de 2010 e a passagem a equiparada a Assistente do 2.º triénio com efeitos reportados a 02 de Outubro de 2009.
+[nome] - autorizada a renovação da contratação em regime de comissão de serviço, em tempo integral, de 02 de Outubro de 2008 a 01 de Outubro de 2010 e a passagem a equiparada a Assistente do 2.º triénio com efeitos reportados a 02 de Outubro de 2009.
 
-Maria Teresa Ramalhete dos Reis - autorizada a renovação da contratação em regime de comissão de serviço, como equiparada a Assistente do 2.º triénio, em tempo integral, de 15 de Outubro de 2008 a 14 de Outubro de 2010.
+[nome] - autorizada a renovação da contratação em regime de comissão de serviço, como equiparada a Assistente do 2.º triénio, em tempo integral, de 15 de Outubro de 2008 a 14 de Outubro de 2010.
 
-Mário Manuel Escaleira Cardoso - autorizada a renovação da contratação em regime de comissão de serviço, como equiparado a Assistente do 2.º triénio, em tempo integral, de 01 de Novembro de 2009 a 31 de Outubro de 2011.
+[nome] - autorizada a renovação da contratação em regime de comissão de serviço, como equiparado a Assistente do 2.º triénio, em tempo integral, de 01 de Novembro de 2009 a 31 de Outubro de 2011.
 
-Sónia Alexandra da Silva Ferrão - autorizada a renovação da contratação em regime de comissão de serviço, como equiparada a Assistente do 2.º triénio, em tempo integral, de 24 de Janeiro de 2009 a 23 de Janeiro de 2011.
+[nome] - autorizada a renovação da contratação em regime de comissão de serviço, como equiparada a Assistente do 2.º triénio, em tempo integral, de 24 de Janeiro de 2009 a 23 de Janeiro de 2011.
 
-Sónia Isabel Pinela Colaço Marques - autorizada a renovação da contratação em regime de comissão de serviço, como equiparada a Assistente do 2.º triénio, em tempo integral, de 01 de Outubro de 2009 a 30 de Setembro de 2011.
+[nome] - autorizada a renovação da contratação em regime de comissão de serviço, como equiparada a Assistente do 2.º triénio, em tempo integral, de 01 de Outubro de 2009 a 30 de Setembro de 2011.
 
-Sónia Patrícia Lino Borges Rodrigues - autorizada a renovação da contratação em regime de comissão de serviço, como equiparada a Assistente do 2.º triénio, em tempo integral, de 18 de Setembro de 2009 a 17 de Setembro de 2011.»
+[nome] - autorizada a renovação da contratação em regime de comissão de serviço, como equiparada a Assistente do 2.º triénio, em tempo integral, de 18 de Setembro de 2009 a 17 de Setembro de 2011.»
 
 deve ler-se:
 
 «Por meu despacho de 06 de Agosto de 2009:
 
-Ezequiel António Marques Pessoa - autorizada a renovação da contratação em regime de comissão de serviço, como equiparado a Assistente do 2.º triénio, em tempo integral e exclusividade, de 01 de Janeiro de 2009 a 31 de Dezembro de 2011.
+[nome] - autorizada a renovação da contratação em regime de comissão de serviço, como equiparado a Assistente do 2.º triénio, em tempo integral e exclusividade, de 01 de Janeiro de 2009 a 31 de Dezembro de 2011.
 
-José Manuel Tátá Falé - autorizada a renovação da contratação em regime de comissão de serviço, como equiparado a Assistente do 2.º triénio, em tempo integral e exclusividade, de 18 de Setembro de 2009 a 17 de Setembro de 2011.
+[nome] - autorizada a renovação da contratação em regime de comissão de serviço, como equiparado a Assistente do 2.º triénio, em tempo integral e exclusividade, de 18 de Setembro de 2009 a 17 de Setembro de 2011.
 
-Maria Isilda Lopes Rebelo - autorizada a renovação da contratação em regime de comissão de serviço, em tempo integral e exclusividade, de 02 de Outubro de 2008 a 01 de Outubro de 2010 e a passagem a equiparada a Assistente do 2.º triénio com efeitos reportados a 02 de Outubro de 2009.
+[nome] - autorizada a renovação da contratação em regime de comissão de serviço, em tempo integral e exclusividade, de 02 de Outubro de 2008 a 01 de Outubro de 2010 e a passagem a equiparada a Assistente do 2.º triénio com efeitos reportados a 02 de Outubro de 2009.
 
-Maria Teresa Ramalhete dos Reis - autorizada a renovação da contratação em regime de comissão de serviço, como equiparada a Assistente do 2.º triénio, em tempo integral e exclusividade, de 15 de Outubro de 2008 a 14 de Outubro de 2010.
+[nome] - autorizada a renovação da contratação em regime de comissão de serviço, como equiparada a Assistente do 2.º triénio, em tempo integral e exclusividade, de 15 de Outubro de 2008 a 14 de Outubro de 2010.
 
-Mário Manuel Escaleira Cardoso - autorizada a renovação da contratação em regime de comissão de serviço, como equiparado a Assistente do 2.º triénio, em tempo integral e exclusividade, de 01 de Novembro de 2009 a 31 de Outubro de 2011.
+[nome] - autorizada a renovação da contratação em regime de comissão de serviço, como equiparado a Assistente do 2.º triénio, em tempo integral e exclusividade, de 01 de Novembro de 2009 a 31 de Outubro de 2011.
 
-Sónia Alexandra da Silva Ferrão - autorizada a renovação da contratação em regime de comissão de serviço, como equiparada a Assistente do 2.º triénio, em tempo integral e exclusividade, de 24 de Janeiro de 2009 a 23 de Janeiro de 2011.
+[nome] - autorizada a renovação da contratação em regime de comissão de serviço, como equiparada a Assistente do 2.º triénio, em tempo integral e exclusividade, de 24 de Janeiro de 2009 a 23 de Janeiro de 2011.
 
-Sónia Isabel Pinela Colaço Marques - autorizada a renovação da contratação em regime de comissão de serviço, como equiparada a Assistente do 2.º triénio, em tempo integral e exclusividade, de 01 de Outubro de 2009 a 30 de Setembro de 2011.
+[nome] - autorizada a renovação da contratação em regime de comissão de serviço, como equiparada a Assistente do 2.º triénio, em tempo integral e exclusividade, de 01 de Outubro de 2009 a 30 de Setembro de 2011.
 
-Sónia Patrícia Lino Borges Rodrigues - autorizada a renovação da contratação em regime de contrato de trabalho em funções públicas, a termo resolutivo certo, como equiparada a Assistente do 2.º triénio, em tempo integral e exclusividade, de 18 de Setembro de 2009 a 17 de Setembro de 2011.»
+[nome] - autorizada a renovação da contratação em regime de contrato de trabalho em funções públicas, a termo resolutivo certo, como equiparada a Assistente do 2.º triénio, em tempo integral e exclusividade, de 18 de Setembro de 2009 a 17 de Setembro de 2011.»
 
 16 de Março de 2010. - A Vice-Presidente, Helena Matos Silva.
 

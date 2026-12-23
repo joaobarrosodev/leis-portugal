@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -506,7 +508,7 @@ I.
 
 Texto base, de fundamentação geral
 
-Transcrito de "URBANISMO OPERATIVO", 2020, editora Almedina, "Uma fórmula para avaliação pública de solo urbano", Jorge Carvalho, pg 101 a 111 e 114 a 118:
+Transcrito de "URBANISMO OPERATIVO", 2020, editora Almedina, "Uma fórmula para avaliação pública de solo urbano", [nome], pg 101 a 111 e 114 a 118:
 
 II.
 
@@ -534,7 +536,7 @@ I.
 
 Texto base, de fundamentação geral
 
-Transcrito de "URBANISMO OPERATIVO", 2020, editora Almedina, "Uma fórmula para avaliação pública de solo urbano", Jorge Carvalho, pg 101 a 111 e 114 a 118:
+Transcrito de "URBANISMO OPERATIVO", 2020, editora Almedina, "Uma fórmula para avaliação pública de solo urbano", [nome], pg 101 a 111 e 114 a 118:
 
 ...
 
@@ -1098,6 +1100,6 @@ Neste período, entre 2021 e 2025, um processo de transição, com crescente niv
 
 (2) Carvalho, J. (coord.) (2013) Ocupação Dispersa: Custos e benefícios à escala local. ISBN 978-989-98156-0-5. Direção-Geral do Território.
 
-(3) Ver Jorge Carvalho, 2003, "Ordenar a Cidade", pg 428 a 432
+(3) Ver [nome], 2003, "Ordenar a Cidade", pg 428 a 432
 
 314362145

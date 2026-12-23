@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,24 +88,24 @@ Deliberação n.º 473/2006. - Por despachos do director da Faculdade, proferido
 
 De 13 de Março de 2006:
 
-Doutora Isabel Maria Guerra de Azevedo Campos, professora auxiliar - concedida equiparação a bolseiro no País, no período de 27 a 29 de Abril de 2006.
+Doutora [nome], professora auxiliar - concedida equiparação a bolseiro no País, no período de 27 a 29 de Abril de 2006.
 
-Doutora Carla Sofia Rodrigues Costa, professora auxiliar convidada a 20% - concedida equiparação a bolseiro fora do País, no período de 15 a 31 de Março de 2006.
+Doutora [nome], professora auxiliar convidada a 20% - concedida equiparação a bolseiro fora do País, no período de 15 a 31 de Março de 2006.
 
 De 14 de Março de 2006:
 
 Concedida equiparação a bolseiro fora do País:
 
-À Doutora Maria Leonor Martins Soares David, professora catedrática - no período de 1 a 9 de Abril de 2006.
+À Doutora [nome], professora catedrática - no período de 1 a 9 de Abril de 2006.
 
-Ao Doutor Davide Maurício da Costa Carvalho, professor auxiliar - no período de 1 a 5 de Abril de 2006.
+[nome], professor auxiliar - no período de 1 a 5 de Abril de 2006.
 
 De 15 de Março de 2006:
 
-Doutor José Luís Medina Vieira, professor catedrático - concedida equiparação a bolseiro no País, no período de 22 a 24 de Março de 2006.
+Doutor [nome], professor catedrático - concedida equiparação a bolseiro no País, no período de 22 a 24 de Março de 2006.
 
 De 17 de Março de 2006:
 
-Licenciada Célia Conceição Duarte Cruz, assistente estagiária - concedida equiparação a bolseiro fora do País, no período de 5 a 11 de Abril de 2006.
+Licenciada [nome], assistente estagiária - concedida equiparação a bolseiro fora do País, no período de 5 a 11 de Abril de 2006.
 
 10 de Março de 2006. - O Secretário, Manuel Sobral Torres.

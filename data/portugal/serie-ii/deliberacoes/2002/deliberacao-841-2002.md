@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 841/2002
 
-Deliberação n.º 841/2002. - Por deliberação de 7 de Março de 2002, o conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento deferiu o pedido de harmonização de datas de subcomissão de relatórios periódicos de segurança e de processos de renovação de autorização de introdução no mercado (AIM) formulado pela empresa Ipsen Portugal, Produtos Farmacêuticos, S. A., para os medicamentos Somatulina LP 30 mgb, pó e solvente para a solução injectável, 30 mg/2 ml, AIM de 7 de Junho de 1997, Somatulina LP 60 mgb, pó e solvente para suspensão injectável, 60 mg/3 ml, AIM de 12 de Junho de 2000, e Somatulina Autogelb, solução injectável, 60 mg/244 mg, 90 mg/366 mg, 120 mg/488 mg, AIM de 11 de Maio de 2001.
+Deliberação n.º 841/2002. - Por deliberação de 7 de Março de 2002, o conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento deferiu o pedido de harmonização de datas de subcomissão de relatórios periódicos de segurança e de processos de renovação de autorização de introdução no mercado (AIM) formulado pela empresa Ipsen Portugal, Produtos Farmacêuticos, S. A., para os medicamentos Somatulina LP 30 mgb, pó e solvente para a solução injectável, 30 mg/2 ml, AIM de 7 de Junho de 1997, Somatulina LP 60 mgb, pó e solvente para suspensão injectável, 60 mg/3 ml, AIM de 12 de Junho de 2000, e [nome], solução injectável, 60 mg/244 mg, 90 mg/366 mg, 120 mg/488 mg, AIM de 11 de Maio de 2001.
 
 A referida deliberação contém algumas incorrecções. Assim, um dos medicamentos é referido com o nome comercial, forma farmacêutica e dosagem, respectivamente, Somatulina LPb, pó e solvente para solução injectável, 40 mg/ml, quando deveria ser referido como Somatulina LP 30 mgb, pó e solvente para solução injectável, 30 mg/2 ml. Assim, nos termos do artigo 148.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera rectificar a deliberação de 7 de Março de 2002, passando a referir-se, com a devida correcção, ao medicamento supracitado como Somatulina LP 30 mgb, pó e solvente para solução injectável, 30 mg/2 ml.
 

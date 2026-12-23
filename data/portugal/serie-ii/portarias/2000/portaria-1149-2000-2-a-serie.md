@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Portaria n.º 1149/2000 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 3, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que em 19 de Março de 1999 cessou a comissão de serviço do licenciado Carlos Manuel dos Santos Vinagre, no cargo de director de Serviços de Saúde da Sub-Região de Saúde de Portalegre, tendo-se mantido até 1 de Julho de 1999 no exercício de funções em gestão corrente:
+Considerando que em 19 de Março de 1999 cessou a comissão de serviço do licenciado [nome], no cargo de director de Serviços de Saúde da Sub-Região de Saúde de Portalegre, tendo-se mantido até 1 de Julho de 1999 no exercício de funções em gestão corrente:
 
 Manda o Governo, pelos Ministros da Saúde e da Reforma do Estado e da Administração Pública, o seguinte:
 

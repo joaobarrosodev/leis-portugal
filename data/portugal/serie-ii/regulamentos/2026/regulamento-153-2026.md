@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -247,7 +249,7 @@ Acompanhamento permanente e adequado ao seu nível etário.
 
 1. Durante cada ano letivo, as AAAF e a CAF funcionam todos os dias úteis, no período compreendido entre 1.º dia e o último dia de atividades letivas, conforme o calendário escolar aprovado pelos órgãos competente.
 
-2. As atividades, referidas no ponto anterior, são desenvolvidas nos períodos de Acolhimento, de Prolongamento, antes e/ou depois do período diário de atividades educativas, e nas Interrupções Letivas do Natal e da Páscoa.
+2. As atividades, referidas no ponto anterior, são desenvolvidas nos períodos de Acolhimento, de Prolongamento, antes e/ou depois do período diário de atividades educativas, e nas Interrupções Letivas do [nome].
 
 3. O funcionamento deste serviço é interrompido nos feriados nacionais, no Carnaval ou caso ocorram situações de exceção, nomeadamente greves, faltas de abastecimento de água ou, ainda, nos períodos de tolerância de ponto de âmbitos nacional ou local.
 
@@ -325,7 +327,7 @@ Prolongamento - 17h30 m às 19h00 m;
 
 Acolhimento + Prolongamento - 7h50 m às 9h00 m + 17h30 m às 19h00 m;
 
-Interrupções Letivas do Natal e Páscoa - 7h50 m às 19h00 m.
+Interrupções Letivas do [nome] - 7h50 m às 19h00 m.
 
 3 - A partir do momento que os Pais/Encarregados de Educação formalizam a inscrição do seu educando, estão obrigados à respetiva frequência e ao pagamento dos valores definidos para o efeito e divulgados em tempo útil.
 

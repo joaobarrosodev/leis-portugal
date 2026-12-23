@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2240504:por
 title: Deliberação n.º 2240/2007
 short_title: null
-summary: Nomeação de Maria Del Carmen Iglésias Fernandez na categoria de assistente de patologia clínica da carreira médica
-  hospitalar
+summary: Nomeação de [nome] na categoria de assistente de patologia clínica da carreira médica hospitalar
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 2240/2007
 
-Por deliberação do conselho de administração de 11 de Outubro de 2007, foi Maria Del Carmen Iglésias Fernandez, assistente eventual de patologia clínica deste Hospital, nomeada definitivamente, precedendo concurso, na categoria de assistente de patologia clínica, escalão 1, índice 120, da carreira médica hospitalar do quadro de pessoal deste Hospital, no regime de trabalho de dedicação exclusiva de quarenta e duas horas semanais, ficando exonerada do lugar que ocupa com efeitos à data da posse no novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 11 de Outubro de 2007, foi [nome], assistente eventual de patologia clínica deste Hospital, nomeada definitivamente, precedendo concurso, na categoria de assistente de patologia clínica, escalão 1, índice 120, da carreira médica hospitalar do quadro de pessoal deste Hospital, no regime de trabalho de dedicação exclusiva de quarenta e duas horas semanais, ficando exonerada do lugar que ocupa com efeitos à data da posse no novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Outubro de 2007. - O Presidente do Conselho de Administração, Lino Mesquita Machado.

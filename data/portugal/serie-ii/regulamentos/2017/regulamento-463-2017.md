@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,7 +196,7 @@ a) Atestado de residência, emitido pela Junta de Freguesia da área da sua resi
 
 b) Documento comprovativo da titularidade do curso do ensino secundário
 
-c) Ficha ENES passada pelo estabelecimento de ensino secundário que o candidato frequentou, onde conste a média de candidatura ao ensino superior
+c) [nome] passada pelo estabelecimento de ensino secundário que o candidato frequentou, onde conste a média de candidatura ao ensino superior
 
 d) Certificado de matrícula no ensino superior com especificação do curso;
 

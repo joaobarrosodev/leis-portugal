@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Cópia extraída da acta da sessão ordinária desta Assembleia Municipal, reali
 
 Sobre o assunto mencionado em epígrafe, o presidente da mesa da Assembleia dispensou a leitura do pedido de autorização da Câmara Municipal, em virtude de o seu texto ter sido previamente distribuído a todos os membros, conforme documento anexo n.º 22, que aqui se dá por integralmente reproduzido e que constituirá parte integrante desta acta.
 
-Não havendo nenhum membro interessado em apresentar qualquer questão sobre o referido pedido de autorização, o presidente da mesa da Assembleia pôs o mesmo à votação, tendo sido aprovado, por maioria, com 15 votos a favor e 1 voto contra do Dr. Henrique Lopes de Oliveira.
+Não havendo nenhum membro interessado em apresentar qualquer questão sobre o referido pedido de autorização, o presidente da mesa da Assembleia pôs o mesmo à votação, tendo sido aprovado, por maioria, com 15 votos a favor e 1 voto contra do Dr. [nome].
 
 Foi conferida e está conforme o original.
 

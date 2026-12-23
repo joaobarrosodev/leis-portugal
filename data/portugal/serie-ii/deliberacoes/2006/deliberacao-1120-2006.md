@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1120/2006
 
-Por deliberação da vogal do conselho de administração da Administração Regional de Saúde do Norte de 29 de Junho de 2006, foi autorizada a prorrogação do regime de requisição na Administração Regional de Saúde do Norte, com efeitos a 1 de Julho de 2006, a Maria Celina Sousa de Oliveira Peixoto Xavier Ferreira, chefe de secção do quadro de pessoal do Hospital Central Especializado de Crianças Maria Pia. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação da vogal do conselho de administração da Administração Regional de Saúde do Norte de 29 de Junho de 2006, foi autorizada a prorrogação do regime de requisição na Administração Regional de Saúde do Norte, com efeitos a 1 de Julho de 2006, a [nome], chefe de secção do quadro de pessoal do Hospital Central Especializado de Crianças [nome]. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 14 de Julho de 2006. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

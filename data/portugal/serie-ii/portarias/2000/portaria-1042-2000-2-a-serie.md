@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Portaria n.º 1042/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 2 de Setembro de 1999, nos termos dos artigos 395.º e 396.º, n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e efeitos administrativos desde a mesma data, o alferes em seguida mencionado:
 
-ALF E SAP. ENGENHARIA RC (12490693) João Carlos da Silva Rico.
+ALF E SAP. ENGENHARIA RC ([número]) [nome].
 
 Por subdelegação do major-general DAMP, após subdelegação do tenente-general AGE, por delegação do general CEME.
 

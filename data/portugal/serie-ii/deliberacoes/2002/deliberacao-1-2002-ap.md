@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1/2002 - AP. - Por deliberação de 10 de Outubro de 2001 do presidente do conselho de administração da Administração Regional de Saúde do Centro:
 
-João Pedro Silva Duarte Branco, auxiliar de apoio e vigilância, pertencente ao quadro de pessoal dos Hospitais da Universidade de Coimbra - autorizada a sua transferência para lugar do quadro desta Sub-Região de Saúde, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, publicada no Diário da República, 1.ª série-B, n.º 302, de 31 de Dezembro de 1996, para o Centro de Saúde de Montemor-o-Velho. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de apoio e vigilância, pertencente ao quadro de pessoal dos Hospitais da Universidade de Coimbra - autorizada a sua transferência para lugar do quadro desta Sub-Região de Saúde, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, publicada no Diário da República, 1.ª série-B, n.º 302, de 31 de Dezembro de 1996, para o Centro de Saúde de Montemor-o-Velho. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Novembro de 2001. - A Coordenadora Sub-Regional, Maria Hermínia Trindade Simões.

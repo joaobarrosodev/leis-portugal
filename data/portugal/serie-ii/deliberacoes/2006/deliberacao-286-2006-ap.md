@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 286/2006 - AP. - Por deliberação do conselho de administração de 26 de Janeiro de 2006:
 
-Nuno Alexandre Moura Ferreira e Maria José Dias Sardão - nomeados definitivamente na categoria de técnico principal de fisioterapia, da carreira de técnico de diagnóstico e terapêutica, escalão 1, índice 155, do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 872/92](https://diariodarepublica.pt/dr/detalhe/portaria/872-1992-234905), de 8 de Setembro, e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeados definitivamente na categoria de técnico principal de fisioterapia, da carreira de técnico de diagnóstico e terapêutica, escalão 1, índice 155, do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 872/92](https://diariodarepublica.pt/dr/detalhe/portaria/872-1992-234905), de 8 de Setembro, e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Janeiro de 2006. - O Presidente, José Alberto Dias dos Santos.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1210/2004 - AP
 
-Deliberação n.º 1210/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 7 de Maio de 2004, foram ratificados os contratos de trabalho a termo certo, pelo período de três meses, renováveis por uma única vez, com as enfermeiras Célia Almeida Figueiredo e Cristina Manuela Lopes Santos, com efeitos a 16 de Fevereiro de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1210/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 7 de Maio de 2004, foram ratificados os contratos de trabalho a termo certo, pelo período de três meses, renováveis por uma única vez, com as enfermeiras [nome], com efeitos a 16 de Fevereiro de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 15 de Junho de 2004. - A Vogal Executiva, Ana Lúcia Castro.

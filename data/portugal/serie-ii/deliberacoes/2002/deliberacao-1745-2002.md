@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Deliberação n.º 1745/2002
 
-Deliberação n.º 1745/2002. - Delegações e subdelegações de competências. - No uso da faculdade conferida pelo despacho n.º 21 482/2002 (2.ª série), de 23 de Agosto, do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, n.º 299, de 3 de Outubro de 2002, o conselho de administração concede à administradora-delegada, engenheira Maria Alice Azinheiro da Costa Capucho, as seguintes delegações, subdelegações e autorizações:
+Deliberação n.º 1745/2002. - Delegações e subdelegações de competências. - No uso da faculdade conferida pelo despacho n.º 21 482/2002 (2.ª série), de 23 de Agosto, do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, n.º 299, de 3 de Outubro de 2002, o conselho de administração concede à administradora-delegada, engenheira [nome], as seguintes delegações, subdelegações e autorizações:
 
 1 - Por delegação:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Ao abrigo do disposto nos artigos 35.º, 36 e 37.º do Código do Procedimento Administrativo e no preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, o conselho de administração do Hospital Distrital de São João da Madeira, na sua sessão de 3 de Setembro de 2007, deliberou o seguinte:
 
-1.º Delegar no presidente do conselho de administração Dr. Luís Manuel de Sousa Matias e na vogal executiva Dr.ª Ana Lúcia Marques Castro as seguintes competências:
+1.º Delegar no presidente do conselho de administração Dr. [nome] e na vogal executiva Dr.ª [nome] as seguintes competências:
 
 1 - No âmbito da organização interna do Hospital:
 
@@ -140,7 +142,7 @@ Ao abrigo do disposto nos artigos 35.º, 36 e 37.º do Código do Procedimento A
 
 3.12 - Assinar declarações e outros documentos relativos a estágios e outros acordos ocupacionais ou de ensino no âmbito de cooperação com o Instituto do Emprego e Formação Profissional, bem como com escolas e universidades.
 
-2.º Delegar no vogal não executivo e director clínico Dr. Joaquim João Aguiar Ferreira competências para:
+2.º Delegar no vogal não executivo e director clínico Dr. [nome] competências para:
 
 4.1 - Justificar ou injustificar faltas do pessoal médico, bem como autorizar licença de maternidade e paternidade;
 
@@ -152,7 +154,7 @@ Ao abrigo do disposto nos artigos 35.º, 36 e 37.º do Código do Procedimento A
 
 4.5 - Avaliar e dar parecer sobre os pedidos de estatuto de trabalhador-estudante.
 
-3.º Delegar na vogal não executiva e enfermeira-directora, enfermeira Terezinha da Conceição de Oliveira Roque, competências para:
+3.º Delegar na vogal não executiva e enfermeira-directora, enfermeira [nome], competências para:
 
 5.1 - Justificar ou injustificar faltas de enfermeiros, bem como autorizar licença de maternidade e paternidade;
 

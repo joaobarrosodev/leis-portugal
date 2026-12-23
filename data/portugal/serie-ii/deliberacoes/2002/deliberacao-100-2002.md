@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Deliberação n.º 100/2002. - Delegação e subdelegação de competência. - Nos termos do disposto no n.º 2 do artigo 7.º dos Estatutos do Instituto de Solidariedade e Segurança Social, aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, o conselho directivo delibera delegar nos dirigentes dos Serviços Regionais de Planeamento e Fiscalização de Lisboa e Vale do Tejo, adiante abreviadamente designados por Serviços Regionais:
 
-1 - No licenciado Fernando Pereira Ferreira Adrega, director do Departamento de Fiscalização, a competência para:
+1 - No licenciado [nome], director do Departamento de Fiscalização, a competência para:
 
 1.1) Dirigir a acção inspectiva e fiscalizadora, no cumprimento dos direitos e obrigações dos beneficiários, das instituições particulares de solidariedade e segurança social e outras entidades privadas de solidariedade social que exerçam a sua actividade de apoio social, ao nível da região de Lisboa e Vale do Tejo (adiante designada por Região);
 
@@ -126,7 +128,7 @@ Deliberação n.º 100/2002. - Delegação e subdelegação de competência. - N
 
 1.12) Apresentar queixas criminais em representação do ISSS, relativamente a factos ocorridos na área de intervenção da Região.
 
-2 - Na licenciada Maria Margarida Mouzinho Mourato, directora do Departamento de Planeamento, Avaliação e Gestão Integrada de Programas, a competência para:
+2 - Na licenciada [nome], directora do Departamento de Planeamento, Avaliação e Gestão Integrada de Programas, a competência para:
 
 2.1) Promover a elaboração dos programas de investimentos e proceder à respectiva avaliação;
 
@@ -148,7 +150,7 @@ Deliberação n.º 100/2002. - Delegação e subdelegação de competência. - N
 
 2.10) Incentivar a articulação intersectorial, visando uma acção transversal integrada.
 
-3 - No licenciado António Pimentel de Aguiar, director de Departamento Administrativo, Financeiro e Patrimonial, a competência para:
+3 - No licenciado [nome], director de Departamento Administrativo, Financeiro e Patrimonial, a competência para:
 
 3.1) Promover as acções de aprovisionamento para os Serviços Regionais;
 

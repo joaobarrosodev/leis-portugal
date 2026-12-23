@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 441/2000 (2.ª série) - AP
 
-Edital n.º 441/2000 (2.ª série) - AP. - Rui António Pinto da Silva, licenciado em História e presidente da Câmara Municipal de Penafiel:
+Edital n.º 441/2000 (2.ª série) - AP. - [nome], licenciado em História e presidente da Câmara Municipal de Penafiel:
 
 Torna público que, de harmonia com a deliberação tomada por esta Câmara Municipal, em sua reunião ordinária realizada no dia 17 de Janeiro do ano corrente, e em conformidade com o estabelecido na alínea a) do n.º 7, do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, e do n.º 3 do artigo 6.º do [Decreto-Lei n.º 2/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1998-223835), de 3 de Janeiro, que altera o [Decreto-Lei n.º 114/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-1994-250659), de 3 de Maio (Código da Estrada), está aberto inquérito público, pelo período de 30 dias, a contar da data da publicação no Diário da República, 2.ª série, para efeitos de reclamação, nos termos do disposto no artigo 118.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, o Regulamento de Trânsito na Vila de Paço de Sousa.
 
@@ -156,7 +158,7 @@ Serão colocados os seguintes sinais de trânsito:
 
 9) Sinal STOP na Rua do Padre José Monteiro de Aguiar, que vai do lugar de Ante-Lagar e termina junto ao portão central da Casa do Gaiato;
 
-10) Sinal STOP no caminho que vai de São Lourenço e termina na Estrada EN 106-3;
+10) Sinal STOP no caminho que vai de São Lourenço e termina na Estrada [morada]-3;
 
 11) Sinal STOP no Largo da Costeira e termina na Avenida do Barão Lourenço Martins;
 

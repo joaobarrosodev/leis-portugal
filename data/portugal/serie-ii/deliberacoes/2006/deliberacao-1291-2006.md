@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1291/2006
 
-Por deliberação de 23 de Maio de 2006 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a equiparação a bolseiro para frequência do doutoramento em Higiene e Segurança no Trabalho, a tempo parcial (sete horas por semana), no período efectivo de estágio de 1 de Maio a 28 de Julho de 2006, ao assistente de saúde pública Mário Nelson Morais Freitas, do Centro de Saúde de Braga.
+Por deliberação de 23 de Maio de 2006 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a equiparação a bolseiro para frequência do doutoramento em Higiene e Segurança no Trabalho, a tempo parcial (sete horas por semana), no período efectivo de estágio de 1 de Maio a 28 de Julho de 2006, ao assistente de saúde pública [nome], do Centro de Saúde de Braga.
 
 7 de Setembro de 2006. - O Coordenador, José Agostinho Dias de Castro e Freitas.

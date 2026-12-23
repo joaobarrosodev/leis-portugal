@@ -4,8 +4,7 @@ id: pt:dre:1338958:por
 title: Declaração de Rectificação n.º 495/2010
 short_title: null
 summary: Por não ter sido publicada no despacho n.º 3065/2010, publicado no Diário da República, 2.ª série, n.º 34, de 18
-  de Fevereiro de 2010, a p. 7242, junto se envia a nota curricular referente ao licenciado João Maria dos Santos Baptista
-  Machado
+  de Fevereiro de 2010, a p. 7242, junto se envia a nota curricular referente ao licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,7 +79,9 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T14:26:18Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -92,32 +95,6 @@ Por não ter sido publicada no despacho n.º 3065/2010, publicado no Diário da 
 
 Nota curricular
 
-Nome - João Maria dos Santos Baptista Machado.
-
-Nascido em Lisboa em [data].
-
-Licenciado em Economia, pelo Instituto Superior de Economia, UTL, Lisboa - 1975.
-
-Curso de Gestão Financeira, INA - 1987.
-
-Curso de Políticas de Gestão, Universidade Católica, Lisboa - 1993.
-
-Pós-graduado em Estudos Europeus, Faculdade de Direito, Lisboa - 2000.
-
-Membro da Ordem dos Economistas.
-
-Percurso profissional:
-
-Técnico superior na Secretaria-Geral do Ministério da Defesa Nacional - 2009;
-
-Director administrativo e financeiro em empresa de construção e obras públicas - 2007-2009;
-
-Técnico superior no Ministério da Economia e Inovação - 2001-2007;
-
-Director administrativo e financeiro em empresas de comércio internacional - 1991-2000;
-
-Consultor sénior em projectos de consultadoria e análise de projectos no estrangeiro - 1982-1990;
-
-Técnico superior no Ministério do Comércio - 1974-1981.
+[…]
 
 203002437

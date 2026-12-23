@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2007/2002 - AP. - Por deliberação de 12 de Setembro de 2002 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria Alcina Morgado Barbeiro Simões, enfermeira especialista - autorizada a renovação do regime de acumulação de funções de dezasseis horas semanais, pelo período de seis meses, para o Centro de Saúde da Figueira da Foz, com efeitos a 9 de Julho de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira especialista - autorizada a renovação do regime de acumulação de funções de dezasseis horas semanais, pelo período de seis meses, para o Centro de Saúde da Figueira da Foz, com efeitos a 9 de Julho de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 26 de Setembro de 2002. - O Coordenador, Fernando Lopes de Almeida.

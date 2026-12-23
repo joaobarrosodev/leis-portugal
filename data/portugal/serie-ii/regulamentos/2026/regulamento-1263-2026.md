@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -511,7 +513,7 @@ A Câmara Municipal deve organizar processos individuais que, além dos document
 
 2 - O apoio financeiro é concedido sob a forma de subvenção mensal não reembolsável, calculada mediante a aplicação das percentagens estabelecidas no artigo 31.º, ao valor da renda paga pelo agregado familiar.
 
-###### Artigo 25.º — Valor Máximo de Referência
+###### Artigo 25.º — Valor [nome]
 
 Para efeito da concessão de apoio financeiro, a Renda Máxima de Referência (RMR) por tipologia corresponde aos limites de renda fixados no quadro II do anexo à [Portaria n.º 277-A/2010](https://diariodarepublica.pt/dr/detalhe/portaria/277-a-2010-552030), de 21 de maio, na sua redação atual, sendo o mesmo atualizado anualmente, de acordo com o coeficiente fixado para a atualização das rendas habitacionais, arredondado à unidade euro imediatamente superior.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:799740:por
 title: Deliberação n.º 25/2012
 short_title: null
-summary: Redução de horário para 30 horas da assistente hospital de pediatria Maria Sebastiana Alfaro Aldarias
+summary: Redução de horário para 30 horas da assistente hospital de pediatria [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 15/11/2011:
 
-Maria Sebastiana Alfaro Aldarias,Assistente Hospitalar de Pediatria,em Regime de Contrato Funções Públicas deste Hospital - autorizada a redução de horário para 30 horas,a partir de 1 de janeiro de 2012,ao abrigo do artigo 55.º da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073).
+[nome],Assistente Hospitalar de Pediatria,em Regime de Contrato Funções Públicas deste Hospital - autorizada a redução de horário para 30 horas,a partir de 1 de janeiro de 2012,ao abrigo do artigo 55.º da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073).
 
 2 de Janeiro de 2012. - A Chefe de Divisão dos Recursos Humanos, Jacinta Charneca.
 

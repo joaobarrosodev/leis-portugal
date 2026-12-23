@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Edital n.º 179/2002 (2.ª série) - AP. - José Manuel Custódia Biscaia, presidente da Câmara Municipal de Manteigas:
 
-Faz público, no uso das competências que lhe são atribuídas pelo artigo 68.º, n.º 1, alínea u), do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, com a nova redacção conferida pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que, na execução do que dispõe o artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e do que foi deliberado em reunião desta Câmara Municipal de 13 Março de 2002, se procede à apreciação pública e recolha de sugestões do projecto de Regulamento Municipal de Urbanização e Edificação de Manteigas e Tabela de Taxas anexo.
+Faz público, no uso das competências que lhe são atribuídas pelo artigo 68.º, n.º 1, alínea u), do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, com a nova redacção conferida pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que, na execução do que dispõe o artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e do que foi deliberado em reunião desta Câmara Municipal de 13 Março de 2002, se procede à apreciação pública e recolha de sugestões do projecto de Regulamento Municipal de Urbanização e Edificação de [nome] anexo.
 
 Os interessados devem dirigir, por escrito, as suas sugestões ao presidente da Câmara Municipal de Manteigas, dentro do prazo de 30 dias após a publicação do presente edital no Diário da República.
 

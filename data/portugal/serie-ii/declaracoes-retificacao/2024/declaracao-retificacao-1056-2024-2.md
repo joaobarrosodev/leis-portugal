@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 1056/2024/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 121, de 25 de junho de 2024, o Despacho n.º 7044/2024, retifica-se que onde se lê «39626689, Coronel de Infantaria, Jesus Manuel de Jesus Carvalho. Estado-Maior-General das Forças Armadas de 07 de março de 2024.» deve ler-se «39626689, Coronel de Infantaria, João Manuel de Jesus Carvalho. Estado-Maior-General das Forças Armadas de 07 de março de 2024.».
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 121, de 25 de junho de 2024, o Despacho n.º 7044/2024, retifica-se que onde se lê «[número], Coronel de Infantaria, [nome]. Estado-Maior-General das Forças Armadas de 07 de março de 2024.» deve ler-se «[número], Coronel de Infantaria, [nome]. Estado-Maior-General das Forças Armadas de 07 de março de 2024.».
 
 21 de outubro de 2024. - O Chefe do Estado-Maior-General das Forças Armadas, José Nunes da Fonseca, General.
 

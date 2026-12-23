@@ -4,7 +4,7 @@ id: pt:dre:70322719:por
 title: Regulamento n.º 629/2015
 short_title: null
 summary: Regulamento para Inscrição e Frequência em Unidades Curriculares Isoladas dos Cursos Ministrados na Escola Superior
-  de Enfermagem Dr. José Timóteo Montalvão Machado
+  de Enfermagem Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,19 +110,19 @@ validation:
 
 # Regulamento n.º 629/2015
 
-Aprovação da Alteração ao Regulamento para inscrição e frequência em Unidades Curriculares Isoladas dos cursos ministrados na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado.
+Aprovação da Alteração ao Regulamento para inscrição e frequência em Unidades Curriculares Isoladas dos cursos ministrados na Escola Superior de Enfermagem Dr. [nome].
 
-Considerando que o regulamento para inscrição e frequência em Unidades Curriculares Isoladas dos cursos ministrados na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado, publicado no Diário da República, 2.ª série, n.º 203, de 21 de outubro de 2013, em vigor na escola, não contempla todas as situações previstas na legislação vigente;
+Considerando que o regulamento para inscrição e frequência em Unidades Curriculares Isoladas dos cursos ministrados na Escola Superior de Enfermagem Dr. [nome], publicado no Diário da República, 2.ª série, n.º 203, de 21 de outubro de 2013, em vigor na escola, não contempla todas as situações previstas na legislação vigente;
 
-Nos termos dos artigos 46.º e 46.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, pelo [Decreto-Lei n.º 230/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2009-489773) de 14 de setembro e pelo [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, na qualidade de presidente do conselho de direção Escola Superior Enfermagem Dr. José Timóteo Montalvão Machado, procede-se à alteração e republicação do referido regulamento.
+Nos termos dos artigos 46.º e 46.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, pelo [Decreto-Lei n.º 230/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2009-489773) de 14 de setembro e pelo [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, na qualidade de presidente do conselho de direção Escola Superior Enfermagem Dr. [nome], procede-se à alteração e republicação do referido regulamento.
 
-Com a entrada em vigor do presente regulamento considera-se revogado o regulamento para inscrição e frequência em Unidades Curriculares Isoladas dos cursos ministrados na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado.
+Com a entrada em vigor do presente regulamento considera-se revogado o regulamento para inscrição e frequência em Unidades Curriculares Isoladas dos cursos ministrados na Escola Superior de Enfermagem Dr. [nome].
 
-Regulamento para Inscrição e Frequência em Unidades Curriculares Isoladas dos Cursos Ministrados na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado.
+Regulamento para Inscrição e Frequência em Unidades Curriculares Isoladas dos Cursos Ministrados na Escola Superior de Enfermagem Dr. [nome].
 
 Preâmbulo
 
-O Regulamento de frequência a unidades curriculares isoladas (UCI) da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado (ESEDJTMM), enquadra-se no âmbito dos artigos 46.º e 46.º A, do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, pelo [Decreto-Lei n.º 230/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2009-489773) de 14 de setembro e pelo [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto.
+O Regulamento de frequência a unidades curriculares isoladas (UCI) da Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM), enquadra-se no âmbito dos artigos 46.º e 46.º A, do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, pelo [Decreto-Lei n.º 230/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2009-489773) de 14 de setembro e pelo [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto.
 
 ###### Artigo 1.º — Objeto e âmbito
 

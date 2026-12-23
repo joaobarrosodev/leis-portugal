@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,13 +89,13 @@ validation:
 
 # Declaração de rectificação n.º 2202/2009
 
-Por ter sido publicado com inexactidão no Diário da República 2.ª série n.º 112 de 12 de Junho de 2009, página 23318, o [Despacho (extracto) n.º 13650/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/13650-2009-3128371) (2.ª série) relativo ao Doutor Paulo Alexandre Silva Armada da Silva, rectifica-se que onde se lê:
+Por ter sido publicado com inexactidão no Diário da República 2.ª série n.º 112 de 12 de Junho de 2009, página 23318, o [Despacho (extracto) n.º 13650/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/13650-2009-3128371) (2.ª série) relativo ao Doutor [nome], rectifica-se que onde se lê:
 
-"Por despacho do Presidente do Conselho Directivo, da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa de 17 de Dezembro de 2008, proferido por delegação de competências, foi autorizada a nomeação definitiva ao Doutor Paulo Alexandre Silva Armada da Silva, como Professor Auxiliar, com efeitos a partir de 5 de Fevereiro de 2009.
+"Por despacho do Presidente do Conselho Directivo, da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa de 17 de Dezembro de 2008, proferido por delegação de competências, foi autorizada a nomeação definitiva ao Doutor [nome], como Professor Auxiliar, com efeitos a partir de 5 de Fevereiro de 2009.
 
 Deve ler-se:
 
-"Doutor Paulo Alexandre Silva Armada da Silva, por despacho do Presidente do Conselho Directivo, da Faculdade de Motricidade Humana, de 17 de Dezembro de 2008, proferido por delegação de competências, do Reitor da Universidade Técnica de Lisboa, autorizada a nomeação definitiva como Professor Auxiliar, com efeitos a partir de 5 de Fevereiro de 2009.
+"Doutor [nome], por despacho do Presidente do Conselho Directivo, da Faculdade de Motricidade Humana, de 17 de Dezembro de 2008, proferido por delegação de competências, do Reitor da Universidade Técnica de Lisboa, autorizada a nomeação definitiva como Professor Auxiliar, com efeitos a partir de 5 de Fevereiro de 2009.
 
 26 de Junho de 2009. - O Secretário, João Mendes Jacinto.
 

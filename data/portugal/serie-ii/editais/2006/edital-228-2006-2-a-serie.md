@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 228/2006 (2.ª série)
 
-Edital n.º 228/2006 (2.ª série). - Concurso de acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde criados pelas Portarias n.os [505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho, e [1507/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1507-2004-349743), de 30 de Dezembro, para candidatos nas condições definidas no Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde para o ano lectivo de 2006-2007, aprovado pela [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro. - O professor-coordenador Manuel de Almeida Correia, presidente do conselho directivo da Escola Superior de Tecnologia da Saúde de Lisboa (ESTeSL), tendo em conta as deliberações do conselho científico da ESTeSL, e para as vagas a aprovar por parte da tutela ministerial, faz saber que se encontra aberto concurso relativo ao ano lectivo de 2006-2007 para acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde dos cursos abaixo discriminados:
+Edital n.º 228/2006 (2.ª série). - Concurso de acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde criados pelas Portarias n.os [505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho, e [1507/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1507-2004-349743), de 30 de Dezembro, para candidatos nas condições definidas no Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde para o ano lectivo de 2006-2007, aprovado pela [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro. - O professor-coordenador [nome], presidente do conselho directivo da Escola Superior de Tecnologia da Saúde de Lisboa (ESTeSL), tendo em conta as deliberações do conselho científico da ESTeSL, e para as vagas a aprovar por parte da tutela ministerial, faz saber que se encontra aberto concurso relativo ao ano lectivo de 2006-2007 para acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde dos cursos abaixo discriminados:
 
 Análises Clínicas e Saúde Pública;
 
@@ -348,23 +350,23 @@ Do curriculum vitae deve constar (de acordo com os itens/parâmetros de avaliaç
 
 8 - Constituição do júri:
 
-Presidente - Professora-adjunta Ana Margarida Costa Veiga.
+Presidente - Professora-adjunta [nome].
 
 Vogais:
 
-Professor-adjunto Luís Jorge de Oliveira Carrasco Lança.
+Professor-adjunto [nome].
 
-Professora-adjunta Teresa Denis Silva.
+Professora-adjunta [nome].
 
-Professora-adjunta Susana Patrícia da Costa Viegas.
+Professora-adjunta [nome].
 
-Assistente Fernando Nuno Campos Cunha-Bellém.
+Assistente [nome].
 
-Assistente Nuno Alexandre Costa Machado.
+Assistente [nome].
 
-Assistente Pedro Jorge Lapa Rebelo.
+Assistente [nome].
 
-Dr.ª Lídia Soalheiro Manteigas.
+Dr.ª [nome].
 
 9 - Horário de funcionamento - as aulas terão lugar, preferencialmente, em dias úteis a partir das 15 horas, nas instalações da Escola - Avenida de D. João II, lote 4.69.01, 1990-096 Lisboa.
 
@@ -372,4 +374,4 @@ Dr.ª Lídia Soalheiro Manteigas.
 
 11 - Resolução de dúvidas e esclarecimentos - o conselho directivo da ESTeSL, em articulação com o conselho científico, reserva-se ao direito de estatuir sobre eventuais dúvidas que possam surgir.
 
-3 de Maio de 2006. - O Professor-Coordenador, Manuel de Almeida Correia.
+3 de Maio de 2006. - O Professor-Coordenador, [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Deliberação n.º 931/2004 - AP. - Por deliberação de 26 de Março de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, no âmbito da competência subdelegada:
 
-Isabel Cristina Camargo Pimentel - autorizada a celebração do contrato de trabalho a termo certo por três meses, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a redacção que lhe foi dada pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [69/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2000-281589), de 26 de Abril.
+[nome] - autorizada a celebração do contrato de trabalho a termo certo por três meses, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a redacção que lhe foi dada pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [69/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2000-281589), de 26 de Abril.
 
 O contrato tem por objectivo o desempenho de funções inerentes à categoria de técnico de diagnóstico e terapêutica, área de terapêutica da fala, no Centro de Saúde de Almada, com a remuneração mensal de Euro 922,13, e com efeitos a 3 de Maio de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 

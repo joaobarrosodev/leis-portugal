@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,17 +96,17 @@ Deliberação n.º 436/2004 - AP. - Por deliberação de sessão de 19 de Fevere
 
 Auxiliar de acção médica:
 
-Carla Sofia Jerónimo Esteves Guerreiro - 26 de Março de 2003.
+[nome] - 26 de Março de 2003.
 
-Daniel Fernandes Braz - 26 de Março de 2003.
+[nome] - 26 de Março de 2003.
 
-José Luís dos Santos Soares Dias Aguiar - 26 de Março de 2003.
+[nome] - 26 de Março de 2003.
 
-Jorge Manuel Marques Palma - 26 de Março de 2003.
+[nome] - 26 de Março de 2003.
 
-Vera Lúcia dos Santos Andrade - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Vítor Manuel Fernandes Amaral - 26 de Março de 2003.
+[nome] - 26 de Março de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 1337/2002 - AP. - Por deliberação de 7 de Maio de 2002 do c
 
 Com efeitos a 1 de Maio de 2002:
 
-Alexandra Virgínia Marques Resende.
+[nome].
 
-Ana Carla Códice de Araújo.
+[nome].
 
-Cristina Maria Santos Vieira Bonança.
+[nome].
 
-Filomena da Conceição Ribeiro Costa de Almeida.
+[nome].
 
-José António Dordio Severino.
+[nome].
 
-Susana Luísa Rafael de Almeida Graúdo.
+[nome].
 
 21 de Maio de 2002. - Pelo Conselho de Administração, Angelina Pereira Francisco.

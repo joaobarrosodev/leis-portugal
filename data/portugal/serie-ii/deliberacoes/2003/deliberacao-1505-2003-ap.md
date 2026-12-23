@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Deliberação n.º 1505/2003 - AP. - Por deliberação do conselho de administra
 
 Celebrado contrato de trabalho a termo certo, com efeitos à data indicada, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, entre este Centro Hospitalar e a seguinte auxiliar de acção médica:
 
-Cristina de Jesus Pereira - de 19 de Junho a 18 de Setembro de 2003.
+[nome] - de 19 de Junho a 18 de Setembro de 2003.
 
 13 de Outubro de 2003. - O Presidente do Conselho de Administração, Vasco Rui Rodrigues de Noronha Trancoso.

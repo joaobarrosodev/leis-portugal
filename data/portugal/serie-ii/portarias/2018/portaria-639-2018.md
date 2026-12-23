@@ -4,7 +4,7 @@ id: pt:dre:117105908:por
 title: Portaria n.º 639/2018
 short_title: null
 summary: Autoriza a Porto Vivo, SRU, Entidade Pública Reclassificada, a assumir os encargos referentes à celebração de um
-  contrato de empreitada para a reabilitação da Parcela 6 da Unidade de Intervenção do Quarteirão de Carlos Alberto
+  contrato de empreitada para a reabilitação da Parcela 6 da Unidade de Intervenção do Quarteirão de [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Portaria n.º 639/2018
 
-No âmbito da operacionalização da estratégia de reabilitação urbana do Quarteirão de Carlos Alberto, bem como por força da sentença judicial datada de 3 de julho de 2014, incumbe à Porto Vivo, SRU reabilitar o prédio sito na Rua Sá de Noronha, n.os 101 a 105, no Porto, que constitui a Parcela 6 da Unidade de Intervenção do Quarteirão de Carlos Alberto. Para reabilitação deste prédio, essencial à reabilitação urbana do Quarteirão, a Porto Vivo, SRU necessita de lançar um procedimento pré-contratual para a celebração de um contrato de empreitada. Para a realização destes trabalhos estima-se que seja necessário mobilizar uma verba na ordem dos 307 400,00 (euro) (trezentos e sete mil e quatrocentos euros), sendo o correspondente a 30 740,00 (euro) (trinta mil setecentos e quarenta euros) referente ao ano de 2018, sendo o correspondente a 184 440,00 (euro) (cento e oitenta e quatro mil quatrocentos e quarenta euros) referente ao ano de 2019 e os restantes 92 220,00 (euro) (noventa e dois mil e duzentos e vinte euros) ao ano de 2020, IVA incluído.
+No âmbito da operacionalização da estratégia de reabilitação urbana do Quarteirão de [nome], bem como por força da sentença judicial datada de 3 de julho de 2014, incumbe à Porto Vivo, SRU reabilitar o prédio sito na Rua Sá de Noronha, n.os 101 a 105, no Porto, que constitui a Parcela 6 da Unidade de Intervenção do Quarteirão de [nome]. Para reabilitação deste prédio, essencial à reabilitação urbana do Quarteirão, a Porto Vivo, SRU necessita de lançar um procedimento pré-contratual para a celebração de um contrato de empreitada. Para a realização destes trabalhos estima-se que seja necessário mobilizar uma verba na ordem dos 307 400,00 (euro) (trezentos e sete mil e quatrocentos euros), sendo o correspondente a 30 740,00 (euro) (trinta mil setecentos e quarenta euros) referente ao ano de 2018, sendo o correspondente a 184 440,00 (euro) (cento e oitenta e quatro mil quatrocentos e quarenta euros) referente ao ano de 2019 e os restantes 92 220,00 (euro) (noventa e dois mil e duzentos e vinte euros) ao ano de 2020, IVA incluído.
 
 Considerando que nos termos do n.º 5 do artigo 2.º da [Lei n.º 91/2001](https://diariodarepublica.pt/dr/detalhe/lei/91-2001-516051), de 20 de agosto (Lei de Enquadramento Orçamental), na redação dada pela [Lei n.º 41/2014](https://diariodarepublica.pt/dr/detalhe/lei/41-2014-25345907), de 10 de julho, a Porto Vivo, SRU assumiu a natureza de Entidade Pública Reclassificada e foi integrada no setor público administrativo, equiparado a serviço e fundo autónomo;
 
@@ -110,11 +112,11 @@ Considerando ainda que, nos termos do artigo 22.º do [Decreto-Lei n.º 197/99](
 
 Nestes termos, em conformidade com o disposto na alínea a) do n.º 2 do artigo 45.º da [Lei n.º 91/2001](https://diariodarepublica.pt/dr/detalhe/lei/91-2001-516051), de 20 de agosto, na sua atual redação, conjugada com o n.º 1 do artigo 22.º [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, manda o Governo pelo Secretário de Estado do Orçamento, no uso de competências delegadas pelo [Despacho n.º 3485/2016](https://diariodarepublica.pt/dr/detalhe/despacho/3485-2016-73825252), de 25 de fevereiro, publicado no Diário da República, 2.ª série, n.º 48, de 9 de março de 2016, e pela Secretária de Estado da Habitação, o seguinte:
 
-1 - Fica a Porto Vivo, SRU, Entidade Pública Reclassificada, autorizada a assumir os encargos, ainda em 2018, no valor de 30 740,00 (euro) (trinta mil setecentos e quarenta euros), referente à celebração de um contrato de empreitada para a reabilitação da Parcela 6 da Unidade de Intervenção do Quarteirão de Carlos Alberto, com IVA incluído.
+1 - Fica a Porto Vivo, SRU, Entidade Pública Reclassificada, autorizada a assumir os encargos, ainda em 2018, no valor de 30 740,00 (euro) (trinta mil setecentos e quarenta euros), referente à celebração de um contrato de empreitada para a reabilitação da Parcela 6 da Unidade de Intervenção do Quarteirão de [nome], com IVA incluído.
 
-2 - Fica a Porto Vivo, SRU, Entidade Pública Reclassificada, autorizada a assumir os encargos, em 2019, no valor de 184 440,00 (euro) (cento e oitenta e quatro mil quatrocentos e quarenta euros), referente à celebração de um contrato de empreitada para a reabilitação da Parcela 6 da Unidade de Intervenção do Quarteirão de Carlos Alberto, IVA incluído.
+2 - Fica a Porto Vivo, SRU, Entidade Pública Reclassificada, autorizada a assumir os encargos, em 2019, no valor de 184 440,00 (euro) (cento e oitenta e quatro mil quatrocentos e quarenta euros), referente à celebração de um contrato de empreitada para a reabilitação da Parcela 6 da Unidade de Intervenção do Quarteirão de [nome], IVA incluído.
 
-3 - Fica a Porto Vivo, SRU, Entidade Pública Reclassificada, autorizada a assumir os encargos, em 2020, no valor de 92 220,00 (euro) (noventa e dois mil duzentos e vinte euros), referente à celebração de um contrato de empreitada para a reabilitação da Parcela 6 da Unidade de Intervenção do Quarteirão de Carlos Alberto, IVA incluído.
+3 - Fica a Porto Vivo, SRU, Entidade Pública Reclassificada, autorizada a assumir os encargos, em 2020, no valor de 92 220,00 (euro) (noventa e dois mil duzentos e vinte euros), referente à celebração de um contrato de empreitada para a reabilitação da Parcela 6 da Unidade de Intervenção do Quarteirão de [nome], IVA incluído.
 
 4 - Os encargos decorrentes da presente Portaria serão satisfeitos por verbas adequadas inscritas e a inscrever no orçamento da Porto Vivo, SRU.
 

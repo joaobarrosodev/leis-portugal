@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -75,8 +77,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1934392:por
-  label: "Renovados os mandatos do engenheiro Gerardo José Sampaio da Silva Saraiva de Menezes e do Dr. Paulo João Grilo Farinha,\
-    \ pela RES.9/2010.19.04.2010.PCM, DR.IIS [75] de 19.04.2010\0\0"
+  label: "Renovados os mandatos do engenheiro [nome]. [nome], pela RES.9/2010.19.04.2010.PCM, DR.IIS [75] de 19.04.2010\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/9-2010-1934392
   date: '2010-04-19'
 - type: cites
@@ -113,9 +114,9 @@ Ao abrigo do disposto no n.º 2 do artigo 7.º dos estatutos da Parque Escolar, 
 
 1 - Nomear, sob proposta do Ministro de Estado e das Finanças e da Ministra da Educação, para integrarem o conselho de administração da Parque Escolar, E. P. E., para os cargos de vogais, as seguintes individualidades:
 
-Engenheiro Gerardo José Sampaio da Silva Saraiva de Menezes.
+Engenheiro [nome].
 
-Dr. Paulo João Grilo Farinha.
+Dr. [nome].
 
 2 - Estabelecer que os vogais nomeados pela presente resolução integram o mandato actualmente em curso, sendo os respectivos mandatos renováveis por períodos de três anos.
 

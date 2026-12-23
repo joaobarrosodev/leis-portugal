@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 895/2003
 
-Deliberação n.º 895/2003. - A firma Sterling Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Panadol Júnior Xarope, xarope de 32 mg/ml, concedida em 30 de Junho de 1988, consubstanciada na autorização com o registo n.º 9685016.
+Deliberação n.º 895/2003. - A firma Sterling Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], xarope de 32 mg/ml, concedida em 30 de Junho de 1988, consubstanciada na autorização com o registo n.º 9685016.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Panadol Júnior Xarope, xarope de 32 mg/ml, na apresentação de frasco de 120 ml.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento [nome], xarope de 32 mg/ml, na apresentação de frasco de 120 ml.
 
-Assim, a pedido da sociedade Sterling Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Panadol Júnior Xarope, xarope de 32 mg/ml, consubstanciada no registo n.º 9685016, e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade Sterling Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], xarope de 32 mg/ml, consubstanciada no registo n.º 9685016, e anular o respectivo registo no INFARMED.
 
 Mais delibera o conselho de administração do INFARMED, nos termos do artigo 16.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, que a presente revogação seja publicada no Diário da República, 2.ª série.
 

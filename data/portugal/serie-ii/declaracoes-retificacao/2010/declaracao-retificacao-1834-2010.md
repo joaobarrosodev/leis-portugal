@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Declaração de rectificação n.º 1834/2010
 
-Para os devidos efeitos, torna-se público que se procede à rectificação do aviso n.º 5685/2010, publicado, com inexactidão, no Diário da República, 2.ª série, n.º 54, de 18 de Março de 2010. Assim, onde se lê: «ponto 21. Composição do Júri: ...Ref.ª 11/10 - Presidente - Célia Marina Cardoso, Chefe da Divisão de Jardins e Espaços Verdes;
+Para os devidos efeitos, torna-se público que se procede à rectificação do aviso n.º 5685/2010, publicado, com inexactidão, no Diário da República, 2.ª série, n.º 54, de 18 de Março de 2010. Assim, onde se lê: «ponto 21. Composição do Júri: ...Ref.ª 11/10 - Presidente - [nome], Chefe da Divisão de Jardins e Espaços Verdes;
 
-Vogais efectivos - Deolinda Coelho Andrade Encarregada Operacional da Divisão de Jardins e Espaços Verdes, que substituirá o Presidente do Júri nas suas faltas e impedimentos, e Ana Lameira técnica superior da Divisão de Recursos Humanos» deve ler-se «ponto 21. Composição do Júri: ...Ref.n.º 11/10 - Presidente - Célia Marina Cardoso, Chefe da Divisão de Jardins e Espaços Verdes;
+Vogais efectivos - [nome] Operacional da Divisão de Jardins e Espaços Verdes, que substituirá o Presidente do Júri nas suas faltas e impedimentos, e [nome] técnica superior da Divisão de Recursos Humanos» deve ler-se «ponto 21. Composição do Júri: ...Ref.n.º 11/10 - Presidente - [nome], Chefe da Divisão de Jardins e Espaços Verdes;
 
-Vogais efectivos - Deolinda Coelho Andrade, Encarregada Operacional da Divisão de Jardins e Espaços Verdes, que substituirá o Presidente do Júri nas suas faltas e impedimentos, e Ana Lameira, técnica superior da Divisão de Recursos Humanos.
+Vogais efectivos - [nome], Encarregada Operacional da Divisão de Jardins e Espaços Verdes, que substituirá o Presidente do Júri nas suas faltas e impedimentos, e [nome], técnica superior da Divisão de Recursos Humanos.
 
-Vogais suplentes - João Manuel Penhasco Fernandes, Assistente Técnico da Divisão de Jardins e Espaços Verdes, e José Assunção, Técnico Superior da Divisão de Recursos Humanos».
+Vogais suplentes - [nome], Assistente Técnico da Divisão de Jardins e Espaços Verdes, e [nome], Técnico Superior da Divisão de Recursos Humanos».
 
 20 de Agosto de 2010. - O Vereador, no uso da competência delegada, Carlos Alberto Fernandes Moreira.
 

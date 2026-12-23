@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2403895:por
 title: Portaria n.º 874/2010
 short_title: null
-summary: Promoções ao posto de MAJ do CAP ADMAER 119772-L, Pedro Dinis Capinha Maio e do CAP ADMAER 099750-B, Gonçalo Rodrigo
-  Pinto Cardoso
+summary: Promoções ao posto de MAJ do CAP ADMAER [número], [nome] Maio e do CAP ADMAER [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,9 +98,9 @@ Quadro de Oficiais ADMAER
 
 Major:
 
-CAP ADMAER Q 119772-L, Pedro Dinis Capinha Maio, EMFA.
+CAP ADMAER Q [número], [nome], EMFA.
 
-CAP ADMAER Q 099750-B, Gonçalo Rodrigo Pinto Cardoso, DAT.
+CAP ADMAER Q [número], [nome], DAT.
 
 Ocupam vagas em aberto previstas no Despacho do CEMFA n.º 68/2010, de 27 de Setembro.
 
@@ -107,6 +108,6 @@ Contam a antiguidade e os efeitos administrativos desde 01 de Outubro de 2010.
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de Outubro.
 
-Alfragide, 1 de Outubro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, MGEN/PILAV.
+Alfragide, 1 de Outubro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], MGEN/PILAV.
 
 203969628

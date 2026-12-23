@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -529,7 +531,7 @@ e) Morte do animal.
 
 3 - Sempre que possível a Câmara Municipal promove ações de sensibilização junto da comunidade relativamente aos benefícios da esterilização de animais não destinados à criação.
 
-###### Artigo 28.º — Programas CED
+###### Artigo 28.º — [nome]
 
 1 - A Câmara Municipal, sob parecer do MVM, como forma de gestão da população de gatos errantes, e nos casos em que tal se justifique, pode autorizar a manutenção, em locais especialmente destinados para o efeito, de colónias de gatos no âmbito de programas de captura, esterilização e devolução (CED) ao local de origem.
 
@@ -585,7 +587,7 @@ b) Esterilização de animais de companhia, mediante apresentação de candidatu
 
 ###### Artigo 30.º — Responsabilidade do Município
 
-Sem prejuízo do disposto no regime da Responsabilidade Civil Extracontratual do Estado e Pessoas Coletivas de Direito Público, o Município não se responsabiliza por doenças contraídas, mortes ou acidentes ocorridos durante o transporte e a estadia dos animais no CROA, nomeadamente durante o período legal determinado para a restituição dos animais aos legítimos detentores ou titulares, durante os períodos de sequestro e recolha compulsiva de animais ou no âmbito de Programas CED.
+Sem prejuízo do disposto no regime da Responsabilidade Civil Extracontratual do Estado e Pessoas Coletivas de Direito Público, o Município não se responsabiliza por doenças contraídas, mortes ou acidentes ocorridos durante o transporte e a estadia dos animais no CROA, nomeadamente durante o período legal determinado para a restituição dos animais aos legítimos detentores ou titulares, durante os períodos de sequestro e recolha compulsiva de animais ou no âmbito de [nome].
 
 ###### Artigo 31.º — Competência
 

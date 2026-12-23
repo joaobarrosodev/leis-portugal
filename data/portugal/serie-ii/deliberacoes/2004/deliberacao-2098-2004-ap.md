@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Deliberação n.º 2098/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 16 de Setembro de 2004, proferida no âmbito das competências subdelegadas pelo Secretário de Estado Adjunto do Ministro da Saúde (despacho n.º 18 925/2002, de 26 de Agosto), foi ratificada a renovação do contrato de trabalho a termo certo celebrado ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto de Serviço Nacional de Saúde, na redacção que lhe foi dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de mais três meses aos auxiliares de acção médica, nas datas a seguir indicadas:
 
-Rosa Jesus Nunes Baeta - 7 de Julho de 2004.
+[nome] - 7 de Julho de 2004.
 
-Ana Paula Silva Festas Marques - 5 de Agosto de 2004.
+[nome] - 5 de Agosto de 2004.
 
-Ricardo Jorge Silva Soeiro - 3 de Agosto de 2004.
+[nome] - 3 de Agosto de 2004.
 
-Francisco Manuel Dias Costa Sousa - 3 de Agosto de 2004.
+[nome] - 3 de Agosto de 2004.
 
 14 de Outubro de 2004. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

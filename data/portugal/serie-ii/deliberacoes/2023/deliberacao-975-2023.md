@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Nomeação de Diretor do Serviço de Urgência do CHTS, E. P. E.
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E. P. E., de 13/09/2023, nomeia-se a Sra. Dra. Carla Augusta Fernandes Rodrigues Freitas, para o cargo de Diretora do Serviço de Urgência, na sequência do processo de acolhimento de manifestação de interesse individual conducente ao recrutamento de Diretor(a) de Serviço de Urgência, aberto por [Aviso n.º 15257/2023](https://diariodarepublica.pt/dr/detalhe/aviso/15257-2023-219919531), publicado no Diário da República, 2.ª série, n.º 157 de 14 de setembro de 2023.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E. P. E., de 13/09/2023, nomeia-se a Sra. Dra. [nome], para o cargo de Diretora do Serviço de Urgência, na sequência do processo de acolhimento de manifestação de interesse individual conducente ao recrutamento de Diretor(a) de Serviço de Urgência, aberto por [Aviso n.º 15257/2023](https://diariodarepublica.pt/dr/detalhe/aviso/15257-2023-219919531), publicado no Diário da República, 2.ª série, n.º 157 de 14 de setembro de 2023.
 
 18 de setembro de 2023. - O Presidente do Conselho de Administração, Dr. Carlos Alberto Silva.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1371/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 15 de Maio de 2002:
 
-Dr.ª Rosa Maria do Lobo Amaral, assistente graduada de anestesiologia - nomeada directora do bloco operatório do Hospital de São Teotónio - Viseu, com efeitos a partir de 16 de Maio de 2002. Nos termos do n.º 5 do artigo 41.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, na redacção introduzida pelo [Decreto-Lei n.º 396/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1993-674025), de 24 de Novembro, deverá apresentar, no prazo de 30 dias, contados da data do início de funções, programa de acção para o serviço.
+Dr.ª [nome], assistente graduada de anestesiologia - nomeada directora do bloco operatório do Hospital de São Teotónio - Viseu, com efeitos a partir de 16 de Maio de 2002. Nos termos do n.º 5 do artigo 41.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, na redacção introduzida pelo [Decreto-Lei n.º 396/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1993-674025), de 24 de Novembro, deverá apresentar, no prazo de 30 dias, contados da data do início de funções, programa de acção para o serviço.
 
 20 de Maio de 2002. - O Chefe de Repartição de Pessoal, António Martins da Silva.

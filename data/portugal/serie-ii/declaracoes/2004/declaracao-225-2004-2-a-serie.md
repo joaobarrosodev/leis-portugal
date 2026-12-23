@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 225/2004 (2.ª série)
 
-Declaração n.º 225/2004 (2.ª série). - Declara-se que, nos termos do n.º 1 do artigo 21.º do despacho n.º 52/94-IPL, de 28 de Dezembro (Estatutos da Escola Superior de Música), foi eleita directora da Escola Superior de Música, em regime de comissão de serviço, a Professora Cremilde Maria de Oliveira Rosado Fernandes Doderer, cujos resultados foram homologados pelo presidente do Instituto Politécnico de Lisboa em 18 de Junho de 2004. (Não carece de fiscalização prévia.)
+Declaração n.º 225/2004 (2.ª série). - Declara-se que, nos termos do n.º 1 do artigo 21.º do despacho n.º 52/94-IPL, de 28 de Dezembro (Estatutos da Escola Superior de Música), foi eleita directora da Escola Superior de Música, em regime de comissão de serviço, a Professora [nome], cujos resultados foram homologados pelo presidente do Instituto Politécnico de Lisboa em 18 de Junho de 2004. (Não carece de fiscalização prévia.)
 
 15 de Julho de 2004. - O Administrador, António José Carvalho Marques.

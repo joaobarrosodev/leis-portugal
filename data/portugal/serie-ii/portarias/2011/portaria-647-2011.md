@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,20 +102,20 @@ Quadro de Oficiais ENGEL
 
 Tenente, os:
 
-ALF ENGEL 133004 H Gonçalo Charters Santos Cruz AFA
+ALF ENGEL [número] H [nome]
 
-ALF ENGEL 132979 A Ricardo Alexandre Pereira Pagaimo DEP
+ALF ENGEL [número] A [nome]
 
-ALF ENGEL 132970 H Francisco Miguel Rodrigues Machado DEP
+ALF ENGEL [número] H [nome]
 
-ALF ENGEL 132991 L José Luís Gomes de Amaral Ferreira DI
+ALF ENGEL [número] L [nome]
 
-ALF ENGEL 132984 H Arnaldo Nuno Matos Fonseca DMSA
+ALF ENGEL [número] H [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2010.
 
 São integrados na posição remuneratória 1 do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 
-12 de Maio de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+12 de Maio de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204878861

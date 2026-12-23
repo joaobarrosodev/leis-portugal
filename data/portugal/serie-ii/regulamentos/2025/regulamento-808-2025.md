@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1812,7 +1814,7 @@ b) Referência multibanco disponibilizada na fatura;
 
 c) Vale Postal (*);
 
-d) Transferência Bancária, para o IBAN - PT50 0035 0567 00000217130 25 BIC SWIFT CGDIPTPL | NIB - 0035 0567 00000217130 25, devendo enviar o comprovativo de pagamento para o endereço de e-mail da Câmara Municipal (geral@cm-oliveiradohospital.pt), indicando o requerente e o o n.º de registo do pedido.
+d) Transferência Bancária, para o IBAN - [número] 25 BIC SWIFT CGDIPTPL | NIB - 0035 0567 00000217130 25, devendo enviar o comprovativo de pagamento para o endereço de e-mail da Câmara Municipal (geral@cm-oliveiradohospital.pt), indicando o requerente e o o n.º de registo do pedido.
 
 (*) Em caso de pagamento por Vale Postal, deve identificar o fim a que o mesmo se destina.
 

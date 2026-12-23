@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 23/2004. - Por deliberação do conselho de administração do Hospital de São Gonçalo, S. A., de 11 de Dezembro de 2003:
 
-Adão José Vieira Bessa Leite, Ana Maria Silveira Ribeiro, António João Ribeiro Torres, Ilda Camila Fonseca Pinto Sousa, Isabel Maria Teixeira Carvalho Pinheiro, João Manuel Pinheiro da Silveira, Joaquim Mota Carvalho, José Fernando Dias Coelho, José Manuel Bessa Matos, Maria Augusta Correia da Silva Martins, Maria Albertina Sousa, Maria Angelina Magalhães Santos, Maria Angelina Teixeira Matos, Maria Antónia Carvalho Monteiro, Maria Antonieta Alves Capela, Maria Celeste Pereira Silveira Mendes Oliveira, Maria Conceição Teixeira Fonseca Silva, Maria Emília Ribeiro Nunes Teixeira, Maria Emília Silveira Santos Ribeiro Teixeira, Maria Emília Vieira Leite, Maria da Glória Carvalho Brás, Maria da Glória Carvalho Pinto, Maria da Glória Teixeira Pinheiro, Maria Isabel Moreira da Cunha, Maria João Araújo Rocha, Maria João Teixeira São Paulo Aguiar, Maria José Pinto Dias, Maria Júlia Pinha Pinto Santos Pereira, Maria Leonor Sousa Carvalho, Maria Luísa Moreira Silva Maia, Maria Manuela Jesus Monteiro, Maria Manuela Teixeira Ribeiro Morais, Maria Nazaré Anjos Carvalho, Maria Rosa Ferreira Pinto, Orlanda da Graça Teixeira Moura Pereira e Rosa Maria Queirós Ribeiro - nomeados, precedendo concurso interno limitado de acesso, auxiliares de acção médica principal do quadro de pessoal do Hospital de São Gonçalo, S. A. (Não carece de visto nem anotação do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados, precedendo concurso interno limitado de acesso, auxiliares de acção médica principal do quadro de pessoal do Hospital de São Gonçalo, S. A. (Não carece de visto nem anotação do Tribunal de Contas.)
 
 12 de Dezembro de 2003. - O Presidente do Conselho de Administração, Carlos Alberto Vaz.

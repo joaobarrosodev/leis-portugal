@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -774,7 +776,7 @@ A qualidade da arquitetura dos seus espaços, os ambientes únicos proporcionado
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2019/01/004000000/0071200741.pdf)
 
-O Estádio Municipal de Aveiro, da autoria de Tomás Taveira, é um local privilegiado para uma grande diversidade de eventos.
+O Estádio Municipal de Aveiro, da autoria de [nome], é um local privilegiado para uma grande diversidade de eventos.
 
 Dispõe de uma vasta quantidade de espaços e outras zonas que poderão ser utilizadas para os mais diversos fins, complementado ainda com vários parques de estacionamento, uma praça com mais de 23.000 m2. Localização de excelência, junto às autoestradas A17 e A25 e com ligação em autoestrada à A1, motivos pelos quais se entende que existe um grande benefício auferido por quem pretende utilizar os seus espaços.
 
@@ -792,7 +794,7 @@ Com o objetivo de promover a prática e cultura desportiva no concelho de Aveiro
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2019/01/004000000/0071200741.pdf)
 
-As escolas básicas do 1.º ciclo do concelho de Aveiro, foram recentemente sujeitas a obras de construção/recuperação/remodelação, que é o caso das escolas da Vera Cruz e Santiago, dispondo de salas de desporto disponíveis para utilização. O benefício aplicado nestes espaços ao particular, prende-se com a sua localização e o facto de serem espaços muito recentes.
+As escolas básicas do 1.º ciclo do concelho de Aveiro, foram recentemente sujeitas a obras de construção/recuperação/remodelação, que é o caso das escolas da [nome], dispondo de salas de desporto disponíveis para utilização. O benefício aplicado nestes espaços ao particular, prende-se com a sua localização e o facto de serem espaços muito recentes.
 
 5)
 
@@ -808,7 +810,7 @@ O Centro Municipal de Interpretação Ambiental é um espaço único, que visa p
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2019/01/004000000/0071200741.pdf)
 
-O Centro de Alto Rendimento de Surf de Aveiro (CARSURF) é uma estrutura recente que pretende tornar-se como um dos destinos de surf mais procurados por quem pratica a modalidade desportiva. Nesse sentido foram criadas taxas onde o Município entende que deve suportar parte do custo no que respeita ao alojamento, potenciando assim a prática do surf na praia de S. Jacinto, tornando-a como um ponto de referência. Já no que respeita às taxas de ocupação dos espaços é-lhe atribuído um benefício auferido pelo particular, muito pela excelência que é atribuída a este espaço.
+O Centro de Alto Rendimento de Surf de Aveiro (CARSURF) é uma estrutura recente que pretende tornar-se como um dos destinos de surf mais procurados por quem pratica a modalidade desportiva. Nesse sentido foram criadas taxas onde o Município entende que deve suportar parte do custo no que respeita ao alojamento, potenciando assim a prática do surf na praia de [nome], tornando-a como um ponto de referência. Já no que respeita às taxas de ocupação dos espaços é-lhe atribuído um benefício auferido pelo particular, muito pela excelência que é atribuída a este espaço.
 
 7)
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:891779398:por
 title: Regulamento n.º 1203/2024
 short_title: null
-summary: Revogação do Regulamento de Realojamento da Azenha do Mar.
+summary: Revogação do Regulamento de Realojamento da [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Regulamento n.º 1203/2024
 
-Revogação do Regulamento de Realojamento da Azenha do Mar
+Revogação do Regulamento de Realojamento da [nome]
 
-No uso das competências que se encontram previstas na alínea g), do n.º 1 do artigo 25.º, e alínea k), do n.º 1 do artigo 33.º do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12.09, atualizada, e nos termos do artigo 146.º e artigo 139.º do Código do Procedimento Administrativo, torna-se público que, a Revogação do Regulamento de Realojamento da Azenha do Mar, foi aprovada, por unanimidade, em reunião ordinária da Câmara Municipal, realizada em 12-09-2024, e na sessão ordinária da Assembleia Municipal, realizada em 27-09-2024.
+No uso das competências que se encontram previstas na alínea g), do n.º 1 do artigo 25.º, e alínea k), do n.º 1 do artigo 33.º do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12.09, atualizada, e nos termos do artigo 146.º e artigo 139.º do Código do Procedimento Administrativo, torna-se público que, a Revogação do Regulamento de Realojamento da [nome], foi aprovada, por unanimidade, em reunião ordinária da Câmara Municipal, realizada em 12-09-2024, e na sessão ordinária da Assembleia Municipal, realizada em 27-09-2024.
 
 2 de outubro de 2024. - O Presidente da Câmara, Hélder António Guerreiro.
 

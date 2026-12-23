@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ Por ter sido publicado com inexactidão o aviso n.º 6248/2011, inserto no Diár
 
 Candidatos excluídos:
 
-Ana Lúcia Oliveira Marques, a)»
+[nome], a)»
 
 deve ler-se:
 
@@ -103,7 +105,7 @@ Candidatos admitidos:
 
 [...]
 
-Ana Lúcia Oliveira Marques.»
+[nome].»
 
 9 de Março de 2011. - O Presidente do Conselho Directivo, João Pedro Pimentel.
 

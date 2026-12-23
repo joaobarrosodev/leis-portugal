@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,7 +178,7 @@ Os artigos 1.º, 4.º, 5.º, 7.º, 8.º, 13.º, 14.º, 16.º, 17.º, 18.º, 22.�
 
 Objeto
 
-Os presentes Estatutos constituem a norma fundamental de organização interna e de funcionamento do estabelecimento de ensino Politécnico do Cávado e do Ave, com a denominação em língua inglesa de Polytechnic University of Cávado and Ave, adiante designado por IPCA, de acordo com os artigos 67.º e 132.º do Regime Jurídico das Instituições de Ensino Superior, aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, adiante designado por RJIES.
+Os presentes Estatutos constituem a norma fundamental de organização interna e de funcionamento do estabelecimento de ensino Politécnico do [nome], com a denominação em língua inglesa de Polytechnic University of Cávado and Ave, adiante designado por IPCA, de acordo com os artigos 67.º e 132.º do Regime Jurídico das Instituições de Ensino Superior, aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, adiante designado por RJIES.
 
 Artigo 4.º
 
@@ -1098,7 +1100,7 @@ Estatutos do Instituto Politécnico do Cávado e do Ave
 
 ###### Artigo 1.º — Objeto
 
-Os presentes Estatutos constituem a norma fundamental de organização interna e de funcionamento do estabelecimento de ensino Politécnico do Cávado e do Ave, com a denominação em língua inglesa de Polytechnic University of Cávado and Ave, adiante designado por IPCA, de acordo com os artigos 67.º e 132.º do Regime Jurídico das Instituições de Ensino Superior, aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, adiante designado por RJIES.
+Os presentes Estatutos constituem a norma fundamental de organização interna e de funcionamento do estabelecimento de ensino Politécnico do [nome], com a denominação em língua inglesa de Polytechnic University of Cávado and Ave, adiante designado por IPCA, de acordo com os artigos 67.º e 132.º do Regime Jurídico das Instituições de Ensino Superior, aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, adiante designado por RJIES.
 
 ###### Artigo 2.º — Natureza jurídica e sede
 

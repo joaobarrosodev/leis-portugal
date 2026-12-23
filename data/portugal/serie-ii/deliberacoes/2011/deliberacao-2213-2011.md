@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:896318:por
 title: Deliberação n.º 2213/2011
 short_title: null
-summary: Horário a tempo parcial de Adelina Santos
+summary: Horário a tempo parcial de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 16/11/2011:
 
-Maria Adelina Mártires dos Santos, Assistente Técnica do Mapa de Pessoal deste Hospital, em Regime de Contrato Funções Públicas, por tempo indeterminado - autorizado a cessação de horário parcial de 15 horas semanais passando a horário parcial de 18 horas semanais com efeitos a 17/11/2011, pelo período de um ano.
+[nome], Assistente Técnica do Mapa de Pessoal deste Hospital, em Regime de Contrato Funções Públicas, por tempo indeterminado - autorizado a cessação de horário parcial de 15 horas semanais passando a horário parcial de 18 horas semanais com efeitos a 17/11/2011, pelo período de um ano.
 
-17/11/2011. - A Técnica Superior, Jacinta Charneca.
+17/11/2011. - A Técnica Superior, [nome].
 
 205376443

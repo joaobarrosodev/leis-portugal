@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Regulamento n.º 802/2010
 
-A Associação de Municípios Loulé/Faro - AMLF, pretende que a sua actividade se oriente por uma gestão pautada pela economia, eficiência e eficácia, em que se privilegie a racionalização dos meios e a simplificação dos procedimentos.
+A Associação de [nome]/Faro - AMLF, pretende que a sua actividade se oriente por uma gestão pautada pela economia, eficiência e eficácia, em que se privilegie a racionalização dos meios e a simplificação dos procedimentos.
 
 Para tal optou-se por um modelo de organização que assenta designadamente nas potencialidades oferecidas pela sociedade de informação bem como numa estrutura organizativa dotada de instrumentos que pretendem assegurar a qualidade da gestão em geral e a rapidez e adequação das tarefas, sendo que para isso a orgânica seja o mais simplificada possível.
 
@@ -106,7 +108,7 @@ No plano interno, procuram-se as soluções concretamente mais adequadas nos dom
 
 ###### Artigo 1.º — Objecto
 
-A estrutura orgânica da Associação de Municípios Loulé/Faro -AMLF tem por objecto a concepção, execução e coordenação do apoio técnico e administrativo aos órgãos respectivos nos domínios do planeamento, organização, modernização, gestão, e controlo.
+A estrutura orgânica da Associação de [nome]/Faro -AMLF tem por objecto a concepção, execução e coordenação do apoio técnico e administrativo aos órgãos respectivos nos domínios do planeamento, organização, modernização, gestão, e controlo.
 
 ###### Artigo 2.º — Objectivos gerais
 
@@ -146,11 +148,11 @@ k) Desempenhar outras funções de natureza técnica e administrativa.
 
 ###### Artigo 4.º — Direcção
 
-A direcção da estrutura orgânica cabe ao conselho directivo da Associação de Municípios Loulé/Faro - AMLF, representada pelo respectivo presidente, sem prejuízo do regime jurídico da delegação de competências nos vogais, no secretário geral e nos dirigentes dos serviços.
+A direcção da estrutura orgânica cabe ao conselho directivo da Associação de [nome]/Faro - AMLF, representada pelo respectivo presidente, sem prejuízo do regime jurídico da delegação de competências nos vogais, no secretário geral e nos dirigentes dos serviços.
 
 ###### Artigo 5.º — Serviços de apoio e operativos
 
-1 - Para o exercício das suas atribuições, a Associação de Municípios Loulé/Faro - AMLF, dispõe de uma divisão de gestão e administração que inclui os seguintes serviços:
+1 - Para o exercício das suas atribuições, a Associação de [nome]/Faro - AMLF, dispõe de uma divisão de gestão e administração que inclui os seguintes serviços:
 
 a) Gestão Financeira e Recursos Humanos;
 
@@ -170,9 +172,9 @@ c) Recolher, tratar e difundir legislação, jurisprudência, doutrina e outra i
 
 d) Coordenar e superintender na actividade de outros profissionais e, bem assim, de acompanhar processos judiciais;
 
-e) Prestar apoio técnico no domínio económico, financeiro e jurídico aos municípios associados e aos órgãos e serviços da Associação de Municípios Loulé/Faro - AMLF;
+e) Prestar apoio técnico no domínio económico, financeiro e jurídico aos municípios associados e aos órgãos e serviços da Associação de [nome]/Faro - AMLF;
 
-f) Assegurar a divulgação das actividades bibliográficas da Associação de Municípios Loulé/Faro - AMLF ou que tenham a participação desta;
+f) Assegurar a divulgação das actividades bibliográficas da Associação de [nome]/Faro - AMLF ou que tenham a participação desta;
 
 g) Recolher, tratar e difundir a informação noticiosa com interesse para a Associação;
 
@@ -220,7 +222,7 @@ i) Assegurar o cabimento das despesas e efectuar a respectiva liquidação e pag
 
 j) Organizar a conta de gerência;
 
-k) Assegurar a gestão, manutenção e cadastro das instalações, mobiliário, equipamento e viaturas automóveis e outro material pertencente à Associação de Municípios Loulé/Faro - AMLF;
+k) Assegurar a gestão, manutenção e cadastro das instalações, mobiliário, equipamento e viaturas automóveis e outro material pertencente à Associação de [nome]/Faro - AMLF;
 
 l) Inventariar e administrar o património e promover as aquisições de bens e serviços necessárias;
 
@@ -264,7 +266,7 @@ c) Assegurar o apoio administrativo aos júris, no âmbito de processos de empre
 
 d) Acautelar a gestão do arquivo documental da Associação, organizar e gerir o arquivo inactivo;
 
-e) Assegurar o apoio administrativo aos órgãos da Associação de Municípios Loulé/Faro - AMLF, designadamente quanto à organização das reuniões e elaboração de actas;
+e) Assegurar o apoio administrativo aos órgãos da Associação de [nome]/Faro - AMLF, designadamente quanto à organização das reuniões e elaboração de actas;
 
 f) Assegurar a normalização da informação, no plano interno;
 
@@ -286,7 +288,7 @@ b) Proceder a instrução e acompanhamento dos processos de empreitada, necessá
 
 c) Gerir, orientar tecnicamente e fiscalizar as obras da Associação de Municípios e outras sob responsabilidade desta, designadamente realizando autos de consignação, medição dos trabalhos e recepção provisória e final;
 
-d) Prestar apoio técnico aos municípios associados e aos órgãos e serviços da Associação de Municípios Loulé/Faro - AMLF;
+d) Prestar apoio técnico aos municípios associados e aos órgãos e serviços da Associação de [nome]/Faro - AMLF;
 
 e) Promover a elaboração de estudos técnicos de equipamentos e infra-estruturas que valorizem o domínio do empreendimento Parque das Cidades;
 
@@ -318,7 +320,7 @@ f) Racionalização dos recursos.
 
 ###### Artigo 11.º — Instrumentos de gestão
 
-Constituem instrumentos principais de gestão da Associação de Municípios Loulé/Faro - AMLF:
+Constituem instrumentos principais de gestão da Associação de [nome]/Faro - AMLF:
 
 a) As opções do plano anuais e plurianuais;
 
@@ -338,7 +340,7 @@ g) Outros planos, designadamente em matéria de modernização e qualidade admin
 
 ###### Artigo 12.º — Quadro de pessoal
 
-1 - A Associação de Municípios Loulé/Faro - AMLF dispõe do quadro de pessoal do Contrato Individual de Trabalho em Funções Públicas aprovados nos termos da lei.
+1 - A Associação de [nome]/Faro - AMLF dispõe do quadro de pessoal do Contrato Individual de Trabalho em Funções Públicas aprovados nos termos da lei.
 
 2 - A afectação de pessoal a cada unidade orgânica cabe ao presidente do conselho directivo da Associação de Municípios ou ao secretário-geral, no quadro da delegação de competências.
 
@@ -356,7 +358,7 @@ g) Outros planos, designadamente em matéria de modernização e qualidade admin
 
 ###### Artigo 14.º — Criação e instalação das unidades orgânicas
 
-As unidades que constituem a estrutura orgânica constante do presente regulamento, consideram-se criadas desde já, mas a respectiva instalação é feita à medida das necessidades da Associação de Municípios Loulé/Faro- AMLF, tendo em conta as possibilidades físicas e a dotação de pessoal.
+As unidades que constituem a estrutura orgânica constante do presente regulamento, consideram-se criadas desde já, mas a respectiva instalação é feita à medida das necessidades da Associação de [nome]/Faro- AMLF, tendo em conta as possibilidades físicas e a dotação de pessoal.
 
 ###### Artigo 15.º — Aplicação do regulamento
 
@@ -366,7 +368,7 @@ As dúvidas e omissões decorrentes da aplicação do presente regulamento são 
 
 O presente regulamento entra em vigor a partir da data da sua publicação no Diário da República.
 
-Almancil, aos 15 de Outubro de 2010. - O Presidente do Conselho de Administração da Associação de Municípios Loulé/Faro - AMLF, José Macário Correia.
+Almancil, aos 15 de Outubro de 2010. - O Presidente do Conselho de Administração da Associação de [nome]/Faro - AMLF, José Macário Correia.
 
 Organigrama
 

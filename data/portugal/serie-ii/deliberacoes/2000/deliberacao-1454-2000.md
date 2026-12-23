@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1454/2000. - Por deliberação de 3 de Julho de 2000 do conselho directivo desta instituição, despacho do presidente da Câmara Municipal de Oeiras e parecer favorável de 22 de Outubro de 2000 do Secretário de Estado da Administração Pública e da Modernização Administrativa:
 
-Maria do Rosário Furtado Martins, assessora da carreira técnica superior do quadro de pessoal da Câmara Municipal de Oeiras - autorizada a sua transferência, na mesma categoria e carreira, para o quadro de pessoal do Centro Regional de Segurança Social do Algarve, com efeitos a 2 de Novembro de 2000.
+[nome], assessora da carreira técnica superior do quadro de pessoal da Câmara Municipal de Oeiras - autorizada a sua transferência, na mesma categoria e carreira, para o quadro de pessoal do Centro Regional de Segurança Social do Algarve, com efeitos a 2 de Novembro de 2000.
 
 13 de Novembro de 2000. - Pelo Conselho Directivo, o Vogal, Jorge Manuel do Nascimento Botelho.

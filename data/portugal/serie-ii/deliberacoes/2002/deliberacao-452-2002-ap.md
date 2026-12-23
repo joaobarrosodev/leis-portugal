@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 452/2002 - AP
 
-Deliberação n.º 452/2002 - AP. - Por deliberação dos conselhos de administração do Hospital de São Bernardo - Setúbal e do Hospital Ortopédico de Sant'Iago do Outão, respectivamente de 28 de Novembro e de 19 de Dezembro de 2001:
+Deliberação n.º 452/2002 - AP. - Por deliberação dos conselhos de administração do Hospital de São Bernardo - Setúbal e do Hospital Ortopédico de Sant'[nome], respectivamente de 28 de Novembro e de 19 de Dezembro de 2001:
 
-Ana Paula Agostinho Lousada Marques, enfermeira do Hospital de São Bernardo em Setúbal - autorizada a alteração do regime de acumulação de funções de dezanove horas para vinte e quatro horas semanais, com efeitos a partir de 1 de Janeiro de 2002. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira do Hospital de São Bernardo em Setúbal - autorizada a alteração do regime de acumulação de funções de dezanove horas para vinte e quatro horas semanais, com efeitos a partir de 1 de Janeiro de 2002. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 24 de Janeiro de 2002. - O Director, Alfredo Lacerda Cabral.

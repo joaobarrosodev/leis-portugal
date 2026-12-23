@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ Onde se lê:
 
 | «Nome | Carreira/Categoria | Posição/Nível remuneratório | Produção de efeitos |
 | --- | --- | --- | --- |
-| José Carlos de Sousa Inácio | Técnico Superior | 1.ª posição, nível 16 | 02/05/2025» |
+| [nome] | Técnico Superior | 1.ª posição, nível 16 | 02/05/2025» |
 
 deve ler-se:
 
 | «Nome | Carreira/Categoria | Posição/Nível remuneratório | Produção de efeitos |
 | --- | --- | --- | --- |
-| João Carlos de Sousa Inácio | Técnico Superior | 1.ª posição, nível 16 | 02/05/2025» |
+| [nome] | Técnico Superior | 1.ª posição, nível 16 | 02/05/2025» |
 
 1 de julho de 2025. - A Vogal do Conselho Diretivo, Patrícia Inácio.
 

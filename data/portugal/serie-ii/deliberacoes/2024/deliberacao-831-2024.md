@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,25 +118,25 @@ I - O Conselho de Administração da Unidade Local de Saúde da Lezíria, E. P. 
 
 1.5 - Todos os atos entretanto praticados.
 
-2 - Na Diretora Clínica, Dr.ª Ana Rita Medinas de Oliveira Bagulho Paulos, as competências de coordenação das áreas, Comissão de Coordenação Oncológica, Comissão de Emergência e Catástrofe, Comissão de Humanização (partilhado com Enf.º Diretor), Comissão Técnica de Certificação da Interrupção da Gravidez, Comissão Transfusional, Direção do Internato Médico, Grupo Coordenador da Violência contra os Profissionais de Saúde no Local de Trabalho, Grupo de Coordenação Local do Programa de Prevenção e Controlo de Infeções e de Resistência aos Antimicrobianos, Grupo de Nutrição Entérica e Parentérica, Serviço de Nutrição, Serviço de Psicologia, Serviços Clínicos Cuidados de Saúde Hospitalares, incluindo, relativamente ao pessoal médico, a competência para:
+2 - Na Diretora Clínica, Dr.ª [nome], as competências de coordenação das áreas, Comissão de Coordenação Oncológica, Comissão de Emergência e Catástrofe, Comissão de Humanização (partilhado com Enf.º Diretor), Comissão Técnica de Certificação da Interrupção da Gravidez, Comissão Transfusional, Direção do Internato Médico, Grupo Coordenador da Violência contra os Profissionais de Saúde no Local de Trabalho, Grupo de Coordenação Local do Programa de Prevenção e Controlo de Infeções e de Resistência aos Antimicrobianos, Grupo de Nutrição Entérica e Parentérica, Serviço de Nutrição, Serviço de Psicologia, Serviços Clínicos Cuidados de Saúde Hospitalares, incluindo, relativamente ao pessoal médico, a competência para:
 
 2.1 - Autorizar a mobilidade entre os vários Serviços e Unidades Funcionais;
 
 2.2 - Autorizar a constituição das equipas de urgência e a substituição pontual dos seus elementos.
 
-3 - No Diretor Clínico, Dr. João Pedro Pinho Soares Ferreira, as competências de coordenação das áreas Centro de Diagnóstico Pneumológico, Comissão da Monitorização da Prescrição Médica, Comissão Local de Informatização Clínica, Equipa para a Prevenção da Violência em Adultos, Núcleos de Apoio a Crianças e Jovens em Risco, Serviço de Gestão de Tecnologias e Informação, Serviço Farmacêutico, Serviços Clínicos Cuidados de Saúde Primários, Unidade de Recursos Assistenciais Partilhados, Unidade de Saúde Pública, incluindo, relativamente ao pessoal médico, a competência para:
+3 - No Diretor Clínico, Dr. [nome], as competências de coordenação das áreas Centro de Diagnóstico Pneumológico, Comissão da Monitorização da Prescrição Médica, Comissão Local de Informatização Clínica, Equipa para a Prevenção da Violência em Adultos, Núcleos de Apoio a Crianças e Jovens em Risco, Serviço de Gestão de Tecnologias e Informação, Serviço Farmacêutico, Serviços Clínicos Cuidados de Saúde Primários, Unidade de Recursos Assistenciais Partilhados, Unidade de Saúde Pública, incluindo, relativamente ao pessoal médico, a competência para:
 
 3.1 - Autorizar a mobilidade entre os vários Serviços e Unidades Funcionais.
 
 3.2 - Autorizar a constituição das equipas de urgência e a substituição pontual dos seus elementos.
 
-Ficam ainda as competências partilhadas entre Diretores Clínicos, Dr.ª Rita Paulos e Dr. João Soares Ferreira, Gabinete de Investigação, Responsável de Acesso à Informação de Saúde, Comissão de Ética, Comissão de Farmácia e Terapêutica, Conselho Clínico de Saúde, Comissão de Coordenação Clínica.
+Ficam ainda as competências partilhadas entre Diretores Clínicos, Dr.ª [nome]. [nome], Gabinete de Investigação, Responsável de Acesso à Informação de Saúde, Comissão de Ética, Comissão de Farmácia e Terapêutica, Conselho Clínico de Saúde, Comissão de Coordenação Clínica.
 
-4 - No Enfermeiro Diretor, Enfermeiro João Luís da Graça Formiga, as competências da gestão no âmbito da enfermagem nas Áreas Clínicas, bem como as competências relativas à Comissão de Humanização (partilhado com Diretora Clínica Cuidados Saúde Hospitalares), Comissão de Prevenção e Tratamento de Feridas, Conselho Técnico dos Técnicos Superiores de Diagnóstico e Terapêutica, Direção de Enfermagem, Gabinete do Cidadão, Serviço de Assistência Espiritual e Religiosa, Serviço Social, Unidade de Esterilização, Responsabilidade dos Recursos Humanos de Enfermagem, TSDT, Assistentes Operacionais e Técnicos Auxiliares de Saúde, incluindo, relativamente ao pessoal de enfermagem e aos assistentes operacionais inseridos nas áreas clínicas, a competência para:
+4 - No Enfermeiro Diretor, Enfermeiro [nome], as competências da gestão no âmbito da enfermagem nas Áreas Clínicas, bem como as competências relativas à Comissão de Humanização (partilhado com Diretora Clínica Cuidados Saúde Hospitalares), Comissão de Prevenção e Tratamento de Feridas, Conselho Técnico dos Técnicos Superiores de Diagnóstico e Terapêutica, Direção de Enfermagem, Gabinete do Cidadão, Serviço de Assistência Espiritual e Religiosa, Serviço Social, Unidade de Esterilização, Responsabilidade dos Recursos Humanos de Enfermagem, TSDT, Assistentes Operacionais e Técnicos Auxiliares de Saúde, incluindo, relativamente ao pessoal de enfermagem e aos assistentes operacionais inseridos nas áreas clínicas, a competência para:
 
 4.1 - Autorizar a mobilidade entre os vários Serviços e Unidades Funcionais;
 
-5 - No Vogal Executivo, Dr. Sérgio Cláudio da Cruz João de Domingos, as competências da gestão nas áreas de Serviço de Gestão e Planeamento, Serviço de Gestão de Doentes, Serviço de Gestão Financeira, Serviço de Gestão Hoteleira, Serviço de Instalações e Equipamentos, incluindo a competência para:
+5 - No Vogal Executivo, Dr. [nome], as competências da gestão nas áreas de Serviço de Gestão e Planeamento, Serviço de Gestão de Doentes, Serviço de Gestão Financeira, Serviço de Gestão Hoteleira, Serviço de Instalações e Equipamentos, incluindo a competência para:
 
 5.1 - Autorizar despesas de conservação, reparação e beneficiação das instalações até ao montante de 250.000€;
 
@@ -170,7 +172,7 @@ Ficam ainda as competências partilhadas entre Diretores Clínicos, Dr.ª Rita P
 
 5.17 - Dar balanço mensal à Tesouraria.
 
-6 - No Vogal Executivo, Dr. Hugo Miguel Garcia de Sousa, as competências de gestão nas áreas de Comissão de Integração de Cuidados de Saúde, Comissão de Qualidade e Segurança do Doente, Encarregado da Proteção de Dados, Gabinete de Formação, Gabinete de Segurança, Serviço de Gestão da Qualidade, Serviço de Segurança e Saúde no Trabalho, Unidade de Contratualização e Monitorização do Departamento de Cuidados de Saúde Primários, Serviço de Recursos Humanos, incluindo a competência para:
+6 - No Vogal Executivo, Dr. [nome], as competências de gestão nas áreas de Comissão de Integração de Cuidados de Saúde, Comissão de Qualidade e Segurança do Doente, Encarregado da Proteção de Dados, Gabinete de Formação, Gabinete de Segurança, Serviço de Gestão da Qualidade, Serviço de Segurança e Saúde no Trabalho, Unidade de Contratualização e Monitorização do Departamento de Cuidados de Saúde Primários, Serviço de Recursos Humanos, incluindo a competência para:
 
 6.1 - Autorizar despesas de conservação, reparação e beneficiação das instalações até ao montante de 250.000€;
 

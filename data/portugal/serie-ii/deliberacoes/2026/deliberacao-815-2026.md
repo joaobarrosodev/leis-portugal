@@ -4,7 +4,7 @@ id: pt:dre:1148891333:por
 title: Deliberação n.º 815/2026
 short_title: null
 summary: Cessação da comissão de serviço do adjunto de coordenação do ensino português no estrangeiro na estrutura de coordenação
-  dos Estados Unidos da América, José Carlos Guerreiro Adão.
+  dos Estados Unidos da América, [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ validation:
 
 # Deliberação n.º 815/2026
 
-Cessação da comissão de serviço a seu pedido, do adjunto de coordenação do ensino português no estrangeiro na estrutura de coordenação dos Estados Unidos da América, Dr. José Carlos Guerreiro Adão
+Cessação da comissão de serviço a seu pedido, do adjunto de coordenação do ensino português no estrangeiro na estrutura de coordenação dos Estados Unidos da América, Dr. [nome]
 
-Por deliberação do Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, IP, de 14 de maio de 2026, foi aceite o pedido de cessação da comissão de serviço nos termos da alínea d) do n.º 1 do artigo 30 do [Decreto-Lei n.º 165/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2006-538465), de 11 de agosto, republicado pelo Decreto-Lei n.º 234/12, de 30 de outubro, do adjunto de coordenação do ensino português no estrangeiro na estrutura de coordenação dos Estados Unidos da América, área consular de Newark, Dr. José Carlos Guerreiro Adão, com efeitos a 31 de maio de 2026.
+Por deliberação do Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, IP, de 14 de maio de 2026, foi aceite o pedido de cessação da comissão de serviço nos termos da alínea d) do n.º 1 do artigo 30 do [Decreto-Lei n.º 165/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2006-538465), de 11 de agosto, republicado pelo Decreto-Lei n.º 234/12, de 30 de outubro, do adjunto de coordenação do ensino português no estrangeiro na estrutura de coordenação dos Estados Unidos da América, área consular de Newark, Dr. [nome], com efeitos a 31 de maio de 2026.
 
 13 de julho de 2026. - A Presidente do Conselho Diretivo, Florbela Paraíba.
 

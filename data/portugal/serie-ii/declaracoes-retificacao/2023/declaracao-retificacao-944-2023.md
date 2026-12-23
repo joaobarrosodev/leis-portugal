@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 944/2023
 
-Por ter saído com inexatidão o [Aviso n.º 21399/2023](https://diariodarepublica.pt/dr/detalhe/aviso/21399-2023-223826688), publicado no Diário da República, 2.ª série, n.º 214, de 6 de novembro de 2023, retifica-se que onde se lê «Hélder António Guerra Moreira [...] Carlos Alberto Ferreira Rodrigues de Melo [...] 1.ª posição remuneratória e nível remuneratório 07 [...]» deve ler-se «Hélder António Guerra Moreira [...] Carlos Alberto Ferreira Rodrigues de Melo [...] 1.ª posição remuneratória e nível remuneratório 05 [...]».
+Por ter saído com inexatidão o [Aviso n.º 21399/2023](https://diariodarepublica.pt/dr/detalhe/aviso/21399-2023-223826688), publicado no Diário da República, 2.ª série, n.º 214, de 6 de novembro de 2023, retifica-se que onde se lê «[nome] [...] [nome] [...] 1.ª posição remuneratória e nível remuneratório 07 [...]» deve ler-se «[nome] [...] [nome] [...] 1.ª posição remuneratória e nível remuneratório 05 [...]».
 
 4 de dezembro de 2023. - O Diretor do Departamento de Gestão Administrativa e Jurídica, Fernando Paulo Serra Barreiros.
 

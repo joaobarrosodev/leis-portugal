@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,12 +140,12 @@ d) Formação na área de análise inteligente de dados, gestão de sistemas de 
 
 10 - O júri do concurso terá a seguinte composição:
 
-Presidente - Mestre Carlos Manuel Gonçalves Costa, professor-adjunto de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
+Presidente - Mestre [nome], professor-adjunto de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
 
 Vogais:
 
-Mestre Maria do Céu dos Reis Roseiro Pinto de Almeida, professor-adjunta de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
+Mestre [nome], professor-adjunta de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
 
-Mestre Rita Maria Carneiro Anselmo de Almeida, professora-adjunta de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
+Mestre [nome], professora-adjunta de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
 
 17 de Julho de 2002. - A Presidente do Conselho Directivo, Eunice Rute Gonçalves.

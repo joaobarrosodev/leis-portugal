@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 4109/2005 - AP. - Por deliberação de 5 de Novembro de 2005 do conselho de administração da Administração Regional de Saúde do Centro:
 
-José Ferreira Antunes e Sandra Cristina Costa, enfermeiros, nível 1 do Centro de Saúde de Alcobaça - ratificada a renovação dos contratos de trabalho a termo certo, pelo período de três meses, com início em 25 de Outubro de 2005.
+[nome], enfermeiros, nível 1 do Centro de Saúde de Alcobaça - ratificada a renovação dos contratos de trabalho a termo certo, pelo período de três meses, com início em 25 de Outubro de 2005.
 
-Sandra Ribeiro Jacinto, enfermeira, nível 1, do Centro de Saúde de Pombal - ratificada a renovação do contrato de trabalho a termo certo pelo período de três meses, com início em 18 de Outubro de 2005.
+[nome], enfermeira, nível 1, do Centro de Saúde de Pombal - ratificada a renovação do contrato de trabalho a termo certo pelo período de três meses, com início em 18 de Outubro de 2005.
 
 29 de Novembro de 2005. - O Coordenador, Jorge Manuel Silva Pereira.

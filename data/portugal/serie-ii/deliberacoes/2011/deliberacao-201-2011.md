@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2448815:por
 title: Deliberação n.º 201/2011
 short_title: null
-summary: Autoriza ao assistente de neurorradiologia João Fernando Cardoso Teixeira a passagem ao regime de horário de tempo
-  parcial, com a duração de dezoito horas semanais
+summary: Autoriza ao assistente de neurorradiologia [nome] a passagem ao regime de horário de tempo parcial, com a duração
+  de dezoito horas semanais
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 201/2011
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Porto, E. P. E., de 26 de Agosto de 2010, foi autorizado ao Assistente de Neurorradiologia João Fernando Cardoso Teixeira, a passagem ao regime de horário de tempo parcial, com a duração de 18 horas semanais, em conformidade com os artigos 142.º e 147.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, por um período de 1 ano, com inicio em 01 de Maio de 2010.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Porto, E. P. E., de 26 de Agosto de 2010, foi autorizado ao Assistente de [nome], a passagem ao regime de horário de tempo parcial, com a duração de 18 horas semanais, em conformidade com os artigos 142.º e 147.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, por um período de 1 ano, com inicio em 01 de Maio de 2010.
 
 20 de Dezembro de 2010. - A Directora do Serviço de Gestão de Recursos Humanos, Maria Fernanda Ferreira de Oliveira Manarte.
 

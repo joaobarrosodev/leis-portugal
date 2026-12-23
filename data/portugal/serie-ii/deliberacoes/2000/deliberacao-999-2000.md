@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,18 +90,18 @@ validation:
 
 Deliberação n.º 999/2000. - Precedendo parecer do conselho científico da Faculdade de Ciências da Universidade de Lisboa e nos termos do artigo 20.º do [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996), de 20 de Abril, o director do Museu e Laboratório Zoológico e Antropológico nomeia o seguinte júri do concurso para o recrutamento de um investigador auxiliar do quadro de pessoal deste Museu para a área científica de ictiologia:
 
-Presidente - Carlos Alberto da Silva Almaça, professor catedrático da FCUL e director do Museu e Laboratório Zoológico e Antropológico (Museu de Bocage).
+Presidente - [nome], professor catedrático da FCUL e director do Museu e Laboratório Zoológico e Antropológico (Museu de Bocage).
 
 Vogais:
 
-José Manuel Guimarães da Costa Eiras, professor catedrático da Faculdade de Ciências da Universidade do Porto.
+[nome], professor catedrático da Faculdade de Ciências da Universidade do Porto.
 
-António Manuel Amorim dos Santos, professor catedrático da Faculdade de Ciências da Universidade do Porto.
+[nome], professor catedrático da Faculdade de Ciências da Universidade do Porto.
 
-Adelino Vicente Mendonça Canário, professor catedrático da Universidade do Algarve.
+[nome], professor catedrático da Universidade do Algarve.
 
-Maria João Ivens Collares Pereira, professora catedrática da Faculdade de Ciências da Universidade de Lisboa.
+[nome], professora catedrática da Faculdade de Ciências da Universidade de Lisboa.
 
-Maria José Costa, professora associada com agregação da Faculdade de Ciências da Universidade de Lisboa.
+[nome], professora associada com agregação da Faculdade de Ciências da Universidade de Lisboa.
 
 21 de Julho de 2000. - O Director, Carlos Almaça.

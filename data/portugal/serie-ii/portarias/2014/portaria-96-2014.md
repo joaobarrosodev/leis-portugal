@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ A Casa da Quinta, também conhecida por Paços da Baía, foi edificada na vila d
 
 Embora nas épocas barroca e rococó o andar nobre tenha sido reformado, o imóvel mantém ainda a estrutura simétrica original, desenvolvida em torno de um pátio central. A sobriedade dos alçados maneiristas "chãos" é animada, na fachada posterior, pela varanda com colunata dórica sobre loggia de arcada plena, e ritmada pela disposição regular dos vãos, dos quais se destaca a porta principal, datada de 1637, encimada por moldura com pináculos que flanqueiam a janela superior.
 
-No interior destacam-se o átrio de entrada e as escadarias em pedra, bem como os lambris de azulejos enxaquetados em azul e branco, de meados do século XVII, o teto de madeira em masseira e os frescos da Sala dos Reis e os lambris de azulejos da sala de jantar, executados por Sousa Carvalho cerca de 1780, na fábrica da Telha Vidrada da cidade de Coimbra.
+No interior destacam-se o átrio de entrada e as escadarias em pedra, bem como os lambris de azulejos enxaquetados em azul e branco, de meados do século XVII, o teto de madeira em masseira e os frescos da Sala dos Reis e os lambris de azulejos da sala de jantar, executados por [nome] cerca de 1780, na fábrica da Telha Vidrada da cidade de Coimbra.
 
 A classificação da Casa da Quinta ou Paços da Baía reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

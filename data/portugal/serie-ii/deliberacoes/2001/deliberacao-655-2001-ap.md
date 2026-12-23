@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,23 +94,23 @@ validation:
 
 Deliberação n.º 655/2001 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 1 de Fevereiro de 2001, foram autorizadas as contratações, em regime de contrato de trabalho a termo certo, ao abrigo da alínea a) do n.º 2 do artigo 18.º e dos artigos 20.º e 21.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos a 2 de Fevereiro de 2001, por seis meses, eventualmente renováveis, com os seguintes assistentes administrativos:
 
-Aida Cecília Alves Guerra Cavadas.
+[nome].
 
-António Alexandre Pinto Rodrigues.
+[nome].
 
-António Miguel Carvalho de Castro Sá Menezes.
+[nome].
 
-Carla Júlia Oliveira Silva Graça.
+[nome].
 
-Clarinda Rosa Santos Moreira Batist.
+[nome].
 
-Marcia Helena Robalo Ferreira.
+[nome].
 
-Raquel Jesus Almeida Fragoso.
+[nome].
 
-Sónia Cristina Oliveira Silva Ribeiro.
+[nome].
 
-Susana Maria Pinto Martins.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

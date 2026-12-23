@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Portaria n.º 1778/2001 (2.ª série). - Por portaria de 1 de Outubro de 2001 do GEN CEME, ingressou nos QP no serviço de material e foi promovida ao posto de alferes e de tenente, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, a seguinte militar:
 
-TEN AL (29301293) Sónia Marlene da Conceição Vala dos Santos, EMEL, 12,42.
+TEN AL ([número]) [nome], EMEL, 12,42.
 
 Conta a antiguidade no posto de alferes desde 1 de Outubro de 1999.
 

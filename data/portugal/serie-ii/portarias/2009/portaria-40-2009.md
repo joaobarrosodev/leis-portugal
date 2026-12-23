@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,65 +93,65 @@ Manda o Governo, pelo Ministro da Administração Interna, ao abrigo do disposto
 
 Infantaria:
 
-Alferes, 2020028, Carlos Alberto de Almeida Canatário.
+Alferes, [número], [nome].
 
-Alferes, 2020009, Ana Isa Vital Ribeiro.
+Alferes, [número], [nome].
 
-Alferes, 2020012, Adelino José Pereira da Silva.
+Alferes, [número], [nome].
 
-Alferes, 2010986, Davide Sílvio Rodrigues Baptista.
+Alferes, [número], [nome].
 
-Alferes, 2020031, Ana Patrícia Domingues Pereira.
+Alferes, [número], [nome].
 
-Alferes, 1980957, Bruno Miguel Carvalho dos Santos Faria.
+Alferes, [número], [nome].
 
-Alferes graduado tenente, 2020010, Francisco José Castro Martins.
+Alferes graduado tenente, [número], [nome].
 
-Alferes, 2020014, Francisco Maria Cayolla Murinelo Carreira.
+Alferes, [número], [nome].
 
-Alferes, 2020030, Júlio Miguel da Costa Machado.
+Alferes, [número], [nome].
 
-Alferes, 2010499, Bruno Miguel Fialho Cordeiro.
+Alferes, [número], [nome].
 
-Alferes, 2020016, Mário Viegas Martins.
+Alferes, [número], [nome].
 
-Alferes graduado tenente, 2020022, Nelson Garcia Jacinto.
+Alferes graduado tenente, [número], [nome].
 
-Alferes, 2020015, João Pedro Lopes Fernandes.
+Alferes, [número], [nome].
 
-Alferes, 2020017, Manuel José Teixeira Lages.
+Alferes, [número], [nome].
 
-Alferes, 2020029, Gonçalo João Mendes de Brito.
+Alferes, [número], [nome].
 
-Alferes, 2020020, Ruben Pereira Ferreira.
+Alferes, [número], [nome].
 
-Alferes, 2020024, Rui Miguel dos Santos Póvoa.
+Alferes, [número], [nome].
 
-Alferes, 2010990, Luís Carlos Gomes Caetano.
+Alferes, [número], [nome].
 
-Alferes, 2020023, Jorge Castelo Barbosa.
+Alferes, [número], [nome].
 
 Cavalaria:
 
-Alferes, 2000480, Bruno Miguel Rodrigues Esteves.
+Alferes, [número], [nome].
 
-Alferes, 2020026, Rita Alexandra Martins Baptista.
+Alferes, [número], [nome].
 
-Alferes, 2020013, David Ramos Gomes.
+Alferes, [número], [nome].
 
-Alferes, 2020018, Joni Hélder Gouveia Seabra Ferreira.
+Alferes, [número], [nome].
 
-Alferes, 2020025, Sérgio Alexandre Sousa Rodrigues.
+Alferes, [número], [nome].
 
 Administração militar:
 
-Alferes, 2020032, Frederico Gonçalo de Sousa Ferreira.
+Alferes, [número], [nome].
 
-Alferes, 2020033, Nuno Miguel Sousa Teixeira.
+Alferes, [número], [nome].
 
 Quadro técnico de pessoal e secretariado:
 
-Alferes, 1886164, Afonso Manuel Esteves de Andrade Pascoal.
+Alferes, [número], [nome].
 
 Estes oficiais contam a antiguidade relativa ao posto de capitão desde 1 de Outubro de 2008, data em que reuniram as condições de promoção previstas na alínea a) do n.º 1 do artigo 125.º, sendo-lhes devidos os vencimentos do novo posto desde a mesma data, nos termos do n.º 2 do artigo 133.º do referido Estatuto dos Militares da Guarda Nacional Republicana.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1386/2006
 
-Nos termos do n.º 1 do artigo 27.º e para os efeitos da alínea a) do n.º 1 do artigo 30.º, ambos dos Estatutos do ICP-ANACOM, publicados em anexo ao [Decreto-Lei n.º 309/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2001-576886), de 7 de Dezembro, o conselho de administração deliberou, em 27 de Julho de 2006, delegar no Dr. Fernando Manuel Carreiras, director financeiro e administrativo, os poderes necessários para outorgar os contratos em que o ICP-ANACOM seja parte, bem como as respectivas adendas contratuais, desde que, em qualquer dos casos, as minutas tenham sido previamente aprovadas pelas entidades competentes em razão da matéria e da correspondente despesa.
+Nos termos do n.º 1 do artigo 27.º e para os efeitos da alínea a) do n.º 1 do artigo 30.º, ambos dos Estatutos do ICP-ANACOM, publicados em anexo ao [Decreto-Lei n.º 309/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2001-576886), de 7 de Dezembro, o conselho de administração deliberou, em 27 de Julho de 2006, delegar no Dr. [nome], director financeiro e administrativo, os poderes necessários para outorgar os contratos em que o ICP-ANACOM seja parte, bem como as respectivas adendas contratuais, desde que, em qualquer dos casos, as minutas tenham sido previamente aprovadas pelas entidades competentes em razão da matéria e da correspondente despesa.
 
 20 de Setembro de 2006. - O Presidente do Conselho de Administração, José Amado da Silva.

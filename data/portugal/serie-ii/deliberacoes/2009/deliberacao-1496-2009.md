@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Álvaro Joaquim Gomes Pedro, Presidente da Câmara Municipal de Alenquer, torna pública, nos termos e para os efeitos previstos n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, a deliberação tomada pela Câmara Municipal em reunião ordinária, de 13 de Abril de 2009, do teor seguinte:
 
-«15 - Empreitada da Obra de "Construção da Escola Básica do 1.º Ciclo e Jardim de Infância de Cabanas de Torres - Informação número 74, datada de 7 do corrente mês de Abril, do Director do Departamento de Fomento e Serviços Urbanos, Joaquim António Rodrigues Pereira, do seguinte teor:
+«15 - Empreitada da Obra de "Construção da Escola Básica do 1.º Ciclo e Jardim de Infância de Cabanas de Torres - Informação número 74, datada de 7 do corrente mês de Abril, do Director do Departamento de Fomento e Serviços Urbanos, [nome], do seguinte teor:
 
 Como é do conhecimento do Senhor Presidente, e na prossecução dos objectivos estratégicos espelhados na Carta Educativa do Concelho de Alenquer, foi no pretérito ano de 2008, adjudicada à firma AMBIMPACTO - Consultores de Engenharia e Ambiente, Lda., a elaboração do projecto de construção da Escola Básica do 1.º Ciclo e Jardim de Infância de Cabanas de Torres.
 
@@ -114,11 +116,11 @@ Costa & Carvalho, S. A.;
 
 Paulo & Filhos, S. A.;
 
-Construções Pragosa, S. A.;
+[nome], S. A.;
 
 BOSOGOL - Construções e Obras Públicas, S. A.;
 
-Sociedade de Construções José Coutinho, S. A.
+Sociedade de Construções [nome], S. A.
 
 3 - Ofício Convite e Caderno de Encargos
 
@@ -152,9 +154,9 @@ a) Abrir concurso para a execução da obra, adoptando o procedimento de Ajuste 
 
 b) Aprovar as peças do procedimento referidas na alínea a) do número 1 do artigo 40.º do Código da Contratação Pública, de cada uma das quais um exemplar, depois de devidamente rubricado em todas as folhas pelos membros presentes, ficará arquivado na pasta anexa a este livro de actas, por analogia com o permitido pelo artigo 5.º do Decreto-Lei número 45362, de 21 de Novembro de 1963, na redacção dada pelo Decreto-Lei número 334/82, de 19 de Agosto;
 
-c) Designar, nos termos do número 1 do artigo 67.º do citado Código, para júri do concurso, os Srs. Jorge Manuel da Cunha Mendes Riso, vereador, que presidirá, Joaquim António Rodrigues Pereira, Director do Departamento de Fomento e Serviços Urbanos, e Bruno Miguel Carvalho Ribeiro, Eduardo Gavino Silva e Sousa, Técnicos Superiores e Maria Alexandra Reis Subtil, Jurista.
+c) Designar, nos termos do número 1 do artigo 67.º do citado Código, para júri do concurso, os Srs. Jorge Manuel da Cunha Mendes Riso, vereador, que presidirá, [nome], Director do Departamento de Fomento e Serviços Urbanos, e [nome], [nome], Técnicos Superiores e [nome], Jurista.
 
-O Director do Departamento de Fomento e Serviços Urbanos substituirá o Presidente do Júri nas suas faltas e impedimentos, sendo os restantes membros substituídos pelos Srs. Luís Fernando Martins Rema, vereador, e Maria Emília Lima Henriques, Técnica Superior.
+O Director do Departamento de Fomento e Serviços Urbanos substituirá o Presidente do Júri nas suas faltas e impedimentos, sendo os restantes membros substituídos pelos Srs. Luís Fernando Martins Rema, vereador, e [nome], Técnica Superior.
 
 d) Ao abrigo do número 2 do artigo 69.º do referido Código, delegar competência no júri do procedimento para:
 

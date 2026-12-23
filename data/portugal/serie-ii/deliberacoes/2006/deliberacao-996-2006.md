@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 996/2006
 
-A firma Merck Sharp & Dohme, Lda., titular da autorização de introdução no mercado (AIM) do medicamento:
+A firma [nome] & Dohme, Lda., titular da autorização de introdução no mercado (AIM) do medicamento:
 
 Pepcid, Comprimido Revestido a 10 mg, concedida em 11 de Maio de 2001, consubstanciada na autorização com os registos n.os 3587789, 3587888, 3587987 e 3588084;
 

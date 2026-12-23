@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,17 +87,17 @@ validation:
 
 Declaração de rectificação n.º 2442/2009
 
-Por ter saído com inexactidão, rectifica-se o despacho (extracto) n.º 18279/2009, publicado no Diário da República, 2.ª série, n.º 151, de 6 de Agosto de 2009.Assim, onde se lê «Assistente Operacional, José Manuel Ribeiro da Silva - na posição remuneratória 2, nível remuneratório Assistente Operacional, José Ribeiro Pinto - na posição remuneratória 7, nível remuneratório 7;» deverá ler-se:
+Por ter saído com inexactidão, rectifica-se o despacho (extracto) n.º 18279/2009, publicado no Diário da República, 2.ª série, n.º 151, de 6 de Agosto de 2009.Assim, onde se lê «Assistente Operacional, [nome] - na posição remuneratória 2, nível remuneratório Assistente Operacional, [nome] - na posição remuneratória 7, nível remuneratório 7;» deverá ler-se:
 
-«Assistente operacional José Manuel Ribeiro da Silva - na posição remuneratória 2, nível remuneratório 2;
+«Assistente operacional [nome] - na posição remuneratória 2, nível remuneratório 2;
 
-Coordenador operacional Manuel Domingues de Sá - na posição remuneratória 2, nível remuneratório 9;
+Coordenador operacional [nome] - na posição remuneratória 2, nível remuneratório 9;
 
-Coordenador operacional, Ricardo Leite da Cunha - na posição remuneratória 2, nível remuneratório 9;
+Coordenador operacional, [nome] - na posição remuneratória 2, nível remuneratório 9;
 
-Assistente técnica Prudência Amélia da Cunha Alvim Pinheiro - na posição remuneratória 3, nível remuneratório 8;
+Assistente técnica [nome] - na posição remuneratória 3, nível remuneratório 8;
 
-Assistente operacional José Ribeiro Pinto - na posição remuneratória 7, nível remuneratório 7;»
+Assistente operacional [nome] - na posição remuneratória 7, nível remuneratório 7;»
 
 28 de Setembro de 2009. - O Administrador para a Acção Social, Carlos Duarte Oliveira e Silva.
 

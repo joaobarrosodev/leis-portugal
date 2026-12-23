@@ -4,8 +4,8 @@ id: pt:dre:123324278:por
 title: Portaria n.º 433-A/2019
 short_title: null
 summary: Autoriza a Infraestruturas de Portugal, S. A., a proceder à repartição de encargos relativos ao contrato da «Linha
-  da Beira Alta - Troço Guarda/Vilar Formoso - Subtroço 3.1, Prestação de Serviços de Assessoria, Fiscalização e Coordenação
-  de Segurança em Obra relativa à Empreitada Geral de Modernização do Troço Guarda/Vilar Formoso - 1.ª Fase»
+  da Beira Alta - Troço Guarda/[nome] - Subtroço 3.1, Prestação de Serviços de Assessoria, Fiscalização e Coordenação de Segurança
+  em Obra relativa à Empreitada Geral de Modernização do Troço Guarda/[nome] - 1.ª Fase»
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Portaria n.º 433-A/2019
 
-Considerando que a Infraestruturas de Portugal, S. A., lançou um procedimento para a «Linha da Beira Alta - Troço Guarda/Vilar Formoso - Subtroço 3.1, Prestação de Serviços de Assessoria, Fiscalização e Coordenação de Segurança em Obra relativa à Empreitada Geral de Modernização do Troço Guarda/Vilar Formoso - 1.ª Fase».
+Considerando que a Infraestruturas de Portugal, S. A., lançou um procedimento para a «Linha da Beira Alta - Troço Guarda/[nome] - Subtroço 3.1, Prestação de Serviços de Assessoria, Fiscalização e Coordenação de Segurança em Obra relativa à Empreitada Geral de Modernização do Troço Guarda/[nome] - 1.ª Fase».
 
 Tendo sido efetuada a publicação da autorização plurianual pela [Portaria n.º 409/2018](https://diariodarepublica.pt/dr/detalhe/portaria/409-2018-116027819), publicada, no Diário da República, 2.ª série, n.º 156, de 14 de agosto, e dado o espaço temporal que mediou entre a data do pedido e a data publicação, o planeamento inicialmente proposto veio a revelar-se desajustado, tornando-se, assim, necessária esta nova aprovação.
 
@@ -112,13 +114,13 @@ Considerando que nos termos do n.º 4 do artigo 2.º da LEO, na redação da [Le
 
 Considerando que as Entidades Públicas Reclassificadas (EPR) a que se refere o n.º 5 do artigo 2.º da LEO integram o Orçamento do Estado, tendo sido listadas no Anexo I da Circular, Série A, n.º 1367, de 1 de agosto de 2011, da Direção-Geral do Orçamento, encontrando-se integradas no mesmo Orçamento do Estado como serviços e fundos autónomos nos respetivos ministérios de tutela e considerando que a Infraestruturas de Portugal, S. A., é uma das EPR que consta dessa lista;
 
-Considerando que a «Linha da Beira Alta - Troço Guarda/Vilar Formoso - Subtroço 3.1, Prestação de Serviços de Assessoria, Fiscalização e Coordenação de Segurança em Obra relativa à Empreitada Geral de Modernização do Troço Guarda/Vilar Formoso - 1.ª Fase», tem execução financeira plurianual, torna-se necessário a autorização dos Ministros das Finanças e das Infraestruturas e da Habitação.
+Considerando que a «Linha da Beira Alta - Troço Guarda/[nome] - Subtroço 3.1, Prestação de Serviços de Assessoria, Fiscalização e Coordenação de Segurança em Obra relativa à Empreitada Geral de Modernização do Troço Guarda/[nome] - 1.ª Fase», tem execução financeira plurianual, torna-se necessário a autorização dos Ministros das Finanças e das Infraestruturas e da Habitação.
 
 Considerando que o procedimento em causa tem um preço contratual de (euro) 785.700,00, a que acresce IVA à taxa legal em vigor.
 
 Nestes termos, e em conformidade com o disposto nos termos conjugados da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e do n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, manda o Governo, pelos Secretários de Estado do Orçamento e das Infraestruturas, ao abrigo da competência delegada, o seguinte:
 
-1 - Fica a Infraestruturas de Portugal, S. A. autorizada a proceder à repartição de Encargos relativos ao contrato da «Linha da Beira Alta - Troço Guarda/Vilar Formoso - Subtroço 3.1, Prestação de Serviços de Assessoria, Fiscalização e Coordenação de Segurança em Obra relativa à Empreitada Geral de Modernização do Troço Guarda/Vilar Formoso - 1.ª Fase», até ao montante global de (euro) 785.700,00, ao qual acresce IVA à taxa legal em vigor, na condição de ter financiamento europeu com candidatura aprovada e sujeita a contrapartida nacional máxima de (euro) 260.000,00, a que acresce IVA.
+1 - Fica a Infraestruturas de Portugal, S. A. autorizada a proceder à repartição de Encargos relativos ao contrato da «Linha da Beira Alta - Troço Guarda/[nome] - Subtroço 3.1, Prestação de Serviços de Assessoria, Fiscalização e Coordenação de Segurança em Obra relativa à Empreitada Geral de Modernização do Troço Guarda/[nome] - 1.ª Fase», até ao montante global de (euro) 785.700,00, ao qual acresce IVA à taxa legal em vigor, na condição de ter financiamento europeu com candidatura aprovada e sujeita a contrapartida nacional máxima de (euro) 260.000,00, a que acresce IVA.
 
 2 - Os encargos orçamentais decorrentes da execução do contrato acima referido são reescalonados da seguinte forma, não podendo exceder estes valores em cada ano económico:
 

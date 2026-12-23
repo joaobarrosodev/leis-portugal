@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Declaração n.º 26/2003 (2.ª série). - Para efeitos do disposto no [Decreto-
 
 1) O estudo prévio do sublanço IC 1 - Riba de Âncora-Caminha foi aprovado por despacho do presidente do conselho de administração do IEP em 20 de Dezembro de 2002.
 
-2) O referido estudo prévio estará patente para consulta, durante 30 dias, no Euroscut Norte - Sociedade Concessionária da SCUT Norte Litoral, S. A.
+2) O referido estudo prévio estará patente para consulta, durante 30 dias, no [nome] - Sociedade Concessionária da [nome], S. A.
 
 2 de Janeiro de 2003. - Pelo Presidente do Conselho de Administração, o Vice-Presidente, João Sousa Marques.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,4 +92,4 @@ Por deliberação do Conselho de Administração do Hospital Central de Faro de 
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/07/141000000/3270232702.pdf)
 
-11 de Julho de 2008. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+11 de Julho de 2008. - A Técnica Superior de Recursos Humanos, [nome].

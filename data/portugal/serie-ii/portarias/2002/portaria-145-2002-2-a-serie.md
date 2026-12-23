@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,10 +99,10 @@ validation:
 
 Portaria n.º 145/2002 (2.ª série). - Por portaria de 18 de Dezembro de 2001 do GEN CEME, foi graduado no posto de major, nos termos da alínea c) do n.º 1 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), de 26 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444), de 6 de Março, o seguinte oficial:
 
-CAP GRAD SAR, 07062883, Arménio Gaspar de Almeida.
+CAP GRAD SAR, [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 4 de Dezembro de 2001, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do MAJ GRAD SAR, 01860081, Rui Carlos Antunes Almeida Lopes.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do MAJ GRAD SAR, [número], [nome].
 
 27 de Dezembro de 2001. - O Chefe da Repartição, José Caetano de Almeida e Sousa, COR ART.

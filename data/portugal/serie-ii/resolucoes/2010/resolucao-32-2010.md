@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,6 +135,6 @@ Assim, nos termos da citada norma da lei de Bases de Protecção Civil e no resp
 
 Os referidos Planos Municipais de Emergência de Protecção Civil entram em vigor no primeiro dia útil seguinte à publicação da presente Resolução no Diário da República, nos termos do n.º 12 do artigo 4.º da [Resolução n.º 25/2008](https://diariodarepublica.pt/dr/detalhe/resolucao/25-2008-3086255) de 18 de Julho, da Comissão Nacional de Protecção Civil.
 
-20 de Outubro de 2010. - Pelo Presidente da Comissão Nacional de Protecção Civil, o Secretário de Estado da Protecção Civil, Vasco Franco.
+20 de Outubro de 2010. - Pelo Presidente da Comissão Nacional de Protecção Civil, o Secretário de Estado da Protecção Civil, [nome].
 
 204018412

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ A Capela de Nossa Senhora da Alegria fica localizada no cimo do Outeiro do Castr
 
 A Capela de São Pedro localizada na freguesia de Almalaguês, em frente ao cruzeiro e perto do Largo do Adro, onde se situam o edifício da casa paroquial, o coreto e a igreja paroquial, é uma construção do início do século xviii, de carácter regionalista, mas com interesse, porque eivada de certo eruditismo de influência maneirista que lhe transmite graciosidade.
 
-A Casa da família do desembargador Taborda, constituída pela área residencial e pela capela anexa ao lado esquerdo, fica situada em Mouronho, que pertenceu efectivamente à família da mulher do desembargador Taborda, D. Margarida Lemos, 12.ª Morgada de Mouronho, descendente dos Albuquerques da Beira, é um imóvel que sobressai no aglomerado urbano em que se insere, quer em termos arquitectónicos e artísticos, quer a nível sócio-económico.
+A Casa da família do desembargador Taborda, constituída pela área residencial e pela capela anexa ao lado esquerdo, fica situada em Mouronho, que pertenceu efectivamente à família da mulher do desembargador Taborda, [nome], 12.ª Morgada de Mouronho, descendente dos Albuquerques da Beira, é um imóvel que sobressai no aglomerado urbano em que se insere, quer em termos arquitectónicos e artísticos, quer a nível sócio-económico.
 
 Foram cumpridos os procedimentos de audição de todos os interessados previstos no artigo 27.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, bem como nos artigos 100.º e seguintes do Código do Procedimento Administrativo e efectuadas as consultas públicas previstas no [Decreto-Lei n.º 181/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-1970-225986), de 28 de Abril.
 
@@ -168,7 +170,7 @@ A zona especial de protecção definida, em que se teve em atenção, o contexto
 
 O imóvel designado por Casa da família do desembargador Taborda, constituído pela área residencial e pela capela anexa ao lado esquerdo, fica situado em Mouronho (caminho para Alvoeira), freguesia de Mouronho, concelho de Tábua.
 
-Este imóvel, que pertenceu efectivamente à família da mulher do desembargador Taborda, D. Margarida Lemos, 12.ª Morgada de Mouronho, descendente dos Albuquerques da Beira, foi vendido à actual proprietária, em conjunto com os terrenos circundantes, pelo filho, 13.º Morgado de Mouronho.
+Este imóvel, que pertenceu efectivamente à família da mulher do desembargador Taborda, [nome], 12.ª Morgada de Mouronho, descendente dos Albuquerques da Beira, foi vendido à actual proprietária, em conjunto com os terrenos circundantes, pelo filho, 13.º [nome].
 
 Trata-se de um imóvel que sobressai no aglomerado urbano em que se insere, quer em termos arquitectónicos e artísticos, quer a nível sócio-económico. Para além de ter pertencido aos Morgados de Mouronho, e de, em tempos, ter empregado grande número de trabalhadores agrícolas nas terras da família, o acordo efectuado entre os Morgados de Mouronho e a Companhia Eléctrica das Beiras, para exploração de um dique localizado nessas propriedades, para central eléctrica, permitiu que, ao invés das habituais lareiras e fogões utilizados para aquecimento neste tipo de casas, fosse desde então utilizada a electricidade, que, pelo referido acordo, era gratuita.
 

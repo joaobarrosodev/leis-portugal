@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -216,7 +218,7 @@ As cadeiras devem ser do tipo Arcalo, Gonçalo, em tubo dobrado e chapa de aço,
 
 ###### Artigo 12.º — Chapéus-de-sol
 
-Os chapéus-de-sol devem ser colectivos, do tipo Bahama Jumbrella quadrangulares, de 4,5 m x 4,5 m, com prumo central em alumínio com diâmetro de 80 mm, sem sanefa, em polyester revestido a acrílico impermeável em cor clara e base para chumbar e não podendo ter qualquer suporte de publicidade.
+Os chapéus-de-sol devem ser colectivos, do tipo [nome] quadrangulares, de 4,5 m x 4,5 m, com prumo central em alumínio com diâmetro de 80 mm, sem sanefa, em polyester revestido a acrílico impermeável em cor clara e base para chumbar e não podendo ter qualquer suporte de publicidade.
 
 ###### Artigo 13.º — Papeleiras
 

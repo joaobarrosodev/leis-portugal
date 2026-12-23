@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1170049800:por
 title: Deliberação n.º 1062/2026
 short_title: null
-summary: Designa, em regime de substituição, Francisco Manuel Ascenção Marta para o cargo de diretor da Unidade de Desenvolvimento,
-  Inclusão e Transformação Educativa.
+summary: Designa, em regime de substituição, [nome] para o cargo de diretor da Unidade de Desenvolvimento, Inclusão e Transformação
+  Educativa.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ A [Deliberação n.º 831/2026](https://diariodarepublica.pt/dr/detalhe/delibera
 
 De acordo com o n.º 2 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., os diretores das unidades dos Serviços Centrais são titulares de cargos de direção intermédia de 2.º grau.
 
-Considerando que o cargo de Diretor da Unidade de Desenvolvimento, Inclusão e Transformação Educativa se encontra vago e que Francisco Manuel Ascenção Marta reúne os requisitos legais exigidos para o respetivo provimento, o Conselho Diretivo, em reunião de 13 de agosto de 2026, deliberou, ao abrigo do n.º 1 do artigo 27.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, designá-lo, em regime de substituição, para o cargo de Diretor da Unidade de Desenvolvimento, Inclusão e Transformação Educativa, cargo de direção intermédia de 2.º grau, com efeitos a 1 de setembro de 2026.
+Considerando que o cargo de Diretor da Unidade de Desenvolvimento, Inclusão e Transformação Educativa se encontra vago e que [nome] reúne os requisitos legais exigidos para o respetivo provimento, o Conselho Diretivo, em reunião de 13 de agosto de 2026, deliberou, ao abrigo do n.º 1 do artigo 27.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, designá-lo, em regime de substituição, para o cargo de Diretor da Unidade de Desenvolvimento, Inclusão e Transformação Educativa, cargo de direção intermédia de 2.º grau, com efeitos a 1 de setembro de 2026.
 
 O designado fica autorizado a optar pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem, nos termos legalmente aplicáveis.
 
@@ -111,42 +113,6 @@ A presente designação é acompanhada da nota curricular do designado, que se p
 
 ## ANEXO — Nota curricular
 
-1 - Dados pessoais
-
-Nome: Francisco Manuel Ascenção Marta.
-
-2 - Habilitações académicas
-
-Licenciatura em Educação Física, ramo de Educação Especial e Reabilitação, pela Faculdade de Motricidade Humana, concluída em 1990, com a classificação final de 15 valores.
-
-Profissionalização em Serviço pelo Instituto Politécnico de Santarém, concluída em 1995, com a classificação final de 16,3 valores.
-
-3 - Experiência profissional
-
-Desde 2025 - Coordenador da Equipa Multidisciplinar para a Transformação e Inovação Técnico-Pedagógica (EMTI), da Casa Pia de Lisboa, I. P.
-
-2021-2025 - Apoio à Coordenação da Escola de Segunda Oportunidade de Sintra.
-
-2019-2021 - Diretor-Geral do Centro Doutor João dos Santos - Casa da Praia (IPSS).
-
-2017-2019 - Consultor do Programa Nacional para a Saúde Mental, da Direção-Geral da Saúde, no Programa de Competências Socioemocionais em Meio Escolar.
-
-2016-2019 - Coordenador da Supervisão das Casas de Acolhimento da Casa Pia de Lisboa, através da Associação Pensamento Vivo.
-
-2015 - Presidente da Direção da Associação Pensamento Vivo.
-
-2008-2012 - Exercício de funções de coordenação de projetos e equipas multidisciplinares no Programa para a Inclusão e Cidadania (PIEC) e projetos associados.
-
-1988-2008 - Percurso técnico, pedagógico e de coordenação, incluindo funções docentes, de psicomotricidade e de coordenação de projetos.
-
-Ingressou na carreira docente em 10 de outubro de 1988, dispondo de mais de 30 anos de experiência profissional nas áreas da educação, educação especial e inclusão.
-
-4 - Formação e outras atividades relevantes
-
-Formador certificado, integrando a bolsa de formadores da Novafoco e do Centro de Formação Calvet de Magalhães.
-
-Docente responsável pela ação de formação creditada «Saúde Mental em Contexto Escolar».
-
-Coautor do manual «Saúde Mental em Saúde Escolar - Manual para Promoção de Competências Socioemocionais em Meio Escolar».
+[…]
 
 320037251

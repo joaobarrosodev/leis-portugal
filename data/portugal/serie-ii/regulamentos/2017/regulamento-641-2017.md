@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ As alterações demográficas em Portugal, desde os anos 60/70, demonstram um cl
 
 Mais de 1,2 milhões de idosos em Portugal, vivem sozinhos ou em companhia de outros idosos - dados revelados pelo Instituto Nacional de Estatística (INE) - mostra-nos que a solidão e problemas económicos, são identificados como os principais fatores que atingem esta população. Segundo os resultados dos Censos de 2011, no Concelho de Braga, residiam cerca de 23 894 pessoas com idades iguais ou superiores a 65 anos. Estes valores representam um relevante acréscimo de idosos residentes no concelho na ordem dos 34,5 %.
 
-O Município tem vindo a desenvolver, desde 2012, em parceria com a Escola Superior de Educação do Instituto Politécnico de Viana do Castelo (IPVC) a avaliação gerontológica multidimensional dos idosos a residir no domicílio, respeitando a distribuição por subgrupo etário e género em cada em freguesia, com vista a reunir evidências para a elaboração do Plano Gerontológico concelhio. Até ao momento foram avaliados 305 idosos pertencentes às freguesias da zona urbana da cidade (União Sé, Cividade, S. João do Souto e Maximinos; S. Lázaro; S. Vicente; S. Vitor) e das freguesias semi-urbanas (União de Freguesias de Real, Dume e Semelhe; Gondizalves; Mire de Tibães).
+O Município tem vindo a desenvolver, desde 2012, em parceria com a Escola Superior de Educação do Instituto Politécnico de Viana do Castelo (IPVC) a avaliação gerontológica multidimensional dos idosos a residir no domicílio, respeitando a distribuição por subgrupo etário e género em cada em freguesia, com vista a reunir evidências para a elaboração do Plano Gerontológico concelhio. Até ao momento foram avaliados 305 idosos pertencentes às freguesias da zona urbana da cidade (União Sé, Cividade, S. João do Souto e Maximinos; [nome]; S. Vicente; S. Vitor) e das freguesias semi-urbanas (União de Freguesias de Real, Dume e Semelhe; Gondizalves; Mire de Tibães).
 
 A análise dos resultados obtidos permite traçar um perfil gerontológico do idoso do concelho de Braga.
 

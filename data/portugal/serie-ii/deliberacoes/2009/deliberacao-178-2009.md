@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 30.12.2008:
 
-Elisabete Maria Vicente Vieira e Adélia Martins Fernandes do Rosário, Assistentes Administrativas Principais do Quadro deste Hospital - nomeadas após concurso interno de acesso limitado Assistentes Administrativas Especialistas, escalão 1, índice 269, ficando exoneradas da categoria anterior à data da aceitação.
+[nome], Assistentes Administrativas Principais do Quadro deste Hospital - nomeadas após concurso interno de acesso limitado Assistentes Administrativas Especialistas, escalão 1, índice 269, ficando exoneradas da categoria anterior à data da aceitação.
 
 (Isento de fiscalização prévia do TC)
 
-31 de Dezembro de 2008. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+31 de Dezembro de 2008. - A Técnica Superior de Recursos Humanos, [nome].

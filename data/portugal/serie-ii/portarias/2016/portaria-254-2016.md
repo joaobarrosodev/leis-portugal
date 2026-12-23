@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ validation:
 
 # Portaria n.º 254/2016
 
-O Santuário de Nossa Senhora da Abadia, implantado numa encosta da Serra do Gerês, é constituído por um conjunto de estruturas perfeitamente integradas no seu contexto natural, compondo um percurso ascendente de peregrinação mediado pela imponente igreja. O santuário organiza-se em função de um terreiro a meia encosta, onde se situam o templo e os edifícios dos quartéis ou pousadas de romeiros, por diversas capelas, em cotas sucessivas, sete das quais da invocação da Paixão de Cristo e oito dedicadas à Vida da Virgem, e por uma série de construções integradas na via-sacra que termina no adro da igreja, como um cruzeiro que remata o percurso, e ainda algumas pontes, grutas e fontanários.
+O Santuário de Nossa Senhora da Abadia, implantado numa encosta da Serra do Gerês, é constituído por um conjunto de estruturas perfeitamente integradas no seu contexto natural, compondo um percurso ascendente de peregrinação mediado pela imponente igreja. O santuário organiza-se em função de um terreiro a meia encosta, onde se situam o templo e os edifícios dos quartéis ou pousadas de romeiros, por diversas capelas, em cotas sucessivas, sete das quais da invocação da [nome] e oito dedicadas à Vida da Virgem, e por uma série de construções integradas na via-sacra que termina no adro da igreja, como um cruzeiro que remata o percurso, e ainda algumas pontes, grutas e fontanários.
 
 Antecedendo a igreja, as acomodações dos peregrinos distribuem-se em dois corpos longitudinais, abertos por arcaria de volta perfeita no piso térreo e por colunata no superior, ao qual se acede por escadaria de cantaria. O templo, de grandes dimensões, foi erguido em substituição de uma ermida original, e, tal como o complexo que hoje conhecemos, remonta ao século XVIII. A austeridade do exterior contrasta com o dinamismo da decoração do interior, onde se destaca a talha rococó, dourada e policromada, compondo um programa artístico centralizado na imagem da padroeira.
 
-As capelinhas de peregrinação dedicadas à Virgem, de planta centralizada e rica decoração tardobarroca, guardam ricos fundos decorativos e esculturas policromadas sobredimensionadas e de grande efeito cénico, que recriam cenas marianas e da infância de Jesus. As capelas da Paixão de Cristo são, por contraste, singelos edifícios de planta quadrangular e telhado de duas águas, sendo as esculturas enquadradas por cenários igualmente modestos.
+As capelinhas de peregrinação dedicadas à Virgem, de planta centralizada e rica decoração tardobarroca, guardam ricos fundos decorativos e esculturas policromadas sobredimensionadas e de grande efeito cénico, que recriam cenas marianas e da infância de Jesus. As capelas da [nome] são, por contraste, singelos edifícios de planta quadrangular e telhado de duas águas, sendo as esculturas enquadradas por cenários igualmente modestos.
 
 O conjunto artístico e arquitetónico configura, na sua singular relação com a envolvente de grande valor simbólico e paisagístico, um autêntico sacro-monte, que continua a atrair muitos devotos, e é sede de romaria anual.
 

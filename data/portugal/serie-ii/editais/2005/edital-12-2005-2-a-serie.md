@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,18 +180,18 @@ em que C representa a classificação final, CC representa o curriculum científ
 
 12 - O júri, designado pelo conselho científico do Instituto Superior de Engenharia de Coimbra, terá a seguinte composição:
 
-Presidente - Doutora Maria Nazaré Coelho Marques Pinheiro, professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Presidente - Doutora [nome], professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
 Vogais efectivos:
 
-Doutor Manuel Carlos Andrade Ramos, professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Doutor [nome], professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
-Doutor Belmiro Pereira Mota Duarte, professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Doutor [nome], professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
 Vogais suplentes:
 
-Licenciado Jorge da Silva Mariano, professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Licenciado [nome], professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
-Mestre Maria Cidália Estrela Rosa, professora-adjunta do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Mestre [nome], professora-adjunta do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
 14 de Dezembro de 2004. - O Presidente, José Manuel Torres Farinha.

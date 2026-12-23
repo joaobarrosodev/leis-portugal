@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 30/2002 (2.ª série)
 
-Edital n.º 30/2002 (2.ª série). - O Dr. Fernando Manuel da Silva Rebelo, professor catedrático da Faculdade de Letras da Universidade de Coimbra, reitor da mesma Universidade, faz saber que, perante esta Reitoria, pelo prazo de 30 dias a contar do dia imediato ao da publicação do presente extracto de edital no Diário da República, está aberto concurso de provas documentais para uma vaga de professor catedrático do 7.º grupo da Faculdade de Medicina desta Universidade, nos termos dos artigos 37.º a 52.º do Estatuto da Carreira Docente Universitária, anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e demais legislação vigente.
+Edital n.º 30/2002 (2.ª série). - O Dr. [nome], professor catedrático da Faculdade de Letras da Universidade de Coimbra, reitor da mesma Universidade, faz saber que, perante esta Reitoria, pelo prazo de 30 dias a contar do dia imediato ao da publicação do presente extracto de edital no Diário da República, está aberto concurso de provas documentais para uma vaga de professor catedrático do 7.º grupo da Faculdade de Medicina desta Universidade, nos termos dos artigos 37.º a 52.º do Estatuto da Carreira Docente Universitária, anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e demais legislação vigente.
 
 O despacho conjunto n.º 373/2000, de 31 de Março, do Ministro da Reforma do Estado e da Administração Pública e da Ministra da Igualdade, determina a obrigatoriedade de nos concursos de ingresso e acesso se proceder à seguinte menção: "Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação."
 

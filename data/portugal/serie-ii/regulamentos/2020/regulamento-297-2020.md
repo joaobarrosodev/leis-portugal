@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -199,7 +201,7 @@ h) O Diretor da Escola Secundária Dr. Augusto César da Silva Ferreira ou seu r
 
 i) O Diretor do Agrupamento de Escolas Marinhas do Sal ou seu representante;
 
-j) O Diretor do Agrupamento de Escolas Fernando Casimiro Pereira da Silva ou seu representante;
+j) O Diretor do Agrupamento de Escolas [nome] ou seu representante;
 
 k) O Diretor da Escola Profissional de Rio Maior ou seu representante;
 

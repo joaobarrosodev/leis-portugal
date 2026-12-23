@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -306,7 +308,7 @@ e) A data de emissão.
 
 1 - A emissão das licenças referidas no artigo 1.º deste Regulamento pode ficar condicionada a parecer de uma comissão técnica de vistorias.
 
-2 - São designadas para membros efectivos da comissão técnica de vistorias, o delegado municipal de espectáculos, um representante da Divisão de Planeamento e Gestão Urbana, um representante dos Bombeiros Voluntários de Mira e, eventualmente, um representante da autoridade sanitária.
+2 - São designadas para membros efectivos da comissão técnica de vistorias, o delegado municipal de espectáculos, um representante da Divisão de Planeamento e Gestão Urbana, um representante dos Bombeiros Voluntários [nome] e, eventualmente, um representante da autoridade sanitária.
 
 ### CAPÍTULO III — Fiscalizações e sanções
 

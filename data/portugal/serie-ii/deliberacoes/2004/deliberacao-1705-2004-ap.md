@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1705/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 16 de Julho de 2004:
 
-Edmundo Augusto dos Santos Amaral - autorizada a renovação de um contrato de trabalho a termo certo como enfermeiro a exercer funções no Centro de Saúde de Carregal do Sal, pelo período de três meses, a partir de 26 de Agosto de 2004.
+[nome] - autorizada a renovação de um contrato de trabalho a termo certo como enfermeiro a exercer funções no Centro de Saúde de Carregal do Sal, pelo período de três meses, a partir de 26 de Agosto de 2004.
 
 3 de Agosto de 2004. - O Coordenador, José Manuel Henriques Mota de Faria.

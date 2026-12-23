@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Ao abrigo do disposto no artigo 11.º do Regulamento de Publicação de Atos no 
 
 No n.º 11 da [Deliberação n.º 499/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/499-2025-913781393), de 4 de abril, onde se lê:
 
-«11 - A presente deliberação produz efeitos imediatos, considerando-se ratificados todos os atos praticados no âmbito dos poderes ora delegados e subdelegados, desde 26 de julho de 2024 pelo vogal do Conselho Diretivo Prof. Doutor José Manuel Godinho Calado e desde 17 de fevereiro de 2025, pelos vogais do Conselho Diretivo Dr. Paulo Jorge Farinha Luís, Dr. Carlos Alberto Marcelino de Albuquerque e Eng. Carlos Augusto Caimoto Amaral Ludovico.»
+«11 - A presente deliberação produz efeitos imediatos, considerando-se ratificados todos os atos praticados no âmbito dos poderes ora delegados e subdelegados, desde 26 de julho de 2024 pelo vogal do Conselho Diretivo Prof. [nome] e desde 17 de fevereiro de 2025, pelos vogais do Conselho Diretivo Dr. [nome], Dr. [nome]. [nome].»
 
 deve ler-se:
 
-«11 - A presente deliberação produz efeitos imediatos, considerando-se ratificados todos os atos praticados no âmbito dos poderes ora delegados e subdelegados, desde 26 de julho de 2024 pelo vogal do Conselho Diretivo Prof. Doutor José Manuel Godinho Calado e desde 17 de fevereiro de 2025, pelos vogais do Conselho Diretivo Eng. Nuno Miguel Figueiredo e Silva de Sousa Sequeira Gama, Dr. Paulo Jorge Farinha Luís, Dr. Carlos Alberto Marcelino de Albuquerque e Eng. Carlos Augusto Caimoto Amaral Ludovico.»
+«11 - A presente deliberação produz efeitos imediatos, considerando-se ratificados todos os atos praticados no âmbito dos poderes ora delegados e subdelegados, desde 26 de julho de 2024 pelo vogal do Conselho Diretivo Prof. [nome] e desde 17 de fevereiro de 2025, pelos vogais do Conselho Diretivo Eng. [nome], Dr. [nome], Dr. [nome]. [nome].»
 
 6 de maio de 2025. - O Presidente do Conselho Diretivo, Nuno Banza.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,14 +102,14 @@ Quadro de oficiais ENGAED:
 
 Tenente-coronel:
 
-MAJ ENGAED ADCN (079259-E) Pedro Miguel Portela Ferreira da Costa, SACLANT.
+MAJ ENGAED ADCN ([número]) [nome], SACLANT.
 
-MAJ ENGAED Q (077207-A) Joaquim João da Cruz Salvado, GEAFA.
+MAJ ENGAED Q ([número]) [nome], GEAFA.
 
-O primeiro destes oficiais mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ENGAED (035204-H) António Maria Bruno da Silva Carmo, verificada em 24 de Agosto de 2004.
+O primeiro destes oficiais mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ENGAED ([número]) [nome], verificada em 24 de Agosto de 2004.
 
 Contam a antiguidade e os efeitos administrativos desde 24 de Agosto de 2004.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-24 de Agosto de 2004. - O Chefe do Estado-Maior da Força Aérea, em exercício de funções, Hélder Bernardo Rocha Martins, TGEN/PILAV.
+24 de Agosto de 2004. - O Chefe do Estado-Maior da Força Aérea, em exercício de funções, [nome], TGEN/PILAV.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,11 +135,11 @@ deve ler-se:
 
 5. c. (4) A classificação da avaliação curricular e da entrevista é da responsabilidade de um júri constituído por três oficiais/quadros especialistas, composto pelos seguintes elementos:
 
-Presidente: MAJ/TS/129552-H Ana Isabel Antunes Barata Martins (EMFA/DIVREC);
+Presidente: MAJ/TS/[número] [nome] (EMFA/DIVREC);
 
-Vogal: TEN/MEDDENT/140197-B Áurea Sofia Cintra Agostinho Antunes (DS);
+Vogal: TEN/MEDDENT/[número] [nome] (DS);
 
-Vogal: TEN/MEDDENT/141140-D Sílvia Apolinário Simões (CFMTFA).
+Vogal: TEN/MEDDENT/[número] [nome] (CFMTFA).
 
 5. c. (5) A avaliação curricular e a entrevista são classificadas numa escala de 0 a 200 pontos, sendo eliminados do respetivo concurso os candidatos que obtenham classificação inferior a 100 pontos.»
 

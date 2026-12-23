@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ No último trimestre do ano 2021, estando já Portugal a atravessar uma fase de 
 
 Assim, em conformidade com o disposto na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, ambos na sua redação atual, conjugado com a alínea b) do n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, manda o Governo, pela Secretária de Estado do Turismo, no exercício das competências delegadas através do [Despacho n.º 12483/2019](https://diariodarepublica.pt/dr/detalhe/despacho/12483-2019-127648461), de 31 de dezembro, e pela Secretária de Estado do Orçamento, no exercício das competências delegadas pela alínea d) do n.º 4 do [Despacho n.º 10629-A/2021](https://diariodarepublica.pt/dr/detalhe/despacho/10629-a-2021-173593622), de 28 de outubro, o seguinte:
 
-1 - Fica o Turismo de Portugal, I. P., autorizado a assumir os encargos plurianuais decorrentes do apoio à campanha de marketing para a promoção das novas rotas associadas à criação da base aérea da companhia aérea Ryanair no aeroporto Cristiano Ronaldo no Funchal, até ao montante máximo de 3 020 160 euros, valor sobre o qual não incide IVA por se tratar de um apoio financeiro.
+1 - Fica o Turismo de Portugal, I. P., autorizado a assumir os encargos plurianuais decorrentes do apoio à campanha de marketing para a promoção das novas rotas associadas à criação da base aérea da companhia aérea Ryanair no aeroporto [nome] no Funchal, até ao montante máximo de 3 020 160 euros, valor sobre o qual não incide IVA por se tratar de um apoio financeiro.
 
 2 - Os encargos financeiros decorrentes da presente portaria não podem ultrapassar, em cada ano económico, os seguintes valores:
 

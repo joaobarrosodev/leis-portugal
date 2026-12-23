@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,7 +192,7 @@ h) Qualquer outro documento solicitado pela autarquia, com vista à análise do 
 
 a) Desconto de 30 % no acesso às Piscinas Municipais;
 
-b) Desconto de 30 % em todos os eventos no Cine Teatro Camacho Costa;
+b) Desconto de 30 % em todos os eventos no [nome];
 
 c) Redução na taxa de fornecimento de água, no âmbito da alínea c) do n.º 1 do artigo 72.º do Regulamento Municipal de Abastecimento de Água;
 
@@ -210,7 +212,7 @@ b) Financiamento de 100 % da parte não comparticipada pelo Serviço Nacional de
 
 c) Desconto de 50 % no acesso às Piscinas Municipais;
 
-d) Desconto de 50 % em todos os eventos no Cine Teatro Camacho Costa.
+d) Desconto de 50 % em todos os eventos no [nome].
 
 3 - Os financiamentos referidos nas alíneas d) e e) do número 1 e alíneas a) e b) do número 2 do presente artigo, anualmente e por beneficiário, não podem exceder o valor do salário mínimo nacional.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Regulamento n.º 69/2006. - Regulamento interno respeitante às provas destinadas a avaliar a capacidade para a frequência dos cursos da Escola Superior de Artes Decorativas dos maiores de 23 anos. - O presente regulamento disciplina a realização das provas previstas no [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, destinadas a avaliar a capacidade para a frequência dos cursos da Escola Superior de Artes Decorativas (ESAD) dos maiores de 23 anos que não disponham das necessárias habilitações académicas.
 
-Nos termos do artigo 15.º do referido decreto-lei, este regulamento, aprovado pelo conselho científico da ESAD reunido a 11 de Maio de 2006, e aplicável às admissões para o ano lectivo de 2006-2007 e seguintes, será divulgado no sítio na Internet da FRESS/ESAD e da Direcção-Geral do Ensino Superior, e publicado no Diário da República, 2.ª série.
+Nos termos do artigo 15.º do referido decreto-lei, este regulamento, aprovado pelo conselho científico da ESAD reunido a 11 de Maio de 2006, e aplicável às admissões para o ano lectivo de 2006-2007 e seguintes, será divulgado no sítio na Internet da FRESS/[nome] do Ensino Superior, e publicado no Diário da República, 2.ª série.
 
 1 - As provas para admissão dos maiores de 23 anos que não disponham das necessárias habilitações académicas constarão obrigatoriamente de uma entrevista com um júri, de um teste de desenho de representação e de um comentário a um texto.
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -433,7 +435,7 @@ b) «Apoio à redução tarifária para grupos alvo específico», nos termos da
 
 4 - Entre 1 de setembro de 2019 e 31 de dezembro de 2019, o desconto referido no número anterior passa a ser de 50 % (cinquenta por cento).
 
-5 - Para efeitos do disposto no número anterior, consideram-se como "regime especial, legal ou regulamentar, de redução ou isenção tarifária" designadamente os regimes de passes «4_18@escola.tp» e «sub23@superior.tp».
+5 - Para efeitos do disposto no número anterior, consideram-se como "regime especial, legal ou regulamentar, de redução ou isenção tarifária" designadamente os regimes de passes «4_[número]» e «[número]».
 
 6 - Os descontos referidos nos n.os 2, 3 e 4 incidem sobre os preços de venda ao público adotados pelos operadores de serviço público nos respetivos sistemas tarifários para os títulos de transporte abrangidos pelas ações de redução tarifária descritas no presente artigo.
 

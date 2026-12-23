@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,19 +182,19 @@ ER=outras experiências relevantes.
 
 14 - O júri terá a seguinte composição:
 
-Presidente - Maria Teresa Pereira Serrano Gomes, professora-adjunta da Escola Superior de Enfermagem de Santarém.
+Presidente - [nome], professora-adjunta da Escola Superior de Enfermagem de Santarém.
 
 Vogais efectivos:
 
-José Troeira Lourenço, professor-adjunto da Escola Superior de Enfermagem de Santarém.
+[nome], professor-adjunto da Escola Superior de Enfermagem de Santarém.
 
-Maria Teresa Vieira Coelho, professora-adjunta da Escola Superior de Enfermagem de Santarém.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Santarém.
 
 Vogais suplentes:
 
-Maria de Lurdes Santos Torcato Casimiro Faustino, professora-coordenadora da Escola Superior de Enfermagem de Santarém.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Santarém.
 
-Maria Regina Sardinheiro Céu Furtado Ferreira, professora-adjunta da Escola Superior de Enfermagem de Santarém.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Santarém.
 
 15 - O presidente do júri será substituído pelo 1.º vogal efectivo nas suas faltas e impedimentos.
 

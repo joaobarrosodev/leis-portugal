@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 1715/2002
 
-Deliberação n.º 1715/2002. - 1 - Por deliberação do conselho de administração do Hospital de Garcia de Orta, de 29 de Janeiro de 2002, e no uso de competência subdelegada pelo n.º 1.2 do despacho n.º 20 709/2001, do Secretário de Estado da Saúde, foi nomeada, ao abrigo e nos termos do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, para o lugar de director de serviços - direcção de serviços financeiros, em regime de substituição, e pelo prazo de seis meses, a licenciada em Finanças, assessora principal do quadro de pessoal do Instituto de Gestão Informática e Financeira da Saúde, Maria do Carmo Costa da Silva Carvalho, com efeitos a 1 de Fevereiro e termo a 31 de Julho de 2002.
+Deliberação n.º 1715/2002. - 1 - Por deliberação do conselho de administração do Hospital de Garcia de Orta, de 29 de Janeiro de 2002, e no uso de competência subdelegada pelo n.º 1.2 do despacho n.º 20 709/2001, do Secretário de Estado da Saúde, foi nomeada, ao abrigo e nos termos do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, para o lugar de director de serviços - direcção de serviços financeiros, em regime de substituição, e pelo prazo de seis meses, a licenciada em Finanças, assessora principal do quadro de pessoal do Instituto de Gestão Informática e Financeira da Saúde, [nome], com efeitos a 1 de Fevereiro e termo a 31 de Julho de 2002.
 
 2 - No entanto, e considerando que o adequado funcionamento de tal unidade não se compadece com a continuidade da vacatura daquele lugar dirigente, foi desencadeado o competente processo administrativo, proposta ministerial, com vista à abertura do pertinente concurso, a realizar em conformidade com a lei n.º 49/99, de 22 de Junho, tendente ao recrutamento e selecção de um elemento a nomear para o lugar.
 
-3 - Face à eventual morosidade do processo de concurso, e atenta a necessidade da existência de um director de serviços financeiros, o conselho de administração do Hospital de Garcia de Orta delibera propor ao Ministro da Saúde a prorrogação, com efeitos à data de 1 de Agosto de 2002, da nomeação, em regime de substituição, de Maria do Carmo Costa da Silva Carvalho.
+3 - Face à eventual morosidade do processo de concurso, e atenta a necessidade da existência de um director de serviços financeiros, o conselho de administração do Hospital de Garcia de Orta delibera propor ao Ministro da Saúde a prorrogação, com efeitos à data de 1 de Agosto de 2002, da nomeação, em regime de substituição, de [nome].
 
 4 - Tal proposta assenta na prerrogativa legal do n.º 3 do artigo 21.º do citado normativo legal, que permite a continuidade de funções da profissional enquanto estiver a decorrer o procedimento de concurso.
 

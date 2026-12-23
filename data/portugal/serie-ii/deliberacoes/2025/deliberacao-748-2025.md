@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,178 +129,178 @@ Assim, deliberou o Conselho Diretivo da AIMA, I. P., em reunião de 16 de maio d
 
 ## ANEXO
 
-Albertina Maria Correia Afonso
+[nome]
 
-Alice Maria Moreira Lima
+[nome]
 
-Ana Cláudia Presas
+[nome]
 
-Ana Maria Afonso Serrano
+[nome]
 
-Ana Paula Paixão
+[nome]
 
-Ana Paula Pereira Costa
+[nome]
 
-Ana Sofia Borges de Sousa
+[nome]
 
-Ângela Maria Leal Piteira Alves
+[nome]
 
-Carla Michele Silveira Costa
+[nome]
 
-Carlos André Vale Pereira
+[nome]
 
-Carlos Eduardo Pereira Mendes
+[nome]
 
-Carlos Manuel Cecília Firmino
+[nome]
 
-Carlos Orlando Sousa Nóbrega
+[nome]
 
-Catarina Bastos Neves Santos
+[nome]
 
-Cícera Karla Dedes Lins
+[nome]
 
-Cláudia Maria Geitoeira Santos Martins
+[nome]
 
-Cristina Isabel Marques Fernandes Monsanto
+[nome]
 
-Cristina Maria Ferreira de Carvalho Mogadouro Teixeira
+[nome]
 
-Daniela Patrícia Carvalho Caldas
+[nome]
 
-Diana Catarina Fernandes Freitas
+[nome]
 
-Dora Maria Simões Lopes
+[nome]
 
-Duarte Nuno Ferreira Martins
+[nome]
 
-Dulce Maria Graça Neves
+[nome]
 
-Elisabete Luís Melchior
+[nome]
 
-Emanuel Reis Perez
+[nome]
 
-Fernanda Maria Brito Silva Fortunato
+[nome]
 
-Fernanda Maria Ribeiro Moreira Ferreira Santos Filipe
+[nome]
 
-Fernando Jorge Calado Teixeira
+[nome]
 
-Filipe Miguel Costa Marques
+[nome]
 
-Filomena Maria Dias Cabanas Gaspar
+[nome]
 
-Filomena Maria Marques Mendonça Patrício Marcos
+[nome]
 
-Francisco José Santos
+[nome]
 
-Ilda Maria Silva Martins
+[nome]
 
-Isabel Alexandra Rocha Pinheiro Antunes Varanda
+[nome]
 
-Isabel Domingos Branco Santos
+[nome]
 
-Isabel Maria dos Santos Martins
+[nome]
 
-Isabel Maria Mariano Victor Ribeiro
+[nome]
 
-Isabel Maria Sousa Silva Costa
+[nome]
 
-Joana Filipa Mendes Gonçalves Santos
+[nome]
 
-Joana Mónica Silva Moutela
+[nome]
 
-João Pedro Cipriano
+[nome]
 
-Jorge Manuel Sobral Antunes
+[nome]
 
-José António Soares Lomba
+[nome]
 
-Larysa Danyluk
+[nome]
 
-Liliana Andreia Ferreira dos Santos
+[nome]
 
-Lucélia Sofia Pereira Conceição Brito
+[nome]
 
-Madalena Maria Ribeiro Magalhães
+[nome]
 
-Manuela Maria Gomes Belino
+[nome]
 
-Maria Ângela Vieira Mascarenhas
+[nome]
 
-Maria Clara O Lemos Carvalho
+[nome] O [nome]
 
-Maria das Neves Varudo Lourenço
+[nome]
 
-Maria de Lurdes Brito Amaro
+[nome]
 
-Maria Isabel Vieira Andrade Faria
+[nome]
 
-Maria José da Rocha Carvalho Martins
+[nome]
 
-Maria Lurdes Barata Baptista
+[nome]
 
-Maria Manuela Barreto Chora Aragão Moura
+[nome]
 
-Maria Manuela Costa Almeida
+[nome]
 
-Maria Manuela Pacheco Oliveira Murteira
+[nome]
 
-Maria Manuela Sousa Rodrigues Pereira Soares
+[nome]
 
-Maria Teresa Soeiro Ferreira
+[nome]
 
-Mariana Jesus Pereira
+[nome]
 
-Mário Jorge Vaz Carmo Barbosa Cruz
+[nome]
 
-Mário Leandro Duarte Pereira da Conceição
+[nome]
 
-Marisa Manuela Silva Lopes Sá
+[nome]
 
-Patrícia Augusto Silva Leitão
+[nome]
 
-Paula Margarida Rodrigues Vaz
+[nome]
 
-Paulo Jorge Gamito Costa
+[nome]
 
-Regina Maria Cortesão Antunes Silva
+[nome]
 
-Regina Maria de Almeida Chaves Cardoso
+[nome]
 
-Rita Isabel da Silva Paz
+[nome]
 
-Rosa Cristina Monteiro Marques Pinto Moreira Costa
+[nome]
 
-Rosa Maria Fernandes Correia Santos
+[nome]
 
-Rui Miguel Rego Medeiros
+[nome]
 
-Salvador dos Santos Amado
+[nome]
 
-Sandra Cristina Martins Aguiar Branco Ferreira Bordalo
+[nome]
 
-Sandra Isabel Pinheiro Teixeira
+[nome]
 
-Sandrina Araújo Moreno
+[nome]
 
-Sérgio Miguel Alves Silva
+[nome]
 
-Susana Alexandra Meneses Lessa Alves
+[nome]
 
-Susana Cristina Branco Peneda
+[nome]
 
-Teresa Paula Marques Fernandes
+[nome]
 
-Valentina Rosa Espinheiro de Andrade
+[nome]
 
-Vasylina Sandulyak
+[nome]
 
-Vera Maria Silva Pereira
+[nome]
 
-Vera Mónica Santos Santiago
+[nome]
 
-Victor Manuel Tavares
+[nome]
 
-Vítor Miguel Andresen Alves Barbosa Fuzeta
+[nome]
 
 319148688

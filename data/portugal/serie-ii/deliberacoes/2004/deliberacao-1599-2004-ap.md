@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,23 +88,23 @@ Deliberação n.º 1599/2004 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Macedo de Cavaleiros:
 
-Maria Helena Afonso Pires Mariano (a. administrativa) - início em 17 de Março de 2004.
+[nome] (a. administrativa) - início em 17 de Março de 2004.
 
 Sub-Região de Saúde de Bragança:
 
-Maria Beatriz Pires Fernandes (a. administrativa) - início em 2 de Abril de 2004.
+[nome] (a. administrativa) - início em 2 de Abril de 2004.
 
-Rui dos Santos Fernandes Gonçalves (a. administrativo) - início em 2 de Abril de 2004.
+[nome] (a. administrativo) - início em 2 de Abril de 2004.
 
-Lúcia de Fátima Inocêncio Afonso dos Santos (a. administrativa) - início em 2 de Abril de 2004.
+[nome] (a. administrativa) - início em 2 de Abril de 2004.
 
 Centro de Saúde de Torre de Moncorvo:
 
-Amadeu Martins Teixeira (a. administrativo) - início em 12 de Abril de 2004.
+[nome] (a. administrativo) - início em 12 de Abril de 2004.
 
 Centro de Saúde de Carrazeda de Ansiães:
 
-Maria de Lurdes Vieira Lopes Nunes (a. administrativa) - início em 5 de Abril de 2004.
+[nome] (a. administrativa) - início em 5 de Abril de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

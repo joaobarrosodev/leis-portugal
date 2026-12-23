@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Portaria n.º 1124/2002 (2.ª série). - Por portaria de 1 de Julho de 2002 do GEN CEME, foram graduados no posto de alferes, nos termos do artigo 69.º do Estatuto dos Militares das Forças Armadas, conjugado com o n.º 23 da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, os seguintes militares:
 
-ASP OF GRAD MED 07066793 - Rafael Antunes Pombo.
+ASP OF GRAD MED [número] - [nome].
 
-ASP OF GRAD VET 37822993 - Júlio Manuel Coutinho Franco Gouveia Carvalho.
+ASP OF GRAD VET [número] - [nome].
 
 Contam a graduação no posto de alferes desde 24 de Junho de 2002, data a partir da qual têm direito ao vencimento de alferes RC.
 

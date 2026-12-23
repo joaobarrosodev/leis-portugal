@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Para conhecimento dos interessados torna-se pública, após homologação do Con
 
 Lista de ordenação final:
 
-1.º Dr.ª Patrícia Quadros Branco - 19,218 valores;
+1.º Dr.ª [nome] - 19,218 valores;
 
 Do despacho de homologação cabe recurso administrativo, nos termos da legislação em vigor.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,17 +97,17 @@ Presidente - Prof. Doutor João Alberto Sobrinho Teixeira, Presidente do Institu
 
 Vogais:
 
-Prof. Doutor João Fernandes Rebelo, Professor Catedrático do Departamento de Economia, Sociologia e Gestão da Universidade de Trás-os-Montes e Alto Douro;
+Prof. [nome], Professor Catedrático do Departamento de Economia, Sociologia e Gestão da Universidade de Trás-os-Montes e Alto Douro;
 
-Prof. Doutor Carlos Manuel Martins da Costa, Professor Associado do Departamento de Economia, Gestão e Engenharia Industrial da Universidade de Aveiro;
+Prof. [nome], Professor Associado do Departamento de Economia, Gestão e Engenharia Industrial da Universidade de Aveiro;
 
-Prof. Doutor Manuel Oliveira Marques, Professor Associado da Faculdade de Economia da Universidade do Porto;
+Prof. [nome], Professor Associado da Faculdade de Economia da Universidade do Porto;
 
-Prof. Doutor Armando Luís Leitão, Professor Coordenador da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança;
+Prof. [nome], Professor Coordenador da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança;
 
-Prof. Doutor José Adriano Gomes Pires, Professor Coordenador da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança
+Prof. [nome], Professor Coordenador da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança
 
-Prof. Doutor Francisco Cordeiro Alves, Professor Coordenador da Escola Superior de Educação do Instituto Politécnico de Bragança."
+Prof. [nome], Professor Coordenador da Escola Superior de Educação do Instituto Politécnico de Bragança."
 
 deve ler-se:
 
@@ -115,16 +117,16 @@ Presidente - Prof. Doutor João Alberto Sobrinho Teixeira, Presidente do Institu
 
 Vogais:
 
-Prof. Doutor João Fernandes Rebelo, Professor Catedrático do Departamento de Economia, Sociologia e Gestão da Universidade de Trás-os-Montes e Alto Douro;
+Prof. [nome], Professor Catedrático do Departamento de Economia, Sociologia e Gestão da Universidade de Trás-os-Montes e Alto Douro;
 
-Prof. Doutor Carlos Manuel Martins da Costa, Professor Associado do Departamento de Economia, Gestão e Engenharia Industrial da Universidade de Aveiro;
+Prof. [nome], Professor Associado do Departamento de Economia, Gestão e Engenharia Industrial da Universidade de Aveiro;
 
-Prof. Doutor Manuel Oliveira Marques, Professor Associado da Faculdade de Economia da Universidade do Porto;
+Prof. [nome], Professor Associado da Faculdade de Economia da Universidade do Porto;
 
-Prof. Doutor Armando Luís Leitão, Professor Coordenador da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança;
+Prof. [nome], Professor Coordenador da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança;
 
-Prof. Doutor José Adriano Gomes Pires, Professor Coordenador da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança
+Prof. [nome], Professor Coordenador da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança
 
-Prof. Doutor Rolando Carlos Pereira Simões Dias, Professor Coordenador da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança."
+Prof. [nome], Professor Coordenador da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança."
 
 24 de Março de 2009. - O Presidente, João Alberto Sobrinho Teixeira.

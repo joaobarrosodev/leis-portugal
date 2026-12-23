@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Deliberação n.º 1680/2001 - AP. - Por deliberação de 8 de Agosto de 2001 do conselho de administração da Administração Regional de Saúde do Centro, foi autorizada a prorrogação do regime de horário acrescido, pelo período de seis meses, com início em 1 de Julho de 2001, para os profissionais a seguir designados, para o Centro de Saúde de Pampilhosa da Serra:
 
-Ana Luísa dos Santos Brito.
+[nome].
 
-António Jorge Henriques Seco.
+[nome].
 
-Cristina Isabel Murta Miguéns.
+[nome].
 
-João Carlos Ferreira Gouveia.
+[nome].
 
-José Dias Fernandes.
+[nome].
 
-Miguel Ângelo Olivença dos Santos.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

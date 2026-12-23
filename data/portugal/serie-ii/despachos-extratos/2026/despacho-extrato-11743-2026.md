@@ -28,6 +28,8 @@ legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE lista este diploma como consolidado mas não tem texto consolidado em nenhuma data (verificado em
   2026-11-20).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -95,11 +97,11 @@ validation:
 
 # Despacho (extrato) n.º 11743/2026
 
-Por despacho de 21 de abril de 2026 do presidente do Instituto Politécnico da Guarda, foi autorizada, findo o período experimental de cinco anos, a manutenção do contrato de trabalho em funções públicas por tempo indeterminado com a Doutora Marisa Filipa Ramos Teixeira, como professora adjunta, do mapa de pessoal docente do Instituto Politécnico da Guarda para o exercício de funções na Escola Superior de Educação, Comunicação e Desporto, em regime de exclusividade, com efeitos a partir de 23 de outubro de 2026, inclusive, índice remuneratório 185, da tabela remuneratória do pessoal docente do ensino superior politécnico.
+Por despacho de 21 de abril de 2026 do presidente do Instituto Politécnico da Guarda, foi autorizada, findo o período experimental de cinco anos, a manutenção do contrato de trabalho em funções públicas por tempo indeterminado com a Doutora [nome], como professora adjunta, do mapa de pessoal docente do Instituto Politécnico da Guarda para o exercício de funções na Escola Superior de Educação, Comunicação e Desporto, em regime de exclusividade, com efeitos a partir de 23 de outubro de 2026, inclusive, índice remuneratório 185, da tabela remuneratória do pessoal docente do ensino superior politécnico.
 
-Por despacho de 16 de abril de 2025 do presidente do Instituto Politécnico da Guarda, foi autorizada, findo o período experimental de cinco anos, a manutenção do contrato de trabalho em funções públicas por tempo indeterminado com a Doutora Ana Isabel Ventura Lopes Ferreira, como professora adjunta, do mapa de pessoal docente do Instituto Politécnico da Guarda para o exercício de funções na Escola Superior de Educação, Comunicação e Desporto, em regime de exclusividade, com efeitos a partir de 26 de novembro de 2025, inclusive, índice remuneratório 185, da tabela remuneratória do pessoal docente do ensino superior politécnico.
+Por despacho de 16 de abril de 2025 do presidente do Instituto Politécnico da Guarda, foi autorizada, findo o período experimental de cinco anos, a manutenção do contrato de trabalho em funções públicas por tempo indeterminado com a Doutora [nome], como professora adjunta, do mapa de pessoal docente do Instituto Politécnico da Guarda para o exercício de funções na Escola Superior de Educação, Comunicação e Desporto, em regime de exclusividade, com efeitos a partir de 26 de novembro de 2025, inclusive, índice remuneratório 185, da tabela remuneratória do pessoal docente do ensino superior politécnico.
 
-Por despacho de 16 de abril de 2025 do presidente do Instituto Politécnico da Guarda, foi autorizada, findo o período experimental de cinco anos, a manutenção do contrato de trabalho em funções públicas por tempo indeterminado com o Doutor Guilherme Francisco Rosa Monteiro, como professor adjunto, do mapa de pessoal docente do Instituto Politécnico da Guarda para o exercício de funções na Escola Superior de Educação, Comunicação e Desporto, em regime de exclusividade, com efeitos a partir de 10 de novembro de 2025, inclusive, índice remuneratório 185, da tabela remuneratória do pessoal docente do ensino superior politécnico.
+Por despacho de 16 de abril de 2025 do presidente do Instituto Politécnico da Guarda, foi autorizada, findo o período experimental de cinco anos, a manutenção do contrato de trabalho em funções públicas por tempo indeterminado com o Doutor [nome], como professor adjunto, do mapa de pessoal docente do Instituto Politécnico da Guarda para o exercício de funções na Escola Superior de Educação, Comunicação e Desporto, em regime de exclusividade, com efeitos a partir de 10 de novembro de 2025, inclusive, índice remuneratório 185, da tabela remuneratória do pessoal docente do ensino superior politécnico.
 
 > Retificado pelo/a [Declaração de Retificação n.º 844/2026/2 - Diário da República n.º 190/2026, Série II de 2026-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/844-2026-1175169001), com efeitos a partir de 2026-09-24.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 183/2002 (2.ª série)
 
-Declaração n.º 183/2002 (2.ª série). - Por ter sido interposto recurso hierárquico directamente ao Ministro da Ciência e do Ensino Superior sem o conhecimento da Reitoria da Universidade de Lisboa, procedeu esta, no cumprimento dos prazos legais em vigor, à nomeação, em comissão de serviço, por um período de três anos, do licenciado Carlos Manuel Ferreira Sirgado, assessor principal do quadro do Centro de Estudos Geográficos da Reitoria da mesma Universidade. Deste modo, dá-se por anulado o despacho (extracto) n.º 10 341/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 112, de 15 de Maio de 2002, a p. 8970.
+Declaração n.º 183/2002 (2.ª série). - Por ter sido interposto recurso hierárquico directamente ao Ministro da Ciência e do Ensino Superior sem o conhecimento da Reitoria da Universidade de Lisboa, procedeu esta, no cumprimento dos prazos legais em vigor, à nomeação, em comissão de serviço, por um período de três anos, do licenciado [nome], assessor principal do quadro do Centro de Estudos Geográficos da Reitoria da mesma Universidade. Deste modo, dá-se por anulado o despacho (extracto) n.º 10 341/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 112, de 15 de Maio de 2002, a p. 8970.
 
 22 de Maio de 2002. - A Administradora, Maria Luísa Machado Cerdeira.

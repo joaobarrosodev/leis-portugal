@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1111,7 +1113,7 @@ Zona ... Descrição geográfica
 
 A ... Área urbana dos aglomerados da vila de Arganil e Coja de acordo com os limites e demais delimitações previstas no PDM em vigor ou outro instrumento de gestão territorial eficaz para a zona.
 
-B ... Área urbana dos aglomerados das sedes de freguesia e das seguintes povoações: Sarnadela, Portela da Cerdeira, Malhada Chã, Vale Matouco, Pisão, São Pedro e Carvalhas.
+B ... Área urbana dos aglomerados das sedes de freguesia e das seguintes povoações: Sarnadela, Portela da Cerdeira, [nome], Vale Matouco, Pisão, São Pedro e Carvalhas.
 
 C ... Restantes áreas urbanas de acordo com o previsto nas peças escritas e desenhadas do PDM e demais instrumentos de gestão Territorial em vigor.
 

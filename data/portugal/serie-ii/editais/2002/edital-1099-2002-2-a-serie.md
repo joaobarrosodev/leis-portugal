@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,15 +150,15 @@ d) Resultado da entrevista, onde se apreciarão as motivações dos candidatos, 
 
 11 - O júri do concurso terá a seguinte composição:
 
-Presidente - Prof. Doutor António Jorge Martins de Araújo Gomes, professor-coordenador da Escola Superior de Tecnologia de Abrantes.
+Presidente - Prof. [nome], professor-coordenador da Escola Superior de Tecnologia de Abrantes.
 
 Vogais efectivos:
 
-Prof. Doutor José Carlos Miranda Góis, professor auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Prof. [nome], professor auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Mestre Luís Manuel Silva Ferreira, professor-adjunto da Escola Superior de Tecnologia de Abrantes.
+Mestre [nome], professor-adjunto da Escola Superior de Tecnologia de Abrantes.
 
-Vogal suplente - Prof. Doutor Ricardo António Lopes Mendes, professor auxiliar da Faculdade Ciências e Tecnologia da Universidade de Coimbra.
+Vogal suplente - Prof. [nome], professor auxiliar da Faculdade Ciências e Tecnologia da Universidade de Coimbra.
 
 12 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

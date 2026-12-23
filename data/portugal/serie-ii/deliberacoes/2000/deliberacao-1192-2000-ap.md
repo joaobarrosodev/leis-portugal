@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1192/2000 - AP. - Por deliberações dos conselhos de administração da Administração Regional de Saúde de Lisboa de 12 de Maio de 2000 e do Hospital de Santa Marta de 3 de Maio de 2000:
 
-Dr.ª Margarida Isabel Feijó Pinto, assistente hospitalar graduada de patologia clínica do quadro do Hospital de Garcia de Orta, em regime de dedicação exclusiva, 42 horas semanais - transferida para idêntico lugar do quadro do Hospital de Santa Marta, em regime de dedicação exclusiva, 42 horas semanais, com efeitos a partir de 22 de Maio de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome], assistente hospitalar graduada de patologia clínica do quadro do Hospital de Garcia de Orta, em regime de dedicação exclusiva, 42 horas semanais - transferida para idêntico lugar do quadro do Hospital de Santa Marta, em regime de dedicação exclusiva, 42 horas semanais, com efeitos a partir de 22 de Maio de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 29 de Maio de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

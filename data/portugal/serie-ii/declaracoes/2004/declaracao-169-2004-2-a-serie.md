@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,4 +100,4 @@ Sob proposta do presidente, o Conselho designa, de entre os funcionários que ne
 
 ###### Artigo 11.º — O disposto no artigo anterior entra imediatamente em vigor."
 
-20 de Maio de 2004. - O Presidente, J. O. Cardona Ferreira.
+20 de Maio de 2004. - O Presidente, [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 1330/2000 (2.ª série)
 
-Portaria n.º 1330/2000 (2.ª série). - Considerando que em 7 de Novembro de 1997 cessou a comissão de serviço do licenciado Antero Monteiro, à data chefe de divisão no Instituto Nacional de Investigação Agrária;
+Portaria n.º 1330/2000 (2.ª série). - Considerando que em 7 de Novembro de 1997 cessou a comissão de serviço do licenciado [nome], à data chefe de divisão no Instituto Nacional de Investigação Agrária;
 
 Considerando o disposto no n.º 2, alínea a), do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

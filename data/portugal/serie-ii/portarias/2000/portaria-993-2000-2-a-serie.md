@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Portaria n.º 993/2000 (2.ª série). - Atendendo à forma notável como desempe
 
 Considerando o elevado valor dos pareceres por si elaborados e a excepcional qualidade das suas frequentes intervenções nos trabalhos da Comissão, denotando um profundo conhecimento das questões ligadas ao domínio público marítimo, a que não foram estranhos o seu reconhecido mérito no campo da arquitectura nem a sua apurada sensibilidade para o planeamento turístico:
 
-Considerando ainda que os relevantes serviços por si prestados contribuíram notoriamente para a eficiência e prestígio da Marinha, nos termos do artigo 3.º do Decreto-Lei n.º 49 052, de 11 de Junho de 1969, concedo a medalha naval de Vasco da Gama ao arquitecto Carlos Manuel Ventura de Oliveira Ramos.
+Considerando ainda que os relevantes serviços por si prestados contribuíram notoriamente para a eficiência e prestígio da Marinha, nos termos do artigo 3.º do Decreto-Lei n.º 49 052, de 11 de Junho de 1969, concedo a medalha naval de Vasco da Gama ao arquitecto [nome].
 
 5 de Julho de 2000. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

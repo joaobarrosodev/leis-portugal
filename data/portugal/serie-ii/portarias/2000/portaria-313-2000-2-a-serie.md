@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ validation:
 
 # Portaria n.º 313/2000 (2.ª série)
 
-Portaria n.º 313/2000 (2.ª série). - Considerando que em 23 de Junho de 1996 cessou a comissão de serviço do chefe de divisão Rui Carlos Correia Vieira, à data chefe de divisão no Instituto dos Mercados Agrícolas e Indústria Agro-Alimentar;
+Portaria n.º 313/2000 (2.ª série). - Considerando que em 23 de Junho de 1996 cessou a comissão de serviço do chefe de divisão [nome], à data chefe de divisão no Instituto dos Mercados Agrícolas e Indústria Agro-Alimentar;
 
 Considerando o disposto no n.º 2 do artigo 18.º do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro, com a nova redacção dada pelo n.º 2, alínea a), do artigo 18.º do [Decreto-Lei n.º 34/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1996-571651), de 13 de Fevereiro:
 
@@ -140,7 +142,7 @@ Manda o Governo, pelos Ministros da Agricultura, do Desenvolvimento Rural e das 
 
 Registo biográfico
 
-Nome - Rui Carlos Correia Vieira.
+Nome - [nome].
 
 Habilitações literárias - licenciatura em Agronomia.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,31 +96,31 @@ validation:
 
 # Deliberação n.º 1748/2001
 
-Deliberação n.º 1748/2001. - Considerando que a Farmácia Ferreira, propriedade da Dr.ª Maria Carolina Gonçalves Ferreira, é detentora do alvará n.º 729, datado de 12 de Novembro de 1955, com instalações sitas na Praça de D. Afonso V, 55-B, na freguesia de Lordelo do Ouro, concelho do Porto, distrito do Porto;
+Deliberação n.º 1748/2001. - Considerando que a [nome], propriedade da Dr.ª [nome], é detentora do alvará n.º 729, datado de 12 de Novembro de 1955, com instalações sitas na Praça de D. Afonso V, 55-B, na freguesia de Lordelo do Ouro, concelho do Porto, distrito do Porto;
 
-Considerando que, por despacho 16 de Maio de 1997, emanado do 7.º Juízo Cível, 3.ª Secção, do Tribunal Cível da Comarca do Porto, e no âmbito do processo n.º 190/A/97, "foi ordenado o arresto do estabelecimento comercial de farmácia, em toda a sua universalidade, Farmácia Ferreira, de Maria Carolina Gonçalves Ferreira, com estabelecimento na Praça de D. Afonso V, 55-B, Porto, devendo o referido arresto ser averbado no correspondente alvará";
+Considerando que, por despacho 16 de Maio de 1997, emanado do 7.º Juízo Cível, 3.ª Secção, do Tribunal Cível da Comarca do Porto, e no âmbito do processo n.º 190/A/97, "foi ordenado o arresto do estabelecimento comercial de farmácia, em toda a sua universalidade, [nome], de [nome], com estabelecimento na Praça [morada], Porto, devendo o referido arresto ser averbado no correspondente alvará";
 
-Considerando que a proprietária e directora técnica da Farmácia Ferreira solicitou a emissão de uma segunda via do alvará, por o mesmo se encontrar extraviado;
+Considerando que a proprietária e directora técnica da [nome] solicitou a emissão de uma segunda via do alvará, por o mesmo se encontrar extraviado;
 
-Considerando que, compulsado o processo da farmácia, no mesmo não se encontra nem o original do alvará n.º 729, relativo à Farmácia Ferreira, com instalações sitas na Praça de D. Afonso V, 55-B, na freguesia de Lordelo do Ouro, concelho do Porto, distrito do Porto;
+Considerando que, compulsado o processo da farmácia, no mesmo não se encontra nem o original do alvará n.º 729, relativo à [nome], com instalações sitas na Praça de D. Afonso V, 55-B, na freguesia de Lordelo do Ouro, concelho do Porto, distrito do Porto;
 
 Considerando que, conforme consta de certidão emitida, em 25 de Setembro de 2001, pela 7.ª Vara Cível, 3.ª Secção, do Tribunal Cível da Comarca do Porto, encontram-se transitados em julgados os autos n.º 190/97, bem como os respectivos apensos n.º 190-A/97, 190-B/97 e 190-C/97;
 
-Considerando que, conforme notificação dirigida ao INFARMED pelo supramencionado Tribunal, foi ordenado, por despacho de 17 de Abril de 2001, e no âmbito do processo n.º 190-A/97, "o levantamento do arresto decretado por despacho de 16 de Maio de 1997, do estabelecimento comercial de farmácia - em toda a sua universalidade - Farmácia Ferreira, de Maria Carolina Gonçalves Ferreira, com estabelecimento na Praça de D. Afonso V, 55-8, Porto";
+Considerando que, conforme notificação dirigida ao INFARMED pelo supramencionado Tribunal, foi ordenado, por despacho de 17 de Abril de 2001, e no âmbito do processo n.º 190-A/97, "o levantamento do arresto decretado por despacho de 16 de Maio de 1997, do estabelecimento comercial de farmácia - em toda a sua universalidade - [nome], de [nome], com estabelecimento na Praça [morada]-8, Porto";
 
 Considerando que as farmácias só podem funcionar mediante alvará emitido pelo INFARMED, encontrando-se a sua emissão dependente da apresentação da memória descritiva das instalações e da planta das mesmas, conforme determinado pelos artigos 39.º e 46.º, ambos do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968;
 
 Considerando que a vistoria se destina a verificar a conformidade das instalações com os requisitos estabelecidos na lei (despacho do Secretário de Estado da Saúde e Assistência de 4 de Março de 1970, com as alterações introduzidas pelo despacho n.º 18/90, de 27 de Dezembro, e demais legislação aplicável) e que, no caso das instalações não cumprirem os requisitos exigidos por lei, poderá desde logo ser revogada a licença, de acordo com o estabelecido nos artigos 47.º e 48.º do mencionado [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968;
 
-Considerando que a emissão de uma segunda via do alvará n.º 729, o qual se encontra extraviado, não se afigura como sendo a forma mais eficaz e segura de acautelar e assegurar os direitos da sua titular, a Dr.ª Maria Carolina Gonçalves Ferreira:
+Considerando que a emissão de uma segunda via do alvará n.º 729, o qual se encontra extraviado, não se afigura como sendo a forma mais eficaz e segura de acautelar e assegurar os direitos da sua titular, a Dr.ª [nome]:
 
 Assim, ao abrigo do disposto nas alíneas j) e l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e nos termos dos artigos 39.º, 46.º, 48.º, 49.º e 50.º, todos do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, e do n.º 1 da base II da [Lei n.º 2125](https://diariodarepublica.pt/dr/detalhe/lei/2125-1965-238264), de 20 de Março de 1965, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED) delibera:
 
-1 - Ordenar o cancelamento do alvará n.º 729, com fundamento no seu extravio, atribuído à Farmácia Ferreira, sita na Praça de D. Afonso V, n.º 55-B, no Porto, o qual fica, a partir da presente data, cancelado para todos os efeitos legais, incluindo os de registo, transmissão ou transacção da propriedade da Farmácia.
+1 - Ordenar o cancelamento do alvará n.º 729, com fundamento no seu extravio, atribuído à [nome], sita na Praça [morada], no Porto, o qual fica, a partir da presente data, cancelado para todos os efeitos legais, incluindo os de registo, transmissão ou transacção da propriedade da Farmácia.
 
-2 - Ordenar a emissão de novo alvará à atribuir à Farmácia Ferreira, sita na Praça D. Afonso V, 55-B, no Porto, a qual passa a ser titular do alvará n.º 4417, com efeitos a partir de 9 de Outubro de 2001;
+2 - Ordenar a emissão de novo alvará à atribuir à [nome], sita na Praça [morada], no Porto, a qual passa a ser titular do alvará n.º 4417, com efeitos a partir de 9 de Outubro de 2001;
 
-Mais delibera que a presente deliberação seja notificada à proprietária e directora técnica da Farmácia Ferreira, Dr.ª Maria Carolina Gonçalves Ferreira, a qual deverá, no prazo máximo de 15 dias, proceder à abertura da Farmácia Ferreira, sita na Praça D. Afonso V, n.º 55-B, no Porto.
+Mais delibera que a presente deliberação seja notificada à proprietária e directora técnica da [nome], Dr.ª [nome], a qual deverá, no prazo máximo de 15 dias, proceder à abertura da [nome], sita na Praça [morada], no Porto.
 
 De igual modo, delibera que a presente deliberação seja notificada as seguintes entidades:
 

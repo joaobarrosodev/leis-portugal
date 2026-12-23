@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,7 +133,7 @@ validation:
 
 # Edital n.º 41/2002 (2.ª série) - AP
 
-Edital n.º 41/2002 (2.ª série) - AP. - Rui António Pinto da Silva, licenciado em História e presidente da Câmara Municipal de Penafiel:
+Edital n.º 41/2002 (2.ª série) - AP. - [nome], licenciado em História e presidente da Câmara Municipal de Penafiel:
 
 Torna público que, de harmonia com a deliberação tomada por esta Câmara Municipal, em sua reunião ordinária realizada no dia 17 de Setembro do ano em curso e em conformidade com o estabelecido na alínea a) do n.º 7 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, está aberto inquérito público, pelo período de 30 dias, a contar da data da publicação na 2.ª série do Diário da República, para efeitos de recolha de sugestões, nos termos do disposto no artigo 118.º do CPA, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, o projecto de Regulamento da Urbanização e da Edificação de Penafiel.
 

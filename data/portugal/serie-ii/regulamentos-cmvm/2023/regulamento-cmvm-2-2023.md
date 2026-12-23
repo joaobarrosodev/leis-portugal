@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -252,7 +254,7 @@ c) Incumprimento de pagamento de juros ou de capital das obrigações cobertas e
 
 ###### Artigo 9.º — Modos de envio e divulgação de informação
 
-1 - Os emitentes enviam a informação exigida no presente regulamento para o endereço de correio eletrónico emitentes@cmvm.pt.
+1 - Os emitentes enviam a informação exigida no presente regulamento para o endereço de correio eletrónico [número].
 
 2 - Os emitentes podem divulgar a informação aos investidores prevista no artigo 30.º do RJOC simultaneamente através do sistema de difusão de informação da CMVM.
 

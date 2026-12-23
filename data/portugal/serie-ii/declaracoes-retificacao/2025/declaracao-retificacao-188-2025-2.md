@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Por ter sido publicado com inexatidão o Aviso (extrato) n.º 203/2025/2, no Diário da República, 2.ª série, n.º 3, de 6 de janeiro de 2025, retifica-se que onde se lê:
 
-«Dr. António Afonso Salgado Ruano, Assistente Graduado Sénior de Ortopedia da Unidade Local de Saúde Trás-os-Montes e Alto do Douro E. P. E.»
+«Dr. [nome], Assistente Graduado Sénior de Ortopedia da Unidade Local de Saúde Trás-os-Montes e Alto do Douro E. P. E.»
 
 deve ler-se:
 
-«Dr. António Afonso Salgado Ruano, Assistente Graduado Sénior de Ortopedia da Unidade Local de Saúde do Nordeste, E. P. E.»
+«Dr. [nome], Assistente Graduado Sénior de Ortopedia da Unidade Local de Saúde do Nordeste, E. P. E.»
 
 (Isento de fiscalização do Tribunal de Contas.)
 

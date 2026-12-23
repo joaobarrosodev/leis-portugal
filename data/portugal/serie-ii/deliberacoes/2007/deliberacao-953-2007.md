@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,12 +94,12 @@ validation:
 
 Por deliberação do conselho de administração do Hospital Distrital de Águeda de 1 de Março de 2007, foi nomeada a comissão de avaliação curricular, área de medicina, ao abrigo da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, constituída pelos seguintes elementos:
 
-Presidente - Dr. Pedro Miguel Guerra Ribeiro, chefe do serviço de medicina, do quadro do Hospital Distrital de Águeda.
+Presidente - Dr. [nome], chefe do serviço de medicina, do quadro do Hospital Distrital de Águeda.
 
 Vogais:
 
-Dr. João Manuel da Silva Calhau, assistente graduado de medicina, do quadro do Hospital Distrital de Águeda.
+Dr. [nome], assistente graduado de medicina, do quadro do Hospital Distrital de Águeda.
 
-Dr.ª Manuela Virgínia Pereira Pires Cabral, assistente graduada de medicina, do quadro do Hospital de Cantanhede.
+Dr.ª [nome], assistente graduada de medicina, do quadro do Hospital de Cantanhede.
 
 2 de Maio de 2007. - O Presidente do Conselho de Administração, José António de Sousa Alves.

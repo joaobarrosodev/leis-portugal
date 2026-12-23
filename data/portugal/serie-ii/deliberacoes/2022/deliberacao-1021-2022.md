@@ -4,7 +4,7 @@ id: pt:dre:201313119:por
 title: Deliberação n.º 1021/2022
 short_title: null
 summary: Designação, em comissão de serviço pelo período de três anos, renovável, no cargo de chefe do Departamento de Homologação
-  de Veículos do licenciado Luís Manuel Costa Paulo
+  de Veículos do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Pelo [Aviso n.º 6612/2021](https://diariodarepublica.pt/dr/detalhe/aviso/6612-2021-161133461), publicado na 2.ª série do Diário da República n.º 69, de 09 de abril e divulgado na Bolsa de Emprego Público com o código de oferta OE202104/0191, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 2.º grau - Chefe do Departamento de Homologação de Veículos do IMT, I. P.
 
-Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, na sua versão atual, o Conselho Diretivo do IMT, I. P., designa o licenciado Luís Manuel Costa Paulo, em comissão de serviço pelo período de três anos, renovável, no cargo de Chefe do Departamento de Homologação de Veículos, com os seguintes fundamentos:
+Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, na sua versão atual, o Conselho Diretivo do IMT, I. P., designa o licenciado [nome], em comissão de serviço pelo período de três anos, renovável, no cargo de Chefe do Departamento de Homologação de Veículos, com os seguintes fundamentos:
 
 Detém os requisitos legais para o exercício de cargos dirigentes;
 
@@ -107,58 +109,10 @@ A presente designação, que tem cabimento no orçamento de funcionamento do IMT
 
 30 de março de 2022. - O Conselho Diretivo: Eduardo Elísio Silva Peralta Feio, presidente -
 
-Maria da Luz Rodrigues António, vogal - Pedro Miguel Guerreiro Silva, vogal.
+[nome], vogal - [nome], vogal.
 
 Nota curricular
 
-I - Dados pessoais:
-
-Nome: Luís Manuel Costa Paulo
-
-Data de nascimento: [data]
-
-II - Formação:
-
-Mar./2014 - FORGEP - Programa de Formação em Gestão Pública
-
-Dez./2002 - Pós-graduação em Gestão da Segurança e Saúde no Trabalho, Instituto Superior de Ciências da Saúde Sul
-
-Jul./1999 - Licenciatura em Engenharia Mecânica - Ramo de Manutenção, pelo Instituto Superior de Engenharia de Lisboa
-
-Jun./1994 - Bacharelato em Engenharia de Máquinas, pelo Instituo Superior de Engenharia de Lisboa
-
-III - Experiencia profissional:
-
-Desde nov./2012 - Chefe do Departamento de Homologação de Veículos, no Instituto da Mobilidade e dos Transportes, I. P.
-
-De nov./2010 a out./2012 - Chefe do Departamento de Homologação e Registo de Veículos Rodoviários, no Instituto da Mobilidade e dos Transportes Terrestres, I. P.
-
-De nov./2007 a out./2010 - Técnico Superior na Direção de Serviços de Regulação Técnica e de Segurança, com funções do Departamento de Homologação e Registo de Veículos Rodoviários, no Instituto da Mobilidade e dos Transportes Terrestres, I. P.
-
-De abr./2004 a out.2007 - Técnico Superior no Departamento de Aprovação de Veículos da Direção de Serviços de Veículos, na Direção-Geral de Viação.
-
-De set./1999 a mar./2004 - Técnico Superior no Serviço de Acreditação do Instituto Português de Qualidade;
-
-De jan./1995 a ago/1999 - Técnico no Gabinete de Promoção e Informação no Instituto Português da Qualidade;
-
-De out./1991 a jul.1993 - Docente do Ensino Secundário
-
-Principais atividades desenvolvidas no acompanhamento da regulamentação internacional e europeia no âmbito da homologação de veículos e elaboração de legislação nacional na área automóvel.
-
-Representações:
-
-Perito nacional no âmbito da Presidência Portuguesa do Conselho da União Europeia, em 2021 e 2007, no Grupo de Trabalho «Harmonização Técnica»:
-
-Perito nacional, para os seguintes grupos no âmbito da União Europeia:
-
-Forum for the Exchange of Information on Enforcement (desde março de 2019)
-
-Type-Approval Authorities Expert Group (TAAEG), desde 2015
-
-Technical Committee Motor Vehicles (TCMV), desde janeiro de 2008
-
-Committee for the Adaptation to Technical Progress Motor Vehicles (CATP-MV), 2004 a 2008
-
-Auditor Coordenador do Instituto Português de Acreditação, I. P., para organismos de inspeção sectorial.
+[…]
 
 315693665

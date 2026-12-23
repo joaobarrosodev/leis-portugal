@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +89,8 @@ validation:
 
 # Deliberação n.º 1478/2025
 
-Por deliberação de 23 de outubro de 2025, do Conselho de Administração da ULS-Castelo Branco, E. P. E., foi nomeada como Coordenadora dos Técnicos Superiores de Diagnóstico e Terapêutica - Higiene Oral pelo período de três anos em regime de Comissão de Serviço, a Técnica Superior de Diagnóstico e Terapêutica Especialista Principal Maria da Graça Gonçalves David Coelho e de Azevedo Moura, com produção de efeitos a 24 de outubro de 2025, nos termos do artigo 12.º do [Decreto-Lei n.º 111/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190) de 31 de agosto.
+Por deliberação de 23 de outubro de 2025, do Conselho de Administração da ULS-Castelo Branco, E. P. E., foi nomeada como Coordenadora dos Técnicos Superiores de Diagnóstico e Terapêutica - Higiene Oral pelo período de três anos em regime de Comissão de Serviço, a Técnica Superior de Diagnóstico e Terapêutica Especialista Principal [nome], com produção de efeitos a 24 de outubro de 2025, nos termos do artigo 12.º do [Decreto-Lei n.º 111/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190) de 31 de agosto.
 
-19 de novembro de 2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. José António Basílio.
+19 de novembro de 2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. [nome].
 
 319793797

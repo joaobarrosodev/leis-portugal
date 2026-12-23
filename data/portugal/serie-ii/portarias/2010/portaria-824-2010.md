@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3157525:por
 title: Portaria n.º 824/2010
 short_title: null
-summary: Promove ao posto de capitão-tenente da classe de médicos navais o primeiro-tenente João Pedro Vieira Branco
+summary: Promove ao posto de capitão-tenente da classe de médicos navais o primeiro-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de Capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, o Primeiro-tenente da classe de Médicos Navais:
 
-7100100 João Pedro Vieira Branco
+[número] [nome]
 
-(no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 03 de Abril de 2010, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o n.º 2 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida em 24 de Fevereiro de 2005, resultante da promoção ao posto imediato do 64983 Capitão-tenente da classe de Médicos Navais José Rodrigo Nobre Moreira, ficando colocado na 1.ª posição remuneratória do novo posto.
+(no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 03 de Abril de 2010, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o n.º 2 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida em 24 de Fevereiro de 2005, resultante da promoção ao posto imediato do [número] Capitão-tenente da classe de Médicos Navais [nome], ficando colocado na 1.ª posição remuneratória do novo posto.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 7100298 Capitão-tenente da classe de Médicos Navais António José Machado dos Santos de Oliveira Anão.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Capitão-tenente da classe de Médicos Navais [nome].
 
 Ministério da Defesa Nacional - Marinha, 29-10-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

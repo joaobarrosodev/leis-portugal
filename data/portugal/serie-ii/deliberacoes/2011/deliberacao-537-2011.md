@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Ao abrigo do disposto nos números 4 e 5 do artigo 5.º do [Decreto-Lei n.º 147
 
 1 - Atribuir aos seus membros as seguintes áreas de funcionamento:
 
-1.1 - Ao Presidente, Carlos Alberto do Maio Correia;
+1.1 - Ao Presidente, [nome];
 
 a) Direcção de Serviços de Formação e Certificação;
 
@@ -112,7 +114,7 @@ d) Departamento de Difusão e Informação Pública;
 
 e) Direcção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo.
 
-1.2 - À Vogal, Maria Isabel de Jesus da Silva Marques Vicente:
+1.2 - À Vogal, [nome]:
 
 a) Direcção de Serviços de Administração e Recursos;
 
@@ -128,7 +130,7 @@ f) Direcção Regional de Mobilidade e Transportes do Centro;
 
 g) Direcção Regional de Mobilidade e Transportes do Algarve.
 
-1.3 - À Vogal, Ana Isabel Silva Pereira de Miranda Vieira de Freitas:
+1.3 - À Vogal, [nome]:
 
 a) Direcção de Serviços de Regulação Jurídico-Económica;
 
@@ -150,8 +152,8 @@ f) Contratos de concessão em regime de PPP.
 
 3.2 - Que as despesas com obras e aquisições de bens e serviços, incluindo bens duradouros e de investimento, dentro dos limites estabelecidos pelo orçamento anual, superiores a (euro) 50 000, são autorizadas com a assinatura de, pelo menos, dois membros do Conselho Directivo.
 
-4. - Mais deliberou o Conselho Directivo que, nas faltas ou impedimentos do seu Presidente e em caso de empate nas votações, a Vogal Vice-Presidente Maria Isabel de Jesus da Silva Marques Vicente, tem voto de qualidade.
+4. - Mais deliberou o Conselho Directivo que, nas faltas ou impedimentos do seu Presidente e em caso de empate nas votações, a Vogal Vice-Presidente [nome], tem voto de qualidade.
 
-3 de Fevereiro de 2011. - O Presidente do Conselho Directivo do IMTT, I. P., Carlos Alberto do Maio Correia. - Os Vogais: Maria Isabel de Jesus da Silva Marques Vicente e Ana Isabel Silva Pereira de Miranda Vieira de Freitas.
+3 de Fevereiro de 2011. - O Presidente do Conselho Directivo do IMTT, I. P., Carlos Alberto do Maio Correia. - Os Vogais: [nome].
 
 204365288

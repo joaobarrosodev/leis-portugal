@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ deve ler-se:
 
 Acerca do assunto suprarreferido, foi presente a informação n.º I/19340/2023 (Anexo 22).
 
-Após análise, a Câmara deliberou, por maioria, com seis votos a favor (Sr. Presidente, Srs. Vereadores Luís Silva, Elvira Sequeira, Joaquim Cabral, João Trindade e António Rodrigues) e uma abstenção (Sr. Vereador Tiago Ferreira):»
+Após análise, a Câmara deliberou, por maioria, com seis votos a favor (Sr. Presidente, Srs. Vereadores [nome], [nome], [nome], [nome]) e uma abstenção (Sr. [nome]):»
 
 7 de junho de 2023. - O Presidente da Câmara Municipal, Pedro Paulo Ramos Ferreira.
 

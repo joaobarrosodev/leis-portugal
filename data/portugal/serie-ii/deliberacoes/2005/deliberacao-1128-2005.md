@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1128/2005. - Por deliberações do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia de Coimbra, S. A., de 7 de Junho de 2005 e do conselho directivo do Instituto Nacional de Medicina Legal de 28 de Julho de 2005, precedendo parecer prévio da Secretaria-Geral do Ministério da Justiça:
 
-Helena Maria Arede Carvalho Nogueira - reclassificada, ao abrigo das disposições conjugadas dos artigos 4.º, alínea e), 6.º, 7.º e 10.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na categoria de assistente administrativa do quadro de pessoal do INML, para exercer funções na Delagação de Coimbra, cabendo-lhe o escalão 1, índice 199.
+[nome] - reclassificada, ao abrigo das disposições conjugadas dos artigos 4.º, alínea e), 6.º, 7.º e 10.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na categoria de assistente administrativa do quadro de pessoal do INML, para exercer funções na Delagação de Coimbra, cabendo-lhe o escalão 1, índice 199.
 
 28 de Julho de 2005. - O Vice-Presidente do Conselho Directivo, Bernardes Tralhão.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,22 +86,22 @@ validation:
 
 Deliberação n.º 3357/2005 - AP. - Por deliberação de 24 de Junho de 2005 do conselho de administração da Administração Regional de Saúde do Centro:
 
-José Ferreira Antunes, enfermeiro do nível 1, do Centro de Saúde de Alcobaça - autorizado o contrato de trabalho a termo certo, pelo período de três meses, eventualmente renovável por igual período, com início em 25 de Julho de 2005.
+[nome], enfermeiro do nível 1, do Centro de Saúde de Alcobaça - autorizado o contrato de trabalho a termo certo, pelo período de três meses, eventualmente renovável por igual período, com início em 25 de Julho de 2005.
 
-Sandra Ribeiro Jacinto, enfermeira do nível 1, do Centro de Saúde de Pombal - autorizado o contrato de trabalho a termo certo, pelo período de três meses, eventualmente renovável por igual período, com início em 18 de Julho de 2005.
+[nome], enfermeira do nível 1, do Centro de Saúde de Pombal - autorizado o contrato de trabalho a termo certo, pelo período de três meses, eventualmente renovável por igual período, com início em 18 de Julho de 2005.
 
-Vera Filipa da Silva Bizarro, enfermeira do nível 1, do Centro de Saúde da Marinha Grande - autorizado o contrato de trabalho a termo certo, pelo período de três meses, eventualmente renovável por igual período, com início em 18 de Julho de 2005.
+[nome], enfermeira do nível 1, do Centro de Saúde da Marinha Grande - autorizado o contrato de trabalho a termo certo, pelo período de três meses, eventualmente renovável por igual período, com início em 18 de Julho de 2005.
 
 Por deliberação de 29 de Abril de 2005 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Dora Filipa Duarte Fino, enfermeira do nível 1, do Centro de Saúde de Óbidos - autorizado o contrato de trabalho a termo certo, pelo período de três meses, eventualmente renovável por igual período, com início em 1 de Agosto de 2005.
+[nome], enfermeira do nível 1, do Centro de Saúde de Óbidos - autorizado o contrato de trabalho a termo certo, pelo período de três meses, eventualmente renovável por igual período, com início em 1 de Agosto de 2005.
 
-Sandra Cristina Figueira Costa, enfermeira do nível 1, do Centro de Saúde de Alcobaça - autorizado o contrato de trabalho a termo certo, pelo período de três meses, eventualmente renovável por igual período, com início em 25 de Julho de 2005.
+[nome], enfermeira do nível 1, do Centro de Saúde de Alcobaça - autorizado o contrato de trabalho a termo certo, pelo período de três meses, eventualmente renovável por igual período, com início em 25 de Julho de 2005.
 
 Por deliberação de 5 de Agosto de 2005 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Cátia Marina Martins Dias e Maria Cláudia Lopes Gouveia, enfermeiras do nível 1 do Centro de Saúde de Caldas da Rainha - autorizados os contratos de trabalho a termo certo, pelo período de três meses, eventualmente renováveis por igual período, com início em 17 e 22 de Agosto de 2005.
+[nome], enfermeiras do nível 1 do Centro de Saúde de Caldas da Rainha - autorizados os contratos de trabalho a termo certo, pelo período de três meses, eventualmente renováveis por igual período, com início em 17 e 22 de Agosto de 2005.
 
-Hélia Margarida Rodrigues Gomes, Marta Isabel Rodrigues Duarte e Sara Filipa Santos Pedrosa, enfermeira do nível 1 do Centro de Saúde de Pombal - autorizados os contratos de trabalho a termo certo, pelo período de três meses, eventualmente renováveis por igual período, com início em 24 de Agosto e 1 e 5 de Setembro de 2005.
+[nome], [nome], enfermeira do nível 1 do Centro de Saúde de Pombal - autorizados os contratos de trabalho a termo certo, pelo período de três meses, eventualmente renováveis por igual período, com início em 24 de Agosto e 1 e 5 de Setembro de 2005.
 
 13 de Setembro de 2005. - O Coordenador, Jorge Manuel da Silva Pereira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1002/2006
 
-A firma Wyeth Leberle Portugal (Farma), Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
+A firma [nome] (Farma), Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
 Premelle LD 0,3/1,5, Comprimido Revestido a 0,3 mg + 1,5 mg, concedida em 18 de Julho de 2001, consubstanciada na autorização com os registos n.os 3661188 e 5534284;
 

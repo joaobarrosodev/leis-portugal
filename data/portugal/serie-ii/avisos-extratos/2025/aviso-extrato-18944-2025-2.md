@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Consolidação definitiva da mobilidade na carreira/categoria de técnico superi
 
 No uso das competências que me foram delegadas pelo Sr. Presidente por Despacho n.º 17/2023 de 19/05, e em cumprimento do disposto na alínea b do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20/06, torna-se público que nos termos do artigo 99.º-A do anexo ao diploma supra referenciado, foi autorizada por meu despacho, a seguir identificado, a consolidação definitiva da seguinte situação de mobilidade na categoria, nomeadamente:
 
-Despacho n.º 19/2025, de 07 maio de 2025 - Tânia Sofia Soares Ribeiro Rodrigues, na carreira/categoria de técnico superior, posição 1, nível 16, com efeitos a 05 de maio de 2025.
+Despacho n.º 19/2025, de 07 maio de 2025 - [nome], na carreira/categoria de técnico superior, posição 1, nível 16, com efeitos a 05 de maio de 2025.
 
 17 de julho de 2025. - A Vereadora do Pelouro dos Recursos Humanos, Ana Maduro, Dr.ª
 

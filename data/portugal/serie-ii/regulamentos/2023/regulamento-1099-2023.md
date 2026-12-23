@@ -4,7 +4,7 @@ id: pt:dre:222832520:por
 title: Regulamento n.º 1099/2023
 short_title: null
 summary: Aprovação do Regulamento de Segurança e de Utilização dos Espaços de Acesso Público do Estádio Municipal de Leiria
-  Dr. Magalhães Pessoa
+  Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,17 +127,17 @@ validation:
 
 # Regulamento n.º 1099/2023
 
-Aprovação do Regulamento de Segurança e de Utilização dos Espaços de Acesso Público do Estádio Municipal de Leiria Dr. Magalhães Pessoa
+Aprovação do Regulamento de Segurança e de Utilização dos Espaços de Acesso Público do Estádio Municipal de Leiria Dr. [nome]
 
-Carlos Jorge Pedro Simões Palheira, Vereador com funções atribuídas no domínio do Desporto pelo [Despacho n.º 66/2022](https://diariodarepublica.pt/dr/detalhe/despacho/66-2022-177143570), publicitado pelo [Edital n.º 101/2022](https://diariodarepublica.pt/dr/detalhe/edital/101-2022-178349084), ambos de 15 de junho, no uso da competência prevista na alínea t) do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, delegada pelo referido despacho, torna público que a Assembleia Municipal de Leiria em sua sessão ordinária de 22 de setembro de 2023, no uso da competência prevista no disposto na alínea g) do n.º 1 do artigo 25.º do Anexo I da citada Lei, aprovou, sob proposta da Câmara Municipal de Leiria aprovada em sua reunião ordinária de 11 de julho de 2023, o Regulamento de Segurança e de Utilização dos Espaços de Acesso Público do Recinto Desportivo Estádio Municipal de Leiria Dr. Magalhães Pessoa, com o teor que se segue.
+Carlos Jorge Pedro Simões Palheira, Vereador com funções atribuídas no domínio do Desporto pelo [Despacho n.º 66/2022](https://diariodarepublica.pt/dr/detalhe/despacho/66-2022-177143570), publicitado pelo [Edital n.º 101/2022](https://diariodarepublica.pt/dr/detalhe/edital/101-2022-178349084), ambos de 15 de junho, no uso da competência prevista na alínea t) do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, delegada pelo referido despacho, torna público que a Assembleia Municipal de Leiria em sua sessão ordinária de 22 de setembro de 2023, no uso da competência prevista no disposto na alínea g) do n.º 1 do artigo 25.º do Anexo I da citada Lei, aprovou, sob proposta da Câmara Municipal de Leiria aprovada em sua reunião ordinária de 11 de julho de 2023, o Regulamento de Segurança e de Utilização dos Espaços de Acesso Público do Recinto Desportivo Estádio Municipal de Leiria Dr. [nome], com o teor que se segue.
 
-Regulamento de Segurança e de Utilização dos Espaços de Acesso Público do Recinto Desportivo Estádio Municipal de Leiria Dr. Magalhães Pessoa
+Regulamento de Segurança e de Utilização dos Espaços de Acesso Público do Recinto Desportivo Estádio Municipal de Leiria Dr. [nome]
 
 Preâmbulo
 
 O presente Regulamento de Segurança e de Utilização dos Espaços de Acesso Público (RSUEAP), visa responder ao disposto na [Lei n.º 39/2009](https://diariodarepublica.pt/dr/detalhe/lei/39-2009-493201), de 30 de julho, alterada e republicada pela [Lei n.º 92/2021](https://diariodarepublica.pt/dr/detalhe/lei/92-2021-176075681), de 17 de dezembro, que estabelece o regime jurídico da segurança e combate ao racismo, à xenofobia e à intolerância nos espetáculos desportivos, ou atos com eles relacionados, de forma a possibilitar a realização dos mesmos com segurança e de acordo com os princípios éticos inerentes à sua prática.
 
-O Município de Leiria é proprietário do Recinto Desportivo Estádio Municipal de Leiria, Dr. Magalhães Pessoas (EML) de Leiria.
+O Município de Leiria é proprietário do Recinto Desportivo Estádio Municipal de Leiria, Dr. [nome] (EML) de Leiria.
 
 O promotor dos espetáculos desportivos ou qualquer outra entidade utilizadora do recinto desportivo em apreço, deve dar total cumprimento ao presente RSUEAP.
 
@@ -147,17 +149,17 @@ Dispõe o n.º 1 do artigo 7.º da [Lei n.º 39/2009](https://diariodarepublica.
 
 O presente regulamento integra as recomendações apresentadas pelas entidades emissoras de parecer prévio.
 
-Fazendo uma ponderação dos custos e benefícios das medidas projetadas que se pretendem alcançar com o presente regulamento, verifica-se que a criação de normas de segurança e de utilização dos espaços de acesso público do recinto desportivo Estádio Municipal de Leiria Dr. Magalhães Pessoa traduz-se em benefícios potencialmente superiores aos custos, permitindo a ocupação e utilização ordenada deste complexo desportivo por todos os seus utilizadores.
+Fazendo uma ponderação dos custos e benefícios das medidas projetadas que se pretendem alcançar com o presente regulamento, verifica-se que a criação de normas de segurança e de utilização dos espaços de acesso público do recinto desportivo Estádio Municipal de Leiria Dr. [nome] traduz-se em benefícios potencialmente superiores aos custos, permitindo a ocupação e utilização ordenada deste complexo desportivo por todos os seus utilizadores.
 
 O presente regulamento produz efeitos externos, pelo que foi publicitado o início do procedimento da sua elaboração na Internet, no sítio institucional do Município de Leiria, através do [Edital n.º 132/2023](https://diariodarepublica.pt/dr/detalhe/edital/132-2023-206353400), de 20 de junho, nos termos e para efeitos do disposto no n.º 1 do artigo 98.º do Código do Procedimento Administrativo, pelo período de 10 dias úteis para constituição de interessados e apresentação de contributos. Decorrido este prazo, não se constituíram quaisquer interessados, nem foram apresentados quaisquer contributos para a sua elaboração.
 
-Considerando que os municípios dispõem de atribuições no domínio do desporto, conforme consta da alínea f) do n.º 2 do artigo 23.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa e no exercício das competências que lhe são conferidas pelo disposto na alínea k) do n.º 1 do artigo 33.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, a Câmara Municipal de Leiria elaborou o projeto de Regulamento de Segurança e de Utilização dos Espaços de Acesso Público do Recinto Desportivo Estádio Municipal de Leiria Dr. Magalhães Pessoa, o qual foi aprovado pela Câmara Municipal, em sua reunião de 11 de julho de 2023, e, ao abrigo do disposto na alínea g) do n.º 1 do artigo 25.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, aprovado pela Assembleia Municipal na sua sessão ordinária de 22 de setembro de 2023.
+Considerando que os municípios dispõem de atribuições no domínio do desporto, conforme consta da alínea f) do n.º 2 do artigo 23.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa e no exercício das competências que lhe são conferidas pelo disposto na alínea k) do n.º 1 do artigo 33.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, a Câmara Municipal de Leiria elaborou o projeto de Regulamento de Segurança e de Utilização dos Espaços de Acesso Público do Recinto Desportivo Estádio Municipal de Leiria Dr. [nome], o qual foi aprovado pela Câmara Municipal, em sua reunião de 11 de julho de 2023, e, ao abrigo do disposto na alínea g) do n.º 1 do artigo 25.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, aprovado pela Assembleia Municipal na sua sessão ordinária de 22 de setembro de 2023.
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento estabelece o regime de segurança e de utilização dos espaços de acesso público do Estádio Municipal de Leiria Dr. Magalhães Pessoas de Leiria (doravante abreviadamente designado por "Recinto").
+O presente regulamento estabelece o regime de segurança e de utilização dos espaços de acesso público do Estádio Municipal de Leiria Dr. [nome] (doravante abreviadamente designado por "Recinto").
 
 ###### Artigo 2.º — Âmbito
 
@@ -251,9 +253,9 @@ v) Quarenta e dois (42) Camarotes:
 
 2) Bancada Nascente - 27 Camarotes com o total de 401 lugares;
 
-vi) Camarote Presidencial com 271 lugares, situado na Bancada Poente, Piso 1;
+vi) [nome] com 271 lugares, situado na Bancada Poente, Piso 1;
 
-vii) Retaguarda Camarote Presidencial com 560m2 de área útil, situada na Bancada Poente, Piso 1;
+vii) Retaguarda [nome] com 560m2 de área útil, situada na Bancada Poente, Piso 1;
 
 viii) Corporate Club com 550m2 de área útil com capacidade para 300 pessoas, situado na Bancada Poente, Piso 1;
 
@@ -293,7 +295,7 @@ b) Parques exteriores - na envolvente do recinto existem mais parques de estacio
 
 ###### Artigo 6.º — Identificação dos recintos desportivos
 
-São abrangidos pelo presente regulamento o recinto desportivo do Estádio Municipal de Leiria Dr. Magalhães Pessoa.
+São abrangidos pelo presente regulamento o recinto desportivo do Estádio Municipal de Leiria Dr. [nome].
 
 ###### Artigo 7.º — Área
 
@@ -407,7 +409,7 @@ Em dias de evento com necessidade de parque de autocarros da equipa visitada, se
 
 ###### Artigo 14.º — Viaturas pertencentes às forças de segurança, à Autoridade Nacional de Proteção Civil, bombeiros e serviços de emergência médica
 
-As forças de segurança, a Autoridade Nacional de Proteção Civil, os bombeiros e os serviços de emergência médica param ou estacionam as suas viaturas na zona de estacionamento à frente da porta 2 do estádio e nos espaços definidos na tabela abaixo, em espaço reservado para o efeito nos dias de competição de risco elevado. O acesso das viaturas é por avenidas de duas faixas de rodagem para cada sentido, sendo a avenida Bernardino Pimenta, até ao acesso ao estádio que estará vedado pelo perímetro de segurança montado nos dias de evento com necessidade de controlo de acessos de viaturas e pessoas.
+As forças de segurança, a Autoridade Nacional de Proteção Civil, os bombeiros e os serviços de emergência médica param ou estacionam as suas viaturas na zona de estacionamento à frente da porta 2 do estádio e nos espaços definidos na tabela abaixo, em espaço reservado para o efeito nos dias de competição de risco elevado. O acesso das viaturas é por avenidas de duas faixas de rodagem para cada sentido, sendo a avenida [nome], até ao acesso ao estádio que estará vedado pelo perímetro de segurança montado nos dias de evento com necessidade de controlo de acessos de viaturas e pessoas.
 
 |  | Localização/Local de controlo | Destinatários | Quantidade<br>de lugares | Acesso | Tipo de controlo | Controlo<br>de entrada |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -428,7 +430,7 @@ As forças de segurança, a Autoridade Nacional de Proteção Civil, os bombeiro
 
 ###### Artigo 15.º — Viaturas pertencentes às comitivas dos clubes, associações ou sociedades desportivas em competição, árbitros, juízes ou cronometristas
 
-1 - As comitivas dos clubes, associações ou sociedades desportivas em competição, árbitros, juízes ou cronometristas param ou estacionam as suas viaturas no interior do edifício, no parque técnico, coberto, na bancada poente. O acesso das viaturas é por avenidas de duas faixas de rodagem para cada sentido, sendo a avenida Bernardo Pimenta, e ponte do Euro 2004 até ao acesso ao estádio que estará vedado pelo perímetro de segurança montado nos dias de evento com necessidade de controlo de acessos de viaturas e pessoas.
+1 - As comitivas dos clubes, associações ou sociedades desportivas em competição, árbitros, juízes ou cronometristas param ou estacionam as suas viaturas no interior do edifício, no parque técnico, coberto, na bancada poente. O acesso das viaturas é por avenidas de duas faixas de rodagem para cada sentido, sendo a avenida [nome], e ponte do Euro 2004 até ao acesso ao estádio que estará vedado pelo perímetro de segurança montado nos dias de evento com necessidade de controlo de acessos de viaturas e pessoas.
 
 2 - Nas competições de jogos coletivos a distribuição de quantidade de lugares de estacionamento é feita da seguinte forma:
 
@@ -448,7 +450,7 @@ d) PSP - 4 lugares. Controlo visual de entidade normalmente acreditada;
 
 e) Emergência médica - 1 lugar para ambulância à entrada do parque técnico. Controlo visual de entidade normalmente acreditada;
 
-f) Entidades oficiais - 1 lugar Presidencial. Controlo visual na rotunda da 'Bola' e no portão de entrada do parque técnico, acesso por listagem;
+f) Entidades oficiais - 1 lugar [nome]. Controlo visual na rotunda da 'Bola' e no portão de entrada do parque técnico, acesso por listagem;
 
 g) Proteção Civil - 2 lugares. Controlo visual na rotunda da 'Bola' e no portão de entrada do parque técnico, acesso por listagem.
 
@@ -464,9 +466,9 @@ d) Emergência médica - 1 lugar para ambulância à entrada do parque técnico.
 
 e) Proteção Civil - 2 lugares. Controlo visual na rotunda da 'Bola' e no portão de entrada do parque técnico, acesso por listagem;
 
-f) Entidades oficiais - 1 lugar Presidencial. Controlo visual na rotunda da 'Bola' e no portão de entrada do parque técnico, acesso por listagem.
+f) Entidades oficiais - 1 lugar [nome]. Controlo visual na rotunda da 'Bola' e no portão de entrada do parque técnico, acesso por listagem.
 
-4 - O acesso é feito pela avenida Bernardo Pimenta e Ponte Euro 2004 para a rotunda da 'Bola' para acesso circundante ao Estádio, virando à direita para a entrada no portão do Parque Técnico.
+4 - O acesso é feito pela avenida [nome] 2004 para a rotunda da 'Bola' para acesso circundante ao Estádio, virando à direita para a entrada no portão do Parque Técnico.
 
 5 - O controlo de acessos é feito por meio de Assistente de Recinto Desportivo no portão de entrada do Parque Técnico. Para o efeito todos os ocupantes da viatura devem constar de listagem, ter acreditação, bilhete de ingresso ou convite.
 
@@ -482,11 +484,11 @@ A Câmara Municipal de Leiria e outras entidades utilizadoras do Recinto ficam o
 
 ###### Artigo 17.º — Plano de Emergência Interno
 
-O plano de emergência interno (PEI) do Estádio Municipal de Leiria Dr. Magalhães Pessoa consta do Anexo II ao presente regulamento, do qual faz parte integrante.
+O plano de emergência interno (PEI) do Estádio Municipal de Leiria Dr. [nome] consta do Anexo II ao presente regulamento, do qual faz parte integrante.
 
 ###### Artigo 18.º — Plano de evacuação de pessoas
 
-O plano de evacuação (PE) do Estádio Municipal de Leiria Dr. Magalhães Pessoa consta do Anexo II ao presente regulamento, do qual faz parte integrante.
+O plano de evacuação (PE) do Estádio Municipal de Leiria Dr. [nome] consta do Anexo II ao presente regulamento, do qual faz parte integrante.
 
 ###### Artigo 19.º — Designação Gestor de Segurança
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1797709:por
 title: Despacho n.º 523/2010
 short_title: null
-summary: Delegação de competências no Secretário de Estado Adjunto, da Indústria e do Desenvolvimento, Fernando Medina Maciel
-  Almeida Correia
+summary: Delegação de competências no Secretário de Estado Adjunto, da Indústria e do Desenvolvimento, [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -201,7 +202,7 @@ validation:
 
 Nos termos das disposições conjugadas do n.º 3 artigo 8.º e do artigo 17.º do [Decreto-Lei n.º 321/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-2009-482658), de 11 de Dezembro, dos artigos 35.º e 36.º do Código do Procedimento Administrativo, atento o disposto no [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, republicado pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 2 de Outubro, que aprova o Código dos Contratos Públicos (CCP), designadamente na alínea f) do n.º 1 do artigo 14.º e nos artigos 109.º e 110.º, delego:
 
-1 - No Secretário de Estado Adjunto, da Indústria e do Desenvolvimento, Fernando Medina Maciel Almeida Correia, com a faculdade de subdelegação, as seguintes competências:
+1 - No Secretário de Estado Adjunto, da Indústria e do Desenvolvimento, [nome], com a faculdade de subdelegação, as seguintes competências:
 
 1.1 - As minhas competências próprias relativas aos seguintes serviços, organismos e entidades, incluindo comissões, programas ou grupos de trabalho criados ou a criar no seu âmbito:
 
@@ -259,7 +260,7 @@ h) Fundo de Desenvolvimento Empresarial.
 
 1.6 - As competências de exercício da função accionista do Estado, nos termos da legislação aplicável, na Empresa de Desenvolvimento Mineiro, S. A.
 
-2 - Delego no Secretário de Estado do Comércio, Serviços e da Defesa do Consumidor, Fernando Pereira Serrasqueiro, com a faculdade de subdelegação, as seguintes competências:
+2 - Delego no Secretário de Estado do Comércio, Serviços e da Defesa do Consumidor, [nome], com a faculdade de subdelegação, as seguintes competências:
 
 2.1 - As minhas competências próprias relativas aos seguintes serviços, organismos e entidades, incluindo comissões, programas ou grupos de trabalho criados ou a criar no seu âmbito:
 

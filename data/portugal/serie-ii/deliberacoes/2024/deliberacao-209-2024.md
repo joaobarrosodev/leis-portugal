@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:840850160:por
 title: Deliberação n.º 209/2024
 short_title: null
-summary: Subdelegação de competências no diretor do Departamento de Contratualização e Serviço ao Utente, Dr. Pedro Miguel
-  Casado Espanhol
+summary: Subdelegação de competências no diretor do Departamento de Contratualização e Serviço ao Utente, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +92,9 @@ validation:
 
 # Deliberação n.º 209/2024
 
-Subdelegação de competências no Diretor do Departamento de Contratualização e Serviço ao Utente, o Senhor Dr. Pedro Miguel Casado Espanhol
+Subdelegação de competências no Diretor do Departamento de Contratualização e Serviço ao Utente, o Senhor Dr. [nome]
 
-Nos termos previstos nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do setor público empresarial, o Conselho de Administração da Unidade Local de Saúde do Estuário do Tejo, E. P. E., delega no Diretor do Departamento de Contratualização e Serviço ao Utente, o Senhor Dr. Pedro Miguel Casado Espanhol, as seguintes competências:
+Nos termos previstos nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do setor público empresarial, o Conselho de Administração da Unidade Local de Saúde do Estuário do Tejo, E. P. E., delega no Diretor do Departamento de Contratualização e Serviço ao Utente, o Senhor Dr. [nome], as seguintes competências:
 
 1 - Dar despacho ao expediente quando devidamente autorizado na sequência de faltas e/ou impedimentos do Presidente do Conselho de Administração ou quem o substitua;
 
@@ -133,7 +134,7 @@ b) Tomar conhecimento e determinar as medidas adequadas, se for caso disso, sobr
 
 10 - Autorizar o pagamento de despesas com meios complementares de diagnóstico e tratamentos realizados em outros estabelecimentos de saúde, até ao limite estabelecido na alínea anterior;
 
-Pelo presente Despacho, e no exercício das competências subdelegadas por força do despacho de subdelegação de competências, datada de 30 de junho de 2023, e por deliberação do Conselho de Administração em reunião havida na mesma data, consideram-se ratificados todos os atos praticados pela Sr.ª Dr.ª Ana Turégano Honório, desde o passado dia 1 de janeiro de 2024 até às 24:00 horas da presente data.
+Pelo presente Despacho, e no exercício das competências subdelegadas por força do despacho de subdelegação de competências, datada de 30 de junho de 2023, e por deliberação do Conselho de Administração em reunião havida na mesma data, consideram-se ratificados todos os atos praticados pela Sr.ª Dr.ª [nome], desde o passado dia 1 de janeiro de 2024 até às 24:00 horas da presente data.
 
 A presente Deliberação produz efeitos a 1 de janeiro de 2024, considerando-se ratificados todos os atos entretanto praticados pelo delegado e que estejam de acordo com os termos da presente delegação.
 

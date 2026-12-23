@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,27 +88,27 @@ Declaração de rectificação n.º 633/2011
 
 Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 55, de 18 de Março de 2011, a pp. 13093 e 13094, a deliberação n.º 694/2011, rectifica-se a mesma. Assim, onde se lê:
 
-«Licenciado Paulo Jorge Sampaio da Cruz Magalhães - Leiria.
+«Licenciado [nome] - Leiria.
 
 [...]
 
-Licenciada Ana Rita da Silva Dias dos Santos - Grande Lisboa Noroeste-Sintra.
+Licenciada [nome] - Grande Lisboa Noroeste-Sintra.
 
 [...]
 
-Licenciada Maria de Fátima Pires Rita Coelho - Santiago do Cacém.»
+Licenciada [nome] - Santiago do Cacém.»
 
 deve ler-se:
 
-«Licenciado Paulo Jorge Sampaio da Cruz Magalhães - Paços de Ferreira.
+«Licenciado [nome] - Paços de Ferreira.
 
 [...]
 
-Licenciada Ana Rita da Silva Dias dos Santos - Leiria.
+Licenciada [nome] - Leiria.
 
 [...]
 
-Licenciada Maria de Fátima Pires Rita Coelho - Barreiro.»
+Licenciada [nome] - Barreiro.»
 
 21 de Março de 2011. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.
 

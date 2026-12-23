@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 625/2003 - AP. - Por deliberações do conselho de administração do Centro Hospitalar de Vila Real/Peso da Régua, S. A., de 16 de Outubro de 2002 e do conselho de administração da Administração Regional de Saúde do Centro de 20 de Fevereiro de 2003:
 
-Maria Teresa dos Santos Morais Azevedo, assistente administrativa principal do quadro de pessoal do Centro Hospitalar de Vila Real/ Peso da Régua, S. A. - autorizada a transferência, para idêntico lugar, do quadro de pessoal do Centro de Lamego.
+[nome], assistente administrativa principal do quadro de pessoal do Centro Hospitalar de Vila Real/ Peso da Régua, S. A. - autorizada a transferência, para idêntico lugar, do quadro de pessoal do Centro de Lamego.
 
 6 de Maio de 2003. - O Coordenador, José Manuel Henriques Mota de Faria.

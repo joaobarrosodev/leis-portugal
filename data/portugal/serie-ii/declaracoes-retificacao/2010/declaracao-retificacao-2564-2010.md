@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1028941:por
 title: Declaração de Rectificação n.º 2564/2010
 short_title: null
-summary: Rectifica a declaração de rectificação n.º 2346/2010 relativa ao 1SAR INF REF DFA 52419811, Rui Nogueira
+summary: Rectifica a declaração de rectificação n.º 2346/2010 relativa ao 1SAR INF REF DFA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,6 +115,6 @@ Nos termos da alínea a) do artigo 160.º do EMFAR ([Decreto-Lei n.º 236/99](ht
 
 Por despacho de 24 de Julho de 2005, nos termos do [Decreto-Lei n.º 43/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1976-506028), foi qualificado DFA em 24 Julho de 2005.»
 
-24 de Novembro de 2010. - O Chefe da Repartição, Francisco Xavier Ferreira de Sousa, Cor. Cav.
+24 de Novembro de 2010. - O Chefe da Repartição, [nome], Cor. Cav.
 
 204027988

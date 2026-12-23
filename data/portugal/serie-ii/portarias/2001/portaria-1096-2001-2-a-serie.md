@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ Quadro de oficiais ENGAER:
 
 Tenente:
 
-TENG ENGAER 111554 F, Carlos Alberto Lopes Ramos Batalha - DMA.
+TENG ENGAER [número] F, [nome] - DMA.
 
-TENG ENGAER 119832 H, Isabel Alexandra Menau Machado - DMA.
+TENG ENGAER [número] H, [nome] - DMA.
 
-TENG ENGAER 119384 J, Luís Miguel Mouta Meireles - DMA.
+TENG ENGAER [número] J, [nome] - DMA.
 
-TENG ENGAER 119788 G, Pedro Manuel Magalhães Leite Gabriel - DMA.
+TENG ENGAER [número] G, [nome] - DMA.
 
-TENG ENGAER 111662 C, Hugo Gomes Mendes Sentieiro - DMA.
+TENG ENGAER [número] C, [nome] - DMA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2000.
 

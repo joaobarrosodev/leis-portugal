@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração de Retificação n.º 683/2025/2
 
-No Diário da República, 2.ª série, n.º 138, de 21 de julho de 2025, foi publicado com inexatidão o Despacho n.º 8381/2025, relativo à designação da mestre Maria Guadalupe Fardilha Videira para exercer funções de técnica especialista do Gabinete do Secretário de Estado do Turismo, Comércio e Serviços.
+No Diário da República, 2.ª série, n.º 138, de 21 de julho de 2025, foi publicado com inexatidão o Despacho n.º 8381/2025, relativo à designação da mestre [nome] para exercer funções de técnica especialista do Gabinete do Secretário de Estado do Turismo, Comércio e Serviços.
 
 Assim, onde se lê no ponto 4:
 

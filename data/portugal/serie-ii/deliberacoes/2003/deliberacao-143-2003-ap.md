@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 143/2003 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 23 de Outubro de 2002:
 
-Dr.ª Elisa Nunes Rodrigues Dinis Jorge Silva - autorizada a renovação da comissão de serviço como directora dos serviços farmacêuticos deste Hospital, em regime de substituição, pelo prazo de seis meses, nos termos do disposto no n.º 3 do artigo 21.º da lei n.º 49/99, de 22 de Junho, com efeitos a partir de 1 de Novembro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome] - autorizada a renovação da comissão de serviço como directora dos serviços farmacêuticos deste Hospital, em regime de substituição, pelo prazo de seis meses, nos termos do disposto no n.º 3 do artigo 21.º da lei n.º 49/99, de 22 de Junho, com efeitos a partir de 1 de Novembro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 9 de Dezembro de 2002. - O Director, João Borges de Oliveira.

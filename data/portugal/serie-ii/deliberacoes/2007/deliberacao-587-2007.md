@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Em cumprimento do determinado na [Lei n.º 26/94](https://diariodarepublica.pt/d
 
 Conselho administrativo da Faculdade de Ciências da Universidade de Lisboa:
 
-Apoio à fotobiografia do matemático António Aniceto Monteiro - edição comemorativa do centenário - Euro 1500;
+Apoio à fotobiografia do matemático [nome] - edição comemorativa do centenário - Euro 1500;
 
 Apoio à 59.º Conferência Internacional da IAESTE - Euro 500.
 
 Conselho administrativo da Faculdade de Letras da Universidade de Lisboa:
 
-Apoio à edição em homenagem ao Prof. Doutor António Marques de Almeida - Euro 1500.
+Apoio à edição em homenagem ao Prof. [nome] - Euro 1500.
 
 Conselho administrativo da Faculdade de Direito da Universidade de Lisboa:
 
@@ -116,7 +118,7 @@ Apoio ao XI Sarau Académico - Euro 500.
 
 Associação de Estudantes da Faculdade de Medicina da Universidade de Lisboa:
 
-Apoio à sessão especial do musical Canção de Lisboa, de Filipe La Féria, comemorativa de 10.º aniversário da Tuna Médica de Lisboa - Euro 500;
+Apoio à sessão especial do musical Canção de Lisboa, de [nome], comemorativa de 10.º aniversário da Tuna Médica de Lisboa - Euro 500;
 
 Apoio à reunião geral da IFMSA - Euro 500;
 
@@ -140,7 +142,7 @@ Apoio ao Moot Court Nacional de Direito Constitucional - 2.ª Edição 1000;
 
 Apoio ao Rally Paper Jurídico - Euro 250;
 
-Apoio à Barituna na organização da VII Xácara das Bruxas e na colaboração da tomada de posse do reitor - Euro 1000;
+Apoio à Barituna na organização da VII [nome] e na colaboração da tomada de posse do reitor - Euro 1000;
 
 Apoio ao concurso de curta-metragem, fotografia, literatura e BD (reforço do apoio) - Euro 250.
 

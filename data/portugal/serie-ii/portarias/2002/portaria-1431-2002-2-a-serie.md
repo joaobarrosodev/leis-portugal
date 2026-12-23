@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 1431/2002 (2.ª série)
 
-Portaria n.º 1431/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea a) do n.º 1 do artigo 218.º do mesmo Estatuto, os subtenentes da classe de técnicos superiores navais 416485, STEN TSN Carlos Manuel Baptista Valentim; 9100393, STEN GRAD 2TEN TSN Sara de Jesus de Vidigal e Almada Lobo; 9100593, STEN GRAD 2TEN TSN Carla Maria Rodrigues Rolo; 9319093, STEN TSN Marta da Conceição dos Santos Gabriel; 9102593, STEN GRAD 2TEN TSN Sandra Maria Ribeiro Henriques; 9101195, STEN GRAD 2TEN TSN Otília Maria Costa Pereira; 9100793, STEN GRAD 2TEN TSN Maria de Fátima Martins Cosme Leston; 9101193, STEN GRAD 2TEN TSN Cidália Maria Baião Policarpo Anjos; 9100496, STEN GRAD 2TEN TSN Filipe José dos Santos Coutinho; 9101793, STEN GRAD 2TEN TSN Diocleciano Manuel Branco Batista; 9100898, STEN TSN Sara Abrantes Guerreiro; 9101795, STEN GRAD 2TEN TSN João António dos Santos do Carmo; 9101893, STEN GRAD 2TEN TSN João Carlos Barreiro Rodrigues Vacas; 9100996, STEN GRAD 2TEN TSN Isabel Cristina Salgueiro da Cruz; 9100998, STEN TSN Alexandra Maria de Sousa Fernandes Lima e 9101098, STEN TSN Ernestina Maria Santos Silva, que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigo 56.º e 228.º do mencionado Estatuto, a contar de 1 de Setembro de 2002, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, nos termos do n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto.
+Portaria n.º 1431/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea a) do n.º 1 do artigo 218.º do mesmo Estatuto, os subtenentes da classe de técnicos superiores navais [número], [nome]; [número], [nome] 2TEN TSN [nome]; [número], [nome] 2TEN TSN [nome]; [número], [nome]; [número], [nome] 2TEN TSN [nome]; [número], [nome] 2TEN TSN [nome]; [número], [nome] 2TEN TSN [nome]; [número], [nome] 2TEN TSN [nome]; [número], [nome] 2TEN TSN [nome]; [número], [nome] 2TEN TSN [nome]; [número], [nome]; [número], [nome] 2TEN TSN [nome]; [número], [nome] 2TEN TSN [nome]; [número], [nome] 2TEN TSN [nome]; [número], [nome] e [número], [nome], que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigo 56.º e 228.º do mencionado Estatuto, a contar de 1 de Setembro de 2002, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, nos termos do n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto.
 
 13 de Setembro de 2002. - O Chefe do Estado-Maior da Armada, José Manuel Garcia Mendes Cabeçadas, almirante.

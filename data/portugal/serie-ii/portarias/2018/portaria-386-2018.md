@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Tendo em conta ainda que a presente decisão do Governo foi comunicada à Assemb
 
 Tudo visto, ao abrigo do disposto no n.º 1 e nas alíneas f) e n) do n.º 3 do artigo 14.º da Lei de Defesa Nacional, aprovada pela [Lei Orgânica n.º 1-B/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/52-2009-492378), de 7 de julho, republicada pela [Lei Orgânica n.º 5/2014](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2014-56384876), de 29 de agosto, e nos termos do disposto no n.º 1 do artigo 2.º do [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, alterado pelos [Decretos-Leis n.os 348/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/348-1999-533780), de 27 de agosto, e [299/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-2003-440082), de 4 de dezembro, determina o Ministro da Defesa Nacional o seguinte:
 
-1 - Fica o Chefe do Estado-Maior-General das Forças Armadas, Almirante António Silva Ribeiro, autorizado a empregar e a sustentar, como contributo de Portugal para FMN, uma missão militar constituída por um oficial superior, a qual ficará colocada na sua direta dependência.
+1 - Fica o Chefe do Estado-Maior-General das Forças Armadas, Almirante [nome], autorizado a empregar e a sustentar, como contributo de Portugal para FMN, uma missão militar constituída por um oficial superior, a qual ficará colocada na sua direta dependência.
 
 2 - A duração da missão será de um ano, automaticamente renovável por iguais períodos, enquanto se mantiver o interesse do Estado português de nela participar.
 

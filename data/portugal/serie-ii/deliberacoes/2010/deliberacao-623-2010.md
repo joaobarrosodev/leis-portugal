@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,9 +145,9 @@ Cumprindo o previsto no n.º 1 artigo 6.º do [Decreto-Lei n.º 34/2009](https:/
 
 Presidente: Dr. Ricardo Sérgio Pardal Marques, Vereador
 
-Vogais efectivos: Engenheiro Arnaldo Duarte Araújo Borges Ferreira, Chefe de Divisão; Manuel Jorge Gomes Nunes, Coordenador Funcional da DAF.
+Vogais efectivos: Engenheiro [nome], Chefe de Divisão; [nome], Coordenador Funcional da DAF.
 
-Vogais suplentes: Engenheiro José Júlio Henriques Norte, Vereador; Sandrine Bento de Matos, Técnica Superior.
+Vogais suplentes: Engenheiro José Júlio Henriques Norte, Vereador; [nome], Técnica Superior.
 
 Propõe-se também que sejam delegadas todas as competências no júri com excepção da competência para a decisão de qualificação dos candidatos e para a decisão de adjudicação."
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,14 +92,14 @@ validation:
 
 # Deliberação n.º 1169/2003 - AP
 
-Deliberação n.º 1169/2003 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 20 de Maio de 2003, foi devidamente homologada a comissão de avaliação que irá efectuar a avaliação curricular da assistente de dermatologia Dr.ª Fernanda Maria Guerra Cabral Neves, nos termos e para os efeitos previstos na alínea b) do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho:
+Deliberação n.º 1169/2003 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 20 de Maio de 2003, foi devidamente homologada a comissão de avaliação que irá efectuar a avaliação curricular da assistente de dermatologia Dr.ª [nome], nos termos e para os efeitos previstos na alínea b) do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho:
 
-Presidente - Dr. Manuel Simões Pereira Nobre, director clínico do Centro Hospitalar das Caldas da Rainha.
+Presidente - Dr. [nome], director clínico do Centro Hospitalar das Caldas da Rainha.
 
 Vogais efectivos:
 
-Dr.ª Maria de São José Pereira Marques, chefe de serviço de dermatologia do Hospital Distrital de Santarém, S. A.
+Dr.ª [nome], chefe de serviço de dermatologia do Hospital Distrital de Santarém, S. A.
 
-Dr. Ângelo Lima Bastos, chefe de serviço de dermatologia do Hospital de Santo André, S. A.
+Dr. [nome], chefe de serviço de dermatologia do Hospital de Santo André, S. A.
 
 20 de Agosto de 2003. - A Administradora-Delegada, Maria do Rosário Sabino.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,17 +94,17 @@ validation:
 
 Nos termos do n.º 5 do artigo 6.º do [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, e o disposto no artigo 20.º, n.º 1, do [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996), de 20 de abril, sob proposta do Conselho Científico do Laboratório Nacional de Energia e Geologia, I. P. (LNEG, I. P.), torna-se público que por deliberação do Conselho Diretivo de 25 de fevereiro de 2025, foi nomeado o Júri do concurso externo para recrutamento de 1 (um) investigador/a principal na área de Economia de Recursos com a seguinte composição:
 
-Presidente: Helder Gonçalves - Investigador Coordenador e Vogal do Conselho Diretivo do LNEG, I. P.
+Presidente: [nome] - Investigador Coordenador e Vogal do Conselho Diretivo do LNEG, I. P.
 
 Vogais:
 
-Francisco Gírio - Investigador Coordenador do LNEG, I. P.
+[nome] - Investigador Coordenador do LNEG, I. P.
 
-Karen Hanghoj - Presidente do British Geological Survey e Professora honorária da University College London
+[nome] - Presidente do British Geological Survey e Professora honorária da University College London
 
-Isabel Soares - Professora Catedrática da Faculdade de Economia da Universidade do Porto
+[nome] - Professora Catedrática da Faculdade de Economia da Universidade do Porto
 
-Júlia Seixas - Professora Catedrática da Faculdade de Economia da Universidade Nova de Lisboa
+[nome] - Professora Catedrática da Faculdade de Economia da Universidade Nova de Lisboa
 
 5 de março de 2025. - A Presidente do Conselho Diretivo, Teresa Ponce de Leão.
 

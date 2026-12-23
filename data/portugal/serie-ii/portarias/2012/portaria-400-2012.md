@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,13 +114,13 @@ Quadro de Oficiais PA
 
 Tenente-coronel:
 
-MAJ PA ADCN 033966-A António Correia LCOMBGG
+MAJ PA ADCN [número] [nome]
 
-MAJ PA ADCN 045233-F Carlos Alberto Amoroso Nunes NS(S)
+MAJ PA ADCN [número] [nome](S)
 
-MAJ PA Q 042165-A Cristóvão Gomes Veliça CA
+MAJ PA Q [número] [nome]
 
-Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro oficial preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do TCOR PA 043316-A João Eduardo de Moura Barata Rodrigues da Costa Afonso, verificada em 7 de dezembro de 2011.
+Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro oficial preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do TCOR PA [número] [nome], verificada em 7 de dezembro de 2011.
 
 Conta a antiguidade desde 7 de dezembro de 2011.
 
@@ -126,6 +128,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-7 de agosto de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+7 de agosto de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206320781

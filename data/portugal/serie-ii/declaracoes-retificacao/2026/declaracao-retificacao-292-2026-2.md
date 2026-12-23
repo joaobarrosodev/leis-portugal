@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Para os devidos efeitos e no uso da competência delegada pelo Despacho n.º 43/
 
 Assim, onde se lê:
 
-«Rute Maria Vaz Palma, Chefe da Divisão de Contencioso e Assessoria Jurídica, em regime de substituição, do Município de Aljezur.»
+«[nome], Chefe da Divisão de Contencioso e Assessoria Jurídica, em regime de substituição, do Município de Aljezur.»
 
 deve ler-se:
 
-«Rute Maria Vaz Palma, Chefe da Divisão de Contencioso e Assessoria Jurídica, do Município de Aljezur.»
+«[nome], Chefe da Divisão de Contencioso e Assessoria Jurídica, do Município de Aljezur.»
 
 27 de março de 2026. - O Vereador, Luís Carlos Reis Ventura.
 

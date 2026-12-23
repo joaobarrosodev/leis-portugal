@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Portaria n.º 420/2000 (2.ª série). - Manda o Governo, pelo Ministro da Administração Interna, alterar a sua portaria n.º 57/2000 (2.ª série), publicada no Diário da República, 2.ª série, n.º 13, de 17 de Janeiro de 2000, que fixou a antiguidade e vencimentos dos majores de infantaria, cavalaria e administração militar do quadro permanente da mesma Guarda que foram promovidos pela portaria n.º 123/99 (2.ª série), publicada no Diário da República, 2.ª série, n.º 35, de 11 de Fevereiro de 1999, passando os oficiais a seguir mencionados a contar a antiguidade e vencimentos desde a data que a cada um se indica e não como consta na referida portaria:
 
-Major de cavalaria (840046) Jorge Manuel Gaspar Esteves, desde 21 de Fevereiro de 1998, ficando posicionado à esquerda do capitão de cavalaria (840042) Rui Ferreira Pereira.
+Major de cavalaria ([número]) [nome], desde 21 de Fevereiro de 1998, ficando posicionado à esquerda do capitão de cavalaria ([número]) [nome].
 
-Major de infantaria (840030) Fernando José Machado Nascimento, desde 2 de Março de 1998, ficando posicionada à esquerda do capitão de infantaria (840038) Victor Alberto Dias Rosa.
+Major de infantaria ([número]) [nome], desde 2 de Março de 1998, ficando posicionada à esquerda do capitão de infantaria ([número]) [nome].
 
 28 de Fevereiro de 2000. - Pelo Ministro da Administração Interna, Luís Manuel Santos Silva Patrão, Secretário de Estado da Administração Interna.

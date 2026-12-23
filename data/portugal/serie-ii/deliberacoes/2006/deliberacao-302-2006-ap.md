@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 302/2006 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 25 de Janeiro de 2006:
 
-Olga Maria da Silva Rua Oliveira, chefe de secção em regime de substituição - nomeada, precedendo concurso, chefe de secção da carreira administrativa, área funcional de vencimentos/assiduidade, escalão 1, índice 337, do Hospital de D. Estefânia.
+[nome], chefe de secção em regime de substituição - nomeada, precedendo concurso, chefe de secção da carreira administrativa, área funcional de vencimentos/assiduidade, escalão 1, índice 337, do Hospital de D. Estefânia.
 
 1 de Fevereiro de 2006. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

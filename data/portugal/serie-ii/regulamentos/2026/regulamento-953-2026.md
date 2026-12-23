@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Regulamento n.º 953/2026
 
-Tânia Cristina Macedo Ferreira, Presidente da Junta de Freguesia de Tamel S. Veríssimo, torna público que, a Assembleia de Freguesia, na sua sessão ordinária de 30 de junho de 2026, aprovou o Regulamento do Prémio de Mérito Escolar da freguesia de Tamel S. Veríssimo, nos termos da proposta da Junta de Freguesia de 18 de maio de 2026, o qual abaixo se transcreve.
+Tânia Cristina Macedo Ferreira, Presidente da Junta de Freguesia de [nome], torna público que, a Assembleia de Freguesia, na sua sessão ordinária de 30 de junho de 2026, aprovou o Regulamento do Prémio de Mérito Escolar da freguesia de Tamel S. Veríssimo, nos termos da proposta da Junta de Freguesia de 18 de maio de 2026, o qual abaixo se transcreve.
 
 7 de julho de 2026. - A Presidente da Junta de Freguesia de Tamel (São Veríssimo), Tânia Cristina Macedo Ferreira.
 

@@ -4,8 +4,8 @@ id: pt:dre:123960820:por
 title: Portaria n.º 501/2019
 short_title: null
 summary: Autorização para a assumir os encargos orçamentais decorrente da contratação de empreitada e serviços de fiscalização
-  e coordenação de segurança, para a reabilitação de imóvel para instalação do Posto Territorial de Livramento, para os anos
-  de 2020 a 2021
+  e coordenação de segurança, para a reabilitação de imóvel para instalação do Posto Territorial [nome], para os anos de 2020
+  a 2021
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,9 +127,9 @@ A Secretaria-Geral da Administração Interna é a entidade responsável pela ex
 
 Neste contexto, a área governativa da Administração Interna procura estabelecer parcerias de colaboração com as autarquias locais para a execução das responsabilidades de construção e reabilitação de instalações e edifícios.
 
-Considerando que os Municípios constituem parceiros privilegiados do Governo na manutenção de um Estado seguro, a área governativa da Administração Interna, através da Secretaria-Geral da Administração Interna e da Guarda Nacional Republicana (GNR), acordaram a celebração de um contrato de cooperação interadministrativo com a Câmara Municipal de Mafra, tendo em vista a cedência e a obra de reabilitação para instalação do Posto Territorial de Livramento.
+Considerando que os Municípios constituem parceiros privilegiados do Governo na manutenção de um Estado seguro, a área governativa da Administração Interna, através da Secretaria-Geral da Administração Interna e da Guarda Nacional Republicana (GNR), acordaram a celebração de um contrato de cooperação interadministrativo com a Câmara Municipal de Mafra, tendo em vista a cedência e a obra de reabilitação para instalação do Posto Territorial [nome].
 
-O encargo orçamental decorrente da contratação de empreitada e serviços de fiscalização e coordenação de segurança, para a reabilitação de imóvel para instalação do Posto Territorial de Livramento, durante os anos económicos de 2020 a 2021, tem um valor global de 759.967,18 (euro) (setecentos e cinquenta e nove mil, novecentos e sessenta e sete euros e dezoito cêntimos), valor ao qual acresce IVA à taxa legal em vigor.
+O encargo orçamental decorrente da contratação de empreitada e serviços de fiscalização e coordenação de segurança, para a reabilitação de imóvel para instalação do Posto Territorial [nome], durante os anos económicos de 2020 a 2021, tem um valor global de 759.967,18 (euro) (setecentos e cinquenta e nove mil, novecentos e sessenta e sete euros e dezoito cêntimos), valor ao qual acresce IVA à taxa legal em vigor.
 
 Assim:
 
@@ -137,7 +139,7 @@ Manda o Governo, pelo Secretário de Estado do Orçamento, nos termos da alínea
 
 ###### Artigo 1.º
 
-Fica a Secretaria-Geral da Administração Interna autorizada a assumir os encargos orçamentais decorrentes da contratação de empreitada e serviços de fiscalização e coordenação de segurança, para a reabilitação de imóvel para instalação do Posto Territorial de Livramento, para os anos de 2020 a 2021, até ao montante máximo de 759.967,18 (euro) (setecentos e cinquenta e nove mil, novecentos e sessenta e sete euros e dezoito cêntimos), valor ao qual acresce IVA à taxa legal em vigor.
+Fica a Secretaria-Geral da Administração Interna autorizada a assumir os encargos orçamentais decorrentes da contratação de empreitada e serviços de fiscalização e coordenação de segurança, para a reabilitação de imóvel para instalação do Posto Territorial [nome], para os anos de 2020 a 2021, até ao montante máximo de 759.967,18 (euro) (setecentos e cinquenta e nove mil, novecentos e sessenta e sete euros e dezoito cêntimos), valor ao qual acresce IVA à taxa legal em vigor.
 
 ###### Artigo 2.º
 

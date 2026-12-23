@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,56 +96,56 @@ Portaria n.º 143/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Força 
 
 a) TOCART:
 
-ASPOFG TOCART (131712 B) Maria Luís Sampaio Malveiro, BA 11.
+ASPOFG TOCART ([número] B) [nome], BA 11.
 
-ASPOFG TOCART (131705 K) Hélder Leandro Ferreira Couto, BA 4.
+ASPOFG TOCART ([número] K) [nome], BA 4.
 
-ASPOFG TOCART (131704 A) Rodrigo Bettencourt Fagundes, BA 4.
+ASPOFG TOCART ([número] A) [nome], BA 4.
 
-ASPOFG TOCART (131702 E) Filipe Alexandre Tomás Sanches, BA 4.
+ASPOFG TOCART ([número] E) [nome], BA 4.
 
-ASPOFG TOCART (131728 J) Clifton Alexandre Rito Carinhas, BA 4.
+ASPOFG TOCART ([número] J) [nome], BA 4.
 
 b) TODCI:
 
-ASPOFG TODCI (131708 D) Carla Alexandra Marques Benedito, COFA.
+ASPOFG TODCI ([número] D) [nome], COFA.
 
-ASPOFG TODCI (131718 A) Tânia Maria Lourenço Ribeiro, COFA.
+ASPOFG TODCI ([número] A) [nome], COFA.
 
-ASPOFG TODCI (131755 F) Bruno Miguel Rodrigues Pereira, COFA.
+ASPOFG TODCI ([número] F) [nome], COFA.
 
-ASPOFG TODCI (131754 H) Eurico Filipe Couto Batista, COFA.
+ASPOFG TODCI ([número] H) [nome], COFA.
 
-ASPOFG TODCI (131722 K) Tiago Miguel Pina das Dores, COFA.
+ASPOFG TODCI ([número] K) [nome], COFA.
 
-ASPOFG TODCI (131739 D) Nuno Filipe Gaspar Paulo Paixão, COFA.
+ASPOFG TODCI ([número] D) [nome], COFA.
 
-ASPOFG TODCI (131735 A) Madalena Ferreira Pereira, COFA.
+ASPOFG TODCI ([número] A) [nome], COFA.
 
 c) TINF:
 
-ASPOFG TINF (131719 K) Mário Jorge de Garraio Ferreira Vicente, DINFA.
+ASPOFG TINF ([número] K) [nome], DINFA.
 
-ASPOFG TINF (131778 E) João Henrique Ferreira Bengalinha, DINFA.
+ASPOFG TINF ([número] E) [nome], DINFA.
 
-ASPOFG TINF (131756 D) Pedro Duarte Faia Morgado, DINFA.
+ASPOFG TINF ([número] D) [nome], DINFA.
 
-ASPOFG TINF (131734 C) Hélder Duarte Amorim Lima, COFA.
+ASPOFG TINF ([número] C) [nome], COFA.
 
-ASPOFG TINF (131709 B) Michael Nunes Delgado Soares, CFMTFA.
+ASPOFG TINF ([número] B) [nome], CFMTFA.
 
-ASPOFG TINF (131716 E) Samuel David Sampaio Fernandes, CFMTFA.
+ASPOFG TINF ([número] E) [nome], CFMTFA.
 
-ASPOFG TINF (131597 J) Pedro Miguel Mendes Marques, CFMTFA.
+ASPOFG TINF ([número] J) [nome], CFMTFA.
 
-ASPOFG TINF (131707 F) Samuel da Rocha Pinho, BA 6.
+ASPOFG TINF ([número] F) [nome], BA 6.
 
-ASPOFG TINF (131727 L) Rafael Sotomaior Ribas Fernandes, BA 4.
+ASPOFG TINF ([número] L) [nome], BA 4.
 
-ASPOFG TINF (131724 F) Ana Carolina Gonçalves Barrocas Marques, IAEFA.
+ASPOFG TINF ([número] F) [nome], IAEFA.
 
-ASPOFG TINF (131726 B) Tiago Miguel Fontoura Teixeira, COFA.
+ASPOFG TINF ([número] B) [nome], COFA.
 
 Contam a antiguidade e os efeitos administrativos desde 21 de Dezembro de 2002.
 
-30 de Dezembro de 2003. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal da Força Aérea, em exercício de funções, Artur Manuel Garcia Ribeiro Proença Prazeres, MGEN/PILAV.
+30 de Dezembro de 2003. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal da Força Aérea, em exercício de funções, [nome], MGEN/PILAV.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2213965:por
 title: Portaria n.º 740-AE/2012
 short_title: null
-summary: Classifica como monumento de interesse público o Paço da Glória, constituído pelo edifício principal, capela, construção
+summary: Classifica como monumento de interesse público o [nome], constituído pelo edifício principal, capela, construção
   anexa e portal, em Novais, freguesia de Jolda-Madalena, concelho de Arcos de Valdevez, distrito de Viana do Castelo, e fixa
   a zona especial de proteção do mesmo monumento
 jurisdiction: portugal
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,13 +103,13 @@ validation:
 
 # Portaria n.º 740-AE/2012
 
-O Paço da Glória faz parte de um importante conjunto de solares setecentistas da Ribeira Lima, testemunhos da riqueza trazida pela exploração do ouro no Brasil.
+O [nome] faz parte de um importante conjunto de solares setecentistas da Ribeira Lima, testemunhos da riqueza trazida pela exploração do ouro no Brasil.
 
 Embora a origem da propriedade seja medieval, e o conjunto tenha sido parcialmente reconstruído no início do século XX com base num vocabulário neo-vitoriano, a casa e a Capela de Nossa Senhora da Glória foram construídas no século XVIII, período de que ainda restam importantes vestígios.
 
 Dos elementos originais conservam-se a escadaria da fachada cenográfica e os torreões de três andares deste corpo residencial, elementos típicos da arquitetura civil barroca, bem como a talha dourada da capela e o portal de aparato, este na cerca do jardim.
 
-A classificação do Paço da Glória, constituído pelo edifício principal, capela, construção anexa e portal reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético e material intrínseco do bem, a sua concepção arquitectónica, a extensão do bem e o que nele se reflete do ponto de vista da memória coletiva.
+A classificação do [nome], constituído pelo edifício principal, capela, construção anexa e portal reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético e material intrínseco do bem, a sua concepção arquitectónica, a extensão do bem e o que nele se reflete do ponto de vista da memória coletiva.
 
 A zona especial de proteção (ZEP) tem em consideração a topografia, a paisagem e a vocação predominantemente agrícola da área onde o imóvel se insere, incluindo as características das propriedades e do tipo de povoamento minhoto, e recorrendo a caminhos, curvas de nível e linhas de água existentes. A sua fixação visa salvaguardar o enquadramento paisagístico e os pontos de vista da área envolvente, de forma a dignificar os elementos arquitectónicos no seu ambiente característico e historicamente coerente.
 
@@ -119,7 +121,7 @@ Sob proposta dos serviços competentes, ao abrigo do disposto nos artigos 15.º,
 
 ###### Artigo 1.º — Classificação
 
-É classificado como monumento de interesse público o Paço da Glória, constituído pelo edifício principal, capela, construção anexa e portal, em Novais, freguesia de Jolda-Madalena, concelho de Arcos de Valdevez, distrito de Viana do Castelo, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É classificado como monumento de interesse público o [nome], constituído pelo edifício principal, capela, construção anexa e portal, em Novais, freguesia de Jolda-Madalena, concelho de Arcos de Valdevez, distrito de Viana do Castelo, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

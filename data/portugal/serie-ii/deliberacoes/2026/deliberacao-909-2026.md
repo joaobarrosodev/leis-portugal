@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1154660783:por
 title: Deliberação n.º 909/2026
 short_title: null
-summary: Delegação de competências na administradora da Universidade do Minho, Doutora Cátia Cristina Afonso Cerqueira.
+summary: Delegação de competências na administradora da Universidade do Minho, Doutora [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Considerando o Regime Jurídico das Instituições de Ensino Superior (RJIES), a
 
 Considerando os Estatutos da Fundação Universidade do Minho, em anexo ao [Decreto-Lei n.º 4/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2016-73115727), de 13 de janeiro, e os Estatutos da Universidade do Minho, homologados pelo [Despacho Normativo n.º 15/2021](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2021-165201923), publicado no Diário da República, 2.ª série, n.º 115, de 16 de junho de 2021;
 
-De harmonia com o disposto no n.º 3 do artigo 95.º do RJIES, no n.º 2 do artigo 47.º dos Estatutos da Universidade do Minho, e ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo e no artigo 109.º do Código dos Contratos Públicos, o Conselho de Gestão, em reunião de 30 de julho de 2026, deliberou, por unanimidade, delegar na Administradora da Universidade do Minho, Doutora Cátia Cristina Afonso Cerqueira, a competência para proferir decisões e praticar outros atos relativos a:
+De harmonia com o disposto no n.º 3 do artigo 95.º do RJIES, no n.º 2 do artigo 47.º dos Estatutos da Universidade do Minho, e ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo e no artigo 109.º do Código dos Contratos Públicos, o Conselho de Gestão, em reunião de 30 de julho de 2026, deliberou, por unanimidade, delegar na Administradora da Universidade do Minho, Doutora [nome], a competência para proferir decisões e praticar outros atos relativos a:
 
 a) Decidir sobre a contratação e autorização de despesas com locação e aquisição de bens móveis e de serviços até € 50.000, excetuando as prestações de serviços por pessoas singulares, nomeadamente trabalhadores independentes ou profissionais liberais e as que originem a celebração de contratos de tarefa e avença, nos termos e de acordo com os procedimentos fixados no Código dos Contratos Públicos, praticando os atos a ele inerentes, bem como autorizar o respetivo pagamento, incluindo a outorga do contrato;
 

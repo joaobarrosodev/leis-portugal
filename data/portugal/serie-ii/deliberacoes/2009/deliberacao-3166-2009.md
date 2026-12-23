@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Delegação de competências
 
 Na sua reunião de 23 de Outubro de 2009 e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi conferida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro e do disposto no artigo 7.º, n.º 3, dos Estatutos constantes do Anexo II do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro, delibera o Conselho de Administração delegar, no Presidente do Conselho de Administração e na Vogal do Conselho de Administração, competências para a prática de todos os actos necessários à gestão corrente dos pelouros, aprovados em reunião do dia 08 de Abril de 2009, e para além disso, delegar:
 
-a) No Presidente, Dr. José António de Sousa Alves, a competência para:
+a) No Presidente, Dr. [nome], a competência para:
 
 Praticar os actos necessários ao exercício dos poderes pertencentes ao Conselho de Administração em situações que não excedam o valor ou a responsabilidade de 500.000,00(euro);
 
@@ -118,7 +120,7 @@ Autorizar despesas e praticar todos os actos inerentes à aquisição de bens de
 
 Autorizar despesas de simples conservação ou de reparação das instalações e equipamentos até ao limite de 5.000(euro);
 
-Na Vogal, Dra. Maria Isabel Rodrigues Alves Bento, a competência para praticar todos os actos inerentes à realização de despesas até ao valor de 300.000,00 (euro) na área dos pelouros cuja responsabilidade lhe está atribuída;
+Na Vogal, Dra. [nome], a competência para praticar todos os actos inerentes à realização de despesas até ao valor de 300.000,00 (euro) na área dos pelouros cuja responsabilidade lhe está atribuída;
 
 Assinar as publicações no Diário da República relativas à matéria de Recursos Humanos;
 

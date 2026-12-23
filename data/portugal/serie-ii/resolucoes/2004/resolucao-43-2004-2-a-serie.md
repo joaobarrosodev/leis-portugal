@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,8 +79,8 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2354681:por
-  label: "Exonerado o presidente do conselho directivo do INPI, Prof. Doutor Jaime Serrão Andrez, pela RES.28/2005(2ªSérie).12.05.2005.PCM,\
-    \ DR.IIS [108] de 06.06.2005\0\0"
+  label: "Exonerado o presidente do conselho directivo do INPI, Prof. [nome], pela RES.28/2005(2ªSérie).12.05.2005.PCM, DR.IIS\
+    \ [108] de 06.06.2005\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/28-2005-2354681
   date: '2005-05-12'
 - type: cites
@@ -111,7 +113,7 @@ validation:
 
 Resolução n.º 43/2004 (2.ª série). - Os membros do conselho de administração do Instituto Nacional da Propriedade Industrial (INPI) são nomeados por resolução do Conselho de Ministros, sob proposta do Ministro da Economia, nos termos do artigo 7.º dos seus Estatutos, aprovados pelo [Decreto-Lei n.º 400/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/400-1998-191557), de 17 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 520/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/520-1999-632392), de 10 de Dezembro.
 
-A [Resolução do Conselho de Ministros n.º 159/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/159-2000-616270), de 19 de Dezembro, nomeou os licenciados Jaime Serrão Andrez e Maria Leonor Mendes Trindade, respectivamente como presidente e vogal do conselho de administração do INPI.
+A [Resolução do Conselho de Ministros n.º 159/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/159-2000-616270), de 19 de Dezembro, nomeou os licenciados [nome], respectivamente como presidente e vogal do conselho de administração do INPI.
 
 Terminados os prazos dos respectivos mandatos importa, nos termos do n.º 1 do artigo 20.º do Estatutos do INPI, renovar o mandato do presidente e do vogal do conselho de administração do INPI.
 
@@ -121,9 +123,9 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros, sob proposta do Ministro da Economia, resolve:
 
-1 - Renovar o mandato do licenciado Jaime Serrão Andrez no cargo de presidente do conselho de administração do INPI.
+1 - Renovar o mandato do licenciado [nome] no cargo de presidente do conselho de administração do INPI.
 
-2 - Renovar o mandato da licenciada Maria Leonor Mendes da Trindade no cargo de vogal do conselho de administração do INPI.
+2 - Renovar o mandato da licenciada [nome] no cargo de vogal do conselho de administração do INPI.
 
 3 - Determinar que a presente resolução produz efeitos no dia seguinte ao da sua publicação.
 

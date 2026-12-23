@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Declaração n.º 254/2002 (2.ª série)
 
-Declaração n.º 254/2002 (2.ª série). - Na sequência da pena de demissão aplicada à auxiliar de limpeza do quadro de pessoal civil da Marinha Maria Carolina Melo Correia, ficou extinto o correspondente lugar no mesmo quadro, com efeitos a partir de 12 de Julho de 2002.
+Declaração n.º 254/2002 (2.ª série). - Na sequência da pena de demissão aplicada à auxiliar de limpeza do quadro de pessoal civil da Marinha [nome], ficou extinto o correspondente lugar no mesmo quadro, com efeitos a partir de 12 de Julho de 2002.
 
 19 de Julho de 2002. - Pelo Chefe de Repartição, a Chefe de Secção, Maria Isabel Cipriano Pires.

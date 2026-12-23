@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -396,7 +398,7 @@ d) Comprovativo de matrícula e inscrição no ano letivo em causa, com indicaç
 
 e) Comprovativo de aproveitamento escolar, com indicação de créditos/ECTS e média, quando aplicável;
 
-f) No caso do 1.º ano de licenciatura ou curso técnico profissional, o aluno deverá apresentar o documento da conclusão do ensino secundário, nomeadamente a Ficha ENES;
+f) No caso do 1.º ano de licenciatura ou curso técnico profissional, o aluno deverá apresentar o documento da conclusão do ensino secundário, nomeadamente a [nome];
 
 g) Declaração do último IRS de todos os membros do agregado familiar, ou declaração do serviço de finanças competente que confirme a isenção de entrega;
 

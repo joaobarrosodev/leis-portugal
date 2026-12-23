@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,7 +168,7 @@ Na Rua do Conselheiro Furtado dos Santos, em frente à Câmara Municipal, desde 
 
 Na Rua do Conselheiro Dr. Furtado dos Santos, desde o cruzamento com a Rua do Dr. António José Pereira da Silveira e Castro até ao cruzamento com a Avenida de José Mendes de Carvalho, do lado direito, no sentido sul-norte;
 
-Na Rua da Saudade, desde o cruzamento com a Rua do Colégio Vera Cruz até ao cruzamento com a Rua do Conselheiro Dr. António Furtado dos Santos (nos dois sentidos);
+Na Rua da Saudade, desde o cruzamento com a Rua do Colégio Vera Cruz até ao cruzamento com a Rua do Conselheiro Dr. António [nome] (nos dois sentidos);
 
 Rua do Dr. António José Pereira da Silveira e Castro - lado da igreja (só a veículos pesados);
 
@@ -176,7 +178,7 @@ Rua de D. Manuel I;
 
 Rua de D. Sancho I (nos dois sentidos);
 
-Na Rua do Dr. Acúrcio Lopes, desde a Rua do Conselheiro Dr. António Furtado dos Santos até à Rua da Bica (sentido descendente);
+Na Rua do Dr. Acúrcio Lopes, desde a Rua do Conselheiro Dr. António [nome] até à Rua da Bica (sentido descendente);
 
 Rua do Dr. Manuel Ribeiro Ferreira - sentido descendente.
 
@@ -198,13 +200,13 @@ Têm de ser observados os seguintes sinais, nas seguintes artérias da vila de A
 
 Na Rua de D. Manuel I, no cruzamento com a EN 350 e no cruzamento com a Rua de D. Sancho I;
 
-Na Rua Nova, ambos os sentidos e no troço compreendido entre a Rua do Dr. Manuel Ribeiro e EN 348;
+Na Rua Nova, ambos os sentidos e no troço compreendido entre a Rua [morada];
 
-No cruzamento da Rua do Dr. Manuel Ribeiro Ferreira com a Rua do Conselheiro Dr. António Furtado dos Santos (junto ao BPA);
+No cruzamento da Rua do Dr. Manuel Ribeiro Ferreira com a Rua do Conselheiro Dr. António [nome] (junto ao BPA);
 
-Na Rua de António José Ferreira, nos cruzamentos com as ruas do Conselheiro Dr. António Furtado dos Santos e Professor José Augusto Martins Rangel;
+Na Rua de António José Ferreira, nos cruzamentos com as ruas do Conselheiro Dr. [nome];
 
-Na Avenida de José Mendes de Carvalho, no cruzamento com as Ruas do Conselheiro Dr. António Furtado dos Santos e Professor José Augusto Martins Rangel;
+Na Avenida de José Mendes de Carvalho, no cruzamento com as Ruas do Conselheiro Dr. [nome];
 
 Na Rua do Dr. José Maria Lopes da Silveira e Castro, nos cruzamentos com a EN 348 e Rua Nova;
 
@@ -228,7 +230,7 @@ Colocação de um sinal de proibição de mudança de direcção na Rua de D. Ma
 
 ###### Artigo 12.º — Sinais de obrigação
 
-É obrigatório contornar a placa ou obstáculo, nos entroncamentos da Avenida de José Mendes de Carvalho com a Rua do Conselheiro Dr. António Furtado dos Santos e com a Rua do Professor José Augusto Martins Rangel.
+É obrigatório contornar a placa ou obstáculo, nos entroncamentos da Avenida de José Mendes de Carvalho com a Rua do Conselheiro Dr. António [nome] e com a Rua do Professor José Augusto Martins Rangel.
 
 ###### Artigo 13.º — Placas indicativas de passagem de crianças (escolas)
 
@@ -254,7 +256,7 @@ Têm de ser observados os seguintes sinais, nas seguintes artérias da freguesia
 
 Na Estrada de Valbom/Relvas - junto da estrada de Mosqueiro;
 
-Na estrada do Mosqueiro/Ribeira Velha (junto do Sr. António Neves);
+Na estrada do Mosqueiro/Ribeira Velha (junto do Sr. [nome]);
 
 Na estrada de Casais - cruzamento Alvaiázere/Maças de Caminho);
 
@@ -280,23 +282,23 @@ No entroncamento de Caminho dos Casais com o Caminho de Valbom;
 
 À saída do acesso da Casa da Dr.ª Palmira e Sr. Ribeiro;
 
-Saída do CV de Quinta S. Gens ao CM de Couto a Valbom;
+[nome] ao CM de Couto a Valbom;
 
-Saída do CV de Adegas com ligação a CM Couto/Valbom;
+[nome] com ligação a CM [nome]/[nome];
 
-Entroncamento com o CM Couto/Barqueiro;
+Entroncamento com o CM [nome]/Barqueiro;
 
 Caminho Couto-Barqueiro com entroncamento do Caminho de Mosqueiro/Barqueiro;
 
 Fundo da Rua da Escola de Barqueiro;
 
-No CM Relvas/Barqueiro, antes da EN 110;
+No [nome]/Barqueiro, antes da EN 110;
 
-No CV de Amarela com entroncamento à CM Relvas/Barqueiro;
+No CV de Amarela com entroncamento à [nome]/Barqueiro;
 
-Nas duas saídas do lugar de Mosqueiro, com o CM Relvas/Barqueiro;
+Nas duas saídas do lugar de Mosqueiro, com o [nome]/Barqueiro;
 
-No lugar de Relvas de Baixo, no final das Calçadas do Sobral e da Serrada Branda, com o CM Relvas/Barqueiro;
+No lugar de Relvas de Baixo, no final das Calçadas do [nome], com o [nome]/Barqueiro;
 
 No final do Caminho de Valbom com o CM de Relvas/Barqueiro;
 
@@ -304,7 +306,7 @@ No final da Rua da Fonte de Relvas de Baixo com o CM de Relvas/Barqueiro;
 
 No final do Caminho de Pinheiral com o CM de Relvas/Barqueiro;
 
-Em Relvas, junto à casa do Sr. António Neves com o CM de Relvas/Barqueiro;
+Em Relvas, junto à casa do Sr. [nome] com o CM de Relvas/Barqueiro;
 
 No final do Caminho de Barqueiro/Relvas;
 
@@ -352,13 +354,13 @@ No final do Caminho de Casal de Cima, junto à Capela de Relvas;
 
 No final do Caminho de Pinheiral, com o cruzamento do Caminho de Valbom;
 
-No final do Caminho do arruamento do Penedo Ruivo do Caminho de Valbom;
+No final do Caminho do arruamento do [nome];
 
-No final do Caminho do Rio/Valbom (junto ao Alberto);
+No final do Caminho do Rio/[nome] (junto ao Alberto);
 
-No final do Caminho de Quinta S. Gens com o Caminho do Rio/Valbom;
+No final do Caminho de Quinta S. Gens com o Caminho do Rio/[nome];
 
-No final do Caminho de Casais (junto ao Perneta) com o Caminho de Rio/Valbom;
+No final do Caminho de Casais (junto ao Perneta) com o Caminho de Rio/[nome];
 
 No final do Caminho de Casais/Rio (junto ao Daniel);
 
@@ -366,13 +368,13 @@ No final do Caminho de Casais/Rio;
 
 No final do Caminho de Moita/Rio (junto ao Velas);
 
-No final do arruamento dos Casais (junto ao Sr. Freire);
+No final do arruamento dos Casais (junto ao Sr. [nome]);
 
-No final do arruamento dos Casais (junto ao Sr. António José),
+No final do arruamento dos Casais (junto ao Sr. [nome]),
 
 No final do Caminho de Casais/Tanchoa, junto ao cruzamento com o CM da sede de freguesia, Couto;
 
-No final do arruamento de João Gonçalves com o Caminho de Casais-Rio;
+No final do arruamento de [nome] com o Caminho de Casais-Rio;
 
 Final do arruamento, junto à sede da Junta de Freguesia;
 
@@ -384,13 +386,13 @@ Colocação de um sinal indicativo de passagem de crianças (escolas) na estrada
 
 Colocação de um espelho no entroncamento (junto ao Daniel).
 
-D) Freguesia de Maçãs de D. Maria
+D) Freguesia de Maçãs de [nome]
 
 ###### Artigo 19.º — Trânsito de veículos
 
 É proibido o trânsito de veículos nos seguintes arruamentos e nas seguintes condições em:
 
-Na Rua do Armazém das Cinco Vilas (José Faísca), no sentido poente/nascente;
+Na Rua do Armazém das Cinco Vilas ([nome]), no sentido poente/nascente;
 
 Na Rua do Marinheiro A. Rodrigues Marques, no sentido ascendente;
 
@@ -400,11 +402,11 @@ Na Rua do Professor Ferreira Afonso, entre o cruzamento da Rua da Professora Ben
 
 ###### Artigo 20.º — Outros sinais
 
-Têm de ser observados os seguintes sinais, nas seguintes artérias da freguesia de Maçãs D. Maria - placas de STOP:
+Têm de ser observados os seguintes sinais, nas seguintes artérias da freguesia de Maçãs [nome] - placas de STOP:
 
 No entroncamento da estrada das Cabeças (CM 1111) com a estrada do Casal Novo (CM 1109) - frente ao Salão Paroquial;
 
-No entroncamento da estrada do Soutinho com a estrada do Casal Novo (CM 1109) - a seguir à propriedade de Abílio de Sousa;
+No entroncamento da estrada do Soutinho com a estrada do Casal Novo (CM 1109) - a seguir à propriedade de [nome];
 
 No entroncamento da artéria ao fundo do cemitério velho com a EM 596 (estrada do ramal);
 
@@ -412,33 +414,33 @@ Na bifurcação Relvas (CM 1110)/Casal Novo (CM 1109);
 
 No cruzamento das Ferrarias (EM 523) com CM 1109-1 (junto ao lagar);
 
-No entroncamento da estrada do Campino com a EM 596 (junto ao Sr. António Gato);
+No entroncamento da estrada do Campino com a EM 596 (junto ao Sr. [nome]);
 
-No entroncamento da artéria que liga a estrada do fundo do cemitério velho com a situada entre o novo edifício da Casa do Povo e o edifício do Sr. Eugénio Dias Franco;
+No entroncamento da artéria que liga a estrada do fundo do cemitério velho com a situada entre o novo edifício da Casa do Povo e o edifício do Sr. [nome];
 
 No cruzamento da Ribeira Velho (CM 1101) com a EN 110 (Vendas de Maria);
 
 No entroncamento da estrada do Outeiro com a estrada das Relvas (CM 1110);
 
-No cruzamento da estrada Lagos com a estrada de Charneca (CM 1431), (junto ao Café Amândio Faria);
+No cruzamento da estrada Lagos com a estrada de Charneca (CM 1431), (junto ao Café [nome]);
 
 No entroncamento da estrada da Sapateira com a estrada Várzea/Cumeada;
 
-Em Vale de Paio na estrada que deriva dos Casais (junto da casa de Alberto Faria);
+Em Vale de Paio na estrada que deriva dos Casais (junto da casa de [nome]);
 
 Na bifurcação da estrada dos Amarelos com Várzea dos Amarelos, na estrada que vem da Amarela, na estrada do Vale do Senhor, no entroncamento Charneca/Amieiras;
 
-Na estrada Casal Serralheiros/Charneca;
+Na estrada [nome]/Charneca;
 
 No entroncamento da estrada de Nexebra/Ribeira Velha (CM 1101);
 
 No entroncamento da estrada de Beçada/Casal Novo-Ferrarias;
 
-No entroncamento da estrada Casal Agostinho Alves (CM 1101-1) com a estrada das Cabeças (CM 1111);
+No entroncamento da estrada [nome] (CM 1101-1) com a estrada das Cabeças (CM 1111);
 
 Na Rua do Comendador Isidro Marques, nos dois sentidos (entroncamento com a estrada da vila) (CM 1104) e entroncamento com estrada do fundo do cemitério;
 
-Na bifurcação da estrada das Relvas (Aviários) com a estrada das Relvas - Conhal (CM 1110), junto ao Sr. João Correeiro;
+Na bifurcação da estrada das Relvas (Aviários) com a estrada das Relvas - Conhal (CM 1110), junto ao Sr. [nome];
 
 No cruzamento do CM 1109 com a EM 596, junto ao edifício da antiga farmácia;
 
@@ -446,21 +448,21 @@ No cruzamento da EM 596 (em Vendas de Maria) com a EN 110;
 
 No cruzamento da Rua do Dr. Fernando Pimentel de Abreu (junto ao edifício da Junta);
 
-Na estrada que desce em direcção à casa da D. Eulália;
+Na estrada que desce em direcção à casa da [nome];
 
-Na estrada do Vale de Senhor, que vem sair junto à casa da D. Fernanda Conceição Costa (viúva do Sr. Emídio Barbeiro);
+Na estrada do Vale de Senhor, que vem sair junto à casa da [nome] (viúva do Sr. [nome]);
 
 No cruzamento das Ferrarias, junto ao lagar, mas do lado oposto ao outro STOP;
 
 No entroncamento da estrada do Casal Novo (CM 1109);
 
-No entroncamento da estrada que deriva da Fonte Galega (junto à casa do Sr. Emídio);
+No entroncamento da estrada que deriva da Fonte Galega (junto à casa do Sr. [nome]);
 
 No entroncamento da estrada dos Matos com a estrada de Redouças;
 
 Na estrada junto à fonte da Ribeira Velha que dá acesso a vários moradores;
 
-Na estrada que vem da Pardinheira em direcção às Vendas de Maria, no corte para o Carvalhal (casa do Sr. Élio).
+Na estrada que vem da Pardinheira em direcção às Vendas de Maria, no corte para o Carvalhal (casa do Sr. [nome]).
 
 ###### Artigo 21.º — Placas de aproximação de estrada com prioridade
 
@@ -484,11 +486,11 @@ EM 596 - Vendas de Maria (duas placas).
 
 É proibido o estacionamento a todos os veículos nos arruamentos e condições seguintes:
 
-No CM 1109, desde o cruzamento da estrada do Soutinho até à escola primária junto ao edifício do Sr. Ângelo;
+No CM 1109, desde o cruzamento da estrada do Soutinho até à escola primária junto ao edifício do Sr. [nome];
 
 Na rua que liga os largos da farmácia e da praça e no largo da praça aos domingos e dias de festa;
 
-No lugar de Barqueiro, em frente da habitação do falecido Manuel Gomes.
+No lugar de Barqueiro, em frente da habitação do falecido [nome].
 
 ###### Artigo 24.º — Parques de estacionamento
 
@@ -496,25 +498,25 @@ São fixados os seguintes parques de estacionamento, para automóveis ligeiros -
 
 ###### Artigo 25.º — Velocidade de veículos
 
-A velocidade máxima permitida na área de Maçãs D. Maria (vila) é de 40 km/hora.
+A velocidade máxima permitida na área de [nome] (vila) é de 40 km/hora.
 
 ###### Artigo 26.º — Colocação de espelho
 
 Serão colocados espelhos nos seguintes cruzamentos:
 
-Cruzamento do café do João Dinis Teixeira e café da Ribeirinha;
+Cruzamento do café do [nome] e café da Ribeirinha;
 
-Cruzamento junto ao café da D. Idalina Jesus Teixeira;
+Cruzamento junto ao café da [nome];
 
-Estrada que dá acesso aos Casais à Estrada Nacional 110;
+Estrada que dá acesso aos Casais à Estrada [morada];
 
-Cruzamento da estrada que vem do lado de baixo encostada ao muro da casa da D. Fernanda Gameiro e emboca na estrada principal, junto ao largo do pelourinho;
+Cruzamento da estrada que vem do lado de baixo encostada ao muro da casa da [nome] e emboca na estrada principal, junto ao largo do pelourinho;
 
-Cruzamento do ramal do Casal Agostinho Alves, junto à vinha do Sr. Luís Afonso;
+Cruzamento do ramal do [nome], junto à vinha do Sr. [nome];
 
-Cruzamento da estrada que dá acesso ao Carvalhal e ao ramal novo de Maçãs de Dona Maria;
+Cruzamento da estrada que dá acesso ao Carvalhal e ao ramal novo de [nome];
 
-Cruzamento que dá acesso à estrada da Ribeira Velha, junto à casa de Maria Otilina Simão;
+Cruzamento que dá acesso à estrada da Ribeira Velha, junto à casa de [nome];
 
 No cruzamento das Ferrarias, junto ao lagar.
 
@@ -544,7 +546,7 @@ EN 356/Banhosa (CM 1118-2).
 
 ###### Artigo 29.º — Placas indicativas de passagem de crianças (escolas)
 
-Colocação de uma placa indicativa de passagem de crianças (escolas), na estrada (CM 1122) Marques/Pelmá (duas placas).
+Colocação de uma placa indicativa de passagem de crianças (escolas), na estrada (CM 1122) [nome]/Pelmá (duas placas).
 
 ###### Artigo 30.º — Placas de limitação de velocidade
 
@@ -572,9 +574,9 @@ Nas ruas circundantes das Praças Nova e Velha excepto na Rua de José Ribeiro d
 
 Têm de ser observados os seguintes sinais, nas seguintes artérias da freguesia de Pussos - placas de STOP:
 
-Estrada CM 1116 dos Jordões, com EN 356;
+Estrada [morada] dos Jordões, com EN 356;
 
-Estrada da Cruz do Bispo CM 1117 com EN 356;
+Estrada [morada] com EN 356;
 
 Estrada dos Picanços com EN 356;
 
@@ -588,9 +590,9 @@ Estrada do Sobreiral com EN 348;
 
 Estrada da Vila Nova (Baluana) com EN 348;
 
-Estrada de Carvalhal de Pussos (junto ao Zé Mendes) EN 110;
+Estrada de Carvalhal de Pussos (junto ao [nome]) EN 110;
 
-Estrada CM 1108 dos Bispos com EN 110 (junto da oficina);
+Estrada [morada] dos Bispos com EN 110 (junto da oficina);
 
 Estrada da Loureira com EN 348;
 
@@ -608,7 +610,7 @@ Estrada da Porta do Tomâm, dois sentidos (Alto dos Cabaços), EN 110 e Rua Prin
 
 Estrada que liga a EN 110 à EN 356 (antes do Centro Cultural de Cabaços, sentido Alvaiázere-Cabaços, nos dois sentidos;
 
-Saída da Zona Industrial de Cabaços à EN 110 e Zona Industrial de Tróia;
+[nome] à EN 110 e Zona Industrial de Tróia;
 
 Estrada da Venda do Henrique com a que vem de Arega;
 
@@ -638,7 +640,7 @@ Rua que atravessa a Praça Nova com a Rua da Dr.ª Virgínia Peres;
 
 Rua da oficina Jocarauto com a EN 356;
 
-Na rua em calçada com a EM 519, junto à casa do José Ferreira, em Cavadas;
+Na rua em calçada com a EM 519, junto à casa do [nome], em Cavadas;
 
 Rua que atravessa a Praça Nova, com a Rua da Dr.ª Virgínia Peres, em Cabaços.
 
@@ -650,7 +652,7 @@ Na rua que liga as Praças Nova e Velha, do lado nascente, excepto para cargas e
 
 Na EN 356, na parte compreendida entre a cabine e a Rua de José Ribeiro de Carvalho, nos dois sentidos;
 
-Na Rua de José Ribeiro de Carvalho no sentido norte-sul, desde as bombas de gasolina até à Escola Primária Bernardim Ribeiro de Carvalho, nos dias de mercado e feiras, das 8 às 14 horas;
+Na Rua de José Ribeiro de Carvalho no sentido norte-sul, desde as bombas de gasolina até à Escola Primária [nome], nos dias de mercado e feiras, das 8 às 14 horas;
 
 Desde a Rua dos Correios à Rua da Praça Velha, em Cabaços, excepto cargas e descargas.
 
@@ -674,7 +676,7 @@ Colocação de bandas reflectoras com indicação de curva, junto à Casa dos Ba
 
 ###### Artigo 39.º — Placa de identificação de paragem de autocarros
 
-Colocação de placa de identificação de paragem de autocarros, junto ao Café Dinis, em Cabaços, na Rua do Dr. Ribeiro Carvalho.
+Colocação de placa de identificação de paragem de autocarros, junto ao [nome], em Cabaços, na Rua do Dr. Ribeiro Carvalho.
 
 G) Freguesia de Rego da Murta
 
@@ -688,7 +690,7 @@ Na via que deriva de Corte de Ordem (CM 1081-U) para a EN 110, a partir do acess
 
 Na artéria que deriva da Junta de Freguesia para Corte de Ordem;
 
-Na estrada que vem do Café Marques, que vem da Sandoeira para a cabine eléctrica, sentido sul-norte.
+Na estrada que vem do [nome], que vem da Sandoeira para a cabine eléctrica, sentido sul-norte.
 
 ###### Artigo 41.º — Outros sinais
 
@@ -698,7 +700,7 @@ Junto ao cemitério novo com a estrada Corte d'Ordem (CM 1081-1);
 
 Cruzamento da estrada do Outeiro com o CM 1081-1-Corte de Ordem;
 
-Estrada da Granja com estrada Casal S. Tiago;
+Estrada da Granja com estrada [nome];
 
 Estrada Lagar do Faustino com EN 110;
 

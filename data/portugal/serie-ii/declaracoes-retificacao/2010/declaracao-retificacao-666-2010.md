@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 666/2010
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 60, de 26 de Março de 2010, o despacho n.º 5530/2010, rectifica-se que onde se lê «Isabel Maria da Silva Medeiros» deve ler-se «Isabel Maria Medeiros da Silva».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 60, de 26 de Março de 2010, o despacho n.º 5530/2010, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 26 de Março de 2010. - A Secretária-Geral, Nelza Vargas Florêncio.
 

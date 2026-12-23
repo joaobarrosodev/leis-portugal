@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Considerando que a atribuição de uma matrícula da época aos veículos antigo
 
 Considerando que aquela deliberação prevê a possibilidade do reconhecimento de entidades com competência no domínio da avaliação técnica de veículos antigos com interesse museológico, para efeitos de confirmação do interesse museológico de um veículo.
 
-Considerando que a Fundação Abel e João Lacerda, é membro da FIVA - Federação Internacional dos Veículos Antigos e reúne competências no domínio da avaliação técnica de veículos antigos com interesse museológico.
+Considerando que a Fundação [nome], é membro da FIVA - Federação Internacional dos Veículos Antigos e reúne competências no domínio da avaliação técnica de veículos antigos com interesse museológico.
 
 Delibera o Conselho Diretivo do IMT, I. P., ao abrigo do disposto na alínea c) do n.º 2 do artigo 6.º do [Decreto-Lei n.º 236/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-2012-191561), de 31 de outubro, com a última redação em vigor, o seguinte:
 
@@ -114,14 +116,14 @@ Delibera o Conselho Diretivo do IMT, I. P., ao abrigo do disposto na alínea c) 
 
 1 - CPAA - Clube Português de Automóveis Antigos
 
-Alameda Calouste Gulbenkian n.º 7, 2770-023 Paço d'Arcos
+Alameda Calouste Gulbenkian n.º 7, 2770-023 [nome]
 
 2 - ACP Clássicos - Comissão de Automóveis Antigos e Clássicos do Automóvel Club de Portugal
 
 Rua General Humberto Delgado n.º 3, 2685-340 Prior Velho
 
-3 - Fundação Abel e João Lacerda
+3 - Fundação [nome]
 
-Rua Jean Lurçat 42, 3475-031 Caramulo
+Rua [morada], [morada] Caramulo
 
 315776682

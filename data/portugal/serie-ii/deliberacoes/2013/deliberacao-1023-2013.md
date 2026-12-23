@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,11 +128,11 @@ Considerando a estrutura interna da Entidade de Serviços Partilhados da Adminis
 
 Considerando que, nos termos do artigo 1.º, n.º 2, alínea a), subalínea i), alínea c), subalíneas i) a vii), e do artigo 2.º, n.os 1 e 3, dos Estatutos, é unidade orgânica dirigida por diretor a Direção de Compras Públicas;
 
-Considerando que, por deliberação do Conselho Diretivo da eSPap datada de 19 de março de 2013, foi designado diretor da Direção de Compras Públicas o licenciado Artur Manuel Trindade Mimoso;
+Considerando que, por deliberação do Conselho Diretivo da eSPap datada de 19 de março de 2013, foi designado diretor da Direção de Compras Públicas o licenciado [nome];
 
 O Conselho Diretivo da eSPap, I. P., ao abrigo do disposto nos artigos 35.º e 37.º do Código do Procedimento Administrativo e do disposto no artigo 5.º, n.º 3 do [Decreto-Lei n.º 117-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), de 14 de junho, no âmbito das competências próprias previstas no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, alterada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, e pelos Decretos-Leis n.os [200/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2006-545779), de 25 de outubro, e [105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de abril, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, pelo [Decreto-Lei n.º 40/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2011-278762), de 22 de março, pela [Resolução da Assembleia da República n.º 86/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/86-2011-276851), de 11 de abril, pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, e pela [Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/lei/24-2012-179571), de 9 de julho, delibera:
 
-1 - Delegar no licenciado Artur Manuel Trindade Mimoso, Diretor da Direção de Compras Públicas, as seguintes competências:
+1 - Delegar no licenciado [nome], Diretor da Direção de Compras Públicas, as seguintes competências:
 
 a) Assinar a correspondência relacionada com assuntos inerentes à de Compras Públicas, com exceção daquela que for dirigida a membros do Governo;
 

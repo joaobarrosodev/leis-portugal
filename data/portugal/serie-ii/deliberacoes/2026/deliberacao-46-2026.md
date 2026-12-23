@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Delegação de Competências na Secretária do Conselho Nacional e criação da Comissão de Secretários da Ordem dos Médicos
 
-1 - Nos termos das disposições conjugadas dos n.º 1 e n.º 3 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro de 2015, e do n.º 3 do artigo do artigo 58.º do EOM, na versão aprovada pela [Lei n.º 9/2024](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), de 19 de janeiro, o Conselho Nacional da Ordem dos Médicos delega na Dra. Augusta Cipriano, Secretária do Conselho Nacional, as competências constantes da alínea s) do n.º 1 do artigo 58.º e do artigo dos n.os2 e 5 do artigo 125.º do Estatuto da Ordem dos Médicos, para a prática dos seguintes atos:
+1 - Nos termos das disposições conjugadas dos n.º 1 e n.º 3 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro de 2015, e do n.º 3 do artigo do artigo 58.º do EOM, na versão aprovada pela [Lei n.º 9/2024](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), de 19 de janeiro, o Conselho Nacional da Ordem dos Médicos delega na Dra. [nome], Secretária do Conselho Nacional, as competências constantes da alínea s) do n.º 1 do artigo 58.º e do artigo dos n.os2 e 5 do artigo 125.º do Estatuto da Ordem dos Médicos, para a prática dos seguintes atos:
 
 a) Designar os júris nacionais, sob proposta dos respetivos Colégios de Especialidades;
 

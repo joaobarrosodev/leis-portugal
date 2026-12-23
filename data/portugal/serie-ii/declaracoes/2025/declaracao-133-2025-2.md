@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ Declara-se que fica sem efeito a inclusão dos subscritores abaixo referidos, na
 
 [Aviso n.º 16705/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/16705-2025-923848065) (Diário da República, n.º 128, 2.ª série, de 7 de julho de 2025).
 
-António Dias Batalha, assistente operacional do Município de Mafra;
+[nome], assistente operacional do Município de Mafra;
 
-Zita Escudeiro Santos, técnica superior do Município de Lisboa.
+[nome], técnica superior do Município de Lisboa.
 
 2025-09-02. - O Diretor Central, Vasco Sérgio Costa.
 

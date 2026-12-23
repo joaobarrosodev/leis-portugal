@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,7 +204,7 @@ c) Sendo o estudante menor, a pessoa que demonstre exercer as responsabilidades 
 
 1 - O processo de candidatura online é realizado e submetido na página web https://seconline.egasmoniz.edu.pt/cssnet/page, devendo ser anexados os seguintes documentos:
 
-a) Ficha ENES do ano civil em que a candidatura é apresentada, que constitui o documento comprovativo da titularidade do curso de ensino secundário e da respetiva classificação e das classificações obtidas nos exames finais nacionais do ensino secundário correspondentes às provas de ingresso exigidas para os ciclos de estudos a que concorre;
+a) [nome] do ano civil em que a candidatura é apresentada, que constitui o documento comprovativo da titularidade do curso de ensino secundário e da respetiva classificação e das classificações obtidas nos exames finais nacionais do ensino secundário correspondentes às provas de ingresso exigidas para os ciclos de estudos a que concorre;
 
 b) Documento de identificação;
 
@@ -220,7 +222,7 @@ b) Notificação de Deferimento emitida pelo IES, I. P. de substituição das pr
 
 5 - A candidatura é validada após o pagamento do emolumento de candidatura e submissão de toda a documentação solicitada para o efeito.
 
-6 - A entrega e o respetivo envio da Ficha ENES é obrigatório para a seriação/colocação e para efetivar matrícula.
+6 - A entrega e o respetivo envio da [nome] é obrigatório para a seriação/colocação e para efetivar matrícula.
 
 ###### Artigo 13.º — Emigrantes portugueses, familiares que com eles residam e lusodescendentes Instrução do processo de candidatura
 
@@ -240,7 +242,7 @@ a) Documento comprovativo da situação de emigrante, de seu familiar ou de luso
 
 b) Quando concorrem com a titularidade do ensino secundário português:
 
-i) Ficha ENES do civil ano em que se está a candidatar;
+i) [nome] do civil ano em que se está a candidatar;
 
 ii) Documento comprovativo de conclusão do curso de ensino secundário;
 

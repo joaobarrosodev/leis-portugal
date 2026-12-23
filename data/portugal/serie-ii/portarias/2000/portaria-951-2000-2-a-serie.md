@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 951/2000 (2.ª série)
 
-Portaria n.º 951/2000 (2.ª série). - Considerando que em 18 de Março de 1999 o licenciado Francisco Manuel Patrício Esteves cessou a comissão de serviço em que vinha exercendo as funções de director dos Serviços de Administração Geral, para a sede da Sub-Região de Saúde de Portalegre e se mantém no exercício de funções de gestão corrente no mesmo cargo;
+Portaria n.º 951/2000 (2.ª série). - Considerando que em 18 de Março de 1999 o licenciado [nome] cessou a comissão de serviço em que vinha exercendo as funções de director dos Serviços de Administração Geral, para a sede da Sub-Região de Saúde de Portalegre e se mantém no exercício de funções de gestão corrente no mesmo cargo;
 
 Considerando que o funcionário reúne os requisitos necessários para o provimento na categoria de assessor principal do quadro de pessoal do Centro Regional de Segurança Social do Alentejo e requereu a criação do respectivo lugar;
 

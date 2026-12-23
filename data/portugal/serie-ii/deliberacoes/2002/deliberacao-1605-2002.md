@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,6 +104,6 @@ Conclusão
 
 Face ao que antecede, a AACS delibera, ao abrigo da alínea a) do artigo 70.º da [Lei n.º 4/2001](https://diariodarepublica.pt/dr/detalhe/lei/4-2001-386239), de 23 de Fevereiro, revogar o alvará concedido à Rádio Norte Alentejana, Lda., pela deliberação n.º 399/2001, publicada no Diário da República, 2.ª série, n.º 55, de 6 de Março de 2001, para o exercício de actividade de radiodifusão sonora na frequência de 105,6 MHz do concelho do Marvão, por não ter iniciado emissão no prazo legal previsto para o efeito.
 
-Esta deliberação foi aprovada por unanimidade, com votos de Maria de Lurdes Monteiro, Sebastião Lima Rego (relatores), Armando Torres Paulo (presidente), José Garibaldi (vice-presidente), Manuela Matos, Carlos Veiga Pereira e José Manuel Mendes.
+Esta deliberação foi aprovada por unanimidade, com votos de [nome], [nome] (relatores), [nome] (presidente), [nome] (vice-presidente), [nome], [nome].
 
 30 de Outubro de 2002. - O Presidente, Armando Torres Paulo.

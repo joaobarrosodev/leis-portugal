@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,10 +184,10 @@ f) Trabalhos de investigação técnicos ou didácticos e outros elementos que p
 
 Professor-adjunto licenciado Júlio César Duarte Ferrolho, presidente do conselho directivo do Instituto Superior de Contabilidade e Administração de Lisboa, que presidirá.
 
-Professor-coordenador mestre José Orlando Strecht Ribeiro, da Escola Superior de Educação de Lisboa.
+Professor-coordenador mestre [nome], da Escola Superior de Educação de Lisboa.
 
-Professora-adjunta mestra Ana Laura Metelo, da Escola Superior de Educação de Lisboa.
+Professora-adjunta mestra [nome], da Escola Superior de Educação de Lisboa.
 
-Professor-adjunto mestre Raul Manuel das Roucas Filipe, docente da Escola Superior de Hotelaria e Turismo do Estoril.
+Professor-adjunto mestre [nome], docente da Escola Superior de Hotelaria e Turismo do Estoril.
 
 10 de Setembro de 2003. - O Presidente do Conselho Directivo, Júlio César Duarte Ferrolho.

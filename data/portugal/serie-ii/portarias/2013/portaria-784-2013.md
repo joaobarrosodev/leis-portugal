@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,29 +100,29 @@ validation:
 
 1 - Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 7178/2013, de 24 de maio, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, promover por diuturnidade ao posto de segundo-tenente, os subtenentes da classe de Técnicos Superiores Navais em Regime de Contrato:
 
-9102508 Rafael Marques Domingos
+[número] [nome]
 
-9103508 David Alexandre Lopes Quintino
+[número] [nome]
 
-9102808 Joana Sofia Catarino Hernandez Jerónimo
+[número] [nome]
 
-9103708 Luís Pedro Silva Gonçalves Martins
+[número] [nome]
 
-9103108 Carlos Filipe Figueira Andrade
+[número] [nome]
 
-9102908 Sílvia Patrícia Gomes Vaz
+[número] [nome]
 
-9103608 Nuno Filipe Esteves Azevedo da Silva
+[número] [nome]
 
-9103308 Tiago Filipe Resende de Carvalho
+[número] [nome]
 
-9103808 Célio André Cavalheiro Pinheiro
+[número] [nome]
 
-9103008 Cátia Filipa Silva Nobre
+[número] [nome]
 
-9102608 Helga Soraia Pires Ribeiro
+[número] [nome]
 
-9102708 Ana Isabel do Rego Ferreira Moreira
+[número] [nome]
 
 que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 299.º e 305.º do mencionado estatuto, a contar de 24 de outubro de 2013, data a partir da qual lhes conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 68.º, ambos daquele estatuto.
 
@@ -128,7 +130,7 @@ que satisfazem as condições gerais e especiais de promoção fixadas, respetiv
 
 3 - As promoções produzem efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos da alínea a) do n.º 7 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, ficando colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-4 - Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9101808 segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato Carina Raquel Antunes Esteves Bacalhau.
+4 - Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número] segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato [nome].
 
 07-11-2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

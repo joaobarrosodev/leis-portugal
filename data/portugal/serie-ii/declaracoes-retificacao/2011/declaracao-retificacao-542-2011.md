@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 542/2011
 
 Tendo sido publicado com redacção incorrecta, rectifica-se o aviso n.º 5748/2011, publicado no Diário da República, 2.ª série, n.º 40, de 25 de Fevereiro de 2011.
 
-Assim onde se lê «Armanda Priscila Ramos Aparício - b);» deve ler-se «Amanda Priscila Ramos Aparício b);».
+Assim onde se lê «[nome] - b);» deve ler-se «[nome] b);».
 
 28 de Fevereiro de 2011. - Por delegação de competências do Presidente da Câmara, a Vereadora do Pelouro dos Recursos Humanos, Ana Pífaro.
 

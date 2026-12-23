@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,13 +105,13 @@ Atendendo às especificidades dos serviços que a Junta de Freguesia da Miseric�
 
 Pelo Empregador Público:
 
-Carla Cristina Ferreira Madeira, Presidente da Junta de Freguesia da Misericórdia; e
+[nome], Presidente da Junta de Freguesia da Misericórdia; e
 
 Pela Associação Sindical: Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Carlos Miguel Dias Moreira, na qualidade de Secretário Nacional e Mandatário; e,
+[nome], na qualidade de Secretário Nacional e Mandatário; e,
 
-Pedro Manuel Dias Salvado, na qualidade de Mandatário.
+[nome], na qualidade de Mandatário.
 
 ### CAPÍTULO I — Âmbito e vigência
 
@@ -491,13 +493,13 @@ Lisboa, 20 maio de 2021.
 
 Pelo Empregador Público:
 
-Carla Cristina Ferreira Madeira, presidente da Junta de Freguesia da Misericórdia.
+[nome], presidente da Junta de Freguesia da Misericórdia.
 
 Pela Associação Sindical:
 
-Carlos Miguel Dias Moreira, na qualidade de Secretário Nacional e Mandatário;
+[nome], na qualidade de Secretário Nacional e Mandatário;
 
-Pedro Manuel Dias Salvado, na qualidade de Mandatário.
+[nome], na qualidade de Mandatário.
 
 Depositado em 16 de junho de 2021, nos termos do artigo 368.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 22/2021, a fls. 26 do Livro n.º 3.
 

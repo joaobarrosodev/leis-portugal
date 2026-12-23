@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1629/2010
 
-Por ter saído com inexactidão o aviso n.º 14507/2010, respeitante ao procedimento concursal para o preenchimento de três postos de trabalho na carreira e categoria de técnico superior, do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., Serviços de Âmbito Regional, publicado no Diário da República, 2.ª série, n.º 141, de 22 de Julho de 2010, onde se lê «Presidente - Helena G. Gaspar F. Fernandes, técnica superior, dos Serviços de Âmbito Regional da ARSLVT, I. P.» deve ler -se «Presidente - Helena G. Gaspar F. Fernandes, coordenadora de unidade, equiparada a chefe de divisão, dos Serviços de Âmbito Regional da ARSLVT, I. P.».
+Por ter saído com inexactidão o aviso n.º 14507/2010, respeitante ao procedimento concursal para o preenchimento de três postos de trabalho na carreira e categoria de técnico superior, do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., Serviços de Âmbito Regional, publicado no Diário da República, 2.ª série, n.º 141, de 22 de Julho de 2010, onde se lê «Presidente - [nome], técnica superior, dos Serviços de Âmbito Regional da ARSLVT, I. P.» deve ler -se «Presidente - [nome], coordenadora de unidade, equiparada a chefe de divisão, dos Serviços de Âmbito Regional da ARSLVT, I. P.».
 
 3 de Agosto de 2010. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

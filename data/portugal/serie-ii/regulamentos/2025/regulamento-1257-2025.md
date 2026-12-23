@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -508,9 +510,9 @@ Após aprovação pelo Conselho de Direção da EUVG o presente Regulamento entr
 | Costa Rica | O acesso ao Ensino Superior é efetuado mediante conclusão do Ensino Secundário - comprovativo feito com a entrega dos últimos 3 anos de resultados de secundário, em certificado onde consta as classificações às disciplinas terminais. |
 | Equador | O acesso ao Ensino Superior é efetuado mediante a conclusão do Ensino Secundário ou equivalente e um dos seguintes Exames: Ser Bachiller ou Transformar ou Examén de Grado. Entenda-se que se aceitam as várias formas de apresentação e nomenclaturas da Acta de Grado. |
 | Estados Unidos da América | Na generalidade o acesso ao Ensino Superior é efetuado mediante a conclusão do Ensino Secundário (High School diploma) e os exames de acesso ao Ensino Superior (SAT). |
-| Federação da Rússia | O acesso ao Ensino Superior é efetuado mediante a conclusão do Ensino Secundário (Attestat o Srednem (polnom) obshchem obrazovanii/Аттестат о Среднем (Полном) Общем Образовании) e o Exame de Estado Uniforme (EGE-Ediniy Gosudarstvenniy Ekzamen), como condição de acesso ao Ensino Superior unificado em todo país. Embora o EGE seja o único exame que os estudantes tenham de obter aprovação, algumas IES poderão impor requisitos adicionais. |
+| Federação da Rússia | O acesso ao Ensino Superior é efetuado mediante a conclusão do Ensino Secundário (Attestat o Srednem (polnom) obshchem obrazovanii/Аттестат о Среднем (Полном) Общем Образовании) e o Exame de Estado Uniforme (EGE-[nome]), como condição de acesso ao Ensino Superior unificado em todo país. Embora o EGE seja o único exame que os estudantes tenham de obter aprovação, algumas IES poderão impor requisitos adicionais. |
 | Guiné-Bissau | O acesso ao Ensino Superior é efetuado mediante conclusão da 12.ª classe. |
-| Hong Kong | O acesso ao Ensino Superior universitário é efetuado mediante conclusão do HKALE-Hong Kong Advanced Level Examination (Form 6) e outros requisitos de acesso estipulados pelas próprias IES. |
+| [nome] | O acesso ao Ensino Superior universitário é efetuado mediante conclusão do HKALE-[nome] (Form 6) e outros requisitos de acesso estipulados pelas próprias IES. |
 | Índia | O acesso ao Ensino Superior é efetuado mediante a conclusão do Ensino Secundário (Standard XII) que se titula através das seguintes qualificações: (a) Indian School Certificate; (b) Intermediate Examination Certificate; (c) Higher Secondary School Certificate; (d) All India Senior School Certificate. |
 | Macau | Para acesso ao Ensino Superior é requerida a conclusão do Ensino Secundário complementar (Form 6), com a duração de 6 anos, e exames de acesso definidos e realizados pelas próprias IES. |
 | México | O acesso ao Ensino Superior é efetuado mediante a conclusão do Ensino Secundário ou equivalente e Exame Nacional - EXANI -II. |
@@ -551,7 +553,7 @@ Exames Nacionais do Ensino Médio (ENEM) - Brasil;
 
 Exames Nacionais de Acesso ao Ensino Superior (Gaokao) - China;
 
-Exames Nacionais de Acesso ao Ensino Superior (Liankao) - Macau, Hong Kong ou Taiwan;
+Exames Nacionais de Acesso ao Ensino Superior (Liankao) - Macau, [nome] ou Taiwan;
 
 Exames A-Level - General Certification of Education Advanced Level - Reino Unido;
 
@@ -569,9 +571,9 @@ Ser Bachiller, Transformar, Examen de Grado, Ata de Grado, com referencia “Not
 
 IB - International baccalaureate - Exame internacional, relativo Programa Internacional de Bacharelado (secundário) Internacional
 
-SAT - Scholastic Aptitude Test - Estados Unidos
+SAT - [nome] - Estados Unidos
 
-PAA - Prova Aptitud Academica, College Board - modelo internacional de prova válido em países da América Latina
+PAA - Prova [nome], College Board - modelo internacional de prova válido em países da América Latina
 
 ## ANEXO IV — Modelo declaração sob compromisso de honra
 

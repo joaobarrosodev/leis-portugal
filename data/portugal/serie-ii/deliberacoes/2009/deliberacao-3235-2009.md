@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1130157:por
 title: Deliberação n.º 3235/2009
 short_title: null
-summary: Licença sem vencimento de Isabel Campos
+summary: Licença sem vencimento de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 18/11/2009:
 
-Isabel Sebastião Rodrigues da Fonseca Campos, Enfermeira Graduada, deste Hospital - autorizada a licença sem vencimento de longa duração ao abrigo da alínea b), n.º 1 do artigo 47.º do Dec.-[Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/lei/100-1999-353353), de 31/03, a partir de 03 de Novembro de 2009.
+[nome], Enfermeira Graduada, deste Hospital - autorizada a licença sem vencimento de longa duração ao abrigo da alínea b), n.º 1 do artigo 47.º do Dec.-[Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/lei/100-1999-353353), de 31/03, a partir de 03 de Novembro de 2009.
 
-19/11/2009. - A Técnica Superior, Maria Noémia R. Sequeira Santos.
+19/11/2009. - A Técnica Superior, [nome].
 
 202628761

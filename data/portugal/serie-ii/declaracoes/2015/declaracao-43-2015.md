@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 43/2015
 
-Por despacho de S. Ex.ª a Ministra da Administração Interna, de 31 de dezembro de 2014, o 2.º Sargento de Transmissões n.º 2040325 António Carlos Oliveira Albuquerque, do Comando-Geral, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+Por despacho de S. Ex.ª a Ministra da Administração Interna, de 31 de dezembro de 2014, o 2.º Sargento de Transmissões n.º [número] [nome], do Comando-Geral, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
 26 de janeiro de 2015. - O Diretor de Justiça e Disciplina, José Fernando Magalhães Gaspar, Coronel.
 

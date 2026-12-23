@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 81/2002
 
-Deliberação n.º 81/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta DOLI/5239, de 19 de Dezembro de 2001, da comissão de avaliação de transferências, relativa ao pedido de transferência da Farmácia Fonseca, sita na Praça da República, 19-20, freguesia de Santa Maria, concelho de Beja, distrito de Beja, formulado em 29 de Janeiro de 2001, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro;
+Deliberação n.º 81/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta DOLI/5239, de 19 de Dezembro de 2001, da comissão de avaliação de transferências, relativa ao pedido de transferência da [nome], sita na Praça [morada]-20, freguesia de Santa Maria, concelho de Beja, distrito de Beja, formulado em 29 de Janeiro de 2001, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro;
 
 Considerando que:
 
@@ -100,6 +102,6 @@ Que não houve qualquer outra candidatura à pretendida transferência;
 
 Que foram ouvidas a ARS e a Câmara Municipal interessadas, tendo os respectivos pareceres sido favoráveis à transferência:
 
-delibera o pedido de transferência da Farmácia Fonseca para a Rua de Sousa Porto, 11, freguesia de Salvador, concelho de Beja, distrito de Beja, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+delibera o pedido de transferência da [nome] para a Rua de Sousa Porto, 11, freguesia de Salvador, concelho de Beja, distrito de Beja, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
 21 de Dezembro de 2001. - O Conselho de Administração: Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

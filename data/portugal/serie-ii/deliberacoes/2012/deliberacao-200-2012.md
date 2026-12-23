@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2139860:por
 title: Deliberação n.º 200/2012
 short_title: null
-summary: Nomeação do mestre Paulo Jorge dos Santos Emerenciano, em regime de substituição, no cargo de Núcleo de Comunicação
+summary: Nomeação do mestre [nome], em regime de substituição, no cargo de Núcleo de Comunicação
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 200/2012
 
-Por deliberação do Conselho Diretivo de 22 de dezembro de 2011, foi nomeado em regime de substituição, com efeitos a 29 de dezembro de 2011, no cargo de Coordenador do Núcleo de Comunicação, o mestre Paulo Jorge dos Santos Emerenciano, cuja comissão de serviço como titular do cargo terminou no dia 28 de dezembro de 2011, pelo que importa criar condições que permitam a normal continuidade da coordenação do núcleo, até que seja possível o provimento do cargo precedendo concurso nos termos previstos no estatuto do pessoal dirigente.
+Por deliberação do Conselho Diretivo de 22 de dezembro de 2011, foi nomeado em regime de substituição, com efeitos a 29 de dezembro de 2011, no cargo de Coordenador do Núcleo de Comunicação, o mestre [nome], cuja comissão de serviço como titular do cargo terminou no dia 28 de dezembro de 2011, pelo que importa criar condições que permitam a normal continuidade da coordenação do núcleo, até que seja possível o provimento do cargo precedendo concurso nos termos previstos no estatuto do pessoal dirigente.
 
 A presente nomeação foi efetuada ao abrigo do disposto do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação dada pelas Leis n.os 51/2005, de 30 de agosto, n.º 64-A/2008, de 31 de dezembro e n.º 3-B/2010, de 28 de abril, em virtude do nomeado ser detentor da competência técnica, perfil e aptidão requeridos para o exercício do cargo dirigente em causa, reunindo ainda o requisito habilitacional e experiência profissional necessários.
 

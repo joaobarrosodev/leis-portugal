@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Declaração n.º 260/2003 (2.ª série)
 
-Declaração n.º 260/2003 (2.ª série). - Por despacho do Ministro da Administração Interna de 10 de Maio de 2003, foi punido com a pena de 125 dias de suspensão agravada, por violação da alínea a) do n.º 1 e das alíneas c) e d) do n.º 2 do artigo 11.º, do n.º 1 do artigo 12.º e do n.º 1 do artigo 17.º do RDGNR ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), previsto e punido pelas disposições conjugadas dos artigos 20.º, 27.º, alínea d), e 31.º do RDGNR e dos artigos 2.º e 3.º do [Decreto-Lei n.º 457/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/457-1999-693806), de 5 de Novembro, o cabo de infantaria n.º 960735, Marco André Nunes Valente, da Brigada n.º 2 da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento.)
+Declaração n.º 260/2003 (2.ª série). - Por despacho do Ministro da Administração Interna de 10 de Maio de 2003, foi punido com a pena de 125 dias de suspensão agravada, por violação da alínea a) do n.º 1 e das alíneas c) e d) do n.º 2 do artigo 11.º, do n.º 1 do artigo 12.º e do n.º 1 do artigo 17.º do RDGNR ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), previsto e punido pelas disposições conjugadas dos artigos 20.º, 27.º, alínea d), e 31.º do RDGNR e dos artigos 2.º e 3.º do [Decreto-Lei n.º 457/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/457-1999-693806), de 5 de Novembro, o cabo de infantaria n.º [número], [nome], da Brigada n.º 2 da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento.)
 
 24 de Junho de 2003. - O Chefe do Estado-Maior, Rui Alexandre Cardoso Teixeira, major-general.

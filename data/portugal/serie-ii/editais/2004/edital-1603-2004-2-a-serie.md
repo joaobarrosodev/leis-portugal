@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 1603/2004 (2.ª série)
 
-Edital n.º 1603/2004 (2.ª série). - 1 - Manuel de Almeida Correia, director, em substituição, da Escola Superior de Tecnologia da Saúde de Lisboa, faz saber, nos termos do artigo 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, dos artigos 7.º, n.º 1, 15.º, 16.º, n.º 1, 17.º, 20.º, 21.º, 24.º e 29.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e do artigo 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, que está aberto, pelo prazo de 30 dias úteis, concurso documental para admissão de um professor-adjunto para a área científica de Radiologia da Escola Superior de Tecnologia da Saúde de Lisboa.
+Edital n.º 1603/2004 (2.ª série). - 1 - [nome], director, em substituição, da Escola Superior de Tecnologia da Saúde de Lisboa, faz saber, nos termos do artigo 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, dos artigos 7.º, n.º 1, 15.º, 16.º, n.º 1, 17.º, 20.º, 21.º, 24.º e 29.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e do artigo 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, que está aberto, pelo prazo de 30 dias úteis, concurso documental para admissão de um professor-adjunto para a área científica de Radiologia da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 2 - A vaga colocada a concurso enquadra-se no despacho n.º 337/2004, de 3 de Dezembro de 2003, publicado no Diário da República, 2.ª série, n.º 6, de 8 de Janeiro de 2004, que atribui a esta Escola Superior a quota de docentes ETI padrão.
 
@@ -174,12 +176,12 @@ Adequação do currículo profissional para se integrar nos projectos de interve
 
 17 - A composição do júri, aprovada pelo conselho científico da Escola Superior de Tecnologia da Saúde de Lisboa em 21 de Julho de 2004, é a seguinte:
 
-Presidente - Prof. Doutor Eduardo Jorge da Costa Alves, presidente do conselho científico da Escola Superior de Tecnologia da Saúde de Lisboa.
+Presidente - Prof. [nome], presidente do conselho científico da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 Vogais:
 
-Dr. Manuel de Almeida Correia, professor-coordenador da Escola Superior de Tecnologia da Saúde de Lisboa.
+Dr. [nome], professor-coordenador da Escola Superior de Tecnologia da Saúde de Lisboa.
 
-Mestre Florentino Manuel Santos Serranheira, professor-adjunto da Escola Superior de Tecnologia da Saúde de Lisboa.
+Mestre [nome], professor-adjunto da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 29 de Julho de 2004. - O Director, em substituição, Manuel de Almeida Correia.

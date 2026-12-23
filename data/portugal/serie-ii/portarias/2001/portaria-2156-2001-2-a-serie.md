@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Assim, ao abrigo do disposto no artigo 145.º do [Decreto-Lei n.º 275-A/2000](h
 
 Mandam os Ministros dos Negócios Estrangeiros e da Justiça o seguinte:
 
-1.º É nomeado oficial de ligação para a EUROPOL o licenciado João Paulo Pereira Ventura, inspector-chefe.
+1.º É nomeado oficial de ligação para a EUROPOL o licenciado [nome], inspector-chefe.
 
 2.º A nomeação é feita em regime de comissão de serviço, por seis meses, prorrogáveis, e por urgente conveniência de serviço.
 

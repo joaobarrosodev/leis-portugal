@@ -4,7 +4,7 @@ id: pt:dre:213532671:por
 title: Regulamento n.º 581/2023
 short_title: null
 summary: Aprova o Regulamento de Segurança e de Utilização dos Espaços de Acesso Público do Complexo/Recinto Desportivo Estádio
-  Municipal de Aveiro - Mário Duarte
+  Municipal de Aveiro - [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,23 +117,23 @@ validation:
 
 José Agostinho Ribau Esteves, Presidente da Câmara Municipal de Aveiro:
 
-Faz público, nos termos e para os efeitos do disposto o artigo 56.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e nos termos do artigo 139.º do Código do Procedimento Administrativo, que a Assembleia Municipal de Aveiro, no uso da competência que lhe é conferida pela alínea g) do n.º 1 do artigo 25.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou na sua sessão ordinária de abril, em reunião realizada no dia 28 de abril de 2023, sob proposta da Câmara Municipal de Aveiro aprovada em reunião ordinária pública de 30 de março de 2023, o Regulamento de Segurança e de Utilização dos Espaços de Acesso Púbico do Complexo/Recinto Desportivo Estádio Municipal de Aveiro - Mário Duarte, que entrará em vigor no dia seguinte ao da sua publicação na 2.ª série do Diário da República, e se encontra disponível no Gabinete de Atendimento Integrado desta Autarquia, sito no Centro Cultural e de Congressos, Cais da Fonte Nova, em Aveiro, e no sítio institucional da Autarquia, em www.cm-aveiro.pt, para consulta.
+Faz público, nos termos e para os efeitos do disposto o artigo 56.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e nos termos do artigo 139.º do Código do Procedimento Administrativo, que a Assembleia Municipal de Aveiro, no uso da competência que lhe é conferida pela alínea g) do n.º 1 do artigo 25.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou na sua sessão ordinária de abril, em reunião realizada no dia 28 de abril de 2023, sob proposta da Câmara Municipal de Aveiro aprovada em reunião ordinária pública de 30 de março de 2023, o Regulamento de Segurança e de Utilização dos Espaços de Acesso Púbico do Complexo/Recinto Desportivo Estádio Municipal de Aveiro - [nome], que entrará em vigor no dia seguinte ao da sua publicação na 2.ª série do Diário da República, e se encontra disponível no Gabinete de Atendimento Integrado desta Autarquia, sito no Centro Cultural e de Congressos, Cais da Fonte Nova, em Aveiro, e no sítio institucional da Autarquia, em www.cm-aveiro.pt, para consulta.
 
 Para constar e devidos efeitos, se lavrou o presente edital e outros de igual teor, que vão ser publicados nos lugares de estilo.
 
 4 de maio de 2023. - O Presidente da Câmara Municipal de Aveiro, José Agostinho Ribau Esteves, eng.º
 
-Regulamento de Segurança e de Utilização dos Espaços de Acesso Público do Complexo/Recinto Desportivo Estádio Municipal de Aveiro - Mário Duarte
+Regulamento de Segurança e de Utilização dos Espaços de Acesso Público do Complexo/Recinto Desportivo Estádio Municipal de Aveiro - [nome]
 
 Nota Justificativa
 
-O Município de Aveiro é proprietário do Estádio Municipal de Aveiro - Mário Duarte, localizado em Taboeira, na Freguesia de Esgueira, no Concelho de Aveiro, recinto desportivo onde decorrem, com regularidade, competições desportivas, que deverá dispor de condições de utilização para o fim a que se destina e de segurança que previnam os riscos inerentes à atividade, sendo uma preocupação do Município de Aveiro eliminar qualquer forma de violência, racismo, xenofobia e intolerância nos espetáculos desportivos promovidos no Estádio Municipal de Aveiro - Mário Duarte.
+O Município de Aveiro é proprietário do Estádio Municipal de Aveiro - [nome], localizado em Taboeira, na Freguesia de Esgueira, no Concelho de Aveiro, recinto desportivo onde decorrem, com regularidade, competições desportivas, que deverá dispor de condições de utilização para o fim a que se destina e de segurança que previnam os riscos inerentes à atividade, sendo uma preocupação do Município de Aveiro eliminar qualquer forma de violência, racismo, xenofobia e intolerância nos espetáculos desportivos promovidos no Estádio Municipal de Aveiro - [nome].
 
 O presente Regulamento de Segurança e de Utilização dos Espaços de Acesso Público (RSUEAP), visa responder ao disposto na [Lei n.º 39/2009](https://diariodarepublica.pt/dr/detalhe/lei/39-2009-493201), de 30 de julho, alterada e republicada pela [Lei n.º 113/2019](https://diariodarepublica.pt/dr/detalhe/lei/113-2019-124609256), de 11 de setembro, que estabelece o regime jurídico da segurança e combate ao racismo, à xenofobia e à intolerância nos espetáculos desportivos, ou atos com eles relacionados, de forma a possibilitar a realização dos mesmos com segurança e de acordo com os princípios éticos inerentes à sua prática. Dispõe o n.º 1 do artigo 7.º da referida [Lei n.º 39/2009](https://diariodarepublica.pt/dr/detalhe/lei/39-2009-493201), de 30 de julho, alterada e republicada pela [Lei n.º 113/2019](https://diariodarepublica.pt/dr/detalhe/lei/113-2019-124609256), de 11 de setembro, que o proprietário do recinto desportivo ou o promotor do espetáculo desportivo titular de direito de utilização exclusiva do recinto desportivo por um período não inferior a dois anos, aprova regulamentos internos em matéria de segurança e de utilização dos espaços de acesso público.
 
 Cumprindo o procedimento previsto nos artigos 97.º e seguintes do Código do Procedimento Administrativo, o início do procedimento de elaboração do presente Regulamento foi publicitado no sítio institucional do Município de Aveiro, em www.cm-aveiro.pt, nas demais condições aí previstas, não se tendo registado a constituição de qualquer interessado no procedimento, e não tendo sido apresentado qualquer contributo para a elaboração do Regulamento. Ao abrigo da competência prevista na alínea k) do n.º 1 do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, foi aprovado o projeto de Regulamento pela Câmara Municipal de Aveiro, na sua reunião de 5 de maio de 2022, e submetido a consulta pública, pelo período de 30 dias após a sua publicação na 2.ª série do Diário da República n.º 102, de 26 de maio de 2022, em cumprimento do previsto nos n.os 1 e 2 do artigo 101.º do Código do Procedimento Administrativo, não se tendo registado qualquer pronúncia.
 
-Ao abrigo do disposto no n.º 2, do artigo 7.º da [Lei n.º 39/2009](https://diariodarepublica.pt/dr/detalhe/lei/39-2009-493201), de 30 de julho, alterada e republicada pela [Lei n.º 113/2019](https://diariodarepublica.pt/dr/detalhe/lei/113-2019-124609256), de 11 de setembro, foi realizada a consulta prévia à Polícia de Segurança Pública, à Autoridade Nacional de Emergência e Proteção Civil (ANEPC), à Associação Humanitária de Bombeiros Guilherme Gomes Fernandes - Bombeiros Novos de Aveiro, à Federação Portuguesa de Futebol, à Liga Portuguesa de Futebol Profissional e à Associação de Futebol de Aveiro, tendo todas as entidades emitido parecer favorável, na sequência do acolhimento das recomendações constantes dos pareceres da Polícia de Segurança Pública e da Autoridade Nacional de Proteção Civil.
+Ao abrigo do disposto no n.º 2, do artigo 7.º da [Lei n.º 39/2009](https://diariodarepublica.pt/dr/detalhe/lei/39-2009-493201), de 30 de julho, alterada e republicada pela [Lei n.º 113/2019](https://diariodarepublica.pt/dr/detalhe/lei/113-2019-124609256), de 11 de setembro, foi realizada a consulta prévia à Polícia de Segurança Pública, à Autoridade Nacional de Emergência e Proteção Civil (ANEPC), à Associação Humanitária de Bombeiros [nome] - Bombeiros Novos de Aveiro, à Federação Portuguesa de Futebol, à Liga Portuguesa de Futebol Profissional e à Associação de Futebol de Aveiro, tendo todas as entidades emitido parecer favorável, na sequência do acolhimento das recomendações constantes dos pareceres da Polícia de Segurança Pública e da Autoridade Nacional de Proteção Civil.
 
 Assim, nos termos do disposto na alínea k) do n.º 1 do artigo 33.º e alínea g) do artigo 25.º, ambos do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a Assembleia Municipal de Aveiro, na sua sessão ordinária de abril, em reunião realizada em 28 de abril de 2023, e sob proposta da Câmara Municipal aprovada na sua reunião ordinária de 30 de março de 2023, aprovou o presente regulamento, que será publicado nos termos previstos no 139.º do Código do Procedimento Administrativo.
 
@@ -143,7 +145,7 @@ O presente regulamento é elaborado e aprovado ao abrigo do disposto no artigo 2
 
 ###### Artigo 2.º — Objeto
 
-O presente regulamento estabelece o regime de segurança e de utilização dos espaços de acesso público do Estádio Municipal de Aveiro - Mário Duarte, em Taboeira, Esgueira, Aveiro, doravante abreviadamente designado por «Recinto».
+O presente regulamento estabelece o regime de segurança e de utilização dos espaços de acesso público do Estádio Municipal de Aveiro - [nome], em Taboeira, Esgueira, Aveiro, doravante abreviadamente designado por «Recinto».
 
 ###### Artigo 3.º — Âmbito
 
@@ -199,9 +201,9 @@ O Recinto é propriedade do Município de Aveiro e localiza-se no Lugar de Taboe
 
 ###### Artigo 6.º — Composição
 
-1 - O Recinto Desportivo é composto pelo Estádio Municipal de Aveiro - Mário Duarte e a sua envolvente exterior, nomeadamente pela zona de circulação contígua ao Estádio, que denominamos «bolacha», a praceta nascente e a praceta norte, onde está também instalado o TV Compound.
+1 - O Recinto Desportivo é composto pelo Estádio Municipal de Aveiro - [nome] e a sua envolvente exterior, nomeadamente pela zona de circulação contígua ao Estádio, que denominamos «bolacha», a praceta nascente e a praceta norte, onde está também instalado o TV Compound.
 
-2 - O edifício do Estádio Municipal de Aveiro - Mário Duarte é composto;
+2 - O edifício do Estádio Municipal de Aveiro - [nome] é composto;
 
 a) Pelo Edifício Administrativo Poente, com sete pisos, desde o -3 ao 3, pelo Centro de Formação, três parques de estacionamento internos (Técnico, VVIP e Sul) e dois anéis de bancada, com o relvado à quota do piso -1;
 
@@ -229,7 +231,7 @@ c) O Parque VVIP, com capacidade para 56 viaturas ligeiras, destina-se aos convi
 
 ###### Artigo 7.º — Identificação dos recintos desportivos
 
-São abrangidos pelo presente regulamento o recinto desportivo do Estádio Municipal de Aveiro - Mário Duarte, com um campo que permite a realização de competições desportivas profissionais ou não profissionais na modalidade de Futebol.
+São abrangidos pelo presente regulamento o recinto desportivo do Estádio Municipal de Aveiro - [nome], com um campo que permite a realização de competições desportivas profissionais ou não profissionais na modalidade de Futebol.
 
 ###### Artigo 8.º — Área
 
@@ -267,9 +269,9 @@ b) Praceta norte, nascente e circulação em redor do Estádio ("bolacha"), com 
 
 ###### Artigo 9.º — Bancadas
 
-1 - As bancadas do Estádio Municipal de Aveiro - Mário Duarte têm capacidade para 29.223 espetadores sentados em cadeiras individuais e numeradas, divididas em 2 anéis. O anel inferior tem capacidade para 18169 espetadores e tem 4 entradas (E2, E5, E8, E11), ao passo que o anel superior tem capacidade para 11054 espetadores que acedem à bancada superior através das 8 torres (E1, E3, E4, E6, E7, E9, E10, E12).
+1 - As bancadas do Estádio Municipal de Aveiro - [nome] têm capacidade para 29.223 espetadores sentados em cadeiras individuais e numeradas, divididas em 2 anéis. O anel inferior tem capacidade para 18169 espetadores e tem 4 entradas (E2, E5, E8, E11), ao passo que o anel superior tem capacidade para 11054 espetadores que acedem à bancada superior através das 8 torres (E1, E3, E4, E6, E7, E9, E10, E12).
 
-2 - O Estádio Municipal de Aveiro - Mário Duarte possui 38 lugares para pessoas com mobilidade condicionada, sendo que 19 lugares se encontram no piso 1 da bancada norte e outros 19 lugares no piso 1 da bancada sul. Os adeptos com mobilidade condicionada deverão aceder à «bolacha» de circulação em redor do Estádio pela rampa na praceta norte ou na praceta nascente e entrar pelas portas correspondentes a cada uma das bancadas norte e sul, acedendo aos seus lugares através da circulação da bancada, no piso zero, subindo depois ao piso 1 via elevador.
+2 - O Estádio Municipal de Aveiro - [nome] possui 38 lugares para pessoas com mobilidade condicionada, sendo que 19 lugares se encontram no piso 1 da bancada norte e outros 19 lugares no piso 1 da bancada sul. Os adeptos com mobilidade condicionada deverão aceder à «bolacha» de circulação em redor do Estádio pela rampa na praceta norte ou na praceta nascente e entrar pelas portas correspondentes a cada uma das bancadas norte e sul, acedendo aos seus lugares através da circulação da bancada, no piso zero, subindo depois ao piso 1 via elevador.
 
 3 - Descrição das bancadas:
 
@@ -293,7 +295,7 @@ f) Tribunas bancada nascente (piso 1);
 
 g) Zonas para pessoas com mobilidade reduzida bancadas norte e sul (piso 1).
 
-2 - No Estádio Municipal de Aveiro - Mário Duarte não existem estabelecimentos que possam dar acesso direto, interior ou através do espaço público, ao interior do Estádio.
+2 - No Estádio Municipal de Aveiro - [nome] não existem estabelecimentos que possam dar acesso direto, interior ou através do espaço público, ao interior do Estádio.
 
 ###### Artigo 11.º — Restrições ao acesso
 
@@ -311,13 +313,13 @@ b) 19 lugares para pessoas com mobilidade reduzida na bancada sul, com cadeira p
 
 ###### Artigo 13.º — Competições
 
-O Estádio Municipal de Aveiro - Mário Duarte reúne as condições necessárias para acolher qualquer tipo de competição desportiva mencionada no presente regulamento.
+O Estádio Municipal de Aveiro - [nome] reúne as condições necessárias para acolher qualquer tipo de competição desportiva mencionada no presente regulamento.
 
 #### SECÇÃO IV — Zonas de paragem e estacionamento de viaturas
 
 ###### Artigo 14.º — Paragem e estacionamento de viaturas
 
-1 - No Estádio Municipal de Aveiro - Mário Duarte e sua envolvente existem as seguintes zonas de estacionamento:
+1 - No Estádio Municipal de Aveiro - [nome] e sua envolvente existem as seguintes zonas de estacionamento:
 
 a) Parque Geral Público: 2412 lugares para viaturas ligeiras de adeptos e 50 lugares para pessoas com mobilidade reduzida;
 
@@ -387,11 +389,11 @@ O Município de Aveiro fica obrigado, em coordenação com as forças de seguran
 
 ###### Artigo 18.º — Plano de Emergência Interno
 
-O Município de Aveiro dispõe do plano de emergência interno (PEI) do Estádio Municipal de Aveiro - Mário Duarte, permanentemente atualizado.
+O Município de Aveiro dispõe do plano de emergência interno (PEI) do Estádio Municipal de Aveiro - [nome], permanentemente atualizado.
 
 ###### Artigo 19.º — Plano de evacuação de pessoas
 
-O Município de Aveiro dispõe do plano de evacuação (PE) do Estádio Municipal de Aveiro - Mário Duarte, permanentemente atualizado.
+O Município de Aveiro dispõe do plano de evacuação (PE) do Estádio Municipal de Aveiro - [nome], permanentemente atualizado.
 
 ###### Artigo 20.º — Designação Gestor de Segurança
 
@@ -403,7 +405,7 @@ Nas competições de natureza profissional o promotor do espetáculo desportivo 
 
 ###### Artigo 22.º — Competições Profissionais ou Não Profissionais de risco elevado
 
-1 - Nas competições consideradas de risco elevado os adeptos das equipas em competição são separados fisicamente, no acesso ao Recinto e no interior e na saída deste, cabendo a cada um dos adeptos lugares específicos nas bancadas do Estádio Municipal de Aveiro - Mário Duarte como a seguir se descreve:
+1 - Nas competições consideradas de risco elevado os adeptos das equipas em competição são separados fisicamente, no acesso ao Recinto e no interior e na saída deste, cabendo a cada um dos adeptos lugares específicos nas bancadas do Estádio Municipal de Aveiro - [nome] como a seguir se descreve:
 
 a) Nas competições de risco elevado prevê-se um perímetro de segurança alargado, com 4 possíveis entradas sendo em todas elas efetuado o controlo e revista dos adeptos e restantes por elementos ARD's:
 

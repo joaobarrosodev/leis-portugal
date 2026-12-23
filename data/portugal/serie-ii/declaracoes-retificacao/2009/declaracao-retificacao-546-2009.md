@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3172822:por
 title: Declaração de Rectificação n.º 546/2009
 short_title: null
-summary: Rectificação ao nome da enfermeira Bernardete Dias
+summary: Rectificação ao nome da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Declaração de rectificação n.º 546/2009
 
 Por ter saído com inexactidão no despacho n.º 3790/2009, publicado no Diário da República, 2.ª série, n.º 21 de 30 de Janeiro de 2009, rectifica-se que onde se lê:
 
-"... Maria Bernardete Castro Dias Reis ..."
+"... [nome] ..."
 
 deve ler-se:
 
-"... Maria Bernardete Castro Dias ..."
+"... [nome] ..."
 
 16 de Fevereiro de 2009. - O Coordenador, José Maria Paixão Afonso Andrade.

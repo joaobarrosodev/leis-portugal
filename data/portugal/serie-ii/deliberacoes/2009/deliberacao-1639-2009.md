@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1191240:por
 title: Deliberação n.º 1639/2009
 short_title: null
-summary: Nomeação, em regime de substituição, da licenciada Isabel dos Santos Afonso do Fundo, para exercer o cargo de coordenador
-  do Núcleo de Recursos Humanos da Direcção de Serviços de Administração de Recursos
+summary: Nomeação, em regime de substituição, da licenciada [nome], para exercer o cargo de coordenador do Núcleo de Recursos
+  Humanos da Direcção de Serviços de Administração de Recursos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Deliberação n.º 1639/2009
 
-Considerada a vacatura do lugar de Coordenador do Núcleo de Recursos Humanos da Direcção de Serviços de Administração de Recursos, unidade orgânica de nível III, verificada na presente data e prevendo-se que persista para além de 60 dias, o Conselho Directivo no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, que criou o Instituto da Mobilidade e dos Transportes Terrestres, I.P. (IMTT, IP) e pelos respectivos Estatutos, aprovados pela Portaria n.º 545/2007, de 30 de Abril, e nos termos do artigo 27.º, conjugado com o n.º 8 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e dos artigos 1.º a 8.º do regulamento que aprova o regime retributivo do IMTT, I.P., aprovado por deliberação do Conselho Directivo de 24 de Outubro de 2007, delibera nomear a licenciada Isabel dos Santos Afonso do Fundo, para exercer aquele cargo, em regime de substituição, pelo prazo de 60 dias, salvo se estiver em curso procedimento tendente à nomeação de novo titular.
+Considerada a vacatura do lugar de Coordenador do Núcleo de Recursos Humanos da Direcção de Serviços de Administração de Recursos, unidade orgânica de nível III, verificada na presente data e prevendo-se que persista para além de 60 dias, o Conselho Directivo no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, que criou o Instituto da Mobilidade e dos Transportes Terrestres, I.P. (IMTT, IP) e pelos respectivos Estatutos, aprovados pela Portaria n.º 545/2007, de 30 de Abril, e nos termos do artigo 27.º, conjugado com o n.º 8 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e dos artigos 1.º a 8.º do regulamento que aprova o regime retributivo do IMTT, I.P., aprovado por deliberação do Conselho Directivo de 24 de Outubro de 2007, delibera nomear a licenciada [nome], para exercer aquele cargo, em regime de substituição, pelo prazo de 60 dias, salvo se estiver em curso procedimento tendente à nomeação de novo titular.
 
 A presente nomeação produz efeitos a partir de 18 de Maio de 2009.
 
@@ -107,30 +109,6 @@ A presente nomeação produz efeitos a partir de 18 de Maio de 2009.
 
 Síntese Curricular
 
-Nome: Isabel dos Santos Afonso do Fundo
-
-Data de nascimento: [data]
-
-II - Habilitações Literárias
-
-Licenciada em Gestão e Administração Pública pelo Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa com a classificação final de 12 valores.
-
-Em 1986 conclui a Especialização em Administração Urbana e Municipal no Instituto Superior de Ciências Politicas e Sociais da Universidade Técnica de Lisboa, com classificação final de 14 valores.
-
-III - Formação Profissional
-
-Frequentou vários cursos de formação profissional na aérea dos Recursos Humanos tais como: Formação Pedagógica de Formadores, Regime Jurídico da Função Pública, Código do Trabalho, Regime do Contrato de Trabalho em Funções Publicas, Código do Procedimento Administrativo, Regime de Vinculação de Carreiras e de Remuneração dos Trabalhadores que exercem Funções Públicas, Gestão de Conflitos, Liderança e Gestão de Equipes entre outros.
-
-IV - Experiência Profissional
-
-Ingressou em 1986 na Câmara Municipal de Oeiras como Técnica Superior, funções que desempenhou até 1999. Neste período desenvolveu vários projectos destacando-se como responsável pela implementação da Formação Profissional na Câmara Municipal de Oeiras.
-
-Desde 1992 que faz parte da bolsa de formadores do Centro de Estudos de Formação Autárquica (CEFA), ministrando formação na área Recursos Humanos e Gestão de Conflitos.
-
-Entre 1994 a 1999 ocupou o cargo como membro no Conselho Consultivo do Centro Profissional da Venda Nova, representando os Municípios de Cascais, Oeiras e Sintra.
-
-Em 1999 é requisitada pela Câmara Municipal de Lisboa para Coordenar o Núcleo de Gestão e Recursos Humanos do Departamento de Higiene Urbana e Resíduos Sólidos (cujo universo de funcionários ronda os 2200 trabalhadores), acumulando ainda a responsabilidade dos Recursos Humanos da Direcção Municipal de Ambiente Urbano, funções que desempenhou até 15 de Maio do corrente Ano.
-
-Em 2007 integra a equipa do Sistema de Gestão da Qualidade do Departamento de Higiene Urbana e Resíduos Sólidos como Gestora do Processo de Recursos Humanos.
+[…]
 
 201886194

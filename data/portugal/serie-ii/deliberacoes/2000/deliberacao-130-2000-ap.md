@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 130/2000 - AP. - Por deliberação de 14 de Dezembro de 1999 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Autorizado o pedido de rescisão do contrato de trabalho a termo certo, do assistente administrativo, Ricardo Jorge Costa de Almeida Gomes, com efeitos a partir de 1 de Janeiro de 2000.
+Autorizado o pedido de rescisão do contrato de trabalho a termo certo, do assistente administrativo, [nome], com efeitos a partir de 1 de Janeiro de 2000.
 
 23 de Dezembro de 1999. - A Vogal do Conselho de Administração, Isabel Tavares Branco.

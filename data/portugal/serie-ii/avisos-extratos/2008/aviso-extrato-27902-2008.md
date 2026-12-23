@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:910538:por
 title: Aviso (extracto) n.º 27902/2008
 short_title: null
-summary: Autorizada a celebração de contrato além do quadro, na categoria de assistente convidada, da licenciada Isabel Rute
-  Sousa Amaral Xavier Cabrita
+summary: Autorizada a celebração de contrato além do quadro, na categoria de assistente convidada, da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +86,6 @@ validation:
 
 Por despacho de 24 de Abril de 2008, do Presidente do Conselho Directivo deste Instituto, por delegação de competências:
 
-Licenciada Isabel Rute de Sousa Amaral Xavier Cabrita - autorizado o contrato administrativo de provimento, por urgente conveniência de serviço, para exercer as funções de Assistente Convidada além do quadro em regime de Exclusividade, por um 1 ano, produzindo efeitos a 24/04/2008, considerando-se rescindido o anterior contrato a partir da mesma data. (Isento de fiscalização prévia do Tribunal de Contas.)
+Licenciada [nome] - autorizado o contrato administrativo de provimento, por urgente conveniência de serviço, para exercer as funções de Assistente Convidada além do quadro em regime de Exclusividade, por um 1 ano, produzindo efeitos a 24/04/2008, considerando-se rescindido o anterior contrato a partir da mesma data. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 4 de Junho de 2008. - A Vice-Presidente do Conselho Directivo, Maria Engrácia Cardim.

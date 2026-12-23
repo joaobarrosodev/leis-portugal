@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Declaração n.º 274/2001 (2.ª série). - Em conformidade com a acta n.º 178/2001, de 17 de Abril, da Comissão de Observação e Acompanhamento dos Concursos para Cargos Dirigentes, declara-se que a composição do júri do Concurso para presidente da comissão directiva do Parque Natural da Arrábida, a que se refere o aviso n.º 3184/99, publicado no Diário da República, 2.ª série, n.º 36, de 12 de Fevereiro de 1999, considera-se alterado conforme se segue:
 
-Presidente do júri - Licenciado Orlando José Manuel de Castro e Borges.
+Presidente do júri - Licenciado [nome].
 
-1.º vogal efectivo - Licenciado Fernando Manuel Gomes de Matos.
+1.º vogal efectivo - Licenciado [nome].
 
-2.º vogal efectivo - Licenciado João António Serranito Nunes.
+2.º vogal efectivo - Licenciado [nome].
 
 22 de Agosto de 2001. - A Vice-Presidente, Luísa Maria Tomás.

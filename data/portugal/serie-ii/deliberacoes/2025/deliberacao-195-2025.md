@@ -33,7 +33,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:927366452:por#n-12'
     detail: 12 - É revogada a [Deliberação n.º 195/2025], de 30 de janeiro de 2025, com as alterações operadas pela [Deliberação
       n.º 298/2025], de 25 de fevereiro de 2025.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ validation:
 
 # Deliberação n.º 195/2025
 
-Considerando a designação da Vogal do Conselho de Administração (CA) da Autoridade da Mobilidade e dos Transportes (AMT), Paula Braz Machado, através da [Resolução do Conselho de Ministros n.º 154/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/154-2024-893982652), publicada no Diário da República, 1.ª série, n.º 211, de 30 de outubro de 2024, considerando a designação da Vogal do CA da AMT, Carina João Oliveira e a exoneração do Vice-Presidente, Eduardo Lopes Rodrigues, através da [Resolução do Conselho de Ministros n.º 1/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/1-2025-904259273), publicada no Diário da República, 1.ª série, n.º 13, de 20 de janeiro de 2025, torna-se necessário proceder à distribuição dos pelouros e delegação de competências nos membros do CA.
+Considerando a designação da Vogal do Conselho de Administração (CA) da Autoridade da Mobilidade e dos Transportes (AMT), [nome], através da [Resolução do Conselho de Ministros n.º 154/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/154-2024-893982652), publicada no Diário da República, 1.ª série, n.º 211, de 30 de outubro de 2024, considerando a designação da Vogal do CA da AMT, [nome] e a exoneração do Vice-Presidente, [nome], através da [Resolução do Conselho de Ministros n.º 1/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/1-2025-904259273), publicada no Diário da República, 1.ª série, n.º 13, de 20 de janeiro de 2025, torna-se necessário proceder à distribuição dos pelouros e delegação de competências nos membros do CA.
 
 Assim, ao abrigo do disposto nos n.os 1 e 2 do artigo 17.º, n.os 2 e 3 do artigo 18.º dos Estatutos da AMT, aprovados em anexo ao [Decreto-Lei n.º 78/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2014-25344768), de 14 de maio, na sua redação atual, do artigo 44.º a 50.º do Código de Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e ainda, do Regulamento da Estrutura Orgânica da AMT (REO), o CA deliberou, em 30 de janeiro de 2025, proceder à delegação de poderes e competências nos seus membros.
 
@@ -154,19 +156,19 @@ g) Representar a AMT em eventos públicos, nacionais e internacionais.
 
 a) Na Presidente do CA, Ana Paula Vitorino, a direção e os poderes necessários para decidir sobre todas as atribuições do Gabinete de Apoio à Presidência (GAP);
 
-b) Na Vogal do CA, Paula Braz Machado, a direção e os poderes necessários para decidir sobre todas as atribuições do Gabinete Jurídico (GJ), em coordenação com a Presidente do CA, Ana Paula Vitorino;
+b) Na Vogal do CA, [nome], a direção e os poderes necessários para decidir sobre todas as atribuições do Gabinete Jurídico (GJ), em coordenação com a Presidente do CA, Ana Paula Vitorino;
 
-c) Na Vogal do CA, Paula Braz Machado, a direção e os poderes necessários para decidir sobre todas as atribuições do Gabinete de Contratação Pública (GCP), em coordenação com a Presidente do CA, Ana Paula Vitorino;
+c) Na Vogal do CA, [nome], a direção e os poderes necessários para decidir sobre todas as atribuições do Gabinete de Contratação Pública (GCP), em coordenação com a Presidente do CA, Ana Paula Vitorino;
 
-d) Na Presidente do CA, Ana Paula Vitorino, a direção e os poderes necessários para decidir sobre todas as atribuições da Direção Administrativa e Financeira (DAF), em coordenação com as Vogais do CA, Paula Braz Machado e Carina João Oliveira;
+d) Na Presidente do CA, Ana Paula Vitorino, a direção e os poderes necessários para decidir sobre todas as atribuições da Direção Administrativa e Financeira (DAF), em coordenação com as Vogais do CA, [nome];
 
-e) Na Vogal do CA, Carina João Oliveira, a direção e os poderes necessários para decidir sobre todas as atribuições da Direção de Supervisão (DS), em coordenação com a Presidente do CA, Ana Paula Vitorino, com exceção das matérias relacionadas com:
+e) Na Vogal do CA, [nome], a direção e os poderes necessários para decidir sobre todas as atribuições da Direção de Supervisão (DS), em coordenação com a Presidente do CA, Ana Paula Vitorino, com exceção das matérias relacionadas com:
 
-e.1) O Observatório dos Mercados da Mobilidade e Transportes e Estatística, previsto n.º 4 do artigo 12.º do REO, que são exercidas em direção partilhada entre a Presidente do CA, Ana Paula Vitorino, e a Vogal do CA, Carina João Oliveira;
+e.1) O Observatório dos Mercados da Mobilidade e Transportes e Estatística, previsto n.º 4 do artigo 12.º do REO, que são exercidas em direção partilhada entre a Presidente do CA, Ana Paula Vitorino, e a Vogal do CA, [nome];
 
-e.2) As contraordenações, previstas no n.º 6 do artigo 12.º do REO, que são exercidas em direção partilhada entre a Vogal do CA, Carina João Oliveira, e a Vogal do CA, Paula Braz Machado;
+e.2) As contraordenações, previstas no n.º 6 do artigo 12.º do REO, que são exercidas em direção partilhada entre a Vogal do CA, [nome], e a Vogal do CA, [nome];
 
-f) Na Presidente do CA, Ana Paula Vitorino, a direção e os poderes necessários para decidir sobre todas as atribuições da Direção de Regulação (DR), em coordenação com a Vogal do CA, Carina João Oliveira.
+f) Na Presidente do CA, Ana Paula Vitorino, a direção e os poderes necessários para decidir sobre todas as atribuições da Direção de Regulação (DR), em coordenação com a Vogal do CA, [nome].
 
 3 - Na Presidente do CA, Ana Paula Vitorino, relativamente às áreas que integram os respetivos pelouros da AMT, as seguintes competências, tendo em conta a articulação de competências prevista no ponto 2:
 
@@ -266,33 +268,33 @@ d2) No âmbito dos procedimentos pré-contratuais autorizados pelo CA, até ao l
 
 d3) Praticar todos os atos que se revelem necessários à tramitação dos procedimentos pré-contratuais na plataforma eletrónica de contratação pública em uso na AMT, na qualidade de representante da entidade adjudicante.
 
-5 - A AMT obriga-se pela assinatura da Presidente do CA, Ana Paula Vitorino e em conjunto com um dos membros do CA, a Vogal Paula Braz Machado ou a Vogal Carina João Oliveira, no que respeita à autorização dos pagamentos relativos a despesas cuja realização foi aprovada, após validação pelas unidades orgânicas competentes em razão da matéria, ou por um membro do CA e o Diretor da DAF, Dr. Paulo Alexandre Frade Jara Ribeiro.
+5 - A AMT obriga-se pela assinatura da Presidente do CA, Ana Paula Vitorino e em conjunto com um dos membros do CA, a Vogal [nome] ou a Vogal [nome], no que respeita à autorização dos pagamentos relativos a despesas cuja realização foi aprovada, após validação pelas unidades orgânicas competentes em razão da matéria, ou por um membro do CA e o Diretor da DAF, Dr. [nome].
 
 6 - No âmbito das competências próprias da Presidente do CA previstas na LQER, nos Estatutos da AMT e no REO, e elencadas ponto n.º 1, a Presidente do CA, Ana Paula Vitorino, é substituída nas suas faltas e impedimentos:
 
-a) Pelas Vogais, Paula Braz Machado e Carina João Oliveira, em partilha de competências nas matérias previstas nas alíneas b) a f);
+a) Pelas Vogais, [nome], em partilha de competências nas matérias previstas nas alíneas b) a f);
 
-b) Pela Vogal Paula Braz Machado ou pela Vogal Carina João Oliveira, em razão da matéria, no previsto na alínea g).
+b) Pela Vogal [nome] ou pela Vogal [nome], em razão da matéria, no previsto na alínea g).
 
 7 - No âmbito das competências delegadas pelo CA em exclusivo na Presidente do CA, Ana Paula Vitorino, nas suas faltas e impedimentos é substituída:
 
-a) Pelas Vogais, Paula Braz Machado e Carina João Oliveira, em partilha de competências nas matérias previstas nos n.os 1 a 4 do artigo 8.º do REO da AMT;
+a) Pelas Vogais, [nome], em partilha de competências nas matérias previstas nos n.os 1 a 4 do artigo 8.º do REO da AMT;
 
-b) Pela Vogal Paula Braz Machado ou pela Vogal Carina João Oliveira, em razão da matéria, no previsto no n.º 5 do artigo 8.º do REO da AMT.
+b) Pela Vogal [nome] ou pela Vogal [nome], em razão da matéria, no previsto no n.º 5 do artigo 8.º do REO da AMT.
 
-8 - No âmbito das competências delegadas pelo CA, na Vogal do CA, Paula Braz Machado, em coordenação com a Presidente do CA, Ana Paula Vitorino, previstas nas alíneas b) e c) do ponto n.º 2, as competências são exercidas pela Presidente do CA, nas faltas e impedimentos da Vogal.
+8 - No âmbito das competências delegadas pelo CA, na Vogal do CA, [nome], em coordenação com a Presidente do CA, Ana Paula Vitorino, previstas nas alíneas b) e c) do ponto n.º 2, as competências são exercidas pela Presidente do CA, nas faltas e impedimentos da Vogal.
 
-9 - No âmbito das competências delegadas pelo CA, na Presidente do CA, Ana Paula Vitorino, em coordenação com as Vogais do CA, Paula Braz Machado e Carina João Oliveira, previstas na alínea d) do ponto n.º 2, as competências são exercidas em partilha pelas Vogais, nas faltas e impedimentos da Presidente do CA.
+9 - No âmbito das competências delegadas pelo CA, na Presidente do CA, Ana Paula Vitorino, em coordenação com as Vogais do CA, [nome], previstas na alínea d) do ponto n.º 2, as competências são exercidas em partilha pelas Vogais, nas faltas e impedimentos da Presidente do CA.
 
-10 - No âmbito das competências delegadas pelo CA, na Vogal do CA, Carina João Oliveira, em coordenação e direção partilhada com a Presidente do CA, Ana Paula Vitorino, previstas nas alíneas e) e e1) do ponto n.º 2, respetivamente, as competências são exercidas pela Presidente do CA, Ana Paula Vitorino, nas faltas e impedimentos da Vogal.
+10 - No âmbito das competências delegadas pelo CA, na Vogal do CA, [nome], em coordenação e direção partilhada com a Presidente do CA, Ana Paula Vitorino, previstas nas alíneas e) e e1) do ponto n.º 2, respetivamente, as competências são exercidas pela Presidente do CA, Ana Paula Vitorino, nas faltas e impedimentos da Vogal.
 
-11 - No âmbito das competências delegadas pelo CA, na Vogal do CA, Carina João Oliveira, em direção partilhada com a Vogal do CA, Paula Braz Machado, previstas na alínea e2) do ponto n.º 2, as competências são exercidas pela Vogal do CA, Paula Braz Machado, nas faltas e impedimentos da Vogal, Carina João Oliveira, ou pela Vogal do CA, Carina João Oliveira, nas faltas e impedimentos da Vogal, Paula Braz Machado.
+11 - No âmbito das competências delegadas pelo CA, na Vogal do CA, [nome], em direção partilhada com a Vogal do CA, [nome], previstas na alínea e2) do ponto n.º 2, as competências são exercidas pela Vogal do CA, [nome], nas faltas e impedimentos da Vogal, [nome], ou pela Vogal do CA, [nome], nas faltas e impedimentos da Vogal, [nome].
 
-12 - No âmbito das competências delegadas pelo CA, na Presidente do CA, Ana Paula Vitorino, em coordenação a Vogal, Carina João Oliveira, previstas na alínea f) do ponto n.º 2, as competências são exercidas pela Vogal, Carina João Oliveira, nas faltas e impedimentos da Presidente do CA.
+12 - No âmbito das competências delegadas pelo CA, na Presidente do CA, Ana Paula Vitorino, em coordenação a Vogal, [nome], previstas na alínea f) do ponto n.º 2, as competências são exercidas pela Vogal, [nome], nas faltas e impedimentos da Presidente do CA.
 
-13 - No âmbito das competências delegadas pelo CA na Vogal, Paula Braz Machado, e na Vogal, Carina João Oliveira, na impossibilidade de se concretizar o previsto no ponto n.º 11, nas suas faltas e impedimentos as competências delegadas são exercidas pela Presidente do CA, Ana Paula Vitorino.
+13 - No âmbito das competências delegadas pelo CA na Vogal, [nome], e na Vogal, [nome], na impossibilidade de se concretizar o previsto no ponto n.º 11, nas suas faltas e impedimentos as competências delegadas são exercidas pela Presidente do CA, Ana Paula Vitorino.
 
-14 - Ao abrigo dos poderes que lhe estão delegados, a Presidente do CA, Ana Paula Vitorino, subdelega no Diretor da DAF, Paulo Alexandre Frade Jara Ribeiro, as seguintes competências:
+14 - Ao abrigo dos poderes que lhe estão delegados, a Presidente do CA, Ana Paula Vitorino, subdelega no Diretor da DAF, [nome], as seguintes competências:
 
 a) No que concerne à gestão de recursos humanos:
 
@@ -322,7 +324,7 @@ b5) Autorizar as publicações na imprensa, no Diário da República e no Jornal
 
 b6) Autorizar o pagamento de taxas de justiça até ao limite de 5 000,00 € por ato.
 
-15 - O Conselho de Administração, delega no Diretor da DAF, Paulo Alexandre Frade Jara Ribeiro, os poderes necessários para:
+15 - O Conselho de Administração, delega no Diretor da DAF, [nome], os poderes necessários para:
 
 a) Autorizar todas as despesas correntes, designadamente as referentes aos consumos de energia elétrica, água, gás, combustível, renda, taxas, e as que decorram do plano de atividades aprovado pelo Conselho de Administração, até ao limite de 250 000,00 € (duzentos e cinquenta mil euros), devendo as despesas correntes de caráter extraordinário e não previstas em orçamento obter a prévia anuência do Conselho de Administração;
 
@@ -334,9 +336,9 @@ d) Outorgar os contratos cujo objeto se enquadre no âmbito das delegações de 
 
 e) Proceder à designação de novo gestor de contrato, sempre que se revelar necessário, incluindo nos procedimentos em cuja aprovação do gestor do contrato foi efetuado por deliberação do conselho de administração.
 
-16 - O Diretor da DAF, Paulo Alexandre Frade Jara Ribeiro, tem de dar conhecimento ao Conselho de Administração, das aquisições efetuadas ao abrigo das competências previstas no ponto anterior, na primeira reunião após a despesa realizada, elencando as aquisições efetuadas e respetivos montantes.
+16 - O Diretor da DAF, [nome], tem de dar conhecimento ao Conselho de Administração, das aquisições efetuadas ao abrigo das competências previstas no ponto anterior, na primeira reunião após a despesa realizada, elencando as aquisições efetuadas e respetivos montantes.
 
-17 - O Conselho de Administração, delega na Diretora do GCP, Sónia Alexandra Mendes Ramalhinho, os poderes necessários para:
+17 - O Conselho de Administração, delega na Diretora do GCP, [nome], os poderes necessários para:
 
 a) Praticar todos os atos que se revelem necessários à tramitação dos procedimentos pré-contratuais na plataforma eletrónica de contratação pública em uso na AMT, na qualidade de representante da entidade adjudicante;
 
@@ -356,9 +358,9 @@ b6) Decidir quanto a reclamações ou ajustamentos ao conteúdo da minuta do con
 
 c) Proceder às notificações inerentes à decisão de adjudicação, nos termos previstos no artigo 77.º do Código dos Contratos Públicos.
 
-18 - Designar a Vogal do CA, Paula Braz Machado, encarregada de proteção de dados (EPD), nos termos da alínea a) do artigo 5.º do REO, competindo-lhe garantir e assegurar a aplicação da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, que certifica a execução, na ordem jurídica nacional, do Regulamento (UE) 2016/679 do Parlamento e do Conselho, de 27 de abril de 2016.
+18 - Designar a Vogal do CA, [nome], encarregada de proteção de dados (EPD), nos termos da alínea a) do artigo 5.º do REO, competindo-lhe garantir e assegurar a aplicação da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, que certifica a execução, na ordem jurídica nacional, do Regulamento (UE) 2016/679 do Parlamento e do Conselho, de 27 de abril de 2016.
 
-19 - Designar a Vogal do CA, Paula Braz Machado, responsável pelo cumprimento normativo, nos termos da alínea b) do artigo 5.º do REO, competindo-lhe garantir e controlar a aplicação do Programa do Cumprimento Normativo, conforme estabelecido no Regime Geral da Prevenção da Corrupção (RGPC) aprovado pelo [Decreto-Lei n.º 109-E/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-e-2021-175659840), de 9 de dezembro, exercendo as suas funções de modo independente, permanente e com autonomia decisória.
+19 - Designar a Vogal do CA, [nome], responsável pelo cumprimento normativo, nos termos da alínea b) do artigo 5.º do REO, competindo-lhe garantir e controlar a aplicação do Programa do Cumprimento Normativo, conforme estabelecido no Regime Geral da Prevenção da Corrupção (RGPC) aprovado pelo [Decreto-Lei n.º 109-E/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-e-2021-175659840), de 9 de dezembro, exercendo as suas funções de modo independente, permanente e com autonomia decisória.
 
 20 - São revogadas a [Deliberação n.º 931/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/931-2021-170794331), publicada no Diário da República, 2.ª série, n.º 173, de 6 de setembro de 2021 e a [Deliberação n.º 633/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/633-2024-864254083), publicada no Diário da República, 2.ª série, n.º 90, de 9 de maio de 2024.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -798,11 +800,11 @@ Regime de avaliação:
 
 Introdução:
 
-O Regulamento do Estatuto dos Estudantes Elementos da Tuna do IPV, aprovado em reunião do conselho geral do IPV de 26 de Março de 2001, consagra o Estatuto dos Estudantes Elementos da Tuna do IPV.
+O Regulamento do Estatuto dos Estudantes Elementos da [nome], aprovado em reunião do conselho geral do IPV de 26 de Março de 2001, consagra o Estatuto dos Estudantes Elementos da [nome].
 
-Com as disposições seguintes pretende-se concretizar o referido Regulamento, adiante aplicação do Estatuto de Estudantes Elementos da Tuna do IPV.
+Com as disposições seguintes pretende-se concretizar o referido Regulamento, adiante aplicação do Estatuto de Estudantes Elementos da [nome].
 
-Aplicação do Estatuto de Estudantes Elementos da Tuna do IPV:
+Aplicação do Estatuto de Estudantes Elementos da [nome]:
 
 4.5.1 - Para efeitos do preceituado no articulado seguinte é considerado estudante elemento da Tuna do IPV todo o aluno que seja membro de tunas compostas, exclusivamente, por estudantes das escolas integradas no IPV e sejam expressamente reconhecidas pela direcção das respectivas escolas ou pela direcção do IPV;
 

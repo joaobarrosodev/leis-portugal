@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,53 +105,53 @@ Assim, onde se lê:
 
 Com início a 23 de Dezembro de 2010:
 
-Catarina Manuela Antunes Almeida.
+[nome].
 
-Bruno Ricardo Antunes Teles Pina.
+[nome].
 
-Isilda Maria Pinheiro Malés.
+[nome].
 
-Maria de Lurdes Pereira Bernardo Rodrigues.
+[nome].
 
-Elsa Catarina dos Santos Mendes.
+[nome].
 
-Anabela Boa Caetano André.
+[nome].
 
-Davide Jorge Rabaça Albuquerque.
+[nome].
 
-João Henrique Pires Carrainho.
+[nome].
 
-Jorge Manuel Gonçalves Almeida.
+[nome].
 
-Jorge Manuel Pereira Pissarra.
+[nome].
 
-Américo Augusto dos Santos.
+[nome].
 
-António José dos Santos Cardoso.
+[nome].
 
-Célia Maria dos Santos Monteiro.
+[nome].
 
 Com início a 28 de Dezembro de 2010:
 
-Celina Rodrigues Pragana.
+[nome].
 
-Carla Isabel Lopes Monteiro.
+[nome].
 
-Ana Maria Torre Gil Santos.
+[nome].
 
-Anabela Gonçalves da Costa Soares.
+[nome].
 
-Maria de Lurdes Ascensão Cabral Fonseca.
+[nome].
 
-Elisabete Maria Conde Sancha Matias.
+[nome].
 
-Gabriel Pinto Matias.
+[nome].
 
-Isidro Cardoso Alves.
+[nome].
 
 Com início a 29 de Dezembro de 2010:
 
-Nuno Miguel Fernandes Tavares.
+[nome].
 
 (Processos isentos de fiscalização do Tribunal de Contas.)»
 
@@ -159,51 +161,51 @@ deve ler-se:
 
 Com início a 23 de Dezembro de 2010:
 
-Catarina Manuela Antunes Almeida.
+[nome].
 
-Bruno Ricardo Antunes Teles Pina.
+[nome].
 
-Isilda Maria Pinheiro Malés.
+[nome].
 
-Maria de Lurdes Pereira Bernardo Rodrigues.
+[nome].
 
-Elsa Catarina dos Santos Mendes.
+[nome].
 
-Anabela Boa Caetano André.
+[nome].
 
-Davide Jorge Rabaça Albuquerque.
+[nome].
 
-João Henrique Pires Carrainho.
+[nome].
 
-Jorge Manuel Gonçalves Almeida.
+[nome].
 
-Jorge Manuel Pereira Pissarra.
+[nome].
 
-Américo Augusto dos Santos.
+[nome].
 
-António José dos Santos Cardoso.
+[nome].
 
 Com início a 28 de Dezembro de 2010:
 
-Celina Rodrigues Pragana.
+[nome].
 
-Carla Isabel Lopes Monteiro.
+[nome].
 
-Ana Maria Torre Gil Santos.
+[nome].
 
-Anabela Gonçalves da Costa Soares.
+[nome].
 
-Maria de Lurdes Ascensão Cabral Fonseca.
+[nome].
 
-Elisabete Maria Conde Sancha Matias.
+[nome].
 
-Gabriel Pinto Matias.
+[nome].
 
-Isidro Cardoso Alves.
+[nome].
 
 Com início a 29 de Dezembro de 2010:
 
-Nuno Miguel Fernandes Tavares.
+[nome].
 
 (Processos Isentos de Fiscalização do Tribunal de Contas.)»
 

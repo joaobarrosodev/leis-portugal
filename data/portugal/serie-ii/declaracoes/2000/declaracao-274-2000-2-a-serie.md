@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Declaração n.º 274/2000 (2.ª série). - Torna-se público que esta Direcção-Geral registou com os seguintes números as revisões aos planos de urbanização e de pormenor e os planos de pormenor que a seguir se identificam:
 
-Com o n.º 03.11.06.00/01-00.P.U., em 1 de Agosto de 2000, a revisão do Plano de Urbanização da Zona de Intervenção da EXPO 98, nos municípios de Lisboa e Loures, aprovada pela [Portaria n.º 1130-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/1130-b-1999-548253), publicada no Diário da República, 1.ª série-B, n.º 303, de 31 de Dezembro de 1999;
+Com o n.º 03.11.06.00/01-00.P.U., em 1 de Agosto de 2000, a revisão do Plano de Urbanização [morada], nos municípios de Lisboa e Loures, aprovada pela [Portaria n.º 1130-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/1130-b-1999-548253), publicada no Diário da República, 1.ª série-B, n.º 303, de 31 de Dezembro de 1999;
 
 Com o n.º 03.11.06.00/01-00.P.P., em 1 de Agosto de 2000, a revisão do Plano de Pormenor 1 - Zona Central - Plataforma Panorâmica, no município de Lisboa, aprovada pela [Portaria n.º 1130-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/1130-b-1999-548253), publicada no Diário da República, 1.ª série-B, n.º 303, de 31 de Dezembro de 1999;
 

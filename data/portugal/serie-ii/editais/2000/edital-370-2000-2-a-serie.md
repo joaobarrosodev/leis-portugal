@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ validation:
 
 # Edital n.º 370/2000 (2.ª série)
 
-Edital n.º 370/2000 (2.ª série). - Por despacho de 16 de Maio de 2000 do reitor da Universidade da Madeira, foi constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte o júri das provas de doutoramento cujo tema é "Estudo da influência dos ácidos gordos z - 3 na composição dos lípidos e lipoproteínas do soro e na susceptibilidade das LDL à oxidação em dois grupos populacionais da ilha da Madeira, requerida pela Dr.ª Maria Isabel Vieira Carvalho de Melo Torres:
+Edital n.º 370/2000 (2.ª série). - Por despacho de 16 de Maio de 2000 do reitor da Universidade da Madeira, foi constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte o júri das provas de doutoramento cujo tema é "Estudo da influência dos ácidos gordos z - 3 na composição dos lípidos e lipoproteínas do soro e na susceptibilidade das LDL à oxidação em dois grupos populacionais da ilha da Madeira, requerida pela Dr.ª [nome]:
 
 Presidente - Prof. Doutor José Manuel Castanheira da Costa, reitor da Universidade da Madeira.
 
 Vogais:
 
-Prof.ª Doutora Leonor Martins de Almeida, professora catedrática da Faculdade de Farmácia da Universidade de Coimbra.
+Prof.ª [nome], professora catedrática da Faculdade de Farmácia da Universidade de Coimbra.
 
-Prof. Doutor Afonso Camilo Fernandes, professor auxiliar convidado da Faculdade de Medicina de Lisboa.
+Prof. [nome], professor auxiliar convidado da Faculdade de Medicina de Lisboa.
 
-Prof.ª Doutora Maria de Lurdes Afonso Barreira Alves de Mira, professora associada agregada da Faculdade de Ciências da Universidade de Lisboa.
+Prof.ª [nome], professora associada agregada da Faculdade de Ciências da Universidade de Lisboa.
 
-Prof.ª Doutora Rita Sá Fernandes, professora auxiliar da Universidade da Madeira.
+Prof.ª [nome], professora auxiliar da Universidade da Madeira.
 
-Prof.ª Doutora Helena Maria Tomás, professora auxiliar da Universidade da Madeira.
+Prof.ª [nome], professora auxiliar da Universidade da Madeira.
 
-Prof. Doutor José Carlos Antunes Marques, professor auxiliar da Universidade da Madeira.
+Prof. [nome], professor auxiliar da Universidade da Madeira.
 
 17 de Maio de 2000. - A Administradora, Maria da Graça Moniz.

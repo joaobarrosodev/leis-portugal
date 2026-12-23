@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,4 +100,4 @@ O facto de o requerimento não ter sido apresentado no prazo referido tem como c
 
 Assim, com base no n.º 1 do artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na redacção dada pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, que determina a caducidade da autorização, o conselho de administração do INFARMED delibera anular o respectivo registo no INFARMED, bem como retirar imediatamente do mercado o medicamento em questão.
 
-13 de Deze de 1999. - O Conselho de Administração: J. A. Aranda da Silva, presidente - Rui Santos Ivo, vogal - Maria Armanda Miranda, vo, vogal.
+13 de Deze de 1999. - O Conselho de Administração: J. A. Aranda da Silva, presidente - Rui Santos Ivo, vogal - [nome], vo, vogal.

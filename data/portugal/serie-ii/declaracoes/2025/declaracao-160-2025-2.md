@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 160/2025/2
 
-Para efeitos do disposto no n.º 5 do artigo 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada em Anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, alterada pela [Lei n.º 84/2015](https://diariodarepublica.pt/dr/detalhe/lei/84-2015-69968702), de 7 de agosto, declara-se que as trabalhadoras: Ana Paula Ambrósio Lopes, Tânia Isabel Lopes Rosa Simples, Luz Maria Margalho Anastácio, contratadas por esta Câmara Municipal, em contrato de trabalho em funções públicas, por contratos celebrados em 18 de dezembro de 2024 e 01 de janeiro de 2025, concluíram com sucesso o seu período experimental, na carreira de Assistentes Operacionais, de acordo com o processo de avaliação, elaborado nos termos do disposto nos artigos 45.º e 46.º da LTFP, que se encontram arquivados nos processos individuais, sendo o tempo de duração do período experimental, contado para efeitos da sua carreira e categoria.
+Para efeitos do disposto no n.º 5 do artigo 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada em Anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, alterada pela [Lei n.º 84/2015](https://diariodarepublica.pt/dr/detalhe/lei/84-2015-69968702), de 7 de agosto, declara-se que as trabalhadoras: [nome], [nome], Luz [nome], contratadas por esta Câmara Municipal, em contrato de trabalho em funções públicas, por contratos celebrados em 18 de dezembro de 2024 e 01 de janeiro de 2025, concluíram com sucesso o seu período experimental, na carreira de Assistentes Operacionais, de acordo com o processo de avaliação, elaborado nos termos do disposto nos artigos 45.º e 46.º da LTFP, que se encontram arquivados nos processos individuais, sendo o tempo de duração do período experimental, contado para efeitos da sua carreira e categoria.
 
 17 de novembro de 2025. - O Presidente da Câmara, Pedro Manuel dos Santos Rosa.
 

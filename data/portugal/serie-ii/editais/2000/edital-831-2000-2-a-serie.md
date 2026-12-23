@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,17 +150,17 @@ h) Documento comprovativo das habilitações literárias e respectiva classifica
 
 8 - A constituição do júri é a seguinte:
 
-Presidente - Peter Joseph Michael Carrot, professor associado.
+Presidente - [nome], professor associado.
 
 Vogais efectivos:
 
-Maria Manuela Lopes Ribeiro Carrot, professora associada.
+[nome], professora associada.
 
-José Maria dos Santos Arteiro, professor associado.
+[nome], professor associado.
 
 Vogal suplente:
 
-Vítor Hugo dos Santos Palma Rosa, professor auxiliar.
+[nome], professor auxiliar.
 
 9 - A lista final dos candidatos admitidos e excluídos será afixada nos seguintes locais:
 
@@ -166,6 +168,6 @@ Colégio Espírito Santo - expositor do Gabinete de Relações Públicas;
 
 Serviços administrativos - expositor do Gabinete de Gestão de Recursos Humanos;
 
-Colégio Luís António Verney - Departamento de Química.
+Colégio [nome] - Departamento de Química.
 
 24 de Novembro de 2000. - O Reitor, Jorge Quina Ribeiro de Araújo.

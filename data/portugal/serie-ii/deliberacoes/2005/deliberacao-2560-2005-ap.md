@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2560/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 29 de Abril de 2005:
 
-Maria Odete Martins Graça Gonçalves, Olga Maria Ferreira Tomás e António José Teles Morgado - ratificada a celebração de contrato de trabalho a termo certo, com a categoria de auxiliar de acção médica, por urgente conveniência de serviço, pelo período de três meses, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto Nacional de Saúde, com efeitos a 1 de Março de 2005.
+[nome], [nome] - ratificada a celebração de contrato de trabalho a termo certo, com a categoria de auxiliar de acção médica, por urgente conveniência de serviço, pelo período de três meses, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto Nacional de Saúde, com efeitos a 1 de Março de 2005.
 
 7 de Junho de 2005. - A Presidente do Conselho de Administração, Isabel Maria Raposo Garção Pires.

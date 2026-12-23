@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1660,7 +1662,7 @@ O produto da aplicação das coimas aplicadas reverte em partes iguais para a En
 
 1 - Os litígios de consumo entre a Entidade Gestora e os utilizadores finais no âmbito do presente Regulamento estão sujeitos a arbitragem necessária quando, por opção expressa dos utilizadores que sejam pessoas singulares, sejam submetidos à apreciação do tribunal arbitral dos centros de arbitragem de conflitos de consumo legalmente autorizados.
 
-2 - Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao Centro de Informação, Mediação e Arbitragem de Consumo do Município de Braga, com os seguintes telefones de contacto: (+351) 25 361 7604 e/ou (+351) 25 361 7605.
+2 - Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao Centro de Informação, Mediação e Arbitragem de Consumo do Município de Braga, com os seguintes telefones de contacto: (+351) 25 [número] e/ou (+351) 25 361 7605.
 
 3 - Os utilizadores podem ainda recorrer aos serviços de conciliação e mediação das entidades de resolução alternativa de litígios.
 
@@ -1876,11 +1878,11 @@ h) Outros que venham a ser aprovados pela Entidade Gestora.
 
 1 - No Município de Braga a operação de recolha de resíduos urbanos é subdivida em três zonas geográficas, designadas de “anéis” e concretamente definidas na planta que apresentada no n.º 3 do presente Anexo, sendo:
 
-a) Primeiro Anel: corresponde a zona central do Município de Braga, onde predomina o comércio tradicional e restauração, com baixa densidade populacional e vias mais exíguas e de tráfego condicionado, compreende nomeadamente as Freguesias de S. Vicente, U.F. Maximinos, Sé e Cividade e U.F. de S. José e S. Lázaro e S. João do Souto;
+a) Primeiro Anel: corresponde a zona central do Município de Braga, onde predomina o comércio tradicional e restauração, com baixa densidade populacional e vias mais exíguas e de tráfego condicionado, compreende nomeadamente as Freguesias de S. Vicente, U.F. Maximinos, Sé e Cividade e U.[nome];
 
-b) Segundo Anel: corresponde à zona envolvente ao casco histórico do Município de Braga, zona com forte densidade populacional, com predominância para moradias multifamiliares, abrangendo grande parte do território das Freguesias de S. Vicente, S. Vítor, U.F. Maximinos, Sé e Cividade e U.F. de S. José e S. Lázaro e S. João do Souto e parte do território das Freguesias de Gualtar, U.F. de Ferreiros e Gondizalves, U.F. de Lomar e Arcos, U.F. Nogueira, Fraião e Lamaçães, U.F. de Nogueiró e Tenões e U.F. de Real, Dume e Semelhe;
+b) Segundo Anel: corresponde à zona envolvente ao casco histórico do Município de Braga, zona com forte densidade populacional, com predominância para moradias multifamiliares, abrangendo grande parte do território das Freguesias de S. Vicente, S. Vítor, U.F. Maximinos, Sé e Cividade e U.[nome] e parte do território das Freguesias de Gualtar, U.F. de Ferreiros e Gondizalves, U.F. de Lomar e Arcos, U.[nome], Fraião e Lamaçães, U.[nome] e U.F. de Real, Dume e Semelhe;
 
-c) Terceiro Anel: corresponde à área periurbana do Município de Braga e de menor densidade populacional, compreende nomeadamente o território das Freguesias de Adaúfe, Espinho, Esporões, Figueiredo, Lamas, Mire de Tibães, Padim da Graça, Palmeiras, Pedralva, Priscos, Sequeira, Sobreposta, Ruilhe, Tadim, Tebosa, U.F. de Arentim e Cunha, U.F. de Cabreiros e Passos São Julião, U.F. de Celeirós, Aveleda e Vimieiro, U.F. de Crespos e Pousada, U.F. de Escudeiros, Penso Santo Estevão e Penso São Vicente, U.F. de Este São Pedro e Este São Mamede, U.F. de Guisande e Oliveira São Pedro, U.F. de Merelim São Paio, Panóias e Parada de Tibães, U.F. de Merelim São Pedro e Frossos, U.F. de Morreira e Trandeiras, U.F. de São Lucrécia de Algeriz e Navarra, U.F. de Vilaça e Fradelos e parte do território das Freguesias de Gualtar, U.F. de Ferreiros e Gondizalves, U.F. U.F. de Lomar e Arcos, Nogueira, Fraião e Lamaçães, U.F. de Nogueiró e Tenões e U.F. de Real, Dume e Semelhe.
+c) Terceiro Anel: corresponde à área periurbana do Município de Braga e de menor densidade populacional, compreende nomeadamente o território das Freguesias de Adaúfe, Espinho, Esporões, Figueiredo, Lamas, Mire de Tibães, Padim da Graça, Palmeiras, Pedralva, Priscos, Sequeira, Sobreposta, Ruilhe, Tadim, Tebosa, U.[nome], U.[nome], U.F. de Celeirós, Aveleda e Vimieiro, U.F. de Crespos e Pousada, U.F. de Escudeiros, Penso Santo Estevão e Penso São Vicente, U.F. de Este São Pedro e Este São Mamede, U.[nome], U.F. de Merelim São Paio, Panóias e Parada de Tibães, U.F. de Merelim São Pedro e Frossos, U.F. de Morreira e Trandeiras, U.F. de São Lucrécia de Algeriz e Navarra, U.[nome] e parte do território das Freguesias de Gualtar, U.F. de Ferreiros e Gondizalves, U.F. U.F. de Lomar e Arcos, Nogueira, Fraião e Lamaçães, U.[nome] e U.F. de Real, Dume e Semelhe.
 
 2 - A Operação de Recolha de Resíduos Urbanos no Município de Braga, efetua-se em cada uma das zonas definidas no número anterior do presente Anexo das seguintes formas:
 

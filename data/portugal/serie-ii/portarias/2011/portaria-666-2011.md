@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:761720:por
 title: Portaria n.º 666/2011
 short_title: null
-summary: Promoção ao posto de MAJ do MAJG ENGEL 111524-D, Maria de Fátima Alves Nunes Bento
+summary: Promoção ao posto de MAJ do MAJG ENGEL [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Quadro de Oficiais ENGEL
 
 Major:
 
-MAJG ENGEL Q 111524-D Maria de Fátima Alves Nunes
+MAJG ENGEL Q [número] [nome]
 
 Bento - AFA
 
@@ -108,10 +110,10 @@ Ocupa transitoriamente, nos termos do n.º 5 do artigo 165.º do EMFAR, a vaga d
 
 Conta a antiguidade e os efeitos administrativos desde 01OUT2009.
 
-Fica colocado na respectiva lista de antiguidades à direita do MAJ ENGEL 111683-F Luís Miguel Correia Carvalho.
+Fica colocado na respectiva lista de antiguidades à direita do MAJ ENGEL [número] [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-15 de Julho de 2011 - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+15 de Julho de 2011 - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204961529

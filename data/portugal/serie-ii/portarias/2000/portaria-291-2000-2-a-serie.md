@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 # Portaria n.º 291/2000 (2.ª série)
 
-Portaria n.º 291/2000 (2.ª série). - Louvo o major QTS 00247365, Norberto de Sousa Correia, pela forma extremamente dedicada e competente como, desde 1996, tem exercido as suas funções no Gabinete de Comunicação e Relações Públicas do Ministério da Defesa Nacional, primeiro na área de imagem e divulgação e depois na área de atendimento, relações públicas e protocolo.
+Portaria n.º 291/2000 (2.ª série). - Louvo o major QTS [número], [nome], pela forma extremamente dedicada e competente como, desde 1996, tem exercido as suas funções no Gabinete de Comunicação e Relações Públicas do Ministério da Defesa Nacional, primeiro na área de imagem e divulgação e depois na área de atendimento, relações públicas e protocolo.
 
 Oficial extraordinariamente educado e íntegro na sua atitude, manifestou, ao longo dos anos de serviço nas Forças Armadas e em todos os actos da sua vida, dotes de carácter, espírito de obediência e aptidão de bem servir nas diferentes circunstâncias. Tal ocorreu quer em zonas de conflito, como no ex-território ultramarino da Guiné, onde serviu como oficial miliciano, entre 1967 e 1969, quer em actividades de assessoria em várias áreas, sendo de destacar a de relações públicas, onde desempenhou várias funções, sempre com grande dedicação nas tarefas que lhe foram cometidas, as quais sempre cumpriu com grande empenhamento e qualidade.
 
@@ -97,10 +99,10 @@ No desempenho de todas as missões a que foi chamado, foi patente, além do seu 
 
 Ao longo de toda a sua carreira, praticou em elevado grau a virtude da lealdade, revelando no exercício das suas funções qualidades de abnegação e de sacrifício notórias a todos os superiores e subordinados que com ele serviram.
 
-Face ao atrás exposto e no momento em que o major Norberto Correia deixa o serviço activo, é inteiramente justo reconhecê-lo como muito bom oficial e qualificar os serviços por si prestados ao Ministério da Defesa Nacional como extraordinários, relevantes e de elevado mérito.
+Face ao atrás exposto e no momento em que o major [nome] deixa o serviço activo, é inteiramente justo reconhecê-lo como muito bom oficial e qualificar os serviços por si prestados ao Ministério da Defesa Nacional como extraordinários, relevantes e de elevado mérito.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos dos artigos 33.º e 39.º, com referência ao n.º 3 do artigo 67.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de mérito militar de 2.ª classe o major QTS 00247365 Norberto de Sousa Correia.
+Manda o Ministro da Defesa Nacional, nos termos dos artigos 33.º e 39.º, com referência ao n.º 3 do artigo 67.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de mérito militar de 2.ª classe o major QTS [número] [nome].
 
 7 de Fevereiro de 2000. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

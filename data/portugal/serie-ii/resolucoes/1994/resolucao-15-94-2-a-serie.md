@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -76,8 +78,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1312649:por
-  label: "Exonerado o Dr. João António Morais da Costa Pinto, nomeado no presente diploma, pela RES.2-A/96IIS.13.01.1996.PCM,\
-    \ DR.IIS [11]Supl de 13.01.1996\0\0"
+  label: "Exonerado o Dr. [nome], nomeado no presente diploma, pela RES.2-A/96IIS.13.01.1996.PCM, DR.IIS [11]Supl de 13.01.1996\0\
+    \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/2-a-1996-1312649
   date: '1996-01-13'
 article_structure:

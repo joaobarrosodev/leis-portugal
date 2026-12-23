@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -101,5 +103,5 @@ Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da Lei n.º 35
 
 | Nome | Cargo/carreira | Nível remuneratório | Data de efeito |
 | --- | --- | --- | --- |
-| Ângela de Lurdes Cordeiro Rentes Aires | Assistente Técnico | 7 | 01-11-2024 |
-| Paula Cristina Ramos dos Santos | Assistente Técnico | 7 | 01-11-2024 |
+| [nome] | Assistente Técnico | 7 | 01-11-2024 |
+| [nome] | Assistente Técnico | 7 | 01-11-2024 |

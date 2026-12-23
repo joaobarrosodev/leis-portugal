@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,6 +148,6 @@ i) Tarefas inerentes ao atendimento do publico do serviço SGRH, em função do 
 
 22 - Mantêm-se válidas as candidaturas entregues no âmbito do aviso n.º 6193/2010 publicado no Diário da República, 2.ª série, n.º 59, de 25 de Março de 2010».
 
-08 de Abril de 2010. - Nome: Dra. Isabel Paixão, Cargo: Vogal Executiva do Conselho do Administração.
+08 de Abril de 2010. - Nome: [nome]. [nome], Cargo: Vogal Executiva do Conselho do Administração.
 
 203127364

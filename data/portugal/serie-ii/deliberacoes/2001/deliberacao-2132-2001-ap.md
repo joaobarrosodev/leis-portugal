@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Deliberação n.º 2132/2001 - AP. - Por deliberação de 15 de Outubro de 2001 do conselho de administração do Centro:
 
-Ana Maria Pereira Santos Seiça, enfermeira especialista, nível II, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de seis meses, com efeitos a partir de 2 de Novembro de 2001.
+[nome], enfermeira especialista, nível II, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de seis meses, com efeitos a partir de 2 de Novembro de 2001.
 
-Maria Amélia Garcia Barradas Bico dos Santos, enfermeira-chefe, nível II, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de seis meses, com efeitos a partir de 1 de Novembro de 2001.
+[nome], enfermeira-chefe, nível II, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de seis meses, com efeitos a partir de 1 de Novembro de 2001.
 
-Carlos Manuel Videira Correia Góis e Maria Helena Alves Pereira, enfermeiros especialistas, nível II, do quadro de pessoal deste Centro - autorizados a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 1 de Novembro de 2001.
+[nome], enfermeiros especialistas, nível II, do quadro de pessoal deste Centro - autorizados a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 1 de Novembro de 2001.
 
 Por deliberação de 22 de Outubro de 2001 do conselho de administração do Centro:
 
-Ana Cristina Vicente Seabra Cardoso Teles, assistente principal, da carreira técnica superior de saúde, ramo de farmácia, do quadro deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 1 de Novembro de 2001, pelo período de um ano.
+[nome], assistente principal, da carreira técnica superior de saúde, ramo de farmácia, do quadro deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 1 de Novembro de 2001, pelo período de um ano.
 
 8 de Novembro de 2001. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

@@ -4,7 +4,7 @@ id: pt:dre:2626312:por
 title: Deliberação n.º 1440/2010
 short_title: null
 summary: Delegação de competências do conselho directivo da ERSAR, I. P., no presidente do conselho directivo, engenheiro
-  Jaime Melo Baptista
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Delegação de competências
 
 Torna-se público que em reunião de 26 de Julho de 2010 do Conselho Directivo da Entidade Reguladora dos Serviços de Águas e Resíduos, I. P. (ERSAR, I. P.), foi deliberado, ao abrigo do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo e do artigo 21.º e alínea d) do n.º 1 do artigo 23.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, Lei-quadro dos Institutos Públicos, na redacção que lhe foi dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pelo [Decreto-Lei n.º 200/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2006-545779), de 25 de Outubro, e pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, proceder à seguinte delegação de competências:
 
-1 - Delega-se no Presidente do Conselho Directivo da ERSAR, I. P., Engenheiro Jaime Melo Baptista, com faculdade de subdelegação, as competências necessárias para dirigir, fiscalizar e praticar actos de gestão corrente quanto às seguintes unidades orgânicas:
+1 - Delega-se no Presidente do Conselho Directivo da ERSAR, I. P., Engenheiro [nome], com faculdade de subdelegação, as competências necessárias para dirigir, fiscalizar e praticar actos de gestão corrente quanto às seguintes unidades orgânicas:
 
 a) Departamento de Análise Económica e Financeira (DEF);
 
@@ -157,7 +159,7 @@ k) Autorizar despesas devidamente discriminadas e incluídas no plano de activid
 
 l) Autorizar despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, a que se refere a alínea b) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao limite de 300 mil euros.
 
-3 - Delega-se no Presidente do Conselho Directivo da ERSAR, I. P., Engenheiro Jaime Melo Baptista, com faculdade de subdelegação, as seguintes competências em matéria de intervenção regulatória:
+3 - Delega-se no Presidente do Conselho Directivo da ERSAR, I. P., Engenheiro [nome], com faculdade de subdelegação, as seguintes competências em matéria de intervenção regulatória:
 
 a) Determinar a supervisão dos laboratórios de análises da água para consumo humano, no âmbito do controlo da qualidade da água para consumo humano e nos termos previstos na legislação aplicável;
 
@@ -171,6 +173,6 @@ c) Despachar as queixas, denúncias e reclamações sobre a qualidade do serviç
 
 6 - A presente deliberação produz efeitos a partir da data da sua publicação, considerando-se ratificados todos os actos praticados desde a data da assinatura da acta da reunião do Conselho Directivo da ERSAR, I. P., em que foi tomada, que se incluam na presente delegação de competências.
 
-Lisboa, 11 de Agosto de 2010. - O Conselho Directivo da ERSAR, I. P.: Jaime Melo Baptista - Fernanda Maçãs - Carlos Lopes Pereira.
+Lisboa, 11 de Agosto de 2010. - O Conselho Directivo da ERSAR, I. P.: [nome] - [nome] - [nome].
 
 203594346

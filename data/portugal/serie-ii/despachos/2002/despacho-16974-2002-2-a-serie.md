@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 # Despacho n.º 16974/2002 (2.ª série)
 
-Despacho n.º 16 974/2002 (2.ª série). - Nos termos da alínea c) do n.º 2 do artigo 20.º, conjugado com o artigo 37.º, ambos da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, dou por findo, a seu pedido, o exercício das funções de gestora da intervenção operacional de educação da licenciada Paula Maria Mendes Nanita Lopes de Oliveira, nomeada pela Resolução n.º 27/2000, de 16 de Maio.
+Despacho n.º 16 974/2002 (2.ª série). - Nos termos da alínea c) do n.º 2 do artigo 20.º, conjugado com o artigo 37.º, ambos da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, dou por findo, a seu pedido, o exercício das funções de gestora da intervenção operacional de educação da licenciada [nome], nomeada pela Resolução n.º 27/2000, de 16 de Maio.
 
 30 de Junho de 2002. - O Ministro da Educação, José David Gomes Justino.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:870471549:por
 title: Deliberação n.º 853/2024
 short_title: null
-summary: Aprovação do Regulamento «Prémio Ricardo Jorge de Saúde Pública».
+summary: Aprovação do Regulamento «Prémio [nome] Pública».
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,27 +92,27 @@ validation:
 
 # Deliberação n.º 853/2024
 
-Aprovação do Regulamento “Prémio Ricardo Jorge de Saúde Pública”
+Aprovação do Regulamento “Prémio [nome] Pública”
 
-Por força do disposto na alínea p) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 27/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2012-543721), de 8 de fevereiro, na sua redação atual, o Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., doravante designado INSA, detém, de entre as suas vastas atribuições, a competência de instituir prémios científicos.
+Por força do disposto na alínea p) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 27/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2012-543721), de 8 de fevereiro, na sua redação atual, o Instituto Nacional de Saúde Doutor Ricardo [nome], I. P., doravante designado INSA, detém, de entre as suas vastas atribuições, a competência de instituir prémios científicos.
 
 O INSA é um Laboratório do Estado no setor da saúde, Laboratório Nacional de Referência e Observatório Nacional de Saúde. Tem por missão contribuir para ganhos em saúde, através de atividades de investigação e desenvolvimento tecnológico, atividade laboratorial de referência, observação da saúde e vigilância epidemiológica, bem como coordenar a avaliação externa da qualidade laboratorial, difundir a cultura científica, fomentar a capacitação e formação e, ainda, assegurar a prestação de serviços diferenciados.
 
-Fundado em 1899 pelo médico e humanista Ricardo Jorge, o INSA é uma instituição com mais de um século de existência. Ao longo da sua história, o Instituto tem vindo a acompanhar e a intervir ativamente no desenvolvimento científico e tecnológico que se vem registando no domínio da saúde, a nível nacional e internacional.
+Fundado em 1899 pelo médico e humanista [nome], o INSA é uma instituição com mais de um século de existência. Ao longo da sua história, o Instituto tem vindo a acompanhar e a intervir ativamente no desenvolvimento científico e tecnológico que se vem registando no domínio da saúde, a nível nacional e internacional.
 
 Ao completar, em 2024, o seu 125.º aniversário, o INSA mantém o empenho na continuidade do investimento nas suas áreas de competência, enquanto entidade de referência no sistema de saúde, procurando assegurar de forma sistemática e sustentável o exercício das suas funções, a inovação e a qualidade, visando o benefício de toda a população.
 
-Com o fim de contribuir para o progresso, promoção e reconhecimento da investigação científica realizada em Portugal no âmbito da Saúde Pública, é reconhecida a necessidade de atribuir prémios científicos, pelo que, nos termos da alínea p), do n.º 2 do artigo 3.º do Decreto[Lei n.º 27/2012](https://diariodarepublica.pt/dr/detalhe/lei/27-2012-179287), de 8 de fevereiro, na sua redação atual, por deliberação do Conselho Diretivo de 06/06/2024, é instituído o “Prémio Ricardo Jorge de Saúde Pública”.
+Com o fim de contribuir para o progresso, promoção e reconhecimento da investigação científica realizada em Portugal no âmbito da Saúde Pública, é reconhecida a necessidade de atribuir prémios científicos, pelo que, nos termos da alínea p), do n.º 2 do artigo 3.º do Decreto[Lei n.º 27/2012](https://diariodarepublica.pt/dr/detalhe/lei/27-2012-179287), de 8 de fevereiro, na sua redação atual, por deliberação do Conselho Diretivo de 06/06/2024, é instituído o “Prémio [nome] Pública”.
 
-Através da referida deliberação foi, ainda, aprovado o regulamento do concurso para atribuição do “Prémio Ricardo Jorge de Saúde Pública” (em Anexo) e que entra em vigor no dia seguinte ao da sua publicação.
+Através da referida deliberação foi, ainda, aprovado o regulamento do concurso para atribuição do “Prémio [nome] Pública” (em Anexo) e que entra em vigor no dia seguinte ao da sua publicação.
 
-14 de junho de 2024. – O Presidente do Conselho Diretivo do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., Fernando de Almeida.
+14 de junho de 2024. – O Presidente do Conselho Diretivo do Instituto Nacional de Saúde Doutor Ricardo [nome], I. P., Fernando de Almeida.
 
-## ANEXO — Regulamento do Concurso para Atribuição do “Prémio Ricardo Jorge de Saúde Pública”, do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.
+## ANEXO — Regulamento do Concurso para Atribuição do “Prémio [nome] Pública”, do Instituto Nacional de Saúde Doutor Ricardo [nome], I. P.
 
 ###### Artigo 1.º — Objetivo
 
-O Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., adiante designado por INSA, com o fim de contribuir para o progresso, a promoção e o reconhecimento da investigação científica realizados em Portugal no âmbito da Saúde Pública, tem a faculdade de instituir, anualmente, nos termos da alínea p), do n.º 2 do artigo 3.º da sua Lei Orgânica, aprovada pelo [Decreto-Lei n.º 27/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2012-543721), de 8 de fevereiro, na sua redação atual, o prémio denominado “Prémio Ricardo Jorge de Saúde Pública”, adiante designado por “Prémio”.
+O Instituto Nacional de Saúde Doutor Ricardo [nome], I. P., adiante designado por INSA, com o fim de contribuir para o progresso, a promoção e o reconhecimento da investigação científica realizados em Portugal no âmbito da Saúde Pública, tem a faculdade de instituir, anualmente, nos termos da alínea p), do n.º 2 do artigo 3.º da sua Lei Orgânica, aprovada pelo [Decreto-Lei n.º 27/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2012-543721), de 8 de fevereiro, na sua redação atual, o prémio denominado “Prémio [nome] Pública”, adiante designado por “Prémio”.
 
 ###### Artigo 2.º — Prémio
 
@@ -126,7 +128,7 @@ O Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., adiante designado po
 
 1 - O concurso é lançado através de anúncio publicado na página de internet do INSA e redes sociais da instituição, onde estão definidos os critérios e prazos de candidatura.
 
-2 - As candidaturas são dirigidas ao Júri do Prémio Ricardo Jorge de Saúde Pública, através de formulário disponível na página de internet do Instituto em https://www.insa.min-saude.pt.
+2 - As candidaturas são dirigidas ao Júri do Prémio [nome], através de formulário disponível na página de internet do Instituto em https://www.insa.min-saude.pt.
 
 3 - São admitidos ao Prémio apenas trabalhos inéditos.
 

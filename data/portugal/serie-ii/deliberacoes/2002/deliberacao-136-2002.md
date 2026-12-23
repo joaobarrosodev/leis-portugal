@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 136/2002
 
-Deliberação n.º 136/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/DOLI/96, de 9 de Janeiro de 2002, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Elvira Coelho, sita na Rua de Serpa Pinto, 931, freguesia de São Pedro do Sul, concelho de São Pedro do Sul, distrito de Viseu, formulado em 20 de Setembro de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, e considerando que:
+Deliberação n.º 136/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/DOLI/96, de 9 de Janeiro de 2002, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia [nome], sita na Rua [morada], freguesia de São Pedro do Sul, concelho de São Pedro do Sul, distrito de Viseu, formulado em 20 de Setembro de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, e considerando que:
 
 Para o local pretendido não existe aberto concurso para instalação de farmácia (n.º 16.º, n.º 1, da citada portaria);
 
@@ -100,6 +102,6 @@ Que foram ouvidas a ARS e a Câmara Municipal interessadas, tendo os respectivos
 
 Que os proprietários das farmácias mais próximas declararam não se opor à transferência;
 
-delibera deferir o pedido de transferência da Farmácia Elvira Coelho, para a Rua de Serpa Pinto, 1002, localidade de São Pedro do Sul, freguesia de São Pedro do Sul, concelho de São Pedro do Sul, distrito de Viseu, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+delibera deferir o pedido de transferência da Farmácia [nome], para a Rua [morada], localidade de São Pedro do Sul, freguesia de São Pedro do Sul, concelho de São Pedro do Sul, distrito de Viseu, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
 30 de Janeiro de 2002. - O Presidente do Conselho de Administração, Vasco Maria.

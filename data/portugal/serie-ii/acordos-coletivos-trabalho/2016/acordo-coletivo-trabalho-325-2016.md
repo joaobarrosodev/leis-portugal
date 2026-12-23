@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -322,9 +324,9 @@ Vítor Paulo Barata, Presidente da União de Freguesias de Santiago do Cacém, S
 
 Pela Associação Sindical:
 
-Maria João Queirós Quaresma, Membro da Direção Nacional e mandatário do STAL.
+[nome], Membro da Direção Nacional e mandatário do STAL.
 
-João Paulo Caetano Gonçalves, Membro da Direção Nacional e mandatário do STAL.
+[nome], Membro da Direção Nacional e mandatário do STAL.
 
 Depositado em 11 de abril de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 181/2016, a fls. 29 do Livro n.º 2.
 

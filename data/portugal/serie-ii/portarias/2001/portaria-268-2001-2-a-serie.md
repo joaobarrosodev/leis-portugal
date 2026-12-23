@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Portaria n.º 268/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Força 
 
 Oficiais RHL:
 
-ASPOFG RHL RV 129995-G, Pedro Miguel Lopes Camilo - CAVFA.
+ASPOFG RHL RV [número], [nome] - CAVFA.
 
-Fica colocado na lista de antiguidade imediatamente à esquerda do ALFG RHL 130005-K, Jorge Manuel Barroso Patrão.
+Fica colocado na lista de antiguidade imediatamente à esquerda do ALFG RHL [número], [nome].
 
 Conta a antiguidade e os efeitos administrativos desde 11 de Janeiro de 2001.
 
-16 de Janeiro de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal da Força Aérea, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+16 de Janeiro de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal da Força Aérea, [nome], TGEN/PILAV.

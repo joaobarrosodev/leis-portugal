@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:823878582:por
 title: Portaria n.º 861/2023
 short_title: null
-summary: Classifica como conjunto de interesse público a Villa Luz Pereira, originalmente Villas José de Oliveira, em Lisboa
+summary: Classifica como conjunto de interesse público a [nome], originalmente [nome], em Lisboa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,13 +100,13 @@ validation:
 
 # Portaria n.º 861/2023
 
-A Villa Luz Pereira foi construída no interior de um quarteirão do bairro histórico da Mouraria, sendo inicialmente gizada pelo industrial José d'Oliveira em 1891, no contexto da progressiva industrialização da cidade de Lisboa, que determinou iniciativas particulares - quer por interesse, quer por filantropia - destinadas a alojar os operários nas imediações das fábricas.
+A [nome] foi construída no interior de um quarteirão do bairro histórico da Mouraria, sendo inicialmente gizada pelo industrial [nome] em 1891, no contexto da progressiva industrialização da cidade de Lisboa, que determinou iniciativas particulares - quer por interesse, quer por filantropia - destinadas a alojar os operários nas imediações das fábricas.
 
 O conjunto arquitetónico tem planta em U, envolvendo um pátio longilíneo em forma de rua, estruturando-se em seis módulos com uma volumetria de três pisos, cada qual com escada interior de acesso a seis fogos. Apresenta um cuidado desenho de feição eclética, característico da transição de século, com destaque para o emolduramento dos vãos em tijolo à vista, os trabalhos de carpintaria e as guardas metálicas das mansardas e respetivos beirados. A organização externa e interna dos fogos é apoiada na rentabilização do espaço e na sistematização do processo construtivo, sem prejuízo da otimização da vivência em termos de vistas, iluminação e ventilação natural.
 
-A Villa Luz Pereira, assim renomeada na primeira metade do século xx pelo seu proprietário à época, apresenta, ao contrário dos tradicionais pátios, uma solução racional e uma resposta estruturada ao problema da habitação de baixo custo que, pese embora as suas limitações construtivas e espaciais, significou uma melhoria sensível das condições de vida dos seus habitantes, promovendo ainda, pelo desenho e materiais empregues, o prestígio do promotor e a dignificação dos moradores.
+A [nome], assim renomeada na primeira metade do século xx pelo seu proprietário à época, apresenta, ao contrário dos tradicionais pátios, uma solução racional e uma resposta estruturada ao problema da habitação de baixo custo que, pese embora as suas limitações construtivas e espaciais, significou uma melhoria sensível das condições de vida dos seus habitantes, promovendo ainda, pelo desenho e materiais empregues, o prestígio do promotor e a dignificação dos moradores.
 
-A classificação da Villa Luz Pereira, originalmente Villas José de Oliveira, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, na sua redação atual, relativos ao caráter matricial do bem, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
+A classificação da [nome], originalmente [nome], reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, na sua redação atual, relativos ao caráter matricial do bem, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 
 No âmbito da instrução dos procedimentos de classificação, a Direção-Geral do Património Cultural procedeu ao estudo das restrições consideradas adequadas, que obtiveram parecer favorável do Conselho Nacional de Cultura e foram sujeitas a audiência dos interessados nos termos do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, não tendo a Câmara Municipal de Lisboa respondido ao pedido de parecer, nem apresentado posteriormente quaisquer observações.
 
@@ -114,7 +116,7 @@ Ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo único — Classificação
 
-1 - É classificada como conjunto de interesse público (CIP) a Villa Luz Pereira, originalmente Villas José de Oliveira, na Travessa do Jordão, n.º 18, Lisboa, freguesia de Santa Maria Maior, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria e da qual faz parte integrante.
+1 - É classificada como conjunto de interesse público (CIP) a [nome], originalmente [nome], na Travessa do Jordão, n.º 18, Lisboa, freguesia de Santa Maria Maior, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria e da qual faz parte integrante.
 
 2 - Nos termos do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, na sua redação atual, são fixadas as seguintes restrições:
 

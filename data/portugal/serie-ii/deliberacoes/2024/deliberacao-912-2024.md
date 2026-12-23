@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ Considerando a distribuição de pelouros concretizada pela [Deliberação n.º 
 
 Ao abrigo do disposto no n.º 1 do artigo 46.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 2 do artigo 15.º do Decreto[Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/lei/5-2023-206350928), de 25 de janeiro, os membros da comissão diretiva do PESSOAS 2030, em função da distribuição de pelouros e delegação de competências conferida pela [Deliberação n.º 2/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/2-2024-836027625), de 18 de dezembro de 2023, publicada no Diário da República, 2.ª série, n.º 2, de 3 de janeiro, subdelegam:
 
-1 - Nos secretários técnicos designados, Carla Cristina Silva Marques, Isa do Rosário Barbora Simões, Luísa Sofia Simões Machado Vidal, Luzia Raquel Ferreira Pereira, Maria João Guerreiro da Costa Lopes Amoreira, Miguel Santos Nunes Areosa Feio, Mónica Isabel Moura Oliveira, Nuno Adelino Proença Lopes, Paulo Alexandre Romão Rafael, Pedro Miguel Silva Fernandes, Raquel Maria Santos Soares, Sónia do Carmo de Sá Felgueiras Painhas Ferreira e Susana Cristina Serol Leandro Vitorino Nunes, os poderes para a prática dos atos elencados nos números seguintes, nos termos aí previstos.
+1 - Nos secretários técnicos designados, [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], os poderes para a prática dos atos elencados nos números seguintes, nos termos aí previstos.
 
 1.1 - Na área de gestão de projetos da autoridade de gestão, aos secretários técnicos da Unidade de Gestão Financeira e Institucional e das Unidades de Gestão de Projetos do Emprego e da Igualdade, da Qualificação Inicial, da Requalificação de Adultos, da Inclusão e Serviços e da Privação Material e das Pessoas com Deficiência ou Incapacidade:
 
@@ -182,6 +184,6 @@ b) Autorizar a realização de despesas relativas a aquisições urgentes e inad
 
 Visto e aprovado em 16 de maio de 2024.
 
-20 de maio de 2024. - Pela Comissão Diretiva, a Presidente da Comissão Diretiva do PESSOAS 2030, Ana Isabel Mota da Silva Coelho.
+20 de maio de 2024. - Pela Comissão Diretiva, a Presidente da Comissão Diretiva do PESSOAS 2030, [nome].
 
 317848946

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Despacho conjunto n.º 371/2000. - O [Decreto-Lei n.º 357/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-1993-668323), de 14 de Outubro, veio garantir ao pessoal do quadro dos serviços públicos do território de Macau a possibilidade de integração nos serviços da República Portuguesa.
 
-Considerando que, neste âmbito, Fátima de Jesus Silveira Souza Gonçalves foi, pelo despacho conjunto n.º 553/98, de 22 de Julho, integrada em lugar, a extinguir quando vagar, do quadro de pessoal dos serviços centrais do Instituto Português da Juventude;
+Considerando que, neste âmbito, [nome] foi, pelo despacho conjunto n.º 553/98, de 22 de Julho, integrada em lugar, a extinguir quando vagar, do quadro de pessoal dos serviços centrais do Instituto Português da Juventude;
 
 Considerando que, entretanto, o [Decreto-Lei n.º 346/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/346-1999-533782), de 27 de Agosto, veio permitir ao pessoal civil que adquiriu o direito de integração nos serviços da República Portuguesa, ao abrigo do [Decreto-Lei n.º 357/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-1993-668323), de 14 de Outubro, a sua integração na carreira e categoria em que tenha sido provido até 24 de Maio de 1995, aplicando-se igualmente, mediante requerimento do interessado, ao pessoal cuja integração ou afectação à DGAP tenha já ocorrido;
 

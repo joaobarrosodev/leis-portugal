@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ c) que forneçam todos os meios legais de prova actualizados que lhes sejam soli
 
 1 - A atribuição de auxílio económico para aquisição de manuais escolares diz respeito aos alunos dos escalões A e B do 1.º Ciclo do Ensino Básico.
 
-2 - Os custos dos manuais escolares dos alunos do 1.º CEB, inseridos no escalão A, serão integralmente suportados pelo Município e os dos alunos, inseridos no escalão B, serão comparticipados em 50 %, de acordo com a relação de auxílios económicos, remetida pelo Agrupamento de Escolas de Manteigas, no início de cada ano lectivo.
+2 - Os custos dos manuais escolares dos alunos do 1.º CEB, inseridos no escalão A, serão integralmente suportados pelo Município e os dos alunos, inseridos no escalão B, serão comparticipados em 50 %, de acordo com a relação de auxílios económicos, remetida pelo Agrupamento de Escolas [nome], no início de cada ano lectivo.
 
 3 - Os encarregados de educação, cujos educandos se encontrem inseridos no escalões A e B, deverão requerer o auxílio no Gabinete de Acção Social, Educação e Saúde da Câmara Municipal de Manteigas, até ao dia 30 de Setembro de cada ano civil, apresentando os comprovativos das despesas com os manuais escolares.
 
@@ -176,7 +178,7 @@ a) Diploma e prémio surpresa;
 
 b) Entrada gratuita, durante um ano, em todas as infra-estruturas geridas pela Câmara e eventos da sua iniciativa.
 
-c) Aquisição de livros na Feira do Livro de Manteigas até 50 Euros por aluno.
+c) Aquisição de livros na Feira do Livro [nome] até 50 Euros por aluno.
 
 3 - Para efeitos de atribuição dos prémios escolares, a Câmara Municipal solicitará, em tempo útil, a informação necessária aos estabelecimentos de ensino do Concelho.
 

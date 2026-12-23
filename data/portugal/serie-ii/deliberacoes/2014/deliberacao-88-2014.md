@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2627463:por
 title: Deliberação n.º 88/2014
 short_title: null
-summary: Prorrogação da licença sem retribuição da técnica de diagnóstico e terapêutica Ana Paula A. Fontes
+summary: Prorrogação da licença sem retribuição da técnica de diagnóstico e terapêutica [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração deste Centro Hospitalar de 11/12/2013:
 
-Ana Paula de Almeida Fontes, Técnica Diagnóstico e Terapêutica - Fisioterapia, em Regime de Contrato Funções Públicas deste Centro Hospitalar - autorizada a prorrogação da licença sem retribuição, pelo prazo de seis meses, a partir de 01 de fevereiro de 2014.
+[nome], Técnica Diagnóstico e Terapêutica - Fisioterapia, em Regime de Contrato Funções Públicas deste Centro Hospitalar - autorizada a prorrogação da licença sem retribuição, pelo prazo de seis meses, a partir de 01 de fevereiro de 2014.
 
 13/01/2014. - A Diretora do Serviço Jurídico e de Gestão de Recursos Humanos, Lídia Regala.
 

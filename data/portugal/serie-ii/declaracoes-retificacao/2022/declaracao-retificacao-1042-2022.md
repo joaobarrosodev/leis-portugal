@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ validation:
 
 # Declaração de Retificação n.º 1042/2022
 
-Gonçalo Nuno Bértolo Gordalina Lopes, na qualidade de presidente da Câmara Municipal de Leiria, no uso da competência que lhe é conferida pela alínea a) do n.º 2 do artigo 35.º do Regime Jurídico das Autarquias Locais, aprovado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, declara que o [Aviso n.º 18656/2022](https://diariodarepublica.pt/dr/detalhe/aviso/18656-2022-201517428), publicado no Diário da República, 2.ª série, n.º 187, de 27 de setembro de 2022, foi publicado com uma inexatidão, considerando que, não obstante ter procedido ao recrutamento da candidata Rossana Inês da Silva Marques para a carreira/categoria de assistente operacional, área de atividade de apoio geral, com efeitos a 1 de setembro de 2022, a mesma não compareceu à celebração do contrato de trabalho, tendo por esse motivo sido retirada da lista de ordenação final do procedimento concursal, por via do despacho n.º 110/2022, proferido em 14 de setembro, procedendo-se à retificação do aviso da seguinte forma:
+Gonçalo Nuno Bértolo Gordalina Lopes, na qualidade de presidente da Câmara Municipal de Leiria, no uso da competência que lhe é conferida pela alínea a) do n.º 2 do artigo 35.º do Regime Jurídico das Autarquias Locais, aprovado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, declara que o [Aviso n.º 18656/2022](https://diariodarepublica.pt/dr/detalhe/aviso/18656-2022-201517428), publicado no Diário da República, 2.ª série, n.º 187, de 27 de setembro de 2022, foi publicado com uma inexatidão, considerando que, não obstante ter procedido ao recrutamento da candidata [nome] para a carreira/categoria de assistente operacional, área de atividade de apoio geral, com efeitos a 1 de setembro de 2022, a mesma não compareceu à celebração do contrato de trabalho, tendo por esse motivo sido retirada da lista de ordenação final do procedimento concursal, por via do despacho n.º 110/2022, proferido em 14 de setembro, procedendo-se à retificação do aviso da seguinte forma:
 
 Onde se lê:
 
-«a) Hugo Sobreira Lopes, Anabela Pinheiro Madeira, Ana Marta Pragosa Clemente, Mariana Alexandra Costa Ferreira, Paulo Alexandre Henriques Ribeiro, Alisson Poltronieri, Sílvia Fernandes Ribeiro, Rui Filipe Castela Ramos Pereira, Ana Margarida Ferreira da Costa, Simão Luís do Carmo Cardoso, Maria Cristina Rodrigues Carvalho, Rossana Inês da Silva Marques, Ana Belén Calvo Ramos e Neide Marisa Melo Augusto, carreira/categoria de assistente operacional, área de atividade de apoio geral, com efeitos a 1 de setembro de 2022 (4.ª posição/nível 4 TRU);»
+«a) [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], carreira/categoria de assistente operacional, área de atividade de apoio geral, com efeitos a 1 de setembro de 2022 (4.ª posição/nível 4 TRU);»
 
 deve ler-se:
 
-«a) Hugo Sobreira Lopes, Anabela Pinheiro Madeira, Ana Marta Pragosa Clemente, Mariana Alexandra Costa Ferreira, Paulo Alexandre Henriques Ribeiro, Alisson Poltronieri, Sílvia Fernandes Ribeiro, Rui Filipe Castela Ramos Pereira, Ana Margarida Ferreira da Costa, Simão Luís do Carmo Cardoso, Maria Cristina Rodrigues Carvalho, Ana Belén Calvo Ramos e Neide Marisa Melo Augusto, carreira/categoria de assistente operacional, área de atividade de apoio geral, com efeitos a 01/09/2022 (4.ª posição/nível 4 TRU);»
+«a) [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], carreira/categoria de assistente operacional, área de atividade de apoio geral, com efeitos a 01/09/2022 (4.ª posição/nível 4 TRU);»
 
 30 de novembro de 2022. - O Presidente da Câmara Municipal, Gonçalo Lopes.
 

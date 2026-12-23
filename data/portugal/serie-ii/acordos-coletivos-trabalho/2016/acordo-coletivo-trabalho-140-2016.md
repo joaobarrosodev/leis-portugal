@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Procede-se no presente ACEP à adoção do regime semanal do período normal de 
 
 Na elaboração do presente ACEP foi também tido em conta o Acordo Coletivo de Carreira Geral n.º 1/2009, publicado no Diário da República, 2.ª série, n.º 188, de 28 de setembro, de 2009.
 
-Neste sentido, ao abrigo do disposto nas alíneas a) e b), do n.º 3 e do n.º 6, do artigo 364.º e na alínea a), do n.º 2, do artigo 27.º, ambos da LGTFP, é estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP, entre o Município de Alfândega da Fé, representado pela Presidente da Câmara Municipal, Berta Ferreira Milheiro Nunes, o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP, representado por Fernando Gonçalves Fraga, Vice-Secretário-Geral, na qualidade de mandatário.
+Neste sentido, ao abrigo do disposto nas alíneas a) e b), do n.º 3 e do n.º 6, do artigo 364.º e na alínea a), do n.º 2, do artigo 27.º, ambos da LGTFP, é estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP, entre o Município de Alfândega da Fé, representado pela Presidente da Câmara Municipal, Berta Ferreira Milheiro Nunes, o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP, representado por [nome], Vice-Secretário-Geral, na qualidade de mandatário.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -676,7 +678,7 @@ Pela Associação Sindical:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Fernando Gonçalves Fraga, Vice-Secretário-Geral, na qualidade de mandatário.
+[nome], Vice-Secretário-Geral, na qualidade de mandatário.
 
 Depositado em 30 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 489/2015, a fls. 1 do Livro n.º 2.
 

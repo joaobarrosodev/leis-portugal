@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de Oficiais TPAA
 
 ALF, o:
 
-CADJ SAS 133058 G, Otília Margarida Rodrigues Manso - BA4.
+CADJ SAS [número] G, [nome] - BA4.
 
 ALF GRAD TEN, o:
 
-TEN RHL-OFI 132673 C, Eunice Marques da Rocha Barreto - CFMTFA.
+TEN RHL-OFI [número] C, [nome] - CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2010.
 

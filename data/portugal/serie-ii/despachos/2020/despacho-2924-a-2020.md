@@ -4,7 +4,7 @@ id: pt:dre:129881330:por
 title: Despacho n.º 2924-A/2020
 short_title: null
 summary: Designação em comissão de serviço, por recrutamento excecional, pelo período de três anos, renovável, da superintendente
-  Paula Cristina da Graça Peneda
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -117,7 +119,7 @@ validation:
 
 # Despacho n.º 2924-A/2020
 
-1 - Nos termos das disposições conjugadas do n.º 3 do artigo 34.º, do n.º 1 do artigo 56.º, ambos da Lei n.º 53/2007, de 31 de agosto, do n.º 1 do artigo 62.º e do artigo 79.º do Decreto-Lei n.º 243/2015, de 19 de outubro, por proposta do diretor nacional da Polícia de Segurança Pública (PSP) e obtido despacho favorável nos termos do n.º 5 do artigo 16.º da Lei n.º 71/2018, de 31 de dezembro, designo em comissão de serviço, por recrutamento excecional para a categoria imediatamente superior nos termos do artigo 62.º da Lei n.º 53/2007, de 31 de agosto, pelo período de três anos, renovável, a superintendente Paula Cristina da Graça Peneda (M/100087), para o exercício do cargo de comandante do Comando Metropolitano do Porto da PSP, cuja competência e experiência profissionais, comummente reconhecidas, são patentes na síntese curricular em anexo.
+1 - Nos termos das disposições conjugadas do n.º 3 do artigo 34.º, do n.º 1 do artigo 56.º, ambos da Lei n.º 53/2007, de 31 de agosto, do n.º 1 do artigo 62.º e do artigo 79.º do Decreto-Lei n.º 243/2015, de 19 de outubro, por proposta do diretor nacional da Polícia de Segurança Pública (PSP) e obtido despacho favorável nos termos do n.º 5 do artigo 16.º da Lei n.º 71/2018, de 31 de dezembro, designo em comissão de serviço, por recrutamento excecional para a categoria imediatamente superior nos termos do artigo 62.º da Lei n.º 53/2007, de 31 de agosto, pelo período de três anos, renovável, a superintendente [nome] (M/[número]), para o exercício do cargo de comandante do Comando Metropolitano do Porto da PSP, cuja competência e experiência profissionais, comummente reconhecidas, são patentes na síntese curricular em anexo.
 
 2 - O presente despacho produz efeitos a 6 de março de 2020.
 
@@ -127,16 +129,6 @@ validation:
 
 ## Anexo — Síntese curricular
 
-Paula Cristina da Graça Peneda, nascida a [data], na cidade do Porto, é superintendente da Polícia de Segurança Pública.
-
-De entre os vários cargos desempenhados, destaca-se o de Oficial de Ligação da PSP junto do Ministério da Administração Interna, desde 25 de novembro de 2019, e o de Oficial de Ligação do Ministério da Administração Interna junto da Embaixada de Portugal em Marrocos, de novembro de 2016 a novembro de 2019.
-
-Ao longo da sua carreira profissional desempenhou diversas funções e cargos, salientando-se os seguintes: Comandante do Comando Distrital de Santarém, Diretora-Geral do Gabinete Coordenador da Segurança Escolar, 2.º Comandante do Comando Metropolitano de Lisboa, em substituição, Chefe de Área de Administração e Apoio Geral do Comando Metropolitano de Lisboa, comandante da Divisão da PSP de Cascais, funções na então Escola Superior de Polícia, hoje Instituto Superior de Ciências Policiais e Segurança Interna, Comandante de Esquadra da Secção Policial de Espinho, tendo ainda comandado e lecionado um pelotão de instruendas na Escola Prática de Polícia, Torres Novas.
-
-É licenciada em Ciências Policiais, pelo Instituto Superior de Ciências Policiais e Segurança Interna (na ocasião, Escola Superior de Polícia), tendo frequentado uma pós-graduação em Ciências Criminais, pela Universidade Moderna de Lisboa.
-
-Frequentou vários estágios e cursos na área da sua especialidade, nomeadamente Estágio de Promoção a Comissário, na Escola Superior de Polícia, Lisboa, em 1995, Estágio de Ordem Pública, no Corpo de Intervenção da Polícia de Segurança Pública, Lisboa, em 1989, Curso de Informações, no Comando-Geral da P. S. P., Lisboa, Curso de Matérias Classificadas, Gabinete Nacional de Segurança, Lisboa, em 2001, Curso de Direção e Estratégia Policial, no Instituto Nacional de Administração, Oeiras, em 2004, Curso de Comando e Gestão de Incidentes Tático-Policiais, Instituto Superior de Ciências Policiais e Segurança Interna, Lisboa, em 2006, Curso de Técnicas de Condução de Reuniões, Instituto Nacional da Administração Pública, Lisboa, Curso de Auditora de Defesa Nacional, pelo Instituto de Defesa Nacional, Lisboa, 2010/2011, Curso de Decisores em Matéria de Armas e Explosivos, JUN13, ISCPSI, Lisboa, e Curso de Senior Mission Leaders, nas Nações Unidas em outubro 2014, Genève, Suíça.
-
-Tem diversos louvores e condecorações.
+[…]
 
 313074067

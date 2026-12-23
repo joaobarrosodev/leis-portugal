@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,4 +92,4 @@ validation:
 
 Por ter saído com inexactidão o despacho n.º 21 061/2007, publicado no Diário da República, 2.ª série, n.º 176, de 12 de Setembro de 2007, a pp. 26 542 a 26 544, rectifica-se que, no n.º 3, onde se lê "Autorizo a subdelegação [...] no referente às competências referidas nos n.os 1.26, 1.27, 1.29 e 1.51, nos directores de finanças" deve ler-se "Autorizo a subdelegação [...] no referente às competências referidas nos n.os 1.26, 1.27, 1.29 e 1.52, nos directores de finanças".
 
-2 de Novembro de 2007. - O Secretário-Geral, J. A. Mendonça Canteiro.
+2 de Novembro de 2007. - O Secretário-Geral, [nome].

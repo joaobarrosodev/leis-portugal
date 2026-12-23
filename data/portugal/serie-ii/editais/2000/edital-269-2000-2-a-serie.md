@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,13 +104,13 @@ validation:
 
 # Edital n.º 269/2000 (2.ª série)
 
-Edital n.º 269/2000 (2.ª série). - Concurso documental interno geral para preenchimento de uma vaga de professor-adjunto. - 1 - Faz-se público que, por despacho do director da Escola Superior de Enfermagem de Artur Ravara de 8 de Março de 2000, no uso de competência própria, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, conjugado com o n.º 1 do artigo 9.º do [Decreto-Lei n.º 205/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-1995-479387), de 8 de Agosto, e dos artigos 15.º e seguintes do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, no seguimento da deliberação do conselho científico de 21 de Fevereiro de 2000, se encontra aberto, pelo prazo de 30 dias contínuos a contar da data da publicação do presente edital no Diário da República, concurso documental interno geral para provimento de uma vaga de professor-adjunto do quadro da Escola Superior de Enfermagem de Artur Ravara, aprovado pela [Portaria n.º 744/98](https://diariodarepublica.pt/dr/detalhe/portaria/744-1998-242183), de 12 de Setembro.
+Edital n.º 269/2000 (2.ª série). - Concurso documental interno geral para preenchimento de uma vaga de professor-adjunto. - 1 - Faz-se público que, por despacho do director da Escola Superior de Enfermagem de [nome] de 8 de Março de 2000, no uso de competência própria, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, conjugado com o n.º 1 do artigo 9.º do [Decreto-Lei n.º 205/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-1995-479387), de 8 de Agosto, e dos artigos 15.º e seguintes do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, no seguimento da deliberação do conselho científico de 21 de Fevereiro de 2000, se encontra aberto, pelo prazo de 30 dias contínuos a contar da data da publicação do presente edital no Diário da República, concurso documental interno geral para provimento de uma vaga de professor-adjunto do quadro da Escola Superior de Enfermagem de [nome], aprovado pela [Portaria n.º 744/98](https://diariodarepublica.pt/dr/detalhe/portaria/744-1998-242183), de 12 de Setembro.
 
 2 - O concurso é aberto para a área das Ciências de Enfermagem, na vertente de Enfermagem de Saúde Infantil e Pediátrica, e serão admitidos os candidatos que se encontrem nas condições previstas no artigo 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
 3 - O conteúdo funcional é o descrito no n.º 4 do artigo 3.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
-4 - O requerimento a solicitar admissão ao concurso é dirigido ao director da Escola Superior de Enfermagem de Artur Ravara, entregue pessoalmente no Serviço de Pessoal desta Escola ou remetido pelo correio, em carta registada com aviso de recepção, para a referida Escola, Alameda de Santo António dos Capuchos, 1169-204 Lisboa, dele constando:
+4 - O requerimento a solicitar admissão ao concurso é dirigido ao director da Escola Superior de Enfermagem de [nome], entregue pessoalmente no Serviço de Pessoal desta Escola ou remetido pelo correio, em carta registada com aviso de recepção, para a referida Escola, Alameda de Santo António dos Capuchos, 1169-204 Lisboa, dele constando:
 
 a) Nome completo;
 
@@ -194,19 +196,19 @@ ER=outras experiências relevantes [critérios referenciados na alínea g) do n.
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Maria Teresa Ramalhal Teixeira, professora-adjunta da Escola Superior de Enfermagem de Artur Ravara.
+Presidente - [nome], professora-adjunta da Escola Superior de Enfermagem de [nome].
 
 Vogais efectivos:
 
-Joana Maria de Sousa e Brito Mertens, professora-adjunta da Escola Superior de Enfermagem de Artur Ravara.
+[nome], professora-adjunta da Escola Superior de Enfermagem de [nome].
 
-Maria Adriana Pereira Henriques, professora-adjunta da Escola Superior de Enfermagem de Artur Ravara.
+[nome], professora-adjunta da Escola Superior de Enfermagem de [nome].
 
 Vogais suplentes:
 
-Inácia da Silva Eusébio Ferro, professora-adjunta da Escola Superior de Enfermagem de Artur Ravara.
+[nome], professora-adjunta da Escola Superior de Enfermagem de [nome].
 
-Isabel Carvalho Beato Ferraz Pereira, professora-adjunta da Escola Superior de Enfermagem de Artur Ravara.
+[nome], professora-adjunta da Escola Superior de Enfermagem de [nome].
 
 10 - O júri reserva-se o direito de solicitar documentos complementares se tal considerar necessário.
 

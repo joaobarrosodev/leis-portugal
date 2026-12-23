@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Torna-se público que o conselho diretivo do Turismo de Portugal, I. P., deliber
 
 Considerando que a [Lei n.º 66-B/2007](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2007-227271), de 28 de dezembro, estabelece que a homologação das avaliações de desempenho anuais é uma competência do dirigente máximo do serviço e que nos termos do n.º 3 do artigo 60.º da citada lei essa competência pode ser delegada nos demais dirigentes superiores do serviço, o conselho diretivo delibera:
 
-1 - Atribuir à vice-presidente do conselho diretivo Dr.ª Maria Teresa Monteiro a competência para homologar as avaliações de desempenho anuais dos trabalhadores (SIADAP 3) e dos dirigentes intermédios (SIADAP 2) afetos às seguintes unidades orgânicas:
+1 - Atribuir à vice-presidente do conselho diretivo Dr.ª [nome] a competência para homologar as avaliações de desempenho anuais dos trabalhadores (SIADAP 3) e dos dirigentes intermédios (SIADAP 2) afetos às seguintes unidades orgânicas:
 
 i) Direção de Planeamento Estratégico;
 
@@ -131,9 +133,9 @@ ix) Equipa Multidisciplinar - Utilidade Turística;
 
 x) Equipa Multidisciplinar - T2015.
 
-2 - Atribuir ao vogal do conselho diretivo Dr.ª Maria de Lurdes Vale a competência para homologar as avaliações de desempenho anuais dos trabalhadores (SIADAP 3) e dos dirigentes intermédios (SIADAP 2) afetos à Direção de Qualificação Formativa e Certificação, ao Departamento de Informação e de Gestão do Cliente e às Escolas de Hotelaria e Turismo do Instituto.
+2 - Atribuir ao vogal do conselho diretivo Dr.ª [nome] a competência para homologar as avaliações de desempenho anuais dos trabalhadores (SIADAP 3) e dos dirigentes intermédios (SIADAP 2) afetos à Direção de Qualificação Formativa e Certificação, ao Departamento de Informação e de Gestão do Cliente e às Escolas de Hotelaria e Turismo do Instituto.
 
-3 - Atribuir ao vogal do conselho diretivo Dr. Luís Matoso a competência para homologar as avaliações de desempenho anuais dos trabalhadores (SIADAP 3) e dos dirigentes intermédios (SIADAP 2) afetos à Direção de Apoio à Venda.
+3 - Atribuir ao vogal do conselho diretivo Dr. [nome] a competência para homologar as avaliações de desempenho anuais dos trabalhadores (SIADAP 3) e dos dirigentes intermédios (SIADAP 2) afetos à Direção de Apoio à Venda.
 
 Mais delibera o conselho diretivo que ficam ainda ratificados todos os atos que, no âmbito das competências ora delegadas, tenham sido praticados desde 1 de julho de 2012.
 

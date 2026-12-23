@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ A generalização da utilização das tecnologias da informação e da comunica�
 
 A administração fiscal portuguesa tem também conhecido grandes avanços na utilização das tecnologias da informação e da comunicação no procedimento tributário. A rápida adaptação dos recursos humanos ao seu uso como instrumento essencial de trabalho permitiu um crescimento iniludível da sua eficácia no combate à evasão, à fraude e ao incumprimento fiscais.
 
-Todos os sujeitos passivos de IVA e de IRC já enviam as suas declarações periódicas através da Internet. O mesmo ocorre com os sujeitos passivos de IRS titulares de rendimentos empresariais ou profissionais determinados com base na contabilidade, bem como, pelo regime simplificado de tributação, quando o montante anual ilíquido desses rendimentos seja superior a (euro) 10 000 e não resulte da prática de acto isolado. Actualmente, encontram-se registados no sítio da Direcção-Geral dos Impostos (DGCI) na Internet, designado «Portal das Finanças» (www.portaldasfinancas.gov.pt), mais de sete milhões de contribuintes.
+Todos os sujeitos passivos de [nome] já enviam as suas declarações periódicas através da Internet. O mesmo ocorre com os sujeitos passivos de IRS titulares de rendimentos empresariais ou profissionais determinados com base na contabilidade, bem como, pelo regime simplificado de tributação, quando o montante anual ilíquido desses rendimentos seja superior a (euro) 10 000 e não resulte da prática de acto isolado. Actualmente, encontram-se registados no sítio da Direcção-Geral dos Impostos (DGCI) na Internet, designado «Portal das Finanças» (www.portaldasfinancas.gov.pt), mais de sete milhões de contribuintes.
 
 Um novo passo foi dado pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, que aprovou o Orçamento do Estado para 2010, que veio introduzir uma alteração ao artigo 115.º, n.º 1, alínea a), do Código do Imposto sobre o Rendimento das Pessoas Singulares (Código do IRS), no sentido da desmaterialização do modelo de recibo a emitir obrigatoriamente pelos titulares de rendimentos da categoria B. As novas tecnologias tornaram dispensáveis as despesas com os procedimentos actuais de aquisição, emissão e conservação dos recibos modelo n.º 6, conhecidos por recibos verdes.
 

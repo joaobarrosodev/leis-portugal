@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -272,7 +274,7 @@ q) Adoptar providências restritivas, proferir decisões relativas a pedidos de 
 
 r) Autorizar a realização de despesas até ao montante de 75.000 (euro) (setenta e cinco mil euros), não incluindo o imposto sobre o valor acrescentado, no âmbito de actuação das direcções que lhe reportam, com excepção das que resultem da celebração de contratos visando a obtenção de estudos e consultoria externa para a prossecução dos objectivos de regulação, de supervisão e de assessoria ao Governo, cuja decisão é do Conselho de Administração.
 
-3 - Delegar no vogal do Conselho de Administração Dr. José Manuel Ferrari Careto os poderes necessários para:
+3 - Delegar no vogal do Conselho de Administração Dr. [nome] os poderes necessários para:
 
 a) Decidir os assuntos desenvolvidos e tratados pela Direcção de Gestão do Espectro (DGE) e pela Direcção de Regulação de Mercados (DRM);
 
@@ -320,7 +322,7 @@ x) Assegurar o sistema de gestão da qualidade dos laboratórios de acordo com a
 
 z) Autorizar a realização de despesas até ao montante de 75.000 (euro) (setenta e cinco mil euros), não incluindo o imposto sobre o valor acrescentado, no âmbito de actuação das direcções que lhe reportam, com excepção das que resultem da celebração de contratos visando a obtenção de estudos e consultoria externa para a prossecução dos objectivos de regulação, de supervisão e de assessoria ao Governo, cuja decisão é do Conselho de Administração.
 
-4 - Delegar no vogal do Conselho de Administração Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro os poderes necessários para:
+4 - Delegar no vogal do Conselho de Administração Prof. [nome] os poderes necessários para:
 
 a) Decidir os assuntos desenvolvidos e tratados pela Direcção de Apoio ao Conselho (DAC) e pela Direcção Financeira e Administrativa (DFA);
 
@@ -332,7 +334,7 @@ d) Proceder à liquidação, facturação e cobrança de taxas e demais receitas
 
 e) Autorizar a realização de despesas até ao montante de 75.000 (euro) (setenta e cinco mil euros), não incluindo o imposto sobre o valor acrescentado, no âmbito de actuação das direcções que lhe reportam, com excepção das que resultem da celebração de contratos visando a obtenção de estudos e consultoria externa para a prossecução dos objectivos de regulação, de supervisão e de assessoria ao Governo, cuja decisão é do Conselho de Administração.
 
-5 - Delegar no vogal do Conselho de Administração, Dr. Filipe Alberto da Boa Baptista os poderes necessários para:
+5 - Delegar no vogal do Conselho de Administração, Dr. [nome] os poderes necessários para:
 
 a) Decidir os assuntos desenvolvidos e tratados pela Direcção de Fiscalização (DFI), pela Direcção de Informação e Consumidores (DIC) e pela Direcção de Segurança das Comunicações (DSC);
 
@@ -384,25 +386,25 @@ v) Autorizar a realização de despesas até ao montante de 75.000,00 (euro) (se
 
 9 - Autorizar o vice-presidente do Conselho de Administração, Dr. Alberto Afonso Souto de Miranda, a subdelegar os poderes para autorizar a inscrição de prestadores intermediários de serviços em rede nos termos do [Decreto-Lei n.º 7/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2004-240775), de 7 de Janeiro, com as alterações subsequentes, na Directora de Informação e Consumidores relativamente aos processos que corram trâmites por esta Direcção.
 
-10 - Autorizar o vogal do Conselho de Administração Dr. Filipe Alberto da Boa Baptista a subdelegar na Directora de Gestão do Espectro, relativamente a processos que corram trâmites pelas Delegações na Madeira e nos Açores, os poderes para autorizar a inscrição de projectistas e de instaladores de ITED/ITUR, respectivas renovações e alterações, e o tratamento de termos de responsabilidade, nos termos do [Decreto-Lei n.º 123/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2009-608758), de 21 de Maio, com as alterações subsequentes, bem como poderes de decidir a fiscalização das obrigações decorrentes deste regime (ITED/ITUR) e ainda da circulação, colocação no mercado e em serviço de equipamentos de rádio e terminais de telecomunicações (R&TTE).
+10 - Autorizar o vogal do Conselho de Administração Dr. [nome] a subdelegar na Directora de Gestão do Espectro, relativamente a processos que corram trâmites pelas Delegações na Madeira e nos Açores, os poderes para autorizar a inscrição de projectistas e de instaladores de ITED/ITUR, respectivas renovações e alterações, e o tratamento de termos de responsabilidade, nos termos do [Decreto-Lei n.º 123/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2009-608758), de 21 de Maio, com as alterações subsequentes, bem como poderes de decidir a fiscalização das obrigações decorrentes deste regime (ITED/ITUR) e ainda da circulação, colocação no mercado e em serviço de equipamentos de rádio e terminais de telecomunicações (R&TTE).
 
-11 - Autorizar o vogal do Conselho de Administração Dr. Filipe Alberto da Boa Baptista a subdelegar os poderes para autorizar a inscrição de projectistas e de instaladores de ITED/ITUR, respectivas renovações e alterações, bem como o tratamento de termos de responsabilidade, nos termos do [Decreto-Lei n.º 123/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2009-608758), de 21 de Maio, com as alterações subsequentes, no Director Financeiro e Administrativo relativamente a processos que corram trâmites pelos serviços do ICP-ANACOM estabelecidos na cidade do Porto.
+11 - Autorizar o vogal do Conselho de Administração Dr. [nome] a subdelegar os poderes para autorizar a inscrição de projectistas e de instaladores de ITED/ITUR, respectivas renovações e alterações, bem como o tratamento de termos de responsabilidade, nos termos do [Decreto-Lei n.º 123/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2009-608758), de 21 de Maio, com as alterações subsequentes, no Director Financeiro e Administrativo relativamente a processos que corram trâmites pelos serviços do ICP-ANACOM estabelecidos na cidade do Porto.
 
-12 - Autorizar o vogal do Conselho de Administração Dr. José Manuel Ferrari Careto a subdelegar na Directora de Informação e Consumidores os poderes para autorizar o registo de utilizadores de estações do Serviço de Rádio Pessoal - Banda do Cidadão, suas alterações e cancelamento, nos termos do [Decreto-Lei n.º 47/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2000-508468), de 24 de Março, com as alterações subsequentes, bem como para autorizar a emissão certificados de exame do serviço de amador, nos termos do [Decreto-Lei n.º 53/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2009-604653), de 2 de Março, relativamente a processos que corram trâmites pelo serviço de atendimento na sede do ICP-ANACOM.
+12 - Autorizar o vogal do Conselho de Administração Dr. [nome] a subdelegar na Directora de Informação e Consumidores os poderes para autorizar o registo de utilizadores de estações do Serviço de Rádio Pessoal - Banda do Cidadão, suas alterações e cancelamento, nos termos do [Decreto-Lei n.º 47/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2000-508468), de 24 de Março, com as alterações subsequentes, bem como para autorizar a emissão certificados de exame do serviço de amador, nos termos do [Decreto-Lei n.º 53/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2009-604653), de 2 de Março, relativamente a processos que corram trâmites pelo serviço de atendimento na sede do ICP-ANACOM.
 
 13 - Fixar em 5.000 (euro) (cinco mil euros) o limite máximo da subdelegação da competência nos directores para autorização de despesas inerentes à actividade das respectivas direcções. O limite fixado não inclui o imposto sobre o valor acrescentado.
 
-14 - Autorizar o vogal Prof. Doutor Eduardo Vicente de Almeida Cardadeiro a subdelegar do Director Financeiro e Administrativo a competência para autorizar despesas que resultem de contratos respeitantes a consumos de água, electricidade, combustíveis e comunicações, até ao limite de 20.000 (euro) (vinte mil euros) por factura.
+14 - Autorizar o vogal Prof. [nome] a subdelegar do Director Financeiro e Administrativo a competência para autorizar despesas que resultem de contratos respeitantes a consumos de água, electricidade, combustíveis e comunicações, até ao limite de 20.000 (euro) (vinte mil euros) por factura.
 
 15 - Na ausência ou impedimento do presidente do Conselho de Administração, Prof. Doutor José Manuel Amado da Silva, as competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vice-presidente, Dr. Alberto Afonso Souto de Miranda.
 
-16 - Na ausência ou impedimento do vice-presidente do Conselho de Administração, Dr. Alberto Afonso Souto de Miranda, as competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Dr. José Manuel Ferrari Careto e, na ausência deste, no vogal Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro.
+16 - Na ausência ou impedimento do vice-presidente do Conselho de Administração, Dr. Alberto Afonso Souto de Miranda, as competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Dr. [nome] e, na ausência deste, no vogal Prof. [nome].
 
-17 - Na ausência do vogal do Conselho de Administração Dr. José Manuel Ferrari Careto, as competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro e, na ausência deste, no vogal Dr. Filipe Alberto da Boa Baptista.
+17 - Na ausência do vogal do Conselho de Administração Dr. [nome], as competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Prof. [nome] e, na ausência deste, no vogal Dr. [nome].
 
-18 - Na ausência do vogal do Conselho de Administração Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro, as competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Dr. Filipe Alberto da Boa Baptista e, na ausência deste pelo vogal Dr. José Manuel Ferrari Careto.
+18 - Na ausência do vogal do Conselho de Administração Prof. [nome], as competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Dr. [nome] e, na ausência deste pelo vogal Dr. [nome].
 
-19 - Na ausência do vogal do Conselho de Administração Dr. Filipe Alberto da Boa Baptista, as competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro e na ausência deste pelo vogal Dr. José Manuel Ferrari Careto.
+19 - Na ausência do vogal do Conselho de Administração Dr. [nome], as competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Prof. [nome] e na ausência deste pelo vogal Dr. [nome].
 
 20 - A presente deliberação produz efeitos a partir da data da sua publicação, considerando-se ratificados todos os actos praticados que se incluam no âmbito desta delegação de competências.
 

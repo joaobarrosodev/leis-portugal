@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Delegação de competências
 
 Nos termos do disposto nos artigos 44.º, 47.º e 159.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e ao abrigo do disposto no n.º 7 do artigo 20.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, alterado pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, delego, sem possibilidade de subdelegação, na Subdiretor e Adjuntas da Diretora, do Agrupamento de Escolas Madeira Torres, as competências que a seguir se discriminam:
 
-1 - No Subdiretor, Artur Manuel Silva Costa, delego as competências para praticar os seguintes atos:
+1 - No Subdiretor, [nome], delego as competências para praticar os seguintes atos:
 
 1.1 - Substituir a Diretora nas suas falhas e impedimentos;
 
@@ -136,7 +138,7 @@ Nos termos do disposto nos artigos 44.º, 47.º e 159.º do Código do Procedime
 
 1.18 - Avaliar a coordenadora técnica.
 
-2 - Na Adjunta Ana Perpétua Gomes da Silva delego as competências para praticar os seguintes atos:
+2 - Na Adjunta [nome] delego as competências para praticar os seguintes atos:
 
 2.1 - Representar o Agrupamento;
 
@@ -174,7 +176,7 @@ Nos termos do disposto nos artigos 44.º, 47.º e 159.º do Código do Procedime
 
 2.18 - Proceder à análise e decisão dos pedidos de equivalência estrangeiras.
 
-3 - Na Adjunta Maria de Lurdes Brochado de Morais delego as competências para praticar os seguintes atos:
+3 - Na Adjunta [nome] delego as competências para praticar os seguintes atos:
 
 3.1 - Representar o Agrupamento;
 
@@ -184,9 +186,9 @@ Nos termos do disposto nos artigos 44.º, 47.º e 159.º do Código do Procedime
 
 3.4 - Fazer despacho do expediente nas áreas que lhe estão delegadas;
 
-3.5 - Avaliar, gerir e exercer o poder hierárquico em relação ao pessoal não docente afeto à escola Padre Francisco Soares;
+3.5 - Avaliar, gerir e exercer o poder hierárquico em relação ao pessoal não docente afeto à escola [nome];
 
-3.6 - Autorizar as faltas ao serviço e despachar a assiduidade do pessoal não docente afeto à escola Padre Francisco Soares;
+3.6 - Autorizar as faltas ao serviço e despachar a assiduidade do pessoal não docente afeto à escola [nome];
 
 3.7 - Superintender os processos concursais e outros relativos ao recrutamento/afetação de pessoal não docente;
 
@@ -214,7 +216,7 @@ Nos termos do disposto nos artigos 44.º, 47.º e 159.º do Código do Procedime
 
 3.19 - Superintender no processo de aplicação dos exames modulares dos cursos profissionais;
 
-4 - Na Adjunta Paula Sofia Assis Antunes Martins delego as competências para praticar os seguintes atos:
+4 - Na Adjunta [nome] delego as competências para praticar os seguintes atos:
 
 4.1 - Representar o Agrupamento;
 

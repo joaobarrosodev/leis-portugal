@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,19 +114,19 @@ Quadro de oficiais PILAV:
 
 Major:
 
-CAP PILAV Q 062298-C, António Pedro de Almeida Reis - BA 6.
+CAP PILAV Q [número], [nome] - BA 6.
 
-CAP PILAV Q 078754-L, César Paulo da Silva Rodrigues - AFA.
+CAP PILAV Q [número], [nome] - AFA.
 
-CAP PILAV Q 074397-G, Paulo Jorge Neves Ropio - BA 6.
+CAP PILAV Q [número], [nome] - BA 6.
 
-CAP PILAV Q 078772-J, Hélder Manuel Lopes Cardoso - BA 6.
+CAP PILAV Q [número], [nome] - BA 6.
 
-CAP PILAV Q 074384-E, Jorge Miguel Serejo Pina - BA 6.
+CAP PILAV Q [número], [nome] - BA 6.
 
-MAJG PILAV Q 074423-K, António Joaquim Bártolo Ferreira Carneiro Pinto - BA 1.
+MAJG PILAV Q [número], [nome] - BA 1.
 
-CAP PILAV Q 078778-H, Duarte Domingos da Silva Gomes - BA 1.
+CAP PILAV Q [número], [nome] - BA 1.
 
 Preenchem vagas em aberto no respectivo quadro especial.
 

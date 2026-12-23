@@ -4,7 +4,7 @@ id: pt:dre:940847878:por
 title: Declaração de Retificação n.º 956/2025/2
 short_title: null
 summary: Retifica o Aviso n.º 18577/2025/2, publicado no Diário da República, 2.ª série, n.º 142, de 25 de julho de 2025,
-  relativo à consolidação da mobilidade na categoria da assistente técnica Teresa da Encarnação Monteiro Faria Abrantes.
+  relativo à consolidação da mobilidade na categoria da assistente técnica [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 956/2025/2
 
-Retifica o [Aviso n.º 18577/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/18577-2025-926309973), publicado no Diário da República, 2.ª série, n.º 142, de 25 de julho de 2025, relativo à consolidação da mobilidade na categoria da assistente técnica Teresa da Encarnação Monteiro Faria Abrantes
+Retifica o [Aviso n.º 18577/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/18577-2025-926309973), publicado no Diário da República, 2.ª série, n.º 142, de 25 de julho de 2025, relativo à consolidação da mobilidade na categoria da assistente técnica [nome]
 
 Para os devidos efeitos se declara que o [Aviso n.º 18577/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/18577-2025-926309973), publicado no Diário da República, 2.ª série, n.º 142, de 25 de julho de 2025, saiu com inexatidão, que assim se retifica:
 

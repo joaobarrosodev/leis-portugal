@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,23 +86,23 @@ validation:
 
 Deliberação n.º 2186/2001. - Concurso n.º 5/PM/2001 - chefe de serviço de otorrinolaringologia (Diário da República, 2.ª série, n.º 213, de 13 de Setembro de 2001). - Por deliberação do conselho de administração de 14 de Novembro de 2001, é alterada a composição do júri do concurso em título da forma como segue:
 
-Presidente - João Teixeira Leão de Meireles, chefe de serviço de otorrinolaringologia do Hospital de São Teotónio - Viseu.
+Presidente - [nome], chefe de serviço de otorrinolaringologia do Hospital de São Teotónio - Viseu.
 
 Vogais efectivos:
 
-Jorge Manuel Carvalho Sofia, chefe de serviço de otorrinolaringologia dos Hospitais da Universidade de Coimbra.
+[nome], chefe de serviço de otorrinolaringologia dos Hospitais da Universidade de Coimbra.
 
-Manuel Tavares, chefe de serviço de otorrinolaringologia do Hospital Infante D. Pedro - Aveiro.
+[nome], chefe de serviço de otorrinolaringologia do Hospital Infante D. Pedro - Aveiro.
 
-Carlos Alberto Silva Sousa, chefe de serviço de otorrinolaringologia do Hospital de São Pedro - Vila Real.
+[nome], chefe de serviço de otorrinolaringologia do Hospital de São Pedro - Vila Real.
 
-António José Robalo Matias, chefe de serviço de otorrinolaringologia do Hospital de Sousa Martins, Guarda.
+[nome], chefe de serviço de otorrinolaringologia do Hospital de Sousa Martins, Guarda.
 
 Vogais suplentes:
 
-Maria Emília Gomes do Amaral, chefe de serviço de otorrinolaringologia do Hospital de São Teotónio - Viseu.
+[nome], chefe de serviço de otorrinolaringologia do Hospital de São Teotónio - Viseu.
 
-António Luís Pinto Cancela Amorim, chefe de serviço de otorrinolaringologia dos Hospitais da Universidade de Coimbra.
+[nome], chefe de serviço de otorrinolaringologia dos Hospitais da Universidade de Coimbra.
 
 O vogal efectivo indicado em primeiro lugar substituirá o presidente nas suas faltas ou impedimentos.
 

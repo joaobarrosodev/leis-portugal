@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ Considerando que o artigo 10.º da Lei da CAAJ, identifica as competências do �
 
 Considerando que compete aos Vogais do Órgão de Gestão coadjuvar a Presidente no exercício das respetivas funções, nos termos e para os efeitos do artigo 14.º da Lei da CAAJ.
 
-Determina-se, nos termos e para os efeitos da alínea c) do n.º 4 do artigo 2.º conjugada com os artigos 44.º a 50.º, todos, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, na sua redação atual, delegar, na Presidente do Órgão de Gestão da CAAJ, Prof.ª Doutora Maria Teresa Filipe de Moraes Sarmento, os poderes necessários ao exercício do desenvolvimento das competências da Comissão para a prática dos atos, que abaixo se individualizam e discriminam:
+Determina-se, nos termos e para os efeitos da alínea c) do n.º 4 do artigo 2.º conjugada com os artigos 44.º a 50.º, todos, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, na sua redação atual, delegar, na Presidente do Órgão de Gestão da CAAJ, Prof.ª [nome], os poderes necessários ao exercício do desenvolvimento das competências da Comissão para a prática dos atos, que abaixo se individualizam e discriminam:
 
 1.1 - Na área de gestão geral e financeira:
 
@@ -249,7 +251,7 @@ k) Apresentar o reporte trimestral da atividade referente ao e -leilões ao Órg
 
 l) Submeter a ratificação todos os atos e resoluções que, dependendo de deliberação do Órgão de Gestão, não possam, pela sua natureza e urgência, aguardar pela reunião do Órgão de Gestão e que tenham sido objeto de autorização por parte da Presidente do Órgão de Gestão.
 
-2 - Delegar, com a faculdade de subdelegação, no Vogal do Órgão de Gestão da CAAJ, Licenciado José António Mota Gomes, os poderes necessários ao exercício do desenvolvimento das competências da Comissão, no que diz respeito à atividade dos Administradores Judiciais, nos termos e para os efeitos da aplicação dos n.os 2 e 3 do artigo 3.º da Lei da CAAJ, bem como as responsabilidades inerentes às necessidades de formação dos auxiliares da justiça, sem prejuízo do que abaixo se individualiza e discrimina:
+2 - Delegar, com a faculdade de subdelegação, no Vogal do Órgão de Gestão da CAAJ, Licenciado [nome], os poderes necessários ao exercício do desenvolvimento das competências da Comissão, no que diz respeito à atividade dos Administradores Judiciais, nos termos e para os efeitos da aplicação dos n.os 2 e 3 do artigo 3.º da Lei da CAAJ, bem como as responsabilidades inerentes às necessidades de formação dos auxiliares da justiça, sem prejuízo do que abaixo se individualiza e discrimina:
 
 2.1 - Na área de gestão geral e financeira:
 
@@ -297,9 +299,9 @@ q) Propor ao Órgão de Gestão a elaboração de regulamentos necessários ao d
 
 4 - Em caso de falta, ausência ou impedimento de membros do Órgão de Gestão, as competências nele delegadas são exercidas nos seguintes termos:
 
-a) Na falta, ausência ou impedimento da Presidente do Órgão de Gestão Prof.ª Doutora Maria Teresa Filipe de Moraes Sarmento, as suas competências são exercidas pelo Vogal do Órgão de Gestão, licenciado José António Mota Gomes;
+a) Na falta, ausência ou impedimento da Presidente do Órgão de Gestão Prof.ª [nome], as suas competências são exercidas pelo Vogal do Órgão de Gestão, licenciado [nome];
 
-b) Na falta, ausência ou impedimento do Vogal do Órgão de Gestão licenciado José António Mota Gomes, as suas competências são exercidas pela Presidente do Órgão de Gestão, Prof.ª Doutora Maria Teresa Filipe de Moraes Sarmento.
+b) Na falta, ausência ou impedimento do Vogal do Órgão de Gestão licenciado [nome], as suas competências são exercidas pela Presidente do Órgão de Gestão, Prof.ª [nome].
 
 5 - Pela presente deliberação ficam ratificados todos os atos praticados pelos membros do Órgão de Gestão identificados na presente deliberação, em conformidade com o disposto no n.º 3 do artigo 164.º do Código do Procedimento Administrativo, a partir de 06 de junho de 2022 até à data da publicação da presente deliberação, inclusive.
 

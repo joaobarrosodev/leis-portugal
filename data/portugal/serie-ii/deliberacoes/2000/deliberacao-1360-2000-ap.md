@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1360/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 12 de Julho de 2000:
 
-Ana Cristina Mergulhão de Brito Rebelo, técnica de farmácia de 2.ª classe do quadro do Hospital de Santa Marta, em regime de horário acrescido, quarenta e duas horas semanais - promovida a técnica de farmácia de 1.ª classe, do quadro do mesmo Hospital, em regime de horário acrescido, quarenta e duas horas semanais, com efeitos a partir de 12 de Julho de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada da anterior categoria a partir da mesma data.
+[nome], técnica de farmácia de 2.ª classe do quadro do Hospital de Santa Marta, em regime de horário acrescido, quarenta e duas horas semanais - promovida a técnica de farmácia de 1.ª classe, do quadro do mesmo Hospital, em regime de horário acrescido, quarenta e duas horas semanais, com efeitos a partir de 12 de Julho de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada da anterior categoria a partir da mesma data.
 
-Paulo José Vieira da Cunha Taborda, técnico de farmácia de 2.ª classe do quadro do Hospital de Santa Marta, em regime de destacamento no Sindicato dos Trabalhadores da Função Pública - promovido a técnico de farmácia de 1.ª classe do quadro do Hospital de Santa Marta (sem prejuízo de se manter na situação de destacamento no Sindicato dos Trabalhadores da Função Pública), com efeitos a partir de 12 de Julho de 2000, por ter sido declarada a urgennte conveniência de serviço, considerando-se exonerado da anterior categoria a partir da mesma data.
+[nome], técnico de farmácia de 2.ª classe do quadro do Hospital de Santa Marta, em regime de destacamento no Sindicato dos Trabalhadores da Função Pública - promovido a técnico de farmácia de 1.ª classe do quadro do Hospital de Santa Marta (sem prejuízo de se manter na situação de destacamento no Sindicato dos Trabalhadores da Função Pública), com efeitos a partir de 12 de Julho de 2000, por ter sido declarada a urgennte conveniência de serviço, considerando-se exonerado da anterior categoria a partir da mesma data.
 
-Maria Lucinda Barradas dos Santos, técnica de farmácia de 1.ª classe do quadro do Hospital de Santa Marta, em regime de tempo completo, trinta e cinco horas semanais - promovida a técnica de farmácia principal, do quadro do mesmo Hospital, em regime de tempo completo, trinta e cinco horas semanais, com efeitos a partir de 12 de Julho de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada da anterior categoria a partir da mesma data.
+[nome], técnica de farmácia de 1.ª classe do quadro do Hospital de Santa Marta, em regime de tempo completo, trinta e cinco horas semanais - promovida a técnica de farmácia principal, do quadro do mesmo Hospital, em regime de tempo completo, trinta e cinco horas semanais, com efeitos a partir de 12 de Julho de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada da anterior categoria a partir da mesma data.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -413,7 +415,7 @@ Cuidados especiais de saúde (quando aplicável).
 
 7 - Qualquer reclamação deverá ser dirigida para o Encarregado de Proteção de Dados da Câmara Municipal de Odivelas, através dos seguintes meios: endereço eletrónico
 
-(protecaodedados@cm-odivelas.pt) ou contacto telefónico (219 320 000).
+(protecaodedados@cm-odivelas.pt) ou contacto telefónico ([número]).
 
 ## ANEXO II — Formulários
 

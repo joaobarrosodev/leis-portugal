@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Para os devidos efeitos declara-se que o [Despacho n.º 2946/2023](https://diariodarepublica.pt/dr/detalhe/despacho/2946-2023-208128679), publicado no Diário da República, 2.ª série, n.º 45, de 3 de março de 2023, saiu com a seguinte inexatidão, que assim se retifica:
 
-Onde se lê «Designar, em regime de substituição, nos termos e com os fundamentos acima descritos, a licenciada Maria João de Vasconcelos Morais Coelho Graça para exercer o cargo de vogal do conselho diretivo do Instituto Português da Qualidade, I. P.» deve ler-se «Designar, em regime de substituição, nos termos e com os fundamentos acima descritos, a licenciada Maria João de Vasconcelos Morais Coelho Graça para exercer o cargo de vogal do conselho diretivo do Instituto Português da Qualidade, I. P., ficando a ora designada autorizada a optar pelo vencimento base da sua categoria de origem, não podendo, todavia, exceder, em caso algum, o vencimento base do Primeiro-Ministro.»
+Onde se lê «Designar, em regime de substituição, nos termos e com os fundamentos acima descritos, a licenciada [nome] para exercer o cargo de vogal do conselho diretivo do Instituto Português da Qualidade, I. P.» deve ler-se «Designar, em regime de substituição, nos termos e com os fundamentos acima descritos, a licenciada [nome] para exercer o cargo de vogal do conselho diretivo do Instituto Português da Qualidade, I. P., ficando a ora designada autorizada a optar pelo vencimento base da sua categoria de origem, não podendo, todavia, exceder, em caso algum, o vencimento base do Primeiro-Ministro.»
 
 19 de julho de 2023. - O Ministro da Economia e do Mar, António José da Costa Silva.
 

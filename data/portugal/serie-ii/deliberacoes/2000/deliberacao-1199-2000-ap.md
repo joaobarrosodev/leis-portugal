@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Deliberação n.º 1199/2000 - AP. - Por deliberação do conselho de administra
 
 Autorizada a renovação, por mais um ano, do regime de horário acrescido, com efeitos a 1 de Julho de 2000, aos seguintes enfermeiros:
 
-Adelina Mendes Queirós Costa Selas.
+[nome].
 
-Glória Maria Dias Almeida.
+[nome].
 
-Hermínio Dinis Capitão.
+[nome].
 
-Rosa Sousa Alves Silva Graça.
+[nome].
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

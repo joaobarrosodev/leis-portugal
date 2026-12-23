@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,22 +87,22 @@ validation:
 
 Manda S. Exa. o Chefe de Estado-Maior do Exército promover ao Posto de Alferes desde 07 de Setembro de 2010, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-Asp RC NIM 08332200, Ângelo Celso Alves da Silva - CTOE;
+Asp RC NIM [número], [nome] - CTOE;
 
-Asp RC NIM 16953503, Alexandra Marisa Barbosa da Silva - ETP;
+Asp RC NIM [número], [nome] - ETP;
 
-Asp RC NIM 00090900, Ângelo Sérgio de Amorim Pinto - ETP;
+Asp RC NIM [número], [nome] - ETP;
 
-Asp RC NIM 10369499, Américo José de Oliveira Campos - DCSI;
+Asp RC NIM [número], [nome] - DCSI;
 
-Asp RC NIM 15774703, Bruno Miguel Vieira Rasteiro - EPI;
+Asp RC NIM [número], [nome] - EPI;
 
-Asp RC NIM 11828504, Maria de Fátima Pereira de Azevedo - RI 13;
+Asp RC NIM [número], [nome] - RI 13;
 
-Asp RC NIM 11576500, Miguel Jorge Ferreira Granja dos Santos - EPC;
+Asp RC NIM [número], [nome] - EPC;
 
-Asp RC NIM 15623600, Filipe Almeida Neves - RG 3.
+Asp RC NIM [número], [nome] - RG 3.
 
-Ministério da Defesa Nacional, 14 de Outubro de 2010. - Por subdelegação do Exmo. MGen DARH, após subdelegação do Exmo. TGen AGE, por delegação de S. Exa. o Gen CEME, o Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
+Ministério da Defesa Nacional, 14 de Outubro de 2010. - Por subdelegação do Exmo. MGen DARH, após subdelegação do Exmo. TGen AGE, por delegação de S. Exa. o [nome], o Chefe da Repartição, [nome], COR CAV.
 
 203792001

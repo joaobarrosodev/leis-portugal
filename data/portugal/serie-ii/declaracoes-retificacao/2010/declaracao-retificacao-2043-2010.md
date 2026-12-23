@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2043/2010
 
-Por ter saído com inexactidão o aviso (extracto) n.º 21 892/2007, publicado no Diário da República, 2.ª série, n.º 216, de 9 de Novembro de 2007, relativo à nomeação, em regime de substituição, no cargo de chefe de finanças-adjunto do Serviço de Finanças de Guimarães 1 (Secção de Cobrança), António Silva Faria Vasques, por vacatura do lugar, rectifica-se que onde se lê «com efeitos a 16 de Agosto de 2007» deve ler-se «com efeitos a 14 de Agosto de 2007».
+Por ter saído com inexactidão o aviso (extracto) n.º 21 892/2007, publicado no Diário da República, 2.ª série, n.º 216, de 9 de Novembro de 2007, relativo à nomeação, em regime de substituição, no cargo de chefe de finanças-adjunto do Serviço de Finanças de Guimarães 1 (Secção de Cobrança), [nome], por vacatura do lugar, rectifica-se que onde se lê «com efeitos a 16 de Agosto de 2007» deve ler-se «com efeitos a 14 de Agosto de 2007».
 
 24 de Setembro de 2010. - O Director de Serviços, Laudelino Pinheiro.
 

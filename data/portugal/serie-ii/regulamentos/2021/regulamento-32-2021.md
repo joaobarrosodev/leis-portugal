@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ validation:
 
 # Regulamento n.º 32/2021
 
-António José Martins Coutinho, Dr., na qualidade de Presidente da Câmara Municipal de Sever do Vouga, torna público, no cumprimento da alínea c), n.º 1, do artigo 35.º do anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 setembro, que a Assembleia Municipal, na sessão do dia 27 de novembro de 2020, aprovou, no âmbito da respetiva competência, conforme a alínea g), n.º 1, do artigo 25.º da referida Lei, a versão final do Regulamento Municipal para a Instrução de Pedidos em Formato Digital, elaborada pela Câmara Municipal na reunião ordinária do dia 25 de novembro de 2020.
+[nome], Dr., na qualidade de Presidente da Câmara Municipal de Sever do Vouga, torna público, no cumprimento da alínea c), n.º 1, do artigo 35.º do anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 setembro, que a Assembleia Municipal, na sessão do dia 27 de novembro de 2020, aprovou, no âmbito da respetiva competência, conforme a alínea g), n.º 1, do artigo 25.º da referida Lei, a versão final do Regulamento Municipal para a Instrução de Pedidos em Formato Digital, elaborada pela Câmara Municipal na reunião ordinária do dia 25 de novembro de 2020.
 
 A proposta inicial, aprovada na reunião do órgão executivo do dia 12 de fevereiro de 2020, foi posteriormente, alterada por deliberações do órgão executivo nas reuniões de 8 de julho de 2020, de 28 de outubro de 2020 e finalmente, por deliberação do órgão executivo de 25 de novembro de 2020, na sequência das audiências públicas realizadas.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Por ter sido publicado com inexactidão, na Bolsa de Emprego Público, na oferta
 
 1 - Em relação ao perfil do candidato, onde se lê «possuir licenciatura adequada ao lugar a prover» deve ler-se, dada a especificidade das funções do cargo a prover, «Possuir licenciatura nas áreas do Planeamento Socioeconómico, Relações Internacionais, Gestão ou Economia».
 
-2 - No que concerne à constituição do júri, nomeadamente aos dois vogais que constituem o referido júri, onde se lê «Dr. José António Vilar de Jesus, Chefe de Divisão da Direcção-Geral de Pessoal e Recrutamento Militar, do Ministério da Defesa Nacional; Prof. José Fialho Feliciano, do Instituto Superior de Ciências do Trabalho e da Empresa» deve ler-se «Dr.ª Eva Maria Fernandes, directora de serviços da Direcção-Geral de Reinserção Social; professor auxiliar Doutor Hugo Marco Consciência Silvestre, do Instituto Superior de Ciências Sociais e Políticas, da Universidade Técnica de Lisboa», ficando salvaguardadas todas as candidaturas que entretanto deram entrada.
+2 - No que concerne à constituição do júri, nomeadamente aos dois vogais que constituem o referido júri, onde se lê «Dr. [nome], Chefe de Divisão da Direcção-Geral de Pessoal e Recrutamento Militar, do Ministério da Defesa Nacional; Prof. [nome], do Instituto Superior de Ciências do Trabalho e da Empresa» deve ler-se «Dr.ª [nome], directora de serviços da Direcção-Geral de Reinserção Social; professor auxiliar [nome], do Instituto Superior de Ciências Sociais e Políticas, da Universidade Técnica de Lisboa», ficando salvaguardadas todas as candidaturas que entretanto deram entrada.
 
 18 de Fevereiro de 2010. - O Vice-Presidente, Artur Lami.
 

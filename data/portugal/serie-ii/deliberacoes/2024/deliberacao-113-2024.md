@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:838972865:por
 title: Deliberação n.º 113/2024
 short_title: null
-summary: Cessação de funções e designação em substituição da mestre Isabel Maria Tavares Ribeiro Esteves no cargo de chefe
-  da Divisão de Apoio Jurídico e Contencioso
+summary: Cessação de funções e designação em substituição da mestre [nome] no cargo de chefe da Divisão de Apoio Jurídico
+  e Contencioso
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ validation:
 
 # Deliberação n.º 113/2024
 
-1 - Ao abrigo do disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, que aprova o estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, na sua atual redação, cessou funções no cargo de Chefe de Divisão de Apoio Jurídico e Contencioso, a 30 de novembro de 2023, a mestre Isabel Maria Tavares Ribeiro Esteves, para o qual havia sido designada, em regime de comissão de serviço, através da [Deliberação n.º 16/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/16-2021-153013720), publicada no Diário da República, 2.ª série, n.º 3, de 6 de janeiro de 2021.
+1 - Ao abrigo do disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, que aprova o estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, na sua atual redação, cessou funções no cargo de Chefe de Divisão de Apoio Jurídico e Contencioso, a 30 de novembro de 2023, a mestre [nome], para o qual havia sido designada, em regime de comissão de serviço, através da [Deliberação n.º 16/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/16-2021-153013720), publicada no Diário da República, 2.ª série, n.º 3, de 6 de janeiro de 2021.
 
-2 - O Conselho Diretivo deste Instituto deliberou, em sua reunião de 30 de novembro de 2023, designar a mestre Isabel Maria Tavares Ribeiro Esteves, em regime de substituição, no cargo de Chefe de Divisão de Apoio Jurídico e Contencioso, ao abrigo do disposto no n.º 3, do artigo 24.º da referida [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), no período de compreendido entre 1 de dezembro de 2023 e 31 de dezembro de 2023.
+2 - O Conselho Diretivo deste Instituto deliberou, em sua reunião de 30 de novembro de 2023, designar a mestre [nome], em regime de substituição, no cargo de Chefe de Divisão de Apoio Jurídico e Contencioso, ao abrigo do disposto no n.º 3, do artigo 24.º da referida [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), no período de compreendido entre 1 de dezembro de 2023 e 31 de dezembro de 2023.
 
 8 de janeiro de 2024. - A Presidente do Conselho Diretivo, Ana Fernandes.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,6 +104,6 @@ A ENSILIS - Educação e Formação, Unipessoal, Lda., entidade instituidora do 
 
 Assim, no anexo, especificamente na legenda do quadro n.º 6, retifica-se que onde se lê «a) Minor em Brand Manegement» deve ler-se «a) Minor em Brand Management».
 
-6 de dezembro de 2022. - A Representante Legal da ENSILIS - Educação e Formação, Unipessoal, Lda., Filipa Pissarra.
+6 de dezembro de 2022. - A Representante Legal da ENSILIS - Educação e Formação, Unipessoal, Lda., [nome].
 
 315946052

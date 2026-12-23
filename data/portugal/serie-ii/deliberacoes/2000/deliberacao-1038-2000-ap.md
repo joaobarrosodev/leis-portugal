@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1038/2000 - AP. - Por deliberação do conselho de administração de 24 de Abril de 2000:
 
-Dr. António Barbosa Avelino da Silva, assistente graduado de urologia, escalão 6, índice 183, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - nomeado, precedendo concurso, chefe de serviço de urologia, escalão 3, índice 193, do quadro do mesmo Subgrupo Hospitalar, com efeitos a 24 de Abril de 2000, por ter sido declarada a urgente conveniência de serviço, ficando exonerado do anterior lugar desde a mesma data.
+Dr. [nome], assistente graduado de urologia, escalão 6, índice 183, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - nomeado, precedendo concurso, chefe de serviço de urologia, escalão 3, índice 193, do quadro do mesmo Subgrupo Hospitalar, com efeitos a 24 de Abril de 2000, por ter sido declarada a urgente conveniência de serviço, ficando exonerado do anterior lugar desde a mesma data.
 
 29 de Maio de 2000. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

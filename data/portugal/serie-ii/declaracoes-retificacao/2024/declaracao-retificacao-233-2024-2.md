@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,37 +96,37 @@ Onde se lê:
 
 "30 - Composição do Júri:
 
-Presidente: Leonor Bugalho Lei, Coordenadora do Núcleo de Planeamento e Gestão da Qualidade da Agência, I. P.
+Presidente: [nome], Coordenadora do Núcleo de Planeamento e Gestão da Qualidade da Agência, I. P.
 
 Vogais efetivos:
 
-1.º Vogal efetivo: Carla Cristina Florêncio Rocha Rodrigues, Coordenadora do Núcleo de Gestão de Recursos Humanos da Unidade de Gestão Institucional da Agência, I. P.
+1.º Vogal efetivo: [nome], Coordenadora do Núcleo de Gestão de Recursos Humanos da Unidade de Gestão Institucional da Agência, I. P.
 
-2.º Vogal efetivo: Vera Lúcia Pereira dos Santos, Técnica Superior do Núcleo de Planeamento e Gestão da Qualidade da Agência, I. P.
+2.º Vogal efetivo: [nome], Técnica Superior do Núcleo de Planeamento e Gestão da Qualidade da Agência, I. P.
 
 Vogais suplentes:
 
-1.º Vogal suplente: Verónica Alexandra dos Passos Oliveira Gonçalves, Técnica Superior do Núcleo de Gestão de Recursos Humanos da Unidade de Gestão Institucional da Agência, I. P.;
+1.º Vogal suplente: [nome], Técnica Superior do Núcleo de Gestão de Recursos Humanos da Unidade de Gestão Institucional da Agência, I. P.;
 
-2.º Vogal suplente: Maria Filomena Frutuoso Dias da Cunha Ribeiro, Assistente Técnica do Núcleo de Planeamento e Gestão da Qualidade da Agência, I. P."
+2.º Vogal suplente: [nome], Assistente Técnica do Núcleo de Planeamento e Gestão da Qualidade da Agência, I. P."
 
 deve ler-se:
 
 "30 - Composição do júri:
 
-Presidente - Leonor Bugalho Lei, coordenadora do Núcleo de Gestão de Contratos e Património da Agência, I. P.
+Presidente - [nome], coordenadora do Núcleo de Gestão de Contratos e Património da Agência, I. P.
 
 Vogais efetivos:
 
-1.º vogal efetivo: Carla Cristina Florêncio Rocha Rodrigues, coordenadora do Núcleo de Gestão de Pessoas da Agência, I. P.
+1.º vogal efetivo: [nome], coordenadora do Núcleo de Gestão de Pessoas da Agência, I. P.
 
-2.º vogal efetivo: Vera Lúcia Pereira dos Santos, técnica superior do Núcleo de Gestão de Contratos e Património da Agência, I. P.
+2.º vogal efetivo: [nome], técnica superior do Núcleo de Gestão de Contratos e Património da Agência, I. P.
 
 Vogais suplentes:
 
-1.º vogal suplente: Verónica Alexandra dos Passos Oliveira Gonçalves, técnica superior do Núcleo de Gestão de Pessoas da Agência, I. P.
+1.º vogal suplente: [nome], técnica superior do Núcleo de Gestão de Pessoas da Agência, I. P.
 
-2.º vogal suplente: Maria Filomena Frutuoso Dias da Cunha Ribeiro, assistente técnica do Núcleo de Gestão de Contratos e Património da Agência, I. P."
+2.º vogal suplente: [nome], assistente técnica do Núcleo de Gestão de Contratos e Património da Agência, I. P."
 
 13 de março de 2024. - A Coordenadora do Núcleo de Gestão de Pessoas, Carla Rocha.
 

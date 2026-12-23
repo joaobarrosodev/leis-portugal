@@ -4,7 +4,7 @@ id: pt:dre:3186393:por
 title: Portaria n.º 184/2007
 short_title: null
 summary: Procedimento por concurso público internacional de aquisição de serviços de manutenção dos Sistemas de Informação
-  SIGAE, SGFOR E SGCER do IEFP
+  SIGAE, [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

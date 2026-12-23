@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ Declaração de rectificação n.º 2562/2010
 
 Por se ter verificado inexactidão no aviso (extracto) n.º 23628/2010, publicado no Diário da República, 2.ª série, n.º 222, de 16 de Novembro de 2010, rectifica-se que onde se lê «* Candidata titular de relação jurídica de emprego público por tempo indeterminado» deve ler-se «* Candidata titular de relação jurídica de emprego público por tempo determinado».
 
-23 de Novembro de 2010. - Por subdelegação de competências do Vereador dos Recursos Humanos, a Directora do Departamento de Administração Geral, Maria Paula Cordeiro Ascensão.
+23 de Novembro de 2010. - Por subdelegação de competências do Vereador dos Recursos Humanos, a Directora do Departamento de Administração Geral, [nome].
 
 303979048

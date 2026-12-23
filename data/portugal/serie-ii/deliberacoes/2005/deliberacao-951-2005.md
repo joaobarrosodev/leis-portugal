@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,4 +116,4 @@ O Departamento de Farmacovigilância deve proceder à notificação da presente 
 
 A Direcção de Inspecção e Licenciamento, com o apoio do Departamento de Farmacovigilância, deve monitorizar o cumprimento desta deliberação.
 
-24 de Junho de 2005. - O Conselho de Administração: Rui Santos Ivo,presidente - António Faria Vaz, vice-presidente - Manuel Neves Dias, vogal - Maria Alexandra Barbosa Bordalo, vogal.
+24 de Junho de 2005. - O Conselho de Administração: [nome],presidente - António Faria Vaz, vice-presidente - Manuel Neves Dias, vogal - Maria Alexandra Barbosa Bordalo, vogal.

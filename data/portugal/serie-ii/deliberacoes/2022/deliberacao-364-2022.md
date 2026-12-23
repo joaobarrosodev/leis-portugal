@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:180993449:por
 title: Deliberação n.º 364/2022
 short_title: null
-summary: Cessação de funções da licenciada Idilia Maria Pinto Durão no cargo de coordenadora da Unidade de Regime Jurídico
-  de Emprego e das Relações Coletivas de Trabalho
+summary: Cessação de funções da licenciada [nome] no cargo de coordenadora da Unidade de Regime Jurídico de Emprego e das
+  Relações Coletivas de Trabalho
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ O n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/de
 
 Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.), na sua reunião de 10 de março de 2022, deliberou:
 
-1 - Determinar, a seu pedido, a cessação de funções da licenciada Idilia Maria Pinto Durão no cargo de Coordenadora da Unidade de Regime Jurídico de Emprego e das Relações Coletivas de Trabalho da ACSS, I. P., em regime de substituição, para o qual foi designada com efeitos a 1 de julho de 2020, nos termos da [Deliberação n.º 921/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/921-2020-143426739) publicada no Diário da República, 2.ª série, n.º 185/2020, de 22 de setembro.
+1 - Determinar, a seu pedido, a cessação de funções da licenciada [nome] no cargo de Coordenadora da Unidade de Regime Jurídico de Emprego e das Relações Coletivas de Trabalho da ACSS, I. P., em regime de substituição, para o qual foi designada com efeitos a 1 de julho de 2020, nos termos da [Deliberação n.º 921/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/921-2020-143426739) publicada no Diário da República, 2.ª série, n.º 185/2020, de 22 de setembro.
 
 2 - A presente deliberação produz efeitos a 15 de março de 2022.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,13 +137,13 @@ Os espaços culturais do concelho de Celorico da Beira objetos do presente regul
 
 1 - O Castelo de Celorico da Beira localiza-se na localidade de Celorico da Beira, Rua do Castelo, 6360-339 Celorico da Beira.
 
-2 - A Torre do Relógio, localiza-se na localidade de Celorico da Beira, Rua do Castelo, 6360-339 Celorico da Beira.
+2 - A Torre do Relógio, localiza-se na localidade de Celorico da Beira, Rua [morada]-339 Celorico da Beira.
 
-3 - O Castelo de Linhares localiza-se na freguesia de Linhares da Beira, Largo do Castelo, 6360-080 Celorico da Beira.
+3 - O Castelo de Linhares localiza-se na freguesia de Linhares da Beira, Largo [morada]-080 Celorico da Beira.
 
-4 - Moinhos de Água da Rapa, Largo das Lajes, 6360-130 Rapa, Celorico da Beira.
+4 - Moinhos de Água da Rapa, Largo [morada] Rapa, Celorico da Beira.
 
-5 - Casa do Mundo Rural de Prados, Rua dos Estados Unidos da América, 6360-120 Prados, Celorico da Beira.
+5 - Casa do Mundo Rural de Prados, Rua [morada]-120 Prados, Celorico da Beira.
 
 6 - Escola Museu de Salgueirais, Rua da Escola Nova, 6360-150 Salgueirais, Celorico da Beira.
 

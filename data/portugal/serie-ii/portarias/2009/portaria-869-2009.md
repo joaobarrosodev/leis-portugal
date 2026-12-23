@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1516522:por
 title: Portaria n.º 869/2009
 short_title: null
-summary: Passagem à situação de reforma do TGEN PILAV RES-QPFE 000253-E, João Saul Barroso Letras
+summary: Passagem à situação de reforma do TGEN PILAV RES-QPFE [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de oficiais PILAV:
 
-TGEN PILAV RES-QPFE 000253-E, João Saul Barroso Letras - MOB.
+TGEN PILAV RES-QPFE [número], [nome] - MOB.
 
 Conta esta situação desde 22AGO2009.
 
 Transita para o ARQC desde a mesma data.
 
-31 de Agosto de 2009. - O Chefe do Estado-Maior da Força Aérea, em exercício, Luís Filipe Montes Palma de Figueiredo, TGEN/PILAV.
+31 de Agosto de 2009. - O Chefe do Estado-Maior da Força Aérea, em exercício, [nome], TGEN/PILAV.
 
 202268449

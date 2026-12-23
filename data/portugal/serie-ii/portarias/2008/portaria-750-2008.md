@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3120433:por
 title: Portaria n.º 750/2008
 short_title: null
-summary: Condecoração do TEN COR Paulo Jorge Varela Curro
+summary: Condecoração do [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ validation:
 
 # Portaria n.º 750/2008
 
-Louvo o tenente-coronel de infantaria NIM 17199386 Paulo Jorge Varela Curro, pelas excepcionais qualidades e virtudes militares demonstradas durante os cinco anos que exerceu funções no Instituto de Altos Estudos Militares (IAEM) e no Instituto de Estudos Superiores Militares (IESM).
+Louvo o tenente-coronel de infantaria NIM [número] [nome], pelas excepcionais qualidades e virtudes militares demonstradas durante os cinco anos que exerceu funções no Instituto de Altos Estudos Militares (IAEM) e no Instituto de Estudos Superiores Militares (IESM).
 
-Como professor responsável por leccionar matérias em áreas de ensino de grande complexidade e exigência: Administração dos Recursos Humanos, Organização Militar, Enquadramento Legislativo e Comando e Liderança, aos diversos cursos ministrados no IESM aos três Ramos das Forças Armadas e à Guarda Nacional Republicana, o tenente-coronel Varela Curro sempre denotou elevada competência profissional e pedagógica, pautando a sua actividade pela clareza e rigor conceptual, evidenciando uma natural aptidão para a docência, consubstanciada nos elevados conhecimentos que possui e no manifesto interesse despertado nas audiências a que se dirigiu.
+Como professor responsável por leccionar matérias em áreas de ensino de grande complexidade e exigência: Administração dos Recursos Humanos, Organização Militar, Enquadramento Legislativo e Comando e Liderança, aos diversos cursos ministrados no IESM aos três Ramos das Forças Armadas e à Guarda Nacional Republicana, o tenente-coronel [nome] sempre denotou elevada competência profissional e pedagógica, pautando a sua actividade pela clareza e rigor conceptual, evidenciando uma natural aptidão para a docência, consubstanciada nos elevados conhecimentos que possui e no manifesto interesse despertado nas audiências a que se dirigiu.
 
-Oficial possuidor de grande lealdade, o tenente-coronel Varela Curro demonstrou um invulgar espírito de sacrifício ao, cumulativamente com as funções de docência, ter obtido o diploma de especialização em Liderança e Gestão de Pessoas no Instituto Nacional de Administração e frequentado o NATO Strategic Operational CIMIC Course na Escuela de Guerra del Ejercito - Saragoza/Espanha 2005, o que muito prestigiou e deu visibilidade à qualidade do Corpo Docente do Instituto de Estudos Superiores Militares.
+Oficial possuidor de grande lealdade, o tenente-coronel [nome] demonstrou um invulgar espírito de sacrifício ao, cumulativamente com as funções de docência, ter obtido o diploma de especialização em Liderança e Gestão de Pessoas no Instituto Nacional de Administração e frequentado o NATO Strategic Operational CIMIC Course na Escuela de Guerra del Ejercito - Saragoza/Espanha 2005, o que muito prestigiou e deu visibilidade à qualidade do Corpo Docente do Instituto de Estudos Superiores Militares.
 
 No contexto do ensino merece igualmente ser sublinhada a sua acção no planeamento, implementação e direcção do curso de Cooperação Civil-Militar (CIMIC), a participação no curso de Estudos Africanos - Operações de Paz e State Building, a intervenção nas acções de formação no Serviço Nacional de Bombeiros e Protecção Civil e o contributo prestado em 2006 ao Projecto n.º 2 no Instituto Superior de Ensino Militar (ISEM), no âmbito da Cooperação Técnico-Militar com a República de Angola, o qual mereceu os mais rasgados elogios pelo General Comandante desse Instituto.
 
-Em todas as actividades em que esteve envolvido, o tenente-coronel Varela Curro sempre pautou a sua acção pela clareza de ideias, capacidade de análise e de decisão, reveladoras de um elevado potencial e aptidão para organizar, chefiar ou comandar, que o apontam como um Oficial particularmente dotado para o desempenho de cargos de grande responsabilidade.
+Em todas as actividades em que esteve envolvido, o tenente-coronel [nome] sempre pautou a sua acção pela clareza de ideias, capacidade de análise e de decisão, reveladoras de um elevado potencial e aptidão para organizar, chefiar ou comandar, que o apontam como um Oficial particularmente dotado para o desempenho de cargos de grande responsabilidade.
 
-Pelo notável exercício das suas funções, que em muito contribuíram para o lustre e honra das Forças Armadas e da Defesa Nacional, pelas exemplares qualidades de abnegação, de obediência e pelo excepcional espírito de integração e de cooperação demonstrados nas múltiplas actividades em que participou, o tenente-coronel Varela Curro tornou-se credor do reconhecimento público, devendo os serviços por si prestados ser considerados relevantes, extraordinários e distintos.
+Pelo notável exercício das suas funções, que em muito contribuíram para o lustre e honra das Forças Armadas e da Defesa Nacional, pelas exemplares qualidades de abnegação, de obediência e pelo excepcional espírito de integração e de cooperação demonstrados nas múltiplas actividades em que participou, o tenente-coronel [nome] tornou-se credor do reconhecimento público, devendo os serviços por si prestados ser considerados relevantes, extraordinários e distintos.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao tenente-coronel de infantaria NIM 17199386, Paulo Jorge Varela Curro.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao tenente-coronel de infantaria NIM [número], [nome].
 
 30 de Julho de 2008. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

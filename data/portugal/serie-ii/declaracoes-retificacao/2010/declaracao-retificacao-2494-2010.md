@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2494/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 23891/2010, publicado no Diário da República, 2.ª série, n.º 224, de 18 de Novembro de 2010, rectifica-se que onde se lê «Carlos Manuel da Silva Pinto, com pontuação total de 15,75» deve ler-se «Carlos Manuel da Silva Pinto, com pontuação total de 16,25 valores».
+Por ter sido publicado com inexactidão o aviso n.º 23891/2010, publicado no Diário da República, 2.ª série, n.º 224, de 18 de Novembro de 2010, rectifica-se que onde se lê «[nome], com pontuação total de 15,75» deve ler-se «[nome], com pontuação total de 16,25 valores».
 
 23 de Novembro de 2010. - A Directora, Maria Leonor Barroso Vilas Boas Miranda.
 

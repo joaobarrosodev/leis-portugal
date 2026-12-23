@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1661972:por
 title: Deliberação n.º 1691/2007
 short_title: null
-summary: Autorização da passagem ao regime de trabalho em dedicação exclusiva com quarenta e duas horas semanais ao Dr. Manuel
-  Reis Serra, chefe de serviço de cirurgia geral
+summary: Autorização da passagem ao regime de trabalho em dedicação exclusiva com quarenta e duas horas semanais ao Dr. [nome],
+  chefe de serviço de cirurgia geral
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Deliberação n.º 1691/2007
 
-Por deliberação do conselho de administração do ex-Hospital São João de Deus, E. P. E., de 30 de Novembro de 2006, foi autorizada a passagem ao regime de trabalho em dedicação exclusiva com quarenta e duas horas semanais ao Dr. Manuel Reis Serra, chefe de serviço de cirurgia geral, com efeitos a partir de 25 de Maio de 2007.
+Por deliberação do conselho de administração do ex-Hospital São João de Deus, E. P. E., de 30 de Novembro de 2006, foi autorizada a passagem ao regime de trabalho em dedicação exclusiva com quarenta e duas horas semanais ao Dr. [nome], chefe de serviço de cirurgia geral, com efeitos a partir de 25 de Maio de 2007.
 
 3 de Agosto de 2007. - O Presidente do Conselho de Administração, José Maria Dias.

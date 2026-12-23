@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,38 +93,38 @@ Retifica-se que onde se lê:
 | Nome | Carreira/categoria | Posição/Nível remuneratória anterior | Posição/Nível remuneratória para que altera |
 | --- | --- | --- | --- |
 | [...] | [...] | [...] | [...] |
-| Catarina Sousa Martins Ferreira Crespo Câmara Caeiro | Técnico Superior | Entre 3.ª e 4.ª-28 | 5.ª-34 |
+| [nome] | Técnico Superior | Entre 3.ª e 4.ª-28 | 5.ª-34 |
 | [...] | [...] | [...] | [...] |
-| Isabel Maria Dias Novais Gonçalves | Técnico Superior | Entre 3.ª e 4.ª-28 | 5.ª-34 |
+| [nome] | Técnico Superior | Entre 3.ª e 4.ª-28 | 5.ª-34 |
 | [...] | [...] | [...] | [...] |
-| Ana Natália Medeiros Sousa | Assistente Técnico | 1.ª-7 | 2.ª-8 |
+| [nome] | Assistente Técnico | 1.ª-7 | 2.ª-8 |
 | [...] | [...] | [...] | [...] |
-| Pedro Gastão de Sá Pires Ferreira | Assistente Técnico | 2.ª-8 | 3.ª-9 |
+| [nome] | Assistente Técnico | 2.ª-8 | 3.ª-9 |
 | [...] | [...] | [...] | [...] |
 
 deve ler-se:
 
 | Nome | Carreira/categoria | Posição/Nível remuneratória anterior | Posição/Nível remuneratória para que altera |
 | --- | --- | --- | --- |
-| Ana Mafalda Martins Loureiro | Técnico Superior | 1.ª-16 | 2.ª-21 |
-| Cátia Sofia Remédio dos Santos | Técnico Superior | 1.ª-16 | 2.ª-21 |
-| Elsa Ribeiro Valente | Técnico Superior | Entre 1.ª e 2.ª-20 | 3.ª-26 |
-| Françoise Le Cunff | Técnico Superior | Entre 5.ª e 6.ª-36 | 7.ª-42 |
-| Irene de Fátima Marques Fialho Pires | Técnico Superior | 1.ª-16 | 2.ª-21 |
-| Liliana Isabel Amadeu Silva | Técnico Superior | 1.ª-16 | 2.ª-21 |
-| Miguel de Ayala Serôdio de Sales Baptista | Técnico Superior | 1.ª-16 | 2.ª-21 |
-| Pedro Miguel Teixeira Aguiar Mesquita | Técnico Superior | Entre 1.ª e 2.ª-20 | 3.ª-26 |
-| Maria Carla Faria Araújo | Técnico Superior | 1.ª-16 | 2.ª-21 |
-| Isabel Maria Pereira Raminhos | Técnico Superior | Entre 2.ª e 3.ª-24 | 4.ª-30 |
-| Ana Cristina Pereira Guedes | Assistente Técnico | 1.ª-7 | 2.ª-8 |
-| Ana Paula Peralta Mendes | Assistente Técnico | 1.ª-7 | 2.ª-8 |
-| Anabela Candeias Militão Cabeçana | Assistente Técnico | 1.ª-7 | 2.ª-8 |
-| Carlos Manuel da Graça Vences | Assistente Técnico | 11.ª-17 | 12.ª-18 |
-| João Carlos Manuel Mora | Assistente Técnico | 1.ª-7 | 2.ª-8 |
-| João Carlos Vieira Afonso | Assistente Técnico | 2.ª-8 | 3.ª-9 |
-| Susana Batista Duarte | Assistente Técnico | 1.ª-7 | 2.ª-8 |
-| Luís Miguel Magalhães Adão | Assistente Operacional | 1.ª-5 | 2.ª-6 |
-| Rui António Ferreira Rasteiro | Assistente Operacional | 1.ª-5 | 2.ª-6 |
+| [nome] | Técnico Superior | 1.ª-16 | 2.ª-21 |
+| [nome] | Técnico Superior | 1.ª-16 | 2.ª-21 |
+| [nome] | Técnico Superior | Entre 1.ª e 2.ª-20 | 3.ª-26 |
+| [nome] | Técnico Superior | Entre 5.ª e 6.ª-36 | 7.ª-42 |
+| [nome] | Técnico Superior | 1.ª-16 | 2.ª-21 |
+| [nome] | Técnico Superior | 1.ª-16 | 2.ª-21 |
+| [nome] | Técnico Superior | 1.ª-16 | 2.ª-21 |
+| [nome] | Técnico Superior | Entre 1.ª e 2.ª-20 | 3.ª-26 |
+| [nome] | Técnico Superior | 1.ª-16 | 2.ª-21 |
+| [nome] | Técnico Superior | Entre 2.ª e 3.ª-24 | 4.ª-30 |
+| [nome] | Assistente Técnico | 1.ª-7 | 2.ª-8 |
+| [nome] | Assistente Técnico | 1.ª-7 | 2.ª-8 |
+| [nome] | Assistente Técnico | 1.ª-7 | 2.ª-8 |
+| [nome] | Assistente Técnico | 11.ª-17 | 12.ª-18 |
+| [nome] | Assistente Técnico | 1.ª-7 | 2.ª-8 |
+| [nome] | Assistente Técnico | 2.ª-8 | 3.ª-9 |
+| [nome] | Assistente Técnico | 1.ª-7 | 2.ª-8 |
+| [nome] | Assistente Operacional | 1.ª-5 | 2.ª-6 |
+| [nome] | Assistente Operacional | 1.ª-5 | 2.ª-6 |
 
 11 de fevereiro de 2026. - O Diretor-Geral, Diogo Ramada Curto.
 

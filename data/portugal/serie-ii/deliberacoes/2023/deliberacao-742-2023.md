@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ f) Decidir quanto à renegociação de qualquer um dos termos e condições cons
 
 g) Decidir sobre a resolução por mútuo acordo de contratos de concessão de incentivos ou acordos de colaboração celebrados com o Turismo de Portugal, I. P.;
 
-h) Autorizar o pagamento de "fees" devidos às instituições bancárias pela gestão das operações de crédito abrangidas pelos Protocolos Bancários ou pelo acordo operacional celebrado com o Banco Europeu de Investimento no âmbito da Iniciativa JESSICA;
+h) Autorizar o pagamento de "fees" devidos às instituições bancárias pela gestão das operações de crédito abrangidas pelos Protocolos Bancários ou pelo acordo operacional celebrado com o Banco Europeu de Investimento no âmbito da [nome];
 
 i) Homologar o encerramento das fases de investimento e de projeto dos investimentos objeto de apoio no quadro dos sistemas de incentivos do QREN, do Portugal 2020, do Portugal 2030 e dos demais sistemas incentivos que venham a ser criados, cuja gestão esteja atribuída ao Turismo de Portugal, I. P.
 
@@ -212,17 +214,17 @@ m) Apreciar e decidir quaisquer questões relacionadas com o funcionamento da Co
 
 n) Apreciar os pedidos de atribuição da utilidade turística, submeter propostas à tutela que tenham por objeto a respetiva concessão, revogação ou declaração de caducidade, bem como despachar sobre todas as matérias da competência do Turismo de Portugal, I. P., no âmbito do regime da utilidade turística, nos termos da legislação aplicável.
 
-9 - Delegar na Vogal do Conselho Diretivo Lídia Maria Alves Guedes Monteiro, em execução do plano anual de atividades aprovado, com a faculdade de subdelegar:
+9 - Delegar na Vogal do Conselho Diretivo [nome], em execução do plano anual de atividades aprovado, com a faculdade de subdelegar:
 
 a) A direção, orientação e coordenação da área operacional de apoio à venda e das unidades orgânicas que prossiga tais competências, os poderes para a prática dos atos necessários ao cumprimento da estratégia definida, compreendendo a competência para acompanhar a execução dos planos de promoção e animação aprovados;
 
 b) A direção, orientação e coordenação da área operacional e estruturação da atividade de internacionalização e da unidade orgânica que prossiga tais competências.
 
-10 - Delegar na Vogal do Conselho Diretivo Catarina Manuela Paiva dos Santos Pimenta Sirgado Silva, em execução do plano anual de atividades aprovado, a direção, orientação e coordenação da área operacional da formação e das unidades orgânicas que prossiga tais competências, incluindo, com a faculdade de subdelegar, os poderes para homologar a certificação profissional e o reconhecimento de planos de formação, nomeadamente no que respeita à concessão de carteiras profissionais, bem como homologar as classificações obtidas pelos alunos e assinar os respetivos certificados e diplomas.
+10 - Delegar na Vogal do Conselho Diretivo [nome], em execução do plano anual de atividades aprovado, a direção, orientação e coordenação da área operacional da formação e das unidades orgânicas que prossiga tais competências, incluindo, com a faculdade de subdelegar, os poderes para homologar a certificação profissional e o reconhecimento de planos de formação, nomeadamente no que respeita à concessão de carteiras profissionais, bem como homologar as classificações obtidas pelos alunos e assinar os respetivos certificados e diplomas.
 
-11 - Delegar, de igual modo, na Vogal do Conselho Diretivo Catarina Manuela Paiva dos Santos Pimenta Sirgado Silva Paiva, com a faculdade de subdelegar e sem prejuízo dos limites que venham a ser fixados para a autorização de despesas, a competência para a prática de todos os atos de gestão a nível pedagógico, administrativo e financeiro e de gestão de recursos, que se mostrem necessários para a aplicação e desenvolvimento nas Escolas de Hotelaria e Turismo (EHT) dos respetivos projetos técnico-pedagógicos e planos anuais de atividades aprovados, com exclusão da competência para o exercício da ação disciplinar e hierárquica relativamente ao pessoal que exerça funções de direção ou coordenação.
+11 - Delegar, de igual modo, na Vogal do Conselho Diretivo [nome], com a faculdade de subdelegar e sem prejuízo dos limites que venham a ser fixados para a autorização de despesas, a competência para a prática de todos os atos de gestão a nível pedagógico, administrativo e financeiro e de gestão de recursos, que se mostrem necessários para a aplicação e desenvolvimento nas Escolas de Hotelaria e Turismo (EHT) dos respetivos projetos técnico-pedagógicos e planos anuais de atividades aprovados, com exclusão da competência para o exercício da ação disciplinar e hierárquica relativamente ao pessoal que exerça funções de direção ou coordenação.
 
-12 - Delegar, também, na Vogal do Conselho Diretivo Catarina Manuela Paiva dos Santos Pimenta Sirgado Silva Paiva, em execução do plano anual de atividades aprovado, a direção, orientação e coordenação da área de Auditoria e Controlo de Gestão.
+12 - Delegar, também, na Vogal do Conselho Diretivo [nome], em execução do plano anual de atividades aprovado, a direção, orientação e coordenação da área de Auditoria e Controlo de Gestão.
 
 13 - Delegar, finalmente, em cada um dos delegados nos números anteriores os poderes para a prática dos seguintes atos, no âmbito das Direções e Departamentos que coordenam, com a faculdade de subdelegar, sem prejuízo das competências legalmente cometidas nestas matérias ao Governo, no âmbito do regime geral da administração pública:
 

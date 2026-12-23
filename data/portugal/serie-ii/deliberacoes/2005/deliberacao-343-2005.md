@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 343/2005. - Por deliberação do conselho de administração deste Centro Hospitalar de 31 de Janeiro de 2005:
 
-Ana Cristina Gonçalves Amorim, Cândido José Maciel de Carvalho, José Luís Lopes de Carvalho, Regina de Jesus Gomes Ferreira Carvalhosa, Eduardo Manuel Lopes Rodrigues, Lúcia de Fátima Campos Martinho de Moura, Alzira Pereira Silva, Maria Lurdes Martins Rodrigues Ponte - nomeados técnicos profissionais principais, da carreira de secretário-recepcionista, por urgente conveniência de serviço, precedido de concurso, ficando exonerados da anterior categoria na data da aceitação da presente nomeação.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados técnicos profissionais principais, da carreira de secretário-recepcionista, por urgente conveniência de serviço, precedido de concurso, ficando exonerados da anterior categoria na data da aceitação da presente nomeação.
 
 14 de Fevereiro de 2005. - O Vogal do Conselho de Administração, José Torcato M. Marques.

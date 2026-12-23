@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 459/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 22 de Fevereiro de 2000:
 
-António José Lino de Abreu, técnico de 1.ª classe de radiologia - autorizada a renovação do regime de horário acrescido, por mais um ano, com efeitos a 1 de Dezembro de 1999. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de 1.ª classe de radiologia - autorizada a renovação do regime de horário acrescido, por mais um ano, com efeitos a 1 de Dezembro de 1999. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 23 de Fevereiro de 2000. - O Administrador-Delegado, Barcelos Monteiro.

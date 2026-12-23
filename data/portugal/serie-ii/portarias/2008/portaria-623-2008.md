@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3088536:por
 title: Portaria n.º 623/2008
 short_title: null
-summary: Ingresso na especialidade ENGEL do ALFG ENGEL 130802-L, António Manuel Lourenço Farinha
+summary: Ingresso na especialidade ENGEL do ALFG ENGEL [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Quadro de oficiais ENGEL:
 
 Alferes, o:
 
-ALFG ENGEL 130802-F, António Manuel Lourenço Farinha, BA 5.
+ALFG ENGEL [número], [nome], BA 5.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2006.
 

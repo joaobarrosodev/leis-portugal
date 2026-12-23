@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2602503:por
 title: Deliberação n.º 2877/2008
 short_title: null
-summary: Licença sem vencimento, por um ano, do técnico de 1.ª classe de fisioterapia Nuno Eduardo dos Santos Ventura
+summary: Licença sem vencimento, por um ano, do técnico de 1.ª classe de fisioterapia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração de 30 de Setembro de 2008:
 
-Nuno Eduardo dos Santos Ventura, técnico de 1.ª classe de fisioterapia da carreira de pessoal técnico de diagnóstico e terapêutica deste Hospital - autorizada a licença sem vencimento por um ano, com efeitos a partir de 10 de Outubro de 2008.
+[nome], técnico de 1.ª classe de fisioterapia da carreira de pessoal técnico de diagnóstico e terapêutica deste Hospital - autorizada a licença sem vencimento por um ano, com efeitos a partir de 10 de Outubro de 2008.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

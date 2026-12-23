@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -487,7 +489,7 @@ Taxa 2 - 100 km e 8 horas de trabalho do motorista - (euro) 115.95.
 
 Taxa 3 - distâncias superiores a 100 km, a acrescer à taxas 2 por Km. - (euro) 0,36/Km.
 
-7 - Polidesportivos (Manuel Guerra, 1.º de Maio e EB1 Alice Leite):
+7 - Polidesportivos ([nome], 1.º de Maio e EB1 Alice Leite):
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2013/12/252000000/3711037116.pdf)
 

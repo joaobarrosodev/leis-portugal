@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 173/2023
 
-Por ter saído com inexatidão o [Despacho n.º 5188/2022](https://diariodarepublica.pt/dr/detalhe/despacho/5188-2022-182787675), publicado no Diário da República, 2.ª série, n.º 84, de 2 de maio de 2022, a p. 100, retifica-se que onde se lê «414581 CMOR E José Aníbal Caramelo Cavaco 31-03-2022» deve ler-se «414581 CMOR E José Aníbal Caramelo Cavaco 24-09-2022».
+Por ter saído com inexatidão o [Despacho n.º 5188/2022](https://diariodarepublica.pt/dr/detalhe/despacho/5188-2022-182787675), publicado no Diário da República, 2.ª série, n.º 84, de 2 de maio de 2022, a p. 100, retifica-se que onde se lê «[número] [nome] 31-03-2022» deve ler-se «[número] [nome] 24-09-2022».
 
 24 de fevereiro de 2023. - O Superintendente do Pessoal, Aníbal Soares Ribeiro, Vice-Almirante.
 

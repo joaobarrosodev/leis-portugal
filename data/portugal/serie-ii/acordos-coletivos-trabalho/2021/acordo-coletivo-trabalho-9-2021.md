@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Atendendo à especificidades dos serviços que o Município de Lagoa presta aos 
 
 Município de Lagoa (Algarve), representado por Luís António Alves da Encarnação, Presidente da Câmara Municipal de Lagoa (Algarve); e
 
-SINTAP - Sindicato dos Trabalhadores da Administração Pública e das Entidades com Fins Públicos, representado por João Paulos dos Santos Barnabé e Victor Manuel dos Santos Correia, na qualidade de Secretários Nacionais e Mandatários.
+SINTAP - Sindicato dos Trabalhadores da Administração Pública e das Entidades com Fins Públicos, representado por [nome], na qualidade de Secretários Nacionais e Mandatários.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -575,9 +577,9 @@ Pela Associação Sindical:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-João Paulos dos Santos Barnabé, na qualidade de Secretário Nacional e Mandatário do SINTAP e
+[nome], na qualidade de Secretário Nacional e Mandatário do SINTAP e
 
-Victor Manuel dos Santos Correia, na qualidade de Secretário Nacional e Mandatário do SINTAP
+[nome], na qualidade de Secretário Nacional e Mandatário do SINTAP
 
 Depositado em 21 de fevereiro de 2020, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 13/2020, a fl. 19 do livro n.º 3.
 

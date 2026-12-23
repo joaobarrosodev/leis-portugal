@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Luísa Maria Neves Salgueiro, Presidente da Câmara Municipal de Matosinhos torn
 
 Assim, nos termos e para os efeitos do disposto nos artigos 139.º e 140.º do CPA, publica-se em anexo a versão final da alteração ao Regulamento do Programa Municipal de Apoio ao Arrendamento, que entrará em vigor no dia seguinte ao da publicação do presente aviso no Diário da República, podendo ser consultado no site institucional do Município em www.cm-matosinhos.pt, assim como no Boletim Municipal.
 
-Eu, Ana Cristina Freitas Moreira, Diretora do Departamento Jurídico, subscrevi o presente aviso.
+Eu, [nome], Diretora do Departamento Jurídico, subscrevi o presente aviso.
 
 22 de junho de 2023. - A Presidente da Câmara, Dr.ª Luísa Salgueiro.
 

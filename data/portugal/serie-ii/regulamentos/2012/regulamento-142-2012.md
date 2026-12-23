@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,7 +196,7 @@ e) Fornecimento de todos os meios legais de prova que sejam solicitados para apu
 
 f) A tipologia da habitação arrendada ser adequada ao agregado familiar.
 
-g) Não exceder o Valor Máximo de Rendimento mensal previsto na Tabela seguinte, sendo que serão considerados os rendimentos brutos mensais de todos os elementos do agregado familiar, com a exceção para as prestações familiares recebidas ou bolsas de estudo:
+g) Não exceder o Valor [nome] mensal previsto na Tabela seguinte, sendo que serão considerados os rendimentos brutos mensais de todos os elementos do agregado familiar, com a exceção para as prestações familiares recebidas ou bolsas de estudo:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2012/04/073000000/1324613247.pdf)
 

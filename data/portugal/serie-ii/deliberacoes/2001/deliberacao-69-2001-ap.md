@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 69/2001 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 13 de Setembro de 2000 e por despacho do presidente do conselho de administração da Administração Regional de Saúde do Algarve de 22 de Setembro de 2000:
 
-Telma Maria de Arez Varela Cabral, técnica profissional de 1.ª classe do quadro de pessoal do Hospital do Barlavento Algarvio - autorizada a transferência, ao abrigo do disposto no artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para o Hospital de D. Estefânia, com efeitos a 15 de Novembro de 2000.
+[nome], técnica profissional de 1.ª classe do quadro de pessoal do Hospital do Barlavento Algarvio - autorizada a transferência, ao abrigo do disposto no artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para o Hospital de D. Estefânia, com efeitos a 15 de Novembro de 2000.
 
 6 de Dezembro de 2000. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

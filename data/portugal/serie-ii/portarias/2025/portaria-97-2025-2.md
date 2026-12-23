@@ -4,8 +4,7 @@ id: pt:dre:905997291:por
 title: Portaria n.º 97/2025/2
 short_title: null
 summary: Autoriza o Centro de Formação Profissional da Indústria de Cortiça a realizar a despesa e a assumir os encargos plurianuais
-  relativos à celebração do contrato da empreitada para construção de edifício complementar designado Edifício CCC ― Cork
-  Competences Centre.
+  relativos à celebração do contrato da empreitada para construção de edifício complementar designado Edifício CCC ― [nome].
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -36,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,11 +144,11 @@ Considerando que, ao abrigo do [Decreto-Lei n.º 165/85](https://diariodarepubli
 
 Considerando a assinatura da Carta de Compromisso entre o IEFP, I. P., e o CINCORK e subsequentes Adendas, consubstancia a firme e solene intenção das partes desenvolverem os esforços necessários para darem execução às obrigações emergentes para o IEFP, I. P., do contrato de financiamento celebrado, em 7 de setembro de 2021, com a EMRP, atinente à consecução do Investimento RE-C06-i01: «Modernização da oferta e dos estabelecimentos de ensino e da formação profissional - Subinvestimento Modernização da Formação Profissional», tendo em vista a modernização da oferta formativa, a construção, requalificação e o reequipamento das instalações onde o CINCORK desenvolve ações de formação profissional;
 
-Considerando que o CINCORK pretende dar início ao procedimento contratual que tem por objeto a contratação de empreitada, com vista à construção de edifício complementar designado Edifício CCC - Cork Competences Centre, no âmbito do PRR, através de concurso público sem publicação no Jornal Oficial da União Europeia (JOUE), para empreitada de obra pública, nos termos da alínea b) do artigo 19.º do Código dos Contratos Públicos (CCP), aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua atual redação;
+Considerando que o CINCORK pretende dar início ao procedimento contratual que tem por objeto a contratação de empreitada, com vista à construção de edifício complementar designado Edifício CCC - [nome], no âmbito do PRR, através de concurso público sem publicação no Jornal Oficial da União Europeia (JOUE), para empreitada de obra pública, nos termos da alínea b) do artigo 19.º do Código dos Contratos Públicos (CCP), aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua atual redação;
 
 Considerando que o procedimento em causa se enquadra no setor do Investimento RE-C06-i01: «Modernização da oferta e dos estabelecimentos de ensino e da formação profissional - Subinvestimento Modernização da Formação Profissional»;
 
-Considerando que o concurso público para contratação da empreitada, com vista à construção de edifício complementar designado Edifício CCC - Cork Competences Centre, terá execução em ano diferente ao do desenvolvimento do procedimento pré-contratual, com o prazo de execução de 425 dias, e com um preço base de € 5 200 000,00 (cinco milhões e duzentos mil euros), a que acresce o IVA à taxa legal em vigor;
+Considerando que o concurso público para contratação da empreitada, com vista à construção de edifício complementar designado Edifício CCC - [nome], terá execução em ano diferente ao do desenvolvimento do procedimento pré-contratual, com o prazo de execução de 425 dias, e com um preço base de € 5 200 000,00 (cinco milhões e duzentos mil euros), a que acresce o IVA à taxa legal em vigor;
 
 Considerando que estamos perante a autorização de despesa cuja competência é do membro do Governo responsável pela área setorial, nos termos da alínea b) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 53-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-b-2021-165721068), de 23 de junho, na sua atual redação, que estabelece o regime excecional de execução orçamental e de simplificação de procedimentos dos projetos aprovados no âmbito do PRR, por se tratar de despesa inferior a € 10 000 000,00;
 
@@ -159,7 +160,7 @@ Considerando ainda que, nos termos do n.º 3 do artigo 6.º do [Decreto-Lei n.º
 
 Assim, manda o Governo, pelo Secretário de Estado do Trabalho, no uso de competência delegada pela Ministra do Trabalho, Solidariedade e Segurança Social, através do [Despacho n.º 5948/2024](https://diariodarepublica.pt/dr/detalhe/despacho/5948-2024-867194121), de 20 de maio, publicado no Diário da República, 2.ª série, n.º 102, de 27 de maio, ao abrigo do disposto na alínea b) do n.º 1 e no n.º 2 do artigo 5.º e do artigo 6.º, ambos do [Decreto-Lei n.º 53-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-b-2021-165721068), de 23 de junho, na sua atual redação, dos artigos 44.º a 47.º do Código do Procedimento Administrativo e do artigo 109.º do Código de Contratos Públicos, o seguinte:
 
-1 - Fica o Centro de Formação Profissional da Indústria de Cortiça (CINCORK) autorizado a assumir o encargo até ao montante máximo global de € 5 200 000,00 (cinco milhões e duzentos mil euros), a que acresce o IVA à taxa legal em vigor, com vista à celebração do contrato da empreitada, para construção de edifício complementar designado Edifício CCC - Cork Competences Centre, no âmbito do Plano de Recuperação e Resiliência (PRR), assumindo nos anos de 2025 e 2026 os encargos plurianuais deste contrato, repartidos da seguinte forma:
+1 - Fica o Centro de Formação Profissional da Indústria de Cortiça (CINCORK) autorizado a assumir o encargo até ao montante máximo global de € 5 200 000,00 (cinco milhões e duzentos mil euros), a que acresce o IVA à taxa legal em vigor, com vista à celebração do contrato da empreitada, para construção de edifício complementar designado Edifício CCC - [nome], no âmbito do Plano de Recuperação e Resiliência (PRR), assumindo nos anos de 2025 e 2026 os encargos plurianuais deste contrato, repartidos da seguinte forma:
 
 a) Ano de 2025: € 3 640 000,00 (a que acresce o IVA à taxa legal em vigor);
 
@@ -169,7 +170,7 @@ b) Ano de 2026: € 1 560 000,00 (a que acresce o IVA à taxa legal em vigor).
 
 3 - Os encargos decorrentes da execução dos procedimentos referidos no n.º 1 são exclusivamente financiados por verbas do Plano de Recuperação e Resiliência, inscritas e a inscrever no orçamento do CINCORK, nos termos da Carta de Compromisso firmada entre o Instituto de Emprego e Formação Profissional, I. P. (IEFP, I. P.) e o CINCORK.
 
-4 - Delego no conselho de administração do CINCORK a competência para a prática de todos os atos relativos à empreitada para construção de edifício complementar designado Edifício CCC - Cork Competences Center, incluindo as relativas à execução contratual, até à sua conclusão, incluindo para a outorga do contrato e demais formalidades inerentes à sua execução.
+4 - Delego no conselho de administração do CINCORK a competência para a prática de todos os atos relativos à empreitada para construção de edifício complementar designado Edifício CCC - [nome], incluindo as relativas à execução contratual, até à sua conclusão, incluindo para a outorga do contrato e demais formalidades inerentes à sua execução.
 
 5 - A presente portaria entra em vigor no dia seguinte ao da sua assinatura.
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -779,7 +781,7 @@ c) Documento comprovativo da classificação final do ensino secundário ou habi
 
 d) Documento comprovativo das classificações obtidas nos exames finais nacionais correspondentes às provas de ingresso exigidas, quando aplicável;
 
-e) Ficha ENES válida para o ano da candidatura, quando legalmente exigida;
+e) [nome] válida para o ano da candidatura, quando legalmente exigida;
 
 f) Ficha de pré-requisitos, quando exigível;
 

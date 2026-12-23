@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,27 +96,27 @@ Consciente do papel estruturante do Município no nosso concelho, na região do 
 
 Com o intuito de estimular a investigação científica específica e cientes dos benefícios e do impacto que estes estudos conseguem ter na população e, em primeira análise, em todos os Lousadenses, o Município de Lousada pretende conceber um prémio académico na área da Saúde, sob forma de contributo financeiro, que terá como objetivo subsidiar a I&D.
 
-Esta distinção académica é denominada “Prémio Dr. Mário Fonseca” em homenagem ao ilustre Médico Lousadense, reconhecido como “Médico do Povo” que dedicou toda a sua vida à medicina e ao apoio clínico dos mais desfavorecidos.
+Esta distinção académica é denominada “Prémio Dr. Mário [nome]” em homenagem ao ilustre Médico Lousadense, reconhecido como “Médico do Povo” que dedicou toda a sua vida à medicina e ao apoio clínico dos mais desfavorecidos.
 
-Mário Fonseca (1954-2012) para além de Médico, foi uma figura ímpar na história de Lousada, onde se destacou por ter sido Presidente da Assembleia Municipal de Lousada (1989-2012), Presidente da Assembleia Geral e da Direção da Associação Desportiva de Lousada, Presidente da Assembleia Geral da Associação de Cultura Musical de Lousada, Presidente do Conselho Fiscal da Associação Humanitária dos Bombeiros Voluntários, Professor no Colégio Eça de Queirós e Diretor do Jornal Terras do Vale do Sousa, entre outros cargos de relevância na sociedade Lousadense, tendo falecido em 2012 vítima de doença oncológica.
+[nome] (1954-2012) para além de Médico, foi uma figura ímpar na história de Lousada, onde se destacou por ter sido Presidente da Assembleia Municipal de Lousada (1989-2012), Presidente da Assembleia Geral e da Direção da Associação Desportiva de Lousada, Presidente da Assembleia Geral da Associação de Cultura Musical de Lousada, Presidente do Conselho Fiscal da Associação Humanitária dos Bombeiros Voluntários, Professor no Colégio Eça de Queirós e Diretor do Jornal Terras do Vale do Sousa, entre outros cargos de relevância na sociedade Lousadense, tendo falecido em 2012 vítima de doença oncológica.
 
-Assim, em coerência com o supracitado, é instituído, através do disposto no presente regulamento, o Prémio Dr. Mário Fonseca.
+Assim, em coerência com o supracitado, é instituído, através do disposto no presente regulamento, o Prémio Dr. Mário [nome].
 
 ###### Artigo 1.º — Objeto e âmbito
 
-O presente regulamento tem por objetivo a definição das regras de análise e seleção do projeto de I&D para a atribuição do Prémio Dr. Mário Fonseca.
+O presente regulamento tem por objetivo a definição das regras de análise e seleção do projeto de I&D para a atribuição do Prémio Dr. Mário [nome].
 
 ###### Artigo 2.º — Organização e funcionamento
 
-1 - O Prémio Dr. Mário Fonseca é promovido e organizado pelo Município de Lousada, admitindo-se a participação, colaboração e financiamento de outras entidades parceiras.
+1 - O Prémio Dr. Mário [nome] é promovido e organizado pelo Município de Lousada, admitindo-se a participação, colaboração e financiamento de outras entidades parceiras.
 
 2 - Cabe ao Município de Lousada a gestão do processo e fazer cumprir o presente regulamento, podendo este ser alterado quando assim se justificar.
 
 ###### Artigo 3.º — Entidades Parceiras
 
-1 - Colaboram na atribuição do Prémio Dr. Mário Fonseca diversas entidades parceiras que tem como missão prestar apoio técnico, divulgar e promover esta iniciativa.
+1 - Colaboram na atribuição do Prémio Dr. Mário [nome] diversas entidades parceiras que tem como missão prestar apoio técnico, divulgar e promover esta iniciativa.
 
-2 - Dada a sua reconhecida competência técnica e relevância institucional, são consideradas entidades parceiras do prémio Dr. Mário Fonseca:
+2 - Dada a sua reconhecida competência técnica e relevância institucional, são consideradas entidades parceiras do prémio Dr. [nome]:
 
 a) Instituto de Biomedicina (iBiMED) - Universidade de Aveiro.
 
@@ -138,7 +140,7 @@ g) Ordem dos Médicos.
 
 ###### Artigo 4.º — Objetivos
 
-1 - São objetivos do Prémio Dr. Mário Fonseca:
+1 - São objetivos do Prémio Dr. Mário [nome]:
 
 a) Premiar projetos de I&D na área das Ciências da Saúde que possam promover uma melhoria substancial do conhecimento científico no combate eficaz a diversas patologias.
 
@@ -150,7 +152,7 @@ d) Distinguir a qualidade dos trabalhos levados a cabo pelos investigadores, pre
 
 ###### Artigo 5.º — Candidatos Elegíveis
 
-1 - Podem candidatar-se ao Prémio Dr. Mário Fonseca, cidadãos portugueses que sejam Investigadores Júnior.
+1 - Podem candidatar-se ao Prémio Dr. Mário [nome], cidadãos portugueses que sejam Investigadores Júnior.
 
 a) É considerado investigador(a) Júnior o(a) candidato(a) que tenha completado o doutoramento há menos de 10 anos à data de abertura do concurso.
 
@@ -162,7 +164,7 @@ a) É considerado investigador(a) Júnior o(a) candidato(a) que tenha completado
 
 ###### Artigo 6.º — Requisitos das Candidaturas
 
-1 - As candidaturas a submeter no âmbito do Prémio Dr. Mário Fonseca devem cumprir os seguintes requisitos:
+1 - As candidaturas a submeter no âmbito do Prémio Dr. Mário [nome] devem cumprir os seguintes requisitos:
 
 a) Ter como objeto um Projeto de Investigação na área das Ciências da Saúde com um prazo de execução de um ano.
 
@@ -180,15 +182,15 @@ c) Corresponder a Projetos de Investigação delineados pelo Candidato, não vio
 
 2 - O candidato apresenta um relatório financeiro intermédio, com as despesas realizadas até ao 6.º mês e um relatório financeiro final (12.º mês) contendo a globalidade das despesas efetuadas em todo o período de vigência deste prémio e respetivos documentos justificativos.
 
-###### Artigo 8.º — Financiamento e Valor do Prémio Dr. Mário Fonseca
+###### Artigo 8.º — Financiamento e Valor do Prémio Dr. Mário [nome]
 
 1 - O Município de Lousada contribui com o valor-base até 10 000 (dez mil) euros para o financiamento desta Bolsa de Investigação.
 
-2 - Com o objetivo de aproximar a comunidade científica, local e empresarial, as empresas, instituições ou pessoas em nome individual podem promover a investigação, através contributos financeiros para o Prémio Dr. Mário Fonseca, tornando-se entidades parceiras mediante o exposto no n.º 4 do artigo 3.º
+2 - Com o objetivo de aproximar a comunidade científica, local e empresarial, as empresas, instituições ou pessoas em nome individual podem promover a investigação, através contributos financeiros para o Prémio Dr. Mário [nome], tornando-se entidades parceiras mediante o exposto no n.º 4 do artigo 3.º
 
-3 - Os valores a atribuir em cada edição do Prémio Dr. Mário Fonseca são anualmente revistos e podem ser superiores ao valor-base assegurado pelo Município de Lousada (10 000€) em função da existência de entidades parceiras financiadoras. Os valores a atribuir em cada edição são anunciados aquando do anúncio de abertura das candidaturas.
+3 - Os valores a atribuir em cada edição do Prémio Dr. Mário [nome] são anualmente revistos e podem ser superiores ao valor-base assegurado pelo Município de Lousada (10 000€) em função da existência de entidades parceiras financiadoras. Os valores a atribuir em cada edição são anunciados aquando do anúncio de abertura das candidaturas.
 
-4 - O valor do Prémio Dr. Mário Fonseca será atribuído nas seguintes condições:
+4 - O valor do Prémio Dr. Mário [nome] será atribuído nas seguintes condições:
 
 a) 75 % transferidos no início do projeto (até 60 dias após o anúncio do vencedor).
 
@@ -200,7 +202,7 @@ d) Caso os relatórios financeiros apresentados não estejam de acordo com as de
 
 ###### Artigo 9.º — Constituição de Júri
 
-1 - As candidaturas ao Prémio Dr. Mário Fonseca serão avaliadas por um júri de reconhecida capacidade técnica e científica a quem compete a escolher a candidatura vencedora.
+1 - As candidaturas ao Prémio Dr. Mário [nome] serão avaliadas por um júri de reconhecida capacidade técnica e científica a quem compete a escolher a candidatura vencedora.
 
 2 - O Júri é composto por representantes das seguintes instituições:
 
@@ -226,17 +228,17 @@ f) Instituto Português de Oncologia do Porto Francisco Gentil, IPO-Porto.
 
 7 - O júri, após analisar e decidir a candidatura vencedora, elabora uma ata com os elementos que sustentaram a classificação proposta, devidamente assinada pelos seus membros.
 
-8 - O Município de Lousada reserva-se o direito de não atribuir o referido Prémio Dr. Mário Fonseca caso o júri não reconheça mérito suficiente às candidaturas.
+8 - O Município de Lousada reserva-se o direito de não atribuir o referido Prémio Dr. Mário [nome] caso o júri não reconheça mérito suficiente às candidaturas.
 
 ###### Artigo 10.º — Apresentação de Candidaturas e Condições de Elegibilidade
 
-1 - As candidaturas ao Prémio Dr. Mário Fonseca estarão abertas em data a anunciar previamente pelo período de 30 dias, sendo que a divulgação e publicitação será da responsabilidade do Município de Lousada.
+1 - As candidaturas ao Prémio Dr. Mário [nome] estarão abertas em data a anunciar previamente pelo período de 30 dias, sendo que a divulgação e publicitação será da responsabilidade do Município de Lousada.
 
 2 - São elegíveis todos os investigadores que cumpram com os critérios previstos no artigo 5.º e que apresentem um projeto de investigação na área da saúde, a desenvolver no âmbito de uma equipa de investigação reconhecida pelo Júri.
 
 3 - A Candidatura é da responsabilidade do primeiro proponente e só poderá ser submetida pelo próprio.
 
-4 - As candidaturas ao Prémio Dr. Mário Fonseca deverão ser submetidas, em formulário disponibilizado no site www.cm-lousada.pt dentro do prazo estabelecido aquando do anúncio do referido prémio, devendo conter:
+4 - As candidaturas ao Prémio Dr. Mário [nome] deverão ser submetidas, em formulário disponibilizado no site www.cm-lousada.pt dentro do prazo estabelecido aquando do anúncio do referido prémio, devendo conter:
 
 a) Projeto de Investigação com um máximo de 5 páginas (em Inglês), devidamente especificado, descrevendo as bases científicas do trabalho, métodos, objetivos e possíveis resultados esperados, nomeadamente:
 
@@ -292,7 +294,7 @@ d) Apresentar relatórios financeiros descritos no artigo 7.º
 
 e) Apresentar um relatório científico final do Projeto de Investigação.
 
-f) Fazer referência ao Prémio Dr. Mário Fonseca, Município de Lousada e a todas as entidades parceiras financiadoras (se existirem) nas publicações sobre o tema em causa ou outras formas de apresentação pública.
+f) Fazer referência ao Prémio Dr. Mário [nome], Município de Lousada e a todas as entidades parceiras financiadoras (se existirem) nas publicações sobre o tema em causa ou outras formas de apresentação pública.
 
 2 - A não apresentação dos relatórios leva à suspensão do programa de financiamento e a sua não conclusão obriga à devolução de todo o montante anteriormente financiado.
 
@@ -306,7 +308,7 @@ f) Fazer referência ao Prémio Dr. Mário Fonseca, Município de Lousada e a to
 
 ###### Artigo 14.º — Recolha e Utilização de Dados e Imagens
 
-Ao submeterem os seus dados ou tomando parte de qualquer evento organizado no âmbito deste Prémio Dr. Mário Fonseca ou de qualquer atividade que seja abrangida por este regulamento, os participantes concordam com o uso dos seus dados e imagem para fins de divulgação.
+Ao submeterem os seus dados ou tomando parte de qualquer evento organizado no âmbito deste Prémio Dr. Mário [nome] ou de qualquer atividade que seja abrangida por este regulamento, os participantes concordam com o uso dos seus dados e imagem para fins de divulgação.
 
 ###### Artigo 15.º — Disposições Finais
 

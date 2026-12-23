@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ O Fundo Ambiental (FA), criado pelo [Decreto-Lei n.º 42-A/2016](https://diariod
 
 A [Resolução do Conselho de Ministros n.º 73-B/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/73-b-2022-200360506), de 29 de agosto, declarou, pelo período de um ano, a situação de calamidade nos concelhos do Parque Natural da Serra da Estrela (PNSE), para efeitos de reposição da normalidade na respetiva área geográfica, em consequência dos danos causados pelos incêndios rurais registados no mês de agosto de 2022.
 
-O Governo reconheceu a necessidade de declarar a situação de calamidade no PNSE, atendendo em especial à dimensão e aos prejuízos da área ardida, aos municípios afetados e ao facto de o PNSE ser uma área protegida de âmbito nacional e um geopark mundial, o que exige a priorização ao nível do restauro dos habitats naturais afetados, da recuperação dos valores naturais e paisagísticos e a aplicação de medidas de resposta concreta face às perdas identificadas, valores esses que são, também, determinantes para salvaguardar a paisagem classificada do Estrela Geopark Mundial da UNESCO.
+O Governo reconheceu a necessidade de declarar a situação de calamidade no PNSE, atendendo em especial à dimensão e aos prejuízos da área ardida, aos municípios afetados e ao facto de o PNSE ser uma área protegida de âmbito nacional e um geopark mundial, o que exige a priorização ao nível do restauro dos habitats naturais afetados, da recuperação dos valores naturais e paisagísticos e a aplicação de medidas de resposta concreta face às perdas identificadas, valores esses que são, também, determinantes para salvaguardar a paisagem classificada do [nome].
 
 Neste sentido, a Resolução de Conselho de Ministros n.º 83/2022 aprova medidas em consequência dos danos causados pelos incêndios florestais no Parque Natural da Serra da Estrela e determina a elaboração de um Programa de Revitalização do Parque Natural da Serra da Estrela (PRPNSE), incluindo, em algumas medidas, todo o território da Comunidade Intermunicipal das Beiras e Serra da Estrela, tendo em vista o desenvolvimento económico e social da região.
 

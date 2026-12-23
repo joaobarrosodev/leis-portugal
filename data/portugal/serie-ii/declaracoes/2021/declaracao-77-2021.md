@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -908,7 +910,7 @@ CIS - 0,20.
 
 ###### Artigo 35.º — Zona de expansão mista (ZEM)
 
-À ZEM correspondem os espaços que, pela sua infraestruturação atual e inserção nas áreas já edificadas, se podem considerar como preenchimento de espaços intersticiais e que, não afetando áreas integrantes da RAN e da REN, possam ser considerados como potencial expansão da ZM.
+À ZEM correspondem os espaços que, pela sua infraestruturação atual e inserção nas áreas já edificadas, se podem considerar como preenchimento de espaços intersticiais e que, não afetando áreas integrantes da [nome], possam ser considerados como potencial expansão da ZM.
 
 1 - A esta zona aplicar-se-á, para efeitos de definição dos respetivos parâmetros urbanísticos, o disposto no n.º 4 do artigo 29.º e no n.º 2 do artigo 34.º do presente Regulamento.
 

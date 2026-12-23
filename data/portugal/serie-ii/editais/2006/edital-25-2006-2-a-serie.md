@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,18 +174,18 @@ Adequação do currículo para se integrar nos projectos de intervenção e inve
 
 16 - A composição do júri, aprovada pelo conselho científico da Escola Superior de Tecnologia da Saúde de Lisboa em 14 de Setembro de 2005, é a seguinte:
 
-Presidente - Professor-coordenador Nuno José Coelho Gomes Teixeira, da Escola Superior de Tecnologia da Saúde de Lisboa.
+Presidente - Professor-coordenador [nome], da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 Vogais efectivos:
 
-Professora-coordenadora Gilda Cristina Van-Zeller Cabral Ribeiro da Cunha, da Escola Superior de Tecnologia da Saúde de Lisboa.
+Professora-coordenadora [nome], da Escola Superior de Tecnologia da Saúde de Lisboa.
 
-Professor auxiliar com agregação Luís Filipe dos Santos Garcia Peralta, da Faculdade de Ciências da Universidade de Lisboa.
+Professor auxiliar com agregação [nome], da Faculdade de Ciências da Universidade de Lisboa.
 
 Vogais suplentes:
 
-Professor-coordenador (equiparado) Carlos Manuel Sousa de Oliveira, da Escola Superior de Tecnologia da Saúde de Lisboa.
+Professor-coordenador (equiparado) [nome], da Escola Superior de Tecnologia da Saúde de Lisboa.
 
-Professor-coordenador (equiparado) António Manuel Silva Nazaré Falcão, da Escola Superior de Tecnologia da Saúde de Lisboa.
+Professor-coordenador (equiparado) [nome], da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 29 de Dezembro de 2005. - O Presidente do Conselho Directivo, Manuel de Almeida Correia.

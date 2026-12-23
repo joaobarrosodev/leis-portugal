@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Designação e posse
 
-Ao abrigo das disposições conjugadas nos artigos 21.º, n.º 5 e 24.º n.º 2 do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, designo para Subdirectora a Professora Titular Maria Margarida Marinheira Dias Cascarejo e para adjuntos, a Professora Titular Celina Maria Marinheira Dia Fernandes Pinto e os Professores do Quadro, Alice Manuela Curralo Aragão e Luís Manuel Rodrigues Cardoso, com efeitos a 4 de Junho de 2009, por um período de 4 anos.
+Ao abrigo das disposições conjugadas nos artigos 21.º, n.º 5 e 24.º n.º 2 do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, designo para Subdirectora a Professora Titular [nome] e para adjuntos, a Professora Titular [nome] e os Professores do Quadro, [nome], com efeitos a 4 de Junho de 2009, por um período de 4 anos.
 
 18 de Junho de 2009. - O Director, António Manuel Santos D'Almeida Magalhães.
 

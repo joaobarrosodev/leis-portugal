@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 745/2005 - AP. - Por deliberação do conselho de administra�
 
 Ratificada a celebração dos contratos de trabalho a termo resolutivo certo, celebrados pelo período de três meses, com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, em regime de trinta e cinco horas semanais, das seguintes enfermeiras do Centro de Saúde de Soares dos Reis e Oliveira do Douro:
 
-Diana Raquel Telo Costa Bastos - com início em 1 de Setembro de 2004 na Unidade de Soares dos Reis.
+[nome] - com início em 1 de Setembro de 2004 na Unidade de Soares dos Reis.
 
-Liliana Maria Sousa Ricardo - com início em 30 de Agosto de 2004 na Unidade de Oliveira do Douro.
+[nome] - com início em 30 de Agosto de 2004 na Unidade de Oliveira do Douro.
 
 10 de Fevereiro de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

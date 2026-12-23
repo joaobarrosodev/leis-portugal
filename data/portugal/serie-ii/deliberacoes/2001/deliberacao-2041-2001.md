@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Deliberação n.º 2041/2001
 
-Deliberação n.º 2041/2001. - A firma Asta Médica - Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Selvigon, supositório, 10 mg, concedida em 18 de Agosto de 1986, consubstanciada na autorização com o registo n.º 9115303.
+Deliberação n.º 2041/2001. - A firma [nome] - Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Selvigon, supositório, 10 mg, concedida em 18 de Agosto de 1986, consubstanciada na autorização com o registo n.º [número].
 
-A firma Asta Médica - Produtos Farmacêuticos, Lda., submeteu ao INFARMED em 20 de Março de 2001 um pedido de revogação da AIM, o qual foi cancelado a pedido da firma em 29 de Março de 2001.
+A firma [nome] - Produtos Farmacêuticos, Lda., submeteu ao INFARMED em 20 de Março de 2001 um pedido de revogação da AIM, o qual foi cancelado a pedido da firma em 29 de Março de 2001.
 
 Assim, nos termos do n.º 1 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a sua deliberação de 13 de Agosto de 2001, com efeitos repristinatórios da AIM do medicamento Selvigon, supositório, 10 mg, consubstanciada no registo n.º 9115303.
 

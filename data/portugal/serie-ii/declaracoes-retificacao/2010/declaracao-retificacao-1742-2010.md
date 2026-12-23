@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1075246:por
 title: Declaração de Rectificação n.º 1742/2010
 short_title: null
-summary: Rectificação da classificação final de Araceli Vasquez Vasquez, publicada no Diário da República, 2.ª série, n.º
-  71, de 12 de Abril de 2005
+summary: Rectificação da classificação final de [nome], publicada no Diário da República, 2.ª série, n.º 71, de 12 de Abril
+  de 2005
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1742/2010
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 71, de 12 de Abril de 2005, a p. 5889, o despacho n.º 7805/2005, rectifica-se que onde se lê «Doutora Araceli Vazquez Vazquez, interna do internato complementar de anestesiologia - homologada a classificação final [...] com a classificação de 19 valores» deve ler-se «Doutora Araceli Vazquez Vazquez, interna do internato complementar de anestesiologia - homologada a classificação final [...] com a classificação de 18,7 valores».
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 71, de 12 de Abril de 2005, a p. 5889, o despacho n.º 7805/2005, rectifica-se que onde se lê «Doutora [nome], interna do internato complementar de anestesiologia - homologada a classificação final [...] com a classificação de 19 valores» deve ler-se «Doutora [nome], interna do internato complementar de anestesiologia - homologada a classificação final [...] com a classificação de 18,7 valores».
 
 (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 

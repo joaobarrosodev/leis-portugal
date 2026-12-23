@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -473,7 +475,7 @@ Com a entrada em vigor do presente regulamento, são revogadas todas as normas p
 | 4.3 | Loja n.º 8, com uma área de 33,25 m2, por mês | 379,28 | NS |
 | 4.4 | Loja para restauração, com uma área útil de 80,00 m2, por mês | 912,32 | NS |
 | 4.5 | Espaço armazém, com uma área de 12,40 m2, por mês | 45,51 | NS |
-| 5. | Festas de Sr. Jesus dos Navegantes Paço de Arcos e Festas de N.ª Sra. das Dores de Laveiras - Feiras |  |  |
+| 5. | Festas de Sr. [nome] de N.ª Sra. das Dores de Laveiras - Feiras |  |  |
 | 5.1 | Feira - Anexo A | A | NS |
 | 5.2 | Feira - Anexo B | B | NS |
 |  | Estão isentos do pagamento das taxas previstas neste regulamento: a) As pessoas coletivas de utilidade pública administrativa; b) As instituições particulares de solidariedade social e entidades anexas, bem como as pessoas coletivas àquelas legalmente equiparadas; c) As pessoas coletivas de mera utilidade pública que prossigam, exclusiva ou predominantemente, fins científicos ou culturais, de caridade, assistência, beneficência, solidariedade social ou defesa do meio ambiente que beneficiem de isenção do IRC nos termos do artigo 10.º do respetivo Código. |  |  |
@@ -500,7 +502,7 @@ IVA: NS - Não sujeito; I - Isento; ORÇ. - Mediante Orçamento
 
 Em conformidade com a Deliberação n.º 184/2024, a presente tabela de Taxas entra em vigor após publicação no Diário da República
 
-|  | ANEXO A - Festas de Sr. Jesus dos Navegantes Paço de Arcos |  |  |
+|  | ANEXO A - Festas de Sr. [nome] Paço de Arcos |  |  |
 | --- | --- | --- | --- |
 | 5. |  |  |  |
 | 5.1 | Equipamentos |  |  |
@@ -962,7 +964,7 @@ Taxas a aplicar:
 
 *Atualização prevista no Diário da República, 2.ª série, [Aviso n.º 23099/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/23099-2024-891337617) de 18 de outubro
 
-5 - Feiras das Festas do Senhor Jesus dos Navegantes de Paço de Arcos e Festas de N.ª Senhora das Dores de Laveiras, de Caxias
+5 - Feiras das Festas do Senhor [nome] de N.ª Senhora das Dores de Laveiras, de Caxias
 
 Elaboração do Processo
 
@@ -995,7 +997,7 @@ Taxa a aplicar: 14,25 €
 
 Taxas a aplicar para ocupação dos espaços de Feira:
 
-•5.1 - Feira das Festas de Paço de Arcos - anexo A
+•5.1 - Feira das Festas de [nome] - anexo A
 
 •5.2 - Feira das Festas de Laveiras - Caxias - anexo B
 

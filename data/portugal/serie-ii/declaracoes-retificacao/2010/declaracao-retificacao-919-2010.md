@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 919/2010
 
-Tendo sido publicado com redacção incorrecta, rectifica-se o aviso n.º 8007/2010, inserto no Diário da República, 2.ª série, n.º 77, de 21 de Abril de 2010. Assim, rectifica-se que onde se lê «autorizada a mobilidade interna» deve ler-se «autorizada a mobilidade interna, na modalidade intercarreiras, nos termos do n.º 3 do artigo 60.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, do colaborador Carlos Manuel da Silva Farto Gonçalves, titular da categoria de assistente técnico, para exercer funções inerentes à categoria de técnico superior, com efeitos desde 1 de Abril de 2010, pelo prazo de um ano.
+Tendo sido publicado com redacção incorrecta, rectifica-se o aviso n.º 8007/2010, inserto no Diário da República, 2.ª série, n.º 77, de 21 de Abril de 2010. Assim, rectifica-se que onde se lê «autorizada a mobilidade interna» deve ler-se «autorizada a mobilidade interna, na modalidade intercarreiras, nos termos do n.º 3 do artigo 60.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, do colaborador [nome], titular da categoria de assistente técnico, para exercer funções inerentes à categoria de técnico superior, com efeitos desde 1 de Abril de 2010, pelo prazo de um ano.
 
 Nos termos do n.º 3 do artigo 62.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, durante o período em que se encontra em regime de mobilidade, o trabalhador é remunerado pela 2.ª posição remuneratória da categoria de técnico superior, nível 15, a que corresponde o montante mensal de (euro)1201,48.»
 

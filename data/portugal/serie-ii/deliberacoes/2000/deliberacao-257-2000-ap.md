@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 257/2000 - AP. - Por deliberação do conselho de administração desta Maternidade de 3 de Janeiro de 2000, proferida por competência própria:
 
-Ana Luísa da Silva Marques Fontes Nunes Marques, assistente de radiologia, escalão 3, índice 133, do NSR da carreira médica hospitalar, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente graduada de radiologia, escalão 1, índice 143, do NSR, do mesmo quadro de pessoal, precedendo concurso de habilitação ao grau de consultor de radiologia, no qual ficou aprovada, conforme publicação inserta no Diário da República, 2.ª série, n.º 233, de 6 de Outubro de 1999, com efeitos reportados a 24 de Junho de 1999.
+[nome], assistente de radiologia, escalão 3, índice 133, do NSR da carreira médica hospitalar, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente graduada de radiologia, escalão 1, índice 143, do NSR, do mesmo quadro de pessoal, precedendo concurso de habilitação ao grau de consultor de radiologia, no qual ficou aprovada, conforme publicação inserta no Diário da República, 2.ª série, n.º 233, de 6 de Outubro de 1999, com efeitos reportados a 24 de Junho de 1999.
 
-Maria Inês da Silveira Reis Moreira Simões, assistente de radiologia, escalão 4, índice 138, do NSR da carreira médica hospitalar, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente graduada de radiologia, escalão 1, índice 143, do NSR, do mesmo quadro de pessoal, precedendo concurso de habilitação ao grau de consultor de radiologia, no qual ficou aprovada, conforme publicação inserta no Diário da República, 2.ª série, n.º 233, de 6 de Outubro de 1999, com efeitos reportados a 24 de Junho de 1999.
+[nome], assistente de radiologia, escalão 4, índice 138, do NSR da carreira médica hospitalar, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente graduada de radiologia, escalão 1, índice 143, do NSR, do mesmo quadro de pessoal, precedendo concurso de habilitação ao grau de consultor de radiologia, no qual ficou aprovada, conforme publicação inserta no Diário da República, 2.ª série, n.º 233, de 6 de Outubro de 1999, com efeitos reportados a 24 de Junho de 1999.
 
 5 de Janeiro de 2000. - O Administrador-Delegado, Leonel Rodrigues.

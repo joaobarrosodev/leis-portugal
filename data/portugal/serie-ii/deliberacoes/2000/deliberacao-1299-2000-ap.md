@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1299/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 14 de Junho de 2000:
 
-Maria Natália Marques Ribeiro Guerra, chefe de secção, do quadro do Hospital de D. Estefânia - nomeada chefe de repartição, por urgente conveniência de serviço, escalão 1, índice 460, com efeitos a 1 de Julho de 2000, em regime de substituição, nos termos do artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do artigo 21.º da [Lei n.º 44/99](https://diariodarepublica.pt/dr/detalhe/lei/44-1999-308514), de 22 de Junho. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], chefe de secção, do quadro do Hospital de D. Estefânia - nomeada chefe de repartição, por urgente conveniência de serviço, escalão 1, índice 460, com efeitos a 1 de Julho de 2000, em regime de substituição, nos termos do artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do artigo 21.º da [Lei n.º 44/99](https://diariodarepublica.pt/dr/detalhe/lei/44-1999-308514), de 22 de Junho. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 17 de Julho de 2000. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

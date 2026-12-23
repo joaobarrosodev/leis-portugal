@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2581185:por
 title: Portaria n.º 529/2012
 short_title: null
-summary: Nomeação do sargento-chefe MAT Eusébio Jácome Martins em substituição do sargento-mor ABAST Ernesto da Conceição
-  Bernardo Coelho
+summary: Nomeação do sargento-chefe [nome] em substituição do sargento-mor ABAST [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +109,7 @@ validation:
 
 # Portaria n.º 529/2012
 
-Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 7.º, 8.º e 9.º e do n.º 1 do artigo 10.º, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, e pela [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de dezembro, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de novembro, com a nova redação que lhe foi dada pelas Portarias n.os [1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de novembro, e [743/2004](https://diariodarepublica.pt/dr/detalhe/portaria/743-2004-517596), de 30 de junho, nomear o sargento-chefe MAT (08416784) Eusébio Jácome Martins para o cargo amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixada de Portugal em Luanda, República de Angola, em substituição do sargento-mor ABAST (029300-J) Ernesto da Conceição Bernardo Coelho, que fica exonerado do referido cargo pela presente portaria na data em que o militar agora nomeado assuma funções.
+Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 7.º, 8.º e 9.º e do n.º 1 do artigo 10.º, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, e pela [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de dezembro, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de novembro, com a nova redação que lhe foi dada pelas Portarias n.os [1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de novembro, e [743/2004](https://diariodarepublica.pt/dr/detalhe/portaria/743-2004-517596), de 30 de junho, nomear o sargento-chefe MAT ([número]) [nome] para o cargo amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixada de Portugal em Luanda, República de Angola, em substituição do sargento-mor ABAST ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o militar agora nomeado assuma funções.
 
 Nos termos do n.º 1 do artigo 10.º do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste o decurso normal da mesma.
 

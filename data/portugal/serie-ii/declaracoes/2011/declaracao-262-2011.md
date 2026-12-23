@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho de S. Ex.ª o Ministro da Administração Interna de 28 de Julho de 2011.
 
-Vítor Manuel Guerra Rodrigues, Tenente-Coronel de Inf. n.º 1876005, da Unidade de Apoio Geral/CARI da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha de Mérito Técnico em Prata Dourada com que foi agraciado pela Câmara Municipal da Figueira da Foz.
+[nome], Tenente-Coronel de Inf. n.º 1876005, da Unidade de Apoio Geral/CARI da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha de Mérito Técnico em Prata Dourada com que foi agraciado pela Câmara Municipal da Figueira da Foz.
 
 12 de Setembro de 2011. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, COR INF.
 

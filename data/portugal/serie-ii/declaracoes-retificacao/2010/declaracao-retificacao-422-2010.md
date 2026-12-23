@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 422/2010
 
-Procede-se à rectificação do aviso n.º 3587/2010 no sentido de que onde se lê «contrato por tempo indeterminado» deve ler-se «contrato por tempo determinado, celebrado na categoria de assistente operacional - animador sociocultural, com o trabalhador a seguir mencionado, a partir de 1 de Fevereiro de 2010: Natália Sofia da Silva Gomes - 1.ª posição, 1.º nível remuneratório».
+Procede-se à rectificação do aviso n.º 3587/2010 no sentido de que onde se lê «contrato por tempo indeterminado» deve ler-se «contrato por tempo determinado, celebrado na categoria de assistente operacional - animador sociocultural, com o trabalhador a seguir mencionado, a partir de 1 de Fevereiro de 2010: [nome] - 1.ª posição, 1.º nível remuneratório».
 
 18 de Fevereiro de 2010. - O Presidente da Câmara, Victor Mendes.
 

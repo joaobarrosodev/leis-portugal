@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,9 +122,9 @@ Tendo em vista a concretização da [Lei n.º 50/2018](https://diariodarepublica
 
 Nesse âmbito, de acordo com o artigo 6.º, o Conselho, na sua primeira reunião, elaborou uma proposta de regulamento a submeter à apreciação da Assembleia Municipal, sob proposta da Câmara Municipal.
 
-No uso da competência prevista no artigo 25.º, n.º 2, alínea i) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e no artigo 5.º, n.º 2, alínea i) do Regimento da Assembleia, na 5.ª Sessão Extraordinária da Assembleia Municipal da Maia, os Grupos Municipais CDU - Coligação Democrática Unitária, BE - Bloco de Esquerda e PSD/CDS - Maia em Primeiro e IVNT - Independentes por Vila Nova da Telha e a deputada independente Clara Lemos acordaram introduzir correções e alterações à referida proposta.
+No uso da competência prevista no artigo 25.º, n.º 2, alínea i) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e no artigo 5.º, n.º 2, alínea i) do Regimento da Assembleia, na 5.ª Sessão Extraordinária da Assembleia Municipal da Maia, os Grupos Municipais CDU - Coligação Democrática Unitária, BE - Bloco de Esquerda e PSD/CDS - Maia em Primeiro e IVNT - Independentes por Vila Nova da Telha e a deputada independente [nome] acordaram introduzir correções e alterações à referida proposta.
 
-Na 2.ª Sessão do Conselho Municipal de Segurança do Concelho da Maia, realizada no dia 4 de setembro de 2020, por proposta do Senhor Presidente da Câmara Municipal foi introduzida uma alteração ao artigo 4.º e, nos termos do n.º 2, do artigo 6.º da [Lei n.º 33/98](https://diariodarepublica.pt/dr/detalhe/lei/33-1998-424491), de 18 de julho, na redação introduzida pelo [Decreto-Lei n.º 32/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2019-120454166), de 4 de março, foi emitido parecer favorável, por maioria, quer àquela alteração, quer às correções e alterações introduzidas na 5.ª Sessão Extraordinária da Assembleia Municipal da Maia pelos Grupos Municipais CDU - Coligação Democrática Unitária, BE - Bloco de Esquerda e PSD/CDS - Maia em Primeiro e IVNT - Independentes por Vila Nova da Telha e a deputada independente Clara Lemos.
+Na 2.ª Sessão do Conselho Municipal de Segurança do Concelho da Maia, realizada no dia 4 de setembro de 2020, por proposta do Senhor Presidente da Câmara Municipal foi introduzida uma alteração ao artigo 4.º e, nos termos do n.º 2, do artigo 6.º da [Lei n.º 33/98](https://diariodarepublica.pt/dr/detalhe/lei/33-1998-424491), de 18 de julho, na redação introduzida pelo [Decreto-Lei n.º 32/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2019-120454166), de 4 de março, foi emitido parecer favorável, por maioria, quer àquela alteração, quer às correções e alterações introduzidas na 5.ª Sessão Extraordinária da Assembleia Municipal da Maia pelos Grupos Municipais CDU - Coligação Democrática Unitária, BE - Bloco de Esquerda e PSD/CDS - Maia em Primeiro e IVNT - Independentes por Vila Nova da Telha e a deputada independente [nome].
 
 Assim, em cumprimento do disposto na [Lei n.º 33/98](https://diariodarepublica.pt/dr/detalhe/lei/33-1998-424491), de 18 de julho, na redação introduzida pelo [Decreto-Lei n.º 32/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2019-120454166), de 4 de março, conjugado com a alínea g), do n.º 1, do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na 4.ª Sessão Ordinária da Assembleia Municipal realizada no dia 28 de setembro de 2020 foi aprovado por maioria, o Regulamento do Conselho Municipal de Segurança do Concelho da Maia, constante da deliberação da Câmara Municipal tomada na reunião ordinária realizada no dia 21 de setembro de 2020 relativa ao assunto "2.ª Sessão Ordinária do Conselho Municipal de Segurança do Município da Maia realizada no dia 4 de setembro de 2020 - versão definitiva do Regulamento".
 

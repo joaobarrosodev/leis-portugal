@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2008835:por
 title: Regulamento n.º 453/2013
 short_title: null
-summary: Regulamento de Utilização e Funcionamento da Ecopista do Dão
+summary: Regulamento de Utilização e Funcionamento da [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ validation:
 
 # Regulamento n.º 453/2013
 
-Regulamento de Utilização e Funcionamento da Ecopista do Dão
+Regulamento de Utilização e Funcionamento da [nome]
 
-Fernando de Carvalho Ruas, Licenciado em Economia e Presidente da Câmara Municipal de Viseu, dá público conhecimento, ao abrigo da competência que lhe confere a alínea v) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, na sua atual redação, e em cumprimento do preceituado no artigo 91.º do mesmo normativo legal, que, por deliberação tomada por esta Câmara Municipal, na sua reunião ordinária realizada no dia 13 de outubro de 2011, sancionada em sessão da Assembleia Municipal, que teve lugar no dia 30 de dezembro do mesmo ano, foi aprovado o Regulamento de Utilização e Funcionamento da Ecopista do Dão, nos termos do disposto na alínea a) do n.º 2 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, alterada e republicada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de janeiro.
+Fernando de Carvalho Ruas, Licenciado em Economia e Presidente da Câmara Municipal de Viseu, dá público conhecimento, ao abrigo da competência que lhe confere a alínea v) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, na sua atual redação, e em cumprimento do preceituado no artigo 91.º do mesmo normativo legal, que, por deliberação tomada por esta Câmara Municipal, na sua reunião ordinária realizada no dia 13 de outubro de 2011, sancionada em sessão da Assembleia Municipal, que teve lugar no dia 30 de dezembro do mesmo ano, foi aprovado o Regulamento de Utilização e Funcionamento da [nome], nos termos do disposto na alínea a) do n.º 2 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, alterada e republicada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de janeiro.
 
 23 de julho de 2013. - O Presidente da Câmara Municipal de Viseu, Dr. Fernando de Carvalho Ruas.
 
-Regulamento de Utilização e Funcionamento da Ecopista do Dão
+Regulamento de Utilização e Funcionamento da [nome]
 
 Preâmbulo
 
@@ -126,7 +128,7 @@ Este documento deverá ser entendido como um documento orientador e não apenas 
 
 Torna-se agora necessário, tomar medidas disciplinadoras e reguladoras para a utilização deste espaço canal, quer no sentido de o manter e conservar em perfeitas condições de uso, quer para potenciar o desenvolvimento de atividades que permitam a sua promoção, manutenção e aproveitamento.
 
-Com o objetivo de regular e ordenar a utilização da Ecopista do Dão, o Município de Viseu aprova o presente Regulamento de Utilização e Funcionamento da Ecopista do Dão, nos termos do artigo 241.º da Constituição da República Portuguesa e das disposições conjugadas da alínea f) do n.º 2 e alínea a) do n.º 6 do artigo 64.º e alínea a) do n.º 2 do artigo 53.º, da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, na redação da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de janeiro.
+Com o objetivo de regular e ordenar a utilização da Ecopista do Dão, o Município de Viseu aprova o presente Regulamento de Utilização e Funcionamento da [nome], nos termos do artigo 241.º da Constituição da República Portuguesa e das disposições conjugadas da alínea f) do n.º 2 e alínea a) do n.º 6 do artigo 64.º e alínea a) do n.º 2 do artigo 53.º, da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, na redação da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de janeiro.
 
 ###### Artigo 1.º — Objeto
 

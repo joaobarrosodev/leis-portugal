@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -217,7 +219,7 @@ Tendo em conta o preceituado no artigo 55.º da [Lei n.º 12-A/2008](https://dia
 
 8 - Formalização das candidaturas:
 
-8.1 - Nos termos conjugados dos artigos 27.º e 51.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, as candidaturas deverão ser formalizadas mediante preenchimento do formulário tipo, publicitado pelo despacho (extracto) n.º 11321/2009, publicado no Diário da República, 2.ª série, n.º 89, de 8 de Maio de 2009, e disponibilizado no link http://www.fct.unl.pt/documentos-de-publicacao-obrigatoria-drh-sp/pessoal-nao- docente/ formulario_candidatura_procedimento_concursal.doc, com indicação do posto de trabalho a que se candidata e submetidas online para os endereços electrónicos sec-ndoc@fct.unl.pt e rsm@fct.unl.pt ou na Divisão de Recursos Humanos desta Faculdade, no período compreendido entre as 9 e as 17 horas, devendo ser entregue até ao termo do prazo fixado no presente aviso, pessoalmente, durante as horas normais de funcionamento, na Divisão de Recursos Humanos, Secção de Pessoal, ou por carta registada com aviso de recepção dirigida ao director da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa, sita na Quinta da Torre, 2829-516 Caparica.
+8.1 - Nos termos conjugados dos artigos 27.º e 51.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, as candidaturas deverão ser formalizadas mediante preenchimento do formulário tipo, publicitado pelo despacho (extracto) n.º 11321/2009, publicado no Diário da República, 2.ª série, n.º 89, de 8 de Maio de 2009, e disponibilizado no link http://www.fct.unl.pt/documentos-de-publicacao-obrigatoria-drh-sp/pessoal-nao- docente/ formulario_candidatura_procedimento_concursal.doc, com indicação do posto de trabalho a que se candidata e submetidas online para os endereços electrónicos [número] e [número] ou na Divisão de Recursos Humanos desta Faculdade, no período compreendido entre as 9 e as 17 horas, devendo ser entregue até ao termo do prazo fixado no presente aviso, pessoalmente, durante as horas normais de funcionamento, na Divisão de Recursos Humanos, Secção de Pessoal, ou por carta registada com aviso de recepção dirigida ao director da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa, sita na Quinta da Torre, 2829-516 Caparica.
 
 8.2 - A apresentação do formulário de candidatura deverá ser acompanhada, sob pena de exclusão, dos seguintes elementos:
 
@@ -237,15 +239,15 @@ e) Declaração passada pelo órgão ou serviço onde exerce funções da qual c
 
 10 - Composição e identificação do júri - nos termos e para os efeitos do disposto no artigo 20.º da mesma portaria, determina-se que o júri do presente procedimento terá a seguinte composição:
 
-Presidente - Dr. Luís Filipe Gonçalves Gaspar, técnico superior e administrador da Faculdade.
+Presidente - Dr. [nome], técnico superior e administrador da Faculdade.
 
-1.º vogal efectivo - Dr.ª Rita Sesinando Tavares Palla e Carmo Monteiro, especialista de informática de grau 3, nível 1, e coordenadora da Divisão de Recursos Humanos.
+1.º vogal efectivo - Dr.ª [nome], especialista de informática de grau 3, nível 1, e coordenadora da Divisão de Recursos Humanos.
 
-2.º vogal efectivo - Dr.ª Anabela de Jesus Gomes, técnica superior e chefe da Divisão de Recursos Financeiros, em regime de substituição.
+2.º vogal efectivo - Dr.ª [nome], técnica superior e chefe da Divisão de Recursos Financeiros, em regime de substituição.
 
-1.º vogal suplente - Dr.ª Susana Paula Barreto Correia Dantas Pereira, especialista de informática de grau 2, nível 1.
+1.º vogal suplente - Dr.ª [nome], especialista de informática de grau 2, nível 1.
 
-2.º vogal suplente - engenheiro Eduardo Lucas Paixão, técnico superior.
+2.º vogal suplente - engenheiro [nome], técnico superior.
 
 11 - Métodos de selecção:
 

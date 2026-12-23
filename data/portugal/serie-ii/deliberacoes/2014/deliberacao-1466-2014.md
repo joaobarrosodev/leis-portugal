@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ Nessa medida, urge, no presente momento, proceder a uma reafectação dos pelour
 
 2 - São delegadas, ainda, no Presidente do Conselho Diretivo do INAC, I. P. Dr. Luís Miguel Pereira Trindade Santos, as competências para negociar e celebrar acordos bilaterais com outras autoridades aeronáuticas, no âmbito do previsto no [Decreto-Lei n.º 145/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2007-521008), de 27 de abril, e para coordenar as matérias relacionadas com a concessão dos serviços aéreos regulares sujeitos ao cumprimento de obrigações de serviço público.
 
-3 - A gestão das unidades orgânicas Direção de Certificação Médica (DCM) e Direção de Regulação Económica (DRE) é delegada no Vogal do Conselho Diretivo do INAC, I. P., Dr. Paulo Jorge Marcelino Batista de Andrade.
+3 - A gestão das unidades orgânicas Direção de Certificação Médica (DCM) e Direção de Regulação Económica (DRE) é delegada no Vogal do Conselho Diretivo do INAC, I. P., Dr. [nome].
 
-4 - As competências previstas no ponto 2.2. da Deliberação n.º 70/2012 são delegadas no Presidente do Conselho Diretivo do INAC, I. P., Dr. Luís Miguel Pereira Trindade Santos e no Vogal do Conselho Diretivo do INAC, I. P., Dr. Paulo Jorge Marcelino Batista de Andrade, em função das unidades orgânicas ora delegadas, nos termos dos pontos anteriores.
+4 - As competências previstas no ponto 2.2. da Deliberação n.º 70/2012 são delegadas no Presidente do Conselho Diretivo do INAC, I. P., Dr. Luís Miguel Pereira Trindade Santos e no Vogal do Conselho Diretivo do INAC, I. P., Dr. [nome], em função das unidades orgânicas ora delegadas, nos termos dos pontos anteriores.
 
 5 - É revogado o ponto 1.2. da Deliberação n.º 70/2012 que produz efeitos a partir de 21 de abril de 2014.
 

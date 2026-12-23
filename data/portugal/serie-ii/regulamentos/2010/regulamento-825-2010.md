@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -177,7 +179,7 @@ a) Campos de Ténis do Município;
 
 b) Complexo Desportivo dos Camarinhais;
 
-c) Ginásio da Escola B2/3 Fernandes Pratas de Samora Correia;
+c) Ginásio da Escola B2/3 [nome];
 
 d) Pavilhão Desportivo da Barrosa;
 

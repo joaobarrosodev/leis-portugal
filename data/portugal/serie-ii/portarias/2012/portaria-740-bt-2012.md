@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 740-BT/2012
 
-A Igreja de Santo André, matriz de Esgueira, foi fundada em 1607 para substituir o primitivo templo que se encontrava erigido fora do perímetro da localidade e estaria, possivelmente, em ruínas. As obras decorreram até cerca de 1650, sendo dirigidas até 1616 por Domingos Ribeiro, ficando posteriormente entregues a Jorge Afonso, mestre da Misericórdia de Aveiro, que concluiu a empreitada.
+A Igreja de Santo André, matriz de Esgueira, foi fundada em 1607 para substituir o primitivo templo que se encontrava erigido fora do perímetro da localidade e estaria, possivelmente, em ruínas. As obras decorreram até cerca de 1650, sendo dirigidas até 1616 por [nome], ficando posteriormente entregues a [nome], mestre da Misericórdia de Aveiro, que concluiu a empreitada.
 
 A fachada, de linhas simples, apresenta ao centro um portal de gosto maneirista, com a imagem de Santo André. No entanto, o que distingue a frontaria é o revestimento cerâmico, uma intervenção do século XIX que recriou os esquemas enxaquetados seiscentistas, conferindo unidade ao conjunto. No interior, sobressai também o revestimento azulejar, de diferentes padrões e executado em épocas distintas do século XVII. Destaque ainda para os elementos provenientes do templo primitivo, nomeadamente o retábulo em calcário da Capela da Visitação, procedente da escola coimbrã.
 

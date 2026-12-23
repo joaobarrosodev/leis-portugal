@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1238,7 +1240,7 @@ h) Estudar as infraestruturas necessárias para utilização de veículos movido
 
 3 - Transporte público rodoviário e táxis
 
-a) Gerir a Estação Rodoviária do Queimado;
+a) Gerir a Estação Rodoviária [nome];
 
 b) Gerir todas as iniciativas inerentes aos processos de transporte público do concelho;
 
@@ -1548,7 +1550,7 @@ o) Execução de trabalhos de natureza técnica e administrativa de maior comple
 
 p) Exercer as demais funções administrativas que lhe forem atribuídas pelo responsável da unidade orgânica a que se encontra afeta.
 
-Designação - Núcleo de Apoio Administrativo ao Agrupamento de Escolas Teixeira da Pascoaes
+Designação - Núcleo de Apoio Administrativo ao Agrupamento de Escolas [nome]
 
 Liderança - Coordenador Técnico
 

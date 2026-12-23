@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -353,19 +355,19 @@ j) Emitir parecer sobre questões relacionadas com as matérias da respetiva ár
 
 8 - Assim, nos termos e para efeitos do número anterior:
 
-a) O Departamento de Planeamento e Conceção da Formação (DPCF) mantém como chefe de departamento a licenciada Cátia Filipa Moreira Viveiros, nos termos designados pelo [Despacho n.º 9551/2022](https://diariodarepublica.pt/dr/detalhe/despacho/9551-2022-187004339), de 4 de agosto;
+a) O Departamento de Planeamento e Conceção da Formação (DPCF) mantém como chefe de departamento a licenciada [nome], nos termos designados pelo [Despacho n.º 9551/2022](https://diariodarepublica.pt/dr/detalhe/despacho/9551-2022-187004339), de 4 de agosto;
 
-b) O Departamento de Gestão da Formação (DGF) mantém como chefe de departamento a licenciada Joana Preguiça Bilro, nos termos designados pelo [Despacho n.º 9551/2022](https://diariodarepublica.pt/dr/detalhe/despacho/9551-2022-187004339), de 4 de agosto;
+b) O Departamento de Gestão da Formação (DGF) mantém como chefe de departamento a licenciada [nome], nos termos designados pelo [Despacho n.º 9551/2022](https://diariodarepublica.pt/dr/detalhe/despacho/9551-2022-187004339), de 4 de agosto;
 
-c) O Departamento dos Sistemas e Tecnologias de Informação (DSTI) mantém como chefe de departamento o licenciado Alfredo José da Silva França Gomes, nos termos designados pelo [Despacho n.º 6987/2021](https://diariodarepublica.pt/dr/detalhe/despacho/6987-2021-167357819), de 15 de julho.
+c) O Departamento dos Sistemas e Tecnologias de Informação (DSTI) mantém como chefe de departamento o licenciado [nome], nos termos designados pelo [Despacho n.º 6987/2021](https://diariodarepublica.pt/dr/detalhe/despacho/6987-2021-167357819), de 15 de julho.
 
-8.1 - O Departamento de Comunicação e Relações Públicas (DCRP) mantém como chefe de departamento, em regime de comissão de serviço, a mestre Ana Rita João da Silva Soares, nos termos designados pelo [Despacho n.º 1213/2023](https://diariodarepublica.pt/dr/detalhe/despacho/1213-2023-206464156), de 25 de janeiro.
+8.1 - O Departamento de Comunicação e Relações Públicas (DCRP) mantém como chefe de departamento, em regime de comissão de serviço, a mestre [nome], nos termos designados pelo [Despacho n.º 1213/2023](https://diariodarepublica.pt/dr/detalhe/despacho/1213-2023-206464156), de 25 de janeiro.
 
-8.2 - O Departamento de Documentação e Difusão do Conhecimento (DDDC) mantém como chefe de departamento a licenciada Alice Maria Gonçalves Cipriano Santos, nos termos designados pelo [Despacho n.º 6987/2021](https://diariodarepublica.pt/dr/detalhe/despacho/6987-2021-167357819), de 15 de julho.
+8.2 - O Departamento de Documentação e Difusão do Conhecimento (DDDC) mantém como chefe de departamento a licenciada [nome], nos termos designados pelo [Despacho n.º 6987/2021](https://diariodarepublica.pt/dr/detalhe/despacho/6987-2021-167357819), de 15 de julho.
 
-8.3 - O Departamento de Planeamento Estratégico e Parcerias (DPEP), anteriormente denominado Departamento de Planeamento Estratégico e Gestão Financeira (DPEGF), mantém como chefe de departamento a licenciada Ana Patrícia Correia Sanches da Silva, nos termos designados pelo [Despacho n.º 11799/2023](https://diariodarepublica.pt/dr/detalhe/despacho/11799-2023-224603331), de 22 de novembro.
+8.3 - O Departamento de Planeamento Estratégico e Parcerias (DPEP), anteriormente denominado Departamento de Planeamento Estratégico e Gestão Financeira (DPEGF), mantém como chefe de departamento a licenciada [nome], nos termos designados pelo [Despacho n.º 11799/2023](https://diariodarepublica.pt/dr/detalhe/despacho/11799-2023-224603331), de 22 de novembro.
 
-8.4 - Para o novo Departamento de Assessoria Jurídica e Contratação Pública (DAJCP) é designada, em regime de substituição, a licenciada Andreia Lopes Lemos Neves, nos termos do [Despacho n.º 11799/2023](https://diariodarepublica.pt/dr/detalhe/despacho/11799-2023-224603331), de 22 de novembro.
+8.4 - Para o novo Departamento de Assessoria Jurídica e Contratação Pública (DAJCP) é designada, em regime de substituição, a licenciada [nome], nos termos do [Despacho n.º 11799/2023](https://diariodarepublica.pt/dr/detalhe/despacho/11799-2023-224603331), de 22 de novembro.
 
 9 - A presente deliberação produz efeitos a partir da data da sua publicação, considerando-se ratificados todos os atos praticados no âmbito da mencionada deliberação.
 

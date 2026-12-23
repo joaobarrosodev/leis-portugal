@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 239/2009
 
-Por ter saído com inexactidão a deliberação (extracto) n.º 76/2009, publicada no D. R., 2.ª Série - n.º 8 -13 de Janeiro de 2009, rectifica-se onde se lê «[...] Cristina Maria Gomes de Oliveira [...]» deve ler-se «[...] Cristina Maria de Oliveira Gomes Pereira [...]» (Isento de fiscalização prévia do Tribunal de Contas.)
+Por ter saído com inexactidão a deliberação (extracto) n.º 76/2009, publicada no D. R., 2.ª Série - n.º 8 -13 de Janeiro de 2009, rectifica-se onde se lê «[...] [nome] [...]» deve ler-se «[...] [nome] [...]» (Isento de fiscalização prévia do Tribunal de Contas.)
 
 22 de Janeiro de 2009. - O Presidente do Conselho de Administração, Cílio Pereira Correia.

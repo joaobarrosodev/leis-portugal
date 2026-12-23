@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Edital n.º 169/2002 (2.ª série) - AP. - António José Pinto Galvão, vereador do Pelouro de Obras Particulares da Câmara Municipal de Águeda:
 
-Faz público que se encontra aberto, pelo período de 15 dias, inquérito público, nos termos do artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, com a redacção dada pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, acerca da alteração ao alvará de loteamento n.º 2/95, emitido em nome de Senclaro Simões de Almeida, sito no lugar de Casticeira, na freguesia de Borralha.
+Faz público que se encontra aberto, pelo período de 15 dias, inquérito público, nos termos do artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, com a redacção dada pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, acerca da alteração ao alvará de loteamento n.º 2/95, emitido em nome de [nome], sito no lugar de Casticeira, na freguesia de Borralha.
 
 Mais se torna público que a referida alteração se encontra exposta no posto de turismo desta Câmara Municipal.
 

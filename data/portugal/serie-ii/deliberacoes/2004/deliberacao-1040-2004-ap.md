@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1040/2004 - AP. - Por deliberação do conselho de administração de 29 de Abril de 2004:
 
-Maria Manuel Máximo Vacas - nomeada definitivamente enfermeira graduada do quadro deste Hospital, rescindindo o contrato administrativo de provimento a partir da data da posse do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada definitivamente enfermeira graduada do quadro deste Hospital, rescindindo o contrato administrativo de provimento a partir da data da posse do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 4 de Maio de 2004. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.

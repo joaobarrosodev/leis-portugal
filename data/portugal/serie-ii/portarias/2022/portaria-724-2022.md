@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 Implantado isoladamente num dos extremos da Praça da República de Borba, o Edifício dos Paços do Concelho é uma construção do final de Setecentos, integrada num plano mais vasto, que visava urbanizar a zona oriental da vila, fora das muralhas, estando na origem do reordenamento urbano do grande largo que alberga a imponente Fonte das Bicas.
 
-O edifício caracteriza-se, sobretudo, pela grande depuração exterior e pelas mansardas da fachada principal, mais aparatosa, que recordam algumas opções da arquitetura pombalina. No interior, ganha especial interesse o atual Salão Nobre, antigo Auditório dos Julgamentos, com teto revestido por painéis classicizantes em grisaille evocativos da Justiça, executados entre 1794-95 pelo pintor borbense José da Silva Carvalho. No imóvel funcionaram, ao longo dos anos, diversos serviços municipais, incluindo a cadeia, um quartel, a escola primária e um açougue, sem que dessa ocupação tenha resultado a perda dos seus elementos patrimoniais mais significativos.
+O edifício caracteriza-se, sobretudo, pela grande depuração exterior e pelas mansardas da fachada principal, mais aparatosa, que recordam algumas opções da arquitetura pombalina. No interior, ganha especial interesse o atual Salão Nobre, antigo Auditório dos Julgamentos, com teto revestido por painéis classicizantes em grisaille evocativos da Justiça, executados entre 1794-95 pelo pintor borbense [nome]. No imóvel funcionaram, ao longo dos anos, diversos serviços municipais, incluindo a cadeia, um quartel, a escola primária e um açougue, sem que dessa ocupação tenha resultado a perda dos seus elementos patrimoniais mais significativos.
 
 A classificação do Edifício dos Paços do Concelho de Borba reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao carácter matricial do bem, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico ou material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

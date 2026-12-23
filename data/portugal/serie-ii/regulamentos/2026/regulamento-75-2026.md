@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2408,7 +2410,7 @@ d) Aplicação da carta desportiva do Município.
 
 2 - Unidade de Gestão do Pavilhão Multiúsos e Estádios, Programas de atividade Física é coordenada por um dirigente intermédio de 4.º grau compreende os serviços de:
 
-a) Serviço de Pavilhão Multiúsos António Saraiva;
+a) Serviço de Pavilhão Multiúsos [nome];
 
 b) Serviço de Estádio Municipal Artur Vasques;
 
@@ -2416,9 +2418,9 @@ c) Serviço de Estádio Municipal Dr. Rui Machado;
 
 d) Serviço de Elaboração e Manutenção de percursos pedestre.
 
-###### Artigo 118.º — Serviço de Pavilhão Multiúsos António Saraiva
+###### Artigo 118.º — Serviço de Pavilhão Multiúsos [nome]
 
-Compete ao serviço de Pavilhão Multiúsos António Saraiva:
+Compete ao serviço de Pavilhão Multiúsos [nome]:
 
 a) Zelar pela conservação das instalações do pavilhão;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 4 de janeiro de 2013 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E.
 
-Maria Rosalina Aragão, enfermeira - autorizada a equiparação a bolseiro para frequência das aulas à sexta-feira para frequentar o 2.º Curso do Mestrado em Enfermagem Médico-Cirúrgica, na Escola Superior de Saúde de Setúbal, para o ano letivo 2012-2013. (Isento de fiscalização prévia do Tribunal de Contas).
+[nome], enfermeira - autorizada a equiparação a bolseiro para frequência das aulas à sexta-feira para frequentar o 2.º Curso do Mestrado em Enfermagem Médico-Cirúrgica, na Escola Superior de Saúde de Setúbal, para o ano letivo 2012-2013. (Isento de fiscalização prévia do Tribunal de Contas).
 
 2013-02-22. - A Presidente do Conselho de Administração, Maria Joaquina Matos.
 

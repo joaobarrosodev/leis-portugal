@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Considerando o disposto no n.º 2 do artigo 24.º dos Estatutos do Instituto Superior de Contabilidade e Administração do Porto (ISCAP) do Instituto Politécnico do Porto (IPP), homologados pelo [Despacho n.º 15834/2009](https://diariodarepublica.pt/dr/detalhe/despacho/15834-2009-2513004), de 10 de julho, publicados na 2.ª série do Diário da República, n.º 132, da mesma data, nos artigos 96.º, 106.º, n.º 5, 109.º, n.º 1 e 290.º-A do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na redação atual, adiante designado pelo Códigos dos Contratos Públicos, e no artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na redação atual, o Conselho de Administração do ISCAP, em reunião de 24 de novembro de 2022, resolveu:
 
-Delegar no Secretário do ISCAP, Pedro Miguel da Costa Soares, as competências que lhe estão atribuídas para:
+Delegar no Secretário do ISCAP, [nome], as competências que lhe estão atribuídas para:
 
 a) Promover a arrecadação de receitas;
 

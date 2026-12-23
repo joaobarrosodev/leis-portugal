@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TABST:
 
 Tenente-coronel:
 
-MAJ TABST Q 018029-H, Armindo Ferreira Gomes, BA1.
+MAJ TABST Q [número], [nome], BA1.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TABST 016572-H, Carlos Marcelino Nunes Leitão, verificada em 16 de Dezembro de 2004.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TABST [número], [nome], verificada em 16 de Dezembro de 2004.
 
 Conta a antiguidade e os efeitos administrativos desde 16 de Dezembro de 2004.
 

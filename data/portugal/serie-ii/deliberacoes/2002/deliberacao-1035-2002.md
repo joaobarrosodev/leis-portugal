@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1035/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 12 de Junho de 2002:
 
-Maria Cristina Miguel Guerreiro Silva Marreiros, Maria Eugénia Rodrigues Sousa Machado Costa, Luísa Maria Chaveiro Goulão Campos, Elsa Cristina Varela Ferro, Luís Alberto Charrua Santos, Maria Helena Lopes Varela Batista Parreira e Maria da Luz Reis Horta, assistentes administrativos, escalão 2, índice 202, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Évora - nomeados, na sequência de concurso de provimento para o mesmo quadro, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerados dos anteriores lugares a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativos, escalão 2, índice 202, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Évora - nomeados, na sequência de concurso de provimento para o mesmo quadro, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerados dos anteriores lugares a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 17 de Junho de 2002. - O Director de Recursos Humanos, Rui Côrrea de Mello.

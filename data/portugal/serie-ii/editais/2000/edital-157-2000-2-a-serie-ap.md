@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -264,7 +266,7 @@ c) A contrato, em função de acordo reduzido a escrito por prazo não inferior 
 
 3 - A fixação dos contingentes será feita com uma periodicidade de dois anos, tendo por base as necessidades globais de transporte em táxi na área municipal, e será sempre precedida da audição das entidades representativas do sector.
 
-4 - Excepcionalmente, poderá ser autorizado pela Câmara Municipal, a título precário e por períodos de um ano, o estacionamento temporário de táxis junto das estações da CP de Mosteirô e Ermida, para fazer face a situações de acréscimo excepcional e momentâneo da procura.
+4 - Excepcionalmente, poderá ser autorizado pela Câmara Municipal, a título precário e por períodos de um ano, o estacionamento temporário de táxis junto das estações da [nome], para fazer face a situações de acréscimo excepcional e momentâneo da procura.
 
 4.1 - A autorização renovar-se-á automaticamente todos os anos, excepto se a Câmara Municipal o impedir, devendo para o efeito comunicar tal facto ao interessado com a antecedência mínima de 30 dias em relação ao termo do prazo de validade da autorização.
 

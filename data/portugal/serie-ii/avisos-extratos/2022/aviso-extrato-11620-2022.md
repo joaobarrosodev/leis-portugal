@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Procedimento concursal de recrutamento e contratação de doutorado
 
-Ana Cristina Moreira Freire, Professora Catedrática e Diretora da Faculdade de Ciências da Universidade do Porto, torna público que se encontra aberto pelo prazo de 10 dias úteis o procedimento concursal de seleção internacional para contratação de um Doutorado no âmbito do Projeto de Investigação Científica com a referência POCI-01-0247-FEDER-047264 (Perfil 280) financiado pelo FEDER através do POCI. A indicação dos requisitos formais de provimento e o perfil pretendido estará publicitado na Bolsa de Emprego Público (BEP). O Aviso integral deste procedimento estará disponível na página eletrónica da FCUP em (https://sigarra.up.pt/fcup/pt/cnt_cand_geral.concursos_list) e em Jobs & Funding | EURAXESS (europa.eu)
+[nome], Professora Catedrática e Diretora da Faculdade de Ciências da Universidade do Porto, torna público que se encontra aberto pelo prazo de 10 dias úteis o procedimento concursal de seleção internacional para contratação de um Doutorado no âmbito do Projeto de Investigação Científica com a referência POCI-01-0247-FEDER-047264 (Perfil 280) financiado pelo FEDER através do POCI. A indicação dos requisitos formais de provimento e o perfil pretendido estará publicitado na Bolsa de Emprego Público (BEP). O Aviso integral deste procedimento estará disponível na página eletrónica da FCUP em (https://sigarra.up.pt/fcup/pt/cnt_cand_geral.concursos_list) e em Jobs & Funding | EURAXESS (europa.eu)
 
 27 de maio de 2022. - A Diretora, Prof.ª Doutora Ana Cristina Moreira Freire.
 

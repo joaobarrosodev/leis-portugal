@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,17 +107,17 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar o engenheiro José Luís Ribeiro dos Santos do cargo de presidente do conselho de administração do IEP, para o qual havia sido nomeado pela resolução n.º 76-B/2002 (2.ª série), de 8 de Novembro, com efeitos a partir de 12 de Setembro de 2003.
+1 - Exonerar o engenheiro [nome] do cargo de presidente do conselho de administração do IEP, para o qual havia sido nomeado pela resolução n.º 76-B/2002 (2.ª série), de 8 de Novembro, com efeitos a partir de 12 de Setembro de 2003.
 
-2 - Exonerar o engenheiro João Manuel de Sousa Marques, o licenciado Rui Filipe Moura Gomes e a engenheira Maria Cristina da Cunha Honório Paulino Resende Elvas dos cargos de, respectivamente, vice-presidente e vogais do conselho de administração do IEP, para os quais haviam sido nomeados pela resolução n.º 76-B/2002 (2.ª série), de 8 de Novembro.
+2 - Exonerar o engenheiro [nome], o licenciado [nome] e a engenheira [nome] dos cargos de, respectivamente, vice-presidente e vogais do conselho de administração do IEP, para os quais haviam sido nomeados pela resolução n.º 76-B/2002 (2.ª série), de 8 de Novembro.
 
-3 - Nomear o engenheiro José Manuel Rosado Catarino para o cargo de presidente do conselho de administração do IEP.
+3 - Nomear o engenheiro [nome] para o cargo de presidente do conselho de administração do IEP.
 
-4 - Nomear o engenheiro António Manuel Serrano Pinelo para o cargo de vice-presidente do conselho de administração do IEP.
+4 - Nomear o engenheiro [nome] para o cargo de vice-presidente do conselho de administração do IEP.
 
-5 - Nomear o licenciado Rui Filipe Moura Gomes e a engenheira Maria Cristina da Cunha Honório Paulino Resende Elvas para vogais do mesmo órgão.
+5 - Nomear o licenciado [nome] e a engenheira [nome] para vogais do mesmo órgão.
 
-6 - Para efeitos dos n.os 3, 4 e 5, são requisitados o engenheiro José Manuel Rosado Catarino e o engenheiro António Manuel Serrano Pinelo ao Laboratório Nacional de Engenharia Civil, o licenciado Rui Filipe Moura Gomes aos CTT - Correios de Portugal, S. A., e a engenheira Maria Cristina da Cunha Honório Paulino Resende Elvas ao Instituto Nacional do Transporte Ferroviário.
+6 - Para efeitos dos n.os 3, 4 e 5, são requisitados o engenheiro [nome] e o engenheiro [nome] ao Laboratório Nacional de Engenharia Civil, o licenciado [nome] aos CTT - Correios de Portugal, S. A., e a engenheira [nome] ao Instituto Nacional do Transporte Ferroviário.
 
 7 - Sem prejuízo do disposto no n.º 1, a presente resolução produz efeitos a partir de 10 de Novembro de 2003.
 

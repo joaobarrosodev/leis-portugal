@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -388,7 +390,7 @@ Os/As formandos/as poderão, em situação de não cumprimento por parte da CIM 
 
 2 - No final da respetiva ação de formação, poderão fazê-lo através de registo no questionário de satisfação;
 
-3 - Após a ação de formação, poderão fazê-lo por e-mail (formacaocimt@cimt.pt), por carta dirigida ao Responsável da Formação, ou na sede da CIM Médio Tejo. Tanto no final como após a ação, a reclamação deverá ser formalizada por escrito, justificando as razões do descontentamento. Terá um prazo máximo de 15 dias, após a ocorrência do facto que motivou a queixa/reclamação, para submeter a mesma.
+3 - Após a ação de formação, poderão fazê-lo por e-mail ([número]), por carta dirigida ao Responsável da Formação, ou na sede da CIM Médio Tejo. Tanto no final como após a ação, a reclamação deverá ser formalizada por escrito, justificando as razões do descontentamento. Terá um prazo máximo de 15 dias, após a ocorrência do facto que motivou a queixa/reclamação, para submeter a mesma.
 
 ###### Artigo 22.º — Resposta a queixas/reclamações
 

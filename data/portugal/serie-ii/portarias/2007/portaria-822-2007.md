@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:982060:por
 title: Portaria n.º 822/2007
 short_title: null
-summary: Promoção ao posto de MAJ do CAP PA 045170-D, António João de Matos Silvestre Churro
+summary: Promoção ao posto de MAJ do CAP PA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais PA:
 
 Major:
 
-CAP PA Q045170-D, António João de Matos Silvestre Churro, CFMTFA.
+CAP PA Q045170-D, [nome], CFMTFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ PA 032099-E, João Carlos Chambel Gervásio, verificada em 19 de Março de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ PA [número], [nome], verificada em 19 de Março de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 19 de Março de 2007.
 

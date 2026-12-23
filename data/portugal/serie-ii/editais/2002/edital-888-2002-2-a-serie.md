@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,11 +126,11 @@ f) Quatro exemplares do curriculum vitae detalhado.
 
 9 - O júri terá a seguinte composição:
 
-Professor associado António Dourado Pereira Correia, da Universidade de Coimbra.
+Professor associado [nome], da Universidade de Coimbra.
 
-Professor-adjunto Mário João Barata Calha, da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
+Professor-adjunto [nome], da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
 
-Professor-adjunto Alexandre José Pereira Duro da Fonte, da Escola Superior de Tecnologia do Instituto Politécnico de Setúbal.
+Professor-adjunto [nome], da Escola Superior de Tecnologia do Instituto Politécnico de Setúbal.
 
 10 - Os processos de candidatura devem ser entregues pessoalmente ou remetidos pelo correio, com aviso de recepção, para o Instituto Politécnico de Castelo Branco, Avenida de Pedro Álvares Cabral, 12, 6000-084 Castelo Branco.
 

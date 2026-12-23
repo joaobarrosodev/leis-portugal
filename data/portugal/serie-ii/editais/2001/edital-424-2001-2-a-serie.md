@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,22 +156,22 @@ i) Quatro exemplares do curriculum vitae detalhado e de quaisquer outros documen
 
 14 - Composição do júri:
 
-Presidente - Maria da Graça Carvalho da Silva Machado, presidente do conselho directivo da Escola Superior de Enfermagem de Ponta Delgada.
+Presidente - [nome], presidente do conselho directivo da Escola Superior de Enfermagem de Ponta Delgada.
 
 Vogais efectivos:
 
-Maria Leonor Machado Melo Raposo, professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
 
-Maria José Garoupa Albergaria Bicudo, professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
 
-Rosa Maria Carvalhal silva, professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
+[nome] silva, professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
 
 Vogais suplentes:
 
-Maria Susana França e Sousa Pacheco, professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
 
-José Carlos dos Reis Lopes, equiparado a professor-adjunto da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], equiparado a professor-adjunto da Escola Superior de Enfermagem de Ponta Delgada.
 
-Maria Lizete Menezes Parreira Bruges, professora-adjunta da Escola Superior de Enfermagem de Angra do Heroísmo.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Angra do Heroísmo.
 
 28 de Maio de 2001. - A Vice-Presidente do Conselho Directivo, Maria Manuela Macedo Oliveira Machado.

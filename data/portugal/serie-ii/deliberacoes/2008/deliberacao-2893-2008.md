@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2893/2008
 
-Ao abrigo dos artigos 35.º a 41.º do Código de Procedimento Administrativo, conjugado com o disposto nos artigos 109.º e 36.º do Código dos Contratos Públicos e artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259) de 8 de Junho, o Conselho Administrativo do Instituto deliberou em reunião de 10 de Outubro de 2008 delegar no seu Presidente, Sr. Eng.º Fernando Lopes Rodrigues Sebastião as seguintes competências:
+Ao abrigo dos artigos 35.º a 41.º do Código de Procedimento Administrativo, conjugado com o disposto nos artigos 109.º e 36.º do Código dos Contratos Públicos e artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259) de 8 de Junho, o Conselho Administrativo do Instituto deliberou em reunião de 10 de Outubro de 2008 delegar no seu Presidente, Sr. Eng.º [nome] as seguintes competências:
 
 1 - Autorizar despesas e decidir contratação relativas à locação e aquisição de bens móveis e serviços até ao limite de 5. 000(euro).
 

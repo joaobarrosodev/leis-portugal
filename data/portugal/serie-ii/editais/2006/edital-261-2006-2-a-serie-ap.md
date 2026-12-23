@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Edital n.º 261/2006 (2.ª série) - AP
 
-Edital n.º 261/2006 (2.ª série) - AP. - Ricardo José Moniz da Silva, presidente da Câmara Municipal da Ribeira Grande, torna público, conforme determina o artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Câmara Municipal de Ribeira Grande, em reunião de 4 de Abril de 2006, e a Assembleia Municipal, na sua sessão de 18 de Abril de 2006, aprovaram, depois de serem cumpridas as formalidades exigidas no Código do Procedimento Administrativo, designadamente no que se refere à apreciação pública e depois de se ter introduzido as alterações sugeridas ao texto inicial, no seguimento de sugestões apresentadas, o Regulamento de Utilização do Complexo das Piscinas Municipais das Poças, na versão constante do documento anexo.
+Edital n.º 261/2006 (2.ª série) - AP. - Ricardo José Moniz da Silva, presidente da Câmara Municipal da Ribeira Grande, torna público, conforme determina o artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Câmara Municipal de Ribeira Grande, em reunião de 4 de Abril de 2006, e a Assembleia Municipal, na sua sessão de 18 de Abril de 2006, aprovaram, depois de serem cumpridas as formalidades exigidas no Código do Procedimento Administrativo, designadamente no que se refere à apreciação pública e depois de se ter introduzido as alterações sugeridas ao texto inicial, no seguimento de sugestões apresentadas, o Regulamento de Utilização do Complexo das Piscinas Municipais [nome], na versão constante do documento anexo.
 
 Para constar se publica o presente edital, que vai ser afixado nos lugares de costume e para efeitos de publicação integral na 2.ª série do Diário da República.
 
@@ -118,13 +120,13 @@ O Complexo das Piscinas Municipais e estruturas anexas destinam-se a servir os c
 
 ###### Artigo 2.º
 
-As normas e condições de funcionamento, cedência e utilização do Complexo das Piscinas Municipais das Poças do concelho da Ribeira Grande ficam subordinadas ao disposto nas presentes regras.
+As normas e condições de funcionamento, cedência e utilização do Complexo das Piscinas Municipais [nome] do concelho da Ribeira Grande ficam subordinadas ao disposto nas presentes regras.
 
 ### CAPÍTULO II — Administração e funcionamento
 
 ###### Artigo 3.º
 
-1 - O Complexo das Piscinas Municipais das Poças e estruturas anexas têm características que permitem desenvolver actividades durante todo o ano e é constituído por áreas distintas, nomeadamente piscinas descobertas e zona de praia, com as respectivas instalações de apoio, que englobam as seguintes estruturas:
+1 - O Complexo das Piscinas Municipais [nome] e estruturas anexas têm características que permitem desenvolver actividades durante todo o ano e é constituído por áreas distintas, nomeadamente piscinas descobertas e zona de praia, com as respectivas instalações de apoio, que englobam as seguintes estruturas:
 
 a) Piscinas descobertas:
 
@@ -428,7 +430,7 @@ f) Desinfestar todo o recinto, a realizar pelo menos uma vez por ano, antes da a
 
 ###### Artigo 26.º
 
-É da competência da Câmara Municipal da Ribeira Grande deliberar sobre todos os casos omissos decorrentes da aplicação das presentes regras de funcionamento e utilização do Complexo das Piscinas Municipais das Poças.
+É da competência da Câmara Municipal da Ribeira Grande deliberar sobre todos os casos omissos decorrentes da aplicação das presentes regras de funcionamento e utilização do Complexo das Piscinas Municipais [nome].
 
 ###### Artigo 27.º
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Que fique nula e sem efeito a portaria n.º 553/2011, publicada no Diário da República, 2.ª série, n.º 100, de 24 de Maio de 2011, relativa ao:
 
-ALFG ENGEL Q 132979-A Ricardo Alexandre Pereira Pagaimo DEP.
+ALFG ENGEL Q [número] [nome].
 
 8 de Junho de 2011. - O Chefe do Estado-Maior da Força Aérea, José António de Magalhães Araújo Pinheiro, general.
 

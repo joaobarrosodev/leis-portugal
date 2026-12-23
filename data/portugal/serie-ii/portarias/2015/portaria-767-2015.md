@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ Considerando que a Unidade Ministerial de Compras da Presidência do Conselho de
 
 Considerando que o encargo orçamental total para o ano de 2016 decorrente dos contratos de aquisição de serviços de viagens a celebrar se estima em (euro) 1.624.300,00, acrescido de IVA à taxa legal.
 
-Considerando que, nos termos do n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, quando o procedimento de despesa dá lugar a encargo orçamental em ano económico que não seja o da sua realização e o referido encargo exceda o limite de (euro) 99.759,58 no ano económico seguinte ao da sua contração, como é o caso da SGPCM, da ADC, I. P. e do INE, I. P., é necessário obter autorização prévia conferida em portaria conjunta da Ministra de Estado e das Finanças e do respetivo ministro.
+Considerando que, nos termos do n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, quando o procedimento de despesa dá lugar a encargo orçamental em ano económico que não seja o da sua realização e o referido encargo exceda o limite de (euro) 99.759,58 no ano económico seguinte ao da sua contração, como é o caso da SGPCM, da ADC, [nome], I. P., é necessário obter autorização prévia conferida em portaria conjunta da Ministra de Estado e das Finanças e do respetivo ministro.
 
 Assim:
 

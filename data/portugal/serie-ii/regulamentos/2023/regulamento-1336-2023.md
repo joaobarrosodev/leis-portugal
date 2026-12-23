@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,7 +133,7 @@ validation:
 
 O Regulamento de Acesso a Concurso para Atribuição de Bolsas de Investigação no Instituto Universitário Europeu de Florença atualiza o regime de acesso a concurso e subsequente atribuição, financiamento e cessação de bolsas de investigação para pós-graduação e doutoramento no Instituto Universitário Europeu, e revoga o anterior Regulamento.
 
-O mesmo deve ser lido em conjunto com o Regulamento do Programa «Bolsas Mário Soares» ([Regulamento n.º 770/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/770-2023-215583185), de 13 de julho, na sua redação atual), que contempla a possibilidade de a Direção-Geral dos Assuntos Europeus financiar um complemento adicional ao financiamento disponibilizado pelo Instituto Universitário Europeu, em Florença, no 4.º ano dos programas de doutoramento.
+O mesmo deve ser lido em conjunto com o Regulamento do Programa «Bolsas [nome]» ([Regulamento n.º 770/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/770-2023-215583185), de 13 de julho, na sua redação atual), que contempla a possibilidade de a Direção-Geral dos Assuntos Europeus financiar um complemento adicional ao financiamento disponibilizado pelo Instituto Universitário Europeu, em Florença, no 4.º ano dos programas de doutoramento.
 
 Assim:
 
@@ -153,7 +155,7 @@ A gestão do processo de atribuição de bolsas de investigação no IUE incumbi
 
 Nestas circunstâncias, a legislação aplicável ao processo de atribuição destas bolsas passou a ser o Regulamento de Bolsas de Investigação da FCT (atualmente constante do [Regulamento n.º 950/2019](https://diariodarepublica.pt/dr/detalhe/regulamento/950-2019-127238533), de 16 de dezembro, na sua redação atual), o Estatuto do Bolseiro de Investigação ([Lei n.º 40/2004](https://diariodarepublica.pt/dr/detalhe/lei/40-2004-480705), de 18 de agosto, na sua redação atual) e, quando aplicável, o supramencionado Regulamento de Acesso a Concurso para Atribuição de Bolsas de Investigação no IUE.
 
-Em 2023, o Governo Português lançou o programa de «Bolsas Mário Soares» destinado a financiar a frequência de alunos no Colégio da Europa ou outras instituições de referência na formação, estudo ou investigação em assuntos europeus ou relações internacionais. O Regulamento das «Bolsas Mário Soares» ([Regulamento n.º 770/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/770-2023-215583185), de 13 de julho, na sua redação atual) contemplou a possibilidade de o Ministério dos Negócios Estrangeiros, por intermédio da DGAE, financiar um complemento adicional ao financiamento disponibilizado pelo IUE no 4.º ano dos programas de doutoramento.
+Em 2023, o Governo Português lançou o programa de «Bolsas [nome]» destinado a financiar a frequência de alunos no Colégio da Europa ou outras instituições de referência na formação, estudo ou investigação em assuntos europeus ou relações internacionais. O Regulamento das «Bolsas [nome]» ([Regulamento n.º 770/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/770-2023-215583185), de 13 de julho, na sua redação atual) contemplou a possibilidade de o Ministério dos Negócios Estrangeiros, por intermédio da DGAE, financiar um complemento adicional ao financiamento disponibilizado pelo IUE no 4.º ano dos programas de doutoramento.
 
 O presente Regulamento atualiza o regime de acesso a concurso e subsequente atribuição, financiamento e cessação de bolsas de investigação no IUE, de Florença, e revoga o anterior Regulamento.
 
@@ -171,7 +173,7 @@ O presente Regulamento é aprovado ao abrigo da [Lei n.º 40/2004](https://diari
 
 2 - O IUE financia as bolsas de investigação no 4.º ano dos programas de doutoramento do Instituto, de acordo com as condições financeiras por si definidas.
 
-3 - O Ministério dos Negócios Estrangeiros, por intermédio da Direção-Geral dos Assuntos Europeus (DGAE) financia, de acordo com o Regulamento das Bolsas Mário Soares, um complemento adicional às bolsas referidas no n.º 2, sempre que se verificar que o financiamento disponibilizado pelo IUE é inferior ao financiamento anual atribuído pela FCT no 3.º ano dos programas de doutoramento.
+3 - O Ministério dos Negócios Estrangeiros, por intermédio da Direção-Geral dos Assuntos Europeus (DGAE) financia, de acordo com o Regulamento das Bolsas [nome], um complemento adicional às bolsas referidas no n.º 2, sempre que se verificar que o financiamento disponibilizado pelo IUE é inferior ao financiamento anual atribuído pela FCT no 3.º ano dos programas de doutoramento.
 
 4 - Nos termos e com os limites previstos no Estatuto do Bolseiro de Investigação, o Ministério dos Negócios Estrangeiros, por intermédio da DGAE, financia ainda os encargos resultantes das contribuições decorrentes da adesão ao regime do seguro social voluntário no quarto ano dos programas de doutoramento.
 
@@ -193,7 +195,7 @@ Anualmente são disponibilizadas até quatro novas bolsas, não sendo cumulávei
 
 1 - As candidaturas devem ser apresentadas ao IUE, de Florença, dentro do prazo de candidatura anualmente estabelecido, mediante o preenchimento do formulário disponibilizado para o efeito na respetiva página Internet e a entrega dos documentos obrigatórios ali indicados.
 
-2 - O Centro de Informação Europeia Jacques Delors (CIEJD), da DGAE, disponibiliza, no seu portal da Internet, informação sobre o processo de candidaturas.
+2 - O Centro de Informação Europeia [nome] (CIEJD), da DGAE, disponibiliza, no seu portal da Internet, informação sobre o processo de candidaturas.
 
 3 - A FCT disponibiliza, no seu portal da Internet, informação atualizada sobre o Estatuto do Bolseiro de Investigação e sobre o Regulamento de Bolsas de Investigação da FCT.
 

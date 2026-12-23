@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 445/2024/2
 
-Tendo sido publicado no Diário da República, 2.ª série, n.º 79, de 22 de abril de 2024, parte E, pelo [Aviso n.º 8459/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/8459-2024-862563180), a composição do júri das provas de doutoramento em Ciências da Comunicação requeridas pela licenciada Lindsey Zeichner, em regime de autoproposição, e tendo-se verificado uma incorreção, procede-se à sua retificação:
+Tendo sido publicado no Diário da República, 2.ª série, n.º 79, de 22 de abril de 2024, parte E, pelo [Aviso n.º 8459/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/8459-2024-862563180), a composição do júri das provas de doutoramento em Ciências da Comunicação requeridas pela licenciada [nome], em regime de autoproposição, e tendo-se verificado uma incorreção, procede-se à sua retificação:
 
 Onde se lê:
 
@@ -95,13 +97,13 @@ Onde se lê:
 
 Vogais:
 
-Docteur Jean-Marie Grassin, Professor Emérito da Université de Limoges (França) e Professor Convidado da Universidade Fernando Pessoa.
+[nome], Professor Emérito da Université de Limoges (França) e Professor Convidado da Universidade Fernando Pessoa.
 
-Doutor Ricardo Jorge de Castro Neves Ferreira Pinto, Professor Associado da Universidade Fernando Pessoa.
+Doutor [nome], Professor Associado da Universidade Fernando Pessoa.
 
-Doutor Mark Daniel Davis, Professor Associado da University of West Alabama (Estados Unidos da América).
+Doutor [nome], Professor Associado da University of West Alabama (Estados Unidos da América).
 
-Doutora Ana Gabriela Custódio Frazão Nogueira, Professora Assistente com Doutoramento da Universidade Fernando Pessoa."
+Doutora [nome], Professora Assistente com Doutoramento da Universidade Fernando Pessoa."
 
 deve ler-se:
 
@@ -109,15 +111,15 @@ deve ler-se:
 
 Vogais:
 
-Docteur Jean-Marie Grassin, Professor Emérito da Université de Limoges (França) e Professor Convidado da Universidade Fernando Pessoa.
+[nome], Professor Emérito da Université de Limoges (França) e Professor Convidado da Universidade Fernando Pessoa.
 
-Doutor Ricardo Jorge de Castro Neves Ferreira Pinto, Professor Associado da Universidade Fernando Pessoa.
+Doutor [nome], Professor Associado da Universidade Fernando Pessoa.
 
-Doutor Mark Daniel Davis, Professor Associado da University of West Alabama (Estados Unidos da América).
+Doutor [nome], Professor Associado da University of West Alabama (Estados Unidos da América).
 
-Doutora Carla Preciosa Braga Cerqueira, Professora Associada da Universidade Lusófona.
+Doutora [nome], Professora Associada da Universidade Lusófona.
 
-Doutora Ana Gabriela Custódio Frazão Nogueira, Professora Assistente com Doutoramento da Universidade Fernando Pessoa."
+Doutora [nome], Professora Assistente com Doutoramento da Universidade Fernando Pessoa."
 
 9 de junho de 2024. - O Reitor, Álvaro José Barrigas do Nascimento.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 739/2011
 
 Para os devidos efeitos, rectifica-se o aviso n.º 881/2011, publicado no Diário da República, 2.ª série, n.º 6, de 10 de Janeiro de 2011. Assim, onde se lê «foram autorizadas as transferências para o lugar do quadro de Agrupamento, para o ano lectivo de 2010/2011» deve ler-se «foram autorizadas as transferências para o lugar do quadro de Agrupamento, para o ano lectivo de 2009-2010,».
 
-Por lapso a docente Eduarda dos Santos Cerqueira Amorim consta na lista das transferências, devendo a mesma deixar de constar na lista.
+Por lapso a docente [nome] consta na lista das transferências, devendo a mesma deixar de constar na lista.
 
 13 de Abril de 2011. - O Director, António Maria Conceição Vilaça.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2223285:por
 title: Declaração de Rectificação n.º 540/2011
 short_title: null
-summary: Rectificação à acumulação de funções de Isabel Pedrosa Domingues
+summary: Rectificação à acumulação de funções de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 540/2011
 
-Por ter sido publicada com inexactidão no Diário da República, 2.ª série, n.º 53, de 17 de Março de 2010, a deliberação (extracto) n.º 536/2010, rectifica-se que onde se lê «foi a Isabel Pedrosa Domingues, enfermeira graduada do mapa de pessoal deste Hospital [...] no período de 4 de Março de 2010 a 31 de Julho de 2011» deve ler-se «foi a Isabel Pedrosa Domingues, enfermeira graduada do mapa de pessoal deste Hospital [...] no período de 4 de Março a 31 de Julho de 2010».
+Por ter sido publicada com inexactidão no Diário da República, 2.ª série, n.º 53, de 17 de Março de 2010, a deliberação (extracto) n.º 536/2010, rectifica-se que onde se lê «foi a [nome], enfermeira graduada do mapa de pessoal deste Hospital [...] no período de 4 de Março de 2010 a 31 de Julho de 2011» deve ler-se «foi a [nome], enfermeira graduada do mapa de pessoal deste Hospital [...] no período de 4 de Março a 31 de Julho de 2010».
 
 9 de Março de 2011. - O Administrador, Licínio Oliveira de Carvalho.
 

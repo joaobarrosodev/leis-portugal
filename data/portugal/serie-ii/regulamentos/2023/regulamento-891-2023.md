@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -155,7 +157,7 @@ b) Definição da regra de competência da mudança de localização de cemitér
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento define o regime regulamentar aplicável aos Cemitérios Municipais de Eirinha, Carvoeira e Carvalhal de Mançores.
+O presente Regulamento define o regime regulamentar aplicável aos Cemitérios Municipais [nome], [nome].
 
 ###### Artigo 2.º — Definições
 
@@ -223,7 +225,7 @@ f) Qualquer pessoa ou entidade.
 
 ###### Artigo 4.º — Âmbito
 
-1 - Os Cemitérios Municipais da Eirinha, da Carvoeira e de Carvalhal de Mançores destinam-se à inumação dos cadáveres de indivíduos falecidos na área do Município de Penacova, exceto se o óbito tiver ocorrido em freguesias deste, que disponham de cemitério próprio;
+1 - [nome], da [nome] destinam-se à inumação dos cadáveres de indivíduos falecidos na área do Município de Penacova, exceto se o óbito tiver ocorrido em freguesias deste, que disponham de cemitério próprio;
 
 2 - Poderão ainda ser inumados nos Cemitérios Municipais de Penacova, referidos no número anterior, observadas, quando for caso disso, as disposições legais e regulamentares que sejam aplicadas à situação, os cadáveres dos seguintes indivíduos:
 
@@ -259,7 +261,7 @@ Os requerimentos para inumação/exumação e trasladação, bem como o requerim
 
 ###### Artigo 8.º — Horário de funcionamento
 
-1 - Os cemitérios Municipais de Eirinha, Carvoeira e Carvalhal de Mançores da funcionam todos os dias das 8.30 às 17 horas, podendo este horário ser alterado sempre que tal se revele necessário.
+1 - Os cemitérios Municipais de Eirinha, [nome] da funcionam todos os dias das 8.30 às 17 horas, podendo este horário ser alterado sempre que tal se revele necessário.
 
 2 - Para efeito de inumação de restos mortais, o corpo terá de dar entrada até 30 minutos antes do seu encerramento.
 
@@ -481,7 +483,7 @@ b) Dentro do caixão devem ser colocados filtros depuradores e dispositivos adeq
 
 ###### Artigo 30.º — Depósito em ossários
 
-1 - Nos ossários municipais só podem ser depositadas ossadas trasladadas de sepulturas e jazigos existentes nos Cemitérios Municipais de Eirinha, Carvoeira e Carvalhal de Mançores.
+1 - Nos ossários municipais só podem ser depositadas ossadas trasladadas de sepulturas e jazigos existentes nos Cemitérios Municipais [nome], [nome].
 
 2 - Mediante autorização do Presidente da Câmara ou do Vereador do Pelouro, concedida em face de circunstâncias que se reputem ponderosas, poderão ser depositadas nos ossários municipais, ossadas trasladadas de outros cemitérios.
 
@@ -515,7 +517,7 @@ Se o cadáver tiver sido objeto de autópsia médico-legal, só pode ser cremado
 
 ###### Artigo 35.º — Locais de cremação
 
-1 - Os cemitérios da Eirinha, da Carvoeira e de Carvalhal de Mançores não dispõem de serviço de cremação.
+1 - Os cemitérios da Eirinha, da [nome] não dispõem de serviço de cremação.
 
 2 - A cremação é feita em cemitério ou centro funerário que disponha de equipamento que obedeça às regras definidas em portaria do governo responsáveis pelas áreas do Ambiente e do Ordenamento do Território e da Saúde.
 

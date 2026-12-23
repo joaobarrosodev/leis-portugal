@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Desafetação de uma parcela de terreno do domínio público municipal para o domínio privado do município
 
-Eng.º Fernando Francisco Teixeira de Barros, na qualidade de Presidente da Câmara Municipal de Vila Flor, torna público, que a Assembleia Municipal de Vila Flor, na sua reunião Ordinária realizada no passado dia 28 de junho de 2019, mediante proposta da Câmara Municipal de 03 de junho de 2019, em conformidade com o determinado na alínea q) do n.º 1 do artigo 25.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e após período de discussão pública, autorizou a desafetação do domínio público municipal para o domínio privado municipal, da parcela de terreno sobrante do artigo 2085, localizado no loteamento titulados pela Certidão n.º 633/2007, este conhecido como loteamento da Serra (Fonte das Bestas) e [Alvará n.º 2/2006](https://diariodarepublica.pt/dr/detalhe/alvara/2-2006-927230) com a área de 60,86 m2, confrontando a Norte: Via pública - Rua do Adão, Nascente: Herdeiros de Alberto Augusto e Isabel Ressurreição Braz, Sul e Poente: Lote 2, identificada na informação dos serviços técnicos disponível para consulta nos serviços deste Município.
+Eng.º Fernando Francisco Teixeira de Barros, na qualidade de Presidente da Câmara Municipal de Vila Flor, torna público, que a Assembleia Municipal de Vila Flor, na sua reunião Ordinária realizada no passado dia 28 de junho de 2019, mediante proposta da Câmara Municipal de 03 de junho de 2019, em conformidade com o determinado na alínea q) do n.º 1 do artigo 25.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e após período de discussão pública, autorizou a desafetação do domínio público municipal para o domínio privado municipal, da parcela de terreno sobrante do artigo 2085, localizado no loteamento titulados pela Certidão n.º 633/2007, este conhecido como loteamento da Serra (Fonte das Bestas) e [Alvará n.º 2/2006](https://diariodarepublica.pt/dr/detalhe/alvara/2-2006-927230) com a área de 60,86 m2, confrontando a Norte: Via pública - Rua do Adão, Nascente: Herdeiros de [nome], Sul e Poente: Lote 2, identificada na informação dos serviços técnicos disponível para consulta nos serviços deste Município.
 
 1 de outubro de 2019. - O Presidente da Câmara Municipal de Vila Flor, Eng.º Fernando Francisco Teixeira de Barros.
 

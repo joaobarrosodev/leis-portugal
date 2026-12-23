@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 589/2001 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia datada de 29 de Novembro de 2000:
 
-Cristina Maria Ramos Crepo de Carvalho, enfermeira de nível 1 do quadro do Hospital de D. Estefânia - autorizada a licença sem vencimento por um ano, ao abrigo do disposto nos artigos 73.º, 76.º e 77.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 1 de Fevereiro de 2001.
+[nome], enfermeira de nível 1 do quadro do Hospital de D. Estefânia - autorizada a licença sem vencimento por um ano, ao abrigo do disposto nos artigos 73.º, 76.º e 77.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 1 de Fevereiro de 2001.
 
 26 de Fevereiro de 2001. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

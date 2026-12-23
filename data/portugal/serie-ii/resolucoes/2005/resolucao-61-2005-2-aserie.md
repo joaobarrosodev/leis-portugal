@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ validation:
 
 # Resolução n.º 61/2005 (2.ª série)
 
-Resolução n.º 61/2005 (2.ª série). - Nos termos e para os efeitos do artigo 14.º dos Estatutos da Fundação Ricardo do Espírito Santo Silva, aprovados pelo [Decreto-Lei n.º 39190](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39190-1953-528393), de 27 de Abril de 1953, esta instituição é dirigida por um conselho directivo, composto por um presidente, nomeado pelo Governo, por dois vogais por inerência, o presidente da Academia de Belas-Artes e o director-geral do Património, e por dois a quatro vogais cooptados por estes, sendo um representante da família do fundador e o outro escolhido entre pessoas que tenham prestado serviços relevantes à Fundação.
+Resolução n.º 61/2005 (2.ª série). - Nos termos e para os efeitos do artigo 14.º dos Estatutos da Fundação [nome], aprovados pelo [Decreto-Lei n.º 39190](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39190-1953-528393), de 27 de Abril de 1953, esta instituição é dirigida por um conselho directivo, composto por um presidente, nomeado pelo Governo, por dois vogais por inerência, o presidente da Academia de Belas-Artes e o director-geral do Património, e por dois a quatro vogais cooptados por estes, sendo um representante da família do fundador e o outro escolhido entre pessoas que tenham prestado serviços relevantes à Fundação.
 
 Assim:
 
-Nos termos do artigo 14.º dos Estatutos da Fundação Ricardo do Espírito Santo Silva, aprovados pelo [Decreto-Lei n.º 39190](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39190-1953-528393), de 27 de Abril de 1953, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
+Nos termos do artigo 14.º dos Estatutos da Fundação [nome], aprovados pelo [Decreto-Lei n.º 39190](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39190-1953-528393), de 27 de Abril de 1953, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear o licenciado Luís Fernando Ferreira Calado para o cargo de presidente do conselho directivo da Fundação Ricardo do Espírito Santo Silva, sendo para o efeito destacado da Direcção-Geral do Tesouro.
+1 - Nomear o licenciado [nome] para o cargo de presidente do conselho directivo da Fundação [nome], sendo para o efeito destacado da Direcção-Geral do Tesouro.
 
 2 - A presente resolução produz efeitos a partir do dia seguinte ao da sua publicação.
 

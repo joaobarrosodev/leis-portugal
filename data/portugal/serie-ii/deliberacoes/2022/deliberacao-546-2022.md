@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 546/2022
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E. P. E., de 06/04/2022, nomeia-se o Sr. Dr. João Luís Barros da Silva, para o cargo de Diretor do Serviço de Cirurgia Geral, na sequência do processo de acolhimento de manifestação de interesse individual, aberto pelo [Aviso n.º 3592/2022](https://diariodarepublica.pt/dr/detalhe/aviso/3592-2022-179365667), publicado no Diário da República, 2.ª série, n.º 36, de 21 de fevereiro de 2022.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E. P. E., de 06/04/2022, nomeia-se o Sr. Dr. [nome], para o cargo de Diretor do Serviço de Cirurgia Geral, na sequência do processo de acolhimento de manifestação de interesse individual, aberto pelo [Aviso n.º 3592/2022](https://diariodarepublica.pt/dr/detalhe/aviso/3592-2022-179365667), publicado no Diário da República, 2.ª série, n.º 36, de 21 de fevereiro de 2022.
 
 7 de abril de 2022. - O Presidente do Conselho de Administração, Dr. Carlos Alberto Silva.
 

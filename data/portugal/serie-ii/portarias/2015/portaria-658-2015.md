@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Portaria n.º 658/2015
 
-O Palácio do Salvador foi erguido sobre um núcleo trecentista de casas nobres anexas ao Convento do Salvador, que pertenceram a João Esteves da Azambuja, conselheiro do rei D. Pedro e alcaide-mor de Lisboa, e que seu sobrinho, então bispo de Silves, legou a Álvaro Pires de Távora, via pela qual chegou à casa dos condes de Arcos, posteriormente de São Miguel, em cuja posse se conserva.
+O Palácio do Salvador foi erguido sobre um núcleo trecentista de casas nobres anexas ao Convento do Salvador, que pertenceram a [nome], conselheiro do rei [nome] e alcaide-mor de Lisboa, e que seu sobrinho, então bispo de Silves, legou a [nome], via pela qual chegou à casa dos condes de Arcos, posteriormente de São Miguel, em cuja posse se conserva.
 
 Desconhece-se a evolução arquitetónica do conjunto primitivo, sendo presumível que tenha sofrido profundas intervenções ao longo das centúrias, até ruir durante o terramoto de 1755, quando ficou igualmente arruinado o corpo da igreja vizinha. O palácio foi reconstruído por iniciativa do seu proprietário à época, o 6.º conde dos Arcos, com projeto seguramente gizado antes de 1768, do qual resultou um singelo mas imponente edifício cuja larga frontaria, aberta por portal de aparato, domina o Largo do Salvador, no coração do bairro histórico de Alfama.
 

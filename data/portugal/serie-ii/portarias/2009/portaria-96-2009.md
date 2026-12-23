@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1636826:por
 title: Portaria n.º 96/2009
 short_title: null
-summary: Promoção ao posto de TEN da TENG JUR 131331-C, Maria Manuela Lopes Fernandes Morinha
+summary: Promoção ao posto de TEN da TENG JUR [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais JUR
 
-Tenente, o TENG JUR 131331 C Maria Manuela Lopes Fernandes Morinha, assessoria jurídica do CEMFA.
+Tenente, o TENG JUR [número] C [nome], assessoria jurídica do CEMFA.
 
 Conta a antiguidade e os efeitos administrativos desde 01 de Outubro de 2008.
 
 Mantém o escalão remuneratório em que se encontra.
 
-29 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+29 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

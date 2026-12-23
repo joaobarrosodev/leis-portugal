@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à freguesia de Santiago de Bougado, bem como a ampliação, do antigo edifício escolar do núcleo de Lagoa, daquela freguesia, concelho de Santo Tirso e distrito do Porto, inscrito na matriz predial urbana de Santiago de Bougado sob o artigo 950, descrito na Conservatória do Registo Predial de Santo Tirso sob o n.º 33 763 e inscrito a favor do Estado, sob o n.º 11 995.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à freguesia de Santiago de Bougado, bem como a ampliação, do antigo edifício escolar do núcleo de Lagoa, daquela freguesia, concelho de Santo Tirso e distrito do Porto, inscrito na matriz predial urbana de Santiago de Bougado sob o artigo [número], descrito na Conservatória do Registo Predial de Santo Tirso sob o n.º [número] 763 e inscrito a favor do Estado, sob o n.º 11 995.
 
 2.º Reconhecer a utilidade pública da cessão, em virtude de o imóvel se destinar à instalação da sede da Junta e da Assembleia de Freguesia e ainda de serviços no âmbito da assistência social e da cultura.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 25/2002 - AP. - Por deliberações de 20 de Setembro, 3 de Ou
 
 Autorizada a prorrogação do regime de horário acrescido, por um ano e com efeitos a partir de 1 de Dezembro de 2001, aos enfermeiros abaixo mencionados:
 
-Alberto José Pires Lourenço - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-Amândio Paulo Brás Ferreira - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-Célia Maria Bandarrinha de Carvalho - enfermeira.
+[nome] - enfermeira.
 
-Maria do Nascimento Carvalho Salgueiro - enfermeira.
+[nome] - enfermeira.
 
-Susana Paula Pereira Pêgas Perdigão Silva - enfermeira.
+[nome] - enfermeira.
 
 7 de Novembro de 2001. - A Administradora-Delegada, Ana Palmira Antunes de Almeida.

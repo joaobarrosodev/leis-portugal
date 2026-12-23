@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 960/2004 - AP. - Por deliberação de 23 de Março de 2004 do conselho de administração do Instituto da Droga e da Toxicodependência:
 
-Ana Isabel da Silva Barata de Lima Flor, enfermeira graduada do quadro de pessoal do Hospital de Sousa Martins - Guarda - autorizado o regime de acumulação de funções de quinze horas semanais na Delegação Regional do Centro do Instituto da Droga e da Toxicodependência, CAT da Guarda, com efeitos a 2 de Dezembro de 2003.
+[nome], enfermeira graduada do quadro de pessoal do Hospital de Sousa Martins - Guarda - autorizado o regime de acumulação de funções de quinze horas semanais na Delegação Regional do Centro do Instituto da Droga e da Toxicodependência, [nome], com efeitos a 2 de Dezembro de 2003.
 
-Rui Pedro Capelão Paixão, enfermeiro graduado do quadro de pessoal do Hospital de Sousa Martins - Guarda - autorizado o regime de acumulação de funções de quinze horas semanais na Delegação Regional do Centro do Instituto da Droga e da Toxicodependência, CAT da Guarda, com efeitos a 2 de Dezembro de 2003.
+[nome], enfermeiro graduado do quadro de pessoal do Hospital de Sousa Martins - Guarda - autorizado o regime de acumulação de funções de quinze horas semanais na Delegação Regional do Centro do Instituto da Droga e da Toxicodependência, [nome], com efeitos a 2 de Dezembro de 2003.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 
-27 de Abril de 2004. - O Delegado Regional, António Joaquim Ribeiro Felisberto.
+27 de Abril de 2004. - O Delegado Regional, [nome].

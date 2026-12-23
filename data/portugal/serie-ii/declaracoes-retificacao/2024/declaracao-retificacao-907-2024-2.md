@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,19 +146,19 @@ c) Produção de material pedagógico: qualidade e quantidade do material pedag�
 
 No ponto 10, onde se lê:
 
-"Eugénio Pereira Lucas, Professor Coordenador com agregação da ESTG do Instituto Politécnico de Leiria"
+"[nome], Professor Coordenador com agregação da ESTG do Instituto Politécnico de Leiria"
 
 deve ler-se:
 
-"Eugénio Pereira Lucas, professor coordenador principal da ESTG do Instituto Politécnico de Leiria"
+"[nome], professor coordenador principal da ESTG do Instituto Politécnico de Leiria"
 
 No ponto 10.1, onde se lê:
 
-"10.1 - Em caso de impedimento ou ausência, o presidente do júri é substituído pelo vogal Eugénio Pereira Lucas, Professor Coordenador com agregação da ESTG do Instituto Politécnico de Leiria"
+"10.1 - Em caso de impedimento ou ausência, o presidente do júri é substituído pelo vogal [nome], Professor Coordenador com agregação da ESTG do Instituto Politécnico de Leiria"
 
 deve ler-se:
 
-"Eugénio Pereira Lucas, professor coordenador principal da ESTG do Instituto Politécnico de Leiria"
+"[nome], professor coordenador principal da ESTG do Instituto Politécnico de Leiria"
 
 Na aprovação do edital, onde se lê:
 

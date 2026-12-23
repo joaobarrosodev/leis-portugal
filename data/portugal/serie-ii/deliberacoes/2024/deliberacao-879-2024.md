@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ g) Gabinete Jurídico;
 
 h) Gabinete de Marketing e Comunicação.
 
-2 - Ao Vogal do Conselho Diretivo, Dr. Pedro Henrique Pires Lavinha, fica atribuída a responsabilidade de coordenação e gestão dos seguintes departamentos, unidades orgânicas e áreas funcionais:
+2 - Ao Vogal do Conselho Diretivo, Dr. [nome], fica atribuída a responsabilidade de coordenação e gestão dos seguintes departamentos, unidades orgânicas e áreas funcionais:
 
 a) Departamento de Gestão de Recursos Humanos;
 
@@ -214,7 +216,7 @@ i) Autorizar a inscrição e participação dos trabalhadores em funções públ
 
 j) Outorgar protocolos visando a realização de estágios profissionais ou académicos desde que a entidade beneficiária disponha de protocolo celebrado nesta área com o INEM e que da celebração do protocolo não decorram encargos financeiros;
 
-k) Autorizar, caso a caso, e mediante fundamentação adequada, a condução de veículos próprios da frota do INEM por trabalhadores, nos termos do disposto no [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de dezembro, conjugado com o Regulamento de Uso de Veículos do INEM, aprovado pela [Deliberação n.º 825/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/825-2022-186571029), publicada no DR 2.ª série, n.º 142, de 25 de julho;
+k) Autorizar, caso a caso, e mediante fundamentação adequada, a condução de veículos próprios da frota do INEM por trabalhadores, nos termos do disposto no [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de dezembro, conjugado com o Regulamento de Uso de Veículos [nome], aprovado pela [Deliberação n.º 825/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/825-2022-186571029), publicada no DR 2.ª série, n.º 142, de 25 de julho;
 
 l) Autorizar a utilização de veículo próprio em serviço oficial, nos termos legalmente permitidos;
 
@@ -254,7 +256,7 @@ v) Autorizar a passagem de certidões de documentos que contenham matéria confi
 
 w) Proceder à publicação no Diário da República, de atos cuja publicação é obrigatória;
 
-4 - Delegar e subdelegar sem prejuízo do disposto em lei especial, no Vogal do Conselho Diretivo do INEM, I. P., Dr. Pedro Henrique Pires Lavinha, as competências para a prática dos seguintes atos relativos à gestão de recursos humanos, financeiros e patrimoniais, no âmbito das áreas que lhe estão atribuídas no ponto 2 da presente deliberação:
+4 - Delegar e subdelegar sem prejuízo do disposto em lei especial, no Vogal do Conselho Diretivo do INEM, I. P., Dr. [nome], as competências para a prática dos seguintes atos relativos à gestão de recursos humanos, financeiros e patrimoniais, no âmbito das áreas que lhe estão atribuídas no ponto 2 da presente deliberação:
 
 a) Nomear os júris do período experimental e praticar todos os atos atinentes, nos termos previsto na pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho (LTFP);
 
@@ -312,7 +314,7 @@ aa) Despachar assuntos de gestão corrente, nomeadamente, praticar todos os atos
 
 bb) Usar o de cartão de crédito do IGCP “Charge Card” na sua modalidade Base, com plafond máximo de 3.000 euros, para pagamentos, cuja transferência bancária não seja possível ou eficiente, como sejam os pagamentos através de referências multibanco ou de compras na internet, com possibilidade de levantamento de dinheiro para reconstituição do fundo de maneio da unidade de tesouraria, sob sua responsabilidade;
 
-cc) Autorizar, caso a caso, e mediante fundamentação adequada, a condução de veículos próprios da frota do INEM por trabalhadores, nos termos do disposto no [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de dezembro, conjugado com o Regulamento de Uso de Veículos do INEM, aprovado pela [Deliberação n.º 825/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/825-2022-186571029), publicada no DR 2.ª série, n.º 142, de 25 de julho;
+cc) Autorizar, caso a caso, e mediante fundamentação adequada, a condução de veículos próprios da frota do INEM por trabalhadores, nos termos do disposto no [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de dezembro, conjugado com o Regulamento de Uso de Veículos [nome], aprovado pela [Deliberação n.º 825/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/825-2022-186571029), publicada no DR 2.ª série, n.º 142, de 25 de julho;
 
 dd) Autorizar a utilização de veículo o próprio em serviço oficial, nos termos da legalmente permitidos;
 

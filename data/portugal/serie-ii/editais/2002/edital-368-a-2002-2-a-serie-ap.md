@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -348,7 +350,7 @@ Este regulamento entra em vigor após a sua confirmação pelos órgãos municip
 
 Regulamento de Salvaguarda e Revitalização da Zona Histórica
 
-A cidade de Viseu possui uma zona histórica das mais valiosas do País, que não se limita à sé, ao Museu de Grão Vasco e à igreja da Misericórdia, mas compreende todo um vasto conjunto de ruas, praças e edificações erguidas nessa magnífica pedra que é o granito.
+A cidade de Viseu possui uma zona histórica das mais valiosas do País, que não se limita à sé, ao Museu de [nome] e à igreja da Misericórdia, mas compreende todo um vasto conjunto de ruas, praças e edificações erguidas nessa magnífica pedra que é o granito.
 
 Preservar e dinamizar, tem sido uma acção constante desta autarquia, mas dada a extensão e riqueza do nosso património muito há para fazer, com a colaboração de todos.
 
@@ -400,7 +402,7 @@ f) Revitalizar os espaços públicos existentes fomentando a sua conservação e
 
 ###### Artigo 2.º — Aplicabilidade na cidade de Viseu
 
-O presente Regulamento aplica-se à zona de protecção da Sé de Viseu e Museu Grão Vasco, constituída por força do Decreto de 16 de Junho de 1910 e do [Decreto n.º 9953](https://diariodarepublica.pt/dr/detalhe/decreto/9953-1924-547630), de 31 de Julho de 1924.
+O presente Regulamento aplica-se à zona de protecção da Sé de Viseu e Museu [nome], constituída por força do Decreto de 16 de Junho de 1910 e do [Decreto n.º 9953](https://diariodarepublica.pt/dr/detalhe/decreto/9953-1924-547630), de 31 de Julho de 1924.
 
 ###### Artigo 3.º — Extensão da aplicabilidade
 

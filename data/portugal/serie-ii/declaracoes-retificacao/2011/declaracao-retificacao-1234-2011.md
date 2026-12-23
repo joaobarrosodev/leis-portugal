@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,19 +90,19 @@ Declaração de rectificação n.º 1234/2011
 
 Por ter sido indevidamente publicado no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2011, rectifica-se a composição e identificação do júri do procedimento concursal comum para a contratação por tempo indeterminado de três assistentes técnicos a que se refere o aviso n.º 14706/2011, que passa a ter a seguinte constituição:
 
-Presidente - Natália Ferreira Santos Tomás, Técnico Superior dos SAS/IPL.
+Presidente - [nome], Técnico Superior dos SAS/IPL.
 
 Vogais efectivos:
 
-1.º Luís Carlos Vieira Rosa, técnico superior dos SAS/IPL.
+1.º [nome], técnico superior dos SAS/IPL.
 
-2.º Ana Lúcia Sousa Fortunato, técnico superior do IPL.
+2.º [nome], técnico superior do IPL.
 
 Vogais suplentes:
 
-1.º Celina Maria de Melo Gaspar, técnico superior dos SAS/IPL.
+1.º [nome], técnico superior dos SAS/IPL.
 
-2.º Cecília Maria Henriques Marques, técnica superior do IPL.
+2.º [nome], técnica superior do IPL.
 
 29 de Julho de 2011. - O Administrador, Miguel Júlio Teixeira Guerreiro Jerónimo.
 

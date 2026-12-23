@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ Deliberação n.º 1142/2001 - AP. - Por deliberação do conselho de administra
 
 Celebrado contrato de trabalho a termo certo, ao abrigo dos n.os 2 e 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses eventualmente renovável por um único e igual período e o vencimento correspondente ao índice 120 do escalão 1 do mapa II do [Decreto-Lei n.º 19/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1999-180025), de 27 de Janeiro, com o médico urologista abaixo mencionado, a partir da data que a seguir se indica:
 
-José Manuel Barros Leitão - 1 de Março de 2001.
+[nome] - 1 de Março de 2001.
 
 16 de Maio de 2001. - O Administrador-Delegado, Vasconcellos Guimarães.

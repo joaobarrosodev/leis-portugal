@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Acordo Coletivo de Trabalho de Entidade Empregadora Pública celebrado entre o M
 
 Preâmbulo
 
-O Regime de Contrato de Trabalho em Funções Públicas (doravante abreviadamente denominado por "RCTFP"), aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho. Atendendo às especificidades dos serviços que o Município da Praia da Vitória presta aos seus munícipes e utentes, e ainda os meios de que deve dispor para prossecução dos objetivos, importa salvaguardar os direitos dos trabalhadores necessários à sua realização, definindo-se assim as modalidades de horários a estabelecer no Município da Praia da Vitória. Neste sentido, é estabelecido o presente Acordo Coletivo de Trabalho de Entidade Empregadora Pública, entre o Município da Praia da Vitória, representado pelo seu Presidente, Roberto Lúcio da Silva Pereira Monteiro e o Sindicato dos Trabalhadores da Administração Pública e de Entidades com fins públicos, representado por Orivaldo Manuel Bettencourt Costa Chaves.
+O Regime de Contrato de Trabalho em Funções Públicas (doravante abreviadamente denominado por "RCTFP"), aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho. Atendendo às especificidades dos serviços que o Município da Praia da Vitória presta aos seus munícipes e utentes, e ainda os meios de que deve dispor para prossecução dos objetivos, importa salvaguardar os direitos dos trabalhadores necessários à sua realização, definindo-se assim as modalidades de horários a estabelecer no Município da Praia da Vitória. Neste sentido, é estabelecido o presente Acordo Coletivo de Trabalho de Entidade Empregadora Pública, entre o Município da Praia da Vitória, representado pelo seu Presidente, Roberto Lúcio da Silva Pereira Monteiro e o Sindicato dos Trabalhadores da Administração Pública e de Entidades com fins públicos, representado por [nome].
 
 Acordo Coletivo de Trabalho de Entidade Empregadora Pública do Município da Praia da Vitória.
 
@@ -564,7 +566,7 @@ Roberto Lúcio da Silva Pereira Monteiro, Presidente da Câmara Municipal da Pra
 
 Pela Associação Sindical:
 
-Orivaldo Manuel Bettencourt Costa Chaves, na qualidade de mandatário do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
+[nome], na qualidade de mandatário do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
 
 Depositado em 30 de julho de 2014, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 105/2014, a fls. 23 do Livro n.º 1.
 

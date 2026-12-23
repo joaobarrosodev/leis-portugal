@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 181, de 17 de Setembro de 2009, a p. 37989, o despacho (extracto) n.º 20884/2009, de novo se publica:
 
-«Ao abrigo do disposto nos n.os 5 e 6 do artigo 4.º do [Decreto-Lei n.º 82/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2009-603229), de 2 de Abril, conjugado com a alínea d) do artigo 15.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de Fevereiro, com a redacção dada pelo artigo 12.º do [Decreto-Lei n.º 81/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2009-603228), de 2 de Abril, designo, em comissão de serviço, delegada de saúde a Dr.ª Maria Alcina Gomes da Silva, assistente graduada da carreira médica de saúde pública, sob proposta do conselho directivo da Administração Regional de Saúde Centro, I. P., ouvido o director executivo do Agrupamento de Centros de Saúde/ACES Baixo Mondego II.»
+«Ao abrigo do disposto nos n.os 5 e 6 do artigo 4.º do [Decreto-Lei n.º 82/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2009-603229), de 2 de Abril, conjugado com a alínea d) do artigo 15.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de Fevereiro, com a redacção dada pelo artigo 12.º do [Decreto-Lei n.º 81/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2009-603228), de 2 de Abril, designo, em comissão de serviço, delegada de saúde a Dr.ª [nome], assistente graduada da carreira médica de saúde pública, sob proposta do conselho directivo da Administração Regional de Saúde Centro, I. P., ouvido o director executivo do Agrupamento de Centros de Saúde/ACES Baixo Mondego II.»
 
 18 de Setembro de 2009. - O Director-Geral, Francisco George.
 

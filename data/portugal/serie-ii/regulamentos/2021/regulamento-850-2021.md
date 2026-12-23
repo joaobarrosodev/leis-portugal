@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1524,7 +1526,7 @@ h) Participar, mediante a celebração de protocolos com as entidades públicas,
 
 i) Dinamizar a atividade cultural do município através da promoção de iniciativas municipais ou de apoio a ações de coletividades locais;
 
-j) No âmbito do Teatro Ribeiro Conceição, organizar e promover a programação de um cartaz de espetáculos, nas áreas da música, do teatro, da dança, do cinema, entre outros, com a preocupação constante de criar e fidelizar novos públicos para este projeto.
+j) No âmbito do Teatro [nome], organizar e promover a programação de um cartaz de espetáculos, nas áreas da música, do teatro, da dança, do cinema, entre outros, com a preocupação constante de criar e fidelizar novos públicos para este projeto.
 
 4 - Nos temos do estabelecido no [Decreto-Lei n.º 22/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2019-118748849), de 30 de janeiro, que desenvolve o quadro de transferência de competências para os Municípios, no domínio da cultura, é competência dos órgãos municipais:
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1467315:por
 title: Regulamento n.º 208/2009
 short_title: null
-summary: Regulamento das Provas de Admissão para Maiores de 23 Anos da Escola Superior de Saúde Ribeiro Sanches
+summary: Regulamento das Provas de Admissão para Maiores de 23 Anos da Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ Nos termos do n.º 3, do artigo 14.º do [Decreto-Lei n.º 64/2006](https://diar
 
 Comunicada em 8 de Maio de 2009, à Direcção-Geral do Ensino Superior, tendo em vista a divulgação através do seu sítio na Internet;
 
-Manda o Presidente do Conselho de Administração da entidade instituidora da Escola Superior de Saúde Ribeiro Sanches que se publique o Regulamento das Provas de Admissão para Maiores de 23 Anos, nos termos constantes do anexo ao presente despacho.
+Manda o Presidente do Conselho de Administração da entidade instituidora da Escola Superior de Saúde [nome] que se publique o Regulamento das Provas de Admissão para Maiores de 23 Anos, nos termos constantes do anexo ao presente despacho.
 
-## ANEXO — Escola Superior de Saúde Ribeiro Sanches
+## ANEXO — Escola Superior de Saúde [nome]
 
 Regulamento das Provas de Admissão para Maiores de 23 Anos
 
@@ -108,13 +110,13 @@ Regulamento das Provas de Admissão para Maiores de 23 Anos
 
 Pelo [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, foi revogado o [Decreto-Lei n.º 198/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-1979-381171), de 29 de Junho, e o respectivo Regulamento do "Exame Extraordinário de Avaliação de Capacidade para Acesso ao Ensino Superior", e foi definido um novo modelo de acesso ao Ensino Superior, que entrou em vigor no dia 22 de Março de 2006.
 
-Deste modo, nos termos do artigo 14.º do mesmo Decreto-Lei, torna-se necessário dotar a Escola Superior de Saúde Ribeiro Sanches com o regulamento das provas a prestar pelos candidatos maiores de 23 anos, que pretendam frequentar a Escola.
+Deste modo, nos termos do artigo 14.º do mesmo Decreto-Lei, torna-se necessário dotar a Escola Superior de Saúde [nome] com o regulamento das provas a prestar pelos candidatos maiores de 23 anos, que pretendam frequentar a Escola.
 
-Assim, ouvidos os órgãos académicos competentes e nos termos da alínea a), do artigo 11.º, e da alínea e), do artigo 17.º, dos Estatutos da Escola Superior de Saúde Ribeiro Sanches, o Director e o Administrador aprovam o seguinte Regulamento:
+Assim, ouvidos os órgãos académicos competentes e nos termos da alínea a), do artigo 11.º, e da alínea e), do artigo 17.º, dos Estatutos da Escola Superior de Saúde [nome], o Director e o Administrador aprovam o seguinte Regulamento:
 
 ###### Artigo 1.º — Objecto e âmbito
 
-1 - O presente Regulamento das Provas de Admissão à Escola Superior de Saúde Ribeiro Sanches, nos termos do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, estabelece os critérios pedagógicos e os procedimentos administrativos para admissão dos candidatos ao ensino superior maiores de 23 anos, que se enquadrem na previsão do n.º 5, do artigo 12.º, da Lei de Bases do Sistema Educativo, na redacção que lhe foi dada pela [Lei n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), de 30 de Agosto.
+1 - O presente Regulamento das Provas de Admissão à Escola Superior de Saúde [nome], nos termos do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, estabelece os critérios pedagógicos e os procedimentos administrativos para admissão dos candidatos ao ensino superior maiores de 23 anos, que se enquadrem na previsão do n.º 5, do artigo 12.º, da Lei de Bases do Sistema Educativo, na redacção que lhe foi dada pela [Lei n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), de 30 de Agosto.
 
 2 - Este Regulamento aplica-se aos candidatos que pretendam ingressar no ano lectivo de 2009/2010.
 
@@ -148,7 +150,7 @@ A entrevista e a apreciação do currículo do candidato representam, cada uma, 
 
 ###### Artigo 6.º — Composição e forma de nomeação do júri
 
-O júri das provas é composto por um presidente e dois vogais, sendo o presidente o Director da ERISA, um vogal o Director do Curso a que o Estudante se candidata sendo o outro vogal designado pelo Director, de entre os professores da Escola Superior de Saúde Ribeiro Sanches.
+O júri das provas é composto por um presidente e dois vogais, sendo o presidente o Director da ERISA, um vogal o Director do Curso a que o Estudante se candidata sendo o outro vogal designado pelo Director, de entre os professores da Escola Superior de Saúde [nome].
 
 ###### Artigo 7.º — Recurso das classificações
 
@@ -194,7 +196,7 @@ No prazo de 5 dias úteis, contados da data da publicação dos resultados, os c
 
 ###### Artigo 10.º — Casos Omissos
 
-Aos casos omissos neste Regulamento, aplicam-se, com as necessárias adaptações, as disposições gerais contidas nos Regulamentos da Escola Superior de Saúde Ribeiro Sanches.
+Aos casos omissos neste Regulamento, aplicam-se, com as necessárias adaptações, as disposições gerais contidas nos Regulamentos da Escola Superior de Saúde [nome].
 
 2 de Fevereiro de 2009. - O Director, Pedro Amores da Silva. - O Administrador, Manuel Almeida Damásio.
 

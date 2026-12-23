@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ Projecto de Regulamento e Tabela de Taxas e outras Receitas do Município de Alp
 
 Mário Fernando Atracado Pereira, Presidente da Câmara Municipal de Alpiarça, em cumprimento da deliberação de Câmara, ocorrida na reunião ordinária de 20 de Abril de 2010, torna público o presente Projecto de Regulamento e Tabela de Taxas e Outras Receitas do Município de Alpiarça e o respectivo Relatório de Suporte à Fundamentação Económica e Financeira da Tabela de Taxas e Outras Receitas Município de Alpiarça, doravante TTORM, para apreciação pública, nos termos dos artigos 117.º e 118.º, do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro.
 
-As sugestões, propostas, pareceres e ou reclamações, a apresentar obrigatoriamente por escrito, no prazo de 30 dias seguidos a contar da data de publicação deste Edital no Diário da República, serão dirigidas ao Presidente da Câmara Municipal de Alpiarça, por via postal para Rua José Relvas, 374 - Apartado 25, 2094-909 Alpiarça; entregues pessoalmente na Divisão Municipal Administrativa e Financeira; por fax: 00351 243 559 105; ou correio-electrónico: atendimento@cm-alpiarca.pt, com indicação do nome do remetente, morada e número de identificação fiscal.
+As sugestões, propostas, pareceres e ou reclamações, a apresentar obrigatoriamente por escrito, no prazo de 30 dias seguidos a contar da data de publicação deste Edital no Diário da República, serão dirigidas ao Presidente da Câmara Municipal de Alpiarça, por via postal para Rua José Relvas, 374 - Apartado 25, 2094-909 Alpiarça; entregues pessoalmente na Divisão Municipal Administrativa e Financeira; por fax: [número]5; ou correio-electrónico: atendimento@cm-alpiarca.pt, com indicação do nome do remetente, morada e número de identificação fiscal.
 
 Para constar se publica o presente Edital e outros de igual teor que vão ser afixados nos lugares públicos do costume, publicado no DR, e no site deste Município: www.cm-alpiarca.pt.
 

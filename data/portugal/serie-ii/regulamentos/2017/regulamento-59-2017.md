@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:105788137:por
 title: Regulamento n.º 59/2017
 short_title: null
-summary: Regulamento do Prémio Literário «Alves Redol»
+summary: Regulamento do Prémio Literário «[nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ validation:
 
 # Regulamento n.º 59/2017
 
-Nos termos do artigo 139.º, do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/01, publica-se o [Regulamento n.º 1/2017](https://diariodarepublica.pt/dr/detalhe/regulamento/1-2017-105669464) - Regulamento do Prémio Literário "Alves Redol", aprovado pela assembleia municipal na sua sessão extraordinária de 2016/12/28, mediante proposta da câmara municipal, aprovada na sua reunião ordinária de 2016/12/21, conforme consta do edital n.º 1/2017, datado de 2017/01/03.
+Nos termos do artigo 139.º, do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/01, publica-se o [Regulamento n.º 1/2017](https://diariodarepublica.pt/dr/detalhe/regulamento/1-2017-105669464) - Regulamento do Prémio Literário "[nome]", aprovado pela assembleia municipal na sua sessão extraordinária de 2016/12/28, mediante proposta da câmara municipal, aprovada na sua reunião ordinária de 2016/12/21, conforme consta do edital n.º 1/2017, datado de 2017/01/03.
 
 [Regulamento n.º 1/2016](https://diariodarepublica.pt/dr/detalhe/regulamento/1-2016-72991368)
 
-Regulamento do Prémio Literário "Alves Redol "
+Regulamento do Prémio Literário "[nome] "
 
-1 - A Câmara Municipal de Vila Franca de Xira institui o Prémio Literário "Alves Redol", prestando assim homenagem à memória do grande romancista vila-franquense.
+1 - A Câmara Municipal de Vila Franca de Xira institui o Prémio Literário "[nome]", prestando assim homenagem à memória do grande romancista vila-franquense.
 
 2 - As modalidades literárias aceites neste Prémio são Conto e Romance.
 
@@ -126,7 +128,7 @@ Departamento de Cultura e Educação
 
 Fábrica das Palavras/Biblioteca Municipal de Vila Franca de Xira
 
-Prémio Literário "Alves Redol"
+Prémio Literário "[nome]"
 
 Largo Mário Magalhães Infante, 14
 
@@ -136,11 +138,11 @@ Cais de Vila Franca de Xira
 
 12 - O júri será constituído por três elementos:
 
-Ana Cristina Silva/escritora vila-franquense e representante do Município de Vila Franca de Xira.
+[nome]/escritora vila-franquense e representante do Município de Vila Franca de Xira.
 
-Manuel Frias Martins/Ensaísta e representante da Associação Portuguesa de Críticos Literários.
+[nome]/Ensaísta e representante da Associação Portuguesa de Críticos Literários.
 
-Miguel Real/escritor e crítico literário.
+[nome]/escritor e crítico literário.
 
 13 - Serão atribuídos os seguintes prémios em cada uma das modalidades:
 
@@ -166,11 +168,11 @@ Romance: 7500 (euro).
 
 21 - A Câmara Municipal de Vila Franca de Xira poderá apoiar a edição dos trabalhos premiados através da eventual aquisição, devidamente ponderada em momento próprio, de um determinado número de exemplares.
 
-22 - Para efeitos do apoio à edição, a editora terá de incluir obrigatoriamente no corpo gráfico da obra a menção do Prémio Literário Alves Redol, bem como a entidade organizadora do mesmo: Câmara Municipal de Vila Franca de Xira/Divisão de Bibliotecas e Documentação.
+22 - Para efeitos do apoio à edição, a editora terá de incluir obrigatoriamente no corpo gráfico da obra a menção do Prémio Literário [nome], bem como a entidade organizadora do mesmo: Câmara Municipal de Vila Franca de Xira/Divisão de Bibliotecas e Documentação.
 
 23 - As obras não premiadas poderão ser levantadas pelos autores na Biblioteca Municipal de Vila Franca de Xira, até dois meses após a divulgação dos prémios, não assumindo a Câmara Municipal de Vila Franca de Xira qualquer responsabilidade findo esse prazo.
 
-24 - O não cumprimento do enunciado neste Regulamento levará à exclusão da participação no Prémio Literário "Alves Redol".
+24 - O não cumprimento do enunciado neste Regulamento levará à exclusão da participação no Prémio Literário "[nome]".
 
 25 - Os casos omissos neste Regulamento serão resolvidos pela Câmara Municipal de Vila Franca de Xira.
 

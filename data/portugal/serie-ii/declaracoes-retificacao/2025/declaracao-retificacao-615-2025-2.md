@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,8 +91,8 @@ validation:
 
 No [Aviso n.º 16109/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/16109-2025-923133591), publicado em 1 de julho de 2025, retifica-se o nome do diretor do agrupamento de escolas bem como a data da publicação.
 
-Onde se lê «6 de dezembro de 2024. - O Diretor, José António Paulo Felgueiras.» deve ler-se «18 de junho de 2025. - A Diretora, Filipa M.ª Anjos Carvalho.».
+Onde se lê «6 de dezembro de 2024. - O Diretor, José António Paulo Felgueiras.» deve ler-se «18 de junho de 2025. - A Diretora, Filipa M.ª [nome].».
 
-1 de julho de 2025. - A Diretora, Filipa M.ª Anjos Carvalho.
+1 de julho de 2025. - A Diretora, Filipa M.ª [nome].
 
 319245952

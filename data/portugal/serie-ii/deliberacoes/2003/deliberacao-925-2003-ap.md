@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 925/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 2 de Julho de 2003:
 
-Sónia Regina Vaz dos Santos, assistente administrativa, em regime de contrato de trabalho a termo certo no Centro de Saúde de Armamar - autorizada a renovação do respectivo contrato, por mais três meses, com efeitos a partir de 3 de Julho de 2003.
+[nome], assistente administrativa, em regime de contrato de trabalho a termo certo no Centro de Saúde de Armamar - autorizada a renovação do respectivo contrato, por mais três meses, com efeitos a partir de 3 de Julho de 2003.
 
 10 de Julho de 2003. - O Coordenador, José Manuel Henriques Mota de Faria.

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,9 +103,9 @@ validation:
 
 # Portaria n.º 98/2014
 
-A capela funerária de Nossa Senhora da Piedade, anexa à nave principal da Igreja de Nossa Senhora da Conceição de Mogofores, foi mandada edificar cerca de 1670-1672 por Cristóvão Pinto de Paiva, fidalgo da Casa Real.
+A capela funerária de Nossa Senhora da Piedade, anexa à nave principal da Igreja de Nossa Senhora da [nome], foi mandada edificar cerca de 1670-1672 por [nome], fidalgo da Casa Real.
 
-O imóvel desenvolve-se em planta centralizada composta por quadrado com ângulos cortadas por quatro arcos de volta perfeita onde assenta a cúpula de oito caixotões, tipologia ligada ao Maneirismo coimbrão de Seiscentos, com evidentes influências eruditas da obra de João de Ruão. O retábulo, de talha dourada, constitui já um modelo de transição entre o gosto maneirista e as formas barrocas.
+O imóvel desenvolve-se em planta centralizada composta por quadrado com ângulos cortadas por quatro arcos de volta perfeita onde assenta a cúpula de oito caixotões, tipologia ligada ao Maneirismo coimbrão de Seiscentos, com evidentes influências eruditas da obra de [nome]. O retábulo, de talha dourada, constitui já um modelo de transição entre o gosto maneirista e as formas barrocas.
 
 A classificação da Capela de Nossa Senhora da Piedade, na Igreja de Nossa Senhora da Conceição, paroquial de Mogofores, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu valor estético, técnico e material intrínseco, e à sua conceção arquitetónica.
 

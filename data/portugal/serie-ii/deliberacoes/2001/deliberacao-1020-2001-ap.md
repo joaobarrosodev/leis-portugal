@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1020/2001 - AP. - Por deliberação do conselho de administração de 27 de Abril de 2001:
 
-Maria Clara Barcelos de Morais Barbot, assistente graduada de neuropediatria - nomeada, precedendo concurso, chefe de serviço de neuropediatria, escalão 1, índice 175, do quadro de pessoal médico deste Hospital, ficando exonerada da situação anterior com efeitos à data da publicação no Diário da República.
+[nome], assistente graduada de neuropediatria - nomeada, precedendo concurso, chefe de serviço de neuropediatria, escalão 1, índice 175, do quadro de pessoal médico deste Hospital, ficando exonerada da situação anterior com efeitos à data da publicação no Diário da República.
 
-Cisaltina Maria Ribeiro da Rocha Videira, técnica principal de radiologia - nomeada, precedendo concurso interno de acesso limitado, técnica especialista de radiologia, escalão 1, índice 175, do quadro de pessoal deste Hospital, ficando exonerada da situação anterior com efeitos à data da publicação no Diário da República.
+[nome], técnica principal de radiologia - nomeada, precedendo concurso interno de acesso limitado, técnica especialista de radiologia, escalão 1, índice 175, do quadro de pessoal deste Hospital, ficando exonerada da situação anterior com efeitos à data da publicação no Diário da República.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

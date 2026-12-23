@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1680/2003. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 6 de Outubro de 2003:
 
-Dr.ª Maria Júlia Cardoso da Costa Gonçalves, assistente hospitalar de otorrinolaringologia, do quadro de pessoal do Hospital de São Teotónio, S. A., Viseu - autorizada a licença sem vencimento de curta duração, com início a 13 de Novembro e termo a 27 de Novembro de 2003. (Isento de visto do Tribunal de Contas.)
+Dr.ª [nome], assistente hospitalar de otorrinolaringologia, do quadro de pessoal do Hospital de São Teotónio, S. A., Viseu - autorizada a licença sem vencimento de curta duração, com início a 13 de Novembro e termo a 27 de Novembro de 2003. (Isento de visto do Tribunal de Contas.)
 
 17 de Outubro de 2003. - O Chefe da Repartição de Pessoal, António Martins da Silva.

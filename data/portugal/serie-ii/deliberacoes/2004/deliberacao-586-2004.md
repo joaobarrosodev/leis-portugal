@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 586/2004
 
-Deliberação n.º 586/2004. - Por deliberação do conselho de administração de 30 de Março de 2004, o conselho de administração deste Hospital decidiu delegar, nos termos da legislação vigente e na pessoa da vogal não executiva do mesmo conselho Maria Aldina Tavares Figueiredo Líbano, as competências que seguidamente se discriminam:
+Deliberação n.º 586/2004. - Por deliberação do conselho de administração de 30 de Março de 2004, o conselho de administração deste Hospital decidiu delegar, nos termos da legislação vigente e na pessoa da vogal não executiva do mesmo conselho [nome], as competências que seguidamente se discriminam:
 
 Delegações competências na enfermeira-directora relativas ao pessoal de enfermagem e auxiliar de acção médica:
 

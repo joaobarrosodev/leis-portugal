@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Nos termos do disposto no artigo 5.º do Código do Procedimento Administrativo 
 
 A composição do júri passa a incluir o seguinte membro adicional:
 
-«Doutor António Manuel Leal Ferreira Mendonça Fonseca, professor catedrático da Faculdade de Desporto da Universidade do Porto.»
+«Doutor [nome], professor catedrático da Faculdade de Desporto da Universidade do Porto.»
 
 2 - Alteração ao ponto 12.2 (composição do júri):
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,29 +92,29 @@ Por ter sido publicada com inexatidão na 2.ª série do Diário da República, 
 
 Onde se lê:
 
-«Neste sentido, o Conselho Diretivo deliberou, sob proposta do Senhor Coordenador Dr. Pedro Morgado, como membros da Coordenação Regional de Saúde Mental, a Senhora Dr.ª Ana Sofia Silva Pinto como Psiquiatra; a Senhora Dr.ª Carla Mafalda Castro Ferreira Martins do Rio como Psiquiatra; O Senhor Francisco Miguel Correia Sampaio como Enfermeiro; a Senhora Dr.ª Otília Queirós como Pedopsiquiatra; a Senhora Dr.ª Sara Cristina de Pina Gonçalves de Sousa como Terapeuta Ocupacional; o Senhor Dr. Rui Manuel Campos Macedo Gonçalves como representante dos Agrupamentos de Centros de Saúde; a Senhora Dr.ª Eunice Donzília Rocha da Silva como Psicóloga; a Senhora Dr.ª Maria Teresa Vieira Dolgner como Assistente Social e a Senhora Dr.ª Maria Cristina de Castro Brito Ramos Paz de Amorim como Responsável pelo Acompanhamento do Plano Regional da Saúde para as Demências.»
+«Neste sentido, o Conselho Diretivo deliberou, sob proposta do Senhor Coordenador Dr. [nome], como membros da Coordenação Regional de Saúde Mental, a Senhora Dr.ª [nome] como Psiquiatra; a Senhora Dr.ª [nome] como Psiquiatra; O Senhor [nome] como Enfermeiro; a Senhora Dr.ª [nome] como Pedopsiquiatra; a Senhora Dr.ª [nome] como Terapeuta Ocupacional; o Senhor Dr. [nome] como representante dos Agrupamentos de Centros de Saúde; a Senhora Dr.ª [nome] como Psicóloga; a Senhora Dr.ª [nome] como Assistente Social e a Senhora Dr.ª [nome] como Responsável pelo Acompanhamento do Plano Regional da Saúde para as Demências.»
 
 deve ler-se:
 
 «Neste sentido, o Conselho Diretivo deliberou, sob proposta do Coordenador Regional de Saúde Mental, nomear como membros da Coordenação Regional de Saúde Mental da Administração Regional de Saúde do Norte, I. P., os seguintes profissionais:
 
-Rui Manuel Campos Macedo Gonçalves, Médico de Família da Unidade de Saúde MaxiSaúde, do Agrupamento de Centros de Saúde do Cávado I - Braga, como representante dos Agrupamentos de Centros de Saúde;
+[nome], Médico de Família da Unidade de Saúde MaxiSaúde, do Agrupamento de Centros de Saúde do Cávado I - Braga, como representante dos Agrupamentos de Centros de Saúde;
 
-Maria Cristina de Castro Brito Ramos Paz de Amorim, Psiquiatra, do Hospital de Magalhães Lemos, E. P. E., como Responsável pelo Acompanhamento do Plano Regional da Saúde para as Demências;
+[nome], Psiquiatra, do Hospital de Magalhães Lemos, E. P. E., como Responsável pelo Acompanhamento do Plano Regional da Saúde para as Demências;
 
-Ana Sofia Silva Pinto, Psiquiatra, do Centro Hospitalar e Universitário do Porto;
+[nome], Psiquiatra, do Centro Hospitalar e Universitário do Porto;
 
-Carla Mafalda Castro Ferreira Martins do Rio, Psiquiatra, do Centro Hospitalar do Tâmega e Sousa, E. P. E.;
+[nome], Psiquiatra, do Centro Hospitalar do Tâmega e Sousa, E. P. E.;
 
-Otília Queirós, Pedopsiquiatra, do Centro Hospitalar e Universitário do Porto;
+[nome], Pedopsiquiatra, do Centro Hospitalar e Universitário do Porto;
 
-Francisco Miguel Correia Sampaio, Enfermeiro especialista em enfermagem de Saúde Mental e Psiquiátrica, Professor na Escola Superior de Saúde Fernando Pessoa;
+[nome], Enfermeiro especialista em enfermagem de Saúde Mental e Psiquiátrica, Professor na Escola Superior de Saúde [nome];
 
-Eunice Donzília Rocha da Silva, Psicóloga, do Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.;
+[nome], Psicóloga, do Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.;
 
-Maria Teresa Vieira Dolgner, Assistente Social do Agrupamento de Centros de Saúde do Grande Porto II - Gondomar;
+[nome], Assistente Social do Agrupamento de Centros de Saúde do Grande Porto II - Gondomar;
 
-Sara Cristina de Pina Gonçalves de Sousa, Terapeuta Ocupacional, do Centro Hospitalar e Universitário de São João, E. P. E.»
+[nome], Terapeuta Ocupacional, do Centro Hospitalar e Universitário de São João, E. P. E.»
 
 25/05/2022. - A Vice-Presidente do Conselho Diretivo, Maria Clara Castro.
 

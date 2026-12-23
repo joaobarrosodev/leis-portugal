@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,7 +182,7 @@ f) Administrativa geral, financeira e informática.
 
 1 - É destinatário do programa, a pessoa que reúna, cumulativamente, os seguintes requisitos:
 
-a) Seja residente em Barrancos há pelo menos 12 meses, situação que deve ser confirmada pelo sistema de recenseamento eleitoral;
+a) Seja residente em [morada] há pelo menos 12 meses, situação que deve ser confirmada pelo sistema de recenseamento eleitoral;
 
 b) Tenha entre 18 e 65 anos de idade;
 

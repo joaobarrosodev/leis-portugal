@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -235,7 +237,7 @@ Eleição do presidente do Instituto Politécnico da Guarda
 
 Nos termos e para os efeitos previstos nos artigos 86.º e seguintes da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, diploma que define o Regime Jurídico das Instituições de Ensino Superior, 33.º dos Estatutos do Instituto Politécnico da Guarda (Diário da República, 2.ª série, n.º 171, de 4 de setembro de 2008), e do Regulamento de Eleição do Presidente do Instituto Politécnico da Guarda (cf. www.ipg.pt), faz-se público que, por iniciativa do Conselho Geral do Instituto, datada de ... de ... 200..., se encontra aberta a fase de candidaturas para eleição do presidente do Instituto Politécnico da Guarda, nos termos e condições seguintes:
 
-1 - Identificação e contactos: Instituto Politécnico da Guarda, Secretariado da Presidência do Instituto Politécnico da Guarda. Endereço: Avenida do Dr. Francisco Sá Carneiro, 50, Guarda, 6300-559 Guarda. Telefone: 00351 271 220 111/fax: 00351 271 222 690. Endereço eletrónico: ipg@ipg.pt.
+1 - Identificação e contactos: Instituto Politécnico da Guarda, Secretariado da Presidência do Instituto Politécnico da Guarda. Endereço: Avenida do Dr. Francisco Sá Carneiro, 50, Guarda, 6300-559 Guarda. Telefone: [número]1/fax: [número]0. Endereço eletrónico: ipg@ipg.pt.
 
 2 - Destinatários: a candidatura é aberta a todos quantos se encontrem nas condições mencionadas nas alíneas a) ou b) do n.º 4 do artigo 86.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, designadamente os seguintes:
 

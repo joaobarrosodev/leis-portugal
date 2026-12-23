@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ Deliberação n.º 2273/2002 - AP. - Por deliberação do conselho de administra
 
 Período de 1 de Novembro de 2002 a 30 de Abril de 2003:
 
-Dália Maria Ribeiro Silva - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria Lucinda Campos da Silva Maia - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Ana Olívia Salgueiro Eusébio - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria de Lurdes Pimenta Ferreira da Mota - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Rosa Pereira Duarte Rodrigues - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Deolinda Maria Amorim Azevedo - enfermeira especialista.
+[nome] - enfermeira especialista.
 
 Período de 1 de Novembro de 2002 a 30 de Abril de 2003:
 
-Maria Ester Sampaio de Matos - enfermeira graduada.
+[nome] - enfermeira graduada.
 
 6 de Novembro de 2002. - O Director, Pedro dos Reis Pedroso Lima.

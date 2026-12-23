@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2417989:por
 title: Portaria n.º 951/2009
 short_title: null
-summary: Promoção ao posto de TEN do ALF ENGEL 130806-J, José Manuel Batista Monteiro
+summary: Promoção ao posto de TEN do ALF ENGEL [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,12 +98,12 @@ Quadro de Oficiais ENGEL:
 
 Tenente, o:
 
-ALF ENGEL 130806-J, José Manuel Batista Monteiro - DE.
+ALF ENGEL [número], [nome] - DE.
 
 Conta a antiguidade e os efeitos administrativos desde 01OUT08.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do D. L. n.º 328/99, de 18AGO.
 
-23 de Junho de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal, Carlos José Tia, TGEN/PILAV.
+23 de Junho de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal, [nome], TGEN/PILAV.
 
 202390094

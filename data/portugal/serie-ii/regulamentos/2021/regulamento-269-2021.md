@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -248,6 +250,6 @@ Quando haja urgência, a aplicação das medidas previstas neste Regulamento é 
 
 Na publicação do resultado da distribuição, em todas as espécies, deve ser feita menção das alterações determinadas, por meio de pauta disponibilizada automaticamente e por meios eletrónicos em página informática de acesso público do Ministério da Justiça, nos termos definidos na portaria prevista no artigo 132.º, n.º 2, do Código de Processo Civil.
 
-1 de março de 2021. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+1 de março de 2021. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome].
 
 314026821

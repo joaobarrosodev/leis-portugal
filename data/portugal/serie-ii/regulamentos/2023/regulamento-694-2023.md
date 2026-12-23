@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:214686209:por
 title: Regulamento n.º 694/2023
 short_title: null
-summary: Aprova a alteração ao Regulamento do Prémio de Pintura Henrique Pousão
+summary: Aprova a alteração ao Regulamento do Prémio de Pintura [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ validation:
 
 # Regulamento n.º 694/2023
 
-Inácio José Ludovico Esperança, Presidente da Câmara Municipal de Vila Viçosa, faz público que a Assembleia Municipal de Vila Viçosa, em Sessão Ordinária realizada em 28 de abril de 2023, deliberou aprovar a alteração ao Regulamento do Prémio de Pintura Henrique Pousão, cujo Projeto foi aprovado pela Câmara Municipal em reunião realizada em 19 de abril de 2023, tendo sido previamente sujeito a Consulta Pública na sequência da publicação do [Aviso n.º 4360/2023](https://diariodarepublica.pt/dr/detalhe/aviso/4360-2023-207941252) na Parte H da 2.ª série do Diário da República, n.º 42, de 28 de fevereiro de 2023, nos termos dos artigos 100.º e 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro
+Inácio José Ludovico Esperança, Presidente da Câmara Municipal de Vila Viçosa, faz público que a Assembleia Municipal de Vila Viçosa, em Sessão Ordinária realizada em 28 de abril de 2023, deliberou aprovar a alteração ao Regulamento do Prémio de Pintura [nome], cujo Projeto foi aprovado pela Câmara Municipal em reunião realizada em 19 de abril de 2023, tendo sido previamente sujeito a Consulta Pública na sequência da publicação do [Aviso n.º 4360/2023](https://diariodarepublica.pt/dr/detalhe/aviso/4360-2023-207941252) na Parte H da 2.ª série do Diário da República, n.º 42, de 28 de fevereiro de 2023, nos termos dos artigos 100.º e 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro
 
-Alteração ao Regulamento do Prémio de Pintura Henrique Pousão
+Alteração ao Regulamento do Prémio de Pintura [nome]
 
 Nota Justificativa
 
-O Prémio de Pintura Henrique Pousão, de periodicidade bienal, tem como objetivo homenagear a vida e obra do pintor calipolense e foi instituído em 1985. De modo a criar condições mais rigorosas e objetivas em termos dos trabalhos a candidatar, propõem-se algumas alterações ao regulamento original, que permitam uma maior transparência na admissão dos candidatos e que facilitem o processo de avaliação dos trabalhos artísticos por parte do júri.
+O Prémio de Pintura [nome], de periodicidade bienal, tem como objetivo homenagear a vida e obra do pintor calipolense e foi instituído em 1985. De modo a criar condições mais rigorosas e objetivas em termos dos trabalhos a candidatar, propõem-se algumas alterações ao regulamento original, que permitam uma maior transparência na admissão dos candidatos e que facilitem o processo de avaliação dos trabalhos artísticos por parte do júri.
 
 O objetivo desta proposta assenta na melhoria dos procedimentos para receção dos trabalhos e define, com maior rigor, o perfil dos concorrentes, assim como o calendário previsto para a entrega e avaliação das obras.
 
 ###### Artigo 2.º — Participação
 
-1 - Ao Prémio de Pintura Henrique Pousão poderão concorrer todos os artistas naturais e ou residentes no Alentejo, maiores de 18 anos de idade.
+1 - [nome] poderão concorrer todos os artistas naturais e ou residentes no Alentejo, maiores de 18 anos de idade.
 
 2 - [...]
 
@@ -128,7 +130,7 @@ O objetivo desta proposta assenta na melhoria dos procedimentos para receção d
 
 1 - A entrega do Prémio far-se-á durante um ato público a realizar durante o mês de dezembro, que será comunicado previamente aos interessados.
 
-2 - O autor do trabalho vencedor do Prémio de Pintura Henrique Pousão deverá assinar a sua obra na cerimónia de entrega do Prémio.
+2 - O autor do trabalho vencedor do Prémio de Pintura [nome] deverá assinar a sua obra na cerimónia de entrega do Prémio.
 
 ###### Artigo 12.º — Devolução das obras não premiadas
 

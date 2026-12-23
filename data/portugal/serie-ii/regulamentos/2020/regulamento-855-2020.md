@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -324,7 +326,7 @@ VhA = Valor/Hora da Administrativa (Nível I - Categoria Assistente Técnica);
 
 Ct = Custos Diretos e Indiretos do Serviço Administrativo;
 
-N = 4 306 habitantes pelos Censos INE 2011;
+N = 4 306 habitantes pelos [nome] 2011;
 
 Bp¹ = benefício próprio, quando aplicável. É aplicado um valor suplementar quando se verifica que o documento obtido confere um benefício próprio acrescido ao requerente;
 
@@ -430,7 +432,7 @@ Ct = Custos Diretos e Indiretos do Serviço Administrativo;
 
 Ctc = Custos Diretos e Indiretos do Cemitério;
 
-N = 4 306 habitantes pelos Censos INE 2011;
+N = 4 306 habitantes pelos [nome] 2011;
 
 Bp¹ = benefício próprio, quando aplicável. É aplicado um valor suplementar quando se verifica que o documento obtido confere um benefício próprio acrescido ao requerente;
 
@@ -522,7 +524,7 @@ VhA = Valor/Hora da Administrativa (Nível I - Categoria Assistente Técnica);
 
 Ct = Custos Diretos e Indiretos do Serviço Administrativo;
 
-N = 4 306 habitantes pelos Censos INE 2011;
+N = 4 306 habitantes pelos [nome] 2011;
 
 Bp¹ = benefício próprio, quando aplicável. É aplicado um valor suplementar quando se verifica que o documento obtido confere um benefício próprio acrescido ao requerente;
 

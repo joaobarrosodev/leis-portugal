@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,14 +92,14 @@ Deliberação n.º 182/2004. - O conselho administrativo do Instituto de Higiene
 
 1 - Delegar, ao abrigo do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo:
 
-a) No seu presidente e director do IHMT, Prof. Doutor Jorge Manuel Torgal Garcia, a competência para autorizar a realização de despesas com aquisição de bens e serviços prevista nas alíneas b) dos n.os 1 e 2 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
+a) No seu presidente e director do IHMT, Prof. [nome], a competência para autorizar a realização de despesas com aquisição de bens e serviços prevista nas alíneas b) dos n.os 1 e 2 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 
-b) Na subdirectora, Prof.ª Doutora Aldina Gonçalves, a competência para autorizar a realização de despesas com aquisição de bens e serviços até ao limite de Euro 24 940;
+b) Na subdirectora, Prof.ª [nome], a competência para autorizar a realização de despesas com aquisição de bens e serviços até ao limite de Euro 24 940;
 
-c) Na secretária executiva, licencaiada Maria José Faria de Freitas, a competência para autorizar a realização de despesas com aquisição de bens e serviços até ao limite de Euro 4988;
+c) Na secretária executiva, licencaiada [nome], a competência para autorizar a realização de despesas com aquisição de bens e serviços até ao limite de Euro 4988;
 
-d) Na chefe de divisão de Gestão Financeira e Patrimonial, licenciada Carla Ribeiro Brás, a competência para autorizar a realização de despesas com aquisição de bens e serviços até ao limite de Euro 4988;
+d) Na chefe de divisão de Gestão Financeira e Patrimonial, licenciada [nome], a competência para autorizar a realização de despesas com aquisição de bens e serviços até ao limite de Euro 4988;
 
 2 - Delegar a autorização de pagamento de todos os documentos de despesa em dois membros dos membros do conselho administrativo, desde que essa autorização seja conferida em conjunto e desde que os documentos a pagamento sejam incluídos em relação igualmente autorizada.
 
-30 de Janeiro de 2004. - O Conselho Administrativo: Jorge Torgal, presidente - Aldina Gonçalves, subdirectora - Maria José de Freitas, secretária executiva - Carla Ribeiro Brás, chefe da direcção de Gestão Financeira e Patrimonial.
+30 de Janeiro de 2004. - O Conselho Administrativo: Jorge Torgal, presidente - [nome], subdirectora - Maria José de Freitas, secretária executiva - [nome], chefe da direcção de Gestão Financeira e Patrimonial.

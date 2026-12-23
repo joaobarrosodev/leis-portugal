@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,13 +110,13 @@ Quadro de Oficiais TINF
 
 Coronel:
 
-TCORTINF ADCN 020227-E António José de Carvalho Pires EMGFA
+[nome] [número] [nome]
 
-TCORTINF ADCN 020219-D João Geraldo Loureiro Pimenta Mega IASFA
+[nome] [número] [nome]
 
-TCORTINF Q 018023-J Eduardo Manuel Saraiva Monteiro DINFA
+TCORTINF Q [número] [nome]
 
-Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR TINF 016560-D José Francisco Pereira de Sousa, verificada em 16JUN03.
+Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR TINF [número] [nome], verificada em 16JUN03.
 
 Contam a antiguidade e os efeitos administrativos desde 16JUN03.
 

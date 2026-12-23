@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,44 +87,44 @@ validation:
 
 Manda SExa o Chefe de Estado-Maior do Exército promover ao Posto de Alferes desde 09Mar10, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-Asp RC NIM 11224501 Hugo Leonardo Coelho de Oliveira - RTm;
+Asp RC NIM [número] [nome] - RTm;
 
-Asp RC NIM 07141000 Joana Rita De Sousa Marques da Silva - IMPE;
+Asp RC NIM [número] [nome] - IMPE;
 
-Asp RC NIM 00553399 David José Inácio Nogueira - IMPE;
+Asp RC NIM [número] [nome] - IMPE;
 
-Asp RC NIM 12088401 Vítor Miguel Silva Gonçalves - IMPE;
+Asp RC NIM [número] [nome] - IMPE;
 
-Asp RC NIM 09199999 Domingos Sérgio Lopes Quintas - RG 3;
+Asp RC NIM [número] [nome] - RG 3;
 
-Asp RC NIM 01509100 Rogério Paulo de Sousa Madeira - RG 3;
+Asp RC NIM [número] [nome] - RG 3;
 
-Asp RC NIM 00956001 David Bruno Queiroz Capelo Currais - RI 14;
+Asp RC NIM [número] [nome] - RI 14;
 
-Asp RC NIM 14061701 Paulo Jorge Ribeiro da Silva Pereira - EPI;
+Asp RC NIM [número] [nome] - EPI;
 
-Asp RC NIM 02185401 Isabel Patrícia Baptista Mingote - EPI;
+Asp RC NIM [número] [nome] - EPI;
 
-Asp RC NIM 06630901 Ana Raquel Figueira - RE 1;
+Asp RC NIM [número] [nome] - RE 1;
 
-Asp RC NIM 16022401 Filipe José Patraquim Moreira Paulo - IGeoE;
+Asp RC NIM [número] [nome] - IGeoE;
 
-Asp RC NIM 09552599 Ana Teresa Nunes Marques - IGeoE;
+Asp RC NIM [número] [nome] - IGeoE;
 
-Asp RC NIM 09629503 Dinis Moreira Brito da Fonseca - IGeoE;
+Asp RC NIM [número] [nome] - IGeoE;
 
-Asp RC NIM 15833102 Ricardo Eduardo Barros e Silva Aguiar - IGeoE;
+Asp RC NIM [número] [nome] - IGeoE;
 
-Asp RC NIM 00809501 Luís Filipe Ribeiro Ferreira - IGeoE;
+Asp RC NIM [número] [nome] - IGeoE;
 
-Asp RC NIM 11498800 Bruno Manuel Gonçalves Calado Simões - UnAp/AMAS;
+Asp RC NIM [número] [nome] - UnAp/AMAS;
 
-Asp RC NIM 06864403 Ricardo Jorge Freitas Coelho - UnAp/AMAS;
+Asp RC NIM [número] [nome] - UnAp/AMAS;
 
-Asp RC NIM 00430400 Fátima Sandra Domingues Garcia - RAG/CmdLog;
+Asp RC NIM [número] [nome] - RAG/CmdLog;
 
-Asp RC NIM 00078601 Carolina Pinto Gonçalves de Sousa Rebelo - RAG/CmdLog.
+Asp RC NIM [número] [nome] - RAG/CmdLog.
 
-9 de Junho de 2010. - Por subdelegação do Exmo. COR TIR INF DARH, após subdelegação do Exmo. TGEN AGE, por delegação de S. Ex.ª o GEN CEME, o Chefe da Repartição, José António da Fonseca e Sousa, COR INF.
+9 de Junho de 2010. - Por subdelegação do Exmo. COR TIR INF DARH, após subdelegação do Exmo. TGEN AGE, por delegação de S. Ex.ª o GEN CEME, o Chefe da Repartição, [nome], COR INF.
 
 204282262

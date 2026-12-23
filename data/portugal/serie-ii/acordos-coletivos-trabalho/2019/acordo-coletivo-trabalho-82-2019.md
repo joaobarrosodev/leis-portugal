@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,11 +134,11 @@ Rute Miriam Soares dos Santos, Vice-Presidente da Câmara Municipal de Arruda do
 
 Pelas Associações Sindicais:
 
-Maria Helena Correia da Silva Rodrigues, na qualidade de Presidente e Pedro Jorge Martins Lourenço Costa, na qualidade de Dirigente mandatado pela Direção, ambos em representação do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos;
+[nome], na qualidade de Presidente e [nome], na qualidade de Dirigente mandatado pela Direção, ambos em representação do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos;
 
-Cristina Marta Dias Ferreira, na qualidade de Presidente da Direção, em representação do STAAE - Sindicato dos Técnicos, Administrativos e Auxiliares de Educação, Sul e Regiões Autónomas;
+[nome], na qualidade de Presidente da Direção, em representação do STAAE - Sindicato dos Técnicos, Administrativos e Auxiliares de Educação, Sul e Regiões Autónomas;
 
-Carlos Miguel Dias Moreira, na qualidade de Secretário Nacional e Mandatário e Ana Filipa Ferreira Quitério, na qualidade de Secretária Regional e Mandatária, ambos em representação do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
+[nome], na qualidade de Secretário Nacional e Mandatário e Ana Filipa Ferreira Quitério, na qualidade de Secretária Regional e Mandatária, ambos em representação do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
 
 ### Capítulo I — Âmbito e Vigência
 
@@ -852,11 +854,11 @@ Rute Miriam Soares dos Santos, Vice-Presidente da Câmara Municipal de Arruda do
 
 Pelas Associações Sindicais:
 
-Maria Helena Correia da Silva Rodrigues, na qualidade de Presidente e Pedro Jorge Martins Lourenço Costa, na qualidade de Dirigente mandatado pela Direção, ambos em representação do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos;
+[nome], na qualidade de Presidente e [nome], na qualidade de Dirigente mandatado pela Direção, ambos em representação do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos;
 
-Cristina Marta Dias Ferreira, na qualidade de Presidente da Direção, em representação do STAAE - Sindicato dos Técnicos, Administrativos e Auxiliares de Educação, Sul e Regiões Autónomas;
+[nome], na qualidade de Presidente da Direção, em representação do STAAE - Sindicato dos Técnicos, Administrativos e Auxiliares de Educação, Sul e Regiões Autónomas;
 
-Carlos Miguel Dias Moreira, na qualidade de Secretário Nacional e Mandatário e Ana Filipa Ferreira Quitério, na qualidade de Secretária Regional e Mandatária, ambos em representação do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
+[nome], na qualidade de Secretário Nacional e Mandatário e Ana Filipa Ferreira Quitério, na qualidade de Secretária Regional e Mandatária, ambos em representação do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
 
 Depositado em 8 de fevereiro de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 23/2019, a fls. 4 do Livro n.º 3.
 

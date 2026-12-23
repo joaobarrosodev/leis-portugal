@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 485/2003
 
-Deliberação n.º 485/2003. - Por deliberações dos conselhos de administração do Hospital Distrital da Figueira da Foz, S. A., e do Centro Hospitalar de Coimbra de 19 e de 25 de Novembro de 2002, respectivamente, rectificado por despacho do presidente do conselho de administração da Administração Regional de Saúde do Centro de 3 de Dezembro de 2002, foi autorizada a transferência de Vítor Manuel Tavares Azevedo, enfermeiro do quadro de pessoal do Centro Hospitalar de Coimbra para idêntico lugar no quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Fevereiro de 2003. (Não carece de visto do Tribunal de Contas.)
+Deliberação n.º 485/2003. - Por deliberações dos conselhos de administração do Hospital Distrital da Figueira da Foz, S. A., e do Centro Hospitalar de Coimbra de 19 e de 25 de Novembro de 2002, respectivamente, rectificado por despacho do presidente do conselho de administração da Administração Regional de Saúde do Centro de 3 de Dezembro de 2002, foi autorizada a transferência de [nome], enfermeiro do quadro de pessoal do Centro Hospitalar de Coimbra para idêntico lugar no quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Fevereiro de 2003. (Não carece de visto do Tribunal de Contas.)
 
 28 de Fevereiro de 2003. - Pela Administração, (Assinatura ilegível.)

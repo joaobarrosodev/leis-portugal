@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -229,7 +231,7 @@ c) Comprovativo do requerimento prévio da bolsa de estudos junto da DGES (apena
 
 d) Comprovativo do deferimento da Bolsa de Estudo da DGES ou outra entidade, onde conste o valor da bolsa atribuída ou, no caso de indeferimento, os fundamentos apresentados;
 
-e) Ficha ENES, no caso de se candidatar ao ensino superior pela primeira vez.
+e) [nome], no caso de se candidatar ao ensino superior pela primeira vez.
 
 ###### Artigo 8.º — Normas para cálculo da capitação
 

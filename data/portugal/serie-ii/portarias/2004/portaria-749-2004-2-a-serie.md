@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 749/2004 (2.ª série)
 
-Portaria n.º 749/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao pescador Rui Miguel Ávila da Silva, constante da relação adjunta desta portaria, da qual faz parte integrante.
+Portaria n.º 749/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao pescador [nome], constante da relação adjunta desta portaria, da qual faz parte integrante.
 
 21 de Junho de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.
 
@@ -90,4 +92,4 @@ Medalha de cobre de coragem, abnegação e humanidade
 
 Nome ... Serviços prestados
 
-Pescador Rui Miguel Ávila da Silva. ... Pela extraordinária e pronta decisão, elevada coragem, espírito de sacrifício e perseverança demonstrados durante um dia e uma noite em 8 de Maio de 2004, período em que se manteve no alto mar, ajudando o pai e outro pescador a manterem-se à superfície, contribuindo assim para que fosse possível o seu posterior salvamento, constituindo esta acção um decisivo e importante serviço no salvamento de náufragos.
+Pescador [nome]. ... Pela extraordinária e pronta decisão, elevada coragem, espírito de sacrifício e perseverança demonstrados durante um dia e uma noite em 8 de Maio de 2004, período em que se manteve no alto mar, ajudando o pai e outro pescador a manterem-se à superfície, contribuindo assim para que fosse possível o seu posterior salvamento, constituindo esta acção um decisivo e importante serviço no salvamento de náufragos.

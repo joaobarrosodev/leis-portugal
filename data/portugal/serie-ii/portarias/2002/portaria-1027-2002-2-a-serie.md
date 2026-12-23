@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 1027/2002 (2.ª série)
 
-Portaria n.º 1027/2002 (2.ª série). - Manda o Governo da República Portuguesa, pelo Ministro de Estado e da Defesa Nacional e pelo Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o tenente-coronel de infantaria (18944077) António Manuel Felício Rebelo Teixeira para o cargo de chefe da Repartição de Informação e Relações Públicas no Estado-Maior da EUROFOR, em Florença, República Italiana, em substituição do tenente-coronel de cavalaria (02952479) Luís Manuel Prostes Villa de Brito, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Agosto de 2002. (Isenta de visto do Tribunal de Contas.)
+Portaria n.º 1027/2002 (2.ª série). - Manda o Governo da República Portuguesa, pelo Ministro de Estado e da Defesa Nacional e pelo Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o tenente-coronel de infantaria ([número]) [nome] para o cargo de chefe da Repartição de Informação e Relações Públicas no Estado-Maior da EUROFOR, em Florença, República Italiana, em substituição do tenente-coronel de cavalaria ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Agosto de 2002. (Isenta de visto do Tribunal de Contas.)
 
 25 de Junho de 2002. - Pelo Ministro de Estado e da Defesa Nacional, Henrique José Praia da Rocha de Freitas, Secretário de Estado da Defesa e Antigos Combatentes. - O Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, António Manuel de Mendonça Martins da Cruz.

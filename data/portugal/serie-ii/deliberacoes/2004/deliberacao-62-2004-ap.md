@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 62/2004 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 2 de Dezembro de 2003:
 
-Rute Alexandra Bernardino Pereira, enfermeira em regime de contrato administrativo de provimento na Maternidade do Dr. Alfredo da Costa - autorizada a prática do regime de horário acrescido (quarenta e duas horas semanais), por um período de seis meses, com início em 9 de Dezembro de 2003.
+[nome], enfermeira em regime de contrato administrativo de provimento na Maternidade do Dr. Alfredo da Costa - autorizada a prática do regime de horário acrescido (quarenta e duas horas semanais), por um período de seis meses, com início em 9 de Dezembro de 2003.
 
 10 de Dezembro de 2003. - O Vogal do Conselho de Administração, Amândio Antunes.

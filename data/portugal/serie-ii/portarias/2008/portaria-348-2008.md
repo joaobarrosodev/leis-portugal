@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1154486:por
 title: Portaria n.º 348/2008
 short_title: null
-summary: Promoção ao posto de major do capitão de infantaria n.º 1910773, Pedro Emílio da Silva Oliveira (GNR)
+summary: Promoção ao posto de major do capitão de infantaria n.º [número], [nome] (GNR)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 348/2008
 
-Manda o Governo da República Portuguesa, pelo Ministro da Administração Interna, ao abrigo da alínea b) do artigo 212º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo Decreto-Lei número 265/93 de 31 de Julho, promover por escolha ao posto de Major, em conformidade com o previsto na alínea d) do artigo 198º do mesmo Estatuto, o Capitão de Infantaria (1910773) - Pedro Emílio da Silva Oliveira (do quadro da Guarda Nacional Republicana), a contar de 01 de Outubro de 2007, de acordo com o número 2 do artigo 125º do EMGNR, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, em consequência da vaga resultante da promoção ao actual posto do tenente Coronel de Infantaria (1860010) - Francisco José Videira Caldeira.
+Manda o Governo da República Portuguesa, pelo Ministro da Administração Interna, ao abrigo da alínea b) do artigo 212º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo Decreto-Lei número 265/93 de 31 de Julho, promover por escolha ao posto de Major, em conformidade com o previsto na alínea d) do artigo 198º do mesmo Estatuto, o Capitão de Infantaria ([número]) - [nome] (do quadro da Guarda Nacional Republicana), a contar de 01 de Outubro de 2007, de acordo com o número 2 do artigo 125º do EMGNR, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, em consequência da vaga resultante da promoção ao actual posto do tenente Coronel de Infantaria ([número]) - [nome].
 
-Este oficial, deverá ser colocado na lista de antiguidade do seu posto e quadro à esquerda do Major de Infantaria (1910766) - Carlos João Soares Costa.
+Este oficial, deverá ser colocado na lista de antiguidade do seu posto e quadro à esquerda do Major de Infantaria ([número]) - [nome].
 
 13 de Novembro de 2007. - O Ministro da Administração Interna, Rui Carlos Pereira.

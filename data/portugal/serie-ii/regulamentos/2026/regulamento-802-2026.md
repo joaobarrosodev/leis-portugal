@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ d) Listagem por tipologia, quantificação e valor do apoio concedido ao requere
 
 a) O processo de candidatura não tem qualquer custo para os requerentes;
 
-b) Os pedidos de apoio para prédios em nome de Heranças Ilíquidas e Indivisas deverão ser apresentados pelos respetivos cabeças-de-casal;
+b) Os pedidos de apoio para prédios em nome de Heranças [nome] deverão ser apresentados pelos respetivos cabeças-de-casal;
 
 c) Cada candidato poderá submeter tantos pedidos quantos os prédios de que seja proprietário ou legítimo detentor tendo sempre como limite o valor fixado no ponto III;
 

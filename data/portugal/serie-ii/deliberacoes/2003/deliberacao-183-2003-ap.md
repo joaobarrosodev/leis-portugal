@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 183/2003 - AP. - Por deliberação de 3 de Dezembro de 2002 do conselho de administração deste Hospital:
 
-Maria Goretti Pinto de Matos Ferraz Moura, chefe de secção do quadro de pessoal deste Hospital - nomeada para exercer funções do cargo de chefe de repartição da gestão de doentes, em regime de substituição, nos termos do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e do artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a partir da referida data de deliberação.
+[nome], chefe de secção do quadro de pessoal deste Hospital - nomeada para exercer funções do cargo de chefe de repartição da gestão de doentes, em regime de substituição, nos termos do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e do artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a partir da referida data de deliberação.
 
 6 de Dezembro de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

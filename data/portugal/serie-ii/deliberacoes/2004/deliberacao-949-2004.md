@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,12 +112,12 @@ o conselho administrativo do Instituto Politécnico de Leiria, reunido em 2 de J
 
 1.1 - Nos termos do n.º 3 do artigo 41.º do Código do Procedimento Administrativo, a delegação constante no n.º 1 é extensiva ao vice-presidente do Instituto Politécnico de Leiria quando no exercício de funções em regime de substituição.
 
-2 - No director da Escola Superior de Artes e Design das Caldas da Rainha, Professor José Manuel Couceiro Barosa Correia Frade, com base no disposto no artigo 35.º do Código do Procedimento Administrativo e no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, a competência para autorizar despesas, na respectiva Escola, até ao limite de Euro 250.
+2 - No director da Escola Superior de Artes e Design das Caldas da Rainha, Professor [nome], com base no disposto no artigo 35.º do Código do Procedimento Administrativo e no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, a competência para autorizar despesas, na respectiva Escola, até ao limite de Euro 250.
 
-3 - No presidente do conselho directivo da Escola Superior de Tecnologia do Mar de Peniche, Professor Júlio Alberto Silva Coelho, com base no disposto no artigo 35.º do Código do Procedimento Administrativo e no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, a competência para autorizar despesas, na respectiva Escola, até ao limite de Euro 250.
+3 - No presidente do conselho directivo da Escola Superior de Tecnologia do Mar de Peniche, Professor [nome], com base no disposto no artigo 35.º do Código do Procedimento Administrativo e no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, a competência para autorizar despesas, na respectiva Escola, até ao limite de Euro 250.
 
 Até ao 10.º dia do mês seguinte será apresentada uma relação dos actos praticados ao abrigo desta delegação de competências.
 
 Consideram-se ratificados todos os actos que, no âmbito das competências agora delegadas, tenham sido praticados pelo presidente do Instituto Politécnico de Leiria, pelo director da Escola Superior de Artes e Design e pelo presidente do conselho directivo da Escola Superior de Tecnologia do Mar de Peniche até à data da presente deliberação.
 
-2 de Julho de 2004. - O Presidente, Luciano Rodrigues de Almeida. - Os Vice-Presidentes, João Paulo dos Santos Marques - Nuno André Oliveira Mangas Pereira. - A Administradora, Eugénia Maria Lucas Ribeiro.
+2 de Julho de 2004. - O Presidente, Luciano Rodrigues de Almeida. - Os Vice-Presidentes, [nome] - [nome]. - A Administradora, Eugénia Maria Lucas Ribeiro.

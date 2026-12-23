@@ -4,7 +4,7 @@ id: pt:dre:886919641:por
 title: Declaração de Retificação n.º 730/2024/2
 short_title: null
 summary: Retifica a Deliberação (extrato) n.º 438/2024, de 8 de abril, que notifica a instauração de processo disciplinar
-  a Marco Manuel Gomes Russo, assistente operacional.
+  a [nome], assistente operacional.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ validation:
 
 # Declaração de Retificação n.º 730/2024/2
 
-Para os devidos efeitos, observado o disposto nos n.os2, 4, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, S. A., em 30 de julho de 2024, e obtido parecer favorável da entidade emitente, declara-se que a [Deliberação (extrato) n.º 438/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/438-2024-859517167), de 8 de abril, publicada no Diário da República, 2.ª série, n.º 69, de 8 de abril de 2024, que notifica a instauração de processo disciplinar a Marco Manuel Gomes Russo, assistente operacional, saiu com inexatidões no sumário, pelo que se procede à sua retificação nos seguintes termos:
+Para os devidos efeitos, observado o disposto nos n.os2, 4, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, S. A., em 30 de julho de 2024, e obtido parecer favorável da entidade emitente, declara-se que a [Deliberação (extrato) n.º 438/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/438-2024-859517167), de 8 de abril, publicada no Diário da República, 2.ª série, n.º 69, de 8 de abril de 2024, que notifica a instauração de processo disciplinar a [nome], assistente operacional, saiu com inexatidões no sumário, pelo que se procede à sua retificação nos seguintes termos:
 
 No sumário, onde se lê:
 
-"Notifica a instauração de processo disciplinar a Marco Manuel Gomes Russo, assistente operacional."
+"Notifica a instauração de processo disciplinar a [nome], assistente operacional."
 
 deve ler-se:
 
-"Conclusão do período experimental na carreira/categoria de técnico superior de João Carlos Fernandes e na carreira/categoria de assistente técnico de Diana Raquel Sobreiro e Ana Paula Camacho."
+"Conclusão do período experimental na carreira/categoria de técnico superior de [nome] e na carreira/categoria de assistente técnico de [nome]."
 
 2 de setembro de 2024. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, S. A., Bruno Pereira.
 

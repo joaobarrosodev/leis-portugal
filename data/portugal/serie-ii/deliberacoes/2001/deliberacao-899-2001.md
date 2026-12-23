@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 899/2001
 
-Deliberação n.º 899/2001. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 7 de Maio de 2001, foram delegados no seu presidente, juiz conselheiro Manuel Fernando dos Santos Serra, os poderes necessários para designar licenciados em Direito com funções de apoio jurídico neste concelho, a fim de produzirem alegações e praticarem os actos processuais que se mostrem necessários, nos termos do n.º 1 do artigo 26.º do [Decreto-Lei n.º 267/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/267-1985-183443), de 16 de Julho, em todos os recursos contenciosos, interpostos e a interpor, das deliberações do conselho.
+Deliberação n.º 899/2001. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 7 de Maio de 2001, foram delegados no seu presidente, juiz conselheiro [nome], os poderes necessários para designar licenciados em Direito com funções de apoio jurídico neste concelho, a fim de produzirem alegações e praticarem os actos processuais que se mostrem necessários, nos termos do n.º 1 do artigo 26.º do [Decreto-Lei n.º 267/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/267-1985-183443), de 16 de Julho, em todos os recursos contenciosos, interpostos e a interpor, das deliberações do conselho.
 
 8 de Maio de 2001. - O Presidente, Manuel Fernando dos Santos Serra.

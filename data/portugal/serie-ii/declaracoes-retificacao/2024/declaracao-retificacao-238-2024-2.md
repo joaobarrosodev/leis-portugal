@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,13 +89,13 @@ validation:
 
 # Declaração de Retificação n.º 238/2024/2
 
-Por ter saído com inexatidão o [Despacho (extrato) n.º 1190/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/1190-2024-839799381), publicado no Diário da República, 2.ª série, n.º 22, de 31 de janeiro de 2024, relativo à subdelegação da presidência do júri referente ao reconhecimento de grau académico estrangeiro requerido por Débora Cristina Basílio Crispim da Silva, retifica-se que onde se lê:
+Por ter saído com inexatidão o [Despacho (extrato) n.º 1190/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/1190-2024-839799381), publicado no Diário da República, 2.ª série, n.º 22, de 31 de janeiro de 2024, relativo à subdelegação da presidência do júri referente ao reconhecimento de grau académico estrangeiro requerido por [nome], retifica-se que onde se lê:
 
-"[...] subdelego a Presidência do Júri designado pelo Presidente da Faculdade de Medicina Veterinária, em 28/07/2023, referente ao reconhecimento específico do grau académico estrangeiro ao grau de mestre, na área de formação em Ciências Veterinárias, requerido por Débora Cristina Basílio Crispim da Silva, no Doutor Luís Manuel Morgado Tavares, Professor Catedrático e membro do Conselho Científico da Faculdade de Medicina Veterinária da Universidade de Lisboa [...]"
+"[...] subdelego a Presidência do Júri designado pelo Presidente da Faculdade de Medicina Veterinária, em 28/07/2023, referente ao reconhecimento específico do grau académico estrangeiro ao grau de mestre, na área de formação em Ciências Veterinárias, requerido por [nome], no Doutor [nome], Professor Catedrático e membro do Conselho Científico da Faculdade de Medicina Veterinária da Universidade de Lisboa [...]"
 
 deve ler-se:
 
-"[...] subdelego a Presidência do Júri designado pelo Presidente da FMV, em 28/07/2023, referente ao reconhecimento específico ao grau de mestre requerido por Débora Cristina Basílio Crispim da Silva, na área de formação de Ciências Veterinárias, na Doutora Maria Manuela Grave Rodeia Espada Niza, Professora Catedrática e membro do Conselho Científico da FMV."
+"[...] subdelego a Presidência do Júri designado pelo Presidente da FMV, em 28/07/2023, referente ao reconhecimento específico ao grau de mestre requerido por [nome], na área de formação de Ciências Veterinárias, na Doutora [nome], Professora Catedrática e membro do Conselho Científico da FMV."
 
 1 de fevereiro de 2024. - O Presidente do Conselho Científico da Faculdade de Medicina Veterinária, Luís Filipe Lopes da Costa.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,31 +123,31 @@ Assim, nos termos e para os efeitos do disposto nos números 1 e 3 do artigo 10.
 
 1 - Designo a equipa de projeto para a preparação do processo de estudo e lançamento do projeto do Hospital de Lisboa Oriental, de acordo com o procedimento supradescrito, com a seguinte composição:
 
-(i) Presidente: Dr. Vítor Manuel Batista de Almeida.
+(i) Presidente: Dr. [nome].
 
 (ii) Membros efetivos:
 
-Dr.ª Maria Ana Soares Zagallo;
+Dr.ª [nome];
 
-Dr. Diogo Macedo Graça;
+Dr. [nome];
 
-Eng.º Luís Leitão Serzedelo de Almeida;
+Eng.º [nome];
 
-Prof. Doutor João Carvalho das Neves (por designação do Ministério da Saúde);
+Prof. [nome] (por designação do Ministério da Saúde);
 
-Dr. Luís Cunha Ribeiro (por designação do Ministério da Saúde);
+Dr. [nome] (por designação do Ministério da Saúde);
 
-Dra. Teresa Sustelo (por designação do Ministério da Saúde);
+Dra. [nome] (por designação do Ministério da Saúde);
 
 (iii) Membros suplentes:
 
-Dr. Carlos Alberto Correia de Oliveira Vaz de Almeida;
+Dr. [nome];
 
-Eng.º João Pedro Malveiro Pereira Tomaz Roque;
+Eng.º [nome];
 
-Dr.ª Gabriela Maia (por designação do Ministério da Saúde); e
+Dr.ª [nome] (por designação do Ministério da Saúde); e
 
-Dr. Pedro Alexandre (por designação do Ministério da Saúde).
+Dr. [nome] (por designação do Ministério da Saúde).
 
 2 - A participação na presente equipa de projeto não confere direito a qualquer remuneração adicional.
 

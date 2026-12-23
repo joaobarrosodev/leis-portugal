@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Regulamento n.º 301/2014
 
-Considerando que, a requerimento da COFAC - Cooperativa de Formação e Animação Cultural, C. R. L., foi apresentado o pedido de acreditação prévia do ciclo de estudos conducente ao grau de Licenciado em Educação Básica, para a Escola Superior de Saúde Almeida Garrett, cujo interesse público é reconhecido pelo [Decreto-Lei n.º 193/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-1993-283518), de 17 de fevereiro;
+Considerando que, a requerimento da COFAC - Cooperativa de Formação e Animação Cultural, C. R. L., foi apresentado o pedido de acreditação prévia do ciclo de estudos conducente ao grau de Licenciado em Educação Básica, para a Escola Superior de Saúde [nome], cujo interesse público é reconhecido pelo [Decreto-Lei n.º 193/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-1993-283518), de 17 de fevereiro;
 
 Considerando que o mesmo foi instruído, organizado e apreciado, nos termos dos artigos 52.º a 57.º, do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, e pelo [Decreto-Lei n.º 230/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2009-489773), de 14 de setembro, alterado pelo [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, pela Agência de Avaliação e Acreditação do Ensino Superior;
 
@@ -111,9 +113,9 @@ Considerando a decisão favorável do Conselho de Administração da Agência de
 
 Considerando que a criação do referido ciclo de estudos foi objeto de registo na Direção Geral do Ensino Superior com o número R/A-Cr 96/2014;
 
-Nos termos dos Estatutos da Escola Superior de Saúde Almeida Garrett;
+Nos termos dos Estatutos da Escola Superior de Saúde [nome];
 
-Manda o Presidente da Direção da entidade instituidora da Escola Superior de Saúde Almeida Garrett, que se publique a estrutura curricular e o plano de estudos, nos termos constantes do "Formulário" (Despacho n.º 10543/2005, de 11 de maio), anexo ao presente despacho.
+Manda o Presidente da Direção da entidade instituidora da Escola Superior de Saúde [nome], que se publique a estrutura curricular e o plano de estudos, nos termos constantes do "Formulário" (Despacho n.º 10543/2005, de 11 de maio), anexo ao presente despacho.
 
 4 de julho de 2014. - O Presidente da Direção, Manuel de Almeida Damásio.
 

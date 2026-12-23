@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +89,8 @@ validation:
 
 # Deliberação n.º 73/2010
 
-José Ernesto d' Oliveira, presidente da Câmara Municipal de Évora, torna público, nos termos e para os efeitos previstos no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, que, por deliberação do executivo municipal, tomada na sua reunião 21 de Dezembro de 2009, foi autorizado o início do procedimento por ajuste directo com consulta para a execução da empreitada de Remodelação (Requalificação e Substituição das actuais instalações do 2.º e 3.º Ciclos) da Escola André de Resende, com um valor de 4.100.000,00 (euro) - com o IVA incluído - nos termos dos n.os 2 e 7 do artigo 1.º e do n.º 1 do artigo 5.º do referido diploma legal, bem como à definição como prioritário do investimento - Remodelação da mencionada Escola - , inserido no âmbito do eixo prioritário relativo a "Modernização do Parque Escolar".
+[nome] d' Oliveira, presidente da Câmara Municipal de Évora, torna público, nos termos e para os efeitos previstos no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, que, por deliberação do executivo municipal, tomada na sua reunião 21 de Dezembro de 2009, foi autorizado o início do procedimento por ajuste directo com consulta para a execução da empreitada de Remodelação (Requalificação e Substituição das actuais instalações do 2.º e 3.º Ciclos) da Escola André de Resende, com um valor de 4.100.000,00 (euro) - com o IVA incluído - nos termos dos n.os 2 e 7 do artigo 1.º e do n.º 1 do artigo 5.º do referido diploma legal, bem como à definição como prioritário do investimento - Remodelação da mencionada Escola - , inserido no âmbito do eixo prioritário relativo a "Modernização do Parque Escolar".
 
-Évora, 4 de Janeiro de 2010. - O Presidente da Câmara Municipal (Dr. José Ernesto d' Oliveira).
+Évora, 4 de Janeiro de 2010. - O Presidente da Câmara Municipal (Dr. [nome] d' Oliveira).
 
 302748333

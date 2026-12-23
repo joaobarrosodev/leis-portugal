@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2372065:por
 title: Deliberação n.º 154/2009
 short_title: null
-summary: Nomeação de César Augusto Igreja da Benta, como director de serviço de ortopedia
+summary: Nomeação de [nome], como director de serviço de ortopedia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração de 2 de Dezembro de 2008:
 
-César Augusto Igreja da Benta, chefe de serviço de ortopedia da carreira médica hospitalar deste Hospital - nomeado, em comissão de serviço, como director de serviço de ortopedia, com efeitos a partir de 1 de Dezembro de 2008, com acréscimo salarial.
+[nome], chefe de serviço de ortopedia da carreira médica hospitalar deste Hospital - nomeado, em comissão de serviço, como director de serviço de ortopedia, com efeitos a partir de 1 de Dezembro de 2008, com acréscimo salarial.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

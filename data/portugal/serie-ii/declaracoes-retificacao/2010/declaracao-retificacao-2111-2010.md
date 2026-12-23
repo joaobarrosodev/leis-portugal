@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Ao abrigo da alínea h) do n.º 1 e do n.º 2 do artigo 4.º do [Decreto-Lei n.�
 
 No n.º 1 do despacho, onde se lê:
 
-«1 - Proceder à nomeação, pelo prazo de três anos, do Prof. Doutor Manuel José de Matos Passos [...]»
+«1 - Proceder à nomeação, pelo prazo de três anos, do Prof. [nome] [...]»
 
 deve ler-se:
 
-«1 - Proceder à nomeação, pelo prazo de três anos, do Prof. Doutor José Manuel de Matos Passos [...]»
+«1 - Proceder à nomeação, pelo prazo de três anos, do Prof. [nome] [...]»
 
 11 de Outubro de 2010. - O Chefe de Gabinete, Manuel Farto.
 

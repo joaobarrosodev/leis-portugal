@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,49 +104,49 @@ A Declaração de Utilidade Pública foi emitida nos termos de que dispõe em ge
 | N.º parcela | Proprietário | Área da parcela(m2) | Descrição predial | Inscrição matricial | Previsão em PDM |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |
-| 1 | Carlos Almeida Guimarães casado com Maria Angelina Magalhães Coelho;<br>João Agostinho Seara de Morais casado com Maria Teresa Almeida Guimarães Seara de Morais; | 1.757,96 m2 | 2752<br>da Freguesia<br>de Rio Tinto | R - 2688<br>de Rio Tinto | Solo Urbano - solo urbanizado espaço de equipamentos estruturantes. |
-|  | Maria Neves de Almeida Guimarães; |  |  |  |  |
-|  | Maria Antónia Almeida Guimarães Correia da Silva casada com Carlos Eugénio Magalhães; |  |  |  |  |
-|  | Maria Neves de Almeida Guimarães; |  |  |  |  |
-|  | Joaquim José de Freitas Cardoso casado com Alda Maria Vieira Gomes Cardoso; |  |  |  |  |
-|  | Maria de Fátima de Freitas Cardoso casada com Alberto Moreira de Sousa Carneiro; |  |  |  |  |
-|  | Marília Magro de Freitas Cardoso; |  |  |  |  |
-|  | Ana Bela Rodrigues Cardoso; |  |  |  |  |
-|  | Clarinda de Sousa Neves Quelhas Lima casada com António Fernando Oliveira Quelhas; |  |  |  |  |
-|  | Augusto José de Castro Morango casado com Leonor Maria Guimarães Lopes Morango; |  |  |  |  |
-|  | Irene de Sousa Neves Carvalho; |  |  |  |  |
-|  | Isabel Maria Nunes Morango casada com Francisco da Costa Teixeira; |  |  |  |  |
-|  | Maria Manuela de Castro Morango casa com Fernando Oliveira Matos; |  |  |  |  |
-|  | Joaquim Manuel de Sousa Patrício casado com Maria Manuel Beja Sardo de Sousa Patrício; |  |  |  |  |
-|  | José Manuel Neves Quelhas Lima casado com Helena Maria da Silva Ranito Quelhas Lima; |  |  |  |  |
-|  | Manuel Domingo Moutinho de Barros casado com Maria Teresa Quelhas Lima Moutinho de Barros; |  |  |  |  |
-|  | Maria Manuela Neves Quelha Lima; |  |  |  |  |
-|  | Alberto Ribeiro de Sá casado com Laurinda Ferreira de Moura; |  |  |  |  |
-|  | Albina Rosa de Silva casada com Manuel Duarte da Silva; |  |  |  |  |
-|  | Aurora de Moura Barbosa Fonseca casada com Gaspar Dias da Fonseca; |  |  |  |  |
-|  | Camila Maria Neves Barbosa casada com Manuel Moreira Pereira; |  |  |  |  |
-|  | Clarinda de Sousa Neves; |  |  |  |  |
-|  | Fernanda Moura Barbosa Cardoso casada com Leandro Cardoso; |  |  |  |  |
-|  | Fernando Alves Guimarães casado com Maria Helena Ferreira de Moura; |  |  |  |  |
-|  | Hélder Filipe de Oliveira Moutinho; |  |  |  |  |
-|  | Irene de Sousa Neves; |  |  |  |  |
-|  | Isabel Correia e Sá Barbosa Serra Martins; |  |  |  |  |
-|  | João de Moura Barbosa casado com Maria Conceição da Silva Lemos; |  |  |  |  |
-|  | Joaquim Ferreira Barbosa casado com Josefina Alice Rosa Vieira; |  |  |  |  |
-|  | José Ferreira Barbosa casado com Justa Luzia Ferreira Marques da Silva; |  |  |  |  |
-|  | Manuel Joaquim Gonçalves Moutinho; |  |  |  |  |
-|  | Maria Albina Martins de Sousa; |  |  |  |  |
-|  | Maria da Graça Silva Ribeiro casada com Serafim Ferreira Barbosa; |  |  |  |  |
-|  | Maria Neves de Almeida; |  |  |  |  |
-|  | Maria Rosa Ferreira Moutinho Moura casada com Armando das Neves Moura; |  |  |  |  |
-|  | Rui Jorge de Oliveira Moutinho; |  |  |  |  |
-|  | Serafim de Moura Moutinho casado com Rosa Antónia Cardoso Araújo Moutinho; |  |  |  |  |
-|  | Albina Correia de Sá Barbosa; |  |  |  |  |
-|  | Ana Maria Barbosa Miranda Raínho; |  |  |  |  |
-|  | Edmundo Manuel Barbosa Raínho casado com Paula Alexandra de Rebelo Morgado; |  |  |  |  |
-|  | Isabel Margarida Barbosa Raínho; |  |  |  |  |
-|  | Maria Elvira Neves Barbosa Proença; |  |  |  |  |
-|  | Luís Miguel Barbosa Proença casado com Maria da Graça Oliveira Neto Proença. |  |  |  |  |
+| 1 | [nome] casado com [nome];<br>[nome] casado com [nome]; | 1.757,96 m2 | 2752<br>da Freguesia<br>de Rio Tinto | [morada] | Solo Urbano - solo urbanizado espaço de equipamentos estruturantes. |
+|  | [nome]; |  |  |  |  |
+|  | [nome] casada com [nome]; |  |  |  |  |
+|  | [nome]; |  |  |  |  |
+|  | [nome] casado com [nome]; |  |  |  |  |
+|  | [nome] casada com [nome]; |  |  |  |  |
+|  | [nome]; |  |  |  |  |
+|  | [nome]; |  |  |  |  |
+|  | [nome] casada com [nome]; |  |  |  |  |
+|  | [nome] casado com [nome]; |  |  |  |  |
+|  | [nome]; |  |  |  |  |
+|  | [nome] casada com [nome]; |  |  |  |  |
+|  | [nome] casa com [nome]; |  |  |  |  |
+|  | [nome] casado com [nome]; |  |  |  |  |
+|  | [nome] casado com [nome]; |  |  |  |  |
+|  | [nome] casado com [nome]; |  |  |  |  |
+|  | [nome]; |  |  |  |  |
+|  | [nome] casado com [nome]; |  |  |  |  |
+|  | [nome] casada com [nome]; |  |  |  |  |
+|  | [nome] casada com [nome]; |  |  |  |  |
+|  | [nome] casada com [nome]; |  |  |  |  |
+|  | [nome]; |  |  |  |  |
+|  | [nome] casada com [nome]; |  |  |  |  |
+|  | [nome] casado com [nome]; |  |  |  |  |
+|  | [nome]; |  |  |  |  |
+|  | [nome]; |  |  |  |  |
+|  | [nome]; |  |  |  |  |
+|  | [nome] casado com [nome]; |  |  |  |  |
+|  | [nome] casado com [nome]; |  |  |  |  |
+|  | [nome] casado com Justa [nome]; |  |  |  |  |
+|  | [nome]; |  |  |  |  |
+|  | [nome]; |  |  |  |  |
+|  | [nome] casada com [nome]; |  |  |  |  |
+|  | [nome]; |  |  |  |  |
+|  | [nome] casada com [nome]; |  |  |  |  |
+|  | [nome]; |  |  |  |  |
+|  | [nome] casado com [nome]; |  |  |  |  |
+|  | [nome]; |  |  |  |  |
+|  | [nome]; |  |  |  |  |
+|  | [nome] casado com [nome]; |  |  |  |  |
+|  | [nome]; |  |  |  |  |
+|  | [nome]; |  |  |  |  |
+|  | [nome] casado com [nome]. |  |  |  |  |
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/224725776/224725711.png) |
 | --- |

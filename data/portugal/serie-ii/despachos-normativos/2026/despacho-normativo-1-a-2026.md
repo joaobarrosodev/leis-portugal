@@ -38,7 +38,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ b) Cópia da declaração a que se referem os n.os 3 e 4 do artigo 2.º, conform
 
 c) Autorização de consulta da respetiva situação tributária e contributiva.
 
-3 - Os pedidos de transferência dos valores referidos no presente artigo são apresentados pelas empresas aderentes através do endereço eletrónico oturismoacolhe@turismodeportugal.pt, com o intervalo mínimo de cinco dias úteis.
+3 - Os pedidos de transferência dos valores referidos no presente artigo são apresentados pelas empresas aderentes através do endereço eletrónico [número], com o intervalo mínimo de cinco dias úteis.
 
 ###### Artigo 5.º — Atribuições
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Portaria n.º 1542/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-COR INF (05754164) José Adelino Mota e Castro Carneiro - passa à situação de reserva, nos termos da alínea a) ao artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 29 de Agosto de 2002. Fica com a remuneração mensal de Euro 3369,74. Conta 49 anos, 3 meses e 7 dias de serviço, nos termos do artigo 45.º do EMFAR.
+COR INF ([número]) [nome] - passa à situação de reserva, nos termos da alínea a) ao artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 29 de Agosto de 2002. Fica com a remuneração mensal de Euro 3369,74. Conta 49 anos, 3 meses e 7 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 2 de Setembro de 2002. - Pelo Chefe do Estado-Maior do Exército, por delegação, o Ajudante-General, Jorge Manuel Silvério, tenente-general.

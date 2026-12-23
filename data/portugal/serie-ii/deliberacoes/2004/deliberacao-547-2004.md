@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,7 +178,7 @@ No ano lectivo de 2004-2005, o curso terá como departamento de acolhimento o De
 
 ###### Artigo 8.º — Coordenação
 
-1 - O curso será coordenado por uma comissão de mestrado. Compõem-na dois membros, em representação dos dois departamentos das áreas científicas de referência do mestrado (Antropologia e História). Pode exercer voto de qualidade o representante do departamento de acolhimento à edição do mestrado. Asseguram a coordenação científica os Profs. Doutores Jorge Freitas Branco e Luísa Tiago de Oliveira.
+1 - O curso será coordenado por uma comissão de mestrado. Compõem-na dois membros, em representação dos dois departamentos das áreas científicas de referência do mestrado (Antropologia e História). Pode exercer voto de qualidade o representante do departamento de acolhimento à edição do mestrado. Asseguram a coordenação científica os Profs. Doutores [nome].
 
 2 - Compete à comissão científica do departamento:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,12 +124,12 @@ f) Certidão do registo criminal.
 
 9 - O júri do concurso é constituído por:
 
-Presidente - Professor-coordenador João Serrana da Naia Fortes.
+Presidente - Professor-coordenador [nome].
 
 Vogais:
 
-Professor-adjunto José Fernandes de Sousa.
+Professor-adjunto [nome].
 
-Equiparado a professor-adjunto Carlos Filipe Teixeira de Andrade.
+Equiparado a professor-adjunto [nome].
 
 24 de Julho de 2001. - O Vice-Presidente do Conselho Directivo, João Batista.

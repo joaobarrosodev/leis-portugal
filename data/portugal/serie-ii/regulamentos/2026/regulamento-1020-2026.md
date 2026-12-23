@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ O presente regulamento é aprovado ao abrigo do disposto na Base XXX do regime j
 
 1 - O presente regulamento tem por objeto as regras de exploração do Sistema Multimunicipal de Abastecimento de Água e de Saneamento da Águas do Centro Litoral, designado também por sistema ou sistema multimunicipal, na parte relativa ao serviço de saneamento de águas residuais, de forma a que seja assegurado o seu bom funcionamento global e garantido o pleno funcionamento do sistema, qualitativa e quantitativamente, como pressuposto básico das exigências de proteção ambiental, segurança, saúde pública, conforto dos utentes e de um aproveitamento sustentado.
 
-2 - No sistema, na parte relativa ao serviço de saneamento de águas residuais, integram-se as infraestruturas necessárias para recolha dos efluentes industriais da Navigator Pulp Aveiro, S. A., em Aveiro, e as infraestruturas para receção e tratamento dos efluentes suinícolas brutos na ETAR Norte de Leiria (Coimbrão), conforme previsto no n.º 3 do artigo 4.º e o n.º 8 do artigo 2.º do [Decreto-Lei n.º 92/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2015-67348945), de 29 de maio.
+2 - No sistema, na parte relativa ao serviço de saneamento de águas residuais, integram-se as infraestruturas necessárias para recolha dos efluentes industriais da [nome], S. A., em Aveiro, e as infraestruturas para receção e tratamento dos efluentes suinícolas brutos na ETAR Norte de Leiria (Coimbrão), conforme previsto no n.º 3 do artigo 4.º e o n.º 8 do artigo 2.º do [Decreto-Lei n.º 92/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2015-67348945), de 29 de maio.
 
 ###### Artigo 3.º — Âmbito de aplicação
 
@@ -308,7 +310,7 @@ jj) Serviço público ou serviço de saneamento de águas residuais ou efluentes
 
 kk) Sistema de drenagem municipal - conjunto de infraestruturas e instalações (coletores, emissários, estações elevatórias, acessórios e equipamentos complementares), que permitem a recolha e a drenagem das águas residuais, desde os ramais domiciliários até aos pontos de recolha do sistema;
 
-ll) Sistema Multimunicipal de Abastecimento de Água e de Saneamento do Centro Litoral de Portugal, sistema multimunicipal ou sistema - sistema criado pelo [Decreto-Lei n.º 92/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2015-67348945), de 29 de maio, que integra o conjunto das infraestruturas de saneamento, incluindo as infraestruturas necessárias para recolha dos efluentes industriais da Navigator Pulp Aveiro, S. A., em Aveiro e as infraestruturas para receção e tratamento dos efluentes suinícolas brutos na ETAR Norte de Leiria, conforme previsto no n.º 3 do artigo 4.º e no n.º 8 do artigo 2.º do [Decreto-Lei n.º 92/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2015-67348945), de 29 de maio, e o serviço público de exploração e gestão das mesmas, para prestação do serviço público aos utilizadores aí contemplados, nas áreas abrangidas pelo contrato de concessão;
+ll) Sistema Multimunicipal de Abastecimento de Água e de Saneamento do Centro Litoral de Portugal, sistema multimunicipal ou sistema - sistema criado pelo [Decreto-Lei n.º 92/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2015-67348945), de 29 de maio, que integra o conjunto das infraestruturas de saneamento, incluindo as infraestruturas necessárias para recolha dos efluentes industriais da [nome], S. A., em Aveiro e as infraestruturas para receção e tratamento dos efluentes suinícolas brutos na ETAR Norte de Leiria, conforme previsto no n.º 3 do artigo 4.º e no n.º 8 do artigo 2.º do [Decreto-Lei n.º 92/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2015-67348945), de 29 de maio, e o serviço público de exploração e gestão das mesmas, para prestação do serviço público aos utilizadores aí contemplados, nas áreas abrangidas pelo contrato de concessão;
 
 mm) Sistemas de drenagem de águas residuais dos utentes - sistemas de drenagem municipais ou sistemas prediais de recolha de efluentes, integrados ou não em propriedade horizontal, de utentes que não sejam entidades gestoras de sistemas de drenagem municipais;
 
@@ -436,7 +438,7 @@ p) Permitir o acesso dos colaboradores da entidade gestora em baixa às ligaçõ
 
 ###### Artigo 8.º — Direitos da concessionária
 
-1 - A concessionária detém o exclusivo, em regime de concessão, da exploração e da gestão do sistema multimunicipal na área definida no projeto global anexo ao contrato de concessão, incluindo a área onde estão implantadas as infraestruturas necessárias para recolha dos efluentes industriais da Navigator Pulp Aveiro, S. A., em Aveiro e as infraestruturas para receção e tratamento dos efluentes suinícolas brutos na ETAR Norte de Leira (Coimbrão).
+1 - A concessionária detém o exclusivo, em regime de concessão, da exploração e da gestão do sistema multimunicipal na área definida no projeto global anexo ao contrato de concessão, incluindo a área onde estão implantadas as infraestruturas necessárias para recolha dos efluentes industriais da [nome], S. A., em Aveiro e as infraestruturas para receção e tratamento dos efluentes suinícolas brutos na ETAR Norte de Leira (Coimbrão).
 
 2 - A concessionária tem o direito de, no caso de violação do seu direito de exclusivo ou da obrigação de ligação ao sistema, proceder à aplicação aos utilizadores municipais, dos valores previstos no artigo 16.º do [Decreto-Lei n.º 92/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2015-67348945), de 29 de maio, e fixados no contrato de concessão.
 
@@ -1484,7 +1486,7 @@ Rua Capitão Sousa Pizarro, 60
 
 3810-076 Aveiro
 
-Pólo Lis (Leiria):
+[nome] (Leiria):
 
 ETAR Olhalvas
 
@@ -1492,7 +1494,7 @@ Av. Comunidade Europeia
 
 2410-099 Leiria
 
-Telefone:+351 239980900
+Telefone:+[número]
 
 Endereço eletrónico: geral.adcl@adp.pt
 

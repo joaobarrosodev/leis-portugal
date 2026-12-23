@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,27 +89,27 @@ Declaração de rectificação n.º 2968/2009
 
 Para os devidos efeitos se declara que o aviso n.º 20 953/2009, de 19 de Novembro, publicado no Diário da República, 2.ª série, n.º 225, 19 de Novembro de 2009, referente a abertura de procedimento concursal comum, para constituição de relação jurídica de emprego público por tempo indeterminado, para preenchimento de seis postos de trabalho na categoria de técnico superior da carreira geral de técnico superior, saiu com as seguintes inexactidões, que assim se rectificam:
 
-Na p. 47 164, onde se lê «Danto, Arthur C., After the End of artigo Contemporary Art and the Pale of History, Princeton: Princeton UP, 1997» deve ler-se «Danto, Arthur C., After the End of Art. Contemporary Art and the Pale of History, Princeton: Princeton UP, 1997»;
+Na p. 47 164, onde se lê «Danto, [nome], After the End of artigo Contemporary Art and the Pale of History, Princeton: Princeton UP, 1997» deve ler-se «Danto, [nome], After the End of Art. Contemporary Art and the Pale of History, Princeton: Princeton UP, 1997»;
 
 Na p. 47 165, onde se lê «Margolis, Joseph, Interpretation Radical but not Unruly. The New Puzzle of the artigos and History, Berkeley: U of California P, 1995» deve ler-se «Margolis, Joseph, Interpretation Radical but not Unruly. The New Puzzle of the Arts and History, Berkeley: U of California P, 1995»;
 
 Na página 47 165, onde se lê «Pavis, Patrice, Languages of the Stage: Essays in the Semiology of the Theatre, New York: Performing artigos Journal Publications, 1993» deve ler-se «Pavis, Patrice, Languages of the Stage: Essays in the Semiology of the Theatre, New York: Performing Arts Journal Publications, 1993»;
 
-Na página 47 166, onde se lê Abbing, Hans, Why Are the Artists Poor? The Exceptional Economy of the artigo Amsterdam: Amsterdam University Press, 2002» deve ler-se «Abbing, Hans, Why Are the Artists Poor? The Exceptional Economy of the Arts. Amsterdam: Amsterdam University Press, 2002»;
+Na página [número], onde se lê Abbing, Hans, [nome] the [nome]? The Exceptional Economy of the artigo Amsterdam: Amsterdam University Press, 2002» deve ler-se «Abbing, Hans, [nome] the [nome]? The Exceptional Economy of the Arts. Amsterdam: Amsterdam University Press, 2002»;
 
-Na p. 47 166, onde se lê «Frey, Bruno S., artigos & Economics. Analysis & Cultural Policy, Berlin, Heidelberg, New York, Springer Verlag, 2000» deve ler-se «Frey, Bruno S., Arts & Economics. Analysis & Cultural Policy, Berlin, Heidelberg, New York, Springer Verlag, 2000»;
+Na p. 47 166, onde se lê «Frey, [nome], artigos & Economics. Analysis & Cultural Policy, Berlin, Heidelberg, New York, Springer Verlag, 2000» deve ler-se «Frey, [nome], Arts & Economics. Analysis & Cultural Policy, Berlin, Heidelberg, New York, Springer Verlag, 2000»;
 
 Na p. 47 166, onde se lê «Greffe, Xavier, artigos and Artists from an Economic Perspective, UNESCO Publisher, 2003» deve ler-se «Greffe, Xavier, Arts and Artists from an Economic Perspective, UNESCO Publisher, 2003»;
 
-Na p. 47167, onde se lê «Volz, Jim, How to Run a Theater - a witty, practical and fun guide to artigos management, Back Stage Books, 2004» deve ler-se «Volz, Jim, How to Run a Theater - A Witty, Practical, and Fun Guide to Arts Management, Back Stage Books, 2004»;
+Na p. [número], onde se lê «Volz, Jim, How to Run a Theater - a witty, practical and fun guide to artigos management, [nome], 2004» deve ler-se «Volz, Jim, How to Run a Theater - A Witty, Practical, and Fun Guide to Arts Management, [nome], 2004»;
 
-Na p. 47 171, onde se lê «Ancel, Pascal, Pessin, Alain, (direcção), Les Non -Publics - Les artigos en Réceptions, 2 volumes, Éditions L'Harmattan, 2004» deve ler-se «Ancel, Pascal, Pessin, Alain (direcção), Les non-publics - Les arts en réceptions, 2 volumes, Éditions L'Harmattan, 2004»;
+Na p. 47 171, onde se lê «Ancel, Pascal, Pessin, Alain, (direcção), Les Non -Publics - Les artigos en Réceptions, 2 volumes, [nome], 2004» deve ler-se «Ancel, Pascal, Pessin, Alain (direcção), Les non-publics - Les arts en réceptions, 2 volumes, [nome], 2004»;
 
 Na página 47 171, onde se lê «Cowen, Tyler, Good and Plenty: The Creative Successes of American artigos Funding, Princeton University Press, 2006» deve ler-se «Cowen, Tyler, Good and Plenty: The Creative Successes of American Arts Funding, Princeton University Press, 2006»;
 
-Na p. 47 171, onde se lê «Frey, Bruno S., Artigos and Economics: Analysis and Cultural Policy, Springer, 2000» deve ler-se «Frey, Bruno S., Arts and Economics: Analysis and Cultural Policy, Springer, 2000»;
+Na p. 47 171, onde se lê «Frey, [nome], Artigos and Economics: Analysis and Cultural Policy, Springer, 2000» deve ler-se «Frey, [nome], Arts and Economics: Analysis and Cultural Policy, Springer, 2000»;
 
-Na p. 47 172, onde se lê «[(ver documento original)](https://files.diariodarepublica.pt/2s/2009/12/236000000/4942849428.pdf), Richard, Study on Impediments to Mobility in the EU Live Performance Sector and on Possible Solutions, Pearle (Performance artigos Employers Association League Europe), Mobile.Home Project, January 2007» deve ler-se «[(ver documento original)](https://files.diariodarepublica.pt/2s/2009/12/236000000/4942849428.pdf), Richard, Study on Impediments to Mobility in the EU Live Performance Sector and on Possible Solutions, Pearle* (Performing Arts Employers Associations League Europe), Mobile.Home Project, January 2007».
+Na p. 47 172, onde se lê «[(ver documento original)](https://files.diariodarepublica.pt/2s/2009/12/236000000/4942849428.pdf), Richard, Study on Impediments to Mobility in the EU Live Performance Sector and on Possible Solutions, Pearle (Performance artigos [nome]), Mobile.Home Project, January 2007» deve ler-se «[(ver documento original)](https://files.diariodarepublica.pt/2s/2009/12/236000000/4942849428.pdf), Richard, Study on Impediments to Mobility in the EU Live Performance Sector and on Possible Solutions, Pearle* ([nome]), Mobile.Home Project, January 2007».
 
 26 de Novembro de 2009. - A Subdirectora-Geral, Inês Dias Costa.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ Por ter sido publicado com inexactidão o aviso n.º 3667/2011, no Diário da Re
 
 Assim, onde se lê «da carreira geral de Coordenador Técnico» deverá ler-se «da carreira geral de assistente técnico».
 
-24 de Fevereiro de 2011. - Por subdelegação de competências da Vereadora do Departamento de Recursos Humanos, o Director de Departamento, Carlos Santos.
+24 de Fevereiro de 2011. - Por subdelegação de competências da Vereadora do Departamento de Recursos Humanos, o Director de Departamento, [nome].
 
 304402352

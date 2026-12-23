@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 487/2001 - AP. - Por deliberação do conselho de administração de 10 de Janeiro de 2001:
 
-Paula Rosa Pinto Estêvão Gonçalves - contratada por urgente conveniência de serviço, como assistente administrativa, em regime de contrato de trabalho a termo certo, pelo período de 180 dias, eventualmente renováveis, com efeitos a partir de 17 de Janeiro de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome] - contratada por urgente conveniência de serviço, como assistente administrativa, em regime de contrato de trabalho a termo certo, pelo período de 180 dias, eventualmente renováveis, com efeitos a partir de 17 de Janeiro de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 1 de Fevereiro de 2001. - O Director, Alfredo Lacerda Cabral.

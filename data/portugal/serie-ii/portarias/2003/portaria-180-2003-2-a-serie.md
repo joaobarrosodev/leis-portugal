@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais MED:
 
 Major:
 
-CAP MED Q (086014-L) Gilberto Abrantes Trindade, BA 5.
+CAP MED Q ([número]) [nome], BA 5.
 
-CAP MED Q (111738-G) Norberto Miguel Miranda dos Santos, CMA.
+CAP MED Q ([número]) [nome], CMA.
 
 Preenchem vagas em aberto no respectivo quadro especial.
 

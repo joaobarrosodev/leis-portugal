@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1582/2011
 
-Na lista unitária de ordenação final a que se refere o aviso n.º 19036/2011, publicado no Diário da República, 2.ª série, n.º 184, de 23 de Setembro de 2011, onde se lê «9.º Maria Celina Ribeiro Dias» deve ler-se «9.º Maria Celina Mota Ribeiro Dias».
+Na lista unitária de ordenação final a que se refere o aviso n.º 19036/2011, publicado no Diário da República, 2.ª série, n.º 184, de 23 de Setembro de 2011, onde se lê «9.º [nome]» deve ler-se «9.º [nome]».
 
 4 de Outubro de 2011. - O Vereador dos Recursos Humanos, Sérgio Paulo Matias Galvão.
 

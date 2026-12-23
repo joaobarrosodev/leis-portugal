@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,41 +102,41 @@ Onde se lê:
 
 «14 - Júri
 
-Presidente: Professor Catedrático Doutor Ángel Morillo Cerdán, Universidad Complutense de Madrid
+Presidente: Professor Catedrático [nome], Universidad Complutense de Madrid
 
 Vogais:
 
-Professor Catedrático Doutor José Paulo António Mirão, Universidade de Évora (UE)
+Professor Catedrático [nome], Universidade de Évora (UE)
 
-Professora Associada Doutora Mariana Teodósia Lemos Castelo Branco Diniz, Faculdade de Letras da Universidade de Lisboa (FLUL)
+Professora Associada [nome], Faculdade de Letras da Universidade de Lisboa (FLUL)
 
-Professor Associado com Agregação Doutor Jorge Manuel Rodrigues de Sancho Relvas, Faculdade de Ciências da Universidade de Lisboa (FCUL)
+Professor Associado com Agregação Doutor [nome], Faculdade de Ciências da Universidade de Lisboa (FCUL)
 
-Professor Associado com agregação Doutor Rui Manuel Lopes de Sousa Morais, Faculdade de Letras da Universidade do Porto (FLUP)
+Professor Associado com agregação Doutor [nome], Faculdade de Letras da Universidade do Porto (FLUP)
 
-Doutora Clara Maria Ferreira Bertrand Cabral, Comissão Nacional da Unesco, Ministério dos Negócios Estrangeiros (MNE)
+Doutora [nome], Comissão Nacional da Unesco, Ministério dos Negócios Estrangeiros (MNE)
 
-Investigador Coordenador Doutor Paulo Jorge Sintra de Almeida Partidário, Direção-Geral de Energia e Geologia (DGEG)»
+Investigador Coordenador Doutor [nome], Direção-Geral de Energia e Geologia (DGEG)»
 
 deve ler-se:
 
 «14 - Júri
 
-Presidente: Professor Catedrático Doutor Ángel Morillo Cerdán, Universidad Complutense de Madrid
+Presidente: Professor Catedrático [nome], Universidad Complutense de Madrid
 
 Vogais:
 
-Professor Catedrático Doutor José Paulo António Mirão, Universidade de Évora (UE)
+Professor Catedrático [nome], Universidade de Évora (UE)
 
-Professora Associada com Agregação Doutora Mariana Teodósia Lemos Castelo Branco Diniz, Faculdade de Letras da Universidade de Lisboa (FLUL)
+Professora Associada com Agregação [nome], Faculdade de Letras da Universidade de Lisboa (FLUL)
 
-Professor Associado com Agregação Doutor Jorge Manuel Rodrigues de Sancho Relvas, Faculdade de Ciências da Universidade de Lisboa (FCUL)
+Professor Associado com Agregação Doutor [nome], Faculdade de Ciências da Universidade de Lisboa (FCUL)
 
-Professor Associado com Agregação Doutor Rui Manuel Lopes de Sousa Morais, Faculdade de Letras da Universidade do Porto (FLUP)
+Professor Associado com Agregação Doutor [nome], Faculdade de Letras da Universidade do Porto (FLUP)
 
-Doutora Clara Maria Ferreira Bertrand Cabral, Comissão Nacional da Unesco, Ministério dos Negócios Estrangeiros (MNE)
+Doutora [nome], Comissão Nacional da Unesco, Ministério dos Negócios Estrangeiros (MNE)
 
-Investigador Coordenador Doutor Paulo Jorge Sintra de Almeida Partidário, Direção-Geral de Energia e Geologia (DGEG)»
+Investigador Coordenador Doutor [nome], Direção-Geral de Energia e Geologia (DGEG)»
 
 O prazo de candidatura é de 30 dias úteis, a contar da publicação do [Aviso n.º 29339-B/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/29339-b-2024-901661958), publicado no Diário da República, 2.ª série, n.º 253, suplemento, de 31 de dezembro de 2024, relativo à abertura de concurso externo de recrutamento para a categoria de investigador(a) auxiliar na área das ciências sociais.
 

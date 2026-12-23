@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ validation:
 
 # Declaração de Retificação n.º 682/2025/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 131, de 10 de julho de 2025, o Despacho n.º 7794/2025, de 2 de julho, que designa Célia do Carmo Albano Teixeira para exercer funções de apoio técnico-administrativo no Gabinete do Secretário de Estado do Tesouro e das Finanças, retifica-se que:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 131, de 10 de julho de 2025, o Despacho n.º 7794/2025, de 2 de julho, que designa [nome] para exercer funções de apoio técnico-administrativo no Gabinete do Secretário de Estado do Tesouro e das Finanças, retifica-se que:
 
 Onde se lê:
 
-«1 - [...], designo Célia do Carmo Albano Teixeira, trabalhadora da Securitas, SA, para exercer funções de apoio técnico-administrativo no meu Gabinete, com efeitos a 6 de junho de 2024.»
+«1 - [...], designo [nome], trabalhadora da Securitas, SA, para exercer funções de apoio técnico-administrativo no meu Gabinete, com efeitos a 6 de junho de 2024.»
 
 deve ler-se:
 
-«1 - [...], designo Célia do Carmo Albano Teixeira, trabalhadora da Securitas, SA, para exercer funções de apoio técnico-administrativo no meu Gabinete, com efeitos a 6 de junho de 2025.»
+«1 - [...], designo [nome], trabalhadora da Securitas, SA, para exercer funções de apoio técnico-administrativo no meu Gabinete, com efeitos a 6 de junho de 2025.»
 
 21 de julho de 2025. - O Secretário de Estado do Tesouro e das Finanças, João Alexandre da Silva Lopes.
 

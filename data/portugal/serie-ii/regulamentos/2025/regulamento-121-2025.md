@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -304,27 +306,27 @@ d) Remuneração: nível 28 da Tabela Remuneratória Única
 
 5 - Manter as seguintes comissões de serviço:
 
-Da Chefe da Divisão de Administração Geral, Dr.ª Sofia Madalena Bento de Oliveira Ruivo de Sousa;
+Da Chefe da Divisão de Administração Geral, Dr.ª [nome];
 
-Da Chefe da Divisão de Educação, Desporto e Intervenção Social, Dr.ª Helena Isabel Fernandes Piedade Diogo Claro;
+Da Chefe da Divisão de Educação, Desporto e Intervenção Social, Dr.ª [nome];
 
-Da Chefe da Divisão Urbanística e de Ordenamento do Território, Dr.ª Patrícia Iolanda Fernandes de Sousa Moreira;
+Da Chefe da Divisão Urbanística e de Ordenamento do Território, Dr.ª [nome];
 
-Da Chefe da Divisão de Projetos, Obras e Equipamentos, Eng.ª Hélia Isabel Patrício Carlota;
+Da Chefe da Divisão de Projetos, Obras e Equipamentos, Eng.ª [nome];
 
-Da Chefe da Divisão de Espaços Públicos, Ambiente e Energia, Arq.ª Maria do Castelo Santos Calção Tavares Morais;
+Da Chefe da Divisão de Espaços Públicos, Ambiente e Energia, Arq.ª [nome];
 
-Do Chefe da Direção de Projetos e Obras Públicas, Eng.º Hélder Amorim Prates Nunes;
+Do Chefe da Direção de Projetos e Obras Públicas, Eng.º [nome];
 
-Da Chefe da Direção de Ambiente e Energia, Eng.ª Maria Rosa Geadas Lopes;
+Da Chefe da Direção de Ambiente e Energia, Eng.ª [nome];
 
-Do Chefe da Direção de Turismo, Dr. António Joaquim Vinagre Padeirinha;
+Do Chefe da Direção de Turismo, Dr. [nome];
 
-Do cargo de Comandante dos Bombeiros Municipais, Dr. Nuno Emanuel dos Santos Coroado;
+Do cargo de Comandante dos Bombeiros Municipais, Dr. [nome];
 
-Do cargo de 2.º Comandante dos Bombeiros Municipais, Dr. Luís Miguel Cordeiro Coelho;
+Do cargo de 2.º Comandante dos Bombeiros Municipais, Dr. [nome];
 
-Do cargo de Coordenador Municipal de Proteção Civil, Dr. Luís Alfredo Monteiro Fonseca;
+Do cargo de Coordenador Municipal de Proteção Civil, Dr. [nome];
 
 6 - Manter o direito ao abono de despesas de representação dos titulares dos cargos dirigentes intermédios de 2.º grau e os que vierem a ser designados, dada a necessidade destes dirigentes exercerem funções de representação do Município em reuniões oficiais e atos públicos para o exercício das suas funções.
 
@@ -382,27 +384,27 @@ Direção do CLDS, na dependência Direção de Ação Social, Saúde e Habitaç
 
 9 - Manter as seguintes comissões de serviço:
 
-Da Chefe da Divisão de Administração Geral, Dr.ª Sofia Madalena Bento de Oliveira Ruivo de Sousa;
+Da Chefe da Divisão de Administração Geral, Dr.ª [nome];
 
-Da Chefe da Divisão de Educação, Desporto e Intervenção Social, Dr.ª Helena Isabel Fernandes Piedade Diogo Claro;
+Da Chefe da Divisão de Educação, Desporto e Intervenção Social, Dr.ª [nome];
 
-Da Chefe da Divisão Urbanística e de Ordenamento do Território, Dr.ª Patrícia Iolanda Fernandes de Sousa Moreira;
+Da Chefe da Divisão Urbanística e de Ordenamento do Território, Dr.ª [nome];
 
-Da Chefe da Divisão de Projetos, Obras e Equipamentos, Eng.ª Hélia Isabel Patrício Carlota;
+Da Chefe da Divisão de Projetos, Obras e Equipamentos, Eng.ª [nome];
 
-Da Chefe da Divisão de Espaços Públicos, Ambiente e Energia, Arq.ª Maria do Castelo Santos Calção Tavares Morais;
+Da Chefe da Divisão de Espaços Públicos, Ambiente e Energia, Arq.ª [nome];
 
-Do Chefe da Direção de Projetos e Obras Públicas, Eng.º Hélder Amorim Prates Nunes;
+Do Chefe da Direção de Projetos e Obras Públicas, Eng.º [nome];
 
-Da Chefe da Direção de Ambiente e Energia, Eng.ª Maria Rosa Geadas Lopes;
+Da Chefe da Direção de Ambiente e Energia, Eng.ª [nome];
 
-Do Chefe da Direção de Turismo, Dr. António Joaquim Vinagre Padeirinha;
+Do Chefe da Direção de Turismo, Dr. [nome];
 
-Do cargo de Comandante dos Bombeiros Municipais, Dr. Nuno Emanuel dos Santos Coroado;
+Do cargo de Comandante dos Bombeiros Municipais, Dr. [nome];
 
-Do cargo de 2.º Comandante dos Bombeiros Municipais, Dr. Luís Miguel Cordeiro Coelho;
+Do cargo de 2.º Comandante dos Bombeiros Municipais, Dr. [nome];
 
-Do cargo de Coordenador Municipal de Proteção Civil, Dr. Luís Alfredo Monteiro Fonseca;
+Do cargo de Coordenador Municipal de Proteção Civil, Dr. [nome];
 
 10 - Aprovar, na parte que lhe compete, a alteração ao Regulamento Municipal - Organização dos Serviços do Município de Coruche, constante do Anexo II à presente proposta.
 
@@ -426,29 +428,29 @@ Por meu despacho datado de 19 de dezembro de 2024 foi determinado:
 
 7 - A manutenção das seguintes comissões de serviço:
 
-Da Chefe da Divisão de Administração Geral, Dr.ª Sofia Madalena Bento de Oliveira Ruivo de Sousa;
+Da Chefe da Divisão de Administração Geral, Dr.ª [nome];
 
-Da Chefe da Divisão de Educação, Desporto e Intervenção Social, Dr.ª Helena Isabel Fernandes Piedade Diogo Claro;
+Da Chefe da Divisão de Educação, Desporto e Intervenção Social, Dr.ª [nome];
 
-Da Chefe da Divisão Urbanística e de Ordenamento do Território, Dr.ª Patrícia Iolanda Fernandes de Sousa Moreira;
+Da Chefe da Divisão Urbanística e de Ordenamento do Território, Dr.ª [nome];
 
-Da Chefe da Divisão de Projetos, Obras e Equipamentos, Eng.ª Hélia Isabel Patrício Carlota;
+Da Chefe da Divisão de Projetos, Obras e Equipamentos, Eng.ª [nome];
 
-Da Chefe da Divisão de Espaços Públicos, Ambiente e Energia, Arq.ª Maria do Castelo Santos Calção Tavares Morais;
+Da Chefe da Divisão de Espaços Públicos, Ambiente e Energia, Arq.ª [nome];
 
-Do Chefe da Direção de Projetos e Obras Públicas, Eng.º Hélder Amorim Prates Nunes;
+Do Chefe da Direção de Projetos e Obras Públicas, Eng.º [nome];
 
-Da Chefe da Direção de Ambiente e Energia, Eng.ª Maria Rosa Geadas Lopes;
+Da Chefe da Direção de Ambiente e Energia, Eng.ª [nome];
 
-Do Chefe da Direção de Turismo, Dr. António Joaquim Vinagre Padeirinha;
+Do Chefe da Direção de Turismo, Dr. [nome];
 
-Do cargo de Comandante dos Bombeiros Municipais, Dr. Nuno Emanuel dos Santos Coroado;
+Do cargo de Comandante dos Bombeiros Municipais, Dr. [nome];
 
-Do cargo de 2.º Comandante dos Bombeiros Municipais, Dr. Luís Miguel Cordeiro Coelho;
+Do cargo de 2.º Comandante dos Bombeiros Municipais, Dr. [nome];
 
-Do cargo de Coordenador Municipal de Proteção Civil, Dr. Luís Alfredo Monteiro Fonseca;
+Do cargo de Coordenador Municipal de Proteção Civil, Dr. [nome];
 
-8 - A manutenção em vigor do Despacho n.º 8383, de 09/11/2021, em adenda ao Despacho n.º 7673, de 18/10/2021, respeitante à distribuição de funções da Senhora Vereadora Susana Gaspar Ribeiro da Cruz.
+8 - A manutenção em vigor do Despacho n.º 8383, de 09/11/2021, em adenda ao Despacho n.º 7673, de 18/10/2021, respeitante à distribuição de funções da Senhora [nome].
 
 De acordo com o artigo 10.º, n.º 6, do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), serão publicadas na 2.ª série do Diário da República as respetivas deliberações da Assembleia Municipal e da Câmara Municipal que aprovaram a III alteração à estrutura orgânica municipal e ao respetivo regulamento, a qual entrará em vigor no dia seguinte à referida publicação.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,21 +184,21 @@ Presidente: Reitora da Universidade de Évora, Doutora Ana Costa Freitas.
 
 Vogais:
 
-Professor Doutor Carlos Fernandes da Silva, Professor Catedrático da Universidade de Aveiro;
+Professor Doutor [nome], Professor Catedrático da Universidade de Aveiro;
 
-Professor Doutor Joaquim Loureiro, Professor Catedrático do Departamento de Psicologia da Universidade da Beira Interior;
+Professor Doutor [nome], Professor Catedrático do Departamento de Psicologia da Universidade da Beira Interior;
 
-Professor Doutor Mário Miguel Machado Osório Gonçalves, Professor Catedrático da Universidade do Minho;
+Professor Doutor [nome], Professor Catedrático da Universidade do Minho;
 
-Professora Doutora Alexandra Isabel Dias Reis, Professora Associada com Agregação da Universidade do Algarve;
+Professora [nome], Professora Associada com Agregação da Universidade do Algarve;
 
-Professor Doutor Bruno Ademar Paisana Gonçalves, Professor Associado com Agregação do Instituto Universitário de Lisboa;
+Professor Doutor [nome], Professor Associado com Agregação do Instituto Universitário de Lisboa;
 
-Professora Doutora Constança Biscaia, Professora Associada da Universidade de Évora;
+Professora [nome], Professora Associada da Universidade de Évora;
 
-Professora Doutora Margarida Maria Baptista Mendes Pedroso de Lima, Professora Associada da Universidade de Coimbra;
+Professora [nome], Professora Associada da Universidade de Coimbra;
 
-Professora Doutora Luísa Maria Soares Faria, Professora Associada da Universidade do Porto.
+Professora [nome], Professora Associada da Universidade do Porto.
 
 3.2 - A Reitora poderá delegar a presidência do júri nos termos do n.º 2 do artigo 4.º, do Regulamento.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -425,7 +427,7 @@ Feira de Artes e Cultura de Almodôvar (FACAL) - Primeiro fim de semana de julho
 
 b) Freguesia de Aldeia dos Fernandes:
 
-Mercado de Aldeia dos Fernandes - 25 de agosto;
+Mercado de [nome] - 25 de agosto;
 
 Feira do Pão - Segundo fim de semana de setembro;
 
@@ -435,15 +437,15 @@ Mercado do Rosário - Primeiro domingo de cada mês;
 
 Feira dos Enchidos - Primeiro fim de semana de junho;
 
-d) União de Freguesias de Santa Clara-a-Nova e Gomes Aires:
+d) União de Freguesias de Santa Clara-a-Nova e [nome]:
 
 Feira de Santa Clara - 05 de outubro;
 
 Feira do Mel - Primeiro fim de semana de outubro;
 
-Feira de Gomes Aires - 10 de outubro;
+Feira de [nome] - 10 de outubro;
 
-Mercado de Gomes Aires - Primeira terça-feira de cada mês;
+Mercado de [nome] - Primeira terça-feira de cada mês;
 
 Festival do Folclore e Artesanato - Terceiro fim de semana de junho;
 
@@ -979,7 +981,7 @@ d) Comunicar de imediato ao Presidente da Câmara ou ao/à Vereador/a com delega
 
 3 - No momento da recolha de dados junto dos titulares dos dados, ou dos respetivos representantes legais, devem ser prestadas pelos serviços municipais, por escrito e de modo comprovado, as seguintes informações aos titulares dos dados sobre o tratamento dos dados pessoais e sobre os seus direitos:
 
-a) O responsável pelo tratamento é o Município de Almodôvar, que poderá ser contactado através do telefone: 286660600 ou do correio eletrónico: geral@cm-almodovar.pt;
+a) O responsável pelo tratamento é o Município de Almodôvar, que poderá ser contactado através do telefone: [número] ou do correio eletrónico: geral@cm-almodovar.pt;
 
 b) O Encarregado de Proteção de Dados poderá ser contactado através do e-mail: rgpd@cm-almodovar.pt;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -313,13 +315,13 @@ Oiã, 11 de janeiro de 2016.
 
 Pelo Empregador Público:
 
-Victor Manuel Bastos de Oliveira, Presidente da Junta de Freguesia de Oiã.
+[nome], Presidente da Junta de Freguesia de Oiã.
 
 Pela Associação Sindical:
 
-António Augusto Pires da Conceição, Membro da Direção Nacional e Mandatário do STAL.
+[nome], Membro da Direção Nacional e Mandatário do STAL.
 
-João Manuel Claro dos Santos, Membro da Direção Nacional e Mandatário do STAL.
+[nome], Membro da Direção Nacional e Mandatário do STAL.
 
 Depositado em 22 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 64/2016, a fls. 12 do Livro n.º 2.
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -537,15 +539,15 @@ Lisboa, 24 de março de 2022.
 
 Pelo Empregador Público:
 
-Natalina Tavares de Moura, Presidente da Junta de Freguesia de São Vicente.
+[nome], Presidente da Junta de Freguesia de São Vicente.
 
 Pela Associação Sindical:
 
 Pelo Sindicato dos Trabalhadores do Município de Lisboa - STML:
 
-José Vítor Reis, Presidente da Direção do STML.
+[nome], Presidente da Direção do STML.
 
-Delfino Navalha Serras, Membro da Direção e da Comissão Executiva.
+[nome], Membro da Direção e da Comissão Executiva.
 
 Depositado em 29 de junho de 2022, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 28/2022, a fls. 38 do Livro n.º 3.
 

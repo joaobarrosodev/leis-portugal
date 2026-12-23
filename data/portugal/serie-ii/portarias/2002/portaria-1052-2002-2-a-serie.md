@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ Quadro de oficiais TABST:
 
 Major:
 
-CAP TABST ADCN 045183-F, Manuel João de Oliveira Baptista - EMFADI.
+CAP TABST ADCN [número], [nome] - EMFADI.
 
-CAP TABST Q 045155-L, Luís António Cardoso Fernandes - GAEMFA.
+CAP TABST Q [número], [nome] - GAEMFA.
 
-O primeiro destes oficiais mantém-se na situação de adido em comissão normal, ao abrigo do artigo 192.º do EMFAR, e o segundo preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TABST 016573-F, Fernando António Alves, verificada em 2 de Fevereiro de 2002.
+O primeiro destes oficiais mantém-se na situação de adido em comissão normal, ao abrigo do artigo 192.º do EMFAR, e o segundo preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TABST [número], [nome], verificada em 2 de Fevereiro de 2002.
 
 Contam a antiguidade e os efeitos administrativos desde 2 de Fevereiro de 2002.
 

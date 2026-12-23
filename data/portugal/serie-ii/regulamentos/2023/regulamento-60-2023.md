@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ Podem beneficiar do apoio social e incentivo à fixação de pessoas e famílias
 
 ###### Artigo 4.º — Requisitos de acesso e condições gerais
 
-1 - Podem aceder a este programa os residentes nas Freguesias de Parreira e Chouto, desde que satisfaçam as seguintes condições:
+1 - Podem aceder a este programa os residentes nas [morada] de Parreira e Chouto, desde que satisfaçam as seguintes condições:
 
 a) Tenham idade igual ou inferior a 40 anos, e sejam recenseados na freguesia;
 
@@ -147,7 +149,7 @@ g) Famílias ou agregados em regime de arrendamento que procederam à construç�
 
 h) São aceites as candidaturas que sejam efetuadas até 3 meses após a constituição de novas famílias ou agregados.
 
-2 - Podem ainda aceder a este programa, mesmo não sendo ainda residentes nas Freguesias de Parreira e Chouto, as famílias ou agregados que:
+2 - Podem ainda aceder a este programa, mesmo não sendo ainda residentes nas [morada] de Parreira e Chouto, as famílias ou agregados que:
 
 a) Provem que procederam à respetiva alteração de morada e recenseamento para a circunscrição geográfica da União das Freguesias de Parreira e Chouto;
 

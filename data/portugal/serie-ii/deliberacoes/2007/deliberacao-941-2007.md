@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:817676:por
 title: Deliberação n.º 941/2007
 short_title: null
-summary: Nomeação definitiva da enfermeira graduada Patrícia Isabel dos Santos Lourenço Pinheiro
+summary: Nomeação definitiva da enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 941/2007
 
-Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 26 de Abril de 2007, foi nomeada definitivamente enfermeira graduada, do quadro de pessoal deste Hospital, Patrícia Isabel dos Santos Lourenço Pinheiro, escalão 1, índice 128, da estrutura remuneratória da carreira de enfermagem.
+Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 26 de Abril de 2007, foi nomeada definitivamente enfermeira graduada, do quadro de pessoal deste Hospital, [nome], escalão 1, índice 128, da estrutura remuneratória da carreira de enfermagem.
 
 2 de Maio de 2007. - O Presidente do Conselho de Administração, Fernando Monteiro Girão.

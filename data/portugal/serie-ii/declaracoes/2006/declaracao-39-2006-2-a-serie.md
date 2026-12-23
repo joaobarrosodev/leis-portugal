@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Declaração n.º 39/2006 (2.ª série). - Declara-se que, nos termos do artigo 16.º dos Estatutos do Instituto Superior de Contabilidade e Administração de Lisboa, foi eleito o conselho directivo do Instituto Superior de Contabilidade e Administração de Lisboa, cujos resultados eleitorais foram homologados por despacho do presidente do Instituto Politécnico de Lisboa de 20 de Janeiro de 2006:
 
-Presidente - Maria Amélia Pacheco Nunes de Almeida, equiparada a professora-adjunta.
+Presidente - [nome], equiparada a professora-adjunta.
 
-Vice-presidente - Hélder Palma Miguel, equiparado a professor-adjunto.
+Vice-presidente - [nome], equiparado a professor-adjunto.
 
-Vice-presidente - Irene Maria Pereira da Guia Arraiano, professora-adjunta.
+Vice-presidente - [nome], professora-adjunta.
 
-Representante do pessoal não docente - Maria Helena dos Santos Silva Baptista, chefe de repartição.
+Representante do pessoal não docente - [nome], chefe de repartição.
 
-Representante do pessoal discente - Ricardo Gaspar de Abreu.
+Representante do pessoal discente - [nome].
 
 (Não carece de fiscalização prévia.)
 

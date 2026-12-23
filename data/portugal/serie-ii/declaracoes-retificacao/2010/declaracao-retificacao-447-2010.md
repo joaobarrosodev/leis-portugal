@@ -4,7 +4,7 @@ id: pt:dre:2706624:por
 title: Declaração de Rectificação n.º 447/2010
 short_title: null
 summary: Rectifica a deliberação (extracto) n.º 3137/2009, publicada no Diário da República, 2.ª série, n.º 224, de 18 de
-  Novembro de 2009 - Fernanda Maria Fonseca Machadinho
+  Novembro de 2009 - [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 447/2010
 
-Por ter sido publicada com inexactidão a deliberação (extracto) n.º 3137/2009 no Diário da República, 2.ª série, n.º 224, de 18 de Novembro de 2009, rectifica-se que onde se lê «Fernando Maria Fonseca Machadinho» deve ler-se «Fernanda Maria Fonseca Machadinho». (Isento de fiscalização do Tribunal de Contas.)
+Por ter sido publicada com inexactidão a deliberação (extracto) n.º 3137/2009 no Diário da República, 2.ª série, n.º 224, de 18 de Novembro de 2009, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]». (Isento de fiscalização do Tribunal de Contas.)
 
 1 de Março de 2010. - A Vogal Executiva do Conselho de Administração, Maria Celeste Silva.
 

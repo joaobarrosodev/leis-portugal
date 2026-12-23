@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,6 +108,6 @@ Deliberação n.º 900/2001. - Deliberação sobre a renovação do alvará para
 
 8.4 - A Alta Autoridade para a Comunicação Social delibera renovar o alvará da Rádio Esposende, de que é proprietário o Jornal de Esposende, Lda., e revoga, consequentemente, a sua intenção de não renovar esse alvará - aprovada na reunião de 6 de Dezembro de 2000.
 
-Esta deliberação foi aprovada por unanimidade, com votos de José Garibaldi (relator), Artur Portela, Amândio de Oliveira, Fátima Resende, Maria de Lurdes Monteiro, Carlos Veiga Pereira e Joel Silveira.
+Esta deliberação foi aprovada por unanimidade, com votos de [nome] (relator), [nome], [nome], [nome], [nome], [nome].
 
 5 de Abril de 2001. - O Vice-Presidente, em exercício, Artur Portela.

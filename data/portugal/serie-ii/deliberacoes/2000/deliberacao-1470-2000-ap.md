@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1470/2000 - AP. - Por deliberação de 17 de Julho de 2000 do administrador-delegado deste Centro Regional:
 
-Mónica Sofia Domingues Martins, enfermeira do quadro de pessoal desta Instituição - autorizada a exoneração a partir de 18 de Agosto de 2000.
+[nome], enfermeira do quadro de pessoal desta Instituição - autorizada a exoneração a partir de 18 de Agosto de 2000.
 
 1 de Agosto de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -312,7 +314,7 @@ d) A medalha de mérito e de membro honorário.
 
 2 - A Ordem deve privilegiar igualmente formas de cooperação com entidades de ensino e de formação e sociedades científicas, nacionais e estrangeiras, que contribuam para a divulgação e elevação do conhecimento técnico e científico no domínio das ciências biológicas, bem como para o aperfeiçoamento dos seus profissionais.
 
-3 - A Ordem é membro da ECBA - European Countries Biologists Association, organização que representa a biologia a nível internacional, e tem por missão apoiar a qualificação europeia dos biólogos profissionais.
+3 - A Ordem é membro da ECBA - European [nome], organização que representa a biologia a nível internacional, e tem por missão apoiar a qualificação europeia dos biólogos profissionais.
 
 4 - A Ordem encontra-se registada no Sistema de Informação do Mercado Interno (IMI) como a entidade responsável pela informação prestada sobre os biólogos portugueses.
 

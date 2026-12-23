@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ As empresas a convidar são as seguintes:
 
 Eusébios & Filhos, S. A.;
 
-Domingos da Silva Teixeira, S. A.;
+[nome], S. A.;
 
-Augusto de Oliveira Ferreira & C.ª, Lda.;
+[nome] & C.ª, Lda.;
 
-J. Gomes - Sociedade de Construções do Cavado, S. A.;
+[nome] - Sociedade de Construções do Cavado, S. A.;
 
-Sá Machado & Filhos, S. A.;
+[nome] & Filhos, S. A.;
 
 Cantinhos - Sociedade de Construções, S. A..
 

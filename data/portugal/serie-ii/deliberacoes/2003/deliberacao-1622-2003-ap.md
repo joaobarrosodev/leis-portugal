@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1622/2003 - AP. - Por deliberação do conselho de administração do Hospital Distrital de Lagos de 28 de Agosto de 2003:
 
-Maria Gertrudes da Conceição, assistente administrativa - designada para o exercício de funções de secretariado do conselho de administração, com efeitos a 8 de Setembro de 2003, nos termos dos n.os 1 e 2 do artigo 35.º do [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), de 15 de Julho. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa - designada para o exercício de funções de secretariado do conselho de administração, com efeitos a 8 de Setembro de 2003, nos termos dos n.os 1 e 2 do artigo 35.º do [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), de 15 de Julho. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Outubro de 2003. - A Administradora-Delegada, Anabela Chau.

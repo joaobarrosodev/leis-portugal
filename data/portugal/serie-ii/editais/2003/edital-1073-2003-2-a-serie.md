@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,19 +146,19 @@ b) Do relatório das actividades desenvolvidas pelos candidatos, de acordo com o
 
 10 - O júri tem a seguinte constituição:
 
-Presidente - Director da FEUP, Prof. Doutor Carlos Albino Veiga da Costa.
+Presidente - Director da FEUP, Prof. [nome].
 
 Vogais:
 
-Doutora Maria Teresa Freire Vieira, professora catedrática do Departamento de Engenharia Mecânica da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutora [nome], professora catedrática do Departamento de Engenharia Mecânica da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Joaquim Manuel Vieira, professor catedrático do Departamento de Engenharia Cerâmica e do Vidro da Universidade de Aveiro.
+Doutor [nome], professor catedrático do Departamento de Engenharia Cerâmica e do Vidro da Universidade de Aveiro.
 
-Doutor Fernando António Portela de Sousa Castro, professor catedrático do Departamento de Engenharia Mecânica da Escola de Engenharia da Universidade do Minho.
+Doutor [nome], professor catedrático do Departamento de Engenharia Mecânica da Escola de Engenharia da Universidade do Minho.
 
-Doutor António Pinto Barbedo de Magalhães, professor catedrático do Departamento de Engenharia Mecânica e Gestão Industrial da Faculdade de Engenharia da Universidade do Porto.
+Doutor [nome], professor catedrático do Departamento de Engenharia Mecânica e Gestão Industrial da Faculdade de Engenharia da Universidade do Porto.
 
-Doutor Henrique Manuel Cunha Martins dos Santos, professor catedrático do Departamento de Engenharia Metalúrgica e de Materiais da Faculdade de Engenharia da Universidade do Porto.
+Doutor [nome], professor catedrático do Departamento de Engenharia Metalúrgica e de Materiais da Faculdade de Engenharia da Universidade do Porto.
 
 E para constar se lavrou o presente edital, que vai ser afixado nos lugares de estilo.
 

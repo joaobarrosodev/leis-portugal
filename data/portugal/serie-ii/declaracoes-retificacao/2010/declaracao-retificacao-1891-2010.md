@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1891/2010
 
-Por ter saído com inexactidão o edital do mestrado em Construção Urbana, n.º 781/2010, inserto no Diário da República, 2.ª série, n.º 150, de 4 de Agosto de 2010, com a data de 26 de Julho de 2010, de João Benjamim Rodrigues Pereira, vice-presidente, substituto legal do presidente, rectifica-se que onde se lê:
+Por ter saído com inexactidão o edital do mestrado em Construção Urbana, n.º 781/2010, inserto no Diário da República, 2.ª série, n.º 150, de 4 de Agosto de 2010, com a data de 26 de Julho de 2010, de [nome], vice-presidente, substituto legal do presidente, rectifica-se que onde se lê:
 
 ## ANEXO — Instituto Politécnico de Coimbra
 

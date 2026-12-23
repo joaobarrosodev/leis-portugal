@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Compatibilização do Plano com outros instrumentos de planeamento que se encont
 
 Actualização da carta de condicionantes tendo em conta novas servidões criadas com a classificação de alguns imóveis;
 
-Definição de parâmetros de ocupação e de utilização do solo adequados à salvaguarda e valorização dos recursos e valores naturais, nomeadamente albufeiras de águas públicas das quais se destacam a albufeira da Barragem de Vascoveiro e a albufeira da Barragem de Bouça Cova, tendo em vista o adequado ordenamento do espaço rural envolvente;
+Definição de parâmetros de ocupação e de utilização do solo adequados à salvaguarda e valorização dos recursos e valores naturais, nomeadamente albufeiras de águas públicas das quais se destacam a albufeira da Barragem de Vascoveiro e a albufeira da Barragem de [nome], tendo em vista o adequado ordenamento do espaço rural envolvente;
 
 Classificação de zonas sensíveis e mistas de ruído e elaboração de mapas de ruído, conforme o estabelecido no n.º 2 do artigo 4.º do [Decreto-Lei n.º 292/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/292-2000-615046), de 14 de Novembro;
 

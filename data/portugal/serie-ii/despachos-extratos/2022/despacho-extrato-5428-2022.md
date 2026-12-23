@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,13 +87,13 @@ validation:
 
 Por despacho do Presidente do Instituto Politécnico de Lisboa de 14.09.2021, foram autorizados os contratos de trabalho em funções públicas a termo resolutivo certo, com a categoria de Assistente Convidado, para a Escola Superior de Tecnologia da Saúde de Lisboa, auferindo o vencimento correspondente ao índice 185, escalão 1 da tabela do pessoal docente do ensino superior politécnico, pelo período de 15.09.2021 a 31.08.2022, dos seguintes docentes:
 
-Daniela Patrícia Vieira Lima - em regime de tempo parcial a 40 %;
+[nome] - em regime de tempo parcial a 40 %;
 
-Alexandra Maria Pinto Machado - em regime de tempo parcial a 20 %;
+[nome] - em regime de tempo parcial a 20 %;
 
-Bruno André Cardoso Silva Pereira - em regime de tempo parcial a 20 %;
+[nome] - em regime de tempo parcial a 20 %;
 
-Isabel Martins de Castro - em regime de tempo parcial a 30 %.
+[nome] - em regime de tempo parcial a 30 %.
 
 14.01.2022. - O Vice-Presidente, António da Cruz Belo.
 

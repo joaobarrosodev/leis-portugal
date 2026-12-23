@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Deliberação n.º 1606/2004 - AP. - Por despachos da vogal executiva do conselho de administração deste Centro Hospitalar de 12 de Abril e de 21 de Junho de 2004, ratificados pelo conselho de administração da Administração Regional de Saúde do Centro em 2 de Julho de 2004, foram renovados os contratos de trabalho a termo certo, com efeitos à data indicada, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, entre este Centro Hospitalar e as seguintes auxiliares de acção médica:
 
-Ana Paula Lemos Moreira - de 19 de Abril a 18 de Julho de 2004.
+[nome] - de 19 de Abril a 18 de Julho de 2004.
 
-Sandra Maria Bernardino Machado - de 23 de Abril a 22 de Julho de 2004.
+[nome] - de 23 de Abril a 22 de Julho de 2004.
 
-Susana Margarida Nunes Ferreira - de 16 de Abril a 15 de Julho de 2004.
+[nome] - de 16 de Abril a 15 de Julho de 2004.
 
-Alda Cristina Simões Filipe Adrião - de 8 de Junho a 7 de Setembro de 2004.
+[nome] - de 8 de Junho a 7 de Setembro de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

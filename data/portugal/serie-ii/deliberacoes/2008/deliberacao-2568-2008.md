@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1870882:por
 title: Deliberação n.º 2568/2008
 short_title: null
-summary: Regime de horário acrescido - enfermeira especialista Odília Maria Raposo Medeiros Regime; e de horário acrescido
-  - técnico especialista de farmácia Pedro Filipe Lopes Prazeres Fidalgo
+summary: Regime de horário acrescido - enfermeira especialista [nome]; e de horário acrescido - técnico especialista de farmácia
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,10 +87,10 @@ validation:
 
 Por deliberação do Conselho de Administração de 04.09.2008, não prorrogado o regime de horário acrescido à enfermeira abaixo mencionada, terminando o mesmo a 30.09.2008:
 
-Odília Maria Raposo Medeiros - Enfermeira Especialista.
+[nome] - Enfermeira Especialista.
 
 Por deliberação do Conselho de Administração de 04.09.2008, não prorrogado o regime de horário acrescido ao Técnico de Diagnóstico e Terapêutica abaixo mencionado, terminando o mesmo a 12.11.2008:
 
-Pedro Filipe Lopes Prazeres Fidalgo - Técnico Especialista de Farmácia.
+[nome] - Técnico Especialista de Farmácia.
 
 9 de Setembro de 2008. - A Chefe de Repartição de Recursos Humanos, Maria Noémia Rodrigues Sequeira Santos.

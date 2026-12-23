@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Despacho n.º 2975/2022](https://diari
 
 Onde se lê:
 
-«[...] nomeio, em comissão de serviço, como Subdiretora da Escola Superior de Ciências Empresariais, Sónia Patrícia Basto de Castelo, Professora Adjunta desta escola, com efeitos a partir de 01 de março de 2022.»
+«[...] nomeio, em comissão de serviço, como Subdiretora da Escola Superior de Ciências Empresariais, [nome], Professora Adjunta desta escola, com efeitos a partir de 01 de março de 2022.»
 
 deve ler-se:
 
-«[...] nomeio, em comissão de serviço, como subdiretora da Escola Superior de Ciências Empresariais, Sónia Patrícia Basto de Carvalho, professora adjunta desta escola, com efeitos a partir de 1 de março de 2022.»
+«[...] nomeio, em comissão de serviço, como subdiretora da Escola Superior de Ciências Empresariais, [nome], professora adjunta desta escola, com efeitos a partir de 1 de março de 2022.»
 
 31.03.2022. - O Presidente do IPVC, Carlos Manuel da Silva Rodrigues.
 

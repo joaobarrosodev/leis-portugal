@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,6 +178,6 @@ O Conselho só pode reunir com a presença de um terço do número estatutário 
 
 O presente Regimento entra em vigor após a sua publicação no Diário da República.
 
-Data: 22 de Fevereiro de 2010. - Nome: Maria Filomena Mendes Gaspar, Cargo: Presidente.
+Data: 22 de Fevereiro de 2010. - Nome: [nome]: Presidente.
 
 202945147

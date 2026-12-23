@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,11 +84,11 @@ validation:
 
 # Portaria n.º 838/2011
 
-Manda o Chefe do Estado-Maior da Armada, graduar no posto de Aspirante a Oficial o cadete do curso "D. Rodrigo de Sousa Coutinho" que concluiu com aproveitamento o 4.º ano da Escola Naval, a contar de 01 de Setembro de 2011, nos termos do Artigo 198.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86 de 28 de Agosto de 1986.
+Manda o Chefe do Estado-Maior da Armada, graduar no posto de Aspirante a Oficial o cadete do curso "[nome]" que concluiu com aproveitamento o 4.º ano da Escola Naval, a contar de 01 de Setembro de 2011, nos termos do Artigo 198.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86 de 28 de Agosto de 1986.
 
 Marinha
 
-9321506 Daniel Marques Barreiros
+[número] [nome]
 
 1 - Este oficial uma vez promovido, será colocado na escala de antiguidades do seu posto e classe.
 

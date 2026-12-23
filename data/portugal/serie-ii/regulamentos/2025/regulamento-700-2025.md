@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1128,7 +1130,7 @@ Nos termos do artigo 21.º do mesmo diploma, apresenta a seguinte:
 
 e) Justificação do manifesto interesse público:
 
-“O interesse público tem sido representado como a esfera de necessidades vitais, de uma determinada comunidade, que só coletivamente prosseguidas podem ser satisfeitas.” (Prof. Vasco Pereira da Silva. Entenda-se por comunidades, Peso da Régua).
+“O interesse público tem sido representado como a esfera de necessidades vitais, de uma determinada comunidade, que só coletivamente prosseguidas podem ser satisfeitas.” (Prof. [nome]. Entenda-se por comunidades, Peso da Régua).
 
 Nos termos do artigo 22.º do diploma, declara ainda:
 

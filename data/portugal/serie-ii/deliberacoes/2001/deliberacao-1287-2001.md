@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ As AIM de medicamentos já concedidas deveriam observar esses mesmos critérios 
 
 O não cumprimento destas obrigações por parte dos titulares determinaria, nos termos do artigo 15.º do [Decreto-Lei n.º 184/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1997-144639), de 26 de Julho, a revogação ou suspensão das AIM dos respectivos medicamentos veterinários.
 
-Tendo em conta o acima referido e nos termos do n.º 1 do artigo 15.º, o conselho de administração do INFARMED delibera suspender, por um prazo de 90 dias, a autorização de introdução no mercado do medicamento Duphamox 100 lg, cujo titular é Fort Dodge Veterinária, S. A.
+Tendo em conta o acima referido e nos termos do n.º 1 do artigo 15.º, o conselho de administração do INFARMED delibera suspender, por um prazo de 90 dias, a autorização de introdução no mercado do medicamento Duphamox 100 lg, cujo titular é [nome], S. A.
 
 Consequentemente, e nos termos do n.º 5 do artigo 15.º do [Decreto-Lei n.º 184/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1997-144639), o titular de AIM será notificado do teor desta deliberação, para efeito de suprir as deficiências a que lhe deram origem.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Declaração n.º 85/2007
 
-Declara-se que fica sem efeito a inclusão de Fernando Manuel Leal Pratas, chefe de 2.ª classe da Câmara Municipal de Setúbal, no Diário da República, 2.ª série, n.º 125, de 31 de Maio de 2002, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], chefe de 2.ª classe da Câmara Municipal de Setúbal, no Diário da República, 2.ª série, n.º 125, de 31 de Maio de 2002, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de João Paulo Verdasca Rodrigues, soldado da Guarda Nacional Republicana, no Diário da República, 2.ª série, n.º 76, de 30 de Março de 2004, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], soldado da Guarda Nacional Republicana, no Diário da República, 2.ª série, n.º 76, de 30 de Março de 2004, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Ana Maria Rodrigues Pereira Barros, técnica de 2.ª classe em licença de longa duração, no Diário da República, 2.ª série, n.º 40, de 26 de Fevereiro de 2007, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], técnica de 2.ª classe em licença de longa duração, no Diário da República, 2.ª série, n.º 40, de 26 de Fevereiro de 2007, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 16 de Março de 2007. - O Presidente do Conselho Directivo, António Maldonado Gonelha.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 # Deliberação n.º 490/2003
 
-Deliberação n.º 490/2003. - Nos temos do disposto no n.º 2 do artigo 15.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º a 41.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo Secretário de Estado Adjunto do Ministro da Saúde no despacho n.º 24 958/2002, de 22 de Outubro, publicado no Diário da República, 2.ª série, n.º 270, de 22 de Novembro de 2002, o conselho de administração do Centro Regional de Oncologia de Coimbra, do Instituto Português de Oncologia de Francisco Gentil, delega, com faculdade de subdelegar, e subdelega no administrador-delegado, Dr. Carlos Manuel Gregório dos Santos, a competência para a prática dos seguintes actos:
+Deliberação n.º 490/2003. - Nos temos do disposto no n.º 2 do artigo 15.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º a 41.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo Secretário de Estado Adjunto do Ministro da Saúde no despacho n.º 24 958/2002, de 22 de Outubro, publicado no Diário da República, 2.ª série, n.º 270, de 22 de Novembro de 2002, o conselho de administração do Centro Regional de Oncologia de Coimbra, do Instituto Português de Oncologia de Francisco Gentil, delega, com faculdade de subdelegar, e subdelega no administrador-delegado, Dr. [nome], a competência para a prática dos seguintes actos:
 
 1 - Por delegação:
 
@@ -184,9 +186,9 @@ Deliberação n.º 490/2003. - Nos temos do disposto no n.º 2 do artigo 15.º d
 
 2.4 - Fica o administrador-delegado autorizado a subdelegar as competências ora delegadas e subdelegadas, nos termos da legislação vigente.
 
-Nos mesmos termos deliberou o conselho de administração delegar no enfermeiro director do Serviço de Enfermagem, enfermeiro Jacinto Malva de Oliveira, a competência para homologar as classificações de serviço do pessoal de enfermagem.
+Nos mesmos termos deliberou o conselho de administração delegar no enfermeiro director do Serviço de Enfermagem, enfermeiro [nome], a competência para homologar as classificações de serviço do pessoal de enfermagem.
 
-Nos mesmos termos deliberou o conselho de administração delegar no seu presidente, Dr. Manuel António Leitão da Silva, a competência para conferir posse a todo o pessoal do Centro, bem como para outorgar contratos administrativos de provimento e contratos de trabalho a termo certo.
+Nos mesmos termos deliberou o conselho de administração delegar no seu presidente, Dr. [nome], a competência para conferir posse a todo o pessoal do Centro, bem como para outorgar contratos administrativos de provimento e contratos de trabalho a termo certo.
 
 A presente deliberação produz efeitos a 8 de Abril de 2002, ficando desde já ratificados todos os actos entretanto praticados no âmbito dos poderes ora delegados.
 

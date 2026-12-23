@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2967255:por
 title: Portaria n.º 891/2013
 short_title: null
-summary: Concede a medalha de coragem, abnegação e humanidade, grau cobre, ao capitão-de-fragata Luciano Joaquim dos Santos
-  Oliveira
+summary: Concede a medalha de coragem, abnegação e humanidade, grau cobre, ao capitão-de-fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ O Almirante Autoridade Marítima Nacional, nos termos definidos na [Portaria n.�
 
 ###### Artigo único
 
-É concedida a medalha de coragem, abnegação e humanidade, grau cobre, ao 26186 Capitão-de-fragata Luciano Joaquim dos Santos Oliveira, pelo importante serviço prestado na salvação de náufragos durante o ano 2013.
+É concedida a medalha de coragem, abnegação e humanidade, grau cobre, ao [número] Capitão-de-fragata [nome], pelo importante serviço prestado na salvação de náufragos durante o ano 2013.
 
 29 de novembro de 2013. - O Almirante Autoridade Marítima Nacional, José Carlos Torrado Saldanha Lopes, almirante.
 

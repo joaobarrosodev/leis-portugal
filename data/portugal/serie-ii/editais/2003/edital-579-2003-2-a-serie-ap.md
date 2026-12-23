@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 579/2003 (2.ª série) - AP
 
-Edital n.º 579/2003 (2.ª série) - AP. - Manuel José dos Mártires Rodrigues, vice-presidente da Câmara Municipal de Vila Real de Santo António:
+Edital n.º 579/2003 (2.ª série) - AP. - [nome], vice-presidente da Câmara Municipal de Vila Real de Santo António:
 
 Torna público que, por deliberação tomada em reunião ordinária realizada em 5 de Março de 2003, e nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Dezembro, com a redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, durante o período de 30 dias, a contar da data da publicação do presente edital no Diário da República, é submetido a inquérito público o projecto de Alteração ao Regulamento de Ocupação do Espaço Público, Mobiliário Urbano e Publicidade, durante o qual poderá ser consultado na secretaria desta Câmara Municipal, durante as horas normais de expediente, e sobre ele serem formuladas, por escrito, as observações tidas por conveniente, dirigidas ao presidente da Câmara Municipal de Vila Real de Santo António.
 

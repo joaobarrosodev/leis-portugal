@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,30 +85,12 @@ validation:
 
 # Deliberação n.º 189/2013
 
-Por deliberação do Conselho Diretivo, n.º 163/12, de 18 de setembro, e até à conclusão do procedimento concursal para recrutamento e provimento do referido cargo, foi nomeada, em regime de substituição, Diretora do Núcleo de Apoio a Programas do Centro Distrital de Aveiro, Cláudia Maria Moutinho Teixeira Andrade, que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo, com efeitos a 24 de setembro de 2012.
+Por deliberação do Conselho Diretivo, n.º 163/12, de 18 de setembro, e até à conclusão do procedimento concursal para recrutamento e provimento do referido cargo, foi nomeada, em regime de substituição, Diretora do Núcleo de Apoio a Programas do Centro Distrital de Aveiro, [nome], que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo, com efeitos a 24 de setembro de 2012.
 
 12 de dezembro de 2012. - Pelo Conselho Diretivo, a Presidente, Mariana Ribeiro Ferreira.
 
 Nota curricular
 
-Cláudia Maria Moutinho Teixeira de Andrade é licenciada em Direito desde julho de 1997 pela Universidade Lusíada do Porto.
-
-Frequentou o Curso de Pós-Graduação em Direito do Trabalho na Faculdade de Direito da Universidade de Coimbra, IDET - Instituto de Direito das Empresas e do Trabalho de setembro de 2001 a julho de 2002.
-
-Frequentou o Curso Superior em Medicina Legal no Instituto Nacional de Medicina Legal do Porto, de setembro de 1998 a julho de 1999.
-
-Desde 1 de julho de 2012 integra o quadro de pessoal do ISS, I. P.
-
-De maio de 2010 a setembro de 2012 foi técnica superior na Unidade de Prestações e Atendimento do CDist de Aveiro, em regime de mobilidade interna, prestando assessoria jurídica à direção daquela Unidade;
-
-De janeiro de 2008 a fevereiro de 2010 assumiu, em regime de comissão de serviço, a Coordenação da Secção de Processo Executivo do Porto II, do Instituto de Gestão Financeira da Segurança Social, I. P.;
-
-De maio de 2004 a fevereiro de 2008 desempenhou, em comissão de serviço, o cargo de Coordenadora da Secção de Processo Executivo de Aveiro do IGFSS, I. P., sendo que durante os meses de janeiro e fevereiro de 2008 exerceu, em acumulação, o cargo de Coordenadora da Secção de Processo do Porto II. Acresce que já exercia funções na referida SPE de Aveiro desde julho de 2001, na qualidade de técnica superior.
-
-De setembro de 2000 a julho de 2001 frequentou um Estágio Profissional em contexto real de trabalho no Instituto de Desenvolvimento e Inspeção Condições de Trabalho (IDICT) - atual Autoridade para as Condições de Trabalho (ACT);
-
-Até setembro de 2000 exerceu advocacia.
-
-Ao longo destes anos participou em diversos Seminários, Ações e Cursos no âmbito da Liderança, Gestão de Processos e Pessoas, como o Seminário de Alta Direção em Administração Pública, ou o Programa de Formação em Gestão Pública (FORGEP), ambos ministrados pelo INA.
+[…]
 
 206693017

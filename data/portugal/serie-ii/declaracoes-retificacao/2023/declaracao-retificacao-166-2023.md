@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 24233/2022](https://diariod
 
 Assim, onde se lê:
 
-«2.ª classificada - Carla Sofia Duarte Viegas - 14,46 valores»
+«2.ª classificada - [nome] - 14,46 valores»
 
 deve ler-se:
 
-«2.ª classificada - Carla Sofia Duarte Viegas - 15,46 valores»
+«2.ª classificada - [nome] - 15,46 valores»
 
 17 de fevereiro de 2023. - O Presidente da Câmara, Duarte dos Santos Almeida Novo, Dr.
 

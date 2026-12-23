@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 2651/2010
 
-No aviso n.º 14113/2009, publicado no Diário da República, 2.ª série, n.º 153, de 10 de Agosto de 2009, respeitante ao contrato de trabalho em funções públicas por tempo indeterminado com António Joaquim de Figueiredo Gomes, rectifica-se que onde se lê «Por despacho de 10 de Novembro de 2008, do Vereador de Recursos Humanos (delegação de 20 de Agosto de 2007, publicado no Boletim Municipal n.º 705 de 23 de Agosto de 2007). [...] António Joaquim de Figueiredo Gomes [...], celebrados contratos individuais de trabalho por tempo indeterminado, ao abrigo da [Lei n.º 23/2004](https://diariodarepublica.pt/dr/detalhe/lei/23-2004-272037), de 22 de Junho, para o exercício de funções de Técnico Superior de 2.ª Classe, com a remuneração mensal ilíquida de (euro) 1.334,44 correspondente ao escalão 1, índice 400, do grupo de pessoal Técnico Superior.» deve ler-se «Por despacho de 10 de Novembro de 2008 do vereador de recursos humanos (delegação de 20 de Agosto de 2007, publicado no Boletim Municipal, n.º 705, de 23 de Agosto de 2007). [...] António Joaquim de Figueiredo Gomes [...], celebrados contratos individuais de trabalho por tempo indeterminado, ao abrigo da [Lei n.º 23/2004](https://diariodarepublica.pt/dr/detalhe/lei/23-2004-272037), de 22 de Junho, para o exercício de funções de técnico de 2.ª classe, com a remuneração mensal ilíquida de (euro) 984,15, correspondente ao escalão 1, índice 295, do grupo de pessoal técnico.»
+No aviso n.º 14113/2009, publicado no Diário da República, 2.ª série, n.º 153, de 10 de Agosto de 2009, respeitante ao contrato de trabalho em funções públicas por tempo indeterminado com [nome], rectifica-se que onde se lê «Por despacho de 10 de Novembro de 2008, do Vereador de Recursos Humanos (delegação de 20 de Agosto de 2007, publicado no Boletim Municipal n.º 705 de 23 de Agosto de 2007). [...] [nome] [...], celebrados contratos individuais de trabalho por tempo indeterminado, ao abrigo da [Lei n.º 23/2004](https://diariodarepublica.pt/dr/detalhe/lei/23-2004-272037), de 22 de Junho, para o exercício de funções de Técnico Superior de 2.ª Classe, com a remuneração mensal ilíquida de (euro) 1.334,44 correspondente ao escalão 1, índice 400, do grupo de pessoal Técnico Superior.» deve ler-se «Por despacho de 10 de Novembro de 2008 do vereador de recursos humanos (delegação de 20 de Agosto de 2007, publicado no Boletim Municipal, n.º 705, de 23 de Agosto de 2007). [...] [nome] [...], celebrados contratos individuais de trabalho por tempo indeterminado, ao abrigo da [Lei n.º 23/2004](https://diariodarepublica.pt/dr/detalhe/lei/23-2004-272037), de 22 de Junho, para o exercício de funções de técnico de 2.ª classe, com a remuneração mensal ilíquida de (euro) 984,15, correspondente ao escalão 1, índice 295, do grupo de pessoal técnico.»
 
 30 de Novembro de 2010. - O Director Municipal de Recursos Humanos, Rui Mateus Pereira.
 

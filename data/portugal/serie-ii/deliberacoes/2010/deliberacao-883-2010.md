@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:809885:por
 title: Deliberação n.º 883/2010
 short_title: null
-summary: Dr.ª Cristina Maria Gomes Cordeiro Santos - nomeada coordenadora do GML da Figueira da Foz
+summary: Dr.ª [nome] - nomeada coordenadora do GML da Figueira da Foz
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P., em sessão de 26 de Abril de 2010:
 
-Dr.ª Cristina Maria Gomes Cordeiro Santos - nomeada coordenadora do Gabinete Médico-Legal da Figueira da Foz, em comissão de serviço, por um período de três anos a partir de 1 de Maio de 2010, nos termos do n.º 1 do artigo 13.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de Abril.
+Dr.ª [nome] - nomeada coordenadora do Gabinete Médico-Legal da Figueira da Foz, em comissão de serviço, por um período de três anos a partir de 1 de Maio de 2010, nos termos do n.º 1 do artigo 13.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de Abril.
 
 4 de Maio de 2010. - O director do Departamento de Administração Geral, Carlos Dias.
 

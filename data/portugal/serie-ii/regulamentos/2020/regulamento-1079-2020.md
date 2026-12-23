@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:150911348:por
 title: Regulamento n.º 1079/2020
 short_title: null
-summary: Regulamento Municipal do Aeródromo de Vilar da Luz (anteprojeto para efeitos do início do procedimento e participação
-  procedimental)
+summary: Regulamento Municipal do Aeródromo de [nome] (anteprojeto para efeitos do início do procedimento e participação procedimental)
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -153,19 +154,19 @@ validation:
 
 # Regulamento n.º 1079/2020
 
-Regulamento Municipal do Aeródromo de Vilar da Luz
+Regulamento Municipal do Aeródromo de [nome]
 
 (anteprojeto para efeitos do início do procedimento e participação procedimental)
 
-António Domingos da Silva Tiago, Presidente da Câmara Municipal da Maia, no uso da competência que lhe é conferida pela alínea b) do artigo 35.º do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, submete para publicação o regulamento municipal do Aeródromo de Vilar da Luz (anteprojeto para efeitos do início do procedimento e participação procedimental) aprovado na reunião de câmara de 2 de novembro de 2020, nos seguintes termos:
+António Domingos da Silva Tiago, Presidente da Câmara Municipal da Maia, no uso da competência que lhe é conferida pela alínea b) do artigo 35.º do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, submete para publicação o regulamento municipal do Aeródromo de [nome] (anteprojeto para efeitos do início do procedimento e participação procedimental) aprovado na reunião de câmara de 2 de novembro de 2020, nos seguintes termos:
 
 Nota Justificativa
 
-Nos termos do Regulamento do Plano Diretor Municipal da Maia, o "Aeródromo de Vilar de Luz" é uma infraestrutura municipal com uso especial, destinando-se predominantemente a infraestruturas e equipamentos públicos e privados, admitindo-se outros usos complementares, designadamente comércio, serviços, indústria e armazenagem, desde que compatíveis com a função dominante.
+Nos termos do Regulamento do Plano Diretor Municipal da Maia, o "Aeródromo de [nome]" é uma infraestrutura municipal com uso especial, destinando-se predominantemente a infraestruturas e equipamentos públicos e privados, admitindo-se outros usos complementares, designadamente comércio, serviços, indústria e armazenagem, desde que compatíveis com a função dominante.
 
-Este equipamento encontra-se implantado em bens imóveis do domínio privado do Município da Maia, sendo a exploração e a gestão do "Aeródromo de Vilar de Luz" asseguradas diretamente pelo Município, que é também o seu operador perante as entidades com competência em matéria de aviação civil, admitindo-se que essa exploração venha a ser assumida por entidade de reconhecido mérito, assegurados que sejam os trâmites e procedimentos legais e regulamentares aplicáveis para o efeito.
+Este equipamento encontra-se implantado em bens imóveis do domínio privado do Município da Maia, sendo a exploração e a gestão do "Aeródromo de [nome]" asseguradas diretamente pelo Município, que é também o seu operador perante as entidades com competência em matéria de aviação civil, admitindo-se que essa exploração venha a ser assumida por entidade de reconhecido mérito, assegurados que sejam os trâmites e procedimentos legais e regulamentares aplicáveis para o efeito.
 
-Mercê de reestruturação recente levada a efeito pelo Município, o "Aeródromo de Vilar de Luz" tem vindo a aumentar a sua capacitação, tendo a operacionalidade desta infraestrutura aeroportuária passado de um Aeródromo com certificação muito condicionada, a um Aeródromo recertificado pelo período máximo legalmente possível (5 (cinco) anos), sem qualquer restrição dentro da sua categoria.
+Mercê de reestruturação recente levada a efeito pelo Município, o "Aeródromo de [nome]" tem vindo a aumentar a sua capacitação, tendo a operacionalidade desta infraestrutura aeroportuária passado de um Aeródromo com certificação muito condicionada, a um Aeródromo recertificado pelo período máximo legalmente possível (5 (cinco) anos), sem qualquer restrição dentro da sua categoria.
 
 Impõe-se a adequação das condições e dos termos de gestão, funcionamento e exploração deste equipamento municipal ao novo e mais exigente enquadramento legal aplicável, à nova realidade de mercado e a uma melhorada prossecução do interesse público municipal.
 
@@ -341,7 +342,7 @@ Realização de voos sob regras VFR/IFR (Visual Fligth Rules/Instrument Flight R
 
 ###### Artigo 14.º — Aerogare
 
-1 - O Aeródromo de Vilar de Luz possui uma aerogare, destinada ao processamento de passageiros, carga e correio e ao planeamento das operações de voo.
+1 - O Aeródromo de [nome] possui uma aerogare, destinada ao processamento de passageiros, carga e correio e ao planeamento das operações de voo.
 
 2 - Os serviços administrativos e de operações do Aeródromo estão também localizados na aerogare.
 
@@ -349,7 +350,7 @@ Realização de voos sob regras VFR/IFR (Visual Fligth Rules/Instrument Flight R
 
 ###### Artigo 15.º — Área Técnica
 
-O Aeródromo de Vilar de Luz tem uma área técnica de acesso reservado onde se encontram instalados Hangares e serviços de manutenção.
+O Aeródromo de [nome] tem uma área técnica de acesso reservado onde se encontram instalados Hangares e serviços de manutenção.
 
 ###### Artigo 16.º — Outras áreas no perímetro do Aeródromo
 
@@ -385,7 +386,7 @@ Acesso
 
 4 - Está vedado o acesso de utilizadores não autorizados ao Lado Ar, provenientes do interior dos Hangares, sendo responsabilidade dos respetivos titulares de direitos fazer cumprir esta proibição, sob pena de eventual sanção.
 
-5 - Sem prejuízo do disposto no número anterior, em caso de eventual acesso não podem de forma alguma ser assacadas responsabilidades ao Município da Maia, enquanto Operador do Aeródromo de Vilar de Luz, e à Direção do Aeródromo, por alguma anomalia, incidente ou acidente que ocorra do deficiente controlo próprio nesse acesso e utilização.
+5 - Sem prejuízo do disposto no número anterior, em caso de eventual acesso não podem de forma alguma ser assacadas responsabilidades ao Município da Maia, enquanto Operador do Aeródromo de [nome], e à Direção do Aeródromo, por alguma anomalia, incidente ou acidente que ocorra do deficiente controlo próprio nesse acesso e utilização.
 
 6 - Para que pessoas e viaturas tenham acesso e possam permanecer na área designada do Lado Ar é obrigatória autorização, que pode ter cariz permanente, temporária ou pontual. A autorização implica a emissão de um cartão de identificação atribuído nos termos do PSA.
 
@@ -443,7 +444,7 @@ b) Ao previsto no presente Regulamento, no Manual VFR, no Manual do Aeródromo o
 
 ###### Artigo 23.º — Âmbito e Classificação
 
-1 - Pela ocupação dos terrenos, edificações ou outras instalações, bem como pelo exercício de qualquer atividade e serviço na área do Aeródromo de Vilar de Luz, e ainda pela utilização dos respetivos serviços e equipamentos, são devidas taxas e/ou compensações.
+1 - Pela ocupação dos terrenos, edificações ou outras instalações, bem como pelo exercício de qualquer atividade e serviço na área do Aeródromo de [nome], e ainda pela utilização dos respetivos serviços e equipamentos, são devidas taxas e/ou compensações.
 
 2 - Atendendo à natureza dos serviços e às atividades desenvolvidas no Aeródromo, as taxas a cobrar, agrupam-se em Taxas de Tráfego, de Ocupação e outras Taxas de Natureza Comercial.
 
@@ -471,7 +472,7 @@ b) Ao previsto no presente Regulamento, no Manual VFR, no Manual do Aeródromo o
 
 1 - É devida a taxa de estacionamento pelo estacionamento de cada aeronave, podendo ser definida por períodos de tempo em função da massa máxima à descolagem de cada aeronave, ou da área ocupada pela mesma, bem como de acordo com a área de localização do estacionamento, designadamente em área de tráfego, de manutenção ou outras.
 
-2 - As aeronaves estacionam nos locais designados pelo serviço de operações do Aeródromo de Vilar de Luz, ficando a sua remoção para esses locais a cargo dos proprietários, representantes ou respetivos utilizadores.
+2 - As aeronaves estacionam nos locais designados pelo serviço de operações do Aeródromo de [nome], ficando a sua remoção para esses locais a cargo dos proprietários, representantes ou respetivos utilizadores.
 
 3 - A taxa de estacionamento não confere o direito à prestação de qualquer serviço adicional nem atribui qualquer responsabilidade ao Município da Maia ou à Direção do Aeródromo quanto à segurança das aeronaves estacionadas.
 
@@ -533,7 +534,7 @@ b) Ao previsto no presente Regulamento, no Manual VFR, no Manual do Aeródromo o
 
 ###### Artigo 31.º — Taxa de Ocupação de Espaços
 
-1 - É devida a taxa de ocupação pela utilização privativa, para qualquer fim, de terrenos, incluindo o subsolo, espaços, locais, edifícios, gabinetes, hangares e outras áreas do Aeródromo de Vilar de Luz, a qual pode ser definida por unidade métrica, localização ou período horário, diário ou mensal de utilização, e diferenciada em função da zona, finalidade ou prazo da ocupação, ou sujeita a valores máximos por tipo de ocupação ou utilização, bem como pelo interesse municipal.
+1 - É devida a taxa de ocupação pela utilização privativa, para qualquer fim, de terrenos, incluindo o subsolo, espaços, locais, edifícios, gabinetes, hangares e outras áreas do Aeródromo de [nome], a qual pode ser definida por unidade métrica, localização ou período horário, diário ou mensal de utilização, e diferenciada em função da zona, finalidade ou prazo da ocupação, ou sujeita a valores máximos por tipo de ocupação ou utilização, bem como pelo interesse municipal.
 
 2 - A taxa de ocupação não confere o direito à prestação de qualquer serviço adicional nem atribui qualquer responsabilidade ao Município da Maia ou à Direção do Aeródromo quanto à segurança das aeronaves.
 
@@ -571,7 +572,7 @@ j) As taxas devidas ao abrigo do presente regulamento.
 
 ###### Artigo 33.º — Taxa de equipamento
 
-1 - É devida a taxa de equipamento pela utilização de quaisquer equipamentos do Aeródromo de Vilar de Luz, em serviços distintos dos que constituem contrapartida da cobrança de taxas de tráfego, sendo esta definida por unidade ou tempo de operação, podendo fixar-se um valor unitário ou períodos mínimos de utilização.
+1 - É devida a taxa de equipamento pela utilização de quaisquer equipamentos do Aeródromo de [nome], em serviços distintos dos que constituem contrapartida da cobrança de taxas de tráfego, sendo esta definida por unidade ou tempo de operação, podendo fixar-se um valor unitário ou períodos mínimos de utilização.
 
 2 - A taxa de equipamento não confere o direito à prestação de qualquer serviço adicional nem atribui qualquer responsabilidade ao Município da Maia ou à Direção do Aeródromo quanto à segurança das aeronaves e dos equipamentos.
 
@@ -581,7 +582,7 @@ j) As taxas devidas ao abrigo do presente regulamento.
 
 ###### Artigo 34.º — Taxa de prestação de serviços
 
-1 - É devida a taxa de prestação de serviços pelos serviços não incluídos no artigo 28.º que sejam prestados pelos serviços do Aeródromo de Vilar de Luz, sendo esta definida por período de tempo ou tipo de serviço, podendo fixar-se um valor unitário ou períodos mínimos.
+1 - É devida a taxa de prestação de serviços pelos serviços não incluídos no artigo 28.º que sejam prestados pelos serviços do Aeródromo de [nome], sendo esta definida por período de tempo ou tipo de serviço, podendo fixar-se um valor unitário ou períodos mínimos.
 
 2 - A taxa de prestação de serviços não confere o direito à prestação de qualquer serviço adicional nem atribui qualquer responsabilidade ao Município da Maia ou à Direção do Aeródromo quanto à segurança em geral.
 
@@ -591,7 +592,7 @@ j) As taxas devidas ao abrigo do presente regulamento.
 
 ###### Artigo 35.º — Taxa de consumo
 
-1 - É devida a taxa de consumo pelo fornecimento, por parte do Aeródromo de Vilar de Luz, de quaisquer produtos ou bens, tais como água, telefones ou energia, no cumprimento de obrigações legais ou regulamentares ou ainda quando solicitados por quaisquer entidades.
+1 - É devida a taxa de consumo pelo fornecimento, por parte do Aeródromo de [nome], de quaisquer produtos ou bens, tais como água, telefones ou energia, no cumprimento de obrigações legais ou regulamentares ou ainda quando solicitados por quaisquer entidades.
 
 2 - A taxa de consumo consiste num valor ou numa percentagem, que pode variar conforme os produtos ou bens, tendo em conta o respetivo custo suportado pelo Município da Maia e é cobrada em conjunto com o valor deste.
 
@@ -619,7 +620,7 @@ c) Por aplicação conjugada dos critérios referidos nas alíneas anteriores.
 
 ###### Artigo 37.º — Taxa de estacionamento de viaturas
 
-1 - É devida a taxa de estacionamento de viaturas pelo estacionamento de viaturas nas áreas do Aeródromo de Vilar de Luz definidas diferenciadamente por localização, tipo de parques, duração do estacionamento, dia da semana e tipo de viaturas, fixada através de regimes de avença ou similar com preços máximos por viatura, dia, semana ou mês.
+1 - É devida a taxa de estacionamento de viaturas pelo estacionamento de viaturas nas áreas do Aeródromo de [nome] definidas diferenciadamente por localização, tipo de parques, duração do estacionamento, dia da semana e tipo de viaturas, fixada através de regimes de avença ou similar com preços máximos por viatura, dia, semana ou mês.
 
 2 - O Município da Maia pode exercer o direito de retenção das viaturas estacionadas no Aeródromo até integral pagamento das quantias em dívida.
 
@@ -707,7 +708,7 @@ Situações omissas no presente Regulamento serão resolvidas pela entidade gest
 
 ###### Artigo 46.º — Aplicação transitória
 
-As disposições do presente Regulamento aplicam-se a todas as relações contratuais estabelecidas entre o Município e terceiros, que incidam sobre espaços do Aeródromo de Vilar de Luz e se mantenham válidas e em vigor à data da entrada em vigor do mesmo.
+As disposições do presente Regulamento aplicam-se a todas as relações contratuais estabelecidas entre o Município e terceiros, que incidam sobre espaços do Aeródromo de [nome] e se mantenham válidas e em vigor à data da entrada em vigor do mesmo.
 
 ###### Artigo 47.º — Revisões ao Regulamento
 

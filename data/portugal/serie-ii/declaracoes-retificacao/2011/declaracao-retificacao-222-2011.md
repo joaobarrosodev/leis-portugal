@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 222/2011
 
-Por ter sido publicado com inexactidão a deliberação n.º 205/2011, publicada no Diário da República, 2.ª série, n.º 14, de 20 de Janeiro de 2011, a p. 4236, rectifica-se que onde se lê «Maria Almeida da Fonseca Clotilde Faustino» deve ler-se «Maria Clotilde Almeida da Fonseca Faustino» e onde se lê «Maria da Conceição Salvador Pedro» deve ler-se «Maria da Conceição Rafael Pedro».
+Por ter sido publicado com inexactidão a deliberação n.º 205/2011, publicada no Diário da República, 2.ª série, n.º 14, de 20 de Janeiro de 2011, a p. 4236, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]» e onde se lê «[nome]» deve ler-se «[nome]».
 
 21 de Janeiro de 2011. - O Vogal Executivo do Conselho de Administração, José Manuel Mestre.
 

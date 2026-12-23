@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Nos termos da deliberação n.º 14/CC_DCeT/09 do Conselho Coordenador do Departamento de Ciências e Tecnologia, aprovada em reunião de 15 de Junho, e ao abrigo do disposto no artigo 37.º, n.º 1, alínea s), dos Estatutos da Universidade Aberta, publicados no Diário da República, 2.ª série, n.º 246, de 22 de Dezembro de 2008, homologo o Regulamento do Departamento de Ciências e Tecnologia.
 
-Data: 2010, Fevereiro, 25. - Nome: Carlos António Alves dos Reis, Cargo: Reitor.
+Data: 2010, Fevereiro, 25. - Nome: [nome]: Reitor.
 
 Regulamento do Departamento de Ciências e Tecnologia
 

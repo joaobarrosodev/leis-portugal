@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 950/2005 - AP. - Por deliberação de 23 de Fevereiro de 2005
 
 Centro de Saúde de Carvalhosa e Foz do Douro/Unidade da Carvalhosa:
 
-Arminda Maria Fernandes Borges.
+[nome].
 
-Mariana Silva Teixeira.
+[nome].
 
-Tânia Marlene Silva Marques.
+[nome].
 
 1 de Março de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

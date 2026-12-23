@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ Nota: Não são admissíveis quaisquer atrasos, mesmo que justificados por fator
 
 4.3 - Respeitar todas as condicionantes legais e regulamentares aplicáveis ao tipo de edificação.
 
-5 - A Casa do Moinho, sobre a qual recai o projeto, situa-se na Rua Doutor Delfim Pinheiro, n.º 91 e 93, em Soure, junto ao arco da ponte (ver em anexo mapa do local à escala 1/2000).
+5 - A Casa do Moinho, sobre a qual recai o projeto, situa-se na Rua [morada] e 93, em Soure, junto ao arco da ponte (ver em anexo mapa do local à escala 1/2000).
 
 6 - O projeto consiste na ampliação e reabilitação da Casa do Moinho para nova função de exposições e Centro Interpretativo da Água. Os autores deverão ter em consideração todo o espaço disponível para utilizar e as melhores soluções.
 
@@ -156,7 +158,7 @@ Nota: Não são admissíveis quaisquer atrasos, mesmo que justificados por fator
 
 B - Júri
 
-1 - O júri do Concurso de Arquitetura Casa do Moinho/Centro Interpretativo da Água é constituído pelo professor doutor arquiteto Nuno Martins, na qualidade de presidente, e pelos vogais, arquiteto Rui Fernandes e arquiteto Jorge Santos.
+1 - O júri do Concurso de Arquitetura Casa do Moinho/Centro Interpretativo da Água é constituído pelo professor doutor arquiteto [nome], na qualidade de presidente, e pelos vogais, arquiteto [nome] e arquiteto [nome].
 
 2 - Todas as decisões do Júri são válidas por maioria.
 

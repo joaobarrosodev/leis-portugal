@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 1123/2002 (2.ª série)
 
-Portaria n.º 1123/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por diuturnidade, ao posto de segundo-tenente os subtenentes da classe de técnicos superiores navais, em regime de contrato, 9100299, Susana Maria Bonifácio Ramos, 9100199, Raquel Sabino dos Reis Poucochinho, 4100399, Válter Manuel Malcata Carreiro, 9100499, Mónica Carla Gonçalves Pereira, e 9100399, Isabel Cristina dos Santos Gonçalves, que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, no artigo 56.º e na alínea a) do n.º 1 do artigo 60.º do mencionado Estatuto, a contar de 28 de Maio de 2002, data a partir da qual se lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
+Portaria n.º 1123/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por diuturnidade, ao posto de segundo-tenente os subtenentes da classe de técnicos superiores navais, em regime de contrato, [número], [nome], [número], [nome], [número], [nome], [número], [nome], e [número], [nome], que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, no artigo 56.º e na alínea a) do n.º 1 do artigo 60.º do mencionado Estatuto, a contar de 28 de Maio de 2002, data a partir da qual se lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9101198, segundo-tenente da classe de técnicos superiores navais, em regime de contrato, Ana Cristina Sequeira Pereira.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número], segundo-tenente da classe de técnicos superiores navais, em regime de contrato, [nome].
 
 12 de Julho de 2002. - O Chefe do Estado-Maior da Armada, José Miguel Garcia Mendes Cabeçadas, almirante.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 742/2001 - AP. - Por deliberação do conselho de administração de 30 de Novembro de 2000:
 
-Olga Maria da Silva Rodrigues Velhas, Maria Arminda Correia da Conceição Magano, Maria Arminda Martins Almeida e Paulo Jorge dos Santos - autorizada a celebração de contratos de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com a categoria de auxiliar de acção médica, por um período de três meses, eventualmente prorrogável até seis meses, com efeitos a partir de 4 de Dezembro de 2000. Estes contratos foram ratificados por despacho de 22 de Fevereiro de 2001 do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde. (Isentos de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome] - autorizada a celebração de contratos de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com a categoria de auxiliar de acção médica, por um período de três meses, eventualmente prorrogável até seis meses, com efeitos a partir de 4 de Dezembro de 2000. Estes contratos foram ratificados por despacho de 22 de Fevereiro de 2001 do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde. (Isentos de fiscalização prévia do Tribunal de Contas.)
 
 22 de Março de 2001. - O Administrador-Delegado, José Duarte da Costa.

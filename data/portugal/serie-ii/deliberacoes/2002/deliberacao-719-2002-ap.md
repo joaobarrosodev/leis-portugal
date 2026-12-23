@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 719/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 20 de Fevereiro de 2002:
 
-José António Boleo Ferreira Bicho, técnico de diagnóstico e terapêutica de 1.ª classe de análises clínicas - autorizado o exercício em acumulação de funções no Hospital Distrital de Santarém. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de diagnóstico e terapêutica de 1.ª classe de análises clínicas - autorizado o exercício em acumulação de funções no Hospital Distrital de Santarém. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Fevereiro de 2002. - A Administradora-Delegada, Maria do Rosário Sabino.

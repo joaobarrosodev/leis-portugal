@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 4108/2005 - AP. - Por deliberação de 11 de Novembro de 2005 do conselho de administração da Administração Regional de Saúde do Centro, foram autorizadas as renovações dos C. T. T. C., celebrados ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, respeitantes às profissionais abaixo indicadas:
 
-Maria Celeste Dinis Estevão, com efeitos a 1 de Novembro de 2005, para o Centro de Saúde da Figueira da Foz;
+[nome], com efeitos a 1 de Novembro de 2005, para o Centro de Saúde da Figueira da Foz;
 
-Maria do Rosário Oliveira Gaspar, com efeitos a 11 de Novembro de 2005, para o Centro de Saúde da Figueira da Foz.
+[nome], com efeitos a 11 de Novembro de 2005, para o Centro de Saúde da Figueira da Foz.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

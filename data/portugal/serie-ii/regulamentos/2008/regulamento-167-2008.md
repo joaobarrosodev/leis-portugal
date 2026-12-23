@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 João António Vieira Lourenço, Presidente da Câmara Municipal de Lajes das Flores:
 
-Torna Público que a Assembleia Municipal, em sessão ordinária de 29 de Fevereiro do corrente ano, aprovou, sobre proposta da Câmara aprovada na sua reunião ordinária de 18 de Fevereiro de 2008, o Regulamento de venda de terrenos contíguos aos lotes da urbanização Ângelo de Freitas Henriques.
+Torna Público que a Assembleia Municipal, em sessão ordinária de 29 de Fevereiro do corrente ano, aprovou, sobre proposta da Câmara aprovada na sua reunião ordinária de 18 de Fevereiro de 2008, o Regulamento de venda de terrenos contíguos aos lotes da urbanização [nome].
 
 3 de Março de 2008. - O Presidente da Câmara, João António Vieira Lourenço.
 

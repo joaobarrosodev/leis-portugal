@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2348816:por
 title: Deliberação n.º 3351/2009
 short_title: null
-summary: Reingresso da técnica de diagnóstica e terapêutica Susana Aurora Pimenta da Silva
+summary: Reingresso da técnica de diagnóstica e terapêutica [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Entre o Douro e Vouga, E. P. E., de 9 de Julho de 2009:
 
-Susana Aurora Pimenta da Silva, Técnica 1.ª classe - ramo Análises Clínicas do quadro de pessoal do Centro Hospitalar de Entre o Douro e Vouga, E. P. E. - Unidade de São João da Madeira - autorizado o reingresso, após licença sem vencimento, com efeitos a 1 de Setembro de 2009.
+[nome], Técnica 1.ª classe - ramo Análises Clínicas do quadro de pessoal do Centro Hospitalar de Entre o Douro e Vouga, E. P. E. - Unidade de São João da Madeira - autorizado o reingresso, após licença sem vencimento, com efeitos a 1 de Setembro de 2009.
 
-Data: 1 de Outubro de 2009. - Nome: Fernando Silva, Cargo: Presidente do Conselho de Administração
+Data: 1 de Outubro de 2009. - Nome: [nome]: Presidente do Conselho de Administração
 
 202683566

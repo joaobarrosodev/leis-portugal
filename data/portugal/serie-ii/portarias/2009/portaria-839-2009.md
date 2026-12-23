@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,22 +96,22 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 a) TODCI
 
-ASPOFG TODCI 135929 A, Tiago Ramos Barroso - COFA.
+ASPOFG TODCI [número] A, [nome] - COFA.
 
-ASPOFG TODCI 135926 G, Luis Miguel da Silva Fernandes - COFA.
+ASPOFG TODCI [número] G, [nome] - COFA.
 
-ASPOFG TODCI 135927 E, António Marcos de Sousa Esteves - COFA.
+ASPOFG TODCI [número] E, [nome] - COFA.
 
-ASPOFG TODCI 135921 F, João José dos Santos Pais Saramago - COFA.
+ASPOFG TODCI [número] F, [nome] - COFA.
 
 b) TOMET
 
-ASPOFG TOMET 135903 H, Luis Miguel Capelo Dias - COFA.
+ASPOFG TOMET [número] H, [nome] - COFA.
 
-ASPOFG TOMET 135902 K, Arlindo Miguel Viriato de Brito - BA4.
+ASPOFG TOMET [número] K, [nome] - BA4.
 
 Contam a antiguidade e os efeitos administrativos desde 15 de Agosto de 2008.
 
-17 de Agosto de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+17 de Agosto de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 202225404

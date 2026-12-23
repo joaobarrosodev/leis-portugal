@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 7210/2025](htt
 
 Onde se lê:
 
-«É nomeado como motorista Hélder António Rosa Caldeira, com efeitos a partir de 6 de junho de 2025.»
+«É nomeado como motorista [nome], com efeitos a partir de 6 de junho de 2025.»
 
 deve ler-se:
 
-«É nomeado como motorista do Grupo Parlamentar Hélder António Rosa Caldeira, do mapa de pessoal do PSD, com efeitos a partir de 6 de junho de 2025.»
+«É nomeado como motorista do Grupo Parlamentar [nome], do mapa de pessoal do PSD, com efeitos a partir de 6 de junho de 2025.»
 
 17 de julho de 2025. - A Secretária-Geral, Anabela Cabral Ferreira.
 

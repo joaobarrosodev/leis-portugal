@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:903947683:por
 title: Deliberação n.º 90/2025
 short_title: null
-summary: Nomeia Nuno Alexandre Couceiro Pimenta no cargo de diretor da Unidade de Inovação, Sistemas e Tecnologias da Informação.
+summary: Nomeia [nome] no cargo de diretor da Unidade de Inovação, Sistemas e Tecnologias da Informação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 90/2025
 
-De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal, através do [Aviso (extrato) n.º 14312/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/14312-2024-871760300), publicitado na 2.ª série do Diário da República n.º 134/2024, de 12 de julho de 2024, e na Bolsa de Emprego Público (BEP) com o código OE202407/0655, com vista ao preenchimento do cargo de direção intermédia de 1.º grau, Diretor da Unidade de Inovação, Sistemas e Tecnologias da Informação da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre o candidato mestre Nuno Alexandre Couceiro Pimenta, por preencher os requisitos legais exigidos e possuir o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos da Unidade de Inovação, Sistemas e Tecnologias da Informação, conforme evidencia a nota curricular que se anexa. O Conselho Diretivo, deliberou, assim, nos termos dos n.os9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Diretor da Unidade de Inovação, Sistemas e Tecnologias da Informação, o mestre Nuno Alexandre Couceiro Pimenta, Especialista de Sistemas e Tecnologias da Informação do mapa de pessoal da Câmara Municipal de Coimbra, em comissão de serviço, com efeitos a 15 de janeiro de 2025, pelo período de três anos, renovável por iguais períodos de tempo.
+De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal, através do [Aviso (extrato) n.º 14312/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/14312-2024-871760300), publicitado na 2.ª série do Diário da República n.º 134/2024, de 12 de julho de 2024, e na Bolsa de Emprego Público (BEP) com o código OE202407/0655, com vista ao preenchimento do cargo de direção intermédia de 1.º grau, Diretor da Unidade de Inovação, Sistemas e Tecnologias da Informação da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre o candidato mestre [nome], por preencher os requisitos legais exigidos e possuir o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos da Unidade de Inovação, Sistemas e Tecnologias da Informação, conforme evidencia a nota curricular que se anexa. O Conselho Diretivo, deliberou, assim, nos termos dos n.os9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Diretor da Unidade de Inovação, Sistemas e Tecnologias da Informação, o mestre [nome], Especialista de Sistemas e Tecnologias da Informação do mapa de pessoal da Câmara Municipal de Coimbra, em comissão de serviço, com efeitos a 15 de janeiro de 2025, pelo período de três anos, renovável por iguais períodos de tempo.
 
 Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/445-2024-859718352), de 9 de abril, publicada no Diário da República n.º 70, 2.ª série.
 
@@ -102,38 +104,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 ## ANEXO — Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Nuno Alexandre Couceiro Pimenta;
-
-Data de Nascimento: [data];
-
-Naturalidade: Coimbra.
-
-2 - Habilitações literárias:
-
-Licenciado e Mestre em Engenharia Informática pela Universidade de Coimbra.
-
-4 - Experiência profissional:
-
-Professor Convidado no Departamento de Engenharia Informática da Universidade de Coimbra, desde 1998;
-
-Diretor-Adjunto do Laboratório de Informática e Sistemas do Instituto Pedro Nunes (até 2008);
-
-Chefe da Divisão de Informática no Município de Coimbra em 2008;
-
-Coordenação da Equipa de Projeto de Modernização Administrativa (2018-2019);
-
-Chefe da Divisão de Modernização Administrativa (2019-2020);
-
-Coordenação do Centro de Inteligência de Coimbra (2019-2023);
-
-Diretor do Departamento de Tecnologias de Informação e Inovação Digital que integra todas as Unidades Orgânicas referidas (desde 2021);
-
-Cofundador (2019) e Coordenador (2019-2022) do LMx|Coimbra - Laboratório Municipal de Experimentação de Coimbra - 1.º Laboratório da Rede de Laboratórios de Experimentação da Administração Pública do LabX - Centro para a Inovação no Setor Público - da Agência para a Modernização Administrativa (AMA);
-
-Cofundador (2021) e Coordenador (2021-2022) do #CoimbraCityLab -«Laboratório Vivo de Smart Cities» do Município de Coimbra;
-
-Cofundador do Centro Municipal de Cibersegurança de Coimbra (2023), que deu origem ao Centro Municipal de Cibersegurança e Proteção de Dados (2024), nova Unidade Orgânica também do departamento que dirigiu.
+[…]
 
 318547579

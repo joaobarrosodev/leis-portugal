@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1038183:por
 title: Deliberação n.º 337/2007
 short_title: null
-summary: Nomeação definitiva de operário principal de offset da carreira de pessoal operário altamente qualificado de António
-  Ramires Custódio
+summary: Nomeação definitiva de operário principal de offset da carreira de pessoal operário altamente qualificado de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 337/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 16 de Janeiro de 2007, foi António Ramires Custódio nomeado definitivamente operário principal de offset da carreira de pessoal operário altamente qualificado do quadro de pessoal do Hospital José Joaquim Fernandes, Beja, tendo precedido concurso interno de acesso limitado, ficando exonerado da anterior categoria à data da tomada de posse. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 16 de Janeiro de 2007, foi [nome] nomeado definitivamente operário principal de offset da carreira de pessoal operário altamente qualificado do quadro de pessoal do Hospital José [nome], Beja, tendo precedido concurso interno de acesso limitado, ficando exonerado da anterior categoria à data da tomada de posse. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 31 de Janeiro de 2007. - O Presidente do Conselho de Administração, Rui Sousa Santos.

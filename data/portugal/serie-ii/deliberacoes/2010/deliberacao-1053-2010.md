@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,17 +102,17 @@ Carlos Manuel Marta Gonçalves, Presidente da Câmara Municipal de Tondela, torn
 
 Propõe-se, ainda, que a Câmara Municipal, de harmonia com o disposto n.º 5 do artigo 1.º, do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), alterado pelo [Decreto-Lei n.º 29/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2010-612653) de 1 de Abril, delibere que aquela obra por se destinar à modernização do parque escolar do Campo de Besteiros, seja considerada incluída no eixo prioritário previsto na alínea a) do n.º 1, do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, e, consequentemente, seja adoptado para a contratação da execução daquela empreitada o procedimento de ajuste directo, conforme previsto no n.º 2 do mesmo artigo já que o valor estimado da obra é inferior ao limite previsto no n.º 1 do artigo 5.º do mesmo diploma.
 
-Para a execução da obra propõe-se o prazo de 14 meses e que seja aprovado o convite, caderno de encargos e o respectivo projecto a enviar às empresas titulares de alvará de construtor civil adequado para o efeito, e que a seguir se identificam: EDIVISA, Empresa de Construção S. A.; José da Costa e Filhos, Lda.; CONSIPEL, Lda. e SCOPROLUMBA, Soc. de Construções e Projectos, Lda.
+Para a execução da obra propõe-se o prazo de 14 meses e que seja aprovado o convite, caderno de encargos e o respectivo projecto a enviar às empresas titulares de alvará de construtor civil adequado para o efeito, e que a seguir se identificam: EDIVISA, Empresa de Construção S. A.; [nome], Lda.; CONSIPEL, Lda. e SCOPROLUMBA, Soc. de Construções e Projectos, Lda.
 
 Que o órgão competente para prestar esclarecimentos nos termos da alínea e) do n.º 1 do artigo 132 do CCP, seja o júri abaixo mencionado:
 
-Presidente: José António Gomes Jesus
+Presidente: [nome]
 
-Membro: Manuel Augusto Dias Andrade
+Membro: [nome]
 
-Membro: Joana Cláudia Cordeiro Chaves Ferreira
+Membro: [nome]
 
-Membro Suplente: José Pedro Santos Almeida Marques
+Membro Suplente: [nome]
 
 Esta deliberação, de acordo com disposto no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, deverá ser publicitada no Diário da República e no portal da internet dedicado aos contratos públicos.
 

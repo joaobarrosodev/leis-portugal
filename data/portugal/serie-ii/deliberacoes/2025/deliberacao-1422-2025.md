@@ -4,7 +4,7 @@ id: pt:dre:944942993:por
 title: Deliberação n.º 1422/2025
 short_title: null
 summary: Renovação da comissão de serviço do diretor regional da Direção Regional da Mobilidade e Transportes do Centro, licenciado
-  David Manuel Lopes Coimbra, com efeitos a 1 de novembro de 2025.
+  [nome], com efeitos a 1 de novembro de 2025.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,15 +99,15 @@ validation:
 
 Pelo [Aviso n.º 7305/2019](https://diariodarepublica.pt/dr/detalhe/aviso/7305-2019-122164622), publicado na 2.ª série do Diário da República n.º 80, de 24 de abril e divulgado na Bolsa de Emprego Público com o código de oferta OE201904/0795, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 1.º grau - Diretor da Direção Regional da Mobilidade e Transportes do Centro do IMT, I. P.
 
-Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e na sua versão atual, o Conselho Diretivo do IMT, I. P. designou, em comissão de serviço pelo período de três anos, renovável, no cargo de Diretor da Direção Regional da Mobilidade e Transportes do Centro, o licenciado David Manuel Lopes Coimbra.
+Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e na sua versão atual, o Conselho Diretivo do IMT, I. P. designou, em comissão de serviço pelo período de três anos, renovável, no cargo de Diretor da Direção Regional da Mobilidade e Transportes do Centro, o licenciado [nome].
 
-Nos termos e para os efeitos do disposto nos artigos 23.º e 24.º ambos, do EDP, o Conselho Diretivo do IMT, I. P., em reunião de 19 de outubro de 2022, deliberou renovar a comissão de serviço ao licenciado David Manuel Lopes Coimbra como dirigente intermédio de 1.º grau, no cargo de Diretor Regional da Direção Regional da Mobilidade e Transportes do Centro, por um período de três anos e com efeitos a 01 de novembro de 2022, que mereceu publicação no Diário da República n.º 243, 2.ª série, de 20 de dezembro de 2022, como [Deliberação n.º 1360/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/1360-2022-204991581).
+Nos termos e para os efeitos do disposto nos artigos 23.º e 24.º ambos, do EDP, o Conselho Diretivo do IMT, I. P., em reunião de 19 de outubro de 2022, deliberou renovar a comissão de serviço ao licenciado [nome] como dirigente intermédio de 1.º grau, no cargo de Diretor Regional da Direção Regional da Mobilidade e Transportes do Centro, por um período de três anos e com efeitos a 01 de novembro de 2022, que mereceu publicação no Diário da República n.º 243, 2.ª série, de 20 de dezembro de 2022, como [Deliberação n.º 1360/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/1360-2022-204991581).
 
 Considerando que, nos termos do EPD, a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo como referência o processo de avaliação da dirigente cessante, assim como de relatório de demonstração das atividades prosseguidas e dos resultados obtidos.
 
 Considerando que a dirigente em apreço cumpriu o estipulado e apresentou o relatório de demonstração das atividades prosseguidas e resultados obtidos, o qual foi objeto de análise circunstanciada.
 
-Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto nos artigos 23.º e 24.º do EPD, o Conselho Diretivo do IMT, I. P. por Deliberação IMT-CD/2025/1425 de 15 de outubro de 2025 renovou a comissão de serviço do Diretor Regional da Direção Regional da Mobilidade e Transportes do Centro, o licenciado David Manuel Lopes Coimbra, com efeitos a 1 de novembro de 2025.
+Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto nos artigos 23.º e 24.º do EPD, o Conselho Diretivo do IMT, I. P. por Deliberação IMT-CD/2025/1425 de 15 de outubro de 2025 renovou a comissão de serviço do Diretor Regional da Direção Regional da Mobilidade e Transportes do Centro, o licenciado [nome], com efeitos a 1 de novembro de 2025.
 
 4 de novembro de 2025. - O Conselho Diretivo: João Jesus Caetano, presidente - Maria da Luz António, vogal - Pedro Miguel Silva, vogal.
 

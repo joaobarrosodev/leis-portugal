@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,25 +90,25 @@ validation:
 
 Deliberação n.º 729/2004 - AP. - Por deliberação do conselho de administração de 30 de Dezembro de 2002, para utilização das quotas de descongelamento atribuídas para o ano de 2002, foram celebrados contratos administrativos de provimento, nos termos dos n.os 15 a 22 do artigo 66.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com os seguintes enfermeiros:
 
-Andrea Sofia Gonçalves Alçada.
+[nome].
 
-Marta Cristina Ramos Costa.
+[nome].
 
-Marta Luís Pimentel e Silva.
+[nome].
 
-Melanie Machado Andrade.
+[nome].
 
-Nuno Filipe Reis da Silva Queiroz.
+[nome].
 
-Pedro Manuel Ribeiro Faria Azevedo.
+[nome].
 
-Rosa Maria Assunção Salgado Nunes.
+[nome].
 
-Rosa Maria Fernandes Resende da Rocha.
+[nome].
 
-Ruben André Araújo Paradela.
+[nome].
 
-Vera Lúcia Almeida Carvalho.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

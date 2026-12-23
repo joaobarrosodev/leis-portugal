@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração, de 26 de Março de 2009:
 
-Sónia Alexandra Moreira Castro Ramos, técnica de diagnóstico e terapêutica de 1.ª classe, área de análises clinicas e saúde pública - nomeada, precedendo concurso, técnica de diagnóstico e terapêutica principal, área de análises clinicas e saúde pública, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas)
+[nome], técnica de diagnóstico e terapêutica de 1.ª classe, área de análises clinicas e saúde pública - nomeada, precedendo concurso, técnica de diagnóstico e terapêutica principal, área de análises clinicas e saúde pública, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas)
 
 6 de Maio de 2009. - O Presidente do Conselho de Administração, António Alfredo de Sá Leuschner Fernandes.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 659/2001 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 28 de Fevereiro de 2001:
 
-Ana Maria Antunes dos Santos Menino Ribeiro, enfermeira do nível I, graduada, do quadro da Sub-Região de Saúde de Lisboa - nomeada enfermeira do nível I, graduada, do quadro do Hospital de Santa Marta, com efeitos a partir de 19 de Março de 2001, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada do anterior lugar a partir daquela data.
+[nome], enfermeira do nível I, graduada, do quadro da Sub-Região de Saúde de Lisboa - nomeada enfermeira do nível I, graduada, do quadro do Hospital de Santa Marta, com efeitos a partir de 19 de Março de 2001, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada do anterior lugar a partir daquela data.
 
-Cristina Maria da Fonseca Teixeira Marques, enfermeira do nível I, graduada, do quadro do Hospital de Júlio de Matos - nomeada enfermeira do nível I, graduada, do quadro do Hospital de Santa Marta, com efeitos a partir de 1 de Março de 2001, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada do anterior lugar a partir daquela data.
+[nome], enfermeira do nível I, graduada, do quadro do Hospital de Júlio de Matos - nomeada enfermeira do nível I, graduada, do quadro do Hospital de Santa Marta, com efeitos a partir de 1 de Março de 2001, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada do anterior lugar a partir daquela data.
 
-Maria do Céu Venâncio Cardoso, enfermeira do nível I, graduada, do quadro do Instituto Português de Oncologia de Francisco Gentil - nomeada enfermeira do nível I, graduada, do quadro do Hospital de Santa Marta, com efeitos a partir de 19 de Março de 2001, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada do anterior lugar a partir daquela data.
+[nome], enfermeira do nível I, graduada, do quadro do Instituto Português de Oncologia de Francisco Gentil - nomeada enfermeira do nível I, graduada, do quadro do Hospital de Santa Marta, com efeitos a partir de 19 de Março de 2001, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada do anterior lugar a partir daquela data.
 
-Ana Maria Alves Póvoa, enfermeira do nível I, do quadro do Hospital de Sousa Martins, Guarda - nomeada enfermeira do nível I do quadro do Hospital de Santa Marta, com efeitos a partir de 1 de Março de 2001, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada do anterior lugar a partir daquela data.
+[nome], enfermeira do nível I, do quadro do Hospital de Sousa Martins, Guarda - nomeada enfermeira do nível I do quadro do Hospital de Santa Marta, com efeitos a partir de 1 de Março de 2001, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada do anterior lugar a partir daquela data.
 
-Ana Paula Marcos Afonso, enfermeira do nível I, do quadro do Hospital de São José - nomeada enfermeira do nível I do quadro do Hospital de Santa Marta, com efeitos a partir de 19 de Março de 2001, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada do anterior lugar a partir daquela data.
+[nome], enfermeira do nível I, do quadro do Hospital de São José - nomeada enfermeira do nível I do quadro do Hospital de Santa Marta, com efeitos a partir de 19 de Março de 2001, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada do anterior lugar a partir daquela data.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

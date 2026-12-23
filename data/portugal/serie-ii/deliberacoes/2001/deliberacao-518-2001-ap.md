@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 518/2001 - AP
 
-Deliberação n.º 518/2001 - AP. - Para os devidos efeitos se faz público que, ao abrigo do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de Agosto, e em conformidade com a deliberação da Câmara Municipal de 23 de Janeiro de 2001, foi autorizada à funcionária Cristina Pereira Montez, que assim o requereu, a equiparação a bolseira, pelo prazo de 11 meses, com início reportado a 13 de Outubro, com dispensa das suas funções nos dias correspondentes à leccionação e exames das disciplinas ministradas no curso de pós-graduação em Direito do Ordenamento, do Urbanismo e do Ambiente, promovido pelo Centro de Estudos de Direito do Ordenamento, do Urbanismo e do Ambiente, na Faculdade de Direito da Universidade de Coimbra, no ano lectivo de 2000-2001, com o seguinte calendário:
+Deliberação n.º 518/2001 - AP. - Para os devidos efeitos se faz público que, ao abrigo do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de Agosto, e em conformidade com a deliberação da Câmara Municipal de 23 de Janeiro de 2001, foi autorizada à funcionária [nome], que assim o requereu, a equiparação a bolseira, pelo prazo de 11 meses, com início reportado a 13 de Outubro, com dispensa das suas funções nos dias correspondentes à leccionação e exames das disciplinas ministradas no curso de pós-graduação em Direito do Ordenamento, do Urbanismo e do Ambiente, promovido pelo Centro de Estudos de Direito do Ordenamento, do Urbanismo e do Ambiente, na Faculdade de Direito da Universidade de Coimbra, no ano lectivo de 2000-2001, com o seguinte calendário:
 
 Outubro - 13, 14, 20, 21, 27 e 28.
 

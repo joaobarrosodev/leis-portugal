@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,13 +111,13 @@ validation:
 
 # Portaria n.º 1284/2005 (2.ª série)
 
-Portaria n.º 1284/2005 (2.ª série). - A Associação de Promoção dos Interesses dos Compartes de Vilarinho solicitou a cedência da Casa Florestal de Vilarinho (B-155) para instalação da sede do conselho directivo e da Junta de Freguesia, composta de rés-do-chão e anexo, com a superfície coberta de 185 m2 e logradouro de 1315 m2, inscrita na matriz sob o artigo 610, da freguesia de Vilar de Ferreiros.
+Portaria n.º 1284/2005 (2.ª série). - A Associação de Promoção dos Interesses dos Compartes [nome] solicitou a cedência da Casa Florestal de Vilarinho (B-155) para instalação da sede do conselho directivo e da Junta de Freguesia, composta de rés-do-chão e anexo, com a superfície coberta de 185 m2 e logradouro de 1315 m2, inscrita na matriz sob o artigo [número], da freguesia de Vilar de Ferreiros.
 
 Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo à Associação de Promoção dos Interesses dos Compartes de Vilarinho da Casa Florestal de Vilarinho (B-155), inscrita na matriz sob o artigo 610, da freguesia de Vilar de Ferreiros.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo à Associação de Promoção dos Interesses dos Compartes [nome] da Casa Florestal de Vilarinho (B-155), inscrita na matriz sob o artigo [número], da freguesia de Vilar de Ferreiros.
 
 2.º Reconhecer o interesse público da cessão, uma vez que o imóvel se destina à instalação da sede do conselho directivo dos compartes e da Junta de Freguesia de Vilar de Ferreiros.
 

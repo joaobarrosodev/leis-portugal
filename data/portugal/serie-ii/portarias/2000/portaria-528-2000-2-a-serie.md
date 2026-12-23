@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 528/2000 (2.ª série)
 
-Portaria n.º 528/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas dos artigos 252.º e 233.º, n.º 2, ambos do CJM, nomear o COR INF NIM 39521762, José Domingos Moura Carneiro, promotor de justiça do 1.º TMT do Porto.
+Portaria n.º 528/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas dos artigos 252.º e 233.º, n.º 2, ambos do CJM, nomear o COR INF NIM [número], [nome], promotor de justiça do 1.º TMT do Porto.
 
 O biénio tem início em 8 de Março de 2000 e termina em 7 de Março de 2002, ficando condicionado à verificação de conveniência para o serviço a partir de 9 de Novembro de 2000.
 

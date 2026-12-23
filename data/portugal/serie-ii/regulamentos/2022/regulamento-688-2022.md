@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:186429687:por
 title: Regulamento n.º 688/2022
 short_title: null
-summary: Regulamento de Apoio à Natalidade - «Bebé Feliz»
+summary: Regulamento de Apoio à Natalidade - «[nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 # Regulamento n.º 688/2022
 
-Regulamento de Apoio à Natalidade - "Bebé Feliz"
+Regulamento de Apoio à Natalidade - "[nome]"
 
-Hélder Filipe Balona Rodrigues, Presidente da Junta de Freguesia de Porto Moniz, torna público que, após apreciação pública, no portal oficial da Freguesia (http://jfportomoniz.ifreg.pt/) e no Diário da República, 2.ª série - n.º 108 - 3 de junho de 2022, nos termos dos artigos 98.º e 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, a Assembleia de Freguesia de Porto Moniz, aprovou, em sessão extraordinária de 4 de julho de 2022, no uso das competências que lhe são atribuídas pela alínea f)do n.º 1 do artigo 9.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, o regulamento de Apoio à Natalidade «Bebé Feliz», proposto e aprovado nas reuniões de Junta de Freguesia de 19 de maio de 2022 e de 4 de julho de 2022 respetivamente.
+Hélder Filipe Balona Rodrigues, Presidente da Junta de Freguesia de Porto Moniz, torna público que, após apreciação pública, no portal oficial da Freguesia (http://jfportomoniz.ifreg.pt/) e no Diário da República, 2.ª série - n.º 108 - 3 de junho de 2022, nos termos dos artigos 98.º e 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, a Assembleia de Freguesia de Porto Moniz, aprovou, em sessão extraordinária de 4 de julho de 2022, no uso das competências que lhe são atribuídas pela alínea f)do n.º 1 do artigo 9.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, o regulamento de Apoio à Natalidade «[nome]», proposto e aprovado nas reuniões de Junta de Freguesia de 19 de maio de 2022 e de 4 de julho de 2022 respetivamente.
 
 Para constar e produzir os devidos efeitos previstos no artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, se publica o presente regulamento na 2.ª série do Diário da República, sendo afixado nos lugares públicos de estilo e no portal oficial da Freguesia (http://jfportomoniz.ifreg.pt/).
 
@@ -128,7 +130,7 @@ Considerando que faz sentido implementar medidas especificamente direcionadas pa
 
 O Regulamento de Apoio à Natalidade estabelece um apoio na subvenção à Natalidade.
 
-1 - O presente regulamento determina os procedimentos e critérios no âmbito da atribuição de incentivo à natalidade "Bebé Feliz", sendo estabelecidas as orientações de atribuição de incentivo à natalidade na freguesia de Porto Moniz, concelho de Porto Moniz.
+1 - O presente regulamento determina os procedimentos e critérios no âmbito da atribuição de incentivo à natalidade "[nome]", sendo estabelecidas as orientações de atribuição de incentivo à natalidade na freguesia de Porto Moniz, concelho de Porto Moniz.
 
 2 - O incentivo à natalidade efetua -se através da atribuição de:
 

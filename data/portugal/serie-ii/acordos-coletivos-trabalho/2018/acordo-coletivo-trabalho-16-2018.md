@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Considerando que o interesse público, a eficiência e a eficácia do desempenho
 
 O Município do Funchal, representado por Paulo Alexandre Nascimento Cafofo, na qualidade de Presidente da Câmara Municipal do Funchal, com sede na Praça do Município, 9004-512 Funchal, Pessoa Coletiva n.º 511 217 315;
 
-E, o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas Concessionárias e Afins, representado por António João Mendonça Monteiro e Décio Hugo Vieira Gois na qualidade de membros da Direção Nacional e mandatários do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionários e Afins, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014.
+E, o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas Concessionárias e Afins, representado por [nome] na qualidade de membros da Direção Nacional e mandatários do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionários e Afins, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -711,9 +713,9 @@ Pela associação sindical,
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas Concessionárias e Afins;
 
-António João Mendonça Monteiro, na qualidade de Membro da Direção Nacional e Mandatário do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionários e Afins, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionários e Afins, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014.
 
-Décio Hugo Vieira Gois, na qualidade de Membro da Direção Nacional e Mandatário do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionários e Afins, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionários e Afins, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014.
 
 Depositado em 24 de outubro de 2017, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 154/2017, a fls. 67 do Livro n.º 2.
 

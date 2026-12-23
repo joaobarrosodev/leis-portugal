@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 903/2004. - Por despacho do director da Faculdade de 9 de Junho de 2004:
 
-Doutor Davide Maurício da Costa Carvalho, professor auxiliar - concedida equiparação a bolseiro fora do País no período de 15 a 19 de Junho de 2004.
+Doutor [nome], professor auxiliar - concedida equiparação a bolseiro fora do País no período de 15 a 19 de Junho de 2004.
 
 15 de Junho de 2004. - O Secretário, Manuel Sobral Torres.

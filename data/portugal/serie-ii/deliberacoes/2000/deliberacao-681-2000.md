@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,57 +92,57 @@ Deliberação n.º 681/2000. - Por deliberação do conselho directivo do Centro
 
 Para a categoria de técnico superior de 2.ª classe em lugares vagos do quadro:
 
-Inês de Jesus Teixeira.
+[nome].
 
-José Januário Gonçalves.
+[nome].
 
-Manuel Marouca Dias.
+[nome].
 
-Maria Antónia Verdelho Silva Lopes Clara.
+[nome].
 
-Maria Augusta Casimiro Cascalheira Bexiga.
+[nome].
 
-Maria Graciete Paixão.
+[nome].
 
-Maria Vitória Guedes Pereira Candeias Fitas.
+[nome].
 
-Silvina Aldeias Madeira Jesus Barrocas.
+[nome].
 
-Olívia Maria Marrafa Temóteo.
+[nome].
 
 Para a categoria de auxiliar administrativo em lugares vagos do quadro:
 
-Antónia Maria Grilo Santos Vaqueiro.
+[nome].
 
-Beatriz Graça Aleixo Caixinha.
+[nome].
 
-Ermelinda Conceição Serafim Pereira.
+[nome].
 
 Para a categoria de costureira em lugares vagos do quadro:
 
-Maria do Carmo Mendes Sampaio.
+[nome].
 
-Maria Clementina Ferreira Fezes Cebola.
+[nome].
 
 Para a categoria de serralheiro em lugar vago do quadro:
 
-Daniel José Neto.
+[nome].
 
 Para a categoria de auxiliar de alimentação em lugar vago do quadro:
 
-Carminda Conceição Parreira Pereira Góis.
+[nome].
 
 Para a categoria de impressor de offset em lugar vago do quadro:
 
-Sofia Rita Lobo Ribeiro.
+[nome].
 
 Para a categoria de telefonista em lugares a aditar ao quadro:
 
-Antónia Maria Carrilho Serra Carmona.
+[nome].
 
-Maria Isabel Rodrigues.
+[nome].
 
-Rosalina Maria Tomé.
+[nome].
 
 (Isenta de visto do Tribunal de Contas.)
 

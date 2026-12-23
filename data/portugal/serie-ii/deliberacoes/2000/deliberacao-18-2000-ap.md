@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 18/2000 - AP. - Por deliberação do conselho de administração de 25 de Novembro de 1999, precedendo autorização da Ministra da Saúde de 10 de Maio de 1999:
 
-Rodrigo Óscar Calado Gomes da Silva - celebrado, com efeitos desde 2 de Dezembro de 1999, contrato de trabalho a termo certo, como enfermeiro, pelo período de seis meses, ao abrigo do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - celebrado, com efeitos desde 2 de Dezembro de 1999, contrato de trabalho a termo certo, como enfermeiro, pelo período de seis meses, ao abrigo do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 6 de Dezembro de 1999. - O Presidente do Conselho de Administração, José Manuel Bento Sampaio.

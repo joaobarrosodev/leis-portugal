@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 1024/2001 - AP. - Por deliberação do conselho de administração de 4 de Abril de 2001, foi autorizada a prática de regime de horário acrescido, com quarenta e duas horas semanais, a partir de 1 de Abril de 2001, aos seguintes enfermeiros:
 
-João Augusto Fonseca Rente.
+[nome].
 
-Maria Fátima Faria Ramos.
+[nome].
 
-Sónia Maria Bastos Martins.
+[nome].
 
-Sandra Anécia Silva Nunes.
+[nome].
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

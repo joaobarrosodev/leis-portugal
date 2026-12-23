@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 730/2001 - AP. - Por deliberação do conselho de administração de 21 de Fevereiro de 2001:
 
-João Manuel Neves Lucas, auxiliar de apoio e vigilância do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - autorizada a reclassificação como auxiliar de acção médica, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
+[nome], auxiliar de apoio e vigilância do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - autorizada a reclassificação como auxiliar de acção médica, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
 
 12 de Março de 2001. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

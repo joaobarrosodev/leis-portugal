@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,14 +150,14 @@ f) Residência na área de Santarém.
 
 15 - O júri terá a seguinte composição:
 
-Presidente - Professora-adjunta Isabel Maria Trindade Nunes Vaz Portugal Melo, da Escola Superior Agrária do Instituto Politécnico de Santarém.
+Presidente - Professora-adjunta [nome], da Escola Superior Agrária do Instituto Politécnico de Santarém.
 
-1.º vogal efectivo - Professora-adjunta Maria Antonieta Borges Soares e Simas Santana, da Escola Superior Agrária do Instituto Politécnico de Santarém.
+1.º vogal efectivo - Professora-adjunta [nome], da Escola Superior Agrária do Instituto Politécnico de Santarém.
 
-2.º vogal efectivo - Professora-adjunta Maria Paula de Sousa Guerreiro Silva Marinho Pinto, da Escola Superior Agrária do Instituto Politécnico de Santarém.
+2.º vogal efectivo - Professora-adjunta [nome], da Escola Superior Agrária do Instituto Politécnico de Santarém.
 
-1.º vogal suplente - Professora-adjunta Maria Fernanda da Silva Pires Fernandes Ribeiro, da Escola Superior Agrária do Instituto Politécnico de Santarém.
+1.º vogal suplente - Professora-adjunta [nome], da Escola Superior Agrária do Instituto Politécnico de Santarém.
 
-2.º vogal suplente - Professora-adjunta Maria Gabriela de Oliveira Lima de Bastos Lima, da Escola Superior Agrária do Instituto Politécnico de Santarém.
+2.º vogal suplente - Professora-adjunta [nome], da Escola Superior Agrária do Instituto Politécnico de Santarém.
 
 24 de Janeiro de 2002. - O Presidente do Instituto, Jorge Alberto Guerra Justino.

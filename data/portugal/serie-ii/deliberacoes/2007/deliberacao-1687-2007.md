@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ Torna-se público que o conselho administrativo do Instituto Superior de Engenha
 
 1 - Delegar no presidente do conselho directivo, Jorge Fernandes Rodrigues Bernardino, as competências que lhe são atribuídas para a prática dos actos decisórios no âmbito dos Decretos-Leis n.os [197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e [59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março, praticando, neste último, os actos inerentes ao dono da obra, escolhendo o procedimento de adjudicação previsto e regulamentado nos referidos diplomas. A presente delegação é conferida com a possibilidade de subdelegação.
 
-2 - Delegar no vice-presidente do conselho directivo Silvino Dias Capitão a competência para autorizar a realização de despesas com aquisição de bens e serviços, por ajuste directo, até ao montante de Euro 500, relacionadas com as funções atribuídas pelo conselho directivo, bem como o seu pagamento através do fundo de maneio.
+2 - Delegar no vice-presidente do conselho directivo [nome] a competência para autorizar a realização de despesas com aquisição de bens e serviços, por ajuste directo, até ao montante de Euro 500, relacionadas com as funções atribuídas pelo conselho directivo, bem como o seu pagamento através do fundo de maneio.
 
-3 - Delegar na vice-presidente do conselho directivo Deolinda Maria Lopes Dias Rasteiro a competência para autorizar a realização de despesas com aquisição de bens e serviços, por ajuste directo, até ao montante de Euro 500, relacionadas com as funções atribuídas pelo conselho directivo, bem como o seu pagamento através do fundo de maneio.
+3 - Delegar na vice-presidente do conselho directivo [nome] a competência para autorizar a realização de despesas com aquisição de bens e serviços, por ajuste directo, até ao montante de Euro 500, relacionadas com as funções atribuídas pelo conselho directivo, bem como o seu pagamento através do fundo de maneio.
 
 4 - A presente delegação de competências é feita sem prejuízo dos poderes de avocação, supervisão e revogação previstos na lei.
 

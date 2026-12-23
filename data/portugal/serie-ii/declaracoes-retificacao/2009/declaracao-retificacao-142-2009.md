@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1914432:por
 title: Declaração de Rectificação n.º 142/2009
 short_title: null
-summary: Rectificação de publicação de nomeação de Isabel Maria Pereira Magalhães Veloso
+summary: Rectificação de publicação de nomeação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ A publicação inserta no Diário da República n.º 230, 2.ª série, de 26.11.
 
 Onde se lê:
 
-"..."Isabel Maria Pereira Magalhães Veloso Ramos
+"..."[nome]
 
 nomeada definitivamente, precedendo concurso, para a categoria de Técnico Especialista de 1.ª Classe (Audiologia) da Carreira Técnico de Diagnóstico e Terapêutica do quadro de pessoal do Centro Hospitalar de Coimbra, E. P. E. nos termos do artigo 8.º do Dec. Lei 427/89 de 07.12, com efeitos a 16.10.2006 "..."
 
 Deve ler-se:
 
-"..."Isabel Maria Pereira Magalhães Veloso Ramos
+"..."[nome]
 
 nomeada definitivamente, precedendo concurso, para a categoria de Técnico Especialista de 1.ª Classe (Audiologia) da Carreira Técnico de Diagnóstico e Terapêutica do quadro de pessoal do Centro Hospitalar de Coimbra, E. P. E. nos termos do artigo 8.º do Dec. Lei 427/89 de 07.12, com efeitos a 16.10.2008 "..."
 

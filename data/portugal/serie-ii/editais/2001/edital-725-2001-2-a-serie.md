@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,19 +172,19 @@ CF=((AC)+(E))/2
 
 12 - O júri do concurso terá a seguinte composição:
 
-Presidente - Aida Maria de Oliveira Cruz Mendes, professora-coordenadora da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem do Dr. [nome].
 
 Vogais efectivos:
 
-Orquídea Arlinda Jorge Monteiro, professora-adjunta da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+[nome], professora-adjunta da Escola Superior de Enfermagem do Dr. [nome].
 
-Isabel Maria Dias Marques, professora-adjunta da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+[nome], professora-adjunta da Escola Superior de Enfermagem do Dr. [nome].
 
 Vogais suplentes:
 
-Maria José Teixeira, professora-adjunta da Escola Superior de Enfermagem de Leiria.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Leiria.
 
-Luís Manuel Capelo Martins, professor-adjunto da Escola Superior de Enfermagem da Guarda.
+[nome], professor-adjunto da Escola Superior de Enfermagem da Guarda.
 
 13 - Ao júri reserva-se a possibilidade de solicitar informações complementares, se tal se considerar necessário.
 

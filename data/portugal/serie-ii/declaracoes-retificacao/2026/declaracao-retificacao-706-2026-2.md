@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,73 +101,73 @@ deve ler-se:
 
 Onde se lê:
 
-«[...] Procuradora da República Ana Margarida Santos Norte - Comarca de Lisboa Oeste/Sintra;
+«[...] Procuradora da República [nome] - Comarca de Lisboa Oeste/Sintra;
 
 [...]»
 
 deve ler-se:
 
-«[...] Procuradora da República Ana Margarida dos Santos Norte - Comarca de Lisboa Oeste/Sintra;
+«[...] Procuradora da República [nome] - Comarca de Lisboa Oeste/Sintra;
 
 [...]»
 
 Onde se lê:
 
-«[...] Procuradora da República Mayra Barros Teixeira - Comarca de Lisboa Oeste/Sintra;
+«[...] Procuradora da República [nome] - Comarca de Lisboa Oeste/Sintra;
 
 [...]»
 
 deve ler-se:
 
-«[...] Procuradora da República Mayra Emiliana de Barros Teixeira - Comarca de Lisboa Oeste/Sintra;
+«[...] Procuradora da República [nome] - Comarca de Lisboa Oeste/Sintra;
 
 [...]»
 
 Onde se lê:
 
-«[...] Procuradora da República Ana Maria Faneca - Comarca de Santarém/Santarém;
+«[...] Procuradora da República [nome] - Comarca de Santarém/Santarém;
 
 [...]»
 
 deve ler-se:
 
-«[...] Procuradora da República Ana Maria Jacinto Faneca - Comarca de Santarém/Santarém;
+«[...] Procuradora da República [nome] - Comarca de Santarém/Santarém;
 
 [...]»
 
 Onde se lê:
 
-«[...] Procuradora da República Regina Carla Comes Penedo - Comarca de Braga/Braga;
+«[...] Procuradora da República [nome] - Comarca de Braga/Braga;
 
 [...]»
 
 deve ler-se:
 
-«[...] Procuradora da República Regina Carla Gomes Penedo - Comarca de Braga/Braga;
+«[...] Procuradora da República [nome] - Comarca de Braga/Braga;
 
 [...]»
 
 Onde se lê:
 
-«[...] Procuradora da República Tânia Carreira - Comarca de Lisboa/Lisboa;
+«[...] Procuradora da República [nome] - Comarca de Lisboa/Lisboa;
 
 [...]»
 
 deve ler-se:
 
-«[...] Procuradora da República Tânia Rodrigues Carreira - Comarca de Lisboa/Lisboa;
+«[...] Procuradora da República [nome] - Comarca de Lisboa/Lisboa;
 
 [...]»
 
 Onde se lê:
 
-«[...] Procuradora da República Cláudia Mota - Comarca de Faro/Portimão;
+«[...] Procuradora da República [nome] - Comarca de Faro/Portimão;
 
 [...]»
 
 deve ler-se:
 
-«[...] Procuradora da República Cláudia João Antunes da Mota - Comarca de Faro/Portimão;
+«[...] Procuradora da República [nome] - Comarca de Faro/Portimão;
 
 [...]»
 

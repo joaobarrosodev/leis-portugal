@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ validation:
 
 # Portaria n.º 629/2020
 
-A Zona Histórica de Alpedrinha constitui o núcleo fundamental desta vila, situada no concelho do Fundão, a meia encosta da serra da Gardunha, de fundação anterior ao período romano, como se pode comprovar pelos vestígios castrejos e romanos que ainda se conservam na localidade e arredores. A feição atual do aglomerado urbano remonta à sua organização medieval, sobretudo impulsionada pela administração da Ordem do Templo, e mais tarde, na segunda metade do século xv, pela atividade mecenática de D. Jorge da Costa, o «Cardeal de Alpedrinha».
+A Zona Histórica de Alpedrinha constitui o núcleo fundamental desta vila, situada no concelho do Fundão, a meia encosta da serra da Gardunha, de fundação anterior ao período romano, como se pode comprovar pelos vestígios castrejos e romanos que ainda se conservam na localidade e arredores. A feição atual do aglomerado urbano remonta à sua organização medieval, sobretudo impulsionada pela administração da Ordem do Templo, e mais tarde, na segunda metade do século xv, pela atividade mecenática de [nome], o «Cardeal de Alpedrinha».
 
-Apesar das destruições levadas a cabo durante as Invasões Francesas, Alpedrinha possui ainda um notável conjunto edificado, que inclui a capela renascentista de Santa Catarina ou do Leão, com um grandioso portal afiliado nos traçados arquitetónicos de Nicolau de Chanterene, o pelourinho seiscentista e um monumental chafariz barroco, mas não se esgota nestes exemplos maiores. Da época de esplendor da vila, entre meados do século xv e a centúria de Seiscentos, ficaram diversas casas de cronologia e ornamentação manuelina, a par de outros exemplos de arquitetura vernacular, e de muitos edifícios de feição mais nobre, como os Paços do Concelho ou a Casa do Cardeal de Alpedrinha, bem como muitos templos, a maior parte dos quais teve reconstruções ou alterações posteriores. Na verdade, o conjunto de imóveis com valor patrimonial foi-se ampliando até ao século xix, apesar do traçado urbano medieval, desenvolvido em torno da estrada romana, se ter mantido praticamente inalterado.
+Apesar das destruições levadas a cabo durante as Invasões Francesas, Alpedrinha possui ainda um notável conjunto edificado, que inclui a capela renascentista de Santa Catarina ou do Leão, com um grandioso portal afiliado nos traçados arquitetónicos de [nome], o pelourinho seiscentista e um monumental chafariz barroco, mas não se esgota nestes exemplos maiores. Da época de esplendor da vila, entre meados do século xv e a centúria de Seiscentos, ficaram diversas casas de cronologia e ornamentação manuelina, a par de outros exemplos de arquitetura vernacular, e de muitos edifícios de feição mais nobre, como os Paços do Concelho ou a Casa do Cardeal de Alpedrinha, bem como muitos templos, a maior parte dos quais teve reconstruções ou alterações posteriores. Na verdade, o conjunto de imóveis com valor patrimonial foi-se ampliando até ao século xix, apesar do traçado urbano medieval, desenvolvido em torno da estrada romana, se ter mantido praticamente inalterado.
 
 O intenso desenvolvimento urbanístico das últimas décadas, embora acarretando a perda de valores patrimoniais da totalidade da vila, não inviabilizou o reconhecimento da unidade cultural relevante composta pela zona histórica aqui identificada, que enquadra a maior parte do património com interesse histórico, arquitetónico e artístico de Alpedrinha, e que, conjugada com a zona especial de proteção (ZEP) definida, permite salvaguardar este imóvel de forma adequada.
 

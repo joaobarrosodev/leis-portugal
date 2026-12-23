@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 921/2006
 
-Por deliberação do conselho de administração do Hospital de D. Estefânia de 12 de Abril de 2006, foi autorizado o pedido de equiparação a bolseiro, ao abrigo do disposto nos n.os 1 e 2 do artigo 1.º do [Decreto-Lei n.º 282/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1989-618509), de 23 de Agosto, a Daniel Virella Gomes, assistente hospitalar de pediatria médica do quadro de pessoal do Hospital de D. Estefânia, no período compreendido entre 25 de Setembro e 6 de Outubro de 2006.
+Por deliberação do conselho de administração do Hospital de D. Estefânia de 12 de Abril de 2006, foi autorizado o pedido de equiparação a bolseiro, ao abrigo do disposto nos n.os 1 e 2 do artigo 1.º do [Decreto-Lei n.º 282/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1989-618509), de 23 de Agosto, a [nome], assistente hospitalar de pediatria médica do quadro de pessoal do Hospital de D. Estefânia, no período compreendido entre 25 de Setembro e 6 de Outubro de 2006.
 
 30 de Maio de 2006. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

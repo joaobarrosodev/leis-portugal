@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ Para além de reformular, modernizar e criar novas funcionalidades, pretende-se 
 
 Relativamente ao eixo "MNE Digital: gestão integrada da presença do MNE na Web", o MNE pretende concretizar a atividade n.º 5 da sua candidatura aprovada, designada de "Desenvolvimento do Portal do MNE", visando o desenvolvimento de um Portal integrado para o Ministério dos Negócios Estrangeiros.
 
-O projeto em apreço insere-se numa série de iniciativas que permitem reformular a presença do MNE na Internet, com a criação de portais que, cumprindo as normas estabelecidas no RNID, seja o integrador dos portais existentes e constitua o interface de comunicação entre o MNE, o cidadão, as organizações públicas/privadas, nacionais e internacionais, através da disponibilização integrada de serviços, contribuindo para os objetivos de desmaterialização, consolidação da imagem corporativa na Internet, e de garantir a sua interoperabilidade com os vários sistemas internos e externos, incluindo os da AMA e da ESPAP, disponibilizando os serviços mediante autenticação.
+O projeto em apreço insere-se numa série de iniciativas que permitem reformular a presença do MNE na Internet, com a criação de portais que, cumprindo as normas estabelecidas no RNID, seja o integrador dos portais existentes e constitua o interface de comunicação entre o MNE, o cidadão, as organizações públicas/privadas, nacionais e internacionais, através da disponibilização integrada de serviços, contribuindo para os objetivos de desmaterialização, consolidação da imagem corporativa na Internet, e de garantir a sua interoperabilidade com os vários sistemas internos e externos, incluindo os da [nome], disponibilizando os serviços mediante autenticação.
 
 Através do projeto "Portal do MNE", pretende-se o desenvolvimento de um portal com o intuito de servir de porta da entrada a todos os serviços informativos e transacionais que o MNE presta a cidadãos, empresas e parceiros, onde figurem as páginas dos Alertas e dos Conselhos aos Viajantes e um livro de reclamações eletrónico-online, permitindo ao cidadão efetuar uma classificação do serviço que lhe foi prestado.
 

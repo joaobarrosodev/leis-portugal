@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1435514:por
 title: Deliberação n.º 1349/2010
 short_title: null
-summary: Ratifica todos os actos praticados pela vogal do conselho de administração, Joana Curralo Lopes de Carvalho, no período
-  compreendido entre 20 de Maio e 15 de Julho de 2010
+summary: Ratifica todos os actos praticados pela vogal do conselho de administração, [nome], no período compreendido entre
+  20 de Maio e 15 de Julho de 2010
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Deliberação do Conselho de Administração de 22 de Julho de 2010
 
-Nos termos e para os efeitos do disposto no n.º 3 do artigo 137.º do Código do Procedimento Administrativo, o Conselho de Administração, da Agência Nacional de Compras Públicas, E. P. E. delibera ratificar todos os actos praticados pela vogal do Conselho de Administração, Joana Curralo Lopes de Carvalho, no período compreendido entre 20 de Maio de 2010 e 15 de Julho de 2010:
+Nos termos e para os efeitos do disposto no n.º 3 do artigo 137.º do Código do Procedimento Administrativo, o Conselho de Administração, da Agência Nacional de Compras Públicas, E. P. E. delibera ratificar todos os actos praticados pela vogal do Conselho de Administração, [nome], no período compreendido entre 20 de Maio de 2010 e 15 de Julho de 2010:
 
 1 - No âmbito das atribuições específicas da gestão de veículos do Estado:
 

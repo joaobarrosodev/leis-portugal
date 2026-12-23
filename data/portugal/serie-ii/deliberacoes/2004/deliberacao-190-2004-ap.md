@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 190/2004 - AP. - Por deliberação de 13 de Agosto de 2002 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, foi autorizada a concessão de regimes de horário acrescido para o Centro de Saúde de Corroios, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, conjugado com o estabelecido no despacho n.º 3/92, de 5 de Fevereiro, do Secretário de Estado Adjunto do Ministro da Saúde, tendo sido atribuídas aos profissionais a seguir indicados as prorrogações do referido regime de trabalho, com efeitos a 4 de Janeiro de 2004, nos termos dos despachos do coordenador sub-regional de 9 e de 7 de Janeiro de 2004, respectivamente:
 
-Carlos Alberto Ferreira Bonito, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
-Sandra Maria Martins Viana Monteiro Jorge, enfermeira graduada.
+[nome], enfermeira graduada.
 
 (Não carece de fiscalização prévia.)
 

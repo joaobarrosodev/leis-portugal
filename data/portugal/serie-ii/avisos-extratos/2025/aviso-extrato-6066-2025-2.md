@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ validation:
 
 # Aviso (extrato) n.º 6066/2025/2
 
-Por despacho de 13.01.2025, do Diretor Nacional Adjunto da Polícia Judiciária, Dr. Veríssimo Milhazes:
+Por despacho de 13.01.2025, do Diretor Nacional Adjunto da Polícia Judiciária, Dr. [nome]:
 
-João Miguel Loureiro de Marie Jeanne, Mestre Florestal do mapa de pessoal da Guarda Nacional Republicana, Tânia Patrícia Silva Moniz, Agente, Fábio José Rodrigues Fernandes, Agente, José António Amaro Correia Medeiros, Agente, do mapa de pessoal da Polícia de Segurança Pública, Ana Teresa Pinto Pereira da Cruz, Técnica Superior, do mapa de pessoal dos Serviços Municipalizados de Água e Saneamento de Sintra, Tatiana Filipa Andrade Dias, Técnica Superior, da Direção-Geral de Reinserção e Serviços Prisionais, são designados para frequentar, em regime de comissão de serviço, o 7.º Curso de Formação de Especialista de Polícia Científica, após aprovação em procedimento concursal comum de ingresso com vista à admissão de candidatos ao Curso de Formação de Especialista de Polícia Científica do mapa de pessoal de Polícia Judiciária, nos termos da alínea b), do n.º 1 do artigo 9.º da Lei Geral do Trabalho em Funções Públicas aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, conjugado com a alínea c), do n.º 1, do artigo 4.º da referida [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com efeitos a partir de 17 de fevereiro de 2025. (Não estão sujeitos a fiscalização prévia do Tribunal de Contas.)
+[nome], Mestre Florestal do mapa de pessoal da Guarda Nacional Republicana, [nome], Agente, [nome], Agente, [nome], Agente, do mapa de pessoal da Polícia de Segurança Pública, [nome], Técnica Superior, do mapa de pessoal dos Serviços Municipalizados de Água e Saneamento de Sintra, [nome], Técnica Superior, da Direção-Geral de Reinserção e Serviços Prisionais, são designados para frequentar, em regime de comissão de serviço, o 7.º Curso de Formação de Especialista de Polícia Científica, após aprovação em procedimento concursal comum de ingresso com vista à admissão de candidatos ao Curso de Formação de Especialista de Polícia Científica do mapa de pessoal de Polícia Judiciária, nos termos da alínea b), do n.º 1 do artigo 9.º da Lei Geral do Trabalho em Funções Públicas aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, conjugado com a alínea c), do n.º 1, do artigo 4.º da referida [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com efeitos a partir de 17 de fevereiro de 2025. (Não estão sujeitos a fiscalização prévia do Tribunal de Contas.)
 
 26 de fevereiro de 2025. - A Diretora de Serviços de Gestão e Administração de Pessoal, Eugénia Simões Silva.
 

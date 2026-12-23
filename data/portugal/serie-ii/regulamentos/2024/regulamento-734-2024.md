@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -756,7 +758,7 @@ Estimativa Médico-legal e Forense da Idade
 
 Estimar a idade cronológica de indivíduos sem documentos de identificação, ou com documentos não válidos ou suspeitos é uma área de maior relevância na intervenção da medicina dentária forense. As estimativas de idade no âmbito médico-legal nos indivíduos vivos são solicitadas de acordo com as idades legais em investigações criminais, durante os procedimentos de imigração e para fins civis. Além disso, estimar a idade de cadáveres desconhecidos facilita o processo de identificação pelo perfil post mortem.
 
-Perícia médico-legal em estimativa da idade no indivíduo vivo: IOFOS e ABFO. Estimativa da idade dentária e recomendações ADA e ISO. Gabinete europeu para os asilados (EASO): Os processos de estimativa da idade.
+Perícia médico-legal em estimativa da idade no indivíduo vivo: IOFOS e ABFO. Estimativa da idade dentária e recomendações [nome]. Gabinete europeu para os asilados (EASO): Os processos de estimativa da idade.
 
 A idade e direito penal. A idade e direito civil. A idade e indocumentados, menores de idade e pedidos de asilo. A idade e a proteção de menores.
 
@@ -856,7 +858,7 @@ A unidade curricular Toxicologia e Química Forenses deve ter como objetivo prop
 
 Princípios e Conceitos em Toxicologia e Toxicologia Forense.
 
-Princípios de Toxicocinética e Toxicodinâmica.
+Princípios de [nome].
 
 Toxicidade de substâncias e fármacos usados em Medicina Dentária e Estomatologia.
 
@@ -990,7 +992,7 @@ Tipo de traumatismos mecânicos e os seus aspetos médico-legais. Diagnóstico d
 
 Estatística para a medicina dentária forense na vertente tanatológica. Relatório forense: conclusões.
 
-Recomendações da IOFOS e da ABFO na tanatologia forense para a medicina dentária forense. Métodos de identificação primários e secundários.
+Recomendações da [nome] na tanatologia forense para a medicina dentária forense. Métodos de identificação primários e secundários.
 
 Perfil post mortem. Fatores individualizantes. Cadáveres desconhecidos.
 
@@ -1026,7 +1028,7 @@ O exame de antropologia forense. Relatório forense.
 
 Escavação de restos humanos. Interpretação tafonómica.
 
-Reconstrução facial da perspetiva antropológica. Reconstrução facial na aplicação criminal para Identificação por Superimposição Craniofacial.
+Reconstrução facial da perspetiva antropológica. Reconstrução facial na aplicação criminal para Identificação por [nome].
 
 Antropologia Dentária Forense
 

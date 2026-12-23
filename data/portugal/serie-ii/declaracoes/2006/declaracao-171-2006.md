@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 171/2006
 
-Por despacho do Secretário de Estado Adjunto e da Administração Interna de 20 de Novembro de 2006, foi punido com a pena disciplinar de separação de serviço o soldado de infantaria 1896074, Gualter da Cruz Rodrigues Pinheiro, do grupo territorial de Vila Real, da Brigada n.º 4 da Guarda Nacional Republicana, por violação do dever de disponibilidade, nos termos dos n.os 1 e 2, alínea a), do artigo 15.º do RDGNR.
+Por despacho do Secretário de Estado Adjunto e da Administração Interna de 20 de Novembro de 2006, foi punido com a pena disciplinar de separação de serviço o soldado de infantaria [número], [nome], do grupo territorial de Vila Real, da Brigada n.º 4 da Guarda Nacional Republicana, por violação do dever de disponibilidade, nos termos dos n.os 1 e 2, alínea a), do artigo 15.º do RDGNR.
 
 Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento de Disciplina da Guarda Nacional Republicana.
 

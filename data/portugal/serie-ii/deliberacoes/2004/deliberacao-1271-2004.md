@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1271/2004. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 7 de Outubro de 2004:
 
-Pedro Pereira Henriques, chefe de serviço de medicina interna e director de serviço de medicina I, do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - autorizada a dispensa de prestação de serviço de urgência, com efeitos a partir de 22 de Outubro de 2004. (Isento de visto do Tribunal de Contas.)
+[nome], chefe de serviço de medicina interna e director de serviço de medicina I, do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - autorizada a dispensa de prestação de serviço de urgência, com efeitos a partir de 22 de Outubro de 2004. (Isento de visto do Tribunal de Contas.)
 
 11 de Outubro de 2004. - O Administrador de Recursos Humanos, Luís Botelho.

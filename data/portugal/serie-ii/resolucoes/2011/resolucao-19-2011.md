@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-Propor ao Conselho da União Europeia a substituição do membro efectivo da Câmara das Regiões, indicado pela Associação Nacional de Municípios Portugueses, Carlos Manuel de Sousa Encarnação, por Álvaro dos Santos Amaro, presidente da Câmara Municipal de Gouveia e presidente do Conselho Regional do Centro.
+Propor ao Conselho da União Europeia a substituição do membro efectivo da Câmara das Regiões, indicado pela Associação Nacional de Municípios Portugueses, [nome], por Álvaro dos Santos Amaro, presidente da Câmara Municipal de Gouveia e presidente do Conselho Regional do Centro.
 
 13 de Outubro de 2011. - O Primeiro-Ministro, Pedro Passos Coelho.
 

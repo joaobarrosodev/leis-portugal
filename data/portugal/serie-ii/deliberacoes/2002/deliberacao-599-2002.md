@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 599/2002. - Por deliberação de 20 de Março de 2002 do conselho directivo:
 
-Cristina Maria Almeida Carola Marques Moura, auxiliar de serviços gerais, com nomeação provisória no quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo - nomeada, precedendo concurso, provisoriamente, pelo período de um ano, findo o qual a nomeação se converterá automaticamente em definitiva, na categoria de assistente administrativo, da carreira de assistente administrativo, do quadro de pessoal deste Centro Nacional, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de serviços gerais, com nomeação provisória no quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo - nomeada, precedendo concurso, provisoriamente, pelo período de um ano, findo o qual a nomeação se converterá automaticamente em definitiva, na categoria de assistente administrativo, da carreira de assistente administrativo, do quadro de pessoal deste Centro Nacional, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Março de 2002. - O Presidente do Conselho Directivo, José Clemente Geraldes.

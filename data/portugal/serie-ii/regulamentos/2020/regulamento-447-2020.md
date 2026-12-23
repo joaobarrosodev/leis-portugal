@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ Consulta pública do Projeto do Regulamento de Incentivo à Natalidade
 
 Paulo Jorge Ventura de Sousa, Presidente da Junta de Freguesia de A dos Francos, torna público que de acordo com a deliberação da Junta de Freguesia de 25 de março de 2020, foi aprovado o projeto de Regulamento de Incentivo à Natalidade, ao abrigo da alínea h) do n.º 1, do artigo 16.º do Regime Jurídico das Autarquias Locais, aprovado em Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, o qual se submete a consulta pública, para recolha de sugestões, no prazo de 30 dias úteis, a contar da data da publicação do presente aviso, em conformidade com o artigo 100.º, n.º 3, alínea c), conjugado com o artigo 101.º do Código do Procedimento Administrativo (CPA).
 
-O presente projeto de regulamento poderá ser consultado de seguida no presente aviso nas instalações da Freguesia Ladeira Dona Palmeira n.º 2, 2500-010, A dos Francos e encontra-se disponível para consulta na internet http://www.freguesiadeadosfrancos.pt.
+O presente projeto de regulamento poderá ser consultado de seguida no presente aviso nas instalações da Freguesia [nome] n.º 2, 2500-010, A dos Francos e encontra-se disponível para consulta na internet http://www.freguesiadeadosfrancos.pt.
 
-No âmbito da participação, e nos termos do artigo 101.º do CPA, os interessados devem apresentar as suas sugestões, por escrito, de forma fundamentada, e dirigidas ao Senhor Presidente da Junta de Freguesia, para a Freguesia de A dos Francos, Ladeira Dona Palmira n.º 2, 2500-010, A dos Francos, ou para o endereço eletrónico freguesia.afrancos@cm-caldas-rainha.pt, no prazo acima fixado.
+No âmbito da participação, e nos termos do artigo 101.º do CPA, os interessados devem apresentar as suas sugestões, por escrito, de forma fundamentada, e dirigidas ao Senhor Presidente da Junta de Freguesia, para a Freguesia de A dos Francos, [nome] n.º 2, 2500-010, A dos Francos, ou para o endereço eletrónico freguesia.afrancos@cm-caldas-rainha.pt, no prazo acima fixado.
 
 20 de abril de 2020. - O Presidente da Junta de Freguesia, Paulo Jorge Ventura de Sousa.
 
@@ -167,7 +169,7 @@ b) Pelo segundo filho e seguintes, comuns a ambos os progenitores, um valor corr
 
 ###### Artigo 7.º — Processo de Candidatura
 
-1 - A candidatura deve ser formalizada através de impresso próprio, fornecido gratuitamente aos interessados pela Junta de Freguesia de A dos Francos, sita na Ladeira Dona Palmira, n.º 2, 2500-010 A dos Francos, entregue na secretaria presencialmente desta mesma Autarquia Local.
+1 - A candidatura deve ser formalizada através de impresso próprio, fornecido gratuitamente aos interessados pela Junta de Freguesia de A dos Francos, sita na [nome], n.º 2, 2500-010 A dos Francos, entregue na secretaria presencialmente desta mesma Autarquia Local.
 
 2 - A candidatura deverá ser acompanhada com os seguintes documentos:
 

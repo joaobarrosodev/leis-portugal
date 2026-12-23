@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 769/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 29 de Março de 2000:
 
-Agostinho Rodrigues Brandão, carpinteiro, em regime de contrato de trabalho a termo certo - nomeado carpinteiro, do quadro do Hospital de Santa Marta, com efeitos a partir de 29 de Março de 2000, por ter sido declarada a urgente conveniência de serviço. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], carpinteiro, em regime de contrato de trabalho a termo certo - nomeado carpinteiro, do quadro do Hospital de Santa Marta, com efeitos a partir de 29 de Março de 2000, por ter sido declarada a urgente conveniência de serviço. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 12 de Abril de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

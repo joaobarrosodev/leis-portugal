@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 964/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 2 de Julho de 2003:
 
-Fátima Ramos Martins Pancas Silva Martins e Maria Leonor Costa Félix Lopes, enfermeiras graduadas, do quadro do Hospital de D. Estefânia - autorizadas as prorrogações do regime de trabalho de horário acrescido, quarenta e duas horas semanais, por mais um ano, ao abrigo do artigo 55.º, do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 7 de Junho de 2003.
+[nome], enfermeiras graduadas, do quadro do Hospital de D. Estefânia - autorizadas as prorrogações do regime de trabalho de horário acrescido, quarenta e duas horas semanais, por mais um ano, ao abrigo do artigo 55.º, do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 7 de Junho de 2003.
 
 17 de Julho de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

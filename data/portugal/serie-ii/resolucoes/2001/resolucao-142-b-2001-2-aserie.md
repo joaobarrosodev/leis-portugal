@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Resolução n.º 142-B/2001 (2.ª série)
 
-Resolução n.º 142-B/2001 (2.ª série). - Tendo presente que a Dr.ª Maria Helena Rodrigues da Costa Garcia foi nomeada para vogal do conselho directivo do Instituto de Seguros de Portugal pela resolução n.º 94/98, de 9 de Julho, publicada no Diário da República, 2.ª série, n.º 169, de 24 de Julho de 1998, e que o tempo de mandato já expirou, torna-se necessário proceder à respectiva exoneração.
+Resolução n.º 142-B/2001 (2.ª série). - Tendo presente que a Dr.ª [nome] foi nomeada para vogal do conselho directivo do Instituto de Seguros de Portugal pela resolução n.º 94/98, de 9 de Julho, publicada no Diário da República, 2.ª série, n.º 169, de 24 de Julho de 1998, e que o tempo de mandato já expirou, torna-se necessário proceder à respectiva exoneração.
 
 Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar a Dr.ª Maria Helena Rodrigues da Costa Garcia do cargo de vogal do conselho directivo do Instituto de Seguros de Portugal devido a termo de mandato.
+1 - Exonerar a Dr.ª [nome] do cargo de vogal do conselho directivo do Instituto de Seguros de Portugal devido a termo de mandato.
 
 2 - A presente resolução produz efeitos reportados à data da sua aprovação.
 

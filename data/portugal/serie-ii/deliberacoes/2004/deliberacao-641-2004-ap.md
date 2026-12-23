@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,26 +88,26 @@ Deliberação n.º 641/2004 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Águas Santas:
 
-Maria Manuela Antunes Salgado - início em 3 de Outubro de 2003.
+[nome] - início em 3 de Outubro de 2003.
 
 Centro de Saúde de Barão do Corvo:
 
-Casimira Conceição Lopes Duarte Vieira - início em 6 de Setembro de 2003.
+[nome] - início em 6 de Setembro de 2003.
 
 Centro de Saúde da Carvalhosa:
 
-Sónia Maria Martins Sousa Passos - início em 6 de Setembro de 2003.
+[nome] - início em 6 de Setembro de 2003.
 
 Centro de Saúde da Maia:
 
-Maria José Nogueira Teixeira - início em 12 de Setembro de 2003.
+[nome] - início em 12 de Setembro de 2003.
 
 Centro de Saúde de Paranhos:
 
-Emília Margarida Silva Pereira - início em 2 de Setembro de 2003.
+[nome] - início em 2 de Setembro de 2003.
 
 Centro de Saúde das Termas de São Vicente:
 
-Maria Teresa Vieira Pereira Sousa - início em 9 de Outubro de 2003.
+[nome] - início em 9 de Outubro de 2003.
 
 4 de Março de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

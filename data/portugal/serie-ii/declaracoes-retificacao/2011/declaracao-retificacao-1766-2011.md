@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3159072:por
 title: Declaração de Rectificação n.º 1766/2011
 short_title: null
-summary: Rectificação do despacho n.º 2979/2010, referente à adequação do curso de 2.º ciclo em Literaturas e Poéticas Comparadas,
-  na Universidade de Évora
+summary: Rectificação do despacho n.º 2979/2010, referente à adequação do curso de 2.º ciclo em [nome], na Universidade de
+  Évora
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1766/2011
 
-O despacho n.º 2979/2010, publicado no Diário da República, 2.ª série, n.º 31, de 15 de Fevereiro de 2010, referente à adequação do curso de 2.º ciclo em Literaturas e Poéticas Comparadas, contém algumas incorrecções, que assim se rectificam:
+O despacho n.º 2979/2010, publicado no Diário da República, 2.ª série, n.º 31, de 15 de Fevereiro de 2010, referente à adequação do curso de 2.º ciclo em [nome], contém algumas incorrecções, que assim se rectificam:
 
 1 - No n.º 6 do anexo, onde se lê:
 

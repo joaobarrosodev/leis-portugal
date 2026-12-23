@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 299/2002
 
-Deliberação n.º 299/2002. - A firma Medlmmune Oncology, Inc., é titular da autorização de introdução no mercado (AIM) do medicamento Neutrexin, pó para solução injectável, 25 mg, concedida em 31 de Outubro de 1996, consubstanciada na autorização com os registos n.os 2669786, 2669885, 2669984 e 2670081.
+Deliberação n.º 299/2002. - A firma [nome], Inc., é titular da autorização de introdução no mercado (AIM) do medicamento Neutrexin, pó para solução injectável, 25 mg, concedida em 31 de Outubro de 1996, consubstanciada na autorização com os registos n.os 2669786, 2669885, 2669984 e 2670081.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Neutrexin, pó para solução injectável, 25 mg, nas apresentações de frasco para injectáveis - 10 unidades, frasco para injectáveis - 25 unidades, frasco para injectáveis - 50 unidades e frasco para injectáveis - 100 unidades.
 
-Assim, a pedido da sociedade Medlmmune Oncology, Inc., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Neutrexin, pó para solução injectável, 25 mg, consubstanciada nos registos n.os 2669786, 2669885, 2669984 e 2670081, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade [nome], Inc., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Neutrexin, pó para solução injectável, 25 mg, consubstanciada nos registos n.os 2669786, 2669885, 2669984 e 2670081, e anular os respectivos registos no INFARMED.
 
 14 de Fevereiro de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

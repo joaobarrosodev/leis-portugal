@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,18 +131,18 @@ Nos termos do artigo 2.º do [Decreto-Lei n.º 102/2023](https://diariodarepubli
 
 1 - Exonerar os seguintes membros do Conselho de Administração da Unidade Local de Saúde do Algarve, E. P. E.:
 
-a) Presidente do Conselho de Administração - João António do Vale Ferreira;
+a) Presidente do Conselho de Administração - [nome];
 
-b) Diretor clínico para a área dos cuidados de saúde hospitalares - José Manuel Lourenço da Silva Almeida;
+b) Diretor clínico para a área dos cuidados de saúde hospitalares - [nome];
 
-c) Vogal Executiva - Carla José da Silva Pais Aleluia;
+c) Vogal Executiva - [nome];
 
-d) Vogal Executivo - Paulo Jorge dos Santos Neves;
+d) Vogal Executivo - [nome];
 
-e) Enfermeira Diretora - Mariana Augusta Mata Santos.
+e) Enfermeira Diretora - [nome].
 
 2 - Estabelecer que a presente Deliberação produz efeitos na data da sua assinatura.
 
-30 de outubro de 2024. - O Diretor Executivo do Serviço Nacional de Saúde, António Gandra d’Almeida. - O Conselho de Gestão: Ana Correia Oliveira - Ana Rangel - Carla Gonçalo - Helena Farinha.
+30 de outubro de 2024. - O Diretor Executivo do Serviço Nacional de Saúde, António Gandra d’Almeida. - O Conselho de Gestão: [nome] - [nome] - [nome] - [nome].
 
 318381074

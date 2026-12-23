@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 952/2023
 
-Por ter sido publicado com inexatidão o [Despacho n.º 10069/2023](https://diariodarepublica.pt/dr/detalhe/despacho/10069-2023-222239106), no Diário da República, 2.ª série, n.º 190, de 29 de setembro de 2023, a p. 124, respeitante ao Doutor Jorge Manuel dos Reis Tavares Duarte, retifica-se que onde se lê «(Área de Belas-Artes - Ciências da Comunicação)» deve ler-se «(Área de Belas-Artes - Design de Comunicação)».
+Por ter sido publicado com inexatidão o [Despacho n.º 10069/2023](https://diariodarepublica.pt/dr/detalhe/despacho/10069-2023-222239106), no Diário da República, 2.ª série, n.º 190, de 29 de setembro de 2023, a p. 124, respeitante ao Doutor [nome], retifica-se que onde se lê «(Área de Belas-Artes - Ciências da Comunicação)» deve ler-se «(Área de Belas-Artes - Design de Comunicação)».
 
 9 de outubro de 2023. - O Presidente da Faculdade, Prof. Doutor António de Sousa Dias.
 

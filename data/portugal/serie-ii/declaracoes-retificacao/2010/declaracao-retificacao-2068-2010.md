@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2485199:por
 title: Declaração de Rectificação n.º 2068/2010
 short_title: null
-summary: Rectificação ao reinício de funções de Ana Maria Almeida e Silva Pires
+summary: Rectificação ao reinício de funções de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 2068/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 191, de 30 de Setembro de 2010, a deliberação (extracto) n.º 15019/2010, rectifica-se que onde se lê «foi autorizado o reinício de funções da Assistente Operacional do mapa de pessoal deste Hospital, Ana Maria Almeida e Silva Pires» deve ler-se «foi autorizado o reinício de funções da assistente operacional do mapa de pessoal deste hospital, Ana Maria Almeida e Silva Pires, de acordo com o n.º 4 do artigo 235.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 191, de 30 de Setembro de 2010, a deliberação (extracto) n.º 15019/2010, rectifica-se que onde se lê «foi autorizado o reinício de funções da Assistente Operacional do mapa de pessoal deste Hospital, [nome]» deve ler-se «foi autorizado o reinício de funções da assistente operacional do mapa de pessoal deste hospital, [nome], de acordo com o n.º 4 do artigo 235.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro».
 
 4 de Outubro de 2010. - O Administrador, Licínio Oliveira de Carvalho.
 

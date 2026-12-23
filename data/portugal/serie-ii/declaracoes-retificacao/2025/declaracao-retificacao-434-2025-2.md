@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Por meio do Edital n.º 393/2025, publicado no Diário da República, 2.ª séri
 
 Por meio do Edital n.º 397/2025, publicado no Diário da República, 2.ª série, n.º 41, de 27 de fevereiro de 2025, e do [Aviso n.º 9535/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/9535-2025-914375241), publicado no Diário da República, 2.ª série, n.º 70, de 9 de abril de 2025, foi aberto, pelo prazo de 30 dias úteis a contar do dia seguinte ao da data da publicação do referido aviso no Diário da República, o concurso para recrutamento de um posto de trabalho de professor(a) auxiliar na área disciplinar de Linguística, com curriculum relevante em Terminologia, aberto ao abrigo do instrumento de financiamento FCT Tenure (1.ª Edição).
 
-Por meio do Edital n.º 383/2025, publicado no Diário da República, 2.ª série, n.º 40, de 26 de fevereiro de 2025, foi aberto, pelo prazo de 30 dias úteis a contar do dia seguinte ao da data da publicação do referido edital no Diário da República, o concurso para recrutamento de um posto de trabalho de professor(a) auxiliar na área disciplinar de Letras, com um curriculum relevante em Literaturas Ibéricas e Latino-Americanas, no domínio das Literaturas Contemporâneas Ibero-Americanas, aberto ao abrigo do instrumento de financiamento FCT Tenure (1.ª Edição).
+Por meio do Edital n.º 383/2025, publicado no Diário da República, 2.ª série, n.º 40, de 26 de fevereiro de 2025, foi aberto, pelo prazo de 30 dias úteis a contar do dia seguinte ao da data da publicação do referido edital no Diário da República, o concurso para recrutamento de um posto de trabalho de professor(a) auxiliar na área disciplinar de Letras, com um curriculum relevante em [nome], no domínio das Literaturas Contemporâneas Ibero-Americanas, aberto ao abrigo do instrumento de financiamento FCT Tenure (1.ª Edição).
 
 Por meio do Edital n.º 356/2025, publicado no Diário da República, 2.ª série, n.º 39, de 25 de fevereiro de 2025, foi aberto, pelo prazo de 30 dias úteis a contar do dia seguinte ao da data da publicação do referido edital no Diário da República, o concurso para recrutamento de um posto de trabalho de professor(a) auxiliar na área disciplinar de História da Arte, curriculum relevante em Circulações Artísticas e Transferências Culturais, aberto ao abrigo do instrumento de financiamento FCT Tenure (1.ª Edição).
 

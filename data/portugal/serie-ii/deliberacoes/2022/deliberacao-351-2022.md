@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,17 +97,17 @@ Por conseguinte, ao abrigo do disposto nos artigos 1.º, n.º 8 e 9 e 3.º dos E
 
 1 - Nomear pelo período de 2 anos a equipa multidisciplinar para a reabilitação do património edificado e equipamentos complementares, integrada no Departamento de Serviços Partilhados, com efeitos a 6 de março de 2022, sendo a mesma constituída pelos seguintes trabalhadores:
 
-Eng.º António José Lopes Santos (temporariamente em regime de mobilidade noutro organismo);
+Eng.º [nome] (temporariamente em regime de mobilidade noutro organismo);
 
-Arq.º Alfredo Serafim Campos Soares Pereira da Silva (temporariamente em regime de mobilidade noutro organismo);
+Arq.º [nome] (temporariamente em regime de mobilidade noutro organismo);
 
-Eng.º Hélder António Carvalho Sousa;
+Eng.º [nome];
 
-Dr.ª Vanda Maria Cotrim Aires Marques.
+Dr.ª [nome].
 
 2 - Que a equipa multidisciplinar tem como objetivo executar os Planos de Obras de 2022 e 2023, bem como finalizar a execução do Plano Plurianual de Investimentos para 2019-2023 e elaborar os respetivos relatórios finais de concretização.
 
-3 - Designar a Arquiteta Ana Rita Costa Pereira Felgueiras como Coordenadora da equipa multidisciplinar, a que se referem os números anteriores, a qual, para efeitos remuneratórios, é equiparada ao cargo de direção intermédia de 3.º grau.
+3 - Designar a [nome] como Coordenadora da equipa multidisciplinar, a que se referem os números anteriores, a qual, para efeitos remuneratórios, é equiparada ao cargo de direção intermédia de 3.º grau.
 
 14 de fevereiro de 2022. - O Vogal do Conselho Diretivo, José Manuel Martins Lucas.
 

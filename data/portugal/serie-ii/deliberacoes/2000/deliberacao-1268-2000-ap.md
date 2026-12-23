@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1268/2000 - AP. - Por deliberação de 8 de Junho de 2000 do conselho de administração do Hospital de Garcia de Orta, foi autorizado o regime de exclusividade, quarenta e duas horas semanais, com efeitos a 1 de Junho de 2000, às médicas abaixo indicadas:
 
-Ana Cristina Albuquerque Pimental Lopes Cruz.
+[nome].
 
-Anabela Ramires Neves.
+[nome].
 
-Susana Maria Coelho Carvalho.
+[nome].
 
 3 de Julho de 2000. - O Chefe de Repartição de Administração de Pessoal, Marcelino Gonçalves.

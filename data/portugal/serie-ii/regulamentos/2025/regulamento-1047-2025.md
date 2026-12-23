@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -181,7 +183,7 @@ Perante o acima exposto, o Conselho de Administração da Autoridade Nacional de
 
 Nos termos previstos no artigo 10.º dos Estatutos da ANACOM, nos artigos 99.º e 101.º do Código do Procedimento Administrativo e para os efeitos previstos no artigo 10.º da Lei das Comunicações Eletrónicas, o presente Projeto de Regulamento de alteração ao Regulamento que fixa as regras aplicáveis à identificação e sinalização de estações de radiocomunicações é submetido a procedimento de consulta pública, mediante publicação no sítio da ANACOM na Internet e na 2.ª série do Diário da República, a decorrer pelo período de 30 dias úteis, a contar da publicação no Diário da República, e é dado a conhecer ao membro do Governo responsável pela área das comunicações, proporcionando-se, assim, a intervenção, no procedimento regulamentar, do Governo, das entidades reguladas e de outras entidades interessadas, das associações de utentes e consumidores de interesse genérico ou específico na área das comunicações, bem como dos utilizadores e do público em geral.
 
-Neste contexto, os interessados podem enviar à ANACOM os respetivos contributos, por escrito e em língua portuguesa, por correio eletrónico, para o endereço id.sin@anacom.pt.
+Neste contexto, os interessados podem enviar à ANACOM os respetivos contributos, por escrito e em língua portuguesa, por correio eletrónico, para o endereço [número].
 
 Havendo informação considerada confidencial, esta deve ser identificada, de forma expressa e fundamentada, devendo igualmente ser remetida uma versão não confidencial do contributo, nos termos previstos no n.º 9 do artigo 170.º da LCE e na deliberação do Conselho de Administração desta Autoridade de 17 de novembro de 2011. Na ausência dessa identificação, a ANACOM tratará os contributos recebidos como não sendo confidenciais.
 

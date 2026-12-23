@@ -4,7 +4,7 @@ id: pt:dre:183909208:por
 title: Aviso (extrato) n.º 10483/2022
 short_title: null
 summary: Designação, em regime de substituição, no cargo de chefe da Divisão de Novas Tecnologias e Gestão do Conhecimento
-  (DNTGC), da Direção de Serviços de Formação, da técnica superior Maria Teresa Gonçalves Abreu Romão Salis Gomes
+  (DNTGC), da Direção de Serviços de Formação, da técnica superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Aviso (extrato) n.º 10483/2022
 
-Por despacho da Senhora diretora-geral da Autoridade Tributária e Aduaneira (AT) de 2022.05.10, nos termos do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, com a última redação dada pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 03 de setembro, foi designada, em regime de substituição, por vacatura do lugar, no cargo de Chefe de Divisão de Novas Tecnologias e Gestão do Conhecimento (DNTGC) da Direção de Serviços de Formação, a técnica superior Maria Teresa Gonçalves Abreu Romão Salis Gomes, com efeitos a 11 de maio de 2022.
+Por despacho da Senhora diretora-geral da Autoridade Tributária e Aduaneira (AT) de 2022.05.10, nos termos do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, com a última redação dada pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 03 de setembro, foi designada, em regime de substituição, por vacatura do lugar, no cargo de Chefe de Divisão de Novas Tecnologias e Gestão do Conhecimento (DNTGC) da Direção de Serviços de Formação, a técnica superior [nome], com efeitos a 11 de maio de 2022.
 
 11 de maio de 2022. - O Chefe de Divisão, Manuel Silvares Pinheiro.
 

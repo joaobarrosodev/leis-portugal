@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 2/2000 - AP. - 1 - Ao abrigo e nos termos dos n.os 4 e 5 do Despacho n.º 12 095/99 (2.ª série) da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 145, de 24 de Junho de 1999, sob proposta da coordenadora do Internato Complementar da Clínica Geral de Zona Sul (ICCGZS) e com a concordância da comissão regional respectiva, o conselho de administração, em reunião de 18 de Novembro de 1999, delibera:
 
-a) Nomear a Dr.ª Ricardina Ribeiro dos Santos Barroso, assistente graduada, a exercer funções no Centro de Saúde do Lumiar, para o exercício do cargo de directora do internato de clínica geral da Sub-Região de Saúde de Lisboa;
+a) Nomear a Dr.ª [nome], assistente graduada, a exercer funções no Centro de Saúde do Lumiar, para o exercício do cargo de directora do internato de clínica geral da Sub-Região de Saúde de Lisboa;
 
-b) Nomear os Drs. Cristina Maria Tavares Carvalho, Maria Teresa Fernandes Ventura e Francisco José Fernandes Carvalho, assistentes graduados de clínica geral, a exercerem funções nos Centros de Saúde, respectivamente, da Reboleira, de Santo Condestável e de Sintra, para o exercício do cargo de directores de internato de clínica geral, prestado assessoria directa à coordenadora do ICCGZS.
+b) Nomear os Drs. [nome], [nome], assistentes graduados de clínica geral, a exercerem funções nos Centros de Saúde, respectivamente, da Reboleira, de Santo Condestável e de Sintra, para o exercício do cargo de directores de internato de clínica geral, prestado assessoria directa à coordenadora do ICCGZS.
 
 2 - As nomeações produzem efeitos a partir da presente data.
 

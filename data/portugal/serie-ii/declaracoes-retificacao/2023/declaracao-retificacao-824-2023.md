@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Tendo sido detetadas incorreções no departamento de um docente que integra o j
 
 No ponto iv do referido edital, onde se lê:
 
-«Doutora Manuela Vilhena, professora associada com agregação do Departamento de Medicina da Universidade de Évora.»
+«Doutora [nome], professora associada com agregação do Departamento de Medicina da Universidade de Évora.»
 
 deve ler-se:
 
-«Doutora Manuela Vilhena, professora associada com agregação do Departamento de Medicina Veterinária da Universidade de Évora.»
+«Doutora [nome], professora associada com agregação do Departamento de Medicina Veterinária da Universidade de Évora.»
 
 11 de outubro de 2023. - O Diretor do IHMT NOVA, Prof. Doutor Filomeno Fortes.
 

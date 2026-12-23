@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,48 +88,48 @@ Deliberação n.º 714/2004 - AP. - Por deliberação de 22 de Janeiro de 2004 d
 
 Centro de Saúde da Batalha:
 
-Marta Patrícia Roxo Pires - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
 Centro de Saúde de Campanhã:
 
-Ana Rita Dias Costa - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Andrea Joana Silva Fernandes - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Manuela Coelho Lopes - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
 Centro de Saúde de Lousada:
 
-Ana Cristina Lemos Pereira - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Ana Isabel Ribeiro Peixoto - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Célia Fernanda Silva Soares - com início em 25 de Novembro de 2003.
+[nome] - com início em 25 de Novembro de 2003.
 
-Estela Luciana Cardoso Vieira - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Gisela Patrícia Barbosa Monteiro - com início em 17 de Dezembro de 2003.
+[nome] - com início em 17 de Dezembro de 2003.
 
-Nuno Alexandre Batista Meireles - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Susana Isabel Cunha Ribeiro Saraiva - com início em 25 de Novembro de 2003.
+[nome] - com início em 25 de Novembro de 2003.
 
 Centro de Saúde de Modivas:
 
-Patrícia Cristina Fernandes Costa - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Patrícia Susana Silva Costa - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
 Centro de Saúde de Paredes:
 
-Alexandra Rosário Silva Seabra - com início em 25 de Novembro de 2003.
+[nome] - com início em 25 de Novembro de 2003.
 
-Cláudia Sofia Cunha Coelho - com início em 27 de Novembro de 2003.
+[nome] - com início em 27 de Novembro de 2003.
 
-Estefânia Delerue Ferreira Dinis - com início em 25 de Novembro de 2003.
+[nome] - com início em 25 de Novembro de 2003.
 
-Hélio Alexandre Nunes Jesus - com início em 27 de Novembro de 2003.
+[nome] - com início em 27 de Novembro de 2003.
 
-Sara Joana Ferreira Socime - com início em 25 de Novembro de 2003.
+[nome] - com início em 25 de Novembro de 2003.
 
 5 de Março de 2004. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

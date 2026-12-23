@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1769/2003. - Por deliberação de 24 de Maio de 2003 do conselho de administração deste Centro e por despacho de 23 de Junho de 2003 da administradora do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia de Lisboa, S. A.:
 
-Georgina Maria Martins Pinheiro, auxiliar de acção médica do quadro do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia de Lisboa, S. A. - autorizada a transferência para a mesma categoria em lugar do quadro do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia de Coimbra, S. A.
+[nome], auxiliar de acção médica do quadro do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia de Lisboa, S. A. - autorizada a transferência para a mesma categoria em lugar do quadro do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia de Coimbra, S. A.
 
 Por deliberação de 24 de Maio de 2003 do conselho de administração deste Centro e por despacho de 30 de Outubro de 2003 do Chefe da Repartição de Pessoal Civil da Direcção de Administração e Mobilização do Pessoal do Ministério da Defesa Nacional:
 
-Gracinda Maria Vaz de Carvalho Ferreira, auxiliar de acção médica do quadro de pessoal do Hospital Militar n.º 2, Coimbra - autorizada a transferência para a mesma categoria em lugar do quadro do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia de Coimbra, S. A., a partir de 1 de Novembro de 2003.
+[nome], auxiliar de acção médica do quadro de pessoal do Hospital Militar n.º 2, Coimbra - autorizada a transferência para a mesma categoria em lugar do quadro do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia de Coimbra, S. A., a partir de 1 de Novembro de 2003.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

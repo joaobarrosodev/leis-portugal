@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -201,23 +203,23 @@ Presidente: Prof. Doutor Jorge Manuel Moreira Gonçalves, Vice-Reitor da Univers
 
 Vogais:
 
-Prof. Doutor Luís Miguel Bernardo, Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
+Prof. [nome], Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
 
-Prof. Doutor Orfeu Bertolami Neto, Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
+Prof. [nome], Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
 
-Prof. Doutor José Luís Campos de Oliveira Santos, Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
+Prof. [nome], Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
 
-Prof. Doutor Martin Andrischky, Professor Catedrático da Universidade do Minho;
+Prof. [nome], Professor Catedrático da Universidade do Minho;
 
-Prof. Doutor Luís António Ferreira Martins Dias Carlos, Professor Catedrático da Universidade de Aveiro;
+Prof. [nome], Professor Catedrático da Universidade de Aveiro;
 
-Prof. Doutor José António de Carvalho Paixão, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Prof. [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Prof.ª Doutora Maria Adelaide de Almeida Pedro de Jesus, Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Prof.ª [nome], Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
 Prof. Doutor Robertus Potting, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade do Algarve;
 
-Prof. Doutor Christophe Sauty, Professor no Observatoire de Paris, Laboratoire Univers et Théories.
+Prof. [nome], Professor no Observatoire de Paris, Laboratoire Univers et Théories.
 
 VIII - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove ativamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Edital n.º 533/2004 (2.ª série) - AP. - Dr. Álvaro Clemente Pinto Simões, presidente da Câmara Municipal de Alvaiázere:
 
-Faz saber que, por meu despacho de hoje, foi celebrado contrato a termo certo, por seis meses, com início nesta data, com o Dr. António Acácio Ribeiro Gonçalves, como técnico superior de desporto de 2.ª classe, para desenvolvimento do desporto neste município.
+Faz saber que, por meu despacho de hoje, foi celebrado contrato a termo certo, por seis meses, com início nesta data, com o Dr. [nome], como técnico superior de desporto de 2.ª classe, para desenvolvimento do desporto neste município.
 
 Para constar e devidos efeitos se publica este edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 

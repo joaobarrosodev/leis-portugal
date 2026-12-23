@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Torna-se público as retificações ao [Aviso n.º 13021/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/13021-2025-918823416), publicado no Diário da República, 2.ª série, n.º 97, de 21 de maio de 2025, referente à celebração de contrato de trabalho em funções públicas a termo resolutivo certo na carreira/categoria de assistente operacional e nomeação do júri do período experimental.
 
-No [Aviso n.º 13021/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/13021-2025-918823416), onde se lê «com o trabalhador Celso Catarino Castanho» deve ler-se «Francisco Inácio de Matos Vítor».
+No [Aviso n.º 13021/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/13021-2025-918823416), onde se lê «com o trabalhador [nome]» deve ler-se «[nome]».
 
 21 de maio de 2025. - O Presidente da União das Freguesias, António Manuel da Luz Nascimento.
 

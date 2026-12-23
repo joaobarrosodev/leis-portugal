@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de Retificação n.º 412/2026/2
 
-Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º 67, de 07 de abril de 2026, o Despacho n.º 4554/2026, de 06 de fevereiro, referente à Nomeação da Prof.ª Doutora Cátia Pacheco de Carvalho da Silva Batista como subdiretora e delegação e subdelegação de competências, retifica-se que onde se lê:
+Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º 67, de 07 de abril de 2026, o Despacho n.º 4554/2026, de 06 de fevereiro, referente à Nomeação da Prof.ª [nome] como subdiretora e delegação e subdelegação de competências, retifica-se que onde se lê:
 
 «2 - Ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 1 do artigo 13.º dos Estatutos, delego na referida Subdiretora, com a faculdade de subdelegar, as seguintes competências:
 

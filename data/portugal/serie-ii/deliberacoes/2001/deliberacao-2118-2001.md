@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -396,14 +398,14 @@ VI) Disposições finais:
 
 2 - Ficam por este meio ratificados todos os actos praticados, desde 4 de Julho de 2001, pelos membros do conselho de administração e pelos coordenadores das Sub-Regiões de Saúde de Lisboa, Santarém e Setúbal no âmbito dos poderes agora subdelegados.
 
-3 - Ficam, ainda, por este meio ratificados todos os actos praticados pela Dr.ª Isabel Maria Gouveia de Campos e Lencastre da Silva Prates, enquanto vogal deste conselho de administração, desde 31 de Janeiro a 2 de Novembro de 2001, no âmbito dos poderes agora delegados, e desde 4 de Julho a 2 de Novembro de 2001, no âmbito dos poderes agora subdelegados.
+3 - Ficam, ainda, por este meio ratificados todos os actos praticados pela Dr.ª [nome], enquanto vogal deste conselho de administração, desde 31 de Janeiro a 2 de Novembro de 2001, no âmbito dos poderes agora delegados, e desde 4 de Julho a 2 de Novembro de 2001, no âmbito dos poderes agora subdelegados.
 
 4 - Os coordenadores das sub-regiões de saúde são:
 
-Dr. José Manuel Baptista Marques, coordenador da Sub-Região de Saúde de Lisboa;
+Dr. [nome], coordenador da Sub-Região de Saúde de Lisboa;
 
-Dr. António Gomes Branco, coordenador da Sub-Região de Saúde de Santarém;
+Dr. [nome], coordenador da Sub-Região de Saúde de Santarém;
 
-Dr. Rui António Correia Monteiro, coordenador da Sub-Região de Saúde de Setúbal.
+Dr. [nome], coordenador da Sub-Região de Saúde de Setúbal.
 
 7 de Novembro de 2001. - O Conselho de Administração: Maria Manuela Pedroso de Lima Pequito, presidente - Carlos Manuel Pereira Andrade Costa, vogal - Maria Alice Miguens Arnaut, vogal - Fernando Manuel Fernandes Alves, vogal.

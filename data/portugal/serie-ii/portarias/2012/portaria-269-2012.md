@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1829543:por
 title: Portaria n.º 269/2012
 short_title: null
-summary: Nomeia o capitão-tenente M Dario de Oliveira Pinto Moreira para o cargo de capitão do Porto de Cascais
+summary: Nomeia o capitão-tenente M [nome] para o cargo de capitão do Porto de Cascais
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 269/2012
 
-Manda o Chefe do Estado-Maior da Armada, nomear o 21689 Capitão-tenente da classe de Marinha Dario de Oliveira Pinto Moreira, para o cargo de capitão do Porto de Cascais.
+Manda o Chefe do Estado-Maior da Armada, nomear o [número] Capitão-tenente da classe de Marinha [nome], para o cargo de capitão do Porto de Cascais.
 
 7-09-2011. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

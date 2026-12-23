@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -460,7 +462,7 @@ Município de Arruda dos Vinhos, pessoa coletiva de direito público n.º 505307
 
 e
 
-... (nome da empresa /empreendedor), pessoa coletiva/contribuinte n.º 000000000, com sede/residência na ... representada/o por ..., na qualidade de sócio gerente/ administrador/empreendedor, adiante designado como Segundo Contraente.
+... (nome da empresa /empreendedor), pessoa coletiva/contribuinte n.º [número], com sede/residência na ... representada/o por ..., na qualidade de sócio gerente/ administrador/empreendedor, adiante designado como Segundo Contraente.
 
 Considerando que:
 

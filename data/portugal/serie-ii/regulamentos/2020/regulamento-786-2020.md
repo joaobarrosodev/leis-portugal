@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -472,7 +474,7 @@ e) Passagem à situação de excluído da candidatura.
 
 2 - No ato de matrícula, quando existam dúvidas sobre a autenticidade dos documentos submetidos no formulário online da DGES. pode a Universidade do Algarve solicitar aos candidatos que sejam exibidos os respetivos originais.
 
-3 - Os candidatos residentes nas Regiões Autónomas dos Açores e da Madeira podem realizar a matrícula e inscrição no prazo especial fixado por despacho do diretor-geral do Ensino Superior desde que, até ao fim do prazo ordinário, entreguem, no Gabinete de Acesso ao Ensino Superior da Região Autónoma respetiva, uma declaração de intenção de matrícula e inscrição na vaga em que foram colocados.
+3 - Os candidatos residentes nas [morada] e da Madeira podem realizar a matrícula e inscrição no prazo especial fixado por despacho do diretor-geral do Ensino Superior desde que, até ao fim do prazo ordinário, entreguem, no Gabinete de Acesso ao Ensino Superior da Região Autónoma respetiva, uma declaração de intenção de matrícula e inscrição na vaga em que foram colocados.
 
 4 - Para efeitos do disposto no número anterior, e no prazo fixado por despacho do Diretor-Geral do Ensino Superior, os responsáveis pelos Gabinetes de Acesso ao Ensino Superior das Regiões Autónomas respetivas, remetem as referidas declarações às instituições de ensino superior em que os candidatos foram colocados.
 

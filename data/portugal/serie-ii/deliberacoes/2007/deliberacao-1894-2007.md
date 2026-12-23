@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1380927:por
 title: Deliberação n.º 1894/2007
 short_title: null
-summary: Concessão de licença sem vencimento de longa duração ao assistente de medicina geral e familiar Dr. Valentim Posado
-  Rodriguez
+summary: Concessão de licença sem vencimento de longa duração ao assistente de medicina geral e familiar Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,6 +96,6 @@ validation:
 
 # Deliberação n.º 1894/2007
 
-Por deliberação do conselho directivo da ARSN, I. P., de 31 de Julho de 2007, foi autorizada a concessão de licença sem vencimento de longa duração ao assistente de medicina geral e familiar Dr. Valentin Posado Rodriguez, nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, na redacção dada pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, conjugado com o artigo 4.º do [Decreto-Lei n.º 169/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2006-538820), de 17 de Julho.
+Por deliberação do conselho directivo da ARSN, I. P., de 31 de Julho de 2007, foi autorizada a concessão de licença sem vencimento de longa duração ao assistente de medicina geral e familiar Dr. [nome], nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, na redacção dada pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, conjugado com o artigo 4.º do [Decreto-Lei n.º 169/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2006-538820), de 17 de Julho.
 
 12 de Setembro de 2007. - A Coordenadora, Berta Ferreira Milheiro Nunes.

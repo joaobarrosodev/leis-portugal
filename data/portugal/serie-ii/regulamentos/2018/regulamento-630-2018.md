@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ b) Não são incluídas pontas nem beeps de sincronização.
 
 ###### Artigo 4.º — Master com compressão
 
-1 - Se a pós-produção da obra não gerar os elementos referidos no artigo anterior, é aceite como master um ficheiro QuickTime ProRes (4444XQ, 4444 ou 422HQ; WAV/AIFF-PCM), ou equivalente, após consulta e autorização do ICA.
+1 - Se a pós-produção da obra não gerar os elementos referidos no artigo anterior, é aceite como master um ficheiro [nome] (4444XQ, 4444 ou 422HQ; WAV/AIFF-PCM), ou equivalente, após consulta e autorização do ICA.
 
 2 - O ficheiro master com compressão deve ter a mesma resolução, qualidade, proporção de imagem (aspect ratio), cadência de visualização (frame rate) e mistura de som usadas na pós-produção.
 

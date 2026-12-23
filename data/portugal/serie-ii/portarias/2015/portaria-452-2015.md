@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,17 +97,17 @@ validation:
 
 # Portaria n.º 452/2015
 
-Pela [Portaria n.º 222/2001](https://diariodarepublica.pt/dr/detalhe/portaria/222-2001-387647), publicada no Diário da República n.º 37, 2.ª série, de 13 de fevereiro de 2001, foi nomeado o Sr. José António Silveira Sutil como representante da A.N.D.S.T. - Associação Nacional dos Deficientes Sinistrados no Trabalho na comissão de acompanhamento do Fundo de Acidentes de Trabalho.
+Pela [Portaria n.º 222/2001](https://diariodarepublica.pt/dr/detalhe/portaria/222-2001-387647), publicada no Diário da República n.º 37, 2.ª série, de 13 de fevereiro de 2001, foi nomeado o Sr. [nome] como representante da A.N.D.S.T. - Associação Nacional dos Deficientes Sinistrados no Trabalho na comissão de acompanhamento do Fundo de Acidentes de Trabalho.
 
-Pela [Portaria n.º 1156/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1156-2003-484090), publicada no Diário da República n.º 202, 2.ª série, de 2 de setembro de 2003, foi nomeada a Dra. Maria Manuel Godinho como representante do Ministério da Segurança Social e do Trabalho na comissão de acompanhamento do Fundo de Acidentes de Trabalho.
+Pela [Portaria n.º 1156/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1156-2003-484090), publicada no Diário da República n.º 202, 2.ª série, de 2 de setembro de 2003, foi nomeada a Dra. [nome] como representante do Ministério da Segurança Social e do Trabalho na comissão de acompanhamento do Fundo de Acidentes de Trabalho.
 
 Revelando-se necessário proceder à substituição dos referidos membros, haverá que alterar a constituição da comissão de acompanhamento do Fundo de Acidentes do Trabalho.
 
 Atento o exposto, manda o Governo, pela Ministra de Estado e das Finanças, nos termos do disposto no n.º 2 do artigo 2.º do Decreto-Lei 142/99, de 30 de abril, que a comissão de acompanhamento do Fundo de Acidentes de Trabalho passe a integrar:
 
-a) o Sr. José Felisberto Leiria de Oliveira Soares, como representante da A.N.D.S.T. - Associação Nacional dos Deficientes Sinistrados no Trabalho na comissão de acompanhamento do Fundo de Acidentes de Trabalho;
+a) o Sr. [nome], como representante da A.N.D.S.T. - Associação Nacional dos Deficientes Sinistrados no Trabalho na comissão de acompanhamento do Fundo de Acidentes de Trabalho;
 
-b) o Dr. Paulo Jorge Antunes Ferreira, como representante do Ministério da Solidariedade, Emprego e Segurança Social na comissão de acompanhamento do Fundo de Acidentes de Trabalho.
+b) o Dr. [nome], como representante do Ministério da Solidariedade, Emprego e Segurança Social na comissão de acompanhamento do Fundo de Acidentes de Trabalho.
 
 8 de junho de 2015. - A Ministra de Estado e das Finanças, Maria Luís Casanova Morgado Dias de Albuquerque.
 

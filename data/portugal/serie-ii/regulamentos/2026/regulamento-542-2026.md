@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,7 +133,7 @@ O presente regulamento foi elaborado e aprovado ao abrigo do poder regulamentar 
 
 ###### Artigo 3.º — Condições de acesso ao apoio ao prémio de Mérito Escolar
 
-1 - O prémio de Mérito Escolar é atribuído ao aluno(a) residente em Alpedrinha que no final do ano letivo imediatamente anterior tenha obtido a melhor avaliação/classificação final no respetivo ano de escolaridade.
+1 - O prémio de Mérito Escolar é atribuído ao aluno(a) residente em [morada] que no final do ano letivo imediatamente anterior tenha obtido a melhor avaliação/classificação final no respetivo ano de escolaridade.
 
 2 - A seleção dos(as) alunos(as) de cada nível, resultará da aplicação dos seguintes critérios:
 

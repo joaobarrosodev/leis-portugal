@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -311,9 +313,9 @@ c) Para as instalações existentes e que não foram sujeitas a inspecção, a p
 
 2 - Os instaladores devem entregar na Câmara Municipal, até 31 de Janeiro e 31 de Julho de cada ano, uma lista em suporte informático com a relação de todas as instalações que colocaram em serviço nos seis meses anteriores.
 
-3 - As EMA devem entregar na Câmara Municipal, até 30 de Novembro do presente ano, uma lista em suporte informático com todas as instalações por cuja manutenção sejam responsáveis.
+3 - [nome] devem entregar na Câmara Municipal, até 30 de Novembro do presente ano, uma lista em suporte informático com todas as instalações por cuja manutenção sejam responsáveis.
 
-4 - As EMA devem entregar na Câmara Municipal, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis.
+4 - [nome] devem entregar na Câmara Municipal, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis.
 
 ###### Artigo 14.º — Arquivos
 

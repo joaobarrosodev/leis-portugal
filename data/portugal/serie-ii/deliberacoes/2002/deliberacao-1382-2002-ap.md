@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Deliberação n.º 1382/2002 - AP. - Por deliberação de 6 de Maio de 2002 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-José Eduardo Vales dos Santos e Maria Teresa Nobre dos Santos - nomeados definitivamente, em resultado de concurso, enfermeiros de nível 1, do quadro deste Centro, com efeitos reportados a 8 de Maio de 2002.
+[nome] - nomeados definitivamente, em resultado de concurso, enfermeiros de nível 1, do quadro deste Centro, com efeitos reportados a 8 de Maio de 2002.
 
 Por deliberação de 27 de Março de 2002 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Maria Alice Passos Guerreiro Ferrão Cardoso - prorrogada a nomeação como chefe de divisão de gestão de efectivos e formação profissional, em regime de substituição, nos termos do n.º 3 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a partir de 1 de Julho de 2002.
+[nome] - prorrogada a nomeação como chefe de divisão de gestão de efectivos e formação profissional, em regime de substituição, nos termos do n.º 3 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a partir de 1 de Julho de 2002.
 
 8 de Maio de 2002. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

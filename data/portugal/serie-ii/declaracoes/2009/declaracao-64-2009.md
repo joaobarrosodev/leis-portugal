@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3173133:por
 title: Declaração n.º 64/2009
 short_title: null
-summary: Eleição do Vice-Presidente do Supremo Tribunal de Justiça, Juiz Conselheiro Joaquim Manuel Cabral e Pereira da Silva
+summary: Eleição do Vice-Presidente do Supremo Tribunal de Justiça, Juiz Conselheiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +93,6 @@ validation:
 
 Por eleição realizada no dia 12 de Fevereiro de 2009:
 
-Juiz Conselheiro Joaquim Manuel Cabral e Pereira da Silva - eleito Vice-Presidente do Supremo Tribunal de Justiça, nos termos dos artigos 49.º e 53.º da [Lei n.º 52/2008](https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251), de 28 de Agosto.
+Juiz Conselheiro [nome] - eleito Vice-Presidente do Supremo Tribunal de Justiça, nos termos dos artigos 49.º e 53.º da [Lei n.º 52/2008](https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251), de 28 de Agosto.
 
 13 de Fevereiro de 2009. - O Administrador, Pedro dos Santos Gonçalves Antunes.

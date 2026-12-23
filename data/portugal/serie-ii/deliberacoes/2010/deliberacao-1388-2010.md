@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 21/07/2010:
 
-Vicência Maria Reis de Almeida, Assistente Operacional, deste Hospital - autorizada a licença sem remuneração pelo período de 11 meses, ao abrigo dos artigos 234 e 235 da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09, a partir de 01 de Outubro de 2010.
+[nome], Assistente Operacional, deste Hospital - autorizada a licença sem remuneração pelo período de 11 meses, ao abrigo dos artigos 234 e 235 da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09, a partir de 01 de Outubro de 2010.
 
 27/07/2010. - A Presidente do Conselho de Administração, Ana Paula Gonçalves.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear o conselheiro de embaixada Dr. João Nugent Ramos Pinto encarregado de missão junto do Ministro dos Negócios Estrangeiros para as questões relativas à Comunidade dos Países de Língua Portuguesa, por 12 meses, com efeitos a partir de 13 de Setembro de 2001.
+1 - Nomear o conselheiro de embaixada Dr. [nome] encarregado de missão junto do Ministro dos Negócios Estrangeiros para as questões relativas à Comunidade dos Países de Língua Portuguesa, por 12 meses, com efeitos a partir de 13 de Setembro de 2001.
 
 2 - O encarregado de missão é equiparado a subdirector-geral para efeitos remuneratórios e de representação.
 

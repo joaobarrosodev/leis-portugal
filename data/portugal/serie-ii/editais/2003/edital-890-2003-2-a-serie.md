@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,29 +98,29 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Arnaldo Alves Dias da Silva, professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor Nuno Manuel Vasconcelos Tavares Moreira, professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor Eduardo Augusto dos Santos Rosa, professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor José Antunes Afonso de Almeida, professor catedrático da Universidade de Évora.
+Doutor [nome], professor catedrático da Universidade de Évora.
 
-Doutor Mário José Gouveia Pinto Rodrigues de Carvalho, professor catedrático da Universidade de Évora.
+Doutor [nome], professor catedrático da Universidade de Évora.
 
-Doutora Maria do Rosário Gamito de Oliveira, professora catedrática da Universidade de Évora.
+Doutora [nome], professora catedrática da Universidade de Évora.
 
-Doutor António José Saraiva de Almeida Monteiro, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutor Francisco Xavier Miranda de Avillez, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutor Rogério Albino Neves de Castro, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutora Maria Manuela Coelho Cabral Ferreira Chaves, professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutora Joana Maria Palminha Canelhas Duclos, professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutor Pedro Manuel Leão Rodrigues de Sousa, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

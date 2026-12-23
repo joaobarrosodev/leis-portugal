@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 567/2010
 
-Tendo o aviso n.º 5176/2010, do Diário da República, 2.ª série, n.º 49, de 11 de Março de 2010, sido publicado com uma incorrecção, e para os devidos efeitos, faz-se público que onde se lê «2.º Francisco Manuel Marta Ribeiro - 11,17 valores» deve ler-se «2.º Francisco Manuel Marta Ribeiro - 14,92 valores».
+Tendo o aviso n.º 5176/2010, do Diário da República, 2.ª série, n.º 49, de 11 de Março de 2010, sido publicado com uma incorrecção, e para os devidos efeitos, faz-se público que onde se lê «2.º [nome] - 11,17 valores» deve ler-se «2.º [nome] - 14,92 valores».
 
 15 de Março de 2010. - O Presidente da Câmara, António dos Santos Robalo.
 

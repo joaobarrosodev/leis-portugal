@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Com base na informação n.º 158-A/DOG/2008, de 2 de Outubro, e considerando:
 
-1 - Que o assistente administrativo especialista do quadro de pessoal deste Instituto, José Alves Ribeiro, entrou ao serviço no INPI em 9 de Dezembro de 1986, mediante concurso externo, tendo sido afecto funcionalmente à Direcção de Serviços de Informação e para o exercício de funções próprias da área de biblioteca, arquivo e documentação;
+1 - Que o assistente administrativo especialista do quadro de pessoal deste Instituto, [nome], entrou ao serviço no INPI em 9 de Dezembro de 1986, mediante concurso externo, tendo sido afecto funcionalmente à Direcção de Serviços de Informação e para o exercício de funções próprias da área de biblioteca, arquivo e documentação;
 
-2 - Que desde essa data, o funcionário José Alves Ribeiro, tendo transitado, entretanto, para a Direcção de Serviços de Marcas, passou sucessivamente pela Divisão de Marcas Internacionais e Divisão de Marcas Nacionais, a que corresponde, na actual estrutura, o Departamento de Marcas, Desenhos e Modelos, possuindo neste momento a categoria de assistente administrativo especialista;
+2 - Que desde essa data, o funcionário [nome], tendo transitado, entretanto, para a Direcção de Serviços de Marcas, passou sucessivamente pela Divisão de Marcas Internacionais e Divisão de Marcas Nacionais, a que corresponde, na actual estrutura, o Departamento de Marcas, Desenhos e Modelos, possuindo neste momento a categoria de assistente administrativo especialista;
 
 3 - Que releva desde já para o objectivo da presente deliberação, as classificações e resultados da avaliação de desempenho de que o funcionário tem sido objecto ao longo dos últimos anos, e que demonstram as excelentes qualidades profissionais do avaliado, quer em matéria de empenho e disponibilidade para o serviço, quer no que se refere às competências e capacidades profissionais exigidas para o desempenho da função, sem deixar de se referir, obviamente, as excelentes características de que dispõe em matéria de atitude pessoal e de relacionamento com os restantes colegas de trabalho;
 
@@ -102,11 +104,11 @@ Com base na informação n.º 158-A/DOG/2008, de 2 de Outubro, e considerando:
 
 5 - Que sempre desenvolveu estas tarefas de forma profissional e dedicada, demonstrando uma apetência permanente por novos conhecimentos, utilizando amiúde os conceitos da prática internacional e procurando permanentemente estar actualizado, donde, bastas vezes, emergiram propostas próprias de racionalização de procedimentos, na generalidade, sempre bem acolhidas pelas suas chefias directas e postas em prática;
 
-6 - Também que da sua atitude perante os deveres profissionais, resulta uma permanente disponibilidade para actos de formação e treino dos respectivos colegas, o que tem feito regularmente, merecendo o devido apreço, quer das chefias, quer dos próprios colegas, reconhecendo-se, de facto, ao funcionário José Alves Ribeiro, excepcionais condições de identificação com a missão do serviço, ultrapassando, muitas vezes, o nível de responsabilidade a que está obrigado por inerência da função e categoria profissional;
+6 - Também que da sua atitude perante os deveres profissionais, resulta uma permanente disponibilidade para actos de formação e treino dos respectivos colegas, o que tem feito regularmente, merecendo o devido apreço, quer das chefias, quer dos próprios colegas, reconhecendo-se, de facto, ao funcionário [nome], excepcionais condições de identificação com a missão do serviço, ultrapassando, muitas vezes, o nível de responsabilidade a que está obrigado por inerência da função e categoria profissional;
 
 7 - Que o funcionário, como natural consequência do quadro relatado, é regularmente designado para o exercício das funções correntes de gestão no sector de Gestão de Direitos, onde exerce actualmente as suas funções, nas situações de ausência da respectiva chefia, e coordenando a gestão das listas de trabalho de 10 colegas nesta área;
 
-8 - O desempenho excepcional obtido pelo funcionário José Alves Ribeiro na última avaliação de desempenho referente ao ano 2007, se cifrou numa menção quantitativa de 4,52 e qualitativa de Excelente;
+8 - O desempenho excepcional obtido pelo funcionário [nome] na última avaliação de desempenho referente ao ano 2007, se cifrou numa menção quantitativa de 4,52 e qualitativa de Excelente;
 
 9 - Que a [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro impõe, como regra para alteração obrigatória do posicionamento remuneratório, a acumulação de dez pontos nas avaliações de desempenho referentes às funções exercidas durante o posicionamento remuneratório em que se encontra;
 
@@ -120,13 +122,13 @@ Tenham tido lugar nos termos das Leis N.º s 10/2004 de 22 de Março e 15/2006, 
 
 12 - Que o Conselho Coordenador da Avaliação foi, conforme determinado no n.º 2 do artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro ouvido em devido tempo:
 
-O Conselho Directivo reunido nesta data deliberou, que ao assistente administrativo especialista, José Alves Ribeiro seja aplicado, a título de excepção e devidamente enquadrado na possibilidade de promoção como medida gestionária que assiste a este Organismo, o disposto no n.º 2 do artigo 48.º da supramencionada lei, ou seja, que o funcionário altere o seu posicionamento remuneratório na sua categoria para o quarto escalão do índice remuneratório 316 da tabela salarial aplicada à função pública, cujo vencimento corresponde ao valor de 1 054,21(euro).
+O Conselho Directivo reunido nesta data deliberou, que ao assistente administrativo especialista, [nome] seja aplicado, a título de excepção e devidamente enquadrado na possibilidade de promoção como medida gestionária que assiste a este Organismo, o disposto no n.º 2 do artigo 48.º da supramencionada lei, ou seja, que o funcionário altere o seu posicionamento remuneratório na sua categoria para o quarto escalão do índice remuneratório 316 da tabela salarial aplicada à função pública, cujo vencimento corresponde ao valor de 1 054,21(euro).
 
 3 de Outubro de 2008. - O Presidente do Conselho Directivo, António Campinos.
 
-Parecer do conselho de coordenação da avaliação sobre a alteração do posicionamento remuneratório do assistente administrativo especialista José Alves Ribeiro, nos termos do disposto no artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro.
+Parecer do conselho de coordenação da avaliação sobre a alteração do posicionamento remuneratório do assistente administrativo especialista [nome], nos termos do disposto no artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro.
 
-Tendo em vista a apreciação da alteração do posicionamento remuneratório do assistente administrativo especialista José Alves Ribeiro, nos termos do disposto no artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro que veio estabelecer os Regimes de Vinculação, Carreiras e de Remunerações dos trabalhadores que exercem funções públicas, o Conselho de Coordenação da Avaliação (CCA), reuniu-se em 02 de Setembro do corrente ano, a fim de emitir parecer no quadro da exigência plasmada no n.º 4 do artigo 48.º do referido diploma legal.
+Tendo em vista a apreciação da alteração do posicionamento remuneratório do assistente administrativo especialista [nome], nos termos do disposto no artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro que veio estabelecer os Regimes de Vinculação, Carreiras e de Remunerações dos trabalhadores que exercem funções públicas, o Conselho de Coordenação da Avaliação (CCA), reuniu-se em 02 de Setembro do corrente ano, a fim de emitir parecer no quadro da exigência plasmada no n.º 4 do artigo 48.º do referido diploma legal.
 
 A) Enquadramento factual
 
@@ -136,9 +138,9 @@ A) Enquadramento factual
 
 3 - Quanto à diferenciação do mérito e excelência, foram cumpridas as regras legalmente impostas através da fixação de percentagens máximas para as classificações de Muito Bom e Excelente;
 
-4 - No que reporta à aplicação em concreto das regras estabelecidas, designadamente no ponto n.º 2 na Directiva do CD N.º 3/2008, de 23 de Maio, bem como das deliberações unânimes tomadas em sede de Conselho Coordenador da Avaliação, importa referir que o funcionário José Alves Ribeiro, em exercício de funções no Departamento de Marcas, Desenhos ou Modelos da Direcção de Marcas e Patentes do INPI, obteve, na sua última avaliação de desempenho, uma menção quantitativa de 4,52 e qualitativa de Excelente;
+4 - No que reporta à aplicação em concreto das regras estabelecidas, designadamente no ponto n.º 2 na Directiva do CD N.º 3/2008, de 23 de Maio, bem como das deliberações unânimes tomadas em sede de Conselho Coordenador da Avaliação, importa referir que o funcionário [nome], em exercício de funções no Departamento de Marcas, Desenhos ou Modelos da Direcção de Marcas e Patentes do INPI, obteve, na sua última avaliação de desempenho, uma menção quantitativa de 4,52 e qualitativa de Excelente;
 
-5 - Importa acrescentar que o funcionário José Alves Ribeiro iniciou funções no INPI em 9 de Dezembro de 1986 com a categoria de Auxiliar Técnico de 2.ª classe de BAD;
+5 - Importa acrescentar que o funcionário [nome] iniciou funções no INPI em 9 de Dezembro de 1986 com a categoria de Auxiliar Técnico de 2.ª classe de BAD;
 
 6 - Actualmente, e desde 4 de Julho de 1992, que se encontra posicionado na carreira de Assistente Administrativo, estando desde 29 de Junho de 2005, com a categoria de assistente administrativo especialista do quadro de pessoal do INPI;
 
@@ -154,7 +156,7 @@ As avaliações deverão referir-se às funções exercidas durante a colocaçã
 
 Tenham tido lugar nos termos das Leis N.º s 10/2004 de 22 de Março e 15/2006, de 26 de Abril;
 
-3 - O assistente administrativo especialista, José Alves Ribeiro, tendo sido promovido na sua carreira profissional em 2005, detém, à presente data, um valor acumulado de 7 pontos, ficando, assim, impedida a aplicação da regra constante no n.º 6 do artigo 47.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663);
+3 - O assistente administrativo especialista, [nome], tendo sido promovido na sua carreira profissional em 2005, detém, à presente data, um valor acumulado de 7 pontos, ficando, assim, impedida a aplicação da regra constante no n.º 6 do artigo 47.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663);
 
 4 - Assim, e ainda que não se encontrem reunidos os requisitos previstos no artigo 47.º, o dirigente máximo do serviço, ouvido o Conselho Coordenador da Avaliação e considerando os limites fixados pela decisão oportunamente tomada ao abrigo do artigo 119.º da Lei que aprovou o orçamento de estado para 2008, pode determinar que a alteração do posicionamento remuneratório na categoria do trabalhador se opere para qualquer outra posição remuneratória seguinte àquela em que se encontra.
 
@@ -162,7 +164,7 @@ C) Conclusão
 
 Neste contexto e considerando:
 
-a) O desempenho excepcional obtido pelo funcionário José Alves Ribeiro na sua última avaliação de desempenho referente ao ano 2007;
+a) O desempenho excepcional obtido pelo funcionário [nome] na sua última avaliação de desempenho referente ao ano 2007;
 
 b) Que o resultado das avaliações feitas ao abrigo da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, que aprovou o Sistema Integrado de Avaliação de Desempenho da Administração Pública sempre revelaram um elevado nível de desempenho por parte do funcionário;
 
@@ -172,8 +174,8 @@ d) Que esta competência é ainda mais evidente quando este colaborador é respo
 
 e) Toda a carreira profissional do trabalhador, a sua inquestionável competência profissional, bem como os resultados alcançados ao longo dos últimos anos, é justo que o trabalhador em causa seja merecedor de uma progressão na sua carreira profissional:
 
-O Conselho Coordenador da Avaliação é de parecer que, face ao que atrás foi dito, e relevando para o efeito as deliberações unânimes tomadas na presente reunião, conforme o disposto no n.º 2 do artigo 48.º, da já mencionada [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), que ao funcionário José Alves Ribeiro se aplique, a título de excepção e devidamente enquadrado na possibilidade de promoção como medida gestionária que assiste a este Organismo, o estabelecido no artigo 48.º, ou seja, que o funcionário possa usufruir de uma alteração de posicionamento remuneratório na sua categoria para a terceira posição imediatamente a seguir àquela em que actualmente se encontra.
+O Conselho Coordenador da Avaliação é de parecer que, face ao que atrás foi dito, e relevando para o efeito as deliberações unânimes tomadas na presente reunião, conforme o disposto no n.º 2 do artigo 48.º, da já mencionada [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), que ao funcionário [nome] se aplique, a título de excepção e devidamente enquadrado na possibilidade de promoção como medida gestionária que assiste a este Organismo, o estabelecido no artigo 48.º, ou seja, que o funcionário possa usufruir de uma alteração de posicionamento remuneratório na sua categoria para a terceira posição imediatamente a seguir àquela em que actualmente se encontra.
 
 O presente parecer deve ser submetido à consideração e aprovação do dirigente máximo do INPI para decisão.
 
-2 de Setembro de 2008. - António Campinos - Jorge Alvim - Elpídio Santos - João Negrão - Rui Lourenço - Maria José Silva - Inês Lopes.
+2 de Setembro de 2008. - António Campinos - [nome] - [nome] - [nome] - [nome] - [nome] - [nome].

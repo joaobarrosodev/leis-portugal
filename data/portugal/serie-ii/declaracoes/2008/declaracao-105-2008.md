@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Declaração n.º 105/2008
 
-Em cumprimento do disposto no n.º 1 do artigo 17.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, torna-se público que a Assembleia Municipal da Covilhã, na sessão ordinária de 14 de Dezembro de 2007, com base na resolução da Câmara Municipal da Covilhã de 19 de Outubro de 2007, e tendo em vista à concretização do Plano de Pormenor das Palmeiras que se tornou eficaz com a publicação da [Portaria n.º 494/97](https://diariodarepublica.pt/dr/detalhe/portaria/494-1997-148227) de 17 de Julho, no Diário da República, 1.ª série B, n.º 163 da mesma data, deliberou, nos termos dos n.os 2 e 3 do artigo 14.º do referido código, declarar a utilidade pública da expropriação, com carácter de urgência e autorização da posse administrativa da parcela de terreno, constante da planta anexa, com a área de 472,33 m2, que faz parte do prédio misto inscrito na matriz predial rústica sob o artigo 12.º e 14.º e na matriz predial urbana sob o artigo 385.º e 424.º e descrito na Conservatória do Registo Predial sob o n.º 00374/050499, da Freguesia de Santa Maria, Concelho da Covilhã, necessária e destinada à concretização da obra de Alargamento da Avenida da Europa.
+Em cumprimento do disposto no n.º 1 do artigo 17.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, torna-se público que a Assembleia Municipal da Covilhã, na sessão ordinária de 14 de Dezembro de 2007, com base na resolução da Câmara Municipal da Covilhã de 19 de Outubro de 2007, e tendo em vista à concretização do Plano de Pormenor das Palmeiras que se tornou eficaz com a publicação da [Portaria n.º 494/97](https://diariodarepublica.pt/dr/detalhe/portaria/494-1997-148227) de 17 de Julho, no Diário da República, 1.ª série B, n.º 163 da mesma data, deliberou, nos termos dos n.os 2 e 3 do artigo 14.º do referido código, declarar a utilidade pública da expropriação, com carácter de urgência e autorização da posse administrativa da parcela de terreno, constante da planta anexa, com a área de 472,33 m2, que faz parte do prédio misto inscrito na matriz predial rústica sob o artigo [número].º e 14.º e na matriz predial urbana sob o artigo 385.º e 424.º e descrito na Conservatória do Registo Predial sob o n.º [número], da Freguesia de Santa Maria, Concelho da Covilhã, necessária e destinada à concretização da obra de Alargamento da Avenida da Europa.
 
 A previsão do montante dos encargos a suportar com a expropriação de acordo com o relatório de avaliação efectuado pelo perito é de (euro) 22.898,56.
 
-São proprietários da parcela por sucessão, os herdeiros de Júlio Rainha:
+São proprietários da parcela por sucessão, os herdeiros de [nome]:
 
-Belmira da Purificação Pina Valente Rainha, Jorge Manuel Pina Rainha, Luís Filipe Pina Rainha e Nuno Miguel Pina Rainha.
+[nome], [nome], [nome].
 
 A expropriação limita-se ao necessário para a realização do seu fim, ou seja, à execução da obra de Alargamento da Avenida da Europa.
 

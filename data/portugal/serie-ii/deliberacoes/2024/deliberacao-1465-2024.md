@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Maria José Santos Franco Nobre, Enfermeira Gestora exercendo funções no serviço de obstetrícia, acumulando funções na ULSBA - Bolsa de Formadores Internos.
+[nome], Enfermeira Gestora exercendo funções no serviço de obstetrícia, acumulando funções na ULSBA - Bolsa de Formadores Internos.
 
-Cláudia Marisa Guerreiro Pacheco, Enfermeira exercendo funções no serviço do bloco operatório, acumulando funções na Unidade de Cuidados Continuados de Selmes.
+[nome], Enfermeira exercendo funções no serviço do bloco operatório, acumulando funções na Unidade de Cuidados Continuados de Selmes.
 
-Sandra Cristina Pereira Lindeza Matos, Enfermeira exercendo funções no serviço de obstetrícia, acumulando funções no Serviço de Hemodiálise (Davita Beja).
+[nome], Enfermeira exercendo funções no serviço de obstetrícia, acumulando funções no Serviço de Hemodiálise (Davita Beja).
 
-Mariana José Borrelfo Galado, Enfermeira exercendo funções no serviço de PPCIRA, acumulando funções de Mentoria em Projeto Piloto Nacional no Projeto - BeaMom.
+[nome], Enfermeira exercendo funções no serviço de PPCIRA, acumulando funções de Mentoria em Projeto Piloto Nacional no Projeto - BeaMom.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

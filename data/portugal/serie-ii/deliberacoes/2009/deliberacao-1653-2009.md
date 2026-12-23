@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1190929:por
 title: Deliberação n.º 1653/2009
 short_title: null
-summary: Autorizada a licença sem vencimento de longa duração à enfermeira graduada - Maria Isabel Pereira Ventura, a partir
-  de 20 de Maio de 2009
+summary: Autorizada a licença sem vencimento de longa duração à enfermeira graduada - [nome], a partir de 20 de Maio de 2009
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E.P.E., de 19 de Maio de 2009:
 
-Maria Isabel Pereira Ventura, enfermeira graduada do mapa de pessoal residual do Centro de Saúde de Mértola, da Unidade Local de Saúde do Baixo Alentejo, E.P.E., foi autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 234 n.º 1 da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, a partir de 20 de Maio de 2009. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do mapa de pessoal residual do Centro de Saúde de Mértola, da Unidade Local de Saúde do Baixo Alentejo, E.P.E., foi autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 234 n.º 1 da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, a partir de 20 de Maio de 2009. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 4 de Junho de 2009. - O Presidente do Conselho de Administração, Rui Sousa Santos.
 

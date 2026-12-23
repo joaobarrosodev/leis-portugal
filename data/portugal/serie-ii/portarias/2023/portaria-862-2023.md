@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ validation:
 
 # Portaria n.º 862/2023
 
-O Aquário Vasco da Gama, de implantação paralela ao rio Tejo, foi gizado no contexto das Comemorações do IV Centenário da Descoberta do Caminho Marítimo para a Índia, e inaugurado em 1898, na presença do Rei D. Carlos I. O projeto de arquitetura e a construção ficaram a cargo da firma Vieillard & Touzet, sob a orientação técnica do engenheiro Albert Girard, notável naturalista e principal colaborador científico de D. Carlos.
+O Aquário Vasco da Gama, de implantação paralela ao rio Tejo, foi gizado no contexto das Comemorações do IV Centenário da Descoberta do Caminho Marítimo para a Índia, e inaugurado em 1898, na presença do Rei [nome] O projeto de arquitetura e a construção ficaram a cargo da firma Vieillard & Touzet, sob a orientação técnica do engenheiro [nome], notável naturalista e principal colaborador científico de [nome].
 
 À data da construção, o edifício era composto por um só piso, que incluía a sala de entrada, a sala do museu, os corredores dos aquários de água salgada e a sala dos aquários da água doce, servidos por galerias interiores e complementados por divisões de serviço. Em 1917 iniciou-se a construção de um andar sobre a fachada principal do edifício, dando origem a uma grande sala, o atual Salão Nobre. Em 1940, em consequência da construção da estrada marginal Lisboa-Cascais, o edifício foi amputado em cerca de um terço da sua superfície, perdendo a área dos laboratórios, biblioteca, arrecadações e tanques de cultura. Nas décadas de 1960-80 realizaram-se obras de ampliação e restauro, dotando o conjunto de uma conceção museológica moderna, posteriormente apoiada por cafetaria e auditório, reforçando o papel pedagógico desde sempre assumido pelo Aquário.
 
-O Aquário Vasco da Gama constitui um dos aquários-museu mais antigos do mundo, sendo depositário da valiosa coleção oceanográfica de D. Carlos I e albergando milhares de espécies em museu e mais de 300 espécies marinhas vivas, tartarugas e aves aquáticas, entre as quais muitos animais provenientes da costa portuguesa.
+O Aquário Vasco da Gama constitui um dos aquários-museu mais antigos do mundo, sendo depositário da valiosa coleção oceanográfica de [nome] I e albergando milhares de espécies em museu e mais de 300 espécies marinhas vivas, tartarugas e aves aquáticas, entre as quais muitos animais provenientes da costa portuguesa.
 
 A classificação do Aquário Vasco da Gama, incluindo o jardim, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, na sua redação atual, relativos ao carácter matricial do bem, ao seu interesse como testemunho notável de vivências e factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva, e à sua importância do ponto de vista da investigação histórica e científica.
 

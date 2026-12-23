@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836027611:por
 title: Despacho n.º 9/2024
 short_title: null
-summary: Designa a mestre Júlia Maria Moutinho de Sousa Neto para exercer o cargo de diretora de Finanças do Porto
+summary: Designa a mestre [nome] para exercer o cargo de diretora de Finanças do Porto
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Considerando que o Estatuto do Pessoal Dirigente dos Serviços e Organismos da A
 
 Considerando os resultados obtidos em sede de procedimento concursal desenvolvido nos termos do Estatuto do Pessoal Dirigente, para o cargo de diretor de Finanças do Porto, da Autoridade Tributária e Aduaneira, e a fundamentação constante da proposta de designação elaborada pelo respetivo júri, nos termos do n.º 8 do artigo 19.º do referido Estatuto:
 
-1 - Designo, ao abrigo do disposto no n.º 12 do artigo 19.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, com a última redação introduzida pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 3 de setembro, e na sequência de procedimento concursal, a mestre Júlia Maria Moutinho de Sousa Neto para, em comissão de serviço e pelo período de cinco anos, exercer o cargo de diretora de Finanças do Porto, da Autoridade Tributária e Aduaneira.
+1 - Designo, ao abrigo do disposto no n.º 12 do artigo 19.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, com a última redação introduzida pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 3 de setembro, e na sequência de procedimento concursal, a mestre [nome] para, em comissão de serviço e pelo período de cinco anos, exercer o cargo de diretora de Finanças do Porto, da Autoridade Tributária e Aduaneira.
 
 2 - Para efeitos do disposto no n.º 16 do artigo 19.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, com a última redação introduzida pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 3 de setembro, a nota curricular do designado é publicada em anexo ao presente despacho.
 
@@ -124,23 +126,7 @@ Considerando os resultados obtidos em sede de procedimento concursal desenvolvid
 
 ## ANEXO — Nota curricular
 
-1 - Identificação:
-
-Nome: Júlia Maria Moutinho de Sousa Neto;
-
-Data de nascimento: [data].
-
-2 - Habilitações literárias:
-
-Mestrado em Auditoria, pelo Instituto Superior de Contabilidade e Administração do Porto;
-
-Licenciatura em Auditoria Contabilística, pelo Instituto de Contabilidade e Administração do Porto;
-
-Bacharelato em Contabilidade e Administração, pelo Instituto de Contabilidade e Administração do Porto.
-
-3 - Experiência profissional:
-
-Funcionária da Autoridade Tributária e Aduaneira (ex-Direção-Geral dos Impostos) desde 17 de agosto de 1977, com o seguinte percurso:
+[…]
 
 13 de agosto de 2007 - inspetora tributária assessora principal;
 

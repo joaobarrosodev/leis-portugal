@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -2120,7 +2122,7 @@ Sem prejuízo do disposto no artigo anterior, os conflitos de consumo entre as e
 
 ### Capítulo VI — Disposições Finais
 
-28 de agosto de 2018. - O Presidente do Conselho de Administração, Orlando Borges. - A Vogal do Conselho de Administração, Ana Barreto Albuquerque. - OVogal do Conselho de Administração Paulo Lopes Marcelo.
+28 de agosto de 2018. - O Presidente do Conselho de Administração, Orlando Borges. - A Vogal do Conselho de Administração, Ana Barreto Albuquerque. - OVogal do Conselho de Administração [nome].
 
 311616326
 

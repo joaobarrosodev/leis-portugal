@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1411884:por
 title: Portaria n.º 227/2013
 short_title: null
-summary: Classifica como monumento de interesse público a Igreja de Nossa Senhora da Conceição da Oliveira, matriz de Alvalade,
-  no Largo 25 de Abril e na Rua Padre Abel Varzim, em Alvalade, freguesia de Alvalade, concelho de Santiago do Cacém, distrito
-  de Setúbal, e fixa a zona especial de proteção do mesmo monumento
+summary: Classifica como monumento de interesse público a Igreja de Nossa Senhora da [nome], matriz de Alvalade, no Largo
+  25 de Abril e na Rua Padre Abel Varzim, em Alvalade, freguesia de Alvalade, concelho de Santiago do Cacém, distrito de Setúbal,
+  e fixa a zona especial de proteção do mesmo monumento
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ validation:
 
 # Portaria n.º 227/2013
 
-A atual Igreja de Nossa Senhora da Conceição da Oliveira resulta da ampliação, no início do século XVI, de uma primitiva capela datável dos séculos XIII ou XIV, em torno da qual cresceu a povoação. A estrutura da igreja quinhentista corresponde, sem particular originalidade, à tipologia comum da arquitetura manuelina de caráter regional, completada por uma importante campanha decorativa da segunda metade do século XVII.
+A atual Igreja de Nossa Senhora da [nome] resulta da ampliação, no início do século XVI, de uma primitiva capela datável dos séculos XIII ou XIV, em torno da qual cresceu a povoação. A estrutura da igreja quinhentista corresponde, sem particular originalidade, à tipologia comum da arquitetura manuelina de caráter regional, completada por uma importante campanha decorativa da segunda metade do século XVII.
 
-Da estrutura manuelina destacam-se a capela-mor, coberta por uma complexa abóbada de cruzaria de ogivas com requintada decoração de cariz vegetalista, bem como o delicado portal principal, rematado em arco de carena, e os capitéis lavrados do interior. A campanha seiscentista centrou-se no grandioso retábulo de talha dourada e policromada da capela-mor, em estilo barroco nacional, que integra uma tela atribuída a Bento Coelho da Silveira, representando o orago do templo. No conjunto merecem ainda referência os retábulos oitocentistas em talha dourada das capelas laterais, uma representação do Calvário da escola maneirista de Évora, a fonte batismal em cantaria, aparentemente quinhentista, do batistério e o relógio de sol seiscentista da fachada, em pedra de Trigaches, considerado um dos melhores exemplares do Alentejo.
+Da estrutura manuelina destacam-se a capela-mor, coberta por uma complexa abóbada de cruzaria de ogivas com requintada decoração de cariz vegetalista, bem como o delicado portal principal, rematado em arco de carena, e os capitéis lavrados do interior. A campanha seiscentista centrou-se no grandioso retábulo de talha dourada e policromada da capela-mor, em estilo barroco nacional, que integra uma tela atribuída a [nome], representando o orago do templo. No conjunto merecem ainda referência os retábulos oitocentistas em talha dourada das capelas laterais, uma representação do Calvário da escola maneirista de Évora, a fonte batismal em cantaria, aparentemente quinhentista, do batistério e o relógio de sol seiscentista da fachada, em pedra de Trigaches, considerado um dos melhores exemplares do Alentejo.
 
-A classificação da Igreja de Nossa Senhora da Conceição da Oliveira, matriz de Alvalade, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico e religioso, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica e urbanística.
+A classificação da Igreja de Nossa Senhora da [nome], matriz de Alvalade, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico e religioso, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica e urbanística.
 
 A zona especial de proteção (ZEP) tem em consideração a envolvente urbanística do imóvel, nomeadamente no que respeita à presença de outros imóveis com interesse patrimonial, e a sua fixação visa salvaguardar a dignidade do seu enquadramento e as leituras de vista.
 
@@ -122,7 +124,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-É classificada como monumento de interesse público a Igreja de Nossa Senhora da Conceição da Oliveira, matriz de Alvalade, no Largo 25 de Abril e na Rua Padre Abel Varzim, em Alvalade, freguesia de Alvalade, concelho de Santiago do Cacém, distrito de Setúbal, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É classificada como monumento de interesse público a Igreja de Nossa Senhora da [nome], matriz de Alvalade, no Largo 25 de Abril e na Rua Padre Abel Varzim, em Alvalade, freguesia de Alvalade, concelho de Santiago do Cacém, distrito de Setúbal, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

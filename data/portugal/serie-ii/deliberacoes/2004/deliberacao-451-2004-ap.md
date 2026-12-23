@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 451/2004 - AP. - Por deliberação do conselho de administração de 22 de Outubro de 2003:
 
-José Manuel Teixeira Simões Brandão - nomeado técnico de diagnóstico e terapêutica, técnico de 2.ª classe, área de audiologia do quadro de pessoal deste Hospital, escalão 1, índice 112, ficando exonerado da situação anterior, com efeitos à data da assinatura do termo de posse. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado técnico de diagnóstico e terapêutica, técnico de 2.ª classe, área de audiologia do quadro de pessoal deste Hospital, escalão 1, índice 112, ficando exonerado da situação anterior, com efeitos à data da assinatura do termo de posse. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 5 de Fevereiro de 2004. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Para os devidos efeitos foi igualmente autorizada a consulta às seguintes empre
 
 TELHABEL - Construções, S. A.
 
-J. Gomes - Sociedade de Construções do Cávado, S. A.
+[nome] - Sociedade de Construções do Cávado, S. A.
 
-Sociedade de Construções Soares da Costa, S. A.
+Sociedade de Construções [nome], S. A.
 
 Matosinhos, 07 de Junho de 2010. - O Presidente da Câmara, Dr. Guilherme Pinto.
 

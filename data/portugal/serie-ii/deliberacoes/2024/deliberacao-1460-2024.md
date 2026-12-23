@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1460/2024
 
-O ISCTE - Instituto Universitário de Lisboa, necessita contratar a “Prestação de Serviços de Vigilância e Segurança Humana, bem como serviços de receção e apoio no Campus do ISCTE, nas Instalações da Residência Universitária Professor José Pinto Peixoto e da Escola de Sintra”.
+O ISCTE - Instituto Universitário de Lisboa, necessita contratar a “Prestação de Serviços de Vigilância e Segurança Humana, bem como serviços de receção e apoio no Campus do ISCTE, nas Instalações da Residência Universitária Professor [nome]”.
 
 Considerando que a referida aquisição tem associada uma dotação de 2.204.81O,61 € (dois milhões duzentos e quatro mil oitocentos e dez euros e sessenta e um cêntimos), acrescido da taxa de IVA, calculada à taxa legal para o efeito;
 

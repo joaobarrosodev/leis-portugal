@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 1573/2003 (2.ª série)
 
-Portaria n.º 1573/2003 (2.ª série). - Considerando que a licenciada Maria Manuela Leitão Lages Cristóvão, reverificadora, da carreira técnica superior aduaneira, a exercer funções dirigentes no cargo de chefe de divisão do Imposto sobre o Álcool e Bebidas Alcoólicas da Direcção de Serviços dos Impostos Especiais sobre o Consumo, reúne os requisitos para acesso à categoria de reverificador assessor principal da mesma carreira e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar;
+Portaria n.º 1573/2003 (2.ª série). - Considerando que a licenciada [nome], reverificadora, da carreira técnica superior aduaneira, a exercer funções dirigentes no cargo de chefe de divisão do Imposto sobre o Álcool e Bebidas Alcoólicas da Direcção de Serviços dos Impostos Especiais sobre o Consumo, reúne os requisitos para acesso à categoria de reverificador assessor principal da mesma carreira e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 4, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

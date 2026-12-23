@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2514501:por
 title: Portaria n.º 561/2007
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TMMT 064823-L, Rui Manuel Gomes de Oliveira
+summary: Promoção ao posto de MAJ do CAP TMMT [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TMMT.
 
 Major:
 
-CAP TMMT Q 064823-L , Rui Manuel Gomes de Oliveira, BA 1.
+CAP TMMT Q [número] , [nome], BA 1.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TMMT 036614-F, João Manuel Batista Cabral, verificada em 2 de Maio de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TMMT [número], [nome], verificada em 2 de Maio de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 2 de Maio de 2007.
 

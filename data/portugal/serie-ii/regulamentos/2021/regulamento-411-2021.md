@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ f) O Programa de Apoio à Redução Tarifária, aprovado inicialmente pelo [Desp
 
 g) Com esta medida, pretende-se apoiar a população, promovendo a universalidade e acessibilidade dos serviços públicos de transporte de passageiros e fomentando a coesão económica e social;
 
-h) Pretende-se, do mesmo modo, alterar os padrões de mobilidade da população da NUT III do Ave, tendo como objetivo combater as externalidades negativas associadas à mobilidade, nomeadamente a emissão de gases de efeito de estufa, a poluição atmosférica, o ruído, o consumo de energia e a exclusão social;
+h) Pretende-se, do mesmo modo, alterar os padrões de mobilidade da população da [nome], tendo como objetivo combater as externalidades negativas associadas à mobilidade, nomeadamente a emissão de gases de efeito de estufa, a poluição atmosférica, o ruído, o consumo de energia e a exclusão social;
 
 i) Compete à CIM do Ave a definição e implementação das ações de redução tarifária da sua competência, nos termos da [Lei n.º 52/2015](https://diariodarepublica.pt/dr/detalhe/lei/52-2015-67442930), de 9 de junho, bem como no [Decreto-Lei n.º 1-A/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-a-2020-127764896), de 3 de janeiro;
 
@@ -202,7 +204,7 @@ Redução Tarifária no Serviço Público de Transporte de Passageiros - Passe S
 
 4 - O desconto mencionado nos n.os 1 e 2 da presente cláusula terá um acréscimo de 25 %, totalizando 75 % de desconto sobre o PVP, na seguinte condição:
 
-a) Deslocações municipais (com origem e destino no concelho de Póvoa de Lanhoso), intermunicipais (origem no concelho de Póvoa de Lanhoso e destino nos concelhos da CIM do Ave) e inter-regionais (com origem no concelho de Póvoa de Lanhoso e destino noutra Comunidade Intermunicipal ou Área Metropolitana) aos estudantes do Ensino Superior, com Ação Social Direta, não abrangidos pelo «passe Sub23@supeior.tp»;
+a) Deslocações municipais (com origem e destino no concelho de Póvoa de Lanhoso), intermunicipais (origem no concelho de Póvoa de Lanhoso e destino nos concelhos da CIM do Ave) e inter-regionais (com origem no concelho de Póvoa de Lanhoso e destino noutra Comunidade Intermunicipal ou Área Metropolitana) aos estudantes do Ensino Superior, com Ação Social Direta, não abrangidos pelo «passe [número]»;
 
 5 - O desconto mencionado nos n.os 1 e 2 da presente cláusula terá um acréscimo de 50 % de desconto (totalizando 100 % de desconto sobre o PVP), na seguinte situação:
 
@@ -288,7 +290,7 @@ Cláusula 11.ª
 
 Cartão de Suporte
 
-1 - O cartão de suporte dos títulos deverá fazer referência à «Autoridade de Transportes da CIM do Ave» e/ou município, através de imagem comum a todos os Operadores, podendo esta imagem ser impressa no cartão ou em autocolante aposto em cartão de suporte já existente, ficando a CIM do Ave responsável por produzir e enviar o layout do mesmo aos Operadores.
+1 - O cartão de suporte dos títulos deverá fazer referência à «Autoridade de Transportes da [nome]» e/ou município, através de imagem comum a todos os Operadores, podendo esta imagem ser impressa no cartão ou em autocolante aposto em cartão de suporte já existente, ficando a CIM do Ave responsável por produzir e enviar o layout do mesmo aos Operadores.
 
 2 - Cabe aos Operadores proceder à emissão do cartão requisitado pelo utente e objeto da redução em vigor, desde que o transporte se compreenda no âmbito a que se refere a cláusula 1.ª
 
@@ -416,7 +418,7 @@ Cláusula 22.ª
 
 Omissões
 
-Todas as lacunas, dúvidas ou omissões resultantes da aplicação do presente Regulamento são resolvidas por decisão do Secretariado Executivo da CIM do Ave, sem prejuízo de, quando este o entender, submeter a questão a deliberação do Conselho Intermunicipal da CIM do Ave.
+Todas as lacunas, dúvidas ou omissões resultantes da aplicação do presente Regulamento são resolvidas por decisão do Secretariado Executivo da [nome], sem prejuízo de, quando este o entender, submeter a questão a deliberação do Conselho Intermunicipal da [nome].
 
 Cláusula 23.ª
 

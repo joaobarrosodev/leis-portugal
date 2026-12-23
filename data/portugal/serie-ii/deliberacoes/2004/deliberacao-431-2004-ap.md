@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,39 +96,39 @@ Deliberação n.º 431/2004 - AP. - Por deliberação de sessão de 8 de Julho d
 
 Técnicas de diagnóstico e terapêutica de 2.ª classe - área de análises clínicas e saúde pública:
 
-Alexandra dos Santos Cocharra Balugas - 5 de Agosto de 2003.
+[nome] - 5 de Agosto de 2003.
 
-Anabela Dantas de Lima - 5 de Agosto de 2003.
+[nome] - 5 de Agosto de 2003.
 
-Cláudia Sofia da Costa Patrocínio - 5 de Agosto de 2003.
+[nome] - 5 de Agosto de 2003.
 
-Rute Isabel Marques Moreira - 5 de Agosto de 2003.
+[nome] - 5 de Agosto de 2003.
 
 Auxiliar de apoio e vigilância:
 
-Paulo Alexandre Papucides Falcão - 5 de Agosto de 2003.
+[nome] - 5 de Agosto de 2003.
 
 Auxiliares de acção médica:
 
-Adélia da Conceição Bernardo Pereira Almeida - 14 de Agosto de 2003.
+[nome] - 14 de Agosto de 2003.
 
-Ana Paula da Conceição Silva Calceteiro - 5 de Agosto de 2003.
+[nome] - 5 de Agosto de 2003.
 
-Diogo Nunes Mano da Silva Rodrigues - 8 de Agosto de 2003.
+[nome] - 8 de Agosto de 2003.
 
-Fernanda Maria Almeida Amaral Gil - 8 de Agosto de 2003.
+[nome] - 8 de Agosto de 2003.
 
-João Manuel Salgado Marques - 13 de Agosto de 2003.
+[nome] - 13 de Agosto de 2003.
 
-Maria de Fátima Barreira - 8 de Agosto de 2003.
+[nome] - 8 de Agosto de 2003.
 
-Maria Georgina Verta Martins - 27 de Agosto de 2003.
+[nome] - 27 de Agosto de 2003.
 
-Maria Helena dos Santos de Campos - 19 de Agosto de 2003.
+[nome] - 19 de Agosto de 2003.
 
-Nuno Miguel dos Santos Matos - 8 de Agosto de 2003.
+[nome] - 8 de Agosto de 2003.
 
-Paula Maria Miguéns Belo André - 8 de Agosto de 2003.
+[nome] - 8 de Agosto de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

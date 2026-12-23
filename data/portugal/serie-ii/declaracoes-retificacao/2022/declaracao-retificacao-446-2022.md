@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,35 +90,35 @@ validation:
 
 Por despacho de 4 de outubro de 2021 do Comandante-Geral, foram retificadas as datas de antiguidade atribuídas na promoção ao posto de Tenente-Coronel dos seguintes militares:
 
-Tenente-Coronel de Medicina (1991078) Leonel Bernardo Ricardo;
+Tenente-Coronel de Medicina ([número]) [nome];
 
-Tenente-Coronel Técnico de Pessoal e Secretariado (1870651) José Augusto da Silva Borges;
+Tenente-Coronel Técnico de Pessoal e Secretariado ([número]) [nome];
 
-Tenente-Coronel de Infantaria (1991057) Jorge António de Jesus Soares da Cunha dos Santos Cardoso.
+Tenente-Coronel de Infantaria ([número]) [nome].
 
 Assim, relativamente ao [Despacho n.º 6130/2021](https://diariodarepublica.pt/dr/detalhe/despacho/6130-2021-165647172), publicado no Diário da República, 2.ª série, n.º 120, de 23 de junho de 2021, dos Majores promovidos ao posto de Tenente-Coronel, em vagas de 2020, onde se lê:
 
-«1991057, Jorge A. de J. S. da Cunha dos Santos Cardoso, 21-09-20
+«[número], [nome], 21-09-20
 
 [...]
 
-1991078, Leonel Bernardo Ricardo, 21-09-20
+[número], [nome], 21-09-20
 
 [...]
 
-1870651, José Augusto da Silva Borges, 21-09-20 a 01-01-20 31-12-20»
+[número], [nome], 21-09-20 a 01-01-20 31-12-20»
 
 deve ler-se:
 
-«1991057, Jorge A. de J. S. da Cunha dos Santos Cardoso, 01-10-20
+«[número], [nome], 01-10-20
 
 [...]
 
-1991078, Leonel Bernardo Ricardo, 01-10-20
+[número], [nome], 01-10-20
 
 [...]
 
-1870651, José Augusto da Silva Borges, 01-10-20 a 01-01-20 31-12-20»
+[número], [nome], 01-10-20 a 01-01-20 31-12-20»
 
 7 de outubro de 2021. - O Comandante do Comando da Administração dos Recursos Internos, António Manuel de Oliveira Bogas, Brigadeiro-General.
 

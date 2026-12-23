@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ Quer dizer, o legislador não se limitou a afirmar, genericamente, o princípio 
 
 Convém ainda ter presente que o princípio da publicidade está também intimamente ligado ao princípio da concorrência, de harmonia com o qual, na formação dos contratos, deve garantir-se o mais amplo acesso aos procedimentos por parte dos interessados em contratar (ver nota 7).
 
-Sobre o assunto, Andrade da Silva afirma que "A publicidade dos actos do concurso é fundamental para que a concorrência se efective.
+Sobre o assunto, [nome] afirma que "A publicidade dos actos do concurso é fundamental para que a concorrência se efective.
 
 Daí que essa publicidade tenha de ultrapassar os limites territoriais da localidade em que a obra vai ser executada e, mesmo por vezes, do próprio Estado a que pertence (ver nota 8)."
 
@@ -144,7 +146,7 @@ Daqui se pode concluir que o serviço procurou uma ampla divulgação do concurs
 
 Deste modo, entende o legislador que só assegurando uma divulgação da intenção de contratar pelos meios imperativamente previstos se protege os princípios da publicidade, da concorrência e da igualdade entre as empresas, assim como se beneficia a própria Administração, a quem serão apresentadas, em princípio, não só um maior número de propostas, como propostas melhor estruturadas e com condições contratuais melhoradas.
 
-2.4 - Como referem Mário Esteves de Oliveira e Rodrigo Esteves de Oliveira "A inobservância das regras legais relativas à publicação do anúncio do concurso - e, tão grave como isso, o desrespeito pelo princípio da publicidade - importa, salvo hipóteses excepcionais, a invalidade do procedimento adjudicatório em causa, arguível por qualquer interessado". E acrescentam: "Nem pensamos que, pelo menos para estes efeitos, se deva fazer qualquer distinção entre falta de publicação no jornal oficial e falta de publicação nos jornais diários - sendo exigíveis as duas formas de publicação, a falta de qualquer delas implicará a invalidade do concurso em causa. (ver nota 9)"
+2.4 - Como referem [nome] "A inobservância das regras legais relativas à publicação do anúncio do concurso - e, tão grave como isso, o desrespeito pelo princípio da publicidade - importa, salvo hipóteses excepcionais, a invalidade do procedimento adjudicatório em causa, arguível por qualquer interessado". E acrescentam: "Nem pensamos que, pelo menos para estes efeitos, se deva fazer qualquer distinção entre falta de publicação no jornal oficial e falta de publicação nos jornais diários - sendo exigíveis as duas formas de publicação, a falta de qualquer delas implicará a invalidade do concurso em causa. (ver nota 9)"
 
 A violação desta regra da publicidade deverá ser entendida como preterição de uma formalidade essencial, geradora de nulidade, conforme resulta expressamente do disposto nos artigos 185.º e 133.º, n.os 1 e 2, alínea f), do Código do Procedimento Administrativo, porquanto o interesse ou efeito que, através da sua previsão, se procurou acautelar não foi atingido.
 
@@ -152,7 +154,7 @@ Deste modo, o procedimento concursal e, consequentemente, o contrato que se lhe 
 
 2.5 - Acresce, ainda, que a apontada ilegalidade - falta de publicitação do anúncio do concurso em jornal de âmbito nacional, em violação do disposto nos artigos 80.º, n.º 1, e 52.º, n.º 1, do [Decreto-Lei n.º 59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março - pode alterar o resultado financeiro, na medida em que é susceptível de implicar uma redução do número de concorrentes por falta de conhecimento da abertura do concurso, eventualmente com propostas mais vantajosas do que a escolhida, o que também é fundamento da recusa do visto, de acordo a alínea c) do n.º 3 do artigo 44.º da citada [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663).
 
-2.6 - O sentido da presente decisão corresponde a jurisprudência constante e uniforme da Secção Regional do Tribunal de Contas dos Açores. Assim, para só mencionar as decisões proferidas no domínio do [Decreto-Lei n.º 59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março: Resolução n.º 4/2000, de 28 de Julho, tomada no processo n.º 130/2000 (contrato de empreitada para construção de 30 habitações, em regime de renda resolúvel, no loteamento da Conceição, Ribeira Grande, celebrado em 27 de Junho de 2000, entre a Região Autónoma dos Açores, através da Secretaria Regional da Habitação e Equipamentos, Direcção Regional de Habitação, e a sociedade A. M. Furtado, Lda.); Resolução n.º 5/2000, de 28 de Julho, tomada no processo n.º 136/2000 (contrato de empreitada para construção das infra-estruturas do loteamento de Nossa Senhora de Fátima, Rabo de Peixe, Ribeira Grande, celebrado, em 21 de Junho de 2000, entre a Região Autónoma dos Açores, através da Secretaria Regional da Habitação e Equipamentos, Direcção Regional de Habitação, e a sociedade Albano Vieira, Lda.); e Resolução n.º 8/2000, de 17 de Agosto, tomada no processo n.º 152/2000 [contrato de empreitada para remodelação, ampliação e reforço do caudal de abastecimento de água ao concelho das Lajes do Pico (2.ª fase) - Sistema de Lajes/São João - Zonas afectadas pelo abalo sísmico, celebrado, em 25 de Julho de 2000, entre o município das Lajes do Pico e a empresa José Artur da Cruz Leal].
+2.6 - O sentido da presente decisão corresponde a jurisprudência constante e uniforme da Secção Regional do Tribunal de Contas dos Açores. Assim, para só mencionar as decisões proferidas no domínio do [Decreto-Lei n.º 59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março: Resolução n.º 4/2000, de 28 de Julho, tomada no processo n.º 130/2000 (contrato de empreitada para construção de 30 habitações, em regime de renda resolúvel, no loteamento da Conceição, Ribeira Grande, celebrado em 27 de Junho de 2000, entre a Região Autónoma dos Açores, através da Secretaria Regional da Habitação e Equipamentos, Direcção Regional de Habitação, e a sociedade [nome], Lda.); Resolução n.º 5/2000, de 28 de Julho, tomada no processo n.º 136/2000 (contrato de empreitada para construção das infra-estruturas do loteamento de Nossa Senhora de Fátima, Rabo de Peixe, Ribeira Grande, celebrado, em 21 de Junho de 2000, entre a Região Autónoma dos Açores, através da Secretaria Regional da Habitação e Equipamentos, Direcção Regional de Habitação, e a sociedade [nome], Lda.); e Resolução n.º 8/2000, de 17 de Agosto, tomada no processo n.º 152/2000 [contrato de empreitada para remodelação, ampliação e reforço do caudal de abastecimento de água ao concelho das Lajes do Pico (2.ª fase) - Sistema de Lajes/São João - Zonas afectadas pelo abalo sísmico, celebrado, em 25 de Julho de 2000, entre o município das Lajes do Pico e a empresa [nome]].
 
 Em face do exposto, a Secção Regional do Tribunal de Contas dos Açores, na sua sessão ordinária do dia 24 de Novembro de 2000, resolve, nos termos das alíneas a) e c) do n.º 3 do artigo 44.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto, recusar o visto ao contrato em referência.
 
@@ -176,8 +178,8 @@ Publique-se na 2.ª série do Diário da República e na 2.ª série do Jornal O
 
 (nota 7) Artigo 10.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
 
-(nota 8) Jorge Andrade da Silva, Regime Jurídico das Empreitadas de Obras Públicas, 6.ª ed., Almedina, Coimbra, 2000, p. 149.
+(nota 8) [nome], Regime Jurídico das Empreitadas de Obras Públicas, 6.ª ed., Almedina, Coimbra, 2000, p. 149.
 
-(nota 9) Mário Esteves de Oliveira e Rodrigo Esteves de Oliveira, Concursos e Outros Procedimentos de Adjudicação Administrativa - Das Fontes às Garantias, Almedina, 1998, p. 267.
+(nota 9) [nome], Concursos e Outros Procedimentos de Adjudicação Administrativa - Das Fontes às Garantias, Almedina, 1998, p. 267.
 
-24 de Novembro de 2000. - O Juíz Conselheiro (relator), José Faustino de Sousa. - O Assessor, Fernando Flor de Lima. - O Assessor, substituto, Jaime Gamboa de Melo Cabral. - Fui presente. - O Procurador-Geral-Adjunto, Manuel Mota Botelho.
+24 de Novembro de 2000. - O Juíz Conselheiro (relator), [nome]. - O Assessor, [nome]. - O Assessor, substituto, [nome]. - Fui presente. - O Procurador-Geral-Adjunto, Manuel Mota Botelho.

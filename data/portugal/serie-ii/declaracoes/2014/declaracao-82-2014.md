@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 Torna-se público que o Secretário de Estado da Administração Local, por despacho de 28 de abril de 2014, no exercício das competências previstas no n.º 1 do artigo 3.º do [Decreto-Lei n.º 123/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2010-309323), de 12 de novembro, que lhe foram delegadas pela alínea c) do n.º 1 do despacho n.º 8915/2013, do Ministro Adjunto e do Desenvolvimento Regional, publicado no Diário da República, 2.ª série, n.º 130, de 9 de julho de 2013, e nos termos e para os efeitos previstos nos artigos 1.º, 2.º, 3.º e 7.º, todos do mesmo decreto-lei, a pedido de A. S. - Empresa das Águas de Santarém, E. M., S. A., com os fundamentos de facto e de direito expostos na informação técnica I-000331-2014, de 16 de abril de 2014, e tendo em consideração os documentos que integram o processo n.º 13.012.12-A/DMAJ, da Direção-Geral das Autarquias Locais, onde podem ser consultados, determinou que:
 
-1 - A parcela a onerar, com caráter de urgência, pela constituição de servidão administrativa de aqueduto público subterrâneo, necessária à «Implantação do Emissário de Pernes, integrado no Sistema de Saneamento de Pernes», consta do seguinte mapa:
+1 - A parcela a onerar, com caráter de urgência, pela constituição de servidão administrativa de aqueduto público subterrâneo, necessária à «Implantação do [nome], integrado no Sistema de Saneamento de Pernes», consta do seguinte mapa:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2014/05/092000000/1256512566.pdf)
 

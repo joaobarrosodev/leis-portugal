@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,8 +91,8 @@ validation:
 
 ###### Artigo Único
 
-Manda o Chefe do Estado-Maior do Exército que o MGen NIM 05355667, João Carlos Ferrão Marques dos Santos transite para a situação de reforma, nos termos da alínea b) do n.º 1 do Artigo 159.º do EMFAR, conjugado com o Decreto-Lei n.º 166/05 de 23 de setembro e [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942) de 31 de dezembro, devendo ser considerado nesta situação, desde 17 de outubro de 2013.
+Manda o Chefe do Estado-Maior do Exército que o MGen NIM [número], [nome] transite para a situação de reforma, nos termos da alínea b) do n.º 1 do Artigo 159.º do EMFAR, conjugado com o Decreto-Lei n.º 166/05 de 23 de setembro e [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942) de 31 de dezembro, devendo ser considerado nesta situação, desde 17 de outubro de 2013.
 
-12 de novembro de 2013. - Por subdelegação do Diretor de Administração dos Recursos Humanos, após subdelegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição, Jorge Ferreira de Brito, COR INF.
+12 de novembro de 2013. - Por subdelegação do Diretor de Administração dos Recursos Humanos, após subdelegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição, [nome], COR INF.
 
 207406838

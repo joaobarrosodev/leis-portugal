@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 2917/2026/2](https://diario
 
 Na parte onde se lê:
 
-«[...] Mafalda Elias Henriques [...] Posição/Nível remuneratório - 1.ª/16 [...]»
+«[...] [nome] [...] Posição/Nível remuneratório - 1.ª/16 [...]»
 
 deve ler-se:
 
-«[...] Mafalda Elias Henriques [...] Posição/Nível remuneratório - 5.ª/34 [...]»
+«[...] [nome] [...] Posição/Nível remuneratório - 5.ª/34 [...]»
 
 24 de fevereiro de 2026. - O Diretor-Geral, Rogério Lima Ferreira.
 

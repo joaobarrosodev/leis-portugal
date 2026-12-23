@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ Portaria n.º 932/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Força 
 
 Quadro de oficiais TMMA:
 
-MAJ TMMA Q 013272-B, Lourenço Mário Marques de Oliveira - BA 5.
+MAJ TMMA Q [número], [nome] - BA 5.
 
 Conta esta situação desde 5 de Junho de 2000.
 
-5 de Junho de 2000. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director de Pessoal, João Manuel Mendes de Oliveira, MGEN PILAV.
+5 de Junho de 2000. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director de Pessoal, [nome], MGEN PILAV.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,8 +93,8 @@ Para efeitos do disposto nos artigos 45.º e 46.º da Lei Geral do Trabalho em F
 
 | Nomes | Carreira/categoria | Data<br>do despacho |
 | --- | --- | --- |
-| Hugo Manuel da Costa Silva | Assistente Técnico | 18 de junho de 2024 |
-| Raquel Alexandra Martins da Silva Simas | Assistente Técnico | 6 de setembro de 2024 |
+| [nome] | Assistente Técnico | 18 de junho de 2024 |
+| [nome] | Assistente Técnico | 6 de setembro de 2024 |
 
 9 de setembro de 2024. - A Administradora, Cíntia Ricardo Reis Machado.
 

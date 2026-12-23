@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ validation:
 
 # Regulamento n.º 110/2025
 
-José Manuel Pedrosa Marques, Presidente da Junta de Freguesia de Louriçal, para os devidos e legais efeitos promove a publicação do Regulamento e Tabela Geral de Taxas e Licenças da Freguesia do Louriçal aprovado pelo órgão Assembleia de Freguesia em 28 de dezembro de 2010, com alterações introduzidas pelas deliberações do mesmo órgão, datadas de 29/04/2015 e 14/09/2023.
+[nome], Presidente da Junta de Freguesia de Louriçal, para os devidos e legais efeitos promove a publicação do Regulamento e Tabela Geral de Taxas e Licenças da Freguesia do Louriçal aprovado pelo órgão Assembleia de Freguesia em 28 de dezembro de 2010, com alterações introduzidas pelas deliberações do mesmo órgão, datadas de 29/04/2015 e 14/09/2023.
 
 11 de dezembro de 2024. - O Presidente da Junta de Freguesia do Louriçal, José Manuel Pedrosa Marques.
 

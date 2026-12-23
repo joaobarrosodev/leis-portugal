@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2218708:por
 title: Deliberação n.º 1111/2008
 short_title: null
-summary: Transferência das enfermeiras Dora Maria Almeida Castanheira e Ana Catarina Paulo Domingues
+summary: Transferência das enfermeiras [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ Por deliberação de 13 de Março de 2008, do Conselho Directivo da Administraç
 
 Foram autorizadas as transferências das profissionais abaixo indicadas, ao abrigo do Artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 07 de Dezembro, do quadro de pessoal do Centro Hospitalar de Coimbra para o quadro de pessoal da Administração Regional Saúde do Centro, I.P, para os seguintes Centros de Saúde:
 
-Centro de Saúde de Penacova - Dora Maria Almeida Castanheira Enfermeira Graduada
+Centro de Saúde de Penacova - [nome]
 
-Centro de Saúde de Soure - Ana Catarina Paulo Domingues Enfermeira Graduada
+Centro de Saúde de Soure - [nome]
 
 (Não carece de fiscalização prévia do TC)
 

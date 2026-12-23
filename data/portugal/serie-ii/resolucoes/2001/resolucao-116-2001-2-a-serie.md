@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,19 +106,19 @@ validation:
 
 # Resolução n.º 116/2001 (2.ª série)
 
-Resolução n.º 116/2001 (2.ª série). - Na sequência da publicação do [Decreto n.º 14/95](https://diariodarepublica.pt/dr/detalhe/decreto/14-1995-503231), de 22 de Maio, que procedeu à reversão para o domínio público marítimo dos terrenos do estuário do rio Sado, desafectados pelo [Decreto n.º 337/73](https://diariodarepublica.pt/dr/detalhe/decreto/337-1973-421380), de 5 de Julho, e determinou a transferência da posse efectiva dos terrenos e outros bens revertidos para a administração dos portos de Setúbal e Sesimbra, a ter lugar no prazo máximo de 20 dias, após a publicação respectiva, a Sociedade Comercial Eurominas Electro-Metalúrgica, S. A., intentou nos tribunais competentes acções destinadas a salvaguardar interesses que entendeu terem sido afectados pela indicada providência legislativa.
+Resolução n.º 116/2001 (2.ª série). - Na sequência da publicação do [Decreto n.º 14/95](https://diariodarepublica.pt/dr/detalhe/decreto/14-1995-503231), de 22 de Maio, que procedeu à reversão para o domínio público marítimo dos terrenos do estuário do rio Sado, desafectados pelo [Decreto n.º 337/73](https://diariodarepublica.pt/dr/detalhe/decreto/337-1973-421380), de 5 de Julho, e determinou a transferência da posse efectiva dos terrenos e outros bens revertidos para a administração dos portos de Setúbal e Sesimbra, a ter lugar no prazo máximo de 20 dias, após a publicação respectiva, a Sociedade Comercial [nome], S. A., intentou nos tribunais competentes acções destinadas a salvaguardar interesses que entendeu terem sido afectados pela indicada providência legislativa.
 
 Procuraram as partes, a partir de determinado momento, a composição do litígio por via negocial, para o que foram estabelecidos os necessários contactos entre o Estado Português e a referida empresa, tendo, designadamente, sido assinado um protocolo em 8 de Abril de 1998, destinado a estabelecer a metodologia de definição do quantum a pagar pela reversão dos terrenos e benfeitorias aí existentes, procedimento este baseado no reconhecimento dos princípios da boa fé e da solução equitativa da situação criada.
 
 Sem embargo de não se ter chegado a um acordo imediato em 1998, veio a retomar-se o processo negocial visando uma solução rápida e conforme a critérios de objectividade e transparência, tendo sido aproveitados os estudos já realizados e susceptíveis de fundamentar o arbitramento de uma indemnização adequada à justa composição dos interesses em causa.
 
-Assim, em 31 de Maio de 2001, foi celebrado um protocolo nos termos do qual o Estado Português, representado pelo Secretário de Estado da Administração Marítima e Portuária, se compromete a pagar à Sociedade, representada pelo administrador-delegado, o montante global de Euro 11 895 637, a que correspondem 2 384 861 000$00, a realizar em três prestações iguais, vencendo-se a primeira em 31 de Agosto de 2001, a segunda no primeiro trimestre de 2002 e a terceira no primeiro trimestre de 2003, comprometendo-se a Sociedade Comercial Eurominas Electro-Metalúrgica, S. A., entre outras obrigações, a desistir de todas e quaisquer acções judiciais ou outros procedimentos que tenha intentado, desta forma se resolvendo definitivamente o referido litígio.
+Assim, em 31 de Maio de 2001, foi celebrado um protocolo nos termos do qual o Estado Português, representado pelo Secretário de Estado da Administração Marítima e Portuária, se compromete a pagar à Sociedade, representada pelo administrador-delegado, o montante global de Euro 11 895 637, a que correspondem 2 384 861 000$00, a realizar em três prestações iguais, vencendo-se a primeira em 31 de Agosto de 2001, a segunda no primeiro trimestre de 2002 e a terceira no primeiro trimestre de 2003, comprometendo-se a Sociedade Comercial [nome], S. A., entre outras obrigações, a desistir de todas e quaisquer acções judiciais ou outros procedimentos que tenha intentado, desta forma se resolvendo definitivamente o referido litígio.
 
 Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar, nos termos do n.º 2 do artigo 16.º e da alínea e) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, a realização da despesa no montante global de Euro 11 895 637, a que correspondem 2 384 861 000$00, para pagamento de indemnização à Sociedade Comercial Eurominas Electro-Metalúrgica, S. A.
+1 - Autorizar, nos termos do n.º 2 do artigo 16.º e da alínea e) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, a realização da despesa no montante global de Euro 11 895 637, a que correspondem 2 384 861 000$00, para pagamento de indemnização à Sociedade Comercial [nome], S. A.
 
 2 - Os encargos supra-referidos são suportados por verbas inscritas no orçamento da Secretaria-Geral do Ministério das Finanças, nos termos do disposto na alínea d) do n.º 1 do artigo 1.º do [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 2 de Março.
 

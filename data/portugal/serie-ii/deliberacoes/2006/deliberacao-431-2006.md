@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ Tendo em atenção a necessidade de eliminar circuitos e melhorar a eficácia do
 
 O conselho directivo deliberou delegar, sem prejuízo de avocação:
 
-1 - No secretário nacional-adjunto licenciado Rui Manuel Palácio Carreteiro a competência para a prática dos seguintes actos relativamente às suas áreas de actuação e a dirigentes e pessoal que se encontre na sua dependência:
+1 - No secretário nacional-adjunto licenciado [nome] a competência para a prática dos seguintes actos relativamente às suas áreas de actuação e a dirigentes e pessoal que se encontre na sua dependência:
 
 1.1 - Praticar os actos da competência dos titulares dos cargos de direcção superior prevista no anexo I da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto;
 
@@ -127,7 +129,7 @@ O conselho directivo deliberou delegar, sem prejuízo de avocação:
 
 1.3 - Autorizar deslocações em serviço qualquer que seja o meio de transporte, bem como o processamento dos correspondentes abonos ou despesas com a aquisição de bilhetes ou títulos de transportes e de ajudas de custo, antecipadas ou não, até ao limite de Euro 4987,98.
 
-2 - Na secretária nacional-adjunta licenciada Deolinda Maria Picado a competência para a prática dos seguintes actos relativamente às suas áreas de actuação e a dirigentes e pessoal que se encontrem na sua dependência:
+2 - Na secretária nacional-adjunta licenciada [nome] a competência para a prática dos seguintes actos relativamente às suas áreas de actuação e a dirigentes e pessoal que se encontrem na sua dependência:
 
 2.1 - Praticar os actos da competência dos titulares dos cargos de direcção superior prevista no anexo I da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto;
 
@@ -141,4 +143,4 @@ O conselho directivo deliberou delegar, sem prejuízo de avocação:
 
 3 - Nos dirigentes de direcção intermédia, coordenadores e chefes de secção a competência para assinar correspondência relacionada com assuntos de natureza corrente necessária ao normal funcionamento do serviço, com excepção da que for dirigida aos órgãos de soberania e respectivos titulares, gabinetes de membros do Governo, Provedoria de Justiça, governadores civis, direcções-gerais, Inspecção-Geral e a outras entidades de idêntica ou superior posição hierárquica do Estado.
 
-10 de Março de 2006. - O Conselho Directivo: Luísa Portugal - Rui Carreteiro - Deolinda Picado.
+10 de Março de 2006. - O Conselho Directivo: [nome] - [nome] - [nome].

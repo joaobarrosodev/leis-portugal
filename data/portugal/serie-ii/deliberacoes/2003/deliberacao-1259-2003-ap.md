@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1259/2003 - AP. - Por deliberação de 1 de Agosto de 2003 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria del Pilar Mosquera Raindo - autorizado e ratificado o contrato de trabalho a termo certo, pelo período de três meses, com efeitos a 18 de Agosto de 2003, para o desempenho de funções de assistente de clínica geral no Centro de Saúde da Figueira da Foz. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizado e ratificado o contrato de trabalho a termo certo, pelo período de três meses, com efeitos a 18 de Agosto de 2003, para o desempenho de funções de assistente de clínica geral no Centro de Saúde da Figueira da Foz. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Agosto de 2003. - O Coordenador, Fernando Lopes de Almeida.

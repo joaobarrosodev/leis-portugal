@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -801,7 +803,7 @@ iii) Substituição de caixilharias e portadas, desde que se apliquem as cores e
 
 iv) Colocação de guardas nos terraços e guarda corpos sempre que necessários para protecção dos utilizadores;
 
-v) As edificações não contíguas ao edifício principal, que consistam em construções ligeiras de um só piso, entendo-se como tal as construções sumárias e autónomas, tais como barracões para arrumos, churrasqueiras, abrigo de grelhadores, telheiros, alpendres, arrecadações, estufas de jardim, pérgolas, abrigo de motores de rega, abrigos para animais de estimação, de caça ou de guarda, depósito de lenhas, abrigos de captação de água, edificações ligeiras para cobertura de parqueamentos automóveis com a área máxima de 40 m2 e cuja altura não ultrapasse 3 m, desde que não careçam de projecto de especialidade e que não envolvam a utilização de peças de betão armado ou pré-esforçado e distem mais de 15 m do eixo da via pública, e desde que tais edificações estejam localizadas fora do âmbito da Reserva Ecológica Nacional (REN), Reserva Agrícola Nacional (RAN), servidões administrativas e do Plano de Salvaguarda da Reserva da Malcata, casos em que o proponente deve promover o pedido de parecer à entidade competente.
+v) As edificações não contíguas ao edifício principal, que consistam em construções ligeiras de um só piso, entendo-se como tal as construções sumárias e autónomas, tais como barracões para arrumos, churrasqueiras, abrigo de grelhadores, telheiros, alpendres, arrecadações, estufas de jardim, pérgolas, abrigo de motores de rega, abrigos para animais de estimação, de caça ou de guarda, depósito de lenhas, abrigos de captação de água, edificações ligeiras para cobertura de parqueamentos automóveis com a área máxima de 40 m2 e cuja altura não ultrapasse 3 m, desde que não careçam de projecto de especialidade e que não envolvam a utilização de peças de betão armado ou pré-esforçado e distem mais de 15 m do eixo da via pública, e desde que tais edificações estejam localizadas fora do âmbito da Reserva Ecológica Nacional (REN), Reserva Agrícola Nacional (RAN), servidões administrativas e do Plano de Salvaguarda da Reserva [nome], casos em que o proponente deve promover o pedido de parecer à entidade competente.
 
 vi) As edificações contíguas ao edifício principal, dentro do perímetro urbano, com altura não superior a 3,0 m ou, em alternativa, à cércea do rés-do-chão do edifício principal com área igual ou inferior a 20 m2 e que não confinem com a via pública;
 

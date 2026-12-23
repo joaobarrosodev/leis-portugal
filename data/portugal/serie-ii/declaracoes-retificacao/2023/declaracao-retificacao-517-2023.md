@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,23 +92,23 @@ Tendo sido publicado com inexatidão o [Aviso n.º 8071/2023](https://diariodare
 
 Onde se lê:
 
-«Bruno Miguel Ribeiro Costa - 2.ª posição, nível 16
+«[nome] - 2.ª posição, nível 16
 
-Joana Isabel Rosa Cerveira - 2.ª posição, nível 16
+[nome] - 2.ª posição, nível 16
 
-Maria Cristina Marcelo Soares - 2.ª posição, nível 16
+[nome] - 2.ª posição, nível 16
 
-Pedro Miguel Semblano Teixeira - 2.ª posição, nível 16»
+[nome] - 2.ª posição, nível 16»
 
 deve ler-se:
 
-«Bruno Miguel Ribeiro Costa - 4.ª posição, nível 24
+«[nome] - 4.ª posição, nível 24
 
-Joana Isabel Rosa Cerveira - 4.ª posição, nível 24
+[nome] - 4.ª posição, nível 24
 
-Maria Cristina Marcelo Soares - 4.ª posição, nível 24
+[nome] - 4.ª posição, nível 24
 
-Pedro Miguel Semblano Teixeira - 4.ª posição, nível 24»
+[nome] - 4.ª posição, nível 24»
 
 28 de abril de 2023. - A Vogal do Conselho Diretivo, Marisa Garrido.
 

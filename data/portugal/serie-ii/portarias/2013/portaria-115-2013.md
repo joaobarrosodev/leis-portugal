@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2048555:por
 title: Portaria n.º 115/2013
 short_title: null
-summary: Concessão da medalha de serviços distintos, de grau prata, ao capitão INF João Miguel Chaves dos Santos Pais
+summary: Concessão da medalha de serviços distintos, de grau prata, ao capitão INF [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 115/2013
 
-Louvo o capitão de infantaria, NIM 37931193, João Miguel Chaves dos Santos Pais, pela forma extraordinariamente competente, dedicada e eficiente como desempenhou as funções de ajudante-de-campo do Ministro da Defesa Nacional, no período compreendido entre 21 de junho 2011 e 15 de fevereiro de 2013.
+Louvo o capitão de infantaria, NIM [número], [nome], pela forma extraordinariamente competente, dedicada e eficiente como desempenhou as funções de ajudante-de-campo do Ministro da Defesa Nacional, no período compreendido entre 21 de junho 2011 e 15 de fevereiro de 2013.
 
 Militar esclarecido, decidido e pragmático, dotado de elevada capacidade intelectual, com muita iniciativa e elevado espírito de missão, desenvolveu permanentemente as tarefas inerentes às suas funções com exímia, cuidada e rigorosa metodologia de procedimentos.
 
@@ -98,9 +100,9 @@ Privando com todos os elementos do Gabinete e, por inerência de funções, de f
 
 Oficial de elevada e sólida formação militar e cívica, possuidor de uma conduta moral irrepreensível, pautou toda a sua ação pelo saber, determinação, excecional zelo e empenhamento no cumprimento das funções que lhe foram confiadas.
 
-Pelos atributos enunciados, destacando as excecionais qualidades e virtudes militares, extraordinário desempenho e competência profissional, é de inteira justiça manifestar o meu reconhecimento público pelos serviços que o capitão João Pais prestou no meu Gabinete, considerando-os extraordinários, relevantes e distintos, dos quais resultou honra e lustre para o Exército e para o Ministério da Defesa Nacional.
+Pelos atributos enunciados, destacando as excecionais qualidades e virtudes militares, extraordinário desempenho e competência profissional, é de inteira justiça manifestar o meu reconhecimento público pelos serviços que o capitão [nome] prestou no meu Gabinete, considerando-os extraordinários, relevantes e distintos, dos quais resultou honra e lustre para o Exército e para o Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto no artigo 13.º e na alínea b) do n.º 1 do artigo 16.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha de serviços distintos, de grau prata, ao capitão de infantaria João Miguel Chaves dos Santos Pais.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto no artigo 13.º e na alínea b) do n.º 1 do artigo 16.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha de serviços distintos, de grau prata, ao capitão de infantaria [nome].
 
 15 de fevereiro de 2013. - O Ministro da Defesa Nacional, José Pedro Correia de Aguiar-Branco.
 

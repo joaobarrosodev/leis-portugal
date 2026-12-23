@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,13 +108,13 @@ validation:
 
 # Deliberação n.º 1192/2011
 
-Conforme [Aviso (extracto) n.º 4269/2011](https://diariodarepublica.pt/dr/detalhe/aviso-extracto/4269-2011-2707115), publicado do Diário da República, 2.ª série n.º 29, de 10 de Fevereiro, em 31 de Dezembro de 2010, cessou, por motivo de aposentação, a relação jurídica de emprego público de Maria Manuela do Nascimento Roseiro, nomeada para o cargo de Vogal do Conselho Directivo do IGFSE.
+Conforme [Aviso (extracto) n.º 4269/2011](https://diariodarepublica.pt/dr/detalhe/aviso-extracto/4269-2011-2707115), publicado do Diário da República, 2.ª série n.º 29, de 10 de Fevereiro, em 31 de Dezembro de 2010, cessou, por motivo de aposentação, a relação jurídica de emprego público de [nome], nomeada para o cargo de Vogal do Conselho Directivo do IGFSE.
 
 Assim, nos termos e ao abrigo do disposto nos artigos 35.º, 36.º e 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, do autorizado no artigo 5.º, n.º 3, da Lei Orgânica do Instituto de Gestão do Fundo Social Europeu, I. P. (IGFSE), aprovada pelo Decreto -Lei n.º 212/2007, de 29 de Maio, conjugado com o disposto na Portaria n.º 636/2007, de 30 de Maio, na redacção dada pela Portaria n.º 826/2010, de 31 de Agosto e nos n.os 1 e 3 do artigo 109.º do Código dos Contratos Públicos aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, o Conselho Directivo do IGFSE, reunido no dia 03 de Maio de 2011, deliberou:
 
 I - Revogar a deliberação n.º 1524/2009, publicada no Diário da República, 2.ª série, n.º 105, de 01 de Junho.
 
-II - Delegar na Presidente do Conselho Directivo do Instituto de Gestão do Fundo Social Europeu, I. P., Rosa Maria Simões da Silva, os poderes necessários para a prática dos seguintes actos:
+II - Delegar na Presidente do Conselho Directivo do Instituto de Gestão do Fundo Social Europeu, I. P., [nome], os poderes necessários para a prática dos seguintes actos:
 
 1) Submeter à aprovação do membro do Governo competente os planos anuais e plurianuais de actividades, bem como os respectivos relatórios de execução e o balanço social, propor as formas de financiamento mais adequadas e definir e implementar o programa de desenvolvimento do serviço avaliando -o e corrigindo -o em função dos indicadores de gestão recolhidos;
 
@@ -136,7 +138,7 @@ II - Delegar na Presidente do Conselho Directivo do Instituto de Gestão do Fund
 
 11) Assinar a correspondência e expediente necessários ao bom funcionamento dos serviços que superintende, cumprindo as normas legais e de relacionamento interinstitucional.
 
-III - Delegar no Vogal do Conselho Directivo do IGFSE, Joaquim Rafael Costa de Oliveira Moura, os poderes necessários para a prática dos seguintes actos:
+III - Delegar no Vogal do Conselho Directivo do IGFSE, [nome], os poderes necessários para a prática dos seguintes actos:
 
 1) Despachar e decidir os assuntos relativos à Unidade de Sistemas de Informação, à Unidade de Apoio à Gestão, à Unidade de Auditoria e ao Núcleo de Comunicação;
 
@@ -168,13 +170,13 @@ IV - No uso da faculdade conferida pelo n.º 2 do artigo 36.º do Código do Pro
 
 V - A delegação de poderes a que se refere a presente deliberação entende-se sempre feita sem prejuízo dos poderes de avocação e supervisão.
 
-VI - Ao abrigo do disposto no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, conferir mandato em representação do Conselho Directivo do IGFSE à licenciada Rosa Maria Simões da Silva e, nas suas ausências, faltas ou impedimentos ao licenciado Joaquim Rafael Costa de Oliveira Moura, para a movimentação electrónica das contas abertas pelo IGFSE no Instituto de Gestão da Tesouraria e do Crédito Público, I. P. em execução do regime da tesouraria do Estado, aprovado pelo [Decreto-Lei n.º 191/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1999-310379), de 5 de Junho, sem prejuízo da observância prévia das disposições legais em matéria de autorização de despesas.
+VI - Ao abrigo do disposto no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, conferir mandato em representação do Conselho Directivo do IGFSE à licenciada [nome] e, nas suas ausências, faltas ou impedimentos ao licenciado [nome], para a movimentação electrónica das contas abertas pelo IGFSE no Instituto de Gestão da Tesouraria e do Crédito Público, I. P. em execução do regime da tesouraria do Estado, aprovado pelo [Decreto-Lei n.º 191/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1999-310379), de 5 de Junho, sem prejuízo da observância prévia das disposições legais em matéria de autorização de despesas.
 
 VII - No uso dos poderes conferidos pelos n.os 1 e 3 do artigo 41.º do Código do Procedimento Administrativo:
 
-1) Nos casos de ausência, falta ou impedimento da Presidente do Conselho Directivo, designar como seu substituto, o Vogal Joaquim Rafael Costa de Oliveira Moura.
+1) Nos casos de ausência, falta ou impedimento da Presidente do Conselho Directivo, designar como seu substituto, o Vogal [nome].
 
-2) A ausência, falta ou impedimento do Vogal Joaquim Rafael Costa de Oliveira Moura é suprida pela Presidente do Conselho Directivo, com excepção das situações a que se refere o n.º 2 do ponto III.
+2) A ausência, falta ou impedimento do Vogal [nome] é suprida pela Presidente do Conselho Directivo, com excepção das situações a que se refere o n.º 2 do ponto III.
 
 VIII - A presente deliberação produz efeitos a 3 de Janeiro de 2011, ficando ratificados todos os actos entretanto praticados no âmbito da delegação constante da presente deliberação.
 

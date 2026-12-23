@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2223653:por
 title: Declaração de Rectificação n.º 721/2011
 short_title: null
-summary: Rectifica a dispensa de serviço docente (sabática) da Doutora Ana Alice Rodrigues Pereira Baptista
+summary: Rectifica a dispensa de serviço docente (sabática) da Doutora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 721/2011
 
-Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 219, de 11 de Novembro de 2009, o despacho (extracto) n.º 24857/2009, a p. 45993, a dispensa de serviço docente (sabática) da Doutora Ana Alice Rodrigues Pereira Baptista, professora auxiliar, rectifica-se que onde se lê «pelo período de seis meses, com início em 01-03-2010.» deve ler-se «pelo período de um ano, com início em 1 de Março de 2010.».
+Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 219, de 11 de Novembro de 2009, o despacho (extracto) n.º 24857/2009, a p. [número], a dispensa de serviço docente (sabática) da Doutora [nome], professora auxiliar, rectifica-se que onde se lê «pelo período de seis meses, com início em 01-03-2010.» deve ler-se «pelo período de um ano, com início em 1 de Março de 2010.».
 
 8 de Abril de 2011. - O Director de Serviços, Luís Carlos Ferreira Fernandes.
 

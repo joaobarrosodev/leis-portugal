@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1223/2009
 
 No número do Diário da República, a seguir indicado, deve ser considerada a seguinte rectificação:
 
-Por ter saído com inexactidão o aviso n.º 26 532/2008, publicado no Diário da República, 2.ª Série, n.º 216, de 6 de Novembro de 2008, rectifica-se que, a pág. 45 627, onde se lê «Evaristo Vicente Fernandes, professor associado,» deve ler-se «Evaristo Vicente Fernandes, professor associado com agregação,».
+Por ter saído com inexactidão o aviso n.º 26 532/2008, publicado no Diário da República, 2.ª Série, n.º 216, de 6 de Novembro de 2008, rectifica-se que, a pág. 45 627, onde se lê «[nome], professor associado,» deve ler-se «[nome], professor associado com agregação,».
 
 28 de Abril de 2009. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

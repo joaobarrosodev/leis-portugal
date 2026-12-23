@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1296/2011
 
-Por ter saído com inexactidão o aviso n.º 14981/2011, publicado no Diário da República, 2.ª série, n.º 143, de 27 de Julho de 2011, rectifica-se que, no n.º 20, onde se lê «Composição do júri de selecção: Fernando Manuel Fernandes Vargues, presidente da Junta de Freguesia, vogais efectivos: Luís Filipe Horta Correia Pereira, adjunto técnico do Comando dos Bombeiros Voluntários de Loulé, e Vera Margarida Vieira Almeida, técnica superior da carreira de técnico superior da Câmara Municipal de Loulé, vogais suplentes: Luís Miguel Rodrigues Encarnação, secretário da Junta de Freguesia de Benafim, que substituirá o presidente do júri nas suas faltas e impedimentos» deve ler-se «Composição do júri de selecção: Fernando Manuel Fernandes Vargues, presidente da Junta de Freguesia, vogais efectivos: Luís Filipe Horta Correia Pereira, adjunto técnico do Comando dos Bombeiros Voluntários de Loulé, que substituirá o presidente do júri na sua falta ou impedimento, e Vera Margarida Vieira Almeida, técnica superior da carreira de técnico superior da Divisão de Gestão de Recursos Humanos e da Qualidade da Câmara Municipal de Loulé».
+Por ter saído com inexactidão o aviso n.º 14981/2011, publicado no Diário da República, 2.ª série, n.º 143, de 27 de Julho de 2011, rectifica-se que, no n.º 20, onde se lê «Composição do júri de selecção: [nome], presidente da Junta de Freguesia, vogais efectivos: [nome], adjunto técnico do Comando dos Bombeiros Voluntários [nome], e [nome], técnica superior da carreira de técnico superior da Câmara Municipal de Loulé, vogais suplentes: [nome], secretário da Junta de Freguesia de Benafim, que substituirá o presidente do júri nas suas faltas e impedimentos» deve ler-se «Composição do júri de selecção: [nome], presidente da Junta de Freguesia, vogais efectivos: [nome], adjunto técnico do Comando dos Bombeiros Voluntários [nome], que substituirá o presidente do júri na sua falta ou impedimento, e [nome], técnica superior da carreira de técnico superior da Divisão de Gestão de Recursos Humanos e da Qualidade da Câmara Municipal de Loulé».
 
 9 de Agosto de 2011. - O Presidente, Fernando Manuel Fernandes Vargues.
 

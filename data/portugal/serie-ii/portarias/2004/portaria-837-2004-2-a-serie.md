@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Portaria n.º 837/2004 (2.ª série)
 
-Portaria n.º 837/2004 (2.ª série). - Mandam os Chefes do Estado-Maior-General das Forças Armadas e do Estado-Maior da Força Aérea, nos termos do artigo 275.º, n.º 2, do Código de Justiça Militar, reconduzir o tenente-general piloto aviador José Augusto Valente de Oliveira Simões no cargo de vogal militar do Supremo Tribunal Militar, para o qual foi nomeado pela [Portaria n.º 997/2002](https://diariodarepublica.pt/dr/detalhe/portaria/997-2002-184698) (2.ª série), de 19 de Junho, publicada no Diário da República, 2.ª série, n.º 151, de 3 de Julho de 2002.
+Portaria n.º 837/2004 (2.ª série). - Mandam os Chefes do Estado-Maior-General das Forças Armadas e do Estado-Maior da Força Aérea, nos termos do artigo 275.º, n.º 2, do Código de Justiça Militar, reconduzir o tenente-general piloto aviador [nome] no cargo de vogal militar do Supremo Tribunal Militar, para o qual foi nomeado pela [Portaria n.º 997/2002](https://diariodarepublica.pt/dr/detalhe/portaria/997-2002-184698) (2.ª série), de 19 de Junho, publicada no Diário da República, 2.ª série, n.º 151, de 3 de Julho de 2002.
 
 A presente portaria produz efeitos a partir de 1 de Julho de 2004. (Não carece de visto do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,16 +102,16 @@ Quadro de Oficiais TABST
 
 Tenente-coronel:
 
-MAJ TABST ADCN 040452-H Henrique Manuel de Oliveira Ferreira IASFA
+MAJ TABST ADCN [número] [nome]
 
-MAJ TABST ADCN 040455-B Artur Agostinho Ferrão de Figueiredo IASFA
+MAJ TABST ADCN [número] [nome]
 
-MAJ TABST Q 012039-B Augusto Manuel Bento da Silva BA6
+MAJ TABST Q [número] [nome] BA6
 
-Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, e o terceiro oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TABST 045237-J António Jorge Lopes de Oliveira, verificada em 29JAN08.
+Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, e o terceiro oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TABST [número] [nome], verificada em 29JAN08.
 
 Contam a antiguidade e os efeitos administrativos desde 29jan08.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18ago.
 
-29 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+29 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Edital n.º 311/2000 (2.ª série) - AP
 
-Edital n.º 311/2000 (2.ª série) - AP. - Alteração ao Plano de Pormenor da Zona Industrial da Cruz de Cristo. - (Alteração de âmbito limitado). - João Manuel Rato Proença, presidente da Câmara Municipal de Borba:
+Edital n.º 311/2000 (2.ª série) - AP. - Alteração ao Plano de Pormenor da Zona Industrial da [nome]. - (Alteração de âmbito limitado). - João Manuel Rato Proença, presidente da Câmara Municipal de Borba:
 
-Torna público, em cumprimento do disposto no n.º 3 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que se encontra patente no Gabinete Técnico, pelo prazo de 60 dias com início a 24 de Julho, uma alteração ao Plano de Pormenor da Zona Industrial da Cruz de Cristo.
+Torna público, em cumprimento do disposto no n.º 3 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que se encontra patente no Gabinete Técnico, pelo prazo de 60 dias com início a 24 de Julho, uma alteração ao Plano de Pormenor da Zona Industrial da [nome].
 
 Durante o período de exposição pública da referida alteração, poderá qualquer munícipe interessado examinar o processo e apresentar as reclamações, sugestões ou observações, por escrito, no local indicado.
 

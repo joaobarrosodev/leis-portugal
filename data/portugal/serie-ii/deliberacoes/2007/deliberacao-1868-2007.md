@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,9 +119,9 @@ d) A direcção e supervisão do Gabinete de Apoio e Informação ao Utente (GAI
 
 e) Supervisão e homologação das respostas às reclamações dos utentes;
 
-f) O presidente do conselho de administração será substituído nas suas faltas e impedimentos pela vogal do conselho de administração Dr.ª Maria da Conceição Chagas Saúde;
+f) O presidente do conselho de administração será substituído nas suas faltas e impedimentos pela vogal do conselho de administração Dr.ª [nome];
 
-II - Na vogal do conselho de administração Dr.ª Maria da Conceição Chagas Saúde:
+II - Na vogal do conselho de administração Dr.ª [nome]:
 
 1 - No âmbito da gestão orçamental e aprovisionamento:
 
@@ -173,7 +175,7 @@ o) Qualificar como acidentes em serviço os sofridos por funcionários e agentes
 
 p) Autorizar a inscrição e participação de funcionários e agentes em estágios, congressos, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes realizadas no País, quando a competência for do conselho de administração, nos termos do despacho n.º 867/2002, do Ministro da Saúde, publicado no Diário da República, 2.ª série, n.º 11, de 14 de Janeiro de 2002.
 
-III - No vogal do conselho de administração Dr. Paulo José Dias Morgado:
+III - No vogal do conselho de administração Dr. [nome]:
 
 1 - Na área de gestão de doentes:
 
@@ -193,7 +195,7 @@ b) Autorizar o processamento dos vencimentos, conforme estabelecido;
 
 c) Supervisionar a elaboração dos mapas de toda a informação periódica referente à prestação de contas junto dos organismos superiores;
 
-IV - No director clínico, Dr. Luís Filipe Ricardo Contente:
+IV - No director clínico, Dr. [nome]:
 
 1 - Na área de gestão de recursos humanos:
 
@@ -215,7 +217,7 @@ g) Autorizar os termos de responsabilidade ao exterior, nomeadamente meios compl
 
 a) Promover junto da comissão de farmácia e terapêutica uma actuação mais eficaz ao nível do controlo da prescrição médica, estabelecendo ou promovendo cada vez mais a introdução de protocolos terapêuticos ao nível dos diferentes serviços;
 
-V - Na enfermeira-directora, Mariana Augusta Mata Santos:
+V - Na enfermeira-directora, [nome]:
 
 1 - Na área de gestão de recursos humanos:
 

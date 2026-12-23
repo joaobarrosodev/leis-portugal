@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,9 +108,9 @@ Cláusula 1.ª
 
 1 - O presente acordo coletivo de entidade empregadora pública, adiante designado por ACEEP, obriga por um lado, o Município de Alcácer do Sal, adiante designado por Entidade Empregadora Pública (EEP) e por outro, a totalidade dos trabalhadores da EEP filiados no STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional no momento do início do processo negocial, bem como, os que se venham a filiar neste sindicato durante o período de vigência do presente ACEEP.
 
-2 - O Município, com sede na Praça Pedro Nunes, 7580-125 Alcácer do Sal, contribuinte n.º 502150319, é, neste ato, representado pela Vice-Presidente, Ana Isabel Paulino Chaves, que também assina como Ana Chaves, conforme Delegação de Competências, atribuída pelo Despacho n.º 054/GAP/2013, de 26 de novembro, e conforme deliberação de Reunião de Câmara, de 12 de dezembro, aprovada por unanimidade.
+2 - O Município, com sede na Praça Pedro Nunes, 7580-125 Alcácer do Sal, contribuinte n.º 502150319, é, neste ato, representado pela Vice-Presidente, Ana Isabel Paulino Chaves, que também assina como [nome], conforme Delegação de Competências, atribuída pelo Despacho n.º 054/GAP/2013, de 26 de novembro, e conforme deliberação de Reunião de Câmara, de 12 de dezembro, aprovada por unanimidade.
 
-3 - O STAL - Sindicato dos Trabalhadores da Administração Local - com sede nacional na Rua D. Luís I, n.º 20-F, 1249-126 Lisboa, contribuinte n.º 500912742, é, neste ato, de acordo com Credencial assinada pelos dirigentes nacionais Francisco José Santos Braz e António Augusto Pires da Conceição, representado pelo senhor José Paulo Caetano Gonçalves, na qualidade de mandatário.
+3 - O STAL - Sindicato dos Trabalhadores da Administração Local - com sede nacional na Rua D. Luís I, n.º 20-F, 1249-126 Lisboa, contribuinte n.º 500912742, é, neste ato, de acordo com Credencial assinada pelos dirigentes nacionais [nome], representado pelo senhor [nome], na qualidade de mandatário.
 
 4 - O presente ACEEP é celebrado ao abrigo do disposto no artigo 343.º n.º 2 do Regime do Contrato de Trabalho em Funções Públicas, adiante designado por RCTFP, aplica-se no âmbito territorial abrangido pela EEP, constituindo um todo orgânico e vinculando, reciprocamente, as partes outorgantes ao seu cumprimento integral.
 
@@ -324,7 +326,7 @@ Pela Associação Sindical:
 
 STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional:
 
-José Paulo Caetano Gonçalves, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
 Depositado em 10 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 235/2015, a fls. 65 do Livro n.º 1.
 

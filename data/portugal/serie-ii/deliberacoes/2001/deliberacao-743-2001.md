@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 743/2001
 
-Deliberação n.º 743/2001. - A firma Merck Sharp & Dohme, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Renitec RPD, liofilizado oral de 2,5 mg, concedida em 9 de Fevereiro de 2000, consubstanciada na autorização com os registos n.os 3097185 e 3097284.
+Deliberação n.º 743/2001. - A firma [nome] & Dohme, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Renitec RPD, liofilizado oral de 2,5 mg, concedida em 9 de Fevereiro de 2000, consubstanciada na autorização com os registos n.os 3097185 e 3097284.
 
 A titular das AIM vem solicitar a sua revogação, uma vez que deixou de comercializar o medicamento Renitec RPD, liofilizado oral de 2,5 mg, nas apresentações blister de 20 unidades e blister de 30 unidades.
 
-Assim, a pedido da sociedade Merck Sharp & Dohme, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Renitec RPD, liofilizado oral de 2,5 mg, consubstanciada nos registos n.os 3097185 e 3097284, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade [nome] & Dohme, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Renitec RPD, liofilizado oral de 2,5 mg, consubstanciada nos registos n.os 3097185 e 3097284, e anular os respectivos registos no INFARMED.
 
 14 de Março de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, vogal - Emília Alves, vogal.

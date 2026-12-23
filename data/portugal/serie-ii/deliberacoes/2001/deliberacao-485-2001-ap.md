@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 485/2001 - AP. - Por deliberação do conselho de administração de 7 de Fevereiro de 2001:
 
-Maria Alice Soares Lopes, assistente graduada de psiquiatria - nomeada definitivamente, precedendo concurso, chefe de serviço hospitalar do quadro de pessoal deste Hospital, ficando exonerada do anterior lugar à data de aceitação da nomeação. Esta nomeação produz efeitos a 1 de Março de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduada de psiquiatria - nomeada definitivamente, precedendo concurso, chefe de serviço hospitalar do quadro de pessoal deste Hospital, ficando exonerada do anterior lugar à data de aceitação da nomeação. Esta nomeação produz efeitos a 1 de Março de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 9 de Fevereiro de 2001. - A Administradora-Delegada, Isabel Tavares Branco.

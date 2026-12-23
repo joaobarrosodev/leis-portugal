@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -206,9 +208,9 @@ c) Promover a articulação e coordenação entre as entidades das administraç�
 
 1.2.6 - Autorizar as deslocações em serviço ao estrangeiro.
 
-2 - Vice-Presidente Ricardo Jorge e Silva Bento
+2 - Vice-Presidente [nome]
 
-2.1 - Substituto legal do Presidente do Conselho Diretivo: Nos termos do n.º 9 do artigo 13.º da Lei Orgânica das CCDR, I. P., o Vice-Presidente Ricardo Jorge e Silva Bento foi designado pelo Presidente para o substituir nas suas faltas e impedimentos.
+2.1 - Substituto legal do Presidente do Conselho Diretivo: Nos termos do n.º 9 do artigo 13.º da Lei Orgânica das CCDR, I. P., o Vice-Presidente [nome] foi designado pelo Presidente para o substituir nas suas faltas e impedimentos.
 
 2.2 - Áreas funcionais adstritas:
 
@@ -254,9 +256,9 @@ b) Coordenação da Gestão do Programa Regional de Ordenamento do Território d
 
 2.3.7 - Representar a CCDR Norte, I. P. no âmbito das matérias, áreas e unidades orgânicas que lhe estejam atribuídas, incluindo na outorga de contratos, protocolos, ou outros instrumentos de idêntica natureza, dos quais não decorram quaisquer compromissos ou apoios financeiros.
 
-2.4 - Suplência: Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente Ricardo Jorge e Silva Bento é substituído, nas suas faltas e impedimentos, pelo Vice-Presidente Pedro Daniel Machado Gomes.
+2.4 - Suplência: Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente [nome] é substituído, nas suas faltas e impedimentos, pelo Vice-Presidente [nome].
 
-3 - Vice-Presidente Pedro Daniel Machado Gomes
+3 - Vice-Presidente [nome]
 
 3.1 - Áreas funcionais adstritas:
 
@@ -386,9 +388,9 @@ e) Determinar as medidas necessárias para a reposição da legalidade quando, p
 
 3.2.14 - Praticar os atos relativos à gestão de Certificados Especiais de Dívida Pública (CEDIC), junto da Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E., incluindo subscrição, gestão, mobilização, resgate e encerramento, bem como a assinatura dos respetivos instrumentos.
 
-3.3 - Suplência: Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente Pedro Daniel Machado Gomes é substituído, nas suas faltas e impedimentos, pelo Vice-Presidente Ricardo Jorge e Silva Bento.
+3.3 - Suplência: Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente [nome] é substituído, nas suas faltas e impedimentos, pelo Vice-Presidente [nome].
 
-4 - Vice-Presidente Paulo Fernando de Sousa Ramalho
+4 - Vice-Presidente [nome]
 
 4.1 - Áreas funcionais adstritas:
 
@@ -414,15 +416,15 @@ c) Unidade de Desenvolvimento Rural, Agroalimentar e Pescas;
 
 4.3.1 - Praticar todos os atos no domínio das seguintes temáticas, no âmbito dos correspondentes regimes jurídicos aplicáveis:
 
-a) Sistema Importante do Património Agrícola Mundial - Património Alimentar do Barroso (SIPAM);
+a) Sistema Importante do Património Agrícola Mundial - Património Alimentar [nome] (SIPAM);
 
 b) Sistema Nacional de Gestão Integrada de Fogos Rurais.
 
 4.4 - Representação: Compete ao Vice-Presidente representar a CCDR Norte, I. P. no âmbito dos processos, matérias, áreas e unidades orgânicas integrados na área funcional que lhe está atribuída, bem como no exercício das competências que lhe sejam delegadas pelo Conselho Diretivo, incluindo a outorga de contratos, protocolos ou outros instrumentos de idêntica natureza, desde que dos mesmos não resultem compromissos ou apoios financeiros.
 
-4.5 - Suplência: Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente Paulo Fernando de Sousa Ramalho é substituído, nas suas faltas e impedimentos, pelo Vice-Presidente Jorge Manuel Salgueiro Mendes.
+4.5 - Suplência: Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente [nome] é substituído, nas suas faltas e impedimentos, pelo Vice-Presidente [nome].
 
-5 - Vice-Presidente Jorge Manuel Salgueiro Mendes
+5 - Vice-Presidente [nome]
 
 5.1 - Áreas funcionais adstritas:
 
@@ -434,9 +436,9 @@ Nos termos do previsto no n.º 7 do artigo 13.º da Lei Orgânica, compete-lhe c
 
 5.3 - Representação: Compete ao Vice-Presidente representar a CCDR Norte, I. P. no âmbito dos processos, matérias, áreas e unidades orgânicas integrados na área funcional que lhe está atribuída, bem como no exercício das competências que lhe sejam delegadas pelo Conselho Diretivo, incluindo a outorga de contratos, protocolos ou outros instrumentos de idêntica natureza, desde que dos mesmos não resultem compromissos ou apoios financeiros.
 
-5.4 - Suplência: Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente Jorge Manuel Salgueiro Mendes é substituído, nas suas faltas e impedimentos, pelo Vice-Presidente Paulo Fernando de Sousa Ramalho.
+5.4 - Suplência: Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente [nome] é substituído, nas suas faltas e impedimentos, pelo Vice-Presidente [nome].
 
-6 - Vice-Presidente Teresa Gabriela Marques Leite
+6 - Vice-Presidente [nome]
 
 6.1 - Áreas funcionais adstritas:
 
@@ -464,9 +466,9 @@ b) Avaliação de impacte ambiental - DIA.
 
 6.4 - Representação: Compete à Vice-Presidente representar a CCDR Norte, I. P. no âmbito dos processos, matérias, áreas e unidades orgânicas integrados na área funcional que lhe está atribuída, bem como no exercício das competências que lhe sejam delegadas pelo Conselho Diretivo, incluindo a outorga de contratos, protocolos ou outros instrumentos de idêntica natureza, desde que dos mesmos não resultem compromissos ou apoios financeiros.
 
-6.5 - Suplência: Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, a Vice-Presidente Teresa Gabriela Marques Leite é substituída, nas suas faltas e impedimentos, pelo Vice-Presidente Pedro Daniel Machado Gomes.
+6.5 - Suplência: Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, a Vice-Presidente [nome] é substituída, nas suas faltas e impedimentos, pelo Vice-Presidente [nome].
 
-7 - Vice-Presidente Rui Manuel Oliveira Costa
+7 - Vice-Presidente [nome]
 
 7.1 - Áreas funcionais adstritas:
 
@@ -488,9 +490,9 @@ Nos termos do previsto no n.º 7 do artigo 13.º da Lei Orgânica, compete-lhe:
 
 7.4 - Representação: Compete ao Vice-Presidente representar a CCDR Norte, I. P. no âmbito dos processos, matérias, áreas e unidades orgânicas integrados na área funcional que lhe está atribuída, bem como no exercício das competências que lhe sejam delegadas pelo Conselho Diretivo, incluindo a outorga de contratos, protocolos ou outros instrumentos de idêntica natureza, desde que dos mesmos não resultem compromissos ou apoios financeiros.
 
-7.5 - Suplência: Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente Rui Manuel Oliveira Costa é substituído, nas suas faltas e impedimentos, pela Vice-Presidente Maria José da Silva Fernandes.
+7.5 - Suplência: Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente [nome] é substituído, nas suas faltas e impedimentos, pela Vice-Presidente [nome].
 
-8 - Vice-Presidente Maria José da Silva Fernandes
+8 - Vice-Presidente [nome]
 
 8.1 - Áreas funcionais adstritas:
 
@@ -502,7 +504,7 @@ Nos termos do previsto no n.º 7 do artigo 13.º da Lei Orgânica, compete-lhe c
 
 8.3 - Representação: Compete à Vice-Presidente representar a CCDR Norte, I. P. no âmbito dos processos, matérias, áreas e unidades orgânicas integrados na área funcional que lhe está atribuída, bem como no exercício das competências que lhe sejam delegadas pelo Conselho Diretivo, incluindo a outorga de contratos, protocolos ou outros instrumentos de idêntica natureza, desde que dos mesmos não resultem compromissos ou apoios financeiros.
 
-8.4 - Suplência: Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, a Vice-Presidente Maria José da Silva Fernandes é substituída, nas suas faltas e impedimentos, pelo Vice-Presidente Rui Manuel Oliveira Costa.
+8.4 - Suplência: Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, a Vice-Presidente [nome] é substituída, nas suas faltas e impedimentos, pelo Vice-Presidente [nome].
 
 Mais foi deliberado pelo Conselho Diretivo:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -215,17 +217,17 @@ c) Afixação no Serviço de Recursos Humanos.
 
 20 - Composição e identificação do júri:
 
-Presidente - Fernando Martinho Ferreira Prada, Enfermeiro Especialista em Enfermagem de Saúde Materna e Obstétrica, - CHULC, E. P. E.
+Presidente - [nome], Enfermeiro Especialista em Enfermagem de Saúde Materna e Obstétrica, - CHULC, E. P. E.
 
 Vogais:
 
-1.º Vogal Efetivo: Celeste Maria Coelho Varela, Enfermeiro Especialista em Enfermagem de Saúde Materna e Obstétrica, - Centro Hospitalar de Setúbal, E. P. E.
+1.º Vogal Efetivo: [nome], Enfermeiro Especialista em Enfermagem de Saúde Materna e Obstétrica, - Centro Hospitalar de Setúbal, E. P. E.
 
-2.º Vogal Efetivo: Elsa Maria Mota de Oliveira Mourão, Enfermeiro Especialista em Enfermagem de Reabilitação - IPOLFG, E. P. E.
+2.º Vogal Efetivo: [nome], Enfermeiro Especialista em Enfermagem de Reabilitação - IPOLFG, E. P. E.
 
-1.º Vogal Suplente: Elsa Maria Amador Carreira Pedroso, Enfermeiro Especialista em Enfermagem de Saúde Infantil e Pediátrica - IPOLFG, E. P. E.
+1.º Vogal Suplente: [nome], Enfermeiro Especialista em Enfermagem de Saúde Infantil e Pediátrica - IPOLFG, E. P. E.
 
-2.º Vogal Suplente: Helena Sofia Azevedo de Oliveira Magalhães, Enfermeiro Gestor - IPOLFG, E. P. E.
+2.º Vogal Suplente: [nome], Enfermeiro Gestor - IPOLFG, E. P. E.
 
 21 - O primeiro vogal efetivo substitui o presidente nas suas faltas e impedimentos, e os vogais efetivos, se necessários, serão substituídos pelos vogais suplentes, pela respetiva ordem.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,6 +101,6 @@ deve ler-se:
 
 «É administrador do devedor Alípio [nome], residente na [morada]»
 
-7 de Junho de 2010. - O Juiz de Direito, Pedro Miguel Silva Rodrigues. - O Oficial de Justiça, Liliana M. A. S. S. Fernandes.
+7 de Junho de 2010. - O Juiz de Direito, [nome]. - O Oficial de Justiça, [nome].
 
 303347806

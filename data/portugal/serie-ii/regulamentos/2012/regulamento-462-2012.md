@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Pessoas que viagem de bicicleta;
 
 Pessoas que viagem a pé, ou com limitações físicas;
 
-Peregrinos de Santiago de Compostela e Fátima (Albergue de Santiago em Parada de Aguiar)
+Peregrinos de [nome] (Albergue de Santiago em Parada de Aguiar)
 
 ###### Artigo 4.º — Exceção
 
@@ -152,7 +154,7 @@ Os visitantes ficam sujeitos ao cumprimento das seguintes condições:
 
 O acesso deverá ser efetuado no período compreendido entre as 15h00 e as 22h00;
 
-Os peregrinos de Santiago de Compostela e Fátima, só poderão pernoitar uma (1) noite, salvo em caso de doença ou outro motivo devidamente justificado;
+Os peregrinos de [nome], só poderão pernoitar uma (1) noite, salvo em caso de doença ou outro motivo devidamente justificado;
 
 Os visitantes não poderão permanecer mais que duas semanas;
 

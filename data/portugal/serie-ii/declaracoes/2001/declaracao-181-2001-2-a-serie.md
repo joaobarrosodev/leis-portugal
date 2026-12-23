@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 181/2001 (2.ª série)
 
-Declaração n.º 181/2001 (2.ª série). - Dada sem efeito a nomeação de Vítor Manuel da Costa Furtado para o lugar de motorista de ligeiros do quadro de pessoal da Secretaria-Geral do ex-Ministério do Equipamento, do Planeamento e da Administração do Território, publicada no Diário da República, 2.ª série, n.º 113, de 16 de Maio de 2001, por ter desistido do lugar.
+Declaração n.º 181/2001 (2.ª série). - Dada sem efeito a nomeação de [nome] para o lugar de motorista de ligeiros do quadro de pessoal da Secretaria-Geral do ex-Ministério do Equipamento, do Planeamento e da Administração do Território, publicada no Diário da República, 2.ª série, n.º 113, de 16 de Maio de 2001, por ter desistido do lugar.
 
 21 de Maio de 2001. - O Secretário-Geral, Fernando Almodôvar.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1982/2001 - AP. - Por deliberação do conselho de administração de 4 de Outubro de 2001:
 
-Armindo José Morais Dinis, Justina Matilde Carvalho Nazário, Lucinda Maria Oliveira Pacheco, Maria Eduarda Marques Pereira Rocha, Maria Conceição Loureiro Pereira, Sílvia Manuela Lemos Matos e Maria Dores Pires Delgado, enfermeiros do serviço da unidade de cuidados intensivos polivalentes (UCIP) - autorizada a prorrogação do horário acrescido (quarenta e duas horas semanais) por um período de três meses com início em 1 de Outubro de 2001.
+[nome], [nome], [nome], [nome], [nome], [nome], enfermeiros do serviço da unidade de cuidados intensivos polivalentes (UCIP) - autorizada a prorrogação do horário acrescido (quarenta e duas horas semanais) por um período de três meses com início em 1 de Outubro de 2001.
 
 17 de Outubro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

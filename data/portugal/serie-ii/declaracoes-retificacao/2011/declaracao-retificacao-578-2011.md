@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3153883:por
 title: Declaração de Rectificação n.º 578/2011
 short_title: null
-summary: Rectifica o júri de reconhecimento de habilitações estrangeiras ao nível de mestrado requerido pelo licenciado Pedro
-  Miguel Gonçalves Lima Cascada
+summary: Rectifica o júri de reconhecimento de habilitações estrangeiras ao nível de mestrado requerido pelo licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 578/2011
 
-Por ter saído com inexactidão a publicação do júri de reconhecimento de habilitações estrangeiras ao nível de mestrado requerido pelo licenciado Pedro Miguel Gonçalves Lima Cascada, referente ao despacho n.º 3555/2011, publicado no Diário da República, 2.ª série, n.º 37, de 22 de Fevereiro de 2011, rectifica-se que onde se lê «Doutor Tiago André Gonçalves Félix de Oliveira, Assistente Convidado do Instituto Superior de Estatística e Gestão de Informação da Universidade Nova de Lisboa.» deve ler-se «Doutor Tiago André Gonçalves Félix de Oliveira, professor auxiliar convidado do Instituto Superior de Estatística e Gestão de Informação da Universidade Nova de Lisboa.»
+Por ter saído com inexactidão a publicação do júri de reconhecimento de habilitações estrangeiras ao nível de mestrado requerido pelo licenciado [nome], referente ao despacho n.º 3555/2011, publicado no Diário da República, 2.ª série, n.º 37, de 22 de Fevereiro de 2011, rectifica-se que onde se lê «Doutor [nome], Assistente Convidado do Instituto Superior de Estatística e Gestão de Informação da Universidade Nova de Lisboa.» deve ler-se «Doutor [nome], professor auxiliar convidado do Instituto Superior de Estatística e Gestão de Informação da Universidade Nova de Lisboa.»
 
 15 de Março de 2011. - A Directora, Maria Carlos Ferreira.
 

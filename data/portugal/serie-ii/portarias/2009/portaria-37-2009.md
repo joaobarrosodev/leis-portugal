@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,97 +93,97 @@ Manda o Governo, pelo Ministro da Administração Interna, ao abrigo do disposto
 
 Infantaria
 
-Tenente 1980995, Adriano Ferreira da Rocha.
+Tenente [número], [nome].
 
-Tenente 1980980, Vítor Martins Salgueiro.
+Tenente [número], [nome].
 
-Tenente 1980955, José Arlindo Varela Pereira.
+Tenente [número], [nome].
 
-Tenente 1980972, Ricardo Jorge Ribeiro Henriques.
+Tenente [número], [nome].
 
-Tenente 1970314, Paulo Jorge Gonçalves Gomes.
+Tenente [número], [nome].
 
-Tenente 1980957, Jorge Manuel Coelho Guerra.
+Tenente [número], [nome].
 
-Tenente 1980983, Nuno Miguel Oliveira Simões.
+Tenente [número], [nome].
 
-Tenente 1980951, Hélder Romeu Serra Oliveira.
+Tenente [número], [nome].
 
-Tenente 1980960, João Paulo Gonçalves dos Santos.
+Tenente [número], [nome].
 
-Tenente 1980971, Adérito Grazina Rodrigues.
+Tenente [número], [nome].
 
-Tenente 1980954, Tiago Lourenço Lopes.
+Tenente [número], [nome].
 
-Tenente 1980975, Bruno Daniel Batalha Fernandes.
+Tenente [número], [nome].
 
-Tenente 1980991, Gonçalo Filipe Pedrosa Silva Amado.
+Tenente [número], [nome].
 
-Tenente 1970334, João Manuel Sena Janeiro.
+Tenente [número], [nome] Janeiro.
 
-Tenente 1980969, João Ricardo Campos Marques.
+Tenente [número], [nome].
 
-Tenente 1980973, Carlos Manuel Neves Bengala.
+Tenente [número], [nome].
 
-Tenente 1980986, Paulo Miguel dos Santos Gonçalves.
+Tenente [número], [nome].
 
-Tenente 1980966, José Carlos Fulgêncio Delgadinho.
+Tenente [número], [nome].
 
-Tenente 1980968, Licínio Branco Nunes.
+Tenente [número], [nome].
 
-Tenente 1980992, Miguel Correia da Silva.
+Tenente [número], [nome].
 
-Tenente 1980963, Márcio Ribeiro Nunes.
+Tenente [número], [nome].
 
-Tenente 1980979, João Miguel de Almeida Madaleno.
+Tenente [número], [nome].
 
-Tenente 1980965, Luís Miguel da Costa Garcia.
+Tenente [número], [nome].
 
-Tenente 1980974, Paulo Jorge Teixeira Lopes Delgado.
+Tenente [número], [nome].
 
-Tenente 1970316, Nuno Miguel Janeiro Rodrigues.
+Tenente [número], [nome].
 
-Tenente 1980978, Dário da Silva Tomé Madeira.
+Tenente [número], [nome].
 
-Tenente 1980982, Vítor Jorge Francisco Correia.
+Tenente [número], [nome].
 
 Cavalaria
 
-Tenente 1980950, Pedro Miguel Pereira Pinto.
+Tenente [número], [nome].
 
-Tenente 1970319, Pedro Nuno Brites Teixeira.
+Tenente [número], [nome].
 
-Tenente 1980959, José Eduardo Lopes Caeiro.
+Tenente [número], [nome].
 
-Tenente 1970331, Lucília de Jesus Mendes da Silva.
+Tenente [número], [nome].
 
-Tenente 1980956, Luís Paliotes Fera.
+Tenente [número], [nome].
 
-Tenente 1970322, Tiago Alexandre Luzio Duarte.
+Tenente [número], [nome].
 
-Tenente 1970318, Nuno Alexandre Gonçalves Santos.
+Tenente [número], [nome].
 
-Tenente 1980953, Jorge Miguel Sanches e Silva.
+Tenente [número], [nome].
 
 Administração militar
 
-Tenente 1980967, Miguel Ângelo Reis Amorim.
+Tenente [número], [nome].
 
-Tenente 1980970, Duarte Miguel Nunes Freire.
+Tenente [número], [nome].
 
-Tenente 1980988, Lídia de Jesus Janeiro Magalhães.
+Tenente [número], [nome] Janeiro Magalhães.
 
-Tenente 1980964, Miguel Filipe dos Santos Sousa Reis.
+Tenente [número], [nome].
 
 Quadro técnico de pessoal e secretariado
 
-Tenente 1870161, Jorge Manuel Nunes Farinha.
+Tenente [número], [nome].
 
-Tenente 1910449, Francisco Luís Claré Caeiro.
+Tenente [número], [nome].
 
-Tenente 1870545, Victor Manuel dos Santos Pinto.
+Tenente [número], [nome].
 
-Tenente 1890455, João Carlos Maia dos Santos Graça.
+Tenente [número], [nome].
 
 Estes oficiais contam a antiguidade relativa ao posto de capitão desde 1 de Outubro de 2008, data em que reuniram as condições de promoção previstas na alínea a) do n.º 1 do artigo 125.º, sendo-lhes devidos os vencimentos do novo posto desde a mesma data, nos termos do n.º 2 do artigo 133.º do referido Estatuto dos Militares da Guarda Nacional Republicana.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2287/2002 - AP. - Por deliberação de 4 de Setembro de 2002 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo:
 
-Helena Cristina Alves Santos Domingos, enfermeira - autorizada a transferência do quadro de pessoal dos Hospitais da Universidade de Coimbra para o quadro de pessoal do Hospital de Garcia de Orta, com efeitos desde 7 de Outubro de 2002.
+[nome], enfermeira - autorizada a transferência do quadro de pessoal dos Hospitais da Universidade de Coimbra para o quadro de pessoal do Hospital de Garcia de Orta, com efeitos desde 7 de Outubro de 2002.
 
 8 de Novembro de 2002. - A Directora de Serviços de Gestão de Recursos Humanos, Maria Helena Filipe.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -807,29 +809,29 @@ A bibliografia (ou lista de referências) será apresentada de acordo com a norm
 
 5.1 - Livro/monografia (no todo)
 
-KOTLER, Philip - Marketing para o Século XXI. Trad. Saul Barata. 2.ª ed. Lisboa: Editorial Presença, 2001. 279 p. (Novos Gestores; 7). Título original: Kotler on Marketing - How to create, win and dominate markets. ISBN 972-23-2585-X.
+KOTLER, Philip - Marketing para o Século XXI. Trad. [nome]. 2.ª ed. Lisboa: Editorial Presença, 2001. 279 p. (Novos Gestores; 7). Título original: Kotler on Marketing - How to create, win and dominate markets. ISBN 972-23-2585-X.
 
 5.2 - Livro/monografia (parte)
 
-ALCOBIA, Paulo - Atitudes e satisfação no trabalho. In FERREIRA, J. M. Carvalho; NEVES, José; CAETANO, António, coord. - Manual de Psicossociologia das Organizações. Lisboa: Mc Graw-Hill de Portugal, 2001. 357 p. ISBN 972-773-105-8. Cap. 10, p. 281-306.
+ALCOBIA, Paulo - Atitudes e satisfação no trabalho. [nome], [nome]; NEVES, José; CAETANO, António, coord. - Manual de Psicossociologia das Organizações. Lisboa: Mc Graw-Hill de Portugal, 2001. 357 p. ISBN 972-773-105-8. Cap. 10, p. 281-306.
 
 5.3 - Dissertações/teses
 
-SOUSA, Elisabeth Regina da Cruz - Agroindústria, competitividade e desenvolvimento regional. Salvador: Universidade Federal da Bahia, 1998. 280 f. Tese de Doutoramento em Administração (policopiada).
+SOUSA, [nome] - Agroindústria, competitividade e desenvolvimento regional. Salvador: Universidade Federal da Bahia, 1998. 280 f. Tese de Doutoramento em Administração (policopiada).
 
 5.4 - Publicações periódicas (artigos de revistas científicas e jornais)
 
-SILVEIRINHA, Maria João - O Euro e a construção europeia: representações na imprensa portuguesa.Média & Jornalismo. Coimbra: Centro de Investigação Média e Jornalismo. ISSN 3-456784. Ano 4, n.º 6 (Maio 2006), p. 61-82.
+SILVEIRINHA, [nome] - O Euro e a construção europeia: representações na imprensa portuguesa.Média & Jornalismo. Coimbra: Centro de Investigação Média e Jornalismo. ISSN 3-456784. Ano 4, n.º 6 (Maio 2006), p. 61-82.
 
 5.5 - Trabalhos publicados em atas de congressos /encontros científicos
 
-POLKE, Ana Maria Athayde; MOREIRA, Geraldo Targino - Informação e transferência de tecnologia: resultados preliminares de um estudo de caso. In CONGRESSO LATINO-AMERICANO DE BIBLIOTECONOMIA E DOCUMENTAÇÃO, 2, Belo Horizonte, 1994 - Actas. Belo Horizonte: ABMG, 1995. p. 45-52.
+POLKE, [nome]; MOREIRA, [nome] - Informação e transferência de tecnologia: resultados preliminares de um estudo de caso. In CONGRESSO LATINO-AMERICANO DE BIBLIOTECONOMIA E DOCUMENTAÇÃO, 2, [nome], 1994 - Actas. [nome]: ABMG, 1995. p. 45-52.
 
 5.6 - Documentos eletrónicos (Internet)
 
 5.6.1 - Livro/monografia (no todo)
 
-RUBIO LINIERS, Maria Cruz - Bibliometría y Ciencias Sociales [Em linha]. Barcelona: Instituto de Sociología, 1997, actual. 13 Ago. 2002. [Consult. 25 Mar. 2006]. Disponível em WWW:http://clio.rediris.es/ articulos/bibliometria.htm
+RUBIO LINIERS, [nome] - Bibliometría y Ciencias Sociales [Em linha]. Barcelona: Instituto de Sociología, 1997, actual. 13 Ago. 2002. [Consult. 25 Mar. 2006]. Disponível em WWW:http://clio.rediris.es/ articulos/bibliometria.htm
 
 5.6.2 - Livro/monografia (parte)
 
@@ -849,13 +851,13 @@ Fordham, M. (2003). A criança como indivíduo (M. Rosas, trad.). São Paulo: Cu
 
 Institute of Financial Education (1982). Managing personal funds. Chicago: Midwestern.
 
-Sansone, C. & Harackewics, J.M. (Eds.). (2000). Intrinsic and extrinsic motivation: The search for optimal motivation and performance. San Diego, CA: Academic Press.
+Sansone, C. & Harackewics, J.M. (Eds.). (2000). Intrinsic and extrinsic motivation: The search for optimal motivation and performance. [nome], CA: Academic Press.
 
 6.2 - Livro/monografia (parte)
 
 Bergeret, J. (1981). Aspects économiques du comportement d'addiction. In M. Bandelier (Org.) (data), Le psychanaliste à l'écoute du toxicomane (pp. 9-25). Paris: Dunod.
 
-Freud, S. (1976). O id e o ego. In Edição standard das obras psicológicas completas de Sgmund Freud (J. Salomão, trad., Vol. 19, pp. 13-83). Rio de Janeiro: Imago. (Trabalho original publicado em 1923).
+[nome], S. (1976). O id e o ego. In Edição standard das obras psicológicas completas de [nome] ([nome], trad., Vol. 19, pp. 13-83). Rio de Janeiro: Imago. (Trabalho original publicado em 1923).
 
 6.3 - Publicações periódicas (artigos de revistas científicas)
 
@@ -873,7 +875,7 @@ National Research Council (2001). Nutrient requirements of dairy cattle (7th ed.
 
 Mann, M. A. (2005, September). The formation and development of individual and ethnic identity. The American Journal of Psychoanalysis, 66 (3), 211-224. Retrieved from http://www.springerlink.comw10077.dotlib.com.br/content/uv84215120031746/fullt ext.pdf
 
-(1) Considerando que o modo de apresentar a Bibliografia (ou Referências) está relacionada com o sistema de citação adotado no corpo do trabalho, a NP 405-1 recomenda, caso o sistema escolhido seja o autor-data, apresentar a bibliografia também no estilo autor-data. Exemplo: KOTLER, Philip (2001) - Marketing para o Século XXI. Trad. Saul Barata. 2.ª ed. Lisboa: Editorial Presença. 279 p. (Novos Gestores; 7). Título original: Kotler on Marketing - How to create, win and dominate markets. ISBN 972-23-2585-X.
+(1) Considerando que o modo de apresentar a Bibliografia (ou Referências) está relacionada com o sistema de citação adotado no corpo do trabalho, a NP 405-1 recomenda, caso o sistema escolhido seja o autor-data, apresentar a bibliografia também no estilo autor-data. Exemplo: KOTLER, Philip (2001) - Marketing para o Século XXI. Trad. [nome]. 2.ª ed. Lisboa: Editorial Presença. 279 p. (Novos Gestores; 7). Título original: Kotler on Marketing - How to create, win and dominate markets. ISBN 972-23-2585-X.
 
 ## ANEXO II — Modelo para o Anúncio das Provas Públicas
 

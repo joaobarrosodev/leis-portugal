@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1667,7 +1669,7 @@ Anexo IV: Fundamentação Económica e Financeira das Taxas e Tarifas previstas 
 
 Valores limite de emissão para águas residuais industriais
 
-(De acordo com o Regulamento de Exploração das Águas do Ave, S. A.)
+(De acordo com o Regulamento de Exploração das [nome], S. A.)
 
 Tabela 1 - Valores limite de emissão (VLE) de parâmetros em águas residuais
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ E não somente aquelas que discutem, ordenam, governam os mais audazes propósit
 
 Porque as pessoas ... também aquelas cujo nome não conhecemos, cuja história ou destino se desenrola silenciosamente em nosso redor, cujo jornal ainda não descortinou, nos oferecem exemplos vivos de bravura e de saber viver. Essas pessoas influenciam-nos. Sem dúvida! Porque os seus feitos igualmente nos entusiasmam.
 
-"Há pessoas que lutam um dia e são boas; há outras que lutam um ano e são melhores. Há as que lutam muitos anos e são muito boas, mas, há as que lutam a vida toda e essas são imprescindíveis." (Bertold Brecht).
+"Há pessoas que lutam um dia e são boas; há outras que lutam um ano e são melhores. Há as que lutam muitos anos e são muito boas, mas, há as que lutam a vida toda e essas são imprescindíveis." ([nome]).
 
 A essas pessoas sem excepção que, de alguma forma, persistem em colorir a história da nossa cidade, dirigimos o prémio mourense do ano.
 
@@ -172,4 +174,4 @@ A entrega do prémio e do respectivo diploma será efectuada no jantar de Natal 
 
 1 - As eventuais lacunas identificadas no presente Regulamento serão integradas por deliberação da Assembleia de Freguesia de Santo Agostinho, podendo o mesmo ser alterado por decisão deste órgão, após proposta pela respectiva Junta de Freguesia.
 
-18 de Agosto de 2004. - O Tesoureiro da Junta, Rui Miguel Costa Apolinário.
+18 de Agosto de 2004. - O Tesoureiro da Junta, [nome].

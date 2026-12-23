@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,22 +86,22 @@ validation:
 
 Deliberação n.º 6/2000 - AP. - Por deliberação do conselho de administração de 21 de Outubro de 1999:
 
-Maria Otília Martins Lazzara - nomeada enfermeira especialista, área de enfermagem de saúde materna e obstétrica, escalão 7, por urgente conveniência de serviço, com efeitos a 21 de Outubro de 1999.
+[nome] - nomeada enfermeira especialista, área de enfermagem de saúde materna e obstétrica, escalão 7, por urgente conveniência de serviço, com efeitos a 21 de Outubro de 1999.
 
-Maria Glória Moreira Sá - nomeada enfermeira especialista, área de enfermagem de saúde materna e obstétrica, escalão 1, por urgente conveniência de serviço, com efeitos a 2 de Novembro de 1999.
+[nome] - nomeada enfermeira especialista, área de enfermagem de saúde materna e obstétrica, escalão 1, por urgente conveniência de serviço, com efeitos a 2 de Novembro de 1999.
 
-Margarida Maria Bolota Belchior - nomeada enfermeira especialista, área de enfermagem de saúde materna e obstétrica, escalão 1, por urgente conveniência de serviço, com efeitos a 15 de Novembro de 1999.
+[nome] - nomeada enfermeira especialista, área de enfermagem de saúde materna e obstétrica, escalão 1, por urgente conveniência de serviço, com efeitos a 15 de Novembro de 1999.
 
-Maria Jesus Morais Domingues - nomeada enfermeira especialista, área de enfermagem de saúde materna e obstétrica, escalão 5, por urgente conveniência de serviço, com efeitos a 15 de Novembro de 1999.
+[nome] - nomeada enfermeira especialista, área de enfermagem de saúde materna e obstétrica, escalão 5, por urgente conveniência de serviço, com efeitos a 15 de Novembro de 1999.
 
-António Armando Costa Sousa - nomeado enfermeiro especialista, área de enfermagem médico-cirúrgica, escalão 7, por urgente conveniência de serviço, com efeitos a 21 de Outubro de 1999.
+[nome] - nomeado enfermeiro especialista, área de enfermagem médico-cirúrgica, escalão 7, por urgente conveniência de serviço, com efeitos a 21 de Outubro de 1999.
 
-Maria do Carmo Rodrigues Moura Rocha - nomeada enfermeira especialista, área de saúde infantil e pediátrica, escalão 2, por urgente conveniência de serviço, com efeitos a 21 de Outubro de 1999.
+[nome] - nomeada enfermeira especialista, área de saúde infantil e pediátrica, escalão 2, por urgente conveniência de serviço, com efeitos a 21 de Outubro de 1999.
 
-Tina Cidália Pinto da Silva Almeida - nomeada enfermeira especialista, área de saúde infantil e pediátrica, escalão 1, por urgente conveniência de serviço, com efeitos a 21 de Outubro de 1999.
+[nome] - nomeada enfermeira especialista, área de saúde infantil e pediátrica, escalão 1, por urgente conveniência de serviço, com efeitos a 21 de Outubro de 1999.
 
-Maria Paula Barroso Vilas Boas Miranda - nomeada enfermeira especialista, área de saúde infantil e pediátrica, escalão 1, por urgente conveniência de serviço, com efeitos a 2 de Novembro de 1999.
+[nome] - nomeada enfermeira especialista, área de saúde infantil e pediátrica, escalão 1, por urgente conveniência de serviço, com efeitos a 2 de Novembro de 1999.
 
-Paula Cristina Malheiro dos Santos - nomeada enfermeira especialista, área de saúde infantil e pediátrica, escalão 1, por urgente conveniência de serviço, com efeitos a 2 de Novembro de 1999. (Não carecem de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada enfermeira especialista, área de saúde infantil e pediátrica, escalão 1, por urgente conveniência de serviço, com efeitos a 2 de Novembro de 1999. (Não carecem de fiscalização prévia do Tribunal de Contas.)
 
 18 de Novembro de 1999. - O Presidente do Conselho de Administração, António Joaquim Sousa e Silva.

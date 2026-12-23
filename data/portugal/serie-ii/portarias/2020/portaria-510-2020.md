@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Tendo em vista a necessidade de proteger o sítio, são fixadas restrições.
 
 A classificação do Castro do Castroeiro reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva, e à sua importância do ponto de vista da investigação histórica ou científica.
 
-A zona especial de proteção (ZEP) tem em consideração a implantação destacada do sítio e a sua relação privilegiada com a envolvente e com a vizinha Estação Rupestre de Campelo, situada a norte.
+A zona especial de proteção (ZEP) tem em consideração a implantação destacada do sítio e a sua relação privilegiada com a envolvente e com a vizinha Estação [nome], situada a norte.
 
 A sua fixação visa salvaguardar o sítio no seu contexto global, garantindo a conservação das perspetivas de contemplação existentes.
 

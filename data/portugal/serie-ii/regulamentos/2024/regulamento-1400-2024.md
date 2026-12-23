@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,7 +154,7 @@ c) Estudantes de cursos de mestrado ou de doutoramento que já tenham completado
 
 2 - Enquanto Mentores, cabe aos estudantes disponibilizarem uma parte do seu tempo a promover a integração social e académica de estudantes de 1.º e de 2.º ciclos (Mentorandos), que ingressem pela primeira vez no Iscte, promovendo desse modo o sucesso escolar e contribuindo para a redução da percentagem de abandono universitário, no âmbito de uma cultura de intervenção e de responsabilidade social e solidária.
 
-3 - Cada Mentor pode acompanhar até três Mentorandos.
+3 - [nome] pode acompanhar até três Mentorandos.
 
 ###### Artigo 5.º — Prémio de Mentoria
 
@@ -176,7 +178,7 @@ e) Tenham exercido as atividades de Mentoria que lhe tenham sido atribuídas no 
 
 1 - O Prémio tem um valor pecuniário de 400€ (quatrocentos euros).
 
-2 - O valor pecuniário referido no número anterior é majorado em 100€ (cem euros) sempre que o estudante Mentor tenha comprovadamente colaborado em atividades de formação de novos mentores, realizadas no âmbito da Unidade Curricular Buddy Mentoring assegurando, pelo menos, uma sessão de formação.
+2 - O valor pecuniário referido no número anterior é majorado em 100€ (cem euros) sempre que o estudante [nome] tenha comprovadamente colaborado em atividades de formação de novos mentores, realizadas no âmbito da Unidade Curricular Buddy Mentoring assegurando, pelo menos, uma sessão de formação.
 
 3 - Aos estudantes mentores são igualmente atribuídas Menções Honrosas.
 

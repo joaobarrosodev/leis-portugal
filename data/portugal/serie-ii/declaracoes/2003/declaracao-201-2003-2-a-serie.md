@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 201/2003 (2.ª série)
 
-Declaração n.º 201/2003 (2.ª série). - Para os devidos efeitos se declara que o deputado António Alfredo Delgado da Silva Preto, eleito pela Assembleia da República para o Conselho Superior do Ministério Público, nos termos da alínea h) do artigo 163.º da Constituição da República Portuguesa e da alínea f) do n.º 2 do artigo 15.º da [Lei n.º 60/98](https://diariodarepublica.pt/dr/detalhe/lei/60-1998-448680), de 27 de Agosto, renunciou àquele cargo.
+Declaração n.º 201/2003 (2.ª série). - Para os devidos efeitos se declara que o deputado [nome], eleito pela Assembleia da República para o Conselho Superior do Ministério Público, nos termos da alínea h) do artigo 163.º da Constituição da República Portuguesa e da alínea f) do n.º 2 do artigo 15.º da [Lei n.º 60/98](https://diariodarepublica.pt/dr/detalhe/lei/60-1998-448680), de 27 de Agosto, renunciou àquele cargo.
 
 27 de Maio de 2003. - A Secretária-Geral, Isabel Corte-Real.

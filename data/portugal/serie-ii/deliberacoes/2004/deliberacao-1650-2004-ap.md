@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1650/2004 - AP. - Por deliberação do conselho de administração de 25 de Maio de 2004:
 
-Maria Inês Gonçalves Pereira Leite Fernandes, assistente de cirurgia geral - nomeada directora do Serviço de Urgência, com efeitos a partir de 1 de Junho de 2004.
+[nome], assistente de cirurgia geral - nomeada directora do Serviço de Urgência, com efeitos a partir de 1 de Junho de 2004.
 
-José Manuel Guimarães Dinis, assistente graduado de pediatria - nomeado director do Serviço de Pediatria/Neonatologia, com efeitos a partir de 1 de Junho de 2004.
+[nome], assistente graduado de pediatria - nomeado director do Serviço de Pediatria/Neonatologia, com efeitos a partir de 1 de Junho de 2004.
 
 28 de Junho de 2004. - O Administrador Executivo, Carlos Oliveira.

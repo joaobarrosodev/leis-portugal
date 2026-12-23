@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,14 +87,14 @@ validation:
 
 Manda S. Ex.ª o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 09-12-2008, nos termos da alínea a) do n.º. 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Alferes a seguir mencionados:
 
-ALF RC NIM 13596696 Cláudia Daniela Magalhães Rocha - UnAp/EME;
+ALF RC NIM [número] [nome] - UnAp/EME;
 
-ALF RC NIM 00227997 Pedro Filipe da Silva Carvalho - UnAp/EME;
+ALF RC NIM [número] [nome] - UnAp/EME;
 
-ALF RC NIM 07031399 Ângela Patrícia dos Santos Porta Gaita Dias - IMPE;
+ALF RC NIM [número] [nome] - IMPE;
 
-ALF RC NIM 02008698 Susana Alice Carvalho de Sena - IMPE;
+ALF RC NIM [número] [nome] - IMPE;
 
-ALF RC NIM 03818797 António Miguel dos Santos Oliveira - UnAp/Cmd Pess.
+ALF RC NIM [número] [nome] - UnAp/Cmd Pess.
 
-30 de Dezembro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+30 de Dezembro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

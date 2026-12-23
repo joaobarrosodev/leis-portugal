@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,19 +128,19 @@ Este Plano foi registado em 30 de Janeiro de 2006 com o n.º 03.10.11.00/01-06.P
 
 Acta n.º 05/2005
 
-Ao 1.º dia do mês de Julho de ano de 2005, pelas 21 horas e 30 minutos, realizou-se no Salão Nobre dos Paços do Concelho da Nazaré uma sessão extraordinária da sua Assembleia Municipal, presidida pelo Dr. Mário Sales Sousinha e secretariada por Hélder Júlio Marques Almeida Ferreira e Herculano Oliveira Nascimento.
+Ao 1.º dia do mês de Julho de ano de 2005, pelas 21 horas e 30 minutos, realizou-se no Salão Nobre dos Paços do Concelho da Nazaré uma sessão extraordinária da sua Assembleia Municipal, presidida pelo Dr. [nome] e secretariada por [nome].
 
-Aberta a sessão e antes de dar início à ordem de trabalhos, o presidente da mesa leu os pedidos de suspensão de mandato dos seguintes membros: Frederico Caneco Martins, Daniel Carvalho Ramos e Dr. Nélson Luís Ferreira Bravo, da Coligação Democrática Unitária, Partido Socialista e Partido Social-Democrata, respectivamente, por um período de 10 dias.
+Aberta a sessão e antes de dar início à ordem de trabalhos, o presidente da mesa leu os pedidos de suspensão de mandato dos seguintes membros: [nome], [nome] e Dr. [nome], da Coligação Democrática Unitária, Partido Socialista e Partido Social-Democrata, respectivamente, por um período de 10 dias.
 
-O líder de bancada do Partido Socialista indicou para substituição Daniel Vieira Meco e o líder de bancada do Partido Social Democrata indicou para substituição Maria Filomena Sousa Fadigas, que, convidados a ocupar os seus lugares, aceitaram.
+O líder de bancada do Partido Socialista indicou para substituição [nome] e o líder de bancada do Partido Social Democrata indicou para substituição [nome], que, convidados a ocupar os seus lugares, aceitaram.
 
-Compareceram pois a esta sessão, além dos membros da mesa, Luís Miguel Ferreira Benavente, Mário Nélson Teixeira Costa, António Bruno Laborinho Vidal, Mário Gaspar Grácio, Mário José Codinha Antunes Barroso, Joaquim António Carmino Rodrigues, Dr.ª Sandra Cristina Filipe Figueiredo, Maria Eduarda Conceição Veríssimo Ramalho Ledesma, Américo João Prazeres Vigia Matias, Ana Maria Balbino Pais da Silva Meco, Fernando João Bela Moreira de Lima, António Freitas Brasileiro, Arménio Sanches Varela, Maria Filomena de Sousa Fadigas, Daniel Vieira Meco, Mário José Santos Carvide, António Gordinho Trindade e Abílio Rodrigues Romão.
+Compareceram pois a esta sessão, além dos membros da mesa, [nome], [nome], [nome], [nome], [nome], [nome], Dr.ª [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome].
 
-Não compareceram Jorge Humberto Bela Moreira de Lima e Edmundo Bandeira Eustáquio.
+Não compareceram [nome].
 
-Estiveram também presentes os seguintes membros da Câmara Municipal: presidente engenheiro Jorge Codinha Antunes Barroso, bem como os vereadores Isabel Maria Batalha Vigia Polaco d'Almeida, engenheiro Reinaldo José Rocha da Silva, Carlos Alberto de Jesus Matias, engenheira Maria Teresa Tereso Boleixa e Ramiro dos Santos Marujo.
+Estiveram também presentes os seguintes membros da Câmara Municipal: presidente engenheiro [nome], bem como os vereadores [nome], engenheiro [nome], [nome], engenheira [nome].
 
-O vereador Dr. Júlio Rodrigues Faustino não compareceu por estar em reunião ao serviço do município.
+O vereador Dr. [nome] não compareceu por estar em reunião ao serviço do município.
 
 Ordem do dia
 
@@ -152,7 +154,7 @@ Usou da palavra o presidente da Câmara, informando que o traçado do IC 9 está
 
 Não existindo mais intervenções, o presidente da mesa colocou o assunto à votação, tendo sido deliberado, por unanimidade, aprovar.
 
-Entrou na sala Mário Grácio.
+Entrou na sala [nome].
 
 Aprovação da minuta da acta ou de partes da mesma,
 
@@ -160,7 +162,7 @@ se a assembleia assim o determinar
 
 Tendo sido elaborada a acta em minuta, foi a mesma lida e posta à votação, tendo sido aprovada por unanimidade.
 
-E não havendo mais nada a tratar, foi pelo presidente da mesa encerrada a sessão, sendo 22 horas, pelo que, de tudo para constar, se lavrou a presente acta, que eu, Carlos José de Paiva Mendes, assistente administrativo especialista, redigi, e depois de lida e aprovada, vai ser devidamente assinada.
+E não havendo mais nada a tratar, foi pelo presidente da mesa encerrada a sessão, sendo 22 horas, pelo que, de tudo para constar, se lavrou a presente acta, que eu, [nome], assistente administrativo especialista, redigi, e depois de lida e aprovada, vai ser devidamente assinada.
 
 Regulamento
 

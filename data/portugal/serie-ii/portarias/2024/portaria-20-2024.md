@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836524301:por
 title: Portaria n.º 20/2024
 short_title: null
-summary: Louva e concede a Medalha de Serviços Distintos - grau ouro ao Vice-Almirante João Luís Rodrigues Dores Aresta
+summary: Louva e concede a Medalha de Serviços Distintos - grau ouro ao Vice-Almirante [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Louvo por proposta do Secretário de Estado da Defesa Nacional o 22079, Vice-Almirante João Luís Rodrigues Dores Aresta pela forma notável, extraordinariamente competente e exemplar como desenvolveu nos últimos dois anos o exercício do exigente cargo de diretor-geral da Autoridade Marítima e Comandante-Geral da Polícia Marítima.
 
-Profundo conhecedor das realidades que caracterizam as Forças Armadas e, em particular, a Autoridade Marítima Nacional, o Vice-Almirante Dores Aresta demonstrou a excelência das suas reconhecidas qualidades pessoais de ponderação, inteligência, capacidade de liderança e inabalável preocupação de bem servir o País, atributos que tive a oportunidade de constatar e que considero um imperativo de elementar justiça manifestar publicamente. No desempenho das importantes funções que lhe foram confiadas, o Vice-Almirante Dores Aresta confirmou as excelentes qualidades profissionais que vem revelando ao longo de uma longa e prestigiada carreira militar, contribuindo com a sua ação firme e determinada, face à conjuntura atual, para a consecução dos objetivos da Defesa Nacional, através da procura de soluções assentes na simplificação de estruturas organizativas, na racionalização de recursos e no incremento da coordenação interna e de cooperação e colaboração externas. Fê-lo muito em especial tirando proveito da complementaridade intrínseca entre as estruturas e meios da Marinha com os órgãos e serviços da Direção-Geral da Autoridade Marítima e da Polícia Marítima, promovendo a sua ação coordenada no âmbito do Sistema de Autoridade Marítima, em benefício da eficiência e eficácia da atuação do Estado nos espaços marítimos sob soberania ou jurisdição nacional.
+Profundo conhecedor das realidades que caracterizam as Forças Armadas e, em particular, a Autoridade Marítima Nacional, o Vice-Almirante [nome] demonstrou a excelência das suas reconhecidas qualidades pessoais de ponderação, inteligência, capacidade de liderança e inabalável preocupação de bem servir o País, atributos que tive a oportunidade de constatar e que considero um imperativo de elementar justiça manifestar publicamente. No desempenho das importantes funções que lhe foram confiadas, o Vice-Almirante [nome] confirmou as excelentes qualidades profissionais que vem revelando ao longo de uma longa e prestigiada carreira militar, contribuindo com a sua ação firme e determinada, face à conjuntura atual, para a consecução dos objetivos da Defesa Nacional, através da procura de soluções assentes na simplificação de estruturas organizativas, na racionalização de recursos e no incremento da coordenação interna e de cooperação e colaboração externas. Fê-lo muito em especial tirando proveito da complementaridade intrínseca entre as estruturas e meios da Marinha com os órgãos e serviços da Direção-Geral da Autoridade Marítima e da Polícia Marítima, promovendo a sua ação coordenada no âmbito do Sistema de Autoridade Marítima, em benefício da eficiência e eficácia da atuação do Estado nos espaços marítimos sob soberania ou jurisdição nacional.
 
-Sublinho ainda a forma exemplar como ao longo dos últimos dois anos o Vice-Almirante Dores Aresta deu continuidade aos processos em curso, em todas as circunstâncias com exemplar lealdade, inequívoca dimensão ética, elevadíssimo sentido de serviço público e de salvaguarda dos superiores interesses do País.
+Sublinho ainda a forma exemplar como ao longo dos últimos dois anos o Vice-Almirante [nome] deu continuidade aos processos em curso, em todas as circunstâncias com exemplar lealdade, inequívoca dimensão ética, elevadíssimo sentido de serviço público e de salvaguarda dos superiores interesses do País.
 
-Pelas razões enunciadas, é de elementar justiça reconhecer que os serviços do Vice-Almirante Dores Aresta devem ser considerados extraordinários, relevantes e distintíssimos, tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão da Autoridade Marítima Nacional e do Ministério da Defesa Nacional, sendo merecedor do meu público reconhecimento.
+Pelas razões enunciadas, é de elementar justiça reconhecer que os serviços do Vice-Almirante [nome] devem ser considerados extraordinários, relevantes e distintíssimos, tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão da Autoridade Marítima Nacional e do Ministério da Defesa Nacional, sendo merecedor do meu público reconhecimento.
 
 Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, atento o disposto nos artigos 13.º e 14.º do mesmo diploma, concedo a Medalha de Serviços Distintos - grau ouro ao 22079, Vice-Almirante João Luís Rodrigues Dores Aresta, porquanto considero que da sua ação resultou lustre e honra para a Autoridade Marítima Nacional, para a Defesa Nacional e para o País.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,4 +102,4 @@ O presidente do conselho directivo, nas suas faltas e impedimentos, será substi
 
 O presente despacho produz efeitos com a sua publicação no Diário da República, considerando-se ratificados todos os actos praticados pelo actual presidente do conselho directivo nas matérias delegadas desde o início do mandato do conselho administrativo.
 
-4 de Junho de 2003. - O Conselho Administrativo: Nuno André Oliveira Mangas Pereira - Carlos Fernando Couceiro Sousa Neves - Maria Teresa Freire Albuquerque Cecílio.
+4 de Junho de 2003. - O Conselho Administrativo: [nome] - [nome] - [nome].

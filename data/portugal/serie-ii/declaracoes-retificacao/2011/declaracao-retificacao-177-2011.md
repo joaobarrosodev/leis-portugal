@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1859002:por
 title: Declaração de Rectificação n.º 177/2011
 short_title: null
-summary: Rectificação da classificação profissional do docente Jorge Manuel Gonçalves de Matos
+summary: Rectificação da classificação profissional do docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 177/2011
 
-Por ter adquirido nova habilitação académica, rectifica-se, nos termos do [Decreto-Lei n.º 432/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/432-1977-279382), de 15 de Outubro, a classificação profissional publicada no Diário da República, 2.ª série, n.º 26, de 1 de Fevereiro de 1999, relativa à profissionalização em serviço realizada pelo docente Jorge Manuel Gonçalves de Matos, do 5.º grupo. Assim, na classificação profissional onde se lê «12,3 valores» deve-se ler «12,8 valores».
+Por ter adquirido nova habilitação académica, rectifica-se, nos termos do [Decreto-Lei n.º 432/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/432-1977-279382), de 15 de Outubro, a classificação profissional publicada no Diário da República, 2.ª série, n.º 26, de 1 de Fevereiro de 1999, relativa à profissionalização em serviço realizada pelo docente [nome], do 5.º grupo. Assim, na classificação profissional onde se lê «12,3 valores» deve-se ler «12,8 valores».
 
 27 de Dezembro de 2010. - O Director-Geral, Mário Agostinho Alves Pereira.
 

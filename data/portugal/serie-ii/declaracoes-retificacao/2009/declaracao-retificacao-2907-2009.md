@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2907/2009
 
-Para os devidos e legais efeitos, torna-se público pelo presente aviso rectificativo que em relação ao louvor n.º 881/2009 atribuído ao Dr. Rogério Conceição Bacalhau Coelho, publicado no Diário da República, 2.ª série, n.º 209, de 28 de Outubro de 2009, rectifica-se que onde se lê «A Directora, Dina Maria Cabrita Ferreira» deve ler-se «A Subdirectora, Dina Maria Cabrita Ferreira».
+Para os devidos e legais efeitos, torna-se público pelo presente aviso rectificativo que em relação ao louvor n.º 881/2009 atribuído ao Dr. [nome], publicado no Diário da República, 2.ª série, n.º 209, de 28 de Outubro de 2009, rectifica-se que onde se lê «A Directora, [nome]» deve ler-se «A Subdirectora, [nome]».
 
 4 de Novembro de 2009. - A Subdirectora, Dina Maria Cabrita Ferreira.
 

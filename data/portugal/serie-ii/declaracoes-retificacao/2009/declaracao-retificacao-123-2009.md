@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1400936:por
 title: Declaração de Rectificação n.º 123/2009
 short_title: null
-summary: Rectificação do contrato com o Prof. Doutor António Manuel Pereira Ferrolho com a Escola Superior de Tecnologia/Instituto
-  Politécnico de Viseu
+summary: Rectificação do contrato com o Prof. [nome] com a Escola Superior de Tecnologia/Instituto Politécnico de Viseu
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 123/2009
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 32722/2008, publicado no Diário da República, 2.ª série n.º 251, a p. 51251, de 30 de Dezembro de 2008, rectifica-se que onde se lê: Mestre António Manuel Pereira Ferrolho, [...],; deve ler-se: Professor Doutor António Manuel Pereira Ferrolho, [...].
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 32722/2008, publicado no Diário da República, 2.ª série n.º 251, a p. [número], de [número], rectifica-se que onde se lê: Mestre [nome], [...],; deve ler-se: Professor Doutor [nome], [...].
 
 9 de Janeiro de 2009. - O Vice-Presidente, Pedro Rodrigues.

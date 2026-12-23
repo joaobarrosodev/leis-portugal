@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 248/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 19 de Dezembro de 2001:
 
-Maria de Lurdes Reis de Oliveira Neves, técnica principal de terapia ocupacional, do quadro do Hospital de D. Estefânia - nomeada, precedendo concurso, técnica especialista de terapia ocupacional da carreira técnica de diagnóstico e terapêutica, escalão 2, índice 185, do quadro do mesmo Hospital. A presente nomeação produz efeitos à data da posse.
+[nome], técnica principal de terapia ocupacional, do quadro do Hospital de D. Estefânia - nomeada, precedendo concurso, técnica especialista de terapia ocupacional da carreira técnica de diagnóstico e terapêutica, escalão 2, índice 185, do quadro do mesmo Hospital. A presente nomeação produz efeitos à data da posse.
 
 3 de Janeiro de 2002. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

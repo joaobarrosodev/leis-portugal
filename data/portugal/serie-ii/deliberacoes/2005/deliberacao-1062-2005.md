@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 1062/2005. - Ao abrigo do disposto no n.º 2 do artigo 35.º do Código do Procedimento Administrativo, no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, no n.º 2 artigo 9.º do [Decreto-Lei n.º 103/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2001-345151), de 29 de Março, e do n.º 2 do despacho n.º 15 395/2005, do Secretário de Estado da Justiça, publicado no Diário da República, 2.ª série, n.º 135, de 15 de Julho de 2005, o conselho directivo deste Instituto delibera delegar e subdelegar as seguintes competências:
 
-A) No respectivo presidente, Dr. Mário Francisco Valente Baltazar Valente:
+A) No respectivo presidente, Dr. [nome]:
 
 1 - Da gestão orçamental e autorização de despesas:
 
@@ -110,7 +112,7 @@ A) No respectivo presidente, Dr. Mário Francisco Valente Baltazar Valente:
 
 2 - Todas as competências em matéria de gestão de recursos humanos relativas ao pessoal deste Instituto em regime de contrato de trabalho, com excepção do exercício do poder disciplinar.
 
-B) Nos respectivos vogais, engenheiro Hugo Miguel Hilário da Rocha e Taxa e Dr. Rui Fernando Nunes Simões:
+B) Nos respectivos vogais, engenheiro [nome]. [nome]:
 
 1 - Da gestão orçamental e autorização de despesas:
 

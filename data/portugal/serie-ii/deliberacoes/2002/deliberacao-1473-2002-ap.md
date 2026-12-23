@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1473/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 29 de Maio de 2002:
 
-Maria Manuela da Cunha Carvalho Santos e Maria Fátima Ferreira Lopes Faria, enfermeiras especialistas - autorizadas a praticar o regime de horário acrescido, quarenta e duas horas semanais, no período de 1 de Julho a 31 de Dezembro de 2002.
+[nome], enfermeiras especialistas - autorizadas a praticar o regime de horário acrescido, quarenta e duas horas semanais, no período de 1 de Julho a 31 de Dezembro de 2002.
 
 14 de Junho de 2002. - O Director, Jorge Manuel Simões Guerra e Paz.

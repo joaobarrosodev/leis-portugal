@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 998/2004
 
-Deliberação n.º 998/2004. - Ao abrigo do n.º 5.1 da deliberação de delegação de competências da comissão executiva do Instituto do Emprego e Formação Profissional nos delegados regionais de 31 de Julho de 2002, publicada no Diário da República, 2.ª série, n.º 209, de 10 de Setembro de 2002, rectificada pela deliberação de 10 de Setembro de 2003, publicada no Diário da República, 2.ª série, n.º 231, de 6 de Outubro de 2003, subdelego, sem prejuízo do direito de avocação, na directora do Centro de Emprego de Alcácer do Sal, Dr.ª Elisabete Telma Cunha Machado, competência para, no âmbito do respectivo Centro, exercer os seguintes poderes:
+Deliberação n.º 998/2004. - Ao abrigo do n.º 5.1 da deliberação de delegação de competências da comissão executiva do Instituto do Emprego e Formação Profissional nos delegados regionais de 31 de Julho de 2002, publicada no Diário da República, 2.ª série, n.º 209, de 10 de Setembro de 2002, rectificada pela deliberação de 10 de Setembro de 2003, publicada no Diário da República, 2.ª série, n.º 231, de 6 de Outubro de 2003, subdelego, sem prejuízo do direito de avocação, na directora do Centro de Emprego de Alcácer do Sal, Dr.ª [nome], competência para, no âmbito do respectivo Centro, exercer os seguintes poderes:
 
 1 - No âmbito geral:
 
@@ -182,4 +184,4 @@ e) O cumprimento das instruções emanadas da comissão executiva do IEFP e do d
 
 4.6 - A presente subdelegação de competências é de aplicação imediata, considerando-se expressamente ratificados pelo delegado regional os actos que a ela se mostrem conformes praticados pela subdelegatária até à presente data.
 
-22 de Junho de 2004. - O Delegado Regional, Francisco Lopes Figueira.
+22 de Junho de 2004. - O Delegado Regional, [nome].

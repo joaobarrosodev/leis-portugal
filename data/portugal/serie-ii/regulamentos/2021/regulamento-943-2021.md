@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -806,13 +808,13 @@ ANEXOS
 
 Zona A:
 
-i) Avenida dos Descobrimentos, desde o Chão Queimado até à zona da ponte pedonal da Marina.
+i) Avenida dos Descobrimentos, desde o [nome] até à zona da ponte pedonal da Marina.
 
 Zona B:
 
 i) Avenida dos Descobrimentos, desde a zona da Ponte pedonal da Marina, até à Rotunda D. João II.
 
-ii) Largo da Porta de Portugal, Rua Victor Costa e Silva, Travessa Ferro de Engomar e Rua D. Vasco da Gama até cruzamento com a Rua Dr. José Cabrita.
+ii) Largo da Porta de Portugal, Rua Victor Costa e Silva, [nome] D. Vasco da Gama até cruzamento com a Rua Dr. José Cabrita.
 
 iii) Bolsa Norte da Avenida dos Descobrimentos.
 
@@ -822,7 +824,7 @@ i) Bolsa da Praia dos Estudantes
 
 Zona D:
 
-i) Avenida dos Descobrimentos - parque (Entre o Hotel Marina Rio e a Capitania do Porto de Lagos).
+i) Avenida dos Descobrimentos - parque (Entre o Hotel [nome] e a Capitania do Porto de Lagos).
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2021/10/209000000/0012900150.pdf)
 
@@ -916,9 +918,9 @@ Rua dos Ferreiros
 
 Rua Lançarote de Freitas dos n.º 6 a 20
 
-Travessa da Fábrica n.º 11 a 13 e dos n.º 8 a 10
+Travessa [morada] a 13 e dos n.º 8 a 10
 
-Rua da Laranjeira n.º 4 a 10
+Rua [morada] a 10
 
 Praça Luís de Camões
 

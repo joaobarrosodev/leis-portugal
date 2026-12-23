@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,11 +156,11 @@ e) Experiência profissional relevante.
 
 8 - As candidaturas serão apreciadas pelo júri constituído por:
 
-Prof. Doutor Nuno Manuel de Carvalho Ferreira Guimarães, professor associado com agregação do Departamento de Informática.
+Prof. [nome], professor associado com agregação do Departamento de Informática.
 
-Prof. Doutor Mário Jorge Costa Gaspar da Silva, professor auxiliar do Departamento de Informática.
+Prof. [nome], professor auxiliar do Departamento de Informática.
 
-Prof. Doutor Nuno Fuentecilla Maia Ferreira Neves, professor auxiliar do Departamento de Informática.
+Prof. [nome], professor auxiliar do Departamento de Informática.
 
 9 - Os resultados do concurso serão publicitados por afixação e comunicados aos candidatos através de ofício registado.
 

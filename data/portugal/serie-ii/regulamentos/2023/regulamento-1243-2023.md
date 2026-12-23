@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ O concurso de decorações de Natal é dinamizado pela Junta de Freguesia da Bar
 
 1 - São admitidas a concurso todos as pessoas singulares e coletividades/associações que tenham residência ou sede na Freguesia, cumpridos que sejam os demais termos e condições constantes do presente regulamento.
 
-2 - A inscrição é gratuita, devendo a candidatura ser efetuada, mediante preenchimento de formulário próprio, disponível na sede da Junta de Freguesia e na sua página institucional em www.jfbarrosa.net (Anexo I) e entregue na secretaria da Junta ou enviada para o email concurso.fazerbrilharonatal@sapo.pt.
+2 - A inscrição é gratuita, devendo a candidatura ser efetuada, mediante preenchimento de formulário próprio, disponível na sede da Junta de Freguesia e na sua página institucional em www.jfbarrosa.net (Anexo I) e entregue na secretaria da Junta ou enviada para o email [número].
 
 3 - A candidatura deve ser acompanhada de duas fotografias da decoração a concurso, podendo ser rejeitada por falta de apresentação das mesmas.
 
@@ -185,7 +187,7 @@ a) 1.º Prémio - 1 Cabaz de Natal
 
 b) 2.º Prémio - 1 Bacalhau
 
-c) 3.º Prémio - 1 Bolo Rei e 1 garrafa de vinho
+c) 3.º Prémio - 1 [nome] e 1 garrafa de vinho
 
 2 - Será entregue a todos os participantes um Diploma de Participação.
 

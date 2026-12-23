@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,16 +104,16 @@ validation:
 
 # Despacho Conjunto n.º 1010/2001
 
-Despacho conjunto n.º 1010/2001. - Considerando que, ao abrigo do n.º 1 do artigo 12.º do [Decreto-Lei n.º 14/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-1997-533396), de 17 de Janeiro, em conjugação com o n.º 1 do artigo 3.º do [Decreto-Lei n.º 13/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-1997-533395), de 17 de Janeiro, e com os n.os 1 e 4 do artigo 11.º e o n.º 1 do artigo 12.º do [Decreto-Lei n.º 493/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/493-1999-684843), de 18 de Novembro, e em aplicação dos n.os 1 e 6 do artigo 20.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, que pelo despacho conjunto n.º 1153/2000, publicado no Diário da República, 2.ª série, n.º 287, de 14 de Dezembro de 2000, foi afecto à Direcção-Geral da Administração Pública o funcionário António Carneiro Chaves;
+Despacho conjunto n.º 1010/2001. - Considerando que, ao abrigo do n.º 1 do artigo 12.º do [Decreto-Lei n.º 14/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-1997-533396), de 17 de Janeiro, em conjugação com o n.º 1 do artigo 3.º do [Decreto-Lei n.º 13/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-1997-533395), de 17 de Janeiro, e com os n.os 1 e 4 do artigo 11.º e o n.º 1 do artigo 12.º do [Decreto-Lei n.º 493/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/493-1999-684843), de 18 de Novembro, e em aplicação dos n.os 1 e 6 do artigo 20.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, que pelo despacho conjunto n.º 1153/2000, publicado no Diário da República, 2.ª série, n.º 287, de 14 de Dezembro de 2000, foi afecto à Direcção-Geral da Administração Pública o funcionário [nome];
 
-Considerando que o Instituto de Desenvolvimento e Inspecção das Condições de Trabalho requereu a integração de António Carneiro Chaves;
+Considerando que o Instituto de Desenvolvimento e Inspecção das Condições de Trabalho requereu a integração de [nome];
 
 Ao abrigo do disposto no n.º 1 do artigo 15.º do [Decreto-Lei n.º 493/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/493-1999-684843), de 18 de Novembro:
 
-Determina-se que seja integrado no quadro de pessoal do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho o funcionário António Carneiro Chaves, em lugar automaticamente criado para o efeito e a extinguir quando vagar, na seguinte situação jurídico-funcional:
+Determina-se que seja integrado no quadro de pessoal do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho o funcionário [nome], em lugar automaticamente criado para o efeito e a extinguir quando vagar, na seguinte situação jurídico-funcional:
 
 Nome ... Carreira/categoria de ingresso ... Escalão e índice
 
-António Carneiro Chaves ... Técnica superior/técnico superior principal. ... 2.º/560
+[nome] ... Técnica superior/técnico superior principal. ... 2.º/560
 
-29 de Outubro de 2001. - O Presidente do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, Brito Xavier. - Pelo Director-Geral da Administração Pública, o Subdirector-Geral, J. E. Lopes Luís.
+29 de Outubro de 2001. - O Presidente do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, Brito Xavier. - Pelo Director-Geral da Administração Pública, o Subdirector-Geral, [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1366/2001 - AP. - Por deliberação de 11 de Abril de 2001 do
 
 Autorizada a prorrogação do regime de horário acrescido a partir de 1 de Abril de 2001 até 31 de Março de 2002 à seguinte enfermeira:
 
-Elvira Baptista Frende Félix.
+[nome].
 
 Autorizada a prorrogação do regime de horário acrescido a partir de 20 de Maio de 2001 até 19 de Maio de 2002, à seguinte enfermeira:
 
-Mónica Cristina Silva Monteiro Alves Machado.
+[nome].
 
 21 de Junho de 2001. - A Administradora-Delegada, Elizabete Castela.

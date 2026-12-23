@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1536/2002
 
-Deliberação n.º 1536/2002. - A firma Vedim Pharma (Produtos Químicos e Farmacêuticos), Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Tusolven, cápsula dura, 100 mg, concedida em 12 de Dezembro de 1997, consubstanciada na autorização com o registo n.º 2590594.
+Deliberação n.º 1536/2002. - A firma [nome] (Produtos Químicos e Farmacêuticos), Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Tusolven, cápsula dura, 100 mg, concedida em 12 de Dezembro de 1997, consubstanciada na autorização com o registo n.º 2590594.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Tusolven, cápsula dura, 100 mg, na apresentação blister - 30 unidades.
 
-Assim, a pedido da sociedade Vedim Pharma (Produtos Químicos e Farmacêuticos), Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Tusolven, cápsula dura, 100 mg, consubstanciada no registo n.º 2590594, e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade [nome] (Produtos Químicos e Farmacêuticos), Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Tusolven, cápsula dura, 100 mg, consubstanciada no registo n.º 2590594, e anular o respectivo registo no INFARMED.
 
 8 de Outubro de 2002. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente - A. Marques da Costa, vice-presidente - Manuel M. Neves Dias, vogal - Alexandra Bordalo, vogal.

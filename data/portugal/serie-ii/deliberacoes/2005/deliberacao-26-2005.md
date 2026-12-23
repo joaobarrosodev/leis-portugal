@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 26/2005. - A firma Angenérico Produtos Farmacêuticos Genéricos, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Naproxeno Bioty, comprimido 250 mg, concedida em 25 de Maio de 1999, consubstanciada na autorização com os registos n.os 4568085, 2942084, 4568184 e 2942183;
+[nome], comprimido 250 mg, concedida em 25 de Maio de 1999, consubstanciada na autorização com os registos n.os [número], [número]84, 4568184 e [número];
 
-Naproxeno Bioty, comprimido 500 mg, concedida em 25 de Maio de 1999, consubstanciada na autorização com os registos n.os 4568283, 4635587, 2942282 e 4635686;
+[nome], comprimido 500 mg, concedida em 25 de Maio de 1999, consubstanciada na autorização com os registos n.os [número], [número]87, 2942282 e [número];
 
-Naproxeno Bioty, supositório 500 mg, concedida em 25 de Maio de 1999, consubstanciada na autorização com o registo n.º 2942381;
+[nome], supositório 500 mg, concedida em 25 de Maio de 1999, consubstanciada na autorização com o registo n.º 2942381;
 
 requereu ao INFARMED a revogação dos mesmos.
 

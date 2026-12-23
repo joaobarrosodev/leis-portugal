@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ O presente regulamento visa estabelecer critérios orientadores para a avaliaç�
 
 O regulamento interno do período experimental, foi aprovado em reunião de executivo em 7 de setembro de 2020.
 
-11 de setembro de 2020. - O Tesoureiro, André Gomes.
+11 de setembro de 2020. - O Tesoureiro, [nome].
 
 Regulamento do período experimental
 

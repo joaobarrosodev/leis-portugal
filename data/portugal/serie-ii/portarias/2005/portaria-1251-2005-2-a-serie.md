@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Portaria n.º 1251/2005 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-SAJ ART (11116176) Manuel Mateus Prates - passa à situação de reserva, nos termos da alínea c) do n.º 1 do artigo 152.º do EMFAR, devendo ser considerado nesta situação desde 9 de Agosto de 2005. Fica com a remuneração mensal de Euro 1671,82. Conta 36 anos, 9 meses e 11 dias de serviço, nos termos do artigo 45.º do EMFAR.
+SAJ ART ([número]) [nome] - passa à situação de reserva, nos termos da alínea c) do n.º 1 do artigo 152.º do EMFAR, devendo ser considerado nesta situação desde 9 de Agosto de 2005. Fica com a remuneração mensal de Euro 1671,82. Conta 36 anos, 9 meses e 11 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 30 de Setembro de 2005. - Por subdelegação do Chefe do Estado-Maior do Exército, o Director de Administração e Mobilização de Pessoal, Joaquim Formeiro Monteiro, major-general.

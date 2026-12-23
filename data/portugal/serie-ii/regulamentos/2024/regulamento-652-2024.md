@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,9 +148,9 @@ Cópia da ata de eleição e instalação dos corpos sociais.
 
 As candidaturas devem ser entregues, até dia 15 de outubro do mesmo ano, na Divisão de Turismo da Câmara Municipal de Almeida, através das seguintes formas:
 
-Via email: turismo.almeida@cm-almeida.pt
+Via email: [número]
 
-Via CTT: Antigo Quartel da Esquadras, N.º8 - Divisão de Turismo, Praça da Liberdade, 6350-130 Almeida;
+Via CTT: Antigo Quartel da Esquadras, N.º8 - Divisão de Turismo, Praça [morada]-130 Almeida;
 
 Presencialmente: Divisão de Turismo, Antigo Quartel das Esquadras, N.º8, Almeida.
 

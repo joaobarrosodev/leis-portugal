@@ -4,7 +4,7 @@ id: pt:dre:181453924:por
 title: Portaria n.º 414/2022
 short_title: null
 summary: Autoriza o conselho diretivo do Instituto de Informática, I. P., a assumir os encargos orçamentais decorrentes do
-  contrato de aquisição de subscrição de solução Robotic Process Automation
+  contrato de aquisição de subscrição de solução [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ validation:
 
 O Instituto de Informática, I. P. (II, I. P.), é um instituto público que, nos termos da alínea c) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 196/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2012-175335), de 23 de agosto, assegura a construção, gestão e operação de sistemas aplicacionais e de infraestruturas tecnológicas nas áreas das tecnologias de informação e comunicação dos serviços e organismos do Ministério do Trabalho, Solidariedade e Segurança Social, numa lógica de serviços comuns partilhados. No âmbito da sua missão compete-lhe, ainda, proceder a novos desenvolvimentos com vista à evolução de âmbitos aplicacionais nos subsistemas integrados no Sistema de Informação da Segurança Social, em particular, aqueles que têm representatividade na Segurança Social Direta.
 
-Importa, assim, proceder à aquisição de serviços de subscrição do licenciamento da solução de Automatização Robotizada de Processos (RPA - Robotic Process Automation), para operacionalizar novas necessidades, permitindo assim acelerar esses processos, aumentar produtividade dos utilizadores que atualmente os suportam, acrescentar valor, reduzindo custos e acelerando a execução dos mesmos, e, em simultâneo, continuar a demonstrar as vantagens deste tipo de soluções junto das Entidades a que o II, I. P., presta serviços.
+Importa, assim, proceder à aquisição de serviços de subscrição do licenciamento da solução de Automatização Robotizada de Processos (RPA - [nome]), para operacionalizar novas necessidades, permitindo assim acelerar esses processos, aumentar produtividade dos utilizadores que atualmente os suportam, acrescentar valor, reduzindo custos e acelerando a execução dos mesmos, e, em simultâneo, continuar a demonstrar as vantagens deste tipo de soluções junto das Entidades a que o II, I. P., presta serviços.
 
 Pretende-se, ainda, proceder à aquisição da subscrição de licenciamento para as vertentes de Gestão de Ciclo de Vida de Processos RPA, Inteligência Artificial, Interpretação de Documentos, Process Mining e Task Mining para a solução RPA passar a estar dotada dessas vertentes.
 
@@ -128,7 +130,7 @@ A abertura de procedimento em causa, dando lugar a encargo orçamental em mais d
 
 Nestes termos, em conformidade com o disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, conjugado com o previsto na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, bem como na alínea b) do n.º 1 do artigo 5.º, no n.º 1 e no n.º 3 do artigo 6.º da [Lei n.º 53-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-b-2021-165721068), de 23 de junho, manda o Governo, pelo Secretário de Estado da Segurança Social, o seguinte:
 
-1.º Fica o conselho diretivo do II, I. P., autorizado a assumir os encargos orçamentais decorrentes do contrato de aquisição de subscrição de solução RPA (Robotic Process Automation), cuja despesa corresponde ao montante máximo global de 568 400,00 EUR (quinhentos e sessenta e oito mil e quatrocentos euros), acrescido de IVA à taxa legal em vigor, apresentando a seguinte distribuição plurianual.
+1.º Fica o conselho diretivo do II, I. P., autorizado a assumir os encargos orçamentais decorrentes do contrato de aquisição de subscrição de solução RPA ([nome]), cuja despesa corresponde ao montante máximo global de 568 400,00 EUR (quinhentos e sessenta e oito mil e quatrocentos euros), acrescido de IVA à taxa legal em vigor, apresentando a seguinte distribuição plurianual.
 
 2.º Os encargos orçamentais decorrentes da execução do contrato acima referido são repartidos da seguinte forma (todos os valores infra são acrescidos de IVA à taxa legal em vigor):
 

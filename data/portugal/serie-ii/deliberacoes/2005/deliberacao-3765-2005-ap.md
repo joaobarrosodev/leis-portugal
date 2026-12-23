@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 3765/2005 - AP. - Por deliberação de 29 de Setembro de 2005 da comissão instaladora do Hospital do Litoral Alentejano, foi autorizada a renovação do regime de horário acrescido, até 31 de Dezembro de 2005, com as seguintes técnicas de radiologia:
 
-Ana Cristina Santos Pinheiro, técnica especialista.
+[nome], técnica especialista.
 
-Lucrécia Maria Silva Lourenço, técnica de 1.ª classe.
+[nome], técnica de 1.ª classe.
 
-Maria da Conceição Santos Cortinhas Brissos, técnica especialista.
+[nome], técnica especialista.
 
-Maria Virgínia Matos Salema, técnica principal.
+[nome], técnica principal.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 10/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 19 de Novembro de 1999:
 
-Alexandra Maria Nunes Nogueira da Silva - nomeada, precedendo concurso interno geral de ingresso, técnica de 2.ª classe de análises clínicas e saúde pública da carreira de técnico diagnóstico e terapêutica, escalão 1, índice 100, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
+[nome] - nomeada, precedendo concurso interno geral de ingresso, técnica de 2.ª classe de análises clínicas e saúde pública da carreira de técnico diagnóstico e terapêutica, escalão 1, índice 100, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
 
 26 de Novembro de 1999. - A Administradora-Delegada, Teresa Sustelo.

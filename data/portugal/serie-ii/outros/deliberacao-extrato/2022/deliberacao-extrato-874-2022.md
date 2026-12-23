@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação (extrato) n.º 874/2022
 
-Por deliberação de 29 de outubro de 2021 do Conselho de Administração do Hospital do Espírito Santo de Évora, E. P. E. foi nomeada a Assistente Hospitalar de Patologia Clínica, Dr.ª Maria Filomena da Silva Baptista Caldeira Massas, em Comissão de Serviço, com efeitos a 29 de outubro de 2021, pelo período de 3 anos, para exercer as funções de Diretora do Serviço de Patologia Clínica. (Isento de fiscalização prévia do Tribunal de Contas)
+Por deliberação de 29 de outubro de 2021 do Conselho de Administração do Hospital do Espírito Santo de Évora, E. P. E. foi nomeada a Assistente Hospitalar de Patologia Clínica, Dr.ª [nome], em Comissão de Serviço, com efeitos a 29 de outubro de 2021, pelo período de 3 anos, para exercer as funções de Diretora do Serviço de Patologia Clínica. (Isento de fiscalização prévia do Tribunal de Contas)
 
 21 de julho de 2022. - A Diretora do Serviço de Gestão de Recursos Humanos, Aida João Vieira Cristóvão Serra Lobo.
 

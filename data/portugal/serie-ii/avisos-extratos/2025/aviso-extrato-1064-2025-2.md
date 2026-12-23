@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 1064/2025/2
 
-Em cumprimento do disposto na alínea b), n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por meu despacho de 17/12/2024, contratei na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, em período experimental, na sequência do procedimento concursal aberto conforme aviso publicado no Diário da República, 2.ª série, n.º 241, de 15/12/2023 e na Bolsa de Emprego Público com o código de oferta OE202312/0407, as candidatas Ellen Caroline Manzano Manata, com início a 19 de dezembro de 2024, e Diana Sofia Oliveira Pinto, com início a 02 de dezembro de 2025, para a carreira/categoria de Assistente Operacional, com a remuneração correspondente à posição 1 e ao 5.º nível remuneratório da Tabela Remuneratória Única, no montante pecuniário de €821,83.
+Em cumprimento do disposto na alínea b), n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por meu despacho de 17/12/2024, contratei na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, em período experimental, na sequência do procedimento concursal aberto conforme aviso publicado no Diário da República, 2.ª série, n.º 241, de 15/12/2023 e na Bolsa de Emprego Público com o código de oferta OE202312/0407, as candidatas [nome], com início a 19 de dezembro de 2024, e [nome], com início a 02 de dezembro de 2025, para a carreira/categoria de Assistente Operacional, com a remuneração correspondente à posição 1 e ao 5.º nível remuneratório da Tabela Remuneratória Única, no montante pecuniário de €821,83.
 
 17 de dezembro de 2024. - O Presidente da Câmara Municipal, Joaquim Jorge Ferreira, eng.º
 

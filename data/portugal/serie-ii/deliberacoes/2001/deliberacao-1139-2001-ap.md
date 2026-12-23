@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1139/2001 - AP
 
-Deliberação n.º 1139/2001 - AP. - Por deliberação de 17 de Abril de 2001 do conselho de administração do Hospital de Garcia de Orta, foi autorizada a prorrogação da nomeação, em regime de substituição da assistente administrativa especialista, Maria do Carmo Santos Resgate Gomes Sousa Martins, no lugar de chefe de secção do quadro de pessoal do mesmo Hospital, com efeitos a partir de 24 de Abril de 2001, pelo período de seis meses, ao abrigo do n.º 3 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578). (Não carece de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1139/2001 - AP. - Por deliberação de 17 de Abril de 2001 do conselho de administração do Hospital de Garcia de Orta, foi autorizada a prorrogação da nomeação, em regime de substituição da assistente administrativa especialista, [nome], no lugar de chefe de secção do quadro de pessoal do mesmo Hospital, com efeitos a partir de 24 de Abril de 2001, pelo período de seis meses, ao abrigo do n.º 3 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578). (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 23 de Maio de 2001. - Pelo Conselho de Administração, o Administrador-Delegado, José António Ferrão.

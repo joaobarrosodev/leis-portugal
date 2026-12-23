@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 756/2009
 
-Por ter sido publicado com inexactidão o despacho n.º 1103/2009, publicado no Diário da República, 2.ª Série, n.º 8, de 13 de Janeiro relativo a delegação de competências rectifica-se o seguinte: onde se lê " sem possibilidade de subdelegação nos membros do Conselho Executivo Cláudia Margarida Bento Amaral, a Maria de Fátima Esperança Venes e a Maria Laura do Rosário Chora Cruz, a competência para avaliar o desempenho dos docentes no âmbito Conselho Executivo" deve ler-se sem possibilidade de subdelegação nos membros do Conselho Executivo , Cláudia Margarida Paulino da Silva Bento Amaral, Maria de Fátima Castilho Esperança Venes e Maria Laura do Rosário Chora Cruz a competência para avaliar o desempenho dos docentes no âmbito do Conselho Executivo".
+Por ter sido publicado com inexactidão o despacho n.º 1103/2009, publicado no Diário da República, 2.ª Série, n.º 8, de 13 de Janeiro relativo a delegação de competências rectifica-se o seguinte: onde se lê " sem possibilidade de subdelegação nos membros do Conselho Executivo [nome], a [nome] e a [nome], a competência para avaliar o desempenho dos docentes no âmbito Conselho Executivo" deve ler-se sem possibilidade de subdelegação nos membros do Conselho Executivo , [nome], [nome] a competência para avaliar o desempenho dos docentes no âmbito do Conselho Executivo".
 
 22 de Janeiro de 2009. - A Presidente do Conselho Executivo, Maria José Mesquita Barroca.

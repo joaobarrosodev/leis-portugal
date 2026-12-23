@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 548/2001 - AP. - Por deliberação do conselho de administração de 1 de Fevereiro de 2001:
 
-Fernando Jorge Pais Ribeiro da Cunha, assistente hospitalar de ortopedia - exonerado a seu pedido do lugar que ocupava no quadro de pessoal deste Hospital, com efeitos a 2 de Fevereiro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente hospitalar de ortopedia - exonerado a seu pedido do lugar que ocupava no quadro de pessoal deste Hospital, com efeitos a 2 de Fevereiro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 6 de Fevereiro de 2001. - O Administrador-Delegado, Vasconcellos Guimarães.

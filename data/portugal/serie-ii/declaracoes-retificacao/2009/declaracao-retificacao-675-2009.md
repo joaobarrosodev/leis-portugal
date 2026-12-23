@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 675/2009
 
-Por ter saído com inexactidão a publicação do despacho (extracto) n.º 5338/2009, referente à promoção de engenheiro Eduardo Filipe Mateiro Brito, constante no Diário da República, 2.ª série, n.º 32, de 16 de Fevereiro de 2009, na p. 6410, onde se lê «especialista de informática grau 1, nível 2» deve ler-se «especialista de informática grau 2, nível 1».
+Por ter saído com inexactidão a publicação do despacho (extracto) n.º 5338/2009, referente à promoção de engenheiro [nome], constante no Diário da República, 2.ª série, n.º 32, de 16 de Fevereiro de 2009, na p. 6410, onde se lê «especialista de informática grau 1, nível 2» deve ler-se «especialista de informática grau 2, nível 1».
 
 25 de Fevereiro de 2009. - O Administrador, António Luzio Vaz.

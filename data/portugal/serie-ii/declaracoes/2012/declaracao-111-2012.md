@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 111/2012
 
-Declara-se que fica sem efeito a inclusão de José Manuel Mata Graça, terceiro-oficial administrativo da Câmara Municipal de Póvoa de Varzim, no Diário da República, n.º 73, de 27 de março de 1998 (aviso n.º 4875/98, 2.ª série) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], terceiro-oficial administrativo da Câmara Municipal de Póvoa de Varzim, no Diário da República, n.º 73, de 27 de março de 1998 (aviso n.º 4875/98, 2.ª série) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 31 de maio de 2012. - O Presidente do Conselho Diretivo, Norberto Sequeira da Rosa.
 

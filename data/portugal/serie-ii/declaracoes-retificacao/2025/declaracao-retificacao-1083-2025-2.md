@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 Por ter sido publicado com inexatidão o Despacho n.º 13790/2025 no Diário da República, 2.ª série, n.º 225, de 20 de novembro de 2025, referente à nomeação de inspetores da carreira especial de inspeção do mapa de pessoal da IGEC, em período experimental de vínculo ou de função, retifica-se que, onde se lê:
 
-«Joana Maria Neves Barata Feyo»
+«[nome]»
 
 deve ler-se:
 
-«Joana Maria Nunes Barata Feyo»
+«[nome]»
 
 20 de novembro de 2025. - A Inspetora-Geral, Ariana Maria de Almeida Matos Cosme.
 

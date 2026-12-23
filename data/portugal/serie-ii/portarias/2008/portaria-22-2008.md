@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de Oficiais ENGEL:
 
 ALF GRAD em TEN:
 
-TENG ENGEL 129901 J Ricardo Miguel da Fonseca Oliveira, DE
+TENG ENGEL [número] J [nome], DE
 
-TENG ENGEL 129880 B João Pedro Silva Boita, DE
+TENG ENGEL [número] B [nome], DE
 
-TENG ENGEL 129920 E Adalberto José Soares Ferreira Rocha Santos, DE
+TENG ENGEL [número] E [nome], DE
 
-TENG ENGEL 129893 D Artur Jorge Soares de Vasconcelos Oliveira, DE
+TENG ENGEL [número] D [nome], DE
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2005.
 

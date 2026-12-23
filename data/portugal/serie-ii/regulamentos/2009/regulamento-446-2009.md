@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -328,7 +330,7 @@ c) Postos de transformação;
 
 11 - Áreas submetidas a Regime Florestal;
 
-12 - Rede Natura 2000 - Sítio da Serra do Montemuro PTCON0025;
+12 - Rede Natura 2000 - Sítio [morada];
 
 13 - Património Cultural
 
@@ -662,13 +664,13 @@ b) Estrutura ecológica urbana.
 
 ###### Artigo 23.º — Identificação
 
-1 - Integram a estrutura ecológica em solo rural todos as áreas da RAN e da REN, da Rede Natura 2000, bem assim como todas as áreas integrantes dos Recursos Hídricos.
+1 - Integram a estrutura ecológica em solo rural todos as áreas da [nome], da Rede Natura 2000, bem assim como todas as áreas integrantes dos Recursos Hídricos.
 
 ###### Artigo 24.º — Regime
 
-1 - Nas áreas abrangidas pela estrutura ecológica em solo rural aplicam-se os regimes da RAN e da REN, isolada ou cumulativamente, consoante as áreas em causa estejam abrangidas por uma ou por ambas as reservas.
+1 - Nas áreas abrangidas pela estrutura ecológica em solo rural aplicam-se os regimes da [nome], isolada ou cumulativamente, consoante as áreas em causa estejam abrangidas por uma ou por ambas as reservas.
 
-2 - Nas áreas da estrutura ecológica em solo rural integrantes da Rede Natura 2000, aplicam-se as disposições e restrições definidas para o Sítio identificado, isolada ou cumulativamente com os regimes da RAN e da REN.
+2 - Nas áreas da estrutura ecológica em solo rural integrantes da Rede Natura 2000, aplicam-se as disposições e restrições definidas para o Sítio identificado, isolada ou cumulativamente com os regimes da [nome].
 
 3 - Nas áreas da estrutura ecológica em solo rural, que sejam abrangidas pelos Recursos Hídricos, aplica-se a regulamentação específica, isolada ou cumulativamente a qualquer outra condicionante.
 
@@ -864,7 +866,7 @@ c) Seja garantido um afastamento adequado aos limites dos aglomerados urbanos, b
 
 1 - Os espaços florestais de conservação constituem o conjunto do património natural mais sensível dos pontos de vista ecológico, paisagístico e ambiental e que requer maiores restrições de uso, para defesa e conservação das suas características e potencialidades.
 
-2 - Integram o conjunto destes espaços a Alagoa de D. João e os espaços classificados como naturais no POARC, que se integram na sub-região homogénea do Ribadouro-Montemuro.
+2 - Integram o conjunto destes espaços a [nome] e os espaços classificados como naturais no POARC, que se integram na sub-região homogénea do Ribadouro-Montemuro.
 
 ###### Artigo 37.º — Regime
 

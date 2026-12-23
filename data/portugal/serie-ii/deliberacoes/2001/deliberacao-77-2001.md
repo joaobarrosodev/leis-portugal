@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 77/2001
 
-Deliberação n.º 77/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 24 de Novembro de 2000 (acta n.º 34/CA/2000), analisada a proposta/DSFIF/316, de 23 de Novembro de 2000, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia João Solas, sita na Rua do Cónego Pereira Simões, freguesia de Espite, concelho de Ourém, distrito de Santarém, formulado em 5 de Janeiro de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, considerando que:
+Deliberação n.º 77/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 24 de Novembro de 2000 (acta n.º 34/CA/2000), analisada a proposta/DSFIF/316, de 23 de Novembro de 2000, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia [nome], sita na Rua do Cónego Pereira Simões, freguesia de Espite, concelho de Ourém, distrito de Santarém, formulado em 5 de Janeiro de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, considerando que:
 
 Para o local pretendido não existe aberto concurso para instalação de farmácia (n.º 16.º, n.º 1, da citada portaria);
 
@@ -96,6 +98,6 @@ Que não houve qualquer outra candidatura à pretendida transferência;
 
 Que foram ouvidas a ARS e a Câmara Municipal interessadas, tendo o parecer daquela sido favorável à transferência e não tendo esta emitido parecer no prazo legal:
 
-Delibera deferir o pedido de transferência da Farmácia João Solas para a localidade de Vilar dos Prazeres, freguesia de Nossa Senhora das Misericórdias, concelho de Ourém, distrito de Santarém, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+Delibera deferir o pedido de transferência da Farmácia [nome] para a localidade de Vilar dos Prazeres, freguesia de Nossa Senhora das Misericórdias, concelho de Ourém, distrito de Santarém, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
 24 de Novembro de 2000. - Pelo Conselho de Administração, o Presidente, Miguel Andrade.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,12 +106,12 @@ Oficial RHL RC:
 
 Alferes:
 
-ASPOF RHL 129537-D, Vasco Pinheiro Robalo - SDFA.
+ASPOF RHL [número], [nome] - SDFA.
 
 Conta a antiguidade e os efeitos administrativos desde 7 de Junho de 2001.
 
-Fica colocado na respectiva lista de antiguidade imediatamente à direita do ALF RHL 129536-F, Alexandre Miguel Pereira Oliveira Santos.
+Fica colocado na respectiva lista de antiguidade imediatamente à direita do ALF RHL [número], [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-4 de Outubro de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+4 de Outubro de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

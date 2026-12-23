@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -223,7 +225,7 @@ i) Apresentar ao Conselho Diretivo, até ao final de setembro de cada ano, o seu
 
 1 - A admissão de membros faz-se exclusivamente por deliberação do Conselho Diretivo do CEDIS.
 
-2 - As pessoas interessadas em tornar-se membros do CEDIS devem enviar a sua candidatura, em língua portuguesa ou em inglesa, por via eletrónica, para o endereço de email cedis@novalaw.unl.pt.
+2 - As pessoas interessadas em tornar-se membros do CEDIS devem enviar a sua candidatura, em língua portuguesa ou em inglesa, por via eletrónica, para o endereço de email [número].
 
 3 - A candidatura deve incluir:
 
@@ -629,7 +631,7 @@ NOVA Consumer Law
 
 NOVA Data-Driven Law
 
-NOVA Dispute Resolution Forum
+NOVA [nome]
 
 NOVA Green Lab
 
@@ -637,7 +639,7 @@ NOVA IPSI
 
 NOVA Ocean
 
-NOVA Refugee Clinic/Legal Clinic
+NOVA [nome]/Legal Clinic
 
 NOVA Tax Research Lab
 

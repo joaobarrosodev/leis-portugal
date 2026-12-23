@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 243/2025/2
 
-Por ter sido publicado com inexatidão o [Aviso n.º 5296/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/5296-2025-908734701), no Diário da República, 2.ª série, n.º 39, de 25 de fevereiro de 2025, referente à conclusão com sucesso do período experimental na carreira/categoria de técnico superior de Inês Isabel Vizinha Pinto, procede-se à sua retificação. Assim, onde se lê «contrato de trabalho em funções públicas por tempo determinado,» deve ler-se «contrato de trabalho em funções públicas por tempo indeterminado,».
+Por ter sido publicado com inexatidão o [Aviso n.º 5296/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/5296-2025-908734701), no Diário da República, 2.ª série, n.º 39, de 25 de fevereiro de 2025, referente à conclusão com sucesso do período experimental na carreira/categoria de técnico superior de [nome], procede-se à sua retificação. Assim, onde se lê «contrato de trabalho em funções públicas por tempo determinado,» deve ler-se «contrato de trabalho em funções públicas por tempo indeterminado,».
 
 26 de fevereiro de 2025. - O Vogal do Conselho Diretivo, Telmo Jorge Alves de Carvalho.
 

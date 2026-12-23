@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 1190/2004 - AP. - Por deliberação de 26 de Abril de 2004 do
 
 Centro de Saúde da Batalha:
 
-Marta Patrícia Roxo Pires - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
 Centro de Saúde de Campanhã:
 
-Ana Rita Dias Costa - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
-Andrea Joana Silva Fernandes - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
-Manuela Coelho Lopes - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
-Vera Mónica Silva Assunção Ramos - início em 5 de Março de 2004.
+[nome] - início em 5 de Março de 2004.
 
 7 de Junho de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

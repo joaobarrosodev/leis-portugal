@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 494/2004 (2.ª série)
 
-Edital n.º 494/2004 (2.ª série). - O Doutor Carlos Manuel Gaspar Leitão, juiz desembargador presidente do Tribunal da Relação de Coimbra e da Comissão de Elaboração das Listas de Gestores e Liquidatários deste distrito judicial, faz saber que os gestores/liquidatários judiciais, gestores e liquidatários judiciais, admitidos em 1999 e que constam da lista publicada no Diário da República, 2.ª série, n.º 103, de 4 de Maio de 1999, deverão requerer a renovação da sua inscrição até à data de 30 de Setembro de 2004, conforme o previsto no n.º 1 do artigo 3.º do mesmo diploma e deliberação da Comissão de 15 de Março corrente.
+Edital n.º 494/2004 (2.ª série). - O Doutor [nome], juiz desembargador presidente do Tribunal da Relação de Coimbra e da Comissão de Elaboração das Listas de Gestores e Liquidatários deste distrito judicial, faz saber que os gestores/liquidatários judiciais, gestores e liquidatários judiciais, admitidos em 1999 e que constam da lista publicada no Diário da República, 2.ª série, n.º 103, de 4 de Maio de 1999, deverão requerer a renovação da sua inscrição até à data de 30 de Setembro de 2004, conforme o previsto no n.º 1 do artigo 3.º do mesmo diploma e deliberação da Comissão de 15 de Março corrente.
 
 Deverão apresentar uma declaração assinada, sob compromisso de honra, em como não estão inscritos nem requereram a sua inscrição por outro distrito judicial.
 

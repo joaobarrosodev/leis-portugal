@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1216/2001 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 21 de Maio de 2001, proferida por competência delegada:
 
-Maria Teresa Conceição Ferreira de Almeida, técnica especialista de 1.ª classe de análises clínicas e saúde pública do quadro de pessoal desta Maternidade - deliberado atribuir o regime de horário acrescido, quarenta e duas horas semanais, com efeitos a partir de 1 de Junho de 2001.
+[nome], técnica especialista de 1.ª classe de análises clínicas e saúde pública do quadro de pessoal desta Maternidade - deliberado atribuir o regime de horário acrescido, quarenta e duas horas semanais, com efeitos a partir de 1 de Junho de 2001.
 
 25 de Maio de 2001. - O Administrador-Delegado, Leonel Rodrigues.

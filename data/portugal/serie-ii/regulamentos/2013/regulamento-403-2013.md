@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Regulamento n.º 403/2013
 
-Faz-se público que, considerando a publicação da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502) de 29 de agosto, que estabelece a duração do período normal de trabalho dos trabalhadores em funções públicas em oito horas por dia e quarenta horas por semana, importa proceder às necessárias adaptações ao Regulamento do horário de trabalho da Escola Superior de Educação do Instituto Politécnico do Porto, revogando o [Regulamento n.º 193/2008](https://diariodarepublica.pt/dr/detalhe/regulamento/193-2008-1099799), publicado no Diário da República, 2.ª série, de 10 de abril de 2008, tendo o Presidente da Escola Superior de Educação do Instituto Politécnico do Porto, Professor Doutor Paulo Alberto da Silva Pereira, aprovado o Regulamento de horários de trabalho do pessoal não docente anexo ao presente despacho e que dele faz parte integrante.
+Faz-se público que, considerando a publicação da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502) de 29 de agosto, que estabelece a duração do período normal de trabalho dos trabalhadores em funções públicas em oito horas por dia e quarenta horas por semana, importa proceder às necessárias adaptações ao Regulamento do horário de trabalho da Escola Superior de Educação do Instituto Politécnico do Porto, revogando o [Regulamento n.º 193/2008](https://diariodarepublica.pt/dr/detalhe/regulamento/193-2008-1099799), publicado no Diário da República, 2.ª série, de 10 de abril de 2008, tendo o Presidente da Escola Superior de Educação do Instituto Politécnico do Porto, Professor Doutor [nome], aprovado o Regulamento de horários de trabalho do pessoal não docente anexo ao presente despacho e que dele faz parte integrante.
 
 Regulamento de horários de trabalho da Escola Superior de Educação do Instituto Politécnico do Porto
 

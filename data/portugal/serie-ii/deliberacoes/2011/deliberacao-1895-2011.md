@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1815277:por
 title: Deliberação n.º 1895/2011
 short_title: null
-summary: Autorizada licença sem remuneração de longa duração à enfermeira Maria Manuela de Lemos Martins Cardoso, com efeitos
-  a 1 de Outubro de 2011
+summary: Autorizada licença sem remuneração de longa duração à enfermeira [nome], com efeitos a 1 de Outubro de 2011
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação n.º 1895/2011
 
-Por deliberação do Conselho de Administração do IPOPFG datada de 14 de Setembro de 2011, foi autorizada licença sem remuneração de longa duração, por seis anos, ao abrigo do artigo 234.º e 235.º da [Lei n.º 59/2009](https://diariodarepublica.pt/dr/detalhe/lei/59-2009-493991) de 11 de Setembro à Enfermeira Maria Manuela de Lemos Martins Cardoso, com efeitos a 01 de Outubro de 2011.
+Por deliberação do Conselho de Administração do IPOPFG datada de 14 de Setembro de 2011, foi autorizada licença sem remuneração de longa duração, por seis anos, ao abrigo do artigo 234.º e 235.º da [Lei n.º 59/2009](https://diariodarepublica.pt/dr/detalhe/lei/59-2009-493991) de 11 de Setembro à Enfermeira [nome], com efeitos a 01 de Outubro de 2011.
 
 20 de Setembro de 2011. - O Presidente do Conselho de Administração, Dr. José Maria Laranja Pontes.
 

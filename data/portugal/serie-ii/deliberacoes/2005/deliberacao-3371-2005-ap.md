@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 3371/2005 - AP. - Por deliberação do conselho de administração do Centro Hospitalar de Lisboa (Zona Central) de 26 de Julho de 2005:
 
-Dr. David Resende Barros de Andrade, assistente hospitalar de cirurgia geral do quadro do Centro Hospitalar de Lisboa (Zona Central) - autorizado o regime de dedicação exclusiva, com efeitos a 1 de Setembro de 2005, ao abrigo do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com as alterações do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro.
+Dr. [nome], assistente hospitalar de cirurgia geral do quadro do Centro Hospitalar de Lisboa (Zona Central) - autorizado o regime de dedicação exclusiva, com efeitos a 1 de Setembro de 2005, ao abrigo do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com as alterações do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro.
 
-20 de Setembro de 2005. - Pelo Director de Serviços, o Técnico Superior de 1.ª classe, Vítor Manuel Lima.
+20 de Setembro de 2005. - Pelo Director de Serviços, o Técnico Superior de 1.ª classe, [nome].

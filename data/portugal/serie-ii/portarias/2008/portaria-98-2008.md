@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1370096:por
 title: Portaria n.º 98/2008
 short_title: null
-summary: Concede a medalha da defesa nacional a Helena Maria Garcia Santos Aires
+summary: Concede a medalha da defesa nacional a [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Portaria n.º 98/2008
 
-A assistente administrativa especialista Helena Maria Garcia Santos Aires tem vindo a desempenhar de forma exemplar, extraordinariamente competente e muito dedicada, funções na Secretaria de Apoio do Gabinete do Ministro da Defesa Nacional desde 1990.
+A assistente administrativa especialista [nome] tem vindo a desempenhar de forma exemplar, extraordinariamente competente e muito dedicada, funções na Secretaria de Apoio do Gabinete do Ministro da Defesa Nacional desde 1990.
 
-Ao longo deste período de mais de quinze anos, tem a senhora Helena Aires revelado, de forma consistente e permanente, excepcionais qualidades de trabalho e espírito de colaboração, pelo que é de inteira e elementar justiça manifestar o meu público reconhecimento pelo esforço e empenho que vem dedicando ao Gabinete do Ministro da Defesa Nacional.
+Ao longo deste período de mais de quinze anos, tem a senhora [nome] revelado, de forma consistente e permanente, excepcionais qualidades de trabalho e espírito de colaboração, pelo que é de inteira e elementar justiça manifestar o meu público reconhecimento pelo esforço e empenho que vem dedicando ao Gabinete do Ministro da Defesa Nacional.
 
 O seu elevado profissionalismo, amplamente comprovado e reconhecido pelos meus antecessores, é consistentemente exercido e demonstrado ao longo da sua actividade diária na Secretaria de Apoio do Gabinete do Ministro da Defesa Nacional, traduzindo-se pela execução rigorosa e metódica das actividades sob sua responsabilidade, materializando um incontestável sentido do dever no desempenho do seu cargo, que exerce com brio e extrema dedicação.
 
 Por outro lado, merece também especial referência a sua postura pessoal que, pautada por uma natural disponibilidade e espontânea simpatia, a creditam como uma colaboradora de elevado mérito e uma referência entre os seus pares, conquistando a estima, a consideração e o respeito de todos pela sua conduta ao longo da sua permanência no Gabinete do Ministro da Defesa Nacional.
 
-Atentas as notáveis qualidades pessoais e profissionais reveladas pela assistente administrativa especialista Helena Maria Garcia Santos Aires nas funções que lhe estão cometidas, considero que a elevada competência e o extraordinário desempenho por si revelados, têm contribuído de forma significativa para a eficiência, prestígio e cumprimento da missão do Gabinete do Ministro da Defesa Nacional e, consequentemente, do Ministério da Defesa Nacional.
+Atentas as notáveis qualidades pessoais e profissionais reveladas pela assistente administrativa especialista [nome] nas funções que lhe estão cometidas, considero que a elevada competência e o extraordinário desempenho por si revelados, têm contribuído de forma significativa para a eficiência, prestígio e cumprimento da missão do Gabinete do Ministro da Defesa Nacional e, consequentemente, do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e no n.º 2 do artigo 27.º, todos do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 4ª classe à assistente administrativa especialista Helena Maria Garcia Santos Aires.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e no n.º 2 do artigo 27.º, todos do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 4ª classe à assistente administrativa especialista [nome].
 
 8 de Janeiro de 2008. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

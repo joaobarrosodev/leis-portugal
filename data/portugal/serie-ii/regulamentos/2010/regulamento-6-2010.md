@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -321,6 +323,6 @@ Os casos omissos e as dúvidas resultantes da aplicação do presente Estatuto s
 
 O presente Estatuto entra em vigor na data da sua aprovação pelo Reitor.
 
-Data: Serviços de Acção Social da Universidade dos Açores, 30 de Novembro de 2009. - Nome: Avelino de Freitas de Meneses, Cargo: Reitor.
+Data: Serviços de Acção Social da Universidade dos Açores, 30 de Novembro de 2009. - Nome: [nome]: Reitor.
 
 202745182

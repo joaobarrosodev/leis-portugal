@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1538/2010
 
-Por ter saído com inexactidão o despacho n.º 11 744/2010, publicado no Diário da República, 2.ª série, n.º 139, de 20 de Julho de 2010, a p. 38 933, rectifica-se que onde se lê «Maria de Fátima Viana da Rocha, dietista principal de 1.ª classe» deve ler-se «Maria de Fátima Viana da Rocha, dietista especialista de 1.ª classe».
+Por ter saído com inexactidão o despacho n.º 11 744/2010, publicado no Diário da República, 2.ª série, n.º 139, de 20 de Julho de 2010, a p. 38 933, rectifica-se que onde se lê «[nome], dietista principal de 1.ª classe» deve ler-se «[nome], dietista especialista de 1.ª classe».
 
 22 de Julho de 2010. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.
 

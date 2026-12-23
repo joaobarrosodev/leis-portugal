@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1472/2000 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 27 de Julho de 2000, no uso das competências delegadas:
 
-Isabel Maria Abreu e Silva Gomes Ferreira - nomeada definitivamente, precedido de concurso, no lugar de assistente de medicina interna, da clínica oncológica V, da carreira médica hospitalar, em regime de dedicação exclusiva com quarenta e duas horas semanais, do quadro de pessoal deste Centro.
+[nome] - nomeada definitivamente, precedido de concurso, no lugar de assistente de medicina interna, da clínica oncológica V, da carreira médica hospitalar, em regime de dedicação exclusiva com quarenta e duas horas semanais, do quadro de pessoal deste Centro.
 
-Pedro Manuel Rodrigues Júnior - nomeado provisoriamente, precedido de concurso, no lugar de técnico profissional de 2.ª classe, do grupo de pessoal técnico-profissional, nível 3, da carreira de desenhador, do quadro de pessoal deste Centro.
+[nome] - nomeado provisoriamente, precedido de concurso, no lugar de técnico profissional de 2.ª classe, do grupo de pessoal técnico-profissional, nível 3, da carreira de desenhador, do quadro de pessoal deste Centro.
 
 (Isenta de declaração de conformidade do Tribunal de Contas.)
 

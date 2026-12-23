@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3000092:por
 title: Portaria n.º 562/2008
 short_title: null
-summary: Abate ao QP o capitão NIM 06008095, Ricardo Bruno Gil Serôdio
+summary: Abate ao QP o capitão NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Portaria n.º 562/2008
 
-Por portaria de 14 de Maio de 2008 do Ajudante General do Exército, no uso da delegação de competências conferida pelo despacho n.º 4316/2007 de 22SET06 de S. Ex.ª o GEN CEME, inserto no DR n.º 49 - 2.ª série - de 09MAR07, foi abatido aos Quadros Permanentes o CAP ENG NIM 06008095 - Ricardo Bruno Gil Serôdio, do RE 3, nos termos da alínea c) do n.º 1 do artigo 170.º do EMFAR, a partir de 05 de Maio de 2008.
+Por portaria de 14 de Maio de 2008 do Ajudante General do Exército, no uso da delegação de competências conferida pelo despacho n.º 4316/2007 de 22SET06 de S. Ex.ª o GEN CEME, inserto no DR n.º 49 - 2.ª série - de 09MAR07, foi abatido aos Quadros Permanentes o CAP ENG NIM [número] - [nome], do RE 3, nos termos da alínea c) do n.º 1 do artigo 170.º do EMFAR, a partir de 05 de Maio de 2008.
 
 29 de Maio de 2008. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.

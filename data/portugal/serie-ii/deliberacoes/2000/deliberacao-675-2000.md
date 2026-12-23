@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Deliberação n.º 675/2000. - O conselho de administração do INFARMED, através da sua deliberação n.º 547/II, de 24 de Março de 1999, publicada no Diário da República, 2ª série, n.º 187, de 12 de Agosto de 1999, com fundamento em razões de saúde pública e como medida cautelar, deliberou suspender, por um período de 90 dias, as AIM dos medicamentos contendo a substância Nimesulida, nas seguintes formulações pediátricas:
 
-Nimed Pediátrico, suspensão oral a 1%, com o registo n.º 2142990;
+Nimed Pediátrico, suspensão oral a 1%, com o registo n.º [número];
 
-Nimed Júnior, granulado a 50mg, com o registo n.º 9692111;
+[nome], granulado a 50mg, com o registo n.º 9692111;
 
-Aulin Pediátrico, suspensão oral a 1%, com o registo n.º 2139590;
+Aulin Pediátrico, suspensão oral a 1%, com o registo n.º [número];
 
-Aulin Júnior, granulado a 50mg, com o registo n.º 9696708;
+[nome], granulado a 50mg, com o registo n.º 9696708;
 
 Donulide Pediátrico, com o registo n.º 2266096.
 
@@ -108,13 +110,13 @@ Considerando que os titulares da AIM decidiram suspender a comercialização das
 
 Assim, nos termos das disposições conjugadas dos artigos 15.º, n.º 1, alínea a), e 11.º, n.º 1, alínea e), todos do [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, e ao abrigo do n.º 3.1 do despacho n.º 6099/2000 (2.ª série), de 8 de Fevereiro de 2000, do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 65, de 17 de Março de 2000, o conselho de administração do INFARMED delibera suspender por 90 dias as autorizações de introdução no mercado dos medicamentos contendo a substância Nimesulida nas seguintes formulações pediátricas:
 
-Nimed Pediátrico, suspensão oral a 1%, com o registo n.º 2142990;
+Nimed Pediátrico, suspensão oral a 1%, com o registo n.º [número];
 
-Nimed Júnior, granulado a 50mg, com o registo n.º 9692111;
+[nome], granulado a 50mg, com o registo n.º 9692111;
 
-Aulin Pediátrico, suspensão oral a 1%, com o registo n.º 2139590;
+Aulin Pediátrico, suspensão oral a 1%, com o registo n.º [número];
 
-Aulin Júnior, granulado a 50mg, com o registo n.º 9696708;
+[nome], granulado a 50mg, com o registo n.º 9696708;
 
 Donulide Pediátrico, com o registo n.º 2266096.
 

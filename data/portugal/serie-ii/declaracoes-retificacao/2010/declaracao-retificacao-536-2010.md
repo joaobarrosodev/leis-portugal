@@ -4,7 +4,7 @@ id: pt:dre:2104556:por
 title: Declaração de Rectificação n.º 536/2010
 short_title: null
 summary: Rectifica o escalão e índice pelo qual vai ser remunerado o professor associado da Faculdade de Letras da Universidade
-  do Porto Doutor António José Machuco Pacheco Rosa
+  do Porto Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 536/2010
 
-Para os devidos efeitos se rectifica que no despacho (extracto) n.º 3137/2010, publicado no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro de 2010, a p. 7306, relativo ao Doutor António José Machuco Pacheco Rosa, onde se lê «sendo remunerado pelo escalão 1, índice 220» deve ler-se «sendo remunerado pelo escalão 1, índice 245».
+Para os devidos efeitos se rectifica que no despacho (extracto) n.º 3137/2010, publicado no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro de 2010, a p. 7306, relativo ao Doutor [nome], onde se lê «sendo remunerado pelo escalão 1, índice 220» deve ler-se «sendo remunerado pelo escalão 1, índice 245».
 
 10 de Março de 2010. - O Reitor, José Carlos Diogo Marques dos Santos.
 

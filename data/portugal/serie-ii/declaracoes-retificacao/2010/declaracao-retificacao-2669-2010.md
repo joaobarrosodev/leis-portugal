@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1030746:por
 title: Declaração de Rectificação n.º 2669/2010
 short_title: null
-summary: Rectificação de nome - Dr. Alberto Jesus Sobrinho
+summary: Rectificação de nome - Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 2669/2010
 
-Por ter saído com inexactidão o despacho (extracto) n.º 18 747/2010 no Diário da República, 2.ª série, n.º 243, de 17 de Dezembro de 2010, rectifica-se que onde se lê «António Alberto Jesus Sobrinho» deve ler-se «Alberto Jesus Sobrinho».
+Por ter saído com inexactidão o despacho (extracto) n.º 18 747/2010 no Diário da República, 2.ª série, n.º 243, de 17 de Dezembro de 2010, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
-17 de Dezembro de 2010. - O Juiz-Secretário, Luís Miguel Vaz da Fonseca Martins.
+17 de Dezembro de 2010. - O Juiz-Secretário, [nome].
 
 204097186

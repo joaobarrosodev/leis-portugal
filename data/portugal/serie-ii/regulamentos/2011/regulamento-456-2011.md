@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 Dr. José Inácio Marques Eduardo, Presidente da Câmara Municipal de Lagoa (Algarve):
 
-Torna público que, a Assembleia Municipal, em sua sessão ordinária realizada no dia 27 de Junho de 2011, aprovou sob proposta da Câmara Municipal aprovada na reunião ordinária realizada no dia 16 de Novembro de 2010 o "Regulamento Municipal de Gestão, Funcionamento e Utilização de Instalações Desportivas", cujo projecto foi nos termos do artigo 118.º do Código do Procedimento Administrativo submetido a apreciação pública, através de edital afixado nos lugares habituais, publicado no "Jornal Gazeta de Lagoa", em 27 de Maio de 2011, no Jornal Correio da Manhã em 23 de Maio de 2011, no site do Munícipio em www.cm-lagoa.pt e no Diário da República, 2.ª série, n.º 94 de 16 de Maio de 2011.
+Torna público que, a Assembleia Municipal, em sua sessão ordinária realizada no dia 27 de Junho de 2011, aprovou sob proposta da Câmara Municipal aprovada na reunião ordinária realizada no dia 16 de Novembro de 2010 o "Regulamento Municipal de Gestão, Funcionamento e Utilização de Instalações Desportivas", cujo projecto foi nos termos do artigo 118.º do Código do Procedimento Administrativo submetido a apreciação pública, através de edital afixado nos lugares habituais, publicado no "Jornal [nome]", em 27 de Maio de 2011, no Jornal Correio da Manhã em 23 de Maio de 2011, no site do Munícipio em www.cm-lagoa.pt e no Diário da República, 2.ª série, n.º 94 de 16 de Maio de 2011.
 
 Estando assim cumpridos todos os requisitos necessários, a seguir se publica o mencionado Regulamento e respectivos anexos que entrará em vigor imediatamente após a sua publicação no Diário da República.
 

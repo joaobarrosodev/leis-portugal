@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:66679457:por
 title: Regulamento n.º 97/2015
 short_title: null
-summary: Regulamento dos Serviços do Instituto de Tecnologia Química e Biológica António Xavier
+summary: Regulamento dos Serviços do Instituto de Tecnologia Química e Biológica [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,19 +102,19 @@ validation:
 
 # Regulamento n.º 97/2015
 
-Nos termos do n.º 4 do artigo 8.º dos Estatutos do Instituto, publicados no Diário da República, 2.ª série - n.º 53, de 17 de março, obtido o parecer positivo do Conselho do Instituto, em reunião de 15 de dezembro de 2014, aprovo o Regulamento dos Serviços do Instituto de Tecnologia Química e Biológica António Xavier da Universidade Nova de Lisboa.
+Nos termos do n.º 4 do artigo 8.º dos Estatutos do Instituto, publicados no Diário da República, 2.ª série - n.º 53, de 17 de março, obtido o parecer positivo do Conselho do Instituto, em reunião de 15 de dezembro de 2014, aprovo o Regulamento dos Serviços do Instituto de Tecnologia Química e Biológica [nome].
 
-Regulamento dos Serviços do Instituto de Tecnologia Química e Biológica António Xavier
+Regulamento dos Serviços do Instituto de Tecnologia Química e Biológica [nome]
 
 Preâmbulo
 
-O presente documento revê o [Regulamento n.º 501/2009](https://diariodarepublica.pt/dr/detalhe/regulamento/501-2009-3659545), publicado no Diário da República, 2.ª Serie - n.º 243, de 17 de dezembro, que definia o funcionamento orgânico dos serviços que dão apoio às atividades do Instituto de Tecnologia Química e Biológica António Xavier da Universidade Nova de Lisboa (ITQB), na sequência da publicação do Regulamento dos Cargos de Direção Intermédia da Universidade Nova de Lisboa ([Despacho n.º 15137/2013](https://diariodarepublica.pt/dr/detalhe/despacho/15137-2013-2846408), de 20 de novembro). A par da racionalização de meios promove-se a consolidação de uma estrutura de funcionamento adequada para a consecução dos objetivos do Instituto na busca da melhoria da capacidade de resposta às áreas científicas e de ensino. (Organigrama do ITQB em Anexo)
+O presente documento revê o [Regulamento n.º 501/2009](https://diariodarepublica.pt/dr/detalhe/regulamento/501-2009-3659545), publicado no Diário da República, 2.ª Serie - n.º 243, de 17 de dezembro, que definia o funcionamento orgânico dos serviços que dão apoio às atividades do Instituto de Tecnologia Química e Biológica [nome] (ITQB), na sequência da publicação do Regulamento dos Cargos de Direção Intermédia da Universidade Nova de Lisboa ([Despacho n.º 15137/2013](https://diariodarepublica.pt/dr/detalhe/despacho/15137-2013-2846408), de 20 de novembro). A par da racionalização de meios promove-se a consolidação de uma estrutura de funcionamento adequada para a consecução dos objetivos do Instituto na busca da melhoria da capacidade de resposta às áreas científicas e de ensino. (Organigrama do ITQB em Anexo)
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Identidade e Missão
 
-O Instituto de Tecnologia Química e Biológica António Xavier da Universidade Nova de Lisboa (ITQB) é uma instituição universitária de investigação e ensino que tem como missão "desenvolver investigação científica e ensino avançado em química, ciências da vida e tecnologias associadas, bem como prestar serviços à comunidade e desenvolver atividades de extensão universitária, incluindo a promoção da ciência e da tecnologia".
+O Instituto de Tecnologia Química e Biológica [nome] (ITQB) é uma instituição universitária de investigação e ensino que tem como missão "desenvolver investigação científica e ensino avançado em química, ciências da vida e tecnologias associadas, bem como prestar serviços à comunidade e desenvolver atividades de extensão universitária, incluindo a promoção da ciência e da tecnologia".
 
 ###### Artigo 2.º — Natureza jurídica
 
@@ -214,7 +216,7 @@ c) Divulgar a informação sobre as ações de formação e outras atividades da
 
 3 - À DSC compete, sem prejuízo da criação de outras unidades, coordenar o apoio técnico das seguintes unidades do ITQB:
 
-a) Centro de Ressonância Magnética António Xavier (CERMAX),
+a) Centro de Ressonância Magnética [nome] (CERMAX),
 
 São funções do CERMAX o desenvolvimento da técnica de ressonância magnética nuclear (RMN) numa vasta gama de aplicações, que incluem, entre outros, a determinação de estruturas de proteínas ou pequenas moléculas, estudos metabólicos, de ciência dos materiais e de RMN" in vivo".
 

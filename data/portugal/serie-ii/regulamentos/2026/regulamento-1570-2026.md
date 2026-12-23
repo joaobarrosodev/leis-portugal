@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -209,7 +211,7 @@ a) Via eletrónica, para o endereço eletrónico secretaria@ufasa.pt até às 23
 
 b) Presencialmente na sede e delegação da União das Freguesias, durante o horário de funcionamento das mesmas, até à data-limite do prazo de entrega de propostas;
 
-c) Através de correio postal dirigido à Comissão de Acompanhamento do OP - União das Freguesias de Azueira e Sobral da Abelheira, Largo do Jardim n.º 10, Livramento, 2665-015 Azueira. Só serão válidas as propostas cujo carimbo postal corresponda à data-limite do prazo de entrega das propostas.
+c) Através de correio postal dirigido à Comissão de Acompanhamento do OP - União das Freguesias de Azueira e Sobral da Abelheira, Largo [morada], Livramento, [morada] Azueira. Só serão válidas as propostas cujo carimbo postal corresponda à data-limite do prazo de entrega das propostas.
 
 5 - Não são consideradas válidas as propostas entregues por outras vias nem as que excedam o prazo previsto para esse efeito.
 

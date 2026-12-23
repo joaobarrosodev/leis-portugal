@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -204,9 +206,9 @@ A Junta integra o regime de prevenção da corrupção previsto no [Decreto-Lei 
 
 1 - A Junta disponibilizará canais internos para a receção de denúncias sobre infrações, com garantia de confidencialidade e proteção dos denunciantes, em conformidade com o regime aplicável, nomeadamente:
 
-a) Envio de email para o seguinte endereço eletrónico: junta.galegos@gmail.com;
+a) Envio de email para o seguinte endereço eletrónico: [número];
 
-b) Por telefone: 253038922
+b) Por telefone: [número]
 
 c) Presencialmente, agendando uma reunião;
 
@@ -294,7 +296,7 @@ Declaração de Rendimentos, Património e Interesses
 
 Nome: ___
 
-Cargo: ___
+[nome]: ___
 
 NIF: ___
 
@@ -366,13 +368,13 @@ O presente procedimento regula a receção, análise, tratamento e arquivo de de
 
 A Junta disponibiliza os seguintes canais internos:
 
-Canal escrito confidencial: junta.galegos@gmail.com
+Canal escrito confidencial: [número]
 
 Entrega em mão em envelope fechado ao Presidente ou membro designado;
 
 Canal presencial, mediante agendamento.
 
-Telefone: 253038922
+Telefone: [número]
 
 Por correio: Av. Santa Maria FC, 240 4750-469 Galegos (Santa Maria)
 

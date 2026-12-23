@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 491/2011
 
-Por ter sido redigido com inexactidão o aviso n.º 3301/2011, publicado no Diário da República, 2.ª série, n.º 21, de 31 de Janeiro de 2011, referente à renovação da comissão de serviço de chefe de divisão de Educação, rectifica-se que onde se lê «O Vereador, com competência delegada, Dr. Domingos Ribeiro Pereira» deve ler-se «O Presidente da Câmara, Miguel Jorge Costa Gomes».
+Por ter sido redigido com inexactidão o aviso n.º 3301/2011, publicado no Diário da República, 2.ª série, n.º 21, de 31 de Janeiro de 2011, referente à renovação da comissão de serviço de chefe de divisão de Educação, rectifica-se que onde se lê «O Vereador, com competência delegada, Dr. [nome]» deve ler-se «O Presidente da Câmara, Miguel Jorge Costa Gomes».
 
 1 de Fevereiro de 2011. - O Vereador, com competência delegada, Domingos Ribeiro Pereira.
 

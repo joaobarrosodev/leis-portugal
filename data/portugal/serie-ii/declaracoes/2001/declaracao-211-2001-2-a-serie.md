@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 211/2001 (2.ª série)
 
-Declaração n.º 211/2001 (2.ª série). - Declara-se que, nos termos do artigo 42.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, foi abatida à lista de classificação final do concurso interno com vista ao preenchimento de três lugares de assistente administrativo da carreira de assistente administrativo do quadro dos Serviços de Acção Social da Universidade do Porto, aberto por aviso publicado no Diário da República, 2.ª série, n.º 181, de 7 de Agosto de 2000, a candidata Maria Sónia Soares de Araújo, posicionada em 4.º lugar.
+Declaração n.º 211/2001 (2.ª série). - Declara-se que, nos termos do artigo 42.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, foi abatida à lista de classificação final do concurso interno com vista ao preenchimento de três lugares de assistente administrativo da carreira de assistente administrativo do quadro dos Serviços de Acção Social da Universidade do Porto, aberto por aviso publicado no Diário da República, 2.ª série, n.º 181, de 7 de Agosto de 2000, a candidata [nome], posicionada em 4.º lugar.
 
 12 de Junho de 2001. - O Administrador para a Acção Social, João da Cruz Carvalho.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ Ao abrigo do disposto na alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.�
 
 Onde se lê:
 
-"O presente despacho produz efeitos a 17 de abril de 2024, ficando por este meio ratificados, ao abrigo do disposto no n.º 3 do artigo 164.º do Código do Procedimento Administrativo, todos os atos que, no âmbito dos poderes ora delegados, tenham sido praticados pelo chefe do meu Gabinete, mestre Gustavo André Esteves Alves Madeira, desde aquela data."
+"O presente despacho produz efeitos a 17 de abril de 2024, ficando por este meio ratificados, ao abrigo do disposto no n.º 3 do artigo 164.º do Código do Procedimento Administrativo, todos os atos que, no âmbito dos poderes ora delegados, tenham sido praticados pelo chefe do meu Gabinete, mestre [nome], desde aquela data."
 
 deve ler-se:
 
-"O presente despacho produz efeitos a 17 de abril de 2024, ficando por este meio ratificados, ao abrigo do disposto no n.º 3 do artigo 164.º do Código do Procedimento Administrativo, todos os atos que, no âmbito dos poderes ora delegados, tenham sido praticados pelo chefe do meu Gabinete, licenciado Rui Guilherme Matias Rodrigues Susana, desde aquela data."
+"O presente despacho produz efeitos a 17 de abril de 2024, ficando por este meio ratificados, ao abrigo do disposto no n.º 3 do artigo 164.º do Código do Procedimento Administrativo, todos os atos que, no âmbito dos poderes ora delegados, tenham sido praticados pelo chefe do meu Gabinete, licenciado [nome], desde aquela data."
 
 29 de outubro de 2024. - O Secretário-Geral, David Xavier.
 

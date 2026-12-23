@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,6 +210,6 @@ Independentemente do exercício do direito de propriedade do titular da marca ou
 
 O presente regulamento entra em vigor no dia 1 de março de 2016.
 
-18 de janeiro de 2016. - O Conselho de Administração da Entidade Nacional para o Mercado de Combustíveis, E. P. E.: Paulo Carmona, Presidente - José Reis, Vogal Executivo.
+18 de janeiro de 2016. - O Conselho de Administração da Entidade Nacional para o Mercado de Combustíveis, E. P. E.: [nome], Presidente - [nome], Vogal Executivo.
 
 209277396

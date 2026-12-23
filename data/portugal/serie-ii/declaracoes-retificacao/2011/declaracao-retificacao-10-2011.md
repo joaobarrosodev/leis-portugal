@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,32 +102,6 @@ Por não ter sido publicada a nota curricular referente à deliberação (extrac
 
 Nota curricular
 
-Isabel Rodrigues Pardal de Carvalho Rodrigues.
-
-Nasceu no Porto em 16 de Dezembro de 1958.
-
-Licenciou-se em Medicina na Faculdade de Ciências Médicas de Lisboa em 1982.
-
-Fez o Internato Geral no Hospital Distrital de Cascais de Janeiro de 1983 a Dezembro de 1985.
-
-Fez exame de acesso à especialidade em 1985, tendo optado pela carreira de clínica geral.
-
-Foi colocada no Centro de Saúde da Parede, Extensão de Tires, em Janeiro de 1986, como médica de família.
-
-Fez o curso de Medicina do Trabalho na Escola Nacional de Saúde Pública de Lisboa em 1990-1991.
-
-Optou pela exclusividade em 1993.
-
-É coordenadora do programa de prevenção e controlo dos tumores malignos no Centro de Saúde da Parede desde 1993, colaborando directamente com o ROR-SUL no IPO.
-
-Frequentou a «Formação específica em exercício» em 1994-1995, passando a assistente da carreira de clínica geral.
-
-Passou ao grau de assistente graduada em clínica geral em 1996.
-
-Frequentou, no Centro de Saúde da Parede, os cursos de formação profissional «Relações interpessoais», «Gestão e sistemas de qualidade» e «Gestão da qualidade com vista à mudança organizacional», de Julho a Dezembro de 2006.
-
-Iniciou actividade na USF Emergir em 28 de Abril de 2009, na Extensão de São Domingos de Rana.
-
-Ocupa o lugar de 3.º vogal no conselho clínico do ACES de Cascais desde Abril de 2009, tendo frequentado de Maio de 2009 a Maio de 2010 o «Programa avançado de gestão, governação clínica, liderança e TI para conselhos clínicos dos ACES - PACES TEAM».
+[…]
 
 204111449

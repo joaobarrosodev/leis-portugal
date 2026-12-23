@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -244,7 +246,7 @@ Artigo 15.º
 
 1 -...
 
-2 - Sem prejuízo da legislação aplicável, nomeadamente para a RAN e REN, é autorizada a construção de habitação para os produtores agrícolas e ou proprietários dos prédios rústicos, a construção de edificações de apoio à actividade agrícola, assim como a instalação de estabelecimentos industriais desde que compatíveis com a actividade associada à classe de espaço.
+2 - Sem prejuízo da legislação aplicável, nomeadamente para a [nome], é autorizada a construção de habitação para os produtores agrícolas e ou proprietários dos prédios rústicos, a construção de edificações de apoio à actividade agrícola, assim como a instalação de estabelecimentos industriais desde que compatíveis com a actividade associada à classe de espaço.
 
 3 - Nas condições do número anterior, é também permitida a instalação de actividades turísticas sob a forma de TER (turismo em espaço rural).
 
@@ -554,7 +556,7 @@ c) Planta de condicionantes desdobrada em:
 
 c.1) Planta de condicionantes;
 
-c.2) Planta de condicionantes - RAN e REN.
+c.2) Planta de condicionantes - [nome].
 
 2 - O PDMVV é acompanhado por:
 
@@ -740,7 +742,7 @@ Marcos Geodésicos.
 
 2 - Os aglomerados urbanos são áreas destinadas ao uso urbano e delimitados pelo seu perímetro urbano, e representadas nas plantas de ordenamento - escala 1/5.000 e são: Vila Viçosa, Bencatel, S. Romão e Pardais.
 
-3 - Os núcleos rurais são lugares inseridos em solo rural e sem perímetro urbano, que pelas suas características e dimensão populacional requerem regras próprias de uso e ocupações, sendo os seguintes: Aldeia da Freira, Azenha Cimeira, Fonte Soeiro e Montes Claros.
+3 - Os núcleos rurais são lugares inseridos em solo rural e sem perímetro urbano, que pelas suas características e dimensão populacional requerem regras próprias de uso e ocupações, sendo os seguintes: Aldeia da Freira, [nome], Fonte [nome].
 
 ###### Artigo 10.º — Hierarquia dos aglomerados
 
@@ -754,7 +756,7 @@ Nível II - Bencatel e S. Romão;
 
 Nível III - Pardais;
 
-Nível IV - Núcleos Rurais - Aldeia da Freira, Azenha Cimeira, Fonte Soeiro e Montes Claros.
+Nível IV - Núcleos Rurais - Aldeia da Freira, [nome], Fonte [nome].
 
 3 - O regime de edificabilidade é o definido no Capítulo IV para os núcleos rurais e no Capítulo V para os aglomerados urbanos.
 
@@ -854,7 +856,7 @@ d) Paraíso - hospedaria e actividades turísticas.
 
 1 - Os Espaços Agrícolas são constituídos por áreas destinadas a assegurar a produção agrícola, alimentar ou não, integrando solos incluídos na RAN e outros solos com interesse local, nomeadamente onde existem vinhas que dão ou possam vir a dar origem a vinhos VQPRD e pomares regados, subdividindo-se em Área Agrícola Preferencial e Área Agrícola Condicionada.
 
-2 - Sem prejuízo da legislação aplicável, nomeadamente para a RAN e REN, é autorizada a construção de habitação para os produtores agrícolas e ou proprietários dos prédios rústicos, a construção de edificações de apoio à actividade agrícola, assim como a instalação de estabelecimentos industriais desde que compatíveis com a actividade associada à classe de espaço.
+2 - Sem prejuízo da legislação aplicável, nomeadamente para a [nome], é autorizada a construção de habitação para os produtores agrícolas e ou proprietários dos prédios rústicos, a construção de edificações de apoio à actividade agrícola, assim como a instalação de estabelecimentos industriais desde que compatíveis com a actividade associada à classe de espaço.
 
 3 - Nas condições do número anterior, é também permitida a instalação de actividades turísticas sob a forma de TER (turismo em espaço rural).
 

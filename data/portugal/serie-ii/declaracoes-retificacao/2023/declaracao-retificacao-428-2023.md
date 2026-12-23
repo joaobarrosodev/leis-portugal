@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,35 +95,35 @@ Para os devidos efeitos, torna-se público que, relativamente ao aviso de abertu
 
 Onde se lê:
 
-«2.º Vogal efetivo - José António Pereira Delgado Alves, Assistente Graduado Sénior, Hospital Professor Doutor Fernando Fonseca, EPE;»
+«2.º Vogal efetivo - [nome], Assistente Graduado Sénior, Hospital Professor Doutor Fernando Fonseca, EPE;»
 
 deve ler-se:
 
-«2.º Vogal efetivo - Professor Doutor José António Pereira Delgado Alves, Assistente Graduado Sénior, Hospital Professor Doutor Fernando Fonseca, EPE;»
+«2.º Vogal efetivo - Professor Doutor [nome], Assistente Graduado Sénior, Hospital Professor Doutor Fernando Fonseca, EPE;»
 
 Onde se lê:
 
-«1.º Vogal Suplente - Dr. António Augusto Lourenço Confraria Jorge Silva, Assistente Graduado Sénior, Administração Regional de Saúde Lisboa e Vale do Tejo, IP;»
+«1.º Vogal Suplente - Dr. [nome], Assistente Graduado Sénior, Administração Regional de Saúde Lisboa e Vale do Tejo, IP;»
 
 deve ler-se:
 
-«1.º Vogal Suplente - Dr. António Augusto Lourenço Confraria Jorge Silva, Assistente Graduado Sénior, Instituto Português de Oncologia de Lisboa, Francisco Gentil, EPE;»
+«1.º Vogal Suplente - Dr. [nome], Assistente Graduado Sénior, Instituto Português de Oncologia de Lisboa, Francisco Gentil, EPE;»
 
 Onde se lê:
 
-«2.º Vogal suplente - Dr.ª Natália Sofia Cláudio António, Assistente, Centro Hospitalar e Universitário de Coimbra, EPE.»
+«2.º Vogal suplente - Dr.ª [nome], Assistente, Centro Hospitalar e Universitário de Coimbra, EPE.»
 
 deve ler-se:
 
-«2.º Vogal suplente - Professora Doutora Natália Sofia Cláudio António, Assistente, Centro Hospitalar e Universitário de Coimbra, EPE.»
+«2.º Vogal suplente - Professora [nome], Assistente, Centro Hospitalar e Universitário de Coimbra, EPE.»
 
 Onde se lê:
 
-«2.º Vogal suplente - Dr.ª Teresa de Jesus Paixão Martinho Valente, Assistente Graduada, Centro Hospitalar Lisboa Ocidental, EPE.»
+«2.º Vogal suplente - Dr.ª [nome], Assistente Graduada, Centro Hospitalar Lisboa Ocidental, EPE.»
 
 deve ler-se:
 
-«2.º Vogal suplente - Dr.ª Teresa de Jesus Paixão Martinho Valente, Assistente Graduada, Hospital Professor Doutor Fernando Fonseca, EPE.»
+«2.º Vogal suplente - Dr.ª [nome], Assistente Graduada, Hospital Professor Doutor Fernando Fonseca, EPE.»
 
 23 de maio de 2023. - A Vogal do Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., Josélia Maria Gomes Mestre Gonçalves.
 

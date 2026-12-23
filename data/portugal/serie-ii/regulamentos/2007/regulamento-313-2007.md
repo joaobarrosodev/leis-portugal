@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ A presente norma regulamentar aplica-se a todas as empresas de seguros, sediadas
 
 ###### Artigo 4.º — Pagamento
 
-1 - Os montantes devidos pelas empresas de seguros ao FGA, são pagos através de depósito na conta n.º 0697801582726, da Caixa Geral de Depósitos, denominada Instituto de Seguros de Portugal - FGA, no mês seguinte a cada trimestre civil de cobrança, nos termos do n.º 6 do artigo 58.º do [Decreto-Lei n.º 291/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/291-2007-640637), de 21 de Agosto.
+1 - Os montantes devidos pelas empresas de seguros ao FGA, são pagos através de depósito na conta n.º [número], da Caixa Geral de Depósitos, denominada Instituto de Seguros de Portugal - FGA, no mês seguinte a cada trimestre civil de cobrança, nos termos do n.º 6 do artigo 58.º do [Decreto-Lei n.º 291/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/291-2007-640637), de 21 de Agosto.
 
 2 - Nos contratos celebrados em regime de co-seguro, a empresa de seguros líder do contrato é responsável pelo pagamento da totalidade do valor cobrado a que se referem os n.os 1 e 2 do artigo anterior.
 

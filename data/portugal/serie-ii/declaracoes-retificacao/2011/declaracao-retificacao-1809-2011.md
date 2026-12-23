@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Declaração de rectificação n.º 1809/2011
 
-Por ter sido publicado com inexactidão, rectifica-se o despacho n.º 13554/2011, publicado no Diário da República, 2.ª série, n.º 195, de 11 de Outubro de 2011. Assim, onde se lê «Joaquim Manuel Reduto Prazeres» deve ler-se «Joaquim José Reduto Prazeres».
+Por ter sido publicado com inexactidão, rectifica-se o despacho n.º 13554/2011, publicado no Diário da República, 2.ª série, n.º 195, de 11 de Outubro de 2011. Assim, onde se lê «[nome]» deve ler-se «[nome]».
 
 27 de Outubro de 2011. - A Presidente, Ana Paula Laborinho.
 

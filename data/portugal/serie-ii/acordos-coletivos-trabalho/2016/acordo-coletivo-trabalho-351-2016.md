@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -489,9 +491,9 @@ Vítor Manuel Martins Guerreiro, Presidente da Câmara Municipal de São Brás d
 
 Pela Associação Sindical:
 
-Jorge Nobre dos Santos, Secretário-Geral da FESAP.
+[nome], Secretário-Geral da FESAP.
 
-José Joaquim Abraão, Vice-Secretário-Geral da FESAP.
+[nome], Vice-Secretário-Geral da FESAP.
 
 Depositado em 24 de maio 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 204/2016, a fls. 32 do Livro n.º 2.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Sob proposta da Reitoria, o Senado da Universidade de Coimbra, através da delib
 
 2) A alteração do quadro de pessoal não docente da Faculdade de Medicina da Universidade de Coimbra através da criação de um sub-quadro dentro do mesmo, referente ao Laboratório de Medicina Nuclear Convencional, com um total de 7 lugares da carreira de técnico de diagnóstico e terapêutica, através de:
 
-Transferência de todos os lugares da carreira de técnico de diagnóstico e terapêutica de medicina nuclear existentes no quadro de pessoal não docente da Faculdade de Medicina (5 lugares, 4 deles ocupados pelos seguintes funcionários: Agostinho Martins Oliveira, António José Saraiva, António Oliveira Vilas e Fernando Cardoso Simões e 1 lugar vago);
+Transferência de todos os lugares da carreira de técnico de diagnóstico e terapêutica de medicina nuclear existentes no quadro de pessoal não docente da Faculdade de Medicina (5 lugares, 4 deles ocupados pelos seguintes funcionários: [nome], [nome], [nome] e 1 lugar vago);
 
-Transferência de 1 lugar de Técnico de 1ª classe da carreira de técnico de diagnóstico e terapêutica de análises clínicas (ocupado pela funcionária Maria Rosa Lopes Rodrigues);
+Transferência de 1 lugar de Técnico de 1ª classe da carreira de técnico de diagnóstico e terapêutica de análises clínicas (ocupado pela funcionária [nome]);
 
 Criação de 1 lugar de Técnico especialista de 1.ª classe de medicina nuclear, por contrapartida da extinção de um lugar vago de Técnico Director de anatomia patológica no quadro de pessoal não docente da Faculdade de Medicina.
 

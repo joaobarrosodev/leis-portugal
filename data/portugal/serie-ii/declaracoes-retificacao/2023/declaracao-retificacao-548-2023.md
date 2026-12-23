@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,31 +92,31 @@ Por ter sido publicado com inexatidão o [Edital n.º 1204/2023](https://diariod
 
 «Vogais:
 
-Doutor Claúdio Riccomini, Professor Titular Aposentado do Instituto de Geociências & Instituto de Energia e Ambiente da Universidade de São Paulo;
+Doutor [nome], Professor Titular Aposentado do Instituto de Geociências & Instituto de Energia e Ambiente da Universidade de São Paulo;
 
-Doutora Deolinda Maria dos Santos Flores Marcelo da Fonseca, Professora Catedrática do Departamento de Geociências, Ambiente e Ordenamento do Território da Faculdade de Ciências da Universidade do Porto;
+Doutora [nome], Professora Catedrática do Departamento de Geociências, Ambiente e Ordenamento do Território da Faculdade de Ciências da Universidade do Porto;
 
-Doutor Eduardo Anselmo Ferreira da Silva, Professor Catedrático do Departamento de Geociências da Universidade de Aveiro;
+Doutor [nome], Professor Catedrático do Departamento de Geociências da Universidade de Aveiro;
 
-Doutor José António Paulo Mirão, Professor Catedrático do Departamento de Geociências da Escola de Ciências e Tecnologia da Universidade de Évora;
+Doutor [nome], Professor Catedrático do Departamento de Geociências da Escola de Ciências e Tecnologia da Universidade de Évora;
 
-Doutora Maria da Conceição Pombo de Freitas, Professora Catedrática do Departamento de Geologia da Faculdade de Ciências da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática do Departamento de Geologia da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutora Ana Cristina Costa Neves dos Santos Azerêdo, Professora Catedrática do Departamento de Geologia da Faculdade de Ciências da Universidade de Lisboa.»
+Doutora [nome], Professora Catedrática do Departamento de Geologia da Faculdade de Ciências da Universidade de Lisboa.»
 
 deve ler-se:
 
 «Vogais:
 
-Doutor Claúdio Riccomini, professor titular aposentado do Instituto de Geociências & Instituto de Energia e Ambiente da Universidade de São Paulo;
+Doutor [nome], professor titular aposentado do Instituto de Geociências & Instituto de Energia e Ambiente da Universidade de São Paulo;
 
-Doutora Deolinda Maria dos Santos Flores Marcelo da Fonseca, professora catedrática do Departamento de Geociências, Ambiente e Ordenamento do Território da Faculdade de Ciências da Universidade do Porto;
+Doutora [nome], professora catedrática do Departamento de Geociências, Ambiente e Ordenamento do Território da Faculdade de Ciências da Universidade do Porto;
 
-Doutor Eduardo Anselmo Ferreira da Silva, professor catedrático do Departamento de Geociências da Universidade de Aveiro;
+Doutor [nome], professor catedrático do Departamento de Geociências da Universidade de Aveiro;
 
-Doutora Maria da Conceição Pombo de Freitas, professora catedrática do Departamento de Geologia da Faculdade de Ciências da Universidade de Lisboa;
+Doutora [nome], professora catedrática do Departamento de Geologia da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutora Ana Cristina Costa Neves dos Santos Azerêdo, professora catedrática do Departamento de Geologia da Faculdade de Ciências da Universidade de Lisboa.»
+Doutora [nome], professora catedrática do Departamento de Geologia da Faculdade de Ciências da Universidade de Lisboa.»
 
 10 de julho de 2023. - O Diretor, Prof. Doutor Luís Manuel Pinto da Rocha Afonso Carriço.
 

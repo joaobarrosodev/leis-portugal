@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -313,13 +315,13 @@ Aljustrel, 28 de janeiro de 2014.
 
 Pelo Empregador Público:
 
-Ildefonso Alexandre Ribeiro Godinho, na qualidade de Presidente da Junta de Freguesia de Ervidel.
+[nome], na qualidade de Presidente da Junta de Freguesia de Ervidel.
 
 Pela Associação Sindical:
 
-Vasco de Brito Soares Santana, na qualidade de Membro da Direção Nacional e Mandatário do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário do STAL.
 
-Henrique de Jesus Robalo Vilallonga, na qualidade de Membro da Direção Nacional e Mandatário do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário do STAL.
 
 Depositado em 09 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 211/2015, a fl. 62 do Livro n.º 1.
 

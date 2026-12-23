@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Edital n.º 359/2003 (2.ª série) - AP. - José Maria Prazeres Pós-de-Mina, presidente da Câmara Municipal de Moura:
 
-Torna público que a Câmara Municipal de Moura, em reunião ordinária realizada em 5 de Março de 2003, deliberou por unanimidade aprovar o projecto de Regulamento de Utilização do Espaço Internet de Moura e, em conformidade com o disposto no artigo 118.º do Código do Procedimento Administrativo, submeter o mesmo a apreciação pública para recolha de sugestões, pelo prazo de 30 dias contados a partir da data da publicação do presente edital no Diário da República.
+Torna público que a Câmara Municipal de Moura, em reunião ordinária realizada em 5 de Março de 2003, deliberou por unanimidade aprovar o projecto de Regulamento de Utilização do Espaço Internet [nome] e, em conformidade com o disposto no artigo 118.º do Código do Procedimento Administrativo, submeter o mesmo a apreciação pública para recolha de sugestões, pelo prazo de 30 dias contados a partir da data da publicação do presente edital no Diário da República.
 
 O projecto de Regulamento encontra-se à disposição do público para efeitos de consulta na Divisão de Apoio ao Desenvolvimento e Assuntos Comunitários, nos dias úteis e horas normais de expediente.
 
@@ -100,7 +102,7 @@ Para constar e produzir efeitos publica-se o presente edital e outros de igual t
 
 1 de Abril de 2003. - O Presidente da Câmara, José Maria Prazeres Pós-de-Mina.
 
-Projecto de Regulamento de Utilização do Espaço Internet de Moura
+Projecto de Regulamento de Utilização do Espaço Internet [nome]
 
 Fundamentação
 
@@ -110,7 +112,7 @@ Nesse espaço será possibilitado o livre acesso e troca de informação a todos
 
 A promoção da vertente empresarial será igualmente considerada, promovendo medidas que contribuam para a melhoria da competitividade das empresas locais quer as que decorram da sua modernização ou reorganização, quer as que decorram da integração de novas tecnologias nos sistemas de trabalho. Disponibilizar recursos suplementares em termos de instalações, meios informáticos e equipamentos, bem como alargar o seu mercado base - nomeadamente pelo apoio à produção de conteúdos digitais como estratégia de marketing, constituirão outros objectivos essenciais do novo espaço público a criar pela Câmara Municipal de Moura.
 
-Assim, nos termos do disposto nos artigos 112.º, n.º 8, e 241.º da Constituição da República Portuguesa, do preceituado na alínea a) do n.º 6 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e para efeitos de posterior aprovação pela Assembleia Municipal de Moura, propõe-se a aprovação em projecto do Regulamento de Utilização do Espaço Internet de Moura e a sua publicação para apreciação pública e recolha de sugestões, nos termos do artigo 118.º do Código do Procedimento Administrativo, as quais, decerto, irão surgir e contribuir para o seu enriquecimento e aperfeiçoamento.
+Assim, nos termos do disposto nos artigos 112.º, n.º 8, e 241.º da Constituição da República Portuguesa, do preceituado na alínea a) do n.º 6 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e para efeitos de posterior aprovação pela Assembleia Municipal de Moura, propõe-se a aprovação em projecto do Regulamento de Utilização do Espaço Internet [nome] e a sua publicação para apreciação pública e recolha de sugestões, nos termos do artigo 118.º do Código do Procedimento Administrativo, as quais, decerto, irão surgir e contribuir para o seu enriquecimento e aperfeiçoamento.
 
 I
 
@@ -118,7 +120,7 @@ Disposições gerais
 
 ###### Artigo 1.º — Definição
 
-O Espaço Internet de Moura define-se como um local destinado aos cidadãos que pretendam utilizar as novas tecnologias de informação, com especial relevo para a consulta/pesquisa na internet, processamento de texto, tratamento de imagem, base de dados, folha de cálculo, construção de páginas web, e execução de trabalhos de carácter lúdico/didácticos.
+O Espaço Internet [nome] define-se como um local destinado aos cidadãos que pretendam utilizar as novas tecnologias de informação, com especial relevo para a consulta/pesquisa na internet, processamento de texto, tratamento de imagem, base de dados, folha de cálculo, construção de páginas web, e execução de trabalhos de carácter lúdico/didácticos.
 
 ###### Artigo 2.º — Objectivos
 
@@ -138,7 +140,7 @@ a) O acesso ao espaço internet está sujeito à atribuição de um número de u
 
 b) O acesso à internet e a todos os seus recursos é inteiramente gratuito.
 
-O Espaço Internet de Moura está instalado em Moura, na Rua de 5 de Outubro, e está aberto ao público todos os dias das 10 às 21 horas.
+O Espaço Internet [nome] está instalado em Moura, na Rua de 5 de Outubro, e está aberto ao público todos os dias das 10 às 21 horas.
 
 Está encerrado nos feriados de Natal, ano novo, e outros sujeitos a decisão superior.
 

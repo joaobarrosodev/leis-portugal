@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1852643:por
 title: Deliberação n.º 280/2009
 short_title: null
-summary: Licença de longa duração da enfermeira especialista Paula Maria Lopes Oliveira Vidigueira
+summary: Licença de longa duração da enfermeira especialista [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por Deliberação de 10DEZ08 do Conselho Directivo da Administração Regional de Saúde do Centro, I.P.:
 
-Paula Maria Lopes Oliveira Vidigueira, Enfermeira Especialista, pertencente ao quadro de pessoal do Centro de Soure - autorizada a concessão de licença sem vencimento de longa duração, ao abrigo dos artigos 73.º e 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777) de 31/3, com efeitos a partir de 1 de Janeiro de 2009. (Não carece de fiscalização prévia do T.C.)
+[nome], Enfermeira Especialista, pertencente ao quadro de pessoal do Centro de Soure - autorizada a concessão de licença sem vencimento de longa duração, ao abrigo dos artigos 73.º e 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777) de 31/3, com efeitos a partir de 1 de Janeiro de 2009. (Não carece de fiscalização prévia do T.C.)
 
 14 de Janeiro de 2009. - O Presidente do Conselho Directivo, João Pedro Pimentel.

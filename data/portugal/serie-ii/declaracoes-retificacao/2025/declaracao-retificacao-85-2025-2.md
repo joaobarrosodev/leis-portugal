@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Foi publicado, no Diário da República, 2.ª série, n.º 14, de 21 de janeiro 
 
 Onde se lê:
 
-«8 - A manutenção em vigor do Despacho n.º 8383, de 09/11/2021, em adenda ao Despacho n.º 7673, de 18/10/2021, respeitante à distribuição de funções da Senhora Vereadora Susana Gaspar Ribeiro da Cruz;»
+«8 - A manutenção em vigor do Despacho n.º 8383, de 09/11/2021, em adenda ao Despacho n.º 7673, de 18/10/2021, respeitante à distribuição de funções da Senhora [nome];»
 
 deve ler-se:
 
-«8 - A manutenção em vigor do Despacho n.º 8383, de 9 de novembro de 2021, em adenda ao Despacho n.º 7673, de 18 de outubro de 2021, respeitante à distribuição de funções da vereadora Susana Gaspar Ribeiro da Cruz;
+«8 - A manutenção em vigor do Despacho n.º 8383, de 9 de novembro de 2021, em adenda ao Despacho n.º 7673, de 18 de outubro de 2021, respeitante à distribuição de funções da vereadora [nome];
 
 9 - A publicação do meu despacho datado de 19 de dezembro de 2024 será efetuada por extrato, dada a extensão do mesmo, em especial do conteúdo do anexo ii, ficando o seu teor integral disponível no site do município.»
 

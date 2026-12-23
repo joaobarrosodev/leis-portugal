@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Portaria n.º 1206/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-2SAR INF NIM 10579193, Nelso Nunes, do 1BiMec/BMI - abatido ao efectivo do Exército, nos termos da alínea c) do n.º 1 do artigo 171.º do EMFAR, por motivos particulares, devendo ser considerado nesta situação desde 29 de Maio de 2001.
+2SAR INF NIM [número], [nome], do 1BiMec/BMI - abatido ao efectivo do Exército, nos termos da alínea c) do n.º 1 do artigo 171.º do EMFAR, por motivos particulares, devendo ser considerado nesta situação desde 29 de Maio de 2001.
 
 12 de Junho de 2001. - O Chefe do Estado-Maior do Exército, José Manuel da Silva Viegas, general.

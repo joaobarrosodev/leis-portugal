@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,25 +98,25 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutora Fernanda Aragão Aleixo Neves de Oliveira, professora catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutora [nome], professora catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutora Maria Paula Martins Serra de Oliveira, professora catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutora [nome], professora catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Luís Manuel Trabucho de Campos, professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutora Maria Raquel da Graça Pinto Valenço, professora catedrática da Universidade do Minho.
+Doutora [nome], professora catedrática da Universidade do Minho.
 
-Doutor António Gabriel da Silva St'Aubyn, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor António Franco de Oliveira Falcão, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor António Francisco Ferreira dos Santos, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Amílcar dos Santos Costa Sernadas, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Carlos Alberto Varelas da Rocha, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Filipe José de Lemos Morgado Romeiras, professor associado do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

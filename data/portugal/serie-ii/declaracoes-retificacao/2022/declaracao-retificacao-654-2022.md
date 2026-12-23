@@ -4,7 +4,7 @@ id: pt:dre:186724466:por
 title: Declaração de Retificação n.º 654/2022
 short_title: null
 summary: Retifica o Aviso n.º 12744/2022, publicado no Diário da República, 2.ª série, n.º 122, de 27 de junho de 2022, relativo
-  ao júri da prova de habilitação, requerida por Patrícia Isabel Lontro Marder Vieira
+  ao júri da prova de habilitação, requerida por [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Por ter sido publicado com inexatidão, no Diário da República, 2.ª série, n.º 122, de 27 de junho de 2022, o [Aviso n.º 12744/2022](https://diariodarepublica.pt/dr/detalhe/aviso/12744-2022-185229275), retifica-se que onde se lê:
 
-«António Joaquim Coelho de Sousa Ribeiro
+«[nome]
 
 Categoria profissional: professor catedrático»
 
 deve ler-se:
 
-«António Joaquim Coelho de Sousa Ribeiro
+«[nome]
 
 Categoria profissional: professor catedrático aposentado».
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Faz-se público que, no âmbito do procedimento concursal nacional de habilitaç
 
 Onde se lê:
 
-«Luís Caelos Carvalho Monteiro Lourenço - Aprovado»
+«[nome] - Aprovado»
 
 deve ler-se:
 
-«Luís Carlos Carvalho Monteiro Lourenço - Aprovado»
+«[nome] - Aprovado»
 
 11 de março de 2026. - A Vogal do Conselho Diretivo, Paula Cabral Oliveira.
 

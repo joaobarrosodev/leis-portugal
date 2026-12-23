@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Considerando que:
 
 Pelo despacho supra-identificado foi declarada a utilidade pública, com carácter de urgência, da expropriação de um conjunto de parcelas de terreno necessárias à execução da obra de alargamento e beneficiação da EN 249-3 - ligação Cacém-São Marcos;
 
-Entre as parcelas abrangidas pela mencionada declaração de utilidade pública da expropriação se encontra a parcela n.º 18, com 354 m, inscrita na matriz predial urbana sob os artigos 6091, 298 e 7835, da freguesia de São Marcos;
+Entre as parcelas abrangidas pela mencionada declaração de utilidade pública da expropriação se encontra a parcela n.º 18, com 354 m, inscrita na matriz predial urbana sob os artigos [número], da freguesia de São Marcos;
 
 A urgência das expropriações dos bens imóveis para a execução desta obra fundamenta-se no disposto no artigo 161.º do Estatuto das Estradas Nacionais, aprovado pela [Lei n.º 2037](https://diariodarepublica.pt/dr/detalhe/lei/2037-1949-264568), de 19 de Agosto de 1949;
 

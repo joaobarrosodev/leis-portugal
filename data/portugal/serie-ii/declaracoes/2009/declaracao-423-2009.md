@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1022986:por
 title: Declaração n.º 423/2009
 short_title: null
-summary: Eleição do juiz conselheiro Dr. Lúcio Alberto de Assunção Barbosa como presidente do Supremo Tribunal Administrativo
+summary: Eleição do juiz conselheiro Dr. [nome] como presidente do Supremo Tribunal Administrativo
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 Por eleição realizada no dia 2 de Dezembro de 2009:
 
-Dr. Lúcio Alberto de Assunção Barbosa, vice-presidente e juiz conselheiro da Secção de Contencioso Tributário - eleito presidente do Supremo Tribunal Administrativo, nos termos dos artigos 13.º, n.º 1, 19.º, n.º 1, e 20.º do Estatuto dos Tribunais Administrativos e Fiscais (aprovado pela [Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19 de Fevereiro).
+Dr. [nome], vice-presidente e juiz conselheiro da Secção de Contencioso Tributário - eleito presidente do Supremo Tribunal Administrativo, nos termos dos artigos 13.º, n.º 1, 19.º, n.º 1, e 20.º do Estatuto dos Tribunais Administrativos e Fiscais (aprovado pela [Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19 de Fevereiro).
 
 2 de Dezembro de 2009. - O Secretário do Supremo Tribunal Administrativo, João Carlos Marques da Silva.
 

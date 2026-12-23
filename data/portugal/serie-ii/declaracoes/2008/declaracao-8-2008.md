@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 8/2008
 
-Declara-se que fica sem efeito a inclusão do secretário de justiça Luís Belo Faria Rodrigues Quintino, que, por lapso, foi publicada na p. 34 870, do Diário da República, n.º 235, de 6 de Dezembro de 2007 (aviso n.º 23 677/2007, 2.ª Série).
+Declara-se que fica sem efeito a inclusão do secretário de justiça [nome], que, por lapso, foi publicada na p. 34 870, do Diário da República, n.º 235, de 6 de Dezembro de 2007 (aviso n.º 23 677/2007, 2.ª Série).
 
 27 de Dezembro de 2007. - O Presidente do Conselho Directivo, António Maldonado Gonelha.

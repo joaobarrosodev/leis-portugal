@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 2642/2009
 
-Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torna-se público que a Câmara Municipal de Mafra na sua reunião realizada no dia 03/09/2009, deliberou ratificar o despacho do Vice-Presidente da Câmara exarado em 19/08/2009, que decidiu a abertura do procedimento concursal por ajuste directo para execução da empreitada de Construção do Edifício da Escola do Ensino Básico 2.º e 3.º Ciclo de Mafra, com um preço base de (euro) 5.124.631,85, aprovando o Convite e Caderno de Encargos respectivos e a lista de entidades a convidar, constituída pelas empresas Construtora San José, S. A., CONSTRADAS - Estradas e Construção Civil, S. A., LENA - Engenharia e Construções, S. A.
+Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torna-se público que a Câmara Municipal de Mafra na sua reunião realizada no dia 03/09/2009, deliberou ratificar o despacho do Vice-Presidente da Câmara exarado em 19/08/2009, que decidiu a abertura do procedimento concursal por ajuste directo para execução da empreitada de Construção do Edifício da Escola do Ensino Básico 2.º e 3.º Ciclo de Mafra, com um preço base de (euro) 5.124.631,85, aprovando o Convite e Caderno de Encargos respectivos e a lista de entidades a convidar, constituída pelas empresas [nome], S. A., CONSTRADAS - Estradas e Construção Civil, S. A., LENA - Engenharia e Construções, S. A.
 
 9 de Setembro de 2009. - O Presidente da Câmara, José Maria Ministro dos Santos.
 

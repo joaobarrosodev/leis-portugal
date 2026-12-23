@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2324749:por
 title: Deliberação n.º 2148/2007
 short_title: null
-summary: Requisição da técnica superior de 2.ª classe Paula Cristina da Silva e Cunha Negrita Fitas
+summary: Requisição da técnica superior de 2.ª classe [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 2148/2007
 
-Por deliberação de 6 de Setembro de 2007 do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., e por despacho favorável de 10 de Setembro de 2007, do presidente da Região de Turismo do Algarve, foi autorizada a requisição, nos termos do artigo 6.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, da técnica superior de 2.ª classe Paula Cristina da Silva e Cunha Negrita Fitas para exercer funções de igual categoria neste Instituto, pelo período de um ano, com efeitos a partir de 17 de Setembro de 2007.
+Por deliberação de 6 de Setembro de 2007 do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., e por despacho favorável de 10 de Setembro de 2007, do presidente da Região de Turismo do Algarve, foi autorizada a requisição, nos termos do artigo 6.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, da técnica superior de 2.ª classe [nome] para exercer funções de igual categoria neste Instituto, pelo período de um ano, com efeitos a partir de 17 de Setembro de 2007.
 
 8 de Outubro de 2007. - A Directora do Gabinete de Recursos Humanos, Isabel Grilo.

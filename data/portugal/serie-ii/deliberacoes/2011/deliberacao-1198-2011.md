@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2395820:por
 title: Deliberação n.º 1198/2011
 short_title: null
-summary: Cessação da comissão de serviço da Prof.ª Doutora Rosa Helena Arnaut Mota Henriques de Gouveia
+summary: Cessação da comissão de serviço da Prof.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1198/2011
 
-Por deliberação do Conselho Directivo do INML, I. P. em sessão de 5 de Janeiro de 2011, foi autorizada a cessação das funções no cargo de directora do Serviço de Patologia Forense da Delegação do Sul, com efeitos a partir de 10 de Janeiro de 2011, da Prof.ª Doutora Rosa Helena Arnaut Mota Henriques de Gouveia.
+Por deliberação do Conselho Directivo do INML, I. P. em sessão de 5 de Janeiro de 2011, foi autorizada a cessação das funções no cargo de directora do Serviço de Patologia Forense da Delegação do Sul, com efeitos a partir de 10 de Janeiro de 2011, da Prof.ª [nome].
 
 18 de Maio de 2011. - O Director do Departamento de Administração Geral, Carlos Dias.
 

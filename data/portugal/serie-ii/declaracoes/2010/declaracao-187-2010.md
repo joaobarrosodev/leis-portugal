@@ -4,7 +4,7 @@ id: pt:dre:1876610:por
 title: Declaração n.º 187/2010
 short_title: null
 summary: Declaração de utilidade pública e tomada de posse administrativa, da parcela de terreno referenciada na planta anexa,
-  para construção do arruamento de ligação da Cruz de Pau à Barranha, sobe o IC1
+  para construção do arruamento de ligação da [nome] à Barranha, sobe o IC1
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Torna-se público, pelo presente e em cumprimento, do disposto no n.º 1.º do a
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/09/185000000/4801648016.pdf)
 
-A expropriação visa a construção do Arruamento de Ligação da Cruz de Pau à Barranha sobre o IC1-1.ª fase, sito na Senhora da Hora, Matosinhos. A deliberação foi proferida, ao abrigo do artº14.º n.º 2 e 3 do Código das Expropriações, por ser destinada à concretização de plano de urbanização para o complexo desportivo do estádio do mar e sua envolvente Matosinhos-Senhora da Hora, plenamente eficaz, publicado na 2.ª série do DR., 214, de 4.11.2008, e tem por fundamentos de facto e de direito os expostos na informação técnica dos serviços n.º 24/2010 GJAOA/SJ de 22 de Abril de 2010 e ainda os elementos que integram o processo n.º 397785/09 SJ, dos Serviços Jurídicos.
+A expropriação visa a construção do Arruamento de Ligação da [nome] à Barranha sobre o IC1-1.ª fase, sito na Senhora da Hora, Matosinhos. A deliberação foi proferida, ao abrigo do artº14.º n.º 2 e 3 do Código das Expropriações, por ser destinada à concretização de plano de urbanização para o complexo desportivo do estádio do mar e sua envolvente Matosinhos-Senhora da Hora, plenamente eficaz, publicado na 2.ª série do DR., 214, de 4.11.2008, e tem por fundamentos de facto e de direito os expostos na informação técnica dos serviços n.º 24/2010 GJAOA/SJ de 22 de Abril de 2010 e ainda os elementos que integram o processo n.º 397785/09 SJ, dos Serviços Jurídicos.
 
 15/09/2010. - O Presidente da Câmara, Dr. Guilherme Manuel Lopes Pinto.
 

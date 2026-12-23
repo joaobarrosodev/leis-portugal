@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1279/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 30 de Maio de 2000:
 
-Maria Alzira Pina de Albuquerque Sequeira, técnica superior de 2.ª classe - área de psicologia, da carreira técnica superior do quadro de pessoal do SPTT - DRC - nomeada, precedendo concurso público, assistente, área de psicologia clínica, da carreira técnica de técnico superior de saúde do quadro de pessoal do Hospital de São Teotónio - Viseu, por urgente conveniência de serviço, com efeitos a partir de 3 de Julho de 2000. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica superior de 2.ª classe - área de psicologia, da carreira técnica superior do quadro de pessoal do SPTT - DRC - nomeada, precedendo concurso público, assistente, área de psicologia clínica, da carreira técnica de técnico superior de saúde do quadro de pessoal do Hospital de São Teotónio - Viseu, por urgente conveniência de serviço, com efeitos a partir de 3 de Julho de 2000. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 4 de Julho de 2000. - O Chefe de Repartição de Pessoal, António Martins da Silva.

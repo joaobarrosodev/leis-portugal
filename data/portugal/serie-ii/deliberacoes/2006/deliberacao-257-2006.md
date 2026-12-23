@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 257/2006. - Por deliberação do conselho de administração do Hospital de Santa Marta, E. P. E., de 1 de Fevereiro de 2006:
 
-Dr.ª Maria Manuela Mónica Rodrigues Vicente, técnica superior de saúde assessora, ramo de farmácia, do quadro do Hospital de Santa Marta, E. P. E. - promovida a técnica superior de saúde assessora superior, ramo de farmácia, do quadro do mesmo Hospital (sem prejuízo de continuar a exercer o cargo de directora dos Serviços Farmacêuticos), considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
+Dr.ª [nome], técnica superior de saúde assessora, ramo de farmácia, do quadro do Hospital de Santa Marta, E. P. E. - promovida a técnica superior de saúde assessora superior, ramo de farmácia, do quadro do mesmo Hospital (sem prejuízo de continuar a exercer o cargo de directora dos Serviços Farmacêuticos), considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
 
 3 de Fevereiro de 2006. - Pelo Conselho de Administração, o Director Clínico, António Arnaut.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Como pilar da relação entre o intermediário financeiro e o prospector, exigi-
 
 Por forma a obstar a uma indesejável dispersão regulamentar optou-se, ao invés de regular a matéria relativa à prospecção num novo regulamento, por incorporar as disposições necessárias no regulamento da CMVM n.º 12/2000, que agrega toda a matéria da intermediação financeira.
 
-Nos termos da alínea d) do artigo 319.º do Código dos Valores Mobiliários, ouvidas a Associação Portuguesa de Bancos, a Associação Portuguesa de Sociedades Corretoras e Financeiras de Corretagem e a Associação Portuguesa de Sociedades Gestoras de Patrimónios e de Fundos de Investimento, o conselho directivo da Comissão do Mercado de Valores Mobiliários aprovou o seguinte regulamento:
+Nos termos da alínea d) do artigo 319.º do Código dos Valores Mobiliários, ouvidas a Associação Portuguesa de Bancos, a Associação Portuguesa de Sociedades [nome] e a Associação Portuguesa de Sociedades Gestoras de Patrimónios e de Fundos de Investimento, o conselho directivo da Comissão do Mercado de Valores Mobiliários aprovou o seguinte regulamento:
 
 ###### Artigo 1.º
 

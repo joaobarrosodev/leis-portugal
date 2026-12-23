@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,7 +184,7 @@ Os custos gerais e restritos de urbanização correspondem à totalidade dos cus
 
 Compete à Entidade Gestora do Plano coordenar os trabalhos necessários para a concretização dos investimentos públicos nele previstos, nomeadamente promovendo os respectivos projectos, as obras e o seu acompanhamento.
 
-###### Artigo 9.º — Assunção e Distribuição dos Encargos de Urbanização
+###### Artigo 9.º — [nome]
 
 Os custos restritos e os custos gerais de urbanização, na medida da edificabilidade que lhes for consignada, são integralmente imputáveis aos proprietários abrangidos pelas Unidades de Execução, nos termos previstos no Programa de Execução e Plano de Financiamento do Plano de Pormenor.
 

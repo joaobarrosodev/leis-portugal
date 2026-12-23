@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,95 +96,95 @@ Manda o Governo, pelo Ministro da Administração Interna, ao abrigo do disposto
 
 Infantaria
 
-Aspirante graduado tenente (1991057) Jorge António de Jesus Soares da Cunha Cardoso.
+Aspirante graduado tenente ([número]) [nome].
 
-Aspirante (1991059) Ricardo Filipe da Silva Cortinhas.
+Aspirante ([número]) [nome].
 
-Aspirante (1991074) Eduardo Romeu de Oliveira Lérias.
+Aspirante ([número]) [nome].
 
-Aspirante (1991041) Bruno Miguel Correia Gonçalves.
+Aspirante ([número]) [nome].
 
-Aspirante (1980994) João Filipe do Vale Loureiro Nunes de Figueiredo.
+Aspirante ([número]) [nome].
 
-Aspirante (1991077) Reinaldo Saraiva Hermenegildo.
+Aspirante ([número]) [nome].
 
-Aspirante (1991071) Orlando Filipe Abelha de Garcia Libório.
+Aspirante ([número]) [nome].
 
-Aspirante (1991070) Eduardo Gonçalves Lima.
+Aspirante ([número]) [nome].
 
-Aspirante (1991068) Luís Manuel Ferreira Fernandes.
+Aspirante ([número]) [nome].
 
-Aspirante (1991039) Pedro Miguel Martins Ares.
+Aspirante ([número]) [nome].
 
-Aspirante (1991043) David Pinheiro Martins.
+Aspirante ([número]) [nome].
 
-Aspirante (1991045) Nuno Miguel da Silva Rosário.
+Aspirante ([número]) [nome].
 
-Aspirante (1991076) David Teixeira Pires.
+Aspirante ([número]) [nome].
 
-Aspirante (1980989) Marco Armando Lourenço de Pina.
+Aspirante ([número]) [nome].
 
-Aspirante (1991061) António Pedro Batista Marcelino da Silva.
+Aspirante ([número]) [nome].
 
-Aspirante (1991067) Edgar António Ferreira da Palma.
+Aspirante ([número]) [nome].
 
-Aspirante (1991049) António da Silva Ramos.
+Aspirante ([número]) [nome].
 
-Aspirante (1991042) Carlos Eduardo Patronilho Rodrigues de Queiroz.
+Aspirante ([número]) [nome].
 
-Aspirante (1991058) José Lourenço Pereira Beleza.
+Aspirante ([número]) [nome].
 
-Aspirante (1991069) Emanuel do Carmo Delgado Carapinha.
+Aspirante ([número]) [nome].
 
-Aspirante (1991060) José Bernardino de Sousa Moutinho.
+Aspirante ([número]) [nome].
 
-Aspirante (1991051) Jorge Alexandre Ferreira da Costa.
+Aspirante ([número]) [nome].
 
-Aspirante (1991040) Rui Manuel Rodrigues Chantre.
+Aspirante ([número]) [nome].
 
-Aspirante (1991053) Pedro Miguel Alves Barrete.
+Aspirante ([número]) [nome].
 
-Aspirante (1991056) Énio Miguel Pinto da Silva.
+Aspirante ([número]) [nome].
 
-Aspirante (1991066) João Paulo Morais Oliveira.
+Aspirante ([número]) [nome].
 
-Aspirante (1991073) João Paulo Ventinhas Barroso e Silva.
+Aspirante ([número]) [nome].
 
-Aspirante (1991055) João Eduardo Cordeiro Gonçalves.
+Aspirante ([número]) [nome].
 
 Cavalaria
 
-Aspirante (1980962) Carlos Filipe Vilhena Correia.
+Aspirante ([número]) [nome].
 
-Aspirante (1991044) Ricardo Filipe de Novais Lopes.
+Aspirante ([número]) [nome].
 
-Aspirante (1991062) Tiago Costa Pinto.
+Aspirante ([número]) [nome].
 
-Aspirante (1991048) Gonçalo Filipe Freitas Reis.
+Aspirante ([número]) [nome].
 
-Aspirante (1991047) Rui Daniel Baptista Rosa Ferreira.
+Aspirante ([número]) [nome].
 
-Aspirante (1980996) Sandro Miguel Dias de Oliveira.
+Aspirante ([número]) [nome].
 
-Aspirante (1991052) Fernando Viana da Cruz Cardoso Colaço.
+Aspirante ([número]) [nome].
 
 Serviço de administração militar
 
-Aspirante (1991038) Jorge Filipe Ribeiro Esteves Roma.
+Aspirante ([número]) [nome].
 
 Quadro técnico de pessoal e secretariado
 
-Primeiro-sargento graduado aspirante (1870651) José Augusto da Silva Borges.
+Primeiro-sargento graduado aspirante ([número]) [nome].
 
-Primeiro-sargento graduado aspirante (1906037) José Carlos Monteiro Prazeres.
+Primeiro-sargento graduado aspirante ([número]) [nome].
 
-Primeiro-sargento graduado aspirante (1920693) Paulo Jorge da Silva Salvado.
+Primeiro-sargento graduado aspirante ([número]) [nome].
 
-Primeiro-sargento graduado aspirante (1920666) José Francisco Caldeira Curião.
+Primeiro-sargento graduado aspirante ([número]) [nome].
 
-Primeiro-sargento graduado aspirante (1870626) Artur da Costa Ribeiro Moreira.
+Primeiro-sargento graduado aspirante ([número]) [nome].
 
-Primeiro-sargento graduado aspirante (1920646) António Manuel Freire Vitorino.
+Primeiro-sargento graduado aspirante ([número]) [nome].
 
 2 - Os militares referidos no número anterior são ordenados em função das classificações obtidas nos cursos respectivos, contando a antiguidade na respectiva lista desde 1 de Outubro de 2004, nos termos do n.º 3 do artigo 195.º do EMGNR.
 

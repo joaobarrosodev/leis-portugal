@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1332/2006
 
-Por deliberação do conselho de administração deste Hospital de 19 de Julho de 2006, foi autorizado o pedido de licença sem vencimento de longa duração de Elsa Manuela Marrecas Fernandes, enfermeira graduada do quadro de pessoal deste Hospital, nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 28 de Agosto de 2006.
+Por deliberação do conselho de administração deste Hospital de 19 de Julho de 2006, foi autorizado o pedido de licença sem vencimento de longa duração de [nome], enfermeira graduada do quadro de pessoal deste Hospital, nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 28 de Agosto de 2006.
 
 6 de Setembro de 2006. - Pelo Director do Serviço de Gestão de Recursos Humanos, a Chefe de Divisão de Administração de Pessoal, Maria Adelaide Canas.

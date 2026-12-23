@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -206,7 +208,7 @@ c) Um representante de cada força política com assento na Assembleia Municipal
 
 d) Um representante dos CTT - Correios de Portugal, S. A., designado pela estação postal de Lagoa;
 
-e) Um professor licenciado em história, designado pela Escola Secundária Padre António Martins Oliveira, de Lagoa;
+e) Um professor licenciado em história, designado pela Escola Secundária Padre António [nome], de Lagoa;
 
 f) Personalidade de relevo, que conheça bem o concelho, nomeada pelo presidente da Câmara.
 

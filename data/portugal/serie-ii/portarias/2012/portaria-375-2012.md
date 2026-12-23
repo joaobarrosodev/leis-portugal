@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2624287:por
 title: Portaria n.º 375/2012
 short_title: null
-summary: Promoção ao posto de COR do TCOR PILAV 070818-G, António Manuel de Sousa Sampaio
+summary: Promoção ao posto de COR do TCOR PILAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de Oficiais PILAV
 
 Coronel:
 
-TCOR PILAVADCN 070818-G, António Manuel de Sousa Sampaio, SHAPE-M
+TCOR PILAVADCN [número], [nome], SHAPE-M
 
-Mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, pelo que não ocupa a vaga deixada em aberto pela passagem à situação de reserva do COR 049894-H, Alexandre Paulo Menezes Figueiredo, verificada a 4 de abril de 2012
+Mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, pelo que não ocupa a vaga deixada em aberto pela passagem à situação de reserva do COR [número], [nome], verificada a 4 de abril de 2012
 
 Conta a antiguidade desde 4 de abril de 2012.
 
@@ -122,6 +124,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-7 de agosto de 2012. - O Chefe do Estado-Maior, em exercício de funções, Victor Manuel Lourenço Morato, TGEN/PILAV.
+7 de agosto de 2012. - O Chefe do Estado-Maior, em exercício de funções, [nome], TGEN/PILAV.
 
 206320084

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -327,7 +329,7 @@ Largo Nossa Senhora das Salvas, n.º 3 e 4 (intervenção de prioridade elevada)
 
 Praça Tomás Ribeiro, n.º 5 (intervenção de prioridade elevada)
 
-Quintais da "Mãe Catarina" (intervenção de prioridade elevada)
+Quintais da "[nome]" (intervenção de prioridade elevada)
 
 Rua 1.º de Maio, n.º 19-21 (intervenção de prioridade elevada)
 

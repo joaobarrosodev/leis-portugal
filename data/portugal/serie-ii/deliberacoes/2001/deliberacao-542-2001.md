@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ validation:
 
 # Deliberação n.º 542/2001
 
-Deliberação n.º 542/2001. - Deliberação do conselho administrativo do INR tomada em sessão ordinária de 26 de Janeiro de 2001. - 1 - Ao abrigo do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e do n.º 2 do artigo 8.º do [Decreto-Lei n.º 236/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1997-641132), de 3 de Setembro, o conselho administrativo do Instituto dos Resíduos delega na presidente do INR, engenheira Dulce dos Prazeres Fidalgo Álvaro Pássaro, a competência para autorizar despesas dentro da competência que lhe está atribuída pela alínea a) do n.º 1, pela alínea a) do n.º 2 e pela alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao limite de 10 000 000$00.
+Deliberação n.º 542/2001. - Deliberação do conselho administrativo do INR tomada em sessão ordinária de 26 de Janeiro de 2001. - 1 - Ao abrigo do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e do n.º 2 do artigo 8.º do [Decreto-Lei n.º 236/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1997-641132), de 3 de Setembro, o conselho administrativo do Instituto dos Resíduos delega na presidente do INR, engenheira [nome], a competência para autorizar despesas dentro da competência que lhe está atribuída pela alínea a) do n.º 1, pela alínea a) do n.º 2 e pela alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao limite de 10 000 000$00.
 
-2 - Delega na presidente, engenheira Dulce dos Prazeres Fidalgo Álvaro Pássaro, a competência para autorizar o pagamento dos processos de despesa.
+2 - Delega na presidente, engenheira [nome], a competência para autorizar o pagamento dos processos de despesa.
 
-3 - Delega na presidente, engenheira Dulce dos Prazeres Fidalgo Álvaro Pássaro, a competência para aprovar as minutas de contratos para a aquisição de bens e serviços até ao montante das despesas delegadas pelo conselho administrativo.
+3 - Delega na presidente, engenheira [nome], a competência para aprovar as minutas de contratos para a aquisição de bens e serviços até ao montante das despesas delegadas pelo conselho administrativo.
 
 4 - A entidade delegada pode, sempre que o entender conveniente, submeter à apreciação do conselho administrativo quaisquer processos que lhe sejam apresentados para despacho, ao abrigo das delegações que lhe são concedidas pela presente deliberação.
 
@@ -102,4 +104,4 @@ Deliberação n.º 542/2001. - Deliberação do conselho administrativo do INR t
 
 As presentes deliberações produzem efeitos a partir da presente data, independentemente da sua publlicação no Diário da República, sem prejuízo de se considerarem ratificados todos os actos anteriormente praticados.
 
-26 de Janeiro de 2001. - O Conselho Administrativo: Dulce Álvaro Pássaro, presidente - Carlos Manuel Martins, vice-presidente - Maria de Lurdes Carreira da Silva, vice-presidente - Manuela Amorim, directora de serviços administrativos.
+26 de Janeiro de 2001. - O Conselho Administrativo: Dulce Álvaro Pássaro, presidente - Carlos Manuel Martins, vice-presidente - Maria de Lurdes Carreira da Silva, vice-presidente - [nome], directora de serviços administrativos.

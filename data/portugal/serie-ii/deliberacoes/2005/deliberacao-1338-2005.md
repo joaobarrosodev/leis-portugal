@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1338/2005
 
-Deliberação n.º 1338/2005. - A firma GlaxoSmithKline Consumer Healthcare, Produtos para a Saúde e Higiene, Lda., titular da autorização de introdução no mercado (AIM) do medicamento Antigrippine Sinus, Comprimido revestido por película a 500 mg+30 mg, concedida em 7 de Janeiro de 2005, consubstanciada na autorização com os registos n.os 5304886, 5304985 e 5305081, requereu ao INFARMED a revogação das mesmas, conforme ofício de 26 de Agosto de 2005.
+Deliberação n.º 1338/2005. - A firma [nome], Produtos para a Saúde e Higiene, Lda., titular da autorização de introdução no mercado (AIM) do medicamento [nome], Comprimido revestido por película a 500 mg+30 mg, concedida em 7 de Janeiro de 2005, consubstanciada na autorização com os registos n.os 5304886, 5304985 e 5305081, requereu ao INFARMED a revogação das mesmas, conforme ofício de 26 de Agosto de 2005.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar as AIM do medicamento supramencionado e anular os respectivos registos no INFARMED.
 

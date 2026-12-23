@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Com a extinção da comarca, em 1927, o edifício foi destinado a outros serviç
 
 A classificação do Museu Municipal de Vouzela (antigo edifício do Tribunal Judicial e Cadeia), reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro: extensão do bem e o que nela se reflete do ponto de vista da memória coletiva.
 
-A zona especial de proteção (ZEP) definida teve em consideração a malha urbana da envolvente próxima em que se integra, um conjunto consolidado e relativamente preservado, a existência de morfologias ou detalhes relevantes e de outros elementos patrimoniais, como a Capela de S. Frei Gil e alguns solares, na praça, e ainda, já na Rua de S. Frei Gil, a Casa dos Távoras. A sua fixação visa o contexto espacial e os eixos visuais que constituem bacia visual onde se integra o imóvel, cuja integridade deve ser salvaguardada.
+A zona especial de proteção (ZEP) definida teve em consideração a malha urbana da envolvente próxima em que se integra, um conjunto consolidado e relativamente preservado, a existência de morfologias ou detalhes relevantes e de outros elementos patrimoniais, como a [nome] e alguns solares, na praça, e ainda, já na Rua de S. Frei Gil, a Casa dos Távoras. A sua fixação visa o contexto espacial e os eixos visuais que constituem bacia visual onde se integra o imóvel, cuja integridade deve ser salvaguardada.
 
 Foram cumpridos os procedimentos de audição dos interessados, previstos no artigo 27.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, de acordo com o disposto nos artigos 100.º e seguintes do Código do Procedimento Administrativo.
 

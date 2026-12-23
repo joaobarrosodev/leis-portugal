@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 164/2010
 
-Torna-se público que no aviso publicado no Diário da República, 2.ª série, n.º 35, de 19 de Fevereiro de 2009, onde se lê «foi nomeado o único candidato ao concurso: Richard Freitas da Mata,» deve ler-se «foi autorizado a celebração de contrato de trabalho em funções públicas por tempo indeterminado com Richard Freitas da Mata, o qual se integra entre a 4.º e a 5.º posição remuneratória, e entre o nível 23 e 27, da tabela remuneratória única da Administração Pública a que corresponde a remuneração mensal de 1750,53, com efeitos».
+Torna-se público que no aviso publicado no Diário da República, 2.ª série, n.º 35, de 19 de Fevereiro de 2009, onde se lê «foi nomeado o único candidato ao concurso: [nome],» deve ler-se «foi autorizado a celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome], o qual se integra entre a 4.º e a 5.º posição remuneratória, e entre o nível 23 e 27, da tabela remuneratória única da Administração Pública a que corresponde a remuneração mensal de 1750,53, com efeitos».
 
 5 de Maio de 2009. - O Presidente da Câmara, José Alberto de Freitas Gonçalves.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 255/2026
 
-Na sequência da nomeação do Dr. Miguel Paiva como Presidente do Conselho de Administração da Unidade Local de Saúde de São José, com efeitos a 24 de fevereiro de 2026, cessaram as suas funções no cargo de Presidente do Conselho de Administração da Unidade Local de Saúde de Entre Douro e Vouga, EPE.
+Na sequência da nomeação do Dr. [nome] como Presidente do Conselho de Administração da Unidade Local de Saúde de São José, com efeitos a 24 de fevereiro de 2026, cessaram as suas funções no cargo de Presidente do Conselho de Administração da Unidade Local de Saúde de Entre Douro e Vouga, EPE.
 
 Assim, considerando a necessidade de assegurar a estabilidade e a continuidade da gestão desta instituição, o Conselho de Administração, em reunião de 26 de fevereiro de 2026, deliberou redistribuir entre si as competências abaixo identificadas, anteriormente atribuídas ao Presidente do Conselho de Administração da Unidade Local de Saúde de Entre Douro e Vouga, EPE, conforme consta da [Deliberação n.º 492/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/492-2025-913465348), publicada no Diário da República, n.º 65, 2.ª série, de 2 de abril de 2025:
 
@@ -99,32 +101,32 @@ c) Supervisionar e coordenar a gestão dos Serviços abaixo referidos, praticand
 
 a) Auditor Interno - Vogais Executivos em exercício;
 
-b) Serviço de Apoio Jurídico e Contencioso - Rita Moutinho;
+b) Serviço de Apoio Jurídico e Contencioso - [nome];
 
-c) Serviço de Gestão de Recursos Humanos - Sara Pereira;
+c) Serviço de Gestão de Recursos Humanos - [nome];
 
-d) Serviço de Compras - Carlos Carvalho;
+d) Serviço de Compras - [nome];
 
-e) Serviço de Instalações e Equipamentos - Carlos Carvalho;
+e) Serviço de Instalações e Equipamentos - [nome];
 
-f) Gabinete do Cidadão e Relações-Públicas - Rita Moutinho;
+f) Gabinete do Cidadão e Relações-Públicas - [nome];
 
-g) Unidade de Gestão Médica - Marisa Carvalho.
+g) Unidade de Gestão Médica - [nome].
 
-d) Assinatura de Contratos de Trabalho - assinatura conjunta Sara Pereira e de um dos vogais executivos em exercício.
+d) Assinatura de Contratos de Trabalho - assinatura conjunta [nome] e de um dos vogais executivos em exercício.
 
 e) Ofícios em representação da ULSEDV - assinados conjuntamente pelos 4 vogais executivos em exercício.
 
 f) Candidaturas a Fundos Comunitários - assinadas conjuntamente pelos 4 vogais executivos em exercício.
 
-g) Assinar quaisquer documentos necessários à completa instrução dos procedimentos de contratação pública, desde que previamente aprovados pelo Conselho de Administração - Carlos Carvalho.
+g) Assinar quaisquer documentos necessários à completa instrução dos procedimentos de contratação pública, desde que previamente aprovados pelo Conselho de Administração - [nome].
 
-h) Assinatura de Contratos de Aquisição - assinatura conjunta Carlos Carvalho e de um dos vogais executivos em exercício.
+h) Assinatura de Contratos de Aquisição - assinatura conjunta [nome] e de um dos vogais executivos em exercício.
 
-i) Assinar autos de consignação de empreitadas de obras públicas; aprovar a suspensão e levantamento, total ou parcial, de trabalhos de empreitadas de obras públicas e aprovar relatórios de contas finais de empreitadas de obras públicas relativas a contratos celebrados ao abrigo do Código de Contratos Públicos - Carlos Carvalho.
+i) Assinar autos de consignação de empreitadas de obras públicas; aprovar a suspensão e levantamento, total ou parcial, de trabalhos de empreitadas de obras públicas e aprovar relatórios de contas finais de empreitadas de obras públicas relativas a contratos celebrados ao abrigo do Código de Contratos Públicos - [nome].
 
 Ficam, ainda, ratificados todos os atos praticados desde o dia 24 fevereiro de 2026.
 
-26 de fevereiro de 2026. - O Conselho de Administração: Carlos Manuel Ferreira Carvalho, diretor clínico para a Área dos Cuidados de Saúde Hospitalares - Marisa de Fátima Lemos Carvalho, diretora clínica para a Área dos Cuidados de Saúde Primários - Sara Cristina da Silva Pereira, enfermeira diretora - Rita Manuela Lopes Moutinho, vogal executiva.
+26 de fevereiro de 2026. - O Conselho de Administração: [nome], diretor clínico para a Área dos Cuidados de Saúde Hospitalares - [nome], diretora clínica para a Área dos Cuidados de Saúde Primários - [nome], enfermeira diretora - Rita Manuela Lopes Moutinho, vogal executiva.
 
 319971628

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1433577:por
 title: Deliberação n.º 2261/2009
 short_title: null
-summary: Nomeação do presidente do conselho clínico do ACES n.º 15 - Península de Setúbal III - Arco Ribeirinho - Dr. Francisco
-  Manuel Fernandes de Gouveia
+summary: Nomeação do presidente do conselho clínico do ACES n.º 15 - Península de Setúbal III - Arco Ribeirinho - Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,34 +117,16 @@ b) Com a entrada em vigor do [Decreto-Lei n.º 222/2007](https://diariodarepubli
 
 c) Nos termos do artigo 1.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de Fevereiro, foram criados os agrupamentos de centros de saúde do Serviço Nacional de Saúde, designados por ACES, sendo que ficou previsto que os mesmos fossem institucionalizados por Portaria, de acordo com o definido no artigo 4.º, e o n.º 2 do seu artigo 41.º;
 
-d) Que entretanto foi publicada a Portaria referida na alínea anterior que cria o Agrupamento de Centros de Saúde da Península de Setúbal III - Arco Ribeirinho - (cf. artigo 1.º), e especificado no seu anexo xv, que inclui os Centros de Saúde de Alcochete, Baixa da Banheira, Barreiro, Moita, Montijo e Quinta da Lomba;
+d) Que entretanto foi publicada a Portaria referida na alínea anterior que cria o Agrupamento de Centros de Saúde da Península de Setúbal III - Arco Ribeirinho - (cf. artigo 1.º), e especificado no seu anexo xv, que inclui os Centros de Saúde de Alcochete, Baixa da Banheira, Barreiro, Moita, [nome];
 
 Assim:
 
-Considerando a proposta da Senhora Directora Executiva do Agrupamento de Centros de Saúde da Península de Setúbal III - Arco Ribeirinho, o Conselho Directivo desta Administração Regional de Saúde, nos termos e ao abrigo dos n.os 1, 2 e 4 do artigo 25.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 27 de Fevereiro, designa o licenciado Francisco Manuel Fernandes de Gouveia, médico, Chefe de Serviço, para o exercício do cargo de Presidente do Conselho Clínico, conforme nota curricular em anexo.
+Considerando a proposta da Senhora Directora Executiva do Agrupamento de Centros de Saúde da Península de Setúbal III - Arco Ribeirinho, o Conselho Directivo desta Administração Regional de Saúde, nos termos e ao abrigo dos n.os 1, 2 e 4 do artigo 25.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 27 de Fevereiro, designa o licenciado [nome], médico, Chefe de Serviço, para o exercício do cargo de Presidente do Conselho Clínico, conforme nota curricular em anexo.
 
 8 de Abril de 2009. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 
 Nota curricular
 
-Francisco Manuel Fernandes de Gouveia
-
-Licenciatura em Medicina pela Faculdade Nova de Lisboa (1978)
-
-Chefe de Serviço de Medicina Geral e Familiar do Centro de Saúde do Barreiro desde 2002
-
-Mestrado em Gestão de Serviços de Saúde reconhecida pela Ordem dos Médicos
-
-Director interino do Centro de Saúde da Quinta da Lomba (1995/96)
-
-Director do Centro de Saúde do Barreiro (1998/2003). Director em acumulação do Centro de Saúde da Quinta da Lomba de 2000/03.
-
-Nomeado em 2000, coordenador da "Equipa de Projecto" para implementação de um centro de Saúde com autonomia jurídico-financeira no concelho do Barreiro, ao abrigo do [Decreto-Lei n.º 157/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-1999-331179).
-
-Director do Centro de Saúde da Quinta da Lomba 2006/2009. Nomeado também Director dos Centros de Saúde da Baixa da Banheira, Moita, Montijo e Alcochete no âmbito da preparação para a reconfiguração dos Centros de Saúde.
-
-Membro da Missão para os Cuidados de Saúde Primários desde Abril 2008.
-
-Actividade regular como docente universitário desde 1976 (Faculdade de Farmácia de Lisboa) e desde 2005 (Escola Superior de Saúde de Setúbal).
+[…]
 
 202110132

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1953/2011
 
-Por ter saído com inexactidão o despacho (extracto) n.º 16920/2011, publicado no Diário da República, 2.ª série, n.º 240, de 16 de Dezembro de 2011, relativo ao termo de período experimental de diversos técnicos superiores, rectifica-se que onde se lê «Maria de Fátima Silva Carneiro de Almeida, com a avaliação final de 16,21 (dezasseis vírgula vinte e um) valores;» deve ler-se «Mari de Fátima Silva Carneiro de Almeida, com a avaliação final de 16,21 (dezasseis vírgula vinte e um) valores;».
+Por ter saído com inexactidão o despacho (extracto) n.º 16920/2011, publicado no Diário da República, 2.ª série, n.º 240, de 16 de Dezembro de 2011, relativo ao termo de período experimental de diversos técnicos superiores, rectifica-se que onde se lê «[nome], com a avaliação final de 16,21 (dezasseis vírgula vinte e um) valores;» deve ler-se «[nome], com a avaliação final de 16,21 (dezasseis vírgula vinte e um) valores;».
 
 16 de Dezembro de 2011. - O Presidente do Conselho Directivo do Instituto da Droga e da Toxicodependência, I. P., João Castel-Branco Goulão.
 

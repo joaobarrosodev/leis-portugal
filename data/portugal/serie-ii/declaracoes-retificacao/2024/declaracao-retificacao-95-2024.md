@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ validation:
 
 # Declaração de Retificação n.º 95/2024
 
-Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 3303/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/3303-2023-207484177), no Diário da República, 2.ª série, n.º 33, de 15 de fevereiro de 2023, referente à consolidação definitiva da mobilidade na categoria do técnico superior Gaspar António Sampaio da Silva, retifica-se que:
+Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 3303/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/3303-2023-207484177), no Diário da República, 2.ª série, n.º 33, de 15 de fevereiro de 2023, referente à consolidação definitiva da mobilidade na categoria do técnico superior [nome], retifica-se que:
 
 Onde se lê:
 
-«[...] torna-se público que foi autorizada a consolidação definitiva da mobilidade na categoria do técnico superior Gaspar António Sampaio da Silva, mantendo o trabalhador o posicionamento remuneratório atual, correspondente à 9.ª posição remuneratória, nível remuneratório 43, atualmente no montante de 2.728,55(euro) [...] com efeito a 27 de janeiro de 2023»
+«[...] torna-se público que foi autorizada a consolidação definitiva da mobilidade na categoria do técnico superior [nome], mantendo o trabalhador o posicionamento remuneratório atual, correspondente à 9.ª posição remuneratória, nível remuneratório 43, atualmente no montante de 2.728,55(euro) [...] com efeito a 27 de janeiro de 2023»
 
 deve ler-se:
 
-«[...] torna-se público que foi autorizada a consolidação definitiva da mobilidade na categoria do técnico superior Gaspar António Sampaio da Silva, mantendo o trabalhador o posicionamento remuneratório atual, correspondente à 9.ª posição remuneratória, nível remuneratório 42, atualmente no montante de 2675,40(euro) [...] com efeito a 27 de janeiro de 2023»
+«[...] torna-se público que foi autorizada a consolidação definitiva da mobilidade na categoria do técnico superior [nome], mantendo o trabalhador o posicionamento remuneratório atual, correspondente à 9.ª posição remuneratória, nível remuneratório 42, atualmente no montante de 2675,40(euro) [...] com efeito a 27 de janeiro de 2023»
 
 23 de janeiro de 2024. - A Vereadora do Pelouro do Ordenamento do Território, Urbanismo e Modernização Administrativa, Eng.ª Michele Alves.
 

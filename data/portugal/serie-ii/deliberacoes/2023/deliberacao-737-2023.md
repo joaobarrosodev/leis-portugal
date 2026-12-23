@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:215919321:por
 title: Deliberação n.º 737/2023
 short_title: null
-summary: Delegação de competências no subdiretor do Agrupamento de Escolas Dr. Mário Sacramento, Aveiro, para autorizar o
-  pagamento de despesas
+summary: Delegação de competências no subdiretor do Agrupamento de Escolas Dr. [nome], Aveiro, para autorizar o pagamento
+  de despesas
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ validation:
 
 # Deliberação n.º 737/2023
 
-Delegação de Competências no Subdiretor do Agrupamento de Escolas Dr. Mário Sacramento, Aveiro
+Delegação de Competências no Subdiretor do Agrupamento de Escolas Dr. [nome], Aveiro
 
-Nos termos das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e de acordo com o disposto nos artigos 36.º a 39.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de abril, na sua redacção actual, o Diretor do Agrupamento de Escolas Dr. Mário Sacramento, Aveiro, delega no Subdiretor do Agrupamento, Heitor Francisco Loureiro Girão Surrador, nas suas ausências e impedimentos, a competência para:
+Nos termos das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e de acordo com o disposto nos artigos 36.º a 39.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de abril, na sua redacção actual, o Diretor do Agrupamento de Escolas Dr. [nome], Aveiro, delega no Subdiretor do Agrupamento, [nome], nas suas ausências e impedimentos, a competência para:
 
 1 - Autorizar o pagamento de despesas.
 

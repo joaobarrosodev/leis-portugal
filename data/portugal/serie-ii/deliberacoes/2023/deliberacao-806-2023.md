@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Considerando que de acordo com o Artigo 19.º do [Despacho n.º 9832/2013](https
 
 Neste sentido o Conselho Técnico Científico da Escola Superior de Educação deliberou, em reunião plenária, a 09 de março de 2022, nos termos do ponto 1 do Artigo 33.º do Despacho 8277/2020, de 26 de agosto, Estatutos da Escola Superior de Educação, que:
 
-1 - A Comissão Especializada de Verificação de Planos de Estudos e Creditação (CEVPEC) seja constituída pela Presidente do CTC, Doutora Maria Fernanda Ferreira Antunes e pela Vice-Presidente da ESEC com o Pelouro dos Serviços Académicos, Doutora Sofia de Lurdes Rosas da Silva. O Vice-presidente do CTC substituirá a Presidente do CTC nas suas ausências e impedimentos.
+1 - A Comissão Especializada de Verificação de Planos de Estudos e Creditação (CEVPEC) seja constituída pela Presidente do CTC, Doutora [nome] e pela Vice-Presidente da ESEC com o Pelouro dos Serviços Académicos, Doutora [nome]. O Vice-presidente do CTC substituirá a Presidente do CTC nas suas ausências e impedimentos.
 
 2 - Seja delegada na Comissão Especializada de Verificação de Planos de Estudos e Creditação (CEVPEC) a competência para:
 

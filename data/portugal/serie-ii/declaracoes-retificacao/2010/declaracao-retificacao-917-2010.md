@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3326105:por
 title: Declaração de Rectificação n.º 917/2010
 short_title: null
-summary: Rectificação referente à enfermeira Maria João Maximino Marques Falé
+summary: Rectificação referente à enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 917/2010
 
-Por ter sido publicado com inexactidão a deliberação (extracto) n.º 261/2010, inserta no Diário da República, 2.ª série, n.º 21, de 1 de Fevereiro de 2010, a p. 4971, rectifica-se que onde se lê «Maria João Maximino Marques» deve ler-se «Maria João Maximino Marques Falé».
+Por ter sido publicado com inexactidão a deliberação (extracto) n.º 261/2010, inserta no Diário da República, 2.ª série, n.º 21, de 1 de Fevereiro de 2010, a p. 4971, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 30 de Abril de 2010. - O Administrador Hospitalar, José Hermano Bravo Cosinha.
 

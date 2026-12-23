@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1063935330:por
 title: Despacho (extrato) n.º 2658/2026
 short_title: null
-summary: Prorrogação de licença sem vencimento para o exercício de funções de Paula Cristina Franco Silveira e de Paulo Celso
-  Fernandes Monteiro.
+summary: Prorrogação de licença sem vencimento para o exercício de funções de [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +88,9 @@ validation:
 
 # Despacho (extrato) n.º 2658/2026
 
-Prorrogação de licença sem vencimento para o exercício de funções de Paula Cristina Franco Silveira e de Paulo Celso Fernandes Monteiro
+Prorrogação de licença sem vencimento para o exercício de funções de [nome]
 
-Nos termos do disposto nos artigos 280.º e 281.º da Lei Geral do Trabalho em Funções Públicas, aprovada em Anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, é concedida a renovação de licença sem vencimento a Paula Cristina Franco Silveira, técnico superior, com início a 05 de novembro de 2022 e a renovação da licença sem vencimento a Paulo Celso Fernandes Monteiro, técnico superior, com início a 26 de setembro de 2022.
+Nos termos do disposto nos artigos 280.º e 281.º da Lei Geral do Trabalho em Funções Públicas, aprovada em Anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, é concedida a renovação de licença sem vencimento a [nome], técnico superior, com início a 05 de novembro de 2022 e a renovação da licença sem vencimento a [nome], técnico superior, com início a 26 de setembro de 2022.
 
 30 de janeiro de 2026. - O Subdiretor-Geral, José Maria Sande e Castro Salgado.
 

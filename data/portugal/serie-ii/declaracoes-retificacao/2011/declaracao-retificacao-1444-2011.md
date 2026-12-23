@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,19 +89,19 @@ Declaração de rectificação n.º 1444/2011
 
 Por ter saído com inexactidão o aviso (extracto) n.º 18113/2011 no Diário da República, 2.ª série, n.º 177, de 14 de Setembro de 2011, rectifica-se que onde se lê:
 
-«Ana Isabel Oliveira Morais da Silva Sousa.
+«[nome].
 
 [...]
 
-Paula César Gonçalves Quartin.»
+[nome].»
 
 deve ler-se:
 
-«Ana Isabel Oliveira Morais da Silva.
+«[nome].
 
 [...]
 
-Paulo César Gonçalves Quartin.»
+[nome].»
 
 16 de Setembro de 2011. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias, mestre.
 

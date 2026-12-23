@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 770/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 16 de Fevereiro de 2000:
 
-Ana Maria Martins Vaz Pereira, enfermeira graduada do quadro de pessoal deste Hospital - reclassificada, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, para a categoria de técnica superior de 2.ª classe, escalão 1, índice 400, com efeitos a partir de 1 de Maio de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do quadro de pessoal deste Hospital - reclassificada, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, para a categoria de técnica superior de 2.ª classe, escalão 1, índice 400, com efeitos a partir de 1 de Maio de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 19 de Abril de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

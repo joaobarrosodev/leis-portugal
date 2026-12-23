@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,21 +164,21 @@ Presidente - Reitor da Universidade dos Açores.
 
 Vogais:
 
-Doutor João Carlos de Sousa Marques, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor José Alberto de Oliveira Quartau, professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutor João José Oliveira Dias Coimbra, professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar da Universidade do Porto.
+Doutor [nome], professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar da Universidade do Porto.
 
-Doutora Maria Rosa Santos de Paiva, professora catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Doutor António Manuel de Frias Martins, professor catedrático do Departamento de Biologia da Universidade dos Açores.
+Doutor [nome], professor catedrático do Departamento de Biologia da Universidade dos Açores.
 
-Doutor José Estevam da Silveira Matos, professor catedrático do Departamento de Ciências Agrárias da Universidade dos Açores.
+Doutor [nome], professor catedrático do Departamento de Ciências Agrárias da Universidade dos Açores.
 
-Doutor João António Cândido Tavares, investigador-coordenador da Universidade dos Açores.
+Doutor [nome], investigador-coordenador da Universidade dos Açores.
 
-Doutor Ricardo da Piedade Abreu Serrão dos Santos, investigador principal da Universidade dos Açores.
+Doutor [nome], investigador principal da Universidade dos Açores.
 
 E para constar se lavrou o presente edital, que vai ser publicado e afixado nos lugares de estilo.
 

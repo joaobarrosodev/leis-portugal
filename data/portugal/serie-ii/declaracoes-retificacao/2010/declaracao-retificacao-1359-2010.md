@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Declaração de rectificação n.º 1359/2010
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 123, de 28 de Junho de 2010, o aviso n.º 12880/2010, rectifica-se o n.º 12, pelo que onde se lê:
 
-«2.º Vogal Efectivo: Graciete Pinto Correia, Directora de Serviços do Instituto Superior de Contabilidade e Administração de Lisboa;
+«2.º Vogal Efectivo: [nome], Directora de Serviços do Instituto Superior de Contabilidade e Administração de Lisboa;
 
-1.º Vogal Suplente: João Pedro Silva - Secretário da Escola Superior de Tecnologia da Saúde;
+1.º Vogal Suplente: [nome] - Secretário da Escola Superior de Tecnologia da Saúde;
 
-2.º Vogal Suplente: Maria Teresa Campanella de Carvalho - Secretária da Escola Superior de Educação de Lisboa»
+2.º Vogal Suplente: [nome] - Secretária da Escola Superior de Educação de Lisboa»
 
 deve ler-se:
 
-«2.º vogal efectivo: João Pedro Silva, secretário da Escola Superior de Tecnologia da Saúde;
+«2.º vogal efectivo: [nome], secretário da Escola Superior de Tecnologia da Saúde;
 
-1.º vogal suplente: Maria Teresa Campanella de Carvalho, secretária da Escola Superior de Educação de Lisboa;
+1.º vogal suplente: [nome], secretária da Escola Superior de Educação de Lisboa;
 
-2.º vogal suplente: Maria Carlos Nunes Galheto, chefe de divisão da Escola Superior de Teatro e Cinema.»
+2.º vogal suplente: [nome], chefe de divisão da Escola Superior de Teatro e Cinema.»
 
 1 de Julho de 2010. - O Administrador, António José Carvalho Marques.
 

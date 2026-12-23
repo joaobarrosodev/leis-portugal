@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Considerando que o Edital n.º 175/2025, publicado no Diário da República, 2.�
 
 Assim, na composição do júri, onde se lê:
 
-«Professor Doutor Paulo José Tente da Rocha Santos Osório, Professor Catedrático, Faculdade de Artes e Letras da Universidade da Beira Interior»
+«Professor Doutor [nome], Professor Catedrático, Faculdade de Artes e Letras da Universidade da Beira Interior»
 
 deve ler-se:
 
-«Professor Doutor Paulo José Tente da Rocha Santos Osório, professor catedrático da Universidade Aberta»
+«Professor Doutor [nome], professor catedrático da Universidade Aberta»
 
 E onde se lê:
 
-«Professora Doutora Maria Fernandes Homem de Sousa Lobo Gonçalves, Professora Associada com agregação, Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa»
+«Professora [nome], Professora Associada com agregação, Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa»
 
 deve ler-se:
 
-«Professora Doutora Maria Fernandes Homem de Sousa Lobo Gonçalves, professora catedrática, Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa»
+«Professora [nome], professora catedrática, Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa»
 
 19 de fevereiro de 2025. - O Diretor, Prof. Doutor Luís Baptista.
 

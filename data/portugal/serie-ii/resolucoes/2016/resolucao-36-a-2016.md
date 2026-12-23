@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Nos termos dos artigos 10.º e 11.º dos Estatutos da Comissão do Mercado de Va
 
 Nota Biográfica
 
-João Miguel Reforço de Sousa Gião
+[nome]
 
 Licenciado em Direito, com distinção, pela Faculdade de Direito da Universidade de Lisboa.
 

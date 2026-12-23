@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -167,7 +169,7 @@ b) Pelo segundo filho e seguintes, comuns a ambos os progenitores, um valor corr
 
 ###### Artigo 7.º — Processo de Candidatura
 
-1 - A candidatura deve ser formalizada através de impresso próprio, fornecido gratuitamente aos interessados pela Junta de Freguesia de A dos Francos, sita na Ladeira Dona Palmira, n.º 2, 2500-010 A dos Francos, entregue na secretaria presencialmente desta mesma Autarquia Local.
+1 - A candidatura deve ser formalizada através de impresso próprio, fornecido gratuitamente aos interessados pela Junta de Freguesia de A dos Francos, sita na [nome], n.º 2, 2500-010 A dos Francos, entregue na secretaria presencialmente desta mesma Autarquia Local.
 
 2 - A candidatura deverá ser acompanhada com os seguintes documentos:
 

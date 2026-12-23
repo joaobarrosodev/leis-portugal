@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Delegação de competências na Chefe da Divisão de Licenças e Urbanismo
 
-Dr. Joaquim Barbosa Ferreira Couto, presidente da câmara municipal de Santo Tirso, torna público, para efeitos do disposto no n.º 2 do artigo 47.º e artigo 159.º do Código de Procedimento Administrativo, que, por seu despacho de 30 de novembro do corrente ano, proferido ao abrigo do disposto no artigo 38.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, do n.º 3 do artigo 5.º, n.º 2 do artigo 8.º, n.º 10 do artigo 11.º, n.º 2 do artigo 117.º, do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), e da deliberação da câmara municipal de 16 de novembro de 2017, foram delegadas na Chefe da Divisão de Licenças e Urbanismo, Eng.ª Carla Mónica Barbosa de Sousa, as seguintes competências:
+Dr. Joaquim Barbosa Ferreira Couto, presidente da câmara municipal de Santo Tirso, torna público, para efeitos do disposto no n.º 2 do artigo 47.º e artigo 159.º do Código de Procedimento Administrativo, que, por seu despacho de 30 de novembro do corrente ano, proferido ao abrigo do disposto no artigo 38.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, do n.º 3 do artigo 5.º, n.º 2 do artigo 8.º, n.º 10 do artigo 11.º, n.º 2 do artigo 117.º, do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), e da deliberação da câmara municipal de 16 de novembro de 2017, foram delegadas na Chefe da Divisão de Licenças e Urbanismo, Eng.ª [nome], as seguintes competências:
 
 I. Competências subdelegadas
 

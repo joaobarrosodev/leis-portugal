@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Assim, e nos termos do n.º 2 do referido diploma legal, os interessados poderã
 
 O documento está exposto, para consulta, na Divisão de Gestão Urbanística, sito na Avenida do Marquês de Tomar, Edifício Escavação, e na sede de todas as juntas de freguesias, no horário normal de expediente.
 
-E eu, José Carlos Branco Rodrigues, chefe de divisão, o subscrevi.
+E eu, [nome], chefe de divisão, o subscrevi.
 
 24 de Abril de 2002. - O Presidente da Câmara, António P. Silva Paiva.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -159,7 +161,7 @@ V. Escola Superior de Gestão de Idanha-a-Nova (ESGIN)
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/887971058/887971396.png) |
 | --- |
 
-VI. Escola Superior de Saúde Dr. Lopes Dias (ESALD)
+VI. Escola Superior de Saúde Dr. [nome] (ESALD)
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/887971058/887971397.png) |
 | --- |

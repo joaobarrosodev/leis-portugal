@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1028491:por
 title: Deliberação n.º 2321/2013
 short_title: null
-summary: Prorrogação da licença especial ao abrigo do Decreto-Lei n.º 89-G/98, de 13 de Abril do enfermeiro Carlos Nave
+summary: Prorrogação da licença especial ao abrigo do Decreto-Lei n.º 89-G/98, de 13 de Abril do enfermeiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração deste Centro Hospitalar de 25/09/2013
 
-Carlos Manuel Nobre Nave, Enfermeiro em Regime de Contrato Funções Públicas deste Centro Hospitalar - autorizada a prorrogação da licença especial ao abrigo do Decreto-Lei n.º 89G/98 de 13/04, por mais um ano.
+[nome], Enfermeiro em Regime de Contrato Funções Públicas deste Centro Hospitalar - autorizada a prorrogação da licença especial ao abrigo do Decreto-Lei n.º 89G/98 de 13/04, por mais um ano.
 
 25 de novembro de 2013. - A Diretora do Serviço Juridico e de Gestão de Recursos Humanos, Lídia Regala.
 

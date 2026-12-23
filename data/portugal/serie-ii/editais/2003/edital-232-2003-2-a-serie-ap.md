@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 232/2003 (2.ª série) - AP
 
-Edital n.º 232/2003 (2.ª série) - AP. - Regulamento do Cartão Jovem Municipal (rectificação ao edital n.º 102/2001). - Paulo Alexandre Fernandes Varela Simões Caldas, licenciado em Economia e presidente da Câmara Municipal do Cartaxo:
+Edital n.º 232/2003 (2.ª série) - AP. - Regulamento do Cartão Jovem Municipal (rectificação ao edital n.º 102/2001). - [nome], licenciado em Economia e presidente da Câmara Municipal do Cartaxo:
 
 Faz saber e torna público, no uso da competência que lhe confere a alínea v) do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que tendo sido publicitado no apêndice n.º 101 (edital n.º 342/2001 - AP) ao Diário da República, 2.ª série, n.º 193, de 21 de Agosto de 2001, que a Assembleia Municipal do Cartaxo, em sessão de 26 de Junho de 2001, deliberou aprovar o Regulamento do Cartão Jovem Municipal, cujo projecto foi previamente publicado no apêndice n.º 54 ao Diário da República, 2.ª série, n.º 103, de 4 de Maio de 2001, que entrará em vigor com a sua publicação no Diário da República, vem pelo presente edital rectificar a referência à sua entrada em vigor, proclamando que a entrada em vigor do referido Regulamento do Cartão Jovem Municipal teve lugar com a publicação no Diário da República do edital n.º 102/2001, que ora se rectifica.
 

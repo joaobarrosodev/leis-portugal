@@ -4,7 +4,7 @@ id: pt:dre:2333985:por
 title: Regulamento n.º 805/2010
 short_title: null
 summary: Regulamento Pedagógico do 1.º Ciclo de Estudos do Curso de Licenciatura em Enfermagem da Escola Superior de Enfermagem
-  Dr. José Timóteo Montalvão Machado (ESEDJTMM) - Chaves
+  Dr. [nome] (ESEDJTMM) - Chaves
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Regulamento n.º 805/2010
 
-Regulamento Pedagógico do 1.º Ciclo de Estudos do Curso de Licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado - Chaves
+Regulamento Pedagógico do 1.º Ciclo de Estudos do Curso de Licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. [nome] - Chaves
 
 Preâmbulo
 
@@ -103,7 +105,7 @@ O presente regulamento visa incrementar o previsto no regime jurídico instituí
 
 ###### Artigo 1.º — Âmbito e Aplicação
 
-1 - Este regulamento aplica-se ao primeiro ciclo de estudos do Curso de Licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado de Chaves, estabelecendo as suas linhas gerais.
+1 - Este regulamento aplica-se ao primeiro ciclo de estudos do Curso de Licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. [nome], estabelecendo as suas linhas gerais.
 
 ###### Artigo 2.º — Curso de Licenciatura
 

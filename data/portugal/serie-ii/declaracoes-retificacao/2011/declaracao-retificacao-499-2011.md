@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ Para os devidos efeitos se torna público que o aviso n.º 2979/2011, de 13 de J
 
 Assim, onde se lê:
 
-«Despacho de 7 de Janeiro de 2011: Catarina Maria Oliveira Costa, na carreira e categoria de técnico superior, 2.ª posição remuneratória, nível remuneratório 12.»
+«Despacho de 7 de Janeiro de 2011: [nome], na carreira e categoria de técnico superior, 2.ª posição remuneratória, nível remuneratório 12.»
 
 deve ler-se:
 
-«Despacho de 7 de Janeiro de 2011: Catarina Maria Oliveira Costa, na carreira e categoria de técnico superior, 2.ª posição remuneratória, nível remuneratório 15.»
+«Despacho de 7 de Janeiro de 2011: [nome], na carreira e categoria de técnico superior, 2.ª posição remuneratória, nível remuneratório 15.»
 
 21 de Fevereiro de 2011. - O Presidente da Câmara, Luís Manuel Barbosa Marques Leal.
 

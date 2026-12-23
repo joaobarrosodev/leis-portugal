@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -311,7 +313,7 @@ c) É justificação de atenuação não ter atingido nenhuma meta da vertente.
 
 11 - A avaliação final de cada vertente será obtida pelo produto da avaliação quantitativa pela avaliação qualitativa, se aplicável.
 
-12 - A pontuação máxima a instituir a cada vertente para os docentes será de 300 (trezentos) pontos para a categoria de Assistente Convidado quando avaliado em todas as vertentes, 400 (quatrocentos) pontos para a categoria de Assistente Convidado quando avaliado com uma ponderação de 100 % na vertente de "Ensino" e 0 % nas restantes, 400 (quatrocentos) pontos para a categoria de Professor Auxiliar de Carreira ou Convidado, 500 (quinhentos) pontos para a categoria de Professor Associado de Carreira ou Convidado e 600 (seiscentos) pontos para a categoria de Professor Catedrático de Carreira ou Convidado. Esta pontuação será convertida para uma escala de 0 (zero) a 20 (vinte) valores, correspondendo a 20 valores a pontuação máxima para a respetiva categoria.
+12 - A pontuação máxima a instituir a cada vertente para os docentes será de 300 (trezentos) pontos para a categoria de Assistente Convidado quando avaliado em todas as vertentes, 400 (quatrocentos) pontos para a categoria de Assistente Convidado quando avaliado com uma ponderação de 100 % na vertente de "Ensino" e 0 % nas restantes, 400 (quatrocentos) pontos para a categoria de Professor Auxiliar de Carreira ou Convidado, 500 (quinhentos) pontos para a categoria de Professor Associado de Carreira ou Convidado e 600 (seiscentos) pontos para a categoria de Professor [nome] ou Convidado. Esta pontuação será convertida para uma escala de 0 (zero) a 20 (vinte) valores, correspondendo a 20 valores a pontuação máxima para a respetiva categoria.
 
 ###### Artigo 10.º — Avaliação do desempenho do diretor da FMUP
 

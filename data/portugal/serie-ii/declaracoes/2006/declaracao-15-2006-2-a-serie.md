@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 15/2006 (2.ª série)
 
-Declaração n.º 15/2006 (2.ª série). - Declara-se que fica sem efeito a inclusão de Maria Carolina Jesus Vieira Luís Romão, auxiliar de acção médica da Administração Regional de Saúde do Centro, no Diário da República, 2.ª série, n.º 230, de 30 de Novembro de 2005, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declaração n.º 15/2006 (2.ª série). - Declara-se que fica sem efeito a inclusão de [nome], auxiliar de acção médica da Administração Regional de Saúde do Centro, no Diário da República, 2.ª série, n.º 230, de 30 de Novembro de 2005, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 19 de Janeiro de 2006. - O Presidente do Conselho de Administração, Carlos da Silva Costa.

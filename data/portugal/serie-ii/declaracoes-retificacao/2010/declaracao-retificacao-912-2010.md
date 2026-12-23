@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 912/2010
 
-Por ter saído com inexactidão o aviso (extracto) n.º 5203/2010, publicado no Diário da República, 2.ª série, n.º 50, de 12 de Março de 2010, relativo à nomeação, em regime de substituição, no cargo de chefe do Serviço de Finanças de Lousada, rectifica-se que onde se lê «José Vieira Soares, por vacatura do lugar» deve ler-se «João Vieira Soares, por vacatura do lugar».
+Por ter saído com inexactidão o aviso (extracto) n.º 5203/2010, publicado no Diário da República, 2.ª série, n.º 50, de 12 de Março de 2010, relativo à nomeação, em regime de substituição, no cargo de chefe do Serviço de Finanças de Lousada, rectifica-se que onde se lê «[nome], por vacatura do lugar» deve ler-se «[nome], por vacatura do lugar».
 
 22 de Março de 2010. - O Director de Serviços, Laudelino Pinheiro.
 

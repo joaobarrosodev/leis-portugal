@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1230042:por
 title: Portaria n.º 403/2008
 short_title: null
-summary: Promoção ao posto de COR do TCOR TMMA 041895-B, Ismael Gomes Alves e do TCOR TMMA 041966-E, João Manuel Salvador
-  Oliveira
+summary: Promoção ao posto de COR do TCOR TMMA [número], [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +102,11 @@ Quadro de Oficiais TMMA
 
 Coronel:
 
-TCOR TMMA ADCN 041895-B, Ismael Gomes Alves - EMGFA
+TCOR TMMA ADCN [número], [nome] - EMGFA
 
-TCOR TMMA SUPRA 041966-E, João Manuel Salvador Oliveira - EMFA
+TCOR TMMA SUPRA [número], [nome] - EMFA
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TMMA 006600-B, Pedro José Piteira Paulino, verificada em 24MAR08.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TMMA [número], [nome], verificada em 24MAR08.
 
 Contam a antiguidade e os efeitos administrativos desde 24MAR08.
 

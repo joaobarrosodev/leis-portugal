@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,6 +97,6 @@ validation:
 
 # Deliberação n.º 882/2008
 
-O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 18 de Fevereiro de 2008, delibera, ao abrigo das disposições conjugadas do n.º 1, do artigo 35.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do n.º 2, do artigo 45.º, do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de Janeiro, delegar, com efeitos imediatos, em cada um dos Vogais do Conselho Geral, Dr. António Moreira, Dr. Padrão Branco, Dra. Lizângela Almeida, Dr. Eldad Manuel Neto, Dra. Rosa Maria Dias, Dra. Ana Costa Almeida, Dra. Márcia Gonçalves, Dr. Joaquim Aleixo, Dr. Simplício Mendonça e Dra. Andreia Caetano, as competências atribuídas ao Conselho Geral, pela alínea e), do n.º 1, do artigo 45.º, do EOA, em matéria de apreciação e confirmação das inscrições dos advogados e advogados estagiários e de advogados provenientes de outros Estados, efectuadas preparatoriamente pelos Conselhos Distritais, bem como pelo n.º 5, do artigo 182.º, conjugado com a alínea dd), do n.º 1, do artigo 45.º, ambos do EOA, para decidir os recursos das decisões de recusa das inscrições preparatórias.
+O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 18 de Fevereiro de 2008, delibera, ao abrigo das disposições conjugadas do n.º 1, do artigo 35.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do n.º 2, do artigo 45.º, do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de Janeiro, delegar, com efeitos imediatos, em cada um dos Vogais do Conselho Geral, Dr. [nome], Dr. [nome], Dra. [nome], Dr. [nome], Dra. [nome], Dra. [nome], Dra. [nome], Dr. [nome], Dr. [nome]. [nome], as competências atribuídas ao Conselho Geral, pela alínea e), do n.º 1, do artigo 45.º, do EOA, em matéria de apreciação e confirmação das inscrições dos advogados e advogados estagiários e de advogados provenientes de outros Estados, efectuadas preparatoriamente pelos Conselhos Distritais, bem como pelo n.º 5, do artigo 182.º, conjugado com a alínea dd), do n.º 1, do artigo 45.º, ambos do EOA, para decidir os recursos das decisões de recusa das inscrições preparatórias.
 
 18 de Fevereiro de 2008. - O Presidente do Conselho Geral, António Marinho e Pinto.

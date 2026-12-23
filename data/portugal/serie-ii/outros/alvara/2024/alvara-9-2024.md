@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:891997326:por
 title: Alvará n.º 9/2024
 short_title: null
-summary: Emissão de alvará de estabelecimento fabril de pirotecnia da empresa «Pirotecnica ― J. Vieira & Filhos, L.da».
+summary: Emissão de alvará de estabelecimento fabril de pirotecnia da empresa «Pirotecnica ― [nome] & Filhos, L.da».
 jurisdiction: portugal
 territory: null
 document_type: alvara
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Alvará n.º 9/2024
 
-Faço saber aos que este Alvará virem que, atendendo ao que me foi requerido pela empresa “Pirotécnica - J. Vieira & Filhos L.da”, com o NIPC 501986383, com sede e instalações no lugar de Santa Rita n.º 7, freguesia de Golães, concelho de Fafe, distrito de Braga, para renovação do seu estabelecimento fabril de pirotecnia, nesse local, de acordo com o disposto no n.º 2 do artigo 2.º do [Decreto-Lei n.º 87/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2005-692396), de 23 de maio, vistos os documentos do processo organizado nos termos da legislação em vigor, hei por bem conceder ao requerente licença para utilização do estabelecimento supramencionado, nas condições seguintes:
+Faço saber aos que este Alvará virem que, atendendo ao que me foi requerido pela empresa “Pirotécnica - [nome] & Filhos L.da”, com o NIPC [número], com sede e instalações no lugar de Santa Rita n.º 7, freguesia de Golães, concelho de Fafe, distrito de Braga, para renovação do seu estabelecimento fabril de pirotecnia, nesse local, de acordo com o disposto no n.º 2 do artigo 2.º do [Decreto-Lei n.º 87/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2005-692396), de 23 de maio, vistos os documentos do processo organizado nos termos da legislação em vigor, hei por bem conceder ao requerente licença para utilização do estabelecimento supramencionado, nas condições seguintes:
 
 a) Produtos explosivos fabricados e adquiridos (vide ponto 1 do Anexo, tabelas A e B);
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 590/2005 (2.ª série)
 
-Edital n.º 590/2005 (2.ª série). - 1 - Nos termos do disposto nos artigos 17.º, 18.º e seguintes do Regulamento Geral de Pós-Licenciatura de Especialização em Enfermagem, aprovado pela [Portaria n.º 268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março, conjugados com a [Portaria n.º 375/2005](https://diariodarepublica.pt/dr/detalhe/portaria/375-2005-563247), de 4 de Abril, faz-se público que se encontra aberto concurso para 30 vagas, a decorrer de 18 de Maio a 3 de Junho de 2005, para admissão à candidatura ao curso de pós-licenciatura de especialização em Enfermagem de Saúde Materna e Obstetrícia, criado pela [Portaria n.º 375/2005](https://diariodarepublica.pt/dr/detalhe/portaria/375-2005-563247), de 4 de Abril, na Escola Superior de Enfermagem do Dr. Ângelo da Fonseca (ESEAF), em Coimbra, a ter início no ano lectivo 2005-2006.
+Edital n.º 590/2005 (2.ª série). - 1 - Nos termos do disposto nos artigos 17.º, 18.º e seguintes do Regulamento Geral de Pós-Licenciatura de Especialização em Enfermagem, aprovado pela [Portaria n.º 268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março, conjugados com a [Portaria n.º 375/2005](https://diariodarepublica.pt/dr/detalhe/portaria/375-2005-563247), de 4 de Abril, faz-se público que se encontra aberto concurso para 30 vagas, a decorrer de 18 de Maio a 3 de Junho de 2005, para admissão à candidatura ao curso de pós-licenciatura de especialização em Enfermagem de Saúde Materna e Obstetrícia, criado pela [Portaria n.º 375/2005](https://diariodarepublica.pt/dr/detalhe/portaria/375-2005-563247), de 4 de Abril, na Escola Superior de Enfermagem do Dr. [nome] (ESEAF), em Coimbra, a ter início no ano lectivo 2005-2006.
 
 2 - O presente concurso é válido apenas para o ano lectivo a que respeita.
 
@@ -132,7 +134,7 @@ Os requerentes que tenham obtido o grau de licenciado por equivalência concedid
 
 5 - Serão liminarmente rejeitadas as candidaturas que não satisfaçam os requisitos exigidos no presente edital.
 
-6 - O requerimento de candidatura e os documentos referidos no n.º 4 devem ser entregues contra recibo ou enviados por correio, sob registo com aviso de recepção, dentro dos prazos fixados no anexo I deste edital e que dele faz parte integrante, para o presidente do conselho directivo da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca, Avenida de Bissaya Barreto, 3000-075 Coimbra.
+6 - O requerimento de candidatura e os documentos referidos no n.º 4 devem ser entregues contra recibo ou enviados por correio, sob registo com aviso de recepção, dentro dos prazos fixados no anexo I deste edital e que dele faz parte integrante, para o presidente do conselho directivo da Escola Superior de Enfermagem do Dr. [nome], Avenida de Bissaya Barreto, 3000-075 Coimbra.
 
 7 - A análise das candidaturas e a seriação daí resultantes terão por base as regras e os critérios de selecção definidos pelo júri nomeado para o efeito e serão homologadas pelo presidente do conselho directivo, em conformidade com o disposto no n.º 3 do artigo 22.º do regulamento anexo à [Portaria n.º 268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março, que constam do anexo II deste edital e que dele faz parte integrante.
 
@@ -154,21 +156,21 @@ Os requerentes que tenham obtido o grau de licenciado por equivalência concedid
 
 13 - O júri para seriação dos candidatos é constituído pelos seguintes professores da ESEAF e da Escola Superior de Enfermagem de Bissaya Barreto (ESEBB):
 
-Presidente - Lígia Maria Ferreira Catarino Costa e Silva, professora-coordenadora da ESEAF.
+Presidente - [nome], professora-coordenadora da ESEAF.
 
 Vogais efectivos:
 
-Maria Vitória Pereira de Almeida, professora-coordenadora da ESEBB.
+[nome], professora-coordenadora da ESEBB.
 
-Ermelinda Homem de Sousa e Salema de Andrade, professora-adjunta da ESEAF.
+[nome], professora-adjunta da ESEAF.
 
-Rui Carlos Negrão Baptista, assistente do 2.º triénio e membro do conselho pedagógico da ESEAF.
+[nome], assistente do 2.º triénio e membro do conselho pedagógico da ESEAF.
 
 Vogais suplentes:
 
-Isabel Margarida Marques Monteiro Dias Mendes, professora-adjunta da ESEAF.
+[nome], professora-adjunta da ESEAF.
 
-Rosa Maria Santos Moreira Galhardo, assistente do 2.º triénio da ESEBB.
+[nome], assistente do 2.º triénio da ESEBB.
 
 14 - As reclamações a apresentar devem ser dirigidas ao presidente do conselho directivo da ESEAF.
 
@@ -234,8 +236,8 @@ CF=((A+B+C+D+E+F+G)x20)/100
 
 II - Critérios de desempate:
 
-1.º Pertencer a instituições com as quais a Escola Superior de Enfermagem do Dr. Ângelo da Fonseca tenha protocolo no âmbito deste curso;
+1.º Pertencer a instituições com as quais a Escola Superior de Enfermagem do Dr. [nome] tenha protocolo no âmbito deste curso;
 
-2.º Pertencer a instituições com as quais a Escola Superior de Enfermagem do Dr. Ângelo da Fonseca tenha protocolo no âmbito da formação inicial;
+2.º Pertencer a instituições com as quais a Escola Superior de Enfermagem do Dr. [nome] tenha protocolo no âmbito da formação inicial;
 
 3.º Ter maior pontuação na alínea A) dos critérios anteriores.

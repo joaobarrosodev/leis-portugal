@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,16 +100,16 @@ validation:
 
 # Portaria n.º 465/2000 (2.ª série)
 
-Portaria n.º 465/2000 (2.ª série). - Pela [Portaria n.º 326/76](https://diariodarepublica.pt/dr/detalhe/portaria/326-1976-426911), de 12 de Junho, foi expropriado o prédio denominado "Matineiros e Serra", com a área de 1663,5250 ha, sito na freguesia de São Marcos do Campo, do município de Reguengos de Monsaraz, e inscrito na matriz cadastral respectiva sob o artigo 1 das secções L a L3.
+Portaria n.º 465/2000 (2.ª série). - Pela [Portaria n.º 326/76](https://diariodarepublica.pt/dr/detalhe/portaria/326-1976-426911), de 12 de Junho, foi expropriado o prédio denominado "Matineiros e Serra", com a área de 1663,5250 ha, sito na freguesia de São Marcos do Campo, do município de Reguengos de Monsaraz, e inscrito na matriz cadastral respectiva sob o artigo [número] das secções L a L3.
 
-Por lapso, na referida [Portaria n.º 362/76](https://diariodarepublica.pt/dr/detalhe/portaria/362-1976-427098), de 12 de Junho, é mencionado como sujeito passivo da expropriação Amadeu Cayola Bastos, quando, na realidade, à data da expropriação, a titular do aludido prédio era Amélia Rojão Cayola Bastos e não aquele.
+Por lapso, na referida [Portaria n.º 362/76](https://diariodarepublica.pt/dr/detalhe/portaria/362-1976-427098), de 12 de Junho, é mencionado como sujeito passivo da expropriação [nome], quando, na realidade, à data da expropriação, a titular do aludido prédio era [nome] e não aquele.
 
 Mais tarde, as portarias n.os [631/99](https://diariodarepublica.pt/dr/detalhe/portaria/631-1999-423066) (2.ª série) e 1314/99, (2.ª série), publicadas no Diário da República, 2.ª série, n.os 141 e 295, de 19 de Junho e 21 de Dezembro de 1999, respectivamente, vieram operar a reversão de várias áreas do dito prédio, derrogando a citada [Portaria n.º 362/76](https://diariodarepublica.pt/dr/detalhe/portaria/362-1976-427098), nas partes correspondentes.
 
-E também essas portarias continuaram, efectivamente, a referir Amadeu Cayola Bastos como o sujeito passivo da expropriação, quando, na realidade, o sujeito passivo da expropriação era Amélia Rojão Cayola Bastos e não aquele.
+E também essas portarias continuaram, efectivamente, a referir [nome] como o sujeito passivo da expropriação, quando, na realidade, o sujeito passivo da expropriação era [nome] e não aquele.
 
 Assim:
 
-Manda o Governo, pelo Primeiro-Ministro e pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, corrigir a [Portaria n.º 362/76](https://diariodarepublica.pt/dr/detalhe/portaria/362-1976-427098), de 12 de Junho, bem como as portarias n.os [631/99](https://diariodarepublica.pt/dr/detalhe/portaria/631-1999-423066) (2.ª série) e 1314/99 (2.ª série), publicadas no Diário da República, 2.ª série, n.os 141, de 19 de Junho de 1999, e 295, de 21 de Dezembro de 1999, respectivamente, que nas partes onde se lê "Amadeu Cayola Bastos" deve ler-se "Amélia Rojão Cayola Bastos".
+Manda o Governo, pelo Primeiro-Ministro e pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, corrigir a [Portaria n.º 362/76](https://diariodarepublica.pt/dr/detalhe/portaria/362-1976-427098), de 12 de Junho, bem como as portarias n.os [631/99](https://diariodarepublica.pt/dr/detalhe/portaria/631-1999-423066) (2.ª série) e 1314/99 (2.ª série), publicadas no Diário da República, 2.ª série, n.os 141, de 19 de Junho de 1999, e 295, de 21 de Dezembro de 1999, respectivamente, que nas partes onde se lê "[nome]" deve ler-se "[nome]".
 
 15 de Março de 2000. - O Primeiro-Ministro, António Manuel de Oliveira Guterres. - O Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos.

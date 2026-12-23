@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 # Portaria n.º 676/2009
 
-Tendo em consideração que a Associação de Beneficiários do Monte Novo foi constituída por escritura pública, datada de 14 de Maio de 2009, realizada no Cartório Notarial sito na Rua de António José Couvinha, 6-A, em Évora;
+Tendo em consideração que a Associação de Beneficiários do Monte Novo foi constituída por escritura pública, datada de 14 de Maio de 2009, realizada no Cartório Notarial sito na Rua [morada], em Évora;
 
 Considerando que o artigo 1.º do [Decreto Regulamentar n.º 84/82](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/84-1982-378517), de 4 de Novembro, dispõe que as associações de beneficiários são pessoas colectivas de direito público, sujeitas a reconhecimento formal do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas:
 

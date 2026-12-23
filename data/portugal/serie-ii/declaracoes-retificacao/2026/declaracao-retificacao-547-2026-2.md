@@ -4,7 +4,7 @@ id: pt:dre:1138174690:por
 title: Declaração de Retificação n.º 547/2026/2
 short_title: null
 summary: Retificação do Aviso n.º 15059/2026/2, de 17 de junho, com o sumário «Consolidação da mobilidade intercarreiras dos
-  trabalhadores Sónia Fonseca, Pedro Campos e Pedro Pintassilgo.».
+  trabalhadores [nome], [nome].».
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ validation:
 
 # Declaração de Retificação n.º 547/2026/2
 
-Dado que, no âmbito da publicação do [Aviso n.º 15059/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/15059-2026-1132820866), de 17 de junho, com o sumário «Consolidação da mobilidade intercarreiras dos trabalhadores Sónia Fonseca, Pedro Campos e Pedro Pintassilgo.», se verificou um lapso, serve a presente declaração para retificar o lapso em causa.
+Dado que, no âmbito da publicação do [Aviso n.º 15059/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/15059-2026-1132820866), de 17 de junho, com o sumário «Consolidação da mobilidade intercarreiras dos trabalhadores [nome], [nome].», se verificou um lapso, serve a presente declaração para retificar o lapso em causa.
 
-Assim, onde se lê «Amílcar José Nunes Salvador» deve ler-se «Daniel José Salvador Joana».
+Assim, onde se lê «[nome]» deve ler-se «Daniel José Salvador Joana».
 
 17 de junho de 2026. - O Presidente da Câmara, Daniel José Salvador Joana.
 

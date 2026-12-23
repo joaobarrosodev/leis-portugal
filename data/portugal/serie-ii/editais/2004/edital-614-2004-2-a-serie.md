@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,16 +156,16 @@ c) Curso superior do [Decreto n.º 18881](https://diariodarepublica.pt/dr/detalh
 
 9 - O júri tem a seguinte constituição:
 
-Presidente - João Filipe Soutelo Soeiro de Carvalho, professor associado do Departamento de Ciências Musicais da Universidade Nova de Lisboa.
+Presidente - [nome], professor associado do Departamento de Ciências Musicais da Universidade Nova de Lisboa.
 
 Vogais efectivos:
 
-Margarida Gonçalves Fonseca Santos, professora-adjunta da Escola Superior de Música de Lisboa.
+[nome], professora-adjunta da Escola Superior de Música de Lisboa.
 
-José João de Almeida Gomes dos Santos, professor-adjunto da Escola Superior de Música de Lisboa.
+[nome], professor-adjunto da Escola Superior de Música de Lisboa.
 
 Vogal suplente:
 
-António Mário Menéres Correia Barbosa, professor-coordenador da Escola Superior de Música de Lisboa.
+[nome], professor-coordenador da Escola Superior de Música de Lisboa.
 
 31 de Maio de 2004. - A Directora, Cremilde Rosado Fernandes.

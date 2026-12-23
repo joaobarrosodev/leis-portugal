@@ -4,7 +4,7 @@ id: pt:dre:864405:por
 title: Portaria n.º 297/2012
 short_title: null
 summary: Delimitação do domínio público marítimo na confrontação com um terreno sito no lugar de Pedrosa, freguesia de Lavos,
-  concelho de Figueira da Foz, requerida por José Fernandes Serralheiro
+  concelho de Figueira da Foz, requerida por [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 De acordo com o artigo 12.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, os processos de delimitação do domínio público hídrico pendentes em 27 de outubro de 2007 são apreciados ao abrigo e nos termos das normas procedimentais aplicáveis à data do seu início, sem prejuízo do disposto na [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro.
 
-Encontra-se pendente o processo de delimitação do domínio público marítimo na confrontação com um terreno sito no lugar de Pedrosa, freguesia de Lavos, concelho de Figueira da Foz, requerida por José Fernandes Serralheiro, que corre termos na Comissão do Domínio Público Marítimo sob o n.º 4475/04.
+Encontra-se pendente o processo de delimitação do domínio público marítimo na confrontação com um terreno sito no lugar de Pedrosa, freguesia de Lavos, concelho de Figueira da Foz, requerida por [nome], que corre termos na Comissão do Domínio Público Marítimo sob o n.º 4475/04.
 
 Tendo a Comissão do Domínio Público Marítimo proferido parecer favorável ao seguimento do processo, importa proceder à nomeação da correspondente comissão de delimitação.
 
@@ -109,7 +111,7 @@ Assim, nos termos e para os efeitos do disposto no n.º 2 do artigo 17.º da [Le
 
 ###### Artigo 1.º — Comissão de Delimitação
 
-No seguimento do Parecer n.º 6065, de 28 de outubro de 2004, da Comissão do Domínio Público Marítimo, é constituída a comissão de delimitação do processo de delimitação do domínio público marítimo na confrontação com um terreno sito no lugar de Pedrosa, freguesia de Lavos, concelho de Figueira da Foz, requerida por José Fernandes Serralheiro, que corre termos na Comissão do Domínio Público Marítimo sob o n.º 4475/04, com a seguinte composição:
+No seguimento do Parecer n.º 6065, de 28 de outubro de 2004, da Comissão do Domínio Público Marítimo, é constituída a comissão de delimitação do processo de delimitação do domínio público marítimo na confrontação com um terreno sito no lugar de Pedrosa, freguesia de Lavos, concelho de Figueira da Foz, requerida por [nome], que corre termos na Comissão do Domínio Público Marítimo sob o n.º 4475/04, com a seguinte composição:
 
 a) Um representante da Agência Portuguesa do Ambiente, I. P., que preside;
 

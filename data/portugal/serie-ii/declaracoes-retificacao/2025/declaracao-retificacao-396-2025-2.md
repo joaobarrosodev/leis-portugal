@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,15 +100,15 @@ Na tabela, onde se lê:
 | Nome | Data de nascimento |
 | --- | --- |
 | [...] | [...] |
-| Márcio José de Santana dos Santos | 11/05/1975 |
+| [nome] | [data] |
 
 deve ler-se:
 
 | Nome | Data de nascimento |
 | --- | --- |
 | [...] | [...] |
-| Márcio José de Santana dos Santos | 11/05/1975 |
-| Thiago Frederick Ritelli Santos | 12/11/1984 |
+| [nome] | [data] |
+| [nome] | [data] |
 
 11 de abril de 2025. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, S. A., Bruno Pereira.
 

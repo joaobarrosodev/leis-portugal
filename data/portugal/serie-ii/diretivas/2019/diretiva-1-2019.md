@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,6 +136,6 @@ c) A Parte III passa a ter a redação da anterior Parte IV.
 
 3 - A presente Diretiva produz efeitos na data seguinte à da sua aprovação.
 
-3 de dezembro de 2018. - O Conselho de Administração: Maria Cristina Portugal - Alexandre Santos - Mariana Oliveira.
+3 de dezembro de 2018. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 311916253

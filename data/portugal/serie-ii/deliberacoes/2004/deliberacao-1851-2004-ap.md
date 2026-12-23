@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1851/2004 - AP. - Por deliberação do presidente do conselho de administração da Administração Regional de Saúde do Norte de 14 de Julho de 2004:
 
-Maria Helena Nunes Coelho, auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado ao abrigo do n.º 3 do artigo 18º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, com efeitos a partir de 9 de Maio de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado ao abrigo do n.º 3 do artigo 18º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, com efeitos a partir de 9 de Maio de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Agosto de 2004. - O Presidente do Conselho de Administração, João Pedro Furtado da Cunha Semedo.

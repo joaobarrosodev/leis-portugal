@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 4 - Os demais requisitos de admissão e a forma de apresentação das candidaturas constam do aviso de abertura do procedimento concursal publicado integralmente na Bolsa de Emprego Público (BEP) em www.bep.gov.pt e no sítio da internet da Câmara Municipal de Lisboa em https://recrutamento.cm-lisboa.pt, que deverá ser previamente consultado.
 
-5 - Quaisquer esclarecimentos adicionais relativos a este procedimento concursal serão prestados, todos os dias úteis, das 09H30 às 17H00, pelo Serviço de Atendimento dos Recursos Humanos, através do endereço eletrónico rh.atendimento@cm-lisboa.pt, ou através dos números de telefone n.º 218177474 e 217988205.
+5 - Quaisquer esclarecimentos adicionais relativos a este procedimento concursal serão prestados, todos os dias úteis, das 09H30 às 17H00, pelo Serviço de Atendimento dos Recursos Humanos, através do endereço eletrónico rh.atendimento@cm-lisboa.pt, ou através dos números de telefone n.º [número] e [número].
 
 (Competência subdelegada pelo Despacho n.º 3/DMRH/2022, de 3 de janeiro, publicado no Boletim Municipal n.º 1455, de 6 de janeiro de 2022)
 

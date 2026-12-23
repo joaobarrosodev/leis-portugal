@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,35 +93,35 @@ Adaptação e modernização da EB1 da Usseira para jardim-de-infância
 
 Foi presente a saída interna n.º 10262/2009, com a data de hoje, que se transcreve:
 
-"Apresenta-se o Documento de apoio à organização do processo de ajuste directo em CD fornecido pelo Ministério da Educação, o Projecto de Execução, o PSS e PPGR, desenvolvidos pelo Arq.º Estagiário Diogo Leitão e Eng.º Rui Resende, para a obra de adaptação e modernização da EB1 para JI da Usseira, com uma estimativa global para os trabalhos de construção civil de 125.000,00 Euros + IVA e um prazo de execução de 90 dias seguidos.
+"Apresenta-se o Documento de apoio à organização do processo de ajuste directo em CD fornecido pelo Ministério da Educação, o Projecto de Execução, o PSS e PPGR, desenvolvidos pelo Arq.º [nome].º [nome], para a obra de adaptação e modernização da EB1 para JI da Usseira, com uma estimativa global para os trabalhos de construção civil de 125.000,00 Euros + IVA e um prazo de execução de 90 dias seguidos.
 
 A obra consiste na adaptação e modernização da actual EB1 da Usseira, tendo em vista preparar o edifício para o nível de ensino Pré-escolar. A sua lotação máxima será de 50 crianças com idades compreendidas entre os 3 e 5 anos.
 
 Caso mereça aprovação propõe-se o lançamento nos termos do n.º 2 do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, de um procedimento por ajuste directo, após a devida cabimentação, com convite às seguintes entidades, entre outras:
 
-António Mendes Henriques, Lda.
+[nome], Lda.
 
-Capinha Construções, Lda.
+[nome], Lda.
 
 Engidomus, Lda.
 
 Para este efeito propõe-se que o Júri tenha a seguinte constituição:
 
-Presidente: Vereador Pedro Félix;
+Presidente: Vereador [nome];
 
-Vogal Efectivo: Vereador Paulo Leandro;
+Vogal Efectivo: Vereador [nome];
 
-Vogal Efectivo: Arq.º José Chaves;
+Vogal Efectivo: Arq.º [nome];
 
-Vogal Suplente: Eng.º Rui Resende;
+Vogal Suplente: Eng.º [nome];
 
-Vogal Suplente: Alda Santos.
+Vogal Suplente: [nome].
 
-Mais se propõe que nas suas faltas e impedimentos, o Presidente do Júri seja substituído pelo Vogal Efectivo Vereador Paulo Leandro.
+Mais se propõe que nas suas faltas e impedimentos, o Presidente do Júri seja substituído pelo Vogal Efectivo Vereador [nome].
 
 À consideração superior.
 
-O Técnico Superior, José Rosária Chaves."
+O Técnico Superior, [nome]."
 
 A Câmara considerando que:
 
@@ -143,17 +145,17 @@ Adoptar o procedimento de ajuste directo para a concretização do investimento 
 
 Lista de entidades a convidar:
 
-António Mendes Henriques, Lda.;
+[nome], Lda.;
 
-Capinha Construções, Lda.;
+[nome], Lda.;
 
 Engidomus, Lda.;
 
 Duóbidos - Construções, Lda.;
 
-Marcos Félix Timóteo & Filhos, Lda.;
+[nome] & Filhos, Lda.;
 
-Jaime Almeida, Lda.;
+[nome], Lda.;
 
 Empreitoeste - Sociedade de Construções e Empreitadas, Lda.;
 

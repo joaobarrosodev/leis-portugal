@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -427,27 +429,27 @@ Subsistindo a igualdade, considerar-se-á:
 
 10 - Composição do Júri:
 
-Presidente - Carolina Miguel Graça Henriques, Pró-Presidente do Instituto Politécnico de Leiria e Professora Coordenadora da Escola Superior de Saúde, nomeada nos termos da alínea a) do n.º 1 do artigo 23.º do ECPDESP e alínea a) do n.º 1 do artigo 10.º do Despacho n.º 10 990/2010, com as alterações introduzidas pelo [Regulamento n.º 211/2024](https://diariodarepublica.pt/dr/detalhe/regulamento/211-2024-853137137), publicado no Diário da República, 2.ª série, n.º 36, de 20 de fevereiro de 2024.
+Presidente - [nome], Pró-Presidente do Instituto Politécnico de Leiria e Professora Coordenadora da Escola Superior de Saúde, nomeada nos termos da alínea a) do n.º 1 do artigo 23.º do ECPDESP e alínea a) do n.º 1 do artigo 10.º do Despacho n.º 10 990/2010, com as alterações introduzidas pelo [Regulamento n.º 211/2024](https://diariodarepublica.pt/dr/detalhe/regulamento/211-2024-853137137), publicado no Diário da República, 2.ª série, n.º 36, de 20 de fevereiro de 2024.
 
 Vogais efetivos:
 
-Maria dos Anjos Coelho Rodrigues Dixe, Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Leiria.
+[nome], Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Leiria.
 
-Helena Maria Guerreiro José, Professora Coordenadora da Escola Superior de Saúde Atlântica.
+[nome], Professora Coordenadora da Escola Superior de Saúde Atlântica.
 
-Helga Marília da Silva Rafael Henriques, Professora Coordenadora da Escola Superior de Enfermagem de Lisboa.
+[nome], Professora Coordenadora da Escola Superior de Enfermagem de Lisboa.
 
-Filipe Miguel Soares Pereira, Professor Coordenador da Escola Superior de Enfermagem do Porto.
+[nome], Professor Coordenador da Escola Superior de Enfermagem do Porto.
 
-Adriano de Jesus Miguel Dias Pedro, Professor Coordenador da Escola Superior de Saúde do Instituto Politécnico de Portalegre.
+[nome], Professor Coordenador da Escola Superior de Saúde do Instituto Politécnico de Portalegre.
 
 Vogais Suplentes:
 
-Paulo Alexandre Oliveira Marques, Professor Coordenador da Escola Superior de Enfermagem do Porto.
+[nome], Professor Coordenador da Escola Superior de Enfermagem do Porto.
 
-Maria Alice Góis Ruivo, Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Setúbal.
+[nome], Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Setúbal.
 
-10.1 - Nas circunstâncias de impedimento ou ausência, a Presidente do júri é substituída pela vogal Maria dos Anjos Coelho Rodrigues Dixe.
+10.1 - Nas circunstâncias de impedimento ou ausência, a Presidente do júri é substituída pela vogal [nome].
 
 11 - Em cumprimento da alínea h) do artigo 9.º da Constituição da República Portuguesa, a Administração Pública, enquanto entidade empregadora, promove ativamente uma política de igualdade de oportunidade entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

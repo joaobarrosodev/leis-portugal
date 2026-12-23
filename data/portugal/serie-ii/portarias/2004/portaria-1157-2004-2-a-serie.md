@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 # Portaria n.º 1157/2004 (2.ª série)
 
-Portaria n.º 1157/2004 (2.ª série). - No quadro do Programa Relativo à Aquisição de Submarinos Destinados à Marinha Portuguesa (PRAS), foi celebrado, no dia 21 de Abril de 2004, entre o Estado Português e o German Submarine Consortium, um contrato de aquisição de submarinos, o qual foi ratificado através da [Resolução do Conselho de Ministros n.º 122/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/122-2004-481169), de 5 de Agosto, e visado pelo Tribunal de Contas no dia 25 de Agosto de 2004.
+Portaria n.º 1157/2004 (2.ª série). - No quadro do Programa Relativo à Aquisição de Submarinos Destinados à Marinha Portuguesa (PRAS), foi celebrado, no dia 21 de Abril de 2004, entre o Estado Português e o [nome], um contrato de aquisição de submarinos, o qual foi ratificado através da [Resolução do Conselho de Ministros n.º 122/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/122-2004-481169), de 5 de Agosto, e visado pelo Tribunal de Contas no dia 25 de Agosto de 2004.
 
 Importa agora garantir a fiscalização e o acompanhamento da boa execução do referido contrato através da criação de uma missão que, integrada por técnicos e especialistas nacionais, exerça as competências e se reja pelas disposições acordadas pelas partes e vertidas no mencionado contrato e na presente portaria.
 
@@ -130,7 +132,7 @@ Assim, ao abrigo do disposto na alínea c) do artigo 199.º da Constituição da
 
 Manda o Governo, pelos Ministros de Estado, da Defesa Nacional e dos Assuntos do Mar, das Finanças e da Administração Pública e dos Negócios Estrangeiros e das Comunidades Portuguesas, o seguinte:
 
-1 - É criada a missão de fiscalização e acompanhamento do Programa Relativo à Aquisição de Submarinos Destinados à Marinha Portuguesa (PRAS), designada "Missão da construção dos submarinos" (MCSUB), encarregue de proceder à gestão técnica e de garantir um rigoroso e pontual cumprimento do contrato de aquisição dos submarinos, celebrado no dia 21 de Abril de 2004 entre o Estado Português e o German Submarine Consortium.
+1 - É criada a missão de fiscalização e acompanhamento do Programa Relativo à Aquisição de Submarinos Destinados à Marinha Portuguesa (PRAS), designada "Missão da construção dos submarinos" (MCSUB), encarregue de proceder à gestão técnica e de garantir um rigoroso e pontual cumprimento do contrato de aquisição dos submarinos, celebrado no dia 21 de Abril de 2004 entre o Estado Português e o [nome].
 
 2 - A MCSUB é constituída por um presidente e por um número máximo de 14 elementos nomeados, em comissão normal, por despacho do Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, sob proposta do Chefe do Estado-Maior da Armada.
 

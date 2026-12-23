@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,33 +90,33 @@ Por ter saído com inexatidão no Despacho n.º 3299/2025, publicado no Diário 
 
 Alferes, os:
 
-1SAR TABST 138598-E, Fábio Alexandre dos Santos Castanheira
+1SAR TABST [número], [nome]
 
 Alferes, graduado em Tenente, o:
 
-TEN TABST 141984-G, Diogo Lourenço Sequeira
+TEN TABST [número], [nome]
 
-TEN TABST 141646-E, João Pedro Ramalho da Palma
+TEN TABST [número], [nome]
 
 Alferes, o:
 
-ALF TABST 142494-H, André Alexandre Camacho Hilário
+ALF TABST [número], [nome]
 
 Alferes, graduado em Tenente, a:
 
-TEN TABST 141493-D, Ana Isabel Brito Malta
+TEN TABST [número], [nome]
 
 Alferes, os:
 
-2SAR TABST 138588-H, Ana Maria Serrano Ruivo
+2SAR TABST [número], [nome]
 
-ALF TABST 142521-J, Dora Cristina Viçoso Azevedo
+ALF TABST [número], [nome]
 
-1SAR TABST 136016-H, Tânia Isabel Gonçalves Fina Gomes
+1SAR TABST [número], [nome]
 
-ALF TABST 142514-F, Catarina Guerreiro
+ALF TABST [número], [nome]
 
-2SAR TABST 141003-C, Hélio Oliveira Eusébio»
+2SAR TABST [número], [nome]»
 
 deve ler-se:
 
@@ -122,33 +124,33 @@ deve ler-se:
 
 Alferes, os:
 
-1SAR TABST 138598-E, Fábio Alexandre dos Santos Castanheira.
+1SAR TABST [número], [nome].
 
 Alferes, graduado em Tenente, o:
 
-TEN TABST 141984-G, Diogo Lourenço Sequeira.
+TEN TABST [número], [nome].
 
-TEN TABST 141646-E, João Pedro Ramalho da Palma.
+TEN TABST [número], [nome].
 
 Alferes, o:
 
-ALF TABST 142494-H, André Alexandre Camacho Hilário.
+ALF TABST [número], [nome].
 
-2SAR TABST 138588-H, Ana Maria Serrano Ruivo.
+2SAR TABST [número], [nome].
 
 Alferes, graduado em Tenente, a:
 
-TEN TABST 141493-D, Ana Isabel Brito Malta.
+TEN TABST [número], [nome].
 
 Alferes, os:
 
-ALF TABST 142521-J, Dora Cristina Viçoso Azevedo.
+ALF TABST [número], [nome].
 
-1SAR TABST 136016-H, Tânia Isabel Gonçalves Fina Gomes.
+1SAR TABST [número], [nome].
 
-ALF TABST 142514-F, Catarina Guerreiro.
+ALF TABST [número], [nome].
 
-2SAR TABST 141003-C, Hélio Oliveira Eusébio.»
+2SAR TABST [número], [nome].»
 
 8 de abril de 2025. - O Chefe do Estado-Maior da Força Aérea, João Cartaxo Alves, General.
 

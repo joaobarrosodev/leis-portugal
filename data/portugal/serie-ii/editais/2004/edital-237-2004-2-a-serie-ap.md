@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Beneficiário ... Valor ... Observações
 
 ADOC ... 750,00 ... Subsídio - deliberação de 26-9-2003.
 
-António da Silva Gaspar ... 400,00 ... Subsídio - deliberação de 21-5-2003.
+[nome] ... 400,00 ... Subsídio - deliberação de 21-5-2003.
 
 Aproflora ... 800,00 ... Subsídio - deliberação de 9-5-2003.
 
@@ -106,9 +108,9 @@ Associação de Município Raia Pinhal ... 43 642,08 ... Transferência devido a
 
 Associação Desportiva e Cultural do Cabeçudo ... 22 250,00 ... Subsídio - deliberação de 11-7-2003.
 
-Associação Empresarial Penedo do Granada ... 500,00 ... Subsídio - deliberação de 13-6-2003.
+Associação Empresarial [nome] ... 500,00 ... Subsídio - deliberação de 13-6-2003.
 
-Associação Empresarial Penedo do Granada ... 10 000,00 ... Subsídio - deliberação de 14/11/2003.
+Associação Empresarial [nome] ... 10 000,00 ... Subsídio - deliberação de 14/11/2003.
 
 Associação Nacional dos Municípios Portugueses ... 4 035,00 ... Quota anual.
 
@@ -134,11 +136,11 @@ Corpo Nacional de Escutas (Agrupamento 721) 500,00 ... Subsídio - deliberação
 
 Cruz Vermelha Portuguesa ... 10,00 ... Subsídio - deliberação de 12-9-2003.
 
-Escola Básica 2.º e 3.º Ciclo - Padre António Lourenço Farinha ... 14 541,80 ... Subsídio - deliberação de 22-8-2003.
+Escola Básica 2.º e 3.º Ciclo - [nome] ... 14 541,80 ... Subsídio - deliberação de 22-8-2003.
 
-Filarmónica Aurora Pedroguense ... 1 250,00 ... Subsídio - deliberação de 11-7-2003.
+[nome] ... 1 250,00 ... Subsídio - deliberação de 11-7-2003.
 
-Filarmónica Aurora Pedroguense ... 10 000,00 ... Subsídio - deliberação de 26-9-2003.
+[nome] ... 10 000,00 ... Subsídio - deliberação de 26-9-2003.
 
 Filarmónica União Sertaginense ... 14 700,00 ... Subsídio - deliberação de 26-9-2003.
 
@@ -148,7 +150,7 @@ Gabinete de Apoio Técnico ... 3 900,00 ... Quotização referente a este munic�
 
 Grupo Desportivo de São Domingos ... 250,00 ... Subsídio - deliberação de 12-9-2003.
 
-Grupo Desportivo Vitória de Cernache ... 24 925,00 ... Subsídio - deliberação de 11-7-2003.
+Grupo Desportivo [nome] ... 24 925,00 ... Subsídio - deliberação de 11-7-2003.
 
 Junta de Freguesia da Cumeada ... 11 343,07 ... Transportes escolares.
 

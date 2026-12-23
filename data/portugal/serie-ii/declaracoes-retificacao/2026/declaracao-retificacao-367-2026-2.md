@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,21 +95,21 @@ Nos termos do disposto nos n.os2 e 3 do artigo 11.º do Regulamento de Publicaç
 
 Onde se lê:
 
-«Licenciada em Medicina Veterinária Dina Sofia Pinto de Moura Moura, como Chefe da Divisão do Norte Interior;»
+«Licenciada em Medicina Veterinária [nome], como Chefe da Divisão do Norte Interior;»
 
 deve ler-se:
 
-«Licenciada em Medicina Veterinária Dina Sofia Pinto de Moura, como chefe da Divisão de Proteção Animal do Norte Interior;»
+«Licenciada em Medicina Veterinária [nome], como chefe da Divisão de Proteção Animal do Norte Interior;»
 
 2 - No sexto parágrafo do preâmbulo:
 
 Onde se lê:
 
-«Licenciado Manuel Pedro Pereira Sampaio, como Chefe da Divisão de Segurança Alimentar do Norte Litoral;»
+«Licenciado [nome], como Chefe da Divisão de Segurança Alimentar do Norte Litoral;»
 
 deve ler-se:
 
-«Licenciado em Medicina Veterinária Manuel Pedro Pereira Sampaio, como chefe da Divisão de Segurança Alimentar do Norte Litoral;»
+«Licenciado em Medicina Veterinária [nome], como chefe da Divisão de Segurança Alimentar do Norte Litoral;»
 
 27 de abril de 2026. - A Diretora-Geral, Susana Isabel Ferreira Guedes Pombo.
 

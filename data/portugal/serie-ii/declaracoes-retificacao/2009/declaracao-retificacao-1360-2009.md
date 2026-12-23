@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,23 +87,23 @@ validation:
 
 Declaração de rectificação n.º 1360/2009
 
-Por ter saído com inexactidão o aviso n.º. 4430/2009, publicada no D.R. n.º. 40, 2ª. Série, de 26 de Fevereiro de 2009, rectifica-se onde se lê "...Presidente - Dr. José Manuel Durão Claro - Técnico Superior de Saúde (Assistente Principal) - Ramo Farmácia do Hospital do Litoral Alentejano
+Por ter saído com inexactidão o aviso n.º. 4430/2009, publicada no D.R. n.º. 40, 2ª. Série, de 26 de Fevereiro de 2009, rectifica-se onde se lê "...Presidente - Dr. [nome] - Técnico Superior de Saúde (Assistente Principal) - Ramo Farmácia do Hospital do Litoral Alentejano
 
-Vogais Efectivos - 1.º vogal - Dr. Paulo Jorge Lourenço de Sousa Glória - Técnico Superior de Saúde (Assessor Superior) - Ramo Farmácia do Centro Hospitalar do Barlavento Algarvio, EPE
+Vogais Efectivos - 1.º vogal - Dr. [nome] - Técnico Superior de Saúde (Assessor Superior) - Ramo Farmácia do Centro Hospitalar do Barlavento Algarvio, EPE
 
-2.º vogal - Dr.ª Helena Maria Milheiro de Mira Galvão - Técnica Superior de Saúde (Assessora) - Ramo Farmácia - da Unidade Local de Saúde do Baixo Alentejo, EPE
+2.º vogal - Dr.ª [nome] - Técnica Superior de Saúde (Assessora) - Ramo Farmácia - da Unidade Local de Saúde do Baixo Alentejo, EPE
 
-Vogais suplentes - 1.º vogal - Dr.ª Paula Cristina Ferreira da Silva Sadio Varges Almeida - Técnica Superior de Saúde (Assessora Principal) - Ramo Farmácia - da Unidade Local de Saúde do Baixo Alentejo., EPE
+Vogais suplentes - 1.º vogal - Dr.ª [nome] - Técnica Superior de Saúde (Assessora Principal) - Ramo Farmácia - da Unidade Local de Saúde do Baixo Alentejo., EPE
 
-2.º vogal - Dr. Armando João Alcobia Martins - Técnico Superior de Saúde (Assessor Principal) - Ramo Farmácia do Hospital Garcia d'Orta, EPE ..." deve ler-se "...Presidente - Dr. Paulo Jorge Lourenço de Sousa Glória - Técnico Superior de Saúde (Assessor Superior) - Ramo Farmácia do Centro Hospitalar do Barlavento Algarvio, EPE
+2.º vogal - Dr. [nome] - Técnico Superior de Saúde (Assessor Principal) - Ramo Farmácia do Hospital Garcia d'Orta, EPE ..." deve ler-se "...Presidente - Dr. [nome] - Técnico Superior de Saúde (Assessor Superior) - Ramo Farmácia do Centro Hospitalar do Barlavento Algarvio, EPE
 
-Vogais Efectivos - 1.º vogal - Dr. José Manuel Durão Claro - Técnico Superior de Saúde (Assistente Principal) - Ramo Farmácia do Hospital do Litoral Alentejano
+Vogais Efectivos - 1.º vogal - Dr. [nome] - Técnico Superior de Saúde (Assistente Principal) - Ramo Farmácia do Hospital do Litoral Alentejano
 
-2.º vogal - Dr.ª Helena Maria Milheiro de Mira Galvão - Técnica Superior de Saúde (Assessora) - Ramo Farmácia - da Unidade Local de Saúde do Baixo Alentejo, EPE
+2.º vogal - Dr.ª [nome] - Técnica Superior de Saúde (Assessora) - Ramo Farmácia - da Unidade Local de Saúde do Baixo Alentejo, EPE
 
-Vogais suplentes - 1.º vogal - Dr.ª Paula Cristina Ferreira da Silva Sadio Varges Almeida - Técnica Superior de Saúde (Assistente Principal) - Ramo Farmácia - da Unidade Local de Saúde do Baixo Alentejo., EPE
+Vogais suplentes - 1.º vogal - Dr.ª [nome] - Técnica Superior de Saúde (Assistente Principal) - Ramo Farmácia - da Unidade Local de Saúde do Baixo Alentejo., EPE
 
-2.º vogal - Dr. Armando João Alcobia Martins - Técnico Superior de Saúde (Assistente Principal) - Ramo Farmácia - do Hospital Garcia d'Orta, EPE
+2.º vogal - Dr. [nome] - Técnico Superior de Saúde (Assistente Principal) - Ramo Farmácia - do Hospital Garcia d'Orta, EPE
 
 O 1.º. Vogal Efectivo substituirá o Presidente nas suas faltas ou impedimentos..."
 

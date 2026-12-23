@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2418/2005 - AP. - Por deliberação de 28 de Abril de 2004 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Sviatlana Mikhailovna Hryshkina, médica de clínica geral - autorizada a denúncia do contrato de trabalho a termo resolutivo certo com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Paranhos, com efeitos a 1 de Janeiro de 2005.
+[nome], médica de clínica geral - autorizada a denúncia do contrato de trabalho a termo resolutivo certo com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Paranhos, com efeitos a 1 de Janeiro de 2005.
 
 31 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

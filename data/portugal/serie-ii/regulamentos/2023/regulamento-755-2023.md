@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:215314875:por
 title: Regulamento n.º 755/2023
 short_title: null
-summary: Aprova o Regulamento de Utilização e Funcionamento do Estádio Manuela Machado
+summary: Aprova o Regulamento de Utilização e Funcionamento do Estádio [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Regulamento n.º 755/2023
 
-Regulamento de Utilização e Funcionamento do Estádio Manuela Machado
+Regulamento de Utilização e Funcionamento do Estádio [nome]
 
 Preâmbulo
 
@@ -111,7 +113,7 @@ Criar mais e melhores condições para a prática desportiva, de acordo com as a
 
 Estimular e incentivar o associativismo desportivo, proporcionando aos clubes, às coletividades e a outras entidades que se dedicam à promoção do desporto, condições e meios para melhorar a qualidade dos serviços que prestam na comunidade.
 
-O presente Regulamento visa estabelecer as normas de funcionamento e utilização do Estádio Municipal Manuela Machado, no sentido de proporcionar à comunidade escolar, clubes e coletividades do concelho de Viana do Castelo a prática saudável de atividades físicas e desportivas, proporcionando o acesso fácil dos cidadãos à prática desportiva que constitui fator de desenvolvimento desportivo no concelho. É por isso importante regulamentar as condições de cedência e de utilização.
+O presente Regulamento visa estabelecer as normas de funcionamento e utilização do Estádio Municipal Manuela [nome], no sentido de proporcionar à comunidade escolar, clubes e coletividades do concelho de Viana do Castelo a prática saudável de atividades físicas e desportivas, proporcionando o acesso fácil dos cidadãos à prática desportiva que constitui fator de desenvolvimento desportivo no concelho. É por isso importante regulamentar as condições de cedência e de utilização.
 
 Com vista ao cumprimento do disposto no artigo 101.º do Código do Procedimento Administrativo, o projeto do presente regulamento, após aprovação pela Câmara Municipal, foi submetido a apreciação e consulta pública pelo período de trinta dias úteis, com publicação no Diário da República, 2.ª série, n.º 179, 15 de setembro de 2022, Pág. 307, e divulgado na página do Município, em www.cm-viana-castelo.pt. As sugestões apresentadas foram devidamente ponderadas e parcialmente refletidas no conteúdo do regulamento.
 
@@ -119,7 +121,7 @@ Com vista ao cumprimento do disposto no artigo 101.º do Código do Procedimento
 
 ###### Artigo 1.º — Objeto e Âmbito
 
-1 - O presente Regulamento estabelece as normas referentes à gestão, cedência, utilização e funcionamento das instalações do Estádio Municipal Manuela Machado.
+1 - O presente Regulamento estabelece as normas referentes à gestão, cedência, utilização e funcionamento das instalações do Estádio Municipal Manuela [nome].
 
 2 - O Estádio Municipal é uma infraestrutura desportiva municipal vocacionada para a formação, competição, recreação e para a realização de espetáculos desportivos.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,121 +113,121 @@ validation:
 
 1 - Manda o General Chefe do Estado-Maior do Exército, por portaria de 06 de novembro de 2013, promover ao posto de tenente, nos termos dos artigos n.º 56.º, 60.º e 305.º, n.º 1, alínea a), do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazer as condições gerais e especiais de promoção, os seguintes Alferes em regime de contrato:
 
-Alferes 00221801 Rosa Maria Pereira Martins.
+Alferes [número] [nome].
 
-Alferes 00552199 Patrícia Maria Martins Ribeiro.
+Alferes [número] [nome].
 
-Alferes 00621601 Fernando Ricardo das Neves Lopes Loureiro.
+Alferes [número] [nome].
 
-Alferes 00624799 Joel Fernandes Lopes.
+Alferes [número] [nome].
 
-Alferes 00661501 Hugo Miguel Marques da Silva Martins.
+Alferes [número] [nome].
 
-Alferes 00685002 Ana Amélia Pinto dos Santos.
+Alferes [número] [nome].
 
-Alferes 01088300 Filipe Alexandre Leal da Silva Cordeiro.
+Alferes [número] [nome].
 
-Alferes 01125001 Marília da Conceição Oliveira Rodrigues.
+Alferes [número] [nome].
 
-Alferes 01255203 Tiago André Mendes Correia.
+Alferes [número] [nome].
 
-Alferes 01590902 Joana Inês Pereira Gaio.
+Alferes [número] [nome].
 
-Alferes 01608202 Nélson Filipe Marques Saraiva.
+Alferes [número] [nome].
 
-Alferes 01697898 Luís Miguel Valente Marques.
+Alferes [número] [nome].
 
-Alferes 01708501 Sílvia Maria Basto Estrela.
+Alferes [número] [nome].
 
-Alferes 02290301 Hélder Simão Sousa Leão.
+Alferes [número] [nome].
 
-Alferes 02367801 Lídia Carina Pereira Monteiro Félix.
+Alferes [número] [nome].
 
-Alferes 02377600 Mara Gisela da Conceição Inácio.
+Alferes [número] [nome].
 
-Alferes 02537200 Alexandra Isabel Pádua Videira de Azevedo.
+Alferes [número] [nome].
 
-Alferes 03512001 Rosa Maria Pereira Duarte.
+Alferes [número] [nome].
 
-Alferes 03686598 Pedro Miguel Matos da Cunha.
+Alferes [número] [nome].
 
-Alferes 03752399 Marco Paulo Pereira da Rocha.
+Alferes [número] [nome].
 
-Alferes 04205503 Jorge Nuno Rodrigues Lopes Alves do Rosário.
+Alferes [número] [nome].
 
-Alferes 04723500 Nuno Miguel de Oliveira Fernandes.
+Alferes [número] [nome].
 
-Alferes 04770900 Sérgio Costa Teixeira.
+Alferes [número] [nome].
 
-Alferes 04772900 Leonardo António Cintra da Cunha.
+Alferes [número] [nome].
 
-Alferes 04876698 Silvana Marina Fernandes Pancha.
+Alferes [número] [nome].
 
-Alferes 05289799 Filipa Maria Domingos.
+Alferes [número] [nome].
 
-Alferes 05348299 Tânia Alexandra Marreiros dos Santos.
+Alferes [número] [nome].
 
-Alferes 05546702 Hugues Sebastien de Almeida.
+Alferes [número] [nome].
 
-Alferes 05897799 Ricardo Alberto Sarmento Morais.
+Alferes [número] [nome].
 
-Alferes 05962302 Ana Patrícia Valdez Soares.
+Alferes [número] [nome].
 
-Alferes 07311201 Luís Paulo Dias Martins.
+Alferes [número] [nome].
 
-Alferes 07314601 Ana Saldanha e Sousa de Faria Lencastre.
+Alferes [número] [nome].
 
-Alferes 07458299 Joana Maria de Sousa Gomes.
+Alferes [número] [nome].
 
-Alferes 08260302 Emanuel Fernandes Henriques.
+Alferes [número] [nome].
 
-Alferes 08605400 André Filipe da Silva Ribeiro.
+Alferes [número] [nome].
 
-Alferes 08701301 Paula Alexandra Lopes Marcelino.
+Alferes [número] [nome].
 
-Alferes 08773901 Hélio Cordeiro Brígido.
+Alferes [número] [nome].
 
-Alferes 09051300 Mónica Raquel Oliveira Costa.
+Alferes [número] [nome].
 
-Alferes 09137601 Joana Rita Oliveira Mendes.
+Alferes [número] [nome].
 
-Alferes 09542902 Cátia Isabel Mesquita Monteiro.
+Alferes [número] [nome].
 
-Alferes 09799801 Cátia Susana Lopes de Jesus Simões.
+Alferes [número] [nome].
 
-Alferes 09845498 Maria José de Sousa Oliveira da Silva.
+Alferes [número] [nome].
 
-Alferes 10638801 José Pedro Mateus Almiro de Vasconcelos.
+Alferes [número] [nome].
 
-Alferes 10774700 Duarte Nuno Pereira de Lima.
+Alferes [número] [nome].
 
-Alferes 12028802 Hélder da Silva Serrão.
+Alferes [número] [nome].
 
-Alferes 12281602 Miguel Gonçalves Pereira.
+Alferes [número] [nome].
 
-Alferes 12752498 Nuno Miguel Rites de Venda.
+Alferes [número] [nome].
 
-Alferes 12811299 João Carlos Chin Correia Pinto.
+Alferes [número] [nome].
 
-Alferes 15684699 Luís Filipe Marques Rosa.
+Alferes [número] [nome].
 
-Alferes 17990901 Sandra Raquel Lomba Fernandes.
+Alferes [número] [nome].
 
-Alferes 18014098 Jorge Manuel Dias de Freitas Lima.
+Alferes [número] [nome].
 
-Alferes 18571099 Jorge Frederico Campos de Sousa Osório Maurício.
+Alferes [número] [nome].
 
-Alferes 18756601 Fernando Manuel Alves dos Santos Soares.
+Alferes [número] [nome].
 
-Alferes 18877299 Paulo Alexandre Couto Ponte.
+Alferes [número] [nome].
 
-Alferes 18896500 Daniel Faria Alves.
+Alferes [número] [nome].
 
-Alferes 19138400 Romeu Gonçalves Fernandes.
+Alferes [número] [nome].
 
-Alferes 19567299 Ricardo Pereira da Silva.
+Alferes [número] [nome].
 
-Alferes 19569700 Pedro Alexandre Ramos de Aires Teixeira.
+Alferes [número] [nome].
 
 2 - Estes Oficiais contam a antiguidade do novo posto desde 25 de agosto de 2013, ficando integrados na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

@@ -4,7 +4,7 @@ id: pt:dre:2014878:por
 title: Deliberação n.º 308/2011
 short_title: null
 summary: Nomeação em regime de substituição, no cargo de coordenador do Núcleo de Atendimento Público da DRMTLVT, da licenciada
-  Guiomar Faria Costa
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,56 +111,16 @@ validation:
 
 Nomeação em regime de substituição
 
-Considerando a vacatura do lugar de Coordenador do Núcleo de Atendimento Público, unidade orgânica de nível III, da Direcção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo, por se atingir o fim do prazo de nomeação do respectivo titular, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, e pela Portaria n.º 545/2007, de 30 de Abril, delibera nomear a licenciada Guiomar Faria Costa para exercer aquele cargo, em regime de substituição, nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de Janeiro de 2010.
+Considerando a vacatura do lugar de Coordenador do Núcleo de Atendimento Público, unidade orgânica de nível III, da Direcção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo, por se atingir o fim do prazo de nomeação do respectivo titular, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, e pela Portaria n.º 545/2007, de 30 de Abril, delibera nomear a licenciada [nome] para exercer aquele cargo, em regime de substituição, nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de Janeiro de 2010.
 
 Mais deliberou o Conselho Directivo abrir concurso de recrutamento e selecção com vista ao provimento do referido cargo.
 
 A presente deliberação produz efeitos desde 01 de Fevereiro de 2011.
 
-13 de Janeiro de 2011. - O Vogal, Jorge Batista e Silva, Presidente do IMTT, I. P., nos termos do artigo 15.º do C. P. A.
+13 de Janeiro de 2011. - O Vogal, [nome], Presidente do IMTT, I. P., nos termos do artigo 15.º do C. P. A.
 
 Nota curricular
 
-I - Dados pessoais
-
-Nome: Guiomar Faria da Costa
-
-Data de nascimento: [data]
-
-Nacionalidade: Portuguesa
-
-II - Habilitações literárias
-
-Licenciatura em Direito, pela Faculdade de Direito da Universidade de Macau, concluída em 1999;
-
-Pós-graduação em Estudos Europeus - vertente jurídica, pelo Instituto Europeu da Faculdade de Direito da Universidade de Lisboa, concluída em 2001;
-
-Pós-graduação em Ciências Jurídico-administrativas, na Faculdade de Direito da Universidade de Lisboa, concluída em 2003;
-
-Curso "FORGEP - Programa de Formação em Gestão Pública" organizado pelo INA.
-
-III - Experiência profissional
-
-Desde 1 de Novembro de 2007 até à data
-
-Coordenadora do Núcleo de Atendimento Público, da Direcção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo do Instituto da Mobilidade e dos Transportes Terrestres, IP;
-
-De 1 de Abril de 2007 a 31 de Outubro de 2007
-
-Técnica superior, da carreira de jurista, do quadro de pessoal da ex-Direcção-Geral de Viação, na Divisão de Condutores, da Direcção Regional de Viação de Lisboa e Vale do Tejo;
-
-De 1 de Abril de 2006 a 31 de Março de 2007
-
-Responsável pelo Núcleo de execuções e atendimento ao público da Divisão de Contra-ordenações da Direcção Regional de Viação de Lisboa e Vale do Tejo da ex-Direcção-Geral de Viação;
-
-De 1 de Outubro de 2004 a 31 de Março de 2006
-
-Técnica superior, da carreira de jurista, na Divisão de Contra-ordenações da Direcção Regional de Viação de Lisboa e Vale do Tejo da ex-Direcção-Geral de Viação;
-
-De Abril 1999 a 30 de Setembro de 2004
-
-Técnica superior, do quadro de pessoal do Departamento de Modernização e Recursos da Saúde, do Ministério da Saúde;
-
-Em 4.2.1985 ingressa na Administração Pública de Macau, na área das Obras Públicas e Transportes.
+[…]
 
 204266468

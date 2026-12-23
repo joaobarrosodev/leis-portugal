@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 384/2002
 
-Deliberação n.º 384/2002. - A firma UPSIFARMA, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Neociclina Vitaminada, cápsula dura, consubstanciada na autorização com os registos n.os 9869206 e 9869214.
+Deliberação n.º 384/2002. - A firma UPSIFARMA, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], cápsula dura, consubstanciada na autorização com os registos n.os [número] e [número].
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Neociclina Vitaminada, cápsula dura, nas apresentações de blister - 16 unidades e blister - 32 unidades.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento [nome], cápsula dura, nas apresentações de blister - 16 unidades e blister - 32 unidades.
 
-Assim, a pedido da sociedade UPSIFARMA, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Neociclina Vitaminada, cápsula dura, consubstanciada nos registos n.os 9869206 e 9869214, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade UPSIFARMA, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], cápsula dura, consubstanciada nos registos n.os [número] e [número], e anular os respectivos registos no INFARMED.
 
 14 de Fevereiro de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

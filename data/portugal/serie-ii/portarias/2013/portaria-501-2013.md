@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,12 +89,12 @@ validation:
 
 # Portaria n.º 501/2013
 
-Manda o Chefe do Estado-Maior do Exército que o TCor NIM 13930072, João Esteves Felipe transite para a:
+Manda o Chefe do Estado-Maior do Exército que o TCor NIM [número], [nome] transite para a:
 
 Situação de reforma
 
 Nos termos da alínea a) do n.º 1 do Artigo 17.º, conjugado com o n.º 2 do Artigo 16.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), devendo ser considerado nesta situação, desde 10 de junho de 2013.
 
-9 de julho de 2013. - Por subdelegação do Diretor de Administração dos Recursos Humanos, após subdelegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, Jorge Ferreira de Brito, COR INF.
+9 de julho de 2013. - Por subdelegação do Diretor de Administração dos Recursos Humanos, após subdelegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, [nome], COR INF.
 
 207124893

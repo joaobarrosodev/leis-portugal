@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 35/2001 (2.ª série) - AP. - Por despacho do conselho de administração do Hospital de Cândido de Figueiredo, Tondela, de 26 de Outubro de 2001:
 
-Maria Teresa do Vale Fonseca Gomes de Figueiredo, técnica superior de saúde, com a categoria de assessora (ramo de farmácia) - autorizado o regime de horário acrescido de quarenta e duas horas semanais, com efeitos a 26 de Outubro de 2001, pelo período de três meses.
+[nome], técnica superior de saúde, com a categoria de assessora (ramo de farmácia) - autorizado o regime de horário acrescido de quarenta e duas horas semanais, com efeitos a 26 de Outubro de 2001, pelo período de três meses.
 
 26 de Julho de 2001. - O Administrador-Delegado, José Manuel Lopes Martins.

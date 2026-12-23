@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,16 +95,16 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 No quadro de trabalhadores em exercício de funções, onde se lê:
 
-| Clarisse de Jesus Alves da Silva | CTFPTI | 3 | 19 | 2.ª e 3.ª | 24 | 01/10/2019 | Nom. Def. | Inspeção | Inspetor | 3 | 24 |
+| [nome] | CTFPTI | 3 | 19 | 2.ª e 3.ª | 24 | 01/10/2019 | Nom. Def. | Inspeção | Inspetor | 3 | 24 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Cláudia Genio Loura Tocantins Rodrigues | CTFPTI | 5 | 27 | 4.ª e 5.ª | 32 | 01/10/2019 | Nom. Def. | Inspeção | Inspetor | 5 | 32 |
-| David Paulo Soares Guimarães Alves | CTFPTI | 3 | 19 | 2.ª e 3.ª | 24 | 01/10/2019 | Nom. Def. | Inspeção | Inspetor | 3 | 24 |
+| [nome] | CTFPTI | 5 | 27 | 4.ª e 5.ª | 32 | 01/10/2019 | Nom. Def. | Inspeção | Inspetor | 5 | 32 |
+| [nome] | CTFPTI | 3 | 19 | 2.ª e 3.ª | 24 | 01/10/2019 | Nom. Def. | Inspeção | Inspetor | 3 | 24 |
 
 deve ler-se:
 
-| Clarisse de Jesus Alves da Silva | CTFPTI | 3 | 19 | 2.ª e 3.ª | 24 | 01/10/2019 | Nom. Def. | Inspeção | Inspetor | 3 | 24 |
+| [nome] | CTFPTI | 3 | 19 | 2.ª e 3.ª | 24 | 01/10/2019 | Nom. Def. | Inspeção | Inspetor | 3 | 24 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| David Paulo Soares Guimarães Alves | CTFPTI | 3 | 19 | 2.ª e 3.ª | 24 | 01/10/2019 | Nom. Def. | Inspeção | Inspetor | 3 | 24 |
+| [nome] | CTFPTI | 3 | 19 | 2.ª e 3.ª | 24 | 01/10/2019 | Nom. Def. | Inspeção | Inspetor | 3 | 24 |
 
 26 de janeiro de 2026. - A Diretora-Geral, Susana Isabel Ferreira Guedes Pombo.
 

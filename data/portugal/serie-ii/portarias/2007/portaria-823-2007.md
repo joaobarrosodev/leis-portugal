@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,30 +102,30 @@ Alferes:
 
 Oficiais PIL RC:
 
-ASPOF PIL-OFI 133496-E, Rodrigo de Almeida Frazão Caro de Sousa, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
-ASPOF PIL-OFI 133495-G, Marco André da Silva Vieira, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
-ASPOF PIL-OFI 131943-E, César Manuel Gomes Cândido, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
-ASPOF PIL-OFI 132944-J, Pedro Miguel Fernandes Rodrigues, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
-ASPOF PIL-OFI 133485-K, Fernando Jorge Jasmins Mota, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
-ASPOF PIL-OFI 133492-B, Gonçalo Nuno Ferreira Simões, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
-ASPOF PIL-OFI 133483-C, Francisco Daniel Dias Caldeira, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
-ASPOF PIL-OFI 133489-B, Eduardo Jorge Rodrigues Mendes, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
-ASPOF PIL-OFI 133494-J, Júlio Fernando da Santa Moreira, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
-ASPOF PIL-OFI 133487-F, Henrique Manuel Rocado Ferreira da Silva, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
-ASPOF PIL-OFI 133486-H, Rogério Filipe Gonçalves Salvado, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 30 de Julho de 2006.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-10 de Julho de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+10 de Julho de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

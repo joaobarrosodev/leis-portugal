@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -214,7 +216,7 @@ k) Um representante das entidades com atividade no setor desportivo;
 
 l) Um representante dos estabelecimentos de ensino público que operem no território do município, eleito pelas Direções de Agrupamentos de Escolas e Escolas não agrupadas;
 
-m) Um representante dos estabelecimentos de ensino particular e cooperativo que operem no território do município, a indicar entre o Colégio da Via Sacra e o Colégio da Imaculada Conceição.
+m) Um representante dos estabelecimentos de ensino particular e cooperativo que operem no território do município, a indicar entre o Colégio da Via Sacra e o Colégio da [nome].
 
 n) Um representante dos setores económicos com maior representatividade (AIRV, ACDV e ARESP);
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,15 +111,15 @@ Composição da comissão paritária, constituída nos termos e para os efeitos 
 
 Em representação do empregador público:
 
-Maria Manuela Palmeiro Calado
+[nome]
 
-Joaquim Carlos Coelho Tavares
+[nome]
 
 Em representação da associação sindical:
 
-Jorge Alves Pereira
+[nome]
 
-Anabela Rodrigues
+[nome]
 
 Mandado publicar ao abrigo do artigo 356.º da Lei 35//2014, de 20 de junho, no uso da competência delegada pelo [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, de 30 de outubro.
 

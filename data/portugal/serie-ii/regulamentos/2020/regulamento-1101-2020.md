@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,7 +154,7 @@ Preâmbulo
 
 Assumindo as responsabilidades que lhe estão cometidas por lei e interpretando o sentimento coletivo da importância da higiene e saúde pública, salvaguardando sempre os direitos dos animais, o Município de Arruda dos Vinhos possui uma estrutura designada por Centro de Recolha Oficial de Animais de Companhia de Arruda dos Vinhos (CRO de Arruda dos Vinhos), de modo a responder mais adequadamente às exigências legais e possibilitando também novas valências, nomeadamente, a promoção, mais eficaz da adoção de animais de companhia, sobretudo cães e gatos.
 
-A construção do novo CRO de Arruda dos Vinhos (novo canil/gatil), e a sua entrada em funcionamento em outubro de 2020, em cumprimento do Documento Estratégico Arruda 2025, é uma aposta que visa melhorar as condições de acolhimento e tratamento dos animais errantes. De facto as instalações existentes para este efeito junto ao Estaleiro Municipal, tornaram-se obsoletas ao longo dos anos, e o novo CRO vem assim melhorar muito a resposta pública nesta área, e ao mesmo tempo permite encerrar as instalações antigas que se encontravam nas proximidades de um bairro habitacional, com todos os inconvenientes que essa situação acarretava.
+A construção do novo CRO de Arruda dos Vinhos (novo canil/gatil), e a sua entrada em funcionamento em outubro de 2020, em cumprimento do Documento [nome] 2025, é uma aposta que visa melhorar as condições de acolhimento e tratamento dos animais errantes. De facto as instalações existentes para este efeito junto ao Estaleiro Municipal, tornaram-se obsoletas ao longo dos anos, e o novo CRO vem assim melhorar muito a resposta pública nesta área, e ao mesmo tempo permite encerrar as instalações antigas que se encontravam nas proximidades de um bairro habitacional, com todos os inconvenientes que essa situação acarretava.
 
 A [Lei n.º 27/2016](https://diariodarepublica.pt/dr/detalhe/lei/27-2016-75170435), de 23 de agosto, aprova medidas para a criação de uma rede de centros de recolha oficial de animais e estabelece a proibição do abate de animais errantes como forma de controlo da população.
 
@@ -244,7 +246,7 @@ n) Adoção - Processo ativo tendente à sensibilização da população para o 
 
 o) Esterilização - consiste na remoção cirúrgica completa dos órgãos com funções exclusivamente reprodutoras.
 
-p) Programas CED (Captura, Esterilização, Devolução) - é a estratégia equilibrada e coerente de controlar as populações das colónias de gatos devolvendo à sua origem;
+p) [nome] (Captura, Esterilização, Devolução) - é a estratégia equilibrada e coerente de controlar as populações das colónias de gatos devolvendo à sua origem;
 
 q) Voluntário - indivíduo que se compromete, de acordo com as suas aptidões e tempo livre, a desenvolver atividade inerente a serviço que se realiza no CRO de Arruda dos Vinhos, a título gratuito participando de forma livre, organizada e sob a direção do médico veterinário municipal, devidamente inscrito no Banco Local de Voluntariado do Município.
 

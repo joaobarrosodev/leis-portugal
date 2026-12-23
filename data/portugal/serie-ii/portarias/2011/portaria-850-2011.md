@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1017530:por
 title: Portaria n.º 850/2011
 short_title: null
-summary: Promoção ao posto de TEN do TENG NAV 132078-F, Paulo Jorge Ferreira dos Santos
+summary: Promoção ao posto de TEN do TENG NAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,12 +98,12 @@ Quadro de Oficiais NAV
 
 Tenente, o:
 
-TENG NAV 132078 F, Paulo Jorge Ferreira dos Santos, BA11
+TENG NAV [número] F, [nome], BA11
 
 Conta a antiguidade e os efeitos administrativos desde 01 de Outubro de 2008.
 
 Mantém o escalão remuneratório em que se encontra.
 
-19 de Agosto de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal, Carlos José Tia, TGEN/PILAV.
+19 de Agosto de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal, [nome], TGEN/PILAV.
 
 205427254

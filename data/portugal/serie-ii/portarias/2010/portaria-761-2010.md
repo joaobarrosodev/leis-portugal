@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3282668:por
 title: Portaria n.º 761/2010
 short_title: null
-summary: Promove ao posto de capitão-tenente da classe de administração naval o primeiro-tenente Carlos Manuel Moreira Lima
+summary: Promove ao posto de capitão-tenente da classe de administração naval o primeiro-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, o seguinte primeiro-tenente da classe de Administração Naval:
 
-25593 Carlos Manuel Moreira Lima
+[número] [nome]
 
-(no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 07 de Julho de 2010, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacatura ocorrida nessa data, resultante da passagem à situação de adido ao quadro do 23687 capitão-tenente da classe de Administração Naval Nuno Miguel Costa Gaspar Duarte Ramos, ficando colocado na 1.ª posição remuneratória do novo posto.
+(no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 07 de Julho de 2010, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacatura ocorrida nessa data, resultante da passagem à situação de adido ao quadro do [número] capitão-tenente da classe de Administração Naval [nome], ficando colocado na 1.ª posição remuneratória do novo posto.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 23091 capitão-tenente da classe de Administração Naval Nuno José Filipe Mendes.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-tenente da classe de Administração Naval [nome].
 
 Ministério da Defesa Nacional - Marinha, 15-10-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

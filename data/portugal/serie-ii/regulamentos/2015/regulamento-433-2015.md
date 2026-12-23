@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -390,7 +392,7 @@ e) Cálculo do montante a pagar, resultante da conjugação dos elementos referi
 
 a) NIB - Número de Identificação Bancária - 00350708 00000024030 54 ou;
 
-b) IBAN - Número Internacional de Conta Bancária - PT50 0035 0708 00000024030 54.
+b) IBAN - Número Internacional de Conta Bancária - [número] 54.
 
 ###### Artigo 9.º — (Regra específica de liquidação)
 
@@ -548,7 +550,7 @@ f) Público convidado ou presente em iniciativas oficiais municipais.
 
 ###### Artigo 17.º — (Auditórios e salas municipais)
 
-1 - No âmbito do Auditório Municipal António Silva, Casa da Cultura de Mira-Sintra e das Salas Municipais, estão isentos do pagamento de qualquer taxa pela utilização do espaço as seguintes entidades:
+1 - No âmbito do Auditório Municipal António [nome], Casa da Cultura de Mira-Sintra e das Salas Municipais, estão isentos do pagamento de qualquer taxa pela utilização do espaço as seguintes entidades:
 
 a) Associações de escolas, pais, professores e estudantes;
 
@@ -590,7 +592,7 @@ a) uma redução de 75 %;
 
 b) isenção, em casos excecionais devidamente fundamentados.
 
-4 - Com exceção dos eventos que se realizem no Centro Cultural Olga de Cadaval e no Auditório António Silva, beneficiam do desconto de 50 % nos bilhetes de entrada dos restantes espaços, mediante a respetiva comprovação:
+4 - Com exceção dos eventos que se realizem no Centro Cultural Olga de Cadaval e no Auditório [nome], beneficiam do desconto de 50 % nos bilhetes de entrada dos restantes espaços, mediante a respetiva comprovação:
 
 a) Munícipes munidos de cartão de eleitor, recenseados em qualquer freguesia do concelho;
 
@@ -698,7 +700,7 @@ b) Rede de Museus Municipais;
 
 c) Casa da Juventude e Espaços Jovens;
 
-d) Casa da Cultura de Mira Sintra e seus Polos;
+d) Casa da Cultura de [nome] e seus Polos;
 
 e) Espaços Públicos de Acesso à Internet nas Freguesias;
 

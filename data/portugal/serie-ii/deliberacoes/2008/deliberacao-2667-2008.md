@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Por deliberação do Conselho de Administração de 11.09.2008, não prorrogado o regime de horário acrescido aos enfermeiros abaixo mencionados, terminando os mesmos a 30.09.2008:
 
-Maria Fernanda Henriques Pereira de Melo, Enfermeira Supervisora;
+[nome], Enfermeira Supervisora;
 
-Antónia Maria Reis Nabais, Enfermeira Chefe;
+[nome], Enfermeira Chefe;
 
-Cidália Maria Faísca Guerreiro, Enfermeira Chefe;
+[nome], Enfermeira Chefe;
 
-Isabel Maria Eusébio Higino, Enfermeira Chefe;
+[nome], Enfermeira Chefe;
 
-Jaime Dias Ferreira, Enfermeiro Chefe
+[nome], Enfermeiro Chefe
 
-José Fernando Vieira dos Santos, Enfermeiro Chefe
+[nome], Enfermeiro Chefe
 
-Maria Manuel Bento Reis, Enfermeira Especialista.
+[nome], Enfermeira Especialista.
 
 26 de Setembro de 2008. - A Chefe de Repartição de Recursos Humanos, Maria Noémia Rodrigues Sequeira Santos.

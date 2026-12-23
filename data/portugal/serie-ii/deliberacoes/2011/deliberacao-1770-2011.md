@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ Considerando que o n.º 5 do artigo 21.º da [Lei n.º 2/2004](https://diariodar
 
 Considerando ainda que o n.º 8 do mesmo artigo consagra que «Os titulares de cargos de direcção intermédia são providos por despacho do dirigente máximo do serviço ou organismo, em comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo.».
 
-E atendendo, por fim, a que o júri de selecção do referido procedimento concursal, através da sua acta n.º 3, datada de 12 de Maio de 2011, propôs ao Conselho Directivo a nomeação no cargo a prover da candidata Ana Maria Oliveira de Abreu, por apesar de ter sido a única candidata ao cargo ter obtido a classificação de de 17.3 V, em 20, e por ter demonstrado possuir competência técnica e aptidão para o exercício das funções de direcção postas a concurso.
+E atendendo, por fim, a que o júri de selecção do referido procedimento concursal, através da sua acta n.º 3, datada de 12 de Maio de 2011, propôs ao Conselho Directivo a nomeação no cargo a prover da candidata [nome], por apesar de ter sido a única candidata ao cargo ter obtido a classificação de de 17.3 V, em 20, e por ter demonstrado possuir competência técnica e aptidão para o exercício das funções de direcção postas a concurso.
 
 Existe cabimento orçamental nas rubricas 01.01.03.01; 01.01.11; 01.01.13; 01.01.14 e 01.03.05.02.
 
@@ -101,7 +103,7 @@ Nestes termos, com fundamento na acta n.º 3 do júri do supra referido procedim
 
 1 - Homologar a acta n.º 3 do júri cuja cópia se anexa à presente deliberação dela fazendo parte integrante;
 
-2 - Nomear a Mestre Ana Maria Oliveira de Abreu para exercer o cargo de Directora do Departamento de Investimento - cargo de direcção intermédia de 1.º grau, por se considerar que esta candidata reúne os requisitos legais exigidos para o provimento do cargo, por apesar de ter sido a única candidata ter obtido a pontuação de 17.3 V, em 20, e por ter demonstrado possuir a competência técnica e a aptidão para o exercício das funções de direcção postas a concurso, conforme se constata do procedimento concursal;
+2 - Nomear a Mestre [nome] para exercer o cargo de Directora do Departamento de Investimento - cargo de direcção intermédia de 1.º grau, por se considerar que esta candidata reúne os requisitos legais exigidos para o provimento do cargo, por apesar de ter sido a única candidata ter obtido a pontuação de 17.3 V, em 20, e por ter demonstrado possuir a competência técnica e a aptidão para o exercício das funções de direcção postas a concurso, conforme se constata do procedimento concursal;
 
 3 - A presente nomeação é efectuada em regime de comissão de serviço, pelo período de 3 anos, renovável por iguais períodos de tempo e produz efeitos à data da presente deliberação;
 
@@ -111,6 +113,6 @@ Nestes termos, com fundamento na acta n.º 3 do júri do supra referido procedim
 
 Nota curricular
 
-Ana Maria Oliveira de Abreu, Licenciada em Economia pela Faculdade de Economia da Universidade do Porto e Mestre em Finanças pela Universidade Católica Portuguesa. Concluiu em Dezembro de 2009, o Programa de Formação em Gestão Pública - FORGEP e realizou, desde o ano 2000, vários outros cursos de especialização na área de Mercados Financeiros. Desde 1 de Maio de 2007 que desempenha funções de Director da Direcção de Investimento no Instituto de Gestão de Fundos de Capitalização da Segurança Social. Esta Direcção tem como principais competências contribuir para a definição da táctica de investimento das carteiras dos Fundos em gestão e assegurar a concretização dos respectivos investimentos nos mercados de capitais e imobiliário. Desempenhou no passado funções de técnico e coordenador nesta mesma Direcção.
+[…]
 
 204989329

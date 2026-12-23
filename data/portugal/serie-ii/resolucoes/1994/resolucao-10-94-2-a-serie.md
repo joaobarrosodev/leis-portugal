@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -73,7 +75,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:numero:resolucao:4/95
-  label: EXONERADO O LICENCIADO VASCO MANUEL PINTO DOS REIS PELA RES 4/95IIS DA PCM DE 12-JAN DR.IIS [22] DE 26/JAN/1995
+  label: EXONERADO O LICENCIADO [nome] 4/95IIS DA PCM DE 12-JAN DR.IIS [22] DE 26/JAN/1995
   source: null
   date: '1995-01-26'
 - type: amended_by
@@ -83,7 +85,7 @@ relationships:
   date: '1995-02-23'
 - type: amended_by
   target: pt:numero:resolucao:21/96
-  label: EXONERADO O LICENCIADO MANUEL ORLANDO CARDOSO MACHADO PELA RES 21/96IIS DE 28-MAR DA PCM DR.IIS [82]2SUPL DE 06/ABR/1996
+  label: EXONERADO O LICENCIADO [nome] 21/96IIS DE 28-MAR DA PCM DR.IIS [82]2SUPL DE 06/ABR/1996
   source: null
   date: '1996-04-06'
 - type: amended_by
@@ -93,19 +95,17 @@ relationships:
   date: '1996-07-10'
 - type: amended_by
   target: pt:dre:3268685:por
-  label: "Exonerado o Lic. Rui Manuel dos Santos Mil-Homems, pelo DESP.141/96.1996.10.01.SEDR-MEPAT, DR.IIS [241] de 1996.10.17\0\
-    \0"
+  label: "Exonerado o Lic. [nome], pelo DESP.141/96.1996.10.01.SEDR-MEPAT, DR.IIS [241] de 1996.10.17\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/141-1996-3268685
   date: '1996-10-01'
 - type: amended_by
   target: pt:dre:1904658:por
-  label: "Exonerado o lic. Fortunato Jerónimo Dias de Almeida pela Res 18/97IIS.1997.01.23.PCM, DR.IIS [77] de 02/Abr/1997\0\
-    \0"
+  label: "Exonerado o lic. [nome] pela Res 18/97IIS.1997.01.23.PCM, DR.IIS [77] de 02/Abr/1997\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/18-1997-1904658
   date: '1997-01-23'
 - type: amended_by
   target: pt:dre:915792:por
-  label: "Exonerado António Albino Pires de Andrade pela RES.11/97IIS.1997.02.20.PCM, DR.IIS [61] de 1997.03.13\0\0"
+  label: "Exonerado [nome] pela RES.11/97IIS.1997.02.20.PCM, DR.IIS [61] de 1997.03.13\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/11-1997-915792
   date: '1997-02-20'
 - type: amended_by
@@ -116,14 +116,13 @@ relationships:
   date: '1999-11-30'
 - type: amended_by
   target: pt:dre:1775674:por
-  label: "Exonerado o licenciado Francisco José Mendonça Pinto gestor do Programa Operacional do Algarve do QCA II, pelo DESP.26603/2001(2ªSÉRIE).2001.11.27.MPLA,\
+  label: "Exonerado o licenciado [nome] gestor do Programa Operacional do Algarve do QCA II, pelo DESP.26603/2001(2ªSÉRIE).2001.11.27.MPLA,\
     \ DR.IIS [301] de 31/Dez/2001\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/26603-2001-1775674
   date: '2001-11-27'
 - type: amended_by
   target: pt:dre:1135276:por
-  label: "Exonearado o licenciado José António Moura de Campos pelo DC.1044/2005.16.11.2005.PCM, DR.IIS [233] de 06.12.2005\0\
-    \0"
+  label: "Exonearado o licenciado [nome] pelo DC.1044/2005.16.11.2005.PCM, DR.IIS [233] de 06.12.2005\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho-conjunto/1044-2005-1135276
   date: '2005-11-16'
 article_structure:

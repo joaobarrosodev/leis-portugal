@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1893/2009
 
-Por despacho de 30 de Julho de 2009, do Vice-Reitor da Universidade do Porto, por delegação, foi revogado o despacho de 11.7.2008, na parte relativa à integração no júri do concurso para Professor Associado do Departamento de Sociologia da Faculdade de Letras desta Universidade, publicado no Diário da República, 2.ª série, n.º 142, de 24.7.2008, a página 33005 dos Professores Doutores Isabel Maria Pimentel Carvalho Guerra, Francisco Martins Ramos e António Teixeira Fernandes, e nomeados em sua substituição os Professores Doutores Luís Vicente Baptista, Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa, e João Miguel Trancoso Vaz Teixeira Lopes Professor Catedrático da Faculdade de Letras da Universidade do Porto.
+Por despacho de 30 de Julho de 2009, do Vice-Reitor da Universidade do Porto, por delegação, foi revogado o despacho de 11.7.2008, na parte relativa à integração no júri do concurso para Professor Associado do Departamento de Sociologia da Faculdade de Letras desta Universidade, publicado no Diário da República, 2.ª série, n.º 142, de 24.7.2008, a página [número] dos Professores Doutores [nome], [nome], e nomeados em sua substituição os Professores Doutores [nome], Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa, e [nome] da Faculdade de Letras da Universidade do Porto.
 
 3 de Agosto de 2009. - O Reitor, José C. D. Marques dos Santos.
 

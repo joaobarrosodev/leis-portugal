@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Nos termos do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo e de acordo com as competências que me foram conferidas pelo Despacho n.º 14848/2024, de 10 de dezembro, publicado na 2.ª série do Diário da República n.º 244, de 17 de dezembro de 2024, subdelego:
 
-1 - Na Chefe da Divisão de Licenciamentos e Pareceres (DLP), Tatiana Raquel Pereira Saldanha, as competências para a prática dos seguintes atos:
+1 - Na Chefe da Divisão de Licenciamentos e Pareceres (DLP), [nome], as competências para a prática dos seguintes atos:
 
 1.1 - Nomear gestor no âmbito do licenciamento da atividade pecuária das Classes 1, 2 e 3, e emitir decisão final no âmbito do licenciamento da atividade pecuária das Classes 2 e 3;
 
@@ -104,7 +106,7 @@ Nos termos do disposto nos artigos 44.º e seguintes do Código do Procedimento 
 
 1.7 - Assinar expediente e correspondência relativa a matérias da DLP com exceção da dirigida a Órgãos de Soberania, a Membros do Governo e respetivos gabinetes, Presidentes de Câmaras Municipais e, ainda, a titulares de cargos de direção superior de quaisquer serviços da Administração Central e da que constitua matéria reservada dirigida a instituições comunitárias e internacional.
 
-2 - Na Chefe da Divisão Agroalimentar e Desenvolvimento Rural (DADR), Eufémia Maria Ramalho Condeixa Capucho, as competências para a prática dos seguintes atos:
+2 - Na Chefe da Divisão Agroalimentar e Desenvolvimento Rural (DADR), [nome], as competências para a prática dos seguintes atos:
 
 2.1 - Nomear representante nas comissões consultivas dos Instrumentos de Gestão Territorial;
 
@@ -120,6 +122,6 @@ Nos termos do disposto nos artigos 44.º e seguintes do Código do Procedimento 
 
 3 - O presente despacho produz efeitos desde 1 de março de 2024, ficando ratificados todos os atos praticados desde aquela data, no âmbito das competências ora subdelegadas.
 
-17 de novembro de 2025. - A Diretora da Unidade Agroalimentar e Licenciamentos Ana Maria Gonçalves de Oliveira Rodrigues Faustino.
+17 de novembro de 2025. - A Diretora da Unidade Agroalimentar e Licenciamentos [nome].
 
 319910354

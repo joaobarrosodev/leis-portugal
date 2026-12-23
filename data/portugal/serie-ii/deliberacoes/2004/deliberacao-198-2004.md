@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 198/2004
 
-Deliberação n.º 198/2004. - Competências do director. - O conselho de administração (CA), ao abrigo da alínea d) da cláusula VIII do protocolo que criou o Centro de Formação Profissional da Indústria de Calçado (CFPIC), homologado pela [Portaria n.º 488/87](https://diariodarepublica.pt/dr/detalhe/portaria/488-1987-419228), de 8 de Junho, delega no director do Centro, Dr. Eduardo Manuel Simões da Costa, competências para exercer os seguintes poderes:
+Deliberação n.º 198/2004. - Competências do director. - O conselho de administração (CA), ao abrigo da alínea d) da cláusula VIII do protocolo que criou o Centro de Formação Profissional da Indústria de Calçado (CFPIC), homologado pela [Portaria n.º 488/87](https://diariodarepublica.pt/dr/detalhe/portaria/488-1987-419228), de 8 de Junho, delega no director do Centro, Dr. [nome], competências para exercer os seguintes poderes:
 
 1 - No âmbito da gestão corrente:
 
@@ -206,4 +208,4 @@ c) Os contratos de fornecimento (publicidade e propaganda, manutenção ou outro
 
 4 - A presente delegação de competências não pode ser subdelegada e entra imediatamente em vigor, considerando-se ratificados todos os actos anteriormente praticados que se mostrem conforme a mesma.
 
-4 de Fevereiro de 2004. - O Conselho de Administração: João António Pereira da Silva - Carlos Manuel Preguiça Fragão - José Eugénio Leite Faria - Manuel Graça Gomes da Costa.
+4 de Fevereiro de 2004. - O Conselho de Administração: [nome] - [nome] - [nome] - [nome].

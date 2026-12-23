@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Para os devidos efeitos, declara-se que o [Louvor n.º 1356/2024](https://diario
 
 Onde se lê:
 
-"Ao findar o mandato de Presidente da Assembleia da República, impõe-se exprimir público louvor ao chefe coordenador Orlando Pedro Coelho dos Santos, do Corpo de Segurança Pessoal da Polícia de Segurança Pública."
+"Ao findar o mandato de Presidente da Assembleia da República, impõe-se exprimir público louvor ao chefe coordenador [nome], do Corpo de Segurança Pessoal da Polícia de Segurança Pública."
 
 deve ler-se:
 
-"Ao findar o mandato de Presidente da Assembleia da República, impõe-se exprimir público louvor ao chefe Orlando Pedro Coelho dos Santos, do Corpo de Segurança Pessoal da Polícia de Segurança Pública."
+"Ao findar o mandato de Presidente da Assembleia da República, impõe-se exprimir público louvor ao chefe [nome], do Corpo de Segurança Pessoal da Polícia de Segurança Pública."
 
 9 de setembro de 2024. - O Secretário-Geral da Assembleia da República, Albino de Azevedo Soares.
 

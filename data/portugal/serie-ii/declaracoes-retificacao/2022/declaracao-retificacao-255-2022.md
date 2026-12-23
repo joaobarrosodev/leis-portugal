@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por ter sido publicada informação incorreta no [Aviso (extrato) n.º 5335/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/5335-2022-180330297), publicado no Diário da República, 2.ª série, n.º 50, de 11 de março de 2022, procede-se à seguinte retificação:
 
-Onde se lê «contrato de trabalho com Mónica Santos Silva» deve ler-se «contrato de trabalho com Sónia Patrícia Matias Alves».
+Onde se lê «contrato de trabalho com [nome]» deve ler-se «contrato de trabalho com [nome]».
 
 11 de março de 2022. - O Presidente da Junta de Freguesia de Gâmbia-Pontes-Alto da Guerra, Luís Alberto Miranda Custódio.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Deliberação n.º 1239/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 5 de Janeiro de 2005, foram ratificados os contratos de trabalho a termo resolutivo certo, pelo período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte/Sub-Região de Saúde do Porto, Centro de Saúde de Penafiel e Termas de São Vicente, Unidade de Penafiel, com efeitos a 29 de Setembro de 2004, com os seguintes enfermeiros:
 
-Ana Carvalho Marinho - início em 27 de Setembro de 2004.
+[nome] - início em 27 de Setembro de 2004.
 
-Célia Marisa Lousas Fernandes - início em 25 de Agosto de 2004.
+[nome] - início em 25 de Agosto de 2004.
 
-Hélder Filipe Ferreira Moreira - início em 25 de Agosto de 2004.
+[nome] - início em 25 de Agosto de 2004.
 
-Orlanda Marisa Carvalho Costa - início em 27 de Setembro de 2004.
+[nome] - início em 27 de Setembro de 2004.
 
-Sónia Cristina Ribeiro Pinto - início em 25 de Agosto de 2004.
+[nome] - início em 25 de Agosto de 2004.
 
 18 de Março de 2005. - Pela Coordenadora, a Directora de Serviços, Maria Elisa F. Silva Nata.

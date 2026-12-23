@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ Presidente: Professor Doutor Jorge Miguel Alberto de Miranda (Professor Catedrá
 
 Vogais:
 
-Professor Doutor Pedro Manuel Alberto de Miranda (Professor Catedrático, Universidade de Lisboa).
+Professor Doutor [nome] (Professor Catedrático, Universidade de Lisboa).
 
-Professor Doutor João Miguel Sequeira Silva Dias (Professor Catedrático, Universidade de Aveiro).
+Professor Doutor [nome] (Professor Catedrático, Universidade de Aveiro).
 
-Professora Doutora Ana Isabel Couto da Silva Miranda (Professora Catedrática, Universidade de Aveiro).
+Professora [nome] (Professora Catedrática, Universidade de Aveiro).
 
-Professora Doutora Maria Paula Baptista da Costa Antunes (Professora Catedrática, Universidade Nova de Lisboa).
+Professora [nome] (Professora Catedrática, Universidade Nova de Lisboa).
 
 Área científica de Geologia Marinha:
 
@@ -108,13 +110,13 @@ Presidente: Professor Doutor Jorge Miguel Alberto de Miranda (Professor Catedrá
 
 Vogais:
 
-Professor Doutor Fernando Joaquim Fernandes Tavares Rocha (Professor Catedrático, Universidade de Aveiro).
+Professor Doutor [nome] (Professor Catedrático, Universidade de Aveiro).
 
-Professora Doutora Deolinda Maria dos Santos Flores Marcelo da Fonseca (Professora Catedrática, Universidade de Coimbra).
+Professora [nome] (Professora Catedrática, Universidade de Coimbra).
 
-Professor Doutor Pedro Manuel Rodrigues Roque Proença e Cunha (Professor Catedrático, Universidade de Aveiro).
+Professor Doutor [nome] (Professor Catedrático, Universidade de Aveiro).
 
-Professora Doutora Maria da Conceição Pombo de Freitas (Professora Catedrática, Universidade de Lisboa).
+Professora [nome] (Professora Catedrática, Universidade de Lisboa).
 
 Áreas científicas de Oceanografia, Ambiente Marinho ou Biogeoquímica:
 
@@ -122,13 +124,13 @@ Presidente: Professor Doutor Jorge Miguel Alberto de Miranda (Professor Catedrá
 
 Vogais:
 
-Professor Doutor Vítor Manuel de Oliveira e Vasconcelos (Professor Catedrático, Universidade do Porto).
+Professor Doutor [nome] (Professor Catedrático, Universidade do Porto).
 
-Professora Doutora Maria João da Anunciação Franco Bebiano (Professora Catedrática jubilada, Universidade do Algarve).
+Professora [nome] (Professora Catedrática jubilada, Universidade do Algarve).
 
-Professor Doutor Amadeu Mortágua Velho da Maia Soares (Professor Catedrático, Universidade de Aveiro).
+Professor Doutor [nome] (Professor Catedrático, Universidade de Aveiro).
 
-Professora Doutora Lúcia Maria das Candeias Guilhermino (Professora Catedrática, Universidade do Porto).
+Professora [nome] (Professora Catedrática, Universidade do Porto).
 
 Áreas científicas de Biologia Pesqueira, Tecnologia da Pesca, Biologia Marinha e Ecologia Marinha:
 
@@ -136,13 +138,13 @@ Presidente: Professor Doutor Jorge Miguel Alberto de Miranda (Professor Catedrá
 
 Vogais:
 
-Professor Doutor Pedro Miguel Barça Ré (Professor Catedrático, Universidade de Lisboa).
+Professor Doutor [nome] (Professor Catedrático, Universidade de Lisboa).
 
-Professor Doutor Karim Erzini (Professor Catedrático, Universidade do Algarve).
+Professor Doutor [nome] (Professor Catedrático, Universidade do Algarve).
 
-Professora Doutora Maria Manuela Gomes Coelho de Noronha (Professora Catedrática, Universidade de Lisboa).
+Professora [nome] (Professora Catedrática, Universidade de Lisboa).
 
-Professora Doutora Maria Leonor Cancela da Fonseca (Professora Catedrática, Universidade do Algarve).
+Professora [nome] (Professora Catedrática, Universidade do Algarve).
 
 Áreas científicas de Qualidade e Segurança Alimentar, Valorização dos Produtos Marinhos e Aquacultura:
 
@@ -150,13 +152,13 @@ Presidente: Professor Doutor Jorge Miguel Alberto de Miranda (Professor Catedrá
 
 Vogais:
 
-Professor Doutor José António Mestre Prates (Professor Catedrático, Universidade de Lisboa).
+Professor Doutor [nome] (Professor Catedrático, Universidade de Lisboa).
 
-Professora Doutora Maria Leonor Cancela da Fonseca (Professora Catedrática, Universidade do Algarve).
+Professora [nome] (Professora Catedrática, Universidade do Algarve).
 
-Professora Doutora Maria da Conceição Lopes Vieira dos Santos (Professora Catedrática, Universidade do Porto).
+Professora [nome] (Professora Catedrática, Universidade do Porto).
 
-Professor Doutor Aires Manuel Pereira Oliva Teles (Professor Catedrático, Universidade de Lisboa).
+Professor Doutor [nome] (Professor Catedrático, Universidade de Lisboa).
 
 9 de fevereiro de 2023. - O Presidente do Conselho Diretivo, Jorge Miguel Alberto de Miranda.
 

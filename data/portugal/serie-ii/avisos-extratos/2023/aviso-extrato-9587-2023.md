@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:213132358:por
 title: Aviso (extrato) n.º 9587/2023
 short_title: null
-summary: Consolidação definitiva da mobilidade na categoria da técnica superior Lina Paula Rodrigues Marques Afonso
+summary: Consolidação definitiva da mobilidade na categoria da técnica superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Aviso (extrato) n.º 9587/2023
 
-Consolidação definitiva da mobilidade na categoria da técnica superior Lina Paula Rodrigues Marques Afonso
+Consolidação definitiva da mobilidade na categoria da técnica superior [nome]
 
-Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na redação atual, torna-se público que, por despacho da Senhora Vice-Presidente da Autoridade Nacional de Segurança Rodoviária, Eng.ª Ana Tomaz, de 28 de novembro de 2022, foi autorizada a consolidação definitiva da mobilidade na categoria da técnica superior Lina Paula Rodrigues Marques Afonso, no mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, com efeitos a 1 de dezembro de 2022.
+Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na redação atual, torna-se público que, por despacho da Senhora Vice-Presidente da Autoridade Nacional de Segurança Rodoviária, Eng.ª Ana Tomaz, de 28 de novembro de 2022, foi autorizada a consolidação definitiva da mobilidade na categoria da técnica superior [nome], no mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, com efeitos a 1 de dezembro de 2022.
 
 Nos termos do disposto nos n.os 4 e 5 do artigo 126.º do [Decreto-Lei n.º 10/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2023-207177836), de 8 de fevereiro, foi autorizada a valorização remuneratória resultante da consolidação definitiva da mobilidade na categoria, por despacho de S. Ex.ª, a Secretária de Estado da Proteção Civil, de 6 de março de 2023, ao abrigo da competência delegada pela alínea b) do n.º 1 do [Despacho n.º 6606/2022](https://diariodarepublica.pt/dr/detalhe/despacho/6606-2022-183941536), do Ministro da Administração Interna, passando a trabalhadora a ser remunerada pela 5.ª posição remuneratória, nível remuneratório 28 da Tabela Remuneratória Única, com efeitos à data do despacho autorizador.
 

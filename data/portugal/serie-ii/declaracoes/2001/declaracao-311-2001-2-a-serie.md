@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Declaração n.º 311/2001 (2.ª série):
 
-Guilhermina Fernanda Dias da Silva Santos - convertida em definitiva, em 16 de Agosto de 2001, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a sua nomeação como auxiliar administrativa, em comissão de serviço, do Tribunal Central Administrativo.
+[nome] - convertida em definitiva, em 16 de Agosto de 2001, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a sua nomeação como auxiliar administrativa, em comissão de serviço, do Tribunal Central Administrativo.
 
-Maria Luísa dos Santos Marques Amaral - convertida em definitiva, em 16 de Agosto de 2001, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a sua nomeação como auxiliar administrativa, em comissão de serviço, do Tribunal Central Administrativo.
+[nome] - convertida em definitiva, em 16 de Agosto de 2001, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a sua nomeação como auxiliar administrativa, em comissão de serviço, do Tribunal Central Administrativo.
 
 1 de Outubro de 2001. - A Directora de Serviços, Helena Almeida.

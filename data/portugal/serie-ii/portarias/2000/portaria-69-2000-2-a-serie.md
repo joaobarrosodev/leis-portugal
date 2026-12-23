@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais ENGEL:
 
 Tenente-coronel:
 
-MAJ ENGEL ADCN 040476-E, Tomaz António Nunes de Campos - EMFADI.
+MAJ ENGEL ADCN [número], [nome] - EMFADI.
 
-MAJ ENGEL ADCN 050020-J, Luís Filipe Basto Damásio - OGMA-SA.
+MAJ ENGEL ADCN [número], [nome] - OGMA-SA.
 
-MAJ ENGEL Q 008647-K, Nélson Miranda Franco - CFMTFA.
+MAJ ENGEL Q [número], [nome] - CFMTFA.
 
-Os dois primeiros destes oficiais mantêm-se na situação de adidos em comissão normal, nos termos do artigo 192.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR ENGEL 014359-G, Luís Filipe Almeida Pinheiro, verificada em 16 de Agosto de 1999.
+Os dois primeiros destes oficiais mantêm-se na situação de adidos em comissão normal, nos termos do artigo 192.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR ENGEL [número], [nome], verificada em 16 de Agosto de 1999.
 
 Contam a antiguidade e os efeitos administrativos desde 16 de Agosto de 1999.
 

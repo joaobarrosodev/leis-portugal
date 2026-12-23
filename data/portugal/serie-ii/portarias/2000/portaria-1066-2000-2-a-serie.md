@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TOCART:
 
 Tenente-coronel:
 
-MAJ TOCART Q 017996-F, João Luís Rosa de Oliveira - COFA.
+MAJ TOCART Q [número], [nome] - COFA.
 
-Nos termos do n.º 5 do artigo 166.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, ocupa transitoriamente a vaga de COR TOCART, em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TOCART 005063-G, José Lourenço, verificada em 1 de Maio de 2000. Conta a antiguidade e os efeitos administrativos desde 1 de Maio de 2000.
+Nos termos do n.º 5 do artigo 166.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, ocupa transitoriamente a vaga de COR TOCART, em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TOCART [número], [nome], verificada em 1 de Maio de 2000. Conta a antiguidade e os efeitos administrativos desde 1 de Maio de 2000.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

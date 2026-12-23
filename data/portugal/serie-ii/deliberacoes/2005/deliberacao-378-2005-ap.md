@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,26 +88,26 @@ Deliberação n.º 378/2005 - AP. - Por deliberação do conselho de administra�
 
 Serviços de âmbito sub-regional:
 
-António Alvarinho Guedes Ferreira - início em 10 de Agosto de 2004.
+[nome] - início em 10 de Agosto de 2004.
 
-Armando Esperança Santos - início em 5 de Julho de 2004.
+[nome] - início em 5 de Julho de 2004.
 
-Hélder Filipe Coimbra Machado - início em 10 de Agosto de 2004.
+[nome] - início em 10 de Agosto de 2004.
 
 Centro de Saúde de Amarante:
 
-Maria Judite Mendes Silva - início em 5 de Julho de 2004.
+[nome] - início em 5 de Julho de 2004.
 
 Centro de Saúde do Castelo da Maia:
 
-Manuel Silva Coelho - início em 5 de Julho de 2004.
+[nome] - início em 5 de Julho de 2004.
 
 Centro de Saúde de Penafiel e Termas de São Vicente - Unidade de Penafiel:
 
-Maria Gorete Silva Rocha Cruz - início em 10 de Agosto de 2004.
+[nome] - início em 10 de Agosto de 2004.
 
 Centro de Saúde de Valongo e Ermesinde - Unidade de Valongo:
 
-Maria Antonieta Santos Marques - início em 5 de Julho de 2004.
+[nome] - início em 5 de Julho de 2004.
 
 14 de Janeiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

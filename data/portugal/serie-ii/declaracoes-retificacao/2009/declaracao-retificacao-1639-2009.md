@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1639/2009
 
-Para os devidos efeitos se declara que o [Despacho (extracto) n.º 23768/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/23768-2008-2592452), publicado no Diário da República, 2.ª série, n.º 182, de 19 de Setembro de 2008, cujo original se encontra arquivado no Serviço de Recursos Humanos deste Instituto, saiu com a seguinte inexactidão, que assim se rectifica que onde se lê «Foi autorizada a celebração de contrato administrativo de provimento, por um ano, renovável por período bienal, com Ana Teixeira Ribeiro dos Reis como encarregada de trabalhos, em regime de tempo integral, para apoio ao curso de Design Gráfico na área da comunicação, com efeitos a partir de 1 de Outubro de 2008» deve ler-se «Foi autorizada a celebração de contrato de trabalho a termo resolutivo certo com Ana Teixeira Ribeiro dos Reis para apoio ao curso de Design Gráfico na área da comunicação, com efeitos a partir de 1 de Outubro de 2008».
+Para os devidos efeitos se declara que o [Despacho (extracto) n.º 23768/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/23768-2008-2592452), publicado no Diário da República, 2.ª série, n.º 182, de 19 de Setembro de 2008, cujo original se encontra arquivado no Serviço de Recursos Humanos deste Instituto, saiu com a seguinte inexactidão, que assim se rectifica que onde se lê «Foi autorizada a celebração de contrato administrativo de provimento, por um ano, renovável por período bienal, com [nome] como encarregada de trabalhos, em regime de tempo integral, para apoio ao curso de Design Gráfico na área da comunicação, com efeitos a partir de 1 de Outubro de 2008» deve ler-se «Foi autorizada a celebração de contrato de trabalho a termo resolutivo certo com [nome] para apoio ao curso de Design Gráfico na área da comunicação, com efeitos a partir de 1 de Outubro de 2008».
 
 22 de Junho de 2009. - O Presidente, João Baptista da Costa Carvalho.
 

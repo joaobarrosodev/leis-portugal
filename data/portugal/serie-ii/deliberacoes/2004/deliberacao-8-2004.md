@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ b) Autorizar despesas com empreitadas de obras públicas e aquisição de bens e
 
 c) Autorizar os procedimentos previstos nos termos do n.º 2 do artigo 79.º e do n.º 1 do artigo 205.º do referido diploma, até ao montante de Euro 500 000, bem como as inerentes despesas.
 
-1.2 - No vice-presidente do conselho de administração do IEP, engenheiro António Manuel Serrano Pinelo, no âmbito das áreas de responsabilidade relativas aos projectos e empreendimentos, das concessões, expropriações e programa do EURO 2004:
+1.2 - No vice-presidente do conselho de administração do IEP, engenheiro [nome], no âmbito das áreas de responsabilidade relativas aos projectos e empreendimentos, das concessões, expropriações e programa do EURO 2004:
 
 a) Autorizar despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, nos termos da alínea c) do n.º 3 do artigo 17.º e do n.º 2 do artigo 28.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante de Euro 2 000 000;
 
@@ -120,7 +122,7 @@ b) Autorizar despesas com empreitadas de obras públicas e aquisição de bens e
 
 c) Autorizar os procedimentos previstos nos termos do n.º 2 do artigo 79.º e do n.º 1 do artigo 205.º do referido diploma, até ao montante de Euro 250 000, bem como as inerentes despesas.
 
-1.3 - No vogal do conselho de administração do IEP, Doutor Rui Filipe Moura Gomes, no âmbito das áreas de responsabilidade relativas às finanças, auditoria interna, recursos humanos, jurídica, sistemas de informação e património:
+1.3 - No vogal do conselho de administração do IEP, Doutor [nome], no âmbito das áreas de responsabilidade relativas às finanças, auditoria interna, recursos humanos, jurídica, sistemas de informação e património:
 
 a) Autorizar despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, nos termos da alínea c) do n.º 3 do artigo 17.º e do n.º 2 do artigo 28.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante de Euro 1 500 000;
 
@@ -128,7 +130,7 @@ b) Autorizar despesas com empreitadas de obras públicas e aquisição de bens e
 
 c) Autorizar os procedimentos previstos nos termos do n.º 2 do artigo 79.º e do n.º 1 do artigo 205.º do referido diploma, até ao montante de Euro 150 000, bem como as inerentes despesas.
 
-1.4 - Na vogal do conselho de administração do IEP, engenheira Maria Cristina da Cunha Honório Paulino Resende Elvas, no âmbito das áreas de responsabilidade relativas à conservação, exploração e segurança rodoviária, planeamento e desenvolvimento e projecto para a qualidade:
+1.4 - Na vogal do conselho de administração do IEP, engenheira [nome], no âmbito das áreas de responsabilidade relativas à conservação, exploração e segurança rodoviária, planeamento e desenvolvimento e projecto para a qualidade:
 
 a) Autorizar despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, nos termos da alínea c) do n.º 3 do artigo 17.º e do n.º 2 do artigo 28.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante de Euro 1 500 000;
 
@@ -136,7 +138,7 @@ b) Autorizar despesas com empreitadas de obras públicas e aquisição de bens e
 
 c) Autorizar os procedimentos previstos nos termos do n.º 2 do artigo 79.º e do n.º 1 do artigo 205.º do referido diploma, até ao montante de Euro 150 000, bem como as inerentes despesas.
 
-1.5 - Nos directores coordenadores, engenheiro João Albino Correia Grade, engenheiro José Emídio Modesto de Oliveira, engenheiro José Monteiro Meliço, engenheiro Rui Manuel Esteves da Costa Manteigas e engenheiro Carlos Alberto Monteiro Bicas, no âmbito das áreas funcionais e de responsabilidades estabelecidas pela Ordem de Serviço n.º 05/2002/CA do IEP:
+1.5 - Nos directores coordenadores, engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome] e engenheiro [nome], no âmbito das áreas funcionais e de responsabilidades estabelecidas pela Ordem de Serviço n.º 05/2002/CA do IEP:
 
 a) Autorizar despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, nos termos da alínea c) do n.º 3 do artigo 17.º e do n.º 2 do artigo 28.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante de Euro 1 000 000 para os directores coordenadores das áreas de conservação, exploração e segurança rodoviária e projectos e empreendimentos e até ao montante de Euro 750 000 para os directores coordenadores das áreas de planeamento e desenvolvimento, concessões, obras de arte e estruturas especiais;
 
@@ -144,7 +146,7 @@ b) Autorizar despesas com empreitadas de obras públicas e aquisição de bens e
 
 c) Autorizar os procedimentos previstos nos termos do n.º 2 do artigo 79.º e do n.º 1 do artigo 205.º do referido diploma, até ao montante de Euro 100 000, bem como as inerentes despesas.
 
-1.6 - Nos directores de estradas, engenheiro Joaquim Adriano Flor de Almeida Rosa, engenheiro Luís Manuel de Castro Melo, engenheiro José Alberto da Cunha Martins Peixoto, engenheiro Manuel Cordeiro Fernandes, engenheiro Albano Costa Oliveira, engenheiro José António de Almeida Gomes, engenheiro Joaquim Mendes dos Santos Bilro, engenheiro António Joaquim Simões Vasco, Engenheira Maria de Jesus Coelho de Castro, engenheiro Luís António Serrano Pinelo, engenheira Ana Paula de Sousa Tavares, engenheiro Joaquim Manuel Ramos Cavalheiro, engenheiro Alcindo Duarte Cordeiro, engenheiro José Augusto Santana Gonçalves, engenheiro António Luís Rodrigues da Cruz, engenheiro Jorge Manuel da Costa Machado e engenheiro António dos Anjos Lourenço Tavares Martins, no âmbito das suas unidades e respectivas estruturas:
+1.6 - Nos directores de estradas, engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], Engenheira [nome], engenheiro [nome], engenheira [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome] e engenheiro [nome], no âmbito das suas unidades e respectivas estruturas:
 
 a) Autorizar despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, nos termos da alínea c) do n.º 3 do artigo 17.º e do n.º 2 do artigo 28.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante de Euro 325 000;
 
@@ -154,7 +156,7 @@ c) Autorizar despesas com empreitadas de obras públicas, nos termos do n.º 1 d
 
 d) Autorizar os procedimentos previstos nos termos do n.º 2 do artigo 79.º e do n.º 1 do artigo 205.º do referido diploma, até ao montante de Euro 50 000, bem como as inerentes despesas.
 
-1.7 - Nos directores de empreendimentos, engenheiro Eurico Jorge Eugénio Costa, engenheiro Luís Maria Alves Varela Martins, engenheiro Jorge Antunes Simões Bernardo, engenheiro Carlos Manuel Cruz Santinho Horta, engenheiro António Jorge Jesus Grego, engenheiro Jorge Manuel César Freire, no âmbito das suas unidades e respectivas estruturas:
+1.7 - Nos directores de empreendimentos, engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], engenheiro [nome], no âmbito das suas unidades e respectivas estruturas:
 
 a) Autorizar despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, nos termos da alínea c) do n.º 3 do artigo 17.º e do n.º 2 do artigo 28.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante de Euro 400 000;
 
@@ -170,4 +172,4 @@ d) Autorizar os procedimentos previstos nos termos do n.º 2 do artigo 79.º e d
 
 4 - O presente despacho produz os seus efeitos desde o dia 12 de Novembro de 2003, sendo ratificados todos os actos entretanto praticados no âmbito das competências ora subdelegadas.
 
-19 de Novembro de 2003. - O Presidente do Conselho de Administração, José Manuel Rosado Catarino. - O Vice-Presidente, António Manuel Serrano Pinelo. - Os Vogais: Rui Filipe Moura Gomes - Maria Cristina da Cunha Honório Paulino Resende Elvas - Artur José Pontvianne Homem de Trindade.
+19 de Novembro de 2003. - O Presidente do Conselho de Administração, José Manuel Rosado Catarino. - O Vice-Presidente, António Manuel Serrano Pinelo. - Os Vogais: [nome] - [nome] - [nome].

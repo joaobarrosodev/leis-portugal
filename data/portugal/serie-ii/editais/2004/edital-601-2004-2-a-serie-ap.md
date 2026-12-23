@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ validation:
 
 Edital n.º 601/2004 (2.ª série) - AP. - Álvaro Joaquim Gomes Pedro, presidente da Câmara Municipal de Alenquer:
 
-Torna público, em cumprimento do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada e republicada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Assembleia Municipal, na sua sessão ordinária de 30 de Junho, realizada a 9 de Julho último, sob proposta desta Câmara Municipal aprovada na reunião ordinária celebrada em 2 de Junho transacto, deliberou, por unanimidade, proceder à desafectação do domínio público, para integração no domínio privado do município, de uma parcela de terreno com a área de 104 m2, situada no lugar de Pucarinho, freguesia de Santo Estêvão, deste concelho, a confrontar do norte com via pública, do sul com António Martins Lopes Marcelo, do nascente com Herculano Piedade Santos e Ana Maria da Conceição Cunha Oliveira Franco e do poente com via pública, a qual se encontra devidamente assinalada na planta anexa a este edital.
+Torna público, em cumprimento do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada e republicada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Assembleia Municipal, na sua sessão ordinária de 30 de Junho, realizada a 9 de Julho último, sob proposta desta Câmara Municipal aprovada na reunião ordinária celebrada em 2 de Junho transacto, deliberou, por unanimidade, proceder à desafectação do domínio público, para integração no domínio privado do município, de uma parcela de terreno com a área de 104 m2, situada no lugar de Pucarinho, freguesia de Santo Estêvão, deste concelho, a confrontar do norte com via pública, do sul com [nome], do nascente com [nome] e do poente com via pública, a qual se encontra devidamente assinalada na planta anexa a este edital.
 
 As reclamações dos eventuais interessados poderão ser apresentadas nesta Câmara, por escrito, no prazo de 30 dias úteis a contar da publicação do presente edital na 2.ª série do Diário da República.
 
 Para constar e demais efeitos, se publica este e outros de igual teor, que vão ser afixados nos lugares do costume.
 
-E eu, Joaquim António Rodrigues Pereira, chefe da Divisão de Gestão Patrimonial, o subscrevo.
+E eu, [nome], chefe da Divisão de Gestão Patrimonial, o subscrevo.
 
 11 de Agosto de 2004. - O Presidente da Câmara, Álvaro Joaquim Gomes Pedro.
 

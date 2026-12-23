@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ Publicidade de sentença e citação de credores e outros interessados nos autos
 
 No 4.º Juízo Cível do Tribunal de Comarca de Santa Maria da Feira, no dia 3 de Novembro de 2011, foi proferido despacho a determinar o seguinte:
 
-Na sentença proferida no dia 24 de Outubro de 2011 e publicitada através do anúncio n.º 16338/2011, no Diário da República, 2.ª série, n.º 214, de 8 de Novembro de 2011, embora se tenha fixado a residência do seu administrador Valdemar Lopes Patrício, não se fez constar a administração da massa insolvente nos termos e para os efeitos do disposto no artigo 224.º do CIRE, pelo que se determina que a administração da massa insolvente seja assegurada pela devedora.
+Na sentença proferida no dia 24 de Outubro de 2011 e publicitada através do anúncio n.º 16338/2011, no Diário da República, 2.ª série, n.º 214, de 8 de Novembro de 2011, embora se tenha fixado a residência do seu administrador [nome], não se fez constar a administração da massa insolvente nos termos e para os efeitos do disposto no artigo 224.º do CIRE, pelo que se determina que a administração da massa insolvente seja assegurada pela devedora.
 
-8 de Novembro de 2011. - A Juíza de Direito, Isabel Pinto Monteiro. - A Escrivã-Adjunta, Fernanda Maria Pereira.
+8 de Novembro de 2011. - A Juíza de Direito, [nome]. - A Escrivã-Adjunta, [nome].
 
 305333804

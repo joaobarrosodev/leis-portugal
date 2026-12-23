@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Assunto: 2.ª Alteração por adaptação ao Plano Diretor Municipal de Amarante
 
 Deliberação
 
-Atentas as informações técnicas do DPPGT, de 24 e 25 de março de 2021, bem como a proposta subscrita pela Senhora Vereadora Rita Marinho Batista, desta última data, que se dão por integralmente reproduzidas para todos os efeitos legais, a Câmara deliberou:
+Atentas as informações técnicas do DPPGT, de 24 e 25 de março de 2021, bem como a proposta subscrita pela Senhora [nome], desta última data, que se dão por integralmente reproduzidas para todos os efeitos legais, a Câmara deliberou:
 
 a) Aprovar, por declaração, nos termos do disposto no n.º 3 do artigo 121.º do RJIGT, a proposta de alteração por adaptação do Plano Diretor Municipal de Amarante ao disposto na referida Portaria n.º 16/2021, de 19 de janeiro, nos termos das informações e cartografia;
 

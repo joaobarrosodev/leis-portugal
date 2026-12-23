@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 9/2005 - AP. - Por deliberações do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 18 de Agosto de 2004 e do conselho de administração da Administração Regional de Saúde do Norte de 29 de Setembro de 2004, respectivamente, no âmbito da competência delegada:
 
-Maria Carolina Duarte Romão Lopes Barroso, assistente administrativa principal - autorizada a transferência do quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, para o quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Setúbal, Centro de Saúde de Amora/Corroios, nos termos do n.º 1 do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho. (Não carece de fiscalização prévia.)
+[nome], assistente administrativa principal - autorizada a transferência do quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, para o quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Setúbal, Centro de Saúde de Amora/Corroios, nos termos do n.º 1 do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho. (Não carece de fiscalização prévia.)
 
 2 de Dezembro de 2004. - O Chefe de Divisão de Gestão de Recursos Humanos, Agostinho Ribeiro da Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,7 +182,7 @@ b) "CNPD" - Comissão Nacional de Proteção de Dados;
 
 c) "Consentimento do titular dos dados" - Uma manifestação de vontade, livre, específica, informada e explícita, pela qual o titular dos dados aceita, mediante declaração ou ato positivo inequívoco, que os dados pessoais que lhe dizem respeito sejam objeto de tratamento;
 
-d) "CFTV" - Circuito Fechado de Televisão, do termo inglês Closed Circuit TeleVision (CCTV), é um sistema de televisionamento que distribui sinais provenientes de câmaras localizadas em locais específicos, para pontos de supervisão pré-determinados. Os sistemas de CFTV normalmente utilizam câmaras de vídeo, cabos, fibras óticas, transmissores/recetores sem-fio ou redes, processadores de vídeo, monitores e por último os gravadores;
+d) "CFTV" - Circuito Fechado de Televisão, do termo inglês [nome] (CCTV), é um sistema de televisionamento que distribui sinais provenientes de câmaras localizadas em locais específicos, para pontos de supervisão pré-determinados. Os sistemas de CFTV normalmente utilizam câmaras de vídeo, cabos, fibras óticas, transmissores/recetores sem-fio ou redes, processadores de vídeo, monitores e por último os gravadores;
 
 e) "Dados biométricos" - Dados pessoais resultantes de um tratamento técnico específico relativo às características físicas, fisiológicas ou comportamentais de uma pessoa singular que permitam ou confirmem a identificação única dessa pessoa singular, nomeadamente imagens faciais ou dados dactiloscópicos;
 
@@ -250,7 +252,7 @@ e) Licitude, lealdade, transparência, equidade, limitação das finalidades, mi
 
 1 - A instalação de SVV num espaço da UC está sujeita a autorização do órgão competente em matéria de instalações e património.
 
-2 - O pedido de autorização deve ser apresentado pelo Responsável Máximo de Unidade ou Serviço e instruído com a AIPD, na qual devem constar os seguintes elementos:
+2 - O pedido de autorização deve ser apresentado pelo Responsável [nome] ou Serviço e instruído com a AIPD, na qual devem constar os seguintes elementos:
 
 a) Justificação da necessidade de instalação do SVV;
 

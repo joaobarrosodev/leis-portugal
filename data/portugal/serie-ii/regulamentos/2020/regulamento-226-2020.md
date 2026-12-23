@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -195,15 +197,15 @@ f) Gestor - trabalhador da Câmara Municipal responsável pela gestão do espaç
 
 g) Horta - Espaço composto por talhões destinados à prática agrícola de acordo com os princípios da agricultura biológica/tradicional equipados com pontos de rega, zonas de compostagem, casa abrigo para arrumação dos utensílios agrícolas e área de lazer, cuja utilização será disponibilizada nos termos do presente Regulamento;
 
-h) Horta Comunitária - espaço de cultivo usado por grupos de pessoas, em conjunto ou em talhões distintos numa mesma área, que partilhem infraestruturas e equipamentos públicos. Nestes espaços é praticada a agricultura biológica/tradicional e um dos seus principais objetivos é a promoção das relações entre os cidadãos;
+h) [nome] - espaço de cultivo usado por grupos de pessoas, em conjunto ou em talhões distintos numa mesma área, que partilhem infraestruturas e equipamentos públicos. Nestes espaços é praticada a agricultura biológica/tradicional e um dos seus principais objetivos é a promoção das relações entre os cidadãos;
 
-i) Horta Familiar - talhão de terreno cultivado pelo Utilizador e restantes elementos do seu agregado familiar de modo biológico/tradicional, respeitando o ambiente;
+i) [nome] - talhão de terreno cultivado pelo Utilizador e restantes elementos do seu agregado familiar de modo biológico/tradicional, respeitando o ambiente;
 
-j) Horta Social - talhão de terreno destinado ao cultivo biológico/tradicional por Utilizadores carenciados, como meio complementar de subsistência ao respetivo agregado familiar;
+j) [nome] - talhão de terreno destinado ao cultivo biológico/tradicional por Utilizadores carenciados, como meio complementar de subsistência ao respetivo agregado familiar;
 
-k) Horta Pedagógica - talhão de terreno destinado à formação dos Utilizadores, onde se realizam ações de formação, educação e sensibilização de curta duração à comunidade em geral, bem como à comunidade escolar para fins educativos sobre o cultivo biológico/tradicional de produtos hortícolas, frutos, plantas medicinais e aromáticas;
+k) [nome] - talhão de terreno destinado à formação dos Utilizadores, onde se realizam ações de formação, educação e sensibilização de curta duração à comunidade em geral, bem como à comunidade escolar para fins educativos sobre o cultivo biológico/tradicional de produtos hortícolas, frutos, plantas medicinais e aromáticas;
 
-l) Horta Técnica - talhão de terreno destinado ao cultivo biológico/tradicional com recurso a técnicas inovadoras que sejam ambiental e economicamente sustentáveis;
+l) [nome] - talhão de terreno destinado ao cultivo biológico/tradicional com recurso a técnicas inovadoras que sejam ambiental e economicamente sustentáveis;
 
 m) Talhão - Terreno demarcado fisicamente para o cultivo de hortícolas;
 
@@ -343,7 +345,7 @@ d) Medidas que demonstrem a reduzida, ou se possível, a inexistente, emissão d
 
 6 - Os candidatos poderão indicar o talhão a que se candidatam sujeitando-se, no entanto, ao talhão disponível, no caso de ser uma atribuição em regime de substituição de um Utilizador ou, no caso de não existirem outros talhões disponíveis.
 
-7 - Não existindo candidatos suficientes à atribuição de talhões de um determinado tipo de Horta Urbana (familiares, sociais, pedagógicas e técnicas), poderão ser atribuídos talhões a outros candidatos, dando preferência aqueles que tenham carência económica, sem excluir outras candidaturas que, pese embora possam não reunir todos os requisitos previstos neste regulamento, se revelem, pelos serviços técnicos municipais competentes e objeto de decisão superior, ser de interesse público aceitar, tendo como critério de seleção a ordem de receção, atendendo ao dia e número de registo de entrada na Câmara Municipal de Loulé.
+7 - Não existindo candidatos suficientes à atribuição de talhões de um determinado tipo de [nome] (familiares, sociais, pedagógicas e técnicas), poderão ser atribuídos talhões a outros candidatos, dando preferência aqueles que tenham carência económica, sem excluir outras candidaturas que, pese embora possam não reunir todos os requisitos previstos neste regulamento, se revelem, pelos serviços técnicos municipais competentes e objeto de decisão superior, ser de interesse público aceitar, tendo como critério de seleção a ordem de receção, atendendo ao dia e número de registo de entrada na Câmara Municipal de Loulé.
 
 8 - As candidaturas que excedam o número de talhões de terrenos disponíveis para atribuição, ficarão automaticamente numa lista de espera, a aguardar uma eventual desistência por parte de algum candidato.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 286/2006 (2.ª série) - AP
 
-Edital n.º 286/2006 (2.ª série) - AP. - Regulamento de Resíduos Sólidos Urganos do Município de Grândola. - Aníbal Manuel Guerreiro Cordeiro, vice-presidente da Câmara Municipal de Grândola, faz público que, em execução da deliberação camarária de 30 de Março de 2006, sancionada pela Assembleia Municipal, na sua sessão ordinária dia 28 de Abril de 2006, foi aprovada por unanimidade o Regulamento de Resíduos Sólidos Urbanos do Município de Grândola.
+Edital n.º 286/2006 (2.ª série) - AP. - Regulamento de Resíduos Sólidos Urganos do Município de Grândola. - [nome], vice-presidente da Câmara Municipal de Grândola, faz público que, em execução da deliberação camarária de 30 de Março de 2006, sancionada pela Assembleia Municipal, na sua sessão ordinária dia 28 de Abril de 2006, foi aprovada por unanimidade o Regulamento de Resíduos Sólidos Urbanos do Município de Grândola.
 
 Não tendo sofrido alterações o texto da proposta inicial, informa-se que o mesmo entrará em vigor 30 dias após a publicação deste edital no Diário da República.
 

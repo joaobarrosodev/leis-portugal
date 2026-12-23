@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 944/2005
 
-Deliberação n.º 944/2005. - 1 - Ao abrigo e nos termos do artigo 9.º, n.º 2, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro (Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado) e do artigo 35.º, n.º 1, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, delega-se na directora de serviços de Logística e Manutenção do Laboratório Nacional de Engenharia Civil, Dr.ª Maria Teresa Lopes do Couto dos Santos Fonseca a competência para permitir aos funcionários e agentes do LNEC a condução de viaturas oficiais, nos termos estabelecidos no artigo 2.º, n.os 1 e 2, do [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de Novembro.
+Deliberação n.º 944/2005. - 1 - Ao abrigo e nos termos do artigo 9.º, n.º 2, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro (Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado) e do artigo 35.º, n.º 1, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, delega-se na directora de serviços de Logística e Manutenção do Laboratório Nacional de Engenharia Civil, Dr.ª [nome] a competência para permitir aos funcionários e agentes do LNEC a condução de viaturas oficiais, nos termos estabelecidos no artigo 2.º, n.os 1 e 2, do [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de Novembro.
 
 2 - A presente deliberação produz efeitos a partir desta data.
 

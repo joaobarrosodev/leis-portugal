@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,14 +90,14 @@ Ratificadas as renovações dos contratos de trabalho a termo certo, pelo perío
 
 Centro de Saúde de Aldoar:
 
-Damião Oliveira Silva - com início em 19 de Novembro de 2003.
+[nome] - com início em 19 de Novembro de 2003.
 
 Centro de Saúde de Amarante:
 
-Marta Cristina Silva Pereira - com início em 19 de Novembro de 2002.
+[nome] - com início em 19 de Novembro de 2002.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Fernando José Bessa Silva - com início em 12 de Dezembro de 2002.
+[nome] - com início em 12 de Dezembro de 2002.
 
 27 de Março de 2003. - Pelo Coordenador, (Assinatura ilegível.)

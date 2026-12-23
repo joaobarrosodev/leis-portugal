@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,23 +104,23 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-António Manuel Candeias Pinto.
+[nome].
 
-António José Pinheiro Silva.
+[nome].
 
 Representantes dos agricultores:
 
-José Lourenço Pessoa.
+[nome].
 
-João José Marrafa Martins.
+[nome].
 
-Representante das associações de defesa do ambiente - Carlos Manuel Gaspar Pepê.
+Representante das associações de defesa do ambiente - [nome].
 
-Autarca de freguesia - João Luís Lopes da Encarnação.
+Autarca de freguesia - [nome].
 
-Representante da Direcção Regional de Agricultura do Alentejo - Francisco José Aguiar Pinheiro.
+Representante da Direcção Regional de Agricultura do Alentejo - [nome].
 
-Representante do Instituto da Conservação da Natureza - João Paulo Silva.
+Representante do Instituto da Conservação da Natureza - [nome].
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 

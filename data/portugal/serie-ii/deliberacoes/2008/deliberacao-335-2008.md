@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1394009:por
 title: Deliberação n.º 335/2008
 short_title: null
-summary: Transferência da assistente de clínica geral Dr.ª Maria de Jesus Matos Vozone, pertencente ao Ministério da Justiça,
-  Direcção-Geral de Reinserção Social, para o quadro de pessoal da ARSLVT, Sub-Região de Saúde de Setúbal, Centro de Saúde
-  de Amora/Corroios
+summary: Transferência da assistente de clínica geral Dr.ª [nome], pertencente ao Ministério da Justiça, Direcção-Geral de
+  Reinserção Social, para o quadro de pessoal da ARSLVT, Sub-Região de Saúde de Setúbal, Centro de Saúde de Amora/Corroios
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +85,6 @@ validation:
 
 # Deliberação n.º 335/2008
 
-Por deliberação de 12/12'07, do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, foi autorizada a transferência, da Assistente de Clínica Geral, Drª Maria de Jesus Matos Vozone, pertencente ao Ministério da Justiça - Direcção-Geral de Reinserção Social para o quadro de pessoal da ARSLVT, Sub-Região de Saúde de Setúbal, Centro de Saúde de Amora/Corroios.
+Por deliberação de 12/12'07, do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, foi autorizada a transferência, da Assistente de Clínica Geral, Drª [nome], pertencente ao Ministério da Justiça - Direcção-Geral de Reinserção Social para o quadro de pessoal da ARSLVT, Sub-Região de Saúde de Setúbal, Centro de Saúde de Amora/Corroios.
 
 16 de Janeiro de 2008. - O Coordenador, Rui António Correia Monteiro.

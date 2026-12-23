@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1979/2000 - AP. - Por deliberação do conselho de administração deste Centro de 10 de Outubro de 2000:
 
-José João Gomes Parente Patrocínio, chefe de serviço de radiologia, da carreira médica hospitalar, do quadro deste Centro, em regime de dedicação exclusiva, de trinta e cinco horas semanais - autorizado a praticar o horário de quarenta e duas horas semanais, em regime de dedicação exclusiva, a partir de 1 de Novembro de 2000, nos termos do n.º 3 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], chefe de serviço de radiologia, da carreira médica hospitalar, do quadro deste Centro, em regime de dedicação exclusiva, de trinta e cinco horas semanais - autorizado a praticar o horário de quarenta e duas horas semanais, em regime de dedicação exclusiva, a partir de 1 de Novembro de 2000, nos termos do n.º 3 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Outubro de 2000. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

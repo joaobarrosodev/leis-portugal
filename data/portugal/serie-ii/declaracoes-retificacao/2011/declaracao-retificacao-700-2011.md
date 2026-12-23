@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,46 +92,6 @@ Por não ter sido publicada, devido a motivos de ordem técnica, no despacho n.�
 
 Síntese curricular
 
-Nome - Maria Adília Folgado Crespo.
-
-Nacionalidade - portuguesa.
-
-Carreira - técnica superior.
-
-Habilitações literárias:
-
-Licenciatura em Gestão e Administração Pública pelo Instituto Superior de Ciências Sociais e Políticas de Lisboa (ISCSP), Universidade Técnica;
-
-Especialização em Recursos Humanos no Instituto Superior de Ciências Sociais e Políticas de Lisboa (ISCSP);
-
-Pós-graduação em Gestão das Entidades Públicas e Autárquicas pelo Instituto Superior de Ciências do Trabalho e da Empresa (ISCTE);
-
-Frequência do mestrado em Gestão de Políticas Públicas no Instituto Superior de Ciências Sociais e Políticas de Lisboa, Universidade Técnica (ISCSP).
-
-Experiência profissional mais relevante:
-
-Coordenadora do Núcleo de Gestão Financeira e Patrimonial, no Instituto de Gestão do Fundo Social Europeu;
-
-Directora do Departamento de Gestão no Instituto dos Museus e Conservação (IMC);
-
-Directora de Serviços Administrativos no Instituto Português de Museus (IPM);
-
-Directora da Unidade de Gestão de Atendimento nos Serviços Centrais no Instituto da Segurança Social (ISS);
-
-Consultora no Secretariado para a Modernização Administrativa;
-
-Técnica superior no mapa de pessoal da Secretaria-Geral do Ministério do Ambiente e do Ordenamento do Território;
-
-Formação profissional:
-
-Frequência de diversos cursos e seminários na área dos recursos humanos, planeamento, modernização administrativa, qualidade, auditoria, contratação pública e gestão orçamental financeira e patrimonial;
-
-Seminário de alta direcção para dirigentes;
-
-Curso de formação pedagógica de formadores;
-
-Formadora na área dos recursos humanos, auditoria, modernização administrativa e organização.
-
-Docente universitária na área dos Recursos Humanos.
+[…]
 
 204560724

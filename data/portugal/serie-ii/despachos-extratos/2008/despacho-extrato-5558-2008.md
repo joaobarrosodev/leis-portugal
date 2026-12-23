@@ -4,7 +4,7 @@ id: pt:dre:2041902:por
 title: Despacho (extracto) n.º 5558/2008
 short_title: null
 summary: Autorizada a passagem ao regime de dedicação exclusiva em 42 horas semanais da assistente graduada da carreira médica
-  de clínica geral, do Centro de Saúde de Mafra, Marília Delgado Paulo Lopes da Costa
+  de clínica geral, do Centro de Saúde de Mafra, [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +93,6 @@ validation:
 
 # Despacho (extracto) n.º 5558/2008
 
-Por despacho da coordenadora da Sub-Região de Saúde de Lisboa, de 4 de Maio de 2007, foi autorizada a passagem ao regime de dedicação exclusiva em 42 horas semanais a Marília Delgado Paulo Lopes da Costa, assistente graduada da carreira médica de clínica geral do quadro de pessoal desta Administração Regional de Saúde - Centro de Saúde de Mafra, nos termos do artigo 24.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, conjugado com o [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por despacho da coordenadora da Sub-Região de Saúde de Lisboa, de 4 de Maio de 2007, foi autorizada a passagem ao regime de dedicação exclusiva em 42 horas semanais a [nome], assistente graduada da carreira médica de clínica geral do quadro de pessoal desta Administração Regional de Saúde - Centro de Saúde de Mafra, nos termos do artigo 24.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, conjugado com o [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 31 de Janeiro de 2008. - A Vogal do Conselho Directivo, Ana Maria Nunes.

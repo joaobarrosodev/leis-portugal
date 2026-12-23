@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,11 +113,11 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, para uma mandato de três anos, o licenciado António Brito da Silva para o cargo de presidente do conselho de administração do Instituto Nacional do Transporte Ferroviário.
+1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, para uma mandato de três anos, o licenciado [nome] para o cargo de presidente do conselho de administração do Instituto Nacional do Transporte Ferroviário.
 
-2 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, para um mandato de três anos, os licenciados Maria Paula Barral Carloto de Castro e Jorge Andrade Martins para o cargo de vogais do mesmo conselho de administração.
+2 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, para um mandato de três anos, os licenciados [nome] para o cargo de vogais do mesmo conselho de administração.
 
-3 - Determinar que, ao abrigo do disposto no artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, conjugado com o n.º 1 do artigo 22.º dos Estatutos do Instituto Nacional do Transporte Ferroviário, aprovados pelo [Decreto-Lei n.º 299-B/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-b-1998-349923), de 29 de Setembro, alterado pelo [Decreto-Lei n.º 270/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2003-466832), de 28 de Outubro, a licenciada Maria Paula Barral Carloto de Castro é requisitada à PORTUCEL - Empresa de Celuloses e Papel de Portugal, S. A.
+3 - Determinar que, ao abrigo do disposto no artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, conjugado com o n.º 1 do artigo 22.º dos Estatutos do Instituto Nacional do Transporte Ferroviário, aprovados pelo [Decreto-Lei n.º 299-B/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-b-1998-349923), de 29 de Setembro, alterado pelo [Decreto-Lei n.º 270/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2003-466832), de 28 de Outubro, a licenciada [nome] é requisitada à PORTUCEL - Empresa de Celuloses e Papel de Portugal, S. A.
 
 4 - Estabelecer que a presente resolução produz efeitos a partir de 2 de Abril de 2004.
 

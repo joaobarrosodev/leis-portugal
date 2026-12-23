@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 785/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 30 de Maio de 2000:
 
-Cidália Maria Infante Fialho Caeiro Mira, Isabel de Jesus Henrique Gaspar Cordeiro, Maria José Ferreira Prates Viegas Saragoça, Maria José Lança Maurício Oliveira e Mercedes do Rosário Fernandes Feiteira Pinheiro Arez, assessoras de Serviço Social do quadro do Centro Regional de Segurança Social do Alentejo - nomeadas, após concurso, assessoras principais de serviço social do mesmo quadro, considerando-se exoneradas dos lugares anteriores a partir da data da aceitação dos novos lugares. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], assessoras de Serviço Social do quadro do Centro Regional de Segurança Social do Alentejo - nomeadas, após concurso, assessoras principais de serviço social do mesmo quadro, considerando-se exoneradas dos lugares anteriores a partir da data da aceitação dos novos lugares. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 6 de Junho de 2000. - O Vogal do Conselho Directivo, Carlos Silva Barbas.

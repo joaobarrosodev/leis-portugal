@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:180330360:por
 title: Portaria n.º 369/2022
 short_title: null
-summary: Louvor e concessão da Medalha de Mérito Militar à Sargento-Ajudante Ana Cristina Antunes Carreira
+summary: Louvor e concessão da Medalha de Mérito Militar à Sargento-Ajudante [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Portaria n.º 369/2022
 
-Louvo, por proposta do diretor-geral da Polícia Judiciária Militar, a 123572-K, Sargento-Ajudante polícia aérea Ana Cristina Antunes Carreira, pela elevada competência profissional e excecionais qualidades pessoais patenteadas ao longo dos últimos dois anos, no desempenho das funções de investigadora, ao serviço da Unidade de Investigação Criminal da Polícia Judiciária Militar (PJM).
+Louvo, por proposta do diretor-geral da Polícia Judiciária Militar, a [número], Sargento-Ajudante polícia aérea [nome], pela elevada competência profissional e excecionais qualidades pessoais patenteadas ao longo dos últimos dois anos, no desempenho das funções de investigadora, ao serviço da Unidade de Investigação Criminal da Polícia Judiciária Militar (PJM).
 
 No âmbito da investigação criminal sempre deu resposta cabal e em tempo às diversas solicitações feitas não só pelo Ministério Público como pela Direção, sendo muito hábil a comunicar as suas ideias e a formular conceitos, denotando excecional competência técnico-profissional para a melhor resolução de situações complexas e perseverança. Revelou perfeito domínio da legislação penal e processual penal, bem como das técnicas de investigação criminal e das táticas policiais, de que é exemplo o estudo efetuado no âmbito do curso de promoção a Sargento-Chefe, relativo à preservação do local do crime na Força Aérea, contribuindo significativamente para a eficiência e prestígio da PJM. Estas características, conjugadas com a sua argúcia, permitiram-lhe atingir um invulgar e extraordinário desempenho, granjeando o apreço dos seus pares, dos superiores hierárquicos e Digníssimos Magistrados do Ministério Público que coadjuvou nas muitas e complexas e melindrosas investigações que levou a efeito. Pela qualidade e quantidade do seu trabalho, realça-se a busca incessante da verdade, alicerçada num saber de experiência feito e em obediência ao estrito cumprimento da lei, atuando de forma independente ou integrada com outros órgãos de polícia criminal, ao abrigo das competências delegadas pela autoridade judiciária, firmando-se como um vetor irrepreensível na consecução da justiça, indissociável do sucesso deste Corpo Superior de Polícia Criminal.
 
-É de toda a justiça reconhecer publicamente as excecionais qualidades e virtudes militares e pessoais que creditam a SAJ Ana Carreira como sendo uma militar de elevada craveira, que pautou sempre a sua atuação pela afirmação constante de elevados dotes de caráter, em que se relevam a lealdade, o espírito de sacrifício e abnegação. Especialmente neste momento em que regressa à Força Aérea, cessando a sua comissão de serviço nesta PJM, longeva de 11 anos, é de inteira justiça reconhecer que esta foi sempre exercida com brio e profissionalismo, e que contribuiu significativamente para o cumprimento da missão da Polícia Judiciária Militar, ao serviço da justiça e no âmbito da Defesa Nacional, sendo merecedora de que os serviços por si prestados sejam considerados como relevantes e muito meritórios.
+É de toda a justiça reconhecer publicamente as excecionais qualidades e virtudes militares e pessoais que creditam a SAJ [nome] como sendo uma militar de elevada craveira, que pautou sempre a sua atuação pela afirmação constante de elevados dotes de caráter, em que se relevam a lealdade, o espírito de sacrifício e abnegação. Especialmente neste momento em que regressa à Força Aérea, cessando a sua comissão de serviço nesta PJM, longeva de 11 anos, é de inteira justiça reconhecer que esta foi sempre exercida com brio e profissionalismo, e que contribuiu significativamente para o cumprimento da missão da Polícia Judiciária Militar, ao serviço da justiça e no âmbito da Defesa Nacional, sendo merecedora de que os serviços por si prestados sejam considerados como relevantes e muito meritórios.
 
-Assim, nos termos da competência que me é conferida nos termos do n.º 2 do artigo 23.º, atento o disposto no artigo 20.º e na alínea d) do artigo 22.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Mérito Militar, 4.ª classe, à 123572-K, Sargento-Ajudante polícia aérea Ana Cristina Antunes Carreira.
+Assim, nos termos da competência que me é conferida nos termos do n.º 2 do artigo 23.º, atento o disposto no artigo 20.º e na alínea d) do artigo 22.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Mérito Militar, 4.ª classe, à [número], Sargento-Ajudante polícia aérea [nome].
 
 3 de março de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

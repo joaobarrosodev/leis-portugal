@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 303/2009
 
-Por ter saído com inexactidão o [Despacho n.º 1109/2009](https://diariodarepublica.pt/dr/detalhe/despacho/1109-2009-3412578), Diário da República, 2.ª série n.º 8 de 13 de Janeiro de 2009, relativo à homologação de contratos de oferta de Escola celebrados ao abrigo do Decreto-Lei 23/2004 de 22 de Junho, referente ao ano de 2007-2008, rectifica-se onde se lê «Carla Isabel Martins» deve ler-se «Carla Isabel Martins Mendes Valentim».
+Por ter saído com inexactidão o [Despacho n.º 1109/2009](https://diariodarepublica.pt/dr/detalhe/despacho/1109-2009-3412578), Diário da República, 2.ª série n.º 8 de 13 de Janeiro de 2009, relativo à homologação de contratos de oferta de Escola celebrados ao abrigo do Decreto-Lei 23/2004 de 22 de Junho, referente ao ano de 2007-2008, rectifica-se onde se lê «[nome]» deve ler-se «[nome]».
 
 27 de Janeiro de 2009. - O Presidente do Conselho Executivo, José Alberto Florêncio Barros.

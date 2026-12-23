@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,15 +154,15 @@ g) Lista completa dos documentos apresentados.
 
 10 - Constituição do júri:
 
-Presidente - Mestre Maria Leonor Alexandre Borges dos Santos Terremoto, professora-adjunta do quadro de pessoal docente do ensino superior politécnico da Universidade do Algarve.
+Presidente - Mestre [nome], professora-adjunta do quadro de pessoal docente do ensino superior politécnico da Universidade do Algarve.
 
 Vogais efectivos:
 
-Doutor António Carlos Pestana Fragoso de Almeida, equiparado a professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
+Doutor [nome], equiparado a professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
 
-Mestre Joaquim Matias Pastagal do Arco, equiparado a professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
+Mestre [nome], equiparado a professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
 
-Vogal suplente - Licenciado Hélder Faustino Raimundo, assistente do 2.º triénio da Escola Superior de Educação da Universidade do Algarve.
+Vogal suplente - Licenciado [nome], assistente do 2.º triénio da Escola Superior de Educação da Universidade do Algarve.
 
 O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 567/2000
 
-Deliberação n.º 567/2000. - Por deliberação de 4 de Abril de 2000 do conselho directivo desta instituição, foi dada sem efeito a nomeação na categoria de auxiliar administrativo, carreira de auxiliar administrativo, de Célia Martins Palma Afonso, nos termos do n.º 2 do artigo 13.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, inserta do Diário da República, 2.ª série, n.º 88, de 13 de Abril de 2000, deliberação n.º 463/2000.
+Deliberação n.º 567/2000. - Por deliberação de 4 de Abril de 2000 do conselho directivo desta instituição, foi dada sem efeito a nomeação na categoria de auxiliar administrativo, carreira de auxiliar administrativo, de [nome], nos termos do n.º 2 do artigo 13.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, inserta do Diário da República, 2.ª série, n.º 88, de 13 de Abril de 2000, deliberação n.º 463/2000.
 
 17 de Abril de 2000. - Pelo Conselho Directivo, o Vogal, Jorge Manuel do Nascimento Botelho.

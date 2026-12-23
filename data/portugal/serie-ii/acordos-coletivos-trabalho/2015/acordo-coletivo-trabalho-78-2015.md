@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ O direito ao repouso é também um direito dos trabalhadores que importa salvagu
 
 As normas relativas à duração do trabalho diário e semanal não integram um regime caracterizado pela sua injuntividade, com exceção do seu limite máximo, estando tais matérias naturalmente vocacionadas para serem objeto de regulamentação coletiva;
 
-Assim, neste contexto e ao abrigo do disposto na alínea b) do n.º 3 do artigo 364.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, é estabelecido o presente Acordo Coletivo de Empregador Público, também designado por ACEP, entre o empregador público, o município de Santo Tirso representado pelo Presidente da Câmara Municipal, Dr. Joaquim Barbosa Ferreira Couto e por parte dos membros do Governo responsáveis pelas áreas das finanças e da Administração Pública pelo Secretário de Estado da Administração Pública, Dr. José Maria Teixeira Leite Martins e o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP, representado pelo Secretário Geral, Sr. José Joaquim Abraão e o Vice-Secretário Geral, Sr. Fernando Gonçalves Fraga, na qualidade de mandatários.
+Assim, neste contexto e ao abrigo do disposto na alínea b) do n.º 3 do artigo 364.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, é estabelecido o presente Acordo Coletivo de Empregador Público, também designado por ACEP, entre o empregador público, o município de Santo Tirso representado pelo Presidente da Câmara Municipal, Dr. Joaquim Barbosa Ferreira Couto e por parte dos membros do Governo responsáveis pelas áreas das finanças e da Administração Pública pelo Secretário de Estado da Administração Pública, Dr. José Maria Teixeira Leite Martins e o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP, representado pelo Secretário Geral, Sr. [nome] e o Vice-Secretário Geral, Sr. [nome], na qualidade de mandatários.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -628,9 +630,9 @@ Pela Associação Sindical:
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-José Joaquim Abraão, Secretário-Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
+[nome], Secretário-Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
 
-Fernando Gonçalves Fraga, Vice-Secretário-Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
+[nome], Vice-Secretário-Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
 
 Depositado em 28 de setembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 76/2015, a fls. 44 do Livro n.º 1.
 

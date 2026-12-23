@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2028/2004 - AP. - Por deliberação de 16 de Setembro de 2004 da comissão instaladora do Hospital do Litoral Alentejano:
 
-Lina Maria da Costa Alves Redondo, assistente de ginecologia/obstetrícia, colocada no Centro Hospitalar de Torres Vedras em regime de contrato administrativo de provimento - nomeada definitivamente, após concurso, assistente de ginecologia/obstetrícia do quadro de pessoal do Hospital do Conde de Bracial, produzindo a posse efeitos à data do início de funções. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de ginecologia/obstetrícia, colocada no Centro Hospitalar de Torres Vedras em regime de contrato administrativo de provimento - nomeada definitivamente, após concurso, assistente de ginecologia/obstetrícia do quadro de pessoal do Hospital do Conde de Bracial, produzindo a posse efeitos à data do início de funções. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 22 de Setembro de 2004. - O Presidente da Comissão Instaladora, Luís Duarte.

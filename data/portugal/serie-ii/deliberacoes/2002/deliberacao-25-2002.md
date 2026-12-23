@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 25/2002
 
-Deliberação n.º 25/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED), na sua sessão de 18 de Outubro de 2001 (acta n.º 42/CA/2001), analisando o parecer GJC/413, de 1 de Setembro de 2001, da Comissão de Avaliação de Transferências, relativo ao pedido de transferência da Farmácia Sírius, sita na Rua de Fialho de Almeida, 38-A, freguesia de São Sebastião da Pedreira, concelho de Lisboa, distrito de Lisboa, formulado em 22 de Novembro de 1999, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, delibera indeferir o pedido de transferência da Farmácia Sírius para a Avenida das Nações Unidas, freguesia de Carnide/Telheiras, concelho de Lisboa, distrito de Lisboa, ao abrigo do n.º 16.º, n.os 1, 4 e 6, da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, na medida em que o local proposto dista apenas 490 m à farmácia mais próxima, o que contraria o disposto na parte final do n.º 2.º, n.º 1, alínea b), da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+Deliberação n.º 25/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED), na sua sessão de 18 de Outubro de 2001 (acta n.º 42/CA/2001), analisando o parecer GJC/413, de 1 de Setembro de 2001, da Comissão de Avaliação de Transferências, relativo ao pedido de transferência da Farmácia Sírius, sita na Rua [morada], freguesia de São Sebastião da Pedreira, concelho de Lisboa, distrito de Lisboa, formulado em 22 de Novembro de 1999, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, delibera indeferir o pedido de transferência da Farmácia Sírius para a Avenida das Nações Unidas, freguesia de Carnide/Telheiras, concelho de Lisboa, distrito de Lisboa, ao abrigo do n.º 16.º, n.os 1, 4 e 6, da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, na medida em que o local proposto dista apenas 490 m à farmácia mais próxima, o que contraria o disposto na parte final do n.º 2.º, n.º 1, alínea b), da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
 16 de Novembro de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

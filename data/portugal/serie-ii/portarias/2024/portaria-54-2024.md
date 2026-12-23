@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,63 +128,63 @@ Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.�
 
 Medalha da Defesa Nacional de 1.ª Classe
 
-General PILAV João Guilherme Rosado Cartaxo Alves.
+General PILAV [nome].
 
-Brigadeiro-General ENGAER João Rui Ramos Nogueira.
+Brigadeiro-General ENGAER [nome].
 
-Coronel JUR Fernando Vitório Frazão.
+Coronel JUR [nome].
 
-Coronel NAV Carlos Jorge Ramos Páscoa.
+Coronel NAV [nome].
 
-Coronel ENGAER Rui Miguel Morais de Magalhães.
+Coronel ENGAER [nome].
 
-Coronel ENGINF José Manuel António Gorgulho.
+Coronel ENGINF [nome].
 
-Coronel ENGAER Teresa Maria Bettencourt Cabral.
+Coronel ENGAER [nome].
 
-Coronel ADMAER Paulo Jorge Ferreira Moutinho.
+Coronel ADMAER [nome].
 
-Coronel JUR Nuno Alberto Rodrigues Dias Costa.
+Coronel JUR [nome].
 
 Medalha da Defesa Nacional de 2.ª Classe
 
-Tenente-Coronel ENGAER Carlos Alberto Lopes Ramos Batalha.
+Tenente-Coronel ENGAER [nome].
 
-Tenente-Coronel ADMAER Ricardo Rogado Salvador Pinheiro Veloso.
+Tenente-Coronel ADMAER [nome].
 
-Tenente-Coronel ENGEL António Pedro Ribeiro Boaventura e Silva.
+Tenente-Coronel ENGEL [nome].
 
-Tenente-Coronel PILAV Paulo Jorge Pereira Martins.
+Tenente-Coronel PILAV [nome].
 
-Tenente-Coronel ENGAER Diogo Xufre de Sousa Duarte.
+Tenente-Coronel ENGAER [nome].
 
-Tenente-Coronel ENGEL Nuno Miguel Rodrigues de Freitas.
+Tenente-Coronel ENGEL [nome].
 
-Major PILAV Miguel Ângelo Paulo Pousa.
+Major PILAV [nome].
 
-Major ENGEL Francisco Miguel Rodrigues Machado.
+Major ENGEL [nome].
 
-Major ENGEL Renato Isaías Aponte Vieira.
+Major ENGEL [nome].
 
 Medalha da Defesa Nacional de 3.ª Classe
 
-Capitão TMMA Paulo Fernando Fonseca Costa.
+Capitão TMMA [nome].
 
-Capitão ENGAER João Carlos dos Santos Campos.
+Capitão ENGAER [nome].
 
-Capitão ENGAER Rafael Pais de Oliveira dos Santos Fernandes Basto.
+Capitão ENGAER [nome].
 
-Capitão ENGEL Miguel Bernardo Saraiva da Fonseca.
+Capitão ENGEL [nome].
 
-Tenente ENGEL Tiago Manuel Silva Diegues.
+Tenente ENGEL [nome].
 
-Sargento-Mor MELECA Filipe da Fonseca Jorge.
+Sargento-Mor MELECA [nome].
 
 Medalha da Defesa Nacional de 4.ª Classe
 
-Sargento-Ajudante MARME Jorge Manuel Carneiro Lima.
+Sargento-Ajudante MARME [nome].
 
-Sargento-Ajudante MELECA Hugo Manuel Marcelino Coelho.
+Sargento-Ajudante MELECA [nome].
 
 22 de dezembro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

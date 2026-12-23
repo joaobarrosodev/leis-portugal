@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ Regulamento n.º 32/2003. - Normas relativas à operação de aeronaves em regim
 
 Nos termos do artigo 10.º do Regulamento (CEE) n.º 2407/92, do Conselho, de 23 de Julho de 1992, as transportadoras aéreas comunitárias que utilizem aeronaves em regime de contrato de locação devem obter das respectivas autoridades aeronáuticas a aprovação prévia da operação, devendo as condições para a aprovação fazer parte integrante do contrato de locação entre as partes. Nos termos do regulamento comunitário as autoridades aeronáuticas não podem aprovar contratos de locação com tripulação (wet lease) celebrados por transportadoras aéreas comunitárias se não forem cumpridas normas de segurança equivalentes às nacionalmente exigidas para a obtenção de um certificado de operador aéreo.
 
-Desta forma, o presente regulamento visa fixar as condições de aprovação pelo Instituto Nacional de Aviação Civil da operação de aeronaves com recurso a contratos de locação, adoptando as normas e práticas internacionais relativas a esta matéria emanadas da Organização da Aviação Civil Internacional (anexo 8 - Airworthiness, parte II, parágrafo 4.2) e melhor explicitadas nos documentos emitidos pela mesma Organização (doc. 8335-NA/879 - Manual of Procedures for Operation Inspection, Certification and Continued Surveillance, capítulo 10 - "Lease, Charter and Interchange Operations"; doc. 9626 - Manual on the Regulation of International Air Transport; doc. 9642-NA/941 - Continuing Airworthiness Manual, Part VII - International Leasing Arrangements; e doc. 9587 - Policy and Guidance Material on the Economic Regulation of International Air Transport), bem como os requisitos técnicos e procedimentos administrativos da JAA (JAR-OPS 1.165 e 3.165).
+Desta forma, o presente regulamento visa fixar as condições de aprovação pelo Instituto Nacional de Aviação Civil da operação de aeronaves com recurso a contratos de locação, adoptando as normas e práticas internacionais relativas a esta matéria emanadas da Organização da Aviação Civil Internacional (anexo 8 - [nome], parte II, parágrafo 4.2) e melhor explicitadas nos documentos emitidos pela mesma Organização (doc. 8335-NA/879 - Manual of Procedures for Operation Inspection, Certification and Continued Surveillance, capítulo 10 - "Lease, Charter and Interchange Operations"; doc. 9626 - Manual on the Regulation of International Air Transport; doc. 9642-NA/941 - [nome], Part VII - International Leasing Arrangements; e doc. 9587 - Policy and Guidance Material on the Economic Regulation of International Air Transport), bem como os requisitos técnicos e procedimentos administrativos da JAA (JAR-OPS 1.165 e 3.165).
 
 O regulamento foi submetido a consulta pública.
 

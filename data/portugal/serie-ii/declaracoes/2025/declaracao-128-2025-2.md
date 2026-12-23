@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -906,7 +908,7 @@ Lista do património classificado e respetivas zonas especiais de proteção
 | Imóvel de Interesse Público | Igreja de Nossa Senhora da Assunção (matriz de Torrão) | Arquitetura religiosa | Igreja | [Decreto n.º 22736](https://diariodarepublica.pt/dr/detalhe/decreto/22736-1933-318709), DG, 1.ª série, n.º 140, de 24-06-1933 | ZP |  |
 | Imóvel de Interesse Público | Igreja de Santiago | Arquitetura religiosa | Igreja | [Decreto n.º 45/93](https://diariodarepublica.pt/dr/detalhe/decreto/45-1993-552318), DR, 1.ª série-B, n.º 280, de 30-11-1993 | ZP |  |
 | Imóvel de Interesse Público | Igreja do Convento dos Frades | Arquitetura religiosa | Igreja | [Decreto n.º 43073](https://diariodarepublica.pt/dr/detalhe/decreto/43073-1960-501847), DG, 1.ª série, n.º 162, de 14-07-1960 | ZEP: Portaria de 28-06-1961, publicada no DG, 2.ª série, n.º 159, de 8-07-1961, que também delimita a zona non aedificandi |  |
-| Imóvel de Interesse Público | Capela de São Bartolomeu (corpo da Igreja do Senhor dos Mártires e capelas do séc. XIII e de Maria Resende) | Arquitetura religiosa | Igreja | [Decreto n.º 28/82](https://diariodarepublica.pt/dr/detalhe/decreto/28-1982-600294), DR, 1.ª série, n.º 47, de 26-02-1982 | ZP |  |
+| Imóvel de Interesse Público | Capela de São Bartolomeu (corpo da Igreja do Senhor dos Mártires e capelas do séc. XIII e de [nome]) | Arquitetura religiosa | Igreja | [Decreto n.º 28/82](https://diariodarepublica.pt/dr/detalhe/decreto/28-1982-600294), DR, 1.ª série, n.º 47, de 26-02-1982 | ZP |  |
 | Imóvel de Interesse Público | Igreja do Espírito Santo (atualmente Museu Municipal Pedro Nunes) | Arquitetura religiosa | Igreja | [Decreto n.º 45/93](https://diariodarepublica.pt/dr/detalhe/decreto/45-1993-552318), DR, 1.ª série-B, n.º 280, de 30-11-1993 | ZP |  |
 | Imóvel de Interesse Público | Pelourinho de Alcácer do Sal | Arquitetura civil | Pelourinho | Decreto n.º 23 122, DG, 1.ª série, n.º 231, de 11-10-1933 | ZP |  |
 | Monumento de Interesse Público | Igreja de Santa Susana (paroquial de Santa Susana) | Arquitetura religiosa | Igreja | Portaria n.º 106/2014, DR, 2.ª série, n.º 30, de 12-02-2014 | Artigo 2.º da Portaria n.º 106/2014 |  |
@@ -1145,7 +1147,7 @@ iv) Plano Rodoviário Nacional (PRN), aprovado pelo [Decreto-Lei n.º 222/98](ht
 
 v) Plano Nacional da Água (PNA), aprovado pelo [Decreto-Lei n.º 76/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2016-75701996), de 9 de novembro;
 
-vi) Plano de Gestão da Região Hidrográfica do Sado e Mira (PGRHSM), aprovado pela [Resolução do Conselho de Ministros n.º 52/2016](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/52-2016-75367887), de 20 de setembro, retificado através da [Declaração de Retificação n.º 22-B/2016](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/22-b-2016-75774110), de 18 de novembro;
+vi) Plano de Gestão da Região Hidrográfica do [nome] (PGRHSM), aprovado pela [Resolução do Conselho de Ministros n.º 52/2016](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/52-2016-75367887), de 20 de setembro, retificado através da [Declaração de Retificação n.º 22-B/2016](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/22-b-2016-75774110), de 18 de novembro;
 
 vii) Plano Regional de Ordenamento Florestal do Alentejo Litoral (PROFAL), aprovado pelo [Decreto Regulamentar n.º 39/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/39-2007-520217), de 5 de abril;
 
@@ -1175,7 +1177,7 @@ vi) (Revogado.)
 
 vii) Plano de Pormenor dos Brejos da Carregueira, aprovado através do [Aviso n.º 12598/2012](https://diariodarepublica.pt/dr/detalhe/aviso/12598-2012-1898033), de 20 de setembro;
 
-viii) Plano de Pormenor do Pego do Altar, aprovado através do [Aviso n.º 13505/2015](https://diariodarepublica.pt/dr/detalhe/aviso/13505-2015-71049460), de 19 de novembro.
+viii) Plano de Pormenor do [nome], aprovado através do [Aviso n.º 13505/2015](https://diariodarepublica.pt/dr/detalhe/aviso/13505-2015-71049460), de 19 de novembro.
 
 2 - O PDMAS é compatível e conforme com os programas e planos de âmbito nacional e regional referidos nas alíneas a) e b) do número anterior.
 
@@ -1191,7 +1193,7 @@ a) Plano de Urbanização do Bairro do Crespo, aprovado através da Declaração
 
 b) Plano de Pormenor da Fonte da Talha, publicado no Diário da República, 2.ª série, n.º 35, de 11 de fevereiro de 1992, registado com o n.º 04.15.01.00/02-91, de 23 de outubro;
 
-c) Plano de Pormenor do Bairro do Olival Queimado, aprovado através de Declaração de 17.02.1992, publicado no Diário da República, 2.ª série, n.º 85, de 10 de abril de 1992, registado com o n.º 04.15.01.00/02-92, de 31 de janeiro;
+c) Plano de Pormenor do Bairro do Olival Queimado, aprovado através de Declaração de 17.02.1992, publicado no Diário da República, 2.ª série, n.º 85, de 10 de abril de 1992, registado com o n.º [número], de 31 de janeiro;
 
 d) Plano de Pormenor da Área Adjacente à Igreja de Santo António, publicado no Diário da República, 2.ª série, n.º 142, de 23 de junho de 1992, registado com o n.º 04.15.01.01/02-91, de 11 de março de 1992;
 
@@ -1235,7 +1237,7 @@ i3) Os cursos de águas não navegáveis e não flutuáveis e respetivas margens
 
 ii) Albufeiras de águas públicas e respetivas zonas de proteção:
 
-ii1) Albufeira do Pego do Altar, classificada como albufeira de água pública de utilização livre, através da Portaria n.º 522/2009, de 15 de maio;
+ii1) Albufeira do [nome], classificada como albufeira de água pública de utilização livre, através da Portaria n.º 522/2009, de 15 de maio;
 
 ii2) Albufeira de Vale de Gaio, classificada como albufeira de água pública de utilização livre, através da Portaria n.º 522/2009, de 15 de maio;
 
@@ -1381,7 +1383,7 @@ i) Corredores ecológicos das linhas de água - leito do curso de água e uma fa
 
 ii) Albufeiras;
 
-iii) Zonas de proteção ambiental associada à Albufeira de Pego do Altar;
+iii) Zonas de proteção ambiental associada à Albufeira de [nome];
 
 iv) Habitats da Rede Natura 2000 não incluídos nas áreas nucleares;
 
@@ -1429,7 +1431,7 @@ h) Armazenamento de pesticidas e de adubos orgânicos ou químicos, bem como de 
 
 4 - Nas áreas referidas no número anterior, os atos e atividades previstos no n.º 1 do artigo 8.º do [Decreto-Lei n.º 140/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1999-531828), de 24 de abril, na sua redação atual, dependem de parecer favorável do Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF) ou da Comissão de coordenação e desenvolvimento regional territorialmente competente.
 
-5 - Nas zonas de proteção ambiental associadas à Albufeira de Pego do Altar, e para além do número anterior, são interditas as atividades recreativas, exceto de recreio passivo, passeio a pé, a cavalo ou bicicleta, desde que em trilhos e caminhos existentes e sinalizados, bem como quaisquer outras atividades suscetíveis de prejudicar a vegetação natural, a tranquilidade e as condições de reprodução, alimentação ou abrigo, da fauna selvagem.
+5 - Nas zonas de proteção ambiental associadas à Albufeira de [nome], e para além do número anterior, são interditas as atividades recreativas, exceto de recreio passivo, passeio a pé, a cavalo ou bicicleta, desde que em trilhos e caminhos existentes e sinalizados, bem como quaisquer outras atividades suscetíveis de prejudicar a vegetação natural, a tranquilidade e as condições de reprodução, alimentação ou abrigo, da fauna selvagem.
 
 6 - Nas zonas referidas no número anterior, carecem de autorização das entidades públicas competentes, os seguintes atos e atividades:
 
@@ -2371,7 +2373,7 @@ iii) A altura máxima da fachada é 6,5 m;
 
 iv) São admitidas caves nos termos e condições do artigo 35.º
 
-2 - As disposições vinculativas dos particulares em matéria de usos e ações admissíveis no solo rústico decorrentes do Plano de Ordenamento da Reserva Natural do Estuário do Sado, do Plano de Ordenamento da Albufeira do Pego do Altar e do Plano de Ordenamento da Albufeira de Vale do Gaio, estão vertidas na regulamentação das respetivas categorias de espaço.
+2 - As disposições vinculativas dos particulares em matéria de usos e ações admissíveis no solo rústico decorrentes do Plano de Ordenamento da Reserva Natural do Estuário do Sado, do Plano de Ordenamento da Albufeira do [nome] e do Plano de Ordenamento da Albufeira de Vale do Gaio, estão vertidas na regulamentação das respetivas categorias de espaço.
 
 3 - Excetuam-se da aplicação do índice de utilização do solo definido no n.º 1, alínea a), subalínea ii), as estufas que cumulativamente cumpram as seguintes condições:
 
@@ -2765,7 +2767,7 @@ ii) As construções de apoio às atividades florestais, agrícolas e pecuárias
 
 iii) A atividade industrial de primeira transformação de produtos agrícolas, pecuários e florestais;
 
-iv) Os ETI, nas tipologias de estabelecimentos hoteleiros, TH, TER e parques de campismo e de caravanismo;
+iv) [nome], nas tipologias de estabelecimentos hoteleiros, TH, TER e parques de campismo e de caravanismo;
 
 v) A caça;
 
@@ -3975,7 +3977,7 @@ A presente versão do Regulamento do PDMAS entra em vigor no dia seguinte ao da 
 | Imóvel de Interesse Público | Igreja de Nossa Senhora da Assunção (matriz de Torrão) | Arquitetura religiosa | Igreja | [Decreto n.º 22736](https://diariodarepublica.pt/dr/detalhe/decreto/22736-1933-318709), DG, 1.ª série, n.º 140, de 24-06-1933 | ZP |
 | Imóvel de Interesse Público | Igreja de Santiago | Arquitetura religiosa | Igreja | [Decreto n.º 45/93](https://diariodarepublica.pt/dr/detalhe/decreto/45-1993-552318), DR, 1.ª série-B, n.º 280, de 30-11-1993 | ZP |
 | Imóvel de Interesse Público | Igreja do Convento dos Frades | Arquitetura religiosa | Igreja | [Decreto n.º 43073](https://diariodarepublica.pt/dr/detalhe/decreto/43073-1960-501847), DG, 1.ª série, n.º 162, de 14-07-1960 | ZEP: Portaria de 28-06-1961, publicada no DG, 2.ª série, n.º 159, de 8-07-1961, que também delimita a zona non aedificandi |
-| Imóvel de Interesse Público | Capela de São Bartolomeu (corpo da Igreja do Senhor dos Mártires e capelas do séc. XIII e de Maria Resende) | Arquitetura religiosa | Igreja | [Decreto n.º 28/82](https://diariodarepublica.pt/dr/detalhe/decreto/28-1982-600294), DR, 1.ª série, n.º 47, de 26-02-1982 | ZP |
+| Imóvel de Interesse Público | Capela de São Bartolomeu (corpo da Igreja do Senhor dos Mártires e capelas do séc. XIII e de [nome]) | Arquitetura religiosa | Igreja | [Decreto n.º 28/82](https://diariodarepublica.pt/dr/detalhe/decreto/28-1982-600294), DR, 1.ª série, n.º 47, de 26-02-1982 | ZP |
 | Imóvel de Interesse Público | Igreja do Espírito Santo (atualmente Museu Municipal Pedro Nunes) | Arquitetura religiosa | Igreja | [Decreto n.º 45/93](https://diariodarepublica.pt/dr/detalhe/decreto/45-1993-552318), DR, 1.ª série-B, n.º 280, de 30-11-1993 | ZP |
 | Imóvel de Interesse Público | Pelourinho de Alcácer do Sal | Arquitetura civil | Pelourinho | Decreto n.º 23 122, DG, 1.ª série, n.º 231, de 11-10-1933 | ZP |
 | Monumento de Interesse Público | Igreja de Santa Susana (paroquial de Santa Susana) | Arquitetura religiosa | Igreja | Portaria n.º 106/2014, DR, 2.ª série, n.º 30, de 12-02-2014 | Artigo 2.º da Portaria n.º 106/2014 |

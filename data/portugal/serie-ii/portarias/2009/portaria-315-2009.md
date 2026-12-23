@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por portaria de 30 de Setembro de 2008 de S.Exa. o general Chefe do Estado-Maior do Exército, ingressaram no Quadro Permanente da Arma de engenharia e foram promovidos ao posto de alferes e tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Tenente aluno 08284900, Luís Filipe Marques dos Santos Conceição - 14,13
+Tenente aluno [número], [nome] - 14,13
 
-Tenente aluno 09063901, José Pedro Pais de Oliveira Fernandes Basto - 14,03
+Tenente aluno [número], [nome] - 14,03
 
-Tenente aluno 19527999, Nuno Fernando Ramos Hingá Fernandes - 13,17
+Tenente aluno [número], [nome] - 13,17
 
 Contam a antiguidade no posto de Alferes desde 01 de Outubro de 2006.
 

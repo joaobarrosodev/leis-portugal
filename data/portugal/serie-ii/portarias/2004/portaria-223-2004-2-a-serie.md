@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 223/2004 (2.ª série)
 
-Portaria n.º 223/2004 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos das disposições conjugadas dos artigos 233.º, n.os 1 e 2, 236.º e 237.º, n.º 1, todos do Código de Justiça Militar vigente, aprovado pelo [Decreto-Lei n.º 141/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1977-139922), de 9 de Abril, para a titularidade do cargo de juiz vogal do Tribunal Militar Territorial de Coimbra, o tenente-coronel QTS RES (NIM 17526368) Cesário Alves Rocha, do NP da Brigada Ligeira de Intervenção, em regime de acumulação de funções com as que vem desempenhando do antecedente naquela Brigada, onde se mantém colocado.
+Portaria n.º 223/2004 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos das disposições conjugadas dos artigos 233.º, n.os 1 e 2, 236.º e 237.º, n.º 1, todos do Código de Justiça Militar vigente, aprovado pelo [Decreto-Lei n.º 141/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1977-139922), de 9 de Abril, para a titularidade do cargo de juiz vogal do Tribunal Militar Territorial de Coimbra, o tenente-coronel QTS RES (NIM [número]) [nome], do NP da Brigada Ligeira de Intervenção, em regime de acumulação de funções com as que vem desempenhando do antecedente naquela Brigada, onde se mantém colocado.
 
 Inicia a comissão de serviço em 1 de Fevereiro e termina-a em 13 de Setembro de 2004, por força da entrada em vigor, em 14 de Setembro de 2004, da [Lei n.º 100/2003](https://diariodarepublica.pt/dr/detalhe/lei/100-2003-446475), de 15 de Novembro (diploma que aprova o novo Código de Justiça Militar - que vigorará também desde 14 de Setembro de 2004 - e revoga a legislação existente sobre a matéria), da [Lei n.º 101/2003](https://diariodarepublica.pt/dr/detalhe/lei/101-2003-446374), de 15 de Novembro (diploma que aprova o Estatuto dos Juízes Militares e dos Assessores Militares do Ministério Público), e da [Lei n.º 105/2003](https://diariodarepublica.pt/dr/detalhe/lei/105-2003-429400), de 10 de Dezembro [quarta alteração e republicação da [Lei n.º 3/99](https://diariodarepublica.pt/dr/detalhe/lei/3-1999-196220), de 13 de Janeiro (Lei da Organização e Funcionamento dos Tribunais Judiciais)].
 

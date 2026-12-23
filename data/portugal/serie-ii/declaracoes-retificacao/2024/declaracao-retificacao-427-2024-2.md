@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 44, de 1 de março de 2024, o aviso infra indicado, retifica-se o mesmo nos seguintes termos:
 
-[Aviso n.º 4630/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/4630-2024-853982571), "Manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de dedicação exclusiva, do Doutor João Manuel Ferreira Pita Batista Pina, como professor auxiliar." No paragrafo único, onde se lê:
+[Aviso n.º 4630/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/4630-2024-853982571), "Manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de dedicação exclusiva, do Doutor [nome], como professor auxiliar." No paragrafo único, onde se lê:
 
-"Por despacho exarado a 09/02/2024, pelo Reitor da Universidade de Coimbra, Prof. Doutor Amílcar Celta Falcão Ramos Ferreira, proferido no uso da sua competência própria, foi autorizada, a partir de 15/01/2024, a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, do Doutor João Manuel Ferreira Pita Batista Pina, como Professor Auxiliar, em regime de dedicação exclusiva, do mapa de pessoal da Universidade de Coimbra, para o exercício de funções na Faculdade de Ciências e Tecnologia, nos termos do artigo 25.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto. (Não carece de verificação do Tribunal de Contas.)"
+"Por despacho exarado a 09/02/2024, pelo Reitor da Universidade de Coimbra, Prof. Doutor Amílcar Celta Falcão Ramos Ferreira, proferido no uso da sua competência própria, foi autorizada, a partir de 15/01/2024, a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, do Doutor [nome], como Professor Auxiliar, em regime de dedicação exclusiva, do mapa de pessoal da Universidade de Coimbra, para o exercício de funções na Faculdade de Ciências e Tecnologia, nos termos do artigo 25.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto. (Não carece de verificação do Tribunal de Contas.)"
 
 deve ler-se:
 
-"Por despacho exarado a 09/02/2024, pelo reitor da Universidade de Coimbra, Prof. Doutor Amílcar Celta Falcão Ramos Ferreira, proferido no uso da sua competência própria, foi autorizada, a partir de 15/01/2024, a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, do Doutor João Manuel Ferreira Pita Batista Pina, como professor auxiliar, em regime de dedicação exclusiva, do mapa de pessoal da Universidade de Coimbra, para o exercício de funções na Faculdade de Ciências e Tecnologia, nos termos do artigo 25.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto. (Não carece de verificação do Tribunal de Contas.)"
+"Por despacho exarado a 09/02/2024, pelo reitor da Universidade de Coimbra, Prof. Doutor Amílcar Celta Falcão Ramos Ferreira, proferido no uso da sua competência própria, foi autorizada, a partir de 15/01/2024, a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, do Doutor [nome], como professor auxiliar, em regime de dedicação exclusiva, do mapa de pessoal da Universidade de Coimbra, para o exercício de funções na Faculdade de Ciências e Tecnologia, nos termos do artigo 25.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto. (Não carece de verificação do Tribunal de Contas.)"
 
 17 de maio de 2024. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena da Silva Matos.
 

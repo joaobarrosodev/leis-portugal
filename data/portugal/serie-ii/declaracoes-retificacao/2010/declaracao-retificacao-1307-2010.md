@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1307/2010
 
-Por ter havido lapso na publicação do aviso (extracto) n.º 13032/2010 no Diário da República, 2.ª série, n.º 125, de 30 de Junho de 2010, rectifica-se que onde se lê «42. Lia Vanessa de Sá Leal (...) 16,8000 (...) ponto 1» deve ler-se «42 - Lia Vanessa de Sá Leal (...) 17,3333 (...) n.º 1».
+Por ter havido lapso na publicação do aviso (extracto) n.º 13032/2010 no Diário da República, 2.ª série, n.º 125, de 30 de Junho de 2010, rectifica-se que onde se lê «42. [nome] (...) 16,8000 (...) ponto 1» deve ler-se «42 - [nome] (...) 17,3333 (...) n.º 1».
 
 30 de Junho de 2010. - O Presidente do Conselho de Administração, António Luís Trindade Sousa e Lobo Ferreira.
 

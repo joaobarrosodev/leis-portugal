@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 686/2024/2
 
-Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 4753/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/4753-2024-863399876), no Diário da República, 2.ª série, n.º 85, de 2 de maio de 2024, referente à autorização do contrato de trabalho em funções públicas a termo resolutivo certo do assistente técnico Miguel Carvalho Leitão para o Instituto Politécnico de Santarém, procede-se à sua retificação, nos seguintes termos:
+Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 4753/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/4753-2024-863399876), no Diário da República, 2.ª série, n.º 85, de 2 de maio de 2024, referente à autorização do contrato de trabalho em funções públicas a termo resolutivo certo do assistente técnico [nome] para o Instituto Politécnico de Santarém, procede-se à sua retificação, nos seguintes termos:
 
 Onde se lê:
 

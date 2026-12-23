@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1366/2006
 
-Por despacho de 11 de Setembro de 2006 do director desta Faculdade, proferido por delegação, foi concedida equiparação a bolseiro fora do País ao Doutor Álvaro Jerónimo Leal Machado de Aguiar, professor catedrático, no período de 6 a 10 de Outubro de 2006.
+Por despacho de 11 de Setembro de 2006 do director desta Faculdade, proferido por delegação, foi concedida equiparação a bolseiro fora do País ao Doutor [nome], professor catedrático, no período de 6 a 10 de Outubro de 2006.
 
 13 de Setembro de 2006. - Pelo Secretário, (Assinatura ilegível.)

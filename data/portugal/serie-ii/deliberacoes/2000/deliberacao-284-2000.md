@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 284/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 29 de Fevereiro de 2000:
 
-Almerinda de Jesus Mangerona Janeiro Meira, Ana Isabel Pinto Alcario Lavaredas, António Carlos Ribeiro Borges, António José Damásio Lopes, Cidália de Lurdes Cordeiro Gonçalves Cortes, Deolinda de Jesus Martinho Santos Reis, Deolinda de Jesus Gomes Salgado Ramos, Elvira Maria Baptista Barrocas, Francisco Maria Amendoeira, Francisco Machuco Carrasco, Isabel Maria Garção Cesário, Jacinta Maria Silva Costa Barbado, Joaquim Henrique Fonte Santa Alegria, Joaquim Manuel Varela Pereira, José Agostinho Ferro Gonçalves, José António Caeiro Piteira, José Carlos Militão Lavadinho, José David Ventura Pestana, José Rosa Santos, Luís Manuel Silva Fernandes, Luísa Maria Figueiredo Videira, Manuel José Ferro, Manuel Mendes Velez, Margarida Isabel Vaz Rato Cruz Martins, Margarida Maria Rita Carvalho Carvão Trindade, Maria Adélia Feio Pereira Viola, Maria Amélia Chagas Mendonça Cambeta, Maria Antónia Barreiros Macau Leitão Pãozinho, Maria Antónia Calca Penedo Sagaço, Maria Celeste Zambujo Godinho, Maria da Conceição Espadinha Neto Alves, Maria da Conceição Esteves Silva Patrício, Maria de Fátima Belo Dourado, Maria Fernanda Fernandes, Maria Isabel Santos Galandim Paixão, Maria Joana Beringel Fragoso Paulino, Maria Joana Faz-Bulha Pé-Leve Loureiro, Maria José Carvalho Venes Baptista, Maria José Guerreiro Honrado, Maria José Martins Bugia Barradas, Maria Nazaré Borga Lino, Maria Piedade Batista Carvalho Narciso, Maria Teresa Fernandes Camejo Pereira, Maria Teresa Lopes Costa Saboeiro Sousa Rovisco, Maria Teresa Silva Soares Carvalho Simões, Mariana Coelho Rodrigues Semedo Santos e Natália Paixão Lopes Garcia, assistentes administrativos do quadro do Centro Regional de Segurança Social do Alentejo - nomeados, após concurso, assistentes administrativos principais do mesmo quadro, considerando-se exonerados dos lugares anteriores a partir da aceitação dos novos lugares. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativos do quadro do Centro Regional de Segurança Social do Alentejo - nomeados, após concurso, assistentes administrativos principais do mesmo quadro, considerando-se exonerados dos lugares anteriores a partir da aceitação dos novos lugares. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 10 de Março de 2000. - O Vogal do Conselho Directivo, Carlos Silva Barbas.

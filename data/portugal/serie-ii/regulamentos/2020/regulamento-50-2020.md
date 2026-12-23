@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -302,11 +304,11 @@ Para o acesso ao "Transporte Solidário", os candidatos deverão entregar os ele
 
 1 - O Serviço de Transporte Solidário disponibiliza o transporte dos utentes aos seguintes serviços clínicos:
 
-a) Centro Hospitalar de Lisboa Central (S. José, Capuchos, Santa Marta e D. Estefânia);
+a) Centro Hospitalar de Lisboa Central (S. José, Capuchos, Santa Marta e [nome]);
 
 b) Centros de Saúde (Unidades de Saúde Familiar Oriente, Monte Pedral e Alameda);
 
-c) Unidades Locais de Saúde da Santa Casa da Misericórdia (Domingos Barreiros);
+c) Unidades Locais de Saúde da Santa Casa da Misericórdia ([nome]);
 
 d) Centros de Diagnóstico localizados na Freguesia do Beato e outros que se encontrem na rota diária habitual do transporte solidário;
 

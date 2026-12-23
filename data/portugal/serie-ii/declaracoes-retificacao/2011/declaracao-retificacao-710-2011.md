@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,63 +91,63 @@ Por meu despacho de 30 de Março de 2011, foi alterado o júri do procedimento c
 
 Ref. 1.2
 
-Presidente: Maria Joana Sardinha Soldador, directora de Serviços de Apoio à Gestão.
+Presidente: [nome], directora de Serviços de Apoio à Gestão.
 
-1.º vogal efectivo: Rui Manuel Costa dos Santos, técnico superior que substitui a presidente nas suas faltas e impedimentos.
+1.º vogal efectivo: [nome], técnico superior que substitui a presidente nas suas faltas e impedimentos.
 
-2.º vogal efectivo: Maria Isabel da Silva Alves Carvalho, técnica superior.
+2.º vogal efectivo: [nome], técnica superior.
 
-1.º vogal suplente: Cristina Isabel Amaro Mestre Revez, técnica superior.
+1.º vogal suplente: [nome], técnica superior.
 
-2.º vogal suplente: Ana Paula Carvalho Oliveira Serrano Faria Marques, técnica superior.
+2.º vogal suplente: [nome], técnica superior.
 
 Ref. 2.1
 
-Presidente: Maria Eduarda Abrunhosa da Silva Caridade, técnica superior.
+Presidente: [nome], técnica superior.
 
-1.º vogal efectivo: Marta Maria dos Reis Pires, técnica superior que substitui a presidente nas suas faltas e impedimentos.
+1.º vogal efectivo: [nome], técnica superior que substitui a presidente nas suas faltas e impedimentos.
 
-2.º vogal efectivo: Maria da Luz Veneno Santos, técnica superior.
+2.º vogal efectivo: [nome], técnica superior.
 
-1.º vogal suplente: Rui Manuel Costa dos Santos, técnico superior.
+1.º vogal suplente: [nome], técnico superior.
 
-2.º vogal suplente: Ana Paula Carvalho Oliveira Serrano Faria Marques, técnica superior.
+2.º vogal suplente: [nome], técnica superior.
 
 Ref. 2.2
 
-Presidente: Ana Paula Carvalho Oliveira Serrano Faria Marques, técnica superior.
+Presidente: [nome], técnica superior.
 
-1.º vogal efectivo: Maria Eduarda Abrunhosa da Silva Caridade, técnica superior que substitui a presidente nas suas faltas e impedimentos.
+1.º vogal efectivo: [nome], técnica superior que substitui a presidente nas suas faltas e impedimentos.
 
-2.º vogal efectivo: Maria da Luz Veneno Santos, técnica superior.
+2.º vogal efectivo: [nome], técnica superior.
 
-1.º vogal suplente: Marta Maria dos Reis Pires, técnica superior.
+1.º vogal suplente: [nome], técnica superior.
 
-2.º vogal suplente: Rui Manuel Costa dos Santos, técnico superior.
+2.º vogal suplente: [nome], técnico superior.
 
 Ref. 2.3
 
-Presidente: Marta Maria dos Reis Pires, técnica superior.
+Presidente: [nome], técnica superior.
 
-1.º vogal efectivo: Ana Paula Carvalho Oliveira Serrano Faria Marques, técnica superior que substitui a presidente nas suas faltas e impedimentos.
+1.º vogal efectivo: [nome], técnica superior que substitui a presidente nas suas faltas e impedimentos.
 
-2.º vogal efectivo: Maria Eduarda Abrunhosa da Silva Caridade, técnica superior.
+2.º vogal efectivo: [nome], técnica superior.
 
-1.º vogal suplente: Rui Manuel Costa dos Santos, técnico superior.
+1.º vogal suplente: [nome], técnico superior.
 
-2.º vogal suplente: Maria da Luz Veneno Santos, técnica superior.
+2.º vogal suplente: [nome], técnica superior.
 
 Ref. 3
 
-Presidente: Rui Manuel Costa dos Santos, técnico superior.
+Presidente: [nome], técnico superior.
 
-1.º vogal efectivo: Maria Isabel da Silva Alves Carvalho, técnico superior que substitui o presidente nas suas faltas e impedimentos.
+1.º vogal efectivo: [nome], técnico superior que substitui o presidente nas suas faltas e impedimentos.
 
-2.º vogal efectivo: Leonilde Maria Borralho Rijo, técnica superior.
+2.º vogal efectivo: [nome], técnica superior.
 
-1.º vogal suplente: Maria João Barata, técnica superior.
+1.º vogal suplente: [nome], técnica superior.
 
-2.º vogal suplente: Marta Maria dos Reis Pires, técnica superior.
+2.º vogal suplente: [nome], técnica superior.
 
 5 de Abril de 2011. - O Inspector-Geral do Trabalho, José Luís Forte.
 

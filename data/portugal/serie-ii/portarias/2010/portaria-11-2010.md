@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2260030:por
 title: Portaria n.º 11/2010
 short_title: null
-summary: Promoção ao posto de coronel de José Domingos Bruno Vitorino da GNR
+summary: Promoção ao posto de coronel de [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 11/2010
 
-Manda o Governo, pelo Ministro da Administração Interna, ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, promover por escolha ao posto de coronel, em conformidade com o previsto na alínea f) do artigo 198.º do mesmo Estatuto, o tenente-coronel de cavalaria (1840045) José Domingos Bruno Vitorino (do quadro da Guarda Nacional Republicana), a contar de 22 de Julho de 2007, de acordo com o n.º 2 do artigo 125.º do EMGNR, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos no novo posto, em consequência de vaga resultante da passagem à situação de reserva do coronel de infantaria (1770317) Adérito Ferreira Araújo.
+Manda o Governo, pelo Ministro da Administração Interna, ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, promover por escolha ao posto de coronel, em conformidade com o previsto na alínea f) do artigo 198.º do mesmo Estatuto, o tenente-coronel de cavalaria ([número]) [nome] (do quadro da Guarda Nacional Republicana), a contar de 22 de Julho de 2007, de acordo com o n.º 2 do artigo 125.º do EMGNR, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos no novo posto, em consequência de vaga resultante da passagem à situação de reserva do coronel de infantaria ([número]) [nome].
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e quadro à esquerda do coronel de cavalaria (1840043) Armindo da Costa Caio.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e quadro à esquerda do coronel de cavalaria ([número]) [nome].
 
 28 de Dezembro de 2009. - O Ministro da Administração Interna, Rui Carlos Pereira.
 

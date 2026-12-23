@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ Deliberação n.º 1442/2001 - AP. - Por deliberação de 15 de Junho de 2001 do
 
 Centro de Saúde de Góis:
 
-Alexandre José Ramos Vieira.
+[nome].
 
-Fátima de Jesus Neves.
+[nome].
 
-Maria Cristina Machado Cera.
+[nome].
 
-Vítor de Jesus Marques.
+[nome].
 
-Maria Celeste dos Santos Morais.
+[nome].
 
-Sandra Maria Fernandes Ribeiro Amaro.
+[nome].
 
 (Não carece de fiscalização do Tribunal de Contas.)
 

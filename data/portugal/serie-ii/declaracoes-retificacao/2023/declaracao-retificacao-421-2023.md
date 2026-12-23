@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 43, de 1 de fevereiro de 2023, a [Declaração de Retificação n.º 162/2023](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/162-2023-208013184), retifica-se que onde se lê:
 
-«Carlos Alberto Martinho Marques Neves»
+«[nome]»
 
 deve ler-se:
 
-«Carlos Alberto Matinho Marques Neves»
+«[nome]»
 
 19 de maio de 2023. - O Vice-Presidente do Instituto Politécnico de Lisboa, Prof. Doutor Manuel Matos.
 

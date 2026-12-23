@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -196,7 +198,7 @@ Nota. - V. anexo 3, 3.3, 4, 4.3, 5P-2.
 
 A circulação far-se-á nos dois sentidos;
 
-Estacionamento proibido desde entroncamento com o Bairro João Chagas 2 até entroncamento com a Rua do Dr. Edmundo Curvelo e frente à Praça de Touros em ambos os sentidos;
+Estacionamento proibido desde entroncamento com o Bairro [morada] até entroncamento com a Rua do Dr. Edmundo Curvelo e frente à Praça de Touros em ambos os sentidos;
 
 Permitido em lugares definidos e previamente marcados.
 

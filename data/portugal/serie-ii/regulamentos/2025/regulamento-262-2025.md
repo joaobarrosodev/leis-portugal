@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ PDM em solo urbano, e encontra-se delimitada na planta de síntese do mesmo.
 
 ###### Artigo 4.º — Caracterização da Zona de Atividades Económicas
 
-1 - A Zona de Atividades Económicas de Vila Nova da Baronia situa-se na freguesia de Vila Nova da Baronia, sito Estrada Nacional 383, concelho de Alvito.
+1 - A Zona de Atividades Económicas de Vila Nova da Baronia situa-se na freguesia de Vila Nova da Baronia, sito Estrada [morada], concelho de Alvito.
 
 2 - A Zona de Atividades Económicas de Vila Nova da Baronia é constituída até 14 lotes, conforme descrito no Projeto de Operações de Loteamento da referida Zona.
 

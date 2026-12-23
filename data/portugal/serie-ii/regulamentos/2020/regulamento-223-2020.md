@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:130166257:por
 title: Regulamento n.º 223/2020
 short_title: null
-summary: Regulamento da Biblioteca Municipal de Elvas Dr.ª Elsa Grilo
+summary: Regulamento da Biblioteca Municipal de Elvas Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ validation:
 
 # Regulamento n.º 223/2020
 
-Dr. Carlos Alexandre Henriques Saldanha, Diretor do Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 8 de abril de 2019.
+Dr. [nome], Diretor do Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 8 de abril de 2019.
 
-Torna público que, a Assembleia Municipal de Elvas, em sua sessão ordinária de 28 de fevereiro de 2020, aprovou o Regulamento da Biblioteca Municipal de Elvas "Dr.ª Elsa Grilo", oportunamente aprovado em reunião de Câmara Municipal realizada no dia 26 de fevereiro de 2020 e para os efeitos legais é feita a presente publicação do referido regulamento.
+Torna público que, a Assembleia Municipal de Elvas, em sua sessão ordinária de 28 de fevereiro de 2020, aprovou o Regulamento da Biblioteca Municipal de Elvas "Dr.ª [nome]", oportunamente aprovado em reunião de Câmara Municipal realizada no dia 26 de fevereiro de 2020 e para os efeitos legais é feita a presente publicação do referido regulamento.
 
 28 de fevereiro de 2020. - O Diretor de Departamento, Dr. Carlos Alexandre Henriques Saldanha.
 
-Regulamento da Biblioteca Municipal de Elvas "Dr.ª Elsa Grilo"
+Regulamento da Biblioteca Municipal de Elvas "Dr.ª [nome]"
 
 Nota justificativa
 
-A Biblioteca Municipal de Elvas "Dr.ª Elsa Grilo" foi inaugurada no dia 10 de junho de 1880, integrada nas comemorações então realizadas do tricentenário da morte de Luís de Camões, após vinte anos de esforços levados a cabo por uma comissão aprovada e constituída para o efeito em reunião de Câmara em 31 de outubro de 1860. Em 2005, após verificação da falta de espaço e condições do espaço existente, a Câmara Municipal celebrou um Contrato-Programa com o Instituto Português do Livro e das Bibliotecas para integração na Rede Nacional de Bibliotecas de Leitura Pública e consequente ampliação e remodelação do espaço, do mobiliário, dos equipamentos informáticos e aumento dos fundos documentais. Este espaço remodelado e melhorado abrirá ao público em outubro de 2007.
+A Biblioteca Municipal de Elvas "Dr.ª [nome]" foi inaugurada no dia 10 de junho de 1880, integrada nas comemorações então realizadas do tricentenário da morte de Luís de Camões, após vinte anos de esforços levados a cabo por uma comissão aprovada e constituída para o efeito em reunião de Câmara em 31 de outubro de 1860. Em 2005, após verificação da falta de espaço e condições do espaço existente, a Câmara Municipal celebrou um Contrato-Programa com o Instituto Português do Livro e das Bibliotecas para integração na Rede Nacional de Bibliotecas de Leitura Pública e consequente ampliação e remodelação do espaço, do mobiliário, dos equipamentos informáticos e aumento dos fundos documentais. Este espaço remodelado e melhorado abrirá ao público em outubro de 2007.
 
 As bibliotecas são, no contexto emergente da sociedade da informação e do conhecimento, importantes polos de interesse na vida social, cultural e educativa das suas comunidades de intervenção.
 
@@ -118,7 +120,7 @@ A biblioteca vai assegurar aos utilizadores, além do fundo bibliográfico dispo
 
 O presente regulamento pretende ser um instrumento regulador da atividade desta Biblioteca Municipal que se encontra integrada na Rede Nacional de Bibliotecas de Leitura Pública, com base no contrato-programa celebrado entre o Instituto Português do Livro e das Bibliotecas e a Câmara Municipal de Elvas.
 
-Regulamento da Biblioteca Municipal de Elvas "Dr.ª Elsa Grilo"
+Regulamento da Biblioteca Municipal de Elvas "Dr.ª [nome]"
 
 ### CAPÍTULO I — Disposições Gerais
 
@@ -130,7 +132,7 @@ O presente regulamento é elaborado ao abrigo e nos termos do disposto no artigo
 
 ###### Artigo 2.º — Definição
 
-A Biblioteca Municipal de Elvas "Dr.ª Elsa Grilo" adiante designada por BMELV é um serviço público de natureza informativa, educativa e cultural da Câmara Municipal de Elvas, regendo-se o seu funcionamento pelas normas definidas no presente regulamento.
+A Biblioteca Municipal de Elvas "Dr.ª [nome]" adiante designada por BMELV é um serviço público de natureza informativa, educativa e cultural da Câmara Municipal de Elvas, regendo-se o seu funcionamento pelas normas definidas no presente regulamento.
 
 ###### Artigo 3.º — Objetivos Gerais
 

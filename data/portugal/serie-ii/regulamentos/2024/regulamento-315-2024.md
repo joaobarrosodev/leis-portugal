@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ O presente regulamento destina-se as seguintes unidades económicas do concelho 
 
 A Divisão de Turismo contacta e informa os agentes locais com enquadramento na campanha.
 
-Cada agente económico interessado em participar na campanha, deverá remeter a documentação solicitada das seguintes formas: Presencialmente na Divisão de Turismo - Antigo Quartel das Esquadras N.º 8 - Almeida, por via CTT com o seguinte endereço: Câmara Municipal de Almeida, Praça da Liberdade, 6350-130 Almeida ou por via email turismo.almeida@cm-almeida.pt
+Cada agente económico interessado em participar na campanha, deverá remeter a documentação solicitada das seguintes formas: Presencialmente na Divisão de Turismo - Antigo Quartel das Esquadras N.º 8 - Almeida, por via CTT com o seguinte endereço: Câmara Municipal de Almeida, Praça da Liberdade, 6350-130 Almeida ou por via email [número]
 
 A participação na campanha será gratuita.
 

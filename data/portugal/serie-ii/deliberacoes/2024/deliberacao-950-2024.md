@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:873052471:por
 title: Deliberação n.º 950/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Ana Sofia Rodrigues Vaz no cargo de chefe da Divisão de Investimento do Litoral,
-  da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe da Divisão de Investimento do Litoral, da Comissão
+  de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 07/03/2024, deliberou:
 
-1 - Nomear em regime de substituição Ana Sofia Rodrigues Vaz, no cargo de Chefe da Divisão de Investimento do Litoral.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe da Divisão de Investimento do Litoral.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,48 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Ana Sofia Rodrigues Vaz; Data de nascimento: [data]; Naturalidade: Coimbra.
-
-2 - Habilitações literárias:
-
-Licenciatura em Engenharia Agronómica, concluída em 2007, na Escola Superior Agrária de Santarém;
-
-Pós-Graduação em Gestão Empresarial, concluída em 2012, no Instituto Superior de Contabilidade e Administração de Coimbra;
-
-3 - Experiência profissional:
-
-Desde 01 de janeiro de 2023, desempenha funções de Chefe de Divisão de Investimento de Coimbra, na DRAP Centro;
-
-De 16 setembro 2016 até 31 dezembro de 2022 desempenho funções como Técnico
-
-Superior na Divisão de Investimento de Coimbra, na Direção Regional de Agricultura e Pescas do Centro (DRAP Centro);
-
-De janeiro de 2016 a 15 de setembro de 2016, desempenho funções como Técnico Superior na Direção de Serviços de Investimento, na DRAP LVT;
-
-De janeiro de 2013 a julho de 2015, desempenhou funções como Diretora Técnica na empresa Inproplant - Investigação e Propagação de Plantas, em Coimbra;
-
-De setembro de 2009 até dezembro de 2012 desempenho funções como Técnico Superior na Direção de Serviços de Investimento, na Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo (DRAP LVT);
-
-De dezembro de 2008 até setembro de 2009 desempenhou funções de Formadora, no Instituto de Emprego e Formação Profissional, em Santarém;
-
-De junho de 2008 até setembro de 2008 desempenhou funções de Técnica de Laboratório de Micropropagação de Plantas, em Vivai Piante Battistini - Itália;
-
-De novembro de 2007 até junho de 2008 desempenhou funções de Técnica de Laboratório de Micropropagação de Plantas, na Escola Superior Agrária de Santarém;
-
-4 - Formação profissional:
-
-Mentoranda, a frequentar Programa de Mentoria para a Inovação e Liderança - INA.
-
-Curso de Formação Profissional em Liderança e motivação de equipas;
-
-Ação de formação profissional - O Código dos Contratos Públicos;
-
-Ações de formação da responsabilidade do IFAP: Análise de pedidos de pagamento no âmbito do PRODER/PDR 2020; iSIP - Atualização do Parcelário; VITIS - por e-learning;
-
-Certificado de Aptidão Pedagógica (CAP);
-
-Publicações em “PDR2020 - Investimento de Jovens Agricultores na Beira Litoral” - Estação Vitivinícola da Bairrada; “O Investimento No Sector Agrícola: A Realidade De Projetos De PAM” - Universidade da Beira Interior; Investimentos e subsídios na agricultura no âmbito do PDR 2020 - Escola Superior Agrária de Coimbra; Sessão de esclarecimentos APOIOS PDR2020 - em Tábua; Seminário sobre o Futuro do Olival de Galega em Portugal: “A micropropagação na produção de plantas de “Galega Vulgar” Estudo económico”; II Colóquio das Sementes e Viveiros: “A micropropagação e a produção em larga escala: desafios e limitações”.
+[…]
 
 317753081

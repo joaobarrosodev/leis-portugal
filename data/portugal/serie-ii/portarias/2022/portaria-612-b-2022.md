@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ A responsabilidade direta pela operacionalização dessas iniciativas pertence a
 
 Para tanto, ao abrigo do n.º 2 do artigo 3.º da [Portaria n.º 193/2021](https://diariodarepublica.pt/dr/detalhe/portaria/193-2021-171362456), de 15 de setembro, do n.º 1 do artigo 166.º da [Lei n.º 75-B/2020](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), de 31 de dezembro, do artigo 58.º da Lei de Enquadramento Orçamental, aprovada em anexo à [Lei n.º 151/2015](https://diariodarepublica.pt/dr/detalhe/lei/151-2015-70262477), de 11 de setembro, e dos despachos do Ministro das Finanças de 13 de maio e de 1 de junho de 2022, bem como do despacho do Ministro da Economia e do Mar de 19 de maio de 2022, foi autorizada a celebração de um contrato de empréstimo entre a Direção-Geral do Tesouro e Finanças e o IAPMEI, I. P., ao qual compete dotar financeiramente o referido Fundo de Capitalização e Resiliência.
 
-Importa, agora, autorizar o IAPMEI, I. P., a assumir os respetivos encargos plurianuais por um período temporal em conformidade com o quadro cronológico previsto no «Recovery and Resilience Facility Loan Agreement», celebrado entre o Estado Português e a Comissão Europeia.
+Importa, agora, autorizar o IAPMEI, I. P., a assumir os respetivos encargos plurianuais por um período temporal em conformidade com o quadro cronológico previsto no «Recovery and [nome]», celebrado entre o Estado Português e a Comissão Europeia.
 
 Assim:
 

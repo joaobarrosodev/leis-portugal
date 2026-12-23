@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3464526:por
 title: Declaração de Rectificação n.º 627/2011
 short_title: null
-summary: Projecto de Regulamento da Concessão de Pesca Desportiva da Albufeira de Póvoa e Meadas, na Ribeira de Nisa
+summary: Projecto de Regulamento da Concessão de Pesca Desportiva da Albufeira de [nome], na Ribeira de Nisa
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 627/2011
 
-Para os devidos efeitos se torna público que, por lapso, o edital n.º 265/2011, relativo ao Projecto de Regulamento da Concessão de Pesca Desportiva da Albufeira de Póvoa e Meadas, na Ribeira de Nisa, publicado no Diário da República, 2.ª série n.º 53, de 16 de Março de 2011, saiu com a seguinte inexactidão: onde se lê «por unanimidade» deve ler-se «por maioria».
+Para os devidos efeitos se torna público que, por lapso, o edital n.º 265/2011, relativo ao Projecto de Regulamento da Concessão de Pesca Desportiva da Albufeira de [nome], na Ribeira de Nisa, publicado no Diário da República, 2.ª série n.º 53, de 16 de Março de 2011, saiu com a seguinte inexactidão: onde se lê «por unanimidade» deve ler-se «por maioria».
 
 17 de Março de 2011. - O Presidente da Câmara, Dr. António Manuel Grincho Ribeiro.
 

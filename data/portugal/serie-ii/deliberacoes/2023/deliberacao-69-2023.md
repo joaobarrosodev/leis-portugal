@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,17 +92,17 @@ validation:
 
 Para conhecimento dos interessados torna-se pública a lista unitária de ordenação final devidamente homologada por de Deliberação do Conselho de Administração da Unidade Local de Saúde do Nordeste, E. P. E., de 02 de Junho de 2022, do procedimento concursal comum conducente para a ocupação de três postos de trabalho, na categoria de Enfermeiro Gestor, da carreira especial de enfermagem e da carreira de enfermagem da Unidade Local de Saúde do Nordeste, E. P. E., aberto pelo [Aviso n.º 13754/2022](https://diariodarepublica.pt/dr/detalhe/aviso/13754-2022-185897617), de 11 de junho, publicado no DR, 2.ª série, n.º 132, página 306, de 02 de junho, com referência D - Área do doente critico, serviços de urgência, e serviços de medicina intensiva e blocos operatórios:
 
-1.º Norberto Aníbal Pires da Silva - 17,60 valores
+1.º [nome] - 17,60 valores
 
-2.º Luísa Maria Moura Nunes - 15,60 valores
+2.º [nome] - 15,60 valores
 
-3.º Fernanda Cristina Ramos Morgado Cruz - 15,20 valores
+3.º [nome] - 15,20 valores
 
-4.º Maria de Fátima Pereira Santos Domingues - 13,50 valores
+4.º [nome] - 13,50 valores
 
-5.º Ângela Sofia Silva Fernandes - 12,80 valores
+5.º [nome] - 12,80 valores
 
-6.º Carina Alexandra Salvador Ferreira - 11,00 valores
+6.º [nome] - 11,00 valores
 
 2 de janeiro de 2023. - O Presidente do Conselho de Administração, Dr. Carlos Alberto Vaz.
 

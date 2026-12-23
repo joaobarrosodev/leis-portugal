@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ validation:
 
 ###### Artigo único
 
-1 - Manda o Almirante Chefe do Estado-Maior da Armada, promover ao posto de aspirante a oficial os cadetes do curso "ALM Leotte do Rêgo" que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, a contar de 9 de setembro de 2013, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141) de 28 de agosto de 1986:
+1 - Manda o Almirante Chefe do Estado-Maior da Armada, promover ao posto de aspirante a oficial os cadetes do curso "[nome]" que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, a contar de 9 de setembro de 2013, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141) de 28 de agosto de 1986:
 
 Médicos Navais:
 
-27009 Fernando Miguel Mendes Gonçalves Vinhais Guedes.
+[número] [nome].
 
-27109 Joana dos Santos Cardoso.
+[número] [nome].
 
 2 - Estes cadetes, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe, produzindo efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos da alínea a) do n.º 7 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, ficando colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

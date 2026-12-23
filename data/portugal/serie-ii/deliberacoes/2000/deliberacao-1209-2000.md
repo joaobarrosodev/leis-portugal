@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ Deliberação n.º 1209/2000. - Por deliberação de 21 de Setembro de 2000 do c
 
 Após cumprimento do Código do Procedimento Administrativo, audiência oral dos candidatos, foi homologada a lista de classificação final do concurso interno geral de provimento para um lugar vago na categoria de assistente de anatomia patológica do quadro de pessoal deste Hospital:
 
-1.º José Fortunato Silva Vieira - 18,8 valores.
+1.º [nome] - 18,8 valores.
 
-2.º Carla Ester Santos Silva - 16 valores.
+2.º [nome] - 16 valores.
 
 Da presente lista cabe recurso, nos termos dos n.os 35 e 35.1 da secção VII da [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785), de 26 de Janeiro.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,9 +87,9 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde da Cova da Beira, E. P. E., de 22 de julho de 2025 e, após conclusão do procedimento concursal comum para ocupação de dois postos de trabalho na categoria de farmacêutico assessor, da carreira farmacêutica, foi autorizada a celebração de contrato individual de trabalho sem termo, com efeitos a 9 de janeiro de 2026 com:
 
-Dr. Manuel Augusto Nunes Vicente Passos Morgado, 2.ª posição, nível 41;
+Dr. [nome], 2.ª posição, nível 41;
 
-Dra. Sandra Cristina Guardado Antunes Rolo Passos Morgado, 1.ª posição, nível 38.
+Dra. [nome], 1.ª posição, nível 38.
 
 18 de fevereiro de 2026. - O Presidente do Conselho de Administração, Prof. Doutor João Pedro Marques Gomes.
 

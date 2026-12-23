@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -256,7 +258,7 @@ As regras de incidência e valores das taxas devidas pela utilização de instal
 
 ###### Artigo 8.º — Procedimentos Administrativos
 
-1 - Os pedidos de alagem/descida de embarcações pela plataforma, bem como a acostagem no cais de acabamentos, serão apresentados por escrito para o endereço estaleirosazurara@docapesca.pt,
+1 - Os pedidos de alagem/descida de embarcações pela plataforma, bem como a acostagem no cais de acabamentos, serão apresentados por escrito para o endereço [número],
 
 pelas empresas sedeadas nos ECRNA, dentro do horário normal de exploração.
 

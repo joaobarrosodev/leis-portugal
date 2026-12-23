@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 502/2003 - AP. - Por deliberação do conselho de administração da Administração Regional do Centro de 7 de Março de 2003, por delegação:
 
-Ricardo Sérgio Carmo Patrício - contratado, em regime de contrato de trabalho a termo certo, pelo período de três meses, com a categoria de auxiliar de apoio e vigilância, para o Centro de Saúde de Viseu n.º 3, com efeitos a partir de 13 de Março de 2003.
+[nome] - contratado, em regime de contrato de trabalho a termo certo, pelo período de três meses, com a categoria de auxiliar de apoio e vigilância, para o Centro de Saúde de Viseu n.º 3, com efeitos a partir de 13 de Março de 2003.
 
 7 de Abril de 2003. - O Coordenador, José Manuel Henriques Mota de Faria.

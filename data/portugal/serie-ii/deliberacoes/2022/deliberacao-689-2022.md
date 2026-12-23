@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:184687809:por
 title: Deliberação n.º 689/2022
 short_title: null
-summary: Nomeação da responsável regional do Plano das Demências, Dr.ª Maria Cristina de Castro Brito Ramos Paz de Amorim
+summary: Nomeação da responsável regional do Plano das Demências, Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 O [Despacho n.º 5988/2018](https://diariodarepublica.pt/dr/detalhe/despacho/5988-2018-115533450), de 19 de junho, veio aprovar a Estratégia da Saúde na Área das Demências, prevendo um Plano Nacional da Saúde para as Demências composto por Planos Regionais da Saúde para as Demências. Por outro lado, o [Despacho n.º 12761/2021](https://diariodarepublica.pt/dr/detalhe/despacho/12761-2021-176724079), de 29 de dezembro, aprovou os Planos Regionais da Saúde para as Demências, elaborados por cada uma das cinco Administrações Regionais de Saúde, I. P.
 
-Neste sentido, o Conselho Diretivo, por deliberação de 25 de fevereiro de 2022, decide nomear como Responsável Regional do Plano das Demências, a Senhora Dr.ª Maria Cristina de Castro Brito Ramos Paz de Amorim.
+Neste sentido, o Conselho Diretivo, por deliberação de 25 de fevereiro de 2022, decide nomear como Responsável Regional do Plano das Demências, a Senhora Dr.ª [nome].
 
 A designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições do Plano das Demências, conforme resulta da Nota Curricular publicada em anexo.
 
@@ -105,21 +107,7 @@ A presente deliberação produz efeitos a 8 de fevereiro de 2022.
 
 Nota curricular
 
-Maria Cristina de Castro Brito Ramos Paz de Amorim, natural do Porto, onde nasceu a 10/02/1964, realizou toda a sua formação académica em instituições da cidade, tendo-se licenciado em Medicina em 1987, pelo ICBAS.
-
-Realizou o Internato Geral no Hospital de St. António no Porto (1988-1989) e o Internato Complementar de Psiquiatria no Hospital de S. Marcos em Braga. É, desde janeiro de 1994, Assistente Hospitalar de Psiquiatria, e desde janeiro de 1995, Especialista em Psiquiatria pela Ordem dos Médicos.
-
-Exerceu a sua atividade como Assistente Hospitalar de Psiquiatria no Hospital de S. Marcos entre 1994 e maio de 2002, tendo realizado consultas desta especialidade nos Centros de Saúde de Guimarães e de Vila Nova de Famalicão. Também neste período, e em conjunto com o Dr. Bessa Peixoto, implementou a criação da Consulta de Comportamentos Suicidários, que realizou até a saída desta unidade hospitalar. É sócia fundadora da SPS (Sociedade Portuguesa de Suicidologia).
-
-Em 1995 iniciou a sua formação em intervenção sistêmica e familiar pela Sociedade Portuguesa de Terapia Familiar, que veio a concluir em 2005.
-
-É, desde janeiro de 2002, possuidora do grau de Assistente Hospitalar Graduada, que obteve em concurso público de habilitação ao referido grau da Carreira Médica Hospitalar.
-
-De junho de 2002 a janeiro de 2007 esteve colocada no Centro Regional de Alcoologia do Norte.
-
-Colabora, desde 2008, com o ICBAS, como docente convidada para as aulas práticas da unidade curricular de Psiquiatria e Saúde Mental do Mestrado Integrado em Medicina.
-
-Desde fevereiro 2007 pertence ao quadro médico do Hospital de Magalhães Lemos, estando colocada no Serviço de Psicogeriatria, sendo que desde setembro de 2020, exerce funções de Responsável de Serviço.
+[…]
 
 30/05/2022. - A Vice-Presidente do Conselho Diretivo, Maria Clara Castro.
 

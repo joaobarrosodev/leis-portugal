@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 521/2002 - AP. - Por deliberação de 18 de Janeiro de 2002 do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência:
 
-Libânia do Carmo Simões, enfermeira do quadro de pessoal dos Hospitais da Universidade de Coimbra - autorizada a cessação do regime de acumulação de funções, na Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, CAT de Pombal, com efeitos a 31 de Janeiro de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira do quadro de pessoal dos Hospitais da Universidade de Coimbra - autorizada a cessação do regime de acumulação de funções, na Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, [nome], com efeitos a 31 de Janeiro de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 25 de Janeiro de 2002. - A Presidente da Direcção Regional do Centro, Maria da Luz Vaz Patto.

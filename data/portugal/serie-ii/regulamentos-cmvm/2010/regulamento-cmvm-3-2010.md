@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -161,7 +163,7 @@ A adesão a um código de conduta e ou deontológico de uma associação profiss
 
 É desenvolvida a regulamentação em matéria de registo prévio de consultores para investimento e analistas financeiros na CMVM. As associações que os representam deverão comunicar a sua existência à CMVM. Com este dever de comunicação estimula-se a estruturação e implementação de modelos de auto-regulação que possam promover a qualidade das recomendações produzidas pelos analistas financeiros nacionais e recomendações de investimento produzidas pelos consultores nacionais. Neste modelo de auto-regulação compete às associações, designadamente, zelar pelo cumprimento por parte dos seus membros, do respectivo código de conduta e ou deontológico. Compete-lhes igualmente garantir que estes mantêm os seus conhecimentos profissionais actualizados, sem prejuízo dos poderes da CMVM em matéria de fiscalização e sancionamento.
 
-No que respeita à certificação da qualificação profissional cria-se um regime tão harmonizado quanto possível para as pessoas que exerçam actividades de consultoria para investimento e análise financeira. No caso dos serviços financeiros, a certificação profissional existe na maioria das jurisdições. Estas exigências são, muito frequentemente, concretizadas pelas associações profissionais através de sistemas de formação e exame. De acordo com o regime agora aprovado, os analistas financeiros e os consultores autónomos deverão possuir um diploma emitido por uma das entidades certificadoras de prestígio internacionalmente reconhecido, como é o caso do CFA Institute, da European Federation of Financial Analysts Societies ou da Association of Certified International Investment Analysts. Reconhece-se, porém, que outros cursos de formação e ou exames igualmente poderão permitir atingir o desiderato pretendido, razão pela qual fica consagrada essa outra via de acesso às qualificações mínimas indispensáveis para o exercício das actividades objecto deste acto regulatório.
+No que respeita à certificação da qualificação profissional cria-se um regime tão harmonizado quanto possível para as pessoas que exerçam actividades de consultoria para investimento e análise financeira. No caso dos serviços financeiros, a certificação profissional existe na maioria das jurisdições. Estas exigências são, muito frequentemente, concretizadas pelas associações profissionais através de sistemas de formação e exame. De acordo com o regime agora aprovado, os analistas financeiros e os consultores autónomos deverão possuir um diploma emitido por uma das entidades certificadoras de prestígio internacionalmente reconhecido, como é o caso do [nome], da European Federation of [nome] ou da Association of Certified International [nome]. Reconhece-se, porém, que outros cursos de formação e ou exames igualmente poderão permitir atingir o desiderato pretendido, razão pela qual fica consagrada essa outra via de acesso às qualificações mínimas indispensáveis para o exercício das actividades objecto deste acto regulatório.
 
 O presente regulamento foi objecto de consulta pública. Assim, ao abrigo do disposto no artigo 12.º-A, na alínea d) do n.º 1 do artigo 318.º, o artigo 320.º e no n.º 1 do artigo 369.º do Código dos Valores Mobiliários, o Conselho Directivo da CMVM, ouvida a Associação Portuguesa de Analistas Financeiros (APAF) e a Associação Portuguesa de Fundos de Investimento, Pensões e Patrimónios (APFIPP), aprovou as seguintes alterações ao [Regulamento da CMVM n.º 2/2007](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2007-1883420):
 
@@ -223,13 +225,13 @@ Qualificação Profissional
 
 a) diploma emitido por uma das seguintes entidades:
 
-i) CFA Institute;
+i) [nome];
 
-ii) European Federation of Financial Analysts Societies; ou
+ii) European Federation of [nome]; ou
 
-iii) Association of Certified International Investment Analysts;
+iii) Association of Certified International [nome];
 
-b) certificado comprovativo de aproveitamento em curso curricular de mestrado com acreditação CFA Partners.
+b) certificado comprovativo de aproveitamento em curso curricular de mestrado com acreditação [nome].
 
 c) certificado comprovativo de aproveitamento em curso ou exame considerados pela CMVM, após análise do respectivo conteúdo curricular e grau de exigência, como equivalentes ao nível de qualificação daqueles diplomas.
 
@@ -627,13 +629,13 @@ d) Condenada em processo de contra-ordenação intentado pela CMVM, Banco de Por
 
 a) Diploma emitido por uma das seguintes entidades:
 
-i) CFA Institute;
+i) [nome];
 
-ii) European Federation of Financial Analysts Societies; ou
+ii) European Federation of [nome]; ou
 
-iii) Association of Certified International Investment Analysts;
+iii) Association of Certified International [nome];
 
-b) Certificado comprovativo de aproveitamento em curso curricular de mestrado com acreditação CFA Partners.
+b) Certificado comprovativo de aproveitamento em curso curricular de mestrado com acreditação [nome].
 
 c) Certificado comprovativo de aproveitamento em curso ou exame considerados pela CMVM, após análise do respectivo conteúdo curricular e grau de exigência, como equivalentes ao nível de qualificação daqueles diplomas.
 

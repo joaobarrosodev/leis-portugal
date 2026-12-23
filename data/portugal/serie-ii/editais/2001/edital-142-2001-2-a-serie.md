@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,16 +142,16 @@ Presidente - Prof. Doutor José Bayolo Pacheco de Amorim, presidente do Institut
 
 Vogais:
 
-Prof. Doutor José Manuel Pinto Paixão, professor catedrático da Universidade de Lisboa.
+Prof. [nome], professor catedrático da Universidade de Lisboa.
 
-Prof. Doutor Joaquim João de Alarcão Júdice, professor catedrático da Universidade de Coimbra.
+Prof. [nome], professor catedrático da Universidade de Coimbra.
 
-Prof.ª Doutora Helena Maria Mamede Albuquerque, professora auxiliar da Universidade de Coimbra.
+Prof.ª [nome], professora auxiliar da Universidade de Coimbra.
 
-Professor-coordenador José Manuel Borges Henriques Faria Paixão, da Escola Superior de Gestão de Tomar do Instituto Politécnico de Tomar.
+Professor-coordenador [nome], da Escola Superior de Gestão de Tomar do Instituto Politécnico de Tomar.
 
-Professor-coordenador Luís Miguel Merca Fernandes, da Escola Superior de Tecnologia de Tomar do Instituto Politécnico de Tomar.
+Professor-coordenador [nome], da Escola Superior de Tecnologia de Tomar do Instituto Politécnico de Tomar.
 
-7 - O presidente será substituído nos seus impedimentos pelo vogal professor-coordenador José Manuel Borges Henriques Faria Paixão, da Escola Superior de Gestão de Tomar do Instituto Politécnico de Tomar.
+7 - O presidente será substituído nos seus impedimentos pelo vogal professor-coordenador [nome], da Escola Superior de Gestão de Tomar do Instituto Politécnico de Tomar.
 
 12 de Fevereiro de 2001. - O Presidente, José Bayolo Pacheco de Amorim.

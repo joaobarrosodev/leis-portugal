@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 3/2006 (2.ª série) - AP
 
-Declaração n.º 3/2006 (2.ª série) - AP. - Declaro que Maria Albina de Jesus Mestre Simões, assistente de administração escolar especialista, de nomeação definitiva, do quadro de vinculação de Leiria, a exercer funções na Escola Básica Integrada de Santa Catarina da Serra, sede do Agrupamento de Escolas e Jardins da Serra, reúne todas as condições legais para ser provida no lugar de chefe de serviços de administração escolar, em regime de substituição, e que foram cumpridas todas as formalidades legais.
+Declaração n.º 3/2006 (2.ª série) - AP. - Declaro que [nome], assistente de administração escolar especialista, de nomeação definitiva, do quadro de vinculação de Leiria, a exercer funções na Escola Básica Integrada de Santa Catarina da Serra, sede do Agrupamento de Escolas e Jardins da Serra, reúne todas as condições legais para ser provida no lugar de chefe de serviços de administração escolar, em regime de substituição, e que foram cumpridas todas as formalidades legais.
 
 Designada pelo presidente do conselho executivo por despacho de 1 de Setembro de 2005, por urgente conveniência de serviço.
 

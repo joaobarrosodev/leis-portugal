@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:203731103:por
 title: Portaria n.º 810/2022
 short_title: null
-summary: Nomeação do Coronel José Luís Simões para o cargo de Adido de Defesa junto da Embaixada de Portugal em Brasília,
-  República Federativa do Brasil, acumulando com idênticas funções em Buenos Aires, República da Argentina, em Montevideu,
-  República Oriental do Uruguai, e em Santiago do Chile, República do Chile
+summary: Nomeação do Coronel [nome] para o cargo de Adido de Defesa junto da Embaixada de Portugal em Brasília, República
+  Federativa do Brasil, acumulando com idênticas funções em [nome], República da Argentina, em Montevideu, República Oriental
+  do Uruguai, e em Santiago do Chile, República do Chile
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, nos termos dos artigos 1.º, 2.º, 3.º, 8.º, 9.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, na sua redação atual, e da [Portaria n.º 780/2015](https://diariodarepublica.pt/dr/detalhe/portaria/780-2015-70510001), de 28 de setembro, cumpridas todas as formalidades legais inerentes, o seguinte:
 
-1 - Nomear o 15561089 COR CAV José Luís Simões para o cargo «121.125.001 - Adido de Defesa» no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Brasília, República Federativa do Brasil, acumulando com idênticas funções em Buenos Aires, República da Argentina, em Montevideu, República Oriental do Uruguai, e em Santiago do Chile, República do Chile, em substituição do 20585 CMG AN Manuel Francisco Silveirinha Canané, que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número] COR CAV [nome] para o cargo «121.125.001 - Adido de Defesa» no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Brasília, República Federativa do Brasil, acumulando com idênticas funções em [nome], República da Argentina, em Montevideu, República Oriental do Uruguai, e em Santiago do Chile, República do Chile, em substituição do [número] CMG AN [nome], que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual prorrogação ou antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

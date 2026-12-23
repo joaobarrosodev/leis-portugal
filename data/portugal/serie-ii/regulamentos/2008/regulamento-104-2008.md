@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,4 +174,4 @@ d) Que é necessário, se for o caso, para melhorias, nos campos subjectivos e o
 
 8 - O entendimento que antecede aplica-se, inclusive, aos processos cuja analise não está encerrada.»
 
-23 de Janeiro de 2008. - O Presidente do Conselho de Acompanhamento dos Julgados de Paz, J. O. Cardona Ferreira, juiz conselheiro, antigo Presidente do Supremo Tribunal de Justiça.
+23 de Janeiro de 2008. - O Presidente do Conselho de Acompanhamento dos Julgados de Paz, [nome], juiz conselheiro, antigo Presidente do Supremo Tribunal de Justiça.

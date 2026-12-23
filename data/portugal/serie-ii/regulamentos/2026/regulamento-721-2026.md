@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -275,9 +277,9 @@ As entidades que, dolosamente, prestarem falsas declarações com o intuito de r
 
 O presente projeto de Regulamento entra em vigor após aprovação do órgão deliberativo.
 
-Aprovado pela União das Freguesias de Azueira e Sobral da Abelheira, em 6 de abril de 2026. - Maria Inês Costa Inácio, Presidente da União das Freguesias de Azueira e Sobral da Abelheira. - José Manuel dos Santos Fazendeiro, Secretário da União das Freguesias de Azueira e Sobral da Abelheira. - Manuel Fernando das Neves Oliveira Martins, Tesoureiro da União das Freguesias de Azueira e Sobral da Abelheira.
+Aprovado pela União das Freguesias de Azueira e Sobral da Abelheira, em 6 de abril de 2026. - Maria Inês Costa Inácio, Presidente da União das Freguesias de Azueira e Sobral da Abelheira. - [nome], Secretário da União das Freguesias de Azueira e Sobral da Abelheira. - [nome], Tesoureiro da União das Freguesias de Azueira e Sobral da Abelheira.
 
-Aprovado pela Assembleia de Freguesia em 21 de abril de 2026. - Nuno Miguel Agostinho Pedroso, Presidente da Assembleia de Freguesia. - Ricardo Manuel Nogueira Cardoso Rodrigues, 1.º Secretário da Assembleia de Freguesia. - Ricardo Manuel Rosa Bernardino, 2.º Secretário da Assembleia de Freguesia.
+Aprovado pela Assembleia de Freguesia em 21 de abril de 2026. - Nuno Miguel Agostinho Pedroso, Presidente da Assembleia de Freguesia. - [nome], 1.º Secretário da Assembleia de Freguesia. - [nome], 2.º Secretário da Assembleia de Freguesia.
 
 22 de abril de 2026. - A Presidente da União das Freguesias de Azueira e Sobral da Abelheira, Maria Inês Costa Inácio.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 Resolução n.º 81/2003 (2.ª série). - No âmbito do Programa para a Produtividade e Crescimento da Economia, aprovado pela [Resolução do Conselho de Ministros n.º 103/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/103-2002-197496), de 17 de Junho, o Programa Operacional da Economia (POE) - actualmente designado por Programa de Incentivos à Modernização da Economia (PRIME), aprovado pela [Resolução do Conselho de Ministros n.º 101/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/101-2003-647110), de 8 de Agosto - constituiu um instrumento financeiro fundamental no apoio ao desenvolvimento e modernização do tecido empresarial, tendo em vista o objectivo do aumento da produtividade e competitividade da economia portuguesa.
 
-Nesse contexto, e segundo o disposto no artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e no artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, foi nomeado gestor do POE o engenheiro Luís Filipe Alves Monteiro, nos termos e com as funções estabelecidos na resolução do Conselho de Ministros n.º 58/2002, publicada no Diário da República, 2.ª série, de 15 de Julho de 2002, cargo que exerceu até à data com notável competência e eficiência, que muito contribuíram para a concretização dos objectivos específicos do Programa em causa, para o sucesso das medidas tendentes à reestruturação das políticas de empresa e à implementação de um novo modelo de desenvolvimento económico do País.
+Nesse contexto, e segundo o disposto no artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e no artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, foi nomeado gestor do POE o engenheiro [nome], nos termos e com as funções estabelecidos na resolução do Conselho de Ministros n.º 58/2002, publicada no Diário da República, 2.ª série, de 15 de Julho de 2002, cargo que exerceu até à data com notável competência e eficiência, que muito contribuíram para a concretização dos objectivos específicos do Programa em causa, para o sucesso das medidas tendentes à reestruturação das políticas de empresa e à implementação de um novo modelo de desenvolvimento económico do País.
 
 Todavia, tendo sido recentemente nomeado para o exercício de outras funções, igualmente de elevado e relevante interesse público, importa pois proceder à exoneração do gestor do PRIME.
 
@@ -114,7 +116,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o engenheiro Luís Filipe Alves Monteiro do cargo de gestor do Programa de Incentivos à Modernização da Economia (PRIME), anteriormente designado por Programa Operacional da Economia (POE), para o qual havia sido nomeado através da resolução do Conselho de Ministros n.º 58/2002, publicada no Diário da República, 2.ª série, de 15 de Julho de 2002.
+1 - Exonerar, a seu pedido, o engenheiro [nome] do cargo de gestor do Programa de Incentivos à Modernização da Economia (PRIME), anteriormente designado por Programa Operacional da Economia (POE), para o qual havia sido nomeado através da resolução do Conselho de Ministros n.º 58/2002, publicada no Diário da República, 2.ª série, de 15 de Julho de 2002.
 
 2 - Determinar a cessação do exercício pelo agora exonerado das funções de gestor do PEDIP II, para as quais havia sido nomeado nos termos n.º 2 da resolução do Conselho de Ministros referida no número anterior.
 

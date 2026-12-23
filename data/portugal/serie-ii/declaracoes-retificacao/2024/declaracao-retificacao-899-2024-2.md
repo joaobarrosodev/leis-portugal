@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Por ter sido publicado com inexatidão o Despacho n.º 12520/2024, de 22 de outu
 
 Onde se lê:
 
-"[...] concedo a Medalha dos Feridos em Campanha ao ex-Primeiro-Cabo DFA NIM 115470073, Manuel de Oliveira Alberto."
+"[...] concedo a Medalha dos Feridos em Campanha ao ex-Primeiro-Cabo DFA NIM [número], [nome]."
 
 deve ler-se:
 
-"[...] concedo a Medalha dos Feridos em Campanha ao ex-Primeiro-Cabo DFA NIM 11547073, Manuel de Oliveira Alberto."
+"[...] concedo a Medalha dos Feridos em Campanha ao ex-Primeiro-Cabo DFA NIM [número], [nome]."
 
 24 de outubro de 2024. - O Ministro da Defesa Nacional, Nuno Melo.
 

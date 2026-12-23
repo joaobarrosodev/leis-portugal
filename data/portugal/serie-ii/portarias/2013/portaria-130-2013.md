@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Quadro de Oficiais TMMA
 
 Alferes graduados em Tenente, os:
 
-TENTMMA 135591 A Tiago João Oliveira Duarte Silva - DMSA.
+TENTMMA [número] A [nome] - DMSA.
 
-TEN TMMA 133929 L Rute Margarida Ferreira Leal - DMSA.
+TEN TMMA [número] L [nome] - DMSA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2011.
 
 Preenchem vagas em aberto no respetivo Quadro.
 
-São colocados na respetiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/TMMA 130242-G Pedro Miguel Martins Carvalho.
+São colocados na respetiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/TMMA [número] [nome].
 
 Mantêm a posição remuneratória em que se encontram.
 

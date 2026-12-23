@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,9 +182,9 @@ d) Avença, Mensal ou Anual, de Utilização Diurna;
 
 7 - A atribuição de avenças é limitada a metade da lotação total do Parque.
 
-###### Artigo 6.º — Moradores no Bairro da Matriz
+###### Artigo 6.º — Moradores no [morada]
 
-1 - Os moradores no Bairro da Matriz, desde que cumpridos os requisitos enunciados nos números seguintes, têm direito ao estacionamento de um veículo automóvel ligeiro.
+1 - Os moradores no [morada], desde que cumpridos os requisitos enunciados nos números seguintes, têm direito ao estacionamento de um veículo automóvel ligeiro.
 
 2 - O direito ao estacionamento materializa-se pela aquisição de Cartão de Residente, nos termos previstos no Regulamento de Utilização de Lugares Públicos de Estacionamento Pago com Duração Limitada.
 

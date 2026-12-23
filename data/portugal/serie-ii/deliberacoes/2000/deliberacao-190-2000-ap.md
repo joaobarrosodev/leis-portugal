@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 190/2000 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 20 de Dezembro de 1999, proferida por competência própria e tendo sido declarada a urgente coinveniência de serviço:
 
-João Gonçalo Afonso Mineiro Branco, técnico superior de 2.ª classe, área de consultadoria jurídica, escalão 1, índice 400 do NSR com nomeação definitiva do quadro de pessoal desta Maternidade - nomeado técnico superior de 1.ª classe, área de consultadoria jurídica, escalão 1, índice 460 do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 21 de Dezembro de 1999.
+[nome], técnico superior de 2.ª classe, área de consultadoria jurídica, escalão 1, índice 400 do NSR com nomeação definitiva do quadro de pessoal desta Maternidade - nomeado técnico superior de 1.ª classe, área de consultadoria jurídica, escalão 1, índice 460 do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 21 de Dezembro de 1999.
 
-Luísa da Conceição Rodrigues Grencho Cristóvão, técnica superior de 2.ª classe, área financeira, escalão 1, índice 400 do NSR, com nomeação definitiva do quadro de pessoal desta Maternidade - nomeada técnica superior de 1.ª classe, área financeira, escalão 1, índice 460 do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 21 de Dezembro de 1999.
+[nome], técnica superior de 2.ª classe, área financeira, escalão 1, índice 400 do NSR, com nomeação definitiva do quadro de pessoal desta Maternidade - nomeada técnica superior de 1.ª classe, área financeira, escalão 1, índice 460 do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 21 de Dezembro de 1999.
 
-Maria Isabel Sequeira Pereira Bastos, técnica superior de 2.ª classe, área de planeamento, escalão 1, índice 400 do NSR, com nomeação definitiva do quadro de pessoal desta Maternidade - nomeada técnica superior de 1.ª classe, área de planeamento, escalão 1, índice 460 do NSR do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 21 de Dezembro de 1999.
+[nome], técnica superior de 2.ª classe, área de planeamento, escalão 1, índice 400 do NSR, com nomeação definitiva do quadro de pessoal desta Maternidade - nomeada técnica superior de 1.ª classe, área de planeamento, escalão 1, índice 460 do NSR do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 21 de Dezembro de 1999.
 
 22 de Dezembro de 1999. - O Administrador-Delegado, Leonel Rodrigues.

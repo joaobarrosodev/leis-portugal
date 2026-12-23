@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2654271:por
 title: Portaria n.º 678/2011
 short_title: null
-summary: Promove o capitão MED 129052-F Andrea da Rocha Gomes Martins a major
+summary: Promove o capitão MED [número] [nome] a major
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,16 +102,16 @@ Quadro de oficiais MED
 
 Major:
 
-CAP - MED - Q - 129052-F - Andrea da Rocha Gomes Martins - BA1.
+CAP - MED - Q - [número] - [nome] - BA1.
 
-Preenche a vaga deixada em aberto pela promoção ao posto imediato do MAJ MED 109176-L, João Carlos Santana Mairos, que nos termos do n.º 5 do artigo 165.º do EMFAR, se encontrava transitoriamente ocupada pelo TEN MED 132323-H, Gonçalo Nuno Coutinho do Nascimento Almeida, o qual passa a preencher a vaga deixada em aberto por esta promoção.
+Preenche a vaga deixada em aberto pela promoção ao posto imediato do MAJ MED [número], [nome], que nos termos do n.º 5 do artigo 165.º do EMFAR, se encontrava transitoriamente ocupada pelo TEN MED [número], [nome], o qual passa a preencher a vaga deixada em aberto por esta promoção.
 
 Conta a antiguidade e os efeitos administrativos desde 01OUT2008.
 
-Fica colocado na respectiva lista de antiguidades à esquerda do MAJ MED129045-C, Ricardo Jorge Figueiredo Mendes Andrade.
+Fica colocado na respectiva lista de antiguidades à esquerda do MAJ MED129045-C, [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-8 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+8 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204966462

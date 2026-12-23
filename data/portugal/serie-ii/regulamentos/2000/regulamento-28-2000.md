@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ validation:
 
 # Regulamento n.º 28/2000
 
-Regulamento n.º 28/2000. - Regulamento especial dos prémios Professor António Almeida Costa:
+Regulamento n.º 28/2000. - Regulamento especial dos prémios Professor [nome]:
 
 ###### Artigo 1.º
 
-A Academia das Ciências de Lisboa institui dois prémios Professor António Almeida Costa destinados a galardoar trabalhos monográficos de Álgebra publicados nos três anos anteriores à abertura do concurso ou que se apresentem inéditos.
+A Academia das Ciências de Lisboa institui dois prémios Professor [nome] destinados a galardoar trabalhos monográficos de Álgebra publicados nos três anos anteriores à abertura do concurso ou que se apresentem inéditos.
 
 ###### Artigo 2.º
 

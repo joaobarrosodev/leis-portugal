@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1184682:por
 title: Edital n.º 70-G/2007
 short_title: null
-summary: Plano de Pormenor da Zona Industrial do Açude Pinto - abertura de processo de audição prévia
+summary: Plano de Pormenor da Zona Industrial do [nome] - abertura de processo de audição prévia
 jurisdiction: portugal
 territory: null
 document_type: edital
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 # Edital n.º 70-G/2007
 
-José Santos Marques, presidente da Câmara Municipal de Oleiros, faz saber que, em 7 de Dezembro de 2006, a Câmara Municipal de Oleiros deliberou elaborar a ampliação e revisão do Plano de Pormenor da Zona Industrial do Açude Pinto, em Oleiros, fixando o prazo de execução em 180 dias.
+José Santos Marques, presidente da Câmara Municipal de Oleiros, faz saber que, em 7 de Dezembro de 2006, a Câmara Municipal de Oleiros deliberou elaborar a ampliação e revisão do Plano de Pormenor da Zona Industrial do [nome], em Oleiros, fixando o prazo de execução em 180 dias.
 
-Promove-se a ampliação e revisão do Plano de Pormenor da Zona Industrial do Açude Pinto para que se ajuste à realidade e expansão industrial actual do concelho.
+Promove-se a ampliação e revisão do Plano de Pormenor da Zona Industrial do [nome] para que se ajuste à realidade e expansão industrial actual do concelho.
 
 Assim, considerando o disposto no n.º 1 do artigo 98.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, promove-se a referida ampliação e revisão, visando os seguintes objectivos:
 
@@ -118,6 +120,6 @@ Nos termos do n.º 2 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diario
 
 Para constar se publica o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, Nuno Miguel dos Santos Abelho Alves, arquitecto do Gabinete Técnico, o subscrevi.
+E eu, [nome], arquitecto do Gabinete Técnico, o subscrevi.
 
 19 de Dezembro de 2006. - O Presidente da Câmara, José Santos Marques.

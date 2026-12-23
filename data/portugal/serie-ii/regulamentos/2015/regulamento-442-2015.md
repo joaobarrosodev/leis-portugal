@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +103,11 @@ validation:
 
 # Regulamento n.º 442/2015
 
-António Alberto Pires Aguiar Machado, Presidente da Câmara Municipal de Vila Pouca de Aguiar, torna público, nos termos do disposto na alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e do artigo 139.º do Código do Procedimento Administrativo, que a Assembleia Municipal de Vila Pouca de Aguiar deliberou na sessão ordinária de 23 de junho de 2015, aprovar o Regulamento da Escola de Teatro "Tia Micas"
+António Alberto Pires Aguiar Machado, Presidente da Câmara Municipal de Vila Pouca de Aguiar, torna público, nos termos do disposto na alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e do artigo 139.º do Código do Procedimento Administrativo, que a Assembleia Municipal de Vila Pouca de Aguiar deliberou na sessão ordinária de 23 de junho de 2015, aprovar o Regulamento da Escola de Teatro "Tia [nome]"
 
 Os interessados poderão consultar o referido Regulamento em www.cm-vpaguiar.pt e no serviço de atendimento ao público do Município de Vila Pouca de Aguiar.
 
-Regulamento da Escola de Teatro "Tia Micas"
+Regulamento da Escola de Teatro "Tia [nome]"
 
 Preâmbulo
 
@@ -113,7 +115,7 @@ O desenvolvimento equilibrado e harmonioso da sociedade não dispensa a prática
 
 Com a evolução económica e social que se almeja para o Concelho de Vila Pouca de Aguiar, a implementação de uma Escola de Teatro vem, certamente, atuar de encontro ao fomento de iniciativas que venham fortalecer as práticas culturais no Município.
 
-Implementar esta Escola de Teatro é dar continuidade a um projeto que conquistou o carinho do público aguiarense durante anos, sob a orientação da saudosa "Tia Micas".
+Implementar esta Escola de Teatro é dar continuidade a um projeto que conquistou o carinho do público aguiarense durante anos, sob a orientação da saudosa "[nome]".
 
 Pretende-se que aguiarenses, de todas as idades, desenvolvam ações onde os mesmos são protagonistas.
 
@@ -121,7 +123,7 @@ Expor, reavivar e formar novos tipos de manifestações culturais é um dos prin
 
 Releva ainda, em cumprimento do disposto no artigo 99.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, fazer uma ponderação dos custos e benefícios das medidas projetadas.
 
-É certo que a implementação da Escola de Teatro "Tia Micas", acarretará despesa para o Município de Vila Pouca de Aguiar, desconhecendo-se, por ora, o respetivo quantitativo.
+É certo que a implementação da Escola de Teatro "Tia [nome]", acarretará despesa para o Município de Vila Pouca de Aguiar, desconhecendo-se, por ora, o respetivo quantitativo.
 
 Porém, atendendo a que promove a dinamização das gentes da terra e o desenvolvimento cultural do concelho de Vila Pouca de Aguiar, entende o Município que o benefício das medidas projetadas excederá, seguramente, os respetivos custos.
 
@@ -133,13 +135,13 @@ O presente Regulamento é elaborado ao abrigo do artigo 241.º da Constituição
 
 ###### Artigo 2.º — Objeto
 
-1 - Pelo presente Regulamento é constituído e regulado o funcionamento da Escola de Teatro "Tia Micas" de Vila Pouca de Aguiar.
+1 - Pelo presente Regulamento é constituído e regulado o funcionamento da Escola de Teatro "Tia [nome]" de Vila Pouca de Aguiar.
 
-2 - A Escola de Teatro "Tia Micas" de Vila Pouca de Aguiar tem como objeto geral o desenvolvimento e patrocínio das artes teatrais, materializando-se no reforço, estruturação, programação e difusão da vida cultural do Município.
+2 - A Escola de Teatro "Tia [nome]" de Vila Pouca de Aguiar tem como objeto geral o desenvolvimento e patrocínio das artes teatrais, materializando-se no reforço, estruturação, programação e difusão da vida cultural do Município.
 
 ###### Artigo 3.º — Alunos
 
-1 - Pode inscrever-se na Escola de Teatro "Tia Micas" qualquer residente no concelho de Vila Pouca de Aguiar, com idade superior a seis anos.
+1 - Pode inscrever-se na Escola de Teatro "Tia [nome]" qualquer residente no concelho de Vila Pouca de Aguiar, com idade superior a seis anos.
 
 2 - A inscrição de alunos menores de idade carece de autorização expressa dos pais ou encarregados de educação.
 
@@ -147,7 +149,7 @@ O presente Regulamento é elaborado ao abrigo do artigo 241.º da Constituição
 
 ###### Artigo 4.º — Direitos dos Alunos
 
-Os alunos da Escola de Teatro "Tia Micas" têm direito a:
+Os alunos da Escola de Teatro "Tia [nome]" têm direito a:
 
 1) Ver assegurada a sua segurança na frequência da escola e respeitada a sua integridade física e psíquica;
 
@@ -157,7 +159,7 @@ Os alunos da Escola de Teatro "Tia Micas" têm direito a:
 
 ###### Artigo 5.º — Deveres dos Alunos
 
-São deveres dos alunos da Escola de Teatro "Tia Micas":
+São deveres dos alunos da Escola de Teatro "Tia [nome]":
 
 1) Respeitar as instruções dos professores;
 
@@ -171,7 +173,7 @@ São deveres dos alunos da Escola de Teatro "Tia Micas":
 
 ###### Artigo 6.º — Sede e Local de Funcionamento
 
-A sede da escola de Teatro "Tia Micas" é no Cine Teatro de Vila Pouca de Aguiar, podendo os ensaios funcionar noutro local, desde que do facto se dê conhecimento prévio aos alunos.
+A sede da escola de Teatro "Tia [nome]" é no Cine Teatro de Vila Pouca de Aguiar, podendo os ensaios funcionar noutro local, desde que do facto se dê conhecimento prévio aos alunos.
 
 ###### Artigo 7.º — Pagamento
 

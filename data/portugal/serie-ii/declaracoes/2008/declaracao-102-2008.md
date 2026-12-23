@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2122537:por
 title: Declaração n.º 102/2008
 short_title: null
-summary: Punição aplicada a militar da GNR, cabo n.º 1860113, Juviano José da Penha da Fonseca
+summary: Punição aplicada a militar da GNR, cabo n.º [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 102/2008
 
-Por despacho de SS. Ex.ª o Secretário de Estado Adjunto e da Administração Interna, de 14 de Janeiro de 2008, foi punido com a pena disciplinar de Reforma Compulsiva, por violação da alínea a), do n.º 1 e alínea a), do n.º 2 do artigo 11.º, n.º 1, e alínea a), n.º 2, do artigo 12.º, n.º1, e alíneas a) e j), do n.º 2 do artigo 13.º, n.º1, e alíneas a) e l), do n.º 2, do artigo 14.º, e o n.º 1, alínea a), do n.º 2 do artigo 17.º, todos do RDGNR, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Cabo n.º 1860113 - Juviano José da Penha da Fonseca, da Brigada de Trânsito da Guarda Nacional Republicana.
+Por despacho de SS. Ex.ª o Secretário de Estado Adjunto e da Administração Interna, de 14 de Janeiro de 2008, foi punido com a pena disciplinar de Reforma Compulsiva, por violação da alínea a), do n.º 1 e alínea a), do n.º 2 do artigo 11.º, n.º 1, e alínea a), n.º 2, do artigo 12.º, n.º1, e alíneas a) e j), do n.º 2 do artigo 13.º, n.º1, e alíneas a) e l), do n.º 2, do artigo 14.º, e o n.º 1, alínea a), do n.º 2 do artigo 17.º, todos do RDGNR, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Cabo n.º [número] - [nome], da Brigada de Trânsito da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do n.º 2 do artigo 36 do referido Regulamento).
 

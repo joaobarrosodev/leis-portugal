@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,7 +172,7 @@ Minuta de Contrato de Apoio ao Arrendamento Habitacional
 
 Aos ... dias do mês de ... do ano de ..., celebra-se o presente contrato de apoio ao arrendamento habitacional, nos termos do Regulamento Municipal de Apoio ao Arrendamento Habitacional de Vila Real de Santo António, em vigor na presente data, entre os seguintes outorgantes:
 
-A) Câmara Municipal de Vila Real de Santo António, representada neste acto pelo seu Presidente, Eng. Luis Filipe Soromenho Gomes, na qualidade de entidade concedente do apoio ao arrendamento habitacional e adiante designada de Câmara Municipal;
+A) Câmara Municipal de Vila Real de Santo António, representada neste acto pelo seu Presidente, Eng. [nome], na qualidade de entidade concedente do apoio ao arrendamento habitacional e adiante designada de Câmara Municipal;
 
 B) (Nome), (morada), contribuinte fiscal n.º..., na qualidade de senhorio, e adiante designado de Senhorio;
 

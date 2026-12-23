@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1400972:por
 title: Declaração de Rectificação n.º 124/2009
 short_title: null
-summary: Rectificação do aviso de nomeação de Patrícia Caetano, publicado na 2.ª série do Diário da República, n.º 64, de
-  1 de Abril de 2008
+summary: Rectificação do aviso de nomeação de [nome], publicado na 2.ª série do Diário da República, n.º 64, de 1 de Abril
+  de 2008
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 124/2009
 
-Para os devidos efeitos se torna público que, no Aviso n.º 2611102351, publicado no Diário da República n.º 64 de 01/04/2008, onde se lê «nomeada, após dispensa da frequência de estágio, Patrícia Isabel Martins da Silva Caetano» deve ler-se «contratada por tempo indeterminado, após dispensa da frequência de estágio, Patrícia Isabel Martins da Silva Caetano».
+Para os devidos efeitos se torna público que, no Aviso n.º 2611102351, publicado no Diário da República n.º 64 de 01/04/2008, onde se lê «nomeada, após dispensa da frequência de estágio, [nome]» deve ler-se «contratada por tempo indeterminado, após dispensa da frequência de estágio, [nome]».
 
 18 de Dezembro de 2008. - O Vereador do Pelouro dos Recursos Humanos, Paulo Alves Machado.
 

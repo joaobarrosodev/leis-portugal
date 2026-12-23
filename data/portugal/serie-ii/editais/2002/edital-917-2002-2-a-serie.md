@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,18 +178,18 @@ Entrevista profissional de selecção (EPS).
 
 13 - O júri do concurso terá a seguinte composição:
 
-Presidente - Maria Vitória Pereira de Almeida, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto;
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto;
 
 Vogais efectivos:
 
-Maria Neto da Cruz Leitão, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto, que substituirá o presidente nas suas faltas e impedimentos.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto, que substituirá o presidente nas suas faltas e impedimentos.
 
-João José de Sousa Franco, professor-coordenador da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professor-coordenador da Escola Superior de Enfermagem de Bissaya Barreto.
 
 Vogais suplentes:
 
-Lígia Maria Ferreira Catarino da Costa e Silva, professora-coordenadora da Escola Superior de Enfermagem Dr. Ângelo da Fonseca.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Dr. [nome].
 
-Cândida Maria Magalhães Portelinha, professora-adjunta da Escola Superior de Enfermagem Dr. Ângelo da Fonseca.
+[nome], professora-adjunta da Escola Superior de Enfermagem Dr. [nome].
 
 21 de Junho de 2002. - A Presidente do Conselho Directivo, Delmina dos Anjos Moreira.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Portaria n.º 8/2003 (2.ª série)
 
-Portaria n.º 8/2003 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Armada, em conformidade com o disposto no artigo 275.º, n.º 1, do Código de Justiça Militar, nomear o vice-almirante Carlos Monteiro da Silva para o cargo de vogal militar do Supremo Tribunal Militar, em substituição do vice-almirante José Manuel Castanho Paes, que terminou a sua comissão de serviço em 27 de Outubro de 2002. (Não carece de visto do Tribunal de Contas.)
+Portaria n.º 8/2003 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Armada, em conformidade com o disposto no artigo 275.º, n.º 1, do Código de Justiça Militar, nomear o vice-almirante [nome] para o cargo de vogal militar do Supremo Tribunal Militar, em substituição do vice-almirante [nome], que terminou a sua comissão de serviço em 27 de Outubro de 2002. (Não carece de visto do Tribunal de Contas.)
 
 5 de Dezembro de 2002. - O Chefe do Estado-Maior-General das Forças Armadas, José Manuel Garcia Mendes Cabeçadas, almirante. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

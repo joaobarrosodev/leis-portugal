@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,37 +93,37 @@ Assim, onde se lê:
 
 «11 - Composição e identificação do Júri:
 
-Presidente: Arq. José Carlos Costa Barros, Vice-Presidente.
+Presidente: Arq. [nome], Vice-Presidente.
 
 Vogais efectivos:
 
-Dr. João Francisco Catarino Eleutério, Técnico Superior.
+Dr. [nome], Técnico Superior.
 
-Dr.ª Ana Teresa Guerreiro, Chefe de Divisão.
+Dr.ª [nome], Chefe de Divisão.
 
 Vogais suplentes:
 
-Eng.ª Ana Isabel Sousa Horta, Técnica Superior.
+Eng.ª [nome], Técnica Superior.
 
-Dr.ª Lisandra Maria André Rua, Técnica Superior.»
+Dr.ª [nome], Técnica Superior.»
 
 deve ler-se:
 
 «11 - Composição e identificação do júri:
 
-Presidente: Dr. João Francisco Catarino Eleutério, técnico superior.
+Presidente: Dr. [nome], técnico superior.
 
 Vogais efectivos:
 
-Dr. José Manuel B. Carepa Vaz, técnico superior.
+Dr. [nome], técnico superior.
 
-Dr.ª Ana Teresa Guerreiro, chefe de divisão.
+Dr.ª [nome], chefe de divisão.
 
 Vogais suplentes:
 
-Arq.ª Maria Perpétua Domingos Almeida, chefe de divisão.
+Arq.ª [nome], chefe de divisão.
 
-Dr.ª Lisandra Maria André Rua, técnica superior.»
+Dr.ª [nome], técnica superior.»
 
 23 de Fevereiro de 2010. - A Vereadora do Pelouro de Recursos Humanos, Maria da Conceição Cabrita.
 

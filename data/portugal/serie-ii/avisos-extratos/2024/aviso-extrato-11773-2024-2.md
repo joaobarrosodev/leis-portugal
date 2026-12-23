@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,19 +104,19 @@ Para os devidos efeitos, torna público que, no uso da competência conferida pe
 
 Direção Intermédia de 3.º Grau:
 
-Chefe da Unidade Orgânica de 3.º Grau - Serviço de Comunicação e Audiovisuais - Maria Manuela Gonilho Pina, efeitos a 01-08-2023;
+Chefe da Unidade Orgânica de 3.º Grau - Serviço de Comunicação e Audiovisuais - [nome], efeitos a 01-08-2023;
 
-Chefe da Unidade Orgânica de 3.º Grau - Serviço de Educação e Bibliotecas - Maria Armanda Palma Salgado, efeitos a 01-08-2023;
+Chefe da Unidade Orgânica de 3.º Grau - Serviço de Educação e Bibliotecas - [nome], efeitos a 01-08-2023;
 
-Chefe da Unidade Orgânica de 3.º Grau - Serviço Jurídico e Institucional, Albano Rocha Fialho, efeitos a 01-08-2023;
+Chefe da Unidade Orgânica de 3.º Grau - Serviço Jurídico e Institucional, [nome], efeitos a 01-08-2023;
 
 Direção Intermédia de 4.º Grau:
 
-Chefe da Unidade Orgânica de 4.º Grau - Serviço de Armazém e Estaleiro- Francisco José Fialho Patrício, efeitos a 01-08-2023;
+Chefe da Unidade Orgânica de 4.º Grau - Serviço de Armazém e Estaleiro- [nome], efeitos a 01-08-2023;
 
-Chefe da Unidade Orgânica de 4.º Grau - Serviço de Equipamentos Lúdicos e Praticas desportiva - Francisco José Fialho Patrício, efeitos a 01-08-2023;
+Chefe da Unidade Orgânica de 4.º Grau - Serviço de Equipamentos Lúdicos e Praticas desportiva - [nome], efeitos a 01-08-2023;
 
-Chefe da Unidade Orgânica de 4.º grau - Serviço de Logística e Tráfego - José Inácio Guerreiro Costa, com efeitos a 1 de agosto de 2023.
+Chefe da Unidade Orgânica de 4.º grau - Serviço de Logística e Tráfego - [nome], com efeitos a 1 de agosto de 2023.
 
 1 de setembro de 2023. - O Presidente da Câmara, Luís António Pita Ameixa.
 

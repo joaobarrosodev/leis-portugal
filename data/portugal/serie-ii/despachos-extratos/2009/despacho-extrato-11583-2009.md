@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3503233:por
 title: Despacho (extracto) n.º 11583/2009
 short_title: null
-summary: Contratação do professor-coordenador Doutor Carlos Manuel Borralho Machado Ferreira, na área científica de Engenharia
-  Electrotécnica, do Instituto Superior de Engenharia deste Instituto
+summary: Contratação do professor-coordenador Doutor [nome], na área científica de Engenharia Electrotécnica, do Instituto
+  Superior de Engenharia deste Instituto
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Despacho (extracto) n.º 11583/2009
 
-Doutor Carlos Manuel Borralho Machado Ferreira - no âmbito da autonomia conferida às Instituições do Ensino Superior Politécnico, por Despacho de 30 de Janeiro de 2009, após bom cabimento, do Exmo. Presidente deste Instituto, Professor Doutor José Manuel Torres Farinha, foi autorizada a contratação do candidato seriado em 1.º lugar no concurso de provas públicas, na categoria de Professor Coordenador para a área a Cientifica de Engenharia Electrotécnica, na Disciplina de Análise de Sistemas Eléctricos da Carreira Docente do Ensino Superior Politécnico no Instituto Superior de Engenharia deste Instituto, em regime de contrato de trabalho em funções públicas por tempo indeterminado, a tempo integral, com efeitos a partir de 01.01.2009, ficando posicionado, em termos remuneratórios, pelo valor correspondente ao escalão 2, índice 250.
+Doutor [nome] - no âmbito da autonomia conferida às Instituições do Ensino Superior Politécnico, por Despacho de 30 de Janeiro de 2009, após bom cabimento, do Exmo. Presidente deste Instituto, Professor Doutor [nome], foi autorizada a contratação do candidato seriado em 1.º lugar no concurso de provas públicas, na categoria de Professor Coordenador para a área a Cientifica de Engenharia Electrotécnica, na Disciplina de Análise de Sistemas Eléctricos da Carreira Docente do Ensino Superior Politécnico no Instituto Superior de Engenharia deste Instituto, em regime de contrato de trabalho em funções públicas por tempo indeterminado, a tempo integral, com efeitos a partir de 01.01.2009, ficando posicionado, em termos remuneratórios, pelo valor correspondente ao escalão 2, índice 250.
 
 6 de Maio de 2009. - O Administrador, Artur Manuel Quintas Cardoso Furtado.
 

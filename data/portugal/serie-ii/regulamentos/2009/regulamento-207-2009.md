@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1467295:por
 title: Regulamento n.º 207/2009
 short_title: null
-summary: Projecto de alteração ao regulamento n.º 5/2002 - Regulamento do Prémio Carlos Paredes
+summary: Projecto de alteração ao regulamento n.º 5/2002 - Regulamento do Prémio [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,11 +105,11 @@ validation:
 
 # Regulamento n.º 207/2009
 
-Nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15/11, publica-se o projecto de alteração ao [Regulamento n.º 5/2002](https://diariodarepublica.pt/dr/detalhe/regulamento/5-2002-3177636) - Regulamento do Prémio Carlos Paredes, aprovado pela Câmara Municipal na sua reunião ordinária de 2009/05/13, conforme consta do [Edital n.º 312/2009](https://diariodarepublica.pt/dr/detalhe/edital/312-2009-2685556), afixado nos Paços do Município em 2009/05/14.
+Nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15/11, publica-se o projecto de alteração ao [Regulamento n.º 5/2002](https://diariodarepublica.pt/dr/detalhe/regulamento/5-2002-3177636) - Regulamento do Prémio [nome], aprovado pela Câmara Municipal na sua reunião ordinária de 2009/05/13, conforme consta do [Edital n.º 312/2009](https://diariodarepublica.pt/dr/detalhe/edital/312-2009-2685556), afixado nos Paços do Município em 2009/05/14.
 
 Projecto de Alteração ao [Regulamento n.º 5/2002](https://diariodarepublica.pt/dr/detalhe/regulamento/5-2002-3177636)
 
-Regulamento do Prémio Carlos Paredes
+Regulamento do Prémio [nome]
 
 ###### Artigo 1.º
 
@@ -115,7 +117,7 @@ Regulamento do Prémio Carlos Paredes
 
 ###### Artigo 2.º
 
-1 - Podem concorrer ao Prémio Carlos Paredes todos os trabalhos de música não erudita, que contribuam para o reforço da nossa identidade cultural, nomeadamente os de raiz popular portuguesa, que tenham sido editados em CD, com distribuição comercial, no decurso do ano civil anterior a que a edição do prémio diga respeito.
+1 - Podem concorrer ao Prémio [nome] todos os trabalhos de música não erudita, que contribuam para o reforço da nossa identidade cultural, nomeadamente os de raiz popular portuguesa, que tenham sido editados em CD, com distribuição comercial, no decurso do ano civil anterior a que a edição do prémio diga respeito.
 
 2 - O prémio será atribuído ao intérprete da obra que venha a ser distinguida.
 
@@ -157,7 +159,7 @@ A divulgação da obra vencedora e a entrega do galardão estipulado no artigo 1
 
 ###### Artigo 10.º
 
-O valor pecuniário do Prémio Carlos Paredes é de 2.500 Euros, sendo ainda entregues ao vencedor uma placa alusiva ao galardão e um diploma;
+O valor pecuniário do Prémio [nome] é de 2.500 Euros, sendo ainda entregues ao vencedor uma placa alusiva ao galardão e um diploma;
 
 ###### Artigo 11.º
 
@@ -169,7 +171,7 @@ Das decisões do Júri não haverá recurso.
 
 As candidaturas devem ser enviadas para:
 
-Prémio Carlos Paredes
+Prémio [nome]
 
 Câmara Municipal de Vila Franca de Xira
 
@@ -179,7 +181,7 @@ Rua Dr. Manuel de Arriaga, 24
 
 2600-186 Vila Franca de Xira
 
-Tel. 263 287 600/Fax 263 271 516
+Tel. [número]/Fax [número]
 
 14 de Maio de 2009. - A Presidente da Câmara, Maria da Luz Rosinha.
 

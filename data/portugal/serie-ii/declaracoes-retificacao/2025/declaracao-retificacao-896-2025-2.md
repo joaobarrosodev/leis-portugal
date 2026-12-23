@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ validation:
 
 # Declaração de Retificação n.º 896/2025/2
 
-Por ter saído com inexatidão o [Aviso n.º 22968/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/22968-2025-935495446), publicado no Diário da República, 2.ª série, n.º 179, de 17 de setembro de 2025, relativo à tomada de posse da diretora do Agrupamento de Escolas de Valadares, Vila Nova de Gaia, retifica-se como se segue:
+Por ter saído com inexatidão o [Aviso n.º 22968/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/22968-2025-935495446), publicado no Diário da República, 2.ª série, n.º 179, de 17 de setembro de 2025, relativo à tomada de posse da diretora do Agrupamento de Escolas [nome], Vila Nova de Gaia, retifica-se como se segue:
 
 Onde se lê:
 
-«Maria Fernanda Perira Teixeira Ferrão»
+«[nome]»
 
 deve ler-se:
 
-«Maria Fernanda Pereira Teixeira Ferrão»
+«[nome]»
 
 23 de setembro de 2025. - A Presidente do Conselho Geral, Maria João Lopes Santos Sousa Fernandes.
 

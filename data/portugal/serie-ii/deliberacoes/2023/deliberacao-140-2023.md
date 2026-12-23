@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Deliberação n.º 140/2023
 
-Pela [Resolução do Conselho de Ministros n.º 117-B/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/117-b-2022-203898240), de 24 de novembro de 2022, publicada no Diário da República, 1.ª série, n.º 228, de 25 de novembro de 2022, foram designados para os cargos de vogais do Conselho de Administração da Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF), com mandato com início em 1 de dezembro de 2022, a Senhora Dr.ª Maria Adelaide Rodrigues Marques Cavaleiro e Senhor Dr. José Diogo Duarte Santos de Alarcão e Silva, ocorrendo, assim, uma mudança da titularidade do órgão.
+Pela [Resolução do Conselho de Ministros n.º 117-B/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/117-b-2022-203898240), de 24 de novembro de 2022, publicada no Diário da República, 1.ª série, n.º 228, de 25 de novembro de 2022, foram designados para os cargos de vogais do Conselho de Administração da Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF), com mandato com início em 1 de dezembro de 2022, a Senhora Dr.ª [nome] e Senhor Dr. [nome], ocorrendo, assim, uma mudança da titularidade do órgão.
 
 Nos termos do disposto na alínea b) do artigo 50.º do Código do Procedimento Administrativo (CPA), aplicável à ASF por força da alínea a) do n.º 2 do artigo 2.º dos seus estatutos, aprovados pelo [Decreto-Lei n.º 1/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2015-66041391), de 6 de janeiro (Estatutos da ASF), a delegação e a subdelegação de poderes extinguem-se por caducidade, resultante, designadamente, da mudança dos titulares dos órgãos delegante ou delegado, subdelegante ou subdelegado.
 
@@ -115,7 +117,7 @@ Considerando, assim, a caducidade da [Deliberação n.º 881/2019](https://diari
 
 Assim, nos termos e para os efeitos do disposto na alínea b) do n.º 2 do artigo 16.º e no artigo 18.º dos Estatutos da ASF, dos artigos 44.º a 50.º do CPA e do n.º 1 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro (CCP), o Conselho de Administração delibera:
 
-1 - Delegar na Presidente do Conselho de Administração, Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar, na Vogal Maria Adelaide Rodrigues Marques Cavaleiro, no Vogal José Diogo Duarte Santos de Alarcão e Silva no Vogal Manuel de Herédia Caldeira Cabral, os poderes para autorizar despesas, com os limites por ato que se seguem:
+1 - Delegar na Presidente do Conselho de Administração, Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar, na Vogal [nome], no Vogal [nome] no Vogal [nome], os poderes para autorizar despesas, com os limites por ato que se seguem:
 
 a) Dois dos membros do Conselho de Administração podem autorizar conjuntamente quaisquer despesas, correntes ou de capital, até (euro) 30.000,00 (trinta mil euros), acrescidos de IVA à taxa legal em vigor;
 
@@ -123,7 +125,7 @@ b) Um membro do Conselho de Administração pode autorizar individualmente quais
 
 2 - Delegar nos trabalhadores seguidamente identificados os poderes para a autorização e realização de despesas, desde que seja assegurado o indispensável e prévio cabimento orçamental e observados os condicionalismos legais e regulamentares aplicáveis, assim como as orientações do Conselho de Administração, e com os limites por ato que se seguem:
 
-a) O Diretor do Departamento de Compras e Património (DCP) e do Departamento de Sistemas de Informação (DSI), Gil Manuel Lobo Salema da Costa, pode autorizar:
+a) O Diretor do Departamento de Compras e Património (DCP) e do Departamento de Sistemas de Informação (DSI), [nome], pode autorizar:
 
 (i) Individualmente, a realização de despesas de capital até (euro) 5.000,00 (cinco mil euros), acrescidos de IVA à taxa legal em vigor;
 
@@ -135,11 +137,11 @@ a) O Diretor do Departamento de Compras e Património (DCP) e do Departamento de
 
 (v) Conjuntamente com um dos membros do Conselho de Administração, a realização de despesas de capital até (euro) 30.000,00 (trinta mil euros), acrescidos de IVA à taxa legal em vigor;
 
-b) O Diretor do Departamento de Análise de Riscos e Solvência (DRS), Hugo Miguel Moreira Borginho, pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
+b) O Diretor do Departamento de Análise de Riscos e Solvência (DRS), [nome], pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
 
-c) O Diretor do Departamento de Autorizações e Registos (DAR), Vicente Rato Barracas Mendes Godinho, pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
+c) O Diretor do Departamento de Autorizações e Registos (DAR), [nome], pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
 
-d) O Diretor do Departamento de Comunicação (DC), Rui Manuel Lopes Fidalgo, pode autorizar:
+d) O Diretor do Departamento de Comunicação (DC), [nome], pode autorizar:
 
 (i) Individualmente, a realização de despesas correntes com a locação ou aquisição de bens móveis e aquisição de serviços até (euro) 5.000,00 (cinco mil euros), acrescidos de IVA à taxa legal em vigor, exceto despesas relacionadas com a aquisição de estudos, pareceres e serviços de consultoria;
 
@@ -147,19 +149,19 @@ d) O Diretor do Departamento de Comunicação (DC), Rui Manuel Lopes Fidalgo, po
 
 (iii) Conjuntamente com um dos membros do Conselho de Administração, a realização de despesas de capital até (euro) 30.000,00 (trinta mil euros), acrescidos de IVA à taxa legal em vigor;
 
-e) O Diretor do Departamento de Estatística (DES), José Manuel Santos Pavão Nunes, pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
+e) O Diretor do Departamento de Estatística (DES), [nome], pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
 
-f) O Diretor do Departamento Jurídico (DJU), João Miguel Roberto de Santa Rita Colaço, pode autorizar:
+f) O Diretor do Departamento Jurídico (DJU), [nome], pode autorizar:
 
 (i) Individualmente, a realização de despesas correntes com a aquisição de bens móveis e de serviços que se afigurem necessários ao exercício das responsabilidades cometidas ao DJU, referentes, designadamente, ao pagamento de taxas de justiça, custas, emolumentos ou outros encargos legais relativos a processos de natureza administrativa, contraordenacional ou judicial, incluindo atos notariais e apostilhas, a transcrições de depoimentos gravados no âmbito de processos de averiguação preliminares e processos de contraordenação, a requisição de certidões, cópias e/ou outros documentos afins, junto de entidades públicas e privadas, e a traduções, por processo, até (euro) 1.000,00 (mil euros), acrescidos de IVA à taxa legal em vigor, quando devido;
 
 (ii) Individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
 
-g) O Diretor do Departamento de Mediação e Novos Canais (DMC), Mário Rui Garcia Ribeiro, pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
+g) O Diretor do Departamento de Mediação e Novos Canais (DMC), [nome], pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
 
-h) A Diretora do Departamento de Política Regulatória (DPR), Maria Eduarda Vieira Ribeiro, pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
+h) A Diretora do Departamento de Política Regulatória (DPR), [nome], pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
 
-i) O Diretor do Departamento de Desenvolvimento de Recursos Humanos (DRH), Armando José Pinheiro Santos, pode autorizar:
+i) O Diretor do Departamento de Desenvolvimento de Recursos Humanos (DRH), [nome], pode autorizar:
 
 (i) Individualmente, a realização de despesas correntes com a aquisição de serviços até (euro) 5.000,00 (cinco mil euros), acrescidos de IVA à taxa legal em vigor, exceto despesas relacionadas com a aquisição de estudos, pareceres e serviços de consultoria;
 
@@ -167,7 +169,7 @@ i) O Diretor do Departamento de Desenvolvimento de Recursos Humanos (DRH), Arman
 
 (iii) Conjuntamente com um dos membros do Conselho de Administração, a realização de despesas de capital até (euro) 30.000,00 (trinta mil euros), acrescidos de IVA à taxa legal em vigor;
 
-j) O Diretor do Departamento de Supervisão Comportamental (DSC), Eduardo Alberto Farinha Pereira, pode autorizar:
+j) O Diretor do Departamento de Supervisão Comportamental (DSC), [nome], pode autorizar:
 
 (i) Individualmente, a realização de despesas correntes com a locação ou aquisição de bens móveis e aquisição de serviços até (euro) 5.000,00 (cinco mil euros), acrescidos de IVA à taxa legal em vigor, exceto despesas relacionadas com a aquisição de estudos, pareceres e serviços de consultoria;
 
@@ -175,15 +177,15 @@ j) O Diretor do Departamento de Supervisão Comportamental (DSC), Eduardo Albert
 
 (iii) Conjuntamente com um dos membros do Conselho de Administração, a realização de despesas de capital até (euro) 30.000,00 (trinta mil euros), acrescidos de IVA à taxa legal em vigor;
 
-k) A Diretora do Departamento de Supervisão Prudencial de Empresas de Seguros (DSS), Ana Cristina Guerra Fernandes dos Santos, pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
+k) A Diretora do Departamento de Supervisão Prudencial de Empresas de Seguros (DSS), [nome], pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
 
-l) O Diretor do Departamento de Supervisão Prudencial de Fundos de Pensões (DSF), Jorge Manuel da Silva Carriço, pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
+l) O Diretor do Departamento de Supervisão Prudencial de Fundos de Pensões (DSF), [nome], pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
 
-m) A Diretora da Unidade de Apoio ao Fundo de Acidentes de Trabalho (UAFAT), Célia Maria Jesus Matos, pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
+m) A Diretora da Unidade de Apoio ao Fundo de Acidentes de Trabalho (UAFAT), [nome], pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
 
-n) A Diretora da Unidade de Apoio ao Fundo de Garantia Automóvel (UAFGA), Isabel Cristina Baptista Carrola, pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
+n) A Diretora da Unidade de Apoio ao Fundo de Garantia Automóvel (UAFGA), [nome], pode autorizar, individualmente, a realização de despesas correntes com deslocações e estadas no país de trabalhadores sob a sua direção, por deslocação e por pessoa, até (euro) 500,00 (quinhentos euros), acrescidos de IVA à taxa legal em vigor;
 
-o) O responsável pelo Gabinete de Organização e Planeamento (GOP), Manuel Alexandre Pereira Martins Leiria, pode autorizar:
+o) O responsável pelo Gabinete de Organização e Planeamento (GOP), [nome], pode autorizar:
 
 (i) Individualmente, a realização de despesas correntes com a locação ou aquisição de bens móveis e aquisição de serviços até (euro) 5.000,00 (cinco mil euros), acrescidos de IVA à taxa legal em vigor, exceto despesas relacionadas com a aquisição de estudos, pareceres e serviços de consultoria;
 
@@ -199,7 +201,7 @@ o) O responsável pelo Gabinete de Organização e Planeamento (GOP), Manuel Ale
 
 6 - No final de cada mês, cada delegado deve apresentar um reporte mensal das despesas autorizadas ao abrigo da presente delegação de poderes ao Departamento Financeiro (DFI) e ao Gabinete de Auditoria Interna (GAI), que verifica a sua compliance, designadamente, para efeitos de controlo do cumprimento dos limites globais e por ato fixados nos n.os 2 e 3, assim como da observância do disposto nos n.os 4 e 5, todos da presente deliberação, consolida a informação e faz o seu envio ao Secretariado-Geral do Conselho de Administração (SGCA).
 
-7 - Delegar na Diretora do DFI, Carla Maria Marques Pereira Ferreira, os poderes para, individualmente, e após verificação da conformidade legal e da regularidade financeira da despesa, autorizar pagamentos de qualquer montante respeitantes à ASF, à UAFGA e à UAFAT.
+7 - Delegar na Diretora do DFI, [nome], os poderes para, individualmente, e após verificação da conformidade legal e da regularidade financeira da despesa, autorizar pagamentos de qualquer montante respeitantes à ASF, à UAFGA e à UAFAT.
 
 8 - Os poderes para a autorização de despesas e para a autorização de pagamentos delegados nos trabalhadores identificados, respetivamente, no n.º 2 e no n.º 7 da presente deliberação podem ser subdelegados noutros trabalhadores sob a respetiva direção, mediante prévia autorização do Conselho de Administração.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:982178:por
 title: Portaria n.º 833/2007
 short_title: null
-summary: Passagem à situação de reserva do COR ADMAER 018505-B, Adérito Cardoso
+summary: Passagem à situação de reserva do COR ADMAER [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,8 +100,8 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de oficiais ADMAER:
 
-COR ADMAER ADCN 018505-B, Adérito Cardoso, DGPRM.
+COR ADMAER ADCN [número], [nome], DGPRM.
 
 Conta esta situação desde 10 de Agosto de 2007.
 
-10 de Agosto de 2007. - Por subdelegação do Comandante, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, em exercício de funções, Alberto Luciano Martins, COR/PILAV.
+10 de Agosto de 2007. - Por subdelegação do Comandante, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, em exercício de funções, [nome], COR/PILAV.

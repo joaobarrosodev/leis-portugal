@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,14 +84,14 @@ validation:
 
 # Edital n.º 222/2005 (2.ª série)
 
-Edital n.º 222/2005 (2.ª série). - O conselho científico, na reunião da sua comissão coordenadora de 13 de Janeiro de 2005, aprovou o seguinte júri para apreciar o pedido de equivalência ao grau de mestre em Gestão/MBA, apresentado pela licenciada Sainora Antónia Bernardina Noronha:
+Edital n.º 222/2005 (2.ª série). - O conselho científico, na reunião da sua comissão coordenadora de 13 de Janeiro de 2005, aprovou o seguinte júri para apreciar o pedido de equivalência ao grau de mestre em Gestão/MBA, apresentado pela licenciada [nome]:
 
-Presidente - Doutor João José Quelhas Mesquita Mota, professor auxiliar do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Presidente - Doutor [nome], professor auxiliar do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Luís Manuel Mota de Castro, professor associado da Faculdade de Economia da Universidade do Porto.
+Doutor [nome], professor associado da Faculdade de Economia da Universidade do Porto.
 
-Doutor José Manuel Cristóvão Veríssimo, professor auxiliar do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor auxiliar do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
 13 de Janeiro de 2005. - O Presidente do Conselho Científico, Nuno João de Oliveira Valério.

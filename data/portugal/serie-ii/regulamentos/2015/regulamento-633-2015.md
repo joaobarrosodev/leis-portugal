@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Preâmbulo
 
-O Prof. Doutor Luís Aires-Barros, Presidente da Academia das Ciências de Lisboa:
+O Prof. [nome], Presidente da Academia das Ciências de Lisboa:
 
 Torna público, o Regulamento especial do Prémio Montepio conforme os seus Estatutos republicados e aprovados pelo [Decreto-Lei n.º 157/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2015-69977687) de 10 de agosto nos artigos 4.º alínea a), artigo 20.º e artigo 72.º, pelo que se procede à respetiva publicação do regulamento.
 

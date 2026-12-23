@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1310,11 +1312,11 @@ Zona 1D (Gueifães) - A Zona 1D é uma Zona Verde, ativa nos dias úteis entre a
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2020/12/242000000/0031300353.pdf)
 
-Zona 2A (Moreira e Vila Nova da Telha) - A Zona 2A é uma Zona Amarela, ativa nos dias úteis entre as 8:00h e as 20:00h e localiza-se nas freguesias de Moreira e Vila Nova da Telha, compreendendo todos os eixos, vias e arruamentos assinalados na planta correspondente, respeitando os limites indicados:
+Zona 2A ([nome]) - A Zona 2A é uma Zona Amarela, ativa nos dias úteis entre as 8:00h e as 20:00h e localiza-se nas freguesias de Moreira e Vila Nova da Telha, compreendendo todos os eixos, vias e arruamentos assinalados na planta correspondente, respeitando os limites indicados:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2020/12/242000000/0031300353.pdf)
 
-Zona 2B (Moreira e Vila Nova da Telha) - A Zona 2B é uma Zona Amarela, ativa nos dias úteis entre as 8:00h e as 20:00h e localiza-se nas freguesias de Moreira e Vila Nova da Telha, compreendendo todos os eixos, vias e arruamentos assinalados na planta correspondente, respeitando os limites indicados:
+Zona 2B ([nome]) - A Zona 2B é uma Zona Amarela, ativa nos dias úteis entre as 8:00h e as 20:00h e localiza-se nas freguesias de Moreira e Vila Nova da Telha, compreendendo todos os eixos, vias e arruamentos assinalados na planta correspondente, respeitando os limites indicados:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2020/12/242000000/0031300353.pdf)
 
@@ -1486,7 +1488,7 @@ O Número 3 identifica a freguesia do Castêlo da Maia e a letra A identifica a 
 
 A Zona 3A compreende os seguintes eixos, vias e arruamentos respeitando os limites identificados no Anexo V do presente regulamento:
 
-Via Eng.º Belmiro Mendes de Azevedo;
+Via Eng.º [nome];
 
 Praceta de Evaristo da Silva Duarte.
 

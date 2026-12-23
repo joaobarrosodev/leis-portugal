@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -346,7 +348,7 @@ d) Os suportes que tenham saído dos nossos serviços, não poderão voltar a se
 
 e) De forma a evitar custos exagerados relacionados com a aquisição de suportes, a biblioteca poderá mantê-los à sua guarda, durante um período máximo de dois meses - findo o qual fará a sua eliminação - respeitando a confidencialidade dos conteúdos mas não se responsabilizando pela integridade da mesma.
 
-f) De forma a garantir a disponibilidade dos equipamentos, os utilizadores poderão fazer marcação prévia, com uma antecedência mínima de 48 horas, pessoalmente ou pelos seguintes meios: telefone: 275333599; fax: 275333597; correio electrónico: info@covilha.rcts.pt.
+f) De forma a garantir a disponibilidade dos equipamentos, os utilizadores poderão fazer marcação prévia, com uma antecedência mínima de 48 horas, pessoalmente ou pelos seguintes meios: telefone: [número]; fax: [número]; correio electrónico: info@covilha.rcts.pt.
 
 g) Cada utilizador só poderá manter uma reserva em carteira.
 

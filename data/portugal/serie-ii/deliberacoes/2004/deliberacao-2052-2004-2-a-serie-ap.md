@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,20 +94,20 @@ validation:
 
 Deliberação n.º 2052/2004 (2.ª série) - AP. - Nos termos do n.º 1 do artigo 20.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, sob proposta do director clínico e de acordo com o previsto no regulamento interno deste Hospital, homologado por despacho do Secretário de Estado Adjunto do Ministro da Saúde de 20 de Agosto de 2004, o conselho de administração delibera nomear os seguintes directores de departamento:
 
-Prof. Doutor Manuel Augusto de Castro Pereira Barbosa, chefe de serviço de imunoalergologia - director do departamento de medicina.
+Prof. [nome], chefe de serviço de imunoalergologia - director do departamento de medicina.
 
-Prof. Doutor Henrique Manuel Bicha Castelo, chefe de serviço de cirurgia geral, que acumula com o exercício de funções de director do serviço de cirurgia II - director do departamento de cirurgia.
+Prof. [nome], chefe de serviço de cirurgia geral, que acumula com o exercício de funções de director do serviço de cirurgia II - director do departamento de cirurgia.
 
-Prof. Doutor José Manuel Mourão Ferro, chefe de serviço do quadro supranumerário, que acumula com o exercício de funções de director do serviço de neurologia - director do departamento de neurociências e saúde mental.
+Prof. [nome], chefe de serviço do quadro supranumerário, que acumula com o exercício de funções de director do serviço de neurologia - director do departamento de neurociências e saúde mental.
 
-Dr. Carlos Manuel Correia e França, chefe de serviço de medicina interna, que acumula com o exercício de funções de director do serviço de medicina intensiva - director do departamento de urgência e cuidados intensivos.
+Dr. [nome], chefe de serviço de medicina interna, que acumula com o exercício de funções de director do serviço de medicina intensiva - director do departamento de urgência e cuidados intensivos.
 
-Prof.ª Doutora Maria José Forjaz de Lacerda, chefe de serviço de anatomia patológica, que acumula com o exercício de funções de director do serviço de anatomia patológica - directora do departamento de meios complementares de diagnóstico.
+Prof.ª [nome], chefe de serviço de anatomia patológica, que acumula com o exercício de funções de director do serviço de anatomia patológica - directora do departamento de meios complementares de diagnóstico.
 
-Dr. Miguel Frederico Leal Galvão, chefe de serviço de imuno-hemoterapia, que acumula com o exercício de funções de director do serviço de imuno-hemoterapia - director do departamento de meios complementares de terapêutica.
+Dr. [nome], chefe de serviço de imuno-hemoterapia, que acumula com o exercício de funções de director do serviço de imuno-hemoterapia - director do departamento de meios complementares de terapêutica.
 
 A presente nomeação é efectuada em regime de comissão de serviço, por um período de três anos.
 
 O director de departamento deverá ser remunerado com base na alínea a) do n.º 1 do artigo 44.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março.
 
-30 de Setembro de 2004. - O Conselho de Administração: Alberto Conde Moreno, presidente - A. J. Albino Freire, administrador - Alfredo Vicente Pereira, administrador - J. Mendes do Vale, director clínico - Ana Paula Fernandes, enfermeira-directora.
+30 de Setembro de 2004. - O Conselho de Administração: Alberto Conde Moreno, presidente - A. J. Albino Freire, administrador - Alfredo Vicente Pereira, administrador - [nome], director clínico - [nome], enfermeira-directora.

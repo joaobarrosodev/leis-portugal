@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 303/2004 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Baião:
 
-Paula Cristina Oliveira Nogueira - início em 2 de Junho de 2003.
+[nome] - início em 2 de Junho de 2003.
 
 Centro de Saúde de Barão do Corvo:
 
-Casimira Conceição Lopes Duarte Vieira - início em 16 de Junho de 2003.
+[nome] - início em 16 de Junho de 2003.
 
 Centro de Saúde da Foz do Douro:
 
-Carlos Miguel Cerqueira Saraiva - início em 12 de Junho de 2003.
+[nome] - início em 12 de Junho de 2003.
 
 14 de Janeiro de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,28 +88,28 @@ Deliberação n.º 1363/2001 - AP. - Por deliberação de 18 de Janeiro de 2001 
 
 De 5 de Janeiro de 2001 até 4 de Janeiro de 2002:
 
-Ana Maria de Paiva Lima.
+[nome].
 
-Maria Idalina Cardoso Timóteo Faria Gajo.
+[nome].
 
-Maria Isabel Peres Vieira.
+[nome].
 
-Maria Madalena Marques Rocha.
+[nome].
 
 De 13 de Janeiro de 2001 até 12 de Janeiro de 2002:
 
-Aurora da Conceição Rocha Araújo.
+[nome].
 
-Isabel Maria Veiga de Sá Alves Araújo.
+[nome].
 
 De 1 de Fevereiro de 2001 até 31 de Janeiro de 2002:
 
-Maria Alice Gouveia Leite.
+[nome].
 
-Maria Fátima Silva Figueiredo.
+[nome].
 
-Maria da Graça da Silva Brás Magalhães Barbieri.
+[nome].
 
-Virgínia Alves da Costa.
+[nome].
 
 21 de Junho de 2001. - A Administradora-Delegada, Elizabete Castela.

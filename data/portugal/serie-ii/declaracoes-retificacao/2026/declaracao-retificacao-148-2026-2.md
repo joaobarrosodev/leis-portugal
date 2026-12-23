@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,13 +89,13 @@ Por ter sido publicado com inexatidão o Despacho n.º 1757/2026, no Diário da 
 
 Onde se lê:
 
-«Sumário: Delegação de competência na presidente da Escola Superior de Tecnologia e Gestão de Viseu, Prof.ª Doutora Esperança do Rosário Jales Ribeiro.
+«Sumário: Delegação de competência na presidente da Escola Superior de Tecnologia e Gestão de Viseu, Prof.ª [nome].
 
 [...] Despacho n.º 11834/2025 do Sr. Ministro da Ciência e Tecnologia e Ensino Superior, publicado no Diário da República n.º 194, Série II de 8 de outubro, alterado pelo Despacho n.º 12058-A/2025, publicado no Diário da República n.º 197, 2.ª série de 13 de outubro, [...]»
 
 deve ler-se:
 
-«Sumário: Delegação de competências na presidente da Escola Superior de Educação de Viseu, Prof.ª Doutora Esperança do Rosário Jales Ribeiro.
+«Sumário: Delegação de competências na presidente da Escola Superior de Educação de Viseu, Prof.ª [nome].
 
 [...] Despacho n.º 11834/2025 do Sr. Ministro da Educação, Ciência e Inovação, publicado no Diário da República n.º 194, Série II de 8 de outubro, alterado pelo Despacho n.º 12058-A/2025, publicado no Diário da República n.º 197, 2.ª série de 13 de outubro, [...]»
 

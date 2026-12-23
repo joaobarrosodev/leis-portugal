@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Edital n.º 449/2002 (2.ª série). - Torna-se público que, na reunião efectuada em 18 de Dezembro de 2001, o conselho geral do Instituto Politécnico de Lisboa, após a apreciação de uma proposta de texto, aprovou o seu Regulamento Interno, o qual se publica em anexo.
 
-8 Janeiro de 2002. - O Presidente, Alberto Augusto Antas Barros Júnior.
+8 Janeiro de 2002. - O Presidente, [nome].
 
 ## ANEXO — Regulamento Interno do Conselho Geral do IPL
 

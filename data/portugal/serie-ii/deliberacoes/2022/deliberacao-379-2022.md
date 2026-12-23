@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -533,7 +535,7 @@ Execução conforme regulamento técnico.
 
 V.3.I - Descrição detalhada dos testes de Atletismo/Aptidão Física
 
-Todas as provas abaixo descritas serão realizadas com base no protocolo de testes de aptidão física do Brockport Physical Fitness Test Manual - A Health-Related Assessment For Youngsters With Disabilities (Winnick & Short, 2014).
+Todas as provas abaixo descritas serão realizadas com base no protocolo de testes de aptidão física do Brockport Physical Fitness Test Manual - A [nome] (Winnick & Short, 2014).
 
 a) Capacidade Aeróbia
 

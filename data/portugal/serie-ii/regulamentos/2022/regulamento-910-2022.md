@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ I) Organização dos Serviços Clínicos:
 
 1.1 - A Direção Clínica:
 
-i) A direção clínica é exercida pela Dr.ª Márcia Maria Teles Campos médica dentista, inscrita na Ordem dos Médicos Dentistas, Cédula Profissional n.º 2905 nomeada pelo Executivo da Junta de Freguesia de Faro, pelo período de um ano, sendo automaticamente renovável por iguais períodos, podendo qualquer das partes proceder à sua rescisão comunicando essa intenção com pelo menos trinta (30) dias de antecedência;
+i) A direção clínica é exercida pela Dr.ª [nome] médica dentista, inscrita na Ordem dos Médicos Dentistas, Cédula Profissional n.º [número] nomeada pelo Executivo da Junta de Freguesia de Faro, pelo período de um ano, sendo automaticamente renovável por iguais períodos, podendo qualquer das partes proceder à sua rescisão comunicando essa intenção com pelo menos trinta (30) dias de antecedência;
 
 ii) O diretor clínico deve propor ao Executivo da Junta de Freguesia um diretor clínico adjunto e um ou mais assessores, nos quais poderá, por meio de ordem de serviço complementar, delegar competências caso considere necessário ou conveniente ao melhor funcionamento do consultório;
 
-iii) Em caso de ausência do diretor clínico, o diretor clínico adjunto assumirá automaticamente as funções de diretor clínico em sua substituição, sendo desde já nomeado como diretor clínico adjunto o Dr. Ovídio César da Mota Campos;
+iii) Em caso de ausência do diretor clínico, o diretor clínico adjunto assumirá automaticamente as funções de diretor clínico em sua substituição, sendo desde já nomeado como diretor clínico adjunto o Dr. [nome];
 
 iv) Em caso de substituição do quadro médico será nomeado Diretor Clínico o médico substituto, desde que inscrito na Ordem dos Médicos Dentistas.
 

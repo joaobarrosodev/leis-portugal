@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 223/2006
 
-Deliberação n.º 223/2006. - Deliberação social unânime por escrito. - Aos 15 dias do mês de Novembro de 2005, de acordo com a vontade expressa pelo Estado Português, devidamente representado pela licenciada Ana Beatriz de Azevedo Dias Antunes Freitas, nos termos do despacho conjunto dos Secretários de Estado do Tesouro e Finanças e da Saúde de 28 de Outubro de 2005, na qualidade de detentor da totalidade do capital social do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia de Lisboa, S. A, no valor de Euro 49 880 000, com sede na Rua do Professor Lima Basto, 1099-023, em Lisboa, pessoa colectiva n.º 506361616, foi deliberado favoravelmente o pedido de levantamento de incompatibilidade apresentado, nos termos dos n.os 3 e 4 do artigo 7.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407), de 26 de Agosto, autorizando o Dr. Ricardo Jorge Martins da Luz a acumular, com efeitos reportados a 21 de Junho de 2005, o exercício de actividade de clínica privada no Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia de Lisboa, S. A., de acordo com o protocolo assinado em 9 de Junho de 2005, por se entender que do exercício, por parte daquele membro do conselho de administração, da actividade em apreço não resulta qualquer incompatibilidade ou conflito de interesses com o exercício do cargo de presidente do conselho de administração da sociedade, bem como o facto do exercício da mesma não colocar em causa a total disponibilidade para o exercício deste cargo.
+Deliberação n.º 223/2006. - Deliberação social unânime por escrito. - Aos 15 dias do mês de Novembro de 2005, de acordo com a vontade expressa pelo Estado Português, devidamente representado pela licenciada [nome], nos termos do despacho conjunto dos Secretários de Estado do Tesouro e Finanças e da Saúde de 28 de Outubro de 2005, na qualidade de detentor da totalidade do capital social do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia de Lisboa, S. A, no valor de Euro 49 880 000, com sede na Rua do Professor Lima Basto, 1099-023, em Lisboa, pessoa colectiva n.º 506361616, foi deliberado favoravelmente o pedido de levantamento de incompatibilidade apresentado, nos termos dos n.os 3 e 4 do artigo 7.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407), de 26 de Agosto, autorizando o Dr. [nome] a acumular, com efeitos reportados a 21 de Junho de 2005, o exercício de actividade de clínica privada no Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia de Lisboa, S. A., de acordo com o protocolo assinado em 9 de Junho de 2005, por se entender que do exercício, por parte daquele membro do conselho de administração, da actividade em apreço não resulta qualquer incompatibilidade ou conflito de interesses com o exercício do cargo de presidente do conselho de administração da sociedade, bem como o facto do exercício da mesma não colocar em causa a total disponibilidade para o exercício deste cargo.
 
 20 de Dezembro de 2005. - A Secretária-Geral, Carla Paulo Henriques.

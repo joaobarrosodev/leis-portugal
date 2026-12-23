@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 Regulamento do Programa de Apoio ao Estudo da Junta de Freguesia da União das Freguesias de Alvite e Passos
 
-Eduarda Filipa Mateus Gonçalves, Dr.ª, Presidente da Junta de Freguesia da União das Freguesias de Alvite e Passos, torna público, para os devidos e legais efeitos, nos termos do disposto no artigo 56.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, conjugado com o artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, que a Assembleia de Freguesia da União das Freguesias de Alvite e Passos, sob proposta da Junta de Freguesia, aprovou o Regulamento do Programa de Apoio ao Estudo da Junta de Freguesia da União das Freguesias de Alvite e Passos.
+[nome], Dr.ª, Presidente da Junta de Freguesia da União das Freguesias de Alvite e Passos, torna público, para os devidos e legais efeitos, nos termos do disposto no artigo 56.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, conjugado com o artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, que a Assembleia de Freguesia da União das Freguesias de Alvite e Passos, sob proposta da Junta de Freguesia, aprovou o Regulamento do Programa de Apoio ao Estudo da Junta de Freguesia da União das Freguesias de Alvite e Passos.
 
 O referido Regulamento entra em vigor no dia seguinte ao da sua publicação na 2.ª série do Diário da República.
 
@@ -120,7 +122,7 @@ A Junta de Freguesia da União das Freguesias de Alvite e Passos, no exercício 
 
 Atento o facto de o início de cada ano letivo representar um acréscimo significativo de encargos financeiros para os agregados familiares, designadamente com a aquisição de manuais escolares e demais material didático, revela-se necessário instituir mecanismos de apoio que concorram para a redução desses encargos, garantindo, assim, condições de acesso equitativo ao sistema educativo.
 
-Nos termos do artigo 101.º do Código do Procedimento Administrativo, o projeto do presente Regulamento foi submetido a consulta pública pelo prazo de 30 dias, mediante Edital subscrito pela Senhora Presidente da Junta de Freguesia da União das Freguesias de Alvite e Passos, Dr.ª Eduarda Filipa Mateus Gonçalves, datado de 12 de maio de 2026.
+Nos termos do artigo 101.º do Código do Procedimento Administrativo, o projeto do presente Regulamento foi submetido a consulta pública pelo prazo de 30 dias, mediante Edital subscrito pela Senhora Presidente da Junta de Freguesia da União das Freguesias de Alvite e Passos, Dr.ª [nome], datado de 12 de maio de 2026.
 
 Nestes termos, ao abrigo do disposto na alínea f) do n.º 1 do artigo 9.º e na alínea h) do n.º 1 do artigo 16.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, é aprovado o presente Regulamento do Programa de Apoio ao Estudo.
 

@@ -4,7 +4,7 @@ id: pt:dre:212303711:por
 title: Portaria n.º 189/2023
 short_title: null
 summary: Autoriza a Infraestruturas de Portugal, S. A., a proceder à reprogramação dos encargos relativos ao contrato para
-  a empreitada «EN14 - Interface Rodoferroviário da Trofa/Santana, incluindo nova ponte sobre Rio Ave»
+  a empreitada «EN14 - Interface Rodoferroviário da Trofa/Santana, incluindo nova ponte sobre [nome]»
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,11 +129,11 @@ O [Decreto-Lei n.º 53-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-l
 
 Assim, considerando que a Infraestruturas de Portugal, S. A., é uma empresa pública sob forma de sociedade anónima reclassificada para efeitos orçamentais, integrando o perímetro do Orçamento do Estado, sendo-lhe aplicáveis as disposições em matéria de assunção de encargos plurianuais, tendo a seu cargo a administração e gestão da infraestrutura rodoviária e ferroviária nacional;
 
-Considerando que, nesse âmbito, pretende lançar um procedimento para contratualizar uma empreitada a que designou de «EN14 - Interface Rodoferroviário da Trofa/Santana, incluindo nova ponte sobre Rio Ave»;
+Considerando que, nesse âmbito, pretende lançar um procedimento para contratualizar uma empreitada a que designou de «EN14 - Interface Rodoferroviário da Trofa/Santana, incluindo nova ponte sobre [nome]»;
 
 Considerando que o procedimento em causa se enquadra no âmbito dos Investimentos em Missing Links e Aumento de Capacidade da Rede da Componente 7 do Plano de Recuperação e Resiliência;
 
-Considerando, ainda, que a empreitada da «EN14 - Interface Rodoferroviário da Trofa/Santana, incluindo nova ponte sobre Rio Ave» tem execução plurianual, torna-se necessário proceder à repartição plurianual dos encargos financeiros do contrato a celebrar.
+Considerando, ainda, que a empreitada da «EN14 - Interface Rodoferroviário da Trofa/Santana, incluindo nova ponte sobre [nome]» tem execução plurianual, torna-se necessário proceder à repartição plurianual dos encargos financeiros do contrato a celebrar.
 
 Para concretização dos objetivos acima indicados, foi concedida, pelo Ministro das Infraestruturas e da Habitação, autorização para assunção dos encargos orçamentais estimados, através da [Portaria n.º 358/2021](https://diariodarepublica.pt/dr/detalhe/portaria/358-2021-170653501), de 25 de agosto, publicada no Diário da República, 2.ª série, n.º 171, de 2 de setembro de 2021, no montante global de (euro) 8 000 000,00, a executar entre os anos de 2022 a 2024.
 
@@ -141,7 +143,7 @@ Por outro lado, há necessidade de reajustar os encargos previstos inicialmente 
 
 Nestes termos, e em conformidade com o disposto na alínea c) do n.º 1 do artigo 5.º e do artigo 6.º do [Decreto-Lei n.º 53-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-b-2021-165721068), de 23 de junho, alterado pelo artigo 153.º do [Decreto-Lei n.º 10/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2023-207177836), de 8 de fevereiro, manda o Governo, pelo Ministro das Infraestruturas, o seguinte:
 
-1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato para a empreitada «EN14 - Interface Rodoferroviário da Trofa/Santana, incluindo nova ponte sobre Rio Ave», até ao montante global de (euro) 17 000 000,00.
+1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato para a empreitada «EN14 - Interface Rodoferroviário da Trofa/Santana, incluindo nova ponte sobre [nome]», até ao montante global de (euro) 17 000 000,00.
 
 2 - Os encargos orçamentais decorrentes da execução do contrato acima referido são repartidos da seguinte forma:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Regulamento do ciclo de estudos conducente ao grau de mestre em Organização e 
 
 A Universidade Nova de Lisboa, através da Faculdade de Ciências Médicas (FCM), e a Universidade Atlântica (UATLA) conferem em associação o Diploma de Pós Graduação em Organização e Qualidade no Laboratório de Análises Clínicas e o grau de mestre em Organização e Qualidade no Laboratório de Análises Clínicas e publicam as normas regulamentares a seguir transcritas.
 
-23 de Março de 2010. - O Presidente do Conselho de Administração Executivo da EIA, SA - Dr. Artur Ryder Torres Pereira.
+23 de Março de 2010. - O Presidente do Conselho de Administração Executivo da EIA, SA - Dr. [nome].
 
 Regulamento
 

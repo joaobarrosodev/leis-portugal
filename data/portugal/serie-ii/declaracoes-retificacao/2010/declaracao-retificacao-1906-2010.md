@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1906/2010
 
-Em virtude de ter saído com inexactidão o despacho (extracto) n.º 8990/2010, publicado no Diário da República, 2.ª série, n.º 101, de 25 de Maio de 2010, a p. 28 934, novamente se publica. Assim, onde se lê «Hugo Miguel Ribeiro Caldeira, Raquel Conceição Martins Lourenço e Isabel Alexandra Sevivas Ribeiro, [...], por um ano, a partir de 01 de Setembro de 2010.» deve ler-se «Hugo Miguel Ribeiro Caldeira, Raquel Conceição Martins Lourenço e Isabel Alexandra Sevivas Ribeiro, [...], a partir de 1 de Setembro de 2010.»
+Em virtude de ter saído com inexactidão o despacho (extracto) n.º 8990/2010, publicado no Diário da República, 2.ª série, n.º 101, de 25 de Maio de 2010, a p. 28 934, novamente se publica. Assim, onde se lê «[nome], [nome], [...], por um ano, a partir de 01 de Setembro de 2010.» deve ler-se «[nome], [nome], [...], a partir de 1 de Setembro de 2010.»
 
 8 de Setembro de 2010. - O Vogal do Conselho de Administração, Carlos Canaveira.
 

@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -303,19 +305,19 @@ Depois desta eliminação volta-se à primeira votação, mas apenas com os cand
 
 VII - Júri do concurso:
 
-Presidente: Doutor Luís José Proença de Figueiredo Neves, Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra
+Presidente: Doutor [nome], Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra
 
 Vogais:
 
-Doutor Luís Manuel Marques da Costa Caires, Professor Catedrático do Departamento de Informática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Doutor [nome], Professor Catedrático do Departamento de Informática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Doutor Pedro João Valente Dias Guerreiro, Professor Catedrático da Faculdade de Ciências da Universidade do Algarve;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências da Universidade do Algarve;
 
-Doutor Nuno Fuentecilla Maia Ferreira Neves, Professor Associado com Agregação do Departamento de Informática da Faculdade de Ciências da Universidade de Lisboa;
+Doutor [nome], Professor Associado com Agregação do Departamento de Informática da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutor Henrique Santos do Carmo Madeira, Professor Catedrático do Departamento de Engenharia Informática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutor [nome], Professor Catedrático do Departamento de Engenharia Informática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutor Edmundo Heitor da Silva Monteiro, Professor Catedrático do Departamento de Engenharia Informática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], Professor Catedrático do Departamento de Engenharia Informática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 Para constar se lavrou o presente Edital, que vai ser afixado na Porta Férrea, publicado na 2.ª série do Diário da República, na Bolsa de Emprego Público (BEP) e nos sítios da Internet da Universidade de Coimbra e da Fundação para a Ciência e a Tecnologia, I. P. (Eracarrers), em língua portuguesa e inglesa.
 

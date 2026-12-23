@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ I - Introdução
 
 Nos termos da alínea a) do n.º 2 do artigo 5.º da Lei Orgânica do Instituto dos Vinhos do Douro e do Porto, IP (IVDP, IP), publicada pelo [Decreto-Lei n.º 47/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2007-518860), de 27 de Fevereiro, é competência do Presidente do IVDP, IP, a publicação do Comunicado de Vindima anual, ratificado pelo Conselho Interprofissional do IVDP, IP, incorporando as normas estabelecidas por cada secção especializada «Porto» e «Douro», nos termos da alínea d) do n.º 1 do artigo 7.º da citada Lei Orgânica.
 
-II - Mosto Generoso Autorizado (Benefício)
+II - [nome] (Benefício)
 
 1 - É fixado em 110.000 pipas de 550 litros o quantitativo de mosto a beneficiar.
 
@@ -168,29 +170,29 @@ IV - Normas de Compra
 
 As normas a que deverão obedecer as compras a efectuar na vindima para efeitos de obtenção de capacidade de venda, nos termos da legislação aplicável, são as seguintes:
 
-Autorizações de Produção de Mosto Generoso
+Autorizações de Produção de [nome]
 
-1 - Nos termos da Circular de Cepas enviada aos viticultores nesta campanha, a Autorização de Produção de Mosto Generoso (APMG) apenas é enviada aos viticultores que possuam na sua exploração parcelas com direito a mosto generoso; para os restantes a Circular de Cepas é documento suficiente para efeitos de Declaração de Colheita e Produção (DCP).
+1 - Nos termos da Circular de Cepas enviada aos viticultores nesta campanha, a Autorização de Produção de [nome] (APMG) apenas é enviada aos viticultores que possuam na sua exploração parcelas com direito a mosto generoso; para os restantes a Circular de Cepas é documento suficiente para efeitos de Declaração de Colheita e Produção (DCP).
 
 2 - A APMG tem por base a classificação atribuída aos prédios ou parcelas segundo o seu potencial qualitativo, através do método da pontuação previsto na [Portaria n.º 413/2001](https://diariodarepublica.pt/dr/detalhe/portaria/413-2001-163642), de 18 de Abril, na preocupação de eleger, dentro das parcelas da Região Demarcada do Douro (RDD), as melhores para produção de vinho generoso.
 
 3 - Até ao dia 20 de Agosto são enviadas aos viticultores as respectivas APMG, à excepção das que ainda se encontram retidas para análise no IVDP, IP, as quais serão enviadas à medida que forem decididas.
 
-4 - A APMG é constituída por um quadro que contém a informação das parcelas de cada viticultor, respectiva classe, área, somatórios das áreas e quantitativo de mosto atribuído que, quando for caso disso, deverá ser entregue à entidade compradora/vinificadora, pelo Comprovativo da Transacção de Mosto Generoso, destacável, que deverá ficar na posse do titular da APMG.
+4 - A APMG é constituída por um quadro que contém a informação das parcelas de cada viticultor, respectiva classe, área, somatórios das áreas e quantitativo de mosto atribuído que, quando for caso disso, deverá ser entregue à entidade compradora/vinificadora, pelo Comprovativo da [nome], destacável, que deverá ficar na posse do titular da APMG.
 
 5 - Relativamente às parcelas que possuam a casta Moscatel-Galego-Branco, na coluna 3 da APMG será indicada a respectiva percentagem que incide sobre área apta da parcela.
 
 6 - Apenas se consideram válidos para efeitos de transacção, as autorizações e comprovativos de transacção que estejam devidamente assinados e carimbados pelo representante da entidade compradora acreditado junto do IVDP, IP, e pelo titular da APMG.
 
-7 - No decurso da vindima poderá ser verificada a conformidade do preenchimento da APMG e do Comprovativo de Transacção destacável.
+7 - No decurso da vindima poderá ser verificada a conformidade do preenchimento da [nome] destacável.
 
 8 - A listagem com as características de cada parcela, por freguesia, a que se refere o n.º 3 do artigo 4.º da [Portaria n.º 413/2001](https://diariodarepublica.pt/dr/detalhe/portaria/413-2001-163642), de 18 de Abril, está disponível no sítio www.ivdp.pt.
 
-9 - Os viticultores poderão ainda consultar e imprimir a sua Circular de Cepas e a APMG no sítio www.ivdp.pt, mediante a introdução do n.º de entidade e da respectiva senha de acesso impressa quer no canto superior esquerdo da Circular de Cepas, quer no Comprovativo da Transacção de Mosto Generoso da APMG. Os Agentes Económicos, ou seus legais representantes, podem ainda obter as respectivas senhas de acesso ao balcão do IVDP, IP em Peso da Régua.
+9 - Os viticultores poderão ainda consultar e imprimir a sua Circular de Cepas e a APMG no sítio www.ivdp.pt, mediante a introdução do n.º de entidade e da respectiva senha de acesso impressa quer no canto superior esquerdo da Circular de Cepas, quer no Comprovativo da [nome]. Os Agentes Económicos, ou seus legais representantes, podem ainda obter as respectivas senhas de acesso ao balcão do IVDP, IP em Peso da Régua.
 
 10 - As reclamações, após recepção da APMG, deverão ser efectuadas no IVDP, IP até ao dia 17 de Setembro, salvo para as emitidas após esta data, cujo prazo de reclamação é de 7 dias úteis após a data da sua emissão. As reclamações que incidam sobre a informação cadastral da Circular de Cepas só serão consideradas para a vindima de 2011.
 
-Transferência de Autorização de Produção de Mosto Generoso
+Transferência de Autorização de Produção de [nome]
 
 11 - É admitida a transferência de APMG entre prédios ou parcelas do mesmo viticultor, de igual ou inferior classificação para superior e até ao limite do rendimento por hectare definido por lei (55 hl/ha), sem prejuízo de poder ser estabelecido um valor inferior tendo em conta as perspectivas efectivas de produção, mediante requerimento dirigido ao Presidente do IVDP, IP.
 

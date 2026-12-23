@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 1457/2001 - AP. - Por deliberação de 22 de Junho de 2001 do conselho de administração do Hospital Dr. Francisco Zagalo foram autorizadas as renovações dos contratos a termo certo, por seis meses, renováveis, com os seguintes assistentes administrativos:
 
-Susana Gentil Magalhães Cardoso Alves - com efeitos a 17 de Julho de 2001.
+[nome] - com efeitos a 17 de Julho de 2001.
 
-Teresa Maria Valente Silva Mendes - com efeitos a 17 de Julho de 2001.
+[nome] - com efeitos a 17 de Julho de 2001.
 
-Jorge Manuel Silva Lopes - com efeitos a 17 de Julho de 2001.
+[nome] - com efeitos a 17 de Julho de 2001.
 
-Arlete Carla Sousa Cardoso - com efeitos a 17 de Julho de 2001.
+[nome] - com efeitos a 17 de Julho de 2001.
 
-Maria Júlia Silva Lamarão - com efeitos a 17 de Julho de 2001.
+[nome] - com efeitos a 17 de Julho de 2001.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

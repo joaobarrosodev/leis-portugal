@@ -4,7 +4,7 @@ id: pt:dre:922430174:por
 title: Deliberação n.º 803/2025
 short_title: null
 summary: Delegação de competências do conselho diretivo da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e
-  Vale do Tejo, IP, na presidente do conselho diretivo e no vice-presidente do conselho diretivo Joaquim Sardinha.
+  Vale do Tejo, IP, na presidente do conselho diretivo e no vice-presidente do conselho diretivo [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ validation:
 
 O Conselho Diretivo, da CCDR Lisboa e Vale do Tejo, I. P., no âmbito da delegação de competências conferida pelo Despacho n.º 5895/2024, de 24 de maio de 2024, publicado no Diário da República, 2.ª série, n.º 101, conjugado com disposto nos artigos 44.º a 47.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, visando uma maior agilização e celeridade dos procedimentos, que não ficam assim dependentes das reuniões quinzenais do referido Órgão, determinou, em reunião de Conselho Diretivo, de 30 de maio de 2025, através da Deliberação 41, 42 e 43 de 2025, delegar, nos termos do artigo 109.º do Código dos Contratos Públicos (CCP), aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, todas as competências atribuídas para a decisão de contratar, sem prejuízo do disposto na parte final no n.º 2 do artigo 69.º do CCP, nos termos seguintes:
 
-1 - Delegar, na Presidente, Maria Teresa Mourão de Almeida, todas as competências atribuídas para a decisão de contratar, sem prejuízo do disposto na parte final no n.º 2 do artigo 69.º do CCP, referente ao procedimento de Concurso Limitado Por Prévia Qualificação para a Aquisição de Serviços de Desenvolvimento Aplicacional e de Manutenção e Suporte do Sistema de Informação de Gestão do Programa Operacional Regional Lisboa 2020 e Encerramento e Transferência da Informação para o Servidor da CCDR-LVT, I. P.;
+1 - Delegar, na Presidente, [nome], todas as competências atribuídas para a decisão de contratar, sem prejuízo do disposto na parte final no n.º 2 do artigo 69.º do CCP, referente ao procedimento de Concurso Limitado Por Prévia Qualificação para a Aquisição de Serviços de Desenvolvimento Aplicacional e de Manutenção e Suporte do Sistema de Informação de Gestão do Programa Operacional Regional Lisboa 2020 e Encerramento e Transferência da Informação para o Servidor da CCDR-LVT, I. P.;
 
-2 - Delegar, no Vice-Presidente, Joaquim Francisco da Silva Sardinha, todas as competências atribuídas para a decisão de contratar, sem prejuízo do disposto na parte final no n.º 2 do artigo 69.º do CCP, referente aos procedimentos de:
+2 - Delegar, no Vice-Presidente, [nome], todas as competências atribuídas para a decisão de contratar, sem prejuízo do disposto na parte final no n.º 2 do artigo 69.º do CCP, referente aos procedimentos de:
 
 2.1 - Aquisição de serviços de comunicações unificadas;
 

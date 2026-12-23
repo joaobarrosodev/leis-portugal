@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 87/2001 - AP. - Por deliberação do conselho de administração de 7 de Dezembro de 2000:
 
-João Manuel Palhares de Carvalho - nomeado definitivamente, por urgente conveniência de serviço, a partir do dia 15 de Dezembro de 2000, assistente graduado de ortopedia, escalão 3, índice 170, em regime de dedicação exclusiva de 42 horas semanais, da carreira médica hospitalar do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 872/92](https://diariodarepublica.pt/dr/detalhe/portaria/872-1992-234905), de 8 de Setembro, e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado definitivamente, por urgente conveniência de serviço, a partir do dia 15 de Dezembro de 2000, assistente graduado de ortopedia, escalão 3, índice 170, em regime de dedicação exclusiva de 42 horas semanais, da carreira médica hospitalar do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 872/92](https://diariodarepublica.pt/dr/detalhe/portaria/872-1992-234905), de 8 de Setembro, e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 7 de Dezembro de 2000. - Pelo Conselho de Administração, o Director Clínico, José Alberto Dias Santos.

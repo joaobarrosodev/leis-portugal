@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 669/2005. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 21 de Abril de 2005:
 
-Cristina Isabel dos Santos Guerreiro Madeira e Maria da Conceição da Costa Cabrita Rodrigues - nomeadas, precedendo concurso público, técnicas superiores principais da carreira de técnico superior de serviço social do quadro de pessoal do extinto Hospital de São Teotónio - Viseu. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeadas, precedendo concurso público, técnicas superiores principais da carreira de técnico superior de serviço social do quadro de pessoal do extinto Hospital de São Teotónio - Viseu. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 26 de Abril de 2005. - O Administrador de Recursos Humanos, Luís Botelho.

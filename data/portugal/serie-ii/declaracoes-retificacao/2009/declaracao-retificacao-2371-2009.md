@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Procedimento concursal para provimento de seis postos de trabalho na categoria d
 
 No seguimento do procedimento concursal, publicado no Diário da República, 2.ª série, n.º 64, de 1 de Abril de 2009, na bolsa de emprego público (BEP), n.º OE200904/0017, no Jornal de Notícias, n.º 307, de 4 de Abril de 2009, e com a declaração de rectificação ao aviso n.º 1107/2009, de 21 de Abril, de abertura, e para os efeitos consignados no artigo 32.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, rectifica-se que onde se lê:
 
-«Os candidatos compreendidos entre Maria Adriana da Costa Semedo Nobre e Maria Luísa Faria Martins deverão comparecer no dia 23 de Setembro, pelas 9 horas, no Salão Nobre desta Câmara Municipal.»
+«Os candidatos compreendidos entre [nome] deverão comparecer no dia 23 de Setembro, pelas 9 horas, no Salão Nobre desta Câmara Municipal.»
 
 deve ler-se:
 
-«Os candidatos compreendidos entre Maria Adriana da Costa Semedo Nobre e Maria Madalena de Castro Fernandes de Passos deverão comparecer no dia 23 de Setembro, pelas 9 horas no salão nobre desta Câmara Municipal.»
+«Os candidatos compreendidos entre [nome] deverão comparecer no dia 23 de Setembro, pelas 9 horas no salão nobre desta Câmara Municipal.»
 
 10 de Setembro de 2009. - A Vereadora da Área de Recursos Humanos, Ana Margarida Ferreira da Silva.
 

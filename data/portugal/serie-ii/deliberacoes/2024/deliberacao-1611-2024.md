@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Delegação de competências
 
-1 - Ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, conjugado com a alínea d) do n.º 1 do artigo 7.º, n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, com o n.º 1 do artigo 25.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, é delegada, na diretora do Departamento do Cinema e do Audiovisual do Instituto do Cinema e do Audiovisual, I. P. (ICA, I. P.), a licenciada Mara Solange Malhão de Jesus Gil, a competência para autorizar a prestação de trabalho suplementar em dia normal de trabalho, nos dias de descanso semanal, obrigatório ou complementar e nos feriados, circunscrito a situações relativas a acompanhamento técnico das reuniões dos júris dos concursos de apoio financeiro, ou situações análogas, sem prejuízo das que lhe estão cometidas por lei e das já delegadas, referidas na [Deliberação n.º 228/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/228-2024-852874525), de 26 de janeiro, publicada no Diário da República, de 16 de fevereiro de 2024.
+1 - Ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, conjugado com a alínea d) do n.º 1 do artigo 7.º, n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, com o n.º 1 do artigo 25.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, é delegada, na diretora do Departamento do Cinema e do Audiovisual do Instituto do Cinema e do Audiovisual, I. P. (ICA, I. P.), a licenciada [nome], a competência para autorizar a prestação de trabalho suplementar em dia normal de trabalho, nos dias de descanso semanal, obrigatório ou complementar e nos feriados, circunscrito a situações relativas a acompanhamento técnico das reuniões dos júris dos concursos de apoio financeiro, ou situações análogas, sem prejuízo das que lhe estão cometidas por lei e das já delegadas, referidas na [Deliberação n.º 228/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/228-2024-852874525), de 26 de janeiro, publicada no Diário da República, de 16 de fevereiro de 2024.
 
 2 - A presente Deliberação produz efeitos desde a data da sua assinatura.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2480,7 +2482,7 @@ Artes e Artimanhas da Terra para o Mar - Euro 20;
 
 As Realidades do Tempo - Euro 5,24;
 
-Cantigas de Bem Querer e Outros Versos - Euro 2,49;
+[nome] - Euro 2,49;
 
 Cartas sem Código Postal - Euro 3,93;
 
@@ -2496,13 +2498,13 @@ Notícias Históricas de Tavira 1242-1840 - Euro 7,86;
 
 O Caminho - Euro 2,61;
 
-O Olhar, a Escuta e o Sentir em Emiliano Costa - Euro 20,16;
+O Olhar, a Escuta e o Sentir em [nome] - Euro 20,16;
 
-Os Moinhos da Rocha - Euro 2,61;
+[nome] - Euro 2,61;
 
 Os Pássaros e o Azul;
 
-Poesias ou Banalidades Poéticas - Euro 5,24;
+Poesias ou [nome] - Euro 5,24;
 
 Ponto e Vírgula - Euro3,93;
 

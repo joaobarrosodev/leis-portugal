@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Portaria n.º 1528/2002 (2.ª série). - Por portaria de 1 de Outubro de 2002 do GEN CEME, ingressaram nos QP no quadro técnico de exploração das transmissões e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP OF AL GRAD (05003585) Francisco José Alcobia dos Santos Mateus - CTP/RMS - 15,52.
+ASP OF AL GRAD ([número]) [nome] - CTP/RMS - 15,52.
 
-ASP OF AL GRAD (00353687) Pedro Manuel da Silva Ferreira - EPT - 15,45.
+ASP OF AL GRAD ([número]) [nome] - EPT - 15,45.
 
-ASP OF AL GRAD (01317485) Nuno Manuel Jorge Miranda - QG/ZMM - 13,75.
+ASP OF AL GRAD ([número]) [nome] - QG/ZMM - 13,75.
 
-ASP OF AL GRAD (02666187) Joaquim Manuel Rodrigues Bernardo - QG/ZMA - 13,61.
+ASP OF AL GRAD ([número]) [nome] - QG/ZMA - 13,61.
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2002, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

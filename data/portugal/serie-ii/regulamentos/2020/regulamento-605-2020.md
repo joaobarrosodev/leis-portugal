@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -326,7 +328,7 @@ d) No fim do prazo mencionado na alínea anterior, o médico veterinário assist
 
 1 - No caso de não reclamação ou restituição, o CROAC anuncia pelos meios usuais, a existência destes animais com vista à cedência gratuita ou adoção, por pessoas singulares ou coletivas que demonstrem possuir as condições legais obrigatórias de alojamento e maneio dos animais.
 
-2 - As pessoas singulares ou coletivas que pretendem a cedência ou adoção nos termos do número anterior devem entregar o Temo de Responsabilidade.
+2 - As pessoas singulares ou coletivas que pretendem a cedência ou adoção nos termos do número anterior devem entregar o [nome].
 
 3 - Os animais cedidos ou adotados devem ser alvo de procedimentos profiláticos legalmente exigidos e podem ser sujeitos a esterilização.
 

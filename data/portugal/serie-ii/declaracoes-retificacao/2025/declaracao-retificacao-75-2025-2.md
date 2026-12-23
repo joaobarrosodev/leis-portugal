@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por ter sido publicado com inexatidão, no Diário da República, 2.ª série, n.º 11, de 16 de janeiro de 2025, o Despacho n.º 769/2025, retifica-se que onde se lê:
 
-«Ricardo Jorge González Filipe.»
+«[nome].»
 
 deve ler-se:
 
-«Ricardo Jorge González Felipe.»
+«[nome].»
 
 17 de janeiro de 2025. - O Presidente do Instituto Superior de Engenharia de Lisboa, Prof. Doutor José Manuel Peixoto do Nascimento.
 

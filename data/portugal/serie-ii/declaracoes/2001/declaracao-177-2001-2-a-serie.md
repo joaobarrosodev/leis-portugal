@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 177/2001 (2.ª série)
 
-Declaração n.º 177/2001 (2.ª série). - Para os devidos efeitos se declara que o juiz conselheiro José Maria Gonçalves Pereira renunciou, nos termos do disposto no artigo 15.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ao mandato como presidente da Alta Autoridade para a Comunicação Social, com efeitos a partir de 30 de Abril de 2001, por ter sido indigitado para o exercício de outras funções.
+Declaração n.º 177/2001 (2.ª série). - Para os devidos efeitos se declara que o juiz conselheiro [nome] renunciou, nos termos do disposto no artigo 15.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ao mandato como presidente da Alta Autoridade para a Comunicação Social, com efeitos a partir de 30 de Abril de 2001, por ter sido indigitado para o exercício de outras funções.
 
 23 de Maio de 2001. - A Secretária-Geral, Adelina Sá Carvalho.

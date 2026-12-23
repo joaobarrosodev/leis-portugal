@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 No ponto viii, «Júri do concurso», onde se lê:
 
-«Rosa M. Carro, professora catedrática do Departamento de Ciência da Computação, Universidad Autonoma de Madrid;
+«[nome], professora catedrática do Departamento de Ciência da Computação, Universidad Autonoma de Madrid;
 
 [...]
 
-António José Nunes Mendes, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra»
+[nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra»
 
 deve ler-se:
 
-«Rosa M. Carro, professora associada do Departamento de Ciência da Computação, Universidad Autonoma de Madrid;
+«[nome], professora associada do Departamento de Ciência da Computação, Universidad Autonoma de Madrid;
 
 [...]
 
-António José Nunes Mendes, professor associado com agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
+[nome], professor associado com agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
 
 21 de dezembro de 2022. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena Matos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 2836/2005 - AP. - Por despacho de 13 de Junho de 2005 da voga
 
 Centro de Saúde de Arcozelo e Boa Nova, Unidade de Arcozelo:
 
-Luís Miguel Correia Ferreira - início em 8 de Março de 2005.
+[nome] - início em 8 de Março de 2005.
 
-Marta Isabel Duarte Ferreira - início em 8 de Março de 2005.
+[nome] - início em 8 de Março de 2005.
 
 19 de Julho de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

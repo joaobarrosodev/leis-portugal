@@ -4,7 +4,7 @@ id: pt:dre:2062056:por
 title: Declaração de Rectificação n.º 677/2011
 short_title: null
 summary: Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro de 2010, o despacho
-  n.º 3107/2010, rectifica-se o nome do docente João Manuel Catela Rangel de Lima
+  n.º 3107/2010, rectifica-se o nome do docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 677/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro de 2010, no despacho n.º 3107/2010, rectifica-se o nome do docente João Manuel Catela Rangel de Lima, dispensado da profissionalização em serviço, ao abrigo do despacho n.º 18040/2008, de 24 de Junho, pelo que onde se lê «João Manuel Rangel de Lima» deve ler-se «João Manuel Catela Rangel de Lima».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro de 2010, no despacho n.º 3107/2010, rectifica-se o nome do docente [nome], dispensado da profissionalização em serviço, ao abrigo do despacho n.º 18040/2008, de 24 de Junho, pelo que onde se lê «[nome]» deve ler-se «[nome]».
 
 14 de Março de 2011. - O Director-Geral dos Recursos Humanos da Educação, Mário Agostinho Alves Pereira.
 

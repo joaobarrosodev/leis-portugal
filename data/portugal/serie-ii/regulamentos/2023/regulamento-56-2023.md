@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -236,9 +238,9 @@ O âmbito territorial de intervenção do Serviço de Atendimento e Acompanhamen
 
 9 - A localização do SAAS que abrange a União de Freguesias de Silva Escura e Dornelas está localizada:
 
-a) No Centro Social Paroquial Maria da Glória, Silva Escura, sito na rua da Calçada da Igreja, n.º 177, Cruzeiro, 3740-319 Silva Escura.
+a) No Centro Social Paroquial [nome], Silva Escura, sito na rua da Calçada da Igreja, n.º 177, Cruzeiro, 3740-319 Silva Escura.
 
-b) O atendimento descentralizado desta resposta em Dornelas será realizado às 5.as feiras das 09.00 às 12 horas no espaço da Junta de freguesia, sito Rua 30 de Junho, n.º 23, Outeiro Meão, 3740-420 Dornelas.
+b) O atendimento descentralizado desta resposta em Dornelas será realizado às 5.as feiras das 09.00 às 12 horas no espaço da Junta de freguesia, sito Rua 30 de Junho, n.º 23, [nome], 3740-420 Dornelas.
 
 10 - A Localização do SAAS que abrange as freguesias de Sever do Vouga e Talhadas está sediado:
 
@@ -250,21 +252,21 @@ b) O atendimento descentralizado desta resposta na Freguesia de Talhadas será r
 
 a) Na Associação Pró-Cidadão Deficiente Integrado, Edifício Cruzeiro sito na Av.ª S. Martinho, n.º 63, Cristelo, 3740-111 Pessegueiro do Vouga.
 
-b) O atendimento descentralizado desta resposta na União de Freguesias de Paradela e Cedrim será realizado às 5.as feiras das 14.00 às 17.00 horas em Paradela na antiga sede da junta de Paradela, sita na rua Sebastião Marques Bastos, n.º 100, Eiras, 3740-069 Paradela e das 09.00 às 12.00 horas em Cedrim nos espaços da União de Freguesia, sito no Largo do Chafariz, n.º 2, Cedrim, 3740-014 Cedrim.
+b) O atendimento descentralizado desta resposta na União de Freguesias de Paradela e Cedrim será realizado às 5.as feiras das 14.00 às 17.00 horas em Paradela na antiga sede da junta de Paradela, sita na rua [nome], n.º 100, Eiras, 3740-069 Paradela e das 09.00 às 12.00 horas em Cedrim nos espaços da União de Freguesia, sito no Largo [morada], Cedrim, [morada] Cedrim.
 
-12 - A Localização do SAAS das freguesias de Couto Esteves e de Rocas do Vouga está sediado:
+12 - A Localização do SAAS das freguesias de [nome] e de Rocas do Vouga está sediado:
 
-a) Na sede da Fundação Bernardo Barbosa de Quadros, sito na Quinta do Linheiro, Sanfins, 3740-183 Rocas do Vouga.
+a) Na sede da Fundação [nome], sito na Quinta do Linheiro, Sanfins, 3740-183 Rocas do Vouga.
 
-b) O atendimento descentralizado desta resposta na Freguesia de Couto Esteves será realizado às 5.as feiras das 09.00 às 12.00 horas na sede da Junta de Freguesia de Couto Esteves, sito na rua da Afundada, n.º 78, Couto de Cima, 3740-037 Couto de Esteves.
+b) O atendimento descentralizado desta resposta na Freguesia de [nome] será realizado às 5.as feiras das 09.00 às 12.00 horas na sede da Junta de Freguesia de [nome], sito na rua da Afundada, n.º 78, Couto de Cima, 3740-037 [nome].
 
 13 - De referir que todas estas entidades realizam uma vez por semana e mais uma tarde por mês, atendimento na sede do concelho no Serviço de Coordenação do Serviço de atendimento e acompanhamento Social.
 
 Deste modo o atendimento integrado na sede será assegurado da seguinte forma:
 
-a) 2.ª feira - Centro Social Paroquial Maria da Glória;
+a) 2.ª feira - Centro Social Paroquial [nome];
 
-b) 3.ª feira - Fundação Bernardo Barbosa de Quadros;
+b) 3.ª feira - Fundação [nome];
 
 c) 4.ª feira - Manhã - Associação Pró-Cidadão Deficiente Integrado;
 

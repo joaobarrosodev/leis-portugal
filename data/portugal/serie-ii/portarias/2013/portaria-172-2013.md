@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 A atual igreja matriz de Pechão teve origem numa primitiva Ermida de São Bartolomeu, referenciada desde 1482, cujo padroado pertenceria à Ordem de Santiago, e que foi integralmente reformulada na primeira metade do século XVIII. O templo setecentista, com o mesmo orago, é uma construção imponente, cuja fachada principal sugere um interior mais majestoso do que se verifica na realidade. A nave foi acrescentada na segunda metade do século XVIII, sendo possivelmente coeva do transepto e da reduzida capela-mor, de arquitetura vincadamente classicizante.
 
-O imóvel sofreu diversas vicissitudes no século XIX, tendo sido ocupado durante as Lutas Liberais, no seguimento das quais necessitou de profundas obras de recuperação, das quais resultaram os singelos retábulos de madeira policroma dos altares, com marmoreados fingidos, de marcado cunho popular. Entre o acervo perdido conta-se o anterior retábulo-mor, executado por volta de 1700 pelo entalhador farense Gabriel Domingos da Costa. Apesar destas circunstâncias e dos restauros pontuais posteriores, o aspeto do conjunto não foi significativamente alterado, mantendo-se os elementos exteriores arquitetónicos de estilo barroco, entre os quais se destaca a Capela dos Ossos de construção setecentista implantada na área do antigo cemitério, correspondendo ao adro murado.
+O imóvel sofreu diversas vicissitudes no século XIX, tendo sido ocupado durante as Lutas Liberais, no seguimento das quais necessitou de profundas obras de recuperação, das quais resultaram os singelos retábulos de madeira policroma dos altares, com marmoreados fingidos, de marcado cunho popular. Entre o acervo perdido conta-se o anterior retábulo-mor, executado por volta de 1700 pelo entalhador farense [nome]. Apesar destas circunstâncias e dos restauros pontuais posteriores, o aspeto do conjunto não foi significativamente alterado, mantendo-se os elementos exteriores arquitetónicos de estilo barroco, entre os quais se destaca a Capela dos Ossos de construção setecentista implantada na área do antigo cemitério, correspondendo ao adro murado.
 
 A classificação da Igreja de São Bartolomeu, matriz de Pechão, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico e religioso, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica e urbanística.
 

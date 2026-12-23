@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2043758:por
 title: Portaria n.º 245/2007
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TINF 059482-C, Artur Manuel Monteiro Francisco
+summary: Promoção ao posto de MAJ do CAP TINF [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TINF:
 
 Major:
 
-CAP TINF Q 059482-C, Artur Manuel Monteiro Francisco, COFA.
+CAP TINF Q [número], [nome], COFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pelo abate ao quadro permanente do MAJ TINF 070840-C, João Arnão Metello Relvas Lopes Manso, verificada em 31 de Dezembro de 2006.
+Preenche a vaga em aberto no respectivo quadro especial pelo abate ao quadro permanente do MAJ TINF [número], [nome], verificada em 31 de Dezembro de 2006.
 
 Conta a antiguidade e os efeitos administrativos desde 31 de Dezembro de 2006.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,15 +111,15 @@ João Albino Rainho Ataíde das Neves, Presidente da Câmara Municipal da Figuei
 
 Pela FESAP, Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-Jorge Nobre dos Santos, Secretário-Geral da FESAP, e
+[nome], Secretário-Geral da FESAP, e
 
-José Joaquim Abraão, Vice-Secretário Geral da FESAP.
+[nome], Vice-Secretário Geral da FESAP.
 
 E Pelo SNBP, Sindicato Nacional dos Bombeiros Profissionais:
 
-Sérgio Rui Martins Carvalho, Presidente e mandatário do SNBP, e
+[nome], Presidente e mandatário do SNBP, e
 
-João Pedro Aleixo da Costa, Secretário Coordenador e mandatário do SNBP.
+[nome], Secretário Coordenador e mandatário do SNBP.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -623,15 +625,15 @@ João Albino Rainho Ataíde das Neves, Presidente da Câmara Municipal.
 
 Pela FESAP, Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-Jorge Nobre dos Santos, Secretário-Geral da FESAP.
+[nome], Secretário-Geral da FESAP.
 
-José Joaquim Abraão, Vice-Secretário-Geral da FESAP.
+[nome], Vice-Secretário-Geral da FESAP.
 
 Pelo SNBP, Sindicato Nacional dos Bombeiros Profissionais:
 
-Sérgio Rui Martins Carvalho, Presidente e Mandatário do SNBP.
+[nome], Presidente e Mandatário do SNBP.
 
-João Pedro Aleixo da Costa, Secretário-Coordenador e Mandatário do SNBP.
+[nome], Secretário-Coordenador e Mandatário do SNBP.
 
 Depositado em 30 de junho de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 23/2015, a fls. 36 do livro n.º 1.
 

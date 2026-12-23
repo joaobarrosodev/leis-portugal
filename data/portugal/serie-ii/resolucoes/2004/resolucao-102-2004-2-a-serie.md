@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,11 +111,11 @@ Assim:
 
 Ao abrigo do n.º 1 do artigo 5.º dos Estatutos da Rede Ferroviária Nacional - REFER, E. P., aprovados pelo [Decreto-Lei n.º 104/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-1997-476739), de 29 de Abril, alterado pelo [Decreto-Lei n.º 270/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2003-466832), de 28 de Outubro, e nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar a seu pedido os licenciados José de Sá Braamcamp Sobral, José Osório da Gama e Castro, Luís Miguel Silva e José Roque de Pinho Marques Guedes, respectivamente, dos cargos de presidente, vice-presidente e vogais do conselho de administração da Rede Ferroviária Nacional - REFER, E. P.
+1 - Exonerar a seu pedido os licenciados [nome], [nome], [nome], respectivamente, dos cargos de presidente, vice-presidente e vogais do conselho de administração da Rede Ferroviária Nacional - REFER, E. P.
 
-2 - Exonerar o licenciado António Bentes Correia Alemão do cargo de vogal do conselho de administração da Rede Ferroviária Nacional - REFER, E. P.
+2 - Exonerar o licenciado [nome] do cargo de vogal do conselho de administração da Rede Ferroviária Nacional - REFER, E. P.
 
-3 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, os licenciados José de Sá Braamcamp Sobral, José Osório da Gama e Castro, Manuel Alfredo Aguiar de Carvalho, Luís Miguel Silva e José Roque de Pinho Marques Guedes, respectivamente, para os cargos de presidente, vice-presidente e vogais do conselho de administração da Rede Ferroviária Nacional - REFER, E. P.
+3 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, os licenciados [nome], [nome], [nome], [nome], respectivamente, para os cargos de presidente, vice-presidente e vogais do conselho de administração da Rede Ferroviária Nacional - REFER, E. P.
 
 4 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação.
 

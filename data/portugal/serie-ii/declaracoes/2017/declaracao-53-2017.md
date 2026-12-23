@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -161,7 +163,7 @@ Albufeira de Águas Públicas de Montargil e faixa de proteção
 
 2 - No plano de água qualquer uso ou atividade está sujeito a parecer da autoridade de recursos hídricos.
 
-3 - A zona de proteção da albufeira foi ajustada em função dos limites dos aglomerados urbanos de Montargil, Gavião, Cansado e Foros do Mocho, os quais ficam dela totalmente excluídos. Dos aglomerados urbanos referidos foi excluída a zona reservada.
+3 - A zona de proteção da albufeira foi ajustada em função dos limites dos aglomerados urbanos de Montargil, Gavião, [nome], os quais ficam dela totalmente excluídos. Dos aglomerados urbanos referidos foi excluída a zona reservada.
 
 3.1 - Na zona de proteção da albufeira são proibidos os seguintes atos e atividades:
 

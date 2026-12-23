@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Declaração de Retificação n.º 596/2023
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 144, de 26 de julho de 2023, o [Louvor n.º 264/2023](https://diariodarepublica.pt/dr/detalhe/louvor/264-2023-216187121), relativo ao louvor prestado à Dr.ª Mariana da Anunciada Parra da Silva, cumpre proceder à respetiva retificação.
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 144, de 26 de julho de 2023, o [Louvor n.º 264/2023](https://diariodarepublica.pt/dr/detalhe/louvor/264-2023-216187121), relativo ao louvor prestado à Dr.ª [nome], cumpre proceder à respetiva retificação.
 
-Assim, onde se lê «Mariana da Anunciação Parra da Silva» deve ler-se «Mariana da Anunciada Parra da Silva».
+Assim, onde se lê «[nome]» deve ler-se «[nome]».
 
 27 de julho de 2023. - O Diretor-Geral dos Estabelecimentos Escolares, João Miguel dos Santos Gonçalves.
 

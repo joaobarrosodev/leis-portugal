@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,21 +90,21 @@ Homologada a lista de classificação final referente ao concurso interno de ing
 
 Valores
 
-1.º Maria Paula Almeida Rocha Reis ... 18,35
+1.º [nome] ... 18,35
 
-2.º Maria Guilhermina Sá Reis Veloso ... 16,88
+2.º [nome] ... 16,88
 
-3.º Marília Armanda Oliveira Santos ... 16,68
+3.º [nome] ... 16,68
 
-4.º Arménia Maria Seabra Oliveira Veiga Macedo ... 16,53
+4.º [nome] ... 16,53
 
-5.º Carlos Alberto de Noronha Tavares ... 14,68
+5.º [nome] ... 14,68
 
-6.º Maria Alice Chorão Freitas Braga Santos Guedes ... 14,63
+6.º [nome] ... 14,63
 
-7.º Anabela Pereira Gomes ... 14,44
+7.º [nome] ... 14,44
 
-8.º Isabel Maria Nogueira Pereira Brito ... 13,89
+8.º [nome] ... 13,89
 
 Da presente lista há direito a recurso, nos termos legais.
 

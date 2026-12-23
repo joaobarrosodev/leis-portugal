@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 207/2006 (2.ª série) - AP
 
-Edital n.º 207/2006 (2.ª série) - AP. - O Dr. Carlos Manuel Faia São Martinho Gomes, vice-presidente da Câmara Municipal do Fundão, torna público que a Câmara Municipal do Fundão, em sua reunião ordinária de 25 de Janeiro de 2006, e a Assembleia Municipal, em sessão realizada no dia 18 de Fevereiro do mesmo ano, no uso das competências atribuídas pelos artigos 64.º, n.º 6, alínea a), e 53.º, n.º 2, alínea a), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela Lei n.º 5-A/2003, de 11 de Janeiro, respectivamente, aprovaram a versão definitiva do regulamento municipal de trânsito, depois de terem sido cumpridas as formalidades exigidas pelo Código do Procedimento Administrativo, designadamente no que se refere ao período de inquérito público, que a seguir se publica.
+Edital n.º 207/2006 (2.ª série) - AP. - O Dr. [nome], vice-presidente da Câmara Municipal do Fundão, torna público que a Câmara Municipal do Fundão, em sua reunião ordinária de 25 de Janeiro de 2006, e a Assembleia Municipal, em sessão realizada no dia 18 de Fevereiro do mesmo ano, no uso das competências atribuídas pelos artigos 64.º, n.º 6, alínea a), e 53.º, n.º 2, alínea a), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela Lei n.º 5-A/2003, de 11 de Janeiro, respectivamente, aprovaram a versão definitiva do regulamento municipal de trânsito, depois de terem sido cumpridas as formalidades exigidas pelo Código do Procedimento Administrativo, designadamente no que se refere ao período de inquérito público, que a seguir se publica.
 
 Para constar e devidos efeitos se lavrou o presente edital e outros de igual teor, que vão ser afixados nos lugares de estilo deste município.
 

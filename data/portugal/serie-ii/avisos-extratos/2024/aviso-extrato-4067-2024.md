@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Procedimento concursal comum para constituição de relação jurídica de emprego público, em regime de contrato de trabalho em funções públicas por tempo indeterminado para preenchimento 2 postos de trabalho da carreira e categoria de Assistente Operacional
 
-1 - Rui Manuel Vasco André, Presidente da Junta de Freguesia de Rio de Moinhos (Abrantes), torna público, no uso da competência que é conferida pela alínea a) do n.º 1, do art. 18.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e para efeitos do disposto nos n.s 1 e 2 do art. 33.º, da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho (adiante LTFP) e no art. 11.º, n.º 1, al. a), subalínea ii) da Portaria n.º 233/2022, de 9 de setembro (adiante Portaria), e após deliberação da Junta de Freguesia, datada de 19 de janeiro de 2024, se encontra aberto, pelo prazo de 10 (dez) dias úteis, a contar do 1.º dia útil da publicação na Bolsa de Emprego Público (BEP), procedimento concursal comum para constituição de relação jurídica de emprego público em regime de contrato de trabalho em funções públicas por tempo indeterminado, para preenchimento de 2 (dois) postos de trabalho na carreira e categoria de Assistente Operacional, previstos e não ocupados do mapa de pessoal da Freguesia de Rio de Moinhos (Abrantes).
+1 - [nome], Presidente da Junta de Freguesia de Rio de Moinhos (Abrantes), torna público, no uso da competência que é conferida pela alínea a) do n.º 1, do art. 18.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e para efeitos do disposto nos n.s 1 e 2 do art. 33.º, da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho (adiante LTFP) e no art. 11.º, n.º 1, al. a), subalínea ii) da Portaria n.º 233/2022, de 9 de setembro (adiante Portaria), e após deliberação da Junta de Freguesia, datada de 19 de janeiro de 2024, se encontra aberto, pelo prazo de 10 (dez) dias úteis, a contar do 1.º dia útil da publicação na Bolsa de Emprego Público (BEP), procedimento concursal comum para constituição de relação jurídica de emprego público em regime de contrato de trabalho em funções públicas por tempo indeterminado, para preenchimento de 2 (dois) postos de trabalho na carreira e categoria de Assistente Operacional, previstos e não ocupados do mapa de pessoal da Freguesia de Rio de Moinhos (Abrantes).
 
 2 - Postos de trabalho:
 

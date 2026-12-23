@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 1282/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizada a renovação do horário acrescido de quarenta e duas horas semanais, por um período de seis meses, com início em 1 de Junho de 2001, às seguintes enfermeiras da sala de partos:
 
-Claudina Eduarda Pereira Silva Dias Pimenta.
+[nome].
 
-Cristina Maria Sousa Teixeira.
+[nome].
 
-Maria Alice Magalhães Teixeira Pinto.
+[nome].
 
-Maria Isabel Oliveira Carvalho.
+[nome].
 
-Maria Joaquina Pedrosa Lourenço Godinho.
+[nome].
 
-Maria Manuela Silva Carvalho.
+[nome].
 
 6 de Junho de 2001. - Pelo Conselho de Administração, o Director, Estêvão M. C. Lafuente.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1469/2000 - AP. - Por deliberação de 3 de Março de 1999 do conselho de administração:
 
-Ermelinda Ana Elisabeth Rodrigues Bentes Jesus - progride à categoria de assistente graduada de radioterapia, de acordo com o estabelecido na segunda parte da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, alterado pelo [Decreto-Lei n.º 215/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1991-658898), de 12 de Junho, com efeitos reportados a 11 de Março de 1990.
+[nome] - progride à categoria de assistente graduada de radioterapia, de acordo com o estabelecido na segunda parte da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, alterado pelo [Decreto-Lei n.º 215/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1991-658898), de 12 de Junho, com efeitos reportados a 11 de Março de 1990.
 
 24 de Julho de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

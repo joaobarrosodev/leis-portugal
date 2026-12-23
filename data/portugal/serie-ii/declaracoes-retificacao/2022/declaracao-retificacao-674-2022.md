@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Retificação do [Aviso n.º 13952/2022](https://diariodarepublica.pt/dr/detalhe
 
 Por ter sido publicado com inexatidão o [Aviso n.º 13952/2022](https://diariodarepublica.pt/dr/detalhe/aviso/13952-2022-186039218), publicado no Diário da República, 2.ª série, n.º 134, de 13 de julho de 2022, retifica-se que:
 
-Onde se lê «Ana Margarida de Oliveira Faria Alves e Oliveira Loureiro, [...]» deve ler-se «Ana Margarida Faria Alves Oliveira Loureiro, [...]» e onde se lê «Armando Manuel Barge Bouçon, [...]» deve ler-se «Armando Manuel Barge Bouçon Ribeiro, [...]», corrigindo os nomes.
+Onde se lê «[nome], [...]» deve ler-se «[nome], [...]» e onde se lê «[nome], [...]» deve ler-se «[nome], [...]», corrigindo os nomes.
 
 18 de julho de 2022. - O Presidente da Câmara Municipal, Adelino Miguel Lino Moreira Reis, arq.
 

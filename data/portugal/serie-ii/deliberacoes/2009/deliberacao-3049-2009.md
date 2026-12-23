@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1489240:por
 title: Deliberação n.º 3049/2009
 short_title: null
-summary: Acumulação de funções públicas da Dr.ª Ana Rita Serra Jerónimo
+summary: Acumulação de funções públicas da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 3049/2009
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, de 21/10/2009 Ana Rita Serra Jerónimo, Interna do Internato Médico, foi autorizada a exercer funções na Universidade do Algarve - Escola Superior de Saúde de Faro, com horário semanal de 3 horas, em regime de acumulação de funções públicas, ao abrigo do [Decreto-Lei n.º 203/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2004-480703) de 18/08, com as devidas alterações dadas pelo [Decreto-Lei n.º 45/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2009-602072) de 13/02. (Isento de fiscalização prévia do Tribunal de Contas)
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, de 21/10/2009 [nome], Interna do Internato Médico, foi autorizada a exercer funções na Universidade do Algarve - Escola Superior de Saúde de Faro, com horário semanal de 3 horas, em regime de acumulação de funções públicas, ao abrigo do [Decreto-Lei n.º 203/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2004-480703) de 18/08, com as devidas alterações dadas pelo [Decreto-Lei n.º 45/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2009-602072) de 13/02. (Isento de fiscalização prévia do Tribunal de Contas)
 
 30 de Outubro de 2009. - A Vogal do Conselho de Administração, Maria da Conceição Chagas Saúde.
 

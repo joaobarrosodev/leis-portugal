@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,18 +87,18 @@ validation:
 
 Manda S. Ex.a. o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 09-05-2009, nos termos da alínea a) do n.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Alferes a seguir mencionados:
 
-ALF RC NIM 03286398 Célia Cardoso dos Reis - IO;
+ALF RC NIM [número] [nome] - IO;
 
-ALF RC NIM 06855598 Ana Filipa Moreira Fonseca Fernandes - CR Ponta Delgada;
+ALF RC NIM [número] [nome] - CR Ponta Delgada;
 
-ALF RC NIM08377798 Jorge Manuel Parreira Saraiva - UnAp/Cmd Pess;
+ALF RC NIM08377798 [nome] - UnAp/Cmd Pess;
 
-ALF RC NIM 19525999 João Filipe Nascimento de Sousa - UnAp/EME;
+ALF RC NIM [número] [nome] - UnAp/EME;
 
-ALF RC NIM 00017496 Maria Vânia Marques Rosa - UnAp/EME;
+ALF RC NIM [número] [nome] - UnAp/EME;
 
-ALF RC NIM 11864598 Túlio Fernando Mamede Alberto - UnAp/EME.
+ALF RC NIM [número] [nome] - UnAp/EME.
 
-15 de Maio de 2009. - Por delegação do General Chefe do Estado-Maior do Exército, por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+15 de Maio de 2009. - Por delegação do General Chefe do Estado-Maior do Exército, por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, o Chefe da Repartição, [nome], COR INF.
 
 202110221

@@ -4,8 +4,8 @@ id: pt:dre:150911285:por
 title: Portaria n.º 725/2020
 short_title: null
 summary: Autoriza a Direção-Geral dos Estabelecimentos Escolares a proceder à repartição plurianual dos encargos orçamentais
-  decorrentes do contrato de empreitada para efeitos de realização de obras de conservação na Escola Básica Navegador Rodrigues
-  Soromenho, no concelho de Sesimbra
+  decorrentes do contrato de empreitada para efeitos de realização de obras de conservação na Escola Básica Navegador [nome],
+  no concelho de Sesimbra
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Portaria n.º 725/2020
 
-Através da [Portaria n.º 259-A/2017](https://diariodarepublica.pt/dr/detalhe/portaria/259-a-2017-108098929), de 5 de setembro, publicada no Diário da República, 2.ª série, n.º 172, de 6 setembro de 2017, a Direção-Geral dos Estabelecimentos Escolares ficou autorizada a proceder à repartição plurianual dos encargos orçamentais, para o período de três anos, decorrentes do contrato de empreitada a celebrar para efeitos de realização de obras de conservação na Escola Básica Navegador Rodrigues Soromenho, no concelho de Sesimbra, até ao montante máximo de (euro) 3 000 000,00 (três milhões de euros).
+Através da [Portaria n.º 259-A/2017](https://diariodarepublica.pt/dr/detalhe/portaria/259-a-2017-108098929), de 5 de setembro, publicada no Diário da República, 2.ª série, n.º 172, de 6 setembro de 2017, a Direção-Geral dos Estabelecimentos Escolares ficou autorizada a proceder à repartição plurianual dos encargos orçamentais, para o período de três anos, decorrentes do contrato de empreitada a celebrar para efeitos de realização de obras de conservação na Escola Básica Navegador [nome], no concelho de Sesimbra, até ao montante máximo de (euro) 3 000 000,00 (três milhões de euros).
 
 Devido a constrangimentos processuais relacionados com o procedimento pré-contratual, a execução do contrato de empreitada não se concretizou no período temporal inicialmente previsto.
 
@@ -112,7 +114,7 @@ Considerando que, entretanto, foi celebrado o contrato de empreitada da obra pel
 
 Assim, nos termos do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, conjugado com o artigo 25.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 8 de julho, e considerando o disposto na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, nas suas redações atuais, manda o Governo, pela Secretária de Estado do Orçamento e pela Secretária de Estado da Educação, o seguinte:
 
-1 - Fica a Direção-Geral dos Estabelecimentos Escolares autorizada a proceder à repartição plurianual dos encargos orçamentais decorrentes do contrato de empreitada para efeitos de realização de obras de conservação na Escola Básica Navegador Rodrigues Soromenho, no concelho de Sesimbra, até ao montante máximo de (euro) 2 609 233,81 (dois milhões, seiscentos e nove mil, duzentos e trinta e três euros e oitenta e um cêntimos), acrescido de IVA à taxa legal em vigor, com a seguinte repartição por ano económico:
+1 - Fica a Direção-Geral dos Estabelecimentos Escolares autorizada a proceder à repartição plurianual dos encargos orçamentais decorrentes do contrato de empreitada para efeitos de realização de obras de conservação na Escola Básica Navegador [nome], no concelho de Sesimbra, até ao montante máximo de (euro) 2 609 233,81 (dois milhões, seiscentos e nove mil, duzentos e trinta e três euros e oitenta e um cêntimos), acrescido de IVA à taxa legal em vigor, com a seguinte repartição por ano económico:
 
 a) Ano de 2020: (euro) 471 698,11 (quatrocentos e setenta e um mil, seiscentos e noventa e oito euros e onze cêntimos), acrescido de IVA à taxa legal em vigor;
 

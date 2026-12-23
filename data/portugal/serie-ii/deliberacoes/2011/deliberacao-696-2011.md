@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Delegação de poderes para autorização de despesas
 
-1 - O Conselho Directivo delega poderes para autorização e realização de despesas correntes no Dr. Mário Rui Garcia Ribeiro (Direcção de Desenvolvimento e Relações Institucionais), estabelecendo os seguintes montantes máximos por tipo de despesas:
+1 - O Conselho Directivo delega poderes para autorização e realização de despesas correntes no Dr. [nome] (Direcção de Desenvolvimento e Relações Institucionais), estabelecendo os seguintes montantes máximos por tipo de despesas:
 
 Representação, até 250(euro);
 

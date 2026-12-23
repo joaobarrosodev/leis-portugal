@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:884568019:por
 title: Deliberação n.º 1086/2024
 short_title: null
-summary: Nomeação do mestre João Pedro Simões Montez Gato como coordenador da Equipa Multidisciplinar de Recuperação de Pendências
-  (EMRP).
+summary: Nomeação do mestre [nome] como coordenador da Equipa Multidisciplinar de Recuperação de Pendências (EMRP).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo, I. P. (AIMA, I. P.), na sua sessão de 29 de abril de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação do Mestre João Pedro Simões Montez Gato, em regime de substituição, como Coordenador da Equipa Multidisciplinar de Recuperação de Pendências (EMRP), na dependência hierárquica do Conselho Diretivo.
+1 - Proceder à nomeação do Mestre [nome], em regime de substituição, como Coordenador da Equipa Multidisciplinar de Recuperação de Pendências (EMRP), na dependência hierárquica do Conselho Diretivo.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído ao Coordenador da Equipa Multidisciplinar de Recuperação de Pendências (EMRP) da AIMA, I. P., o cargo de dirigente intermédio de 2.º grau.
 
@@ -111,24 +112,6 @@ Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo,
 
 Nota curricular
 
-1 - Identificação: Nome: João Pedro Simões Montez Gato.
-
-2 - Formação académica: Licenciado em Direito pela Faculdade de Direito da Universidade de Lisboa (julho de 2003) e mestre em Políticas Públicas pelo ISCTE - IUL (desde novembro de 2014).
-
-3 - Percurso profissional:
-
-Técnico especialista no Gabinete da Ministra de Estado e da Presidência do XXII Governo
-
-Constitucional (de outubro de 2019 a março de 2022);
-
-Técnico especialista no Gabinete do Secretário de Estado Adjunto e da Modernização Administrativa do XXI Governo Constitucional (de janeiro a outubro de 2019);
-
-Técnico superior da AMA - Agência para a Modernização Administrativa, I. P., exercendo funções de assessoria jurídica desde abril de 2017;
-
-Técnico superior da Direção-Geral das Autarquias Locais (de junho de 2013 a março de 2017);
-
-Técnico superior da Câmara Municipal de Azambuja (de novembro de 2005 a maio de 2013);
-
-Frequência do estágio de advocacia (julho de 2003 a novembro de 2005).
+[…]
 
 317964046

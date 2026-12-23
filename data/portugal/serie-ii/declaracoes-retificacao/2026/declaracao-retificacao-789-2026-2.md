@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,19 +90,19 @@ Considerando que o Edital n.º 921/2026, publicado no Diário da República, 2.�
 
 Assim, na composição do júri, onde se lê:
 
-«Doutor Pedro Moreira da Fonseca, Professor Associado com Agregação do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa»
+«Doutor [nome], Professor Associado com Agregação do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa»
 
 deve ler-se:
 
-«Doutor Pedro Moreira da Fonseca, Professor Catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa»
+«Doutor [nome], Professor Catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa»
 
 E onde se lê:
 
-«Doutor José Santana-Pereira, Professor Associado com Agregação do ISCTE-Instituto Universitário de Lisboa»
+«Doutor [nome], Professor Associado com Agregação do ISCTE-Instituto Universitário de Lisboa»
 
 deve ler-se:
 
-«Doutor José António Afonso Santana Pereira Santucci, Professor Associado com Agregação do ISCTE-Instituto Universitário de Lisboa»
+«Doutor [nome], Professor Associado com Agregação do ISCTE-Instituto Universitário de Lisboa»
 
 [Em substituição, nos termos do previsto na subalínea iii) da alínea d) do n.º 3 do Despacho n.º 9269/2025, publicado no Diário da República, 2.ª série, n.º 149, de 5 de agosto de 2025, na sua redação atual.]
 

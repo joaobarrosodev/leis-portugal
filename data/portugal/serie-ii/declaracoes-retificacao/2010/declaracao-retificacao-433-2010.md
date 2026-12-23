@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 433/2010
 
-Rectifica-se que, por ter saído com inexactidão, no despacho n.º 3625/2010, publicado no Diário da República, 2.ª série, n.º 40, de 26 de Fevereiro de 2010, onde se lê «Subdirectora Darlene do Rosário» deve ler-se «Adjunta Darlene do Rosário».
+Rectifica-se que, por ter saído com inexactidão, no despacho n.º 3625/2010, publicado no Diário da República, 2.ª série, n.º 40, de 26 de Fevereiro de 2010, onde se lê «[nome]» deve ler-se «Adjunta [nome]».
 
 26 de Fevereiro de 2010. - A Directora, Manuela Maria Almeida Costeira.
 

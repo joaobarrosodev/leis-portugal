@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1152818:por
 title: Resolução n.º 12/2007
 short_title: null
-summary: Renova o mandato do licenciado Abel Sancho Pontes Correia para o cargo de vogal do conselho directivo do Instituto
-  de Gestão do Crédito Público, I. P.
+summary: Renova o mandato do licenciado [nome] para o cargo de vogal do conselho directivo do Instituto de Gestão do Crédito
+  Público, I. P.
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,12 +109,12 @@ validation:
 
 # Resolução n.º 12/2007
 
-Considerando o decurso do mandato do vogal do conselho directivo do Instituto de Gestão do Crédito Público, I. P. (IGCP), licenciado António Abel Sancho Pontes Correia, para o qual foi designado pela [Resolução do Conselho de Ministros n.º 54/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/54-2003-224273) (2.ª série), de 4 de Agosto;
+Considerando o decurso do mandato do vogal do conselho directivo do Instituto de Gestão do Crédito Público, I. P. (IGCP), licenciado [nome], para o qual foi designado pela [Resolução do Conselho de Ministros n.º 54/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/54-2003-224273) (2.ª série), de 4 de Agosto;
 
 Considerando que o n.º 2 do artigo 7.º dos Estatutos do IGCP, aprovados pelo [Decreto-Lei n.º 160/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-1996-241644), de 4 de Setembro, com as alterações introduzidas pelos Decretos-Leis n.os [28/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-1998-229486), de 11 de Fevereiro, [2/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1999-492268), de 4 de Janeiro, e [455/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/455-1999-693818), de 5 de Novembro, estabelece que o presidente e os demais membros do conselho directivo do IGCP são nomeados pelo Conselho de Ministros, sob proposta do Ministro das Finanças, para mandatos de três anos, renováveis por iguais períodos:
 
 Assim:
 
-Ao abrigo do n.º 2 do artigo 7.º dos Estatutos do IGCP, aprovados pelo [Decreto-Lei n.º 160/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-1996-241644), de 4 de Setembro, na versão introduzida pelos Decretos-Leis n.os [28/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-1998-229486), de 11 de Fevereiro, [2/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1999-492268), de 4 de Janeiro, e [455/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/455-1999-693818), de 5 de Novembro, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve nomear, sob proposta do Ministro de Estado e das Finanças, o licenciado António Abel Sancho Pontes Correia para o cargo de vogal do conselho directivo do IGCP.
+Ao abrigo do n.º 2 do artigo 7.º dos Estatutos do IGCP, aprovados pelo [Decreto-Lei n.º 160/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-1996-241644), de 4 de Setembro, na versão introduzida pelos Decretos-Leis n.os [28/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-1998-229486), de 11 de Fevereiro, [2/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1999-492268), de 4 de Janeiro, e [455/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/455-1999-693818), de 5 de Novembro, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve nomear, sob proposta do Ministro de Estado e das Finanças, o licenciado [nome] para o cargo de vogal do conselho directivo do IGCP.
 
 1 de Fevereiro de 2007. - O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.

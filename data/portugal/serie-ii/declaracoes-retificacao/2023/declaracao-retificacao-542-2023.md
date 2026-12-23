@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,11 +101,11 @@ No número do Diário da República, a seguir indicado, deve ser considerada a s
 
 Por ter saído com inexatidão o [Despacho n.º 7239/2023](https://diariodarepublica.pt/dr/detalhe/despacho/7239-2023-215312765), publicado no Diário da República, 2.ª série, n.º 131, de 7 de julho de 2023, retifica-se que no n.º 1 onde se lê:
 
-«..., designo a mestre Marta Susana Cancela Carvalho, em comissão de serviço, pelo período de cinco anos»
+«..., designo a mestre [nome], em comissão de serviço, pelo período de cinco anos»
 
 deve ler-se:
 
-«..., designo a mestre Marta Susana Cancela Carvalho, em comissão de serviço, pelo período de três anos».
+«..., designo a mestre [nome], em comissão de serviço, pelo período de três anos».
 
 19 de julho de 2023. - A Secretária-Geral, Maria João Paula Lourenço.
 

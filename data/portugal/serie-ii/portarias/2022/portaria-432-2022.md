@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181459063:por
 title: Portaria n.º 432/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 4.ª classe, ao agente principal Miguel Francisco Borges de Lacerda
-  de Vasconcellos e Souza
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 4.ª classe, ao agente principal [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +88,15 @@ validation:
 
 # Portaria n.º 432/2022
 
-Louvo o agente principal, n.º 141745, Miguel Francisco Borges de Lacerda de Vasconcellos e Souza, do Corpo de Segurança Pessoal da Unidade Especial de Polícia da PSP, pela extraordinária competência profissional, abnegação e lealdade com que exerceu funções na equipa de segurança pessoal.
+Louvo o agente principal, n.º [número], [nome], do Corpo de Segurança Pessoal da Unidade Especial de Polícia da PSP, pela extraordinária competência profissional, abnegação e lealdade com que exerceu funções na equipa de segurança pessoal.
 
 Pessoa de elevado trato, com uma disponibilidade permanente para o serviço, pautou sempre a sua conduta com elevada simpatia e responsabilidade. Dotado de grande profissionalismo e competência, desempenhou as suas funções com elevada dedicação, cordialidade e espírito de sacrifício.
 
-Releva-se a forma dedicada e exemplar como contribuiu para o cumprimento das missões atribuídas, garantindo a minha segurança em diversas ocasiões. A sua grande experiência e fácil trato tornam o agente principal Miguel Souza um elemento que transmite segurança e tranquilidade quando as circunstâncias o exigem.
+Releva-se a forma dedicada e exemplar como contribuiu para o cumprimento das missões atribuídas, garantindo a minha segurança em diversas ocasiões. A sua grande experiência e fácil trato tornam o agente principal [nome] um elemento que transmite segurança e tranquilidade quando as circunstâncias o exigem.
 
-Pelo exposto, é de inteira justiça manifestar o meu reconhecimento público pelos serviços que o agente principal Miguel Souza prestou, devendo os serviços por si prestados ser reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelo exposto, é de inteira justiça manifestar o meu reconhecimento público pelos serviços que o agente principal [nome] prestou, devendo os serviços por si prestados ser reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao agente principal, n.º 141745, Miguel Francisco Borges de Lacerda de Vasconcellos e Souza.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao agente principal, n.º [número], [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

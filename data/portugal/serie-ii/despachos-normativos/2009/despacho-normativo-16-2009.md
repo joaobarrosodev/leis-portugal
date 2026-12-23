@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,17 +128,17 @@ b) No entendimento de que o teor do artigo 3.º deve ser interpretado nos termos
 
 Estatutos da Escola Superior de Enfermagem de Lisboa
 
-A Escola Superior de Enfermagem de Lisboa (ESEL), resulta da fusão, livremente assumida, das quatro escolas superiores de enfermagem públicas de Lisboa - Escola Superior de Enfermagem de Artur Ravara, Escola Superior de Enfermagem de Calouste Gulbenkian de Lisboa, Escola Superior de Enfermagem de Francisco Gentil e Escola Superior de Enfermagem de Maria Fernanda Resende.
+A Escola Superior de Enfermagem de Lisboa (ESEL), resulta da fusão, livremente assumida, das quatro escolas superiores de enfermagem públicas de Lisboa - Escola Superior de Enfermagem de [nome], Escola Superior de Enfermagem de Calouste Gulbenkian de Lisboa, Escola Superior de Enfermagem de Francisco Gentil e Escola Superior de Enfermagem de [nome].
 
 Das quatro prestigiadas instituições que lhe deram origem, a ESEL herda um património ímpar onde alicerça as suas referências:
 
-A Escola Superior de Enfermagem de Artur Ravara, outrora Escola Profissional de Enfermeiros (1901) e Escola de Enfermagem de Artur Ravara (1930) que foi a primeira escola pública de enfermagem em Portugal. A sua origem remonta ao século XIX, com a criação, em 1886, do primeiro curso para formação de enfermeiros no Hospital de S. José. Foi, ao longo dos seus cento e vinte anos, uma referência incontornável na história da enfermagem portuguesa.
+A Escola Superior de Enfermagem de [nome], outrora Escola Profissional de Enfermeiros (1901) e Escola de Enfermagem de [nome] (1930) que foi a primeira escola pública de enfermagem em Portugal. A sua origem remonta ao século XIX, com a criação, em 1886, do primeiro curso para formação de enfermeiros no Hospital de S. José. Foi, ao longo dos seus cento e vinte anos, uma referência incontornável na história da enfermagem portuguesa.
 
 A Escola Superior de Enfermagem de Calouste Gulbenkian, de Lisboa teve a sua origem em 1957 com a designação de Escola de Enfermagem do Hospital de Santa Maria, criada aquando da abertura do Hospital Escolar de Lisboa, actual Hospital de Santa Maria. Em 1968 a Fundação Calouste Gulbenkian financiou a construção e o equipamento dos edifícios da Escola, que foi inaugurada em 1972. Foi pioneira no associativismo estudantil em enfermagem e os seus cinquenta anos de existência, foram, essencialmente, vocacionados para uma formação inicial de reconhecida qualidade.
 
 A Escola Superior de Enfermagem de Francisco Gentil foi criada em 1940 com a designação de Escola Técnica de Enfermeiras do Instituto Português de Oncologia. Sob tutela do Ministério da Educação, preocupou-se desde a sua criação em preparar profissionais de enfermagem qualificados, capazes de participar, pela sua competência científica e humana, na melhoria da assistência de saúde do país. Para tal, realizou um forte investimento na preparação em saúde pública, um conceito à época inovador, implementando um plano de estudos, fortemente influenciado pelos curricula anglo americanos.
 
-A Escola Superior de Enfermagem de Maria Fernanda Resende foi o nome adoptado, a partir de 1986, pela então Escola de Enfermagem Pós-Básica de Lisboa, em memória da enfermeira Maria Fernanda Resende (1923-1988), cuja acção marcou fortemente o ensino e o desenvolvimento da enfermagem portuguesa. A Escola de Enfermagem Pós-Básica de Lisboa entrou em funcionamento em 1984, com o objectivo de concentrar recursos de formação pós-graduada, ao nível das especialidades clínicas, de pedagogia e de administração em serviços de enfermagem.
+A Escola Superior de Enfermagem de [nome] foi o nome adoptado, a partir de 1986, pela então Escola de Enfermagem Pós-Básica de Lisboa, em memória da enfermeira [nome] (1923-1988), cuja acção marcou fortemente o ensino e o desenvolvimento da enfermagem portuguesa. A Escola de Enfermagem Pós-Básica de Lisboa entrou em funcionamento em 1984, com o objectivo de concentrar recursos de formação pós-graduada, ao nível das especialidades clínicas, de pedagogia e de administração em serviços de enfermagem.
 
 ### CAPÍTULO I — Disposições gerais
 
@@ -870,7 +872,7 @@ d) Alterem a qualidade em que foram eleitos.
 
 ###### Artigo 62.º — Referências legais
 
-As referências feitas na legislação em vigor às Escolas Superiores de Enfermagem de Artur Ravara, de Calouste Gulbenkian de Lisboa, de Francisco Gentil e de Maria Fernanda Resende entendem-se feitas à ESEL.
+As referências feitas na legislação em vigor às Escolas Superiores de Enfermagem de [nome], de Calouste Gulbenkian de Lisboa, de Francisco Gentil e de [nome] entendem-se feitas à ESEL.
 
 ###### Artigo 63.º — Entrada em vigor
 

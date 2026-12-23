@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:117470794:por
 title: Portaria n.º 717/2018
 short_title: null
-summary: Autoriza o Hospital da Senhora da Oliveira Guimarães, E. P. E., a assumir um encargo plurianual até ao montante de
-  3.698.192,47 EUR, a que acresce IVA à taxa legal em vigor, referente à aquisição de aquisição de serviços de alimentação
+summary: Autoriza o Hospital da Senhora da [nome], E. P. E., a assumir um encargo plurianual até ao montante de 3.698.192,47
+  EUR, a que acresce IVA à taxa legal em vigor, referente à aquisição de aquisição de serviços de alimentação
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Portaria n.º 717/2018
 
-O Hospital da Senhora da Oliveira Guimarães, E. P. E., necessita de proceder à aquisição de aquisição de serviços de Alimentação, celebrando para o efeito o respetivo contrato de aquisição deste serviço pelo período de três anos, pelo que é necessária a autorização para assunção de compromisso plurianual.
+O Hospital da Senhora da [nome], E. P. E., necessita de proceder à aquisição de aquisição de serviços de Alimentação, celebrando para o efeito o respetivo contrato de aquisição deste serviço pelo período de três anos, pelo que é necessária a autorização para assunção de compromisso plurianual.
 
 Assim:
 
@@ -115,7 +117,7 @@ Manda o Governo, pelos Secretários de Estado do Orçamento e Adjunto e da Saúd
 
 n.º 91/2001, de 20 de agosto, na sua atual redação, e no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, alterada e republicada pela [Lei n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/lei/22-2015-66773610), de 17 de março, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, alterado e republicado pelo [Decreto-Lei n.º 99/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2015-67356343), de 2 de junho, o seguinte:
 
-1 - Fica o Hospital da Senhora da Oliveira Guimarães, E. P. E.,
+1 - Fica o Hospital da Senhora da [nome], E. P. E.,
 
 autorizado a assumir um encargo plurianual até ao montante
 
@@ -131,7 +133,7 @@ de 3.698.192,47 EUR (três milhões, seiscentos e noventa e oito mil, cento e no
 
 3 - A importância fixada para cada ano económico poderá ser acrescida do saldo apurado no ano anterior.
 
-4 - Os encargos objeto da presente portaria serão satisfeitos por verbas adequadas do Hospital da Senhora da Oliveira Guimarães, E. P. E.
+4 - Os encargos objeto da presente portaria serão satisfeitos por verbas adequadas do Hospital da Senhora da [nome], E. P. E.
 
 6 de dezembro de 2018. - O Secretário de Estado do Orçamento, João Rodrigo Reis Carvalho Leão. - 15 de novembro de 2018. -
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ Declara-se que fica sem efeito a inclusão dos subscritores abaixo referidos, na
 
 [Aviso n.º 24618/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/24618-2025-937999665) (DR n.º 192, 2.ª série, de 6 de outubro de 2025).
 
-Júlio Manuel Peixoto Vergas, inspetor tributário aduaneiro da Autoridade Tributária e Aduaneira;
+[nome], inspetor tributário aduaneiro da Autoridade Tributária e Aduaneira;
 
-Maria José Cruz Agostinho Henriques Catapim, gestora tributária aduaneira da Autoridade Tributária e Aduaneira.
+[nome], gestora tributária aduaneira da Autoridade Tributária e Aduaneira.
 
 2025-10-31. - O Diretor Central, Vasco Sérgio Costa.
 

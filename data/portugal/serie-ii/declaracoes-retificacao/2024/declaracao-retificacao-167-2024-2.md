@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão a publicação do [Aviso (extrato) n.º 20790/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/20790-2023-223337073), no Diário da República, 2.ª série, n.º 209, de 27 de outubro de 2023, a p. 27, retifica-se que onde se lê:
 
-"[…] Catarina da Cruz Silva, Filipa Amaral da Costa, João Pedro Martins Marques, Miguel Ângelo Pais Gouveia, Nuno António da Silva Gomes de Figueiredo Bettencourt e Rui Fernando de Sousa Cabral, Inspetores do mapa de pessoal do Serviço de Estrangeiros e Fronteiras […]"
+"[…] [nome], [nome], [nome], [nome], [nome], Inspetores do mapa de pessoal do Serviço de Estrangeiros e Fronteiras […]"
 
 deve ler-se:
 
-"[…] Catarina da Cruz Silva, João Pedro Martins Marques, Miguel Ângelo Pais Gouveia e Rui Fernando de Sousa Cabral, Inspetores do mapa de pessoal do Serviço de Estrangeiros e Fronteiras […]"
+"[…] [nome], [nome], [nome], Inspetores do mapa de pessoal do Serviço de Estrangeiros e Fronteiras […]"
 
 14 de fevereiro de 2024. - A Diretora da Direção de Serviços de Gestão e Administração de Pessoal, Eugénia Simões Silva.
 

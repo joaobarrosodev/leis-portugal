@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ validation:
 
 # Portaria n.º 574/2019
 
-Considerando que o Organismo de Produção Artística, E. P. E. (OPART), é a entidade responsável pela aquisição de Seguro no Ramo de Acidentes de Trabalho, com duas apólices: Apólice de Seguro de Acidentes de Trabalho para os trabalhadores ao serviço do OPART que desempenhem funções técnicas ou administrativas no Teatro Nacional de São Carlos, no Teatro Camões e na Companhia Nacional de Bailado, bem como para os que desempenhem funções artísticas no Teatro Nacional de São Carlos; Apólice de Seguro de Acidentes de Trabalho para os Bailarinos da Companhia Nacional de Bailado.
+Considerando que o Organismo de Produção Artística, E. P. E. (OPART), é a entidade responsável pela aquisição de Seguro no Ramo de Acidentes de Trabalho, com duas apólices: Apólice de Seguro de Acidentes de Trabalho para os trabalhadores ao serviço do OPART que desempenhem funções técnicas ou administrativas no Teatro Nacional de São Carlos, no [nome] e na Companhia Nacional de Bailado, bem como para os que desempenhem funções artísticas no Teatro Nacional de São Carlos; Apólice de Seguro de Acidentes de Trabalho para os Bailarinos da Companhia Nacional de Bailado.
 
 Considerando que é assim necessário proceder à assunção de um encargo plurianual em ano diferente do da execução da despesa;
 

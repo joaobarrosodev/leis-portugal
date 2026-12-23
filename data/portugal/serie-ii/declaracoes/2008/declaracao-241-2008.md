@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +93,6 @@ validation:
 
 Por eleição realizada no dia 2 de Julho de 2008:
 
-Dr. José Manuel da Silva Santos Botelho, juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - eleito vice-presidente do mesmo Tribunal, nos termos dos artigos 13.º, n.º 2, 19.º, n.º 2, e 20.º do Estatuto dos Tribunais Administrativos e Fiscais (aprovado pela [Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19 de Fevereiro).
+Dr. [nome], juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - eleito vice-presidente do mesmo Tribunal, nos termos dos artigos 13.º, n.º 2, 19.º, n.º 2, e 20.º do Estatuto dos Tribunais Administrativos e Fiscais (aprovado pela [Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19 de Fevereiro).
 
 2 de Julho de 2008. - O Presidente, Manuel Fernando dos Santos Serra.

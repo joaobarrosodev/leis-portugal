@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 385/2000 (2.ª série)
 
-Declaração n.º 385/2000 (2.ª série). - Declara-se que, em eleição realizada no dia 28 de Novembro de 2000 para membros, efectivo e suplente, do Conselho Superior dos Tribunais Administrativos e Fiscais, a que se refere o n.º 1, alínea b), e o n.º 3 do artigo 99.º do ETAF, foram eleitos como efectivo o juiz conselheiro Dr. Fernando Manuel Azevedo Moreira e como suplente o juiz conselheiro Dr. António Fernando Samagaio.
+Declaração n.º 385/2000 (2.ª série). - Declara-se que, em eleição realizada no dia 28 de Novembro de 2000 para membros, efectivo e suplente, do Conselho Superior dos Tribunais Administrativos e Fiscais, a que se refere o n.º 1, alínea b), e o n.º 3 do artigo 99.º do ETAF, foram eleitos como efectivo o juiz conselheiro Dr. [nome] e como suplente o juiz conselheiro Dr. [nome].
 
 28 de Novembro de 2000. - O Presidente, Manuel Fernando dos Santos Serra.

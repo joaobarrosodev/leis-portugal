@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Declaração de rectificação n.º 519/2009
 
-António Augusto dos Reis Silva, Presidente do Conselho Executivo da Escola Secundária com 3.º Ciclo do Ensino Básico de Lousada, ao abrigo da alínea h) do n.º 1 do artigo 4.º do [Decreto-Lei n.º 162/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2007-521257), de 3 de Maio, declara que o [Despacho n.º 32446/2008](https://diariodarepublica.pt/dr/detalhe/despacho/32446-2008-1005869), de 19 de Dezembro, publicado no Diário da República, 2.ª série, n.º 245, de 19 de Dezembro, saiu com inexactidão que assim se rectifica que onde se lê «Maurícia Odete Oliveira Monteiro Araújo» deve ler-se «Maria Odete Oliveira Monteiro Araújo».
+António Augusto dos Reis Silva, Presidente do Conselho Executivo da Escola Secundária com 3.º Ciclo do Ensino Básico de Lousada, ao abrigo da alínea h) do n.º 1 do artigo 4.º do [Decreto-Lei n.º 162/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2007-521257), de 3 de Maio, declara que o [Despacho n.º 32446/2008](https://diariodarepublica.pt/dr/detalhe/despacho/32446-2008-1005869), de 19 de Dezembro, publicado no Diário da República, 2.ª série, n.º 245, de 19 de Dezembro, saiu com inexactidão que assim se rectifica que onde se lê «[nome]» deve ler-se «[nome]».
 
 11 de Fevereiro de 2009. - O Presidente do Conselho Executivo, António Augusto dos Reis Silva.

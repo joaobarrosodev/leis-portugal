@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 13947/2024/2](https://diari
 
 Onde se lê:
 
-"Técnicos Superiores cuja remuneração base mensal é de 1.385,99€, correspondente à 1.ª posição e nível remuneratório 16 da Tabela Remuneratória Única (TRU) - Ana Isabel de Jesus do Nascimento, com início a 03.01.2024; Cláudia Anica Rodrigues Cavaco, com início a 01.02.2024; Bárbara Nascimento Santos e Telma Marisa Lopes da Cruz, com início a 01.03.2024; Patrícia Alexandra Fonseca Estevão Ribeiro e Marta Salas Gomes, com início a 01.04.2024; Eliana Cristina Guerreiro de Oliveira e Sara Barbier Padinha Pinto, com início a 01.05.2024;"
+"Técnicos Superiores cuja remuneração base mensal é de 1.385,99€, correspondente à 1.ª posição e nível remuneratório 16 da Tabela Remuneratória Única (TRU) - [nome], com início a 03.01.2024; [nome], com início a 01.02.2024; [nome], com início a 01.03.2024; [nome], com início a 01.04.2024; [nome], com início a 01.05.2024;"
 
 deve ler-se:
 
-"Técnicos Superiores cuja remuneração base mensal é de 1.385,99€, correspondente à 1.ª posição e nível remuneratório 16 da Tabela Remuneratória Única (TRU) - Ana Isabel de Jesus do Nascimento, com início a 03.01.2024; Cláudia Anica Rodrigues Cavaco, com início a 01.02.2024; Bárbara Nascimento Santos e Telma Marisa Lopes da Luz, com início a 01.03.2024; Patrícia Alexandra Fonseca Estêvão Ribeiro e Marta Salas Gomes, com início a 01.04.2024; Eliana Cristina Guerreiro de Oliveira e Sara Barbier Padinha Pinto, com início a 02.05.2024;"
+"Técnicos Superiores cuja remuneração base mensal é de 1.385,99€, correspondente à 1.ª posição e nível remuneratório 16 da Tabela Remuneratória Única (TRU) - [nome], com início a 03.01.2024; [nome], com início a 01.02.2024; [nome], com início a 01.03.2024; [nome], com início a 01.04.2024; [nome], com início a 02.05.2024;"
 
 12 de junho de 2024. - A Presidente da Câmara Municipal, Ana Paula Fernandes Martins.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,19 +93,19 @@ Em cumprimento do disposto do artigo 4.º da [Lei n.º 35/2014](https://diarioda
 | Nome | Carreira/Categoria | Posição<br>remuneratória | Nível<br>remuneratório | Data de início<br>do contrato | Data Despacho | Entidade |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |
-| Bruno Emanuel de Carvalho Gonçalves. | Assistente Operacional... | 1.ª | 5 | 03/05/2021 | 03/10/2023 | MGen DARH |
-| Cátia Alexandra Carvalho Carriço. | Assistente Operacional... | 1.ª | 5 | 03/05/2021 | 03/10/2023 | MGen DARH |
-| Sandra Maria Venâncio Pinéu... | Assistente Técnica... | 1.ª | 7 | 01/03/2023 | 10/10/2023 | MGen DARH |
-| Cláudio Daniel Petinga Nobre | Assistente Técnico... | 9.ª | 15 | 01/03/2023 | 10/10/2023 | MGen DARH |
-| Aida Carina Pereira Pires... | Assistente Técnica... | 1.ª | 7 | 03/04/2023 | 12/10/2023 | MGen DARH |
-| Maria Manuel Oliveira Leite Regalado Neto Brandão. | Técnica Superior... | 2.ª | 16 | 01/03/2023 | 12/10/2023 | MGen DARH |
-| José Ismael Monteiro Fernandes | Assistente Operacional... | 1.ª | 5 | 01/05/2021 | 05/11/2023 | MGen DARH |
-| Maria Alice Venâncio de Freitas Ferreira. | Assistente Técnica... | 1.ª | 7 | 01/03/2023 | 20/11/2023 | MGen DARH |
-| Paulo Carlos Panta Nunes Maia Alves. | Técnico Superior... | 2.ª | 15 | 01/06/2022 | 27/10/2023 | MGen DARH |
-| Paulo Martinho da Silva Ferreira | Assistente Técnico... | 1.ª | 5 | 01/02/2022 | 27/10/2023 | MGen DARH |
-| Sofia Alexandra Góis Gingeira | Assistente Técnica... | 1.ª | 7 | 03/04/2023 | 27/10/2023 | MGen DARH |
-| Sandra Maria Machado Correia Feteira. | Assistente Técnica... | 1.ª | 7 | 01/03/2023 | 20/11/2023 | MGen DARH |
-| Miguel André Pereira Jardim de Andrade. | Técnico Superior... | 2.ª | 16 | 01/03/2023 | 16/11/2023 | MGen DARH |
+| [nome] | Assistente Operacional... | 1.ª | 5 | 03/05/2021 | 03/10/2023 | MGen DARH |
+| [nome] | Assistente Operacional... | 1.ª | 5 | 03/05/2021 | 03/10/2023 | MGen DARH |
+| [nome] | Assistente Técnica... | 1.ª | 7 | 01/03/2023 | 10/10/2023 | MGen DARH |
+| [nome] | Assistente Técnico... | 9.ª | 15 | 01/03/2023 | 10/10/2023 | MGen DARH |
+| [nome] | Assistente Técnica... | 1.ª | 7 | 03/04/2023 | 12/10/2023 | MGen DARH |
+| [nome] | Técnica Superior... | 2.ª | 16 | 01/03/2023 | 12/10/2023 | MGen DARH |
+| [nome] | Assistente Operacional... | 1.ª | 5 | 01/05/2021 | 05/11/2023 | MGen DARH |
+| [nome] | Assistente Técnica... | 1.ª | 7 | 01/03/2023 | 20/11/2023 | MGen DARH |
+| [nome] | Técnico Superior... | 2.ª | 15 | 01/06/2022 | 27/10/2023 | MGen DARH |
+| [nome] | Assistente Técnico... | 1.ª | 5 | 01/02/2022 | 27/10/2023 | MGen DARH |
+| [nome] | Assistente Técnica... | 1.ª | 7 | 03/04/2023 | 27/10/2023 | MGen DARH |
+| [nome] | Assistente Técnica... | 1.ª | 7 | 01/03/2023 | 20/11/2023 | MGen DARH |
+| [nome] | Técnico Superior... | 2.ª | 16 | 01/03/2023 | 16/11/2023 | MGen DARH |
 
 4 de dezembro de 2023. - O Chefe da DPC, em regime de suplência, Rodolfo Luís Carvalho Martins Gomes, TCOR ART.
 

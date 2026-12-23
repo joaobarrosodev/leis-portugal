@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,15 +100,15 @@ Tendo em conta os regulamentos internos em vigor:
 
 O conselho de administração delibera delegar, com o poder de subdelegar, nos termos e para os efeitos do artigo 8.º, n.º 1, alínea c), dos estatutos:
 
-1.1 - No presidente do conselho de administração, Dr. Jaime Serrão Andrez, e sem prejuízo do que se dispõe no artigo 12.º dos estatutos, todas as competências para: dirigir as direcções de Patentes e de Informática e o Gabinete de Relações Internacionais, incluindo, nomeadamente, o exercício dos poderes de direcção, propriamente dito, e de supervisão e excluindo o do poder disciplinar; para promover e coordenar as relações com o conselho consultivo e com a comissão de fiscalização; para dirigir o processo de modernização administrativa do INPI e, ainda, para a coordenação global dos mecanismos de apoio à Propriedade Industrial, no âmbito do III Quadro Comunitário de Apoio, designadamente no POE - Programa Operacional da Economia (SIUPI - Sistema de Incentivos à Utilização da Propriedade Industrial e Parcerias e Iniciativas Públicas);
+1.1 - No presidente do conselho de administração, Dr. [nome], e sem prejuízo do que se dispõe no artigo 12.º dos estatutos, todas as competências para: dirigir as direcções de Patentes e de Informática e o Gabinete de Relações Internacionais, incluindo, nomeadamente, o exercício dos poderes de direcção, propriamente dito, e de supervisão e excluindo o do poder disciplinar; para promover e coordenar as relações com o conselho consultivo e com a comissão de fiscalização; para dirigir o processo de modernização administrativa do INPI e, ainda, para a coordenação global dos mecanismos de apoio à Propriedade Industrial, no âmbito do III Quadro Comunitário de Apoio, designadamente no POE - Programa Operacional da Economia (SIUPI - Sistema de Incentivos à Utilização da Propriedade Industrial e Parcerias e Iniciativas Públicas);
 
 1.1.1 - Quanto à Direcção de Patentes decidirá, entre o mais, no âmbito dos correspondentes direitos privativos de propriedade industrial (designadamente em matéria de patentes, modelos de utilidade, topografias de produtos semicondutores e desenhos ou modelos), em especial no que se refira à sua constituição, modificação ou extinção;
 
-1.2 - Na vogal do conselho de administração, Dr.ª Maria Leonor Mendes da Trindade, todas as competência para dirigir a Direcção de Informação de Promoção da Inovação, a Direcção de Organização e Gestão e o Gabinete de Comunicação, incluindo, nomeadamente, o exercício dos poderes de direcção, propriamente dito, e de supervisão e excluindo o do poder disciplinar e, ainda, para coordenar a execução operacional dos mecanismos de apoio à Propriedade Industrial no âmbito do III Quadro Comunitário de Apoio, designadamente no POE - Programa Operacional da Economia (SIUPI - Sistema de Incentivos à Utilização da Propriedade Industrial e Parcerias e Iniciativas Públicas);
+1.2 - Na vogal do conselho de administração, Dr.ª [nome], todas as competência para dirigir a Direcção de Informação de Promoção da Inovação, a Direcção de Organização e Gestão e o Gabinete de Comunicação, incluindo, nomeadamente, o exercício dos poderes de direcção, propriamente dito, e de supervisão e excluindo o do poder disciplinar e, ainda, para coordenar a execução operacional dos mecanismos de apoio à Propriedade Industrial no âmbito do III Quadro Comunitário de Apoio, designadamente no POE - Programa Operacional da Economia (SIUPI - Sistema de Incentivos à Utilização da Propriedade Industrial e Parcerias e Iniciativas Públicas);
 
 1.2.1 - No âmbito da sua competência, em sede de recursos humanos, decidirá, entre o mais, acerca da gestão dos assuntos relativos a todo o pessoal ao serviço do INPI, qualquer que seja a origem e natureza da sua relação laboral;
 
-1.3 - No vogal do conselho de administração, Dr. Carlos Maria Blasques da Rosa Leal, todas as competências para dirigir a Direcção de Marcas, incluindo, nomeadamente, o exercício dos poderes de direcção, propriamente dito, e de supervisão e excluindo o do poder disciplinar, decidindo, entre o mais, no âmbito de direitos privativos de propriedade industrial, de registo nacional, comunitário e internacional, referentes a sinais distintivos do comércio (designadamente marcas, nomes e insígnias de estabelecimento, logótipos, recompensas, denominações de origem e indicações geográficas), em especial no que se refira à sua constituição, modificação ou extinção.
+1.3 - No vogal do conselho de administração, Dr. [nome], todas as competências para dirigir a Direcção de Marcas, incluindo, nomeadamente, o exercício dos poderes de direcção, propriamente dito, e de supervisão e excluindo o do poder disciplinar, decidindo, entre o mais, no âmbito de direitos privativos de propriedade industrial, de registo nacional, comunitário e internacional, referentes a sinais distintivos do comércio (designadamente marcas, nomes e insígnias de estabelecimento, logótipos, recompensas, denominações de origem e indicações geográficas), em especial no que se refira à sua constituição, modificação ou extinção.
 
 2 - É revogada a deliberação de 13 de Dezembro de 2000 do conselho de administração, sobre delegações de competências publicada sob o n.º 125/2001, no Diário da República, 2.ª série, n.º 21, de 25 de Janeiro de 2001.
 

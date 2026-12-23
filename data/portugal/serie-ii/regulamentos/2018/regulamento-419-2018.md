@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Jorge Manuel Rodrigues Vultos Sequeira, Presidente da Câmara Municipal de São 
 
 Regulamento Municipal de Apoio à Vacinação Infantil de São João da Madeira
 
-O Município de São João da Madeira reconhece, como Direito Fundamental, o acesso à vacinação. Nessa perspetiva, salientamos as palavras de Nelson Mandela, inseridas no apontamento inicial do Programa Nacional de Vacinação, página 15:
+O Município de São João da Madeira reconhece, como Direito Fundamental, o acesso à vacinação. Nessa perspetiva, salientamos as palavras de [nome], inseridas no apontamento inicial do Programa Nacional de Vacinação, página 15:
 
 "...Através da vacinação milhões de crianças foram salvas e tiveram a possibilidade de viver com mais saúde, mais tempo e melhor, uma vez que foram maiores as hipóteses para aprender, brincar, ler e escrever, sem sofrimento".
 

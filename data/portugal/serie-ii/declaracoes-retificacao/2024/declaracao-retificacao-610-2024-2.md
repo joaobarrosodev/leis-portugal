@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Por ter sido publicado com inexatidão o [Edital n.º 779/2024](https://diarioda
 
 Onde se lê:
 
-"Doutor António Manuel de Sousa Pereira, Professor Catedrático do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto, Reitor da mesma Universidade:
+"Doutor [nome], Professor Catedrático do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto, Reitor da mesma Universidade:
 
 Faço saber que, por meu despacho de 14 de maio de 2024, pelo prazo de trinta (30) dias úteis a contar do dia imediato ao da publicação do presente edital no Diário da República, se abre concurso documental interno de promoção para um Professor Catedrático para a área disciplinar de Alimentação Coletiva, Segurança e Qualidade Alimentar da Faculdade de Ciências da Nutrição e Alimentação desta Universidade."
 
 deve ler-se:
 
-"Doutor António Manuel de Sousa Pereira, professor catedrático do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto, Reitor da mesma Universidade:
+"Doutor [nome], professor catedrático do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto, Reitor da mesma Universidade:
 
 Faço saber que tendo por base o despacho de 14 de junho de 2023 do Vice-Reitor, Prof. Doutor José de Castro Lopes, no uso de competência delegada no artigo 3.º do Despacho n.º 9493/2022, publicado no Diário da República, 2.ª série, n.º 148, de 2 de agosto de 2022, pelo prazo de 30 dias úteis a contar do dia imediato ao da publicação do presente edital no Diário da República, se abre concurso documental interno de promoção para um professor catedrático para a área disciplinar de Alimentação Coletiva, Segurança e Qualidade Alimentar da Faculdade de Ciências da Nutrição e Alimentação desta Universidade."
 

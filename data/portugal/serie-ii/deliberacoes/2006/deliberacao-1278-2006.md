@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Deliberação n.º 1278/2006
 
-Por deliberação de 12 de Julho de 2006 do conselho de administração do Hospital Amato Lusitano - Castelo Branco, o Dr. João António Dâmaso Frederico, chefe de serviço de medicina interna e director clínico do Hospital Amato Lusitano - Castelo Branco, foi nomeado director de serviço do serviço de urgência, com efeitos a partir de 13 de Julho de 2006.
+Por deliberação de 12 de Julho de 2006 do conselho de administração do Hospital Amato Lusitano - Castelo Branco, o Dr. [nome], chefe de serviço de medicina interna e director clínico do Hospital Amato Lusitano - Castelo Branco, foi nomeado director de serviço do serviço de urgência, com efeitos a partir de 13 de Julho de 2006.
 
-Cessou, a seu pedido, a nomeação como director de serviço do serviço de urgência do Dr. José Orlando Barata Mendes, chefe de serviço de ortopedia, com efeitos a partir de 13 de Julho de 2006 (inclusive).
+Cessou, a seu pedido, a nomeação como director de serviço do serviço de urgência do Dr. [nome], chefe de serviço de ortopedia, com efeitos a partir de 13 de Julho de 2006 (inclusive).
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

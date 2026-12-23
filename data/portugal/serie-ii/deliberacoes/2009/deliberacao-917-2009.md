@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2613974:por
 title: Deliberação n.º 917/2009
 short_title: null
-summary: Autorizada a licença sem vencimento por 60 dias a Maria da Graça Pires Cristina, assistente graduada de patologia
-  clínica
+summary: Autorizada a licença sem vencimento por 60 dias a [nome], assistente graduada de patologia clínica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, EPE de 10 de Março de 2009.
 
-Maria da Graça Pires Cristina, assistente graduada de patologia clínica do mapa de pessoal do Hospital José Joaquim Fernandes, Beja da Unidade Local de Saúde do Baixo Alentejo, E.P.E., autorizada a licença sem vencimento por 60 dias, ao abrigo do artigo 234.º da Lei n.º59/2008, de 11 de Setembro, a partir de 11 de Março de 2009.
+[nome], assistente graduada de patologia clínica do mapa de pessoal do Hospital José [nome], Beja da Unidade Local de Saúde do Baixo Alentejo, E.P.E., autorizada a licença sem vencimento por 60 dias, ao abrigo do artigo 234.º da Lei n.º59/2008, de 11 de Setembro, a partir de 11 de Março de 2009.
 
 (Não carece de fiscalização prévia do Tribunal de Contas).
 

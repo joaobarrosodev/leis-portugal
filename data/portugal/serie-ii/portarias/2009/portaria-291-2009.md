@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,17 +102,17 @@ Quadro de Oficiais PILAV
 
 Major:
 
-CAP PILAV Q 106169-A Sérgio Lino de Almeida Estrela BA6
+CAP PILAV Q [número] [nome] BA6
 
-CAP PILAV Q 106683-J João Filipe Vitorino Rosa BA5
+CAP PILAV Q [número] [nome] BA5
 
-CAP PILAV Q 106112-H Alexandre Filipe Marques da Rocha AFA
+CAP PILAV Q [número] [nome]
 
-CAP PILAV Q 099747-B Pedro Miguel dos Santos Gouveia Pedrosa BA11
+CAP PILAV Q [número] [nome] BA11
 
-CAP PILAV Q 106086-E Jorge Miguel Serrano Paulino BA11
+CAP PILAV Q [número] [nome] BA11
 
-CAP PILAV Q 105105-K Jorge Filipe Pereira Alves de Oliveira Inácio COFA
+CAP PILAV Q [número] [nome]
 
 Preenchem a vaga em aberto no respectivo quadro especial.
 
@@ -118,4 +120,4 @@ Contam a antiguidade e os efeitos administrativos desde 01OUT08.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-1 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+1 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

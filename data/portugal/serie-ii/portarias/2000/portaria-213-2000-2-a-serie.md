@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ validation:
 
 Portaria n.º 213/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada de acordo com a alínea c) do n.º 1 do artigo 130.º e com o n.º 1 do artigo 214.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, ingressar na categoria de oficial na classe de técnicos de saúde os seguintes sargentos:
 
-259075, SAJ H Eduardo Jorge Santos Baptista;
+[número], SAJ H [nome];
 
-13173, SAJ H Paulo Jorge Fernandes da Silva Martins;
+[número], SAJ H [nome];
 
-182780, 1SAR HP Vítor Gregório Rodrigues Mendonça;
+[número], 1SAR HP [nome];
 
-171173, SAJ H Carlos Manuel Fonseca Maia;
+[número], SAJ H [nome];
 
-166776, SAJ H João Manuel Silva da Graça;
+[número], SAJ H [nome];
 
 no posto de subtenente, a contar de 17 de Dezembro de 1999, data a partir da qual contam a respectiva antiguidade e lhes são devidos os respectivos vencimentos, em conformidade com o estipulado nos n.os 1, alínea c), e 2, do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto, tendo direito a diferencial remuneratório nos termos dos n.os 2 e 4 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

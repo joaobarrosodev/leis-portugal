@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ deve ler-se:
 
 ANEXO
 
-Estabelecimento fabril de pirotecnia da empresa Pirotécnica - J. Vieira & Filhos, L.da, sito no lugar de Santa Rita, n.º 7, freguesia de Golães, concelho de Fafe, distrito de Braga
+Estabelecimento fabril de pirotecnia da empresa Pirotécnica - [nome] & Filhos, L.da, sito no lugar de Santa Rita, n.º 7, freguesia de Golães, concelho de Fafe, distrito de Braga
 
 1 - Produtos explosivos
 
@@ -314,7 +316,7 @@ A empresa dispõe de extintores e bocas-de-incêndio distribuídos em pontos est
 
 14 - Pessoal: Conforme o quadro de pessoal empresa.
 
-15 - Estrutura técnica responsável: O cargo de responsável técnico geral é exercido por Mateus Augusto Freitas Vieira e o cargo de responsável técnico substituto é exercido por José Fernandes Castro Vieira, pessoas com comprovada experiência na área.
+15 - Estrutura técnica responsável: O cargo de responsável técnico geral é exercido por [nome] e o cargo de responsável técnico substituto é exercido por [nome], pessoas com comprovada experiência na área.
 
 16 - Planta de localização:
 

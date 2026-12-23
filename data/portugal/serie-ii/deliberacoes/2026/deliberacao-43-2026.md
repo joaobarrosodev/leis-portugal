@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Delegação de competências do Conselho Intermunicipal no Secretariado Executiv
 
 Considerando que foi instalado o Conselho Intermunicipal da Comunidade Intermunicipal Viseu Dão Lafões no dia 11 de novembro de 2025.
 
-Considerando que tomou posse no dia 15 de dezembro de 2025 o Secretário Executivo Intermunicipal, Dr. Nuno Martinho.
+Considerando que tomou posse no dia 15 de dezembro de 2025 o Secretário Executivo Intermunicipal, Dr. [nome].
 
 Considerando que a figura de delegação de competências constitui um exercício de desconcentração administrativa que permite uma maior eficácia e eficiência na gestão corrente dos serviços da Comunidade Intermunicipal e das respetivas atribuições.
 
-Assim, face àquele considerando, no uso da habilitação prevista no n.º 2 do artigo 90.º, do artigo 91.º, nas alíneas h), m) e o) do n.º 1 do artigo 96 e do n.º 2 do mesmo artigo, todos do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, em conformidade com o disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, proponho que o Conselho Intermunicipal delegue no Secretário Executivo, Dr. Nuno Martinho, com efeitos à data da respetiva tomada de posse, as seguintes competências:
+Assim, face àquele considerando, no uso da habilitação prevista no n.º 2 do artigo 90.º, do artigo 91.º, nas alíneas h), m) e o) do n.º 1 do artigo 96 e do n.º 2 do mesmo artigo, todos do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, em conformidade com o disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, proponho que o Conselho Intermunicipal delegue no Secretário Executivo, Dr. [nome], com efeitos à data da respetiva tomada de posse, as seguintes competências:
 
 a) Participar, mediante deliberação expressa do Conselho Intermunicipal, com outras entidades, no planeamento que diretamente se relacione com as atribuições da Comunidade Intermunicipal, emitindo parecer a submeter a apreciação e deliberação do Conselho Intermunicipal;
 

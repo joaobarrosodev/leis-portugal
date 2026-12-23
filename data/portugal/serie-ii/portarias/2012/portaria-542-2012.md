@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2413102:por
 title: Portaria n.º 542/2012
 short_title: null
-summary: Promoção a COR do TCOR PILAV 062298-C, António Reis
+summary: Promoção a COR do TCOR PILAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de Oficiais PILAV
 
 Coronel:
 
-TCOR PILAV Q 062298-C, António Pedro de Almeida Reis - EMFA.
+TCOR PILAV Q [número], [nome] - EMFA.
 
-Preenche a vaga deixada em aberto no respetivo quadro especial criada pela passagem à situação de adido em comissão normal do COR 070854-C, Sérgio Roberto Leite da Costa Pereira, verificada a 19 de setembro de 2012.
+Preenche a vaga deixada em aberto no respetivo quadro especial criada pela passagem à situação de adido em comissão normal do COR [número], [nome], verificada a 19 de setembro de 2012.
 
 Conta a antiguidade desde 1 de outubro de 2012.
 

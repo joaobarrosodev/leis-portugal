@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 317/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Paula Cristina Tavares dos Santos | 16/04/1989 |
-| Moisés Silva Araújo | 12/06/1985 |
-| Juan Luis Torero Paganini Augustinho | 04/10/1994 |
-| Ana Thelbia Marinho Ameno | 28/08/1991 |
-| Cristian Cesar Tenorio Rodrigues | 17/06/1999 |
-| Josué dos Santos Mota | 30/06/1972 |
-| Rose Ferreira Dias | 19/01/1980 |
-| Daniel Vinicius de Faria | 11/03/1998 |
-| Leandro Araujo Queiroz | 03/10/1989 |
-| Nathalia Ravena Ferreira da Silva | 15/12/1994 |
-| Brenna Gonçalves de Melo da Silva | 13/06/1993 |
-| Itaciara Gomes Farias Americo | 14/04/1970 |
-| Wellington Jose da Paz | 11/01/1991 |
-| Manuel Luiz da Siva Júnior | 22/08/1984 |
-| Michelle Porto Lins | 22/08/1979 |
-| Iago América de Almeida | 16/09/2000 |
-| Fernanda Leite de Paiva Spadoto | 11/01/1977 |
-| Lea Santos da Silva Pereira | 17/05/1982 |
-| Rosana Freitas de Moraes | 15/02/1974 |
-| Alessandro Alves de Lima | 24/01/1984 |
-| Diego Santana dos Santos | 12/03/1986 |
-| Ercilene Braga Rodrigues | 26/06/1978 |
-| Celeste Maria Neves Porto de Santana | 27/07/1986 |
-| Andre Takayuki Sinohara | 21/12/1981 |
-| Cíntia Peres de Souza Sinohara | 23/12/1982 |
-| Andrey Ribeiro de Paiva Ferreira | 20/09/1987 |
-| Vanessa Lixandrão Alberto Batista Gonçalves | 27/04/1983 |
-| Juliano Alberto Batista Gonçalves | 14/11/1980 |
-| Júlia Viégas da Silva | 13/01/2006 |
-| Joao Pedro Martins | 02/10/2002 |
-| Carine Schmitz | 03/07/1989 |
-| Bruno Abrahao Barranceira Ribeiro | 07/05/2005 |
-| Janaína Paula da Silva | 14/11/1974 |
-| Francieli da Silva Domingues | 28/10/1988 |
-| Raphaela Batista de Sousa | 13/03/1998 |
-| Ketryn Suzanne Alves Leite | 14/03/1989 |
-| Luis Otavio Abreu de Souza Domingues | 04/07/1993 |
-| Thais Miranda da Silva | 23/02/1992 |
-| Graziella Martins Longo | 28/04/1999 |
-| Thaina Vilas Boas dos Santos | 02/02/2000 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 4 de novembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

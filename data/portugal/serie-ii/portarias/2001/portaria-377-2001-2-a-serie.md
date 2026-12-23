@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,13 +110,13 @@ Quadro de oficiais ENGEL:
 
 Coronel:
 
-TCOR ENGEL ADCN 014397-K, Germano Rodrigues de Carvalho - EMFADI.
+TCOR ENGEL ADCN [número], [nome] - EMFADI.
 
-TCOR ENGEL ADCN 014396-A, Pedro Pereira Pontes - OGMA-SA.
+TCOR ENGEL ADCN [número], [nome] - OGMA-SA.
 
-TCOR ENGEL Q 023210-G, António Manuel Rodrigues de Almeida - CLAFA.
+TCOR ENGEL Q [número], [nome] - CLAFA.
 
-Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e o terceiro preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGEL 020828-A, José Coelho Albuquerque, verificada em 22 de Dezembro de 2000.
+Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e o terceiro preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGEL [número], [nome], verificada em 22 de Dezembro de 2000.
 
 Contam a antiguidade e os efeitos administrativos desde 22 de Dezembro de 2000.
 

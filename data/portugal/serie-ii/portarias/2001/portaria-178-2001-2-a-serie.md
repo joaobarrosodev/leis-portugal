@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 178/2001 (2.ª série)
 
-Portaria n.º 178/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas do n.º 2 do artigo 233.º e dos artigos 252.º e 253.º, todos do Código de Justiça Militar, nomear o MAJ QTS NIM 03626765, Manuel Rosa Gonçalves Mata, promotor de justiça do Tribunal Militar Territorial de Elvas.
+Portaria n.º 178/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas do n.º 2 do artigo 233.º e dos artigos 252.º e 253.º, todos do Código de Justiça Militar, nomear o MAJ QTS NIM [número], [nome], promotor de justiça do Tribunal Militar Territorial de Elvas.
 
 Inicia o biénio em 2 de Janeiro de 2001 e termina em 1 de Janeiro de 2003.
 

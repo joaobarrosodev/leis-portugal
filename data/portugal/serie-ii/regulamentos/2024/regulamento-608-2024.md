@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -300,6 +302,6 @@ O presente Regulamento entra em vigor no 5.º (quinto) dia após a sua publicaç
 
 Aprovado em Assembleia de Freguesia, aos 11 de abril de 2024
 
-11 de abril de 2024. - O Presidente Luís Pedro Alves Caetano Newton Parreira.
+11 de abril de 2024. - O Presidente [nome].
 
 317679729

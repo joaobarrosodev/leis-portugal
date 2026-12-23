@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:70360145:por
 title: Declaração n.º 188/2015
 short_title: null
-summary: Cessação de funções da Provedora-Adjunta Helena Vera-Cruz Pinto Torres dos Santos
+summary: Cessação de funções da [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 188/2015
 
-Para os efeitos previstos na alínea d) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20.06, torna-se público que a comissão de serviço da procuradora da República, licenciada Helena Cecília Alves Vera-Cruz Pinto Torres dos Santos, como Provedora-Adjunta do Provedor de Justiça, cessou a 31 de agosto de 2015.
+Para os efeitos previstos na alínea d) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20.06, torna-se público que a comissão de serviço da procuradora da República, licenciada [nome], como Provedora-Adjunta do Provedor de Justiça, cessou a 31 de agosto de 2015.
 
 1 de setembro de 2015. - A Secretária-Geral, Maria da Conceição Poiares.
 

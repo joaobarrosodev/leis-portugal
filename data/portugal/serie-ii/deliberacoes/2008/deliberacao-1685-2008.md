@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2499073:por
 title: Deliberação n.º 1685/2008
 short_title: null
-summary: Autorização de acumulação de funções privadas do assistente graduado de urologia Mário José Morgado dos Reis com
-  a Clínica Unimed em Coimbra
+summary: Autorização de acumulação de funções privadas do assistente graduado de urologia [nome] com a Clínica Unimed em Coimbra
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,6 +94,6 @@ validation:
 
 Por deliberação de 03/06/2008 do Conselho de Administração deste Instituto:
 
-Mário José Morgado dos Reis, assistente graduado de urologia, do quadro deste Instituto, autorizada a acumulação de funções privadas com a Clínica Unimed em Coimbra, nos termos do artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 07/12 e [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23/12.
+[nome], assistente graduado de urologia, do quadro deste Instituto, autorizada a acumulação de funções privadas com a Clínica Unimed em Coimbra, nos termos do artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 07/12 e [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23/12.
 
 6 de Junho de 2008. - O Administrador Hospitalar, José Miguel Perpétuo.

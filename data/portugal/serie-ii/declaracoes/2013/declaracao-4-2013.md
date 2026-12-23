@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Declaração n.º 4/2013
 
-Torna-se público que o Senhor Secretário de Estado da Administração Local e Reforma Administrativa, por despacho de 19 de dezembro de 2012, no exercício das competências previstas no n.º 1 do artigo 3.º do [Decreto-Lei n.º 123/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2010-309323), de 12 de novembro, que lhe foram delegadas pela alínea c) do n.º 2 do [Despacho n.º 10236/2011](https://diariodarepublica.pt/dr/detalhe/despacho/10236-2011-2930453), do Senhor Ministro Adjunto e dos Assuntos Parlamentares, publicado no Diário da República, 2.ª série, n.º 157, de 17 de agosto de 2011, e nos termos e para os efeitos previstos nos artigos 1.º, 2.º, 3.º e 7.º, todos do mesmo decreto-lei, a pedido da Empresa das Águas de Santarém, E. M., S. A. , aprovou os mapas e plantas de identificação de parcelas constantes da informação técnica I-001161-2012, de 7 de dezembro de 2012, da Direção-Geral das Autarquias Locais, cuja expropriação e oneração com servidão administrativa de aqueduto público, com caráter de urgência, são necessárias para efeitos de ampliação do «Sistema de Saneamento de Alcanede e Pernes», com os fundamentos de facto e de direito aí expostos e tendo em consideração os documentos constantes do processo n.º 13.012.12/DMAJ, daquela Direção-Geral, onde podem ser consultados.
+Torna-se público que o Senhor Secretário de Estado da Administração Local e Reforma Administrativa, por despacho de 19 de dezembro de 2012, no exercício das competências previstas no n.º 1 do artigo 3.º do [Decreto-Lei n.º 123/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2010-309323), de 12 de novembro, que lhe foram delegadas pela alínea c) do n.º 2 do [Despacho n.º 10236/2011](https://diariodarepublica.pt/dr/detalhe/despacho/10236-2011-2930453), do Senhor Ministro Adjunto e dos Assuntos Parlamentares, publicado no Diário da República, 2.ª série, n.º 157, de 17 de agosto de 2011, e nos termos e para os efeitos previstos nos artigos 1.º, 2.º, 3.º e 7.º, todos do mesmo decreto-lei, a pedido da Empresa das Águas de Santarém, E. M., S. A. , aprovou os mapas e plantas de identificação de parcelas constantes da informação técnica I-001161-2012, de 7 de dezembro de 2012, da Direção-Geral das Autarquias Locais, cuja expropriação e oneração com servidão administrativa de aqueduto público, com caráter de urgência, são necessárias para efeitos de ampliação do «Sistema de Saneamento de [nome]», com os fundamentos de facto e de direito aí expostos e tendo em consideração os documentos constantes do processo n.º 13.012.12/DMAJ, daquela Direção-Geral, onde podem ser consultados.
 
 Mapa de identificação da parcela a expropriar
 

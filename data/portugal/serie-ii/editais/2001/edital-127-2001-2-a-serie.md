@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,21 +100,21 @@ Vogais:
 
 Doutora Minoo Farhangmehr, professora catedrática da Faculdade de Economia e Gestão da Universidade do Minho.
 
-Doutor João da Silva Ferreira, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Jorge Alberto Sousa de Vasconcellos e Sá, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Vítor Fernando da Conceição Gonçalves, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Elízio Fernando Moreira Brandão, professor associado da Faculdade de Economia da Universidade do Porto.
+Doutor [nome], professor associado da Faculdade de Economia da Universidade do Porto.
 
-Doutor Alberto Augusto Ferreira Pereira, professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Carlos Manuel Pereira da Silva, professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor João Carlos Carvalho das Neves, professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor João Luís Correia Duque, professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

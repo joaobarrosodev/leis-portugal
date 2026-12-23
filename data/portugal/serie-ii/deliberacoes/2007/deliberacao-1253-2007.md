@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1608518:por
 title: Deliberação n.º 1253/2007
 short_title: null
-summary: Transferência de Maria Filomena da Silva
+summary: Transferência de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1253/2007
 
-Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., e do director-geral do Património, foi transferida para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., Maria Filomena Carriço da Silva, assessora principal do quadro de pessoal da Direcção-Geral do Património, remunerada pelo escalão 4, índice 900, com efeitos a 2 de Julho de 2007, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., e do director-geral do Património, foi transferida para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., [nome], assessora principal do quadro de pessoal da Direcção-Geral do Património, remunerada pelo escalão 4, índice 900, com efeitos a 2 de Julho de 2007, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 31 de Maio de 2007. - A Directora de Carreiras e Desenvolvimento, Isabel Grilo.

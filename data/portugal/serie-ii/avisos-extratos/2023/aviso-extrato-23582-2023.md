@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:225214722:por
 title: Aviso (extrato) n.º 23582/2023
 short_title: null
-summary: Nomeação, em comissão de serviço, da licenciada Maria Leonor Baptista e Ferro Pereira como conservadora-adjunta da
-  Conservatória dos Registos Centrais
+summary: Nomeação, em comissão de serviço, da licenciada [nome] como conservadora-adjunta da Conservatória dos Registos Centrais
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Aviso (extrato) n.º 23582/2023
 
-Por despacho de Sua Excelência o Secretário de Estado da Justiça, datado de 12 de outubro de 2023, foi a Licenciada Maria Leonor Baptista e Ferro Pereira, Conservadora Auxiliar da Conservatória dos Registos Centrais, provida, em comissão de serviço, no posto de trabalho de Conservadora-Adjunta da Conservatória dos Registos Centrais, pelo período de 3 anos, nos termos do n.º 1, do artigo 34.º do [Decreto-Lei n.º 519-F2/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/519-f2-1979-157050), de 29 de dezembro, na redação conferida pelo [Decreto-Lei n.º 300/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-1993-633943), de 31 de agosto.
+Por despacho de Sua Excelência o Secretário de Estado da Justiça, datado de 12 de outubro de 2023, foi a Licenciada [nome], Conservadora Auxiliar da Conservatória dos Registos Centrais, provida, em comissão de serviço, no posto de trabalho de Conservadora-Adjunta da Conservatória dos Registos Centrais, pelo período de 3 anos, nos termos do n.º 1, do artigo 34.º do [Decreto-Lei n.º 519-F2/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/519-f2-1979-157050), de 29 de dezembro, na redação conferida pelo [Decreto-Lei n.º 300/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-1993-633943), de 31 de agosto.
 
 16 de novembro de 2023. - A Diretora do Departamento de Recursos Humanos, Teresa de Almeida Augusto.
 

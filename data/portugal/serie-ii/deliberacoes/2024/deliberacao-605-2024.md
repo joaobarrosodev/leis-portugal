@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:863733916:por
 title: Deliberação n.º 605/2024
 short_title: null
-summary: Designação, em regime de comissão de serviço, da licenciada Raquel Menezes Carvalho Mendes de Campos Trindade no
-  cargo de diretora executiva do Centro de Educação e Desenvolvimento de Santa Clara.
+summary: Designação, em regime de comissão de serviço, da licenciada [nome] no cargo de diretora executiva do Centro de Educação
+  e Desenvolvimento de Santa Clara.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ validation:
 
 # Deliberação n.º 605/2024
 
-Findo o procedimento concursal de recrutamento, seleção e provimento do cargo de diretor executivo do Centro de Educação e Desenvolvimento de Santa Clara (CED SCL), aberto pelo [Aviso n.º 1342/2024](https://diariodarepublica.pt/dr/detalhe/aviso/1342-2024-838135406), publicado na 2.ª série do Diário da República n.º 14/2024, de 19 de janeiro, cargo de direção intermédia de 1.º grau, torna-se público que, por deliberação de 02/04/2024, do Conselho Diretivo da Casa Pia de Lisboa, I. P., (CPL, I. P.), nomeou a licenciada Raquel Menezes Carvalho Mendes de Campos Trindade, em regime de comissão de serviço, no referido cargo, pelo período de três anos, renovável por igual período de tempo, nos termos e na forma prevista no artigo 21.º, n.os 9 a 11, do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado (EDP), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, sendo nesse ato autorizada a opção pelo vencimento do cargo ou da categoria de origem, ao abrigo da faculdade conferida pelo artigo 31.º, n.º 3 do EPD, com efeitos a 03/04/2024, porquanto a mesma revela possuir o perfil e a experiência profissional adequada para o desempenho do cargo, reunindo outrossim as condições técnicas necessárias para o exercício do mesmo.
+Findo o procedimento concursal de recrutamento, seleção e provimento do cargo de diretor executivo do Centro de Educação e Desenvolvimento de Santa Clara (CED SCL), aberto pelo [Aviso n.º 1342/2024](https://diariodarepublica.pt/dr/detalhe/aviso/1342-2024-838135406), publicado na 2.ª série do Diário da República n.º 14/2024, de 19 de janeiro, cargo de direção intermédia de 1.º grau, torna-se público que, por deliberação de 02/04/2024, do Conselho Diretivo da Casa Pia de Lisboa, I. P., (CPL, I. P.), nomeou a licenciada [nome], em regime de comissão de serviço, no referido cargo, pelo período de três anos, renovável por igual período de tempo, nos termos e na forma prevista no artigo 21.º, n.os 9 a 11, do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado (EDP), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, sendo nesse ato autorizada a opção pelo vencimento do cargo ou da categoria de origem, ao abrigo da faculdade conferida pelo artigo 31.º, n.º 3 do EPD, com efeitos a 03/04/2024, porquanto a mesma revela possuir o perfil e a experiência profissional adequada para o desempenho do cargo, reunindo outrossim as condições técnicas necessárias para o exercício do mesmo.
 
 12/04/2024. - O Vogal do Conselho Diretivo, José Manuel Martins Lucas.
 
 Nota relativa ao currículo académico e profissional
 
-Nome: Raquel Menezes Carvalho Mendes de Campos Trindade.
+Nome: [nome].
 
 Habilitações académicas e profissionais:
 

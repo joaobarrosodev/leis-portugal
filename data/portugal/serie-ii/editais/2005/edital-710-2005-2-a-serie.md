@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,18 +172,18 @@ h) Três exemplares do curriculum vitae detalhado e de quaisquer outros document
 
 13 - Júri do concurso:
 
-Presidente - Doutor Fernando de Andrade Amaro, professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Viseu.
+Presidente - Doutor [nome], professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Viseu.
 
 Vogais efectivos:
 
-Doutora Maria de Jesus Martins Fonseca, professora-adjunta da Escola Superior de Educação do Instituto Politécnico de Viseu.
+Doutora [nome], professora-adjunta da Escola Superior de Educação do Instituto Politécnico de Viseu.
 
-Prof.ª Doutora Ana Paula Pereira Oliveira Cardoso, professora-coordenadora da Escola Superior de Educação do Instituto Politécnico de Viseu.
+Prof.ª [nome], professora-coordenadora da Escola Superior de Educação do Instituto Politécnico de Viseu.
 
 Vogais suplentes:
 
-Prof. Doutor António Ferreira Gomes, professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Viseu.
+Prof. [nome], professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Viseu.
 
-Doutor Jorge António Matos Correia, professor-adjunto da Escola Superior de Educação do Instituto Politécnico de Viseu.
+Doutor [nome], professor-adjunto da Escola Superior de Educação do Instituto Politécnico de Viseu.
 
 12 de Julho de 2005. - O Presidente, João Pedro de Barros.

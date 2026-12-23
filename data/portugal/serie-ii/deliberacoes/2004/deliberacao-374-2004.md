@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 374/2004
 
-Deliberação n.º 374/2004. - Nos termos do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, o conselho directivo delega, com poderes de subdelegação, na sua presidente, professora-coordenadora Maria Gabriela do Nascimento Cavaco Calado, as seguintes competências:
+Deliberação n.º 374/2004. - Nos termos do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, o conselho directivo delega, com poderes de subdelegação, na sua presidente, professora-coordenadora [nome], as seguintes competências:
 
 1 - Autorizar o recrutamento, selecção e provimento, bem como a promoção, recondução, prorrogação, mobilidade, exoneração, rescisão de contrato, demissão e aposentação do pessoal;
 

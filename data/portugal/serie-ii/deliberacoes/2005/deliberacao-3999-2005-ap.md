@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 3999/2005 - AP. - Por despacho de 10 de Outubro de 2005 da vo
 
 Centro de Saúde dos Carvalhos:
 
-Ana Luísa Castro Cunha - início em 9 de Agosto de 2005.
+[nome] - início em 9 de Agosto de 2005.
 
-Carlos Miguel Dias Maia - início em 22 de Agosto de 2005.
+[nome] - início em 22 de Agosto de 2005.
 
-Jorge Luís Gameiro Araújo - início em 20 de Julho de 2005.
+[nome] - início em 20 de Julho de 2005.
 
-Maria Joana Silva Quadros - início em 24 de Agosto de 2005.
+[nome] - início em 24 de Agosto de 2005.
 
-Pedro Manuel Pereira Quintas - início em 16 de Agosto de 2005.
+[nome] - início em 16 de Agosto de 2005.
 
 18 de Julho de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

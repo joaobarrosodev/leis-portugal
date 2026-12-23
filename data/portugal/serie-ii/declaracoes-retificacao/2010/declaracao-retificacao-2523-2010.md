@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Declaração de rectificação n.º 2523/2010
 
 Por ter saído com inexactidão a publicação no Diário da República, 2.ª série n.º 227, de 23 de Novembro de 2010, do despacho (extracto) n.º 17512/2010, procede-se à sua rectificação.
 
-Assim, onde se lê «Rui Miguel Olaio da Cruz» deve ler-se «Rui Miguel Olaio da Palma».
+Assim, onde se lê «[nome]» deve ler-se «[nome]».
 
 24 de Novembro de 2010. - O Chefe da Repartição, Emanuel José de Pinto e Lobo, capitão-de-mar-e-guerra.
 

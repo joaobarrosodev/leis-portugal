@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,31 +92,31 @@ validation:
 
 # Edital n.º 408/2000 (2.ª série)
 
-Edital n.º 408/2000 (2.ª série). - Por despacho de 26 de Maio de 2000 do vice-reitor da Universidade Técnica de Lisboa Prof. Doutor F. Ramôa Ribeiro, proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo aviso n.º 4557/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, para provimento de um lugar de professor associado do Departamento de Engenharia Informática na área científica de Computação Gráfica e Multimédia do Instituto Superior Técnico, nos seguintes termos:
+Edital n.º 408/2000 (2.ª série). - Por despacho de 26 de Maio de 2000 do vice-reitor da Universidade Técnica de Lisboa Prof. Doutor [nome], proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo aviso n.º 4557/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, para provimento de um lugar de professor associado do Departamento de Engenharia Informática na área científica de Computação Gráfica e Multimédia do Instituto Superior Técnico, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor José Luís Encarnação, professor catedrático da Technical University of Darmstadt.
+Doutor [nome], professor catedrático da Technical University of Darmstadt.
 
-Doutor Pedro Manuel Barbosa da Veiga, professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutor Fernando Nunes Ferreira, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
-Doutor José Manuel Nunes Salvador Tribolet, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor José Manuel Alves Marques, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor João Carlos Regenmoser Lourenço Fernandes, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor João Emílio Segurado Pavão Martins, proessor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], proessor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Carlos Eduardo do Rego da Costa Salema, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Amílcar dos Santos Costa Sernadas, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
 
-Doutor João Cunha Duarte, investigador-coordenador do Laboratório Nacional de Engenharia Civil.
+Doutor [nome], investigador-coordenador do Laboratório Nacional de Engenharia Civil.
 
 (Não carece de visto do Tribunal de Contas.)
 

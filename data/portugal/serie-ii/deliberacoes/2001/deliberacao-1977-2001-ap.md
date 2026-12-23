@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1977/2001 - AP. - Por deliberação do conselho de administração de 21 de Setembro de 2001:
 
-Ana Maria Ponte Fravica, enfermeira supervisora - autorizada a prorrogação do horário acrescido (quarenta e duas horas semanais), por um período de três meses, com início em 1 de Outubro de 2001.
+[nome], enfermeira supervisora - autorizada a prorrogação do horário acrescido (quarenta e duas horas semanais), por um período de três meses, com início em 1 de Outubro de 2001.
 
 8 de Outubro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

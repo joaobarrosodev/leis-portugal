@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,4 +95,4 @@ a) Na página 51134, 2.ª linha, onde se lê "[Acórdão n.º 455/2008](https://
 
 b) Na página 51144, parte D, 2.ª linha, onde se lê "[Acórdão n.º 455/2008](https://diariodarepublica.pt/dr/detalhe/acordao/455-2008-3469906)" deve ler-se "Acórdão n.º 445/2008".
 
-6 de Janeiro de 2009. - A Assessora Principal do Núcleo de Apoio Documental e Informação Jurídica, Manuela Baptista Lopes.
+6 de Janeiro de 2009. - A Assessora Principal do Núcleo de Apoio Documental e Informação Jurídica, [nome].

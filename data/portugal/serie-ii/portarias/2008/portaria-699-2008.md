@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 216.º do EMFAR, os capitães-de-fragata da classe de Marinha:
 
-23680 Paulo Tomás de Sousa Costa (adido ao quadro),
+[número] [nome] (adido ao quadro),
 
-22181 João Ribeiro Nobre da Silva Ramos (no quadro).
+[número] [nome] (no quadro).
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 28 de Abril de 2008, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do número 1 do artigo 175.º e para efeitos do número 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do 24174 capitão-de-mar-e-guerra da classe de Marinha António Carlos Vieira Rocha Carrilho, ficando colocados no 1.º escalão do novo posto.
+que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 28 de Abril de 2008, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do número 1 do artigo 175.º e para efeitos do número 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do [número] capitão-de-mar-e-guerra da classe de Marinha [nome], ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais uma vez promovidos, deverão ficar colocado na lista de antiguidade do seu posto e classe à esquerda do 20581 capitão-de-mar-e-guerra da classe de Marinha Valentim José Pires Antunes Rodrigues.
+Estes oficiais uma vez promovidos, deverão ficar colocado na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-de-mar-e-guerra da classe de Marinha [nome].
 
 18 de Julho de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

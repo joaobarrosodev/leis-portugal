@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Edital n.º 362/2000 (2.ª série)
 
-Edital n.º 362/2000 (2.ª série). - Por despacho do presidente da Escola de Engenharia da Universidade do Minho de 15 de Maio de 2000, proferido por delegação de competência, conferida pelo despacho RT-51/98, de 20 de Julho, publicado no Diário da República, 2.ª série, n.º 188, de 17 de Agosto de 1998, são designados, nos termos do artigo 9.º do [Decreto-Lei n.º 283/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-1983-452538), de 21 de Junho, para fazerem parte do júri para apreciação do pedido de equivalência ao grau de mestre requerida pelo licenciado João Elísio Oliveira Moura Belo os seguintes professores:
+Edital n.º 362/2000 (2.ª série). - Por despacho do presidente da Escola de Engenharia da Universidade do Minho de 15 de Maio de 2000, proferido por delegação de competência, conferida pelo despacho RT-51/98, de 20 de Julho, publicado no Diário da República, 2.ª série, n.º 188, de 17 de Agosto de 1998, são designados, nos termos do artigo 9.º do [Decreto-Lei n.º 283/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-1983-452538), de 21 de Junho, para fazerem parte do júri para apreciação do pedido de equivalência ao grau de mestre requerida pelo licenciado [nome] os seguintes professores:
 
-Presidente - Doutora Edite Manuela Graça Pinto Fernandes, professora associada da Escola de Engenharia da Universidade do Minho.
+Presidente - Doutora [nome], professora associada da Escola de Engenharia da Universidade do Minho.
 
 Vogais:
 
-Doutor Alberto Sérgio de Sá Rodrigues Miguel, professor auxiliar da Escola de Engenharia da Universidade do Minho.
+Doutor [nome], professor auxiliar da Escola de Engenharia da Universidade do Minho.
 
-Doutora Maria Teresa de Sá Dias de Vasconcelos, professora catedrática da Faculdade de Ciências da Universidade do Porto.
+Doutora [nome], professora catedrática da Faculdade de Ciências da Universidade do Porto.
 
 15 de Maio de 2000. - O Presidente, A. Guimarães Rodrigues.

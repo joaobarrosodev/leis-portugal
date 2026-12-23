@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 5/2005
 
-Deliberação n.º 5/2005. - Por deliberação de 2 de Dezembro de 2004 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizado o regime de horário de vinte e quatro horas semanais durante o período de 28 de Novembro de 2004 a 30 de Junho de 2005 à enfermeira Sónia Raquel Nunes Batista.
+Deliberação n.º 5/2005. - Por deliberação de 2 de Dezembro de 2004 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizado o regime de horário de vinte e quatro horas semanais durante o período de 28 de Novembro de 2004 a 30 de Junho de 2005 à enfermeira [nome].
 
 16 de Dezembro de 2004. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

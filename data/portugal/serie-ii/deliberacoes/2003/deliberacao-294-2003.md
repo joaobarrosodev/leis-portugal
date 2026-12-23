@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 294/2003. - Delegação de competências. - I - De acordo com o disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, conjugados com os artigos 17.º e 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, o conselho administrativo decide delegar as seguintes competências:
 
-1 - No presidente, licenciado Manuel Gameiro, a competência para:
+1 - No presidente, licenciado [nome], a competência para:
 
 1.1 - Praticar os actos previstos no artigo 7.º do [Decreto-Lei n.º 143/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-1996-401911), de 26 de Agosto;
 
@@ -100,7 +102,7 @@ Deliberação n.º 294/2003. - Delegação de competências. - I - De acordo com
 
 1.3 - Visar os documentos de despesa.
 
-2 - Nos vogais, licenciados Maria Madalena Pinto Tavares de Lima Valente e José Miguel da Conceição Fragoeiro, a competência para:
+2 - Nos vogais, licenciados [nome], a competência para:
 
 2.1 - Autorizar despesas com aquisição de bens e serviços até ao montante de Euro 25 000;
 
@@ -108,7 +110,7 @@ Deliberação n.º 294/2003. - Delegação de competências. - I - De acordo com
 
 2.3 - Visar os documentos de despesa.
 
-3 - No vogal Vítor Duarte Tavares a competência para:
+3 - No vogal [nome] a competência para:
 
 3.1 - Autorizar a realização de despesas de carácter urgente e respectivo pagamento pelo fundo de maneio, até ao limite de Euro 150, quando visadas pelos secretários-gerais-adjuntos;
 
@@ -120,4 +122,4 @@ Deliberação n.º 294/2003. - Delegação de competências. - I - De acordo com
 
 II - Esta deliberação produz efeitos a 16 de Dezembro de 2002, considerando-se ratificados todos os actos praticados no seu âmbito desde a referida data.
 
-11 de Fevereiro de 2003. - O Presidente, Manuel Gameiro. - Os Vogais: Maria Madalena Pinto Tavares de Lima Valente - José Miguel da Conceição Fragoeiro - Vítor Duarte Tavares.
+11 de Fevereiro de 2003. - O Presidente, Manuel Gameiro. - Os Vogais: [nome] - [nome] - [nome].

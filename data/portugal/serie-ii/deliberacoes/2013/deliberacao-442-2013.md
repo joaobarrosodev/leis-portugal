@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1675837:por
 title: Deliberação n.º 442/2013
 short_title: null
-summary: Designação, em regime de substituição, da mestre Bárbara Rosa Valente Evangelista como diretora executiva do CED
-  Pina Manique
+summary: Designação, em regime de substituição, da mestre [nome] como diretora executiva do [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,57 +94,11 @@ validation:
 
 Os estatutos da Casa Pia de Lisboa, I. P., aprovados pela Portaria n.º 24/2013, de 24 de janeiro, incluem na organização interna deste Instituto, os Centros de Educação e Desenvolvimento (CED), os serviços centrais e o Centro Cultural Casapiano. Os serviços centrais, para além das unidades que vierem a ser criadas por deliberação do conselho diretivo, compreendem o Departamento de Apoio à Coordenação e o Departamento de Serviços Partilhados, bem como as Unidades de Recursos Humanos, de Auditoria e Qualidade e de Assuntos Jurídicos e Contencioso.
 
-Assim, o conselho diretivo, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, deliberou em 7 de fevereiro de 2013, proceder à designação, em regime de substituição, da mestre Bárbara Rosa Valente Evangelista, como diretora executiva do CED Pina Manique, cargo de direção intermédia de 1.º grau, com efeitos a 1 de fevereiro de 2013.
+Assim, o conselho diretivo, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, deliberou em 7 de fevereiro de 2013, proceder à designação, em regime de substituição, da mestre [nome], como diretora executiva do [nome], cargo de direção intermédia de 1.º grau, com efeitos a 1 de fevereiro de 2013.
 
 Nota Curricular
 
-Bárbara Rosa Valente Evangelista
-
-Formação Académica
-
-Mestre em Gestão e Administração Escolar, ISCE;
-
-Licenciada em Administração Escolar e Administração Educacional, ISCE;
-
-Curso Superior de Máquinas Marítimas da escola Náutica Infante D. Henrique;
-
-Título de Engenheira Maquinista da Marinha Mercante;
-
-Carta de Oficial da Marinha Mercante, Categoria de Maquinista de 3.ª Classe;
-
-Professora profissionalizada do 2.º grupo A, atual 530.
-
-Funções e cargos desempenhados:
-
-De janeiro de 2011 até à presente data, desempenho de funções de Diretora de Centro de Educação e Desenvolvimento de Pina Manique, da Casa Pia de Lisboa, em regime de substituição;
-
-De julho de 2011 até à presente data, acumula funções de orientadora de alunos de mestrado, no âmbito de um protocolo entre o ISCE e o Ministério de Educação de Angola, na formação de pessoal docente em matéria de supervisão, gestão e administração escolar;
-
-De 2005 a 2010 desempenhou funções como Assessora de Direção, do CED de Pina Manique, da Casa Pia de Lisboa;
-
-De 2000 a 2005, foi responsável do Curso de Mecânica Automóvel, nível II, na Área da Metalomecânica;
-
-Desde 1996 é docente do quadro da Casa Pia de Lisboa;
-
-De outubro de 1993, até ao ano letivo de 2004/2005, lecionou as disciplinas da componente técnica, dos cursos técnico-profissionais, da área de Microtecnologias e da área da Metalomecânica, no Colégio de Pina Manique;
-
-De 1990 a 1992, desempenhou funções como Oficial Maquinista da Marinha Mercante, na empresa Transinsular, nos navios "Atlantis", "Francisco Franco" e "Câmara Pestana";
-
-No ano letivo de 1989/1990 foi docente na Escola Secundária de Miraflores, 1989.
-
-Formação Complementar
-
-Frequência do Curso de Formação Profissional, "Igualdade de Género no Trabalho e no Emprego, Proteção da Parentalidade e Conciliação Trabalho/Família", em outubro de 2011, promovido pelo MSSS;
-
-Participação no Seminário "Gerir, Inovar e Participar", na CPL, em março de 2011;
-
-Participação na Oficina de Formação, "Liderança Pedagógica, Coordenação e Avaliação de Desempenho", durante o primeiro trimestre de 2009, promovida pela CPL;
-
-Frequência do Curso de Formação Profissional, "Comunicar Eficazmente para Grupos", em dezembro de 2007, promovido pelo MTSS;
-
-Frequência do Curso de Formação Profissional, "A Nova Versão do SIADAP", em novembro de 2007, promovido pelo MTSS;
-
-Participação no encontro "Formar e Qualificar Jovens", na CPL, em março de 2006;
+[…]
 
 12 de fevereiro de 2013. - A Vice-Presidente do Conselho Diretivo, Maria Manuela Machado Araújo.
 

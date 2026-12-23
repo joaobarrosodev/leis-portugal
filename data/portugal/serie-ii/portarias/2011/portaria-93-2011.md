@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2096289:por
 title: Portaria n.º 93/2011
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TABST 066363-J, Joaquim Rolo
+summary: Promoção ao posto de MAJ do CAP TABST [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,14 +98,14 @@ Quadro de Oficiais TABST
 
 Major:
 
-CAPTABSTQ 066363-J Joaquim José Paulo Pereira Rolo DGMFA
+CAPTABSTQ [número] [nome]
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TABST 057373-G Luís Augusto Padinha Infante, verificada em 21 de Dezembro de 2010.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TABST [número] [nome], verificada em 21 de Dezembro de 2010.
 
 Conta a antiguidade e os efeitos administrativos desde 21 de Dezembro de 2010.
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de Outubro.
 
-21 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, MGEN/PILAV.
+21 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], MGEN/PILAV.
 
 204149188

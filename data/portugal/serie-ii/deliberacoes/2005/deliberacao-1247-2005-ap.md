@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1247/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 23 de Fevereiro de 2005:
 
-Catarina de Castro Sobral Blanco Limbert Zinterl, assistente eventual de pediatria médica do Hospital de D. Estefânia - nomeada, precedendo concurso, assistente hospitalar, área funcional de pediatria médica, experiência em endocrinologia, escalão 2, índice 130, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos a 11 de Março de 2005, nos termos da alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo.
+[nome], assistente eventual de pediatria médica do Hospital de D. Estefânia - nomeada, precedendo concurso, assistente hospitalar, área funcional de pediatria médica, experiência em endocrinologia, escalão 2, índice 130, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos a 11 de Março de 2005, nos termos da alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo.
 
 22 de Março de 2005. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

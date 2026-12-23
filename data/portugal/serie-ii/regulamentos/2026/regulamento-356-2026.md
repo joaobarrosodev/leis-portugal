@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -256,7 +258,7 @@ Para efeitos do presente regulamento, considera-se:
 
 4 - Residente - pessoa singular que habita prédio próprio ou arrendado ou detido em virtude de usufruto, direito de uso e habitação ou comodato, no todo ou em parte.
 
-5 - Zona das Portas de Mértola - área constituída pelas ruas Capitão João Francisco de Sousa, de Mértola, da Branca, Lobata, Biscainha e dos Açoutados.
+5 - Zona das Portas de Mértola - área constituída pelas ruas Capitão [nome], de Mértola, da Branca, Lobata, Biscainha e dos Açoutados.
 
 6 - Coroa Periférica da Cidade - toda a área contida no interior dos limites definidos para essa mesma coroa, constante do Anexo 1 do presente Regulamento, delimitando a área da cidade de maior concentração de áreas industriais, de áreas habitacionais de expansão recente e de serviços e comércio de baixa densidade.
 
@@ -294,7 +296,7 @@ c) Estacionamento de duração limitada - eixo amarelo - Existentes em áreas de
 
 ###### Artigo 8.º — Restrições à circulação
 
-1 - É proibido o trânsito na rua Capitão João Francisco de Sousa, parte da rua de Mértola e nas ruas da Branca, Lobata, Biscainha e dos Açoutados, com exceção das operações mencionadas no artigo 9.º
+1 - É proibido o trânsito na rua Capitão [nome], parte da rua de Mértola e nas ruas da Branca, Lobata, Biscainha e dos Açoutados, com exceção das operações mencionadas no artigo 9.º
 
 2 - Nas zonas com acesso condicionado à circulação automóvel, mencionadas nos números 1. e 2. do presente artigo, é proibida a circulação de motociclos, ciclomotores, triciclos e quadriciclos.
 
@@ -757,7 +759,7 @@ O presente Regulamento entra em vigor no prazo de 15 dias a contar da sua public
 
 Largo Eng.º Duarte Pacheco
 
-Largo Eng.º Duarte Pacheco, ruas Jacinto Freire de Andrade e Alexandre Herculano, travessa Almeida Garrett,
+Largo Eng.º Duarte Pacheco, ruas [nome], travessa Almeida Garrett,
 
 Eixo azul
 
@@ -765,7 +767,7 @@ Eixo azul
 
 Pousada de S. Francisco
 
-Rua da Infantaria 17 (parte)
+Rua [morada] (parte)
 
 Eixo vermelho
 
@@ -779,7 +781,7 @@ Eixo azul
 
 Largo dos Correios
 
-Largo dos Correios, ruas do Canal (parte), Infantaria 17 (parte), Biscainha, Pedro Alvares Cabral (parte), 9 de julho
+Largo dos Correios, ruas do Canal (parte), Infantaria 17 (parte), Biscainha, [nome] (parte), 9 de julho
 
 Eixo vermelho
 
@@ -841,7 +843,7 @@ Eixo amarelo
 
 98 lugares, 43 com condições especiais de acesso de residentes.
 
-Largo da Conceição, ruas Condes da Boavista e Dr. Augusto Barreto
+Largo da Conceição, ruas Condes da Boavista e Dr. [nome]
 
 Eixo vermelho
 
@@ -871,7 +873,7 @@ Eixo azul
 
 Casa da Cultura
 
-Rua Afonso de Albuquerque, rua Pedro Alvares Cabral (parte), rua Luís de Camões e largo da Casa da Cultura
+Rua Afonso de Albuquerque, rua [nome] (parte), rua Luís de Camões e largo da Casa da Cultura
 
 Eixo azul
 
@@ -891,23 +893,23 @@ Eixo azul
 
 ## ANEXO 3 — Identificação das zonas de residentes
 
-a) Zona 1 (verde) - Largo dos Duques de Beja, constituída pelos seguintes arruamentos: travessa do Padre Plácido, ruas do Ulmo, Alcobaça, Mestre Manuel, Cadeia Velha e largo do Lidador, rua Dr. Manuel D’Arriaga, travessa da Audiência, rua dos Infantes, largo de Santa Maria, ruas João Conforte, Dr. Augusto Barreto, largo Dr. Lima Faleiro, ruas D. Dinis, Aferidores, Dr. António José de Almeida, beco António José de Almeida, ruas da Misericórdia, Aresta Branco, Afonso Lopes Vieira, largo dos Duques e ruas D. Manuel I e Dr. António José de Almeida.
+a) Zona 1 (verde) - Largo dos Duques de Beja, constituída pelos seguintes arruamentos: travessa do [nome], ruas do Ulmo, Alcobaça, Mestre [nome], Cadeia Velha e largo do Lidador, rua Dr. [nome], travessa da Audiência, rua dos Infantes, largo de Santa Maria, ruas [nome], Dr. [nome], largo Dr. [nome], ruas [nome], Aferidores, Dr. [nome], beco [nome], ruas da Misericórdia, Aresta Branco, [nome], largo dos Duques e ruas [nome] I e Dr. [nome].
 
-b) Zona 2 (castanha) - Praça da República, constituída pelos seguintes arruamentos: largos de S. João e da Conceição, ruas do Arco dos Prazeres, Portas de Aljustrel, Escudeiros, Touro, Dr. Afonso Costa, travessa do Cêpo, ruas da Moeda, Santo António, praça da República, ruas Tomás Vieira, Dr. Brito Camacho, Condes da Boavista, Sembrano e Praça Diogo Fernandes.
+b) Zona 2 (castanha) - Praça da República, constituída pelos seguintes arruamentos: largos de S. João e da Conceição, ruas do Arco dos Prazeres, Portas de Aljustrel, Escudeiros, Touro, Dr. [nome], travessa do Cêpo, ruas da Moeda, Santo António, praça da República, ruas [nome], Dr. [nome], Condes da Boavista, Sembrano e Praça Diogo Fernandes.
 
-c) Zona 3 (amarela) - Tribunal, constituída pelos seguintes arruamentos: ruas das Portas de Mértola, Alexandre Herculano, da Catela, da Muralha, largos 9 de abril, do Salvador, travessa do Salvador, rua da Condessa, travessa da Condessa, rua Jacinto Freire de Andrade, travessa do Barbalau, ruas da Amendoinha, da Mouraria, beco do Salvador, travessa 1.º de Dezembro, ruas Marquês de Pombal, Ancha, Combatentes da Grande Guerra, D. Nuno Alvares Pereira, largo D. Nuno Alvares Pereira, rua Tenente Valadim, travessa Almeida Garrett, ruas das Portas de Moura, Dr. Pereira Coelho, largo Visconde da Boavista, rua General Teófilo da Trindade (números de polícia 1 a 15 e 6 a 8) e largo D. Nuno Alvares Pereira.
+c) Zona 3 (amarela) - Tribunal, constituída pelos seguintes arruamentos: ruas das Portas de Mértola, [nome], da Catela, da Muralha, largos 9 de abril, do Salvador, travessa do Salvador, rua da Condessa, travessa da Condessa, rua [nome], travessa do Barbalau, ruas da Amendoinha, da Mouraria, beco do Salvador, travessa 1.º de Dezembro, ruas Marquês de Pombal, Ancha, Combatentes da Grande Guerra, [nome], largo [nome], rua Tenente Valadim, travessa Almeida Garrett, ruas das Portas de Moura, Dr. [nome], largo Visconde da Boavista, rua General [nome] (números de polícia 1 a 15 e 6 a 8) e largo [nome].
 
-d) Zona 4 (roxa) - Terreirinho das Peças, constituída pelos seguintes arruamentos: rua da Guia, largo da Amoreira, travessa da Guia, rua 1.º de dezembro, travessa Funda, ruas dos Paus, dos Ferreiros, travessa do Carmo Velho, ruas dos Pintores, de S. Gregório, do Sarilho, da Casa Pia, Jorge Raposo, travessa de S. Gregório, Terreirinho das Peças, ruas Manoel Homem, do Esquível e General Teófilo da Trindade (número de polícia 19 a 33A e 10 a 58).
+d) Zona 4 (roxa) - Terreirinho das Peças, constituída pelos seguintes arruamentos: rua da Guia, largo da Amoreira, travessa da Guia, rua 1.º de dezembro, travessa Funda, ruas dos Paus, dos Ferreiros, travessa do [nome], ruas dos Pintores, de S. Gregório, do Sarilho, da Casa Pia, [nome], travessa de S. Gregório, Terreirinho das Peças, ruas [nome], do [nome] (número de polícia 19 a 33A e 10 a 58).
 
-e) Zona 5 (lilás) - Portas de Mértola, constituída pelos seguintes arruamentos: ruas de Mértola, Biscainha, Capitão João Francisco de Sousa, Branca, Açoutados, José Gomes Alves, largos do Mercado e dos Correios, ruas Infantaria 17, da Lobata, 9 de julho, terreiro dos Valentes, ruas Dr. João Manuel Covas Lima (antiga rua do Vale) e Dr. Horácio Flores (antiga rua do Canal).
+e) Zona 5 (lilás) - Portas de Mértola, constituída pelos seguintes arruamentos: ruas de Mértola, Biscainha, Capitão [nome], Branca, Açoutados, [nome], largos do Mercado e dos Correios, ruas Infantaria 17, da Lobata, 9 de julho, terreiro dos Valentes, ruas Dr. [nome] (antiga rua do Vale) e Dr. [nome] (antiga rua do Canal).
 
-f) Zona 6 (vermelha) - Av. Miguel Fernandes, constituída pelos seguintes arruamentos: ruas Rebelo da Silva, das Pedras, avenida Miguel Fernandes, ruas Arco da Gaviôa, da Liberdade, António Sardinha (a partir da rua Infante D. Henrique no sentido da avª Miguel Fernandes), da Palma, do Forno, da Barreira, Rainha D. Amélia, Padre António Vieira, praça Diogo Fernandes, ruas Egas Moniz e de Lisboa (números de polícia 1 a 53).
+f) Zona 6 (vermelha) - Av. Miguel Fernandes, constituída pelos seguintes arruamentos: ruas [nome], das Pedras, avenida [nome], ruas Arco da Gaviôa, da Liberdade, [nome] (a partir da rua Infante D. Henrique no sentido da avª [nome]), da Palma, do Forno, da Barreira, Rainha [nome], [nome], praça [nome], ruas Egas Moniz e de Lisboa (números de polícia 1 a 53).
 
-g) Zona 7 (azul) - Castelo, constituída pelos seguintes arruamentos: General Teófilo da Trindade e travessa da Banha, rua Alferes Malheiro, largo de Santo Amaro, ruas das Parreiras, Antero de Quental e Conselheiro Menezes.
+g) Zona 7 (azul) - Castelo, constituída pelos seguintes arruamentos: General [nome] e travessa da Banha, rua [nome], largo de Santo Amaro, ruas das Parreiras, Antero de Quental e Conselheiro Menezes.
 
-h) Zona 8 (preta) - Casa da Cultura, constituída pelos seguintes arruamentos: avenidas do Brasil, ruas Pedro Álvares Cabral, Afonso de Albuquerque e Luís de Camões.
+h) Zona 8 (preta) - Casa da Cultura, constituída pelos seguintes arruamentos: avenidas do Brasil, ruas [nome], [nome].
 
-i) Zona 9 (cinzenta) - Cândido dos Reis, constituída pelos seguintes arruamentos: rua Gomes Palma, largo Escritor Manuel Ribeiro, ruas Almirante Cândido dos Reis, Diogo de Castro e Brito, de Angola, de Moçambique, beco da Ponita, rua Drº Mira Fernandes e largo do Carmo.
+i) Zona 9 (cinzenta) - [nome], constituída pelos seguintes arruamentos: rua [nome], largo Escritor [nome], ruas Almirante [nome], [nome], de Angola, de Moçambique, beco da Ponita, rua Drº [nome] e largo do Carmo.
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1082604160/1082604316.png) |
 | --- |

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 233/2000 - AP. - Por deliberação de 22 de Dezembro de 1999 do conselho de administração deste Hospital:
 
-Valdemar Correia Gomes - nomeado, definitivamente, precedendo concurso de ingresso, aberto no âmbito do [Decreto-Lei n.º 195/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1997-142112), de 31 de Julho, para a categoria de clínico geral, em lugar a ser criado no quadro de pessoal deste Hospital. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, definitivamente, precedendo concurso de ingresso, aberto no âmbito do [Decreto-Lei n.º 195/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1997-142112), de 31 de Julho, para a categoria de clínico geral, em lugar a ser criado no quadro de pessoal deste Hospital. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Dezembro de 1999. - O Administrador-Delegado, Fernando Neto.

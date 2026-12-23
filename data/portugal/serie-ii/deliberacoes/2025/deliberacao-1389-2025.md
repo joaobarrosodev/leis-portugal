@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Após homologação por deliberação de 16/10/2025 do Conselho de Administraç�
 
 Candidato aprovado:
 
-Nuno Matias de Jesus Pereira: 11,73 valores.
+[nome]: 11,73 valores.
 
 A nomeação produz efeitos à data da publicação no Diário da República, ficando exonerado da categoria anterior.
 

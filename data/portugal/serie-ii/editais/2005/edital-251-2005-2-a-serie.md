@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Edital n.º 251/2005 (2.ª série)
 
-Edital n.º 251/2005 (2.ª série). - Lúcia Maria Simões Fernandes Costa, directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que:
+Edital n.º 251/2005 (2.ª série). - [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que:
 
 1 - Autorizado por seu despacho de 8 de Novembro de 2004, no uso de competência própria, nos termos do artigo 11.º do [Decreto-Lei n.º 175/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2004-505637), de 21 de Julho, conjugado com a alínea i) do artigo 23.º do [Decreto-Lei n.º 24/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-1994-495503), de 27 de Janeiro, se encontra aberto, pelo prazo de 30 dias consecutivos contados a partir da data da publicação do presente edital no Diário da República, concurso documental para recrutamento de um professor-adjunto do mapa de pessoal da Escola Superior de Tecnologia da Saúde de Coimbra, na área científica de Fisioterapia, Saúde Ocupacional e Ambiental, área principal do curso de Saúde Ambiental, em conformidade com o artigo 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, e os artigos 5.º, 7.º, n.º 1, 15.º, 16.º, 17.º, n.º 1, 20.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e o artigo 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho.
 
@@ -190,19 +192,19 @@ e) Adequação do currículo profissional para se integrar nos projectos de inte
 
 15 - Após deliberação do conselho científico, foram designados para integrar o júri do concurso os seguintes elementos:
 
-Presidente - Paula Cristina da Silva Albuquerque, professora-coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa.
+Presidente - [nome], professora-coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 Vogais efectivos:
 
-Victor José Lopes Rodrigues, professor associado da Faculdade de Medicina da Universidade de Coimbra.
+[nome], professor associado da Faculdade de Medicina da Universidade de Coimbra.
 
-Ana Cristina Tavares Paixão dos Santos Girão, professora-coordenadora da Escola Superior de Tecnologia da Saúde de Coimbra.
+[nome], professora-coordenadora da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 Vogais suplentes:
 
-Zaida Moreira dos Santos Chieira Mariano Pego, professora-coordenadora da Escola Superior de Tecnologia da Saúde de Coimbra.
+[nome], professora-coordenadora da Escola Superior de Tecnologia da Saúde de Coimbra.
 
-Maria Elisa Machado Caria, professora-coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa.
+[nome], professora-coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

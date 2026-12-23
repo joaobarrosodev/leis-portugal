@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por deliberação do Conselho de Administração de 3 de Maio de 2007, nomeados definitivamente, precedendo concurso, na categoria de assistente de anestesiologia, escalão 1, índice 120, da carreira médica hospitalar do quadro de pessoal deste Hospital, o seguinte pessoal médico, cujo regime de trabalho a seguir a cada nome se indica, ficando exonerados do lugar que ocupam, com efeitos à data da posse no novo lugar:
 
-Marta Belmira Castro Gonçalves de Macedo - tempo completo.
+[nome] - tempo completo.
 
-Cristina Maria Graça Peixoto Gomes - tempo completo.
+[nome] - tempo completo.
 
-Paulo Jorge Lima Fragoso Pereira - dedicação exclusiva de 42 horas.
+[nome] - dedicação exclusiva de 42 horas.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

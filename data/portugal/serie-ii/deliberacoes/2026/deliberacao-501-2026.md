@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Na reunião de oito de abril de dois mil e vinte e seis e nos termos dos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 1 do artigo 109.º do Código dos Contratos Públicos, o Conselho Administrativo da Escola Superior de Educação de Coimbra delibera por unanimidade:
 
-1 - Delegar no Presidente da Escola Superior de Educação de Coimbra, Doutor Ricardo Manuel da Conceição Rodrigues, no Vice-Presidente da Escola Superior de Educação de Coimbra, Doutor Ricardo Miguel Matias Gomes e na Secretário da Escola Superior de Educação de Coimbra, Dra. Fátima Isabel Marreca Correia de Oliveira, a competência para autorizar despesa no âmbito das competências do Conselho Administrativo até ao montante de seis mil cento e cinquenta euros (6150€).
+1 - Delegar no Presidente da Escola Superior de Educação de Coimbra, Doutor [nome], no Vice-Presidente da Escola Superior de Educação de Coimbra, Doutor [nome] e na Secretário da Escola Superior de Educação de Coimbra, Dra. [nome], a competência para autorizar despesa no âmbito das competências do Conselho Administrativo até ao montante de seis mil cento e cinquenta euros (6150€).
 
 2 - Ratificar todos os atos que, no âmbito dos poderes agora delegados, tenham sido praticados pelo Presidente, Vice-Presidente e pela Secretária da Escola Superior de Educação de Coimbra desde o dia sete de abril de dois mil e vinte seis até à publicação da presente deliberação no Diário da República.
 

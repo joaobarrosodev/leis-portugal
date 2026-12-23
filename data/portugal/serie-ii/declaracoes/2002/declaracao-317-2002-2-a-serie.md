@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração n.º 317/2002 (2.ª série)
 
-Declaração n.º 317/2002 (2.ª série). - Torna-se público que esta Direcção-Geral registou, com o n.º 01.03.04.00/01.02-PP, em 4 de Outubro de 2002, o Plano de Pormenor para a Revitalização da Aldeia de Busteliberne, no município de Cabeceiras de Basto, ratificado pela [Resolução do Conselho de Ministros n.º 119/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/119-2002-644712), publicada no Diário da República, 1.ª série-B, n.º 228, de 2 de Outubro de 2002.
+Declaração n.º 317/2002 (2.ª série). - Torna-se público que esta Direcção-Geral registou, com o n.º 01.03.04.00/01.02-PP, em 4 de Outubro de 2002, o Plano de Pormenor para a Revitalização da [nome], no município de Cabeceiras de Basto, ratificado pela [Resolução do Conselho de Ministros n.º 119/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/119-2002-644712), publicada no Diário da República, 1.ª série-B, n.º 228, de 2 de Outubro de 2002.
 
 11 de Outubro de 2002. - Pelo Director-Geral, o Subdirector-Geral, Jorge Reis Martins.

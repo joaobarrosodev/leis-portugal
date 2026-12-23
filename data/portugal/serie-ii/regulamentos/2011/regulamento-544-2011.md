@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Mais se torna público que a presente alteração entra em vigor no dia seguinte
 
 Para constar se publica o presente edital e outros de igual teor que, depois de assinados e achados conforme, vão ser afixados nos lugares de estilo.
 
-E eu, Sérgio Martins Vieira da Cunha, Director do Departamento de Administração Geral, o subscrevi.
+E eu, [nome], Director do Departamento de Administração Geral, o subscrevi.
 
 29 de Setembro de 2011. - O Presidente da Câmara, Armindo José da Cunha Abreu.
 
@@ -366,7 +368,7 @@ e) Rua do Caminho Novo, da Rua da Cerca até ao Largo de Santa Clara (sentido de
 
 f) Rua da Cerca, desde o desvio para a Avenida do 1.º de Maio até ao entroncamento com a Rua do Caminho Novo (sentido descendente);
 
-g) Arruamento de acesso à Paria Aurora (do entroncamento até à nova ponte);
+g) Arruamento de acesso à [nome] (do entroncamento até à nova ponte);
 
 h) Arruamento que liga a Alameda de Teixeira de Pascoaes à Praça da República/Largo de São Gonçalo;
 
@@ -438,9 +440,9 @@ a) Na Rua de Olivença;
 
 b) Nos dias de mercado, no arruamento do Mercado, das 7 às 15 horas;
 
-c) No arruamento interior da Estação Rodoviária do Queimado, excepto transportes públicos de passageiros ou cargas e descargas
+c) No arruamento interior da Estação Rodoviária [nome], excepto transportes públicos de passageiros ou cargas e descargas
 
-d) Na Praça da República, excepto moradores na Rua 5 de Outubro, no sentido ascendente
+d) Na Praça da República, excepto moradores na [morada]
 
 e) Na Rua 5 de Outubro, excepto moradores, no sentido ascendente;
 
@@ -496,7 +498,7 @@ o) Rua de Paulino Cabral;
 
 p) Rua de Carlos Amarante;
 
-q) No arruamento de acesso à Praia Aurora, a partir da Rua do Engenheiro Pedro de Alvellos.
+q) No arruamento de acesso à [nome], a partir da Rua do Engenheiro Pedro de Alvellos.
 
 2 - É proibido o trânsito a veículos pesados de mercadorias cujo peso bruto exceda 19 t nos seguintes arruamentos:
 
@@ -762,7 +764,7 @@ a) Rua de António Carneiro;
 
 b) Largo do Conselheiro António Cândido;
 
-c) Jardim de Amadeo de Souza Cardoso;
+c) Jardim de [nome];
 
 d) Alameda de Teixeira de Pascoaes;
 

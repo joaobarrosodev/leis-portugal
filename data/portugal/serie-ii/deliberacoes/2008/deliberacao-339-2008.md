@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1394026:por
 title: Deliberação n.º 339/2008
 short_title: null
-summary: Coordenação da Área de Farmácia - Angelina Carvalho
+summary: Coordenação da Área de Farmácia - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 339/2008
 
-Por deliberação do Conselho de administração do Hospital do Litoral Alentejano, em 11/01/2008 - Maria Angelina Prazeres Mouta Carvalho, Técnica Especialista de Farmácia do quadro de pessoal do Hospital do Conde do Bracial, em comissão de serviço extraordinária no Hospital do Litoral Alentejano, foi autorizada a prorrogação da coordenação do Serviço de Farmácia por dois anos, com inicio a 8 de Fevereiro de 2008.
+Por deliberação do Conselho de administração do Hospital do Litoral Alentejano, em 11/01/2008 - [nome], Técnica Especialista de Farmácia do quadro de pessoal do Hospital do Conde do Bracial, em comissão de serviço extraordinária no Hospital do Litoral Alentejano, foi autorizada a prorrogação da coordenação do Serviço de Farmácia por dois anos, com inicio a 8 de Fevereiro de 2008.
 
 Isento de fiscalização prévia do Tribunal de Contas.
 

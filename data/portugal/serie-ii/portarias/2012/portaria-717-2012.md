@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 717/2012
 
-O nome de «Castro dos Ratinhos» é dado a um grande povoado proto-histórico fortificado, localizado na margem esquerda do Guadiana, numa colina bem destacada, designada por «Outeiro dos Castelos» e sobranceira à atual Barragem do Alqueva. A presença de extensos taludes de terra e pedra, interpretados corretamente como vestígios de muralhas, facilitaram a identificação deste sítio arqueológico pelo Dr. Fragoso de Lima em 1943, no âmbito dos levantamentos do património do concelho de Moura de que foi pioneiro.
+O nome de «Castro dos Ratinhos» é dado a um grande povoado proto-histórico fortificado, localizado na margem esquerda do Guadiana, numa colina bem destacada, designada por «Outeiro dos Castelos» e sobranceira à atual Barragem do Alqueva. A presença de extensos taludes de terra e pedra, interpretados corretamente como vestígios de muralhas, facilitaram a identificação deste sítio arqueológico pelo Dr. [nome] em 1943, no âmbito dos levantamentos do património do concelho de Moura de que foi pioneiro.
 
 Investigações mais recentes confirmaram que a origem deste povoado, localizado estrategicamente entre as desembocaduras do Degebe (a montante) e do Ardila (a jusante), remonta ao final da Idade do Bronze (século xi a. C.) e se estende até à Idade do Ferro. O conjunto habitacional, originalmente constituído por cabanas circulares de barro e colmo, distribuía-se por plataformas escalonadas e era protegido por estruturas defensivas complexas, integrando várias linhas de muralhas formadas por pedras fincadas que coroavam taludes artificiais, drenados por um monumental fosso escavado na rocha. Os materiais mais antigos aí descobertos, associados à vida quotidiana das populações do final da pré-história, comprovam a existência de relações culturais e comerciais com outras regiões ibéricas, em particular com as do Noroeste e Sudoeste Atlântico.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1753/2002 - AP. - Por deliberação de 16 de Julho de 2002 do conselho de administração deste Hospital:
 
-António Manuel Tavares Canas Marques, assistente graduado de cirurgia maxilo-facial do Hospital de Garcia de Orta - nomeado definitivamente, precedendo concurso, chefe de serviço de cirurgia maxilo-facial, da carreira médica hospitalar, do quadro de pessoal do Hospital de Garcia de Orta, em regime de trabalho de tempo completo (trinta e cinco horas semanais). (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduado de cirurgia maxilo-facial do Hospital de Garcia de Orta - nomeado definitivamente, precedendo concurso, chefe de serviço de cirurgia maxilo-facial, da carreira médica hospitalar, do quadro de pessoal do Hospital de Garcia de Orta, em regime de trabalho de tempo completo (trinta e cinco horas semanais). (Isento de fiscalização prévia do Tribunal de Contas.)
 
 17 de Julho de 2002. - Pelo Conselho de Administração, o Administrador-Delegado, Francisco Oliveira.

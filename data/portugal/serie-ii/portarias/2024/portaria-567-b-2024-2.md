@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ O Sistema de Informação de Schengen (SIS) constitui um instrumento essencial p
 
 O SIS tem por objetivo assegurar um elevado nível de segurança no espaço de liberdade, segurança e justiça da União, incluindo a manutenção da segurança pública e da ordem pública e a salvaguarda da segurança nos territórios dos Estados-Membros, bem como assegurar a aplicação das disposições da parte iii, título v, capítulo 2, do Tratado de Funcionamento da União Europeia ("TFUE") relativas à circulação das pessoas nos seus territórios, com base nas informações transmitidas através deste sistema.
 
-Pretende-se assim, a contratação de serviços de natureza técnica a fim de assegurar o bom funcionamento do N.SIS nacional, para o desenvolvimento e implementação das adaptações ao N.SIS resultantes de alterações ao Sistema de Informação Schengen (SIS II) pela Comissão europeia (COM) e/ou pelo SIS/SIRENE COMMITEE, assim como adaptações resultantes de alterações identificadas a nível nacional pelo Gabinete Nacional SIRENE.
+Pretende-se assim, a contratação de serviços de natureza técnica a fim de assegurar o bom funcionamento do N.SIS nacional, para o desenvolvimento e implementação das adaptações ao N.SIS resultantes de alterações ao Sistema de Informação Schengen (SIS II) pela Comissão europeia (COM) e/ou pelo SIS/[nome], assim como adaptações resultantes de alterações identificadas a nível nacional pelo Gabinete Nacional SIRENE.
 
 Assim, o Sistema de Segurança Interna (SSI) manifestou a necessidade, junto da Secretaria-Geral da Presidência do Conselho de Ministros, de contratar a aquisição de serviços técnicos para acompanhamento, suporte e desenvolvimento de alterações ao sistema nacional N.SIS, nomeadamente:
 

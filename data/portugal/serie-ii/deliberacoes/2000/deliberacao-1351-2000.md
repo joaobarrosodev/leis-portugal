@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1351/2000
 
-Deliberação n.º 1351/2000. - Por deliberação do conselho directivo desta instituição de 2 de Outubro de 2000, foi autorizada a prorrogação, por novo período de um ano, com início em 15 de Outubro de 2000, do contrato de avença com a arquitecta Filipa Clara Loureiro Pinto Morna Gomes.
+Deliberação n.º 1351/2000. - Por deliberação do conselho directivo desta instituição de 2 de Outubro de 2000, foi autorizada a prorrogação, por novo período de um ano, com início em 15 de Outubro de 2000, do contrato de avença com a arquitecta [nome].
 
 23 de Outubro de 2000. - Pelo Conselho Directivo, o Vogal, Jorge Manuel do Nascimento Botelho.

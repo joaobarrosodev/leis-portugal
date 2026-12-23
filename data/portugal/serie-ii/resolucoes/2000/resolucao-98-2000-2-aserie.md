@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,8 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T15:10:21Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -100,7 +103,7 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear o licenciado Alfredo Manuel Antas Teles vice-presidente do conselho directivo da Agência Portuguesa de Apoio ao Desenvolvimento (APAD).
+1 - Nomear o licenciado [nome] vice-presidente do conselho directivo da Agência Portuguesa de Apoio ao Desenvolvimento (APAD).
 
 2 - A presente nomeação é feita por urgente conveniência de serviço e produzirá efeitos a partir da data da aprovação da presente resolução.
 
@@ -108,36 +111,4 @@ Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Minis
 
 Curriculum vitae
 
-Dados pessoais:
-
-Nome - Alfredo Manuel Antas Teles;
-
-Data de nascimento - [data];
-
-Nacionalidade - portuguesa;
-
-Estado civil - solteiro;
-
-Morada - [morada], e ou Rua de Borges Carneiro, 28, 3.º, 1200 Lisboa, telemóvel: [número].
-
-Habilitações académicas - licenciatura em Economia pela Faculdade de Economia do Porto em 1980.
-
-Experiência profissional:
-
-Técnico da Caixa Geral de Depósitos, entre 1979 e 1985;
-
-Director da sucursal da CISF no Porto, entre 1985 e 1991;
-
-Membro do conselho de administração de empresas do grupo CISF, designadamente CISF - Risco e CISF - Leasing e membro de diversos órgãos sociais de várias outras empresas, entre 1988 e 1991;
-
-Professor da Faculdade de Economia do Porto, entre 1989-1992, nas disciplinas de Gestão Financeira e professor do IESF e do ISEE nas disciplinas respectivamente de Introdução à Gestão de Empresas e Instrumentos Financeiros;
-
-Administrador da NORPEDIP, entre 1991 e 1992;
-
-Director da Caixa Geral de Depósitos, na Direcção Regional do Porto, entre 1992 e 1996;
-
-Membro do conselho de administração de empresas do grupo Caixa, nomeadamente PROMINDÚSTRIA e LUSOFACTOR, entre 1992 e 1996;
-
-Director-coordenador da Direcção Internacional da Caixa Geral de Depósitos, desde Fevereiro de 1996;
-
-Administrador de vários bancos do grupo Caixa, no exterior, desde Junho de 1996, designadamente em Espanha - Banco de Extremadura, Banco Simeón e Banco Luso Español, em França - Banque Franco Portugaise e em Moçambique - Banco Comercial e de Investimentos e ainda, em representação da CGD, presidente do conselho de administração do Banco Interatlântico, Banco Comercial do Atlântico e Companhia de Seguros Garantia, em Cabo Verde, desde 1999.
+[…]

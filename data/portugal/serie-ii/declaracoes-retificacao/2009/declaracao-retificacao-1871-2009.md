@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1871/2009
 
-Para os devidos efeitos se rectifica que no [Despacho (extracto) n.º 17712/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/17712-2009-1433892), publicado no Diário da República, 2.ª série, n.º 147, de 31 de Julho de 2009, na página 30724 onde se lê "...Doutor Nycolay Vsevolodovich Lukoyanov..." deve ler-se "...Doutor Nicolay Vsevolodovich Lukoyanov ..."
+Para os devidos efeitos se rectifica que no [Despacho (extracto) n.º 17712/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/17712-2009-1433892), publicado no Diário da República, 2.ª série, n.º 147, de 31 de Julho de 2009, na página [número] onde se lê "...Doutor [nome]..." deve ler-se "...Doutor [nome] ..."
 
 31 de Julho de 2009. - O Reitor, José C. D. Marques dos Santos.
 

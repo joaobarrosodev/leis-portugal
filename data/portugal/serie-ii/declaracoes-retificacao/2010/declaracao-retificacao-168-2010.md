@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 168/2010
 
-Por ter saído com inexactidão o despacho (extracto) n.º 882/2010 publicado no Diário da República, 2.ª série, n.º 9, de 14 de Janeiro de 2010, a p. 1857, relativo ao concurso interno de acesso limitado para a categoria de secretário aduaneiro especialista, rectifica-se que onde se lê «Luísa Maria da Costa Neves» deve ler-se «Luísa Maria da Costa Esteves».
+Por ter saído com inexactidão o despacho (extracto) n.º 882/2010 publicado no Diário da República, 2.ª série, n.º 9, de 14 de Janeiro de 2010, a p. 1857, relativo ao concurso interno de acesso limitado para a categoria de secretário aduaneiro especialista, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 22 de Janeiro de 2010. - O Director de Serviços de Gestão de Recursos Humanos, Vasco Manuel de Carvalho Costa Ramos.
 

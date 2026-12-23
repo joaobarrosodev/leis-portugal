@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 545/2001 - AP. - Por deliberação do conselho de administração de 25 de Janeiro de 2001:
 
-Isabel Cristina Matias Soares - nomeada técnica de 1.ª classe de anatomia patológica, citológica e tanatológica, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso. O vencimento será o correspondente ao escalão 1, índice 125. (Não está sujeito a fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada técnica de 1.ª classe de anatomia patológica, citológica e tanatológica, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso. O vencimento será o correspondente ao escalão 1, índice 125. (Não está sujeito a fiscalização prévia do Tribunal de Contas.)
 
 29 de Janeiro de 2001. - O Administrador-Delegado, Vasconcellos Guimarães.

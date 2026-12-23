@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,12 +91,12 @@ validation:
 
 # Portaria n.º 765/2003 (2.ª série)
 
-Portaria n.º 765/2003 (2.ª série). - Pela portaria n.º 222/2001, de 31 de Janeiro, publicada no Diário da República, 2.ª série, n.º 37, de 13 de Fevereiro de 2001, foi nomeado representante das associações representativas das entidades empregadoras o Dr. João de Melo, na comissão de acompanhamento do Fundo dos Acidentes de Trabalho.
+Portaria n.º 765/2003 (2.ª série). - Pela portaria n.º 222/2001, de 31 de Janeiro, publicada no Diário da República, 2.ª série, n.º 37, de 13 de Fevereiro de 2001, foi nomeado representante das associações representativas das entidades empregadoras o Dr. [nome], na comissão de acompanhamento do Fundo dos Acidentes de Trabalho.
 
 Revelando-se necessário proceder à sua substituição, haverá que alterar a referida portaria em conformidade.
 
 Assim:
 
-Manda o Governo, pela Ministra de Estado e das Finanças, nos termos do n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril, que a comissão de acompanhamento do Fundo dos Acidentes de Trabalho passará a integrar o Dr. Nuno Biscaya como representante das associações representativas das entidades empregadoras.
+Manda o Governo, pela Ministra de Estado e das Finanças, nos termos do n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril, que a comissão de acompanhamento do Fundo dos Acidentes de Trabalho passará a integrar o Dr. [nome] como representante das associações representativas das entidades empregadoras.
 
 4 de Junho de 2003. - A Ministra de Estado e das Finanças, Maria Manuela Dias Ferreira Leite.

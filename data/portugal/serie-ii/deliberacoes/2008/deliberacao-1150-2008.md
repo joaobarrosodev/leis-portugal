@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:871685:por
 title: Deliberação n.º 1150/2008
 short_title: null
-summary: Nomeação de Luís António Terroso Mesquita da Silveira na categoria de técnico principal de radiologia da carreira
-  de pessoal técnico de diagnóstico e terapêutica
+summary: Nomeação de [nome] na categoria de técnico principal de radiologia da carreira de pessoal técnico de diagnóstico
+  e terapêutica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Por deliberação do conselho de administração de 13 de Março de 2008:
 
-Luís António Terroso Mesquita da Silveira, técnico de 1.ª classe de radiologia da carreira de pessoal técnico de diagnóstico e terapêutica deste Hospital - nomeado definitivamente, precedendo concurso, na categoria de técnico principal de radiologia do quadro de pessoal deste Hospital, escalão 2, índice 165, da carreira de pessoal técnico de diagnóstico e terapêutica, ficando exonerada do lugar que ocupa, com efeitos desde a data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de 1.ª classe de radiologia da carreira de pessoal técnico de diagnóstico e terapêutica deste Hospital - nomeado definitivamente, precedendo concurso, na categoria de técnico principal de radiologia do quadro de pessoal deste Hospital, escalão 2, índice 165, da carreira de pessoal técnico de diagnóstico e terapêutica, ficando exonerada do lugar que ocupa, com efeitos desde a data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 10 de Abril de 2008. - O Presidente do Conselho de Administração, Lino Mesquita Machado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Edital n.º 516/2003 (2.ª série) - AP. - Manuel João Fontainhas Condenado, pr
 
 Torna público que, no uso da competência referida na alínea a) n.º 2 do artigo 53.º da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Assembleia Municipal, em sua sessão ordinária realizada no dia 30 de Abril de 2003, sob proposta da Câmara Municipal de Vila Viçosa aprovada em reunião ordinária do dia 2 de Abril de 2003, aprovou as seguintes alterações ao Regulamento de Trânsito em Vila Viçosa:
 
-Colocação de um sinal de trânsito proibido a veículos com peso superior a 3500 kg, excepto cargas e descargas, à entrada da parte habitacional do Loteamento da Tapada do Conde das Galveias e proibição de estacionamento na zona de pavilhões, excepto para cargas e descargas;
+Colocação de um sinal de trânsito proibido a veículos com peso superior a 3500 kg, excepto cargas e descargas, à entrada da parte habitacional do Loteamento da [nome] e proibição de estacionamento na zona de pavilhões, excepto para cargas e descargas;
 
 Colocação de sinais de trânsito proibido a veículos com peso superior a 3500 kg, excepto a cargas e descargas, nos acessos do Loteamento Municipal da Tapada do Beco e do Pires de Bencatel, nomeadamente no acesso a partir da EM 508 e na Rua de José Saramago.
 

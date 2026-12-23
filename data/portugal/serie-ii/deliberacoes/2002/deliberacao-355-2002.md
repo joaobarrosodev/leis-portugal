@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 355/2002
 
-Deliberação n.º 355/2002. - 1 - Nos termos e ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, conjugado com o n.º 2 do artigo 27.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e com o n.º 3 do artigo 22.º do [Decreto-Lei n.º 219/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-1993-265699), de 16 de Junho, a direcção do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho delega no delegado em Portalegre, Amílcar Joaquim de Jesus Santos, com a faculdade de subdelegação, e sem prejuízo do poder de avocação, as seguintes competências próprias constantes do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, no âmbito da respectiva unidade orgânica:
+Deliberação n.º 355/2002. - 1 - Nos termos e ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, conjugado com o n.º 2 do artigo 27.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e com o n.º 3 do artigo 22.º do [Decreto-Lei n.º 219/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-1993-265699), de 16 de Junho, a direcção do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho delega no delegado em Portalegre, [nome], com a faculdade de subdelegação, e sem prejuízo do poder de avocação, as seguintes competências próprias constantes do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, no âmbito da respectiva unidade orgânica:
 
 1.1 - Adoptar os horários de trabalho mais adequados ao funcionamento do serviço, nos termos do respectivo regulamento;
 
@@ -122,4 +124,4 @@ Deliberação n.º 355/2002. - 1 - Nos termos e ao abrigo do disposto nos artigo
 
 2 - A presente deliberação produz efeitos desde 8 de Janeiro de 2002, ficando, desde já, ratificados todos os actos entretanto praticados em conformidade com a presente delegação de competências.
 
-26 de Fevereiro de 2002. - A Direcção: José Augusto Correia de Brito Xavier, presidente - Inácio Mota da Silva, inspector-geral - Henrique José Lopes Fernandes, vice-presidente.
+26 de Fevereiro de 2002. - A Direcção: José Augusto Correia de Brito Xavier, presidente - [nome], inspector-geral - Henrique José Lopes Fernandes, vice-presidente.

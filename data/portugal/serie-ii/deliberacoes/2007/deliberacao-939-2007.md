@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:817569:por
 title: Deliberação n.º 939/2007
 short_title: null
-summary: Autorização do regime de horário acrescido a Moisés Emanuel Nogueira Gaudêncio, técnico de 1.ª classe de análises
-  clínicas e de saúde pública
+summary: Autorização do regime de horário acrescido a [nome], técnico de 1.ª classe de análises clínicas e de saúde pública
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 939/2007
 
-Por deliberação do conselho de administração deste Hospital de 21 de Março de 2007, foi a Moisés Emanuel Nogueira Gaudêncio, técnico de 1.ª classe de análises clínicas e de saúde pública do quadro deste Hospital, autorizado o início de novo ciclo do regime de horário acrescido, a partir de 1 de Abril de 2007, até à contratualização com a respectiva agência de contratualização.
+Por deliberação do conselho de administração deste Hospital de 21 de Março de 2007, foi a [nome], técnico de 1.ª classe de análises clínicas e de saúde pública do quadro deste Hospital, autorizado o início de novo ciclo do regime de horário acrescido, a partir de 1 de Abril de 2007, até à contratualização com a respectiva agência de contratualização.
 
 23 de Março de 2007. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

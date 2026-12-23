@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Ademais, o presente regulamento reflecte também a reestruturação dos mercados
 
 À luz de princípios de auto-regulação e dos poderes de fiscalização das entidades gestoras, considera-se despicienda a concretização dos diferentes mecanismos de substituição passíveis de serem accionados em caso de incumprimento de um participante, optando-se antes por consagrar apenas o quadro geral que pautará esse incumprimento, o qual deve depois ser convenientemente desenvolvido em sede de regras da própria entidade gestora. Atenta a articulação que possa carecer de ser realizada nas situações em que se verifique a intervenção de uma contraparte central, dispõe-se expressamente quanto à possibilidade desses mecanismos de substituição poderem ser accionados por esta entidade.
 
-Assim, ao abrigo do disposto no n.º 1 do artigo 261.º, nos n.os 1 e 2 do artigo 273.º e no n.º 1 do artigo 369.º, todos do Código dos Valores Mobiliários, submetido o projecto de regulamento a consulta pública e depois de ouvidos o Banco de Portugal, o Instituto de Gestão do Crédito Público, I. P., a INTERBOLSA - Sociedade Gestora de Sistemas de Liquidação e de Sistemas Centralizados de Valores Mobiliários, S. A., a Euronext Lisbon - Sociedade Gestora de Mercados Regulamentados, S. A., a MTS Portugal - Sociedade Gestora do Mercado Especial de Dívida Pública, SGMR, S. A., o OMIP - Operador do Mercado Ibérico de Energia (Pólo Português), S. A., a OMICLEAR - Sociedade de Compensação de Mercados de Energia, S. A., a OPEX - Sociedade Gestora de Mercado de Valores Mobiliários não Regulamentado, S. A., e a direcção do Pexsettle, o conselho directivo da Comissão do Mercado de Valores Mobiliários (CMVM) aprovou o seguinte regulamento:
+Assim, ao abrigo do disposto no n.º 1 do artigo 261.º, nos n.os 1 e 2 do artigo 273.º e no n.º 1 do artigo 369.º, todos do Código dos Valores Mobiliários, submetido o projecto de regulamento a consulta pública e depois de ouvidos o Banco de Portugal, o Instituto de Gestão do Crédito Público, I. P., a INTERBOLSA - Sociedade Gestora de Sistemas de Liquidação e de Sistemas Centralizados de Valores Mobiliários, S. A., a [nome] - Sociedade Gestora de Mercados Regulamentados, S. A., a MTS Portugal - Sociedade Gestora do Mercado Especial de Dívida Pública, SGMR, S. A., o OMIP - Operador do Mercado Ibérico de Energia (Pólo Português), S. A., a OMICLEAR - Sociedade de Compensação de Mercados de Energia, S. A., a OPEX - Sociedade Gestora de Mercado de Valores Mobiliários não Regulamentado, S. A., e a direcção do Pexsettle, o conselho directivo da Comissão do Mercado de Valores Mobiliários (CMVM) aprovou o seguinte regulamento:
 
 ### CAPÍTULO I — Disposições gerais
 

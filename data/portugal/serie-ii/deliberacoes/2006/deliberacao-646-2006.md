@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 646/2006. - Por deliberação do conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde de 29 de Março de 2006:
 
-Paula Manuela Tavares Vilaça, enfermeira graduada - concedida equiparação a bolseiro no País, nos termos do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de Agosto, em tempo parcial, para realização de estágio do curso de pós-licenciatura de especialização em Enfermagem de Saúde Materna e Obstetrícia.
+[nome], enfermeira graduada - concedida equiparação a bolseiro no País, nos termos do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de Agosto, em tempo parcial, para realização de estágio do curso de pós-licenciatura de especialização em Enfermagem de Saúde Materna e Obstetrícia.
 
 4 de Maio de 2006. - O Presidente do Conselho de Administração, Torcato José Soares Santos.

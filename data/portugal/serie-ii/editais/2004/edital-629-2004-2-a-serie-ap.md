@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 629/2004 (2.ª série) - AP
 
-Edital n.º 629/2004 (2.ª série) - AP. - Dr. Jorge Paulo Oliveira, vice-presidente da Câmara Municipal de Vila Nova de Famalicão, na ausência do presidente da Câmara:
+Edital n.º 629/2004 (2.ª série) - AP. - Dr. [nome], vice-presidente da Câmara Municipal de Vila Nova de Famalicão, na ausência do presidente da Câmara:
 
 Torna público que a Câmara Municipal deliberou por unanimidade, em reunião realizada no dia 16 de Agosto de 2004, submeter, nos termos do artigo 118.º do Código do Procedimento Administrativo, a apreciação pública, pelo prazo de 30 dias, a contar da data da publicação na 2.ª série do Diário da República do presente edital, a alteração do Regulamento de Distribuição de Água e de Drenagem de Águas Residuais que a seguir se publica na íntegra.
 

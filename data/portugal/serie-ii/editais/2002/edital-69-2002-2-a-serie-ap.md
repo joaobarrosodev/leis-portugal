@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -322,7 +324,7 @@ Licença de detenção ao domicílio - por cada - 1000$ - 4,99 euros.
 
 ###### Artigo 30.º
 
-Licença de uso e porte de arma de defesa - 1000$ - 4,99 euros.
+Licença de uso e porte de arma de defesa - [número]$ - 4,99 euros.
 
 ###### Artigo 31.º
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,18 +135,18 @@ g) Cinco exemplares do estudo a que se refere a alínea b) do n.º 1 do artigo 2
 
 10 - O júri do concurso terá a constituição que a seguir se refere:
 
-Presidente - Armando Lopes Ramalho, Professor-adjunto, Director da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco
+Presidente - [nome], Professor-adjunto, Director da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco
 
 Vogais efectivos:
 
-Arnaldo Joaquim Castro Abrantes, Professor-coordenador do Departamento de Engenharia Electrotécnica e Telecomunicações e de Computadores do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa;
+[nome], Professor-coordenador do Departamento de Engenharia Electrotécnica e Telecomunicações e de Computadores do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa;
 
-Arminda da Conceição dos Santos Guerra e Lopes, Professora-coordenadora do Departamento de Engenharia das Tecnologias da Informação da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco
+[nome], Professora-coordenadora do Departamento de Engenharia das Tecnologias da Informação da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco
 
-Pedro Miguel Torres Mendo Jorge, Professor-adjunto do Departamento de Engenharia Electrotécnica e Telecomunicações e de Computadores do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa;
+[nome], Professor-adjunto do Departamento de Engenharia Electrotécnica e Telecomunicações e de Computadores do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa;
 
 Vogais suplentes:
 
-José Carlos Meireles Monteiro Metrôlho, Professor-adjunto do Departamento de Engenharia Informática da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Banco.
+[nome], Professor-adjunto do Departamento de Engenharia Informática da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Banco.
 
 16 de Dezembro de 2008. - A Presidente, Ana Maria Baptista Oliveira Dias Malva Vaz.

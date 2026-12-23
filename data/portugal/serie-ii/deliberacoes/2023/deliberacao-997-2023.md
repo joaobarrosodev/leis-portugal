@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,33 +108,33 @@ Assim, em reunião do Conselho de Administração n.º 43/2023, de 15 de setembr
 
 1 - Transitam para a categoria de Enfermeiro Especialista, sem alteração remuneratória:
 
-a) Ana Paula Lopes Ferreira Cândido
+a) [nome]
 
-b) Diana Belo de Oliveira Frasco
+b) [nome]
 
-c) Graça Maria Ribeiro dos Santos Anes
+c) [nome]
 
-d) Liliana Cristina Gouveia da Encarnação
+d) [nome]
 
-e) Marta Sofia Sacoto Niza
+e) [nome]
 
-f) Rafaela Mariama Barbosa da Silva Monteiro
+f) [nome]
 
-g) Sandra Isabel Rodrigues Pedro
+g) [nome]
 
-h) Sofia Faria Apolinário
+h) [nome]
 
-i) Susana de Jesus Dias Pereira da Silva
+i) [nome]
 
-j) Vânia Raquel Borges Da Fonseca Reis
+j) [nome]
 
 2 - Transitam para a categoria de Enfermeiro Gestor, com respetivo reposicionamento remuneratório para o 1.º escalão da respetiva categoria:
 
-a) Ângela Maria Cordeiro Lopes
+a) [nome]
 
-b) Carla Cristina Peixoto Monteiro
+b) [nome]
 
-c) Margarida Teodora Sardinha do Carmo
+c) [nome]
 
 A presente Deliberação produz efeitos à data de entrada em vigor dos Acordos Coletivos de Trabalho, a 01 de setembro de 2023.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -357,7 +359,7 @@ e) Identificação dos serviços a prestar, se aplicável, entre outros, comunic
 
 1 - Sem prejuízo do plano de segurança previsto no artigo seguinte, o requerente deve apresentar um plano com elementos que demonstrem que a operação espacial em causa garante a minimização, na máxima extensão possível, de detritos espaciais.
 
-2 - O plano de minimização de detritos espaciais pode remeter as medidas a implementar para as melhores práticas e princípios internacionais, nomeadamente as previstas na norma ISO 24113:2011 (Space systems - Space debris mitigation requirements), nas "IADC Space Debris Mitigation Guidelines", de 2007, e nas "Space Debris Mitigation Guidelines of the Committee on the Peaceful Uses of Outer Space", constantes da Resolução da Assembleia Geral da Organização das Nações Unidas (ONU) n.º 62/217, de 22 de dezembro de 2007.
+2 - O plano de minimização de detritos espaciais pode remeter as medidas a implementar para as melhores práticas e princípios internacionais, nomeadamente as previstas na norma ISO 24113:2011 (Space systems - Space debris mitigation requirements), nas "[nome]", de 2007, e nas "Space Debris Mitigation Guidelines of the Committee on the [nome] of Outer Space", constantes da Resolução da Assembleia Geral da Organização das Nações Unidas (ONU) n.º 62/217, de 22 de dezembro de 2007.
 
 ###### Artigo 15.º — Planos de segurança
 
@@ -801,7 +803,7 @@ e) Número nacional de registo;
 
 f) Frequências atribuídas pelas entidades competentes;
 
-g) Data, hora (Coordinated Universal Time - UTC - ou Greenwich Mean Time - GMT) e território ou local de lançamento;
+g) Data, hora (Coordinated Universal Time - UTC - ou [nome] - GMT) e território ou local de lançamento;
 
 h) Parâmetros orbitais básicos, incluindo período nodal, inclinação, apogeu e perigeu, assim como indicação de que esses parâmetros correspondem ou não à orbita operacional ou final, ou trajetória;
 

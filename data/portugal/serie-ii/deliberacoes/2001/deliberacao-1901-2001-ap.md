@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1901/2001 - AP. - Por deliberação de 13 de Março de 2001 do presidente do conselho de administração da Administração Regional de Saúde do Norte, no uso das competências delegadas:
 
-Maria do Rosário da Costa Rodrigues, enfermeira-graduada do quadro de pessoal do Centro Hospitalar de Coimbra - autorizada a sua transferência para idêntico lugar do quadro de pessoal do Instituto Português de Oncologia de Francisco Gentil, Centro Regional do Porto. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome], enfermeira-graduada do quadro de pessoal do Centro Hospitalar de Coimbra - autorizada a sua transferência para idêntico lugar do quadro de pessoal do Instituto Português de Oncologia de Francisco Gentil, Centro Regional do Porto. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 3 de Outubro de 2001. - A Administradora-Delegada, Elizabete Castela.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 654/2005. - Por deliberação de 13 de Abril de 2005 do conselho directivo:
 
-José António Assunção Carriço, técnico de informática do grau 2 do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, I. P. - nomeado definitivamente, precedendo concurso, na categoria de técnico de informática do grau 3, da carreira de técnico de informática, do mesmo quadro de pessoal, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, nos termos conjugados do n.º 3 do artigo 4.º e do n.º 8 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com o artigo 4.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, considerando-se automaticamente exonerado da categoria de origem a partir da data da aceitação do lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de informática do grau 2 do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, I. P. - nomeado definitivamente, precedendo concurso, na categoria de técnico de informática do grau 3, da carreira de técnico de informática, do mesmo quadro de pessoal, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, nos termos conjugados do n.º 3 do artigo 4.º e do n.º 8 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com o artigo 4.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, considerando-se automaticamente exonerado da categoria de origem a partir da data da aceitação do lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 22 de Abril de 2005. - A Chefe de Divisão do Gabinete de Gestão de Pessoal, Maria Vitória Costa.

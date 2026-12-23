@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ No n.º 5, onde se lê «Caracterização do Posto de Trabalho - Operacionaliza�
 
 No n.º 6, onde se lê «Conhecimentos Especializados e Experiência: conjunto de saberes, informação técnica e experiência profissional, essenciais ao adequado desempenho das funções» deve ler-se «Conhecimentos especializados e experiência: conjunto de saberes, informação técnica e experiência profissional, essenciais ao adequado desempenho da função. Conhecimentos sobre as áreas de intervenção da Direcção Regional da Economia (DRE) Norte.»
 
-No n.º 10, onde se lê «sita na morada indicada no ponto anterior» deve ler-se «sita na Avenida da República, 79, 1069-218 Lisboa, ou nas instalações da Direcção Regional da Economia do Norte, na morada referida no n.º 4 do aviso de abertura».
+No n.º 10, onde se lê «sita na morada indicada no ponto anterior» deve ler-se «sita na Avenida [morada], [morada] Lisboa, ou nas instalações da Direcção Regional da Economia do Norte, na morada referida no n.º 4 do aviso de abertura».
 
 No n.º 11, onde se lê «Apresentação das candidaturas: as candidaturas são apresentadas pessoalmente na Secretaria-Geral do Ministério da Economia, da Inovação e do Desenvolvimento, sita na morada indicada no ponto anterior no horário compreendido entre as 10:00 e as 12:00 horas e entre as 14:00 e as 17:00 horas ou remetido através de correio, com aviso de recepção, expedido até ao termo do prazo fixado no n.º 1, para o mesmo endereço.» deve ler-se «Apresentação das candidaturas: as candidaturas são apresentadas pessoalmente no Núcleo de Apoio Local (NAL) da Secretaria-Geral do Ministério da Economia, da Inovação e do Desenvolvimento, junto da Direcção Regional da Economia do Norte, sita na Rua Direita do Viso, 120, 4269-002, no horário compreendido entre as 10 e as 12 horas e entre as 14 e as 17 horas ou remetidas através de correio, com aviso de recepção, expedido até ao termo do prazo fixado no n.º 1, para o mesmo endereço.».
 

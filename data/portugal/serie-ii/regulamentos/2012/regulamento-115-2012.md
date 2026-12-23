@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -243,7 +245,7 @@ b) Lançar as notas na respetiva pauta e registar em ata as decisões tomadas so
 
 Os casos omissos neste regulamento serão decididos por despacho do Reitor.
 
-5 de março de 2012. - O Reitor da Universidade da Madeira, Prof.Doutor José Manuel Nunes Castanheira da Costa.
+5 de março de 2012. - O Reitor da Universidade da Madeira, Prof.Doutor [nome].
 
 ## ANEXO — Provas de admissão ao ensino superior para maiores de 23 anos
 

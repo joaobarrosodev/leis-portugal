@@ -4,7 +4,7 @@ id: pt:dre:2792216:por
 title: Regulamento n.º 448/2009
 short_title: null
 summary: Regulamento dos regimes de reingresso em curso, mudança de curso, transferência de curso e ingresso de titulares
-  de curso da Escola Superior de Saúde Ribeiro Sanches
+  de curso da Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,9 +87,9 @@ validation:
 
 Nos termos do n.º 3 do artigo 10.º do Regulamento aprovado pela Portaria n.º 401/2007, de 5 de Abril;
 
-Manda o Presidente do Conselho de Administração da entidade instituidora da Escola Superior de Saúde Ribeiro Sanches que se publique o Regulamento dos regimes de reingresso em curso, mudança de curso, transferência de curso e ingresso de titulares de curso, nos termos constantes do anexo ao presente despacho.
+Manda o Presidente do Conselho de Administração da entidade instituidora da Escola Superior de Saúde [nome] que se publique o Regulamento dos regimes de reingresso em curso, mudança de curso, transferência de curso e ingresso de titulares de curso, nos termos constantes do anexo ao presente despacho.
 
-## ANEXO — Escola Superior de Saúde Ribeiro Sanches
+## ANEXO — Escola Superior de Saúde [nome]
 
 Regulamento dos regimes de reingresso em curso, mudança de curso, transferência de curso e ingresso de titulares de curso, de acordo com o artigo 10.º da Portaria n.º 401/2007, de 5 de Abril
 

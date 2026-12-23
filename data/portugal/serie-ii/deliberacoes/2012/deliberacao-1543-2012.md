@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Deliberação n.º 1543/2012
 
-Considerando o disposto no artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, foi determinado, a seu pedido, a cessação da comissão de serviço, com efeitos a partir de 19 de outubro, das funções que o Doutor Edmundo Manuel Rodrigues de Sousa, vinha exercendo de Coordenador da Unidade de Investigação de Silvicultura e Produtos Florestais, desde 3 de maio de 2011, como dirigente intermédio de 1.º grau, conforme [Despacho n.º 10918/2011](https://diariodarepublica.pt/dr/detalhe/despacho/10918-2011-1967237), publicado no D.R., 2.ª série, n.º 169, de 2011.09.02.
+Considerando o disposto no artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, foi determinado, a seu pedido, a cessação da comissão de serviço, com efeitos a partir de 19 de outubro, das funções que o Doutor [nome], vinha exercendo de Coordenador da Unidade de Investigação de Silvicultura e Produtos Florestais, desde 3 de maio de 2011, como dirigente intermédio de 1.º grau, conforme [Despacho n.º 10918/2011](https://diariodarepublica.pt/dr/detalhe/despacho/10918-2011-1967237), publicado no D.R., 2.ª série, n.º 169, de 2011.09.02.
 
 24 de outubro de 2012. - Pelo Conselho Diretivo, o Vogal, Nuno Canada.
 

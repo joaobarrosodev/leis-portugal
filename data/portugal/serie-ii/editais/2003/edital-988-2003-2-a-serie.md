@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 988/2003 (2.ª série)
 
-Edital n.º 988/2003 (2.ª série). - Lúcia Maria Simões Fernandes Costa, directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que:
+Edital n.º 988/2003 (2.ª série). - [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que:
 
 1 - Autorizado por seu despacho de 17 de Setembro de 2003, no uso de competência própria, nos termos da alínea i) do artigo 23.º do [Decreto-Lei n.º 24/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-1994-495503), de 27 de Janeiro, se encontra aberto, pelo prazo de 30 dias consecutivos contados a partir da data da publicação do presente edital no Diário da República, concurso de provas públicas para recrutamento de um professor-adjunto do mapa de pessoal da Escola Superior de Tecnologia da Saúde de Coimbra, na área científica das Ciências Imagiológicas e de Bio-Sinais, na área predominantemente técnica da Cardiopneumologia, em conformidade com os artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 7.º, n.º 2, 15.º, 16.º, n.º 2, 18.º, 20.º, 22.º, 24.º, 25.º, 27.º, 28.º e 29.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho.
 
@@ -190,21 +192,21 @@ j) Lista completa da documentação apresentada.
 
 16 - Após deliberação do conselho científico, foram designados para integrar o júri do concurso os seguintes elementos:
 
-Presidente - Lúcia Maria Simões Fernandes Costa, directora da Escola Superior de Tecnologia da Saúde de Coimbra.
+Presidente - [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 Vogais efectivos:
 
-Jorge Manuel dos Santos Conde, professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
+[nome], professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
 
-Joaquim Moreira Castanheira, professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
+[nome], professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
 
-João Carlos Gomes Lobato, professor-adjunto da Escola Superior de Tecnologia da Saúde de Lisboa.
+[nome], professor-adjunto da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 Vogais suplentes:
 
-Graciano do Nascimento Nobre Paulo, professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
+[nome], professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
 
-Adelino Manuel Moreira Santos, professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
+[nome], professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 O 1.º vogal efectivo substituirá a presidente nas suas faltas e impedimentos.
 

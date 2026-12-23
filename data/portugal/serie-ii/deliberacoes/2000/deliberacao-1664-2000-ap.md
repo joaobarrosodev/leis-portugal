@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1664/2000 - AP. - Por deliberação do conselho de administração datada de 23 de Agosto de 2000:
 
-Fernanda Maria Nogueira Fernandes, Teresa Maria da Silva Santos, Maria Clarisse Riso Baptista Domingues Vinagre e Leopoldina Ribeiro da Cruz Marques, técnicas principais de análises clínicas e saúde pública da carreira técnica de diagnóstico e terapêutica do Hospital de D. Estefânia - nomeadas, precedendo concurso, técnicas especialistas de análises clínicas e saúde pública da carreira técnica de diagnóstico e terapêutica, escalão 4, índice 195, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
+[nome], [nome], [nome], técnicas principais de análises clínicas e saúde pública da carreira técnica de diagnóstico e terapêutica do Hospital de D. Estefânia - nomeadas, precedendo concurso, técnicas especialistas de análises clínicas e saúde pública da carreira técnica de diagnóstico e terapêutica, escalão 4, índice 195, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
 
 11 de Setembro de 2000. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

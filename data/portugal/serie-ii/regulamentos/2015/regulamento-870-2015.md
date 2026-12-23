@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -493,7 +495,7 @@ Avenida da Fonte das Negras no sentido Sul/Norte do n.º 10 de polícia até à 
 
 Rua Dr. Miguel Bombarda, do n.º 20 até ao n.º 20 A de polícia;
 
-Rua A2 da zona Industrial, do lado esquerdo de acesso ao portão A e portão B da empresa Hutchinson - Borrachas de Portugal;
+Rua [morada] da zona Industrial, do lado esquerdo de acesso ao portão A e portão B da empresa Hutchinson - Borrachas de Portugal;
 
 Rua Direita da Comissão, entre o n.º.4 e o n.º 10 de polícia;
 
@@ -503,7 +505,7 @@ No cais do Centro Cultural, para cargas e descargas de acesso ao edifício;
 
 Em frente ao portão do Museu Aberto, sito no Largo do Barata;
 
-Em frente à garagem situada no Largo 5 de outubro, pertencente à Ordem da Imaculada Conceição
+Em frente à garagem situada no Largo 5 de outubro, pertencente à Ordem da [nome]
 
 Entre o n.º 1 e 7 de polícia da Rua General Rodrigues da Costa;
 
@@ -571,7 +573,7 @@ Criação de parque para transportes públicos de passageiros na Avenida dos Bom
 
 Criação de 1 lugar de ambulância e viaturas a cidadãos com mobilidade reduzida na Praça da República;
 
-Colocação de parque de estacionamento em frente ao Centro Educativo "Alice Nabeiro" para 1 viatura de transportes escolares;
+Colocação de parque de estacionamento em frente ao Centro Educativo "[nome]" para 1 viatura de transportes escolares;
 
 Entre os números 6 e n.º 8 de polícia da Rua do Brasil, desde o cruzamento da Rua Ausenda Mourato até ao cruzamento da Avenida dos Bombeiros Voluntários;
 
@@ -593,7 +595,7 @@ Para ambulâncias:
 
 Na Rua de Santa Cruz junto ao Edifício da loja do Cidadão;
 
-2 lugares no Parque Automóvel, junto ao estádio Capitão César Correia (Campo de Futebol);
+2 lugares no Parque Automóvel, junto ao estádio Capitão [nome] (Campo de Futebol);
 
 Num dos lugares do parque de estacionamento situado no Largo Barão de Barcelinhos;
 
@@ -643,7 +645,7 @@ Em casos especiais de festividade pública (religiosa ou não e ou de outros gra
 
 ###### Artigo 19.º
 
-É regulamentado o limite de velocidade com a sinalização semafórica na Avenida de Calouste Gulbenkian, na Avenida do General Humberto Delgado, na Estrada Nacional n.º 373, no atravessamento de Degolados, nos caminhos municipais 1087 e 1116 a velocidade de 60 km/hora e que a sinalização vertical seja também pintada sinalização horizontal e aplicadas bandas sonoras;
+É regulamentado o limite de velocidade com a sinalização semafórica na Avenida de Calouste Gulbenkian, na Avenida do General Humberto Delgado, na Estrada [morada], no atravessamento de Degolados, nos caminhos municipais 1087 e 1116 a velocidade de 60 km/hora e que a sinalização vertical seja também pintada sinalização horizontal e aplicadas bandas sonoras;
 
 Alterar a velocidade entre o km 3,500 e o km 5,600 da EX-EN 373 Campo Maior/Ouguela para 50 km/hora;
 

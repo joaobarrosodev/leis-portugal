@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,8 +100,8 @@ Torna-se público que o Conselho Administrativo dos Serviços de Acção Social 
 
 1 - Delegar no Presidente do Instituto Politécnico de Coimbra, Prof. Doutor José Manuel Torres Farinha, na qualidade de Presidente do Conselho Administrativo dos Serviços de Acção Social do Instituto Politécnico de Coimbra, as competências que lhe são atribuídas para a prática de todos os actos decisórios previstos no Código dos Contratos Públicos;
 
-2 - Delegar na Administradora dos Serviços de Acção Social do Instituto Politécnico de Coimbra, Dr.ª Ana Cristina Summavielle Mendes de Abreu, a competência para autorizar a realização de despesas até ao montante de 5.000 euros.
+2 - Delegar na Administradora dos Serviços de Acção Social do Instituto Politécnico de Coimbra, Dr.ª [nome], a competência para autorizar a realização de despesas até ao montante de 5.000 euros.
 
-3 - Ratificar todos os actos praticados pelo Prof. Doutor José Manuel Torres Farinha e pela Dr.ª Ana Cristina Summavielle Mendes de Abreu no âmbito das competências delegadas, até à publicação da presente deliberação no Diário da República.
+3 - Ratificar todos os actos praticados pelo Prof. Doutor José Manuel Torres Farinha e pela Dr.ª [nome] no âmbito das competências delegadas, até à publicação da presente deliberação no Diário da República.
 
 30 de Julho de 2008. - O Presidente do Conselho Administrativo, José Manuel Torres Farinha.

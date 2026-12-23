@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 237/2000. - Por deliberação de 15 de Fevereiro de 2000 do conselho directivo:
 
-Augusto Constantino Cortes, assistente administrativo principal, Maria Eugénia Lourenço Gomes Góis, assistente administrativa principal, e Vanda Marisa Fernandes da Silva Leite de Freitas, ajudante de creche e jardim-de-infância, do quadro de pessoal deste Centro Regional - nomeados definitivamente, com efeitos reportados a 3 de Agosto de 1999, precedendo concurso, técnicos superiores de 2.ª classe, área de programação e avaliação, considerando-se automaticamente exonerados da categoria de origem. A presente deliberação revoga e substitui na parte referente aos ora nomeados a deliberação de 3 de Agosto de 1999, que os nomeou, em regime de comissão de serviço extraordinária e por urgente conveniência de serviço, estagiários da carreira técnica superior, conforme publicação no Diário da República, 2.ª série, n.º 203, de 31 de Agosto de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativo principal, [nome], assistente administrativa principal, e [nome], ajudante de creche e jardim-de-infância, do quadro de pessoal deste Centro Regional - nomeados definitivamente, com efeitos reportados a 3 de Agosto de 1999, precedendo concurso, técnicos superiores de 2.ª classe, área de programação e avaliação, considerando-se automaticamente exonerados da categoria de origem. A presente deliberação revoga e substitui na parte referente aos ora nomeados a deliberação de 3 de Agosto de 1999, que os nomeou, em regime de comissão de serviço extraordinária e por urgente conveniência de serviço, estagiários da carreira técnica superior, conforme publicação no Diário da República, 2.ª série, n.º 203, de 31 de Agosto de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 24 de Fevereiro de 2000. - Pelo Conselho Directivo, a Directora de Serviços de Gestão de Pessoal, Zélia Brito.

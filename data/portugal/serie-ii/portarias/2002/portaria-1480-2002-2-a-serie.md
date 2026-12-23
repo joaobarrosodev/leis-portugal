@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ validation:
 
 # Portaria n.º 1480/2002 (2.ª série)
 
-Portaria n.º 1480/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar em primeiro-tenente o 4400696, capelão titular graduado em segundo-tenente Licínio Luís Assunção da Silva.
+Portaria n.º 1480/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar em primeiro-tenente o [número], capelão titular graduado em segundo-tenente [nome].
 
 Nos termos da alínea b) do n.º 3 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), de 26 de Fevereiro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444), de 6 de Março, a contar de 20 de Setembro de 2002, data a partir da qual conta a respectiva antiguidade e lhe são devidos os respectivos vencimentos correspondentes ao 1.º escalão do novo posto, de harmonia com o disposto no n.º 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
 
-Este capelão titular uma vez graduado, deverá ser colocado na lista de antiguidade do seu posto e classe, à esquerda do 7100199, capelão titular graduado em primeiro-tenente António Rodrigues Borges da Silva.
+Este capelão titular uma vez graduado, deverá ser colocado na lista de antiguidade do seu posto e classe, à esquerda do [número], capelão titular graduado em primeiro-tenente [nome].
 
 30 de Setembro de 2002. - O Chefe do Estado-Maior da Armada, José Manuel Garcia Mendes Cabeçadas, almirante.

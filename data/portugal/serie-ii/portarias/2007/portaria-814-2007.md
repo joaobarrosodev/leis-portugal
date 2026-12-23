@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:982052:por
 title: Portaria n.º 814/2007
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TMAEQ (057377-K) João Carlos da Silva Simões Satiro
+summary: Promoção ao posto de MAJ do CAP TMAEQ ([número]) [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TMAEQ:
 
 Major:
 
-CAP TMAEQ Q (057377-K) João Carlos da Silva Simões Satiro, CFMTFA.
+CAP TMAEQ Q ([número]) [nome], CFMTFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TMAEQ (032123-A) Jorge Manuel Lopes Ferreira, verificada em 27 de Julho de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TMAEQ ([número]) [nome], verificada em 27 de Julho de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 27 de Julho de 2007.
 

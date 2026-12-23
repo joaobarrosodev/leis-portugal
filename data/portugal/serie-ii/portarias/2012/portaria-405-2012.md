@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 9878-B/2012, de 20 de julho, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea e) do artigo 216.º do EMFAR, os subtenentes graduados em segundo-tenente da classe do Serviço Técnico:
 
-9103705 Sérgio Miguel Pereira da Silva
+[número] [nome]
 
-9102406 Ana Cláudia Pereira Pessoa Nunes
+[número] [nome]
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 13 de agosto de 2012, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea a) do n.º 1 do artigo 175.º do EMFAR, cessando a graduação em segundo-tentente nos termos da alínea b) do n.º 1 do artigo 70.º do EMFAR, e para efeitos do n.º 2 do artigo 68.º do EMFAR mantêm a posição remuneratória atualmente detida, nos termos conjugados do n.º 2 do artigo 34.º do decreto-lei n.º 296/2009, de 14 de outubro, e do n.º 2 do artigo 12.º do decreto-lei n.º 328/99, de 18 de agosto.
 
-O 9103705 subtenente graduado em segundo-tenente da classe do Serviço Técnico Sérgio Miguel Pereira da Silva, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 9302201 segundo-tenente da classe do Serviço Técnico Daniel da Cruz Neves e à direita do 9600497 segundo-tenente da classe do Serviço Técnico Paulo Jorge dos Anjos Fragoso.
+O [número] subtenente graduado em segundo-tenente da classe do Serviço Técnico [nome], uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] segundo-tenente da classe do Serviço Técnico [nome] e à direita do [número] segundo-tenente da classe do Serviço Técnico [nome].
 
-A 9102406 subtenente graduado em segundo-tenente da classe do Serviço Técnico Ana Cláudia Pereira Pessoa Nunes, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda da 9100397 segundo-tenente da classe do Serviço Técnico Patrícia Simões Crespo Nunes da Mata.
+A [número] subtenente graduado em segundo-tenente da classe do Serviço Técnico [nome], uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda da [número] segundo-tenente da classe do Serviço Técnico [nome].
 
 17-08-2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

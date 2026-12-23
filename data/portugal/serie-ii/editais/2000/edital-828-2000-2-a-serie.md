@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,18 +152,18 @@ c) O requerimento deverá ser acompanhado dos seguintes documentos:
 
 8 - O júri do concurso é constituído pelos seguintes docentes da Escola Superior de Enfermagem Cidade do Porto:
 
-Presidente - Marília Manuela de Bessa Teixeira Oliveira Alves, vice-presidente do conselho directivo.
+Presidente - [nome], vice-presidente do conselho directivo.
 
 Vogais efectivos:
 
-Maria José Vilas Boas Soares de Campos, professora-adjunta.
+[nome], professora-adjunta.
 
-Maria de Fátima Araújo Lopes Elias, professora-adjunta.
+[nome], professora-adjunta.
 
 Vogais suplentes:
 
-José Luís Nunes Ramos, professor-coordenador.
+[nome], professor-coordenador.
 
-Rosa Maria de Castro Alves, professora-adjunta.
+[nome], professora-adjunta.
 
 30 de Novembro de 2000. - A Vice-Presidente do Conselho Directivo, Maria Manuela Ferreira Pereira da Silva Martins.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 387/2003 (2.ª série)
 
-Declaração n.º 387/2003 (2.ª série). - Para constar, faz-se público que o concurso interno de ingresso para provimento de um lugar de vigilante-recepcionista estagiário, da carreira técnica profissional, no quadro de pessoal do Museu de José Malhoa, aberto pelo aviso n.º 7761/2003, publicado no Diário da República, 2.ª série, n.º 162, de 16 de Julho de 2003, ficou deserto por ausência de candidatos.
+Declaração n.º 387/2003 (2.ª série). - Para constar, faz-se público que o concurso interno de ingresso para provimento de um lugar de vigilante-recepcionista estagiário, da carreira técnica profissional, no quadro de pessoal do Museu de [nome], aberto pelo aviso n.º 7761/2003, publicado no Diário da República, 2.ª série, n.º 162, de 16 de Julho de 2003, ficou deserto por ausência de candidatos.
 
 3 de Dezembro de 2003. - O Director, Manuel de Lemos Bairrão Oleiro.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Portaria n.º 157/2005 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, graduar no posto de tenente desde 1 de Outubro de 2004, nos termos do n.º 2 do artigo 15.º do [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444), de 6 de Março, contando a antiguidade e os efeitos administrativos desde a mesma data, o alferes graduado em seguida mencionado:
 
-ALF GRAD capelão SP capelão RC (23437392) Guilherme Guimarães Peixoto.
+ALF GRAD capelão SP capelão RC ([número]) [nome].
 
-20 de Dezembro de 2004. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Rui Garcia Simões, TCOR INF.
+20 de Dezembro de 2004. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], TCOR INF.

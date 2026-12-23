@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 694/2023
 
-Na sequência do Procedimento concursal comum conducente ao preenchimento de 1 (um) posto de trabalho na categoria de enfermeiro gestor, das carreiras de enfermagem e especial de enfermagem, para Serviço da área Materno Infantil do Departamento de Saúde da Criança e da Mulher, aberto pelo [Aviso n.º 22974/2022](https://diariodarepublica.pt/dr/detalhe/aviso/22974-2022-204201543), publicado no Diário da República, 2.ª série, n.º 232, de 2 de dezembro e, por deliberação do Conselho de Administração da Unidade Local de Saúde da Guarda, E. P. E. de 1 de junho de 2023, é nomeada a enfermeira especialista, Nélia Paula dos Santos Faria, na categoria de enfermeiro gestor, para Serviço da área Materno Infantil do Departamento de Saúde da Criança e da Mulher, com efeitos a 12 de abril de 2023.
+Na sequência do Procedimento concursal comum conducente ao preenchimento de 1 (um) posto de trabalho na categoria de enfermeiro gestor, das carreiras de enfermagem e especial de enfermagem, para Serviço da área Materno Infantil do Departamento de Saúde da Criança e da Mulher, aberto pelo [Aviso n.º 22974/2022](https://diariodarepublica.pt/dr/detalhe/aviso/22974-2022-204201543), publicado no Diário da República, 2.ª série, n.º 232, de 2 de dezembro e, por deliberação do Conselho de Administração da Unidade Local de Saúde da Guarda, E. P. E. de 1 de junho de 2023, é nomeada a enfermeira especialista, [nome], na categoria de enfermeiro gestor, para Serviço da área Materno Infantil do Departamento de Saúde da Criança e da Mulher, com efeitos a 12 de abril de 2023.
 
 6 de junho de 2023. - A Diretora do Serviço de Recursos Humanos, Dr.ª Isabel Lobão.
 

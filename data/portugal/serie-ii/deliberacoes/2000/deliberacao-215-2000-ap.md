@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 215/2000 - AP. - Por deliberação da administradora-delegada do Hospital de Santa Marta de 13 de Dezembro de 1999:
 
-Stella Abdul Sattar Cardoso e Lucinda Maria Marques Pires, técnicas de farmácia do quadro do Hospital de Santa Marta - autorizada a prorrogação do regime de horário acrescido, 42 horas semanais, pelo período de seis meses, com efeitos a partir de 23 de Novembro de 1999.
+[nome], técnicas de farmácia do quadro do Hospital de Santa Marta - autorizada a prorrogação do regime de horário acrescido, 42 horas semanais, pelo período de seis meses, com efeitos a partir de 23 de Novembro de 1999.
 
-Ana Cristina Mergulhão Brito Rebelo, técnica de farmácia do quadro do Hospital de Santa Marta - autorizada a prorrogação do regime de horário acrescido, 42 horas semanais, pelo período de seis meses, com efeitos a partir de 12 de Setembro de 1999.
+[nome], técnica de farmácia do quadro do Hospital de Santa Marta - autorizada a prorrogação do regime de horário acrescido, 42 horas semanais, pelo período de seis meses, com efeitos a partir de 12 de Setembro de 1999.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3554129:por
 title: Declaração de Rectificação n.º 1187/2009
 short_title: null
-summary: Rectifica o despacho (extracto) n.º 10 826/2009, referente ao assistente convidado licenciado José Afonso Nogueira
-  Ayres de Sá
+summary: Rectifica o despacho (extracto) n.º 10 826/2009, referente ao assistente convidado licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1187/2009
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª Série n.º 81, de 27 de Abril de 2009, o [Despacho (extracto) n.º 10826/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/10826-2009-3665254), referente ao Assistente Convidado a tempo parcial (40 %), Licenciado José Afonso Nogueira Ayres de Sá, rectifica-se que onde se Lê: "com efeitos a partir a partir do dia 1 de Março de 2009" deve ler-se "com efeitos a partir de 1 de Abril de 2009".
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª Série n.º 81, de 27 de Abril de 2009, o [Despacho (extracto) n.º 10826/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/10826-2009-3665254), referente ao Assistente Convidado a tempo parcial (40 %), Licenciado [nome], rectifica-se que onde se Lê: "com efeitos a partir a partir do dia 1 de Março de 2009" deve ler-se "com efeitos a partir de 1 de Abril de 2009".
 
 27 de Abril de 2009. - A Chefe de Divisão do Expediente e Pessoal, Alda Bebiano Ribeiro.
 

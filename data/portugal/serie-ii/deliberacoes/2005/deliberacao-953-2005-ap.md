@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,37 +94,37 @@ validation:
 
 Deliberação n.º 953/2005 - AP. - Por deliberação de sessão de 9 de Julho de 2004 do conselho de administração do Centro Hospitalar de Lisboa (Zona Central), devidamente ratificado por despacho do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 22 de Dezembro de 2004, foram celebrados contratos de trabalho a termo certo, nos termos do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, eventualmente renováveis por igual período até ao limite de seis meses, para o exercício de funções de auxiliar de acção médica e com efeitos às datas abaixo indicadas:
 
-Andreia Filipa Lemos Tatoni - 9 de Agosto de 2004.
+[nome] - 9 de Agosto de 2004.
 
-António Sérgio Santos Carvalho - 20 de Agosto de 2004.
+[nome] - 20 de Agosto de 2004.
 
-Daniel Nuno Alves Pereira - 9 de Agosto de 2004.
+[nome] - 9 de Agosto de 2004.
 
-Diogo Nunes Mano da Silva Rodrigues - 11 de Agosto de 2004.
+[nome] - 11 de Agosto de 2004.
 
-Elsa Maria Marcelino Curva - 25 de Agosto de 2004.
+[nome] - 25 de Agosto de 2004.
 
-Ernestina de Monte Cristo Afonso - 3 de Agosto de 2004.
+[nome] - 3 de Agosto de 2004.
 
-Ester Duarte Teixeira Santos - 2 de Setembro de 2004.
+[nome] - 2 de Setembro de 2004.
 
-João Manuel Salgado Marques - 17 de Agosto de 2004.
+[nome] - 17 de Agosto de 2004.
 
-Maria de Fátima Barreira - 11 de Agosto de 2004.
+[nome] - 11 de Agosto de 2004.
 
-Maria do Céu Borges Camilo Pinto - 4 de Agosto de 2004.
+[nome] - 4 de Agosto de 2004.
 
-Maria Georgina Berta Martins - 2 de Setembro de 2004.
+[nome] - 2 de Setembro de 2004.
 
-Maria Helena dos Santos Campos - 23 de Agosto de 2004.
+[nome] - 23 de Agosto de 2004.
 
-Paula Maria Miguéns Belo - 11 de Agosto de 2004.
+[nome] - 11 de Agosto de 2004.
 
-Sandra Maria Amélia Moreno - 13 de Agosto de 2004.
+[nome] - 13 de Agosto de 2004.
 
-Sofia Alexandra Barbosa de Almeida - 2 de Setembro de 2004.
+[nome] - 2 de Setembro de 2004.
 
-Vítor Manuel Alves Morgado da Silva - 20 de Agosto de 2004.
+[nome] - 20 de Agosto de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

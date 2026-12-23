@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Regulamento n.º 20/2017
 
-Regulamento Premio Melhor Aluno Dr. António Cláudio
+Regulamento Premio Melhor Aluno Dr. [nome]
 
 Preâmbulo
 
@@ -100,11 +102,11 @@ O percurso escolar dos jovens comporta diversas aprendizagens que marcarão a di
 
 Para os que se esforçam por chegar mais longe fica a palavra de apoio do seu Município e o gesto simbólico de um prémio que visa essencialmente reconhecer o seu esforço.
 
-Ao atribuir o nome Dr. António do Carmo Cláudio ao prémio para os melhores alunos, a Câmara Municipal de Almeirim quer homenagear um Homem simples que é uma referência de cidadania e determinação para os jovens. O Dr. António Cláudio é o exemplo de que não é preciso nascer-se em berço de ouro para se fazer muito pela sociedade.
+Ao atribuir o nome Dr. [nome] ao prémio para os melhores alunos, a Câmara Municipal de Almeirim quer homenagear um Homem simples que é uma referência de cidadania e determinação para os jovens. O Dr. [nome] é o exemplo de que não é preciso nascer-se em berço de ouro para se fazer muito pela sociedade.
 
 No termos do artigo 98.º do Código de Procedimento Administrativo foi publicitado o início do procedimento para que os interessados apresentassem contributos à sua alteração, não tendo sido rececionadas quaisquer propostas ou apresentados quaisquer interessados.
 
-Assim, no uso da competência prevista nos artigos 112.º e 241.º da constituição da República Portuguesa e pela conjugação da Lei 75/2013, de 12 de setembro, o Município, nos termos e para os efeitos do artigo 101.º do Código de Procedimento Administrativo, submetido a Inquérito Público o projeto de Alteração ao Regulamento do Prémio para os Melhores Alunos " Dr. António do Carmo Cláudio", pelo período de 30 dias, findo o qual foi o mesmo aprovado em reunião de Câmara de 19 de setembro de 2016 e submetido à Assembleia Municipal para efeitos de aprovação em 29 de setembro de 2016.
+Assim, no uso da competência prevista nos artigos 112.º e 241.º da constituição da República Portuguesa e pela conjugação da Lei 75/2013, de 12 de setembro, o Município, nos termos e para os efeitos do artigo 101.º do Código de Procedimento Administrativo, submetido a Inquérito Público o projeto de Alteração ao Regulamento do Prémio para os Melhores Alunos " Dr. [nome]", pelo período de 30 dias, findo o qual foi o mesmo aprovado em reunião de Câmara de 19 de setembro de 2016 e submetido à Assembleia Municipal para efeitos de aprovação em 29 de setembro de 2016.
 
 ###### Artigo 1.º — Lei Habilitante
 
@@ -112,7 +114,7 @@ O presente Regulamento é elaborado ao abrigo do disposto no artigo 241.º da Co
 
 ###### Artigo 2.º — Objeto
 
-O presente Regulamento estabelece as normas de atribuição do Prémio «Dr. António do Carmo Cláudio» a estudantes, matriculados nos estabelecimentos escolares do concelho: EB 2.3 Febo Moniz, EB 2.3 de Fazendas de Almeirim e Escola Secundária da Marquesa de Alorna, no ensino não recorrente, em todas as áreas lecionadas, que obtenham as melhores classificações no final de cada ano escolar.
+O presente Regulamento estabelece as normas de atribuição do Prémio «Dr. [nome]» a estudantes, matriculados nos estabelecimentos escolares do concelho: EB 2.3 Febo Moniz, EB 2.3 de Fazendas de Almeirim e Escola Secundária da Marquesa de Alorna, no ensino não recorrente, em todas as áreas lecionadas, que obtenham as melhores classificações no final de cada ano escolar.
 
 ###### Artigo 3.º — Prémio
 
@@ -196,7 +198,7 @@ Os Prémios serão atribuídos no início do ano letivo seguinte aquele a que o 
 
 ###### Artigo 8.º — Não atribuição de prémio
 
-A Câmara Municipal de Almeirim reserva-se o direito de não atribuir o Prémio «Dr. António do Carmo Cláudio» correspondente a qualquer ano, por motivo justificado.
+A Câmara Municipal de Almeirim reserva-se o direito de não atribuir o Prémio «Dr. [nome]» correspondente a qualquer ano, por motivo justificado.
 
 ###### Artigo 9.º — Casos Omissos
 

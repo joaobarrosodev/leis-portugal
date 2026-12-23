@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:914375186:por
 title: Deliberação n.º 530/2025
 short_title: null
-summary: Renova a comissão de serviço da licenciada Maria Manuela de Sousa Nascimento no cargo de diretora regional de Mobilidade
-  e Transportes do Algarve.
+summary: Renova a comissão de serviço da licenciada [nome] no cargo de diretora regional de Mobilidade e Transportes do Algarve.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,15 +98,15 @@ validation:
 
 Pelo [Aviso n.º 7305/2019](https://diariodarepublica.pt/dr/detalhe/aviso/7305-2019-122164622), publicado na 2.ª série do Diário da República n.º 80, de 24 de abril, e divulgado na Bolsa de Emprego Público com o código de oferta OE201904/0794, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 1.º grau - Diretor Regional da Mobilidade e dos Transportes do Algarve do Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.) - correspondente ao cargo de direção intermédia de 1.º grau, conforme n.º 1 do artigo 2.º da Portaria 209/2015, de 16 de julho, que aprovou, em anexo, os Estatutos deste Instituto.
 
-Concluído o antedito procedimento concursal e mediante proposta fundamentada do respetivo júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), na sua versão atual, o Conselho Diretivo do IMT, I. P. designou em comissão de serviço pelo período de três anos, renovável, no cargo de Diretora Regional da Mobilidade e dos Transportes do Algarve, a licenciada Maria Manuela de Sousa Nascimento, com a categoria de técnico superior da carreira de técnico superior, do mapa de pessoal do IMT, I. P., publicada no Diário da República n.º 155, Série II, de 14.08.2019, como [Deliberação n.º 869/2019](https://diariodarepublica.pt/dr/detalhe/deliberacao/869-2019-123960829), de 14 de agosto, com efeitos a partir de 1 de julho de 2019.
+Concluído o antedito procedimento concursal e mediante proposta fundamentada do respetivo júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), na sua versão atual, o Conselho Diretivo do IMT, I. P. designou em comissão de serviço pelo período de três anos, renovável, no cargo de Diretora Regional da Mobilidade e dos Transportes do Algarve, a licenciada [nome], com a categoria de técnico superior da carreira de técnico superior, do mapa de pessoal do IMT, I. P., publicada no Diário da República n.º 155, Série II, de 14.08.2019, como [Deliberação n.º 869/2019](https://diariodarepublica.pt/dr/detalhe/deliberacao/869-2019-123960829), de 14 de agosto, com efeitos a partir de 1 de julho de 2019.
 
-Por Deliberação 790/2022, de 14 de julho, publicada no Diário da República n.º 135/2022, Série II de 14.07.2022, foi renovada a comissão de serviço da licenciada Maria Manuela de Sousa Nascimento no cargo de Diretora Regional de Mobilidade e Transportes do Algarve, por um período de três anos, com efeitos a partir do dia 1 de julho de 2022.
+Por Deliberação 790/2022, de 14 de julho, publicada no Diário da República n.º 135/2022, Série II de 14.07.2022, foi renovada a comissão de serviço da licenciada [nome] no cargo de Diretora Regional de Mobilidade e Transportes do Algarve, por um período de três anos, com efeitos a partir do dia 1 de julho de 2022.
 
 Considerando que, nos termos do EPD, a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo como referência o processo de avaliação da dirigente cessante, assim como de relatório de demonstração das atividades prosseguidas e dos resultados obtidos;
 
 Considerando que a dirigente em apreço cumpriu o estipulado e apresentou o relatório de demonstração das atividades prosseguidas e resultados obtidos, o qual foi objeto de análise circunstanciada.
 
-Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do EPD, o Conselho Diretivo do IMT, I. P. por Deliberação IMTCD/2025/473, de 25 de março de 2025, renova a comissão de serviço da licenciada Maria Manuela de Sousa Nascimento no cargo de Diretora Regional de Mobilidade e Transportes do Algarve, com efeitos a 1 de julho de 2025.
+Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do EPD, o Conselho Diretivo do IMT, I. P. por Deliberação IMTCD/2025/473, de 25 de março de 2025, renova a comissão de serviço da licenciada [nome] no cargo de Diretora Regional de Mobilidade e Transportes do Algarve, com efeitos a 1 de julho de 2025.
 
 31 de março de 2025. - O Conselho Diretivo: João Jesus Caetano, presidente - Maria da Luz Rodrigues António, vogal - Pedro Miguel Guerreiro da Silva, vogal.
 

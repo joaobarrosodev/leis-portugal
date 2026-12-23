@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Registou-se no passado dia 9 de outubro de 2024, com incidência na região nort
 
 Em setembro de 2024, foi confirmada a presença de Língua Azul, também conhecida como Febre Catarral Ovina, uma doença epidémica de etiologia viral que afeta os ruminantes e é transmitida por vetores, em animais no distrito de Évora. Em resposta, a Direção-Geral de Alimentação e Veterinária (DGAV) delimitou as áreas afetadas através dos Editais n.os 81, 82 e 83. Desde então, verificou-se uma rápida expansão da doença, e em outubro de 2024 todo o território de Portugal continental foi considerado zona afetada, conforme estabelecido no Edital n.º 83, posteriormente revogado pelo Edital n.º 84. Em 15 de janeiro de 2025, entrou em vigor o Edital n.º 85, que redefiniu a área geográfica afetada, abrangendo os distritos de Faro, Portalegre, Évora e Beja, enquanto os restantes distritos de Portugal continental foram classificados como área geográfica sazonalmente livre.
 
-Os fenómenos Kirk e DANA e a doença Língua Azul podem ser oficialmente reconhecidos para efeitos do disposto na alínea a) do n.º 1 do artigo 6.º da Portaria n.º 199/2015, de 6 de julho, na sua versão atual.
+Os fenómenos [nome] e a doença Língua Azul podem ser oficialmente reconhecidos para efeitos do disposto na alínea a) do n.º 1 do artigo 6.º da Portaria n.º 199/2015, de 6 de julho, na sua versão atual.
 
 Considerando os danos provocados por aquelas ocorrências no potencial produtivo das explorações agrícolas das regiões afetadas, a sua reposição é suscetível de ser objeto do apoio 6.2.2 - «Restabelecimento do Potencial Produtivo», inserido na ação 6.2 - «Prevenção e Restabelecimento do Potencial Produtivo» da medida n.º 6 - «Gestão do Risco e Restabelecimento do Potencial Produtivo» do Programa de Desenvolvimento Rural do Continente (PDR2020), e regulamentada pela Portaria n.º 199/2015, de 6 de julho, na sua versão atual.
 

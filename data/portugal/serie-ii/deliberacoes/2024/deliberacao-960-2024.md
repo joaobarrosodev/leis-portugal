@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:873179981:por
 title: Deliberação n.º 960/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Elisabete Maria Viegas Frutuoso no cargo de chefe de divisão de Apoio Jurídico,
-  da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe de divisão de Apoio Jurídico, da Comissão de Coordenação
+  e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Elisabete Maria Viegas Frutuoso, no cargo de Chefe de Divisão de Apoio Jurídico.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe de Divisão de Apoio Jurídico.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,32 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Elisabete Maria Viegas Frutuoso;
-
-Data de Nascimento: [data].
-
-2 - Habilitações literárias:
-
-1994 - Licenciatura em Direito pela Faculdade de Direito da Universidade de Coimbra;
-
-1995/1996 - Pós-graduação de “Direito do Ordenamento, do Urbanismo e do Ambiente”, CEDOUA - Faculdade de Direito da Universidade de Coimbra;
-
-2009/2010 - Frequência Pós-graduação em “Contratação Pública”, CEDIPRE - Faculdade de Direito da Universidade de Coimbra;
-
-2019 - IV Curso de Especialização Direito do Emprego Público.
-
-3 - Experiência profissional:
-
-2019 a 2023 - Chefe de Divisão de Apoio Jurídico, integrada na Direção de Serviços de Apoio Jurídico e à Administração Local;
-
-2002 a 2019 - Técnica Superior a exercer funções de assessoria jurídica à Estrutura de Apoio Técnico do Programa Operacional Regional do Centro, à Autoridade de Gestão deste Programa, à Presidência da Comissão de Coordenação e Desenvolvimento Regional do Centro, bem como a entidades externas e beneficiárias, incluindo autarquias locais e CIM, na área do Direito Administrativo e Comunitário;
-
-2000 a 2002 - Técnica Superior a exercer funções de assessoria jurídica na Divisão de Apoio Jurídico da Direção Regional de Administração Autárquica da Comissão de Coordenação e Desenvolvimento Regional do Centro, na área do Direito Administrativo, Autárquico e Comunitário;
-
-1999 a 2000 - Estágio Profissional na Divisão de Apoio Jurídico da Direção Regional de Administração Autárquica da Comissão de Coordenação e Desenvolvimento Regional do Centro, com funções na área de Direito Administrativo, Autárquico e Comunitário;
-
-1996 a 1998 - Estágio de Advocacia promovido pelo Conselho Distrital de Coimbra da Ordem dos Advogados Portugueses e inscrição na Ordem dos Advogados.
+[…]
 
 317753519

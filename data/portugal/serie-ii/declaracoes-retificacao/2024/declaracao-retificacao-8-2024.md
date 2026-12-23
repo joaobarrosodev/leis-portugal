@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,732 +90,732 @@ Por ter saído com inexatidão a lista de promovidos na categoria de agente prin
 | Clas. | Matrícula | Nome | Colocação |
 | --- | --- | --- | --- |
 |  |  |  |  |
-| 1 | 152981 | Renato Alexandre Carneiro Santos Barqueira... | CM Porto |
-| 2 | 152540 | David Vasconcelos Sousa Oliveira... | CM Lisboa |
-| 3 | 152649 | Paulo Sérgio Oliveira Correia... | CM Lisboa |
-| 4 | 152780 | Vera Jesus Lacerda Fernandes... | CM Lisboa |
-| 5 | 153794 | David Carlos Martins Constantino... | CM Lisboa |
-| 6 | 154316 | Gonçalo Vidal Albergaria Evangelista... | CM Lisboa/DN - DAE |
-| 7 | 154030 | Pedro Manuel Gomes Alves Fernandes... | CM Porto a) |
-| 8 | 154267 | Nuno Miguel Tameirão Castro Carvalho... | CM Porto |
-| 9 | 154079 | Sandro Henrique Salgado Sadio... | CM Lisboa a) |
-| 10 | 149956 | Joaquim Luís Oliveira Melo... | CD Leiria |
-| 11 | 155419 | Jorge André Sousa... | CM Porto |
-| 12 | 155271 | Samuel Alexandre Silva... | CD Setúbal |
-| 13 | 155515 | Cláudio Tiago Figueiredo... | CM Lisboa |
-| 14 | 155495 | Ricardo António Silveira... | CM Porto |
-| 15 | 150907 | José Luís Braz Magalhães... | CM Lisboa |
-| 16 | 156293 | André Joaquim Ferreira... | CM Porto |
-| 17 | 156227 | João Pedro Pereira Alves... | CM Porto |
-| 18 | 156128 | Roberto Paulo Santos... | CM Lisboa |
-| 19 | 156383 | Miguel Sousa Roque... | CR Açores |
-| 20 | 156122 | Solange Gomes Penas... | CD Setúbal a) |
-| 21 | 156276 | José Micael Almeida... | CM Porto |
-| 22 | 156121 | Daniel Filipe Lobo Luís... | CM Lisboa |
-| 23 | 156414 | Daniel Filipe Caldeira... | CM Lisboa |
-| 24 | 156379 | Fábio Jorge Tirapicos... | CM Lisboa |
-| 25 | 156231 | Cláudio Filipe Rodrigues... | CD Setúbal |
-| 26 | 156315 | Bruno Filipe Sousa... | CM Lisboa |
-| 27 | 156290 | Luís Filipe Lestre Silva... | CM Porto/DN - DL |
-| 28 | 156214 | João Paulo Miranda... | CM Porto/ISCPSI |
-| 29 | 156271 | Pedro Daniel Silva... | CM Lisboa |
-| 30 | 156171 | Francisco Dionísio Évora... | CM Lisboa |
-| 31 | 156256 | Vasco Duarte Afonso... | CM Lisboa/ISCPSI |
-| 32 | 156135 | Rúben Miguel Guedes Mota... | CM Lisboa/UEP |
-| 33 | 156217 | Gonçalo Filipe Pires Mota... | CM Lisboa |
-| 34 | 156371 | Catarina Andreia Garcia... | CD Setúbal |
-| 35 | 156238 | Sónia Patrícia Moreno... | CM Lisboa |
-| 36 | 156182 | Marta Maria Teixeira... | CM Porto |
-| 37 | 156261 | Tiago Miguel Venâncio... | CM Lisboa |
-| 38 | 156154 | André Filipe Pereira... | CR Açores |
-| 39 | 156161 | Eduardo José Tavares... | CR Açores |
-| 40 | 156243 | Marco Alexandre Pais... | CM Lisboa |
-| 41 | 156160 | Marco Leonel Sousa Brito... | CD Braga/UEP |
-| 42 | 156343 | Hugo Alexandre Marinheiro... | CD Setúbal |
-| 43 | 156411 | Luís Miguel Mestre... | CD Faro |
-| 44 | 156131 | André Tiago Lopes Pereira... | CM Lisboa/UEP |
-| 45 | 156229 | Vasco Henrique Nogueira... | CM Porto |
-| 46 | 156380 | Cátia Abreu Santos... | CM Lisboa/DN - DO |
-| 47 | 156274 | Fábio Ferreira Soares... | CM Porto |
-| 48 | 156410 | João Daniel Serra Freitas... | CM Lisboa/ISCPSI |
-| 49 | 156629 | Rúben Daniel Murteira Santos... | CM Porto |
-| 50 | 156655 | André Severino Meireles Almeida Pinto... | CM Porto |
-| 51 | 156652 | André Tiago Gomes Simões... | CM Lisboa |
-| 52 | 156449 | Victor Cataraga... | CD Faro/UEP |
-| 53 | 156833 | Ricardo Manuel Sargento Valente... | CD Beja |
-| 54 | 156642 | Luís Manuel Bettencourt Quadros... | CR Açores |
-| 55 | 156818 | Daniel Paradinha Soares... | CD Braga/UEP |
-| 56 | 156880 | Ivo Joaquim Coutinho Brito... | CM Lisboa |
-| 57 | 156753 | Jorge Filipe Ribeiro Couto... | CM Porto |
-| 58 | 156904 | Cláudio Correia Abreu... | CM Lisboa |
-| 59 | 156436 | Tiago Luís Vieira Pinheiro... | CM Porto |
-| 60 | 156896 | Eduardo Manuel Sousa Vidinha... | CM Porto |
-| 61 | 156555 | Luís Carlos Fonseca Matos... | CM Porto |
-| 62 | 156465 | Diogo José Amaro Antunes... | CM Lisboa |
-| 63 | 156845 | David Filipe Gomes Palma... | CD Faro |
-| 64 | 156586 | André José Silveira Caus... | CR Açores |
-| 65 | 156595 | Marcos André Henriques Freitas... | CR Madeira |
-| 66 | 156574 | André Filipe Marques Lourinho... | CD Setúbal/PJ |
-| 67 | 156913 | João Pedro Monteiro... | CM Porto |
-| 68 | 156750 | José Pedro Pocas Rodrigues... | CM Lisboa |
-| 69 | 156654 | André Filipe Cunha Teixeira... | CR Açores |
-| 70 | 156922 | Daniel Figueiredo Cabral... | CM Lisboa |
-| 71 | 156781 | André Alfredo Costa Aguiar... | CM Lisboa/UEP |
-| 72 | 156672 | Tiago André Rocha Jesus... | CM Porto |
-| 73 | 156702 | Tiago José Quatorze Domingos... | CM Lisboa |
-| 74 | 156592 | José Carlos Azeredo Ferreira... | CM Porto |
-| 75 | 156723 | Verónica Melo Cordeiro... | CR Açores |
-| 76 | 156475 | Diogo Renato Alves Sousa Landim Pinto... | CM Porto |
-| 77 | 156633 | Tiago Alexandre Gomes Costa... | CM Lisboa |
-| 78 | 156804 | Carina Raquel Neves Carvalho... | CM Lisboa |
-| 79 | 156591 | João Pedro Guia Morais... | CD Setúbal |
-| 80 | 156732 | Diogo André Rodrigues Carvalho... | CM Lisboa |
-| 81 | 156892 | João Alberto Mortágua Valente... | CM Lisboa |
-| 82 | 156766 | Pedro Filipe Monteiro Venâncio... | CD Setúbal |
-| 83 | 156788 | Sérgio Miguel Duarte Rodrigues... | CM Lisboa/DN DIC |
-| 84 | 156451 | Rogério Loureiro Araújo... | CM Porto |
-| 85 | 156794 | Diogo Manuel Bumba Martins... | CM Lisboa a) |
-| 86 | 156762 | Pedro Miguel Ferreira Machado... | CM Porto |
-| 87 | 156742 | Miguel Ângelo Santos Pires... | CM Lisboa |
-| 88 | 156634 | Pedro Miguel Teixeira Cerqueira... | CM Porto/UEP |
-| 89 | 156626 | Elson Ricardo Rodrigues Sereno... | CM Porto/DN - DRH |
-| 90 | 156736 | Fábio José Freitas Neves... | CR Madeira/UEP |
-| 91 | 156488 | Sérgio Humberto Pinto Pereira... | CM Lisboa |
-| 92 | 156588 | Rui Alberto Silva Silveira... | CM Porto |
-| 93 | 156693 | Francisco Jorge Silva Costa... | CR Açores |
-| 94 | 156444 | Bruno Caetano Garcia... | CM Porto |
-| 95 | 156724 | Fernando Jorge Martins Santos... | CM Lisboa |
-| 96 | 156738 | Gonçalo Dinis Correia Fileno... | CM Lisboa/DN - DAE |
-| 97 | 156556 | André Neves Lima... | CM Lisboa/ISCPSI |
-| 98 | 156461 | Hugo Miguel Monteiro Moreira... | CM Porto |
-| 99 | 156779 | João Pedro Geraldes Craveiro... | CD Setúbal |
-| 100 | 156622 | Fábio Manuel Nunes Reia... | CD Portalegre/UEP |
-| 101 | 156481 | Fábio Ferreira Miguel... | CM Lisboa |
-| 102 | 156497 | Nuno Rafael Correia Paiva... | CM Lisboa |
-| 103 | 156854 | Filipe Manuel Carvalho Fernandes... | CM Porto |
-| 104 | 156917 | Ivo Xavier Russo Roldão... | CD Portalegre |
-| 105 | 156751 | João Miguel Rocha Martins... | CM Porto/CD Viana Castelo |
-| 106 | 156819 | Bruno Alexandre Santos Batista... | CM Lisboa |
-| 107 | 156467 | Tiago Alexandre Pinto Dias... | CM Porto |
-| 108 | 156578 | Fábio Alexandre Cruz... | CM Lisboa |
-| 109 | 156715 | João António Silva Duarte... | CM Porto |
-| 110 | 156659 | Hélio André Varanda Rebelo... | CM Lisboa |
-| 111 | 156934 | Cátia Rafaela Medeiros Faria... | CR Açores |
-| 112 | 156605 | Márcio Filipe Moreira Gonçalves... | CM Lisboa |
-| 113 | 156589 | Jorge Liliano Carvalho Agostinho Gomes... | CM Lisboa |
-| 114 | 156763 | Fábio Emanuel Mesquita Fernandes... | CM Porto |
-| 115 | 156638 | José Miguel Ferreira Sousa... | CM Porto |
-| 116 | 156647 | Diogo Manuel Pereira Ramos... | CM Lisboa |
-| 117 | 156752 | Tiago Manuel Alves Pereira... | CM Lisboa a) |
-| 118 | 156611 | Luís Filipe Trolha Carvalho Ribeirinho Silva... | CD Portalegre/ISCPSI |
-| 119 | 156670 | José Luís Ribeiro Teixeira... | CM Porto |
-| 120 | 156735 | Vítor Manuel Rodrigues... | CD Setúbal |
-| 121 | 156596 | Bruno Miguel Pires Santos... | CM Lisboa |
-| 122 | 156909 | Bárbara Eleutério Pacheco... | CR Açores |
-| 123 | 156571 | Luís Miguel Carvalho Soares... | CM Lisboa |
-| 124 | 156466 | Ricardo Miguel Afonso Gonçalves... | CM Lisboa |
-| 125 | 156477 | Edgar José Jesus Sousa... | CR Madeira |
-| 126 | 156817 | Hugo Miguel Pinto Galvão... | CM Lisboa |
-| 127 | 156441 | Tiago José Assunção Nunes... | CD Faro |
-| 128 | 156532 | Telmo Filipe Pereira Costa... | CM Porto |
-| 129 | 156616 | Leandro Emílio Freitas Silva... | CR Madeira |
-| 130 | 156853 | Bruno Daniel Ferreira Dinis... | CM Lisboa |
-| 131 | 156920 | Micael Lopes Pereira... | CM Lisboa |
-| 132 | 156621 | Pedro Filipe Carvalho Faria... | CM Lisboa/UEP |
-| 133 | 156931 | Cirilo José Araújo Pinto Costa... | CM Lisboa |
-| 134 | 156658 | Bruno Ferreira Batista... | CM Porto/UEP |
-| 135 | 156641 | Nuno Manuel Serra Limpo... | CM Lisboa a) |
-| 136 | 156929 | Vítor Emanuel Pereira Vidal Santos... | CM Lisboa |
-| 137 | 156924 | Flávio Miguel Costa Tavares... | CM Porto |
-| 138 | 156464 | Hugo André Martins Oliveira... | CM Lisboa |
-| 139 | 156699 | Bruno Miguel Ramos Junqueira... | CM Porto |
-| 140 | 156476 | Samuel Nunes Bernardo... | CD Portalegre |
-| 141 | 156828 | Tiago Filipe Balbina Vargas... | CD Faro |
-| 142 | 156499 | Telmo Fernando Soares Tavares Silva... | CM Porto/UEP |
-| 143 | 156637 | Filipe Miguel Costa Marques... | CM Lisboa |
-| 144 | 156649 | Edgar Alexandre Silva Santos... | CM Lisboa/UEP |
-| 145 | 156891 | Fábio Manuel Lopes Almeida... | CD Faro |
-| 146 | 156439 | Mauro Rafael Simões Ferreira... | CM Porto/UEP |
-| 147 | 156695 | Vítor Daniel Silva Ferreira... | CM Porto |
-| 148 | 156498 | Hugo Miguel Louro Silva... | CM Lisboa/UEP |
-| 149 | 156806 | Júlia Catarina Ferraz Toledo... | CR Açores |
-| 150 | 156889 | Tiago Manuel Almeida... | CD Setúbal |
-| 151 | 156821 | José Carlos Nunes Soares... | CM Lisboa |
-| 152 | 156598 | Hugo Filipe Oliveira Monteiro... | CM Lisboa |
-| 153 | 156472 | André Filipe Martins Meireles Ferreira... | CM Lisboa |
-| 154 | 156692 | Emanuel José Sousa Santos... | CM Lisboa/ISCPSI |
-| 155 | 156682 | Rafael Duarte Ribeiro Regaleira... | CM Lisboa |
-| 156 | 156812 | Carlos Rafael Belo Meira... | CM Lisboa |
-| 157 | 156669 | Márcio Jorge Rocha Assunção... | CM Lisboa |
-| 158 | 156506 | Elisabete Guedes Rocha... | CM Lisboa - 112COSUL |
-| 159 | 156871 | João Carlos Martins Antunes... | CM Lisboa |
-| 160 | 156898 | Fábio Emanuel Pardal Luís... | CM Lisboa |
-| 161 | 156493 | Mário André Pinto Rodrigues... | CM Lisboa |
-| 162 | 156902 | Pedro Luís Marques Serra Rosa Santos... | CD Setúbal |
-| 163 | 156767 | Daniel Santos Silva... | CM Lisboa |
-| 164 | 156746 | Pedro Gonçalo Pereira Pinhão... | CM Lisboa |
-| 165 | 156743 | Joaquim Pedro Freitas Costa Macedo... | CM Lisboa |
-| 166 | 156582 | Bruno Filipe Pinto Pereira... | CM Lisboa |
-| 167 | 156925 | João Carlos Gomes Brito... | CM Lisboa a) |
-| 168 | 156705 | Sílvio José Alves Moniz... | CR Madeira |
-| 169 | 156914 | Pedro Filipe Gomes Cunha... | CM Lisboa |
-| 170 | 156442 | Gonçalo Correia Boto Janeiro... | CD Setúbal/UEP |
-| 171 | 156613 | Hugo Alexandre Sobral Monteiro... | CM Lisboa |
-| 172 | 156862 | Telmo Miguel Batista Pereira... | CM Lisboa/UEP |
-| 173 | 156939 | Nuno André Pacheco Sousa... | CM Lisboa |
-| 174 | 156522 | Luísa Maria Silva Paiva... | CM Lisboa |
-| 175 | 156885 | Rúben Vicente Ferreira Ribeiro... | CM Lisboa |
-| 176 | 156734 | Eusébio Sandrino Andrade Franca... | CR Madeira |
-| 177 | 156792 | Ricardo José Almeida Ramos... | CD Setúbal |
-| 178 | 156653 | Renato Vieira Marques Pinto... | CD Setúbal |
-| 179 | 156527 | João Manuel Fernandes Silva... | CM Lisboa |
-| 180 | 156549 | Pedro Manuel Vieira Barbosa... | CM Lisboa |
-| 181 | 156836 | Ricardo João Gomes Alves... | CM Lisboa |
-| 182 | 156887 | Ana Filipa Teixeira... | CD Setúbal |
-| 183 | 156603 | Maria Inês Sousa Garcia... | CM Lisboa/DN - DIC |
-| 184 | 156765 | José Manuel Portela Mateus... | CM Lisboa/DN - DIC |
-| 185 | 156930 | Pedro Miguel Rico Carmo... | CM Lisboa |
-| 186 | 156643 | Tiago Emanuel Mendes Gonçalves Marques... | CD Portalegre |
-| 187 | 156468 | Paulo Xavier Balsas Belém... | CD Setúbal |
-| 188 | 156739 | Vasco Daniel Monteiro Pinto... | CM Lisboa/EPP |
-| 189 | 156448 | Rúben Tiago Franco Pinheiro Perdigoto... | CM Lisboa a) |
-| 190 | 156866 | Vítor Tiago Campos Guedes... | CM Lisboa |
-| 191 | 156780 | Frederico Guilherme Tamem Matos Ferreira Duarte... | CD Setúbal |
-| 192 | 156573 | José Eduardo Almeida Gomes... | CM Lisboa |
-| 193 | 156580 | Nuno Miguel Escaleira Pinto Almeida... | CM Lisboa |
-| 194 | 156438 | João Carlos Galvão Parranca... | CM Lisboa |
-| 195 | 156691 | Jorge Miguel Duarte Matos... | CM Lisboa |
-| 196 | 156776 | Bruno Alexandre Baleia Costa... | CM Lisboa |
-| 197 | 156923 | Bruno Daniel Fonseca Nogueira... | CM Lisboa |
-| 198 | 156541 | Hugo Manuel Lopes Cruz Araújo Nova... | CM Lisboa |
-| 199 | 156708 | Paulino Mestre Parreira... | CD Beja/DN - DSP |
-| 200 | 156725 | João Manuel Sol-Posto Miranda... | CD Setúbal |
-| 201 | 156512 | Ivo Rafael Ramos Luís... | CD Setúbal |
-| 202 | 156756 | Alexandre Lopes Ferreira... | CD Setúbal |
-| 203 | 156453 | Sara Isabel Guerreiro Buinho... | CD Setúbal/CM Porto |
-| 204 | 156514 | Roberto Paulo Silva Gonçalves... | CR Madeira |
-| 205 | 156791 | Bruno Miguel Ferreira Gracioso... | CR Açores |
-| 206 | 156899 | Abel Cristiano Ferreira Nóbrega... | CR Madeira |
-| 207 | 156688 | Jorge Daniel Almeida Velhinho... | CD Setúbal |
-| 208 | 156624 | Rui Alexandre Martins Silva... | CM Lisboa |
-| 209 | 156807 | António Manuel Pinto Silva... | CM Lisboa |
-| 210 | 156690 | Rui Filipe Carvalho Fernandes... | CM Lisboa |
-| 211 | 156826 | Patrícia Isabel Moreira Nogueira... | CM Lisboa/CM Porto |
-| 212 | 156554 | Tiago Emanuel Oliveira Rodrigues... | CM Lisboa |
-| 213 | 156737 | Mateus Joaquim Castro Silva... | CM Lisboa |
-| 214 | 156783 | André Camaz Artur... | CM Lisboa |
-| 215 | 156777 | André Manuel Barbosa Durães... | CM Lisboa |
-| 216 | 156547 | Ricardo Jorge Barros Caetano... | CD Faro |
-| 217 | 156600 | Celso Manuel Garcia Pereira... | CR Açores/UEP |
-| 218 | 156893 | Sérgio Fernando Bordonhos Pereira... | CM Lisboa |
-| 219 | 156443 | Marco Leandro Amaral Vieira Santos... | CM Lisboa/UEP |
-| 220 | 156843 | João Pedro Medeiros Esteireiro... | CR Açores a) |
-| 221 | 156677 | Tiago David Queiroz Marinho... | CM Porto/UEP |
-| 222 | 156632 | Ricardo Manuel Costa Duarte... | CM Lisboa |
-| 223 | 156851 | Nelson Gonçalo Rodrigues Ramos... | CM Lisboa |
-| 224 | 156681 | Miguel Alexandre Velez Marmelo... | CD Portalegre |
-| 225 | 156827 | Helder Gonçalves Costa... | CM Lisboa |
-| 226 | 156495 | Fábio Lacerda Morais... | CD Setúbal/DN - GIRP |
-| 227 | 156538 | Nuno Daniel Rodrigues Caiado... | CM Lisboa |
-| 228 | 156540 | Wilson Joel Pinto Pinheiro Assucena... | CR Açores a) |
-| 229 | 156685 | André Francisco Sousa Almeida... | CM Lisboa |
-| 230 | 156814 | Tiago André Silva Antunes... | CM Lisboa |
-| 231 | 156882 | Carlos Filipe Bonito Ferreira... | CD Setúbal |
-| 232 | 156584 | Tiago Miguel Ferreira Barbosa... | CM Lisboa |
-| 233 | 156878 | Luís Filipe Bexiga Rebocho... | CM Lisboa |
-| 234 | 156656 | Rafael Pires Branco... | CM Lisboa |
-| 235 | 156562 | João Miguel Duarte Silvério... | CM Lisboa |
-| 236 | 156552 | Christopher Elton Ribeiro Sousa... | CM Lisboa a) |
-| 237 | 156601 | Tiago Alves Guedes... | CM Lisboa |
-| 238 | 156768 | Diogo Filipe Ribeiro Fernandes... | CM Lisboa/UEP |
-| 239 | 156897 | Patrícia Isabel Conceição Silva... | CM Lisboa |
-| 240 | 156579 | Pedro Nuno Ferreira Magalhães... | CM Lisboa |
-| 241 | 156888 | Diogo Gaspar Alexandre... | CM Lisboa |
-| 242 | 156505 | André Filipe Massa Caetano... | CR Açores |
-| 243 | 156758 | Pedro Alexandre Moreira Silva... | CM Lisboa |
-| 244 | 156543 | Rafael Santos Ribeiro... | CM Lisboa |
-| 245 | 156894 | Miguel Alexandre Diogo Henriques... | CM Lisboa/UEP |
-| 246 | 156645 | Jacinto Fernando Silva Oliveira... | CM Lisboa a) |
-| 247 | 156865 | André Miguel Cabral Bastos... | CM Lisboa/UEP |
-| 248 | 156496 | João Pedro Fradinho Branco... | CD Setúbal |
-| 249 | 156557 | Hugo Miguel Verdade Branco... | CM Lisboa |
-| 250 | 156569 | Rodrigo Alexandre Carvalho Belo... | CM Lisboa |
-| 251 | 156610 | Fábio Emanuel Freitas Peixoto... | CD Portalegre |
-| 252 | 156531 | Lina Margarida Fidal Eugénio... | CM Lisboa |
-| 253 | 156548 | Luís Carlos Cardoso Pimentel... | CM Lisboa |
-| 254 | 156566 | Daniela Filipa Borges Dias... | CM Lisboa |
-| 255 | 156733 | Fábio André Rosado Semedo... | CD Setúbal |
-| 256 | 156867 | Tiago Alexandre Gouveia Gertrudes... | CD Beja |
-| 257 | 156786 | Bruno Filipe Ferreira Pereira... | CM Lisboa |
-| 258 | 156857 | Rui Miguel Lourenço Velho... | CM Lisboa |
-| 259 | 156501 | Sérgio Lucas Marques Freixinho... | CM Lisboa/UEP |
-| 260 | 156523 | Vítor Hugo Graça Godinho... | CR Açores |
-| 261 | 156907 | Pedro Augusto Portugal Fonseca... | CD Setúbal |
-| 262 | 156687 | Bruno Ricardo Guedes Oliveira... | CM Lisboa |
-| 263 | 156504 | Ivo Miguel Mendes Ferreira... | CM Lisboa |
-| 264 | 156679 | Ana Sofia Pereira Caramelo... | CM Lisboa/DN - INSP. |
-| 265 | 156822 | Tiago Manuel Lima Ferreira... | CM Porto |
-| 266 | 156802 | Márcio Sousa Duarte... | CM Lisboa |
-| 267 | 156599 | Marcelo Rui Almeida Barata... | CR Açores |
-| 268 | 156651 | Ana Margarida Pontinha Rocha... | CM Lisboa |
-| 269 | 156868 | Nuno Jorge Linhas Pires... | CM Lisboa |
-| 270 | 156500 | Ana Cristina Catarino Mira... | CM Lisboa |
-| 271 | 156811 | João Carlos Martins Fernandes... | CD Faro |
-| 272 | 156460 | João Paulo Carreiro Leite... | CR Açores |
-| 273 | 156801 | Joana Filipa Semião Martins... | CM Lisboa |
-| 274 | 156661 | Francisco Miguel Rocha Rodrigues... | CM Lisboa |
-| 275 | 156782 | Hugo André Sousa Lopes... | CD Setúbal |
-| 276 | 156895 | João António Antunes Costa... | CM Lisboa |
-| 277 | 156575 | João Miguel Morais Relvas... | CD Portalegre |
-| 278 | 156728 | Edi Joel Ramos Aragão... | CM Lisboa/CD Bragança |
-| 279 | 156730 | João Afonso Moreira Carvalho... | CM Lisboa/UEP |
-| 280 | 156815 | André Manuel Lourenço Pedralva... | CD Setúbal |
-| 281 | 156583 | André Miguel Afonso Guerreiro... | CD Setúbal |
-| 282 | 156711 | Tiago Baião Silva... | CM Lisboa |
-| 283 | 156919 | Ricardo Duarte Dias... | CM Lisboa |
-| 284 | 156478 | Luís Miguel Santos Camelo... | CD Setúbal |
-| 285 | 156808 | Fábio André Gomes Caldeira... | CM Lisboa |
-| 286 | 156938 | Tiago Alexandre Ferreira Barradas... | CM Lisboa |
-| 287 | 156559 | Luís Flávio Pardal Figueiredo... | CM Lisboa |
-| 288 | 156797 | Paulo Nelson Monteiro Sousa... | CM Lisboa |
-| 289 | 156483 | Paulo Jorge Nunes Pinto... | CD Beja |
-| 290 | 156507 | João André Martins Santos... | CM Lisboa |
-| 291 | 156502 | Vânia Alexandra Félix Ribeiro... | CM Lisboa |
-| 292 | 156576 | Pedro António Moutinho Costa... | CD Setúbal |
-| 293 | 156537 | Alexandra Almeida Ferreira Costa... | CD Setúbal |
-| 294 | 156717 | Rui Filipe Pereira Sousa... | CM Lisboa |
-| 295 | 156474 | Jorge Miguel Santos Gama... | CM Lisboa |
-| 296 | 156509 | Abília Maria Correia Silva... | CM Lisboa |
-| 297 | 156778 | Flávio Manuel Barbosa Beleza... | CM Lisboa |
-| 298 | 156459 | Ricardo Miguel Marques Pimenta... | CD Setúbal |
-| 299 | 156625 | Rui Miguel Vila Cova Pacheco... | CM Lisboa |
-| 300 | 156680 | Sérgio Miguel António Alberto... | CD Faro/UEP |
-| 301 | 156671 | Pedro Miguel Serdoura Pereira... | CM Lisboa |
-| 302 | 156848 | Diogo António Caeiro Carocho... | CM Lisboa |
-| 303 | 156471 | Bruno Lopes Silva... | CM Lisboa |
-| 304 | 156581 | Diogo António Silva Almeida... | CM Lisboa |
-| 305 | 156785 | Rafael José Chorinha Relíquias... | CD Beja |
-| 306 | 156666 | Sérgio Henrique Mesquita Sousa... | CM Lisboa |
-| 307 | 156775 | Noé Alexandre Lopes Dias... | CM Lisboa |
-| 308 | 156916 | João Pinto Lapa... | CM Lisboa |
-| 309 | 156511 | Carlos Miguel Jacinto Ferreira... | CM Lisboa |
-| 310 | 156935 | Elói Micael Pereira Vasconcelos... | CM Lisboa |
-| 311 | 156748 | Paulo Alexandre Martins Marques... | CM Lisboa |
-| 312 | 156798 | Matheus Ferreira Cruz... | CM Lisboa |
-| 313 | 156524 | Jorge Alexandre Barroca Reis... | CM Lisboa |
-| 314 | 156900 | Carlos Miguel Pereira Cardoso... | CD Faro |
-| 315 | 156881 | Diana Raquel Rodrigues Souto... | CM Lisboa |
-| 316 | 156793 | Diogo Daniel Carneiro Monteiro... | CM Lisboa |
-| 317 | 156469 | Carlos Manuel Ferreira Carvalho... | CD Setúbal |
-| 318 | 156863 | Nuno Joel Gonçalves Fonseca... | CM Lisboa |
-| 319 | 156607 | Miguel Ângelo Salgueiro Loios... | CD Setúbal |
-| 320 | 156872 | Renato Jorge Baptista Lopes... | CM Lisboa |
-| 321 | 156529 | Bruno Miguel Santos Almeida Ferreira... | CM Lisboa a) |
-| 322 | 156628 | Paulo Jorge Pereira Silva... | CR Madeira |
-| 323 | 156627 | Pedro Miguel Ferreira Alves... | CM Lisboa |
-| 324 | 156915 | Roberto Fábio Gaspar Loureiro... | CM Lisboa |
-| 325 | 156759 | Hugo Miguel Lourenço Fernandes... | CM Lisboa |
-| 326 | 156646 | Samuel Godinho Vaz... | CR Açores |
-| 327 | 156928 | Elisa Maria Arruda Melo... | CR Açores |
-| 328 | 156937 | Elton Micael Jesus Ferreira... | CM Lisboa/EPP |
-| 329 | 156664 | Marcelo Filipe Martins Barata... | CM Lisboa |
-| 330 | 156558 | João André Coimbra Calixto... | CM Lisboa |
-| 331 | 156903 | Tiago Rafael António Pires... | CM Lisboa |
-| 332 | 156932 | Alexandre Miguel Santos Pita... | CR Madeira |
-| 333 | 156570 | Telmo Andrade Dias... | CM Lisboa |
-| 334 | 156800 | José Luís Garanito Pereira... | CR Madeira |
-| 335 | 156539 | Elísio Manuel Santos Gonçalves... | CD Faro/UEP |
-| 336 | 156936 | Samuel Arieira Esteves... | CM Lisboa a) |
-| 337 | 156639 | Bruno Leonel Pereira Cruz... | CM Lisboa |
-| 338 | 156834 | Luís Miguel Gouveia Olival... | CR Madeira a) |
-| 339 | 156534 | Diamantino Fernando Ala... | CM Lisboa/DN - DSAD |
-| 340 | 156694 | Ricardo Luís Lopes Gonçalves... | CM Lisboa |
-| 341 | 156683 | João Paulo Araújo Pinto... | CM Lisboa/UEP |
-| 342 | 156837 | Eduardo Luís Almeida Correia... | CM Lisboa a) |
-| 343 | 156876 | Diogo Filipe Carmo Alheio... | CM Lisboa |
-| 344 | 156567 | Rodrigo Samuel Lemos Areias... | CR Açores |
-| 345 | 156565 | Paulo Alexandre Alheira Filgueiras... | CM Lisboa |
-| 346 | 156513 | Pedro Micael Faria Camacho... | CR Madeira |
-| 347 | 156716 | Bruno Filipe Costa Duarte... | CM Lisboa |
-| 348 | 156494 | Ângela Sueli Vaz Alves... | CM Lisboa |
-| 349 | 156745 | Urbano José Ferreira Alves... | CM Lisboa |
-| 350 | 156856 | Tiago Alexandre Pinho Martins... | CM Lisboa a) |
-| 351 | 156482 | André Filipe Reis Miguel... | CD Setúbal |
-| 352 | 156846 | André Filipe Parente Bolou... | CD Portalegre/DN - DL |
-| 353 | 156508 | André Filipe Barbosa Lima... | CM Lisboa |
-| 354 | 156542 | Valdir Nascimento Lopes... | CM Lisboa |
-| 355 | 156619 | Rui André Giesteira Fernandes... | CM Lisboa |
-| 356 | 156684 | Cristiano Alexandre Fernandes Sousa... | CM Lisboa/DN - DIC |
-| 357 | 156463 | Rúben Henrique Fernandes Pinto... | CM Lisboa |
-| 358 | 156707 | Nuno Miguel Oliveira Martins... | CM Lisboa |
-| 359 | 156847 | Flávio Miguel Cabral Viegas... | CR Açores |
-| 360 | 156906 | Francisco Fagundes Silva Nunes... | CR Açores |
-| 361 | 156519 | André Miguel Pereira Valente... | CM Lisboa |
-| 362 | 156823 | Rui Filipe Alves Louirenco... | CM Lisboa |
-| 363 | 156489 | João Carlos Martins Orta... | CM Lisboa |
-| 364 | 156877 | Hugo Filipe Ameixa Bras... | CD Portalegre |
-| 365 | 156829 | Olesya Driga... | CM Lisboa |
-| 366 | 156530 | Ricardo Daniel Silva Santos... | CM Lisboa |
-| 367 | 156485 | Ricardo Jorge Pica Inácio... | CM Lisboa |
-| 368 | 156518 | Diogo José Pereira Sousa... | CM Lisboa |
-| 369 | 156918 | Tiago Rafael Abreu Martins... | CD Setúbal |
-| 370 | 156564 | Diogo Micael Costa Barbosa... | CM Lisboa/UEP |
-| 371 | 156462 | Rafael José Gouveia Constâncio... | CM Lisboa |
-| 372 | 156446 | Ricardo Filipe Cardoso Ferreira... | CM Lisboa |
-| 373 | 156712 | Carlos Miguel Reis Falcão Carvalho... | CD Setúbal |
-| 374 | 156864 | Ricardo Miguel Alberto Silva Serra... | CM Lisboa |
-| 375 | 156926 | Pedro Joaquim Meireles Sousa... | CM Lisboa |
-| 376 | 156458 | Alfredo Jorge Fernandes Furtado... | CM Lisboa |
-| 377 | 156825 | Paulo Sérgio Pereira Gonçalves... | CM Lisboa |
-| 378 | 156536 | Hugo Filipe Fontes Izeda... | CM Lisboa |
-| 379 | 156545 | Bruno Micael Santos Lopes... | CM Lisboa/UEP |
-| 380 | 156816 | João Miguel Beijoca Fernandes... | CD Portalegre |
-| 381 | 156858 | Fábio Farias Rodrigues... | CM Lisboa |
-| 382 | 156608 | Luciano Morais Martins... | CM Lisboa |
-| 383 | 156757 | Cláudio Filipe Paulo Madureira... | CD Portalegre |
-| 384 | 156772 | Sandra Raquel Rodrigues Pereira Sousa... | CM Lisboa |
-| 385 | 156510 | Daniel Duarte Soares... | CM Lisboa |
-| 386 | 156774 | Diogo José Amaral Ferreira... | CM Lisboa |
-| 387 | 156550 | Duarte Rafael Jardim Gouveia... | CR Madeira a) |
-| 388 | 156450 | João Pedro Faquineu Parreira... | CD Beja |
-| 389 | 156676 | Nuno Miguel Curralo Parreira... | CM Lisboa |
-| 390 | 156662 | Cristiano Emanuel Ribeiro Nogueira... | CM Lisboa |
-| 391 | 156553 | João Pedro Urbano Torrejais... | CD Setúbal |
-| 392 | 156910 | Rúben André Vieira Mesquita... | CD Setúbal/UEP |
-| 393 | 156675 | Sónia Maria Farinha Remédios... | CD Setúbal |
-| 394 | 156492 | Leonardo Emanuel Ferreira... | CM Lisboa |
-| 395 | 156832 | Marco Pereira Cardoso... | CM Lisboa |
-| 396 | 156933 | André Filipe Pimentel Morais... | CD Setúbal |
-| 397 | 156516 | Paulo Manuel Monteiro Horta... | CD Beja |
-| 398 | 156503 | Paula Borba Silveira... | CR Açores |
-| 399 | 156606 | Pedro Miguel Rodrigues Pinheiro... | CD Setúbal |
-| 400 | 156870 | João Miguel Marques Florindo... | CM Lisboa |
-| 401 | 156755 | André Duarte Pontes Sardinha... | CM Lisboa |
-| 402 | 156912 | José Gabriel Lopes Santos... | CR Açores |
-| 403 | 156612 | Jaime Augusto Afonso Rodrigues Cordeiro... | CM Lisboa a) |
-| 404 | 156644 | João Baptista Silva Neto... | CM Lisboa |
-| 405 | 156660 | João Pedro Soares Ferreira... | CM Lisboa/UEP |
-| 406 | 156663 | Nuno Manuel Magalhães Castro... | CM Lisboa |
-| 407 | 156440 | César Filipe Carvalho Borges... | CM Lisboa |
-| 408 | 156515 | Márcio Miguel Maio Olival... | CR Madeira |
-| 409 | 156615 | Ricardo João Pinto Gomes... | CM Lisboa |
-| 410 | 156841 | Paulo Emanuel Moreira Vasques Tabau... | CD Setúbal |
-| 411 | 156480 | Daniel Marques Pereira... | CM Lisboa |
-| 412 | 156713 | Gerson Santos Silva... | CM Lisboa |
-| 413 | 156901 | David Purificação Eusébio Peixinho... | CM Lisboa |
-| 414 | 156604 | Tiago André Gonçalves Santos... | CM Lisboa |
-| 415 | 156454 | Bernardo Hipácio Pereira Carvalho... | CM Lisboa |
-| 416 | 156835 | Gonçalo José Ferreira Monteiro... | CM Lisboa - 112COSUL |
-| 417 | 156722 | Mariana Martins Mourão... | CM Lisboa |
-| 418 | 156490 | Patrícia Conceição Neves Gaspar... | CR Açores |
-| 419 | 156415 | Rafael Cunha Silveiro... | CM Lisboa |
-| 420 | 156452 | Lígia Andreia Ribeiro Rocha... | CM Lisboa/CD VISEU |
-| 421 | 156883 | André Miguel Carvalho Fernandes... | CD Faro |
-| 422 | 156886 | Luís Miguel Mourato Proença... | CD Portalegre/DN - DL |
-| 423 | 156744 | Pedro Daniel Santos Mendes Freire... | CM Lisboa |
-| 424 | 156484 | Tiago José Gouveia Gonçalves... | CR Madeira |
-| 425 | 156487 | Diana Sofia Barros Freitas... | CM Porto/CD Braga |
-| 426 | 156838 | Tiago Jacinto Neves... | CM Lisboa |
-| 427 | 156820 | Tiago José Fernandes Silva... | CD Faro |
-| 428 | 156709 | Soraia Varandas Cardoso... | CD Setúbal |
-| 429 | 156720 | André Miguel Silva Barata... | CD Setúbal a) |
-| 430 | 156678 | Rúben José Cruz Alves... | CD Setúbal/DN - DRH |
-| 431 | 156749 | Rui Miguel Lopes Soares... | CM Lisboa/EPP |
-| 432 | 156741 | Nádia Santos Gaspar... | CD Faro |
-| 433 | 156668 | Pedro Emanuel Neves Ferreira... | CM Porto |
-| 434 | 156908 | David Miguel Clérigo Fernandes... | CM Lisboa |
-| 435 | 156890 | Cláudio Bruno Jesus Santos... | CM Lisboa |
-| 436 | 156486 | Hugo Rafael Seco Ventura Fernandes... | CD Setúbal |
-| 437 | 156784 | André Miguel Galvão Mourato... | CM Lisboa |
-| 438 | 156700 | Bruna Rafaela Figueiredo Pereira... | CM Lisboa/DN - DIP |
-| 439 | 156718 | José Luciano Nunes Silva... | CR Madeira/UEP |
-| 440 | 156526 | Adério Francisco Costa Moniz... | CR Açores |
-| 441 | 156771 | João Gabriel Oliveira Fernandes Caseiro... | CR Açores |
-| 442 | 156697 | Alex Correia Dias Gomes... | CD Setúbal/UEP |
-| 443 | 156824 | Rui Francisco Gonçalves Teixeira... | CM Lisboa |
-| 444 | 156773 | Paulo Roberto Pombo Anjos... | CM Lisboa/DN - DO |
-| 445 | 156640 | Alexandra Silva Lopes... | CM Lisboa |
-| 446 | 156630 | Vítor Emanuel Santos Campos... | CM Lisboa/UEP |
-| 447 | 156614 | Luís Filipe Santos Pires... | CM Lisboa |
-| 448 | 156927 | Patrícia Castelo Camilo... | CM Lisboa/DN - DAE |
-| 449 | 156698 | Diana Flor Bandeira Ribeiro... | CM Lisboa/CD Viana Castelo |
-| 450 | 156321 | Bruno Manuel Gonçalves... | CD Castelo Branco/UEP |
-| 451 | 156636 | André Filipe Rocha Fernandes... | CM Porto |
-| 452 | 156884 | Pedro Filipe Rolo Ripado... | CD Beja |
-| 453 | 156456 | Igor Miguel Andrade Ferreira... | CM Lisboa/CM Porto |
-| 454 | 156544 | André Filipe Reis Gonçalves... | CD Setúbal a) |
-| 455 | 156674 | José António Amaro Correia Medeiros... | CM Porto |
-| 456 | 156525 | Miguel Ricardo Matos Valente... | CD Faro/UEP |
-| 457 | 156445 | André Gonçalo Sousa Martins... | CD Faro |
-| 458 | 156568 | Gonçalo José Estêvão Coelho... | CD Faro |
-| 459 | 156803 | Nelson Manuel Oliveira Pinto... | CM Lisboa |
-| 460 | 156810 | Luís Filipe Rocha Pinto... | CD Faro/UEP |
-| 461 | 156689 | Luís Carlos Barbosa Rocha Miranda... | CM Lisboa |
-| 462 | 156813 | Gabriel Silva Oliveira... | CM Lisboa |
-| 463 | 156840 | Joaquim Nuno Carvalho Santos... | CM Lisboa |
-| 464 | 156455 | David Miguel Santos Fernandes... | CM Lisboa |
-| 465 | 156200 | Pedro Rodrigo Meneses... | CD Setúbal |
-| 466 | 156332 | Oriana Rafaela Alves Rodrigues Leitão... | CD Faro/CD Viana Castelo |
-| 467 | 156491 | Daniel Silva Falcão... | CM Lisboa/UEP |
-| 468 | 156706 | Daniel Filipe Apolinário Machado... | CM Lisboa |
-| 469 | 156620 | Pedro Luís Campos Faria... | CM Porto |
-| 470 | 156873 | João Filipe Pedro Domingos... | CM Lisboa |
-| 471 | 156635 | Mónica Sofia Paiva Saúde... | CM Lisboa |
-| 472 | 156623 | José Manuel Campos Amâncio... | CD Portalegre |
-| 473 | 156520 | Ricardo Jorge Santos... | CM Lisboa |
-| 474 | 156593 | Tomás Gabriel Faustino Peixoto... | CM Lisboa |
-| 475 | 156770 | Ana Sofia Sousa Ramos... | CM Lisboa a) |
-| 476 | 156517 | Fábio Filipe Giroto Sousa... | CD Setúbal a) |
-| 477 | 152658 | André Filipe Pinto Peixoto... | CD Setúbal |
-| 478 | 156850 | João Ricardo Silva Pinho... | CM Porto |
-| 479 | 156911 | Catarina Rute Vieira Freitas... | CM Lisboa/DN - DRH |
-| 480 | 156049 | Leandro Miguel Ribeiro... | CM Porto |
-| 481 | 156942 | Michael Martins Aguiar... | CR Madeira |
-| 482 | 157128 | Elisiario João Miguel... | CM Lisboa/PJ |
-| 483 | 157163 | João Ricardo José Pessanha... | CD Faro |
-| 484 | 157092 | Pedro Miguel Rodrigues Alves... | CM Lisboa |
-| 485 | 157179 | João Miguel Ferreira Rodrigues... | CM Lisboa/DN - DIC |
-| 486 | 157134 | Micael Carlos Lacão Coixao... | CM Lisboa |
-| 487 | 157158 | Ana Patrícia Silva Grangeia... | CM Lisboa |
-| 488 | 156905 | João Gabriel Corchana Cunha... | CM Lisboa/PJ |
-| 489 | 156958 | Tiago Filipe Barros Martins... | CD Faro/UEP |
-| 490 | 157138 | Pedro Miguel Ferreira Dias... | CM Lisboa |
-| 491 | 157221 | João Francisco Susano Canelas... | CM Lisboa |
-| 492 | 157051 | Ricardo Jorge Sousa Ferreira... | CM Lisboa/DN - DSP |
-| 493 | 157022 | André Rafael Tavares Simões... | CM Lisboa |
-| 494 | 157073 | Gonçalo Correia Silva Ferreira... | CM Lisboa |
-| 495 | 157050 | Élio José Calaca Vieira... | CR Madeira |
-| 496 | 157098 | Bruno Rafael Mendes Correia... | CM Lisboa |
-| 497 | 157027 | Tiago André Silva Pacheco... | CM Lisboa |
-| 498 | 157090 | Paulo Jorge Teixeira Fernandes... | CM Lisboa |
-| 499 | 157019 | João André Fortes Correia... | CM Lisboa |
-| 500 | 157208 | Bruno Alexandre Almeida Miranda... | CM Lisboa |
-| 501 | 157235 | Diogo André Oliveira Correia... | CM Lisboa |
-| 502 | 156979 | Fábio Daniel Nunes Ribeiro... | CM Lisboa |
-| 503 | 157101 | José Vítor Silva Monteiro... | CM Lisboa |
-| 504 | 157161 | Rui Manuel Pereira Landeira... | CM Lisboa |
-| 505 | 156943 | Tiago José Garcia Ramos... | CD Setúbal |
-| 506 | 157140 | David Moisés Santos Gonçalves... | CM Lisboa |
-| 507 | 157174 | Sérgio Miguel Sousa Pacheco... | CR Açores a) |
-| 508 | 157183 | Gilberto Zeferino Rocha Ferreira... | CM Lisboa |
-| 509 | 156945 | Pedro Samuel Martins Duarte... | CM Lisboa |
-| 510 | 157033 | Samuel Hipólito Tavares Lopes... | CM Lisboa |
-| 511 | 157154 | Tiago Filipe Parrinha Matias... | CM Lisboa |
-| 512 | 157026 | Carlos Manuel Alves Gonçalves... | CM Lisboa |
-| 513 | 156999 | Nelson José Martins Azevedo Oliveira... | CM Lisboa |
-| 514 | 157093 | Flávio Emanuel Nunes Miranda... | CM Lisboa |
-| 515 | 157003 | Abílio Manuel Lago Fernandes... | CM Lisboa |
-| 516 | 157068 | João Carlos Lopes Oliveira... | CD Faro |
-| 517 | 157223 | Alexandre Daniel Nascimento Simões... | CM Lisboa/UEP |
-| 518 | 157172 | Vasco Rafael Ribeiro Costa... | CM Lisboa |
-| 519 | 157123 | João Luís Oleirinha Costa Garrido... | CD Beja |
-| 520 | 157184 | António João Coelho Ramalho... | CD Faro |
-| 521 | 157160 | Flávio Humberto Ribeiro Magalhães Rodrigues... | CM Lisboa/DN - DAE |
-| 522 | 157229 | Vítor Edgar Nunes Abreu... | CR Madeira |
-| 523 | 157075 | Ricardo Manuel Ferreira Costa... | CM Lisboa |
-| 524 | 156951 | Jorge Filipe Bernardino Taveira... | CM Lisboa a) |
-| 525 | 157072 | Iuri Emanuel Sousa Alves... | CD Setúbal |
-| 526 | 157000 | Nuno Tiago Magalhães Osório... | CM Lisboa |
-| 527 | 157046 | João Pedro Alves Henriques... | CM Lisboa |
-| 528 | 157094 | Diogo Filipe Ventura Serra... | CM Lisboa |
-| 529 | 157083 | Luís Miguel Gomes Sousa... | CM Lisboa |
-| 530 | 157171 | Marcelo Filipe Teixeira Rechestre... | CM Lisboa |
-| 531 | 156996 | Rúben José Nunes Coelho... | CM Lisboa |
-| 532 | 157024 | Roberto Paulo Dias Lucas... | CM Lisboa/ISCPSI |
-| 533 | 157155 | Dário Luís Magro Ribeiro... | CD Setúbal |
-| 534 | 156987 | Helder Alberto Alves Ventura... | CM Lisboa |
-| 535 | 157129 | Flávio Vítor Esteves Pinto... | CM Lisboa |
-| 536 | 156960 | Pedro Daniel Tinoco Correia Carvalho... | CM Lisboa |
-| 537 | 156970 | Ricardo Jorge Sousa Gonçalves... | CM Lisboa |
-| 538 | 157048 | João Emanuel Bravo Silva... | CD Beja |
-| 539 | 157194 | Nelson Filipe Marcelo Teixeira Moutinho... | CM Lisboa |
-| 540 | 157006 | Sílvio Filipe Camacho Simões... | CR Açores |
-| 541 | 157089 | Daniel Santos Gomes Carmo... | CM Lisboa |
-| 542 | 157038 | Maikel Graça Fangueiro... | CM Lisboa |
-| 543 | 156947 | João André Oliveira Henriques... | CR Madeira |
-| 544 | 157096 | Fábio José Cunha Ribeiro... | CM Lisboa/CM Porto |
-| 545 | 156959 | Marco Daniel Pires Domingos... | CD Faro |
-| 546 | 157012 | Rodrigo Manuel Cardoso Fernandes... | CM Lisboa |
-| 547 | 157147 | Luís António Fernandes Andrade Mendes... | CM Lisboa |
-| 548 | 157030 | Remi Oliveira... | CM Lisboa |
-| 549 | 157029 | Pedro Miguel Santos Coelho... | CM Lisboa |
-| 550 | 157224 | Inês Duarte Martins... | CD Setúbal |
-| 551 | 157188 | Cátia Manuela Torres Loureiro... | CM Lisboa/CD Setúbal a) |
-| 552 | 157070 | Pedro Alexandre Ribeiro Santos... | CM Lisboa |
-| 553 | 157103 | Mário Bernardo Carvalho Canana... | CD Setúbal |
-| 554 | 157231 | Pedro Alexandre Gama Martins... | CM Lisboa/ISCPSI |
-| 555 | 157009 | Miguel Simões Duarte... | CD Faro |
-| 556 | 157216 | Vítor Luís Queridinha Gouveia... | CM Lisboa |
-| 557 | 157116 | Rui Filipe Ferreira Borges... | CM Lisboa/UEP |
-| 558 | 157213 | Flávio José Antunes Martins... | CM Lisboa/UEP |
-| 559 | 157017 | Diogo Manuel Marques Teixeira... | CM Lisboa |
-| 560 | 156976 | Sílvia Daniela Leite Mesquita... | CM Lisboa/DN - GDN |
-| 561 | 157104 | Francisco Bruno Trindade Ferreira Costa... | CM Lisboa |
-| 562 | 157105 | Bruno Barata Domingos... | CM Lisboa |
-| 563 | 156988 | Marco André Falardo Soeiro... | CM Lisboa |
-| 564 | 157061 | Liliana Fátima Mendonça Resendes... | CR Açores |
-| 565 | 157095 | André Henrique Miranda Silva... | CM Lisboa |
-| 566 | 157157 | André Filipe Lourenço Pereira... | CD Faro |
-| 567 | 157052 | Pedro Luís Fernandes Teixeira... | CM Lisboa |
-| 568 | 157178 | Gustavo David Silva... | CD Setúbal |
-| 569 | 156956 | Alexandre Miguel Santos Costa... | CM Lisboa |
-| 570 | 157064 | Pedro Miguel Martins Bernardo... | CM Lisboa |
-| 571 | 157238 | Sandra Maria Teixeira Gomes... | CM Lisboa |
-| 572 | 157205 | Carla Sofia Santos Ramos... | CM Lisboa |
-| 573 | 157187 | André Filipe Gomes Fernandes... | CM Lisboa/UEP |
-| 574 | 157214 | Sérgio Filipe Magalhães Sorte... | CM Lisboa |
-| 575 | 156962 | Gil Manuel Sousa Gonçalves... | CR Açores |
-| 576 | 157108 | António Jorge Mateus Martins... | CM Lisboa/DN - DAE |
-| 577 | 157228 | Cláudio Filipe Gomes Pinto Silva... | CM Lisboa |
-| 578 | 157164 | Pedro Gonçalo Oliveira Lopes... | CM Lisboa |
-| 579 | 156980 | Fábio Daniel Cabaco Santos... | CD Setúbal |
-| 580 | 157040 | Hugo Ricardo Almeida Pereira... | CM Lisboa |
-| 581 | 157114 | Miguel Ângelo Carvalho Estrela... | CM Lisboa |
-| 582 | 157079 | Pedro Miguel Leonardo Ruiz... | CM Lisboa |
-| 583 | 157211 | Carlos Sérgio Lanca Lino... | CD Faro |
-| 584 | 157044 | Tiago Filipe Moreira Costa... | CM Lisboa/UEP |
-| 585 | 157139 | Dmitrii Tverdohlebov... | CD Faro |
-| 586 | 157071 | David Ribeiro Filipe... | CM Lisboa |
-| 587 | 157112 | Maria Yessika Frederico Rodrigues... | CR Madeira |
-| 588 | 157097 | Hugo Sérgio Especiosa Rodrigues... | CM Lisboa |
-| 589 | 156973 | Abílio André Rito Dias... | CM Lisboa/UEP |
-| 590 | 157039 | Ivo Emanuel Gomes Mendes... | CM Lisboa |
-| 591 | 157119 | Miguel Alexandre Pereira... | CM Lisboa |
-| 592 | 157028 | Tiago Miguel Martins Silva... | CM Lisboa |
-| 593 | 157239 | Hugo André Duarte... | CR Açores |
-| 594 | 157086 | Orlando José Sousa Cardoso... | CM Lisboa |
-| 595 | 156997 | Moisés Felipe Mendes Correia... | CM Lisboa |
-| 596 | 157146 | Cátia Filipa Cardoso Silva... | CM Lisboa |
-| 597 | 157176 | Miguel Rui Reis Faustino... | CM Lisboa |
-| 598 | 157200 | David Jorge Gago Rodrigues... | CD Faro |
-| 599 | 157225 | Fábio Costa Rosado... | CD Setúbal |
-| 600 | 157198 | João Paulo Sousa Silva... | CM Lisboa |
-| 601 | 156977 | João António Rocha Melo Cunha... | CM Lisboa |
-| 602 | 157197 | Marco André Teixeira Alves... | CM Lisboa |
-| 603 | 156952 | Moisés Inácio Dias Fournier... | CR Madeira |
-| 604 | 157166 | Tiago José Rocha Gonçalves... | CM Lisboa |
-| 605 | 157057 | Rogério David Vicente Costa... | CD Setúbal |
-| 606 | 157002 | Mauro Borges Rodrigues... | CM Lisboa |
-| 607 | 156990 | Bruno Miguel Martins Garcia... | CD Setúbal |
-| 608 | 157240 | Pedro Manuel Tavares Guerra... | CM Lisboa |
-| 609 | 157005 | Daniel Filipe Silva Almeida... | CM Lisboa |
-| 610 | 157080 | Leonardo Matos Sousa... | CM Lisboa/UEP |
-| 611 | 157215 | Daniel Simões Correia... | CM Lisboa |
-| 612 | 157058 | Daniel Filipe Pinto Ferraz... | CM Lisboa |
-| 613 | 157232 | Jorge Miguel Silva Coelho... | CM Lisboa/UEP |
-| 614 | 157124 | Luís Carlos Rodrigues Santos... | CD Faro a) |
-| 615 | 157115 | Wadney Baptista Araújo... | CM Lisboa |
-| 616 | 156994 | João Pedro Valente Pereira Antunes... | CM Lisboa/UEP |
-| 617 | 157150 | Gonçalo Raimundo Vicente... | CM Lisboa |
-| 618 | 156989 | José Decio Diniz Faria... | CR Madeira a) |
-| 619 | 157191 | Ricardo Jorge Brejo Varela... | CM Lisboa |
-| 620 | 157004 | Neide Isabel Rodrigues Ribeiro... | CM Lisboa |
-| 621 | 157189 | Adjalme Viana Neto Nogueira... | CM Lisboa |
-| 622 | 156982 | João Pedro Passos Pereira... | CD Setúbal |
-| 623 | 157065 | Rui Fernando Moura Lopes... | CM Lisboa |
-| 624 | 156981 | Tiago Manuel Sa Borges Araújo... | CM Lisboa |
-| 625 | 157043 | Daniel Rosa Fernandes... | CM Lisboa |
-| 626 | 157020 | Bruno Emanuel Bernardes Cardoso... | CM Lisboa |
-| 627 | 157110 | Tiago João Fonseca Moura... | CM Lisboa |
-| 628 | 157217 | João Tiago Lourenço Azevedo... | CD Setúbal |
-| 629 | 157173 | Pedro Silas Camacho Silva... | CR Madeira a) |
-| 630 | 157135 | Jorge Daniel Santos Faria... | CM Lisboa |
-| 631 | 157036 | João Manuel Silva Santos... | CD Setúbal |
-| 632 | 157059 | Daniel Lopes Henriques... | CM Lisboa |
-| 633 | 157082 | Rui Daniel Sobral Sousa... | CM Lisboa/IMT |
-| 634 | 157054 | Fábio Filipe Gouveia Andrade... | CM Lisboa |
-| 635 | 157202 | Diogo Filipe Garcia Mateus Ribeiro... | CM Lisboa |
-| 636 | 156953 | Ricardo Manuel Fecha Pereira... | CM Lisboa a) |
-| 637 | 157222 | Fábio André Antunes Simões... | CM Lisboa |
-| 638 | 157182 | João Manuel Silveira Cabral Rodrigues... | CR Açores |
-| 639 | 157106 | Fábio André Monteiro Silva Batista... | CR Açores |
-| 640 | 157037 | Joel Brazão Silva Costa... | CM Lisboa |
-| 641 | 157262 | Mickael Agoga Teles... | CD Setúbal |
-| 642 | 157180 | Pedro Miguel Torres Barroso... | CM Lisboa/UEP |
-| 643 | 156978 | Luís Carlos Portasio Pratas... | CM Lisboa |
-| 644 | 157063 | Rúben Manuel Pereira Silva... | CM Lisboa |
-| 645 | 157011 | Filipe Miguel Bento Lobo... | CD Beja |
-| 646 | 156964 | José Luís Remuge Teixeira... | CM Lisboa |
-| 647 | 157077 | André Mendes Mendonça... | CM Lisboa |
-| 648 | 157109 | Rafael Jesus Monteiro... | CM Lisboa |
-| 649 | 157196 | Luís Filipe Pereira Oliveira... | CM Lisboa |
-| 650 | 157130 | Filipe Miguel Freire Costa... | CM Lisboa |
-| 651 | 157084 | Marco Ferreira Gomes... | CM Lisboa |
-| 652 | 157099 | Tiago Pinheiro Miguel ... | CD Setúbal |
-| 653 | 157021 | Ricardo Gonçalo Cardoso Rodrigues... | CM Lisboa |
-| 654 | 157047 | Sérgio Miguel Custodio Castanho... | CM Lisboa |
-| 655 | 157014 | Carlos Filipe Santos Moura... | CM Lisboa |
-| 656 | 157125 | Leonel José Ferreira Moreira... | CM Lisboa |
-| 657 | 157131 | Miguel Joaquim Carvalho Oliveira... | CD Setúbal |
-| 658 | 156992 | Cláudio Pedro Ferreira Figueiredo... | CM Lisboa/UEP |
-| 659 | 156967 | Helder Manuel Gonçalves Magalhães... | CD Faro |
-| 660 | 157141 | Vítor Manuel Rodrigues Aguiar... | CR Madeira |
-| 661 | 157177 | André Martins Fernandes... | CM Lisboa |
-| 662 | 157085 | Bruno José Barreira Vieira... | CM Lisboa |
-| 663 | 157107 | Hugo André Silva Nogueira... | CM Lisboa |
-| 664 | 157169 | Joel Zeferino Ribeiro Brito... | CM Lisboa |
-| 665 | 157142 | Henrique Ceia Pereira Soares Pinheiro... | CM Lisboa |
-| 666 | 157233 | Hugo Miguel Santos André... | CD Beja |
-| 667 | 157144 | Diogo Miguel Sousa Morgado... | CM Lisboa |
-| 668 | 156972 | Vítor Paulo Silva Las Casas... | CM Lisboa |
-| 669 | 157117 | Bruno Alexandre Coelho Silva... | CM Lisboa |
-| 670 | 157206 | Bruno Manuel Silva Ferreira... | CM Lisboa |
-| 671 | 157076 | Tiago Fernando Silva Almeida... | CD Setúbal/UEP |
-| 672 | 157209 | Ivo André Silva Gouveia... | CM Lisboa a) |
-| 673 | 157032 | José Miguel Ribeiro Lemos Silva... | CD Setúbal |
-| 674 | 157121 | Bruno Miguel Afonso Morais... | CD Beja |
-| 675 | 157111 | Diogo Artur Gomes Vieira... | CM Lisboa |
-| 676 | 157219 | Gonçalo Filipe Lourinho Heleno Lopes... | CM Lisboa |
-| 677 | 156975 | Tiago João Martins Godinho... | CM Lisboa |
-| 678 | 157236 | Marco António Costa Rodrigues... | CM Lisboa |
-| 679 | 156950 | Cristiano Manuel Frias Arruda... | CR Açores |
-| 680 | 156957 | Flávio Alexandre Nascimento Correia... | CD Faro |
-| 681 | 157234 | Samuel Melo Silva... | CM Lisboa |
-| 682 | 157127 | Daniel Augusto Lino... | CM Lisboa |
-| 683 | 157060 | Pedro Miguel Marques Ferreira... | CM Lisboa |
-| 684 | 157001 | António Miguel Cardoso Cruz... | CM Lisboa |
-| 685 | 157167 | Tânia Margarida Santos Pires... | CM Lisboa |
-| 686 | 156995 | André Filipe Pinto Lavado... | CM Lisboa |
-| 687 | 156949 | João Nuno Borges Eira... | CM Lisboa a) |
-| 688 | 157062 | André Ferreira Roseta... | CM Lisboa/UEP |
-| 689 | 157102 | Pedro Miguel Pais Silva... | CM Lisboa |
-| 690 | 157168 | João Paulo Nunes Clemente... | CM Lisboa |
-| 691 | 157013 | Diogo Filipe Lourenço Antunes... | CM Lisboa |
-| 692 | 157190 | João Carlos Fonseca Alexandre... | CM Lisboa |
-| 693 | 156954 | Simão Pedro Duarte Silva... | CM Lisboa |
-| 694 | 157078 | Márcio André Freitas... | CD Faro |
-| 695 | 157175 | João António Nunes Simão... | CM Lisboa |
-| 696 | 157023 | Diogo José Silva Narciso... | CM Lisboa |
-| 697 | 157133 | Rúben Ricardo Gaspar Almeida... | CM Lisboa |
-| 698 | 156966 | Vítor Fernando Alves Almeida... | CD Setúbal |
-| 699 | 157137 | Filipe Miguel Moreira Oliveira... | CM Lisboa |
-| 700 | 157045 | Hugo Filipe Silva Baptista... | CM Lisboa |
-| 701 | 157145 | Filipe Miguel Godinho Gomes... | CM Lisboa |
-| 702 | 156998 | João Alexandre Gomes Pires Angélico... | CM Lisboa |
-| 703 | 156986 | Fábio André Patacas Picado... | CM Lisboa |
-| 704 | 157122 | José Miguel Sousa Coutinho... | CM Lisboa |
-| 705 | 156984 | Fábio Miguel Dias Macarrão... | CD Setúbal |
-| 706 | 157056 | Paulo Jorge Silva Sofia... | CM Lisboa |
-| 707 | 157152 | Vítor Manuel Santos Leite... | CR Açores |
-| 708 | 157156 | Fábio Alexandre Oliveira Rodrigues... | CD Faro |
-| 709 | 157218 | Wilson José Gonçalo Andrade... | CM Lisboa |
-| 710 | 157031 | José Henrique Pereira Zaidi Silva... | CM Lisboa/UEP |
-| 711 | 157055 | Joel Cunha Cardoso... | CM Lisboa |
-| 712 | 157088 | Tiago Manuel Miranda... | CM Lisboa |
-| 713 | 157162 | Luís Miguel Moura Rebelo... | CM Lisboa |
-| 714 | 157159 | Miguel Ângelo Fernandes Ribeiro... | CM Lisboa |
-| 715 | 157149 | Tiago Eduardo Neves Nunes... | CM Lisboa |
-| 716 | 157035 | Daniel Agostinho Silva Pacheco... | CM Lisboa |
-| 717 | 157007 | André António Brasil Costa Silva... | CR Açores |
-| 718 | 157153 | Mário Nuno Faria Teixeira... | CM Lisboa |
-| 719 | 157186 | Rafael Russo Garcia... | CM Lisboa |
-| 720 | 157148 | Francisco João Ricardo Afonso... | CM Lisboa |
-| 721 | 157132 | José Luís Pereira Castro... | CM Lisboa |
-| 722 | 156985 | Nivaldo Filipe Danif Carvalho Abreu... | CM Lisboa/DN - DAE |
-| 723 | 157201 | Tiago Filipe Valariano Piedade Neves... | CM Lisboa |
-| 724 | 157042 | Veaceslav Ghitu... | CM Lisboa |
-| 725 | 157195 | Liliana Raquel Silva Sousa... | CM Lisboa |
-| 726 | 157091 | Diogo Filipe Pessoa Marcelino... | CD Setúbal |
+| 1 | [número] | [nome] | CM Porto |
+| 2 | [número] | [nome] | CM Lisboa |
+| 3 | [número] | [nome] | CM Lisboa |
+| 4 | [número] | [nome] | CM Lisboa |
+| 5 | [número] | [nome] | CM Lisboa |
+| 6 | [número] | [nome] | CM Lisboa/DN - DAE |
+| 7 | [número] | [nome] | CM Porto a) |
+| 8 | [número] | [nome] | CM Porto |
+| 9 | [número] | [nome] | CM Lisboa a) |
+| 10 | [número] | [nome] | CD Leiria |
+| 11 | [número] | [nome] | CM Porto |
+| 12 | [número] | [nome] | CD Setúbal |
+| 13 | [número] | [nome] | CM Lisboa |
+| 14 | [número] | [nome] | CM Porto |
+| 15 | [número] | [nome] | CM Lisboa |
+| 16 | [número] | [nome] | CM Porto |
+| 17 | [número] | [nome] | CM Porto |
+| 18 | [número] | [nome] | CM Lisboa |
+| 19 | [número] | [nome] | CR Açores |
+| 20 | [número] | [nome] | CD Setúbal a) |
+| 21 | [número] | [nome] | CM Porto |
+| 22 | [número] | [nome] | CM Lisboa |
+| 23 | [número] | [nome] | CM Lisboa |
+| 24 | [número] | [nome] | CM Lisboa |
+| 25 | [número] | [nome] | CD Setúbal |
+| 26 | [número] | [nome] | CM Lisboa |
+| 27 | [número] | [nome] | CM Porto/DN - DL |
+| 28 | [número] | [nome] | CM Porto/ISCPSI |
+| 29 | [número] | [nome] | CM Lisboa |
+| 30 | [número] | [nome] | CM Lisboa |
+| 31 | [número] | [nome] | CM Lisboa/ISCPSI |
+| 32 | [número] | [nome] | CM Lisboa/UEP |
+| 33 | [número] | [nome] | CM Lisboa |
+| 34 | [número] | [nome] | CD Setúbal |
+| 35 | [número] | [nome] | CM Lisboa |
+| 36 | [número] | [nome] | CM Porto |
+| 37 | [número] | [nome] | CM Lisboa |
+| 38 | [número] | [nome] | CR Açores |
+| 39 | [número] | [nome] | CR Açores |
+| 40 | [número] | [nome] | CM Lisboa |
+| 41 | [número] | [nome] | CD Braga/UEP |
+| 42 | [número] | [nome] | CD Setúbal |
+| 43 | [número] | [nome] | CD Faro |
+| 44 | [número] | [nome] | CM Lisboa/UEP |
+| 45 | [número] | [nome] | CM Porto |
+| 46 | [número] | [nome] | CM Lisboa/DN - DO |
+| 47 | [número] | [nome] | CM Porto |
+| 48 | [número] | [nome] | CM Lisboa/ISCPSI |
+| 49 | [número] | [nome] | CM Porto |
+| 50 | [número] | [nome] | CM Porto |
+| 51 | [número] | [nome] | CM Lisboa |
+| 52 | [número] | [nome] | CD Faro/UEP |
+| 53 | [número] | [nome] | CD Beja |
+| 54 | [número] | [nome] | CR Açores |
+| 55 | [número] | [nome] | CD Braga/UEP |
+| 56 | [número] | [nome] | CM Lisboa |
+| 57 | [número] | [nome] | CM Porto |
+| 58 | [número] | [nome] | CM Lisboa |
+| 59 | [número] | [nome] | CM Porto |
+| 60 | [número] | [nome] | CM Porto |
+| 61 | [número] | [nome] | CM Porto |
+| 62 | [número] | [nome] | CM Lisboa |
+| 63 | [número] | [nome] | CD Faro |
+| 64 | [número] | [nome] | CR Açores |
+| 65 | [número] | [nome] | CR Madeira |
+| 66 | [número] | [nome] | CD Setúbal/PJ |
+| 67 | [número] | [nome] | CM Porto |
+| 68 | [número] | [nome] | CM Lisboa |
+| 69 | [número] | [nome] | CR Açores |
+| 70 | [número] | [nome] | CM Lisboa |
+| 71 | [número] | [nome] | CM Lisboa/UEP |
+| 72 | [número] | [nome] | CM Porto |
+| 73 | [número] | [nome] | CM Lisboa |
+| 74 | [número] | [nome] | CM Porto |
+| 75 | [número] | [nome] | CR Açores |
+| 76 | [número] | [nome] | CM Porto |
+| 77 | [número] | [nome] | CM Lisboa |
+| 78 | [número] | [nome] | CM Lisboa |
+| 79 | [número] | [nome] | CD Setúbal |
+| 80 | [número] | [nome] | CM Lisboa |
+| 81 | [número] | [nome] | CM Lisboa |
+| 82 | [número] | [nome] | CD Setúbal |
+| 83 | [número] | [nome] | CM Lisboa/DN DIC |
+| 84 | [número] | [nome] | CM Porto |
+| 85 | [número] | [nome] | CM Lisboa a) |
+| 86 | [número] | [nome] | CM Porto |
+| 87 | [número] | [nome] | CM Lisboa |
+| 88 | [número] | [nome] | CM Porto/UEP |
+| 89 | [número] | [nome] | CM Porto/DN - DRH |
+| 90 | [número] | [nome] | CR Madeira/UEP |
+| 91 | [número] | [nome] | CM Lisboa |
+| 92 | [número] | [nome] | CM Porto |
+| 93 | [número] | [nome] | CR Açores |
+| 94 | [número] | [nome] | CM Porto |
+| 95 | [número] | [nome] | CM Lisboa |
+| 96 | [número] | [nome] | CM Lisboa/DN - DAE |
+| 97 | [número] | [nome] | CM Lisboa/ISCPSI |
+| 98 | [número] | [nome] | CM Porto |
+| 99 | [número] | [nome] | CD Setúbal |
+| 100 | [número] | [nome] | CD Portalegre/UEP |
+| 101 | [número] | [nome] | CM Lisboa |
+| 102 | [número] | [nome] | CM Lisboa |
+| 103 | [número] | [nome] | CM Porto |
+| 104 | [número] | [nome] | CD Portalegre |
+| 105 | [número] | [nome] | CM Porto/CD Viana Castelo |
+| 106 | [número] | [nome] | CM Lisboa |
+| 107 | [número] | [nome] | CM Porto |
+| 108 | [número] | [nome] | CM Lisboa |
+| 109 | [número] | [nome] | CM Porto |
+| 110 | [número] | [nome] | CM Lisboa |
+| 111 | [número] | [nome] | CR Açores |
+| 112 | [número] | [nome] | CM Lisboa |
+| 113 | [número] | [nome] | CM Lisboa |
+| 114 | [número] | [nome] | CM Porto |
+| 115 | [número] | [nome] | CM Porto |
+| 116 | [número] | [nome] | CM Lisboa |
+| 117 | [número] | [nome] | CM Lisboa a) |
+| 118 | [número] | [nome] | CD Portalegre/ISCPSI |
+| 119 | [número] | [nome] | CM Porto |
+| 120 | [número] | [nome] | CD Setúbal |
+| 121 | [número] | [nome] | CM Lisboa |
+| 122 | [número] | [nome] | CR Açores |
+| 123 | [número] | [nome] | CM Lisboa |
+| 124 | [número] | [nome] | CM Lisboa |
+| 125 | [número] | [nome] | CR Madeira |
+| 126 | [número] | [nome] | CM Lisboa |
+| 127 | [número] | [nome] | CD Faro |
+| 128 | [número] | [nome] | CM Porto |
+| 129 | [número] | [nome] | CR Madeira |
+| 130 | [número] | [nome] | CM Lisboa |
+| 131 | [número] | [nome] | CM Lisboa |
+| 132 | [número] | [nome] | CM Lisboa/UEP |
+| 133 | [número] | [nome] | CM Lisboa |
+| 134 | [número] | [nome] | CM Porto/UEP |
+| 135 | [número] | [nome] | CM Lisboa a) |
+| 136 | [número] | [nome] | CM Lisboa |
+| 137 | [número] | [nome] | CM Porto |
+| 138 | [número] | [nome] | CM Lisboa |
+| 139 | [número] | [nome] | CM Porto |
+| 140 | [número] | [nome] | CD Portalegre |
+| 141 | [número] | [nome] | CD Faro |
+| 142 | [número] | [nome] | CM Porto/UEP |
+| 143 | [número] | [nome] | CM Lisboa |
+| 144 | [número] | [nome] | CM Lisboa/UEP |
+| 145 | [número] | [nome] | CD Faro |
+| 146 | [número] | [nome] | CM Porto/UEP |
+| 147 | [número] | [nome] | CM Porto |
+| 148 | [número] | [nome] | CM Lisboa/UEP |
+| 149 | [número] | [nome] | CR Açores |
+| 150 | [número] | [nome] | CD Setúbal |
+| 151 | [número] | [nome] | CM Lisboa |
+| 152 | [número] | [nome] | CM Lisboa |
+| 153 | [número] | [nome] | CM Lisboa |
+| 154 | [número] | [nome] | CM Lisboa/ISCPSI |
+| 155 | [número] | [nome] | CM Lisboa |
+| 156 | [número] | [nome] | CM Lisboa |
+| 157 | [número] | [nome] | CM Lisboa |
+| 158 | [número] | [nome] | CM Lisboa - 112COSUL |
+| 159 | [número] | [nome] | CM Lisboa |
+| 160 | [número] | [nome] | CM Lisboa |
+| 161 | [número] | [nome] | CM Lisboa |
+| 162 | [número] | [nome] | CD Setúbal |
+| 163 | [número] | [nome] | CM Lisboa |
+| 164 | [número] | [nome] | CM Lisboa |
+| 165 | [número] | [nome] | CM Lisboa |
+| 166 | [número] | [nome] | CM Lisboa |
+| 167 | [número] | [nome] | CM Lisboa a) |
+| 168 | [número] | [nome] | CR Madeira |
+| 169 | [número] | [nome] | CM Lisboa |
+| 170 | [número] | [nome] | CD Setúbal/UEP |
+| 171 | [número] | [nome] | CM Lisboa |
+| 172 | [número] | [nome] | CM Lisboa/UEP |
+| 173 | [número] | [nome] | CM Lisboa |
+| 174 | [número] | [nome] | CM Lisboa |
+| 175 | [número] | [nome] | CM Lisboa |
+| 176 | [número] | [nome] | CR Madeira |
+| 177 | [número] | [nome] | CD Setúbal |
+| 178 | [número] | [nome] | CD Setúbal |
+| 179 | [número] | [nome] | CM Lisboa |
+| 180 | [número] | [nome] | CM Lisboa |
+| 181 | [número] | [nome] | CM Lisboa |
+| 182 | [número] | [nome] | CD Setúbal |
+| 183 | [número] | [nome] | CM Lisboa/DN - DIC |
+| 184 | [número] | [nome] | CM Lisboa/DN - DIC |
+| 185 | [número] | [nome] | CM Lisboa |
+| 186 | [número] | [nome] | CD Portalegre |
+| 187 | [número] | [nome] | CD Setúbal |
+| 188 | [número] | [nome] | CM Lisboa/EPP |
+| 189 | [número] | [nome] | CM Lisboa a) |
+| 190 | [número] | [nome] | CM Lisboa |
+| 191 | [número] | [nome] | CD Setúbal |
+| 192 | [número] | [nome] | CM Lisboa |
+| 193 | [número] | [nome] | CM Lisboa |
+| 194 | [número] | [nome] | CM Lisboa |
+| 195 | [número] | [nome] | CM Lisboa |
+| 196 | [número] | [nome] | CM Lisboa |
+| 197 | [número] | [nome] | CM Lisboa |
+| 198 | [número] | [nome] | CM Lisboa |
+| 199 | [número] | [nome] | CD Beja/DN - DSP |
+| 200 | [número] | [nome] | CD Setúbal |
+| 201 | [número] | [nome] | CD Setúbal |
+| 202 | [número] | [nome] | CD Setúbal |
+| 203 | [número] | [nome] | CD Setúbal/CM Porto |
+| 204 | [número] | [nome] | CR Madeira |
+| 205 | [número] | [nome] | CR Açores |
+| 206 | [número] | [nome] | CR Madeira |
+| 207 | [número] | [nome] | CD Setúbal |
+| 208 | [número] | [nome] | CM Lisboa |
+| 209 | [número] | [nome] | CM Lisboa |
+| 210 | [número] | [nome] | CM Lisboa |
+| 211 | [número] | [nome] | CM Lisboa/CM Porto |
+| 212 | [número] | [nome] | CM Lisboa |
+| 213 | [número] | [nome] | CM Lisboa |
+| 214 | [número] | [nome] | CM Lisboa |
+| 215 | [número] | [nome] | CM Lisboa |
+| 216 | [número] | [nome] | CD Faro |
+| 217 | [número] | [nome] | CR Açores/UEP |
+| 218 | [número] | [nome] | CM Lisboa |
+| 219 | [número] | [nome] | CM Lisboa/UEP |
+| 220 | [número] | [nome] | CR Açores a) |
+| 221 | [número] | [nome] | CM Porto/UEP |
+| 222 | [número] | [nome] | CM Lisboa |
+| 223 | [número] | [nome] | CM Lisboa |
+| 224 | [número] | [nome] | CD Portalegre |
+| 225 | [número] | [nome] | CM Lisboa |
+| 226 | [número] | [nome] | CD Setúbal/DN - GIRP |
+| 227 | [número] | [nome] | CM Lisboa |
+| 228 | [número] | [nome] | CR Açores a) |
+| 229 | [número] | [nome] | CM Lisboa |
+| 230 | [número] | [nome] | CM Lisboa |
+| 231 | [número] | [nome] | CD Setúbal |
+| 232 | [número] | [nome] | CM Lisboa |
+| 233 | [número] | [nome] | CM Lisboa |
+| 234 | [número] | [nome] | CM Lisboa |
+| 235 | [número] | [nome] | CM Lisboa |
+| 236 | [número] | [nome] | CM Lisboa a) |
+| 237 | [número] | [nome] | CM Lisboa |
+| 238 | [número] | [nome] | CM Lisboa/UEP |
+| 239 | [número] | [nome] | CM Lisboa |
+| 240 | [número] | [nome] | CM Lisboa |
+| 241 | [número] | [nome] | CM Lisboa |
+| 242 | [número] | [nome] | CR Açores |
+| 243 | [número] | [nome] | CM Lisboa |
+| 244 | [número] | [nome] | CM Lisboa |
+| 245 | [número] | [nome] | CM Lisboa/UEP |
+| 246 | [número] | [nome] | CM Lisboa a) |
+| 247 | [número] | [nome] | CM Lisboa/UEP |
+| 248 | [número] | [nome] | CD Setúbal |
+| 249 | [número] | [nome] | CM Lisboa |
+| 250 | [número] | [nome] | CM Lisboa |
+| 251 | [número] | [nome] | CD Portalegre |
+| 252 | [número] | [nome] | CM Lisboa |
+| 253 | [número] | [nome] | CM Lisboa |
+| 254 | [número] | [nome] | CM Lisboa |
+| 255 | [número] | [nome] | CD Setúbal |
+| 256 | [número] | [nome] | CD Beja |
+| 257 | [número] | [nome] | CM Lisboa |
+| 258 | [número] | [nome] | CM Lisboa |
+| 259 | [número] | [nome] | CM Lisboa/UEP |
+| 260 | [número] | [nome] | CR Açores |
+| 261 | [número] | [nome] | CD Setúbal |
+| 262 | [número] | [nome] | CM Lisboa |
+| 263 | [número] | [nome] | CM Lisboa |
+| 264 | [número] | [nome] | CM Lisboa/DN - INSP. |
+| 265 | [número] | [nome] | CM Porto |
+| 266 | [número] | [nome] | CM Lisboa |
+| 267 | [número] | [nome] | CR Açores |
+| 268 | [número] | [nome] | CM Lisboa |
+| 269 | [número] | [nome] | CM Lisboa |
+| 270 | [número] | [nome] | CM Lisboa |
+| 271 | [número] | [nome] | CD Faro |
+| 272 | [número] | [nome] | CR Açores |
+| 273 | [número] | [nome] | CM Lisboa |
+| 274 | [número] | [nome] | CM Lisboa |
+| 275 | [número] | [nome] | CD Setúbal |
+| 276 | [número] | [nome] | CM Lisboa |
+| 277 | [número] | [nome] | CD Portalegre |
+| 278 | [número] | [nome] | CM Lisboa/CD Bragança |
+| 279 | [número] | [nome] | CM Lisboa/UEP |
+| 280 | [número] | [nome] | CD Setúbal |
+| 281 | [número] | [nome] | CD Setúbal |
+| 282 | [número] | [nome] | CM Lisboa |
+| 283 | [número] | [nome] | CM Lisboa |
+| 284 | [número] | [nome] | CD Setúbal |
+| 285 | [número] | [nome] | CM Lisboa |
+| 286 | [número] | [nome] | CM Lisboa |
+| 287 | [número] | [nome] | CM Lisboa |
+| 288 | [número] | [nome] | CM Lisboa |
+| 289 | [número] | [nome] | CD Beja |
+| 290 | [número] | [nome] | CM Lisboa |
+| 291 | [número] | [nome] | CM Lisboa |
+| 292 | [número] | [nome] | CD Setúbal |
+| 293 | [número] | [nome] | CD Setúbal |
+| 294 | [número] | [nome] | CM Lisboa |
+| 295 | [número] | [nome] | CM Lisboa |
+| 296 | [número] | [nome] | CM Lisboa |
+| 297 | [número] | [nome] | CM Lisboa |
+| 298 | [número] | [nome] | CD Setúbal |
+| 299 | [número] | [nome] | CM Lisboa |
+| 300 | [número] | [nome] | CD Faro/UEP |
+| 301 | [número] | [nome] | CM Lisboa |
+| 302 | [número] | [nome] | CM Lisboa |
+| 303 | [número] | [nome] | CM Lisboa |
+| 304 | [número] | [nome] | CM Lisboa |
+| 305 | [número] | [nome] | CD Beja |
+| 306 | [número] | [nome] | CM Lisboa |
+| 307 | [número] | [nome] | CM Lisboa |
+| 308 | [número] | [nome] | CM Lisboa |
+| 309 | [número] | [nome] | CM Lisboa |
+| 310 | [número] | [nome] | CM Lisboa |
+| 311 | [número] | [nome] | CM Lisboa |
+| 312 | [número] | [nome] | CM Lisboa |
+| 313 | [número] | [nome] | CM Lisboa |
+| 314 | [número] | [nome] | CD Faro |
+| 315 | [número] | [nome] | CM Lisboa |
+| 316 | [número] | [nome] | CM Lisboa |
+| 317 | [número] | [nome] | CD Setúbal |
+| 318 | [número] | [nome] | CM Lisboa |
+| 319 | [número] | [nome] | CD Setúbal |
+| 320 | [número] | [nome] | CM Lisboa |
+| 321 | [número] | [nome] | CM Lisboa a) |
+| 322 | [número] | [nome] | CR Madeira |
+| 323 | [número] | [nome] | CM Lisboa |
+| 324 | [número] | [nome] | CM Lisboa |
+| 325 | [número] | [nome] | CM Lisboa |
+| 326 | [número] | [nome] | CR Açores |
+| 327 | [número] | [nome] | CR Açores |
+| 328 | [número] | [nome] | CM Lisboa/EPP |
+| 329 | [número] | [nome] | CM Lisboa |
+| 330 | [número] | [nome] | CM Lisboa |
+| 331 | [número] | [nome] | CM Lisboa |
+| 332 | [número] | [nome] | CR Madeira |
+| 333 | [número] | [nome] | CM Lisboa |
+| 334 | [número] | [nome] | CR Madeira |
+| 335 | [número] | [nome] | CD Faro/UEP |
+| 336 | [número] | [nome] | CM Lisboa a) |
+| 337 | [número] | [nome] | CM Lisboa |
+| 338 | [número] | [nome] | CR Madeira a) |
+| 339 | [número] | [nome] | CM Lisboa/DN - DSAD |
+| 340 | [número] | [nome] | CM Lisboa |
+| 341 | [número] | [nome] | CM Lisboa/UEP |
+| 342 | [número] | [nome] | CM Lisboa a) |
+| 343 | [número] | [nome] | CM Lisboa |
+| 344 | [número] | [nome] | CR Açores |
+| 345 | [número] | [nome] | CM Lisboa |
+| 346 | [número] | [nome] | CR Madeira |
+| 347 | [número] | [nome] | CM Lisboa |
+| 348 | [número] | [nome] | CM Lisboa |
+| 349 | [número] | [nome] | CM Lisboa |
+| 350 | [número] | [nome] | CM Lisboa a) |
+| 351 | [número] | [nome] | CD Setúbal |
+| 352 | [número] | [nome] | CD Portalegre/DN - DL |
+| 353 | [número] | [nome] | CM Lisboa |
+| 354 | [número] | [nome] | CM Lisboa |
+| 355 | [número] | [nome] | CM Lisboa |
+| 356 | [número] | [nome] | CM Lisboa/DN - DIC |
+| 357 | [número] | [nome] | CM Lisboa |
+| 358 | [número] | [nome] | CM Lisboa |
+| 359 | [número] | [nome] | CR Açores |
+| 360 | [número] | [nome] | CR Açores |
+| 361 | [número] | [nome] | CM Lisboa |
+| 362 | [número] | [nome] | CM Lisboa |
+| 363 | [número] | [nome] | CM Lisboa |
+| 364 | [número] | [nome] | CD Portalegre |
+| 365 | [número] | [nome] | CM Lisboa |
+| 366 | [número] | [nome] | CM Lisboa |
+| 367 | [número] | [nome] | CM Lisboa |
+| 368 | [número] | [nome] | CM Lisboa |
+| 369 | [número] | [nome] | CD Setúbal |
+| 370 | [número] | [nome] | CM Lisboa/UEP |
+| 371 | [número] | [nome] | CM Lisboa |
+| 372 | [número] | [nome] | CM Lisboa |
+| 373 | [número] | [nome] | CD Setúbal |
+| 374 | [número] | [nome] | CM Lisboa |
+| 375 | [número] | [nome] | CM Lisboa |
+| 376 | [número] | [nome] | CM Lisboa |
+| 377 | [número] | [nome] | CM Lisboa |
+| 378 | [número] | [nome] | CM Lisboa |
+| 379 | [número] | [nome] | CM Lisboa/UEP |
+| 380 | [número] | [nome] | CD Portalegre |
+| 381 | [número] | [nome] | CM Lisboa |
+| 382 | [número] | [nome] | CM Lisboa |
+| 383 | [número] | [nome] | CD Portalegre |
+| 384 | [número] | [nome] | CM Lisboa |
+| 385 | [número] | [nome] | CM Lisboa |
+| 386 | [número] | [nome] | CM Lisboa |
+| 387 | [número] | [nome] | CR Madeira a) |
+| 388 | [número] | [nome] | CD Beja |
+| 389 | [número] | [nome] | CM Lisboa |
+| 390 | [número] | [nome] | CM Lisboa |
+| 391 | [número] | [nome] | CD Setúbal |
+| 392 | [número] | [nome] | CD Setúbal/UEP |
+| 393 | [número] | [nome] | CD Setúbal |
+| 394 | [número] | [nome] | CM Lisboa |
+| 395 | [número] | [nome] | CM Lisboa |
+| 396 | [número] | [nome] | CD Setúbal |
+| 397 | [número] | [nome] | CD Beja |
+| 398 | [número] | [nome] | CR Açores |
+| 399 | [número] | [nome] | CD Setúbal |
+| 400 | [número] | [nome] | CM Lisboa |
+| 401 | [número] | [nome] | CM Lisboa |
+| 402 | [número] | [nome] | CR Açores |
+| 403 | [número] | [nome] | CM Lisboa a) |
+| 404 | [número] | [nome] | CM Lisboa |
+| 405 | [número] | [nome] | CM Lisboa/UEP |
+| 406 | [número] | [nome] | CM Lisboa |
+| 407 | [número] | [nome] | CM Lisboa |
+| 408 | [número] | [nome] | CR Madeira |
+| 409 | [número] | [nome] | CM Lisboa |
+| 410 | [número] | [nome] | CD Setúbal |
+| 411 | [número] | [nome] | CM Lisboa |
+| 412 | [número] | [nome] | CM Lisboa |
+| 413 | [número] | [nome] | CM Lisboa |
+| 414 | [número] | [nome] | CM Lisboa |
+| 415 | [número] | [nome] | CM Lisboa |
+| 416 | [número] | [nome] | CM Lisboa - 112COSUL |
+| 417 | [número] | [nome] | CM Lisboa |
+| 418 | [número] | [nome] | CR Açores |
+| 419 | [número] | [nome] | CM Lisboa |
+| 420 | [número] | [nome] | CM Lisboa/CD VISEU |
+| 421 | [número] | [nome] | CD Faro |
+| 422 | [número] | [nome] | CD Portalegre/DN - DL |
+| 423 | [número] | [nome] | CM Lisboa |
+| 424 | [número] | [nome] | CR Madeira |
+| 425 | [número] | [nome] | CM Porto/CD Braga |
+| 426 | [número] | [nome] | CM Lisboa |
+| 427 | [número] | [nome] | CD Faro |
+| 428 | [número] | [nome] | CD Setúbal |
+| 429 | [número] | [nome] | CD Setúbal a) |
+| 430 | [número] | [nome] | CD Setúbal/DN - DRH |
+| 431 | [número] | [nome] | CM Lisboa/EPP |
+| 432 | [número] | [nome] | CD Faro |
+| 433 | [número] | [nome] | CM Porto |
+| 434 | [número] | [nome] | CM Lisboa |
+| 435 | [número] | [nome] | CM Lisboa |
+| 436 | [número] | [nome] | CD Setúbal |
+| 437 | [número] | [nome] | CM Lisboa |
+| 438 | [número] | [nome] | CM Lisboa/DN - DIP |
+| 439 | [número] | [nome] | CR Madeira/UEP |
+| 440 | [número] | [nome] | CR Açores |
+| 441 | [número] | [nome] | CR Açores |
+| 442 | [número] | [nome] | CD Setúbal/UEP |
+| 443 | [número] | [nome] | CM Lisboa |
+| 444 | [número] | [nome] | CM Lisboa/DN - DO |
+| 445 | [número] | [nome] | CM Lisboa |
+| 446 | [número] | [nome] | CM Lisboa/UEP |
+| 447 | [número] | [nome] | CM Lisboa |
+| 448 | [número] | [nome] | CM Lisboa/DN - DAE |
+| 449 | [número] | [nome] | CM Lisboa/CD Viana Castelo |
+| 450 | [número] | [nome] | CD Castelo Branco/UEP |
+| 451 | [número] | [nome] | CM Porto |
+| 452 | [número] | [nome] | CD Beja |
+| 453 | [número] | [nome] | CM Lisboa/CM Porto |
+| 454 | [número] | [nome] | CD Setúbal a) |
+| 455 | [número] | [nome] | CM Porto |
+| 456 | [número] | [nome] | CD Faro/UEP |
+| 457 | [número] | [nome] | CD Faro |
+| 458 | [número] | [nome] | CD Faro |
+| 459 | [número] | [nome] | CM Lisboa |
+| 460 | [número] | [nome] | CD Faro/UEP |
+| 461 | [número] | [nome] | CM Lisboa |
+| 462 | [número] | [nome] | CM Lisboa |
+| 463 | [número] | [nome] | CM Lisboa |
+| 464 | [número] | [nome] | CM Lisboa |
+| 465 | [número] | [nome] | CD Setúbal |
+| 466 | [número] | [nome] | CD Faro/CD Viana Castelo |
+| 467 | [número] | [nome] | CM Lisboa/UEP |
+| 468 | [número] | [nome] | CM Lisboa |
+| 469 | [número] | [nome] | CM Porto |
+| 470 | [número] | [nome] | CM Lisboa |
+| 471 | [número] | [nome] | CM Lisboa |
+| 472 | [número] | [nome] | CD Portalegre |
+| 473 | [número] | [nome] | CM Lisboa |
+| 474 | [número] | [nome] | CM Lisboa |
+| 475 | [número] | [nome] | CM Lisboa a) |
+| 476 | [número] | [nome] | CD Setúbal a) |
+| 477 | [número] | [nome] | CD Setúbal |
+| 478 | [número] | [nome] | CM Porto |
+| 479 | [número] | [nome] | CM Lisboa/DN - DRH |
+| 480 | [número] | [nome] | CM Porto |
+| 481 | [número] | [nome] | CR Madeira |
+| 482 | [número] | [nome] | CM Lisboa/PJ |
+| 483 | [número] | [nome] | CD Faro |
+| 484 | [número] | [nome] | CM Lisboa |
+| 485 | [número] | [nome] | CM Lisboa/DN - DIC |
+| 486 | [número] | [nome] | CM Lisboa |
+| 487 | [número] | [nome] | CM Lisboa |
+| 488 | [número] | [nome] | CM Lisboa/PJ |
+| 489 | [número] | [nome] | CD Faro/UEP |
+| 490 | [número] | [nome] | CM Lisboa |
+| 491 | [número] | [nome] | CM Lisboa |
+| 492 | [número] | [nome] | CM Lisboa/DN - DSP |
+| 493 | [número] | [nome] | CM Lisboa |
+| 494 | [número] | [nome] | CM Lisboa |
+| 495 | [número] | [nome] | CR Madeira |
+| 496 | [número] | [nome] | CM Lisboa |
+| 497 | [número] | [nome] | CM Lisboa |
+| 498 | [número] | [nome] | CM Lisboa |
+| 499 | [número] | [nome] | CM Lisboa |
+| 500 | [número] | [nome] | CM Lisboa |
+| 501 | [número] | [nome] | CM Lisboa |
+| 502 | [número] | [nome] | CM Lisboa |
+| 503 | [número] | [nome] | CM Lisboa |
+| 504 | [número] | [nome] | CM Lisboa |
+| 505 | [número] | [nome] | CD Setúbal |
+| 506 | [número] | [nome] | CM Lisboa |
+| 507 | [número] | [nome] | CR Açores a) |
+| 508 | [número] | [nome] | CM Lisboa |
+| 509 | [número] | [nome] | CM Lisboa |
+| 510 | [número] | [nome] | CM Lisboa |
+| 511 | [número] | [nome] | CM Lisboa |
+| 512 | [número] | [nome] | CM Lisboa |
+| 513 | [número] | [nome] | CM Lisboa |
+| 514 | [número] | [nome] | CM Lisboa |
+| 515 | [número] | [nome] | CM Lisboa |
+| 516 | [número] | [nome] | CD Faro |
+| 517 | [número] | [nome] | CM Lisboa/UEP |
+| 518 | [número] | [nome] | CM Lisboa |
+| 519 | [número] | [nome] | CD Beja |
+| 520 | [número] | [nome] | CD Faro |
+| 521 | [número] | [nome] | CM Lisboa/DN - DAE |
+| 522 | [número] | [nome] | CR Madeira |
+| 523 | [número] | [nome] | CM Lisboa |
+| 524 | [número] | [nome] | CM Lisboa a) |
+| 525 | [número] | [nome] | CD Setúbal |
+| 526 | [número] | [nome] | CM Lisboa |
+| 527 | [número] | [nome] | CM Lisboa |
+| 528 | [número] | [nome] | CM Lisboa |
+| 529 | [número] | [nome] | CM Lisboa |
+| 530 | [número] | [nome] | CM Lisboa |
+| 531 | [número] | [nome] | CM Lisboa |
+| 532 | [número] | [nome] | CM Lisboa/ISCPSI |
+| 533 | [número] | [nome] | CD Setúbal |
+| 534 | [número] | [nome] | CM Lisboa |
+| 535 | [número] | [nome] | CM Lisboa |
+| 536 | [número] | [nome] | CM Lisboa |
+| 537 | [número] | [nome] | CM Lisboa |
+| 538 | [número] | [nome] | CD Beja |
+| 539 | [número] | [nome] | CM Lisboa |
+| 540 | [número] | [nome] | CR Açores |
+| 541 | [número] | [nome] | CM Lisboa |
+| 542 | [número] | [nome] | CM Lisboa |
+| 543 | [número] | [nome] | CR Madeira |
+| 544 | [número] | [nome] | CM Lisboa/CM Porto |
+| 545 | [número] | [nome] | CD Faro |
+| 546 | [número] | [nome] | CM Lisboa |
+| 547 | [número] | [nome] | CM Lisboa |
+| 548 | [número] | [nome] | CM Lisboa |
+| 549 | [número] | [nome] | CM Lisboa |
+| 550 | [número] | [nome] | CD Setúbal |
+| 551 | [número] | [nome] | CM Lisboa/CD Setúbal a) |
+| 552 | [número] | [nome] | CM Lisboa |
+| 553 | [número] | [nome] | CD Setúbal |
+| 554 | [número] | [nome] | CM Lisboa/ISCPSI |
+| 555 | [número] | [nome] | CD Faro |
+| 556 | [número] | [nome] | CM Lisboa |
+| 557 | [número] | [nome] | CM Lisboa/UEP |
+| 558 | [número] | [nome] | CM Lisboa/UEP |
+| 559 | [número] | [nome] | CM Lisboa |
+| 560 | [número] | [nome] | CM Lisboa/DN - GDN |
+| 561 | [número] | [nome] | CM Lisboa |
+| 562 | [número] | [nome] | CM Lisboa |
+| 563 | [número] | [nome] | CM Lisboa |
+| 564 | [número] | [nome] | CR Açores |
+| 565 | [número] | [nome] | CM Lisboa |
+| 566 | [número] | [nome] | CD Faro |
+| 567 | [número] | [nome] | CM Lisboa |
+| 568 | [número] | [nome] | CD Setúbal |
+| 569 | [número] | [nome] | CM Lisboa |
+| 570 | [número] | [nome] | CM Lisboa |
+| 571 | [número] | [nome] | CM Lisboa |
+| 572 | [número] | [nome] | CM Lisboa |
+| 573 | [número] | [nome] | CM Lisboa/UEP |
+| 574 | [número] | [nome] | CM Lisboa |
+| 575 | [número] | [nome] | CR Açores |
+| 576 | [número] | [nome] | CM Lisboa/DN - DAE |
+| 577 | [número] | [nome] | CM Lisboa |
+| 578 | [número] | [nome] | CM Lisboa |
+| 579 | [número] | [nome] | CD Setúbal |
+| 580 | [número] | [nome] | CM Lisboa |
+| 581 | [número] | [nome] | CM Lisboa |
+| 582 | [número] | [nome] | CM Lisboa |
+| 583 | [número] | [nome] | CD Faro |
+| 584 | [número] | [nome] | CM Lisboa/UEP |
+| 585 | [número] | [nome] | CD Faro |
+| 586 | [número] | [nome] | CM Lisboa |
+| 587 | [número] | [nome] | CR Madeira |
+| 588 | [número] | [nome] | CM Lisboa |
+| 589 | [número] | [nome] | CM Lisboa/UEP |
+| 590 | [número] | [nome] | CM Lisboa |
+| 591 | [número] | [nome] | CM Lisboa |
+| 592 | [número] | [nome] | CM Lisboa |
+| 593 | [número] | [nome] | CR Açores |
+| 594 | [número] | [nome] | CM Lisboa |
+| 595 | [número] | [nome] | CM Lisboa |
+| 596 | [número] | [nome] | CM Lisboa |
+| 597 | [número] | [nome] | CM Lisboa |
+| 598 | [número] | [nome] | CD Faro |
+| 599 | [número] | [nome] | CD Setúbal |
+| 600 | [número] | [nome] | CM Lisboa |
+| 601 | [número] | [nome] | CM Lisboa |
+| 602 | [número] | [nome] | CM Lisboa |
+| 603 | [número] | [nome] | CR Madeira |
+| 604 | [número] | [nome] | CM Lisboa |
+| 605 | [número] | [nome] | CD Setúbal |
+| 606 | [número] | [nome] | CM Lisboa |
+| 607 | [número] | [nome] | CD Setúbal |
+| 608 | [número] | [nome] | CM Lisboa |
+| 609 | [número] | [nome] | CM Lisboa |
+| 610 | [número] | [nome] | CM Lisboa/UEP |
+| 611 | [número] | [nome] | CM Lisboa |
+| 612 | [número] | [nome] | CM Lisboa |
+| 613 | [número] | [nome] | CM Lisboa/UEP |
+| 614 | [número] | [nome] | CD Faro a) |
+| 615 | [número] | [nome] | CM Lisboa |
+| 616 | [número] | [nome] | CM Lisboa/UEP |
+| 617 | [número] | [nome] | CM Lisboa |
+| 618 | [número] | [nome] | CR Madeira a) |
+| 619 | [número] | [nome] | CM Lisboa |
+| 620 | [número] | [nome] | CM Lisboa |
+| 621 | [número] | [nome] | CM Lisboa |
+| 622 | [número] | [nome] | CD Setúbal |
+| 623 | [número] | [nome] | CM Lisboa |
+| 624 | [número] | [nome] | CM Lisboa |
+| 625 | [número] | [nome] | CM Lisboa |
+| 626 | [número] | [nome] | CM Lisboa |
+| 627 | [número] | [nome] | CM Lisboa |
+| 628 | [número] | [nome] | CD Setúbal |
+| 629 | [número] | [nome] | CR Madeira a) |
+| 630 | [número] | [nome] | CM Lisboa |
+| 631 | [número] | [nome] | CD Setúbal |
+| 632 | [número] | [nome] | CM Lisboa |
+| 633 | [número] | [nome] | CM Lisboa/IMT |
+| 634 | [número] | [nome] | CM Lisboa |
+| 635 | [número] | [nome] | CM Lisboa |
+| 636 | [número] | [nome] | CM Lisboa a) |
+| 637 | [número] | [nome] | CM Lisboa |
+| 638 | [número] | [nome] | CR Açores |
+| 639 | [número] | [nome] | CR Açores |
+| 640 | [número] | [nome] | CM Lisboa |
+| 641 | [número] | [nome] | CD Setúbal |
+| 642 | [número] | [nome] | CM Lisboa/UEP |
+| 643 | [número] | [nome] | CM Lisboa |
+| 644 | [número] | [nome] | CM Lisboa |
+| 645 | [número] | [nome] | CD Beja |
+| 646 | [número] | [nome] | CM Lisboa |
+| 647 | [número] | [nome] | CM Lisboa |
+| 648 | [número] | [nome] | CM Lisboa |
+| 649 | [número] | [nome] | CM Lisboa |
+| 650 | [número] | [nome] | CM Lisboa |
+| 651 | [número] | [nome] | CM Lisboa |
+| 652 | [número] | [nome] | CD Setúbal |
+| 653 | [número] | [nome] | CM Lisboa |
+| 654 | [número] | [nome] | CM Lisboa |
+| 655 | [número] | [nome] | CM Lisboa |
+| 656 | [número] | [nome] | CM Lisboa |
+| 657 | [número] | [nome] | CD Setúbal |
+| 658 | [número] | [nome] | CM Lisboa/UEP |
+| 659 | [número] | [nome] | CD Faro |
+| 660 | [número] | [nome] | CR Madeira |
+| 661 | [número] | [nome] | CM Lisboa |
+| 662 | [número] | [nome] | CM Lisboa |
+| 663 | [número] | [nome] | CM Lisboa |
+| 664 | [número] | [nome] | CM Lisboa |
+| 665 | [número] | [nome] | CM Lisboa |
+| 666 | [número] | [nome] | CD Beja |
+| 667 | [número] | [nome] | CM Lisboa |
+| 668 | [número] | [nome] | CM Lisboa |
+| 669 | [número] | [nome] | CM Lisboa |
+| 670 | [número] | [nome] | CM Lisboa |
+| 671 | [número] | [nome] | CD Setúbal/UEP |
+| 672 | [número] | [nome] | CM Lisboa a) |
+| 673 | [número] | [nome] | CD Setúbal |
+| 674 | [número] | [nome] | CD Beja |
+| 675 | [número] | [nome] | CM Lisboa |
+| 676 | [número] | [nome] | CM Lisboa |
+| 677 | [número] | [nome] | CM Lisboa |
+| 678 | [número] | [nome] | CM Lisboa |
+| 679 | [número] | [nome] | CR Açores |
+| 680 | [número] | [nome] | CD Faro |
+| 681 | [número] | [nome] | CM Lisboa |
+| 682 | [número] | [nome] | CM Lisboa |
+| 683 | [número] | [nome] | CM Lisboa |
+| 684 | [número] | [nome] | CM Lisboa |
+| 685 | [número] | [nome] | CM Lisboa |
+| 686 | [número] | [nome] | CM Lisboa |
+| 687 | [número] | [nome] | CM Lisboa a) |
+| 688 | [número] | [nome] | CM Lisboa/UEP |
+| 689 | [número] | [nome] | CM Lisboa |
+| 690 | [número] | [nome] | CM Lisboa |
+| 691 | [número] | [nome] | CM Lisboa |
+| 692 | [número] | [nome] | CM Lisboa |
+| 693 | [número] | [nome] | CM Lisboa |
+| 694 | [número] | [nome] | CD Faro |
+| 695 | [número] | [nome] | CM Lisboa |
+| 696 | [número] | [nome] | CM Lisboa |
+| 697 | [número] | [nome] | CM Lisboa |
+| 698 | [número] | [nome] | CD Setúbal |
+| 699 | [número] | [nome] | CM Lisboa |
+| 700 | [número] | [nome] | CM Lisboa |
+| 701 | [número] | [nome] | CM Lisboa |
+| 702 | [número] | [nome] | CM Lisboa |
+| 703 | [número] | [nome] | CM Lisboa |
+| 704 | [número] | [nome] | CM Lisboa |
+| 705 | [número] | [nome] | CD Setúbal |
+| 706 | [número] | [nome] | CM Lisboa |
+| 707 | [número] | [nome] | CR Açores |
+| 708 | [número] | [nome] | CD Faro |
+| 709 | [número] | [nome] | CM Lisboa |
+| 710 | [número] | [nome] | CM Lisboa/UEP |
+| 711 | [número] | [nome] | CM Lisboa |
+| 712 | [número] | [nome] | CM Lisboa |
+| 713 | [número] | [nome] | CM Lisboa |
+| 714 | [número] | [nome] | CM Lisboa |
+| 715 | [número] | [nome] | CM Lisboa |
+| 716 | [número] | [nome] | CM Lisboa |
+| 717 | [número] | [nome] | CR Açores |
+| 718 | [número] | [nome] | CM Lisboa |
+| 719 | [número] | [nome] | CM Lisboa |
+| 720 | [número] | [nome] | CM Lisboa |
+| 721 | [número] | [nome] | CM Lisboa |
+| 722 | [número] | [nome] | CM Lisboa/DN - DAE |
+| 723 | [número] | [nome] | CM Lisboa |
+| 724 | [número] | [nome] | CM Lisboa |
+| 725 | [número] | [nome] | CM Lisboa |
+| 726 | [número] | [nome] | CD Setúbal |
 
 a) A promoção encontra-se suspensa, por força do disposto no n.º 1 do artigo 75.º do Estatuto Disciplinar da PSP, aprovado pela Lei n.º 37/2019, de 30 de maio.
 

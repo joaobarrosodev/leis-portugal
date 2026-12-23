@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1080168118:por
 title: Deliberação n.º 398/2026
 short_title: null
-summary: Delega na diretora do Serviço de Produção, Alexandra Ferreira, e nos gestores de produção, Alexandra Marques, Alexandre
-  Marques, Ana Sofia Assunção, Ana Morão, Nuno Arraiolos, Teresa Nunes, Vilagelim Ribeiro, Patrícia Martins e Carlos Afonso
-  Henriques, os poderes para a prática dos atos vertidos na deliberação.
+summary: Delega na diretora do Serviço de Produção, [nome], e nos gestores de produção, [nome], [nome], [nome], [nome], [nome],
+  [nome], [nome], [nome], os poderes para a prática dos atos vertidos na deliberação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +97,7 @@ validation:
 
 # Deliberação n.º 398/2026
 
-1 - Em reunião de 26 de fevereiro de 2026, o Conselho de Administração da Unidade Local de Saúde de Amadora/Sintra, E. P. E., nomeado por [Resolução do Conselho de Ministros n.º 32/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/32-2026-1057506182), de 23 de fevereiro, delibera, ao abrigo do disposto nos artigos 44.º e 46.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, do n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, delegar na Diretora do Serviço de Produção, Alexandra Ferreira, e nos gestores de produção, Alexandra Marques, Alexandre Marques, Ana Sofia Assunção, Ana Morão, Nuno Arraiolos, Teresa Nunes, Vilagelim Ribeiro, Patrícia Martins e Carlos Afonso Henriques, os poderes para a prática dos seguintes atos:
+1 - Em reunião de 26 de fevereiro de 2026, o Conselho de Administração da Unidade Local de Saúde de Amadora/Sintra, E. P. E., nomeado por [Resolução do Conselho de Ministros n.º 32/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/32-2026-1057506182), de 23 de fevereiro, delibera, ao abrigo do disposto nos artigos 44.º e 46.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, do n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, delegar na Diretora do Serviço de Produção, [nome], e nos gestores de produção, [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], os poderes para a prática dos seguintes atos:
 
 a) Autorizar e outorgar termos de responsabilidade que respeitem ao transporte de doentes da Unidade Local de Saúde Amadora/Sintra (ULSASI) para outras unidades de saúde, com vista à realização de meios complementares de diagnóstico e terapêutica (MCDT);
 

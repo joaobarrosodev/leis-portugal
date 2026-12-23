@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2575153:por
 title: Deliberação n.º 1828/2007
 short_title: null
-summary: Autoriza o pedido de licença sem vencimento do assistente graduado de ginecologia/obstetrícia Dr. Joaquim José Gervásio
-  da Silva
+summary: Autoriza o pedido de licença sem vencimento do assistente graduado de ginecologia/obstetrícia Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

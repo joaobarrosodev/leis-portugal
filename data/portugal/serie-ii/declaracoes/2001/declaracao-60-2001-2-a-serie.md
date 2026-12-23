@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Declaração n.º 60/2001 (2.ª série). - Torna-se público que, por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 1 de Fevereiro de 2001, foram os clínicos abaixo identificados abatidos à lista de classificação final do concurso externo de provimento para o preenchimento de cinco lugares vagos de assistente da carreira médica de saúde pública, publicado no Diário da República, 2.ª série, n.º 206, de 3 de Setembro de 1999, por terem desistido do provimento:
 
-2.º classificado - José Nunes Martins.
+2.º classificado - [nome].
 
-3.º classificado - Maria Margarida Saudade e Silva.
+3.º classificado - [nome].
 
-4.º classificado - José Guilherme de Carvalho Mucha.
+4.º classificado - [nome].
 
-5.º classificado - Maria de Fátima Neto Almeida Rebelo.
+5.º classificado - [nome].
 
-6.º classificado - Joaquim Toro Lopez.
+6.º classificado - [nome].
 
 5 de Fevereiro de 2001. - A Presidente do Conselho de Administração, Manuela Lima.

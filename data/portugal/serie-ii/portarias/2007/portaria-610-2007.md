@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Portaria n.º 610/2007
 
-Tendo sido presente à Comissão do Domínio Público Marítimo um processo de delimitação do domínio público marítimo com um prédio rústico, situado no Carapacho, freguesia da Luz, concelho de Santa Cruz da Graciosa, ilha Graciosa, que Durvalino Filipe Lima da Silva diz pertencer-lhe, e sendo aquela Comissão de parecer favorável, importa agora nomear uma comissão de delimitação nos termos do disposto no n.º 2 do artigo 10.º do [Decreto-Lei n.º 468/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/468-1971-631400), de 5 de Novembro:
+Tendo sido presente à Comissão do Domínio Público Marítimo um processo de delimitação do domínio público marítimo com um prédio rústico, situado no Carapacho, freguesia da Luz, concelho de Santa Cruz da Graciosa, ilha Graciosa, que [nome] diz pertencer-lhe, e sendo aquela Comissão de parecer favorável, importa agora nomear uma comissão de delimitação nos termos do disposto no n.º 2 do artigo 10.º do [Decreto-Lei n.º 468/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/468-1971-631400), de 5 de Novembro:
 
 Manda o Governo pelo Ministro da Defesa Nacional e a Secretária Regional do Ambiente e do Mar que seja nomeada uma comissão de delimitação para aquele efeito, com a seguinte constituição:
 
@@ -104,6 +106,6 @@ Um representante da Secretaria Regional do Ambiente e do Mar, a designar pela Di
 
 O requerente ou um seu representante.
 
-5 de Março de 2007. - Por delegação do Ministro da Defesa Nacional, Fernando José Ribeiro de Melo Gomes, Chefe do Estado-Maior da Armada. - A Secretária Regional do Ambiente e do Mar, Ana Paula Pereira Marques.
+5 de Março de 2007. - Por delegação do Ministro da Defesa Nacional, [nome], Chefe do Estado-Maior da Armada. - A Secretária Regional do Ambiente e do Mar, Ana Paula Pereira Marques.
 
 2611031438

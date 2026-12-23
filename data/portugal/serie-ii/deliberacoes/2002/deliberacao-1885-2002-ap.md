@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ Deliberação n.º 1885/2002 - AP. - Por deliberação do conselho de administra
 
 Autorizada a ratificação da renovação dos contratos de trabalho a termo certo, pelo prazo de três meses, renováveis por um único e igual período, conforme o previsto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, celebrados com os seguintes assistentes eventuais de anestesiologia:
 
-Ana Paula Carneiro Alves, Sofia Gabriela Afonso Reis Serra e Vicente Hilanderas Jiménez - com efeitos a 15 de Junho de 2002.
+[nome], [nome] - com efeitos a 15 de Junho de 2002.
 
-António Ramón González Campaña - com efeitos a 20 de Junho de 2002.
+[nome] - com efeitos a 20 de Junho de 2002.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

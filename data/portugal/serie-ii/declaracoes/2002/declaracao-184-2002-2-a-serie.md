@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -74,13 +76,13 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:861907:por
-  label: Aprovada a alteração ao Plano de Pormenor da Zona Noroeste da Cidade de Águeda pela DECL.204/2003 (2ª Série) DGOTDU-MCOTA,
+  label: Aprovada a alteração ao Plano de Pormenor da Zona Noroeste da Cidade [nome] pela DECL.204/2003 (2ª Série) DGOTDU-MCOTA,
     DR.IIS [136] de 14.06.2003
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/204-2003-861907
   date: '2003-06-14'
 - type: amended_by
   target: pt:dre:2446127:por
-  label: Tornada pública a revogação do Plano de Pormenor da Zona Noroeste da Cidade de Águeda, publicado pela presente Declaração,
+  label: Tornada pública a revogação do Plano de Pormenor da Zona Noroeste da Cidade [nome], publicado pela presente Declaração,
     na redação da Decl. 204/2003 (2ªSérie), de 14-Jun, pelo AV.3341/2012.01.03.2012.MÁGUEDA, DR.IIS [44] de 01.03.2012
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/aviso/3341-2012-2446127
   date: '2012-03-01'
@@ -108,7 +110,7 @@ validation:
 
 # Declaração n.º 184/2002 (2.ª série)
 
-Declaração n.º 184/2002 (2.ª série). - Torna-se público que, por despacho do subdirector-geral de 9 de Maio de 2002, foi registado o Plano de Pormenor da Zona Noroeste da Cidade de Águeda, 2.ª revisão, no município de Águeda, cujo Regulamento, planta de implantação e planta de condicionantes se publicam em anexo.
+Declaração n.º 184/2002 (2.ª série). - Torna-se público que, por despacho do subdirector-geral de 9 de Maio de 2002, foi registado o Plano de Pormenor da Zona Noroeste da Cidade [nome], 2.ª revisão, no município de Águeda, cujo Regulamento, planta de implantação e planta de condicionantes se publicam em anexo.
 
 Nos termos da alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, publica-se também em anexo a esta declaração a deliberação da Assembleia Municipal de Águeda de 28 de Dezembro de 2001 que aprovou o Plano.
 
@@ -118,9 +120,9 @@ O Plano foi registado, com o n.º 02.01.01.04/01.02.PP/R, em 13 de Maio de 2002.
 
 Certidão
 
-Maria Paula da Graça Cardoso, secretária da mesa da Assembleia Municipal de Águeda:
+[nome], secretária da mesa da Assembleia Municipal de Águeda:
 
-Certifico, narrativamente, que esta Assembleia Municipal, em sessão realizada em 28 de Dezembro passado, em sequência de resolução tomada pelo executivo municipal no dia 4 do mesmo mês e ano, deliberou, por maioria, com três abstenções, depois ouvidas as explicações técnicas dadas pela arquitecta Marlene Ferreira Marques e as intervenções de vários membros da Assembleia, aprovar a 2.ª revisão do Plano de Pormenor da Zona Noroeste da Cidade de Águeda.
+Certifico, narrativamente, que esta Assembleia Municipal, em sessão realizada em 28 de Dezembro passado, em sequência de resolução tomada pelo executivo municipal no dia 4 do mesmo mês e ano, deliberou, por maioria, com três abstenções, depois ouvidas as explicações técnicas dadas pela arquitecta [nome] e as intervenções de vários membros da Assembleia, aprovar a 2.ª revisão do Plano de Pormenor da Zona Noroeste da Cidade [nome].
 
 É quanto me cumpre certificar.
 
@@ -128,13 +130,13 @@ Por ser verdade, mandei passar a presente certidão, que assino e faço autentic
 
 4 de Janeiro de 2002. - A Secretária da Mesa da Assembleia Municipal, Maria Paula da Graça Cardoso.
 
-Regulamento do Plano de Pormenor da Zona Noroeste da Cidade de Águeda
+Regulamento do Plano de Pormenor da Zona Noroeste da Cidade [nome]
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Definição
 
-O Plano de Pormenor da Zona Noroeste da Cidade de Águeda, adiante designado por Plano, constitui o elemento definidor da gestão urbanística do território objecto do Plano, tendo em atenção os objectivos de desenvolvimento definidos em instrumentos de planeamento de hierarquia superior.
+O Plano de Pormenor da Zona Noroeste da Cidade [nome], adiante designado por Plano, constitui o elemento definidor da gestão urbanística do território objecto do Plano, tendo em atenção os objectivos de desenvolvimento definidos em instrumentos de planeamento de hierarquia superior.
 
 ###### Artigo 2.º — Composição do Plano
 

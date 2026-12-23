@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,7 +186,7 @@ b) O Museu da Cidade de Aveiro, com sede na Rua João Mendonça, n.º 9-11, 3800
 
 b.1) Museu Arte Nova, sito na Rua Barbosa de Magalhães, n.º 9-11, 3800-200 Aveiro,
 
-b.2) Ecomuseu Marinha da Troncalhada, sito no Canal das Pirâmides, estrada Velha da Barra, União das Freguesias de Glória e Vera Cruz, 3810 Aveiro;
+b.2) Ecomuseu Marinha da Troncalhada, sito no Canal das Pirâmides, estrada Velha da Barra, União das Freguesias de Glória e [nome], 3810 Aveiro;
 
 b.3) Museu da Terra - Casa do Adobe, sito na Freguesia de Requeixo, Nossa Senhora de Fátima e Nariz.
 
@@ -794,7 +796,7 @@ O Museu de Aveiro/Santa Joana, dispõe de espaços dedicados a cafetaria, biblio
 
 ###### Artigo 54.º — Coleções
 
-1 - Para além das coleções já existentes - Pintura, Aguarela, Escultura, Têxteis, Ourivesaria, Cerâmica, Moldes de cerâmica, Azulejo, Mobiliário, Espólio Documental, Desenho, Gravura, Mapas, Espólio documental/coleção oriental Dr. Nascimento Leitão, Fotografia, Espólio Documental/Livro Antigo, Talha, Numismática, Metais, Medalhística, Epigrafia/Elementos Arquitetónicos, Vidros, Arqueologia, Armas, Meios de Transporte - serão afetados ao museu as espécies que se integrem no seu âmbito e resultantes de:
+1 - Para além das coleções já existentes - Pintura, Aguarela, Escultura, Têxteis, Ourivesaria, Cerâmica, Moldes de cerâmica, Azulejo, Mobiliário, Espólio Documental, Desenho, Gravura, Mapas, Espólio documental/coleção oriental Dr. [nome], Fotografia, Espólio Documental/Livro Antigo, Talha, Numismática, Metais, Medalhística, Epigrafia/Elementos Arquitetónicos, Vidros, Arqueologia, Armas, Meios de Transporte - serão afetados ao museu as espécies que se integrem no seu âmbito e resultantes de:
 
 a) Aquisição pelas dotações orçamentais da Câmara Municipal;
 

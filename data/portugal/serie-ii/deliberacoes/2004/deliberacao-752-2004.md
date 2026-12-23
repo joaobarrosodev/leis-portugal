@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 752/2004. - Por deliberação do conselho directivo do Instituto de Informática e Estatística da Solidariedade de 6 de Maio de 2004:
 
-Maria de Fátima Catarino Boaventura Lopes e Luísa Paula de Carvalho Rodrigues dos Reis, especialistas de informática de grau 2 no quadro de pessoal do Instituto de Informática e Estatística da Solidariedade, abrangido pelo estatuto da função pública, aprovado pela [Portaria n.º 793/2000](https://diariodarepublica.pt/dr/detalhe/portaria/793-2000-570119), de 20 de Setembro - nomeadas definitivamente, após concurso, na categoria de especialista de informática de grau 3, do mesmo quadro de pessoal, considerando-se exoneradas da categoria anterior a partir da data da aceitação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], especialistas de informática de grau 2 no quadro de pessoal do Instituto de Informática e Estatística da Solidariedade, abrangido pelo estatuto da função pública, aprovado pela [Portaria n.º 793/2000](https://diariodarepublica.pt/dr/detalhe/portaria/793-2000-570119), de 20 de Setembro - nomeadas definitivamente, após concurso, na categoria de especialista de informática de grau 3, do mesmo quadro de pessoal, considerando-se exoneradas da categoria anterior a partir da data da aceitação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 7 de Maio de 2004. - O Presidente do Conselho Directivo, Manuel da Cruz Pires.

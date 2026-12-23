@@ -4,7 +4,7 @@ id: pt:dre:2150215:por
 title: Deliberação n.º 102/2010
 short_title: null
 summary: Deliberação do Conselho Directivo que autoriza a atribuição do regime de horário acrescido de 42 horas semanais ao
-  enfermeiro-chefe Germano Rodrigues Couto, do Centro de Saúde de Modivas
+  enfermeiro-chefe [nome], do Centro de Saúde de Modivas
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +85,8 @@ validation:
 
 # Deliberação n.º 102/2010
 
-Por deliberação do Conselho Directivo de 14 de Abril de 2008, da Administração Regional de Saúde do Norte, I. P., foi autorizada a atribuição do regime de horário acrescido de 42 horas semanais, por seis meses, ao Enfermeiro-Chefe, Germano Rodrigues Couto, do Quadro de Pessoal da Administração Regional de Saúde do Norte, I. P., Centro de Saúde de Vila do Conde e Modivas, a partir de 01 de Março de 2008.
+Por deliberação do Conselho Directivo de 14 de Abril de 2008, da Administração Regional de Saúde do Norte, I. P., foi autorizada a atribuição do regime de horário acrescido de 42 horas semanais, por seis meses, ao Enfermeiro-Chefe, [nome], do Quadro de Pessoal da Administração Regional de Saúde do Norte, I. P., Centro de Saúde de Vila do Conde e Modivas, a partir de 01 de Março de 2008.
 
-Data: 10/12/2009. - Nome: Maria Judite Castro Oliveira, cargo: Directora do Departamento de Gestão e Administração Geral.
+Data: 10/12/2009. - Nome: [nome], cargo: Directora do Departamento de Gestão e Administração Geral.
 
 202776602

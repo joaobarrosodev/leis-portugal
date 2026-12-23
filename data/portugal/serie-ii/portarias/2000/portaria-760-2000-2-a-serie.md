@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ Atendendo à inexcedível disponibilidade e excepcional empenho revelados na org
 
 Tendo ainda em conta a forma notável como tem contribuído para a dignificação e prestígio da Marinha, associando sistematicamente à sua prestimosa acção uma componente cultural e de divulgação da nossa história, que muito nos honra e orgulha:
 
-Com base no disposto no [Decreto n.º 49052](https://diariodarepublica.pt/dr/detalhe/decreto/49052-1969-200818), de 11 de Junho de 1969, concedo ao cônsul honorário de Portugal em San Juan de Porto Rico, José Duarte da Silveira, a medalha naval de Vasco da Gama.
+Com base no disposto no [Decreto n.º 49052](https://diariodarepublica.pt/dr/detalhe/decreto/49052-1969-200818), de 11 de Junho de 1969, concedo ao cônsul honorário de Portugal em [nome], [nome], a medalha naval de Vasco da Gama.
 
 26 de Abril de 2000. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

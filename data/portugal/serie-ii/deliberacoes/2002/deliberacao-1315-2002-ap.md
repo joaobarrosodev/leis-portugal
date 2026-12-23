@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1315/2002 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 24 de Abril de 2002:
 
-Autorizada a renovação da comissão de serviço como directora dos serviços farmacêuticos deste Hospital à Dr.ª Elisa Nunes Rodrigues Dinis Jorge Silva, em regime de substituição, pelo prazo de seis meses, nos termos do disposto no n.º 3 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com efeitos a partir de 1 de Maio de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Autorizada a renovação da comissão de serviço como directora dos serviços farmacêuticos deste Hospital à Dr.ª [nome], em regime de substituição, pelo prazo de seis meses, nos termos do disposto no n.º 3 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com efeitos a partir de 1 de Maio de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 29 de Abril de 2002. - A Administradora-Delegada, Isabel Pinto Monteiro.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração de Retificação n.º 711/2026/2
 
-Por ter sido publicado com inexatidão, procede-se à retificação do Despacho n.º 9573/2026, de 29 de julho, publicado no Diário da República, 2.ª série, n.º 145, de 29 de julho de 2026, que estabelece a subdelegação de competências na mestre Filipa Daniela da Rocha Oliveira Gomes, dirigente intermédia de 1.º grau dos Serviços de Apoio à Formação do ICBAS, nos seguintes termos:
+Por ter sido publicado com inexatidão, procede-se à retificação do Despacho n.º 9573/2026, de 29 de julho, publicado no Diário da República, 2.ª série, n.º 145, de 29 de julho de 2026, que estabelece a subdelegação de competências na mestre [nome], dirigente intermédia de 1.º grau dos Serviços de Apoio à Formação do ICBAS, nos seguintes termos:
 
 Onde se lê:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 331/2006 - AP. - Por deliberação do conselho de administração do Hospital Amato Lusitano - Castelo Branco de 27 de Outubro de 2005:
 
-Maria Leonor Morgado Monteiro Leal Mendes, técnica superior de saúde, assessora superior, ramo laboratorial - autorizada a renovação do horário em regime de tempo acrescido a partir de 1 de Novembro de 2005 e até 30 de Abril de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica superior de saúde, assessora superior, ramo laboratorial - autorizada a renovação do horário em regime de tempo acrescido a partir de 1 de Novembro de 2005 e até 30 de Abril de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Fevereiro de 2006. - A Vogal Executiva do Conselho de Administração, Maria do Céu Madeira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -675,6 +677,6 @@ d) Nas situações de tecido urbano consolidado ao nível dos alinhamentos os va
 
 ###### Artigo 53.º — Instrumentos de ordenamento em vigor
 
-Mantém-se em vigor o Plano de Pormenor da Videira Norte, ratificado pela [Resolução do Conselho de Ministros n.º 69/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/69-2001-358937), publicada no Diário da República, 1.ª série, n.º 140, de 19 de Junho de 2001.
+Mantém-se em vigor o Plano de Pormenor da [nome], ratificado pela [Resolução do Conselho de Ministros n.º 69/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/69-2001-358937), publicada no Diário da República, 1.ª série, n.º 140, de 19 de Junho de 2001.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2007/10/202000000/3031330319.pdf)

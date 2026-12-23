@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Rectificação n.º 1133/2001
 
-Rectificação n.º 1133/2001. - Por ter sido publicada com inexactidão no Diário da República, 2.ª série, n.º 38, de 15 de Fevereiro de 1999, a portaria n.º 155/99, que autoriza a cessão de dois prédios sitos no concelho de Oliveira de Azeméis, que vieram à posse do Estado por herança de António Soares Pinto, à Junta de Freguesia de Macinhata de Seixas, rectifica-se que onde se lê "artigo 660" deverá ler-se "artigo 666".
+Rectificação n.º 1133/2001. - Por ter sido publicada com inexactidão no Diário da República, 2.ª série, n.º 38, de 15 de Fevereiro de 1999, a portaria n.º 155/99, que autoriza a cessão de dois prédios sitos no concelho de Oliveira de Azeméis, que vieram à posse do Estado por herança de [nome], à Junta de Freguesia de Macinhata de Seixas, rectifica-se que onde se lê "artigo 660" deverá ler-se "artigo 666".
 
 26 de Abril de 2001. - Pelo Director-Geral, o Subdirector-Geral, Carlos Manuel Frade.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2642/2009
 
-Para os devidos efeitos, se torna público que, relativamente ao conteúdo do aviso n.º 18 181/2009, publicado na 2.ª série do Diário da República, n.º 200, de 15 de Outubro de 2009, deve ser alterado o seguinte. Na 22.ª linha, onde se lê «Carlos Morgado Portugal, director de Departamento Administrativo e Financeiro» deve ler-se «Dr.ª Elisabete Fonseca Morgado, técnica superior».
+Para os devidos efeitos, se torna público que, relativamente ao conteúdo do aviso n.º 18 181/2009, publicado na 2.ª série do Diário da República, n.º 200, de 15 de Outubro de 2009, deve ser alterado o seguinte. Na 22.ª linha, onde se lê «[nome], director de Departamento Administrativo e Financeiro» deve ler-se «Dr.ª [nome], técnica superior».
 
 16 de Outubro de 2009. - O Presidente da Câmara, António Baptista Ribeiro.
 

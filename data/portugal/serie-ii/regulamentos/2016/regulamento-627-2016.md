@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -230,7 +232,7 @@ O secretariado da UICISA: E assegura o apoio administrativo necessário à CE.
 
 O Regulamento entra em vigor após aprovação em reunião da CE e após homologação pelo Presidente da ESEnfC.
 
-Os membros da Comissão de Ética: Maria Filomena Rabaça Roque Botelho - José Carlos Amado Martins - Rogério Manuel Clemente Rodrigues - Ana Margarida Coelho Abrantes - Sofia Raquel Teixeira Nunes.
+Os membros da Comissão de Ética: [nome] - [nome] - [nome] - [nome] - [nome].
 
 20 de junho de 2016. - A Presidente, Maria da Conceição Saraiva da Silva Costa Bento.
 

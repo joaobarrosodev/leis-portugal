@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 628/2001 - AP. - Por deliberação de 18 de Janeiro de 2001 do conselho de administração:
 
-Dr. Artur de Freitas Vieira e Brito, chefe de serviço de medicina interna, e Dr. Francisco Aurélio Pinheiro Botelho Moniz, chefe de serviço de patologia clínica do quadro de pessoal deste Hospital - renomeados como directores dos referidos serviços, a partir de 22 de Janeiro de 2001, inclusive, com direito a acréscimo salarial (10%) previsto nos n.os 1 e 2 do artigo 44.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março.
+Dr. [nome], chefe de serviço de medicina interna, e Dr. [nome], chefe de serviço de patologia clínica do quadro de pessoal deste Hospital - renomeados como directores dos referidos serviços, a partir de 22 de Janeiro de 2001, inclusive, com direito a acréscimo salarial (10%) previsto nos n.os 1 e 2 do artigo 44.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março.
 
 16 de Fevereiro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

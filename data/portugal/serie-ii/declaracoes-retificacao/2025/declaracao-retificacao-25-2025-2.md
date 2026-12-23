@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Onde se lê:
 
 | Nome | Final | N.º ordem |
 | --- | --- | --- |
-| Diogo Miguel Cerejo Fragoso | 17,00 | 1 |
-| André Miguel Dias Bagorro | 15,00 | 2 |
-| Filipa Cristina Mendonça Cambeta |  | Excl. a) |
-| Gabriel Borges Marmelo |  | Excl. a) |
-| João Manuel Espanca Bacelar |  | Excl. c) |
-| Paulo Tiago Santos Figueira Rocha Cabeça |  | Excl. b) |
-| Sofia Guerreiro Filipe |  | Excl. a) |
+| [nome] | 17,00 | 1 |
+| [nome] | 15,00 | 2 |
+| [nome] |  | Excl. a) |
+| [nome] |  | Excl. a) |
+| [nome] |  | Excl. c) |
+| [nome] |  | Excl. b) |
+| [nome] |  | Excl. a) |
 
 a) Excluído por não ter comparecido à prova de conhecimentos;
 
@@ -110,13 +112,13 @@ deve ler-se:
 
 | Nome | Final | N.º ordem |
 | --- | --- | --- |
-| Diogo Miguel Cerejo Fragoso | 17,53 | 1 |
-| André Miguel Dias Bagorro | 13,45 | 2 |
-| Filipa Cristina Mendonça Cambeta |  | Excl. a) |
-| Gabriel Borges Marmelo |  | Excl. a) |
-| João Manuel Espanca Bacelar |  | Excl. c) |
-| Paulo Tiago Santos Figueira Rocha Cabeça |  | Excl. b) |
-| Sofia Guerreiro Filipe |  | Excl. a) |
+| [nome] | 17,53 | 1 |
+| [nome] | 13,45 | 2 |
+| [nome] |  | Excl. a) |
+| [nome] |  | Excl. a) |
+| [nome] |  | Excl. c) |
+| [nome] |  | Excl. b) |
+| [nome] |  | Excl. a) |
 
 a) Excluído por não ter comparecido à prova de conhecimentos;
 

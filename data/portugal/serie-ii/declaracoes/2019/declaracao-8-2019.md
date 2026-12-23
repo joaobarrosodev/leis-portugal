@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 8/2019
 
-Declara-se que fica sem efeito a inclusão de José Maria Mendes Gregório, sargento-chefe da Guarda Nacional Republicana, publicada no Diário da República, 2.ª série, n.º 171, de 5 de setembro de 2018 ([Aviso n.º 12740/2018](https://diariodarepublica.pt/dr/detalhe/aviso/12740-2018-116326418)), em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], sargento-chefe da Guarda Nacional Republicana, publicada no Diário da República, 2.ª série, n.º 171, de 5 de setembro de 2018 ([Aviso n.º 12740/2018](https://diariodarepublica.pt/dr/detalhe/aviso/12740-2018-116326418)), em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2019-01-29. - O Diretor Central, Vasco Sérgio Costa.
 

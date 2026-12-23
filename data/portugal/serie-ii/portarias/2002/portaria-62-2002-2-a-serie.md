@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 # Portaria n.º 62/2002 (2.ª série)
 
-Portaria n.º 62/2002 (2.ª série). - 1 - Manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.os 3, alínea b), e 4, 2.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o tenente-coronel ADMAER (020583-E) Eurico Manuel Claro Marmelo da Luz para o cargo civil OTAN "CLL-31 - Senior Supply & Account Officer" na NAPMA, em Brunssum, Holanda, em substituição do tenente-coronel ADMAER (020580-L) Abílio Ferreira Andrade, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Portaria n.º 62/2002 (2.ª série). - 1 - Manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.os 3, alínea b), e 4, 2.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o tenente-coronel ADMAER ([número]) [nome] para o cargo civil OTAN "CLL-31 - Senior Supply & Account Officer" na NAPMA, em Brunssum, Holanda, em substituição do tenente-coronel ADMAER ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 2 - Os encargos decorrentes da presente nomeação serão suportados integralmente pela NAPMA.
 

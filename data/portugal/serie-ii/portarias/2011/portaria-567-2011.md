@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,21 +92,21 @@ validation:
 
 # Portaria n.º 567/2011
 
-Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida mencionados, que concluíram o Estágio Técnico-Militar da especialidade de Técnicos de Operações de Detecção e Conduta de Intercepção, em 02FEV2011, tenham o posto e ingressem no Quadro que lhes vai indicado, desde 03FEV2011, nos termos do n.º 1 do artigo 167.º, dos n.os 1 e 2 do artigo 213.º e do n.º 2 do artigo 250.º, do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25JUN, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30AGO.
+Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida mencionados, que concluíram o Estágio Técnico-Militar da especialidade de Técnicos de Operações de [nome], em 02FEV2011, tenham o posto e ingressem no Quadro que lhes vai indicado, desde 03FEV2011, nos termos do n.º 1 do artigo 167.º, dos n.os 1 e 2 do artigo 213.º e do n.º 2 do artigo 250.º, do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25JUN, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30AGO.
 
 Quadro de Oficiais TODCI
 
 ALF GRAD TEN, os:
 
-TENT ODCI 133532E António Pedro Boavida Sequeira Costa - CA
+[nome] [número] [nome] - CA
 
-TENT ODCI 134486C Rui Gomes Lopes - CA
+[nome] [número] [nome] - CA
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT2009.
 
 Preenchem vagas em aberto no respectivo Quadro.
 
-São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/TODCI 131019-E Filipe Manuel Rodrigues Gonçalves.
+São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/TODCI [número] [nome].
 
 Mantêm o escalão remuneratório em que se encontram.
 

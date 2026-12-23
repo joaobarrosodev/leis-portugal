@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -207,17 +209,17 @@ f) Declaração no requerimento, sob compromisso de honra e em alíneas separada
 
 26 - Composição e identificação do Júri
 
-Presidente: Dr. Francisco José de Macedo Rodrigues, Assistente Graduado Sénior de Cirurgia Geral e Diretor do Serviço de Cirurgia Geral do Hospital de Vila Franca de Xira E. P. E.
+Presidente: Dr. [nome], Assistente Graduado Sénior de Cirurgia Geral e Diretor do Serviço de Cirurgia Geral do Hospital de Vila Franca de Xira E. P. E.
 
 Vogais:
 
-1.º Vogal efetivo: Dr. Vítor Manuel Antunes Fernandes Nunes, Assistente Graduado Sénior de Cirurgia Geral e Diretor do Serviço de Cirurgia Geral do Hospital Prof. Doutor Fernando Fonseca, E. P. E.;
+1.º Vogal efetivo: Dr. [nome], Assistente Graduado Sénior de Cirurgia Geral e Diretor do Serviço de Cirurgia Geral do Hospital Prof. Doutor Fernando Fonseca, E. P. E.;
 
-2.º Vogal efetivo: Dr. Carlos Alberto Sousa do Nascimento, Assistente Graduado Sénior de Cirurgia Geral e Diretor do Serviço de Cirurgia Geral do Centro Hospitalar de Lisboa Ocidental, E. P. E.;
+2.º Vogal efetivo: Dr. [nome], Assistente Graduado Sénior de Cirurgia Geral e Diretor do Serviço de Cirurgia Geral do Centro Hospitalar de Lisboa Ocidental, E. P. E.;
 
-1.º Vogal suplente: Dr. Luís Fernando Freitas Cortez, Assistente Graduado Sénior de Cirurgia Geral e Diretor do Serviço de Cirurgia Geral do Centro Hospitalar de Setúbal, E. P. E.;
+1.º Vogal suplente: Dr. [nome], Assistente Graduado Sénior de Cirurgia Geral e Diretor do Serviço de Cirurgia Geral do Centro Hospitalar de Setúbal, E. P. E.;
 
-2.º Vogal suplente: Dr. Rogério António Teixeira Matias, Assistente Graduado Sénior de Cirurgia Geral e Diretor do Serviço de Cirurgia Geral Centro Hospitalar de Lisboa Ocidental, E. P. E.
+2.º Vogal suplente: Dr. [nome], Assistente Graduado Sénior de Cirurgia Geral e Diretor do Serviço de Cirurgia Geral Centro Hospitalar de Lisboa Ocidental, E. P. E.
 
 27 - O primeiro vogal efetivo substitui o presidente nas suas faltas e impedimentos.
 

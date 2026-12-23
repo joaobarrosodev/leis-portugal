@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 2327/2009
 
-Por ter saído com inexactidão o [Aviso n.º 14130/2009](https://diariodarepublica.pt/dr/detalhe/aviso/14130-2009-1087732), publicado no Diário da República n.º 153, 2.ª série de 10 de Agosto de 2009, assim onde se lê - 2.º Vogal Suplente - Alda Maria Pereira de Oliveira Vaz dos Santos, Coordenadora da Secção de Aprovisionamento, Empreitadas e Património, deverá ler-se: 2.º Vogal Suplente - Engenheiro Nuno Alexandre de Sousa Machado, Técnico Superior.
+Por ter saído com inexactidão o [Aviso n.º 14130/2009](https://diariodarepublica.pt/dr/detalhe/aviso/14130-2009-1087732), publicado no Diário da República n.º 153, 2.ª série de 10 de Agosto de 2009, assim onde se lê - 2.º Vogal Suplente - [nome], Coordenadora da Secção de Aprovisionamento, Empreitadas e Património, deverá ler-se: 2.º Vogal Suplente - Engenheiro [nome], Técnico Superior.
 
 11 de Agosto de 2009. - O Presidente da Câmara, Telmo Henrique Correia Daniel Faria.
 

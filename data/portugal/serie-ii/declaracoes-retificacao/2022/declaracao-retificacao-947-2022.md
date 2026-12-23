@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Ao abrigo do disposto nos n.os 2 e 3 do artigo 12.º do Regulamento de Publicaç
 
 Onde se lê:
 
-«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os 1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnica especialista do meu Gabinete a mestre em História e Civilização Europeia Filipa Soares Brigola.
+«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os 1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnica especialista do meu Gabinete a mestre em História e Civilização Europeia [nome].
 
 2 - Para efeitos do disposto no n.º 6 do artigo 13.º, o estatuto remuneratório da designada é o dos adjuntos, sendo os encargos com a remuneração da designada assegurados pelo orçamento do meu Gabinete.
 
@@ -117,7 +119,7 @@ Onde se lê:
 
 deve ler-se:
 
-«1 - Ao abrigo do disposto na alínea b) do n.º 1 do artigo 3.º, nos n.os 1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como adjunta do meu Gabinete a mestre em História e Civilização Europeia Filipa Soares Brigola.
+«1 - Ao abrigo do disposto na alínea b) do n.º 1 do artigo 3.º, nos n.os 1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como adjunta do meu Gabinete a mestre em História e Civilização Europeia [nome].
 
 2 - A designada fica autorizada a exercer as atividades previstas nas alíneas a) e b) do n.º 3 do artigo 7.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro.
 

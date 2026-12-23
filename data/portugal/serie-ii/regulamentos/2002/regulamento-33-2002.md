@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ b) "Empréstimo de valores" o acordo mediante o qual uma das partes - o mutuante
 
 3 - As operações de reporte e de empréstimos de valores efectuadas pelas entidades gestoras em nome dos fundos de pensões apenas podem ter por objecto:
 
-a) Valores mobiliários que sejam aceites pela Euronext Lisbon, S. A., para efeitos de registo ou realização das referidas operações; ou
+a) Valores mobiliários que sejam aceites pela [nome], S. A., para efeitos de registo ou realização das referidas operações; ou
 
 b) Valores mobiliários que sejam emitidos ou garantidos por Estados-Membros da União Europeia e se encontrem admitidos à negociação num mercado regulamentado da União Europeia e que não se encontrem suspensos da negociação; ou
 
@@ -164,13 +166,13 @@ b) Noutro Estado-Membro da OCDE, desde que o rating dessas instituições seja q
 
 8 - O valor de mercado dos activos cedidos em operações de reporte e de empréstimo de valores não pode exceder, em qualquer momento, 10% do valor do fundo.
 
-9 - Relativamente a cada contraparte, salvo no caso em que a Euronext Lisbon, S. A., assuma essa posição, o valor absoluto das posições líquidas em operações de reporte, adicionado do valor de mercado dos títulos objecto de empréstimo é considerado para efeitos dos limites previstos nas alíneas a) e b) do n.º 2.1 do n.º 2.º da [Portaria n.º 293/99](https://diariodarepublica.pt/dr/detalhe/portaria/293-1999-531465), de 28 de Abril.
+9 - Relativamente a cada contraparte, salvo no caso em que a [nome], S. A., assuma essa posição, o valor absoluto das posições líquidas em operações de reporte, adicionado do valor de mercado dos títulos objecto de empréstimo é considerado para efeitos dos limites previstos nas alíneas a) e b) do n.º 2.1 do n.º 2.º da [Portaria n.º 293/99](https://diariodarepublica.pt/dr/detalhe/portaria/293-1999-531465), de 28 de Abril.
 
 10 - Para efeitos do disposto no número anterior consideram-se como uma única contraparte as empresas que estejam entre si ou com a entidade gestora do fundo de pensões em relação de domínio ou de grupo.
 
 11 - As posições líquidas dos contratos de reporte são aferidas pela diferença entre as responsabilidades compradoras e vendedoras a prazo.
 
-12 - Nas operações de empréstimo de valores, sempre que a contraparte não seja a Euronext Lisbon, S. A., deve ser prevista, no contrato quadro, a constituição a favor do fundo de pensões de uma garantia, a avaliar diariamente, cujo valor nunca poderá ser inferior a 105% do valor de mercado dos valores emprestados.
+12 - Nas operações de empréstimo de valores, sempre que a contraparte não seja a [nome], S. A., deve ser prevista, no contrato quadro, a constituição a favor do fundo de pensões de uma garantia, a avaliar diariamente, cujo valor nunca poderá ser inferior a 105% do valor de mercado dos valores emprestados.
 
 13 - A garantia a que se refere o número anterior deve revestir a forma de numerário ou valores mobiliários emitidos ou garantidos por Estados-Membros da União Europeia, admitidos à cotação numa bolsa de valores ou num mercado regulamentado de um Estado-Membro da União Europeia, ou ainda por instrumentos do mercado monetário, emitidos em conjuntos homogéneos, nomeadamente bilhetes do tesouro.
 
@@ -188,7 +190,7 @@ b) Noutro Estado-Membro da OCDE, desde que o rating dessas instituições seja q
 
 18 - As entidades gestoras de fundos de pensões deverão enviar ao Instituto de Seguros de Portugal, no prazo de 30 dias após o fim de cada trimestre, relativamente a cada fundo de pensões por si gerido, uma relação das operações de reporte e de empréstimo de valores que estejam ou tenham estado em aberto durante o referido trimestre, contendo os elementos descritos, respectivamente, nos mapas I e II anexos a esta norma.
 
-19 - Salvo no caso em que a Euronext Lisbon, S. A., assuma a posição de contraparte ou seja uma operação destinada a abastecer a CEV/empréstimo automático, as entidades gestoras de fundos de pensões devem enviar ao Instituto de Seguros de Portugal, nos cinco dias subsequentes ao início da realização de operações de reporte e de empréstimo de valores por conta dos fundos de pensões por si geridos, um exemplar dos contratos quadro referidos no n.º 5 da presente norma.
+19 - Salvo no caso em que a [nome], S. A., assuma a posição de contraparte ou seja uma operação destinada a abastecer a CEV/empréstimo automático, as entidades gestoras de fundos de pensões devem enviar ao Instituto de Seguros de Portugal, nos cinco dias subsequentes ao início da realização de operações de reporte e de empréstimo de valores por conta dos fundos de pensões por si geridos, um exemplar dos contratos quadro referidos no n.º 5 da presente norma.
 
 20 - As entidades gestoras de fundos de pensões deverão ainda incluir no relatório de gestão de cada fundo de pensões por si gerido a informação relativa às posições em operações de reporte e de empréstimo de valores em aberto na data a que se reporta o relatório, discriminando por vencimento o valor de mercado dos valores cedidos ou emprestados e dos valores tomados ou obtidos como garantia.
 

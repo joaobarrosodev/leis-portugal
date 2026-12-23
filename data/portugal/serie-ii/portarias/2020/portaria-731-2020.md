@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ validation:
 
 # Portaria n.º 731/2020
 
-A Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., foi autorizada a proceder à repartição dos encargos decorrentes da empreitada de instalação da Unidade de Saúde de Algueirão-Mem Martins, pelos anos de 2016 e 2017, mediante a [Portaria n.º 135/2016](https://diariodarepublica.pt/dr/detalhe/portaria/135-2016-74284652), publicada no Diário da República, 2.ª série, n.º 82, de 28 de abril de 2016, e pelos anos de 2018 a 2020, mediante a [Portaria n.º 515/2018](https://diariodarepublica.pt/dr/detalhe/portaria/515-2018-116654116), publicada no Diário da República, 2.ª série, n.º 198, de 15 de outubro de 2018.
+A Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., foi autorizada a proceder à repartição dos encargos decorrentes da empreitada de instalação da Unidade de Saúde de [nome], pelos anos de 2016 e 2017, mediante a [Portaria n.º 135/2016](https://diariodarepublica.pt/dr/detalhe/portaria/135-2016-74284652), publicada no Diário da República, 2.ª série, n.º 82, de 28 de abril de 2016, e pelos anos de 2018 a 2020, mediante a [Portaria n.º 515/2018](https://diariodarepublica.pt/dr/detalhe/portaria/515-2018-116654116), publicada no Diário da República, 2.ª série, n.º 198, de 15 de outubro de 2018.
 
 Por motivos relacionados com a elaboração dos projetos necessários à realização das obras e com a subsequente tramitação do processo da empreitada de instalação da referida unidade, não foi possível dar cumprimento à execução financeira do encargo nos escalonamentos previstos. Neste contexto, torna-se necessário proceder ao reescalonamento do encargo plurianual autorizado pelas referidas portarias, de forma a adaptá-lo à execução prevista para o contrato e restante operação.
 

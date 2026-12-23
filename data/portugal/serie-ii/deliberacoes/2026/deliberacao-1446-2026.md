@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Nos termos do artigo 10.º do [Decreto-Lei n.º 42/2026](https://diariodarepubli
 
 Decorrente, do mesmo artigo, mantiveram-se em exercício de funções nos cargos de direção intermédia de 2.º grau, os trabalhadores infra elencados, que agora cessam funções, com efeitos a 30 de setembro de 2026:
 
-Ana Catarina Alves Campos Gomes Leitão Couto, no cargo de Coordenadora de Núcleo do Núcleo de Formação Profissional, da Direção de Serviços de Emprego e Formação Profissional;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Formação Profissional, da Direção de Serviços de Emprego e Formação Profissional;
 
-Ana Cristina de Jesus Branco, no cargo de no cargo de Coordenadora de Núcleo do Núcleo do Emprego, da Direção de Serviços de Emprego e Formação Profissional.
+[nome], no cargo de no cargo de Coordenadora de Núcleo do Núcleo do Emprego, da Direção de Serviços de Emprego e Formação Profissional.
 
 24-11-2026. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

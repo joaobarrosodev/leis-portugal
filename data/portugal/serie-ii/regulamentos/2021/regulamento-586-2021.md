@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Adolfo Manuel dos Santos Marques de Sousa, Diretor Municipal da Presidência, ao
 
 Assim, no prazo de 30 dias úteis contados a partir do dia seguinte à data da publicação do projeto de Regulamento no Diário da República, em cumprimento do disposto no n.º 1 do artigo 101.º do Código do Procedimento Administrativo, todos os interessados poderão apresentar os seus contributos relativos ao projeto de Regulamento do Cartão Porto, cujo texto integral se publica em anexo ao presente edital.
 
-As pronúncias devem ser apresentadas por escrito através do menu "Fale Connosco" disponível no Portal do Munícipe (https://portaldomunicipe.cm-porto.pt).
+As pronúncias devem ser apresentadas por escrito através do menu "[nome]" disponível no Portal do Munícipe (https://portaldomunicipe.cm-porto.pt).
 
 15 de junho de 2021. - O Diretor Municipal da Presidência, Adolfo Sousa.
 

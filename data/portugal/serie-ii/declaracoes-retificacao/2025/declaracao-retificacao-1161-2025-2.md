@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Pelo presente retifica-se o [Aviso n.º 30538/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/30538-2025-986441237), publicado no Diário da República, 2.ª série, n.º 241, de 16 de dezembro de 2025.
 
-Assim, onde se lê «Pelo Despacho n.º 47/GAP/2025, Adjunto Chefe de Gabinete, o licenciado, Senhor Dr. Paulo Jorge Mota da Silva» deve ler-se «Pelo Despacho n.º 47/GAP/2025, Adjunto, o licenciado Senhor Dr. Paulo Jorge Mota da Silva».
+Assim, onde se lê «Pelo Despacho n.º 47/GAP/2025, Adjunto Chefe de Gabinete, o licenciado, Senhor Dr. [nome]» deve ler-se «Pelo Despacho n.º 47/GAP/2025, Adjunto, o licenciado Senhor Dr. [nome]».
 
 16 de dezembro de 2025. - O Presidente da Câmara, Eng.º Paulo Esteves Ferreira.
 

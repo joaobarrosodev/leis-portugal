@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 678/2002 (2.ª série)
 
-Portaria n.º 678/2002 (2.ª série). - Considerando que, em 1 de Dezembro de 1991, cessou a comissão de serviço que o licenciado António José Marques Henriques Martins vinha exercendo como chefe da Divisão de Estudos e Avaliação no Departamento de Formação Profissional para o Sector Terciário do Instituto do Emprego e Formação Profissional e que o mesmo reúne os requisitos legais para provimento na categoria de assessor principal, tal como foi reconhecido pelo acórdão do Supremo Tribunal de 15 de Março de 2001, que anulou o despacho, em sentido contrário, proferido pela Secretaria de Estado do Orçamento em 27 de Abril de 1993;
+Portaria n.º 678/2002 (2.ª série). - Considerando que, em 1 de Dezembro de 1991, cessou a comissão de serviço que o licenciado [nome] vinha exercendo como chefe da Divisão de Estudos e Avaliação no Departamento de Formação Profissional para o Sector Terciário do Instituto do Emprego e Formação Profissional e que o mesmo reúne os requisitos legais para provimento na categoria de assessor principal, tal como foi reconhecido pelo acórdão do Supremo Tribunal de 15 de Março de 2001, que anulou o despacho, em sentido contrário, proferido pela Secretaria de Estado do Orçamento em 27 de Abril de 1993;
 
 Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, e, bem assim, o estatuído nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

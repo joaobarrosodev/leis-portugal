@@ -4,8 +4,7 @@ id: pt:dre:122317390:por
 title: Regulamento n.º 436/2019
 short_title: null
 summary: Regulamento de acesso e ingresso nos cursos técnicos superiores profissionais em funcionamento nas unidades orgânicas
-  do Instituto Politécnico de Saúde do Norte - Escola Superior de Saúde do Vale do Ave e Escola Superior de Saúde do Vale
-  do Sousa
+  do Instituto Politécnico de Saúde do Norte - Escola Superior de Saúde do Vale do [nome] Superior de Saúde do Vale do Sousa
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,27 +86,27 @@ validation:
 
 Portaria n.º 453/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido no artigo 235.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de subtenente, em conformidade com o previsto na alínea a) do artigo 370.º do EMFAR, os aspirantes da classe de fuzileiros em regime de voluntariado:
 
-9601898, Bruno António Gameiro Correia Ratinho;
+[número], [nome];
 
-9601998, Tiago Filipe dos Santos Cardoso Rocha;
+[número], [nome];
 
-9602898, Alexandre Miguel de Oliveira Brás;
+[número], [nome];
 
-9601698, Pedro Nuno Delgado Farinha Sequeira;
+[número], [nome];
 
-9602798, Nélson Alberto Fortes Lima;
+[número], [nome];
 
-9602298, João Carlos Teixeira Pinto;
+[número], [nome];
 
-9602098, Emanuel de Carvalho Braga Mendes;
+[número], [nome];
 
-9601798, Eduardo Miguel Carvalho dos Santos;
+[número], [nome];
 
-9602398, Moisés da Cruz Rocha;
+[número], [nome];
 
-204495, Adolfo Miguel Borges Pinheiro da Silveira Martins.
+[número], [nome].
 
-9602598, António Júlio Branco Martins;
+[número], [nome];
 
 que satisfazem as condições gerais e especiais de promoção fixadas respectivamente no artigo 60.º e na alínea a) do n.º 1 do artigo 374.º do mencionado Estatuto, a contar de 10 de Janeiro de 2000, data a partir da qual contam a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 199.º e para efeitos do n.º 2 do artigo 70.º, ambos do mesmo Estatuto.
 

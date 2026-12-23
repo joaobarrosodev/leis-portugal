@@ -4,7 +4,7 @@ id: pt:dre:2662390:por
 title: Deliberação n.º 409/2009
 short_title: null
 summary: Deliberação de delegações de competências nos directores da Biblioteca Geral, Arquivo e da Imprensa da Universidade
-  e do Centro de Documentação 25 de Abril, Museu da Ciência, Teatro Académico Gil Vicente, Estádio Universitário, na administradora
+  e do Centro de Documentação 25 de Abril, Museu da Ciência, Teatro Académico [nome], Estádio Universitário, na administradora
   da Universidade, no secretário-geral da Universidade, na directora do Departamento de Administração e Finanças e chefe de
   divisão Financeira
 jurisdiction: portugal
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Deliberação do Conselho de Gestão da Universidade de Coimbra, tomada na reuni
 
 Nos termos do n.º 3 do artigo 95.º do Regime Jurídico das Instituições do Ensino Superior, constante da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, do artigo 9.º, do n.º 1 do artigo 25.º, do n.º 1 do artigo 26.º, do n.º 1 do artigo 27.º e do n.º 2 do artigo 51.º dos Estatutos da Universidade de Coimbra, constantes do [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382) (2.ª série), e ao abrigo do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos artigos 38.º e 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Gestão delibera delegar:
 
-1 - Nos Directores da Biblioteca, do Arquivo e da Imprensa da Universidade e do Centro de Documentação 25 de Abril, respectivamente Doutores Carlos Manuel Baptista Fiolhais, Maria José Azevedo dos Santos, José Francisco de Faria Costa e Boaventura de Sousa Santos, a competência para:
+1 - Nos Directores da Biblioteca, do Arquivo e da Imprensa da Universidade e do Centro de Documentação 25 de Abril, respectivamente Doutores [nome], [nome], [nome], a competência para:
 
 1.1 - Autorizar despesas com locação e aquisição de bens e serviços até ao montante de (euro) 12.500,00, exceptuando as prestações de serviços por pessoas singulares, nomeadamente trabalhadores independentes ou profissionais liberais e as que originem a celebração de contratos de tarefa e avença, escolhendo o adequado procedimento de entre os previstos e regulamentados no Código dos Contratos Públicos e praticando os actos a ele inerentes, bem como autorizar o respectivo pagamento, sem possibilidade de subdelegação.
 
@@ -125,7 +127,7 @@ Nos termos do n.º 3 do artigo 95.º do Regime Jurídico das Instituições do E
 
 1.4 - Autorizar o pagamento de despesas, através do fundo de maneio constituído, até ao montante de (euro) 500,00.
 
-2 - No Director do Museu da Ciência, na Directora do Teatro Académico de Gil Vicente e no Director do Estádio Universitário, respectivamente Doutor Paulo da Gama Mota, Doutora Isabel Maria Guerreiro Nobre Vargues e Licenciado Joaquim Augusto Pereira Diniz Vieira, sem prejuízo da
+2 - No Director do Museu da Ciência, na [nome] e no Director do Estádio Universitário, respectivamente Doutor [nome], Doutora [nome], sem prejuízo da
 
 evolução que venha a ocorrer com a entrada em funcionamento da Fundação Museu da Ciência e da Fundação Cultural da Universidade de Coimbra, a competência para:
 
@@ -139,7 +141,7 @@ evolução que venha a ocorrer com a entrada em funcionamento da Fundação Muse
 
 2.4 - Autorizar o pagamento de despesas, através do fundo de maneio constituído, até ao montante de (euro) 500,00.
 
-3 - Na Administradora da Universidade e no Secretário-Geral da Universidade, respectivamente Doutora Margarida Isabel Mano Tavares Simões Lopes Marques de Almeida e Licenciado Carlos José Luzio Vaz, a competência para, no âmbito da Administração:
+3 - Na Administradora da Universidade e no Secretário-Geral da Universidade, respectivamente Doutora [nome], a competência para, no âmbito da Administração:
 
 3.1 - Autorizar despesas com locação e aquisição de bens e serviços até (euro) 25.000,00, exceptuando as prestações de serviços por pessoas singulares, nomeadamente trabalhadores independentes ou profissionais liberais e as que originem a celebração de contratos de tarefa e avença, nos termos e de acordo com os procedimentos fixados no Código dos Contratos Públicos, praticando os actos a eles inerentes, bem como autorizar o respectivo pagamento, sem possibilidade de subdelegação.
 
@@ -155,13 +157,13 @@ evolução que venha a ocorrer com a entrada em funcionamento da Fundação Muse
 
 3.5 - Autorizar o pagamento de despesas, através do fundo de maneio constituído, até ao montante de (euro) 1.000,00.
 
-4 - Na Directora do Departamento de Administração e Finanças, Licenciada Celeste Almas Correia de Figueiredo Nunes da Silva, sem possibilidade de subdelegação:
+4 - Na Directora do Departamento de Administração e Finanças, Licenciada [nome], sem possibilidade de subdelegação:
 
 4.1 - A competência para autorizar despesas com aquisição de bens e serviços no âmbito da administração, até ao montante de (euro) 10.000,00, exceptuando as prestações de serviços por pessoas singulares, nomeadamente trabalhadores independentes ou profissionais liberais e as que originem a celebração de contratos de tarefa e avença, nos termos e de acordo com os procedimentos fixados no Código dos Contratos Públicos, e praticar todos os actos a eles inerentes, sem possibilidade de subdelegação.
 
 4.2 - Autorizar o pagamento de despesas, através do fundo de maneio constituído, até ao montante de (euro) 500,00.
 
-5 - No Chefe da Divisão Financeira, Licenciado Jorge Amaral Tavares, sem possibilidade de subdelegação:
+5 - No Chefe da Divisão Financeira, Licenciado [nome], sem possibilidade de subdelegação:
 
 5.1 - A competência para autorizar despesas com aquisição de bens e serviços no âmbito da administração, até ao montante de (euro) 5.000,00, nos termos e de acordo com os procedimentos fixados no Código dos Contratos Públicos, e praticar todos os actos a eles inerentes, sem possibilidade de subdelegação.
 

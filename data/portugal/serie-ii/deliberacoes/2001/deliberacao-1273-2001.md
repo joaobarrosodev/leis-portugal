@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1273/2001
 
-Deliberação n.º 1273/2001. - Por deliberação de 15 de Dezembro de 2000, a pedido do titular da autorização de introdução no mercado (AIM), a firma Novartis Farma - Produtos Farmacêuticos, S. A., o conselho de administração do INFARMED revogou a AIM do medicamento Fundusceína 25, solução injectável, 250 mg/ml, consubstanciada no registo n.º 2358281, e anulou o respectivo registo no INFARMED.
+Deliberação n.º 1273/2001. - Por deliberação de 15 de Dezembro de 2000, a pedido do titular da autorização de introdução no mercado (AIM), a firma [nome] - Produtos Farmacêuticos, S. A., o conselho de administração do INFARMED revogou a AIM do medicamento Fundusceína 25, solução injectável, 250 mg/ml, consubstanciada no registo n.º 2358281, e anulou o respectivo registo no INFARMED.
 
-A firma Novartis Farma - Produtos Farmacêuticos, S. A., verificou que o pedido de revogação se tratou de um lapso, pelo que veio requerer ao INFARMED a revogação daquela deliberação.
+A firma [nome] - Produtos Farmacêuticos, S. A., verificou que o pedido de revogação se tratou de um lapso, pelo que veio requerer ao INFARMED a revogação daquela deliberação.
 
 Assim, nos termos do n.º 1 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMAED delibera revogar a sua deliberação de 15 de Dezembro de 2000, com efeitos repristinatórios da AIM do medicamento Fundusceína 25, solução injectável, 250 mg/ml, consubstanciada no registo n.º 2358281.
 
-17 de Maio de 2001. - O Conselho de Administração: Presidente, Miguel Andrade. - Vice-Presidentes: Rogério Gaspar - Vasco Maria. - Vogais: C. Laranjeira Henriques - Emília Alves.
+17 de Maio de 2001. - O Conselho de Administração: Presidente, [nome]. - Vice-Presidentes: [nome] - [nome]. - Vogais: [nome] - [nome].

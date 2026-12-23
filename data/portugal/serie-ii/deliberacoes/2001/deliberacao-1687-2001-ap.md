@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ Deliberação n.º 1687/2001 - AP. - Por deliberação do conselho de administra
 
 A partir de 1 de Setembro de 2001:
 
-Margarida Nunes Barradas Barreiro.
+[nome].
 
-Maria Conceição Baptista Silva Borges.
+[nome].
 
-Maria Isabel de Sousa Passos.
+[nome].
 
-Maria Rosário Reis Oliveira Silva.
+[nome].
 
-Paula Cristina Silva Vasques Iglésias.
+[nome].
 
 A partir de 28 de Setembro de 2001:
 
-Maria do Carmo Rodrigues Moura Rocha.
+[nome].
 
-Maria Perpétua Rosas Rodrigues Ferreira.
+[nome].
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

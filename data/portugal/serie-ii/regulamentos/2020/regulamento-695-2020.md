@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -792,7 +794,7 @@ Rua da Raposeira
 
 Estacionamento
 
-a) Criado um lugar para viatura de condutor portador de deficiência na baia de estacionamento existente, frente ao Pavilhão José de Jesus Oliveira, de harmonia com a sinalização ali colocada;
+a) Criado um lugar para viatura de condutor portador de deficiência na baia de estacionamento existente, frente ao Pavilhão [nome], de harmonia com a sinalização ali colocada;
 
 Rua de S. Bernando
 
@@ -934,7 +936,7 @@ Rua Trás do Outeiro
 
 Trânsito
 
-a) Processar-se-á pela direita da faixa de rodagem e nos dois sentidos exceto no troço compreendido entre o n.º 403 e o entroncamento com o caminho de Oliveira Torta que terá um só sentido (Poente/Nascente)
+a) Processar-se-á pela direita da faixa de rodagem e nos dois sentidos exceto no troço compreendido entre o n.º 403 e o entroncamento com o caminho de [nome] que terá um só sentido (Poente/Nascente)
 
 Estacionamento
 
@@ -2320,7 +2322,7 @@ Trânsito
 
 a) Processar-se-á pela direita da faixa de rodagem e nos dois sentidos;
 
-b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante na Rua António e Camila Pamplona (E.N. 312) e na Rua da Tapada.
+b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante na Rua António e [nome] (E.N. 312) e na Rua da Tapada.
 
 Estacionamento
 
@@ -2350,13 +2352,13 @@ Trânsito
 
 a) Processar-se-á pela direita da faixa de rodagem e nos dois sentidos;
 
-b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante Rua António e Camila Pamplona (E.N. 312).
+b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante Rua António e [nome] (E.N. 312).
 
 Estacionamento
 
 a) Proibido em toda a extensão da via, exceto nos parques e baias de estacionamento existentes e de harmonia com a sinalização e/ou as marcações impressas no pavimento.
 
-Rua Antónia e Camila Pamplona (E.N. 312)
+Rua Antónia e [nome] (E.N. 312)
 
 Trânsito
 
@@ -2530,7 +2532,7 @@ Trânsito
 
 a) Processar-se-á pela direita da faixa de rodagem e nos dois sentidos;
 
-b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante na Rua Antónia e Camila Pamplona (E.N. 312) e Rua Nova da Estação (E.N. 312);
+b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante na Rua Antónia e [nome] (E.N. 312) e Rua Nova da Estação (E.N. 312);
 
 c) O trânsito poderá perder a prioridade em função das indicações do sistema semafórico existente junto à EB 2,3 de Toutosa.
 
@@ -2556,7 +2558,7 @@ Trânsito
 
 a) Processar-se-á pela direita da faixa de rodagem e nos dois sentidos;
 
-b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante na Rua António e Camila Pamplona (E.N. 312).
+b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante na Rua António e [nome] (E.N. 312).
 
 Estacionamento
 
@@ -2732,7 +2734,7 @@ Trânsito
 
 a) Processar-se-á pela direita da faixa de rodagem e nos dois sentidos;
 
-b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante na Rua António e Camila Pamplona (E.N. 312).
+b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante na Rua António e [nome] (E.N. 312).
 
 Estacionamento
 
@@ -2848,7 +2850,7 @@ Trânsito
 
 a) Processar-se-á pela direita da faixa de rodagem e nos dois sentidos;
 
-b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante na rotunda existente no entroncamento desta com a Avenida Futebol Clube do Marco, Avenida Dr. Melo e Castro e Avenida Gago Coutinho e na rotunda existente no entroncamento com a Av.ª St. Georges Les Baillargeaux e a Rua da Santa Casa da Misericórdia
+b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante na rotunda existente no entroncamento desta com a Avenida Futebol Clube do Marco, Avenida Dr. Melo e Castro e Avenida Gago Coutinho e na rotunda existente no entroncamento com a Av.ª St. [nome] e a Rua da Santa Casa da Misericórdia
 
 Estacionamento
 
@@ -2978,19 +2980,19 @@ a) Proibido em toda a extensão da via exceto nos parques e baias de estacioname
 
 b) Autorizada a paragem de dois autocarros, para entrada/saída de passageiros e cargas/descargas na baia de estacionamento adjacente à Praça Cidade do Marco, de harmonia com a sinalização e/ou as marcações impressas no pavimento;
 
-c) Criados lugares para cargas e descargas nas baias de estacionamento existentes, de harmonia com a sinalização ali colocada: - Junto ao n.º 235 (Marco Fórum 21); - Junto ao n.º 514 (lado esquerdo, sentido Norte/Sul); - Junto ao n.º 816; - Junto à Praça Dr. Crispiniano da Fonseca;
+c) Criados lugares para cargas e descargas nas baias de estacionamento existentes, de harmonia com a sinalização ali colocada: - Junto ao n.º 235 ([nome] 21); - Junto ao n.º 514 (lado esquerdo, sentido Norte/Sul); - Junto ao n.º 816; - Junto à Praça Dr. Crispiniano da Fonseca;
 
-d) Criado um lugar para uma viatura de condutor portador de deficiência na baia de estacionamento existente e de harmonia com a sinalização ali colocada: - Junto ao n.º 235 (Marco Fórum 21), com pagamento e duração limitada; - Junto ao n.º 500 (Estação dos CTT), com pagamento e duração limitada;
+d) Criado um lugar para uma viatura de condutor portador de deficiência na baia de estacionamento existente e de harmonia com a sinalização ali colocada: - Junto ao n.º 235 ([nome] 21), com pagamento e duração limitada; - Junto ao n.º 500 (Estação dos CTT), com pagamento e duração limitada;
 
 e) Criados dois lugares privativos para os CTT na baia de estacionamento existente (junto ao n.º 500), de harmonia com a sinalização ali colocada;
 
 f) Criados nove lugares de Táxis na baia de estacionamento existente, entre os números 228 e 264, de harmonia com a sinalização ali colocada;
 
-g) Criado um lugar para os Serviços da Segurança Social (viatura oficial), na baia de estacionamento existente, junto ao n.º 235 (Marco Fórum 21), de harmonia com a sinalização ali colocada.
+g) Criado um lugar para os Serviços da Segurança Social (viatura oficial), na baia de estacionamento existente, junto ao n.º 235 ([nome] 21), de harmonia com a sinalização ali colocada.
 
-h) Criado um lugar para a junta de freguesia do Marco, na baia de estacionamento existente, junto ao n.º 235 (Marco Fórum 21), de harmonia com a sinalização ali colocada,
+h) Criado um lugar para a junta de freguesia do Marco, na baia de estacionamento existente, junto ao n.º 235 ([nome] 21), de harmonia com a sinalização ali colocada,
 
-i) Criado um lugar privativo para a "Residencial Marco", junto ao n.º 235 (Marco Fórum 21), de harmonia com a sinalização ali colocada. (Reunião de Câmara 11-2-2016, Ass. Municipal de 27-2-2016 e publicado no DR 2.ª série, n.º 57 de 22 de março de 2016 - edital n.º 280/2016 e Edital CMMC39 (?)/2016)
+i) Criado um lugar privativo para a "Residencial Marco", junto ao n.º 235 ([nome] 21), de harmonia com a sinalização ali colocada. (Reunião de Câmara 11-2-2016, Ass. Municipal de 27-2-2016 e publicado no DR 2.ª série, n.º 57 de 22 de março de 2016 - edital n.º 280/2016 e Edital CMMC39 (?)/2016)
 
 Avenida Futebol Clube do Marco
 
@@ -3092,7 +3094,7 @@ Estacionamento
 
 a) Proibido em toda a extensão da via exceto nos parques e baias de estacionamento existentes e de harmonia com a sinalização e/ou as marcações impressas no pavimento.
 
-Avenida St. Georges Les Baillargeaux
+Avenida St. [nome]
 
 Trânsito
 
@@ -3206,7 +3208,7 @@ Largo Sacadura Cabral
 
 Trânsito
 
-a) Processar-se-á num só sentido Sul/Norte desde a Rua Adriano José de Carvalho e Melo até à Travessa de Chãos;
+a) Processar-se-á num só sentido Sul/Norte desde a Rua Adriano [nome] até à Travessa de Chãos;
 
 b) Processar-se-á num só sentido Norte/Sul desde a Alameda Dr. Miranda da Rocha até à Rua de S. Nicolau.
 
@@ -3246,7 +3248,7 @@ Praça dos Combatentes da Guerra do Ultramar
 
 Trânsito
 
-a) O trânsito circulante nesta praça cede a prioridade ao trânsito circulante na Avenida Dr. Artur Melo e Castro, Av.ª Torres do Marco e Zona envolvente ao Estádio.
+a) O trânsito circulante nesta praça cede a prioridade ao trânsito circulante na Avenida Dr. Artur Melo e Castro, Av.ª Torres do [nome] envolvente ao Estádio.
 
 Estacionamento
 
@@ -3294,7 +3296,7 @@ Estacionamento
 
 a) Autorizado do lado direito da faixa de rodagem no sentido Poente/Nascente até ao n.º 39.
 
-Rua Adriano José de Carvalho e Melo
+Rua Adriano [nome]
 
 Trânsito
 
@@ -3764,7 +3766,7 @@ Trânsito
 
 a) Processar-se-á pela direita da faixa de rodagem e nos dois sentidos;
 
-b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante na rua da Vista Alegre e rua Inês Peres Ventura.
+b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante na rua da Vista Alegre e rua [nome].
 
 c) Proibido a veículos pesados exceto cargas/descargas, veículos prioritários e RSU
 
@@ -3940,7 +3942,7 @@ Trânsito
 
 a) Processar-se-á pela direita da faixa de rodagem e nos dois sentidos;
 
-b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante na Rua Um da Zona Industrial e na rua Eng.º Belmiro de Azevedo.
+b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante na Rua Um da Zona Industrial e na rua Eng.º [nome].
 
 Estacionamento
 
@@ -4294,7 +4296,7 @@ Trânsito
 
 a) Processar-se-á pela direita da faixa de rodagem num só sentido (Poente/Nascente);
 
-b) O trânsito circulante nesta via cede a prioridade ao trânsito circulante na Rua Adriano José de Carvalho e Melo.
+b) O trânsito circulante nesta via cede a prioridade ao trânsito circulante na Rua Adriano [nome].
 
 Estacionamento
 
@@ -4330,7 +4332,7 @@ Trânsito
 
 a) Processar-se-á pela direita da faixa de rodagem e nos dois sentidos;
 
-b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante na Rua Caetano Mesquita Vasconcelos e na rotunda existente no entroncamento com a Av.ª St. Georges Les Baillargeaux e a Av.ª Eng.º Adelino Amaro da Costa.
+b) O trânsito circulante nesta via tem prioridade em todos os cruzamentos ou entroncamentos existentes e cede a prioridade ao trânsito circulante na Rua Caetano Mesquita Vasconcelos e na rotunda existente no entroncamento com a Av.ª St. [nome] e a Av.ª Eng.º Adelino Amaro da Costa.
 
 Estacionamento
 
@@ -4728,13 +4730,13 @@ Estacionamento
 
 a) Proibido em toda a extensão da via exceto nos parques e baias de estacionamento existentes e de harmonia com a sinalização e/ou as marcações impressas no pavimento.
 
-Travessa St. Georges Les Baillargeaux
+Travessa St. [nome]
 
 Trânsito
 
 a) Processar-se-á pela direita da faixa de rodagem e nos dois sentidos;
 
-b) O trânsito circulante nesta via cede a prioridade ao trânsito circulante na Avenida St. Georges Les Baillargeaux e na Avenida Bombeiros Voluntários;
+b) O trânsito circulante nesta via cede a prioridade ao trânsito circulante na Avenida St. [nome] e na Avenida Bombeiros Voluntários;
 
 c) Proibido a veículos pesados exceto BUS, Bombeiros, serviços de limpeza e cargas/descargas.
 
@@ -4790,7 +4792,7 @@ Trânsito
 
 a) Processar-se-á pela direita da faixa de rodagem e nos dois sentidos;
 
-b) O trânsito circulante nesta via cede a prioridade ao trânsito circulante na rotunda existente no entroncamento com a Avenida Manuel Pereira Soares e Rua 5 de Outubro.
+b) O trânsito circulante nesta via cede a prioridade ao trânsito circulante na rotunda existente no entroncamento com a Avenida [morada] de Outubro.
 
 Estacionamento
 
@@ -6600,7 +6602,7 @@ Largo das Capelas
 
 Trânsito
 
-a) Processar-se-á pela direita da faixa de rodagem e nos dois sentidos no troço compreendido entre o entroncamento com a Rua de St.º António e o entroncamento com a Rua da Vista Alegre e num só sentido (contrário ao do movimento dos ponteiros do relógio) no troço compreendido entre o entroncamento com a Rua da Vista Alegre, entroncamento com a Rua Manuel Martins Macieira, entroncamento com a Rua Dr. Amadeu Encarnação e entroncamento com a Rua St.º António;
+a) Processar-se-á pela direita da faixa de rodagem e nos dois sentidos no troço compreendido entre o entroncamento com a Rua de St.º [nome] e o entroncamento com a Rua da Vista Alegre e num só sentido (contrário ao do movimento dos ponteiros do relógio) no troço compreendido entre o entroncamento com a Rua da Vista Alegre, entroncamento com a Rua Manuel Martins Macieira, entroncamento com a Rua Dr. Amadeu Encarnação e entroncamento com a Rua St.º [nome];
 
 b) O trânsito circulante neste Largo tem prioridade sobre todos os entroncamentos existentes e cede a prioridade ao trânsito circulante na Rua Dr. Amadeu Encarnação.
 

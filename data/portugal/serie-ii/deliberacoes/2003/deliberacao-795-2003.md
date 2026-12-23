@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,6 +172,6 @@ A Alta Autoridade para a Comunicação Social delibera:
 
 2) Determinar, nos termos do disposto no artigo 7.º da [Lei n.º 31-A/98](https://diariodarepublica.pt/dr/detalhe/lei/31-a-1998-601991), de 14 de Julho, que o referido canal seja classificado como temático, de cobertura nacional e de acesso condicionado.
 
-Esta deliberação foi aprovada por maioria com votos a favor de José Garibaldi (relator), Armando Torres Paulo (presidente), Sebastião Lima Rego e Joel Frederico da Silveira (com declaração de voto), contra de Artur Portela e Carlos Veiga Pereira (com declaração de voto) e abstenção de João Amaral.
+Esta deliberação foi aprovada por maioria com votos a favor de [nome] (relator), [nome] (presidente), [nome] (com declaração de voto), contra de [nome] (com declaração de voto) e abstenção de [nome].
 
 22 de Maio de 2003. - O Presidente, Armando Torres Paulo.

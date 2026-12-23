@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1177979355:por
 title: Deliberação n.º 1141/2026
 short_title: null
-summary: Cessa, a pedido do próprio, a nomeação em regime de substituição do licenciado João Carlos Batista Torres no cargo
-  de coordenador da Unidade de Assessoria de Imprensa.
+summary: Cessa, a pedido do próprio, a nomeação em regime de substituição do licenciado [nome] no cargo de coordenador da
+  Unidade de Assessoria de Imprensa.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Nos termos do disposto na Orgânica da Agência para a Integração, Migrações
 
 Assim, ao abrigo do n.º 2 do artigo 5.º, do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com a alínea a) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e com o n.º 6 do artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o conselho diretivo da AIMA, I. P., na sua sessão de 22 de setembro de 2026, delibera:
 
-Cessar, a pedido do próprio, a nomeação em regime de substituição do licenciado João Carlos Batista Torres, no cargo de cargo de Coordenador da Unidade de Assessoria de Imprensa (UAI), com efeitos a 1 de outubro de 2026.
+Cessar, a pedido do próprio, a nomeação em regime de substituição do licenciado [nome], no cargo de cargo de Coordenador da Unidade de Assessoria de Imprensa (UAI), com efeitos a 1 de outubro de 2026.
 
 30 de setembro de 2026. - O Presidente do Conselho Diretivo, Dr. Pedro Portugal Gaspar.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Declaração n.º 40/2002 (2.ª série) - AP. - Entidade expropriante: Câmara Municipal de Torres Novas. - Processo: expropriação para execução da obra "estrada de aceso à passagem superior na linha do Norte - quilómetro 101,715 - Estação de Riachos". - Torna-se público que a Assembleia Municipal de Torres Novas, por deliberação tomada por unanimidade, na 2.ª reunião da sessão ordinária de 30 de Setembro de 2002, realizada em 7 de Outubro de 2002, a pedido da Câmara Municipal de Torres Novas, declarou a utilidade pública da expropriação, com carácter de urgência, de uma parcela de terreno a seguir referenciada e identificada na planta em anexo.
 
-Parcela com a área de 996 m2 a destacar do prédio inscrito na matriz predial rústica da freguesia de Riachos sob o artigo 16, da secção O, descrita na Conservatória do Registo Predial de Torres Novas, sob o n.º 1498 e inscrita a favor de António Manuel Moreira Mora Leitão e mulher, Maria Sofia Brandão Araújo Seara Mora Leitão e de João Aires Moreira Mora Leitão, casado com Maria de Jesus Ribeiro Mora Leitão.
+Parcela com a área de 996 m2 a destacar do prédio inscrito na matriz predial rústica da freguesia de Riachos sob o artigo [número], da secção O, descrita na Conservatória do Registo Predial de Torres Novas, sob o n.º [número] e inscrita a favor de [nome] e mulher, [nome], casado com [nome].
 
 A expropriação tem por fim a execução da obra "estrada de acesso à passagem superior da linha do Norte - quilómetro 101,715 - Estação de Riachos".
 

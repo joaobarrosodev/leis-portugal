@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Portaria n.º 1/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército
 
 Passagem à situação de reserva:
 
-Tenente-general (51470611) Fernando de Oliveira Pinto - nos termos da alínea a) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 1 de Julho de 1999, fica com a remuneração mensal de 842 070$00, conta 57 anos de serviço, nos termos do artigo 45.º do EMFAR.
+Tenente-general ([número]) [nome] - nos termos da alínea a) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 1 de Julho de 1999, fica com a remuneração mensal de 842 070$00, conta 57 anos de serviço, nos termos do artigo 45.º do EMFAR.
 
 18 de Outubro de 1999. - O Chefe do Estado-Maior do Exército, por delegação, José Pedro da Cruz, tenente-general.

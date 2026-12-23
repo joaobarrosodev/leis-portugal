@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2866/2005 - AP. - Por deliberação de 7 de Janeiro de 2005 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Susana Maria de Oliveira Ferreira das Neves, nível 1, do Centro de Saúde de Pombal - autorizado o contrato de trabalho a termo certo pelo período de três meses, com início em 18 de Abril de 2005, eventualmente renovável por um único e igual período.
+[nome], nível 1, do Centro de Saúde de Pombal - autorizado o contrato de trabalho a termo certo pelo período de três meses, com início em 18 de Abril de 2005, eventualmente renovável por um único e igual período.
 
 12 de Julho de 2005. - O Coordenador, Luís Morato.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:848121:por
 title: Deliberação n.º 3277/2009
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com Telma da Graça Rodrigues Rosa
-  Justino
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,10 +84,10 @@ validation:
 
 # Deliberação n.º 3277/2009
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., datada de 25 de Novembro de 2009, precedendo de concurso, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com Telma da Graça Rodrigues Rosa Justino, na categoria de Enfermeiro Especialista de saúde infantil e pediátrica, do mapa de pessoal do Centro Hospitalar Barlavento Algarvio, E. P. E., com efeitos à data da publicação.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., datada de 25 de Novembro de 2009, precedendo de concurso, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com [nome], na categoria de Enfermeiro Especialista de saúde infantil e pediátrica, do mapa de pessoal do Centro Hospitalar Barlavento Algarvio, E. P. E., com efeitos à data da publicação.
 
 (Isento de Fiscalização Prévia do Tribunal de Contas)
 
-03 de Dezembro de 2009 - Vogal do Conselho de Administração, Dr.ª Maria da Conceição Chagas Saúde.
+03 de Dezembro de 2009 - Vogal do Conselho de Administração, Dr.ª [nome].
 
 202655264

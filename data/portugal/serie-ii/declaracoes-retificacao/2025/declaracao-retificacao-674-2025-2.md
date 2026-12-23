@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,31 +92,31 @@ Considerando que o [Aviso n.º 2925/2025/2](https://diariodarepublica.pt/dr/deta
 
 Assim, no n.º 12 do [Aviso n.º 2925/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/2925-2025-905659927), na composição do júri, onde se lê:
 
-«Doutor Sally Faulkner, Professor of Spanish, University of Cambridge;
+«Doutor [nome], Professor of Spanish, University of Cambridge;
 
-Doutora Joana Rita da Costa Brites, Professora Associada da Faculdade de Letras da Universidade de Coimbra;
+Doutora [nome], Professora Associada da Faculdade de Letras da Universidade de Coimbra;
 
-Doutor Fernando Matos Oliveira, Professor Associado da Faculdade de Letras da Universidade de Coimbra;
+Doutor [nome], Professor Associado da Faculdade de Letras da Universidade de Coimbra;
 
-Doutora Ana Luísa Fernandes Paz, Professora Associada do Instituto de Educação da Universidade de Lisboa;
+Doutora [nome], Professora Associada do Instituto de Educação da Universidade de Lisboa;
 
-Doutora Maria Inácia Rezola, Professora Coordenadora da Escola Superior de Comunicação Social;
+Doutora [nome], Professora Coordenadora da Escola Superior de Comunicação Social;
 
-Doutor João Luís da Costa Campos Vieira Lisboa, Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
 
-Doutora Catarina Sousa Brandão Alves Costa, Professora Associada da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.»
+Doutora [nome], Professora Associada da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.»
 
 deve ler-se:
 
-«Doutora Joana Rita da Costa Brites, Professora Associada da Faculdade de Letras da Universidade de Coimbra;
+«Doutora [nome], Professora Associada da Faculdade de Letras da Universidade de Coimbra;
 
-Doutor Fernando Matos Oliveira, Professor Associado da Faculdade de Letras da Universidade de Coimbra;
+Doutor [nome], Professor Associado da Faculdade de Letras da Universidade de Coimbra;
 
-Doutora Maria Inácia Rezola, Professora Coordenadora da Escola Superior de Comunicação Social;
+Doutora [nome], Professora Coordenadora da Escola Superior de Comunicação Social;
 
-Doutor João Luís da Costa Campos Vieira Lisboa, Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
 
-Doutora Catarina Sousa Brandão Alves Costa, Professora Associada da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.»
+Doutora [nome], Professora Associada da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.»
 
 10 de julho de 2025. - O Diretor, Prof. Doutor Luís Baptista.
 

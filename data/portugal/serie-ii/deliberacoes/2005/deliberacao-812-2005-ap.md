@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 812/2005 - AP. - Por deliberação de 27 de Janeiro de 2005 da comissão instaladora do Hospital do Litoral Alentejano:
 
-Francisco Luis Sanchez Mata, assistente eventual de medicina física e reabilitação, com contrato administrativo de provimento, ao abrigo do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril - rescindido o contrato, a seu pedido, com efeitos a 10 de Janeiro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente eventual de medicina física e reabilitação, com contrato administrativo de provimento, ao abrigo do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril - rescindido o contrato, a seu pedido, com efeitos a 10 de Janeiro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 18 de Fevereiro de 2005. - O Presidente da Comissão Instaladora, Luís Duarte.

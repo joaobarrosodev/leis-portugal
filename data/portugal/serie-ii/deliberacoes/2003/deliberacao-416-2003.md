@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 416/2003
 
-Deliberação n.º 416/2003. - Delegação de competências. - 1 - Ao abrigo do disposto no artigo 35.º, n.º 1, do Código do Procedimento Administrativo e no artigo 7.º, n.º 2, dos Estatutos do Instituto de Solidariedade e Segurança Social, aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, o conselho directivo delega, com poderes de subdelegação, no seu vogal licenciado Carlos Fernando Escaleira dos Anjos, a quem foram distribuídas as áreas de actuação a que se refere o despacho do respectivo presidente de 2 de Agosto de 2001, despacho esse cujo teor, depois de devidamente comunicado, veio a constar, em anexo, da acta n.º 27/2002, de 7 de Agosto, do mesmo conselho, a competência para, relativamente ao Departamento de Atendimento ao Cidadão e Comunicação, ao Gabinete de Relações Internacionais e Cooperação e ao Gabinete de Qualidade, proceder à coordenação da respectiva actividade e funcionamento, emitir instruções relacionadas com as matérias a que se referem os artigos 19.º, 11.º e 8.º da [Portaria n.º 543-A/2001](https://diariodarepublica.pt/dr/detalhe/portaria/543-a-2001-458815), de 30 de Maio, respectivamente, e superintender, despachar e decidir todos os processos e assuntos que integrem as competências legalmente atribuídas aos mesmos Departamento e Gabinetes.
+Deliberação n.º 416/2003. - Delegação de competências. - 1 - Ao abrigo do disposto no artigo 35.º, n.º 1, do Código do Procedimento Administrativo e no artigo 7.º, n.º 2, dos Estatutos do Instituto de Solidariedade e Segurança Social, aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, o conselho directivo delega, com poderes de subdelegação, no seu vogal licenciado [nome], a quem foram distribuídas as áreas de actuação a que se refere o despacho do respectivo presidente de 2 de Agosto de 2001, despacho esse cujo teor, depois de devidamente comunicado, veio a constar, em anexo, da acta n.º 27/2002, de 7 de Agosto, do mesmo conselho, a competência para, relativamente ao Departamento de Atendimento ao Cidadão e Comunicação, ao Gabinete de Relações Internacionais e Cooperação e ao Gabinete de Qualidade, proceder à coordenação da respectiva actividade e funcionamento, emitir instruções relacionadas com as matérias a que se referem os artigos 19.º, 11.º e 8.º da [Portaria n.º 543-A/2001](https://diariodarepublica.pt/dr/detalhe/portaria/543-a-2001-458815), de 30 de Maio, respectivamente, e superintender, despachar e decidir todos os processos e assuntos que integrem as competências legalmente atribuídas aos mesmos Departamento e Gabinetes.
 
 2 - Mais delega, ao abrigo dos mesmos preceitos legais, e no que respeita ao pessoal dos respectivos pelouros, os poderes necessários para:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,15 +87,15 @@ validation:
 
 Por ter saído com inexatidão o Despacho n.º 11547/2025, publicado no Diário da República, 2.ª série, n.º 189, de 1 de outubro de 2025, retifica-se que onde se lê:
 
-«9325200 André Filipe Gabriel Barroso (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 23 de setembro de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do 911189 Sargento-ajudante ETC Vitorino dos Anjos Redondo Ferreira. Este sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 9314901 Sargento-ajudante ETC Carlos Manuel das Neves Rodrigues.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 23 de setembro de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do [número] Sargento-ajudante ETC [nome]. Este sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-ajudante ETC [nome].»
 
 deve ler-se:
 
-«9325200, André Filipe Gabriel Barroso (no quadro)
+«[número], [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 4 de julho de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do 408990, Sargento-Ajudante ETI Joaquim Fernando Beato Coelho Afonso. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 9314901, Sargento-Ajudante ETC Carlos Manuel das Neves Rodrigues.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 4 de julho de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do [número], Sargento-Ajudante [nome]. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número], Sargento-Ajudante ETC [nome].»
 
 Com a delegação de competência conferida no ponto xxxviii) da alínea c) do n.º 2 do Despacho n.º 5609/2025, de 13 de maio, do superintendente do Pessoal, publicado no Diário da República, 2.ª série, n.º 95, de 19 de maio de 2025.
 

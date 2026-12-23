@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Deliberação n.º 879/2004 - AP. - Por deliberação do presidente do conselho 
 
 Ratificados os contratos de trabalho a termo certo, celebrados ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com os profissionais abaixo mencionados e com efeitos à data que se refere:
 
-Miguel Ângelo Barros Guerra G. Cardoso, auxiliar de apoio e vigilância - 26 de Novembro de 2003.
+[nome], auxiliar de apoio e vigilância - 26 de Novembro de 2003.
 
-Margarida Maria da Silva Moutinho, cozinheira - 29 de Novembro de 2003.
+[nome], cozinheira - 29 de Novembro de 2003.
 
-Rosa Branca Azevedo Oliveira Vieira, cozinheira - 2 de Dezembro de 2003.
+[nome], cozinheira - 2 de Dezembro de 2003.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

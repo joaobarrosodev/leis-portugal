@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,19 +192,19 @@ e) Outros documentos que o candidato entenda dever apresentar para apreciação 
 
 12 - A constituição do júri será a seguinte:
 
-Presidente - Prof. Doutor Albino António Bento, vice-presidente do conselho directivo da Escola Superior Agrária deste Instituto.
+Presidente - Prof. [nome], vice-presidente do conselho directivo da Escola Superior Agrária deste Instituto.
 
 Vogais efectivos:
 
-Mestre Manuel Ângelo Rosa Rodrigues, professor-adjunto da Escola Superior Agrária deste Instituto.
+Mestre [nome], professor-adjunto da Escola Superior Agrária deste Instituto.
 
-Mestre António Castro Ribeiro, equiparado a professor-adjunto da Escola Superior Agrária deste Instituto.
+Mestre [nome], equiparado a professor-adjunto da Escola Superior Agrária deste Instituto.
 
 Vogais suplentes:
 
-Mestre José Luís Baltasar, professor-adjunto da Escola Superior Agrária deste Instituto.
+Mestre [nome], professor-adjunto da Escola Superior Agrária deste Instituto.
 
-Engenheiro José Alberto Cardoso Pereira, assistente de 1.º triénio da Escola Superior Agrária deste Instituto.
+Engenheiro [nome], assistente de 1.º triénio da Escola Superior Agrária deste Instituto.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

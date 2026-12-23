@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 209/2006. - Por deliberação do conselho de administração do Hospital de São Gonçalo, E. P. E., de 27 de Janeiro de 2006:
 
-Maria Luísa Moreira Pinto - nomeada assistente graduada de medicina interna do quadro de pessoal do Hospital de São Gonçalo, E. P. E., de acordo com o disposto no artigo 30.º e na alínea b) do n.º 2 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, e com base no parecer favorável da comissão de avaliação curricular nomeada para o efeito. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada assistente graduada de medicina interna do quadro de pessoal do Hospital de São Gonçalo, E. P. E., de acordo com o disposto no artigo 30.º e na alínea b) do n.º 2 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, e com base no parecer favorável da comissão de avaliação curricular nomeada para o efeito. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Janeiro de 2006. - O Presidente do Conselho de Administração, Albano Quintino Granja Tamegão.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:75051743:por
 title: Regulamento n.º 756/2016
 short_title: null
-summary: Regulamento do «Prémio Martins da Costa 2016»
+summary: Regulamento do «Prémio [nome] 2016»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,29 +101,29 @@ validation:
 
 # Regulamento n.º 756/2016
 
-Humberto José Baptista Oliveira, Presidente da Câmara Municipal de Penacova, torna público que, nos termos e para os efeitos do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e pela alínea c) do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a Assembleia Municipal em sessão realizada a 30 de junho de 2016, sob proposta da Câmara Municipal na reunião de 20 de junho de 2016, aprovou o Regulamento do «Prémio Martins da Costa 2016».
+Humberto José Baptista Oliveira, Presidente da Câmara Municipal de Penacova, torna público que, nos termos e para os efeitos do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e pela alínea c) do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a Assembleia Municipal em sessão realizada a 30 de junho de 2016, sob proposta da Câmara Municipal na reunião de 20 de junho de 2016, aprovou o Regulamento do «Prémio [nome] 2016».
 
 20 de julho de 2016. - O Presidente da Câmara Municipal, Humberto Oliveira.
 
-Regulamento do "Prémio Martins da Costa 2016"
+Regulamento do "Prémio [nome] 2016"
 
 Nota justificativa
 
-Martins da Costa nasceu em Coimbra, estudou Pintura na Escola de Belas Artes do Porto, e viveu parte da sua vida em Penacova, onde construiu a sua casa-atelier na Costa do Sol, localizada no Centro Histórico de Penacova. Entre 1975 e 1991 foi professor na Escola Secundária de Penacova e colaborou com várias instituições locais. Retratou Penacova de uma forma única, tendo deixado a sua marca. O artista e pintor deixou uma obra extraordinária devido ao seu traço sensível e, ao mesmo tempo firme e exato. Viajou por cidades como Florença, Porto, Londres, no entanto, escolheu Penacova para viver a última etapa da sua vida.
+[nome] nasceu em Coimbra, estudou Pintura na Escola de Belas Artes do Porto, e viveu parte da sua vida em Penacova, onde construiu a sua casa-atelier na Costa do Sol, localizada no Centro Histórico de Penacova. Entre 1975 e 1991 foi professor na Escola Secundária de Penacova e colaborou com várias instituições locais. Retratou Penacova de uma forma única, tendo deixado a sua marca. O artista e pintor deixou uma obra extraordinária devido ao seu traço sensível e, ao mesmo tempo firme e exato. Viajou por cidades como Florença, Porto, Londres, no entanto, escolheu Penacova para viver a última etapa da sua vida.
 
 Assim, pintou Penacova de vários ângulos e de um modo muito próprio, tendo desta forma contribuído para mostrar este local, bem como a sua beleza para o exterior.
 
-Por tudo o que foi exposto, decidiu o Município de Penacova instituir o Prémio Martins da Costa.
+Por tudo o que foi exposto, decidiu o Município de Penacova instituir o Prémio [nome].
 
 O presente regulamento é elaborado ao abrigo do uso da competência regulamentar conferida pelo artigo 241.º da Constituição da República Portuguesa, bem como pela alínea k) do n.º 1 do artigo 33.º conjugado com a alínea g) do n.º 1 do artigo 25.º e alínea e) do n.º 2 do artigo 23.º, todos do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, tendo ainda em consideração que constituem atribuições do município a promoção e salvaguarda dos interesses próprios das respetivas populações, designadamente no domínio do património, cultura e ciência, conforme decorre do mesmo diploma, que estabelece o Regime Jurídico das Autarquias Locais.
 
 ###### Artigo 1.º — Objetivos
 
-O concurso de pintura "Prémio Martins da Costa 2016", organizado pelo Município de Penacova, tem como objetivo incentivar e premiar a criatividade da comunidade escolar na área da pintura, bem como fomentar Penacova como catalisador artístico que teve como pioneiro Martins da Costa.
+O concurso de pintura "Prémio [nome] 2016", organizado pelo Município de Penacova, tem como objetivo incentivar e premiar a criatividade da comunidade escolar na área da pintura, bem como fomentar Penacova como catalisador artístico que teve como pioneiro [nome].
 
 ###### Artigo 2.º — Tema do concurso
 
-O "Prémio Martins da Costa 2016" tem como tema obrigatório o "Vale do Mondego e Penacova."
+O "Prémio [nome] 2016" tem como tema obrigatório o "Vale do Mondego e Penacova."
 
 ###### Artigo 3.º — Destinatários
 
@@ -147,7 +149,7 @@ d) Data.
 
 1 - As obras a concurso têm de ser entregues e acompanhadas de sobrescrito fechado contendo a ficha informativa constante do Anexo I ao presente regulamento.
 
-2 - Os trabalhos podem ser remetidos pelo correio, até à data limite de 15 de julho (contando a data do respetivo registo postal), para a morada "Concurso Prémio Martins da Costa 2016", Biblioteca Municipal de Penacova, Rua da Eirinha, 3360-330 Penacova, ou, em alternativa, entregues em mão na receção da Biblioteca Municipal durante o horário normal de expediente, até ao último dia do prazo de entrega dos trabalhos.
+2 - Os trabalhos podem ser remetidos pelo correio, até à data limite de 15 de julho (contando a data do respetivo registo postal), para a morada "Concurso Prémio [nome] 2016", Biblioteca Municipal de Penacova, Rua da Eirinha, 3360-330 Penacova, ou, em alternativa, entregues em mão na receção da Biblioteca Municipal durante o horário normal de expediente, até ao último dia do prazo de entrega dos trabalhos.
 
 ###### Artigo 6.º — Direitos sobre os trabalhos a concurso
 
@@ -161,11 +163,11 @@ A devolução dos trabalhos não premiados ocorrerá até 60 dias após a public
 
 1 - Os prémios a atribuir serão:
 
-a) Ao 1.º lugar: 1 Viagem ao Museu do Prado em Madrid no valor de 750,00 (setecentos e cinquenta euros) e um exemplar do livro "Contos Vividos - Martins da Costa";
+a) Ao 1.º lugar: 1 Viagem ao Museu do Prado em Madrid no valor de 750,00 (setecentos e cinquenta euros) e um exemplar do livro "Contos Vividos - [nome]";
 
-b) Ao 2.º lugar: Material de Pintura no Valor de 400,00 (quatrocentos euros) e um exemplar do livro "Contos Vividos - Martins da Costa";
+b) Ao 2.º lugar: Material de Pintura no Valor de 400,00 (quatrocentos euros) e um exemplar do livro "Contos Vividos - [nome]";
 
-c) Ao 3.º lugar: Material de Pintura no Valor de 200,00 (duzentos euros) e um exemplar do livro "Contos Vividos - Martins da Costa".
+c) Ao 3.º lugar: Material de Pintura no Valor de 200,00 (duzentos euros) e um exemplar do livro "Contos Vividos - [nome]".
 
 2 - Haverá menções honrosas se o júri considerar atribuí-las.
 
@@ -173,7 +175,7 @@ c) Ao 3.º lugar: Material de Pintura no Valor de 200,00 (duzentos euros) e um e
 
 ###### Artigo 9.º — Júri
 
-1 - O júri será constituído por um elemento a designar pela família do pintor Martins da Costa, um representante do Município de Penacova e um representante do Agrupamento de Escolas de Penacova.
+1 - O júri será constituído por um elemento a designar pela família do pintor [nome], um representante do Município de Penacova e um representante do Agrupamento de Escolas de Penacova.
 
 2 - O júri examinará todas as candidaturas apresentadas, excluindo liminarmente as que não respeitem as condições do presente regulamento.
 
@@ -181,7 +183,7 @@ c) Ao 3.º lugar: Material de Pintura no Valor de 200,00 (duzentos euros) e um e
 
 ###### Artigo 10.º — Exposição de trabalhos
 
-Os trabalhos serão expostos numa mostra a realizar no dia 28 de julho, no âmbito do lançamento do livro "Contos Vividos", dedicado ao pintor Martins da Costa.
+Os trabalhos serão expostos numa mostra a realizar no dia 28 de julho, no âmbito do lançamento do livro "Contos Vividos", dedicado ao pintor [nome].
 
 ###### Artigo 11.º — Seguro
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Renovar, pelo período de três anos, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, os mandatos do licenciado Carlos Alberto Gonçalves da Costa, como presidente do conselho de administração da Navegação Aérea de Portugal - NAV Portugal, E. P. E., e do engenheiro Alexandre Ulrich Kuhl de Oliveira e do engenheiro António Barreira Paulino, como vogais do mesmo órgão.
+1 - Renovar, pelo período de três anos, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, os mandatos do licenciado [nome], como presidente do conselho de administração da Navegação Aérea de Portugal - NAV Portugal, E. P. E., e do engenheiro [nome] e do engenheiro [nome], como vogais do mesmo órgão.
 
-2 - Nomear como vogais do órgão referido no número anterior, pelo período de três anos, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, o licenciado José Manuel Ferreira Leal e o controlador Fernando Rui Martins Ribeiro de Carvalho.
+2 - Nomear como vogais do órgão referido no número anterior, pelo período de três anos, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, o licenciado [nome] e o controlador [nome].
 
-3 - Determinar que, ao abrigo do disposto no artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, conjugado com o artigo 39.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, o licenciado Carlos Alberto Gonçalves da Costa e o engenheiro Alexandre Ulrich Kuhl de Oliveira são requisitados à ANA - Aeroportos de Portugal, S. A., e o engenheiro António Barreira Paulino é requisitado à EDP - Electricidade de Portugal, S. A.
+3 - Determinar que, ao abrigo do disposto no artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, conjugado com o artigo 39.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, o licenciado [nome] e o engenheiro [nome] são requisitados à ANA - Aeroportos de Portugal, S. A., e o engenheiro [nome] é requisitado à EDP - Electricidade de Portugal, S. A.
 
 4 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação.
 

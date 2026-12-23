@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o edital referente ao concurso documental
 
 Assim, onde se lê:
 
-«Professor Doutor Maria Manuela Almeida Carvalho Vieira, Professora Coordenador Principal Jubilada do Instituto Politécnico do Porto»
+«Professor Doutor [nome], Professora Coordenador Principal Jubilada do Instituto Politécnico do Porto»
 
 deve ler-se:
 
-«Professora Doutora Maria Manuela Almeida Carvalho Vieira, Professora Coordenador Principal Jubilada do Instituto Politécnico de Lisboa»
+«Professora [nome], Professora Coordenador Principal Jubilada do Instituto Politécnico de Lisboa»
 
 03/11/2023. - O Vice-Presidente do Instituto Politécnico de Coimbra, Daniel Jorge Roque Martins Gomes.
 

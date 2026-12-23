@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ O projeto de regulamento foi objeto de discussão pública, nos termos previsto 
 
 ###### Artigo 1.º — Criação
 
-A Universidade Sénior de Vila Flor (adiante USVF), pertence ao Município de Vila Flor, com sede no largo Manuel António de Azevedo, edifício da antiga Escola Primária n.º 2, integrando-se na estrutura orgânica da Câmara Municipal de Vila Flor, com o número de identificação fiscal 506696464.
+A Universidade Sénior de Vila Flor (adiante USVF), pertence ao Município de Vila Flor, com sede no largo [nome], edifício da antiga Escola Primária n.º 2, integrando-se na estrutura orgânica da Câmara Municipal de Vila Flor, com o número de identificação fiscal 506696464.
 
 ###### Artigo 2.º — Logótipo
 

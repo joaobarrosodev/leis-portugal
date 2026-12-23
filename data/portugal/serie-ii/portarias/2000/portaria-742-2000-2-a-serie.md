@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,9 +104,9 @@ validation:
 
 # Portaria n.º 742/2000 (2.ª série)
 
-Portaria n.º 742/2000 (2.ª série). - No âmbito de aplicação do [Decreto-Lei n.º 406-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-a-1975-346075), de 29 de Julho, expropriou a [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, a Maria Adelaide Rosado Fernandes Formigal, o prédio rústico denominado "Areias e Anexas", com 1881,4208 ha, sito na freguesia de Póvoa de São Miguel, do município de Moura, e inscrito na respectiva matriz cadastral sob os artigos 22 das secções T1 e T2, 23 das secções T e T1 e 24 da secção T (antigo artigo 1 das secções T a T2).
+Portaria n.º 742/2000 (2.ª série). - No âmbito de aplicação do [Decreto-Lei n.º 406-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-a-1975-346075), de 29 de Julho, expropriou a [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, a [nome], o prédio rústico denominado "Areias e Anexas", com 1881,4208 ha, sito na freguesia de Póvoa de São Miguel, do município de Moura, e inscrito na respectiva matriz cadastral sob os artigos 22 das secções T1 e T2, 23 das secções T e T1 e 24 da secção T (antigo artigo 1 das secções T a T2).
 
-Na sequência de pedido de reversão formulado por Maria Albertina Fernandes Formigal Palhavã, herdeira do sujeito passivo da expropriação, ao abrigo do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que o rendeiro do Estado, Manuel Reis Bogucho, de uma área de 4,2500 ha, do supra-referido prédio, celebrou contrato de arrendamento rural com o acima referido peticionário e que considera expressamente salvaguardados os seus direitos de arrendatário, abdicando dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, possa conferir-lhe, designadamente do direito de adquirir os lotes que traz de renda.
+Na sequência de pedido de reversão formulado por [nome], herdeira do sujeito passivo da expropriação, ao abrigo do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que o rendeiro do Estado, [nome], de uma área de 4,2500 ha, do supra-referido prédio, celebrou contrato de arrendamento rural com o acima referido peticionário e que considera expressamente salvaguardados os seus direitos de arrendatário, abdicando dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, possa conferir-lhe, designadamente do direito de adquirir os lotes que traz de renda.
 
 Por tal razão, encontram-se reunidos os pressupostos e requisitos exigidos pelo retromencionado n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, para a reversão das sobreditas áreas.
 

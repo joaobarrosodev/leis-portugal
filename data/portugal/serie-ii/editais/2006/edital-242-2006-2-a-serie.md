@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,19 +160,19 @@ Presidente - Professora Maria de Lurdes Esteves Asseiro da Luz, presidente do In
 
 Vogais efectivos:
 
-Professor João Manuel Galhanas Mendes, professor-coordenador da Escola Superior de Enfermagem de São João de Deus, Évora.
+Professor [nome], professor-coordenador da Escola Superior de Enfermagem de São João de Deus, Évora.
 
-Professora Maria de Lurdes dos Santos Torcato Faustino, professora-coordenadora da Escola Superior de Enfermagem de Santarém.
+Professora [nome], professora-coordenadora da Escola Superior de Enfermagem de Santarém.
 
-Professora Maria da Conceição Pires Rosa, professora-adjunta da Escola Superior de Enfermagem de Santarém.
+Professora [nome], professora-adjunta da Escola Superior de Enfermagem de Santarém.
 
-Professora Maria Teresa Vieira Coelho, professora-adjunta da Escola Superior de Enfermagem de Santarém.
+Professora [nome], professora-adjunta da Escola Superior de Enfermagem de Santarém.
 
 Vogais suplentes:
 
-Professor Joaquim Manuel Dias Duarte, professor-coordenador da Escola Superior de Enfermagem de Santarém.
+Professor [nome], professor-coordenador da Escola Superior de Enfermagem de Santarém.
 
-Professora Hélia Maria Silva Dias, professora-adjunta da Escola Superior de Enfermagem de Santarém.
+Professora [nome], professora-adjunta da Escola Superior de Enfermagem de Santarém.
 
 15 - Nos termos do n.º 4 do artigo 22.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, a presidente do Instituto Politécnico de Santarém poderá delegar a presidência do júri.
 

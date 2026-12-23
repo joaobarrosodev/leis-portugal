@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1564/2002 - AP. - Por deliberação do conselho de administração de 27 de Junho de 2002:
 
-Dr.ª Maria Irene Martins Mendes, assistente de neurologia, ao abrigo do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, do Hospital do Espírito Santo - nomeada, precedendo concurso, assistente de neurologia, escalão 1, índice 120, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome], assistente de neurologia, ao abrigo do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, do Hospital do Espírito Santo - nomeada, precedendo concurso, assistente de neurologia, escalão 1, índice 120, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 28 de Junho de 2002. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

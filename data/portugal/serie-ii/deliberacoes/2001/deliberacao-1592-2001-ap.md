@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 1592/2001 - AP. - Por deliberação do conselho de administração do Hospital de Nossa Senhora da Assunção de 3 de Agosto de 2001:
 
-João Paulo Pereira Hortêncio - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, em regime de substituição e por urgente conveniência de serviço, com efeitos a partir de 3 de Agosto de 2001, para exercer funções de auxiliar de apoio e vigilância, com a remuneração correspondente ao índice 134, escalão 1 da carreira de auxiliar.
+[nome] - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, em regime de substituição e por urgente conveniência de serviço, com efeitos a partir de 3 de Agosto de 2001, para exercer funções de auxiliar de apoio e vigilância, com a remuneração correspondente ao índice 134, escalão 1 da carreira de auxiliar.
 
 O presente contrato é válido durante a ausência do titular do lugar não podendo exceder o limite máximo referido no n.º 1 do artigo 20.º do Decreto-Lei n.º 427/90, com a renovação dada pelo n.º 1 do artigo 20.º do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho. (Isenta de fiscalização prévia do Tribunal de Contas.)
 

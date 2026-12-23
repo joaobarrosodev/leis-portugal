@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1573/2001 - AP. - Por deliberação de 20 de Abril de 1999 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Maria Teresa Conceição Constante Rocha Carneiro Lopes - autorizada a transição para a categoria de enfermeira especialista, com efeitos a 17 de Janeiro de 1992.
+[nome] - autorizada a transição para a categoria de enfermeira especialista, com efeitos a 17 de Janeiro de 1992.
 
 26 de Julho de 2001. - Pelo Coordenador da Sub-Região, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

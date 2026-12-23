@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2172/2002 - AP. - Por deliberação de 23 de Abril de 2002 do conselho de administração deste Centro:
 
-Célia Maria Gaspar Moita da Silva, enfermeira, nível 1, do quadro do Hospital de Sobral Cid - nomeada definitivamente enfermeira, nível 1, escalão 2, índice 115, do quadro deste Centro, por conveniência urgente de serviço, com efeitos a partir de 1 de Agosto de 2002, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira, nível 1, do quadro do Hospital de Sobral Cid - nomeada definitivamente enfermeira, nível 1, escalão 2, índice 115, do quadro deste Centro, por conveniência urgente de serviço, com efeitos a partir de 1 de Agosto de 2002, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Outubro de 2002. - O Administrador Hospitalar, Carlos Gante.

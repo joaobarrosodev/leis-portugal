@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -177,7 +179,7 @@ Preâmbulo
 
 A necessidade de regulamentação adequada da actividade de comércio a retalho exercida pelos feirantes nas feiras mensal e anual de Silgueiros, que se impunha desde há muito, determinou a elaboração do presente Regulamento.
 
-A feira mensal de Silgueiros, nascida a 15 de Janeiro de 1825, que se realiza na terceira quinta-feira e a feira anual que tem lugar por altura de São Bartolomeu, a 24 de Agosto, envolvem um grande número de agentes económicos de suma importância para o abastecimento público de Silgueiros e freguesias limítrofes, sendo significativo o volume de operações comerciais.
+A feira mensal de Silgueiros, nascida a [data], que se realiza na terceira quinta-feira e a feira anual que tem lugar por altura de São Bartolomeu, a 24 de Agosto, envolvem um grande número de agentes económicos de suma importância para o abastecimento público de Silgueiros e freguesias limítrofes, sendo significativo o volume de operações comerciais.
 
 Com a mudança das feiras para um novo lugar, tornou-se premente ultrapassar a lacuna existente em matéria de regulamentação, por parte da autarquia de Silgueiros, com os problemas daí decorrentes, estabelecendo-se, a par de uma reorganização de espaços, um quadro regulamentar que clarifique as regras do exercício das actividades e, bem assim, as de concessão e uso do cartão de feirante e as correspondentes taxas.
 
@@ -189,7 +191,7 @@ Com a mudança das feiras para um novo lugar, tornou-se premente ultrapassar a l
 
 1 - Presentemente, as feiras autorizadas a título continuado abrangidas por este Regulamento são as seguintes:
 
-a) Feira mensal, que se realiza no Largo da Feira Nova, em Loureiro de Silgueiros, na terceira quinta-feira de cada mês.
+a) Feira mensal, que se realiza no Largo da Feira Nova, em [nome], na terceira quinta-feira de cada mês.
 
 b) Feira anual de São Bartolomeu que se realiza, no mesmo lugar, no dia 24 de Agosto.
 

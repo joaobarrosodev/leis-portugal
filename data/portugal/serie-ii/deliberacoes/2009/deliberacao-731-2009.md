@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,4 +128,4 @@ O conselho administrativo dos Serviços de Acção Social do IPL, delibera, ao a
 
 4 - Consideram-se ratificados todos os actos, que no âmbito dos poderes agora delegados, tenham sido entretanto praticados pelo Presidente do IPL, desde a data de entrada em vigor do CCP, i.e., a 30 de Julho de 2008 e até à publicação da presente deliberação no Diário da República.
 
-22 de Janeiro de 2009. - O Conselho Administrativo: Luciano Rodrigues de Almeida, presidente - Miguel Júlio Teixeira Guerreiro Jerónimo, administrador - Maria Celeste Jesus, chefe de secção.
+22 de Janeiro de 2009. - O Conselho Administrativo: Luciano Rodrigues de Almeida, presidente - Miguel Júlio Teixeira Guerreiro Jerónimo, administrador - [nome], chefe de secção.

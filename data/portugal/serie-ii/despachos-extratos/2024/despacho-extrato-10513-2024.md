@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:886919661:por
 title: Despacho (extrato) n.º 10513/2024
 short_title: null
-summary: Renovação da comissão de serviço da oficial de justiça Rosa Maria Garcia Martins Galvão.
+summary: Renovação da comissão de serviço da oficial de justiça [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 10513/2024
 
-Por meu despacho de 28 de agosto de 2024 e obtida a necessária autorização, é renovada a comissão de serviço da técnica de justiça auxiliar Rosa Maria Garcia Martins Galvão, do mapa de pessoal da Direção-Geral da Administração da Justiça, a exercer funções no Departamento Central de Investigação e Ação Penal (DCIAP) da Procuradoria-Geral da República, com efeitos a 1 de setembro de 2024, pelo período de três anos.
+Por meu despacho de 28 de agosto de 2024 e obtida a necessária autorização, é renovada a comissão de serviço da técnica de justiça auxiliar [nome], do mapa de pessoal da Direção-Geral da Administração da Justiça, a exercer funções no Departamento Central de Investigação e Ação Penal (DCIAP) da Procuradoria-Geral da República, com efeitos a 1 de setembro de 2024, pelo período de três anos.
 
 28 de agosto de 2024. - O Secretário-Adjunto da Procuradoria-Geral da República, Rui Dias Fernandes.
 

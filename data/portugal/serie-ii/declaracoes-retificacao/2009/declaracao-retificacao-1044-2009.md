@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1159114:por
 title: Declaração de Rectificação n.º 1044/2009
 short_title: null
-summary: Rectificação das listas de antiguidade da Escola Superior de Saúde Dr. Lopes Dias e Serviços de Acção Social do IPCB
+summary: Rectificação das listas de antiguidade da Escola Superior de Saúde Dr. [nome] e Serviços de Acção Social do IPCB
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1044/2009
 
-Por ter sido publicado com inexactidão no D.R., n.º 62, de 30 de Março de 2009 o despacho n.º 8928/2009 relativo às listas de antiguidade do pessoal não docente da Escola Superior de Saúde Dr. Lopes Dias e Serviços de Acção Social deste Instituto, rectifica-se que onde se lê "... 31 de Dezembro de 2006..." deve ler-se "...31 de Dezembro de 2008...".
+Por ter sido publicado com inexactidão no D.R., n.º 62, de 30 de Março de 2009 o despacho n.º 8928/2009 relativo às listas de antiguidade do pessoal não docente da Escola Superior de Saúde Dr. [nome] e Serviços de Acção Social deste Instituto, rectifica-se que onde se lê "... 31 de Dezembro de 2006..." deve ler-se "...31 de Dezembro de 2008...".
 
 3 de Abril de 2009. - O Presidente, Ana Maria Baptista Oliveira Dias Malva Vaz.
 

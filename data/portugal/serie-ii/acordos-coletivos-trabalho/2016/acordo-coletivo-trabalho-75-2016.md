@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -467,33 +469,33 @@ Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Francisco José dos Santos Braz, na qualidade de Presidente, Membro da Direção Nacional e Mandatário por efeito do disposto no Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014.
+[nome], na qualidade de Presidente, Membro da Direção Nacional e Mandatário por efeito do disposto no Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014.
 
-Ludovina Maria Gomes de Sousa, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Pelo STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte:
 
-Luís Miguel Ramos Novo de Brito Machado, na qualidade de mandatário do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, por efeito do disposto no artigo 71.º dos Estatutos do STFPSN, publicados no BTE n.º 40 de 29/10/2013.
+[nome], na qualidade de mandatário do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, por efeito do disposto no artigo 71.º dos Estatutos do STFPSN, publicados no BTE n.º 40 de 29/10/2013.
 
-Jorge Barreiros Caldas, na qualidade de mandatário do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, por efeito do disposto no artigo 71.º dos Estatutos do STFPSN, publicados no BTE n.º 40 de 29/10/2013.
+[nome], na qualidade de mandatário do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, por efeito do disposto no artigo 71.º dos Estatutos do STFPSN, publicados no BTE n.º 40 de 29/10/2013.
 
 Pela Federação dos Sindicatos dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos (engloba o Sindicato dos Trabalhadores da Administração e de Entidades com Fins Públicos - SINTAP e o Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Norte - STAAE-ZN):
 
-Fernando Gonçalves Fraga, Secretário Nacional, na qualidade de mandatário, nos termos da alínea a) do artigo 7.º dos estatutos da Federação, publicados no BTE n.º 35, de 22/09/2012.
+[nome], Secretário Nacional, na qualidade de mandatário, nos termos da alínea a) do artigo 7.º dos estatutos da Federação, publicados no BTE n.º 35, de 22/09/2012.
 
 Pelo SNBP - Sindicato Nacional dos Bombeiros Profissionais:
 
-Sérgio Rui Martins Carvalho, Presidente do Sindicato, na qualidade de mandatário, nos termos do artigo 34.º, n.º 6, dos Estatutos, publicados no BTE n.º 41, 1.ª série, 8/11/2006.
+[nome], Presidente do Sindicato, na qualidade de mandatário, nos termos do artigo 34.º, n.º 6, dos Estatutos, publicados no BTE n.º 41, 1.ª série, 8/11/2006.
 
 Pelo STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos:
 
-Maria Helena Correia Silva Rodrigues, na qualidade de Presidente do Sindicato e mandatária, nos termos do artigo 32.º, n.º 2 dos Estatutos, publicados no BTE n.º 17 de 8/05/2009.
+[nome], na qualidade de Presidente do Sindicato e mandatária, nos termos do artigo 32.º, n.º 2 dos Estatutos, publicados no BTE n.º 17 de 8/05/2009.
 
-Cláudia Eugénia Jorge Ferreira, na qualidade de mandatária, nos termos do artigo 32.º, n.º 2 dos Estatutos, publicados no BTE n.º 17 de 8/05/2009.
+[nome], na qualidade de mandatária, nos termos do artigo 32.º, n.º 2 dos Estatutos, publicados no BTE n.º 17 de 8/05/2009.
 
 Pelo SATAE - Sindicato dos Agentes Técnicos de Arquitetura e Engenharia:
 
-José António Silva Teixeira, na qualidade de Presidente da Direção da Secção Regional Norte, 1.º Representante da Direção Nacional e mandatário, nos termos do artigo 24.º dos Estatutos publicados no BTE n.º 10 de 15 de março de 2012 e no BTE n.º 38 de 15 de outubro de 2012.
+[nome], na qualidade de Presidente da Direção da Secção Regional Norte, 1.º Representante da Direção Nacional e mandatário, nos termos do artigo 24.º dos Estatutos publicados no BTE n.º 10 de 15 de março de 2012 e no BTE n.º 38 de 15 de outubro de 2012.
 
 Depositado em 26 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 336/2015, a fls. 79 do Livro n.º 1.
 

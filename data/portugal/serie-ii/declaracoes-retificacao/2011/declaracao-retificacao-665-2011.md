@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 665/2011
 
 A publicação inserta da deliberação (extracto) n.º 739/2011, publicada no Diário da República, 2.ª série, n.º 60, de 25 de Março de 2011, a p. 14160, saiu com a seguinte incorrecção:
 
-Onde se lê «Mónica Isabel Gomes Cunha» deve ler-se «Mónica Isabela Gomes Cunha».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 30 de Março de 2011. - O Presidente do Conselho de Administração, Fernando Almeida.
 

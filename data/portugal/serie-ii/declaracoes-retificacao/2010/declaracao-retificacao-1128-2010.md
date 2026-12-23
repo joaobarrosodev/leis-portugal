@@ -4,7 +4,7 @@ id: pt:dre:1193614:por
 title: Declaração de Rectificação n.º 1128/2010
 short_title: null
 summary: Rectifica o despacho n.º 7892/2010, publicado no Diário da República, 2.ª série, n.º 87, de 5 de Maio de 2010, a
-  p. 23 816, referente ao licenciado Pedro António Rodrigues Esteves
+  p. [número], referente ao licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,71 +87,11 @@ validation:
 
 Declaração de rectificação n.º 1128/2010
 
-Por não ter sido publicada em anexo a nota curricular referente ao despacho n.º 7892/2010, publicado no Diário da República, 2.ª série, n.º 87, de 5 de Maio de 2010, a p. 23 816, do licenciado Pedro António Rodrigues Esteves, pelo que se anexa:
+Por não ter sido publicada em anexo a nota curricular referente ao despacho n.º 7892/2010, publicado no Diário da República, 2.ª série, n.º 87, de 5 de Maio de 2010, a p. [número], do licenciado [nome], pelo que se anexa:
 
 Nota curricular
 
-Nome: Pedro António Rodrigues Esteves.
-
-Data de nascimento: [data].
-
-Cargo e data: chefe da Divisão de Relações Bilaterais (DRB/DRI).
-
-Estado civil: casado, dois filhos.
-
-1 - Percurso profissional:
-
-Coordenador executivo do Grupo de Estudos Euro-Med-Atlântico (GEEMA), na Fundação Luso-Americana para o Desenvolvimento (FLAD) - (em acumulação);
-
-Consultor na EDELUC - Consultoria e Investimentos, especialização em Business Intelligence - Magrebe/África;
-
-Director de Desenvolvimento de Negócios (director de departamento) na empresa multinacional de consultoria em propriedade intelectual e inteligência tecnológica Clarke, Modet & Co (Portugal);
-
-(Em regime de licença de longa duração da Administração Pública (Maio de 2008 a Fevereiro de 2010);
-
-Conselheiro na Embaixada de Portugal em Madrid (2006-2008) com funções de chefe de estação do Serviço de Informações Estratégicas e de Defesa (SIED), serviço do Sistema de Informações da República Portuguesa (SIRP);
-
-Assessor do director do SIED (2005-2006);
-
-Conselheiro na Embaixada de Portugal em Marrocos (2003-2005) com funções de chefe de estação do Serviço de Informações Estratégicas e de Defesa (SIED), serviço do Sistema de Informações da República Portuguesa (SIRP);
-
-Director de área (equivalente a chefe de divisão) no SIEDM/SIED (1997-2003), responsável pela produção de informações/vertente da análise sobre a região do Magrebe/Médio Oriente;
-
-Técnico superior (carreira técnica superior da Administração Pública) no Gabinete de Relações Internacionais e Assuntos Europeus (Ministério da Educação - 1995-1997) e na Direcção-Geral do Comércio Externo (actual DGREI - 1993-1995);
-
-Cumprimento do serviço militar obrigatório (1992).
-
-2 - Formação académica
-
-Mestrado em Ciência Política (2004) no Instituto Superior de Ciências Sociais e Políticas (ISCSP - Universidade Técnica de Lisboa);
-
-Avaliação científica da tese: «100 %»;
-
-Pós-graduação em Segurança Internacional - Course on International Security (1996) na University of St. Andrews (School of History and International Relations, Reino Unido);
-
-Licenciatura em Relações Internacionais (1986-91) na Universidade Lusíada (Lisboa);
-
-Média final de curso: 14 valores.
-
-3 - Comunicações e publicações:
-
-Palestrante no VIII Curso de Preparação para o Concurso de Acesso à Carreira Diplomática (2008 - Universidade Lusíada), sobre o tema «Fundamentalismo Islâmico»;
-
-Autoria do paper «Portugal - Argélia: Actores mediterrânicos em aproximação» (OP n.º 35), IPRI - UNL, Junho de 2008;
-
-Palestrante no VI Curso de Preparação para o Concurso de Acesso à Carreira Diplomática (2006 - Universidade Lusíada), sobre o tema «Mundo Árabe»;
-
-Participação, em co-autoria, na monografia Informações e Segurança, em homenagem ao general Pedro Cardoso, Editora Prefácio, com o capítulo «Estado e Informações: Mecanismos democráticos de controlo e de fiscalização» (2004);
-
-Conferencista na Conferência Inaugural do Instituto de Economia do Mediterrâneo, sobre o tema «O Espaço Económico Euro-Mediterrânico - Realidades e Perspectivas» (C. C. Belém - 1997);
-
-Autoria do paper «A União do Magrebe Árabe no contexto euromediterrânico», publicado na revista Nação e Defesa (Instituto de Defesa Nacional (n.º 82 - 1997);
-
-Autoria da monografia O Grande Magrebe - Análise Contemporânea, publicada no âmbito do CEMAG/Universidade Lusófona (Edições Lusófonas, Lisboa, 1996);
-
-Autoria do paper sob o título «O Magrebe Desconhecido - A Mauritânia da Independência aos nossos dias», publicado no Jornal do Exército (n.º 444, Dezembro de 1996);
-
-Co-fundador do Centro de Estudos do Magrebe (CEMAG - Universidade Lusófona de Humanidades e Tecnologias - 1996-1997), com organização de conferências e publicação de papers.
+[…]
 
 Lisboa, 31 de Maio de 2010. - O Subdirector-Geral, Arnaut Moreira.
 

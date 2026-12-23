@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1417130:por
 title: Portaria n.º 910/2007
 short_title: null
-summary: Abate ao quadro permanente do 1Sar Alexandre Ramos
+summary: Abate ao quadro permanente do 1Sar [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Portaria n.º 910/2007
 
-Manda o ajudante general do Exército, no uso da delegação de competências conferida pelo despacho n.º 4316/2007, de 22 de Setembro de 2006, do GEN CEME, inserto no Diário da República, 2.ª série, n.º 49, de 9 de Março 2007, abater aos quadros permanentes o 1SAR INF NIM 09151185, Alexandre Batista Ramos, da DSP/CMDPESS, nos termos do n.º 7 do artigo 206.º conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do EMFAR, a partir de 12 de Julho de 2007, por não ter efectuado a sua apresentação da situação de licença ilimitada.
+Manda o ajudante general do Exército, no uso da delegação de competências conferida pelo despacho n.º 4316/2007, de 22 de Setembro de 2006, do GEN CEME, inserto no Diário da República, 2.ª série, n.º 49, de 9 de Março 2007, abater aos quadros permanentes o 1SAR INF NIM [número], [nome], da DSP/CMDPESS, nos termos do n.º 7 do artigo 206.º conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do EMFAR, a partir de 12 de Julho de 2007, por não ter efectuado a sua apresentação da situação de licença ilimitada.
 
-11 de Setembro de 2007. - O Ajudante General do Exército, Eduardo Manuel de Lima Pinto, TGEN.
+11 de Setembro de 2007. - O Ajudante General do Exército, [nome], TGEN.

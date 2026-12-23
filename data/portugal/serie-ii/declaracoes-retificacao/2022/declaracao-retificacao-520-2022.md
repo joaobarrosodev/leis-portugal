@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Onde se lê:
 
 «05 de abril de 2021
 
-Adriana Rodrigues Silva - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Professora Adjunta, em regime de tempo integral, e exclusividade, para exercer na ESGT deste Instituto, com efeitos reportados a 01-02-2020 e até 31-017-20251, auferindo o vencimento correspondente a 100 % (com dedicação exclusiva) de escalão 1, índice 185 da tabela do pessoal docente do ensino superior politécnico.»
+[nome] - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Professora Adjunta, em regime de tempo integral, e exclusividade, para exercer na ESGT deste Instituto, com efeitos reportados a 01-02-2020 e até 31-017-20251, auferindo o vencimento correspondente a 100 % (com dedicação exclusiva) de escalão 1, índice 185 da tabela do pessoal docente do ensino superior politécnico.»
 
 deve ler-se:
 
 «5 de abril de 2021
 
-Adriana Rodrigues Silva - foi autorizada a contratação, precedendo de concurso em regime de tempo integral e com dedicação exclusiva de Adriana Rodrigues Silva, como professora adjunta, conforme proposto pela Escola Superior de Gestão e Tecnologia, com período experimental entre 01-02-2020 e até 31-01-2025, a que correspondente a remuneração relativa a 100 % de escalão 1, índice 185 (com dedicação exclusiva), da tabela do pessoal docente do ensino superior politécnico.»
+[nome] - foi autorizada a contratação, precedendo de concurso em regime de tempo integral e com dedicação exclusiva de [nome], como professora adjunta, conforme proposto pela Escola Superior de Gestão e Tecnologia, com período experimental entre 01-02-2020 e até 31-01-2025, a que correspondente a remuneração relativa a 100 % de escalão 1, índice 185 (com dedicação exclusiva), da tabela do pessoal docente do ensino superior politécnico.»
 
 27 de maio de 2022. - O Presidente, João Miguel Raimundo Peres Moutão.
 

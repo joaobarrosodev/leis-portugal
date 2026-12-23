@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter saído com inexatidão o [Aviso n.º 14169/2026/2](https://diariodarepub
 
 Onde se lê:
 
-«António Carlos Vicente Resende Pinto, em regime de substituição, Chefe de Finanças Adjunta nível 1 do Serviço de Finanças Vila Real, por vacatura do lugar, com efeitos a 01-05-2026.»
+«[nome], em regime de substituição, Chefe de Finanças Adjunta nível 1 do Serviço de Finanças Vila Real, por vacatura do lugar, com efeitos a 01-05-2026.»
 
 deve ler-se:
 
-«António Carlos Vicente Resende Pinto, em regime de substituição, chefe de finanças adjunto nível 1 do Serviço de Finanças de Peso da Régua, por vacatura do lugar, com efeitos a 01-05-2026.»
+«[nome], em regime de substituição, chefe de finanças adjunto nível 1 do Serviço de Finanças de Peso da Régua, por vacatura do lugar, com efeitos a 01-05-2026.»
 
 15 de junho de 2026. - A Subdiretora-Geral, Ângela Santos.
 

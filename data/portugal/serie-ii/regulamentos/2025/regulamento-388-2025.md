@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -199,7 +201,7 @@ j) Lote: Prédio destinado à edificação, constituído ao abrigo de uma opera�
 
 ###### Artigo 6.º — Destinatários
 
-1 - Constituem condições de acesso à aquisição dos Lotes do Loteamento do Calvário o preenchimento cumulativo dos seguintes requisitos:
+1 - Constituem condições de acesso à aquisição dos Lotes do Loteamento [nome] o preenchimento cumulativo dos seguintes requisitos:
 
 a) Pessoa singular e maior de idade ou uma família nos termos do disposto na alínea g), do artigo 4.º do presente Regulamento;
 

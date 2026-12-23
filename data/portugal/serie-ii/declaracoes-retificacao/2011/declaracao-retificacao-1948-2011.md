@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1948/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 227, de 25 de Novembro de 2011, o despacho n.º 16054/2011, rectifica-se, para os devidos efeitos, que onde se lê «Doutor Jordy Turmo» deve ler-se «Doutor Jordi Turmo».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 227, de 25 de Novembro de 2011, o despacho n.º 16054/2011, rectifica-se, para os devidos efeitos, que onde se lê «Doutor [nome]» deve ler-se «Doutor [nome]».
 
 14 de Dezembro de 2011. - A Chefe de Equipa da Área Operativa dos Recursos Humanos, Ana Rita Sequeira Martins Alves Pereira de Almeida Costa.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 864/2002. - Por deliberação de 17 de Agosto de 2001 do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência:
 
-Rui Alexandre Canas Rodrigues, motorista de ligeiros - cessa o contrato de trabalho a termo certo em 31 de Agosto de 2001, por nomeação provisória, precedida de concurso externo de ingresso para motorista de ligeiros, da carreira de motorista de ligeiros, do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, com efeitos a 1 de Setembro de 2001, ao abrigo da alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], motorista de ligeiros - cessa o contrato de trabalho a termo certo em 31 de Agosto de 2001, por nomeação provisória, precedida de concurso externo de ingresso para motorista de ligeiros, da carreira de motorista de ligeiros, do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, com efeitos a 1 de Setembro de 2001, ao abrigo da alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 19 de Abril de 2002. - A Presidente, Maria da Luz Vaz Patto.

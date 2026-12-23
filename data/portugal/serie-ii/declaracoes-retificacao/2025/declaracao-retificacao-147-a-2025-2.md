@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,39 +89,39 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-«Presidente - Edmundo Heitor da Silva Monteiro, Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+«Presidente - [nome], Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 Vogais:
 
-Nuno Manuel Fernandes Alves, Professor Coordenador do Departamento de Engenharia Mecânica da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria;
+[nome], Professor Coordenador do Departamento de Engenharia Mecânica da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria;
 
-António Pedro Rodrigues Aguiar, Professor Catedrático do Departamento de Engenharia Eletrotécnica e de Computadores da Faculdade de Engenharia da Universidade do Porto;
+[nome], Professor Catedrático do Departamento de Engenharia Eletrotécnica e de Computadores da Faculdade de Engenharia da Universidade do Porto;
 
-Urbano José Carreira Nunes, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Urbano [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Marta Cristina Cardoso Oliveira, Professora Associada com Agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+[nome], Professora Associada com Agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Mahmoud Tavakoli, Professor Associado com Agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+[nome], Professor Associado com Agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Doutor Luís José Proença de Figueiredo Neves, Professor Catedrático e Vice-Reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo Doutor Urbano José Carreira Nunes, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
+Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Doutor [nome], Professor Catedrático e Vice-Reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo Doutor [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
 
 deve ler-se:
 
-«Presidente - Edmundo Heitor da Silva Monteiro, professor catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+«Presidente - [nome], professor catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 Vogais:
 
-Nuno Manuel Fernandes Alves, professor coordenador do Departamento de Engenharia Mecânica da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria;
+[nome], professor coordenador do Departamento de Engenharia Mecânica da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria;
 
-António Pedro Rodrigues Aguiar, professor catedrático do Departamento de Engenharia Eletrotécnica e de Computadores da Faculdade de Engenharia da Universidade do Porto;
+[nome], professor catedrático do Departamento de Engenharia Eletrotécnica e de Computadores da Faculdade de Engenharia da Universidade do Porto;
 
-Marta Cristina Cardoso Oliveira, professora associada com agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+[nome], professora associada com agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Fernando José Teixeira Estevão Ferreira, professor associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+[nome], professor associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Mahmoud Tavakoli, professor associado com agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+[nome], professor associado com agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Nas suas faltas e impedimentos, o/a presidente do júri será substituído/a pelo Doutor Luís José Proença de Figueiredo Neves, professor catedrático e Vice-Reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pela Doutora Marta Cristina Cardoso Oliveira, professora associada com agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
+Nas suas faltas e impedimentos, o/a presidente do júri será substituído/a pelo Doutor [nome], professor catedrático e Vice-Reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pela Doutora [nome], professora associada com agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
 
 4 de fevereiro de 2025. - A Diretora de Serviço de Recursos Humanos, Maria Helena da Silva Matos.
 

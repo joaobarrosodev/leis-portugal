@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 53/2011
 
-O despacho n.º 18 877/2010, de cessação da comissão de serviço, a seu pedido, como chefe da Delegação Regional do Alentejo, do Instituto Geográfico Português, da licenciada Rita Maria Sequeira, publicado no Diário da República, 2.ª série, n.º 245, de 21 de Dezembro de 2010, saiu com inexactidão. Assim, rectifica-se que onde se lê «(com efeitos a partir de 14 de Fevereiro de 2010)» deve ler-se «(com efeitos a partir de 14 de Fevereiro de 2011)».
+O despacho n.º 18 877/2010, de cessação da comissão de serviço, a seu pedido, como chefe da Delegação Regional do Alentejo, do Instituto Geográfico Português, da licenciada [nome], publicado no Diário da República, 2.ª série, n.º 245, de 21 de Dezembro de 2010, saiu com inexactidão. Assim, rectifica-se que onde se lê «(com efeitos a partir de 14 de Fevereiro de 2010)» deve ler-se «(com efeitos a partir de 14 de Fevereiro de 2011)».
 
 29 de Dezembro de 2010. - A Directora de Serviços de Gestão de Recursos Internos, Ana Cristina Andrade.
 

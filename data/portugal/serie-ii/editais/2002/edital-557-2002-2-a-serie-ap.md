@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2266,7 +2268,7 @@ Sem prejuízo do disposto no número anterior, poderão participar na feira de a
 
 1 - A participação na feira de artesanato de Oliveira de Azeméis deverá ser precedida de requerimento para o efeito, onde se identifique o participante, os objectivos da participação e descrição sumária do conteúdo dessa participação, bem como a área de exposição e localização preferidas.
 
-2 - Os requerimentos deverão dar entrada no secretariado a que se refere o artigo 7.º, n.º 3, do presente Regulamento, que funciona na Rua de António Alegria, 184, 3720-234 Oliveira de Azeméis, até 60 dias anteriores ao início do evento.
+2 - Os requerimentos deverão dar entrada no secretariado a que se refere o artigo 7.º, n.º 3, do presente Regulamento, que funciona na Rua [morada], [morada] Oliveira de Azeméis, até 60 dias anteriores ao início do evento.
 
 3 - No requerimento devem os participantes declarar expressamente que aceitam e cumprirão o estatuído no presente Regulamento.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 345/2001 (2.ª série)
 
-Declaração n.º 345/2001 (2.ª série). - Torna-se público ter sido declarada nula, por deliberação do conselho de administração do Hospital de Garcia de Orta de 30 de Outubro de 2001, a nomeação na categoria de chefe de repartição da área de aprovisionamento de Maria Celisa Freitas Ferreira Borges, em consequência do despacho do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 22 de Junho de 2001, que concedeu provimento ao recurso hierárquico interposto do acto de homologação da lista de classificação final relativa ao concurso aberto para aquela categoria, por aviso publicado na 2.ª série do Diário da República de 3 de Março de 2000.
+Declaração n.º 345/2001 (2.ª série). - Torna-se público ter sido declarada nula, por deliberação do conselho de administração do Hospital de Garcia de Orta de 30 de Outubro de 2001, a nomeação na categoria de chefe de repartição da área de aprovisionamento de [nome], em consequência do despacho do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 22 de Junho de 2001, que concedeu provimento ao recurso hierárquico interposto do acto de homologação da lista de classificação final relativa ao concurso aberto para aquela categoria, por aviso publicado na 2.ª série do Diário da República de 3 de Março de 2000.
 
 9 de Novembro de 2001. - O Director de Serviços de Gestão de Recursos Humanos, em regime de substituição, Dionísio Guerreiro.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Preâmbulo
 
 No uso dos poderes regulamentares conferidos as autarquias locais, pelos artigos 114.º e 241.º da Constituição da República Portuguesa e da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro nomeadamente no seu artigo 33.º n.º 1 alínea k), o), p), r), u), v), ff), e do artigo 25.º n.º 1 alínea g), a Câmara Municipal de Castro Daire em reunião de 24/03/2022 e a Assembleia Municipal em Reunião de 30/06/2022 aprovam o presente Regulamento.
 
-Elabora-se o Regulamento Interno do Balneário das Termas do Carvalhal, com respeito pelos princípios da legalidade, igualdade e imparcialidade, elaborado de acordo com os princípios consignados nos artigos 3.º, 6.º e 9.º da Lei do Código do Procedimento Administrativo, bem como de acordo com os artigos 97.º, 98.º, 99.º, 100.º e 101.º do mesmo normativo legal.
+Elabora-se o Regulamento Interno do Balneário das Termas [nome], com respeito pelos princípios da legalidade, igualdade e imparcialidade, elaborado de acordo com os princípios consignados nos artigos 3.º, 6.º e 9.º da Lei do Código do Procedimento Administrativo, bem como de acordo com os artigos 97.º, 98.º, 99.º, 100.º e 101.º do mesmo normativo legal.
 
 Nota Justificativa
 
@@ -125,7 +127,7 @@ Devido à importância que o Estabelecimento Termal e as Estruturas de Lazer env
 
 O nosso território é rico e com distintas ofertas turísticas e, o funcionamento do Complexo Termal é uma mais-valia, pois pode funcionar como um elemento diferenciador e atrativo para todos aqueles que nos visitam, permitindo também o desenvolvimento de diversas atividades lúdicas.
 
-Neste sentido, na reunião do Executivo Municipal de 24 de março de 2022, foi deliberada a abertura de procedimento, bem como a constituição de interessados no processo, para a alteração ao Regulamento Interno das Termas do Carvalhal e a respetiva publicitação, pelo prazo de 10 dias, no portal do Município de Castro Daire, nos termos do artigo 98.º n.º 1 do CPA.
+Neste sentido, na reunião do Executivo Municipal de 24 de março de 2022, foi deliberada a abertura de procedimento, bem como a constituição de interessados no processo, para a alteração ao Regulamento Interno das Termas [nome] e a respetiva publicitação, pelo prazo de 10 dias, no portal do Município de Castro Daire, nos termos do artigo 98.º n.º 1 do CPA.
 
 Foi dado cumprimento ao disposto no artigo 99.º do CPA, no que respeita à ponderação dos custos e benefícios das medidas projetadas. O projeto do regulamento, não está sujeito a audiência dos interessados, nos termos do artigo 100.º n.º 4 do CPA, uma vez que não houve constituição de interessados. Uma vez que a natureza da matéria não o justifica, não haverá lugar a consulta pública, nos termos do artigo 101.º, n.º 1, do CPA.
 
@@ -169,11 +171,11 @@ l) Serviços Acrescentados ou Colaterais, que são independentes dos serviços f
 
 ###### Artigo 3.º — Tipo de Estabelecimento e Indicações Terapêuticas
 
-1 - O Balneário das Termas do Carvalhal é um balneário de tratamento termal com prestação de cuidados de saúde, sem área de internamento.
+1 - O Balneário das Termas [nome] é um balneário de tratamento termal com prestação de cuidados de saúde, sem área de internamento.
 
 2 - As indicações terapêuticas reconhecidas à água mineral natural das Termas do Carvalhal em geral, pelo despacho conjunto de 1989, são as seguintes:
 
-a) Doenças Reumatológicas e Músculo-Esqueléticas;
+a) Doenças [nome];
 
 b) Doenças do Aparelho Respiratório;
 
@@ -183,11 +185,11 @@ d) Doenças do Aparelho Digestivo.
 
 ###### Artigo 4.º — Tipos de Tratamentos
 
-O Balneário das Termas do Carvalhal presta os tipos de tratamentos termais que se seguem:
+O Balneário das Termas [nome] presta os tipos de tratamentos termais que se seguem:
 
 1 - Serviços Fundamentais - tratamentos prestados mediante técnicas termais (hidroterapia/balneoterapia) e de acordo com as indicações terapêuticas referidas no artigo anterior:
 
-a) Doenças Reumatológicas e Músculo-Esqueléticas:
+a) Doenças [nome]:
 
 Vapor parcial (mãos, pés e coluna);
 
@@ -265,7 +267,7 @@ j) Pronunciar-se sobre as reclamações apresentadas pelos termalistas ou outros
 
 ###### Artigo 8.º — Época Termal
 
-A época termal das Termas do Carvalhal é definida anualmente pelo Presidente da Câmara de Castro Daire.
+A época termal das Termas do Carvalhal é definida anualmente pelo Presidente da Câmara de [nome].
 
 ###### Artigo 9.º — Consultas Médicas
 
@@ -301,9 +303,9 @@ b) Receber o reembolso das importâncias despendidas na aquisição dos tratamen
 
 ###### Artigo 14.º — Isenções e descontos
 
-1 - As Termas do Carvalhal não procedem a isenções de tratamentos, salvo casos pontuais, devidamente fundamentados pelo técnico responsável e deliberados pela Câmara Municipal.
+1 - [nome] não procedem a isenções de tratamentos, salvo casos pontuais, devidamente fundamentados pelo técnico responsável e deliberados pela Câmara Municipal.
 
-2 - As Termas do Carvalhal podem conceder outros descontos, desde que previstos em Regulamentos Municipais em vigor.
+2 - [nome] podem conceder outros descontos, desde que previstos em Regulamentos Municipais em vigor.
 
 ### CAPÍTULO II — Direitos e deveres dos termalistas
 
@@ -371,7 +373,7 @@ j) Levar do Balneário toalhas ou outros utensílios de utilização exclusiva n
 
 ###### Artigo 17.º — Guarda dos Objetos e Valores dos Termalistas
 
-As Termas do Carvalhal não se responsabilizam pelo furto ou extravio dos objetos e valores pessoais que ocorram no Balneário.
+[nome] não se responsabilizam pelo furto ou extravio dos objetos e valores pessoais que ocorram no Balneário.
 
 ###### Artigo 18.º — Visitas
 
@@ -383,7 +385,7 @@ As visitas ao Balneário só poderão realizar-se mediante autorização do resp
 
 Estruturas de Lazer
 
-As Termas do Carvalhal dispõem, na sua zona envolvente, de um conjunto de estruturas de lazer, propriedades da Câmara Municipal de Castro Daire, que apoiam e complementam a oferta termal, bem como dinamizam e enriquecem a oferta turística de Castro Daire.
+[nome] dispõem, na sua zona envolvente, de um conjunto de estruturas de lazer, propriedades da Câmara Municipal de Castro Daire, que apoiam e complementam a oferta termal, bem como dinamizam e enriquecem a oferta turística de Castro Daire.
 
 O Complexo Termal é composto pelo Balneário Termal, Piscina Exterior, Polidesportivo, Parque Infantil e Equipamentos de Fitness.
 
@@ -393,11 +395,11 @@ Todo o funcionamento operacional das infraestruturas de lazer, assentará nas di
 
 ###### Artigo 20.º — Piscina Exterior
 
-O presente Regulamento estabelece as normas gerais e as condições de admissão, cedência, utilização e funcionamento das Piscinas Exteriores das Termas do Carvalhal.
+O presente Regulamento estabelece as normas gerais e as condições de admissão, cedência, utilização e funcionamento das Piscinas Exteriores das Termas [nome].
 
 ###### Artigo 21.º — Instalações
 
-As Piscinas Exteriores das Termas do Carvalhal são constituídas por:
+[nome] são constituídas por:
 
 a) Áreas para receção, atendimento e zona administrativa;
 
@@ -413,7 +415,7 @@ Os horários de abertura e encerramento serão estipulados pelo Presidente da C�
 
 ###### Artigo 23.º — Condições de utilizações das Piscinas Exteriores
 
-1 - A utilização das Piscinas Exteriores das Termas do Carvalhal é facultada a qualquer cidadão que adquira bilhete de entrada válido e desde que cumpra os seguintes requisitos:
+1 - A utilização das Piscinas Exteriores das Termas [nome] é facultada a qualquer cidadão que adquira bilhete de entrada válido e desde que cumpra os seguintes requisitos:
 
 a) Não é autorizada a entrada nas piscinas exteriores de menores de 10 anos que não se façam acompanhar por pessoa de maior idade que se responsabilize pela sua vigilância e comportamento;
 
@@ -451,13 +453,13 @@ p) Os utentes devem respeitar as ordens dos funcionários ao serviço nas piscin
 
 3 - Em caso de alteração das condições atmosféricas, ou outras situações imprevisíveis, não será restituído o valor pago.
 
-4 - Qualquer pessoa que não respeitar as presentes normas de utilização será convidada a sair das Piscinas Exteriores das Termas do Carvalhal para a tranquilidade dos demais e não lhes será restituído o valor do ingresso pago.
+4 - Qualquer pessoa que não respeitar as presentes normas de utilização será convidada a sair das Piscinas Exteriores das Termas [nome] para a tranquilidade dos demais e não lhes será restituído o valor do ingresso pago.
 
 5 - Não são aceites quaisquer tipos de reservas de entradas ou aluguer de serviços.
 
-6 - As Termas do Carvalhal não se responsabilizam por pertences deixados espalhados ao acaso no recinto.
+6 - [nome] não se responsabilizam por pertences deixados espalhados ao acaso no recinto.
 
-7 - Qualquer dano causado às instalações das Piscinas Exteriores das Termas do Carvalhal ou a terceiros, mesmo involuntariamente deverá ser pago no ato.
+7 - Qualquer dano causado às instalações das Piscinas Exteriores das Termas [nome] ou a terceiros, mesmo involuntariamente deverá ser pago no ato.
 
 ###### Artigo 24.º — Polidesportivo|Parque Infantil|Equipamentos de Fitness
 
@@ -471,7 +473,7 @@ p) Os utentes devem respeitar as ordens dos funcionários ao serviço nas piscin
 
 ###### Artigo 25.º — Gestão e Funcionamento
 
-A Gestão e Funcionamento do Polidesportivo, Parque Infantil e Equipamentos de Fitness são asseguradas pelo Estabelecimento Termal das Termas do Carvalhal.
+A Gestão e Funcionamento do Polidesportivo, Parque Infantil e Equipamentos de Fitness são asseguradas pelo Estabelecimento Termal das Termas [nome].
 
 ###### Artigo 26.º — Horário de Funcionamento
 
@@ -495,11 +497,11 @@ As entidades utilizadoras/utentes do Polidesportivo, Parque Infantil e Equipamen
 
 ###### Artigo 30.º — Policiamento e autorizações
 
-As entidades que utilizam o Polidesportivo das Termas do Carvalhal são responsáveis pelo seu policiamento durante a realização de eventos que o determinam, assim como, pela obtenção de licenças ou autorizações necessárias à realização das iniciativas que delas careçam.
+As entidades que utilizam o Polidesportivo das Termas [nome] são responsáveis pelo seu policiamento durante a realização de eventos que o determinam, assim como, pela obtenção de licenças ou autorizações necessárias à realização das iniciativas que delas careçam.
 
 ###### Artigo 31.º — Obrigações gerais da entidade utilizadora/ utilizadores
 
-As entidades que obtenham autorização para utilizar as instalações do Polidesportivo das Termas do Carvalhal ficam obrigadas, nomeadamente:
+As entidades que obtenham autorização para utilizar as instalações do Polidesportivo das Termas [nome] ficam obrigadas, nomeadamente:
 
 a) A respeitar e cumprir as regras constantes do presente regulamento, respetivos anexos e legislação em vigor;
 
@@ -507,7 +509,7 @@ b) A acatar, rigorosamente, as instruções que forem dadas pelo pessoal de serv
 
 c) A utilizar efetivamente as instalações, conforme o requerimento de candidatura referida no n.º 1 do artigo 9.º e de acordo com o escalonamento estabelecido;
 
-d) A apresentar, sempre que solicitado por funcionários afetos ao Polidesportivo das Termas do Carvalhal, os elementos de identificação de praticantes, técnicos, dirigentes, juízes, médicos, paramédicos e outros agentes que acompanhem diretamente a respetiva atividade desportiva;
+d) A apresentar, sempre que solicitado por funcionários afetos ao Polidesportivo das Termas [nome], os elementos de identificação de praticantes, técnicos, dirigentes, juízes, médicos, paramédicos e outros agentes que acompanhem diretamente a respetiva atividade desportiva;
 
 e) A zelar pela conservação dos materiais e equipamentos que utilizarem;
 
@@ -541,7 +543,7 @@ f) Entre outras legalmente previstas.
 
 2 - Pessoalmente, deverão ser apresentadas ao responsável presente no momento, que as analisará e que, na medida do possível promoverá as diligências adequadas para a resolução do problema apresentado.
 
-3 - As Termas do Carvalhal possuem "Livro de Reclamações" que se encontra disponível nos serviços administrativos.
+3 - [nome] possuem "Livro de Reclamações" que se encontra disponível nos serviços administrativos.
 
 ###### Artigo 35.º — Disposições Finais
 

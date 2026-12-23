@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1132/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 6 de Junho de 2000:
 
-Fernanda Maria Dinis Fernandes Martins Mendes, assessora, ramo de laboratório, da carreira técnica superior de saúde, do quadro de pessoal deste Hospital - nomeada, precedendo concurso, assessora superior, ramo de laboratório, da carreira técnica superior de saúde, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
+[nome], assessora, ramo de laboratório, da carreira técnica superior de saúde, do quadro de pessoal deste Hospital - nomeada, precedendo concurso, assessora superior, ramo de laboratório, da carreira técnica superior de saúde, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
 
-Maria do Carmo Pimentel do Amaral Henriques, assistente graduada de patologia clínica, da carreira médica hospitalar, do quadro de pessoal deste Hospital - nomeada, precedendo concurso público, chefe de serviço de patologia clínica, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
+[nome], assistente graduada de patologia clínica, da carreira médica hospitalar, do quadro de pessoal deste Hospital - nomeada, precedendo concurso público, chefe de serviço de patologia clínica, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
 
-Maria Helena Lucas Marques Guedes, técnica principal de anatomia patológica, citológica e tanatológica, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital - nomeada, precedendo concurso público, técnica especialista de anatomia patológica, citológica e tanatológica, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
+[nome], técnica principal de anatomia patológica, citológica e tanatológica, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital - nomeada, precedendo concurso público, técnica especialista de anatomia patológica, citológica e tanatológica, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
 
 (Isentos de visto do Tribunal de Contas.)
 

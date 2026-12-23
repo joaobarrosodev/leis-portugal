@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,15 +105,15 @@ Delegação de Competências
 
 Considerando:
 
-a) A ausência do Vice-Presidente, Professor José Manuel Silva, no período de 1 a 16 de agosto de 2013, por motivo de férias;
+a) A ausência do Vice-Presidente, Professor [nome], no período de 1 a 16 de agosto de 2013, por motivo de férias;
 
-b) A ausência da Administradora, Eugénia Maria Lucas Ribeiro, no período de 7 a 28 de agosto de 2013, por motivo de férias;
+b) A ausência da Administradora, [nome], no período de 7 a 28 de agosto de 2013, por motivo de férias;
 
-c) A ausência do Presidente, Professor Nuno André Oliveira Mangas Pereira, no período de 12 a 30 de agosto de 2013, por motivo de férias;
+c) A ausência do Presidente, Professor [nome], no período de 12 a 30 de agosto de 2013, por motivo de férias;
 
-d) A ausência do Vice-Presidente, Professor João Paulo dos Santos Marques, no período de 16 a 30 de agosto de 2013, por motivo de férias;
+d) A ausência do Vice-Presidente, Professor [nome], no período de 16 a 30 de agosto de 2013, por motivo de férias;
 
-e) A ausência do Vice-Presidente, Professor Luís Lima Santos, no período de 19 de agosto a 6 de setembro de 2013, por motivo de férias;
+e) A ausência do Vice-Presidente, Professor [nome], no período de 19 de agosto a 6 de setembro de 2013, por motivo de férias;
 
 f) A necessidade de assegurar a gestão corrente do Instituto Politécnico de Leiria durante esse período; assim como,
 
@@ -125,7 +127,7 @@ j) O disposto no artigo 23.º do [Decreto-Lei n.º 155/92](https://diariodarepub
 
 k) As normas constantes dos artigos 35.º a 41.º do Código do Procedimento Administrativo;
 
-O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 11 de julho de 2013, deliberou delegar no Presidente, Professor Nuno André Oliveira Mangas Pereira, no período de 1 a 9 de agosto de 2013, no Vice-Presidente, Professor João Paulo dos Santos Marques, no período de 12 a 14 de agosto de 2013 no Vice-Presidente, Professor Luís Lima Santos, no dia 16 de agosto de 2013, e no Vice-Presidente, Professor José Manuel Silva, no período de 19 a 30 de agosto de 2013, a competência para autorizar despesas e pagamentos até ao limite legalmente atribuído ao Conselho de Gestão.
+O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 11 de julho de 2013, deliberou delegar no Presidente, Professor [nome], no período de 1 a 9 de agosto de 2013, no Vice-Presidente, Professor [nome], no período de 12 a 14 de agosto de 2013 no Vice-Presidente, Professor [nome], no dia 16 de agosto de 2013, e no Vice-Presidente, Professor [nome], no período de 19 a 30 de agosto de 2013, a competência para autorizar despesas e pagamentos até ao limite legalmente atribuído ao Conselho de Gestão.
 
 A presente deliberação produz efeitos desde a data da sua assinatura.
 

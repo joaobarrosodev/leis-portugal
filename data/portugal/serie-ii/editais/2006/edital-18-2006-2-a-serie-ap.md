@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Edital n.º 18/2006 (2.ª série) - AP. - Plano de Pormenor da UNOR2 - Projecto 
 
 A proposta do plano, o parecer da Comissão de Coordenação e Desenvolvimento Regional e os demais pareceres emitidos pelas entidades consultadas encontram-se disponíveis no gabinete técnico do município de Borba.
 
-A formulação de sugestões e observações, bem como a apresentação de reclamações que possam ser consideradas no âmbito do respectivo procedimento de elaboração, deverão ser endereçadas, por escrito, ao presidente da Câmara Municipal de Borba (identificando claramente tratar-se de assunto relativo ao Plano de Pormenor da UNOR2 - Projecto de Intervenção em Espaço Rural) para a seguinte morada: Praça da República, 7150-249 Borba.
+A formulação de sugestões e observações, bem como a apresentação de reclamações que possam ser consideradas no âmbito do respectivo procedimento de elaboração, deverão ser endereçadas, por escrito, ao presidente da Câmara Municipal de Borba (identificando claramente tratar-se de assunto relativo ao Plano de Pormenor da UNOR2 - Projecto de Intervenção em Espaço Rural) para a seguinte morada: Praça [morada]-249 Borba.
 
 Para conhecimento geral se publica o presente edital e outros de igual teor que vão ser afixados nos locais do costume e publicados na imprensa regional e nacional.
 

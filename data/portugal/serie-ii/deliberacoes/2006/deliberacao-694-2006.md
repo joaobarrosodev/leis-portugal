@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 694/2006. - Por deliberação do conselho de administração deste Hospital de 19 de Abril de 2006:
 
-Manuel Gonçalves Gomes Loureiro, assistente hospitalar de ortopedia, do quadro de pessoal deste Hospital - autorizada, a seu pedido, a cessação do regime de dedicação exclusiva (quarenta e duas horas semanais), com efeitos a 1 de Maio de 2006, inclusive.
+[nome], assistente hospitalar de ortopedia, do quadro de pessoal deste Hospital - autorizada, a seu pedido, a cessação do regime de dedicação exclusiva (quarenta e duas horas semanais), com efeitos a 1 de Maio de 2006, inclusive.
 
 10 de Maio de 2006. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

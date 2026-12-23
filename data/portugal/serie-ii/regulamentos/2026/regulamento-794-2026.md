@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -169,7 +171,7 @@ d) Apoio logístico de caráter pontual.
 
 ###### Artigo 8.º — Apoio a Iniciativa e Eventos Pontuais
 
-De forma excecional, e tendo em conta situações de especial relevância para a freguesia, pode ser atribuído, através de protocolo aprovado pela Assembleia de Freguesia, um apoio financeiro anual até ao montante máximo de 10.000,00 € (dez mil euros) à associação ou entidade que, em cada ano, assuma, mediante candidatura e reconhecimento formal pela Junta de Freguesia, a organização das Festas Tradicionais da freguesia, designadamente as Festas Religiosas em honra de S. Bráz e de S. Sebastião.
+De forma excecional, e tendo em conta situações de especial relevância para a freguesia, pode ser atribuído, através de protocolo aprovado pela Assembleia de Freguesia, um apoio financeiro anual até ao montante máximo de 10.000,00 € (dez mil euros) à associação ou entidade que, em cada ano, assuma, mediante candidatura e reconhecimento formal pela Junta de Freguesia, a organização das Festas Tradicionais da freguesia, designadamente as Festas Religiosas em honra de [nome] e de S. Sebastião.
 
 ###### Artigo 9.º — Apoio a Infraestruturas
 

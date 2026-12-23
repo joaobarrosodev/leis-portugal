@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1569/2003
 
-Deliberação n.º 1569/2003. - Ao abrigo dos artigos 36.º e 37 do Código do Procedimento Administrativo e no uso da faculdade conferida pelo despacho n.º 18 925/2002, de 30 de Junho, do Secretário de Estado Adjunto do Ministro da Saúde, uma vez que se alterou o titular do cargo de coordenador da Sub-Região de Saúde do Porto, o conselho de administração da Administração Regional de Saúde do Norte delibera que as subdelegações de competência efectuadas pelas deliberações n.os 1644/2002, publicada no Diário da República, 2.ª série, n.º 275, de 28 de Novembro de 2002, 285/2003, publicada no Diário da República, 2.ª série, n.º 48, de 26 Fevereiro de 2003, 768/2003, publicada no Diário da República, 2.ª série, n.º 123, de 28 de Maio de 2003, 803/2003, publicada no Diário da República, 2.ª série, n.º 132, de 7 de Junho de 2003, 969/2003, publicada no Diário da República, 2.ª série, n.º 155, de 8 de Julho de 2003, e 1163/2003, publicada no Diário da República, 2.ª série, n.º 181, de 7 de Agosto de 2003, se mantenham para a licenciada Maria Georgina da Cruz Martins Correia, coordenadora da Sub-Região de Saúde do Porto, com a faculdade de subdelegar.
+Deliberação n.º 1569/2003. - Ao abrigo dos artigos 36.º e 37 do Código do Procedimento Administrativo e no uso da faculdade conferida pelo despacho n.º 18 925/2002, de 30 de Junho, do Secretário de Estado Adjunto do Ministro da Saúde, uma vez que se alterou o titular do cargo de coordenador da Sub-Região de Saúde do Porto, o conselho de administração da Administração Regional de Saúde do Norte delibera que as subdelegações de competência efectuadas pelas deliberações n.os 1644/2002, publicada no Diário da República, 2.ª série, n.º 275, de 28 de Novembro de 2002, 285/2003, publicada no Diário da República, 2.ª série, n.º 48, de 26 Fevereiro de 2003, 768/2003, publicada no Diário da República, 2.ª série, n.º 123, de 28 de Maio de 2003, 803/2003, publicada no Diário da República, 2.ª série, n.º 132, de 7 de Junho de 2003, 969/2003, publicada no Diário da República, 2.ª série, n.º 155, de 8 de Julho de 2003, e 1163/2003, publicada no Diário da República, 2.ª série, n.º 181, de 7 de Agosto de 2003, se mantenham para a licenciada [nome], coordenadora da Sub-Região de Saúde do Porto, com a faculdade de subdelegar.
 
 A presente deliberação produz efeitos a partir desta data, ficando ratificados todos os actos praticados pela mesma no âmbito desta delegação, desde a data do respectivo início de funções.
 

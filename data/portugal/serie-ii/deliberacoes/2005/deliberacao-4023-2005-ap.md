@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 4023/2005 - AP. - Por deliberação do conselho de administração de 16 de Novembro de 2005:
 
-Carla Sofia Duarte de Matos Silva - nomeada, precedendo concurso, técnica de 1.ª classe, área de audiologia, da carreira técnica de diagnóstico e terapêutica do quadro de pessoal deste Hospital, escalão 2, índice 135, com efeitos à data da publicação no Diário da República, ficando exonerada da situação anterior com efeitos àquela data. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, técnica de 1.ª classe, área de audiologia, da carreira técnica de diagnóstico e terapêutica do quadro de pessoal deste Hospital, escalão 2, índice 135, com efeitos à data da publicação no Diário da República, ficando exonerada da situação anterior com efeitos àquela data. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Novembro de 2005. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

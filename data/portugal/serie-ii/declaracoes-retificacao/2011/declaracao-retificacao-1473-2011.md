@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ Por ter sido publicado com inexactidão, procede-se à rectificação do despach
 
 A seguir se publica na íntegra o relatório rectificado do conselho científico, que produz efeitos jurídicos reportados a 5 de Julho de 2011:
 
-«Relatório do conselho científico sobre o contrato de trabalho em funções públicas por tempo indeterminado como professor auxiliar do Doutor João Salvador Velez Pacheco de Amorim
+«Relatório do conselho científico sobre o contrato de trabalho em funções públicas por tempo indeterminado como professor auxiliar do Doutor [nome]
 
-O relatório apresentado pelo professor auxiliar, em período experimental, Doutor João Salvador Velez Pacheco de Amorim, tendo em vista a manutenção do contrato por tempo indeterminado, foi apreciado pelos professores catedráticos Doutores Paulo Jorge Fonseca Ferreira da Cunha e Luís Filipe Colaço Antunes.
+O relatório apresentado pelo professor auxiliar, em período experimental, Doutor [nome], tendo em vista a manutenção do contrato por tempo indeterminado, foi apreciado pelos professores catedráticos Doutores [nome].
 
 O conselho científico, reunido em 16 de Março de 2011, ponderados todos os elementos que instruíam o processo, aprovou por maioria dos professores catedráticos e associados com contrato por tempo indeterminado, em regime de tenure, presentes na referida reunião, a consolidação do seu contrato em funções públicas, por tempo indeterminado, na mesma categoria, nos termos do disposto no n.º 3 do artigo 19.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, republicado em anexo ao [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de Agosto, alterado pela [Lei n.º 8/2010](https://diariodarepublica.pt/dr/detalhe/lei/8-2010-615031), de 13 de Maio.
 

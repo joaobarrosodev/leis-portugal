@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2662983:por
 title: Portaria n.º 188/2009
 short_title: null
-summary: Promoção do 7100108, Olavo da Costa Gomes
+summary: Promoção do [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior, ao abrigo da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo Decreto-Lei número 236/99, de 25 de Junho, com alterações introduzidas pelo Decreto-Lei número 197-A/2003, de 30 de Agosto, e atento o disposto no número 1 do artigo 4.º deste mesmo Decreto-Lei conjugado com o artigo 166.º e número 1 do 167.º do mesmo estatuto, ingressar no quadro especial da classe de Médicos Navais, no posto de segundo-tenente, nos termos do número 26 da Portaria 632/78, de 21 de Outubro, o candidato licenciado em Medicina, graduado em subtenente:
 
-7100108 Olavo da Costa Gomes
+[número] [nome]
 
 (no quadro) a contar de 05 de Dezembro de 2008, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os respectivos vencimentos do novo posto, nos termos do número 2 do artigo 68.º do EMFAR, ficando colocado no 1.º escalão do posto.
 
-Este oficial, após o seu ingresso, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 7100206 segundo-tenente da classe de Médicos Navais Alípio Garcia Pestana Araújo.
+Este oficial, após o seu ingresso, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] segundo-tenente da classe de Médicos Navais [nome].
 
 27 de Janeiro de 2009. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

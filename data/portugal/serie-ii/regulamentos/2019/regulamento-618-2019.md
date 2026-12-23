@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -212,7 +214,7 @@ d) Efetuado de uma única vez para todos os campos de férias desse ano letivo;
 
 e) Pode não ter custos de inscrição associados.
 
-3 - Estão excluídas deste pagamento as crianças e jovens que se encontrem institucionalizados ou sinalizados pela Comissão de Proteção de Crianças e Jovens de Alvito.
+3 - Estão excluídas deste pagamento as crianças e jovens que se encontrem institucionalizados ou sinalizados pela Comissão de Proteção de Crianças e Jovens [nome].
 
 4 - O pagamento da inscrição de participantes, quando existir, deve ser feito em numerário ou cheque, emitido à ordem do Município de Alvito, nos balcões únicos de ambas as freguesias;
 

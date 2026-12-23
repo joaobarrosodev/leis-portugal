@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 280/2024
 
-1 - O Conselho Técnico-Científico reunido a 07/02/2024, deliberou delegar na sua Presidente, Professora Doutora Maria Fernanda Ferreira Antunes, ao abrigo do n.º 4 do artigo 44.º do Código de Procedimento Administrativo, a competência de analisar, decidir e emitir parecer sobre:
+1 - O Conselho Técnico-Científico reunido a 07/02/2024, deliberou delegar na sua Presidente, Professora [nome], ao abrigo do n.º 4 do artigo 44.º do Código de Procedimento Administrativo, a competência de analisar, decidir e emitir parecer sobre:
 
 a) Pedidos de participação em eventos de caráter científico de curta duração designadamente, congressos, seminários, colóquios e eventos análogos, a realizar no país ou no estrangeiro;
 
@@ -103,7 +105,7 @@ h) Nomear dois professores para integrarem como vogais o júri de reconhecimento
 
 i) Realização de eventos de caráter científico na ESEC.
 
-2 - O Conselho Técnico-Científico reunido a 23/03/2022, deliberou delegar na sua Presidente, Professora Doutora Maria Fernanda Ferreira Antunes, a competência para aprovar a proposta de indicação de docente a integrar o júri de Provas de Especialista por parte do grupo Científico e Disciplinar.
+2 - O Conselho Técnico-Científico reunido a 23/03/2022, deliberou delegar na sua Presidente, Professora [nome], a competência para aprovar a proposta de indicação de docente a integrar o júri de Provas de Especialista por parte do grupo Científico e Disciplinar.
 
 3 - A presente delegação de competências considera-se efetuada sem prejuízo dos poderes de avocação e de revogação dos atos praticados pelo delegado e produz efeitos a partir da data da sua publicação no Diário da República, considerando-se ratificados os atos entretanto praticados nas matérias delegadas.
 

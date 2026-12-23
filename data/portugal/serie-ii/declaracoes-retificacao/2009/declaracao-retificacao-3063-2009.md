@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 3063/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 225, de 19 de Novembro de 2009, o despacho (extracto) n.º 25 384/2009, referente a licença sem vencimento do assistente graduado de clínica geral Vítor João Silva Cardoso, rectifica-se que onde se lê «com efeitos a 28 de Setembro de 2009» deve ler-se «com efeitos a 12 de Outubro de 2009».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 225, de 19 de Novembro de 2009, o despacho (extracto) n.º 25 384/2009, referente a licença sem vencimento do assistente graduado de clínica geral [nome], rectifica-se que onde se lê «com efeitos a 28 de Setembro de 2009» deve ler-se «com efeitos a 12 de Outubro de 2009».
 
 19 de Novembro de 2009. - O Presidente do Conselho Directivo, Rui Portugal.
 

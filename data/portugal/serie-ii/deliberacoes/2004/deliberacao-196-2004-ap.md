@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 196/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 22 de Outubro de 2003:
 
-Maria Manuela Esteves Martins Alves, assistente graduada da carreira médica de clínica geral - autorizada a atribuição do regime de trabalho de dedicação exclusiva e horário de quarenta e duas horas semanais, com efeitos a partir de 1 de Janeiro de 2004.
+[nome], assistente graduada da carreira médica de clínica geral - autorizada a atribuição do regime de trabalho de dedicação exclusiva e horário de quarenta e duas horas semanais, com efeitos a partir de 1 de Janeiro de 2004.
 
 5 de Janeiro de 2004. - A Coordenadora, Maria Leonor Eirado.

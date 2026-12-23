@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 Rectificação n.º 2992/2000. - Para os devidos efeitos se declara que a resolução n.º 140/2000 (2.ª série), publicada no Diário da República, 2.ª série, n.º 224, de 27 de Setembro de 2000, cujo original se encontra arquivado nesta Secretaria-Geral, saiu com a seguinte inexactidão, que assim se rectifica:
 
-No n.º 1, onde se lê "e inscrito na matriz sob o artigo U00667," deve ler-se "e inscrito na matriz sob o artigo 657,".
+No n.º 1, onde se lê "e inscrito na matriz sob o artigo U[número]," deve ler-se "e inscrito na matriz sob o artigo [número],".
 
 27 de Novembro de 2000. - O Secretário-Geral, Alexandre Figueiredo.

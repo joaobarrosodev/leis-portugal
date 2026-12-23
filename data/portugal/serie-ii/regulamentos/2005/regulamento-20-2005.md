@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -196,28 +198,28 @@ Nota. - Os seminários em clássicos de línguas estrangeiras serão leccionados
 
 Professores responsáveis:
 
-Coordenadora - Maria de Fátima Aires Pereira Marinho Saraiva.
+Coordenadora - [nome].
 
 Corpo docente:
 
-Ana Isabel Martinez Pereira.
+[nome].
 
-Carlos Manuel da Rocha Borges de Azevedo.
+[nome].
 
-Gonçalo José do Vale Peixoto Vilas-Boas.
+[nome].
 
-Luís Fernando de Sá Fardilha.
+[nome].
 
-Maria de Fátima Aires Pereira Marinho Saraiva.
+[nome].
 
-Maria de Fátima da Costa Outeirinho.
+[nome].
 
-Maria Isabel da Silva Pires de Lima.
+[nome].
 
-Maria João Pinto Coelho Reynaud.
+[nome].
 
-Nuno Manuel Dias Pinto Ribeiro.
+[nome].
 
-Pedro Jorge Santos da Costa Eiras.
+[nome].
 
-Rosa Maria Martelo Fernandes Pereira.
+[nome].

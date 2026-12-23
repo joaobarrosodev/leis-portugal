@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 497/2011
 
 Por ter saído com inexactidão a publicitação inserta no Diário da República, 2.ª série, n.º 30, de 11 de Fevereiro de 2011, despacho n.º 3019/2011, procede-se à rectificação nos seguintes termos:
 
-Onde se lê «Nomeio, em comissão de serviço por três anos, como Chefe de Divisão de Apoio Logístico, a Licenciada Maria Zélia Moutinho Mendes dos Santos, técnica superior do mapa de pessoal do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., do Ministério da Saúde.» deve ler-se «Nomeio, em comissão de serviço por três anos, como chefe da Divisão de Apoio Logístico, a licenciada Maria Zélia Moutinho Mendes dos Santos, técnica superior do mapa de pessoal do Instituto Politécnico de Lisboa - Escola Superior de Tecnologia da Saúde de Lisboa, do Ministério da Ciência, Tecnologia e Ensino Superior.»
+Onde se lê «Nomeio, em comissão de serviço por três anos, como Chefe de Divisão de Apoio Logístico, a Licenciada [nome], técnica superior do mapa de pessoal do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., do Ministério da Saúde.» deve ler-se «Nomeio, em comissão de serviço por três anos, como chefe da Divisão de Apoio Logístico, a licenciada [nome], técnica superior do mapa de pessoal do Instituto Politécnico de Lisboa - Escola Superior de Tecnologia da Saúde de Lisboa, do Ministério da Ciência, Tecnologia e Ensino Superior.»
 
 21 de Fevereiro de 2011. - A Secretária-Geral, Maria João Lourenço.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -213,7 +215,7 @@ d) Estacionamento, local devidamente sinalizado, afeto exclusivamente ao estacio
 
 1 - A circulação de veículos afetos à atividade de animação turística está sujeita ao disposto no Regime Jurídico da Animação Turística, nos termos do [Decreto-Lei n.º 108/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2009-608703) de 15 de maio, com as alterações vigentes.
 
-2 - O operador titular de Licença municipal recebe, aquando da passagem do Alvará relativo à mesma e sempre após o pagamento das taxas previstas no Regulamento de Liquidação e Cobrança de Taxas Municipais da Nazaré, selos identificativos a apor nos veículos que comprovam a permissão para estacionamento e paragem nos locais adequados, conforme modelo constante do Anexo II.
+2 - O operador titular de Licença municipal recebe, aquando da passagem do Alvará relativo à mesma e sempre após o pagamento das taxas previstas no Regulamento de Liquidação e Cobrança de Taxas Municipais [nome], selos identificativos a apor nos veículos que comprovam a permissão para estacionamento e paragem nos locais adequados, conforme modelo constante do Anexo II.
 
 3 - O selo é emitido com a identificação do titular da licença, número de licença e respetiva validade e destina-se a identificar o veículo junto dos utentes e das entidades fiscalizadoras.
 
@@ -403,7 +405,7 @@ c) Sem cumprimento da sinalização e obrigações legais existentes, designadam
 
 ###### Artigo 15.º — Fiscalização
 
-Sem prejuízo das competências atribuídas por lei a outras entidades, a fiscalização do cumprimento do disposto no presente regulamento compete à Câmara Municipal de Nazaré, às autoridades policiais e à Nazaré Qualifica, E. M., Unipessoal Lda., na sua zona de intervenção.
+Sem prejuízo das competências atribuídas por lei a outras entidades, a fiscalização do cumprimento do disposto no presente regulamento compete à Câmara Municipal de Nazaré, às autoridades policiais e à [nome], E. M., [nome]., na sua zona de intervenção.
 
 ###### Artigo 16.º — Contraordenações
 

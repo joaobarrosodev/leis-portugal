@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 219/2000. - Por deliberação de 17 de Fevereiro de 2000 do conselho directivo:
 
-José Rafael Araújo da Fraga, técnico superior de 2.ª classe do quadro de pessoal do Intituto de Gestão Financeira da Segurança Social - nomeado técnico superior de 1.ª classe do referido Instituto, precedendo concurso de provimento, ficando posicionado no escalão 1, índice 460, considerando-se exonerado do lugar anterior a partir da data da aceitação do novo lugar. (Não carece de scalização prévia do Tribunal de Contas.)
+[nome], técnico superior de 2.ª classe do quadro de pessoal do Intituto de Gestão Financeira da Segurança Social - nomeado técnico superior de 1.ª classe do referido Instituto, precedendo concurso de provimento, ficando posicionado no escalão 1, índice 460, considerando-se exonerado do lugar anterior a partir da data da aceitação do novo lugar. (Não carece de scalização prévia do Tribunal de Contas.)
 
-23 de Fevereiro de 2000. - O Assessor do Conselho Directivo, Rui Corrêa de Mello.
+23 de Fevereiro de 2000. - O Assessor do Conselho Directivo, [nome].

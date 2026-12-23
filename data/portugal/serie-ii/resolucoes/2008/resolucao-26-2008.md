@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -76,9 +78,8 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1666138:por
-  label: "Confirmado nas funções de vogal do conselho directivo da Comissão do Mercado de Valores Mobiliários, o Prof. Doutor\
-    \ Carlos Francisco Ferreira Alves, nomeado pelo presente diploma, pela RES.30/2010.12.11.2010.PCM, DR.IIS [220] de 12.11.2010\0\
-    \0"
+  label: "Confirmado nas funções de vogal do conselho directivo da Comissão do Mercado de Valores Mobiliários, o Prof. [nome],\
+    \ nomeado pelo presente diploma, pela RES.30/2010.12.11.2010.PCM, DR.IIS [220] de 12.11.2010\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/30-2010-1666138
   date: '2010-11-12'
 - type: cites
@@ -103,13 +104,13 @@ validation:
 
 Nos termos do artigo 8.º do Estatuto da Comissão do Mercado de Valores Mobiliários (CMVM), aprovado pelo [Decreto-Lei n.º 473/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/473-1999-682985), de 8 de Novembro, o seu conselho directivo é composto por um presidente, um vice-presidente e três vogais, nomeados por resolução do Conselho de Ministros, sob proposta do Ministro das Finanças, por um período de cinco anos, de entre pessoas com reconhecida competência nas matérias incluídas nas atribuições da CMVM e de comprovada idoneidade e independência.
 
-Tendo em consideração que o licenciado Rui Manuel Correia Pedras renunciou, nos termos da alínea c) do n.º 1 do artigo 15.º do Estatuto da CMVM, ao cargo de vogal do conselho directivo da CMVM, cargo que exerceu de forma dedicada e competente, torna-se necessário nomear um novo vogal em sua substituição.
+Tendo em consideração que o licenciado [nome] renunciou, nos termos da alínea c) do n.º 1 do artigo 15.º do Estatuto da CMVM, ao cargo de vogal do conselho directivo da CMVM, cargo que exerceu de forma dedicada e competente, torna-se necessário nomear um novo vogal em sua substituição.
 
 Assim:
 
 Nos termos do artigo 8.º do Estatuto da Comissão do Mercado de Valores Mobiliários, aprovado pelo [Decreto-Lei n.º 473/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/473-1999-682985), de 8 de Novembro, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro de Estado e das Finanças, o Prof. Doutor Carlos Francisco Ferreira Alves para o cargo de vogal do conselho directivo da Comissão do Mercado de Valores Mobiliários.
+1 - Nomear, sob proposta do Ministro de Estado e das Finanças, o Prof. [nome] para o cargo de vogal do conselho directivo da Comissão do Mercado de Valores Mobiliários.
 
 2 - Determinar que a presente resolução produz efeitos a partir de 7 de Julho de 2008.
 

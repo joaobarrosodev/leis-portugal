@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 310/2009
 
-Considerando que pela portaria n.º 506-C/2005 (2.ª série), de 28 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 76, de 19 de Abril de 2005, do Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, do Ministro das Finanças e da Administração Pública e do Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, foi criado o grupo de trabalho Joint Project Team (JPT), composto por elementos do estaleiro alemão Howaldtswerke Deutsche Werft (HDW), por representantes do Estado Português, designados abreviadamente por JPT-Marinha, e por uma equipa dos Estaleiros Navais de Viana do Castelo (ENVC);
+Considerando que pela portaria n.º 506-C/2005 (2.ª série), de 28 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 76, de 19 de Abril de 2005, do Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, do Ministro das Finanças e da Administração Pública e do Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, foi criado o grupo de trabalho Joint Project Team (JPT), composto por elementos do estaleiro alemão [nome] (HDW), por representantes do Estado Português, designados abreviadamente por JPT-Marinha, e por uma equipa dos Estaleiros Navais de Viana do Castelo (ENVC);
 
 Considerando que o JPT tinha por objectivo o acompanhamento da elaboração do projecto de desenho básico do navio polivalente logístico (NPL), em Kiel na Alemanha, o qual ficou concluído em 2 de Janeiro de 2009:
 

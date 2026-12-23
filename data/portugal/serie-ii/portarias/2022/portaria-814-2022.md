@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,11 +107,11 @@ validation:
 
 # Portaria n.º 814/2022
 
-O Posto Duplo de Abastecimento de Combustíveis de Covas, situado numa das entradas de Guimarães, é uma obra da autoria do arquiteto Fernando Távora, enquadrada num plano de localização de postos de abastecimento que lhe fora encomendado pela SACOR em 1957. Projetado entre 1959 e 1961, e concluído em 1967, é composto por dois postos implantados em parcelas fronteiras, na encosta do vale de Creixomil.
+O Posto Duplo de Abastecimento de Combustíveis de Covas, situado numa das entradas de Guimarães, é uma obra da autoria do arquiteto [nome], enquadrada num plano de localização de postos de abastecimento que lhe fora encomendado pela SACOR em 1957. Projetado entre 1959 e 1961, e concluído em 1967, é composto por dois postos implantados em parcelas fronteiras, na encosta do vale de Creixomil.
 
 O núcleo funcional das bombas é composto por zona de abastecimento protegida por largas palas, completada, no edifício a poente, por uma área de serviço que aproveita o declive do terreno, respeitando o seu grande potencial cenográfico. Os arranjos exteriores constituem, de resto, um todo indissociável dos edifícios, sendo indispensáveis para a interpretação do conjunto.
 
-Embora o edifício se encontre parcialmente adulterado por intervenções posteriores, considera-se que não se encontra perdida a sua capacidade evocativa do projeto original, onde o granito local, o betão e o ferro se conjugam com a envolvente natural para compor uma obra de grande valor formal e conceptual, bem ilustrativa do alcance da obra de Fernando Távora e do seu posicionamento em relação aos desafios colocados pela arquitetura moderna.
+Embora o edifício se encontre parcialmente adulterado por intervenções posteriores, considera-se que não se encontra perdida a sua capacidade evocativa do projeto original, onde o granito local, o betão e o ferro se conjugam com a envolvente natural para compor uma obra de grande valor formal e conceptual, bem ilustrativa do alcance da obra de [nome] e do seu posicionamento em relação aos desafios colocados pela arquitetura moderna.
 
 A classificação do Posto Duplo de Abastecimento de Combustíveis de Covas reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao carácter matricial do bem, ao génio do respetivo criador, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística, e às circunstancias suscetíveis de acarretarem diminuição ou perda da sua perenidade ou integridade.
 

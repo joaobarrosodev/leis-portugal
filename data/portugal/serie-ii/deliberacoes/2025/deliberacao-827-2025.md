@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Faz-se público que por deliberação, de 26 de junho de 2025, do Conselho Diretivo do Instituto da Conservação da Natureza e das Florestas, IP (ICNF, IP):
 
-Por ter sido transmitido ao conselho diretivo do Instituto da Conservação da Natureza e das Florestas, IP (ICNF, IP), que é intenção da Ministra do Ambiente e Energia e do Ministro da Agricultura e Mar dar a anuência ao pedido de suspensão da comissão de serviço do Eng. Carlos Augusto Caimoto Amaral Ludovico, no cargo de diretor da Direção Regional da Conservação da Natureza e Florestas do Algarve (DRCNF-ALG), com efeitos a partir de 25 de junho de 2025 e considerando a necessidade de assegurar a direção e regular funcionamento destes serviços regionais durante a ausência do respetivo diretor regional, assim, ao abrigo das competências próprias previstas no artigo 6.º do [Decreto-Lei n.º 43/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2019-121712773), de 29 de março e no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, ambos na sua atual redação e, ainda, nos termos dos artigos 44.º a 48.º do Código do Procedimento Administrativo, são delegadas no Presidente do Conselho Diretivo, Eng. Nuno Miguel Soares Banza, no Vice-presidente, Dr. Paulo Jorge de Melo Chaves e Mendes Salsa e nos Vogais Eng.º Nuno Miguel Figueiredo e Silva de Sousa Sequeira Gama e Professor Dr. José Manuel Godinho Calado, a direção e gestão de toda a atividade e matérias da competência da DRCNF-ALG e respetivas unidades orgânicas.
+Por ter sido transmitido ao conselho diretivo do Instituto da Conservação da Natureza e das Florestas, IP (ICNF, IP), que é intenção da Ministra do Ambiente e Energia e do Ministro da Agricultura e Mar dar a anuência ao pedido de suspensão da comissão de serviço do Eng. [nome], no cargo de diretor da Direção Regional da Conservação da Natureza e Florestas do Algarve (DRCNF-ALG), com efeitos a partir de 25 de junho de 2025 e considerando a necessidade de assegurar a direção e regular funcionamento destes serviços regionais durante a ausência do respetivo diretor regional, assim, ao abrigo das competências próprias previstas no artigo 6.º do [Decreto-Lei n.º 43/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2019-121712773), de 29 de março e no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, ambos na sua atual redação e, ainda, nos termos dos artigos 44.º a 48.º do Código do Procedimento Administrativo, são delegadas no Presidente do Conselho Diretivo, Eng. Nuno Miguel Soares Banza, no Vice-presidente, Dr. [nome] e nos Vogais Eng.º [nome] e Professor Dr. [nome], a direção e gestão de toda a atividade e matérias da competência da DRCNF-ALG e respetivas unidades orgânicas.
 
 A presente deliberação produz efeitos imediatos.
 

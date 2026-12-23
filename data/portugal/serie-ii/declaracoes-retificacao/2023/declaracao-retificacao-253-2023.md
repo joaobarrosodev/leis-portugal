@@ -5,7 +5,7 @@ title: Declaração de Retificação n.º 253/2023
 short_title: null
 summary: Retifica o sumário do Despacho (extrato) n.º 13828/2022, publicado no Diário da República, 2.ª série, n.º 229, de
   28 de novembro de 2022, relativo à conclusão do período experimental, na carreira/categoria de técnico superior, da licenciada
-  Vanessa Isabel Oliveira Jauad Dantas
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Declaração de Retificação n.º 253/2023
 
-Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 13828/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/13828-2022-203943467), publicado no Diário da República, 2.ª série, n.º 229, de 28 de novembro de 2022, retifica-se o sumário, relativo à conclusão do período experimental, na carreira/categoria de técnico superior, da licenciada Vanessa Isabel Oliveira Jauad Dantas, pelo que, onde se lê «Conclusão do período experimental na carreira/categoria de assistente técnico,» deve ler-se «Conclusão do período experimental na carreira/categoria de técnico superior.».
+Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 13828/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/13828-2022-203943467), publicado no Diário da República, 2.ª série, n.º 229, de 28 de novembro de 2022, retifica-se o sumário, relativo à conclusão do período experimental, na carreira/categoria de técnico superior, da licenciada [nome], pelo que, onde se lê «Conclusão do período experimental na carreira/categoria de assistente técnico,» deve ler-se «Conclusão do período experimental na carreira/categoria de técnico superior.».
 
 13 de março de 2023. - A Coordenadora do Setor de Administração de Recursos Humanos, Helena Cristina Almeida Andrade Delca.
 

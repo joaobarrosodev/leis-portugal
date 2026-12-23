@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -209,8 +211,8 @@ QUADRO N.º 2
 | Unidade Curricular/Curricular Unit | Área científica/<br>Scientific Area | Duração/<br>Duration | Horas trabalho/<br>Working Hours | Horas contacto/Contact Hours (1) | ECTS | Observações/Observations |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | S | O |  |  |  |  |  |  |
-| Intermedialidades Literárias e Humanidades Digitais/Literary Intermedialities and Digital Humanities | EL | S | 280 | 48 | 16 | 10 | Obrigatória |
-| Cruzamentos Culturais Anglo-Portugueses/Anglo-Portuguese Cultural Crossways | EC | S | 280 | 48 | 16 | 10 | (a) |
+| Intermedialidades Literárias e Humanidades Digitais/[nome] and Digital Humanities | EL | S | 280 | 48 | 16 | 10 | Obrigatória |
+| Cruzamentos Culturais Anglo-Portugueses/[nome] | EC | S | 280 | 48 | 16 | 10 | (a) |
 | Representações Americanas: Identidade, Cultura e Artes/American Representations: Identity, Culture and the Arts | EC | S | 280 | 48 | 16 | 10 | (a) |
 | Tópicos de Literatura Britânica Contemporânea/Topics in Contemporary British Literature | EL | S | 280 | 48 | 16 | 10 | (a) |
 | Escrita de Viagem no Mundo de Língua Inglesa/Travel Writing in the English Speaking World | EL | S | 280 | 48 | 16 | 10 | (a) |
@@ -228,10 +230,10 @@ QUADRO N.º 3
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | S | O |  |  |  |  |  |  |
 | Estudos Pós-Coloniais: Literatura, Cultura e Artes/Postcolonial Studies: Literature, Culture and the Arts | EC | S | 280 | 48 | 16 | 10 | (a) |
-| Ecoficções: Imaginários Utópicos e Distópicos nas Humanidades Ambientais/Ecofictions:Utopian and Dystopian Imaginaries in the Environmental Humanities | EC | S | 280 | 48 | 16 | 10 | (a) |
+| Ecoficções: [nome] nas Humanidades Ambientais/Ecofictions:Utopian and [nome] in the Environmental Humanities | EC | S | 280 | 48 | 16 | 10 | (a) |
 | Espaço/Local na Literatura Norte-Americana/Space/Place in North-American Literature | EL | S | 280 | 48 | 16 | 10 | (a) |
 | Retrofuturismo e Neovitorianismo: Steampunk, Revivalismos e Retrofilia/Retrofuturism and Neo-Victorianism: Steampunk, Revivals and Retrophilia | EC | S | 280 | 48 | 16 | 10 | (a) |
-| Literatura Infantil e Juvenil/Children’s and Young Adult Literature | EL | S | 280 | 48 | 16 | 10 | (a) |
+| Literatura Infantil e Juvenil/Children’s and [nome] | EL | S | 280 | 48 | 16 | 10 | (a) |
 | Opção Livre | QAC | S | 280 | 48 | 16 | 10 | (b)Valor médio das horas de contacto. |
 
 (a) O/A estudante realiza três seminários ou dois seminários e uma opção livre.

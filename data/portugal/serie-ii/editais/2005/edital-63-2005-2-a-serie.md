@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,18 +192,18 @@ g) Nota biográfica.
 
 12 - O júri do presente concurso terá a seguinte constituição:
 
-Presidente - Prof.ª Doutora Manuela Maria da Conceição Ferreira, professora-coordenadora da Escola Superior de Enfermagem de Viseu.
+Presidente - Prof.ª [nome], professora-coordenadora da Escola Superior de Enfermagem de Viseu.
 
 Vogais efectivos:
 
-Mestra Emília de Carvalho Coutinho, professora-adjunta da Escola Superior de Enfermagem de Viseu.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viseu.
 
-Licenciada Maria José dos Santos Loureiro de Sousa, professora-adjunta da Escola Superior de Enfermagem de Viseu.
+Licenciada [nome], professora-adjunta da Escola Superior de Enfermagem de Viseu.
 
 Vogais suplentes:
 
-Mestra Maria da Graça Ferreira Aparício Costa, professora-adjunta da Escola Superior de Enfermagem de Viseu.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viseu.
 
-Mestra Maria Isabel Bica Carvalho Costa, professora-adjunta da Escola Superior de Enfermagem de Viseu.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viseu.
 
 28 de Dezembro de 2004. - O Presidente, João Pedro de Barros.

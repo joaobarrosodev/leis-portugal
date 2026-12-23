@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:187212653:por
 title: Deliberação n.º 898/2022
 short_title: null
-summary: Nomeação em regime de substituição da licenciada Lisa Ferraz da Costa no cargo de coordenadora da Unidade de Orçamento
-  e Controlo da Administração Central do Sistema de Saúde, I. P.
+summary: Nomeação em regime de substituição da licenciada [nome] no cargo de coordenadora da Unidade de Orçamento e Controlo
+  da Administração Central do Sistema de Saúde, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Com a vacatura do cargo de Coordenador da Unidade de Orçamento e Controlo, torn
 
 Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P., na reunião de 28 de julho, deliberou:
 
-1 - Nomear em regime de substituição a licenciada Lisa Ferraz da Costa no cargo de Coordenadora da Unidade de Orçamento e Controlo da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
+1 - Nomear em regime de substituição a licenciada [nome] no cargo de Coordenadora da Unidade de Orçamento e Controlo da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
 
 2 - A presente nomeação produz efeitos a 11 de agosto de 2022.
 
@@ -111,24 +113,6 @@ Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P
 
 Síntese curricular
 
-Nome: Lisa Andreia Pereira Ferraz da Costa
-
-Data de nascimento: [data]
-
-Naturalidade: Lisboa
-
-Formação Académica: Licenciatura em Contabilidade e Administração, no ramo de Gestão e Administração Pública, pelo Instituto Superior de Contabilidade e Administração de Lisboa.
-
-Experiência Profissional:
-
-De 01 de novembro de 2020 até à presente data: Chefe da Divisão de Gestão Orçamental na Direção de Serviços de Administração Financeira, do Departamento Geral de Administração da Secretaria-Geral do Ministério dos Negócios Estrangeiros;
-
-De 18 de dezembro de 2017 a 31 de outubro de 2020: Chefe da Divisão de acompanhamento do Ministério dos Encargos Gerais do Estado e do Ministério do Trabalho, Solidariedade e da Segurança Social, na 5.ª Delegação da Direção-Geral do Orçamento;
-
-De 1 de julho de 2017 a 17 de dezembro de 2017: Técnica Superior Especialista em Orçamento e Finanças Públicas do MF, em funções na Unidade de Implementação da Lei de Enquadramento Orçamental (UniLEO), Ministério da Finanças;
-
-De 20 de outubro de 2014 a 30 de junho de 2017: Técnica Superior na Divisão de Acompanhamento do Ministério do Trabalho, Solidariedade e Segurança Social na 5.ª Delegação da Direção-Geral do Orçamento;
-
-De 2 de maio de 2005 a 19 de outubro de 2014: Assistente Técnica, nos Serviços Financeiros do Centro Hospitalar Barreiro Montijo, E. P. E., desempenhando funções de grau de complexidade 3, da categoria Técnica Superior, desde fevereiro de 2013.
+[…]
 
 315581122

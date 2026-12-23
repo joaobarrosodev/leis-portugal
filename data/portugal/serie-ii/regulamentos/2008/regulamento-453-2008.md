@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,11 +134,11 @@ I - Introdução
 
 Nos termos da alínea a) do n.º 2 do artigo 5.º da Lei Orgânica do Instituto dos Vinhos do Douro e do Porto, I. P. (IVDP, I. P.), publicada pelo [Decreto-Lei n.º 47/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2007-518860), de 27 de Fevereiro, é competência do Presidente do IVDP, I. P., a publicação do Comunicado de Vindima anual, ratificado pelo Conselho Interprofissional do IVDP, I. P., incorporando as normas estabelecidas por cada secção especializada «Porto» e «Douro», nos termos da alínea d) do n.º 1 do artigo 7.º da citada Lei Orgânica.
 
-II - Mosto Generoso Autorizado (Benefício)
+II - [nome] (Benefício)
 
 1 - É fixado em 123.500 pipas o quantitativo de mosto a beneficiar.
 
-2 - São fixados os seguintes coeficientes para as diferentes classes de vinha estreme que não estejam sujeitas a qualquer condicionante legal e que estejam legalmente previstas como aptas à produção de Mosto Generoso:
+2 - São fixados os seguintes coeficientes para as diferentes classes de vinha estreme que não estejam sujeitas a qualquer condicionante legal e que estejam legalmente previstas como aptas à produção de [nome]:
 
 Classe ... Coeficientes ( %) ... Litros / há
 
@@ -168,7 +170,7 @@ De acordo com o estipulado no Regulamento da Denominação de Origem Vinho do Po
 
 2 - A quantidade máxima de aguardente vínica com a graduação de 77,0 (mais ou menos) 0,5 % vol. a 20ºC, a aplicar na beneficiação dos mostos desta vindima é de 115 litros de aguardente por cada 435 litros de mosto apto à denominação de origem Porto e de 130 litros de aguardente por cada 420 litros de mosto apto à denominação de origem Moscatel do Douro.
 
-3 - Para as entidades que vinifiquem mosto generoso e Moscatel do Douro, e só para as quantidades efectivamente produzidas, é ainda permitida a aplicação de 15 litros de aguardente por cada 535 litros de vinho Generoso e Moscatel do Douro até 31 de Julho de 2009 (lotas de vindima).
+3 - Para as entidades que vinifiquem mosto generoso e Moscatel do Douro, e só para as quantidades efectivamente produzidas, é ainda permitida a aplicação de 15 litros de aguardente por cada 535 litros de vinho [nome] e Moscatel do Douro até 31 de Julho de 2009 (lotas de vindima).
 
 4 - A cedência de aguardente entre utilizadores que tenha sido aprovada para o vinho susceptível de obter a denominação de origem Moscatel do Douro e cujo cessionário pretende utilizar na beneficiação de vinho susceptível de obter a denominação de origem Porto depende de prévia autorização do Presidente do IVDP, I. P., e implica o pagamento da taxa aplicável à aguardente para vinho do Porto.
 
@@ -176,29 +178,29 @@ IV - Normas de Compra
 
 As normas a que deverão obedecer as compras a efectuar na vindima para efeitos de obtenção de capacidade de venda, nos termos da legislação aplicável, são as seguintes:
 
-Autorizações de Produção de Mosto Generoso
+Autorizações de Produção de [nome]
 
-1 - Nos termos da Circular de Cepas enviada aos viticultores nesta campanha, a Autorização de Produção de Mosto Generoso (APMG) apenas é enviada aos viticultores que possuam na sua exploração parcelas com direito a Mosto Generoso, sendo para os restantes a Circular de Cepas o documento suficiente para efeitos de Declaração de Colheita e Produção (DCP).
+1 - Nos termos da Circular de Cepas enviada aos viticultores nesta campanha, a Autorização de Produção de [nome] (APMG) apenas é enviada aos viticultores que possuam na sua exploração parcelas com direito a [nome], sendo para os restantes a Circular de Cepas o documento suficiente para efeitos de Declaração de Colheita e Produção (DCP).
 
-2 - A APMG tem por base a classificação atribuída aos prédios ou parcelas segundo o seu potencial qualitativo, através do método da pontuação previsto na [Portaria n.º 413/2001](https://diariodarepublica.pt/dr/detalhe/portaria/413-2001-163642), de 18 de Abril, na preocupação de eleger, dentro das parcelas da Região Demarcada do Douro (RDD), as melhores para produção de vinho Generoso.
+2 - A APMG tem por base a classificação atribuída aos prédios ou parcelas segundo o seu potencial qualitativo, através do método da pontuação previsto na [Portaria n.º 413/2001](https://diariodarepublica.pt/dr/detalhe/portaria/413-2001-163642), de 18 de Abril, na preocupação de eleger, dentro das parcelas da Região Demarcada do Douro (RDD), as melhores para produção de vinho [nome].
 
 3 - Até ao dia 15 de Agosto são enviadas aos viticultores as respectivas APMG, à excepção das que ainda se encontram retidas para análise nos serviços, as quais serão enviadas à medida que forem decididas.
 
-4 - A APMG é constituída por um quadro que contém a informação das parcelas de cada viticultor, respectiva classe, área e quantitativo de mosto atribuído que, quando for caso disso, deverá ser entregue à entidade compradora/vinificadora, pelo Comprovativo da Transacção de Mosto Generoso, destacável, que deverá ficar na posse do titular da Autorização e pelo Cartão de Transporte de Uvas/Mosto, também destacável.
+4 - A APMG é constituída por um quadro que contém a informação das parcelas de cada viticultor, respectiva classe, área e quantitativo de mosto atribuído que, quando for caso disso, deverá ser entregue à entidade compradora/vinificadora, pelo Comprovativo da [nome], destacável, que deverá ficar na posse do titular da Autorização e pelo Cartão de Transporte de Uvas/[nome], também destacável.
 
 5 - Relativamente às parcelas que possuam a casta Moscatel-Galego-Branco, na coluna 3 da APMG será indicada a respectiva percentagem que incide sobre área apta da parcela.
 
 6 - Apenas se consideram válidos para efeitos de transacção, as autorizações e comprovativos de transacção que estejam devidamente assinados e carimbados pelo representante da entidade compradora acreditado junto do IVDP, IP, e pelo titular da APMG.
 
-7 - No decurso da vindima poderá ser verificada a conformidade do preenchimento da APMG e do Comprovativo de Transacção destacável.
+7 - No decurso da vindima poderá ser verificada a conformidade do preenchimento da [nome] destacável.
 
 8 - A listagem com as características de cada parcela, por freguesia, a que se refere o n.º 3 do artigo 4.º da [Portaria n.º 413/2001](https://diariodarepublica.pt/dr/detalhe/portaria/413-2001-163642), de 18 de Abril, está disponível no sítio www.ivdp.pt.
 
-9 - Os viticultores poderão ainda consultar e imprimir a sua Circular de Cepas (CC) e a APMG no sítio www.ivdp.pt, mediante a introdução do n.º de entidade e da respectiva chave de acesso impressa quer no canto superior esquerdo da CC, quer no Comprovativo da Transacção de Mosto Generoso da APMG. Os Agentes Económicos, ou seus legais representantes, podem ainda obter as respectivas chaves de acesso ao balcão do IVDP, I. P., em Peso da Régua.
+9 - Os viticultores poderão ainda consultar e imprimir a sua Circular de Cepas (CC) e a APMG no sítio www.ivdp.pt, mediante a introdução do n.º de entidade e da respectiva chave de acesso impressa quer no canto superior esquerdo da CC, quer no Comprovativo da [nome]. Os Agentes Económicos, ou seus legais representantes, podem ainda obter as respectivas chaves de acesso ao balcão do IVDP, I. P., em Peso da Régua.
 
 10 - As reclamações, após recepção da APMG, deverão ser efectuadas no IVDP, I. P., até ao dia 1 de Setembro, salvo para as emitidas após esta data, cujo prazo de reclamação é de 7 dias úteis após a data da sua emissão, tendo como data limite 29 de Setembro. As reclamações que incidam sobre a informação cadastral da Circular de Cepas só serão consideradas para a vindima de 2009.
 
-Transferência de Autorização de Produção de Mosto Generoso
+Transferência de Autorização de Produção de [nome]
 
 11 - É admitida a transferência de APMG entre prédios ou parcelas do mesmo viticultor, de igual ou inferior classificação para superior e até ao limite do rendimento por hectare definido por lei (55 hl/ha), sem prejuízo de poder ser estabelecido um valor inferior tendo em conta as perspectivas efectivas de produção, mediante requerimento dirigido ao Presidente do IVDP, I. P.
 
@@ -232,13 +234,13 @@ b) É obrigatório o preenchimento do campo NIF, sem o qual a DCP não será val
 
 21 - No caso do Moscatel do Douro, a produtividade é calculada com base na percentagem da casta Moscatel-Galego-Branco na parcela comunicada na coluna 3 da Circular de Cepas. Caso seja ultrapassado o rendimento por hectare (55 hl/ha no caso de parcelas aptas à produção de vinho da denominação de origem Porto e 65 hl/ha no caso de parcelas aptas exclusivamente à produção de vinho da denominação de origem Douro), o remanescente não poderá ser vinificado como Moscatel do Douro (aguardentado), por força do disposto no [Decreto-Lei n.º 191/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-2002-634503), de 13 de Setembro. A ultrapassagem daqueles rendimentos pode implicar a perda da denominação de origem, salvo, no que respeita à denominação de origem Douro, derrogações gerais ou especiais que venham a ser estabelecidas nos termos do [Decreto-Lei n.º 190/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2001-361505), de 25 de Junho.
 
-22 - As parcelas de vinha da RDD classificadas para a produção de vinho de qualidade produzido em região determinada, incluindo as classificadas para produção de vinho Generoso, não poderão estar classificadas simultaneamente para a produção de vinhos de mesa. Todavia, os produtores de vinho podem não solicitar a classificação como vqprd de um produto proveniente daquelas parcelas referido na declaração de colheita como produto apto a dar um vqprd. Ou seja, um produtor de vinho pode:
+22 - As parcelas de vinha da RDD classificadas para a produção de vinho de qualidade produzido em região determinada, incluindo as classificadas para produção de vinho [nome], não poderão estar classificadas simultaneamente para a produção de vinhos de mesa. Todavia, os produtores de vinho podem não solicitar a classificação como vqprd de um produto proveniente daquelas parcelas referido na declaração de colheita como produto apto a dar um vqprd. Ou seja, um produtor de vinho pode:
 
 a) Declarar como vqprd um vinho elaborado com uvas provenientes de uma parcela classificada para a produção de vqprd; mas pode, igualmente,
 
 b) Declarar, total ou parcialmente, como vinho de mesa ou vinho regional um vinho elaborado com uvas provenientes de uma parcela classificada para a produção de vqprd.
 
-23 - Para além do registo automático dos vinhos com o respectivo ano de colheita, os produtores terão de indicar na sua DCP a quota-parte do vinho Generoso produzido que destinam à conta corrente comerciante/ produtor-engarrafador de vinho do Porto.
+23 - Para além do registo automático dos vinhos com o respectivo ano de colheita, os produtores terão de indicar na sua DCP a quota-parte do vinho [nome] produzido que destinam à conta corrente comerciante/ produtor-engarrafador de vinho do Porto.
 
 24 - Na DCP têm que ser mencionados os volumes de mosto concentrado produzidos.
 
@@ -284,7 +286,7 @@ d) Nos termos do artigo 8.º, n.º 2, do Regulamento da Denominação de Origem 
 
 36 - Em caso de não pagamento, nos prazos previstos, o IVDP, I. P., selará o respectivo quantitativo de vinho que se manterá indisponível até total regularização da dívida.
 
-37 - Nas vendas dos comerciantes de vinho Generoso aos comerciantes de vinho do Porto, o pagamento será validado pelo disposto nos n.º s 31 e 32, sendo esta condição suficiente para que o vinho seja carregado, conferindo capacidade de venda. Nos casos em que ultrapassados os prazos, o comerciante de vinho Generoso não tenha liquidado as uvas (ou vinho), o valor depositado será retido até liquidação aos viticultores.
+37 - Nas vendas dos comerciantes de vinho [nome] aos comerciantes de vinho do Porto, o pagamento será validado pelo disposto nos n.º s 31 e 32, sendo esta condição suficiente para que o vinho seja carregado, conferindo capacidade de venda. Nos casos em que ultrapassados os prazos, o comerciante de vinho [nome] não tenha liquidado as uvas (ou vinho), o valor depositado será retido até liquidação aos viticultores.
 
 38 - As liquidações de uvas/mosto anteriores a 15 de Novembro serão aceites após verificação da entrega da respectiva DCP.
 
@@ -294,7 +296,7 @@ Trânsito de Produtos vínicos
 
 40 - Nos termos da legislação vitivinícola em vigor, é competência do IVDP, I. P., a validação dos transportes dos produtos a granel no interior da RDD. Sendo a emissão on-line do Documento Administrativo de Acompanhamento (DAA) obrigatória desde 1 de Outubro de 2004, no sítio da Internet da DGAIEC, nos termos definidos no Código dos Impostos Especiais de Consumo (CIEC) e no Manual do DAA, considera-se devidamente validado o DAA que apresente, na respectiva casa 23, o código *IVDP.
 
-41 - É dispensado o documento de acompanhamento quando o transporte de uvas ou mosto seja efectuado pelo próprio viticultor ou, por sua conta, por um terceiro que não o destinatário, a partir da sua própria vinha ou centro de vinificação, devendo, contudo, fazer-se acompanhar pelo Cartão de Transporte de Uvas/Mosto enviado aos viticultores no canto inferior esquerdo da APMG, que no caso de se tratar de fotocópia deverá ter identificado o local de descarga e devidamente assinado pelo titular.
+41 - É dispensado o documento de acompanhamento quando o transporte de uvas ou mosto seja efectuado pelo próprio viticultor ou, por sua conta, por um terceiro que não o destinatário, a partir da sua própria vinha ou centro de vinificação, devendo, contudo, fazer-se acompanhar pelo Cartão de Transporte de Uvas/[nome] enviado aos viticultores no canto inferior esquerdo da APMG, que no caso de se tratar de fotocópia deverá ter identificado o local de descarga e devidamente assinado pelo titular.
 
 42 - É da responsabilidade do Produtor e do Transportador fazer acompanhar as uvas e ou mostos desses documentos, cuja apresentação é obrigatória, sempre que solicitada pelos agentes de fiscalização do IVDP, I. P.
 
@@ -328,7 +330,7 @@ Garrafeira pessoal
 
 V - Compras Pós-vindima
 
-1 - Podem ainda dar capacidade de venda, nos termos da legislação aplicável, os vinhos Generosos adquiridos pelos comerciantes de vinho do Porto à lavoura ou aos comerciantes de vinho Generoso, entre 16 de Novembro de 2008 e 15 de Janeiro de 2009 e desde que:
+1 - Podem ainda dar capacidade de venda, nos termos da legislação aplicável, os vinhos Generosos adquiridos pelos comerciantes de vinho do Porto à lavoura ou aos comerciantes de vinho [nome], entre 16 de Novembro de 2008 e 15 de Janeiro de 2009 e desde que:
 
 Sejam registados em nome do adquirente até 15 de Janeiro de 2009;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +97,13 @@ Em virtude de ter saído com inexactidão a deliberação (extracto) n.º 1588/2
 
 Assim onde se lê:
 
-Maria Eugénia Monteiro André, Cecília Moreno Carretero e Maria Sandra Martin Rodriguez - celebrados, contratos de trabalho em funções públicas, por tempo indeterminado, ao abrigo do n.º 3 do artigo 17.º da [Lei n.º 53/2008](https://diariodarepublica.pt/dr/detalhe/lei/53-2008-453479), de 11 de Setembro, precedendo concurso, na categoria de assistentes de medicina interna, em regime de dedicação exclusiva, 42 horas semanais, do mapa de pessoal do HAL-Castelo Branco.
+[nome], [nome] - celebrados, contratos de trabalho em funções públicas, por tempo indeterminado, ao abrigo do n.º 3 do artigo 17.º da [Lei n.º 53/2008](https://diariodarepublica.pt/dr/detalhe/lei/53-2008-453479), de 11 de Setembro, precedendo concurso, na categoria de assistentes de medicina interna, em regime de dedicação exclusiva, 42 horas semanais, do mapa de pessoal do HAL-Castelo Branco.
 
 Deve ler-se:
 
-Maria Eugénia Monteiro André - celebrado, contrato de trabalho em funções públicas, por tempo indeterminado, ao abrigo do n.º 3 do artigo 17.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, precedendo concurso, na categoria de assistente graduada de Medicina Interna, em regime de dedicação exclusiva, 42 horas semanais, do mapa de pessoal do HAL-Castelo Branco.
+[nome] - celebrado, contrato de trabalho em funções públicas, por tempo indeterminado, ao abrigo do n.º 3 do artigo 17.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, precedendo concurso, na categoria de assistente graduada de Medicina Interna, em regime de dedicação exclusiva, 42 horas semanais, do mapa de pessoal do HAL-Castelo Branco.
 
-Cecília Moreno Carretero e Maria Sandra Martin Rodriguez - celebrados, contratos de trabalho em funções públicas, por tempo indeterminado, ao abrigo do n.º 3 do artigo 17.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, precedendo concurso, na categoria de Assistentes de Medicina Interna, em regime de dedicação exclusiva, 42 horas semanais, do mapa de pessoal do HAL-Castelo Branco.
+[nome] - celebrados, contratos de trabalho em funções públicas, por tempo indeterminado, ao abrigo do n.º 3 do artigo 17.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, precedendo concurso, na categoria de Assistentes de Medicina Interna, em regime de dedicação exclusiva, 42 horas semanais, do mapa de pessoal do HAL-Castelo Branco.
 
 12 de Junho de 2009. - O Presidente do Conselho de Administração, José Manuel Sanches Pires.
 

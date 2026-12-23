@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ A regulamentação da actividade de comércio a retalho exercida de forma não s
 
 As empresas do ramo automóvel e maquinaria agrícola tem vindo, de alguns anos a esta parte, a marcar presença nas feiras anuais de Maio e Setembro, em espaços devidamente delimitados e atribuídos pela Câmara Municipal de Moura, considerando-se que a sua participação é uma mais-valia para o êxito das feiras, ao mesmo tempo que possibilita às empresas e empresários do ramo uma divulgação mais eficaz do seu negócio, e aos consumidores uma informação diversificada sobre a oferta dos produtos por aqueles transaccionados.
 
-Encontrando-se esta actividade excluída do âmbito de aplicação do [Decreto-Lei n.º 42/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2008-247227), mas considerando a importância em regulamentar a atribuição destes lotes, a aprovar anualmente na Planta de Localização do Parque Municipal de Feiras e Exposições do Concelho de Moura, em conformidade com o regulamento produzido para a actividade de comércio a retalho não sedentária exercida por feirantes, foi elaborado o presente Regulamento para Atribuição de Lotes a Stands de Automóveis e Maquinaria Agrícola nas Feiras Anuais de Moura.
+Encontrando-se esta actividade excluída do âmbito de aplicação do [Decreto-Lei n.º 42/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2008-247227), mas considerando a importância em regulamentar a atribuição destes lotes, a aprovar anualmente na Planta de Localização do Parque Municipal de Feiras e Exposições do Concelho de Moura, em conformidade com o regulamento produzido para a actividade de comércio a retalho não sedentária exercida por feirantes, foi elaborado o presente Regulamento para Atribuição de Lotes a Stands de Automóveis e Maquinaria Agrícola nas Feiras Anuais [nome].
 
 Assim, é elaborado o presente Regulamento, ao abrigo da competência prevista na alínea a) do n.º 2 do artigo 53.º e na alínea a) do n.º 6 do artigo 64.º, ambos da lei das Autarquias Locais, aprovada pela [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro e do disposto no artigo 116.º do Código do Procedimento Administrativo.
 
@@ -113,7 +115,7 @@ Em cumprimento dos artigos 117.º, n.º 1 e 118.º do Código do Procedimento Ad
 
 Devem ainda ser ouvidas as entidades representativas dos interesses afectados, caso existam, para posterior submissão à Assembleia Municipal, órgão com competência regulamentar, sob proposta da Câmara Municipal.
 
-Nestes termos, o Regulamento para Atribuição de Lotes a Stands de Automóveis e Maquinaria Agrícola nas Feiras Anuais de Moura, rege-se pelas seguintes cláusulas:
+Nestes termos, o Regulamento para Atribuição de Lotes a Stands de Automóveis e Maquinaria Agrícola nas Feiras Anuais [nome], rege-se pelas seguintes cláusulas:
 
 ###### Artigo 1.º — Âmbito
 

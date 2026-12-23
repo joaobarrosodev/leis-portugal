@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ Da mesma forma, procurou-se compatibilizar os interesses económicos do comérci
 
 No que especificamente respeita às grandes superfícies comerciais, continua a ser entendimento desta Edilidade que o seu funcionamento não pode deixar de ocorrer com as restrições determinadas em sede regulamentar, sob pena de destruição das micro e pequenas empresas de comércio instaladas no concelho, de se propiciar o aumento do desemprego, e de se acelerar a diversificação do centro da cidade com a criação de dificuldades ao nível do desenvolvimento turístico e implicações nos padrões de consumo e nas quotas de mercado, penalizando de forma incontestável o comércio independente.
 
-Assim, para os estabelecimentos localizados no concelho do Seixal voltou a reputar-se de inadequado que as grandes superfícies comerciais fiquem sujeitas, durante todos os dias do ano, ao regime geral de funcionamento, porquanto a definição desse horário colide com o desenvolvimento de destinos locais de cultura e de lazer (Biblioteca Municipal - Núcleo do Seixal; Biblioteca Municipal - Polos de Amora e Corroios; Galeria de Exposições Augusto Cabrita; Galeria Municipal de Corroios; Quinta da Fidalga; Oficina de Artes Manuel Cargaleiro; Ecomuseu Municipal do Seixal - Núcleo Naval; Ecomuseu Municipal do Seixal - Núcleo do Moinho de Maré de Corroios; Ecomuseu Municipal do Seixal - Espaço Memória - Tipografia Popular do Seixal), desqualifica as centralidades económicas locais existentes no concelho e afeta de forma irremediável a qualidade de vida de todos quantos trabalham nestes estabelecimentos.
+Assim, para os estabelecimentos localizados no concelho do Seixal voltou a reputar-se de inadequado que as grandes superfícies comerciais fiquem sujeitas, durante todos os dias do ano, ao regime geral de funcionamento, porquanto a definição desse horário colide com o desenvolvimento de destinos locais de cultura e de lazer (Biblioteca Municipal - Núcleo do Seixal; Biblioteca Municipal - Polos de Amora e Corroios; Galeria de Exposições [nome]; Galeria Municipal de Corroios; Quinta da Fidalga; Oficina de Artes [nome]; Ecomuseu Municipal do Seixal - Núcleo Naval; Ecomuseu Municipal do Seixal - Núcleo do Moinho de Maré de Corroios; Ecomuseu Municipal do Seixal - Espaço Memória - Tipografia Popular do Seixal), desqualifica as centralidades económicas locais existentes no concelho e afeta de forma irremediável a qualidade de vida de todos quantos trabalham nestes estabelecimentos.
 
 O presente regulamento visa, assim, reger a fixação dos horários de funcionamento dos estabelecimentos, ao abrigo e nos termos da legislação em vigor, atendendo especialmente aos princípios do interesse público e da livre iniciativa privada, ao equilíbrio e harmonização dos interesses dos agentes económicos do concelho, bem como à proteção da segurança e qualidade de vida dos munícipes.
 

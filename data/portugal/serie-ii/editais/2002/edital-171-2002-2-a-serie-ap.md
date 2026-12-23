@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 # Edital n.º 171/2002 (2.ª série) - AP
 
-Edital n.º 171/2002 (2.ª série) - AP. - Alteração da licença de operação do loteamento sito no lugar de Santo André, freguesia de São Cosme - Alvará n.º 10/92, em nome de Rosa Celeste de Sousa Neves. - Discussão pública. - Engenheiro Jorge Fernando Magalhães da Costa, vereador, por delegação do presidente da Câmara Municipal de Gondomar:
+Edital n.º 171/2002 (2.ª série) - AP. - Alteração da licença de operação do loteamento sito no lugar de Santo André, freguesia de São Cosme - Alvará n.º 10/92, em nome de [nome]. - Discussão pública. - Engenheiro Jorge Fernando Magalhães da Costa, vereador, por delegação do presidente da Câmara Municipal de Gondomar:
 
-Torna público, nos termos do n.º 2 do artigo 27.º e artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, e do n.º 3 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que o período de abertura da discussão pública da alteração ao alvará n.º 10/92, do loteamento sito no lugar de Santo André, freguesia de São Cosme. e a que respeita o processo n.º 1722/90, em nome de Rosa Celeste de Sousa Neves, terá a duração de 15 dias e iniciar-se-á no 16.º dia posterior ao da publicação deste edital no Diário da República.
+Torna público, nos termos do n.º 2 do artigo 27.º e artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, e do n.º 3 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que o período de abertura da discussão pública da alteração ao alvará n.º 10/92, do loteamento sito no lugar de Santo André, freguesia de São Cosme. e a que respeita o processo n.º 1722/90, em nome de [nome], terá a duração de 15 dias e iniciar-se-á no 16.º dia posterior ao da publicação deste edital no Diário da República.
 
 A alteração ao loteamento, consiste na subdivisão do lote n.º 1 para criação de mais sete lotes, sendo seis lotes destinadas a moradias unifamiliares de cave, rés-do-chão, andar e anexos e um lote para construção existente. (Capela).
 

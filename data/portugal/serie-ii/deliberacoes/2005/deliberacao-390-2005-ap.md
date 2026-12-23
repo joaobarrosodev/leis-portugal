@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 390/2005 - AP. - Por deliberação de 30 de Novembro de 2004 do presidente do conselho de administração da Administração Regional de Saúde do Norte:
 
-Odete Olímpia Freitas Fernandes, assistente graduada da carreira médica de clínica geral - autorizada a acumulação de funções e o ínício da mesma, com efeitos a partir de 9 de Dezembro de 2004, pelo período de um ano, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Felgueiras, em regime de seis horas semanais.
+[nome], assistente graduada da carreira médica de clínica geral - autorizada a acumulação de funções e o ínício da mesma, com efeitos a partir de 9 de Dezembro de 2004, pelo período de um ano, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Felgueiras, em regime de seis horas semanais.
 
 18 de Janeiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

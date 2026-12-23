@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836794580:por
 title: Despacho (extrato) n.º 364/2024
 short_title: null
-summary: Nomeia o estagiário Rúben Casquinha de Lima para exercer funções no Grupo Parlamentar do Partido Social Democrata
+summary: Nomeia o estagiário [nome] para exercer funções no Grupo Parlamentar do Partido Social Democrata
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -100,9 +102,9 @@ validation:
 
 # Despacho (extrato) n.º 364/2024
 
-Por despacho do presidente do Grupo Parlamentar do Partido Social Democrata, deputado Joaquim Miranda Sarmento, de 20 de dezembro de 2023, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, procede-se à nomeação em regime de 1/4 de tempo, no Grupo Parlamentar do Partido Social Democrata, do seguinte estagiário:
+Por despacho do presidente do Grupo Parlamentar do Partido Social Democrata, deputado [nome], de 20 de dezembro de 2023, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, procede-se à nomeação em regime de 1/4 de tempo, no Grupo Parlamentar do Partido Social Democrata, do seguinte estagiário:
 
-Rúben Casquinha de Lima - com efeitos a partir do dia 1 de dezembro de 2023.
+[nome] - com efeitos a partir do dia 1 de dezembro de 2023.
 
 O agora nomeado, está autorizado a prosseguir a sua formação académica, e bem assim a exercer atividades de docência em instituições de ensino superior, bem como a exercer atividades compreendidas na sua respetiva especialidade profissional, nos termos das alíneas a) e b) do n.º 3 do artigo 7.º do Decreto-Lei n.º 11/2012, de 20 de janeiro.
 

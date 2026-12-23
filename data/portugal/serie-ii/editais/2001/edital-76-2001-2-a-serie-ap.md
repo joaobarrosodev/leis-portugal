@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ g) Outras actividades.
 
 ###### Artigo 4.º
 
-A utilização do Complexo Desportivo de Sousel, de segunda-feira a sexta-feira, das 8 horas e 30 minutos às 17 horas e 30 minutos é reservada à disciplina de educação física e do desporto escolar dos alunos da Escola Básica Integrada Padre Joaquim Maria Fernandes com jardim-de-infância.
+A utilização do Complexo Desportivo de Sousel, de segunda-feira a sexta-feira, das 8 horas e 30 minutos às 17 horas e 30 minutos é reservada à disciplina de educação física e do desporto escolar dos alunos da Escola Básica Integrada Padre Joaquim [nome] com jardim-de-infância.
 
 2 - Os praticantes em geral utilizarão as instalações das 18 às 23 horas de segunda-feira a sexta-feira com a seguinte ordem de prioridades:
 

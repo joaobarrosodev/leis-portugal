@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Para os devidos efeitos se declara que o aviso n.º 17181/2010, de 24 de Agosto, publicado no Diário da República, 2.ª série, n.º 169, de 31 de Agosto de 2010, através do seu n.º 3, tornou pública a lista de candidatos admitidos ao concurso externo de ingresso para constituição de relação jurídica de emprego público por tempo indeterminado com vista ao preenchimento de 30 postos de trabalho na categoria de técnico profissional de reinserção social de 2.ª classe, tendo procedido, igualmente, à convocação dos candidatos admitidos para a prova de conhecimentos.
 
-No entanto, em virtude de se ter verificado um erro de processamento, o nome de oito candidatos não integrou a lista de candidatos admitidos para a supra-referida prova de conhecimentos, designadamente Adalcinda de Brito Santiago Cardoso, Manuel António Soares Trigo e Marco César da Costa Neves, estes para realizarem prova de conhecimentos em Lisboa, Bruno Miguel Bessa Ribeiro de Sousa e Vicente Fangueiro Pereira, estes para realizarem provas de conhecimentos no Porto, João Rui Carvalho Pereira, Mário Lúcio de Pina Sá e Paula Rita Pombeiro Godinho, estes para realizarem prova de conhecimentos em Coimbra.
+No entanto, em virtude de se ter verificado um erro de processamento, o nome de oito candidatos não integrou a lista de candidatos admitidos para a supra-referida prova de conhecimentos, designadamente [nome], [nome], estes para realizarem prova de conhecimentos em Lisboa, [nome], estes para realizarem provas de conhecimentos no Porto, [nome], [nome], estes para realizarem prova de conhecimentos em Coimbra.
 
 Face ao que antecede, procede-se à republicação do aviso, em anexo, com inclusão dos nomes dos candidatos supracitados, salientando-se, porém, que os interesses legítimos daqueles opositores ficaram salvaguardados porquanto se procedeu, oportunamente, à sua notificação para realização da prova de conhecimentos no dia 7 de Setembro de 2010, pelas 9 horas.
 
@@ -104,457 +106,457 @@ Face ao que antecede, procede-se à republicação do aviso, em anexo, com inclu
 
 Lista definitiva de candidatos excluídos:
 
-1 - Adriana Carreira dos Santos Leitão - i).
+1 - [nome] - i).
 
-2 - Aida Antunes dos Santos Lage - d), j).
+2 - [nome] - d), j).
 
-3 - Aida Cristina Ferreira Varela - b).
+3 - [nome] - b).
 
-4 - Alberto Fernando Andrade Leal - i).
+4 - [nome] - i).
 
-5 - Amaro Filipe Fernandes Carmo - d), i).
+5 - [nome] - d), i).
 
-6 - Américo Francisco Tavares Correia - c).
+6 - [nome] - c).
 
-7 - Ana Amélia Pinto dos Santos - i), j).
+7 - [nome] - i), j).
 
-8 - Ana Cristina de Aguiar Álvaro Leitão - a).
+8 - [nome] - a).
 
-9 - Ana Cristina Miranda Amaral - h).
+9 - [nome] - h).
 
-10 - Ana Cristina Ruivo Martins Ribeiro - b), f).
+10 - [nome] - b), f).
 
-11 - Ana Cristina Vaz Policarpo Charas Rodrigues - a), i).
+11 - [nome] - a), i).
 
-12 - Ana Elisa Fonseca Correia - a).
+12 - [nome] - a).
 
-13 - Ana Filipa da Palma Revez - i).
+13 - [nome] - i).
 
-14 - Ana Isabel Freixial Coxinho - b).
+14 - [nome] - b).
 
-15 - Ana Isabel Prates Alcaravela - b).
+15 - [nome] - b).
 
-16 - Ana Isabel Van Krieken - i).
+16 - [nome] - i).
 
-17 - Ana Maria Gomes Carvalho - d), i).
+17 - [nome] - d), i).
 
-18 - Ana Paula Martinho - a).
+18 - [nome] - a).
 
-19 - Ana Sílvia Dias da Costa Reis - b), j).
+19 - [nome] - b), j).
 
-20 - Ana Sofia Neves Gonçalves - f).
+20 - [nome] - f).
 
-21 - Anabela José Gouveia Reis Sousa - i).
+21 - [nome] - i).
 
-22 - André Cristiano Ribeiro Gonçalves - a).
+22 - [nome] - a).
 
-23 - André Cristiano Ribeiro Gonçalves - a).
+23 - [nome] - a).
 
-24 - André de Sousa Bahia Ribeiro - i).
+24 - [nome] - i).
 
-25 - André Filipe Capela Barradas - i).
+25 - [nome] - i).
 
-26 - André Joel Maciel Alves - a), b).
+26 - [nome] - a), b).
 
-27 - Andreia Cardoso Gastalho - i).
+27 - [nome] - i).
 
-28 - Andreia Sofia da Costa Gonçalves - f).
+28 - [nome] - f).
 
-29 - Ângelo Miguel Catarino Horta da Silva - b).
+29 - [nome] - b).
 
-30 - António Pinheiro da Costa - a).
+30 - [nome] - a).
 
-31 - Artur João Rodrigues Leitão - a), i).
+31 - [nome] - a), i).
 
-32 - Augustinho Mendes Furtado - a), b).
+32 - [nome] - a), b).
 
-33 - Augusto Robert Maia Jardim - a).
+33 - [nome] - a).
 
-34 - Augusto Silvestre - a).
+34 - [nome] - a).
 
-35 - Bárbara Vanessa Monteiro Figueiredo - b), i).
+35 - [nome] - b), i).
 
-36 - Berta Maria Correia Tavares - a).
+36 - [nome] - a).
 
-37 - Bruna Patrícia Marques dos Santos - i).
+37 - [nome] - i).
 
-38 - Bruno Ferdinando Monteiro de Oliveira - i).
+38 - [nome] - i).
 
-39 - Bruno Fernando dos Santos Pereira - f), i).
+39 - [nome] - f), i).
 
-40 - Bruno Fernando dos Santos Pereira - i).
+40 - [nome] - i).
 
-41 - Bruno Francisco Anselmo Oliveira da Rosa - i), j).
+41 - [nome] - i), j).
 
-42 - Bruno Miguel Soares Gomes - a).
+42 - [nome] - a).
 
-43 - Carina Alexandra Teixeira Penetra - b).
+43 - [nome] - b).
 
-44 - Carla Cristina Rebelo Barbosa - b).
+44 - [nome] - b).
 
-45 - Carla Patrícia de Melo Barros Aparício - b).
+45 - [nome] - b).
 
-46 - Carla Patrícia Fernandes Gonçalves - a), f), i).
+46 - [nome] - a), f), i).
 
-47 - Carlos Alberto Pinto de Almeida Inácio - b), i).
+47 - [nome] - b), i).
 
-48 - Cármen Patrícia Manique Marques - e), j).
+48 - [nome] - e), j).
 
-49 - Carolina José Silva Cafôfo - i).
+49 - [nome] - i).
 
-50 - Catarina Isabel dos Santos Bacanhim - b), i).
+50 - [nome] - b), i).
 
-51 - Catarina Marques Rosa Cecílio - b).
+51 - [nome] - b).
 
-52 - Catarina Raquel Azevedo Cunha - i), j).
+52 - [nome] - i), j).
 
-53 - Cátia Cristina Teles Fernandes - i).
+53 - [nome] - i).
 
-54 - Cátia Filipa Pereira Mendes - f), i).
+54 - [nome] - f), i).
 
-55 - Cátia Margarida da Cunha Marques - i).
+55 - [nome] - i).
 
-56 - Cátia Marlene Oliveira do Vale - j).
+56 - [nome] - j).
 
-57 - Célia Maria Machado de Oliveira - i).
+57 - [nome] - i).
 
-58 - César Alexandre Monteiro Lopes - d).
+58 - [nome] - d).
 
-59 - Cesário Fernando Ribeiro de Sousa - a).
+59 - [nome] - a).
 
-60 - Cláudia Filipa Gualdino Costa - e), j).
+60 - [nome] - e), j).
 
-61 - Cristina Maria dos Santos Tavares - b).
+61 - [nome] - b).
 
-62 - Cristina Sofia Mendonça Gouveia - i).
+62 - [nome] - i).
 
-63 - Daniela Filipa Esponjeira Pontes - b).
+63 - [nome] - b).
 
-64 - Daniela Sofia Ribeiro Belfo - b), i).
+64 - [nome] - b), i).
 
-65 - Daphna Sibylla Rossana Borges Rebelo Dinis - i).
+65 - [nome] - i).
 
-66 - David Miguel Marques da Silva - g).
+66 - [nome] - g).
 
-67 - David Salvador Ruivo Branco - d), i).
+67 - [nome] - d), i).
 
-68 - Davide Luís Nunes Saraiva - i).
+68 - [nome] - i).
 
-69 - Diogo Brandão de Lemos - b).
+69 - [nome] - b).
 
-70 - Domingos José da Silva Nunes - a).
+70 - [nome] - a).
 
-71 - Donondje Bassarme Quade - a), i).
+71 - [nome] - a), i).
 
-72 - Eduarda do Carmo Mendonça Felício - i).
+72 - [nome] - i).
 
-73 - Elisa Gabriel Eusébio Novo - i), j).
+73 - [nome] - i), j).
 
-74 - Elisabeta Martins Garcia - a), i).
+74 - [nome] - a), i).
 
-75 - Elisabete Carla de Oliveira Ferreira Tantas - d), i).
+75 - [nome] - d), i).
 
-76 - Elsa Cristina Gomes da Silva - i).
+76 - [nome] - i).
 
-77 - Elsa Filipa Sousa Fernandes - i).
+77 - [nome] - i).
 
-78 - Eunice Isabel Maurício Canelas - a).
+78 - [nome] - a).
 
-79 - Fábio Alexandre da Costa Cabral - a).
+79 - [nome] - a).
 
-80 - Fátima Conceição Aleixo Vilela - e), j).
+80 - [nome] - e), j).
 
-81 - Fátima Lisete Viveiro Franco - b).
+81 - [nome] - b).
 
-82 - Fátima Luísa Gomes de Sousa - i).
+82 - [nome] - i).
 
-83 - Filipa Cristina Ribeiro Relva - e), j).
+83 - [nome] - e), j).
 
-84 - Filipa José Freitas Cortez Lima - j).
+84 - [nome] - j).
 
-85 - Filipe Alexandre Durão Bettencourt dos Santos - a).
+85 - [nome] - a).
 
-86 - Filipe Dias Farinha - i).
+86 - [nome] - i).
 
-87 - Francisco de Assis Silva Moreira - i).
+87 - [nome] - i).
 
-88 - Francisco Paulo Teixeira Correia - a).
+88 - [nome] - a).
 
-89 - Gabriel Tiago Miranda Cação - a).
+89 - [nome] - a).
 
-90 - Gonçalo Nuno Esteves Rebelo - e).
+90 - [nome] - e).
 
-91 - Hélder André Lemos da Silva Matos - f), i).
+91 - [nome] - f), i).
 
-92 - Hugo Jorge Silvestre de Oliveira - a).
+92 - [nome] - a).
 
-93 - Hugo Rafael Casinhas Manuelito - b), d).
+93 - [nome] - b), d).
 
-94 - Inês Ferreira Brito - b), f).
+94 - [nome] - b), f).
 
-95 - Inês Isabel Silva Fernandes - b).
+95 - [nome] - b).
 
-96 - Isa Catarina Redinha Girão - i).
+96 - [nome] - i).
 
-97 - Isabel Cristina Silva de Miranda Barbosa - i).
+97 - [nome] - i).
 
-98 - Janina Maria Moura Teixeira - a).
+98 - [nome] - a).
 
-99 - Joana Alexandra Ferreira de Jesus - i).
+99 - [nome] - i).
 
-100 - Joana André Fernandes Valente - a).
+100 - [nome] - a).
 
-101 - Joana Emanuel Ribeiro Martins - b).
+101 - [nome] - b).
 
-102 - Joana Filipa Castro Martins - i).
+102 - [nome] - i).
 
-103 - Joana Luísa Gonçalves de Matos Ribeiro - e), j).
+103 - [nome] - e), j).
 
-104 - Joana Raquel Loureiro Paiva - b), f), i).
+104 - [nome] - b), f), i).
 
-105 - João Nandim de Carvalho - b), d), i), j).
+105 - [nome] - b), d), i), j).
 
-106 - João Paulo Almeida Pereira - a).
+106 - [nome] - a).
 
-107 - João Paulo Almeida Pereira - a).
+107 - [nome] - a).
 
-108 - Jorge Filipe Oliveira Sereno - a), b), i).
+108 - [nome] - a), b), i).
 
-109 - Jorge Miguel Costa Martins - i).
+109 - [nome] - i).
 
-110 - José Alberto da Cruz Bela Vareiro - i).
+110 - [nome] - i).
 
-111 - José António Rodrigues Vaz - a), i).
+111 - [nome] - a), i).
 
-112 - José Eduardo Ribeiro dos Santos - c), i).
+112 - [nome] - c), i).
 
-113 - José Miguel Soares dos Santos Dias - a).
+113 - [nome] - a).
 
-114 - José Paulo Soares Jorge - a).
+114 - [nome] - a).
 
-115 - Júlia Sofia Castro de Sousa - f), i).
+115 - [nome] - f), i).
 
-116 - Lara Filipa Querido Dias - e), j).
+116 - [nome] - e), j).
 
-117 - Laura Esmeralda Bilau - a).
+117 - [nome] - a).
 
-118 - Leocádia Alexandrina Pereira Novais - a), i).
+118 - [nome] - a), i).
 
-119 - Lívia Rafaela Valente Silva - a), b), i),.
+119 - [nome] - a), b), i),.
 
-120 - Luís Carlos Infante Folgado - i).
+120 - [nome] - i).
 
-121 - Luís Carlos Rodrigues Coelho - a).
+121 - [nome] - a).
 
-122 - Luís Jorge Batalha Ferro - a).
+122 - [nome] - a).
 
-123 - Manuel António Tomás Pedro - a), i).
+123 - [nome] - a), i).
 
-124 - Mara Sofia Lopes da Costa - b).
+124 - [nome] - b).
 
-125 - Marcelo Ramos - a), c).
+125 - [nome] - a), c).
 
-126 - Márcia Andreia Gouveia Quintal Rodrigues - b), i).
+126 - [nome] - b), i).
 
-127 - Margarida Isabel Tomás Esteves - i).
+127 - [nome] - i).
 
-128 - Maria Bernardete Gomes Gonçalves - b), j).
+128 - [nome] - b), j).
 
-129 - Maria Cristina Leal Novais - i).
+129 - [nome] - i).
 
-130 - Maria da Luz Alves Ribeiro - e), i).
+130 - [nome] - e), i).
 
-131 - Maria de Lurdes Proença Gomes - b), i).
+131 - [nome] - b), i).
 
-132 - Maria Helena Fernandes - i).
+132 - [nome] - i).
 
-133 - Maria Inês Gamboa Soares Oliveira Duarte - i).
+133 - [nome] - i).
 
-134 - Maria João Viveiros Mendes França - i).
+134 - [nome] - i).
 
-135 - Maria José Almeida Assunção - i).
+135 - [nome] - i).
 
-136 - Maria Manuela Caldas Maia - a).
+136 - [nome] - a).
 
-137 - Maria Nazaré Afonso Coutinho Lima - e), j).
+137 - [nome] - e), j).
 
-138 - Maria Raquel Rocio Leal Luís - i).
+138 - [nome] - i).
 
-139 - Mariana Alexandra Martins Guimarães - b), i).
+139 - [nome] - b), i).
 
-140 - Mariana Ana Martins Rodrigues - i).
+140 - [nome] - i).
 
-141 - Marta Alexandra da Cruz Carneiro - i).
+141 - [nome] - i).
 
-142 - Marta Isabel Lopes Neves - i).
+142 - [nome] - i).
 
-143 - Marta Maria Sousa Fernandes - d).
+143 - [nome] - d).
 
-144 - Mónica Alexandra Freitas de Jesus - i).
+144 - [nome] - i).
 
-145 - Mónica Elisabete Costa Azevedo - i).
+145 - [nome] - i).
 
-146 - Mónica Filipa Pires Martins - e), j).
+146 - [nome] - e), j).
 
-147 - Nádia Lima Martins - e), j).
+147 - [nome] - e), j).
 
-148 - Natacha Gaspar Nunes - e), j).
+148 - [nome] - e), j).
 
-149 - Natália Batista Pimenta - i).
+149 - [nome] - i).
 
-150 - Nelson José Alves Vilar - a), b).
+150 - [nome] - a), b).
 
-151 - Nelson Marques Lucas - i).
+151 - [nome] - i).
 
-152 - Neuza Cristina Mendes Corado - e), j).
+152 - [nome] - e), j).
 
-153 - Nuno António de Viveiros Mendes França - i).
+153 - [nome] - i).
 
-154 - Nuno Gonçalo Cereja Seixas Freire - a).
+154 - [nome] - a).
 
-155 - Nuno Miguel de Barros Tavares - a).
+155 - [nome] - a).
 
-156 - Nuno Ricardo da Silva Bernardes - d), e).
+156 - [nome] - d), e).
 
-157 - Nuno Ricardo da Silva Bernardes - b), d), h).
+157 - [nome] - b), d), h).
 
-158 - Nuno Ricardo Gonçalves do Coito - b).
+158 - [nome] - b).
 
-159 - Olga Cristina Moreira Castelhano - i), j).
+159 - [nome] - i), j).
 
-160 - Patrícia Susana Morgado Rodrigues - e), j).
+160 - [nome] - e), j).
 
-161 - Paula Cristina Gonçalves Arcanjo - a).
+161 - [nome] - a).
 
-162 - Paula Cristina Guerreiro Albino - f), i).
+162 - [nome] - f), i).
 
-163 - Paula Cristina Soares Borges Cruz - e), j).
+163 - [nome] - e), j).
 
-164 - Paula do Céu Sieiro Santos - i).
+164 - [nome] - i).
 
-165 - Paula Rodrigues Braga Martins - j).
+165 - [nome] - j).
 
-166 - Paulo Alexandre Nunes Henriques - a).
+166 - [nome] - a).
 
-167 - Paulo Jorge de Brito Lopes - a).
+167 - [nome] - a).
 
-168 - Paulo Jorge Pereira Carvalho Mendes - a), b).
+168 - [nome] - a), b).
 
-169 - Paulo Jorge Rodrigues Vaz - a), i).
+169 - [nome] - a), i).
 
-170 - Paulo Ricardo dos Santos - i).
+170 - [nome] - i).
 
-171 - Pedro Alexandre Mendes Branco - i).
+171 - [nome] - i).
 
-172 - Pedro Filipe da Silva Pardal - a), h).
+172 - [nome] - a), h).
 
-173 - Pedro Miguel Boavista Frazão Vieira - i).
+173 - [nome] - i).
 
-174 - Pedro Miguel dos Santos Teixeira - l).
+174 - [nome] - l).
 
-175 - Pedro Miguel Durães de Oliveira Fidalgo - i).
+175 - [nome] - i).
 
-176 - Pedro Nuno Barbosa Amaral da Cruz - a).
+176 - [nome] - a).
 
-177 - Raquel Guimarães Carvalho - i).
+177 - [nome] - i).
 
-178 - Raquel João Ferreira da Silva Polónia - i).
+178 - [nome] - i).
 
-179 - Ricardo Alberto Nascimento Fernandes - d).
+179 - [nome] - d).
 
-180 - Ricardo Edgar Antunes Joaquim - i).
+180 - [nome] - i).
 
-181 - Ricardo Jorge Pimentel Esteves - a).
+181 - [nome] - a).
 
-182 - Ricardo José Felicíssimo Parreira - f), i).
+182 - [nome] - f), i).
 
-183 - Ricardo Nuno Bingre do Amaral de Oliveira - a).
+183 - [nome] - a).
 
-184 - Rita Andreia Correia Cajana Moreira Xisto - d).
+184 - [nome] - d).
 
-185 - Rita Isabel Machado Soares - b), j).
+185 - [nome] - b), j).
 
-186 - Rita Mafalda Maximiano Aleixo - a), d).
+186 - [nome] - a), d).
 
-187 - Robert Suzano - a), d), i).
+187 - [nome] - a), d), i).
 
-188 - Rogério Manuel Freitas Gouveia - b).
+188 - [nome] - b).
 
-189 - Ruben Jonas Ferreira Rodrigues - a).
+189 - [nome] - a).
 
-190 - Rudi Alexandre Dias Bento - j).
+190 - [nome] - j).
 
-191 - Rui Jardim de Gouveia - a), i).
+191 - [nome] - a), i).
 
-192 - Rute José Araújo Sousa Massano Barbosa - i).
+192 - [nome] - i).
 
-193 - Rute José Araújo Sousa Massano Barbosa - i).
+193 - [nome] - i).
 
-194 - Sandrina Assunção Rodrigues Gomes - i).
+194 - [nome] - i).
 
-195 - Sara Filipa Ângelo Marques - b), i), l).
+195 - [nome] - b), i), l).
 
-196 - Sara Isabel Martins Guedes - a).
+196 - [nome] - a).
 
-197 - Sérgio Alexandre Cardoso de Oliveira - a), i).
+197 - [nome] - a), i).
 
-198 - Sérgio José Grilo Vida - i).
+198 - [nome] - i).
 
-199 - Sérgio Manuel Pires Frutuoso - a).
+199 - [nome] - a).
 
-200 - Sílvia Liliana Ferreira Vidal - f), i).
+200 - [nome] - f), i).
 
-201 - Sílvia Marina de Almeida Marques - i).
+201 - [nome] - i).
 
-202 - Sofia Isabel Moreira Correia - b).
+202 - [nome] - b).
 
-203 - Sofia Margarida Macedo dos Santos - i), j).
+203 - [nome] - i), j).
 
-204 - Sofia Patrícia Domingos Justino - e), j).
+204 - [nome] - e), j).
 
-205 - Sónia Correia Alves Carlos Santos - i).
+205 - [nome] - i).
 
-206 - Sónia Cristina Moreira Teixeira Madureira - i).
+206 - [nome] - i).
 
-207 - Sónia de Lurdes Silda Guiomar - i).
+207 - [nome] - i).
 
-208 - Sónia Michelle Clemente Freitas Candelária - i).
+208 - [nome] - i).
 
-209 - Sónia Telma Gomes Neves - a).
+209 - [nome] - a).
 
-210 - Soraia Patrícia da Silva Gonçalves - j).
+210 - [nome] - j).
 
-211 - Susana Margarida Maia Gonçalves - i).
+211 - [nome] - i).
 
-212 - Susana Maria Rodrigues Francisco - i).
+212 - [nome] - i).
 
-213 - Susana Patrícia Justino Rodrigues - b).
+213 - [nome] - b).
 
-214 - Suzinda Domingas Constantino Mendes - a).
+214 - [nome] - a).
 
-215 - Tânia Cristina Costa da Silva Gouveia - i).
+215 - [nome] - i).
 
-216 - Teresa Corte-Real Pinto Cortez - i).
+216 - [nome] - i).
 
-217 - Tiago André Lourenço Rodrigues - a), i).
+217 - [nome] - a), i).
 
-218 - Tiago Filipe Furtado Rodrigues - e), i).
+218 - [nome] - e), i).
 
-219 - Vanessa Filipa Fernandes Joaquim - e), j).
+219 - [nome] - e), j).
 
-220 - Vanessa Sofia Couchinho Malhadas - i), j).
+220 - [nome] - i), j).
 
-221 - Vânia Alexandra da Silva Peixeiro - e), j).
+221 - [nome] - e), j).
 
-222 - Vânia Daniela Dias Monteiro - b), j).
+222 - [nome] - b), j).
 
-223 - Vera Lúcia Rocha e Silva - i).
+223 - [nome] - i).
 
-224 - Vera Paula Almeida Abreu - i).
+224 - [nome] - i).
 
-225 - Wilson Daniel dos Santos Barros - i).
+225 - [nome] - i).
 
-226 - Wilson Daniel dos Santos Barros - i).
+226 - [nome] - i).
 
 Fundamentos da exclusão:
 
@@ -584,623 +586,623 @@ Candidatos admitidos:
 
 Prova de conhecimentos a realizar no dia 7 de Setembro de 2010, às 9 horas, na Faculdade de Direito da Universidade do Porto, sita na Rua dos Bragas, 223, 4050-123 Porto:
 
-Alexandra Emanuela Miranda Mateus.
+[nome].
 
-Alexandre Herculano Rodrigues Alves.
+[nome].
 
-Alípio Manuel da Cunha Martins.
+[nome].
 
-Ana Bela Fernandes de Faria.
+[nome].
 
-Ana Catarina Braga Coutinho.
+[nome].
 
-Ana Catarina Cardoso Gomes.
+[nome].
 
-Ana Cristina Barata da Silva Teixeira.
+[nome].
 
-Ana Cristina Magalhães Teixeira.
+[nome].
 
-Ana Cristina Martins Pinto.
+[nome].
 
-Ana Cristina Pinto Pereira de Almeida e Sousa.
+[nome].
 
-Ana Isabel Sousa Gomes.
+[nome].
 
-Ana Manuela Moreira Mendes.
+[nome].
 
-Ana Rita Ferreira de Carvalho Maia.
+[nome].
 
-Ana Rita Silva Mendes.
+[nome].
 
-Ana Rosa Meneses Fernandes.
+[nome].
 
-Ana Sofia Taveira Vides.
+[nome].
 
-André Filipe da Silva Gonçalves.
+[nome].
 
-André Rocha da Silva.
+[nome].
 
-Andreia Liliana Ferreira Magalhães.
+[nome].
 
-Ângela de Fátima Rodrigues Fernandes.
+[nome].
 
-Anita Cristina Ramos Aleixo.
+[nome].
 
-António Américo Reis Salema.
+[nome].
 
-Armando Emanuel Aveiro Góis.
+[nome].
 
-Bruno Miguel Bessa Ribeiro de Sousa.
+[nome].
 
-Cândida Maria Torrão Moreira dos Santos.
+[nome].
 
-Carla Alexandra Moreira Nunes.
+[nome].
 
-Carlos Alberto Rodrigues Vilela.
+[nome].
 
-Cláudia Simões Costa Cardinal.
+[nome].
 
-Cláudio Manuel Ramires.
+[nome].
 
-Daniela Eugénia Moreira Mendes.
+[nome].
 
-Décia Célia Abrunhosa e Silva Melo.
+[nome].
 
-Delfim Nelson Garrido Fernandes.
+[nome].
 
-Diana Filipa de Castro Dinis Ramos.
+[nome].
 
-Diana Patrícia Silva Sousa.
+[nome].
 
-Duarte Filipe Moura Magalhães.
+[nome].
 
-Elisabete Alves Ferreira.
+[nome].
 
-Elisabete Cátia da Silva Moreira.
+[nome].
 
-Emanuel César Malheiros dos Santos.
+[nome].
 
-Emília Susana Moreira de Sousa.
+[nome].
 
-Fátima Dias Torres.
+[nome].
 
-Filomena Galvão Machado Frutuoso.
+[nome].
 
-Francisca Martins da Silva.
+[nome].
 
-Helena de Fátima Ferreira Antunes.
+[nome].
 
-Igor Zara Ferreira Alves de Castro Moreira.
+[nome].
 
-Joana Filipa Sarmento de Sousa Marques.
+[nome].
 
-Joana Margarida Correia Rebelo.
+[nome].
 
-Joana Patrícia Amaral Ferreira.
+[nome].
 
-Joana Raquel Cardoso Branco.
+[nome].
 
-Joana Raquel dos Santos Pinto.
+[nome].
 
-Joana Sofia da Silva Ferreira.
+[nome].
 
-Joaquim Francisco Vinha Ferreira.
+[nome].
 
-José Carlos Mendes Silva.
+[nome].
 
-José Pedro Dourado Fangueiro.
+[nome].
 
-Josefa Liliana Ribeirinha Vale de Freixo.
+[nome].
 
-Linda Maria Mota da Glória.
+[nome].
 
-Luís Filipe Alves Pereira Leite Magalhães.
+[nome].
 
-Luís Manuel Carvalho de Almeida.
+[nome].
 
-Luís Nuno Escortell Sendão.
+[nome].
 
-Lurdes de Fátima Ribeiro Pinto.
+[nome].
 
-Marco Bruno Rocha Barros.
+[nome].
 
-Marco José Fernandes de Sousa.
+[nome].
 
-Margarida do Rosário da Silva Ribeiro.
+[nome].
 
-Maria Agonia Martins Duarte Sousa.
+[nome].
 
-Maria Alexandra Seixas Pinto Marante.
+[nome].
 
-Maria de Fátima Gastalho Gonçalves Loureiro.
+[nome].
 
-Maria João Amaral da Costa Ernesto Cordeiro.
+[nome].
 
-Maria João Gonçalves de Oliveira.
+[nome].
 
-Maria Lúcia Vieira Antunes.
+[nome].
 
-Maria Preciosa Veiga Sousa.
+[nome].
 
-Mariana Couto Castro Moreira Neves.
+[nome].
 
-Marisa Raquel Gomes de Pinho.
+[nome].
 
-Marta Raquel Torres Pereira.
+[nome].
 
-Nuno Ricardo Moreira Bezerra.
+[nome].
 
-Patrícia Garcia Gomes.
+[nome].
 
-Patrícia Pires da Silva Gonçalves.
+[nome].
 
-Patrícia Proença Ribeiro.
+[nome].
 
-Paula Carmelinda Martins Pinto.
+[nome].
 
-Paula Cristina Machado Caldas.
+[nome].
 
-Paulo Fernando Andrade Teixeira.
+[nome].
 
-Paulo Jorge Leitão Barbosa.
+[nome].
 
-Pedro Jorge Mesquita Amorim.
+[nome].
 
-Renata Gomes Gonçalves.
+[nome].
 
-Ricardo Augusto Pereira Marques da Silva.
+[nome].
 
-Ricardo Jorge da Silva Guimarães.
+[nome].
 
-Rita Rafaela da Silva Mendes.
+[nome].
 
-Rita Susana de Figueiredo e Melo Correia.
+[nome].
 
-Rodolfo Domingos Carneiro Correia.
+[nome].
 
-Rui Pedro Morais Pereira.
+[nome].
 
-Sérgio André Freitas Sendão.
+[nome].
 
-Sílvia Caldeira Martins.
+[nome].
 
-Silvina Preciosa Oliveira Carvalho.
+[nome].
 
-Sónia Maria Caldas Fernandes Maia.
+[nome].
 
-Sónia Marlene Correia Vieira Gomes.
+[nome].
 
-Sónia Paula Gonçalves dos Santos.
+[nome].
 
-Soraia Fernandes Magalhães.
+[nome].
 
-Susana Margarida Almeida Santos.
+[nome].
 
-Tânia Cristina Sam-Bento Ponte Gomes.
+[nome].
 
-Tiago André Sendão Carvalhosa.
+[nome].
 
-Tiago Filipe de Azevedo Pereira.
+[nome].
 
-Vânia Daniela Dias Monteiro.
+[nome].
 
-Vicente Fangueiro Pereira.
+[nome].
 
 Prova de conhecimentos a realizar no dia 7 de Setembro de 2010, às 9 horas, na Escola Secundária José Falcão, sita na Rua de Afonso Henriques, apartado 2071, 3001-654 Coimbra:
 
-Alexandra Isabel Ferreira Gonçalves.
+[nome].
 
-Alexandre Fernando Lucas.
+[nome].
 
-Ana Lúcia Fernandes Garrido.
+[nome].
 
-Ana Margarida Ramalhinho Moura.
+[nome].
 
-Ana Rita Sousa da Silva.
+[nome].
 
-Andreia Catarina Martins Castanheira.
+[nome].
 
-Ângelo Rui de Antunes Leitão.
+[nome].
 
-António Guilherme Lopes Bettencourt de Frias Barata.
+[nome].
 
-Bruno Miguel Simões Morais.
+[nome].
 
-Carla Cristina Saraiva Pereira.
+[nome].
 
-Carla Sofia da Soledade Carvalho.
+[nome].
 
-Carlos Alexandre Fernandes dos Santos.
+[nome].
 
-Carlos Manuel da Costa Alexandre.
+[nome].
 
-Catarina Isabel Leitão Simões de Sousa.
+[nome].
 
-Catarina Lopes Malhão.
+[nome].
 
-Cátia Valentina Duro da Costa.
+[nome].
 
-Célia Maria Gonçalves Oliveira.
+[nome].
 
-Célia Maria Lopes da Trindade.
+[nome].
 
-Célia Maria Lopes Rodrigues.
+[nome].
 
-Cláudia Maria Fernandes Abrantes.
+[nome].
 
-Cláudio Emanuel Paulo Soares.
+[nome].
 
-Cristina Inês Ferreira Lopes Janeiro.
+[nome].
 
-Daniela Alexandra Marques Ribeiro da Silva.
+[nome].
 
-Dário Rafael Martins Madeira.
+[nome].
 
-Débora Joana Rafael Salvador Lopes.
+[nome].
 
-Delfina Maria de Jesus Oliveira.
+[nome].
 
-Délia José Andrade Marques.
+[nome].
 
-Diana Catarina Martins de Oliveira.
+[nome].
 
-Diogo Tomé Paiva Figueiredo.
+[nome].
 
-Eduardo Manuel Monteiro Pereira Lucas.
+[nome].
 
-Fábio Daniel Esteves Pereira.
+[nome].
 
-Fernando Miguel de Matos Ferreira Lopes.
+[nome].
 
-Filipa Isabel Sousa Machado.
+[nome].
 
-Helena Isabel Andrade Dias.
+[nome].
 
-Hugo Rafael Moreira Morgado.
+[nome].
 
-Igor Daniel Dias Fiães.
+[nome].
 
-Isabel Cristina Loureiro Correia.
+[nome].
 
-Isabel Maria Silvestre de Castro.
+[nome].
 
-Joana Barata Gonçalves.
+[nome].
 
-Joana Nazaré Santos Patrício David da Silva.
+[nome].
 
-Joana Paula Santos Gomes.
+[nome].
 
-João Pedro da Costa Monteiro Melo.
+[nome].
 
-João Rafael dos Santos Silva.
+[nome].
 
-João Rui Carvalho Pereira.
+[nome].
 
-Jorge Filipe Marques Afonso.
+[nome].
 
-Liliana Patrícia Fernandes Pratas Matias Varela.
+[nome].
 
-Luís Filipe de Carvalho Nunes Ferreira Gonçalves.
+[nome].
 
-Luís Filipe Paulo Soares.
+[nome].
 
-Luís Miguel Rodrigues Fernandes.
+[nome].
 
-Mafalda Sofia Alves Batista.
+[nome].
 
-Magda Cristina Frazão Neves.
+[nome].
 
-Mara Filipa Soares Ventura.
+[nome].
 
-Marco Paulo da Silva Teixeira.
+[nome].
 
-Mário Lúcio de Pina Sá.
+[nome].
 
-Margarida Sofia Portugal Faria da Mota.
+[nome].
 
-Marlene Gonçalves Alvelos.
+[nome].
 
-Marta Isabel Cardoso Lima.
+[nome].
 
-Marta Luísa Jorge Mendes Pimentel Martins.
+[nome].
 
-Marta Sofia de Almeida Figueiredo.
+[nome].
 
-Micaela da Cruz Oliveira.
+[nome].
 
-Mónica Sofia Ferreira de Almeida.
+[nome].
 
-Nuno Rafael da Costa Lopes.
+[nome].
 
-Patrícia Alexandra Pires de Matos.
+[nome].
 
-Patrícia Isabel Proença Vicente.
+[nome].
 
-Paula Rita Pombeiro Godinho.
+[nome].
 
-Paulo Jorge Lopes Marques.
+[nome].
 
-Pedro Miguel dos Santos Severa.
+[nome].
 
-Pedro Miguel Estima Fernandes.
+[nome].
 
-Raquel Alexandra Ribeiro Chinquelho.
+[nome].
 
-Ricardo Jorge Salcedas Pais.
+[nome].
 
-Rita Calado Chambel.
+[nome].
 
-Rita Gil Soares Marinho.
+[nome].
 
-Rui Filipe Tiago.
+[nome].
 
-Sandra Margarida Costa Varela.
+[nome].
 
-Sara Catarina Silveira Ferrão.
+[nome].
 
-Sara Margarida Martins Pereira.
+[nome].
 
-Sara Sofia Jesus Ferreira.
+[nome].
 
-Solange Marisa Lucas Soares.
+[nome].
 
-Sónia Andreia Neves Lopes.
+[nome].
 
-Sónia Isabel Madeira Pimenta.
+[nome].
 
-Sónia Patrícia da Cruz Carvalho.
+[nome].
 
-Susana Isabel Mendes Simões.
+[nome].
 
-Susana Maria Lopes Gomes.
+[nome].
 
-Tiago Luís Santos Mamede da Cruz.
+[nome].
 
-Vânia Marina Santos Almeida.
+[nome].
 
-Vera Mónica de Barros Fernando.
+[nome].
 
 Prova de conhecimentos a realizar no dia 7 de Setembro de 2010, às 9 horas, na Faculdade de Direito da Universidade de Lisboa, sita na Alameda da Cidade Universitária, 1649-014 Lisboa:
 
-Adalcinda de Brito Santiago Cardoso.
+[nome].
 
-Aida Maria Magalhães Sequeira.
+[nome].
 
-Alexandra Sofia Lopes Rodrigues.
+[nome].
 
-Alexandra Sofia Martins Anjos Palmeiro.
+[nome].
 
-Ana Carina Simões Ferro.
+[nome].
 
-Ana Cláudia de Oliveira Ferreira Gonçalves.
+[nome].
 
-Ana Cláudia Venâncio Azenha.
+[nome].
 
-Ana Cristina Leong da Silva.
+[nome].
 
-Ana Francisca Gordinho da Rocha.
+[nome].
 
-Ana Lúcia Neto Jacinto.
+[nome].
 
-Ana Lúcia Vaz Cunha.
+[nome].
 
-Ana Maria de Jesus Zacarias.
+[nome].
 
-Ana Rita Ramalho Ribeiro.
+[nome].
 
-Ana Sofia Cardoso Maria.
+[nome].
 
-Ana Sofia Penetra de Sá.
+[nome].
 
-Ana Sofia Semedo Pereira Lopes.
+[nome].
 
-Andreia de Sousa Ferreira.
+[nome].
 
-Andreia Ferreira da Costa Gonçalves Machado.
+[nome].
 
-Andreia Filipa Rodrigues da Costa.
+[nome].
 
-Andreia Rodrigues dos Santos.
+[nome].
 
-Anna Paula Marques Lucas.
+[nome].
 
-Áurea Alexandra Canas Coelho da Silva Claro.
+[nome].
 
-Beatriz Cristina Aires Mesquita de Évora.
+[nome].
 
-Bruno Oliveira Suzano.
+[nome].
 
-Carlos Miguel Santos Teixeira.
+[nome].
 
-Catarina Alexandra Pinto Raposo.
+[nome].
 
-Catarina Alves Porto de Prieto Traguelho.
+[nome].
 
-Célia Margarida Nogueira Dias.
+[nome].
 
-Cristina dos Santos Nascimento.
+[nome].
 
-Daniel Filipe Afonso Lavado.
+[nome].
 
-Denise Semedo de Azevedo Ferreira.
+[nome].
 
-Deyanira Teresa Vieira Vieira.
+[nome].
 
-Diogo Fernando Correia Alexandre Vaz Romeiro.
+[nome].
 
-Dulce Inês Oliveira da Costa.
+[nome].
 
-Elsa Margarida da Fonseca Bucho Duarte.
+[nome].
 
-Elsa Maria Pires Duarte Direitinho.
+[nome].
 
-Eva Rute d'Almeida Araújo da Silva.
+[nome].
 
-Fábio Emanuel Lourenço Roque.
+[nome].
 
-Fernanda Filipa Fernandes.
+[nome].
 
-Filipa Alexandra Montemor Leal.
+[nome].
 
-Filipe Miguel Barroso Martins de Brito Ferreira.
+[nome].
 
-Filipe Pereira Carvalho.
+[nome].
 
-Francisco José Laranjo Galapito.
+[nome].
 
-Helder Manuel Ribeiro Lopes.
+[nome].
 
-Helena Bárbara Azevedo Domingos.
+[nome].
 
-Inês Almeida Vaz.
+[nome].
 
-Inês Pereira Lampreia Rodrigues Simão.
+[nome].
 
-Inês Saborida de Sousa Calado.
+[nome].
 
-Isabel Sofia Garcia do Vale.
+[nome].
 
-Ivo Miguel da Conceição Oliveira.
+[nome].
 
-Ivone Lopes de Almeida.
+[nome].
 
-Joana do Couto Pinto Ferreira.
+[nome].
 
-Joana Isabel Godinho Pinheiro.
+[nome].
 
-Joana Rebelo Belchior Josué.
+[nome].
 
-João Pedro Carreiras Sustelo.
+[nome].
 
-Júlia Margarida Sequeira Pinto Eduardo Favinha.
+[nome].
 
-Lídia da Conceição dos Santos Bernardo.
+[nome].
 
-Liliana Filipa dos Santos Ramos.
+[nome].
 
-Mafalda Sofia Santos Morgado Rodrigues.
+[nome].
 
-Manuel António Soares Trigo.
+[nome].
 
-Marco César da Costa Neves.
+[nome].
 
-Maria Cristina Barata de Queiroz Soares.
+[nome].
 
-Maria do Rosário Coelho Vidinha Ferreira.
+[nome].
 
-Maria do Sorriso Pinto Bernardo.
+[nome].
 
-Maria Dulce Merendão Pirocas Ferreira.
+[nome].
 
-Maria Elisabete da Silva Lopes Barral.
+[nome].
 
-Maria Gabriela de Deus Ferreira da Silva.
+[nome].
 
-Maria Helena Gonçalves Côrte.
+[nome].
 
-Maria Isabel Nunes.
+[nome].
 
-Maria Raquel Gomes Franco Pinto.
+[nome].
 
-Maria Villa de Freitas Pinheiro de Melo.
+[nome].
 
-Marisa Susana Nunes Rodrigues.
+[nome].
 
-Marta Alexandra Dias Almeida.
+[nome].
 
-Marta Maria Pinto Correia.
+[nome].
 
-Marta Sofia Pereira Estrela Gouveia.
+[nome].
 
-Miguel Alexandre Rodrigues Alves.
+[nome].
 
-Natália Isabel Fernandes da Silva.
+[nome].
 
-Neise Diana Borges Trigueiros.
+[nome].
 
-Noélia José Freitas Tomás Martins.
+[nome].
 
-Nuno Ricardo Geraldes Neves.
+[nome].
 
-Patrícia Isabel da Graça Marques.
+[nome].
 
-Paulo Jorge da Silva Folgado.
+[nome].
 
-Paulo Jorge Fernandes Machado.
+[nome].
 
-Paulo Jorge Ferreira Gonçalves.
+[nome].
 
-Pedro Miguel de Oliveira Santos.
+[nome].
 
-Pedro Miguel Ramos Nunes.
+[nome].
 
-Raquel Alexandra Batista Garcia.
+[nome].
 
-Ricardo Manuel Gomes Correia.
+[nome].
 
-Rita Andreia Correia Cajana Moreira Xisto.
+[nome].
 
-Rita Cristina Chambel.
+[nome].
 
-Rita Serrano Rodrigues.
+[nome].
 
-Rui Henriques Nunes Fernandes.
+[nome].
 
-Rui Joaquim Almeida Silva.
+[nome].
 
-Rui Miguel da Costa Sobral.
+[nome].
 
-Rute Catarina Brandão Matos Lemos.
+[nome].
 
-Sandra Alexandra Pinho Maia.
+[nome].
 
-Sandra Cristina dos Santos Tiago.
+[nome].
 
-Sandra Marina do Nascimento da Silva.
+[nome].
 
-Sara Berrincha Capela.
+[nome].
 
-Sílvia Isabel Trabulo Soares.
+[nome].
 
-Sofia Caetano Cardoso Noivo.
+[nome].
 
-Sónia Isabel Pinto Correia de Noronha Azevedo.
+[nome].
 
-Susana Vera Fontes Pinto Batalha.
+[nome].
 
-Taís Cláudia dos Santos Lourenço.
+[nome].
 
-Tânia Castro Pacheco.
+[nome].
 
-Tânia Maria Fernandes Teles Nogueira.
+[nome].
 
-Telma Filipa Brás Eusébio.
+[nome].
 
-Teresa de Jesus Gonçalves Mendes.
+[nome].
 
-Tiago Laranjeira de Sampaio e Melo Santos.
+[nome].
 
 Prova de conhecimentos a realizar no dia 7 de Setembro de 2010, às 9 horas, na Escola Secundária Francisco Franco, sita na Rua de João de Deus, 9, 9054-527 Funchal:
 
-Filipa Carina Freitas Faria Gouveia.
+[nome].
 
-João Rúben Gouveia Abreu Baptista.
+[nome].
 
-José Nelson Nóbrega Lume.
+[nome].
 
-Magda Alexandra Ferreira Amaro Gouveia.
+[nome].
 
-Noémi da Silva de Freitas.
+[nome].
 
-Patrícia Maria Sardinha Rocha.
+[nome].
 
-Rufina Carvalho de Gouveia.
+[nome].
 
-Vânia Fabiana Aguiar Ferreira.
+[nome].
 
-Prova de conhecimentos a realizar no dia 7 de Setembro de 2010, às 9 horas locais, na escola Secundária Domingos Rebelo, sita na Avenida de Antero de Quental, 9504-501 Ponta Delgada:
+Prova de conhecimentos a realizar no dia 7 de Setembro de 2010, às 9 horas locais, na escola Secundária [nome], sita na Avenida de Antero de Quental, 9504-501 Ponta Delgada:
 
-Rita de Sousa Valério.
+[nome].
 
 24 de Agosto de 2010. - O Presidente do Júri, Luís Vaz do Couto.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Regulamento n.º 1049/2023
 
-Isaltino Afonso Morais, licenciado em Direito, presidente da Câmara Municipal de Oeiras
+[nome], licenciado em Direito, presidente da Câmara Municipal de Oeiras
 
 Faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 19, realizada em 07 de setembro de 2023, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 19 de julho de 2023, o Regulamento do Prémio de Poesia de Oeiras e que seguidamente se transcreve:
 
@@ -168,7 +170,7 @@ O Prémio de Poesia de Oeiras é uma iniciativa do Município de Oeiras, em parc
 
 1 - O prémio Consagração é atribuído por escolha do júri a partir dos livros enviados a concurso pelas editoras ou pelos autores.
 
-2 - Cada livro deve ser enviado em formato digital para o Município de Oeiras (premiodepoesia-consagracao@oeiras.pt) com o assunto "Candidatura ao Concurso do Prémio Consagração de Poesia de Oeiras", ou carregado em portal criado para o efeito.
+2 - Cada livro deve ser enviado em formato digital para o Município de Oeiras ([número]) com o assunto "Candidatura ao Concurso do Prémio Consagração de Poesia de Oeiras", ou carregado em portal criado para o efeito.
 
 3 - O miolo do ficheiro enviado deve corresponder exatamente ao livro impresso, seja no conteúdo, seja na diagramação. Deve ser também enviado um ficheiro com a capa do livro.
 
@@ -220,7 +222,7 @@ vii) País de Residência.
 
 3 - Só são admitidas a concurso obras apresentadas sob pseudónimo.
 
-4 - Os trabalhos devem ser enviados em formato digital para o Município de Oeiras (premiodepoesia-revelacao@oeiras.pt) ou carregados em portal criado para o efeito com o assunto "Candidatura ao Concurso do Prémio Revelação de Poesia de Oeiras".
+4 - Os trabalhos devem ser enviados em formato digital para o Município de Oeiras ([número]) ou carregados em portal criado para o efeito com o assunto "Candidatura ao Concurso do Prémio Revelação de Poesia de Oeiras".
 
 5 - Na candidatura, deverão figurar três anexos, um com a obra assinada com pseudónimo, outro com o conteúdo mencionado no número oito deste artigo e um terceiro, contendo os dados do autor, conforme mencionado nas alíneas abaixo, que ficam arquivados e não são enviados ao júri:
 
@@ -360,7 +362,7 @@ Artigo 20.º (antigo 18.º)
 
 Casos omissos
 
-1 - Para qualquer esclarecimento sobre o estabelecido no presente regulamento deverá ser contactado o Município de Oeiras, através do email premiodepoesia-consagracao@oeiras.pt e premiodepoesia-revelacao@oeiras.pt, conforme seja a modalidade.
+1 - Para qualquer esclarecimento sobre o estabelecido no presente regulamento deverá ser contactado o Município de Oeiras, através do email [número] e [número], conforme seja a modalidade.
 
 2 - [...]
 
@@ -402,7 +404,7 @@ Este papel tem-se materializado não só pelas diversas iniciativas que tem acar
 
 Esta infraestrutura foi pensada para ser um lugar de fruição e lazer, mas também de descoberta dos poetas em língua portuguesa. Na primeira fase deste Parque estão representados 20 poetas do século XX; na segunda fase estão representados mais 40 poetas, do século XIII ao século XIX, incluindo autores da lusofonia.
 
-Um dos nomes mais representados nesta infraestrutura é Cesário Verde, um dos grandes poetas do século XIX e com uma ligação inegável ao nosso concelho. Cesário Verde é claramente um precursor da modernidade, das tendências de vanguarda e da contemporaneidade literárias. Influenciou todas as gerações vindouras de poetas. É considerado, juntamente com Camões, Pessanha e Pessoa, um dos maiores poetas da língua portuguesa. O Município de Oeiras, para além do lugar de destaque que lhe reservou neste Parque, dedicou-lhe, durante anos, um Concurso de Poesia de que foi patrono e que revelou inúmeros novos e depois consagrados talentos literários.
+Um dos nomes mais representados nesta infraestrutura é [nome], um dos grandes poetas do século XIX e com uma ligação inegável ao nosso concelho. [nome] é claramente um precursor da modernidade, das tendências de vanguarda e da contemporaneidade literárias. Influenciou todas as gerações vindouras de poetas. É considerado, juntamente com Camões, Pessanha e Pessoa, um dos maiores poetas da língua portuguesa. O Município de Oeiras, para além do lugar de destaque que lhe reservou neste Parque, dedicou-lhe, durante anos, um Concurso de Poesia de que foi patrono e que revelou inúmeros novos e depois consagrados talentos literários.
 
 Assim sendo, procurando resgatar esta prática municipal de instituir galardões que visem promover a poesia, contribuindo, deste modo, para o alargamento das literacias e da promoção da leitura desta palavra inaugural tão importante à vida, o Município de Oeiras resolveu instituir o Prémio de Poesia de Oeiras.
 
@@ -454,7 +456,7 @@ O Prémio de Poesia de Oeiras é uma iniciativa do Município de Oeiras, em parc
 
 1 - O prémio Consagração é atribuído por escolha do júri a partir dos livros enviados a concurso pelas editoras ou pelos autores.
 
-2 - Cada livro deve ser enviado em formato digital para o Município de Oeiras (premiodepoesia-consagracao@oeiras.pt) com o assunto "Candidatura ao Concurso do Prémio Consagração de Poesia de Oeiras", ou carregado em portal criado para o efeito.
+2 - Cada livro deve ser enviado em formato digital para o Município de Oeiras ([número]) com o assunto "Candidatura ao Concurso do Prémio Consagração de Poesia de Oeiras", ou carregado em portal criado para o efeito.
 
 3 - O miolo do ficheiro enviado deve corresponder exatamente ao livro impresso, seja no conteúdo, seja na diagramação. Deve ser também enviado um ficheiro com a capa do livro.
 
@@ -506,7 +508,7 @@ vii) País de Residência
 
 3 - Só são admitidas a concurso obras apresentadas sob pseudónimo.
 
-4 - Os trabalhos devem ser enviados em formato digital para o Município de Oeiras (premiodepoesia-revelacao@oeiras.pt) ou carregados em portal criado para o efeito com o assunto "Candidatura ao Concurso do Prémio Revelação de Poesia de Oeiras".
+4 - Os trabalhos devem ser enviados em formato digital para o Município de Oeiras ([número]) ou carregados em portal criado para o efeito com o assunto "Candidatura ao Concurso do Prémio Revelação de Poesia de Oeiras".
 
 5 - Na candidatura, deverão figurar três anexos, um com a obra assinada com pseudónimo, outro com o conteúdo mencionado no número oito deste artigo e um terceiro, contendo os dados do autor, conforme mencionado nas alíneas abaixo, que ficam arquivados e não são enviados ao júri:
 
@@ -656,7 +658,7 @@ Ao ser submetida candidatura ao Prémio de Poesia de Oeiras, seja na modalidade 
 
 ###### Artigo 20.º — Casos omissos
 
-1 - Para qualquer esclarecimento sobre o estabelecido no presente regulamento deverá ser contactado o Município de Oeiras, através do e-mail premiodepoesia-consagracao@oeiras.pt e premiodepoesia-revelacao@oeiras.pt, conforme seja a modalidade.
+1 - Para qualquer esclarecimento sobre o estabelecido no presente regulamento deverá ser contactado o Município de Oeiras, através do e-mail [número] e [número], conforme seja a modalidade.
 
 2 - As dúvidas e omissões do presente regulamento serão decididas pelo júri do concurso e homologadas pelo Presidente da Câmara Municipal.
 

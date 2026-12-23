@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1263/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 30, de 12 de Fevereiro de 2009, o despacho (extracto) n.º 5175/2009, rectifica-se que onde se lê «Doutor Pedro Miguel Baltazar Vasconcelos» deve ler-se «Doutor Pedro Baltazar Vasconcelos».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 30, de 12 de Fevereiro de 2009, o despacho (extracto) n.º 5175/2009, rectifica-se que onde se lê «Doutor [nome]» deve ler-se «Doutor [nome]».
 
 7 de Maio de 2009. - A Chefe de Divisão de Alunos e de Recursos Humanos, Prazeres Freitas.
 

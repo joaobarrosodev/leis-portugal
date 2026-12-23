@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 924/2006
 
-Por deliberação do conselho de administração deste Hospital de 25 de Maio de 2006, foi autorizada a Ana Margarida dos Santos Luz de Almeida Carrancha da Silva Pereira, enfermeira especialista da área de saúde médico-cirúrgica do quadro deste Hospital, a licença sem vencimento até 90 dias a partir de 1 de Junho de 2006.
+Por deliberação do conselho de administração deste Hospital de 25 de Maio de 2006, foi autorizada a [nome], enfermeira especialista da área de saúde médico-cirúrgica do quadro deste Hospital, a licença sem vencimento até 90 dias a partir de 1 de Junho de 2006.
 
 25 de Maio de 2006. - A Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

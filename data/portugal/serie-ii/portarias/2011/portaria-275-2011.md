@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3176459:por
 title: Portaria n.º 275/2011
 short_title: null
-summary: Passagem à situação de reserva do TCOR PA 033901-G, Fernando José Pereira da Costa
+summary: Passagem à situação de reserva do TCOR PA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais PA
 
-TCOR PA ADCN 033901-G Fernando José Pereira da Costa PCM
+TCOR PA ADCN [número] [nome]
 
 Conta esta situação desde 01JUN10.
 
-1 de Junho de 2010. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Valdemar Oliveira Cabral, MGEN/PILAV.
+1 de Junho de 2010. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.
 
 204270655

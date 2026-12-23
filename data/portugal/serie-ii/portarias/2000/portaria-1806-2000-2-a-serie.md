@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 Portaria n.º 1806/2000 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 3, 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que o licenciado Sebastião Joaquim da Mata Alves, técnico superior de informática principal da carreira técnica superior de informática do quadro de pessoal do Instituto de Informática, tem vindo a exercer o cargo de chefe de divisão e que o mesmo reúne os requisitos necessários para acesso à categoria de assessor informático principal:
+Considerando que o licenciado [nome], técnico superior de informática principal da carreira técnica superior de informática do quadro de pessoal do Instituto de Informática, tem vindo a exercer o cargo de chefe de divisão e que o mesmo reúne os requisitos necessários para acesso à categoria de assessor informático principal:
 
 Manda o Governo, pelos Ministros das Finanças e da Reforma do Estado e da Administração Pública, que seja criado no quadro de pessoal do Instituto de Informática, aprovado pela [Portaria n.º 830/2000](https://diariodarepublica.pt/dr/detalhe/portaria/830-2000-558066), de 29 de Maio, um lugar de assessor informático principal da carreira técnica superior de informática, a extinguir quando vagar.
 

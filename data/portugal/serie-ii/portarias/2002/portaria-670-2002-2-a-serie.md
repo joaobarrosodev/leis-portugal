@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 670/2002 (2.ª série)
 
-Portaria n.º 670/2002 (2.ª série). - Louvo o major-general PILAV RES Augusto de Jesus Melo Correia pela forma altamente eficiente, muito competente e empenhada como vem exercendo as difíceis funções de subdirector-geral de Armamento e Equipamentos de Defesa (DGAED).
+Portaria n.º 670/2002 (2.ª série). - Louvo o major-general PILAV RES [nome] pela forma altamente eficiente, muito competente e empenhada como vem exercendo as difíceis funções de subdirector-geral de Armamento e Equipamentos de Defesa (DGAED).
 
 Oficial general de reconhecidas qualificações e assinalável experiência, com elevado sentido das responsabilidades e grande capacidade de trabalho, confirmou à saciedade do excelente conjunto de predicados publicamente reconhecidos pelo meu antecessor.
 
@@ -96,10 +98,10 @@ Particularmente relevante foi a sua prestimosa colaboração, avisado conselho e
 
 Incumbido, por delegação, da área administrativa uma vez mais fez jus à sua grande capacidade de planeamento e de organização, bem como à preparação das propostas orçamentais, sendo de salientar a cuidada, rigorosa e eficiente gestão posta na sua execução, conseguindo assim optimizar a utilização dos recursos financeiros disponibilizados.
 
-Pelo excelente conjunto de qualidades militares e humanas evidenciadas, o major-general PILAV Augusto de Jesus Melo Correia traz lustre às Forças Armadas, prestigia o Ministério da Defesa Nacional e merece público testemunho pelos serviços prestados, que classifico de extraordinários, relevantes e distintos.
+Pelo excelente conjunto de qualidades militares e humanas evidenciadas, o major-general PILAV [nome] traz lustre às Forças Armadas, prestigia o Ministério da Defesa Nacional e merece público testemunho pelos serviços prestados, que classifico de extraordinários, relevantes e distintos.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o major-general PILAV RES Augusto de Jesus Melo Correia.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o major-general PILAV RES [nome].
 
 15 de Março de 2002. - O Ministro da Defesa Nacional, Rui Eduardo Ferreira Rodrigues Pena.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -99,10 +101,10 @@ Para os devidos efeitos e conhecimento dos interessados, publica-se a lista de c
 
 Lista de classificação final
 
-1.º Ester Augusta Figueira Gama, com 19,01 valores
+1.º [nome], com 19,01 valores
 
-2.º João Patricio de Sousa e Alvim Bismark do Agro, com 14,41 valores
+2.º [nome], com 14,41 valores
 
-3.º Maria Helena da Silva Porfirio, com 10,76 valores
+3.º [nome], com 10,76 valores
 
 Do despacho da homologação cabe recurso administrativo a interpor no prazo de 10 dias úteis, contados a partir da data de publicação do presente aviso no Diário da República, o qual deverá ser entregue no Serviço de Gestão de Recursos Humanos do Centro Hospitalar Leiria, EPE, sito na Rua das Olhalvas, Pousos, 2410-197 Leiria

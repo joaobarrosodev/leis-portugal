@@ -4,7 +4,7 @@ id: pt:dre:3675171:por
 title: Declaração de Rectificação n.º 829/2010
 short_title: null
 summary: Rectificação do despacho (extracto) n.º 6981/2010, publicado no Diário da República, 2.ª série, n.º 76, de 20 de
-  Abril de 2010, referente ao provimento de António André Amorim Duarte
+  Abril de 2010, referente ao provimento de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 829/2010
 
-Por ter saído com inexactidão a publicação do despacho (extracto) n.º 6981/2010, publicado no Diário da República, 2.ª série, n.º 76, de 20 de Abril de 2010, referente ao provimento de António André Amorim Duarte, rectifica-se que onde se lê «José Freitas Santos, Vice-Presidente» deve ler-se «Prof.ª Doutora Rosário Gambôa, presidente do IPP».
+Por ter saído com inexactidão a publicação do despacho (extracto) n.º 6981/2010, publicado no Diário da República, 2.ª série, n.º 76, de 20 de Abril de 2010, referente ao provimento de [nome], rectifica-se que onde se lê «[nome], Vice-Presidente» deve ler-se «Prof.ª [nome], presidente do IPP».
 
 20 de Abril de 2010. - A Presidente, Rosário Gambôa.
 

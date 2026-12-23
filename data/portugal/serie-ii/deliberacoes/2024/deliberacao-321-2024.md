@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:855428188:por
 title: Deliberação n.º 321/2024
 short_title: null
-summary: Designa a licenciada Sandra Isabel da Silva Veiga como encarregada da proteção de dados.
+summary: Designa a licenciada [nome] como encarregada da proteção de dados.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 321/2024
 
-Nos termos e ao abrigo do disposto no art. 37.º do Regulamento (UE) 2016/679 do parlamento europeu e do conselho, de 27 de abril de 2016, - relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) -, o Conselho Diretivo, em reunião realizada no dia 08 de fevereiro de 2024, deliberou designar a licenciada Sandra Isabel da Silva Veiga como Encarregada da Proteção de Dados, com efeitos a 10 de fevereiro de 2024, sendo revogada, nesse ato, a deliberação do Conselho Diretivo, de 24 de maio de 2018, sobre esta matéria.
+Nos termos e ao abrigo do disposto no art. 37.º do Regulamento (UE) 2016/679 do parlamento europeu e do conselho, de 27 de abril de 2016, - relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) -, o Conselho Diretivo, em reunião realizada no dia 08 de fevereiro de 2024, deliberou designar a licenciada [nome] como Encarregada da Proteção de Dados, com efeitos a 10 de fevereiro de 2024, sendo revogada, nesse ato, a deliberação do Conselho Diretivo, de 24 de maio de 2018, sobre esta matéria.
 
 22/02/2024. - O Vogal do Conselho Diretivo, José Manuel Martins Lucas.
 

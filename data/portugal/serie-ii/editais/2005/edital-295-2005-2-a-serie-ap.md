@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ Nos termos do artigo 118.º do Código de Procedimento Administrativo, do dispos
 
 Quaisquer observações ou sugestões deverão ser apresentadas através de exposição escrita, endereçada ao Departamento Administrativo e Financeiro, a entregar nos Paços do Concelho, na Avenida de Carvalho Araújo, ou a enviar, por carta registada com aviso de recepção, para a mesma morada.
 
-E eu, Eduardo Luís Varela Rodrigues, director do Departamento Administrativo e Financeiro da Câmara Municipal, o subscrevi.
+E eu, [nome], director do Departamento Administrativo e Financeiro da Câmara Municipal, o subscrevi.
 
 17 de Março de 2005. - O Presidente da Câmara, Manuel do Nascimento Martins.
 

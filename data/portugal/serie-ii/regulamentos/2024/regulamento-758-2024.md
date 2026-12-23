@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Aprova a 1.ª alteração ao [Regulamento n.º 902/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/902-2023-219919987), de 14 de agosto de 2023 - Regulamento de Taxas e Outras Receitas do Município da Ribeira Brava
 
-Ricardo António Nascimento, Presidente da Câmara Municipal da Ribeira Brava, faz público que, nos termos e para efeitos do disposto no artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, conjugado com o artigo 139.º do Código de Procedimento Administrativo, a Assembleia Municipal, em sessão ordinária de 17 de junho de 2024, sob proposta da Câmara Municipal, aprovada em reunião ordinária de 6 de junho de 2024, deliberou aprovar a proposta do regime de tarifário para o novo parque de estacionamento junto à EBS Padre Manuel Álvares aprovando a 1.ª Alteração ao Regulamento de Taxas e Outras Receitas do Município da Ribeira Brava, o qual entra em vigor no dia seguinte à sua publicação, nos termos legais.
+Ricardo António Nascimento, Presidente da Câmara Municipal da Ribeira Brava, faz público que, nos termos e para efeitos do disposto no artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, conjugado com o artigo 139.º do Código de Procedimento Administrativo, a Assembleia Municipal, em sessão ordinária de 17 de junho de 2024, sob proposta da Câmara Municipal, aprovada em reunião ordinária de 6 de junho de 2024, deliberou aprovar a proposta do regime de tarifário para o novo parque de estacionamento junto à [nome] aprovando a 1.ª Alteração ao Regulamento de Taxas e Outras Receitas do Município da Ribeira Brava, o qual entra em vigor no dia seguinte à sua publicação, nos termos legais.
 
 Para constar e demais efeitos se publicam editais de igual teor, que vão ser afixados nos locais de estilo, nas Juntas de Freguesia e publicado no sítio institucional do Município, em www.cm-ribeirabrava.pt
 
@@ -103,11 +105,11 @@ Para constar e demais efeitos se publicam editais de igual teor, que vão ser af
 
 Nota Justificativa
 
-A Câmara Municipal construiu um novo parque de estacionamento junto à EBS Padre Manuel Alvares, que aumenta a oferta de estacionamento em cerca de 100 novos lugares;
+A Câmara Municipal construiu um novo parque de estacionamento junto à [nome], que aumenta a oferta de estacionamento em cerca de 100 novos lugares;
 
 Para garantir a sua abertura ao público é necessário aprovar a tabela das taxas do referido parque, ao abrigo da alínea a), do n.º 2, do artigo 19.º do Regulamento dos Parques Municipais de Estacionamento do Município da Ribeira Brava.
 
-Face ao descrito, importa, pois, promover uma adequação e consequente alteração ao Regulamento de Taxas e Outras Receitas do Município da Ribeira Brava, promovendo a criação das taxas do regime de tarifário para o novo parque de estacionamento junto à EBS Padre Manuel Álvares.
+Face ao descrito, importa, pois, promover uma adequação e consequente alteração ao Regulamento de Taxas e Outras Receitas do Município da Ribeira Brava, promovendo a criação das taxas do regime de tarifário para o novo parque de estacionamento junto à [nome].
 
 Deste modo, aditamos ao Capítulo XVII do Regulamento de Taxas e Outras Receitas do Município da Ribeira Brava o ponto 146-A que introduz a tabela de taxas de estacionamento a serem aplicadas.
 
@@ -117,7 +119,7 @@ Deste modo, aditamos ao Capítulo XVII do Regulamento de Taxas e Outras Receitas
 
 ### CAPÍTULO XVII — [...]
 
-146-A - Tabela Parque 2: (Parque junto à EBS Padre Manuel Álvares)
+146-A - Tabela Parque 2: (Parque junto à [nome])
 
 a) Tarifa - Período diário - frações de quinze minutos:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -491,15 +493,15 @@ O Presidente da Câmara Municipal de Loulé, Vítor Manuel Gonçalves Aleixo.
 
 Pelas Associações Sindicais:
 
-Pelo STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos, Maria Helena Correia da Silva Rodrigue na qualidade de Presidente e Celso Emanuel Simões Mendes na qualidade de mandatário.
+Pelo STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos, [nome] na qualidade de Presidente e [nome] na qualidade de mandatário.
 
 Pelo SNBP - Sindicato Nacional dos Bombeiros Profissionais:
 
-Sérgio Carvalho, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
 Pela FESAP - Federação Sindical da Administração Pública:
 
-Jorge Nobre dos Santos na qualidade de Secretário-Geral e José Joaquim Abraão na qualidade de Vice-Secretário-Geral.
+[nome] na qualidade de Secretário-Geral e [nome] na qualidade de Vice-Secretário-Geral.
 
 Depositado em 2 de fevereiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 85/2016, a fls. 16 do livro n.º 2.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2119585:por
 title: Declaração de Rectificação n.º 901/2010
 short_title: null
-summary: Rectifica o júri das provas de doutoramento em Literatura, requeridas por Célia de Jesus Lacerda Caravela
+summary: Rectifica o júri das provas de doutoramento em Literatura, requeridas por [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 901/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 7861/2010, no Diário da República, 2.ª série, n.º 76, de 20 de Abril de 2010, respeitante à constituição do júri das provas de doutoramento em Literatura requeridas por Célia de Jesus Lacerda Caravela, rectifica-se que onde se lê «Doutora Ana Paula dos Santos Duarte Arnaut, professora auxiliar da Faculdade de Letras da Universidade de Lisboa» deve ler-se «Doutora Ana Paula dos Santos Duarte Arnaut, professora auxiliar da Faculdade de Letras da Universidade de Coimbra».
+Por ter sido publicado com inexactidão o aviso n.º 7861/2010, no Diário da República, 2.ª série, n.º 76, de 20 de Abril de 2010, respeitante à constituição do júri das provas de doutoramento em Literatura requeridas por [nome], rectifica-se que onde se lê «Doutora [nome], professora auxiliar da Faculdade de Letras da Universidade de Lisboa» deve ler-se «Doutora [nome], professora auxiliar da Faculdade de Letras da Universidade de Coimbra».
 
 28 de Abril de 2010. - A Directora dos Serviços Académicos, Margarida Cabral.
 

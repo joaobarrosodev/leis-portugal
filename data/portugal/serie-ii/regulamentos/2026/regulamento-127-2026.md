@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -497,7 +499,7 @@ O presente regulamento, será objeto de consulta pública nos termos dos artigos
 
 Aprovado em reunião de Junta de Freguesia realizada a 27 de novembro de 2025
 
-O Executivo da Junta de Freguesia. - O Presidente, Pedro Miguel Guerreiro da Franca Araújo. - A Secretária, Vanessa Sofia Leite de Castro. - O Tesoureiro, Augusto Marques Cardoso.
+O Executivo da Junta de Freguesia. - O Presidente, [nome]. - A Secretária, [nome]. - O Tesoureiro, [nome].
 
 Publique-se
 

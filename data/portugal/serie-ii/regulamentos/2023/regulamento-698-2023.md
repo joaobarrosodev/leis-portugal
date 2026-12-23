@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1403,7 +1405,7 @@ h) Princípio da responsabilidade.
 
 3 - No momento da recolha dos dados junto das/os respetivas/os titulares e membros do agregado familiar, ou se a recolha não ocorrer junto destes na primeira notificação ou ato processual realizado com os mesmos após a recolha dos dados, são prestadas as seguintes informações sobre o tratamento dos seus dados pessoais e sobre os seus direitos, designadamente quanto aos seguintes aspetos:
 
-a) O responsável pelo tratamento é o Município de Palmela que poderá contactar através do telefone 212 336 600 ou do email: atendimento@cm-palmela.pt;
+a) O responsável pelo tratamento é o Município de Palmela que poderá contactar através do telefone [número] ou do email: atendimento@cm-palmela.pt;
 
 b) Município designou Encarregada/o de Proteção de Dados que poderá contactada/o através do endereço eletrónico: protecaodados@cm-palmela.pt;
 

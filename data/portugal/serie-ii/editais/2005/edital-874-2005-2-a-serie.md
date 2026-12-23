@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -292,19 +294,19 @@ e) Outros documentos que o candidato entenda dever apresentar para apreciação 
 
 14 - A constituição do júri será a seguinte:
 
-Presidente - João Paulo Ramos Teixeira, professor-adjunto.
+Presidente - [nome], professor-adjunto.
 
 Vogais efectivos:
 
-Américo Vicente Teixeira Leite, professor-adjunto.
+[nome], professor-adjunto.
 
-Ângela Paula Barbosa da Silva Ferreira, professora-adjunta.
+[nome], professora-adjunta.
 
 Vogais suplentes:
 
-José Augusto Carvalho, professor-adjunto.
+[nome], professor-adjunto.
 
-Fernanda Oliveira Resende, equiparada a assistente do 2.º triénio.
+[nome], equiparada a assistente do 2.º triénio.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

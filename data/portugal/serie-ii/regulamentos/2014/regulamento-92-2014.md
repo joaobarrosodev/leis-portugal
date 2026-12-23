@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -404,7 +406,7 @@ d) (I(índice 5,4)) - Coordenador da ESAD de rede de excelência internacional: 
 
 e) (I(índice 5,5)) - Coordenador geral de projeto nacional: n.º de projetos x 1,5 (pontuação não superior a 2,5 pontos);
 
-f) (I(índice 5,6)) - Coordenador ESAD de projeto nacional: n.º de projetos x 1,5 (pontuação não superior a 2,5 pontos);
+f) (I(índice 5,6)) - [nome] de projeto nacional: n.º de projetos x 1,5 (pontuação não superior a 2,5 pontos);
 
 g) (I(índice 5,7)) - Participante em projeto de I&D: n.º de projetos x 1 (pontuação não superior a 2,5 pontos);
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ validation:
 
 # Portaria n.º 1688/2001 (2.ª série)
 
-Portaria n.º 1688/2001 (2.ª série). - O Dr. Guilherme Bouvreur de Oliveira vem desempenhando as funções de médico da Direcção de Faróis desde 26 de Setembro de 1962.
+Portaria n.º 1688/2001 (2.ª série). - O Dr. [nome] vem desempenhando as funções de médico da Direcção de Faróis desde 26 de Setembro de 1962.
 
 Durante este longo período, mostrou sempre, para com todas as direcções, uma grande disponibilidade e espírito de colaboração na organização e no desempenho das suas funções, com reflexos claramente positivos no ambiente vivido na unidade.
 
 Merecem particular referência o gosto que manifesta pelas actividades ligadas ao mar e à Marinha e a determinação e o entusiasmo que coloca na sua actividade, para a qual, ainda hoje, dá a sua contribuição diária. Admirado por todos os que com ele convivem, tem sido, além do médico, também um conselheiro e um amigo de todas as guarnições da Direcção de Faróis.
 
-Considerando a natureza e importância dos serviços prestados ao longo de quase 40 anos, concedo, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, a medalha da cruz naval de 1.ª classe ao Dr. Guilherme Bouvreur de Oliveira.
+Considerando a natureza e importância dos serviços prestados ao longo de quase 40 anos, concedo, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, a medalha da cruz naval de 1.ª classe ao Dr. [nome].
 
 21 de Setembro de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

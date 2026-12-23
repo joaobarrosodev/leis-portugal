@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Assim, onde se lê:
 
-«Licenciado José Augusto Rodrigues de Sá, Procurador da República no Juízo do Comércio de Oliveira de Azeméis, Comarca do Porto, cessa funções por efeito de aposentação/jubilação.»
+«Licenciado [nome], Procurador da República no Juízo do Comércio de Oliveira de Azeméis, Comarca do Porto, cessa funções por efeito de aposentação/jubilação.»
 
 deve ler-se:
 
-«Licenciado José Augusto Rodrigues de Sá, Procurador da República no Juízo de Comércio de Oliveira de Azeméis, Comarca de Aveiro, cessa funções por efeito de aposentação/jubilação.»
+«Licenciado [nome], Procurador da República no Juízo de Comércio de Oliveira de Azeméis, Comarca de Aveiro, cessa funções por efeito de aposentação/jubilação.»
 
 21 de novembro de 2024. - A Secretária-Geral da Procuradoria-Geral da República, Carla Botelho.
 

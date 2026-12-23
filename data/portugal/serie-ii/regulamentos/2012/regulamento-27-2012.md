@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ d ) Os recursos humanos e materiais indispensáveis para garantir o nível e a q
 
 ###### Artigo 8.º — Estrutura curricular, plano de estudos e créditos
 
-1 - O Curso é constituído por uma componente letiva e por um estágio integrado, temporalmente concomitante com a componente letiva, tendo em conta as disponibilidades do Grupo Impresa e da Rádio Renascença.
+1 - O Curso é constituído por uma componente letiva e por um estágio integrado, temporalmente concomitante com a componente letiva, tendo em conta as disponibilidades do Grupo [nome].
 
 2 - O Curso encontra-se organizado de modo a totalizar 60 unidades de crédito ECTS.
 

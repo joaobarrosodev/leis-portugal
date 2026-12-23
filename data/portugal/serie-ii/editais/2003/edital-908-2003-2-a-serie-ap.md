@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ A necessidade de desenvolver o plano de urbanização surge devido às caracter�
 
 Dada a baixa produtividade agrícola dos terrenos denota-se que os proprietários mostram já algumas expectativas referentes à expansão urbana desta freguesia. O desenvolvimento deste plano possibilitará, assim, a integração da rede viária na estrutura global - Variante do Fojo -, bem como a sua ligação à EM 587 e ao CM 1292.
 
-2.1 - Característica e enquadramento - trata-se de um terreno caracterizado no PDM como espaço agrícola e florestal. Localiza-se na encosta do Bom Jesus, em Este (São Pedro) entre o aglomerado desta freguesia e os terrenos contíguos ao Plano do Fojo. Dada a topografia natural do terreno, apresenta uma forte exposição paisagística. Confronta com a EM 587 e o CM 1292 e integra a Capela de Nossa Senhora dos Prazeres.
+2.1 - Característica e enquadramento - trata-se de um terreno caracterizado no PDM como espaço agrícola e florestal. Localiza-se na encosta do [nome], em Este (São Pedro) entre o aglomerado desta freguesia e os terrenos contíguos ao Plano do Fojo. Dada a topografia natural do terreno, apresenta uma forte exposição paisagística. Confronta com a EM 587 e o CM 1292 e integra a Capela de Nossa Senhora dos Prazeres.
 
 2.2 - Caracterização da freguesia (fonte INE 2001 e Direnor):
 
@@ -138,7 +140,7 @@ j) Serviços - casa de turismo de habitação (Casa Abadia d'Este).
 
 3 - Programa:
 
-A área-plano abrange cerca de 15 ha, a solução urbanística que se vier a adoptar para esta zona deverá ter em consideração a topografia do terreno, bem como o forte impacto paisagístico, promovido pela sua localização na encosta do Bom Jesus.
+A área-plano abrange cerca de 15 ha, a solução urbanística que se vier a adoptar para esta zona deverá ter em consideração a topografia do terreno, bem como o forte impacto paisagístico, promovido pela sua localização na encosta do [nome].
 
 A densidade rural a definir para o local, deverá ser gerida de forma heterogénea, consoante as especificidades do terreno. Prevê-se uma ocupação urbana de moradias isoladas e lotes com grandes dimensões, a que corresponde uma densidade padrão de 8 fogos/ha, nas partes mais elevadas do terreno, podendo, nas partes mais baixas junto ao caminho municipal, admitir uma ocupação mais densa com cerca de 13 fogos/ha.
 
@@ -150,9 +152,9 @@ Da mesma forma, a estrutura viária deverá possibilitar a integração da área
 
 A intenção de desenvolver este plano, foi contemplada no PDMB, onde se identifica esta área como UOPG 11.
 
-A necessidade de desenvolver o plano de urbanização surge devido às características paisagísticas e topográficas do local e à sua proximidade ao Bom Jesus, visando promover o desenvolvimento da freguesia, bem como a sua integração com os aglomerados existentes. Dada a baixa produtividade agrícola dos terrenos denota-se que os proprietários mostram já algumas expectativas referentes à expansão urbana desta freguesia. O desenvolvimento deste plano possibilitará, assim, a integração da rede viária na estrutura global, bem como a sua ligação à EN 103-3.
+A necessidade de desenvolver o plano de urbanização surge devido às características paisagísticas e topográficas do local e à sua proximidade ao [nome], visando promover o desenvolvimento da freguesia, bem como a sua integração com os aglomerados existentes. Dada a baixa produtividade agrícola dos terrenos denota-se que os proprietários mostram já algumas expectativas referentes à expansão urbana desta freguesia. O desenvolvimento deste plano possibilitará, assim, a integração da rede viária na estrutura global, bem como a sua ligação à EN 103-3.
 
-2.1 - Característica e enquadramento - trata-se de um terreno caracterizado no PDM como terreno agrícola e é atravessado por uma linha de água. Localiza-se na encosta do Bom Jesus, em Tenões, entre o aglomerado desta freguesia e a urbanização da Quinta da Ponte, confrontando com a EN 103-3 e a EM 587 e integrando a igreja de Santa Eulália de Tenões classificada pela Câmara Municipal como imóvel de interesse público (IIP128A). O terreno apresenta ainda uma forte exposição paisagística.
+2.1 - Característica e enquadramento - trata-se de um terreno caracterizado no PDM como terreno agrícola e é atravessado por uma linha de água. Localiza-se na encosta do [nome], em Tenões, entre o aglomerado desta freguesia e a urbanização da Quinta da Ponte, confrontando com a EN 103-3 e a EM 587 e integrando a igreja de Santa Eulália de Tenões classificada pela Câmara Municipal como imóvel de interesse público (IIP128A). O terreno apresenta ainda uma forte exposição paisagística.
 
 2.2 - Caracterização da freguesia (fonte INE 2001 e Direnor):
 
@@ -178,7 +180,7 @@ j) Serviços - posto da GNR, casas de turismo de habitação (Casa dos Lagos).
 
 3 - Programa:
 
-A área-plano abrange cerca de 16 ha, a solução urbanística que se vier a adoptar para esta zona deverá ter em consideração a proximidade dos terrenos ao Bom Jesus, no sentido de garantir que as construções não tenham um impacto paisagístico muito acentuado, e que sejam preservadas as qualidades naturais do sítio.
+A área-plano abrange cerca de 16 ha, a solução urbanística que se vier a adoptar para esta zona deverá ter em consideração a proximidade dos terrenos ao [nome], no sentido de garantir que as construções não tenham um impacto paisagístico muito acentuado, e que sejam preservadas as qualidades naturais do sítio.
 
 Deverá também, ser tida em consideração a área de protecção à Igreja de Santa Eulália de Tenões, classificada pela Câmara Municipal como imóvel de interesse público (IIP128A), bem como a linha de água. A densidade rural a definir para o local, deverá ser gerida de forma heterogénea, consoante as especificidades do local. Assim, prevê-se a definição de lotes com menor dimensão na parte mais baixa do terreno, já que aí não apresentará um impacto paisagístico muito acentuado e na restante área uma densidade de ocupação mais baixa, com cerca de 8 fogos/ha. A tipologia a adoptar deverá permitir a integração da área-plano com os aglomerados que integram a freguesia de Tenões, devendo ser habitações unifamiliares de cave, rés-do-chão e andar.
 
@@ -198,7 +200,7 @@ Trata-se de um terreno caracterizado no PDM como espaço industrial proposto e, 
 
 Esta área, actualmente de uso predominante florestal, encontra-se compreendida entre um aglomerado habitacional recente que integra uma grande parte dos equipamentos da freguesia (campo de futebol, ringue polivalente, escola primária, pré-primária e sede da junta de freguesia) e a A3 - Braga-Porto, na proximidade do nó Braga Sul e terminal de mercadorias da REFER.
 
-2.2 - Caracterização da freguesia (Fonte INE 2001 e Direnor):
+2.2 - Caracterização da freguesia ([nome] 2001 e Direnor):
 
 a) População residente:
 
@@ -298,7 +300,7 @@ f) Indivíduos desempregados à procura de novo emprego - 206;
 
 g) Indivíduos residentes sem actividade económica - 2444;
 
-h) Património cultural imóvel - igrejas antiga e nova, capela da Ponte Nova, Casa e Quinta Meira Braga, Quintas Bouça, Ferrugem e Bemposta, Casas Laboriz, Além Rio e Souto Noval, Moinhos Velhos e Novos;
+h) Património cultural imóvel - igrejas antiga e nova, capela da Ponte Nova, Casa e Quinta Meira Braga, [nome], Ferrugem e Bemposta, Casas Laboriz, Além Rio e [nome], Moinhos Velhos e Novos;
 
 i) Equipamento social - sede da junta (com salão cultural e desportivo), ensino pré-escolar, escola básica do 1.º ciclo, polidesportivo e campo de jogos, Centro de Bem-Estar A Canção da APPCDM e C. Soc. da Paróquia de São Pedro de Lomar;
 
@@ -364,7 +366,7 @@ h) Equipamentos de ensino:
 
 Jardim-de-infância de Romil;
 
-Quatro escolas básicas do 1.º ciclo (Aldeia Rio; Braga n.º 35 - Presa; Eira Velha n.º 2 - Mota).
+Quatro escolas básicas do 1.º ciclo (Aldeia Rio; Braga n.º 35 - Presa; [nome] n.º 2 - Mota).
 
 i) Equipamentos de saúde - Casa do povo.
 

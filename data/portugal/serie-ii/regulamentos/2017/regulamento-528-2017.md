@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -271,7 +273,7 @@ b) Nas sessões de esclarecimento públicas do OPM;
 
 c) Via correio eletrónico para opm@jf-Marvila.pt; (2)
 
-d) Correio postal, dirigido à Junta de Freguesia de Marvila, para a (3) Av. Paulo VI, 60 (contando para o cumprimento do prazo de entrega a data do carimbo de correio);
+d) Correio postal, dirigido à Junta de Freguesia de Marvila, para a (3) Av. [morada] (contando para o cumprimento do prazo de entrega a data do carimbo de correio);
 
 6 - Cada cidadão, grupo de cidadãos ou Associação sem fins lucrativos só pode apresentar uma proposta sem que haja lugar a propostas variantes.
 
@@ -329,7 +331,7 @@ b) Via correio eletrónico para opm@jf-marvila.pt;
 
 c) Correio postal, dirigido à Junta de Freguesia de Marvila, para:
 
-Av. Paulo VI, 60 - 1950-231 Lisboa.
+Av. [morada] - [morada] Lisboa.
 
 3 - Terminado o prazo previsto no n.º 1, é divulgada, no período de 5 dias úteis, através de edital, no site da JFM, a lista final das propostas que passam à fase de votação, nos vários suportes de comunicação no sítio e redes sociais da Junta de Freguesia de Marvila.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -241,7 +243,7 @@ Estética e Filosofia da Arte - estudo de questões acerca da natureza da arte, 
 
 Filosofia Antiga I, Filosofia Antiga II - estudo das principais figuras, movimentos e problemas da filosofia grega, em especial Platão e Aristóteles;
 
-Filosofia Medieval I, Filosofia Medieval II - estudo das principais figuras, movimentos e problemas da filosofia medieval, em especial Agostinho, Anselmo, Tomás de Aquino, Duns Escoto, Ockam;
+Filosofia Medieval I, Filosofia Medieval II - estudo das principais figuras, movimentos e problemas da filosofia medieval, em especial Agostinho, Anselmo, [nome], [nome], Ockam;
 
 Filosofia Moderna I, Filosofia Moderna II - estudo das principais figuras, movimentos e problemas da filosofia na Europa desde o Renascimento até princípios do século XIX, em especial Descartes, Espinoza, Leibniz, Hobbes, Locke, Berkeley, Hume e Kant;
 

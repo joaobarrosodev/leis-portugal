@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 609/2004 - AP
 
-Deliberação n.º 609/2004 - AP. - Por deliberação de 4 de Fevereiro de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, no âmbito de competência subdelegada, foi autorizada a celebração do contrato de trabalho a termo certo por três meses, ao abrigo do n.º 3 dos artigos 18.º e 18.º-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a redacção que lhe foi dada pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, com Patrícia Isabel Domingos Sá.
+Deliberação n.º 609/2004 - AP. - Por deliberação de 4 de Fevereiro de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, no âmbito de competência subdelegada, foi autorizada a celebração do contrato de trabalho a termo certo por três meses, ao abrigo do n.º 3 dos artigos 18.º e 18.º-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a redacção que lhe foi dada pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, com [nome].
 
 O contrato tem por objecto o desempenho de funções inerentes à categoria de técnica de 2.ª classe da carreira técnica diagnóstico, área de fisioterapia, no Centro de Saúde de Grândola, com a remuneração mensal de Euro 905,96 e efeitos a 1 de Março de 2004. (Não carece de fiscalização prévia.
 

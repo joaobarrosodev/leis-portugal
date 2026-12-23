@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,9 +118,9 @@ validation:
 
 # Regulamento n.º 621/2019
 
-O ISLA - Instituto Superior de Leiria, Sociedade Unipessoal Lda., entidade instituidora do ISLA - Instituto Superior de Gestão e Administração, procede, nos termos do n.º 3 do artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na redação dada pelo [Decreto-Lei n.º 62/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2018-115924012), de 6 de agosto, à publicação do Regulamento do Estudante Internacional.
+O ISLA - Instituto Superior de Leiria, Sociedade [nome]., entidade instituidora do ISLA - Instituto Superior de Gestão e Administração, procede, nos termos do n.º 3 do artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na redação dada pelo [Decreto-Lei n.º 62/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2018-115924012), de 6 de agosto, à publicação do Regulamento do Estudante Internacional.
 
-4 de abril de 2019. - Pela Gerência, Manuel de Almeida Damásio.
+4 de abril de 2019. - Pela Gerência, [nome].
 
 Regulamento do Estudante Internacional
 

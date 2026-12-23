@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1405/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 27 de Abril de 2000:
 
-Cristina Fernandes Farias e Maria Filomena Martins Marques Nunes - contratadas, ao abrigo do disposto no n.º 3 do artigo 18.º-A do E. S. N. S., aprovado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, renovável por um único e igual período, se necessário, para exercer funções de fisioterapeuta de 2.ª classe, remuneração correspondente ao índice 110 da carreira de técnico de diagnóstico e terapêutica, com início em 2 e 16 de Maio de 2000, respectivamente, por urgente conveniência de serviço. (Isenta de visto do Tribunal de Contas.)
+[nome] - contratadas, ao abrigo do disposto no n.º 3 do artigo 18.º-A do E. S. N. S., aprovado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, renovável por um único e igual período, se necessário, para exercer funções de fisioterapeuta de 2.ª classe, remuneração correspondente ao índice 110 da carreira de técnico de diagnóstico e terapêutica, com início em 2 e 16 de Maio de 2000, respectivamente, por urgente conveniência de serviço. (Isenta de visto do Tribunal de Contas.)
 
 18 de Julho de 2000. - O Chefe da Repartição de Pessoal, António Martins da Silva.

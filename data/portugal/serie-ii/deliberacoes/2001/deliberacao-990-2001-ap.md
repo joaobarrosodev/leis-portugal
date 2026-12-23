@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 990/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 18 de Abril de 2001:
 
-Maria José Almeida Aragão Sacadura, administradora de 2.ª classe do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeada em regime de substituição, pelo prazo improrrogável de seis meses, administradora de 1.ª classe.
+[nome], administradora de 2.ª classe do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeada em regime de substituição, pelo prazo improrrogável de seis meses, administradora de 1.ª classe.
 
 23 de Abril de 2001. - O Chefe de Repartição de Pessoal, António Martins da Silva.

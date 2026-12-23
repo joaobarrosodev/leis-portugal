@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Edital n.º 246/2002 (2.ª série) - AP. - Discussão pública. - Major Valentim Loureiro, presidente da Câmara Municipal de Gondomar:
 
-Torna público, nos termos do artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, e do n.º 3 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que o período de abertura da discussão pública para posterior aprovação do pedido de licenciamento de operação de loteamento sito Rua das Cruzes, lugar de Manariz, freguesia de Fânzeres, e a que respeita o processo n.º 7995/01, em nome de Camilo Timóteo Gonçalves, terá a duração de 15 dias e iniciar-se-á no 9.º dia posterior ao da publicação deste edital no Diário da República.
+Torna público, nos termos do artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, e do n.º 3 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que o período de abertura da discussão pública para posterior aprovação do pedido de licenciamento de operação de loteamento sito Rua das Cruzes, lugar de Manariz, freguesia de Fânzeres, e a que respeita o processo n.º 7995/01, em nome de [nome], terá a duração de 15 dias e iniciar-se-á no 9.º dia posterior ao da publicação deste edital no Diário da República.
 
 A operação de loteamento consiste na constituição de 10 lotes, sendo 4 destinados a habitação plurifamiliar de quatro fogos cada e 6 para habitação unifamiliar, com a cércea de cave, rés-do-chão mais um piso.
 

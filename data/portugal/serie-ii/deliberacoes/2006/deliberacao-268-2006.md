@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 268/2006
 
-Deliberação n.º 268/2006. - Delegações e subdelegações de competências. - 1 - Ao abrigo do disposto no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o conselho administrativo da Flotilha, reunido em 13 de Fevereiro de 2006, deliberou delegar no director, capitão-tenente Hélder Joaquim do Carmo Limpinho, a competência para autorizar despesas, no âmbito do depósito POLNATO de Ponta Delgada:
+Deliberação n.º 268/2006. - Delegações e subdelegações de competências. - 1 - Ao abrigo do disposto no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o conselho administrativo da Flotilha, reunido em 13 de Fevereiro de 2006, deliberou delegar no director, capitão-tenente [nome], a competência para autorizar despesas, no âmbito do depósito POLNATO de Ponta Delgada:
 
 a) Com locação e aquisição de bens e serviços até ao limite de Euro 4987,97, de acordo com o previsto na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 
@@ -102,4 +104,4 @@ b) Com empreitadas de obras públicas até ao limite de Euro 4987,97, de acordo 
 
 2 - Esta deliberação produz efeitos desde 1 de Janeiro de 2006.
 
-13 de Fevereiro de 2006. - O Presidente, Fernando Delfim Guimarães Tavares de Almeida, CALM. - O Vogal, Chefe do DAF, João Carlos Dias Carvalho, CTEN AN. - O Secretário, António Pedro Mesquita Bernardino, 1TEN AN.
+13 de Fevereiro de 2006. - O Presidente, Fernando Delfim Guimarães Tavares de Almeida, CALM. - O Vogal, Chefe do DAF, João Carlos Dias Carvalho, CTEN AN. - O Secretário, [nome], 1TEN AN.

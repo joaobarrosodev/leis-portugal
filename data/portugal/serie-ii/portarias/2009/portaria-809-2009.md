@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2623091:por
 title: Portaria n.º 809/2009
 short_title: null
-summary: Promoção do subtenente Marco Noel Ferreira Monteiro a segundo-tenente
+summary: Promoção do subtenente [nome] a segundo-tenente
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Manda o Vice-Chefe do Estado-Maior da Armada, no exercício das funções de Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, o subtenente da classe de Técnicos Superiores Navais em Regime de Contrato
 
-9103105 Marco Noel Ferreira Monteiro.
+[número] [nome].
 
 que satisfaz as condições gerais de promoção fixadas e previstas no artigo 299.º e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 11 de Maio de 2009, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
 
-Este militar, uma vez promovido deverá ser colocado na lista de antiguidade do seu posto e classe, respectivamente, à esquerda da 9102205 segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato Olívia Maria César de Sousa Cafum Boieiro e à direita da 9101805 segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato Carla Filipa Costa Moura.
+Este militar, uma vez promovido deverá ser colocado na lista de antiguidade do seu posto e classe, respectivamente, à esquerda da [número] segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato [nome] e à direita da [número] segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato [nome].
 
 31 de Julho de 2009. - O Vice-Chefe do Estado-Maior da Armada, no exercício das funções de Chefe do Estado-Maior da Armada, Rui Cardoso de Telles Palhinha, vice-almirante.
 

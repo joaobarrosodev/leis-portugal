@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,17 +101,17 @@ validation:
 
 Declaração n.º 63/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Arouca, declarou a utilidade pública e atribui carácter urgente à expropriação de seis parcelas de terreno identificadas nas plantas anexas, com a área total de 1821 m2, e que a seguir se descrevem:
 
-Parcela A - com a área de 31 m2, pertencente a Augusto Tavares Nunes;
+Parcela A - com a área de 31 m2, pertencente a [nome];
 
-Parcela B - com a área de 300 m2, pertencente a Augusto Tavares Nunes;
+Parcela B - com a área de 300 m2, pertencente a [nome];
 
-Parcela C - com a área de 404 m2, pertencente a Augusto Tavares Nunes;
+Parcela C - com a área de 404 m2, pertencente a [nome];
 
-Parcela D - com a área de 219 m2, pertencente a Mafalda Gomes da Conceição;
+Parcela D - com a área de 219 m2, pertencente a [nome];
 
-Parcela E - com a área de 228 m2, pertencente a Mafalda Gomes da Conceição;
+Parcela E - com a área de 228 m2, pertencente a [nome];
 
-Parcela F - com a área de 639 m2, pertencente a Auguso Tavares Nunes.
+Parcela F - com a área de 639 m2, pertencente a [nome].
 
 A expropriação destina-se à execução da variante de Valdasna, no concelho de Arouca.
 

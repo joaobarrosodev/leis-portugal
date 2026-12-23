@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,9 +117,9 @@ validation:
 
 # Portaria n.º 319/2013
 
-O palacete que ocupa o n.º 1354 da Avenida da Boavista constitui um bom testemunho das construções de linguagem neoclássica que dominavam as novas artérias da cidade do Porto no século XIX. Erguido nos últimos anos da centúria, segundo projeto conjeturalmente atribuível ao arquiteto Joel da Silva Pereira, autor da Sala de Audiências do antigo Tribunal de Comércio do Palácio da Bolsa, o imóvel detém evidente impacto urbanístico, bem revelador do estatuto de residência da alta burguesia oitocentista e novecentista que adotara a Avenida como zona habitacional de excelência.
+O palacete que ocupa o n.º 1354 da Avenida da Boavista constitui um bom testemunho das construções de linguagem neoclássica que dominavam as novas artérias da cidade do Porto no século XIX. Erguido nos últimos anos da centúria, segundo projeto conjeturalmente atribuível ao arquiteto [nome], autor da Sala de Audiências do antigo Tribunal de Comércio do Palácio da Bolsa, o imóvel detém evidente impacto urbanístico, bem revelador do estatuto de residência da alta burguesia oitocentista e novecentista que adotara a Avenida como zona habitacional de excelência.
 
-O volume, compacto mas imponente, é particularmente interessante pela simetria alternada dos vãos, pela estrutura da secção central, com arcada tripla constituindo uma galilé de entrada no piso térreo e suportando terraço superior, evocando a composição de uma fachada lateral do Teatro D. Maria de Lisboa, e pela clarabóia em ferro e vidro elevada ao centro da mansarda que percorre todo o edifício. No interior destacam-se a escadaria com iluminação zenital em função da qual se estrutura o espaço, bem como a abundância de elementos decorativos neoclássicos e a qualidade geral das carpintarias, dos pavimentos de embutidos, dos tetos em estuque de inspiração barroca e das pinturas murais. À semelhança de outros edifícios da mesma zona, o palacete articula-se com um jardim composto por magníficos exemplares de árvores e plantas, nomeadamente árvores exóticas de grande porte, incluindo estufa, casa do guarda, coreto, lago e moinhos de vento.
+O volume, compacto mas imponente, é particularmente interessante pela simetria alternada dos vãos, pela estrutura da secção central, com arcada tripla constituindo uma galilé de entrada no piso térreo e suportando terraço superior, evocando a composição de uma fachada lateral do Teatro [nome], e pela clarabóia em ferro e vidro elevada ao centro da mansarda que percorre todo o edifício. No interior destacam-se a escadaria com iluminação zenital em função da qual se estrutura o espaço, bem como a abundância de elementos decorativos neoclássicos e a qualidade geral das carpintarias, dos pavimentos de embutidos, dos tetos em estuque de inspiração barroca e das pinturas murais. À semelhança de outros edifícios da mesma zona, o palacete articula-se com um jardim composto por magníficos exemplares de árvores e plantas, nomeadamente árvores exóticas de grande porte, incluindo estufa, casa do guarda, coreto, lago e moinhos de vento.
 
 É ainda digno de menção o facto do edifício ser sobretudo reconhecido, na memória da cidade, pela sua ligação aos colégios de Nossa Senhora do Rosário e, particularmente, dos Maristas, que aí funcionaram sucessivamente entre 1926 e 1991.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Procedimento Concursal de Seleção Internacional de um/a Doutorado/a de nível inicial
 
-Por despacho de 22 de junho de 2023, do Diretor da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto (FPCEUP) e nos termos do disposto no [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, alterado pela [Lei n.º 57/2017](https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503), de 19 de julho, e do Regulamento do pessoal de investigação, de ciência e tecnologia da Universidade do Porto - [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), torna-se público que se encontra aberto, pelo prazo de dez dias úteis a contar da data de publicação do presente Aviso, um procedimento concursal de seleção internacional para a contratação de um/a Doutorado/a de nível inicial para o exercício de atividades de investigação na área científica de Psicologia, no âmbito do projeto BOOTSTRAP "Boosting Societal Adaptation and Mental Health in a Rapidly Digitalizing, Post-Pandemic Europe" (Ref. 101080238-2), na FPCEUP, financiado pelo programa europeu HORIZON-RIA em regime de contrato individual de trabalho a termo resolutivo incerto, ao abrigo do Código do Trabalho. O Aviso integral deste procedimento encontra-se disponível na Bolsa de Emprego Público (BEP), no portal Euraxess, na página de Recrutamentos da Universidade (https://sigarra.up.pt/spup/pt/noticias_geral.lista_noticias) e no sítio da FPCEUP.
+Por despacho de 22 de junho de 2023, do Diretor da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto (FPCEUP) e nos termos do disposto no [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, alterado pela [Lei n.º 57/2017](https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503), de 19 de julho, e do Regulamento do pessoal de investigação, de ciência e tecnologia da Universidade do Porto - [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), torna-se público que se encontra aberto, pelo prazo de dez dias úteis a contar da data de publicação do presente Aviso, um procedimento concursal de seleção internacional para a contratação de um/a Doutorado/a de nível inicial para o exercício de atividades de investigação na área científica de Psicologia, no âmbito do projeto BOOTSTRAP "Boosting Societal Adaptation and Mental Health in a [nome], Post-Pandemic Europe" (Ref. 101080238-2), na FPCEUP, financiado pelo programa europeu HORIZON-RIA em regime de contrato individual de trabalho a termo resolutivo incerto, ao abrigo do Código do Trabalho. O Aviso integral deste procedimento encontra-se disponível na Bolsa de Emprego Público (BEP), no portal Euraxess, na página de Recrutamentos da Universidade (https://sigarra.up.pt/spup/pt/noticias_geral.lista_noticias) e no sítio da FPCEUP.
 
 22 de junho de 2023. - O Diretor da FPCEUP, Prof. Doutor Pedro Nobre.
 

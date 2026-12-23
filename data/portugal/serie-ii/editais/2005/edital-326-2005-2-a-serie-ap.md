@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ d) Entre 31 e 50 atletas inclusive - considera-se 0,75 euros por atleta e por se
 
 e) Mais de 50 atletas - considera-se 0,65 euros por atleta e por sessão a multiplicar por 55 atletas, o que dá um total, por sessão não superior a uma hora, de 35,75 euros.
 
-8.3 - Piscina de 20 m, Piscina Raúl Proença ou fracção de 4 pistas da piscina de 25 m, para atletas federados:
+8.3 - Piscina de 20 m, Piscina [nome] ou fracção de 4 pistas da piscina de 25 m, para atletas federados:
 
 a) Até 10 atletas inclusive - considera-se 0,80 euros por atleta e por sessão a multiplicar por 10 atletas, o que dá um total, por sessão não superior a uma hora, de 8 euros;
 
@@ -126,7 +128,7 @@ b) Entre 11 e 20 atletas inclusive - considera-se 0,60 euros por atleta e por se
 
 c) Entre 21 e 30 atletas inclusive - considera-se 0,40 euros por atleta e por sessão a multiplicar por 25 atletas, o que dá um total, por sessão não superior a uma hora, de 10 euros.
 
-8.3 - Piscina de 20 m, Piscina Raúl Proença ou fracção de 4 pistas da piscina de 25 m, para atletas não federados:
+8.3 - Piscina de 20 m, Piscina [nome] ou fracção de 4 pistas da piscina de 25 m, para atletas não federados:
 
 a) Até 10 atletas inclusive - considera-se 1,20 euros por atleta e por sessão a multiplicar por 10 atletas, o que dá um total, por sessão não superior a uma hora, de 10,50 euros;
 
@@ -146,9 +148,9 @@ Observações:
 
 11.ª Não são permitidos mais de 60 atletas por sessão, na piscina de 25 m, para atletas não federados.
 
-12.ª Não são permitidos mais de 30 atletas por sessão, na piscina de 20 m, Piscina Raúl Proença ou fracção de 4 pistas da piscina de 25 m, para atletas federados.
+12.ª Não são permitidos mais de 30 atletas por sessão, na piscina de 20 m, Piscina [nome] ou fracção de 4 pistas da piscina de 25 m, para atletas federados.
 
-13.ª Não são permitidos mais de 30 atletas por sessão, na piscina de 20 m, Piscina Raúl Proença ou fracção de 4 pistas da piscina de 25 m, para atletas não federados.
+13.ª Não são permitidos mais de 30 atletas por sessão, na piscina de 20 m, Piscina [nome] ou fracção de 4 pistas da piscina de 25 m, para atletas não federados.
 
 14.ª Os preços a praticar pelas colectividades aos utentes que utilizam as piscinas do município, deverão ser iguais entre si e em função das modalidades praticadas. Para além disso deverão ser idênticos aos praticados pelas colectividades que já possuem piscinas no concelho.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -328,15 +330,15 @@ Pelo empregador público:
 
 Pela Freguesia de São Domingos de Benfica:
 
-José António Cardoso Alves, na qualidade de Presidente da Junta de Freguesia de S. Domingos de Benfica.
+[nome], na qualidade de Presidente da Junta de Freguesia de S. Domingos de Benfica.
 
 Pela associação sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Frederico Nuno Silva Vilas Santos Simões, na qualidade de Membro da Direção Nacional e Mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL.
 
-Ludgero Paulo Nascimento Pintão, na qualidade de Membro da Direção Nacional e Mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL.
 
 Depositado em 02 de maio de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 195/ 2016, a fls. 31, do livro n.º 2.
 

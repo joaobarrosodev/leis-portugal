@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,15 +118,15 @@ Por ter sido publicado com inexatidão o Aviso n.º 8008/2023, no Diário da Rep
 
 22 - Constituição do júri:
 
-Presidente: Maria de Lurdes Gonçalves Fernandes Santos, Farmacêutica Assessora Sénior, da Unidade Local de Saúde do Norte Alentejano, E. P. E.;
+Presidente: [nome], Farmacêutica Assessora Sénior, da Unidade Local de Saúde do Norte Alentejano, E. P. E.;
 
-1.º Vogal efetivo: Jorge Manuel Gonçalves Aperta, Farmacêutico Assessor sénior, da Unidade Local de Saúde da Guarda, E. P. E.;
+1.º Vogal efetivo: [nome], Farmacêutico Assessor sénior, da Unidade Local de Saúde da Guarda, E. P. E.;
 
-2.º Vogal efetivo: João Carlos Tavares Pinto Ribeiro, Farmacêutico Assessor, do Centro Hospitalar Universitário Cova da Beira, E. P. E.;
+2.º Vogal efetivo: [nome], Farmacêutico Assessor, do Centro Hospitalar Universitário Cova da Beira, E. P. E.;
 
-1.º Vogal suplente: Helena Maria Milheiro Mira Galvão, Farmacêutica Assessora da Unidade Local de Saúde do Baixo Alentejo, E. P. E.;
+1.º Vogal suplente: [nome], Farmacêutica Assessora da Unidade Local de Saúde do Baixo Alentejo, E. P. E.;
 
-2.º Vogal suplente: Maria Vitória Pinto Samúdio, Farmacêutica Assessora Sénior da Unidade Local de Saúde do Baixo Alentejo, E. P. E.»
+2.º Vogal suplente: [nome], Farmacêutica Assessora Sénior da Unidade Local de Saúde do Baixo Alentejo, E. P. E.»
 
 deve ler-se:
 
@@ -140,15 +142,15 @@ deve ler-se:
 
 22 - Constituição do júri:
 
-Presidente: Maria de Lurdes Gonçalves Fernandes Santos, Farmacêutica Assessora Sénior da Carreira Especial Farmacêutica, da Unidade Local de Saúde do Norte Alentejano, E. P. E.;
+Presidente: [nome], Farmacêutica Assessora Sénior da Carreira Especial Farmacêutica, da Unidade Local de Saúde do Norte Alentejano, E. P. E.;
 
-1.º Vogal efetivo: Jorge Manuel Gonçalves Aperta, Farmacêutico Assessor sénior, da Carreira Especial Farmacêutica, da Unidade Local de Saúde da Guarda, E. P. E.;
+1.º Vogal efetivo: [nome], Farmacêutico Assessor sénior, da Carreira Especial Farmacêutica, da Unidade Local de Saúde da Guarda, E. P. E.;
 
-2.º Vogal efetivo: João Carlos Tavares Pinto Ribeiro, Farmacêutico Assessor, da Carreira Especial Farmacêutica, do Centro Hospitalar Universitário Cova da Beira, E. P. E.;
+2.º Vogal efetivo: [nome], Farmacêutico Assessor, da Carreira Especial Farmacêutica, do Centro Hospitalar Universitário Cova da Beira, E. P. E.;
 
-1.º Vogal suplente: Helena Maria Milheiro Mira Galvão, Farmacêutica Assessora, da Carreira Especial Farmacêutica, da Unidade Local de Saúde do Baixo Alentejo, E. P. E.;
+1.º Vogal suplente: [nome], Farmacêutica Assessora, da Carreira Especial Farmacêutica, da Unidade Local de Saúde do Baixo Alentejo, E. P. E.;
 
-2.º Vogal suplente: Maria Vitória Pinto Samúdio, Farmacêutica Assessora Sénior, da Carreira Especial Farmacêutica, da Unidade Local de Saúde do Baixo Alentejo, E. P. E.»
+2.º Vogal suplente: [nome], Farmacêutica Assessora Sénior, da Carreira Especial Farmacêutica, da Unidade Local de Saúde do Baixo Alentejo, E. P. E.»
 
 Tendo presente a retificação acima efetuada, informa-se que se consideram válidas as candidaturas já apresentadas e que se concede um novo prazo de 10 dias úteis, a contar da publicação da presente Declaração de Retificação no Diário da República, para apresentação de candidaturas.
 

@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Nome do recorrente trocado pelas iniciais pelo leis-portugal; o resto do texto é o do Diário da República.
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -250,4 +252,4 @@ c) Julgar inconstitucional, por violação do artigo 32.º, n.º 1, da Constitui
 
 d) Consequentemente, conceder parcial provimento ao recurso, devendo a decisão recorrida ser reformulada em conformidade com os juízos de inconstitucionalidade formulados.
 
-Lisboa, 2 de Junho de 2004. - Maria dos Prazeres Beleza - Vítor Gomes - Gil Galvão - Bravo Serra - Luís Nunes de Almeida.
+Lisboa, 2 de Junho de 2004. - [nome] - [nome] - [nome] - Bravo Serra - [nome].

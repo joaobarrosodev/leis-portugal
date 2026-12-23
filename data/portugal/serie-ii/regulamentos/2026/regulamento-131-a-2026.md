@@ -4,7 +4,7 @@ id: pt:dre:1039064226:por
 title: Regulamento n.º 131-A/2026
 short_title: null
 summary: Aprova o Regulamento que Estabelece Medidas Extraordinárias no Setor Energético por Situação de Calamidade na Sequência
-  dos Danos Causados pela Tempestade Kristin.
+  dos Danos Causados pela [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 # Regulamento n.º 131-A/2026
 
-Regulamento Que Estabelece Medidas Extraordinárias no Setor Energético por Situação de Calamidade na Sequência dos Danos Causados pela Tempestade Kristin
+Regulamento Que Estabelece Medidas Extraordinárias no Setor Energético por Situação de Calamidade na Sequência dos Danos Causados pela [nome]
 
-A tempestade Kristin constituiu um fenómeno meteorológico excecionalmente severo, causador da perda de vidas humanas e de danos significativos em parte do território português, incluindo em habitações, infraestruturas críticas, equipamentos públicos, empresas e instituições sociais.
+A tempestade [nome] constituiu um fenómeno meteorológico excecionalmente severo, causador da perda de vidas humanas e de danos significativos em parte do território português, incluindo em habitações, infraestruturas críticas, equipamentos públicos, empresas e instituições sociais.
 
 O Governo, com base na Lei de Bases da Proteção Civil, declarou a situação de calamidade através da Resolução do Conselho de Ministros n.º 15 B/2026, de 30 de janeiro, prorrogada e alargada territorialmente pela [Resolução do Conselho de Ministros n.º 15-C/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-c-2026-1031784680), de 1 de fevereiro, num conjunto significativo de concelhos.
 

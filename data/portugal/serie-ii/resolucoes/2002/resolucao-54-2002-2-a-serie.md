@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ validation:
 
 Resolução n.º 54/2002 (2.ª série). - Ao abrigo dos artigos 27.º e 40.º da [Lei n.º 54/90](https://diariodarepublica.pt/dr/detalhe/lei/54-1990-556606), de 5 de Setembro, do n.º 1 do artigo 34.º e do artigo 54.º dos estatutos do Instituto Politécnico de Santarém, homologados pelo [Despacho Normativo n.º 77/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/77-1995-633736), de 11 de Outubro, publicados no Diário da República, 2.ª série, de 5 de Dezembro de 1995, dos artigos 2.º, 45.º e 46.º dos Estatutos da Escola Superior Agrária de Santarém, publicados no Diário da República, 2.ª série, n.º 52, de 3 de Março de 1997, do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e dos artigos 35.º e 39.º do Código do Procedimento Administrativo, com a nova redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o conselho administrativo da ESAS, na reunião de 23 de Abril de 2002, deliberou, por unanimidade, efectuar as seguintes delegações de competências:
 
-1 - No presidente do conselho administrativo, Dr. Henrique Manuel Soares Cruz, autorizar despesas, adjudicações e respectivo pagamento com a aquisição de bens de consumo corrente, bens duradouros e serviços e despesas de obras até Euro 24 939,89.
+1 - No presidente do conselho administrativo, Dr. [nome], autorizar despesas, adjudicações e respectivo pagamento com a aquisição de bens de consumo corrente, bens duradouros e serviços e despesas de obras até Euro 24 939,89.
 
-O presidente será substituído nas suas faltas ou impedimento temporário pela vice-presidente do conselho directivo mestre Maria José Cambalacho Rosa Mendes Diogo.
+O presidente será substituído nas suas faltas ou impedimento temporário pela vice-presidente do conselho directivo mestre [nome].
 
-2 - No secretário da Escola, Dr. António Oliveira Louro Almeirão, autorizar a realização de despesas com aquisição de bens de consumo corrente, bens duradouros e serviços até Euro 1496,39.
+2 - No secretário da Escola, Dr. [nome], autorizar a realização de despesas com aquisição de bens de consumo corrente, bens duradouros e serviços até Euro 1496,39.
 
-3 - Delegar no vice-presidente professor-adjunto Nuno Paulo Noronha Wagner Geraldes Barba as competências atribuídas ao vice-presidente cessante, a saber:
+3 - Delegar no vice-presidente professor-adjunto [nome] as competências atribuídas ao vice-presidente cessante, a saber:
 
 Gestão financeira;
 

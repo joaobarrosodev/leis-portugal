@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,6 +100,6 @@ A Escola Portuguesa de Moçambique iniciou o seu funcionamento já no presente a
 
 O grupo de missão apresentou agora um detalhado e bem concebido relatório de análise e propostas para a implementação e apoio de escolas portuguesas em África, dando pleno cumprimento às tarefas que lhe foram cometidas.
 
-Assim, considerando o disposto no n.º 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, dou por findas, a partir de 15 de Setembro de 2000, as funções de encarregado de missão que o licenciado José Eduardo de Vasconcelos Casqueiro Cardim vinha exercendo, concedendo-lhe público louvor pelo modo como exerceu o cargo que lhe foi confiado.
+Assim, considerando o disposto no n.º 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, dou por findas, a partir de 15 de Setembro de 2000, as funções de encarregado de missão que o licenciado [nome] vinha exercendo, concedendo-lhe público louvor pelo modo como exerceu o cargo que lhe foi confiado.
 
 13 de Setembro de 2000. - O Ministro da Educação, Guilherme d'Oliveira Martins.

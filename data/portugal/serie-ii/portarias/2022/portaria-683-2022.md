@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Considerando que o Centro de Atendimento Consular (CAC) foi iniciado em 2018, at
 
 Considerando que o Protocolo atualmente em vigor, assinado em 2020, cessa a sua vigência a 31 de dezembro de 2022, havendo necessidade de celebrar um novo Protocolo trianual;
 
-Considerando que o Estado, através do MNE, e a Agência para a Modernização Administrativa, I. P., entendem, ser missão de interesse público manter a cooperação tendo em vista não só a consolidação dos serviços prestados telefonicamente e por via email aos cidadãos portugueses residentes em Espanha, Reino Unido, Irlanda, Bélgica, Luxemburgo, Itália, Países Baixos e França [incluindo outros países da sua jurisdição, respetivamente (1)], mas também o alargamento do atendimento a outros serviços e novas geografias como Suíça, Alemanha, Áustria, Grécia, Turquia e Angola, pretendendo, para o efeito, celebrar um novo protocolo entre as partes.
+Considerando que o Estado, através do MNE, e a Agência para a Modernização Administrativa, I. P., entendem, ser missão de interesse público manter a cooperação tendo em vista não só a consolidação dos serviços prestados telefonicamente e por via email aos cidadãos portugueses residentes em [morada] [incluindo outros países da sua jurisdição, respetivamente (1)], mas também o alargamento do atendimento a outros serviços e novas geografias como Suíça, Alemanha, Áustria, Grécia, Turquia e Angola, pretendendo, para o efeito, celebrar um novo protocolo entre as partes.
 
 Considerando que o presente Protocolo, que também se insere na execução do Novo Modelo de Gestão Consular (NMGC) e constitui uma das prioridades da política para as comunidades, estabelece uma cooperação entre entidades adjudicantes, no âmbito de tarefas públicas que lhes estão atribuídas e que apresentam uma conexão relevante entre si, em que a cooperação é regida exclusivamente por considerações de interesse público e as entidades não exercem no mercado livre 20 % ou mais das atividades abrangidas pelo protocolo, pelo que se trata de contratação excluída dos procedimentos de formação de contratos públicos, nos termos das alíneas a), b) e c) do n.º 5 do artigo 5.º-A do Código dos Contratos Públicos (CCP);
 
@@ -131,9 +133,9 @@ c) 2025: (euro) 2 848 563,52 (dois milhões oitocentos e quarenta e oito mil qui
 
 4 - A presente portaria produz efeitos a partir da data da sua assinatura.
 
-(1) Itália: Malta, S. Marino e Albânia;
+(1) Itália: Malta, [nome];
 
-Países Baixos: ações de Aruba, Curaçau e St. Martin e os Municípios especiais de Bonaire, S. Eustáquio e Saba.
+Países Baixos: ações de Aruba, Curaçau e St. Martin e os Municípios especiais de Bonaire, [nome].
 
 26 de agosto de 2022. - O Ministro dos Negócios Estrangeiros, João Titterington Gomes Cravinho.
 

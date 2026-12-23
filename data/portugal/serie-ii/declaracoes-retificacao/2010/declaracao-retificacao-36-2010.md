@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 36/2010
 
-1 - Nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo, e no uso dos poderes que me foram conferidos pela deliberação n.º 527/2009, de 28 de Janeiro, do conselho directivo do ISS, I. P., publicada no Diário da República, 2.ª série, n.º 36, de 20 de Fevereiro de 2009, rectifico, como a seguir se indica, o texto do despacho n.º 8846/2009, publicado no Diário da República, 2.ª série, n.º 62, de 30 de Março de 2009, que subdelega na directora do Núcleo de Assuntos Jurídicos e Contencioso, licenciada Cláudia Raquel Pais Loureiro Costa, as competências no âmbito dos processo de contra-ordenações:
+1 - Nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo, e no uso dos poderes que me foram conferidos pela deliberação n.º 527/2009, de 28 de Janeiro, do conselho directivo do ISS, I. P., publicada no Diário da República, 2.ª série, n.º 36, de 20 de Fevereiro de 2009, rectifico, como a seguir se indica, o texto do despacho n.º 8846/2009, publicado no Diário da República, 2.ª série, n.º 62, de 30 de Março de 2009, que subdelega na directora do Núcleo de Assuntos Jurídicos e Contencioso, licenciada [nome], as competências no âmbito dos processo de contra-ordenações:
 
 1.1 - Assim, onde se lê «as competências necessárias para, no âmbito geográfico de actuação do Centro Distrital de Santarém, aplicar admoestações, coimas e sanções acessórias pela prática de infracções ao direito da segurança social, no âmbito das relações jurídicas de vinculação, contributiva e prestacional, bem como, para despachar e arquivar os respectivos processos de contra-ordenações.» dever-se-á ler, também, «as competências necessárias para, no âmbito geográfico de actuação do Centro Distrital de Santarém, aplicar admoestações, coimas e sanções acessórias pela prática de infracções ao direito da segurança social, no âmbito das relações jurídicas de vinculação, contributiva e prestacional, bem como, para despachar e arquivar os respectivos processos de contra-ordenações. Mais delego, ao abrigo das mesmas disposições legais, a competência para, além de despachar e arquivar os processos, aplicar admoestações e coimas pela prática de contra-ordenações no âmbito dos estabelecimentos de apoio social».
 

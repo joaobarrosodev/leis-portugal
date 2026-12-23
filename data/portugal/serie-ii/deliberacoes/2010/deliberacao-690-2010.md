@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2221808:por
 title: Deliberação n.º 690/2010
 short_title: null
-summary: Delegação de competências na vogal do conselho directivo Dr.ª Maria João Lopes Freitas
+summary: Delegação de competências na vogal do conselho directivo Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Considerando o disposto nos artigos 35.º a 41.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, no artigo 25.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, no artigo 5.º da Lei Orgânica do Instituto da Habitação e da Reabilitação Urbana, I. P. (IHRU, I. P.), aprovada pelo [Decreto-Lei n.º 223/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/223-2007-638731), de 30 de Maio, e na deliberação n.º 1168/2009, publicada no Diário da República, 2.ª série, n.º 77, de 21 de Abril de 2009, o Conselho Directivo do IHRU, I. P., em reunião de 04 de Março de 2010, deliberou:
 
-Delegar competências, na Vogal do Conselho Directivo do IHRU, I. P., Dra. Maria João Lopes Freitas, com possibilidade de subdelegação, para, na sua área de actuação, no âmbito da Gestão do Património Habitacional, autorizar, nos termos legais ou superiormente estabelecidos, o pagamento de dívidas de rendas e seus acréscimo de lei, até 60 prestações mensais.
+Delegar competências, na Vogal do Conselho Directivo do IHRU, I. P., Dra. [nome], com possibilidade de subdelegação, para, na sua área de actuação, no âmbito da Gestão do Património Habitacional, autorizar, nos termos legais ou superiormente estabelecidos, o pagamento de dívidas de rendas e seus acréscimo de lei, até 60 prestações mensais.
 
 4 de Março de 2010. - O Presidente do Conselho Directivo, Nuno Vasconcelos.
 

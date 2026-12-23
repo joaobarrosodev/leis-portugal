@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Considerando que nos termos do n.º 4 do artigo 2.º da LEO, na redação da [Le
 
 Considerando que as Entidades Públicas Reclassificadas (EPR) a que se refere o n.º 5 do artigo 2.º da LEO integram o Orçamento do Estado, tendo sido listadas no Anexo I da Circular, Série A, n.º 1394, de 5 de novembro de 2019, da Direção-Geral do Orçamento, encontrando-se integradas no mesmo Orçamento do Estado como serviços e fundos autónomos nos respetivos ministérios de tutela e considerando que a Infraestruturas de Portugal, S. A., é uma das EPR que consta dessa lista.
 
-Considerando que a «Linda do Sul - Empreitada de proteção anticorrosiva de pontes metálicas - Fase 2» tem execução plurianual, torna-se necessário a autorização do Ministro de Estado e das Finanças e do Ministro das Infraestruturas e da Habitação.
+Considerando que a «[nome] - Empreitada de proteção anticorrosiva de pontes metálicas - Fase 2» tem execução plurianual, torna-se necessário a autorização do Ministro de Estado e das Finanças e do Ministro das Infraestruturas e da Habitação.
 
 Considerando que o procedimento em causa tem um preço base de (euro) 820.000,00.
 

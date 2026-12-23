@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Esta alteração foi registada em 16 de Junho de 2004 com o n.º 04.12.14.00/01-
 
 Certidão
 
-Engenheira Maria Alexandra Marques Gueifão Carrilho Barata, primeira secretária da Assembleia Municipal do Concelho de Portalegre:
+Engenheira [nome], primeira secretária da Assembleia Municipal do Concelho de Portalegre:
 
 Certifica, para os devidos efeitos, que a Assembleia Municipal do Concelho de Portalegre, reunida em sessão ordinária realizada em 27 de Fevereiro do ano 2004, aprovou a alteração ao Plano de Pormenor da Avenida do Brasil, conforme deliberação do órgão executivo tomada em reunião ordinária realizada em 18 do ano em curso.
 

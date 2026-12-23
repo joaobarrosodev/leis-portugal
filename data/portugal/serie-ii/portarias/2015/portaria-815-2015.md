@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ validation:
 
 # Portaria n.º 815/2015
 
-Considerando os objetivos estabelecidos no Projeto EEA Grants "Eat Mediterranean. A Program for Eliminating Dietary Inequality in Schools" cuja finalidade é contribuir para a redução das desigualdades nutricionais em meio escolar através da promoção da dieta mediterrânica alinhado com os objetivos do Programa Nacional da Promoção da Alimentação Saudável e do Programa Nacional de Saúde Escolar.
+Considerando os objetivos estabelecidos no Projeto EEA Grants "Eat Mediterranean. A Program for [nome] in Schools" cuja finalidade é contribuir para a redução das desigualdades nutricionais em meio escolar através da promoção da dieta mediterrânica alinhado com os objetivos do Programa Nacional da Promoção da Alimentação Saudável e do Programa Nacional de Saúde Escolar.
 
-Considerando que se torna necessário proceder à contratação em regime de prestação de serviços de Psicologia e de Nutricionistas de modo a serem afetados ao Projeto EEA Grants "Eat Mediterranean. A Program for Eliminating Dietary Inequality in Schools, sendo necessário para o efeito a autorização para a assunção de compromissos plurianuais.
+Considerando que se torna necessário proceder à contratação em regime de prestação de serviços de Psicologia e de Nutricionistas de modo a serem afetados ao Projeto EEA Grants "Eat Mediterranean. A Program for [nome] in Schools, sendo necessário para o efeito a autorização para a assunção de compromissos plurianuais.
 
 Assim:
 

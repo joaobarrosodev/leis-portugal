@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,52 +88,52 @@ Deliberação n.º 2005/2004 - AP. - Por deliberação de 26 de Maio de 2004 do 
 
 Centro de Saúde de Felgueiras:
 
-Catarina Sofia Vieira Magalhães Alves - início em 17 de Fevereiro de 2004.
+[nome] - início em 17 de Fevereiro de 2004.
 
-Mara Patrícia Moura Maias - início em 1 de Março de 2004.
+[nome] - início em 1 de Março de 2004.
 
-Marisa Cunha Prada Ramos - início em 1 de Março de 2004.
+[nome] - início em 1 de Março de 2004.
 
-Natália Martins Freitas - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
-Pedro Manuel Marques Guilherme - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
-Susana Irene Carvalho Macedo - início em 4 de Março de 2004.
+[nome] - início em 4 de Março de 2004.
 
-Susana Manuela Barbosa Ferreira - início em 15 de Março de 2004.
+[nome] - início em 15 de Março de 2004.
 
 Centro de Saúde de Soares dos Reis e Oliveira do Douro/unidade de Oliveira do Douro:
 
-Júlia Andreia Almeida Magalhães - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
-Luísa Fernanda Monteiro Lopes - início em 1 de Março de 2004.
+[nome] - início em 1 de Março de 2004.
 
 Centro de Saúde de Paranhos:
 
-Carla Alice Monteiro Miranda - início em 19 de Fevereiro de 2004.
+[nome] - início em 19 de Fevereiro de 2004.
 
-Isa Andreia Canelas Costa - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
 Centro de Saúde de Penafiel e Termas de São Vicente/unidade de Penafiel:
 
-Ana Carvalho Marinho - início em 1 de Março de 2004.
+[nome] - início em 1 de Março de 2004.
 
-Célia Marisa Lousas Fernandes - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
-Hélder Filipe Ferreira Moreira - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
-Orlanda Marisa Carvalho Costa - início em 1 de Março de 2004.
+[nome] - início em 1 de Março de 2004.
 
-Sandra Isabel Fonseca Vitória - início em 1 de Março de 2004.
+[nome] - início em 1 de Março de 2004.
 
-Sónia Cristina Ribeiro Pinto - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
 Centro de Saúde de Paredes e Rebordosa/unidade de Rebordosa:
 
-António Augusto Martins Brandão - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
-Maria Manuela Silva Pimentel - início em 1 de Março de 2004.
+[nome] - início em 1 de Março de 2004.
 
-Sílvia Carvalhosa Badim - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
 15 de Setembro de 2004. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Adolfo Manuel dos Santos Marques de Sousa, Diretor Municipal da Presidência, to
 
 Assim, no prazo de 30 dias úteis, a contar da data da publicação do presente Aviso no Diário da República, todos os interessados poderão apresentar a sua pronúncia relativamente às propostas de Regulamento do Fundo Municipal de Sustentabilidade Ambiental e Urbanística e de Regulamento Perequativo de Edificabilidade e de Encargos Urbanísticos. Estes regulamentos podem também ser consultados na página eletrónica da Câmara Municipal do Porto (www.cm-porto.pt), no boletim municipal eletrónico e nas instalações do Gabinete do Munícipe onde será afixado respetivo edital.
 
-Quaisquer questões, pronúncias ou sugestões devem ser submetidas através do menu Fale Connosco (Sugestão» Âmbito: Cidadania e Associativismo/Assunto: Discussão Pública) disponível no Balcão de Atendimento Virtual (http://balcaovirtual.cm-porto.pt). Nas situações em que se demonstrar a impossibilidade da sua realização digitalmente, poderão ser apresentadas por escrito, no Gabinete do Munícipe, sito na Praça General Humberto Delgado, n.º 266, 4000-286 Porto, com prévio agendamento através do Serviço de Atendimento Telefónico 220 100 220, disponível de segunda a sexta-feira, das 9h00 as 17h00.
+Quaisquer questões, pronúncias ou sugestões devem ser submetidas através do menu [nome] (Sugestão» Âmbito: Cidadania e Associativismo/Assunto: Discussão Pública) disponível no Balcão de Atendimento Virtual (http://balcaovirtual.cm-porto.pt). Nas situações em que se demonstrar a impossibilidade da sua realização digitalmente, poderão ser apresentadas por escrito, no Gabinete do Munícipe, sito na Praça General Humberto Delgado, n.º 266, 4000-286 Porto, com prévio agendamento através do Serviço de Atendimento Telefónico 220 100 220, disponível de segunda a sexta-feira, das 9h00 as 17h00.
 
 24 de fevereiro de 2021. - O Diretor Municipal da Presidência, Adolfo Sousa.
 
@@ -643,7 +645,7 @@ I.
 
 Texto base, de fundamentação geral
 
-Transcrito de "URBANISMO OPERATIVO", 2020, editora Almedina, "Uma fórmula para avaliação pública de solo urbano", Jorge Carvalho, pg 101 a 111 e 114 a 118:
+Transcrito de "URBANISMO OPERATIVO", 2020, editora Almedina, "Uma fórmula para avaliação pública de solo urbano", [nome], pg 101 a 111 e 114 a 118:
 
 II.
 
@@ -671,7 +673,7 @@ I.
 
 Texto base, de fundamentação geral
 
-Transcrito de "URBANISMO OPERATIVO", 2020, editora Almedina, "Uma fórmula para avaliação pública de solo urbano", Jorge Carvalho, pp. 101 a 111 e 114 a 118:
+Transcrito de "URBANISMO OPERATIVO", 2020, editora Almedina, "Uma fórmula para avaliação pública de solo urbano", [nome], pp. 101 a 111 e 114 a 118:
 
 ...
 
@@ -1251,6 +1253,6 @@ Neste período, entre 2021 e 2025, um processo de transição, com crescente niv
 
 (2) Carvalho, J. (coord.) (2013) Ocupação Dispersa: Custos e benefícios à escala local. ISBN 978-989-98156-0-5. Direção-Geral do Território.
 
-(3) Ver Jorge Carvalho, 2003, "Ordenar a Cidade", pp. 428 a 432.
+(3) Ver [nome], 2003, "Ordenar a Cidade", pp. 428 a 432.
 
 314014436

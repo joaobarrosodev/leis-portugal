@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 168, de 31 de agosto de 2022, a [Deliberação (extrato) n.º 954/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/954-2022-200477414), retifica-se a mesma e, assim, onde se lê:
 
-«Licenciada Ana Maria Magalhães Mexia Falcão Machado, Procuradora da República, efetiva na comarca de Leiria, colocada em Coimbra - Local Criminal, comarca de Coimbra, efetiva, mantendo a comissão de serviço que vem exercendo como Diretora do DIAP de Leiria;»
+«Licenciada [nome], Procuradora da República, efetiva na comarca de Leiria, colocada em Coimbra - Local Criminal, comarca de Coimbra, efetiva, mantendo a comissão de serviço que vem exercendo como Diretora do DIAP de Leiria;»
 
 deve ler-se:
 
-«Licenciada Ana Maria Magalhães Mexia Falcão Machado, Procuradora da República, efetiva na comarca de Leiria, colocada em Coimbra - Local Criminal, comarca de Coimbra, efetiva;»
+«Licenciada [nome], Procuradora da República, efetiva na comarca de Leiria, colocada em Coimbra - Local Criminal, comarca de Coimbra, efetiva;»
 
 5 de setembro de 2022. - A Secretária-Geral da Procuradoria-Geral da República, Cristina Vicente.
 

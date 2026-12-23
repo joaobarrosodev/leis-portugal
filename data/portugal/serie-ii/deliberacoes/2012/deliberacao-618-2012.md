@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2337789:por
 title: Deliberação n.º 618/2012
 short_title: null
-summary: Mobilidade interna, na mesma categoria, de Fernando Carlos Lopes Arroz, assistente graduado de medicina geral e familiar,
-  do mapa de pessoal da ARS de Lisboa e Vale do Tejo, I. P. (ARSLVT, I. P.) - ACES do Oeste-Oeste Norte, para o mapa de pessoal
-  do ACES Cova da Beira
+summary: Mobilidade interna, na mesma categoria, de [nome], assistente graduado de medicina geral e familiar, do mapa de pessoal
+  da ARS de Lisboa e Vale do Tejo, I. P. (ARSLVT, I. P.) - ACES do Oeste-Oeste Norte, para o mapa de pessoal do ACES Cova
+  da Beira
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Por deliberação do Conselho Diretivo da ARSC, IP de 12 de abril de 2012:
 
-Autorizada a mobilidade interna, na mesma categoria, de Fernando Carlos Lopes Arroz, Assistente Graduado de Medicina Geral e Familiar, do mapa de pessoal da ARS de Lisboa e Vale do tejo, IP (ARSLVT,IP) - ACES do Oeste - Oeste Norte, para o mapa de pessoal do ACES Cova da Beira, com efeitos a 1 de abril de 2012.
+Autorizada a mobilidade interna, na mesma categoria, de [nome], Assistente Graduado de Medicina Geral e Familiar, do mapa de pessoal da ARS de Lisboa e Vale do tejo, IP (ARSLVT,IP) - ACES do Oeste - Oeste Norte, para o mapa de pessoal do ACES Cova da Beira, com efeitos a 1 de abril de 2012.
 
 24 de abril de 2012. - O Presidente do Conselho de Diretivo da ARSC, I. P., Dr. José Manuel Azenha Tereso.
 

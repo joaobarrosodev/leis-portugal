@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -241,6 +243,6 @@ presencialmente ou através de carta postal para a morada do Conselho Superior d
 
 2 - É revogado o regulamento aprovado pela deliberação n.º 226/2021, publicado no Diário da República n.º 51/2021, 2.ª série, de 2021-03-15.
 
-30 de março de 2022. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+30 de março de 2022. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome].
 
 315183429

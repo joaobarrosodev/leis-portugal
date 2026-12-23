@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1580/2000 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 17 de Agosto de 2000:
 
-Dr. Jerónimo Gonçalves Santos - nomeado definitivamente chefe de serviço de pediatria, escalão 1, índice 175, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, Guarda, após concurso de provimento, em regime de exclusividade (quarenta e duas horas semanais), considerando-se exonerado da categoria anterior à data da aceitação do novo lugar.
+Dr. [nome] - nomeado definitivamente chefe de serviço de pediatria, escalão 1, índice 175, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, Guarda, após concurso de provimento, em regime de exclusividade (quarenta e duas horas semanais), considerando-se exonerado da categoria anterior à data da aceitação do novo lugar.
 
 18 de Agosto de 2000. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

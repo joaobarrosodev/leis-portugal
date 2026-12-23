@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,111 +90,111 @@ Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 202,
 
 Lista de candidatos admitidos
 
-Alexandra Neto Saraiva.
+[nome].
 
-Alexandra Seara Almeida.
+[nome].
 
-Ana Catarina Luís Alves.
+[nome].
 
-Ana Catarina Sousa Morgado.
+[nome].
 
-Ana Isabel Lopes Pexirra Nascimento.
+[nome].
 
-Ana Marta da Silva Cruz.
+[nome].
 
-Ana Teresa Gordo da Costa Novo Vieira.
+[nome].
 
-Ana Sofia Matos Rodrigues de Oliveira.
+[nome].
 
-Anabela dos Santos Pereira (a).
+[nome] (a).
 
-Ângela Elisabeta Carvalho Martins.
+[nome].
 
-Ângelo Marques Braz.
+[nome].
 
-Carla Sofia Paiva Sequeira.
+[nome].
 
-Carlos Manuel Barroso Mateus.
+[nome].
 
-Catarina Alexandra Fazenda Florêncio.
+[nome].
 
-Catarina Inês Costa Afonso Rodrigues.
+[nome].
 
-Célia Fernandes dos Santos Oliveira Galante (a).
+[nome] (a).
 
-Cláudia Isabel Borges Teixeira.
+[nome].
 
-Cláudia Sofia Pedro Fernandes.
+[nome].
 
-Cristina Gomes de Macedo.
+[nome].
 
-Deonilde Cláudia Peixoto de Souza Pina.
+[nome].
 
-Félix Moreno Muñoz.
+[nome].
 
-Filipa Manuel dos Santos Aragão.
+[nome].
 
-Graça Maria Madaleno Gil.
+[nome].
 
-Helena Conceição Freitas.
+[nome].
 
-Helena Maria Botelho Dias.
+[nome].
 
-Inês Catarina Oliveira Pereira.
+[nome].
 
-Isabel Maria Araújo Rolo.
+[nome].
 
-Joana Margarida Moreira Marecos.
+[nome].
 
-Joana Moniz Pereira de Carvalho (b).
+[nome] (b).
 
-Joana Piedade Marques.
+[nome].
 
-João Pedro Varanda Lopes.
+[nome].
 
-Joaquim Filipe Silva Carreira (a).
+[nome] (a).
 
-Liliana Raquel Pombal Domingues.
+[nome].
 
-Manuela Cristina Almeida Rocha.
+[nome].
 
-Maria das Graças Cosmo Soares (c).
+[nome] (c).
 
-Maria Gertrudes Ganito Vermelho.
+[nome].
 
-Maria Hirondina Tavares da Veiga.
+[nome].
 
-Maria João Esperança da Silva (c).
+[nome] (c).
 
-Mara Rute Gonçalves Alves Campos.
+[nome].
 
-Marina Antunes Piloto.
+[nome].
 
-Mónica Filipa Silva Martins.
+[nome].
 
-Patrícia Alexandra Ferreira Gomes.
+[nome].
 
-Pedro Miguel Dias da Rosa.
+[nome].
 
-Rui Manuel Pereira Alves Coelho.
+[nome].
 
-Sara Isabel da Cruz Figueira.
+[nome].
 
-Sílvia Manuel Matias Esperança.
+[nome].
 
-Suaila Janete Maximiano Tavares.
+[nome].
 
-Tânia Alexandra Loureiro Marques.
+[nome].
 
-Tereza Garcia da Costa.
+[nome].
 
-Vanda Isabel Moreirinha Zacarias (a).
+[nome] (a).
 
-Vanessa Alexandra Cardoso da Silva.
+[nome].
 
-Vânia Raquel Duarte Alves de Sousa.
+[nome].
 
-Vera Mónica Silva da Cruz.
+[nome].
 
 (a) Aguarda rectificação do requerimento de admissão ao concurso.
 

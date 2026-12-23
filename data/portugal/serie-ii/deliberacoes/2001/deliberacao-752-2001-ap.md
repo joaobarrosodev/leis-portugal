@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 752/2001 - AP. - Por deliberação do conselho de administração de 8 de Março de 2001:
 
-José de Oliveira Portugal, enfermeiro - concedida a redução de horário de trabalho para trinta e duas horas semanais, nos termos do n.º 3 do artigo 57.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos à data da deliberação (8 de Março de 2001). (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro - concedida a redução de horário de trabalho para trinta e duas horas semanais, nos termos do n.º 3 do artigo 57.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos à data da deliberação (8 de Março de 2001). (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 15 de Março de 2001. - O Administrador-Delegado, Vasconcellos Guimarães.

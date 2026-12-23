@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:945281:por
 title: Deliberação n.º 1549/2008
 short_title: null
-summary: Regime de trabalho de tempo parcial de Eunice Maria Leitão Jorge Ramalho Guerra Marques, assistente administrativa
+summary: Regime de trabalho de tempo parcial de [nome], assistente administrativa
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por meu despacho, no uso de competências subdelegada:
 
-Eunice Maria Leitão Jorge Ramalho Guerra Marques, Assistente Administrativa, do quadro de pessoal, residual - autorizado o regime de horário de trabalho de tempo parcial de 17,5 horas semanais nos termos do artigo 111.º da lei 35/2004 de 29 de Julho e [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237) de 18 de Agosto, com efeitos a 29 de Abril de 2008.
+[nome], Assistente Administrativa, do quadro de pessoal, residual - autorizado o regime de horário de trabalho de tempo parcial de 17,5 horas semanais nos termos do artigo 111.º da lei 35/2004 de 29 de Julho e [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237) de 18 de Agosto, com efeitos a 29 de Abril de 2008.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

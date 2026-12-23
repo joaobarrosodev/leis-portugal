@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1865/2002 (2.ª série)
 
-Portaria n.º 1865/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos das disposições conjugadas dos artigos 252.º, 233.º, n.º 2, 253.º e 257.º, todos do Código de Justiça Militar, para o cargo de promotor de justiça do 1.º Tribunal Militar Territorial de Lisboa o TCOR SGE RES NIM 60564466, Alberto Carlos Góis Ribeiro da Cunha.
+Portaria n.º 1865/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos das disposições conjugadas dos artigos 252.º, 233.º, n.º 2, 253.º e 257.º, todos do Código de Justiça Militar, para o cargo de promotor de justiça do 1.º Tribunal Militar Territorial de Lisboa o TCOR SGE RES NIM [número], [nome].
 
 Inicia o biénio em 2 de Dezembro de 2002 e termina-o em 1 de Dezembro de 2004.
 

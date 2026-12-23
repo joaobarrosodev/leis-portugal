@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 Portaria n.º 1802/2002 (2.ª série). - Considerando o disposto no n.º 6 do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na redacção introduzida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho;
 
-Considerado que a licenciada Isabel Maria Goulão Câmara Pestana Ferreira ocupa um lugar a extinguir quando vagar no quadro de pessoal da Direcção-Geral da Indústria e se pretende efectivar a sua transferência para a Direcção-Geral do Desenvolvimento Regional:
+Considerado que a licenciada [nome] ocupa um lugar a extinguir quando vagar no quadro de pessoal da Direcção-Geral da Indústria e se pretende efectivar a sua transferência para a Direcção-Geral do Desenvolvimento Regional:
 
 Ao abrigo do disposto no n.º 2 do artigo 1.º do [Decreto-Lei n.º 59/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1976-505986), de 23 de Janeiro, manda o Governo, pela Ministra de Estado e das Finanças, que seja criado, no quadro de pessoal da Direcção-Geral do Desenvolvimento Regional, anexo à [Portaria n.º 403/95](https://diariodarepublica.pt/dr/detalhe/portaria/403-1995-512981), de 4 de Maio, um lugar de assessor principal, a extinguir quando vagar.
 

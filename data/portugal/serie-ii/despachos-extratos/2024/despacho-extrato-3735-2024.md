@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:859507389:por
 title: Despacho (extrato) n.º 3735/2024
 short_title: null
-summary: Contratação, na sequência de concurso documental, de Diogo Manuel Teixeira Monteiro como professor coordenador para
-  exercer funções na Escola Superior de Educação e Ciências Sociais do Instituto Politécnico de Leiria.
+summary: Contratação, na sequência de concurso documental, de [nome] como professor coordenador para exercer funções na Escola
+  Superior de Educação e Ciências Sociais do Instituto Politécnico de Leiria.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Despacho (extrato) n.º 3735/2024
 
-Por meu despacho, de 31 de julho de 2023, nos termos previstos na lei, foi autorizada a contratação de Diogo Manuel Teixeira Monteiro, após concurso documental para recrutamento na categoria de professor coordenador, para a área disciplinar de Desporto, da Escola Superior de Educação e Ciências Sociais, deste Instituto Politécnico, publicado no [Edital n.º 535/2022](https://diariodarepublica.pt/dr/detalhe/edital/535-2022-182679404), em regime de contrato de trabalho em funções públicas por tempo indeterminado, com período experimental de um ano, nos termos previstos no n.º 2, do artigo 10, do Estatuto da Carreira do Pessoal Docente do Ensino Superior Politécnico (ECDESP). O posicionamento remuneratório corresponde ao escalão 1 e índice 220 da tabela remuneratória aplicável aos docentes do ensino superior politécnico, com início de funções a 01 de agosto de 2023.
+Por meu despacho, de 31 de julho de 2023, nos termos previstos na lei, foi autorizada a contratação de [nome], após concurso documental para recrutamento na categoria de professor coordenador, para a área disciplinar de Desporto, da Escola Superior de Educação e Ciências Sociais, deste Instituto Politécnico, publicado no [Edital n.º 535/2022](https://diariodarepublica.pt/dr/detalhe/edital/535-2022-182679404), em regime de contrato de trabalho em funções públicas por tempo indeterminado, com período experimental de um ano, nos termos previstos no n.º 2, do artigo 10, do Estatuto da Carreira do Pessoal Docente do Ensino Superior Politécnico (ECDESP). O posicionamento remuneratório corresponde ao escalão 1 e índice 220 da tabela remuneratória aplicável aos docentes do ensino superior politécnico, com início de funções a 01 de agosto de 2023.
 
 15 de março de 2024. - O Presidente, Carlos Manuel da Silva Rabadão.
 

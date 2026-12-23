@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Despacho n.º 7498/2003 (2.ª série)
 
-Despacho n.º 7498/2003 (2.ª série). - Por resolução do Conselho de Ministros de 6 de Março de 2003, o engenheiro Jaime Fernando de Melo Baptista, investigador-coordenador do quadro de pessoal do Laboratório Nacional de Engenharia Civil, foi nomeado presidente do conselho directivo do Instituto Regulador de Águas e Resíduos (IRAR).
+Despacho n.º 7498/2003 (2.ª série). - Por resolução do Conselho de Ministros de 6 de Março de 2003, o engenheiro [nome], investigador-coordenador do quadro de pessoal do Laboratório Nacional de Engenharia Civil, foi nomeado presidente do conselho directivo do Instituto Regulador de Águas e Resíduos (IRAR).
 
 De acordo com o previsto no artigo 2.º dos estatutos do IRAR, aprovados pelo [Decreto-Lei n.º 362/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/362-1998-229307), de 18 de Novembro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 151/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2002-158586), de 23 de Maio, e no artigo 17.º, n.º 1, do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, essas funções são exercidas em regime de comissão de serviço, por um período de três anos.
 

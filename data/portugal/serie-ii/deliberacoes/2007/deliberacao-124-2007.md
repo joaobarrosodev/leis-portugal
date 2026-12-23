@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1123708:por
 title: Deliberação n.º 124/2007
 short_title: null
-summary: Nomeia Maria Emília Fumega Correia cozinheira principal
+summary: Nomeia [nome] cozinheira principal
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 124/2007
 
-Por deliberação do conselho de administração de 6 de Dezembro de 2006, foi Maria Emília Fumega Correia, cozinheira, nomeada definitivamente, precedendo concurso, cozinheira principal do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 6 de Dezembro de 2006, foi [nome], cozinheira, nomeada definitivamente, precedendo concurso, cozinheira principal do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 5 de Janeiro de 2007. - O Vogal Executivo, Nuno Valença Pinto Ferreira.

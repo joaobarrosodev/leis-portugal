@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Assim, nos termos do n.º 1 do artigo 12.º e das alíneas f) e n) do n.º 3 do 
 
 a) Um efetivo de cinco militares para exercer funções no quartel-general da missão e no NATO Special Operations Component Command (NSOCC), por um ano;
 
-b) Uma companhia de force protection, com um efetivo de 154 militares para desempenhar a missão de Quick Reaction Force (QRF) no Hamid Karzai International Airport (HKIA), por um período de até cinco meses, no 1.º semestre;
+b) Uma companhia de force protection, com um efetivo de 154 militares para desempenhar a missão de Quick Reaction Force (QRF) no [nome] (HKIA), por um período de até cinco meses, no 1.º semestre;
 
 c) Um national support element (NSE) com 16 militares, por um período de até cinco meses, no 1.º semestre.
 

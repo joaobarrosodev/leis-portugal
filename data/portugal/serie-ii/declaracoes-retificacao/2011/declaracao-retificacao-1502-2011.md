@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1520483:por
 title: Declaração de Rectificação n.º 1502/2011
 short_title: null
-summary: Rectifica o aviso n.º 17488/2011, referente ao júri das provas de agregação em Matemática requeridas por Imme Pieter
-  Van Den Berg
+summary: Rectifica o aviso n.º 17488/2011, referente ao júri das provas de agregação em Matemática requeridas por [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +88,11 @@ Declaração de rectificação n.º 1502/2011
 
 Tendo sido publicado com uma incorrecção o aviso n.º 17488/2011 no Diário da República, 2.ª série n.º 172, de 7 de Setembro de 2011, rectifica-se que onde se lê:
 
-«Doutor Domingos Moreira Cardoso, Professor Catedrático da Universidade do Minho.»
+«Doutor [nome], Professor Catedrático da Universidade do Minho.»
 
 deve ler-se:
 
-«Doutor Domingos Moreira Cardoso, professor catedrático da Universidade de Aveiro.»
+«Doutor [nome], professor catedrático da Universidade de Aveiro.»
 
 27 de Setembro de 2011. - A Directora, Margarida Cabral.
 

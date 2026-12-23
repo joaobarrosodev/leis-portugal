@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2105/2004 - AP. - Por deliberação de 1 de Outubro de 2004 da Comissão Instaladora do Hospital do Litoral Alentejano:
 
-Maria João da Conceição Correia Manso Ribeiro Alves Valente, auxiliar de alimentação do quadro de pessoal do Hospital do Conde Bracial, em comissão extraordinária de serviço no Hospital do Litoral Alentejano - autorizada a acumular funções privadas. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de alimentação do quadro de pessoal do Hospital do Conde Bracial, em comissão extraordinária de serviço no Hospital do Litoral Alentejano - autorizada a acumular funções privadas. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 18 de Outubro de 2004. - O Presidente da Comissão Instaladora, Luís Duarte.

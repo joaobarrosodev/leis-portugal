@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2036,7 +2038,7 @@ a) Responder de forma informada, atempada e tecnicamente completa a pedidos de p
 
 b) Assegurar o funcionamento e gestão das piscinas municipais em todos os seus domínios, assegurando a sua máxima rentabilização e qualidade do serviço público e outras piscinas que se implantem no concelho e estejam sob gestão municipal;
 
-c) Gerir os equipamentos desportivos municipais sob gestão municipal, designadamente o Complexo Municipal de Atletismo Carla Sacramento, o Pavilhão Municipal do Alto do Moinho, o Pavilhão Municipal da Torre da Marinha, o Pavilhão Desportivo Escolar Pedro Eanes Lobato, o Pavilhão Desportivo Escolar Manuel Cargaleiro, o Pavilhão Desportivo Escolar Alfredo dos Reis Silveira, o Pavilhão Desportivo Escolar António Augusto Louro, o Parque Desportivo Municipal da Verdizela e a Pista Municipal de Aeromodelismo assegurando a sua máxima rentabilização e qualidade do serviço público e outros equipamentos desportivos que se implantem no concelho e estejam sob gestão municipal;
+c) Gerir os equipamentos desportivos municipais sob gestão municipal, designadamente o Complexo Municipal de Atletismo [nome], o Pavilhão Municipal do Alto do Moinho, o Pavilhão Municipal da Torre da Marinha, o Pavilhão Desportivo Escolar [nome], o Pavilhão Desportivo Escolar [nome], o Pavilhão Desportivo Escolar [nome], o Pavilhão Desportivo Escolar [nome], o Parque Desportivo Municipal da Verdizela e a Pista Municipal de Aeromodelismo assegurando a sua máxima rentabilização e qualidade do serviço público e outros equipamentos desportivos que se implantem no concelho e estejam sob gestão municipal;
 
 d) Gerir e atualizar a Carta Desportiva Municipal do Seixal;
 
@@ -2142,7 +2144,7 @@ c) Gerir o Fundo Municipal de Arte e respetivo inventário bem como propor a aqu
 
 d) Assegurar a gestão integrada da Quinta da Fidalga garantindo a preservação do património edificado e natural e dinamizando os diferentes espaços através de ações de carácter cultural em várias componentes;
 
-e) Assegurar a gestão da Oficina de Artes Manuel Cargaleiro, no que diz respeito à organização do programa regular de exposições e ao funcionamento das oficinas de artes decorativas;
+e) Assegurar a gestão da Oficina de Artes [nome], no que diz respeito à organização do programa regular de exposições e ao funcionamento das oficinas de artes decorativas;
 
 f) Assegurar a gestão e funcionamento do Centro Internacional de Medalha Contemporânea, dinamizando ações nas áreas de formação, exposição e divulgação da Medalhística incutindo o contacto entre artistas e comunidade;
 

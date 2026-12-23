@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,36 +90,36 @@ Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n
 
 «Vogais:
 
-Professor Catedrático Miguel de Oliveira Correia, da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
+Professor Catedrático [nome], da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
 
-Professora Catedrática Catarina Isabel Neno Resende de Oliveira, da Faculdade de Medicina da Universidade de Coimbra.
+Professora Catedrática [nome], da Faculdade de Medicina da Universidade de Coimbra.
 
-Professora Catedrática Maria João Gameiro de Mascarenhas Saraiva, do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto.
+Professora Catedrática [nome], do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto.
 
-Professor Catedrático António Pinto do Amaral Coutinho, da Faculdade de Medicina da Universidade de Lisboa.
+Professor Catedrático [nome], da Faculdade de Medicina da Universidade de Lisboa.
 
-Professor Catedrático Convidado Miguel Pedro Pires Cardoso de Seabra, da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
+Professor Catedrático [nome], da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
 
-Doutor José da Silva Ramalho, Investigador Principal da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.»
+Doutor [nome], Investigador Principal da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.»
 
 deve ler-se:
 
 «Vogais:
 
-Professor catedrático Miguel de Oliveira Correia, da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
+Professor catedrático [nome], da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
 
-Professora catedrática Catarina Isabel Neno Resende de Oliveira, da Faculdade de Medicina da Universidade de Coimbra.
+Professora catedrática [nome], da Faculdade de Medicina da Universidade de Coimbra.
 
-Professora catedrática Maria João Gameiro de Mascarenhas Saraiva, do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto.
+Professora catedrática [nome], do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto.
 
-Professor catedrático António Pinto do Amaral Coutinho, da Faculdade de Medicina da Universidade de Lisboa.
+Professor catedrático [nome], da Faculdade de Medicina da Universidade de Lisboa.
 
-Professor catedrático convidado Miguel Pedro Pires Cardoso de Seabra, da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
+Professor catedrático convidado [nome], da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
 
-Doutor José da Silva Ramalho, investigador principal da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
+Doutor [nome], investigador principal da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
 
-Professora catedrática Maria Leonor de Sá Barreiros da Silva Parreira, da Faculdade de Medicina da Universidade de Lisboa.»
+Professora catedrática [nome], da Faculdade de Medicina da Universidade de Lisboa.»
 
-21 de Outubro de 2010. - O Director, J. M. Caldas de Almeida.
+21 de Outubro de 2010. - O Director, [nome].
 
 203844206

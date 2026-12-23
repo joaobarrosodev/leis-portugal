@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2221777:por
 title: Declaração de Rectificação n.º 742/2010
 short_title: null
-summary: Rectifica a publicação referente à posição remuneratória da licenciada Rute Carla da Conceição Marques Pinto
+summary: Rectifica a publicação referente à posição remuneratória da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 742/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 61, de 29 de Março de 2010, a p. 16021, o despacho n.º 5597/2010, referente à posição remuneratória da licenciada Rute Carla da Conceição Marques Pinto, rectifica-se que onde se lê «ficando na 4.ª posição remuneratória, nível remuneratório 23, com efeitos a 01.01.2009.» deve ler-se «ficando na 5.ª posição remuneratória, nível remuneratório 27, com efeitos a 1 de Janeiro de 2009.».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 61, de 29 de Março de 2010, a p. [número], o despacho n.º 5597/2010, referente à posição remuneratória da licenciada [nome], rectifica-se que onde se lê «ficando na 4.ª posição remuneratória, nível remuneratório 23, com efeitos a 01.01.2009.» deve ler-se «ficando na 5.ª posição remuneratória, nível remuneratório 27, com efeitos a 1 de Janeiro de 2009.».
 
 (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
 

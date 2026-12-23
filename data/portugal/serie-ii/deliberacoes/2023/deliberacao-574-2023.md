@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:213720891:por
 title: Deliberação n.º 574/2023
 short_title: null
-summary: Subdelegação de competências no diretor do Departamento de Planeamento e Serviço ao Utente Dr. Pedro Miguel Casado
-  Espanhol
+summary: Subdelegação de competências no diretor do Departamento de Planeamento e Serviço ao Utente Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ Subdelegação de competências no Diretor do Departamento de Planeamento e Serv
 
 Considerando a delegação de competências que o Conselho de Administração efetuou no seu Presidente, deliberado em Reunião do Conselho de Administração n.º 26/2001, de 3 de novembro de 2021, e no uso da faculdade de subdelegação, prevista na mesma, e ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no n.º 3 do artigo 7.º do Estatuto dos Hospitais E. P. E., constantes no Anexo II do [Decreto-Lei n.º 18/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), de 10 de fevereiro, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, que aprova o regime jurídico do setor público empresarial. Decido:
 
-1 - Subdelegar as seguintes competências no Diretor do Departamento de Planeamento e Serviço ao Utente, Dr. Pedro Miguel Casado Espanhol:
+1 - Subdelegar as seguintes competências no Diretor do Departamento de Planeamento e Serviço ao Utente, Dr. [nome]:
 
 a) Dar despacho ao expediente quando devidamente autorizado na sequência de faltas e/ou impedimentos do Presidente do Conselho de Administração ou quem o substitua;
 

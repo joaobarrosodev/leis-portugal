@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,34 +88,34 @@ Deliberação n.º 1134/2003 - AP. - Por deliberação do conselho de administra
 
 Enfermeiros graduados:
 
-Filomena Maria Faísca Dores Góis Barroso.
+[nome].
 
-Hélio Manuel da Conceição Lopes.
+[nome].
 
-Jorge Manuel Franco Marques.
+[nome].
 
-Lídia Marques Bernardo.
+[nome].
 
 Enfermeiros de nível 1:
 
-Carlos Javier Garcia Pulido.
+[nome].
 
-Cecília Capuchinho Carvalho Coelho.
+[nome].
 
-Cristina Blanco Paramio.
+[nome].
 
-Cristina González Román.
+[nome].
 
-Eulogio Francisco Navarro Galán.
+[nome].
 
-José António Severo Marvão.
+[nome].
 
-Lígia Manuela Correia Silva Eira.
+[nome].
 
-Marcarena Marin Ponce.
+[nome].
 
-Maria Isabel Carreño Súarez.
+[nome].
 
-Sandra Isabel Rodrigues de Jesus.
+[nome].
 
 11 de Agosto de 2003. - A Administradora-Delegada, Anabela Chau.

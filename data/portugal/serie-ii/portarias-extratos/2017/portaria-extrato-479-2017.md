@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:114382644:por
 title: Portaria (extrato) n.º 479/2017
 short_title: null
-summary: Nomeação do Coronel Pedro Miguel Gonçalves Soares
+summary: Nomeação do Coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 Manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto na alínea a) do n.º 3 do artigo 1.º e nos artigos 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, o seguinte:
 
-1 - Nomear o 19901885 Coronel Tirocinado INF Pedro Miguel Gonçalves Soares, para o cargo «OSC OJX 0010 - Branch Head (Support to Operations)», no Supreme Headquarters Allied Powers Europe (SHAPE), em Mons, Reino da Bélgica, em substituição do 00371884 Coronel Tirocinado INF Paulo Emanuel Maia Pereira, que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número] Coronel [nome], para o cargo «OSC OJX 0010 - Branch Head (Support to Operations)», no Supreme Headquarters Allied Powers Europe (SHAPE), em Mons, Reino da Bélgica, em substituição do [número] Coronel [nome], que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração normal da comissão de serviço do referido cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

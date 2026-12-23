@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 522/2004
 
-Deliberação n.º 522/2004. - Por virtude de ausência, no período de 6 a 19 de Abril de 2004, do vice-presidente do conselho de administração, Dr. António Faria Vaz, o conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, em face da necessidade de assegurar a execução de tarefas de natureza urgente, deliberou delegar na vogal do conselho de administração Dr.ª Maria Alexandra Barbosa Bordalo, nos termos dos n.os 1 e 4 do artigo 12.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 35.º do Código do Procedimento Administrativo, os poderes para, no indicado período, conceder autorizações de utilização especial de medicamentos de uso humano.
+Deliberação n.º 522/2004. - Por virtude de ausência, no período de 6 a 19 de Abril de 2004, do vice-presidente do conselho de administração, Dr. [nome], o conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, em face da necessidade de assegurar a execução de tarefas de natureza urgente, deliberou delegar na vogal do conselho de administração Dr.ª [nome], nos termos dos n.os 1 e 4 do artigo 12.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 35.º do Código do Procedimento Administrativo, os poderes para, no indicado período, conceder autorizações de utilização especial de medicamentos de uso humano.
 
 2 de Abril de 2004. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente - Manuel Neves Dias, vogal - Alexandra Bordalo, vogal.

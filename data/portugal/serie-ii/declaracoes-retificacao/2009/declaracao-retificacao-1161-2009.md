@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1161/2009
 
-Para os devidos efeitos se rectifica o despacho (extracto) n.º 10 660/2009 inserido no Diário da República, 2.ª série, n.º 80, de 24 de Abril de 2009, pelo que na p. 16 696, col. 1.ª, onde se lê «Graça Maria Lima Figueiredo Amaral, Juíza Desembargadora» deve ler-se «José Manuel Cabrita Vieira da Cunha, Juiz Desembargador», na p. 16 696, col. 1.ª, onde se lê «Álvaro da Cunha Rodrigues, Juiz Conselheiro, Presidente;» deve ler-se «Álvaro da Cunha Gomes Rodrigues, Juiz Conselheiro, Presidente» e na p. 16 698, col. 1.ª, onde se lê «Jesuíno Alberto Alcântara Martins, Chefe de Finanças Adjunto;» deve ler-se «Jesuíno Alberto Alcântara Martins, Director de Finanças Adjunto;».
+Para os devidos efeitos se rectifica o despacho (extracto) n.º 10 660/2009 inserido no Diário da República, 2.ª série, n.º 80, de 24 de Abril de 2009, pelo que na p. 16 696, col. 1.ª, onde se lê «[nome], Juíza Desembargadora» deve ler-se «[nome], Juiz Desembargador», na p. 16 696, col. 1.ª, onde se lê «[nome], Juiz Conselheiro, Presidente;» deve ler-se «[nome], Juiz Conselheiro, Presidente» e na p. 16 698, col. 1.ª, onde se lê «[nome], Chefe de Finanças Adjunto;» deve ler-se «[nome], Director de Finanças Adjunto;».
 
 27 de Abril de 2009. - O Director-Adjunto, em substituição da Directora, José António Branco.
 

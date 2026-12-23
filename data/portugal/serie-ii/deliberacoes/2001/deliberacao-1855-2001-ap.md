@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1855/2001 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 29 de Agosto de 2001:
 
-Raquel Martins Neto, enfermeira de nível 1 - autorizada a prorrogação do regime de horário acrescido, quarenta e duas horas semanais, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Arcozelo, com efeitos a 26 de Junho de 2001.
+[nome], enfermeira de nível 1 - autorizada a prorrogação do regime de horário acrescido, quarenta e duas horas semanais, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Arcozelo, com efeitos a 26 de Junho de 2001.
 
 24 de Setembro de 2001. - Pelo Coordenador da Sub-Região, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

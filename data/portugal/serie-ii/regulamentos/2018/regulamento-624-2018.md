@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1018,2601 +1020,2601 @@ Em face desse regime legal e pelo presente despacho, determino a afetação dos 
 
 Direção Municipal de Gestão e Administração Geral:
 
-Carmencita Francisca Guerra Gouveia;
+[nome];
 
-Hernâni Silvino Vilela Boaventura;
+[nome];
 
-Inês Margarida Teixeira Lourenço Rodrigues;
+[nome];
 
-João Paulo Goulão Viegas.
+[nome].
 
 Direção Municipal de Ordenamento e Intervenção Territorial:
 
-Ana Paula das Neves Serra;
+[nome];
 
-Luís Manuel da Conceição Jorge;
+[nome];
 
-Teresa Maria Pereira Alves;
+[nome];
 
-Vanda Cristina Laureano Pinheiro Valério.
+[nome].
 
 Departamento Jurídico e de Administração Geral:
 
 Divisão Jurídica e de Organização Municipal:
 
-Águeda Paula Martins de Carvalho Vaz Mendes;
+[nome];
 
-Alda Maria de Antas Bacelar Custodio;
+[nome];
 
-Alice Maria Gomes dos Santos Fernandes Martins;
+[nome];
 
-Ana Cristina das Neves Mousinho;
+[nome];
 
-Ana Paula Ramalhete Simões Martins;
+[nome];
 
-Anabela Gonçalves Anjinho Alves;
+[nome];
 
-Ângela Maria Branco Bernardo Palma;
+[nome];
 
-Ângela Maria Rocha Ferreira;
+[nome];
 
-António Manuel Delgado Carrilho;
+[nome];
 
-Augusto Correia de Matos;
+[nome];
 
-Carlos Alberto Costa Alexandre;
+[nome];
 
-Carlos Miguel de Oliveira Carneiro dos Santos Vieira;
+[nome];
 
-Cecília Alexandra Mendes Romão dos Reis;
+[nome];
 
-Clara Patrícia Saldanha Almada Lopes;
+[nome];
 
-Cláudia Filipa Mendes da Costa;
+[nome];
 
-Cláudia Susana Albuquerque da Costa Peixoto Beiro;
+[nome];
 
-Dina da Graça Guerra Gouveia Soares Longo;
+[nome];
 
-Dora Maria Alvito Loução;
+[nome];
 
-Elza Celeste Seves Albuquerque Fonseca;
+[nome];
 
-Emília Maria Gomes Faria Camponês;
+[nome];
 
-Eusébio Jesus Afonso Cristovam Pereira;
+[nome];
 
-Felizarda Maria Cabral Pimenta da Rocha Oliveira;
+[nome];
 
-Helena Antunes Beites Mendes;
+[nome];
 
-Helena Henriqueta de Magalhães;
+[nome];
 
-Helena Maria Leal Afonso da Fonseca;
+[nome];
 
-Hugo Filipe Messias Jordão;
+[nome];
 
-Isabel Maria Alves Dias da Costa;
+[nome];
 
-Isabel Maria da Costa Valentim Ferreira Espada;
+[nome];
 
-Isabel Maria Figueiredo Henriques de Lemos;
+[nome];
 
-Isabel Maria Gonçalves Pinheiro;
+[nome];
 
-João Paulo Afonso Barandas;
+[nome];
 
-João Pedro Barreiro Henriques;
+[nome];
 
-Lina Maria Palma do Nascimento;
+[nome];
 
-Luís Daniel Braga Gonçalves da Silva;
+[nome];
 
-Luís Filipe Cortes Barbosa;
+[nome];
 
-Luís Manuel Marques Martins;
+[nome];
 
-Luís Manuel Nascimento Duarte;
+[nome];
 
-Luís Miguel Batuca Bargado;
+[nome];
 
-Luís Miguel Frias Fernandes;
+[nome];
 
-Mafalda Sofia Pereira de Almeida Azinheiro;
+[nome];
 
-Maria Amélia Mendes Morais;
+[nome];
 
-Maria da Conceição Gomes Pires;
+[nome];
 
-Maria de Fátima Brito Rosas Paixão Moreira Domingues;
+[nome];
 
-Maria de Lurdes Bonifácio de Brito;
+[nome];
 
-Maria Helena Paulo da Cunha Freitas;
+[nome];
 
-Maria José de Jesus Mateus Gonçalves;
+[nome];
 
-Maria Madalena Romano Batista Calapez Correa;
+[nome];
 
-Maria Teresa Ramos das Neves;
+[nome];
 
-Maria Teresa Valente Candeias;
+[nome];
 
-Mário Jorge Calheiros de Sá;
+[nome];
 
-Marta de Figueiredo Couceiro Bastos;
+[nome];
 
-Nádia Andreia Ribeiro Patrício;
+[nome];
 
-Natércia Alexandra Conde Garcia Bruno;
+[nome];
 
-Patrícia Filipa Rocha de Magalhães Sampaio Costa;
+[nome];
 
-Paula Cristina da Silva Tavares;
+[nome];
 
-Paulo Ernesto Adrega da Fonseca;
+[nome];
 
-Pedro Miguel Ferreira Antunes;
+[nome];
 
-Raquel de Castro Reis;
+[nome];
 
-Regina Sofia Henriques Coelho Ferreira;
+[nome];
 
-Sandra Cristina Correia de Almeida;
+[nome];
 
-Sandra Isabel Sampaio Quaresma Agostinho;
+[nome];
 
-Sónia Cristina Gomes Pereira;
+[nome];
 
-Teresa Alexandra Pereira Ramos;
+[nome];
 
-Teresa Alzira Alemão Noronha;
+[nome];
 
-Teresa de Jesus da Costa Barreto dos Santos Rodrigues;
+[nome];
 
-Teresa Maria Neto Afonso;
+[nome];
 
-Tiago Miguel Caramelo Rodrigues;
+[nome];
 
-Vanessa Carla Marques Porto.
+[nome].
 
 Divisão de Fiscalização Municipal:
 
-Alberto Carlos Monteiro Marques;
+[nome];
 
-Ana Maria Santos Barata;
+[nome];
 
-Ana Rita Ferreira de Andrade Pedro Forte;
+[nome];
 
-Anabela Cristina Fernandes dos Santos;
+[nome];
 
-Analisa Pereira Rossa;
+Analisa [nome];
 
-António José Marques Rodrigues;
+[nome];
 
-António José Mendes Diogo;
+[nome];
 
-Carlos Alberto Carvalho Pereira;
+[nome];
 
-Carlos Alberto Fernandes;
+[nome];
 
-Carlos Monteiro de Oliveira;
+[nome];
 
-Elisabete Maria Campos Lucas;
+[nome];
 
-Filipe André Oliveira dos Santos;
+[nome];
 
-Helder Manuel Alvelos Pereira;
+[nome];
 
-Isabel Maria Bule Amaro Paiva de Andrada;
+[nome];
 
-João Carlos Lourenço Barros;
+[nome];
 
-João Pedro Pinto Rodrigues Guardado;
+[nome];
 
-Joaquim Manuel Ferreira Duarte;
+[nome];
 
-José António Velez da Cruz;
+[nome];
 
-José Manuel Ferreira Machado Pardal;
+[nome];
 
-Luís Fernando Jesus Pereira;
+[nome];
 
-Luís Filipe Simões Duarte;
+[nome];
 
-Luís Miguel da Silva Simões;
+[nome];
 
-Luís Miguel Delgado Abade;
+[nome];
 
-Luís Rui Fernandes Bartolo;
+[nome];
 
-Manuel Eduardo Carvalho Gomes;
+[nome];
 
-Manuel Inácio Lucindo Maria;
+[nome];
 
-Maria da Graça Monteiro Lebre;
+[nome];
 
-Maria de Fátima do Nascimento Salgado Ferreira;
+[nome];
 
-Maria de Lurdes Dias Barata;
+[nome];
 
-Maria Estela Esteves Pinto dos Santos;
+[nome];
 
-Maria Isabel Pires Ramos Gouveia Antunes;
+[nome];
 
-Maria Rosália Rebelo Coelho;
+[nome];
 
-Mário Luís Arrojado Paiva de Andrada;
+[nome];
 
-Nuno Miguel Filipe dos Santos;
+[nome];
 
-Paulo Jorge dos Santos Ferreira;
+[nome];
 
-Pedro Miguel Palma Duarte;
+[nome];
 
-Raul Manuel Mendes Pereira;
+[nome];
 
-Rui Miguel Noronha Pereira;
+[nome];
 
-Rui Óscar Maurício das Neves;
+[nome];
 
-Vânia Alexandra Marques dos Santos;
+[nome];
 
-Vítor Miguel Batista Lourenço.
+[nome].
 
 Divisão Financeira e de Aprovisionamento:
 
-Ana Maria Calhau Rosado Ribeiro;
+[nome];
 
-Ana Patrícia Ângelo Moreira;
+[nome];
 
-Ana Rosa Esteves Barbacena;
+[nome];
 
-Anabela dos Santos Ferreira;
+[nome];
 
-Antónia Cristina Pereira Terras;
+[nome];
 
-Carla Patrícia da Silva Mendes Gabriel;
+[nome];
 
-Carla Sofia Nogueira de Matos Sequeira;
+[nome];
 
-Carlos Manuel dos Santos Miguel;
+[nome];
 
-Cláudia Alexandra Serra Catalão Borges Cardoso;
+[nome];
 
-Cristina Isabel Zarco Novais Esteves;
+[nome];
 
-Dulce Helena Batista da Silva Teodoro;
+[nome];
 
-Eugénia Paula de Sousa Ribeiro Pinheiro Lopes;
+[nome];
 
-Fernando Miguel Durão Sardinha;
+[nome];
 
-Filipe Duarte Marques Cordeiro;
+[nome];
 
-Helena Isabel Caldinhas Simões;
+[nome];
 
-Hugo Bernardo Mota Trincheiras;
+[nome];
 
-Isabel Maria Ventura Gomes Delgado;
+[nome];
 
-João Carlos Tavares Dias Quintas;
+[nome];
 
-João Miguel Sousa Leal;
+[nome];
 
-Jorge Miguel dos Santos Dias;
+[nome];
 
-Luís Manuel Sovelas Gatinho;
+[nome];
 
-Maria do Céu Dinis Mendes Matias;
+[nome];
 
-Maria Helena Ferreira da Cunha Rodrigues;
+[nome];
 
-Maria Raquel Madail Gafanha;
+[nome];
 
-Marta Sofia Valente Vieira;
+[nome];
 
-Nuno Miguel Diogo Rosa Mendes;
+[nome];
 
-Paula Cristina Moreira Fonseca;
+[nome];
 
-Paula Margarida Serra Catalão Borges Cardoso;
+[nome];
 
-Paula Susana do Nascimento Teixeira Gonçalves;
+[nome];
 
-Pedro Miguel Moura Martins Clemente;
+[nome];
 
-Ricardo Miguel dos Reis Morais;
+[nome];
 
-Sandra Margarida Lebreiro de Aragão e Horta;
+[nome];
 
-Sandra Maria Alves Bernardo Pirata Relvas;
+[nome];
 
-Sandra Sofia da Conceição Rodrigues Ferreira Pipa;
+[nome];
 
-Solveria Henrique Lourenço Barros;
+[nome];
 
-Susana Amaral Rodrigues.
+[nome].
 
 Divisão de Recursos Humanos e Formação:
 
-Alexandra Manuela Medeiros Afonso;
+[nome];
 
-Ana Cecília Batista Franco Cordeiro;
+[nome];
 
-Ana Sofia Gomes Batista;
+[nome];
 
-Bruno Miguel Diogo da Silva;
+[nome];
 
-Carla Susana Sousa Pinto Fernandes;
+[nome];
 
-Dina Alexandra de Carvalho Passinhas Faria;
+[nome];
 
-Elisabete da Conceição Duarte Fernandes;
+[nome];
 
-Ilda Maria de Jesus Silva;
+[nome];
 
-Isabel de Jesus Conde Correia Carvalho Bento;
+[nome];
 
-Lucília Maria Galrão Pontes Boto Gomes;
+[nome];
 
-Maria Cristina Machado Mira Laureano Forte;
+[nome];
 
-Maria de Fátima Guerreiro Vieira Garcia;
+[nome];
 
-Maria João Ferreira dos Santos Martins;
+[nome];
 
-Mónica Patrícia Coelho Macedo Miranda;
+[nome];
 
-Piedade da Conceição Gageiro Lopes;
+[nome];
 
-Sandra Paulete Lopes Azinhais;
+[nome];
 
-Sónia Raquel Saraiva Justino;
+[nome];
 
-Susana Patrícia Duarte Albino;
+[nome];
 
-Susana Sofia Reu Pereira;
+[nome];
 
-Verónica Alexandra Resende Correia.
+[nome].
 
 Divisão de Licenciamentos e Desenvolvimento Económico:
 
-Ana Cristina de Matos Marcelino;
+[nome];
 
-Carla Alexandra Morbey da Conceição Ferreira;
+[nome];
 
-Carla Sofia Antunes Mateus e Silva;
+[nome];
 
-Eduardo Manuel Mendes Romão;
+[nome];
 
-Isaura Maria Carvalho Jacinto;
+[nome];
 
-Isaura Silva Loureiro Soares;
+[nome];
 
-Joana Margarida Zeferino Gomes Antunes;
+[nome];
 
-João Pedro Salvador da Conceição Silva;
+[nome];
 
-José António dos Remédios Janeiro;
+[nome];
 
-Júlio Henrique Soares Quintino;
+[nome];
 
-Maria Margarida das Neves Pinho;
+[nome];
 
-Paula Cristina Batista Cabrita;
+[nome];
 
-Sérgio Manuel da Conceição Pipa;
+[nome];
 
-Sofia Isabel Antunes Monteiro;
+[nome];
 
-Sónia Isabel Vieira de Freitas;
+[nome];
 
-Susana Cristina Alves Pedro;
+[nome];
 
-Susana Cristina Vicente Gabriel;
+[nome];
 
-Susana Martins de Jesus.
+[nome].
 
 Divisão de Gestão Patrimonial:
 
-Ana Cristina Teixeira de Mira Godinho;
+[nome];
 
-Catarina Isabel Escaleira Cardoso Marques;
+[nome];
 
-Cláudia Matilde Louro Pedro Toscano;
+[nome];
 
-Cláudia Sofia Bastos dos Santos Barros;
+[nome];
 
-Débora Nadine Noronha Correia;
+[nome];
 
-Elsa Maria Teixeira Portela Queirós Mesquita Mota;
+[nome];
 
-Joaquim Fernando Constantino Coelho;
+[nome];
 
-Maria do Rosário Ramalhete da Silva Afonso Pires;
+[nome];
 
-Maria Helena Vilafanha Almeida Pereira de Carvalho;
+[nome];
 
-Maria João Leal Velez Dias;
+[nome];
 
-Maria Manuela Justino Seringa;
+[nome];
 
-Maria Paula Alves dos Santos Duarte;
+[nome];
 
-Mário Paulo Cardoso Paeta;
+[nome];
 
-Paulo Alexandre Augusto da Silva;
+[nome];
 
-Paulo Jorge Rodrigues dos Santos Dias;
+[nome];
 
-Sónia Maria Nunes Martins Morais.
+[nome].
 
 Departamento de Gestão e Ordenamento Urbanístico:
 
-Aida Maria Gonçalves Violinha Guerreiro;
+[nome];
 
-Alexandra Isabel Gonçalves Nunes Ramos;
+[nome];
 
-Ângela Maria Pinhão Prata Fernandes;
+[nome];
 
-António Henrique Moreira de Sousa;
+[nome];
 
-César José Pires Marques Guerreiro;
+[nome];
 
-Elsa Cristina de Oliveira Fragata;
+[nome];
 
-Elsa Maria Frutuoso Ferreira;
+[nome];
 
-Fernanda Clara Ferreira Rodrigues;
+[nome];
 
-Fernanda Maria Rodrigues Marques Morais;
+[nome];
 
-Helena Cristina Matos Almeida;
+[nome];
 
-Helena de Oliveira Pereira Garcez Serrão;
+[nome];
 
-Jorge Humberto dos Santos Serra;
+[nome];
 
-Margarida Maria Costa Louro Socol;
+[nome];
 
-Maria Isabel Duarte Correia;
+[nome];
 
-Maria Isabel Pereira Costa;
+[nome];
 
-Natália Marta Neto Palos;
+[nome];
 
-Sílvia Maria Henriques Fernandes dos Santos.
+[nome].
 
 Divisão de Licenciamentos de Obras Particulares:
 
-Ana Paula Figueiredo Viegas Murgeiro;
+[nome];
 
-Ana Teresa Chitas Pacheco Magalhães;
+[nome];
 
-Bruno Ricardo de Oliveira Gomes Pinto;
+[nome];
 
-Carla Sofia Santos Marques Ferreira;
+[nome];
 
-Carlos Alexandre Flor da Silva de Sousa;
+[nome];
 
-Cristina Alexandra Meira Coelho de Águeda;
+[nome];
 
-Cristina Isabel Ferreira Lobato da Silva;
+[nome];
 
-Fernando Meres Lopes;
+[nome];
 
-Fernando Teixeira Gordo;
+[nome];
 
-Isabel Maria Antunes Pereira da Silva;
+[nome];
 
-João Marco Rodrigues Solipa;
+[nome];
 
-Joaquim José Silva Marques Batista;
+[nome];
 
-José António Alves Duarte;
+[nome];
 
-José Domingos Mendes Fernandes;
+[nome];
 
-José Valente Alves;
+[nome];
 
-Margarida Maria Amaral Isaac Barata Esteves Perdigoto;
+[nome];
 
-Maria do Pilar dos Santos Conde;
+[nome];
 
-Maria João Vaz Gomes;
+[nome];
 
-Mário Rui Silva Gonçalves;
+[nome];
 
-Mónica Susana da Conceição Martinho Pereira;
+[nome];
 
-Natália Maria Dias Arraiano;
+[nome];
 
-Óscar Manuel Rodrigues dos Santos;
+[nome];
 
-Paulo José Correia Coelho;
+[nome];
 
-Sandra Isabel de Jesus Martins Pina Pereira;
+[nome];
 
-Sérgio Alexandre Tomás Resao;
+[nome];
 
-Sónia Cristina Reis Correia Coutinho;
+[nome];
 
-Tanea Mónica Ferreira Tomé;
+[nome];
 
-Vicência de Fátima Junceira Almeida.
+[nome].
 
 Divisão de Reabilitação e Reconversão Urbana:
 
-Ana Cristina Carvalho Lebre Barbosa da Silva;
+[nome];
 
-Ana Margarida Ribeiro Zacarias Valente;
+[nome];
 
-Ana Paula Reis de Sousa Barreira Pereira;
+[nome];
 
-Carla Maria Pereira Silva;
+[nome];
 
-Carlos Manuel Dias Martins;
+[nome];
 
-Cláudia Maria Sales Ruivo Fernandes;
+[nome];
 
-Cristina Isabel Gouveia Mota da Silva Nunes;
+[nome];
 
-Eduardo Vidigueira Lopes;
+[nome];
 
-Fernando Aires Luís Fernandes Henriques;
+[nome];
 
-Helena Maria Pinto da Costa;
+[nome];
 
-Isabel Cristina Martins da Fonseca Simões;
+[nome];
 
-João Ricardo Marques Conde da Silva;
+[nome];
 
-Lizete da Conceição Brito Coelho Cunha;
+[nome];
 
-Mafalda Sousa dos Santos;
+[nome];
 
-Maria Alexandra Mondego Duarte Francisco Benvindo;
+[nome];
 
-Maria Teresa de Carvalho Gonçalves;
+[nome];
 
-Rita de Sousa Ribeiro Diogo;
+[nome];
 
-Rui Alexandre Lopes Onofre;
+[nome];
 
-Sofia Margarida Pereira Fernandes Lourenço;
+[nome];
 
-Tânia Raquel Ferreira Coelho Ribeiro e Silva Claro Russo.
+[nome].
 
 Divisão de Planeamento Urbanístico:
 
-Ana Teresa Cruz Brito Roque Marques;
+[nome];
 
-Cristina Maria Marques dos Santos;
+[nome];
 
-David Alvares Monteiro Gil;
+[nome];
 
-Diogo Maia Mendes Trigo Barreiras;
+[nome];
 
-Florinda Rosa Pisco Lixa;
+[nome];
 
-Frederico Penaguião Valles;
+[nome];
 
-Gonçalo José Rodrigues Pais;
+[nome];
 
-Ilda Maria Gomes da Silva Ferreira;
+[nome];
 
-Ivan Filipe Sobral Batista;
+[nome];
 
-João Ricardo Dias Cardoso;
+[nome];
 
-Jorge Miguel Amaro Vidigueira;
+[nome];
 
-Lucília Batalha Duarte Gaspar;
+[nome];
 
-Manuel Verdasca dos Santos;
+[nome];
 
-Mónica da Silva de Almeida Afonso;
+[nome];
 
-Nuno Miguel Machado Guterres;
+[nome];
 
-Paula Alexandra Dias da Silva Taranta;
+[nome];
 
-Paula Cristina Beringuilho Pires;
+[nome];
 
-Pedro Filipe Coutinho Cabral D Oliveira Quaresma;
+[nome] D [nome];
 
-Ricardo Manuel Azevedo Andrade;
+[nome];
 
-Rita Sofia Pândega Calhau;
+[nome];
 
-Rui Manuel Pires Dias;
+[nome];
 
-Sílvia Susana da Cruz Candeias Mestre;
+[nome];
 
-Telmo Figueiredo de Albuquerque Pina.
+[nome].
 
 Gabinete de Projeto e Reconversão Urbana de Áreas Criticas:
 
-Cristina Maria Silvestre Castro Pereira;
+[nome];
 
-José Alexandre Anjos Soares;
+[nome];
 
-Luís Manuel Bento;
+[nome];
 
-Marco Alexandre Reis da Silva Oliveira;
+[nome];
 
-Maria de Jesus Mendes Carvalho;
+[nome];
 
-Maria Verónica Conte de Morais Fernandes;
+[nome];
 
-Sónia Elisabete Machado Silva.
+[nome].
 
 Departamento de Obras Municipais e Habitação:
 
-Ana Cristina Ramalho Matias Ramos;
+[nome];
 
-Cecília Maria Marante Costa;
+[nome];
 
-David Luís Pais Dionísio;
+[nome];
 
-Jorge Gabriel da Rosa Neves;
+[nome];
 
-Maria Elisabete Guilherme Romão;
+[nome];
 
-Paulo Alexandre Martins Agostinho;
+[nome];
 
-Paulo Alexandre Teixeira Faria Russo;
+[nome];
 
-Rosa Maria Gomes Patrão;
+[nome];
 
-Sérgio Antunes de Brito Leal;
+[nome];
 
-Sónia Maria dos Santos Camponez Baiona;
+[nome];
 
-Vítor Óscar Sousa Ferreira.
+[nome].
 
 Divisão de Infraestruturas e Equipamentos Municipais:
 
-Ana Isabel Ribeiro de Matos Janeiro;
+[nome];
 
-António Gomes Mendes Lopes;
+[nome];
 
-António José Marques Duarte;
+[nome];
 
-Bruno Miguel Ferreira Custodio;
+[nome];
 
-Fernando Ferreira Rosa;
+[nome];
 
-Isabel Maria da Conceição Antunes Tavares;
+[nome];
 
-Jorge Manuel Rosário;
+[nome];
 
-Lúcia Maria Pedro Inês;
+[nome];
 
-Miguel Frade Soares;
+[nome];
 
-Paula Alexandra Marques Rodrigues Rocha;
+[nome];
 
-Paulo António Gonçalves de Almeida;
+[nome];
 
-Sofia Alexandra Pires Rosado Lisa de Sousa Magalhães;
+[nome];
 
-Sónia Alexandra Nunes Barata Marques;
+[nome];
 
-Vítor Manuel Bento Almeida.
+[nome].
 
 Divisão de Infraestruturas e Espaços Urbanos:
 
-Alcino de Carvalho Pereira;
+[nome];
 
-Alfredo Manuel Lopes Antunes;
+[nome];
 
-Andreia Sofia Lage Aleluia da Silva Mendes;
+[nome];
 
-Artur de Almeida Martins;
+[nome];
 
-Catarina Fernandes Rebelo;
+[nome];
 
-Cláudia Margarida Simões Lopes;
+[nome];
 
-Eduardo Carmo Silva Rebelo;
+[nome];
 
-Elísio Fernandes da Costa;
+[nome];
 
-Fernando António Ferreira Amaral;
+[nome];
 
-Fernando Manuel Silva Neiva;
+[nome];
 
-Francisco José Pinho dos Anjos Póvoa;
+[nome];
 
-Helga Soraya Luís;
+[nome];
 
-João Paulo Duarte Artilheiro;
+[nome];
 
-Jorge Tomás Soares Araújo;
+[nome];
 
-José Henriques Marques Loureiro;
+[nome];
 
-José Manuel Cabral Mateus da Fonseca;
+[nome];
 
-José Pedro da Silva Pereira Moura de Mesquita;
+[nome];
 
-Josué da Silva Godinho;
+[nome];
 
-Manuel Eduardo de Jesus;
+[nome];
 
-Miguel José de Carvalho;
+[nome];
 
-Paulo José Iria Aires Paula;
+[nome];
 
-Paulo Miguel Cabeçadas Ataíde Ferreira Coutinho;
+[nome];
 
-Ricardo Jorge Rodrigues;
+[nome];
 
-Rui Manuel Loureiro Cabaço;
+[nome];
 
-Vitorino de Jesus Ferreira Rodrigues.
+[nome].
 
 ##### Divisão de Habitação:
 
-Ana Feronha Martins;
+[nome];
 
-Carla Alexandra Carvalho da Silva;
+[nome];
 
-Gil Leandro Monteiro Lebre;
+[nome];
 
-Ilda Maria Batista Cipriano;
+[nome];
 
-João Paulo Sousa Valente;
+[nome];
 
-José António Pereira Maçarico;
+[nome];
 
-José Manuel Almeida Lourenço;
+[nome];
 
-Luís Filipe Santos Grave;
+[nome];
 
-Manuel José Rodrigues Alves;
+[nome];
 
-Margote Marçal dos Santos;
+[nome];
 
-Maria Cremilda Duarte Trindade;
+[nome];
 
-Maria Isabel Diogo Martins Gomes;
+[nome];
 
-Maria Manuela Veladas Narquel;
+[nome];
 
-Orlando Manuel Gomes da Silva;
+[nome];
 
-Patrícia Isabel dos Santos Ribeiro Pimenta D'Aguiar Marques;
+[nome];
 
-Rui Filipe Nogueira da Silva;
+[nome];
 
-Rui Miguel Veiga Antunes;
+[nome];
 
-Samuel Ribeiro Leitão Romeiro;
+[nome];
 
-Sandra Manuela Amaral Cardoso Silva;
+[nome];
 
-Susana Margarida Marçal Vicente Ferreira.
+[nome].
 
 Departamento de Gestão Ambiental e Transportes:
 
-Anabela Santos Gonçalves Martins;
+[nome];
 
-Artur Jorge Serra Bagulho Gomes;
+[nome];
 
-Célia Maria Brito da Silva Jesus;
+[nome];
 
-Gonçalo David Pombo Macedo Fino;
+[nome];
 
-Maria Elisa da Assunção Rodrigues Pimentel;
+[nome];
 
-Regina Sofia de Brito e Silva dos Anjos Lopes Meneses.
+[nome].
 
 ##### Divisão de Ambiente:
 
-Ana Cristina Almeida da Silva Caetano;
+[nome];
 
-Anabela Firmino Madeira Martins;
+[nome];
 
-António Lopes Monteiro;
+[nome];
 
-António Manuel Gregório Proença;
+[nome];
 
 Bere Mali;
 
-Isalia Cristina dos Santos Castanho;
+[nome];
 
-Joaquim Ferreira da Cunha;
+[nome];
 
-Laura Rodrigues Martins;
+[nome];
 
-Luís Manuel Ramalho Correia;
+[nome];
 
-Manuela Isabel Casado Pacheco;
+[nome];
 
-Maria de Fátima Fernandes Martins;
+[nome];
 
-Maria dos Anjos Marques Nobre;
+[nome];
 
-Maria Gracinda da Cruz Marques Ferreira Joaquim;
+[nome];
 
-Maria Miguel Henrique Pereira;
+[nome];
 
-Mussa Assuade Sumalgy;
+[nome];
 
-Paula Alexandra Gonçalves Soares Almeida;
+[nome];
 
-Pedro Miguel Ferreira Martins;
+[nome];
 
-Rita Luísa da Silva Niza Meira Jesus;
+[nome];
 
-Sara Sofia Ferreira Colucas Pereira;
+[nome];
 
-Sílvia João Rodrigues Custodio;
+[nome];
 
-Telma Maria Silveira Teixeira.
+[nome].
 
 Divisão de Espaços Verdes:
 
-Alfredo da Silva de Quadros;
+[nome];
 
-Bruno Miguel Figueira;
+[nome];
 
-Carla Maria Gonçalves da Silva;
+[nome];
 
-Cláudia Catarina Teixeira Filhó;
+[nome];
 
-Filipe Alexandre Bertolo da Cruz;
+[nome];
 
-Helena Maria Carvalho Gomes;
+[nome];
 
-Maria da Luz Jesus Victor Quinteiro;
+[nome];
 
-Maria José Pires Afonso;
+[nome];
 
-Mário João dos Santos da Silva;
+[nome];
 
-Miguel Ângelo Henriques Ferreira Lima;
+[nome];
 
-Vítor Fernando Alves da Silva.
+[nome].
 
 Divisão de Transportes e Oficinas:
 
-Adelino Paulo Ribeiro Duarte;
+[nome];
 
-António da Conceição Carvalho;
+[nome];
 
-António Manuel Figueiredo Nunes;
+[nome];
 
-Carlos Alberto Macedo Cardoso;
+[nome];
 
-Carlos Manuel Ferreira Pereira;
+[nome];
 
-David Abel Viegas Martins;
+[nome];
 
-David Alexandre Amaral;
+[nome];
 
-Helda Maria Araújo Almeida;
+[nome];
 
-Hélio António de Brito;
+[nome];
 
-Jaime Fernandes Miranda Ramos;
+[nome];
 
-João Manuel Vitorino Norte;
+[nome];
 
-João Tiago Araújo Páscoa;
+[nome];
 
-Jorge Manuel Martins dos Santos;
+[nome];
 
-José António Lourenço Pereira;
+[nome];
 
-José Manuel Andrade Gomes Barros;
+[nome];
 
-José Miguel Rodrigues Alves;
+[nome];
 
-Júlio Filipe da Conceição Simões Lourenço;
+[nome];
 
-Luís Miguel Pereira Galamba Guerra e Silva;
+[nome];
 
-Manuel Joaquim Sales Neves;
+[nome];
 
-Marcelo Xavier de Oliveira;
+[nome];
 
-Marco Paulo de Jesus Rodrigues;
+[nome];
 
-Maria Cristina Abade Chaves;
+[nome];
 
-Mário Rui Carvalhinho Palma;
+[nome];
 
-Nuno Miguel Moreira dos Santos Guerra;
+[nome];
 
-Paulo Alberto da Conceição Moreira;
+[nome];
 
-Paulo Alexandre Antunes Rodrigues Mota;
+[nome];
 
-Paulo Jorge Ferreira dos Santos;
+[nome];
 
-Paulo Jorge Paiva Ribeiro;
+[nome];
 
-Ruben Monteiro Martins;
+[nome];
 
-Rute Isabel Antunes Rodrigues Mota;
+[nome];
 
-Sebastião José Penelas Garganta.
+[nome].
 
 Departamento de Educação e Coesão Social:
 
-Anabela da Cruz Cristóvão Dâmaso;
+[nome];
 
-Gabriel Davide Lopes Caetano;
+[nome];
 
-Patrícia Rodrigues dos Santos Guerreiro;
+[nome];
 
-Rosalina da Mata Ferreira;
+[nome];
 
-Vanda Mendes da Cruz.
+[nome].
 
 ##### Divisão de Educação:
 
-Adília Maria Germano Dias Bento Almeida;
+[nome];
 
-Adília Maria Lopes Guedes;
+[nome];
 
-Aduramane Baldé;
+[nome];
 
-Aida Maria Matos Martins Santos;
+[nome];
 
-Albertina Maria Moleira Martins;
+[nome];
 
-Albertina Maria Nunes Coelho Lopes;
+[nome];
 
-Alda Maria Pinto Penetra Carlos Nunes;
+[nome];
 
-Alexandra Isabel Loureiro Pereira Coelho Amaral;
+[nome];
 
-Alexandra Margarida Jorge dos Santos Carapuça da Cunha;
+[nome];
 
-Alexandre Manuel C. Neves Lopes Pereira;
+[nome];
 
-Alice Maria Catalim da Silva Valente;
+[nome];
 
-Alice Santos Gomes Francisco;
+[nome];
 
-Almerinda Maria Martins Ricardo Pedroso;
+[nome];
 
-Álvaro Manuel da Silva Ferreira;
+[nome];
 
-Amélia Vaz Correia Seabra;
+[nome];
 
-Ana Carolina Gil Veríssimo Pereira;
+[nome];
 
-Ana Catarina Almeida Garcia;
+[nome];
 
-Ana Catarina Martinho de Araújo;
+[nome];
 
-Ana Cristina Almeida da Silva Pereira Valente;
+[nome];
 
-Ana Cristina C. Gonçalves Ameixinha;
+[nome];
 
-Ana Cristina Cabral Pinto;
+[nome];
 
-Ana Cristina Castelo Rodrigues de Carvalho;
+[nome];
 
-Ana Cristina da Cunha H. G. Sequeira;
+[nome];
 
-Ana Cristina dos Santos Castro Pires;
+[nome];
 
-Ana Cristina Fernandes Gomes dos Santos;
+[nome];
 
-Ana Cristina Fonseca Castanheira;
+[nome];
 
-Ana Cristina Lourenço Rodrigues;
+[nome];
 
-Ana Cristina Vilela Marçal;
+[nome];
 
-Ana Isabel Brás Colaço Silva;
+[nome];
 
-Ana Isabel Marques Morgado Cruz;
+[nome];
 
-Ana Lúcia Campos da Silva Mira;
+[nome];
 
-Ana Lúcia Gonçalves Marques;
+[nome];
 
-Ana Luísa Fernandes Dias Agostinho;
+[nome];
 
-Ana Luísa Pino Grilo Ferreira;
+[nome];
 
-Ana Margarida Pereira Martins Pais;
+[nome];
 
-Ana Maria Alves Carvalho;
+[nome];
 
-Ana Maria Bernardes dos Santos;
+[nome];
 
-Ana Maria Gomes Teixeira Lemos Emídio;
+[nome];
 
-Ana Maria Mourão Valéria Pedro;
+[nome];
 
-Ana Maria Pinto Matias dos Santos;
+[nome];
 
-Ana Paula Alves Parreira Macedo;
+[nome];
 
-Ana Paula Cardoso Batista Costa;
+[nome];
 
-Ana Paula da Fonseca Santos;
+[nome];
 
-Ana Paula Fernandes Andrade;
+[nome];
 
-Ana Paula Jesus Rodrigues Almeida;
+[nome];
 
-Ana Paula Marques Coelho Neves;
+[nome];
 
-Ana Paula Rodrigues Costeira;
+[nome];
 
-Ana Paula Rodrigues Lopes Martins;
+[nome];
 
-Ana Paula Rodrigues Ribeiro Martins Gonçalves;
+[nome];
 
-Ana Paula Silva Godinho Santos;
+[nome];
 
-Ana Paula Soares Dias Aniceto;
+[nome];
 
-Ana Ruth Mota dos Reis Alves;
+[nome];
 
-Ana Sofia Moço Fonseca;
+[nome];
 
-Ana Sofia Vicente Morgado;
+[nome];
 
-Anabela Fernandes da Costa;
+[nome];
 
-Anabela Garrucho Cast. Esteves Moutinho;
+[nome]. [nome];
 
-Anabela Maria Barata Fernandes Ribeiro;
+[nome];
 
-Anabela Maria Jesus Silva;
+[nome];
 
-Anabela Marques Aguiar Carvalho;
+[nome];
 
-Anabela Nunes R. A. Gonçalves Almeida;
+[nome];
 
-Anabela Oliveira do Rosário Rebelo;
+[nome];
 
-Anabela Ribeiro Castilho dos Santos;
+[nome];
 
-Andreia Alexandra Trindade Ferreira;
+[nome];
 
-Andreia Cristina Ribeiro Pires;
+[nome];
 
-Andreia da Luz Paradela da Costa;
+[nome];
 
-Andreia Filipa de Almeida Rodrigues;
+[nome];
 
-Andreia Vieira Ramos Esteves Vilela;
+[nome];
 
-Aneesther Aguiar Aguiar Afonso;
+[nome];
 
-Ângela Maria da Silva Figueiredo da Silva;
+[nome];
 
-Antonino Miguel Miranda Henriques;
+[nome];
 
-António José Pinto;
+[nome];
 
-António Luís Frias Freitas Caldas;
+[nome];
 
-António Paulo de Sa Duhau Laborde Monteiro;
+[nome];
 
-Arminda Maria Batista do Nascimento;
+[nome];
 
-Áurea Filipa Santos Ferreira;
+[nome];
 
-Aurora Fernandes Fortunato Costa;
+[nome];
 
-Avelina Popyeinawa;
+[nome];
 
-Beatriz Anjos Anes Salazar;
+[nome];
 
-Benilde Conceição Branco Fialho;
+[nome];
 
-Benilde das Neves Vicente dos Santos;
+[nome];
 
-Biatriz Jenny Neves;
+[nome];
 
-Bruno Manuel Bastos Gomes;
+[nome];
 
-Bruno Miguel Oliveira Gomes Varela;
+[nome];
 
-Cândida Daniela Mendonça Cabral;
+[nome];
 
-Carina Isabel Dias Claro Martins;
+[nome];
 
-Carina Sofia dos Santos Batista;
+[nome];
 
-Carla Alexandra de Jesus Lopes Ambrósio;
+[nome];
 
-Carla Cristina Martins Cruz Pereira;
+[nome];
 
-Carla Cristina Moreiras Sérgio;
+[nome];
 
-Carla Filipa Morais dos Santos Costa;
+[nome];
 
-Carla Maria Fontes Alves de Carvalho;
+[nome];
 
-Carla Maria Rodrigues;
+[nome];
 
-Carla Maria Soares Gaspar;
+[nome];
 
-Carla Sofia Paulo Monteiro;
+[nome];
 
-Carla Susana da Cruz Gameiro Duarte;
+[nome];
 
-Carminda Barata Fernandes;
+[nome];
 
-Catarina Alexandra Batista Franco;
+[nome];
 
-Catarina Olívia Lameiras Silva;
+[nome];
 
-Catarina Pinto da Costa;
+[nome];
 
-Catarina Sofia Simões Quintas;
+[nome];
 
-Cátia Andreia Martins Pereira Loureiro;
+[nome];
 
-Cátia da Conceição Martins Brazão Caneiras Brinquete;
+[nome];
 
-Cátia Sofia Sande Gaimota;
+[nome];
 
-Cátia Susana Martins Alexandre;
+[nome];
 
-Cecília Maria Navalho Silva;
+[nome];
 
-Celeste da Cunha Aleixo Almeida;
+[nome];
 
-Célia Cristina Moreira Rodrigues dos Santos Paulos;
+[nome];
 
-Célia da Silva Ramos Gamas de Brito;
+[nome];
 
-Cláudia Alexandra Calado Coelho de Freitas;
+[nome];
 
-Cláudia Cristina Peres Lopes;
+[nome];
 
-Cláudia Regina Pereira Roque da Silva Patacas;
+[nome];
 
-Cláudia Sofia Rodrigues Santos Silva;
+[nome];
 
-Constantina Maria Batina de Gouveia Madeira;
+[nome];
 
-Cristiana Monteiro Alexandre;
+[nome];
 
-Cristina da Piedade F. Barrela Rebelo;
+[nome];
 
-Cristina Maria da Cunha de Oliveira Ferreira;
+[nome];
 
-Cristina Maria de Jesus Nunes Antunes;
+[nome];
 
-Cristina Maria Duarte Cercas Pedro;
+[nome];
 
-Cristina Maria Malheiro Teixeira Ferreira;
+[nome];
 
-Cristina Maria Marques Amado Alfredo;
+[nome];
 
-Cristina Maria Rodrigues Pimenta Dias;
+[nome];
 
-Cristina Maria Sanches Pinheiro Anselmo;
+[nome];
 
-David Jorge Mateus Soldado;
+[nome];
 
-Deolinda da Conceição Santos Ferreira Silva;
+[nome];
 
-Deolinda Maria Lamarosa Mira Freitas;
+[nome];
 
-Deolinda Maria Varela Conceição Neto;
+[nome];
 
-Deolinda Simões Moutinho Oliveira;
+[nome];
 
-Dina Maria Seixas Santos Nunes;
+[nome];
 
-Edite da Conceição Mendes;
+[nome];
 
-Eliana da Conceição Silva Soares Tavares;
+[nome];
 
-Elisabete Aleluia Lopes;
+[nome];
 
-Elisabete Antunes Roseiro;
+[nome];
 
-Elisabete da Luz da Assunção Esteves;
+[nome];
 
-Elisabete de Jesus Barata Martins Gomes;
+[nome];
 
-Elisabete Jesus dos Santos Pereira Pinto Faustino;
+[nome];
 
-Elisabete Maria e Silva Vieira;
+[nome];
 
-Elisabete Maria Flor Batista;
+[nome];
 
-Elsa Cristina Cardinha Zuzarte;
+[nome];
 
-Elsa Filomena Saraiva Peneiras Carvalho;
+[nome];
 
-Elsa Marisa Medeiros Matias;
+[nome];
 
-Elvira Rosa Teixeira Carvalho da Cruz;
+[nome];
 
-Eugénia Conceição Freire Valente Nunes;
+[nome];
 
-Eugénia Maria Francisco Simões Romão;
+[nome];
 
-Eugénia Rosa Cardoso Pinheiro;
+[nome];
 
-Eunice Carla Garcia de Almeida Rodrigues;
+[nome];
 
-Evangelina Marques de Sousa;
+[nome];
 
-Fátima Maria Cardoso Candeias;
+[nome];
 
-Felisbela Cunha Aleixo Lemos;
+[nome];
 
-Fernanda Gabriela Lopes de Sousa Henriques;
+[nome];
 
-Fernanda Maria Carapinha Bastos Oliveira;
+[nome];
 
-Fernanda Maria Cardoso Martins Pereira;
+[nome];
 
-Fernanda Maria Freitas Rodrigues;
+[nome];
 
-Fernando Correia Gomes;
+[nome];
 
-Filipa Alexandra Gomes Seno da Silva;
+[nome];
 
-Filomena Carina Ferreira Cruz Carneiro;
+[nome];
 
-Filomena Margarida Tuna Bernardo;
+[nome];
 
-Filomena Maria Correia Pires;
+[nome];
 
-Gina Maria Ferreira da Cruz Correia;
+[nome];
 
-Gloria Gonçalves Fernandes;
+[nome];
 
-Guida Maria Nabais Aguiar Duarte dos Santos;
+[nome];
 
-Guilhermina Maria Amador Candeias Barradas Rebelo;
+[nome];
 
-Guilhermina Rosa Garcia Teixeira Cunha Monteiro;
+[nome];
 
-Helena Ávila Lopes Jorge;
+[nome];
 
-Helena Maria de Almeida Rodrigues;
+[nome];
 
-Helena Maria Diogo Galheto;
+[nome];
 
-Helena Maria Ferreira Duarte Lima;
+[nome];
 
-Helena Victória Barbosa da Silva Ferreira;
+[nome];
 
-Hélia Cristina Dias Machado Carvalho;
+[nome];
 
-Hugo Miguel Costa de Melo;
+[nome];
 
-Idalina da Silva Martins Pinto;
+[nome];
 
-Idalina Pinto Alves Cordeiro;
+[nome];
 
-Ilda Maria André R. Crisóstomo Ricardo;
+[nome];
 
-Ilda Maria Pais Condessa Nobre de Oliveira;
+[nome];
 
-Ilídia Maria Regado Ferreira do Vales Gomes;
+[nome];
 
-Inês Alexandra Montes Queixinhas Madeira Fernandes;
+[nome];
 
-Inês Isabel Borges Miguel;
+[nome];
 
-Inês Isabel Botelho Dias;
+[nome];
 
-Irene Maria Frescata Tecedeiro Ramos;
+[nome];
 
-Isabel Maria Alves Pereira Novais;
+[nome];
 
-Isabel Maria Conceição Rodrigues Silvestre;
+[nome];
 
-Isabel Maria Mendes Braga da Silva;
+[nome];
 
-Isabel Maria Santana Gamito;
+[nome];
 
-Ivone Martins Lampreia dos Santos;
+[nome];
 
-Joana Sofia Guerreiro Caetano;
+[nome];
 
-João Augusto Lopes Gomes;
+[nome];
 
-João Carlos Lopes Fonseca;
+[nome];
 
-Jorge Manuel dos Santos Pereira da Luz;
+[nome];
 
-José Francisco Vaz de Matos;
+[nome];
 
-José Joaquim Arvelos Caneca;
+[nome];
 
-José Manuel Rodrigues dos Santos;
+[nome];
 
-José Maria Pinto Morgado;
+[nome];
 
-Judite de Almeida Oliveira Antunes;
+[nome];
 
-Laura Caetano António Pedro;
+[nome];
 
-Laura Maria Matos Martins Paiva;
+[nome];
 
-Laurentina Ferreira Ribeirinho Pedro;
+[nome];
 
-Leonilde Idalina Prates Ribeiro de Abreu;
+[nome];
 
-Leonor Gonçalves Leal Luzio;
+[nome];
 
-Leontina de Jesus Ferreira dos Santos;
+[nome];
 
-Lídia Isabel Costa Fonseca;
+[nome];
 
-Lúcia Maria de Matos Luís Rosa;
+[nome];
 
-Lúcia Marina S. Sant'ana Cardoso Correia Amaral;
+[nome];
 
-Luciana Maria da Conceição Silva Neto;
+[nome];
 
-Lucília Farinha Lopes;
+[nome];
 
-Lucília Maria Pacheco Diogo Alves;
+[nome];
 
-Lucinia Jesus Oleiro Redondo Rodrigues;
+[nome];
 
-Luís Alberto de Jesus Jacinto;
+[nome];
 
-Luís Manuel Esteves Amaral;
+[nome];
 
-Luís Manuel Guerreiro Vieira;
+[nome];
 
-Luís Miguel Henrique Teixeira Ferreira;
+[nome];
 
-Luísa Maria Agostinho Rosário Teixeira;
+[nome];
 
-Luísa Maria Honrado Fernandes Carvalho;
+[nome];
 
-Luísa Maria Nunes Lobo de Carvalho;
+[nome];
 
-Luísa Maria Rodrigues Caldeira da Costa;
+[nome];
 
-Lurdes Maria Pataco Durão de Sousa;
+[nome];
 
-Mafalda Dias Casquilho Monteiro;
+[nome];
 
-Mafalda Sofia Lopes Gonçalves;
+[nome];
 
-Manuel António Gonçalves Barroso Rodrigues;
+[nome];
 
-Manuela Maria Rodrigues Correia;
+[nome];
 
-Márcia Andreia Arvelos Caneca Monteiro da Silva;
+[nome];
 
-Márcia Maria Gomes Pires;
+[nome];
 
-Margarida Alexandra Ferreira Guerreiro;
+[nome];
 
-Margarida Henriques Santo;
+[nome];
 
-Maria Adelaide Afonso Batista Horta;
+[nome];
 
-Maria Adelaide Coelho Santos Fernandes;
+[nome];
 
-Maria Adelina Conceição Marques Pereira;
+[nome];
 
-Maria Adília Santos Ferreira Cidade;
+[nome];
 
-Maria Aldora Pulga Pereira Bernardo;
+[nome];
 
-Maria Alice Almeida Marques Valente;
+[nome];
 
-Maria Alice Nunes Cardoso Farinha Tereso;
+[nome];
 
-Maria Amália Pereira Almeida Condeço;
+[nome];
 
-Maria Amélia Caroço Rodrigues Pires;
+[nome];
 
-Maria Angélica Garrido Duarte Pereira;
+[nome];
 
-Maria Aparecida Cabral;
+[nome];
 
-Maria Assunção Soares Branquinho Ribeiro;
+[nome];
 
-Maria Augusta Roma Nogueira M. Carvalho;
+[nome];
 
-Maria Augusta Sousa Freitas Fonseca;
+[nome];
 
-Maria Augusta Vargas Caetano S. Agostinho;
+[nome];
 
-Maria Carminda Barata Lopes Esteves;
+[nome];
 
-Maria Carmo Morgado de Brito;
+[nome];
 
-Maria Carmo Silva Marques Escobar;
+[nome];
 
-Maria Cecília S. R. Freitas Caldas;
+[nome];
 
-Maria Celeste da Silva Pereira Santos;
+[nome];
 
-Maria Cidália da Silva Santos;
+[nome];
 
-Maria Conceição Almeida Correia Santos;
+[nome];
 
-Maria Cristina Rodrigues Gomes dos Santos;
+[nome];
 
-Maria da Conceição Barata Carvalho;
+[nome];
 
-Maria da Conceição Carvalho Gomes do Vale;
+[nome];
 
-Maria da Encarnação Oliveira R. Carvalho;
+[nome];
 
-Maria da Graça Lobato dos Santos Paulo;
+[nome];
 
-Maria da Graça Machado Rodrigues Mateus;
+[nome];
 
-Maria de Fátima Lourenço Augusto;
+[nome];
 
-Maria de Fátima Pires Rodrigues;
+[nome];
 
-Maria de Jesus Simões Castro Reis;
+[nome];
 
-Maria de Lurdes Duarte Ferreira;
+[nome];
 
-Maria de Lurdes Gaspar dos Santos;
+[nome];
 
-Maria de Lurdes Meres Lopes;
+[nome];
 
-Maria de Lurdes Neto Neves Pereira;
+[nome];
 
-Maria de Lurdes Ribeiro Cardoso;
+[nome];
 
-Maria do Carmo Celeste Carneiro Teixeira;
+[nome];
 
-Maria do Nascimento Pires Marques;
+[nome];
 
-Maria do Rosário dos Reis;
+[nome];
 
-Maria dos Anjos Afonso André Ribeiro;
+[nome];
 
-Maria dos Anjos Pereira Marques Matos;
+[nome];
 
-Maria Edite Francisco da Costa;
+[nome];
 
-Maria Elisabete Campos da Silva Cunha;
+[nome];
 
-Maria Elisabete Marques Machado;
+[nome];
 
-Maria Elisabete Rosário Gomes Ramos;
+[nome];
 
-Maria Emília Cruz dos Santos;
+[nome];
 
-Maria Emília Gaspar Gorjão Oliveira;
+[nome];
 
-Maria Encarnação Ramos Martins;
+[nome];
 
-Maria Ernestina Silva dos Santos Rosa;
+[nome];
 
-Maria Etelvina Lourenço Alves Marques;
+[nome];
 
-Maria Fátima Batista Oliveira Domingos;
+[nome];
 
-Maria Fátima Costa Fernandes Barbosa;
+[nome];
 
-Maria Fátima da Silva Salgueiro;
+[nome];
 
-Maria Fátima Ferreira Anastácio;
+[nome];
 
-Maria Fátima Gonçalves Teixeira Mendes;
+[nome];
 
-Maria Fátima Júlio Lopes;
+[nome];
 
-Maria Fátima Lopes Ferreira Matos Costa;
+[nome];
 
-Maria Fátima Martins Amaro;
+[nome];
 
-Maria Fernanda Almeida Aldeia Marques;
+[nome];
 
-Maria Fernanda Brito Pedreira Carvalho Matias;
+[nome];
 
-Maria Fernanda de Matos Martins Busca;
+[nome];
 
-Maria Fernanda Marques Gomes Reis;
+[nome];
 
-Maria Fernanda Neves Patacas Ribolhos;
+[nome];
 
-Maria Fernanda Rodrigues da Silva;
+[nome];
 
-Maria Fernanda Soares Figueiredo Ramos;
+[nome];
 
-Maria Filomena Barros Teixeira Lavrador;
+[nome];
 
-Maria Filomena Carmo Santos Rodrigues;
+[nome];
 
-Maria Filomena Fernandes Moutinho Castanheira;
+[nome];
 
-Maria Filomena Sousa;
+[nome];
 
-Maria Goreti Moreira Teixeira Garcia;
+[nome];
 
-Maria Graça Gomes Miranda Brás Alcobia;
+[nome];
 
-Maria Guiomar Martins Manso Coelho;
+[nome];
 
-Maria Helena Bento Marques de Sousa;
+[nome];
 
-Maria Helena Dias Pereira Fernandes;
+[nome];
 
-Maria Helena Marçal Francisco Nunes;
+[nome];
 
-Maria Helena Marques Costa Teixeira;
+[nome];
 
-Maria Helena Martins da Silva;
+[nome];
 
-Maria Helena Silva Lamas Rodrigues;
+[nome];
 
-Maria Helena Silva Martins Teixeira;
+[nome];
 
-Maria Helena Soares das Neves;
+[nome];
 
-Maria Hortense Sobral Meneses Tomé;
+[nome];
 
-Maria Idalina Amorim Pereira Matos;
+[nome];
 
-Maria Idalina Marques Amrao dos Santos;
+[nome];
 
-Maria Isabel Fernandes Mariz;
+[nome];
 
-Maria Isabel Gonçalves Dias;
+[nome];
 
-Maria Isabel Guimarães Gradil;
+[nome];
 
-Maria Isabel Machado Lourenço Rijo;
+[nome];
 
-Maria Isabel Rodrigues Borges Pargana;
+[nome];
 
-Maria Isabel Silva Soares;
+[nome];
 
-Maria Ivone Sobral Padilha Pinheiro;
+[nome];
 
-Maria Jesus Paula Santos Tavares;
+[nome];
 
-Maria João dos Santos Águia Torres;
+[nome];
 
-Maria João Leitão Carmona Figueiredo;
+[nome];
 
-Maria João Luís Fazendas;
+[nome];
 
-Maria João Pinto Viana;
+[nome];
 
-Maria João Santos Guedes Figueiredo;
+[nome];
 
-Maria Joaquina Ramos Silveiro Leitão;
+[nome];
 
-Maria José Costa Silva Geraldes Brasil;
+[nome];
 
-Maria José de Oliveira Inácio;
+[nome];
 
-Maria José Harrigton Pires;
+[nome];
 
-Maria José Jesus Soares Dias;
+[nome];
 
-Maria Judite Jesus Santos;
+[nome];
 
-Maria Lourdes Queiroz Barbosa Rodrigues;
+[nome];
 
-Maria Luísa Gil Monteiro;
+[nome];
 
-Maria Luísa Lapa de Almeida Fernandes;
+[nome];
 
-Maria Luísa Louro São Pedro;
+[nome];
 
-Maria Luísa Ribeiro Pereira de Matos;
+[nome];
 
-Maria Lurdes Cerdeira Pereira Serra;
+[nome];
 
-Maria Lurdes Pereira Figueiredo;
+[nome];
 
-Maria Lurdes Rodrigues Antunes Gouveia;
+[nome];
 
-Maria Lurdes Simões Davide;
+[nome];
 
-Maria Madalena Mendes Gonçalves Caneira;
+[nome];
 
-Maria Madalena Pinto Catalino;
+[nome];
 
-Maria Manuela do Carmo Mendes Borrego;
+[nome];
 
-Maria Manuela Magalhães dos Santos Pereira;
+[nome];
 
-Maria Manuela Neves Duarte Reis;
+[nome];
 
-Maria Manuela Piedade Duarte de Oliveira;
+[nome];
 
-Maria Manuela Santos Joaquim Tavares;
+[nome];
 
-Maria Margarida Gomes da Silva;
+[nome];
 
-Maria Natália Martins Gaspar Pires;
+[nome];
 
-Maria Odete Mendes Rodrigues dos Santos;
+[nome];
 
-Maria Olinda Rodrigues Henriques Martinho;
+[nome];
 
-Maria Otília P. Pinto Mosteias Mirão;
+[nome];
 
-Maria Palmira da Silva Pereira Anino;
+[nome];
 
-Maria Paula Freitas Figueiredo Neves;
+[nome];
 
-Maria Rosa dos Santos Jacinto Russo;
+[nome];
 
-Maria Teresa Correia Tavares Silva;
+[nome];
 
-Maria Teresa Sequeira;
+[nome];
 
-Maria Vitória Lopes Primo Ganito;
+[nome];
 
-Mariana Elisa P. N. Bilau Rosado Estalagem;
+[nome];
 
-Marina Jesus Cristeta Almeida;
+[nome];
 
-Marisa Cláudia Ferreira Vieira;
+[nome];
 
-Marta Sofia Ribeiro Cargaleiro Tavares;
+[nome];
 
-Marta Elisabete Antunes Duarte;
+[nome];
 
-Marta Isabel Teixeira Oliveira;
+[nome];
 
-Marta Sofia da Silva Mendes Gabriel;
+[nome];
 
-Miacaela Josefa Valente Cardoso;
+[nome];
 
-Milita Lumen Sarto Socorro Milheiro Henriques;
+[nome];
 
-Monica Del Pilar Chavez Mestanza;
+[nome];
 
-Mónica Patrícia Castanheira Costa;
+[nome];
 
-Natália da Silva Freitas;
+[nome];
 
-Natália Maria Gomes Silva Mendes;
+[nome];
 
-Natalina Maria Lapa Rosado;
+[nome];
 
-Natércia Maria Figueiredo de Alves Santos;
+[nome];
 
-Natércia Maria Saldanha Almada;
+[nome];
 
-Nazaré Andrade Clarinha;
+[nome];
 
-Nelma Maria Santos Teixeira de Carvalho Alves;
+[nome];
 
-Nuno Miguel da Silva Pinto;
+[nome];
 
-Odete Fernandes Ribeiro Valério Borges;
+[nome];
 
-Ofélia Maria Ferreira Pinto Magalhães;
+[nome];
 
-Ofélia Maria Rosário Jesus;
+[nome];
 
-Olga Maria Gastalho Almeida Silva Rebelo;
+[nome];
 
-Palmira da Conceição Grilo M. Moreira;
+[nome];
 
-Palmira Pires Fernandes Polho;
+[nome];
 
-Patrícia Carla dos Santos M. Marcelino;
+[nome];
 
-Patrícia de Fátima Sande Gaimota;
+[nome];
 
-Patrícia Maria Palma Barreto;
+[nome];
 
-Patrícia Maria Teixeira Barroso;
+[nome];
 
-Patrícia Sofia da Luz Guerreiro Vieira;
+[nome];
 
-Paula Cristina Agapito A. Freitas Silva;
+[nome];
 
-Paula Cristina Agostinho do Rosário dos Anjos;
+[nome];
 
-Paula Cristina Almeida Moreira da Horta Caldas;
+[nome];
 
-Paula Cristina dos Santos Lopes de Jesus Coelho da Silva;
+[nome];
 
-Paula Cristina Fernandes Ruivo Antunes;
+[nome];
 
-Paula Cristina Henriqueta de Magalhães Sequeira;
+[nome];
 
-Paula Cristina Pereira Gonçalves Rodrigues;
+[nome];
 
-Paula Cristina Ribeiro Paulo Santos;
+[nome];
 
-Paula Cristina Silveira Fernandes;
+[nome];
 
-Paula Maria Ferreira Marcelino;
+[nome];
 
-Paula Maria Filipe Amaro Leitão;
+[nome];
 
-Paula Maria Ribeiro Mendes;
+[nome];
 
-Paula Renata Machado Simões de Sousa Reis;
+[nome];
 
-Paula Susana Antunes Ferreira;
+[nome];
 
-Paulo Alexandre Santos Pereira;
+[nome];
 
-Paulo Emanuel Coelho Silva H. Serrano;
+[nome];
 
-Pedro Rui da Conceição Fernandes;
+[nome];
 
-Perpétua Henriqueta Prazeres Galveia;
+[nome];
 
-Preciosa Gonçalves da Silva Marques;
+[nome];
 
-Raquel dos Santos Antunes;
+[nome];
 
-Ricardo Fernando de Araújo Gaspar;
+[nome];
 
-Rita Alexandra Antunes Moura Reis;
+[nome];
 
-Rita Filipa de Sousa Barbosa;
+[nome];
 
-Rodolfo David Ferreira Cruz;
+[nome];
 
-Rosa Maria Costa Cristelo Fernandes;
+[nome];
 
-Rosa Maria de Jesus Fonseca;
+[nome];
 
-Rosa Maria Lourenço Gonçalves e Silva;
+[nome];
 
-Rosa Maria Oliveira Magalhães Fraústo;
+[nome];
 
-Rosa Maria Ribeiro Rego Lopes;
+[nome];
 
-Rui Manuel Silva Palhinhas;
+[nome];
 
-Rui Miguel Marques Costa Cabral;
+[nome];
 
-Rute Maria Creio Policarpo Braz;
+[nome];
 
-Samanta Rute Caires Ferreira;
+[nome];
 
-Sandra Cristina Afonso Alves Fernandes;
+[nome];
 
-Sandra Inês França Mesquita Março;
+[nome];
 
-Sandra Isabel Brito Martins;
+[nome];
 
-Sandra Maria Gonçalves Henriques;
+[nome];
 
-Sara Alexandra Rodrigues Quintas;
+[nome];
 
-Sara Maria Fernandes Abreu;
+[nome];
 
-Sara Patrícia Gomes Trindade;
+[nome];
 
-Sara Raquel dos Santos Ferreira;
+[nome];
 
-Sarita Haider Daude;
+[nome];
 
-Sílvia Alexandra dos Santos Gonçalves Rodrigues;
+[nome];
 
-Sofia Alexandra Clara Lopes Lourenço;
+[nome];
 
-Sofia Alexandra da Silva Miranda Gaspar;
+[nome];
 
-Sofia Alexandra Prudêncio dos Santos Mateus;
+[nome];
 
-Solange Cristina dos Santos Parente;
+[nome];
 
-Sónia Cristina Caeiro da Silva Ferreira;
+[nome];
 
-Sónia Cristina Dias de Castro;
+[nome];
 
-Sónia Cristina Dias dos Santos Francisco;
+[nome];
 
-Sónia Cristina Salgueiro da Silva Vicente;
+[nome];
 
-Sónia Cristina Silva Salvado;
+[nome];
 
-Sónia dos Anjos Vital;
+[nome];
 
-Sónia Margarida Pinto Gomes Vicente;
+[nome];
 
-Sónia Maria Gomes;
+[nome];
 
-Soraia Maria da Silva Pereira;
+[nome];
 
-Susana da Conceição Luís Fazendas;
+[nome];
 
-Susana Maria das Neves Pouseiro Ferraz;
+[nome];
 
-Tânia Alexandra Godinho Lopes;
+[nome];
 
-Tânia Patrícia Ribeiro Nogueira;
+[nome];
 
-Tânia Raquel Santos Pereira;
+[nome];
 
-Tatiana Matos Ribeiro;
+[nome];
 
-Telmo Rafael Simões Ferreira;
+[nome];
 
-Teresa de Jesus Capelo Caroço;
+[nome];
 
-Teresa Maria Duarte dos Santos;
+[nome];
 
-Teresa Maria Fernandes Santana;
+[nome];
 
-Teresa Maria Machado Lourenço Mendes;
+[nome];
 
-Teresa Mariano Dias Pederneira;
+[nome];
 
-Teresa Marina Oliveira Ramalho Santos Francisco;
+[nome];
 
-Teresa Martins Correia Jerónimo;
+[nome];
 
-Teresa Pereira Marques;
+[nome];
 
-Tiago Pereira Fernandes;
+[nome];
 
-Valentim José Moura Soares;
+[nome];
 
-Vanda Alves de Magalhães;
+[nome];
 
-Vanessa Alexandra da Silva Vieira;
+[nome];
 
-Vânia Alexandra Ribeiro Mendes Maio;
+[nome];
 
-Vera Lúcia Cabaço Moreira;
+[nome];
 
-Vera Sofia Ribeiro Gomes;
+[nome];
 
-Virgínia Maria Cravid D Oliveira André;
+[nome] D [nome];
 
-Virgínia Maria Lopes Madeira;
+[nome];
 
-Zélia Luísa Pinto Vinagre Campos;
+[nome];
 
-Zélia Maria Barroso Botelho Balula;
+[nome];
 
-Zélia Maria de Freitas Areias Alves.
+[nome].
 
 Divisão de Projetos Educativos, Igualdade e Cidadania:
 
-Ana Isabel Frade Soares;
+[nome];
 
-Ana Isabel Martins Gonçalves Afonso Figueira Atabão;
+[nome];
 
-Ana Margarida Figueiredo Passos Ramos;
+[nome];
 
-Ana Paula Rodrigues da Silva;
+[nome];
 
-Ana Rita Figueira António;
+[nome];
 
-Anabela Maria Lopes Louro;
+[nome];
 
-António Luís Figueira Atabão;
+[nome];
 
-Arminda de Jesus Bento Marçal;
+[nome];
 
-Bruno Miguel de Castro Pinto Alves Inglês;
+[nome];
 
-Carla Marisa de Jesus Marques Teixeira;
+[nome];
 
-Célia de Fátima Croca de Sousa Antunes;
+[nome];
 
-Cláudia Patrícia Lázaro Ramos Tinoca;
+[nome];
 
-Daniel Gonçalves Marquez;
+[nome];
 
-Evelina Marques;
+[nome];
 
-Fernanda Maria Pina da Costa Ramos;
+[nome];
 
-Helena Maria Pires Monteiro;
+[nome];
 
-Joana Rita Serrano Nunes Rebelo;
+[nome];
 
-Jorge Manuel Resende Mouta;
+[nome];
 
-Lúcia Raquel Prior dos Santos;
+[nome];
 
-Luís Machado Cortêz Pinto;
+[nome];
 
-Magda Isabel Borges Simões;
+[nome];
 
-Margarida Maria Carreiro de Castro Lopes;
+[nome];
 
-Maria Alice Pereira de Almeida Carvalho;
+[nome];
 
-Maria de Fátima da Cruz Simões Estêvão;
+[nome];
 
-Maria Deolinda Mota da Conceição;
+[nome];
 
-Maria do Céu Ramos Gonçalves;
+[nome];
 
-Maria Dolores Garcia Faustino de Almeida;
+[nome];
 
-Maria Dulce Simões Messias;
+[nome];
 
-Maria Helena Almeida Grou Catarino;
+[nome];
 
-Maria Júlia Fernandes da Quinta Lourenço;
+[nome];
 
-Maria Leonor de Carvalho Rey Barbosa Peixoto;
+[nome];
 
-Maria Madalena Rodrigues Valente Cristóvão;
+[nome];
 
-Maria Manuel da Costa Martiniano Tavares Dias;
+[nome];
 
-Maria Manuela Fernandes Graça da Rosa;
+[nome];
 
-Maria Sara Caseiro dos Santos Teixeira;
+[nome];
 
-Mónica Isabel da Silva Rebelo;
+[nome];
 
-Patrícia Alexandra Antunes Gomes;
+[nome];
 
-Patrícia Alexandra dos Santos de Almeida Nogueira;
+[nome];
 
-Patrícia Carla Pedroso dos Santos Cruz;
+[nome];
 
-Patrícia Isabel Novais Silva;
+[nome];
 
-Patrícia Susana da Costa Folgado;
+[nome];
 
-Paula Cristina Carona Laranjeira;
+[nome];
 
-Paula Cristina dos Santos Costa;
+[nome];
 
-Paulo Jorge Domingos Rainha;
+[nome];
 
-Paulo José Coimbra Fernandes;
+[nome];
 
-Rita Dias Rodrigues Cabaço;
+[nome];
 
-Rosa Alexandra Machado dos Santos Silva Ferreira;
+[nome];
 
-Rute Sofia Cruz Brito Roque Marques;
+[nome];
 
-Sandra Cristina Martins da Silva Vicente Gonçalves;
+[nome];
 
-Sandra Maria Amaral Coutinho Alves;
+[nome];
 
-Sandra Maria Filipe;
+[nome];
 
-Sandra Marisa Cavaleiro Leocádio Zanini;
+[nome];
 
-Sandra Paula dos Santos Quintanilha;
+[nome];
 
-Sara Duarte da Cunha Lopes Brites Simão;
+[nome];
 
-Sílvia Maria Nunes Carreiras Pereira da Silva;
+[nome];
 
-Simone Maria Moreira de Carvalho;
+[nome];
 
-Sofia Pedroso Correia de Matos Boto;
+[nome];
 
-Sónia Alexandra Faustino Teles.
+[nome].
 
 Divisão de Coesão Social:
 
-Adelina Manuel Gomes Pereira Freire;
+[nome];
 
-Alice Mabilia dos Santos Silva;
+[nome];
 
-Ana Luísa Nunes Miranda Diniz;
+[nome];
 
-Ana Maria do Nascimento Gonçalves;
+[nome];
 
-Carla Maria Rodrigues Barra da Silva;
+[nome];
 
-Inês Martins de Barros dos Santos Fradique;
+[nome];
 
-Margarida Augusta Torrão Pão-Mole Simão;
+[nome];
 
-Maria Luísa da Silva Guerreiro Morgado;
+[nome];
 
-Maria Paula Belpho da Silva Lança;
+[nome];
 
-Mariana Carreiras Nobre Dias;
+[nome];
 
-Sandra Arguelles Pires Limão;
+[nome];
 
-Sandra Maria Paiva Pimenta Mendes Gordo.
+[nome].
 
 Gabinete de Saúde:
 
-Anabela Alves Pires;
+[nome];
 
-Carlos Manuel Leitão Valentim;
+[nome];
 
-Cristina Maria Franca Pedroso Saraiva;
+[nome];
 
-José Luís Dias Branco;
+[nome];
 
-Nelson da Silva do Nascimento;
+[nome];
 
-Pedro Aires de Cruz Vasconcelos Fernandes;
+[nome];
 
-Sandra Marília Cruz Veloso da Silva;
+[nome];
 
-Sandra Marina Pinto Antunes;
+[nome];
 
-Sofia Rubina Meneses Correia Gonçalves Fernandes.
+[nome].
 
 Departamento de Desporto, Cultura e Turismo:
 
 Divisão de Desenvolvimento Desportivo:
 
-Abdel Pires Sanha;
+[nome];
 
-Alexandre Teodoro Nunes Valente;
+[nome];
 
-Álvaro Jorge Silva Marujeiro;
+[nome];
 
-Ana Isabel Teixeira Lavrador;
+[nome];
 
-Ana Joana Ferreira Pacheco;
+[nome];
 
-Ana Luísa Cristão Marmelo da Luz;
+[nome];
 
-Ana Rita Rodrigues Borges;
+[nome];
 
-António Loureiro Marques;
+[nome];
 
-Artur Alexandre de Oliveira Rodrigues;
+[nome];
 
-Brigite Peixoto Diogo António;
+[nome];
 
-Bruno Alexandre Palma da Fonseca;
+[nome];
 
-Carla Alexandra Cruz de Sousa;
+[nome];
 
-Carla Isabel da Fonseca Rodrigues Gomes;
+[nome];
 
-Carla Patrícia Fazenda Correia da Silva;
+[nome];
 
-Carlos Alexandre Bargado Lerias;
+[nome];
 
-Carlos Manuel Ferreira Dinis;
+[nome];
 
-Carlos Manuel Gonçalves de Almeida Dias;
+[nome];
 
-Carlos Miguel Januário da Costa;
+[nome];
 
-Catarina Alexandra Cristovão da Silva Dâmaso;
+[nome];
 
-Catarina Beja Simões de Almeida;
+[nome];
 
-Catarina Filipa Antunes Tomé Joaquim;
+[nome];
 
-Cátia Marina Santos Cruz;
+[nome];
 
-Cláudia Filipe dos Santos Envia;
+[nome];
 
-Cláudia Helena Carvalhais Venido;
+[nome];
 
-Deolinda Pereira Palhim Neres;
+[nome];
 
-Diogo Fernandes Teixeira Martins;
+[nome];
 
-Diogo Frias Sampaio Amaral Piedade;
+[nome];
 
-Filipe Alexandre Alves Tibério;
+[nome];
 
-Ghenadie Plingau;
+[nome];
 
-Helena Maria de Jesus Pereira Cabeças Romualdo;
+[nome];
 
-Humberto Gil Rosa Batista;
+[nome];
 
-Inês da Silva Guimarães;
+[nome];
 
-Inês Gonçalves Ferreira;
+[nome];
 
-Inês Santiago dos Santos Silva;
+[nome];
 
-Isa de Carvalho Ferreira;
+[nome];
 
-Isabel da Assunção Mesquita Pontes;
+[nome];
 
-João Carlos Pires Cardiga;
+[nome];
 
-João Miguel Machado Martinho;
+[nome];
 
-José António Rodrigues Pinto;
+[nome];
 
-Laura de Almeida Faria;
+[nome];
 
-Leopoldina Maria de Magalhães;
+[nome];
 
-Lina Maria Lages da Cruz;
+[nome];
 
-Lyubov Vasylivna Balog;
+[nome];
 
-Mafalda Sofia Ribeiro Filipe;
+[nome];
 
-Manuel de Jesus Monteiro de Oliveira;
+[nome];
 
-Maria da Conceição Garcia Mangas;
+[nome];
 
-Maria Elisia Rodrigues Bastos Gomes;
+[nome];
 
-Maria Filomena Fidalgo Lopes Caetano;
+[nome];
 
-Maria Manuela Dias Rodrigues Correia;
+[nome];
 
-Maria Teresa Rodrigues Monteiro;
+[nome];
 
-Mário Rui Teotónio Domingues;
+[nome];
 
-Marlene Sofia Ascensão Tavares;
+[nome];
 
-Marlene Suse Carvalho Ferreira;
+[nome];
 
-Nelson Emanuel Ferreira Ramos;
+[nome];
 
-Nuno Alexandre Rodrigues Caldeirão Nunes Araújo;
+[nome];
 
-Nuno Filipe André Gaudêncio;
+[nome];
 
-Paula Alexandra Silva Amaro Pinto;
+[nome];
 
-Paula Maria Mendes Correia Rodrigues;
+[nome];
 
-Pedro Alexandre Santos Rodrigues;
+[nome];
 
-Pedro Miguel Morgado Lourenço;
+[nome];
 
-Ricardo Manuel Teixeira Afonso;
+[nome];
 
-Rita Mafalda Correia Miranda;
+[nome];
 
-Rui Miguel Chasso Casaleiro dos Santos;
+[nome];
 
-Sara Cristina Carvalho Matos Oliveira Costa;
+[nome];
 
-Sara Margarida Marques das Neves;
+[nome];
 
-Sérgio Jofre Fernandes dos Santos;
+[nome];
 
-Sofia Alexandra Marques das Neves;
+[nome];
 
-Sónia Filipa Rodrigues Correia;
+[nome];
 
-Susana Cristina Carvalheira Barroso;
+[nome];
 
-Susana Isabel Andrade Teixeira;
+[nome];
 
-Teresa de Castro Rodrigues da Fonseca Loios;
+[nome];
 
-Tiago Manuel Esteves Carvalho;
+[nome];
 
-Tiago Manuel Galhano;
+[nome];
 
-Valter Emanuel Teixeira Macedo;
+[nome];
 
-Vanessa Alexandra Borges Alfaiate.
+[nome].
 
 Divisão de Cultura e Turismo:
 
-Aldina da Conceição Araújo;
+[nome];
 
-Alexandra Margarida Cardoso Rebeca Vital;
+[nome];
 
-Ana Alexandra Oliveira Azevedo;
+[nome];
 
-Ana Cristina Encarnação Santos Leitão;
+[nome];
 
-Ana Cristina Ferreira Delgado de Oliveira;
+[nome];
 
-Ana Filipa Viegas Madeira Pereira;
+[nome];
 
-Ana Paula Alves dos Santos Silva;
+[nome];
 
-Ana Paula de Jesus Chagas Firmino;
+[nome];
 
-Andreia Cristina de Morais Carapinha;
+[nome];
 
-Andreia Sofia Silva Santos;
+[nome];
 
-Carla Catarina Cardoso Canhoto;
+[nome];
 
-Carlos Manuel Batista Amaral;
+[nome];
 
-Catarina Lourenço da Silva;
+[nome];
 
-Cecília de Lurdes Leal Velez;
+[nome];
 
-Cristina Maria Pontes Pereira;
+[nome];
 
-Edgar Luís Simões Valles;
+[nome];
 
-Elisabete Maria da Silva Cardoso Matos Lourenço;
+[nome];
 
-Estefânia António Macedo Correia;
+[nome];
 
-Fernando José Claudino Bexiga;
+[nome];
 
-Helena Fernanda Teixeira Morais do Nascimento Jardim;
+[nome];
 
-Helena Maria Rodrigues Francisco;
+[nome];
 
-Hermínio Manuel Janeiro Isidro;
+[nome];
 
-Isabel Maria Ferreira Fernandes Fonte;
+[nome];
 
-Isabel Maria Morais Teixeira;
+[nome];
 
-Isabel Maria Nunes Correia da Silva dos Santos;
+[nome];
 
-João Carlos Gonçalves Neves;
+[nome];
 
-João Manuel Gonçalves da Silva;
+[nome];
 
-João Paulo dos Santos Rego Oliveira Fresco;
+[nome];
 
-Joaquim Francisco Santos Morais;
+[nome];
 
-José Carlos Soeiro Moreira;
+[nome];
 
-José Manuel Trindade Manecas;
+[nome];
 
-Judite Maria Barreira de Araújo Páscoa;
+[nome];
 
-Júlio Cessar Nogueira;
+[nome];
 
-Ludwig August Solano Massano Reiche;
+[nome];
 
-Luís Miguel das Neves Caetano;
+[nome];
 
-Maria Adelaide Palma Florindo Pinto;
+[nome];
 
-Maria Clara Domingues de Jesus Ziebell;
+[nome];
 
-Maria Dilar Saiote Pelica;
+[nome];
 
-Maria do Rosário Pinheiro Dias Caixa;
+[nome];
 
-Maria Fernanda Patrocínio Moroso;
+[nome];
 
-Maria Filomena da Conceição Viegas Sousa;
+[nome];
 
-Maria Isabel Geraldo de Almeida Vieira Carolo;
+[nome];
 
-Maria João Magro Conceição Martins Fonseca Augusto;
+[nome];
 
-Maria Manuela Dias dos Santos Henriques;
+[nome];
 
-Maria Manuela Ribeiro Carvalho;
+[nome];
 
-Maria Margarida da Silva Martins Carvalho;
+[nome];
 
-Maria Natércia Gonzalez da Silva Costa;
+[nome];
 
-Marina dos Santos Mendes Barata;
+[nome];
 
-Miguel Sousa Ferreira;
+[nome];
 
-Nídia Alexandra Loureiro Soares;
+[nome];
 
-Olga Maria Sousa Teixeira;
+[nome];
 
-Ricardo Miguel Andrade Maneta;
+[nome];
 
-Ricardo Paulo Mina Curiao Fontoura;
+[nome];
 
-Rita Ferreira Machado Dray;
+[nome];
 
-Rita Isabel Monteiro Jerónimo da Silva;
+[nome];
 
-Sandra Cristina Tomé;
+[nome];
 
-Sara Alexandra Costa Joaquim;
+[nome];
 
-Sara Cristina Fernandes Pequenao Silva;
+[nome];
 
-Sofia Alexandra Lopes de Almeida Silva Antunes;
+[nome];
 
-Sónia Patrícia da Silva Mendes Justino;
+[nome];
 
-Susana Cristina Rijo Nunes Bernardo;
+[nome];
 
-Susana Margarida dos Santos Silvestre;
+[nome];
 
-Vera Alexandra Guerreiro de Almeida.
+[nome].
 
 Gabinete de Juventude:
 
-Ana Rita do Vale Rebelo;
+[nome];
 
-António Manuel Guindeira Gomes;
+[nome];
 
-Carla Luísa Cardoso Pereira;
+[nome];
 
-Cláudia Maria Nogueira Nunes;
+[nome];
 
-Cláudia Sofia Tomás Bernardo;
+[nome];
 
-Filomena da Conceição Gonçalves Alves Costa;
+[nome];
 
-Graça Maria Esteves Moura Alves;
+[nome];
 
-Guida Maria Morais Uvaldo Salgueiro;
+[nome];
 
-Maria Isabel de Sousa Bandeira Jorge;
+[nome];
 
-Paula Cristina Varandas Rebelo;
+[nome];
 
-Tânia Cristina de Almeida Tomé Milheiro.
+[nome].
 
 Gabinete de Apoio à Presidência:
 
-Ana Susana Oliveira dos Santos;
+[nome];
 
-Angelina Maria Pereira;
+[nome];
 
-Carla Alexandra Lopes Silva Duarte;
+[nome];
 
-Carla Cristina Quintas Rico Ferreira Rosinhas;
+[nome];
 
-Duarte Nuno Domingues Esteves Miguel Tavares;
+[nome];
 
-Helder Fernando do Nascimento de Almeida;
+[nome];
 
-Isabel Vinagreiro da Silva;
+[nome];
 
-Luís Fernando Patrocínio da Silva;
+[nome];
 
-Maria Celeste Frade Messias Jordão;
+[nome];
 
-Maria de Fátima Monteiro de Carvalho;
+[nome];
 
-Nuno Filipe de Sousa Abrantes Gomes;
+[nome];
 
-Rui Pedro da Silva Viegas Dias Serôdio;
+[nome];
 
-Susana Maria Anacleto Gonçalves Duarte.
+[nome].
 
 Gabinete de Apoio à Vereação:
 
-Ana Catarina Azevedo Rodrigues;
+[nome];
 
-Ana Isabel Cosme Gomes;
+[nome];
 
-Anabela Gordicho da Costa;
+[nome];
 
-Cândida Isabel Adelino Lopes;
+[nome];
 
-Carina da Cruz Simões Marques;
+[nome];
 
-Carla Cristina Fernandes da Silva;
+[nome];
 
-Carla Sofia Pardelhas Marta;
+[nome];
 
-Carlos Manuel Barreto José;
+[nome];
 
-Carlos Manuel Freixo Tomás;
+[nome];
 
-Clara Sofia Nunes Nogueira Fraguas;
+[nome];
 
-Coralina Vicoso da Conceição Afonso Rodrigues;
+[nome];
 
-Cristina Alves da Cruz Carrondo;
+[nome];
 
-Cristina de Fátima da Silva Soares Ribeiro Pedro;
+[nome];
 
-Esmeralda Valério Madeira;
+[nome];
 
-Isabel Regina de Brito Cerqueira Alves Guerreiro;
+[nome];
 
-João Carlos Ferreira Morais;
+[nome];
 
-João Manuel Cardoso Alcobia;
+[nome];
 
-Lídia Maria Ferreira Louro Francisco;
+[nome];
 
-Lígia Maria Ferreira dos Santos Couchinho;
+[nome];
 
-Liliana Alves de Lemos Marques Pires Deus Alves;
+[nome];
 
-Luís Miguel da Silva e Sousa Martins;
+[nome];
 
-Marco Paulo Lemos Pina;
+[nome];
 
-Maria Aurora Parreira Peres da Fonseca;
+[nome];
 
-Maria de Lurdes Paulino Tomás Castanheira;
+[nome];
 
-Maria Margarida Santos de Freitas;
+[nome];
 
-Maria Teresa Fonseca Reis;
+[nome];
 
-Mónica Alexandra Mota Ribeiro;
+[nome];
 
-Olga Maria Vieira da Cunha Taborda;
+[nome];
 
-Paula Alexandra Andrade de Jesus Henriques;
+[nome];
 
-Paula Cristina Sebastião Ramos Freitas;
+[nome];
 
-Rosa Maria da Silva Videira;
+[nome];
 
-Rui Miguel da Costa Barata;
+[nome];
 
-Sandra Cristina de Sequeiros Pereira;
+[nome];
 
-Sandra Cristina Fernandes de Almeida;
+[nome];
 
-Vítor José Antunes Pinheiro.
+[nome].
 
 Serviço Municipal de Proteção Civil:
 
-Andreia Filipa Martins Diniz;
+[nome];
 
-Carlos Luís de Carvalho Cardoso;
+[nome];
 
-Fátima Maria da Silva Oliveira;
+[nome];
 
-Fernando Manuel Rebelo Luís Moraes;
+[nome];
 
-Jorge Miguel Moreira Andrade;
+[nome];
 
-Luís Manuel Oliveira Gomes Costa;
+[nome];
 
-Paulo Jorge Teixeira Barata;
+[nome];
 
-Paulo Sérgio Ribeiro Tavares;
+[nome];
 
-Rui Batista Marques;
+[nome];
 
-Rute Madalena Teixeira dos Santos Ribeiro.
+[nome].
 
 Serviço de Veterinária Municipal:
 
-Ana Isabel Gomes Rufino;
+[nome];
 
-Ana Sofia Ramalhete da Silva Afonso Pires;
+[nome];
 
-António Jorge Araújo;
+[nome];
 
-Carla Cristina Guilherme Gonçalves;
+[nome];
 
-Carla Diva Ribeiro Trigo;
+[nome];
 
-Carlos Manuel Cunha Dias;
+[nome];
 
-José Luís Soares Bento;
+[nome];
 
-Marco Gonçalves Marquez;
+[nome];
 
-Maria Helena Mota André;
+[nome];
 
-Maria João Costa Batista Nabais;
+[nome];
 
-Rosa Maria Mascoto Teixeira;
+[nome];
 
-Tânia Cristina da Silva Morais.
+[nome].
 
 Gabinete de Comunicação, Relações Públicas e Protocolo:
 
-Aida Maria Rodrigues Gerardo;
+[nome];
 
-Ana Cristina Becquart Mota Monteiro;
+[nome];
 
-Ana Sofia Alexandre de Moura Fernandes Mourão;
+[nome];
 
-Anabela Pereira Miguel dos Santos;
+[nome];
 
-Carla Alexandra Braz Martins;
+[nome];
 
-Célia de Jesus Calado Passinhas;
+[nome];
 
-Cristina Maria Costa Pereira Tato Marinho;
+[nome];
 
-Eduardo José Carlos Almeida de Sousa;
+[nome];
 
-Fátima de Jesus Lamas Martins;
+[nome];
 
-Helena Margarida Silvério de Andrade;
+[nome];
 
-João Carlos Saragoça da Silva;
+[nome];
 
-João Manuel Monteiro Freches;
+[nome];
 
-Liliana Saraiva Gabriel Gomes;
+[nome];
 
-Luís Manuel Alves Simão;
+[nome];
 
-Marta Alice da Silva Parreira Pinto Ferreira Alves;
+[nome];
 
-Marta Sofia Ferreira Alves Coutinho;
+[nome];
 
-Nuno José Campos Simões Luís;
+[nome];
 
-Nuno Miguel Batista Moreira;
+[nome];
 
-Patrícia Alexandra Simões Martins;
+[nome];
 
-Patrícia Isabel de Faria Franchi;
+[nome];
 
-Paula Silva Brito Mestre Costa;
+[nome];
 
-Pedro Alexandre Alves Peres;
+[nome];
 
-Saida da Luz Lopes Malato;
+[nome];
 
-Sandra Filipa Inácio Pedro;
+[nome];
 
-Sónia Maria Filipe dos Santos Envia;
+[nome];
 
-Vanessa Alexandra da Fonseca Neg-Kuan;
+[nome];
 
-Vera Sílvia Nogueira Mendes Veloso.
+[nome].
 
 Gabinete de Planeamento Estratégico e Projetos Especiais:
 
-Ana Rita Mendes dos Santos Cardoso Rosado;
+[nome];
 
-Anabela Rodrigues Mota Capitão;
+[nome];
 
-Bruno Miguel Ferreira Cabaço;
+[nome];
 
-Carlos António Jesus dos Santos;
+[nome];
 
-Catarina Barbara Pereira Figueiredo de Abreu;
+[nome];
 
-Marco Alexandre Silvério Moreira;
+[nome];
 
-Maria da Graça da Silva Mourão Serra;
+[nome];
 
-Maria Eugénia Nunes Rodrigues Lobo;
+[nome];
 
-Mário José Cessar Cantinho;
+[nome];
 
-Nelson Manuel Malcata Simões;
+[nome];
 
-Paula Alexandra da Silva Ganchinho Batista;
+[nome];
 
-Paula Cristina Gonçalves Correia;
+[nome];
 
-Rita Nunes Esteves Tavares de Moura;
+[nome];
 
-Sílvia Marina Sintrão de Carvalho Prudêncio;
+[nome];
 
-Susana Maria de Veiga Nunes Loureiro;
+[nome];
 
-Teresa Cristina Duarte do Rego.
+[nome].
 
 Gabinete de Tecnologia, Informação e Conhecimento:
 
-Ana Alexandra Seixas Patrício;
+[nome];
 
-Bruno António do Nascimento Ribeiro;
+[nome];
 
-Carlos Jorge Lopes Pires;
+[nome];
 
-Hugo Alexandre Moreira Lopes Diogo Caroço;
+[nome];
 
-Maria Alice da Fonseca Ferraz de Oliveira Pacheco;
+[nome];
 
-Maria João Neves Mousinho;
+[nome];
 
-Paulo Cessar Prata Teixeira;
+[nome];
 
-Sérgio Alexandre de Oliveira Franco Marcelino;
+[nome];
 
-Sérgio Miguel Mendes Rosa;
+[nome];
 
-Vítor Sérgio Oliveira Tomaz dos Santos;
+[nome];
 
 20 de setembro de 2018. - O Presidente da Câmara, Hugo Martins.
 

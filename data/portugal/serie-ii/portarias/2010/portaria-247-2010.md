@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:965992:por
 title: Portaria n.º 247/2010
 short_title: null
-summary: Nomeação do MAJ TODCI Mário José Fernandes Cavaco para o cargo AGK O1M 0490 Surveillance Controller na NAEWF&CF E3
-  A Component em Geilenkirchen, Alemanha
+summary: Nomeação do [nome] para o cargo AGK O1M 0490 Surveillance Controller na NAEWF&CF E3 A Component em Geilenkirchen,
+  Alemanha
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Manda o Governo, pelo Ministro de Estado e dos Negócios Estrangeiros e pelo Ministro da Defesa Nacional, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos do artigo 1.º, n.º 3, alínea a) e do artigo 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março:
 
-1 - Exonerar o MAJ TODCI 045204-B, Vítor Manuel Coelho Marques, do cargo AGK O1M 0490 Surveillance Controller na NAEWF&CF E3A Component em Geilenkirchen, Alemanha, para o qual foi nomeado pela portaria n.º 310/2005, de 4 de Março, publicada na 2.ª série do Diário da República, n.º 54, de 17 de Março de 2005, com efeitos a partir de 1 de Março de 2008.
+1 - Exonerar o MAJ TODCI [número], [nome], do cargo AGK O1M 0490 Surveillance Controller na NAEWF&CF E3A Component em Geilenkirchen, Alemanha, para o qual foi nomeado pela portaria n.º 310/2005, de 4 de Março, publicada na 2.ª série do Diário da República, n.º 54, de 17 de Março de 2005, com efeitos a partir de 1 de Março de 2008.
 
-2 - Nomear o MAJ TODCI 043563-F Mário José Fernandes Cavaco para o cargo AGK O1M 0490 Surveillance Controller na NAEWF&CF E3A Component em Geilenkirchen, Alemanha, com efeitos a partir de 1 de Maio de 2008.
+2 - Nomear o MAJ TODCI [número] [nome] para o cargo AGK O1M 0490 Surveillance Controller na NAEWF&CF E3A Component em Geilenkirchen, Alemanha, com efeitos a partir de 1 de Maio de 2008.
 
 17 de Março de 2010. - O Ministro de Estado e dos Negócios Estrangeiros, Luís Filipe Marques Amado. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

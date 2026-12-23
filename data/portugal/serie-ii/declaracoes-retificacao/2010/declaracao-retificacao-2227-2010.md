@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,35 +90,35 @@ Por ter sido publicado com inexactidão o aviso n.º 21540/2010, no Diário da R
 
 «Composição do Júri:
 
-Presidente - Telmo Eduardo da Costa Marreiros Soares (director).
+Presidente - [nome] (director).
 
 Vogais efectivos:
 
-Ana Maria do Nascimento da Silva Candeias (subdirectora), que substituirá o presidente nas suas faltas e impedimentos.
+[nome] (subdirectora), que substituirá o presidente nas suas faltas e impedimentos.
 
-Rosa Maria Laranjeira Frieza (coordenadora de pessoal operacional).
+[nome] (coordenadora de pessoal operacional).
 
 Vogais suplentes:
 
-Mário Augusto de Sousa Nogueira (adjunto de direcção).
+[nome] (adjunto de direcção).
 
-Maria Raquel de Oliveira Soares dos Santos (adjunta de direcção).»
+[nome] (adjunta de direcção).»
 
 deve ler-se:
 
-«Presidente - Ana Maria do Nascimento da Silva Candeias (subdirectora).
+«Presidente - [nome] (subdirectora).
 
 Vogais efectivos:
 
-Mário Augusto de Sousa Camacho Nogueira (adjunto de direcção), que substituirá o presidente nas suas faltas e impedimentos.
+[nome] (adjunto de direcção), que substituirá o presidente nas suas faltas e impedimentos.
 
-Rosa Maria Laranjeira Frieza (encarregada operacional).
+[nome] (encarregada operacional).
 
 Vogais suplentes:
 
-Maria Raquel de Oliveira Soares dos Santos (adjunta de direcção).
+[nome] (adjunta de direcção).
 
-Isabel de Fátima da Luz Custódio Palma (coordenadora técnica).»
+[nome] (coordenadora técnica).»
 
 26 de Outubro de 2010. - O Director, Telmo Eduardo da Costa Marreiros Soares.
 

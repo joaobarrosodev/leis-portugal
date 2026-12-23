@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2433709:por
 title: Portaria n.º 497/2013
 short_title: null
-summary: Nomeia o capitão-de-fragata M José António Velho Gouveia para o cargo de capitão do porto de Sines
+summary: Nomeia o capitão-de-fragata M [nome] para o cargo de capitão do porto de Sines
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 497/2013
 
-Manda o Almirante Autoridade Marítima Nacional, nomear o 24086 Capitão-de-fragata da classe de Marinha José António Velho Gouveia para o cargo de capitão do Porto de Sines, em substituição do 25384 Capitão-de-fragata da classe de Marinha Rui Fernando Arrifana Horta, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Manda o Almirante Autoridade Marítima Nacional, nomear o [número] Capitão-de-fragata da classe de Marinha [nome] para o cargo de capitão do Porto de Sines, em substituição do [número] Capitão-de-fragata da classe de Marinha [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 9-7-2013. - O Almirante Autoridade Marítima Nacional, José Carlos Torrado Saldanha Lopes, almirante.
 

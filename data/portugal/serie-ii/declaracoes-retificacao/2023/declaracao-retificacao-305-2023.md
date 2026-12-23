@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ validation:
 
 # Declaração de Retificação n.º 305/2023
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 52, de 14 de março de 2023, o [Aviso (extrato) n.º 5375/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/5375-2023-208584359), referente à consolidação da mobilidade de Maria Isabel Esteves Aires Rosa, retifica-se como se segue:
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 52, de 14 de março de 2023, o [Aviso (extrato) n.º 5375/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/5375-2023-208584359), referente à consolidação da mobilidade de [nome], retifica-se como se segue:
 
 Onde se lê:
 
-«[...] da técnica superior Maria Isabel Esteves Aires Rosa»
+«[...] da técnica superior [nome]»
 
 deve ler-se:
 
-«[...] da assistente técnica Maria Isabel Esteves Aires Rosa»
+«[...] da assistente técnica [nome]»
 
 15-03-2023. - A Vice-Presidente do Conselho Diretivo, Catarina Marcelino.
 

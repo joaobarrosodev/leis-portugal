@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais ADMAER:
 
 Tenente-coronel:
 
-MAJ ADMAER Q 062281-J, Agostinho do Nascimento Ribeiro - BALUM.
+MAJ ADMAER Q [número], [nome] - BALUM.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR ADMAER 016617-A, José Luís Ferreira Gomes Botelho, verificada em 7 de Outubro de 2001.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR ADMAER [número], [nome], verificada em 7 de Outubro de 2001.
 
 Conta a antiguidade e os efeitos administrativos desde 7 de Outubro de 2001.
 

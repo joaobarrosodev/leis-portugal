@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 335/2004 (2.ª série)
 
-Portaria n.º 335/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao 15501183, patrão de salva-vidas do QPC/ISN, José Passos Fontainhas, constante da relação adjunta desta portaria, da qual faz parte integrante.
+Portaria n.º 335/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao [número], patrão de salva-vidas do QPC/ISN, [nome], constante da relação adjunta desta portaria, da qual faz parte integrante.
 
 11 de Março de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.
 
@@ -90,4 +92,4 @@ Portaria n.º 335/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada,
 
 Nome ... Serviços prestados
 
-15501183, patrão de salva-vidas do QPC/ISN, José Passos Fontainhas. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados nas várias acções de salvamento que foram realizadas pelos salva-vidas de Viana do Castelo, sendo de destacar as ocorridas em 24 de Outubro de 2002 e em 20 de Agosto de 2003, onde, respectivamente, o patrão Fontainhas, dirigindo as embarcações Patrão António Simões e Atlantic-21 SR-7, participou activamente no resgate evacuação dos náufragos da embarcação João Miguel, que se tinha virado à entrada do Porto de Viana do Castelo e de uma outra embarcação que se tinha afundado 4 milhas ao largo deste mesmo Porto, tendo assim resgatado com vida os tripulantes de ambas as embarcações, constituindo estas acções um importante serviço na salvação de náufragos.
+[número], patrão de salva-vidas do QPC/ISN, [nome]. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados nas várias acções de salvamento que foram realizadas pelos salva-vidas de Viana do Castelo, sendo de destacar as ocorridas em 24 de Outubro de 2002 e em 20 de Agosto de 2003, onde, respectivamente, o patrão [nome], dirigindo as embarcações [nome]-21 SR-7, participou activamente no resgate evacuação dos náufragos da embarcação [nome], que se tinha virado à entrada do Porto de Viana do Castelo e de uma outra embarcação que se tinha afundado 4 milhas ao largo deste mesmo Porto, tendo assim resgatado com vida os tripulantes de ambas as embarcações, constituindo estas acções um importante serviço na salvação de náufragos.

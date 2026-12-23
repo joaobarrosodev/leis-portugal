@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TODCI:
 
 Coronel:
 
-TCOR TODCI ADCN 001939-K, Miguel Ângelo da Conceição Alves - EMFADI.
+TCOR TODCI ADCN [número], [nome] - EMFADI.
 
-Continua na situação de adido, em comissão normal, nos termos do artigo 192.º do EMFAR, pelo que não ocupa a vaga em aberto no respectivo quadro especial verificada pela passagem à situação de reserva do COR TODCI 004158-A, Fernando Descalço Fernandes, ocorrida em 12 de Fevereiro de 2000.
+Continua na situação de adido, em comissão normal, nos termos do artigo 192.º do EMFAR, pelo que não ocupa a vaga em aberto no respectivo quadro especial verificada pela passagem à situação de reserva do COR TODCI [número], [nome], ocorrida em 12 de Fevereiro de 2000.
 
 Conta a antiguidade e os efeitos administrativos desde 12 de Fevereiro de 2000.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,32 +102,32 @@ validation:
 
 Deliberação n.º 975/2001 - AP. - Por deliberação de 23 de Abril de 2001 do conselho de administração, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, conjugado com o n.º 10 do mapa II da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, foram nomeadas definitivamente precedendo concurso, na categoria de técnico profissional de 1.ª classe (área de secretariado e recepção) da carreira técnico-profissional, do quadro de pessoal do Hospital de Garcia de Orta, as técnicas profissionais a seguir identificadas, com efeitos a partir da data da publicação no Diário da República:
 
-Maria Josefa Pardelha Carvalho Oliveira.
+[nome].
 
-Maria de Lurdes Faria Simões Caetano.
+[nome].
 
-Cristina Lourenço Ferreira Barroso.
+[nome].
 
-Ana Margarida Aparício dos Santos Lança.
+[nome].
 
-Maria Helena de Sousa Alexandre Ferrão.
+[nome].
 
-Julieta Maria Martins Rodrigues.
+[nome].
 
-Isabel de Jesus Ornelas Lychnos Suzano.
+[nome].
 
-Maria da Conceição Ferreira Cantante.
+[nome].
 
-António Vasco Jardim Pernas.
+[nome].
 
-Ana Cristina Silvério de Faro Viana.
+[nome].
 
-Anabela Palma Martins.
+[nome].
 
-Jacquelina Gonçalves Lourenço Branco.
+[nome].
 
-Patrícia Carla Marques Silva Pereira Pacheco.
+[nome].
 
 As nomeações efectuaram-se ao abrigo do preceituado no artigo 41.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, e do n.º 8 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
-26 de Abril de 2001. - A Técnica Superior, Elsa Mesquita.
+26 de Abril de 2001. - A Técnica Superior, [nome].

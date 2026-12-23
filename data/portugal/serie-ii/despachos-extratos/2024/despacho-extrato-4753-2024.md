@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:863399876:por
 title: Despacho (extrato) n.º 4753/2024
 short_title: null
-summary: Autoriza o contrato de trabalho em funções públicas a termo resolutivo certo ao assistente técnico Miguel Carvalho
-  Leitão para o Instituto Politécnico de Santarém.
+summary: Autoriza o contrato de trabalho em funções públicas a termo resolutivo certo ao assistente técnico [nome] para o
+  Instituto Politécnico de Santarém.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Despacho (extrato) n.º 4753/2024
 
-Por despacho de 27/3/2024 do Presidente do Instituto Politécnico de Santarém, foi autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, com período experimental de 30 dias, a Miguel Carvalho Leitão, na categoria de assistente técnico, com a remuneração base ilíquida de 922,47€, correspondente à 1.ª posição remuneratória e ao nível remuneratório 7, da tabela remuneratória única, para os Serviços Centrais do Instituto Politécnico de Santarém, pelo período de 1 ano, com início em 1/4/2024.
+Por despacho de 27/3/2024 do Presidente do Instituto Politécnico de Santarém, foi autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, com período experimental de 30 dias, a [nome], na categoria de assistente técnico, com a remuneração base ilíquida de 922,47€, correspondente à 1.ª posição remuneratória e ao nível remuneratório 7, da tabela remuneratória única, para os Serviços Centrais do Instituto Politécnico de Santarém, pelo período de 1 ano, com início em 1/4/2024.
 
 10 de abril de 2024. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

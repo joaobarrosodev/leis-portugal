@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -487,7 +489,7 @@ Os prazos previstos no presente Regulamento são contados nos termos do Código 
 
 ## ANEXO I — (Regulamento do Conselho Municipal da Juventude)
 
-Associação Cultural e Recreativa de Fernão Joanes
+Associação Cultural e Recreativa de [nome]
 
 Clube Guarda Basket
 
@@ -505,11 +507,11 @@ Associação de Estudantes da Esc. Superior de Saúde da Guarda
 
 Associação de Estudantes Voluntários da Guarda
 
-Associação Cultural e Desportiva "Os Beirões de Maçainhas"
+Associação Cultural e Desportiva "[nome]"
 
 Associação Despertar do Silêncio
 
-Associação Cultural Copituna D'Oppidana
+Associação Cultural [nome]
 
 Associação de Jovens da Diocese da Guarda
 
@@ -525,7 +527,7 @@ Associação Cultural e Recreativa Egitunica
 
 GIJGIMNODANCE (G.I.J.)
 
-Associação FTUNA - Tuna Feminina do IPG
+Associação FTUNA - [nome]
 
 Associação de Ajuda aos Carenciados
 

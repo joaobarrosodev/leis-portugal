@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Retificação do nome da subdiretora
 
-No Despacho n.º 9509/2026, de 21 de julho, publicado no Diário da República, 2.ª série, n.º 144, de 28 de julho de 2026, na qualidade de diretor do Agrupamento de Escolas de Mem Martins, nos termos do disposto no n.º 2 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na redação dada pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, designei a docente do quadro do grupo de recrutamento 510 do Agrupamento de Escolas de Mem Martins, Maria Madalena Dias Alves Barreira Custódio, para exercer o cargo de subdiretora do Agrupamento de Escolas de Mem Martins, para o quadriénio 2026/2030. Considerando que o referido despacho foi publicado com inexatidão relativamente ao nome da docente, retifica-se o mesmo nos seguintes termos: onde se lê «Barroso» deve ler-se «Barreira».
+No Despacho n.º 9509/2026, de 21 de julho, publicado no Diário da República, 2.ª série, n.º 144, de 28 de julho de 2026, na qualidade de diretor do Agrupamento de Escolas de Mem Martins, nos termos do disposto no n.º 2 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na redação dada pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, designei a docente do quadro do grupo de recrutamento 510 do Agrupamento de Escolas de Mem Martins, [nome], para exercer o cargo de subdiretora do Agrupamento de Escolas de Mem Martins, para o quadriénio 2026/2030. Considerando que o referido despacho foi publicado com inexatidão relativamente ao nome da docente, retifica-se o mesmo nos seguintes termos: onde se lê «Barroso» deve ler-se «Barreira».
 
 28 de julho de 2026. - O Diretor, António Manuel Mateus Castel-Branco Ribeiro.
 

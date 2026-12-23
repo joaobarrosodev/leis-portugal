@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,19 +140,19 @@ h) Outros elementos que o interessado julgue constituírem motivo de valorizaç�
 
 8 - A constituição do júri é a seguinte:
 
-Presidente - Heldemerina Chimuna Domingos Samutelela Pires, professora auxiliar.
+Presidente - [nome], professora auxiliar.
 
 Vogais efectivos:
 
-Maria Elisa Rolo Chaleta, professora auxiliar.
+[nome], professora auxiliar.
 
-Adelinda Maria Araújo Candeias, professora auxiliar.
+[nome], professora auxiliar.
 
 Vogais suplentes:
 
-Isabel Maria Cabrita Araújo Leite Santos Silva, assistente estagiária.
+[nome], assistente estagiária.
 
-Adelaide do Amparo Duarte Claudino, professora auxiliar.
+[nome], professora auxiliar.
 
 9 - A lista dos candidatos admitidos e a lista de classificação final serão afixadas nos seguintes locais:
 
@@ -158,7 +160,7 @@ Colégio Espírito Santo - expositor da Reitoria;
 
 Serviços Administrativos - expositor do Gabinete de Gestão de Recursos Humanos;
 
-Colégio Pedro da Fonseca - expositor do Departamento de Psicologia.
+Colégio [nome] - expositor do Departamento de Psicologia.
 
 10 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

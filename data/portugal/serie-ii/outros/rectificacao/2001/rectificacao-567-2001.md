@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 # Rectificação n.º 567/2001
 
-Rectificação n.º 567/2001. - Para os devidos efeitos, declara-se que a resolução do Conselho de Ministros n.º 21/2001, publicada no Diário da República, 2.ª série, n.º 25, de 30 de Janeiro de 2001, cujo original se encontra arquivado nesta Secretaria-Geral, saiu com inexactidão, pelo que rectifica-se que onde se lê "Coronel Fernando Xavier Alves Romão pelo coronel Vítor Manuel de Almeida Rodrigues da Silva." deve ler-se "Coronel Vítor Manuel de Almeida Rodrigues da Silva pelo coronel Fernando Xavier Alves Romão."
+Rectificação n.º 567/2001. - Para os devidos efeitos, declara-se que a resolução do Conselho de Ministros n.º 21/2001, publicada no Diário da República, 2.ª série, n.º 25, de 30 de Janeiro de 2001, cujo original se encontra arquivado nesta Secretaria-Geral, saiu com inexactidão, pelo que rectifica-se que onde se lê "Coronel [nome] pelo coronel [nome]." deve ler-se "Coronel [nome] pelo coronel [nome]."
 
 31 de Janeiro de 2001. - O Secretário-Geral, Alexandre Figueiredo.

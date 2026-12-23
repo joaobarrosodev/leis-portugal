@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1916334:por
 title: Portaria n.º 266/2012
 short_title: null
-summary: Abate ao quadro permamente 1SAR QBFE 20484094 Carlos Marques
+summary: Abate ao quadro permamente 1SAR QBFE [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Portaria n.º 266/2012
 
-Por portaria de 12 de junho de 2012 do Ajudante General do Exército, no uso da delegação de competências conferida pelo [Despacho n.º 2202/2011](https://diariodarepublica.pt/dr/detalhe/despacho/2202-2011-1125043) de 19 de janeiro de 2011 de S. Ex.ª o GEN CEME, inserto no DR n. 21 - 2.ª série - de 31 de janeiro de 2011, é abatido aos Quadros Permanentes o 1SAR QBFE, NIM 20484094, Carlos Manuel Martins Marques, da RRRD/CmdPess, nos termos do n.º 7 do artigo 206.º conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do EMFAR, a partir de 21 de abril de 2012, por não ter efetuado a sua apresentação da situação de licença ilimitada.
+Por portaria de 12 de junho de 2012 do Ajudante General do Exército, no uso da delegação de competências conferida pelo [Despacho n.º 2202/2011](https://diariodarepublica.pt/dr/detalhe/despacho/2202-2011-1125043) de 19 de janeiro de 2011 de S. Ex.ª o GEN CEME, inserto no DR n. 21 - 2.ª série - de 31 de janeiro de 2011, é abatido aos Quadros Permanentes o 1SAR QBFE, NIM [número], [nome], da RRRD/CmdPess, nos termos do n.º 7 do artigo 206.º conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do EMFAR, a partir de 21 de abril de 2012, por não ter efetuado a sua apresentação da situação de licença ilimitada.
 
 21 de junho de 2012. - O Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
 

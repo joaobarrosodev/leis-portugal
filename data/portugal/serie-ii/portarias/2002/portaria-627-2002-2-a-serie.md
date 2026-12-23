@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 627/2002 (2.ª série)
 
-Portaria n.º 627/2002 (2.ª série). - Considerando que o licenciado João António dos Santos da Silva Rodrigues, assessor de orçamento e conta principal do quadro de pessoal da Direcção-Geral do Orçamento, nomeado em lugar a extinguir quando vagar, vai ser transferido para o quadro de pessoal da Direcção-Geral dos Impostos;
+Portaria n.º 627/2002 (2.ª série). - Considerando que o licenciado [nome], assessor de orçamento e conta principal do quadro de pessoal da Direcção-Geral do Orçamento, nomeado em lugar a extinguir quando vagar, vai ser transferido para o quadro de pessoal da Direcção-Geral dos Impostos;
 
 Ao abrigo do disposto no n.º 6 do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na redacção que lhe foi conferida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho:
 

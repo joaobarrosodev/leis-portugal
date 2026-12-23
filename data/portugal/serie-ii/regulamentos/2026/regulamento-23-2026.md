@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,7 +172,7 @@ g) Colmatar necessidades emergentes em áreas como a doença mental, a pobreza, 
 
 2 - A intervenção do SMP tem como destinatários:
 
-a) Crianças e jovens referenciados(as) pela Comissão de Proteção de Crianças e Jovens da Lousã e respetivos agregados familiares;
+a) Crianças e jovens referenciados(as) pela Comissão de Proteção de Crianças e Jovens [nome] e respetivos agregados familiares;
 
 b) Crianças e jovens encaminhados pelas Instituições de Ensino do Concelho;
 
@@ -214,7 +216,7 @@ e) Encaminhamento para serviços de acordo com as necessidades dos beneficiário
 
 ###### Artigo 6.º — Local e Horário de Funcionamento
 
-1 - O atendimento por parte do SMP funciona nas instalações do Museu Álvaro Viana de Lemos do Município da Lousã, sem prejuízo do disposto no número seguinte;
+1 - O atendimento por parte do SMP funciona nas instalações do Museu [nome], sem prejuízo do disposto no número seguinte;
 
 2 - O SMP funciona em horário laboral, no período das 9H00 às 12H30 e das 14H00 às 16H00, encontrando-se encerrado aos sábados, domingos e feriados, em dias da semana a designar.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Assim, o regulamento citado passa a ter a seguinte redacção:
 
 "1 - Os candidatos aprovados e nomeáveis deverão requerer a sua nomeação, ao Conselho de Acompanhamento dos Julgados de Paz, no prazo de 10 dias seguintes à comunicação de abertura do respectivo concurso pelo Conselho; ou no prazo que, excepcional e fundamentadamente, o Conselho fixar.
 
-2 - Os requerimentos deverão dar entrada nos serviços administrativos do Conselho, Rua Augusta, 118, 4.º, 1100-054 Lisboa, por apresentação pessoal, correio normal, fax (213461066) ou por e-mail (arlindo.ascensãogsgvcivel.mj.pt).
+2 - Os requerimentos deverão dar entrada nos serviços administrativos do Conselho, Rua Augusta, 118, 4.º, 1100-054 Lisboa, por apresentação pessoal, correio normal, fax ([número]) ou por e-mail (arlindo.ascensãogsgvcivel.mj.pt).
 
 3 - Nesses requerimentos, os candidatos indicarão os julgados de paz em que pretendem ser colocados, por ordem de preferência.
 
@@ -152,4 +154,4 @@ No n.º 2, onde se lê "faxe" deve ler-se "fax" e onde se lê "ascensão" deve l
 
 Aprovado na reunião do Conselho de Acompanhamento dos Julgados de Paz de 23 de Setembro de 2003.
 
-23 de Setembro de 2003. - O Presidente, J. O. Cardona Ferreira.
+23 de Setembro de 2003. - O Presidente, [nome].

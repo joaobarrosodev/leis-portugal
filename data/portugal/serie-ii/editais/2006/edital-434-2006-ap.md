@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Edital n.º 434/2006 - AP
 
-Ricardo José Moniz da Silva, presidente da Câmara Municipal da Ribeira Grande, torna público que, nos termos do artigo 118.º do Código do Procedimento Administrativo e para efeitos do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, está patente, para apreciação pública e recolha de sugestões, na Secção de Expediente desta Câmara Municipal, a proposta do regulamento do concurso municipal de presépios "Prior Evaristo Carreiro Gouveia" em conformidade com a versão constante do documento anexo.
+Ricardo José Moniz da Silva, presidente da Câmara Municipal da Ribeira Grande, torna público que, nos termos do artigo 118.º do Código do Procedimento Administrativo e para efeitos do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, está patente, para apreciação pública e recolha de sugestões, na Secção de Expediente desta Câmara Municipal, a proposta do regulamento do concurso municipal de presépios "[nome]" em conformidade com a versão constante do documento anexo.
 
 O período de consulta e de exposição do referido regulamento é de 30 dias úteis a contar da data da sua publicação na 2.ª série do Diário da República, sendo o horário coincidente com o horário dos serviços onde se encontra exposto.
 
@@ -108,21 +110,21 @@ Mais se faz saber que os interessados deverão apresentar as suas observações 
 
 19 de Setembro de 2006. - O Presidente da Câmara, Ricardo José Moniz da Silva.
 
-Proposta de regulamento do concurso municipal de presépios "Prior Evaristo Carreiro Gouveia"
+Proposta de regulamento do concurso municipal de presépios "[nome]"
 
 Preâmbulo
 
 O presépio, incontestável expressão da cultura popular, ocupa um lugar de relevo no Natal do nosso povo. É uma manifestação cultural que merece todo o nosso respeito e protecção.
 
-Foi o prior Evaristo Carreiro Gouveia que, como ninguém, soube dar o grande impulso a esta tradição. Foi ele que criou o presépio movimentado, mais conhecido por "Presépio do Sr. Prior", iniciativa que, na quadra do Natal, continua a atrair a esta cidade numerosos visitantes.
+Foi o prior [nome] que, como ninguém, soube dar o grande impulso a esta tradição. Foi ele que criou o presépio movimentado, mais conhecido por "Presépio do Sr. [nome]", iniciativa que, na quadra do Natal, continua a atrair a esta cidade numerosos visitantes.
 
-Com o intuito de enaltecer a memória e a obra deste grande homem e de sensibilizar a população deste concelho para a integração do presépio no seu Natal familiar, a Câmara Municipal deseja continuar a promover concursos de presépios de que é patrono o prior Evaristo Carreiro Gouveia. Para o efeito é criado o concurso municipal "Prior Evaristo Carreiro Gouveia".
+Com o intuito de enaltecer a memória e a obra deste grande homem e de sensibilizar a população deste concelho para a integração do presépio no seu Natal familiar, a Câmara Municipal deseja continuar a promover concursos de presépios de que é patrono o prior [nome]. Para o efeito é criado o concurso municipal "[nome]".
 
 Nesta sequência, o executivo municipal, no uso da competência que lhe confere o artigo 64.º, n.º 7, alínea a), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, aprovou, em reunião ordinária realizada em 5 de Setembro de 2006, a presente proposta de regulamento que vai ser submetida a apreciação pública nos termos do artigo 118.º do Código do Procedimento Administrativo:
 
 ###### Artigo 1.º — Objecto
 
-1 - O concurso municipal "Prior Evaristo Carreiro Gouveia", adiante designado por concurso, destina-se a distinguir os responsáveis pela montagem de presépios durante as quadras natalícias.
+1 - O concurso municipal "[nome]", adiante designado por concurso, destina-se a distinguir os responsáveis pela montagem de presépios durante as quadras natalícias.
 
 2 - O concurso é de âmbito concelhio, aberto a todas as pessoas, escolas e instituições de âmbito social do concelho e rege-se pelas normas do presente regulamento.
 
@@ -284,6 +286,6 @@ ii) 2.º prémio ... 175
 
 iii) 3.º prémio ... 100
 
-## ANEXO II — Concurso "Prior Evaristo Carreiro Gouveia"
+## ANEXO II — Concurso "[nome]"
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2006/10/197075000/0006900070.pdf)

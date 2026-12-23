@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 969/2001 (2.ª série)
 
-Portaria n.º 969/2001 (2.ª série). - Considerando que Adelino Castanheira Dinis após levar baixa da Marinha e ingressar no quadro de pessoal civil, onde serviu ao longo de 45 anos como cozinheiro na Estação Rádio Naval de Cascais, desempenhou com indesmentível competência, total empenhamento e disponibilidade as suas funções, prestando um serviço que muito contribuiu para a missão e prestígio da Marinha em Cascais, nos termos do disposto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, concedo a medalha de cruz naval de 4.ª classe a Adelino Castanheira Dinis.
+Portaria n.º 969/2001 (2.ª série). - Considerando que [nome] após levar baixa da Marinha e ingressar no quadro de pessoal civil, onde serviu ao longo de 45 anos como cozinheiro na Estação Rádio Naval de Cascais, desempenhou com indesmentível competência, total empenhamento e disponibilidade as suas funções, prestando um serviço que muito contribuiu para a missão e prestígio da Marinha em Cascais, nos termos do disposto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, concedo a medalha de cruz naval de 4.ª classe a [nome].
 
 14 de Maio de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

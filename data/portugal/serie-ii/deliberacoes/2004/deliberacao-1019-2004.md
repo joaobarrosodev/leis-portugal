@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1019/2004
 
-Deliberação n.º 1019/2004. - É deliberado, nos termos e para os efeitos previstos no n.º 4 do artigo 7.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407), de 26 de Agosto, autorizar o presidente do conselho de administração da PARPÚBLICA - Participações Públicas (SGPS), S. A., Dr. João Manuel de Castro Plácido Pires, a acumular o cargo que exerce com o cargo de administrador não executivo da sociedade AdP - Águas de Portugal, SGPS, S. A., para o qual foi eleito por assembleia geral universal desta empresa, realizada em 22 de Junho de 2004.
+Deliberação n.º 1019/2004. - É deliberado, nos termos e para os efeitos previstos no n.º 4 do artigo 7.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407), de 26 de Agosto, autorizar o presidente do conselho de administração da PARPÚBLICA - Participações Públicas (SGPS), S. A., Dr. [nome], a acumular o cargo que exerce com o cargo de administrador não executivo da sociedade AdP - Águas de Portugal, SGPS, S. A., para o qual foi eleito por assembleia geral universal desta empresa, realizada em 22 de Junho de 2004.
 
 O Representante do Accionista Único, (Assinatura ilegível.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ validation:
 
 Deliberação n.º 904/2002. - Através da deliberação de 21 de Março de 2001 foi suspensa, por um prazo de 90 dias, a autorização de introdução no mercado de alguns medicamentos, cujos titulares não submeteram ao INFARMED os elementos requeridos para verificação do cumprimento das normas para minimização do risco de transmissão de agentes causadores de encefalopatias espongiformes transmissíveis (TSE), conforme disposto no [Decreto-Lei n.º 161/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2000-314417), de 27 de Julho.
 
-Nos termos do n.º 2 do artigo 15.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, o titular da autorização de introdução no mercado do medicamento Albumina Novo Nordisk, solução injectável, 200 mg/ml, a firma Hemasure Denmark, foi notificado no sentido de suprir as deficiências que deram origem à suspensão.
+Nos termos do n.º 2 do artigo 15.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, o titular da autorização de introdução no mercado do medicamento Albumina Novo Nordisk, solução injectável, 200 mg/ml, a firma [nome], foi notificado no sentido de suprir as deficiências que deram origem à suspensão.
 
-O titular da autorização de introdução no mercado, a firma Hemasure Denmark, não deu cumprimento ao solicitado, não estando assim supridas as deficiências que deram origem à suspensão do medicamento Albumina Novo Nordisk, solução injectável, 200 mg/ml.
+O titular da autorização de introdução no mercado, a firma [nome], não deu cumprimento ao solicitado, não estando assim supridas as deficiências que deram origem à suspensão do medicamento Albumina Novo Nordisk, solução injectável, 200 mg/ml.
 
 Assim, o conselho de administração do INFARMED deliberou, nos termos da competência que lhe foi atribuída pela alínea c) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, a revogação do medicamento Albumina Novo Nordisk, solução injectável, 200 mg/ml.
 

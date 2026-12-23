@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ validation:
 
 No Serviço Nacional de Saúde, e em particular nos cuidados de saúde primários, são utilizadas de forma generalizada, duas aplicações relacionadas com o registo e o tratamento do processo clínico, designadas por SAM (Sistema de Apoio ao Médico) e SAPE (Sistema de Apoio à Prática de Enfermagem). As aplicações em questão ocupam um lugar de relevo, pelo suporte que prestam na actividade diária dos profissionais de saúde e na gestão da informação clínica dos cidadãos.
 
-Em função de indefinição sobre a continuidade das aplicações e do consequente desinvestimento na sua manutenção, as aplicações SAM e SAPE foram ficando desactualizadas dos pontos de vista tecnológico e funcional.
+Em função de indefinição sobre a continuidade das aplicações e do consequente desinvestimento na sua manutenção, as aplicações [nome] foram ficando desactualizadas dos pontos de vista tecnológico e funcional.
 
 Através do despacho n.º 34/2008, de 25 de Julho, o Secretário de Estado da Saúde determinou a contratação, pela Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.), de uma instituição universitária de perfil adequado, para a realização de um estudo sobre a viabilidade e as implicações da actualização tecnológica e funcional destas aplicações.
 
 Para o efeito, foi contratado o Gabinete de Análise Económica (GANEC), da Faculdade de Economia da Universidade Nova de Lisboa.
 
-Deste estudo, que foi sujeito a discussão pública, resultou o interesse público de manter a propriedade da aplicação no domínio público, contratando externamente o seu desenvolvimento, implementação e manutenção. Ao mesmo tempo foi demonstrada a necessidade de proceder à modernização tecnológica e funcional das aplicações SAM e SAPE e de efectuar a sua fusão numa única aplicação de registo clínico.
+Deste estudo, que foi sujeito a discussão pública, resultou o interesse público de manter a propriedade da aplicação no domínio público, contratando externamente o seu desenvolvimento, implementação e manutenção. Ao mesmo tempo foi demonstrada a necessidade de proceder à modernização tecnológica e funcional das aplicações [nome] e de efectuar a sua fusão numa única aplicação de registo clínico.
 
 Através do despacho n.º 12 699/2009, de 28 de Maio, do Secretário de Estado da Saúde, foi determinado que a ACSS, I. P., asseguraria os procedimentos adequados para a prossecução destas conclusões.
 

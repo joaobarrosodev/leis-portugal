@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Portaria n.º 495/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exérci
 
 Passagem à situação de reserva:
 
-SMOR INF 34093161, José Brázio Costa, nos termos da alínea a) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 16 de Julho de 2000, fica com a remuneração mensal de 402 779$00. Conta 55 anos, 7 meses e 9 dias de serviço, nos termos do artigo 45.º do EMFAR.
+SMOR INF [número], [nome], nos termos da alínea a) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 16 de Julho de 2000, fica com a remuneração mensal de 402 779$00. Conta 55 anos, 7 meses e 9 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 12 de Outubro de 2000. - Pelo Chefe do Estado-Maior do Exército, por subdelegação, o Director de Administração e Mobilização do Pessoal, Eduardo Augusto Carneiro Teixeira, major-general.

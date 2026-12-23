@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,72 +88,72 @@ validation:
 
 # Portaria n.º 1673/2002 (2.ª série)
 
-Portaria n.º 1673/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada promover ao posto de aspirante a oficial das classes de marinha, administração naval, engenheiros navais e fuzileiros, a contar a partir de 12 de Setembro de 2002, os cadetes do curso Martim Afonso de Sousa que concluíram com aproveitamento o 4.º ano da Escola Naval, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto, a seguir indicados:
+Portaria n.º 1673/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada promover ao posto de aspirante a oficial das classes de marinha, administração naval, engenheiros navais e fuzileiros, a contar a partir de 12 de Setembro de 2002, os cadetes do curso [nome] que concluíram com aproveitamento o 4.º ano da Escola Naval, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto, a seguir indicados:
 
-21497, Jorge Carlos Lopes Ribeiro, AN.
+[número], [nome], AN.
 
-21298, Tito Dominguez Dias Paulino, AN.
+[número], [nome], AN.
 
-20398, Teotónio José Pires Barroqueiro, M.
+[número], [nome], M.
 
-20897, Emanuel Teles dos Santos, AN.
+[número], [nome], AN.
 
-20697, Isaac Barata da Silveira, EN-MEC.
+[número], [nome], EN-MEC.
 
-21398, Rui Daniel Martins Costa, EN-AEL.
+[número], [nome], EN-AEL.
 
-20098, Sofia Isabel Nunes Miranda, M.
+[número], [nome], M.
 
-22698, Andreia Augusta da Silva Corvo, AN.
+[número], [nome], AN.
 
-22498, Filipe José Gonçalves Galvão, EN-AEL.
+[número], [nome], EN-AEL.
 
-20798, Marco Paulo da Maia Morgado, EN-MEC.
+[número], [nome], EN-MEC.
 
-20698, Alexandre Rogério da Silva Algarvio, M.
+[número], [nome], M.
 
-23097, Victor Manuel Videira Pinto, M.
+[número], [nome], M.
 
-22098, Rúben Robalo Rodrigues, M.
+[número], [nome], M.
 
-21197, Rui Filipe da Silva Pereira da Terra, M.
+[número], [nome], M.
 
-22398, Ricardo Jorge Madeira Gonçalves, M.
+[número], [nome], M.
 
-23797, Rui Emanuel Silva Filipe, FZ.
+[número], [nome], FZ.
 
-21798, João Alberto Pires Cartaxo, EN-MEC.
+[número], [nome], EN-MEC.
 
-22598, José Manuel Marques Coelho, M.
+[número], [nome], M.
 
-23497, Bruno Alexandre Cortes Banha, M.
+[número], [nome], M.
 
-20898, Francisco José Cunha Gomes, EN-MEC.
+[número], [nome], EN-MEC.
 
-20298, Rui Miguel Machado Martins, M.
+[número], [nome], M.
 
-20498, Ana Margarida do R. Mendes Vieira, EN-AEL.
+[número], [nome], EN-AEL.
 
-24397, Bruno Miguel Moreira de Carvalho, AN.
+[número], [nome], AN.
 
-22298, João Filipe Afonso Martins, M.
+[número], [nome], M.
 
-22198, Nuno José Figueiredo Agreiro, M.
+[número], [nome], M.
 
-23198, Gisela Catarina Vaz Antunes, M.
+[número], [nome], M.
 
-23598, Filipe Nunes da Rocha Valente, EN-AEL.
+[número], [nome], EN-AEL.
 
-22897, José Alberto Batista Ventura, M.
+[número], [nome], M.
 
-23897, João Ricardo G. Ribeiro da Paz, M.
+[número], [nome], M.
 
-23397, Eduardo Ivan Sousa Santos, M.
+[número], [nome], M.
 
-25198, Jorge Mendes Valente, M.
+[número], [nome], M.
 
-24998, Paulo Alexandre L. Henriques Frade, M.
+[número], [nome], M.
 
-24198, Adrian Melo de Melo, M.
+[número], [nome], M.
 
 4 de Novembro de 2002. - O Chefe do Estado-Maior da Armada, José Manuel Garcia Mendes Cabeçadas, almirante.

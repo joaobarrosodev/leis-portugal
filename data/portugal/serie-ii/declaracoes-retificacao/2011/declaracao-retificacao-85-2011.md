@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Submetido a registo o Plano de Pormenor n.º 1 de Altura, acto que terá, entre 
 
 Estes dois pequenos lapsos, de diminuta relevância no âmbito da operação, deixaram de constituir óbice à evolução do processo, porquanto se efectuou alteração da Certidão do Plano de Pormenor, emitida nos termos e para os fins do disposto no artigo 92.º-A do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, com a redacção dada pelo [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), de 20 de Fevereiro.
 
-Não obstante, veio depois a ser detectada, ainda no quadro do processo de registo, a omissão de 466 m2, respeitantes a duas parcelas de terreno cedidas no âmbito da operação de loteamento Bela Praia, em Altura, e desafectadas do domínio público municipal para integrarem o Plano de Pormenor n.º 1 de Altura.
+Não obstante, veio depois a ser detectada, ainda no quadro do processo de registo, a omissão de 466 m2, respeitantes a duas parcelas de terreno cedidas no âmbito da operação de loteamento [nome], em Altura, e desafectadas do domínio público municipal para integrarem o Plano de Pormenor n.º 1 de Altura.
 
 Tais parcelas, não contabilizadas para efeitos de índice de construção, porquanto tal faculdade já tinha sido utilizada no loteamento que integraram originariamente, passaram a integrar a área do Plano, contudo, foram omitidas nos espaços que resultaram por efeito da aprovação do Plano. Dito de outro modo, das várias parcelas integrantes do Plano resultam: lotes e áreas de cedência, sendo estas últimas destinadas a equipamentos, espaços verdes e de utilização colectiva, arruamentos e estacionamentos. Tendo ocorrido que os 466 m2, somatório das duas parcelas, não foram devidamente traduzidos nas áreas de cedência para espaços verdes e de utilização colectiva, onde se constata que estão inclusas depois das devidas averiguações.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:183584316:por
 title: Despacho (extrato) n.º 6064/2022
 short_title: null
-summary: Colocação do técnico superior Domingos Manuel Nunes Mateus na Embaixada de Portugal em Teerão
+summary: Colocação do técnico superior [nome] na Embaixada de Portugal em Teerão
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho (extrato) n.º 6064/2022
 
-1 - Por despacho do Secretário-Geral, de 22 de abril de 2022, nos termos e para os efeitos dos artigos 52.º, 102.º e 152.º do Regulamento do Ministério dos Negócios Estrangeiros, aprovado pelo Decreto n.º 47 478/66, de 31 de dezembro, na sua redação atual, e do n.º 1 do artigo 4.º do [Decreto-Lei n.º 550/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/550-1974-472162), de 23 de outubro, e no exercício de competências em mim delegadas, foi determinado que o Técnico Superior Domingos Manuel Nunes Mateus, pertencente ao mapa de pessoal do Ministério dos Negócios Estrangeiros, seja colocado, pelo período de três anos, na Embaixada de Portugal em Teerão.
+1 - Por despacho do Secretário-Geral, de 22 de abril de 2022, nos termos e para os efeitos dos artigos 52.º, 102.º e 152.º do Regulamento do Ministério dos Negócios Estrangeiros, aprovado pelo Decreto n.º 47 478/66, de 31 de dezembro, na sua redação atual, e do n.º 1 do artigo 4.º do [Decreto-Lei n.º 550/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/550-1974-472162), de 23 de outubro, e no exercício de competências em mim delegadas, foi determinado que o Técnico Superior [nome], pertencente ao mapa de pessoal do Ministério dos Negócios Estrangeiros, seja colocado, pelo período de três anos, na Embaixada de Portugal em Teerão.
 
 2 - O referido despacho produz efeitos a 21 de abril de 2022.
 

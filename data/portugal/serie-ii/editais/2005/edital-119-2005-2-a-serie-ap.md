@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ Toma público, em cumprimento do disposto do artigo 11.º do [Decreto-Lei n.º 4
 
 O apoio da Câmara é fundamental para os clubes e associações. Ciente de que as suas iniciativas, promovidas ao longo do ano, podem ser enriquecidas pelo contributo das associações, a Câmara Municipal considera necessário criar um sistema de apoio ao desenvolvimento das actividades que agora se trata de protocolar, de forma a garantir estruturas de apoio adequadas para a prática desportiva, com evidente proveito para todos os seus utilizadores.
 
-Nestas condições, a Câmara Municipal de Ourém deliberou celebrar com a União Desportiva Pinheiro e Cabiçalva um contrato-programa para a realização do pavilhão gimnodesportivo, nos termos que se seguem:
+Nestas condições, a Câmara Municipal de Ourém deliberou celebrar com a União Desportiva [nome] um contrato-programa para a realização do pavilhão gimnodesportivo, nos termos que se seguem:
 
 Cláusula I
 
 Identificação dos subscritores
 
-O presente contrato-programa de desenvolvimento desportivo é celebrado entre a Câmara Municipal de Ourém, adiante designada como primeiro outorgante, representada pelo seu presidente, Dr. David Pereira Catarino, e a União Desportiva de Pinheiro e Cabiçalva, adiante designada como segundo outorgante, representada pelo presidente da respectiva direcção, Luís de Sousa e Silva.
+O presente contrato-programa de desenvolvimento desportivo é celebrado entre a Câmara Municipal de Ourém, adiante designada como primeiro outorgante, representada pelo seu presidente, Dr. David Pereira Catarino, e a União Desportiva de [nome], adiante designada como segundo outorgante, representada pelo presidente da respectiva direcção, [nome].
 
 Cláusula II
 
@@ -108,7 +110,7 @@ Objecto
 
 1 - O presente contrato-programa, firmado pelos subscritores que se seguem, visa garantir o alargamento e dinamização da prática desportiva no concelho, visando dotar os actuais e futuros praticantes de estruturas de apoio adequadas para a prática desportiva e ainda dignificar as instalações que prestigiem a associação e o concelho.
 
-2 - Para a realização dos objectivos expostos no n.º 1, a União Desportiva Pinheiro e Cabiçalva concluirá a construção do pavilhão desportivo iniciado, mediante os trabalhos a seguir descriminados:
+2 - Para a realização dos objectivos expostos no n.º 1, a União Desportiva [nome] concluirá a construção do pavilhão desportivo iniciado, mediante os trabalhos a seguir descriminados:
 
 (euros)
 
@@ -164,11 +166,11 @@ Cláusula VI
 
 Direitos e deveres do segundo outorgante
 
-A União Desportiva Pinheiro e Cabiçalva compromete-se a concluir as obras até ao final do período de vigência do presente contrato-programa e assegurar condições de plena utilização para a população em geral.
+A União Desportiva [nome] compromete-se a concluir as obras até ao final do período de vigência do presente contrato-programa e assegurar condições de plena utilização para a população em geral.
 
-A União Desportiva de Pinheiro e Cabiçalva compromete-se a ceder a gestão do pavilhão gimnodesportivo à Câmara Municipal de Ourém, pelo período de 10 anos, renovável por iguais períodos, a menos que qualquer das partes manifeste a sua intenção de não renovação com a antecedência mínima de seis meses antes do termo do período de vigência.
+A União Desportiva de [nome] compromete-se a ceder a gestão do pavilhão gimnodesportivo à Câmara Municipal de Ourém, pelo período de 10 anos, renovável por iguais períodos, a menos que qualquer das partes manifeste a sua intenção de não renovação com a antecedência mínima de seis meses antes do termo do período de vigência.
 
-A União Desportiva Pinheiro e Cabiçalva, como entidade proprietária do pavilhão, fará uso do mesmo integrada nos calendários de ocupação a estabelecer pelo primeiro outorgante.
+A União Desportiva [nome], como entidade proprietária do pavilhão, fará uso do mesmo integrada nos calendários de ocupação a estabelecer pelo primeiro outorgante.
 
 Cláusula VII
 

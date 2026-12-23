@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:181454175:por
 title: Deliberação n.º 414/2022
 short_title: null
-summary: Renovação da comissão de serviço da licenciada Maria Amaro Ribeiro Martins Ribeiro no cargo de diretora regional
-  da Mobilidade e dos Transportes de Lisboa e Vale do Tejo
+summary: Renovação da comissão de serviço da licenciada [nome] no cargo de diretora regional da Mobilidade e dos Transportes
+  de Lisboa e Vale do Tejo
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ validation:
 
 # Deliberação n.º 414/2022
 
-A licenciada Maria Amaro Ribeiro Martins Ribeiro foi designada, em comissão de serviço, no cargo de Diretora Regional da Mobilidade e dos Transportes de Lisboa e Vale do Tejo, pela [Deliberação n.º 722/2019](https://diariodarepublica.pt/dr/detalhe/deliberacao/722-2019-122637233), do Conselho Diretivo do IMT, I. P., de 18 de fevereiro de 2019, publicada no Diário da República, n.º 118/2019, Série II de 24 de junho de 2019;
+A licenciada [nome] foi designada, em comissão de serviço, no cargo de Diretora Regional da Mobilidade e dos Transportes de Lisboa e Vale do Tejo, pela [Deliberação n.º 722/2019](https://diariodarepublica.pt/dr/detalhe/deliberacao/722-2019-122637233), do Conselho Diretivo do IMT, I. P., de 18 de fevereiro de 2019, publicada no Diário da República, n.º 118/2019, Série II de 24 de junho de 2019;
 
 Considerando que, nos termos do Estatuto do Pessoal Dirigente, a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo como referência o processo de avaliação do dirigente cessante, assim como de relatório de demonstração das atividades prosseguidas e dos resultados obtidos;
 
 Considerando que a dirigente em apreço cumpriu o estipulado e apresentou o relatório de demonstração das atividades prosseguidas e resultados obtidos, o qual foi objeto de análise circunstanciada;
 
-Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o Conselho Diretivo, em reunião de 17 de março de 2022, deliberou renovar a comissão de serviço da licenciada, Maria Amaro Ribeiro Martins Ribeiro, no cargo de Diretora Regional da Mobilidade e dos Transportes de Lisboa e Vale do Tejo, por um período de três anos, com efeitos a partir do dia 18 de março de 2022.
+Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o Conselho Diretivo, em reunião de 17 de março de 2022, deliberou renovar a comissão de serviço da licenciada, [nome], no cargo de Diretora Regional da Mobilidade e dos Transportes de Lisboa e Vale do Tejo, por um período de três anos, com efeitos a partir do dia 18 de março de 2022.
 
 17 de março de 2022. - O Conselho Diretivo: Eduardo Elísio Silva Peralta Feio, presidente - Maria da Luz Rodrigues António, vogal - Pedro Miguel Guerreiro Silva, vogal.
 

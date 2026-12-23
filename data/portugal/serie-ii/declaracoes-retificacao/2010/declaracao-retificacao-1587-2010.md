@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -252,11 +254,11 @@ c) Frente do lote ou do prédio - parte do lote ou prédio confinante com um dos
 
 As restrições de utilidade pública existentes no âmbito de intervenção do plano correspondem:
 
-1 - À ZPE Moura/Mourão/Barrancos, que abrange toda a área do perímetro urbano e respectiva ampliação;
+1 - À ZPE [nome]/Mourão/Barrancos, que abrange toda a área do perímetro urbano e respectiva ampliação;
 
 2 - A duas linhas de água, integradas no domínio hídrico, que se encontram assinaladas na planta de condicionantes com as seguintes designações:
 
-a) Barranco da Rocha Grande;
+a) [nome];
 
 b) Barranco que atravessa, de sul para norte esta unidade de planeamento.
 
@@ -266,7 +268,7 @@ b) Barranco que atravessa, de sul para norte esta unidade de planeamento.
 
 2 - A Estrutura verde de protecção definida no presente Plano constitui uma estrutura de salvaguarda às linhas de água.
 
-3 - À área integrada na ZPE Moura/Mourão/Barrancos é aplicável o respectivo regime jurídico.
+3 - À área integrada na ZPE [nome]/Mourão/Barrancos é aplicável o respectivo regime jurídico.
 
 ###### Artigo 8.º — Regularização do Barranco
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2300,7 +2302,7 @@ b) Faturação bimestral com um único pagamento.
 
 1 - As tarifas fixas por cada 30 (trinta) dias são aprovadas com 4 (quatro) casas decimais e as tarifas variáveis por cada m3 são aprovadas com 4 (quatro) casas decimais.
 
-2 - Apenas o valor final da fatura, incluindo nomeadamente IVA e TRH, é objeto de arredondamento, feito aos cêntimos de euro, em respeito pelas exigências do [Decreto-Lei n.º 57/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2008-246504), de 26 de março.
+2 - Apenas o valor final da fatura, incluindo nomeadamente [nome], é objeto de arredondamento, feito aos cêntimos de euro, em respeito pelas exigências do [Decreto-Lei n.º 57/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2008-246504), de 26 de março.
 
 6.5 - Acertos de faturação
 
@@ -2428,7 +2430,7 @@ ii) Utilizador não-doméstico: aquele que não esteja abrangido pela subalínea
 
 3 - Tarifa social - utilizadores domésticos:
 
-A Tarifa Social para os utilizadores domésticos foi criada com o objetivo de apoiar os utilizadores finais domésticos com baixos rendimentos e em risco de pobreza ou exclusão social, promovendo uma redução nos valores da fatura de abastecimento de água e/ ou de saneamento de águas residuais aos utilizadores residentes nos Municípios que integram o Sistema de Águas da Região do Noroeste, cumprindo os princípios estabelecidos no [Decreto-Lei n.º 147/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2017-114303791), de 5 de dezembro.
+A Tarifa Social para os utilizadores domésticos foi criada com o objetivo de apoiar os utilizadores finais domésticos com baixos rendimentos e em risco de pobreza ou exclusão social, promovendo uma redução nos valores da fatura de abastecimento de água e/ ou de saneamento de águas residuais aos utilizadores residentes nos [morada] que integram o Sistema de Águas da Região do Noroeste, cumprindo os princípios estabelecidos no [Decreto-Lei n.º 147/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2017-114303791), de 5 de dezembro.
 
 A redução nos valores da fatura dos serviços de águas e/ou saneamento concretiza-se através de uma percentagem de bonificação definida por cada um dos Municípios de residência do beneficiário ou de isenção de tarifas.
 
@@ -2538,7 +2540,7 @@ No final de cada mês é emitido e enviado ao Município um ficheiro com as boni
 
 4 - Tarifa familiar - utilizadores domésticos:
 
-A Tarifa Familiar foi criada com o objetivo de garantir a igualdade tarifária das famílias numerosas, especialmente pelo facto de serem mais pessoas a consumir água e/ ou a produzir águas residuais no mesmo local, promovendo uma redução nos valores da fatura de abastecimento de água e ou de saneamento de águas residuais aos utilizadores finais domésticos, residentes nos Municípios que integram o Sistema de Águas da Região do Noroeste.
+A Tarifa Familiar foi criada com o objetivo de garantir a igualdade tarifária das famílias numerosas, especialmente pelo facto de serem mais pessoas a consumir água e/ ou a produzir águas residuais no mesmo local, promovendo uma redução nos valores da fatura de abastecimento de água e ou de saneamento de águas residuais aos utilizadores finais domésticos, residentes nos [morada] que integram o Sistema de Águas da Região do Noroeste.
 
 A redução nos valores da fatura dos serviços de águas concretiza-se através da ampliação dos limites dos escalões do Tarifário em vigor, em função do número de elementos que constitui o agregado familiar, sem qualquer limite.
 

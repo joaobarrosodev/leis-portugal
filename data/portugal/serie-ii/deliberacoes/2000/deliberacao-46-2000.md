@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Deliberação n.º 46/2000. - O [Decreto-Lei n.º 306/97](https://diariodarepubl
 
 Assim, nos termos previstos no artigo 2.º do referido diploma, instituíram-se os seguintes procedimentos:
 
-Procedimento de autorização prévia destinado aos dispositivos para agrupagem de sangue nos sistemas ABO e Rh (C,c,D,E,e) Kell, Duffy e Kidd e aos dispositivos para detecção em amostras humanas, de marcadores de infecção de hepatite viral B (HVB), hepatite viral C (HVC), síndrome de imunodeficiência adquirida (VIH), vírus da leucemia humana de células T (HTLV), bem como outros que venham a ser considerados obrigatórios para o estudo de unidades de sangue;
+Procedimento de autorização prévia destinado aos dispositivos para agrupagem de sangue nos sistemas [nome] (C,c,D,E,e) Kell, Duffy e Kidd e aos dispositivos para detecção em amostras humanas, de marcadores de infecção de hepatite viral B (HVB), hepatite viral C (HVC), síndrome de imunodeficiência adquirida (VIH), vírus da leucemia humana de células T (HTLV), bem como outros que venham a ser considerados obrigatórios para o estudo de unidades de sangue;
 
 Procedimento de comunicação, para os restantes dispositivos.
 

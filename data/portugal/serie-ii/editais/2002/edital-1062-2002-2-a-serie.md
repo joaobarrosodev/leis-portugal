@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,14 +146,14 @@ c) Possuir a experiência profissional na leccionação de Metodologia Específi
 
 Júri do concurso:
 
-Presidente - Doutor António Ferreira Gomes, professor-adjunto da Escola Superior de Educação de Viseu.
+Presidente - Doutor [nome], professor-adjunto da Escola Superior de Educação de Viseu.
 
 Vogais efectivos:
 
-Prof.ª Doutora Esperança do Rosário Jales Ribeiro, professora-adjunta da Escola Superior de Educação de Viseu.
+Prof.ª [nome], professora-adjunta da Escola Superior de Educação de Viseu.
 
-Doutor Jorge António Matos Correia, professor-adjunto da Escola Superior de Educação de Viseu.
+Doutor [nome], professor-adjunto da Escola Superior de Educação de Viseu.
 
-Vogal suplente - Doutora Emília da Conceição Figueiredo Martins, professora-adjunta da Escola Superior de Educação de Viseu.
+Vogal suplente - Doutora [nome], professora-adjunta da Escola Superior de Educação de Viseu.
 
 30 de Agosto de 2002. - O Presidente, João Pedro Barros.

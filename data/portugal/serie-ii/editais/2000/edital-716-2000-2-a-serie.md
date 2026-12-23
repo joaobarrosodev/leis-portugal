@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,19 +170,19 @@ Cursos de formação na área de enfermagem (CFAE).
 
 13 - O júri do concurso terá a seguinte composição:
 
-Presidente - Maria Paula Assis de Almeida Cordeiro, professora-adjunta.
+Presidente - [nome], professora-adjunta.
 
 Vogais efectivos:
 
-Virgílio da Cruz Conceição, professor-adjunto.
+[nome], professor-adjunto.
 
-Fernando Manuel Dias Henriques, professor-adjunto.
+[nome], professor-adjunto.
 
 Vogais suplentes:
 
-António José Pinto de Morais, professor-adjunto.
+[nome], professor-adjunto.
 
-Paulo Joaquim Pina Queirós, professor-adjunto.
+[nome], professor-adjunto.
 
 14 - Ao júri reserva-se a possibilidade de solicitar informações complementares, se tal se considerar necessário.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Portaria n.º 1111/2001 (2.ª série). - Por portaria de 2 de Junho de 2001 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel, e reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugado com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro, o:
 
-MAJ INF (falecido) 38260152, Albino Pedroso Viana.
+MAJ INF (falecido) [número], [nome].
 
 Com a aplicação da citada lei compete-lhe a correcção da antiguidade conforme se indica:
 
@@ -109,7 +111,7 @@ Tenente-coronel, com a antiguidade de 1 de Dezembro de 1974;
 
 Coronel, com a antiguidade de 2 de Novembro de 1978.
 
-Fica posicionado na escala de antiguidade do quadro especial de infantaria à esquerda do coronel de infantaria 50050111, António de Oliveira Baptista e Silva, e à direita do coronel de infantaria 51390011, João Maria Andrade de Beires Junqueira.
+Fica posicionado na escala de antiguidade do quadro especial de infantaria à esquerda do coronel de infantaria [número], [nome], e à direita do coronel de infantaria [número], [nome].
 
 Tendo em conta a antiguidade no posto de coronel (2 de Novembro de 1978), e a data em que foi separado do serviço (3 de Novembro de 1984), tem direito à remuneração pelo posto de coronel com 4+AC diuturnidades. Os efeitos financeiros da presente correcção produzem-se em conformidade com o estabelecido no artigo 4.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto.
 

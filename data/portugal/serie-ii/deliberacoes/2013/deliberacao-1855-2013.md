@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,14 +92,14 @@ Considerando o disposto no artigo 47.º e dos Estatutos da Universidade de Lisbo
 
 João Manuel Pardal Barreiros, Vice-Reitor, que preside;
 
-David João Varela Xavier, Administrador dos Serviços de Ação Social;
+[nome], Administrador dos Serviços de Ação Social;
 
-Valentina Maria Azinheira Matoso, responsável de Administração, Património e Recursos Humanos.
+[nome], responsável de Administração, Património e Recursos Humanos.
 
 3 - Determinar que todas as ordens de pagamento que se enquadrem no âmbito da presente deliberação devem, obrigatoriamente, ser assinadas em conjunto, por dois membros do Conselho de Gestão.
 
 4 - Consideram-se ratificados todos os atos praticados abrangidos pela presente deliberação, desde 26 de julho de 2013.
 
-19 de setembro de 2013. - O Vice-Reitor, João Barreiros. - O Administrador dos Serviços de Ação Social, David Xavier. - A Responsável pela Administração, Património e Recursos Humanos, Valentina Matoso.
+19 de setembro de 2013. - O Vice-Reitor, João Barreiros. - O Administrador dos Serviços de Ação Social, David Xavier. - A Responsável pela Administração, Património e Recursos Humanos, [nome].
 
 207292903

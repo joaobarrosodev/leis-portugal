@@ -4,7 +4,7 @@ id: pt:dre:170653501:por
 title: Portaria n.º 358/2021
 short_title: null
 summary: Autoriza a Infraestruturas de Portugal, S. A., a proceder à repartição de encargos relativos ao contrato para a empreitada
-  «EN14 - Interface Rodoferroviário - Santana, incluindo nova ponte sobre o Rio Ave»
+  «EN14 - Interface Rodoferroviário - Santana, incluindo nova ponte sobre o [nome]»
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,15 +119,15 @@ O [Decreto-Lei n.º 53-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-l
 
 Assim, considerando que a Infraestruturas de Portugal, S. A., é uma empresa pública sob forma de sociedade anónima reclassificada para efeitos orçamentais, integrando o perímetro do Orçamento do Estado, sendo-lhe aplicáveis as disposições em matéria de assunção de encargos plurianuais, tendo a seu cargo a administração e gestão da infraestrutura rodoviária e ferroviária nacional.
 
-Considerando que, nesse âmbito, pretende lançar um procedimento para contratualizar uma empreitada a que designou de «EN14 - Interface Rodoferroviário - Santana, incluindo nova ponte sobre o Rio Ave».
+Considerando que, nesse âmbito, pretende lançar um procedimento para contratualizar uma empreitada a que designou de «EN14 - Interface Rodoferroviário - Santana, incluindo nova ponte sobre o [nome]».
 
 Considerando que o procedimento em causa, se enquadra no âmbito dos Investimentos em Missing Links e Aumento de Capacidade da Rede da Componente 7 do Plano de Recuperação e Resiliência, com um preço base de (euro) 8 000 000.
 
-Considerando que a empreitada para a «EN14 - Interface Rodoferroviário - Santana, incluindo nova ponte sobre o Rio Ave» tem execução plurianual, abrangendo os anos de 2022 a 2024, torna-se necessário a autorização do Ministro das Infraestruturas e da Habitação.
+Considerando que a empreitada para a «EN14 - Interface Rodoferroviário - Santana, incluindo nova ponte sobre o [nome]» tem execução plurianual, abrangendo os anos de 2022 a 2024, torna-se necessário a autorização do Ministro das Infraestruturas e da Habitação.
 
 Nestes termos, e em conformidade com o disposto na alínea b) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 53-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-b-2021-165721068), de 23 de junho, e na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, conjugado com o disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, manda o Governo, pelo Ministro das Infraestruturas e da Habitação, ao abrigo de competência delegada, o seguinte:
 
-1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato para a empreitada para a «EN14 - Interface Rodoferroviário - Santana, incluindo nova ponte sobre o Rio Ave», até ao montante global de (euro) 8 000 000.
+1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato para a empreitada para a «EN14 - Interface Rodoferroviário - Santana, incluindo nova ponte sobre o [nome]», até ao montante global de (euro) 8 000 000.
 
 2 - Os encargos orçamentais decorrentes da execução do contrato acima referido são repartidos da seguinte forma:
 

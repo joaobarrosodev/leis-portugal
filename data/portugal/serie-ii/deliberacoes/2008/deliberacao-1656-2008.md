@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1189982:por
 title: Deliberação n.º 1656/2008
 short_title: null
-summary: Progressão, precedida de avaliação curricular, de Gilberto António Albuquerque Melo como assistente graduado de radioterapia
+summary: Progressão, precedida de avaliação curricular, de [nome] como assistente graduado de radioterapia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação de 20/05/2008, do Conselho de Administração deste Instituto:
 
-Gilberto António Albuquerque Melo, assistente de radioterapia do quadro deste Instituto, de nomeação definitiva, homologada a acta da comissão de avaliação curricular que aprova a sua progressão à categoria de assistente graduada de radioterapia, do quadro deste Instituto, com efeitos a partir de 01/03/2008. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de radioterapia do quadro deste Instituto, de nomeação definitiva, homologada a acta da comissão de avaliação curricular que aprova a sua progressão à categoria de assistente graduada de radioterapia, do quadro deste Instituto, com efeitos a partir de 01/03/2008. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 5 de Junho de 2008. - O Administrador Hospitalar, José Miguel Perpétuo.

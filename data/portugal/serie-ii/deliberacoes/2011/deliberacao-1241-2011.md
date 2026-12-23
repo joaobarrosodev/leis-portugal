@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Nos termos e para os efeitos previstos no n.º 5 do artigo 12.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de Outubro, torna-se público que a Câmara Municipal de Ponte da Barca, em reunião ordinária de 16 de Maio de 2011, aprovou afectar os seguintes trabalhadores ao Gabinete de Prospectiva, Planeamento e Desenvolvimento Económico (equipa multidisciplinar):
 
-Alexandra Falcão de Araújo;
+[nome];
 
-André Duarte de Oliveira Primo
+[nome]
 
 20/05/2011. - O Presidente da Câmara, António Vassalo Abreu.
 

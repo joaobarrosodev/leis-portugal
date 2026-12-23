@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:863734194:por
 title: Despacho (extrato) n.º 4930/2024
 short_title: null
-summary: Autoriza a alteração ao contrato de trabalho em funções públicas a termo resolutivo certo celebrado com Rosa Maria
-  Mira Antunes.
+summary: Autoriza a alteração ao contrato de trabalho em funções públicas a termo resolutivo certo celebrado com [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 4930/2024
 
-Por despacho da Presidente do Instituto Politécnico de Beja de 19 de fevereiro de 2024 foi autorizada a alteração ao contrato de trabalho em funções públicas a termo resolutivo certo, celebrado em 19 de setembro de 2023, com Rosa Maria Mira Antunes, para o Instituto Politécnico de Beja, para o regime de tempo parcial de 59,5 %, no período de 21 de fevereiro de 2024 a 31 de julho de 2024.
+Por despacho da Presidente do Instituto Politécnico de Beja de 19 de fevereiro de 2024 foi autorizada a alteração ao contrato de trabalho em funções públicas a termo resolutivo certo, celebrado em 19 de setembro de 2023, com [nome], para o Instituto Politécnico de Beja, para o regime de tempo parcial de 59,5 %, no período de 21 de fevereiro de 2024 a 31 de julho de 2024.
 
 19 de fevereiro de 2024. - A Presidente do Instituto Politécnico de Beja, Maria de Fátima Nunes de Carvalho.
 

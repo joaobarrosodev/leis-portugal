@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação do Conselho de Curadores para homologação da eleição do Reitor da Universidade do Porto
 
-O Conselho Geral da Universidade do Porto, em 6 de maio de 2022, após audição pública dos 4 (quatro) candidatos, reuniu-se e elegeu Reitor o Professor Doutor António Manuel de Sousa Pereira, para o mandato de quatro anos, entre 2022 e 2026, conforme artigo 87.º do RJIES e artigo 33.º dos Estatutos desta Universidade, eleição que foi homologada pelo Conselho de Curadores da respetiva Fundação a 13 de maio de 2022, nos termos do disposto na alínea c) do artigo 9.º dos Estatutos da Fundação da Universidade do Porto.
+O Conselho Geral da Universidade do Porto, em 6 de maio de 2022, após audição pública dos 4 (quatro) candidatos, reuniu-se e elegeu Reitor o Professor Doutor [nome], para o mandato de quatro anos, entre 2022 e 2026, conforme artigo 87.º do RJIES e artigo 33.º dos Estatutos desta Universidade, eleição que foi homologada pelo Conselho de Curadores da respetiva Fundação a 13 de maio de 2022, nos termos do disposto na alínea c) do artigo 9.º dos Estatutos da Fundação da Universidade do Porto.
 
 26 de maio de 2022. - O Presidente do Conselho Geral, Doutor Fernando Freire de Sousa.
 

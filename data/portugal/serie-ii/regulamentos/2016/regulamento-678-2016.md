@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ A Administração e Gestão das Piscinas da Associação Recreativa Alfandeguens
 
 ###### Artigo 5.º — Reservas das piscinas
 
-A Câmara Municipal de Alfândega da Fé poderá reservar a utilização das piscinas quando o entender, para provas desportivas, utilização pelas escolas e outros fins julgados convenientes. As associações de carácter social, de apoio à infância, à terceira idade e aos deficientes, desde que inseridas em ações concertadas e desde que solicitem à Câmara Municipal de Alfândega da Fé, atempadamente e por escrito (ex.: para o email gabinetepresidencia.cmaf@gmail.com), terão acesso às piscinas a título gratuito.
+A Câmara Municipal de Alfândega da Fé poderá reservar a utilização das piscinas quando o entender, para provas desportivas, utilização pelas escolas e outros fins julgados convenientes. As associações de carácter social, de apoio à infância, à terceira idade e aos deficientes, desde que inseridas em ações concertadas e desde que solicitem à Câmara Municipal de Alfândega da Fé, atempadamente e por escrito (ex.: para o email [número]), terão acesso às piscinas a título gratuito.
 
 ###### Artigo 6.º — Horário e períodos de funcionamento
 

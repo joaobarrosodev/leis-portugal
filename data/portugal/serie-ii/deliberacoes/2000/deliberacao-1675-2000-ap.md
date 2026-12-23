@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,30 +90,30 @@ Autorizada a prorrogação do regime de horário acrescido, por quatro meses imp
 
 De 1 de Setembro a 31 de Dezembro de 2000:
 
-Aida Maria Costa Mendes.
+[nome].
 
-Alexandra Maria Silva Ferreira.
+[nome].
 
-Cláudia Fátima Pereira Rodrigues.
+[nome].
 
-Helen Margaret Grant Santos.
+[nome].
 
-Hélio Manuel da Conceição Lopes.
+[nome].
 
-Jorge Manuel Franco Marques.
+[nome].
 
-José Avelino Carrapiço Mata.
+[nome].
 
-Lídia Marques Bernardo Braz.
+[nome].
 
-Luísa Maria Dias Vilela.
+[nome].
 
-Sónia Isabel Xavier da Costa.
+[nome].
 
-Vera Cristina Mendes Carapinha.
+[nome].
 
 De 1 de Outubro de 2000 a 31 de Janeiro de 2001:
 
-Rui Manuel Serrão Pacheco.
+[nome].
 
 13 de Setembro de 2000. - O Administrador-Delegado, Vítor Carvalho Mota.

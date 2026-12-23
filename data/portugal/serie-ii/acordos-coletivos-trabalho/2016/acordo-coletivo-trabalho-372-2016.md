@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,9 +118,9 @@ O Regime do Contrato de Trabalho em Funções Públicas, doravante abreviadament
 
 Atendendo às especificidades dos serviços que a Junta de Freguesia de Aveiras de Cima presta aos seus munícipes e utentes, aos meios disponíveis para a prossecução dos objetivos, e ainda aos interesses legítimos dos trabalhadores, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública entre:
 
-A Junta de Freguesia de Aveiras de Cima, adiante designado por EEP, aqui representado pelo seu Presidente António Rodrigues Torrão, com poderes para o ato, e
+A Junta de Freguesia de Aveiras de Cima, adiante designado por EEP, aqui representado pelo seu Presidente [nome], com poderes para o ato, e
 
-O Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionarias e Afins, adiante designado por STAL, aqui representado por João Carlos Quintino Samina Coelho e Alexandra Margarida Cardoso Rebeca Vital, na qualidade de dirigentes Nacionais do STAL mandatários em substituição dos representantes legais estatutariamente definidos, com poderes para o ato.
+O Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionarias e Afins, adiante designado por STAL, aqui representado por [nome], na qualidade de dirigentes Nacionais do STAL mandatários em substituição dos representantes legais estatutariamente definidos, com poderes para o ato.
 
 ### Capítulo I — Âmbito e vigência
 
@@ -516,15 +518,15 @@ Aveiras de Cima, 14 de maio de 2014.
 
 Pelo Empregador Público:
 
-António Rodrigues Torrão, Presidente da Junta de Freguesia de Aveiras de Cima.
+[nome], Presidente da Junta de Freguesia de Aveiras de Cima.
 
 Pela Associação Sindical:
 
 STAL - Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionarias e Afins:
 
-João Carlos Quintino Samina Coelho, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
 
-Alexandra Margarida Cardoso Rebeca Vital, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
 
 Depositado em 13 de julho de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 228/2016, a fl. 35 do Livro n.º 2.
 

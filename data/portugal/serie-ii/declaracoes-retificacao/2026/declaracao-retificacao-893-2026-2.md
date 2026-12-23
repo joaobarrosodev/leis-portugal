@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão o [Aviso n.º 7165/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/7165-2026-1079638568), publicado no Diário da República, 2.ª série, n.º 62, de 30 de março de 2026, referente à renovação da comissão de serviço, retifica-se o mesmo, de modo que onde se lê:
 
-«Para o cargo de direção intermédia de 1.º grau, como Dirigente do Departamento de Polícia Municipal, Isabel de Morais Ribeiro da Silva Lobo, Técnica Superior, com efeitos a partir de 1 de abril de 2026, por meu despacho de 12 de março de 2026.»
+«Para o cargo de direção intermédia de 1.º grau, como Dirigente do Departamento de Polícia Municipal, [nome], Técnica Superior, com efeitos a partir de 1 de abril de 2026, por meu despacho de 12 de março de 2026.»
 
 deve ler-se:
 
-«Para o cargo de direção intermédia de 1.º grau, como dirigente do Departamento de Polícia Municipal, designada ‘Comandante’ Isabel de Morais Ribeiro da Silva Lobo, Subintendente na carreira de Oficial Superior da Polícia de Segurança Pública, com efeitos a partir de 1 de abril de 2026, por meu despacho de 12 de março de 2026.»
+«Para o cargo de direção intermédia de 1.º grau, como dirigente do Departamento de Polícia Municipal, designada ‘Comandante’ [nome], Subintendente na carreira de Oficial Superior da Polícia de Segurança Pública, com efeitos a partir de 1 de abril de 2026, por meu despacho de 12 de março de 2026.»
 
 21 de abril de 2026. - O Presidente da Câmara, Ricardo Manuel Veia Calé.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 Portaria n.º 305/2003 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que o licenciado José Saul Barroso Letras, pertencente ao quadro de pessoal do extinto Centro Regional de Segurança Social de Lisboa e Vale do Tejo, cessou em 19 de Dezembro de 1999 o exercício de funções dirigentes no cargo de director de serviços de Administração e que o mesmo reúne os requisitos legais para provimento na categoria de assessor:
+Considerando que o licenciado [nome], pertencente ao quadro de pessoal do extinto Centro Regional de Segurança Social de Lisboa e Vale do Tejo, cessou em 19 de Dezembro de 1999 o exercício de funções dirigentes no cargo de director de serviços de Administração e que o mesmo reúne os requisitos legais para provimento na categoria de assessor:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Segurança Social e do Trabalho, o seguinte:
 

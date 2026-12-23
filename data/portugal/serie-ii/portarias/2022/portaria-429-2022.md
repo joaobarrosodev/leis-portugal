@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181459060:por
 title: Portaria n.º 429/2022
 short_title: null
-summary: Louvor concedido ao Chefe Marcos Araújo
+summary: Louvor concedido ao Chefe [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,13 +84,13 @@ validation:
 
 # Portaria n.º 429/2022
 
-Louvo o Chefe n.º 154980, Marcos André da Silva Araújo, do Corpo de Segurança Pessoal da Unidade Especial de Polícia da PSP, pela extraordinária competência profissional, abnegação e lealdade com que exerceu a função de chefe de equipa de segurança pessoal.
+Louvo o Chefe n.º [número], [nome], do Corpo de Segurança Pessoal da Unidade Especial de Polícia da PSP, pela extraordinária competência profissional, abnegação e lealdade com que exerceu a função de chefe de equipa de segurança pessoal.
 
 Pessoa de fácil trato, dotado de uma postura extremamente correta e com uma total disponibilidade para o serviço, desempenhou as suas funções com elevado empenho, lealdade e espírito de sacrifício. Sendo detentor de grande profissionalismo, pautou sempre a sua conduta de forma responsável e rigorosa.
 
 Releva-se a forma dedicada e exemplar como contribuiu para o cumprimento das missões atribuídas, garantindo a minha segurança em diversas ocasiões. Desempenhou a função com elevado sentido de responsabilidade, perícia, segurança e zelo, garantindo o cumprimento de todas as missões atribuídas de modo irrepreensível. Transmitiu confiança e tranquilidade nas situações necessárias.
 
-Pelo exposto, é de inteira justiça manifestar o meu reconhecimento público pelos serviços que o Chefe Marcos Araújo prestou, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelo exposto, é de inteira justiça manifestar o meu reconhecimento público pelos serviços que o Chefe [nome] prestou, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

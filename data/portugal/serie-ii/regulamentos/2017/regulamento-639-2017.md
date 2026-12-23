@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Regulamento n.º 639/2017
 
-Ao abrigo do [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, a Egas Moniz - Cooperativa de Ensino Superior, CRL, entidade instituidora da Escola Superior de Saúde Egas Moniz e do Instituto Superior de Ciências da Saúde Egas Moniz, publica o regulamento Propriedade Intelectual.
+Ao abrigo do [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, a Egas Moniz - Cooperativa de Ensino Superior, CRL, entidade instituidora da Escola Superior de Saúde [nome] e do Instituto Superior de Ciências da Saúde [nome], publica o regulamento Propriedade Intelectual.
 
 4 de dezembro de 2017. - O Presidente da Direção da Egas Moniz, CRL, José João Baltazar Mendes.
 

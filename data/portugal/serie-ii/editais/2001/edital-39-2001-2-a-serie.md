@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,14 +158,14 @@ d) Quaisquer outros documentos que os candidatos considerem relevantes para a su
 
 13 - O júri terá a seguinte composição:
 
-Presidente - Maria Helena Pato Pita Negrão da Silva Pires, professora-coordenadora.
+Presidente - [nome], professora-coordenadora.
 
-1.º vogal efectivo - Antónia Maria Nicolau Espadinha, professora-adjunta.
+1.º vogal efectivo - [nome], professora-adjunta.
 
-2.º vogal efectivo - Maria Cecília Pereira Serrão, professora-adjunta.
+2.º vogal efectivo - [nome], professora-adjunta.
 
-1.º vogal suplente - Ana Maria da Silva Henriques Diogo, professora-adjunta.
+1.º vogal suplente - [nome], professora-adjunta.
 
-2.º vogal suplente - Maria Isabel Oliveira Flores Dias Leonardo, professora-adjunta.
+2.º vogal suplente - [nome], professora-adjunta.
 
 11 de Janeiro de 2001. - A Presidente do Conselho Directivo, Maria Teresa Silva Santos.

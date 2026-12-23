@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ Não são considerados os pedidos para além do mês seguinte ao da entrada do r
 
 6 - A desistência do serviço requerido será obrigatoriamente comunicada aos serviços da Câmara com antecedência mínima de cinco dias úteis.
 
-7 - Em caso de força maior, como avaria do autocarro ou impedimento do motorista, a Câmara não assume a responsabilidade de substituição do autocarro, informando de tal facto a entidade requisitante com a maior urgência possível.
+7 - Em caso de força maior, como avaria do autocarro ou impedimento do motorista, a [nome] não assume a responsabilidade de substituição do autocarro, informando de tal facto a entidade requisitante com a maior urgência possível.
 
 8 - Em caso de acidente que provoque a imobilização do veículo, as despesas ocasionais com o regresso das pessoas e eventual alojamento das mesmas, ficam a cargo da entidade requisitante.
 

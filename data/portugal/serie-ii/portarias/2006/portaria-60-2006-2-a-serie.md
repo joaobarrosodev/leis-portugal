@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,18 +100,18 @@ Portaria n.º 60/2006 (2.ª série). - Manda o Chefe do Estado-Maior da Força A
 
 Oficiais TOCART RC:
 
-ASPOFG TOCART 132893-L, Tiago Alexandre Rebelo de Sousa Pinto, BA 6.
+ASPOFG TOCART [número], [nome], BA 6.
 
-ASPOFG TOCART 132857-D, Alexandre José de Sousa Félix, BA 4.
+ASPOFG TOCART [número], [nome], BA 4.
 
-ASPOFG TOCART 132856-F, Catarina Teodoro Abalada de Carvalho, BA 11.
+ASPOFG TOCART [número], [nome], BA 11.
 
-ASPOFG TOCART 132863-J, Francisco Eduardo Gomes Casais, BA 11.
+ASPOFG TOCART [número], [nome], BA 11.
 
-ASPOFG TOCART 132859-L, Marta Susana Nascimento Jesus, BA 11.
+ASPOFG TOCART [número], [nome], BA 11.
 
 Contam a antiguidade e os efeitos administrativos desde 24 de Julho de 2004.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-13 de Outubro de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, João Manuel Mendes de Oliveira, TGEN/PILAV.
+13 de Outubro de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

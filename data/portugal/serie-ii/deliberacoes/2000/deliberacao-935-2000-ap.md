@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 935/2000 - AP. - Por deliberação de 27 de Abril de 2000 do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil:
 
-Maria Judite Piedade Ramos Freitas de Castro, técnica especialista de radiologia - autorizada a passagem ao regime de horário acrescido de 42 horas semanais, ao abrigo do artigo 75.º, do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
+[nome], técnica especialista de radiologia - autorizada a passagem ao regime de horário acrescido de 42 horas semanais, ao abrigo do artigo 75.º, do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
 
 18 de Maio de 2000. - O Administrador-Delegado, Manuel Andrade.

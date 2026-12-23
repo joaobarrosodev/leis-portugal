@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ validation:
 
 # Deliberação n.º 1529/2003
 
-Deliberação n.º 1529/2003. - Nos termos e ao abrigo do disposto no artigo 6.º do [Decreto-Lei n.º 408/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1998-186752), de 21 de Dezembro, nos artigos 35.º e seguintes do Código do Procedimento Administrativo, nos artigos 27.º, 28.º e 29.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e no artigo 29.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, a direcção do Instituto do Cinema, Audiovisual e Multimédia, em reunião ordinária de 18 de Setembro de 2003, deliberou delegar na directora do Departamento Administrativo e Financeiro, Maria Filomena Allen Serras Pereira Furtado, os poderes necessários para autorizar e emitir os meios de pagamento.
+Deliberação n.º 1529/2003. - Nos termos e ao abrigo do disposto no artigo 6.º do [Decreto-Lei n.º 408/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1998-186752), de 21 de Dezembro, nos artigos 35.º e seguintes do Código do Procedimento Administrativo, nos artigos 27.º, 28.º e 29.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e no artigo 29.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, a direcção do Instituto do Cinema, Audiovisual e Multimédia, em reunião ordinária de 18 de Setembro de 2003, deliberou delegar na directora do Departamento Administrativo e Financeiro, [nome], os poderes necessários para autorizar e emitir os meios de pagamento.
 
 A presente deliberação produz efeitos a partir de 18 de Setembro de 2003.
 
-23 de Setembro de 2003. - A Direcção: Elísio Oliveira - José Pedro Ribeiro - Maria Teresa Simões Loureiro.
+23 de Setembro de 2003. - A Direcção: [nome] - [nome] - [nome].

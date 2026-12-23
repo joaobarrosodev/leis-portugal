@@ -4,7 +4,7 @@ id: pt:dre:914768749:por
 title: Declaração de Retificação n.º 370/2025/2
 short_title: null
 summary: Retifica o Despacho (extrato) n.º 168/2025, publicado no Diário da República, 2.ª série, n.º 2, de 3 de janeiro de
-  2025, referente ao contrato da docente Ana Paula Portela Soromenho Fernandes.
+  2025, referente ao contrato da docente [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 370/2025/2
 
-Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 168/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/168-2025-901997984), no Diário da República, 2.ª série, n.º 2, de 3 de janeiro de 2025, retifica-se que onde se lê «a renovação e alteração do contrato» deve ler-se «a alteração do contrato», para a docente «Ana Paula Portela Soromenho Fernandes».
+Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 168/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/168-2025-901997984), no Diário da República, 2.ª série, n.º 2, de 3 de janeiro de 2025, retifica-se que onde se lê «a renovação e alteração do contrato» deve ler-se «a alteração do contrato», para a docente «[nome]».
 
 31 de março de 2025. - A Administradora, Doutora Maria de Lurdes Pedro.
 

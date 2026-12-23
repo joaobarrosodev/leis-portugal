@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Gonçalo Nuno Bértolo Gordalina Lopes, Presidente da Câmara Municipal, no uso 
 
 Mais torna público que, o referido projeto de regulamento municipal, em razão da natureza da matéria que disciplina, vai ser submetido, pelo prazo de 30 dias úteis, contados da sua publicação no Diário da República, a audiência das seguintes entidades, a saber: NERLEI - Associação Empresarial da Região de Leiria, Startupleiria, Associação para a Promoção do Empreendedorismo, Inovação e Novas Tecnologias; ACILIS - Associação de Comércio, Indústria, Serviços e Turismo da Região de Leiria e Agência para o Investimento e Comércio Externo de Portugal, E. P. E., abreviadamente designada por AICEP, E. P. E., em cumprimento do disposto no artigo 100.º do Código do Procedimento Administrativo e, ainda, a consulta pública para recolha de sugestões, em cumprimento do disposto do disposto nos n.os 1 e 2 do artigo 101.º do mesmo Código, bem como publicitado na Internet, no sítio institucional do Município de Leiria.
 
-Durante o período de consulta pública, qualquer interessado pode apresentar, por escrito, sugestões que considere relevantes no âmbito do presente procedimento, conforme preceituado no n.º 2 do citado artigo 101.º do Código de Procedimento Administrativo, devendo ser dirigidas à Vereadora Dr.ª Catarina Louro, na qualidade de responsável pela direção do procedimento, por correio eletrónico para cmleiria@cm-leiria.pt ou correio postal para Município de Leiria, Largo da República, 2414-006 Leiria, identificando devidamente o interveniente e o procedimento administrativo.
+Durante o período de consulta pública, qualquer interessado pode apresentar, por escrito, sugestões que considere relevantes no âmbito do presente procedimento, conforme preceituado no n.º 2 do citado artigo 101.º do Código de Procedimento Administrativo, devendo ser dirigidas à Vereadora Dr.ª [nome], na qualidade de responsável pela direção do procedimento, por correio eletrónico para cmleiria@cm-leiria.pt ou correio postal para Município de Leiria, Largo da República, 2414-006 Leiria, identificando devidamente o interveniente e o procedimento administrativo.
 
 Projeto de Regulamento do Parque Empresarial de Monte Redondo
 

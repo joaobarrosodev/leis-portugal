@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 803/2001 - AP. - Por deliberações dos conselhos de administração da Administração Regional de Saúde do Centro e da Administração Regional de Saúde do Norte de 24 de Janeiro e de 22 de Fevereiro de 2001, respectivamente:
 
-Isabel Maria Gonçalves Costa, assistente de ortopedia - autorizada a transferência para este Hospital, com efeitos a partir de 15 de Março de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de ortopedia - autorizada a transferência para este Hospital, com efeitos a partir de 15 de Março de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 23 de Março de 2001. - O Administrador-Delegado, Jorge Nobre Mourão.

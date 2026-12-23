@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -414,6 +416,6 @@ Além de publicado no Diário da República, o presente regulamento será public
 
 O presente regulamento entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 
-Data: 17-03-2010. - Nome: Rui Alberto Martins Teixeira, Cargo: Presidente.
+Data: 17-03-2010. - Nome: [nome]: Presidente.
 
 203047011

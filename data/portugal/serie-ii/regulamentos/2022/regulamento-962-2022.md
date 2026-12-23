@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,9 +108,9 @@ Preâmbulo
 
 Uma das atribuições das instituições de ensino superior é a contribuição para a cooperação internacional e para a aproximação entre os povos, com especial destaque para os países de língua portuguesa e os países europeus. Conforme referem as alíneas h) e j) do n.º 3 do artigo 4.º dos Estatutos, para o pleno exercício da sua missão compete ao IPCA "Promover a mobilidade de estudantes e docentes, tanto a nível nacional como internacional, designadamente no espaço europeu de ensino superior;" e "Promover o intercâmbio cultural, científico e técnico com instituições e organismos nacionais e estrangeiras, através da mobilidade de estudantes, docentes, investigadores e pessoal não docente, do desenvolvimento de programas educacionais e de investigação com base em parcerias, da contribuição para a cooperação internacional, em especial com os países de língua oficial portuguesa."
 
-A internacionalização é um dos pilares estratégicos do IPCA em que os princípios que regem a mobilidade são intrínsecos ao modus operandi do IPCA. Através da participação em programas internacionais que promovem oportunidades de mobilidade aos seus estudantes, pessoal docente e não docente, para fins de aprendizagem, estágio ou formação, o IPCA procura reforçar o seu posicionamento internacional através de um conjunto de parcerias de referência, concretizadas através dos Projetos e Acordos de Cooperação, em que se destacam a integração nas Universidades Europeias através da Regional University Network RUN-EU; bem como as parcerias no âmbito do Programa Erasmus + e os protocolos de mobilidade em outros continentes.
+A internacionalização é um dos pilares estratégicos do IPCA em que os princípios que regem a mobilidade são intrínsecos ao modus operandi do IPCA. Através da participação em programas internacionais que promovem oportunidades de mobilidade aos seus estudantes, pessoal docente e não docente, para fins de aprendizagem, estágio ou formação, o IPCA procura reforçar o seu posicionamento internacional através de um conjunto de parcerias de referência, concretizadas através dos Projetos e Acordos de Cooperação, em que se destacam a integração nas Universidades Europeias através da Regional University Network RUN-EU; bem como as parcerias no âmbito do Programa [nome] + e os protocolos de mobilidade em outros continentes.
 
-É objetivo do IPCA incentivar e promover oportunidades de candidatura a programas de mobilidade nestes quadros de referência, nomeadamente no âmbito do programa Erasmus+ e de outros programas de cooperação, como uma das formas de internacionalização dos seus estudantes, pessoal docente e não docente, proporcionando-lhes a concretização de experiências profissionais, interculturais e linguísticas que contribuem para o seu enriquecimento enquanto cidadãos do mundo, e de forma a reforçar a transparência na prossecução dos procedimentos relativos à implementação das diferentes tipologias de programas.
+É objetivo do IPCA incentivar e promover oportunidades de candidatura a programas de mobilidade nestes quadros de referência, nomeadamente no âmbito do programa [nome]+ e de outros programas de cooperação, como uma das formas de internacionalização dos seus estudantes, pessoal docente e não docente, proporcionando-lhes a concretização de experiências profissionais, interculturais e linguísticas que contribuem para o seu enriquecimento enquanto cidadãos do mundo, e de forma a reforçar a transparência na prossecução dos procedimentos relativos à implementação das diferentes tipologias de programas.
 
 Tendo presente o compromisso com os princípios orientadores assumidos e reforçados institucionalmente na candidatura à ECHE 2021-2027 (European Charter for Higher Education), que concede a licença ao IPCA para trabalhar com os programas comunitários na área do Ensino Superior, o IPCA elaborou o presente regulamento em conformidade com o disposto no artigo 7.º dos Estatutos do IPCA, homologados pelo [Despacho Normativo n.º 1-A/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/1-a-2019-122574727), de 14 de junho, e na alínea g) do n.º 1 do artigo 8.º do Regime Jurídico das Instituições de Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, conjugado com o n.º 1 do artigo 16.º do mesmo diploma legal, que enquadra a "cooperação e o intercâmbio cultural, científico e técnico com instituições congéneres, nacionais e estrangeiras" na esfera de atribuições das instituições de ensino superior competindo-lhes, designadamente, estabelecer acordos de associação ou de cooperação para o incentivo à mobilidade de estudantes e docentes.
 
@@ -144,7 +146,7 @@ a) Assumir uma postura proativa com vista à ampla disseminação das oportunida
 
 b) Proceder à abertura de candidaturas aos vários programas;
 
-c) Garantir a existência de Acordos de Mobilidade e Acordos Inter Institucionais Erasmus+ (AII) que possibilitem o enquadramento da mobilidade;
+c) Garantir a existência de Acordos de Mobilidade e Acordos Inter [nome]+ (AII) que possibilitem o enquadramento da mobilidade;
 
 d) Garantir, através do Plano de Reconhecimento Académico (PRA), que os planos de estudos/planos de trabalho para estágios reúnem as condições necessárias ao posterior reconhecimento académico referente ao período de mobilidade realizado;
 
@@ -154,9 +156,9 @@ f) Apoiar os estudantes no preenchimento do Training/Learning Agreement (LA)/Onl
 
 g) Assegurar a atribuição de financiamento considerando o processo de validação, avaliação e seriação dos candidatos realizado pelas Escolas;
 
-h) No caso do Programa Erasmus+, inserir os dados referentes a todos os fluxos de mobilidade nas Plataformas criadas pela Comissão Europeia para o efeito, nomeadamente a Mobility Tool+ e Beneficiary Module;
+h) No caso do Programa [nome]+, inserir os dados referentes a todos os fluxos de mobilidade nas Plataformas criadas pela Comissão Europeia para o efeito, nomeadamente a Mobility Tool+ e [nome];
 
-i) Conceder as licenças da Online Linguistic Support e confirmar a sua concretização pelos participantes Erasmus+;
+i) Conceder as licenças da Online Linguistic Support e confirmar a sua concretização pelos participantes [nome]+;
 
 j) Monitorizar, em articulação com as Escolas, a qualidade das mobilidades e zelar pela sua boa implementação;
 
@@ -166,9 +168,9 @@ l) Enviar aos Serviços de Ação Social a informação relativa aos estudantes 
 
 m) Assegurar a boa condução do processo de reconhecimento académico em articulação com os Coordenadores de Mobilidade e os Serviços Académicos;
 
-n) Elaborar os relatórios intercalares e finais de execução dos projetos no âmbito do Programa Erasmus+;
+n) Elaborar os relatórios intercalares e finais de execução dos projetos no âmbito do Programa [nome]+;
 
-o) Garantir a visibilidade do IPCA e do Programa Erasmus+ e outros programas de cooperação através da disseminação eficaz dos resultados decorrentes da implementação dos Programas;
+o) Garantir a visibilidade do IPCA e do Programa [nome]+ e outros programas de cooperação através da disseminação eficaz dos resultados decorrentes da implementação dos Programas;
 
 p) Estimular os efeitos multiplicadores das mobilidades em cooperações futuras;
 
@@ -180,7 +182,7 @@ a) Assumir uma postura proativa com vista à ampla disseminação da oferta acad
 
 b) Proceder à abertura de candidaturas aos vários programas;
 
-c) Garantir a existência de Acordos de Mobilidade e Acordos Inter Institucionais Erasmus+ (AII) que possibilitem o enquadramento da mobilidade;
+c) Garantir a existência de Acordos de Mobilidade e Acordos Inter [nome]+ (AII) que possibilitem o enquadramento da mobilidade;
 
 d) Assegurar que as candidaturas reúnem as condições necessárias para a posterior avaliação e validação dos Coordenadores de Mobilidade;
 
@@ -200,7 +202,7 @@ j) Enviar, às Instituições parceiras, os Transcripts of Records e Certificado
 
 a) Assumir uma postura proativa com vista à ampla disseminação interna das possibilidades de mobilidade para pessoal docente e não docente de forma a potenciar a mais ampla postura Institucional do IPCA relativamente à Internacionalização;
 
-b) Garantir a existência de Acordos de Mobilidade e Acordos Inter Institucionais Erasmus+ (AII) que possibilitem o enquadramento da mobilidade de pessoal docente e não docente;
+b) Garantir a existência de Acordos de Mobilidade e Acordos Inter [nome]+ (AII) que possibilitem o enquadramento da mobilidade de pessoal docente e não docente;
 
 c) Solicitar à Direção de Recursos Humanos confirmação de vínculo do candidato e demais informações necessárias para o procedimento de atribuição de bolsa;
 
@@ -208,7 +210,7 @@ d) Validar informação presente no Mobility Agreement e garantir que as ativida
 
 e) Solicitar à instituição de acolhimento, se ainda não tiver sido feito pelo candidato, a assinatura do Mobility Agreement;
 
-f) Inserir os dados referentes a todos os fluxos de mobilidade nas Plataformas criadas pela Comissão Europeia para o efeito, nomeadamente a Mobility Tool+ e Beneficiary Module;
+f) Inserir os dados referentes a todos os fluxos de mobilidade nas Plataformas criadas pela Comissão Europeia para o efeito, nomeadamente a Mobility Tool+ e [nome];
 
 g) Realizar os procedimentos internos necessários para a atribuição da bolsa referente ao período de mobilidade, nos casos em que a mobilidade se realize ao abrigo de projetos com financiamento para estas atividades.
 
@@ -222,9 +224,9 @@ b) Atribuir à figura do Coordenador de Mobilidade, a competência para a análi
 
 6.1 - No âmbito das atribuições gerais
 
-a) Apresentar ao GRI um relatório das ações de disseminação e atividades implementadas na respetiva Escola, para efeitos de submissão e envio do relatório, pelo GRI, à Agência Nacional Erasmus+;
+a) Apresentar ao GRI um relatório das ações de disseminação e atividades implementadas na respetiva Escola, para efeitos de submissão e envio do relatório, pelo GRI, à Agência Nacional [nome]+;
 
-b) Seguir as orientações da política institucional IPCA para a internacionalização e adequar, se necessário, os procedimentos internos da Escolas às regras e orientações dos Programas de Mobilidade, e nomeadamente do Programa Erasmus+ e da Comissão Europeia.
+b) Seguir as orientações da política institucional IPCA para a internacionalização e adequar, se necessário, os procedimentos internos da Escolas às regras e orientações dos Programas de Mobilidade, e nomeadamente do Programa [nome]+ e da Comissão Europeia.
 
 6.2 - No âmbito da Mobilidade outgoing:
 
@@ -266,7 +268,7 @@ Devem ser observadas, quando existam, as regras próprias de funcionamento dos p
 
 2 - A apresentação de candidatura a mobilidade não pressupõe aceitação nem atribuição automática de financiamento;
 
-3 - As candidaturas à mobilidade no âmbito específico do programa Erasmus+ podem beneficiar de uma subvenção, desde que exista financiamento disponível e sejam respeitados todos os critérios de elegibilidade (gerais e específicos) e as regras de atribuição de apoio financeiro Erasmus+ no IPCA, em pleno respeito pelas regras do Programa Erasmus+;
+3 - As candidaturas à mobilidade no âmbito específico do programa [nome]+ podem beneficiar de uma subvenção, desde que exista financiamento disponível e sejam respeitados todos os critérios de elegibilidade (gerais e específicos) e as regras de atribuição de apoio financeiro [nome]+ no IPCA, em pleno respeito pelas regras do Programa [nome]+;
 
 4 - Os estudantes do IPCA efetuam a sua candidatura para admissão a programas de mobilidade através do preenchimento de um formulário próprio disponibilizado pelos serviços competentes da instituição;
 
@@ -274,7 +276,7 @@ Devem ser observadas, quando existam, as regras próprias de funcionamento dos p
 
 a) Ler atentamente a informação disponibilizada no site do IPCA no que diz respeito às condições para a realização de um período de mobilidade no estrangeiro;
 
-b) Ler a documentação relativa à participação no Programa Erasmus+ e outros programas de cooperação e mobilidade disponibilizada online e inteirar-se dos procedimentos obrigatórios para participar no mesmo;
+b) Ler a documentação relativa à participação no Programa [nome]+ e outros programas de cooperação e mobilidade disponibilizada online e inteirar-se dos procedimentos obrigatórios para participar no mesmo;
 
 c) Recolher toda a informação e documentos necessários para preencher o Formulário de Candidatura/ Contrato de Estudos;
 
@@ -350,7 +352,7 @@ b) No sentido de alargar o âmbito da cooperação, de reforçar a colaboração
 
 ###### Artigo 10.º — Atribuição de Bolsas
 
-1 - A atribuição de bolsas está dependente da dotação financeira atribuída pelas Entidades financiadoras (ex. Agência Nacional Erasmus+) ao IPCA.
+1 - A atribuição de bolsas está dependente da dotação financeira atribuída pelas Entidades financiadoras (ex. Agência Nacional [nome]+) ao IPCA.
 
 2 - As bolsas serão atribuídas prioritariamente aos estudantes que, no mesmo ciclo de estudos, não tenham sido beneficiados com outra bolsa de estudos ou de estágio.
 

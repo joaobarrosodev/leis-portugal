@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:129218704:por
 title: Regulamento n.º 130/2020
 short_title: null
-summary: Regulamento de Utilização do Parque de Estacionamento do Centro Comercial a Céu Aberto
+summary: Regulamento de Utilização do Parque de Estacionamento do Centro Comercial a [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Regulamento n.º 130/2020
 
-Maria da Conceição Cipriano Cabrita, Presidente da Câmara Municipal de Vila Real de Santo António, torna público que, por deliberação tomada em reunião ordinária da Câmara Municipal realizada em 10 de dezembro de 2019, nos termos do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, durante o período de 30 dias, a contar da data da publicação do presente edital, é submetido a discussão pública o Projeto de Regulamento de Utilização do Parque de Estacionamento do Centro Comercial a Céu Aberto e respetivos anexos, durante o qual poderá ser consultado nesta Câmara Municipal, durante as horas normais de expediente, e sobre ele serem formuladas, por escrito, as observações tidas por conveniente, dirigidas à Presidente da Câmara Municipal de Vila Real de Santo António.
+Maria da Conceição Cipriano Cabrita, Presidente da Câmara Municipal de Vila Real de Santo António, torna público que, por deliberação tomada em reunião ordinária da Câmara Municipal realizada em 10 de dezembro de 2019, nos termos do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, durante o período de 30 dias, a contar da data da publicação do presente edital, é submetido a discussão pública o Projeto de Regulamento de Utilização do Parque de Estacionamento do Centro Comercial a [nome] e respetivos anexos, durante o qual poderá ser consultado nesta Câmara Municipal, durante as horas normais de expediente, e sobre ele serem formuladas, por escrito, as observações tidas por conveniente, dirigidas à Presidente da Câmara Municipal de Vila Real de Santo António.
 
 6 de fevereiro de 2020. - A Presidente da Câmara, Maria da Conceição Cipriano Cabrita.
 
-Regulamento de Utilização do Parque de Estacionamento do Centro Comercial a Céu Aberto
+Regulamento de Utilização do Parque de Estacionamento do Centro Comercial a [nome]
 
-Com a revisão da política de estacionamento e com o desenvolvimento do Centro Comercial a Céu Aberto, urge a necessidade de definir as normas de utilização dos parques de estacionamento cuja exploração caberá ao Município de Vila Real de Santo António.
+Com a revisão da política de estacionamento e com o desenvolvimento do Centro Comercial a [nome], urge a necessidade de definir as normas de utilização dos parques de estacionamento cuja exploração caberá ao Município de Vila Real de Santo António.
 
 No sentido de acautelar os interesses do público em geral e, em especial, dos moradores, comerciantes, profissionais liberais e ou atividades análogas e ainda trabalhadores deficientes das áreas abrangidas por zonas de estacionamento de duração limitada, é instituído os regimes de Avença Geral e Avença Especial que se rege pelas regras estipuladas nas seguintes normas.
 

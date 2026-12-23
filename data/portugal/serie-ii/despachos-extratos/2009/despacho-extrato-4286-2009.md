@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3184721:por
 title: Despacho (extracto) n.º 4286/2009
 short_title: null
-summary: Autoriza a renovação do contrato administrativo de provimento de Ilídio Tomás Lopes, equiparado a professor-adjunto
-  da ESGTS, deste Instituto
+summary: Autoriza a renovação do contrato administrativo de provimento de [nome], equiparado a professor-adjunto da ESGTS,
+  deste Instituto
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Despacho (extracto) n.º 4286/2009
 
-Por despacho de 3 de Dezembro de 2008, da Presidente deste Instituto foi a Ilídio Tomás Lopes, autorizada a renovação do contrato administrativo de provimento como Equiparado a Professor Adjunto, em regime de tempo integral e exclusividade, para exercer funções na ESGTS, deste Instituto, por urgente conveniência de serviço, pelo período de 2 anos com efeitos reportados a 8 de Novembro de 2008, com a remuneração correspondente ao escalão 1, índice 185, do estatuto remuneratório do pessoal docente do ensino superior politécnico. (Não carece de visto ou anotação do Tribunal de Contas.)
+Por despacho de 3 de Dezembro de 2008, da Presidente deste Instituto foi a [nome], autorizada a renovação do contrato administrativo de provimento como Equiparado a Professor Adjunto, em regime de tempo integral e exclusividade, para exercer funções na ESGTS, deste Instituto, por urgente conveniência de serviço, pelo período de 2 anos com efeitos reportados a 8 de Novembro de 2008, com a remuneração correspondente ao escalão 1, índice 185, do estatuto remuneratório do pessoal docente do ensino superior politécnico. (Não carece de visto ou anotação do Tribunal de Contas.)
 
 28 de Janeiro de 2009. - O Administrador, Pedro Maria Nogueira Carvalho.

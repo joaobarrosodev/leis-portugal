@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,11 +120,11 @@ e) Gabinete de Assessoria Técnica e;
 
 f) Gabinete de Auditoria Interna.
 
-1.2 - Vogal do Conselho Diretivo, Dr. Pedro Miguel Guerreiro da Silva:
+1.2 - Vogal do Conselho Diretivo, Dr. [nome]:
 
 a) a g) […]
 
-1.3 - Vogal do Conselho Diretivo, Dr.ª Maria da Luz Rodrigues António:
+1.3 - Vogal do Conselho Diretivo, Dr.ª [nome]:
 
 a) Direção de Serviços de Repositório Institucional;
 
@@ -130,7 +132,7 @@ b) Direção de Serviços de Sistemas de Informação, à exceção do Departame
 
 c) Direção de Serviços de Administração de Recursos.
 
-2 - Delibera ainda delegar na Diretora da Direção de Serviços de Regulamentação Jurídico-Económica, a Licenciada Vera Lúcia Jorge Gaiola, a competência para, em matéria de transporte de mercadorias perigosas, conceder as autorizações especiais de circulação, previstas no n.º 1 do artigo 8.º da Portaria n.º 281/2019, de 30 de agosto, aos veículos enunciados no respetivo artigo 1.º
+2 - Delibera ainda delegar na Diretora da Direção de Serviços de Regulamentação Jurídico-Económica, a Licenciada [nome], a competência para, em matéria de transporte de mercadorias perigosas, conceder as autorizações especiais de circulação, previstas no n.º 1 do artigo 8.º da Portaria n.º 281/2019, de 30 de agosto, aos veículos enunciados no respetivo artigo 1.º
 
 3 - A presente Deliberação revoga o Despacho n.º 12169/2022, de 4 de outubro, publicado na 2.ª série do Diário da República n.º 201, de 18 de outubro e produz efeitos a partir do dia 25 de setembro de 2025, ficando, como tal, ratificados todos os atos praticados pelos membros do Conselho Diretivo do IMT, I. P., nos termos da presente alteração da distribuição de pelouros e das competências ora delegadas, até à presente data.
 

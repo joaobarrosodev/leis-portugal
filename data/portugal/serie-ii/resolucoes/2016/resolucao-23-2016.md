@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ A delegação nacional no Comité das Regiões da União Europeia, composta por 
 
 Os membros deste Comité, e respetivos suplentes, são representantes das pessoas coletivas territoriais regionais e locais, sendo quer titulares de um mandato eleitoral a nível regional ou local, quer politicamente responsáveis perante uma assembleia eleita. Desta regra resulta que o mandato do membro do Comité das Regiões cessa por renúncia, devendo o membro renunciante notificar o Presidente do Comité da sua decisão por escrito, cessando assim, nos termos do Regimento deste Comité, o mandato daquele membro.
 
-Recentemente, José Luís Pereira Carneiro, que, na qualidade de Presidente da Câmara Municipal de Baião, havia sido nomeado pelo Conselho da União Europeia como membro efetivo do Comité das Regiões, renunciou ao mandato. Assim, importa proceder à correspondente substituição propondo-se, para o efeito, Luís Miguel da Silva Mendonça Alves, Presidente da Câmara Municipal de Caminha.
+Recentemente, [nome], que, na qualidade de Presidente da Câmara Municipal de Baião, havia sido nomeado pelo Conselho da União Europeia como membro efetivo do Comité das Regiões, renunciou ao mandato. Assim, importa proceder à correspondente substituição propondo-se, para o efeito, Luís Miguel da Silva Mendonça Alves, Presidente da Câmara Municipal de Caminha.
 
 Foi consultada a Associação Nacional de Municípios Portugueses.
 
@@ -118,7 +120,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-Propor ao Conselho da União Europeia a substituição de José Luís Pereira Carneiro, membro efetivo da delegação nacional e representante dos municípios no Comité das Regiões da União Europeia, que renunciou ao cargo, por Luís Miguel da Silva Mendonça Alves, Presidente da Câmara Municipal de Caminha.
+Propor ao Conselho da União Europeia a substituição de [nome], membro efetivo da delegação nacional e representante dos municípios no Comité das Regiões da União Europeia, que renunciou ao cargo, por Luís Miguel da Silva Mendonça Alves, Presidente da Câmara Municipal de Caminha.
 
 21 de julho de 2016. - O Primeiro-Ministro, António Luís Santos da Costa.
 

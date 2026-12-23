@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ Por ter saído com inexactidão, rectifica-se o aviso n.º 9937/2010, publicado 
 
 «11 - Composição do júri:
 
-Professora Doutora Maria Filomena Mendes Gaspar, Presidente da ESEL»
+Professora [nome], Presidente da ESEL»
 
 deve ler-se:
 
 «11 - Composição do júri:
 
-Presidente - Prof.ª Doutora Maria Filomena Mendes Gaspar, presidente da ESEL»
+Presidente - Prof.ª [nome], presidente da ESEL»
 
 25 de Maio de 2010. - A Vice-Presidente, Helena Matos Silva.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Edital n.º 449/2001 (2.ª série) - AP. - Dr. António Carlos Figueiredo, presi
 
 Torna público que, em cumprimento da deliberação desta Câmara Municipal de 14 de Agosto de 2001, bem como da deliberação da Assembleia Municipal de 28 de Setembro de 2001, foi aprovada a alteração ao Regulamento e Tabela de Taxas e Licenças, o qual entra em vigor no prazo de oito dias após a sua publicação no Diário da República.
 
-Para constar se lavrou este edital e outro de igual teor, que vão ser afixados nos locais do costume e ainda nos jornais Notícias de Lafões e Gazeta da Beira.
+Para constar se lavrou este edital e outro de igual teor, que vão ser afixados nos locais do costume e ainda nos jornais Notícias de [nome].
 
 E eu, (Assinatura ilegível), directora do Departamento de Administração Geral, o subscrevi.
 

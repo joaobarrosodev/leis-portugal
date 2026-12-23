@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Data de contrato - 10 de Janeiro de 2002.
 
 1.2 - Beneficiação das infra-estruturas de iluminação pública do centro histórico e zona envolvente.
 
-Teodoro Gomes Alho & Filhos, Lda., Sesimbra - número de identificação fiscal 500721980.
+[nome] & Filhos, Lda., Sesimbra - número de identificação fiscal [número].
 
 Valor - 1 029 760,77 euros, mais IVA - série de preços.
 
@@ -116,7 +118,7 @@ Prazo de execução - 182 dias.
 
 1.3 - Requalificação urbana do centro histórico e zona envolvente.
 
-Henrique da Piedade Matos, Lda., número de identificação fiscal 500906408.
+[nome], Lda., número de identificação fiscal [número].
 
 Valor - 1 148 206,87 euros, mais IVA - série de preços.
 
@@ -124,9 +126,9 @@ Natureza dos trabalhos - arranjos paisagísticos, infra-estruturas urbanas, dren
 
 Prazo de execução: 270 dias.
 
-1.4 - Alargamento e rectificação da EM524 Nó do IC8 a Chimpeles e CM 1131 de Chimpeles aos Moninhos Cimeiros.
+1.4 - Alargamento e rectificação da EM524 Nó do IC8 a Chimpeles e CM 1131 de Chimpeles aos [nome].
 
-Manuel Manso Nunes, Lda., número de identificação fiscal 500681490.
+[nome], Lda., número de identificação fiscal [número].
 
 Valor - 661 335,27 euros, mais IVA - série de preços.
 
@@ -150,7 +152,7 @@ Data de contrato - 27 de Junho de 2002.
 
 2.2 - Construção de ponto de água em Vale Vicente/Agria.
 
-F. Martins - Construções e Obras Públicas, Lda., número de identificação fiscal 503061174.
+[nome] - Construções e Obras Públicas, Lda., número de identificação fiscal [número].
 
 Valor - 8590 euros, mais IVA - preço global.
 

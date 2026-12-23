@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2674031:por
 title: Deliberação n.º 1933/2007
 short_title: null
-summary: Autoriza a passagem ao regime de horário acrescido à enfermeira Paula Pinheiro
+summary: Autoriza a passagem ao regime de horário acrescido à enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1933/2007
 
-Por deliberação do conselho de administração do Hospital de Santa Marta de 26 de Julho de 2007, foi autorizada a passagem ao regime de horário acrescido (quarenta e duas horas semanais) à enfermeira-chefe do quadro deste Hospital, Paula Maria Duarte Pinheiro, pelo período de 60 dias, com início em 1 de Agosto de 2007.
+Por deliberação do conselho de administração do Hospital de Santa Marta de 26 de Julho de 2007, foi autorizada a passagem ao regime de horário acrescido (quarenta e duas horas semanais) à enfermeira-chefe do quadro deste Hospital, [nome], pelo período de 60 dias, com início em 1 de Agosto de 2007.
 
 17 de Setembro de 2007. - O Vogal Executivo, Daniel Ferro.

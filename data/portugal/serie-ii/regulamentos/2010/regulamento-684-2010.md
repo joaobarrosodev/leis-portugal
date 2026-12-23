@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -314,7 +316,7 @@ b) Os Vice-Reitores e Pró-Reitores são avaliados pelo Reitor;
 
 c) Os Directores das unidades orgânicas são avaliados pelos respectivos Presidentes dos Conselhos de Faculdade, de Instituto ou de Escola, consoante o nome da unidade orgânica;
 
-d) Os Subdirectores e Subdirectores adjuntos das unidades orgânicas são avaliados pelos respectivos Directores.
+d) [nome] adjuntos das unidades orgânicas são avaliados pelos respectivos Directores.
 
 ###### Artigo 19.º — Avaliação dos docentes em período experimental
 

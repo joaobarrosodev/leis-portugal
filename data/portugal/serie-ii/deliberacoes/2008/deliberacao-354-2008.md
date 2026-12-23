@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2305942:por
 title: Deliberação n.º 354/2008
 short_title: null
-summary: Afectação da enfermeira especialista, Susana Ermelinda Ferreira Santos, do quadro de pessoal da Administração Regional
-  de Saúde de Lisboa e Vale do Tejo, I.P., Centro de Saúde de Sete Rios, para a Sub-Região de Saúde de Setúbal, Centro de
-  Saúde de Seixal
+summary: Afectação da enfermeira especialista, [nome], do quadro de pessoal da Administração Regional de Saúde de Lisboa e
+  Vale do Tejo, I.P., Centro de Saúde de Sete Rios, para a Sub-Região de Saúde de Setúbal, Centro de Saúde de Seixal
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +85,6 @@ validation:
 
 # Deliberação n.º 354/2008
 
-Por deliberação de 12 de Dezembro de 2007 do conselho directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P., foi autorizada a afectação, da enfermeira especialista, Susana Ermelinda Ferreira Santos, do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P., Centro de Saúde de Sete Rios, para a Sub-Região de Saúde de Setúbal, Centro de Saúde de Seixal, com efeitos a 01/01/2008.
+Por deliberação de 12 de Dezembro de 2007 do conselho directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P., foi autorizada a afectação, da enfermeira especialista, [nome], do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P., Centro de Saúde de Sete Rios, para a Sub-Região de Saúde de Setúbal, Centro de Saúde de Seixal, com efeitos a 01/01/2008.
 
 9 de Janeiro de 2008. - O Coordenador, Rui António Correia Monteiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Resolução n.º 71/2005 (2.ª série). - Os actuais membros do conselho de ger�
 
 De acordo com o disposto nos artigos 15.º e 39.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, os administradores das empresas públicas encontram-se sujeitos ao Estatuto do Gestor Público, aprovado pelo Decreto-Lei n.º 464/82, de 9 de Dezembro.
 
-Considerando que a tutela sectorial da CP - Caminhos de Ferro Portugueses, E. P., nos termos e para os efeitos do disposto no artigo 6.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, desencadeou um procedimento de exoneração de gestores públicos por motivo justificado, tendente a apurar a violação, por parte do administrador daquela empresa António Alfredo Pais da Silva Rosinha, dos deveres de conduta a que está adstrito enquanto gestor público;
+Considerando que a tutela sectorial da CP - Caminhos de Ferro Portugueses, E. P., nos termos e para os efeitos do disposto no artigo 6.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, desencadeou um procedimento de exoneração de gestores públicos por motivo justificado, tendente a apurar a violação, por parte do administrador daquela empresa [nome], dos deveres de conduta a que está adstrito enquanto gestor público;
 
 Considerando que do referido procedimento resultou que o aludido motivo justificado não se verificava, não obstante se concluir pela existência de uma quebra irreversível da relação de confiança entre a tutela e o administrador visado no referido procedimento, conforme descrito e fundamentado no relatório final do procedimento administrativo acima mencionado, do qual foi dado conhecimento ao interessado;
 
@@ -106,9 +108,9 @@ Assim:
 
 Nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, por conveniência de serviço, alicerçada em quebra da relação de confiança, o licenciado António Alfredo Pais da Silva Rosinha do cargo de vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
+1 - Exonerar, por conveniência de serviço, alicerçada em quebra da relação de confiança, o licenciado [nome] do cargo de vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
 
-2 - Exonerar, a seu pedido, o licenciado José Manuel Pires da Fonseca do cargo de vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
+2 - Exonerar, a seu pedido, o licenciado [nome] do cargo de vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
 
 3 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação.
 

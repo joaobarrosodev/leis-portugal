@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,9 +112,9 @@ A Faculdade de Belas Artes da Universidade do Porto (FBAUP), herdeira da Aula de
 
 O valor arquitetónico das suas instalações fica patente na qualidade intrínseca dos edifícios e jardins, incluindo o edifício original oitocentista (antiga Casa de São Lázaro, Casa da Viúva Forbes ou Casa dos Braguinhas), palacete de linguagem erudita Neo-clássica / Beaux-Arts, terminado em 1873, e então considerado um dos mais belos edifícios habitacionais do Porto.
 
-Os pavilhões modernos, construídos entre a década de cinquenta e os anos 90 por alguns dos mais destacados engenheiros e arquitetos da época, entre os quais estará uma das obras-primas do arquiteto Carlos Ramos, foram projetados tendo em consideração as necessidades pedagógicas específicas do ensino artístico, atitude rara e inovadora para a época, e desde logo atribuidora de singularidade ao conjunto arquitetónico.
+Os pavilhões modernos, construídos entre a década de cinquenta e os anos 90 por alguns dos mais destacados engenheiros e arquitetos da época, entre os quais estará uma das obras-primas do arquiteto [nome], foram projetados tendo em consideração as necessidades pedagógicas específicas do ensino artístico, atitude rara e inovadora para a época, e desde logo atribuidora de singularidade ao conjunto arquitetónico.
 
-Os jardins, projetados por Florent Claes no final do século XIX, conservam ainda parte da estrutura original, incluindo espécies arbóreas antigas e valiosas, apesar das profundas alterações sofridas na segunda metade do século XX, que também os enriqueceram com um conjunto de esculturas de autores consagrados, de que são exemplo Barata Feyo, Lagoa Henriques ou José Rodrigues.
+Os jardins, projetados por [nome] no final do século XIX, conservam ainda parte da estrutura original, incluindo espécies arbóreas antigas e valiosas, apesar das profundas alterações sofridas na segunda metade do século XX, que também os enriqueceram com um conjunto de esculturas de autores consagrados, de que são exemplo [nome], Lagoa Henriques ou [nome].
 
 Finalmente, destaca-se o valor artístico do espólio conservado no Museu da FBAUP, cujas coleções de desenho, escultura, gravura e pintura integram obras de grande valor e compõem uma verdadeira aula de história da arte portuguesa desde meados do século XIX até aos nossos dias.
 

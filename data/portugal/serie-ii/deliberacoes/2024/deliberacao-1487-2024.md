@@ -4,7 +4,7 @@ id: pt:dre:896173225:por
 title: Deliberação n.º 1487/2024
 short_title: null
 summary: Delegação de competências do conselho diretivo do Instituto do Emprego e da Formação Profissional, I. P., na diretora
-  do Departamento de Recursos Humanos, licenciada Paula Susana Aparício Gonçalves Matos Ferreira.
+  do Departamento de Recursos Humanos, licenciada [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Deliberação n.º 1487/2024
 
-O Conselho Diretivo, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 143/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2012-179782), de 11 de julho, na atual redação, que aprovou a orgânica do Instituto do Emprego e da Formação Profissional, I. P., abreviadamente designado por IEFP, I. P., e do estabelecido nos artigos 44.º e 46.º do Código do Procedimento Administrativo, no uso das competências próprias, deliberou delegar competências na licenciada Paula Susana Aparício Gonçalves Matos Ferreira para, no âmbito das atribuições que incumbem ao Departamento de Recursos Humanos, exercer os seguintes poderes:
+O Conselho Diretivo, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 143/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2012-179782), de 11 de julho, na atual redação, que aprovou a orgânica do Instituto do Emprego e da Formação Profissional, I. P., abreviadamente designado por IEFP, I. P., e do estabelecido nos artigos 44.º e 46.º do Código do Procedimento Administrativo, no uso das competências próprias, deliberou delegar competências na licenciada [nome] para, no âmbito das atribuições que incumbem ao Departamento de Recursos Humanos, exercer os seguintes poderes:
 
 1 - No âmbito geral:
 

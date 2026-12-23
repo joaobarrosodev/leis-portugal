@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2373857:por
 title: Portaria n.º 58/2008
 short_title: null
-summary: Nomeação do SAJ Paulo Alexandre Monteiro Calca, para cargo AGK na Alemanha
+summary: Nomeação do [nome], para cargo AGK na Alemanha
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do General Chefe do Estado-Maior da Força Aérea, nos termos da alínea a) do nº3 do artigo 1º, Artigo 2º e Artigo 6º do Decreto-Lei nº 55/81 de 31 de Março, conjugado com o nº 3 do Artigo 27º do Decreto-Lei nº 48/93 de 26 de Fevereiro:
 
-1 - Nomear o Sargento-ajudante OPRDET 049695-C Paulo Alexandre Monteiro Calca para o cargo "AGK O1M 0710 SURVEILLANCE OPERATOR" na NAEW&CF E3A Component, em Geilenkirchen, Alemanha.
+1 - Nomear o Sargento-ajudante OPRDET [número] [nome] para o cargo "AGK O1M 0710 SURVEILLANCE OPERATOR" na NAEW&CF E3A Component, em Geilenkirchen, Alemanha.
 
 2 - A presente portaria produz efeitos a partir de 1 de Novembro de 2007.
 

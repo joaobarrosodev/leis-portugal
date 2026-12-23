@@ -28,6 +28,8 @@ legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE lista este diploma como consolidado mas não tem texto consolidado em nenhuma data (verificado em
   2026-11-20).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -99,7 +101,7 @@ validation:
 
 # Despacho (extrato) n.º 10753/2026
 
-Por meu despacho, datado de 21 de julho de 2026, e para efeitos do disposto nos artigos 45.º e 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, na sua redação atual (doravante designada por LTFP), declara-se que os trabalhadores Carolina Borges Ferreira, Carlos Dinis Afonso de Almeida G. Penedo, Daniela Sofia Custódio Simões Filipe, Frederico Maria Morais Branco de Moura e Preza, João Paixão dos Santos Neto, João Pedro Ferreira Limão da Silva, Leidy Constanza Mora Rusinque, Maria Catarina Gomes Pedro Bicho, Renata Isabel Lino dos Santos e Sara Tedesco concluíram, com sucesso, o período experimental na carreira e categoria de técnico superior, de acordo com o processo de avaliação elaborado nos termos do disposto no n.º 3 do artigo 46.º da LTFP, o qual se encontra arquivado nos respetivos processos individuais.
+Por meu despacho, datado de 21 de julho de 2026, e para efeitos do disposto nos artigos 45.º e 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho, na sua redação atual (doravante designada por LTFP), declara-se que os trabalhadores [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] concluíram, com sucesso, o período experimental na carreira e categoria de técnico superior, de acordo com o processo de avaliação elaborado nos termos do disposto no n.º 3 do artigo 46.º da LTFP, o qual se encontra arquivado nos respetivos processos individuais.
 
 > Retificado pelo/a [Declaração de Retificação n.º 856/2026/2 - Diário da República n.º 195/2026, Série II de 2026-10-08](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/856-2026-1178262467), com efeitos a partir de 2026-08-31.
 

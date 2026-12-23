@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 2 - Nos termos do n.º 6 do artigo 25.º da Portaria n.º 233/2022, de 9 de setembro, sempre que a lista de ordenação final contenha um número de candidatos aprovados, superior aos postos de trabalho a ocupar, é sempre constituída uma reserva de recrutamento interna, que pode ser utilizada no prazo máximo de 18 meses.
 
-3 - Nestes termos, por despacho de 09/07/2026 do Reitor da Universidade de Évora, e após consulta à Direção-Geral da Administração e do Emprego Público (DGAEP) tendo a entidade gestora do sistema de requalificação declarado a inexistência de trabalhadores em situação de valorização profissional cujo perfil se adeque às características dos postos de trabalho em causa e tendo sido igualmente determinada a inexistência de candidatos em reserva de recrutamento previamente constituídas no próprio serviço e na Entidade de Recrutamento Centralizado (ERC), foi autorizada a ocupação de um posto de trabalho previsto e não ocupado no mapa de pessoal desta Universidade, da carreira e categoria de assistente operacional, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, pelo candidato ordenado em 3.º lugar, Inês Isabel Guedelha Carapinha.
+3 - Nestes termos, por despacho de 09/07/2026 do Reitor da Universidade de Évora, e após consulta à Direção-Geral da Administração e do Emprego Público (DGAEP) tendo a entidade gestora do sistema de requalificação declarado a inexistência de trabalhadores em situação de valorização profissional cujo perfil se adeque às características dos postos de trabalho em causa e tendo sido igualmente determinada a inexistência de candidatos em reserva de recrutamento previamente constituídas no próprio serviço e na Entidade de Recrutamento Centralizado (ERC), foi autorizada a ocupação de um posto de trabalho previsto e não ocupado no mapa de pessoal desta Universidade, da carreira e categoria de assistente operacional, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, pelo candidato ordenado em 3.º lugar, [nome].
 
 03/08/2026. - A Diretora de Serviços, Maria José Graça.
 

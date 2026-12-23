@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ e) Divisões Sub-regionais integradas na Unidade de Coordenação Territorial, n
 
 1.6 - Exercer as competências ora delegadas nos Vice-Presidentes nas respetivas faltas e impedimentos.
 
-2 - No Vice-Presidente, Professor Doutor Eduardo Anselmo Moreira Fernandes de Castro:
+2 - No Vice-Presidente, Professor Doutor [nome]:
 
 2.1 - As competências relativas às matérias necessárias para a prática de todos os atos no âmbito das seguintes unidades orgânicas:
 
@@ -137,7 +139,7 @@ c) Na Unidade de Planeamento e Desenvolvimento Regional as competências em mat�
 
 2.4 - Autorizar a condução de viaturas oficiais a conferir caso a caso, nos termos do artigo 2.º e seguintes do [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de novembro
 
-3 - No Vice-Presidente, Dr. José Morgado Ribeiro:
+3 - No Vice-Presidente, Dr. [nome]:
 
 3.1 - As competências relativas às matérias necessárias para a prática de todos os atos no âmbito das seguintes unidades orgânicas:
 
@@ -147,7 +149,7 @@ b) Unidade de Coordenação Territorial, exceto nas matérias de Ambiente, Conse
 
 3.2 - Autorizar a condução de viaturas oficiais a conferir caso a caso, nos termos do artigo 2.º e seguintes do [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de novembro.
 
-4 - Na Vice-Presidente, Dr.ª Alexandra Isabel Marques Rodrigues Correia:
+4 - Na Vice-Presidente, Dr.ª [nome]:
 
 4.1 - As competências relativas às matérias necessárias para a prática de todos os atos no âmbito das unidades orgânicas:
 
@@ -161,7 +163,7 @@ d) Unidade de Redes, de Equipamentos e Instalações, no que respeita à matéri
 
 4.2 - Autorizar a condução de viaturas oficiais a conferir caso a caso, nos termos do artigo 2.º e seguintes do [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de novembro.
 
-5 - No Vice-Presidente, Eng.º Pedro Miguel Lima Andrade Matos Geirinhas:
+5 - No Vice-Presidente, Eng.º [nome]:
 
 5.1 - As competências relativas às matérias necessárias para a prática de todos os atos no âmbito das seguintes unidades orgânicas:
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ Torna público que, por deliberação de 30 de Abril de 2003, nos termos da alí
 
 Para constar se publica o presente e outros de igual teor que vão ser afixados nos lugares públicos do estilo.
 
-E eu, Eduardo Luís Varela Rodrigues, director do Departamento Administrativo Financeiro da Câmara Municipal, o subscrevi.
+E eu, [nome], director do Departamento Administrativo Financeiro da Câmara Municipal, o subscrevi.
 
 7 de Maio de 2003. - O Presidente da Câmara, Manuel do Nascimento Martins.
 
@@ -264,7 +266,7 @@ Lordelo - 1 unidade;
 
 Arroios - Torneiros - 1 unidade;
 
-Borbela - Cruz da Timpeira - 1 unidade;
+Borbela - [nome] - 1 unidade;
 
 Mouçós - Abambres-gare, junto à estação da CP - 1 unidade;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Por despachos do director da Faculdade, proferidos por delegação:
 
 De 18 de Outubro de 2006:
 
-Foi concedida equiparação a bolseiro fora do País ao Doutor Joaquim Adelino Correia Ferreira Leite Moreira, professor associado, no período de 10 a 16 de Novembro de 2006.
+Foi concedida equiparação a bolseiro fora do País ao Doutor [nome], professor associado, no período de 10 a 16 de Novembro de 2006.
 
 De 19 de Outubro de 2006:
 
-Foi concedida equiparação a bolseiro fora do País à Doutora Maria Júlia Corte Real de Eça Guimarães, professora auxiliar no período de 23 a 29 de Outubro de 2006.
+Foi concedida equiparação a bolseiro fora do País à Doutora [nome], professora auxiliar no período de 23 a 29 de Outubro de 2006.
 
 24 de Outubro de 2006. - O Secretário, Manuel Sobral Torres.

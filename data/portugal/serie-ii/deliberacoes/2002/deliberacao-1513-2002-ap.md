@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 1513/2002 - AP
 
-Deliberação n.º 1513/2002 - AP. - Por deliberações dos conselhos de administração do Hospital de São Bernardo - Setúbal e Hospital Ortopédico Sant'Iago do Outão, respectivamente de 30 de Abril e de 17 de Maio de 2002:
+Deliberação n.º 1513/2002 - AP. - Por deliberações dos conselhos de administração do Hospital de São Bernardo - Setúbal e Hospital Ortopédico Sant'[nome], respectivamente de 30 de Abril e de 17 de Maio de 2002:
 
-Paulo Alexandre Carabineiro Borges, enfermeiro do Hospital de São Bernardo - Setúbal - autorizado a praticar o regime de acumulação de funções de doze horas semanais, com efeitos a partir de 3 de Junho de 2002. (Isentas de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro do Hospital de São Bernardo - Setúbal - autorizado a praticar o regime de acumulação de funções de doze horas semanais, com efeitos a partir de 3 de Junho de 2002. (Isentas de fiscalização prévia do Tribunal de Contas.)
 
 14 de Junho de 2002. - O Director, Alfredo Lacerda Cabral.

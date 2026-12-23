@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,40 +104,10 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-Nomear para vogal do conselho directivo da Agência Portuguesa de Apoio ao Desenvolvimento (APAD) a licenciada Alzira da Encarnação das Neves Cabrita, com efeitos a partir da data de aprovação.
+Nomear para vogal do conselho directivo da Agência Portuguesa de Apoio ao Desenvolvimento (APAD) a licenciada [nome], com efeitos a partir da data de aprovação.
 
 9 de Novembro de 2000. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.
 
 Currículo síntese
 
-Dados pessoais
-
-Nome - Alzira da Encarnação das Neves Cabrita.
-
-Data de nascimento - [data].
-
-Naturalidade - Moçambique.
-
-Estado civil - casada.
-
-Habilitações académicas - licenciatura em Economia pelo Instituto Superior de Economia (actual ISEG-UTL) em 1974.
-
-Carreira profissional
-
-2000 - directora-geral dos Assuntos Europeus e Relações Internacionais (Ministério das Finanças).
-
-1998-1999 - subdirectora-geral das Relações Económicas Internacionais (Ministério da Economia).
-
-1990-1998 - directora de Serviços das Questões Económicas e Financeiras da Direcção-Geral dos Assuntos Comunitários (Ministério dos Negócios Estrangeiros).
-
-1994 - assessora principal do quadro da Direcção-Geral dos Assuntos Comunitários.
-
-1988-1989 - funcionária das Nações Unidas no PNUD - Moçambique.
-
-1980-1987 - técnica superior principal a assessora do quadro do Departamento Central de Planeamento (actual DPP - Ministério do Planeamento).
-
-1979 - adjunta do Gabinete do Secretário de Estado do Comércio Externo.
-
-1975-1978 - técnica superior do quadro do Departamento Central de Planeamento.
-
-1973-1974 - calculadora do Secretariado Técnico da Presidência do Conselho de Ministros.
+[…]

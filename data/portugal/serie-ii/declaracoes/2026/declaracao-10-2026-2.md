@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,15 +87,15 @@ validation:
 
 Considerando o pedido de escusa apresentado pelo Professor Doutor Pedro Miguel Ferreira Martins Arezes, em virtude da posse como Reitor da Universidade do Minho, o qual foi aprovado nos termos e com os fundamentos previstos no artigo 73.º e seguintes do Código do Procedimento Administrativo, autorizo a alteração da composição do Júri, nomeado por despacho de 03 de setembro de 2025, do concurso documental, de âmbito internacional, para recrutamento de um posto de trabalho de Professor Associado, na área disciplinar de Gestão Industrial e da Tecnologia, do Departamento de Produção e Sistemas da Escola de Engenharia, o qual passa a ter a seguinte composição:
 
-Doutora Ana Paula Ferreira Dias Barbosa Póvoa, Professora Catedrática do Departamento de Engenharia e Gestão do Instituto Superior Técnico da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática do Departamento de Engenharia e Gestão do Instituto Superior Técnico da Universidade de Lisboa;
 
-Doutor José Fernando da Costa Oliveira, Professor Catedrático do Departamento de Engenharia Industrial e Gestão da Faculdade de Engenharia da Universidade do Porto;
+Doutor [nome], Professor Catedrático do Departamento de Engenharia Industrial e Gestão da Faculdade de Engenharia da Universidade do Porto;
 
-Doutor João Carlos de Oliveira Matias, Professor Catedrático do Departamento de Economia, Gestão, Engenharia Industrial e Turismo da Universidade de Aveiro;
+Doutor [nome], Professor Catedrático do Departamento de Economia, Gestão, Engenharia Industrial e Turismo da Universidade de Aveiro;
 
-Doutor Cláudio Manuel Martins Alves, Professor Catedrático do Departamento de Produção e Sistemas da Escola de Engenharia da Universidade do Minho;
+Doutor [nome], Professor Catedrático do Departamento de Produção e Sistemas da Escola de Engenharia da Universidade do Minho;
 
-Doutora Maria Madalena Teixeira Araújo, Professora Catedrática Jubilada do Departamento de Produção e Sistemas da Escola de Engenharia da Universidade do Minho.
+Doutora [nome], Professora Catedrática Jubilada do Departamento de Produção e Sistemas da Escola de Engenharia da Universidade do Minho.
 
 Publique-se no Diário da República.
 

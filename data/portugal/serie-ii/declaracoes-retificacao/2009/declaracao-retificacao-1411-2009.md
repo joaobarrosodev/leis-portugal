@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 95, 
 
 «13 - Composição e identificação do júri:
 
-Presidente - Licenciada Paula Crispim, Directora de Serviços de Planeamento, Orçamento e Conta
+Presidente - Licenciada [nome], Directora de Serviços de Planeamento, Orçamento e Conta
 
-Presidente - Licenciada Filipa Mendonça, Chefe de Divisão de Apoio à Informatização dos Postos Consulares
+Presidente - Licenciada [nome], Chefe de Divisão de Apoio à Informatização dos Postos Consulares
 
 deve ler-se:
 
 «13 - Composição e identificação do júri:
 
-Presidente - Licenciada Filipa Mendonça, Chefe de Divisão de Apoio à Informatização dos Postos Consulares
+Presidente - Licenciada [nome], Chefe de Divisão de Apoio à Informatização dos Postos Consulares
 
 O prazo de candidaturas é prorrogado por mais 10 dias úteis contados a partir da publicação desta rectificação, sem prejuízo das candidaturas já entregues.
 

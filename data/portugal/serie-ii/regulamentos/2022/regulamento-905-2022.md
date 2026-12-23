@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,13 +141,13 @@ Nos termos dos Artigo 14.º, Artigo 26.º e Artigo 40.º-Y do [Decreto-Lei n.º 
 
 22 de julho de 2022. - O Presidente, Salvato Vila Verde Pires Trigo.
 
-Normativa Pedagógica do Funcionamento dos cursos da Escola Superior de Saúde Fernando Pessoa CTeSP, Licenciaturas e Mestrados
+Normativa Pedagógica do Funcionamento dos cursos da Escola Superior de Saúde [nome] CTeSP, Licenciaturas e Mestrados
 
 ### CAPÍTULO I — Normas gerais
 
 ###### Artigo 1.º — Âmbito e aplicação
 
-1 - A presente normativa pedagógica estabelece a estrutura do ensino e aplica-se à candidatura, à matrícula, à inscrição e ao funcionamento dos cursos ministrados na Escola Superior de Saúde Fernando Pessoa (ESS-FP).
+1 - A presente normativa pedagógica estabelece a estrutura do ensino e aplica-se à candidatura, à matrícula, à inscrição e ao funcionamento dos cursos ministrados na Escola Superior de Saúde [nome] (ESS-FP).
 
 2 - A presente normativa fixa também os regimes de frequência, de avaliação dos conhecimentos e das condições de obtenção dos graus académicos que a ESS-FP está autorizada a atribuir.
 

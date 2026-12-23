@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,104 +92,104 @@ Deliberação n.º 2429/2005 - AP. - Por deliberação do conselho de administra
 
 Efeitos a 1 de Abril de 2005:
 
-Teresa Maria Simões de Almeida Lemos, enfermeira especialista.
+[nome], enfermeira especialista.
 
 Efeitos a 1 de Maio de 2005:
 
-Filomena Maria da Conceição Vale Oliveira Barroca, enfermeira graduada.
+[nome], enfermeira graduada.
 
 Efeitos a 22 de Maio de 2005:
 
-Cristina Maria Antunes Martins d'Arrábida, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
 Efeitos a 24 de Maio de 2005:
 
-Ana Cristina Medeiros Oliveira Elias, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Arlete Fátima Amaro Correia, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Fernanda Pedro da Silva Pereira Conceição, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Isabel Maria Carvalho Vieira, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Lucinda Viegas dos Santos e Santiago Maia, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Ivone Fernandes Santos de Ornelas Correia, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria de Jesus Gomes Português Fernandes Martins, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria de Jesus Ribeiro Alves, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria João Martins Amaro Mendes Lopes, enfermeira especialista.
+[nome], enfermeira especialista.
 
-António Manuel Malha dos Santos, enfermeiro especialista.
+[nome], enfermeiro especialista.
 
-Carlos Manuel Ferreira Oliveira Elias, enfermeiro especialista.
+[nome], enfermeiro especialista.
 
 Efeitos a 30 de Maio de 2005:
 
-Ana Luísa Ribeiro Jorge, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Ana Mafalda de Oliveira Aguiar, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Dora Isabel Paiva Faustino, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria de Fátima Pires Teixeira, enfermeira graduada.
+[nome], enfermeira graduada.
 
-António João Amaral Penedo, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
-Rui Alexandre Fernandes Moreira, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
 Efeitos a 1 de Junho de 2005:
 
-Ana Paula dos Anjos Morais, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Maria dos Anjos Mendes Aguillar, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Maria Teresa Candeias Costa Santos, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Olívia Maria Correia Garraio David, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
 Efeitos a 5 de Junho de 2005:
 
-Ana Cristina Teixeira Conceição, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Ana Margarida Matos Branco, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Ana Paula Araújo Fialho Mateus, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Célia Maria Gomes Antunes de Matos, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Dulce Maria Marques Ramos Filipe, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Esperança Ramos Conceição Neto Vera Cruz, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Lucília Maria Martins Mendes, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Adelaide Duarte Abreu Pereira, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Cristina Ramalho Pereira Esteves, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria João Mendes Ferreira Félix, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria de Lurdes Ruivo Oliveira, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria do Rosário Evaristo Esteves, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Saraiva Pires Carvalho Barbosa, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Mércia Paula Brito Teixeira Sousa Prado, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Paula Cristina Godinho Lopes, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Teresa de Jesus Alves Afonso, enfermeira graduada.
+[nome], enfermeira graduada.
 
 Efeitos a 7 de Junho de 2005:
 
-Adelaide Maria Melaneo Ameixoeiro Amado Costa, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Elsa Augusta Rodrigues Jesus Franco, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Elsa Cristina Caeiro do Couto Dias, enfermeira graduada.
+[nome], enfermeira graduada.
 
 6 de Junho de 2005. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria

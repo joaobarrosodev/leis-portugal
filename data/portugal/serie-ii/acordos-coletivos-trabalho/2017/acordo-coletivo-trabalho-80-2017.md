@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -935,9 +937,9 @@ Hugo Martins, Presidente do Conselho de Administração dos SIMAR.
 
 Pela Associação Sindical:
 
-Maria de Fátima Amaral, Vice-Presidente do STAL, Membro da Direção Nacional e Mandatário.
+[nome], Vice-Presidente do STAL, Membro da Direção Nacional e Mandatário.
 
-Cristina Maria Saavedra Torres, Membro da Direção Nacional e Mandatário.
+[nome], Membro da Direção Nacional e Mandatário.
 
 Depositado em 12 de setembro de 2017, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 95/2017, a fl. 58 do Livro n.º 2.
 

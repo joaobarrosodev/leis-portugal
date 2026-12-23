@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 664/2012
 
-O edifício do Centro Distrital de Solidariedade e Segurança Social de Setúbal foi projetado pelo arquiteto Raul Chorão Ramalho em 1968, definindo uma tipologia de edifício de serviço público onde as questões de espacialidade, volume e integração urbana são fundamentais.
+O edifício do Centro Distrital de Solidariedade e Segurança Social de Setúbal foi projetado pelo arquiteto [nome] em 1968, definindo uma tipologia de edifício de serviço público onde as questões de espacialidade, volume e integração urbana são fundamentais.
 
 O edifício é um bloco de planta retangular dividido em três pisos, que se desenvolvem em torno de um pátio interior, com fachadas de betão armado intercaladas por janelas de vidro. As paredes interiores são totalmente envidraçadas e nos alçados laterais a marcação dos pisos é feita por floreiras salientes.
 

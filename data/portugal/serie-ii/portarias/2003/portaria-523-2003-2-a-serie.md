@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,96 +106,96 @@ Alferes
 
 a) TINF:
 
-ASPOF TINF, 131007 A, Carlos Eduardo Almeida Delgado Mogas da Silva, DINFA.
+ASPOF TINF, [número] A, [nome], DINFA.
 
-ASPOF TINF, 130938 C, Licínio Jorge Godinho Simões, DINFA.
+ASPOF TINF, [número] C, [nome], DINFA.
 
-ASPOF TINF, 130947 B, Celso Filipe Ferreira Sousa Matos, BALUM.
+ASPOF TINF, [número] B, [nome], BALUM.
 
-ASPOF TINF, 131026 H, Nuno Miguel Sampaio de Melo, CFMTFA.
+ASPOF TINF, [número] H, [nome], CFMTFA.
 
-ASPOF TINF, 130942 A, Daniel José Fava Safara, BA6.
+ASPOF TINF, [número] A, [nome], BA6.
 
-ASPOF TINF, 130946 D, Humberto Carlos Pereira Cardoso Rodrigues de Oliveira, CFMTFA.
+ASPOF TINF, [número] D, [nome], CFMTFA.
 
-ASPOF TINF, 131010 A, Jorge Miguel Vieira Marques Pereira, BA4.
+ASPOF TINF, [número] A, [nome], BA4.
 
-ASPOF TINF, 130999 E, Carla Lígia Ferreira dos Santos, BA4.
+ASPOF TINF, [número] E, [nome], BA4.
 
-ASPOF TINF, 131015 B, Daniel Jorge Barreiros Fonseca, BA1.
+ASPOF TINF, [número] B, [nome], BA1.
 
 b) TOCC:
 
-ASPOF TOCC, 130997 J, Maria Manuela Machado Sabarigo, BA6.
+ASPOF TOCC, [número] J, [nome], BA6.
 
-ASPOF TOCC, 130944 H, Andreia Rute de Sousa Marques, CFMTFA.
+ASPOF TOCC, [número] H, [nome], CFMTFA.
 
-ASPOF TOCC, 131001 B, Isaac Manuel Domingues Moreira, COFA.
+ASPOF TOCC, [número] B, [nome], COFA.
 
-ASPOF TOCC, 130996 L, Maria Eduarda Medeiros de Campos Baptista, BA4.
+ASPOF TOCC, [número] L, [nome], BA4.
 
 c) TOMET:
 
-ASPOF TOMET, 131024 A, Pedro Miguel Portela Miranda, BA11.
+ASPOF TOMET, [número] A, [nome], BA11.
 
-ASPOF TOMET, 130943 K, Mário Tiago Carreira Serrano, BA4.
+ASPOF TOMET, [número] K, [nome], BA4.
 
-ASPOF TOMET, 131013 F, Eduardo Jorge das Neves Saraiva, BA4.
+ASPOF TOMET, [número] F, [nome], BA4.
 
-ASPOF TOMET, 131003 J, Cláudia Milena Pedrosa Jordão, BA4.
+ASPOF TOMET, [número] J, [nome], BA4.
 
-ASPOF TOMET, 131006 C, Mário Miguel Bacalhau Pedrosa, BA4.
+ASPOF TOMET, [número] C, [nome], BA4.
 
 d) TOCART:
 
-ASPOF TOCART, 130012 B, Luís Gabriel de Carvalho Bettencourt Moniz, BA4.
+ASPOF TOCART, [número] B, [nome], BA4.
 
-ASPOF TOCART, 131008 K, Casimiro Miguel Gaspar da Cunha, BA11.
+ASPOF TOCART, [número] K, [nome], BA11.
 
-ASPOF TOCART, 131023 C, Fernando de Vasconcelos Barbosa, BA4.
+ASPOF TOCART, [número] C, [nome], BA4.
 
-ASPOF TOCART, 131000 D, João Paulo Mengo Correa Grilo, BA4.
+ASPOF TOCART, [número] D, [nome], BA4.
 
-ASPOF TOCART, 130995 B, João Domingos Teles Soares da Silva, BA11.
+ASPOF TOCART, [número] B, [nome], BA11.
 
-ASPOF TOCART, 130994 D, Ferdinando Diamantino Rodrigues de Matos, BA11.
+ASPOF TOCART, [número] D, [nome], BA11.
 
-ASPOF TOCART, 131012 H, César Manuel Batista Simões, BA6.
+ASPOF TOCART, [número] H, [nome], BA6.
 
-ASPOF TOCART, 131025 K, Tânia Alexandra Mateus e Silva, COFA.
+ASPOF TOCART, [número] K, [nome], COFA.
 
-ASPOF TOCART, 131021 G, Bruno Henrique Aguiar Sousa, BA4.
+ASPOF TOCART, [número] G, [nome], BA4.
 
-ASPOF TOCART, 130940 E, Carlos Luciano Domingues Teixeira, BA4.
+ASPOF TOCART, [número] E, [nome], BA4.
 
 e) TODCI:
 
-ASPOF TODCI, 131028 D, Hugo Daniel Valente Henriques, COFA.
+ASPOF TODCI, [número] D, [nome], COFA.
 
-ASPOF TODCI, 130998 G, Teresa Sofia de Oliveira Bastos, COFA.
+ASPOF TODCI, [número] G, [nome], COFA.
 
-ASPOF TODCI, 131018 G, Martim Edgar Rodrigues Pintado de Ferreira Augusto, COFA.
+ASPOF TODCI, [número] G, [nome], COFA.
 
-ASPOF TODCI, 131019 E, Filipe Manuel Rodrigues Gonçalves, COFA.
+ASPOF TODCI, [número] E, [nome], COFA.
 
-ASPOF TODCI, 131011 K, Tiago José Monteiro Marques, COFA.
+ASPOF TODCI, [número] K, [nome], COFA.
 
-ASPOF TODCI, 131002 L, Maria João Silva Inácio, COFA.
+ASPOF TODCI, [número] L, [nome], COFA.
 
-ASPOF TODCI, 131004 G, Tiago Ludgero de Oliveira Fernandes, COFA.
+ASPOF TODCI, [número] G, [nome], COFA.
 
 f) PA:
 
-ASPOF PA-OFI, 131005 E, Nélson Manuel Nunes Cardoso, BA4.
+ASPOF PA-OFI, [número] E, [nome], BA4.
 
-ASPOF PA-OFI, 131017 J, Filipe José Narciso Regueira, COFA.
+ASPOF PA-OFI, [número] J, [nome], COFA.
 
-ASPOF PA-OFI, 131050 L, Pedro Leandro Ferreira Fontes, BA4.
+ASPOF PA-OFI, [número] L, [nome], BA4.
 
-ASPOF PA-OFI, 131014 D, Ricardo Jorge Fontes Leite Ferreira de Jesus, BA4.
+ASPOF PA-OFI, [número] D, [nome], BA4.
 
 Contam a antiguidade e os efeitos administrativos desde 22 de Dezembro de 2002.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-17 de Fevereiro de 2003. - Por Delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal da Força Aérea, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+17 de Fevereiro de 2003. - Por Delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal da Força Aérea, [nome], TGEN/PILAV.

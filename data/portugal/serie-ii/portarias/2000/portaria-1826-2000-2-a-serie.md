@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,8 +106,8 @@ Quadro de oficiais PIL:
 
 Major:
 
-CAP PIL Q (032135-E) Pedro José Roma Guimarães - BA6.
+CAP PIL Q ([número]) [nome] - BA6.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ PIL (018532-K) José Carlos Birrento Martins do Nacimento Rodrigues, verificada em 31 de Dezembro de 1999. Conta a antiguidade e os efeitos administrativos desde 30 de Junho de 2000. Fica colocado na respectiva lista de antiguidade à esquerda do MAJ PIL (038721-F) Sérgio Manuel de Oliveira Leão. É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ PIL ([número]) [nome], verificada em 31 de Dezembro de 1999. Conta a antiguidade e os efeitos administrativos desde 30 de Junho de 2000. Fica colocado na respectiva lista de antiguidade à esquerda do MAJ PIL ([número]) [nome]. É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-23 de Outubro de 2000. - O Chefe do Estado-Maior da Força Aérea, interino, António José Vaz Afonso, TGEN/PILAV.
+23 de Outubro de 2000. - O Chefe do Estado-Maior da Força Aérea, interino, [nome], TGEN/PILAV.

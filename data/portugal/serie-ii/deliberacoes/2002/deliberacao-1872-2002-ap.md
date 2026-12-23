@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 1872/2002 - AP. - Por deliberação do conselho de administra
 
 Autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, por um período de seis meses, aos seguintes enfermeiros, de 1 de Agosto de 2002 a 31 de Janeiro de 2003:
 
-Isabel Faustino Balbino.
+[nome].
 
-Maria Conceição Mendes Feliciano.
+[nome].
 
-Maria Fátima Rodrigues Silva.
+[nome].
 
-Maria Graça Rito Almeida Mazarelo.
+[nome].
 
-Miguel Angelo Silva Bento Sousa.
+[nome].
 
 30 de Julho de 2002. - A Administradora-Delegada, Maria do Rosário Sabino.

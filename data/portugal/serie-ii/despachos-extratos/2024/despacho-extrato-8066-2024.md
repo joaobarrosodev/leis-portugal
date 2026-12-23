@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -114,33 +116,33 @@ Lista n.º 110/2024
 
 | Nome | Data de Nascimento |
 | --- | --- |
-| Aline Dresch Duarte | 14/02/1984 |
-| Ana Lúcia Tomaz da Silva | 14/06/1980 |
-| Augusto Cesar Ferreira da Silva | 02/03/1993 |
-| Bernardo de Miranda Lopes | 15/09/1980 |
-| Chiara Sabrine Dias Silva | 10/10/2003 |
-| Cleibe Martins Silva | 10/01/1981 |
-| Daniel Rodrigues de Santana | 08/02/1995 |
-| Daniela de Miranda Portela | 29/07/1981 |
-| Fernanda Mendes Xavier | 01/12/1996 |
-| Fernanda Quinetti Paes | 23/12/1987 |
-| Fernando Laurentino Ramirez | 13/02/1988 |
-| Heitor Pinto Ribeiro | 17/07/1987 |
-| Jamile Anne Nunes Nonato da Silva | 05/09/1982 |
-| Jaqueline de Oliveira Silva | 13/07/1983 |
-| Jonas Lupercio de Aguiar e Silva | 05/06/1987 |
-| Josiana dos Santos Silva | 02/12/1978 |
-| Josimara Lima Souza | 25/09/1980 |
-| Lindalva da Silva Freitas Marquez | 22/11/1985 |
-| Lucas de Oliveira Lima | 20/05/1995 |
-| Maycon Adriano de Barros | 02/07/1991 |
-| Neocícero de Jesus Barbosa | 20/09/1995 |
-| Nito Jorge Gomes | 31/12/1985 |
-| Rayssa Silva Ferreira | 19/05/1997 |
-| Renato Carneiro Leão de Oliveira | 07/04/1989 |
-| Robson Leite da Silva Júnior | 10/08/1998 |
-| Rosilene Oliveira Santos | 18/01/1993 |
-| Samanta Rodrigues Costa | 10/12/1996 |
-| Thais Cristina Miranda Maximo | 03/02/1993 |
-| Thais Maria de Souza Evangelista | 21/10/1983 |
-| Tiago Augusto Pavanelli | 14/06/1985 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |

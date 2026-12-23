@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1174342713:por
 title: Despacho (extrato) n.º 11869/2026
 short_title: null
-summary: Extinção, por denúncia, do vínculo de emprego público do técnico de justiça Cláudio Marcos Fernandes Costa.
+summary: Extinção, por denúncia, do vínculo de emprego público do técnico de justiça [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho (extrato) n.º 11869/2026
 
-Em cumprimento do disposto na alínea d) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, que aprova a Lei Geral do Trabalho em Funções Públicas (LTFP), torna-se público que por despacho da Senhora Diretora-Geral da Administração da Justiça, de 14 de setembro de 2026, foi extinto o vínculo de emprego público do técnico de justiça Cláudio Marcos Fernandes Costa, do mapa de pessoal do núcleo de Lisboa do Tribunal Judicial da Comarca de Lisboa Norte, por denúncia de contrato, requerida ao abrigo do disposto no artigo 304.º da LTFP, com efeitos a partir de 14/09/2026.
+Em cumprimento do disposto na alínea d) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, que aprova a Lei Geral do Trabalho em Funções Públicas (LTFP), torna-se público que por despacho da Senhora Diretora-Geral da Administração da Justiça, de 14 de setembro de 2026, foi extinto o vínculo de emprego público do técnico de justiça [nome], do mapa de pessoal do núcleo de Lisboa do Tribunal Judicial da Comarca de Lisboa Norte, por denúncia de contrato, requerida ao abrigo do disposto no artigo 304.º da LTFP, com efeitos a partir de 14/09/2026.
 
 24/09/2026. - A Diretora de Serviços, Susana Ribeiro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 577/2005. - Por deliberação de 30 de Março de 2005 do conselho directivo:
 
-Pedro Lopes, auxiliar administrativo, da carreira de auxiliar administrativo, do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, I. P. - nomeado, em comissão de serviço extraordinária, pelo período de seis meses, a fim de exercer funções correspondentes à carreira de assistente administrativo, tendo em vista a sua reclassificação na categoria de assistente administrativo, nos termos previstos no n.º 2 do artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar administrativo, da carreira de auxiliar administrativo, do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, I. P. - nomeado, em comissão de serviço extraordinária, pelo período de seis meses, a fim de exercer funções correspondentes à carreira de assistente administrativo, tendo em vista a sua reclassificação na categoria de assistente administrativo, nos termos previstos no n.º 2 do artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 7 de Abril de 2005. - A Chefe de Divisão do Gabinete de Gestão de Pessoal, Maria Vitória Costa.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,6 +103,6 @@ deve ler-se:
 
 «[...] Posicionamento remuneratório - 2.ª posição remuneratória da categoria de assistente técnico do nível 7 da tabela remuneratória única.»
 
-8 de junho de 2022. - O Presidente da Junta de Freguesia da União das Freguesias de Valbom (São Pedro), Passô e Valbom (São Martinho), António de Freitas Fonseca.
+8 de junho de 2022. - O Presidente da Junta de Freguesia da União das Freguesias de Valbom (São Pedro), Passô e Valbom (São Martinho), [nome].
 
 315462296

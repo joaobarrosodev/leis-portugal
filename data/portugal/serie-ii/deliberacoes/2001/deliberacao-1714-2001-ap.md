@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1714/2001 - AP. - Por deliberação do conselho de administração de 1 de Agosto de 2001:
 
-Arminda Maria Gonçalves Pedrosa - autorizada a celebração de contrato de trabalho a termo certo, por urgente conveniência de serviço, com início em 13 de Agosto de 2001, com duração de quatro meses, ao abrigo da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção do artigo 18.º do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, para exercer funções correspondentes à categoria de auxiliar de acção médica.
+[nome] - autorizada a celebração de contrato de trabalho a termo certo, por urgente conveniência de serviço, com início em 13 de Agosto de 2001, com duração de quatro meses, ao abrigo da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção do artigo 18.º do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, para exercer funções correspondentes à categoria de auxiliar de acção médica.
 
 23 de Agosto de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

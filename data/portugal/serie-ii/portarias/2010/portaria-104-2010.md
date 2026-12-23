@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2912148:por
 title: Portaria n.º 104/2010
 short_title: null
-summary: Promoção ao posto de tenente do alferes de infantaria n.º 2010992, da GNR, Hugo Renato Rosa Moita
+summary: Promoção ao posto de tenente do alferes de infantaria n.º [número], da GNR, [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 104/2010
 
-Manda o Governo da República Portuguesa, pelo Ministro da Administração Interna, ao abrigo dos artigo 201.º e alínea b) do artigo 212.º, ambos do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, promover, por diuturnidade, ao posto de tenente, em conformidade com o previsto na alínea b) do artigo 198.º do mesmo Estatuto, o alferes de infantaria (2010992) Hugo Renato Rosa Moita (do quadro da Guarda Nacional Republicana), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116.º e 201.º do mencionado Estatuto, a contar de 1 de Outubro de 2007, data a partir da qual, de acordo com a alínea c) do n.º 1 do artigo 125.º do EMGNR, conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto.
+Manda o Governo da República Portuguesa, pelo Ministro da Administração Interna, ao abrigo dos artigo 201.º e alínea b) do artigo 212.º, ambos do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, promover, por diuturnidade, ao posto de tenente, em conformidade com o previsto na alínea b) do artigo 198.º do mesmo Estatuto, o alferes de infantaria ([número]) [nome] (do quadro da Guarda Nacional Republicana), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116.º e 201.º do mencionado Estatuto, a contar de 1 de Outubro de 2007, data a partir da qual, de acordo com a alínea c) do n.º 1 do artigo 125.º do EMGNR, conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto.
 
-Este oficial deverá ser colocado na lista de antiguidade, do seu posto e quadro, imediatamente à direita do tenente de infantaria (2010991) Rui Manuel Lanita Fernandes, por força do n.º 2 do artigo 129.º do mesmo Estatuto.
+Este oficial deverá ser colocado na lista de antiguidade, do seu posto e quadro, imediatamente à direita do tenente de infantaria ([número]) [nome], por força do n.º 2 do artigo 129.º do mesmo Estatuto.
 
 4 de Dezembro de 2009. - O Ministro da Administração Interna, Rui Carlos Pereira.
 

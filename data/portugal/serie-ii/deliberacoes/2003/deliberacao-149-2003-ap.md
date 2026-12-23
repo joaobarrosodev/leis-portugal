@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 149/2003 - AP. - Por deliberação do conselho de administração de 14 de Novembro de 2002:
 
-Maria Helena Teixeira Fonseca e Rui Manuel Costa Ribeiro - nomeados assistentes administrativos, escalão 1, índice 192, após concurso externo geral de ingresso, com efeitos à data da assinatura do termo de posse. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeados assistentes administrativos, escalão 1, índice 192, após concurso externo geral de ingresso, com efeitos à data da assinatura do termo de posse. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 4 de Dezembro de 2002. - A Administradora-Delegada, Maria Regina Vieira.

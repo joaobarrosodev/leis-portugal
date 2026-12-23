@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 386-A/2018
 
-Considerando que a Infraestruturas de Portugal, S. A., pretende lançar o procedimento "EN222-A32/IC2 (Nó de Canedo)/Serrinha" - Estudo Prévio e Projeto de Execução, tendo em vista a elaboração de um projeto rodoviário para desenvolver uma variante à atual Estrada Nacional 222, no âmbito do Programa de Valorização das Áreas Empresariais (PVAE);
+Considerando que a Infraestruturas de Portugal, S. A., pretende lançar o procedimento "EN222-A32/IC2 (Nó de Canedo)/Serrinha" - Estudo Prévio e Projeto de Execução, tendo em vista a elaboração de um projeto rodoviário para desenvolver uma variante à atual Estrada [morada], no âmbito do Programa de Valorização das Áreas Empresariais (PVAE);
 
 Considerando que o artigo 2.º da Lei de Enquadramento Orçamental (LEO), na sua redação atual, determina que o Orçamento do Estado abrange os orçamentos do subsetor da administração central, incluindo os serviços e organismos que não dispõem de autonomia administrativa e financeira, os serviços e fundos autónomos e a segurança social;
 

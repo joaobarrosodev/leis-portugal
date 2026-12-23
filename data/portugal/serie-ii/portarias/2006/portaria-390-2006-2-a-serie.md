@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,10 +87,10 @@ validation:
 
 Portaria n.º 390/2006 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente, desde 3 de Janeiro de 2006, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes em seguida mencionados:
 
-ALF AM adm. finanças RC 06540798, Emanuel Nuno de Gouveia Oliveira da Silva.
+ALF AM adm. finanças RC [número], [nome].
 
-ALF I atirador RC 15676399, Jorge Manuel Rodrigues Cunha.
+ALF I atirador RC [número], [nome].
 
-ALF SP programador RC 16116696, Maurício dos Santos Fernandes.
+ALF SP programador RC [número], [nome].
 
-24 de Janeiro de 2006. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, José Manuel P. Esperança da Silva, COR INF.
+24 de Janeiro de 2006. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

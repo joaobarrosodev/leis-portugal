@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Por ter saído inexata a publicação do Despacho n.º 5405/2026, inserto no Di�
 
 No ponto 2, onde se lê:
 
-«No Adjunto do Diretor, António José Dias dos Santos, grupo 100, delego:»
+«No Adjunto do Diretor, [nome], grupo 100, delego:»
 
 deve ler-se:
 
-«No Adjunto do Diretor, António José Dias dos Santos, grupo 110, delego:»
+«No Adjunto do Diretor, [nome], grupo 110, delego:»
 
 27 de abril de 2026. - O Diretor, Dr. Aníbal Manuel Marques Silva.
 

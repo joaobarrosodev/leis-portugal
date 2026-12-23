@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 874/2004 - AP. - Por deliberação de 27 de Abril de 2004 do conselho de administração do Hospital do Conde do Bracial:
 
-Carla Maria Macieira Antunes Dias, Isabel Pina Martins Gomes Oliveira, Maria Helena Mira Trigueiros Sampaio Foreid, Maria Jesus Bernardino Palminha Gonçalves e Maria Vitória Gonçalves Monteiro, enfermeiras-chefes - autorizado o regime de horário acrescido até 31 de Dezembro de 2004, com início em 1 de Abril de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], enfermeiras-chefes - autorizado o regime de horário acrescido até 31 de Dezembro de 2004, com início em 1 de Abril de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 11 de Fevereiro de 2004. - O Vogal do Conselho de Administração, Varandas de Sousa.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1285024:por
 title: Declaração de Rectificação n.º 1235/2009
 short_title: null
-summary: Declaração de rectificação do louvor n.º 186/2009, ao coronel José Bastos
+summary: Declaração de rectificação do louvor n.º 186/2009, ao coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Declaração de rectificação n.º 1235/2009
 
-Por ter saído com inexactidão o louvor n.º 186/2009, publicado no DR. 2.ª Série n.º 83 de 29 de Abril de 2009, onde se lê "José Carlos de Abreu Bastos, pela forma responsável, determinada e disponível como vem desempenhando nos últimos três anos as suas funções de Adjunto no Conselho Nacional de Planeamento Civil de Emergência".
+Por ter saído com inexactidão o louvor n.º 186/2009, publicado no DR. 2.ª Série n.º 83 de 29 de Abril de 2009, onde se lê "[nome], pela forma responsável, determinada e disponível como vem desempenhando nos últimos três anos as suas funções de Adjunto no Conselho Nacional de Planeamento Civil de Emergência".
 
 "deve ler-se"
 
-Louvo o Coronel INF "CMD" NIM - 00622082 José Carlos de Abreu Bastos, pela forma responsável, determinada e disponível como vem desempenhando nos últimos três anos as suas funções de Adjunto no Conselho Nacional de Planeamento Civil de Emergência.
+Louvo o Coronel INF "CMD" NIM - [número] [nome], pela forma responsável, determinada e disponível como vem desempenhando nos últimos três anos as suas funções de Adjunto no Conselho Nacional de Planeamento Civil de Emergência.
 
 5 de Maio de 2009. - O Vice-Presidente, João Maria de Vasconcelos Piroto, tenente-general.
 

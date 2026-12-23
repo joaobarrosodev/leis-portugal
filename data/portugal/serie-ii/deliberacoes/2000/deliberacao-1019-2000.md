@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1019/2000
 
-Deliberação n.º 1019/2000. - Por deliberação do plenário do Conselho Superior da Magistratura de 11 de Julho de 2000, foi dada por finda, a seu pedido, com efeitos a partir de 14 de Julho de 2000, a comissão de serviço que o juiz de direito António Alexandre dos Reis vinha exercendo como juiz-secretário do Conselho Superior da Magistratura, tendo sido aprovado, por unanimidade, um voto de louvor pela forma discreta, digna, isenta, superiormente competente e até com sacrifício da própria saúde como sempre exerceu as suas funções neste Conselho, honrando-se e honrando a magistratura judicial e relevando em tudo as suas altas qualidades intelectuais e morais de homem e magistrado.
+Deliberação n.º 1019/2000. - Por deliberação do plenário do Conselho Superior da Magistratura de 11 de Julho de 2000, foi dada por finda, a seu pedido, com efeitos a partir de 14 de Julho de 2000, a comissão de serviço que o juiz de direito [nome] vinha exercendo como juiz-secretário do Conselho Superior da Magistratura, tendo sido aprovado, por unanimidade, um voto de louvor pela forma discreta, digna, isenta, superiormente competente e até com sacrifício da própria saúde como sempre exerceu as suas funções neste Conselho, honrando-se e honrando a magistratura judicial e relevando em tudo as suas altas qualidades intelectuais e morais de homem e magistrado.
 
-18 de Julho de 2000. - O Juiz-Secretário, José Eduardo Sapateiro.
+18 de Julho de 2000. - O Juiz-Secretário, [nome].

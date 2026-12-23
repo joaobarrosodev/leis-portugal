@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1038/2003 - AP. - Por deliberação de 17 de Julho de 2003 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria de Lurdes dos Santos Cardoso Costa, auxiliar de alimentação do quadro de pessoal do Instituto da Droga e da Toxicodependência, Delegação Regional do Centro - autorizada a transferência para os serviços de âmbito sub-regional desta Sub-Região de Saúde, com efeitos a 1 de Julho de 2003, na categoria de auxiliar de apoio e vigilância, em lugar deixado vago por reclassificação em assistente administrativo do titular António Manuel Andrade Fernandes, do quadro de pessoal da Administração Regional de Saúde do Centro, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro. (Isento de fiscalização do Tribunal de Contas.)
+[nome], auxiliar de alimentação do quadro de pessoal do Instituto da Droga e da Toxicodependência, Delegação Regional do Centro - autorizada a transferência para os serviços de âmbito sub-regional desta Sub-Região de Saúde, com efeitos a 1 de Julho de 2003, na categoria de auxiliar de apoio e vigilância, em lugar deixado vago por reclassificação em assistente administrativo do titular [nome], do quadro de pessoal da Administração Regional de Saúde do Centro, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro. (Isento de fiscalização do Tribunal de Contas.)
 
 28 de Julho de 2003. - Pelo Coordenador, a Directora de Serviços, Adelaide Maria Carvalho China.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,13 +144,13 @@ d) Lista completa dos documentos apresentados.
 
 7 - Constituição do júri - o júri tem a seguinte constituição:
 
-Presidente - José Mateus Simões Moita, professor-coordenador.
+Presidente - [nome], professor-coordenador.
 
 Vogais efectivos:
 
-Maria Fernanda Ludovina Inácio Matias, professora-coordenadora.
+[nome], professora-coordenadora.
 
-Francisco João Magalhães Calhau, professor-adjunto.
+[nome], professor-adjunto.
 
 O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

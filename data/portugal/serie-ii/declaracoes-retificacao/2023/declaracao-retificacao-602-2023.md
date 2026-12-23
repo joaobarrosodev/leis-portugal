@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 143, de 25 de julho de 2023, o [Edital n.º 1348/2023](https://diariodarepublica.pt/dr/detalhe/edital/1348-2023-216140835), retifica-se que onde se lê:
 
-«Doutor Paulo Alexandre Carreira Mateus, Professor Catedrático, Departamento de Matemática, Instituto Superior Técnico, Universidade de Lisboa;
+«Doutor [nome], Professor Catedrático, Departamento de Matemática, Instituto Superior Técnico, Universidade de Lisboa;
 
-Doutor Paulo Alexandre Carreira Mateus, Professor Catedrático, Instituto Superior Técnico, Universidade de Lisboa.»
+Doutor [nome], Professor Catedrático, Instituto Superior Técnico, Universidade de Lisboa.»
 
 deve ler-se:
 
-«Doutor Paulo Alexandre Carreira Mateus, professor catedrático, Departamento de Matemática, Instituto Superior Técnico, Universidade de Lisboa.»
+«Doutor [nome], professor catedrático, Departamento de Matemática, Instituto Superior Técnico, Universidade de Lisboa.»
 
 27 de julho de 2023. - A Vice-Presidente para a Gestão Administrativa, Prof.ª Helena Geirinhas Ramos.
 

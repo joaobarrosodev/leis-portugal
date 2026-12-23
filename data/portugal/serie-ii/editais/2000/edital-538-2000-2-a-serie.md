@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 538/2000 (2.ª série)
 
-Edital n.º 538/2000 (2.ª série). - Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
+Edital n.º 538/2000 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
 
 1 - Está aberto concurso documental para recrutamento de um professor-adjunto para a Escola Superior de Tecnologia e Gestão deste Instituto, no Departamento de Tecnologia Química, área científica de Processos de Polimerização, Especialização em Caracterização Química de Polímeros, pelo prazo de 30 dias seguidos, a partir da publicação do presente edital no Diário da República, a que poderão concorrer:
 
@@ -158,12 +160,12 @@ Entrevista.
 
 7 - O júri terá a seguinte constituição:
 
-Presidente - Prof. Doutor Alírio Egídio Rodrigues, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Presidente - Prof. [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
 Vogais:
 
-Prof. Doutor Mário Rui Pinto Ferreira Nunes da Costa, professor associado da Faculdade de Engenharia, da Universidade do Porto.
+Prof. [nome], professor associado da Faculdade de Engenharia, da Universidade do Porto.
 
-Prof. Doutor José Luís Esteves, professor auxiliar da Faculdade de Engenharia, da Universidade do Porto.
+Prof. [nome], professor auxiliar da Faculdade de Engenharia, da Universidade do Porto.
 
 14 de Julho de 2000. - O Presidente, Dionísio Afonso Gonçalves.

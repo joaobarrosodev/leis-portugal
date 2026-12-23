@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 1438/2001 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Maria Augusta Ramos Antunes exerce, em comissão de serviço, a cargo de directora de serviços, se mantém no exercício de funções dirigentes desde 15 de Março de 1994, reúne os requisitos legais para o provimento na categoria de assessor principal e requereu a criação do respectivo lugar:
+Considerando que a licenciada [nome] exerce, em comissão de serviço, a cargo de directora de serviços, se mantém no exercício de funções dirigentes desde 15 de Março de 1994, reúne os requisitos legais para o provimento na categoria de assessor principal e requereu a criação do respectivo lugar:
 
 Manda o Governo, pelos Ministros do Trabalho e da Solidariedade e da Reforma do Estado e da Administração Pública, que seja criado no quadro de pessoal do Centro Regional de Segurança Social do Norte, aprovado pela [Portaria n.º 1054/93](https://diariodarepublica.pt/dr/detalhe/portaria/1054-1993-668947), de 21 de Outubro, um lugar de assessor principal da carreira técnica superior, a extinguir quando vagar.
 

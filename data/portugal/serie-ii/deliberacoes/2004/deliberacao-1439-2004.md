@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,6 +108,6 @@ Assim, a Alta Autoridade para a Comunicação Social emite, ao abrigo do dispost
 
 2 - Assim, promoções de programas susceptíveis de influir de modo negativo na formação das crianças, no sentido que decorre do n.º 2 do artigo 24.º da Lei da Televisão, não poderão nunca ter lugar durante os períodos programativos infanto-juvenis, independentemente da sua estrutura de imagem e som.
 
-Esta directiva genérica foi aprovada por unanimidade com votos a favor de Sebastião Lima Rego (relator), Armando Torres Paulo, Artur Portela, José Garibaldi, João Amaral, Maria de Lurdes Monteiro e Carlos Veiga Pereira.
+Esta directiva genérica foi aprovada por unanimidade com votos a favor de [nome] (relator), [nome], [nome], [nome], [nome], [nome].
 
 24 de Novembro de 2004. - O Presidente, Armando Torres Paulo.

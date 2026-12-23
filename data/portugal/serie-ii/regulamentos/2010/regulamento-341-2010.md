@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -314,33 +316,33 @@ Encadernação a cola
 
 a) Monografia (no todo)
 
-GUINCHAT, Claire; MENOU, Michel - Introdução geral às ciências e técnicas de informação. Introd. De Heloísa Prado; Trad. de Míriam Vieira da Cunha. 2.ª ed.
+GUINCHAT, Claire; MENOU, Michel - Introdução geral às ciências e técnicas de informação. Introd. De [nome]; Trad. de [nome]. 2.ª ed.
 
 Brasília:IBICT, 1994. 539 p. (Documentação Hoje, 3). Tradução de: Introduction générale aux sciences et techniques de l'information et de la documentation. ISBN 86-328-002-6.
 
 b) Monografia (partes ou volumes)
 
-Pereira, José Carlos Seabra - Neo-Romantismo. In Dicionário de Literatura Portuguesa. Coord. De Álvaro Manuel Machado. Lisboa: Editorial Presença, 1996. ISBN 2-02-003358. P. 145-149.
+Pereira, [nome] - Neo-Romantismo. In Dicionário de Literatura Portuguesa. Coord. De [nome]. Lisboa: Editorial Presença, 1996. ISBN 2-02-003358. P. 145-149.
 
 c) Teses, dissertações e outras provas académicas
 
-Sousa, Elisabeth Regina da Cruz - Agro-indústria, competitividade e desenvolvimento regional. Salvador: Universidade Federal da Bahia, 1998. 280 f.
+Sousa, [nome] - Agro-indústria, competitividade e desenvolvimento regional. Salvador: Universidade Federal da Bahia, 1998. 280 f.
 
 d) Publicação periódica (parte) - artigos de revistas e ou matérias de jornais
 
-Soares, Mário Ventura; Sousa, André - O universo da palavra em Mia Couto.
+Soares, [nome]; Sousa, André - O universo da palavra em [nome].
 
 Transatlântica. Rio de Janeiro. ISSN 0882-2867. Vol 3, n.º 2 (Jan. 1997), p. 27-38.
 
 e) Trabalhos publicados em actas de congressos/encontros científicos
 
-Guncho, Mário Brito - A biblioteca universitária no contexto europeu. In Congresso Nacional de Bibliotecários, Arquivistas e Documentalistas, 2, Coimbra, 1987 - A integração europeia: um desafio à informação: actas. Coimbra:
+Guncho, [nome] - A biblioteca universitária no contexto europeu. In Congresso Nacional de Bibliotecários, Arquivistas e Documentalistas, 2, Coimbra, 1987 - A integração europeia: um desafio à informação: actas. Coimbra:
 
 Minerva, 1987. P. 29-40.
 
 f) Documento electrónico
 
-Rubio Liniers, Maria Cruz - Bibliometría y Ciências Sociais. [Em linha]. Barcelona: Instituto de Sociologia, 1997, actual. 25 Jul. 2201. [Consult.08.04.2004]. Disponível em http://www.clio.rediris.es/articulos/bibliometria.htm
+Rubio Liniers, [nome] - Bibliometría y Ciências Sociais. [Em linha]. Barcelona: Instituto de Sociologia, 1997, actual. 25 Jul. 2201. [Consult.08.04.2004]. Disponível em http://www.clio.rediris.es/articulos/bibliometria.htm
 
 Spinak, Ernesto - Indicadores cienciométricos. Ciência da Informação [Em linha]. Vol. 27, n.º 2 (1998). [Consult. 08.04.2004]. Disponível em http://www.Scielo.br./pdf/ci/v27n2/spinak.pdf
 
@@ -522,7 +524,7 @@ Métodos de Investigação em Saúde Pública
 
 Saúde em Transição, Saúde do Adulto e Violência
 
-Grandes Endemias e Saúde Ambiental
+Grandes [nome]
 
 Promoção/ Educação para a Saúde
 

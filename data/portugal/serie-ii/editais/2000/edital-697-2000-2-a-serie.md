@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -220,19 +222,19 @@ e) Três exemplares do curriculum vitae detalhado.
 
 15 - Composição do júri - o júri terá a seguinte composição:
 
-Presidente - Dr. António Pedro Loureiro Manique.
+Presidente - Dr. [nome].
 
 Vogais efectivos:
 
-Dr.ª Maria José Machado do Sacramento Pagarete dos Santos Cordeiro.
+Dr.ª [nome].
 
-Engenheiro António Nuno Bordalo Pacheco.
+Engenheiro [nome].
 
 Vogais suplentes:
 
-Dr. Vítor Manuel Lontrão Carola.
+Dr. [nome].
 
-Maria Teresa Gião Gonçalves.
+[nome].
 
 16 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

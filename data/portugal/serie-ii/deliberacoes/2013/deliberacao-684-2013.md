@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Distribuição das responsabilidades de coordenação e gestão dos serviços e 
 
 Responsabilidades da coordenação e gestão
 
-Presidente do Conselho de Administração, Dr. José Rianço Josué
+Presidente do Conselho de Administração, Dr. [nome]
 
 Comunicação e imagem;
 
@@ -105,7 +107,7 @@ Serviços farmacêuticos;
 
 Serviços de instalações e equipamentos.
 
-Vogal Executivo, Dr. João Maria Roxo Vaz Rico
+Vogal Executivo, Dr. [nome]
 
 Gabinete da promoção e garantia da qualidade;
 
@@ -119,7 +121,7 @@ Gestão do risco;
 
 Gestão das tecnologias de informação.
 
-Diretora Clínica, Dr.ª Maria Lopes André Jorge Bernardes de quem dependem o pessoal das carreiras médica, técnicos superiores de saúde, técnicos de diagnóstico e terapêutica:
+Diretora Clínica, Dr.ª [nome] de quem dependem o pessoal das carreiras médica, técnicos superiores de saúde, técnicos de diagnóstico e terapêutica:
 
 Comissão de controlo da infeção hospitalar;
 
@@ -145,7 +147,7 @@ Serviço social;
 
 Unidade hospitalar de gestão de inscritos para cirurgia (UHGIC).
 
-Enfermeira Diretora, Enfermeira Ilda Ferreira Baptista Marmelo Silva Veiga de que dependem o pessoal das carreiras de enfermagem e assistentes operacionais.
+Enfermeira Diretora, Enfermeira [nome] de que dependem o pessoal das carreiras de enfermagem e assistentes operacionais.
 
 Comissão de enfermagem;
 
@@ -161,7 +163,7 @@ Autorizar os procedimentos de empreitadas de obras públicas, locações de bens
 
 Autorizar despesas com empreitadas de obras, locação e aquisição de bens e serviços até ao montante de 500.000(euro).
 
-Delega-se no Vogal do Conselho de Administração, Dr. José Maria Roxo Vaz Rico, na ausência ou impedimento do Presidente do Conselho de Administração, a competência para:
+Delega-se no Vogal do Conselho de Administração, Dr. [nome], na ausência ou impedimento do Presidente do Conselho de Administração, a competência para:
 
 Autorizar despesas com empreitadas de obras, locação e aquisição de bens e serviços até ao montante de 250.000(euro), na ausência ou impedimento do Presidente do Conselho de Administração.
 

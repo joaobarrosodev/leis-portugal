@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -207,7 +209,7 @@ s) «Oficial de ligação aos adeptos (OLA)» o representante da sociedade despo
 
 ###### Artigo 4.º — Propriedade e localização
 
-O recinto desportivo da Piscina Municipal de Vila Franca de Xira é propriedade do município de Vila Franca de Xira e localiza-se no Complexo Municipal de Desporto, Recreio e Lazer de Vila Franca de Xira, adiante designado por complexo, sito na Rua Alfredo Keil, 2600-219, freguesia de Vila Franca de Xira.
+O recinto desportivo da Piscina Municipal de Vila Franca de Xira é propriedade do município de Vila Franca de Xira e localiza-se no Complexo Municipal de Desporto, Recreio e Lazer de Vila Franca de Xira, adiante designado por complexo, sito na Rua [morada]-219, freguesia de Vila Franca de Xira.
 
 ###### Artigo 5.º — Composição
 

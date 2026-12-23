@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -326,7 +328,7 @@ iii) Cargos em órgãos de serviços/unidades/núcleos: Responsável pela Unidad
 
 iv) Cargos em Cursos: Direção de curso; Membro da Comissões científicas e de acompanhamento dos cursos;
 
-v) Cargos na Clínica Professor Fernando Peres: Diretor Clínico; Diretor da Clínica; Responsável de núcleo;
+v) Cargos na Clínica Professor [nome]: Diretor Clínico; Diretor da Clínica; Responsável de núcleo;
 
 vi) Cargos de Direção em Laboratórios: Laboratório de Anatomia Dentária; Laboratório Bonelab; Laboratório de Prótese;
 

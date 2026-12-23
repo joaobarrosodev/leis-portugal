@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 509/2000 (2.ª série)
 
-Edital n.º 509/2000 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático e presidente do Instituto Politécnico do Porto, faz saber, nos termos dos artigos 4.º, 15.º e 16.º do [Decreto-Lei n.º 185/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1991-639486), de 1 de Julho, que:
+Edital n.º 509/2000 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico do Porto, faz saber, nos termos dos artigos 4.º, 15.º e 16.º do [Decreto-Lei n.º 185/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1991-639486), de 1 de Julho, que:
 
 1 - Está aberto concurso documental, pelo prazo de 30 dias consecutivos a partir da publicação do presente edital, para efeitos de recrutamento de assistentes para o Instituto Superior de Engenharia, para a área científica de Engenharia Química.
 

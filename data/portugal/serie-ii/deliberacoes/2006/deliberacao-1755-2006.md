@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ validation:
 
 # Deliberação n.º 1755/2006
 
-Nos termos e para os efeitos do disposto no artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi conferida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, no artigo 6.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, no artigo 6.º, n.º 4, do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e no uso da faculdade que lhe foi conferida pelos despachos n.os [15049/2006](https://diariodarepublica.pt/dr/detalhe/despacho/15049-2006-1567582)6 e 16 465/2006, 2.ª série, de 26 de Junho e de 21 de Julho de 2006, emanados pelo Secretário de Estado da Saúde e Secretária de Estado Adjunta e da Saúde, publicados no Diário da República, 2.ª série, n.os 134 e 156, de 13 de Julho e de 14 de Agosto de 2006, respectivamente, o conselho de administração do Hospital Doutor José Maria Grande, de Portalegre, delega e subdelega, com a faculdade de subdelegação, nos vogais executivos do conselho de administração licenciados Rosa Maria Martinho Simões do Paço Salgueira e Joaquim Filomeno Duarte Araújo os poderes necessários para, isoladamente, praticarem os seguintes actos:
+Nos termos e para os efeitos do disposto no artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi conferida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, no artigo 6.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, no artigo 6.º, n.º 4, do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e no uso da faculdade que lhe foi conferida pelos despachos n.os [15049/2006](https://diariodarepublica.pt/dr/detalhe/despacho/15049-2006-1567582)6 e 16 465/2006, 2.ª série, de 26 de Junho e de 21 de Julho de 2006, emanados pelo Secretário de Estado da Saúde e Secretária de Estado Adjunta e da Saúde, publicados no Diário da República, 2.ª série, n.os 134 e 156, de 13 de Julho e de 14 de Agosto de 2006, respectivamente, o conselho de administração do Hospital Doutor José Maria Grande, de Portalegre, delega e subdelega, com a faculdade de subdelegação, nos vogais executivos do conselho de administração licenciados [nome] os poderes necessários para, isoladamente, praticarem os seguintes actos:
 
 Delegações:
 

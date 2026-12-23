@@ -4,7 +4,7 @@ id: pt:dre:181886238:por
 title: Declaração n.º 44/2022
 short_title: null
 summary: Eleição de vice-presidente do Supremo Tribunal Administrativo - Secção de Contencioso Tributário - juiz conselheiro
-  Jorge Miguel Barroso de Aragão Seia
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por eleição realizada no dia 16 de fevereiro de 2022:
 
-Dr. Jorge Miguel Barroso de Aragão Seia, Juiz Conselheiro da Secção de Contencioso Tributário do Supremo Tribunal Administrativo - eleito vice-presidente do mesmo tribunal, nos termos dos artigos 13.º, n.º 2, e 19.º do Estatuto dos Tribunais Administrativos e Fiscais ([Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19/2).
+Dr. [nome], Juiz Conselheiro da Secção de Contencioso Tributário do Supremo Tribunal Administrativo - eleito vice-presidente do mesmo tribunal, nos termos dos artigos 13.º, n.º 2, e 19.º do Estatuto dos Tribunais Administrativos e Fiscais ([Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19/2).
 
 30 de março de 2022. - A Presidente do Supremo Tribunal Administrativo, Dulce Manuel da Conceição Neto.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Assim, é retificado em todo o anexo as inexatidões do formato dia hora de "YYY
 
 Por outro lado, procede-se a alterações nos SERVIÇOS DE JOGADORES, II. SERVIÇOS DE VERIFICAÇÃO DE IDENTIDADE DO JOGADOR onde são modificados no processo de validação de identidade do SRIJ a estrutura dos diagramas de PedidoVerificaçãoTP e de RespostaVerificaçãoTP e os principais elementos da estrutura de pedido e resposta do serviço PedidoVerificaçãoTP e RespostaVerificacaoTP.
 
-Na CRIAÇÃO SISTEMÁTICA DE REPORTES, II. ESPECIFICAÇÃO DOS TIPOS DE RECOLHA DE DADOS é modificada a categorias de dados V.1 Schema RESF_ e nesta bem como nas categorias de dados V.2 Schema JGDR_, V.3 Schema SESS_, V.4 Schema AJOG_ e V.5 Schema TRAN_ no XSD Schema são alterados os comandos da estrutura XML de «xs:element name="id_ficheiro" type="xs:short" /» para «xs:element name="id_ficheiro" type="xs:int" e ainda na tabela SCHEMA:AJOG dos diversos jogos e apostas as regras de mapeamento para o modelo de dados da entidade exploradora é aumentado o tamanho dos atributos cod_aptr_jog e cod_opejog de varchar2(6) para varchar2(22) e no Schema:AJOG_«fortazar» é alterado o tamanho do atributo sm_result de VARCHAR2 (50) para VARCHAR2 (1000).
+Na CRIAÇÃO SISTEMÁTICA DE REPORTES, II. ESPECIFICAÇÃO DOS TIPOS DE RECOLHA DE DADOS é modificada a categorias de dados V.1 Schema RESF_ e nesta bem como nas categorias de dados V.2 Schema JGDR_, V.3 Schema SESS_, V.4 Schema AJOG_ e V.5 [nome]_ no XSD Schema são alterados os comandos da estrutura XML de «xs:element name="id_ficheiro" type="xs:short" /» para «xs:element name="id_ficheiro" type="xs:int" e ainda na tabela SCHEMA:AJOG dos diversos jogos e apostas as regras de mapeamento para o modelo de dados da entidade exploradora é aumentado o tamanho dos atributos cod_aptr_jog e cod_opejog de varchar2(6) para varchar2(22) e no Schema:AJOG_«fortazar» é alterado o tamanho do atributo sm_result de VARCHAR2 (50) para VARCHAR2 (1000).
 
 Finalmente, procede-se à alteração da estrutura do XSD Schema do V.1 Schema RESF_ para ajustar o formato definido para a organização dos dados ao tipo de estrutura pretendida para os requisitos do reporte de informação.
 
@@ -172,17 +174,17 @@ O processo de encriptação do ficheiro encontra-se descrito no sub capítulo "p
 
 2 - Recolha da lista de jogadores autoexcluídos do SRIJ
 
-As entidades exploradoras devem invocar periodicamente o WebService ListaExcluidos para proceder à recolha da lista de jogadores autoexcluídos do SRIJ. Em seguida detalhar-se-á o WSDL correspondente a esse serviço:
+As entidades exploradoras devem invocar periodicamente o [nome] para proceder à recolha da lista de jogadores autoexcluídos do SRIJ. Em seguida detalhar-se-á o WSDL correspondente a esse serviço:
 
 «?xml version= '1.0' encoding= 'UTF-8' ?»
 
 «wsdl:definitions
 
-name="ListaExcluidos" targetNamespace="http://www.turismodeportugal.pt/ListaExcluidos/ListaExcluidos"
+name="[nome]" targetNamespace="http://www.turismodeportugal.pt/[nome]/[nome]"
 
-xmlns:tns="http://www.turismodeportugal.pt/ListaExcluidos/ListaExcluidos"
+xmlns:tns="http://www.turismodeportugal.pt/[nome]/[nome]"
 
-xmlns:inp1="http://www.turismodeportugal.pt/SRJSchema/ListaExcluidos"
+xmlns:inp1="http://www.turismodeportugal.pt/SRJSchema/[nome]"
 
 xmlns:xsd="http://www.w3.org/2001/XMLSchema"
 
@@ -196,7 +198,7 @@ xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/"
 
 «xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema"»
 
-«xsd:import namespace="http://www.turismodeportugal.pt/SRJSchema/ListaExcluidos" schemaLocation="../xsd/SRJJogoOnlineListaExcluidos.xsd"/»
+«xsd:import namespace="http://www.turismodeportugal.pt/SRJSchema/[nome]" schemaLocation="../xsd/SRJJogoOnlineListaExcluidos.xsd"/»
 
 «/xsd:schema»
 
@@ -236,13 +238,13 @@ xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/"
 
 «wsdl:input»
 
-«soap:body use="literal" namespace="http://www.turismodeportugal.pt/ListaExcluidos/ListaExcluidos"/»
+«soap:body use="literal" namespace="http://www.turismodeportugal.pt/[nome]/[nome]"/»
 
 «/wsdl:input»
 
 «wsdl:output»
 
-«soap:body use="literal" namespace="http://www.turismodeportugal.pt/ListaExcluidos/ListaExcluidos"/»
+«soap:body use="literal" namespace="http://www.turismodeportugal.pt/[nome]/[nome]"/»
 
 «/wsdl:output»
 
@@ -258,7 +260,7 @@ Os dados devem ser enviados na forma de uma estrutura de XML. Em seguida detalha
 
 «xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema"
 
-xmlns:srjlex="http://www.turismodeportugal.pt/SRJSchema/ListaExcluidos" targetNamespace="http://www.turismodeportugal.pt/SRJSchema/ListaExcluidos" elementFormDefault="qualified"»
+xmlns:srjlex="http://www.turismodeportugal.pt/SRJSchema/[nome]" targetNamespace="http://www.turismodeportugal.pt/SRJSchema/[nome]" elementFormDefault="qualified"»
 
 «xsd:element name="PedidoListaExcluidos" type="srjlex:PedidoListaExcluidosType"/»
 
@@ -878,7 +880,7 @@ III - PROCESSO DE ENCRIPTAÇÃO DE FICHEIROS DE DADOS
 
 O registo de dados no SAFE é agrupado em categorias pré-definidas. Cada uma dessas categorias deve ser assinada, comprimida e encriptada pela entidade exploradora utilizando para tal o formato e os procedimentos descritos no modelo de dados do SRIJ.
 
-O SRIJ disponibiliza às entidades exploradoras certificados PKI Multicert 128 bits SSL/HTTPS para assinar, comprimir e encriptar os ficheiros comprimidos gravados e subsquentemente retidos no SAFE.
+O SRIJ disponibiliza às entidades exploradoras certificados [nome] 128 bits SSL/HTTPS para assinar, comprimir e encriptar os ficheiros comprimidos gravados e subsquentemente retidos no SAFE.
 
 Os certificados Multicert 128 bits SSL/HTTPS são gerados de acordo com os seguintes requisitos:
 
@@ -900,7 +902,7 @@ E possuem as seguintes características técnicas:
 
 . 2048-bit RSA keys;
 
-. Hash Algorithm - SHA256;
+. [nome] - SHA256;
 
 . Shelf Life de 3 anos;
 
@@ -948,9 +950,9 @@ Esta categoria deve incluir o reporte financeiro completo da atividade de jogo o
 
 Filename rules
 
-NORMAL RESF_YYYYMMDD_[GameVault _code].xml
+NORMAL [nome] _code].xml
 
-REPROCESSED RESF_YYYYMMDD_[GameVault _code]rp.xml
+[nome] _code]rp.xml
 
 Exemplo: RESF_20150402_2AA.xml
 
@@ -1264,7 +1266,7 @@ tipo_pag = 'Codigo de tipo de pagamento associado a conta de jogador online. NOT
 
 id_cidadao = 'Identificador de cidadao do jogador online. NOT NULL'
 
-id_tipocid = 'ID do tipo de identificador de cidadao. 0 BI, 1 CARTAO CIDADAO, 2 PASSAPORTE, 3 NUMERO IDENTIFIC FISCAL, 4 OUTRO. NOT NULL'
+id_tipocid = 'ID do tipo de identificador de cidadao. 0 BI, 1 [nome], 2 PASSAPORTE, 3 NUMERO IDENTIFIC FISCAL, 4 OUTRO. NOT NULL'
 
 data_hr = 'Datahora de producao do ficheiro de dados XML. YYYYMMDDHH24MSS. NOT NULL'
 
@@ -2376,7 +2378,7 @@ cartas_b = 'Lista de cartas existentes na banca, separadas por hifen.'
 
 a_local = 'Local de aposta. 4 Ponto 3 Empate 5 Banca'
 
-diferencial = 'Diferencial aplicado pela mesa de jogo. Apenas Ponto e Banca Macau.'
+diferencial = 'Diferencial aplicado pela mesa de jogo. Apenas Ponto e [nome].'
 
 pont_ponto = 'Pontuacao ponto.'
 
@@ -2812,13 +2814,13 @@ r_saldo_fim = 'Valor do saldo, em euros, depois do reembolso de aposta.'
 
 reg_ctrl = 'Controle interno de entrada de registos.'
 
-V.5 Schema TRAN_
+V.5 [nome]_
 
 Esta categoria inclui o registo das transações registadas na conta do jogador no sistema técnico de jogo. A entidade exploradora deve produzir um ficheiro por cada hora do dia a que respeita o reporte.
 
 Filename rules
 
-NORMAL TRAN_YYYYMMDDHH24_[GameVault _code].xml
+[nome]_YYYYMMDDHH24_[GameVault _code].xml
 
 REPROCESSEDTRAN_YYYYMMDDHH24_[GameVault _code]rp.xml
 
@@ -2952,9 +2954,9 @@ Esta categoria deve incluir informação sobre os pedidos de autoexclusão regis
 
 Filename rules
 
-NORMALEXCL_YYYYMMDD_[GameVault _code].xml
+[nome] _code].xml
 
-REPROCESSEDEXCL_YYYYMMDD_[GameVault _code]rp.xml
+[nome] _code]rp.xml
 
 Example: EXCL_20150405_1AA.xml
 
@@ -3094,7 +3096,7 @@ nif = 'Numero de identificacao fiscal do cidadao auto excluido.'
 
 id_cidadao = 'Identificador de cidadao auto excluido. NOT NULL'
 
-id_tipocid = 'ID do tipo de identificador de cidadao. 0 BI, 1 CARTAO CIDADAO, 2 PASSAPORTE, 3 NUMERO IDENTIFIC FISCAL, 4 OUTRO. NOT NULL'
+id_tipocid = 'ID do tipo de identificador de cidadao. 0 BI, 1 [nome], 2 PASSAPORTE, 3 NUMERO IDENTIFIC FISCAL, 4 OUTRO. NOT NULL'
 
 nome = 'Nome completo do cidadao auto excluido. NOT NULL'
 
@@ -3114,7 +3116,7 @@ data_ini = 'Data de inicio do periodo de auto exclusao do jogo online. YYYYMMDDH
 
 data_fim = 'Data de fim do periodo de auto exclusao do jogo online. YYYYMMDDHH24MISS.'
 
-tipo_doc = 'Tipo de documento enviado pelo cidadao auto excluido. B Bilhete de Identidade, C Cartao Cidadao, P Passaporte. NOT NULL'
+tipo_doc = 'Tipo de documento enviado pelo cidadao auto excluido. B Bilhete de Identidade, C [nome], P Passaporte. NOT NULL'
 
 doc_frente = 'Imagem da frente de documento enviado por cidadao auto excluido.'
 

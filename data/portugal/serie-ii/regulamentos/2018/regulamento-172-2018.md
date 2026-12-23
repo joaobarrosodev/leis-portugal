@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -302,7 +304,7 @@ l) Rua Victor Cordon;
 
 m) Travessa da Cameleira;
 
-n) Terreiro D. João V.
+n) Terreiro [nome]
 
 3 - A zona de estacionamento referida na alínea b) do n.º 1 situa-se no Largo dos Condes e na Rua Prudêncio Franco da Trindade, na Vila da Ericeira, conforme Anexo II, do presente regulamento.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 No uso das competências que me foram delegadas pelo Despacho n.º 72/ PCM/2021, de 20 de outubro, em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, torna-se público que, reunidas as condições previstas no artigo 99.º-A do anexo à Lei Geral de Trabalho em Funções Públicas, aditado pelo artigo 270.º da LOE 2017, por despacho do Senhor Presidente da Câmara, datado de 13 de junho de 2023, foram autorizadas as consolidações definitivas de mobilidade intercategorias dos trabalhadores:
 
-Albina Rosa da Silva Pinto Morais, na carreira/categoria de encarregada operacional, posicionado na 1.ª posição, nível 8 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 908,77, com efeitos a 14 de março de 2023;
+[nome], na carreira/categoria de encarregada operacional, posicionado na 1.ª posição, nível 8 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 908,77, com efeitos a 14 de março de 2023;
 
-Domingos Gonçalves da Mota Marinho, na carreira/categoria de encarregado operacional, posicionado na 1.ª posição, nível 8 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 869,84908,77, com efeitos a 16 de março de 2023.
+[nome], na carreira/categoria de encarregado operacional, posicionado na 1.ª posição, nível 8 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 869,84908,77, com efeitos a 16 de março de 2023.
 
 15 de junho de 2023. - A Vereadora, Dr.ª Célia Correia.
 

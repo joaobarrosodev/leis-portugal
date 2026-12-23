@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,23 +96,23 @@ validation:
 
 # Deliberação n.º 730/2005
 
-Deliberação n.º 730/2005. - Considerando que a Farmácia Monteiro, propriedade dos herdeiros do Dr. Júlio Norberto Anciães Monteiro da Cunha Azevedo, por escritura pública de habilitação de herdeiros de 6 de Dezembro de 2000, é detentora do alvará n.º 51 de 2 de Junho de 1932 e actualizado em 17 de Dezembro de 2003, com instalações sitas na Rua do 1.º de Dezembro, 58, Esposende, freguesia de Esposende, concelho de Esposende, distrito de Braga;
+Deliberação n.º 730/2005. - Considerando que a [nome], propriedade dos herdeiros do Dr. [nome], por escritura pública de habilitação de herdeiros de 6 de Dezembro de 2000, é detentora do alvará n.º 51 de 2 de Junho de 1932 e actualizado em 17 de Dezembro de 2003, com instalações sitas na Rua do 1.º de Dezembro, 58, Esposende, freguesia de Esposende, concelho de Esposende, distrito de Braga;
 
-Considerando que o Dr. António José de Oliveira Brás Marques solicitou o averbamento na propriedade e direcção técnica da Farmácia Monteiro no passado dia 13 de Maio de 2004, através de escritura de trespasse celebrada em 10 de Maio de 2004;
+Considerando que o Dr. [nome] solicitou o averbamento na propriedade e direcção técnica da [nome] no passado dia 13 de Maio de 2004, através de escritura de trespasse celebrada em 10 de Maio de 2004;
 
-Considerando que o requerente não apresentou o alvará original da Farmácia Monteiro, emitido em 17 de Dezembro de 2003, afirmando que os anteriores proprietários o terão remetido a este Instituto;
+Considerando que o requerente não apresentou o alvará original da [nome], emitido em 17 de Dezembro de 2003, afirmando que os anteriores proprietários o terão remetido a este Instituto;
 
-Considerando que, compulsado o processo da Farmácia Monteiro, no mesmo não se encontra o original do alvará n.º 51, nunca tendo sido remetido ao Instituto Nacional da Farmácia e do Medicamento (INFARMED);
+Considerando que, compulsado o processo da [nome], no mesmo não se encontra o original do alvará n.º 51, nunca tendo sido remetido ao Instituto Nacional da Farmácia e do Medicamento (INFARMED);
 
 Considerando que as farmácias só podem funcionar mediante alvará emitido pelo INFARMED;
 
-Considerando que a emissão de uma segunda via do alvará n.º 51, o qual se encontra extraviado, não se afigura como sendo a forma mais eficaz e segura de acautelar e assegurar os direitos do requerente, o Dr. António José de Oliveira Brás Marques:
+Considerando que a emissão de uma segunda via do alvará n.º 51, o qual se encontra extraviado, não se afigura como sendo a forma mais eficaz e segura de acautelar e assegurar os direitos do requerente, o Dr. [nome]:
 
 Assim, ao abrigo do disposto nas alíneas j) e l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e nos termos dos artigos 39.º, 46.º, 48.º, 49.º e 50.º, todos do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, e do n.º 1 da base II da [Lei n.º 2125](https://diariodarepublica.pt/dr/detalhe/lei/2125-1965-238264), de 20 de Março de 1965, o conselho de administração do INFARMED delibera:
 
-1 - Ordenar o cancelamento do alvará n.º 51, de 2 de Junho de 1932, e actualizado em 16 de Dezembro de 2003, atribuído à Farmácia Monteiro, sita na Rua do 1.º de Dezembro, 58, Esposende, freguesia de Esposende, concelho de Esposende, distrito de Braga, com fundamento no seu extravio, o qual fica, a partir da presente data, cancelado para todos os efeitos legais, incluindo os de registo, transmissão ou transacção da propriedade da Farmácia.
+1 - Ordenar o cancelamento do alvará n.º 51, de 2 de Junho de 1932, e actualizado em 16 de Dezembro de 2003, atribuído à [nome], sita na Rua do 1.º de Dezembro, 58, Esposende, freguesia de Esposende, concelho de Esposende, distrito de Braga, com fundamento no seu extravio, o qual fica, a partir da presente data, cancelado para todos os efeitos legais, incluindo os de registo, transmissão ou transacção da propriedade da Farmácia.
 
-2 - Ordenar a emissão de novo alvará a atribuir à Farmácia Monteiro, sita na Rua do 1.º de Dezembro, 58, em Esposende, freguesia de Esposende, concelho de Esposende, distrito de Braga, a qual passa a ser titular do alvará n.º 4804, propriedade do Dr. António José de Oliveira Brás Marques, com efeitos a partir da emissão do mesmo.
+2 - Ordenar a emissão de novo alvará a atribuir à [nome], sita na Rua do 1.º de Dezembro, 58, em Esposende, freguesia de Esposende, concelho de Esposende, distrito de Braga, a qual passa a ser titular do alvará n.º 4804, propriedade do Dr. [nome], com efeitos a partir da emissão do mesmo.
 
 Mais delibera que se proceda a publicação no Diário da República da presente deliberação.
 

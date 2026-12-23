@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 390/2001 - AP. - Por deliberação de 18 de Janeiro de 2001 do conselho de administração do Hospital de São Teotónio - Viseu:
 
-Autorizada a renovação do regime de horário acrescido que já vem praticando desde 7 de Julho de 2000, ao enfermeiro chefe do serviço de urgência, José Marques Estêvão. (Isento de visto do Tribunal de Contas.)
+Autorizada a renovação do regime de horário acrescido que já vem praticando desde 7 de Julho de 2000, ao enfermeiro chefe do serviço de urgência, [nome]. (Isento de visto do Tribunal de Contas.)
 
 26 de Janeiro de 2001. - O Chefe da Repartição de Pessoal, António Martins da Silva.

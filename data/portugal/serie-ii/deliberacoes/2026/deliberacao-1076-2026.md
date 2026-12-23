@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1171687195:por
 title: Deliberação n.º 1076/2026
 short_title: null
-summary: Designa a licenciada Graça Maria Carvalho de Oliveira, no cargo de subdiretora do Centro de Emprego e Formação Profissional
-  da Figueira da Foz.
+summary: Designa a licenciada [nome], no cargo de subdiretora do Centro de Emprego e Formação Profissional da Figueira da
+  Foz.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,17 +103,11 @@ Considerando:
 
 2 - A publicação da [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, que aprova os Estatutos do IEFP, I. P., os quais estabelecem a organização interna dos serviços centrais e dos serviços desconcentrados e operam transformações significativas com vista a racionalizar os recursos e a garantir ganhos de eficácia e eficiência nos diversos níveis de intervenção. Assim, ao abrigo dos artigos 4.º e 5.º dos Estatutos do Instituto do Emprego e Formação Profissional, I. P., aprovados pela [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, o Conselho Diretivo delibera designar, para a Delegação Regional do Centro, em regime de substituição e até à conclusão do respetivo procedimento concursal para recrutamento e provimento, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, conforme previsto no artigo 31.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, a seguinte trabalhadora, que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo:
 
-A licenciada, Graça Maria Carvalho de Oliveira, no cargo de Subdiretora de Centro do Centro de Emprego e Formação Profissional da Figueira da Foz, com efeitos a 10 de agosto de 2026.
+A licenciada, [nome], no cargo de Subdiretora de Centro do Centro de Emprego e Formação Profissional da Figueira da Foz, com efeitos a 10 de agosto de 2026.
 
 Nota curricular
 
-Graça Maria Carvalho de Oliveira
-
-Iniciou o seu percurso profissional na área administrativa, numa empresa do setor da celulose, tendo posteriormente desempenhado funções de Subchefe de Secção num hipermercado, onde adquiriu experiência nas áreas de organização, gestão e coordenação. Em 1994, ingressou no Instituto do Emprego e Formação Profissional, I. P. como Técnica Administrativa, passando, em 1997, a exercer funções como Técnica de Emprego.
-
-Desde 2011, exerce funções como Técnica Superior, desenvolvendo a sua atividade, entre outras, nas seguintes áreas: Gestão de ofertas de emprego; Análise, instrução e acompanhamento de candidaturas a programas e medidas de emprego; Apoio a empregadores no recrutamento de trabalhadores estrangeiros; Articulação institucional e trabalho em parceria com entidades públicas, privadas e do setor social e Integração num grupo de trabalho do projeto AI LAB INA.
-
-Este percurso profissional é complementado pela sua formação académica em Ciências Sociais, na área vocacional de Sociologia, permitindo articular uma experiência prática diversificada com uma formação orientada para a compreensão das realidades sociais e do mercado de trabalho.
+[…]
 
 2026-09-08. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

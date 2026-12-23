@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 O Conselho Diretivo da Agência para a Integração Migrações e Asilo, I. P. (AIMA, I. P.), nomeado pela [Resolução do Conselho de Ministros n.º 103/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/103-2024-875899344), de 8 de agosto, tendo presente a orgânica, a missão e as atribuições da AIMA, I. P., aprovadas pelo [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, bem como a organização interna dos seus serviços, constante dos Estatutos aprovados em anexo à [Portaria n.º 324-A/2023](https://diariodarepublica.pt/dr/detalhe/portaria/324-a-2023-223473624), de 27 de outubro e na sequência da [Deliberação n.º 1084/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/1084-2024-884568017), de 26 de julho de 2024, publicada no Diário da República, 2.ª série, n.º 159, de 19 de Agosto de 2024, e [Deliberação n.º 1624/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/1624-2024-900673826) de 5 de dezembro de 2024, publicada no Diário da República, 2.ª série, n.º 159, de 19 de dezembro de 2024, que aprovou a estrutura orgânica atualmente vigente, adiante designada por Estrutura Orgânica, aprovou a delegação de competências infra.
 
-Assim, delibera o Conselho Diretivo da AIMA, I. P., proceder à delegação de poderes necessários à prossecução das responsabilidade em matéria de Proteção Internacional, no Vogal do Conselho Diretivo, Mário Luís Magalhães Pedro, podendo nas suas ausências e impedimentos ser substituído pelo Presidente do Conselho Diretivo, Pedro Manuel Portugal Natário Botelho Gaspar, ao abrigo do disposto nos artigos 44.º e 47.º, do Código do Procedimento Administrativo, conjugado com o artigo 21.º, n.º 1 alínea a) da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e com o n.º 3 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, com a faculdade de delegar e subdelegar, para a pratica dos atos relativos:
+Assim, delibera o Conselho Diretivo da AIMA, I. P., proceder à delegação de poderes necessários à prossecução das responsabilidade em matéria de Proteção Internacional, no Vogal do Conselho Diretivo, [nome], podendo nas suas ausências e impedimentos ser substituído pelo Presidente do Conselho Diretivo, Pedro Manuel Portugal Natário Botelho Gaspar, ao abrigo do disposto nos artigos 44.º e 47.º, do Código do Procedimento Administrativo, conjugado com o artigo 21.º, n.º 1 alínea a) da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e com o n.º 3 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, com a faculdade de delegar e subdelegar, para a pratica dos atos relativos:
 
 1) À atuação do Centro Nacional para o Asilo e Refugiados AIMA, designadamente:
 

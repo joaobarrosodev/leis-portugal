@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 992/2006
 
-O conselho de administração, na sua reunião de 7 de Junho de 2006, deliberou, porque em tempo, rectificar a sua deliberação de 15 de Fevereiro de 2006 e posicionar no escalão 1 da respectiva categoria e no índice correspondente, com efeitos à data da publicação da nomeação no Diário da República (21 de Março de 2006), as técnicas Maria Dulce Paiva Pinto Gouveia Colino, escalão 1, índice 155 (terapeuta da fala principal), Maria Teresa Batista e Silva Coelho, escalão 1, índice 155 (terapeuta principal, área de farmácia) e Maria da Paz Trigueiros da Silva Cunha, escalão 1, índice 128 (terapeuta da fala de 1.ª classe). (Isento de fiscalização prévia do Tribunal de Contas.)
+O conselho de administração, na sua reunião de 7 de Junho de 2006, deliberou, porque em tempo, rectificar a sua deliberação de 15 de Fevereiro de 2006 e posicionar no escalão 1 da respectiva categoria e no índice correspondente, com efeitos à data da publicação da nomeação no Diário da República (21 de Março de 2006), as técnicas [nome], escalão 1, índice 155 (terapeuta da fala principal), [nome], escalão 1, índice 155 (terapeuta principal, área de farmácia) e [nome], escalão 1, índice 128 (terapeuta da fala de 1.ª classe). (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Junho de 2006. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

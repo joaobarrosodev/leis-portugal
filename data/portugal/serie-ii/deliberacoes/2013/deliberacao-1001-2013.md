@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Considerando por último que, nos termos do artigo 3.º do Regulamento de Public
 
 O Conselho Diretivo delibera:
 
-Atribuir à Diretora Coordenadora da Direção de Recursos Humanos, Dra. Elsa Cristina Pinto Barbosa Gomes da Cruz Deus Vieira, a competência para, no âmbito de todos os procedimentos concursais para recrutamento e seleção de recursos humanos do Turismo de Portugal, I. P., previamente aprovados por deliberação do Conselho Diretivo, bem como na sequência da criação, por deliberação do Conselho Diretivo, de equipas multidisciplinares, proceder a todos as necessárias e legalmente prevista publicitações em Diário da República, através da assinatura e submissão dos respetivos atos de publicitação, designadamente os relativos a abertura de procedimentos, homologação de listas de ordenação final, despachos de designação e notas curriculares dos designados, em conformidade com os termos previamente aprovados pelo Conselho Diretivo.
+Atribuir à Diretora Coordenadora da Direção de Recursos Humanos, Dra. [nome], a competência para, no âmbito de todos os procedimentos concursais para recrutamento e seleção de recursos humanos do Turismo de Portugal, I. P., previamente aprovados por deliberação do Conselho Diretivo, bem como na sequência da criação, por deliberação do Conselho Diretivo, de equipas multidisciplinares, proceder a todos as necessárias e legalmente prevista publicitações em Diário da República, através da assinatura e submissão dos respetivos atos de publicitação, designadamente os relativos a abertura de procedimentos, homologação de listas de ordenação final, despachos de designação e notas curriculares dos designados, em conformidade com os termos previamente aprovados pelo Conselho Diretivo.
 
 Mais delibera o Conselho Diretivo que os atos praticados no exercício dos poderes ora delegados devem ser dados a conhecer mensalmente ao Conselho Diretivo.
 

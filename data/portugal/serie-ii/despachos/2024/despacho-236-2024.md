@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,23 +124,23 @@ Nos termos dos n.os 2 e 5 do artigo 22.º da [Lei n.º 4/2004](https://diariodar
 
 1 - São designados Chefes das Equipas Multidisciplinares:
 
-A. Licenciada Sandra Maria Leão Garcia, inspetora da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar do Ensino Superior e Ciência (EMESC);
+[nome], inspetora da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar do Ensino Superior e Ciência (EMESC);
 
-B. Licenciada Maria Leonor Venâncio Estevens Duarte, inspetora da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar da Educação Pré-Escolar e dos Ensinos Básico e Secundário (EMEE);
+[nome], inspetora da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar da Educação Pré-Escolar e dos Ensinos Básico e Secundário (EMEE);
 
-C. Licenciada Maria José da Silva Bugia Fonseca, inspetora da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar de Auditoria e Controlo Financeiro (EMAF);
+[nome], inspetora da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar de Auditoria e Controlo Financeiro (EMAF);
 
-D. Licenciada Maria Madalena Saraiva de Sousa Lima Moreira, inspetora da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar da Área Territorial Norte (EMN);
+[nome], inspetora da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar da Área Territorial Norte (EMN);
 
-E. Mestre Cristina Isabel Caniceiro de Lemos, inspetora da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar da Área Territorial Centro (EMC);
+[nome], inspetora da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar da Área Territorial Centro (EMC);
 
-F. Licenciada Maria Filomena Lopes Bernardino Biscaia Nunes Aldeias, inspetora da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar da Área Territorial Sul (EMS);
+[nome], inspetora da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar da Área Territorial Sul (EMS);
 
-G. Licenciado Paulo Jorge Guerra Rodrigues Valada, inspetor da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar de Provedoria (EMP);
+[nome], inspetor da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar de Provedoria (EMP);
 
-H. Licenciado Manuel Fernando Morgado Carvoeiro, inspetor da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar de Suporte à Ação Disciplinar, Contraordenacional e Contencioso - Norte (EMSADCC-N);
+[nome], inspetor da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar de Suporte à Ação Disciplinar, Contraordenacional e Contencioso - Norte (EMSADCC-N);
 
-I. Licenciado Manuel Alfredo Rodrigues Garrinhas, inspetor da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar de Suporte à Ação Disciplinar, Contraordenacional e Contencioso - Sul (EMSADCC-S).
+[nome], inspetor da carreira especial de inspeção do mapa de pessoal da Inspeção-Geral da Educação e Ciência, Chefe da Equipa Multidisciplinar de Suporte à Ação Disciplinar, Contraordenacional e Contencioso - Sul (EMSADCC-S).
 
 2 - Nos termos do n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e do n.º 5 do artigo 8.º do Regulamento de Ajudas de Custo e Transporte da Inspeção-Geral da Educação e Ciência, aprovado pelo Despacho n.º 11/IGEC/2013, na sua redação atual, delego as competências depois discriminadas nos seguintes Chefes de Equipa Multidisciplinar:
 

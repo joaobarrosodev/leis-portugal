@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1194/2001 - AP. - Por deliberação do conselho de administração de 11 de Janeiro de 2001:
 
-Guilhermo José Pastor Borgoñon, médico especialista de cirurgia geral - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, alterado pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo prazo máximo de seis meses, eventualmente renovável por iguais períodos até ao limite de dois anos, e o vencimento correspondente ao índice 120, escalão 1, a partir de 26 de Dezembro de 2000.
+[nome], médico especialista de cirurgia geral - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, alterado pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo prazo máximo de seis meses, eventualmente renovável por iguais períodos até ao limite de dois anos, e o vencimento correspondente ao índice 120, escalão 1, a partir de 26 de Dezembro de 2000.
 
 31 de Maio de 2001. - Pelo Administrador Hospitalar, por delegação de competências, o Director do Serviço de Gestão de Recursos Humanos, Fernando Neto.

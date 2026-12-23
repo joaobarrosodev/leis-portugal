@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Na sequência da publicação do Despacho n.º 8642/2026, de 8 de julho, no Diá
 
 Onde se lê:
 
-«Subdelego, sem prejuízo dos poderes de avocação, no Doutor António Manuel Nunes Mateus, Professor Catedrático, a competência para presidir ao Júri do concurso documental para recrutamento, na modalidade de contrato de trabalho em funções públicas, de um Professor Associado na área disciplinar de Meteorologia e Clima, publicado através do Edital n.º 510/2026, no Diário da República, 2.ª série, n.º 85 de 04 de maio.»
+«Subdelego, sem prejuízo dos poderes de avocação, no Doutor [nome], Professor Catedrático, a competência para presidir ao Júri do concurso documental para recrutamento, na modalidade de contrato de trabalho em funções públicas, de um Professor Associado na área disciplinar de Meteorologia e Clima, publicado através do Edital n.º 510/2026, no Diário da República, 2.ª série, n.º 85 de 04 de maio.»
 
 deve ler-se:
 
-«Subdelego, sem prejuízo dos poderes de avocação, no Doutor António Manuel Nunes Mateus, Professor Catedrático, a competência para presidir ao Júri do concurso documental para recrutamento, na modalidade de contrato de trabalho em funções públicas, de um Professor Catedrático na área disciplinar de Meteorologia e Clima, publicado através do Edital n.º 510/2026, no Diário da República, 2.ª série, n.º 85 de 04 de maio.»
+«Subdelego, sem prejuízo dos poderes de avocação, no Doutor [nome], Professor Catedrático, a competência para presidir ao Júri do concurso documental para recrutamento, na modalidade de contrato de trabalho em funções públicas, de um Professor Catedrático na área disciplinar de Meteorologia e Clima, publicado através do Edital n.º 510/2026, no Diário da República, 2.ª série, n.º 85 de 04 de maio.»
 
 8 de julho de 2026. - A Diretora, Prof.ª Doutora Maria da Conceição Pombo de Freitas.
 

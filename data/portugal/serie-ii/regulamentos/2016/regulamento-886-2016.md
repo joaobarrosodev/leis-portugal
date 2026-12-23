@@ -41,7 +41,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:122418978:por#art-23'
     detail: É revogado o [Regulamento n.º 886/2016], publicado Diário da República, 2.ª série, n.º 185, de 26 de setembro.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -776,6 +778,6 @@ O presente Regulamento é publicado no Diário da República e divulgado no sít
 
 O presente Regulamento entra em vigor no dia seguinte ao da sua publicação.
 
-29 de julho de 2016. - O Presidente, Prof. Cat. Manuel Meirinho.
+29 de julho de 2016. - O Presidente, Prof. Cat. [nome].
 
 209871514

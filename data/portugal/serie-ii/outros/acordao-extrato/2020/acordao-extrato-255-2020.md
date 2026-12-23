@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ b) Negar provimento ao recurso.
 
 Sem custas.
 
-Lisboa, 29 de abril de 2020. - Pedro Machete - Fernando Vaz Ventura - Mariana Canotilho - Manuel da Costa Andrade [Com declaração da Senhora Conselheira Mariana Canotilho] - Pedro Machete.
+Lisboa, 29 de abril de 2020. - [nome] - [nome] - [nome] - [nome] declaração da Senhora [nome]] - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

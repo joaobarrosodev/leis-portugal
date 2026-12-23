@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -312,7 +314,7 @@ b) Centro de Estudos de Educação e Promoção da Saúde;
 
 c) Centro de Estudos em Artes Performativas;
 
-d) Centro de Estudos de Desenvolvimento do Desporto - Noronha Feio;
+d) Centro de Estudos de Desenvolvimento do Desporto - [nome];
 
 ###### Artigo 15.º — Cursos de 1.º e 2.º ciclos
 

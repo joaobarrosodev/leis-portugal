@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Onde se lê:
 
 [...]
 
-Cláudia Micaela Brunido Pinto - Mobilidade iniciada em 01/05/2023, consolidada em 30/11/2024, na 2.ª posição remuneratória, da carreira e categoria de Técnico Superior;
+[nome] - Mobilidade iniciada em 01/05/2023, consolidada em 30/11/2024, na 2.ª posição remuneratória, da carreira e categoria de Técnico Superior;
 
 [...]
 
@@ -108,13 +110,13 @@ Cláudia Micaela Brunido Pinto - Mobilidade iniciada em 01/05/2023, consolidada 
 
 [...]
 
-Vasco de Oliveira Silvério - Mobilidade iniciada em 01/01/2024, consolidada em 10/10/2025, na 2.ª posição remuneratória, da carreira e categoria de Técnico Superior;
+[nome] - Mobilidade iniciada em 01/01/2024, consolidada em 10/10/2025, na 2.ª posição remuneratória, da carreira e categoria de Técnico Superior;
 
 [...]
 
-Sílvia Isabel Gomes Moreira Pacau - Mobilidade iniciada em 01/04/2025, consolidada em 12/12/2025, na 2.ª posição remuneratória, da carreira e categoria de Técnico Superior;
+[nome] - Mobilidade iniciada em 01/04/2025, consolidada em 12/12/2025, na 2.ª posição remuneratória, da carreira e categoria de Técnico Superior;
 
-Suzana Andreia Gaspar da Silva - Mobilidade iniciada em 01/04/2025, consolidada em 15/12/2025, na 2.ª posição remuneratória, da carreira e categoria de Técnico Superior.»
+[nome] - Mobilidade iniciada em 01/04/2025, consolidada em 15/12/2025, na 2.ª posição remuneratória, da carreira e categoria de Técnico Superior.»
 
 deve ler-se:
 
@@ -122,7 +124,7 @@ deve ler-se:
 
 [...]
 
-Cláudia Micaela Brunido Pinto - Mobilidade iniciada em 01/05/2023, consolidada em 30/11/2024, na 1.ª posição remuneratória, da carreira e categoria de Técnico Superior;
+[nome] - Mobilidade iniciada em 01/05/2023, consolidada em 30/11/2024, na 1.ª posição remuneratória, da carreira e categoria de Técnico Superior;
 
 [...]
 
@@ -130,13 +132,13 @@ Cláudia Micaela Brunido Pinto - Mobilidade iniciada em 01/05/2023, consolidada 
 
 [...]
 
-Vasco de Oliveira Silvério - Mobilidade iniciada em 01/01/2024, consolidada em 10/10/2025, na 1.ª posição remuneratória, da carreira e categoria de Técnico Superior;
+[nome] - Mobilidade iniciada em 01/01/2024, consolidada em 10/10/2025, na 1.ª posição remuneratória, da carreira e categoria de Técnico Superior;
 
 [...]
 
-Sílvia Isabel Gomes Moreira Pacau - Mobilidade iniciada em 01/04/2025, consolidada em 12/12/2025, na 1.ª posição remuneratória, da carreira e categoria de Técnico Superior;
+[nome] - Mobilidade iniciada em 01/04/2025, consolidada em 12/12/2025, na 1.ª posição remuneratória, da carreira e categoria de Técnico Superior;
 
-Suzana Andreia Gaspar da Silva - Mobilidade iniciada em 01/04/2025, consolidada em 15/12/2025, na 1.ª posição remuneratória, da carreira e categoria de Técnico Superior.»
+[nome] - Mobilidade iniciada em 01/04/2025, consolidada em 15/12/2025, na 1.ª posição remuneratória, da carreira e categoria de Técnico Superior.»
 
 23 de abril de 2026. - O Presidente da Câmara Municipal, Sérgio Miguel Santos Pereira de Oliveira.
 

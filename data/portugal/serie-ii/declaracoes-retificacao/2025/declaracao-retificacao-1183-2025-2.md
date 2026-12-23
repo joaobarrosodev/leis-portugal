@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ deve ler-se:
 
 «[...]
 
-III - Delego, ainda, no Chefe da Divisão de Urbanismo, Luís Ricardo Bentes e na Chefe de Divisão de Obras, Aline Contente, nas suas faltas e impedimentos, o poder de direção dos procedimentos nas áreas, funções e tarefas que lhe foram cometidas à Divisão de Urbanismo e em que o delegante seja o órgão competente para a decisão final, salvo disposição legal, regulamentar ou estatutária em contrário ou quando a isso obviarem as condições de serviço ou outras razões ponderosas, invocadas fundamentadamente no procedimento concreto ou em diretiva interna respeitante a certos procedimentos, podendo encarregar inferior hierárquico/trabalhador como ‘gestor do procedimento’, para a realização de diligências instrutórias específicas, nos termos do disposto nos n.os2 e 3 do artigo 55.º do código de procedimento administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua atual redação.
+III - Delego, ainda, no Chefe da Divisão de Urbanismo, [nome] e na Chefe de Divisão de Obras, [nome], nas suas faltas e impedimentos, o poder de direção dos procedimentos nas áreas, funções e tarefas que lhe foram cometidas à Divisão de Urbanismo e em que o delegante seja o órgão competente para a decisão final, salvo disposição legal, regulamentar ou estatutária em contrário ou quando a isso obviarem as condições de serviço ou outras razões ponderosas, invocadas fundamentadamente no procedimento concreto ou em diretiva interna respeitante a certos procedimentos, podendo encarregar inferior hierárquico/trabalhador como ‘gestor do procedimento’, para a realização de diligências instrutórias específicas, nos termos do disposto nos n.os2 e 3 do artigo 55.º do código de procedimento administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua atual redação.
 
 [...]»
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 # Declaração n.º 45/2005 (2.ª série)
 
-Declaração n.º 45/2005 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 03.11.04.02/01-05.PU, em 15 de Fevereiro de 2005, o Plano de Urbanização do Cadaval e Adão Lobo, ratificado pela [Resolução do Conselho de Ministros n.º 155/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/155-2004-548261), publicada no Diário da República, 1.ª série-B, n.º 260, de 5 de Novembro de 2004.
+Declaração n.º 45/2005 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 03.11.04.02/01-05.PU, em 15 de Fevereiro de 2005, o Plano de Urbanização do [nome], ratificado pela [Resolução do Conselho de Ministros n.º 155/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/155-2004-548261), publicada no Diário da República, 1.ª série-B, n.º 260, de 5 de Novembro de 2004.
 
 15 de Fevereiro de 2005. - Pelo Director-Geral, a Subdirectora-Geral, Isabel Moraes Cardoso.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ validation:
 
 # Edital n.º 290/2006 (2.ª série) - AP
 
-Edital n.º 290/2006 (2.ª série) - AP. - Armando de Oliveira Machado Duro, presidente da Junta de Freguesia de Arco de Baúlhe, do concelho de Cabeceiras de Basto, torna público que a Assembleia de Freguesia de Arco de Baúlhe, em sua sessão de 22 de Abril de 2006, e sob proposta da Junta de Freguesia, aprovada em sua reunião de 30 de Novembro de 2005, deliberou aprovar o Regulamento e Tabela de Taxas para o ano de 2006, na sua versão final, que se publica em anexo.
+Edital n.º 290/2006 (2.ª série) - AP. - [nome], presidente da Junta de Freguesia de Arco de Baúlhe, do concelho de Cabeceiras de Basto, torna público que a Assembleia de Freguesia de Arco de Baúlhe, em sua sessão de 22 de Abril de 2006, e sob proposta da Junta de Freguesia, aprovada em sua reunião de 30 de Novembro de 2005, deliberou aprovar o Regulamento e Tabela de Taxas para o ano de 2006, na sua versão final, que se publica em anexo.
 
 O Regulamento entrará em vigor 15 dias após a sua publicação no Diário da República.
 

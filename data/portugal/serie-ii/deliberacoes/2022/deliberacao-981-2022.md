@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,7 +204,7 @@ Por deliberação do Conselho de Administração do Centro Hospitalar de Setúba
 
 2.3.2 - Autorizar a requisição de transporte de doentes a entidades externas, nas seguintes áreas: transporte não urgente de doentes, o transporte urgente de doentes (apesar de reunir critério clinico não necessita de transporte de urgência/emergência pré hospitalar - CODU/INEM), o transporte de produtos de e para os doentes (produtos sanguíneos, próteses, etc) e outra tipologia enquadrada pela missão do CHS, EPE.
 
-3 - No Vogal Executivo do Conselho de Administração, Dr. João Pedro Mendes dos Santos, a coordenação do Serviço de Gestão Financeira, Serviço de Gestão de Instalações e Equipamentos, Serviço de Gestão de Hotelaria, Serviço de Gestão de Sistemas e Tecnologia de Informação, Gestor de Energia e Recursos, atribuindo-lhe competência para:
+3 - No Vogal Executivo do Conselho de Administração, Dr. [nome], a coordenação do Serviço de Gestão Financeira, Serviço de Gestão de Instalações e Equipamentos, Serviço de Gestão de Hotelaria, Serviço de Gestão de Sistemas e Tecnologia de Informação, Gestor de Energia e Recursos, atribuindo-lhe competência para:
 
 3.1 - Atos de gestão corrente no âmbito das áreas de coordenação direta:
 
@@ -254,7 +256,7 @@ Por deliberação do Conselho de Administração do Centro Hospitalar de Setúba
 
 3.2.12 - Assinar a correspondência ou expediente respeitante a matérias da área financeira.
 
-4 - Na Diretora Clínica e Vogal Executiva do Conselho de Administração, Irene Martins Ferreira, para além das competências próprias inerentes à Direção Clínica e à governação clínica nos serviços, departamentos, unidades de ação médica e de diagnóstico e terapêutica, Direção do Internato Médico, Responsável pelo Acesso à Informação, Centro de Formação, Ensino e Investigação, Serviços Farmacêuticos, Unidade de Nutrição, Equipa de Gestão de Altas, (EGA), Unidade de Psicologia Clínica, Serviço de Segurança e Saúde no Trabalho, Comissão de Administração Clínica, Grupo de Coordenação local do Programa de Prevenção e Controlo de Infeções e de Resistência ao Antimicrobianos, Comissão de Coordenação Oncológica, Comissão de Ética para a Saúde, Comissão de Farmácia e Terapêutica, Comissão de Qualidade e da Segurança do Doente, Comissão Técnica de Certificação de Interrupção Voluntária de Gravidez, Comissão Transfusional e de Hemoderivados, Conselho Médico, Conselho dos Técnicos Superiores de Diagnóstico e Terapêutica, atribuindo-lhe competência para:
+4 - Na Diretora Clínica e Vogal Executiva do Conselho de Administração, [nome], para além das competências próprias inerentes à Direção Clínica e à governação clínica nos serviços, departamentos, unidades de ação médica e de diagnóstico e terapêutica, Direção do Internato Médico, Responsável pelo Acesso à Informação, Centro de Formação, Ensino e Investigação, Serviços Farmacêuticos, Unidade de Nutrição, Equipa de Gestão de Altas, (EGA), Unidade de Psicologia Clínica, Serviço de Segurança e Saúde no Trabalho, Comissão de Administração Clínica, Grupo de Coordenação local do Programa de Prevenção e Controlo de Infeções e de Resistência ao Antimicrobianos, Comissão de Coordenação Oncológica, Comissão de Ética para a Saúde, Comissão de Farmácia e Terapêutica, Comissão de Qualidade e da Segurança do Doente, Comissão Técnica de Certificação de Interrupção Voluntária de Gravidez, Comissão Transfusional e de Hemoderivados, Conselho Médico, Conselho dos Técnicos Superiores de Diagnóstico e Terapêutica, atribuindo-lhe competência para:
 
 4.1 - Atos de gestão corrente no âmbito das áreas de coordenação direta:
 
@@ -278,7 +280,7 @@ Por deliberação do Conselho de Administração do Centro Hospitalar de Setúba
 
 4.1.10 - Assinar correspondência e expediente.
 
-5 - Na Enfermeira Diretora e Vogal Executiva do Conselho de Administração, Enfermeira Gestora Maria Violante Canhão Pereira Nunes, para além das competências próprias que compreendem a direção técnica da atividade de enfermagem, gestão dos enfermeiros e assistentes operacionais em funções nos serviços assistenciais, a coordenação da Direção de Enfermagem, Unidade de Esterilização, Equipa de Prevenção de Violência em adultos (EPVA), Serviço de Assistência Espiritual e Religiosa, Comissão de Aleitamento Materno, Comissão Executiva Permanente de Direção de Enfermagem, Comissão de Humanização do Hospital, Núcleo Hospitalar de Apoio à Criança e Jovem em Risco, atribuindo-lhe competência para:
+5 - Na Enfermeira Diretora e Vogal Executiva do Conselho de Administração, Enfermeira [nome], para além das competências próprias que compreendem a direção técnica da atividade de enfermagem, gestão dos enfermeiros e assistentes operacionais em funções nos serviços assistenciais, a coordenação da Direção de Enfermagem, Unidade de Esterilização, Equipa de Prevenção de Violência em adultos (EPVA), Serviço de Assistência Espiritual e Religiosa, Comissão de Aleitamento Materno, Comissão Executiva Permanente de Direção de Enfermagem, Comissão de Humanização do Hospital, Núcleo Hospitalar de Apoio à Criança e Jovem em Risco, atribuindo-lhe competência para:
 
 5.1 - Atos de gestão corrente no âmbito das áreas de coordenação direta:
 

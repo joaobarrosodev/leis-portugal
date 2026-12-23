@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 133/2002 - AP. - Por deliberação do conselho de administração de 22 de Novembro de 2001:
 
-David Rodrigues Correia, assistente hospitalar graduado de oftalmologia do quadro de pessoal deste Hospital - autorizada a passagem ao regime dedicação exclusiva de quarenta e duas horas, ao abrigo do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, artigo 3.º, com efeitos a 15 de Dezembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente hospitalar graduado de oftalmologia do quadro de pessoal deste Hospital - autorizada a passagem ao regime dedicação exclusiva de quarenta e duas horas, ao abrigo do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, artigo 3.º, com efeitos a 15 de Dezembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 29 de Novembro de 2001. - O Director do Serviço de Gestão de Recursos Humanos, Fernando Neto.

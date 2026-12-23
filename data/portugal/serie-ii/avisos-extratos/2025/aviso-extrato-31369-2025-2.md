@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -106,8 +108,8 @@ validation:
 
 | Nome | Produção de Efeitos | Posição Remuneratória | Nível<br>Remuneratório |
 | --- | --- | --- | --- |
-| Ana Cristina Andrade Rosa | 01.08.2025 | 4.ª | 30.º |
-| Andreia Cristina Redondo Neves | 01.08.2025 | 1.ª | 16.º |
+| [nome] | 01.08.2025 | 4.ª | 30.º |
+| [nome] | 01.08.2025 | 1.ª | 16.º |
 
 2 - Com a celebração do contrato teve início o período experimental, nos termos e para os efeitos previstos nos artigos 45.º a 51.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual.
 
@@ -115,4 +117,4 @@ validation:
 
 | Nome | Produção Efeitos |  |
 | --- | --- | --- |
-| Ana Cristina Andrade Rosa | 01/01/2026 |  |
+| [nome] | 01/01/2026 |  |

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Declaração de Retificação n.º 460/2022
 
-Por ter sido publicada com inexatidão a carta de delimitação da Reserva Ecológica Nacional (REN) do município de Celorico da Beira pelo [Despacho n.º 1549/2022](https://diariodarepublica.pt/dr/detalhe/despacho/1549-2022-178809172), publicado no Diário da República, 2.ª série, n.º 27, de 8 de fevereiro de 2022, quanto à estrutura da informação geográfica constante da «Norma Técnica para a Produção e Reprodução das Cartas de Delimitação da REN», aprovada pelo [Aviso n.º 9282/2021](https://diariodarepublica.pt/dr/detalhe/aviso/9282-2021-163441200), de 17 de maio, nos termos do n.º 4 do artigo 19.º do [Decreto-Lei n.º 166/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2008-453518), de 22 de agosto, com a redação que lhe foi conferida pelo [Decreto-Lei n.º 124/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2019-124256708), de 28 de agosto, assim se retifica a carta de delimitação da REN do município de Celorico da Beira, republicando-se a versão aprovada pelo [Despacho n.º 1549/2022](https://diariodarepublica.pt/dr/detalhe/despacho/1549-2022-178809172), de 8 de fevereiro.
+Por ter sido publicada com inexatidão a carta de delimitação da Reserva Ecológica Nacional (REN) do município de Celorico da Beira pelo [Despacho n.º 1549/2022](https://diariodarepublica.pt/dr/detalhe/despacho/1549-2022-178809172), publicado no Diário da República, 2.ª série, n.º 27, de 8 de fevereiro de 2022, quanto à estrutura da informação geográfica constante da «Norma Técnica para a Produção e Reprodução das Cartas de Delimitação [nome]», aprovada pelo [Aviso n.º 9282/2021](https://diariodarepublica.pt/dr/detalhe/aviso/9282-2021-163441200), de 17 de maio, nos termos do n.º 4 do artigo 19.º do [Decreto-Lei n.º 166/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2008-453518), de 22 de agosto, com a redação que lhe foi conferida pelo [Decreto-Lei n.º 124/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2019-124256708), de 28 de agosto, assim se retifica a carta de delimitação da REN do município de Celorico da Beira, republicando-se a versão aprovada pelo [Despacho n.º 1549/2022](https://diariodarepublica.pt/dr/detalhe/despacho/1549-2022-178809172), de 8 de fevereiro.
 
 6 de maio de 2022. - A Presidente da Comissão de Coordenação e Desenvolvimento Regional do Centro, Isabel Damasceno Vieira Campos Costa.
 

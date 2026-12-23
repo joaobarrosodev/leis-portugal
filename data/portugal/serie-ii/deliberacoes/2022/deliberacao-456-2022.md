@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 1.1.2 - [...]
 
-1.2 - Delegar, com a faculdade de subdelegar, na Vogal do Conselho Diretivo Margarida Sofia de Sousa Guerreiro de Almeida Matias:
+1.2 - Delegar, com a faculdade de subdelegar, na Vogal do Conselho Diretivo [nome]:
 
 1.2.1 - Todas as competências para o exercício dos poderes de direção, excluindo o disciplinar, relacionadas com as áreas de Relações Externas, de Assuntos Jurídicos, de Extinção de Direitos, de Gestão da Qualidade e de Sistemas de Informação;
 
@@ -131,6 +133,6 @@ validation:
 
 3 - A presente deliberação produz efeitos a partir de 21 de março de 2022.
 
-1 de abril de 2022. - Pelo Conselho Diretivo, a Presidente do Conselho Diretivo, Ana Margarida Rebelo de Andrade Moura Soares Bandeira.
+1 de abril de 2022. - Pelo Conselho Diretivo, a Presidente do Conselho Diretivo, [nome].
 
 315189545

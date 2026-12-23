@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -186,11 +188,11 @@ Estão sujeitos ao pagamento de preços e tarifas as entidades e os particulares
 
 ###### Artigo 7.º — Utilização de instalações e equipamentos de uso público
 
-1 - Utilização da biblioteca Alexandre O'Neil:
+1 - Utilização da biblioteca [nome]:
 
 1.1 - Os alunos que demonstrem estar a frequentar o ensino estão excluídos do pagamento do cartão BMAO (a que se refere o n.º 2 do artigo 21.º da tabela de preços e tarifas dos bens e serviços do Município de Constância) até ao máximo de três emissões;
 
-1.2 - Os valores da cedência da sala polivalente da biblioteca Alexandre O'Neil quando a cedência é requerida por associações de interesse público que demonstrem tal atribuição são reduzidos a 50 % do valor.
+1.2 - Os valores da cedência da sala polivalente da biblioteca [nome] quando a cedência é requerida por associações de interesse público que demonstrem tal atribuição são reduzidos a 50 % do valor.
 
 2 - Entradas no museu dos rios e artes marítimas:
 

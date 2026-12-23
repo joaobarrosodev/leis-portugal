@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,19 +87,19 @@ validation:
 
 Por deliberação do Plenário do Conselho Superior do Ministério Público de 18 de março, 8 de abril e 6 de maio de 2026, foram nomeados em comissões de serviço, com efeitos a partir de 1 de setembro de 2026, para os lugares que vão indicados, os seguintes Procuradores da República:
 
-Procuradora da República Maria Isabel Freitas dos Santos - DIAP Regional de Lisboa - Dirigente;
+Procuradora da República [nome] - DIAP Regional de Lisboa - Dirigente;
 
-Procuradora da República Paula Cristina Silva Nunes de Moura - DIAP Regional de Lisboa;
+Procuradora da República [nome] - DIAP Regional de Lisboa;
 
-Procuradora da República Lusa Tatiana Pinto César Correia de Paiva - DIAP Regional de Évora;
+Procuradora da República [nome] - DIAP Regional de Évora;
 
-Procurador da República Bruno Miguel Monteiro Alcarva - DIAP Regional de Évora;
+Procurador da República [nome] - DIAP Regional de Évora;
 
-Procurador da República Luís Carlos Pereira Pais Silva Lopes - SEIVD de Sintra - NAP e NFC;
+Procurador da República [nome] - SEIVD de Sintra - NAP e NFC;
 
-Procuradora da República Ana Catarina Ferreira de Carvalho - SEIVD de Lisboa - NAP e NFC;
+Procuradora da República [nome] - SEIVD de Lisboa - NAP e NFC;
 
-Procuradora da República Sofia de Campos Corujeira Mesquita Mendes - SEIVD de Matosinhos - NAP e NFC.
+Procuradora da República [nome] - SEIVD de Matosinhos - NAP e NFC.
 
 31 de agosto de 2026. - A Secretária-Geral da Procuradoria-Geral da República, Carla Cristina Carvalho da Costa.
 

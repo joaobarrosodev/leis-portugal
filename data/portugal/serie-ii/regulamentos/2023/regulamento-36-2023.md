@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Luís Manuel Mendes Vaz, Presidente da Junta de Freguesia de Aranhas, Concelho d
 
 Mais torna público, que os interessados podem consultar o referido Projeto junto do Balcão da Junta de Freguesia de Aranhas, no Edifício da sua Sede, sito na Rua do Espírito Santo, n.º 1, 6090-236 Aranhas, no horário de funcionamento da mesma (todas as terças e quintas-feiras das 20 às 22 horas) ou no placar de informação Junta que se encontra colocado na parede junto à entrada da Igreja Matriz da Freguesia, e sobre ele formularem, por escrito, as sugestões tidas como convenientes.
 
-As sugestões devem ser dirigidas ao Presidente da Junta de Freguesia de Aranhas, podendo estas ser enviadas por carta normal ou registada com aviso de receção, para a morada (Junta de Freguesia de Aranhas, Rua do Espírito Santo, n.º 1, 6090-236 Aranhas) ou aí entregues pessoalmente, bem como remetidas para o Email: jfaranhas@gmail.com.
+As sugestões devem ser dirigidas ao Presidente da Junta de Freguesia de Aranhas, podendo estas ser enviadas por carta normal ou registada com aviso de receção, para a morada (Junta de Freguesia de Aranhas, Rua do Espírito Santo, n.º 1, 6090-236 Aranhas) ou aí entregues pessoalmente, bem como remetidas para o Email: [número].
 
 Para produzir os devidos efeitos, publica-se o presente Aviso, que vai ser publicado no Diário da República, e afixado na sede desta Junta.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,11 +178,11 @@ b) Os inseridos nos chamados seguros multirriscos.
 
 ### CAPÍTULO III — Procedimentos de pagamento
 
-8 - O montante cobrado no continente a favor do SNB deverá ser depositado pelas empresas de seguros, no decurso do segundo mês seguinte àquele em que se efectuar a cobrança, na conta n.º 0697561313539 da Caixa Geral de Depósitos, denominada "Instituto de Seguros de Portugal SNB".
+8 - O montante cobrado no continente a favor do SNB deverá ser depositado pelas empresas de seguros, no decurso do segundo mês seguinte àquele em que se efectuar a cobrança, na conta n.º [número] da Caixa Geral de Depósitos, denominada "Instituto de Seguros de Portugal SNB".
 
-9 - O montante cobrado na Região Autónoma da Madeira correspondente à taxa a favor do SNB deverá ser depositado pelas empresas de seguros, à ordem do Serviço Regional de Protecção Civil da Madeira, no decurso do 2.º mês seguinte àquele em que se efectuar a cobrança, na conta n.º 0336051079826 da Caixa Geral de Depósitos.
+9 - O montante cobrado na Região Autónoma da Madeira correspondente à taxa a favor do SNB deverá ser depositado pelas empresas de seguros, à ordem do Serviço Regional de Protecção Civil da Madeira, no decurso do 2.º mês seguinte àquele em que se efectuar a cobrança, na conta n.º [número] da Caixa Geral de Depósitos.
 
-10 - O montante cobrado na Região Autónoma dos Açores correspondente à taxa a favor do SNB deverá ser depositado pelas empresas de seguros, à ordem do Serviço Regional de Protecção Civil e Bombeiros dos Açores, no decurso do 2.º mês seguinte àquele em que se efectuar a cobrança, na conta n.º 95334995301 do Banco Comercial dos Açores.
+10 - O montante cobrado na Região Autónoma dos Açores correspondente à taxa a favor do SNB deverá ser depositado pelas empresas de seguros, à ordem do Serviço Regional de Protecção Civil e Bombeiros dos Açores, no decurso do 2.º mês seguinte àquele em que se efectuar a cobrança, na conta n.º [número] do Banco Comercial dos Açores.
 
 11 - De acordo com o disposto no artigo 2.º do [Decreto-Lei n.º 97/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1991-468019), de 2 de Março, os prémios consideram-se cobrados nas Regiões Autónomas quando o tomador de seguro resida ou tenha sede naquelas Regiões.
 

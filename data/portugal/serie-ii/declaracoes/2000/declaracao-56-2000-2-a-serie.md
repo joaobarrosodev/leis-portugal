@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 56/2000 (2.ª série)
 
-Declaração n.º 56/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Alcanena, declarou a utilidade pública e atribuiu carácter urgente à expropriação de uma parcela de terreno com a área de 225,47 m2, identificada na planta anexa, a destacar do prédio rústico sito em Monte Branco, freguesia de Bugalhos, inscrito na matriz sob o artigo 66, secção E, omisso no registo predial.
+Declaração n.º 56/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Alcanena, declarou a utilidade pública e atribuiu carácter urgente à expropriação de uma parcela de terreno com a área de 225,47 m2, identificada na planta anexa, a destacar do prédio rústico sito em Monte Branco, freguesia de Bugalhos, inscrito na matriz sob o artigo [número], secção E, omisso no registo predial.
 
 A expropriação destina-se ao alargamento da estrada municipal Alcanena-Bugalhos.
 

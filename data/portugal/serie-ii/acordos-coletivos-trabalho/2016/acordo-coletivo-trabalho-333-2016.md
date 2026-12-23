@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,11 +122,11 @@ A celebração de um Acordo que introduza o necessário ajustamento dos período
 
 Pelo Empregador Público, Área Metropolitana de Lisboa:
 
-Demétrio Carlos Alves, na qualidade de Primeiro-Secretário da Comissão Executiva Metropolitana; Pela Associação Sindical, Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos:
+[nome], na qualidade de Primeiro-Secretário da Comissão Executiva Metropolitana; Pela Associação Sindical, Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos:
 
-Maria Helena Rodrigues, na qualidade de Presidente do Sindicato;
+[nome], na qualidade de Presidente do Sindicato;
 
-José Carlos Fragoso, na qualidade de dirigente mandato pela Direção.
+[nome], na qualidade de dirigente mandato pela Direção.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -440,18 +442,18 @@ Pelo Empregador Público:
 
 Área Metropolitana de Lisboa:
 
-Demétrio Carlos Alves, Primeiro-Secretário Metropolitano
+[nome], Primeiro-Secretário Metropolitano
 
 Pela Associação Sindical:
 
 STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos:
 
-Maria Helena Rodrigues, Presidente do Sindicato.
+[nome], Presidente do Sindicato.
 
-José Carlos Fragoso, Dirigente mandato pela Direção.
+[nome], Dirigente mandato pela Direção.
 
 Depositado em 28 de abril de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 190/2016, a fls. 30 do Livro n.º 2.
 
-28 de abril de 2016. - A Subdiretora-Geral (no âmbito da competência delegada-[Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, de 30 de outubro), Sílvia Gonçalves.
+28 de abril de 2016. - A Subdiretora-Geral (no âmbito da competência delegada-[Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, de 30 de outubro), [nome].
 
 209604935

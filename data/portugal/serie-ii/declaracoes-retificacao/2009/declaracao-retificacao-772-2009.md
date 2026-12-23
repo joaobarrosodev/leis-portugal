@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 772/2009
 
-No Diário da República, 2.ª Série, n.º 17, de 26 de Janeiro de 2009, foi publicado com inexactidão a nomeação do técnico profissional de 1.ª classe da carreira de desenhador do grupo de pessoal técnico profissional, Luís Manuel Fernandes Gomes, assim onde se lê «O candidato nomeado deverá aceitar a nomeação no prazo de 20 dias úteis a contar da data da publicação do presente aviso no Diário da República» deve ler-se «Esta nomeação produz efeitos a partir de 31 de Dezembro de 2008».
+No Diário da República, 2.ª Série, n.º 17, de 26 de Janeiro de 2009, foi publicado com inexactidão a nomeação do técnico profissional de 1.ª classe da carreira de desenhador do grupo de pessoal técnico profissional, [nome], assim onde se lê «O candidato nomeado deverá aceitar a nomeação no prazo de 20 dias úteis a contar da data da publicação do presente aviso no Diário da República» deve ler-se «Esta nomeação produz efeitos a partir de 31 de Dezembro de 2008».
 
 16 de Fevereiro de 2009. - Por delegação do Presidente da Câmara, o Vereador, Manuel Possolo Morgado Viegas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,8 +94,8 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Lisboa Norte, EPE de 19 de Agosto de 2008, nomeados chefe de serviço de neurologia nos termos dos artigos 15.º, 23.º, 30.º e 57.º [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 06.03 com a redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12.06 e da Portaria 177/97, de 11.03:
 
-João Carlos Correia de Sá, assistente hospitalar graduado, nomeado definitivamente, precedendo concurso, chefe de serviço de neurologia, escalão 1, índice 175, do quadro de pessoal do Hospital de Santa Maria, ficando exonerado da anterior situação à data da aceitação da nomeação.
+[nome], assistente hospitalar graduado, nomeado definitivamente, precedendo concurso, chefe de serviço de neurologia, escalão 1, índice 175, do quadro de pessoal do Hospital de Santa Maria, ficando exonerado da anterior situação à data da aceitação da nomeação.
 
-Teresa Maria de Pinho e Melo Pereira Marques, assistente hospitalar graduada, nomeada definitivamente, precedendo concurso, chefe de serviço de neurologia, escalão 1, índice 175, do quadro de pessoal do Hospital de Santa Maria, ficando exonerado da anterior situação à data da aceitação da nomeação.
+[nome], assistente hospitalar graduada, nomeada definitivamente, precedendo concurso, chefe de serviço de neurologia, escalão 1, índice 175, do quadro de pessoal do Hospital de Santa Maria, ficando exonerado da anterior situação à data da aceitação da nomeação.
 
 1 de Setembro de 2008. - O Director do Serviço de Recursos Humanos, Jorge Alves.

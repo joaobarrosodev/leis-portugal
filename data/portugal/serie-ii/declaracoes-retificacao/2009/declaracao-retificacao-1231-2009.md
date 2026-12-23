@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1231/2009
 
-Por ter sido publicado com inexactidão os dados relativos ao contrato da professora Estela Sofia Machado Teles dos Santos, publicado no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro de 2009, rectifica-se onde se lê «Grupo de Docência: 300» deve ler-se «Grupo de Docência: 200»
+Por ter sido publicado com inexactidão os dados relativos ao contrato da professora [nome], publicado no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro de 2009, rectifica-se onde se lê «Grupo de Docência: 300» deve ler-se «Grupo de Docência: 200»
 
 30 de Abril de 2009. - O Presidente do Conselho Executivo, Fernando Alberto Simões Martins.
 

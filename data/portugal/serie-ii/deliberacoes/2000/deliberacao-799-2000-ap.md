@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 799/2000 - AP. - Por deliberação de 16 de Março de 2000 do conselho de administração:
 
-Dr. José Filipe Duarte Reis, assistente de cardiologia do quadro de pessoal deste Hospital, a exercer funções em regime de 42 horas semanais - autorizado a passar ao regime de exclusividade (35 horas semanais), com efeitos a partir de 1 de Abril de 2000.
+Dr. [nome], assistente de cardiologia do quadro de pessoal deste Hospital, a exercer funções em regime de 42 horas semanais - autorizado a passar ao regime de exclusividade (35 horas semanais), com efeitos a partir de 1 de Abril de 2000.
 
 26 de Abril de 2000. - O Administrador Hospitalar, Américo Fernando Sereno Afonso.

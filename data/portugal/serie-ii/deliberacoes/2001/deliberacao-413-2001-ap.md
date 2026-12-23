@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 413/2001 - AP. - Por deliberação dos conselhos de administração das ARS do Centro e de Lisboa e Vale do Tejo de 12 e 20 de Dezembro de 2000, respectivamente:
 
-Luís Miguel Florindo Paulo e Alzira Mesquita Ribeiro - autorizadas as transferências dos auxiliares de acção médica do quadro de pessoal do Centro Hospitalar de Cascais para idêntico lugar no quadro de pessoal deste Hospital. (Não carece de visto do Tribunal de Contas.)
+[nome] - autorizadas as transferências dos auxiliares de acção médica do quadro de pessoal do Centro Hospitalar de Cascais para idêntico lugar no quadro de pessoal deste Hospital. (Não carece de visto do Tribunal de Contas.)
 
 25 de Janeiro de 2001. - A Administradora-Delegada, Isabel Neves.

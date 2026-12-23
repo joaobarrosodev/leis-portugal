@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ A circulação automóvel nas restantes artérias situadas na área da Vila da P
 
 O estacionamento de veículos automóveis, na zona compreendida pela Praça Engenheiro Armando Rodrigues, far-se-á em conformidade com o disposto nas alíneas seguintes:
 
-a) Arruamento compreendido entre as Farmácias da Misericórdia e Matos Vieira - permitido o estacionamento em espinha do lado das referidas farmácias.
+a) Arruamento compreendido entre as Farmácias da [nome] - permitido o estacionamento em espinha do lado das referidas farmácias.
 
 b) Nos restantes arruamentos desta Praça - permitido o estacionamento apenas nas baías próprias para o efeito.
 
@@ -204,7 +206,7 @@ d) Rua General Ramalho Eanes:
 
 1) Estacionamento proibido do lado esquerdo no sentido descendente.
 
-2) Estacionamento permitido do lado direito no sentido descendente ao longo da vedação da Escola EB, 2,3 Gonçalo Sampaio.
+2) Estacionamento permitido do lado direito no sentido descendente ao longo da vedação da Escola EB, 2,3 [nome].
 
 3) Estacionamento permitido na Baía de estacionamento existente.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ deve ler-se:
 
 3 - Procede-se à republicação do Despacho de Delegação de Competências no Diretor da Faculdade de Medicina da Universidade do Porto:
 
-«1 - Ao abrigo do disposto no n.º 4 do artigo 92.º do Regime Jurídico das Instituições de Ensino Superior, aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro e no n.º 4 do artigo 38.º dos Estatutos do Estabelecimento de Ensino da Universidade do Porto, homologados pelo Despacho normativo n.º 8/2015, de 18 de maio, conjugados com o disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, delego na Professor Doutor Altamiro Manuel Rodrigues da Costa Pereira, Diretor da Faculdade de Medicina da Universidade do Porto (FMUP), as seguintes competências e os poderes necessários para, dentro do respetivo âmbito da Faculdade que dirige:
+«1 - Ao abrigo do disposto no n.º 4 do artigo 92.º do Regime Jurídico das Instituições de Ensino Superior, aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro e no n.º 4 do artigo 38.º dos Estatutos do Estabelecimento de Ensino da Universidade do Porto, homologados pelo Despacho normativo n.º 8/2015, de 18 de maio, conjugados com o disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, delego na Professor Doutor [nome], Diretor da Faculdade de Medicina da Universidade do Porto (FMUP), as seguintes competências e os poderes necessários para, dentro do respetivo âmbito da Faculdade que dirige:
 
 a) Exercer o poder disciplinar sobre os trabalhadores docentes, investigadores, não docentes e estudantes da FMUP, nomeadamente determinar a instauração de processos disciplinares, de inquérito e de sindicância ou de averiguações e nomear, para o efeito, o respetivo instrutor e eventualmente secretário;
 

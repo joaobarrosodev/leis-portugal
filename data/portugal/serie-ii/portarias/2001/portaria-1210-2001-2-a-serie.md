@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 # Portaria n.º 1210/2001 (2.ª série)
 
-Portaria n.º 1210/2001 (2.ª série). - Louvo o coronel de engenharia Henrique Manuel de Vasconcelos Bon de Sousa pela forma notável e muito competente como desempenhou as funções de chefe do meu Gabinete.
+Portaria n.º 1210/2001 (2.ª série). - Louvo o coronel de engenharia [nome] pela forma notável e muito competente como desempenhou as funções de chefe do meu Gabinete.
 
 Oficial distinto e muito culto, dotado de forte e vincada personalidade, demonstrou no desempenho das funções de chefe do meu Gabinete as suas já reconhecidas qualidades pessoais, espírito de missão e de bem servir, e excepcional mérito.
 
@@ -103,10 +105,10 @@ No âmbito da administração do Gabinete procurou, sempre com a maior racionali
 
 A sua peculiar boa disposição e facilidade de relacionamento permitiu uma fácil ligação com os membros do Governo e com os elementos do Gabinete, cultivando o melhor espírito de colaboração, dentro de um clima de boa disposição, sã amizade e camaradagem, sempre com a firmeza de posições e carácter de exigência a que o exercício do seu cargo obrigava.
 
-Por tudo o exposto, é pois, por mim muito grato dar público realce aos serviços prestados pelo coronel Bon de Sousa como chefe do meu Gabinete, classificando também os serviços por si prestados como extraordinários, relevantes e distintíssimos, que dão honra e lustre às Forças Armadas, à Defesa Nacional e ao País.
+Por tudo o exposto, é pois, por mim muito grato dar público realce aos serviços prestados pelo coronel [nome] como chefe do meu Gabinete, classificando também os serviços por si prestados como extraordinários, relevantes e distintíssimos, que dão honra e lustre às Forças Armadas, à Defesa Nacional e ao País.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos do artigo 22.º do n.º 1, do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de ouro de serviços distintos o coronel de engenharia Henrique Manuel de Vasconcelos Bon de Sousa.
+Manda o Ministro da Defesa Nacional, nos termos do artigo 22.º do n.º 1, do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de ouro de serviços distintos o coronel de engenharia [nome].
 
 29 de Junho de 2001. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1125,7 +1127,7 @@ Assuntos administrativos
 
 1.5 - Extractos das cartas condicionantes dos PMOTs ... 2,5
 
-1.6 - Extractos das cartas REN e da RAN ... 2,5
+1.6 - Extractos das cartas [nome] ... 2,5
 
 1.7 - Extractos das plantas de síntese de loteamentos ... 2,5
 

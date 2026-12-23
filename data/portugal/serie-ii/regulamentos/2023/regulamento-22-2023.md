@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ As atuais tendências demográficas e as que se preveem para as décadas vindour
 
 ###### Artigo 2.º — Beneficiários
 
-São beneficiários os indivíduos isolados ou inseridos em agregado familiar, residentes nas Freguesias de Valença, Cristelo Covo e de Arão, há mais de 1 (um) ano, desde que preencham os requisitos constantes no presente Regulamento.
+São beneficiários os indivíduos isolados ou inseridos em agregado familiar, residentes nas [morada] de Valença, Cristelo Covo e de Arão, há mais de 1 (um) ano, desde que preencham os requisitos constantes no presente Regulamento.
 
 ### CAPÍTULO II — Apoios a Conceder
 

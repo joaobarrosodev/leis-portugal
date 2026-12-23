@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -458,7 +460,7 @@ a) No período de 15 de Junho a 15 de Setembro, é proibida em toda a praia de M
 
 b) No período de 15 de Setembro a 15 de Junho, é proibida nos seguintes locais:
 
-c) Avenida Marginal (Arrais Baptista Cera);
+c) Avenida Marginal ([nome]);
 
 d) Avenida da Barrinha, Avenida do Infante D. Henrique;
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1490951:por
 title: Deliberação n.º 2273/2007
 short_title: null
-summary: Dispensa de serviço docente da professora-adjunta Maria Lúcia Leite Mota Vasconcelos Medeiros
+summary: Dispensa de serviço docente da professora-adjunta [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 2273/2007
 
-Por deliberação do conselho científico da Escola Superior de Enfermagem de Ponta Delgada de 19 de Outubro de 2007, foi autorizada a dispensa de serviço docente no período de 22 de Outubro a 21 de Dezembro de 2007, ao abrigo do artigo 36.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, a Maria Lúcia de Leite Mota Vasconcelos Medeiros, professora-adjunta.
+Por deliberação do conselho científico da Escola Superior de Enfermagem de Ponta Delgada de 19 de Outubro de 2007, foi autorizada a dispensa de serviço docente no período de 22 de Outubro a 21 de Dezembro de 2007, ao abrigo do artigo 36.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, a [nome], professora-adjunta.
 
 23 de Outubro de 2007. - A Presidente do Conselho Directivo, Maria Amélia Meireles Lima da Costa Peres Correia.

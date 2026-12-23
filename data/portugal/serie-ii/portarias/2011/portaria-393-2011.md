@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1042896:por
 title: Portaria n.º 393/2011
 short_title: null
-summary: Promoção ao posto de TEN do ALF ENGAED 132994-E André Manuel Soares dos Reis
+summary: Promoção ao posto de TEN do ALF ENGAED [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,12 +102,12 @@ Quadro de Oficiais ENGAED:
 
 Tenente:
 
-ALF ENGAED 132994-E André Manuel Soares dos Reis, DI.
+ALF ENGAED [número] [nome], DI.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2010.
 
 É integrado na posição remuneratória 1 do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 
-31 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+31 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204370236

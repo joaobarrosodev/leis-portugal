@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,81 +93,81 @@ Para conhecimento dos interessados torna-se pública, após homologação de 31 
 
 Referência A - Enfermeiro Gestor - Serviços da área de Saúde Comunitária
 
-1.º Maria do Rosário dos Reis Vieira Rodrigues - classificação de 18,60 valores
+1.º [nome] - classificação de 18,60 valores
 
-2.º Rosinda Marinho Pereira Costa - classificação de 17,11 valores
+2.º [nome] - classificação de 17,11 valores
 
-3.º Susana Alexandra Coelho Dias e Sousa Araújo - classificação de 15,30 valores
+3.º [nome] - classificação de 15,30 valores
 
-4.º Sónia Cristina Gomes Lopes - classificação de 14,15 valores
+4.º [nome] - classificação de 14,15 valores
 
-5.º Rosa Sandra Barbeitos Reis - classificação de 13,55 valores
+5.º [nome] - classificação de 13,55 valores
 
-6.º Humberto José Pereira Domingues - classificação de 12,90 valores
+6.º [nome] - classificação de 12,90 valores
 
-7.º João Domingues da Silva Carvalhido - classificação de 12,05 valores
+7.º [nome] - classificação de 12,05 valores
 
-8.º Olga Maria Natário Gonçalves Leite - classificação de 11,40 valores
+8.º [nome] - classificação de 11,40 valores
 
 Referência B - Enfermeiro Gestor - Serviços das áreas Médico-cirúrgica
 
-1.º Pedro Miguel Paiva da Silva - classificação de 16,34 valores
+1.º [nome] - classificação de 16,34 valores
 
-2.º Luís Miguel Alves Garcia - classificação de 16,25 valores
+2.º [nome] - classificação de 16,25 valores
 
-3.º Samuel Sampaio de Sousa - classificação de 16,11 valores
+3.º [nome] - classificação de 16,11 valores
 
-4.º Marta Sofia Gomes Lima - classificação de 15,35 valores
+4.º [nome] - classificação de 15,35 valores
 
-5.º Liliana Peres Filipe Magalhães classificação de 14,73 valores
+5.º [nome] classificação de 14,73 valores
 
-6.º João Paulo Lopes Araújo da silva - classificação de 13,40 valores
+6.º [nome] da silva - classificação de 13,40 valores
 
-7.º Carina Isabel Marques de Matos - classificação de 13,30 valores
+7.º [nome] - classificação de 13,30 valores
 
-8.º Rosa Emília da Rocha Rodrigues - classificação de 10,84 valores
+8.º [nome] - classificação de 10,84 valores
 
 Referência C - Enfermeiro Gestor - Serviços da área da Reabilitação
 
-1.º Edite Maria Carvalho Nunes de Brito - classificação de 17,03 valores
+1.º [nome] - classificação de 17,03 valores
 
-2.º Gonçalo Nuno Fernandes Alves - classificação de 16,94 valores
+2.º [nome] - classificação de 16,94 valores
 
-3.º Ana Maria de Matos Serra - classificação de 15,64 valores
+3.º [nome] - classificação de 15,64 valores
 
-4.º Angélica Leite Costa Ferreira - classificação de 14,43 valores
+4.º [nome] - classificação de 14,43 valores
 
-5.º Sérgio Manuel Silva Dias - classificação de 14,25 valores
+5.º [nome] - classificação de 14,25 valores
 
-6.º Edite Oliveira Félix de Queirós - classificação de 14,20 valores
+6.º [nome] - classificação de 14,20 valores
 
-7.º Jorge Miguel da Cunha Araújo - classificação de 12,20 valores
+7.º [nome] - classificação de 12,20 valores
 
-8.º Ana Cristina Gonçalves Pires - classificação de 11,80 valores
+8.º [nome] - classificação de 11,80 valores
 
 Referência D - Enfermeiro Gestor - Serviços da área de Materna e Obstétrica
 
 Lista final ordenada por ordem de classificação
 
-1.º Sandrina Maria Araújo Lopes Alves - classificação de 17,00 valores
+1.º [nome] - classificação de 17,00 valores
 
-2.º Filomena La Salete Dias de Oliveira - classificação de 15,80 valores
+2.º [nome] - classificação de 15,80 valores
 
-3.º Elisabete Bernardina Barbosa e Gama - classificação de 15,60 valores
+3.º [nome] - classificação de 15,60 valores
 
-4.º Carla Augusta Gonçalves Ribas - classificação de 15,54 valores
+4.º [nome] - classificação de 15,54 valores
 
 Referência E - Enfermeiro Gestor - Serviços da área da Saúde Infantil e Pediátrica
 
-1.º Rosa Maria Soares Novais - classificação de 11,25 valores
+1.º [nome] - classificação de 11,25 valores
 
 Referência F - Enfermeiro Gestor - Serviços da área da Saúde Mental e Psiquiátrica
 
-1.º Ana Paula Miranda Torre Moreira - classificação de 16,43 valores
+1.º [nome] - classificação de 16,43 valores
 
-2.º Ana Catarina Barros Vieira - classificação de 16,12 valores
+2.º [nome] - classificação de 16,12 valores
 
-3.º David Fernandes Lourenço - classificação de 14,30 valores
+3.º [nome] - classificação de 14,30 valores
 
 Da deliberação de homologação cabe recursos administrativo, nos termos da legislação em vigor
 

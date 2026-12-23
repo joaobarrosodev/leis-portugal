@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -710,7 +712,7 @@ a) 50 % para iniciativas promovidas por jovens entre os 18 e os 35 anos, residen
 
 b) 10 % para iniciativas promovidas em prédios devolutos localizados em núcleos urbanos;
 
-c) 10 % para iniciativas no âmbito da produção concelhia, da transformação e da comercialização dos seguintes produtos e/ou atividades como o mel, o medronho, o maranho, a Filhó Espichada e produtos derivados da caprinicultura.
+c) 10 % para iniciativas no âmbito da produção concelhia, da transformação e da comercialização dos seguintes produtos e/ou atividades como o mel, o medronho, o maranho, a [nome] e produtos derivados da caprinicultura.
 
 4 - As majorações previstas no número anterior são cumuláveis, entre si, podendo os valores máximos constantes no n.º 2 do presente artigo ser aumentados em caso de majoração.
 

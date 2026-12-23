@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1692/2005. - Por deliberação de 30 de Novembro de 2005 do conselho de administração:
 
-Maria Praxedes Lopes Pinto Januário, enfermeira especialista em enfermagem de saúde materna e obstétrica da Unidade Local de Saúde de Matosinhos, S. A. - autorizada a acumular funções a partir de 13 de Dezembro de 2005.
+[nome], enfermeira especialista em enfermagem de saúde materna e obstétrica da Unidade Local de Saúde de Matosinhos, S. A. - autorizada a acumular funções a partir de 13 de Dezembro de 2005.
 
-Maria José Regas Roseira Ribeiro, enfermeira-chefe - prorrogado por mais seis meses, a partir de 6 de Novembro de 2005, o regime do horário acrescido.
+[nome], enfermeira-chefe - prorrogado por mais seis meses, a partir de 6 de Novembro de 2005, o regime do horário acrescido.
 
-Sílvia Cristina Sá Moutinho, enfermeira especialista - prorrogado por mais seis meses, a partir de 10 de Novembro de 2005, o regime do horário acrescido.
+[nome], enfermeira especialista - prorrogado por mais seis meses, a partir de 10 de Novembro de 2005, o regime do horário acrescido.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

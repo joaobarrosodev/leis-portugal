@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,23 +98,23 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutora Maria Ivette Leal de Carvalho Gomes, professora catedrática do Departamento de Estatística e Investigação Operacional da Faculdade de Ciências da Universidade de Lisboa.
+Doutora [nome], professora catedrática do Departamento de Estatística e Investigação Operacional da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutor Dinis Duarte Ferreira Pestana, professor catedrático do Departamento de Estatística e Investigação Operacional da Faculdade de Ciências da Universidade de Lisboa.
+Doutor [nome], professor catedrático do Departamento de Estatística e Investigação Operacional da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutora Maria Antónia da Conceição Abrantes Amaral Turkman, professora catedrática do Departamento de Estatística e Investigação Operacional da Faculdade de Ciências da Universidade de Lisboa.
+Doutora [nome], professora catedrática do Departamento de Estatística e Investigação Operacional da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutor José Manuel Pinto Paixão, professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutor Joaquim João Alarcão Júdice, professor catedráticoda Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedráticoda Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Luís Alberto Santos Pereira, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutor Francisco Xavier Miranda Avillez, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutora Maria Margarida Branco de Brito Tavares Tomé, professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutor Manuel Fernando Belo Moreira, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

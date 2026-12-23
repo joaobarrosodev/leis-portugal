@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1039/2001 - AP. - Por deliberação de 20 de Abril de 2001:
 
-Reconduzidos novamente como director de serviços de otorrinolaringologia o Dr. Fausto Manuel Vigário Santos Fernandes, chefe de serviço, a partir de 21 de Março de 2001, e como directora de serviço de medicina física e realibilitação a Dr.ª Maria Lídia Faria Ramalho Gonçalves, chefe de serviço, a partir de 28 de Março de 2001, ambos do quadro de pessoal deste Hospital.
+Reconduzidos novamente como director de serviços de otorrinolaringologia o Dr. [nome], chefe de serviço, a partir de 21 de Março de 2001, e como directora de serviço de medicina física e realibilitação a Dr.ª [nome], chefe de serviço, a partir de 28 de Março de 2001, ambos do quadro de pessoal deste Hospital.
 
 27 de Abril de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

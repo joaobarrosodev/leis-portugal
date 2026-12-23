@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,13 +127,13 @@ O Sindicato dos Trabalhadores do Município de Lisboa tem um já longo conhecime
 
 Nos termos e ao abrigo do disposto no n.º 2 do artigo 343.º do Regime de Contrato de Trabalho em Funções Públicas (Anexo I), é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, entre:
 
-Fábio Martins de Sousa, presidente da Junta de Freguesia de Carnide; e
+[nome], presidente da Junta de Freguesia de Carnide; e
 
 Pelo Sindicato dos Trabalhadores do Município de Lisboa:
 
-José Vítor dos Reis, Presidente da Direção;
+[nome], Presidente da Direção;
 
-Delfino Navalhas Serras, Comissão Executiva.
+[nome], Comissão Executiva.
 
 ### CAPÍTULO I — Âmbito e vigência
 
@@ -513,13 +515,13 @@ Lisboa, 28 de abril de 2014.
 
 Pelo Empregador Público:
 
-Fábio Martins de Sousa, Presidente da Junta de Freguesia de Carnide.
+[nome], Presidente da Junta de Freguesia de Carnide.
 
 Pela Associação Sindical:
 
-José Vítor dos Reis, Presidente da Direção do STML.
+[nome], Presidente da Direção do STML.
 
-Delfino Navalhas Nunes, Membro da Comissão Executiva.
+[nome], Membro da Comissão Executiva.
 
 Depositado em 07 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 17/2015, a fls. 4 do Livro n.º 2.
 

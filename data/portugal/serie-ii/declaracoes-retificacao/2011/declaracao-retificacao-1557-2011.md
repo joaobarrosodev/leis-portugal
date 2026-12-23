@@ -4,8 +4,8 @@ id: pt:dre:1458886:por
 title: Declaração de Rectificação n.º 1557/2011
 short_title: null
 summary: Rectifica o despacho n.º 10151/2011, de 12 de Agosto, da Presidência do Conselho de Ministros, que nomeia, em comissão
-  de serviço, o mestre Paulo José Carvalho Marcolino para exercer o cargo de adjunto do Gabinete do Secretário de Estado do
-  Desporto e Juventude, publicado no Diário da República, 2.ª série, n.º 155, de 12 de Agosto de 2011
+  de serviço, o mestre [nome] para exercer o cargo de adjunto do Gabinete do Secretário de Estado do Desporto e Juventude,
+  publicado no Diário da República, 2.ª série, n.º 155, de 12 de Agosto de 2011
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,12 +108,12 @@ Ao abrigo da alínea h) do n.º 1 e do n.º 2 do artigo 4.º do [Decreto-Lei n.�
 
 No n.º 1, onde se lê:
 
-«1 - [...] mestre Paulo José Carvalho Marcolino, técnico superior do quadro de nomeação definitiva da Escola Secundária Alves Martins [...]»
+«1 - [...] mestre [nome], técnico superior do quadro de nomeação definitiva da Escola Secundária Alves Martins [...]»
 
 deve ler-se:
 
-«1 - [...] mestre Paulo José Carvalho Marcolino, professor do quadro de nomeação definitiva da Escola Secundária Alves Martins [...]».
+«1 - [...] mestre [nome], professor do quadro de nomeação definitiva da Escola Secundária Alves Martins [...]».
 
-13 de Outubro de 2011. - O Director, em substituição, nos termos do artigo 41.º do Código do Procedimento Administrativo, José Manuel Bento Ferreira de Almeida.
+13 de Outubro de 2011. - O Director, em substituição, nos termos do artigo 41.º do Código do Procedimento Administrativo, [nome].
 
 16632011

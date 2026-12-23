@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Onde se lê:
 
 "Com a produção de efeitos dos Despachos n.º 1297/2024, 1303/2024 e 1307/2024, e do presente despacho, cessa a designação, em regime de substituição, nos termos do n.º 3, do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, dos titulares, nos cargos de Direção Intermédia de 2.º e 3.º Graus:
 
-Toni Nuno Azevedo - Dirigente Intermédio de 3.º Grau nomeado em regime de substituição na Divisão de Obras e Planeamento;"
+[nome] - Dirigente Intermédio de 3.º Grau nomeado em regime de substituição na Divisão de Obras e Planeamento;"
 
 deve ler-se:
 
 "Com a produção de efeitos dos Despachos n.os 1297/2024, 1303/2024 e 1307/2024, e do presente despacho, cessa a designação, em regime de substituição, nos termos do n.º 3, do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, dos titulares nos cargos de direção intermédia de 2.º e 3.º graus:
 
-Toni Nuno Azevedo - dirigente intermédio de 2.º grau nomeado em regime de substituição na Divisão de Obras e Planeamento;"
+[nome] - dirigente intermédio de 2.º grau nomeado em regime de substituição na Divisão de Obras e Planeamento;"
 
 27 de setembro de 2024. - O Presidente da Câmara Municipal, Eduardo Manuel Dobrões Tavares.
 

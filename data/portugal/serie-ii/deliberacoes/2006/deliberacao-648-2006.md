@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Deliberação n.º 648/2006. - Por deliberação do conselho de administração de 30 de Março de 2006, foi designada a seguinte comissão de avaliação curricular a que se refere a alínea b) do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, que concede a progressão à categoria de assistente graduado de pediatria:
 
-Presidente - António Manuel Ventura da Cruz Martins, assistente graduado de pediatria do Hospital Distrital de Lamego.
+Presidente - [nome], assistente graduado de pediatria do Hospital Distrital de Lamego.
 
 Vogais:
 
-Maria de Fátima Moia Praça Matos, chefe de serviço de pediatria do Centro Hospitalar de Vila Nova de Gaia.
+[nome], chefe de serviço de pediatria do Centro Hospitalar de Vila Nova de Gaia.
 
-António José Matos Ferreira Trindade, assistente graduado de pediatria do Centro Hospitalar de Vila Real/Peso da Régua, E. P. E.
+[nome], assistente graduado de pediatria do Centro Hospitalar de Vila Real/Peso da Régua, E. P. E.
 
 28 de Abril de 2006. - O Presidente do Conselho de Administração, António Manuel Marques Luís.

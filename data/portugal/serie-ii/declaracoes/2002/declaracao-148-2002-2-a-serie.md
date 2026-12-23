@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 148/2002 (2.ª série):
 
-Fátima Cristina Leite Vieira Sacramento - convertida em definitiva, em 17 de Abril de 2002, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a sua nomeação como auxiliar administrativa, em comissão de serviço, do quadro de pessoal da Secretaria-Geral do Tribunal da Comarca de Vila Nova de Gaia.
+[nome] - convertida em definitiva, em 17 de Abril de 2002, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a sua nomeação como auxiliar administrativa, em comissão de serviço, do quadro de pessoal da Secretaria-Geral do Tribunal da Comarca de Vila Nova de Gaia.
 
 3 de Maio de 2002. - A Directora de Serviços, Helena Almeida.

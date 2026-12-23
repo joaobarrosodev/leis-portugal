@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -207,7 +209,7 @@ c) Sejam beneficiários de apoios financeiros públicos para fins habitacionais,
 
 d) Sejam titulares, cônjuges ou unidos de facto com o titular de habitação pública já atribuída, salvo se comprovarem a cessação desta condição até à celebração do novo contrato de arrendamento;
 
-e) Apresentem dívidas ao Município da Amadora, Autoridade Tributária e Aduaneira, Segurança Social ou SIMAS de Oeiras e Amadora.
+e) Apresentem dívidas ao Município da Amadora, Autoridade Tributária e Aduaneira, Segurança Social ou [nome] e Amadora.
 
 2 - No caso previsto na alínea a) do número anterior, quando for invocado e comprovado que o prédio ou fração não está em condições de satisfazer o fim habitacional, ou que o direito relativo ao mesmo é detido ou foi adquirido apenas em parte por membros do agregado habitacional, cabe ao Município avaliar a situação e decidir sobre o acesso deste agregado à atribuição de habitação.
 

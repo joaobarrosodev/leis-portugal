@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Regulamento n.º 506/2011
 
-Projecto de Alteração ao Regulamento da Biblioteca Municipal de Faro António Ramos Rosa
+Projecto de Alteração ao Regulamento da Biblioteca Municipal de Faro [nome]
 
 José Macário Correia, Presidente da Câmara Municipal de Faro, torna público, que a Câmara Municipal, em reunião realizada no dia 10/08/2011, deliberou aprovar o Projecto de Alteração do Regulamento em título, conforme anexo.
 
@@ -116,23 +118,23 @@ E para constar e legais efeitos se lavrou o presente edital e outros de igual te
 
 16 de Agosto de 2011. - O Presidente da Câmara Municipal, José Macário Correia.
 
-Projecto de alteração ao Regulamento da Biblioteca Municipal de Faro António Ramos Rosa
+Projecto de alteração ao Regulamento da Biblioteca Municipal de Faro [nome]
 
 Nota justificativa
 
-Construída junto ao Jardim da Alameda, a partir do edifício do antigo Matadouro de Faro, e inaugurada no Dia Mundial do Livro, em 23 de Abril de 2001, a Biblioteca Municipal de Faro António Ramos Rosa, apresenta-se como uma das maiores bibliotecas do Algarve.
+Construída junto ao Jardim da Alameda, a partir do edifício do antigo Matadouro de Faro, e inaugurada no Dia Mundial do Livro, em 23 de Abril de 2001, a Biblioteca Municipal de Faro [nome], apresenta-se como uma das maiores bibliotecas do Algarve.
 
-Dotada de um fundo documental superior a 50.000 títulos, abrangendo um vasto leque temático, em diferentes tipos de suporte, do qual se destaca o Fundo Antigo, com cerca de 3500 volumes impressos entre os séculos xvi e xviii, a Biblioteca Municipal de Faro António Ramos Rosa, integrada na Rede Nacional de Bibliotecas Públicas, proporciona um espaço público aberto ao diálogo, ao conhecimento, à cultura e à informação, garantindo o acesso, igualitário e gratuito, a um grande número de meios de informação e de entretenimento, aproveitando, para tal, as mais recentes tecnologias.
+Dotada de um fundo documental superior a 50.000 títulos, abrangendo um vasto leque temático, em diferentes tipos de suporte, do qual se destaca o Fundo Antigo, com cerca de 3500 volumes impressos entre os séculos xvi e xviii, a Biblioteca Municipal de Faro [nome], integrada na Rede Nacional de Bibliotecas Públicas, proporciona um espaço público aberto ao diálogo, ao conhecimento, à cultura e à informação, garantindo o acesso, igualitário e gratuito, a um grande número de meios de informação e de entretenimento, aproveitando, para tal, as mais recentes tecnologias.
 
 Por constituir, no contexto actual da sociedade de informação e do conhecimento, um importante pólo de interesse na vida social, cultural e educativa do Município, por proposta da Câmara Municipal foi aprovado em 16 de Dezembro de 2009, pela Assembleia Municipal de Faro,
 
-cf. publicação no Diário da República, 2.ª série, n.º 11, de 18 de Janeiro de 2010, o Regulamento da Biblioteca Municipal de Faro António Ramos Rosa, visando disciplinar o seu funcionamento, tendo por base as directrizes emanadas pelo manifesto da UNESCO sobre bibliotecas públicas.
+cf. publicação no Diário da República, 2.ª série, n.º 11, de 18 de Janeiro de 2010, o Regulamento da Biblioteca Municipal de Faro [nome], visando disciplinar o seu funcionamento, tendo por base as directrizes emanadas pelo manifesto da UNESCO sobre bibliotecas públicas.
 
-Tendo presente a experiência adquirida com a aplicação do Regulamento em vigor, pretendendo-se contribuir para uma sempre melhor e mais adequada resposta aos cidadãos, leitores e utilizadores da Biblioteca Municipal, bem como proceder a algumas actualizações e adaptações do normativo regulamentar ao disposto no Novo Regulamento de Organização dos Serviços Municipais, a Câmara Municipal de Faro, no uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa, do previsto no artigo 13.º, n.º 1, alíneas d) e e), no artigo 20.º, n.º 1, alínea a), ambos da [Lei n.º 159/99](https://diariodarepublica.pt/dr/detalhe/lei/159-1999-570562), de 14 de Setembro, e ainda, nos termos do artigo 64.º, n.º 6, alínea a) da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro e pela [Lei n.º 67/2007](https://diariodarepublica.pt/dr/detalhe/lei/67-2007-628004), de 31 de Dezembro, elabora o presente Projecto de Alteração ao Regulamento da Biblioteca Municipal de Faro António Ramos Rosa, que propõe à aprovação da Assembleia Municipal, nos termos do artigo 53.º, n.º 2, alínea a) da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na sua actual redacção, após terem sido cumpridas as formalidades previstas no artigo 118.º do Código do Procedimento Administrativo.
+Tendo presente a experiência adquirida com a aplicação do Regulamento em vigor, pretendendo-se contribuir para uma sempre melhor e mais adequada resposta aos cidadãos, leitores e utilizadores da Biblioteca Municipal, bem como proceder a algumas actualizações e adaptações do normativo regulamentar ao disposto no Novo Regulamento de Organização dos Serviços Municipais, a Câmara Municipal de Faro, no uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa, do previsto no artigo 13.º, n.º 1, alíneas d) e e), no artigo 20.º, n.º 1, alínea a), ambos da [Lei n.º 159/99](https://diariodarepublica.pt/dr/detalhe/lei/159-1999-570562), de 14 de Setembro, e ainda, nos termos do artigo 64.º, n.º 6, alínea a) da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro e pela [Lei n.º 67/2007](https://diariodarepublica.pt/dr/detalhe/lei/67-2007-628004), de 31 de Dezembro, elabora o presente Projecto de Alteração ao Regulamento da Biblioteca Municipal de Faro [nome], que propõe à aprovação da Assembleia Municipal, nos termos do artigo 53.º, n.º 2, alínea a) da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na sua actual redacção, após terem sido cumpridas as formalidades previstas no artigo 118.º do Código do Procedimento Administrativo.
 
 ###### Artigo 1.º — Alteração ao Regulamento da Biblioteca Municipal de Faro
 
-Os artigos 3.º, 6.º, 15.º, 20.º, 21.º, 23.º, 36.º, 39.º e 47.º do Regulamento da Biblioteca Municipal de Faro António Ramos Rosa, aprovado pela Assembleia Municipal de Faro, em 16 de Dezembro de 2009, conforme publicação no Diário da República, 2.ª série, n.º 11, de 18 de Janeiro de 2010, passam a ter a seguinte redacção:
+Os artigos 3.º, 6.º, 15.º, 20.º, 21.º, 23.º, 36.º, 39.º e 47.º do Regulamento da Biblioteca Municipal de Faro [nome], aprovado pela Assembleia Municipal de Faro, em 16 de Dezembro de 2009, conforme publicação no Diário da República, 2.ª série, n.º 11, de 18 de Janeiro de 2010, passam a ter a seguinte redacção:
 
 «Artigo 3.º
 
@@ -368,17 +370,17 @@ Artigo 47.º
 
 ###### Artigo 2.º — Norma revogatória
 
-São revogados os artigos 8.º e 14.º do Regulamento da Biblioteca Municipal de Faro António Ramos Rosa.
+São revogados os artigos 8.º e 14.º do Regulamento da Biblioteca Municipal de Faro [nome].
 
 ###### Artigo 3.º — Republicação
 
-É republicado em anexo, que faz parte integrante do presente, o Regulamento da Biblioteca Municipal de Faro António Ramos Rosa, com a redacção actual.
+É republicado em anexo, que faz parte integrante do presente, o Regulamento da Biblioteca Municipal de Faro [nome], com a redacção actual.
 
 ###### Artigo 4.º — Entrada em vigor
 
-A presente alteração ao Regulamento da Biblioteca Municipal de Faro António Ramos Rosa, entra em vigor no dia seguinte ao da sua publicação nos termos legais.
+A presente alteração ao Regulamento da Biblioteca Municipal de Faro [nome], entra em vigor no dia seguinte ao da sua publicação nos termos legais.
 
-## ANEXO I — Republicação do Regulamento da Biblioteca Municipal de Faro António Ramos Rosa
+## ANEXO I — Republicação do Regulamento da Biblioteca Municipal de Faro [nome]
 
 ### CAPÍTULO I — Disposições gerais
 
@@ -388,7 +390,7 @@ Ao abrigo do disposto no artigo 241.º da Constituição da República Portugues
 
 ###### Artigo 2.º — Âmbito
 
-O presente Regulamento aplica-se à Biblioteca Municipal de Faro António Ramos Rosa, localizada na Rua Carlos Porfírio, na cidade de Faro, doravante designada apenas por Biblioteca, bem como a todos os leitores ou utilizadores que dela usufruem.
+O presente Regulamento aplica-se à Biblioteca Municipal de Faro [nome], localizada na Rua Carlos Porfírio, na cidade de Faro, doravante designada apenas por Biblioteca, bem como a todos os leitores ou utilizadores que dela usufruem.
 
 ###### Artigo 3.º — Definição e estrutura
 

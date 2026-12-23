@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -216,7 +218,7 @@ b) Documento comprovativo de matrícula no curso emitido pelo estabelecimento de
 
 c) Documento comprovativo do aproveitamento escolar e respetiva classificação, com a identificação do/a estudante, emitido pelo estabelecimento de ensino superior (se aplicável);
 
-d) Documento comprovativo da média de acesso ao ensino superior (Ficha ENES - Exames Nacionais do Ensino Secundário) para candidaturas apresentadas ao estabelecimento de ensino superior pela primeira vez, com a identificação do/a estudante, emitido pelo estabelecimento de ensino superior (se aplicável);
+d) Documento comprovativo da média de acesso ao ensino superior ([nome] - Exames Nacionais do Ensino Secundário) para candidaturas apresentadas ao estabelecimento de ensino superior pela primeira vez, com a identificação do/a estudante, emitido pelo estabelecimento de ensino superior (se aplicável);
 
 e) Declaração, sob compromisso de honra, que vincule o/a estudante à condição prevista na alínea d) do artigo 7.º;
 

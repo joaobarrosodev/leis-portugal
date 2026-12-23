@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,46 +88,46 @@ Deliberação n.º 250/2003 - AP. - Por deliberação do conselho de administra�
 
 Autorizada a rescisão do contrato de trabalho a termo certo, a partir das datas indicadas, com os seguintes trabalhadores:
 
-Ângela Maria Sousa Dias Oliveira - 5 de Maio de 2002.
+[nome] - 5 de Maio de 2002.
 
-Ana Maria Carneiro Ferreira Borges - 14 de Maio de 2002.
+[nome] - 14 de Maio de 2002.
 
-Maria da Conceição Moreira Martins - 14 de Maio de 2002.
+[nome] - 14 de Maio de 2002.
 
 Denunciados no seu termo os contratos de trabalho a termo certo, nas datas indicadas, com os seguintes trabalhadores:
 
-Abílio Sérgio Magalhães Fernandes - 31 de Agosto de 2002.
+[nome] - 31 de Agosto de 2002.
 
-Ana Paula Miranda Moreira - 14 de Setembro de 2002.
+[nome] - 14 de Setembro de 2002.
 
-Carla Alcina Almeida Soares - 13 de Agosto de 2002.
+[nome] - 13 de Agosto de 2002.
 
-Carla Marisa Alves Baptista - 31 de Julho de 2002.
+[nome] - 31 de Julho de 2002.
 
-Cláudia Sofia Andrade Dias - 30 de Junho de 2002.
+[nome] - 30 de Junho de 2002.
 
-Fátima Raquel C. C. Oliveira - 17 de Agosto de 2002.
+[nome] - 17 de Agosto de 2002.
 
-Maria Adelina Ferreira Santos - 28 de Setembro de 2002.
+[nome] - 28 de Setembro de 2002.
 
-Maria Fátima Silva Correia Costa - 31 de Agosto de 2002.
+[nome] - 31 de Agosto de 2002.
 
-Maria Goretti Silva Carvalho - 29 de Julho de 2002.
+[nome] - 29 de Julho de 2002.
 
-Maria João Borges P. Martins - 2 de Setembro de 2002.
+[nome] - 2 de Setembro de 2002.
 
-Marlene Teresa Coutinho Santos - 30 de Novembro de 2002.
+[nome] - 30 de Novembro de 2002.
 
-Mónica Sisana Silva Gomes - 10 de Junho de 2002.
+[nome] - 10 de Junho de 2002.
 
-Olívia Assunção Lopes G. Torres - 31 de Agosto de 2002.
+[nome] - 31 de Agosto de 2002.
 
-Sandra Maria Vieira Carvalho - 17 de Agosto de 2002.
+[nome] - 17 de Agosto de 2002.
 
-Sónia Maria Tomás Neto - 31 de Agosto de 2002.
+[nome] - 31 de Agosto de 2002.
 
-Tânia Isabel Braz Fernandes - 17 de Agosto de 2002.
+[nome] - 17 de Agosto de 2002.
 
-Viviana Filipa Machado Silva - 28 de Setembro de 2002.
+[nome] - 28 de Setembro de 2002.
 
 30 de Dezembro de 2002. - O Administrador-Delegado, Carlos Oliveira.

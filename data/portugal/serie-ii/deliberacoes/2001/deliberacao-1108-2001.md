@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1108/2001. - Por deliberação de 12 de Julho de 2001 do conselho directivo:
 
-Cândida Ramos Raimundo Santos Silva, auxiliar administrativa do quadro de pessoal da Casa Pia de Lisboa - nomeada, precedendo concurso, definitivamente na mesma categoria da carreira de auxiliar administrativo do grupo de pessoal auxiliar do quadro de pessoal deste Centro Nacional, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exonerada da categoria e do quadro de origem. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar administrativa do quadro de pessoal da Casa Pia de Lisboa - nomeada, precedendo concurso, definitivamente na mesma categoria da carreira de auxiliar administrativo do grupo de pessoal auxiliar do quadro de pessoal deste Centro Nacional, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exonerada da categoria e do quadro de origem. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 12 de Julho de 2001. - A Chefe de Divisão do Gabinete de Gestão de Pessoal, Maria Vitória Costa.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2012/2002 - AP
 
-Deliberação n.º 2012/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 21 de Agosto de 2002, foi autorizada a prorrogação do regime de horário acrescido de quarenta e duas horas semanais pelo período de seis meses com efeitos reportados a 6 de Julho de 2002 à enfermeira Maria Rute Domingos Costa, da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Diagnóstico Pneumológico.
+Deliberação n.º 2012/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 21 de Agosto de 2002, foi autorizada a prorrogação do regime de horário acrescido de quarenta e duas horas semanais pelo período de seis meses com efeitos reportados a 6 de Julho de 2002 à enfermeira [nome], da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Diagnóstico Pneumológico.
 
 9 de Setembro de 2002. - Pelo Coordenador, a Directora de Serviços, Maria Elisa Silva Nata.

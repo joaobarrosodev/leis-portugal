@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -429,7 +431,7 @@ d) Proporcionar novas e diferentes experiências ao nível lúdico pedagógico.
 
 1 - As inscrições para as interrupções letivas serão efetuadas na secretaria da Junta de Freguesia de Sines nos diferentes períodos, abaixo indicados:
 
-a) Férias de Natal e Páscoa - nas datas afixadas atempadamente (30 dias antes do início dos períodos de férias);
+a) Férias de [nome] - nas datas afixadas atempadamente (30 dias antes do início dos períodos de férias);
 
 b) Férias de Verão - na 1.ª quinzena de maio.
 

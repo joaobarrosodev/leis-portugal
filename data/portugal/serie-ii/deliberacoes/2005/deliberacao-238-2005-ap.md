@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 238/2005 - AP. - Por deliberaçao de 7 de Dezembro de 2004 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Sara Vieira Andrade Correia, enfermeira - autorizada a rescisão do contrato de trabalho a termo certo celebrado com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Soares do Reis e Oliveira do Douro, Unidade de Oliveira do Douro, com efeitos a 20 de Outubro de 2003.
+[nome], enfermeira - autorizada a rescisão do contrato de trabalho a termo certo celebrado com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Soares do Reis e Oliveira do Douro, Unidade de Oliveira do Douro, com efeitos a 20 de Outubro de 2003.
 
 5 de Janeiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

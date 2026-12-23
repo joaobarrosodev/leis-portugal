@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,10 +93,10 @@ Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 32762-AO/200
 
 Onde se lê:
 
-«Susana Margarida Seabra Vital Leitão, [...] Rui Miguel Martins Xavier,»
+«[nome], [...] [nome],»
 
 Deve ler-se:
 
-«Susana Margarida Seabra Vital Leitão, Carla Marisa da Silva Onofre, Francisco José Silva, Cecília Leal Pereira, Elisa da Conceição Lourenço Rosa, Fernando Manuel Alves Moreira, Leonilde Maria Borralho Rijo, Maria Inês Cerqueira Vieira, Margarida Maria Apresentação Oliveira, Maria Fernanda Almendra Gomes, Celina da Conceição Santos Cardoso, Maria de Fátima Gonçalves Passos Ferreira Alves, Rui Miguel Martins Xavier,»
+«[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome],»
 
 31 de Dezembro de 2008. - O Inspector-Geral do Trabalho, Paulo Jorge Vieira Morgado de Carvalho.

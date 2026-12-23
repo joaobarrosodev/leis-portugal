@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1249/2009
 
-Para os devidos efeitos, se torna público que, relativamente ao conteúdo do Aviso n.º 8964, publicado na 2.ª série do Diário da República, n.º 85, de 04 de Maio de 2009, deve ser alterado a constituição do Júri. Assim, no ponto 15, onde se lê «... Dr.ª Maria José Terreiro Bispo Loureiro, Técnica Superior,» deve ler-se «José António Dourado Espinha, Técnico Superior.».
+Para os devidos efeitos, se torna público que, relativamente ao conteúdo do Aviso n.º 8964, publicado na 2.ª série do Diário da República, n.º 85, de 04 de Maio de 2009, deve ser alterado a constituição do Júri. Assim, no ponto 15, onde se lê «... Dr.ª [nome], Técnica Superior,» deve ler-se «[nome], Técnico Superior.».
 
 4 de Maio de 2009. - O Vice-Presidente da Câmara, José Alberto Almeida Morgado.
 

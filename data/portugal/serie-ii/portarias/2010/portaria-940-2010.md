@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,25 +91,25 @@ validation:
 
 Por portaria de 07 de Outubro de 2010 de SExa o general Chefe do Estado-Maior do Exército ingressaram no Quadro Permanente do Serviço de Saúde - medicina e foram promovidos ao posto de ALFERES e Tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Tenente Aluno 05953903, Leandro Miguel Nobre Azevedo - 16,34
+Tenente Aluno [número], [nome] - 16,34
 
-Tenente Aluno 03811602, Joana Isabel Ribeiro da Silva - 15,28
+Tenente Aluno [número], [nome] - 15,28
 
-Tenente Aluno 04913403, David Filipe Fernandes Lopes - 14,82
+Tenente Aluno [número], [nome] - 14,82
 
-Tenente Aluno 13286101, Bruno Miguel Paixão Von Amann - 14,76
+Tenente Aluno [número], [nome] - 14,76
 
-Tenente Aluno 15049804, Francisco José Ferreira Rosa - 14,68
+Tenente Aluno [número], [nome] - 14,68
 
-Tenente Aluno 02853103, Paulo Jorge Gomes Dinis - 14,58
+Tenente Aluno [número], [nome] - 14,58
 
-Tenente Aluno 11252203, Mariana Mouraz Lopes dos Santos - 14,57
+Tenente Aluno [número], [nome] - 14,57
 
-Tenente Aluno 09537502, Andreia Filipa Estanislau Moreira - 14,49
+Tenente Aluno [número], [nome] - 14,49
 
-Tenente Aluno 08739502, Sénio Barreira Vaz - 14,30
+Tenente Aluno [número], [nome] - 14,30
 
-Tenente Aluno 10733102, Pedro Pitorro Santos Correia - 13,67
+Tenente Aluno [número], [nome] - 13,67
 
 Contam a antiguidade no posto de Alferes desde 01 de Outubro de 2008.
 

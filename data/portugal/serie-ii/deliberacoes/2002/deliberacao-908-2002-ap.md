@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 908/2002 - AP. - Por despacho do conselho de administração deste Hospital de 21 de Novembro de 2001:
 
-Dr. Horácio Luís Guerreiro, chefe de serviço de gastrenterologia - nomeado, em comissão de serviço, como director do serviço de gastrenterologia, com efeitos a partir de 1 de Dezembro de 2001.
+Dr. [nome], chefe de serviço de gastrenterologia - nomeado, em comissão de serviço, como director do serviço de gastrenterologia, com efeitos a partir de 1 de Dezembro de 2001.
 
 13 de Março de 2002. - A Directora, Beatriz Cabrita.

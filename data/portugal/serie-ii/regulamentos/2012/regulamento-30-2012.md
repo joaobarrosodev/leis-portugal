@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Nesta esteira, são criadas as bolsas de estudo para frequência do ensino super
 
 As bolsas de estudo são atribuídas apenas aos alunos que iniciem os seus estudos no ensino superior a partir do ano letivo 2011/2012.
 
-Na elaboração do presente regulamento, foram enviadas cópias do projeto ao Agrupamento de Escolas José Belchior Viegas e para a Direção Regional de Educação do Algarve.
+Na elaboração do presente regulamento, foram enviadas cópias do projeto ao Agrupamento de Escolas [nome] e para a Direção Regional de Educação do Algarve.
 
 ### Capítulo I — Disposições Gerais
 

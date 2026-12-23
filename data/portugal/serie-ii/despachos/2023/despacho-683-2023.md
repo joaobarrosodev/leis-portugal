@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,15 +104,15 @@ Ao abrigo do ponto xxxvii), da alínea c), do n.º 2, do [Despacho n.º 6985/202
 
 Da classe de Maquinistas Navais:
 
-9302603, Vitor Miguel Mau dos Santos (no quadro)
+[número], [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 27 de dezembro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da promoção ao posto imediato do 6200792 Sargento-ajudante MQ António Pedro de Oliveira Carvalho. Este sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 9339302 Sargento-ajudante MQ Rui Pedro Soares Embaixador Pinto.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 27 de dezembro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da promoção ao posto imediato do [número] Sargento-ajudante MQ [nome]. Este sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-ajudante MQ [nome].
 
 Da classe de Condutores de Máquinas:
 
-131098, Rogério Alexandre Teixeira dos Santos (no quadro)
+[número], [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 27 de dezembro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de adido ao quadro do 905988 Sargento-ajudante CM Fernando José Oliveira da Cruz. Este sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 9322703 Sargento-ajudante CM Bruno Miguel Ornelas Veiga.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 27 de dezembro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de adido ao quadro do [número] Sargento-ajudante CM [nome]. Este sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-ajudante CM [nome].
 
 As promoções obedecem ao efetivo autorizado constante no [Decreto-Lei n.º 6/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-2022-177309293), de 7 de janeiro, sendo realizadas de acordo com o Plano de Promoções nas Forças Armadas para 2022 e destinam-se a prover necessidades imprescindíveis identificadas na estrutura orgânica ou exercer funções estatutárias de acordo com o artigo 236.º do EMFAR, atribuíveis ao posto e classe das presentes vacaturas.
 

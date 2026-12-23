@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -430,7 +432,7 @@ j) Contactos e horários de atendimento.
 
 1 - A Entidade Gestora dispõe de um local de atendimento ao público e de um serviço de atendimento telefónico, através do qual os utilizadores a podem contactar diretamente.
 
-2 - O atendimento ao público é efetuado nos dias úteis das 09 h às 13h e das 14:30h às 18 h, sem prejuízo da existência de um serviço de piquete, o qual funciona das 17:00h às 09:00h, todos os dias, mediante tabela de preços própria e através dos contactos: 289 39 00 30.
+2 - O atendimento ao público é efetuado nos dias úteis das 09 h às 13h e das 14:30h às 18 h, sem prejuízo da existência de um serviço de piquete, o qual funciona das 17:00h às 09:00h, todos os dias, mediante tabela de preços própria e através dos contactos: [número].
 
 3 - Por decisão da Administração poderá ser implementado outro tipo de horário (ex: contínuo), ou serem realizadas alterações ao horário existente, desde que os utilizadores sejam informados atempadamente.
 
@@ -604,7 +606,7 @@ A recolha seletiva de resíduos urbanos biodegradáveis é da responsabilidade d
 
 ###### Artigo 29.º — Recolha e transporte de resíduos de equipamentos elétricos e eletrónicos
 
-1 - A recolha seletiva de grandes resíduos de equipamentos elétricos e eletrónicos (REEE), processa-se por solicitação à Infraquinta, E. M., escrita, através do telefone 289 352 430, ou pessoalmente.
+1 - A recolha seletiva de grandes resíduos de equipamentos elétricos e eletrónicos (REEE), processa-se por solicitação à Infraquinta, E. M., escrita, através do telefone [número], ou pessoalmente.
 
 2 - A remoção efetua-se em hora, data e local a acordar entre a Infraquinta, E. M., e o cliente.
 
@@ -614,7 +616,7 @@ A recolha seletiva de resíduos urbanos biodegradáveis é da responsabilidade d
 
 ###### Artigo 30.º — Recolha e transporte de resíduos de construção e demolição
 
-1 - A recolha seletiva de RCD produzidos em obras particulares isentas de licença e não submetidas a comunicação prévia, cuja gestão cabe à Câmara Municipal, processa-se semanalmente às quartas-feiras e por solicitação à Infraquinta, E. M., por escrito e ou através do telefone 289 352 430, até às 12 horas da terça-feira anterior.
+1 - A recolha seletiva de RCD produzidos em obras particulares isentas de licença e não submetidas a comunicação prévia, cuja gestão cabe à Câmara Municipal, processa-se semanalmente às quartas-feiras e por solicitação à Infraquinta, E. M., por escrito e ou através do telefone [número], até às 12 horas da terça-feira anterior.
 
 2 - A remoção efetua-se em hora, data e local a acordar entre a Entidade Gestora e o cliente, devendo para o efeito estarem presentes os responsáveis pela obra para o carregamento avulso dos RCD.
 
@@ -630,7 +632,7 @@ A recolha seletiva de resíduos urbanos biodegradáveis é da responsabilidade d
 
 3 - Caso o detentor de resíduos sólidos domésticos volumosos não possua os meios necessários para o cumprimento do número anterior, deve efetuar o pedido de remoção à Entidade Gestora.
 
-4 - A recolha de resíduos volumosos processa-se por solicitação à Infraquinta, E. M., por escrito e ou através do telefone 289 352 430 ou pessoalmente.
+4 - A recolha de resíduos volumosos processa-se por solicitação à Infraquinta, E. M., por escrito e ou através do telefone [número] ou pessoalmente.
 
 5 - A remoção efetua-se em hora, data e local a acordar entre a Entidade Gestora e o cliente.
 
@@ -640,7 +642,7 @@ A recolha seletiva de resíduos urbanos biodegradáveis é da responsabilidade d
 
 ###### Artigo 32.º — Recolha e transporte de resíduos verdes urbanos
 
-1 - A recolha de resíduos verdes urbanos processa-se semanalmente às quartas-feiras e por solicitação à Infraquinta, E. M., por escrito e ou através do telefone 289 352 430, até às 12 horas de terça-feira anterior.
+1 - A recolha de resíduos verdes urbanos processa-se semanalmente às quartas-feiras e por solicitação à Infraquinta, E. M., por escrito e ou através do telefone [número], até às 12 horas de terça-feira anterior.
 
 2 - A recolha efetua-se em hora, data e local a acordar entre a Entidade Gestora e o cliente, devendo para o efeito estarem presentes os responsáveis pelo jardim ou moradia.
 

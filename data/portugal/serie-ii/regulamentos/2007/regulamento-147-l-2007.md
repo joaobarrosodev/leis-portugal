@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ validation:
 
 P.e Albino Carneiro, presidente da Câmara Municipal de Vieira do Minho, nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, posteriormente alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, faz público que, na sequência de deliberação da Câmara Municipal de Vieira do Minho datada de 15 de Março de 2007, está aberto a inquérito público, pelo período de 30 dias, a partir da publicação no Diário da República, 2.ª série, parte H, o projecto de alteração ao Código de Posturas e Regulamentos Municipais.
 
-20 de Abril de 2007. - O Presidente da Câmara, P.e Albino Carneiro
+20 de Abril de 2007. - O Presidente da Câmara, P.e [nome]
 
 Código de Posturas e Regulamentos Municipais
 
@@ -687,7 +689,7 @@ a) Planta topográfica local à escala 1/1000, fornecida pela Câmara a expensas
 
 b) Desenho do reclame à escala 1/100.
 
-5.º A obra executada será fiscalizada pelos Serviços da Câmara de Vieira do Minho.
+5.º A obra executada será fiscalizada pelos Serviços da Câmara de [nome].
 
 6.º Os materiais a aplicar deverão ser de aspecto agradável e de fácil fixação ao terreno, resistentes ao desgaste e ao tempo.
 

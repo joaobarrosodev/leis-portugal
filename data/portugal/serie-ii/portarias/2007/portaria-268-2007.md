@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2043904:por
 title: Portaria n.º 268/2007
 short_title: null
-summary: Passagem à situação de reforma do CAP TPAA Q-e 049785-B, Artur Domingos Santos Andrês
+summary: Passagem à situação de reforma do CAP TPAA Q-e [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,10 +100,10 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de oficiais TPAA:
 
-CAP TPAA Q-e 049785-B, Artur Domingos Santos Andrês, AFA.
+CAP TPAA Q-e [número], [nome], AFA.
 
 Conta esta situação desde 27 de Novembro de 2006.
 
 Transita para o ARQC desde a mesma data.
 
-7 de Dezembro de 2006. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Luís Filipe Montes Palma de Figueiredo, MGEN/PILAV.
+7 de Dezembro de 2006. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -322,7 +324,7 @@ Escadas mecânicas e tapetes rolantes - dois anos.
 
 ###### Artigo 9.º — Acidentes
 
-1 - As EMA e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais.
+1 - [nome] e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais.
 
 2 - Sempre que dos acidentes resultem mortes, ferimentos graves ou prejuízos materiais importantes, deve a instalação ser imobilizada e selada, até ser feita uma inspecção às instalações a fim de ser elaborado um relatório técnico que faça a descrição pormenorizada do acidente.
 
@@ -356,9 +358,9 @@ Escadas mecânicas e tapetes rolantes - dois anos.
 
 2 - Os instaladores devem entregar na Câmara Municipal, até 31 de Janeiro e 31 de Julho de cada ano, uma lista em suporte informático com a relação de todas as instalações que colocaram em serviço, nos seis meses anteriores.
 
-3 - As EMA devem entregar na Câmara Municipal, até 30 de Novembro de 2004, uma lista em suporte informático, com todas as instalações por cuja manutenção sejam responsáveis.
+3 - [nome] devem entregar na Câmara Municipal, até 30 de Novembro de 2004, uma lista em suporte informático, com todas as instalações por cuja manutenção sejam responsáveis.
 
-4 - As EMA devem entregar na Câmara Municipal, até 31 de Dezembro de cada ano, uma lista em suporte informático, com todas as instalações por cuja manutenção sejam responsáveis.
+4 - [nome] devem entregar na Câmara Municipal, até 31 de Dezembro de cada ano, uma lista em suporte informático, com todas as instalações por cuja manutenção sejam responsáveis.
 
 5 - O referido no número anterior apenas é válido para as EMA cujas listas sofram alterações ao longo de cada ano.
 
@@ -390,7 +392,7 @@ A competência para determinar a instauração dos processos de contra-ordenaç�
 
 1 - A competência para a fiscalização do cumprimento das disposições relativas às instalações previstas neste diploma compete à Câmara Municipal, sem prejuízo das competências atribuídas por lei a outras entidades.
 
-2 - O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às EMA e EI no âmbito das competências atribuídas à Direcção-Geral de Energia.
+2 - O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às [nome] no âmbito das competências atribuídas à Direcção-Geral de Energia.
 
 ### CAPÍTULO V — Taxas
 

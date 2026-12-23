@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -260,7 +262,7 @@ d) Determinar, atendendo aos valores em causa, os estatutos de proteção adequa
 
 a) Promover a conservação dos valores naturais, destacando-se, de entre outros, os prados e arrelvados vivazes, as lajes calcárias, os afloramentos rochosos, os carvalhais, os louriçais e os azinhais, bem como as espécies da fauna associadas a estes biótopos, nomeadamente as aves de rapina, morcegos cavernícolas e a Gralha-de-bico-vermelho (Pyrrhocorax pyrrhocorax);
 
-b) Promover a conservação e valorização do património geológico, nomeadamente dos geossítios identificados no PEPNSAC, que incluem entre outros a Jazida de Icnitos de Dinossáurio de Vale de Meios e as grutas, e grande número de cavidades cársicas, algumas importantes locais de hibernação e de criação para mais de uma dezena de espécies de morcegos cavernícolas, de nidificação de Gralha-de-bico-vermelho e de outra fauna cavernícola, especialmente invertebrados;
+b) Promover a conservação e valorização do património geológico, nomeadamente dos geossítios identificados no PEPNSAC, que incluem entre outros a [nome] de Vale de Meios e as grutas, e grande número de cavidades cársicas, algumas importantes locais de hibernação e de criação para mais de uma dezena de espécies de morcegos cavernícolas, de nidificação de Gralha-de-bico-vermelho e de outra fauna cavernícola, especialmente invertebrados;
 
 c) Promover a manutenção de culturas e práticas agrícolas e florestais consentâneas com os objetivos de conservação da natureza, nomeadamente o olival tradicional e o montado esparso, com pastagem em regime extensivo sob coberto;
 
@@ -576,7 +578,7 @@ Excetuam-se das interdições e das condicionantes do presente regulamento, a ci
 
 1 - As áreas de proteção parcial do tipo I correspondem a espaços que contêm valores naturais e paisagísticos cujo significado e importância, do ponto de vista da conservação da natureza e da biodiversidade, são relevantes ou excecionais, apresentando uma sensibilidade ecológica elevada.
 
-2 - As áreas de proteção parcial do tipo I abrangem os topos aplanados das subunidades da serra dos Candeeiros, da serra de Aire, do planalto de Santo António e do planalto de São Mamede e as escarpas de falhas associadas às mesmas, onde o declive é muito acentuado, frequentemente superior a 50 %, o Polje de Mira-Minde, dolinas e campos de lapiás e as áreas deprimidas nas bordaduras das zonas agrícolas e sopés de encosta coincidentes com usos extensivos do solo, em particular de floresta autóctone, nomeadamente de carvalhal e sobreiral, herbáceas não cultivadas e matos baixos e esparsos de altitude, onde o maneio assume um papel relevante na sua manutenção, designadamente o pastoreio.
+2 - As áreas de proteção parcial do tipo I abrangem os topos aplanados das subunidades da serra dos Candeeiros, da serra de Aire, do planalto de Santo António e do planalto de São Mamede e as escarpas de falhas associadas às mesmas, onde o declive é muito acentuado, frequentemente superior a 50 %, o [nome], dolinas e campos de lapiás e as áreas deprimidas nas bordaduras das zonas agrícolas e sopés de encosta coincidentes com usos extensivos do solo, em particular de floresta autóctone, nomeadamente de carvalhal e sobreiral, herbáceas não cultivadas e matos baixos e esparsos de altitude, onde o maneio assume um papel relevante na sua manutenção, designadamente o pastoreio.
 
 3 - Estas áreas visam a manutenção e a recuperação do estado de conservação favorável dos habitats naturais e das espécies da flora e da fauna, bem como a conservação do património geológico.
 
@@ -670,7 +672,7 @@ d) A instalação e a ampliação de apoios às atividades agrícola, florestal 
 
 1 - As áreas de proteção complementar do tipo I correspondem a espaços que estabelecem o enquadramento, transição ou amortecimento de impactes relativamente às áreas de proteção parcial, incluindo também valores naturais e ou paisagísticos relevantes, designadamente ao nível da diversidade faunística.
 
-2 - As áreas de proteção complementar do tipo I englobam as zonas de maior aptidão agrícola e localizam- se sobretudo nas áreas deprimidas, nos vales e no sopé do maciço calcário e no alinhamento das principais falhas estruturais de origem tectónica, que estão na génese da formação das depressões da Mendiga, Alvados e Polje de Mira-Minde.
+2 - As áreas de proteção complementar do tipo I englobam as zonas de maior aptidão agrícola e localizam- se sobretudo nas áreas deprimidas, nos vales e no sopé do maciço calcário e no alinhamento das principais falhas estruturais de origem tectónica, que estão na génese da formação das depressões da Mendiga, [nome].
 
 3 - Constituem objetivos das áreas de proteção complementar do tipo I garantir a proteção e a conservação dos solos agrícolas, integrar áreas de transição ou amortecimento de impactes às áreas de proteção parcial, salvaguardar a diversidade biológica e integridade paisagística das zonas agrícolas pelo caráter específico que as mesmas assumem na paisagem cársica do Parque Natural das Serras de Aire e de Candeeiros e preservar a qualidade dos recursos hídricos subterrâneos através do condicionamento das atividades agrícolas e agropecuárias passíveis de contribuir para a perda de qualidade dos mesmos.
 
@@ -840,7 +842,7 @@ e) A valorização de locais com interesse turístico com vista à sua valoriza�
 
 2 - Nestas áreas devem ser implementadas ações que visem o ordenamento e a gestão dos espaços em causa, no sentido da sua valorização e conservação, bem como podem ser acolhidos projetos de investigação científica e de educação ambiental com vista a aprofundar o seu conhecimento e a sua divulgação, ambos sujeitos a autorização do ICNF, I. P.
 
-3 - Nos geossítios "Complexo das nascentes do Alviela" (ID44), "Polje de Mira-Minde" (ID107), "Marinhas do Sal da Fonte da Bica" (ID73) e "Complexo da Fórnea" (ID41), deve ser implementado um conjunto de ações que tenham como objetivo o ordenamento, requalificação e gestão sustentável de cada um dos espaços, com vista à sua valorização, conservação e revitalização, as quais estão sujeitas a parecer do ICNF, I. P. podendo, nos casos devidamente justificados, ser ultrapassados os limiares previstos nos planos municipais ou intermunicipais de ordenamento do território e neste Regulamento, devendo as ações a realizar ser objeto de projetos específicos promovidos pelo respetivo município.
+3 - Nos geossítios "Complexo das nascentes do Alviela" (ID44), "[nome]" (ID107), "Marinhas do Sal da Fonte [nome]" (ID73) e "Complexo da Fórnea" (ID41), deve ser implementado um conjunto de ações que tenham como objetivo o ordenamento, requalificação e gestão sustentável de cada um dos espaços, com vista à sua valorização, conservação e revitalização, as quais estão sujeitas a parecer do ICNF, I. P. podendo, nos casos devidamente justificados, ser ultrapassados os limiares previstos nos planos municipais ou intermunicipais de ordenamento do território e neste Regulamento, devendo as ações a realizar ser objeto de projetos específicos promovidos pelo respetivo município.
 
 4 - As ações previstas no número anterior poderão ir para além do limite do polígono do Geossítio, desde que tenham como objetivo a conservação e valorização dos valores naturais em presença.
 
@@ -1144,7 +1146,7 @@ b) Apresentar relatórios de progresso ao ICNF, I. P., cuja periodicidade será 
 
 5 - Está isento de autorização o acesso motivado por qualquer situação de emergência e socorro bem como o acesso a grutas exploradas pelo turismo nos troços afetos à visitação.
 
-6 - O acesso aos geossítios onde existem estruturas de apoio e acolhimento à visitação, nomeadamente o Monumento Natural das Pegadas de Dinossáurios de Ourém/Torres Novas e o Algar do Pena, bem como outros que se venham a desenvolver, rege-se por regulamentação própria.
+6 - O acesso aos geossítios onde existem estruturas de apoio e acolhimento à visitação, nomeadamente o Monumento Natural das [nome]/Torres Novas e o Algar do Pena, bem como outros que se venham a desenvolver, rege-se por regulamentação própria.
 
 7 - Nas grutas de Alcobertas, de Alvados e de Santo António, bem como no Algar do Pena, o acesso e as intervenções que alterem significativamente a sua morfologia, dentro ou fora das áreas afetas aos circuitos de visita já estabelecidos, carecem de autorização do ICNF, I. P.
 
@@ -1424,7 +1426,7 @@ c) Todas as ações, atos e atividades condicionados previstos no n.º 2 do arti
 
 d) As ações, atos e atividades a desenvolver em determinadas áreas de proteção, identificados nos artigo 23.º n.º 6, artigo 24.º n.º 6, artigo 25.º n.º 6 e artigo 26.º n.º 5;
 
-e) As ações que tenham como objetivo o ordenamento, requalificação e gestão sustentável dos geossítios "Complexo das nascentes do Alviela", "Polje de Mira-Minde", "Marinhas do Sal da Fonte da Bica" e "Complexo da Fórnea";
+e) As ações que tenham como objetivo o ordenamento, requalificação e gestão sustentável dos geossítios "Complexo das nascentes do Alviela", "[nome]", "Marinhas do Sal da Fonte [nome]" e "Complexo da Fórnea";
 
 f) A ampliação das atuais áreas de visitação das grutas exploradas pelo turismo de Alcobertas, de Alvados, de Santo António e do Algar do Pena, bem como a adaptação à exploração turística de outras que se localizem no interior do PNSAC ou cujo desenvolvimento se faça para o seu interior;
 
@@ -1485,7 +1487,7 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação no 
 | 19 | Algar do Avião... | Geossítio (Cavidade Cársica)... |  |  | X |  |  |
 | 20 | Algar do Barrão... | Geossítio (Cavidade Cársica)... |  |  | X |  | X |
 | 21 | Algar do Cabeço Laçarote... | Cavidade cársica/Abrigo... | X |  |  |  |  |
-| 22 | Algar do Chou Jorge... | Geossítio (Cavidade Cársica)... |  |  | X |  |  |
+| 22 | [nome]... | Geossítio (Cavidade Cársica)... |  |  | X |  |  |
 | 23 | Algar do Chouço do Frade... | Geossítio (Cavidade Cársica)... |  |  | X |  |  |
 | 24 | Algar do Corceiro... | Geossítio (Cavidade Cársica)... |  |  | X |  |  |
 | 25 | Algar do Ladoeiro e campos de lapiás... | Geossítio (Inclui Cavidade Cársica)... | X |  | X | X |  |
@@ -1508,8 +1510,8 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação no 
 | 42 | Complexo de Cós Carvalhos... | Geossítio (Inclui Cavidade Cársica)... |  |  | X |  |  |
 | 43 | Complexo do Cabeço da Chainça... | Geossítio (Inclui Cavidades Cársicas)... |  |  | X | X | X |
 | 44 | Complexo nascentes do Alviela... | Geossítio (Inclui Cavidades Cársicas)... | X |  | X | X | X |
-| 45 | Dolinas da Pia da Água... | Geossítio... |  |  |  |  |  |
-| 46 | Depressão de Chão das Pias... | Geossítio (Inclui Cavidade Cársica)... |  |  | X |  |  |
+| 45 | [nome]... | Geossítio... |  |  |  |  |  |
+| 46 | Depressão de [nome]... | Geossítio (Inclui Cavidade Cársica)... |  |  | X |  |  |
 | 47 | Depressão do Covão do Coelho... | Geossítio... |  |  |  |  |  |
 | 48 | Depressão do Covão do Feto... | Geossítio... |  |  |  |  |  |
 | 49 | Dolina da Serra da Mendiga... | Geossítio... |  |  |  | X |  |
@@ -1524,10 +1526,10 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação no 
 | 58 | Gruta de Alcobertas... | Geossítio (Cavidade Cársica)... |  |  | X |  | X |
 | 59 | Gruta de Alvados... | Geossítio (Cavidade Cársica)... |  |  | X |  |  |
 | 60 | Gruta de Santo António... | Geossítio (Cavidade Cársica)... |  |  | X |  |  |
-| 61 | Gruta do Olho de Água da Maria Paula... | Geossítio (Cavidade Cársica)... |  |  | X |  |  |
+| 61 | [nome]... | Geossítio (Cavidade Cársica)... |  |  | X |  |  |
 | 62 | Gruta dos Olhos de Água de Alcobertas... | Geossítio (Cavidade Cársica)... |  |  | X |  | X |
-| 63 | Icnitos de Vale de Meios e Algar dos Potes... | Geossítio (Inclui Cavidade Cársica)... |  | X | X | X |  |
-| 64 | Lapa da Chã de Cima... | Geossítio (Cavidade Cársica)... |  |  | X |  | X |
+| 63 | [nome] de Vale de Meios e Algar dos Potes... | Geossítio (Inclui Cavidade Cársica)... |  | X | X | X |  |
+| 64 | [nome]... | Geossítio (Cavidade Cársica)... |  |  | X |  | X |
 | 65 | Lapa da Galinha... | Geossítio (Cavidade Cársica)... |  |  | X |  | X |
 | 66 | Lapa da Mouração... | Geossítio (Cavidade Cársica)... |  |  | X |  | X |
 | 67 | Lapa da Ovelha... | Geossítio (Cavidade Cársica)... | X |  | X | X |  |
@@ -1570,7 +1572,7 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação no 
 | 104 | Vales Suspensos da Serra dos Candeeiros... | Geossítio... |  |  |  |  |  |
 | 105 | Ventas do Diabo... | Geossítio (Cavidade Cársica)... |  |  | X | X | X |
 | 106 | Discordância de Base do Jurássico Superior em Portela do Pereiro. | Geossítio... |  |  |  | X |  |
-| 107 | Polje de Mira-Minde... | Geossítio... |  |  |  | X |  |
+| 107 | [nome]... | Geossítio... |  |  |  | X |  |
 | 108 | Algar da Covadas... | Cavidade cársica/Abrigo... |  | X |  |  |  |
 | 109 | Algar da Serafina... | Cavidade cársica/Abrigo... |  | X |  |  |  |
 | 110 | Algar do Cabeço Gordo... | Cavidade cársica/Abrigo... |  | X |  |  |  |
@@ -1602,7 +1604,7 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação no 
 | 19 | Algar do Avião... |  | X |  | X |  |  |  |
 | 20 | Algar do Barrão... |  |  |  | X |  |  |  |
 | 21 | Algar do Cabeço Laçarote... | X |  |  | X |  |  |  |
-| 22 | Algar do Chou Jorge... |  |  |  | X |  |  |  |
+| 22 | [nome]... |  |  |  | X |  |  |  |
 | 23 | Algar do Chouço do Frade... |  |  |  |  | X |  |  |
 | 24 | Algar do Corceiro... |  |  |  |  | X |  |  |
 | 25 | Algar do Ladoeiro e campos de lapiás... | X |  | X | X |  |  | Acesso ao Algar do Ladoeiro carece de autorização com períodos de utilização definidos. |
@@ -1630,10 +1632,10 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação no 
 | 58 | Gruta de Alcobertas... |  |  |  |  |  | X |  |
 | 59 | Gruta de Alvados... |  |  |  |  |  | X |  |
 | 60 | Gruta de Santo António... |  |  |  |  |  | X |  |
-| 61 | Gruta do Olho de Água da Maria Paula... |  |  |  | X |  |  |  |
+| 61 | [nome]... |  |  |  | X |  |  |  |
 | 62 | Gruta dos Olhos de Água de Alcobertas... |  |  |  | X |  |  |  |
-| 63 | Icnitos de Vale de Meios e Algar dos Potes... |  | X | X | X |  |  | A marcação ou o seu contorno e a realização de moldes e réplicas do património paleontológico está sujeita a autorização prévia do ICNF, I. P.;<br>Não é autorizado o pisoteio dos fósseis;<br>Acesso ao Algar dos Potes carece de autorização com períodos de utilização definidos. |
-| 64 | Lapa da Chã de Cima... |  |  |  |  | X |  |  |
+| 63 | [nome] de Vale de Meios e Algar dos Potes... |  | X | X | X |  |  | A marcação ou o seu contorno e a realização de moldes e réplicas do património paleontológico está sujeita a autorização prévia do ICNF, I. P.;<br>Não é autorizado o pisoteio dos fósseis;<br>Acesso ao Algar dos Potes carece de autorização com períodos de utilização definidos. |
+| 64 | [nome]... |  |  |  |  | X |  |  |
 | 65 | Lapa da Galinha... |  |  |  |  | X |  |  |
 | 66 | Lapa da Mouração... |  |  |  |  | X |  |  |
 | 67 | Lapa da Ovelha... | X |  | X | X |  |  |  |
@@ -1803,7 +1805,7 @@ Caracterização das litologias com eventual aptidão ornamental no que respeita
 
 Levantamento da fraturação com identificação das principais famílias presentes e seu espaçamento, na medida em que as condições de afloramento o permitam;
 
-Definição da eventual aptidão das litologias presentes para a produção de Rocha Ornamental;
+Definição da eventual aptidão das litologias presentes para a produção de [nome];
 
 Comprovação da existência do recurso com aptidão ornamental em profundidade por intermédio de, pelo menos, uma sondagem com recuperação integral do testemunho e um mínimo de uma sondagem por cada 2 hectares, nas mesmas condições. Pelo menos uma sondagem deverá alcançar a base da unidade litológica produtiva;
 
@@ -1823,7 +1825,7 @@ Alecrineiros.
 
 Pena dos Corvos.
 
-Polje de Mira-Minde.
+[nome].
 
 Penas da Afetureira.
 
@@ -1833,7 +1835,7 @@ Pena da Falsa.
 
 Castelejo.
 
-Olho da Mata do Rei.
+Olho da [nome].
 
 Pena de Alcaria.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:114205177:por
 title: Portaria n.º 411/2017
 short_title: null
-summary: Autoriza o Hospital da Senhora da Oliveira Guimarães, E. P. E., a assumir um encargo plurianual até ao montante de
-  2.607.050,35 EUR, a que acresce IVA à taxa legal em vigor, com a requalificação e ampliação do serviço de urgência
+summary: Autoriza o Hospital da Senhora da [nome], E. P. E., a assumir um encargo plurianual até ao montante de 2.607.050,35
+  EUR, a que acresce IVA à taxa legal em vigor, com a requalificação e ampliação do serviço de urgência
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

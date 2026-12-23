@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -309,7 +311,7 @@ A gestão da Feira de Carcavelos é da exclusiva responsabilidade da União das 
 
 1 - O período de venda ao público na Feira ocorre, semanalmente, às quintas-feiras e em todos os 2.os domingos de cada mês, entre as 08H e as 15H, sem prejuízo de a União das Freguesias de Carcavelos e Parede, por motivos ponderosos, prever horário diferente.
 
-2 - A entrada e saída de viaturas dos feirantes efetua-se pela entrada principal do recinto da Feira, através da Praça Dr. Manuel Rebelo de Andrade e pelo Passeio Padre Aleixo Cordeiro, e deve estar concluída até às 08H30M.
+2 - A entrada e saída de viaturas dos feirantes efetua-se pela entrada principal do recinto da Feira, através da Praça Dr. Manuel Rebelo de Andrade e pelo Passeio [nome], e deve estar concluída até às 08H30M.
 
 3 - Entre as 07H30 m e as 08H45 m devem os feirantes ter concluída a instalação da mercadoria no espaço de venda, podendo em caso de incumprimento, ser aplicada uma coima nos termos do presente Regulamento.
 

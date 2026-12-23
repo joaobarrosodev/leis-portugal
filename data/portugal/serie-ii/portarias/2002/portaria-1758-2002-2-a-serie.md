@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,84 +86,84 @@ validation:
 
 Portaria n.º 1758/2002 (2.ª série). - Manda o vice-almirante Chefe do Estado-Maior da Armada, interino, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 217.º do EMFAR, os seguintes primeiros-tenentes da classe de marinha:
 
-20386, 1TEN Luís Nuno da Cunha Sardinha Monteiro (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-20086, 1TEN João Paulo Silva Pereira (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-23585, 1TEN Fernando Manuel Domingos Vaz (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-21086, 1TEN Jorge Manuel Guerreiro (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-23786, 1TEN José Luís Guerreiro Cardoso (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-23486, 1TEN Leonel Pereira Manteigas (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-23986, 1TEN Fernando José Abrantes Horta (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-24586, 1TEN Paulo Miguel da Silva Brandão Correia (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-26186, 1TEN Luciano Joaquim dos Santos Oliveira (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-24785, 1TEN José Pedro Ramos de Oliveira (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-22086, 1TEN Diogo Falcão Trigoso Vieira Branco (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-20986, 1TEN Hélder Manuel Fialho de Jesus (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-21586, 1TEN David Augusto de Almeida Pereira (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-21785, 1TEN Pedro José Xavier Matos da Encarnação Gomes (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-25786, 1TEN Nélson Fernando Pinheiro da Gama (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-25385, 1TEN Carlos José Costa Paixão Lopes (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-21486, 1TEN Fernando Carlos da Rocha Pacheco (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-23386, 1TEN Carlos Manuel Baião Monteiro (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-20786, 1TEN Carlos Alexandre dos Reis Silva (no quadro).
+[número], 1TEN [nome] (no quadro).
 
 Satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 1 de Outubro de 2002, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto. As promoções em apreço são resultantes das vacaturas ocorridas nas seguintes datas:
 
-Promoção ao posto imediato do 21679, CTEN Mário José Vieira de Oliveira - 31 de Dezembro de 2001.
+Promoção ao posto imediato do [número], CTEN [nome] - 31 de Dezembro de 2001.
 
-Promoção ao posto imediato do 22379, CTEN Vladimiro José das Neves Coelho - 31 de Dezembro de 2001.
+Promoção ao posto imediato do [número], CTEN [nome] - 31 de Dezembro de 2001.
 
-Passagem à situação de adido ao quadro do 20384, CTEN Luís Miguel Ferreira Varela Pais - 10 de Janeiro de 2002.
+Passagem à situação de adido ao quadro do [número], CTEN [nome] - 10 de Janeiro de 2002.
 
-Promoção ao posto imediato do 21079, CTEN João Manuel Figueiredo de Passos Ramos - 4 de Fevereiro de 2002.
+Promoção ao posto imediato do [número], CTEN [nome] - 4 de Fevereiro de 2002.
 
-Promoção ao posto imediato do 23079, CTEN João Luís Vieira Pereira - 28 de Fevereiro de 2002.
+Promoção ao posto imediato do [número], CTEN [nome] - 28 de Fevereiro de 2002.
 
-Passagem à situação de reserva do 22681, CTEN João Paulo dos Santos Maria Alves - 31 de Março de 2002.
+Passagem à situação de reserva do [número], CTEN [nome] - 31 de Março de 2002.
 
-Passagem à situação de adido ao quadro do 23580, CTEN João Carlos Agostinho Velez - 6 de Maio de 2002.
+Passagem à situação de adido ao quadro do [número], CTEN [nome] - 6 de Maio de 2002.
 
-Promoção ao posto imediato do 21579, CTEN António José Aguiar de Jesus da Costa e Castro - 24 de Maio de 2002.
+Promoção ao posto imediato do [número], CTEN [nome] - 24 de Maio de 2002.
 
-Promoção ao posto imediato do 20680, CTEN António Manuel Henriques Gomes - 24 de Maio de 2002.
+Promoção ao posto imediato do [número], CTEN [nome] - 24 de Maio de 2002.
 
-Promoção ao posto imediato do 20080, CTEN Emanuel José de Santo António de Pinto e Lobo - 24 de Maio de 2002.
+Promoção ao posto imediato do [número], CTEN [nome] - 24 de Maio de 2002.
 
-Promoção ao posto imediato do 22979, CTEN António Joaquim Oliveira Fuzeta - 24 de Maio de 2002.
+Promoção ao posto imediato do [número], CTEN [nome] - 24 de Maio de 2002.
 
-Promoção ao posto imediato do 23280, CTEN Rui Valente Almeida Graça Marim - 24 de Maio de 2002.
+Promoção ao posto imediato do [número], CTEN [nome] - 24 de Maio de 2002.
 
-Promoção ao posto imediato do 21779, CTEN Raul Manuel Mendes Dionísio - 31 de Maio de 2002.
+Promoção ao posto imediato do [número], CTEN [nome] - 31 de Maio de 2002.
 
-Promoção ao posto imediato do 22480, CTEN João José Maia Martins - 3 de Junho de 2002.
+Promoção ao posto imediato do [número], CTEN [nome] - 3 de Junho de 2002.
 
-Promoção ao posto imediato do 21180, CTEN António José Dionísio Varela - 17 de Junho de 2002.
+Promoção ao posto imediato do [número], CTEN [nome] - 17 de Junho de 2002.
 
-Promoção ao posto imediato do 21279, CTEN António Manuel Gonçalves Martins Coelho da Palma - 1 de Julho de 2002.
+Promoção ao posto imediato do [número], CTEN [nome] - 1 de Julho de 2002.
 
-Promoção ao posto imediato do 24580, CTEN José António Peixoto de Queiroz - 3 de Julho de 2002.
+Promoção ao posto imediato do [número], CTEN [nome] - 3 de Julho de 2002.
 
-Passagem à situação de adido ao quadro do 20782, CTEN António Manuel Gonçalves Alexandre - 19 de Setembro de 2002.
+Passagem à situação de adido ao quadro do [número], CTEN [nome] - 19 de Setembro de 2002.
 
-Passagem à situação de adido ao quadro do 22883, CTEN Paulo Jorge dos Santos Colaço - 23 de Setembro de 2002.
+Passagem à situação de adido ao quadro do [número], CTEN [nome] - 23 de Setembro de 2002.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 26284, capitão-tenente da classe de marinha João Paulo Pena Rodrigues Rato.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-tenente da classe de marinha [nome].
 
 18 de Novembro de 2002. - O Chefe do Estado-Maior da Armada, interino, Francisco António Torres Vidal Abreu, vice-almirante.

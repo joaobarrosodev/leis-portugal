@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -614,7 +616,7 @@ O material utilizado durante a prática desportiva deve ser colocado nos devidos
 
 2 - Durante a prática desportiva os encarregados de educação devem-se ausentar do espaço desportivo, salvo se a isso forem autorizados pela entidade gestora e/ou utilizadora.
 
-### CAPÍTULO X — NORMAS ESPECIFICAS DE UTILIZAÇÃO DA PISCINA MUNICIPAL “CARLOS MANAFAIA”
+### CAPÍTULO X — NORMAS ESPECIFICAS DE UTILIZAÇÃO DA PISCINA MUNICIPAL “[nome]”
 
 ###### Artigo 57.º — Alteração de Pistas
 
@@ -724,7 +726,7 @@ Todas as atividades da Escola Municipal de Natação, designada por EMN, possuem
 
 12 - A transição entre níveis é da exclusiva responsabilidade dos professores/coordenadores das respetivas aulas, ficando a mesma dependente da existência de vaga na turma pretendida.
 
-13 - O cancelamento da inscrição deverá ser comunicado aos serviços administrativos via email (desporto@mun-sines.pt) ou presencialmente na secretaria, através de formulário próprio.
+13 - O cancelamento da inscrição deverá ser comunicado aos serviços administrativos via email ([número]) ou presencialmente na secretaria, através de formulário próprio.
 
 ###### Artigo 69.º — Acesso aos Balneários e Cacifos
 

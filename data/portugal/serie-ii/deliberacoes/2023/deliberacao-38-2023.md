@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205810132:por
 title: Deliberação n.º 38/2023
 short_title: null
-summary: Delegação de competências do conselho diretivo do Instituto da Segurança Social, I. P., na respetiva vogal, Sofia
-  Margarida Baptista Cruz de Carvalho e Campos Miranda
+summary: Delegação de competências do conselho diretivo do Instituto da Segurança Social, I. P., na respetiva vogal, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +102,7 @@ validation:
 
 Tendo presente a orgânica, missão e atribuições do Instituto da Segurança Social, I. P. (ISS, I. P.), aprovada pelo [Decreto-Lei n.º 83/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2012-553887), de 30 de março, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 167/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2013-483884), de 30 de dezembro, bem como a organização interna dos seus serviços, constante dos Estatutos aprovados em anexo à Portaria n.º 135/2012, de 8 de maio, alterada pelas Portarias n.os 160/2016, de 9 de junho, 102/2017, de 8 de março, e 46/2019, de 7 de fevereiro, com o objetivo de imprimir uma maior eficiência e eficácia ao seu funcionamento, pela Deliberação n.º 252/2022, de 17 de novembro, amplamente divulgada na Internet do ISS, I. P., o Conselho Diretivo introduziu alterações na distribuição, pelos respetivos membros, da gestão das áreas de intervenção deste Instituto, tornando-se necessário, em consonância com essas alterações, proceder a novas delegações de competências.
 
-No contexto acima descrito, nos termos e ao abrigo do disposto no n.º 1 do artigo 44.º do Código do Procedimento Administrativo (CPA), conjugado com o disposto no n.º 6 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, o Conselho Diretivo delibera delegar na Vogal, Sofia Margarida Baptista Cruz de Carvalho e Campos Miranda, com a faculdade de subdelegação, a competência para a prática dos seguintes atos:
+No contexto acima descrito, nos termos e ao abrigo do disposto no n.º 1 do artigo 44.º do Código do Procedimento Administrativo (CPA), conjugado com o disposto no n.º 6 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, o Conselho Diretivo delibera delegar na Vogal, [nome], com a faculdade de subdelegação, a competência para a prática dos seguintes atos:
 
 1 - No que respeita ao Departamento de Comunicação e Gestão do Cliente (DCGC), com exceção das competências que digam respeito à comunicação institucional:
 

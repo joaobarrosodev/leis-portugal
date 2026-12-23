@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -264,7 +266,7 @@ Módulo 9 - Cancro Genito-Urinário ... 4
 
 Módulo 10 - Melanoma, Sarcoma ... 3
 
-Módulo 11 - Tumores Endócrinos e Neuro-Endócrinos ... 3
+Módulo 11 - [nome] ... 3
 
 Módulo 12 - Doença Metastática ... 2
 

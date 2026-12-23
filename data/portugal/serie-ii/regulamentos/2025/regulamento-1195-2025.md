@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Alteração ao Regulamento de Mobilidade Internacional dos(as) Trabalhadores(as)
 
 Preâmbulo
 
-Este regulamento pretende regular a mobilidade internacional de trabalhadores/as docentes, investigadores/as e não docentes do Instituto Politécnico de Setúbal (IPS), no âmbito da promoção da estratégia de internacionalização do IPS, com vista ao incremento e à diversificação das atividades de mobilidade internacional, as quais na sua dimensão Europeia estão plasmadas na Erasmus University Charter (EUC). A EUC providência um enquadramento geral no âmbito da cooperação europeia de atividades nas Instituições de Ensino Superior que oferecem o programa Erasmus, reforçado pela estratégia de internacionalização para o Ensino Superior Português, determinada pelo Governo. O IPS neste âmbito assume o compromisso estratégico para com os objetivos, as prioridades e a qualidade das atividades académicas de mobilidade.
+Este regulamento pretende regular a mobilidade internacional de trabalhadores/as docentes, investigadores/as e não docentes do Instituto Politécnico de Setúbal (IPS), no âmbito da promoção da estratégia de internacionalização do IPS, com vista ao incremento e à diversificação das atividades de mobilidade internacional, as quais na sua dimensão Europeia estão plasmadas na [nome] (EUC). A EUC providência um enquadramento geral no âmbito da cooperação europeia de atividades nas Instituições de Ensino Superior que oferecem o programa Erasmus, reforçado pela estratégia de internacionalização para o Ensino Superior Português, determinada pelo Governo. O IPS neste âmbito assume o compromisso estratégico para com os objetivos, as prioridades e a qualidade das atividades académicas de mobilidade.
 
 Dada a sua natureza e após a publicação no Diário da República em 2024 foi efetuada uma revisão ao documento de forma a incorporar alterações aos artigos 5.º e 16.º, enquanto a mobilidade dos/as estudantes se encontra devidamente enquadrada no Regulamento das Atividades Académicas e Linhas Orientadoras de Avaliação de Desempenho Escolar dos Estudantes do IPS.
 

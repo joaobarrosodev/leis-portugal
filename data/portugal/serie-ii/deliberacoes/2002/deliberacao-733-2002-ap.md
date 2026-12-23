@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 733/2002 - AP. - Por deliberação de 17 de Janeiro de 2002 do conselho de administração:
 
-Helena Celeste Rodrigues Russo, Luísa Margarida Pedroso da Silva Venâncio e Teresa de Jesus Lopes Santos - nomeadas com a categoria de enfermeiro de nível 1 da carreira de enfermagem do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso. O vencimento será o correspondente ao escalão 1, índice 110. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome], [nome] - nomeadas com a categoria de enfermeiro de nível 1 da carreira de enfermagem do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso. O vencimento será o correspondente ao escalão 1, índice 110. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 25 de Fevereiro de 2002. - O Administrador Hospitalar, Director do Serviço de Gestão de Recursos Humanos, Fernando Neto.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:857146384:por
 title: Deliberação n.º 366/2024
 short_title: null
-summary: Nomeação do licenciado Carlos Alberto Rodrigues, em regime de substituição, como diretor de Serviços de Infraestruturas,
-  Comunicações e Operação, do Departamento de Sistemas de Informação.
+summary: Nomeação do licenciado [nome], em regime de substituição, como diretor de Serviços de Infraestruturas, Comunicações
+  e Operação, do Departamento de Sistemas de Informação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação do licenciado Carlos Alberto Pereira Dias Rodrigues, em regime de substituição, como Diretor de Serviços de Infraestruturas, Comunicações e Operação (DICO), do Departamento de Sistemas de Informação da AIMA, I. P.
+1 - Proceder à nomeação do licenciado [nome], em regime de substituição, como Diretor de Serviços de Infraestruturas, Comunicações e Operação (DICO), do Departamento de Sistemas de Informação da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído ao Diretor de Serviços de Infraestruturas, Comunicações e Operação (DICO), o cargo de dirigente intermédio de 2.º grau.
 
@@ -113,36 +115,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 Nota Curricular:
 
-1 - Dados pessoais
-
-Nome: Carlos Alberto Pereira Dias Rodrigues, nascido em Lisboa a [data]
-
-2 - Formação Académica
-
-Licenciatura em Sistemas e Tecnologias de Informação (2017)
-
-Pós-graduação em Gestão de Sistemas e Tecnologias de Informação (2018)
-
-3 - Categoria Profissional:
-
-Especialista de Informática de Grau 1 Nível 3
-
-4 - Experiência Profissional:
-
-Chefe de Núcleo da Operação Digital no Serviço Estrangeiros e Fronteira (SEF) (novembro de 2022 a novembro 2023);
-
-Administrador de Sistemas na Direção Geral das Autarquias Locais (DGAL) (setembro de 2021 a julho de 2022;
-
-Administrador de Segurança, Redes e Comunicações no Serviço Estrangeiros e Fronteiras (SEF) (outubro 2015 a agosto de 2021;
-
-Técnico de Informática de suporte a Sistemas e Comunicações no Serviço Estrangeiros e Fronteiras (SEF) (novembro de 2005 a setembro 2015);
-
-Administrador Sistemas na Telecomunicações Móveis Nacionais (TMN).
-
-5 - Outros elementos:
-
-Participação em projetos internacionais no âmbito da instalação e configuração dos equipamentos e da aplicação que suporta o controlo de fronteiras em Cabo Verde, Timor-Leste e Guiné-Bissau;
-
-Participação no projeto do MINT (Ministério do Interior de Moçambique), no âmbito da instalação e configuração dos equipamentos de rede para ligação dos Comandos Provinciais ao Comando Geral em Maputo.
+[…]
 
 317428888

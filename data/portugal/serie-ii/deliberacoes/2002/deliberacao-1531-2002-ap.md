@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ Deliberação n.º 1531/2002 - AP. - Por deliberação do conselho de administra
 
 Nomeadas, por urgente conveniência de serviço, com efeitos a 15 de Junho de 2002, precedendo concurso, para a categoria de encarregada dos serviços gerais do quadro de pessoal do Hospital de Sousa Martins, Guarda, nos termos dos artigos 6.º e 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, do [Decreto-Lei n.º 231/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-1992-221359) e do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro:
 
-Deolinda de Jesus Aresta de Pina - escalão 4, índice 265.
+[nome] - escalão 4, índice 265.
 
-Maria Rua Rodrigues Neto - escalão 4, índice 265.
+[nome] - escalão 4, índice 265.
 
 As candidatas considerar-se-ão exoneradas da anterior categoria à data da produção dos efeitos da presente nomeação.
 

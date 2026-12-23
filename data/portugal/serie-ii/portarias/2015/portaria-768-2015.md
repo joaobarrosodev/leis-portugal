@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:70476260:por
 title: Portaria n.º 768/2015
 short_title: null
-summary: Classifica como sítio de interesse público a Anta da Pedra de Anta, ou Anta da Malhada Sorda, em Casais da Pedra
-  d'Anta, freguesia de Malhada Sorda, concelho de Almeida, distrito da Guarda
+summary: Classifica como sítio de interesse público a Anta da Pedra de Anta, ou Anta da Malhada Sorda, em [nome], freguesia
+  de Malhada Sorda, concelho de Almeida, distrito da Guarda
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo único — Classificação
 
-É classificada como sítio de interesse público a Anta da Pedra de Anta, ou Anta da Malhada Sorda, em Casais da Pedra d'Anta, freguesia de Malhada Sorda, concelho de Almeida, distrito da Guarda, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É classificada como sítio de interesse público a Anta da Pedra de Anta, ou Anta da Malhada Sorda, em [nome], freguesia de Malhada Sorda, concelho de Almeida, distrito da Guarda, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 25 de setembro de 2015. - O Secretário de Estado da Cultura, Jorge Barreto Xavier.
 

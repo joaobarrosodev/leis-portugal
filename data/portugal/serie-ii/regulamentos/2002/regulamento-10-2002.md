@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -153,11 +155,11 @@ O Instituto de Seguros de Portugal, ao abrigo do disposto no artigo 4.º do seu 
 
 ### CAPÍTULO III — Procedimentos de pagamento
 
-7 - O montante cobrado no continente a favor do INEM deverá ser depositado pelas empresas de seguros, à ordem do INEM, no decurso do 2.º mês seguinte àquele em que foram cobrados, na conta n.º 0697801703926 da Caixa Geral de Depósitos.
+7 - O montante cobrado no continente a favor do INEM deverá ser depositado pelas empresas de seguros, à ordem do INEM, no decurso do 2.º mês seguinte àquele em que foram cobrados, na conta n.º [número] da Caixa Geral de Depósitos.
 
-8 - O montante cobrado na Região Autónoma da Madeira correspondente à taxa a favor do INEM deverá ser depositado pelas empresas de seguros, à ordem do Serviço Regional de Protecção Civil da Madeira, no decurso do 2.º mês seguinte àquele em que foram cobrados, na conta n.º 0336051079826 da Caixa Geral de Depósitos.
+8 - O montante cobrado na Região Autónoma da Madeira correspondente à taxa a favor do INEM deverá ser depositado pelas empresas de seguros, à ordem do Serviço Regional de Protecção Civil da Madeira, no decurso do 2.º mês seguinte àquele em que foram cobrados, na conta n.º [número] da Caixa Geral de Depósitos.
 
-9 - O montante cobrado na Região Autónoma dos Açores correspondente à taxa a favor do INEM deverá ser depositado pelas empresas de seguros, à ordem do Serviço Regional de Protecção Civil e Bombeiros dos Açores, no decurso do segundo mês seguinte àquele em que foram cobrados, na conta n.º 92599786301 do Banco Comercial dos Açores.
+9 - O montante cobrado na Região Autónoma dos Açores correspondente à taxa a favor do INEM deverá ser depositado pelas empresas de seguros, à ordem do Serviço Regional de Protecção Civil e Bombeiros dos Açores, no decurso do segundo mês seguinte àquele em que foram cobrados, na conta n.º [número] do Banco Comercial dos Açores.
 
 10 - Os prémios consideram-se cobrados nas Regiões Autónomas quando o tomador de seguro resida ou tenha sede naquelas Regiões.
 

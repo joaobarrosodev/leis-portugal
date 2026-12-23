@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,13 +162,13 @@ Assim o Município irá regulamentar os vários usos que estavam no PDM para a g
 
 Após agradecimento pelo Sr. Presidente da Mesa à explicação global efetuada pelo Sr. Presidente da Câmara Municipal, foram solicitadas inscrições para discussão do segundo e terceiro ponto da ordem de trabalhos. No seguimento das respetivas inscrições, intervieram:
 
-A Sra. Deputada Cláudia Labrujó que disse, relativamente ao ponto 3, que um investimento dessa índole, será uma mais valia turística para o Município de Valença, porem, gostaria de ver alguns assuntos esclarecidos, como sendo o número de postos de trabalho e especificidades profissionais que um empreendimento dessa dimensão irá ter ou, caso contrário, se existe alguma previsão. Anteriormente tinha sido colocada uma proposta de empreendimento em Valença, que careceria de um parecer favorável da Assembleia Municipal para ser considerado de interesse municipal. A questão relativa à presente matéria, é a seguinte: Estas empresas ficam isentas de licenças e taxas, uma vez que são consideradas de interesse municipal?
+A Sra. [nome] que disse, relativamente ao ponto 3, que um investimento dessa índole, será uma mais valia turística para o Município de Valença, porem, gostaria de ver alguns assuntos esclarecidos, como sendo o número de postos de trabalho e especificidades profissionais que um empreendimento dessa dimensão irá ter ou, caso contrário, se existe alguma previsão. Anteriormente tinha sido colocada uma proposta de empreendimento em Valença, que careceria de um parecer favorável da Assembleia Municipal para ser considerado de interesse municipal. A questão relativa à presente matéria, é a seguinte: Estas empresas ficam isentas de licenças e taxas, uma vez que são consideradas de interesse municipal?
 
 Uma outra questão, foi: qual a data prevista do início e termo da referida obra?
 
-O Sr. Deputado Francisco Romeu que disse: a Quinta do Convento/Mosteiro de Ganfei, é uma ânsia das pessoas de Ganfei. A oradora antecedente tinha falado em postos de trabalho, a freguesia de Ganfei estará atenta a esse importante fator. O Sr. Deputado ainda disse o grande interesse do projeto existente pela freguesia de Ganfei e do Concelho, salientou ainda que o convento se está a degradar com risco de caírem paredes, por isso, é muito importante que obra seja realizada pois, o que presentemente existe em nada glorifica.
+O Sr. [nome] que disse: a Quinta do Convento/Mosteiro de Ganfei, é uma ânsia das pessoas de Ganfei. A oradora antecedente tinha falado em postos de trabalho, a freguesia de Ganfei estará atenta a esse importante fator. O Sr. Deputado ainda disse o grande interesse do projeto existente pela freguesia de Ganfei e do Concelho, salientou ainda que o convento se está a degradar com risco de caírem paredes, por isso, é muito importante que obra seja realizada pois, o que presentemente existe em nada glorifica.
 
-O Sr. Deputado José António Nogueira, informou que o Grupo Municipal do PS votará favoravelmente, mas considerou que existem informações não suficientemente bem definidas:
+O Sr. [nome], informou que o Grupo Municipal do PS votará favoravelmente, mas considerou que existem informações não suficientemente bem definidas:
 
 Em primeiro lugar, a ampliação do convento/hotel e de seguida surgem apartamentos turísticos a ocupar uma área muito substancial;
 
@@ -178,7 +180,7 @@ Por último, também foi referido que confiava que os Monumentos nacionais dispu
 
 Quanto ao quarto ponto, o Sr. Deputado disse que votaria a favor, porem realçando o seguinte: o voto será favorável pois está sujeito a uma disciplina de voto, mas pessoalmente, votaria contra, pois foi a única pessoa que na Assembleia Municipal tinha votado contra o PDM: pois estava mal e o PU consequentemente estará mal, pois é uma emenda, porque mistura áreas residencias com indústria e depois, existe uma faixa junto à estrada que não se sabe muito bem, se é "carne ou peixe» ou seja, a definição e os usos estão mal, vai continuar mal. No entanto, entre o que está mal e o que pode ficar menos mal, apesar de tudo, parece que ficará menos mal e permitirá outras intervenções, mais investimento e, é por isso, que o Grupo Municipal do PS votará favor.
 
-A Sra. Deputada Inês Ferreira, iniciou a sua intervenção com referencia ao monumento da sua terra, a sua aldeia. O Convento/Mosteiro de Ganfei foi sempre uma referencia para as gentes daquela terra. A Sra Deputada Municipal informou que tinha nascido nas Azenhas, mas foi batizada no Convento de Ganfei. A monumentalidade daquele edifício já existia há muito tempo que fora intervencionado sobre pena de «cair aos nossos olhos». Aquelas pedras que remontam a tempos imemoriais, é muito difícil saber ao certo quando é que foi fundado, apesar de ser sabido quando foi reedificado, mas alguns historiadores dizem que é do tempo da D. Teresa. Foi nesse convento que S. Teotónio aprendeu as primeiras letras, foi a escola dele.
+A Sra. [nome], iniciou a sua intervenção com referencia ao monumento da sua terra, a sua aldeia. O Convento/Mosteiro de Ganfei foi sempre uma referencia para as gentes daquela terra. A Sra Deputada Municipal informou que tinha nascido nas Azenhas, mas foi batizada no Convento de Ganfei. A monumentalidade daquele edifício já existia há muito tempo que fora intervencionado sobre pena de «cair aos nossos olhos». Aquelas pedras que remontam a tempos imemoriais, é muito difícil saber ao certo quando é que foi fundado, apesar de ser sabido quando foi reedificado, mas alguns historiadores dizem que é do tempo da [nome]. Foi nesse convento que S. Teotónio aprendeu as primeiras letras, foi a escola dele.
 
 Aquele território impôs não só em termos religiosos, como sócio económicos e culturais. O «condomínio» rural daquele espaço já deu origem a teses de mestrado pela importância que teve. Acrescentou ainda relativamente à água que, pessoalmente era do tempo em que as Azenhas faziam partilha da água do regadio do convento. Havia água do Convento que servia os habitantes do território das azenhas e como tal o resto da freguesia também e, regavam-se os campos: os minifúndios da serra com a água do convento, ou seja, aquele espaço tinha água própria. Desta forma, vê com «muitos bons olhos» esta recuperação e, caso fosse pedida a opinião individual, naturalmente que podia haver pessoas que não queriam o campo de golf, queriam outro tipo de equipamento, etc.
 
@@ -198,7 +200,7 @@ O Sr. Presidente da Mesa, de seguida questionou os Srs. Deputados Municipais ins
 
 Desta forma, foi colocado à votação o terceiro ponto da ordem de trabalhos "Quinta do convento de Ganfei - Declaração de Interesse Municipal" que num universo de 32 votantes teve o resultado seguinte: votos contra; 0 (zero); abstenções: 0 (zero); votos a favor: 32 (trinta e um), pelo que esse ponto da ordem de trabalhos foi aprovado por unanimidade.
 
-No seguimento, foi colocado à votação o quarto ponto da ordem de trabalhos "Plano de urbanização da área empresarial de Valença - proposta final" que num universo de 32 votantes teve o resultado seguinte: votos contra; 0 (zero); abstenções: 1 (uma) -Sra. Deputada Cláudia Labrujó; votos a favor: 31 (trinta e um), pelo que esse ponto da ordem de trabalhos foi aprovado por maioria.
+No seguimento, foi colocado à votação o quarto ponto da ordem de trabalhos "Plano de urbanização da área empresarial de Valença - proposta final" que num universo de 32 votantes teve o resultado seguinte: votos contra; 0 (zero); abstenções: 1 (uma) -Sra. [nome]; votos a favor: 31 (trinta e um), pelo que esse ponto da ordem de trabalhos foi aprovado por maioria.
 
 ## Título I — Disposições Gerais
 
@@ -638,7 +640,7 @@ Estes espaços são ocupados por sistemas agrossilvopastoris bem como, alternada
 
 ###### Artigo 26.º — Usos
 
-O uso preferencial é o agrícola, o silvícola - este dentro do enquadramento do PROFAM, a saber, a ocupação, o uso e a transformação do solo, designadamente as ações de arborização deverão ser realizadas com as espécies e correspondentes modelos de silvicultura de acordo com a sub-região homogénea Arga-Coura e respetivas funções nos termos do PROF do Alto Minho, sendo ainda de admitir nestes espaços funções de enquadramento a outros usos, como recreio e lazer e de apoios às atividades económicas existentes nos espaços contíguos, no quadro da regulamentação da REN, RAN e Regime Florestal Parcial, quando aplicáveis.
+O uso preferencial é o agrícola, o silvícola - este dentro do enquadramento do PROFAM, a saber, a ocupação, o uso e a transformação do solo, designadamente as ações de arborização deverão ser realizadas com as espécies e correspondentes modelos de silvicultura de acordo com a sub-região homogénea Arga-Coura e respetivas funções nos termos do PROF do Alto Minho, sendo ainda de admitir nestes espaços funções de enquadramento a outros usos, como recreio e lazer e de apoios às atividades económicas existentes nos espaços contíguos, no quadro da regulamentação da REN, [nome], quando aplicáveis.
 
 ###### Artigo 27.º — Regime de Edificabilidade
 
@@ -1086,7 +1088,7 @@ Na área de intervenção do PUAEV fica alterado o PDM de Valença publicado no 
 
 ###### Artigo 64.º — Norma Revogatória
 
-É revogado o Plano de Pormenor da Zona Industrial e de Armazenagem de Gandra, publicado no Diário da República através da Resolução de Conselho de Ministros n.º 15/2004, de 1 de março.
+É revogado o Plano de Pormenor da Zona Industrial e de Armazenagem [nome], publicado no Diário da República através da Resolução de Conselho de Ministros n.º 15/2004, de 1 de março.
 
 ###### Artigo 65.º — Entrada em Vigor
 

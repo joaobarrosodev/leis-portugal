@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 2039/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 26 de Outubro de 2000:
 
-Autorizada a reclassificação da funcionária Maria João Ribeiro Simões Fidalgo de Oliveira, de acordo com o artigo 6.º do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, como auxiliar de apoio e vigilância do grupo de pessoal auxiliar do quadro de pessoal do Hospital de São Teotónio - Viseu.
+Autorizada a reclassificação da funcionária [nome], de acordo com o artigo 6.º do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, como auxiliar de apoio e vigilância do grupo de pessoal auxiliar do quadro de pessoal do Hospital de São Teotónio - Viseu.
 
 Nos termos do disposto no artigo 7.º do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, o tempo de serviço prestado na categoria e escalão detido conta como prestado na categoria e escalão da nova categoria.
 

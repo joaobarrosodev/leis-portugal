@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2530739:por
 title: Deliberação n.º 1821/2011
 short_title: null
-summary: Designa a enfermeira Lucinda Rosa Coutinho Gonçalves Salvador para integrar a lista de enfermeiros avaliadores do
-  ACES do Grande Porto III - Valongo
+summary: Designa a enfermeira [nome] para integrar a lista de enfermeiros avaliadores do ACES do Grande Porto III - Valongo
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Deliberação n.º 1821/2011
 
-Por deliberação do Conselho Directivo, datada de 2011-02-10, foi designada a enfermeira Lucinda Rosa Moutinho Gonçalves Salvador para integrar a lista dos enfermeiros avaliadores do Agrupamento de Centros de Saúde do Grande Porto III - Valongo, em substituição da enfermeira Alzira de Lurdes Rodrigues.
+Por deliberação do Conselho Directivo, datada de 2011-02-10, foi designada a enfermeira [nome] para integrar a lista dos enfermeiros avaliadores do Agrupamento de Centros de Saúde do Grande Porto III - Valongo, em substituição da enfermeira [nome].
 
 17/05/2011. - O Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.
 

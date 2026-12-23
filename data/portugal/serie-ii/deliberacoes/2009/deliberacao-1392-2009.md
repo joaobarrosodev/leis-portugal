@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:812139:por
 title: Deliberação n.º 1392/2009
 short_title: null
-summary: Designa o licenciado António Manuel da Silva Cabrita Grade presidente do Conselho Clínico do Agrupamento de Centros
-  de Saúde Dão Lafões II
+summary: Designa o licenciado [nome] presidente do Conselho Clínico do Agrupamento de Centros de Saúde Dão Lafões II
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,17 +94,17 @@ validation:
 
 Nos termos do disposto no artigo 25.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675) de 22 de Fevereiro, delibera-se o seguinte:
 
-1 - Designar para presidente do conselho clínico do ACES Dão Lafões II o Licenciado António Manuel da Silva Cabrita Grade, Assistente Graduado de Medicina Geral e Familiar, cuja nota biográfica se anexa, com base na proposta do director executivo.
+1 - Designar para presidente do conselho clínico do ACES Dão Lafões II o Licenciado [nome], Assistente Graduado de Medicina Geral e Familiar, cuja nota biográfica se anexa, com base na proposta do director executivo.
 
 2 - O presente despacho produz efeitos à data da sua assinatura.
 
 17 de Abril de 2009. - O Conselho Directivo: João Pedro Pimentel, presidente - Rosa Reis Marques, vice-presidente - Joaquim Gomes da Silva, vogal - Mário Rui Ferreira, vogal.
 
-António Manuel da Silva Cabrita Grade, nascido a [data] em Coimbra, filho de António da Silva Grade e Maria Helena da Silva, casado, licenciado em Medicina pela Faculdade de Medicina da Universidade de Coimbra a 16 de Dezembro de 1982,
+[nome], nascido a [data] em Coimbra, filho de [nome], casado, licenciado em Medicina pela Faculdade de Medicina da Universidade de Coimbra a 16 de Dezembro de 1982,
 
 Formação:
 
-Concluído o Ensino Primário, ingressou em 1966 no Liceu Nacional D. João III em Coimbra, vindo a terminar o Curso Complementar Liceal no Liceu D. Duarte de Coimbra no ano lectivo de 1973/74. Seguiu-se o então Serviço Cívico na cidade de Coimbra junto da Direcção-Geral de Desportos, em acções de promoção da modalidade desportiva o Rugby.
+Concluído o Ensino Primário, ingressou em 1966 no Liceu Nacional [nome] em Coimbra, vindo a terminar o Curso Complementar Liceal no [nome] no ano lectivo de 1973/74. Seguiu-se o então Serviço Cívico na cidade de Coimbra junto da Direcção-Geral de Desportos, em acções de promoção da modalidade desportiva o Rugby.
 
 Curso de medicina: Iniciou o curso de Medicina em 1975 na Faculdade de Medicina da Universidade de Coimbra, tendo tido a sua conclusão em 16 de Dezembro de 1982 com a média final de doze valores.
 
@@ -127,6 +128,6 @@ Actividades de gestão e associativas - Director do Centro de Saúde de Oliveira
 
 Área da emergência - curso de viatura médica de emergência e reanimação no Hospital S. Teotónio de Viseu e estágio nas VMERs do Hospital Pedro Espano de Matosinhos e Centro Hospitalar de Gaia.
 
-Participação nas escalas de prestação de serviço da VMER/INEM de Viseu desde a sua fundação (Junho/2000), prestação de serviço semanal na Urgência do Hospital S. Teotónio de Viseu, integrado na equipa de Medicina, de1998 até 2002.De 2005 a 2007 participou em escala semanal no SAP/Serviço de Urgência do Centro de Saúde de Mangualde.
+Participação nas escalas de prestação de serviço da VMER/[nome] desde a sua fundação (Junho/2000), prestação de serviço semanal na Urgência do Hospital S. Teotónio de Viseu, integrado na equipa de Medicina, de1998 até 2002.De 2005 a 2007 participou em escala semanal no SAP/Serviço de Urgência do Centro de Saúde de Mangualde.
 
 201772307

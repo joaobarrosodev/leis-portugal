@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 973/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 2 de Julho de 2003:
 
-Maria Helena Cardoso Pequito, técnica de 1.ª classe de radiologia do quadro do Hospital de D. Estefânia - nomeada, precedendo concurso, técnica principal (área funcional de radiologia), escalão 1, índice 155, do quadro do mesmo Hospital. A presente nomeação produz efeitos à data da posse.
+[nome], técnica de 1.ª classe de radiologia do quadro do Hospital de D. Estefânia - nomeada, precedendo concurso, técnica principal (área funcional de radiologia), escalão 1, índice 155, do quadro do mesmo Hospital. A presente nomeação produz efeitos à data da posse.
 
 21 de Julho de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

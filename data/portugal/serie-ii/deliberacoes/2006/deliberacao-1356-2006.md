@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1356/2006
 
-Por deliberação do conselho de administração regional de Saúde do Norte de 5 de Novembro de 2003, Luísa Maria Pinto Vaz Ribeiro, técnica de 1.ª classe de saúde ambiental, foi autorizada a prorrogação do regime de trabalho de horário acrescido, pelo período de um ano, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Vila do Conde, com efeitos a 3 de Janeiro de 2003.
+Por deliberação do conselho de administração regional de Saúde do Norte de 5 de Novembro de 2003, [nome], técnica de 1.ª classe de saúde ambiental, foi autorizada a prorrogação do regime de trabalho de horário acrescido, pelo período de um ano, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Vila do Conde, com efeitos a 3 de Janeiro de 2003.
 
 7 de Setembro de 2006. - A Coordenadora, Maria Georgina Cruz.

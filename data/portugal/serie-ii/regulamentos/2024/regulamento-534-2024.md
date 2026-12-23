@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ O Regulamento de Eleições e Referendos (RER) da Ordem dos Engenheiros foi inic
 
 Mantêm-se a obrigatoriedade de o candidato a Bastonário apresentar candidatura a determinados órgãos, desde logo à Assembleia de Representantes e ao Conselho de Admissão e Qualificação, pois dessa forma fica sempre garantida a sua constituição, o que poderia não ficar assegurado no caso de inexistência de candidaturas autónomas.
 
-A presente versão encontra-se patente no Portal da Ordem para efeito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço: consultapublica@oep.pt.
+A presente versão encontra-se patente no Portal da Ordem para efeito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço: [número].
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 

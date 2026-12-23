@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -436,7 +438,7 @@ f) O Código de Processo nos Tribunais Administrativos;
 
 g) O Código do Procedimento Administrativo,
 
-h) O Regime Geral das Infracções Tributarias.
+h) O Regime Geral das [nome].
 
 ###### Artigo 27.º — Interpretação
 
@@ -2174,7 +2176,7 @@ c) Odivelas: Um Mosteiro Cisterciense (Colecção Patrimónios) - 24,32
 
 d) Diálogo de Gerações (Colecção Patrimónios) - 26,32
 
-e) António Lino (1914-1996): Catálogo de exposição - 23,72
+e) [nome] (1914-1996): Catálogo de exposição - 23,72
 
 ### CAPÍTULO V — Consultório Veterinário Municipal e Médico-Veterinário Municipal
 
@@ -2648,7 +2650,7 @@ PAECPE - Programa de Apoio ao Empreendedorismo e à Criação do Próprio Empreg
 
 RGEU - Regulamento Geral das Edificações Urbanas
 
-RGIT - Regime Geral das Infracções Tributarias
+RGIT - Regime Geral das [nome]
 
 RJUE - Regime Jurídico da urbanização e da edificação
 

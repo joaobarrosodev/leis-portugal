@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ Deliberação n.º 1170/2000 - AP. - Por deliberação de 25 de Maio de 2000 do 
 
 Autorizada a renovação de regime de horário acrescido, por mais seis meses, com início em 1 de Junho de 2000, para os seguintes enfermeiros:
 
-Aníbal José Leite Silva Lopes - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-Dulce Carmo Machado Soares Pacheco Coelho - enfermeira graduada transitada.
+[nome] - enfermeira graduada transitada.
 
-Isabel Maria Sá Duarte - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Laura Isabel Remédios Couto Gonçalves - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Fernanda Guimarães Silva Rego André Ferreira - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Susana Maria Campos Martins - enfermeira graduada transitada.
+[nome] - enfermeira graduada transitada.
 
 (Isentos de fiscalização do Tribunal de Contas.)
 

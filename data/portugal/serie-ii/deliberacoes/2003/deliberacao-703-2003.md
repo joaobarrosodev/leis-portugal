@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,9 +104,9 @@ Considerando que a Direcção de Gestão do Risco e de Estudos Epidemiológicos 
 
 Assim, nos termos das disposições conjugadas dos artigos 15.º, n.º 1, alínea a), e 11.º, n.º 1, alínea e), ambos do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com a redacção introduzida pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, e ao abrigo do artigo 10.º, n.º 2, alínea h), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, o conselho de administração do INFARMED delibera suspender por 90 dias as autorizações de introdução no mercado (AIM) dos medicamentos contendo a substância activa benzobromarona nas seguintes formulações:
 
-Acifugan, comprimidos revestidos a 20 mg de benzobromarona e 100 mg de alopurinol, embalagem de 20 unidades, com o registo n.º 8791806, cujo titular de AIM é a Jaba Farmacêutica, S. A.;
+Acifugan, comprimidos revestidos a 20 mg de benzobromarona e 100 mg de alopurinol, embalagem de 20 unidades, com o registo n.º [número], cujo titular de AIM é a [nome], S. A.;
 
-Acifugan, comprimidos revestidos a 20 mg de benzobromarona e 100 mg de alopurinol, embalagem de 60 unidades, com o registo n.º 8791814, cujo titular de AIM é a Jaba Farmacêutica, S. A.;
+Acifugan, comprimidos revestidos a 20 mg de benzobromarona e 100 mg de alopurinol, embalagem de 60 unidades, com o registo n.º [número], cujo titular de AIM é a [nome], S. A.;
 
 Harpagin, comprimidos a 20 mg de benzobromarona e 100 mg de alopurinol, embalagem de 14 unidades, com o registo n.º 9492025, cujo titular de AIM é o Laboratório Medinfar - Produtos Farmacêuticos, S. A.;
 

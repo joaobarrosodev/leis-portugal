@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1051/2001. - Deliberação do Conselho Superior do Ministério Público de 20 de Junho de 2001:
 
-Licenciado João Morgado Alves, procurador-geral-adjunto nos Supremos Tribunais - renovada, por mais três anos, com efeitos a partir de 15 de Julho do corrente ano, a comissão de serviço que vem exercendo. (Isento de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], procurador-geral-adjunto nos Supremos Tribunais - renovada, por mais três anos, com efeitos a partir de 15 de Julho do corrente ano, a comissão de serviço que vem exercendo. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 28 de Junho de 2001. - O Secretário, Jorge Albino Alves Costa.

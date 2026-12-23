@@ -4,7 +4,7 @@ id: pt:dre:1341998:por
 title: Deliberação n.º 1777/2011
 short_title: null
 summary: Delegação de competências do presidente do conselho directivo da Administração Central do Sistema de Saúde, I. P.,
-  Prof. João Carvalho das Neves
+  Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Deliberação n.º 1777/2011
 
-1 - Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, no n.º 3 do artigo 5.º do [Decreto-Lei n.º 219/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2007-638532), de 29 de Maio, o Conselho Directivo delibera delegar no seu Presidente, Prof. João Carvalho das Neves, a competência para a prática dos seguintes actos:
+1 - Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, no n.º 3 do artigo 5.º do [Decreto-Lei n.º 219/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2007-638532), de 29 de Maio, o Conselho Directivo delibera delegar no seu Presidente, Prof. [nome], a competência para a prática dos seguintes actos:
 
 a) Autorizar despesas com empreitadas de obras públicas, locação e aquisição de bens e serviços a que se refere a alínea b) do n.º 2 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao limite de 149.639,37 euros;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Portaria n.º 1154/2001 (2.ª série). - Por portaria de 12 de Junho de 2001 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel, e reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugados com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro, o seguinte militar:
 
-TCOR GRAD CAV (REF EXT) (36546858) Cipriano António Parada Leitão Fontes.
+TCOR GRAD CAV (REF EXT) ([número]) [nome].
 
 Com a aplicação da citada lei, compete-lhe a correcção da antiguidade conforme se indica:
 
@@ -109,7 +111,7 @@ Tenente-coronel - com a antiguidade de 23 de Junho de 1982;
 
 Coronel - com a antiguidade de 20 de Maio de 1988.
 
-Fica intercalado na escala de antiguidade da sua arma à esquerda do então coronel de cavalaria (50457611) Rúben de Almeida Mendes Domingues e à direita do coronel de cavalaria (50432911) Abel Luís de Lemos Caldas.
+Fica intercalado na escala de antiguidade da sua arma à esquerda do então coronel de cavalaria ([número]) [nome] e à direita do coronel de cavalaria ([número]) [nome].
 
 Considerando a antiguidade no posto de coronel (20 de Maio de 1988), tem direito à remuneração pelo seu posto com 4+AC (diuturnidades). Os efeitos financeiros da presente correcção produzem-se em conformidade com o estabelecido no artigo 4.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto.
 

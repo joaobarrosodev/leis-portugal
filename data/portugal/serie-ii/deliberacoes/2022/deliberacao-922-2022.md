@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ g) Administrações de Região Hidrográfica (ARH), exclusivamente para a emiss�
 
 b) Aditar uma alínea ao Ponto 4 da Deliberação n.º 39.1/CD/2020, de 13 de outubro, publicada no Diário da República, 2.ª série, n.º 215, de 4 de novembro de 2020, sob o n.º 1143/2020 e determinar que o citado Ponto passa a ter a seguinte redação:
 
-«4 - Delegar na Vogal do Conselho Diretivo, ANA CRISTINA CARROLA, as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
+«4 - Delegar na Vogal do Conselho Diretivo, [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
 
 a) Departamento de Gestão do Licenciamento Ambiental (DGLA), sem prejuízo das competências delegadas pelas alíneas l) e m) do Ponto 1.1 da presente;
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:73013537:por
 title: Despacho n.º 120/2016
 short_title: null
-summary: Delegação de competências do Ministro da Saúde no Secretário de Estado Adjunto e da Saúde, doutorado Fernando Manuel
-  Ferreira Araújo, e no Secretário de Estado da Saúde, licenciado Manuel Martins dos Santos Delgado
+summary: Delegação de competências do Ministro da Saúde no Secretário de Estado Adjunto e da Saúde, doutorado [nome], e no
+  Secretário de Estado da Saúde, licenciado Manuel Martins dos Santos Delgado
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

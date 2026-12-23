@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 66/2000 (2.ª série)
 
-Declaração n.º 66/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Gouveia, declarou a utilidade pública de expropriação e autorizou a tomada de posse administrativa de uma parcela de terreno, com a área de 102 m2, sita na Rua do 1.º de Dezembro, em Gouveia, pertencente a José da Graça e identificada na planta anexa.
+Declaração n.º 66/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Gouveia, declarou a utilidade pública de expropriação e autorizou a tomada de posse administrativa de uma parcela de terreno, com a área de 102 m2, sita na Rua do 1.º de Dezembro, em Gouveia, pertencente a [nome] e identificada na planta anexa.
 
 A expropriação destina-se à obra de alargamento da Rua do 1.º de Dezembro, em Gouveia.
 

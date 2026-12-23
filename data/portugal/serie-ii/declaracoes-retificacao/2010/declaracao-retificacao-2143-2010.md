@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2143/2010
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 10119/2010, publicado no Diário da República, 2.ª série, n.º 114, de 15 de Junho de 2010, rectifica-se que onde se lê «de posicionamento remuneratório obrigatório, com efeitos a 01 de Janeiro de 2009. [...] Ana Paula Pinto Figueiredo Pereira, Assistente Operacional, Posição Remuneratória 6.ª e Nível Remuneratório 6.» deve ler-se «de posicionamento remuneratório obrigatório, com efeitos a 01 de Janeiro de 2010. [...] Ana Paula Pinto Figueiredo Pereira, assistente operacional, posição remuneratória 7.ª e nível remuneratório 7.».
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 10119/2010, publicado no Diário da República, 2.ª série, n.º 114, de 15 de Junho de 2010, rectifica-se que onde se lê «de posicionamento remuneratório obrigatório, com efeitos a 01 de Janeiro de 2009. [...] [nome], Assistente Operacional, Posição Remuneratória 6.ª e Nível Remuneratório 6.» deve ler-se «de posicionamento remuneratório obrigatório, com efeitos a 01 de Janeiro de 2010. [...] [nome], assistente operacional, posição remuneratória 7.ª e nível remuneratório 7.».
 
 18 de Outubro de 2010. - O Presidente, Fernando Lopes Rodrigues Sebastião.
 

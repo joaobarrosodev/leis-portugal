@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 634/2000
 
-Deliberação n.º 634/2000. - Deliberação sobre a renovação do alvará para o exercício de radiodifusão sonora, com a denominação de Rádio Foz do Ave, de que é titular R. F. A. - Rádio Foz do Ave, Lda. - 1 - No dia 15 de Junho de 1999, a Alta Autoridade para a Comunicação Social (AACS) recebeu, a coberto de ofício do Instituto da Comunicação Social, o processo relativo ao pedido de renovação do alvará para o exercício de radiodifusão sonora, com a denominação de Rádio Foz do Ave, na frequência de 88,6 MHz do concelho de Vila do Conde, de que é titular R. F. A. - Rádio Foz do Ave, Lda., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser emitida a devida deliberação.
+Deliberação n.º 634/2000. - Deliberação sobre a renovação do alvará para o exercício de radiodifusão sonora, com a denominação de Rádio Foz [nome], de que é titular R. F. A. - Rádio Foz [nome], Lda. - 1 - No dia 15 de Junho de 1999, a Alta Autoridade para a Comunicação Social (AACS) recebeu, a coberto de ofício do Instituto da Comunicação Social, o processo relativo ao pedido de renovação do alvará para o exercício de radiodifusão sonora, com a denominação de Rádio Foz [nome], na frequência de 88,6 MHz do concelho de Vila do Conde, de que é titular R. F. A. - Rádio Foz [nome], Lda., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser emitida a devida deliberação.
 
 2 - A AACS, para cumprimento desta sua competência, analisou, de acordo com o estipulado no [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, os seguintes elementos:
 
@@ -110,15 +112,15 @@ Deliberação n.º 634/2000. - Deliberação sobre a renovação do alvará para
 
 2.6 - Linhas gerais da programação e mapa dos programas a emitir e do respectivo horário;
 
-2.7 - Estatuto editorial da Rádio Foz do Ave;
+2.7 - Estatuto editorial da Rádio Foz [nome];
 
 2.8 - Memória descritiva da actividade desenvolvida nos últimos dois anos;
 
 2.9 - Informação relativa às contas dos últimos dois anos de exercício.
 
-3 - Da análise dos referidos elementos conclui-se que a R. F. A. - Rádio Foz do Ave, Lda.:
+3 - Da análise dos referidos elementos conclui-se que a R. F. A. - Rádio Foz [nome], Lda.:
 
-3.1 - Requereu à AACS a renovação do seu alvará para o exercício de radiodifusão sonora, com a denominação de Rádio Foz do Ave, de acordo com o estabelecido no artigo 13.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689);
+3.1 - Requereu à AACS a renovação do seu alvará para o exercício de radiodifusão sonora, com a denominação de Rádio Foz [nome], de acordo com o estabelecido no artigo 13.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689);
 
 3.2 - Detém esse alvará desde 9 de Maio de 1989, pelo que se encontra preenchido o requisito temporal estabelecido no n.º 1 do artigo 13.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de validade de 10 anos para uma rádio de cobertura local;
 
@@ -136,8 +138,8 @@ Deliberação n.º 634/2000. - Deliberação sobre a renovação do alvará para
 
 3.9 - Analisada a documentação económico-financeira remetida, verifica-se que a empresa tem uma gestão sustentada num capital próprio elevado, recorreu ao Plano Mateus e apresenta nos dois últimos exercícios um valor médio de resultados claramente positivo. Assim sendo, estão reunidas as condições bastantes para a emissão de parecer favorável da Alta Autoridade.
 
-4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a Alta Autoridade para a Comunicação Social, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício de radiodifusão sonora com a denominação de Rádio Foz do Ave, de que é titular R. F. A. - Rádio Foz do Ave, Lda.
+4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a Alta Autoridade para a Comunicação Social, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício de radiodifusão sonora com a denominação de Rádio Foz [nome], de que é titular R. F. A. - Rádio Foz [nome], Lda.
 
-Esta deliberação foi aprovada por unanimidade, com votos de José Maria Gonçalves Pereira, Sebastião Lima Rego, José Garibaldi, Fátima Resende, Maria de Lurdes Monteiro, Pegado Liz e Carlos Veiga Pereira.
+Esta deliberação foi aprovada por unanimidade, com votos de [nome], [nome], [nome], [nome], [nome], [nome].
 
 17 de Maio de 2000. - O Presidente, José Maria Gonçalves Pereira.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -624,7 +626,7 @@ l) Mediante prévia deliberação da Câmara Municipal da Moita, perante incumpr
 
 a) Às 3.as e 5.as feiras de cada semana, no espaço adjacente ao Pavilhão Municipal de Exposições, sito na vila da Moita;
 
-b) Às 4.as e 6.as feiras de cada semana, no recinto do Mercado, sito na Ex Estrada Nacional 11, na vila da Baixa da Banheira.
+b) Às 4.as e 6.as feiras de cada semana, no recinto do Mercado, sito na Ex Estrada [morada], na vila da Baixa da Banheira.
 
 2 - A feira mensal realiza-se no quarto domingo de cada mês, no espaço adjacente ao Pavilhão Municipal de Exposições, sito na vila de Moita.
 

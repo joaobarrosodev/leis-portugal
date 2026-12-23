@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ validation:
 
 Deliberação n.º 1015/2000. - No uso da faculdade que lhe é conferida pelo n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, conjugada com os artigos 35.º e 36.º do Código do Procedimento Administrativo, e pelo despacho n.º 5562/2000, de 4 de Fevereiro, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração do Hospital Distrital de Peso da Régua deliberou, em reunião de 30 de Maio de 2000:
 
-1 - Delegar na administradora-delegada, licenciada Maria do Sacramento Saavedra Gomes Pereira de Matos, as seguintes competências:
+1 - Delegar na administradora-delegada, licenciada [nome], as seguintes competências:
 
 1.1 - Autorizar a abertura de concursos e praticar todos os actos subsequentes, nomear, promover e exonerar o pessoal do quadro, determinar a conversão da nomeação provisória em definitiva e autorizar que seja mantida a nomeação definitiva enquanto o funcionário não a adquirir noutro cargo que exerça em regime precário;
 

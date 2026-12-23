@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1299/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 30 de Abril de 2002:
 
-Carlos Manuel Leal Artur - autorizada a equiparação a bolseiro, com dispensa total do exercício de funções, para frequência do curso técnico profissional de biblioteca e documentação, no período de 6 de Maio a 6 de Dezembro de 2002. (Isento de fiscalização do Tribunal de Contas.)
+[nome] - autorizada a equiparação a bolseiro, com dispensa total do exercício de funções, para frequência do curso técnico profissional de biblioteca e documentação, no período de 6 de Maio a 6 de Dezembro de 2002. (Isento de fiscalização do Tribunal de Contas.)
 
 22 de Maio de 2002. - A Administradora-Delegada, Maria do Rosário Sabino.

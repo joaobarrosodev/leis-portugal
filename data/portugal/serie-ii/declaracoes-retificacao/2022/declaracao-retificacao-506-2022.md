@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,17 +96,17 @@ Por ter sido publicado com inexatidão, informa-se que o [Edital n.º 566/2022](
 
 Vogais:
 
-Doutora Ana Leonor Magalhães Madeira Rodrigues, Professora Catedrática da Faculdade de Arquitetura da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática da Faculdade de Arquitetura da Universidade de Lisboa;
 
-Doutora Maria João Pestana Noronha Gamito, Professora Catedrática da Faculdade de Belas-Artes da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática da Faculdade de Belas-Artes da Universidade de Lisboa;
 
-Dottorato di Ricerca Patrizia Ranzo, Dipartimento di Architettura e Disegno Industriale, Università degli Studi della Campania "Luigi Vanvitelli" Seconda Università Degli Studi di Napoli, Itália;
+[nome], Dipartimento di Architettura e Disegno Industriale, Università degli Studi della Campania "[nome]" Seconda Università Degli Studi di Napoli, Itália;
 
-Doutor Emílio Manuel Távora Vilar, Professor Catedrático da Faculdade de Belas-Artes da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Belas-Artes da Universidade de Lisboa;
 
-Doutor Fernando Moreira da Silva, Professor Catedrático Jubilado da Faculdade de Arquitetura da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático Jubilado da Faculdade de Arquitetura da Universidade de Lisboa;
 
-Doutor Vasco Afonso da Silva Branco, Professor Catedrático do Departamento de Comunicação e Arte da Universidade de Aveiro.»
+Doutor [nome], Professor Catedrático do Departamento de Comunicação e Arte da Universidade de Aveiro.»
 
 deve ler-se:
 
@@ -112,17 +114,17 @@ deve ler-se:
 
 Vogais:
 
-Doutor Vítor Manuel Bairrada Murtinho, Professor Catedrático do Departamento de Arquitetura da Universidade de Coimbra;
+Doutor [nome], Professor Catedrático do Departamento de Arquitetura da Universidade de Coimbra;
 
-Doutora Ana Cristina dos Santos Tostões, Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
 
-Doutora Teresa Frederica Tojal Valsassina Heitor, Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
 
-Doutor Jorge Filipe Ganhão da Cruz Pinto, Professor Catedrático da Faculdade de Arquitetura da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Arquitetura da Universidade de Lisboa;
 
-Doutor João Pedro Sampaio Xavier, Professor Catedrático da Faculdade de Arquitetura da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Faculdade de Arquitetura da Universidade do Porto;
 
-Doutora Pilar Garcia Almirall, Professora Catedrática da Escola Técnica Superior de Arquitetura, da Universidade Politécnica da Catalunha.»
+[nome], Professora Catedrática da Escola Técnica Superior de Arquitetura, da Universidade Politécnica da Catalunha.»
 
 2 - No n.º 4.2, alínea c), onde se lê «curso de Licenciatura em Design de Produto» deve ler-se «Curso de Mestrado Integrado em Arquitetura».
 

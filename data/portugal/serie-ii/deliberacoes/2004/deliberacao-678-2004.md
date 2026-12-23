@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ Entrada em funcionamento
 
 O curso entrará em funcionamento no ano lectivo que for determinado por despacho reitoral, sob proposta da comissão científica, verificada a existência de recursos humanos e materiais adequados à sua concretização.
 
-28 de Abril de 2004. - A Directa, Julieta Mateus.
+28 de Abril de 2004. - A Directa, [nome].
 
 ## ANEXO I — Curso de licenciatura em Artes Visuais
 

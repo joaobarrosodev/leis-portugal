@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ Na Planta de Ordenamento - Estrutura Ecológica Municipal, a área correspondent
 
 VI - Na Planta de Ordenamento - Qualificação do Espaço Urbano, a área correspondente à envolvente à Estação do Rossio, onde se representa a qualificação de Espaço consolidado, central e residencial, traçado urbano B, passa a representar-se como Espaço consolidado, central e residencial, traçado urbano A;
 
-VII - Na Planta de Ordenamento - Qualificação do Espaço Urbano, uma parte da parcela correspondente ao imóvel sito na Rua da Escola do Exército, n.º 15 A, onde se representa a qualificação de Espaço consolidado de uso especial de equipamentos, passa a representar-se como Espaço consolidado, central e residencial, traçado urbano A;
+VII - Na Planta de Ordenamento - Qualificação do Espaço Urbano, uma parte da parcela correspondente ao imóvel sito na Rua [morada] A, onde se representa a qualificação de Espaço consolidado de uso especial de equipamentos, passa a representar-se como Espaço consolidado, central e residencial, traçado urbano A;
 
 VIII - Na Planta de Ordenamento - Qualificação do Espaço Urbano, uma área situada a nordeste da Av. Avelino Teixeira da Mota, onde se representa a qualificação de Espaço a consolidar, verde de recreio e produção, e de Espaço consolidado de uso especial de equipamentos, passa a representar-se como espaço consolidado, central e residencial, traçado urbano C. Uma área situada no lado sudoeste da Rua Ferreira de Castro onde se representa a qualificação de Espaço consolidado, central e residencial, traçado urbano C, passa a representar-se como Espaço a consolidar, de uso especial de equipamentos.
 

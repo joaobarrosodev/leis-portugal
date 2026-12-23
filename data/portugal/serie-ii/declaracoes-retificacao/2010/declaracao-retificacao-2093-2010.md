@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1457744:por
 title: Declaração de Rectificação n.º 2093/2010
 short_title: null
-summary: Renovação da comissão de serviço do chefe de divisão Financeira - Luís Oliveira dos Santos Neto
+summary: Renovação da comissão de serviço do chefe de divisão Financeira - [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2093/2010
 
-Para os devidos efeitos, rectifica-se o aviso n.º 17770/2010, publicado no Diário da República, 2.ª série, n.º 175, de 8 de Setembro de 2010, referente à renovação da comissão de serviço do chefe de divisão Financeira. Assim, onde se lê «foi renovada a comissão de serviço do chefe de divisão Financeira por mais três anos, a partir de 10 de Outubro de 2010» deve ler-se «foi renovada a comissão de serviço de Luís Oliveira dos Santos Neto, por mais três anos, no exercício do cargo de chefe de divisão Financeira do mapa de pessoal do Município de Lagoa, a partir de 10 de Outubro de 2010».
+Para os devidos efeitos, rectifica-se o aviso n.º 17770/2010, publicado no Diário da República, 2.ª série, n.º 175, de 8 de Setembro de 2010, referente à renovação da comissão de serviço do chefe de divisão Financeira. Assim, onde se lê «foi renovada a comissão de serviço do chefe de divisão Financeira por mais três anos, a partir de 10 de Outubro de 2010» deve ler-se «foi renovada a comissão de serviço de [nome], por mais três anos, no exercício do cargo de chefe de divisão Financeira do mapa de pessoal do Município de Lagoa, a partir de 10 de Outubro de 2010».
 
 28 de Setembro de 2010. - O Presidente da Câmara, José Inácio Marques Eduardo.
 

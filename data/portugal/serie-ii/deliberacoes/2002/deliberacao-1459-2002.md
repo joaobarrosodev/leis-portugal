@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1459/2002
 
-Deliberação n.º 1459/2002. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 25 de Fevereiro de 2002 foi revogada a deliberação de 22 de Outubro de 2001, publicada no Diário da República, 2.ª série, n.º 277, de 29 de Novembro de 2001, que transferiu do Tribunal Administrativo de Círculo de Coimbra o Dr. Antero Pires Salvador, juiz de direito, para exercer funções, em comissão permanente de serviço, no Tribunal Administrativo de Círculo de Lisboa, devendo reassumir funções no Tribunal Administrativo de Círculo de Coimbra, com efeitos a partir de 1 de Março de 2002. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1459/2002. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 25 de Fevereiro de 2002 foi revogada a deliberação de 22 de Outubro de 2001, publicada no Diário da República, 2.ª série, n.º 277, de 29 de Novembro de 2001, que transferiu do Tribunal Administrativo de Círculo de Coimbra o Dr. [nome], juiz de direito, para exercer funções, em comissão permanente de serviço, no Tribunal Administrativo de Círculo de Lisboa, devendo reassumir funções no Tribunal Administrativo de Círculo de Coimbra, com efeitos a partir de 1 de Março de 2002. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 16 de Setembro de 2002. - O Presidente, Manuel Fernando dos Santos Serra.

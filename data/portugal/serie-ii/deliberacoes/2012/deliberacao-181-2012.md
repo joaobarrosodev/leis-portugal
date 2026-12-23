@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 181/2012
 
-I - No uso da faculdade conferida pelo n.º 4 do artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de maio, de harmonia com os artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o Conselho Diretivo delibera delegar nos diretores do Departamento de Saúde Pública, do Departamento de Estudos e Planeamento, de Departamento de Contratualização, do Departamento de Gestão e Administração Geral e do Departamento de Instalações e Equipamentos, respetivamente, Dra. Filomena Maria Micaela Oliveira Araújo, Dr. António Armando Sousa Duarte, Dr. Ricardo Jorge Almeida Perdigão Seleiro Mestre, Dr. Luís Manuel da Silva Pereira e Arq. Maria Manuela Varela Teles de Macedo e Sousa, as competências e concede-se as autorizações para a prática dos seguintes atos:
+I - No uso da faculdade conferida pelo n.º 4 do artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de maio, de harmonia com os artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o Conselho Diretivo delibera delegar nos diretores do Departamento de Saúde Pública, do Departamento de Estudos e Planeamento, de Departamento de Contratualização, do Departamento de Gestão e Administração Geral e do Departamento de Instalações e Equipamentos, respetivamente, Dra. [nome], Dr. [nome], Dr. [nome], Dr. [nome]. [nome], as competências e concede-se as autorizações para a prática dos seguintes atos:
 
 1 - No âmbito da gestão de recursos humanos:
 

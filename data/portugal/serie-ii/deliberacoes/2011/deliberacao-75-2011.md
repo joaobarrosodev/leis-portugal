@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 75/2011
 
-Por deliberação do Conselho de Administração de 25 de Novembro de 2010, em cumprimento da Circular Informativa n.º 02/2010, de 24 de Março, da ACSS e nos termos dos artigos 91.º e 109.º do n.º 2 da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, foi autorizada a conversão do Contrato Administrativo de Provimento (CAP) em Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, com efeitos reportados a 01 de Janeiro de 2009, à Dra. Anabela Alves Barbosa - Assistente de Psiquiatria.
+Por deliberação do Conselho de Administração de 25 de Novembro de 2010, em cumprimento da Circular Informativa n.º 02/2010, de 24 de Março, da ACSS e nos termos dos artigos 91.º e 109.º do n.º 2 da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, foi autorizada a conversão do Contrato Administrativo de Provimento (CAP) em Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, com efeitos reportados a 01 de Janeiro de 2009, à Dra. [nome] - Assistente de Psiquiatria.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

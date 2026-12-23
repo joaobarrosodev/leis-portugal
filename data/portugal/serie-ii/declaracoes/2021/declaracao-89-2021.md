@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -902,7 +904,7 @@ p) Proteção a edifícios escolares;
 
 q) Proteção das áreas de interesse portuário;
 
-r) Aproveitamento Hidro-Agrícola do Sotavento Algarvio;
+r) Aproveitamento [nome];
 
 s) Parque de sucata.
 
@@ -1418,7 +1420,7 @@ Os espaços culturais integram áreas naturalizadas com uma vocação recreativa
 
 6) Moinho de maré;
 
-7) Palácio João Lúcio;
+7) [nome];
 
 8) Quinta de Marim;
 
@@ -1436,13 +1438,13 @@ Os espaços culturais integram áreas naturalizadas com uma vocação recreativa
 
 15) Ruínas de Alfandanga;
 
-16) Torre do Poço da Amoreira;
+16) [nome];
 
 17) Silo do Poço da Amoreira;
 
 18) Torre de Quatrim (em vias de classificação);
 
-19) Silos do Poço da Areia;
+19) Silos do [nome];
 
 20) Ídolo dos Pés do Cerro;
 
@@ -2152,7 +2154,7 @@ d) Estrada de ligação de Quelfes a Olhão (atual EN 398);
 
 e) Estrada de ligação de Pechão a Olhão - nó com variante Olhão (atual troço da EN 2 -6);
 
-f) Estrada de ligação Pechão/Bela Curral (atual EM 522).
+f) Estrada de ligação Pechão/[nome] (atual EM 522).
 
 2 - O dimensionamento da infraestrutura viária municipal principal e definido pelos seguintes parâmetros:
 
@@ -2168,7 +2170,7 @@ c) Faixa adjacente: 20 m para cada lado do eixo da via.
 
 a) Via de ligação Bias do Norte/Murtais/Laranjeiro (atual CM 1325);
 
-b) Via de ligação Fuseta/vias do Sul/Belo Romão;
+b) Via de ligação Fuseta/vias do Sul/[nome];
 
 c) Via de ligação Pechão/Brancanes/Montemor/Quelfes;
 
@@ -2582,7 +2584,7 @@ Imóveis em vias de classificação:
 
 Aldeia de Moncarapacho;
 
-Torre de Quatrim de Quelfes:
+[nome]:
 
 Atalaia de Marim;
 
@@ -2634,7 +2636,7 @@ Palmeira - Moncarapacho - silos árabes (?);
 
 Olhão - terraços do Paleolítico;
 
-Morgado da Menda - Moncarapacho - necrópole;
+[nome] - Moncarapacho - necrópole;
 
 Murtais - Moncarapacho - povoado fortificado;
 
@@ -2646,7 +2648,7 @@ Fuseta - terraços;
 
 Moncarapacho - necrópole;
 
-Vale do Ribeiro da Serra - Moncarapacho - estruturas romano - árabes (?);
+Vale do [nome] - Moncarapacho - estruturas romano - árabes (?);
 
 Quintoa - Olhão - torre;
 
@@ -2700,9 +2702,9 @@ Cavacos - Quelfes - terraço paleolítico;
 
 Sobrados - Moncarapacho - torre;
 
-Quatrim - Quelfes - torre;
+[nome] - Quelfes - torre;
 
-Paço da Amoreira - Moncarapacho - torre;
+[nome] - Moncarapacho - torre;
 
 Abismo - Moncarapacho - gruta do Paleolítico (?);
 
@@ -2720,7 +2722,7 @@ Alfandanga - Moncarapacho - estruturas romanas;
 
 Olhão - estruturas romanas;
 
-Bela Mandil - Quinta da Bela Mandil (Pechão) - necrópole romana;
+[nome] - Quinta da Bela [nome] (Pechão) - necrópole romana;
 
 Hortinhola - Moncarapacho - poço árabe;
 
@@ -2732,11 +2734,11 @@ Redonda ou Alfarrobeira - Moita Redonda (Moncarapacho) - necrópole romana (?);
 
 Sobrados - Moncarapacho - necrópole visigótica (?);
 
-Horta do Padre Graça - Moncarapacho - achado avulso romano;
+[nome] - Moncarapacho - achado avulso romano;
 
 Ponte de Marim - Quelfes - ara funerária romana;
 
-Torre da Quinta de Marim - Quelfes - torre medieval;
+[nome] - Quelfes - torre medieval;
 
 Alfanxia - Moncarapacho - necrópole romana.
 

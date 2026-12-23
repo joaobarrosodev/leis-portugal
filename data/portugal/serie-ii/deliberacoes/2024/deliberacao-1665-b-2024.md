@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Presidente: Teresa Ponce de Leão - Professora Auxiliar e Presidente do Conselho
 
 Vogais:
 
-Júlia Seixas - Professora Catedrática da Faculdade de Ciência e Tecnologia da Universidade Nova de Lisboa
+[nome] - Professora Catedrática da Faculdade de Ciência e Tecnologia da Universidade Nova de Lisboa
 
-Isabel Soares - Professora Catedrática da Faculdade de Economia da Universidade do Porto
+[nome] - Professora Catedrática da Faculdade de Economia da Universidade do Porto
 
-Miguel Centeno Brito - Professor Associado da Faculdade de Ciências da Universidade de Lisboa
+[nome] - Professor Associado da Faculdade de Ciências da Universidade de Lisboa
 
-Helder Gonçalves - Investigador Coordenador do LNEG
+[nome] - Investigador Coordenador do LNEG
 
 20 de dezembro de 2024. - A Presidente do Conselho Diretivo, Teresa Ponce de Leão.
 

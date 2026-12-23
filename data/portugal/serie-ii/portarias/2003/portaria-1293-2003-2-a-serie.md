@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,13 +114,13 @@ Quadro de oficiais TINF:
 
 Tenente-coronel:
 
-MAJ TINF ADCN 033958-L, Ângelo Marques dos Reis Alves de Oliveira, EMGFA.
+MAJ TINF ADCN [número], [nome], EMGFA.
 
-MAJ TINF ADCN 032137-A, José António Carronha Saraiva, NPC-G.
+MAJ TINF ADCN [número], [nome], NPC-G.
 
-MAJ TINF Q 032121-E, Luís Filipe de Almeida Palha, DINFA.
+MAJ TINF Q [número], [nome], DINFA.
 
-Os dois primeiros destes oficiais mantêm-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TINF 020228-C, José Carlos Faria Trindade, verificada em 1 de Setembro de 2003.
+Os dois primeiros destes oficiais mantêm-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TINF [número], [nome], verificada em 1 de Setembro de 2003.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Setembro de 2003.
 

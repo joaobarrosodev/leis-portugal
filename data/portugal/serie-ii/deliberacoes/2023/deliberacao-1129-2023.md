@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:223826171:por
 title: Deliberação n.º 1129/2023
 short_title: null
-summary: Licença sem remuneração concedida ao abrigo do artigo 280.º da Lei Geral de Trabalho em Funções Públicas a Fernando
-  Lopes Oliveira Loureiro Martins, pelo período de um ano
+summary: Licença sem remuneração concedida ao abrigo do artigo 280.º da Lei Geral de Trabalho em Funções Públicas a [nome],
+  pelo período de um ano
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Por deliberação do Conselho de Administração do Centro Hospitalar e Universi
 | Nome do profissional | Categoria | Data da produção<br>de efeitos |
 | --- | --- | --- |
 |  |  |  |
-| Fernando Lopes Oliveira Loureiro Martins... | Assistente Graduado Sénior Hospitalar... | 01-10-2023 |
+| [nome]... | Assistente Graduado Sénior Hospitalar... | 01-10-2023 |
 
 23-10-2023. - O Diretor do Serviço de Gestão de Recursos Humanos, Carlos Gante.
 

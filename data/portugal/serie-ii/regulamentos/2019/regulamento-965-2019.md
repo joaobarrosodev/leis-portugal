@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -408,7 +410,7 @@ O titular do direito de ocupação do espaço de venda em feira e do direito de 
 
 a) A feira semanal de Abrantes realiza-se todas as segundas feiras, entre as 08:00 e as 18:00 horas, exceto quando coincidente com dia feriado;
 
-b) A feira anual de Abrantes (Feira de S. Matias), realiza-se anualmente entre fevereiro e março, e poderá funcionar entre as 10:00 e as 24:00 horas
+b) A feira anual de Abrantes (Feira de [nome]), realiza-se anualmente entre fevereiro e março, e poderá funcionar entre as 10:00 e as 24:00 horas
 
 3 - A suspensão temporária da realização das feiras não confere aos feirantes o direito a qualquer indemnização por prejuízos decorrentes do não exercício da sua atividade, salvo o direito à devolução das taxas já pagas, proporcional ao período de tempo não usufruído com a ocupação dos espaços de venda.
 
@@ -488,11 +490,11 @@ c) Às demais disposições constantes do presente regulamento, com as devidas a
 
 2 - A criação dos espaços de venda referidos no número anterior depende da disponibilidade existente em cada feira.
 
-###### Artigo 19.º — Feira de S. Matias
+###### Artigo 19.º — Feira de [nome]
 
-1 - À Feira de S. Matias aplica-se, com as necessárias adaptações, o constante no presente regulamento.
+1 - À Feira de [nome] aplica-se, com as necessárias adaptações, o constante no presente regulamento.
 
-2 - Na feira de S. Matias as concessões serão efetuadas apenas para o período de cada feira.
+2 - Na feira de [nome] as concessões serão efetuadas apenas para o período de cada feira.
 
 ### CAPÍTULO V — Atribuição de espaços de venda em feiras
 
@@ -580,7 +582,7 @@ b) Fotocópia da declaração de início atividade;
 
 c) Certidão comprovativa de que a sua situação perante a Administração Fiscal se encontra regularizada ou autorização para consulta de situação tributária pelo Município de Abrantes através do NIPC: 502661038;
 
-d) Certidão comprovativa de que a sua situação perante a Segurança Social se encontra regularizada ou autorização para consulta de situação perante a Segurança Social através do NISS 20003276124.
+d) Certidão comprovativa de que a sua situação perante a Segurança Social se encontra regularizada ou autorização para consulta de situação perante a Segurança Social através do NISS [número].
 
 3 - Para além dos elementos previstos no número anterior, podem ainda solicitar-se outros que se considerem necessários.
 
@@ -878,7 +880,7 @@ d) Caducidade do direito de ocupação do espaço de venda.
 
 ###### Artigo 48.º — Norma revogatória
 
-Com a entrada em vigor do presente regulamento ficam revogados o regulamento do mercado semanal de Abrantes e da feira de S. Matias, o regulamento da atividade de comércio por grosso quando exercida de forma não sedentária no concelho de Abrantes, e o regulamento da venda ambulante.
+Com a entrada em vigor do presente regulamento ficam revogados o regulamento do mercado semanal de Abrantes e da feira de [nome], o regulamento da atividade de comércio por grosso quando exercida de forma não sedentária no concelho de Abrantes, e o regulamento da venda ambulante.
 
 ###### Artigo 49.º — Entrada em vigor
 

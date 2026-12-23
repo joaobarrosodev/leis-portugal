@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 986/2009
 
-Por ter sido publicado com inexactidão a deliberação (extracto) n.º 904/2009 no Diário da República, 2.ª Série, n.º 62., de 30 de Março de 2009, a p. 12105, referente a produção de efeitos da nomeação definitiva, através de concurso interno de acesso condicionado, para categoria de chefe de serviço de Psiquiatria, do Dr. Victor Manuel D' Assunção Gomes Serra, rectifica-se, onde se lê «efeitos à data de publicação» deve ler-se «com efeitos a partir de 2 de Março de 2009».
+Por ter sido publicado com inexactidão a deliberação (extracto) n.º 904/2009 no Diário da República, 2.ª Série, n.º 62., de 30 de Março de 2009, a p. 12105, referente a produção de efeitos da nomeação definitiva, através de concurso interno de acesso condicionado, para categoria de chefe de serviço de Psiquiatria, do Dr. [nome] D' [nome], rectifica-se, onde se lê «efeitos à data de publicação» deve ler-se «com efeitos a partir de 2 de Março de 2009».
 
 30 de Março de 2009. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.
 

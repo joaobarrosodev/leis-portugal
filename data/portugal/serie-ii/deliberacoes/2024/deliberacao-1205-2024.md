@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Eunice Maria Costa Pedreira dos Santos, Enfermeira Gestora exercendo funções na UCC/UCSP de Ferreira do Alentejo, acumulando funções no Instituto Politécnico de Beja;
+[nome], Enfermeira Gestora exercendo funções na UCC/UCSP de Ferreira do Alentejo, acumulando funções no Instituto Politécnico de Beja;
 
-Ana Isabel Régua Pereira, Médica Interna MGF exercendo funções na USF Alfa Beja, acumulando funções no Lar Fundação Visconde de Messangil;
+[nome], Médica Interna MGF exercendo funções na USF Alfa Beja, acumulando funções no Lar Fundação Visconde de Messangil;
 
-José Custódio Marques Lucas, Enfermeiro Especialista exercendo funções no Centro de Saúde Beja 1, acumulando funções no Instituto Politécnico de Beja;
+[nome], Enfermeiro Especialista exercendo funções no Centro de Saúde Beja 1, acumulando funções no Instituto Politécnico de Beja;
 
-Maria Eulália Fialho Neto, Enfermeira Especialista em Reabilitação, exercendo funções no serviço de Urgência, acumulando funções no 4Work-Somincor.
+[nome], Enfermeira Especialista em Reabilitação, exercendo funções no serviço de Urgência, acumulando funções no 4Work-Somincor.
 
-Aida Maria de Matos Pardal,Enfermeira Gestoraexercendo funções no serviço de Psiquiatria - Unidade de Internamento Psiquiátrico,acumulando funções na Escola Superior de Saúde do Instituto Politécnico de Beja;
+[nome],Enfermeira Gestoraexercendo funções no serviço de Psiquiatria - Unidade de Internamento Psiquiátrico,acumulando funções na Escola Superior de Saúde do Instituto Politécnico de Beja;
 
-Vítor Manuel Domingos Barrocas Paixão, Técnico Superior (Diretor SGRH),exercendo funções no serviço de Recursos Humanos, acumulando funções na ULSBA como Formador Interno.
+[nome], Técnico Superior (Diretor SGRH),exercendo funções no serviço de Recursos Humanos, acumulando funções na ULSBA como Formador Interno.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -4,7 +4,7 @@ id: pt:dre:204808085:por
 title: Deliberação n.º 1351/2022
 short_title: null
 summary: Nomeação, na carreira médica, na categoria de assistente graduado sénior da especialidade de medicina interna, da
-  Dr.ª Olímpia Rosa Gonzaga Martins da Cunha
+  Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1351/2022
 
-Na sequência do procedimento concursal conducente ao recrutamento de pessoal médico para a categoria de Assistente Graduado Sénior da área hospitalar de Medicina Interna, aberto pelo [Aviso n.º 12845/2022](https://diariodarepublica.pt/dr/detalhe/aviso/12845-2022-185335292), publicado no Diário da República, 2.ª série, n.º 123 de 28 de junho de 2022 e por Deliberação do Conselho de Administração do Centro Hospitalar Tâmega e Sousa, E. P. E., de 22 de novembro de 2022, a Dr.ª Olímpia Rosa Gonzaga Martins da Cunha, assistente graduada de Medicina Interna, é nomeada, assistente graduada sénior de Medicina Interna, da carreira médica, do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E. P. E., com efeitos à data da publicação, ficando exonerada da categoria anterior.
+Na sequência do procedimento concursal conducente ao recrutamento de pessoal médico para a categoria de Assistente Graduado Sénior da área hospitalar de Medicina Interna, aberto pelo [Aviso n.º 12845/2022](https://diariodarepublica.pt/dr/detalhe/aviso/12845-2022-185335292), publicado no Diário da República, 2.ª série, n.º 123 de 28 de junho de 2022 e por Deliberação do Conselho de Administração do Centro Hospitalar Tâmega e Sousa, E. P. E., de 22 de novembro de 2022, a Dr.ª [nome], assistente graduada de Medicina Interna, é nomeada, assistente graduada sénior de Medicina Interna, da carreira médica, do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E. P. E., com efeitos à data da publicação, ficando exonerada da categoria anterior.
 
 29 de novembro de 2022. - O Presidente do Conselho de Administração, Dr. Carlos Alberto Silva.
 

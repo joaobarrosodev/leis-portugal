@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 784/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 5 de Janeiro de 2005, foi autorizada a ratificação dos contratos de trabalho a termo certo, celebrados por um período de três meses, em regime de trinta e cinco horas semanais, para o Cento de Saúde de Freixo de Espada à Cinta, da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Bragança, dos seguintes profissionais:
 
-Maria Luísa Pinto Arrepia, auxiliar de apoio e vigilância - início em 6 de Setembro de 2004.
+[nome], auxiliar de apoio e vigilância - início em 6 de Setembro de 2004.
 
-Cristina Paula Silva Martins, auxiliar de apoio e vigilância - início em 6 de Novembro de 2004.
+[nome], auxiliar de apoio e vigilância - início em 6 de Novembro de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

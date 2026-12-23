@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 919/2022
 
-O prédio descrito na 1.ª Conservatória do Registo Predial de Cascais sob o n.º 7109/19970910, e inscrito na matriz predial urbana da freguesia de Cascais sob os artigos 93 (anterior 243) e 245 (anterior 244/244-A), sito na Rua de Frederico Arouca, n.os 315 (antigo 48) e 319 (antigo 46), na freguesia e concelho de Cascais, encontra-se inscrito a favor da Santa Casa da Misericórdia de Cascais, que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, na sua redação atual, e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, veio requerer a delimitação do domínio público marítimo na confrontação com esse prédio, conforme processo que corre termos na Agência Portuguesa do Ambiente, I. P., sob o n.º DLPC.DOV.00011.2021.
+O prédio descrito na 1.ª Conservatória do Registo Predial de Cascais sob o n.º 7109/19970910, e inscrito na matriz predial urbana da freguesia de Cascais sob os artigos [número] (anterior 243) e 245 (anterior 244/244-A), sito na Rua de Frederico Arouca, n.os 315 (antigo 48) e 319 (antigo 46), na freguesia e concelho de Cascais, encontra-se inscrito a favor da Santa Casa da Misericórdia de Cascais, que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, na sua redação atual, e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, veio requerer a delimitação do domínio público marítimo na confrontação com esse prédio, conforme processo que corre termos na Agência Portuguesa do Ambiente, I. P., sob o n.º DLPC.DOV.00011.2021.
 
 Dando cumprimento ao disposto no n.º 3 do artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, na sua redação atual, e no artigo 4.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, importa proceder à nomeação da comissão de delimitação.
 
@@ -116,7 +118,7 @@ Nos termos do disposto no n.º 3 do artigo 17.º da [Lei n.º 54/2005](https://d
 
 ###### Artigo 1.º — Comissão de delimitação
 
-1 - É constituída a comissão de delimitação do processo de delimitação do domínio público hídrico na confrontação com o prédio sito na rua Frederico Arouca, n.os 315 (antigo 48) e 319 (antigo 46), freguesia e concelho de Cascais, descrito na 1.ª Conservatória do Registo Predial de Cascais, sob o n.º 7109/19970910 da freguesia de Cascais.
+1 - É constituída a comissão de delimitação do processo de delimitação do domínio público hídrico na confrontação com o prédio sito na rua [nome], n.os 315 (antigo 48) e 319 (antigo 46), freguesia e concelho de Cascais, descrito na 1.ª Conservatória do Registo Predial de Cascais, sob o n.º 7109/19970910 da freguesia de Cascais.
 
 2 - A comissão de delimitação referida no número anterior é composta por:
 

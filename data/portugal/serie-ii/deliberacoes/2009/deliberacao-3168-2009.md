@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:909506:por
 title: Deliberação n.º 3168/2009
 short_title: null
-summary: Licença sem vencimento - Maria José Saramago Galvão Passos
+summary: Licença sem vencimento - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 3168/2009
 
-Por deliberação do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., datada de 22 de Outubro 2009, foi autorizada a licença sem vencimento de longa duração apresentada pela Dr.ª Maria José Saramago Galvão Passos, Assistente Graduada de Oncologia Médica, da Carreira Médica Hospitalar, nos termos dos artigos 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, com efeitos a partir do dia 01 de Outubro de 2009.
+Por deliberação do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., datada de 22 de Outubro 2009, foi autorizada a licença sem vencimento de longa duração apresentada pela Dr.ª [nome], Assistente Graduada de Oncologia Médica, da Carreira Médica Hospitalar, nos termos dos artigos 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, com efeitos a partir do dia 01 de Outubro de 2009.
 
 22 de Outubro de 2009. - A Secretária-Geral, Carla Paulo Henriques.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,9 +121,9 @@ Inês de Drummond Ludovice Mendes Gomes, Presidente da Junta de Freguesia de Ben
 
 Pelo Sindicato dos Trabalhadores do Município de Lisboa:
 
-José Vítor dos Reis, Presidente da Direção;
+[nome], Presidente da Direção;
 
-Delfino Navalha Serras, Comissão Executiva.
+[nome], Comissão Executiva.
 
 ### CAPÍTULO I — Âmbito e vigência
 
@@ -523,9 +525,9 @@ Inês de Drummond Ludovice Mendes Gomes, Presidente da Junta de Freguesia de Ben
 
 Pela Associação Sindical:
 
-José Vítor dos Reis, Presidente da Direção do STML.
+[nome], Presidente da Direção do STML.
 
-Delfino Navalha Serras, Membro da Comissão Executiva.
+[nome], Membro da Comissão Executiva.
 
 Depositado em 19 de fevereiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 116/2016, a fl. 20 do livro n.º 2.
 

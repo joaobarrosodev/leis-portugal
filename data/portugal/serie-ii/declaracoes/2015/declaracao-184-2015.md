@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ validation:
 
 # Declaração n.º 184/2015
 
-Por despacho de S. Ex.ª a Ministra da Administração Interna, de 28 de julho de 2015, foi aplicada a pena disciplinar de separação de serviço, nos termos da competência que lhe é conferida pelo artigo 43.º, e atento o disposto na alínea f), do artigo 27.º, e do artigo 33.º, todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro, alterado pela [Lei n.º 66/2014](https://diariodarepublica.pt/dr/detalhe/lei/66-2014-56376286), de 28 de agosto, ao Guarda n.º 1890135 - Manuel António Fernandes Augusto, do Comando Territorial de Aveiro da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª a Ministra da Administração Interna, de 28 de julho de 2015, foi aplicada a pena disciplinar de separação de serviço, nos termos da competência que lhe é conferida pelo artigo 43.º, e atento o disposto na alínea f), do artigo 27.º, e do artigo 33.º, todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro, alterado pela [Lei n.º 66/2014](https://diariodarepublica.pt/dr/detalhe/lei/66-2014-56376286), de 28 de agosto, ao Guarda n.º [número] - [nome], do Comando Territorial de Aveiro da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do artigo 36.º, n.º 3, do Regulamento de Disciplina da Guarda Nacional Republicana aprovado em anexo à [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro, com as alterações introduzidas pela [Lei n.º 66/2014](https://diariodarepublica.pt/dr/detalhe/lei/66-2014-56376286), de 28 de agosto.)
 
-10 de agosto de 2015. - O Diretor de Justiça e Disciplina, José Carlos Alves Gorgulho Santos, Tenente-Coronel.
+10 de agosto de 2015. - O Diretor de Justiça e Disciplina, [nome], Tenente-Coronel.
 
 208905208

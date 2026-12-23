@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -984,7 +986,7 @@ Exemplos
 | Prunus laurocerasus | Louro cerejo | Médio | Perenifólia |
 | Melia azedarach L | Mélia | Média | Caducifólia |
 | Magnolia soulangeana | Magnólia roxa | Médio | Caducifólia |
-| Quercus coccínea | Carvalho Americano | Média | Caducifólia |
+| Quercus coccínea | [nome] | Média | Caducifólia |
 | Acer campestre | Bordo comum | Média | Caducifólia |
 | Acer pseudoplatanus | Falso plátano | Grande | Caducifólia |
 | Celtis australis | Lódão bastardo | Grande | Caducifólia |

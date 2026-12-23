@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2007727:por
 title: Deliberação n.º 2196/2010
 short_title: null
-summary: Renovação da licença especial na Região Administrativa Especial de Macau, pelo período de dois anos, de Carlos Manuel
-  Nobre Nave
+summary: Renovação da licença especial na Região Administrativa Especial de Macau, pelo período de dois anos, de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Deliberação n.º 2196/2010
 
-Nos termos do disposto no [Decreto-Lei n.º 89-G/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-g-1998-314460), de 13 de Abril, e considerando a alínea b) do [Despacho n.º 7175/2010](https://diariodarepublica.pt/dr/detalhe/despacho/7175-2010-3591428), publicado no Diário da República, 2.ª série, n.º 79 de 23/04, torna-se público que Carlos Manuel Nobre Nave, do mapa de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E., foi autorizado a renovação da licença especial na Região Administrativa Especial de Macau, pelo período de dois anos, com efeitos a 01 de Setembro de 2010. (Isento de fiscalização prévia do Tribunal de Contas)
+Nos termos do disposto no [Decreto-Lei n.º 89-G/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-g-1998-314460), de 13 de Abril, e considerando a alínea b) do [Despacho n.º 7175/2010](https://diariodarepublica.pt/dr/detalhe/despacho/7175-2010-3591428), publicado no Diário da República, 2.ª série, n.º 79 de 23/04, torna-se público que [nome], do mapa de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E., foi autorizado a renovação da licença especial na Região Administrativa Especial de Macau, pelo período de dois anos, com efeitos a 01 de Setembro de 2010. (Isento de fiscalização prévia do Tribunal de Contas)
 
 17 de Novembro de 2010. - A Vogal do Conselho de Administração, Dr.ª Maria da Conceição Chagas Saúde.
 

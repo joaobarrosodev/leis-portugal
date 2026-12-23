@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 88/2002 - AP. - Por deliberações de 4 e 23 de Outubro de 2001, respectivamente dos conselhos de administração da Administração Regional de Saúde do Norte e da Administração Regional de Saúde do Centro:
 
-Gabriela Cristina Lourinho Monteiro Fonseca, enfermeira graduada - autorizada a transferência do quadro de pessoal da Administração Regional de Saúde do Centro para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Paranhos.
+[nome], enfermeira graduada - autorizada a transferência do quadro de pessoal da Administração Regional de Saúde do Centro para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Paranhos.
 
 6 de Dezembro de 2001. - Pelo Coordenador, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,8 +98,8 @@ validation:
 
 Portaria n.º 216/2000 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 3, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que o licenciado Augusto Franco Pinheiro Pinto, assistente graduado da carreira médica de clínica geral do quadro de pessoal do Centro Regional de Alcoologia Maria Lucília Mercês de Mello, tem vindo a exercer as funções de director daquele Centro Regional de Alcoologia e que o mesmo reúne os requisitos necessários para acesso à categoria de chefe de serviço:
+Considerando que o licenciado [nome], assistente graduado da carreira médica de clínica geral do quadro de pessoal do Centro Regional de [nome], tem vindo a exercer as funções de director daquele Centro Regional de Alcoologia e que o mesmo reúne os requisitos necessários para acesso à categoria de chefe de serviço:
 
-Manda o Governo, pelos Ministros da Saúde e da Reforma do Estado e da Administração Pública, que seja criado no quadro de pessoal do Centro Regional de Alcoologia Maria Lucília Mercês de Mello, constante da [Portaria n.º 1262/97](https://diariodarepublica.pt/dr/detalhe/portaria/1262-1997-419822), de 22 de Dezembro, um lugar de chefe de serviço da carreira médica de clínica geral, a extinguir quando vagar.
+Manda o Governo, pelos Ministros da Saúde e da Reforma do Estado e da Administração Pública, que seja criado no quadro de pessoal do Centro Regional de [nome], constante da [Portaria n.º 1262/97](https://diariodarepublica.pt/dr/detalhe/portaria/1262-1997-419822), de 22 de Dezembro, um lugar de chefe de serviço da carreira médica de clínica geral, a extinguir quando vagar.
 
 28 de Dezembro de 1999. - A Ministra da Saúde, Maria Manuela de Brito Arcanjo Marques da Costa. - Pelo Ministro da Reforma do Estado e da Administração Pública, Alexandre António Cantigas Rosa, Secretário de Estado da Administração Pública e da Modernização Administrativa.

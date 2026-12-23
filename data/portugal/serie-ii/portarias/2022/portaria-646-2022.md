@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -169,7 +171,7 @@ As importâncias fixadas para cada ano económico podem ser acrescidas do saldo 
 
 ###### Artigo 4.º — Delegação de competências
 
-Nos termos do disposto no artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua redação atual, delego, com a faculdade de subdelegação, na Secretária-Geral do Ministério da Justiça, Dr.ª Helena de Almeida Esteves, todas as competências atribuídas ao órgão competente para a decisão de contratar, no âmbito dos procedimentos cuja despesa ora se autoriza, nomeadamente a aprovação e correção das peças dos procedimentos, a designação do júri, a decisão de adjudicação, a aprovação das minutas dos contratos a celebrar, a representação da entidade adjudicante na respetiva assinatura e as competências para a prática de todos os atos necessários à execução dos contratos que vierem a ser celebrados.
+Nos termos do disposto no artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua redação atual, delego, com a faculdade de subdelegação, na Secretária-Geral do Ministério da Justiça, Dr.ª [nome], todas as competências atribuídas ao órgão competente para a decisão de contratar, no âmbito dos procedimentos cuja despesa ora se autoriza, nomeadamente a aprovação e correção das peças dos procedimentos, a designação do júri, a decisão de adjudicação, a aprovação das minutas dos contratos a celebrar, a representação da entidade adjudicante na respetiva assinatura e as competências para a prática de todos os atos necessários à execução dos contratos que vierem a ser celebrados.
 
 ###### Artigo 5.º — Produção de efeitos
 

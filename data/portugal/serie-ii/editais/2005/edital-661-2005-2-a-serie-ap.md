@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 661/2005 (2.ª série) - AP
 
-Edital n.º 661/2005 (2.ª série) - AP. - José Maria Prazeres Pós-de-Mina, presidente da Câmara Municipal de Moura, torna público, na sequência da deliberação de câmara tomada em reunião ordinária realizada no dia 17 de Agosto de 2005 e, em cumprimento do deliberado em sessão da Assembleia Municipal, efectuada no dia 16 de Setembro do mesmo ano e conforme requerimento apresentado por António Orlando Sampaio Beirão, que foi autorizada a desafectação de uma parcela, com a área de 106 m2, do domínio público para o domínio privado, no Jardim do Largo José Maria dos Santos para instalação de um quiosque.
+Edital n.º 661/2005 (2.ª série) - AP. - José Maria Prazeres Pós-de-Mina, presidente da Câmara Municipal de Moura, torna público, na sequência da deliberação de câmara tomada em reunião ordinária realizada no dia 17 de Agosto de 2005 e, em cumprimento do deliberado em sessão da Assembleia Municipal, efectuada no dia 16 de Setembro do mesmo ano e conforme requerimento apresentado por [nome], que foi autorizada a desafectação de uma parcela, com a área de 106 m2, do domínio público para o domínio privado, no Jardim do Largo José Maria dos Santos para instalação de um quiosque.
 
 Todos os interessados neste procedimento poderão apresentar as reclamações ou sugestões que entendam por convenientes, na Secção Técnica Administrativa do Departamento Técnico, no prazo de 22 dias, a contar da data de afixação deste edital, todos os dias úteis, durante o horário normal de expediente das 9 às 16 horas.
 

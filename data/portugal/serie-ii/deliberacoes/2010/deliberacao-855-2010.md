@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,16 +87,16 @@ validation:
 
 Por deliberação de 28.04.2010 do Conselho de Administração deste Hospital, e precedendo concurso, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com:
 
-Vicência Maria Ambrósio Videira
+[nome]
 
-Maria Helena Guerreiro Silva Góis
+[nome]
 
-Fernanda Ribeiro Delgado Luís
+[nome]
 
-Moisés Emanuel Nogueira Gaudêncio
+[nome]
 
 na categoria de Técnico Principal de Análises Clínicas e de Saúde Pública da carreira de técnico de diagnóstico e terapêutica do mapa de pessoal deste Hospital, com efeitos à data da publicação.
 
-30 de Abril de 2010. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+30 de Abril de 2010. - A Técnica Superior de Recursos Humanos, [nome].
 
 203216594

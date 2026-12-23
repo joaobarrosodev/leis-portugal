@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1614/2001 - AP. - Por deliberação de 18 de Julho de 2001 do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil:
 
-Alcina Monteiro Francisco Jesus Ávila, técnica principal de análises clínicas e saúde pública - autorizada a passagem ao regime de horário acrescido de quarenta e duas horas semanais, ao abrigo do artigo 75.º do Decreto-lei n.º 564/99, de 21 de Dezembro.
+[nome], técnica principal de análises clínicas e saúde pública - autorizada a passagem ao regime de horário acrescido de quarenta e duas horas semanais, ao abrigo do artigo 75.º do Decreto-lei n.º 564/99, de 21 de Dezembro.
 
 31 de Julho de 2001. - O Director, Ricardo da Luz.

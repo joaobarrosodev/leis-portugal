@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,37 +92,37 @@ Por ter sido publicado com inexatidão o [Despacho n.º 7027/2024](https://diari
 
 "Vogais Efetivos:
 
-António José dos Santos Morão Lourenço, Professor Coordenador da Escola Superior de Gestão e Tecnologia do Instituto Politécnico de Santarém (substituindo o Sr. Presidente de júri em caso de ausência e impedimentos);
+[nome], Professor Coordenador da Escola Superior de Gestão e Tecnologia do Instituto Politécnico de Santarém (substituindo o Sr. Presidente de júri em caso de ausência e impedimentos);
 
-Elisabete Fátima Simões Vieira, Professora Coordenadora Principal do Instituto Superior de Contabilidade e Administração da Universidade de Aveiro;
+[nome], Professora Coordenadora Principal do Instituto Superior de Contabilidade e Administração da Universidade de Aveiro;
 
-Nuno Miguel Delicado Teixeira, Professor Coordenador da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal;
+[nome], Professor Coordenador da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal;
 
-João Paulo da Torre Vieito, Professor Coordenador com Agregação da Escola Superior de Ciências Empresariais do Instituto Politécnico de Viana do Castelo;
+[nome], Professor Coordenador com Agregação da Escola Superior de Ciências Empresariais do Instituto Politécnico de Viana do Castelo;
 
-Ana Paula Carvalho do Monte, Professora Coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança;
+[nome], Professora Coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança;
 
 Vogais Suplentes:
 
-Rute Maria Gomes Abreu, Professora Coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico da Guarda."
+[nome], Professora Coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico da Guarda."
 
 dever ler-se:
 
 "Vogais Efetivos:
 
-Doutor António José dos Santos Morão Lourenço, Professor Coordenador da Escola Superior de Gestão e Tecnologia do Instituto Politécnico de Santarém (substituindo o Sr. Presidente de júri em caso de ausência e impedimentos);
+Doutor [nome], Professor Coordenador da Escola Superior de Gestão e Tecnologia do Instituto Politécnico de Santarém (substituindo o Sr. Presidente de júri em caso de ausência e impedimentos);
 
-Doutora Elisabete Fátima Simões Vieira, Professora Coordenadora Principal do Instituto Superior de Contabilidade e Administração da Universidade de Aveiro;
+Doutora [nome], Professora Coordenadora Principal do Instituto Superior de Contabilidade e Administração da Universidade de Aveiro;
 
-Doutor Nuno Miguel Delicado Teixeira, Professor Coordenador da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal;
+Doutor [nome], Professor Coordenador da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal;
 
-Doutor João Paulo da Torre Vieito, Professor Coordenador com Agregação da Escola Superior de Ciências Empresariais do Instituto Politécnico de Viana do Castelo;
+Doutor [nome], Professor Coordenador com Agregação da Escola Superior de Ciências Empresariais do Instituto Politécnico de Viana do Castelo;
 
-Doutor Ana Paula Carvalho do Monte, Professora Coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança;
+Doutor [nome], Professora Coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança;
 
 Vogais Suplentes:
 
-Doutora Rute Maria Gomes Abreu, Professora Coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico da Guarda."
+Doutora [nome], Professora Coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico da Guarda."
 
 1 de julho de 2024. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

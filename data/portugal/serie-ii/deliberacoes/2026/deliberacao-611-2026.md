@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1126581843:por
 title: Deliberação n.º 611/2026
 short_title: null
-summary: Designação em comissão de serviço da licenciada Sara dos Santos Magalhães para o cargo de diretora do Departamento
-  de Gestão e Administração Geral.
+summary: Designação em comissão de serviço da licenciada [nome] para o cargo de diretora do Departamento de Gestão e Administração
+  Geral.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,32 +89,16 @@ validation:
 
 # Deliberação n.º 611/2026
 
-Designação em comissão de serviço da licenciada Sara dos Santos Magalhães para o cargo de Diretora do Departamento de Gestão e Administração Geral da Administração Central do Sistema de Saúde, I. P.
+Designação em comissão de serviço da licenciada [nome] para o cargo de Diretora do Departamento de Gestão e Administração Geral da Administração Central do Sistema de Saúde, I. P.
 
-De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal com vista ao preenchimento do cargo de direção intermédia de 1.º grau, Diretor do Departamento de Gestão e Administração Geral. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata licenciada Sara dos Santos Magalhães, a qual preenche os requisitos legais exigidos e o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos do Departamento de Gestão e Administração Geral da ACSS, I. P., conforme evidencia a nota curricular que se anexa.
+De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal com vista ao preenchimento do cargo de direção intermédia de 1.º grau, Diretor do Departamento de Gestão e Administração Geral. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata licenciada [nome], a qual preenche os requisitos legais exigidos e o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos do Departamento de Gestão e Administração Geral da ACSS, I. P., conforme evidencia a nota curricular que se anexa.
 
-Neste sentido, em 06/05/2026 o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.) deliberou, nos termos dos n.os9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Diretora do Departamento de Gestão e Administração Geral a licenciada Sara dos Santos Magalhães, em comissão de serviço, com efeitos a 6 de maio de 2026, pelo período de três anos, renovável por iguais períodos.
+Neste sentido, em 06/05/2026 o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.) deliberou, nos termos dos n.os9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Diretora do Departamento de Gestão e Administração Geral a licenciada [nome], em comissão de serviço, com efeitos a 6 de maio de 2026, pelo período de três anos, renovável por iguais períodos.
 
 20 de maio de 2026. - O Presidente do Conselho Diretivo, André Trindade.
 
 Síntese curricular
 
-1 - Dados biográficos:
-
-Nome: Sara dos Santos Magalhães;
-
-2 - Habilitações académicas: Licenciada em Direito pela Universidade Católica Portuguesa, Pós-Graduada em Administração Pública, especialização em Gestão Pública, pela Universidade do Minho, concluí o MBA Executivo da Porto Business School e em 2024, o FA>AP Dirigentes Intermédios do Instituto Nacional de Administração, IP.
-
-3 - Experiência profissional:
-
-Iniciou a sua atividade profissional como Jurista no Serviço Sub-Regional do Porto/ Penafiel, do Centro Regional de Segurança Social do Norte. Posteriormente foi Coordenadora do Setor de Formação Financiada do Instituto de Soldadura e Qualidade, Delegação Norte. Em 2002 ingressou no Ministério da Saúde como Técnica Superior da Divisão de Recursos Humanos da Administração Regional de Saúde do Norte (Sub-região de Saúde Porto/ Penafiel).
-
-Em 2007 foi nomeada Chefe da Divisão Municipal Social (posteriormente designada Divisão Municipal de Segurança e Saúde no Trabalho), da Direção Municipal de Recursos Humanos da Câmara Municipal do Porto, sendo responsável, no âmbito da gestão e desenvolvimento dos recursos humanos, pela promoção da comunicação interna, promoção de parcerias que contemplam benefícios e regalias para os trabalhadores, por controlar e avaliar periodicamente os índices de absentismo, gerir os serviços de segurança, higiene e saúde no trabalho, assegurar as verificações médicas e juntas médicas por motivo de doença, organizar os processos de acidentes de trabalho, gerir a área de intervenção social, promover e implementar projetos de desenvolvimento de recursos humanos e intervenção socioprofissional tendo em vista melhorar a qualidade de vida no trabalho, articular com IEFP estágios, programas de integração de desempregados e de reinserção, gerir os refeitórios e bares, gerir o jardim-de-infância e ATL da autarquia, articular com as organizações representativas dos trabalhadores os processos na área dos recursos humanos.
-
-Em 2012 foi nomeada Chefe de Divisão de Gestão da Qualidade da Câmara Municipal do Porto, com responsabilidades no desenvolvimento de um painel de indicadores de suporte à decisão, avaliação de performance e de avaliação do grau de satisfação das partes interessadas, monitorização e acompanhamento do projeto de reclamações do município, proposta e implementação da estratégia de melhoria continua dos serviços, numa lógica orientada para o cliente interno e externo e coordenação do sistema de gestão integrada do Município (ISO 9001 e NP 4427).
-
-De 1 de janeiro de 2015 a 31 de janeiro de 2022, exerceu funções de Chefe de Divisão Administrativa da Junta de Freguesia de Alvalade, com responsabilidades de direção do Gabinete Jurídico (coordenação dos processos de contratação pública), do Serviço de Recursos Humanos (destaque para a criação e implementação de instrumentos de gestão, recrutamento dos trabalhadores, implementação do SIADAP, negociação de Acordos Coletivos de Trabalho, definição e implementação de plano de formação, criação de ferramentas de gestão e desenvolvimentos dos recursos humanos), do Serviço de Sistemas de Informação (destaque para o desenvolvimento e implementação de um ERP e CRM, criação de um balcão virtual e desmaterialização processual) e da Subunidade Orgânica Serviços Gerais (criação e gestão de dois espaços cidadão e qualificação do atendimento presencial, telefónico e on-line prestado pela autarquia).
-
-Desde 1 de fevereiro de 2022 que exerce funções como Diretora do Departamento de Gestão e Administração Geral da Administração Central do Sistema de Saúde, IP., assegurando o apoio ao conselho diretivo e a direção das áreas de recursos humanos, formação, segurança e saúde no trabalho, sistemas de informação, arquivo documental e unidade de compras e logística.
+[…]
 
 320002700

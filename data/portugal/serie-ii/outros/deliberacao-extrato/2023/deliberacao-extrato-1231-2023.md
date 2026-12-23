@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,25 +89,13 @@ validation:
 
 # Deliberação (extrato) n.º 1231/2023
 
-Nos termos e ao abrigo do previsto no n.º 4 do artigo 5.º dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 319/2012, de 12 de outubro, alterada pela Portaria n.º 191/2015, de 29 de junho, e no n.º 11 do artigo 21.º do Estatuto do Pessoal Dirigente da Administração Central, Regional e Local do Estado (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Conselho Diretivo, na sua reunião de 21 de novembro de 2023, deliberou designar, em regime de comissão de serviço, pelo período de 3 anos, a mestre, Sónia Alexandra Domingos Pinto, como Diretora do Centro de Emprego e Formação Profissional de Coimbra, da Delegação Regional do Centro, cargo de direção intermédia de 1.º grau, com efeitos a 24 de novembro de 2023.
+Nos termos e ao abrigo do previsto no n.º 4 do artigo 5.º dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 319/2012, de 12 de outubro, alterada pela Portaria n.º 191/2015, de 29 de junho, e no n.º 11 do artigo 21.º do Estatuto do Pessoal Dirigente da Administração Central, Regional e Local do Estado (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Conselho Diretivo, na sua reunião de 21 de novembro de 2023, deliberou designar, em regime de comissão de serviço, pelo período de 3 anos, a mestre, [nome], como Diretora do Centro de Emprego e Formação Profissional de Coimbra, da Delegação Regional do Centro, cargo de direção intermédia de 1.º grau, com efeitos a 24 de novembro de 2023.
 
 A presente designação é fundamentada no facto de, em sede de procedimento concursal, a mestre ter revelado comprovada experiência profissional na área de atuação do cargo, formação profissional nas áreas de interesse do lugar a prover, forte motivação, sentido de organização e capacidade de liderança, conforme evidencia a respetiva nota curricular em anexo:
 
 Nota curricular
 
-Sónia Alexandra Domingos Pinto.
-
-Mestre em Administração Pública, desde dezembro de 2016, pela Faculdade de Direito da Universidade de Coimbra e Licenciada em Economia, desde 1999 pelo ISCTE - Instituto Universitário de Lisboa e ainda com Formação Estratégica em Gestão Pública, pelo INA, I. P.
-
-Diretora do Centro de Emprego e Formação Profissional de Coimbra do IEFP, IP desde 7 de março de 2022 até ao presente e Vogal do Conselho de Administração do CEARTE desde 4 de setembro de 2023 até ao presente. Foi Diretora-Adjunta do Centro de Emprego e Formação Profissional de Coimbra do IEFP, IP desde 11 de maio de 2018 até 6 de março de 2022 e Vogal do Conselho Técnico-Pedagógico do CEARTE desde 26 de agosto de 2000 a 3 de setembro de 2023.
-
-Entre 1 de julho de 2009 a 10 de maio de 2018, foi Diretora do Centro de Formação Profissional da Indústria Têxtil, Vestuário, Confeção e Lanifícios - MODATEX.
-
-De 2009 a 2011, foi Diretora do Centro de Formação Profissional da Indústria, Vestuário e Confeção (CIVEC).
-
-De 2003 a 2009 foi vogal do Conselho de Administração do Centro de Formação Profissional da Indústria, Vestuário e Confeção (CIVEC).
-
-Desde 1999 a 2009 exerceu funções de Chefia/Dirigente no Planeamento, Desenvolvimento e Avaliação da Formação Profissional na rede de Centros do IEFP, I. P. Desenvolveu atividades e assegurou representações em vários domínios de intervenção no Departamento de Formação Profissional do IEFP, I. P., designadamente na área da formação e qualificação, com enfoque nas áreas de planeamento e reporte quantitativo da execução das medidas de formação profissional.
+[…]
 
 2023-11-27. - A Diretora do Departamento de Recursos Humanos, Ana Paula Gonçalves Antunes.
 

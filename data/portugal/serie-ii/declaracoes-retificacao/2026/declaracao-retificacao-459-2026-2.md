@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Onde se lê:
 
 Presidente - Carla Alexandra de Menezes Moutinho Henriques Gonçalo Catarino - Presidente do Conselho de Administração, IPO Lisboa;
 
-1.º Vogal Efetivo - Teresa Margarida Cordeiro Pires Faria Boto - Vogal do Conselho de Administração, IPO Lisboa;
+1.º Vogal Efetivo - [nome] - Vogal do Conselho de Administração, IPO Lisboa;
 
-2.º Vogal Efetivo - José João Direito de Morais Guerreiro - Diretor do Serviço de Gestão Financeira e Contabilidade, IPO Lisboa;
+2.º Vogal Efetivo - [nome] - Diretor do Serviço de Gestão Financeira e Contabilidade, IPO Lisboa;
 
-Vogal Suplente - Gustavo Paraíso Nascimento Antunes Ferreira - Vogal do Conselho de Administração, IPO Lisboa.»
+Vogal Suplente - [nome] - Vogal do Conselho de Administração, IPO Lisboa.»
 
 deve ler-se:
 
@@ -110,13 +112,13 @@ deve ler-se:
 
 Presidente - Carla Alexandra de Menezes Moutinho Henriques Gonçalo Catarino - Presidente do Conselho de Administração, IPO Lisboa;
 
-1.º Vogal Efetivo - Gustavo Paraíso Nascimento Antunes Ferreira - Vogal do Conselho de Administração, IPO Lisboa;
+1.º Vogal Efetivo - [nome] - Vogal do Conselho de Administração, IPO Lisboa;
 
-2.º Vogal Efetivo - Nelson Ricardo Ribeiro de Carvalho - Diretor do Serviço de Gestão de Recursos Humanos, IPO Lisboa;
+2.º Vogal Efetivo - [nome] - Diretor do Serviço de Gestão de Recursos Humanos, IPO Lisboa;
 
-1.º Vogal Suplente - José João Direito de Morais Guerreiro - Diretor do Serviço de Gestão Financeira e Contabilidade, IPO Lisboa;
+1.º Vogal Suplente - [nome] - Diretor do Serviço de Gestão Financeira e Contabilidade, IPO Lisboa;
 
-2.º Vogal Suplente - Teresa Margarida Cordeiro Pires Faria Boto - Vogal do Conselho de Administração, IPO Lisboa.»
+2.º Vogal Suplente - [nome] - Vogal do Conselho de Administração, IPO Lisboa.»
 
 15 de maio de 2026. - A Presidente do Conselho de Administração, Carla Alexandra de Menezes Moutinho Henriques Gonçalo Catarino.
 

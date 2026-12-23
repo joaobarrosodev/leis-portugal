@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:180473849:por
 title: Deliberação n.º 327/2022
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Marta João Mesquita Pereira Domingues Nunes no cargo de diretora
-  do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde
+summary: Designação, em regime de substituição, da licenciada [nome] no cargo de diretora do Departamento de Planeamento e
+  Gestão de Recursos Humanos na Saúde
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Com a vacatura do cargo de Diretor do Departamento de Planeamento e Gestão de R
 
 Assim, o Conselho Diretivo da ACSS, I. P., na sua reunião de 31 de janeiro de 2022, deliberou:
 
-1 - Designar, em regime de substituição, a licenciada Marta João Mesquita Pereira Domingues Nunes, no cargo de Diretora do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde da Administração Central do Sistema de Saúde, I. P., possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
+1 - Designar, em regime de substituição, a licenciada [nome], no cargo de Diretora do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde da Administração Central do Sistema de Saúde, I. P., possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
 
 2 - A presente designação produz efeitos a partir de 1 de fevereiro de 2022.
 
@@ -113,42 +115,6 @@ Assim, o Conselho Diretivo da ACSS, I. P., na sua reunião de 31 de janeiro de 2
 
 ## ANEXO — Nota Curricular
 
-I - Dados pessoais:
-
-Nome: Marta João Mesquita Pereira Domingues Nunes;
-
-Data de nascimento: [data].
-
-II - Habilitações literárias:
-
-Licenciatura em Direito pela Faculdade de Direito da Universidade de Lisboa;
-
-Pós-graduação em Direito da Comunicação pelo Instituto Jurídico da Comunicação da Faculdade de Direito da Universidade de Coimbra.
-
-III - Situação profissional:
-
-Técnica superior do mapa de pessoal da Direção-Geral da Administração e do Emprego Público.
-
-IV - Experiência profissional relevante:
-
-Técnica especialista no Gabinete do Secretário de Estado da Administração Pública do XXII Governo Constitucional;
-
-Técnica especialista no Gabinete do Ministro da Administração Interna do XXI Governo Constitucional;
-
-Adjunta no Gabinete do Secretário de Estado da Proteção Civil do XXI Governo Constitucional;
-
-Adjunta no Gabinete do Secretário de Estado da Administração Interna do XXI Governo Constitucional;
-
-Chefe de Divisão de Gestão de Recursos na Inspeção-Geral das Atividades em Saúde;
-
-Técnica superior na Divisão de Gestão de Recursos Humanos da Direção de Serviços de Recursos Humanos da Secretaria-Geral do Ministério do Ambiente, Ordenamento do Território e Energia;
-
-Técnica superior na Divisão de Regimes Laborais e Proteção Social do Departamento de Regimes Jurídicos de Emprego da Direção-Geral da Administração e Emprego Público;
-
-Exercício de funções de jurista no Departamento de Segurança Privada da Direção Nacional da Polícia de Segurança Pública;
-
-Exercício de funções de jurista na Direção de Serviços de Processos Especiais da Secretaria-Geral do Ministério da Administração Interna;
-
-Advogada, com inscrição na Ordem dos Advogados suspensa a seu pedido.
+[…]
 
 315092993

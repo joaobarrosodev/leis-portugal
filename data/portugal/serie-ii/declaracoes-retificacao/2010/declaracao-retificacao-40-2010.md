@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ Por deliberação do conselho administrativo da Faculdade de Ciências e Tecnolo
 
 Assim, onde se lê «consideram -se ratificados os actos que, no âmbito das matérias atrás referidas, hajam sido praticados entre 9 de Março de 2006 e a data da presente Deliberação» deve ler-se «consideram-se ratificados os actos que, no âmbito das matérias atrás referidas, hajam sido praticados entre 9 de Março de 2006 e a data da publicação da presente Deliberação».
 
-14 de Dezembro de 2009. - O Conselho Administrativo: João Gabriel Monteiro Carvalho e Silva - presidente, Luís José Proença Figueiredo Neves - vogal, Sérgio Paulo da Conceição Vicente - vogal, Maria da Conceição Pereira Girão - vogal.
+14 de Dezembro de 2009. - O Conselho Administrativo: [nome] - presidente, [nome] - vogal, [nome] - vogal, [nome] - vogal.
 
 202748122

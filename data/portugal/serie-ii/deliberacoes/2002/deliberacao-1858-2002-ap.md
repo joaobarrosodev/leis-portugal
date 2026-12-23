@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 1858/2002 - AP. - Por deliberação de 1 de Fevereiro de 2002
 
 Centro de Saúde de Amarante:
 
-Alzira Conceição Carvalho Silva - início em 2 de Janeiro de 2002.
+[nome] - início em 2 de Janeiro de 2002.
 
-Maria Conceição Chacouto Cerqueira Carvalho - início em 2 de Janeiro de 2002.
+[nome] - início em 2 de Janeiro de 2002.
 
 Centro de Saúde de Campanhã:
 
-Ilda Fátima Amaral Oliveira Nunes - início em 9 de Janeiro de 2002.
+[nome] - início em 9 de Janeiro de 2002.
 
-Centro de Saúde de Rio Tinto - RRE Fânzeres:
+Centro de Saúde de Rio Tinto - [nome]:
 
-Maria Alice Coelho das Neves - início em 17 de Outubro de 2001.
+[nome] - início em 17 de Outubro de 2001.
 
 23 de Agosto de 2001. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

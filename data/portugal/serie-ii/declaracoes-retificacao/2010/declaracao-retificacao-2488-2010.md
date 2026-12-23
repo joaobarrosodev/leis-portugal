@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2488/2010
 
-Por o aviso referente a contratos de trabalho em funções públicas por tempo indeterminado ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 215, de 5 de Novembro de 2010, a p. 55058, onde se lê «Nuno Miguel da Conceição Martins, para o exercício de funções de assistente operacional, com a remuneração mensal ilíquida correspondendo à posição 3.ª, nível remuneratório 3, da carreira de assistente operacional» deve ler-se «Nuno Miguel da Conceição Martins, para o exercício de funções de assistente operacional, com a remuneração mensal ilíquida correspondendo à posição 5.ª, nível remuneratório 5, da carreira de Assistente Operacional».
+Por o aviso referente a contratos de trabalho em funções públicas por tempo indeterminado ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 215, de 5 de Novembro de 2010, a p. [número], onde se lê «[nome], para o exercício de funções de assistente operacional, com a remuneração mensal ilíquida correspondendo à posição 3.ª, nível remuneratório 3, da carreira de assistente operacional» deve ler-se «[nome], para o exercício de funções de assistente operacional, com a remuneração mensal ilíquida correspondendo à posição 5.ª, nível remuneratório 5, da carreira de Assistente Operacional».
 
 18 de Novembro de 2010. - Por delegação de competências, o Chefe da Divisão de Gestão de Recursos Humanos, José Augusto Santos.
 

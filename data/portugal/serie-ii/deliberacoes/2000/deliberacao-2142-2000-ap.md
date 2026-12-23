@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2142/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 9 de Novembro de 2000:
 
-Maria Gabriela Martins de Carvalho Quintas Vieira, enfermeira graduada - concedida licença sem vencimento de longa duração, com início em 1 de Dezembro de 2000, nos termos dos artigos 78.º e seguintes do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada - concedida licença sem vencimento de longa duração, com início em 1 de Dezembro de 2000, nos termos dos artigos 78.º e seguintes do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Novembro de 2000. - O Administrador-Delegado, Vasconcellos Guimarães.

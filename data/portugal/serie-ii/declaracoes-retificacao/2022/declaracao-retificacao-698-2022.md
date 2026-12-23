@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Retifica o [Despacho n.º 5603/2022](https://diariodarepublica.pt/dr/detalhe/despacho/5603-2022-183079101), publicado no Diário da República, 2.ª série, n.º 88, de 6 de maio de 2022
 
-Por ter saído com inexatidão o [Despacho n.º 5603/2022](https://diariodarepublica.pt/dr/detalhe/despacho/5603-2022-183079101), publicado no Diário da República, 2.ª série, n.º 88, de 6 de maio de 2022, relativo à mobilidade intercarreiras da categoria de assistente técnico para a categoria de técnico superior da trabalhadora licenciada Sónia Margarida Sousa Correia, procede-se à retificação do mesmo:
+Por ter saído com inexatidão o [Despacho n.º 5603/2022](https://diariodarepublica.pt/dr/detalhe/despacho/5603-2022-183079101), publicado no Diário da República, 2.ª série, n.º 88, de 6 de maio de 2022, relativo à mobilidade intercarreiras da categoria de assistente técnico para a categoria de técnico superior da trabalhadora licenciada [nome], procede-se à retificação do mesmo:
 
 Onde se lê:
 

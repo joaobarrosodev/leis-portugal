@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,26 +88,26 @@ Deliberação n.º 217/2000 - AP. - Por despacho da administradora-delegada do H
 
 Autorizada a prorrogação do regime de horário acrescido (42 horas semanais), aos enfermeiros abaixo indicados, pelo período de seis meses, a partir de 18 de Novembro de 1999:
 
-Vítor Manuel Nunes Gonçalves.
+[nome].
 
-Ana Cristina de Jesus Dias.
+[nome].
 
-Lina Maria Matos Salgueiro.
+[nome].
 
-Carlos Manuel Pereira Vences.
+[nome].
 
-Maria Adelaide Pacheco Silva.
+[nome].
 
-Paula Alexandra Pires Gomes Leitão.
+[nome].
 
-Anabela Dias Ferreira da Silva.
+[nome].
 
-Maria Manuela Castanheira Marques.
+[nome].
 
-Maria Benedita Lasso de Las Vegas Sousa Pimentel.
+[nome].
 
-Joana Pereira Nandingna.
+[nome].
 
-Maria Cristina Fernandes.
+[nome].
 
 5 de Janeiro de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

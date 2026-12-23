@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ validation:
 
 # Edital n.º 483/2006 - AP
 
-Mariano António Canha Ramos e Sousa, na qualidade de vice-presidente da Câmara Municipal de Sousel, torna público que, por deliberação tomada em reunião ordinária pública realizada em 23 de Outubro de 2006, e nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com a redacção dada pela [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, é submetido a inquérito público o Projecto de Regulamento Municipal de Horários de Funcionamento de Estabelecimentos Comerciais do Concelho de Sousel, pelo período de 30 dias, a contar da data da publicação do presente edital na 2.ª série do Diário da República, durante o qual poderá o mesmo ser consultado na secretaria desta Câmara Municipal durante as horas normais de expediente, e sobre ele serem formuladas por escrito, as observações tidas por convenientes, dirigidas ao presidente da Câmara Municipal de Sousel.
+[nome], na qualidade de vice-presidente da Câmara Municipal de Sousel, torna público que, por deliberação tomada em reunião ordinária pública realizada em 23 de Outubro de 2006, e nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com a redacção dada pela [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, é submetido a inquérito público o Projecto de Regulamento Municipal de Horários de Funcionamento de Estabelecimentos Comerciais do Concelho de Sousel, pelo período de 30 dias, a contar da data da publicação do presente edital na 2.ª série do Diário da República, durante o qual poderá o mesmo ser consultado na secretaria desta Câmara Municipal durante as horas normais de expediente, e sobre ele serem formuladas por escrito, as observações tidas por convenientes, dirigidas ao presidente da Câmara Municipal de Sousel.
 
 O inquérito público consiste na recolha de observações ou sugestões que os interessados queiram formular sobre o conteúdo daquele projecto de regulamento.
 

@@ -4,8 +4,8 @@ id: pt:dre:1184128922:por
 title: Declaração de Retificação n.º 903/2026/2
 short_title: null
 summary: Retifica o Despacho (extrato) n.º 11558/2026, de 21 de setembro, que determina a cessação da comissão de serviço,
-  em regime de substituição, a seu pedido, da licenciada Maria José Loureiro Simões, do exercício de funções de diretora do
-  Departamento de Acompanhamento Setorial da Economia e da Coesão Territorial, e da Agricultura e Mar.
+  em regime de substituição, a seu pedido, da licenciada [nome], do exercício de funções de diretora do Departamento de Acompanhamento
+  Setorial da Economia e da Coesão Territorial, e da Agricultura e Mar.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

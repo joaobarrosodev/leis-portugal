@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 3419/2005 - AP. - Por despacho de 8 de Agosto de 2005 da voga
 
 Centro de Saúde de Campanhã:
 
-Maria Conceição Alves Pinto - início em 9 de Junho de 2005.
+[nome] - início em 9 de Junho de 2005.
 
 Centro de Saúde de Vila do Conde e Modivas - Unidade de Modivas:
 
-Paula Alexandra Carvalho Monteiro Simão - início em 6 de Junho de 2005.
+[nome] - início em 6 de Junho de 2005.
 
 Centro de Saúde de Vila do Conde e Modivas - Unidade de Vila do Conde:
 
-Cidália Maria Terroso Duque - início em 6 de Junho de 2005.
+[nome] - início em 6 de Junho de 2005.
 
 15 de Setembro de 2005. - Pela Coordenadora, a Directora de Serviços, Maria Elisa F. Silva Nata.

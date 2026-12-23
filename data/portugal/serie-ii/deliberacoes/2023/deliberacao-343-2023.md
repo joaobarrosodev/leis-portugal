@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:211059863:por
 title: Deliberação n.º 343/2023
 short_title: null
-summary: Nomeia em regime de substituição a licenciada Filipa Coelho Pires como chefe da Equipa de Fundos e Apoio Financeiro
-  (EFAF)
+summary: Nomeia em regime de substituição a licenciada [nome] como chefe da Equipa de Fundos e Apoio Financeiro (EFAF)
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +104,7 @@ validation:
 
 # Deliberação n.º 343/2023
 
-Nomeação em regime de substituição da Licenciada Filipa Coelho Pires como Chefe da Equipa de Fundos e Apoio Financeiro (EFAF)
+Nomeação em regime de substituição da Licenciada [nome] como Chefe da Equipa de Fundos e Apoio Financeiro (EFAF)
 
 Através da [Deliberação n.º 2298/2015](https://diariodarepublica.pt/dr/detalhe/deliberacao/2298-2015-72933181), publicada no Diário da República, 2.ª série, n.º 247 de 18 de dezembro de 2015, o Conselho Diretivo do Alto Comissariados para as Migrações, IP, ACM, IP, na sua sessão de 23 de novembro de 2015, ao abrigo do disposto nos artigos 4.º e 5.º do [Decreto-Lei n.º 31/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2014-572382), de 27 de fevereiro, do artigo 21.º, n.º 1, alínea h) da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, alterada pela [Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/lei/5-2012-544433), de 17 de janeiro, e da Portaria n.º 227/2015 de 3 de agosto, n.º 1 do artigo 6.º deliberou, proceder à criação da Equipa de Fundos e Apoio Financeiro, bem como à designação da respetiva chefia com produção de efeitos a 1 de dezembro de 2015. Verificada a vacatura do respetivo lugar, torna-se necessário proceder à nomeação de um dirigente em regime de substituição.
 
@@ -111,7 +112,7 @@ Nos termos do disposto no n.º 1 do artigo 27.º da [Lei n.º 2/2004](https://di
 
 Assim, o Conselho Diretivo do ACM, IP, na reunião de 09 de março de 2023, deliberou:
 
-1 - Proceder à designação da Licenciada Filipa Coelho Pires, como Chefe da Equipa de Fundos e Apoio Financeiro (EFAF) em regime de substituição e na dependência hierárquica da Presidente do Conselho Diretivo do ACM, IP e face à natureza, complexidade e tecnicidade das funções a desempenhar, com estatuto remuneratório equiparado a cargo de direção intermédia de 1.º grau;
+1 - Proceder à designação da Licenciada [nome], como Chefe da Equipa de Fundos e Apoio Financeiro (EFAF) em regime de substituição e na dependência hierárquica da Presidente do Conselho Diretivo do ACM, IP e face à natureza, complexidade e tecnicidade das funções a desempenhar, com estatuto remuneratório equiparado a cargo de direção intermédia de 1.º grau;
 
 2 - A nomeada possui as habilitações académicas, capacidades adequadas e experiência profissional, evidenciados na síntese curricular em anexo à presente deliberação, do qual faz parte integrante.
 
@@ -119,60 +120,8 @@ Assim, o Conselho Diretivo do ACM, IP, na reunião de 09 de março de 2023, deli
 
 9 de março de 2023. - A Presidente do Conselho Diretivo, Alta-Comissária para as Migrações, Sónia Pereira.
 
-Síntese curricular de Filipa Coelho Pires
+Síntese curricular de [nome]
 
-Nome: Filipa Coelho Pires.
-
-Data de nascimento: [data].
-
-Habilitações académicas:
-
-Licenciatura em Economia (2010, ISCTE - Instituto Universitário de Lisboa);
-
-Pós-Graduação em Controlo de Gestão e Performance (2014, ISCTE - Instituto Universitário de Lisboa);
-
-Pós-Graduação em Contabilidade Pública - SNC-AP (2017, Universidade Lusófona de Humanidades e Tecnologia);
-
-Pós-Graduação em Administração Pública (2018, ISCTE - Instituto Universitário de Lisboa);
-
-Experiência profissional relevante:
-
-(janeiro 2020-fevereiro 2023)
-
-Instituto Superior de Engenharia de Lisboa
-
-Coordenação e apoio na preparação e submissão de candidaturas, acompanhamento da execução física e financeira e reporte no âmbito de projetos financiados e cofinanciados por fundos nacionais e europeus (Portugal2020, Lisboa2020, Horizonte Europa, FCT, Fundo Azul, Fundo Ambiental, EEA Grants, PRR);
-
-Identificação de oportunidades de financiamento de concursos e apoios externos, e divulgação das atividades no âmbito da investigação científica e tecnológica;
-
-Planeamento, monitorização e controlo global das atividades desenvolvidas: mapas de planeamento, relatórios de atividade, reporte e apoio à tomada de decisão.
-
-(julho 2019-dezembro 2019)
-
-Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais
-
-Acompanhamento de indicadores de finanças públicas e elaboração de relatórios e boletins de conjuntura e dados da economia portuguesa;
-
-Monitorização da política orçamental e sustentabilidade das finanças públicas, pela elaboração de projeções orçamentais para documentos de estratégia e reporte orçamental;
-
-Análise e avaliação das medidas de política orçamental e ao impacto destas nos desenvolvimentos macroeconómicos.
-
-(janeiro 2018-junho 2019)
-
-Alto Comissariado para as Migrações
-
-Avaliação e acompanhamento financeiro de candidaturas cofinanciadas do Fundo para o Asilo, a Migração e a Integração (FAMI);
-
-Realização de verificações no local, no âmbito da execução física e financeira, e elaboração dos respetivos relatórios;
-
-Elaboração de informação de suporte a entidades financiadas: ações de sensibilização e capacitação, manuais de procedimentos, regras de elegibilidade.
-
-(dezembro 2016-dezembro 2017)
-
-Faculdade de Belas-Artes da Universidade de Lisboa
-
-Elaboração de indicadores de gestão e controlo e produção de planos de atividades e relatórios e análise financeira e económica para tomada de decisão;
-
-Análise, desenvolvimento e implementação do sistema de contabilidade de gestão; Elaboração de manuais de procedimentos das áreas de contabilidade pública, patrimonial, e apoio à investigação.
+[…]
 
 316271234

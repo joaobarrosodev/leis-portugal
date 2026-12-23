@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 372/2004. - Por deliberação do conselho directivo do Instituto Nacional de Medicina Legal de 4 de Fevereiro de 2004, ao abrigo do n.º 1 do artigo 36.º do [Decreto-Lei n.º 96/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281), de 26 de Março:
 
-Dr. José Manuel Ferreira Simões de Carvalho - nomeado coordenador do Gabinete Médico-Legal de Tomar, após análise do resumo curricular. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome] - nomeado coordenador do Gabinete Médico-Legal de Tomar, após análise do resumo curricular. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Fevereiro de 2004. - O Vice-Presidente do Conselho Directivo, Bernardes Tralhão.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,27 +100,27 @@ validation:
 
 a) Unidades orgânicas de nível I:
 
-i) Diretor da Direção de Gestão de Recursos, o licenciado Rui Manuel Simões Almeida, até ao limite de (euro) 5.000,00 (cinco mil euros);
+i) Diretor da Direção de Gestão de Recursos, o licenciado [nome], até ao limite de (euro) 5.000,00 (cinco mil euros);
 
-ii) Diretora da Direção de Regulação Económica, a licenciada Maria Helena Tomé Faleiro de Almeida, até ao limite de (euro) 1.000,00 (mil euros);
+ii) Diretora da Direção de Regulação Económica, a licenciada [nome], até ao limite de (euro) 1.000,00 (mil euros);
 
-iii) Diretora do Gabinete Jurídico, a licenciada Ilda Maria Guedelha Ferreira, até ao limite de (euro) 1.000,00 (mil euros);
+iii) Diretora do Gabinete Jurídico, a licenciada [nome], até ao limite de (euro) 1.000,00 (mil euros);
 
-iv) Diretora do Gabinete de Estudos e Controlo de Gestão, a licenciada Ana Cristina Vieira da Mata, até ao limite de (euro) 1.000,00 (mil euros);
+iv) Diretora do Gabinete de Estudos e Controlo de Gestão, a licenciada [nome], até ao limite de (euro) 1.000,00 (mil euros);
 
-v) Diretor do Gabinete de Desenvolvimento Estratégico, Sistemas de Informações e Comunicações, o licenciado Ângelo Henrique Ferreira Borges, até ao limite de (euro) 1.000,00 (mil euros);
+v) Diretor do Gabinete de Desenvolvimento Estratégico, Sistemas de Informações e Comunicações, o licenciado [nome], até ao limite de (euro) 1.000,00 (mil euros);
 
-vi) Diretor da Direção de Certificação Médica, o licenciado Francisco Manuel Braz de Oliveira, até ao limite de (euro) 1.000,00 (mil euros).
+vi) Diretor da Direção de Certificação Médica, o licenciado [nome], até ao limite de (euro) 1.000,00 (mil euros).
 
 b) Unidades orgânicas flexíveis de nível II:
 
-i) Chefe do Departamento de Comunicação e Imagem, a licenciada Sílvia Maria Mota dos Santos Andrez, até ao limite de (euro) 1.000,00 (mil euros);
+i) Chefe do Departamento de Comunicação e Imagem, a licenciada [nome], até ao limite de (euro) 1.000,00 (mil euros);
 
-ii) Chefe do Departamento de Controlo e Qualidade a Segurança da Aviação Civil, a licenciada Carla Sofia de Carvalho Rodrigues Pinto, até ao limite de (euro) 1.000,00 (mil euros);
+ii) Chefe do Departamento de Controlo e Qualidade a Segurança da Aviação Civil, a licenciada [nome], até ao limite de (euro) 1.000,00 (mil euros);
 
-iii) Chefe do Departamento de Operações da Direção de Segurança Operacional, comandante António Jesus Bastos Estima, até ao limite de (euro) 1.000,00 (mil euros);
+iii) Chefe do Departamento de Operações da Direção de Segurança Operacional, comandante [nome], até ao limite de (euro) 1.000,00 (mil euros);
 
-iv) Chefe do Departamento de Infraestruturas Aeronáuticas, o licenciado Jorge Manuel Miranda de Freitas, até ao limite de (euro) 1.000,00 (mil euros).
+iv) Chefe do Departamento de Infraestruturas Aeronáuticas, o licenciado [nome], até ao limite de (euro) 1.000,00 (mil euros).
 
 2 - Da presente delegação de competências encontram-se excluídas as aquisições abrangidas pelos acordos quadro celebrados pela Agência Nacional de Compras Públicas.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1624039:por
 title: Deliberação n.º 26/2008
 short_title: null
-summary: Nomeação de Isabel Marília Corte Real Marques, na categoria de técnico especialista de cardiopneumologia da carreira
-  de pessoal técnico de diagnóstico e terapêutica
+summary: Nomeação de [nome], na categoria de técnico especialista de cardiopneumologia da carreira de pessoal técnico de diagnóstico
+  e terapêutica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho de administração de 22 de Novembro de 2007:
 
-Isabel Marília Corte Real Marques, técnica principal de cardiopneumologia da carreira de pessoal técnico de diagnóstico e terapêutica deste Hospital - nomeada definitivamente, precedendo concurso, na categoria de técnico especialista de cardiopneumologia do quadro de pessoal deste Hospital, escalão 1, índice 275, da carreira de pessoal técnico de diagnóstico e terapêutica, ficando exonerada do lugar que ocupa, com efeitos à data da aceitação do novo lugar.
+[nome], técnica principal de cardiopneumologia da carreira de pessoal técnico de diagnóstico e terapêutica deste Hospital - nomeada definitivamente, precedendo concurso, na categoria de técnico especialista de cardiopneumologia do quadro de pessoal deste Hospital, escalão 1, índice 275, da carreira de pessoal técnico de diagnóstico e terapêutica, ficando exonerada do lugar que ocupa, com efeitos à data da aceitação do novo lugar.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

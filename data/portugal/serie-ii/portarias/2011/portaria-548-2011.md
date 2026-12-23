@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,24 +96,24 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 RHL-OFI:
 
-ASPOFG RHL-OFI 137755 J, Daniel Mendes de Almeida, DEP.
+[nome] [número] J, [nome], DEP.
 
-ASPOFG RHL-OFI 137752 D, Tatiana Isabel da Silva Inácio, AFA.
+[nome] [número] D, [nome], AFA.
 
-ASPOFG RHL-OFI 137751 F, Mariana Freitas de Almeida, CMA.
+[nome] [número] F, [nome], CMA.
 
-ASPOFG RHL-OFI 137753 B, Sara Infante Lobo de Matos, BA4.
+[nome] [número] B, [nome], BA4.
 
-ASPOFG RHL-OFI 138065 G, Ricardo José Gonçalves Pereira, DAT.
+[nome] [número] G, [nome], DAT.
 
-ASPOFG RHL-OFI 137791 E, Ricardo Manuel de Almeida Mouta Quintela, CZAA.
+[nome] [número] E, [nome], CZAA.
 
-ASPOFG RHL-OFI 137756 G, Alexandre José Lopo Sequeira Soares, BA4.
+[nome] [número] G, [nome], BA4.
 
-ASPOFG RHL-OFI 137792 C, Nuno André Carvalho Machado, DI.
+[nome] [número] C, [nome], DI.
 
 Contam a antiguidade e os efeitos administrativos desde 18 de Dezembro de 2010.
 
-2 de Maio de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, Carlos José Tia, TGEN/PILAV.
+2 de Maio de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, [nome], TGEN/PILAV.
 
 204683164

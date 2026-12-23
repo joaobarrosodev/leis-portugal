@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 44/2000 (2.ª série) - AP
 
-Edital n.º 44/2000 (2.ª série) - AP. - Regulamento do Cemitério Municipal do Cartaxo. - José Manuel Vieira Conde Rodrigues, licenciado em Direito e presidente da Câmara Municipal do Cartaxo:
+Edital n.º 44/2000 (2.ª série) - AP. - Regulamento do Cemitério Municipal do Cartaxo. - [nome], licenciado em Direito e presidente da Câmara Municipal do Cartaxo:
 
 Faz saber e torna público que, no uso da competência que lhe confere a alínea u) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, cumprida a fase de inquérito público prevista na lei, a Assembleia Municipal do Cartaxo, em sessão de 21 de Dezembro de 1999, deliberou aprovar o Regulamento do Cemitério Municipal do Cartaxo, cujo projecto foi previamente publicado no apêndice n.º 141 ao Diário da República, 2.ª série, n.º 264, de 12 de Novembro de 1999, que entrará em vigor 30 dias após a sua publicação.
 

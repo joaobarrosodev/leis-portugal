@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1664059:por
 title: Deliberação n.º 2469/2009
 short_title: null
-summary: Autorizado o horário de trabalho a tempo parcial à enfermeira Idalina Vilela
+summary: Autorizado o horário de trabalho a tempo parcial à enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2469/2009
 
-Por deliberação do Conselho de Administração de 10/07/2009, autorizado o Horário de Trabalho a Tempo Parcial, com duração de 17,5 horas (dezassete horas e meia) nos termos do artigo 142.º e seguintes, do Anexo I - Regime, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11-9, à enfermeira supervisora Idalina da Conceição dos Santos Peres Bessa Vilela, com efeitos a 12 de Julho de 2009.
+Por deliberação do Conselho de Administração de 10/07/2009, autorizado o Horário de Trabalho a Tempo Parcial, com duração de 17,5 horas (dezassete horas e meia) nos termos do artigo 142.º e seguintes, do Anexo I - Regime, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11-9, à enfermeira supervisora [nome], com efeitos a 12 de Julho de 2009.
 
 21 de Agosto de 2009. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.
 

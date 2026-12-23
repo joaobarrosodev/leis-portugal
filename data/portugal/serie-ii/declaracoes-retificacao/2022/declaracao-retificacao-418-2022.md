@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 73, de 13 de abril de 2022, o [Despacho (extrato) n.º 4333/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/4333-2022-182031808), retifica-se o mesmo, e, assim, onde se lê:
 
-«Licenciada, Ângela de Fátima Sequeira Farinho, Procuradora da República a exercer funções na Comarca de Lisboa Oeste, cessa funções por efeito de aposentação/jubilação.»
+«Licenciada, [nome], Procuradora da República a exercer funções na Comarca de Lisboa Oeste, cessa funções por efeito de aposentação/jubilação.»
 
 deve ler-se:
 
-«Licenciada Ângela de Fátima Sequeira Farinho, Procuradora da República nos juízos de família e menores de Sintra da Comarca de Lisboa Oeste, cessa funções por efeito de aposentação por incapacidade.»
+«Licenciada [nome], Procuradora da República nos juízos de família e menores de Sintra da Comarca de Lisboa Oeste, cessa funções por efeito de aposentação por incapacidade.»
 
 19 de abril de 2022. - A Secretária-Geral da Procuradoria-Geral da República, Cristina Vicente.
 

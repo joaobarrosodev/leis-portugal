@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,6 +122,6 @@ Onde se lê: «15 - [...] designada [...] Licenciatura em Engenharia Civil, pelo
 
 deve ler-se: «15 - [...] designado [...] Bacharelato em Engenharia Eletrotécnica - Ramo de Sistemas Elétricos de Energia, pelo Instituto Superior de Engenharia de Coimbra. Licenciatura em Engenharia Eletrotécnica e de Computadores - Ramo de Sistemas Elétricos de Energia, pela Faculdade de Energia da Universidade do Porto».
 
-5 de junho de 2025. - O Presidente da Câmara Municipal de Águeda, Enf. Jorge Henrique Fernandes de Almeida.
+5 de junho de 2025. - O Presidente da Câmara Municipal de Águeda, Enf. [nome].
 
 319152704

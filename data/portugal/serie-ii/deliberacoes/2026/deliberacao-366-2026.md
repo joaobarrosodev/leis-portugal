@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Nos termos do disposto no n.º 11 do artigo 14.º do [Decreto-Lei n.º 5/2023](h
 
 Assim, nos termos do n.º 10 do citado artigo 14.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, a Comissão Diretiva da autoridade de gestão do Programa Regional de Lisboa 2030, reunida em 25/02/2026, deliberou o seguinte:
 
-1 - Designar a Licenciada Ana Rita de Sousa Veloso Barradas da Costa Pinheiro para a Unidade de Gestão Controlo e Auditoria (UG CA).
+1 - Designar a Licenciada [nome] para a Unidade de Gestão Controlo e Auditoria (UG CA).
 
 2 - A nota curricular da designada fundamenta a aptidão, competência técnica, experiência profissional para o exercício do cargo e é publicada em anexo à presente deliberação.
 
@@ -120,38 +122,6 @@ Assim, nos termos do n.º 10 do citado artigo 14.º do [Decreto-Lei n.º 5/2023]
 
 Nota curricular
 
-Dados pessoais:
-
-Ana Rita de Sousa Veloso Barradas da Costa Pinheiro
-
-Natural de Lisboa
-
-Data de nascimento - [data]
-
-Habilitações Académicas e Formação Complementar:
-
-Licenciatura em Agronomia, pelo Instituto Superior de Agronomia, Especialidade de Economia Agrária e Sociologia Rural (1990).
-
-Pós-graduação em “Estudos Europeus” na Universidade Católica Portuguesa (1992).
-
-Curso Avançado de Gestão Pública - CAGEP - INA (2013).
-
-Experiência Profissional relevante:
-
-Desde janeiro de 2024, Vice-Presidente da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, I. P.: inicialmente responsável pela Área da Agricultura e Pescas e, desde janeiro de 2025, responsável pelas áreas do Planeamento e Desenvolvimento Regional e da Coordenação Territorial.
-
-De 06-07-2020 a 28-02-2023 exerceu o cargo de Gestora da Autoridade de Gestão do Programa de Desenvolvimento Rural do Continente 2014-2020 - PDR2020, programa financiado pelo FEADER.
-
-De 01-01-2016 até 05-07-2020 exerceu o cargo de Coordenadora do Núcleo de Acompanhamento de Programas FEDER e Fundo de Coesão, na Agência para o Desenvolvimento e Coesão (AD&C, I. P.), do Ministério do Planeamento.
-
-De 01-12-2009 a 31-10-2014 exerceu o cargo de Gestora Adjunta da Autoridade de Gestão do Programa de Desenvolvimento Rural do Continente - PRODER e do Programa para a Rede Rural Nacional - PRRN (financiamento FEADER).
-
-De 01-05-2009 a 30-11-2009 exerceu o cargo de Secretária Técnica da Área das Relações Institucionais da Autoridade de Gestão do Programa de Desenvolvimento Rural do Continente - PRODER (financiamento FEADER).
-
-De 01/03/2008 a 30/04/2009 foi Assessora do Senhor Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
-
-De 22/05/2000 a 29/02/2008 integrou a Estrutura de Apoio Técnico (EAT) do Gestor do Programa Operacional Agricultura e Desenvolvimento Rural - PO AGRO (financiamento FEOGA, FSE e FEDER) - onde desempenhou funções de coordenação técnica.
-
-Entre 01-01-1989 e 21/05/2000 exerceu funções técnicas na Direção-Geral de Planeamento e Agricultura (DGPA), no Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e das Pescas (IFADAP) e no Gabinete de Planeamento e Políticas Agroalimentares, no Ministério da Agricultura.
+[…]
 
 319978976

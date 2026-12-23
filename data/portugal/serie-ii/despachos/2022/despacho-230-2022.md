@@ -4,7 +4,7 @@ id: pt:dre:177160367:por
 title: Despacho n.º 230/2022
 short_title: null
 summary: Autorizo a concessão de licença sem remuneração para o exercício de funções em organismos internacionais - FRONTEX
-  ao inspetor da carreira de investigação e fiscalização do Serviço de Estrangeiros e Fronteiras Dâmaso António Fundinho Barros
+  ao inspetor da carreira de investigação e fiscalização do Serviço de Estrangeiros e Fronteiras [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Despacho n.º 230/2022
 
-Nos termos do artigo 283.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com as alterações introduzidas pelas Leis n.os [82-B/2014](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), de 31 de dezembro, [84/2015](https://diariodarepublica.pt/dr/detalhe/lei/84-2015-69968702), de 7 de agosto, e [18/2016](https://diariodarepublica.pt/dr/detalhe/lei/18-2016-74738647), de 20 de junho, ponderados que se encontram o interesse público e a conveniência de serviço, autorizo a concessão de licença sem remuneração para o exercício de funções em organismos internacionais - FRONTEX ao inspetor da carreira de investigação e fiscalização do Serviço de Estrangeiros e Fronteiras Dâmaso António Fundinho Barros, a partir do dia 1 de janeiro de 2022, pelo período de cinco anos.
+Nos termos do artigo 283.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com as alterações introduzidas pelas Leis n.os [82-B/2014](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), de 31 de dezembro, [84/2015](https://diariodarepublica.pt/dr/detalhe/lei/84-2015-69968702), de 7 de agosto, e [18/2016](https://diariodarepublica.pt/dr/detalhe/lei/18-2016-74738647), de 20 de junho, ponderados que se encontram o interesse público e a conveniência de serviço, autorizo a concessão de licença sem remuneração para o exercício de funções em organismos internacionais - FRONTEX ao inspetor da carreira de investigação e fiscalização do Serviço de Estrangeiros e Fronteiras [nome], a partir do dia 1 de janeiro de 2022, pelo período de cinco anos.
 
 30 de dezembro de 2021. - A Ministra da Administração Interna, Francisca Eugénia da Silva Dias Van Dunem. - A Secretária de Estado dos Assuntos Europeus, Ana Paula Baptista Grade Zacarias.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1824084:por
 title: Deliberação n.º 1966/2007
 short_title: null
-summary: Nomeação como director de serviço do Dr. José Pedro da Fonseca Moreira da Silva
+summary: Nomeação como director de serviço do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1966/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 13 de Setembro de 2007, José Pedro da Fonseca Moreira da Silva foi nomeado, nos termos da alínea f) do n.º 1 do artigo 7.º dos estatutos anexos ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro, director do serviço de imunoalergologia, com efeitos a 13 de Setembro de 2007.
+Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 13 de Setembro de 2007, [nome] foi nomeado, nos termos da alínea f) do n.º 1 do artigo 7.º dos estatutos anexos ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro, director do serviço de imunoalergologia, com efeitos a 13 de Setembro de 2007.
 
 19 de Setembro de 2007. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

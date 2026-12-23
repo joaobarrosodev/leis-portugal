@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ validation:
 
 # Declaração de Retificação n.º 796/2024/2
 
-Para os devidos efeitos se declara que se retifica o [Despacho (extrato) n.º 10936/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/10936-2024-887971038), de 17 de setembro, publicado no Diário da República, 2.ª série, n.º 180, de 17 de setembro de 2024, que designa, delega e subdelega competências no diretor nacional-adjunto João Eugénio Serpa Botelho de Melo, por ter saído com a seguinte inexatidão, que assim se retifica:
+Para os devidos efeitos se declara que se retifica o [Despacho (extrato) n.º 10936/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/10936-2024-887971038), de 17 de setembro, publicado no Diário da República, 2.ª série, n.º 180, de 17 de setembro de 2024, que designa, delega e subdelega competências no diretor nacional-adjunto [nome], por ter saído com a seguinte inexatidão, que assim se retifica:
 
 Onde se lê:
 
-"Por despacho de 04 de setembro de 2024, do Diretor Nacional Adjunto da Polícia Judiciária, Dr. Luís Neves:"
+"Por despacho de 04 de setembro de 2024, do Diretor Nacional Adjunto da Polícia Judiciária, Dr. [nome]:"
 
 deve ler-se:
 
-"Por despacho de 4 de setembro de 2024 do Diretor Nacional da Polícia Judiciária, Dr. Luís Neves:"
+"Por despacho de 4 de setembro de 2024 do Diretor Nacional da Polícia Judiciária, Dr. [nome]:"
 
 (Não está sujeito a fiscalização prévia do Tribunal de Contas.)
 

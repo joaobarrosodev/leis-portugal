@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Resolução n.º 90/2001 (2.ª série). - O [Decreto-Lei n.º 54-A/2000](https:/
 
 Neste quadro, a gestão técnica, administrativa e financeira de cada uma das intervenções operacionais sectoriais incluídas no QCA III incumbe a um gestor, nomeado através da [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio.
 
-Considerando que o gestor da Intervenção Operacional da Cultura, licenciado José Manuel Vieira Conde Rodrigues, foi nomeado em 4 de Julho de 2001 Secretário de Estado da Cultura;
+Considerando que o gestor da Intervenção Operacional da Cultura, licenciado [nome], foi nomeado em 4 de Julho de 2001 Secretário de Estado da Cultura;
 
 Considerando que importa prosseguir os objectivos consagrados na legislação referida, urge proceder à nomeação de um novo gestor.
 
@@ -113,7 +115,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear como gestor da Intervenção Operacional da Cultura, em regime de substituição, o licenciado António José Mendes Baptista, nos termos do n.º 1 do artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, e do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com efeitos a partir de 1 de Agosto de 2001.
+1 - Nomear como gestor da Intervenção Operacional da Cultura, em regime de substituição, o licenciado [nome], nos termos do n.º 1 do artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, e do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com efeitos a partir de 1 de Agosto de 2001.
 
 2 - A nomeação referida no número anterior cessará automaticamente, sem direito a qualquer indemnização, na data em que o gestor da Intervenção Operacional da Cultura, ora substituído, for exonerado das funções que exerce nesta data.
 

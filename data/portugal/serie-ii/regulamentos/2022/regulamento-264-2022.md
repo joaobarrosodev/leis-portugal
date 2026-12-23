@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ Que, a Assembleia Municipal de Amarante aprovou, em sessão ordinária realizada
 
 Para constar e surtir efeitos, se publica o presente edital, que vai ser afixado nos locais de estilo e disponibilizado na página eletrónica oficial do Município de Amarante (www.cm-amarante.pt).
 
-E eu, Carla Mónica Marques Teixeira Pereira Afonso, Chefe da Divisão Administrativa e de Recursos Humanos, o subscrevo.
+E eu, [nome], Chefe da Divisão Administrativa e de Recursos Humanos, o subscrevo.
 
 4 de março de 2022. - O Presidente da Câmara, Dr. José Luís Gaspar Jorge.
 

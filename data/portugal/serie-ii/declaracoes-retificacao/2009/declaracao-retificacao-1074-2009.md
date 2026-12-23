@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Conservatória do Registo Comercial de Lisboa. Matrícula n.º 8043/1998.01.29; 
 
 Rectifica-se o anúncio no Diário da República, n.º 194, de 23 de Agosto de 2003 - 2.ª série, respeitante à sociedade GERIDADE - Assistência a Idosos, Lda., onde se lê:
 
-"Linhares Hoteleiros, Lda.
+"[nome], Lda.
 
 Conservatória do Registo Comercial de Lisboa, 2.ª Secção. Matrícula 8025/19980122, identificação de pessoa colectiva n.º 504050834; inscrição n.º 5, número e data da apresentação: 39/20021128."
 
@@ -100,6 +102,6 @@ Conservatória do Registo Comercial de Lisboa, 2.ª Secção. Matrícula 8043/19
 
 Está conforme o original.
 
-26 de Janeiro de 2009. - A Ajudante, Anita Rute do Nascimento Pires d'Aversa.
+26 de Janeiro de 2009. - A Ajudante, [nome].
 
 3000229433

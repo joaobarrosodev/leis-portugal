@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 286/2001 (2.ª série)
 
-Declaração n.º 286/2001 (2.ª série). - Nos termos da alínea a) do artigo 42.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, os candidatos Manuel Pereira Mesquita Magro e Joaquim Manuel Arega Luís Lopes, classificados em 3.º e 8.º lugares, respectivamente, são deduzidos da lista de classificação final do concurso interno de acesso misto para a categoria de assessor da carreira de médico veterinário, a que se refere o aviso n.º 6391/2001, publicado no Diário da República, 2.ª série, n.º 101, de 2 de Maio de 2001, em virtude de recusa de provimento nos respectivos lugares. (Isento de fiscalização prévia do Tribunal de Contas.)
+Declaração n.º 286/2001 (2.ª série). - Nos termos da alínea a) do artigo 42.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, os candidatos [nome], classificados em 3.º e 8.º lugares, respectivamente, são deduzidos da lista de classificação final do concurso interno de acesso misto para a categoria de assessor da carreira de médico veterinário, a que se refere o aviso n.º 6391/2001, publicado no Diário da República, 2.ª série, n.º 101, de 2 de Maio de 2001, em virtude de recusa de provimento nos respectivos lugares. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Setembro de 2001. - A Chefe de Divisão, Teresa da Conceição Paiva de Almeida.

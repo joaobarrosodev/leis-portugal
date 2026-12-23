@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2582343:por
 title: Deliberação n.º 3194/2008
 short_title: null
-summary: Afectação definitiva da assistente administrativa principal Rosalina Maria Alves Neves Lucas
+summary: Afectação definitiva da assistente administrativa principal [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por Deliberação de 05NOV08 do Conselho Directivo da Administração Regional de Saúde do Centro, I.P.:
 
-Rosalina Maria Alves Neves Lucas, Assistente Administrativo Principal, pertencente ao quadro de pessoal do Centro de Diagnóstico Pneumológico, autorizada a sua afectação definitiva ao quadro de pessoal do Centro de Saúde de Norton de Matos, na mesma categoria.
+[nome], Assistente Administrativo Principal, pertencente ao quadro de pessoal do Centro de Diagnóstico Pneumológico, autorizada a sua afectação definitiva ao quadro de pessoal do Centro de Saúde de Norton de Matos, na mesma categoria.
 
 (Não carece de fiscalização prévia do T.C)
 

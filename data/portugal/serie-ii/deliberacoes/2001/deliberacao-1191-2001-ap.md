@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 1191/2001 - AP. - Por deliberação do conselho de administração de 11 de Janeiro de 2001:
 
-Luísa Margarida Pedroso da Silva Venâncio, enfermeira - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 1 do artigo 18.º-A do Estatuto do SNS, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, alterado pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo prazo seis meses, eventualmente renovável por iguais períodos até ao limite de dois anos, e o vencimento correspondente ao índice 110, escalão 1, mapa IV, anexo II, [Decreto-Lei n.º 411/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/411-1999-667135), de 15 de Outubro, a partir de 3 de Maio de 2001.
+[nome], enfermeira - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 1 do artigo 18.º-A do Estatuto do SNS, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, alterado pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo prazo seis meses, eventualmente renovável por iguais períodos até ao limite de dois anos, e o vencimento correspondente ao índice 110, escalão 1, mapa IV, anexo II, [Decreto-Lei n.º 411/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/411-1999-667135), de 15 de Outubro, a partir de 3 de Maio de 2001.
 
 31 de Maio de 2001. - Pelo Administrador Hospitalar, por delegação de competências, o Director do Serviço de Gestão de Recursos Humanos, Fernando Neto.

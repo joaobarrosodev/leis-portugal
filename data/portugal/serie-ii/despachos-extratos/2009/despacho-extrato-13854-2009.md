@@ -5,7 +5,7 @@ title: Despacho (extracto) n.º 13854/2009
 short_title: null
 summary: Autoriza o contrato administrativo de provimento por um quinquénio em regime de (30%), por conveniência urgente de
   serviço como professor auxiliar convidado além do quadro desta faculdade, com efeitos a partir de 1 de Outubro de 2008 do
-  Doutor António Carlos da Luz Correia
+  Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Por despacho do presidente do conselho directivo, de 1 de Outubro de 2008 proferido por delegação de competências, publicado no Diário da República, 2.ª série, n.º 101, de 25 de Maio de 2007.
 
-Doutor António Carlos da Luz Correia. - autorizado o contrato administrativo de provimento por um quinquénio em regime de (30 %), por conveniência urgente de serviço como professor auxiliar convidado além do quadro desta Faculdade, com efeitos a partir de 1 de Outubro de 2008. (Isento de fiscalização prévia do Tribunal de Contas)
+Doutor [nome]. - autorizado o contrato administrativo de provimento por um quinquénio em regime de (30 %), por conveniência urgente de serviço como professor auxiliar convidado além do quadro desta Faculdade, com efeitos a partir de 1 de Outubro de 2008. (Isento de fiscalização prévia do Tribunal de Contas)
 
 12 de Janeiro de 2009. - O Secretário, João Mendes Jacinto.
 

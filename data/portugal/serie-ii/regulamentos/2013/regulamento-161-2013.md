@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -392,7 +394,7 @@ Artigo 51.º
 
 [...]
 
-A instrução de qualquer processo nos termos do previsto no presente regulamento deve incluir plantas de localização, de situação e as plantas de ordenamento da RAN e da REN a extrair das cartas do P.D.M., sem prejuízo do disposto nos artigos 4.º, 5.º e 6.º do presente Regulamento, a fornecer pela Câmara Municipal de Porto de Mós, mediante o pagamento das taxas previstas na Tabela de Taxas e Outras Receitas do Município de Porto de Mós.
+A instrução de qualquer processo nos termos do previsto no presente regulamento deve incluir plantas de localização, de situação e as plantas de ordenamento da [nome] a extrair das cartas do P.D.M., sem prejuízo do disposto nos artigos 4.º, 5.º e 6.º do presente Regulamento, a fornecer pela Câmara Municipal de Porto de Mós, mediante o pagamento das taxas previstas na Tabela de Taxas e Outras Receitas do Município de Porto de Mós.
 
 Artigo 2.º
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -74,10 +76,10 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:551989:por
-  label: "Determinado que o Centro de Genética Médica Doutor Jacinto Magalhães - previsto no nº 2 do art. 2º do Dec Lei 271/2007,\
-    \ de 26-jun -, se mantenha, transitoriamente, até 31 de dezembro de 2012, com a natureza de serviço desconcentrado do\
-    \ INSA, I. P., com as competências fixadas no nº 3 do art. 61º do Regulamento anexo, pela PORT.162/2012.22.05.2012.MF,\
-    \ DR.IS [99] de 22.05.2012\0\0"
+  label: "Determinado que o Centro de Genética Médica [nome] - previsto no nº 2 do art. 2º do Dec Lei 271/2007, de 26-jun\
+    \ -, se mantenha, transitoriamente, até 31 de dezembro de 2012, com a natureza de serviço desconcentrado do INSA, I. P.,\
+    \ com as competências fixadas no nº 3 do art. 61º do Regulamento anexo, pela PORT.162/2012.22.05.2012.MF, DR.IS [99] de\
+    \ 22.05.2012\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/162-2012-551989
   date: '2012-05-22'
 - type: cites
@@ -108,7 +110,7 @@ validation:
 
 # Despacho normativo n.º 15/2009
 
-O [Decreto-Lei n.º 271/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/271-2007-636711), de 26 de Julho, diploma que definiu a missão e as atribuições do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., adiante designado por INSA, I. P., determinou que a organização interna deste Instituto seria prevista nos seus estatutos, os quais foram aprovados pela Portaria n.º 812/2007, de 27 de Julho.
+O [Decreto-Lei n.º 271/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/271-2007-636711), de 26 de Julho, diploma que definiu a missão e as atribuições do Instituto Nacional de Saúde Doutor Ricardo [nome], I. P., adiante designado por INSA, I. P., determinou que a organização interna deste Instituto seria prevista nos seus estatutos, os quais foram aprovados pela Portaria n.º 812/2007, de 27 de Julho.
 
 Os estatutos do INSA, I. P., estabelecem que a estrutura e organização de cada departamento, bem como as competências e organização dos serviços desconcentrados, são definidas em regulamento interno.
 
@@ -116,7 +118,7 @@ Assim:
 
 Nos termos conjugados do n.º 1 do artigo 12.º e da alínea a) do n.º 4 do artigo 41.º, ambos da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, e dos artigos 2.º, n.º 9, e 4.º, n.º 2, dos estatutos do INSA, I. P., aprovados pela Portaria n.º 812/2007, de 27 de Julho, determina-se o seguinte:
 
-É aprovado o Regulamento Interno do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., anexo ao presente despacho.
+É aprovado o Regulamento Interno do Instituto Nacional de Saúde Doutor Ricardo [nome], I. P., anexo ao presente despacho.
 
 25 de Março de 2009. - O Ministro de Estado e das Finanças, Fernando Teixeira dos Santos. - O Secretário de Estado da Saúde, Manuel Francisco Pizarro de Sampaio e Castro.
 
@@ -136,7 +138,7 @@ O presente regulamento define a organização e funcionamento da estrutura inter
 
 2 Para prestar o apoio indispensável à prossecução dos seus objectivos o INSA, I.P., organiza-se em serviços de apoio à investigação, de gestão e de administração, bem como em assessorias de apoio técnico especializado.
 
-3 O INSA, I.P., tem dois serviços desconcentrados no Porto: o Centro de Saúde Pública Doutor Gonçalves Ferreira e o Centro de Genética Médica Doutor Jacinto Magalhães.
+3 O INSA, I.P., tem dois serviços desconcentrados no Porto: o Centro de Saúde Pública Doutor [nome] e o Centro de Genética Médica [nome].
 
 4 Para promoção da difusão da cultura científica e conservação do património histórico o INSA, I.P., dispõe do Museu da Saúde.
 
@@ -216,7 +218,7 @@ b) Unidade de Referência;
 
 c) Unidade de Investigação e Desenvolvimento.
 
-4 O Departamento de Alimentação e Nutrição desenvolve a sua actividade na Sede e no Centro de Saúde Pública Doutor Gonçalves Ferreira.
+4 O Departamento de Alimentação e Nutrição desenvolve a sua actividade na Sede e no Centro de Saúde Pública Doutor [nome].
 
 ###### Artigo 7.º — Unidade de Observação e Vigilância
 
@@ -310,7 +312,7 @@ c) Unidade de Resposta a Emergências e Biopreparação;
 
 d) Unidade de Investigação e Desenvolvimento.
 
-4 O Departamento de Doenças Infecciosas desenvolve a sua actividade na Sede, no Centro de Saúde Pública Doutor Gonçalves Ferreira e no Centro de Estudos de Vectores e Doenças Infecciosas Doutor Francisco Cambournac.
+4 O Departamento de Doenças Infecciosas desenvolve a sua actividade na Sede, no Centro de Saúde Pública Doutor [nome] e no Centro de Estudos de Vectores e Doenças Infecciosas Doutor [nome].
 
 ###### Artigo 11.º — Unidade Laboratorial Integrada
 
@@ -330,7 +332,7 @@ a) Realizar vigilância epidemiológica das doenças infecciosas, na sua compone
 
 b) Colaborar com entidades nacionais e internacionais na avaliação do risco associado a doenças infecciosas e seus determinantes, sua prevenção e controlo.
 
-2 A Unidade de Referência e Vigilância Epidemiológica compreende o Centro de Estudos de Vectores e Doenças Infecciosas Doutor Francisco Cambournac e os seguintes Laboratórios Nacionais de Referência para o diagnóstico das doenças infecciosas:
+2 A Unidade de Referência e Vigilância Epidemiológica compreende o Centro de Estudos de Vectores e Doenças Infecciosas Doutor [nome] e os seguintes Laboratórios Nacionais de Referência para o diagnóstico das doenças infecciosas:
 
 a) Laboratório de Infecções Sexualmente Transmissíveis;
 
@@ -344,7 +346,7 @@ e) Laboratório de Doenças Sistémicas e Zoonoses;
 
 f) Laboratório de Resistências aos Antimicrobianos.
 
-3 O Centro de Estudos de Vectores e Doenças Infecciosas Doutor Francisco Cambournac localiza-se em Águas de Moura, competindo-lhe:
+3 O Centro de Estudos de Vectores e Doenças Infecciosas Doutor [nome] localiza-se em Águas de Moura, competindo-lhe:
 
 a) O estudo de vectores e de microrganismos por eles transmitidos responsáveis por doenças infecciosas com maior risco para o Homem;
 
@@ -474,7 +476,7 @@ g) Unidade de Investigação e Desenvolvimento.
 
 4 As unidades referidas no número anterior colaboram entre si na valorização científica dos resultados obtidos na actividade assistencial e apoiam-se nas actividades de desenvolvimento tecnológico e produção de conhecimento.
 
-5 O Departamento de Genética desenvolve a sua actividade na Sede e no Centro de Genética Médica Doutor Jacinto Magalhães.
+5 O Departamento de Genética desenvolve a sua actividade na Sede e no Centro de Genética Médica [nome].
 
 ###### Artigo 19.º — Unidade de Bioquímica Genética
 
@@ -558,7 +560,7 @@ c) Unidade Laboratorial Integrada;
 
 d) Unidade de Investigação e Desenvolvimento.
 
-4 O Departamento de Promoção da Saúde e Doenças Crónicas desenvolve a sua actividade na Sede e no Centro de Saúde Pública Doutor Gonçalves Ferreira.
+4 O Departamento de Promoção da Saúde e Doenças Crónicas desenvolve a sua actividade na Sede e no Centro de Saúde Pública Doutor [nome].
 
 ###### Artigo 27.º — Unidade de Promoção da Saúde
 
@@ -648,7 +650,7 @@ c) Unidade de Riscos Ambientais e Ocupacionais Emergentes;
 
 d) Unidade de Investigação e Desenvolvimento em Saúde Ambiental e Ocupacional.
 
-4 O Departamento de Saúde Ambiental desenvolve a sua actividade na Sede e no Centro de Saúde Pública Doutor Gonçalves Ferreira.
+4 O Departamento de Saúde Ambiental desenvolve a sua actividade na Sede e no Centro de Saúde Pública Doutor [nome].
 
 ###### Artigo 32.º — Unidade de Água e Solo
 
@@ -656,7 +658,7 @@ d) Unidade de Investigação e Desenvolvimento em Saúde Ambiental e Ocupacional
 
 2 À Unidade de Água e Solo compete a protecção da Saúde Pública, através de acções de estudo da qualidade da água e do solo, para avaliação de situações que põem em risco a saúde, numa perspectiva de caracterização e prevenção de exposição a factores de risco.
 
-3 A Unidade detém, organiza e actualiza uma Colecção de Culturas de Microalgas.
+3 A Unidade detém, organiza e actualiza uma [nome].
 
 4 A Unidade estuda e avalia a qualidade físico-química, microbiológica e ecotoxicológica dos diversos tipos de água e solo.
 
@@ -776,7 +778,7 @@ p) Promover e assegurar a comunicação interna das políticas e processos de Re
 
 Ao Núcleo do Bolseiro compete:
 
-a) Organizar os processos de candidatura a bolsas Ricardo Jorge;
+a) Organizar os processos de candidatura a bolsas [nome];
 
 b) Acompanhar os bolseiros;
 
@@ -1194,9 +1196,9 @@ c) Acompanhar os trabalhos, obras e empreitadas executados no INSA, I.P., no que
 
 ###### Artigo 61.º — Centros
 
-1 - Para a prossecução das suas actividades o INSA, I.P., possui dois serviços desconcentrados no Porto: o Centro de Saúde Pública Doutor Gonçalves Ferreira e o Centro de Genética Médica Doutor Jacinto Magalhães.
+1 - Para a prossecução das suas actividades o INSA, I.P., possui dois serviços desconcentrados no Porto: o Centro de Saúde Pública Doutor [nome] e o Centro de Genética Médica [nome].
 
-2 - O Centro de Saúde Pública Doutor Gonçalves Ferreira prossegue a missão do INSA, I.P., quer no âmbito laboratorial quer em assistência diferenciada, para a obtenção de ganhos em saúde pública, competindo-lhe:
+2 - O Centro de Saúde Pública Doutor [nome] prossegue a missão do INSA, I.P., quer no âmbito laboratorial quer em assistência diferenciada, para a obtenção de ganhos em saúde pública, competindo-lhe:
 
 a) Garantir os recursos adequados para a prossecução dos objectivos dos departamentos do INSA, I.P.;
 
@@ -1208,7 +1210,7 @@ d) Contribuir para a capacitação e formação de recursos humanos;
 
 e) Prestar serviços remunerados a entidades públicas e privadas na área das suas competências.
 
-3 - O Centro de Genética Médica Doutor Jacinto Magalhães prossegue a missão do INSA, I.P., quer no âmbito laboratorial quer em assistência diferenciada, incluindo a prevenção de doenças genéticas, competindo-lhe:
+3 - O Centro de Genética Médica [nome] prossegue a missão do INSA, I.P., quer no âmbito laboratorial quer em assistência diferenciada, incluindo a prevenção de doenças genéticas, competindo-lhe:
 
 a) Garantir os recursos adequados para a prossecução dos objectivos do Departamento de Genética do INSA, I.P.;
 

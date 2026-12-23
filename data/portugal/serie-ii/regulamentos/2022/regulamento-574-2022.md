@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -676,7 +678,7 @@ Gestão Direta da Função ou da Atividade - Os responsáveis por funções ou a
 
 Processamento de Informação - São efetuados diversos controlos para assegurar a exatidão, totalidade, validade ou autorização das transações e a continuidade (manutenção) dos registos/ficheiros:
 
-Os dados introduzidos são submetidos a "Edit Checks" ou a comparação ("Matching") com dados de ficheiros aprovados;
+Os dados introduzidos são submetidos a "[nome]" ou a comparação ("Matching") com dados de ficheiros aprovados;
 
 É verificada a sequência numérica de transações;
 
@@ -908,7 +910,7 @@ Acompanhar o Plano de Prevenção de Riscos de Gestão garantindo a sua atualiza
 
 4.2 - Cadeia de Valor
 
-A Junta de Freguesia da Misericórdia tendo por base o perfil do seu executivo, de desafio permanente, melhoria contínua e gestão das suas competências, numa atitude de antecipação e alinhamento aos melhores modelos de governação internacionais, adota o modelo preconizado por Michael Porter e pelas ISOs, centrados na ótica dos processos.
+A Junta de Freguesia da Misericórdia tendo por base o perfil do seu executivo, de desafio permanente, melhoria contínua e gestão das suas competências, numa atitude de antecipação e alinhamento aos melhores modelos de governação internacionais, adota o modelo preconizado por [nome] e pelas ISOs, centrados na ótica dos processos.
 
 Considerando o referencial legal de competências atribuídas às Autarquias Locais no âmbito do seu Regime Jurídico e a forma de organização e operação desenhadas e implementadas para dar resposta ao mesmo, é introduzido o conceito de Cadeia de Valor na JFM, que apresentamos na figura seguinte:
 

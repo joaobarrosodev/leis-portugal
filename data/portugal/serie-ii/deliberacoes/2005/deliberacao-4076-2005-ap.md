@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Deliberação n.º 4076/2005 - AP. - Por deliberação do conselho de administra
 
 Nome ... Categoria ... Autorização ... Ratificação ... Efeitos
 
-Sónia Maria Matias Guiomar Vale Costa ... Assistente administrativa ... 6-7-2005 ... 7-10-2005 ... 9-8-2005
+[nome] ... Assistente administrativa ... 6-7-2005 ... 7-10-2005 ... 9-8-2005
 
-Maria Isabel Filipe Ribeiro Cachão ... Assistente administrativa ... 6-7-2005 ... 7-10-2005 ... 17-8-2005
+[nome] ... Assistente administrativa ... 6-7-2005 ... 7-10-2005 ... 17-8-2005
 
-Cláudia Susana Sousa Bento Silva Liberato ... Assistente administrativa ... 27-7-2005 ... 7-10-2005 ... 13-9-2005
+[nome] ... Assistente administrativa ... 27-7-2005 ... 7-10-2005 ... 13-9-2005
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

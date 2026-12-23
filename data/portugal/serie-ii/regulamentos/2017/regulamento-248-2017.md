@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ validation:
 
 # Regulamento n.º 248/2017
 
-Pedro Miguel Magalhães Ribeiro, licenciado em economia e Presidente da Câmara Municipal do Cartaxo: Torna público que, em sessão ordinária realizada no dia 23 de fevereiro de 2017, a Assembleia Municipal do Cartaxo aprovou o regulamento de atribuição e de gestão das habitações sociais em regime de arrendamento apoiado do Município do Cartaxo, que a seguir se transcreve na íntegra e que entrará em vigor no primeiro dia do mês seguinte à sua publicação na 2.ª série do Diário da República.
+[nome], licenciado em economia e Presidente da Câmara Municipal do Cartaxo: Torna público que, em sessão ordinária realizada no dia 23 de fevereiro de 2017, a Assembleia Municipal do Cartaxo aprovou o regulamento de atribuição e de gestão das habitações sociais em regime de arrendamento apoiado do Município do Cartaxo, que a seguir se transcreve na íntegra e que entrará em vigor no primeiro dia do mês seguinte à sua publicação na 2.ª série do Diário da República.
 
 Para constar se publica o presente edital e outros de igual teor que vão ser afixados nos lugares públicos de estilo e no sítio da internet do Município do Cartaxo em www.cm-cartaxo.pt.
 

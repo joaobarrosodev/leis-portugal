@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Portaria n.º 1842/2000 (2.ª série)
 
-Portaria n.º 1842/2000 (2.ª série). - Por portaria de 8 de Novembro de 2000 e ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, é promovido, por antiguidade, ao posto de tenente-coronel, em conformidade com o previsto na alínea e) do artigo 198.º do mesmo Estatuto, o major de infantaria (756027) João Carlos Nobre Faustino (adido ao quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116.º e 204.º do mencionado Estatuto, a contar de 20 de Julho de 2000, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 125.º do EMGNR, não ocupando vaga nos termos do n.º 11 da alínea c), do artigo 97.º do EMGNR, aplicável por força do disposto na alínea b) do n.º 1 do artigo 9.º, no artigo 11.º, e no n.º 3 do artigo 12.º do [Decreto-Lei n.º 230/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1993-267036), de 26 de Junho, ficando colocado na lista de antiguidade do seu posto e quadro à esquerda do ten.-cor. inf. (756026) José Monteiro Ferreira.
+Portaria n.º 1842/2000 (2.ª série). - Por portaria de 8 de Novembro de 2000 e ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, é promovido, por antiguidade, ao posto de tenente-coronel, em conformidade com o previsto na alínea e) do artigo 198.º do mesmo Estatuto, o major de infantaria ([número]) [nome] (adido ao quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116.º e 204.º do mencionado Estatuto, a contar de 20 de Julho de 2000, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 125.º do EMGNR, não ocupando vaga nos termos do n.º 11 da alínea c), do artigo 97.º do EMGNR, aplicável por força do disposto na alínea b) do n.º 1 do artigo 9.º, no artigo 11.º, e no n.º 3 do artigo 12.º do [Decreto-Lei n.º 230/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1993-267036), de 26 de Junho, ficando colocado na lista de antiguidade do seu posto e quadro à esquerda do ten.-cor. inf. ([número]) [nome].
 
 13 de Novembro de 2000. - O Chefe do Estado-Maior, Carlos Manuel Mourato Nunes, major-general.

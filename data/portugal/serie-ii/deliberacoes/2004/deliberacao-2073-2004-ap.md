@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2073/2004 - AP. - Por deliberação de 16 de Setembro de 2004 do conselho de administração da Administração Regional de Saúde do Alentejo, no uso de competências delegadas:
 
-Teresa Maria Borbinhas Amarais, enfermeira graduada do quadro de pessoal do Hospital de Santa Luzia - autorizada a sua transferência para idêntico lugar da Sub-Região de Saúde de Portalegre do quadro de pessoal do Centro de Saúde de Campo Maior. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do quadro de pessoal do Hospital de Santa Luzia - autorizada a sua transferência para idêntico lugar da Sub-Região de Saúde de Portalegre do quadro de pessoal do Centro de Saúde de Campo Maior. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 11 de Outubro de 2004. - A Coordenadora, Dorinda Maria de Carvalho Gomes Calha.

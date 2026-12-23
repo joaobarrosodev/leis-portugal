@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Para os devidos efeitos, torna-se público que o aviso n.º 7240/2011, de 21 de 
 
 Assim, rectifica-se que onde se lê:
 
-«Diamantino Manuel Casimiro Lopes, encarregado operacional - 1 de Março de 2010»
+«[nome], encarregado operacional - 1 de Março de 2010»
 
 deve-se ler:
 
-«Diamantino Manuel Casemiro Lopes, encarregado operacional - 1 de Março de 2011»
+«[nome], encarregado operacional - 1 de Março de 2011»
 
 23 de Março de 2011. - O Presidente do Conselho de Administração, Francisco Vale Antunes.
 

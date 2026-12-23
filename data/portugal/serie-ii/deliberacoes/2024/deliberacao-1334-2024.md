@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -251,7 +253,7 @@ Consolidação da gestão de modos mistos de recolha nos inquéritos às famíli
 
 No âmbito da produção e divulgação estatística:
 
-Disponibilização de 99,2 % da informação estatística prevista no Plano de Atividades (o INE disponibilizou no total 99,1 % do total das ocorrências previstas; e as EDC 99,4 %), com 98,0 % no calendário previsto ou com antecipação, para o conjunto do INE e EDC. - Disponibilização dos resultados dos Censos 2021, incluindo novas formas de valorização da informação censitária, nomeadamente a disponibilização de indicadores relativos a lugares censitários e a respetiva representação territorial através da aplicação geográfica Geocensos e a disponibilização do Ficheiro de Uso Público dos Censos 2021;
+Disponibilização de 99,2 % da informação estatística prevista no Plano de Atividades (o INE disponibilizou no total 99,1 % do total das ocorrências previstas; e as EDC 99,4 %), com 98,0 % no calendário previsto ou com antecipação, para o conjunto do [nome]. - Disponibilização dos resultados dos Censos 2021, incluindo novas formas de valorização da informação censitária, nomeadamente a disponibilização de indicadores relativos a lugares censitários e a respetiva representação territorial através da aplicação geográfica Geocensos e a disponibilização do Ficheiro de Uso Público dos Censos 2021;
 
 Publicação de três novos estudos no âmbito da coleção "O que nos dizem os Censos", com a realização dos respetivos eventos temáticos: "O que nos dizem os Censos sobre as estruturas familiares"; "O que nos dizem os Censos sobre a habitação"; "O que nos dizem os Censos sobre dinâmicas territoriais";
 
@@ -373,7 +375,7 @@ Informações/Atividades Gerais:
 
 Em 2023, o SREA participou ativamente em três eventos (encontro, colóquio e conferência), permitindo não apenas a apresentação de estatísticas oficiais produzidas pelo SREA, mas também o reforço da importância do SREA para a sociedade, bem como a promoção da literacia estatística;
 
-O SREA deu igualmente o seu apoio na organização do European Volleyball Tournament for Statisticians 2023 (EVS 2023), que teve lugar nos Açores.
+O SREA deu igualmente o seu apoio na organização do European [nome] for Statisticians 2023 (EVS 2023), que teve lugar nos Açores.
 
 Direção Regional de Estatística da Madeira (DREM)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,35 +88,35 @@ Deliberação n.º 1004/2005. - Por deliberação do conselho de administração
 
 Enfermeira-chefe:
 
-Paula Maria Carmo Peixoto Cardoso Fonseca.
+[nome].
 
 Enfermeiro especialista:
 
-Porfírio Silva Santos.
+[nome].
 
 Enfermeiros graduados:
 
-Delfim Urbano Machado Mendonça.
+[nome].
 
-Fernanda Lectícia Rodrigues Sousa.
+[nome].
 
-Filipe Alexandre Marques Alvarilhão.
+[nome].
 
-Graça Maria Cardoso Oliveira Quintas.
+[nome].
 
-Júlia Maria Brito Silva.
+[nome].
 
-Maria Cecília Ferreira Faria Monteiro.
+[nome].
 
-Maria Celeste Rodrigues.
+[nome].
 
-Maria Del Sagrário Sanchez Hernandez.
+[nome].
 
-Maria Helena Oliveira Alves Sá Magalhães.
+[nome].
 
-Maria José Martins Alves.
+[nome].
 
-Maria Manuela Almeida Cunha.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

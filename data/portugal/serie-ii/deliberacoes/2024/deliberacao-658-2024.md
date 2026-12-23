@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:865171135:por
 title: Deliberação n.º 658/2024
 short_title: null
-summary: Delegação de competências na diretora do Centro, Maria da Conceição da Silva Nunes de Matos.
+summary: Delegação de competências na diretora do Centro, [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 658/2024
 
-O Conselho de Administração do CPJ, ao abrigo do disposto na alínea d) do artigo 6.º da secção I do capítulo II do protocolo que criou o centro, homologado pela [Portaria n.º 538/88](https://diariodarepublica.pt/dr/detalhe/portaria/538-1988-377296) de 10 de agosto, delibera delegar na mestre Maria da Conceição da Silva Nunes de Matos, desde o momento da nomeação enquanto Diretora do CPJ, de acordo com o constante no [Despacho n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/despacho/41-2023-205639890), datado de 9 de novembro de 2023, a competência para, no âmbito das atribuições do CPJ, exercer os seguintes poderes:
+O Conselho de Administração do CPJ, ao abrigo do disposto na alínea d) do artigo 6.º da secção I do capítulo II do protocolo que criou o centro, homologado pela [Portaria n.º 538/88](https://diariodarepublica.pt/dr/detalhe/portaria/538-1988-377296) de 10 de agosto, delibera delegar na mestre [nome], desde o momento da nomeação enquanto Diretora do CPJ, de acordo com o constante no [Despacho n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/despacho/41-2023-205639890), datado de 9 de novembro de 2023, a competência para, no âmbito das atribuições do CPJ, exercer os seguintes poderes:
 
 1 - Em matéria de gestão corrente:
 
@@ -228,7 +230,7 @@ e) O cumprimento das instruções/deliberações específicas do Conselho de Adm
 
 5 - A presente delegação de competências é de aplicação imediata, considerando-se ratificados, nos termos do n.º 3 do artigo 164.º do Código do Procedimento Administrativo, os atos praticados pelo delegado, desde 16 de novembro de 2023 até à presente data, que se mostrem em conformidade com os termos da delegação de competências ora efetuada.
 
-6 - É revogada a anterior delegação de competências no Dr. Jorge Manuel Marques Rosado, aprovada pela deliberação do Conselho de Administração na 317.ª reunião, realizada aos vinte e três dias do mês de maio do ano dois mil e vinte e três e publicada como [Deliberação n.º 687/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/687-2023-215139758), no Diário da República, 2.ª série, n.º 128, Parte C, de 4 de julho.
+6 - É revogada a anterior delegação de competências no Dr. [nome], aprovada pela deliberação do Conselho de Administração na 317.ª reunião, realizada aos vinte e três dias do mês de maio do ano dois mil e vinte e três e publicada como [Deliberação n.º 687/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/687-2023-215139758), no Diário da República, 2.ª série, n.º 128, Parte C, de 4 de julho.
 
 8 de abril de 2024. - A Presidente do Conselho de Administração, Dr.ª Ana Cristina Gaspar da Silva Alves.
 

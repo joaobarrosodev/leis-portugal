@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 201/2000 - AP. - Por deliberação do conselho de administração do Instituto Português de Oncologia de Francisco Gentil de 9 de Novembro de 1999, no uso das competências delegadas:
 
-Vítor Daniel Duarte Silva, auxiliar de acção médica, em regime de contrato a termo certo - aplicada, com base num processo disciplinar, a pena disciplinar de despedimento com justa causa, com produção de efeitos após a sua notificação, em 13 de Dezembro de 1999.
+[nome], auxiliar de acção médica, em regime de contrato a termo certo - aplicada, com base num processo disciplinar, a pena disciplinar de despedimento com justa causa, com produção de efeitos após a sua notificação, em 13 de Dezembro de 1999.
 
 30 de Dezembro de 1999. - O Administrador-Delegado, Manuel Andrade.

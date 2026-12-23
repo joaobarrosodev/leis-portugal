@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -215,7 +217,7 @@ m) Cais de acesso à água.
 
 1 - O CANT é destinado ao desenvolvimento de atividades náuticas desportivas, para a formação desportiva de base e atividades de acesso a disciplinas desportivas especializadas, para aperfeiçoamento, treino desportivo, lúdico e turístico.
 
-2 - O CANT situa-se na Rua da Eira n.º 1, no Torrão, e é composto pelas seguintes dependências:
+2 - O CANT situa-se na Rua [morada], no Torrão, e é composto pelas seguintes dependências:
 
 a) Entrada;
 
@@ -325,7 +327,7 @@ c) Cedência das instalações.
 
 ###### Artigo 12.º — Inscrições
 
-1 - Os pedidos de utilização, cedência/locação das instalações dos CNAS são efetuados mediante o preenchimento da ficha de inscrição anexa ao presente regulamento (Anexo I) e devem ser dirigidos por correio eletrónico para centrosnauticos@m-alcacerdosal.pt, ou entregues presencialmente nas instalações do Centro, juntamente com os seguintes elementos:
+1 - Os pedidos de utilização, cedência/locação das instalações dos CNAS são efetuados mediante o preenchimento da ficha de inscrição anexa ao presente regulamento (Anexo I) e devem ser dirigidos por correio eletrónico para [número], ou entregues presencialmente nas instalações do Centro, juntamente com os seguintes elementos:
 
 a) Identificação do requerente, cartão de cidadão ou pessoa coletiva;
 
@@ -687,7 +689,7 @@ Data e assinatura legível
 
 ___
 
-(Após preencher os Anexos I, II e III, enviar para: centrosnauticos@m-alcacerdosal.pt ou entregar presencialmente nas instalações.)
+(Após preencher os Anexos I, II e III, enviar para: [número] ou entregar presencialmente nas instalações.)
 
 ## ANEXO II — Declaração de Consentimento e Autorização para Captação de Imagem, Vídeo e Som para a Reprodução e Conservação pelo Município de Alcácer do Sal
 
@@ -703,7 +705,7 @@ O(A) Titular, ___
 
 (No caso de menor será assinado pelo Titular das Responsabilidades Parentais do menor.)
 
-(Após preencher os Anexos I, II e III, enviar para: centrosnauticos@m-alcacerdosal.pt ou entregar presencialmente nas instalações.)
+(Após preencher os Anexos I, II e III, enviar para: [número] ou entregar presencialmente nas instalações.)
 
 ## ANEXO III — Informações sobre tratamento e direitos dos titulares de dados pessoais
 
@@ -711,7 +713,7 @@ O Município de Alcácer do Sal procede ao tratamento de dados pessoais que lhe 
 
 Em cumprimento da obrigação de transparência, presta as seguintes informações sobre o tratamento dos dados e sobre os direitos dos titulares dos dados:
 
-O responsável pelo tratamento dos dados é o Município de Alcácer do Sal, sito na Praça Pedro Nunes 7580-125 Alcácer do Sal, telefone: 265 610 040, email: geral@m-alcacerdosal.pt.
+O responsável pelo tratamento dos dados é o Município de Alcácer do Sal, sito na Praça Pedro Nunes 7580-125 Alcácer do Sal, telefone: [número], email: geral@m-alcacerdosal.pt.
 
 O Encarregado de Proteção de Dados designado pelo Município pode ser contactado através do email: epd@municipio.pt.
 
@@ -733,6 +735,6 @@ O(A) Titular, ___
 
 (Assinatura conforme documento de identificação, no caso de menor será assinado pelo Titular das Responsabilidades Parentais do menor.)
 
-(Após preencher os Anexos I, II e III, enviar para: centrosnauticos@m-alcacerdosal.pt ou entregar presencialmente nas instalações.)
+(Após preencher os Anexos I, II e III, enviar para: [número] ou entregar presencialmente nas instalações.)
 
 319643638

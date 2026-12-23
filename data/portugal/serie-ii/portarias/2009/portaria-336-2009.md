@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de Oficiais NAV
 
 ALF GRAD TEN, o
 
-TEN TMMEL 132675 K Emanuel da Palma Gonçalves Guerreiro BA11
+TEN TMMEL [número] K [nome] BA11
 
 Conta a antiguidade e efeitos administrativos desde 1 de Outubro de 2006.
 
 Preenche vaga em aberto no respectivo quadro.
 
-É colocado na respectiva lista de antiguidade, imediatamente à direita da TEN/NAV 125821-E Cláudia Viviana Delgado Pereira.
+É colocado na respectiva lista de antiguidade, imediatamente à direita da TEN/NAV [número] [nome].
 
 Mantém o escalão remuneratório em que se encontra.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,13 +170,13 @@ Presidente - Prof. Doutor José Bayolo Pacheco de Amorim, presidente do Institut
 
 Vogais:
 
-Professora-coordenadora Maria do Rosário Mendes Godinho Passos Baeta Neves, professora da Escola Superior de Gestão do Instituto Politécnico de Tomar.
+Professora-coordenadora [nome], professora da Escola Superior de Gestão do Instituto Politécnico de Tomar.
 
-Professora-coordenadora Maria Clara Dias Pinto Ribeiro, professora do Instituto Superior de Contabilidade e Administração do Porto.
+Professora-coordenadora [nome], professora do Instituto Superior de Contabilidade e Administração do Porto.
 
-Professora-adjunta de nomeação definitiva Celsa Maria Carvalho Machado, professora do Instituto Superior de Contabilidade e Administração do Porto.
+Professora-adjunta de nomeação definitiva [nome], professora do Instituto Superior de Contabilidade e Administração do Porto.
 
-Prof. Doutor Sérgio José Ferreira Ribeiro, individualidade de reconhecida competência no domínio profissional da área de economia.
+Prof. [nome], individualidade de reconhecida competência no domínio profissional da área de economia.
 
 11 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda a forma de discriminação.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -550,7 +552,7 @@ b) Alojamento Letivo e de Verão
 
 3 - Ao Setor de Gestão das Residências compete:
 
-a) A coordenação centralizada das Residências Alfredo de Sousa, Fraústo da Silva e do Lumiar;
+a) A coordenação centralizada das Residências [nome], [nome];
 
 b) Promover condições de alojamento que propiciem um ambiente adequado ao estudo, bem-estar e integração no meio social e académico, assegurando o cumprimento do regulamento das residências universitárias;
 

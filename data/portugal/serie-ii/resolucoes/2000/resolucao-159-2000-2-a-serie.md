@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Resolução n.º 159/2000 (2.ª série). - Os membros do conselho de administra�
 
 Assim, ao abrigo do disposto no artigo 5.º do Estatuto dos Gestores Públicos, aprovado pelo Decreto-Lei n.º 464/82, de 9 de Dezembro, e nos termos do disposto na alínea g) do artigo 199.º da Constituição, o Conselho de Ministros, sob proposta do Ministro da Economia, resolve:
 
-1 - Nomear, por urgente conveniência de serviço, presidente do conselho de administração do INPI o licenciado Jaime Serrão Andrez.
+1 - Nomear, por urgente conveniência de serviço, presidente do conselho de administração do INPI o licenciado [nome].
 
-2 - Nomear vogal do conselho de administração do INPI a licenciada Maria Leonor Mendes da Trindade.
+2 - Nomear vogal do conselho de administração do INPI a licenciada [nome].
 
 3 - A presente resolução produz efeitos a partir do primeiro dia útil, após a data da sua aprovação.
 

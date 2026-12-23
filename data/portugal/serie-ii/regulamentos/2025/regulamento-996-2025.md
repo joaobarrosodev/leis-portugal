@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,9 +123,9 @@ Considerando, ainda, o crescente número de candidaturas, que anualmente se regi
 
 Por outro lado, enquadrando e valorizando a diversidade de oferta formativa, que existe na cidade, nas vertentes artísticas da música, do teatro, do cinema e da dança, promovendo a Cultura, contempla, ainda, o presente Regulamento, a atribuição de quatro Bolsas de Mestrado Artístico.
 
-A Bolsa António Rosado, a Bolsa Tiago Rodrigues, a Bolsa de Mestrado em Cinema e a Bolsa de Mestrado em Dança, pretendem distinguir o reconhecido mérito, o elevado potencial artístico e a formação contínua dos jovens munícipes licenciados em música, teatro, cinema ou dança, que optem por prosseguir estudos no ensino superior, grau mestrado, no estrangeiro, nessas vertentes da arte.
+A Bolsa António [nome], a Bolsa Tiago [nome], a Bolsa de Mestrado em Cinema e a Bolsa de Mestrado em Dança, pretendem distinguir o reconhecido mérito, o elevado potencial artístico e a formação contínua dos jovens munícipes licenciados em música, teatro, cinema ou dança, que optem por prosseguir estudos no ensino superior, grau mestrado, no estrangeiro, nessas vertentes da arte.
 
-O nome das Bolsas de Mestrado Artístico, António Rosado e Tiago Rodrigues, distinguem personalidades, com ligação à Amadora e com reconhecido talento e carreiras de sucesso, respetivamente nas áreas da música e do teatro.
+O nome das Bolsas de Mestrado Artístico, [nome], distinguem personalidades, com ligação à Amadora e com reconhecido talento e carreiras de sucesso, respetivamente nas áreas da música e do teatro.
 
 Considerando que o estímulo à formação e capacitação dos jovens facilita a sua integração no mercado de trabalho e que o apoio à cultura promove a coesão social e territorial, com benefícios económicos e na qualidade de vida da população, nos termos do disposto no artigo 99.º do Código do Procedimento Administrativo, prevê-se que os custos que a implementação destas medidas pode comportar para o Município, num valor anual estimado de 241.162,50 €, poderão permitir apoiar um número significativo de munícipes no prosseguimento de estudos no ensino superior, mediante a dotação orçamental anual definida pela Câmara Municipal.
 
@@ -149,7 +151,7 @@ c) Os artigos 98.º e seguintes do Código de Procedimento Administrativo.
 
 2 - Encontram-se excluídas no âmbito do número anterior todas as candidaturas destinadas à obtenção do grau pós-graduação e de doutoramento.
 
-3 - O presente regulamento estabelece, ainda, as normas de atribuição de bolsas de mérito no âmbito da formação do grau de mestre em artes, no estrangeiro, nas vertentes do teatro e cinema, a estudantes residentes no município ou que realizaram a licenciatura na Escola Superior de Teatro e Cinema da Amadora, adiante designadas “Bolsa Tiago Rodrigues” e “Bolsa de Mestrado em Cinema”, na vertente da música, a estudantes residentes no município ou que frequentaram o Polo da Amadora da Escola Artística de Música do Conservatório Nacional ou da Orquestra Geração, em estabelecimentos de ensino na Amadora, adiante designada “Bolsa António Rosado”, e na vertente da dança, a estudantes residentes no município, adiante designada “Bolsa de Mestrado em Dança”.
+3 - O presente regulamento estabelece, ainda, as normas de atribuição de bolsas de mérito no âmbito da formação do grau de mestre em artes, no estrangeiro, nas vertentes do teatro e cinema, a estudantes residentes no município ou que realizaram a licenciatura na Escola Superior de Teatro e Cinema da Amadora, adiante designadas “Bolsa Tiago [nome]” e “Bolsa de Mestrado em Cinema”, na vertente da música, a estudantes residentes no município ou que frequentaram o Polo da Amadora da Escola Artística de Música do Conservatório Nacional ou da Orquestra Geração, em estabelecimentos de ensino na Amadora, adiante designada “Bolsa António [nome]”, e na vertente da dança, a estudantes residentes no município, adiante designada “Bolsa de Mestrado em Dança”.
 
 4 - Encontram-se excluídas, no âmbito do número anterior, todas as candidaturas destinadas à obtenção dos graus licenciatura, pós-graduação e doutoramento.
 
@@ -161,7 +163,7 @@ a) «Bolsa de estudo» uma prestação pecuniária, correspondente a 10 (dez) me
 
 b) «Bolsa de mérito» uma prestação pecuniária, correspondente a 10 (dez) meses, a atribuir a cada candidato para comparticipação dos encargos decorrentes da frequência do ensino superior no valor de 35 % do IAS em vigor no início de cada ano letivo, com o intuito de premiar os alunos que pretendam ingressar no ensino superior, tendo demonstrado aproveitamento de excelência durante o percurso escolar, destacando-se, assim, pelo elevado potencial académico;
 
-c) «Bolsa de Mestrado Artístico» uma prestação pecuniária, no valor de 10.000,00 € (dez mil euros), a atribuir para premiar o mérito e apoiar a prossecução de estudos, designadamente, grau de mestrado, na Europa, nas vertentes artísticas do Teatro, Cinema, Música e Dança, designadas, respetivamente, “Bolsa Tiago Rodrigues”, “Bolsa de Mestrado em Cinema”, “Bolsa António Rosado” e “Bolsa de Mestrado em Dança”;
+c) «Bolsa de Mestrado Artístico» uma prestação pecuniária, no valor de 10.000,00 € (dez mil euros), a atribuir para premiar o mérito e apoiar a prossecução de estudos, designadamente, grau de mestrado, na Europa, nas vertentes artísticas do Teatro, Cinema, Música e Dança, designadas, respetivamente, “Bolsa Tiago [nome]”, “Bolsa de Mestrado em Cinema”, “Bolsa António [nome]” e “Bolsa de Mestrado em Dança”;
 
 d) «Duração normal do ciclo de estudos» o número de anos, semestres ou trimestres letivos em que o curso deve ser realizado pelo estudante, quando frequentado a tempo inteiro e em regime presencial, conforme disposto na alínea d) do artigo 3.º do [Decreto-Lei n.º 42/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2005-606304), de 22 de fevereiro, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho;
 
@@ -229,7 +231,7 @@ j) Entregar toda a documentação solicitada.
 
 3 - Para efeitos do disposto no presente regulamento, o rendimento anual per capita do agregado familiar, determina-se da seguinte forma:
 
-RAF Per capita = Valor do Rendimento Anual de todos os elementos do Agregado Familiar/N.º de pessoas que constituem o Agregado Familiar
+[nome] capita = Valor do Rendimento Anual de todos os elementos do Agregado Familiar/N.º de pessoas que constituem o Agregado Familiar
 
 4 - Para efeitos de atribuição de bolsa de mérito, acresce às condições elencadas no n.º 1, a prova dos seguintes elementos:
 
@@ -283,13 +285,13 @@ k) Declaração de Consentimento Informado, nos termos do Regulamento Geral de P
 
 ### CAPÍTULO III — BOLSAS DE MESTRADO ARTÍSTICO
 
-Bolsa António Rosado, Bolsa Tiago Rodrigues, Bolsa de Mestrado em Cinema e Bolsa de Mestrado em Dança
+Bolsa António [nome], Bolsa Tiago [nome], Bolsa de Mestrado em Cinema e Bolsa de Mestrado em Dança
 
 ###### Artigo 8.º — Natureza e periodicidade da bolsa
 
 1 - O período de candidaturas ao programa de atribuição de bolsas, para cada ano letivo, é definido anualmente pela CMA e divulgado no sítio oficial, no Portal da Educação, e por outros meios e locais, nomeadamente eletrónicos, que venham a ser entendidos pela Câmara Municipal como adequados para o efeito.
 
-2 - São atribuídas anualmente quatro Bolsas de Mestrado Artístico, designadamente, uma “Bolsa António Rosado”, uma “Bolsa Tiago Rodrigues”, uma “Bolsa de Mestrado em Cinema” e uma “Bolsa de Mestrado em Dança”.
+2 - São atribuídas anualmente quatro Bolsas de Mestrado Artístico, designadamente, uma “Bolsa António [nome]”, uma “Bolsa Tiago [nome]”, uma “Bolsa de Mestrado em Cinema” e uma “Bolsa de Mestrado em Dança”.
 
 3 - As bolsas de mestrado artístico assumem a forma de um pagamento anual, o correspondente ao período de duração normal do curso em que se encontre matriculado, não excedendo 24 (vinte e quatro) meses.
 
@@ -321,13 +323,13 @@ g) Apresente a sua situação tributária e contributiva regularizada;
 
 h) Entregue toda a documentação indicada no artigo 10 do presente regulamento.
 
-2 - Para além das condições referidas no número anterior, o candidato à “Bolsa António Rosado” deverá ainda fazer prova de:
+2 - Para além das condições referidas no número anterior, o candidato à “Bolsa António [nome]” deverá ainda fazer prova de:
 
 a) Ter concluído a licenciatura em música em estabelecimento de ensino superior em território nacional;
 
 b) Residir no município da Amadora ou ter frequentado o Polo da Amadora da Escola Artística de Música do Conservatório Nacional ou integrado a Orquestra Geração, em estabelecimentos de ensino na Amadora.
 
-3 - Para além das condições referidas no número anterior, o candidato à “Bolsa Tiago Rodrigues” e à “Bolsa de Mestrado em Cinema” deverá ainda fazer prova de:
+3 - Para além das condições referidas no número anterior, o candidato à “Bolsa Tiago [nome]” e à “Bolsa de Mestrado em Cinema” deverá ainda fazer prova de:
 
 a) Ter realizado licenciatura em Teatro ou Cinema em estabelecimento de ensino superior em território nacional;
 
@@ -353,7 +355,7 @@ d) Declaração de inscrição no Instituto do Emprego e Formação Profissional
 
 e) Declaração de Consentimento nos termos do Regulamento Geral de Proteção de Dados, disponível no sítio da CMA.
 
-2 - A candidatura à “Bolsa António Rosado” deve ainda obrigatoriamente vir instruída com a seguinte documentação:
+2 - A candidatura à “Bolsa António [nome]” deve ainda obrigatoriamente vir instruída com a seguinte documentação:
 
 a) Comprovativo de conclusão de licenciatura em música, com média igual ou superior a 16 (dezasseis) valores;
 
@@ -361,7 +363,7 @@ b) Comprovativo de matrícula em curso de música, grau mestrado, num estabeleci
 
 c) Comprovativo, com antecedência máxima de um mês face à data da candidatura, da domiciliação fiscal ou da frequência do Polo da Amadora da Escola Artística de Música do Conservatório Nacional ou da Orquestra Geração, em estabelecimentos de ensino na Amadora.
 
-3 - A candidatura à “Bolsa Tiago Rodrigues” e à “Bolsa de Mestrado em Cinema” deve ainda obrigatoriamente vir instruída com a seguinte documentação:
+3 - A candidatura à “Bolsa Tiago [nome]” e à “Bolsa de Mestrado em Cinema” deve ainda obrigatoriamente vir instruída com a seguinte documentação:
 
 a) Comprovativo de conclusão de licenciatura, respetivamente, em teatro ou cinema com média igual ou superior a 16 (dezasseis) valores;
 
@@ -453,7 +455,7 @@ c) A não obtenção de aproveitamento escolar, sem prejuízo das situações es
 
 d) A perda, a qualquer título, da qualidade de aluno da instituição de ensino superior e do curso;
 
-e) A mudança de residência para outro concelho, à exceção dos bolseiros à “Bolsa António Rosado” que fizeram prova da frequência do Pólo da Amadora da Escola Artística de Música do Conservatório Nacional ou da Orquestra Geração, em estabelecimentos de ensino na Amadora, e dos bolseiros à “Bolsa Tiago Rodrigues” e à “Bolsa de Mestrado em Cinema” que fizeram prova de ter realizado licenciatura na Escola Superior de Teatro e Cinema do Instituto Politécnico de Lisboa.
+e) A mudança de residência para outro concelho, à exceção dos bolseiros à “Bolsa António [nome]” que fizeram prova da frequência do Pólo da Amadora da Escola Artística de Música do Conservatório Nacional ou da Orquestra Geração, em estabelecimentos de ensino na Amadora, e dos bolseiros à “Bolsa Tiago [nome]” e à “Bolsa de Mestrado em Cinema” que fizeram prova de ter realizado licenciatura na Escola Superior de Teatro e Cinema do Instituto Politécnico de Lisboa.
 
 2 - Nos casos previstos no número anterior ou sempre que se detetem situações irregulares ou fraudulentas na atribuição ou após atribuição de bolsas, o município da Amadora reserva-se o direito de exigir do bolseiro a restituição dos valores pagos ao abrigo do presente regulamento, bem como de adotar os procedimentos administrativos ou judiciais adequados.
 

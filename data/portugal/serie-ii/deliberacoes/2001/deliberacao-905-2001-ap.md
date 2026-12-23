@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 905/2001 - AP. - Por deliberação do conselho de administração de 2 de Abril de 2001:
 
-Dr.ª Maria Leonor Cerqueira Duarte, técnica superior de serviço social de 1.ª classe do quadro deste Hospital - nomeada definitivamente, na sequência de concurso interno de acesso limitado, técnica superior de serviço social principal, com efeito s à data de aceitação.
+Dr.ª [nome], técnica superior de serviço social de 1.ª classe do quadro deste Hospital - nomeada definitivamente, na sequência de concurso interno de acesso limitado, técnica superior de serviço social principal, com efeito s à data de aceitação.
 
 6 de Abril de 2001. - O Chefe de Repartição de Pessoal, Carlos Cabral.

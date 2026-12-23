@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 87/2002
 
-Deliberação n.º 87/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/DOLI/5240, de 19 de Dezembro de 2001, da comissão de avaliação de transferências, relativa ao pedido de transferência da Farmácia Fernandes, sita na Rua Direita, freguesia de Britiande, concelho de Lamego, distrito de Viseu, formulado em 17 de Janeiro de 2001, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, Considerando que:
+Deliberação n.º 87/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/DOLI/5240, de 19 de Dezembro de 2001, da comissão de avaliação de transferências, relativa ao pedido de transferência da [nome], sita na Rua Direita, freguesia de Britiande, concelho de Lamego, distrito de Viseu, formulado em 17 de Janeiro de 2001, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, Considerando que:
 
 Para o local pretendido não existe aberto concurso para instalação de farmácia (n.º 16.º, n.º 1, da citada portaria);
 
@@ -98,6 +100,6 @@ Que não houve qualquer outra candidatura à pretendida transferência;
 
 Que foram ouvidas a ARS e a Câmara Municipal interessadas, tendo o parecer da primeira sido favorável à transferência e a segunda não se pronunciou;
 
-delibera deferir o pedido de transferência da Farmácia Fernandes, para o cruzamento EN 226/Rua de Sá Carneiro, freguesia de Britiande, concelho de Lamego, distrito de Viseu, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+delibera deferir o pedido de transferência da [nome], para o cruzamento EN 226/Rua de Sá Carneiro, freguesia de Britiande, concelho de Lamego, distrito de Viseu, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
 21 de Dezembro de 2001. - O Conselho de Administração: Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

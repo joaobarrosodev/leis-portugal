@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Para além dos factores acima referidos, são tidos em consideração os novos i
 
 Só assim, tratando de uma forma integrada todos os interesses em jogo, a regulamentação do trânsito, a par de deliberação acerca do estacionamento a ser tomada pela Câmara Municipal, poderá servir como instrumento das políticas de melhoria da qualidade de vida das pessoas e da correcta utilização dos equipamentos colectivos do aglomerado urbano.
 
-O esquema viário aqui previsto preconiza um anel materializado pelas Ruas de Luís de Camões e do Marechal Gomes da Costa, ambas com sentidos únicos de circulação, opostos entre si, onde descarregam todas as artérias da sua envolvente.
+O esquema viário aqui previsto preconiza um anel materializado pelas Ruas de Luís de Camões e do [nome], ambas com sentidos únicos de circulação, opostos entre si, onde descarregam todas as artérias da sua envolvente.
 
 Em termos de estacionamento é prevista a introdução do estacionamento de duração limitada, cujos contornos serão definidos em Regulamento próprio, em função da orientação de natureza genérica contida na presente postura. Finalmente, as proibições - absolutas ou em função de determinados períodos horários - do trânsito de veículos pesados, em algumas ruas, vêm acorrer à necessidade de garantir uma maior facilidade do trânsito e o sossego dos residentes.
 

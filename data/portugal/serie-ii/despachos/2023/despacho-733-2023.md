@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -578,7 +580,7 @@ A estrutura flexível dos SMAS de Almada é constituída pelas seguintes unidade
 
 3.2 - Divisão de Tratamento de Águas Residuais da Mutela (DTM)
 
-3.3 - Divisão de Tratamento de Águas Residuais do Portinho da Costa e de Valdeão (DTPV)
+3.3 - Divisão de Tratamento de Águas Residuais do [nome] (DTPV)
 
 3.4 - Laboratório de Águas Residuais (LAR), equiparado a Área
 
@@ -1048,9 +1050,9 @@ i) Colaborar com a Divisão de Gestão de Redes de Drenagem na identificação e
 
 j) Proceder à elaboração dos programas de amostragem para o controlo analítico da eficiência dos diferentes órgãos da ETAR.
 
-3 - São competências da Divisão de Tratamento de Águas Residuais do Portinho da Costa e de Valdeão (DTPV):
+3 - São competências da Divisão de Tratamento de Águas Residuais do [nome] (DTPV):
 
-a) Planear, coordenar e controlar a exploração e manutenção da Estação de Tratamento de Águas Residuais Domésticas e Industriais do Portinho da Costa e de Valdeão;
+a) Planear, coordenar e controlar a exploração e manutenção da Estação de Tratamento de Águas Residuais Domésticas e Industriais do [nome];
 
 b) Definir e concretizar o plano de exploração das ETAR, nomeadamente as atividades de operação, manutenção, controlo analítico, higiene e segurança, aprovado superiormente;
 

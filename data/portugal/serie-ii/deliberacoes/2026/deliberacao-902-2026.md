@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Ao abrigo da competência conferida pelo artigo 43.º/3 alínea b) dos Estatutos
 
 3 - A Tabela de Emolumentos constante no presente Despacho entra em vigor no dia seguinte ao da sua publicação e é aplicável a todos os atos cuja prática seja solicitada nos Serviços Académicos desta escola a partir daquela data.
 
-20 de julho de 2026. - O Conselho de Gestão: Prof. Doutor Hermenegildo Fernandes, diretor - Prof.ª Doutora Catarina Ferrer dias Viegas Taveira, subdiretora - Dr. Ricardo Reis, diretor executivo.
+20 de julho de 2026. - O Conselho de Gestão: Prof. [nome], diretor - Prof.ª [nome] dias [nome], subdiretora - Dr. [nome], diretor executivo.
 
 ## ANEXO
 
@@ -214,7 +216,7 @@ D - Isenções: Sem prejuízo de outros eventuais casos protegidos pela lei, fic
 
 i) A emissão de certificados de aptidão, de matrícula, de inscrições, de frequência ou de exame e de conduta académica destinados exclusivamente para fins de IRS, ADSE, segurança social, prestações familiares, militares, passes sociais e bolsas de estudo;
 
-ii) A creditação de unidades curriculares realizadas ao abrigo de programas de mobilidade patrocinados pela ULisboa (ex: ERASMUS; Almeida Garret.)
+ii) A creditação de unidades curriculares realizadas ao abrigo de programas de mobilidade patrocinados pela ULisboa (ex: ERASMUS; [nome].)
 
 iii) A creditação de unidades curriculares realizadas em plano de estudos da FLUL.
 

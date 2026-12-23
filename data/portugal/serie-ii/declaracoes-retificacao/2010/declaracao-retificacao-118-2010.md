@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -175,19 +177,19 @@ Se, e quando houver lugar à afixação da relação de candidatos admitidos e, 
 
 12 - O júri terá a seguinte composição:
 
-Presidente - Alda Sofia Gaspar Baltar, técnica principal de ortóptica dos Hospitais da Universidade de Coimbra, E. P. E.
+Presidente - [nome], técnica principal de ortóptica dos Hospitais da Universidade de Coimbra, E. P. E.
 
 Vogais efectivos:
 
-Ana Cristina Silva Costa Neves Correia Roxo, técnica principal de ortóptica dos Hospitais da Universidade de Coimbra, E. P. E., que substituirá a presidente nas suas faltas e impedimentos.
+[nome], técnica principal de ortóptica dos Hospitais da Universidade de Coimbra, E. P. E., que substituirá a presidente nas suas faltas e impedimentos.
 
-Elisabete Abrantes Soares de Almeida, técnica de 1.ª classe de ortóptica dos Hospitais da Universidade de Coimbra, E. P. E.
+[nome], técnica de 1.ª classe de ortóptica dos Hospitais da Universidade de Coimbra, E. P. E.
 
 Vogais suplentes:
 
-Mário Alberto Vilela Soares, técnico de 1.ª classe de ortóptica dos Hospitais da Universidade de Coimbra, E. P. E.
+[nome], técnico de 1.ª classe de ortóptica dos Hospitais da Universidade de Coimbra, E. P. E.
 
-Dora Gabriela Moreira Teixeira, técnica de 2.ª classe de ortóptica dos Hospitais da Universidade de Coimbra, E. P. E.
+[nome], técnica de 2.ª classe de ortóptica dos Hospitais da Universidade de Coimbra, E. P. E.
 
 13 - Mantêm-se válidas as candidaturas entretanto apresentadas.
 

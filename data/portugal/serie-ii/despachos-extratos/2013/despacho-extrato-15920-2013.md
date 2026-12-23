@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1889045:por
 title: Despacho (extrato) n.º 15920/2013
 short_title: null
-summary: Determina que o embaixador - pessoal diplomático do Ministério dos Negócios Estrangeiros - João Pedro de Almeida
-  da Silveira Carvalho seja colocado na disponibilidade
+summary: Determina que o embaixador - pessoal diplomático do Ministério dos Negócios Estrangeiros - [nome] seja colocado na
+  disponibilidade
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Despacho (extrato) n.º 15920/2013
 
-Por despacho do Ministro de Estado e dos Negócios Estrangeiros, de 28 de novembro de 2013, nos termos do disposto na alínea a) do n.º 1 do artigo 29.º e na alínea a) do n.º 1 do artigo 30.º do [Decreto-Lei n.º 40-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-a-1998-399178), de 27 de fevereiro, foi determinado que o Embaixador - pessoal diplomático do Ministério dos Negócios Estrangeiros - João Pedro de Almeida da Silveira Carvalho seja colocado na disponibilidade, com efeitos a partir de 19 de dezembro de 2013, por atingir nessa data o limite de idade, conforme o fixado no supracitado artigo.
+Por despacho do Ministro de Estado e dos Negócios Estrangeiros, de 28 de novembro de 2013, nos termos do disposto na alínea a) do n.º 1 do artigo 29.º e na alínea a) do n.º 1 do artigo 30.º do [Decreto-Lei n.º 40-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-a-1998-399178), de 27 de fevereiro, foi determinado que o Embaixador - pessoal diplomático do Ministério dos Negócios Estrangeiros - [nome] seja colocado na disponibilidade, com efeitos a partir de 19 de dezembro de 2013, por atingir nessa data o limite de idade, conforme o fixado no supracitado artigo.
 
 29 de novembro de 2013. - O Diretor do Departamento Geral de Administração, Francisco Vaz Patto.
 

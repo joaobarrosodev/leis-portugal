@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1499318:por
 title: Portaria n.º 630/2010
 short_title: null
-summary: Ingresso no quadro e promoção ao posto de ALF da ALFG ENGAER 131605-C, Sara Filipa Nunes Cordeiro
+summary: Ingresso no quadro e promoção ao posto de ALF da ALFG ENGAER [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Quadro de Oficiais ENGAER
 
 Alferes, o:
 
-ALFG ENGAER 131605 C, Sara Filipa Nunes Cordeiro DEP
+ALFG ENGAER [número] C, [nome]
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2008.
 

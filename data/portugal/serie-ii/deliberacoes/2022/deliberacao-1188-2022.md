@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1188/2022
 
-Nos termos do disposto nos n.os 1 e 3 do artigo 44.º do Código de Procedimento Administrativo aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, dos artigos 10.º e 11.º dos Estatutos da APA, S. A., anexos ao [Decreto-Lei n.º 339/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/339-1998-223017), de 3 de novembro, prosseguindo os princípios da boa administração, da proporcionalidade e da colaboração com os particulares consagrados no aludido Código, o Conselho de Administração da APA - Administração do Porto de Aveiro S. A., em sua reunião de 6 de outubro de 2022, deliberou delegar no Diretor de Gestão de Espaços e Ambiente, Jorge Manuel Mesquita Rua, os seguintes poderes e competências:
+Nos termos do disposto nos n.os 1 e 3 do artigo 44.º do Código de Procedimento Administrativo aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, dos artigos 10.º e 11.º dos Estatutos da APA, S. A., anexos ao [Decreto-Lei n.º 339/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/339-1998-223017), de 3 de novembro, prosseguindo os princípios da boa administração, da proporcionalidade e da colaboração com os particulares consagrados no aludido Código, o Conselho de Administração da APA - Administração do Porto de Aveiro S. A., em sua reunião de 6 de outubro de 2022, deliberou delegar no Diretor de Gestão de Espaços e Ambiente, [nome], os seguintes poderes e competências:
 
 1 - Assinar toda a correspondência relacionada com processos de autorização e licenciamento, bem como, outros processos da Direção de Espaços e Ambiente (DGEA), aí se incluindo a consulta às entidades e a comunicação ou notificação das deliberações do Conselho de Administração aos interessados;
 

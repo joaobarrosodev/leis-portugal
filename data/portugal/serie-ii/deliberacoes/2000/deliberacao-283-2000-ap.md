@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,63 +116,63 @@ Deliberação n.º 283/2000 - AP. - Por deliberação de 1 de Janeiro de 2000 do
 
 Nomeados, definitivamente, na categoria de enfermeiro, grau 1, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos a partir de 1 de Janeiro de 2000, os enfermeiros a seguir identificados:
 
-Nuno Miguel Ventura Oliveira.
+[nome].
 
-Alexandra Isabel Alves Arnaut Sousa.
+[nome].
 
-Ana Bela Marques Ramos Cardoso.
+[nome].
 
-Susana Isabel de Sousa Candeias.
+[nome].
 
-José Emanuel Fonseca Conceição Santos.
+[nome].
 
-Carla Sofia da Costa Valverde Patrício.
+[nome].
 
-Georgina Pereira Sousa.
+[nome].
 
-Sara Elisabete Cavaco Palma.
+[nome].
 
-Zélia Cristina Godinho Torres Candeias.
+[nome].
 
-Luís Miguel Mateus Gonçalves.
+[nome].
 
-Fátima Isabel Neto Correia.
+[nome].
 
-Aida da Conceição Cruz do Carmo.
+[nome].
 
-Ana da Conceição Farinha da Silva Pinho.
+[nome].
 
-Sandra Maria Rodrigues Sousa Costa.
+[nome].
 
-Luísa Maria Fernandes Conchinho.
+[nome].
 
-Marina Alexandra Ribeiro Araújo Bogas.
+[nome].
 
-Isabel Maria Urbano Azevedo.
+[nome].
 
-Sérgio Filipe Pereira Seabra Vieira Marcelo.
+[nome].
 
-Verónica Isabel Campos Jesus.
+[nome].
 
-Helena Cristina Felício de Almeida.
+[nome].
 
-Odete Cristina Carrilho Terrinca.
+[nome].
 
-Ana Isabel Gouveia da Silva.
+[nome].
 
-Maria Cândida Cardoso Rocha.
+[nome].
 
-Ana Sofia Vicente Leite Marques.
+[nome].
 
-Cátia Cristina Sobral Carreira.
+[nome].
 
-Márisol Rodrigues Nunes Louro.
+[nome].
 
-Rute Leonor Robalo Silva Rego.
+[nome].
 
-Dina Cândida Estevens Cavaco Ramos.
+[nome].
 
-Alexandra Virgínia Marques Resende.
+[nome].
 
 As nomeações efectuaram-se ao abrigo do preceituado no n.º 4 do artigo 3.º do [Decreto-Lei n.º 195/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1997-142112), de 31 de Julho, Decretos-Leis n.os [353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, [437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, [81-A/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-a-1996-485381), de 21 de Junho, e [103-A/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-a-1997-447969), de 28 de Abril.
 

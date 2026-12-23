@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Consulta pública ao Projeto de Regulamento de Mercado de Espinheiro
 
 Lina Maria Davide Silva Louro, Presidente da Junta de Freguesia da União das Freguesias de Malhou, Louriceira e Espinheiro, torna público para efeitos do disposto na alínea h) do n.º 1, do artigo 16.º do anexo da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, conjugado com o disposto no artigo 101.º do Código de Procedimento Administrativo, aprovado pelo anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, foi deliberado submeter a consulta pública o projeto de Regulamento de Mercado de Espinheiro, na sequência da reunião do Órgão Executivo de 30 de outubro de 2020.
 
-O projeto em causa poderá ser consultado de seguida, encontra-se afixado em local público e visível nas instalações da Freguesia (Rua Padre Reis, n.º 70, 2380-537 Malhou; Rua do Adro 2380-420 Louriceira; Rua 23 de março, n.º 590, 2380-308 Espinheiro). Os interessados podem apresentar eventuais sugestões, as quais deverão ser formuladas por escrito e dirigidas à Senhora Presidente da Junta de Freguesia, para a, Rua Padre Reis, n.º 70, 2380-537 Malhou; Rua do Adro 2380-420 Louriceira; Rua 23 de março, n.º 590, 2380-308 Espinheiro, ou para o endereço eletrónico (geral@jf-malhou-louriceira-espinheiro.pt), no prazo acima fixado.
+O projeto em causa poderá ser consultado de seguida, encontra-se afixado em local público e visível nas instalações da Freguesia (Rua Padre Reis, n.º 70, 2380-537 Malhou; Rua do Adro 2380-420 Louriceira; Rua 23 de março, n.º 590, 2380-308 Espinheiro). Os interessados podem apresentar eventuais sugestões, as quais deverão ser formuladas por escrito e dirigidas à Senhora Presidente da Junta de Freguesia, para a, Rua [morada], [morada] Malhou; Rua [morada] Louriceira; Rua 23 de março, n.º 590, [morada] Espinheiro, ou para o endereço eletrónico (geral@jf-malhou-louriceira-espinheiro.pt), no prazo acima fixado.
 
 11 de fevereiro de 2021. - A Presidente da Junta de Freguesia, Lina Maria Davide Silva Louro.
 

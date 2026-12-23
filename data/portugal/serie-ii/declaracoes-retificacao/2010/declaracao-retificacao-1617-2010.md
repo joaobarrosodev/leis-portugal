@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 1617/2010
 
-Através do despacho n.º 11 637/2010, foi publicada no Diário da República, 2.ª série, n.º 138, de 19 de Julho de 2010, a nomeação do licenciado Pedro Miguel Guerreiro de Oliveira para exercer funções de director-adjunto do Departamento das Contas Nacionais.
+Através do despacho n.º 11 637/2010, foi publicada no Diário da República, 2.ª série, n.º 138, de 19 de Julho de 2010, a nomeação do licenciado [nome] para exercer funções de director-adjunto do Departamento das Contas Nacionais.
 
 Contudo, constata-se que não foi mencionada a autorização para o nomeado optar pela retribuição da categoria de origem, pelo que no referido despacho acrescenta-se o seguinte texto:
 

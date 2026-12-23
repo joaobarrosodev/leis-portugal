@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Portaria n.º 434/2012
 
-Em 1542, quase meio século após o decreto manuelino de expulsão dos judeus de Portugal, a sinagoga abandonada da antiga judiaria de Tavira foi convertida em igreja e entregue aos Eremitas Descalços de Santo Agostinho. As obras de construção de um novo templo e do edifício conventual começariam em 1569, resultando num dos edifícios urbanisticamente mais importantes da cidade antiga, não apenas pela implantação destacada acima da muralha do Alto de Santa Maria, a colina genética de Tavira, mas igualmente pela grandiosidade da sua fachada barroca, voltada para o largo principal do centro histórico.
+Em 1542, quase meio século após o decreto manuelino de expulsão dos judeus de Portugal, a sinagoga abandonada da antiga judiaria de Tavira foi convertida em igreja e entregue aos [nome]. As obras de construção de um novo templo e do edifício conventual começariam em 1569, resultando num dos edifícios urbanisticamente mais importantes da cidade antiga, não apenas pela implantação destacada acima da muralha do Alto de Santa Maria, a colina genética de Tavira, mas igualmente pela grandiosidade da sua fachada barroca, voltada para o largo principal do centro histórico.
 
-Da construção original quinhentista resta o claustro e a estrutura do templo, que as obras posteriores não adulteraram por completo. Já as alas do dormitório foram integralmente remodeladas numa campanha setecentista conduzida pelo arquiteto algarvio Diogo Tavares, figura marcante da arquitetura barroca na província, de cuja intervenção resultaram a escadaria monumental e a porta de acesso à hospedaria, bem como a fachada do convento. Esta é organizada simetricamente e definida em dois registos emoldurados por poderosos torreões retangulares e rasgados por janelões de ampla molduração barroca, oferecendo à cidade uma composição harmónica mas de elevado impacto cenográfico, que contrasta com a sobriedade da frontaria da igreja.
+Da construção original quinhentista resta o claustro e a estrutura do templo, que as obras posteriores não adulteraram por completo. Já as alas do dormitório foram integralmente remodeladas numa campanha setecentista conduzida pelo arquiteto algarvio [nome], figura marcante da arquitetura barroca na província, de cuja intervenção resultaram a escadaria monumental e a porta de acesso à hospedaria, bem como a fachada do convento. Esta é organizada simetricamente e definida em dois registos emoldurados por poderosos torreões retangulares e rasgados por janelões de ampla molduração barroca, oferecendo à cidade uma composição harmónica mas de elevado impacto cenográfico, que contrasta com a sobriedade da frontaria da igreja.
 
 A classificação do Convento de Nossa Senhora da Graça reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: interesse do bem como testemunho religioso e testemunho notável de vivências históricas, valor estético e valor técnico, e conceção arquitetónica e urbanística.
 

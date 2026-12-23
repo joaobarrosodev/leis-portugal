@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 954/2003 - AP
 
-Deliberação n.º 954/2003 - AP. - Por deliberação do conselho de administração de 10 de Julho de 2003, foi designado o Dr. Silvano Coelho da Costa Monteiro, administrador hospitalar, para substituição da Dr.ª Paula Alexandra Costa Português Santos, administradora-delegada, durante a sua ausência no período de 14 a 25 de Julho de 2003, ficando assim ratificados todos os seus actos naquele período.
+Deliberação n.º 954/2003 - AP. - Por deliberação do conselho de administração de 10 de Julho de 2003, foi designado o Dr. [nome], administrador hospitalar, para substituição da Dr.ª [nome], administradora-delegada, durante a sua ausência no período de 14 a 25 de Julho de 2003, ficando assim ratificados todos os seus actos naquele período.
 
 10 de Julho de 2003. - O Presidente, Fernando Jorge Carvalho Melo.

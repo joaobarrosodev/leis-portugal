@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Entre:
 
 1.º Município de Baião, pessoa colectiva n.º 506 854 299, representado pela Doutora Emília dos Anjos Pereira da Silva, na qualidade de presidente da Câmara Municipal de Baião, com poderes para o acto, e adiante abreviadamente designada por primeiro outorgante;
 
-2.º Associação Desportiva de Baião, pessoa colectiva n.º 501131663, com sede em Pranhô, Freguesia de Campelo, 4640 Baião, neste acto representada por Inácio José da Costa Silva, na qualidade de presidente da Direcção, adiante abreviadamente designado por segundo outorgante.
+2.º Associação Desportiva de Baião, pessoa colectiva n.º 501131663, com sede em Pranhô, Freguesia de Campelo, 4640 Baião, neste acto representada por [nome], na qualidade de presidente da Direcção, adiante abreviadamente designado por segundo outorgante.
 
 Considerando que:
 
@@ -290,19 +292,19 @@ A camada estabilizadora construir-se-á com o declive adequado, sendo a sua comp
 
 Finalmente a base receberá a aprovação da empresa instaladora da relva. Para isso submeter-se-á a mesma aos ensaios adequados de planimetria e estabilidade in situ.
 
-O terreno de jogo limitar-se-á em todo o seu perímetro através de caleiras meias canas com protecção superior, em betão polímero tipo NW 100-I.S. da Aço Sport e respectivas caixas sumidouras do mesmo modelo, que ligar-se-ão a colector profundo a construir paralelamente às caleiras, de acordo com as plantas do projecto, que por sua vez farão a descarga das águas pluviais no colector de ligação à rede geral de águas. Serão previstos os procedimentos construtivos que permitam o aproveitamento das águas pluviais para o sistema de rega automática.
+O terreno de jogo limitar-se-á em todo o seu perímetro através de caleiras meias canas com protecção superior, em betão polímero tipo NW 100-I.[nome] e respectivas caixas sumidouras do mesmo modelo, que ligar-se-ão a colector profundo a construir paralelamente às caleiras, de acordo com as plantas do projecto, que por sua vez farão a descarga das águas pluviais no colector de ligação à rede geral de águas. Serão previstos os procedimentos construtivos que permitam o aproveitamento das águas pluviais para o sistema de rega automática.
 
-Previamente ao trabalho da construção da base e simultaneamente com os trabalhos de caleiras, dever-se-ão construir as tubagens e ligações do sistema de rega, de forma a se adaptar esta ao projecto de rega. O sistema de rega será de acordo com o projecto que se anexa e deverá salvaguardar pluviosidade em 100% da área de jogo, através de aspersores do tipo Rain Bird.
+Previamente ao trabalho da construção da base e simultaneamente com os trabalhos de caleiras, dever-se-ão construir as tubagens e ligações do sistema de rega, de forma a se adaptar esta ao projecto de rega. O sistema de rega será de acordo com o projecto que se anexa e deverá salvaguardar pluviosidade em 100% da área de jogo, através de aspersores do tipo [nome].
 
 Os candidatos terão de apresentar na memória descritiva dos seus trabalhos as metodologias que garantam a estabilidade mecânica das envolventes dos aspersores para salvaguardar a segurança dos atletas e o bom funcionamento futuro do sistema. Após a aprovação dos níveis de planimetria, coesão mecânica e estabilidade mecânica da base do pavimento desportivo, pela fiscalização, iniciar-se-á a fase de colocação da relva artificial a seguir caracterizada, através de recursos humanos especializados (Solicita-se a apresentação de listas de obras similares), terminando-se os trabalhos com a colocação do par de balizas de futebol em alumínio, com estrutura traseira incluída, para melhor estabilidade da mesma e a fixação de quatro bandeirolas de canto com sistema de mola tipo instalsport.
 
 4 - Relva artificial
 
-A relva artificial será do tipo DD Soccer Grass TD New Generation.
+A relva artificial será do tipo [nome].
 
 Descrição e características a salvaguarda:
 
-Relva sintética tipo DD Soccer Grass TD System, com as seguintes características:
+Relva sintética tipo [nome], com as seguintes características:
 
 Composição: 100% fibra de polipropileno com copolímero de bloqueio, extrusionada de alto calibre (maior ou igual a 120 microns) resistente aos raios ultra violetas, para garantir utilização massiva, sem que haja desfiamento das fibras e por consequência perdas de alteração mecânica das mesmas durante o seu tempo de vida;
 

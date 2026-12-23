@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1132665:por
 title: Portaria n.º 947/2010
 short_title: null
-summary: Ingresso no QP e promoção a alferes do Ten RC aluno NIM 05282299, Sérgio Nunes
+summary: Ingresso no QP e promoção a alferes do Ten RC aluno NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por portaria de 07 de Outubro de 2010 de SExa o general Chefe do Estado-Maior do Exército ingressou no Quadro Permanente da Arma de cavalaria e foi promovido ao posto de ALFERES, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, o seguinte militar:
 
-Tenente RC aluno 05282299 Sérgio Godinho Brandão Nunes 14,29
+Tenente RC aluno [número] [nome] 14,29
 
 Este oficial conta a antiguidade no novo posto desde 01 de Outubro de 2010, data a partir da qual lhe é devido o respectivo vencimento, ficando integrado na primeira posição da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 

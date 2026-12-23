@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,71 +102,71 @@ Considerando que está em curso o processo de implementação do novo quadro est
 
 O Conselho de Gestão, em reunião de 27 de Outubro de 2009, deliberou delegar nos seguintes Directores dos Centros de Investigação:
 
-Doutor José Bernardo Rodrigues Brilha - Núcleo de Ciências da Terra;
+Doutor [nome] - Núcleo de Ciências da Terra;
 
-Doutora Cândida Manuel Ribeiro Simões Lucas - Centro de Biologia Molecular e Ambiental;
+Doutora [nome] - Centro de Biologia Molecular e Ambiental;
 
-Doutora Maria Fernanda Jesus Rego Paiva Proença - Centro de Química;
+Doutora [nome] - Centro de Química;
 
-Doutora Maria Paula Beirão Oliveira Marques Smith - Centro de Matemática;
+Doutora [nome] - Centro de Matemática;
 
-Doutor Senen Lanceros Mendez - Centro de Física;
+Doutor [nome] - Centro de Física;
 
-Doutor Carlos Augusto Alves Leal Gomes - Núcleo de Investigação Geológica, Ordenamento e Valorização de Recursos;
+Doutor [nome] - Núcleo de Investigação Geológica, Ordenamento e Valorização de Recursos;
 
-Doutor António Augusto Sousa Miranda - Centro de Tecnologias Mecânicas e de Materiais;
+Doutor [nome] - Centro de Tecnologias Mecânicas e de Materiais;
 
-Doutor Fernando Baptista Nunes Ferreira - Centro de Ciência e Tecnologia Têxtil;
+Doutor [nome] - Centro de Ciência e Tecnologia Têxtil;
 
-Doutor Henrique Manuel Dinis Santos - Centro Algoritmi;
+Doutor [nome] - Centro Algoritmi;
 
-Doutor António Maria Vieira Paisana - Centro Interdisciplinar em Tecnologias da Produção e Energia;
+Doutor [nome] - Centro Interdisciplinar em Tecnologias da Produção e Energia;
 
-Doutor Manuel José Magalhães Gomes Mota - Centro de Engenharia Biológica;
+Doutor [nome] - Centro de Engenharia Biológica;
 
-Doutor Paulo António Alves Pereira - Centro de Território, Ambiente e Construção;
+Doutor [nome] - Centro de Território, Ambiente e Construção;
 
-Doutor Paulo José Brandão Barbosa Lourenço - Instituto para a Sustentabilidade e Inovação em Estruturas de Engenharia;
+Doutor [nome] - Instituto para a Sustentabilidade e Inovação em Estruturas de Engenharia;
 
-Doutor Rui Carlos Mendes Oliveira - Centro de Ciências e Tecnologias de Computação;
+Doutor [nome] - Centro de Ciências e Tecnologias de Computação;
 
-Doutor Rui Luís Gonçalves Reis - Biomaterials, Biodegradables and Biomimetics Research Group;
+Doutor [nome] - Biomaterials, Biodegradables and Biomimetics Research Group;
 
-Doutor José António Colaço Gomes Covas - Instituto de Polímeros e Compósitos;
+Doutor [nome] - Instituto de Polímeros e Compósitos;
 
-Doutor Paulo Manuel Pinto Pereira Almeida Machado - Centro de Investigação em Psicologia;
+Doutor [nome] - Centro de Investigação em Psicologia;
 
-Doutor José Augusto Brito Pacheco - Centro de Investigação em Educação;
+Doutor [nome] - Centro de Investigação em Educação;
 
-Doutora Ana Gabriela Vilela Pereira Macedo - Centro de Estudos Humanísticos;
+Doutora [nome] - Centro de Estudos Humanísticos;
 
-Doutor Manuel Carlos Ferreira Silva - Centro de Investigação em Ciências Sociais;
+Doutor [nome] - Centro de Investigação em Ciências Sociais;
 
-Doutor Manuel Joaquim Silva Pinto - Centro de Estudos em Comunicação e Sociedade;
+Doutor [nome] - Centro de Estudos em Comunicação e Sociedade;
 
-Doutora Ana Maria Tomás Almeida - Centro de Estudos da Criança;
+Doutora [nome] - Centro de Estudos da Criança;
 
-Doutora Maria Graça Ferreira Simões Carvalho - Centro de Investigação em Promoção da Literacia e Bem Estar da Criança;
+Doutora [nome] - Centro de Investigação em Promoção da Literacia e Bem Estar da Criança;
 
-Doutor João Manuel Formosinho Sanches Simões - Centro de Investigação em Formação de Profissionais de Educação da Criança;
+Doutor [nome] - Centro de Investigação em Formação de Profissionais de Educação da Criança;
 
-Doutor Carlos José Cabral Cardoso - Núcleo de Estudos em Gestão;
+Doutor [nome] - Núcleo de Estudos em Gestão;
 
-Doutora Anabela Botelho Veloso - Núcleo de Investigação em Microeconomia Aplicada;
+Doutora [nome] - Núcleo de Investigação em Microeconomia Aplicada;
 
-Doutor Francisco José Alves Coelho Veiga - Núcleo de Investigação em Políticas Económicas;
+Doutor [nome] - Núcleo de Investigação em Políticas Económicas;
 
-Doutora Laura Cristina Ferreira Pereira - Núcleo de Investigação em Ciência Política e Relações Internacionais;
+Doutora [nome] - Núcleo de Investigação em Ciência Política e Relações Internacionais;
 
-Doutora Maria Cristina Guimarães Almeida Moreira - Núcleo de Investigação em Economia Europeia, Internacional e Industrial;
+Doutora [nome] - Núcleo de Investigação em Economia Europeia, Internacional e Industrial;
 
 Doutora Minoo Farhengmehr - Núcleo de Investigação em Marketing e Estratégia;
 
-Doutora Sílvia Maria Vale Mendes Camões - Núcleo de Estudos em Administração e Políticas Públicas;
+Doutora [nome] - Núcleo de Estudos em Administração e Políticas Públicas;
 
-Doutor Pedro Carlos Silva Bacelar Vasconcelos - Centro de Estudos de Direito;
+Doutor [nome] - Centro de Estudos de Direito;
 
-Doutora Maria Cecília Lemos Pinto Estrela Leão - Instituto de Investigação em Ciências da Vida e Saúde,
+Doutora [nome] - Instituto de Investigação em Ciências da Vida e Saúde,
 
 a competência para a prática dos seguintes actos:
 

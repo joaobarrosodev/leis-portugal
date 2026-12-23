@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -895,11 +897,11 @@ Nível de Desempenho A - Dimensão Técnico-Científica
 |  |  |  | Arguente em júri de provas de Agregação | Por participação | 8 |
 |  |  |  | Arguente em júri de provas de Doutoramento | Por participação | 7,5 |
 |  |  |  | Vogal em júri de provas de Doutoramento | Por participação | 5 |
-|  | CI | Membro Centro Investigação | Coordenação/Cocoordenação de UCID IPS avaliado como Bom pela AI2 | Por mês | 1 |
+|  | CI | Membro Centro Investigação | Coordenação/[nome] avaliado como Bom pela AI2 | Por mês | 1 |
 |  |  |  | Coordenação/Cocoordenação de UCID avaliado como Bom pela AI2 | Por mês | 0,33 |
-|  |  |  | Coordenação/Cocoordenação de UCID IPS avaliado como Muito Bom pela AI2 | Por mês | 1,10 |
+|  |  |  | Coordenação/[nome] avaliado como Muito Bom pela AI2 | Por mês | 1,10 |
 |  |  |  | Coordenação/Cocoordenação de UCID avaliado como Muito Bom pela AI2 | Por mês | 0,67 |
-|  |  |  | Coordenação/Cocoordenação de UCID IPS avaliado como Excelente pela AI2 | Por mês | 1,20 |
+|  |  |  | Coordenação/[nome] avaliado como Excelente pela AI2 | Por mês | 1,20 |
 |  |  |  | Coordenação/Cocoordenação de UCID avaliado como Excelente pela AI2 | Por mês | 1 |
 |  |  |  | Membro integrado UCID IPS avaliado como Bom pela AI2 | Por mês | 0,5 |
 |  |  |  | Membro integrado UCID avaliado como Bom pela AI2 | Por mês | 0,17 |

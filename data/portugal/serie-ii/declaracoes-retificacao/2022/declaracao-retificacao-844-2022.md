@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ Onde se lê «6 - Opções, ramos, áreas de especialização, especialidades ou
 
 No quadro n.º 2 do anexo, na coluna «Unidade curricular (1)», onde se lê «Análise Matemática» deve ler-se «Análise Matemática I».
 
-22 de setembro de 2022. - A Representante Legal da ENSILIS - Educação e Formação, Unipessoal, Lda., Filipa Pissarra.
+22 de setembro de 2022. - A Representante Legal da ENSILIS - Educação e Formação, Unipessoal, Lda., [nome].
 
 315714862

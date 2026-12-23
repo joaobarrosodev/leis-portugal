@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1388822:por
 title: Deliberação n.º 172/2011
 short_title: null
-summary: Equiparação a bolseiro concedida à procuradora-adjunta licenciada Ana Catarina Mota Fernandes
+summary: Equiparação a bolseiro concedida à procuradora-adjunta licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 172/2011
 
-Por deliberação do Conselho Superior do Ministério Público, em sua sessão de 13 de Dezembro de 2010, foi autorizada a equiparação a bolseiro no País, com vista à realização de doutoramento, em Ciências Forenses, com o título «Violência Doméstica, Maus Tratos e Multiculturalismo na Europa» à procuradora-adjunta Licenciada Ana Catarina Mota Fernandes.
+Por deliberação do Conselho Superior do Ministério Público, em sua sessão de 13 de Dezembro de 2010, foi autorizada a equiparação a bolseiro no País, com vista à realização de doutoramento, em Ciências Forenses, com o título «Violência Doméstica, Maus Tratos e Multiculturalismo na Europa» à procuradora-adjunta Licenciada [nome].
 
 4 de Janeiro de 2011. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.
 

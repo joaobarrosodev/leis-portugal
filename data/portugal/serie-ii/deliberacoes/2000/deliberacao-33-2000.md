@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 33/2000. - Por deliberação de 30 de Novembro de 1999 do conselho directivo deste Centro Regional:
 
-Maria do Rosário Carvalho Santos Tavares Faustino - nomeada, após concurso, definitivamente e por urgente conveniência de serviço, para ocupar o lugar a extinguir quando vagar na categoria de educadora de infância, escalão 1, índice 108, do quadro de pessoal deste Centro Regional, com efeitos reportados a 1 de Março de 1996, data do início do período probatório, do qual fica dispensada. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, após concurso, definitivamente e por urgente conveniência de serviço, para ocupar o lugar a extinguir quando vagar na categoria de educadora de infância, escalão 1, índice 108, do quadro de pessoal deste Centro Regional, com efeitos reportados a 1 de Março de 1996, data do início do período probatório, do qual fica dispensada. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 2 de Dezembro de 1999. - Pelo Conselho Directivo, a Directora de Serviços de Gestão de Pessoal, Zélia Brito.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,9 +74,8 @@ subjects:
 relationships:
 - type: amends
   target: pt:numero:resolucao-assembleia-republica:40-B/2020
-  label: Declara que Ana Paula Pinto Ferreira Lourenço renunciou, com efeitos a partir de 15 de agosto de 2025, ao mandato
-    publicitado pela Resolução da Assembleia da República n.º 40-B/2020, de 14 de julho, Diário da República n.º 135/2020,
-    1º Suplemento, Série I
+  label: Declara que [nome] renunciou, com efeitos a partir de 15 de agosto de 2025, ao mandato publicitado pela Resolução
+    da Assembleia da República n.º 40-B/2020, de 14 de julho, Diário da República n.º 135/2020, 1º Suplemento, Série I
   source: null
   date: '2020-07-14'
 - type: cites
@@ -97,7 +98,7 @@ validation:
 
 # Declaração n.º 132/2025/2
 
-Declara-se para efeitos do disposto no n.º 2 do artigo 6.º da [Lei n.º 43/2004](https://diariodarepublica.pt/dr/detalhe/lei/43-2004-480712), de 18 de agosto, na sua redação atual, que Ana Paula Pinto Ferreira Lourenço renunciou ao mandato de vogal da Comissão Nacional de Proteção de Dados, com efeitos a partir de 15 de agosto de 2025.
+Declara-se para efeitos do disposto no n.º 2 do artigo 6.º da [Lei n.º 43/2004](https://diariodarepublica.pt/dr/detalhe/lei/43-2004-480712), de 18 de agosto, na sua redação atual, que [nome] renunciou ao mandato de vogal da Comissão Nacional de Proteção de Dados, com efeitos a partir de 15 de agosto de 2025.
 
 21 de agosto de 2025. - A Presidente da Comissão Nacional de Proteção de Dados, Paula Meira Lourenço.
 

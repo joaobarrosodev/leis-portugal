@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 1 - Delegar nos Ministros dos Negócios Estrangeiros e das Comunidades Portuguesas e do Ambiente e do Ordenamento do Território a supervisão e a coordenação, a nível governamental, dos trabalhos de concepção, preparação, organização e execução da representação nacional na Exposição Internacional de Aichi - Expo Aichi 2005.
 
-2 - Nomear o Dr. Camilo Martins de Oliveira comissário-geral de Portugal para a Exposição Internacional de Aichi - Expo Aichi 2005.
+2 - Nomear o Dr. [nome] comissário-geral de Portugal para a Exposição Internacional de Aichi - Expo Aichi 2005.
 
 3 - Incumbir o comissário-geral de Portugal para a Exposição Internacional de Aichi - Expo Aichi 2005 - de submeter à homologação dos Ministros dos Negócios Estrangeiros e das Comunidades Portuguesas e do Ambiente e do Ordenamento do Território até 7 de Outubro de 2004 uma proposta de modelo institucional e de programa de actividades para a participação portuguesa naquele evento.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,6 +114,6 @@ c) ...
 
 d) ...
 
-e) Venda do livro Rastos de Água, Fonte de Vida, de Carlos Miravent - Euro 3,33.
+e) Venda do livro Rastos de Água, Fonte de Vida, de [nome] - Euro 3,33.
 
 25 de Janeiro de 2006. - A Presidente da Câmara, Maria Irene da Conceição Barata Joaquim.

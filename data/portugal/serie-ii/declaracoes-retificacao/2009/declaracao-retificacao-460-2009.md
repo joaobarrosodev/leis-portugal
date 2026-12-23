@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 460/2009
 
-No Diário da República, 2.ª serie n. 19, de 28 de Janeiro do corrente ano, foi publicado com inexactidão o aviso n.º 2558/2009, referente à nomeação definitiva de Ana Maria Abrantes Elias; Ana Maria Quelhas Silvestre e José António Lanzinha Neves 1.º, 2.º e 3.º classificados no concurso oportunamente realizado.
+No Diário da República, 2.ª serie n. 19, de 28 de Janeiro do corrente ano, foi publicado com inexactidão o aviso n.º 2558/2009, referente à nomeação definitiva de [nome]; [nome] 1.º, 2.º e 3.º classificados no concurso oportunamente realizado.
 
 Assim, rectifica-se que onde se lê "nomeio definitivamente para os lugares da categoria de Assistente Administrativo" deve ler-se «nomeio definitivamente para os lugares da categoria de Assistente Administrativo Principal.
 

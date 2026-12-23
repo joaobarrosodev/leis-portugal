@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Edital n.º 5/2001 (2.ª série) - AP
 
-Edital n.º 5/2001 (2.ª série) - AP. - Regulamento Municipal de Loteamentos e Obras de Urbanização. - Dr. António Carlos Ferreira Rodrigues Figueiredo, vogal da Comissão Administrativa da Câmara Municipal de São Pedro do Sul:
+Edital n.º 5/2001 (2.ª série) - AP. - Regulamento Municipal de Loteamentos e Obras de Urbanização. - Dr. [nome], vogal da Comissão Administrativa da Câmara Municipal de São Pedro do Sul:
 
 Faz público que, em cumprimento da deliberação da Comissão Administrativa da Câmara Municipal de São Pedro do Sul, tomada em 19 de Setembro de 2000 e do disposto no artigo 68.º-B do [Decreto-Lei n.º 448/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1991-308715), de 28 de Dezembro, na sua actual redacção, se encontra aberto inquérito público, pelo prazo de 30 dias, a contar da publicação do presente edital no Diário da República sobre o Regulamento Municipal de Loteamento e Obras de Urbanização do Concelho de São Pedro do Sul.
 

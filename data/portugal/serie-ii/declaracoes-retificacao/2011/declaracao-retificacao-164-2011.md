@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Declaração de rectificação n.º 164/2011
 
-O Dr. João Joaquim Saraiva Ribeiro, licenciado em Direito, na qualidade de presidente da Câmara Municipal de Tabuaço, torna público que o aviso n.º 27331/2010, publicado no Diário da República, 2.ª série, n.º 249, de 27 de Dezembro de 2010, referente à abertura do procedimento concursal para técnico superior - sociologia - foi publicado com inexactidão.
+O Dr. [nome], licenciado em Direito, na qualidade de presidente da Câmara Municipal de Tabuaço, torna público que o aviso n.º 27331/2010, publicado no Diário da República, 2.ª série, n.º 249, de 27 de Dezembro de 2010, referente à abertura do procedimento concursal para técnico superior - sociologia - foi publicado com inexactidão.
 
 Assim, na composição do júri da referência A, onde se lê:
 
-«Vogais efectivos: Dr.ª Marta Cristina Oliveira Rodrigues, Licenciada em Sociologia e Directora do Centro de Emprego de Viseu, que substituirá o presidente nas suas faltas ou impedimentos.»
+«Vogais efectivos: Dr.ª [nome], Licenciada em Sociologia e Directora do Centro de Emprego de Viseu, que substituirá o presidente nas suas faltas ou impedimentos.»
 
 deve ler-se:
 
-«Vogais efectivos: Dr.ª Marta Cristina Oliveira Rodrigues, licenciada em Sociologia e directora do Centro de Emprego de Viseu, que substituirá o presidente nas suas faltas ou impedimentos, e Dr.ª Ana Maria Alves Figueiredo Oliveira da Silva, técnica superior da Câmara Municipal de Tabuaço.»
+«Vogais efectivos: Dr.ª [nome], licenciada em Sociologia e directora do Centro de Emprego de Viseu, que substituirá o presidente nas suas faltas ou impedimentos, e Dr.ª [nome], técnica superior da Câmara Municipal de Tabuaço.»
 
 27 de Dezembro de 2010. - O Presidente da Câmara, José Joaquim Saraiva Ribeiro.
 

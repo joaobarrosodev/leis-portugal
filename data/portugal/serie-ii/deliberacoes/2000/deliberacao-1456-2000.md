@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1456/2000
 
-Deliberação n.º 1456/2000. - 1 - Ao abrigo do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, a comissão directiva do INOFOR subdelega na vice-presidente da comissão directiva do Instituto Para a Inovação na Formação, Maria dos Anjos Santos Almeida, sem prejuízo do poder de avocação, a competência específica para decidir sobre a acreditação de entidades, nos termos do n.º 1 do n.º 10.º da [Portaria n.º 782/97](https://diariodarepublica.pt/dr/detalhe/portaria/782-1997-197297), de 29 de Agosto, que lhe foi subdelegada pelo n.º 2.1.2 do despacho n.º 16 367/2000, de 24 de Julho de 2000, do Secretário de Estado do Trabalho e Formação, publicado no Diário da República, 2.ª série, de 10 de Agosto de 2000.
+Deliberação n.º 1456/2000. - 1 - Ao abrigo do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, a comissão directiva do INOFOR subdelega na vice-presidente da comissão directiva do Instituto Para a Inovação na Formação, [nome], sem prejuízo do poder de avocação, a competência específica para decidir sobre a acreditação de entidades, nos termos do n.º 1 do n.º 10.º da [Portaria n.º 782/97](https://diariodarepublica.pt/dr/detalhe/portaria/782-1997-197297), de 29 de Agosto, que lhe foi subdelegada pelo n.º 2.1.2 do despacho n.º 16 367/2000, de 24 de Julho de 2000, do Secretário de Estado do Trabalho e Formação, publicado no Diário da República, 2.ª série, de 10 de Agosto de 2000.
 
 2 - O presente despacho produz efeitos desde 26 de Julho, ficando desde já ratificados todos os actos entretanto praticados em conformidade com a presente subdelegação de competências.
 

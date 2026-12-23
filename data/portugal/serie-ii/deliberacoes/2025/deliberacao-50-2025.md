@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +97,9 @@ Para conhecimento dos interessados torna-se pública, após deliberação tomada
 
 Lista de classificação final:
 
-Carmélia Jesus Rodrigues - 16,76 valores (dezasseis virgula setenta e seis valores);
+[nome] - 16,76 valores (dezasseis virgula setenta e seis valores);
 
-Helena Maria Bento Terleira - 15,28 valores (quinze virgula vinte e oito valores).
+[nome] - 15,28 valores (quinze virgula vinte e oito valores).
 
 26 de dezembro de 2024. - A Vogal Executiva do Conselho de Administração, Susana Maria Lopes Cardoso.
 

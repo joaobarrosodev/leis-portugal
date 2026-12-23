@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1698233:por
 title: Deliberação n.º 372/2008
 short_title: null
-summary: Renovação da comissão de serviço do licenciado Euclides José Dâmaso Simões
+summary: Renovação da comissão de serviço do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação do Conselho Superior do Ministério Público de 21 de Janeiro de 2
 
 Renovada por mais três anos, a comissão de serviço, que vem exercendo o seguinte magistrado:
 
-Licenciado Euclides José Dâmaso Simões - Procurador-Geral Adjunto Coordenador do DIAP de Coimbra, com efeitos a partir de 24/02/2008;
+Licenciado [nome] - Procurador-Geral Adjunto Coordenador do DIAP de Coimbra, com efeitos a partir de 24/02/2008;
 
 Isento de fiscalização prévia do Tribunal de Contas.
 
 24 de Janeiro de 2008. - O Secretário da Procuradoria-Geral
 
-da República, Carlos José de Sousa Mendes.
+da República, [nome].

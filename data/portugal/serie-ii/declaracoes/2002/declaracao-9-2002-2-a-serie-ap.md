@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 9/2002 (2.ª série) - AP
 
-Declaração n.º 9/2002 (2.ª série) - AP. - Nos termos do disposto no n.º 1 do artigo 40.º, do [Decreto-Lei n.º 515/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/515-1999-643091), de 24 de Novembro, faz-se público, que foi nomeada, por urgente conveniência de serviço, a partir do dia 2 de Janeiro de 2002, chefe de serviços de administração escolar, em regime de substituição, a assistente de administração escolar principal, Maria Gabriela Cardinal Albuquerque Elisiário.
+Declaração n.º 9/2002 (2.ª série) - AP. - Nos termos do disposto no n.º 1 do artigo 40.º, do [Decreto-Lei n.º 515/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/515-1999-643091), de 24 de Novembro, faz-se público, que foi nomeada, por urgente conveniência de serviço, a partir do dia 2 de Janeiro de 2002, chefe de serviços de administração escolar, em regime de substituição, a assistente de administração escolar principal, [nome].
 
 15 de Janeiro de 2002. - A Presidente da Comissão Provisória, Maria Irene Fleming Briote.

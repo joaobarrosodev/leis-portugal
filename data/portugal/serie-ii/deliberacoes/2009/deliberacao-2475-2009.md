@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Região Centro
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2009/08/167000000/3504035040.pdf)
 
-A candidata Nádia Mónica Castelo Arsénio Botas Moreira desistiu do presente processo de recrutamento.
+A candidata [nome] desistiu do presente processo de recrutamento.
 
 21 de Agosto de 2009. - O Presidente do Conselho Directivo, João Pedro Pimentel.
 

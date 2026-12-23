@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:812457:por
 title: Deliberação n.º 1397/2009
 short_title: null
-summary: Acumulação de funções públicas da enfermeira graduada Maria Ressurreição Serra Fernandes
+summary: Acumulação de funções públicas da enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, de 4 de Março de 2009:
 
-Maria da Ressurreição Serra Fernandes, Enfermeira Graduada, foi autorizada a exercer funções no Centro de Saúde de Monchique, em regime de acumulação de funções públicas, com horário de trabalho de 18 horas semanais ao abrigo do artigo 29.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27/02. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], Enfermeira Graduada, foi autorizada a exercer funções no Centro de Saúde de Monchique, em regime de acumulação de funções públicas, com horário de trabalho de 18 horas semanais ao abrigo do artigo 29.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27/02. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 8 de Maio de 2009. - A Vogal do Conselho de Administração, Maria da Conceição Chagas Saúde.
 

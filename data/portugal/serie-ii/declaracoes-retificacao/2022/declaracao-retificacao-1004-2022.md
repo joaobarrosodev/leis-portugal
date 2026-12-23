@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,67 +121,67 @@ Por terem sido publicados com inexatidão no Diário da República, 2.ª série,
 
 [Aviso (extrato) n.º 22308/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/22308-2022-203746737) - onde se lê:
 
-«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, da Doutora Paula Sofia Couceiro de Almeida Távora Vítor, como Professora Auxiliar [...]»
+«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, da Doutora [nome], como Professora Auxiliar [...]»
 
 deve ler-se:
 
-«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, da Doutora Paula Sofia Couceiro de Almeida Távora Vítor, como Professora Auxiliar [...]»
+«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, da Doutora [nome], como Professora Auxiliar [...]»
 
 [Aviso (extrato) n.º 22307/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/22307-2022-203746736) - onde se lê:
 
-«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, da Doutora Maria do Céu Colaço dos Santos, como Professora Auxiliar [...]»
+«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, da Doutora [nome], como Professora Auxiliar [...]»
 
 deve ler-se:
 
-«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, da Doutora Maria do Céu Colaço dos Santos, como Professora Auxiliar [...]»
+«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, da Doutora [nome], como Professora Auxiliar [...]»
 
 [Aviso (extrato) n.º 22306/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/22306-2022-203746735) - onde se lê:
 
-«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, da Doutora Dulce Margarida de Jesus Lopes, como Professora Auxiliar [...]»
+«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, da Doutora [nome], como Professora Auxiliar [...]»
 
 deve ler-se:
 
-«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, da Doutora Dulce Margarida de Jesus Lopes, como Professora Auxiliar [...]»
+«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, da Doutora [nome], como Professora Auxiliar [...]»
 
 [Aviso (extrato) n.º 22305/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/22305-2022-203746734) - onde se lê:
 
-«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, do Doutor Afonso Nunes Figueiredo Patrão, como Professor Auxiliar [...]»
+«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, do Doutor [nome], como Professor Auxiliar [...]»
 
 deve ler-se:
 
-«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, do Doutor Afonso Nunes Figueiredo Patrão, como Professor Auxiliar [...]»
+«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, do Doutor [nome], como Professor Auxiliar [...]»
 
 [Aviso (extrato) n.º 22304/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/22304-2022-203746733) - onde se lê:
 
-«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, da Doutora Joana Isabel Sousa Nunes Vicente, como Professora Auxiliar [...]»
+«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, da Doutora [nome], como Professora Auxiliar [...]»
 
 deve ler-se:
 
-«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, da Doutora Joana Isabel Sousa Nunes Vicente, como Professora Auxiliar [...]»
+«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, da Doutora [nome], como Professora Auxiliar [...]»
 
 [Aviso (extrato) n.º 22303/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/22303-2022-203746732) - onde se lê:
 
-«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, do Doutor Jorge André de Carvalho Barreira Alves Correia, como Professor Auxiliar [...]»
+«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, do Doutor [nome], como Professor Auxiliar [...]»
 
 deve ler-se:
 
-«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, do Doutor Jorge André de Carvalho Barreira Alves Correia, como Professor Auxiliar [...]»
+«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, do Doutor [nome], como Professor Auxiliar [...]»
 
 [Aviso (extrato) n.º 22302/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/22302-2022-203746731) - onde se lê:
 
-«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, da Doutora Lucinda Maria Duarte Dias da Silva, como Professora Auxiliar [...]»
+«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, da Doutora [nome], como Professora Auxiliar [...]»
 
 deve ler-se:
 
-«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, da Doutora Lucinda Maria Duarte Dias da Silva, como Professora Auxiliar [...]»
+«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, da Doutora [nome], como Professora Auxiliar [...]»
 
 [Aviso (extrato) n.º 22301/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/22301-2022-203746730) - onde se lê:
 
-«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, da Doutora Maria Inês Viana de Oliveira Martins, como Professora Auxiliar [...]»
+«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, da Doutora [nome], como Professora Auxiliar [...]»
 
 deve ler-se:
 
-«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, da Doutora Maria Inês Viana de Oliveira Martins, como Professora Auxiliar [...]»
+«[...] a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, da Doutora [nome], como Professora Auxiliar [...]»
 
 24 de novembro de 2022. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena Matos.
 

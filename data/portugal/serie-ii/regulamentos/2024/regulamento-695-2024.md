@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -519,7 +521,7 @@ n) Estatutos e Contrato.
 
 ###### Artigo 15.º — Atendimento ao público
 
-1 - A entidade gestora dispõe de um local de atendimento ao público e de um serviço de atendimento telefónico, pelo número geral 232 870 020, número verde (gratuito) 800 209 316 e via Internet, através dos quais os utilizadores a podem contactar diretamente. Dispõe ainda, para contacto indireto, do seguinte endereço eletrónico: ecobeirao@planaltobeirao.pt.
+1 - A entidade gestora dispõe de um local de atendimento ao público e de um serviço de atendimento telefónico, pelo número geral 232 870 020, número verde (gratuito) 800 209 316 e via Internet, através dos quais os utilizadores a podem contactar diretamente. Dispõe ainda, para contacto indireto, do seguinte endereço eletrónico: [número].
 
 2 - Os horários em vigor encontram-se disponíveis nas respetivas instalações, podendo também ser consultados no sítio da internet, www.planaltobeirao.pt e www.ecobeirao.pt.
 
@@ -1101,8 +1103,8 @@ c) Aplicação das disposições previstas no capítulo VII, "Penalidades", do p
 
 | Instalação | Localização |  | Contactos | Horário de funcionamento | Horário de deposição<br>de resíduos | Atendimento<br>ao público | LER | Resíduos Admissíveis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sede | Vale da Margunda- Borralhal, 3465-013 Barreiro de Besteiros, Tondela |  | Telf. 232870020 ecobeirao@planaltobeirao.pt | Segunda a sexta-feira - 9:00h-13:00h 14:00h: 17:00h | n.a. | Segunda a sexta-feira - 09:00h-13:00h 14:00h-17:00h | n.a. | n.a. |
-| Centro de Tratamento de Resíduos Urbanos | Vale da Margunda- Borralhal, 3465-013 Barreiro de Besteiros, Tondela |  | Telf. 232870020 ecobeirao@ planaltobeirao.pt | Diariamente - 7:00h- 22:00h | Diariamente - 7:00h- 22:00h | n.a. | 20 03 01 | Mistura de resíduos urbanos equiparados |
+| Sede | Vale da Margunda- Borralhal, 3465-013 Barreiro de Besteiros, Tondela |  | [morada] | Segunda a sexta-feira - 9:00h-13:00h 14:00h: 17:00h | n.a. | Segunda a sexta-feira - 09:00h-13:00h 14:00h-17:00h | n.a. | n.a. |
+| Centro de Tratamento de Resíduos Urbanos | Vale da Margunda- Borralhal, 3465-013 Barreiro de Besteiros, Tondela |  | [morada] | Diariamente - 7:00h- 22:00h | Diariamente - 7:00h- 22:00h | n.a. | 20 03 01 | Mistura de resíduos urbanos equiparados |
 | 20 01 01 | Papel e Cartão |  |  |  |  |  |  |  |
 |  |  |  |  |  | 15 01 01 | Embalagens de Papel<br>e cartão |  |  |
 |  |  |  |  |  |  |  | 15 01 07 | Embalagens de Vidro |
@@ -1122,15 +1124,15 @@ c) Aplicação das disposições previstas no capítulo VII, "Penalidades", do p
 |  |  |  |  |  |  |  | 20 01 21 | Lâmpadas |
 |  |  |  |  |  |  |  | 20 02 01 | Resíduos Biodegradáveis |
 |  |  |  |  |  |  |  | 20 01 08 | Resíduos Biodegradáveis<br>de Cozinhas e Cantinas |
-| Estações de Transferência | Seia | Zona Industrial de Vila Chã; 6270-186 Seia | Telf. 232870020 ecobeirao@planaltobeirao.pt | Segunda a sexta-feira - 7:00h às 15:00h;Sábados - 7:00h às 13:00h;Feriados - o horário é igual ao do dia da semana em que o feriado ocorre. | Segunda a sexta-feira - 7:00h às 15:00h;Sábados - 7:00h às 13:00h;Feriados - o horário é igual ao do dia da semana em que o feriado ocorre. |  |  |  |
+| Estações de Transferência | Seia | Zona Industrial de Vila Chã; 6270-186 Seia | [morada] | Segunda a sexta-feira - 7:00h às 15:00h;Sábados - 7:00h às 13:00h;Feriados - o horário é igual ao do dia da semana em que o feriado ocorre. | Segunda a sexta-feira - 7:00h às 15:00h;Sábados - 7:00h às 13:00h;Feriados - o horário é igual ao do dia da semana em que o feriado ocorre. |  |  |  |
 |  | Viseu | Mundão; 3505-459 Viseu |  | Segunda a sexta-feira - 07:00h às 19:00h e das 20:00h às 22:30h;Sábados - 8:00h às 19:00h e das 20:00h às 23:00h;Feriados - o horário é igual ao do dia da semana em que o feriado ocorre | Segunda a sexta-feira - 07:00h às 19:00h e das 20:00h às 22:30h;Sábados - 8:00h às 19:00h e das 20:00h às 23:00h;Feriados - o horário é igual ao do dia da semana em que o feriado ocorre | n.a. | 20 03 0120 01 0120 01 3620 01 3820 02 0115 01 0615 01 07 | Mistura de resíduos urbanos equiparadosPapel e CartãoEquipamentos elétricos<br>e eletrónicosMadeiraResíduos BiodegradáveisMisturas de embalagensEmbalagens de Vidro |
 |  | Vouzela | EN 228 Zona Industrial de Queirã, Lugar do Lustoso, 3670-175 Vouzela |  | Segunda a sexta-feira - 8:00h às 13:00h e das 14:00h às 16:00h;Sábados - 8:00h às 13:00h;Feriados - o horário é igual ao do dia da semana em que o feriado ocorre | Segunda a sexta-feira - 8:00h às 13:00h e das 14:00h às 16:00h;Sábados - 8:00h às 13:00h;Feriados - o horário é igual ao do dia da semana em que o feriado ocorre |  |  |  |
-| 19 ECOCENTROS | Aguiar da Beira | Lugar da Teixugueira; 3570-076 Aguiar da Beira | Telf. 232870020 ecobeirao@planaltobeirao.pt | Terça-feira a sábado - 9:00h às 13:00h e das 14:00h às 18:00h | Terça-feira a sábado - 9:00h às 13:00h e das 14:00h às 18:00h | Terça-feira a sábado - 9:00h às 13:00h e das 14:00h às 18:00h | 20 01 01 | Papel e Cartão |
-| Carregal do Sal | EN-234 - Cruzamento; 3430-425 Oliveira do Conde | 15 01 01 | Embalagens de Papel<br>e cartão |  |  |  |  |  |
+| 19 ECOCENTROS | Aguiar da Beira | Lugar da Teixugueira; 3570-076 Aguiar da Beira | [morada] | Terça-feira a sábado - 9:00h às 13:00h e das 14:00h às 18:00h | Terça-feira a sábado - 9:00h às 13:00h e das 14:00h às 18:00h | Terça-feira a sábado - 9:00h às 13:00h e das 14:00h às 18:00h | 20 01 01 | Papel e Cartão |
+| Carregal do Sal | EN-234 - Cruzamento; 3430-425 Oliveira do Conde | 15 01 01 | [morada] |  |  |  |  |  |
 |  | Castro Daire | Lugar Parque; 3600-292 Vila Pouca |  |  |  |  | 15 01 07 | Embalagens de Vidro |
 |  | Gouveia | Variante de S. Paio; 6290-<br>-533 Gouveia |  |  |  |  | 15 01 06 | Misturas de embalagens |
 |  | Mangualde | Estrada nacional 16, 3530-<br>-258 São Cosmado |  |  |  |  | 20 01 39 | Plásticos |
-|  | Mortágua | EN2 - Chão de Vento, 3450-331 Mortágua |  |  |  |  | 15 01 04 | Embalagens de metal |
+|  | Mortágua | EN2 - [nome], 3450-331 Mortágua |  |  |  |  | 15 01 04 | Embalagens de metal |
 |  | Nelas | E.N. 234 - Zona Industrial, 3521 Nelas |  |  |  |  | 20 01 40 | Metais |
 |  | Oliveira de Frades | Zona Industrial, 3680-170 Oliveira de Frades |  |  |  |  | 20 01 38 | Madeira |
 |  | Penalva do Castelo | Sezures - Zona Industrial, 3551 Penalva do Castelo |  |  |  |  | 20 01 36 | Equipamentos elétricos<br>e eletrónicos |

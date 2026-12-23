@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -229,7 +231,7 @@ c) Discotecas.
 
 1 - Para efeitos de fixação das restrições aos horários de funcionamento e de produção de ruído, procede-se à classificação da área do município em Zonas Residenciais e Zonas de Atividade Turística:
 
-a) Zonas de Atividade Turística: Praia da Rocha e Zona Ribeirinha e Centro de Portimão e Alvor, conforme identificado nas plantas que constituem o anexo I ao presente Regulamento;
+a) Zonas de Atividade Turística: [nome] e Centro de Portimão e Alvor, conforme identificado nas plantas que constituem o anexo I ao presente Regulamento;
 
 b) Zonas Residenciais: Zonas predominantemente residenciais de Portimão, Alvor, e Mexilhoeira Grande, não incluídas na alínea anterior.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 810/2005 - AP. - Por deliberação de 27 de Janeiro de 2005 da comissão instaladora do Hospital do Litoral Alentejano:
 
-Ana Cristina Santos Pinheiro, técnica especialista de radiologia do quadro de pessoal do Hospital do Conde do Bracial, em comissão de serviço extraordinária no Hospital do Litoral Alentejano - nomeada, nos termos do artigo 11.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, para exercer as funções de coordenação do respectivo serviço, com efeitos a 1 de Fevereiro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica especialista de radiologia do quadro de pessoal do Hospital do Conde do Bracial, em comissão de serviço extraordinária no Hospital do Litoral Alentejano - nomeada, nos termos do artigo 11.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, para exercer as funções de coordenação do respectivo serviço, com efeitos a 1 de Fevereiro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Fevereiro de 2005. - O Presidente da Comissão Instaladora, Luís Duarte.

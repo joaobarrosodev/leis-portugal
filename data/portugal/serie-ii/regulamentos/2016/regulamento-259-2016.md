@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ Mais torna público que, em cumprimento do disposto no artigo 101.º do Código 
 
 Para constar e devidos efeitos, se publica o presente edital, que vai ser afixado nos locais de estilo e disponibilizado na página eletrónica do Município (www.cm-amarante.pt).
 
-E eu, Sérgio Martins Vieira da Cunha, Diretor do Departamento de Administração Geral, o subscrevo.
+E eu, [nome], Diretor do Departamento de Administração Geral, o subscrevo.
 
 4 de março de 2016. - O Presidente da Câmara, Dr. José Luís Gaspar Jorge.
 

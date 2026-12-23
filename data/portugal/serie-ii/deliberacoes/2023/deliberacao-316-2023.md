@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Minuta de parte da Ata resultante de reunião ordinária, pública, da Câmara Municipal de Sátão, realizada no dia 17 de fevereiro de dois mil e vinte e três Prorrogação do Prazo de elaboração da 2.ª Alteração à 1.ª Revisão do Plano Diretor Municipal de Sátão.
 
-Foi analisada a informação do Chefe da Divisão de Planeamento, Ordenamento e Desenvolvimento Local, Eng.º Fernando Morais, de 13 de fevereiro de 2023, a qual se transcreve.
+Foi analisada a informação do Chefe da Divisão de Planeamento, Ordenamento e Desenvolvimento Local, Eng.º [nome], de 13 de fevereiro de 2023, a qual se transcreve.
 
 [...]
 

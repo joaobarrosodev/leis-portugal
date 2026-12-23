@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Acordo coletivo de trabalho n.º 311/2015
 
-Acordo Coletivo de Entidade Empregadora Pública entre o Município de Évora, pessoa coletiva de direito público, n.º 504828576, representada por Carlos Pinto de Sá, que outorga na qualidade de Presidente da Câmara, e o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP, pessoa coletiva de direito público, n.º 501094644, representada por José Joaquim Abraão e por Joaquim José Grácio Ribeiro, que outorgam na qualidade de Secretário-geral do SINTAP e Secretário Nacional do SINTAP, mandatados para o efeito.
+Acordo Coletivo de Entidade Empregadora Pública entre o Município de Évora, pessoa coletiva de direito público, n.º [número], representada por [nome], que outorga na qualidade de Presidente da Câmara, e o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP, pessoa coletiva de direito público, n.º [número], representada por [nome] e por [nome], que outorgam na qualidade de Secretário-geral do SINTAP e Secretário Nacional do SINTAP, mandatados para o efeito.
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -365,9 +367,9 @@ Pela Associação Sindical:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-José Joaquim Abraão.
+[nome].
 
-Joaquim José Grácio Ribeiro.
+[nome].
 
 Depositado em 20 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 312/2015, a fl. 76 do livro n.º 1.
 

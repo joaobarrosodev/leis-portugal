@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1021570:por
 title: Deliberação n.º 3239/2008
 short_title: null
-summary: Delegações de competências na licenciada Margarida Bentes de Oliveira
+summary: Delegações de competências na licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 3239/2008
 
-O Conselho Directivo do Instituto Nacional de Emergência Médica, I P (INEM, IP) delibera, ao abrigo do disposto no artigo 35, números 1 e 2, do Código do Procedimento Administrativo, do n.º 3 do artigo 5.º da respectiva Lei Orgânica, aprovada pelo [Decreto-Lei n.º 220/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2007-638543), de 29 de Maio, bem como do disposto no n.º 3 do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, delegar e conferir poderes à Directora do Departamento Administrativo e Financeiro, licenciada Margarida Maria Soares Bentes de Oliveira Costa, para, em nome deste:
+O Conselho Directivo do Instituto Nacional de Emergência Médica, I P (INEM, IP) delibera, ao abrigo do disposto no artigo 35, números 1 e 2, do Código do Procedimento Administrativo, do n.º 3 do artigo 5.º da respectiva Lei Orgânica, aprovada pelo [Decreto-Lei n.º 220/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2007-638543), de 29 de Maio, bem como do disposto no n.º 3 do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, delegar e conferir poderes à Directora do Departamento Administrativo e Financeiro, licenciada [nome], para, em nome deste:
 
 1 - Assinar contratos de aquisição de bens e prestação de serviços, empreitadas, arrendamentos e seguros em que o INEM, IP, seja parte, independentemente do seu valor.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Portaria n.º 697/2005 (2.ª série)
 
-Portaria n.º 697/2005 (2.ª série). - Louvo Armando Jorge Sequeira Rodrigues Soares pela elevada competência com que ao longo da sua carreira profissional desempenhou os cargos de oficial de ligação com Portugal na Divisão de Diplomacia Pública da Organização do Tratado do Atlântico Norte (OTAN) e chefe dos Serviços Fotográficos e Ajudas Visuais, de que resultou um importante contributo para a salvaguarda dos interesses da defesa nacional, designadamente através de contactos regulares e oportunos com entidades nacionais e em estreita colaboração com a delegação de Portugal junto da Organização do Tratado do Atlântico Norte (PODELNATO).
+Portaria n.º 697/2005 (2.ª série). - [nome] pela elevada competência com que ao longo da sua carreira profissional desempenhou os cargos de oficial de ligação com Portugal na Divisão de Diplomacia Pública da Organização do Tratado do Atlântico Norte (OTAN) e chefe dos Serviços Fotográficos e Ajudas Visuais, de que resultou um importante contributo para a salvaguarda dos interesses da defesa nacional, designadamente através de contactos regulares e oportunos com entidades nacionais e em estreita colaboração com a delegação de Portugal junto da Organização do Tratado do Atlântico Norte (PODELNATO).
 
 Mercê do seu empenho pessoal, prestou um apoio indispensável na preparação e organização dos eventos de diplomacia pública da OTAN realizados com Portugal, nas habituais visitas efectuadas à OTAN por delegações do Instituto de Defesa Nacional e dos institutos de ensino superior militar dos ramos das Forças Armadas, no âmbito dos vários cursos ministrados por esses estabelecimentos de ensino, bem como da Comissão Portuguesa do Atlântico, visitas que, entre muitas outras, contribuíram para o prestígio de Portugal junto da OTAN e para promover o melhor conhecimento daquela Organização entre os portugueses.
 
-A par das excelentes qualidades profissionais evidenciadas, Armando Jorge Soares é um cidadão com uma excelente formação moral e de grande nobreza de carácter inteiramente merecedor de um reconhecimento público da sua carreira de 31 anos ao serviço da OTAN e da defesa nacional.
+A par das excelentes qualidades profissionais evidenciadas, [nome] é um cidadão com uma excelente formação moral e de grande nobreza de carácter inteiramente merecedor de um reconhecimento público da sua carreira de 31 anos ao serviço da OTAN e da defesa nacional.
 
 Considerando o seu extraordinário desempenho, elevada competência demonstrada no âmbito técnico-profissional e qualidades pessoais, contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no n.º 2 do artigo 27.º, ambos do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe a Armando Jorge Sequeira Rodrigues Soares.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no n.º 2 do artigo 27.º, ambos do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe a [nome].
 
 1 de Junho de 2005. - O Ministro da Defesa Nacional, Luís Filipe Marques Amado.

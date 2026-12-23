@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 464/2001 - AP. - Por deliberações do conselho de administração de 25 de Janeiro de 2001:
 
-Serafim Miguel Sousa Barreto Guimarães - nomeado assistente de nefrologia em regime de tempo completo, por urgente conveniência de serviço, com efeitos a 1 de Fevereiro de 2001.
+[nome] - nomeado assistente de nefrologia em regime de tempo completo, por urgente conveniência de serviço, com efeitos a 1 de Fevereiro de 2001.
 
-Susana Maria Sendim Aires Pereira - nomeada assistente de pediatria em regime de trabalho de tempo completo, com efeitos a 1 de Fevereiro de 2001.
+[nome] - nomeada assistente de pediatria em regime de trabalho de tempo completo, com efeitos a 1 de Fevereiro de 2001.
 
-Ana Maria Paixão Barroso e Raquel de Almeida Ferreira Duarte Bessa de Melo - nomeadas assistentes de pneumologia em regime de trabalho de dedicação exclusiva, por urgente conveniência de serviço, com efeitos a 1 de Fevereiro de 2001.
+[nome] - nomeadas assistentes de pneumologia em regime de trabalho de dedicação exclusiva, por urgente conveniência de serviço, com efeitos a 1 de Fevereiro de 2001.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

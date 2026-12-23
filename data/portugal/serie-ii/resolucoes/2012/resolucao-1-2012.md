@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,21 +112,21 @@ Nos termos do n.º 1 do artigo 13.º dos Estatutos do Conselho das Finanças Pú
 
 1 - Nomear, sob proposta conjunta do presidente do Tribunal de Contas e do governador do Banco de Portugal, os seguintes membros do conselho superior do Conselho de Finanças Públicas:
 
-a) Maria Teodora Osório Pereira Cardoso, presidente;
+a) [nome], presidente;
 
-b) Jürgen von Hagen, vice-presidente;
+b) [nome], vice-presidente;
 
-c) Rui Nuno Garcia de Pina Neves Baleiras, vogal executivo;
+c) [nome], vogal executivo;
 
-d) George Kopits, vogal não executivo;
+d) [nome], vogal não executivo;
 
-e) Carlos José Fonseca Marinheiro, vogal não executivo.
+e) [nome], vogal não executivo.
 
 2 - Estabelecer que presente resolução produz efeitos desde a data da sua aprovação.
 
 22 de Dezembro de 2011. - O Primeiro-Ministro, Pedro Passos Coelho.
 
-Maria Teodora Osório Pereira Cardoso
+[nome]
 
 Licenciada em Economia pelo Instituto Superior de Ciências Económicas e Financeiras (ISCEF), actual Instituto Superior de Economia e Gestão (ISEG).
 
@@ -152,7 +154,7 @@ Participação na elaboração da Lei Orgânica do Banco de Portugal (1975); Ref
 
 1964-1970 - Centro de Economia e Finanças da Fundação Gulbenkian: investigação sobre aplicação de métodos quantitativos em Economia.
 
-Jürgen von Hagen
+[nome]
 
 Data e local de nascimento: 14 de Dezembro de 1955, Iserlohn, Alemanha.
 
@@ -174,19 +176,19 @@ Vice-Reitor de Pesquisa e Pessoal Académico na Universidade de Bona, Alemanha.
 
 1987-1992: Professor Auxiliar e Associado de Economia Empresarial e Política Pública, Universidade de Indiana.
 
-1981-87: Wissenschaftlicher Mitarbeiter, Institut für Internationale Wirtschaftspolitik, Universidade de Bonn
+1981-87: [nome], Institut für Internationale Wirtschaftspolitik, Universidade de Bonn
 
 Experiência Profissional:
 
 Académico Convidado, Banco da Reserva Federal de St. Louis, de Fevereiro a Abril de 1987, de Janeiro a Agosto de 1989; Professor Auxiliar Convidado, Universidade de Indiana 1987-88; Académico Convidado, Conselho de Governadores do Sistema da Reserva Federal, Abril de 1990; Investigador Convidado [Research Fellow], Universidade de Bonn, de Maio a Agosto de 1990; Consultor de Investigação, Fundo Monetário Internacional, Washington DC, Março de 1991, Março de 1992, Março de 1995, Maio de 1998, Julho de 2001; Professor Convidado, Universidade de Giessen, de Maio a Junho de 1991; Professor Convidado, Universidade Católica de Leuven, de Julho a Agosto de 1991: Comissão Económica Internacional do Báltico, 1991; Professor Convidado, Universidade de Tel Aviv, 1995; Consultor Especial, Comissão Europeia, 1995; Consultor de Investigação, Banco Interamericano de Desenvolvimento, 1996, 1997 e 1999; Banco Mundial, Instituto de Desenvolvimento Económico 1998-2006, Parlamento Europeu, 1998, 1999, Sultanato de Oman, 2001, Banco do Japão, 2002, Banco da Reserva Federal de St. Louis, primavera de 2005.
 
-Rui Nuno Garcia de Pina Neves Baleiras
+[nome]
 
 Doutorado em Economia («Political Economy in Local Governments») pela Universidade Nova de Lisboa (1997). Pós-Graduado em Estudos Europeus Avançados em Economia pelo Collège d'Europe, Bélgica (1986).
 
-Nascido em 1963, é actualmente Professor Associado na Escola de Economia e Gestão da Universidade do Minho e membro do seu Núcleo de Investigação em Políticas Económicas (NIPE). Exerceu as funções de Secretário de Estado do Desenvolvimento Regional no XVII Governo Constitucional de Portugal (14 de Março de 2005 a 26 de Outubro de 2009). Antes, foi Professor Auxiliar na Faculdade de Economia da Universidade Nova de Lisboa. Detentor do grau de Doutor, é um economista académico com artigos publicados em revistas científicas internacionais, coordenação de livros e projectos de transferência de conhecimento, experiência no aconselhamento de políticas económicas e uma prática pedagógica diversificada. Os seus principais domínios de interesse profissional têm sido economia política, finanças públicas (nomeadamente, ao nível dos governos subnacionais), economia e política do desenvolvimento regional, política europeia de coesão e economia urbana. A actividade de consultoria para o Governo português inclui colaborações com a Presidência do Conselho de Ministros (assuntos económicos europeus), Ministério das Finanças (descentralização orçamental e Perspectivas Financeiras da União Europeia) e Ministério dos Negócios Estrangeiros (proposta de um novo Fundo Estrutural). Colaborou com a Associação Nacional de Municípios Portugueses na revisão do enquadramento orçamental local e elaborou para a Presidência da República uma proposta de reforma da lei das finanças locais. Tem ainda realizado estudos de avaliação de impactos económicos de instrumentos de política. Para além da regência regular de várias disciplinas nas universidades afiliadas, Rui Nuno Baleiras leccionou em inúmeros programas de pós-graduação, académicos e profissionalizantes, oferecidos por outras instituições, desde teoria e política económica espacial em cursos de Mestrado e Doutoramento até princípios de finanças públicas para candidatos a dirigentes da então futura administração de Timor-Leste, passando por disciplinas e seminários de economia financeira para quadros bancários e formação em economia e política do desenvolvimento regional para técnicos da administração pública.
+Nascido em 1963, é actualmente Professor Associado na Escola de Economia e Gestão da Universidade do Minho e membro do seu Núcleo de Investigação em Políticas Económicas (NIPE). Exerceu as funções de Secretário de Estado do Desenvolvimento Regional no XVII Governo Constitucional de Portugal (14 de Março de 2005 a 26 de Outubro de 2009). Antes, foi Professor Auxiliar na Faculdade de Economia da Universidade Nova de Lisboa. Detentor do grau de Doutor, é um economista académico com artigos publicados em revistas científicas internacionais, coordenação de livros e projectos de transferência de conhecimento, experiência no aconselhamento de políticas económicas e uma prática pedagógica diversificada. Os seus principais domínios de interesse profissional têm sido economia política, finanças públicas (nomeadamente, ao nível dos governos subnacionais), economia e política do desenvolvimento regional, política europeia de coesão e economia urbana. A actividade de consultoria para o Governo português inclui colaborações com a Presidência do Conselho de Ministros (assuntos económicos europeus), Ministério das Finanças (descentralização orçamental e Perspectivas Financeiras da União Europeia) e Ministério dos Negócios Estrangeiros (proposta de um novo Fundo Estrutural). Colaborou com a Associação Nacional de Municípios Portugueses na revisão do enquadramento orçamental local e elaborou para a Presidência da República uma proposta de reforma da lei das finanças locais. Tem ainda realizado estudos de avaliação de impactos económicos de instrumentos de política. Para além da regência regular de várias disciplinas nas universidades afiliadas, [nome] leccionou em inúmeros programas de pós-graduação, académicos e profissionalizantes, oferecidos por outras instituições, desde teoria e política económica espacial em cursos de Mestrado e Doutoramento até princípios de finanças públicas para candidatos a dirigentes da então futura administração de Timor-Leste, passando por disciplinas e seminários de economia financeira para quadros bancários e formação em economia e política do desenvolvimento regional para técnicos da administração pública.
 
-George Kopits
+[nome]
 
 1971 - Doutoramento em Economia pela Universidade de Georgetown
 
@@ -204,13 +206,13 @@ De 1993 a 1996 - Representante Permanente Sénior do FMI na Hungria.
 
 De 1988 a 1993 - Chefe, Assuntos Fiscais Especiais, FMI.
 
-1990 - Líder do Grupo de Missão para a Economia da União Soviética (FMI/OCDE/BM).
+1990 - [nome] para a Economia da União Soviética (FMI/OCDE/BM).
 
 De 1975 a 1988 - Economista Sénior, Departamento Europeu, FMI.
 
 De 1969 a 1974 - Economista Financeiro, Departamento do Tesouro dos EUA.
 
-1968 - Assistente de Investigação, Brookings Institution.
+1968 - Assistente de Investigação, [nome].
 
 Nomeações Académicas:
 
@@ -224,13 +226,13 @@ Desde 2004 - Assistente Convidado pela Universidade Centro-Europeia (Curso de p�
 
 1973-79 - Professor Especializado [Professorial Lecturer] em Economia Internacional Universidade de Johns Hopkins, SAIS (Cursos de pós-graduação «As empresas multinacionais; comércio internacional»).
 
-Carlos José Fonseca Marinheiro
+[nome]
 
 41 anos, casado
 
 Qualificações académicas:
 
-Doutorado em Economia («EMU and Fiscal Stabilisation Policy: the case of small countries», sob orientação do Prof. Doutor Paul de Grauwe) pela Universidade Católica de Leuven, Bélgica (1998-2003). Mestre em Gestão (Master in Business Administration) pela mesma Universidade (1999-2000). Mestre em Economia Europeia («O Teorema da Equivalência Ricardiana: Discussão Teórica e Aplicação à Economia Portuguesa», sob orientação do Prof. Doutor João de Sousa Andrade) pela Faculdade de Economia da Universidade de Coimbra (1993-1996). Licenciado em Economia pela Faculdade de Economia da Universidade de Coimbra (1988-1993)
+Doutorado em Economia («EMU and Fiscal Stabilisation Policy: the case of small countries», sob orientação do Prof. Doutor Paul de Grauwe) pela Universidade Católica de Leuven, Bélgica (1998-2003). Mestre em Gestão (Master in Business Administration) pela mesma Universidade (1999-2000). Mestre em Economia Europeia («O [nome]: Discussão Teórica e Aplicação à Economia Portuguesa», sob orientação do Prof. [nome]) pela Faculdade de Economia da Universidade de Coimbra (1993-1996). Licenciado em Economia pela Faculdade de Economia da Universidade de Coimbra (1988-1993)
 
 Experiência Profissional:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ g) Assessoria de Comunicação;
 
 h) Acordos Internacionais e Cuidados de Saúde Transfronteiriços.
 
-2 - Ao Presidente do Conselho Directivo, Prof. João Carvalho das Neves e à Vogal do Conselho Directivo, Dr.ª Ana Sofia Freitas Monteiro Ferreira, cabe a responsabilidade conjunta de coordenação e a gestão partilhada da Unidade Operacional de Gestão Financeira.
+2 - Ao Presidente do Conselho Directivo, Prof. João Carvalho das Neves e à Vogal do Conselho Directivo, Dr.ª [nome], cabe a responsabilidade conjunta de coordenação e a gestão partilhada da Unidade Operacional de Gestão Financeira.
 
 3 - Ao Vice-Presidente do Conselho Directivo, Engenheiro João Gerardo Maurício Wemans, fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades:
 
@@ -123,13 +125,13 @@ c) Unidade Operacional de Investimentos em Instalações e Equipamentos;
 
 d) Unidade Operacional de Licenciamento.
 
-4 - Ao Vice-Presidente do Conselho Directivo, Sr. Fernando Manuel Cardoso Alves da Mota, fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades:
+4 - Ao Vice-Presidente do Conselho Directivo, Sr. [nome], fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades:
 
 a) Unidade Operacional de Normalização e Certificação de Sistemas e Tecnologias da Informação;
 
 b) Unidade Operacional de Gestão de Sistemas e Tecnologias de Informação e Comunicação.
 
-5 - À Vogal do Conselho Directivo, Dr.ª Ana Sofia Freitas Monteiro Ferreira, fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades:
+5 - À Vogal do Conselho Directivo, Dr.ª [nome], fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades:
 
 a) Unidade Operacional de Financiamento e Contratualização;
 
@@ -137,7 +139,7 @@ b) Unidade Operacional de Estudos e Planeamento;
 
 c) Gabinete de Risco e Auditoria com excepção das competências relativas ao desenvolvimento da auditoria interna na ACSS, I. P.
 
-6 - Ao Vogal do Conselho Directivo, Dr. José Manuel Matos Mota, fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
+6 - Ao Vogal do Conselho Directivo, Dr. [nome], fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
 
 a) Unidade Operacional de Regulação Profissional e Regimes de Trabalho;
 

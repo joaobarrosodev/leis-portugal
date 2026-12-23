@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Consolidação da mobilidade intercarreiras da carreira e categoria de assistente operacional para a carreira e categoria de assistente técnico, dentro do mesmo órgão ou serviço
 
-Torna-se público que, a câmara municipal de Mesão Frio aprovou, na reunião realizada no dia 7 de setembro corrente, a consolidação das mobilidades intercarreiras da carreira e categoria de assistentes operacionais para a carreira e categoria de assistentes técnicos, dos trabalhadores Ana Isabel Guedes Queiroz, Ricardo Jorge Fernandes Fonseca, Fátima de Jesus Cardoso Pinto Lopes, Margarida da Conceição Carreira Pinto e Marisa Marlene Alves Monteiro Nunes, nos termos do artigo 99.º-A do Anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com efeitos a 1 de junho de 2021.
+Torna-se público que, a câmara municipal de Mesão Frio aprovou, na reunião realizada no dia 7 de setembro corrente, a consolidação das mobilidades intercarreiras da carreira e categoria de assistentes operacionais para a carreira e categoria de assistentes técnicos, dos trabalhadores [nome], [nome], [nome], [nome], nos termos do artigo 99.º-A do Anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com efeitos a 1 de junho de 2021.
 
 8 de setembro de 2022. - O Presidente da Câmara Municipal, Paulo Jorge Peres Teixeira da Silva.
 

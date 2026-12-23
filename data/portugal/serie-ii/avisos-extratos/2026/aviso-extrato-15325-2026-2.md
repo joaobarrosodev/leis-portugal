@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1134835200:por
 title: Aviso (extrato) n.º 15325/2026/2
 short_title: null
-summary: Conclusão do período experimental na carreira e categoria de técnico superior de José Rafael Esteves Atalaio.
+summary: Conclusão do período experimental na carreira e categoria de técnico superior de [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 15325/2026/2
 
-Nos termos do disposto nos n.os4 a 6 do artigo 46.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que o trabalhador, José Rafael Esteves Atalaio, concluiu, com sucesso, o período experimental decorrido na sequência da celebração do contrato de trabalho em funções públicas por tempo indeterminado, com o Instituto dos Registos e do Notariado, I. P., para o desempenho de funções na carreira e categoria de técnico superior, no Departamento de Gestão e Apoio Técnico-Jurídico aos Serviços de Registo, tendo sido homologada a avaliação final, por meu despacho de 1 de junho de 2026, no uso de poderes subdelegados.
+Nos termos do disposto nos n.os4 a 6 do artigo 46.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que o trabalhador, [nome], concluiu, com sucesso, o período experimental decorrido na sequência da celebração do contrato de trabalho em funções públicas por tempo indeterminado, com o Instituto dos Registos e do Notariado, I. P., para o desempenho de funções na carreira e categoria de técnico superior, no Departamento de Gestão e Apoio Técnico-Jurídico aos Serviços de Registo, tendo sido homologada a avaliação final, por meu despacho de 1 de junho de 2026, no uso de poderes subdelegados.
 
 Nos termos do disposto na alínea a) do n.º 2 do artigo 48.º da LTFP, o tempo de serviço durante o período experimental, é contado para todos os efeitos legais na carreira e categoria onde tenha decorrido.
 

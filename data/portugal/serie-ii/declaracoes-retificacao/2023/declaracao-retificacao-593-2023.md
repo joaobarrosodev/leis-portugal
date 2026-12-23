@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter saído com inexatidão o [Aviso n.º 14934/2023](https://diariodarepublica.pt/dr/detalhe/aviso/14934-2023-217600495), publicado no Diário da República, 2.ª série, n.º 154, de 9 de agosto de 2023, procede-se à respetiva retificação:
 
-Onde se lê «Ana Margarida Pereira Pais» deve ler-se «Ana Margarida Pereira Martins Pais» e onde se lê «com efeitos a 12 de junho de 2023» deve ler-se «com efeitos a 1 de maio de 2020».
+Onde se lê «[nome]» deve ler-se «[nome]» e onde se lê «com efeitos a 12 de junho de 2023» deve ler-se «com efeitos a 1 de maio de 2020».
 
 2023-08-09. - A Diretora do Departamento de Recursos Humanos, Ana Antunes.
 

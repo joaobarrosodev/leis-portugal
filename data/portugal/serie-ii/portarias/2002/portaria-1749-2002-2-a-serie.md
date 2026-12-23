@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,26 +86,26 @@ validation:
 
 Portaria n.º 1749/2002 (2.ª série). - Manda o vice-almirante Chefe do Estado-Maior da Armada, interino, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de subtenente os aspirantes da classe de fuzileiros em regime de contrato, que satisfazem as condições gerais e especiais de promoção fixadas respectivamente no artigo 56.º e na alínea a) do n.º 1 do artigo 60.º do mencionado Estatuto, a contar de 27 de Julho de 2002, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto:
 
-9600501, Manuel Augusto da Costa e Sousa.
+[número], [nome].
 
-9600201, Bruno Daniel Maio Guerrilhas.
+[número], [nome].
 
-9601401, Nuno Manuel Alves Gomes.
+[número], [nome].
 
-9600301, Duarte Fernando Martins Correia.
+[número], [nome].
 
-9601101, Hugo Miguel dos Santos Faísca.
+[número], [nome].
 
-9601301, João Henrique Cardoso da Silva.
+[número], [nome].
 
-9601501, Filipe Rodolfo Monteiro Rosa.
+[número], [nome].
 
-9600401, Pedro Amaro Valadares.
+[número], [nome].
 
-9600901, Sílvio António Piña Geraldes.
+[número], [nome].
 
-9303200, André Filipe de Castro Santos.
+[número], [nome].
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9602600, subtenente da classe de fuzileiros em regime de contrato, Luís Miguel de Amaral Neto.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], subtenente da classe de fuzileiros em regime de contrato, [nome].
 
 13 de Novembro de 2002. - O Chefe do Estado-Maior da Armada, interino, Francisco António Torres Vidal Abreu, vice-almirante.

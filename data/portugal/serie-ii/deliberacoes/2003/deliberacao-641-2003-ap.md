@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Deliberação n.º 641/2003 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 8 de Maio de 2003, foi autorizada a prorrogação do exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, com efeitos a partir de 1 de Maio de 2003, aos seguintes técnicos de diagnóstico e terapêutica de análises clínicas e saúde pública:
 
-Ana Maria Silva Correia.
+[nome].
 
-Flora Lina Rodrigues Honório.
+Flora [nome].
 
-João Carlos Morgado Ferreira.
+[nome].
 
-Maria Isabel Fino Ramalho.
+[nome].
 
-Sandra Cristina Mendes dos Santos.
+[nome].
 
 16 de Maio de 2003. - A Administradora-Delegada, Maria do Rosário Sabino.

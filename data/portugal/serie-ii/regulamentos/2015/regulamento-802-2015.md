@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:71089936:por
 title: Regulamento n.º 802/2015
 short_title: null
-summary: Regulamento de Utilização do Campo de Futebol Municipal Manuel de Jesus Mora
+summary: Regulamento de Utilização do Campo de Futebol Municipal [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Regulamento n.º 802/2015
 
-Regulamento de Utilização do Campo de Futebol Municipal Manuel de Jesus Mora
+Regulamento de Utilização do Campo de Futebol Municipal [nome]
 
 Nota Justificativa
 
@@ -106,7 +108,7 @@ Considerando que as atividades físicas e desportivas são reconhecidas como um 
 
 Considerando que o acesso fácil dos cidadãos à prática desportiva constitui portanto fator de desenvolvimento desportivo no concelho.
 
-É por isso importante regulamentar as condições de cedência e de utilização do Campo de Futebol Municipal Manuel de Jesus Mora, de forma a permitir o uso dos mesmos pela população.
+É por isso importante regulamentar as condições de cedência e de utilização do Campo de Futebol Municipal [nome], de forma a permitir o uso dos mesmos pela população.
 
 A utilização dos equipamentos municipais carece de regulamentação.
 
@@ -114,7 +116,7 @@ Assim esta edilidade, no uso da competência prevista no n.º 7 do artigo 112.º
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento rege a utilização do Campo de Futebol do Municipal Manuel de Jesus Mora.
+O presente regulamento rege a utilização do Campo de Futebol do Municipal [nome].
 
 ###### Artigo 2.º — Fins
 

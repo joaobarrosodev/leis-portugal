@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:206618593:por
 title: Deliberação (extrato) n.º 114/2023
 short_title: null
-summary: Nomeação, em comissão de serviço, para o Supremo Tribunal de Justiça do procurador-geral-adjunto Dionísio Mendes
+summary: Nomeação, em comissão de serviço, para o Supremo Tribunal de Justiça do procurador-geral-adjunto [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação (extrato) n.º 114/2023
 
-Por deliberação do Conselho Superior do Ministério Público, de 18 de janeiro de 2022, foi nomeado, em comissão de serviço, o procurador-geral-adjunto Dionísio de Apresentação Xavier Mendes para exercer funções no Supremo Tribunal de Justiça, com efeitos a partir de 1 de fevereiro de 2023.
+Por deliberação do Conselho Superior do Ministério Público, de 18 de janeiro de 2022, foi nomeado, em comissão de serviço, o procurador-geral-adjunto [nome] para exercer funções no Supremo Tribunal de Justiça, com efeitos a partir de 1 de fevereiro de 2023.
 
 20 de janeiro de 2023. - A Secretária-Geral da Procuradoria-Geral da República, Cristina Vicente.
 

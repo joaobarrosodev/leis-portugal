@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ validation:
 
 # Resolução n.º 55/2002 (2.ª série)
 
-Resolução n.º 55/2002 (2.ª série). - Em pleno exercício da sua função de vigilância da actividade venatória, foi vítima de homicídio o guarda florestal do Corpo Nacional da Guarda Florestal António Nabo Pires.
+Resolução n.º 55/2002 (2.ª série). - Em pleno exercício da sua função de vigilância da actividade venatória, foi vítima de homicídio o guarda florestal do Corpo Nacional da Guarda Florestal [nome].
 
-Instaurado inquérito nos termos e para os efeitos do [Decreto-Lei n.º 324/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1985-180180), de 6 de Agosto, demonstrou-se que António Nabo Pires perdeu a vida no exercício das suas funções na madrugada de 31 de Janeiro de 2002, quando a brigada em que estava integrado procedia a uma acção de fiscalização.
+Instaurado inquérito nos termos e para os efeitos do [Decreto-Lei n.º 324/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1985-180180), de 6 de Agosto, demonstrou-se que [nome] perdeu a vida no exercício das suas funções na madrugada de 31 de Janeiro de 2002, quando a brigada em que estava integrado procedia a uma acção de fiscalização.
 
-Decorre inequivocamente do inquérito a existência de nexo de causalidade entre o acto homicida, a conduta profissional e a morte do guarda florestal António Nabo Pires, que, no exercício da sua actividade de polícia florestal, foi inesperadamente atingido a tiro por um dos caçadores cuja actividade ilícita tinha sido detectada e que procurava identificar.
+Decorre inequivocamente do inquérito a existência de nexo de causalidade entre o acto homicida, a conduta profissional e a morte do guarda florestal [nome], que, no exercício da sua actividade de polícia florestal, foi inesperadamente atingido a tiro por um dos caçadores cuja actividade ilícita tinha sido detectada e que procurava identificar.
 
-Exemplo marcante para todos os guardas florestais e restantes funcionários da Direcção-Geral das Florestas, pela forma extremamente competente, leal, dedicada, corajosa e abnegada como em todas as circunstâncias desempenhou as suas funções, o guarda florestal António Nabo Pires dignificou a profissão que exerceu.
+Exemplo marcante para todos os guardas florestais e restantes funcionários da Direcção-Geral das Florestas, pela forma extremamente competente, leal, dedicada, corajosa e abnegada como em todas as circunstâncias desempenhou as suas funções, o guarda florestal [nome] dignificou a profissão que exerceu.
 
 Cabe ao Estado a responsabilidade de pagar, nos termos da alínea d) do n.º 1 do artigo 1.º do [Decreto-Lei n.º 74/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1970-228449), de 2 de Março, a indemnização prevista no artigo 1.º do [Decreto-Lei n.º 324/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1985-180180), de 6 de Agosto, tendo presentes os montantes indemnizatórios atribuídos pela resolução do Conselho de Ministros n.º 198/98 (2.ª série), de 10 de Dezembro, na sequência de proposta de montantes recomendados pelo Provedor de Justiça em caso idêntico, e da resolução do Conselho de Ministros n.º 122/99 (2.ª série), de 30 de Agosto.
 
@@ -108,6 +110,6 @@ Assim:
 
 Nos termos das alíneas f) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-Atribuir à viúva de António Nabo Pires, Maria Dulcinea Godinho Rodrigues Pires, uma indemnização de Euro 97 000, cujo pagamento será processado e liquidado pela Direcção-Geral das Florestas.
+Atribuir à viúva de [nome], [nome], uma indemnização de Euro 97 000, cujo pagamento será processado e liquidado pela Direcção-Geral das Florestas.
 
 26 de Abril de 2002. - O Primeiro-Ministro, José Manuel Durão Barroso.

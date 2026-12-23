@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Rectifica o aviso n.º 19638/2010, publicado no Diário da República, 2.ª série, n.º 193, de 4 de Outubro de 2010
 
-Rectifica-se que, no aviso, onde se lê «Candidato admitido ao abrigo do [Decreto-Lei n.º 29/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2001-315563) de 3 Fevereiro [...] João Carlos Campos Rodrigues Rebelo» deve-se ler-se «Candidato admitido ao abrigo do [Decreto-Lei n.º 29/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2001-315563), de 3 Fevereiro [...] José Carlos Campos Rodrigues Rebelo Santiago».
+Rectifica-se que, no aviso, onde se lê «Candidato admitido ao abrigo do [Decreto-Lei n.º 29/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2001-315563) de 3 Fevereiro [...] [nome]» deve-se ler-se «Candidato admitido ao abrigo do [Decreto-Lei n.º 29/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2001-315563), de 3 Fevereiro [...] [nome]».
 
 6 de Outubro de 2010. - O Presidente, Carlos Alberto de Sousa Pereira.
 

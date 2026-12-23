@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por deliberação do Conselho de Administração do Centro Hospitalar do Baixo A
 
 Autorizada a licença sem vencimento de longa duração, ao abrigo do estatuto do serviço nacional de saúde por remissão do artigo.18.º do Decreto-Lei n.º233/2005, de 31 de Dezembro, com efeitos a 1 de Julho de 2008, ao seguinte pessoal médico:
 
-António da Rocha Oliveira, Assistente de Ginecologia/Obstetrícia.
+[nome], Assistente de Ginecologia/Obstetrícia.
 
-Fausto José Martins da Graça Barata, Assistente Graduado de Ginecologia/Obstetrícia.
+[nome], Assistente Graduado de Ginecologia/Obstetrícia.
 
-Maria Luísa Fernandes Guerreiro Rodrigues, Assistente de Ginecologia/Obstetrícia.
+[nome], Assistente de Ginecologia/Obstetrícia.
 
 (Não carece de fiscalização prévia do Tribunal de Contas).
 

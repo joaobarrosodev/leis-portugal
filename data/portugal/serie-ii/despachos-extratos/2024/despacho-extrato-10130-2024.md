@@ -4,7 +4,7 @@ id: pt:dre:886180610:por
 title: Despacho (extrato) n.º 10130/2024
 short_title: null
 summary: Contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, na categoria de professor
-  associado com agregação, da Doutora Ana Maria Santos Bettencourt.
+  associado com agregação, da Doutora [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por despacho de 03/04/2023, do Reitor da Universidade do Minho:
 
-Doutora Ana Maria Santos Bettencourt - autorizado o contrato de trabalho em funções públicas por tempo indeterminado em regime de tenure, na categoria de Professor Associado com Agregação, na área disciplinar de Arqueologia, do Instituto de Ciências Sociais, do mapa de pessoal da Universidade do Minho, na sequência de procedimento concursal, com efeitos a partir de 03/04/2023, com direito à remuneração base de 4.522,35€, correspondente ao nível remuneratório entre 75/76, da tabela remuneratória única. (Isento de Fiscalização Prévia do TC).
+Doutora [nome] - autorizado o contrato de trabalho em funções públicas por tempo indeterminado em regime de tenure, na categoria de Professor Associado com Agregação, na área disciplinar de Arqueologia, do Instituto de Ciências Sociais, do mapa de pessoal da Universidade do Minho, na sequência de procedimento concursal, com efeitos a partir de 03/04/2023, com direito à remuneração base de 4.522,35€, correspondente ao nível remuneratório entre 75/76, da tabela remuneratória única. (Isento de Fiscalização Prévia do TC).
 
 7 de agosto de 2024. - A Diretora de Serviços, Aleida Lopes Vaz Carvalho.
 

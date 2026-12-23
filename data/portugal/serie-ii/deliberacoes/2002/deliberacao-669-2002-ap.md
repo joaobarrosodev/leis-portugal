@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 669/2002 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 30 de Janeiro de 2002:
 
-Cláudia Sofia Garcia de Matos Oliveira, técnica de cardiopneumografia de 2.ª classe, em regime de contrato de trabalho a termo certo no Hospital de Santa Marta - nomeada técnica de cardiopneumografia de 2.ª classe do quadro do Hospital de Santa Marta.
+[nome], técnica de cardiopneumografia de 2.ª classe, em regime de contrato de trabalho a termo certo no Hospital de Santa Marta - nomeada técnica de cardiopneumografia de 2.ª classe do quadro do Hospital de Santa Marta.
 
-Maria Inês César Figueira e Sónia Sofia da Silva Coito, técnicas de cardiopneumografia de 2.ª classe, em regime de contrato de trabalho a termo certo no Hospital de Santa Marta - nomeadas técnicas de cardiopneumografia de 2.ª classe do quadro do Hospital de Santa Marta.
+[nome], técnicas de cardiopneumografia de 2.ª classe, em regime de contrato de trabalho a termo certo no Hospital de Santa Marta - nomeadas técnicas de cardiopneumografia de 2.ª classe do quadro do Hospital de Santa Marta.
 
-Sofia Batalha Reis de Almeida Santos - nomeada técnica de cardiopneumografia de 2.ª classe do quadro do Hospital de Santa Marta.
+[nome] - nomeada técnica de cardiopneumografia de 2.ª classe do quadro do Hospital de Santa Marta.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

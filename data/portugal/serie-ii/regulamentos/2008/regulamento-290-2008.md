@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Luís Manuel da Silva Azevedo, Presidente da Câmara Municipal de Alcanena.
 
 Torna público que em cumprimento da deliberação tomada na reunião da Câmara Municipal realizada no dia 12 de Maio de 2008, e de acordo com o preceituado nos artigos 117.º e 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e revisto pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, se procede à apreciação pública e recolha de sugestões do projecto de regulamento supra mencionado, cujo texto faz parte integrante do presente regulamento.
 
-Os interessados deverão dirigir, por escrito, as suas sugestões ao Presidente da Câmara Municipal de Alcanena, Praça 8 de Maio, 2380-037 Alcanena, fax n.º 249 881502, e-mail: geral@cm-alcanena.pt, no prazo de 30 dias úteis a contar da data da presente publicação.
+Os interessados deverão dirigir, por escrito, as suas sugestões ao Presidente da Câmara Municipal de Alcanena, Praça 8 de Maio, 2380-037 Alcanena, fax n.º [número], e-mail: geral@cm-alcanena.pt, no prazo de 30 dias úteis a contar da data da presente publicação.
 
 Para constar se publica o presente aviso e outros de igual teor que vão ser afixados nos lugares públicos do costume.
 

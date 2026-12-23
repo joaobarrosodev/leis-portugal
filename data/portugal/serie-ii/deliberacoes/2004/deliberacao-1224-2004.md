@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1224/2004
 
-Deliberação n.º 1224/2004. - Por deliberação de 8 de Setembro de 2004 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a equiparação a bolseiro para frequência do 2.º curso de pós-graduação em Enfermagem de Emergência, a tempo parcial, de 20 de Setembro de 2004 a 24 de Março de 2005, à enfermeira Rosa de Fátima Martins de Carvalho (Centro de Saúde da Póvoa de Lanhoso). (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+Deliberação n.º 1224/2004. - Por deliberação de 8 de Setembro de 2004 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a equiparação a bolseiro para frequência do 2.º curso de pós-graduação em Enfermagem de Emergência, a tempo parcial, de 20 de Setembro de 2004 a 24 de Março de 2005, à enfermeira [nome] (Centro de Saúde da Póvoa de Lanhoso). (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 22 de Setembro de 2004. - O Coordenador, Carlos de Carvalho Moreira.

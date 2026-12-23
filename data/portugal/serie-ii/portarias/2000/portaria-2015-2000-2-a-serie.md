@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Santa Casa da Misericórdia de Alvor do prédio rústico com a área de 24 400 m2 inscrito na matriz predial urbana da freguesia de Alvor sob o artigo 50.º, descrito na Conservatória do Registo Predial de Portimão sob o n.º 2417/170696 e registado a favor do Estado pela inscrição G-1.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Santa Casa da Misericórdia de Alvor do prédio rústico com a área de 24 400 m2 inscrito na matriz predial urbana da freguesia de Alvor sob o artigo [número].º, descrito na Conservatória do Registo Predial de Portimão sob o n.º [número] e registado a favor do Estado pela inscrição G-1.
 
 2.º Reconhecer o interesse público da cessão, uma vez que se destina a construção de lar, colónia de férias e equipamentos de apoio à terceira idade e a desenvolvimento de um projecto de piscicultura.
 

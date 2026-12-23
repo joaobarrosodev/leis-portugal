@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,15 +100,15 @@ Deliberação n.º 2804/2005 - AP. - Por deliberação da vogal do conselho de a
 
 Enfermeiro:
 
-Daniela Patrícia Oliveira Ventura e Bruno Roberto Silva Chamusca - 18 de Abril de 2005.
+[nome] - 18 de Abril de 2005.
 
 Técnica de análises clínicas e de saúde pública:
 
-Andreia Catarina Campos Sousa - 28 de Março de 2005.
+[nome] - 28 de Março de 2005.
 
 Assistente administrativa:
 
-Maria de Fátima Oliveira Cipriano Alves Martins - 28 de Março de 2005.
+[nome] - 28 de Março de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

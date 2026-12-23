@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,362 +88,362 @@ Deliberação n.º 2074/2001 - AP. - Por deliberação do conselho de administra
 
 1 de Novembro de 2001:
 
-Paula Margarida Vilas Boas da Silva Ferreira.
+[nome].
 
 1 de Dezembro de 2001:
 
-Adela Perez Casanova.
+[nome].
 
-Amália Dias Oliveira Santos.
+[nome].
 
-Ana Alexandrina Freitas Martins.
+[nome].
 
-Ana Felismina Monteiro Veloso.
+[nome].
 
-Ana Isabel Rodrigues Ferreira.
+[nome].
 
-Ana Margarida Pontes Gomes Costa.
+[nome].
 
-Ana Maria Costa Oliveira.
+[nome].
 
-Ana Maria Freitas Teixeira.
+[nome].
 
-Ana Maria Sampaio Araújo Correia.
+[nome].
 
-Ana Paula Freitas Henriques.
+[nome].
 
-Ana Paula Marques Costa Silva.
+[nome].
 
-Ana Raquel Silva Almeida Cardoso.
+[nome].
 
-Ana Sofia Leal Dias Lopes Gaspar.
+[nome].
 
-Anabela Mendes Pereira.
+[nome].
 
-Anabela Pereira dos Santos.
+[nome].
 
-Anabela Silva Simões Rocha.
+[nome].
 
-Andreia Maria da Rocha Barbosa.
+[nome].
 
-Ângela Maria Castro Bernardo.
+[nome].
 
-António José Correia Oliveira.
+[nome].
 
-António José Silva Amorim.
+[nome].
 
-António Manuel Conceição Rodrigues.
+[nome].
 
-António Ribeiro da Silva.
+[nome].
 
-Augusta Maria Soares Rocha Moreira Tavares.
+[nome].
 
-Bruno Emanuel Teles Santos Almeida.
+[nome].
 
-Bruno Filipe Martins de Sousa.
+[nome].
 
-Camila Maria Mota Vieira Silva.
+[nome].
 
-Carla Fernanda Lisboa Pacheco.
+[nome].
 
-Carla Maria Martins.
+[nome].
 
-Carla Quitéria Martins Teixeira Rodrigues.
+[nome].
 
-Carla Sandra Marques Silva Gonçalves.
+[nome].
 
-Carla Susana Almeida Gouveia.
+[nome].
 
-Carlos Manuel Coutinho Silva Leite.
+[nome].
 
-Cármen Judite Moreira Pacheco.
+[nome].
 
-Carminda Neves Silva.
+[nome].
 
-Carolina da Silva Castro de Moura Grifo.
+[nome].
 
-César Luís Martins Freitas Cruz.
+[nome].
 
-Cláudia Florbela Moreira Ribeiro.
+[nome].
 
-Cláudia Patrício Franco Silva.
+[nome].
 
-Cláudia Sofia Guimarães Carvalho Rebelo Fernandes.
+[nome].
 
-Cristina Maria Azevedo Silva Loureiro.
+[nome].
 
-Cristina Maria Cabral Isidro Gomes.
+[nome].
 
-Cristina Maria Fernandes Gonçalves.
+[nome].
 
-David José Alferes Vermelho.
+[nome].
 
-Deolinda Silva Torres.
+[nome].
 
-Elisa Oliveira Rocha.
+[nome].
 
-Elizabete Maria Malheiros Coelho.
+[nome].
 
-Elizabete Vilela Moreiras Lopes.
+[nome].
 
-Elvira Maria Martins Sousa Moreira.
+[nome].
 
-Ema Paula Magalhães de Almeida Lemos.
+[nome].
 
-Ermelinda Lurdes Fidalgo Silva.
+[nome].
 
-Esmeralda Áurea Gomes Silva.
+[nome].
 
-Esmeralda Maria Duarte Pacheco.
+[nome].
 
-Eugénia Maria Costa Pinto.
+[nome].
 
-Eurídice Augusta Ferreira Pinheiro Aguiar.
+[nome].
 
-Filipe Miguel Santos Pedroso.
+[nome].
 
-Francisco José Monteiro Cardoso.
+[nome].
 
-Glória Abreu Pires.
+[nome].
 
-Helena Maria Ferreira Nogueira.
+[nome].
 
-Helena Maria Lopes Sousa Ribeiro.
+[nome].
 
-Iracema Barreira Alves Santos Assis.
+[nome].
 
-Iracema Verónica Afonso Fernandes.
+[nome].
 
-Isabel Cristina Pinto Leite.
+[nome].
 
-Isabel Maria Vieira Moreira.
+[nome].
 
-Isidro Tavares Campas.
+[nome].
 
-Israel Filipe Alves Ferreira.
+[nome].
 
-João António Moreira Amaral.
+[nome].
 
-João Francisco Pinto Caldas.
+[nome].
 
-João Manuel Moura Sousa.
+[nome].
 
-Joaquim Tibério Ribeiro.
+[nome].
 
-José António Grade Tavares.
+[nome].
 
-José Carlos Guimarães Fernandes.
+[nome].
 
-José Filipe Silva Sousa.
+[nome].
 
-Laura Lucília Santos Neves.
+[nome].
 
-Laurinda Cristino Afonso Branco Vicente.
+[nome].
 
-Lucília Maria Botelho Albuquerque Valente Silva.
+[nome].
 
-Luís Alexandre Ferreira Pereira Simões.
+[nome].
 
-Luís Pedro Santos Oliveira.
+[nome].
 
-Manuel Ricardo Brito Santos Oliveira.
+[nome].
 
-Marco Nuno Santos Alves.
+[nome].
 
-Margarida Manuela Silva Leal.
+[nome].
 
-Margarida Maria Bolota Belchior.
+[nome].
 
-Maria Alexandra Santos Abrantes Lage.
+[nome].
 
-Maria Alice Almeida Couto.
+[nome].
 
-Maria Alice Vasconcelos Azevedo.
+[nome].
 
-Maria Amélia Nogueira Rodrigues.
+[nome].
 
-Maria Angélica Santos Monteiro Tomás.
+[nome].
 
-Maria Carla Silva Gonçalves Rodrigues Silva.
+[nome].
 
-Maria Cecília Rodrigues Faria Rego.
+[nome].
 
-Maria Conceição Soares Ribeiro Martins.
+[nome].
 
-Maria Cristina Rodrigues Ferreira Lázaro Coelho.
+[nome].
 
-Maria da Conceição Dinis Teixeira Rocha Vieira.
+[nome].
 
-Maria da Conceição Teixeira Pires Sequeira.
+[nome].
 
-Maria da Luz Pinho Ferreira Pinto.
+[nome].
 
-Maria de Fátima Alves Oliveira Lopes.
+[nome].
 
-Maria de Fátima Rodrigues Gonçalves.
+[nome].
 
-Maria de Fátima Rodrigues Peixoto Quelhas.
+[nome].
 
-Maria de Jesus Morais Domingues.
+[nome].
 
-Maria de Lurdes Esteves Silva.
+[nome].
 
-Maria de Lurdes Fernandes Pereira.
+[nome].
 
-Maria do Carmo Ribeiro Leite.
+[nome].
 
-Maria do Rosário Rocha Porfírio.
+[nome].
 
-Maria Elisa Rodrigues Barros.
+[nome].
 
-Maria Elisabete Azevedo Pereira.
+[nome].
 
-Maria Emília Gomes Pinheiro Simas.
+[nome].
 
-Maria Emília Moreira Ferreira.
+[nome].
 
-Maria Fernanda Bastos Machado.
+[nome].
 
-Maria Fernanda Pina.
+[nome].
 
-Maria Glória Moreira de Sá.
+[nome].
 
-Maria Graça Santos Pires.
+[nome].
 
-Maria Hermínia Pinto Fontoura.
+[nome].
 
-Maria Isabel Valente Almeida Alves.
+[nome].
 
-Maria Jacinta Machado Cruz Costa.
+[nome].
 
-Maria João Teixeira Cabral Simões.
+[nome].
 
-Maria José Ferreira Teixeira.
+[nome].
 
-Maria José Jesus Almeida Garcia.
+[nome].
 
-Maria José Monteiro Silva.
+[nome].
 
-Maria José Soares Gonçalves Leão.
+[nome].
 
-Maria Leonor Santos Lopes.
+[nome].
 
-Maria Lília Rodrigues Vilar Ferreira.
+[nome].
 
-Maria Manuela Maio Brazão.
+[nome].
 
-Maria Natália Oliveira Santos Fadigas Perestrelo.
+[nome].
 
-Maria Paula Barroso Vilas Boas Miranda.
+[nome].
 
-Maria Paula Castanheira Sequeira Pires.
+[nome].
 
-Maria Rosa Baptista.
+[nome].
 
-Maria Rosa Sousa Carvalho Dias.
+[nome].
 
-Maria Teresa Costa Dias Silva.
+[nome].
 
-Maria Teresa Jesus Oliveira Fonseca.
+[nome].
 
-Maria Teresa Rodrigues Afonso.
+[nome].
 
-Maria Vitória Silva Emerênciano.
+[nome].
 
-Maribel Alves Almeida.
+[nome].
 
-Marlene Resende Pinto.
+[nome].
 
-Marta Cristina Amorim Pedroso.
+[nome].
 
-Marta Filipa Carvalho Moreira Silva.
+[nome].
 
-Marta Rosário Azevedo Mota.
+[nome].
 
-Miguel Armando Pereira da Silva.
+[nome].
 
-Natália Clemência Gonçalves Martins.
+[nome].
 
-Natália Maria Baptista Ferreira Lino Oliveira.
+[nome].
 
-Olga Maria Mendes Nunes.
+[nome].
 
-Olinda Fátima Gonçalves Baltazar Fontoura.
+[nome].
 
-Olívia Maria Oliveira Silva.
+[nome].
 
-Olívia Maria Saraiva Cunha Silva.
+[nome].
 
-Paula Alexandra Durana Valente.
+[nome].
 
-Paula Alexandra Santos Cavalheiro.
+[nome].
 
-Paula Cristina Malheiro dos Santos.
+[nome].
 
-Paula Cristina Ribeiro Costa Soares.
+[nome].
 
-Paula Cristina Sá Rangel.
+[nome].
 
-Paula Cristina Silva Aires.
+[nome].
 
-Paula Cristina Tibério Alves.
+[nome].
 
-Paulo Jorge Rocha Couto.
+[nome].
 
-Paulo Sérgio Morais Martins.
+[nome].
 
-Pedro Manuel Soares Vieira.
+[nome].
 
-Raquel Luís Lourenço Costa Madureira.
+[nome].
 
-Ricardo Manuel Ramos Morgado G. Teixeira.
+[nome].
 
-Rosa Maria Fernandes Oliveira.
+[nome].
 
-Rui Fernando Leal Soares da Costa.
+[nome].
 
-Rui Jorge Teixeira Ferreira.
+[nome].
 
-Sandra Cristina Pavão Ramalho Oliveira.
+[nome].
 
-Sandra Maria Cruz Pestana.
+[nome].
 
-Sara Conceição Rodrigues Luís.
+[nome].
 
-Sílvia Cristina Vieira Castro Machado.
+[nome].
 
-Sílvia Maria Barros Pedrosa.
+[nome].
 
-Sílvia Maria Guedes Moreira Teixeira.
+[nome].
 
-Simone Anjos Pereira Gonçalves.
+[nome].
 
-Sónia Fernanda Machado Pereira.
+[nome].
 
-Sónia Helena Monteiro Alves.
+[nome].
 
-Sónia Luísa Oliveira Dias.
+[nome].
 
-Sónia Margarida Sousa Marques.
+[nome].
 
-Sónia Maria Pereira Silva Barbosa.
+[nome].
 
-Susana Cristina Soares de Almeida Pinho.
+[nome].
 
-Susana Maria Carvalho Pinho.
+[nome].
 
-Susana Maria Gouveia Soares.
+[nome].
 
-Teresa Assunção Correia Trigo Dias.
+[nome].
 
-Teresa Maria da Silveira Alexandrino Moreira.
+[nome].
 
-Teresa Rodrigues de Sousa.
+[nome].
 
-Vera Lúcia Almeida Silva Costa.
+[nome].
 
-Vera Lúcia Soares Gomes.
+[nome].
 
-Vitalina Maria Rodrigues Pinto.
+[nome].
 
 13 de Novembro de 2001. - O Presidente do Conselho de Administração, António Joaquim Sousa e Silva.

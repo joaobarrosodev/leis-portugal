@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Para conhecimento dos interessados torna-se pública, após deliberação tomada
 
 Lista de classificação final:
 
-1 - Dr.ª Maria Helena Leite Ramalho - 17,681 valores (dezassete valores e seiscentos e oitenta e um milésimas)
+1 - Dr.ª [nome] - 17,681 valores (dezassete valores e seiscentos e oitenta e um milésimas)
 
-2 - Dr. Hugo Pedro Silva e Costa Rodrigues - 17,195 valores (dezassete valores e cento e noventa e cinco milésimas)
+2 - Dr. [nome] - 17,195 valores (dezassete valores e cento e noventa e cinco milésimas)
 
-3 - Dr.ª Maria Isabel Silva de Sousa Martinho Loureiro Pipa - 13,716 valores (treze valores e setecentos e dezasseis milésimas)
+3 - Dr.ª [nome] - 13,716 valores (treze valores e setecentos e dezasseis milésimas)
 
 6 de novembro de 2026. - A Vogal Executiva do Conselho de Administração, Lúcia Silva Marinho.
 

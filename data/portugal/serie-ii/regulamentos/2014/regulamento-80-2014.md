@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -466,9 +468,9 @@ h) O Código do Procedimento Administrativo.
 
 O presente Regulamento e a tabela de taxas e licenças (Anexo I) entram em vigor 15 dias após a aprovação em Assembleia de Freguesia e respetiva publicação em edital a afixar no edifício da sede da Junta de Freguesia.
 
-Aprovada em Reunião do Executivo em 11 de setembro de 2012. - João Inácio dos Reis Lopes Barreto, presidente - Manuel José Lima Cerqueira, secretário - José Fernando de Miranda Gonçalves dos Santos, tesoureiro.
+Aprovada em Reunião do Executivo em 11 de setembro de 2012. - [nome], presidente - [nome], secretário - [nome], tesoureiro.
 
-Aprovada em sessão da Assembleia de Freguesia de 28 de setembro de 2012. - Alípio Gonçalves Matos, presidente - Paulino Manuel Martins Silva, secretário.
+Aprovada em sessão da Assembleia de Freguesia de 28 de setembro de 2012. - [nome], presidente - [nome], secretário.
 
 ## ANEXO I — Tabela geral de taxas e licenças
 

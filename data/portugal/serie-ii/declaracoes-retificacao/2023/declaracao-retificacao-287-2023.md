@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,12 +105,12 @@ Por ter sido publicado com inexatidão, informa-se que o [Contrato (extrato) n.�
 
 Onde se lê:
 
-«foi celebrado Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, em regime de dedicação exclusiva, com um período experimental de 5 anos, nos termos da Lei Geral do Trabalho em Funções Públicas e do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de novembro, na redação dada pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto, e alterado pela [Lei n.º 8/2010](https://diariodarepublica.pt/dr/detalhe/lei/8-2010-615031), de 13 de maio, com o Professor Auxiliar, Diogo Nuno Gouveia Torres Feio»
+«foi celebrado Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, em regime de dedicação exclusiva, com um período experimental de 5 anos, nos termos da Lei Geral do Trabalho em Funções Públicas e do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de novembro, na redação dada pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto, e alterado pela [Lei n.º 8/2010](https://diariodarepublica.pt/dr/detalhe/lei/8-2010-615031), de 13 de maio, com o Professor Auxiliar, [nome]»
 
 deve ler-se:
 
-«foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, em regime de tempo integral, com um período experimental de cinco anos, nos termos da Lei Geral do Trabalho em Funções Públicas e do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de novembro, na redação dada pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto, e alterado pela [Lei n.º 8/2010](https://diariodarepublica.pt/dr/detalhe/lei/8-2010-615031), de 13 de maio, com o professor auxiliar Diogo Nuno Gouveia Torres Feio»
+«foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, em regime de tempo integral, com um período experimental de cinco anos, nos termos da Lei Geral do Trabalho em Funções Públicas e do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de novembro, na redação dada pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto, e alterado pela [Lei n.º 8/2010](https://diariodarepublica.pt/dr/detalhe/lei/8-2010-615031), de 13 de maio, com o professor auxiliar [nome]»
 
-23 de março de 2023. - O Chefe da Divisão de Pessoal Civil, António da Silva Cardoso, Coronel de Infantaria.
+23 de março de 2023. - O Chefe da Divisão de Pessoal Civil, [nome], Coronel de Infantaria.
 
 316322937

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,81 +105,9 @@ Ao abrigo do disposto nos n.os 2 e 3 do artigo 12.º do Regulamento de Publicaç
 
 Onde se lê:
 
-«Nota curricular de Joaquim José Martins Guerra
+«Nota curricular de [nome]
 
-1 - Dados pessoais:
-
-Nome: Joaquim José Martins Guerra;
-
-Natural: Luanda-Angola;
-
-Ano de nascimento: 1966.
-
-2 - Habilitações académicas:
-
-Licenciatura em Engenharia Eletrónica e Telecomunicações pela Universidade de Aveiro;
-
-Programa Avançado em Gestão para Executivos em Telecomunicações e Tecnologias Informação;
-
-(PAGETTI) pela Católica Lisbon School of Business and Economics;
-
-Executive Master in Business Administration (eMBA) pela IESE - AESE Business School;
-
-Programa Avançado em Negociação e Influência pela Stanford Graduate School of Business.
-
-3 - Experiência profissional:
-
-Membro da comissão executiva e do conselho de administração da TAP, SGPS, TAP, S. A., e Portugália;
-
-Presidente do conselho de administração da CATERINGPOR - Catering de Portugal, S. A.;
-
-Vogal do conselho de administração da UCS - Cuidados Integrados de Saúde, S. A.;
-
-Chief procurement and real estate officer da TAP Air Portugal;
-
-Procurement director para a Europa da NetJets;
-
-Diretor de Compras do Grupo REN;
-
-Desenvolvimento de Negócio e Fusões & Aquisições Manager na PT Investimentos Internacionais;
-
-Procurement manager na PT Compras;
-
-Technical account manager na Alcatel Portugal e Lucent Technologies.»
-
-deve ler-se:
-
-«Nota curricular de Joaquim José Martins Guerra
-
-1 - Dados pessoais:
-
-Nome: Joaquim José Martins Guerra;
-
-Natural: Luanda-Angola;
-
-Ano de nascimento: 1966.
-
-2 - Habilitações académicas:
-
-MBA pelo ISCTE;
-
-Pós-graduação em Gestão para Juristas pela Escola de Gestão Empresarial - Atlantic Business School;
-
-Pós-graduação em Direito das Empresas pela Faculdade de Direito da Universidade de Coimbra;
-
-Licenciatura em Direito pela Faculdade de Direito da Universidade de Lisboa.
-
-3 - Experiência profissional:
-
-Chefe do Gabinete do Presidente do Conselho de Administração da Comboios de Portugal, E. P. E.;
-
-Diretor de Relações Internacionais, Institucionais e Segurança da Comboios de Portugal, E. P. E.;
-
-Presidente do conselho de administração da Plataforma Ferroviária Portuguesa da Comboios de Portugal, E. P. E.;
-
-Consultor jurídico, jurista, advogado;
-
-Maquinista da CP - Comboios de Portugal, E. P. E.»
+[…]
 
 28 de setembro de 2022. - A Chefe do Gabinete, Maria Antónia Barbosa de Araújo.
 

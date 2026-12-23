@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:74010366:por
 title: Portaria n.º 76/2016
 short_title: null
-summary: Determina a passagem ao estado de desarmamento do NRP Baptista de Andrade para abate a partir de 29 de abril de 2016
+summary: Determina a passagem ao estado de desarmamento do NRP [nome] para abate a partir de 29 de abril de 2016
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 # Portaria n.º 76/2016
 
-O NRP Baptista de Andrade é uma corveta construída nos Estaleiros Navais de Cartagena em Espanha, tendo sido aumentada ao efetivo dos navios da Armada em 19 de novembro de 1974;
+O NRP [nome] é uma corveta construída nos Estaleiros Navais de Cartagena em Espanha, tendo sido aumentada ao efetivo dos navios da Armada em 19 de novembro de 1974;
 
-Considerando a necessidade de passar o NRP Baptista de Andrade ao estado de desarmamento, com vista ao seu posterior abate ao efetivo dos navios de guerra;
+Considerando a necessidade de passar o NRP [nome] ao estado de desarmamento, com vista ao seu posterior abate ao efetivo dos navios de guerra;
 
 Assim, ao abrigo do disposto na alínea a) do n.º 1 do artigo 17.º da [Lei Orgânica n.º 1-A/2009](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-a-2009-345291), de 7 de julho, alterada pela [Lei Orgânica n.º 6/2014](https://diariodarepublica.pt/dr/detalhe/lei-organica/6-2014-56384929), de 1 de setembro (LOBOFA);
 
@@ -100,7 +102,7 @@ Determino:
 
 ###### Artigo único — Passagem ao estado de desarmamento
 
-O NRP Baptista de Andrade passa ao estado de desarmamento para abate, a partir de 29 de abril de 2016.
+O NRP [nome] passa ao estado de desarmamento para abate, a partir de 29 de abril de 2016.
 
 22-03-2016. - O Almirante Chefe do Estado-Maior da Armada, Luís Manuel Fourneaux Macieira Fragoso, Almirante.
 

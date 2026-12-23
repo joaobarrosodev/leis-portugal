@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 1212/2003
 
-Deliberação n.º 1212/2003. - A firma Novo Nordisk - Comércio de Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Insulatard Novolet, suspensão injectável 100 U.I./ml, concedida em 5 de Fevereiro de 1991, consubstanciada na autorização com o registo n.º 8701235.
+Deliberação n.º 1212/2003. - A firma Novo Nordisk - Comércio de Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], suspensão injectável 100 U.I./ml, concedida em 5 de Fevereiro de 1991, consubstanciada na autorização com o registo n.º 8701235.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Insulatard Novolet, suspensão injectável 100 U.I./ml, na apresentação caneta pré-carregada, 1,5ml.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento [nome], suspensão injectável 100 U.I./ml, na apresentação caneta pré-carregada, 1,5ml.
 
-Assim, a pedido da sociedade Novo Nordisk - Comércio de Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Insulatard Novolet, suspensão injectável 100 U.I./ml, consubstanciada no registo n.º 8701235, e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade Novo Nordisk - Comércio de Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], suspensão injectável 100 U.I./ml, consubstanciada no registo n.º 8701235, e anular o respectivo registo no INFARMED.
 
 Mais delibera o conselho de administração do INFARMED, nos termos do artigo 16.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, que a presente revogação seja publicada no Diário da República, 2.ª série.
 

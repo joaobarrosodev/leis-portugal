@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1137/2000 - AP. - Por deliberação do conselho de administração deste Centro de 16 de Maio de 2000:
 
-Fátima Maria Mendes Hortênsio Sequeira Ribeiro, técnica especialista de radioterapia, do quadro de pessoal deste Centro, de nomeação definitiva - autorizada a praticar o regime de horário acrescido, 42 horas semanais, a partir de 1 de Julho de 2000, e pelo período de um ano. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica especialista de radioterapia, do quadro de pessoal deste Centro, de nomeação definitiva - autorizada a praticar o regime de horário acrescido, 42 horas semanais, a partir de 1 de Julho de 2000, e pelo período de um ano. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 6 de Junho de 2000. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

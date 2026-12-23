@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -354,7 +356,7 @@ As presentes normas regulamentares entram em vigor no dia imediatamente a seguir
 
 ## ANEXO — Estrutura curricular do Doutoramento em Arquitetura dos Territórios Metropolitanos Contemporâneos
 
-Ciclo de estudos: Arquitetura dos Territórios Metropolitanos Contemporâneos (Architecture of Contemporary Metropolitan Territories).
+Ciclo de estudos: Arquitetura dos Territórios Metropolitanos Contemporâneos (Architecture of [nome]).
 
 Grau ou diploma: Doutor.
 
@@ -366,7 +368,7 @@ Duração normal do curso: 3 anos (6 semestres).
 
 Opções, ramos, ou outras formas de organização de percursos alternativos em que o curso se estruture (se aplicável):
 
-Especialidade em Cidades e Territórios (Speciality in Cities and Territories)
+Especialidade em Cidades e Territórios (Speciality in Cities and [nome])
 
 Especialidade em Arquitetura Digital (Speciality in Digital Architecture)
 
@@ -382,11 +384,11 @@ Especialidade em arquitetura digital:
 
 Observações
 
-Aos estudantes que obtenham aproveitamento nas unidades curriculares do primeiro ano deste ciclo de estudos, no total de 60 créditos (ECTS), é atribuído o Diploma de Estudos Avançados em Arquitetura dos Territórios Metropolitanos Contemporâneos (Advanced Postgraduate Diploma in Architecture of Contemporary Metropolitan Territories), com indicação da respetiva especialidade.
+Aos estudantes que obtenham aproveitamento nas unidades curriculares do primeiro ano deste ciclo de estudos, no total de 60 créditos (ECTS), é atribuído o Diploma de Estudos Avançados em Arquitetura dos Territórios Metropolitanos Contemporâneos (Advanced Postgraduate Diploma in Architecture of [nome]), com indicação da respetiva especialidade.
 
 Plano de Estudos do doutoramento em Arquitetura dos Territórios Metropolitanos Contemporâneos
 
-(Doctoral Studies in Architecture of Contemporary Metropolitan Territories)
+(Doctoral Studies in Architecture of [nome])
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/08/156000000/2545925462.pdf)
 

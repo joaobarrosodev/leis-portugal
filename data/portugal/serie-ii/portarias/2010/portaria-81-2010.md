@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2627720:por
 title: Portaria n.º 81/2010
 short_title: null
-summary: Promoção ao posto de ALF do ASPOF TOCART 135922-D, Bruno Filipe Leal de Sousa
+summary: Promoção ao posto de ALF do ASPOF TOCART [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,14 +98,14 @@ Alferes:
 
 TOCART:
 
-ASPOF TOCART 135922 D Bruno Filipe Leal de Sousa BA4
+ASPOF TOCART [número] D [nome] BA4
 
 Conta a antiguidade e os efeitos administrativos desde 15 de Agosto de 2009.
 
-Fica colocado na respectiva lista de antiguidade à esquerda do ALF TOCART 135925-J Fábio Nuno Dias Camacho.
+Fica colocado na respectiva lista de antiguidade à esquerda do ALF TOCART [número] [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Ministério da Defesa Nacional, 5 de Janeiro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Ministério da Defesa Nacional, 5 de Janeiro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 202822812

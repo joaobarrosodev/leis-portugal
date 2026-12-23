@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 672/2002 (2.ª série)
 
-Portaria n.º 672/2002 (2.ª série). - Louvo o sargento-chefe de artilharia 02800280, António Manuel Fialho Fortunato, pela extraordinária dedicação e elevado profissionalismo revelados no desempenho das funções que lhe estão atribuídas no Gabinete de Comunicação e Relações Públicas.
+Portaria n.º 672/2002 (2.ª série). - Louvo o sargento-chefe de artilharia [número], [nome], pela extraordinária dedicação e elevado profissionalismo revelados no desempenho das funções que lhe estão atribuídas no Gabinete de Comunicação e Relações Públicas.
 
 Militar dinâmico, demonstrando constantemente vontade de bem servir, boa capacidade de trabalho e disponibilidade permanente, revelou possuir também conhecimentos técnico-profissionais elevados com particular evidência para a área do secretariado e gestão de pessoal.
 
@@ -98,6 +100,6 @@ Por tudo o que foi referido, é de inteira justiça tornar pública a sua acçã
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 26.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de cobre de serviços distintos o sargento-chefe de artilharia 02800280, António Manuel Fialho Fortunato.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 26.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de cobre de serviços distintos o sargento-chefe de artilharia [número], [nome].
 
 25 de Março de 2002. - O Ministro da Defesa Nacional, Rui Eduardo Ferreira Rodrigues Pena.

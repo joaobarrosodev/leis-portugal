@@ -32,7 +32,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:1071481441:por#art-3'
     detail: É revogada a [Portaria n.º 846/2023], de 20 de dezembro.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -149,7 +151,7 @@ Ao abrigo do disposto nos artigos 5.º e 6.º do [Decreto-Lei n.º 56/81](https:
 | Argel ... | 1 | - | 1 | 2 | Bamako, Niamei, Trípoli. |
 | Berlim ... | 1 | 1 | 1 | 3 | Talin, Varsóvia, Vílnius. |
 | Bissau ... | 1 | - | 1 | 2 | Abuja, Dacar. |
-| Brasília ... | 1 | - | - | 1 | Buenos Aires, Montevideu, Santiago do Chile. |
+| Brasília ... | 1 | - | - | 1 | [nome], Montevideu, Santiago do Chile. |
 | Bucareste ... | 1 | - | - | 1 | Kiev, Riga. |
 | Cidade da Praia ... | 1 | - | - | 1 | Abidjan. |
 | Díli ... | 1 | - | 1 | 2 | Camberra, Jacarta, Nova Deli. |

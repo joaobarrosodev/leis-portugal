@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:73864805:por
 title: Portaria n.º 69/2016
 short_title: null
-summary: Operação militar EUNAVFOR MED SOPHIA
+summary: Operação militar [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,13 +114,13 @@ validation:
 
 Tendo presente a atual situação de emergência humanitária decorrente do fluxo de migrantes no mar Mediterrâneo, o Conselho Europeu salientou que a União Europeia mobilizará todos os meios à sua disposição para impedir que mais vidas se percam no mar e para combater as causas profundas desta situação.
 
-Neste sentido, através da Decisão (PESC) 2015/778, de 18 de maio de 2015, o Conselho da União Europeia aprovou o conceito de gestão de crises para uma operação militar da União Europeia no quadro da Política Comum de Segurança e Defesa. Esta operação militar, denominada EUNAVFOR MED SOPHIA, tem como objetivo contribuir para o desmantelamento do modelo de negócio das redes de introdução clandestina de migrantes e de tráfico de pessoas na zona sul do Mediterrâneo central, efetuando esforços sistemáticos para, em conformidade com o direito internacional aplicável, incluindo a Convenção das Nações Unidas sobre o Direito do Mar de 1982 e as resoluções do Conselho de Segurança das Nações Unidas, identificar, capturar e destruir navios e bens utilizados, ou que se suspeita serem utilizados, pelos traficantes e pelas pessoas suspeitas de estarem envolvidas na introdução clandestina de migrantes na União Europeia.
+Neste sentido, através da Decisão (PESC) 2015/778, de 18 de maio de 2015, o Conselho da União Europeia aprovou o conceito de gestão de crises para uma operação militar da União Europeia no quadro da Política Comum de Segurança e Defesa. Esta operação militar, denominada [nome], tem como objetivo contribuir para o desmantelamento do modelo de negócio das redes de introdução clandestina de migrantes e de tráfico de pessoas na zona sul do Mediterrâneo central, efetuando esforços sistemáticos para, em conformidade com o direito internacional aplicável, incluindo a Convenção das Nações Unidas sobre o Direito do Mar de 1982 e as resoluções do Conselho de Segurança das Nações Unidas, identificar, capturar e destruir navios e bens utilizados, ou que se suspeita serem utilizados, pelos traficantes e pelas pessoas suspeitas de estarem envolvidas na introdução clandestina de migrantes na União Europeia.
 
-Entretanto, através da Decisão (PESC) 2016/118, de 20 de janeiro de 2016, o Comité Político e de Segurança da União Europeia autorizou a operação EUNAVFOR MED SOPHIA a «proceder à subida a bordo, busca, confisco e desvio em alto-mar de navios suspeitos de serem utilizados na introdução clandestina de migrantes ou no tráfico de pessoas, nas condições previstas na Resolução 2240 (2015) do Conselho de Segurança das Nações Unidas».
+Entretanto, através da Decisão (PESC) 2016/118, de 20 de janeiro de 2016, o Comité Político e de Segurança da União Europeia autorizou a operação [nome] a «proceder à subida a bordo, busca, confisco e desvio em alto-mar de navios suspeitos de serem utilizados na introdução clandestina de migrantes ou no tráfico de pessoas, nas condições previstas na Resolução 2240 (2015) do Conselho de Segurança das Nações Unidas».
 
 Nestes pressupostos e tendo presente a gravidade da situação dos migrantes no Mediterrâneo, bem como o esforço necessário para o cumprimento da missão, foram identificados, nacionalmente, os meios militares a disponibilizar para o efeito, que se materializam no emprego de uma unidade naval e no preenchimento de quatro cargos nos quartéis-generais da Operação e da Força.
 
-O estatuto dos militares das Forças Armadas envolvidos em missões humanitárias e de paz, fora do território nacional, no quadro dos compromissos internacionais assumidos por Portugal, está definido no [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual, aplicando-se este estatuto aos militares das Forças Armadas que estarão envolvidos na Operação militar EUNAVFOR MED SOPHIA.
+O estatuto dos militares das Forças Armadas envolvidos em missões humanitárias e de paz, fora do território nacional, no quadro dos compromissos internacionais assumidos por Portugal, está definido no [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual, aplicando-se este estatuto aos militares das Forças Armadas que estarão envolvidos na Operação militar [nome].
 
 O Conselho Superior de Defesa Nacional emitiu parecer favorável à participação de Portugal na identificada operação militar, nos termos da alínea g) do n.º 1 do artigo 17.º da Lei de Defesa Nacional, aprovada pela Lei Orgânica n.º 1-B/2009, de 7 de julho, alterada e republicada pela [Lei Orgânica n.º 5/2014](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2014-56384876), de 29 de agosto.
 
@@ -126,7 +128,7 @@ A Assembleia da República foi informada, nos termos do artigo 3.º da [Lei n.º
 
 Assim, ao abrigo do disposto no n.º 1 do artigo 12.º e das alíneas f) e n) do n.º 3 do artigo 14.º da Lei de Defesa Nacional, aprovada pela Lei Orgânica n.º 1-B/2009, de 7 de julho, republicada pela [Lei Orgânica n.º 5/2014](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2014-56384876), de 29 de agosto, e do n.º 1 do artigo 2.º do [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, alterado pelos Decretos-Leis n.os [348/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/348-1999-533780), de 27 de agosto, e [299/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-2003-440082), de 4 de dezembro, determina o Governo, pelo Ministro da Defesa Nacional, o seguinte:
 
-1 - Fica o Chefe do Estado-Maior-General das Forças Armadas autorizado a empregar e sustentar, como contributo de Portugal para a operação militar da União Europeia EUNAVFOR MED SOPHIA, o seguinte:
+1 - Fica o Chefe do Estado-Maior-General das Forças Armadas autorizado a empregar e sustentar, como contributo de Portugal para a operação militar da União Europeia [nome], o seguinte:
 
 a) Uma unidade naval (tipo submarino) e respetiva guarnição, por um período de 30 dias;
 

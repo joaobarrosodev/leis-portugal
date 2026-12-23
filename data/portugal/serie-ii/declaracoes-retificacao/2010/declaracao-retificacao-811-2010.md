@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2316511:por
 title: Declaração de Rectificação n.º 811/2010
 short_title: null
-summary: Rectifica o despacho de nomeação da licenciada Catarina Aurélio Monteiro
+summary: Rectifica o despacho de nomeação da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ Declara-se que o despacho n.º 5948/2010, de 5 de Abril, publicado no Diário da
 
 No n.º 1, onde se lê:
 
-«1 - Nos termos e ao abrigo do n.º 2 do artigo 2.º do [Decreto-Lei n.º 262/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1988-375192), de 23 de Julho, nomeio para prestar colaboração no meu Gabinete, como assessora, a licenciada Catarina Aurélio Monteiro.»
+«1 - Nos termos e ao abrigo do n.º 2 do artigo 2.º do [Decreto-Lei n.º 262/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1988-375192), de 23 de Julho, nomeio para prestar colaboração no meu Gabinete, como assessora, a licenciada [nome].»
 
 deve ler-se:
 
-«1 - Nos termos e ao abrigo do n.º 3 do artigo 2.º do [Decreto-Lei n.º 262/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1988-375192), de 23 de Julho, nomeio para prestar colaboração no meu Gabinete, como assessora, a licenciada Catarina Aurélio Monteiro.»
+«1 - Nos termos e ao abrigo do n.º 3 do artigo 2.º do [Decreto-Lei n.º 262/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1988-375192), de 23 de Julho, nomeio para prestar colaboração no meu Gabinete, como assessora, a licenciada [nome].»
 
 19 de Abril de 2010. - O Secretário de Estado Adjunto, das Obras Públicas e das Comunicações, Paulo Jorge Oliveira Ribeiro de Campos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,12 +106,12 @@ Quadro de oficiais NAV:
 
 Capitão:
 
-TEN NAV Q 078761-C, António José Tavares Monteiro - BA1.
+TEN NAV Q [número], [nome] - BA1.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2000.
 
-Fica colocado na respectiva lista de antiguidade à esquerda do CAP NAV 082143-J, Carlos Mendonça Eiró Fernandes.
+Fica colocado na respectiva lista de antiguidade à esquerda do CAP NAV [número], [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos dos n.os 1 e 6 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-16 de Março de 2001. - O Chefe do Estado-Maior da Força Aérea, interino, António José Vaz Afonso, TGEN/PILAV.
+16 de Março de 2001. - O Chefe do Estado-Maior da Força Aérea, interino, [nome], TGEN/PILAV.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ validation:
 
 Por portaria de 30 de Setembro de 2008 de S. Exa. o general Chefe do Estado-Maior do Exército, ingressaram no Quadro Permanente da Arma de infantaria e foram promovidos ao posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Tenente RC aluno 05083400 César António Rangel Monteiro 14,44
+Tenente RC aluno [número] [nome] 14,44
 
-Tenente RC aluno 09084397 Pedro Miguel Ferreira e Silva 14,40
+Tenente RC aluno [número] [nome] 14,40
 
-Tenente RC aluno 17845899 Marcos César Monteiro de Sousa 13,50
+Tenente RC aluno [número] [nome] 13,50
 
-Tenente RC aluno 19491500 António Maria Rosinha Dias Barbosa 13,12
+Tenente RC aluno [número] [nome] 13,12
 
-Tenente RC aluno 16196898 Alexandre Miguel Salgueiral da Costa 12,67
+Tenente RC aluno [número] [nome] 12,67
 
 Estes oficiais contam a antiguidade no novo posto desde 01 de Outubro de 2008, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

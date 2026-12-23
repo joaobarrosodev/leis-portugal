@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Portaria n.º 525/2004 (2.ª série)
 
-Portaria n.º 525/2004 (2.ª série). - Foi celebrado em 11 de Dezembro de 2003, o contrato de empreitada de concepção-construção das novas instalações da Polícia Judiciária, em Caxias, com a sociedade Teixeira Duarte - Engenharia e Construções, S. A., pelo valor de Euro 66 369 564,30, com o prazo de 30 meses, após realização de concurso limitado com negociação de concepção-construção das novas instalações para a Polícia Judiciária, em Caxias, ao abrigo do disposto no [Decreto-Lei n.º 59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março, e do despacho de adjudicação da Ministra da Justiça de 31 de Outubro de 2003.
+Portaria n.º 525/2004 (2.ª série). - Foi celebrado em 11 de Dezembro de 2003, o contrato de empreitada de concepção-construção das novas instalações da Polícia Judiciária, em Caxias, com a sociedade [nome] - Engenharia e Construções, S. A., pelo valor de Euro 66 369 564,30, com o prazo de 30 meses, após realização de concurso limitado com negociação de concepção-construção das novas instalações para a Polícia Judiciária, em Caxias, ao abrigo do disposto no [Decreto-Lei n.º 59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março, e do despacho de adjudicação da Ministra da Justiça de 31 de Outubro de 2003.
 
 Foi publicada, no passado dia 30 de Março, a [Portaria n.º 341/2004](https://diariodarepublica.pt/dr/detalhe/portaria/341-2004-216727) (2.ª série) onde, por lapso, não estava indicada a fonte de financiamento resultante da alienação dos imóveis afectos à Directoria Nacional e à Directoria de Lisboa da Polícia Judiciária, tendo apenas sido referido o encargo correspondente, suportado nos diferentes anos económicos, por verbas do PIDDAC, capítulo 50, no projecto "Construção das instalações da Directoria Nacional da PJ", conforme o mapa XV, publicado em anexo à [Lei n.º 107-B/2003](https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556), de 31 de Dezembro.
 

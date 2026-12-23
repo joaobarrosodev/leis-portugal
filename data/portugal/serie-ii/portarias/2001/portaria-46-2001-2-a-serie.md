@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Portaria n.º 46/2001 (2.ª série)
 
-Portaria n.º 46/2001 (2.ª série). - A LUSITANIAGÁS Companhia do Centro, S. A., solicitou a cedência de uma parcela de terreno com a área de 55,10 m2 (7,25 mx7,60 m), onde está instalado o posto de válvulas telecomandado, a qual será desanexada do terreno inscrito na matriz predial da freguesia de Santa Cruz, sob o n.º 2988, descrito na Conservatória do Registo Predial de Coimbra com a descrição 1357/990208.
+Portaria n.º 46/2001 (2.ª série). - A LUSITANIAGÁS Companhia do Centro, S. A., solicitou a cedência de uma parcela de terreno com a área de 55,10 m2 (7,25 mx7,60 m), onde está instalado o posto de válvulas telecomandado, a qual será desanexada do terreno inscrito na matriz predial da freguesia de Santa Cruz, sob o n.º [número], descrito na Conservatória do Registo Predial de Coimbra com a descrição [número].
 
 Assim:
 

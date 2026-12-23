@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 917/2022
 
-Dando sequência à solicitação que o Tribunal Judicial da Comarca de Viana do Castelo dirigiu à Agência Portuguesa do Ambiente, I. P. (APA, I. P.), procedeu esta entidade à instrução de um processo, registado sob o número DLPC.DOV.00010.2019, visando a delimitação do domínio público hídrico na confrontação com o prédio descrito na Conservatória do Registo Predial de Caminha sob o n.º 527/19870427, na freguesia de Vila Praia de Âncora, concelho de Caminha.
+Dando sequência à solicitação que o Tribunal Judicial da Comarca de Viana do Castelo dirigiu à Agência Portuguesa do Ambiente, I. P. (APA, I. P.), procedeu esta entidade à instrução de um processo, registado sob o número DLPC.DOV.00010.2019, visando a delimitação do domínio público hídrico na confrontação com o prédio descrito na Conservatória do Registo Predial de Caminha sob o n.º [número], na freguesia de Vila Praia de Âncora, concelho de Caminha.
 
 Em cumprimento do disposto no n.º 3 do artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, na sua redação atual, e do disposto no artigo 4.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, compete proceder à nomeação da comissão de delimitação.
 
@@ -116,7 +118,7 @@ Nos termos do disposto no n.º 3 do artigo 17.º da [Lei n.º 54/2005](https://d
 
 ###### Artigo 1.º — Comissão de delimitação
 
-1 - É constituída a comissão de delimitação do domínio público hídrico na confrontação com o prédio sito na freguesia de Vila Praia de Âncora, concelho de Caminha, descrito na Conservatória do Registo Predial de Caminha sob o n.º 527/19870427.
+1 - É constituída a comissão de delimitação do domínio público hídrico na confrontação com o prédio sito na freguesia de Vila Praia de Âncora, concelho de Caminha, descrito na Conservatória do Registo Predial de Caminha sob o n.º [número].
 
 2 - A comissão de delimitação referida no número anterior é composta por:
 
@@ -126,7 +128,7 @@ b) Um representante da Agência Portuguesa do Ambiente, I. P., que preside;
 
 c) Um representante da autarquia local;
 
-d) Um representante da requerente, Isaura Lucinda de Brito Lopes Pinto Sobreiro.
+d) Um representante da requerente, [nome].
 
 ###### Artigo 2.º — Auto de delimitação
 

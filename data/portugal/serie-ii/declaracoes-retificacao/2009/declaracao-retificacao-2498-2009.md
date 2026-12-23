@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Na alínea b) do ponto 8.2 do aviso, rectifica-se que onde se lê «Fotocópia l
 
 No ponto 9 do aviso, rectifica-se que onde se lê «Para determinação do posicionamento remuneratório, indica-se: a 1.ª posição e o 1.º nível remuneratório da tabela única (450,00 (euro), nos termos do [Decreto Regulamentar n.º 14/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-2008-454506), de 31 de Julho, podendo ser objecto de negociação, de acordo com o disposto no artigo 55.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro» deve ler-se «É objecto de negociação, de acordo com o disposto no artigo 55.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro»;
 
-No ponto 10 do aviso, rectifica-se que onde se lê «Vereador engenheiro José Manuel Leitão dos Santos» deve ler-se «Engenheiro Carlos Alberto Paula Pereira Franco, chefe de divisão de Vias e Espaços Públicos» e onde se lê «Dr. Artur Sá da Costa» deve ler-se «Dr. Artur Augusto Sá da Costa»;
+No ponto 10 do aviso, rectifica-se que onde se lê «Vereador engenheiro [nome]» deve ler-se «Engenheiro [nome], chefe de divisão de Vias e Espaços Públicos» e onde se lê «Dr. [nome]» deve ler-se «Dr. [nome]»;
 
 No ponto 11.1 do aviso, rectifica-se que onde se lê «; alterações introduzidas pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, e pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro» deve ler-se «, com as alterações introduzidas pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, e pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro»;
 

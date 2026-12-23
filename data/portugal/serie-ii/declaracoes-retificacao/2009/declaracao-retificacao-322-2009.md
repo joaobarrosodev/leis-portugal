@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 322/2009
 
 João Manuel Borrega Burrica, Presidente do Município de Campo Maior, torna público que o aviso n.º 1219/2009 referente ao Regulamento do Conselho de Coordenação de Avaliação publicado no Diário da República, 2.ª série, n.º 8, de 13 de Janeiro de 2009, saiu com inexactidões. Assim na alínea l) do artigo 3.º onde se lê:
 
-«l) Professor José Emílio Pernas.»
+«l) Professor [nome].»
 
 deve ler-se:
 

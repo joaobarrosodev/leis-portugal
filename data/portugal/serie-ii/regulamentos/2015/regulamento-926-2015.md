@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ validation:
 
 # Regulamento n.º 926/2015
 
-Regulamento da Biblioteca Municipal Fundação Jorge Antunes
+Regulamento da Biblioteca Municipal Fundação Jorge [nome]
 
-Dinis Manuel da Silva Costa, Presidente da Câmara Municipal de Vizela, em cumprimento do disposto no artigo 56.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e no artigo 139.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, torna público que a Assembleia Municipal de Vizela, em sessão ordinária realizada em 17 de dezembro de 2015, no uso da competência conferida pela alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou o Regulamento da Biblioteca Municipal Fundação Jorge Antunes, que lhe havia sido proposto em cumprimento da deliberação da Câmara Municipal, em reunião ordinária de 19 de novembro de 2015, após consulta pública, conforme determinado no artigo 101.º do Código do Procedimento Administrativo.
+Dinis Manuel da Silva Costa, Presidente da Câmara Municipal de Vizela, em cumprimento do disposto no artigo 56.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e no artigo 139.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, torna público que a Assembleia Municipal de Vizela, em sessão ordinária realizada em 17 de dezembro de 2015, no uso da competência conferida pela alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou o Regulamento da Biblioteca Municipal Fundação Jorge [nome], que lhe havia sido proposto em cumprimento da deliberação da Câmara Municipal, em reunião ordinária de 19 de novembro de 2015, após consulta pública, conforme determinado no artigo 101.º do Código do Procedimento Administrativo.
 
-O Regulamento da Biblioteca Municipal Fundação Jorge Antunes encontra-se disponível na página oficial da Câmara Municipal de Vizela na internet no endereço www.cm-vizela.pt e entrará em vigor no dia seguinte ao da sua publicação na 2.ª série do Diário da República.
+O Regulamento da Biblioteca Municipal Fundação Jorge [nome] encontra-se disponível na página oficial da Câmara Municipal de Vizela na internet no endereço www.cm-vizela.pt e entrará em vigor no dia seguinte ao da sua publicação na 2.ª série do Diário da República.
 
 21 de dezembro de 2015. - O Presidente da Câmara, Dinis Manuel da Silva Costa.
 
@@ -116,21 +118,21 @@ As bibliotecas são, no contexto emergente da sociedade da informação e do con
 
 A proliferação dos diferentes suportes documentais para aceder à informação e conhecimento, obrigam as bibliotecas de hoje a grandes desafios e a mudanças e atualizações constantes, no sentido de mais fácil e eficazmente ajudar a vencer as barreiras do espaço e do tempo, no que concerne à satisfação das necessidades de informação dos utilizadores em tempo útil.
 
-A Biblioteca Municipal Fundação Jorge Antunes assenta no protocolo celebrado entre o Município de Vizela e a Fundação Jorge Antunes e trata-se de um serviço público, que tem por objetivo facilitar o acesso à cultura, à informação, à educação e ao lazer, contribuindo, assim, para elevar o nível cultural e a qualidade de vida dos cidadãos.
+A Biblioteca Municipal Fundação Jorge [nome] assenta no protocolo celebrado entre o Município de Vizela e a Fundação [nome] e trata-se de um serviço público, que tem por objetivo facilitar o acesso à cultura, à informação, à educação e ao lazer, contribuindo, assim, para elevar o nível cultural e a qualidade de vida dos cidadãos.
 
-Atendendo à atividade a desenvolver e aos serviços a prestar pela Biblioteca Municipal Fundação Jorge Antunes, os quais têm por base o relacionamento e interação com os seus utilizadores, torna-se necessário estabelecer um conjunto de normas que regulem o funcionamento e o acesso à Biblioteca Municipal, nomeadamente no que concerne à consulta e utilização de documentos, à requisição e utilização domiciliária de livros e outras publicações, aos prazos e, em especial, aos direitos e deveres dos utilizadores deste equipamento cultural.
+Atendendo à atividade a desenvolver e aos serviços a prestar pela Biblioteca Municipal Fundação Jorge [nome], os quais têm por base o relacionamento e interação com os seus utilizadores, torna-se necessário estabelecer um conjunto de normas que regulem o funcionamento e o acesso à Biblioteca Municipal, nomeadamente no que concerne à consulta e utilização de documentos, à requisição e utilização domiciliária de livros e outras publicações, aos prazos e, em especial, aos direitos e deveres dos utilizadores deste equipamento cultural.
 
-Nesse sentido, ao abrigo do poder regulamentar conferido às autarquias locais pelos artigos 112.º e 241.º da Constituição da República Portuguesa, nos termos alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e da alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, é elaborado o presente Regulamento da Biblioteca Municipal Fundação Jorge Antunes.
+Nesse sentido, ao abrigo do poder regulamentar conferido às autarquias locais pelos artigos 112.º e 241.º da Constituição da República Portuguesa, nos termos alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e da alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, é elaborado o presente Regulamento da Biblioteca Municipal Fundação Jorge [nome].
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Lei Habilitante
 
-O Regulamento da Biblioteca Municipal Fundação Jorge Antunes é elaborado ao abrigo das competências conferidas às autarquias locais pelos artigos 112.º e 241.º da Constituição da República Portuguesa e nos termos alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+O Regulamento da Biblioteca Municipal Fundação Jorge [nome] é elaborado ao abrigo das competências conferidas às autarquias locais pelos artigos 112.º e 241.º da Constituição da República Portuguesa e nos termos alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 ###### Artigo 2.º — Objeto
 
-O presente Regulamento tem por objeto definir as regras de funcionamento da Biblioteca Municipal Fundação Jorge Antunes, adiante designada por Biblioteca Municipal, com funções de caráter informativo, educativo e cultural, com a finalidade de facilitar o acesso à cultura, à informação, à educação e ao lazer, contribuindo, assim, para elevar o nível cultural e a qualidade de vida dos cidadãos.
+O presente Regulamento tem por objeto definir as regras de funcionamento da Biblioteca Municipal Fundação Jorge [nome], adiante designada por Biblioteca Municipal, com funções de caráter informativo, educativo e cultural, com a finalidade de facilitar o acesso à cultura, à informação, à educação e ao lazer, contribuindo, assim, para elevar o nível cultural e a qualidade de vida dos cidadãos.
 
 ###### Artigo 3.º — Objetivos
 

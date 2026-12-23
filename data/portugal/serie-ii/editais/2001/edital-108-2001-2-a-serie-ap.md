@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ Edital n.º 108/2001 (2.ª série) - AP. - Benefícios transferidos para pessoas
 
 ACIFA - Associação Comercial, Industrial, Florestal e Agrícola do Concelho de Proença-a-Nova; atribuição de subsídio: 1 761 011$; deliberação de 4 de Julho de 2000.
 
-Amigos da Académica - Associação Recreativa e Cultural de Sarzedinha e Montelhado; atribuição de subsídio: 500 000$; deliberação de 18 de Julho de 2000.
+Amigos da Académica - Associação Recreativa e Cultural de [nome]; atribuição de subsídio: 500 000$; deliberação de 18 de Julho de 2000.
 
-António Lopes, residente em Eiras - indemnização por prejuízos causados na sua propriedade: 250 000$; deliberação de 1 de Agosto de 2000.
+[nome], residente em [morada] - indemnização por prejuízos causados na sua propriedade: 250 000$; deliberação de 1 de Agosto de 2000.
 
 Associação Cultural, Recreativa, Desportiva e Social de Maljoga; atribuição de subsídio: 250 000$; deliberação de 3 de Outubro de 2000.
 
@@ -100,11 +102,11 @@ Associação Cultural, Recreativa e Desportiva das Atalaias; atribuição de sub
 
 Associação Desportiva e Cultural de Proença-a-Nova; atribuição de subsídios: 500 000$; deliberação de 26 de Julho de 2000 - 2 000 000$; deliberação de 3 de Outubro de 2000 - 2 000 000$; deliberação de 19 de Dezembro de 2000.
 
-Associação Desportiva e Cultural de Sobrainho dos Gaios; atribuição de subsídio: 100 000$; deliberação de 18 de Abril de 2000.
+Associação Desportiva e Cultural de [nome]; atribuição de subsídio: 100 000$; deliberação de 18 de Abril de 2000.
 
 Associação Desportiva e Cultural do Casal da Ribeira; atribuição de subsídio: 100 000$; deliberação de 18 de Abril de 2000.
 
-Associação Desportiva, Cultural e Recreativa de Cerejeira; atribuição de subsídio: 407 500$; deliberação de 19 de Dezembro de 2000.
+Associação Desportiva, Cultural e Recreativa [nome]; atribuição de subsídio: 407 500$; deliberação de 19 de Dezembro de 2000.
 
 Associação Estevalense - S. Pedro do Esteval; atribuição de subsídio: 500 000$; deliberação de 4 de Julho de 2000.
 
@@ -118,7 +120,7 @@ Associação de Produtores Florestais da Beira Interior - Castelo Branco; atribu
 
 Associação dos Amigos de Rabacinas; atribuição de subsídio: 100 000$; deliberação de 10 de Agosto de 2000.
 
-Associação para o Desenvolvimento de Sobral Fernando; atribuição de subsídio: 100 000$; deliberação de 18 de Abril de 2000.
+Associação para o Desenvolvimento de [nome]; atribuição de subsídio: 100 000$; deliberação de 18 de Abril de 2000.
 
 Centro Cultural e Desportivo Alvitense - Alvito da Beira; atribuição de subsídio: 300 000$; deliberação de 18 de Abril de 2000.
 
@@ -152,9 +154,9 @@ LAVRAR - Associação - Póvoa de Santo Adrião; atribuição de subsídio para 
 
 Liga dos Amigos de Montes da Senhora; atribuição de subsídio: 300 000$; deliberação de 18 de Abril de 2000.
 
-Márcia Maria Cristóvão Tavares, residente em Proença-a-Nova - indemnização por prejuízos causados na sua propriedade: 3 900 000$; deliberação de 17 de Outubro de 2000.
+[nome], residente em Proença-a-Nova - indemnização por prejuízos causados na sua propriedade: 3 900 000$; deliberação de 17 de Outubro de 2000.
 
-Maria Gabriela Ribeiro Manso Marçal, residente em Sertã - indemnização por danos causados na sua propriedade: 550 000$; deliberação de 17 de Outubro de 2000.
+[nome], residente em [morada] - indemnização por danos causados na sua propriedade: 550 000$; deliberação de 17 de Outubro de 2000.
 
 Núcleo de Juventude do Concelho de Proença-a-Nova; atribuição de subsídios: 500 000$ - despacho de 17 de Outubro de 2000; 1 000 000$ - deliberação de 21 de Outubro de 2000.
 

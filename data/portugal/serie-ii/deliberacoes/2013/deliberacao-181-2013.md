@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1857778:por
 title: Deliberação n.º 181/2013
 short_title: null
-summary: Licença de remuneração do enfermeiro Abílio Jacinto Capelão Cardoso
+summary: Licença de remuneração do enfermeiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde
 
-Guarda, E. P. E., de 18.12.2012, foi autorizada a licença sem remuneração por um período de onze meses, ao Enfermeiro Abílio Jacinto Capelão Cardoso, nos termos do artigo 234.º do RCTFP, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, com início a 06.02.2013.
+Guarda, E. P. E., de 18.12.2012, foi autorizada a licença sem remuneração por um período de onze meses, ao Enfermeiro [nome], nos termos do artigo 234.º do RCTFP, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, com início a 06.02.2013.
 
 18 de janeiro de 2013. - O Presidente do Conselho de Administração, Dr. Vasco Teixeira Lino.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1713/2011
 
-Por ter saído com inexactidão o edital n.º 982/2011, publicado no Diário da República, 2.ª série, n.º 199, de 17 de Outubro de 2011, relativo à abertura do concurso para recrutamento de um posto de trabalho de professor associado de Literatura Portuguesa, da Faculdade de Letras da Universidade de Lisboa, rectifica-se que onde se lê «Doutor Carlos António Alves dos Reis, Professor Catedrático da Universidade Aberta.» deve ler-se «Doutor Carlos António Alves dos Reis, professor catedrático da Universidade de Coimbra.»
+Por ter saído com inexactidão o edital n.º 982/2011, publicado no Diário da República, 2.ª série, n.º 199, de 17 de Outubro de 2011, relativo à abertura do concurso para recrutamento de um posto de trabalho de professor associado de Literatura Portuguesa, da Faculdade de Letras da Universidade de Lisboa, rectifica-se que onde se lê «Doutor [nome], Professor Catedrático da Universidade Aberta.» deve ler-se «Doutor [nome], professor catedrático da Universidade de Coimbra.»
 
 28 de Outubro de 2011. - O Reitor, António Sampaio da Nóvoa.
 

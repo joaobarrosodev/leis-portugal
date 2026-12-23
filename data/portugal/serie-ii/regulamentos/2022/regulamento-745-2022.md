@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,9 +117,9 @@ Nos termos do disposto nas als. g) e k) do n.º 2 do artigo 23.º da [Lei n.º 7
 
 O Município de Miranda do Corvo no âmbito do domínio da saúde pública, saúde e bem-estar animal e defesa do ambiente, deve adotar e implementar uma política de gestão que conduza à redução do abandono animal e ao aparecimento de colónias de animais vadios e errantes, promovendo uma resposta efetiva às necessidades da população.
 
-Sem prejuízo das disposições previstas no artigo 8.º do [Decreto-Lei n.º 314/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2003-432863) de 17 de dezembro e no artigo 19.º do [Decreto-Lei n.º 276/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2001-626241) de 17 de outubro, segundo os quais os Municípios devem proceder à captura dos cães e gatos vadios ou errantes, encontrados na via pública ou em quaisquer lugares públicos, é convicção do Município de Miranda do Corvo ser possível contribuir de forma efetiva para a resolução do problema, designadamente no controlo da reprodução dos animais, tal como, também, afirmado no projeto vencedor do Orçamento Participativo Jovem de Miranda de Corvo (2019).
+Sem prejuízo das disposições previstas no artigo 8.º do [Decreto-Lei n.º 314/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2003-432863) de 17 de dezembro e no artigo 19.º do [Decreto-Lei n.º 276/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2001-626241) de 17 de outubro, segundo os quais os Municípios devem proceder à captura dos cães e gatos vadios ou errantes, encontrados na via pública ou em quaisquer lugares públicos, é convicção do Município de Miranda do Corvo ser possível contribuir de forma efetiva para a resolução do problema, designadamente no controlo da reprodução dos animais, tal como, também, afirmado no projeto vencedor do Orçamento Participativo Jovem de [nome] (2019).
 
-Na sequência do projeto vencedor do Orçamento Participativo Jovem de Miranda de Corvo (2019), com o assunto Campanha de esterilização de animais de companhia, na categoria de ambiente e saneamento básico e como forma de o colocar em prática, o Município vai privilegiar a esterilização de animais de companhia como meio de combate aos problemas associados ao abandono de animais e, consequentemente, como meio de gestão da população de animais vadios e errantes, procurando criar um regime que permite a realização daquele procedimento cirúrgico, por médico-veterinários, em animais que satisfaçam um conjunto de requisitos, a expensas totais ou parciais do Município, até atingir o montante de 25.000,00(euro) (vinte e cinco mil euros).
+Na sequência do projeto vencedor do Orçamento Participativo Jovem de [nome] (2019), com o assunto Campanha de esterilização de animais de companhia, na categoria de ambiente e saneamento básico e como forma de o colocar em prática, o Município vai privilegiar a esterilização de animais de companhia como meio de combate aos problemas associados ao abandono de animais e, consequentemente, como meio de gestão da população de animais vadios e errantes, procurando criar um regime que permite a realização daquele procedimento cirúrgico, por médico-veterinários, em animais que satisfaçam um conjunto de requisitos, a expensas totais ou parciais do Município, até atingir o montante de 25.000,00(euro) (vinte e cinco mil euros).
 
 Conforme afirmado no projeto vencedor do Orçamento participativo de 2019, "Além do controlo populacional, a esterilização precoce auxilia a prevenir o desenvolvimento de certas doenças relacionadas com o aparelho reprodutor e tem benefícios diretos e comprovados na qualidade de vida e aumento da esperança média de vida dos animais, bem como potencia alterações positivas no seu comportamento aumentado a sua sociabilidade".
 
@@ -341,7 +343,7 @@ NIF/NIPC___Freguesia:___Telefone/telemóvel:___
 
 I.
 
-Nome: ___ N.º do Microchip: ___
+Nome: ___ [nome]: ___
 
 Local de Alojamento: ___
 
@@ -351,7 +353,7 @@ Idade:___Porte:___ Cor:___
 
 II.
 
-Nome: ___ N.º do Microchip: ___
+Nome: ___ [nome]: ___
 
 Local de Alojamento: ___
 
@@ -361,7 +363,7 @@ Idade: ___ Porte: ___ Cor: ___
 
 III.
 
-Nome: ___ N.º do Microchip: ___
+Nome: ___ [nome]: ___
 
 Local de Alojamento: ___
 

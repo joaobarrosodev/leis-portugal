@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,15 +128,15 @@ Presidente - Prof. Doutor José Bayolo Pacheco de Amorim, presidente do Institut
 
 Vogais:
 
-Prof. Doutor Celso de Sousa Figueiredo Soares, professor catedrático do Departamento de Geociências da Universidade de Aveiro.
+Prof. [nome], professor catedrático do Departamento de Geociências da Universidade de Aveiro.
 
-Prof. Doutor Vítor Manuel de Matos Lobo, professor catedrático do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Prof. [nome], professor catedrático do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Prof. Doutor Fernando Tavares Rocha, professor associado do Departamento de Geociências da Universidade de Aveiro.
+Prof. [nome], professor associado do Departamento de Geociências da Universidade de Aveiro.
 
-Professor-coordenador José Manuel Borges Henriques Faria Paixão, vice-presidente do Instituto Politécnico de Tomar.
+Professor-coordenador [nome], vice-presidente do Instituto Politécnico de Tomar.
 
-O presidente será substituído, nos seus impedimentos, pelo vogal professor-coordenador José Manuel Borges Henriques Faria Paixão.
+O presidente será substituído, nos seus impedimentos, pelo vogal professor-coordenador [nome].
 
 7 - O concurso é válido apenas para o preenchimento do lugar em referência.
 

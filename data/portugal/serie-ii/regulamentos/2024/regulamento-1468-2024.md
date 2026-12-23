@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ c) Rendimento mensal per capita - o duodécimo do rendimento coletável do agreg
 
 d) Agregado familiar do estudante - Conjunto de pessoas constituído pelo próprio e pelos que, como ele, vivem em comunhão de habitação e rendimentos.
 
-e) Aproveitamento escolar - a aprovação em, pelo menos 80 % dos European Credit Transfer and Acumulation Sistem (ECTS) na frequência do ano letivo anterior à candidatura para a renovação de bolsa de estudo.
+e) Aproveitamento escolar - a aprovação em, pelo menos 80 % dos European Credit Transfer and [nome] (ECTS) na frequência do ano letivo anterior à candidatura para a renovação de bolsa de estudo.
 
 ###### Artigo 4.º — Bolsas de Estudo
 
@@ -161,13 +163,13 @@ c) Não seja titular de qualquer curso superior;
 
 d) Ter, à data de candidatura, idade igual ou inferior a 25 anos;
 
-e) Estar matriculado, para o ano letivo a que se candidata, num estabelecimento de ensino superior público e inscrito num mínimo a 30 European Credit Transfer and Acumulation Sistem (ECTS);
+e) Estar matriculado, para o ano letivo a que se candidata, num estabelecimento de ensino superior público e inscrito num mínimo a 30 European Credit Transfer and [nome] (ECTS);
 
 f) Apresentar rendimento bruto mensal do Agregado familiar igual ou inferior a 2 500,00 €;
 
 g) Excetuam-se da alínea anterior, os alunos que ingressem pela primeira vez numa instituição de ensino superior, com média igual ou superior a 18 valores, valorizando assim o mérito dos nossos alunos;
 
-h) No caso de ter sido atribuída bolsa de estudo no ano letivo imediatamente anterior ao ano a que concorre, deverá o candidato ter possuído aprovação em, pelo menos 80 %, dos European Credit Tranfer and Acumulation Sistem (ECTS), nos quais esteve inscrito no ano letivo anterior ao da candidatura, devidamente comprovado pelo estabelecimento de ensino superior.
+h) No caso de ter sido atribuída bolsa de estudo no ano letivo imediatamente anterior ao ano a que concorre, deverá o candidato ter possuído aprovação em, pelo menos 80 %, dos European Credit Tranfer and [nome] (ECTS), nos quais esteve inscrito no ano letivo anterior ao da candidatura, devidamente comprovado pelo estabelecimento de ensino superior.
 
 ###### Artigo 7.º — Formalização e instrução da candidatura
 
@@ -181,7 +183,7 @@ b) Autorização de residência em Portugal, emitida pelas autoridades competent
 
 c) Atestado de residência emitido pela Junta de Freguesia, onde conste, obrigatoriamente, a indicação de residência no concelho num período igual ou superior a três anos e a identificação da composição do agregado familiar;
 
-d) Certificado de matrícula no estabelecimento de ensino superior, para o ano letivo a que se refere a candidatura, com indicação do grau académico a que diz respeito e o número de European Credit Transfer and Acumulation Sistem (ECTS) em que se encontra matriculado;
+d) Certificado de matrícula no estabelecimento de ensino superior, para o ano letivo a que se refere a candidatura, com indicação do grau académico a que diz respeito e o número de European Credit Transfer and [nome] (ECTS) em que se encontra matriculado;
 
 e) Certificado do aproveitamento escolar do candidato, no último ano letivo que este frequentou, com informação que permita atestar o seguinte:
 

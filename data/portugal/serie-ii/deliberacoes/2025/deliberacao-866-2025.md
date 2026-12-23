@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,28 +95,14 @@ validation:
 
 Considerando que, de acordo com o disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi concluído o procedimento concursal para a seleção e provimento do cargo de direção intermédia de 2.º grau, de Coordenador para a Unidade de Prevenção e Promoção da Saúde (UPPS), do Instituto para os Comportamentos Aditivos e as Dependências, I. P. (ICAD, I. P.), aberto pelo [Aviso (extrato) n.º 8159/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8159-2025-912690420), publicitado no Diário da República, 2.ª série, n.º 61, de 27 de março de 2025 e na Bolsa de Emprego Público com o código de oferta OE202503/1147;
 
-Considerando que o júri, na ata n.º 5, após aplicação dos dois métodos de seleção, avaliação curricular e entrevista pública, propôs fundamentadamente a designação do Licenciado, Joaquim Manuel da Costa da Fonseca, por considerar que o candidato revelou possuir o perfil indicado para o exercício do cargo e que o mesmo apresenta habilitações académicas e formação profissional nas áreas do cargo a prover e comprovada experiência profissional no exercício de cargos dirigentes e no exercício de funções na área das dependências;
+Considerando que o júri, na ata n.º 5, após aplicação dos dois métodos de seleção, avaliação curricular e entrevista pública, propôs fundamentadamente a designação do Licenciado, [nome], por considerar que o candidato revelou possuir o perfil indicado para o exercício do cargo e que o mesmo apresenta habilitações académicas e formação profissional nas áreas do cargo a prover e comprovada experiência profissional no exercício de cargos dirigentes e no exercício de funções na área das dependências;
 
-Nos termos dos números 9, 10 e 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o Conselho Diretivo, em reunião de 27 de junho de 2025, deliberou aprovar a proposta e designar, em comissão de serviço pelo período de três anos, renovável por iguais períodos, o Licenciado, Joaquim Manuel da Costa da Fonseca, para o exercício do cargo de Coordenador da Unidade de Prevenção e Promoção da Saúde (UPPS), com efeitos à data da deliberação;
+Nos termos dos números 9, 10 e 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o Conselho Diretivo, em reunião de 27 de junho de 2025, deliberou aprovar a proposta e designar, em comissão de serviço pelo período de três anos, renovável por iguais períodos, o Licenciado, [nome], para o exercício do cargo de Coordenador da Unidade de Prevenção e Promoção da Saúde (UPPS), com efeitos à data da deliberação;
 
 30 de junho de 2025. - O Presidente do Conselho Diretivo, João Castel-Branco Goulão.
 
 Nota curricular
 
-Joaquim Manuel da Costa da Fonseca, nasceu em Lisboa a 25 de abril de 1967;
-
-Licenciado em Psicologia, com formação em Psicoterapia, concluiu em 2023 o Curso de Especialização em Administração Hospitalar na Escola Nacional de Saúde Pública;
-
-Iniciou a sua atividade profissional em 1987 na Direção Regional do Sul do Centro de Estudos e Profilaxia da Droga onde se manteve até 1989, tendo passado depois para o Setor de Estudos do Gabinete de Planeamento e de Coordenação do Combate à Droga (GPCCD) do Ministério da Justiça;
-
-Integrou, em 1999, a equipa do Núcleo Operacional do Departamento de Intervenção na Comunidade do Instituto Português da Droga e da Toxicodependências (IPDT);
-
-Entre 2003 e 2006 desempenhou o cargo de Diretor da Unidade de Prevenção de Setúbal do Instituto da Droga e da Toxicodependência IDT;
-
-Entre 2006 e maio de 2012 assumiu as funções de Responsável do Núcleo de Apoio Técnico da Delegação Regional de Lisboa e Vale do Tejo do Instituto da Droga e da Toxicodependência;
-
-Em janeiro de 2013 foi designado para as funções de chefe da Equipa Multidisciplinar da Coordenação Regional da Intervenção nos Comportamentos Aditivos e nas Dependências (CRICAD) da ARSLVT, I. P., função que desempenhou até ser nomeado para o cargo de Coordenador da DICAD - Divisão de Intervenção nos Comportamentos Aditivos e nas Dependências, cargo que desempenhou até 31 de março de 2024;
-
-Desde abril de 2024 desempenha funções de Coordenador da Unidade de Prevenção e Promoção da Saúde do Instituto para os Comportamentos Aditivos e as Dependências, I. P.
+[…]
 
 319244226

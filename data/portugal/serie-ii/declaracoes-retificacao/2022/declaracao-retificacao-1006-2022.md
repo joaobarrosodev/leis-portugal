@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 12540/2022](https://diariodarepublica.pt/dr/detalhe/despacho/12540-2022-202678061), publicado no Diário da República, 2.ª série, n.º 208, de 27 de outubro de 2022, a p. 33, retifica-se que onde se lê:
 
-«[...] a contar de 14 de outubro de 2022, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do 24985, Capitão-de-Mar-e-Guerra da classe de Marinha Ricardo Freitas Braz.»
+«[...] a contar de 14 de outubro de 2022, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do [número], Capitão-de-Mar-e-Guerra da classe de Marinha [nome].»
 
 deve ler-se:
 
-«[...] a contar de 11 de outubro de 2022, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da promoção ao posto imediato do 26784, Capitão-de-Mar-e-Guerra da classe de Marinha Nuno Maria d'Orey Roquette Cornélio da Silva.»
+«[...] a contar de 11 de outubro de 2022, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da promoção ao posto imediato do [número], Capitão-de-Mar-e-Guerra da classe de Marinha [nome].»
 
 23 de novembro de 2022. - O Almirante Chefe do Estado-Maior da Armada, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

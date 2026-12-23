@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -438,8 +440,8 @@ QUADRO 2
 | Desenho e Discussão de Projetos de Investigação Clínica/Clinical Research Projects design and discussion | IC | 336 | 95(30TP+65OT) | 12 | UALG ou FMULobrigatório/mandatory | anual/annual |
 | Bioética/ bioethics | IC | 112 | 35(20TP+15OT) | 4 | UALG ou FMULobrigatório/ mandatory | anual/annual |
 | Medicina translacional/Translational medicine | MT | 84 | 37(10TP+27OT) | 3 | obrigatório/mandatory | anual/annual |
-| Optativas em investigação clínica/ Optional in Clinical research | IC | variável/variable | variável/variable | 4-18 | A definir pelo doutorando (ver quadro Unidade Opcionais)/To be defined by the student (see table Optional Units) | anual/annual |
-| Optativas em Qualquer Área Científica no domínio da saúde/Optional in any Scientific Area in health domain | QAC | variável/variable | variável/variable | 16-30 | A definir pelo doutorando (ver quadro Unidade Opcionais)/To be defined by the student (see table Optional Units) | anual/annual |
+| Optativas em investigação clínica/ Optional in Clinical research | IC | variável/variable | variável/variable | 4-18 | A definir pelo doutorando (ver quadro Unidade Opcionais)/To be defined by the student (see table [nome]) | anual/annual |
+| Optativas em Qualquer Área Científica no domínio da saúde/Optional in any Scientific Area in health domain | QAC | variável/variable | variável/variable | 16-30 | A definir pelo doutorando (ver quadro Unidade Opcionais)/To be defined by the student (see table [nome]) | anual/annual |
 | Conferências, cursos avançados, workshops/Confereces, adv courses, workshops | IC/MT | 84 | variável/variable | 3 | obrigatório/mandatory | anual/annual |
 | Projeto Prático de Investigação/Practical Research Project | IC | 112 | 30OT | 4 | obrigatório/mandatory | anual/annual |
 

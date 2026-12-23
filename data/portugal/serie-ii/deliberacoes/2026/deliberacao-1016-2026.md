@@ -33,7 +33,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:1176355381:por#n-7'
     detail: 7 - A presente deliberação revoga a [Deliberação n.º 1016/2026], de 06 de agosto, publicada na 2.ª série do Diário
       da República n.º 169/2026, de 01 de setembro.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,7 +172,7 @@ h) Autorizar a venda dos bens perecíveis, deterioráveis ou desvalorizáveis, a
 
 i) Autorizar a venda, após trânsito em julgado da sentença, de imóveis ou a sua afetação, bem como autorizar a sua venda ou afetação antecipada quando os mesmos se encontrem em grave risco de perda do seu valor ou coloquem em causa a segurança e saúde pública e que não constituam meio de prova relevante.
 
-2 - Na Vice-Presidente do Conselho Diretivo Sandra Marina Teixeira Esteves Candeias, os poderes necessários para, no quadro do artigo 4.º dos Estatutos do IGFEJ, aprovados em anexo à Portaria n.º 391/2012, de 29 de novembro, e das alíneas a) e b) do n.º 7 do Despacho n.º 340/2013, publicado no Diário da República, n.º 5, 2.ª série, de 8 de janeiro de 2013, de acordo com a redação dada pela Deliberação n.º 1104/2016, publicada no Diário da República, n.º 132, 2.ª série, de 12 de julho de 2016:
+2 - Na Vice-Presidente do Conselho Diretivo [nome], os poderes necessários para, no quadro do artigo 4.º dos Estatutos do IGFEJ, aprovados em anexo à Portaria n.º 391/2012, de 29 de novembro, e das alíneas a) e b) do n.º 7 do Despacho n.º 340/2013, publicado no Diário da República, n.º 5, 2.ª série, de 8 de janeiro de 2013, de acordo com a redação dada pela Deliberação n.º 1104/2016, publicada no Diário da República, n.º 132, 2.ª série, de 12 de julho de 2016:
 
 2.1 - No âmbito do Departamento de Administração Geral (DAG)
 
@@ -234,7 +236,7 @@ e) Autorizar a liberação de cauções, prestadas sob qualquer forma prevista n
 
 f) Promover as iniciativas necessárias à consecução das competências do NPOCI, previstas na alínea b) do n.º 7 do Despacho n.º 340/2013, publicado no Diário da República, n.º 5, 2.ª série, de 8 de janeiro de 2013, de acordo com a redação dada pela Deliberação n.º 1104/2016, publicada no Diário da República, n. º132, 2.ª série, de 12 de julho de 2016.
 
-3 - Na Vogal do Conselho Diretivo, Maria Inês Lima de Carvalho Valença Pinto Nunes, os poderes necessários para, no quadro dos artigos 5.º e 6.º dos Estatutos do IGFEJ:
+3 - Na Vogal do Conselho Diretivo, [nome], os poderes necessários para, no quadro dos artigos 5.º e 6.º dos Estatutos do IGFEJ:
 
 3.1 - No âmbito do Departamento de Gestão Patrimonial (DGP)
 
@@ -298,7 +300,7 @@ k) Aprovar contas finais no âmbito dos contratos de empreitada;
 
 l) Autorizar a liberação de cauções, prestadas sob qualquer forma prevista na lei, no âmbito dos contratos de aquisição de bens e serviços e empreitadas, celebrados no quadro do artigo 6.º dos Estatutos do IGFEJ.
 
-4 - No Vogal do Conselho Diretivo, Nuno Manuel Lázaro Fonseca, os poderes necessários para no âmbito dos artigos 7.º e 8.º dos Estatutos do IGFEJ, no âmbito do Departamento de Arquitetura de Sistemas (DAS) e do Departamento de Serviço de Suporte Tecnológico (DSST):
+4 - No Vogal do Conselho Diretivo, [nome], os poderes necessários para no âmbito dos artigos 7.º e 8.º dos Estatutos do IGFEJ, no âmbito do Departamento de Arquitetura de Sistemas (DAS) e do Departamento de Serviço de Suporte Tecnológico (DSST):
 
 a) Autorizar a assunção de encargos plurianuais com a aquisição de bens e serviços até ao montante de €75.000,00 (setenta e cinco mil euros), nos termos da alínea a) do Despacho n.º 10904/2025, de 10 de setembro, de sua Excelência a Secretária de Estado da Justiça, publicado no Diário da República, n.º 178, 2.ª série de 16 de setembro de 2025;
 
@@ -328,13 +330,13 @@ m) Autorizar a realização de sessões de esclarecimento sobre os recursos tecn
 
 5 - Em caso de falta, ausência ou impedimento de qualquer dos membros do Conselho Diretivo, as competências nele delegadas são exercidas nos seguintes termos:
 
-a) Na falta, ausência ou impedimento da Presidente do Conselho Diretivo, Sandra Isabel Pires da Silva da Rosa, as suas competências são exercidas pela Vice-Presidente Sandra Marina Teixeira Esteves Candeias;
+a) Na falta, ausência ou impedimento da Presidente do Conselho Diretivo, Sandra Isabel Pires da Silva da Rosa, as suas competências são exercidas pela Vice-Presidente [nome];
 
-b) Na falta, ausência ou impedimento da Vice-Presidente Sandra Marina Teixeira Esteves Candeias, as suas competências são exercidas pela Presidente do Conselho Diretivo, Sandra Isabel Pires da Silva da Rosa;
+b) Na falta, ausência ou impedimento da Vice-Presidente [nome], as suas competências são exercidas pela Presidente do Conselho Diretivo, Sandra Isabel Pires da Silva da Rosa;
 
-c) Na falta, ausência ou impedimento da Vogal Maria Inês Lima de Carvalho Valença Pinto Nunes, as suas competências são exercidas pela Vice-Presidente Sandra Marina Teixeira Esteves Candeias;
+c) Na falta, ausência ou impedimento da Vogal [nome], as suas competências são exercidas pela Vice-Presidente [nome];
 
-d) Na falta, ausência ou impedimento do Vogal, Nuno Manuel Lázaro Fonseca, as suas competências são exercidas pela Presidente do Conselho Diretivo, Sandra Isabel Pires da Silva da Rosa.
+d) Na falta, ausência ou impedimento do Vogal, [nome], as suas competências são exercidas pela Presidente do Conselho Diretivo, Sandra Isabel Pires da Silva da Rosa.
 
 6 - A presente deliberação revoga a [Deliberação n.º 474/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/474-2026-1086825320), de 26 de fevereiro, publicada na 2.ª série do Diário da República, n.º 76/2026, de 20 de abril.
 

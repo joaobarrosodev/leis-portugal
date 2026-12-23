@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Declaração de Retificação n.º 120/2024
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 6, de 9 de janeiro de 2024, o [Aviso (extrato) n.º 330/2024](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/330-2024-836277250), relativo a Vanda Cristina Monteiro Vieira Pinto, retifica-se que onde se lê:
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 6, de 9 de janeiro de 2024, o [Aviso (extrato) n.º 330/2024](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/330-2024-836277250), relativo a [nome], retifica-se que onde se lê:
 
-«Vanda Cristina Vieira Monteiro Pinto»
+«[nome]»
 
 deve ler-se:
 
-«Vanda Cristina Monteiro Vieira Pinto»
+«[nome]»
 
 19 de janeiro de 2024. - O Vogal do Conselho Diretivo, Nuno Venade.
 

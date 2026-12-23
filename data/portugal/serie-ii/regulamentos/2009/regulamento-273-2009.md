@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ António Luís Monteiro Ruas, Presidente da Câmara Municipal de Pinhel, torna p
 
 Assim, os interessados deverão no prazo de 30 dias a contar da data da publicação do presente Edital no Diário da República, dirigir as suas sugestões ao referido projecto de alteração.
 
-O Projecto de Alteração ao Regulamento do Cemitério Municipal encontra-se disponível para consulta na Loja do Munícipe de Pinhel, todos os dias úteis, nas horas normais de expediente.
+O Projecto de Alteração ao Regulamento do Cemitério Municipal encontra-se disponível para consulta na [nome], todos os dias úteis, nas horas normais de expediente.
 
 Preâmbulo
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:996320864:por
 title: Deliberação n.º 24/2026
 short_title: null
-summary: Designação em regime de substituição da licenciada Ana Graciela Moura Amaro no cargo de coordenadora da Unidade Regime
-  Jurídico de Emprego, Carreiras e Qualificações Profissionais da Administração Central do Sistema de Saúde, I. P.
+summary: Designação em regime de substituição da licenciada [nome] no cargo de coordenadora da Unidade Regime Jurídico de
+  Emprego, Carreiras e Qualificações Profissionais da Administração Central do Sistema de Saúde, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ A designação em regime de substituição dos cargos de direção intermédia d
 
 Assim, o Conselho Diretivo da ACSS, na reunião de 23 de dezembro deliberou:
 
-1 - Nomear, em regime de substituição, a licenciada Ana Graciela Moura Amaro no cargo de Coordenadora da Unidade Regime Jurídico de Emprego, Carreiras e Qualificações Profissionais da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
+1 - Nomear, em regime de substituição, a licenciada [nome] no cargo de Coordenadora da Unidade Regime Jurídico de Emprego, Carreiras e Qualificações Profissionais da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
 
 2 - A presente nomeação produz efeitos a 1 de janeiro de 2026.
 
@@ -109,28 +111,6 @@ Assim, o Conselho Diretivo da ACSS, na reunião de 23 de dezembro deliberou:
 
 ## ANEXO — Nota curricular
 
-Dados pessoais:
-
-Nome: Ana Graciela Moura Amaro
-
-Data de nascimento: [data]
-
-Nacionalidade: Portuguesa
-
-Habilitações académicas e profissionais:
-
-Licenciatura em Direito, pela Faculdade de Direito da Universidade de Coimbra, em 2012;
-
-Curso de Pós-graduação em Direito do Emprego Público pelo Instituto de Ciências Jurídico-Políticas (ICJP) da Faculdade de Direito da Universidade de Lisboa, em 2023.
-
-Percurso profissional:
-
-Frequentou o estágio de advocacia durante o 1.º semestre de 2013;
-
-De abril de 2014 a abril de 2015 realizou estágio profissional no Serviço de Recursos Humanos da Unidade Local de Saúde da Guarda, E. P. E.;
-
-De julho de 2015 a maio de 2021 exerceu funções como Técnica Superior no Gabinete Jurídico da Unidade Local de Saúde da Guarda, E. P. E. tendo desempenhado funções de Assessoria jurídica ao Conselho de Administração, Responsável pelo Acesso à Informação e Encarregada de Proteção de Dados;
-
-De junho de 2021 a dezembro de 2025 exerceu funções como Técnica Superior na Unidade de Regime Jurídico de Emprego e das Relações Coletivas de Trabalho do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde da Administração Central do Sistema de Saúde, I. P.
+[…]
 
 319942666

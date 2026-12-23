@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,18 +90,18 @@ validation:
 
 Portaria n.º 166/2003 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas, promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea a) do n.º 1 do artigo 218.º do mesmo Estatuto, os seguintes subtenentes da classe de técnicos de saúde:
 
-203977, STEN TS João Manuel Fernandes Esteves.
+[número], [nome].
 
-738980, STEN TS Vítor Manuel Martins Escalda.
+[número], [nome].
 
-286077, STEN TS Ricardo Peralta dos Santos.
+[número], [nome].
 
-237381, STEN TS Frederico Nuno da Silva Pinheiro Gomes.
+[número], [nome].
 
-203677, STEN TS José Guilherme Pontes Leitão.
+[número], [nome].
 
 Estes oficiais satisfazem as condições gerais e especiais de promoção a que se referem respectivamente os artigos 56.º e 228.º do mencionado Estatuto, a contar de 21 de Dezembro de 2002, a data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto de acordo com a alínea a) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º ambos do mesmo Estatuto, nos termos do n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto, tendo direito, nos casos aplicáveis, ao diferencial remuneratório previsto nos n.os 2 e 4 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 319475, segundo-tenente da classe de técnicos de saúde Carlos Manuel Antunes de Sousa.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], segundo-tenente da classe de técnicos de saúde [nome].
 
 20 de Janeiro de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

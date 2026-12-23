@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ Presidente do Conselho Directivo da Escola Superior de Enfermagem de Bissaya Bar
 
 Conforme as alíneas a) e b) do n.º 1 da [Portaria n.º 268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março, a afectação de vagas obedecerá à seguinte ordem:
 
-a) Os primeiros 25% de vagas serão afectos a candidatos oriundos das instituições com as quais a Escola Superior de Enfermagem de Bissaya Barreto e a Escola Superior de Enfermagem Dr. Ângelo da Fonseca estabeleceram protocolos de formação;
+a) Os primeiros 25% de vagas serão afectos a candidatos oriundos das instituições com as quais a Escola Superior de Enfermagem de Bissaya Barreto e a Escola Superior de Enfermagem Dr. [nome] estabeleceram protocolos de formação;
 
 b) 25% de vagas serão afectos a candidatos que desenvolvam a sua actividade profissional com carácter de permanência em instituições sediadas na área de influência dos estabelecimentos de ensino;
 
@@ -164,21 +166,21 @@ c) As restantes vagas serão preenchidas por ordem de classificação dos candid
 
 Efectivos:
 
-Maria Vitória Pereira de Almeida, professora-coordenadora (presidente).
+[nome], professora-coordenadora (presidente).
 
-Lígia Maria Ferreira Catarino Costa e Silva, professora-coordenadora.
+[nome], professora-coordenadora.
 
-João José de Sousa Franco, professor-coordenador.
+[nome], professor-coordenador.
 
 Suplentes:
 
-Maria Neto da Cruz Leitão, professora-coordenadora.
+[nome], professora-coordenadora.
 
-Isabel Margarida Marques Monteiro Dias Mendes, professora-coordenadora.
+[nome], professora-coordenadora.
 
-Rosa Maria Santos Moreira Galhardo, professora-adjunta.
+[nome], professora-adjunta.
 
-Maria Justina Calixto de Almeida, professora-adjunta.
+[nome], professora-adjunta.
 
 15 - As reclamações a apresentar devem ser dirigidas à presidente do conselho directivo da Escola Superior de Enfermagem de Bissaya Barreto.
 
@@ -266,7 +268,7 @@ II - Critérios de desempate
 
 ## ANEXO III
 
-Instituições com as quais a Escola Superior de Enfermagem de Bissaya Barreto e a Escola Superior de Enfermagem Dr. Ângelo da Fonseca têm protocolos no âmbito do desenvolvimento desta pós-licenciatura:
+Instituições com as quais a Escola Superior de Enfermagem de Bissaya Barreto e a Escola Superior de Enfermagem Dr. [nome] têm protocolos no âmbito do desenvolvimento desta pós-licenciatura:
 
 Centro Hospitalar das Caldas da Rainha;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 233/2002 - AP. - Por deliberação de 19 de Setembro de 2001 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Célia Teresa Pereira da Silva - autorizada a celebração de contrato de trabalho a termo certo, com a categoria de auxiliar de apoio e vigilância, pelo período de seis meses, em regime de trinta e cinco horas semanais, com efeitos a partir de 2 de Janeiro de 2002, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Marco de Canaveses.
+[nome] - autorizada a celebração de contrato de trabalho a termo certo, com a categoria de auxiliar de apoio e vigilância, pelo período de seis meses, em regime de trinta e cinco horas semanais, com efeitos a partir de 2 de Janeiro de 2002, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Marco de Canaveses.
 
 2 de Janeiro de 2002. - O Coordenador, Francisco Rocha Pinto.

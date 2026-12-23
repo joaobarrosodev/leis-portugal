@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -531,7 +533,7 @@ Figueira e Barros - Avis
 
 7480-352 Avis
 
-iii) Comunicação via Fax: +351 245 619 003
+iii) Comunicação via Fax: +[número]
 
 iv) Comunicação via correio eletrónico: geral@valnor.pt
 
@@ -553,7 +555,7 @@ Campo da Restauração
 
 7400-223 Ponte de Sor
 
-iv) Comunicação via Fax: +351 242 291 589;
+iv) Comunicação via Fax: +[número];
 
 v) Comunicação via correio eletrónico: geral@cm-pontedesor.pt
 
@@ -1557,9 +1559,9 @@ Campus de Campolide
 
 1099-032 Lisboa
 
-Contacto telefónico: 21 384 74 84
+Contacto telefónico: 21 [número]
 
-E-mail: cniacc@fd.unl.pt
+E-mail: [número]
 
 Web: http://www.arbitragemdeconsumo.org
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Para os devidos efeitos, rectifica-se o aviso n.º 22700/2011, publicado no Diário da República, 2.ª série, n.º 221, de 17 de Novembro de 2011. Assim, no n.º 1, onde se lê «se encontra aberto procedimento concursal na modalidade de relação jurídica de emprego público por tempo determinado, tendo em vista o preenchimento, no Mapa de Pessoal da Câmara Municipal de Gondomar, de um posto de trabalho na carreira e categoria de assistente operacional.» deve ler-se «se encontra aberto procedimento concursal na modalidade de relação jurídica de emprego público por tempo determinado - a termo resolutivo certo - pelo prazo de um ano, com possibilidade de renovação, tendo em vista o preenchimento, no mapa de pessoal da Câmara Municipal de Gondomar, de um posto de trabalho na carreira e categoria de assistente operacional.».
 
-No n.º 2, deve ser acrescido o n.º 2.1, onde se deve ler «2.1 - Prazo de validade - o procedimento concursal é válido para o recrutamento do preenchimento dos postos de trabalho a ocupar (um posto) e para os efeitos do previsto no n.º 2 do artigo 40.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro.» onde se lê «Vogais efectivos: O Técnico Superior, Dr. Hugo Miguel Dias Raimundo, que substituirá o Presidente do Júri nas suas faltas e impedimentos,» deve ler-se «Vogais efectivos: a encarregada operacional, Maria Goreti Costa Teixeira Mota, que substituirá o presidente do júri nas suas faltas e impedimentos,».
+No n.º 2, deve ser acrescido o n.º 2.1, onde se deve ler «2.1 - Prazo de validade - o procedimento concursal é válido para o recrutamento do preenchimento dos postos de trabalho a ocupar (um posto) e para os efeitos do previsto no n.º 2 do artigo 40.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro.» onde se lê «Vogais efectivos: O Técnico Superior, Dr. [nome], que substituirá o Presidente do Júri nas suas faltas e impedimentos,» deve ler-se «Vogais efectivos: a encarregada operacional, [nome], que substituirá o presidente do júri nas suas faltas e impedimentos,».
 
 21 de Novembro de 2011. - Por delegação do Presidente da Câmara, a Directora de Departamento, Maria Germana Sousa Rocha.
 

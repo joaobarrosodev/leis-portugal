@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ O presente ACEP responde, assim, às necessidades dos trabalhadores e simultanea
 
 Procede-se no presente ACEP à adoção do regime semanal do período normal de trabalho de 35 horas, o qual será a modalidade típica, em substituição do período normal de trabalho de 40 horas, sem prejuízo da possibilidade de recurso a tempos médios de trabalho e ao regime da adaptabilidade em situações ocasionais, devidamente fundamentadas e limitadas no tempo, designadamente em caso de interesse pessoal dos trabalhadores. São ainda definidas as modalidades de horários a estabelecer na freguesia de Areosa - concelho de Viana do Castelo.
 
-Neste sentido, ao abrigo do disposto nas alíneas a) e b), do n.º 3 e do n.º 6, do artigo 364.º e da alínea a), do n.º 2, do artigo 27.º, ambos da LTFP é estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP, entre a freguesia de Areosa - concelho de Viana do Castelo, representado pelo Presidente (Rui Miguel da Silva Mesquita); O STTS - Sindicato dos Trabalhadores e Técnicos de Serviços do Norte, representado por Mónica Maria Ruivo Rodrigues Viana e Mário Rui Alves Domingos Cunha, na qualidade de mandatários.
+Neste sentido, ao abrigo do disposto nas alíneas a) e b), do n.º 3 e do n.º 6, do artigo 364.º e da alínea a), do n.º 2, do artigo 27.º, ambos da LTFP é estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP, entre a freguesia de Areosa - concelho de Viana do Castelo, representado pelo Presidente ([nome]); O STTS - Sindicato dos Trabalhadores e Técnicos de Serviços do Norte, representado por [nome], na qualidade de mandatários.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -635,15 +637,15 @@ Viana do Castelo, 1 de junho de 2018.
 
 Pelo Empregador Público:
 
-Rui Miguel da Silva Mesquita, Presidente da Junta de Freguesia de Areosa.
+[nome], Presidente da Junta de Freguesia de Areosa.
 
 Pela Associação Sindical:
 
 STTS, Sindicato dos Trabalhadores e Técnicos de Serviços do Norte:
 
-Mário Rui Alves Domingos Cunha, na qualidade de Secretário-geral e Mandatário, nos termos do artigo 07.º alínea a) conjugado com artigo 29.º n.º 2) dos Estatutos do STTS.
+[nome], na qualidade de Secretário-geral e Mandatário, nos termos do artigo 07.º alínea a) conjugado com artigo 29.º n.º 2) dos Estatutos do STTS.
 
-Mónica Maria Ruivo Rodrigues Viana, na qualidade de Membro da Direção e Mandatário, nos termos do artigo 07.º alínea a) conjugado com artigo 29.º n.º 2) dos Estatutos do STTS.
+[nome], na qualidade de Membro da Direção e Mandatário, nos termos do artigo 07.º alínea a) conjugado com artigo 29.º n.º 2) dos Estatutos do STTS.
 
 Depositado em 11 de junho de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 100/2018, a fls. 87 do Livro n.º 2.
 

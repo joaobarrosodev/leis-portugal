@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,27 +85,27 @@ validation:
 
 # Declaração n.º 69/2026/2
 
-Considerando a indisponibilidade apresentada pela Doutora Maria João Cardona Correia Antunes, Professora Coordenadora Principal da Escola Superior de Educação do Instituto Politécnico de Santarém, o qual mereceu a minha concordância, autorizo a alteração da composição do Júri, nomeado por meu despacho de 22 de setembro de 2026, do concurso documental, de âmbito internacional, de recrutamento para um posto de trabalho de Professor Auxiliar, na área disciplinar de Literacia, Didática e Supervisão do Departamento de Literacias, Didática e Supervisão do Instituto de Educação, relativo ao Edital n.º 1229/2026, publicado no Diário da República, 2.ª série, n.º 191, de 01 de outubro de 2026, o qual passa a ter a seguinte composição:
+Considerando a indisponibilidade apresentada pela Doutora [nome], Professora Coordenadora Principal da Escola Superior de Educação do Instituto Politécnico de Santarém, o qual mereceu a minha concordância, autorizo a alteração da composição do Júri, nomeado por meu despacho de 22 de setembro de 2026, do concurso documental, de âmbito internacional, de recrutamento para um posto de trabalho de Professor Auxiliar, na área disciplinar de Literacia, Didática e Supervisão do Departamento de Literacias, Didática e Supervisão do Instituto de Educação, relativo ao Edital n.º 1229/2026, publicado no Diário da República, 2.ª série, n.º 191, de 01 de outubro de 2026, o qual passa a ter a seguinte composição:
 
 Presidente: Reitor da Universidade do Minho
 
 Vogais:
 
-Doutora Marina Gabriela Gonçalves Fuertes Dionísio, Professora Coordenadora Principal do Departamento de Ciências Sociais da Escola Superior de Educação do Instituto Politécnico de Lisboa;
+Doutora [nome], Professora Coordenadora Principal do Departamento de Ciências Sociais da Escola Superior de Educação do Instituto Politécnico de Lisboa;
 
-Doutora Maria Assunção da Cunha Folque Mendonça, Professora Associada do Departamento de Pedagogia e Formação da Escola de Ciências Sociais da Universidade de Évora;
+Doutora [nome], Professora Associada do Departamento de Pedagogia e Formação da Escola de Ciências Sociais da Universidade de Évora;
 
-Doutora Ana Isabel da Silva Santos, Professora Associada do Departamento de Educação da Faculdade de Ciências Sociais e Humanas da Universidade dos Açores;
+Doutora [nome], Professora Associada do Departamento de Educação da Faculdade de Ciências Sociais e Humanas da Universidade dos Açores;
 
-Doutor Rui Manuel do Nascimento Lima Ramos, Professor Associado do Departamento de Literacias, Didática e Supervisão do Instituto de Educação da Universidade do Minho;
+Doutor [nome], Professor Associado do Departamento de Literacias, Didática e Supervisão do Instituto de Educação da Universidade do Minho;
 
-Doutora Maria Teresa Machado Vilaça, Professora Associada do Departamento de Literacias, Didática e Supervisão do Instituto de Educação da Universidade do Minho.
+Doutora [nome], Professora Associada do Departamento de Literacias, Didática e Supervisão do Instituto de Educação da Universidade do Minho.
 
 Vogais suplentes:
 
-Doutor Fernando José Fraga de Azevedo, Professor Associado com Agregação do Departamento de Literacias, Didática e Supervisão do Instituto de Educação da Universidade do Minho;
+Doutor [nome], Professor Associado com Agregação do Departamento de Literacias, Didática e Supervisão do Instituto de Educação da Universidade do Minho;
 
-Doutora Íris Susana Pires Pereira, Professora Associada com Agregação do Departamento de Literacias, Didática e Supervisão do Instituto de Educação da Universidade do Minho.
+Doutora [nome], Professora Associada com Agregação do Departamento de Literacias, Didática e Supervisão do Instituto de Educação da Universidade do Minho.
 
 19 de novembro de 2026. - O Reitor, Pedro Miguel Ferreira Martins Arezes.
 

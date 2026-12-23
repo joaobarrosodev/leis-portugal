@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:107039843:por
 title: Portaria n.º 121/2017
 short_title: null
-summary: Atribui competências alargadas aos titulares dos Consulados Honorários de Portugal em Barquisimeto, Maracay, Mérida
-  e San Cristobal
+summary: Atribui competências alargadas aos titulares dos Consulados Honorários de Portugal em Barquisimeto, Maracay, [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +98,7 @@ Manda o Governo, pelo Ministro dos Negócios Estrangeiros, ao abrigo do disposto
 
 ###### Artigo único
 
-Ficam autorizados a praticar operações de recenseamento eleitoral os titulares dos Consulados Honorários de Portugal em Barquisimeto, Maracay, Mérida e San Cristobal.
+Ficam autorizados a praticar operações de recenseamento eleitoral os titulares dos Consulados Honorários de Portugal em Barquisimeto, Maracay, [nome].
 
 3 de maio de 2017. - O Ministro dos Negócios Estrangeiros, Augusto Ernesto Santos Silva.
 

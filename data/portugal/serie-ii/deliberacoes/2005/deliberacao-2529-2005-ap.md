@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 2529/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Campanhã:
 
-Alexandra Isabel Teixeira Borges Costa - início em 6 de Setembro de 2004.
+[nome] - início em 6 de Setembro de 2004.
 
-Branca Raquel Fraga Oliveira - início em 10 de Janeiro de 2005.
+Branca [nome] - início em 10 de Janeiro de 2005.
 
-Diana Fonseca Rodrigues - início em 6 de Setembro de 2004.
+[nome] - início em 6 de Setembro de 2004.
 
-Isabel Maria Pereira Rocha - início em 6 de Setembro de 2004.
+[nome] - início em 6 de Setembro de 2004.
 
-Tânia Sofia Ramos Gomes - início em 6 de Setembro de 2004.
+[nome] - início em 6 de Setembro de 2004.
 
 3 de Junho de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

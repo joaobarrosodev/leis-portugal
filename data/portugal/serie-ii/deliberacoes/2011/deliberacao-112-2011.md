@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Guarda, 30 de Dezembro de 2010. - O Presidente do Conselho de Gestão do Institu
 
 ## ANEXO — Deliberação n.º 1/Conselho Gestão/10
 
-No uso da faculdade conferida pelo disposto no artigo n.º 42 dos Estatutos do Instituto Politécnico da Guarda, - adiante designado por IPG - homologados pelo despacho normativo n.º 48/2008, de 20 de Agosto, publicado no Diário da República, 2.ª série, n.º 171, de 4 de Setembro de 2008 e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, o Conselho de Gestão do Instituto Politécnico da Guarda, em reunião de 28.10.2010, deliberou delegar na Comissão de Gestão dos Serviços de Acção Social do Instituto Politécnico da Guarda, composta pelo Presidente do IPG, Prof. Doutor Constantino Mendes Rei e pelo Administrador dos Serviços de Acção Social do IPG, Dr. António José Martins Afonso, que integram o Conselho de Gestão, a competência para a prática dos seguintes actos:
+No uso da faculdade conferida pelo disposto no artigo n.º 42 dos Estatutos do Instituto Politécnico da Guarda, - adiante designado por IPG - homologados pelo despacho normativo n.º 48/2008, de 20 de Agosto, publicado no Diário da República, 2.ª série, n.º 171, de 4 de Setembro de 2008 e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, o Conselho de Gestão do Instituto Politécnico da Guarda, em reunião de 28.10.2010, deliberou delegar na Comissão de Gestão dos Serviços de Acção Social do Instituto Politécnico da Guarda, composta pelo Presidente do IPG, Prof. Doutor Constantino Mendes Rei e pelo Administrador dos Serviços de Acção Social do IPG, Dr. [nome], que integram o Conselho de Gestão, a competência para a prática dos seguintes actos:
 
 1 - Gerir o orçamento aprovado para os Serviços de Acção Social e autorizar as respectivas alterações orçamentais;
 

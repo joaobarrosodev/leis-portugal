@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,11 +105,11 @@ validation:
 
 # Portaria n.º 740-CB/2012
 
-A Anta 2 da Herdade dos Cebolinhos encontra-se referenciada desde os trabalhos de Georg e Vera Leisner, identificada como monumento n.º 104 na obra Antas do Concelho de Reguengos de Monsaraz (1951). Encontra-se inserida num conjunto de cinco antas da Herdade dos Cebolinhos, tendo sido alvo de intervenções de emergência em 1996 e 1997, dirigidas pelo Professor Doutor Victor S. Gonçalves, após a ocorrência de destruições pela pressão de tratores na zona do tumulus.
+A Anta 2 da Herdade dos Cebolinhos encontra-se referenciada desde os trabalhos de [nome], identificada como monumento n.º 104 na obra Antas do Concelho de Reguengos de Monsaraz (1951). Encontra-se inserida num conjunto de cinco antas da Herdade dos Cebolinhos, tendo sido alvo de intervenções de emergência em 1996 e 1997, dirigidas pelo Professor Doutor [nome], após a ocorrência de destruições pela pressão de tratores na zona do tumulus.
 
 O Megalitismo funerário ortostático constitui evidência das primeiras sociedades camponesas em toda a Europa Ocidental, sendo particularmente representativo o conjunto de sepulcros ainda conservados no Alentejo, integráveis genericamente no 4.º e 3.º milénios a.C. O território do atual concelho de Reguengos de Monsaraz apresenta-se como um caso de estudo privilegiado na história das investigações do Megalitismo peninsular, recorrentemente citado em termos nacionais e internacionais. Vários fatores concorrem para o protagonismo deste pequeno território: a grande concentração de monumentos (134 sepulcros), a variedade tipológico-construtiva e, sobretudo, a existência de uma longa história de pesquisas. No atual estado dos conhecimentos, podemos considerar que a Anta 2 da Herdade dos Cebolinhos constitui um dos monumentos megalíticos mais representativos do Grupo Megalítico de Reguengos de Monsaraz, integrando-se na sua fase final de construção e uso.
 
-A Anta 2 da Herdade dos Cebolinhos corresponde a um monumento compósito, com uma construção ortostática, de câmara subquadrangular e corredor longo coberto parcialmente por tampas, e um tholos anexo ao lado esquerdo, entre a câmara e o meio do corredor. Os trabalhos arqueológicos incidiram apenas na câmara e na cúpula do tholos, sendo provável o prolongamento do corredor e a existência de estrutura tumular. A construção de monumentos de falsa cúpula (tholoi) anexos a monumentos ortostáticos (antas), encontra-se especialmente documentada em Reguengos de Monsaraz, constituindo um fenómeno de satelitização de antas por tholoi, inicialmente identificado pelos Leisner para a Anta 1 da Farisoa e Anta 2 da Comenda, e posteriormente para a Anta 2 do Olival da Pega e Anta 2 da Herdade dos Cebolinhos.
+A Anta 2 da Herdade dos Cebolinhos corresponde a um monumento compósito, com uma construção ortostática, de câmara subquadrangular e corredor longo coberto parcialmente por tampas, e um tholos anexo ao lado esquerdo, entre a câmara e o meio do corredor. Os trabalhos arqueológicos incidiram apenas na câmara e na cúpula do tholos, sendo provável o prolongamento do corredor e a existência de estrutura tumular. A construção de monumentos de falsa cúpula (tholoi) anexos a monumentos ortostáticos (antas), encontra-se especialmente documentada em Reguengos de Monsaraz, constituindo um fenómeno de satelitização de antas por tholoi, inicialmente identificado pelos [nome] para a Anta 1 da Farisoa e Anta 2 da Comenda, e posteriormente para a Anta 2 do Olival da Pega e Anta 2 da Herdade dos Cebolinhos.
 
 As datações absolutas obtidas para as inumações da última fase permitem um enquadramento cronológico que irá até à segunda metade do 3.º milénio a.C. Os elementos da cronologia relativa (tipologia construtiva e materiais arqueológicos) poderão fazer recuar a construção do monumento a finais do 4.º milénio.
 

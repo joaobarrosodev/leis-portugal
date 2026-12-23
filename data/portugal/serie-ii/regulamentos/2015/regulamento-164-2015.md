@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:66936955:por
 title: Regulamento n.º 164/2015
 short_title: null
-summary: Prémio Regional Maria Veleda 2015 - Publicação de Regulamento
+summary: Prémio Regional [nome] 2015 - Publicação de Regulamento
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Regulamento n.º 164/2015
 
-Regulamento do Prémio Regional «Maria Veleda» - 2015
+Regulamento do Prémio Regional «[nome]» - 2015
 
 ###### Artigo 1.º
 
@@ -117,23 +119,23 @@ O Júri terá plena liberdade para eleger uma das propostas de candidatura recec
 
 1 - A decisão sobre a atribuição do Prémio será da competência do Júri, constituído pelas seguintes individualidades, com mandato de dois (2) anos:
 
-Alexandra Rodrigues Gonçalves - Diretora Regional da DRC Algarve
+[nome] - Diretora Regional da DRC Algarve
 
-Ana Paula Amendoeira - Diretora Regional da DRC Alentejo
+[nome] - Diretora Regional da DRC Alentejo
 
-António Branco - Reitor da UAlg.
+[nome] - Reitor da UAlg.
 
-Idálio Revez - Jornalista
+[nome] - Jornalista
 
-José Carlos Barros - Arqt.º Paisagista
+[nome] - Arqt.º Paisagista
 
-Lídia Jorge - Escritora
+[nome] - Escritora
 
-Mirian Nogueira Tavares - Prof.ª Doutora
+[nome] - Prof.ª Doutora
 
-Natividade Monteiro - Professora e Investigadora
+[nome] - Professora e Investigadora
 
-Paulo Cunha - Professor
+[nome] - Professor
 
 2 - O Presidente do Júri é eleito dentro dos jurados, cabendo-lhe, entre outras funções que se mostrem necessárias, a direção dos trabalhos do Júri.
 
@@ -153,7 +155,7 @@ Paulo Cunha - Professor
 
 ###### Artigo 6.º
 
-O Prémio Regional «Maria Veleda» será entregue à personalidade galardoada, ou seu/sua representante, em cerimónia pública e solene.
+O Prémio Regional «[nome]» será entregue à personalidade galardoada, ou seu/sua representante, em cerimónia pública e solene.
 
 03 de março de 2015. - A Diretora Regional, Alexandra Rodrigues Gonçalves.
 

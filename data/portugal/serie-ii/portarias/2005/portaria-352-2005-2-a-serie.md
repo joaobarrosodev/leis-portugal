@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 352/2005 (2.ª série)
 
-Portaria n.º 352/2005 (2.ª série). - O Dr. Luís Miguel Gubert Morais Leitão assumiu a presidência do conselho de administração das OGMA em condições dificílimas e iniciou de imediato uma tarefa de reestruturação estratégica, comercial e financeira.
+Portaria n.º 352/2005 (2.ª série). - O Dr. [nome] assumiu a presidência do conselho de administração das OGMA em condições dificílimas e iniciou de imediato uma tarefa de reestruturação estratégica, comercial e financeira.
 
-A conciliação do elevado profissionalismo com uma personalidade trabalhadora e batalhadora caracterizam o Dr. Miguel Morais Leitão e garantiram sucesso de uma empresa que em Maio de 2002 se encontrava em excepcionais dificuldades.
+A conciliação do elevado profissionalismo com uma personalidade trabalhadora e batalhadora caracterizam o Dr. [nome] e garantiram sucesso de uma empresa que em Maio de 2002 se encontrava em excepcionais dificuldades.
 
 As suas características pessoais e a determinação com que levou a caso a tarefa de reorientação estratégica das OGMA permitiram que, hoje, a OGMA esteja a viver o ciclo da sua internacionalização, abertura ao capital privado e renovação tecnológica profunda.
 
@@ -96,8 +98,8 @@ Os seus préstimos não só foram relevantes na fase de recuperação financeira
 
 Estas suas características de elevada competência profissional, profundo conhecimento das empresas de defesa e suas associadas, aliadas a uma invulgar capacidade pessoal de trabalho e determinação, granjearam a estima e o respeito de todos aqueles que com ele tiveram o privilégio de trabalhar.
 
-É assim de elementar justiça realçar as características ímpares que o Dr. Miguel Morais Leitão colocou no exigente cumprimento das missões e funções que desempenhou nos XV e XVI Governos Constitucionais. Estas suas características, aliadas a um elevado sentido de Estado, creditam-no como um colaborador de elevadíssimo mérito.
+É assim de elementar justiça realçar as características ímpares que o Dr. [nome] colocou no exigente cumprimento das missões e funções que desempenhou nos XV e XVI Governos Constitucionais. Estas suas características, aliadas a um elevado sentido de Estado, creditam-no como um colaborador de elevadíssimo mérito.
 
-Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 1.ª classe o Dr. Luís Miguel Gubert Morais Leitão.
+Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 1.ª classe o Dr. [nome].
 
 11 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

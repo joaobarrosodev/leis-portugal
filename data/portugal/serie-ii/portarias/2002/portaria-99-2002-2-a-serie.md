@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 99/2002 (2.ª série)
 
-Portaria n.º 99/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército reconduzir, nos termos das disposições conjugadas dos artigos 233.º, n.os 1 e 2, e 236.º e 237.º, n.os 1 e 2, todos do Código de Justiça Militar, no cargo de juiz presidente do Tribunal Militar Territorial de Coimbra o COR INF RES (NIM 04975065) Adelino Nunes de Matos.
+Portaria n.º 99/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército reconduzir, nos termos das disposições conjugadas dos artigos 233.º, n.os 1 e 2, e 236.º e 237.º, n.os 1 e 2, todos do Código de Justiça Militar, no cargo de juiz presidente do Tribunal Militar Territorial de Coimbra o COR INF RES (NIM [número]) [nome].
 
 Inicia o biénio em 1 de Fevereiro de 2002 e termina-o em 31 de Janeiro de 2004.
 

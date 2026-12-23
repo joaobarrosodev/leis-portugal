@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Consulta pública
 
 Manuel Fernando da Costa Miranda, Presidente da Junta de Freguesia de Perelhal, faz público que a Junta de Freguesia de Perelhal, em reunião ordinária de 10 de setembro de 2018, deliberou por unanimidade, aprovar o Projeto de Regulamento de Atribuição de Incentivo à Natalidade. Assim, torna público, em cumprimento da deliberação e nos termos dos artigos 100.º e 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que se submete o referido projeto de regulamento a consulta pública escrita, por um prazo de 30 dias úteis, a contar da data de publicação do presente aviso na 2.º série do Diário da República, podendo o mesmo ser consultado na integra na secretaria da Junta de Freguesia, durante o horário de expediente.
 
-As eventuais sugestões ou observações deverão ser formuladas por escrito até ao final do período mencionado, dirigidas ao Presidente da Junta de Freguesia de Perelhal, endereçadas ou entregues na sede, Rua Frei Pedro de Perelhal n.º 766, 4750-620 Perelhal, ou ainda por correio electrónico para o endereço perelhal.jf@maisbarcelos.pt
+As eventuais sugestões ou observações deverão ser formuladas por escrito até ao final do período mencionado, dirigidas ao Presidente da Junta de Freguesia de Perelhal, endereçadas ou entregues na sede, Rua Frei Pedro de Perelhal n.º 766, 4750-620 Perelhal, ou ainda por correio electrónico para o endereço [número]
 
 Para constar se lavrou o presente edital e outros de igual teor, que vão ser afixados nos locais públicos do costume.
 

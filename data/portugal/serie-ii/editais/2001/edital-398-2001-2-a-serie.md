@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,16 +138,16 @@ Residência.
 
 9 - O júri será constituído pelos seguintes elementos:
 
-Presidente - Doutor Vasco Soares de Oliveira Cunha, vice-presidente do Instituto Politécnico de Viseu (professor-coordenador).
+Presidente - Doutor [nome], vice-presidente do Instituto Politécnico de Viseu (professor-coordenador).
 
 Vogais efectivos:
 
-Prof.ª Doutora Maria José Monteiro Cardoso Sá Correia, professora-coordenadora da Escola Superior de Educação.
+Prof.ª [nome], professora-coordenadora da Escola Superior de Educação.
 
-Prof.ª Doutora Luísa Campos, professora-coordenadora do Instituto Politécnico da Guarda.
+Prof.ª [nome], professora-coordenadora do Instituto Politécnico da Guarda.
 
 Vogal suplente:
 
-Prof.ª Doutora Maria Filipe Palma dos Reis, professora auxiliar da Universidade Aberta.
+Prof.ª [nome], professora auxiliar da Universidade Aberta.
 
 15 de Maio de 2001. - O Presidente, João Pedro de Barros.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:216250670:por
 title: Portaria n.º 395/2023
 short_title: null
-summary: Nomeação do Tenente-Coronel Mário Rui de Oliveira Caria Mendes para o cargo «121.300.002 - Adjunto 1» na Representação
-  Militar Nacional junto do Supreme Headquarters Allied Powers Europe (PRT NMR SHAPE), em Mons, Bélgica
+summary: Nomeação do Tenente-Coronel [nome] para o cargo «121.300.002 - Adjunto 1» na Representação Militar Nacional junto
+  do Supreme Headquarters Allied Powers Europe (PRT NMR SHAPE), em Mons, Bélgica
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea b) do n.º 1 do artigo 1.º e dos artigos 3.º, 7.º, 8.º e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, na sua redação atual, e nos termos da [Portaria n.º 979/81](https://diariodarepublica.pt/dr/detalhe/portaria/979-1981-568476), de 18 de novembro, na sua redação atual, o seguinte:
 
-1 - Nomear o 106175-F TCOR TOCC Mário Rui de Oliveira Caria Mendes para o cargo "121.300.002 - Adjunto 1", na Representação Militar Nacional junto do Supreme Headquarters Allied Powers Europe (PRT NMR SHAPE), em Mons, Bélgica, em substituição do 12222992 COR ENG Arlindo Paulo Martins Domingues, que é exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número] TCOR TOCC [nome] para o cargo "121.300.002 - Adjunto 1", na Representação Militar Nacional junto do Supreme Headquarters Allied Powers Europe (PRT NMR SHAPE), em Mons, Bélgica, em substituição do [número] COR ENG [nome], que é exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual prorrogação ou antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

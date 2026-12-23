@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1336/2003 - AP. - Por deliberação do conselho de administração de 18 de Dezembro de 2002:
 
-Dr.ª Sandra Cristina Lopes Vilar Aguiar Soares, assistente eventual de patologia clínica - autorizada, a seu pedido, a recolocação neste Hospital, com efeitos a partir de 1 de Setembro de 2003.
+Dr.ª [nome], assistente eventual de patologia clínica - autorizada, a seu pedido, a recolocação neste Hospital, com efeitos a partir de 1 de Setembro de 2003.
 
 3 de Setembro de 2003. - O Presidente do Conselho de Administração, António Augusto Paul.

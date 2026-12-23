@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -218,7 +220,7 @@ f) Qualquer pessoa ou entidade.
 
 ###### Artigo 3.º — Âmbito
 
-1 - Os cemitérios municipais da Azambuja - o antigo cemitério, designado por Cemitério da EN 3, e o novo cemitério designado por Cemitério dos Casais Vale Barbas - destinam-se à inumação dos cadáveres de indivíduos falecidos na área do município da Azambuja, excepto se o óbito tiver ocorrido em freguesias deste que disponham de cemitério próprio.
+1 - Os cemitérios municipais da Azambuja - o antigo cemitério, designado por Cemitério da EN 3, e o novo cemitério designado por Cemitério dos Casais Vale [nome] - destinam-se à inumação dos cadáveres de indivíduos falecidos na área do município da Azambuja, excepto se o óbito tiver ocorrido em freguesias deste que disponham de cemitério próprio.
 
 2 - Poderão ainda ser inumados nos cemitérios municipais da Azambuja, observadas, quando for caso disso, as disposições legais e regulamentares:
 
@@ -306,7 +308,7 @@ b) Caixa de madeira facilmente destrutível por acção do calor - para cremaç�
 
 ###### Artigo 9.º — Locais de inumação
 
-1 - No Cemitério do Casal de Val de Barbas as inumações são efectuadas em sepulturas temporárias, no Cemitério da EN 3 em sepulturas temporárias e perpétuas e, em ambos, em talhões privativos, jazigos gavetões e ossários particulares ou municipais.
+1 - No Cemitério do [nome] as inumações são efectuadas em sepulturas temporárias, no Cemitério da EN 3 em sepulturas temporárias e perpétuas e, em ambos, em talhões privativos, jazigos gavetões e ossários particulares ou municipais.
 
 2 - Excepcionalmente, e mediante autorização do presidente da Câmara, poderá ser permitida:
 
@@ -448,7 +450,7 @@ Além de talhões privativos que se considerem justificados, haverá secções p
 
 1 - Nas sepulturas perpétuas é permitida a inumação em caixões de madeira.
 
-2 - Para efeitos de nova inumação, e desde que nas inumações anteriores se tenha utilizado caixão próprio para inumações temporárias, poderá proceder-se à exumação decorrido o prazo legal de 3 anos ou de 8 a 12 anos, conforme se trate do Cemitério dos Casais Vale Barbas ou do Cemitério da EN 3.
+2 - Para efeitos de nova inumação, e desde que nas inumações anteriores se tenha utilizado caixão próprio para inumações temporárias, poderá proceder-se à exumação decorrido o prazo legal de 3 anos ou de 8 a 12 anos, conforme se trate do Cemitério dos Casais Vale [nome] ou do Cemitério da EN 3.
 
 #### SECÇÃO III — Das inumações em jazigos e gavetões
 
@@ -552,7 +554,7 @@ O pedido para a concessão de terrenos é dirigido ao presidente da Câmara e de
 
 ###### Artigo 36.º — Concessão para ocupação de ossários e gavetões
 
-1 - A requerimento dos interessados poderá o presidente da Câmara conceder o direito da ocupação temporária ou definitiva de ossários e gavetões no Cemitéro dos Casais de Vale Barbas, mediante o pagamento da taxa respectiva.
+1 - A requerimento dos interessados poderá o presidente da Câmara conceder o direito da ocupação temporária ou definitiva de ossários e gavetões no Cemitéro dos Casais de Vale [nome], mediante o pagamento da taxa respectiva.
 
 2 - Quando se trate de ossário, cujo titular tenha falecido e no mesmo não se encontre ainda depositadas três ossadas, será facultado aos interessados, que provarem ser herdeiros do falecido, o depósito de ossadas até ao limite de três, não podendo qualquer uma das existentes ser retiradas.
 

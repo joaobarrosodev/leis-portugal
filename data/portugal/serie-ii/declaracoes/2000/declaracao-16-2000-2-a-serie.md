@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 16/2000 (2.ª série)
 
-Declaração n.º 16/2000 (2.ª série). - Para os devidos efeitos se declara que Ana Margarida da Costa Maia e Amélia Maria Ferreira Maia, candidatas ao concurso para enfermeiro, aberto por aviso publicado no Diário da República, 2.ª série, n.º 117, de 20 de Maio de 1999, recusaram ser providas no referido lugar pelo que são abatidas à lista de classificação final.
+Declaração n.º 16/2000 (2.ª série). - Para os devidos efeitos se declara que [nome], candidatas ao concurso para enfermeiro, aberto por aviso publicado no Diário da República, 2.ª série, n.º 117, de 20 de Maio de 1999, recusaram ser providas no referido lugar pelo que são abatidas à lista de classificação final.
 
 27 de Dezembro de 1999. - O Administrador-Delegado, A. Silva Pinheiro.

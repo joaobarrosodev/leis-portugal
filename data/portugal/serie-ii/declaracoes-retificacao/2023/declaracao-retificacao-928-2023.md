@@ -4,7 +4,7 @@ id: pt:dre:229915665:por
 title: Declaração de Retificação n.º 928/2023
 short_title: null
 summary: Retificação do Aviso n.º 21389/2023, publicado no Diário da República, 2.ª série, n.º 214, referente à concessão
-  de licença sem remuneração, por três meses, à técnica superior Ana Margarida de Carvalho Miranda Almeida
+  de licença sem remuneração, por três meses, à técnica superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 928/2023
 
-Na sequência da publicação do [Aviso n.º 21389/2023](https://diariodarepublica.pt/dr/detalhe/aviso/21389-2023-223826678) no Diário da República, 2.ª série, n.º 214, de 6 de novembro de 2023, referente à concessão de licença sem remuneração por três meses, à técnica superior Ana Margarida de Carvalho Miranda Almeida, retifica-se o seguinte:
+Na sequência da publicação do [Aviso n.º 21389/2023](https://diariodarepublica.pt/dr/detalhe/aviso/21389-2023-223826678) no Diário da República, 2.ª série, n.º 214, de 6 de novembro de 2023, referente à concessão de licença sem remuneração por três meses, à técnica superior [nome], retifica-se o seguinte:
 
 Assim, onde se lê: «[...], com início a 01 de dezembro de 2023 e término a 29 de fevereiro de 2024.» deve ler-se «[...] com início a 01 de fevereiro de 2024 e término a 30 de abril de 2024.»
 

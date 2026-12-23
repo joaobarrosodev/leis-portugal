@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,6 +106,6 @@ deve ler-se:
 
 «Em cumprimento do n.º 1 do artigo 7.º do [Decreto-Lei n.º 46/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2020-138758378), de 24 de julho, a seleção e ordenação dos candidatos é efetuada de acordo com a nota da classificação final do internato médico e, em caso de igualdade, por ordem decrescente, em função da nota de avaliação final da prova de discussão curricular obtida no âmbito do mesmo internato e da nota da habilitação académica considerada para efeitos de ingresso no internato médico, arredondada às milésimas.»
 
-9 de novembro 2022. - A Vogal do Conselho Diretivo, Margarida Fernanda Coelho Murta Rebelo da Silveira.
+9 de novembro 2022. - A Vogal do Conselho Diretivo, [nome].
 
 315876611

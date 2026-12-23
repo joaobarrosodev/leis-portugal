@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ José Maria da Cunha Costa, Presidente da Câmara Municipal de Viana do Castelo,
 
 Mais se informa que o presente Projeto de Regulamento está disponível para consulta no Serviço de Atendimento ao Município (SAM) desta Câmara Municipal, sito no Passeio das Mordomas da Romaria, durante o horário de expediente, bem como na página eletrónica do município, www.cm-viana-castelo.pt.
 
-As sugestões deverão ser formuladas por escrito, dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no SAM da Câmara Municipal, enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, ou por correio eletrónico, para cmviana@cm-viana-castelo.pt, dentro do prazo suprarreferido.
+As sugestões deverão ser formuladas por escrito, dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no [nome], enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, ou por correio eletrónico, para cmviana@cm-viana-castelo.pt, dentro do prazo suprarreferido.
 
 Regulamento das Condições de Concessão do Uso Privativo de lotes de terreno do Parque Empresarial da Praia Norte
 
@@ -212,7 +214,7 @@ e) Quando a laboração se suspender por um período superior a três meses, sem
 
 De acordo com o [Decreto-Lei n.º 239/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-1997-644295), o destino final dos resíduos sólidos não equiparados a resíduos sólidos urbanos ficará a cargo dos respetivos produtores.
 
-Regulamento de edificação do parque de concessões da Praia Norte
+Regulamento de edificação do parque de concessões da [nome]
 
 Sem prejuízo de toda a regulamentação aplicável, pretende o presente aditamento de regulamento, juntamente com as peças desenhadas representativas da proposta, estabelecer as principais regras urbanísticas a aplicar na área de edificação não habitacional designada por Parque de Concessões da Praia Norte.
 

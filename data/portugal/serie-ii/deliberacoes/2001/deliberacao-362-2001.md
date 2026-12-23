@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 362/2001
 
-Deliberação n.º 362/2001. - Considerada a necessidade de se promoverem as necessárias delegações e subdelegações de competências que o conselho de administração do Hospital da Senhora da Oliveira - Guimarães entende necessário, considerando também o facto de em 8 de Janeiro de 2001 ter sido nomeado o director do Hospital, delibera-se manter em vigor as delegações e subdelegações de competências existentes à data da nomeação do Dr. Estêvão M. C. Lafuente.
+Deliberação n.º 362/2001. - Considerada a necessidade de se promoverem as necessárias delegações e subdelegações de competências que o conselho de administração do Hospital da Senhora da Oliveira - Guimarães entende necessário, considerando também o facto de em 8 de Janeiro de 2001 ter sido nomeado o director do Hospital, delibera-se manter em vigor as delegações e subdelegações de competências existentes à data da nomeação do Dr. [nome].
 
 8 de Fevereiro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

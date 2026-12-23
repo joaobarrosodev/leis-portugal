@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1122/2000 - AP. - Por deliberação do conselho de administração de 7 de Junho de 2000:
 
-José Luís Lupi Nogueira Freire, Paulo Fernando Ferraz Marques Dourado e Virgílio Álvaro da Silva Fonseca - nomeados, definitivamente, após concurso de ingresso, assistentes de ortopedia do quadro deste Hospital, rescindindo os contratos administrativos de provimento a partir da data da posse.
+[nome], [nome] - nomeados, definitivamente, após concurso de ingresso, assistentes de ortopedia do quadro deste Hospital, rescindindo os contratos administrativos de provimento a partir da data da posse.
 
-Joaquim Barbas Pires, assistente de ortopedia do quadro do Hospital de Santa Luzia de Elvas - nomeado, após concurso interno de ingresso, assistente de ortopedia do quadro deste Hospital, ficando exonerado do lugar anterior a partir da data de aceitação do lugar.
+[nome], assistente de ortopedia do quadro do Hospital de Santa Luzia de Elvas - nomeado, após concurso interno de ingresso, assistente de ortopedia do quadro deste Hospital, ficando exonerado do lugar anterior a partir da data de aceitação do lugar.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

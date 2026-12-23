@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,65 +100,65 @@ validation:
 
 # Portaria n.º 634/2012
 
-Manda o Chefe do Estado-Maior da Armada, promover no posto de aspirante a oficial os cadetes do curso "Padre Fernando Oliveira" que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, a contar de 10 de setembro de 2012, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141) de 28 de agosto de 1986.
+Manda o Chefe do Estado-Maior da Armada, promover no posto de aspirante a oficial os cadetes do curso "[nome]" que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, a contar de 10 de setembro de 2012, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141) de 28 de agosto de 1986.
 
 Marinha
 
-20908 Ana Sofia de Jesus Bastos
+[número] [nome]
 
-21508 Laura Sofia Neves de Sousa
+[número] [nome]
 
-21108 Miguel Gonçalves Pinto Martins Pereira
+[número] [nome]
 
-21608 Diana Oliveira Martins Azevedo
+[número] [nome]
 
-22908 Rita Carvalho Spínola da Silveira Ramos
+[número] [nome]
 
-21507 Ricardo Daniel Reis Guerreiro
+[número] [nome]
 
-23307 Nuno Miguel Pires Bandarra
+[número] [nome]
 
-22408 Rui Miguel David Coronha
+[número] [nome]
 
-23408 Domingos Alexandre Ferreira Ribeiro de Carvalho
+[número] [nome]
 
-25308 Hugo Miguel Gonçalves Freitas
+[número] [nome]
 
-24908 Francisco José Geraldes Rodrigues
+[número] [nome]
 
 Administração Naval
 
-20708 Vânia Raquel Gonçalves Pinto Lopes
+[número] [nome]
 
-20108 Ana Meira Pires
+[número] [nome]
 
 Engenheiros Navais
 
-23808 Marco André Nobre Antunes EN-MEC
+[número] [nome]
 
-23508 Tiago Miguel Paiva Ribeiro Carretas Passinhas EN-MEC
+[número] [nome]
 
-22508 Hugo Daniel Cruz Simões EN-AEL
+[número] [nome]
 
-21708 Márcia Filipa Ganança do Carmo EN-AEL
+[número] [nome]
 
-25008 Adhil Esmail Marcos Ahmad EN-MEC
+[número] [nome]
 
-20408 João António Palhinha da Cunha Salgueiro EN-AEL
+[número] [nome]
 
-25007 Pedro Idris Sabali EN-MEC
+[número] [nome]
 
-22308 Adriano Ernesto Loureiro Augusto EN-MEC
+[número] [nome]
 
-25207 Fábio Jorge de Jesus EN-AEL
+[número] [nome]
 
 Fuzileiros
 
-20808 Pedro Jorge Pestana Lozano
+[número] [nome]
 
-24107 Filipe Miguel Torres Côrte-Real
+[número] [nome]
 
-20208 Hugo Alexandre Reis Faria
+[número] [nome]
 
 Estes cadetes uma vez promovidos, serão colocados na escala de antiguidades do seu posto e classe, pela ordem como vão indicados, produzindo a promoção efeitos remuneratórios no dia seguinte ao da publicação do presente Despacho, nos termos do n.º 1 e n.º 3 do artigo 20.º -A, da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, aditado pela [Lei n.º 20/2012](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), de 14 de maio, ficando na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

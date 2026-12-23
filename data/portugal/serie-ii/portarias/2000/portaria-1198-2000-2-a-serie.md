@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 # Portaria n.º 1198/2000 (2.ª série)
 
-Portaria n.º 1198/2000 (2.ª série). - Atento o louvor n.º 271/2000, de 29 de Maio, considero os serviços prestados pelo CFR Mina Henriques como extraordinários, relevantes e distintos, pelo que, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecoro com a medalha de prata de serviços distintos o capitão-de-fragata (NIM 808472) Carlos Manuel Mina Henriques.
+Portaria n.º 1198/2000 (2.ª série). - Atento o louvor n.º 271/2000, de 29 de Maio, considero os serviços prestados pelo CFR [nome] como extraordinários, relevantes e distintos, pelo que, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecoro com a medalha de prata de serviços distintos o capitão-de-fragata (NIM [número]) [nome].
 
 31 de Julho de 2000. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

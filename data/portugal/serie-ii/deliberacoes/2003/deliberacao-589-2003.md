@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 589/2003. - O conselho de direcção do Instituto Nacional de Emergência Médica, ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, delibera proceder à atribuição:
 
-1 - Dos pelouros médico e da formação técnica em emergência médica ao seu presidente, licenciado Luís Manuel de Paiva Cunha Ribeiro;
+1 - Dos pelouros médico e da formação técnica em emergência médica ao seu presidente, licenciado [nome];
 
-2 - Dos pelouros dos transportes, telecomunicações e informática ao vogal licenciado Carlos Manuel Antão Pais de Almeida;
+2 - Dos pelouros dos transportes, telecomunicações e informática ao vogal licenciado [nome];
 
-3 - Dos pelouros do planeamento, de gestão administrativa e financeira e jurídico ao vogal licenciado Pedro José Pinto Homem e Sousa.
+3 - Dos pelouros do planeamento, de gestão administrativa e financeira e jurídico ao vogal licenciado [nome].
 
 A presente deliberação produz efeitos reportados a 6 de Fevereiro de 2003, ficando, desde já, ratificados todos os actos que, dentro do respectivo âmbito, hajam entretanto sido praticados.
 

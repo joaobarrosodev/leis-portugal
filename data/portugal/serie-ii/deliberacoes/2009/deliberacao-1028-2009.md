@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -212,7 +214,7 @@ e) Substância activa (i);
 
 f) Classificação farmacoterapêutica (ii);
 
-g) Código ATC (Anatomical Therapeutic Chemical);
+g) Código ATC ([nome]);
 
 h) Classificação do medicamento quanto à dispensa ao público;
 
@@ -250,7 +252,7 @@ e) Versão electrónica do dossier (1 CD-ROM) contendo toda a documentação rel
 
 Os elementos acima referidos, enquadrados nas situações aplicáveis, são considerados indispensáveis à correcta instrução do pedido de comparticipação, pelo que, na sua ausência, o processo será devolvido.
 
-2 - Procedimentos para a submissão dos pedidos de comparticipação - Os pedidos de comparticipação poderão ser entregues directamente na secção de expediente do INFARMED I.P. (Cd-ROM) ou remetidos por via electrónica para o endereço de correio electrónico existente para o efeito: comparticipa.medicamento@Infarmed.pt.
+2 - Procedimentos para a submissão dos pedidos de comparticipação - Os pedidos de comparticipação poderão ser entregues directamente na secção de expediente do INFARMED I.P. (Cd-ROM) ou remetidos por via electrónica para o endereço de correio electrónico existente para o efeito: [número].
 
 Em simultâneo com a submissão do primeiro pedido de comparticipação por via de correio electrónico, o titular de AIM ou seu representante legal, deve enviar para o INFARMED I.P. 2 vias da convenção sobre o valor probatório dos documentos electrónicos, devidamente assinadas.
 
@@ -262,7 +264,7 @@ Será publicada mensalmente no Diário da República uma lista dos novos medicam
 
 Para quaisquer informações e esclarecimentos sobre as presentes regras ou questões relacionadas com os pedidos de comparticipação, deve ser contactada a Direcção de Avaliação Económica e Observação do Mercado (DAEOM) através dos seguintes meios:
 
-E-mail: comparticipa.medicamentos@Infarmed.pt
+E-mail: [número]
 
 Telefone: 21 7987230
 
@@ -326,7 +328,7 @@ w) Substância activa (i);
 
 x) Classificação farmacoterapêutica (ii);
 
-y) Código ATC (Anatomical Therapêutic Chemical);
+y) Código ATC ([nome]);
 
 z) Classificação do medicamento quanto à dispensa ao público;
 
@@ -382,7 +384,7 @@ r) Versão electrónica do dossier (2 CD-ROM) contendo toda a documentação rel
 
 Os elementos acima referidos, enquadrados nas situações aplicáveis, são considerados indispensáveis à correcta instrução do pedido de comparticipação, pelo que, na sua ausência, o processo será devolvido.
 
-2 - Procedimentos para a submissão dos pedidos de comparticipação - Os pedidos de comparticipação poderão ser entregues directamente na secção de expediente do INFARMED I.P. (Cd-Rom) ou remetidos por via electrónica para o endereço de correio electrónico existente para o efeito: comparticipa.medicamento@infarmed.pt.
+2 - Procedimentos para a submissão dos pedidos de comparticipação - Os pedidos de comparticipação poderão ser entregues directamente na secção de expediente do INFARMED I.P. (Cd-Rom) ou remetidos por via electrónica para o endereço de correio electrónico existente para o efeito: [número].
 
 Em simultâneo com a submissão do primeiro pedido de comparticipação por via de correio electrónico, o titular de AIM ou seu representante legal, deve enviar para o INFARMED I.P. 2 vias da convenção sobre o valor probatório dos documentos electrónicos, devidamente assinadas.
 
@@ -394,7 +396,7 @@ Será publicada mensalmente no Diário da República uma lista dos medicamentos 
 
 Para quaisquer informações e esclarecimentos sobre as presentes regras ou questões relacionadas com os pedidos de comparticipação, deve ser contactada a Direcção de Economia do Medicamento e Produtos de Saúde (DAEOM) através dos seguintes meios:
 
-E-mail: comparticipa.medicamentos@infarmed.pt
+E-mail: [número]
 
 Telefone: 21 7987230
 

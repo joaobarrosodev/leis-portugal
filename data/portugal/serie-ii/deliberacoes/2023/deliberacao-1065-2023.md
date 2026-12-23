@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,11 +85,11 @@ validation:
 
 # Deliberação n.º 1065/2023
 
-A licenciada Susana Fernanda da Silva Pereira Moreira Veigas, foi designada em comissão de serviço no cargo de Diretora do Departamento de Administração e Património pela Deliberação n.º 262/2017, de 16 de novembro, conforme extrato n.º 1148/2017, publicado na 2.ª série do Diário da República, n.º 249, de 29 de dezembro, renovada pela Deliberação n.º 136/2020, de 28 de agosto, conforme extrato n.º 1071/2020, de 26 de outubro, publicado na 2.ª série do Diário da República.
+A licenciada [nome], foi designada em comissão de serviço no cargo de Diretora do Departamento de Administração e Património pela Deliberação n.º 262/2017, de 16 de novembro, conforme extrato n.º 1148/2017, publicado na 2.ª série do Diário da República, n.º 249, de 29 de dezembro, renovada pela Deliberação n.º 136/2020, de 28 de agosto, conforme extrato n.º 1071/2020, de 26 de outubro, publicado na 2.ª série do Diário da República.
 
 Considerando que, nos termos do Estatuto do Pessoal Dirigente, a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo como referência o processo de avaliação do dirigente cessante, assim como de relatório de demonstração das atividades prosseguidas e dos resultados obtidos;
 
-Assim, face aos elementos que constam do processo, nos termos e para os efeitos do dispostoo Conselho Diretivo delibera renovar a comissão de licenciada Susana Fernanda da Silva Pereira Moreira Veigas, no cargo de Diretora do Departamento de Administração e Património, pelo período de 3 anos, com efeitos a 16 de novembro de 2023.
+Assim, face aos elementos que constam do processo, nos termos e para os efeitos do dispostoo Conselho Diretivo delibera renovar a comissão de licenciada [nome], no cargo de Diretora do Departamento de Administração e Património, pelo período de 3 anos, com efeitos a 16 de novembro de 2023.
 
 9 de outubro de 2023. - A Vice-Presidente do Conselho Diretivo, Catarina Marcelino.
 

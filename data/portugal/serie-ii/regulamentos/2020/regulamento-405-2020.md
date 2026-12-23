@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1709,7 +1711,7 @@ Este Regulamento entra em vigor 15 dias após a sua publicação no Diário da R
 
 a) O Regulamento dos Serviços de Abastecimento de Água e de Drenagem de Águas Residuais, [Regulamento n.º 174/2009](https://diariodarepublica.pt/dr/detalhe/regulamento/174-2009-2611981), de 29 de abril de 2009, publicado no Diário da República, 2.ª série, n.º 83;
 
-b) O Regulamento de Descargas de Águas Residuais Industriais nas Redes de Coletores do Município de Torres Novas, com a redação introduzida pelo Edital n.º 613/2002, de 20 de dezembro de 2002, publicado no Diário da República, 2.ª série, n.º 294, Apêndice n.º 165, bem como as alterações introduzidas pelo [Edital n.º 261-M/2007](https://diariodarepublica.pt/dr/detalhe/edital/261-m-2007-2800820), de 30 de março de 2007, publicado no Diário da República, 2.ª série, n.º 64.
+b) O Regulamento de Descargas de Águas Residuais Industriais nas Redes de Coletores do Município de Torres Novas, com a redação introduzida pelo Edital n.º 613/2002, de 20 de dezembro de 2002, publicado no Diário da República, 2.ª série, n.º 294, Apêndice n.º 165, bem como as alterações introduzidas pelo [Edital n.º 261-M/[número]](https://diariodarepublica.pt/dr/detalhe/edital/261-m-2007-2800820), de 30 de março de 2007, publicado no Diário da República, 2.ª série, n.º 64.
 
 c) Apenas naquilo que contrarie o presente regulamento ou no que esteja relacionado com o serviço público de saneamento de águas residuais urbanas:
 

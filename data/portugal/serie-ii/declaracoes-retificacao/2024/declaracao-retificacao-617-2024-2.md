@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de Retificação n.º 617/2024/2
 
-Nos termos dos n.os2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que no [Aviso n.º 5581/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/5581-2024-855434827), publicado no Diário da República, 2.ª série, n.º 53, de 14 de março de 2024, constatou-se, agora, que, por lapso, existe um engano na data de efeito da consolidação da mobilidade da trabalhadora Vera Lúcia Moreira Lima Silva Martins.
+Nos termos dos n.os2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que no [Aviso n.º 5581/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/5581-2024-855434827), publicado no Diário da República, 2.ª série, n.º 53, de 14 de março de 2024, constatou-se, agora, que, por lapso, existe um engano na data de efeito da consolidação da mobilidade da trabalhadora [nome].
 
 Assim, retifica-se que onde se lê "com efeitos a 01 de fevereiro de 2024." deve ler-se "com efeitos a 1 de março de 2024.".
 

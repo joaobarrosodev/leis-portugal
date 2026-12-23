@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Portaria n.º 1577/2001 (2.ª série). - Por portaria de 11 de Setembro de 2001 do GEN CEME ingressou nos QP do quadro especial de farmácia desde 24 de Agosto de 2001, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, nas vagas autorizadas pelo despacho n.º 24 463/99, de 22 de Novembro, do MDN, sendo promovido aos postos de alferes e tenente o seguinte militar:
 
-ALF GRAD FARM 29146293, Luís Filipe Teixeira de Faria - conta a antiguidade de alferes desde 1 de Outubro de 1999 e a de tenente desde 1 de Outubro de 2000, tem direito ao vencimento do posto de tenente desde 24 de Agosto de 2001, data de ingresso nos QP, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto e é inscrito na lista de antiguidade do seu quadro especial por ordem decrescente, nos termos do n.º 1 do artigo 178.º do EMFAR.
+ALF GRAD FARM [número], [nome] - conta a antiguidade de alferes desde 1 de Outubro de 1999 e a de tenente desde 1 de Outubro de 2000, tem direito ao vencimento do posto de tenente desde 24 de Agosto de 2001, data de ingresso nos QP, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto e é inscrito na lista de antiguidade do seu quadro especial por ordem decrescente, nos termos do n.º 1 do artigo 178.º do EMFAR.
 
 13 de Setembro de 2001. - O Chefe da Repartição, José Caetano de Almeida e Sousa, COR ART.

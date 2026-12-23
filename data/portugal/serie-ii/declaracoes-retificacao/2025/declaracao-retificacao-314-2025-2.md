@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,31 +92,31 @@ Considerando que o [Aviso n.º 3109/2025/2](https://diariodarepublica.pt/dr/deta
 
 Assim, no ponto iv do [Aviso n.º 3109/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/3109-2025-905851975), na composição do júri, onde se lê:
 
-«Doutor Mário Adriano Ferreira do Vale, Professor Catedrático do Instituto de Geografia e Ordenamento do Território da Universidade de Lisboa;
+«Doutor [nome], Professor Catedrático do Instituto de Geografia e Ordenamento do Território da Universidade de Lisboa;
 
-Doutora Teresa Pinto Correia, Professora Catedrática da Universidade de Évora;
+Doutora [nome], Professora Catedrática da Universidade de Évora;
 
-Doutora Luísa Schmidt, Investigadora Coordenadora do Instituto de Ciências Sociais da Universidade de Lisboa;
+Doutora [nome], Investigadora Coordenadora do Instituto de Ciências Sociais da Universidade de Lisboa;
 
-Doutor José Luís Zêzere, Investigador Coordenador do Centro de Estudos Geográficos da Universidade de Lisboa;
+Doutor [nome], Investigador Coordenador do Centro de Estudos Geográficos da Universidade de Lisboa;
 
-Doutor Rui Pedro de Sousa Pereira Monteiro Julião, Professor Catedrático da Faculdade de Ciências Sociais e Humanas na Universidade Nova de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências Sociais e Humanas na Universidade Nova de Lisboa;
 
-Doutor Luís Miguel da Silva de Almeida Chaves, Professor Catedrático da Faculdade de Ciências Sociais e Humanas na Universidade Nova de Lisboa.»
+Doutor [nome], Professor Catedrático da Faculdade de Ciências Sociais e Humanas na Universidade Nova de Lisboa.»
 
 deve ler-se:
 
-«Doutor José Luís Zêzere, Professor Catedrático do Instituto de Geografia e Ordenamento do Território da Universidade de Lisboa;
+«Doutor [nome], Professor Catedrático do Instituto de Geografia e Ordenamento do Território da Universidade de Lisboa;
 
-Doutor Mário Adriano Ferreira do Vale, Professor Catedrático do Instituto de Geografia e Ordenamento do Território da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Instituto de Geografia e Ordenamento do Território da Universidade de Lisboa;
 
-Doutora Teresa Pinto Correia, Professora Catedrática da Universidade de Évora;
+Doutora [nome], Professora Catedrática da Universidade de Évora;
 
-Doutora Luísa Schmidt, Investigadora Coordenadora do Instituto de Ciências Sociais da Universidade de Lisboa;
+Doutora [nome], Investigadora Coordenadora do Instituto de Ciências Sociais da Universidade de Lisboa;
 
-Doutor Rui Pedro de Sousa Pereira Monteiro Julião, Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
 
-Doutor Luís Miguel da Silva de Almeida Chaves, Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.»
+Doutor [nome], Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.»
 
 10 de março de 2025. - O Diretor, Prof. Doutor Luís Baptista.
 

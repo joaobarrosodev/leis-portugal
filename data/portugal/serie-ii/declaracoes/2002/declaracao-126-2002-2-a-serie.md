@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 126/2002 (2.ª série)
 
-Declaração n.º 126/2002 (2.ª série). - Por ter sido indevidamente publicada no Diário da República, 2.ª série, n.º 134, de 9 de Junho de 2000, a p. 9966, a equiparação a bolseiro, pelo período de um ano, com início em 1 de Outubro de 2000, da licenciada Maria Isabel Macedo de Pinho, declara-se que a mesma é considerada sem efeito.
+Declaração n.º 126/2002 (2.ª série). - Por ter sido indevidamente publicada no Diário da República, 2.ª série, n.º 134, de 9 de Junho de 2000, a p. 9966, a equiparação a bolseiro, pelo período de um ano, com início em 1 de Outubro de 2000, da licenciada [nome], declara-se que a mesma é considerada sem efeito.
 
-9 de Abril de 2002. - O Administrador, J. F. Aguilar Monteiro.
+9 de Abril de 2002. - O Administrador, [nome].

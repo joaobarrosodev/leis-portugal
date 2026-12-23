@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 713/2013
 
-Por deliberação de 29 de novembro de 2012 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., autorizado o exercício não remunerado de medicina ao Dr. Mário Paulino Pires Moreira, médico nomeado como vogal do Conselho de Administração e Diretor Clínico na área dos cuidados de saúde primários na Unidade Local de Saúde do Litoral Alentejano, E. P. E., conquanto o Serviço de Urgência não colida com o normal exercício das funções de administração. (Isento de fiscalização prévia do Tribunal de Contas)
+Por deliberação de 29 de novembro de 2012 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., autorizado o exercício não remunerado de medicina ao Dr. [nome], médico nomeado como vogal do Conselho de Administração e Diretor Clínico na área dos cuidados de saúde primários na Unidade Local de Saúde do Litoral Alentejano, E. P. E., conquanto o Serviço de Urgência não colida com o normal exercício das funções de administração. (Isento de fiscalização prévia do Tribunal de Contas)
 
 2013-02-27. - A Presidente do Conselho de Administração, Maria Joaquina Matos.
 

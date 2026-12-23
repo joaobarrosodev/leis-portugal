@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2540366:por
 title: Deliberação n.º 652/2011
 short_title: null
-summary: Nomeação, em regime de substituição, directora do Centro de Educação e Desenvolvimento CEAS, a licenciada Maria da
-  Graça Carvalho Correia de Freitas
+summary: Nomeação, em regime de substituição, directora do Centro de Educação e Desenvolvimento CEAS, a licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,33 +100,17 @@ Considerando que cessou no seu termo, a 31 de Janeiro de 2011, a comissão de se
 
 Considerando a natural morosidade das formalidades e diligências para a promoção e realização do procedimento concursal para recrutamento e provimento do cargo dirigente em apreço, e atenta a natureza das competências ao mesmo cometidas,
 
-Considerando que a licenciada Maria da Graça Carvalho Correia de Freitas, docente do mapa de pessoal da Casa Pia de Lisboa, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Director do Centro de Educação e Desenvolvimento CEAS,
+Considerando que a licenciada [nome], docente do mapa de pessoal da Casa Pia de Lisboa, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Director do Centro de Educação e Desenvolvimento CEAS,
 
 O Conselho Directivo deliberou, em 3 de Fevereiro 2010, o seguinte:
 
-a) Nomear a licenciada Maria da Graça Carvalho Correia de Freitas, Directora do Centro de Educação e Desenvolvimento CEAS, cargo de direcção intermédia de 2.º grau da Administração Pública, conforme o disposto no n.º 5 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro,
+a) Nomear a licenciada [nome], Directora do Centro de Educação e Desenvolvimento CEAS, cargo de direcção intermédia de 2.º grau da Administração Pública, conforme o disposto no n.º 5 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro,
 
 b) A presente nomeação é feita em regime de substituição, nos termos e para os efeitos previstos no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto; e produz efeitos a 1 de Fevereiro de 2011.
 
 Nota curricular
 
-Maria da Graça de Carvalho Correia de Freitas;
-
-Licenciatura em Geografia e Planeamento Regional;
-
-Frequência do curso de pós-graduação em Ciências da Educação - Administração e Gestão Escolar;
-
-Gestão de Recursos Humanos - disciplina de especialização do curso de pós-graduação em Administração Social;
-
-1.º ano do Mestrado em Educação Social e Comunitária;
-
-Funções e cargos desempenhados:
-
-Directora de Estabelecimento - CEAS;
-
-Professora profissionalizada do Ensino Básico e Secundário.
-
-Formação complementar: Planeamento estratégico; marketing público; FORGEP - programa avançado de gestão pública; Código do trabalho - CIT na Administração Pública; Encontro de divulgação e reflexão do projecto L.A.R. - lugares para acolher e reintegrar; I congresso de habitação social; que futuro?; sistema de controlo interno de inventário; o regime jurídico e a contratação pública de aquisição de bens e serviços; software de gestão de pessoal - GEP win da Gest Exper; POCP e a prestação de contas; Internet; VI Encontro anual de psicologia de orientação; jovens entre margens - das ideias à emergência das práticas; Info - Tecnologia e Sociedade: Horizonte Inclusivo; ou de Exclusão da Pessoa Cega? Sociologia das Profissões; I Encontro pensar e agir - prevenção da desviância juvenil; A gestão do Acolhimento Institucional; Projecto Velaverde - Investigação meio Ambiente; Plano de emergência para estabelecimentos escolares; Introdução à Astronomia e à Operação de Planetários Starlab; Os jovens e a sexualidade; Orientação Vocacional; Autocad; Desenho Assistido por Computador; 12.º Curso de actualização para professores de Geociências dos Ensinos Básico e Secundário; Higiene; Saúde e Segurança na Educação e no Trabalho; - Auditoria; Contabilidade e Gestão Informatizada
+[…]
 
 17 de Fevereiro de 2011. - A Presidente do Conselho Directivo, Maria Cristina Ricardo Inês Fangueiro.
 

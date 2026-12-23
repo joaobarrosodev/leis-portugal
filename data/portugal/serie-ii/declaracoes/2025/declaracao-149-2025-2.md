@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:938000195:por
 title: Declaração n.º 149/2025/2
 short_title: null
-summary: Juiz conselheiro Gonçalo Manoel de Vilhena de Almeida Ribeiro apresentou, nesta data, declaração de renúncia às suas
-  funções de juiz conselheiro do Tribunal Constitucional.
+summary: Juiz conselheiro [nome] apresentou, nesta data, declaração de renúncia às suas funções de juiz conselheiro do Tribunal
+  Constitucional.
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 149/2025/2
 
-Em cumprimento do disposto no n.º 4 do artigo 23.º da Lei n.º 28/82, de 15 de novembro, na redação dada pela [Lei n.º 13-A/98](https://diariodarepublica.pt/dr/detalhe/lei/13-a-1998-226440), de 26 de fevereiro, declara-se que o Juiz Conselheiro Gonçalo Manoel de Vilhena de Almeida Ribeiro apresentou, nesta data, declaração escrita de renúncia às suas funções de Juiz Conselheiro do Tribunal Constitucional, a qual não depende de aceitação e produz efeitos a 01 de outubro do ano corrente.
+Em cumprimento do disposto no n.º 4 do artigo 23.º da Lei n.º 28/82, de 15 de novembro, na redação dada pela [Lei n.º 13-A/98](https://diariodarepublica.pt/dr/detalhe/lei/13-a-1998-226440), de 26 de fevereiro, declara-se que o Juiz Conselheiro [nome] apresentou, nesta data, declaração escrita de renúncia às suas funções de Juiz Conselheiro do Tribunal Constitucional, a qual não depende de aceitação e produz efeitos a 01 de outubro do ano corrente.
 
 1 de outubro de 2025. - O Presidente do Tribunal Constitucional, José João Abrantes.
 

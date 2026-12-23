@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1721/2011
 
-O Conselho Directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, com a redacção dada pelo [Decreto-Lei n.º 157/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2009-492396), de 10 de Julho, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, IP, e do estabelecido nos n.os 1 e 2 do artigo 35.º do Código do Procedimento Administrativo e sem prejuízo do direito de avocação, delibera delegar competências na licenciada Maria de Fátima Amaral Cerqueira para, no âmbito das atribuições que incumbem ao Gabinete de Comunicação que dirige:
+O Conselho Directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, com a redacção dada pelo [Decreto-Lei n.º 157/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2009-492396), de 10 de Julho, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, IP, e do estabelecido nos n.os 1 e 2 do artigo 35.º do Código do Procedimento Administrativo e sem prejuízo do direito de avocação, delibera delegar competências na licenciada [nome] para, no âmbito das atribuições que incumbem ao Gabinete de Comunicação que dirige:
 
 a) Assinar a correspondência e expediente necessários ao bom funcionamento dos serviços, em actos de gestão corrente, cumprindo as normas legais e de relacionamento interinstitucional, com excepção da correspondência e demais documentos destinados aos órgãos de soberania e respectivos titulares, às entidades e organismos internacionais, ao Provedor de Justiça, aos tribunais e às confederações patronais e sindicais;
 

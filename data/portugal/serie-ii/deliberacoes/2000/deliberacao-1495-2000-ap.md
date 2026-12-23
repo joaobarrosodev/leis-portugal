@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1495/2000 - AP. - Por deliberação do conselho de administração de 10 de Julho de 2000:
 
-Cláudia Isabel Fonseca Monteiro, técnica profissional de 2.ª classe, escalão 1, índice 191, do quadro do Hospital Curry Cabral - nomeada, precedendo concurso,em comissão de serviço, assistente administrativo, escalão 1, índice 191, do Subgrupo Hospitalar dos Capuchos e Desterro, com efeitos desde 10 de Julho de 2000, por ter sido declarada a urgente conveniência de serviço. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica profissional de 2.ª classe, escalão 1, índice 191, do quadro do Hospital Curry Cabral - nomeada, precedendo concurso,em comissão de serviço, assistente administrativo, escalão 1, índice 191, do Subgrupo Hospitalar dos Capuchos e Desterro, com efeitos desde 10 de Julho de 2000, por ter sido declarada a urgente conveniência de serviço. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 8 de Agosto de 2000. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,19 +94,19 @@ Por ter saído com inexatidão o [Aviso n.º 11919/2022](https://diariodarepubli
 
 Onde se lê:
 
-«Paula Maria Simões Fernandes»
+«[nome]»
 
 deve ler-se:
 
-«Paula Maria Simões Fernandes, integrada na carreira e categoria de técnico superior, correspondendo à 3.ª posição remuneratória, nível remuneratório 19, correspondente à remuneração base de 1424,38 (euro) (mil quatrocentos e vinte e quatro euros e trinta e oito cêntimos).
+«[nome], integrada na carreira e categoria de técnico superior, correspondendo à 3.ª posição remuneratória, nível remuneratório 19, correspondente à remuneração base de 1424,38 (euro) (mil quatrocentos e vinte e quatro euros e trinta e oito cêntimos).
 
 Onde se lê:
 
-«Maria Matilde Rodrigues Luiz Martins, integrada na carreira e categoria de encarregado operacional, correspondendo à 3.ª posição remuneratória, nível remuneratório 10, correspondente à remuneração base de 955,37 (euro) (novecentos e cinquenta e cinco euros e trinta e sete cêntimos)»
+«[nome], integrada na carreira e categoria de encarregado operacional, correspondendo à 3.ª posição remuneratória, nível remuneratório 10, correspondente à remuneração base de 955,37 (euro) (novecentos e cinquenta e cinco euros e trinta e sete cêntimos)»
 
 deve ler-se:
 
-«Maria Matilde Rodrigues Luiz Martins, integrada na carreira e categoria de encarregado operacional, correspondendo à 4.ª posição remuneratória, nível remuneratório 11, correspondente à remuneração base de 1007,49 (euro) (mil e sete euros e quarenta e nove cêntimos).»
+«[nome], integrada na carreira e categoria de encarregado operacional, correspondendo à 4.ª posição remuneratória, nível remuneratório 11, correspondente à remuneração base de 1007,49 (euro) (mil e sete euros e quarenta e nove cêntimos).»
 
 8 de julho de 2022. - O Presidente da Câmara Municipal, Álvaro Coimbra.
 

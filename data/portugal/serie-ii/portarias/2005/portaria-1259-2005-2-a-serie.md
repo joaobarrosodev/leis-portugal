@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,24 +91,24 @@ validation:
 
 Portaria n.º 1259/2005 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 9 de Julho de 2005, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, aprovado pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes em seguida mencionados:
 
-ALF SP SECRETARIADO RC (00814398) Andreia Emília Vilhena Pereira V. Faúlha.
+[nome] ([número]) [nome].
 
-ALF I ATIRADOR RC (13063699) Carlos Alberto de Sousa e Falcão de Carvalho.
+ALF I ATIRADOR RC ([número]) [nome].
 
-ALF I ATIRADOR RC (12086894) Frederico Pedro Carvalho Pinto dos Santos.
+ALF I ATIRADOR RC ([número]) [nome].
 
-ALF C TRANSM.CAV RC (06495898) Hélder Duarte Fonseca.
+ALF C TRANSM.CAV RC ([número]) [nome].
 
-ALF TP COND.AUTO RC (00726095) Joaquim Nuno Salgueiro dos Santos.
+ALF TP COND.AUTO RC ([número]) [nome].
 
-ALF SM TECN.MAN.MAT.AUTO RC (15511795) Luís Filipe Balinha Neiva da Silva.
+ALF SM TECN.MAN.MAT.AUTO RC ([número]) [nome].
 
-ALF TM EXPLOR.TRANSM. RC (05219599) Luís Miguel da Silva Resende Mouta.
+ALF TM EXPLOR.TRANSM. RC ([número]) [nome].
 
-ALF I ATIRADOR RC (14519899) Marcelino Andrés Rodrigues Pinheiro.
+ALF I ATIRADOR RC ([número]) [nome].
 
-ALF SM TECN.MAN.MAT.AUTO RC (02858995) Mário Hugo Fernandes de Almeida.
+ALF SM TECN.MAN.MAT.AUTO RC ([número]) [nome].
 
-ALF A CAMP.INFO.OBS.LIGAC. RC (05499400) Nuno Américo Lima Monteiro.
+ALF A CAMP.INFO.OBS.LIGAC. RC ([número]) [nome].
 
 22 de Novembro de 2005. - O Chefe da Repartição, por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, José Manuel P. Esperança da Silva, COR INF.

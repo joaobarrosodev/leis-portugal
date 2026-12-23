@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 532/2001 (2.ª série)
 
-Portaria n.º 532/2001 (2.ª série). - O contra-almirante Giuseppe Angrisano, personalidade de reconhecido mérito intelectual e científico, prestou serviços relevantes à Marinha Portuguesa no período em que desempenhou os cargos de director e de presidente da Organização Hidrográfica Internacional. No exercício destas funções evidenciou um espírito aberto e inovador, bem como notável perspicácia e tacto nas relações que manteve com as representações dos diversos países membros da Organização. Neste âmbito, merece particular referência o apoio que o contra-almirante Giuseppe Angrisano dispensou às posições assumidas por Portugal no seio da Organização, quer no âmbito da hidrografia quer da cartografia, bem como o interesse e apreço que manifestou pelo desenvolvimento tecnológico verificado no Instituto Hidrográfico no decurso dos últimos anos. Desta forma, a sua acção contribuiu significativamente para a divulgação, o reconhecimento e a valorização das capacidades nacionais nas áreas científicas em apreço. Pelas razões expostas, concedo, nos termos do artigo 3.º do [Decreto n.º 49052](https://diariodarepublica.pt/dr/detalhe/decreto/49052-1969-200818), de 11 de Junho de 1969, a medalha naval Vasco da Gama ao contra-almirante Giuseppe Angrisano, da Marinha Italiana.
+Portaria n.º 532/2001 (2.ª série). - O contra-almirante [nome], personalidade de reconhecido mérito intelectual e científico, prestou serviços relevantes à Marinha Portuguesa no período em que desempenhou os cargos de director e de presidente da Organização Hidrográfica Internacional. No exercício destas funções evidenciou um espírito aberto e inovador, bem como notável perspicácia e tacto nas relações que manteve com as representações dos diversos países membros da Organização. Neste âmbito, merece particular referência o apoio que o contra-almirante [nome] dispensou às posições assumidas por Portugal no seio da Organização, quer no âmbito da hidrografia quer da cartografia, bem como o interesse e apreço que manifestou pelo desenvolvimento tecnológico verificado no Instituto Hidrográfico no decurso dos últimos anos. Desta forma, a sua acção contribuiu significativamente para a divulgação, o reconhecimento e a valorização das capacidades nacionais nas áreas científicas em apreço. Pelas razões expostas, concedo, nos termos do artigo 3.º do [Decreto n.º 49052](https://diariodarepublica.pt/dr/detalhe/decreto/49052-1969-200818), de 11 de Junho de 1969, a medalha naval Vasco da Gama ao contra-almirante [nome], da Marinha Italiana.
 
 21 de Fevereiro de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

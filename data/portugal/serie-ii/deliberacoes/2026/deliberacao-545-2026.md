@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Outorgar contratos com a ULS de Coimbra e assiná-los em representação do cons
 
 Exercer as responsabilidades e competências inerentes aos pelouros dos vogais na ausência ou impedimento destes.
 
-b) Delegar no Presidente, Prof. Doutor Francisco José Palma Maio de Matos e nos Vogais do Conselho de Administração, Prof.ª Doutora Natália Sofia Cláudio António - Diretora Clínica para a área dos cuidados de saúde hospitalares, Prof.ª Doutora Inês Rosendo Carvalho e Silva, Diretora Clínica para a área dos cuidados de saúde primários, Dr. Carlos Manuel Gregório dos Santos - Vogal executivo para a área financeira, Dra. Célia Maria Ferreira Tavares Cravo - Vogal executiva e Enf. António Manuel Marques - Enfermeiro Diretor, os poderes para, no âmbito de atos de gestão corrente dirigida ao regular funcionamento da ULS de Coimbra, correspondentes aos respetivos pelouros, autorizarem a contratação, o procedimento, a adjudicação, as despesas e o pagamento com a locação e aquisição de bens e serviços até ao montante de 300.000 EUR, sem IVA incluído, nos termos e de acordo com os procedimentos fixados no Código dos Contratos Públicos.
+b) Delegar no Presidente, Prof. Doutor Francisco José Palma Maio de Matos e nos Vogais do Conselho de Administração, Prof.ª [nome] - Diretora Clínica para a área dos cuidados de saúde hospitalares, Prof.ª [nome], Diretora Clínica para a área dos cuidados de saúde primários, Dr. [nome] - Vogal executivo para a área financeira, Dra. [nome] - Vogal executiva e Enf. [nome] - Enfermeiro Diretor, os poderes para, no âmbito de atos de gestão corrente dirigida ao regular funcionamento da ULS de Coimbra, correspondentes aos respetivos pelouros, autorizarem a contratação, o procedimento, a adjudicação, as despesas e o pagamento com a locação e aquisição de bens e serviços até ao montante de 300.000 EUR, sem IVA incluído, nos termos e de acordo com os procedimentos fixados no Código dos Contratos Públicos.
 
-c) Delegar nos Vogais do Conselho de Administração, Dr. Carlos Manuel Gregório dos Santos e Dr.ª Célia Maria Ferreira Tavares Cravo os poderes para a autorização do pagamento da despesa da ULS de Coimbra.
+c) Delegar nos Vogais do Conselho de Administração, Dr. [nome].ª [nome] os poderes para a autorização do pagamento da despesa da ULS de Coimbra.
 
-2 - As competências do Presidente do Conselho de Administração, nas suas ausências ou impedimentos, serão exercidas pelo Vogal Executivo para a área financeira, Dr. Carlos Manuel Gregório dos Santos e, seguindo a ordem da [Resolução do Conselho de Ministros n.º 4-A/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/4-a-2026-1006368084) de 9 de janeiro de 2026, pela Diretora Clínica para a área dos cuidados de saúde hospitalares, Prof. Doutora Natália Sofia Cláudio António, pela Diretora Clínica para a área dos cuidados de saúde primários, Prof. Doutora Inês Rosendo Carvalho e Silva, pela Vogal Executiva, Dr.ª Célia Maria Ferreira Tavares Cravo e pelo Enfermeiro Diretor, Enf. António Manuel Marques, por esta respetiva ordem na ausência ou impedimento do vogal que o precede.
+2 - As competências do Presidente do Conselho de Administração, nas suas ausências ou impedimentos, serão exercidas pelo Vogal Executivo para a área financeira, Dr. [nome] e, seguindo a ordem da [Resolução do Conselho de Ministros n.º 4-A/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/4-a-2026-1006368084) de 9 de janeiro de 2026, pela Diretora Clínica para a área dos cuidados de saúde hospitalares, Prof. [nome], pela Diretora Clínica para a área dos cuidados de saúde primários, Prof. [nome], pela Vogal Executiva, Dr.ª [nome] e pelo Enfermeiro Diretor, Enf. [nome], por esta respetiva ordem na ausência ou impedimento do vogal que o precede.
 
 3 - Os membros do Conselho de Administração podem subdelegar nos titulares dos cargos de direção e chefia as competências atribuídas, nos termos do artigo 46.º do Código do Procedimento Administrativo, com exceção das previstas no artigo 45.º
 

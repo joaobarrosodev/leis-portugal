@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ Deliberação n.º 455/2004. - A firma Laboratórios Azevedos - Indústria Farma
 
 Solubeol Adulto, supositórios associação, concedida em 10 de Fevereiro de 1989, consubstanciada na autorização com o registo n.º 9893339;
 
-Solubeol Infantil, supositórios associação, concedida em 10 de Fevereiro de 1989, consubstanciada na autorização com o registo n.º 9893347;
+Solubeol Infantil, supositórios associação, concedida em 10 de Fevereiro de 1989, consubstanciada na autorização com o registo n.º [número];
 
-Solubeol Lactente, supositórios associação, concedida em 10 de Fevereiro de 1989, consubstanciada na autorização com o registo n.º 9893354;
+[nome], supositórios associação, concedida em 10 de Fevereiro de 1989, consubstanciada na autorização com o registo n.º 9893354;
 
 requereu ao INFARMED a revogação dos mesmos.
 

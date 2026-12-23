@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -261,7 +263,7 @@ d) «Fiscal» - isenção ou redução de taxas municipais, nos termos do regula
 
 3 - A base jurídica do tratamento é o cumprimento de obrigações legais a que o responsável pelo tratamento está sujeito e a execução de contratos, nos termos das alíneas b) e c) do n.º 1 do artigo 6.º do RGPD.
 
-4 - Os titulares dos dados podem exercer os direitos previstos nos artigos 15.º a 22.º do RGPD junto do Encarregado de Proteção de Dados do Município, através do endereço eletrónico protecaodados@cmcaminha.pt.
+4 - Os titulares dos dados podem exercer os direitos previstos nos artigos 15.º a 22.º do RGPD junto do Encarregado de Proteção de Dados do Município, através do endereço eletrónico [número].
 
 5 - Os dados pessoais são conservados durante o prazo necessário à prestação de contas e ao cumprimento das obrigações legais de arquivo, nos termos da tabela de seleção e da portaria de gestão documental aplicáveis às autarquias locais, sendo, findo esse prazo, eliminados ou anonimizados.
 

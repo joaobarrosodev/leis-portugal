@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 4 de abril
 
 1 - Delegar no Presidente do Instituto Politécnico de Leiria, Professor Carlos Manuel da Silva Rabadão, a competência para autorizar pagamentos até ao montante de (euro) 99.759,58,00 desde que o correspondente processo de despesa não tenha sido por si autorizado.
 
-2 - Delegar nos Vice-Presidentes do Instituto Politécnico de Leiria, Professor Pedro António Amado de Assunção, Professora Maria da Graça Lopes da Silva Mouga Poças Santos e Professor José Manuel Couceiro Barosa Correia Frade a competência para autorizar pagamentos, até ao limite de € 99.759,58, desde que o correspondente processo de despesa não tenha sido por si autorizado.
+2 - Delegar nos Vice-Presidentes do Instituto Politécnico de Leiria, Professor [nome], Professora [nome] a competência para autorizar pagamentos, até ao limite de € 99.759,58, desde que o correspondente processo de despesa não tenha sido por si autorizado.
 
-3 - Delegar na Administradora do Instituto Politécnico de Leiria, Paula Marisa Lopes Gomes, as competências para autorizar pagamentos a efetuar pelo Instituto Politécnico de Leiria, no âmbito de gestão corrente, até ao limite de (euro) 99.759,58, desde que o correspondente processo de despesa não tenha sido por si autorizado.
+3 - Delegar na Administradora do Instituto Politécnico de Leiria, [nome], as competências para autorizar pagamentos a efetuar pelo Instituto Politécnico de Leiria, no âmbito de gestão corrente, até ao limite de (euro) 99.759,58, desde que o correspondente processo de despesa não tenha sido por si autorizado.
 
 4 - Nos termos do n.º 3 do artigo 42.º do CPA, a delegação constante do n.º 1 é extensiva aos Vice-Presidentes do Instituto Politécnico de Leiria, quando no exercício de funções em regime de suplência.
 

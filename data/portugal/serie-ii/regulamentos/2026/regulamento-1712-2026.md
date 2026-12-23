@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -750,7 +752,7 @@ Entidade competente para autorização acima desse limite: ___
 
 Nome: ___
 
-N.º mecanográfico: ___
+[nome]: ___
 
 Categoria/Função: ___
 
@@ -792,7 +794,7 @@ O/A Responsável pelo Fundo
 
 Nome: ___
 
-Assinatura: ___
+[nome]: ___
 
 4 - Abono por falhas
 
@@ -1028,7 +1030,7 @@ O Presidente/O Tesoureiro/O Titular competente
 
 Nome: ___
 
-Assinatura: ___
+[nome]: ___
 
 ## ANEXO IV — Termo de entrega de numerário
 
@@ -1050,7 +1052,7 @@ O/A Beneficiário/o
 
 Nome: ___
 
-Assinatura: ___
+[nome]: ___
 
 ## ANEXO V — Termo de entrega e receção do fundo
 
@@ -1088,13 +1090,13 @@ Responsável cessante
 
 Nome: ___
 
-Assinatura: ___
+[nome]: ___
 
 Novo responsável
 
 Nome: ___
 
-Assinatura: ___
+[nome]: ___
 
 Conferido por
 
@@ -1108,6 +1110,6 @@ Validação pelo Tesoureiro ou representante designado
 
 Nome: ___
 
-Assinatura: ___
+[nome]: ___
 
 320071775

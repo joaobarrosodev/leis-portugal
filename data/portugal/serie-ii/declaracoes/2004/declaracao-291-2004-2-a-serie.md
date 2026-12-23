@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 291/2004 (2.ª série)
 
-Declaração n.º 291/2004 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 02.06.08.00/01.04-PU/S, em 19 de Outubro de 2004, a suspensão parcial do Plano Geral de Urbanização da Praia e Lagoa de Mira pelo prazo de dois anos e com o n.º 02.06.08.00/01.04-MP/PP, na mesma data, o estabelecimento de medidas preventivas, para a mesma área e por igual prazo, para salvaguarda da elaboração do Plano de Pormenor dos Prazos Velhos, ratificadas pela [Resolução do Conselho de Ministros n.º 103/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/103-2004-505671), publicada no Diário da República, 1.ª série-B, n.º 170, de 21 de Julho de 2004.
+Declaração n.º 291/2004 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 02.06.08.00/01.04-PU/S, em 19 de Outubro de 2004, a suspensão parcial do Plano Geral de Urbanização da [nome] pelo prazo de dois anos e com o n.º 02.06.08.00/01.04-MP/PP, na mesma data, o estabelecimento de medidas preventivas, para a mesma área e por igual prazo, para salvaguarda da elaboração do Plano de Pormenor dos Prazos Velhos, ratificadas pela [Resolução do Conselho de Ministros n.º 103/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/103-2004-505671), publicada no Diário da República, 1.ª série-B, n.º 170, de 21 de Julho de 2004.
 
 28 de Outubro de 2004. - Pelo Director-Geral, a Subdirectora-Geral, Isabel Moraes Cardoso.

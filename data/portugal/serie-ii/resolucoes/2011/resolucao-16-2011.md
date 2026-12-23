@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Renovar, sob proposta do Ministro de Estado e das Finanças, o mandato do Prof. Doutor Pedro Miguel de Seabra Duarte Neves no cargo de vice-governador do Banco de Portugal.
+1 - Renovar, sob proposta do Ministro de Estado e das Finanças, o mandato do Prof. [nome] no cargo de vice-governador do Banco de Portugal.
 
-2 - Nomear, sob proposta do Ministro de Estado e das Finanças, para o cargo de vice-governador do Banco de Portugal, o licenciado José Joaquim Berberan e Santos Ramalho.
+2 - Nomear, sob proposta do Ministro de Estado e das Finanças, para o cargo de vice-governador do Banco de Portugal, o licenciado [nome].
 
-3 - Nomear, sob proposta do Ministro de Estado e das Finanças, para o cargo de administrador do Banco de Portugal, o licenciado João José Amaral Tomaz.
+3 - Nomear, sob proposta do Ministro de Estado e das Finanças, para o cargo de administrador do Banco de Portugal, o licenciado [nome].
 
 4 - Determinar que a presente resolução produz efeitos a partir do dia seguinte à data da sua publicação.
 

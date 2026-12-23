@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 195/2009
 
-Nos termos do aviso (extracto) n.º 30062/2008 publicado no D.R. 2.ª série n.º 245 de 19/12/2008, onde se lê «[...] António José Coimbra Glória [...]» deve ler-se «[...] António José Glória Coimbra[...]»; onde se lê «[...] José António Cavaleiro [...]» deve ler-se «[...] José Alberto Cavaleiro [...]».
+Nos termos do aviso (extracto) n.º 30062/2008 publicado no D.R. 2.ª série n.º 245 de 19/12/2008, onde se lê «[...] [nome] [...]» deve ler-se «[...] [nome][...]»; onde se lê «[...] [nome] [...]» deve ler-se «[...] [nome] [...]».
 
 23 de Dezembro de 2008. - O Presidente da Câmara, Carlos Humberto de Carvalho.
 

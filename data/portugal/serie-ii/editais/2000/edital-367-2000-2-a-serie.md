@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,18 +154,18 @@ g) Três exemplares do curriculum vitae detalhado e quaisquer documentos que fac
 
 13 - O júri do concurso terá a seguinte composição:
 
-Presente - Maria Celeste da Silva Gomes Marques, directora da Escola Superior de Enfermagem de São João.
+Presente - [nome], directora da Escola Superior de Enfermagem de São João.
 
 Vogais:
 
-Filomena Moreira Pinto Pereira, professora-coordenadora da Escola Superior de Enfermagem de São João.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de São João.
 
-Dolores dos Anjos Silva Sardo, professora-adjunta da Escola Superior de Enfermagem de São João.
+[nome], professora-adjunta da Escola Superior de Enfermagem de São João.
 
-Margarida da Silva Neves de Abreu, professora-adjunta da Escola Superior de Enfermagem de São João.
+[nome], professora-adjunta da Escola Superior de Enfermagem de São João.
 
-Maria da Conceição Correia Guedes Abrunhosa, professora-adjunta da Escola Superior de Enfermagem de São João.
+[nome], professora-adjunta da Escola Superior de Enfermagem de São João.
 
-Maria Teresa Loureiro Nazaré Valente, professora-adjunta da Escola Superior de Enfermagem de São João.
+[nome], professora-adjunta da Escola Superior de Enfermagem de São João.
 
 15 de Maio de 2000. - A Directora, Maria Celeste da Silva Gomes Marques.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,160 +90,160 @@ validation:
 
 Por deliberação do conselho de administração do Hospital de D. Estefânia de 17 de Agosto de 2006, foram nomeados os seguintes enfermeiros de nível 1, precedendo concurso, enfermeiros de nível 1 da carreira de enfermagem, escalão 1, índice 114, do Hospital de D. Estefânia:
 
-Ana Rita Simões Cavacas d'Almeida Cruz.
+[nome].
 
-Fernando Luís Fernandes Guerra.
+[nome].
 
-Anabela de Oliveira Namora.
+[nome].
 
-Carla Sofia Rodrigues da Silva.
+[nome].
 
-Iolanda Marina Oliveira Costa.
+[nome].
 
-Maria Sofia Ferreira Veloso.
+[nome].
 
-Marta Freitas de Oliveira.
+[nome].
 
-Rubina Isabel Nóbrega Freitas.
+[nome].
 
-Ana Patrícia Moreira Gonçalves.
+[nome].
 
-Ana Margarida Faria Gomes.
+[nome].
 
-Sónia Cristina Nunes Pereira.
+[nome].
 
-Ana Filipa Poupino Serrano.
+[nome].
 
-Alexandra Maria dos Santos Gomes Alves Silvestre.
+[nome].
 
-Maria Inês Blom Vidal Abreu.
+[nome].
 
-Patrícia Isabel Ruivo de Freitas.
+[nome].
 
-Telma Filipa Alves Pina.
+[nome].
 
-Andreia Sofia Lopes Borralho Mouquinho.
+[nome].
 
-Vera Lúcia Gonçalves Ferreira.
+[nome].
 
-Carla Alexandra da Silva Abreu.
+[nome].
 
-Sílvia de Almeida Rocha.
+[nome].
 
-Vânia Margarida Domingues Batista.
+[nome].
 
-Patrícia Alexandra Fernandes Ferreira.
+[nome].
 
-Laura Almudena Moreno Uchoa.
+[nome].
 
-Marina Isabel Rosa Dias Afonso.
+[nome].
 
-Susana Filipa Catarino Oliveira Costa.
+[nome].
 
-Sandra Cristina Monteiro Martins.
+[nome].
 
-Raquel Rovisco Santos da Palma.
+[nome].
 
-Djenane Katila Aleixo Saraiva.
+[nome].
 
-Sílvia Cristina da Conceição Rufino.
+[nome].
 
-Susana Alexandra Fernandes Correia.
+[nome].
 
-Sara Alexandra Silva Amador.
+[nome].
 
-Carla Alexandra dos Santos Marques Anastácio.
+[nome].
 
-Marta Malheiro Casimiro.
+[nome].
 
-Milene Correia Rodrigues Garcia Lourenço.
+[nome].
 
-João Miguel Arranca Gomes.
+[nome].
 
-Hélia Susana Prates dos Santos Lázaro.
+[nome].
 
-Fátima Maria de Oliveira Vieira.
+[nome].
 
-Sandra Patrícia Marçal Garcez.
+[nome].
 
-Tânia Alexandra da Silva Alves.
+[nome].
 
-Sara de Jesus Santos Baptista.
+[nome].
 
-Manuela da Conceição Nunes Varandas.
+[nome].
 
-Marta Novás Oliveira.
+[nome].
 
-Milagros Cojo Santos.
+[nome].
 
-Maria del Mar Villanueva Rofa.
+[nome].
 
-Andreia Figueiredo Nunes.
+[nome].
 
-Maria Helena Fernandes Sampaio.
+[nome].
 
-Tânia Cristina Roseiro Baptista Rôlo.
+[nome].
 
-Elisabete Cristina Varela Dias.
+[nome].
 
-Hugo Manuel Coxixo Pécurto.
+[nome].
 
-Cláudia Margarida de Almeida Calças.
+[nome].
 
-Sónia Patrícia Lopes Figueiredo.
+[nome].
 
-Nélia Cristina de Almeida Batista Alves.
+[nome].
 
-Ana Sofia da Silva Garcia de Jesus.
+[nome].
 
-Sandra Isabel Simões Lucas.
+[nome].
 
-Andreia Margarida Marçal Martins.
+[nome].
 
-Mónica Alexandra Pinto Tomé dos Santos.
+[nome].
 
-José Pedro Monteiro da Costa.
+[nome].
 
-Joana Alexandra de Oliveira Lopes Santos.
+[nome].
 
-Vanda Guilhermina Pata Ribeiro.
+[nome].
 
-Consuelo Martinez Ferrer.
+[nome].
 
-Catarina Alexandra Ferreira Fernandes.
+[nome].
 
-Isabel Alexandra Sevivas Ribeiro.
+[nome].
 
-Anaíde da Cruz da Paz Romão de Castro.
+[nome].
 
-Olívia Maria de Brito Pedreira Carvalho Matias.
+[nome].
 
-Carla Alexandra Pereira Simões Cabete.
+[nome].
 
-Sara da Câmara Ferreira.
+[nome].
 
-Sara Ribeiro da Silva Rua Oliveira.
+[nome].
 
-Vanda Patrícia Almeida Augusta.
+[nome].
 
-Filipa Alexandra Henriques Poetvin Catarino.
+[nome].
 
-Mónica Alexandra de Oliveira Coimbras Pessoa.
+[nome].
 
-Adriana Lopera Orta.
+[nome].
 
-Maria dos Anjos Rodrigues Póvoa de Campos.
+[nome].
 
-Jutta Tamara Irene Hussong Milagre.
+[nome].
 
 As seguintes enfermeiras graduadas são nomeadas, precedendo concurso, enfermeiras de nível 1 da carreira de enfermagem, escalão 1, índice 114, do Hospital de D. Estefânia (nos termos do [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, à data da nomeação passam a enfermeiras graduadas, escalão 1, índice 128, por já possuírem os anos necessários à categoria):
 
-Mónica Marisa Fitas Vilhena.
+[nome].
 
-Cristina Augusta Alves dos Santos.
+[nome].
 
-Sílvia Alves dos Santos.
+[nome].
 
-Sandra de Jesus Panelas Proença dos Reis.
+[nome].
 
 25 de Agosto de 2006. - A Vogal Executiva, Ana Cristina Andrade.

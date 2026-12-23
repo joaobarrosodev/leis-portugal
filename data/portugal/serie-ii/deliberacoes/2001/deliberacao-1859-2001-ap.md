@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1859/2001 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 26 de Setembro de 2001:
 
-Sandra Cristina de Almeida Bessa e Nélia Catarina de Sales Janino Pereira - nomeadas, precedendo concurso, técnicas profissionais de 2.ª classe de relações públicas, escalão 1, índice 191, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
+[nome] - nomeadas, precedendo concurso, técnicas profissionais de 2.ª classe de relações públicas, escalão 1, índice 191, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
 
 3 de Outubro de 2001. - O Presidente do Conselho de Administração, Luís Nunes.

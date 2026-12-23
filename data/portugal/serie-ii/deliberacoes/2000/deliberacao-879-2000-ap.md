@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,51 +94,51 @@ Nomeados, por urgente conveniência de serviço, para a categoria de chefe de se
 
 Centro de Saúde da Ajuda:
 
-Maria Isabel Viegas de Andrade.
+[nome].
 
 Centro de Saúde de Algueirão:
 
-Luís Anastácio Ferreira Afonso.
+[nome].
 
 Centro de Saúde de Alhandra:
 
-José Ivo Rodrigues.
+[nome].
 
 Centro de Saúde de Azambuja:
 
-Graciete Maria de Almeida Lemos.
+[nome].
 
 Centro de Saúde de Odivelas:
 
-Maria Manuela Aranha Cruz.
+[nome].
 
 Centro de Saúde de São Mamede e Santa Isabel:
 
-Maria da Graça Moreira Ferreira de Morais e Sousa Santos.
+[nome].
 
 Centro de Saúde de Sintra:
 
-José Manuel Mendes Nunes.
+[nome].
 
 Centro de Saúde da Parede:
 
-Laura Maria das Neves Ferreira Sande e Castro.
+[nome].
 
 Centro de Saúde de Queluz:
 
-António Augusto Bento Frazão Ferreira.
+[nome].
 
 Centro de Saúde de Rio de Mouro:
 
-José Luís Carreira Nunes.
+[nome].
 
 Centro de Saúde de Sobral de Monte Agraço:
 
-Joaquim Miranda Rocha Lopes.
+[nome].
 
 Centro de Saúde de Torres Vedras:
 
-José João Calçada Pinto Mendonça.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

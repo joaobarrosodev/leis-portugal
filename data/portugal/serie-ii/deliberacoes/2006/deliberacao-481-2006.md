@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Deliberação n.º 481/2006. - Por ter sido interposto recurso ao concurso interno geral para provimento de três lugares de assistente de pediatria, aberto por aviso publicado no Diário da República, 2.ª série, n.º 216, de 18 de Setembro de 2003, e tendo sido concedido provimento ao mesmo, publica-se a nova constituição do júri:
 
-Presidente - Prof. Doutor João Videira Amaral, chefe de serviço de pediatria do Hospital de D. Estefânia.
+Presidente - Prof. [nome], chefe de serviço de pediatria do Hospital de D. Estefânia.
 
 Vogais efectivos:
 
-Dr.ª Maria Celeste Canha Coelho Barreto, assistente hospitalar graduada de pediatria do Hospital de Santa Maria, E. P. E.
+Dr.ª [nome], assistente hospitalar graduada de pediatria do Hospital de Santa Maria, E. P. E.
 
-Dr.ª Maria Paula Valente da Conceição Madeira Curvelo, assistente hospitalar graduada de Pediatria do Hospital de Santa Maria, E. P. E.
+Dr.ª [nome], assistente hospitalar graduada de Pediatria do Hospital de Santa Maria, E. P. E.
 
 Vogais suplentes:
 
-Dr.ª Maria Filomena Romão Eusébio Fonseca, assistente hospitalar de pediatria do Hospital de Santa Maria, E. P. E.
+Dr.ª [nome], assistente hospitalar de pediatria do Hospital de Santa Maria, E. P. E.
 
-Dr.ª Anabela Maria Romão Morais, assistente hospitalar de pediatria do Hospital de Santa Maria, E. P. E.
+Dr.ª [nome], assistente hospitalar de pediatria do Hospital de Santa Maria, E. P. E.
 
 23 de Março de 2006. - O Director do Serviço de Gestão de Recursos Humanos, Jorge Alves.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2174448:por
 title: Deliberação n.º 2044/2007
 short_title: null
-summary: Nomeação da Dr.ª Maria Isabel Silva Franco Pedreira Reina, assistente graduada de obstetrícia, como directora de
-  serviço de ginecologia/obstetrícia
+summary: Nomeação da Dr.ª [nome], assistente graduada de obstetrícia, como directora de serviço de ginecologia/obstetrícia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 2044/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 26 de Setembro de 2007, foi Maria Isabel Silva Franco Pedreira Reina, assistente graduada de obstetrícia do quadro de pessoal do Hospital José Joaquim Fernandes, Beja, nomeada em comissão de serviço directora do serviço de ginecologia/obstetrícia. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 26 de Setembro de 2007, foi [nome], assistente graduada de obstetrícia do quadro de pessoal do Hospital José [nome], Beja, nomeada em comissão de serviço directora do serviço de ginecologia/obstetrícia. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Outubro de 2007. - O Presidente do Conselho de Administração, Rui Sousa Santos.

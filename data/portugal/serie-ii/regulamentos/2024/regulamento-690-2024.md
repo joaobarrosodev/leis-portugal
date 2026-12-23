@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -696,7 +698,7 @@ c) Para as entidades com sede fora dos limites territoriais da Freguesia, ao val
 
 1 - A Junta de Freguesia pode cobrar rendas mensais em contrapartidas da utilização dos seguintes espaços:
 
-a) Loja Edifício Parque dos Pastores - área ocupada à data pela APAJE Fátima;
+a) Loja Edifício Parque dos Pastores - área ocupada à data pela APAJE [nome];
 
 b) Loja Edifício da Casa Mortuária;
 
@@ -704,7 +706,7 @@ c) Edifício do Barreiro da Moita - área ocupado à data pelos Bombeiros;
 
 d) Edifício no Valinho de Fátima - área ocupada à data pela Casa da Criança;
 
-e) Edifício na Fonte Nova - área ocupada à data pelo Fátima Trail Team.
+e) Edifício na Fonte Nova - área ocupada à data pelo [nome].
 
 2 - Para a fixação das rendas será tido em conta o valor de mercado nas respetivas localizações.
 
@@ -716,7 +718,7 @@ b) Estaleiro para obras;
 
 c) Aluguer do espaço onde assentem estruturas metálicas.
 
-4 - Em situações de caráter excecional, a Junta de Freguesia pode conceder isenções totais ou parciais a particulares ou entidades coletivas, devendo a deliberação de isenção constar em ata de reunião com a respetiva fundamentação. À data os Bombeiros, a Casa da Criança, a APAJE Fátima e o Fátima Trail Team encontram-se isentos.
+4 - Em situações de caráter excecional, a Junta de Freguesia pode conceder isenções totais ou parciais a particulares ou entidades coletivas, devendo a deliberação de isenção constar em ata de reunião com a respetiva fundamentação. À data os Bombeiros, a Casa da Criança, a APAJE [nome] e o [nome] encontram-se isentos.
 
 ## ANEXO II — Tabela de taxas e preços
 
@@ -831,7 +833,7 @@ c) Aluguer do espaço onde assentem estruturas metálicas.
 | 2 - Loja Edifício da Casa Mortuária | Mínimo 250,00 € |
 | 3 - Edifício do Barreiro da Moita - área ocupada à data pelos Bombeiros | Mínimo 1.200,00 € |
 | 4 - Edifício do Valinho de Fátima - área ocupada à data pela Casa da Criança | Mínimo 2.000,00 € |
-| 5 - Edifício da Fonte Nova - área ocupada à data pelo Fátima Trail Team | Mínimo 300,00 € |
+| 5 - Edifício da Fonte Nova - área ocupada à data pelo [nome] | Mínimo 300,00 € |
 | 6 - Aluguer de outros espaços para: |  |
 | a) Colocação de antenas | 5,00€ m² mês (valor mínimo a cobrar de 350,00 € mês) |
 | b) Estaleiro para obras | 5,00 € m² mês |

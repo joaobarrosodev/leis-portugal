@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Edital n.º 577/2001 (2.ª série). - Por despachos de 12 de Junho de 2001 da Secretária de Estado da Administração Educativa e do vice-reitor da Universidade de Aveiro:
 
-António José Dias Igreja, professor do quadro de nomeação definitiva da Escola Secundária com 3.º Ciclo de Albergaria-a-Velha - autorizada a requisição para exercer funções docentes no ISCA Aveiro, até 31 de Agosto de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], professor do quadro de nomeação definitiva da Escola Secundária com 3.º Ciclo de Albergaria-a-Velha - autorizada a requisição para exercer funções docentes no ISCA Aveiro, até 31 de Agosto de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 31 de Julho de 2001. - A Presidente do Conselho Directivo, Elda Guimarães.

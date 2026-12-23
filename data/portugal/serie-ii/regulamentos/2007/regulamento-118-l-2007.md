@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -442,7 +444,7 @@ f) Plantas de localização.
 
 ###### Artigo 17.º — Cobrança de taxas e outras receitas municipais
 
-1 - Salvo disposição em contrário, e quando aplicável, as taxas e outras receitas municipais são pagas na tesouraria municipal, ou por outros meios de pagamento transaccionáveis, no próprio dia da liquidação e antes da prática dos actos ou factos a que respeitem. As receitas referentes ao Centro de Animação Termal, Centro Náutico de Rio Caldo, Caso dos Bernardos e Museu de Vilarinho das Furnas/Porta do PNPG, serão cobradas nos respectivos locais, pelos funcionários dos mesmos e entregues ao tesoureiro, ou depositados em Instituição de Crédito até ao dia imediatamente seguinte, emitindo a respectiva Guia de receita.
+1 - Salvo disposição em contrário, e quando aplicável, as taxas e outras receitas municipais são pagas na tesouraria municipal, ou por outros meios de pagamento transaccionáveis, no próprio dia da liquidação e antes da prática dos actos ou factos a que respeitem. As receitas referentes ao Centro de Animação Termal, Centro Náutico de Rio Caldo, Caso dos [nome]/Porta do PNPG, serão cobradas nos respectivos locais, pelos funcionários dos mesmos e entregues ao tesoureiro, ou depositados em Instituição de Crédito até ao dia imediatamente seguinte, emitindo a respectiva Guia de receita.
 
 2 - A cobrança pode ainda ser feita por via postal, mediante o envio de cheque ou vale postal, à ordem do Tesoureiro do Município de Terras de Bouro.
 

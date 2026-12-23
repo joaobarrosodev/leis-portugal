@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,16 +90,16 @@ validation:
 
 Deliberação n.º 443/2005. - Por deliberação de 1 de Fevereiro de 2005 do conselho de administração deste Centro, nos termos do n.º 2 do artigo 11.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro:
 
-Delfim Manuel Loureiro Simões, técnico principal de farmácia - nomeado técnico coordenador da profissão de farmácia, com efeitos a partir de 1 de Fevereiro de 2005, pelo período de quatro anos, remunerado nos termos do n.º 6 do artigo 11.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
+[nome], técnico principal de farmácia - nomeado técnico coordenador da profissão de farmácia, com efeitos a partir de 1 de Fevereiro de 2005, pelo período de quatro anos, remunerado nos termos do n.º 6 do artigo 11.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
 
 Por deliberação de 1 de Fevereiro de 2005 do conselho de administração deste Centro, nos termos do artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro:
 
-Fátima Maria Mendes Hortêncio Sequeira Ribeiro, técnica especialista de 1.ª classe de radioterapia - nomeada técnica coordenadora da profissão de radioterapia, com efeitos a partir de 1 de Fevereiro de 2005, pelo período de dois anos, remunerada nos termos do n.º 4 do artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
+[nome], técnica especialista de 1.ª classe de radioterapia - nomeada técnica coordenadora da profissão de radioterapia, com efeitos a partir de 1 de Fevereiro de 2005, pelo período de dois anos, remunerada nos termos do n.º 4 do artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
 
-Fernando Manuel Vieira Costa Loureiro, técnico especialista de 1.ª classe de radiologia - nomeado técnico coordenador da profissão de radiologia, com efeitos a partir de 1 de Fevereiro de 2005, pelo período de dois anos, remunerado nos termos do n.º 4 do artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
+[nome], técnico especialista de 1.ª classe de radiologia - nomeado técnico coordenador da profissão de radiologia, com efeitos a partir de 1 de Fevereiro de 2005, pelo período de dois anos, remunerado nos termos do n.º 4 do artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
 
-Maria Luisete Brites Monteiro Folques Alves, técnica especialista de análises clínicas e saúde pública - nomeada técnica coordenadora da profissão de análises clínicas e saúde pública, com efeitos a partir de 1 de Fevereiro de 2005, pelo período de dois anos, remunerada nos termos do n.º 4 do artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
+[nome], técnica especialista de análises clínicas e saúde pública - nomeada técnica coordenadora da profissão de análises clínicas e saúde pública, com efeitos a partir de 1 de Fevereiro de 2005, pelo período de dois anos, remunerada nos termos do n.º 4 do artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
 
-Rosa Maria da Silva Carneiro, técnica especialista de anatomia patológica, citológica e tanatológica - nomeada técnica coordenadora da profissão de anatomia patológica, citológica e tanatológica, com efeitos a partir de 1 de Fevereiro de 2005, pelo período de dois anos, remunerada nos termos do n.º 4 do artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
+[nome], técnica especialista de anatomia patológica, citológica e tanatológica - nomeada técnica coordenadora da profissão de anatomia patológica, citológica e tanatológica, com efeitos a partir de 1 de Fevereiro de 2005, pelo período de dois anos, remunerada nos termos do n.º 4 do artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
 
 2 de Março de 2005. - O Administrador Hospitalar, Carlos Gante.

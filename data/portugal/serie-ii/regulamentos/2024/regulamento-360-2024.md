@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -407,7 +409,7 @@ d) O/A estudante realiza duas unidades curriculares de Prática da Tradução pa
 
 e) O/A estudante realiza uma unidade curricular correspondente a uma das línguas estrangeiras (A ou B).
 
-Minor Tradução - Para estudantes de outras licenciaturas
+[nome] - Para estudantes de outras licenciaturas
 
 QUADRO N.º 5
 

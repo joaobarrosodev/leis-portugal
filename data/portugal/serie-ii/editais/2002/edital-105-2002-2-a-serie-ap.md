@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 105/2002 (2.ª série) - AP
 
-Edital n.º 105/2002 (2.ª série) - AP. - José Maria Prazeres Pósde -Mina, presidente da Câmara Municipal de Moura:
+Edital n.º 105/2002 (2.ª série) - AP. - [nome] -Mina, presidente da Câmara Municipal de Moura:
 
 Faz público que, por deliberação de 12 de Dezembro de 2001, foi aprovada, por unanimidade, a conversão para euros das taxas e licenças municipais, referentes aos Regulamentos de Taxas e Licenças e do Cemitério Municipal.
 
@@ -1374,7 +1376,7 @@ Obras em jazigos e sepulturas - aplicam-se as taxas fixadas para obras, exigindo
 
 3 - Os direitos de concessionários de terrenos ou jazigos não poderão ser transmitidos por acto entre vivos sem autorização da Câmara Municipal e sem o pagamento de 50% das taxas de concessão de terrenos que estiverem em vigor relativas à área do jazigo ou sepultura.
 
-4 - Serão gratuitas as inumações de indigentes atestados pela respectiva junta de freguesia e serão nulas as taxas das inumações em talhões privativos como de combatentes ou dos Bombeiros Voluntários de Moura.
+4 - Serão gratuitas as inumações de indigentes atestados pela respectiva junta de freguesia e serão nulas as taxas das inumações em talhões privativos como de combatentes ou dos Bombeiros Voluntários [nome].
 
 5 - A taxa da alínea g) do n.º 1 deste artigo a cobrar em relação a terrenos destinados a ampliar construções já existentes será a que corresponder ao escalão de metragem desses terrenos no conjunto das áreas de ocupação e da ampliação a fazer.
 

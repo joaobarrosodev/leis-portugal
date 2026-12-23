@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 426/2005. - Por deliberação de 24 de Fevereiro de 2005 do conselho de administração deste Centro:
 
-Margarida Maria Fonseca Gonçalves Pires e Maria Teresa Matos Sousa, técnicas superiores de 2.ª classe, da carreira técnica superior de serviço social, do quadro deste Centro, de nomeação definitiva - promovidas a técnicas superiores de 1.ª classe, da carreira técnica superior de serviço social, escalão 1, índice 460, do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome], técnicas superiores de 2.ª classe, da carreira técnica superior de serviço social, do quadro deste Centro, de nomeação definitiva - promovidas a técnicas superiores de 1.ª classe, da carreira técnica superior de serviço social, escalão 1, índice 460, do quadro deste Centro, mediante prévia aprovação em concurso.
 
 3 de Março de 2005. - O Administrador, Carlos Gante.

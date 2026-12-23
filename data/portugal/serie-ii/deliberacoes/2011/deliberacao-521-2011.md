@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1674058:por
 title: Deliberação n.º 521/2011
 short_title: null
-summary: Equiparação a bolseiro do Dr. João Guegués
+summary: Equiparação a bolseiro do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 09/02/2011:
 
-João José Guegués Silva Dias, Assistente Graduado de Ginecologia/Obstetrícia, em Regime de Contrato Funções Públicas deste Hospital - autorizado a equiparação a bolseiro, a tempo parcial, no período de 01/02/2011 a 31/12/2012.
+[nome], Assistente Graduado de Ginecologia/Obstetrícia, em Regime de Contrato Funções Públicas deste Hospital - autorizado a equiparação a bolseiro, a tempo parcial, no período de 01/02/2011 a 31/12/2012.
 
-10/02/2011. - A Técnica Superior, Jacinta Charneca.
+10/02/2011. - A Técnica Superior, [nome].
 
 204348812

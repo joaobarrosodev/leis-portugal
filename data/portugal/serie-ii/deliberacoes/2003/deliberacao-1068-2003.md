@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ validation:
 
 # Deliberação n.º 1068/2003
 
-Deliberação n.º 1068/2003. - Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, nos artigos 35.º a 37.º do Código do Procedimento Administrativo, no disposto no artigo 24.º do [Decreto-Lei n.º 50/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-1998-218952), de 11 de Março, na redacção que lhe foi dada pelo [Decreto-Lei n.º 174/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/174-2001-332215), de 31 de Maio, e no uso da faculdade conferida pelo despacho n.º 21 428/2002 (2.ª série), de 23 de Agosto, do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, n.º 229, de 3 de Outubro de 2002, o conselho de administração do Hospital de D. Estefânia, por deliberação de 13 de Dezembro de 2002, delega, com a faculdade de subdelegar, e subdelega na administradora-delegada, Teresa Maria da Silva Sustelo, as seguintes competências:
+Deliberação n.º 1068/2003. - Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, nos artigos 35.º a 37.º do Código do Procedimento Administrativo, no disposto no artigo 24.º do [Decreto-Lei n.º 50/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-1998-218952), de 11 de Março, na redacção que lhe foi dada pelo [Decreto-Lei n.º 174/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/174-2001-332215), de 31 de Maio, e no uso da faculdade conferida pelo despacho n.º 21 428/2002 (2.ª série), de 23 de Agosto, do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, n.º 229, de 3 de Outubro de 2002, o conselho de administração do Hospital de D. Estefânia, por deliberação de 13 de Dezembro de 2002, delega, com a faculdade de subdelegar, e subdelega na administradora-delegada, [nome], as seguintes competências:
 
 1 - Por delegação:
 

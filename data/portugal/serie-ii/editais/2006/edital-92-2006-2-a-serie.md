@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,19 +196,19 @@ g) Nota biográfica.
 
 12 - O júri do presente concurso terá a seguinte constituição:
 
-Presidente - Prof. Doutor Carlos Manuel de Figueiredo Pereira, professor-coordenador da Escola Superior de Saúde de Viseu.
+Presidente - Prof. [nome], professor-coordenador da Escola Superior de Saúde de Viseu.
 
 Vogais efectivos:
 
-Prof.ª Doutora Maria da Conceição Almeida Martins, professora-coordenadora da Escola Superior de Saúde de Viseu.
+Prof.ª [nome], professora-coordenadora da Escola Superior de Saúde de Viseu.
 
-Mestre José dos Santos Costa, professor-coordenador da Escola Superior de Saúde de Viseu.
+Mestre [nome], professor-coordenador da Escola Superior de Saúde de Viseu.
 
 Vogais suplentes:
 
-Mestre João Carvalho Duarte, professor-coordenador da Escola Superior de Saúde de Viseu.
+Mestre [nome], professor-coordenador da Escola Superior de Saúde de Viseu.
 
-Prof.ª Doutora Maria Madalena de Jesus Cunha Nunes, professora-adjunta da Escola Superior de Saúde de Viseu.
+Prof.ª [nome], professora-adjunta da Escola Superior de Saúde de Viseu.
 
 O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

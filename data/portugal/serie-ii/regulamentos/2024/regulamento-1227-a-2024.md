@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1337,7 +1339,7 @@ Tabela de taxas
 |  | 3.2 | Dias úteis, por dia ou fração | 110,00 € |
 |  | 3.3 | Fins de semana e feriados, por meio-dia ou fração | 90,00 € |
 |  | 3.4 | Fins de semana e feriados, por dia ou fração | 150,00 € |
-|  |  | Artigo 24.ºCentro de Interpretação da República Afonso Costa (CIRAC) |  |
+|  |  | Artigo 24.ºCentro de Interpretação da República [nome] (CIRAC) |  |
 | 1. | Visitas ao CIRAC: |  |  |
 |  | 1.1 | Individuais - por visitante: |  |
 |  | 1.1.1 | Jovens (dos 4 aos 17 anos) | 2,50 € |

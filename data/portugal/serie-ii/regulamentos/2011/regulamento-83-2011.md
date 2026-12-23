@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Assim, convidam-se quaisquer interessados, devidamente identificados, a dirigir 
 
 Por correio para Praça da República, 6324-007 Sabugal;
 
-Por fax para o n.º 271753408.
+Por fax para o n.º [número].
 
 O referido Projecto de Regulamento encontra-se patente, durante o prazo indicado, para consulta, na Secretaria da Câmara Municipal, no horário de expediente, e no site do Município, http://www.cm-sabugal.pt.
 
@@ -116,7 +118,7 @@ Com a criação do CNT, pretende-se dotar o concelho de uma infra-estrutura onde
 
 ###### Artigo 3.º — Aplicabilidade
 
-O presente regulamento é aplicável ao prédio urbano sito na Av. de S. Cristóvão, freguesia do Soito e concelho do Sabugal, distrito da Guarda, a confrontar a Norte com Jeremias Lopes Carvalho, a Sul com estrada (Av. de S. Cristóvão), a Nascente com Maria dos Santos Carrilho e a Poente com caminho (Travessa da Cristalina).
+O presente regulamento é aplicável ao prédio urbano sito na Av. de S. Cristóvão, freguesia do Soito e concelho do Sabugal, distrito da Guarda, a confrontar a Norte com [nome], a Sul com estrada (Av. de S. Cristóvão), a Nascente com [nome] e a Poente com caminho (Travessa da Cristalina).
 
 1 - O prédio urbano, mencionado no n.º 1 deste artigo, possui uma área total de 5864,00 m2, sendo constituído por edifício de rés-do-chão e 1.º andar (área coberta de 4439,60 m2) e logradouro com área de 1424,40 m2.
 

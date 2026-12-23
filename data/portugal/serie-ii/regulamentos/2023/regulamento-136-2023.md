@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -256,7 +258,7 @@ Os investimentos em unidades industriais de até 5 funcionários serão abrangid
 
 1 - A concessão dos apoios previstos no Capítulo I está dependente da apresentação ou preenchimento dos seguintes elementos:
 
-a) Formulário online, disponível no website do Município ou nos serviços (no Imaculada Business Center (Vilar Formoso) e no Picadeiro d'El Rey (Almeida)).
+a) Formulário online, disponível no website do Município ou nos serviços (no Imaculada Business Center ([nome]) e no [nome] (Almeida)).
 
 b) Memória descritiva do investimento, onde seja descrito o empreendimento a instalar, área pretendida, a indicação dos meios financeiros e humanos a utilizar, os objetivos produtivos a alcançar (volume de investimento previsto), a data de entrada em produção do empreendimento e tudo o resto que permita uma correta avaliação do empreendimento e do interesse concelhio do investimento.
 
@@ -314,7 +316,7 @@ b) Redução de 50 % de taxas para as restantes empresas.
 
 1 - A concessão dos apoios previstos no Capítulo II está dependente da apresentação ou preenchimento dos seguintes elementos:
 
-a) Formulário online, disponível no website do Município ou nos serviços (no Imaculada Business Center (Vilar Formoso) e no Picadeiro d'El Rey (Almeida)).
+a) Formulário online, disponível no website do Município ou nos serviços (no Imaculada Business Center ([nome]) e no [nome] (Almeida)).
 
 b) Memória descritiva do investimento, onde seja descrito o empreendimento a instalar, a indicação dos meios financeiros e humanos a utilizar, os objetivos produtivos a alcançar (volume de investimento previsto), a data de entrada em produção do empreendimento e tudo o resto que permita uma correta avaliação do empreendimento e do interesse concelhio do investimento.
 
@@ -410,7 +412,7 @@ b) Redução de 50 % de taxas para as restantes empresas.
 
 1 - A concessão dos apoios previstos no Capítulo III está dependente da apresentação ou preenchimento dos seguintes elementos:
 
-a) Formulário online, disponível no website do Município ou nos serviços (no Imaculada Business Center (Vilar Formoso) e no Picadeiro d'El Rey (Almeida)).
+a) Formulário online, disponível no website do Município ou nos serviços (no Imaculada Business Center ([nome]) e no [nome] (Almeida)).
 
 b) Memória descritiva do investimento, onde seja descrito o empreendimento a instalar, a indicação dos meios financeiros e humanos a utilizar, os objetivos produtivos a alcançar (volume de investimento previsto), a data de entrada em produção do empreendimento e tudo o resto que permita uma correta avaliação do empreendimento e do interesse concelhio do investimento.
 
@@ -456,7 +458,7 @@ c) Não transmissão para outrem das responsabilidades contraídas, pelo present
 
 1 - A concessão dos apoios previstos no Capítulo IV está dependente da apresentação ou preenchimento dos seguintes elementos:
 
-a) Formulário online, disponível no website do Município ou nos serviços (no Imaculada Business Center (Vilar Formoso) e no Picadeiro d'El Rey (Almeida)).
+a) Formulário online, disponível no website do Município ou nos serviços (no Imaculada Business Center ([nome]) e no [nome] (Almeida)).
 
 b) Memória descritiva do investimento, iniciativa ou ação;
 

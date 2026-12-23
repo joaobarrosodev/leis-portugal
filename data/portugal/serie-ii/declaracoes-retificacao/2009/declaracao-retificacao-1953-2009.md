@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Rectifico o despacho n.º 25 302/2008, de 30 de Setembro, publicado no Diário da República, 2.ª série, n.º 197, de 10 de Outubro de 2008, a p. 41 817.
 
-Assim, onde se lê «Nos termos do disposto na alínea a) do n.º 3 e no n.º 5 do artigo 3.º da [Portaria n.º 180/93](https://diariodarepublica.pt/dr/detalhe/portaria/180-1993-649155), de 16 de Fevereiro, designo, sob proposta do Ministério da Educação, como representante na Unidade Central de Coordenação do Observatório de Emprego e Formação Profissional, em substituição do licenciado António Manuel Vieira Perianes Palma, a licenciada em engenharia Helena Maria de Oliveira e Silva.» deve ler-se «Nos termos do disposto na alínea a) do n.º 3 e no n.º 5 do artigo 3.º da [Portaria n.º 180/93](https://diariodarepublica.pt/dr/detalhe/portaria/180-1993-649155), de 16 de Fevereiro, designo, sob proposta do Ministério da Educação, como representante na Unidade Central de Coordenação do Observatório de Emprego e Formação Profissional, em substituição do licenciado António Manuel Vieira Perianes Palma, a licenciada em engenharia Helena Maria de Oliveira e Silva, com efeitos a 12 de Janeiro de 2008.».
+Assim, onde se lê «Nos termos do disposto na alínea a) do n.º 3 e no n.º 5 do artigo 3.º da [Portaria n.º 180/93](https://diariodarepublica.pt/dr/detalhe/portaria/180-1993-649155), de 16 de Fevereiro, designo, sob proposta do Ministério da Educação, como representante na Unidade Central de Coordenação do Observatório de Emprego e Formação Profissional, em substituição do licenciado [nome], a licenciada em engenharia [nome].» deve ler-se «Nos termos do disposto na alínea a) do n.º 3 e no n.º 5 do artigo 3.º da [Portaria n.º 180/93](https://diariodarepublica.pt/dr/detalhe/portaria/180-1993-649155), de 16 de Fevereiro, designo, sob proposta do Ministério da Educação, como representante na Unidade Central de Coordenação do Observatório de Emprego e Formação Profissional, em substituição do licenciado [nome], a licenciada em engenharia [nome], com efeitos a 12 de Janeiro de 2008.».
 
 6 de Agosto de 2009. - O Ministro do Trabalho e da Solidariedade Social, José António Fonseca Vieira da Silva.
 

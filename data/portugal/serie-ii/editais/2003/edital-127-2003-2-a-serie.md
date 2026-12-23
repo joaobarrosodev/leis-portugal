@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,20 +168,20 @@ Presidente - Mestre Luís Manuel Vicente Ferreira Simões, professor-coordenador
 
 Vogais efectivos:
 
-Doutor Fernando Manuel Ramôa Ribeiro, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor José Luís Cabral da Conceição Figueiredo, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
-Doutora Maria da Graça Alfaro Lopes, professora-coordenadora do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
+Doutora [nome], professora-coordenadora do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
 
-Doutora Maria Ana de Carvalho Viana Baptista, professora-coordenadora do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
+Doutora [nome], professora-coordenadora do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
 
-Licenciado Manuel Eduardo de Almeida Vasques, professor-coordenador do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
+Licenciado [nome], professor-coordenador do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
 
 Vogais suplentes:
 
-Doutor José Manuel Madeira Lopes, professor associado do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Licenciado Pedro Manuel Palma Leal Figueira, professor-coordenador do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
+Licenciado [nome], professor-coordenador do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
 
 16 de Janeiro de 2003. - Pelo Presidente do Conselho Directivo, Luís Manuel Vicente Ferreira Simões.

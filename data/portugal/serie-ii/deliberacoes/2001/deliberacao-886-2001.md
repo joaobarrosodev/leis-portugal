@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,4 +138,4 @@ Deliberação n.º 886/2001. - Ao abrigo do disposto nos n.os 2 e 5 do despacho 
 
 6 - A presente deliberação ratifica todos os actos praticados, no âmbito das competências e dos poderes subdelegados e delegados pelo presidente do conselho administrativo, entre 20 de Outubro de 2000 e a data da publicação da presente deliberação.
 
-21 de Fevereiro de 2001. - O Conselho Administrativo: Rui Pedro de Sousa Barreiro - Luís Duarte - Vítor Manuel Nobre Joaquim - Maria Augusta Estrócio Martins.
+21 de Fevereiro de 2001. - O Conselho Administrativo: [nome] - [nome] - [nome] - [nome].

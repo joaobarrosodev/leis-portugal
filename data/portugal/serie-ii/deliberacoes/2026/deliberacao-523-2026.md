@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ validation:
 
 Considerando que:
 
-a) O Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P.; em sua reunião ordinária do pretérito dia 18 de março de 2026, no âmbito das suas competências, deliberou pela avocação e subsequente delegação no Vice-Presidente José Manuel Pereira Alho, das competências do Vice-Presidente José Bernardo Nunes, respeitantes à validação das propostas de parecer no âmbito das candidaturas ao PEPAC e ao MAR2030;
+a) O Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P.; em sua reunião ordinária do pretérito dia 18 de março de 2026, no âmbito das suas competências, deliberou pela avocação e subsequente delegação no Vice-Presidente [nome], das competências do Vice-Presidente [nome], respeitantes à validação das propostas de parecer no âmbito das candidaturas ao PEPAC e ao MAR2030;
 
-b) A fundamentação invocada para esse ato de avocação e subsequente delegação, já não se verifica e podem, assim, essas competências ser reconduzidas ao Vice-Presidente da área da Agricultura e Pescas, José Bernardo Nunes;
+b) A fundamentação invocada para esse ato de avocação e subsequente delegação, já não se verifica e podem, assim, essas competências ser reconduzidas ao Vice-Presidente da área da Agricultura e Pescas, [nome];
 
 O Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P; no âmbito das competências próprias constantes do artigo 21.ºda Lei-Quadro dos Institutos Públicos, a saber a [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e ao abrigo do disposto nos artigos 44.º a 49.º do Código do Procedimento Administrativo, conjugado com o disposto no n.º 2 do artigo 9.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, na sua atual redação, deliberou em sua reunião ordinária realizada em 21 de abril de 2026, proceder à seguinte avocação e subsequente delegação de poderes e sem prejuízo do direito de avocação:
 
-1 - Avocar para o Conselho Diretivo, as competências delegadas no Vice-Presidente José Manuel Pereira Alho, ao abrigo da Deliberação n. º400/2026, publicada na 2.ª série do Diário da República de 1 de abril de 2026, respeitantes à validação das propostas de parecer no âmbito das candidaturas ao PEPAC e ao MAR2030, competências implementadas no seio da Unidade de Investimento na Agricultura e Pescas.
+1 - Avocar para o Conselho Diretivo, as competências delegadas no Vice-Presidente [nome], ao abrigo da Deliberação n. º400/2026, publicada na 2.ª série do Diário da República de 1 de abril de 2026, respeitantes à validação das propostas de parecer no âmbito das candidaturas ao PEPAC e ao MAR2030, competências implementadas no seio da Unidade de Investimento na Agricultura e Pescas.
 
-2 - Delegar no Vice-Presidente José Bernardo Nunes, as competências avocadas em 1), exclusivamente respeitantes à validação das propostas de parecer no âmbito das candidaturas ao PEPAC e ao MAR2030.
+2 - Delegar no Vice-Presidente [nome], as competências avocadas em 1), exclusivamente respeitantes à validação das propostas de parecer no âmbito das candidaturas ao PEPAC e ao MAR2030.
 
 3 - A presente deliberação produz efeitos na data da sua tomada.
 

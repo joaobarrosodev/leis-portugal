@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2662428:por
 title: Despacho (extracto) n.º 4661/2009
 short_title: null
-summary: Contratação de pessoal docente - IPC/ESAC - Sandra Cristina de Oliveira Pinto Gamboa
+summary: Contratação de pessoal docente - IPC/ESAC - [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Despacho (extracto) n.º 4661/2009
 
-No âmbito da autonomia conferida às instituições do Ensino Superior e por despacho de 23.01.2009, do Exmo. Senhor Presidente deste Instituto Politécnico, foi autorizada - após boa validação de cabimento e em conformidade com o artigo 12.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 01.07. - a renovação em regime de contrato administrativo de provimento, como Encarregada de Trabalhos, em regime de tempo integral, da carreira Docente do Ensino Superior Politécnico, na Escola Superior Agrária de Coimbra deste Instituto, da licenciada Sandra Cristina de Oliveira Pinto Gamboa, pelo período com início a 30 de Dezembro de 2008 e término a 29 de Dezembro de 2010, ficando, mensalmente, a ser remunerada pelo valor do escalão 1, índice 295.
+No âmbito da autonomia conferida às instituições do Ensino Superior e por despacho de 23.01.2009, do Exmo. Senhor Presidente deste Instituto Politécnico, foi autorizada - após boa validação de cabimento e em conformidade com o artigo 12.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 01.07. - a renovação em regime de contrato administrativo de provimento, como Encarregada de Trabalhos, em regime de tempo integral, da carreira Docente do Ensino Superior Politécnico, na Escola Superior Agrária de Coimbra deste Instituto, da licenciada [nome], pelo período com início a 30 de Dezembro de 2008 e término a 29 de Dezembro de 2010, ficando, mensalmente, a ser remunerada pelo valor do escalão 1, índice 295.
 
 30 de Janeiro de 2009. - O Administrador, Artur Manuel Quintas Cardoso Furtado.

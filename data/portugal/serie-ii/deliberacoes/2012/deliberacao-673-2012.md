@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2398882:por
 title: Deliberação n.º 673/2012
 short_title: null
-summary: Consolidação da mobilidade interna na categoria de Ana Marisa Trindade da Silva Rente, Técnica Superior (área de
-  serviço social), do mapa de pessoal do ACES Pinhal Interior Norte I (Centro de Saúde Tábua) para o mapa de pessoal do ACES
-  Baixo Mondego I
+summary: Consolidação da mobilidade interna na categoria de [nome], Técnica Superior (área de serviço social), do mapa de
+  pessoal do ACES Pinhal Interior Norte I (Centro de Saúde Tábua) para o mapa de pessoal do ACES Baixo Mondego I
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +87,7 @@ validation:
 
 Por deliberação do Conselho Diretivo da A.R.S.C., I. P. de 26 de abril de 2012:
 
-Autorizada a consolidação da mobilidade interna na categoria de Ana Marisa Trindade da Silva Rente, técnica superior (área de serviço social), do mapa de pessoal do ACES Pinhal Interior Norte I (Centro de Saúde Tábua) para o mapa de pessoal do ACES Baixo Mondego I.
+Autorizada a consolidação da mobilidade interna na categoria de [nome], técnica superior (área de serviço social), do mapa de pessoal do ACES Pinhal Interior Norte I (Centro de Saúde Tábua) para o mapa de pessoal do ACES Baixo Mondego I.
 
 10 de maio de 2012. - O Presidente do Conselho de Diretivo da ARSC, I. P., Dr. José Manuel Azenha Tereso.
 

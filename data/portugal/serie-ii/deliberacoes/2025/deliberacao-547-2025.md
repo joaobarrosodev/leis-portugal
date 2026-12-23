@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:915072136:por
 title: Deliberação n.º 547/2025
 short_title: null
-summary: Nomeação do licenciado Luís Pedro de Albuquerque Coimbra, em regime de substituição, como diretor de serviços do
-  Centro de Competências Jurídicas das Migrações.
+summary: Nomeação do licenciado [nome], em regime de substituição, como diretor de serviços do Centro de Competências Jurídicas
+  das Migrações.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 27 de março de 2025, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação do licenciado Luís Pedro de Albuquerque Coimbra, em regime de substituição, como Diretor de Serviços do Centro de Competências Jurídicas das Migrações (CJM), do Departamento de Procedimentos Administrativos e Qualidade AIMA (DPAQ AIMA) na dependência hierárquica do Conselho Diretivo da AIMA, I. P.
+1 - Proceder à nomeação do licenciado [nome], em regime de substituição, como Diretor de Serviços do Centro de Competências Jurídicas das Migrações (CJM), do Departamento de Procedimentos Administrativos e Qualidade AIMA (DPAQ AIMA) na dependência hierárquica do Conselho Diretivo da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído ao Diretor de Serviços do Centro de Competências Jurídicas das Migrações (CJM), o cargo de dirigente intermédio de 2.º grau.
 
@@ -115,7 +117,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 27 de março de 202
 
 ## ANEXO
 
-Luís Pedro de Albuquerque Coimbra, licenciado em direito, técnico superior da Agência para a Integração, Migrações e Asilo - A.I.M.A, IP, desde 17 de dezembro de 2001.
+[nome], licenciado em direito, técnico superior da Agência para a Integração, Migrações e Asilo - A.I.M.A, IP, desde 17 de dezembro de 2001.
 
 Desde 17 de dezembro de 2001, até 22 de julho de 2009, desempenhou funções de Coordenação do Posto de Atendimento do Serviço de Estrangeiros e Fronteiras na Loja do Cidadão de Viseu.
 

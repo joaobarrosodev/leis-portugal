@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,41 +87,41 @@ validation:
 
 Portaria n.º 826/2001 (2.ª série). - Por portaria de 12 de Março de 2001 do GEN CEME, foram graduados no posto de aspirante a oficial aluno, nos termos do artigo 69.º do EMFAR e do despacho n.º 66/CEME/01, de 14 de Março, os seguintes militares:
 
-SAJ ART 07770283, José António Pratas Guerreiro.
+SAJ ART [número], [nome].
 
-SAJ SGE 13791784, Jorge Humberto Ferra Duarte.
+SAJ SGE [número], [nome].
 
-SAJ INF 08139484, Jorge Manuel Ferreira dos Santos.
+SAJ INF [número], [nome].
 
-SAJ TM 17528284, Faustino Carlos Paiva Pereirinha.
+SAJ TM [número], [nome].
 
-SAJ AM 11434682, José Carlos da Cruz Ferreira.
+SAJ AM [número], [nome].
 
-SAJ PQ 02508983, Manuel Luís Matias.
+SAJ PQ [número], [nome].
 
-SAJ SGE 02685784, João Manuel Gonçalves Videira Afonso.
+SAJ SGE [número], [nome].
 
-SAJ MAT 08559583, Daniel Paiva Couto Abrantes.
+SAJ MAT [número], [nome].
 
-1SAR PQ 10207685, Rui Manuel Pereira de Paiva.
+1SAR PQ [número], [nome].
 
-1SAR MAT 05542186, Paulo Jorge Paulino Barata.
+1SAR MAT [número], [nome].
 
-1SAR ART 00465286, Lourenço Gomes Lopes.
+1SAR ART [número], [nome].
 
-1SAR ART 03033486, Luís António Borges Correia.
+1SAR ART [número], [nome].
 
-1SAR TM 18802487, João Pedro Oliveira Vicente.
+1SAR TM [número], [nome].
 
-1SAR TM 11406289, Paulo Jorge Rodrigues Calado.
+1SAR TM [número], [nome].
 
-1SAR TM 13693884, Mário Jorge Alves da Silva.
+1SAR TM [número], [nome].
 
-1SAR MAT 09310188, Joaquim Manuel Carvalho Fernandes.
+1SAR MAT [número], [nome].
 
-1SAR MAT 11061988, Albano Armando de Carvalho Pereira.
+1SAR MAT [número], [nome].
 
-1SAR MAT 03797985, Jeremias Joaquim Ferrugento Cardoso.
+1SAR MAT [número], [nome].
 
 Contam a graduação no posto de aspirante a oficial aluno desde 12 de Março de 2001, tendo direito aos respectivos vencimentos sem prejuízo do regime remuneratório mais favorável.
 

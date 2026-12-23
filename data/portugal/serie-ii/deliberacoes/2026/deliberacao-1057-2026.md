@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1169290571:por
 title: Deliberação n.º 1057/2026
 short_title: null
-summary: Cessação de funções da licenciada Cláudia Patrícia Serapicos Alves no cargo de diretora do Centro de Emprego e Formação
-  Profissional de Braga.
+summary: Cessação de funções da licenciada [nome] no cargo de diretora do Centro de Emprego e Formação Profissional de Braga.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ Considerando, a entrada em vigor, em 21 de fevereiro de 2026, do [Decreto-Lei n.
 
 Nos termos do artigo 10.º do [Decreto-Lei n.º 42/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2026-1051282280), de 16 de fevereiro, os cargos ocupados em comissão de serviço/regime de substituição, nas diversas unidades orgânicas da Delegação Regional do Norte, cessaram automaticamente, com efeitos a 21 de fevereiro de 2026.
 
-Decorrente, do mesmo artigo, manteve-se em exercício de funções no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Braga, a licenciada Cláudia Patrícia Serapicos Alves, que cessa funções, com efeitos a 23 de agosto de 2026.
+Decorrente, do mesmo artigo, manteve-se em exercício de funções no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Braga, a licenciada [nome], que cessa funções, com efeitos a 23 de agosto de 2026.
 
 2026-09-02. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

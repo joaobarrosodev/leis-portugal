@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,7 +166,7 @@ O presente regulamento aplica-se à frota de veículos afetos ao INEM, I. P., en
 
 1 - Para efeitos do presente regulamento, consideram-se veículos do INEM, I. P., todos os que sejam propriedade do INEM, I. P., ou que, a qualquer título, se encontrem afetos à prossecução das suas atribuições.
 
-2 - A cedência de Veículos Especiais do INEM, I. P., a outras entidades, no âmbito do Sistema Integrado de Emergência Médica (SIEM), é objeto de regulamentação especial.
+2 - A cedência de Veículos Especiais [nome], I. P., a outras entidades, no âmbito do Sistema Integrado de Emergência Médica (SIEM), é objeto de regulamentação especial.
 
 ###### Artigo 5.º — Tipologias de veículos
 
@@ -236,7 +238,7 @@ Em caso de avaria ou sinistro, sempre que possível, o GLO disponibiliza ao requ
 
 ###### Artigo 11.º — Restrições à utilização de Veículos Especiais
 
-Nos Veículos Especiais do INEM, I. P., não é permitido:
+Nos Veículos Especiais [nome], I. P., não é permitido:
 
 a) Transportar animais, à exceção de cães-guia;
 
@@ -258,7 +260,7 @@ a) Aos veículos afetos ao Conselho Diretivo e aos Veículos Especiais identific
 
 b) Quando o Conselho Diretivo ou em quem este delegue, assim o determine e autorize, por conveniência excecional e urgente do serviço, se considere que a recolha do veículo não deve ocorrer, ou deve realizar-se em lugar diferente, sempre que não se configure viável a sua recolha, considerando a função a que se destina.
 
-5 - O(A) condutor(a) da viatura deverá devolver a mesma nas condições em que a levantou e entregar ao elemento da Segurança, de serviço nas portarias das instalações do INEM I. P., os documentos da viatura, o Cartão Frota e o Boletim Mensal de Registo de Uso Diário do Veículo com todos os campos, correspondentes à sua deslocação, devidamente preenchidos, caso o mesmo não esteja disponível em formato digital.
+5 - O(A) condutor(a) da viatura deverá devolver a mesma nas condições em que a levantou e entregar ao elemento da Segurança, de serviço nas portarias das instalações do [nome], os documentos da viatura, o Cartão Frota e o Boletim Mensal de Registo de Uso Diário do Veículo com todos os campos, correspondentes à sua deslocação, devidamente preenchidos, caso o mesmo não esteja disponível em formato digital.
 
 ###### Artigo 13.º — Abastecimentos de combustível
 
@@ -296,7 +298,7 @@ Os Veículos Ligeiros de Serviços Gerais do INEM, I. P., são conduzidos exclus
 
 ###### Artigo 15.º — Habilitação para condução de Veículos Especiais
 
-1 - Os Veículos Especiais do INEM, I. P., podem ser conduzidos, para além dos elementos referidos no artigo anterior, por elementos afetos ao SIEM, detentores de licença de condução válida para o veículo em questão.
+1 - [nome], I. P., podem ser conduzidos, para além dos elementos referidos no artigo anterior, por elementos afetos ao SIEM, detentores de licença de condução válida para o veículo em questão.
 
 2 - Nos casos em que o estado da vítima justifique o seu acompanhamento por pessoal de enfermagem, as Viaturas Médicas de Emergência e Reanimação podem excecionalmente ser conduzidas até à unidade de saúde de destino, por tripulantes de ambulância, ainda que não sejam trabalhadores(as) do INEM, I. P., desde que detentores de licença de condução válida para estas viaturas.
 
@@ -350,7 +352,7 @@ o) Cumprir as regras e procedimentos internos, incluindo os constantes do presen
 
 ###### Artigo 18.º — Responsabilidade
 
-1 - Os(As) condutores(as) de veículos do INEM I. P., respondem civil, disciplinar, contraordenacional e criminalmente pelos factos praticados no exercício das suas funções.
+1 - Os(As) condutores(as) de veículos do [nome], respondem civil, disciplinar, contraordenacional e criminalmente pelos factos praticados no exercício das suas funções.
 
 2 - Todas as infrações, coimas, multas ou outras sanções que advenham da circulação dos veículos do PVE, devem ser analisadas a fim de se averiguar e decidir em relação à responsabilidade das mesmas.
 

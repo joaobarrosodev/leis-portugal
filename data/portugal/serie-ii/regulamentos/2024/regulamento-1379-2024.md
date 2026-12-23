@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -829,15 +831,15 @@ b) Verificar, juntamente com o funcionário de serviço, o estado das instalaç�
 
 2 - Compete ao responsável, autorizar ou não a permanência de assistência às atividades.
 
-### CAPÍTULO V — PARQUE MULTIDESPORTIVO NAIDE GOMES
+### CAPÍTULO V — PARQUE [nome]
 
 ###### Artigo 70.º — Objeto específico
 
-O presente capítulo estabelece as normas gerais de funcionamento do Parque Multidesportivo Naide Gomes, situado na Alameda do Porto Pinheiro, em Odivelas, adiante designado por Parque Naide Gomes.
+O presente capítulo estabelece as normas gerais de funcionamento do Parque Multidesportivo [nome], situado na Alameda do Porto Pinheiro, em Odivelas, adiante designado por Parque Naide [nome].
 
 ###### Artigo 71.º — Período de funcionamento
 
-O Parque Naide Gomes está aberto aos utilizadores durante todo o ano.
+O Parque Naide [nome] está aberto aos utilizadores durante todo o ano.
 
 ###### Artigo 72.º — Campos de padel
 
@@ -885,7 +887,7 @@ ou da App Desporto Odivelas, com uma antecedência de 120 horas (5 dias) até 30
 
 ###### Artigo 76.º — Circulação de viaturas
 
-É proibida a circulação de veículos motorizados no Parque Naide Gomes, com exceção de viaturas devidamente autorizadas pela Câmara Municipal.
+É proibida a circulação de veículos motorizados no Parque Naide [nome], com exceção de viaturas devidamente autorizadas pela Câmara Municipal.
 
 ### CAPÍTULO VI — CENTRO DE TERAPIA E REABILITAÇÃO DE ODIVELAS
 
@@ -951,7 +953,7 @@ Compete à Câmara Municipal, com a faculdade de delegação no seu Presidente, 
 
 1 - O Responsável pelo Tratamento de Dados é a Câmara Municipal, com sede na Rua Guilherme Gomes Fernandes, n.º 72, 2675-267 Odivelas.
 
-2 - A Encarregada de Proteção de Dados (EPD) do Município de Odivelas, poderá ser contactada através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida Amália Rodrigues, n.º 27, 6.º Piso, Urbanização da Ribeirada 2675-432 Odivelas.
+2 - A Encarregada de Proteção de Dados (EPD) do Município de Odivelas, poderá ser contactada através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida Amália Rodrigues, n.º 27, 6.º Piso, Urbanização [morada]-432 Odivelas.
 
 3 - Os dados pessoais a recolher têm as finalidades, de inscrição (artigo 6.º), recolha de imagens, (artigo 20.º), inscrição de Instituições (artigo 32.º) e reserva de espaço (artigo 33.º).
 

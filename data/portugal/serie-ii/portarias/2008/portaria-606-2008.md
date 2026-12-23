@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Portaria n.º 606/2008
 
-Considerando o processo de contratação a desenvolver pelo Instituto do Emprego e Formação Profissional, I. P. (IEFP), através do concurso público internacional n.º 200621100814, para a aquisição de serviços de apoio ao utilizador e gestão do parque informático do IEFP;
+Considerando o processo de contratação a desenvolver pelo Instituto do Emprego e Formação Profissional, I. P. (IEFP), através do concurso público internacional n.º [número], para a aquisição de serviços de apoio ao utilizador e gestão do parque informático do IEFP;
 
 Considerando que as despesas com aquele procedimento têm lugar em ano diferente do da respectiva realização, dando lugar a encargo orçamental em mais de um ano económico, e que nos termos do n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, tal carece de prévia autorização conferida através de portaria:
 

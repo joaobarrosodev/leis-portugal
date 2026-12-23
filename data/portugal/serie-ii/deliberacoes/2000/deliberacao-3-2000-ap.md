@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ Deliberação n.º 3/2000 - AP. - Por deliberação do conselho de administraç�
 
 Revogado o despacho de 18 de Junho de 1999 do presidente do conselho de administração da Administração Regional de Saúde do Norte, que homologou o parecer favorável emitido pela Comissão de Avaliação Curricular, prevista na alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo artigo 1.º do [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, relativamente à transição para a categoria de assistentes graduados de saúde pública, os seguintes elementos:
 
-José Guilherme de Carvalho Mucha.
+[nome].
 
-Maria Cristina Fonseca e Sousa.
+[nome].
 
-Vítor Manuel Canilhas Correia. (Isentos de fiscalização prévia do Tribunal de Contas.)
+[nome]. (Isentos de fiscalização prévia do Tribunal de Contas.)
 
 6 de Dezembro de 1999. - O Director de Serviços de Administração Geral, Virgílio Lopes Miguel.

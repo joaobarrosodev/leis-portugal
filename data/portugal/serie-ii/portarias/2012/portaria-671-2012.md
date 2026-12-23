@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3023786:por
 title: Portaria n.º 671/2012
 short_title: null
-summary: Ingressa na categoria de oficiais da classe de Marinha, no posto de guarda-marinha, o aspirante Miguel Filipe Dias
-  Nobre Navalhas
+summary: Ingressa na categoria de oficiais da classe de Marinha, no posto de guarda-marinha, o aspirante [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +96,13 @@ validation:
 
 # Portaria n.º 671/2012
 
-Manda o Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86, de 28 de agosto de 1986, abater ao efetivo do Corpo de Alunos da Escola Naval, e ingressar nos quadros permanentes de acordo com o n.º 1 do artigo 167.º, no posto de guarda-marinha da classe de Marinha, a contar de 01 de outubro de 2012, de acordo com o artigo 213.º, ambos do Estatuto dos Militares das Forças Armadas (EMFAR), o seguinte aspirante do Curso «D. Rodrigo de Sousa Coutinho»:
+Manda o Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86, de 28 de agosto de 1986, abater ao efetivo do Corpo de Alunos da Escola Naval, e ingressar nos quadros permanentes de acordo com o n.º 1 do artigo 167.º, no posto de guarda-marinha da classe de Marinha, a contar de 01 de outubro de 2012, de acordo com o artigo 213.º, ambos do Estatuto dos Militares das Forças Armadas (EMFAR), o seguinte aspirante do Curso «[nome]»:
 
-21206 Miguel Filipe Dias Nobre Navalhas.
+[número] [nome].
 
 O ingresso produz efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos do n.º 1 e n.º 3 do artigo 20.º-A da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, aditado pela [Lei n.º 20/2012](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), de 14 de maio, ficando colocado na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-Este militar, uma vez ingressado, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 24307 guarda-marinha da classe de Marinha Artur Alexandre Fernandes Nunes e à direita do 20707 guarda-marinha da classe de Marinha Tiago Martinho Areias Ferreira.
+Este militar, uma vez ingressado, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] guarda-marinha da classe de Marinha [nome] e à direita do [número] guarda-marinha da classe de Marinha [nome].
 
 7 de novembro de 2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

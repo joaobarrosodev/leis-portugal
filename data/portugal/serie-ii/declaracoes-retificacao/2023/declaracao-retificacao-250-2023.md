@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 250/2023
 
-Por ter saído com inexatidão o [Aviso n.º 5484/2023](https://diariodarepublica.pt/dr/detalhe/aviso/5484-2023-208641114), publicado no Diário da República, 2.ª série, n.º 53, de 15 de março de 2023, retifica-se que onde se lê «A Diretora, Maria Esteves.» deve ler-se «O Presidente do Conselho Geral, Carlos Carrilho.».
+Por ter saído com inexatidão o [Aviso n.º 5484/2023](https://diariodarepublica.pt/dr/detalhe/aviso/5484-2023-208641114), publicado no Diário da República, 2.ª série, n.º 53, de 15 de março de 2023, retifica-se que onde se lê «A Diretora, [nome].» deve ler-se «O Presidente do Conselho Geral, Carlos Carrilho.».
 
 21 de março de 2023. - O Presidente do Conselho Geral, Carlos Gaspar Segadães Carrilho.
 

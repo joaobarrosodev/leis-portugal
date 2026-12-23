@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Retifica o Aviso n.º 20943/2022, publicado no Diário da República, 2.ª série, 212, de 3 de novembro de 2022, referente à conclusão com sucesso do período experimental de trabalhadores na carreira/categoria de técnico superior e assistente técnico
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 212, de 3 de novembro de 2022, o Aviso n.º 20943/2022, referente à conclusão com sucesso do período experimental de trabalhadores na modalidade de contrato de trabalho em funções públicas por tempo indeterminado na carreira/categoria de técnico superior e assistente técnico, retifica-se que onde se lê, no quadro, «Diana Sofia de Sousa Vieitas de Jesus Marques - Posição/nível remuneratório: 2.ª/16» deve ler-se «Diana Sofia de Sousa Vieitas de Jesus Marques - Posição/nível remuneratório: Entre a 3.ª e 4.ª/19 e 23».
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 212, de 3 de novembro de 2022, o Aviso n.º 20943/2022, referente à conclusão com sucesso do período experimental de trabalhadores na modalidade de contrato de trabalho em funções públicas por tempo indeterminado na carreira/categoria de técnico superior e assistente técnico, retifica-se que onde se lê, no quadro, «[nome] - Posição/nível remuneratório: 2.ª/16» deve ler-se «[nome] - Posição/nível remuneratório: Entre a 3.ª e 4.ª/19 e 23».
 
 4 de novembro de 2022. - O Diretor-Geral, Rogério Lima Ferreira.
 

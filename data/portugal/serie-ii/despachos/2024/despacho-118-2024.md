@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,293 +93,293 @@ Pelas excecionais qualidades físicas e morais evidenciadas por todos os element
 
 a) Da Guarda Nacional Republicana:
 
-Pedro Alexandre Pinheiro Pinto;
+[nome];
 
-Jorge Miguel Barradas Guerreiro;
+[nome];
 
-Pedro Miguel Ferreira Marques;
+[nome];
 
-Bruno Manuel Coelho de Bessa;
+[nome];
 
-Marco Paulo Silva Martins;
+[nome];
 
-Alexandre Miguel Silva Costa Rodrigues;
+[nome];
 
-Gonçalo José Silva Sacramento;
+[nome];
 
-Luís Filipe Ferreira Rocha;
+[nome];
 
-Márcio Filipe Marques Martins;
+[nome];
 
-Vítor Manuel da Cunha Correia;
+[nome];
 
-Luís Manuel Branco da Costa;
+[nome];
 
-Jorge Manuel Campos Figueiredo;
+[nome];
 
-Tiago David Marques Oliveira;
+[nome];
 
-Nuno Miguel Lopes e Silva;
+[nome];
 
-António Manuel Marques Augusto;
+[nome];
 
-Bruno Filipe Cardoso Dias;
+[nome];
 
-José Carlos dos Santos Ramalho;
+[nome];
 
-Anselmo João Pereira Marques;
+[nome];
 
-Fernando Sérgio Gomes Amaral;
+[nome];
 
-Bruno Miguel Cardoso Martins;
+[nome];
 
-Mário Filipe Teixeira Fernandes;
+[nome];
 
-Filipe de Neri Lavajo Nuno;
+[nome];
 
-Victor Manuel Braz da Costa;
+[nome];
 
-Joaquim José Pereira da Fonseca;
+[nome];
 
-Tiago Alexandre Marques Ferreira;
+[nome];
 
-Flávio Miguel Tavares Dias;
+[nome];
 
-Ricardo Jorge Lopes de Almeida;
+[nome];
 
-Joana Filipa do Vale Proença;
+[nome];
 
-Daniel Carlos Lopes Constantino;
+[nome];
 
-Rafael Correia Frias;
+[nome];
 
 b) Da Autoridade Nacional de Emergência e Proteção Civil:
 
-Armando Neves da Silva;
+[nome];
 
-João Noel Bruçó Afonso;
+[nome];
 
-Miguel Ângelo e Silva David;
+[nome];
 
-João Miguel Santos Rodrigues;
+[nome];
 
-Salvador Lucena Cancela de Abreu;
+[nome];
 
-António Jorge Almeida Abrantes;
+[nome];
 
-Vítor Joaquim Barbosa Vieira;
+[nome];
 
-Rui Gonçalo Fernandes Aguiar;
+[nome];
 
-Nuno Miguel Lopes Campina;
+[nome];
 
-Fábio Miguel Martins da Silva;
+[nome];
 
-Marco António Barão Lopes Pires;
+[nome];
 
-Bruno Manuel Serdeira Monteiro;
+[nome];
 
-Hugo Manuel Marques da Silva;
+[nome];
 
-André Filipe da Silva Alexandre;
+[nome];
 
-Nuno Filipe Monteiro Abrantes;
+[nome];
 
-Abílio Santos Marques;
+[nome];
 
-Luís Miguel Martins dos Santos;
+[nome];
 
-Fernando Manuel Lopes Daniel;
+[nome];
 
-Sónia Manuela Vieira Mendes;
+[nome];
 
-Nicolas Nunes da Silva;
+[nome];
 
-Pedro Manuel Moita Parreira;
+[nome];
 
-Luís Miguel Palma Fragoso;
+[nome];
 
-David Alexandre Susano Bento;
+[nome];
 
-Bruno Miguel Ventura Domingos;
+[nome];
 
-Alexandre Manuel Gil Frederico;
+[nome];
 
-Paulo Jorge Ribeiro Filipe;
+[nome];
 
-Hélio Cláudio Pires Madeiras;
+[nome];
 
-Hugo Alves Mendes Correia;
+[nome];
 
-Marco Alexandre da Cunha Lucas;
+[nome];
 
-Carlos Manuel Antunes Branco;
+[nome];
 
-Eduardo José da Cruz Marques;
+[nome];
 
-Pedro Miguel Rodrigues Machado;
+[nome];
 
-Vítor Manuel Guimarães de Oliveira;
+[nome];
 
-João Carlos Fonseca Nunes;
+[nome];
 
-Ricardo Filipe Martins Vilaça;
+[nome];
 
-Hugo Miguel Rodrigues Picotez;
+[nome];
 
-Nuno Miguel Ferro;
+[nome];
 
-Nuno Miguel Ribeiro Batista;
+[nome];
 
-Tiago Miguel Pereira Ruivo;
+[nome];
 
-Gonçalo Jorge Mendes Martins;
+[nome];
 
-Marco Aurélio Marques Teixeira;
+[nome];
 
-João Carlos Teixeira Gonçalves Ribeiro;
+[nome];
 
-Artur Daniel Barradas de Almeida;
+[nome];
 
-Paulo Alexandre Pais Monteiro;
+[nome];
 
-Élio Jorge Melo Sequeira;
+[nome];
 
-Bruno Miguel Ferreira de Oliveira;
+[nome];
 
-Diogo Manuel Dias dos Reis Carreira;
+[nome];
 
-Telmo Eduardo Lourenço Pacheco;
+[nome];
 
-Laurémio Inês Bacalhau;
+[nome];
 
-Luís António Menezes Colaço;
+[nome];
 
-Gabriel Ferreira Rodrigues;
+[nome];
 
 c) Do Instituto Nacional de Emergência Médica:
 
-Paula Cristina Marques Carneiro Neto;
+[nome];
 
-Sónia Maria de Matos Figueira;
+[nome];
 
-Ana Maria Macedo Pinto Fernandes;
+[nome];
 
-Pedro Miguel Guedes Bernardes;
+[nome];
 
-Maria Margareta Santana Carvalho;
+[nome];
 
-Ricardo Jorge Serrano Mendes;
+[nome];
 
-Paulo Manuel Pinto Mendes;
+[nome];
 
 d) Do Instituto da Conservação da Natureza e das Florestas:
 
-Hugo Henrique Neto Rocha;
+[nome];
 
-Alexandre Manuel Fernandes da Silva Nogueira;
+[nome];
 
-Filipe da Silva Antunes;
+[nome];
 
-João Henrique Cruz Loureiro da Silva;
+[nome];
 
-João Pedro Ferreira Reis;
+[nome];
 
-Leonardo Rodrigues do Fundo;
+[nome];
 
-Tiago Manuel Esteves da Costa;
+[nome];
 
-Duarte Miguel Vieira Pinto;
+[nome];
 
-Paulo Jorge Teixeira da Silva;
+[nome];
 
-André Alexandre Branco Mendes;
+[nome];
 
-Leandro Emanuel Silva Ferreira;
+[nome];
 
-Júlio Fernando Mendes de Abreu;
+[nome];
 
-Ricardo Alexandre Matos Rocha;
+[nome];
 
-André Filipe Loio Fernandes de Candeias Pinto;
+[nome];
 
 e) Dos corpos de bombeiros detidos por associações humanitárias de bombeiros:
 
-Paulo Sérgio Rodrigues de Nóbrega;
+[nome];
 
-Daniel José Teixeira Silva;
+[nome];
 
-Leandro Pedro Camacho Coelho;
+[nome];
 
-João Paulo Nóbrega Figueira;
+[nome];
 
-João Jorge Gama Freitas;
+[nome];
 
-Hugo Manuel Moreira Borges;
+[nome];
 
-Bruno Miguel Laureano da Silva;
+[nome];
 
-Hermenegildo Manuel Soares Dias dos Santos;
+[nome];
 
-Mário Jorge Gonçalves Carinha;
+[nome];
 
-Bruno Domingues Rumor;
+[nome];
 
-Hélder Manuel Gomes de Azevedo;
+[nome];
 
-Emanuel José Saramago Claro;
+[nome];
 
-Eugénio Manuel Silva Correia;
+[nome];
 
-João Manuel Almeida Costa Vaz;
+[nome];
 
-Armando Duarte Ferreira;
+[nome];
 
-Diogo Gaspar Dias;
+[nome];
 
-Ricardo Emanuel Teixeira;
+[nome];
 
-Pedro Miguel Sousa Rojão;
+[nome];
 
-Suzana Catarina Morgadinho Delgado;
+[nome];
 
-Fábio Ribeiro Alves;
+[nome];
 
-Luís Filipe Ribeiro Alves;
+[nome];
 
-Nuno André Lopes Bronze;
+[nome];
 
-André Emanuel Gomes de Sousa;
+[nome];
 
-Pedro Ricardo Carneiro Neves;
+[nome];
 
-Rodrigo Fernandes Sousa;
+[nome];
 
-João Paulo Correia Cruz;
+[nome];
 
-Paulo Renato Conceição Nogueira;
+[nome];
 
-Rafael da Silva Santo;
+[nome];
 
-Tiago Feitas dos Santos;
+[nome];
 
-Pedro Miguel Alves Leal;
+[nome];
 
-Mariana Vieira da Silva;
+[nome];
 
-António Gabriel Serrão Quintal;
+[nome];
 
-Pedro Henrique de Silva Correia;
+[nome];
 
-Bruno Miguel Rodrigues Esteves;
+[nome];
 
-João Guilherme de Sousa Ferreira Elias Brízida;
+[nome];
 
-Fábio Rafael de Almeida Pinto;
+[nome];
 
-Rayan Cunha Teixeira;
+[nome];
 
-João Pedro Martins Furtado Barreiros.
+[nome].
 
 18 de dezembro de 2023. - O Ministro da Administração Interna, José Luís Pereira Carneiro. - O Ministro da Saúde, Manuel Francisco Pizarro de Sampaio e Castro. - O Ministro do Ambiente e da Ação Climática, José Duarte Piteira Rica Silvestre Cordeiro.
 

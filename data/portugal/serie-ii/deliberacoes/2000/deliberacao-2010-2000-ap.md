@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 2010/2000 - AP. - Por deliberação do conselho de administração do Hospital de Nossa Senhora da Assunção de 27 de Outubro de 2000:
 
-Maria Elizabete Rodrigues Fernandes, celebrado contrato de trabalho a termo certo ao abrigo do n.º 2 artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, em regime de substituição e por urgente conveniência de serviço com efeitos a 27 de Outubro de 2000 para exercer funções de auxiliar de acção médica com a remuneração correspondente ao índice 132, escalão 1, da carreira de auxiliar.
+[nome], celebrado contrato de trabalho a termo certo ao abrigo do n.º 2 artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, em regime de substituição e por urgente conveniência de serviço com efeitos a 27 de Outubro de 2000 para exercer funções de auxiliar de acção médica com a remuneração correspondente ao índice 132, escalão 1, da carreira de auxiliar.
 
 O presente contrato é válido durante a ausência do titular do lugar não podendo exceder o prazo máximo de um ano. (Isento de fiscalização prévia do Tribunal de Contas.)
 

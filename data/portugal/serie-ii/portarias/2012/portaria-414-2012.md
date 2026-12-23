@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2797749:por
 title: Portaria n.º 414/2012
 short_title: null
-summary: Promoção do CAP Francisco Vítor Gomes Salvador a major
+summary: Promoção do [nome] a major
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, promover ao posto de MAJOR, nos termos do disposto nos artigos 183.º, n.º 1, e 216.º, alínea c), do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazer as condições gerais e especiais de promoção previstas nos artigos 56.º, 217.º, n.º 1, alínea c), e 240.º do referido Estatuto, o seguinte militar, que se encontrava na situação de demorado desde 01 de outubro de 2010:
 
-Capitão de artilharia, 04641194, Francisco Vítor Gomes Salvador.
+Capitão de artilharia, [número], [nome].
 
 O referido oficial conta a antiguidade do novo posto desde 01 de outubro de 2010, nos termos do disposto na alínea d) do n.º 1 do artigo 175.º do EMFAR, data a partir da qual Ihe são devidos os respetivos vencimentos, ficando integrado nessa data na primeira posição da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
 Fica na situação de quadro no respetivo quadro especial, nos termos do artigo 172.º do EMFAR.
 
-Fica posicionado na lista geral de antiguidades do seu quadro especial a esquerda do Major de Artilharia, 32767693, Carlos Miguel Siborro Leitão.
+Fica posicionado na lista geral de antiguidades do seu quadro especial a esquerda do Major de Artilharia, [número], [nome].
 
 A presente promoção e efetuada ao abrigo da exceção prevista no n.º 4 do artigo 24.º da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de dezembro (Orçamento do Estado para 2011), conjugado com o n.º 1 do artigo 20.º da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769) de 30 de dezembro (Orçamento do Estado para 2012), e em conformidade com o despacho de 14 de outubro de 2011, de S. Ex.ª o Secretario de Estado Adjunto e da Defesa Nacional, exarado no oficio n.º 5640, de 12 de outubro de 2011, da Direção-Geral de Pessoal e Recrutamento Militar.
 

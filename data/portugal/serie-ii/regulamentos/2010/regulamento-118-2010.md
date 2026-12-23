@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ A Universidade Nova de Lisboa (UNL), através da Faculdade de Ciências e Tecnol
 
 Nos termos da lei e dos estatutos da FCT/UNL, e ainda ao abrigo do Despacho n.º 855/2010 de 17 de Dezembro do Senhor Reitor da UNL, publica-se em anexo as normas regulamentares do curso de Mestrado em Engenharia Electrotécnica, Sistemas e Computadores.
 
-4 de Fevereiro de 2010. - O Director, Prof. Doutor, Fernando José Pires Santana.
+4 de Fevereiro de 2010. - O Director, Prof. Doutor, [nome].
 
 Regulamento do curso de Mestrado em Engenharia electrotécnica, sistemas e computadores
 

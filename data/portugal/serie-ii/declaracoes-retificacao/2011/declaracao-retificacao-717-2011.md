@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 Declaração de rectificação n.º 717/2011
 
-Por ter saído com inexactidão o aviso do Instituto Florestal publicado no Diário da República, 2.ª série, n.º 295, de 23 de Dezembro de 1995, a. p. 15 352, rectifica-se que onde se lê «Araucaria araucana (Olina) K. Koch, vulgarmente conhecida por araucária do Chile, existente na Avenida de 5 de Outubro, 76 a 80, em Vila Praia de Âncora, freguesia do mesmo nome, concelho de Caminha, sendo co-proprietário João Adelino Marinha de Morais Cabral» deve ler-se «Araucaria heterophylla (Salisb) Franco, vulgarmente conhecida por araucária-de-norfolk, existente na Avenida de 5 de Outubro, 76 a 80, em Vila Praia de Âncora, freguesia do mesmo nome, concelho de Caminha».
+Por ter saído com inexactidão o aviso do Instituto Florestal publicado no Diário da República, 2.ª série, n.º 295, de 23 de Dezembro de 1995, a. p. 15 352, rectifica-se que onde se lê «Araucaria araucana (Olina) [nome], vulgarmente conhecida por araucária do Chile, existente na Avenida de 5 de Outubro, 76 a 80, em Vila Praia de Âncora, freguesia do mesmo nome, concelho de Caminha, sendo co-proprietário [nome]» deve ler-se «Araucaria heterophylla (Salisb) Franco, vulgarmente conhecida por araucária-de-norfolk, existente na Avenida de 5 de Outubro, 76 a 80, em Vila Praia de Âncora, freguesia do mesmo nome, concelho de Caminha».
 
 21 de Março de 2011. - O Presidente, Amândio José de Oliveira Torres.
 

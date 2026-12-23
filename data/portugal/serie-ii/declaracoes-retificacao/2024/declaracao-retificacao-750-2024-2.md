@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,21 +96,21 @@ Onde se lê:
 
 "Aposentação
 
-Olga Maria Gomes da Silva, Assistente Operacional, posição 8, nível 12, com efeitos a 01 de maio de 2023;
+[nome], Assistente Operacional, posição 8, nível 12, com efeitos a 01 de maio de 2023;
 
 Denúncia de Contrato
 
-Rui Manuel Gouveia Dias Ferreira, Técnico Superior, posição remuneratória 7, nível 12, com efeitos a 01 de janeiro de 2023;"
+[nome], Técnico Superior, posição remuneratória 7, nível 12, com efeitos a 01 de janeiro de 2023;"
 
 deve ler-se:
 
 "Aposentação
 
-Olga Maria Gomes da Silva, Assistente Operacional, posição 1, nível 5, com efeitos a 01 de maio de 2023;
+[nome], Assistente Operacional, posição 1, nível 5, com efeitos a 01 de maio de 2023;
 
 Denúncia de Contrato
 
-Rui Manuel Gouveia Dias Ferreira, Técnico Superior, posição remuneratória 6, nível 31, com efeitos a 01 de janeiro de 2023;"
+[nome], Técnico Superior, posição remuneratória 6, nível 31, com efeitos a 01 de janeiro de 2023;"
 
 26 de agosto de 2024. - O Vice-Presidente da Câmara Municipal, Carlos Agostinho Costa Monteiro.
 

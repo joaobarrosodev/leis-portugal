@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1939966:por
 title: Deliberação n.º 688/2007
 short_title: null
-summary: Renovação do contrato de trabalho a termo certo da técnica superior de 2.ª classe Ana Isabel Guapo Murta Gomes
+summary: Renovação do contrato de trabalho a termo certo da técnica superior de 2.ª classe [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 688/2007
 
-Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 5 de Fevereiro de 2007, foi autorizada a renovação do contrato de trabalho a termo certo, pelo período de três meses, ao abrigo do n.º 3 do artigo 18.º e dos n.os 3 e 4 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção e aditamentos dados pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, e da [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), de 27 de Agosto, da técnica superior de 2.ª classe Ana Isabel Guapo Murta Gomes. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 5 de Fevereiro de 2007, foi autorizada a renovação do contrato de trabalho a termo certo, pelo período de três meses, ao abrigo do n.º 3 do artigo 18.º e dos n.os 3 e 4 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção e aditamentos dados pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, e da [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), de 27 de Agosto, da técnica superior de 2.ª classe [nome]. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Março de 2007. - O Vogal Executivo, Nuno Valença Pinto Ferreira.
 

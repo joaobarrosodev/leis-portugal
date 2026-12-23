@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexactidão no Diário da República, 2.ª Série, n.º 140 de 22 de Julho de 2009, o [Despacho (extracto) n.º 16814/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/16814-2009-2542402), rectifica-se que onde se lê:
 
-"(...) a Professora Titular Celina Maria Marinheira Dia Fernandes Pinto (...)"
+"(...) a Professora Titular [nome] (...)"
 
 deve ler-se:
 
-"(...) a Professora Titular Celina Maria Marinheira Dias Fernandes Pinto (...)"
+"(...) a Professora Titular [nome] (...)"
 
 27 de Julho de 2009. - O Director, António Manuel Santos d'Almeida Magalhães.
 

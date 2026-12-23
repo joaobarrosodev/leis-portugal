@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1354,7 +1356,7 @@ Cedência de Instalações
 
 |  |  |
 | --- | --- |
-| 1 - Pavilhão Raúl Vicente |  |
+| 1 - Pavilhão [nome] |  |
 | 1.1 - Taxa de ocupação mensal, com uma utilização semanal de 1h | 25,00 € |
 | 1.2 - Taxa de exploração mensal de máquina de vending automática | 10,00 € |
 | 2 - Sala de Formação da Junta de Freguesia |  |

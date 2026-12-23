@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Declaração n.º 36/2001 (2.ª série) - AP. - Por despacho do conselho de administração do Hospital de Cândido de Figueiredo - Tondela, de 9 de Novembro de 2001, passam a praticar o regime de trabalho de horário acrescido, quarenta e duas horas semanais, com efeitos a 15 de Novembro de 2001, pelo período de um ano, nos termos do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, as seguintes profissionais de enfermagem desta instituição:
 
-Maria Manuela Soares Moita Gonçalves, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Maria Paula Silva Carvalho Riquito, enfermeira.
+[nome], enfermeira.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

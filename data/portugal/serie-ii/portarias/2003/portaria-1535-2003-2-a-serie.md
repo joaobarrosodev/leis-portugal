@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1535/2003 (2.ª série)
 
-Portaria n.º 1535/2003 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, exonerar o coronel PILAV (013506-C) Américo Vilarinho Fernandes Alves do cargo de adido de defesa junto da Embaixada de Portugal em Camberra, Austrália, cargo para o qual foi nomeado pela portaria n.º 1319/2000 (2.ª série), de 18 de Agosto, dos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 201, de 31 de Agosto de 2000.
+Portaria n.º 1535/2003 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, exonerar o coronel PILAV ([número]) [nome] do cargo de adido de defesa junto da Embaixada de Portugal em Camberra, Austrália, cargo para o qual foi nomeado pela portaria n.º 1319/2000 (2.ª série), de 18 de Agosto, dos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 201, de 31 de Agosto de 2000.
 
 A presente portaria produz efeitos desde 1 de Outubro de 2003. (Isenta de visto do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Edital n.º 589/2003 (2.ª série) - AP
 
-Edital n.º 589/2003 (2.ª série) - AP. - Elaboração de Plano de Pormenor para a Zona Delimitada pelas Ruas de José Relvas, de João Maria da Costa e de Maria Luísa Falcão. - Joaquim Rosa do Céu, presidente da Câmara Municipal de Alpiarça:
+Edital n.º 589/2003 (2.ª série) - AP. - Elaboração de Plano de Pormenor para a Zona Delimitada pelas Ruas de José Relvas, de [nome]. - Joaquim Rosa do Céu, presidente da Câmara Municipal de Alpiarça:
 
-Torna público, nos termos do n.º 1 do artigo 74.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que a Câmara Municipal de Alpiarça, em sua reunião ordinária realizada em 2 de Novembro de 2000, deliberou proceder à elaboração do Plano de Pormenor para a zona delimitada pelas Ruas de José Relvas, de João Maria da Costa e de Maria Luísa Falcão, em Alpiarça, ficando o prazo de elaboração fixado no período de um ano, a partir da data de publicação do presente aviso.
+Torna público, nos termos do n.º 1 do artigo 74.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que a Câmara Municipal de Alpiarça, em sua reunião ordinária realizada em 2 de Novembro de 2000, deliberou proceder à elaboração do Plano de Pormenor para a zona delimitada pelas Ruas de José Relvas, de [nome], em Alpiarça, ficando o prazo de elaboração fixado no período de um ano, a partir da data de publicação do presente aviso.
 
 Assim, nos termos do n.º 2 do artigo 77.º do referido decreto-lei, poderão todos os interessados, no prazo de 30 dias contados a partir da data de publicação do presente do aviso, formular sugestões e apresentar informações sobre quaisquer questões que possam ser consideradas no âmbito da elaboração do referido plano.
 

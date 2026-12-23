@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2361/2009
 
-Por ter saído com inexactidão a publicação do despacho n.º 20 902/2009 no Diário da República, 2.ª série, n.º 181, de 17 de Setembro de 2009, rectifica-se que onde se lê «Rita Assunção Melo Violante Melo» deve ler-se «Rita Assunção Melo Violante Coelho» e onde se lê «Carla Isabel Bento Jacinto Rodrigues» deve ler-se «Carla Isabel Bento Jacinto Santos Ramos».
+Por ter saído com inexactidão a publicação do despacho n.º 20 902/2009 no Diário da República, 2.ª série, n.º 181, de 17 de Setembro de 2009, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]» e onde se lê «[nome]» deve ler-se «[nome]».
 
 17 de Setembro de 2009. - A Directora, Isabel Maria Capela de Almeida Ferreira.
 

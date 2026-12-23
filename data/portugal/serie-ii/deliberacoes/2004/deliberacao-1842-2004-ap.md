@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,44 +88,44 @@ Deliberação n.º 1842/2004 - AP. - Por deliberação do conselho de administra
 
 Assistente administrativo principal:
 
-Cidália Lurdes Moreira Martins.
+[nome].
 
-Irene Teixeira Pereira Teixeira.
+[nome].
 
-Júlio César Félix Teixeira.
+[nome].
 
-Maria Goreti Sousa Martins Vilaça.
+[nome].
 
-Maria Manuela Machado Andrade Ferraz.
+[nome].
 
-Rosa Maria Pereira Costa Cruz.
+[nome].
 
 Técnico superior principal de serviço social:
 
-Maria do Céu Almeida Gradíssimo.
+[nome].
 
 Técnico principal de radiologia:
 
-Maria José Serra Ferreira Costa.
+[nome].
 
 Técnico principal de análises clínicas e saúde pública:
 
-Laura da Costa Ramalho.
+[nome].
 
 Técnico principal de farmácia:
 
-Abílio Manuel Mendes Vasconcelos.
+[nome].
 
 Técnico especialista de 1.ª classe de radiologia:
 
-António José Azevedo Pereira Ferraz.
+[nome].
 
 Encarregado de serviços gerais:
 
-Hélio Adriano Costa Guimarães Teixeira.
+[nome].
 
 Chefe de serviço de radiologia:
 
-Helena Maria Guedes Homem de Melo.
+[nome].
 
 19 de Agosto de 2004. - O Administrador Executivo, Carlos Oliveira.

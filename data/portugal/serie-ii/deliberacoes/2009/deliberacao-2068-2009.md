@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1567869:por
 title: Deliberação n.º 2068/2009
 short_title: null
-summary: Licença sem remuneração da assistente técnica Maria dos Anjos Freitas
+summary: Licença sem remuneração da assistente técnica [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 2068/2009
 
-Faz-se público, que por deliberação do Conselho Directivo do Instituto da Habitação e da Reabilitação Urbana, I. P., de 26 de Junho de 2009, a assistente técnica, Maria dos Anjos Freitas, pertencente ao mapa de pessoal do referido Instituto, foi autorizada ao gozo de licença sem remuneração pelo período de um ano, nos termos do n.º 1, do artigo 234.º da Lei 59/2009, de 11/09, com efeitos a partir de 1 de Setembro de 2009.
+Faz-se público, que por deliberação do Conselho Directivo do Instituto da Habitação e da Reabilitação Urbana, I. P., de 26 de Junho de 2009, a assistente técnica, [nome], pertencente ao mapa de pessoal do referido Instituto, foi autorizada ao gozo de licença sem remuneração pelo período de um ano, nos termos do n.º 1, do artigo 234.º da Lei 59/2009, de 11/09, com efeitos a partir de 1 de Setembro de 2009.
 
 7 de Julho de 2009. - O Presidente do Conselho Directivo, Nuno Vasconcelos.
 

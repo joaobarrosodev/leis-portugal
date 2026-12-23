@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ Onde se lê:
 
 [...]
 
-Doutora Simone Barreira Morais, Professora Coordenadora do Instituto Superior de Engenharia do Porto do Instituto Politécnico do Porto;
+Doutora [nome], Professora Coordenadora do Instituto Superior de Engenharia do Porto do Instituto Politécnico do Porto;
 
-Doutor Pedro Miguel Gil de Castro, Professor Associado do Departamento de Engenharia Química do Instituto Superior Técnico da Universidade de Lisboa.
+Doutor [nome], Professor Associado do Departamento de Engenharia Química do Instituto Superior Técnico da Universidade de Lisboa.
 
 [...]"
 
@@ -102,9 +104,9 @@ deve ler-se:
 
 [...]
 
-Doutora Simone Barreira Morais, Professora Coordenadora com agregação do Instituto Superior de Engenharia do Porto do Instituto Politécnico do Porto;
+Doutora [nome], Professora Coordenadora com agregação do Instituto Superior de Engenharia do Porto do Instituto Politécnico do Porto;
 
-Doutor Pedro Miguel Gil de Castro, Professor Associado com agregação do Departamento de Engenharia Química do Instituto Superior Técnico da Universidade de Lisboa.
+Doutor [nome], Professor Associado com agregação do Departamento de Engenharia Química do Instituto Superior Técnico da Universidade de Lisboa.
 
 [...]"
 

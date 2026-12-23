@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,23 +91,23 @@ validation:
 
 Por Portaria de 20 de Agosto de 2008 do major-general director da Administração de Recursos Humanos, no uso da subdelegação de competências do tenente-general ajudante-general do Exército por delegação do general Chefe do Estado-Maior do Exército conferida pelo [Despacho n.º 4316/2007](https://diariodarepublica.pt/dr/detalhe/despacho/4316-2007-2526910) de 31 de Janeiro e publicado no Diário da República, 2.º série, n.º 49, de 9 de Março de 2007, foram promovidos ao posto de capitão, nos termos do n.º 1 do artigo 183.º e da alínea b) do n.º 1 do artigo 217.º do EMFAR, por satisfazerem às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, n.º 1 do 60.º, e 239.º do referido Estatuto, os:
 
-TEN INF 32055092 - Paulo Jorge Fernandes Laranjo.
+TEN INF [número] - [nome].
 
-TEN INF 00079197 - Vladimiro Raimundo Emídio Cancela.
+TEN INF [número] - [nome].
 
-TEN INF 12159096 - Henrique Manuel Alves Montenegro.
+TEN INF [número] - [nome].
 
-TEN INF 19714395 - Henrique José Caetano Carvalho.
+TEN INF [número] - [nome].
 
-TEN ENG 01888297 - Paulo Jorge da Silva Ferreira.
+TEN ENG [número] - [nome].
 
-TEN ENG 33131893 - Rui Miguel Paulo Cordeiro.
+TEN ENG [número] - [nome].
 
-TEN TM 07227997 - Rafael Jorge Afonso Gonçalves Aranha.
+TEN TM [número] - [nome].
 
-TEN TM 05255596 - Cláudio da Silva Alves.
+TEN TM [número] - [nome].
 
-TEN MED 13739695 - João Luís Corado de Figueiredo.
+TEN MED [número] - [nome].
 
 Estes oficiais contam a antiguidade do novo posto, desde 01 de Outubro de 2007, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do Decreto-Lei 328/99, de 18 de Agosto.
 

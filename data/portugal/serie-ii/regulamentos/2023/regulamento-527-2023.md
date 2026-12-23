@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -243,11 +245,11 @@ b) "Prémios de Desporto": pretendem reconhecer atletas, treinadores/as e dirige
 
 1 - Os "Troféus de Mérito Desportivo" visam premiar atletas em representação de associações do concelho, em modalidades individuais ou coletivas, que obtenham classificações relevantes em competições oficiais de nível regional, distrital, nacional e internacional, de acordo com os seguintes critérios e categorias:
 
-a) Troféu Baptista Pereira - Participação em competições internacionais em representação de Portugal, nomeadamente campeonatos da Europa ou taças da Europa, campeonatos do Mundo ou taças do Mundo, Jogos Olímpicos e Jogos Paralímpicos;
+a) Troféu [nome] - Participação em competições internacionais em representação de Portugal, nomeadamente campeonatos da Europa ou taças da Europa, campeonatos do Mundo ou taças do Mundo, Jogos Olímpicos e Jogos Paralímpicos;
 
-b) Troféu Carlos Lopes - Classificações do 1.º aos 3.º lugares em campeonatos nacionais ou taças de Portugal;
+b) Troféu [nome] - Classificações do 1.º aos 3.º lugares em campeonatos nacionais ou taças de Portugal;
 
-c) Troféu Pedro Alves - Classificações em 1.º lugar em campeonatos regionais ou distritais.
+c) Troféu [nome] - Classificações em 1.º lugar em campeonatos regionais ou distritais.
 
 2 - Os troféus não são cumulativos, sendo atribuído pelo melhor resultado do/a atleta na época em apreço.
 

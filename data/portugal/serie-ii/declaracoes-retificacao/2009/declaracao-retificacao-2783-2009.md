@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2783/2009
 
-Por ter saído com inexactidão o despacho (extracto) n.º 23447/2009, publicado no Diário da República, 2.ª série, n.º 207, de 26 de Outubro de 2009, a p. 43410, rectifica-se que onde se lê «o Subdirector, Professor Dr. Valdemiro Fernando Martins Rodrigues» deve ler-se «no subdirector Dr. Valdemiro Fernando Martins Rodrigues», onde se lê «na Ajunta, Professora Drª Ana Cristina Costa Nascimento Correia» deve ler-se «na adjunta, Dr.ª Ana Cristina Costa Nascimento Correia», onde se lê «Na Adjunta, Professora Maria da Conceição Sousa Santos» deve ler-se «na Adjunta, Dr.ª Maria da Conceição Sousa Santos» e onde se lê «Na Adjunta, Professora Drª Maria Helena Avelino São Bento Correia» deve ler-se «na adjunta, Dr.ª Maria Helena Avelino São Bento Correia».
+Por ter saído com inexactidão o despacho (extracto) n.º 23447/2009, publicado no Diário da República, 2.ª série, n.º 207, de 26 de Outubro de 2009, a p. [número], rectifica-se que onde se lê «o Subdirector, Professor Dr. [nome]» deve ler-se «no subdirector Dr. [nome]», onde se lê «na Ajunta, Professora Drª [nome]» deve ler-se «na adjunta, Dr.ª [nome]», onde se lê «Na Adjunta, Professora [nome]» deve ler-se «na Adjunta, Dr.ª [nome]» e onde se lê «Na Adjunta, Professora Drª [nome]» deve ler-se «na adjunta, Dr.ª [nome]».
 
 4 de Novembro de 2009. - O Director, José Guilhermino Correia dos Lóios.
 

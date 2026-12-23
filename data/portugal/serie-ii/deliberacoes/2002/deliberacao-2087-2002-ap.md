@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 2087/2002 - AP. - Por deliberação de 18 de Setembro de 2002
 
 Autorizada, a tempo inteiro, a equiparação a bolseiro, no estrangeiro, no período de 4 a 15 de Novembro de 2002, aos seguintes funcionários do quadro de pessoal deste Hospital:
 
-Ana Luísa Portela Gonçalves Bastos, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria José Faria Novais Rebelo, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Maria Luísa Pereira Malheiro Rodrigues, assistente graduada de pediatria.
+[nome], assistente graduada de pediatria.
 
 27 de Setembro de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

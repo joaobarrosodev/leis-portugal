@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:207863516:por
 title: Deliberação n.º 208/2023
 short_title: null
-summary: Cessação da designação, em regime de substituição, do dirigente Valter Emanuel Pereira Lopes Cardoso no cargo de
-  chefe de divisão do Gabinete de Gestão Orçamental e Financeira, do Departamento de Recursos Financeiros da ADSE, I. P.
+summary: Cessação da designação, em regime de substituição, do dirigente [nome] no cargo de chefe de divisão do Gabinete de
+  Gestão Orçamental e Financeira, do Departamento de Recursos Financeiros da ADSE, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Considerando que:
 
-Se encontra a ser exercido, em regime de substituição, ao abrigo do Estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, o cargo Chefe de Divisão do Gabinete de Gestão Orçamental e Financeira, do Departamento de Recursos Financeiros da ADSE, I. P., pelo licenciado Valter Emanuel Pereira Lopes Cardoso.
+Se encontra a ser exercido, em regime de substituição, ao abrigo do Estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, o cargo Chefe de Divisão do Gabinete de Gestão Orçamental e Financeira, do Departamento de Recursos Financeiros da ADSE, I. P., pelo licenciado [nome].
 
 O Conselho Diretivo delibera:
 

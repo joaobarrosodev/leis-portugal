@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Assim, em reunião do Conselho de Administração n.º 43/2023, de 15 de setembr
 
 1 - Transita para a categoria de Coordenador Técnico, sem alteração remuneratória:
 
-Cristina Maria Pousinho Moita.
+[nome].
 
 A presente Deliberação produz efeitos à data de entrada em vigor dos Acordos Coletivos de Trabalho, a 1 de setembro de 2023.
 

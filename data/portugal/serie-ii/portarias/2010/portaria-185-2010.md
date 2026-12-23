@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,15 +87,15 @@ validation:
 
 Manda S. Ex.ª o Chefe de Estado-Maior do Exército promover ao Posto de Alferes desde 25Ago09, nos termos da alínea a) do N.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ASP RC NIM 00624799, Joel Fernandes Lopes - RTransp;
+ASP RC NIM [número], [nome] - RTransp;
 
-ASP RC NIM 08701301, Paula Alexandra Lopes Marcelino - RTransp;
+ASP RC NIM [número], [nome] - RTransp;
 
-ASP RC NIM 12516699, João Pedro Rodrigues Branquinho - ETP;
+ASP RC NIM [número], [nome] - ETP;
 
-ASP RC NIM 08773901, Hélio Cordeiro Brígido - ESE;
+ASP RC NIM [número], [nome] - ESE;
 
-ASP RC NIM 18756601, Fernando Manuel Alves dos Santos Soares - CTCmds.
+ASP RC NIM [número], [nome] - CTCmds.
 
 Por subdelegação do Exmo Major-General DARH, após subdelegação do Exmo Tenente-General AGE, por delegação de S. Ex.ª o General CEME.
 

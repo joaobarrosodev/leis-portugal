@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Alcobaça Clube de Ciclismo, NIPC 506433170, referente ao ano 2018, por despacho
 
 Lisboa Ginásio Clube, NIPC 500746664, referente ao ano 2018, por despacho de 07/02/2018;
 
-Gil Vicente Futebol Clube, NIPC 501228802, referente ao ano 2018, por despacho de 09/02/2018;
+[nome], NIPC [número], referente ao ano 2018, por despacho de 09/02/2018;
 
 Clube de Ténis de Montemor-o-Novo, NIPC 501685448, referente ao ano 2018, por despacho de 09/02/2018;
 
@@ -148,7 +150,7 @@ Académico de Torres Vedras, NIPC 503393800, referente ao ano 2018, por despacho
 
 Aporvela - Associação Portuguesa de Treino de Vela, NIPC 500980683, referente ao ano 2018, por despacho de 30/04/2018;
 
-Vitória Sport Clube, NIPC 501144013, referente ao ano 2018, por despacho de 30/04/2018.
+[nome], NIPC [número], referente ao ano 2018, por despacho de 30/04/2018.
 
 28 de maio de 2018. - O Secretário de Estado da Juventude e do Desporto, João Paulo de Loureiro Rebelo.
 

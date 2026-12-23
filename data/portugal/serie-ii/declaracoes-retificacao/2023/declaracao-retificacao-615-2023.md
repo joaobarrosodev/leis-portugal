@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Destarte, onde se lê:
 
 «1 - [...]
 
-a) Pedro Miguel Pinto da Silva, [...] com efeitos a 28/06/2023 [...]
+a) [nome], [...] com efeitos a 28/06/2023 [...]
 
-b) Renato Manuel de Sousa Lopes, [...] entre 13 e o 14 nível remuneratório 13 da TRU, com efeitos a 28/06/2023 [...]»
+b) [nome], [...] entre 13 e o 14 nível remuneratório 13 da TRU, com efeitos a 28/06/2023 [...]»
 
 deve ler-se:
 
 «1 - [...]
 
-a) Pedro Miguel Pinto da Silva, [...] com efeitos a 28/06/2022 [...]
+a) [nome], [...] com efeitos a 28/06/2022 [...]
 
-b) Renato Manuel de Sousa Lopes, [...] entre o 13 e o 14 nível remuneratório da TRU, com efeitos a 28/06/2022 [...]»
+b) [nome], [...] entre o 13 e o 14 nível remuneratório da TRU, com efeitos a 28/06/2022 [...]»
 
 07/07/2023. - O Vogal do Conselho Diretivo, José Manuel Martins Lucas.
 

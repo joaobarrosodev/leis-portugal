@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 560/2001 (2.ª série)
 
-Edital n.º 560/2001 (2.ª série). - 1 - O Doutor José Manuel Pinto Paixão, professor catedrático e presidente do conselho científico da Faculdade de Ciências da Universidade de Lisboa, faz saber que, perante esta Faculdade, pelo prazo de 15 dias úteis a contar do dia imediato ao da publicação deste edital no Diário da República, está aberto concurso documental para recrutamento de um assistente estagiário, em regime de substituição, para o Departamento de Química e Bioquímica, na área científica de Química, nos termos e ao abrigo da alínea c) do artigo 2.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, conjugado com os artigos 13.º e 73.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, alterado, por ratificação, pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e aí republicado em anexo, e demais legislação vigente.
+Edital n.º 560/2001 (2.ª série). - 1 - O Doutor [nome], professor catedrático e presidente do conselho científico da Faculdade de Ciências da Universidade de Lisboa, faz saber que, perante esta Faculdade, pelo prazo de 15 dias úteis a contar do dia imediato ao da publicação deste edital no Diário da República, está aberto concurso documental para recrutamento de um assistente estagiário, em regime de substituição, para o Departamento de Química e Bioquímica, na área científica de Química, nos termos e ao abrigo da alínea c) do artigo 2.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, conjugado com os artigos 13.º e 73.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, alterado, por ratificação, pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e aí republicado em anexo, e demais legislação vigente.
 
 2 - O concurso é válido para a vaga indicada, caducando com o seu preenchimento.
 
@@ -152,17 +154,17 @@ g) Curriculum vitae detalhado, datado e assinado, donde constem os graus académ
 
 9 - As candidaturas serão apreciadas pelo júri constituído por:
 
-Prof. Doutor José Artur de Sousa Martinho Simões, professor catedrático do Departamento de Química e Bioquímica.
+Prof. [nome], professor catedrático do Departamento de Química e Bioquímica.
 
-Prof.ª Doutora Maria José Diogo da Silva Calhorda, professora catedrática do Departamento de Química e Bioquímica.
+Prof.ª [nome], professora catedrática do Departamento de Química e Bioquímica.
 
-Prof.ª Doutora Maria Helena Ferreira da Silva Florêncio, professora catedrática do Departamento de Química e Bioquímica.
+Prof.ª [nome], professora catedrática do Departamento de Química e Bioquímica.
 
-Prof.ª Doutora Maria Isabel da Silva Pereira, professora associada com agregação do Departamento de Química e Bioquímica.
+Prof.ª [nome], professora associada com agregação do Departamento de Química e Bioquímica.
 
-Prof.ª Doutora Ana Maria Jara Ponces da Costa Freire, professora associada com agregação do Departamento de Química e Bioquímica.
+Prof.ª [nome], professora associada com agregação do Departamento de Química e Bioquímica.
 
-Prof.ª Doutora Maria Helena Anselmo Viegas Garcia, professora associada com agregação do Departamento de Química e Bioquímica.
+Prof.ª [nome], professora associada com agregação do Departamento de Química e Bioquímica.
 
 10 - Os resultados do concurso serão publicitados por afixação e comunicados aos candidatos, através de ofício registado.
 
@@ -170,4 +172,4 @@ Prof.ª Doutora Maria Helena Anselmo Viegas Garcia, professora associada com agr
 
 E para constar se lavrou o presente edital, que vai ser afixado nos lugares de estilo.
 
-19 de Julho de 2001. - O Presidente do Conselho Científico, J. M. Pinto Paixão.
+19 de Julho de 2001. - O Presidente do Conselho Científico, [nome].

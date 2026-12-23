@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,7 +196,7 @@ b) Ser autenticados pelos serviços oficiais de educação do respectivo país e
 
 1. A exemplo do definido para os estudantes titulares de cursos dos antigos planos de estudo do ensino secundário português, obtidos ao abrigo do disposto no [Decreto-Lei n.º 286/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/286-1989-618310), de 29 de Agosto, na candidatura à matrícula e inscrição no ensino superior nos anos lectivos de 2008/2009 e 2009/2010, os estudantes titulares de cursos do ensino secundário estrangeiro que pretendam concorrer a pares estabelecimento/curso que exijam como provas de ingresso as disciplinas de Biologia e Geologia e ou de Física e Química, podem satisfazer tal exigência através da comprovação da realização de exames finais de disciplinas do ensino secundário estrangeiro homólogos das disciplinas de Biologia (B) ou de Geologia (G), ou das disciplinas de Física (F) ou de Química (Q), respectivamente, nos termos do anexo II da presente Deliberação.
 
-2. As classificações dos exames finais das disciplinas de Biology, de Physics e de Chemistry do Middle Years Certificate, do International Baccalaureate e do International General Certificate of Secondary Education (IGCSE/Double Science Award), referidas no anexo II, apenas são válidas para os fins previstos na presente Deliberação quando do diploma final do curso com que o estudante se candidata não conste classificação de exame final de disciplina homóloga.
+2. As classificações dos exames finais das disciplinas de Biology, de [nome], do International Baccalaureate e do International General Certificate of Secondary Education (IGCSE/Double Science Award), referidas no anexo II, apenas são válidas para os fins previstos na presente Deliberação quando do diploma final do curso com que o estudante se candidata não conste classificação de exame final de disciplina homóloga.
 
 ###### Artigo 7.º — Disposições finais
 

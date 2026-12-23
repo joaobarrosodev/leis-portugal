@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Quadro de Oficiais NAV
 
 Alferes, o:
 
-CADA NAV 134527 D, Nuno Ricardo Lopes Marques - AFA
+CADA NAV [número] D, [nome] - AFA
 
 Conta a antiguidade desde 1 de outubro de 2012 e os efeitos administrativos desde 14 de julho de 2012.
 

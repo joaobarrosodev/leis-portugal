@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2043766:por
 title: Portaria n.º 253/2007
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TMMT 064931-H, Luís Lopes Correia
+summary: Promoção ao posto de MAJ do CAP TMMT [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TMMT:
 
 Major:
 
-CAP TMMT Q 064931-H, Luís Lopes Correia, COFA.
+CAP TMMT Q [número], [nome], COFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TMMT 035860-G, António Manuel da Silva Ferreira, verificada em 5 de Fevereiro de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TMMT [número], [nome], verificada em 5 de Fevereiro de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 5 de Fevereiro de 2007.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de Retificação n.º 803/2025/2
 
-Retifica a [Deliberação n.º 938/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/938-2025-925933697), publicada no Diário da República, 2.ª série, n.º 140, de 23 de julho de 2025, relativo à nomeação de Nuno Matias de Jesus Pereira para o cargo de diretor do serviço de anestesiologia, na sequência da manifestação de interesse individual para diretores de serviço, publicado no Diário da República, 2.ª série, n.º 69, de 8 de abril de 2025, pelo [Aviso n.º 9377/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/9377-2025-914194473), com efeitos a 1 de agosto de 2025.
+Retifica a [Deliberação n.º 938/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/938-2025-925933697), publicada no Diário da República, 2.ª série, n.º 140, de 23 de julho de 2025, relativo à nomeação de [nome] para o cargo de diretor do serviço de anestesiologia, na sequência da manifestação de interesse individual para diretores de serviço, publicado no Diário da República, 2.ª série, n.º 69, de 8 de abril de 2025, pelo [Aviso n.º 9377/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/9377-2025-914194473), com efeitos a 1 de agosto de 2025.
 
 Assim, onde se lê:
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1041066647:por
 title: Portaria n.º 71/2026/2
 short_title: null
-summary: Promoção, por distinção, a título póstumo, na categoria de agente coordenador, da agente principal M/154121, Délia
-  de Fátima Rodrigues Lopes.
+summary: Promoção, por distinção, a título póstumo, na categoria de agente coordenador, da agente principal M/[número], [nome].
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +96,13 @@ Considerando o reconhecimento pela demonstração, ao longo da carreira, de feit
 
 Considerando as excecionais qualidades profissionais, sentido do dever, extraordinário espírito de missão e total dedicação à causa pública, em especial, quando aceitou cumprir uma missão, ao serviço das Nações Unidas, em representação da PSP, no Sudão Sul, local onde o risco para a vida era significativo, tanto pela instabilidade social e política local, como pelos riscos para a saúde, decorrentes das graves doenças suscetíveis de serem contraídas naquele tipo de missões;
 
-Considerando que, apesar de conhecedora do risco que tais circunstâncias acarretavam para a própria vida, mesmo assim a agente principal M/154121, Délia de Fátima Rodrigues Lopes, não se coibiu de assumir aquele compromisso institucional, fazendo-o através de um desempenho que, pelo resultado objetivo da sua prestação profissional e pelas suas consequências, quando, em outubro de 2024, veio a falecer no decurso daquela missão e por causa dela, deve ser reconhecido como um serviço relevante, que contribuiu para o prestígio daquela força de segurança e do País.
+Considerando que, apesar de conhecedora do risco que tais circunstâncias acarretavam para a própria vida, mesmo assim a agente principal M/[número], [nome], não se coibiu de assumir aquele compromisso institucional, fazendo-o através de um desempenho que, pelo resultado objetivo da sua prestação profissional e pelas suas consequências, quando, em outubro de 2024, veio a falecer no decurso daquela missão e por causa dela, deve ser reconhecido como um serviço relevante, que contribuiu para o prestígio daquela força de segurança e do País.
 
 Manda o Governo da República Portuguesa, pela Ministra da Administração Interna, ao abrigo do disposto as disposições conjugadas dos artigos 62.º, 90.º e 91.º do [Decreto-Lei n.º 243/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2015-70737912), de 19 de outubro, que aprovou o estatuto profissional do pessoal com funções policiais da Polícia de Segurança Pública (EPPSP), e da alínea d) do artigo 24.º do estatuto disciplinar da PSP, aprovado em anexo à [Lei n.º 37/2019](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), de 30 de maio, conjugado com a alínea b) do n.º 1 e n.º 4 do artigo 73.º do EPPSP, o seguinte:
 
 ###### Artigo 1.º — Promoção por distinção
 
-É promovida, por distinção, a título póstumo, na categoria de agente coordenador, a agente principal M/154121, Délia de Fátima Rodrigues Lopes.
+É promovida, por distinção, a título póstumo, na categoria de agente coordenador, a agente principal M/[número], [nome].
 
 ###### Artigo 2.º — Produção de efeitos
 

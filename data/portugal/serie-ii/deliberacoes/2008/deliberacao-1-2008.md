@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Deliberação do conselho administrativo n.º01/07
 
-1 - Ao abrigo do disposto no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o Conselho Administrativo da Direcção de Infra-Estruturas, reunido em 16 de Novembro de 2007, deliberou por unanimidade delegar no Presidente da Comissão Eventual da Direcção de Tecnologias de Informação e Comunicação, Contra-almirante Engenheiro de Material Naval José António Gimenez Salinas Moreira Ribeiro, a competência para autorizar despesas, no âmbito da Comissão Eventual da Direcção de Tecnologias de Informação e Comunicação:
+1 - Ao abrigo do disposto no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o Conselho Administrativo da Direcção de Infra-Estruturas, reunido em 16 de Novembro de 2007, deliberou por unanimidade delegar no Presidente da Comissão Eventual da Direcção de Tecnologias de Informação e Comunicação, Contra-almirante Engenheiro de Material Naval [nome], a competência para autorizar despesas, no âmbito da Comissão Eventual da Direcção de Tecnologias de Informação e Comunicação:
 
 a) Com locação e aquisição de bens e serviços até ao limite de 74.819,68 Euros, de acordo com o previsto na alínea a) do n.º1 do artigo 17.º do Decreto-Lei 197/99, de 8 de Junho;
 
@@ -105,4 +107,4 @@ b) Relativas a planos ou programas plurianuais legalmente aprovados até ao limi
 
 2 - Esta deliberação produz efeitos a partir da presente data, ficando, por este meio, ratificados todos os actos entretanto praticados pelo Presidente da Comissão Eventual da Direcção de Tecnologias de Informação e Comunicação que se incluam no âmbito desta delegação de competências.
 
-16 de Novembro de 2007. - O Conselho Administrativo: Nélson dos Santos Mateus, CALM AN, presidente - António de Castro Figueiredo, CMG EMQ, vogal (subdirector) - Carlos Pedro Teodoro Semide, CTEN AN, vogal (CDAF) - Hugo Alexandre Pinto Ferreira, 2TEN AN, secretário.
+16 de Novembro de 2007. - O Conselho Administrativo: [nome], CALM AN, presidente - [nome], CMG EMQ, vogal (subdirector) - [nome], CTEN AN, vogal (CDAF) - [nome], 2TEN AN, secretário.

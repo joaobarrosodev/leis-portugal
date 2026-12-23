@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 1852/2002 - AP. - Por deliberação de 1 de Fevereiro de 2002
 
 Serviço de âmbito sub-regional:
 
-Maria Arminda Oliveira Silva Airosa - início em 16 de Novembro de 2001.
+[nome] - início em 16 de Novembro de 2001.
 
-Vânia Isabel Bento Flores - início em 19 de Novembro de 2001.
+[nome] - início em 19 de Novembro de 2001.
 
 Centro de Saúde de Santo Tirso:
 
-Maria José Almeida Pereira - início em 22 de Outubro de 2001.
+[nome] - início em 22 de Outubro de 2001.
 
 23 de Agosto de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

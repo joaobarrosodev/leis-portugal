@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2092/2001 - AP. - Por deliberação do conselho de administração de 25 de Outubro de 2001:
 
-Maria Manuela Rodrigues Luís - nomeada técnica especialista de análises clínicas e de saúde pública da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso, ficando exonerada do lugar que ocupava anteriormente. O vencimento será o correspondente ao escalão 3, índice 195. (Não está sujeita à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome] - nomeada técnica especialista de análises clínicas e de saúde pública da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso, ficando exonerada do lugar que ocupava anteriormente. O vencimento será o correspondente ao escalão 3, índice 195. (Não está sujeita à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 6 de Novembro de 2001. - O Director do Serviço de Gestão de Recursos Humanos, Fernando Neto.

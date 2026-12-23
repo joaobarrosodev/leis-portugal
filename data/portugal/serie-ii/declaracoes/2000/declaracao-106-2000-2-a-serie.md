@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 106/2000 (2.ª série)
 
-Declaração n.º 106/2000 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 05.08.06.00/01-00.PU., em 14 de Março de 2000, o Plano de Urbanização da Unidade de Planeamento e Gestão 1 - UP 1 de Ferragudo ao Calvário, no município de Lagoa, ratificado pela [Resolução do Conselho de Ministros n.º 126/99](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/126-1999-692273), publicada no Diário da República, 1.ª série-B, n.º 250, de 26 de Outubro de 1999.
+Declaração n.º 106/2000 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 05.08.06.00/01-00.PU., em 14 de Março de 2000, o Plano de Urbanização [morada] - UP 1 de Ferragudo ao Calvário, no município de Lagoa, ratificado pela [Resolução do Conselho de Ministros n.º 126/99](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/126-1999-692273), publicada no Diário da República, 1.ª série-B, n.º 250, de 26 de Outubro de 1999.
 
 16 de Março de 2000. - O Director-Geral, João Biencard Cruz.

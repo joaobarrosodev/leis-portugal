@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Onde se lê:
 
 Vogais:
 
-Doutor Pedro Tonnies Gil Ferreira, Full Professor no Departamento de Física da Universidade de Oxford;
+Doutor [nome], Full Professor no Departamento de Física da Universidade de Oxford;
 
-Doutor José António de Carvalho Paixão, Professor Catedrático no Departamento de Física da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutor [nome], Professor Catedrático no Departamento de Física da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutor Luís António Ferreira Martins Dias Carlos, Professor Catedrático do Departamento de Física da Universidade de Aveiro;
+Doutor [nome], Professor Catedrático do Departamento de Física da Universidade de Aveiro;
 
-Doutor Carlos Alberto Ruivo Herdeiro, Investigador Coordenador no Departamento de Matemática da Universidade de Aveiro;
+Doutor [nome], Investigador Coordenador no Departamento de Matemática da Universidade de Aveiro;
 
-Doutor Miguel Sousa da Costa, Professor Catedrático no Departamento de Física e Astronomia da Faculdade de Ciências da Universidade do Porto.»
+Doutor [nome], Professor Catedrático no Departamento de Física e Astronomia da Faculdade de Ciências da Universidade do Porto.»
 
 deve ler-se:
 
@@ -112,15 +114,15 @@ deve ler-se:
 
 Vogais:
 
-Doutor Pedro Tonnies Gil Ferreira, full professor do Departamento de Física da Universidade de Oxford;
+Doutor [nome], full professor do Departamento de Física da Universidade de Oxford;
 
-Doutor José Manuel de Nunes Vicente Rebordão, investigador-coordenador do Departamento de Física da Faculdade de Ciências da Universidade de Lisboa;
+Doutor [nome], investigador-coordenador do Departamento de Física da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutor Luís António Ferreira Martins Dias Carlos, professor catedrático do Departamento de Física da Universidade de Aveiro;
+Doutor [nome], professor catedrático do Departamento de Física da Universidade de Aveiro;
 
-Doutor Carlos Alberto Ruivo Herdeiro, investigador-coordenador do Departamento de Matemática da Universidade de Aveiro;
+Doutor [nome], investigador-coordenador do Departamento de Matemática da Universidade de Aveiro;
 
-Doutor Miguel Sousa da Costa, professor catedrático do Departamento de Física e Astronomia da Faculdade de Ciências da Universidade do Porto.»
+Doutor [nome], professor catedrático do Departamento de Física e Astronomia da Faculdade de Ciências da Universidade do Porto.»
 
 9 de setembro de 2026. - O Reitor, Prof. Doutor Pedro Nuno Teixeira.
 

@@ -4,7 +4,7 @@ id: pt:dre:3674531:por
 title: Declaração n.º 105/2010
 short_title: null
 summary: Reconhece os donativos concedidos por várias entidades no âmbito do contrato plurianual estabelecido para os anos
-  de 2010 a 2013 à Juventude Desportiva do Lis
+  de 2010 a [número] à Juventude Desportiva [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Declaração n.º 105/2010
 
-Nos termos do n.º 10 do artigo 62.º do capítulo x do Estatuto dos Benefícios Fiscais, aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de Julho, republicado pelo [Decreto-Lei n.º 108/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), de 26 de Junho, reconhece-se que os donativos concedidos por FERRUS - Materiais Siderúrgicos e de Construção, S. A., número de identificação de pessoa colectiva 500851298, BOILERNOX Acumuladores, Caldeiras e Válvulas, Lda., número de identificação de pessoa colectiva 505823411, Carvalho e Alexandre, Distribuição Alimentar, Lda., número de identificação de pessoa colectiva 501728454, no âmbito do contrato plurianual estabelecido para os anos de 2010 a 2013 ao (à) Juventude Desportiva do Lis, número de identificação de pessoa colectiva 501665072, para a realização de actividades ou programa de carácter não profissional consideradas de interesse desportivo, podem usufruir dos benefícios fiscais ali previstos, desde que os respectivos mecenas não tenham, no final do ano ou do período de tributação em que o donativo é atribuído, qualquer dívida de imposto sobre o rendimento, a despesa ou o património e de contribuições relativas à segurança social, ou, tendo-a, sendo exigível, a mesma tenha sido objecto de reclamação, impugnação ou oposição e prestada garantia idónea, quando devida, e sem prejuízo do disposto no artigo 86.º do Código do IRC, se ao caso aplicável.
+Nos termos do n.º 10 do artigo 62.º do capítulo x do Estatuto dos Benefícios Fiscais, aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de Julho, republicado pelo [Decreto-Lei n.º 108/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), de 26 de Junho, reconhece-se que os donativos concedidos por FERRUS - Materiais Siderúrgicos e de Construção, S. A., número de identificação de pessoa colectiva [número], BOILERNOX Acumuladores, Caldeiras e Válvulas, Lda., número de identificação de pessoa colectiva [número], [nome], Distribuição Alimentar, Lda., número de identificação de pessoa colectiva [número], no âmbito do contrato plurianual estabelecido para os anos de 2010 a 2013 ao (à) Juventude Desportiva [nome], número de identificação de pessoa colectiva [número], para a realização de actividades ou programa de carácter não profissional consideradas de interesse desportivo, podem usufruir dos benefícios fiscais ali previstos, desde que os respectivos mecenas não tenham, no final do ano ou do período de tributação em que o donativo é atribuído, qualquer dívida de imposto sobre o rendimento, a despesa ou o património e de contribuições relativas à segurança social, ou, tendo-a, sendo exigível, a mesma tenha sido objecto de reclamação, impugnação ou oposição e prestada garantia idónea, quando devida, e sem prejuízo do disposto no artigo 86.º do Código do IRC, se ao caso aplicável.
 
 23 de Março de 2010. - O Secretário de Estado da Juventude e do Desporto, Laurentino José Monteiro Castro Dias.
 

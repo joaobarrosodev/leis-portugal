@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ Deliberação n.º 790/2005 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Carrazeda de Ansiães:
 
-Sandrina Jesus Santiago Silva (enfermagem) - início a 9 de Novembro de 2004.
+[nome] (enfermagem) - início a 9 de Novembro de 2004.
 
 Centro de Saúde de Freixo de Espada à Cinta:
 
-Gisela Adelaide Martins Moreira (enfermagem) - início a 2 de Novembro de 2004.
+[nome] (enfermagem) - início a 2 de Novembro de 2004.
 
 Centro de Saúde de Mirandela:
 
-Hugo dos Santos Alves (enfermagem) - início a 9 de Novembro de 2004.
+[nome] (enfermagem) - início a 9 de Novembro de 2004.
 
 Centro de Saúde de Macedo de Cavaleiros:
 
-Patrícia Alves Magalhães (enfermagem) - início a 2 de Novembro de 2004.
+[nome] (enfermagem) - início a 2 de Novembro de 2004.
 
-Ana Sofia Coelho de Carvalho (enfermagem) - início a 20 de Outubro de 2004.
+[nome] (enfermagem) - início a 20 de Outubro de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

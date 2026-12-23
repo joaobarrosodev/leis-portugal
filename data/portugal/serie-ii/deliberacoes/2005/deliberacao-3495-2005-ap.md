@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 3495/2005 - AP. - Por despacho do conselho de administração do Hospital de Nossa Senhora da Assunção - Seia de 27 de Julho de 2005, ratificado pelo conselho de administração da Administração Regional de Saúde do Centro de 9 de Setembro de 2005:
 
-Pedro Filipe Azóia Alexandre, técnico de 2.ª classe (ramo de farmácia) da carreira técnica de diagnóstico e terapêutica - celebrado contrato de trabalho a termo certo, por um período de três meses, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a 16 de Agosto de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de 2.ª classe (ramo de farmácia) da carreira técnica de diagnóstico e terapêutica - celebrado contrato de trabalho a termo certo, por um período de três meses, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a 16 de Agosto de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Setembro de 2005. - Pelo Enfermeiro-Director, (Assinatura ilegível.)

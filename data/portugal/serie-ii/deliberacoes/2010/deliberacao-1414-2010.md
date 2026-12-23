@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1237540:por
 title: Deliberação n.º 1414/2010
 short_title: null
-summary: Cessação de redução de horário do enfermeiro Carlos Simões
+summary: Cessação de redução de horário do enfermeiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho do conselho de administração deste Hospital de 02/06/2010:
 
-Carlos Cristiano Brito Simões, Enfermeiro, deste Hospital - cessa a redução de 2 horas semanais, a partir de 21/06/2010, uma vez que já não reúne os requisitos constantes no Decreto Lei n.º 437/91, de 08/11, no n.º 3 do artigo 57.º, por ter sido transferido de serviço.
+[nome], Enfermeiro, deste Hospital - cessa a redução de 2 horas semanais, a partir de 21/06/2010, uma vez que já não reúne os requisitos constantes no Decreto Lei n.º 437/91, de 08/11, no n.º 3 do artigo 57.º, por ter sido transferido de serviço.
 
 29.07.2010. - A Presidente do Conselho de Administração, Ana Paula Gonçalves.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,28 +87,28 @@ validation:
 
 Manda S.exa o Chefe de Estado-Maior do Exército promover ao Posto de Alferes desde 2 de Julho de 2010, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-Asp RC NIM 17758501 Vasco Rafael Bettencourt Medeiros - UnAp/ZMA;
+Asp RC NIM [número] [nome] - UnAp/ZMA;
 
-Asp RC NIM 09241899 João Manuel Lopes Jorge - EPM;
+Asp RC NIM [número] [nome] - EPM;
 
-Asp RC NIM 14225002 Ivan Alexandre de Jesus Matias Abreu - CTCmds;
+Asp RC NIM [número] [nome] - CTCmds;
 
-Asp RC NIM 18767903 Tiago Miguel Bravo Estevão - CS Tancos/Santa Margarida;
+Asp RC NIM [número] [nome] - CS Tancos/Santa Margarida;
 
-Asp RC NIM 07919299 Tiago Alexandrino Alves Rosa - CS Tancos/Santa Margarida;
+Asp RC NIM [número] [nome] - CS Tancos/Santa Margarida;
 
-Asp RC NIM 05142401 Filipa Manuel Vieira Franco - DORH;
+Asp RC NIM [número] [nome] - DORH;
 
-Asp RC NIM 16129399 Sérgio Plácido Oliveira - DSP;
+Asp RC NIM [número] [nome] - DSP;
 
-Asp RC NIM 00787503 Susana Thenaise Galiza - DSP;
+Asp RC NIM [número] [nome] - DSP;
 
-Asp RC NIM 14243503 Daniela Patrícia Fernandes Gonçalves - RI 19;
+Asp RC NIM [número] [nome] - RI 19;
 
-Asp RC NIM 08943001 Bruno Miguel André de Sousa - DSP;
+Asp RC NIM [número] [nome] - DSP;
 
-Asp RC NIM 04262200 Ana Maria Bação de Carvalho da Conceição Pereira - CS Évora.
+Asp RC NIM [número] [nome] - CS Évora.
 
-12 de Julho de 2010. - Por subdelegação do Exmo. Cor Tir Inf DARH, após subdelegação do Exmo. TGen AGE, por delegação de S.exa o Gen CEME, o Chefe da Repartição de Pessoal Militar, José António da Fonseca e Sousa, COR INF.
+12 de Julho de 2010. - Por subdelegação do Exmo. Cor Tir Inf DARH, após subdelegação do Exmo. TGen AGE, por delegação de S.exa o [nome], o Chefe da Repartição de Pessoal Militar, [nome], COR INF.
 
 203791898

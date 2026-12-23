@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,13 +110,13 @@ validation:
 
 Regulamento para Reconhecimento do Título de Especialista de Reconhecida Competência e Experiência Profissional
 
-Nos termos do artigo 8.º n.º 14 dos Estatutos da Escola Superior de Educação João de Deus aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior, datado de 27 de julho de 2009, do artigo 140.º n.º 3 do RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, e ainda nos termos e para os efeitos do disposto no [Decreto-Lei n.º 3/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2015-66041395) de 6 de janeiro, ouvido o Conselho Técnico-Científico que deu parecer favorável, vem o Diretor da Escola Superior de Educação João de Deus, promover a publicação na 2.ª série do Diário da República do Regulamento para Reconhecimento do Título de Especialista de Reconhecida Competência e Experiência Profissional.
+Nos termos do artigo 8.º n.º 14 dos Estatutos da Escola Superior de Educação [nome] aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior, datado de 27 de julho de 2009, do artigo 140.º n.º 3 do RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, e ainda nos termos e para os efeitos do disposto no [Decreto-Lei n.º 3/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2015-66041395) de 6 de janeiro, ouvido o Conselho Técnico-Científico que deu parecer favorável, vem o Diretor da Escola Superior de Educação [nome], promover a publicação na 2.ª série do Diário da República do Regulamento para Reconhecimento do Título de Especialista de Reconhecida Competência e Experiência Profissional.
 
-15 de dezembro de 2017. - O Diretor da Escola Superior de Educação João de Deus, António de Deus Ramos Ponces de Carvalho.
+15 de dezembro de 2017. - O Diretor da Escola Superior de Educação [nome], António de Deus Ramos Ponces de Carvalho.
 
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - O presente Regulamento tem como objeto regular os procedimentos para a atribuição do Título de Especialista de Reconhecida Competência e Experiência Profissional pela Escola Superior de Educação João de Deus (ESEJD).
+1 - O presente Regulamento tem como objeto regular os procedimentos para a atribuição do Título de Especialista de Reconhecida Competência e Experiência Profissional pela Escola Superior de Educação [nome] (ESEJD).
 
 2 - O presente Regulamento aplica-se a todos os pedidos apresentados, ao abrigo do artigo 3.º, alínea "g.ii" do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387) de 24 de março na redação que lhe foi conferida pelo [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487) de 7 de agosto e nos termos do artigo 2.º do [Decreto-Lei n.º 3/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2015-66041395), de 6 de janeiro.
 
@@ -150,7 +152,7 @@ d) Lecionar ou pretender vir a lecionar, numa das áreas de educação e formaç
 
 ###### Artigo 5.º — Processo de candidatura
 
-1 - O processo tem início, com a entrega do requerimento do candidato endereçado ao Diretor da Escola Superior de Educação João de Deus.
+1 - O processo tem início, com a entrega do requerimento do candidato endereçado ao Diretor da Escola Superior de Educação [nome].
 
 2 - O requerimento do candidato é acompanhado por:
 

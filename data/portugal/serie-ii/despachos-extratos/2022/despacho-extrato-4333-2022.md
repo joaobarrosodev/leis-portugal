@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 4333/2022
 
-Licenciada, Ângela de Fátima Sequeira Farinho, Procuradora da República a exercer funções na Comarca de Lisboa Oeste, cessa funções por efeito de aposentação/jubilação.
+Licenciada, [nome], Procuradora da República a exercer funções na Comarca de Lisboa Oeste, cessa funções por efeito de aposentação/jubilação.
 
 16 de março de 2022. - O Secretário-Geral-Adjunto da Procuradoria-Geral da República, Rui Fernandes.
 

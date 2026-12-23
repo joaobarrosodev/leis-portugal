@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ validation:
 
 # Edital n.º 351/2001 (2.ª série)
 
-Edital n.º 351/2001 (2.ª série). - Por despacho de 11 de Abril de 2001 do reitor da Universidade da Madeira foi constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte, o júri das provas de doutoramento cujo tema é "Object Modeling for User-Centered Development and User Interface Design: The Wisdom UML Based Approach", requerido pelo engenheiro Duarte Nuno Jardim Nunes:
+Edital n.º 351/2001 (2.ª série). - Por despacho de 11 de Abril de 2001 do reitor da Universidade da Madeira foi constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte, o júri das provas de doutoramento cujo tema é "Object Modeling for User-Centered Development and User Interface Design: The [nome]", requerido pelo engenheiro [nome]:
 
 Presidente - Prof. Doutor Rúben Antunes Capela, reitor da Universidade da Madeira.
 
 Vogais:
 
-Doutor José Manuel Tribolet, professor catedrático, Departamento de Engenharia Informática, Instituto Superior Técnico, Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático, Departamento de Engenharia Informática, Instituto Superior Técnico, Universidade Técnica de Lisboa.
 
-Doutor José Manuel Cunha Leal Molarinho Carmo, professor catedrático, Departamento de Matemática, Universidade da Madeira.
+Doutor [nome], professor catedrático, Departamento de Matemática, Universidade da Madeira.
 
-Doutor Óscar Pastor Lopez, professor titular, Departamento de Sistemas Informáticos y Computacion, Universidad Politecnica de Valencia.
+Doutor [nome], professor titular, Departamento de Sistemas Informáticos y Computacion, Universidad Politecnica de Valencia.
 
-Doutor Raul Moreira Vidal, professor associado, Departamento de Engenharia Electrotécnica e Computadores, Faculdade de Engenharia, Universidade do Porto.
+Doutor [nome], professor associado, Departamento de Engenharia Electrotécnica e Computadores, Faculdade de Engenharia, Universidade do Porto.
 
-Doutor João Falcão e Cunha, professor associado, Departamento de Engenharia Mecânica e Gestão Industrial, Faculdade de Engenharia, Universidade do Porto.
+Doutor [nome], professor associado, Departamento de Engenharia Mecânica e Gestão Industrial, Faculdade de Engenharia, Universidade do Porto.
 
-Doutor Mark Van Harmelen, honorary research fellow, Departament of Computer Science, University of Manchester.
+Doutor [nome], honorary research fellow, Departament of Computer Science, University of Manchester.
 
-11 de Abril de 2001. - A Responsável pelo Sector Académico, Maria Lurdes Cunha e Silva.
+11 de Abril de 2001. - A Responsável pelo Sector Académico, [nome].

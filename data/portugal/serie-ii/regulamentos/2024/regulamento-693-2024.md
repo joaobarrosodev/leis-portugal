@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -151,11 +153,11 @@ Assim, ao abrigo das disposições legais previstas no artigo 241.º da Constitu
 
 1 - Os equipamentos afetos à UO3G_CMIA são:
 
-a) Centro de Monitorização e Interpretação Ambiental de Viana do Castelo (CMIA), sedeado nas Antigas Azenhas de D. Prior;
+a) Centro de Monitorização e Interpretação Ambiental de Viana do Castelo (CMIA), sedeado nas Antigas [nome];
 
 b) Parque Ecológico Urbano (PEU), contíguo ao CMIA;
 
-c) Centro de Mar (CMAR), sedeado à Ré do Navio-Hospital Gil Eannes;
+c) Centro de Mar (CMAR), sedeado à Ré do Navio-Hospital [nome];
 
 d) Estruturas integradas na Rede Municipal de Ciência;
 

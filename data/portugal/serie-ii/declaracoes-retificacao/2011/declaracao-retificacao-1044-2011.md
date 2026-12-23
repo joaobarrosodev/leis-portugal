@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1044/2011
 
-Para os devidos efeitos se rectifica que no edital n.º 269/2011, publicado no Diário da República, 2.ª série, n.º 54, de 17 de Março de 2011, relativo à abertura de concurso documental para um professor associado da área disciplinar de Automação da Faculdade de Engenharia da Universidade do Porto, a p. 12901, no que diz respeito à constituição do júri, rectifica-se que onde se lê «Professor Doutor José Manuel Gutierrez Sá da Costa, Professor Catedrático do Instituto Superior Técnico da Universidade Nova de Lisboa» deve ler-se «Prof. Doutor José Manuel Gutierrez Sá da Costa, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa».
+Para os devidos efeitos se rectifica que no edital n.º 269/2011, publicado no Diário da República, 2.ª série, n.º 54, de 17 de Março de 2011, relativo à abertura de concurso documental para um professor associado da área disciplinar de Automação da Faculdade de Engenharia da Universidade do Porto, a p. [número], no que diz respeito à constituição do júri, rectifica-se que onde se lê «Professor Doutor [nome], Professor Catedrático do Instituto Superior Técnico da Universidade Nova de Lisboa» deve ler-se «Prof. [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa».
 
 14 de Junho de 2011. - O Reitor, José C. D. Marques dos Santos.
 

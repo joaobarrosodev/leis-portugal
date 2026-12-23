@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,4 +110,4 @@ Os índices a considerar nas apólices com início ou vencimento no 3.º trimest
 
 Índice de recheio de habitação e edifícios (IRHE) - 251,18;
 
-7 de Maio de 2002. - O Conselho Directivo: Rui Leão Martinho,presidente - Rodrigo Lucena, vogal.
+7 de Maio de 2002. - O Conselho Directivo: [nome],presidente - Rodrigo Lucena, vogal.

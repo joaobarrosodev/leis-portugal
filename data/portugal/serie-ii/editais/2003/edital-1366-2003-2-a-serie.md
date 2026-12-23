@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,23 +98,23 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Ricardo Paulo Serralheiro, professor catedrático da Universidade de Évora.
+Doutor [nome], professor catedrático da Universidade de Évora.
 
-Doutor Luís Alberto Santos Pereira, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Jorge Ferro Silva Meneses, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutora Maria Isabel Freire Ribeiro Ferreira, professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Pedro Manuel Leão Rodrigues de Sousa, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Francisco Lúcio Reis Borges Brito dos Santos, professor associado Universidade de Évora.
+Doutor [nome], professor associado Universidade de Évora.
 
-Doutor Vicente Seixas e Sousa, professor associado da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor associado da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor João Nunes de Almeida Reis Hipólito, professor associado do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor José Luís Monteiro Teixeira, professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

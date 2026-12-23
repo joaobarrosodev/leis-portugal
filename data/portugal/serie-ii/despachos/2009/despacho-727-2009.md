@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,8 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-26T12:21:10Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -105,67 +108,23 @@ Considerando que o cargo de vice-presidente do conselho directivo se encontra va
 
 Assim, nos termos do disposto no n.º 3 do artigo 19.º e nos n.os 1 e 2 do artigo 20.º da lei-quadro dos institutos públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, o Primeiro-Ministro e o Ministro da Economia e da Inovação decidem:
 
-1 - Nomear vice-presidente do conselho directivo do IAPMEI - Instituto de Apoio às Pequenas e Médias Empresas e à Inovação, I. P., o mestre Pedro Castelão de Almeida Sousa Matias, a produzir efeitos a 5 de Janeiro de 2009, cuja nota curricular consta do anexo i ao presente despacho de que faz parte integrante.
+1 - Nomear vice-presidente do conselho directivo do IAPMEI - Instituto de Apoio às Pequenas e Médias Empresas e à Inovação, I. P., o mestre [nome], a produzir efeitos a 5 de Janeiro de 2009, cuja nota curricular consta do anexo i ao presente despacho de que faz parte integrante.
 
-2 - Nomear vogal do conselho directivo do IAPMEI - Instituto de Apoio às Pequenas e Médias Empresas e à Inovação, I. P., a licenciada Maria Margarida de Magalhães e Meneses Ruch Perdigão, a produzir efeitos a 1 de Janeiro de 2009, cuja nota curricular consta do anexo ii ao presente despacho de que faz parte integrante.
+2 - Nomear vogal do conselho directivo do IAPMEI - Instituto de Apoio às Pequenas e Médias Empresas e à Inovação, I. P., a licenciada [nome], a produzir efeitos a 1 de Janeiro de 2009, cuja nota curricular consta do anexo ii ao presente despacho de que faz parte integrante.
 
-3 - Renovar o mandato como vogal do conselho directivo do IAPMEI - Instituto de Apoio às Pequenas e Médias Empresas e à Inovação, I. P., para que foi nomeado por resolução do Conselho de Ministros n.º 28/2005, de 12 de Maio, publicada no Diário da República, 2.ª série, n.º 108, de 6 de Junho de 2005, do Prof. Doutor Miguel Jorge de Campos Cruz, cuja nota curricular consta do anexo iii ao presente despacho de que faz parte integrante.
+3 - Renovar o mandato como vogal do conselho directivo do IAPMEI - Instituto de Apoio às Pequenas e Médias Empresas e à Inovação, I. P., para que foi nomeado por resolução do Conselho de Ministros n.º 28/2005, de 12 de Maio, publicada no Diário da República, 2.ª série, n.º 108, de 6 de Junho de 2005, do Prof. [nome], cuja nota curricular consta do anexo iii ao presente despacho de que faz parte integrante.
 
 16 de Dezembro de 2008. - O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa. - O Ministro da Economia e da Inovação, Manuel António Gomes de Almeida de Pinho.
 
 ## ANEXO I — Nota curricular
 
-Dados pessoais:
-
-Nome - Pedro Castelão de Almeida Sousa Matias;
-
-Data de nascimento - [data].
-
-Habilitações académicas:
-
-Mestre em Economia e Gestão de Ciência e Tecnologia, pelo Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa (1998);
-
-Licenciado em Gestão, pelo Instituto Superior de Gestão de Lisboa (1995).
-
-Actividade e experiência profissional:
-
-Chefe do Gabinete do Ministro da Economia e da Inovação;
-
-Adjunto do Ministro da Economia e da Inovação;
-
-Conselheiro do Comissário Europeu Para a Investigação no âmbito do European Research Advisory Board;
-
-Director de serviços do Gabinete de Informação e Relações Exteriores do Instituto Nacional de Engenharia e Tecnologia Industrial (INETI);
-
-Delegado na OCDE - Organização para a Cooperação e o Desenvolvimento Económico, no âmbito do Grupo de Peritos sobre Política Tecnológica e de Inovação;
-
-Membro e representante do INETI em diversos órgãos sociais de entidades associativas participadas, nomeadamente, assembleia geral, conselho de administração e conselho fiscal;
-
-Vogal da Comissão Permanente de Contrapartidas;
-
-Vogal do Executive Board da EARTO - European Association of Research and Technological Associations;
-
-Adjunto do Ministro da Economia;
-
-Director de serviços do Gabinete de Auditoria do INETI;
-
-Adjunto do Secretário de Estado Adjunto do Ministro da Economia;
-
-Representante do INETI na Rede CRAFT - Rede Nacional de Apoio à Participação das PME na Investigação Comunitária, no âmbito dos Programa-Quadro de IDT da União Europeia;
-
-Representante do INETI no European Science and Technology Observatory - ESTO, do Joint Research Centre da União Europeia;
-
-Representante do INETI na European Industrial Research Management Association - EIRMA;
-
-Assessor do conselho directivo do INETI;
-
-Assessor do director do Gabinete de Informação e Relações Exteriores do INETI.
+[…]
 
 ## ANEXO II — Nota curricular
 
 Dados pessoais:
 
-Nome - Maria Margarida de Magalhães e Meneses Ruch Perdigão.
+Nome - [nome].
 
 Data de nascimento - [data].
 
@@ -195,50 +154,4 @@ Experiência profissional:
 
 ## ANEXO III — Nota curricular
 
-Dados pessoais:
-
-Nome - Miguel Jorge de Campos Cruz.
-
-Habilitações académicas:
-
-Doutorado (PhD) em Gestão/Finanças pela London Business School (Universidade de Londres);
-
-MBA com especialização em Finanças, pela Universidade Católica Portuguesa - incluindo parte lectiva e dissertação;
-
-Licenciado em Economia pela Universidade Católica Portuguesa;
-
-Realizou o Curso Avançado de Gestão Pública do INA.
-
-Experiência profissional:
-
-É, desde 2005, vogal do conselho directivo do IAPMEI - Instituto de Apoio às Pequenas e Médias Empresas e à Inovação;
-
-Desempenha actualmente as funções de presidente da mesa da assembleia geral da APCRI - Associação Portuguesa de Capital de Risco;
-
-Foi gestor sectorial (membro da Comissão de Gestão) do Gabinete de Gestão do PRIME (Programa de Incentivos à Modernização da Economia), com responsabilidades de natureza financeira, sobre os principais sistemas de incentivos de natureza transversal e sobre os apoios aos sectores da indústria, energia, construção e transportes;
-
-Foi gestor sectorial (membro da Comissão de Gestão) do Gabinete de Gestão do POE (Programa Operacional da Economia), com responsabilidades de natureza financeira, de negociação de grandes projectos, sobre os principais sistemas de incentivos de natureza transversal e sobre os apoios aos sectores da indústria, energia, construção e transportes;
-
-Desempenhou o cargo de gestor do Programa Energia, tendo este sido o Primeiro Programa do 2.º Quadro Comunitário, a encerrar as suas actividades e a entregar o seu relatório à Comissão Europeia;
-
-Foi subdirector-geral da Direcção-Geral da Indústria (DGI);
-
-Co-responsável pela criação do research de mercados financeiros do Banco CISF (Grupo BCP) tendo desenvolvido diversos modelos para Mercados Financeiros;
-
-Esteve ainda ligado ao Semanário Económico como jornalista na área de empresas e de mercados.
-
-Cargos universitários:
-
-Professor associado - Universidade Autónoma de Lisboa;
-
-Professor convidado - Universidade Católica Portuguesa;
-
-Assistente de investigação - London Business School;
-
-Assistente universitário - London Business School;
-
-Assistente universitário - Universidade Católica Portuguesa;
-
-Assistente de investigação - Universidade Católica Portuguesa;
-
-Monitor - Universidade Católica Portuguesa.
+[…]

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,47 +88,47 @@ Declaração de rectificação n.º 3021/2009
 
 O aviso n.º 20 298/2009, publicado no Diário da República, 2.ª série, n.º 218, de 10 de Novembro de 2009, tornou públicas as listas unitárias de candidatos admitidos no âmbito do procedimento concursal comum de recrutamento para ocupação de postos de trabalho em regime de contrato de trabalho em funções públicas por tempo indeterminado para a carreira e categoria de assistente operacional (aviso n.º 13 000-F/2009, Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009). Por terem sido verificadas algumas inexactidões, procede-se à respectiva rectificação, como segue:
 
-1 - Na Escola Secundária de Coruche, onde se lê «Dionídio de Sousa» deve ler-se «Dionísio de Sousa».
+1 - Na Escola Secundária de Coruche, onde se lê «Dionídio de Sousa» deve ler-se «[nome]».
 
-2 - No Agrupamento de Agrupamento de Escolas Fernão do Pó, onde se lê:
+2 - No Agrupamento de Agrupamento de Escolas [nome], onde se lê:
 
-«Délia Maria Alexandre Garcia Grumete
+«[nome]
 
-Natércia da Conceição Poseiro Maximino Guilherme
+[nome]
 
-Patrícia Alexandra Pereira Tiago Simões
+[nome]
 
-Susana Cristina Teodoro Oliveira»
+[nome]»
 
 deve ler-se:
 
-«Délia Maria Alexandre Garcia Grumete
+«[nome]
 
-Susana Cristina Teodoro Oliveira
+[nome]
 
-Natércia da Conceição Poseiro Maximino Guilherme
+[nome]
 
-Patrícia Alexandra Pereira Tiago Simões
+[nome]
 
-Lígia Isabel Antunes Mota»
+[nome]»
 
 3 - No Agrupamento de Escolas de Vialonga, onde se lê:
 
-«Adelaide de Jesus Neves Seródio
+«[nome]
 
-Ana Isabel Dias Cecílio Rebocho
+[nome]
 
-Maria da Glória Guerreiro Caldeira Inácio
+[nome]
 
-Sandra Helena Rodrigues Ribeiro Martins Duarte»
+[nome]»
 
 deve ler-se:
 
-«Adelaide de Jesus Neves Seródio
+«[nome]
 
-Ana Isabel Dias Cecílio Rebocho
+[nome]
 
-Maria da Glória Guerreiro Caldeira Inácio»
+[nome]»
 
 26 de Novembro de 2009. - O Director Regional, José Joaquim Machado Courinha Leitão.
 

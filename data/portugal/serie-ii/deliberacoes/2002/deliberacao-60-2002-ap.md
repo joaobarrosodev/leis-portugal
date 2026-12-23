@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 60/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 14 de Novembro de 2001:
 
-Dr. Jorge Almeida Ferreira dos Reis, chefe de serviço de obstetrícia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeado director do serviço de obstetrícia para o próximo triénio, nos termos do n.º 3 do artigo 41.º do [Decreto-Lei n.º 396/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1993-674025), de 24 de Novembro, com efeitos a partir de 14 de Novembro de 2001. (Isento de visto do Tribunal de Contas.)
+Dr. [nome], chefe de serviço de obstetrícia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeado director do serviço de obstetrícia para o próximo triénio, nos termos do n.º 3 do artigo 41.º do [Decreto-Lei n.º 396/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1993-674025), de 24 de Novembro, com efeitos a partir de 14 de Novembro de 2001. (Isento de visto do Tribunal de Contas.)
 
 29 de Novembro de 2001. - O Chefe de Repartição de Pessoal, António Martins da Silva.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Delegação de poderes
 
-O Conselho de Administração da Comissão do Mercado de Valores Mobiliários deliberou, em reunião de 25 de janeiro de 2023, delegar, nos termos do artigo 44.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 2 do artigo 14.º dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, na sua redação atual, no Dr. Tiago Ferreira, Diretor do Departamento de Supervisão de Auditoria (DSA) todos os poderes necessários para a prática dos atos a seguir identificados relativos a revisores oficiais de contas, sociedades de revisores oficiais de contas, auditores e entidades de auditoria de Estados membros e de países terceiros registados em Portugal (designados coletivamente por "Auditores", para efeitos do presente instrumento):
+O Conselho de Administração da Comissão do Mercado de Valores Mobiliários deliberou, em reunião de 25 de janeiro de 2023, delegar, nos termos do artigo 44.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 2 do artigo 14.º dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, na sua redação atual, no Dr. [nome], Diretor do Departamento de Supervisão de Auditoria (DSA) todos os poderes necessários para a prática dos atos a seguir identificados relativos a revisores oficiais de contas, sociedades de revisores oficiais de contas, auditores e entidades de auditoria de Estados membros e de países terceiros registados em Portugal (designados coletivamente por "Auditores", para efeitos do presente instrumento):
 
 a) Registo de Auditores que pretendam exercer funções de interesse público nos termos do Regime Jurídico da Supervisão de Auditoria, aprovado pela [Lei n.º 148/2015](https://diariodarepublica.pt/dr/detalhe/lei/148-2015-70237676), de 9 de setembro (RJSA);
 

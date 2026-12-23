@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:761404:por
 title: Declaração de Rectificação n.º 1514/2010
 short_title: null
-summary: Rectificação do despacho de nomeação do júri de equivalência ao grau de mestre requerido pelo licenciado Paulo Assis
-  da Silva Marcos Pimentel
+summary: Rectificação do despacho de nomeação do júri de equivalência ao grau de mestre requerido pelo licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1514/2010
 
-Por ter saído com inexactidão a publicação do despacho de nomeação do júri de equivalência de habilitações estrangeiras ao grau de mestre em Neurociências Cognitivas e Neuropsicologia, especialização em Neuropsicologia, referente ao despacho n.º 11620/2010 (2.ª série), publicado no Diário da República n.º 137, de 16 de Julho de 2010, rectifica-se que onde se lê «Por despacho reitoral de 1 de Julho de 2010, da Universidade do Algarve, foram nomeados os seguintes professores para fazerem parte do júri referente ao pedido de equivalência de habilitações estrangeiras ao grau de mestre em Neurociências Cognitivas e Neuropsicologia, especialização em Gestão e Administração Educacional, requerida pelo licenciado Paulo Assis da Silva Marcos Pimentel.» deve ler-se «Por despacho reitoral de 1 de Julho de 2010, da Universidade do Algarve, foram nomeados os seguintes professores para fazerem parte do júri referente ao pedido de equivalência de habilitações estrangeiras ao grau de mestre em Neurociências Cognitivas e Neuropsicologia, especialização em Neuropsicologia, requerida pelo licenciado Paulo Assis da Silva Marcos Pimentel.».
+Por ter saído com inexactidão a publicação do despacho de nomeação do júri de equivalência de habilitações estrangeiras ao grau de mestre em Neurociências Cognitivas e Neuropsicologia, especialização em Neuropsicologia, referente ao despacho n.º 11620/2010 (2.ª série), publicado no Diário da República n.º 137, de 16 de Julho de 2010, rectifica-se que onde se lê «Por despacho reitoral de 1 de Julho de 2010, da Universidade do Algarve, foram nomeados os seguintes professores para fazerem parte do júri referente ao pedido de equivalência de habilitações estrangeiras ao grau de mestre em Neurociências Cognitivas e Neuropsicologia, especialização em Gestão e Administração Educacional, requerida pelo licenciado [nome].» deve ler-se «Por despacho reitoral de 1 de Julho de 2010, da Universidade do Algarve, foram nomeados os seguintes professores para fazerem parte do júri referente ao pedido de equivalência de habilitações estrangeiras ao grau de mestre em Neurociências Cognitivas e Neuropsicologia, especialização em Neuropsicologia, requerida pelo licenciado [nome].».
 
 22 de Julho de 2010. - A Directora dos Serviços Académicos, Maria Carlos Ferreira.
 

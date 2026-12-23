@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo - EPE, de 26 de Agosto de 2009:
 
-Maria Augusta Borralho Pacheco da Silva, Maria do Carmo Coelho Cachapim Ramalho Lampreia, Luísa Maria Palma Soares e Aida Maria de Matos Pardal - foram promovidas à categoria de Enfermeiro Especialista de Saúde Mental e Psiquiátrica do Mapa de Pessoal Residual do Ex-Hospital José Joaquim Fernandes, Beja, desta Unidade Local de Saúde do Baixo Alentejo, EPE - tendo precedido concurso interno de acesso limitado, com efeitos a partir do dia 1 de Setembro de 2009.(Não carece de fiscalização prévia do Tribunal de Contas)
+[nome], [nome], [nome] - foram promovidas à categoria de Enfermeiro Especialista de Saúde Mental e Psiquiátrica do Mapa de Pessoal Residual do Ex-Hospital [nome], Beja, desta Unidade Local de Saúde do Baixo Alentejo, EPE - tendo precedido concurso interno de acesso limitado, com efeitos a partir do dia 1 de Setembro de 2009.(Não carece de fiscalização prévia do Tribunal de Contas)
 
 3 de Setembro de 2009. - O Presidente do Conselho de Administração, Rui Sousa Santos.
 

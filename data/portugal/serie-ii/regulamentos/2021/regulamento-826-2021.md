@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -310,7 +312,7 @@ d) Bancadas que podem albergar 3000 espetadores.
 
 1.10 - Três balneários no Campo (2), compostos por sanitários, zonas de duches e vestiários coletivos, destinados a visitantes, visitados e árbitros.
 
-2 - A Piscina Municipal situa-se na Rua Pinho Manso, n.º 59, e é composta por:
+2 - A Piscina Municipal situa-se na Rua [morada], e é composta por:
 
 2.1 - Piscinas cobertas interiores com água aquecida:
 
@@ -366,7 +368,7 @@ f) Balneário para o Nadador Salvador.
 
 3.9 - Armazém zona de máquinas e produtos químicos
 
-4 - O Estádio Municipal José Santos Pinto situa-se na Rua Sítio do Pinho Gaiteiro, n.º 7, e é composto por:
+4 - O Estádio Municipal José Santos Pinto situa-se na Rua [morada], e é composto por:
 
 4.1 - Um campo de futebol relvado com 105 m x 64 m, medidas homologadas pela Federação Portuguesa de Futebol;
 

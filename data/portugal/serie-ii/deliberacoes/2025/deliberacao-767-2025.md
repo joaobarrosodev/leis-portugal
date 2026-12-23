@@ -4,8 +4,8 @@ id: pt:dre:921730256:por
 title: Deliberação n.º 767/2025
 short_title: null
 summary: Reescalonamento dos encargos plurianuais para o concurso público internacional para prestação de serviços de limpeza
-  e higienização nas instalações do campus de Lisboa do ISCTE e na residência universitária de Lisboa (Prof. José Pinto Peixoto),
-  incluindo fornecimento de consumíveis.
+  e higienização nas instalações do campus de Lisboa do ISCTE e na residência universitária de Lisboa (Prof. [nome]), incluindo
+  fornecimento de consumíveis.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 O ISCTE - Instituto Universitário de Lisboa, através do Despacho da Senhora Administradora do ISCTE, em 07 de fevereiro de 2025, autorizou a assunção e inscrição dos encargos plurianuais, considerando o preço base proposta e autorizado.
 
-Considerando que o foi adjudicado ao concorrente Fairy Cleaning Services, L.da, em 20 de maio de 2025, pelo montante global de 2.386.034,00€ (dois milhões trezentos e oitenta e seis mil e trinta e quatro euros), acrescida de IVA, calculado à taxa legal verifica-se a necessidade de se proceder ao reescalonamento dos encargos plurianuais, de forma a acompanhar a execução física do mesmo, considerando a adjudicação e a vigência do contrato.
+Considerando que o foi adjudicado ao concorrente [nome], L.da, em 20 de maio de 2025, pelo montante global de 2.386.034,00€ (dois milhões trezentos e oitenta e seis mil e trinta e quatro euros), acrescida de IVA, calculado à taxa legal verifica-se a necessidade de se proceder ao reescalonamento dos encargos plurianuais, de forma a acompanhar a execução física do mesmo, considerando a adjudicação e a vigência do contrato.
 
 Considerando que os encargos para cumprimento das obrigações contratuais são suportados por verbas inscritas e a reescalonar nas rubricas adequadas, em fonte de financiamento, ao abrigo da alínea i) do n.º 1, do artigo 30.º, dos Estatutos do ISCTE - Instituto Universitário de Lisboa, homologados pelo [Despacho Normativo n.º 20/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-2019-124609184), publicado na 2.ª série do Diário da República, n.º 174, de 11 de setembro, determina-se o seguinte:
 

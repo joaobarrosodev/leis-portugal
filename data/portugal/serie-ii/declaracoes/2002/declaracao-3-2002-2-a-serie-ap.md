@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 3/2002 (2.ª série) - AP. - Por despacho do Ministro da Saúde de 23 de Outubro de 2001:
 
-Dr. Carlos Martins Soares, assistente hospitalar de cirurgia geral - autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, e do Estatuto Nacional de Saúde, com início a 16 de Novembro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], assistente hospitalar de cirurgia geral - autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, e do Estatuto Nacional de Saúde, com início a 16 de Novembro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Novembro de 2001. - O Administrador-Delegado, José Manuel Lopes Martins.

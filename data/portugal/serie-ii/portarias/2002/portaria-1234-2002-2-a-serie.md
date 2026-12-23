@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,13 +118,13 @@ Quadro de oficiais ADMAER:
 
 Coronel:
 
-TCOR ADMAER ADCN 020580-L, Abílio Ferreira Andrade - EMFADI.
+TCOR ADMAER ADCN [número], [nome] - EMFADI.
 
-TCOR ADMAER ADCN 020581-J, Luís Manuel Pais de Oliveira - PONAMSA.
+TCOR ADMAER ADCN [número], [nome] - PONAMSA.
 
-TCOR ADMAER Q 020582-G, João Pedro Ferreira Leitão - COFA.
+TCOR ADMAER Q [número], [nome] - COFA.
 
-Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do COR ADMAER 001025-B, Fernando Louzeiro Pires, verificada em 27 de Junho de 2002.
+Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do COR ADMAER [número], [nome], verificada em 27 de Junho de 2002.
 
 Contam a antiguidade e os efeitos administrativos desde 27 de Junho de 2002.
 

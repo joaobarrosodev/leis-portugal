@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1731/2003. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 13 de Outubro de 2003:
 
-Dr.ª Cristina Maria Santos da Nova, juíza de direito, em comissão permanente de serviço, no 2.º juízo, 1.ª Secção, do Tribunal Tributário de 1.ª Instância do Porto, destacada como juíza auxiliar no Tribunal Tributário de 1.ª Instância de Coimbra - transferida, a seu pedido, para o Tribunal Tributário de 1.ª Instância de Coimbra, cessando o referido destacamento. (Prazo para a posse: cinco dias.) (Isenta de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome], juíza de direito, em comissão permanente de serviço, no 2.º juízo, 1.ª Secção, do Tribunal Tributário de 1.ª Instância do Porto, destacada como juíza auxiliar no Tribunal Tributário de 1.ª Instância de Coimbra - transferida, a seu pedido, para o Tribunal Tributário de 1.ª Instância de Coimbra, cessando o referido destacamento. (Prazo para a posse: cinco dias.) (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 30 de Outubro de 2003. - O Presidente, Manuel Fernando dos Santos Serra.

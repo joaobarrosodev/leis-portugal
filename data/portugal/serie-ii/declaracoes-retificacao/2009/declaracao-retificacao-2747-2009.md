@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2747/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 147, de 31 de Julho de 2009, o despacho n.º 17722/2009, rectifica-se que onde se lê «período experimental de 3 anos com efeitos a partir de 01.09.2009 a 31.08.2012,» deve ler-se «com período experimental de três anos em comissão de serviço, com efeitos a partir de 1 de Setembro de 2009 a 31 de Agosto de 2012» precedido de concurso, com Maria Manuela Migueis Nunes Duarte Rosa, na categoria de professora-adjunta, para a Escola Superior de Educação de Lisboa do Instituto Politécnico de Lisboa, auferindo o vencimento correspondente ao índice 185, escalão 1, de acordo com o sistema remuneratório em vigor.
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 147, de 31 de Julho de 2009, o despacho n.º 17722/2009, rectifica-se que onde se lê «período experimental de 3 anos com efeitos a partir de 01.09.2009 a 31.08.2012,» deve ler-se «com período experimental de três anos em comissão de serviço, com efeitos a partir de 1 de Setembro de 2009 a 31 de Agosto de 2012» precedido de concurso, com [nome], na categoria de professora-adjunta, para a Escola Superior de Educação de Lisboa do Instituto Politécnico de Lisboa, auferindo o vencimento correspondente ao índice 185, escalão 1, de acordo com o sistema remuneratório em vigor.
 
 20 de Outubro de 2009. - O Administrador, António José Carvalho Marques.
 

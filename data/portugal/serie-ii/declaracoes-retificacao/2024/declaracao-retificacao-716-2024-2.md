@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de Retificação n.º 716/2024/2
 
-Retifica a [Deliberação n.º 897/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/897-2024-871917098), de 15 julho, que nomeia, em regime de substituição, Nuno José de Campos Nogueira Cortez no cargo de chefe de divisão de Gestão Financeira
+Retifica a [Deliberação n.º 897/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/897-2024-871917098), de 15 julho, que nomeia, em regime de substituição, [nome] no cargo de chefe de divisão de Gestão Financeira
 
 Ao abrigo do disposto nos n.os 2 a 4 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo Despacho Normativo 16/2022, de 30 de dezembro, declara-se que a [Deliberação n.º 897/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/897-2024-871917098), publicada no Diário da República, 2.ª série, n.º 135, de 15 de julho de 2024, saiu com a seguinte inexatidão, que, mediante declaração da entidade emitente, assim se retifica:
 
@@ -104,11 +106,11 @@ deve ler-se:
 
 No conteúdo da deliberação, onde se lê:
 
-"1 - Nomear em regime de substituição Nuno José de Campos Nogueira Cortez, no cargo de Chefe de Divisão de Gestão Financeira."
+"1 - Nomear em regime de substituição [nome], no cargo de Chefe de Divisão de Gestão Financeira."
 
 deve ler-se:
 
-"1 - Nomear em regime de substituição Nuno José de Campos Nogueira Cortez no cargo de chefe de divisão de Gestão Financeira e Contratação Pública."
+"1 - Nomear em regime de substituição [nome] no cargo de chefe de divisão de Gestão Financeira e Contratação Pública."
 
 Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/445-2024-859718352), de 9 de abril, publicada no Diário da República, 2.ª série, n.º 70.
 

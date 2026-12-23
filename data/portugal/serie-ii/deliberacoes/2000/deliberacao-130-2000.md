@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 130/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 18 de Janeiro de 2000:
 
-Joaquina Maria Ameixa Rita Montinhos, Maria José Graça Álvaro, Maria da Graça Chicharo Duarte Baltazar Mendes Pinto, Maria de Lourdes Oliveira Marques Pessoa e Maria Luísa Gonçalves Lopes - nomeadas, após estágio, técnicas superiores de 2.ª classe de serviço social do quadro do Centro Regional de Segurança Social do Alentejo. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome] - nomeadas, após estágio, técnicas superiores de 2.ª classe de serviço social do quadro do Centro Regional de Segurança Social do Alentejo. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 26 de Janeiro de 2000. - O Vogal do Conselho Directivo, Carlos Barbas.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -151,7 +153,7 @@ J) Equipa do Ano (restantes modalidades);
 
 K) Freguesia do Ano;
 
-L) "Fair-Play-João Taipa" - Homenagem Município de Paços de Ferreira.
+L) "[nome]" - Homenagem Município de Paços de Ferreira.
 
 ###### Artigo 4.º — Definição ou caracterização da categoria dos prémios
 
@@ -169,19 +171,19 @@ E) Equipa do Ano - a atribuir à equipa que no ano anterior tenha tido um desemp
 
 F) Freguesia do Ano - a atribuir à freguesia vencedora dos Jogos Inter Freguesias;
 
-G) "Fair-Play-João Taipa" - Homenagem Município de Paços de Ferreira - a atribuir a pessoa individual pela sua ação em prol do desporto no concelho.
+G) "[nome]" - Homenagem Município de Paços de Ferreira - a atribuir a pessoa individual pela sua ação em prol do desporto no concelho.
 
 ###### Artigo 5.º — Competência e composição dos júris
 
-1 - A designação dos vencedores das categorias, com exceção das categorias "freguesia do ano" e "fair-play-João Taipa - homenagem município de Paços de Ferreira", é da competência de um júri.
+1 - A designação dos vencedores das categorias, com exceção das categorias "freguesia do ano" e "fair-play-[nome] - homenagem município de Paços de Ferreira", é da competência de um júri.
 
 2 - A designação do vencedor da categoria "freguesia do ano" é da competência dos Serviços de Desporto da Câmara Municipal de Paços de Ferreira.
 
-3 - A designação do vencedor da categoria "fair-play-João Taipa - homenagem município de Paços de Ferreira" é da competência de um júri.
+3 - A designação do vencedor da categoria "fair-play-[nome] - homenagem município de Paços de Ferreira" é da competência de um júri.
 
 4 - O júri previsto no n.º 1 terá a seguinte composição: o detentor do pelouro do Desporto, que presidirá com voto de qualidade; um técnico dos Serviços de Desporto da Câmara Municipal de Paços de Ferreira, elementos da Comissão de Acompanhamento e jornalistas de órgãos de comunicação social, preferencialmente ligados à área desportiva, designados pela Câmara Municipal, mediante proposta do detentor do pelouro do Desporto.
 
-5 - O júri previsto no n.º 3 terá a seguinte composição: Presidente da Câmara Municipal de Paços de Ferreira, que presidirá com voto de qualidade, Presidente da Assembleia Municipal de Paços de Ferreira, Presidente da Junta de Freguesia de Freamunde, pessoa a designar pelo cônjuge ou, na sua falta, pelo descendente em linha reta sobrevivo mais velho de João Correia Gomes Taipa, um jornalista desportivo nacional e uma personalidade ligada ao desporto de relevo nacional, designados pela Câmara Municipal mediante proposta do detentor do pelouro do Desporto, bem como pelos recém-galardoados na Gala ou seus representantes, caso não estejam presentes ao ato, sendo que, no caso do galardão "equipa do ano", será representada por elemento a designar pela equipa.
+5 - O júri previsto no n.º 3 terá a seguinte composição: Presidente da Câmara Municipal de Paços de Ferreira, que presidirá com voto de qualidade, Presidente da Assembleia Municipal de Paços de Ferreira, Presidente da Junta de Freguesia de Freamunde, pessoa a designar pelo cônjuge ou, na sua falta, pelo descendente em linha reta sobrevivo mais velho de [nome], um jornalista desportivo nacional e uma personalidade ligada ao desporto de relevo nacional, designados pela Câmara Municipal mediante proposta do detentor do pelouro do Desporto, bem como pelos recém-galardoados na Gala ou seus representantes, caso não estejam presentes ao ato, sendo que, no caso do galardão "equipa do ano", será representada por elemento a designar pela equipa.
 
 6 - O voto de qualidade dos Presidentes de Júri apenas ocorrerá em caso de empate na votação.
 
@@ -197,11 +199,11 @@ G) "Fair-Play-João Taipa" - Homenagem Município de Paços de Ferreira - a atri
 
 5 - No boletim constará um campo para que o membro do Júri escreva um código pessoal à sua escolha com 2 (dois) números e 2 (duas) letras, tornando-o reconhecido pelo próprio, mas anónimo para outros.
 
-6 - Até ao dia 30 de junho de cada ano, o detentor do pelouro do Desporto apurará os votos atribuídos por cada membro, publicitando pela comunicação social os dois mais votados em cada categoria por ordem alfabética, sendo que na categoria "fair-play-João Taipa - homenagem município de Paços de Ferreira" serão cinco, que serão por via própria pessoalmente informados.
+6 - Até ao dia 30 de junho de cada ano, o detentor do pelouro do Desporto apurará os votos atribuídos por cada membro, publicitando pela comunicação social os dois mais votados em cada categoria por ordem alfabética, sendo que na categoria "fair-play-[nome] - homenagem município de Paços de Ferreira" serão cinco, que serão por via própria pessoalmente informados.
 
 7 - A proclamação do vencedor do prémio em cada categoria será revelada no dia e durante a cerimónia da "Gala do Desporto do Município de Paços de Ferreira"
 
-8 - A proclamação do vencedor do prémio na categoria "fair-play-João Taipa - homenagem do município de Paços de Ferreira" realizar-se-á após o apuramento da votação do Júri previsto n.º 5 do artigo anterior, que se efetuará "in loco" mediante a entrega de cada membro de boletim de voto, onde constará por ordem alfabética os indigitados elegíveis, em urna.
+8 - A proclamação do vencedor do prémio na categoria "fair-play-[nome] - homenagem do município de Paços de Ferreira" realizar-se-á após o apuramento da votação do Júri previsto n.º 5 do artigo anterior, que se efetuará "in loco" mediante a entrega de cada membro de boletim de voto, onde constará por ordem alfabética os indigitados elegíveis, em urna.
 
 9 - Por razões ponderosas poderão ser tornados públicos os boletins de voto dos membros do júri previsto no n.º 1 do artigo anterior.
 

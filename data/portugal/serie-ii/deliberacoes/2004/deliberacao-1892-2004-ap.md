@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1892/2004 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 7 de Julho de 2004:
 
-Américo Mário Santos Macedo, técnico especialista de 1.ª classe de radiologia - designado para o exercício de funções de coordenação, por quatro anos, com efeitos a 22 de Dezembro de 2003, nos termos do artigo 11.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico especialista de 1.ª classe de radiologia - designado para o exercício de funções de coordenação, por quatro anos, com efeitos a 22 de Dezembro de 2003, nos termos do artigo 11.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 6 de Setembro de 2004. - O Chefe de Repartição, por competência subdelegada, Domingos Moreira Lopes.

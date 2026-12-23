@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,15 +100,15 @@ deve ler-se:
 
 Onde se lê:
 
-«1.º Joana Filipa Bolinhas Gonçalves - 16,672 Valores
+«1.º [nome] - 16,672 Valores
 
-2.º João Ferreira de Melo Santos Oliveira - 15,782 Valores»
+2.º [nome] - 15,782 Valores»
 
 deve ler-se:
 
-«1.º Joana Filipa Bolinhas Gonçalves - 16,802 Valores
+«1.º [nome] - 16,802 Valores
 
-2.º João Ferreira de Melo Santos Oliveira - 16,054 Valores»
+2.º [nome] - 16,054 Valores»
 
 9 de junho de 2025. - O Diretor dos Recursos Humanos, Fernando José Andrade Ferreira de Almeida.
 

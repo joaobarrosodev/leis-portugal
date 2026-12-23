@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Considerando o disposto nos artigos 35.º a 41.º do Código de Procedimento Adm
 
 1 - Proceder à distribuição, pelos respetivos membros, dos vários pelouros de gestão das áreas de atuação do Instituto, nos seguintes termos:
 
-1.1 - Ao presidente do conselho diretivo, licenciado Fernando José Oliveira Silva, fica atribuída a responsabilidade de supervisão das áreas/projetos não atribuídas aos restantes membros do conselho diretivo, nomeadamente:
+1.1 - Ao presidente do conselho diretivo, licenciado [nome], fica atribuída a responsabilidade de supervisão das áreas/projetos não atribuídas aos restantes membros do conselho diretivo, nomeadamente:
 
 a) Acompanhamento da execução do «Compromisso para a Competitividade Sustentável do Setor da Construção e do Imobiliário», celebrado entre o Governo Português e a Confederação portuguesa da Construção e do imobiliário, a 8 de março de 2013;
 
@@ -132,7 +134,7 @@ d) Área de estudos, análises de mercado e iniciativas estratégicas;
 
 e) Área de comunicação e representação nacional e internacional.
 
-1.2 - Ao vogal do conselho diretivo, licenciado João Santiago Leão Ponce Dentinho, fica atribuída a responsabilidade de supervisão das seguintes áreas/projetos:
+1.2 - Ao vogal do conselho diretivo, licenciado [nome], fica atribuída a responsabilidade de supervisão das seguintes áreas/projetos:
 
 a) Área de qualificação e licenciamento de empresas do setor da construção e do imobiliário, incluindo as competências previstas na alínea a) do n.º 2 do artigo 5.º do [Decreto-Lei n.º 158/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2012-179504), de 23 de julho, de decisão da atribuição, manutenção, alteração ou cancelamento dos títulos habilitantes para o exercício das atividades reguladas pelo InCI, IP, bem como o reconhecimento das habilitações detidas por empresas estabelecidas noutros Estados membros do espaço económico europeu;
 
@@ -144,7 +146,7 @@ d) Área de sancionamento, incluindo as competências previstas na alínea c) do
 
 e) Área de tratamento de queixas e análise de reclamações.
 
-1.3 - Ao vogal do conselho diretivo, licenciado António Albino Pires de Andrade, fica atribuída a responsabilidade de supervisão das seguintes áreas/projetos:
+1.3 - Ao vogal do conselho diretivo, licenciado [nome], fica atribuída a responsabilidade de supervisão das seguintes áreas/projetos:
 
 a) Área administrativa, excluindo a gestão dos recursos humanos;
 
@@ -160,15 +162,15 @@ d) Área de prevenção e combate ao branqueamento de capitais no âmbito das at
 
 a) Delegar em cada um dos seus membros as competências para autorizar despesa com aquisição de bens, serviços e empreitadas, relacionadas com as respetivas áreas de supervisão, até ao montante de (euro)5.000.
 
-b) Delegar no presidente do conselho diretivo, licenciado Fernando José Oliveira Silva, as competências para autorizar pagamentos cuja despesa tenha sido previamente autorizada, as quais, na ausência daquele, se consideram delegadas em qualquer um dos restantes membros do conselho diretivo.
+b) Delegar no presidente do conselho diretivo, licenciado [nome], as competências para autorizar pagamentos cuja despesa tenha sido previamente autorizada, as quais, na ausência daquele, se consideram delegadas em qualquer um dos restantes membros do conselho diretivo.
 
 4 - Em matéria de faltas, ausências e impedimentos dos membros do conselho diretivo observar-se-á o seguinte:
 
-a) O presidente do conselho diretivo, licenciado Fernando José Oliveira Silva, será substituído nas suas faltas, ausências e impedimentos, pelo vogal, licenciado João Santiago Leão Ponce Dentinho e, na ausência deste, pelo vogal, licenciado António Albino Pires de Andrade;
+a) O presidente do conselho diretivo, licenciado [nome], será substituído nas suas faltas, ausências e impedimentos, pelo vogal, licenciado [nome] e, na ausência deste, pelo vogal, licenciado [nome];
 
-b) O vogal do conselho diretivo, licenciado João Santiago Leão Ponce Dentinho, será substituído nas suas faltas, ausências e impedimentos, pelo presidente do conselho diretivo, licenciado Fernando José Oliveira Silva, e na ausência deste, pelo vogal, licenciado António Albino Pires de Andrade;
+b) O vogal do conselho diretivo, licenciado [nome], será substituído nas suas faltas, ausências e impedimentos, pelo presidente do conselho diretivo, licenciado [nome], e na ausência deste, pelo vogal, licenciado [nome];
 
-c) O vogal do conselho diretivo, licenciado António Albino Pires de Andrade, será substituído nas suas faltas, ausências e impedimentos, pelo vogal, licenciado João Santiago Leão Ponce Dentinho, e na ausência deste, pelo presidente do conselho diretivo, licenciado Fernando José Oliveira Silva.
+c) O vogal do conselho diretivo, licenciado [nome], será substituído nas suas faltas, ausências e impedimentos, pelo vogal, licenciado [nome], e na ausência deste, pelo presidente do conselho diretivo, licenciado [nome].
 
 5 - A presente deliberação produz efeitos a partir de 25 de setembro de 2013.
 

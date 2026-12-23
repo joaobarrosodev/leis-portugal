@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Por ter sido publicado com inexatidão o [Aviso n.º 26301/2025/2](https://diari
 
 1) No sumário, onde se lê «Abertura de procedimento concursal para o cargo de diretor de chefe de divisão, da Divisão de Cobrança II da Direção de Serviços de Cobrança e de Gestão de Fluxos Financeiros.» deve ler-se «Abertura de procedimento concursal para o cargo de chefe de divisão, da Divisão de Cobrança II da Direção de Serviços de Cobrança e de Gestão de Fluxos Financeiros.»;
 
-2) Na data de assinatura da diretora de serviços, Maria João Rocha, onde se lê «13 de novembro de 2025. - A Diretora de Serviços, Maria João Rocha.» deve ler-se «13 de outubro de 2025. - A Diretora de Serviços, Maria João Rocha.».
+2) Na data de assinatura da diretora de serviços, [nome], onde se lê «13 de novembro de 2025. - A Diretora de Serviços, Maria João Rocha.» deve ler-se «13 de outubro de 2025. - A Diretora de Serviços, Maria João Rocha.».
 
 22 de outubro de 2025. - A Diretora de Serviços, Maria João Rocha.
 

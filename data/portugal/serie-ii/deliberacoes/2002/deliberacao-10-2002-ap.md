@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ Deliberação n.º 10/2002 - AP. - Por deliberação do conselho de administraç
 
 Autorizada a atribuição do regime de horário acrescido, de quarenta e duas horas semanais, pelo período de um ano, às enfermeiras a seguir indicadas da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Barão de Moncorvo:
 
-Ângela de Jesus Pereira, enfermeira graduada - início em 5 de Novembro de 2001.
+[nome], enfermeira graduada - início em 5 de Novembro de 2001.
 
-Brilhantina Assunção Rodrigues Valgôde Alves Poças, enfermeira graduada - início em 12 de Novembro de 2001.
+[nome], enfermeira graduada - início em 12 de Novembro de 2001.
 
-Cristina Maria da Silva Azevedo, enfermeira graduada - início em 12 de Novembro de 2001.
+[nome], enfermeira graduada - início em 12 de Novembro de 2001.
 
-Cerinêa Augusta Gomes Esteves Pereira Gonçalves, enfermeira graduada - início em 5 de Novembro de 2001.
+[nome], enfermeira graduada - início em 5 de Novembro de 2001.
 
-Maria Teresa Perestrelo Vasconcelos Blom Carneiro Leão, enfermeira graduada - início em 12 de Novembro de 2001.
+[nome], enfermeira graduada - início em 12 de Novembro de 2001.
 
-Maria de Fátima Costa Mota Machado Vaz, enfermeira-chefe - início em 5 de Novembro de 2001.
+[nome], enfermeira-chefe - início em 5 de Novembro de 2001.
 
-Maria Ludovina Seixas Barreira da Silva, enfermeira especialista - início em 12 de Novembro de 2001.
+[nome], enfermeira especialista - início em 12 de Novembro de 2001.
 
 22 de Novembro de 2001. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

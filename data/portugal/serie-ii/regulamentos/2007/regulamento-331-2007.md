@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1883771:por
 title: Regulamento n.º 331/2007
 short_title: null
-summary: Plano de Pormenor do NDT da Boavista
+summary: Plano de Pormenor do NDT [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,17 +112,17 @@ Plano de Pormenor do Núcleo de Desenvolvimento Turístico da Boavista
 
 Sob proposta da Câmara Municipal, a Assembleia Municipal de Tavira aprovou, em 19 de Dezembro de 2005, o Plano de Pormenor (PP) do Núcleo de Desenvolvimento Turístico (NDT) da Boavista.
 
-Na elaboração do PP do NDT da Boavista, que teve início na vigência do [Decreto-Lei n.º 69/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-1990-332412), de 2 de Março, foram cumpridas todas as formalidades legais, designadamente quanto à emissão de pareceres e à discussão pública, a qual decorreu já ao abrigo do disposto no artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407) de 10 de Dezembro, no período compreendido entre 7 de Março e 7 de Abril de 2005.
+Na elaboração do [nome], que teve início na vigência do [Decreto-Lei n.º 69/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-1990-332412), de 2 de Março, foram cumpridas todas as formalidades legais, designadamente quanto à emissão de pareceres e à discussão pública, a qual decorreu já ao abrigo do disposto no artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407) de 10 de Dezembro, no período compreendido entre 7 de Março e 7 de Abril de 2005.
 
-Na área de intervenção do PP do NDT da Boavista encontra-se em vigor o Plano Director Municipal (PDM) de Tavira, ratificado pela [Resolução do Conselho de Ministros n.º 97/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-1997-365356), de 19 de Junho e o Plano Regional de Ordenamento do Território do Algarve (PROTAL), aprovado pela Resolução de Conselho de Ministros n.º 102/2007, de 3 de Agosto de 2007.
+Na área de intervenção do [nome] encontra-se em vigor o Plano Director Municipal (PDM) de Tavira, ratificado pela [Resolução do Conselho de Ministros n.º 97/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-1997-365356), de 19 de Junho e o Plano Regional de Ordenamento do Território do Algarve (PROTAL), aprovado pela Resolução de Conselho de Ministros n.º 102/2007, de 3 de Agosto de 2007.
 
 As AAT's constituem uma disponibilidade de espaço em ordem à futura delimitação e implementação dos NDT's, nas condições expostas no artigo 25.º do Regulamento do PDM de Tavira.
 
-O PP do NDT da Boavista incide sobre uma área de 28,70 ha abrangendo solos classificados de "Áreas de Protecção aos Sistemas Aquíferos" e "Áreas Agrícolas Preferenciais", inseridos na Área de Aptidão Turística n.º 5 (AAT 5) - Santo Estêvão, sendo esta uma das cinco áreas constantes no PDM de Tavira vocacionada para fins turísticos. À AAT 5 o PDM de Tavira atribui uma capacidade de 1000 camas, de acordo com o artigo 24.º do respectivo Regulamento.
+O [nome] incide sobre uma área de 28,70 ha abrangendo solos classificados de "Áreas de Protecção aos Sistemas Aquíferos" e "Áreas Agrícolas Preferenciais", inseridos na Área de Aptidão Turística n.º 5 (AAT 5) - Santo Estêvão, sendo esta uma das cinco áreas constantes no PDM de Tavira vocacionada para fins turísticos. À AAT 5 o PDM de Tavira atribui uma capacidade de 1000 camas, de acordo com o artigo 24.º do respectivo Regulamento.
 
 Em 1998 foi elaborado o "Estudo de Aptidão da AAT 5 do PDM de Tavira para localização dos NDT's", tendo a Câmara Municipal deliberado atribuir ao NDT da Boavista a dotação de 200 camas.
 
-O PP do NDT da Boavista apresenta conformidade com todos os Instrumentos de Gestão Territorial em vigor à data da sua aprovação, excepto com o PDM de Tavira, uma vez que com o presente PP são reclassificados como espaços urbanizáveis, nos termos do n.º 8 do artigo 25.º do Regulamento do PDM, solos integrados em "Espaços Florestais de Uso Condicionado" e em " Espaços Agrícolas", inseridos em simultâneo na AAT 5. Segundo o n.º 9 desse mesmo artigo, as regras urbanísticas para as áreas afectas a fins urbanísticos são as definidas para as zonas de ocupação turística, concretamente as constantes do n.º 5, do artigo 21.º do Regulamento do PDM.
+O [nome] apresenta conformidade com todos os Instrumentos de Gestão Territorial em vigor à data da sua aprovação, excepto com o PDM de Tavira, uma vez que com o presente PP são reclassificados como espaços urbanizáveis, nos termos do n.º 8 do artigo 25.º do Regulamento do PDM, solos integrados em "Espaços Florestais de Uso Condicionado" e em " Espaços Agrícolas", inseridos em simultâneo na AAT 5. Segundo o n.º 9 desse mesmo artigo, as regras urbanísticas para as áreas afectas a fins urbanísticos são as definidas para as zonas de ocupação turística, concretamente as constantes do n.º 5, do artigo 21.º do Regulamento do PDM.
 
 A Comissão Regional da Reserva Agrícola do Algarve (CRRA), através da Acta n.º 289/2002 de 7 de Maio de 2002, aprovou a Carta da Reserva Agrícola relativa ao Plano em causa.
 
@@ -138,7 +140,7 @@ Regulamento do Plano de Pormenor do Núcleo de Desenvolvimento Turístico da Boa
 
 O presente regulamento integra o Plano de Pormenor do Núcleo de Desenvolvimento Turístico da Boavista, Tavira, adiante designado por PPNDT da Boavista.
 
-A área de intervenção a que se aplica o presente regulamento é a propriedade da Boavista que se localiza na freguesia de Stª Catarina da Fonte do Bispo, no concelho de Tavira, entre a Estrada Nacional 270 e a via longitudinal do Algarve, confronta a Norte com Côco, a Nascente com António Pedro Peleja, a Sul com a Ribeira de Lagoa e a Poente com Fernanda F. Falcão Sequeira, está incluída no perímetro da AAT5 de Santo Estêvão, definida na Planta de Ordenamento do PDM do concelho de Tavira e abrange uma superfície de 287.048,00m2.
+A área de intervenção a que se aplica o presente regulamento é a propriedade da Boavista que se localiza na freguesia de Stª [nome], no concelho de Tavira, entre a Estrada [morada] e a via longitudinal do Algarve, confronta a Norte com Côco, a Nascente com [nome], a Sul com a Ribeira de Lagoa e a Poente com [nome], está incluída no perímetro da AAT5 de Santo Estêvão, definida na Planta de Ordenamento do PDM do concelho de Tavira e abrange uma superfície de 287.048,00m2.
 
 Todos os elementos integrantes do PPNDT da Boavista ficam arquivados na Direcção-Geral do Ordenamento do Território e Desenvolvimento Urbano e na Câmara Municipal de Tavira.
 

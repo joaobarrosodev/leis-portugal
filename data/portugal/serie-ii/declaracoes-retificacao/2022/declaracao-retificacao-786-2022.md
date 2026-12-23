@@ -4,7 +4,7 @@ id: pt:dre:200994637:por
 title: Declaração de Retificação n.º 786/2022
 short_title: null
 summary: Retifica o Despacho n.º 10757/2022, publicado no Diário da República, 2.ª série, n.º 171, de 5 de setembro de 2022,
-  relativo à contratação da Prof.ª Doutora Ana Guerra Martins
+  relativo à contratação da Prof.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ Declara-se que o [Despacho n.º 10757/2022](https://diariodarepublica.pt/dr/deta
 
 Assim, no sumário do despacho, onde se lê:
 
-«Sumário: Contratação na categoria de professor associado da Prof.ª Doutora Ana Guerra Martins.»
+«Sumário: Contratação na categoria de professor associado da Prof.ª [nome].»
 
 deve ler-se:
 
-«Sumário: Contratação na categoria de professor catedrático da Prof.ª Doutora Ana Guerra Martins.»
+«Sumário: Contratação na categoria de professor catedrático da Prof.ª [nome].»
 
 6 de setembro de 2022. - A Diretora Executiva, Dr.ª Cândida Machado.
 

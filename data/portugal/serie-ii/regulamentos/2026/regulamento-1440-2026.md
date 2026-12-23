@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ O enquadramento jurídico do voluntariado encontra-se consagrado na [Lei n.º 71
 
 No plano das políticas públicas nacionais, o voluntariado assume especial relevância no âmbito do Plano Nacional para a Juventude 2022-2025, aprovado pela [Resolução do Conselho de Ministros n.º 77/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/77-2022-200907658), de 13 de setembro, que valoriza a participação cívica, o envolvimento comunitário, a aprendizagem não formal e o desenvolvimento de competências pessoais, sociais e cívicas dos jovens, defendendo abordagens territorializadas e participadas.
 
-Paralelamente, a Estratégia Nacional de Educação para a Cidadania e o Perfil dos Alunos à Saída da Escolaridade Obrigatória reconhecem a importância de experiências educativas desenvolvidas em contextos formais, não formais e informais, valorizando a participação ativa, a responsabilidade social, a autonomia, o pensamento crítico e o compromisso com a comunidade, enquadrando o voluntariado como espaço privilegiado de educação para a cidadania.
+Paralelamente, a Estratégia Nacional de Educação para a Cidadania e o Perfil dos Alunos à [nome] reconhecem a importância de experiências educativas desenvolvidas em contextos formais, não formais e informais, valorizando a participação ativa, a responsabilidade social, a autonomia, o pensamento crítico e o compromisso com a comunidade, enquadrando o voluntariado como espaço privilegiado de educação para a cidadania.
 
 Reconhecendo o potencial transformador da juventude e valorizando a participação cívica desde idades precoces, o Município de Marco de Canaveses inspira-se na iniciativa “Quero Ser Voluntário!”, desenvolvida pelos alunos da Escola Básica 2, 3 Cármen Miranda, no âmbito da Assembleia Municipal Jovem 2025, enquanto exemplo concreto de envolvimento ativo dos jovens na identificação de necessidades locais e na construção de soluções comunitárias.
 

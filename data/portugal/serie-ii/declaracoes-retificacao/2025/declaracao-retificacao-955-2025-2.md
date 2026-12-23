@@ -4,7 +4,7 @@ id: pt:dre:940847877:por
 title: Declaração de Retificação n.º 955/2025/2
 short_title: null
 summary: Retifica o Aviso n.º 16689/2025/2, publicado no Diário da República, 2.ª série, n.º 128, de 7 de julho de 2025, relativo
-  à designação em comissão de serviço da professora Ana Raquel Mendes de Magalhães.
+  à designação em comissão de serviço da professora [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,17 +89,17 @@ validation:
 
 # Declaração de Retificação n.º 955/2025/2
 
-Retifica o [Aviso n.º 16689/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/16689-2025-923837155), publicado no Diário da República, 2.ª série, n.º 128, de 7 de julho de 2025, relativo à designação em comissão de serviço da professora Ana Raquel Mendes de Magalhães
+Retifica o [Aviso n.º 16689/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/16689-2025-923837155), publicado no Diário da República, 2.ª série, n.º 128, de 7 de julho de 2025, relativo à designação em comissão de serviço da professora [nome]
 
 Para os devidos efeitos se declara que o [Aviso n.º 16689/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/16689-2025-923837155), publicado no Diário da República, 2.ª série, n.º 128, de 7 de julho de 2025 saiu com inexatidão, que assim se retifica:
 
 Onde se lê:
 
-«Designação, em comissão de serviço, da leitora Ana Raquel Mendes de Magalhães, na 6.ª manifestação de preferências, pelo período de dois anos.»
+«Designação, em comissão de serviço, da leitora [nome], na 6.ª manifestação de preferências, pelo período de dois anos.»
 
 deve ler-se:
 
-«Designação, em comissão de serviço, da professora Ana Raquel Mendes de Magalhães, na 6.ª manifestação de preferências, pelo período de dois anos.»
+«Designação, em comissão de serviço, da professora [nome], na 6.ª manifestação de preferências, pelo período de dois anos.»
 
 13 de outubro de 2025. - A Presidente do Conselho Diretivo, Florbela Paraíba.
 

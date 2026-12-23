@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,12 +94,12 @@ validation:
 
 Declaração n.º 32/2001 (2.ª série). - Tendo presente o disposto no n.º 6 do artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto, com a redacção dada pela [Lei n.º 1/2001](https://diariodarepublica.pt/dr/detalhe/lei/1-2001-235309), de 4 de Janeiro, declara-se que passaram à situação de juízes além do quadro, em comissão de serviço sem prazo, os seguintes juízes auxiliares do Tribunal de Contas que se encontravam em funções em 31 de Dezembro de 2000:
 
-Juiz conselheiro auxiliar Carlos Alberto Lourenço Morais Antunes.
+Juiz conselheiro auxiliar [nome].
 
-Juiz conselheiro auxiliar António José Avérous Mira Crespo.
+Juiz conselheiro auxiliar [nome].
 
-Juiz conselheiro auxiliar José Luís da Silva Teixeira.
+Juiz conselheiro auxiliar [nome].
 
-Juiz conselheiro auxiliar Lídio José Leite Pinheiro de Magalhães.
+Juiz conselheiro auxiliar [nome].
 
 17 de Janeiro de 2001. - O Conselheiro Presidente, Alfredo José de Sousa.

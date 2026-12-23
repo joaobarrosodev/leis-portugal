@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 7295/2026](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/7295-2026-1130568139), no Diário da República, 2.ª série, n.º 110, de 9 de junho de 2026, retifica-se que onde se lê:
 
-«[...] foram nomeados o Professor Adjunto Sérgio Coelho Henriques e a Professora Adjunta convidada Maria Inês Ferreira Pires de Andrade, como Subdiretores da Escola Superior de Música de Lisboa, do Instituto Politécnico de Lisboa, com efeitos a 25 de março de 2026.»
+«[...] foram nomeados o Professor Adjunto [nome] e a Professora Adjunta convidada [nome], como Subdiretores da Escola Superior de Música de Lisboa, do Instituto Politécnico de Lisboa, com efeitos a 25 de março de 2026.»
 
 deve ler-se:
 
-«[...] foram nomeados, como Subdiretores da Escola Superior de Música de Lisboa, do Instituto Politécnico de Lisboa, a Professora Adjunta convidada Maria Inês Ferreira Pires de Andrade, com efeitos a 5 de março de 2026, e o Professor Adjunto Sérgio Coelho Henriques, com efeitos a 6 de março de 2026.»
+«[...] foram nomeados, como Subdiretores da Escola Superior de Música de Lisboa, do Instituto Politécnico de Lisboa, a Professora Adjunta convidada [nome], com efeitos a 5 de março de 2026, e o Professor Adjunto [nome], com efeitos a 6 de março de 2026.»
 
 15 de setembro de 2026. - O Diretor da Escola Superior de Música, Prof. Doutor Carlos Fernando da Silva Marecos.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -432,7 +434,7 @@ b) Dar destino adequado aos resíduos industriais, resíduos hospitalares ou out
 
 2 - A recolha selectiva dos resíduos no Município é da responsabilidade da empresa intermunicipal GESAMB, Gestão Ambiental e de Resíduos, EIM.
 
-3 - Tratando-se de grandes quantidades de material passíveis de reciclagem, devem os produtores dirigir-se directamente aos locais de deposição que possam vir a existir para o efeito no Município, às Estações de transferência ou ao Aterro Intermunicipal de Évora, ou aos ecocentros (Borba e Reguengos de Monsaraz).
+3 - Tratando-se de grandes quantidades de material passíveis de reciclagem, devem os produtores dirigir-se directamente aos locais de deposição que possam vir a existir para o efeito no Município, às Estações de transferência ou ao Aterro Intermunicipal de Évora, ou aos ecocentros ([nome]).
 
 #### Secção III — Remoção de Resíduos Verdes Urbanos
 
@@ -456,7 +458,7 @@ b) Dar destino adequado aos resíduos industriais, resíduos hospitalares ou out
 
 1 - É proibido colocar nas vias e outros espaços públicos, monstros sem previamente o requerer à Câmara Municipal e obter confirmação desta de que é possível realizar a sua remoção.
 
-2 - O detentor de monstros deve assegurar o seu transporte, nas devidas condições de segurança, ao Ecocentro mais próximo (Borba - Zona Industrial Alto dos Bacêlos; Reguengos de Monsaraz - Estrada Nacional 256) sempre que exceda os 1100 l por produtor.
+2 - O detentor de monstros deve assegurar o seu transporte, nas devidas condições de segurança, ao Ecocentro mais próximo (Borba - Zona Industrial Alto dos Bacêlos; Reguengos de Monsaraz - Estrada [morada]) sempre que exceda os 1100 l por produtor.
 
 3 - Caso o detentor de monstros não possua os meios necessários para o cumprimento do número anterior, deve requerer à Câmara Municipal a execução do serviço de remoção. A recolha especial é gratuita desde que o requerente tenha contrato de serviços de tarifa de resíduos, e não exceda os 1100 l.
 

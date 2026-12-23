@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Por ter saído com inexatidão o Despacho n.º 7887/2024, publicado no Diário da República, 2.ª série, n.º 137, de 17 de julho de 2024, retifica-se que onde se lê:
 
-"A Diretora da Escola Profissional de Desenvolvimento Rural de Alter do Chão, Maria Helena Lopes Sousa Sancho."
+"A Diretora da Escola Profissional de Desenvolvimento Rural de Alter do Chão, [nome]."
 
 deve ler-se:
 
-"A Diretora da Escola Profissional de Desenvolvimento Rural de Alter do Chão, Vera Cristina Batista Rodrigues Tita."
+"A Diretora da Escola Profissional de Desenvolvimento Rural de Alter do Chão, [nome]."
 
 30 de julho de 2024. - A Diretora, Vera Cristina Batista Rodrigues Tita.
 

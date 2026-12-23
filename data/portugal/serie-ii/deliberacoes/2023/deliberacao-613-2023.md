@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Considerando os Estatutos da Fundação Universidade do Minho, em anexo ao [Decr
 
 Considerando os Estatutos dos Serviços de Ação Social da Universidade do Minho, aprovados pelo Conselho Geral da Universidade do Minho, Despacho n.º1642/2019, publicados no Diário da República, n.º 31, de 13 de fevereiro;
 
-De harmonia com o disposto no n.º 3 do artigo 95.º e n.º 2 do artigo 128.º do RJIES, no n.º 2 do artigo 47.º e 122.º dos Estatutos da Universidade do Minho, e artigos 4.º e 9.º dos Estatutos dos Serviços de Ação Social da Universidade do Minho, ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo e no artigo 109.º do Código dos Contratos Públicos, na sua redação atual, o Conselho de Gestão, em reunião de 2 de março de 2023, deliberou delegar na Administradora dos Serviços de Ação Social da Universidade do Minho, Mestre Paula Alexandra Sousa Seixas, a competência para proferir decisões e praticar outros atos, e desde que, em todos os casos, esteja assegurada a prévia cabimentação orçamental, relativos a:
+De harmonia com o disposto no n.º 3 do artigo 95.º e n.º 2 do artigo 128.º do RJIES, no n.º 2 do artigo 47.º e 122.º dos Estatutos da Universidade do Minho, e artigos 4.º e 9.º dos Estatutos dos Serviços de Ação Social da Universidade do Minho, ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo e no artigo 109.º do Código dos Contratos Públicos, na sua redação atual, o Conselho de Gestão, em reunião de 2 de março de 2023, deliberou delegar na Administradora dos Serviços de Ação Social da Universidade do Minho, Mestre [nome], a competência para proferir decisões e praticar outros atos, e desde que, em todos os casos, esteja assegurada a prévia cabimentação orçamental, relativos a:
 
 1 - Autorização da contratação, do procedimento, da adjudicação, das despesas e da celebração de contratos relativos aos Serviços de Ação Social, previstos no Código dos Contratos Públicos, nomeadamente, contratos de empreitadas de obras públicas, de locação e de aquisição de bens e serviços, até ao montante de 500 000(euro), com a exclusão da aprovação de programas preliminares e de projetos de execução para empreitadas de valor superior a 200 000(euro) e com a exclusão das prestações de serviços por pessoas singulares, nomeadamente trabalhadores independentes ou profissionais liberais e as que originem a celebração de contratos de tarefa e avença, nos termos e de acordo com os procedimentos fixados no Código dos Contratos Públicos, praticando os atos a ele inerentes, bem como autorizar o respetivo pagamento;
 

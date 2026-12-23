@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 688/2004 - AP. - Por deliberação do conselho de administra�
 
 Autorizada a prática do regime de horário acrescido (quarenta e duas horas semanais) no período compreendido entre 2 de Fevereiro e 30 de Junho de 2004, aos seguintes enfermeiros deste quadro de pessoal:
 
-Maria José Correia Neves Sobreira - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria Antónia Queirós Cardoso Baptista - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Teresa de Jesus Castro - enfermeira CAP.
+[nome] - enfermeira CAP.
 
-Maria Madalena Santos Anunciação Sousa Vieira - enfermeira especialista.
+[nome] - enfermeira especialista.
 
 20 de Fevereiro de 2004. - O Vogal do Conselho de Administração, Amândio Antunes.

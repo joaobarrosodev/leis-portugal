@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -831,7 +833,7 @@ e) Reportagens relacionadas com a atividade cemiterial.
 
 2 - O pedido de autorização a que se refere o número anterior deve ser feito pelo menos com a antecedência mínima de 24 horas, salvo motivos imprevistos e ponderosos.
 
-###### Artigo 75.º — Restituição de Pedras Tumulares
+###### Artigo 75.º — Restituição de [nome]
 
 As pedras tumulares existentes nas sepulturas temporárias, podem ser restituídas aos familiares dos falecidos, dentro de 30 dias após a abertura do coval, mediante requerimento dirigido ao Presidente da Junta de Freguesia, devendo ser retiradas dentro de igual prazo após o deferimento do pedido sob pena de reverterem para a Junta de Freguesia.
 

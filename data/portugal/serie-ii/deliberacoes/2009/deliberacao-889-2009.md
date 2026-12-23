@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2613031:por
 title: Deliberação n.º 889/2009
 short_title: null
-summary: Delegação e subdelegação de competências na directora do Departamento de Administração Geral, Dr.ª Susana Cristina
-  Nunes Matias
+summary: Delegação e subdelegação de competências na directora do Departamento de Administração Geral, Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação n.º 889/2009
 
-Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, do n.º 1 do artigo 109.º do Código dos Contratos Públicos aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, n.º 2 do despacho n.º 18 681/2007, do Secretário de Estado da Justiça, publicado no Diário da República, 2.ª série, n.º 160, de 21 de Agosto de 2007, o conselho directivo do Instituto das Tecnologias de Informação na Justiça, I. P., (ITIJ, I. P.) delibera delegar e subdelegar na Directora do Departamento de Administração Geral a Dr.ª Susana Cristina Nunes Matias a competência para a prática dos seguintes actos:
+Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, do n.º 1 do artigo 109.º do Código dos Contratos Públicos aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, n.º 2 do despacho n.º 18 681/2007, do Secretário de Estado da Justiça, publicado no Diário da República, 2.ª série, n.º 160, de 21 de Agosto de 2007, o conselho directivo do Instituto das Tecnologias de Informação na Justiça, I. P., (ITIJ, I. P.) delibera delegar e subdelegar na Directora do Departamento de Administração Geral a Dr.ª [nome] a competência para a prática dos seguintes actos:
 
 1 - Da gestão orçamental e autorização de despesas:
 

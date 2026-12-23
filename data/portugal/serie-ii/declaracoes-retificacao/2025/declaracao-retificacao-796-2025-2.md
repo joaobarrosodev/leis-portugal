@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ Onde se lê:
 
 «[...] foram autorizados os contratos de trabalho em funções públicas a termo resolutivo certo na categoria de Professor Adjunto Convidado para a Escola Superior de Gestão e Tecnologia de Santarém auferindo o vencimento correspondente ao escalão 1 índice 185 da tabela do pessoal docente do ensino superior politécnico dos seguintes docentes:
 
-Albérico Manuel Fernandes Travasso Rosário, em regime de tempo parcial 75 % no período de 16/09/2024 a 14/02/2025;
+[nome], em regime de tempo parcial 75 % no período de 16/09/2024 a 14/02/2025;
 
-José Luís Pereira Martins, em regime de tempo parcial 30 % no período de 16/09/2024 a 18/07/2025;»
+[nome], em regime de tempo parcial 30 % no período de 16/09/2024 a 18/07/2025;»
 
 deve ler-se:
 
 [...] foi autorizado o contrato de trabalho em funções públicas a termo resolutivo certo na categoria de Professor Adjunto Convidado para a Escola Superior de Gestão e Tecnologia de Santarém auferindo o vencimento correspondente ao escalão 1 índice 185 da tabela do pessoal docente do ensino superior politécnico do seguinte docente:
 
-Albérico Manuel Fernandes Travasso Rosário, em regime de tempo parcial 75 % no período de 16/09/2024 a 14/02/2025.»
+[nome], em regime de tempo parcial 75 % no período de 16/09/2024 a 14/02/2025.»
 
 14 de agosto de 2025. - O Presidente, João Miguel Raimundo Peres Moutão.
 

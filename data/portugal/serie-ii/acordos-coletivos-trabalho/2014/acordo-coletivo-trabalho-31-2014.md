@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,9 +103,9 @@ Cláusula 1.ª
 
 Âmbito
 
-1 - O presente Acordo Coletivo de Entidade Empregadora Pública, abreviadamente designado por Acordo, aplica-se a todos os trabalhadores em exercício de funções na Unidade de Saúde da Ilha do Corvo, doravante designada USI Corvo em regime de contrato de trabalho em funções públicas, com exceção dos trabalhadores inseridos nas carreiras específicas da saúde, e filiados no Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas doravante designado por STFPSSRA.
+1 - O presente Acordo Coletivo de Entidade Empregadora Pública, abreviadamente designado por Acordo, aplica-se a todos os trabalhadores em exercício de funções na Unidade de Saúde da Ilha do Corvo, doravante designada [nome] em regime de contrato de trabalho em funções públicas, com exceção dos trabalhadores inseridos nas carreiras específicas da saúde, e filiados no Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas doravante designado por STFPSSRA.
 
-2 - O Acordo aplica-se ainda a todos os trabalhadores da USI Corvo que durante a vigência do mesmo se venham a filiar no STFPSSRA.
+2 - O Acordo aplica-se ainda a todos os trabalhadores da [nome] que durante a vigência do mesmo se venham a filiar no STFPSSRA.
 
 3 - Para cumprimento do disposto na alínea g) do artigo 350.º do Anexo I (Regime) da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, estima-se que serão abrangidos por este Acordo 3 trabalhadores.
 
@@ -137,7 +139,7 @@ Período normal de trabalho e sua organização temporal
 
 3 - A entidade empregadora pública não pode alterar unilateralmente os horários individualmente acordados.
 
-4 - Tendo em conta a natureza e a complexidade das atividades da USI Corvo e os interesses dos trabalhadores legalmente previstos, podendo ser adotada uma ou várias das seguintes modalidades de organização temporal de trabalho:
+4 - Tendo em conta a natureza e a complexidade das atividades da [nome] e os interesses dos trabalhadores legalmente previstos, podendo ser adotada uma ou várias das seguintes modalidades de organização temporal de trabalho:
 
 a) Horário flexível;
 
@@ -255,7 +257,7 @@ Trabalho a tempo parcial
 
 1 - Considera-se trabalho a tempo parcial o que corresponda a um período normal de trabalho semanal inferior ao praticado a tempo completo.
 
-2 - O trabalho a tempo parcial pode ser prestado em todos ou alguns dias da semana, sem prejuízo do descanso semanal, devendo o número de dias de trabalho ser fixado por acordo entre o trabalhador e a USI Corvo.
+2 - O trabalho a tempo parcial pode ser prestado em todos ou alguns dias da semana, sem prejuízo do descanso semanal, devendo o número de dias de trabalho ser fixado por acordo entre o trabalhador e a [nome].
 
 3 - O trabalho a tempo parcial confere o direito à remuneração base prevista na lei em proporção do respetivo período normal de trabalho.
 
@@ -269,7 +271,7 @@ Trabalho extraordinário
 
 2 - Nos casos de isenção de horário de trabalho considera-se trabalho extraordinário aquele que excede a duração do período normal de trabalho diário ou semanal.
 
-3 - O trabalho extraordinário pode ser prestado quando se destine a fazer face a acréscimos eventuais e transitórios de trabalho, que não justifiquem a admissão de trabalhador, ou em casos de força maior, ou ainda quando se torne indispensável para prevenir ou reparar prejuízos graves para a USI Corvo, carecendo de autorização prévia.
+3 - O trabalho extraordinário pode ser prestado quando se destine a fazer face a acréscimos eventuais e transitórios de trabalho, que não justifiquem a admissão de trabalhador, ou em casos de força maior, ou ainda quando se torne indispensável para prevenir ou reparar prejuízos graves para a [nome], carecendo de autorização prévia.
 
 4 - O trabalhador é obrigado à prestação de trabalho extraordinário salvo, quando havendo motivos atendíveis, expressamente solicite a sua dispensa.
 
@@ -391,7 +393,7 @@ Comissão paritária
 
 8 - As reuniões da comissão paritária podem ser convocadas por qualquer das partes, com antecedência não inferior a quinze dias, com indicação do dia, hora e agenda pormenorizada dos assuntos a serem tratados e respetiva fundamentação.
 
-9 - As reuniões da comissão paritária realizam-se nas instalações dos serviços da USI Corvo.
+9 - As reuniões da comissão paritária realizam-se nas instalações dos serviços da [nome].
 
 10 - As despesas emergentes de funcionamento da comissão paritária são suportadas pelas partes.
 
@@ -401,13 +403,13 @@ Cláusula 20.ª
 
 Participação dos trabalhadores
 
-Os delegados sindicais têm direito, nos termos previstos no artigo 336.º do Anexo I (Regime) da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, a afixar no interior do serviço ou na página da intranet, em local e área apropriada para o efeito reservada pelos serviços da USI Corvo, convocatórias, comunicações ou informações relativas à vida sindical e aos interesses socioprofissionais dos trabalhadores, bem como proceder à sua distribuição, sem prejuízo, em qualquer dos casos, do normal funcionamento do serviço.
+Os delegados sindicais têm direito, nos termos previstos no artigo 336.º do Anexo I (Regime) da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, a afixar no interior do serviço ou na página da intranet, em local e área apropriada para o efeito reservada pelos serviços da [nome], convocatórias, comunicações ou informações relativas à vida sindical e aos interesses socioprofissionais dos trabalhadores, bem como proceder à sua distribuição, sem prejuízo, em qualquer dos casos, do normal funcionamento do serviço.
 
 Cláusula 21.ª
 
 Divulgação do Acordo
 
-A USI Corvo obriga-se a divulgar o presente Acordo a todos os trabalhadores.
+A [nome] obriga-se a divulgar o presente Acordo a todos os trabalhadores.
 
 Angra do Heroísmo, 31 de janeiro de 2014.
 
@@ -417,11 +419,11 @@ Sérgio Humberto Rocha de Ávila, Vice-Presidente do Governo Regional.
 
 Luís Mendes Cabral, Secretário Regional da Saúde.
 
-João David Cardigos dos Reis, Presidente da Unidade de Saúde de Ilha do Corvo.
+[nome], Presidente da Unidade de Saúde de Ilha do Corvo.
 
 Pela Associação Sindical:
 
-João Alberto Bicudo Decq Motta e António Pedro Inocêncio, na qualidade de mandatários do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas.
+[nome], na qualidade de mandatários do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas.
 
 Depositado em 6 de março de 2014, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 34/2014, a fls. 11 do Livro n.º 1.
 

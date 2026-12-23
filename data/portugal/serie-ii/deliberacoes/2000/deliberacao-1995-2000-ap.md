@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1995/2000 - AP. - Por deliberação do Conselho de Administração do Hospital de D. Estefânia de 4 de Outubro de 2000:
 
-Maria Vitória Guerra Lamego, enfermeira especialista do quadro do Hospital de D. Estefânia - autorizado o regime de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a partir de 15 de Outubro de 2000.
+[nome], enfermeira especialista do quadro do Hospital de D. Estefânia - autorizado o regime de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a partir de 15 de Outubro de 2000.
 
 9 de Novembro de 2000. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

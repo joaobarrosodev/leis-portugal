@@ -4,7 +4,7 @@ id: pt:dre:1165823359:por
 title: Declaração de Retificação n.º 762/2026/2
 short_title: null
 summary: Retifica o Despacho n.º 10059/2026, publicado no Diário da República, 2.ª série, n.º 154, de 11 de agosto de 2026
-  — conclusão do período experimental da Prof.ª Doutora Cláudia Pedro Isidoro dos Santos.
+  — conclusão do período experimental da Prof.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

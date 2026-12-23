@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 134/2014
 
-Considerando que o Técnico Superior (1945055) João Carlos Pessa de Oliveira, do Comando-Geral da Guarda Nacional Republicana, que se encontra em regime de mobilidade interna desde 1 de abril de 2014 na Direção-geral das Atividades Económicas, requereu em 23 de janeiro de 2009 o Direito de Acesso à Carreira ao abrigo do Estatuto do Pessoal Dirigente, torna-se público a conclusão da informação n.º 523/2014-DSRHF/DGP de 02 de maio de 2014, da Secretaria-Geral do Ministério da Administração Interna (MAI), que mereceu o despacho de concordância do Exmo. Secretário-Geral do MAI, datado de 8 de maio de 2014, sobre o reconhecimento do direito à alteração do posicionamento remuneratório do requerente:
+Considerando que o Técnico Superior ([número]) [nome], do Comando-Geral da Guarda Nacional Republicana, que se encontra em regime de mobilidade interna desde 1 de abril de 2014 na Direção-geral das Atividades Económicas, requereu em 23 de janeiro de 2009 o Direito de Acesso à Carreira ao abrigo do Estatuto do Pessoal Dirigente, torna-se público a conclusão da informação n.º 523/2014-DSRHF/DGP de 02 de maio de 2014, da Secretaria-Geral do Ministério da Administração Interna (MAI), que mereceu o despacho de concordância do Exmo. Secretário-Geral do MAI, datado de 8 de maio de 2014, sobre o reconhecimento do direito à alteração do posicionamento remuneratório do requerente:
 
 1 - O exercício do cargo de dirigente, por períodos de três anos, conferia ao seu titular o direito à alteração de posicionamento remuneratório na categoria de origem, correspondendo cada período de três anos à alteração de uma posição remuneratória.
 

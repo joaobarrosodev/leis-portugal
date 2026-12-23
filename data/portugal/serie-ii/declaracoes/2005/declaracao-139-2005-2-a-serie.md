@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -71,7 +73,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:3486532:por
-  label: Substituída Teresa Zambujo, pela DECL.21/2006(2ªSérie).07.02.2006.SG-AR, DR.IIS [35] de 17.02.2006
+  label: Substituída [nome], pela DECL.21/2006(2ªSérie).07.02.2006.SG-AR, DR.IIS [35] de 17.02.2006
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/21-2006-3486532
   date: '2006-02-07'
 - type: cites
@@ -96,23 +98,23 @@ validation:
 
 Declaração n.º 139/2005 (2.ª série). - Designação dos membros do conselho de acompanhamento da criação e instalação dos julgados de paz. - Para os devidos efeitos se declara que foram designados membros do conselho de acompanhamento da criação e instalação dos julgados de paz, constituído nos termos do disposto no artigo 65.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, os seguintes cidadãos:
 
-Juiz conselheiro jubilado, Jaime Octávio Cardona Ferreira, designado pelo Presidente da Assembleia da República, que preside.
+Juiz conselheiro jubilado, [nome], designado pelo Presidente da Assembleia da República, que preside.
 
-Deputado Marcos da Cunha e Lorena Perestrello de Vasconcellos, em representação do Grupo Parlamentar do Partido Socialista.
+Deputado [nome], em representação do Grupo Parlamentar do Partido Socialista.
 
-Deputado António Alfredo Delgado da Silva Preto, em representação do Grupo Parlamentar do Partido Social-Democrata.
+Deputado [nome], em representação do Grupo Parlamentar do Partido Social-Democrata.
 
-Deputada Maria Odete dos Santos, em representação do Grupo Parlamentar do Partido Comunista Português.
+[nome], em representação do Grupo Parlamentar do Partido Comunista Português.
 
-Deputado Nuno Miguel Miranda de Magalhães, em representação do Grupo Parlamentar do Partido Popular.
+Deputado [nome], em representação do Grupo Parlamentar do Partido Popular.
 
-Deputada Ana Isabel Drago Lobato, em representação do Grupo Parlamentar do Bloco de Esquerda.
+[nome], em representação do Grupo Parlamentar do Bloco de Esquerda.
 
-Deputado Francisco Miguel Baudoin Madeira Lopes, em representação do Grupo Parlamentar do Partido Ecologista Os Verdes.
+Deputado [nome], em representação do Grupo Parlamentar do Partido Ecologista Os Verdes.
 
 Dr. Filipe Lobo d'Ávila, director-geral da Administração Extrajudicial, em representação do Ministério da Justiça.
 
-Prof. Doutor Eduardo Vera-Cruz Pinto, em representação do Conselho Superior da Magistratura.
+Prof. [nome], em representação do Conselho Superior da Magistratura.
 
 Presidente da Câmara Municipal de Oeiras, Dr.ª Teresa Zambujo, em representação da Associação Nacional de Municípios Portugueses.
 

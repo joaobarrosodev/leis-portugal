@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1462949:por
 title: Deliberação n.º 2713/2008
 short_title: null
-summary: Licença sem vencimento de longa duração de Maria da Conceição Dias Ferreira Alves, auxiliar de acção médica
+summary: Licença sem vencimento de longa duração de [nome], auxiliar de acção médica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração de 9 de Setembro de 2008:
 
-Maria da Conceição Dias Ferreira Alves, auxiliar de acção médica da carreira de pessoal dos serviços gerais deste Hospital - autorizada a licença sem vencimento de longa duração, com efeitos a partir de 1 de Outubro de 2008.
+[nome], auxiliar de acção médica da carreira de pessoal dos serviços gerais deste Hospital - autorizada a licença sem vencimento de longa duração, com efeitos a partir de 1 de Outubro de 2008.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

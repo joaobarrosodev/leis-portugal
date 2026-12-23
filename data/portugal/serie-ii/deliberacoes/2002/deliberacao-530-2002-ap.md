@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 530/2002 - AP. - Por deliberação de 7 de Dezembro de 2001 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a atribuição do regime de horário acrescido, quarenta e duas horas semanais, pelo período de um ano, com início em 14 de Janeiro de 2002, às enfermeiras abaixo mencionadas, da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Foz do Douro:
 
-Carolina Maria Cardoso Carvalhos Oliveira, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Isabel Cristina Gomes Almeida, enfermeira.
+[nome], enfermeira.
 
-Maria Manuela Borges Almeida Lima, enfermeira graduada.
+[nome], enfermeira graduada.
 
-29 de Janeiro de 2002. - Pelo Coordenado, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.
+29 de Janeiro de 2002. - Pelo Coordenado, a Chefe da Divisão de Gestão de Recursos Humanos, [nome].

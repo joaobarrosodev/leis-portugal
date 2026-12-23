@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ validation:
 
 Resolução n.º 128/2000 (2.ª série). - Nos termos do n.º 1 do artigo 19.º dos Estatutos do Instituto Nacional do Transporte Ferroviário, aprovados pelo [Decreto-Lei n.º 299-B/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-b-1998-349923), de 29 de Setembro, os membros do respectivo conselho de administração são nomeados por resolução do Conselho de Ministros.
 
-Em virtude de o engenheiro Carlos José Bento Nunes tomar posse de outro cargo, fica vago o cargo de vogal do conselho de administração do Instituto Nacional do Transporte Ferroviário para que fora nomeado.
+Em virtude de o engenheiro [nome] tomar posse de outro cargo, fica vago o cargo de vogal do conselho de administração do Instituto Nacional do Transporte Ferroviário para que fora nomeado.
 
 Assim:
 
 Nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, para um mandato de três anos, o licenciado Raul António de Sá Vilaça e Moura para o cargo de vogal do conselho de administração do Instituto Nacional do Transporte Ferroviário, que para o efeito é requisitado, em comissão de serviço, nos termos do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
+1 - Nomear, para um mandato de três anos, o licenciado [nome] para o cargo de vogal do conselho de administração do Instituto Nacional do Transporte Ferroviário, que para o efeito é requisitado, em comissão de serviço, nos termos do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
 
 2 - A presente resolução produz efeitos a partir do próximo dia 1 de Setembro.
 

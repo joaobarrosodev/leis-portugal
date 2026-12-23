@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,13 +99,13 @@ validation:
 
 Nos termos do n.º 3 do mapa IX da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de fevereiro, alterada pela [Resolução do Conselho de Ministros n.º 83/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/83-2024-870515826), de 07 de julho de 2024, o secretariado técnico do Programa Regional do Alentejo - Alentejo 2030 pode integrar, em simultâneo, um máximo de 5 secretários técnicos e um máximo de 6 equipas de projeto de caráter temporário, dirigidas por coordenadores de equipa de projeto.
 
-Neste contexto, foi designado para exercer o cargo de Coordenador da Equipa de Projeto de Controlo e Gestão Financeira, o licenciado Ruben Paulo Ventura Bravo, através da [Deliberação n.º 231/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/231-2025-907742717), publicada no Diário da República, 2.ª série, de 18 de fevereiro.
+Neste contexto, foi designado para exercer o cargo de Coordenador da Equipa de Projeto de Controlo e Gestão Financeira, o licenciado [nome], através da [Deliberação n.º 231/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/231-2025-907742717), publicada no Diário da República, 2.ª série, de 18 de fevereiro.
 
-Na sequência do pedido de cessação de funções apresentado pelo licenciado Ruben Paulo Ventura Bravo, importa proceder à sua substituição, de forma a garantir o normal funcionamento da Unidade de Monitorização e Controlo, pelo que deliberou a Comissão Diretiva do Programa Regional Alentejo 2030, em reunião de 01/07/2026 o seguinte:
+Na sequência do pedido de cessação de funções apresentado pelo licenciado [nome], importa proceder à sua substituição, de forma a garantir o normal funcionamento da Unidade de Monitorização e Controlo, pelo que deliberou a Comissão Diretiva do Programa Regional Alentejo 2030, em reunião de 01/07/2026 o seguinte:
 
-1 - Cessa funções, a seu pedido, no cargo de Coordenador da Equipa de Projeto de Controlo e Gestão Financeira o licenciado Ruben Paulo Ventura Bravo.
+1 - Cessa funções, a seu pedido, no cargo de Coordenador da Equipa de Projeto de Controlo e Gestão Financeira o licenciado [nome].
 
-2 - É designada para o cargo de Coordenadora da Equipa de Projeto de Controlo e Gestão Financeira a licenciada Célia Maria Mendes Fernandes.
+2 - É designada para o cargo de Coordenadora da Equipa de Projeto de Controlo e Gestão Financeira a licenciada [nome].
 
 3 - A designação agora efetuada fundamenta-se na reconhecida aptidão, competência técnica, experiência e formação profissional da designada, conforme se evidencia na respetiva nota curricular publicada em anexo à presente deliberação e que dela faz parte integrante.
 
@@ -115,38 +117,6 @@ Na sequência do pedido de cessação de funções apresentado pelo licenciado R
 
 Nota curricular
 
-1 - Dados Pessoais:
-
-Nome: Célia Maria Mendes Fernandes.
-
-Data de Nascimento: [data].
-
-2 - Habilitações Académicas:
-
-Licenciatura em Gestão de Empresas pela Universidade de Évora.
-
-3 - Experiência Profissional:
-
-De maio de 2024 até ao presente - Técnica superior na Unidade de Coesão e Sustentabilidade do Programa Regional do Alentejo 2021-2027 - Alentejo 2030 (Portugal 2030);
-
-De abril de 2023 a abril de 2024 - Técnica superior na Unidade de Monitorização e Controlo do Programa Regional do Alentejo 2021-2027 - Alentejo 2030 (Portugal 2030);
-
-De março de 2015 a março de 2023 - Técnica superior na Unidade de Coordenação e Controlo do Programa Operacional Regional do Alentejo 2014-2020 - Alentejo 2020 (PT 2020);
-
-De outubro de 2012 a março de 2015 - Técnica superior na Unidade de Coordenação e Controlo do Programa Operacional Regional do Alentejo 2007-2013 - INALENTEJO (QREN);
-
-De março de 2009 a outubro de 2012 - Técnica superior na Unidade de Controlo Interno do Programa Operacional Regional do Alentejo 2007-2013 - INALENTEJO (QREN);
-
-De junho de 2004 a março de 2009 - Técnica superior na Estrutura de Apoio Técnico ao Controlo de 1.º nível do Programa Operacional “por Alentejo” (QCA III);
-
-De janeiro de 2002 a maio de 2004 - Técnica superior afeta à Direção Regional de Prospetiva e Planeamento - Divisão de Investimento Público Regional, da Comissão de Coordenação e Desenvolvimento Regional do Alentejo;
-
-De janeiro de 1999 a dezembro de 2001 - Técnica superior afeta à Direção Regional de Planeamento e Desenvolvimento - Divisão dos Setores Económicos e do Plano Regional, da Comissão de Coordenação e Desenvolvimento Regional do Alentejo;
-
-De março a setembro de 1998 - Estágio no âmbito do PRODEP II (Ação 5.2. - Estágios Curriculares e Profissionais), na Direção Regional de Planeamento e Desenvolvimento - Divisão dos Setores Económicos e do Plano Regional, da Comissão de Coordenação da Região do Alentejo.
-
-4 - Formação Profissional:
-
-Formação em áreas críticas da gestão pública e fundos comunitários, destacando-se: Contratação Pública; DNSH (Do No Significant Harm) e Climate Proofing; Formas Simplificadas de Apoio (OCS e FNAC); Regime Geral da Proteção de Dados (RGPD); Auditoria e Controlo Interno na Administração Pública.
+[…]
 
 320023406

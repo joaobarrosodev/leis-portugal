@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Portaria n.º 595/2001 (2.ª série)
 
-Portaria n.º 595/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, nos termos do n.º 25.º da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, ingressar os licenciados em Medicina graduados em subtenente 4100300, João Nuno Maia Rodrigues da Silva, 7100400, Paulo Alexandre Henriques Cardoso da Costa e 7100300, Luís Miguel Vieira de Oliveira, no quadro especial da classe de médicos navais, no posto de segundo-tenente, a contar de 5 de Fevereiro de 2001, em conformidade com o previsto no n.º 2 do artigo 242.º do EMFAR, posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, e no n.º 26.º da Portaria 632/78, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do EMFAR, ficando colocados no 1.º escalão do novo posto. Estes oficiais, após o seu ingresso e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 7100100, segundo-tenente da classe de médicos navais João Pedro Vieira Branco.
+Portaria n.º 595/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, nos termos do n.º 25.º da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, ingressar os licenciados em Medicina graduados em subtenente [número], [nome], [número], [nome] e [número], [nome], no quadro especial da classe de médicos navais, no posto de segundo-tenente, a contar de 5 de Fevereiro de 2001, em conformidade com o previsto no n.º 2 do artigo 242.º do EMFAR, posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, e no n.º 26.º da Portaria 632/78, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do EMFAR, ficando colocados no 1.º escalão do novo posto. Estes oficiais, após o seu ingresso e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], segundo-tenente da classe de médicos navais [nome].
 
 9 de Março de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -219,7 +221,7 @@ a) Zona A, designada de núcleo habitacional, delimitada pela Av. Afonso de Albu
 
 b) Zona B, designada de paredão, delimitada pela área envolvente do Pontão da Costa da Caparica, até ao limite da Nova Praia;
 
-c) Zona C, designada de zona afastada dos núcleos habitacionais, delimitada pela Nova Praia, Estrada Florestal, até à Fonte da Telha, após o Pontão da Costa da Caparica até à Praia da Cova do Vapor.
+c) Zona C, designada de zona afastada dos núcleos habitacionais, delimitada pela Nova Praia, Estrada Florestal, até à Fonte da Telha, após o Pontão da Costa da Caparica até à [nome].
 
 2 - O mapa em anexo estabelece os limites das diferentes zonas, referidas no número anterior e faz parte integrante do presente Regulamento.
 

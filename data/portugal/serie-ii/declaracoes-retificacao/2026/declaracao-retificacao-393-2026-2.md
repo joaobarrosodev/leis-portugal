@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,15 +106,15 @@ Onde se lê:
 
 | Nome | Data obtenção grau consultor | Publicação da habilitação do grau de consultor | Data de transição para a categoria de assistente graduado |
 | --- | --- | --- | --- |
-| Susana Cláudia Martins Arantes | 27-07-2015 | [Aviso n.º 8781/2015](https://diariodarepublica.pt/dr/detalhe/aviso/8781-2015-69977759) - Diário da República, 2.ª série - N.º 155 - 11-08-2015 | 27-07-2015 |
-| Francisco Rosário Salvado Godinho | 11-07-2015 | [Aviso n.º 10567-A/2015](https://diariodarepublica.pt/dr/detalhe/aviso/10567-a-2015-70309887) - Diário da República, 2.ª série - N.º 181 - 16-09-2015 | 11-09-2015 |
+| [nome] | 27-07-2015 | [Aviso n.º 8781/2015](https://diariodarepublica.pt/dr/detalhe/aviso/8781-2015-69977759) - Diário da República, 2.ª série - N.º 155 - 11-08-2015 | 27-07-2015 |
+| [nome] | 11-07-2015 | [Aviso n.º 10567-A/2015](https://diariodarepublica.pt/dr/detalhe/aviso/10567-a-2015-70309887) - Diário da República, 2.ª série - N.º 181 - 16-09-2015 | 11-09-2015 |
 
 deve ler-se:
 
 | Nome | Data obtenção grau consultor | Publicação da habilitação do grau de consultor | Data de transição para a categoria de assistente graduado |
 | --- | --- | --- | --- |
-| Susana Cláudia Martins Arantes | 16-07-2015 | [Aviso n.º 8781/2015](https://diariodarepublica.pt/dr/detalhe/aviso/8781-2015-69977759) - Diário da República, 2.ª série - N.º 155 - 11-08-2015 | 01-09-2015 (*) |
-| Francisco Rosário Salvado Godinho | 02-07-2015 | [Aviso n.º 10567-A/2015](https://diariodarepublica.pt/dr/detalhe/aviso/10567-a-2015-70309887) - Diário da República, 2.ª série - N.º 181 - 16-09-2015 | 01-09-2015 (*) |
+| [nome] | 16-07-2015 | [Aviso n.º 8781/2015](https://diariodarepublica.pt/dr/detalhe/aviso/8781-2015-69977759) - Diário da República, 2.ª série - N.º 155 - 11-08-2015 | 01-09-2015 (*) |
+| [nome] | 02-07-2015 | [Aviso n.º 10567-A/2015](https://diariodarepublica.pt/dr/detalhe/aviso/10567-a-2015-70309887) - Diário da República, 2.ª série - N.º 181 - 16-09-2015 | 01-09-2015 (*) |
 
 5 de maio de 2026. - O Diretor do Hospital das Forças Armadas, Brigadeiro-General José Carlos Candeias Pinheiro Monge.
 

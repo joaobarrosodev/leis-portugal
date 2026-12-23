@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1433059:por
 title: Portaria n.º 686/2009
 short_title: null
-summary: Promoção a tenente RC do alferes RC NIM 19972494, Pedro Lourenço
+summary: Promoção a tenente RC do alferes RC NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Manda S. Ex.a. o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 09Dec08, nos termos da alínea a) do n.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, o Alferes a seguir mencionado:
 
-ALF RC NIM 19972494 - Pedro António Alfaiate de Vigueira Lourenço - UnAp/EME.
+ALF RC NIM [número] - [nome] - UnAp/EME.
 
-29 de Abril de 2009. - Por delegação do General Chefe do Estado-Maior do Exército, por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+29 de Abril de 2009. - Por delegação do General Chefe do Estado-Maior do Exército, por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, o Chefe da Repartição, [nome], COR INF.
 
 202110254

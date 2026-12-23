@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:916119:por
 title: Deliberação n.º 1027/2012
 short_title: null
-summary: Licença sem retribuição de Juan Luis Cadena
+summary: Licença sem retribuição de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 19/07/2012:
 
-Juan Luis Mateo Cadena, Enfermeiro, em regime de contrato de trabalho funções públicas deste Hospital - autorizada a licença sem retribuição por um período de 11 meses, com inicio a 16 de julho de 2012, nos termos do n.º 1 do artº. 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09.
+[nome], Enfermeiro, em regime de contrato de trabalho funções públicas deste Hospital - autorizada a licença sem retribuição por um período de 11 meses, com inicio a 16 de julho de 2012, nos termos do n.º 1 do artº. 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09.
 
 19/07/2012. - A Chefe de Divisão, Jacinta Charneca.
 

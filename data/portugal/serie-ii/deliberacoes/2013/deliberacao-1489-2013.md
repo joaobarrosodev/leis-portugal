@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ O Conselho Diretivo do LNEG, IP, deliberou, em reunião de 22 de março de 2013:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2013/07/140000000/2313523136.pdf)
 
-3 - Proceder com efeitos a 1 de agosto de 2013 e nos termos do conjugadamente disposto nos artigos 1.º e 4.º da Portaria n.º 425/2012, de 28 de dezembro, à nomeação do Doutorado Miguel Marques de Magalhães Ramalho, Investigador Coordenador Aposentado, Coordenador do Museu Geológico;
+3 - Proceder com efeitos a 1 de agosto de 2013 e nos termos do conjugadamente disposto nos artigos 1.º e 4.º da Portaria n.º 425/2012, de 28 de dezembro, à nomeação do Doutorado [nome], Investigador Coordenador Aposentado, Coordenador do Museu Geológico;
 
 11 de julho de 2013. - A Chefe de Divisão, Michele Branco.
 

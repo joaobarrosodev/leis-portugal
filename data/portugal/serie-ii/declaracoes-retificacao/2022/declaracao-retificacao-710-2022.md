@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,39 +114,39 @@ deve ler-se:
 
 Onde se lê:
 
-«Adjunta do diretor - Rui Cláudio Ferreira de Almeida;»
+«Adjunta do diretor - [nome];»
 
 deve ler-se:
 
-«Adjunto do diretor - Rui Cláudio Ferreira de Almeida;»
+«Adjunto do diretor - [nome];»
 
 Onde se lê:
 
-«Adjunta do diretor - José Carlos Felício Farinha;»
+«Adjunta do diretor - [nome];»
 
 deve ler-se:
 
-«Adjunto do diretor - José Carlos Felício Farinha;»
+«Adjunto do diretor - [nome];»
 
 Onde se lê
 
-«Adjunto do diretor - Sandra Maria da Silva Martins;»
+«Adjunto do diretor - [nome];»
 
 deve ler-se:
 
-«Adjunta do diretor - Sandra Maria da Silva Martins;»
+«Adjunta do diretor - [nome];»
 
 O texto publicado e agora retificado passa a ser como a seguir se indica:
 
 «Nos termos do disposto no n.º 6 do artigo 21.º e n.º 2 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de abril, alterado e republicado pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527) de 2 de julho, designo, para o quadriénio de 2022/2026 e com efeitos a partir de 18 de julho de 2022 os seguintes docentes do quadro deste Agrupamento de Escolas, para os cargos de:
 
-Subdiretora - Maria da Assunção Querido Capaz;
+Subdiretora - [nome];
 
-Adjunto do Diretor - Rui Cláudio Ferreira de Almeida;
+Adjunto do Diretor - [nome];
 
-Adjunto do Diretor - José Carlos Felício Farinha;
+Adjunto do Diretor - [nome];
 
-Adjunta do Diretor - Sandra Maria da Silva Martins»
+Adjunta do Diretor - [nome]»
 
 18 de julho de 2022. - O Diretor, Pedro Gil Silva Vala.
 

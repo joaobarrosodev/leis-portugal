@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 117/2009
 
-Por ter havido inexactidão no [Despacho (extracto) n.º 22767/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/22767-2008-1326455), publicado no Diário da República, 2.ª série, n.º 172, de 05 de Setembro de 2008, a página 38 735, onde se lê " ... Carlos Emídio Gomes ...", deve ler-se " ... Carlos Manuel Emídio Gomes ...".
+Por ter havido inexactidão no [Despacho (extracto) n.º 22767/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/22767-2008-1326455), publicado no Diário da República, 2.ª série, n.º 172, de 05 de Setembro de 2008, a página 38 735, onde se lê " ... [nome] ...", deve ler-se " ... [nome] ...".
 
 28 de Novembro de 2008. - A Subdirectora-Geral, Julieta Nunes.

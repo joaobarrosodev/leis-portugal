@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:221904035:por
 title: Aviso (extrato) n.º 18203/2023
 short_title: null
-summary: Nomeação de docentes para a direção do Agrupamento de Escolas Prof. Arménio Lança, Santiago do Cacém
+summary: Nomeação de docentes para a direção do Agrupamento de Escolas Prof. [nome], Santiago do Cacém
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Aviso (extrato) n.º 18203/2023
 
-Nos termos do n.º 1 do artigo 19.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de abril, conjugado com o n.º 6 do artigo 21.º pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 02 de julho, nomeio para o órgão de gestão do Agrupamento de Escolas Prof. Arménio Lança, Santiago do Cacém, para o quadriénio 2023/2027, as seguintes docentes:
+Nos termos do n.º 1 do artigo 19.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de abril, conjugado com o n.º 6 do artigo 21.º pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 02 de julho, nomeio para o órgão de gestão do Agrupamento de Escolas Prof. [nome], Santiago do Cacém, para o quadriénio 2023/2027, as seguintes docentes:
 
-Subdiretora: Maria Cristina Raposo Monteiro Ramos, Grupo 110.
+Subdiretora: [nome], Grupo 110.
 
-Adjunta: Teresa Alexandra Botelho Duarte, Grupo 250.
+Adjunta: [nome], Grupo 250.
 
-Adjunta: Helena Cristina Dias Gonçalves, Grupo 300.
+Adjunta: [nome], Grupo 300.
 
 As nomeações produzem efeitos à data da tomada de posse da diretora, dia 06 de setembro de 2023.
 

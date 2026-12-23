@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 435/2006
 
-Deliberação n.º 435/2006. - Em reunião do conselho administrativo dos Serviços de Acção Social do Instituto Politécnico de Viseu, realizada em 26 de Janeiro de 2006, foi deliberado que, nos termos do artigo 35.º do Código do Procedimento Administrativo, do n.º 4 do artigo 11.º dos Estatutos dos SAS (despacho n.º 17/ISPV/95, de 21 de Outubro, publicado no Diário da República, 2.ª série, n.º 244, e do disposto no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho), o conselho administrativo dos Serviços de Acção Social delega na sua administradora, Dr.ª Rosa Maria de Almeida Rodrigues, a competência para autorizar despesas com aquisição de bens e serviços cujo valor não ultrapasse Euro 24 939,90.
+Deliberação n.º 435/2006. - Em reunião do conselho administrativo dos Serviços de Acção Social do Instituto Politécnico de Viseu, realizada em 26 de Janeiro de 2006, foi deliberado que, nos termos do artigo 35.º do Código do Procedimento Administrativo, do n.º 4 do artigo 11.º dos Estatutos dos SAS (despacho n.º 17/ISPV/95, de 21 de Outubro, publicado no Diário da República, 2.ª série, n.º 244, e do disposto no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho), o conselho administrativo dos Serviços de Acção Social delega na sua administradora, Dr.ª [nome], a competência para autorizar despesas com aquisição de bens e serviços cujo valor não ultrapasse Euro 24 939,90.
 
 Consideram-se ratificados todos os actos que no âmbito dos poderes delegados tenham sido praticados até esta data.
 

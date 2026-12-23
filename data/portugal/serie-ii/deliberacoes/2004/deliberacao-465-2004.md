@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 465/2004. - Por deliberação do conselho de administração destes Hospital de 18 de Março de 2004:
 
-Dr. Delfim Pereira Neto Rodrigues, administrador hospitalar de 1.ª classe do quadro de pessoal deste Hospital - autorizado o regresso antecipado ao serviço, com efeitos ao dia 1 de Março de 2004, ao abrigo do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
+Dr. [nome], administrador hospitalar de 1.ª classe do quadro de pessoal deste Hospital - autorizado o regresso antecipado ao serviço, com efeitos ao dia 1 de Março de 2004, ao abrigo do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
 
 23 de Março de 2004. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

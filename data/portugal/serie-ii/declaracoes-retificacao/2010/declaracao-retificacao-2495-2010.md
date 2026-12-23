@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2495/2010
 
-Para os devidos efeitos se rectifica que, no edital n.º 887/2010, publicado no Diário da República, 2.ª série, n.º 170, de 1 de Setembro de 2010, relativo à abertura de concurso de professor catedrático da área disciplinar de Zoologia e Antropologia da Faculdade de Ciências da Universidade do Porto, a p. 45745, no que diz respeito à constituição do júri, onde se lê «Professor Doutor António Fernando Sousa da Silva, Professor Catedrático da Faculdade de Ciências da Universidade do Porto» deve ler-se «Prof. Doutor Aires Manuel Pereira de Oliva Teles, professor catedrático da Faculdade de Ciências da Universidade do Porto».
+Para os devidos efeitos se rectifica que, no edital n.º 887/2010, publicado no Diário da República, 2.ª série, n.º 170, de 1 de Setembro de 2010, relativo à abertura de concurso de professor catedrático da área disciplinar de Zoologia e Antropologia da Faculdade de Ciências da Universidade do Porto, a p. [número], no que diz respeito à constituição do júri, onde se lê «Professor Doutor [nome], Professor Catedrático da Faculdade de Ciências da Universidade do Porto» deve ler-se «Prof. [nome], professor catedrático da Faculdade de Ciências da Universidade do Porto».
 
 23 de Novembro de 2010. - O Reitor, José Carlos Diogo Marques dos Santos.
 

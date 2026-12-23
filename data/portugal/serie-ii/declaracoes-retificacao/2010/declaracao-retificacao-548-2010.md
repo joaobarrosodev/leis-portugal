@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,21 +92,21 @@ Por ter havido omissão na publicação do texto da deliberação (extracto) n.�
 
 «com a redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, aos elementos abaixo indicados:
 
-António José Matos Coutinho.
+[nome].
 
-Diamantino Guimarães Pedroso.
+[nome].
 
-Joaquim Manuel Figueiredo.»
+[nome].»
 
 deve ler-se:
 
 «com a redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, aos elementos abaixo indicados, com efeitos a:
 
-António José Matos Coutinho - 1 de Junho de 2002.
+[nome] - 1 de Junho de 2002.
 
-Diamantino Guimarães Pedroso - 6 de Novembro de 2005.
+[nome] - 6 de Novembro de 2005.
 
-Joaquim Manuel Figueiredo - 20 de Fevereiro de 2006.»
+[nome] - 20 de Fevereiro de 2006.»
 
 12 de Março de 2010. - O Presidente do Conselho de Administração, José Luís Costa Catarino.
 

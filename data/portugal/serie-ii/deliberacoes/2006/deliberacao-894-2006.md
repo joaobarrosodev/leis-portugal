@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 894/2006
 
-Por deliberação do conselho de administração do Hospital do Litoral Alentejano de 17 de Maio de 2006, foi autorizado a Henrique José Barrelas Rita, assistente hospitalar de medicina, 1.º escalão, índice 120, do mapa do Hospital do Litoral Alentejano, o regime de dedicação exclusiva, com quarenta e duas horas semanais, com efeitos a 1 de Junho de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Hospital do Litoral Alentejano de 17 de Maio de 2006, foi autorizado a [nome], assistente hospitalar de medicina, 1.º escalão, índice 120, do mapa do Hospital do Litoral Alentejano, o regime de dedicação exclusiva, com quarenta e duas horas semanais, com efeitos a 1 de Junho de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 22 de Maio de 2006. - A Presidente do Conselho de Administração, Adelaide Belo.

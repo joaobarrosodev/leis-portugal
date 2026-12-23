@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,11 +112,11 @@ Considerando ainda que o Mapa II da [Resolução do Conselho de Ministros n.º 1
 
 Nestes termos e em conformidade com o disposto no artigo 14.º e no n.º 4 do artigo 13.º, ambos do Decreto- [Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/lei/5-2023-206350928), de 25 de janeiro na redação atual, na alínea d) do n.º 17 da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de fevereiro, na sua redação atual e na alínea a) do n.º 1 do artigo 9.º da Lei Geral do Trabalho em Funções Públicas (LTFP), após análise rigorosa de vários perfis com determinadas competências, valências e conhecimento na área dos sistemas de informação, onde se regista uma significativa carência de recursos especializados, em cumprimento dos limites definidos nos n.os16 e 19 da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de fevereiro, alterada pela [Resolução do Conselho de Ministros n.º 83/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/83-2024-870515826), de 2 de julho, são designados em regime de comissão de serviço, como consultores do COMPETE 2030, por evidenciarem experiência profissional, competência técnica, aptidão e formação adequada aos perfis pretendidos, pelo período de 2 anos eventualmente renováveis por períodos de igual duração e até ao encerramento do programa, conforme notas curriculares em anexo:
 
-a) Maria Judite Pereira Baptista, na área da inovação empresarial, com o nível remuneratório 22 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada, com efeitos a partir de 10 de fevereiro de 2025;
+a) [nome], na área da inovação empresarial, com o nível remuneratório 22 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada, com efeitos a partir de 10 de fevereiro de 2025;
 
-b) Tiago Gabriel Várzea, na área da capacitação empresarial, com o nível remuneratório 21 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada, com efeitos a partir de 10 de fevereiro de 2025; e
+b) [nome], na área da capacitação empresarial, com o nível remuneratório 21 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada, com efeitos a partir de 10 de fevereiro de 2025; e
 
-c) Márcia Isabel Marques Canhoto, na área da capacitação empresarial, com o nível remuneratório 22 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada, com efeitos a partir de 10 de fevereiro de 2025.
+c) [nome], na área da capacitação empresarial, com o nível remuneratório 22 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada, com efeitos a partir de 10 de fevereiro de 2025.
 
 A presente deliberação deve ser objeto de divulgação no Diário da República.
 
@@ -124,11 +126,11 @@ Deliberada pela Comissão Diretiva, em reunião datada de 7 de fevereiro de 2025
 
 ANEXOS
 
-Nota de curricular de Maria Judite Pereira Baptista
+Nota de curricular de [nome]
 
 1 - Dados pessoais:
 
-Nome: Maria Judite Pereira Baptista.
+Nome: [nome].
 
 Data de nascimento: [data].
 
@@ -146,7 +148,7 @@ De maio de 2020 a novembro de 2022 - Analista de projetos cofinanciados pelo Pro
 
 De janeiro de 2006 a abril de 2020 - Trabalhadora por conta própria - Serviços de consultadoria e contabilidade;
 
-De setembro de 2001 a dezembro de 2005 - Responsável da contabilidade e da rentabilidade de diversas empresas sediadas em França, Espanha, Portugal e Panamá: Análise de dados financeiros e elaboração de demonstrações financeiras, informações e relatórios para os gestores e diretores-gerais; Análise de riscos financeiros; Participação em projetos financeiros para as empresas clientes que tiveram um forte impacto financeiro (IGMASA GESTIÓ- MANAGEMENT COMPANY, ANDORRA LA VELLA);
+De setembro de 2001 a dezembro de 2005 - Responsável da contabilidade e da rentabilidade de diversas empresas sediadas em França, Espanha, Portugal e Panamá: Análise de dados financeiros e elaboração de demonstrações financeiras, informações e relatórios para os gestores e diretores-gerais; Análise de riscos financeiros; Participação em projetos financeiros para as empresas clientes que tiveram um forte impacto financeiro ([nome]- MANAGEMENT COMPANY, ANDORRA LA VELLA);
 
 De setembro de 1999 a julho de 2001 - Contabilista na DFS AUTOMOTIVE - Grupo Deustche Bank, Lisboa;
 
@@ -154,11 +156,11 @@ De janeiro de 1999 a agosto de 1999 - Contabilista na DELOITTE & TOUCHE; e
 
 De julho de 1997 a dezembro de 1998 - Contabilista na PHARMACIA & UPJONH.
 
-Nota de curricular de Tiago Gabriel Várzea
+Nota de curricular de [nome]
 
 1 - Dados pessoais:
 
-Nome: Tiago Gabriel Várzea.
+Nome: [nome].
 
 Data de nascimento: [data].
 
@@ -174,11 +176,11 @@ De outubro 2023 a dezembro de 2024 - Funções técnicas em regime de outsourcin
 
 De novembro de 2021 a julho de 2022 - FCT - Fundação para a Ciência e Tecnologia I. P. - Estágio no Departamento de Gestão e Administração (EstágiAPXXI) - Contabilidade Pública.
 
-Nota de curricular de Márcia Isabel Marques Canhoto
+Nota de curricular de [nome]
 
 1 - Dados pessoais:
 
-Nome: Márcia Isabel Marques Canhoto.
+Nome: [nome].
 
 Data de nascimento: [data].
 
@@ -194,7 +196,7 @@ De julho 2023 a dezembro de 2024 - Funções técnicas em regime de outsourcing 
 
 De outubro de 2017 a julho de 2023 - Técnica administrativa - Bimet L.da;
 
-De maio de 2011 a setembro de 2017 - Técnica administrativa - área contabilidade, consultoria e apoio na elaboração de projetos de investimento - D. Marrucho e M. Taborda STOC, L.da;
+De maio de 2011 a setembro de 2017 - Técnica administrativa - área contabilidade, consultoria e apoio na elaboração de projetos de investimento - [nome], L.da;
 
 De março de 2010 a janeiro de 2011 - técnica superior no Centro de emprego da Covilhã - regime de outsourcing;
 

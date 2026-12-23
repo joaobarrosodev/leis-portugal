@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais PA:
 
 Major:
 
-CAP PA ADCN 033978-E, João Manuel Marques Lourenço, EMGFA.
+CAP PA ADCN [número], [nome], EMGFA.
 
-CAP PA Q 033969-F, Américo Seabra Zuzarte Reis, AFA.
+CAP PA Q [número], [nome], AFA.
 
-O primeiro destes oficiais mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ PA 031143-F, Jorge Bernardes Gonçalves, verificada em 1 de Julho de 2004.
+O primeiro destes oficiais mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ PA [número], [nome], verificada em 1 de Julho de 2004.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Julho de 2004.
 

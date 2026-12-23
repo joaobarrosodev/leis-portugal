@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 1677/2002 (2.ª série)
 
-Portaria n.º 1677/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater ao quadro permanente, nos termos do n.º 6 do artigo 207.º do Estatuto dos Militares das Forças Armadas aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, o TEN INF (NIM 04475481) António José de Sousa Ribeiro/QG/RMN, apresentado no Quartel-Geral da Região Militar do Norte, por não ter efectuado a sua apresentação da situação de licença ilimitada.
+Portaria n.º 1677/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater ao quadro permanente, nos termos do n.º 6 do artigo 207.º do Estatuto dos Militares das Forças Armadas aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, o TEN INF (NIM [número]) [nome]/QG/RMN, apresentado no Quartel-Geral da Região Militar do Norte, por não ter efectuado a sua apresentação da situação de licença ilimitada.
 
 Deve ser considerado neste situação desde 20 de Junho de 2002.
 

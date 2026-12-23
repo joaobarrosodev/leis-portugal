@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 48/2000
 
-Deliberação n.º 48/2000. - Delegação de competências para aprovação dos financiamentos ao abrigo dos protocolos celebrados com instituições bancárias. - Sem prejuízo dos poderes de avocação e de revogação, o conselho de administração do Instituto de Financiamento e Apoio ao Turismo delega na licenciada Maria José Martins Catarino, vogal do mesmo conselho de administração, a competência para aprovar os financiamentos deste Instituto nas operações a realizar ao abrigo dos protocolos de co-financiamento celebrados entre diversas instituições bancárias e o IFT.
+Deliberação n.º 48/2000. - Delegação de competências para aprovação dos financiamentos ao abrigo dos protocolos celebrados com instituições bancárias. - Sem prejuízo dos poderes de avocação e de revogação, o conselho de administração do Instituto de Financiamento e Apoio ao Turismo delega na licenciada [nome], vogal do mesmo conselho de administração, a competência para aprovar os financiamentos deste Instituto nas operações a realizar ao abrigo dos protocolos de co-financiamento celebrados entre diversas instituições bancárias e o IFT.
 
 10 de Dezembro de 1999. - O Conselho de Administração: (Assinaturas ilegíveis.)

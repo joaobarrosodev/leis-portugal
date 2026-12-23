@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1849/2004 - AP. - Por deliberação do conselho de administração do Hospital do Espírito Santo - Évora de 30 de Julho de 2004:
 
-Joaquim Vicente Alcaparra Abelho, enfermeiro, em regime de contrato de trabalho a termo certo, pelo período de três meses, eventualmente renováveis por um único e igual período, ao abrigo do n.º 3 do artigo 18.º-A aditado ao Estatuto do Serviço Nacional de Saúde pelo [Decreto-Lei n.º 53/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1993-657449), de 11 de Março - autorizada a rescisão do respectivo contrato, com efeitos a partir de 9 de Agosto de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro, em regime de contrato de trabalho a termo certo, pelo período de três meses, eventualmente renováveis por um único e igual período, ao abrigo do n.º 3 do artigo 18.º-A aditado ao Estatuto do Serviço Nacional de Saúde pelo [Decreto-Lei n.º 53/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1993-657449), de 11 de Março - autorizada a rescisão do respectivo contrato, com efeitos a partir de 9 de Agosto de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Agosto de 2004. - O Administrador Executivo, Francisco Guerreiro.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,11 +99,11 @@ Por ter saído com inexactidão o despacho n.º 9082/2010, publicado no Diário 
 
 Considerando que, face ao teor da acta da comissão eleitoral, estão satisfeitos os requisitos previstos na lei e nos Estatutos do Instituto Politécnico do Porto para a homologação:
 
-Ao abrigo da alínea n) do n.º 1 do artigo 27.º dos Estatutos do Instituto Politécnico do Porto anexos ao [Despacho Normativo n.º 5/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/5-2009-2021988), de 26 Janeiro de 2009, conjugado com a alínea i) do n.º 1 do artigo 92.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, homologo a eleição do professor coordenador João Manuel Simões da Rocha para Presidente do Conselho Técnico-científico do Instituto Superior de Engenharia do Porto.»
+Ao abrigo da alínea n) do n.º 1 do artigo 27.º dos Estatutos do Instituto Politécnico do Porto anexos ao [Despacho Normativo n.º 5/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/5-2009-2021988), de 26 Janeiro de 2009, conjugado com a alínea i) do n.º 1 do artigo 92.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, homologo a eleição do professor coordenador [nome] para Presidente do Conselho Técnico-científico do Instituto Superior de Engenharia do Porto.»
 
 deve ler-se:
 
-«Nos termos do n.º 8 do artigo 102.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, conjugado com a alínea a) do n.º 1 do artigo 18.º dos Estatutos do Instituto Superior de Engenharia do Porto anexos ao despacho n.º 15832/2009, de 26 de Junho, o conselho técnico-científico do Instituto Superior de Engenharia do Porto é presidido por João Manuel Simões da Rocha.»
+«Nos termos do n.º 8 do artigo 102.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, conjugado com a alínea a) do n.º 1 do artigo 18.º dos Estatutos do Instituto Superior de Engenharia do Porto anexos ao despacho n.º 15832/2009, de 26 de Junho, o conselho técnico-científico do Instituto Superior de Engenharia do Porto é presidido por [nome].»
 
 27 de Maio de 2010. - A Presidente, Rosário Gamboa.
 

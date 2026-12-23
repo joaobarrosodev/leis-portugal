@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1852944:por
 title: Despacho (extracto) n.º 3426/2009
 short_title: null
-summary: Nomeação da Dr.ª Maria Elvira Rasteiro Magalhães Castela Branquinho Ruivo na categoria de assessor principal de administração
+summary: Nomeação da Dr.ª [nome] na categoria de assessor principal de administração
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Despacho (extracto) n.º 3426/2009
 
-Por despacho do conselho de administração dos HUC, EPE, de 22 de Dezembro de 2008, a Dr.ª Maria Elvira Rasteiro Magalhães Castela Branquinho Ruivo foi nomeada, com efeitos a partir de 15 de Dezembro de 2008, na categoria de assessor principal de administração. (Não carece de fiscalização prévia do Tribunal Constitucional.)
+Por despacho do conselho de administração dos HUC, EPE, de 22 de Dezembro de 2008, a Dr.ª [nome] foi nomeada, com efeitos a partir de 15 de Dezembro de 2008, na categoria de assessor principal de administração. (Não carece de fiscalização prévia do Tribunal Constitucional.)
 
 19 de Janeiro de 2009. - A Directora do Serviço de Recursos Humanos, Maria Helena Reis Marques.

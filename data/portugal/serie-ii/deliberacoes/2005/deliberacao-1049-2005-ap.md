@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 1049/2005 - AP. - Por deliberação do conselho de administração de 14 de Outubro de 2004, ratificada por despacho do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 4 de Fevereiro de 2005, foi autorizada a celebração do contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com as seguintes assistentes administrativas com efeitos a partir de 25 de Outubro de 2004:
 
-Dionísia Fortunato Milho Perú.
+[nome].
 
-Inês Neves Santana.
+[nome].
 
-Maria do Rosário Pardal Freitas Cavaleiro.
+[nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

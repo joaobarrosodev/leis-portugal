@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Edital n.º 244/2002 (2.ª série) - AP. - Discussão pública. - Major Valentim Loureiro, presidente da Câmara Municipal de Gondomar:
 
-Torna público, nos termos do artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, e do n.º 3 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que o período de abertura da discussão pública para posterior aprovação do pedido de licenciamento de operação de loteamento sito na Rua de Manuel Ribeiro de Almeida, freguesia de São Cosme, e a que respeita o processo n.º 7996/01, em nome de José dos Santos Martins Cardoso, Domingos dos Santos Martins Cardoso, Maria Helena de Castro Marins Cardoso e José Delfim de Castro Martins Cardoso, terá a duração de 15 dias e iniciar-se-á no 9.º dia posterior ao da publicação deste edital no Diário da República.
+Torna público, nos termos do artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, e do n.º 3 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que o período de abertura da discussão pública para posterior aprovação do pedido de licenciamento de operação de loteamento sito na Rua de Manuel Ribeiro de Almeida, freguesia de São Cosme, e a que respeita o processo n.º 7996/01, em nome de [nome], [nome], [nome], terá a duração de 15 dias e iniciar-se-á no 9.º dia posterior ao da publicação deste edital no Diário da República.
 
 A operação de loteamento consiste na constituição de dois lotes destinados a moradias unifamiliares de cave, rés-do-chão e andar.
 

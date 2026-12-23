@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,12 +152,12 @@ g) Trabalhos de investigação técnicos ou didácticos realizados - os elemento
 
 14 - O júri será constituído pelos seguintes elementos:
 
-Presidente - Prof. Doutor João Rosado Correia, da Faculdade de Arquitectura, da Universidade Técnica de Lisboa.
+Presidente - Prof. [nome], da Faculdade de Arquitectura, da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Prof.ª Doutora Rosa Maria Mendonça Gonçalves Varela Gomes, da Faculdade de Ciências Sociais e Humanas, da Universidade Nova de Lisboa.
+Prof.ª [nome], da Faculdade de Ciências Sociais e Humanas, da Universidade Nova de Lisboa.
 
-Mestra Joan Segal Leal da Costa, da Escola Superior de Educação do Instituto Politécnico de Beja.
+[nome], da Escola Superior de Educação do Instituto Politécnico de Beja.
 
 4 de Julho de 2001. - O Presidente, Nuno Manuel Grilo de Oliveira.

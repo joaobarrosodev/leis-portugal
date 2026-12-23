@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 O [Despacho n.º 4870/2010](https://diariodarepublica.pt/dr/detalhe/despacho/4870-2010-1186549) de 01/09/2009 fica anulado porque por lapso foi enviado para publicação em duplicado.
 
-Data: 19 de Março de 2010. - Nome: Isabel Maria Silvestre Pires Gomes, cargo: A Directora.
+Data: 19 de Março de 2010. - Nome: [nome], cargo: A Directora.
 
 203057712

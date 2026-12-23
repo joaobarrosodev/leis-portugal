@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Procede-se no presente ACEP à adoção do regime semanal do período normal de 
 
 O ACEP dispõe ainda de um conjunto de normas que regulamenta a matéria da segurança, higiene e saúde no trabalho.
 
-Assim, entre o Município de Vila Nova de Gaia, representado pelo Presidente da Câmara Municipal, Prof. Dr. Eduardo Vítor Rodrigues, o Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por João Avelino de Oliveira Pereira e Eduardo da Rocha Ferreira, na qualidade de membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e) dos Estatutos do STAL, o Sindicato Nacional de Bombeiros Profissionais, representado por Sérgio Rui Martins Carvalho e Fernando Gabriel Dias Curto, na qualidade de Presidente e Vice-Presidente e mandatários do SNBP, respetivamente, o Sindicato Nacional de Polícias Municipais, representado por Pedro Rogério Rodrigues Maldonado e Paulino José Teixeira de Freitas, na qualidade de mandatários da Direção Nacional do Sindicato Nacional das Policias Municipais, o Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, representado por Orlando Sérgio Machado Gonçalves, membro dirigente e mandatário do STFPSN, o Sindicato Quadros Técnicos do Estado e Entidades com Fins Públicos, representado por Maria Helena Rodrigues e Cláudia Eugénia Jorge Ferreira, na qualidade de Presidente e Dirigente, mandatas pela direção, respetivamente, e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por Fernando Gonçalves Fraga, Vice-Secretário Geral, na qualidade de mandatário, fica estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP.
+Assim, entre o Município de Vila Nova de Gaia, representado pelo Presidente da Câmara Municipal, Prof. Dr. Eduardo Vítor Rodrigues, o Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por [nome], na qualidade de membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e) dos Estatutos do STAL, o Sindicato Nacional de Bombeiros Profissionais, representado por [nome], na qualidade de Presidente e Vice-Presidente e mandatários do SNBP, respetivamente, o Sindicato Nacional de Polícias Municipais, representado por [nome], na qualidade de mandatários da Direção Nacional do Sindicato Nacional das Policias Municipais, o Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, representado por [nome], membro dirigente e mandatário do STFPSN, o Sindicato Quadros Técnicos do Estado e Entidades com Fins Públicos, representado por [nome], na qualidade de Presidente e Dirigente, mandatas pela direção, respetivamente, e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por [nome], Vice-Secretário Geral, na qualidade de mandatário, fica estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -662,35 +664,35 @@ Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-João Avelino de Oliveira Pereira, na qualidade de mandatário e membro da Direção Nacional, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e) dos Estatutos do STAL.
+[nome], na qualidade de mandatário e membro da Direção Nacional, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e) dos Estatutos do STAL.
 
-Eduardo da Rocha Ferreira, na qualidade de mandatário e membro da Direção Nacional, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e) dos Estatutos do STAL.
+[nome], na qualidade de mandatário e membro da Direção Nacional, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e) dos Estatutos do STAL.
 
 Pelo SNBP - Sindicato Nacional de Bombeiros Profissionais:
 
-Sérgio Rui Martins Carvalho, na qualidade de Presidente e mandatário do SNBP.
+[nome], na qualidade de Presidente e mandatário do SNBP.
 
-Fernando Gabriel Dias Curto, na qualidade de Vice-Presidente e mandatário do SNBP.
+[nome], na qualidade de Vice-Presidente e mandatário do SNBP.
 
 Pelo STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte:
 
-Orlando Sérgio Machado Gonçalves, na qualidade de membro dirigente e mandatário do STFPSN.
+[nome], na qualidade de membro dirigente e mandatário do STFPSN.
 
 Pelo SNPM - Sindicato Nacional de Polícias Municipais:
 
-Pedro Rogério Rodrigues Maldonado, na qualidade de membro da Direção.
+[nome], na qualidade de membro da Direção.
 
-Paulino José Teixeira de Freitas, na qualidade de membro da Direção.
+[nome], na qualidade de membro da Direção.
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Fernando Gonçalves Fraga, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
 Pelo STE - Sindicato Quadros Técnicos do Estado e Entidades com Fins Públicos:
 
-Maria Helena Rodrigues, na qualidade de Presidente.
+[nome], na qualidade de Presidente.
 
-Cláudia Eugénia Jorge Ferreira, na qualidade de Dirigente e mandatária.
+[nome], na qualidade de Dirigente e mandatária.
 
 Depositado em 7 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 19/2016, a fl. 5 do Livro n.º 2.
 

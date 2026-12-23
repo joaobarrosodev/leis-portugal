@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Portaria n.º 1071/2003 (2.ª série). - Pela [Portaria n.º 721/75](https://diariodarepublica.pt/dr/detalhe/portaria/721-1975-311430), de 4 de Dezembro, foi expropriado à Sociedade Agrícola Vale d'Ouro, S. A., o prédio rústico denominado "Vale d'Águia", inscrito sob o artigo matricial n.º 1, secção F, da freguesia de Figueira de Cavaleiros, concelho de Ferreira do Alentejo, com a área de 414, 60 ha.
 
-Organizado e instruído o processo administrativo, na sequência do pedido de reversão dos lotes n.os 31 e 24, do prédio rústico Vale d'Águia, com as áreas de 1 ha e 4,25 ha, respectivamente, apresentado pela Sociedade Agrícola Vale d'ouro, S. A., sujeito passivo da expropriação ao abrigo do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, ficou provado que o rendeiro do Estado António Manuel Morgado Cascarrinho, dos lotes atrás mencionados, considera estarem salvaguardados os seus direitos como rendeiro, declarando este ainda abdicar dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, lhe confere.
+Organizado e instruído o processo administrativo, na sequência do pedido de reversão dos lotes n.os 31 e 24, do prédio rústico Vale d'Águia, com as áreas de 1 ha e 4,25 ha, respectivamente, apresentado pela Sociedade Agrícola Vale d'ouro, S. A., sujeito passivo da expropriação ao abrigo do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, ficou provado que o rendeiro do Estado [nome], dos lotes atrás mencionados, considera estarem salvaguardados os seus direitos como rendeiro, declarando este ainda abdicar dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, lhe confere.
 
 Nestes termos:
 

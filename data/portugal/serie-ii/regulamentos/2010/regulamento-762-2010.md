@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 Código de posturas da Freguesia de Cabaços
 
-Manuel Lopes de Barros, Presidente da Junta de Freguesia de Cabaços:
+[nome], Presidente da Junta de Freguesia de Cabaços:
 
 Torna público que a Assembleia de Freguesia de Cabaços, no uso da competência prevista na alínea j) do n.º 2 do artigo 17.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, aprovou, em sessão ordinária de 24 de Abril de 2010, o Código de Posturas da freguesia de Cabaços, o qual se publica em anexo.
 

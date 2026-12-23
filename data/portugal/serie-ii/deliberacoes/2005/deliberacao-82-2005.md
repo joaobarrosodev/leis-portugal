@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 82/2005. - Por deliberação do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia do Porto, S. A., de 23 de Dezembro de 2004, no uso das competências delegadas:
 
-Maria Luísa Borregana Lopes Carrondo - promovida, definitivamente, precedida de concurso, no lugar de chefe de serviço de imuno-hemoterapia, da carreira médica hospitalar, em regime de tempo de dedicação exclusiva, com quarenta e duas horas semanais, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome] - promovida, definitivamente, precedida de concurso, no lugar de chefe de serviço de imuno-hemoterapia, da carreira médica hospitalar, em regime de tempo de dedicação exclusiva, com quarenta e duas horas semanais, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 5 de Janeiro de 2005. - A Administradora, Marta Araújo.

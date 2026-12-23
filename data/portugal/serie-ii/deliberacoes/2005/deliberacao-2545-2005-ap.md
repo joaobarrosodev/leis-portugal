@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2545/2005 - AP
 
-Deliberação n.º 2545/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 20 de Janeiro de 2005, foi ratificado o contrato de trabalho a termo certo pelo período de três meses, renovado uma única vez, até ao limite de seis meses, com efeitos reportados a 26 de Dezembro de 2004, com a auxiliar de acção médica Rosa Idalina Valente Oliveira. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 2545/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 20 de Janeiro de 2005, foi ratificado o contrato de trabalho a termo certo pelo período de três meses, renovado uma única vez, até ao limite de seis meses, com efeitos reportados a 26 de Dezembro de 2004, com a auxiliar de acção médica [nome]. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 13 de Junho de 2005. - A Vogal Executiva, Ana Lúcia Castro.

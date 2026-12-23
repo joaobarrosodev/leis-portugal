@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:857564239:por
 title: Deliberação n.º 391/2024
 short_title: null
-summary: Nomeação da licenciada Maria do Rosário Duarte Lima Isabel, em regime de substituição, como diretora do Departamento
-  de Administração Geral.
+summary: Nomeação da licenciada [nome], em regime de substituição, como diretora do Departamento de Administração Geral.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Maria do Rosário Duarte Lima Isabel, em regime de substituição, como Diretora do Departamento de Administração Geral (DAG), na dependência hierárquica do conselho diretivo da AIMA, I. P..
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Diretora do Departamento de Administração Geral (DAG), na dependência hierárquica do conselho diretivo da AIMA, I. P..
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Diretora do Departamento de Administração Geral (DAG), da AIMA, I. P., o cargo de dirigente intermédio de 1.º grau.
 
@@ -109,24 +110,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 Nota Curricular:
 
-Nome: Maria do Rosário Duarte Lima Isabel
-
-Data e local de nascimento: 18.05.1961 - Monchique
-
-Habilitações Académicas: Licenciatura em Línguas e Literaturas Modernas (2006)
-
-Experiência profissional: Entre as funções que já desempenhou, destacam-se:
-
-Subdiretora da Direção Central de Gestão e Administração do Serviço de Estrangeiros e Fronteiras - de setembro de 2021 até 28 de outubro de 2023;
-
-Chefe de Núcleo de Processamento de Abonos - de julho de 2010 a agosto de 2021;
-
-Coordenadora de Equipa, afeta à contabilização da Receita Própria - de 2007 a junho de 2010;
-
-Ponto de contacto nacional da Agência Europeia de Fronteiras (FRONTEX) na área financeira, responsável pelo tratamento de toda a documentação no que concerne a orçamentos e pedidos de reembolso - de outubro 2005 a junho de 2020;
-
-Membro do Núcleo de Certificação da Autoridade Delegada no âmbito dos Fundos Europeus FER e SOLID, programa 2008/2013
-
-Licenciada em Línguas e Literaturas Modernas (UA) 2006. Frequência de pós-graduação em Higiene e Segurança no Trabalho (ISEC) 2010. Formação em Contratação Pública (CEACP) 2021. Formação profissional em Contabilidade - POCP (CENFOP). Curso de Formação na área de Remunerações e Contabilidade (IM). Formação em Sistema de Gestão de Recursos Humanos (DGO). Frequência do Seminário Prático "How to Develop a Convincing Project Strategy for EU Funding (EIPA)". Frequência do Advanced Seminar “ Financial Accounting of EU-Funded Projects (EATEL).
+[…]
 
 317416826

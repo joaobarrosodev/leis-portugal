@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1119817539:por
 title: Declaração de Retificação n.º 395/2026/2
 short_title: null
-summary: Retifica o Aviso n.º 7242/2026/2, de 31 de março, relativo à cessação da comissão de serviço da Dr.ª Cristiana da
-  Luz Cunha Tourais.
+summary: Retifica o Aviso n.º 7242/2026/2, de 31 de março, relativo à cessação da comissão de serviço da Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +92,13 @@ validation:
 
 # Declaração de Retificação n.º 395/2026/2
 
-Por ter saído com inexatidão o [Aviso n.º 7242/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/7242-2026-1080130569), no Diário da República, 2.ª série, n.º 63, de 31 de março de 2026, referente à cessação da comissão de serviço da Dr.ª Cristiana da Luz Cunha Tourais como chefe de divisão do Departamento de Planeamento, Qualidade e Auditoria Interna dos Serviços Centrais do Instituto Politécnico de Coimbra, retifica-se que onde se lê:
+Por ter saído com inexatidão o [Aviso n.º 7242/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/7242-2026-1080130569), no Diário da República, 2.ª série, n.º 63, de 31 de março de 2026, referente à cessação da comissão de serviço da Dr.ª [nome] como chefe de divisão do Departamento de Planeamento, Qualidade e Auditoria Interna dos Serviços Centrais do Instituto Politécnico de Coimbra, retifica-se que onde se lê:
 
-«foi deferida, nos termos do n.º 1 do artigo 24, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a cessação da comissão de serviço da Dr.ª Cristiana da Luz Cunha Tourais, como Chefe de Divisão do Departamento de Planeamento, Qualidade e Auditoria Interna dos Serviços Centrais do Instituto Politécnico de Coimbra, com efeitos a 24 de janeiro de 2026.»
+«foi deferida, nos termos do n.º 1 do artigo 24, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a cessação da comissão de serviço da Dr.ª [nome], como Chefe de Divisão do Departamento de Planeamento, Qualidade e Auditoria Interna dos Serviços Centrais do Instituto Politécnico de Coimbra, com efeitos a 24 de janeiro de 2026.»
 
 deve ler-se:
 
-«foi deferido o pedido de não renovação da comissão de serviço, nos termos da alínea i) do n.º 1 do artigo 25.º [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, da Dr.ª Cristiana da Luz Cunha Tourais, como Chefe de Divisão do Departamento de Planeamento, Qualidade e Auditoria Interna a dos Serviços Centrais do Instituto Politécnico de Coimbra, com efeitos a 24 de janeiro de 2026.»
+«foi deferido o pedido de não renovação da comissão de serviço, nos termos da alínea i) do n.º 1 do artigo 25.º [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, da Dr.ª [nome], como Chefe de Divisão do Departamento de Planeamento, Qualidade e Auditoria Interna a dos Serviços Centrais do Instituto Politécnico de Coimbra, com efeitos a 24 de janeiro de 2026.»
 
 5 de maio de 2026. - A Chefe de Divisão do Departamento de Gestão de Recursos Humanos, Paula Cristina da Silva Pereira.
 

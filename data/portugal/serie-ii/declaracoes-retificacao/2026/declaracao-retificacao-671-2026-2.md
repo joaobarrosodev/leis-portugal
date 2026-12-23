@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter saído com inexatidão a [Deliberação (extrato) n.º 869/2026](https:/
 
 Assim, onde se lê:
 
-«2 - Professor Doutor Vasco Gil Ferreira Rodrigues Calado, do ICAD, I. P.»
+«2 - Professor Doutor [nome], do ICAD, I. P.»
 
 deve ler-se:
 
-«2 -Doutor Vasco Gil Ferreira Calado, do ICAD, I. P.»
+«2 -Doutor [nome], do ICAD, I. P.»
 
 30 de julho de 2026. - A Presidente do Conselho Diretivo, Joana Teixeira.
 

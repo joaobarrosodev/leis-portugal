@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,19 +97,19 @@ Por ter sido publicado com inexactidão o aviso n.º 18425/2009, publicado no Di
 
 12 - ...
 
-Presidente - Maria Ercília Proença de Almeida Duarte, Assistente Principal de Saúde - ramo de Psicologia Clínica - SPCP/CHPL.
+Presidente - [nome], Assistente Principal de Saúde - ramo de Psicologia Clínica - SPCP/CHPL.
 
 Vogais efectivos:
 
-Noélia Eunice dos Santos Canudo, Assistente Principal de Saúde - ramo de Psicologia Clínica - UCCPO/CHPL;
+[nome], Assistente Principal de Saúde - ramo de Psicologia Clínica - UCCPO/CHPL;
 
-Edvigues Maria Espada Varandas Guerreiro, Assistente de Saúde - ramo de Psicologia Clínica - Equipa D/CHPL.
+[nome], Assistente de Saúde - ramo de Psicologia Clínica - Equipa D/CHPL.
 
 Vogais suplentes:
 
-Maria João de Góis Cachopo Matos da Silva, Assistente de Saúde - ramo de Psicologia Clínica - SPCP/CHPL
+[nome], Assistente de Saúde - ramo de Psicologia Clínica - SPCP/CHPL
 
-Fani Maria de Sousa Gomes Lopes, Assessora de Saúde - ramo de Psicologia Clínica - Equipa D/CHPL».
+[nome], Assessora de Saúde - ramo de Psicologia Clínica - Equipa D/CHPL».
 
 deve ler-se:
 
@@ -119,19 +121,19 @@ deve ler-se:
 
 12 - ...
 
-Presidente - Maria Ercília Proença de Almeida Duarte, assistente principal - ramo de psicologia clínica - SPCP/CHPL.
+Presidente - [nome], assistente principal - ramo de psicologia clínica - SPCP/CHPL.
 
 Vogais efectivos:
 
-Noélia Eunice dos Santos Canudo, assistente principal - ramo de psicologia clínica - UCCPO/CHPL;
+[nome], assistente principal - ramo de psicologia clínica - UCCPO/CHPL;
 
-Edvigues Maria Varanda Espada Guerreiro, assistente - ramo de psicologia clínica - Equipa D/CHPL;
+[nome], assistente - ramo de psicologia clínica - Equipa D/CHPL;
 
 Vogais suplentes:
 
-Maria João de Góis Cachopo Matos da Silva, assistente - ramo de psicologia clínica - SPCP/CHPL;
+[nome], assistente - ramo de psicologia clínica - SPCP/CHPL;
 
-Fani Maria de Sousa Gomes Lopes, Assessora - ramo de psicologia clínica - Equipa D/CHPL.».
+[nome], Assessora - ramo de psicologia clínica - Equipa D/CHPL.».
 
 21 de Outubro de 2009. - Pelo Conselho de Administração, a Vogal Executiva, Isabel Paixão.
 

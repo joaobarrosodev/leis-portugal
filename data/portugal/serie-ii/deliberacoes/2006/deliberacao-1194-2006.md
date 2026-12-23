@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Delegação de competências
 
-I - Ao abrigo do disposto no n.º 2 do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, o conselho directivo delibera delegar no responsável da Unidade Administrativa e Financeira, licenciado Cipriano José das Dores Ricardo, sem faculdade de subdelegação, as seguintes competências específicas:
+I - Ao abrigo do disposto no n.º 2 do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, o conselho directivo delibera delegar no responsável da Unidade Administrativa e Financeira, licenciado [nome], sem faculdade de subdelegação, as seguintes competências específicas:
 
 1 - Autorização para assinatura dos documentos que a seguir se indicam, assinando o aqui delegado pelo ou por, seguindo-se a indicação do autor do acto:
 

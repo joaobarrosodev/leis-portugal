@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,143 +90,143 @@ Deliberação n.º 449/2006. - Por deliberação do conselho de administração 
 
 Enfermeiras especialistas:
 
-Laura Maria Santos Silva Oliveira Pinto.
+[nome].
 
-Madalena Martins Dias Costa.
+[nome].
 
-Maria Margarida Neves Torres.
+[nome].
 
 Enfermeiras graduadas:
 
-Ana Paula Barbosa Ferreira Cardoso Figueiredo.
+[nome].
 
-Anabela Vieira Sousa.
+[nome].
 
-Cristina Maria Vaz Silva Carvalho.
+[nome].
 
-Maria Cristina Pinhão Leite Leão Rosas Garrido.
+[nome].
 
-Maria João Gomes Fontelonga.
+[nome].
 
-Maria Teresa Ginja Cordeiro.
+[nome].
 
-Martine Charlotte Laly Aguedo.
+[nome].
 
-Susana Cristina Fonseca Monteiro.
+[nome].
 
 12 de Dezembro de 2005:
 
 Enfermeiro especialista:
 
-Porfírio Silva Santos.
+[nome].
 
 Enfermeiros graduados:
 
-Delfim Urbano Machado Mendonça.
+[nome].
 
-Fernanda Lectícia Rodrigues Sousa.
+[nome].
 
-Filipe Alexandre Marques Alvarilhão.
+[nome].
 
-Graça Maria Cardoso Oliveira Quintas.
+[nome].
 
-Júlia Maria Brito Silva.
+[nome].
 
-Maria Cecília Ferreira Faria Monteiro.
+[nome].
 
-Maria Celeste Rodrigues.
+[nome].
 
-Maria Del Sagrário Sanchez Hernandez.
+[nome].
 
-Maria Helena Oliveira Alves Sá Magalhães.
+[nome].
 
-Maria José Martins Alves.
+[nome].
 
-Maria Manuela Almeida Cunha.
+[nome].
 
 1 de Janeiro de 2006:
 
 Enfermeiras especialistas:
 
-Ana Paula Marques.
+[nome].
 
-Fernanda Maria Jesus Mourão.
+[nome].
 
-Isabel Margarida de Matos Andrês.
+[nome].
 
-Maria Nazaré Amado Lima Bessa.
+[nome].
 
 Enfermeiros graduados:
 
-Cândida Maria Caldas Silva.
+[nome].
 
-Carla Maria Neves Costa Rodrigues.
+[nome].
 
-Cristina Maria Fonseca Ferreira Cancela Rodrigues.
+[nome].
 
-Isabel Maria Mesquita Pinto Moura.
+[nome].
 
-Manuel José Duarte Silva Lopes.
+[nome].
 
-Manuela Fernanda Pereira Silva Mendes.
+[nome].
 
-Susana Maria Rebelo Sousa Ferreira.
+[nome].
 
 11 de Janeiro de 2006:
 
 Enfermeira graduada:
 
-Maria Manuela Rodrigues Mendes.
+[nome].
 
 18 de Janeiro de 2006:
 
 Enfermeira graduada:
 
-Henriqueta Isabel Ribeiro Pinto Santos.
+[nome].
 
 1 de Fevereiro de 2006:
 
 Enfermeira-chefe:
 
-Maria Amélia Dias Ferreira.
+[nome].
 
 Enfermeiros graduados:
 
-Fausto Manuel Gouveia Ferreira.
+[nome].
 
-Maria Eduarda Alves Pereira.
+[nome].
 
-Maria Lúcia Machado Monteiro.
+[nome].
 
-Sandra Adélia Santos Ferreira.
+[nome].
 
 2 de Fevereiro de 2006:
 
 Enfermeira graduada:
 
-Maria Helena Silva Figueiredo Gomes.
+[nome].
 
 17 de Fevereiro de 2006:
 
 Enfermeira especialista:
 
-Rosa Maria Pereira Vilarinho Assunção Reis.
+[nome].
 
 1 de Março de 2006:
 
 Enfermeiras especialistas:
 
-Ana Paula Macedo Camilo Teixeira.
+[nome].
 
-Maria Alexandra Gomes Costa.
+[nome].
 
 Enfermeiros graduados:
 
-Ema Adosinda Oliveira Silva.
+[nome].
 
-Emília Maria Pinheiro Cardoso Mendes.
+[nome].
 
-Rui Manuel Lebreiro Gaspar Araújo.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

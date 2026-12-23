@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -373,9 +375,9 @@ As presentes normas entram em vigor no dia seguinte ao da sua publicação no Di
 
 Doutoramento em Estudos Urbanos
 
-(PhD in Urban Studies)
+(PhD in [nome])
 
-Ciclo de estudos: Estudos Urbanos (Urban Studies).
+Ciclo de estudos: Estudos Urbanos ([nome]).
 
 Grau ou diploma: Doutor.
 
@@ -397,7 +399,7 @@ Plano de estudos do Doutoramento em Estudos Urbanos
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2015/11/232000000/3441634419.pdf)
 
-Olga Maria Franco Sanches - Aluna n.º 65028 - Licenciatura em Sociologia PL
+[nome] - Aluna n.º 65028 - Licenciatura em Sociologia PL
 
 02 de novembro de 2015. - O Reitor do ISCTE-IUL, Luís Antero Reto.
 

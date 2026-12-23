@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 254/2006 - AP. - Por despacho do vogal do conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde de 11 de Janeiro de 2006:
 
-Maria Helena Miranda Nunes Matos, assistente administrativa principal do quadro de pessoal deste Centro Hospitalar - autorizado o regresso ao serviço de origem a partir de 16 de Janeiro de 2006, após licença sem vencimento até 90 dias, que tinha iniciado em 1 de Dezembro de 2005.
+[nome], assistente administrativa principal do quadro de pessoal deste Centro Hospitalar - autorizado o regresso ao serviço de origem a partir de 16 de Janeiro de 2006, após licença sem vencimento até 90 dias, que tinha iniciado em 1 de Dezembro de 2005.
 
 16 de Janeiro de 2006. - O Vogal Executivo do Conselho de Administração, António Paraíso de Almeida Machado.

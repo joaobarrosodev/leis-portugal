@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ validation:
 
 # Regulamento n.º 135/2018
 
-Fernando Fidalgo Caçoilo, licenciado em engenharia mecânica, presidente da Câmara Municipal de Ílhavo,
+[nome], licenciado em engenharia mecânica, presidente da Câmara Municipal de Ílhavo,
 
 Faz público que a Assembleia Municipal de Ílhavo, em sessão extraordinária, realizada a 21 de julho de 2017, nos termos da alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 12 de julho de 2017, aprovou o Regulamento Municipal dos Equipamentos de Ílhavo.
 
@@ -534,7 +536,7 @@ a) Arquivos dos Órgãos Autárquicos:
 
 i) Câmara Municipal de Ílhavo;
 
-ii) Câmara Municipal da Vila e Couto da Ermida;
+ii) Câmara Municipal da Vila e [nome];
 
 iii) Assembleia Municipal de Ílhavo;
 
@@ -548,21 +550,21 @@ b) Arquivos do DOCMar (de temática marítima), parte integrante do CIEMar-Ílha
 
 i) Associação dos Armadores da Pesca Longínqua;
 
-ii) Comissão Reguladora do Comércio do Bacalhau;
+ii) Comissão Reguladora do Comércio [nome];
 
 iii) Parceria Geral de Pescarias;
 
-iv) Grémio dos Armadores dos Navios de Pesca de Bacalhau;
+iv) [nome];
 
 v) Empresa de Pesca de Aveiro;
 
-vi) Empresa de Pesca Brites & Vaz, Lda.;
+vi) Empresa de [nome] & Vaz, Lda.;
 
-vii) Estaleiros Manuel Maria Bolais Mónica;
+vii) Estaleiros [nome];
 
 viii) Indústria Aveirense de Pesca;
 
-ix) Octávio Lixa Filgueiras;
+ix) [nome];
 
 x) Porto de Aveiro;
 
@@ -1526,7 +1528,7 @@ e) Assegurar a organização de exposições temáticas, temporárias ou permane
 
 a) Sensibilizar e estimular o estudo técnico-científico dos bens culturais que integram as coleções do Museu, a partir de uma temática e cronologia específicas;
 
-b) Sensibilizar e estimular o estudo científico das espécies vivas residentes no Aquário de Bacalhaus e em particular do bacalhau do Atlântico;
+b) Sensibilizar e estimular o estudo científico das espécies vivas residentes no [morada] e em particular do bacalhau do Atlântico;
 
 c) Promover a divulgação, para os diferentes públicos, das coleções do Museu, através da criação de projetos educativos.
 
@@ -1542,7 +1544,7 @@ c) Um auditório com capacidade para 180 pessoas no Museu Marítimo;
 
 d) Uma cafetaria;
 
-e) Aquário de Bacalhaus destinado à preservação e exposição da espécie Bacalhau do Atlântico;
+e) Aquário de Bacalhaus destinado à preservação e exposição da espécie [nome] do Atlântico;
 
 f) Centro de Investigação e Empreendedorismo do Mar do Município de Ílhavo (CIEMar-Ílhavo), que constitui uma subunidade de investigação científico-cultural e que acolhe nas suas instalações o Serviço de Apoio à Formação e ao Emprego (SAFE);
 
@@ -1692,7 +1694,7 @@ b) Por quaisquer outros motivos julgados convenientes.
 
 O MMI integra no seu vasto espólio as seguintes coleções:
 
-a) Coleção da Pesca do Bacalhau;
+a) Coleção da Pesca [nome];
 
 b) Coleção das Fainas Agro-Marítimas da Ria;
 
@@ -1780,13 +1782,13 @@ c) O catálogo em fichas informatizadas de tipo uniforme, no sentido da sua disp
 
 O MMI conta com quatro exposições permanentes, todas elas de temática marítima, e um Aquário de Bacalhaus:
 
-a) Exposição Faina Maior/Cap. Francisco Marques, dedicada à pesca do bacalhau à linha com dóris;
+a) Exposição Faina Maior/Cap. [nome], dedicada à pesca do bacalhau à linha com dóris;
 
 b) Exposição da Ria, dedicada às fainas agromarítimas da Ria de Aveiro;
 
 c) Sala dos Mares, dedicada à identidade marítima dos Ílhavos e ao património marítimo-fluvial do território português. Esta sala inclui ainda a exposição Marear, com a evolução dos instrumentos náuticos desde os Descobrimentos Portugueses até aos nossos dias;
 
-d) Exposição da coleção de algas de Américo Teles e coleção de malacologia de Pierre Delpeut;
+d) Exposição da coleção de algas de [nome] e coleção de malacologia de [nome];
 
 e) Exposição de pintura e escultura de temática marítima;
 
@@ -1840,7 +1842,7 @@ d) ForMarÍlhavo.
 
 1 - CIEMar: unidade de investigação nas áreas de História Marítima, Antropologia Marítima, Geografia Marítima, Museologia e investigação pluridisciplinar sobre patrimónios materiais e imateriais representados no Museu e relacionados com a sua área temática.
 
-2 - DocMar: centro de documentação de temática marítima constituído pela Biblioteca, Arquivo e Imagoteca do MMI, destina-se a fomentar o desenvolvimento de projetos de investigação sobre temas marítimos, em geral, e memória das pescas, em particular:
+2 - DocMar: centro de documentação de temática marítima constituído pela Biblioteca, Arquivo e [nome], destina-se a fomentar o desenvolvimento de projetos de investigação sobre temas marítimos, em geral, e memória das pescas, em particular:
 
 a) O DocMar localiza-se nas instalações do CIEMARÍlhavo, Subunidade do Museu Marítimo de Ílhavo, constituído por diversos fundos de arquivo conforme artigo 10.º, alínea b) do presente Regulamento.
 
@@ -2096,13 +2098,13 @@ g) Zelar pela boa manutenção e limpeza de todos os espaços do MMI e do Navio 
 
 ###### Artigo 101.º — Objeto e âmbito de aplicação
 
-A presente Secção tem como objeto disciplinar a organização interna e o sistema de visitas ao Museu da Vista Alegre (doravante designado apenas MVA), que se define como um serviço público do Município de Ílhavo, em colaboração com a Vista Alegre Atlantis, S. A., aberto à comunidade em geral, que coleciona, conserva, expõe e interpreta um conjunto de artefactos culturais e históricos, associados à história da Fábrica de Porcelana da Vista Alegre e do local onde esta se encontra, com objetivos científicos, pedagógicos e lúdicos, aplicando-se, com as particularidades que emergem do competente contrato de cessão de exploração, aos seus colaboradores e aos seus utilizadores.
+A presente Secção tem como objeto disciplinar a organização interna e o sistema de visitas ao Museu da Vista Alegre (doravante designado apenas MVA), que se define como um serviço público do Município de Ílhavo, em colaboração com a Vista Alegre Atlantis, S. A., aberto à comunidade em geral, que coleciona, conserva, expõe e interpreta um conjunto de artefactos culturais e históricos, associados à história da Fábrica de [nome] e do local onde esta se encontra, com objetivos científicos, pedagógicos e lúdicos, aplicando-se, com as particularidades que emergem do competente contrato de cessão de exploração, aos seus colaboradores e aos seus utilizadores.
 
 ###### Artigo 102.º — Missão e objetivos
 
-1 - A requalificação/ampliação do Museu é o resultado de uma união de esforços entre a Vista Alegre Atlantis, SA e o Município de Ílhavo, que resultou numa recuperação e ampliação do espaço envolvente ao largo (ou terreiro) da Fábrica de Porcelana da Vista Alegre, com a intenção de devolver à comunidade, e ao público em geral, a fruição de um património único, representativo da evolução da história da porcelana em Portugal, no Lugar, Município e Região onde a fábrica se integra.
+1 - A requalificação/ampliação do Museu é o resultado de uma união de esforços entre a Vista Alegre Atlantis, SA e o Município de Ílhavo, que resultou numa recuperação e ampliação do espaço envolvente ao largo (ou terreiro) da Fábrica de [nome], com a intenção de devolver à comunidade, e ao público em geral, a fruição de um património único, representativo da evolução da história da porcelana em Portugal, no Lugar, Município e Região onde a fábrica se integra.
 
-2 - O MVA assume como missão a salvaguarda, investigação e interpretação do património industrial da Fábrica de Porcelana da Vista Alegre, inspirando e motivando os públicos para a valorização e reconhecimento da cultura industrial cerâmica.
+2 - O MVA assume como missão a salvaguarda, investigação e interpretação do património industrial da Fábrica de [nome], inspirando e motivando os públicos para a valorização e reconhecimento da cultura industrial cerâmica.
 
 3 - Pretende-se que o Museu corresponda a uma entidade cultural de caráter permanente, sem fins lucrativos, dotada de meios técnicos e administrativos que lhe permitam:
 
@@ -2146,7 +2148,7 @@ b) Garantir a acessibilidade e interpretação do património da Vista Alegre, d
 
 ###### Artigo 103.º — Localização e composição
 
-1 - O MVA encontra-se integrado na Fábrica de Porcelana da Vista Alegre, freguesia de Ílhavo (São Salvador), no lugar da Vista Alegre, 3830-292 Ílhavo.
+1 - O MVA encontra-se integrado na Fábrica de [nome], freguesia de Ílhavo (São Salvador), no lugar da Vista Alegre, 3830-292 Ílhavo.
 
 2 - A restauração/ampliação do Museu incide sobre um complexo museológico alargado que assenta na ocupação e revitalização de toda a frente edificada do Terreiro da Vista Alegre, bem como do edifício da antiga Creche.
 
@@ -2220,9 +2222,9 @@ n) Colaboração na promoção de iniciativas com interesse turístico para o Mu
 
 ###### Artigo 106.º — Identificação
 
-1 - O MVA integra um espaço museológico destinado à preservação, exposição e interpretação do património cultural da Fábrica de Porcelana da Vista Alegre cujas coleções estão identificadas no presente Regulamento, destinando-se a dar a conhecer aos seus visitantes o espaço fabril da Vista Alegre, sito no Município de Ílhavo.
+1 - O MVA integra um espaço museológico destinado à preservação, exposição e interpretação do património cultural da Fábrica de [nome] cujas coleções estão identificadas no presente Regulamento, destinando-se a dar a conhecer aos seus visitantes o espaço fabril da Vista Alegre, sito no Município de Ílhavo.
 
-2 - É ainda a partir do Museu que são operacionalizadas e geridas as visitas à Fábrica de Porcelana da Vista Alegre, à Capela de Nossa Senhora da Penha de França, datada do final do Século XVII, e ao Bairro Operário, bem como a organização de atividades culturais e educativas, reforçando-se, assim, a missão sociocultural do Museu.
+2 - É ainda a partir do Museu que são operacionalizadas e geridas as visitas à Fábrica de [nome], à Capela de Nossa Senhora da Penha de França, datada do final do Século XVII, e ao Bairro Operário, bem como a organização de atividades culturais e educativas, reforçando-se, assim, a missão sociocultural do Museu.
 
 3 - O Museu integra ainda um posto de informação turística do Município de Ílhavo, integrado na rede dos espaços de informação e divulgação turística municipais, e que terá como objetivo a divulgação dos pontos de interesse turístico existentes no Município de Ílhavo, assim como iniciativas de índole cultural e artística a decorrer na Região.
 
@@ -2346,7 +2348,7 @@ O Museu está equipado com os dispositivos de segurança indispensáveis para ga
 
 ###### Artigo 118.º — Exposições permanentes
 
-O Museu conta com uma exposição permanente, organizada em diferentes núcleos temáticos, todos ligados à história da Fábrica de Porcelana da Vista Alegre:
+O Museu conta com uma exposição permanente, organizada em diferentes núcleos temáticos, todos ligados à história da Fábrica de [nome]:
 
 a) Núcleo "A Fundação e as primeiras produções";
 
@@ -2426,7 +2428,7 @@ d) Outros fatores considerados relevantes pela direção do Museu.
 
 1 - O Serviço Educativo do MVA, devidamente integrado no Serviço Educativo Municipal de Ílhavo tem como objetivos:
 
-a) O desenvolvimento de programas educativos e lúdicos para diferentes tipos de público, designadamente escolas sitas na área do Município, que promovam o acesso ao património e à história da Fábrica de Porcelana da Vista Alegre;
+a) O desenvolvimento de programas educativos e lúdicos para diferentes tipos de público, designadamente escolas sitas na área do Município, que promovam o acesso ao património e à história da Fábrica de [nome];
 
 b) O encorajamento da interpretação e da construção de conhecimento pessoal e interpessoal sobre o património Vista Alegre, explorando conexões amplas com a indústria da porcelana, as artes decorativas o design, a história social e industrial.
 
@@ -2790,13 +2792,13 @@ i) O campo de minigolfe de Ílhavo é constituído por 18 pistas claramente defi
 
 4.9.1 - Área de rampas de Street Skate;
 
-4.9.2 - Conjunto de Mini Half Pipes;
+4.9.2 - Conjunto de Mini [nome];
 
 4.9.3 - Pista Oval.
 
 4.10 - Circuitos de Manutenção:
 
-4.10.1 - Teresa Machado localiza-se na Colónia Agrícola, na freguesia de Ílhavo (São Salvador;
+4.10.1 - [nome] localiza-se na Colónia Agrícola, na freguesia de Ílhavo (São Salvador;
 
 4.10.2 - Jardim Oudinot localiza-se na Av. do Porto Comercial, na freguesia de Gafanha da Nazaré.
 
@@ -4022,7 +4024,7 @@ O Parque constitui um empreendimento turístico dotado de infraestruturas destin
 
 ###### Artigo 190.º — Localização e composição
 
-O Parque de Campismo da Praia da Barra localiza-se na Rua Diogo Cão, n.º 125, lugar da Praia da Barra, freguesia de Gafanha da Nazaré, 3830-772 Gafanha da Nazaré e é composto por várias zonas diferenciadas destinadas a acomodar a instalação de campistas e autocaravanistas e por equipamentos de utilização comum a todos os utentes, designadamente, receção, casas de banho, balneários, equipamentos para lavagem de loiça e de roupa, cozinhas, minimercado, minigolfe, parque infantil, sala de convívio, piscina, alojamentos complementares, um parque de jogos, restaurante e snack/bar e local destinado a lavagem de carros e escoamento de águas sabonadas.
+O Parque de Campismo da Praia da Barra localiza-se na Rua [morada], lugar da Praia da Barra, freguesia de Gafanha da Nazaré, [morada] Gafanha da Nazaré e é composto por várias zonas diferenciadas destinadas a acomodar a instalação de campistas e autocaravanistas e por equipamentos de utilização comum a todos os utentes, designadamente, receção, casas de banho, balneários, equipamentos para lavagem de loiça e de roupa, cozinhas, minimercado, minigolfe, parque infantil, sala de convívio, piscina, alojamentos complementares, um parque de jogos, restaurante e snack/bar e local destinado a lavagem de carros e escoamento de águas sabonadas.
 
 ###### Artigo 191.º — Horário de funcionamento
 
@@ -5026,9 +5028,9 @@ Os Cais são equipamentos abertos ao público em geral com caráter permanente, 
 
 ###### Artigo 254.º — Localização e composição
 
-1 - O Cais dos Pescadores da Costa Nova situa-se na Avenida José Estêvão, n.º 262, freguesia da Gafanha da Encarnação, 3830-453 Gafanha da Encarnação e é composto por trapiches, lugares de amarração, armazéns de aprestos, rampa de manobra com guincho para reparação e manutenção das embarcações e vedações e portões de acesso ao cais.
+1 - O Cais dos Pescadores da Costa Nova situa-se na Avenida [morada], freguesia da Gafanha da Encarnação, [morada] Gafanha da Encarnação e é composto por trapiches, lugares de amarração, armazéns de aprestos, rampa de manobra com guincho para reparação e manutenção das embarcações e vedações e portões de acesso ao cais.
 
-2 - O Cais dos Pescadores da Mota situa-se no Largo da Bruxa, freguesia da Gafanha da Encarnação, 3830-488 Gafanha da Encarnação e é composto por trapiches, lugares de amarração, armazéns de aprestos, rampa de manobra com guincho para reparação e manutenção das embarcações.
+2 - O Cais dos Pescadores [nome] situa-se no Largo da Bruxa, freguesia da Gafanha da Encarnação, 3830-488 Gafanha da Encarnação e é composto por trapiches, lugares de amarração, armazéns de aprestos, rampa de manobra com guincho para reparação e manutenção das embarcações.
 
 3 - O Cais dos Pescadores da Gafanha D'Aquém situa-se na Rua do Norte, na Gafanha da d'Aquém, na freguesia de Ílhavo, São Salvador e é composto por trapiches, lugares de amarração e rampa de manobra para reparação e manutenção das embarcações.
 
@@ -6034,7 +6036,7 @@ a) Biblioteca Municipal de Ílhavo, aprovado na Reunião de Câmara de 18 de abr
 
 b) Cais dos Pescadores da Costa Nova, aprovado em Reunião de Câmara de 21 de novembro de 2012 e na Reunião de Assembleia Municipal de 12 de dezembro de 2012;
 
-c) Cais dos Pescadores da Mota, aprovado em Reunião de Câmara de 21 de novembro de 2012 e na Reunião de Assembleia Municipal de 12 de dezembro de 2012;
+c) Cais dos Pescadores [nome], aprovado em Reunião de Câmara de 21 de novembro de 2012 e na Reunião de Assembleia Municipal de 12 de dezembro de 2012;
 
 d) Centro de Documentação de Ílhavo, aprovado em Reunião de Câmara de 08 de novembro de 2012 e na Reunião da Assembleia Municipal de 23 de novembro de 2012;
 

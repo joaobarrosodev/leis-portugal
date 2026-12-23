@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, e no âmbito das competências próprias constantes do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, do [Decreto-Lei n.º 215/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2007-638538), de 29 de Maio, da Portaria n.º 639/2007, de 30 de Maio, do [Decreto-Lei n.º 42/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2001-319948), de 9 de Fevereiro e do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, que aprovaram, respectivamente, a Lei-quadro dos Institutos Públicos, o diploma orgânico e os estatutos do Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, IP), a criação das Secções de Processo Executivo do Sistema de Segurança Social e o regime das despesas públicas, o Conselho Directivo do mesmo Instituto delibera:
 
-1 - Delegar nos Coordenadores das Secções de Processo Executivo do Sistema de Segurança Social, Lic. Rosa Maria Oliveira Almeida (Aveiro), Lic. Paula Cristina das Dores Guerreiro Roque (Beja), Lic. Joana da Silva Martins Machado (Braga), Lic. Francisco Joaquim Jerónimo (Bragança), Lic. Ana Cristina Campos Costa Silva (Castelo Branco), Lic. Sofia Isabel das Neves Domingues (Coimbra), Lic. Carla Maria Pereira da Silva (Évora), Lic. Maria Margarida Martins Alves (Faro), Lic. António Manuel Pina Fonseca (Guarda), Lic. Fernando Manuel Vieira Brites (Leiria), Lic. Sónia Cristina dos Santos Loureiro Ferreira (Lisboa II), Lic. Cristina Maria Biscaya (Portalegre), Lic. Manuela Cristina do Vale Teixeira (Porto I), Lic. Cláudia Maria Moutinho Teixeira Andrade (Porto II), Lic. Maria Alcina Chaves (Santarém), Lic. Ana Cristina Viegas Pata Casa Branca (Setúbal), Lic. Maria Filomena Dias Fernandes (Viana do Castelo) e Lic. Maria João Rodrigues Fernandes (Vila Real), Lic. Alexandra Maria Viçoso (Viseu) e Lic. Carla Irene Costa Farto (SPET 100), relativamente ao pessoal e aos serviços das respectivas Secções de Processo Executivo, a competência para a prática dos seguintes actos:
+1 - Delegar nos Coordenadores das Secções de Processo Executivo do Sistema de Segurança Social, Lic. [nome] (Aveiro), Lic. [nome] (Beja), Lic. [nome] (Braga), Lic. [nome] (Bragança), Lic. [nome] (Castelo Branco), Lic. [nome] (Coimbra), Lic. [nome] (Évora), Lic. [nome] (Faro), Lic. [nome] (Guarda), Lic. [nome] (Leiria), Lic. [nome] (Lisboa II), Lic. [nome] (Portalegre), Lic. [nome] (Porto I), Lic. [nome] (Porto II), Lic. [nome] (Santarém), Lic. [nome] Casa Branca (Setúbal), Lic. [nome] (Viana do Castelo) e Lic. [nome] (Vila Real), Lic. [nome] (Viseu) e Lic. [nome] (SPET 100), relativamente ao pessoal e aos serviços das respectivas Secções de Processo Executivo, a competência para a prática dos seguintes actos:
 
 1.1 - Autorizar despesas com aquisições de bens e serviços decorrentes da actividade da respectiva unidade orgânica até ao montante de (euro)250, 00 (duzentos e cinquenta euros), desde que não se trate de aquisições da competência do Departamento de Apoio Técnico ou a sua urgência o justifique;
 
@@ -142,7 +144,7 @@ Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Admin
 
 3 - Determinar que as competências ora delegadas relativamente à Secção de Processo Executivo Lisboa II são exercidas no âmbito dos processos de execução de dívidas relativos a contribuintes cuja terminação de número de identificação fiscal seja 0, 6, 7, 8 e 9.
 
-4 - Determinar que enquanto se mantiver a afectação da Coordenadora da Secção de Processo Executivo Lisboa I, Licenciada Anabela Sofia Gonçalves Santos ao desenvolvimento do Novo Modelo de Gestão da Dívida, as competências inerentes à Secção de Processo Executivo Lisboa I, são exercidas pela Licenciada Carla Irene Costa Farto, nos termos das competências delegadas no n.os 1 e 3 da presente deliberação.
+4 - Determinar que enquanto se mantiver a afectação da Coordenadora da Secção de Processo Executivo Lisboa I, Licenciada [nome] ao desenvolvimento do Novo Modelo de Gestão da Dívida, as competências inerentes à Secção de Processo Executivo Lisboa I, são exercidas pela Licenciada [nome], nos termos das competências delegadas no n.os 1 e 3 da presente deliberação.
 
 5 - Determinar que as competências ora delegadas relativamente à Secção de Processo Executivo Porto I são exercidas no âmbito dos processos de execução de dívidas relativos a contribuintes cuja sede se situe nos concelhos de Porto, Matosinhos, Maia, Valongo, Vila do Conde, Póvoa de Varzim e Trofa.
 
@@ -150,7 +152,7 @@ Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Admin
 
 7 - Determinar que as competências ora delegadas no Coordenador da SPET 100, no âmbito do n.º 1.12 da presente delegação de competências, têm âmbito geográfico nacional.
 
-8 - Determinar que as competências delegadas no âmbito no n.º 1 da presente deliberação podem ser exercidas, relativamente a todas as Secções de Processo Executivo, pela Directora do Departamento de Gestão da Dívida, Lic. Ana Margarida Magalhães Vasques.
+8 - Determinar que as competências delegadas no âmbito no n.º 1 da presente deliberação podem ser exercidas, relativamente a todas as Secções de Processo Executivo, pela Directora do Departamento de Gestão da Dívida, Lic. [nome].
 
 9 - Nos termos do disposto no artigo 36.º do Código do Procedimento Administrativo, as competências ora delegadas podem ser objecto de subdelegação, com excepção das constantes dos pontos 1.1 a 1.8, 1.12, 1.13 e 1.16.
 
@@ -158,6 +160,6 @@ Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Admin
 
 11 - São revogadas as deliberações n.os 1601/2008, de 22 de Maio, 535/2009, de 5 de Fevereiro e 1226/2009, de 8 de Abril, publicadas no Diário da República, 2.ª série, n.º 111, de 11 de Junho de 2008, n.º 37, de 23 de Fevereiro de 2009 e n.º 81, de 27 de Fevereiro de 2009, respectivamente.
 
-29 de Outubro de 2009. - O Conselho Directivo: José Augusto Antunes Gaspar - Nelson da Silva Ferreira - Joaquina Maria Franco - Noémia Goulart.
+29 de Outubro de 2009. - O Conselho Directivo: [nome] - [nome] - [nome] - [nome].
 
 202537263

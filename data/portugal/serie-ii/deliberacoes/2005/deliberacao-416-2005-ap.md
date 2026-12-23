@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 416/2005 - AP
 
-Deliberação n.º 416/2005 - AP. - Por deliberação do conselho de administração de 6 de Janeiro de 2005, Carlos Filipe Gomes Grosso Roque e Teresa Maria Paulo da Silva - nomeados, após concurso interno de acesso limitado, assistentes administrativos especialistas do quadro deste Hospital, ficando exonerados do lugar anterior a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 416/2005 - AP. - Por deliberação do conselho de administração de 6 de Janeiro de 2005, [nome] - nomeados, após concurso interno de acesso limitado, assistentes administrativos especialistas do quadro deste Hospital, ficando exonerados do lugar anterior a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 7 de Janeiro de 2005. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.

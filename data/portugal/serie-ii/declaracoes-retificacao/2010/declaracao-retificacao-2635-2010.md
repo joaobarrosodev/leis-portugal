@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Por terem saído com inexactidão os n.os 5 e 10 do aviso n.º 25717/2010, publi
 
 No n.º 5, onde se lê «Caracterização do Posto de Trabalho: Elaborar os projectos de orçamento de funcionamento e de investimento; organizar e manter actualizada a contabilidade, de acordo com as regras da contabilidade pública; preparar e elaborar a prestação anual de contas no NAL na DRE Alentejo.» deve ler-se «Caracterização do posto de trabalho - posto de trabalho previsto na Divisão de Orçamento e Contabilidade da Direcção de Serviços Financeiros, com a seguinte caracterização: elaborar os projectos de orçamento de funcionamento e de investimento; organizar e manter actualizada a contabilidade, de acordo com as regras da contabilidade pública; preparar e elaborar a prestação anual de contas no NAL na DRE Alentejo.».
 
-No n.º 10, onde se lê «sita na morada atrás referida» deve ler-se «sita na Avenida da República, 79, 1069-218 Lisboa.».
+No n.º 10, onde se lê «sita na morada atrás referida» deve ler-se «sita na Avenida [morada], [morada] Lisboa.».
 
 O prazo para a apresentação de candidaturas estabelecido no n.º 1 do aviso n.º 25717/2010 recomeça a sua contagem a partir da presente publicação.
 

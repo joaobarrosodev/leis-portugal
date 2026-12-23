@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Deliberação n.º 2173/2002 - AP. - Por despacho de 30 de Julho de 2002 do conselho de administração deste Centro:
 
-Ludovina Lisboa Branco Ferreira Pessoa, Maria Cândida Monteiro Vaz e Maria Soledade Correia Neves, enfermeiras-chefes, nível 2, do quadro deste Centro - autorizadas a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Agosto de 2002, pelo período de um ano.
+[nome], [nome], enfermeiras-chefes, nível 2, do quadro deste Centro - autorizadas a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Agosto de 2002, pelo período de um ano.
 
 Por deliberação de 27 de Agosto de 2002 do conselho de administração deste Centro:
 
-Maria Ercília Simões Bilro, enfermeira-chefe, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2002, pelo período de um ano.
+[nome], enfermeira-chefe, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2002, pelo período de um ano.
 
-Maria da Conceição Ferreira Cruz, enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2002, pelo período de um ano.
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2002, pelo período de um ano.
 
-Sónia Cristina Pessoa Lopes Querido, enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2002, pelo período de seis meses.
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2002, pelo período de seis meses.
 
-Maria Clara Patrício Machado, enfermeira especialista, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2002, pelo período de seis meses.
+[nome], enfermeira especialista, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2002, pelo período de seis meses.
 
 17 de Setembro de 2002. - O Administrador Hospitalar, Carlos Luís Neves Gante Ribeiro.

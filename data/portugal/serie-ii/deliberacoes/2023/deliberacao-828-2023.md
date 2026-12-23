@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:221029324:por
 title: Deliberação n.º 828/2023
 short_title: null
-summary: Designação do mestre Rui Miguel Amorim de Velasco Martins, em comissão de serviço, pelo período de três anos, renovável,
-  no cargo de diretor de serviços de Estudos, Avaliação e Prospetiva
+summary: Designação do mestre [nome], em comissão de serviço, pelo período de três anos, renovável, no cargo de diretor de
+  serviços de Estudos, Avaliação e Prospetiva
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Pelo [Aviso n.º 5822/2023](https://diariodarepublica.pt/dr/detalhe/aviso/5822-2023-210488178), de 20 de março, publicado na 2.ª série do Diário da República e divulgado na Bolsa de Emprego Público com o código de oferta OE202203/0723, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 1.º grau - Diretor de Serviços de Estudos, Avaliação e Prospetiva do IMT, I. P. - autorizado por deliberação do Conselho Diretivo de 02 de fevereiro de 2023.
 
-Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, na sua versão atual, o Conselho Diretivo do IMT, I. P. designa o mestre, Rui Miguel Amorim de Velasco Martins, em comissão de serviço pelo período de três anos, renovável, no cargo de Diretor de Serviços de Estudos, Avaliação e Prospetiva do Instituto da Mobilidade e dos Transportes, I. P., com os seguintes fundamentos:
+Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, na sua versão atual, o Conselho Diretivo do IMT, I. P. designa o mestre, [nome], em comissão de serviço pelo período de três anos, renovável, no cargo de Diretor de Serviços de Estudos, Avaliação e Prospetiva do Instituto da Mobilidade e dos Transportes, I. P., com os seguintes fundamentos:
 
 Detém os requisitos legais para o exercício de cargos dirigentes, possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotado da necessária competência e aptidão para o exercício do cargo, conforme resulta do respetivo resumo curricular, anexo à presente deliberação, podendo exercer a opção prevista no n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro.
 
@@ -107,44 +109,6 @@ A presente designação, que tem cabimento no orçamento de funcionamento do IMT
 
 Nota curricular
 
-I - Dados pessoais
-
-Nome: Rui Miguel Amorim de Velasco Martins
-
-Data de nascimento: [data]
-
-II - Formação académica e Profissional:
-
-Programa Doutoral Alterações Climáticas e Desenvolvimento Sustentável (parte curricular) - Instituto de Ciências Sociais da Universidade de Lisboa
-
-Mestrado em Geografia Humana e Planeamento Regional e Local - Faculdade de Letras da Universidade de Lisboa
-
-Licenciatura em Geografia Humana e Planeamento Regional - Faculdade de Letras da Universidade de Lisboa
-
-Curso Intergraph de Sistemas de Informação Geográfica - Instituto de Formação de Quadros
-
-III - Experiência Profissional
-
-IMT
-
-2020-2023 - Diretor de Serviços de Estudos, Avaliação e Prospetiva (em regime de substituição), responsável pela coordenação do trabalho da unidade orgânica em diversas áreas, com destaque para a realização do Plano Ferroviário Nacional, a avaliação do PART e ProTRANSP, a realização dos Anuários Estatísticos da Mobilidade e dos Transportes, a coordenação do grupo de trabalho para a criação da Entidade de Gestão do Sistema Intermodal da Região de Coimbra e o desenvolvimento da componente multimodal do Ponto Nacional de Acesso, no âmbito dos sistemas inteligentes de transportes.
-
-2016-2020 - Técnico superior na Direção de Serviços de Estudos, Avaliação e Prospetiva responsável, designadamente, pelo acompanhamento de vários projetos europeus no domínio da mobilidade sustentável e inteligente, pela representação externa de Portugal ao nível da Comissão Europeia e da Organização das Nações Unidas, pela avaliação do Programa de Apoio à Redução Tarifária (PART), pelo desenvolvimento do sistema nacional de dados de transporte público (STePP) e pela coordenação do grupo de trabalho de transportes para a Estratégia Nacional de Adaptação às Alterações Climáticas.
-
-PCM
-
-2007-2016 - Técnico superior responsável pela realização de relatórios estratégicos, de apoio à decisão política, na área económica.
-
-Bentley Systems
-
-2002-2007 - Coordenação da representação nacional da empresa Bentley Systems, com responsabilidade ao nível do desenvolvimento de negócios e gestão de parceiros.
-
-ARTOP Aerotopográfica
-
-1999-2001 - Responsável da Unidade de Controlo de Qualidade Cartográfica 1999-1999 - Especialista em Controlo de Qualidade Cartográfica
-
-Ministério da Educação
-
-1996-1998 - Professor de Geografia
+[…]
 
 316732927

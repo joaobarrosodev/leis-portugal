@@ -4,7 +4,7 @@ id: pt:dre:1075222:por
 title: Declaração de Rectificação n.º 1740/2010
 short_title: null
 summary: Rectifica o despacho de nomeação, a título provisório, do procurador-adjunto, em regime de estágio, do licenciado
-  Luís Miguel Reis da Silva Garcia
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Declaração de rectificação n.º 1740/2010
 
 Por ter saído com inexactidão o despacho do Conselheiro Procurador-Geral da República n.º 12901/2010, publicado no Diário da República, 2.ª série, n.º 154, de 10 de Agosto de 2010, rectifica-se o mesmo e, assim, onde se lê:
 
-«Lic. Luís Miguel Reis da Silva Garcia - Auditor de Justiça, nomeado a título provisório procurador-adjunto, em regime de estágio, com efeitos a partir de 5 de Julho de 2010»
+«Lic. [nome] - Auditor de Justiça, nomeado a título provisório procurador-adjunto, em regime de estágio, com efeitos a partir de 5 de Julho de 2010»
 
 deve ler-se:
 
-«Licenciado Luís Miguel Reis da Silva Garcia - auditor de justiça, nomeado a título provisório procurador-adjunto, em regime de estágio, para a comarca de Beja, com efeitos a partir de 5 de Julho de 2010»
+«Licenciado [nome] - auditor de justiça, nomeado a título provisório procurador-adjunto, em regime de estágio, para a comarca de Beja, com efeitos a partir de 5 de Julho de 2010»
 
 20 de Agosto de 2010. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.
 

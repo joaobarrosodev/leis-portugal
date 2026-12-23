@@ -4,7 +4,7 @@ id: pt:dre:1739330:por
 title: Declaração n.º 259/2009
 short_title: null
 summary: 'Reconhecimento do interesse ambiental da actividade e das iniciativas promovidas ou a promover, durante o período
-  de 1 de Julho de 2009 a 31 de Dezembro de 2010, pela Salta Fronteiras Associação, pessoa
+  de 1 de Julho de 2009 a 31 de Dezembro de 2010, pela [nome], pessoa
 
   colectiva n.º 505190133'
 jurisdiction: portugal
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Declaração n.º 259/2009
 
-Nos termos do n.º 10 do artigo 62.º do Estatuto dos Benefícios Fiscais, aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de Julho, alterado pelo [Decreto-Lei n.º 108/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), de 26 de Junho, reconhece-se o interesse ambiental da actividade e das iniciativas promovidas ou a promover, durante o período de 1 de Julho de 2009 a 31 de Dezembro de 2010, pela Salta Fronteiras Associação, pessoa colectiva n.º 505190133.
+Nos termos do n.º 10 do artigo 62.º do Estatuto dos Benefícios Fiscais, aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de Julho, alterado pelo [Decreto-Lei n.º 108/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), de 26 de Junho, reconhece-se o interesse ambiental da actividade e das iniciativas promovidas ou a promover, durante o período de 1 de Julho de 2009 a 31 de Dezembro de 2010, pela [nome], pessoa colectiva n.º 505190133.
 
 21 de Julho de 2009. - O Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, Francisco Carlos da Graça Nunes Correia.
 

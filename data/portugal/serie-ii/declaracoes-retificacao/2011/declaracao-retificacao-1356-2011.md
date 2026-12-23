@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Declaração de rectificação n.º 1356/2011
 
 Por ter saído com inexactidão o despacho (extracto) n.º 10033/2011 no Diário da República, 2.ª série, n.º 153, de 10 de Agosto de 2011, a p. 32954, rectifica-se que, na parte final, onde se lê:
 
-«David do Rio Martins, e no escalão 2, os inspectores, Luís Manuel da Rocha Pinto, António José Cabrita Deus Oliveira e Paulo Marcos da Silva Peixoto.»
+«[nome], e no escalão 2, os inspectores, [nome], [nome].»
 
 deve ler-se:
 
-«David do Rio Martins, Luís Manuel da Rocha Pinto, António José Cabrita Deus Oliveira e Paulo Marcos da Silva Peixoto.»
+«[nome], [nome], [nome].»
 
 23 de Agosto de 2011. - Pela Directora da Unidade, João Prata Augusto.
 

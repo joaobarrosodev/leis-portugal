@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Assim:
 
 Ao abrigo do disposto do n.º 1 do artigo 10.º dos Estatutos da CP - Caminhos de Ferro Portugueses, E. P., e nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o licenciado Miguel Nuno Simões Nunes Ferreira Setas do cargo de vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
+1 - Exonerar, a seu pedido, o licenciado [nome] do cargo de vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
 
 2 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação, cessando igualmente a situação de requisição do ora exonerado.
 

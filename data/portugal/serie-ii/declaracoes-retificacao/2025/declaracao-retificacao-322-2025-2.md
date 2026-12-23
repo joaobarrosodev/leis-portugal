@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 243, de 16 de dezembro de 2024, o [Aviso (extrato) n.º 28218/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/28218-2024-900163776), de 16 de dezembro, retificado pela [Declaração de Retificação n.º 218/2025/2](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/218-2025-909334308), publicada no Diário da República, 2.ª série, n.º 42, de 28 de fevereiro de 2025, procede-se à seguinte retificação:
 
-No n.º 17, onde se lê «Ministra Plenipotenciária de 1.ª classe Maria Manuela Freitas Bairos, por nomeação da Embaixadora de Portugal em Díli, Maria Manuela Freitas Bairos» deve ler-se «Secretária de Embaixada Adriana Figueiroa Andrade, por nomeação da Embaixadora de Portugal em Díli, Maria Manuela Freitas Bairos».
+No n.º 17, onde se lê «Ministra Plenipotenciária de 1.ª classe [nome], por nomeação da Embaixadora de Portugal em Díli, [nome]» deve ler-se «Secretária de Embaixada [nome], por nomeação da Embaixadora de Portugal em Díli, [nome]».
 
 25 de março de 2025. - O Diretor-Geral dos Assuntos Consulares e das Comunidades Portuguesas, Luís Manuel Fernandes de Menezes de Almeida Ferraz.
 

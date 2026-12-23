@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 1903/2001 (2.ª série)
 
-Portaria n.º 1903/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por escolha, ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 217.º do EMFAR, os primeiros-tenentes da classe de fuzileiros (22885) Pedro Nuno Pereira de Freitas Coroado, (23685) Artur José Figueiredo Mariano Alves, (26285) Henrique José Marques Alberto, (20285) Joaquim Almeida Gabriel e (26385) Rui Manuel da Graça Lopes Carrilho, todos no quadro, que satisfazem as condições gerais e especiais de promoção fixadas respectivamente nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 1 de Outubro de 2001, data a partir da qual se lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência das vacaturas ocorridas em 1 de Janeiro de 1999 resultantes da promoção ao posto imediato dos capitães-tenentes (200672) José António Ruivo, (262473), José da Conceição Góis, (225474) João Baptista da Cruz Hermenegildo, (230671) Luís Pereira Coutinho Sanches de Baena e (206774) João Manuel Coelho Pereira Serra, ficando colocados no 1.º escalão do novo posto.
+Portaria n.º 1903/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por escolha, ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 217.º do EMFAR, os primeiros-tenentes da classe de fuzileiros ([número]) [nome], ([número]) [nome], ([número]) [nome], ([número]) [nome] e ([número]) [nome], todos no quadro, que satisfazem as condições gerais e especiais de promoção fixadas respectivamente nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 1 de Outubro de 2001, data a partir da qual se lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência das vacaturas ocorridas em 1 de Janeiro de 1999 resultantes da promoção ao posto imediato dos capitães-tenentes ([número]) [nome], ([número]), [nome], ([número]) [nome], ([número]) [nome] e ([número]) [nome], ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do (60378) capitão-tenente da classe de fuzileiros Manuel Leão de Seabra.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do ([número]) capitão-tenente da classe de fuzileiros [nome].
 
 9 de Novembro de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ Nomeados definitivamente, precedendo concurso, na categoria de Assistentes Admin
 
 Pessoal pertencente ao quadro de pessoal do Hospital:
 
-Rui Manuel Paiva Cabral, Escalão 1, Índice 269.
+[nome], Escalão 1, Índice 269.
 
-Leonel Alves dos Santos, Escalão 1, Índice 269.
+[nome], Escalão 1, Índice 269.
 
-Vera Patrícia Pinto Correia, Escalão 1, Índice 269
+[nome], Escalão 1, Índice 269
 
 Os mesmos consideram-se exonerados da anterior categoria à data da aceitação do novo lugar.
 

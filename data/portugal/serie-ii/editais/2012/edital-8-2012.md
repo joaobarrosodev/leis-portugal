@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -216,19 +218,19 @@ Actividades de extensão cultural e participação em projectos de natureza soci
 
 13 - A composição do júri é a seguinte:
 
-Presidente: Fernando Miguel de Matos Vasconcelos Almeida, Director da Escola Superior de Educação do Instituto Politécnico de Setúbal.
+Presidente: [nome], Director da Escola Superior de Educação do Instituto Politécnico de Setúbal.
 
 Vogais
 
-Abel Hermínio Lourenço Correia, Prof. Associado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa;
+[nome], Prof. Associado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa;
 
-António Fernando Boleto Rosado, Prof. Associado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa;
+[nome], Prof. Associado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa;
 
-António José Serôdio Fernandes, Prof. Associado da Escola de Ciências da Vida e do Ambiente da Universidade de Trás os Montes de Alto Douro;
+[nome], Prof. Associado da Escola de Ciências da Vida e do Ambiente da Universidade de Trás os Montes de Alto Douro;
 
-Carlos Jorge Pinheiro Colaço, Prof. Associado c/Agregação da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa;
+[nome], Prof. Associado c/Agregação da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa;
 
-José Pedro Sarmento Rebocho Lopes, Prof. Associado da Faculdade de Desporto da Universidade do Porto;
+[nome], Prof. Associado da Faculdade de Desporto da Universidade do Porto;
 
 14 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

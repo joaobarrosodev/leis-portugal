@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Por deliberação de 28 de Abril de 2008, do Conselho Directivo da Administração Regional de Saúde do Centro, I. P.:
 
-Foi autorizada a transferência, com efeitos a 1 de Junho de 2008, da Enfermeira Graduada Hermínia Maria de Jesus dos Santos Matos, do quadro de pessoal dos Hospitais da Universidade de Coimbra para o quadro de pessoal do Hospital do Arcebispo João Crisóstomo - Cantanhede, ao abrigo do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro e alínea r) do n.º 2 artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio. (Não carece de fiscalização prévia.)
+Foi autorizada a transferência, com efeitos a 1 de Junho de 2008, da Enfermeira [nome], do quadro de pessoal dos Hospitais da Universidade de Coimbra para o quadro de pessoal do Hospital do Arcebispo [nome] - Cantanhede, ao abrigo do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro e alínea r) do n.º 2 artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio. (Não carece de fiscalização prévia.)
 
 9 de Maio de 2008. - O Presidente do Conselho de Administração, Jorge Manuel Pereira Martins.

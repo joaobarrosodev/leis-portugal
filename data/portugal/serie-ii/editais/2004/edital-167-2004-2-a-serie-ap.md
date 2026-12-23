@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Edital n.º 167/2004 (2.ª série) - AP. - Armando França Rodrigues Alves, presidente da Câmara Municipal de Ovar:
 
-Faz público, nos termos do artigo 29.º, n.º 2, do [Decreto-Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2001-362317), de 8 de Setembro, e 91.º, da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro que, por deliberação da Câmara Municipal, na sua reunião realizada no dia 18 de Dezembro de 2003, tomada ao abrigo do disposto nos artigos 43.º e 94.º, n.º 1, da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, 20.º, n.º 2, alínea b), da [Lei n.º 159/99](https://diariodarepublica.pt/dr/detalhe/lei/159-1999-570562), de 14 de Setembro, e 64.º, n.º 2, alínea m), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, foi proferida decisão final de classificação de interesse municipal do centro histórico de Pereira Jusã, designadamente a casa da capela de Nossa Senhora da Conceição e Sagrada Família e casa da antiga câmara ou tribunal e respectiva zona de protecção, na freguesia de Válega, concelho de Ovar, distrito de Aveiro.
+Faz público, nos termos do artigo 29.º, n.º 2, do [Decreto-Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2001-362317), de 8 de Setembro, e 91.º, da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro que, por deliberação da Câmara Municipal, na sua reunião realizada no dia 18 de Dezembro de 2003, tomada ao abrigo do disposto nos artigos 43.º e 94.º, n.º 1, da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, 20.º, n.º 2, alínea b), da [Lei n.º 159/99](https://diariodarepublica.pt/dr/detalhe/lei/159-1999-570562), de 14 de Setembro, e 64.º, n.º 2, alínea m), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, foi proferida decisão final de classificação de interesse municipal do centro histórico de [nome], designadamente a casa da capela de Nossa Senhora da Conceição e Sagrada Família e casa da antiga câmara ou tribunal e respectiva zona de protecção, na freguesia de Válega, concelho de Ovar, distrito de Aveiro.
 
 Os imóveis ficam sujeitos às disposições legais em vigor, designadamente, da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, não podendo ali, nomeadamente, ser realizadas quaisquer alterações sem a necessária aprovação das entidades competentes e incidindo sobre os mesmos um conjunto de prescrições constantes de normas de protecção dos bens culturais classificados previstas nos artigos 31.º a 50.º da referida lei.
 
@@ -112,7 +114,7 @@ O presente edital será publicado na 2.ª série do Diário da República e a de
 
 E para constar se publica este e outros de igual teor, que vão ser afixados nos lugares de estilo.
 
-E eu, Eduardo Manuel Ramos Teixeira, director do Departamento Administrativo e Financeiro da Câmara Municipal de Ovar, o subscrevi.
+E eu, [nome], director do Departamento Administrativo e Financeiro da Câmara Municipal de Ovar, o subscrevi.
 
 9 de Janeiro de 2004. - O Presidente da Câmara, Armando França Rodrigues Alves.
 

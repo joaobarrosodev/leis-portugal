@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 305/2000 (2.ª série)
 
-Declaração n.º 305/2000 (2.ª série). - Para os devidos efeitos se declara que Maria da Graça Caldeira Alves, Maria Carolina de Jesus Oliveira Fernandes, Nélia da Conceição Soares Godinho Pires, Eufémia da Visitação Custódio e Maria Vitória Oliveira Brito Franco, candidatas classificadas, respectivamente, em 3.º, 4.º, 12.º, 13.º e 15.º lugares no concurso interno de ingresso para o provimento de 12 lugares vagos na categoria e carreira de auxiliar administrativo do grupo de pessoal auxiliar do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 57, de 8 de Março de 2000, foram retiradas da lista de classificação final, por não terem feito a apresentação dos documentos necessários ao provimento no prazo fixado.
+Declaração n.º 305/2000 (2.ª série). - Para os devidos efeitos se declara que [nome], [nome], [nome], [nome], candidatas classificadas, respectivamente, em 3.º, 4.º, 12.º, 13.º e 15.º lugares no concurso interno de ingresso para o provimento de 12 lugares vagos na categoria e carreira de auxiliar administrativo do grupo de pessoal auxiliar do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 57, de 8 de Março de 2000, foram retiradas da lista de classificação final, por não terem feito a apresentação dos documentos necessários ao provimento no prazo fixado.
 
 6 de Setembro de 2000. - O Director de Serviços de Administração Geral, Abel Carlos R. Santos Martins.

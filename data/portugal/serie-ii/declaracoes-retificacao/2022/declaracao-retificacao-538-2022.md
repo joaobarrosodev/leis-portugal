@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Declaração de Retificação n.º 538/2022
 
-Por ter sido publicado com inexatidão o [Despacho n.º 6804/2022](https://diariodarepublica.pt/dr/detalhe/despacho/6804-2022-184105915), inserto no Diário da República, 2.ª série, n.º 104, de 30 de maio de 2022, referente à nomeação de adjunta do Agrupamento de Escolas Dr.ª Laura Ayres, procede-se à retificação. Assim, onde se lê:
+Por ter sido publicado com inexatidão o [Despacho n.º 6804/2022](https://diariodarepublica.pt/dr/detalhe/despacho/6804-2022-184105915), inserto no Diário da República, 2.ª série, n.º 104, de 30 de maio de 2022, referente à nomeação de adjunta do Agrupamento de Escolas Dr.ª [nome], procede-se à retificação. Assim, onde se lê:
 
-«No uso das competências que a lei me confere enquanto diretora do Agrupamento de Escolas Dr.ª Laura Ayres, e dando cumprimento ao n.º 3 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações que lhe sucederam, nomeio, para o desempenho do cargo de adjunta, a docente do quadro do grupo de recrutamento 420, Maria da Graça Costa Coelho.»
+«No uso das competências que a lei me confere enquanto diretora do Agrupamento de Escolas Dr.ª [nome], e dando cumprimento ao n.º 3 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações que lhe sucederam, nomeio, para o desempenho do cargo de adjunta, a docente do quadro do grupo de recrutamento 420, [nome].»
 
 deve ler-se:
 
-«No uso das competências que a lei me confere enquanto diretora do Agrupamento de Escolas Dr.ª Laura Ayres, e dando cumprimento ao n.º 3 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações que lhe sucederam, nomeio, para o desempenho do cargo de adjunta, a docente do quadro do grupo de recrutamento 430, Maria da Graça Costa Coelho.»
+«No uso das competências que a lei me confere enquanto diretora do Agrupamento de Escolas Dr.ª [nome], e dando cumprimento ao n.º 3 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações que lhe sucederam, nomeio, para o desempenho do cargo de adjunta, a docente do quadro do grupo de recrutamento 430, [nome].»
 
 30 de maio de 2022. - A Diretora, Maria da Conceição Borrega Rapoula Morgado Bernardes.
 

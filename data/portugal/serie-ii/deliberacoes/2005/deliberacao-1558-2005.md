@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1558/2005. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 24 de Outubro de 2005, que ratificou o despacho do seu presidente de 6 de Outubro de 2005:
 
-Juíza Maria da Luz de Jesus Cardoso Rodrigues de Gouveia - dado por findo o destacamento no Tribunal Administrativo e Fiscal de Beja, devendo regressar ao lugar de origem no Tribunal Administrativo e Fiscal de Penafiel, com efeitos reportados a 6 de Outubro de 2005.
+Juíza [nome] - dado por findo o destacamento no Tribunal Administrativo e Fiscal de Beja, devendo regressar ao lugar de origem no Tribunal Administrativo e Fiscal de Penafiel, com efeitos reportados a 6 de Outubro de 2005.
 
 28 de Outubro de 2005. - O Presidente, Manuel Fernando dos Santos Serra.

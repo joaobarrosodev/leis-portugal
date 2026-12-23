@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ e) Os professores catedráticos têm direito à utilização de um capelo confec
 
 Insígnias
 
-O traje doutoral é rematado com a medalha, ex-libris da Universidade, inspirada no selo criado em 1914 pelo arquitecto Raul Lino, pendente de uma fita de seda da cor da Faculdade de origem ou, na cor branca, no caso de pertencer à equipa reitoral (fig. 6).
+O traje doutoral é rematado com a medalha, ex-libris da Universidade, inspirada no selo criado em 1914 pelo arquitecto [nome], pendente de uma fita de seda da cor da Faculdade de origem ou, na cor branca, no caso de pertencer à equipa reitoral (fig. 6).
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2005/04/080000000/0664706648.pdf)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ Por despachos do director da Faculdade, proferidos por delegação:
 
 De 13 de Outubro de 2006:
 
-Foi concedida equiparação a bolseiro fora do País à Doutora Maria Inês Ferreira Águeda de Azevedo, professora auxiliar, no período de 26 a 28 de Outubro de 2006.
+Foi concedida equiparação a bolseiro fora do País à Doutora [nome], professora auxiliar, no período de 26 a 28 de Outubro de 2006.
 
 De 16 de Outubro de 2006:
 
 Foi concedida equiparação a bolseiro no País:
 
-Ao Doutor Luís Alberto Martins Gomes de Almeida, professor catedrático, no período de 18 a 20 de Outubro de 2006.
+[nome], professor catedrático, no período de 18 a 20 de Outubro de 2006.
 
-Ao Doutor Abel Vitorino Trigo Cabral, professor associado, no período de 18 a 20 de Outubro de 2006.
+[nome], professor associado, no período de 18 a 20 de Outubro de 2006.
 
-Ao Doutor Fernando Gilberto de Melo Costa, professor auxiliar, no período de 18 a 20 de Outubro de 2006.
+[nome], professor auxiliar, no período de 18 a 20 de Outubro de 2006.
 
 De 17 de Outubro de 2006:
 
-Foi concedida equiparação a bolseiro fora do País ao Doutor João Paulo Meireles Araújo Teixeira, professor auxiliar, no dia 21 de Outubro de 2006.
+Foi concedida equiparação a bolseiro fora do País ao Doutor [nome], professor auxiliar, no dia 21 de Outubro de 2006.
 
 18 de Outubro de 2006. - O Secretário, Manuel Sobral Torres.

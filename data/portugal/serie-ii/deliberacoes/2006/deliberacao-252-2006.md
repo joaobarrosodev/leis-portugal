@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Deliberação n.º 252/2006
 
-Deliberação n.º 252/2006. - 1 - O conselho administrativo da Flotilha, reunido em 7 de Fevereiro de 2006, deliberou revogar o conteúdo da deliberação n.º 02 deste conselho administrativo, correspondendo assim a motivos de natureza interna inerentes à Esquadrilha de Submarinos, relativo à delegação de competências para autorizar despesas no comandante capitão-de-mar-e-guerra José António Almeida da Costa Andrade.
+Deliberação n.º 252/2006. - 1 - O conselho administrativo da Flotilha, reunido em 7 de Fevereiro de 2006, deliberou revogar o conteúdo da deliberação n.º 02 deste conselho administrativo, correspondendo assim a motivos de natureza interna inerentes à Esquadrilha de Submarinos, relativo à delegação de competências para autorizar despesas no comandante capitão-de-mar-e-guerra [nome].
 
-2 - Ao abrigo do disposto no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o conselho administrativo deliberou ainda delegar no segundo-comandante da Esquadrilha de Submarinos capitão-de-fragata José Paulo Duarte Cantiga a competência para autorizar despesas:
+2 - Ao abrigo do disposto no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o conselho administrativo deliberou ainda delegar no segundo-comandante da Esquadrilha de Submarinos capitão-de-fragata [nome] a competência para autorizar despesas:
 
 a) Com locação e aquisição de bens e serviços até ao limite de Euro 4 987,97, de acordo com o previsto na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 
@@ -104,4 +106,4 @@ b) Com empreitadas de obras públicas até ao limite de Euro 4 987,97, de acordo
 
 3 - Esta deliberação produz efeitos a partir da presente data.
 
-7 de Fevereiro de 2006. - O Conselho Administrativo: Fernando Delfim Guimarães Tavares de Almeida, CALM, presidente - João Carlos Dias Carvalho, CTEN AN, vogal, chefe do DAF - António Pedro Mesquita Bernardino, 1TEN AN, secretário.
+7 de Fevereiro de 2006. - O Conselho Administrativo: [nome], CALM, presidente - [nome], CTEN AN, vogal, chefe do DAF - [nome], 1TEN AN, secretário.

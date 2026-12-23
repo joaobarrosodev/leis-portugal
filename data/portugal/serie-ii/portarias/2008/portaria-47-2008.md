@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,14 +96,14 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 TOCC:
 
-ASPOFG TOCC 134430-H, Cristina Colaço Ferreira, BA4
+ASPOFG TOCC [número], [nome], BA4
 
-ASPOFG TOCC 134428-F, Bruno Alexandre Cardoso Ribeiro, GAEMFA
+ASPOFG TOCC [número], [nome], GAEMFA
 
-ASPOFG TOCC 134431-F, Nuno Miguel Castanheira Carvalho, BALUM
+ASPOFG TOCC [número], [nome], BALUM
 
-ASPOFG TOCC 134484-G, Carla Sofia Fialho Sebastião, EMGFA
+ASPOFG TOCC [número], [nome], EMGFA
 
 Contam a antiguidade e os efeitos administrativos desde 08JUL06.
 
-28 de Fevereiro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+28 de Fevereiro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1608/2001 - AP. - Por deliberação de 16 de Outubro de 1999 do conselho de administração do Hospital de São José de Fafe:
 
-Ana Paula Martins Leite Ribeiro, Ana Sofia Rodrigues Alves e Sandra Maria Castro Oliveira - contratadas pelo período de seis meses, eventualmente renovável, superiormente autorizado pelo Secretário de Estado dos Recursos Humanos e da Modernização da Saúde, em 7 de Maio de 2001, a partir de 16 de Maio de 2001, com a categoria de enfermeiro, escalão 1, índice 110.
+[nome], [nome] - contratadas pelo período de seis meses, eventualmente renovável, superiormente autorizado pelo Secretário de Estado dos Recursos Humanos e da Modernização da Saúde, em 7 de Maio de 2001, a partir de 16 de Maio de 2001, com a categoria de enfermeiro, escalão 1, índice 110.
 
 27 de Julho de 2001. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

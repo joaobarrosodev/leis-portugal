@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,14 +100,14 @@ Edital n.º 391-A/2002 (2.ª série) - AP. - Plano de Pormenor da Zona da ex-MAG
 
 Câmara Municipal de Vila Franca de Xira, Edifício dos Paços do Concelho, Praça de Afonso de Albuquerque, 2, 2600-093 Vila Franca de Xira;
 
-Departamento de Habitação e Urbanismo, Rua de Joaquim Pedro Monteiro, 35-37, 2600-165 Vila Franca de Xira;
+Departamento de Habitação e Urbanismo, Rua [morada]-37, [morada] Vila Franca de Xira;
 
-Junta de Freguesia de Alverca do Ribatejo, Rua do Dr. Miguel Bombarda, 23, 2615-125 Alverca do Ribatejo.
+Junta de Freguesia de Alverca do Ribatejo, Rua [morada], [morada] Alverca do Ribatejo.
 
 No âmbito do processo de discussão pública serão consideradas e apreciadas todas as reclamações, observações ou sugestões que, apresentadas por escrito, especificamente se relacionem com a proposta em avaliação, devendo ser dirigidas à presidente da Câmara Municipal, remetidas pelo correio ou entregues nos locais acima indicados durante o período de consulta.
 
 Para constar se publica o presente edital e outros de igual teor, que vão ser afixados nos locais do costume e publicados na 2.ª série do Diário da República, bem como nos órgãos de comunicação social.
 
-E eu, Maria Paula Cordeiro Ascensão, directora do Departamento de Administração Geral, o subscrevi.
+E eu, [nome], directora do Departamento de Administração Geral, o subscrevi.
 
 8 de Agosto de 2002. - O Vice-Presidente da Câmara, Manuel Simões Luís.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 1855/2002 (2.ª série)
 
-Portaria n.º 1855/2002 (2.ª série). - Nos termos do disposto na [Lei n.º 43/99](https://diariodarepublica.pt/dr/detalhe/lei/43-1999-308518), de 11 de Junho, regulamentada pelo [Decreto-Lei n.º 197/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2000-330219), de 24 de Agosto, com as alterações introduzidas pela [Lei n.º 29/2000](https://diariodarepublica.pt/dr/detalhe/lei/29-2000-599719), de 29 de Novembro, manda o Chefe do Estado-Maior da Armada, de acordo com o previsto na alínea c) do artigo 4.º da [Lei n.º 43/99](https://diariodarepublica.pt/dr/detalhe/lei/43-1999-308518), de 11 de Junho, proceder à reconstituição da carreira do 49266, capitão-de-mar-e-guerra da classe de marinha Agostinho Vidal de Pinho.
+Portaria n.º 1855/2002 (2.ª série). - Nos termos do disposto na [Lei n.º 43/99](https://diariodarepublica.pt/dr/detalhe/lei/43-1999-308518), de 11 de Junho, regulamentada pelo [Decreto-Lei n.º 197/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2000-330219), de 24 de Agosto, com as alterações introduzidas pela [Lei n.º 29/2000](https://diariodarepublica.pt/dr/detalhe/lei/29-2000-599719), de 29 de Novembro, manda o Chefe do Estado-Maior da Armada, de acordo com o previsto na alínea c) do artigo 4.º da [Lei n.º 43/99](https://diariodarepublica.pt/dr/detalhe/lei/43-1999-308518), de 11 de Junho, proceder à reconstituição da carreira do [número], capitão-de-mar-e-guerra da classe de marinha [nome].
 
 Da aplicação dos citados diplomas, compete-lhe a correcção da antiguidade conforme se indica:
 
@@ -104,7 +106,7 @@ Capitão-de-fragata - com antiguidade de 1 de Janeiro de 1990;
 
 Capitão-de-mar-e-guerra - com antiguidade de 4 de Agosto de 1997.
 
-Fica posicionado, à data de promoção, à esquerda do 49466, capitão-de-mar-e-guerra da classe de marinha José Augusto Vilas Boas Tavares, e à direita do 49766, capitão-de-mar-e-guerra da classe de marinha Álvaro Sabino Guerreiro.
+Fica posicionado, à data de promoção, à esquerda do [número], capitão-de-mar-e-guerra da classe de marinha [nome], e à direita do [número], capitão-de-mar-e-guerra da classe de marinha [nome].
 
 Nos termos do disposto na alínea b) do artigo 2.º da [Lei n.º 43/99](https://diariodarepublica.pt/dr/detalhe/lei/43-1999-308518), de 11 de Julho, para efeitos do cálculo da remuneração, este oficial é colocado no 2.º escalão do posto de capitão-de-mar-e-guerra desde 4 de Agosto de 1999 e transita para o 3.º escalão em 4 de Agosto de 2002, tendo direito aos respectivos vencimentos a partir de 1 de Setembro de 2000, por força do disposto no artigo 4.º do [Decreto-Lei n.º 197/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2000-330219), de 24 de Agosto.
 

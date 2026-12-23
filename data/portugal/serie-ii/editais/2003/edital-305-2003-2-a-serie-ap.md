@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 # Edital n.º 305/2003 (2.ª série) - AP
 
-Edital n.º 305/2003 (2.ª série) - AP. - Dr. Paulo Alexandre Bernardo Fernandes, presidente em exercício da Câmara Municipal do Fundão:
+Edital n.º 305/2003 (2.ª série) - AP. - Dr. [nome], presidente em exercício da Câmara Municipal do Fundão:
 
 Torna público que, nos termos do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e no artigo 118.º do Código de Procedimento Administrativo, a Câmara Municipal do Fundão deliberou, em 27 de Fevereiro do ano corrente, submeter à apreciação pública, pelo prazo de 30 dias, contados da data da publicação deste edital na 2.ª série do Diário da República, o projecto de Regulamento Municipal de Feiras e Mercado, Mercado Municipal e Venda Ambulante, cujo processo se encontra à disposição de todos os interessados na Secção de Atendimento e Apoio ao Munícipe da Divisão Administrativa e Relações Públicas desta Câmara Municipal, no horário normal de expediente, e convida todos os munícipes e interessados a formular as observações e sugestões que entendam convenientes, as quais podem ser apresentadas por escrito, e durante aquele prazo, na referida secção.
 

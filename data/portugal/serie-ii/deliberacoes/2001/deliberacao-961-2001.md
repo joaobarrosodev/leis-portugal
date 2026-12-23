@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 961/2001. - Ao abrigo do disposto nos n.os 2 e 4 do despacho n.º 1099/2001 (2.ª série), de 8 de Janeiro, do Secretário de Estado do Desenvolvimento Rural, publicado no Diário da República, 2.ª série, n.º 16, de 19 de Janeiro de 2001, nos artigos 35.º e 36.º do Código do Procedimento Administrativo e no n.º 4 do artigo 6.º do [Decreto-Lei n.º 136/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-1997-352172), de 31 de Maio, o conselho administrativo, na sua reunião de 24 de Abril de 2001, deliberou o seguinte:
 
-1 - Subdelegar no presidente do conselho administrativo, engenheiro José Luís Monteiro Teixeira, as seguintes competências:
+1 - Subdelegar no presidente do conselho administrativo, engenheiro [nome], as seguintes competências:
 
 1.1 - Autorizar despesas com a locação e aquisição de bens e serviços, a que se refere a alínea c) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, conjugado com o n.º 3 do artigo 28.º do mesmo diploma, até ao limite de 70 000 contos;
 
@@ -112,7 +114,7 @@ Deliberação n.º 961/2001. - Ao abrigo do disposto nos n.os 2 e 4 do despacho 
 
 1.9 - Autorizar a cedência de produtos de matas nacionais e perímetros florestais sob a jurisdição do IHERA a autoridades administrativas e militares, instituições de beneficência e outras cujas actividades sejam de interesse dos povos limítrofes.
 
-2 - Delegar no presidente do conselho administrativo, engenheiro José Luís Monteiro Teixeira, os seguintes poderes e competências:
+2 - Delegar no presidente do conselho administrativo, engenheiro [nome], os seguintes poderes e competências:
 
 2.1 - Gerir todas as receitas e os fundos consignados;
 
@@ -130,7 +132,7 @@ Deliberação n.º 961/2001. - Ao abrigo do disposto nos n.os 2 e 4 do despacho 
 
 2.8 - Aprovar a atribuição de subsídios, reembolsáveis ou não, a entidades públicas, privadas ou cooperativas, que se proponham colaborar com o IHERA nas actividades por este desenvolvidas.
 
-3 - Subdelegar e delegar no vice-presidente do IHERA, engenheiro João de Almeida Afonso, os poderes e competências delegados e subdelegados no presidente do IHERA pelos n.os 1 e 2 da presente deliberação, em cada caso até aos limites neles estabelecidos, com as excepções seguintes:
+3 - Subdelegar e delegar no vice-presidente do IHERA, engenheiro [nome], os poderes e competências delegados e subdelegados no presidente do IHERA pelos n.os 1 e 2 da presente deliberação, em cada caso até aos limites neles estabelecidos, com as excepções seguintes:
 
 N.º 1.1, até 35 000 contos;
 
@@ -144,10 +146,10 @@ N.º 1.6, até 500 contos;
 
 N.º 1.7, até 500 contos.
 
-4 - Subdelegar e delegar na directora de serviços de Gestão e Administração, Dr.ª Maria Clotilde Damas Nunes Ferreira de Jesus, os poderes e competências delegados e subdelegados no presidente e vice-presidente do IHERA pelos n.os 1 e 2, com excepção do n.º 2.8, todos da presente deliberação, em cada caso até ao limite de 1000 contos.
+4 - Subdelegar e delegar na directora de serviços de Gestão e Administração, Dr.ª [nome], os poderes e competências delegados e subdelegados no presidente e vice-presidente do IHERA pelos n.os 1 e 2, com excepção do n.º 2.8, todos da presente deliberação, em cada caso até ao limite de 1000 contos.
 
 5 - Ficam o presidente, o vice-presidente e a directora de serviços de Gestão e Administração do IHERA autorizados a subdelegar, no todo ou em parte, noutros dirigentes ou funcionários responsáveis por unidades de serviço as competências e os poderes ora subdelegados e delegados que se mostrem necessários ao eficaz funcionamento dos serviços, dentro dos limites desta deliberação.
 
 6 - A presente deliberação ratifica todos os actos anteriormente praticados pelo presidente, pelo vice-presidente e pela directora de serviços de Gestão e Administração do IHERA, no âmbito das competências e dos poderes ora subdelegados e delegados.
 
-24 de Abril de 2001. - O Conselho Administrativo: José Luís Monteiro Teixeira - João de Almeida Afonso - Maria Clotilde Damas Nunes Ferreira de Jesus.
+24 de Abril de 2001. - O Conselho Administrativo: [nome] - [nome] - [nome].

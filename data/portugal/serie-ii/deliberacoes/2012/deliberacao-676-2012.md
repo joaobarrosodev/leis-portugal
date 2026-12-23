@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2398885:por
 title: Deliberação n.º 676/2012
 short_title: null
-summary: autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com Carla Susana Martins
-  Lourenço, na categoria de técnica de 2.ª classe de radiologia, da carreira de técnico de diagnóstico e terapêutica, do mapa
-  de pessoal do Aces Dão Lafões I
+summary: autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria
+  de técnica de 2.ª classe de radiologia, da carreira de técnico de diagnóstico e terapêutica, do mapa de pessoal do Aces
+  Dão Lafões I
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Por deliberação do conselho diretivo da ARSC, I. P., de 22 de março de 2012:
 
-Na sequência do procedimento concursal comum para preenchimento de um posto de trabalho de técnica de 2.ª classe de radiologia, da carreira de técnico de diagnóstico e terapêutica, autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com Carla Susana Martins Lourenço, na categoria de técnica de 2.ª classe de radiologia, da carreira de técnico de diagnóstico e terapêutica, do mapa de pessoal do Aces Dão Lafões I da Administração Regional do Centro, I. P., posicionada no 1.º escalão, índice 114 da carreira de técnico de diagnóstico e terapêutica, a que corresponde a remuneração de 1020,06 (euro), com efeitos a 1 de maio de 2012.
+Na sequência do procedimento concursal comum para preenchimento de um posto de trabalho de técnica de 2.ª classe de radiologia, da carreira de técnico de diagnóstico e terapêutica, autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria de técnica de 2.ª classe de radiologia, da carreira de técnico de diagnóstico e terapêutica, do mapa de pessoal do Aces Dão Lafões I da Administração Regional do Centro, I. P., posicionada no 1.º escalão, índice 114 da carreira de técnico de diagnóstico e terapêutica, a que corresponde a remuneração de 1020,06 (euro), com efeitos a 1 de maio de 2012.
 
 10 de maio de 2012. - O Presidente do Conselho de Diretivo, José Manuel Azenha Tereso.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 356/2001. - Por deliberação do conselho de administração de 18 de Janeiro de 2001:
 
-José Carlos Monteiro Pedroso e Maria Helena da Silva Gonçalves - nomeados técnicos superiores de 1.ª classe, área funcional de laboratório, escalão 1, índice 460. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeados técnicos superiores de 1.ª classe, área funcional de laboratório, escalão 1, índice 460. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 22 de Janeiro de 2001. - O Administrador-Delegado, Victor Manuel Ramalho Saraiva.

@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:919521000:por
 title: Deliberação n.º 700/2025
 short_title: null
-summary: Cessação de funções dos licenciados Anabela dos Santos Afonso e Frederico João Lopes Amoreira, respetivamente, como
-  coordenadora da Equipa de Projeto Coordenação de Encerramento 1 e coordenador da Unidade de Gestão de Projetos da Qualificação
-  Inicial, da Autoridade de Gestão do Programa Temático Demografia, Qualificações e Inclusão (PESSOAS 2030).
+summary: Cessação de funções dos licenciados [nome], respetivamente, como coordenadora da Equipa de Projeto Coordenação de
+  Encerramento 1 e coordenador da Unidade de Gestão de Projetos da Qualificação Inicial, da Autoridade de Gestão do Programa
+  Temático Demografia, Qualificações e Inclusão (PESSOAS 2030).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,18 +107,18 @@ Nos termos do disposto no n.º 1 do artigo 14.º do [Decreto-Lei n.º 5/2023](ht
 
 O n.º 3 do Mapa I da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de fevereiro, estabelece que o Secretariado Técnico do PESSOAS 2030 pode integrar, em simultâneo, um máximo de 11 secretários técnicos e 6 equipas de projeto, dirigidas por coordenadores de projeto, e competindo-lhes, de acordo com o n.º 12 do artigo 14.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, e n.º 13 da Resolução do Conselho de Ministros supracitada, desempenhar as funções que lhes forem cometidas pela comissão diretiva do PESSOAS 2030.
 
-Por sua vez, por força do n.º 3 do Despacho n.º 6927-A/2023, de 22 de junho, publicado no Diário da República, 2.ª série, de 28 de junho, nos termos e para os efeitos do disposto no n.º 10 do artigo 72.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 janeiro, manteve-se em funções, por se considerar indispensável para assegurar o normal encerramento do POISE, POCH e POAPMC, entre outros, a coordenadora da equipa de projeto Anabela dos Santos Afonso.
+Por sua vez, por força do n.º 3 do Despacho n.º 6927-A/2023, de 22 de junho, publicado no Diário da República, 2.ª série, de 28 de junho, nos termos e para os efeitos do disposto no n.º 10 do artigo 72.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 janeiro, manteve-se em funções, por se considerar indispensável para assegurar o normal encerramento do POISE, POCH e POAPMC, entre outros, a coordenadora da equipa de projeto [nome].
 
 Nos termos do disposto no n.º 10 do artigo 14.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, os secretários técnicos e os coordenadores de equipas de projeto são livremente designados e exonerados pela Comissão Diretiva da Autoridade de Gestão do PESSOAS 2030.
 
 A Comissão Diretiva do PESSOAS 2030, em reunião realizada a 16-05-2025, ao abrigo da competência prevista no n.º 10 do artigo 14.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, exonera, a seu pedido:
 
-a) A licenciada Anabela dos Santos Afonso, das funções de coordenadora da equipa de projeto Coordenação de Encerramento 1 para as quais havia sido designada nos termos e para os efeitos do disposto no n.º 3 do Despacho n.º 6927-A/2023, de 22 de junho, publicado no Diário da República, 2.ª série, de 28 de junho, com efeitos a 1 de maio de 2025;
+a) A licenciada [nome], das funções de coordenadora da equipa de projeto Coordenação de Encerramento 1 para as quais havia sido designada nos termos e para os efeitos do disposto no n.º 3 do Despacho n.º 6927-A/2023, de 22 de junho, publicado no Diário da República, 2.ª série, de 28 de junho, com efeitos a 1 de maio de 2025;
 
-b) O licenciado Frederico João Lopes Amoreira, das funções de coordenação da Unidade de Gestão de Projetos da Qualificação Inicial para as quais havia sido designado pela [Deliberação n.º 758/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/758-2023-216596825), de 02 de agosto, publicada no Diário da República, 2.ª série, com efeitos a 17 de maio de 2025.
+b) O licenciado [nome], das funções de coordenação da Unidade de Gestão de Projetos da Qualificação Inicial para as quais havia sido designado pela [Deliberação n.º 758/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/758-2023-216596825), de 02 de agosto, publicada no Diário da República, 2.ª série, com efeitos a 17 de maio de 2025.
 
 Visto e aprovado em 16 de maio de 2025
 
-21 de maio de 2025. - Pela Comissão Diretiva, a Presidente da Comissão Diretiva do PESSOAS 2030, Ana Coelho.
+21 de maio de 2025. - Pela Comissão Diretiva, a Presidente da Comissão Diretiva do PESSOAS 2030, [nome].
 
 319090375

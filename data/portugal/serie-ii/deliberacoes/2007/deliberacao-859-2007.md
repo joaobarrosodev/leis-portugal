@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1179023:por
 title: Deliberação n.º 859/2007
 short_title: null
-summary: Prorrogação da licença sem vencimento de longa duração da Dr.ª Paula Lurdes Marrana Serra e Moura Garcia
+summary: Prorrogação da licença sem vencimento de longa duração da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 859/2007
 
-Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 17 de Abril de 2007, proferida por competência subdelegada, foi autorizada a prorrogação da licença sem vencimento de longa duração (anteriormente concedida por 10 anos) à pediatra do quadro de pessoal desta Maternidade Dr.ª Paula Lurdes Marrana Serra e Moura Garcia, nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com produção de efeitos reportada a 27 de Abril de 2007.
+Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 17 de Abril de 2007, proferida por competência subdelegada, foi autorizada a prorrogação da licença sem vencimento de longa duração (anteriormente concedida por 10 anos) à pediatra do quadro de pessoal desta Maternidade Dr.ª [nome], nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com produção de efeitos reportada a 27 de Abril de 2007.
 
 30 de Abril de 2007. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

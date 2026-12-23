@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,28 +90,28 @@ validation:
 
 Portaria n.º 1365/2002 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, nos termos do disposto no artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, conceder a medalha da cruz naval de 4.ª classe aos seguintes elementos do quadro do pessoal civil do Instituto Hidrográfico:
 
-Maria Luísa Correia Soares Osório, assistente administrativa especialista.
+[nome], assistente administrativa especialista.
 
-Leonilde Viegas Martins Alvarez Yañez, assistente administrativa especialista.
+[nome], assistente administrativa especialista.
 
-Maria Leonor da Trindade Pinto Ribeiro Garcia Dias, assistente administrativa especialista.
+[nome], assistente administrativa especialista.
 
-José Henrique Vieira Fernandes de Aguiar, técnico profissional especialista principal.
+[nome], técnico profissional especialista principal.
 
-Luís Alberto Nunes Laranjeira, técnico profissional especialista principal.
+[nome], técnico profissional especialista principal.
 
-Paula Cristina da Silva Gomes Vieira, técnica profissional especialista.
+[nome], técnica profissional especialista.
 
-Jorge Manuel Martins Tavares, técnico profissional principal.
+[nome], técnico profissional principal.
 
-Renato Fernandes Teixeira, técnico de grau 2, nível 2.
+[nome], técnico de grau 2, nível 2.
 
-António Maria Luís, encarregado geral.
+[nome], encarregado geral.
 
-Maria Fernanda Fernandes da Costa Pio, fiel de departamento e armazém.
+[nome], fiel de departamento e armazém.
 
-José Miguel Parreira da Silva, operário principal.
+[nome], operário principal.
 
-Francisco Fonseca Gomes, operário principal.
+[nome], operário principal.
 
 26 de Agosto de 2002. - O Chefe do Estado-Maior da Armada, José Manuel Garcia Mendes Cabeçadas, almirante.

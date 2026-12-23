@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -376,7 +378,7 @@ c) Exercer as competências previstas no artigo 11.º, que lhe sejam eventualmen
 
 2 - Os Conselheiros podem, a todo o tempo, solicitar o acesso, retificação, apagamento, limitação do tratamento, portabilidade e oposição, sem comprometer a licitude do tratamento efetuado.
 
-3 - Todos os direitos podem ser exercidos através do email: protecaodedados@cm-caminha.pt ou número de telefone 258710300.
+3 - Todos os direitos podem ser exercidos através do email: protecaodedados@cm-caminha.pt ou número de telefone [número].
 
 ###### Artigo 24.º — Revisão do Regulamento
 

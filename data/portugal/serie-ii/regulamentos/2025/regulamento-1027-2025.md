@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ Ainda nos aspetos ambientais afetados pela desregulação das atividades nas Ter
 
 Urge, através da institucionalização de um Agroparque, conferir um novo contexto territorial e regulatório capaz de concretizar os desígnios da Área de Paisagem Protegida da Arriba Fóssil da Costa de Caparica para aqueles espaços, implementando uma agricultura capaz de se compatibilizar com o restauro ecológico da paisagem, alavancado pelo respeito, vontade e capacitação dos agricultores das Terras da Costa.
 
-O Agroparque Terras da Costa e do Mar, enquanto unidade territorial de paisagem, está previsto na revisão do Plano Diretor Municipal de Almada e faz parte integrante da Estrutura Ecológica Municipal. Trata-se de uma ação integrada no âmbito da Paisagem Protegida da Arriba Fóssil da Costa de Caparica e, dessa forma, abrangida pelo projeto de cogestão em curso, que articula a ação das instituições com especiais responsabilidades de gestão sobre o território, Instituto Conservação da Natureza e Florestas (ICNF), Municípios de Almada e de Sesimbra, com a de parceiros designados nesse âmbito. Encontra-se, ainda, inserido na Rede FoodLink - Rede para a Transição Alimentar na Área Metropolitana de Lisboa (AML), da qual o Município de Almada integra desde junho de 2022, contemplando a rede de Parques Agroalimentares da AML.
+O Agroparque Terras da Costa e do Mar, enquanto unidade territorial de paisagem, está previsto na revisão do Plano Diretor Municipal de Almada e faz parte integrante da Estrutura Ecológica Municipal. Trata-se de uma ação integrada no âmbito da Paisagem Protegida da Arriba Fóssil da Costa de Caparica e, dessa forma, abrangida pelo projeto de cogestão em curso, que articula a ação das instituições com especiais responsabilidades de gestão sobre o território, Instituto Conservação da Natureza e Florestas (ICNF), Municípios de Almada e de Sesimbra, com a de parceiros designados nesse âmbito. Encontra-se, ainda, inserido na Rede FoodLink - Rede para a Transição Alimentar na Área Metropolitana de Lisboa (AML), da qual o Município de Almada integra desde junho de 2022, contemplando a rede de Parques Agroalimentares [nome].
 
 Assim, no Agroparque, promove-se a substituição progressiva das práticas convencionais hoje existentes, por práticas orientadas para gerar sistemas agroecológicos mais sustentáveis, com base na sensibilização e demonstração de alternativas que podem atingir os mesmos objetivos, com contrapartidas ambientais positivas. Esta transição justa permitirá que os agricultores não percam competitividade, possam dar continuidade à sua atividade económica, mas com respeito cada vez maior pelo ambiente e por boas práticas, no que respeita à conservação do solo e da água, alteração nos mecanismos de controlo de pragas e doenças, contribuição para a salvaguarda da fauna local e para a conservação da natureza.
 

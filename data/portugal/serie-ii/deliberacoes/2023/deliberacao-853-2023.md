@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:221101807:por
 title: Deliberação n.º 853/2023
 short_title: null
-summary: Delega competências no engenheiro Tiago Miguel Gonçalves Ferreira, diretor do Serviço de Aprovisionamento do Centro
-  Hospitalar Universitário de São João, E. P. E.
+summary: Delega competências no engenheiro [nome], diretor do Serviço de Aprovisionamento do Centro Hospitalar Universitário
+  de São João, E. P. E.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 853/2023
 
-O Conselho de Administração do Centro Hospitalar Universitário de São João, E. P. E., em reunião de 03 de agosto de 2023, considerando a necessidade de assegurar o cumprimento do disposto no n.º 1 do artigo 46.º da Lei de Organização e Processo do Tribunal de Contas (LOPTC), bem como o disposto na cláusula 12.ª das Condições de Utilização da plataforma eContas do Tribunal de Contas, ao abrigo dos estatutos aprovados pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, e em conformidade com o disposto no Regulamento Interno do Centro Hospitalar Universitário de São João, E. P. E., deliberou delegar competências no Eng.º Tiago Miguel Gonçalves Ferreira, Diretor do Serviço de Aprovisionamento, para instruir e submeter processos de contratos sujeitos à fiscalização prévia do Tribunal de Contas, nos termos do n.º 1 do artigo 46.º da LOPTC, na plataforma eContas do Tribunal de Contas, bem como poderes para resposta a esclarecimentos, decorrentes e/ou concomitantes da remessa dos referidos contratos.
+O Conselho de Administração do Centro Hospitalar Universitário de São João, E. P. E., em reunião de 03 de agosto de 2023, considerando a necessidade de assegurar o cumprimento do disposto no n.º 1 do artigo 46.º da Lei de Organização e Processo do Tribunal de Contas (LOPTC), bem como o disposto na cláusula 12.ª das Condições de Utilização da plataforma eContas do Tribunal de Contas, ao abrigo dos estatutos aprovados pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, e em conformidade com o disposto no Regulamento Interno do Centro Hospitalar Universitário de São João, E. P. E., deliberou delegar competências no Eng.º [nome], Diretor do Serviço de Aprovisionamento, para instruir e submeter processos de contratos sujeitos à fiscalização prévia do Tribunal de Contas, nos termos do n.º 1 do artigo 46.º da LOPTC, na plataforma eContas do Tribunal de Contas, bem como poderes para resposta a esclarecimentos, decorrentes e/ou concomitantes da remessa dos referidos contratos.
 
 A deliberação produz efeitos no dia útil seguinte à publicação no Diário da República, e é válida até 31 de dezembro de 2023, sendo passível de renovação, revogação ou alteração, conforme conveniência e necessidade, mediante nova deliberação do Conselho de Administração.
 

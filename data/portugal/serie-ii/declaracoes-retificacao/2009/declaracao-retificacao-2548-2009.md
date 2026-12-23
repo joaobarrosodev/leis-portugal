@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,11 +104,11 @@ deve ler-se:
 
 No ponto 8.1, onde se lê:
 
-«8.1 - Nos termos conjugados dos artigos 27.º e 51.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, as candidaturas deverão ser formalizadas mediante preenchimento do formulário tipo, publicitado pelo despacho (extracto) n.º 11 321/2009, no Diário da República, 2.ª série, n.º 89, de 8 de Maio de 2009, e disponibilizado em www.dgap.gov.pt, com indicação do posto de trabalho a que se candidata e enviadas para o seguinte endereço de correio electrónico: II-Pessoas@seg-social.pt. Não serão admitidas as candidaturas apresentadas em suporte de papel.»
+«8.1 - Nos termos conjugados dos artigos 27.º e 51.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, as candidaturas deverão ser formalizadas mediante preenchimento do formulário tipo, publicitado pelo despacho (extracto) n.º 11 321/2009, no Diário da República, 2.ª série, n.º 89, de 8 de Maio de 2009, e disponibilizado em www.dgap.gov.pt, com indicação do posto de trabalho a que se candidata e enviadas para o seguinte endereço de correio electrónico: [número]. Não serão admitidas as candidaturas apresentadas em suporte de papel.»
 
 deve ler-se:
 
-«8.1 - Nos termos conjugados dos artigos 27.º e 51.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, as candidaturas deverão ser formalizadas mediante preenchimento do formulário tipo, publicitado pelo despacho (extracto) n.º 11 321/2009, no Diário da República, 2.ª série, n.º 89, de 8 de Maio de 2009, e disponibilizado em www.seg-social.pt, com indicação do posto de trabalho a que se candidata e enviadas para o seguinte endereço de correio electrónico: II-Pessoas@seg-social.pt. Não serão admitidas as candidaturas apresentadas em suporte de papel.»
+«8.1 - Nos termos conjugados dos artigos 27.º e 51.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, as candidaturas deverão ser formalizadas mediante preenchimento do formulário tipo, publicitado pelo despacho (extracto) n.º 11 321/2009, no Diário da República, 2.ª série, n.º 89, de 8 de Maio de 2009, e disponibilizado em www.seg-social.pt, com indicação do posto de trabalho a que se candidata e enviadas para o seguinte endereço de correio electrónico: [número]. Não serão admitidas as candidaturas apresentadas em suporte de papel.»
 
 7 de Outubro de 2009. - O Presidente do Conselho Directivo, Manuel da Cruz Pires.
 

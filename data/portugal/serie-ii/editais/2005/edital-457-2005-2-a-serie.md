@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,20 +152,20 @@ Presidente - Doutora Maria Ana de Carvalho Viana Baptista, presidente do conselh
 
 Vogais efectivos:
 
-Doutor Alírio Egídio Rodrigues, professor catedrático da Faculdade de Engenharia da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia da Universidade do Porto.
 
-Engenheiro Vitorino Matos Beleza, professor-coordenador do Instituto Superior de Engenharia do Porto.
+Engenheiro [nome], professor-coordenador do Instituto Superior de Engenharia do Porto.
 
-Doutor João Miguel Alves da Silva, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
-Doutor Manuel José Matos, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
-Doutor António Jorge Velez Marques, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
 Vogais suplentes:
 
-Doutora Maria Eugénia Santos Fronteira e Silva, professora-coordenadora do Instituto Superior de Engenharia de Lisboa.
+Doutora [nome], professora-coordenadora do Instituto Superior de Engenharia de Lisboa.
 
-Doutora Maria Helena de Carvalho Vaz Pinto Almeida Vasques, professora-coordenadora do Instituto Superior de Engenharia de Lisboa.
+Doutora [nome], professora-coordenadora do Instituto Superior de Engenharia de Lisboa.
 
 3 de Março de 2005. - A Presidente do Conselho Directivo, Maria Ana de Carvalho Viana Baptista.

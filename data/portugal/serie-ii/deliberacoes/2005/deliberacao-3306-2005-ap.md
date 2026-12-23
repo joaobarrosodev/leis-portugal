@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3306/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 5 de Agosto de 2005, por delegação:
 
-Ana Maria Alves Ribeiro Seixas - contratada em regime de contrato de trabalho a termo certo, pelo período de três meses, com a categoria de assistente administrativa, para o Centro de Saúde de Tabuaço, com efeitos a partir de 22 de Agosto de 2005.
+[nome] - contratada em regime de contrato de trabalho a termo certo, pelo período de três meses, com a categoria de assistente administrativa, para o Centro de Saúde de Tabuaço, com efeitos a partir de 22 de Agosto de 2005.
 
 6 de Setembro de 2005. - O Coordenador, José Carlos Coelho Ferreira de Almeida.

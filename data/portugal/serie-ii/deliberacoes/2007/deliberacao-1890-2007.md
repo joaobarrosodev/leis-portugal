@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1894435:por
 title: Deliberação n.º 1890/2007
 short_title: null
-summary: Nomeação de chefe de serviço de pneumologia do Dr. Raul Alfredo Almeida César de Sá
+summary: Nomeação de chefe de serviço de pneumologia do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1890/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 30 de Agosto de 2007, Raul Alfredo Almeida César de Sá foi nomeado chefe de serviço de pneumologia, em regime de trabalho de dedicação exclusiva, 2.º escalão, índice 185, com efeitos a 30 de Agosto de 2007.
+Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 30 de Agosto de 2007, [nome] foi nomeado chefe de serviço de pneumologia, em regime de trabalho de dedicação exclusiva, 2.º escalão, índice 185, com efeitos a 30 de Agosto de 2007.
 
 12 de Setembro de 2007. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

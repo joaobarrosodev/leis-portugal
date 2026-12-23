@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,26 +88,26 @@ Deliberação n.º 347/2000 - AP. - Por deliberações do conselho de administra
 
 Autorizados o regime de trabalho em dedicação exclusiva, de 42 horas semanais, aos seguintes médicos:
 
-José Viriato Mesquita Araújo Guedes - a partir de 1 de Janeiro de 2000.
+[nome] - a partir de 1 de Janeiro de 2000.
 
-Joaquim Manuel Teixeira Carvalho - a partir de 1 de Julho de 1999.
+[nome] - a partir de 1 de Julho de 1999.
 
-Lucília Campos Silva Vieira - a partir de 1 de Janeiro de 1998.
+[nome] - a partir de 1 de Janeiro de 1998.
 
-Maria Amélia Teixeira Fernandes - a partir de 2 de Novembro de 1998.
+[nome] - a partir de 2 de Novembro de 1998.
 
-Maria Isabel Paiva Correia de Sá - a partir de 2 de Novembro de 1998.
+[nome] - a partir de 2 de Novembro de 1998.
 
-Maria Teresa Afonso Lacerda Cabral - a partir de 2 de Novembro de 1998.
+[nome] - a partir de 2 de Novembro de 1998.
 
-Maria Angelina Lameirão Santos - a partir de 1 de Fevereiro de 1997.
+[nome] - a partir de 1 de Fevereiro de 1997.
 
-José Alberto Borges Pinto - a partir de 1 de Janeiro de 1999.
+[nome] - a partir de 1 de Janeiro de 1999.
 
-Maria Luísa Moreira Pinto - a partir de 15 de Julho de 1999.
+[nome] - a partir de 15 de Julho de 1999.
 
-Jacinta Conceição Moreira Queirós - a partir de 15 de Julho de 1999.
+[nome] - a partir de 15 de Julho de 1999.
 
-Teresa Maria Leal Campos Ferreira - a partir de 1 de Outubro de 1999.
+[nome] - a partir de 1 de Outubro de 1999.
 
 14 de Janeiro de 2000. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

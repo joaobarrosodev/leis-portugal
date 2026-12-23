@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,14 +79,12 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1104532:por
-  label: "Exonerado Abel Fernando Vinagre e Silva, pela RES.80/2001(2ªSÉRIE).2001.07.05.PCM, DR.IIS [167] de 20/Jul/2001\0\
-    \0"
+  label: "Exonerado [nome], pela RES.80/2001(2ªSÉRIE).2001.07.05.PCM, DR.IIS [167] de 20/Jul/2001\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/80-2001-1104532
   date: '2001-07-05'
 - type: amended_by
   target: pt:dre:1843599:por
-  label: "Exonerado Francisco José Cardoso dos Reis, Carlos Alberto Clemente Frazão, Ferndo Jorge de Castro Moreira da Silva\
-    \ e Carlos José Bento Nunes pela RES.74/2002.2002.10.11.PCM, DR.IIS [254] de 4/Nov/2002\0\0"
+  label: "Exonerado [nome], [nome], [nome] pela RES.74/2002.2002.10.11.PCM, DR.IIS [254] de 4/Nov/2002\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/74-2002-1843599
   date: '2002-10-11'
 - type: cites
@@ -121,7 +121,7 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, para um mandato de três anos, os engenheiros Francisco José Cardoso dos Reis e Carlos Alberto Clemente Frazão, respectivamente, para presidente e vice-presidente do conselho de administração da Rede Ferroviária Nacional - REFER, E. P., e os licenciados Fernando Jorge de Castro Moreira da Silva, Abel Fernando Vinagre e Silva e Carlos José Bento Nunes para vogais do mesmo órgão.
+1 - Nomear, para um mandato de três anos, os engenheiros [nome], respectivamente, para presidente e vice-presidente do conselho de administração da Rede Ferroviária Nacional - REFER, E. P., e os licenciados [nome], [nome] para vogais do mesmo órgão.
 
 2 - Para efeitos do número anterior, os nomeados exercem as respectivas funções em comissão de serviço, nos termos do artigo 17.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, e do artigo 27.º dos Estatutos da REFER, E. P.
 

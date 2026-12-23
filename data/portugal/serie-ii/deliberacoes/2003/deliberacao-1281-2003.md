@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1281/2003. - Por deliberação do conselho de administração deste Hospital de 30 de Julho de 2003:
 
-Hélder José dos Santos Trigo, assistente graduado de ortopedia do quadro de pessoal deste Hospital - autorizado o exercício do regime de trabalho de dedicação exclusiva (quarenta e duas horas semanais).
+[nome], assistente graduado de ortopedia do quadro de pessoal deste Hospital - autorizado o exercício do regime de trabalho de dedicação exclusiva (quarenta e duas horas semanais).
 
 6 de Agosto de 2003. - Pelo Conselho de Administração, o Administrador, Vítor Ferreira.

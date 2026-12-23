@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 45/2009
 
-Rectificação ao (Aviso n.º30223/2008,Publicado na 2.ª Série do Diário da República, n.º 246 de 22 de Dezembro de 2008 - «onde se lê Pedro Alexandre Ferreira Alves e Isabel Maria Nogueira Belchior para os lugares de Técnico Superior de 1.ª classe (Planeamento Regional e Urbano)», «Deve ler-se Pedro Alexandre Ferreira Alves e Isabel Maria Nogueira Belchior para os lugares de Técnico Superior Principal (Planeamento Regional e Urbano)».
+Rectificação ao (Aviso n.º30223/2008,Publicado na 2.ª Série do Diário da República, n.º 246 de 22 de Dezembro de 2008 - «onde se lê [nome] para os lugares de Técnico Superior de 1.ª classe (Planeamento Regional e Urbano)», «Deve ler-se [nome] para os lugares de Técnico Superior Principal (Planeamento Regional e Urbano)».
 
 29 de Dezembro de 2008. - O Presidente da Câmara, Gil Nadais.
 

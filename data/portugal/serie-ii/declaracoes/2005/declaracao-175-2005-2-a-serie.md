@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Declaração n.º 175/2005 (2.ª série)
 
-Declaração n.º 175/2005 (2.ª série). - Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo e no n.º 4 do artigo 11.º do [Decreto-Lei n.º 88/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-1998-209019), de 3 de Abril, na redacção dada pelo [Decreto-Lei n.º 104/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2001-345150), de 29 de Março, delego e subdelego, nas minhas ausências e impedimentos, no vogal do conselho directivo Dr. Carlos Vargas todas as minhas competências próprias e delegadas, com a faculdade de subdelegação.
+Declaração n.º 175/2005 (2.ª série). - Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo e no n.º 4 do artigo 11.º do [Decreto-Lei n.º 88/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-1998-209019), de 3 de Abril, na redacção dada pelo [Decreto-Lei n.º 104/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2001-345150), de 29 de Março, delego e subdelego, nas minhas ausências e impedimentos, no vogal do conselho directivo Dr. [nome] todas as minhas competências próprias e delegadas, com a faculdade de subdelegação.
 
 1 de Agosto de 2005. - O Presidente do Conselho Directivo, Paolo Pinamonti.

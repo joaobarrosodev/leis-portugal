@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 704/2023
 
-Tendo sido publicado com inexatidão o [Aviso n.º 16445/2023](https://diariodarepublica.pt/dr/detalhe/aviso/16445-2023-221101354), no Diário da República, 2.ª série, n.º 169, de 31 de agosto de 2023, retifica-se que onde se lê «renovação da comissão de serviço da licenciada Célia Margarida Salgueiro Ruivo» deve ler-se «renovação da comissão de serviço da mestre Célia Margarida Salgueiro Ruivo».
+Tendo sido publicado com inexatidão o [Aviso n.º 16445/2023](https://diariodarepublica.pt/dr/detalhe/aviso/16445-2023-221101354), no Diário da República, 2.ª série, n.º 169, de 31 de agosto de 2023, retifica-se que onde se lê «renovação da comissão de serviço da licenciada [nome]» deve ler-se «renovação da comissão de serviço da mestre [nome]».
 
 1 de setembro de 2023. - O Chefe de Divisão, Manuel Silvares Pinheiro.
 

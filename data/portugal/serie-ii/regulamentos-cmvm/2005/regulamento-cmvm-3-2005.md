@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Regulamento da CMVM n.º 3/2005
 
-Regulamento da CMVM n.º 3/2005. - Revoga os regulamentos da CMVM n.os 8/2000, 16/2000, 18/2000, 25/2000 e 34/2000 e altera o regulamento da CMVM n.º 7/2003. - A recente reestruturação dos mercados regulamentados a contado geridos pela Euronext Lisbon - Sociedade Gestora de Mercados Regulamentados, S. A., conduziu à adopção de apenas um mercado regulamentado, também mercado de cotações oficiais, o Eurolist by Euronext, e a consequente extinção do segundo mercado. Esta alteração obriga a acertos regulamentares na medida em que textos actualmente em vigor referentes ao segundo mercado deixam de ter objecto.
+Regulamento da CMVM n.º 3/2005. - Revoga os regulamentos da CMVM n.os 8/2000, 16/2000, 18/2000, 25/2000 e 34/2000 e altera o regulamento da CMVM n.º 7/2003. - A recente reestruturação dos mercados regulamentados a contado geridos pela [nome] - Sociedade Gestora de Mercados Regulamentados, S. A., conduziu à adopção de apenas um mercado regulamentado, também mercado de cotações oficiais, o Eurolist by Euronext, e a consequente extinção do segundo mercado. Esta alteração obriga a acertos regulamentares na medida em que textos actualmente em vigor referentes ao segundo mercado deixam de ter objecto.
 
 Aproveita-se ainda para revogar as normas regulamentares relativas ao mercado especial de operações por grosso e ao novo mercado, também mercados de valores mobiliários sob gestão da mesma entidade gestora, cujos registos foram cancelados aquando de outra importante reestruturação, a da migração dos mercados regulamentados para a plataforma única de negociação gerida pelo Grupo Euronext. Também estes diplomas deixaram de ter objecto, pelo que se torna necessária a sua revogação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ Deliberação n.º 1152/2000 - AP. - Por deliberação do conselho de administra
 
 Nomeados enfermeiros, nível 1, do quadro do mesmo Hospital, com efeitos a partir de 7 de Junho de 2000, por ter sido declarada a urgente conveniência de serviço, os enfermeiros, nível 1, abaixo indicados, em regime de contrato de trabalho a termo certo no Hospital de Santa Marta:
 
-Rosaly Maria de Ledo Pinto Ribeiro.
+[nome].
 
-Sílvia Alves dos Santos.
+[nome].
 
-Adélio Domingues da Silva.
+[nome].
 
-Sofia Isabel Miranda Estevens Lopes.
+[nome].
 
-Vanda Maria Garcia Gomes.
+[nome].
 
-Ana Isabel Simões Ferreira.
+[nome].
 
-Maria Isabel dos Santos Ribeiro.
+[nome].
 
-Ana Filipa Borges Esperança da Guia.
+[nome].
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,15 +96,15 @@ validation:
 
 # Deliberação n.º 550/2001
 
-Deliberação n.º 550/2001. - Deliberação sobre a transmissão do alvará para o exercício de radiodifusão sonora, com a denominação de Rádio Voz de Santo Tirso, de Artur Marques de Oliveira, Lda., a favor de Nova Rádio Voz de Santo Tirso, Unipessoal, Lda.. - 1 - Em 21 de Setembro de 2000 deu entrada na Alta Autoridade para a Comunicação Social (AACS) um pedido de transmissão do alvará para o exercício de radiodifusão sonora, com a denominação de Rádio Voz de Santo Tirso, de Artur Marques de Oliveira, Lda., a favor de Nova Rádio Voz de Santo Tirso, Unipessoal, Lda., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser concedida a devida autorização.
+Deliberação n.º 550/2001. - Deliberação sobre a transmissão do alvará para o exercício de radiodifusão sonora, com a denominação de Rádio Voz de Santo Tirso, de [nome], Lda., a favor de Nova Rádio Voz de Santo Tirso, Unipessoal, Lda.. - 1 - Em 21 de Setembro de 2000 deu entrada na Alta Autoridade para a Comunicação Social (AACS) um pedido de transmissão do alvará para o exercício de radiodifusão sonora, com a denominação de Rádio Voz de Santo Tirso, de [nome], Lda., a favor de Nova Rádio Voz de Santo Tirso, Unipessoal, Lda., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser concedida a devida autorização.
 
 2 - A AACS, para cumprimento desta sua atribuição, analisou, de acordo com o estipulado no [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, os seguintes elementos:
 
-2.1 - Da entidade transmitente, Artur Marques de Oliveira, Lda.:
+2.1 - Da entidade transmitente, [nome], Lda.:
 
 a) Requerimento a solicitar a autorização de transmissão de alvará para o exercício de radiodifusão sonora;
 
-b) Cópia da acta da assembleia geral extraordinária da sociedade Artur Marques de Oliveira, Lda., de 12 de Julho de 2000, em que consta a deliberação de transmissão do alvará para a entidade adquirente;
+b) Cópia da acta da assembleia geral extraordinária da sociedade [nome], Lda., de 12 de Julho de 2000, em que consta a deliberação de transmissão do alvará para a entidade adquirente;
 
 c) Cópia do alvará para o exercício de radiodifusão sonora no concelho de Santo Tirso de 9 de Maio de 1989;
 
@@ -124,7 +126,7 @@ f) Estatuto editorial.
 
 3 - Da análise dos referidos elementos, conclui-se que:
 
-3.1 - Artur Marques de Oliveira, Lda., deseja transmitir o seu alvará para a Nova Rádio de Santo Tirso, Unipessoal, Lda., e detém esse alvará há mais de três anos, pelo que se encontra preenchido o requisito temporal estabelecido no n.º 1 do artigo 15.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio;
+3.1 - [nome], Lda., deseja transmitir o seu alvará para a Nova Rádio de Santo Tirso, Unipessoal, Lda., e detém esse alvará há mais de três anos, pelo que se encontra preenchido o requisito temporal estabelecido no n.º 1 do artigo 15.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio;
 
 3.2 - A Nova Rádio Voz de Santo Tirso, Unipessoal, Lda., é uma pessoa colectiva, satisfazendo assim o exigido pelo disposto no n.º 1 do artigo 2.º do decreto-lei acima referido;
 
@@ -138,8 +140,8 @@ f) Estatuto editorial.
 
 3.7 - Da análise do estudo económico e financeiro apresentado, verifica-se que satisfaz os requisitos tidos como necessários à viabilização do parecer favorável desta Alta Autoridade.
 
-3.8 - Nestes termos, a Alta Autoridade para a Comunicação Social, analisado o processo relativo ao pedido de transmissão do alvará para o exercício de radiodifusão sonora, com a denominação de Rádio Voz de Santo Tirso, de Artur Marques de Oliveira, Lda., a favor de Nova Rádio Voz de Santo Tirso, Unipessoal, Lda., delibera, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, autorizar a transmissão do referido alvará.
+3.8 - Nestes termos, a Alta Autoridade para a Comunicação Social, analisado o processo relativo ao pedido de transmissão do alvará para o exercício de radiodifusão sonora, com a denominação de Rádio Voz de Santo Tirso, de [nome], Lda., a favor de Nova Rádio Voz de Santo Tirso, Unipessoal, Lda., delibera, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, autorizar a transmissão do referido alvará.
 
-Esta transmissão foi aprovada por unanimidade com votos a favor de Fátima Resende (relatora), José Maria Gonçalves Pereira, Artur Portela, Sebastião Lima Rego, José Garibaldi, Maria de Lurdes Monteiro, Carlos Veiga Pereira, José Manuel Mendes e Joel Silveira.
+Esta transmissão foi aprovada por unanimidade com votos a favor de [nome] (relatora), [nome], [nome], [nome], [nome], [nome], [nome], [nome].
 
 14 de Março de 2001. - O Presidente, José Maria Gonçalves Pereira.

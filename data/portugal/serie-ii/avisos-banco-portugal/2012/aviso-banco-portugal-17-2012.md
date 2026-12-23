@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -333,7 +335,7 @@ vii) Prestação de informação ao Banco de Portugal relativa à implementaçã
 
 1 - Tendo em vista o cumprimento do disposto no artigo 33.º do regime geral de prevenção e regularização do incumprimento de contratos de crédito, as instituições de crédito devem remeter o PARI e o documento interno que descreve os procedimentos adotados no âmbito da implementação do PERSI em ficheiro "Word/pdf", via portal BPnet (www.bportugal.net), através do serviço "Reporte de Incumprimento" disponível na área "Supervisão".
 
-2 - Os ficheiros acima referidos devem ser enviados por file transfer com as nomenclaturas "PARI_XXXX_DDMMAAAA.docx/pdf" ou "PERSI_XXXX_DDMMAAAA.docx/pdf", correspondendo XXXX ao código da instituição de crédito, DD ao dia, MM ao mês e AAAA ao ano a que se refere a informação, por exemplo "PARI_0000_012013.pdf".
+2 - Os ficheiros acima referidos devem ser enviados por file transfer com as nomenclaturas "[nome].docx/pdf" ou "[nome].docx/pdf", correspondendo XXXX ao código da instituição de crédito, DD ao dia, MM ao mês e AAAA ao ano a que se refere a informação, por exemplo "PARI_0000_012013.pdf".
 
 3 - As instituições de crédito devem ainda reportar ao Banco de Portugal, com a antecedência mínima de 15 dias relativamente à data prevista para a sua aplicação, qualquer alteração introduzida aos documentos referidos no n.º 1, incorporando no documento a reportar uma descrição das alterações efetuadas e a indicação da data da sua aplicação.
 

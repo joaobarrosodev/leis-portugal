@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,9 +118,9 @@ Quadro de oficiais ENGAED:
 
 Coronel:
 
-TCOR ENGAED Q (018577-K) Hélder Duarte de Barros e Brito, GEAFA.
+TCOR ENGAED Q ([número]) [nome], GEAFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR ENGAED (023209-C) Fernando Henrique Matoso Menezes Falcão, verificada em 20 de Setembro de 2001.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR ENGAED ([número]) [nome], verificada em 20 de Setembro de 2001.
 
 Conta a antiguidade e os efeitos administrativos desde 20 de Setembro de 2001.
 

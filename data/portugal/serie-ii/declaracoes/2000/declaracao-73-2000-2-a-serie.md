@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 73/2000 (2.ª série)
 
-Declaração n.º 73/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Torres Novas, declarou a utilidade pública e atribuiu carácter urgente à expropriação de três parcelas de terreno com a área total de 776 m2 sitas na freguesia de Riachos, identificadas nas três plantas anexas, a destacar dos prédios inscritos na matriz sob os n.os 91, secção E, 37, secção B, e 122, secção E.
+Declaração n.º 73/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Torres Novas, declarou a utilidade pública e atribuiu carácter urgente à expropriação de três parcelas de terreno com a área total de 776 m2 sitas na freguesia de Riachos, identificadas nas três plantas anexas, a destacar dos prédios inscritos na matriz sob os n.os [número], secção E, 37, secção B, e 122, secção E.
 
 A expropriação destina-se à construção da variante à EN 243 - variante de Riachos, no concelho de Torres Novas.
 

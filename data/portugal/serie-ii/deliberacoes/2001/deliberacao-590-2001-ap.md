@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 590/2001 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de de 7 de Fevereiro de 2001:
 
-Henrique Manuel Guimarães Sá Couto, chefe de serviço de cirurgia pediátrica do quadro do Hospital de D. Estefânia - nomeado director do serviço de cirurgia pediátrica, com efeitos a 8 de Fevereiro de 2001.
+[nome], chefe de serviço de cirurgia pediátrica do quadro do Hospital de D. Estefânia - nomeado director do serviço de cirurgia pediátrica, com efeitos a 8 de Fevereiro de 2001.
 
 28 de Fevereiro de 2001. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

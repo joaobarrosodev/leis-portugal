@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 1486/2003 (2.ª série)
 
-Portaria n.º 1486/2003 (2.ª série). - Considerando que, em 5 de Maio de 2000, cessou a comissão de serviço o licenciado António Manuel Barroca da Graça, assessor da carreira de técnico superior, à data a exercer o cargo de director regional das Pescas e Aquicultura do Centro, da Direcção-Geral das Pescas e Aquicultura, mantendo-se no entanto no exercício de funções dirigentes, em regime de gestão corrente, até 31 de Julho de 2003;
+Portaria n.º 1486/2003 (2.ª série). - Considerando que, em 5 de Maio de 2000, cessou a comissão de serviço o licenciado [nome], assessor da carreira de técnico superior, à data a exercer o cargo de director regional das Pescas e Aquicultura do Centro, da Direcção-Geral das Pescas e Aquicultura, mantendo-se no entanto no exercício de funções dirigentes, em regime de gestão corrente, até 31 de Julho de 2003;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

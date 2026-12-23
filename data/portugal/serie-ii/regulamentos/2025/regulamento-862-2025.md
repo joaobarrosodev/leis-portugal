@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -302,7 +304,7 @@ b) Renovação do licenciamento, no momento da emissão do averbamento ao alvar�
 
 3 - [...]
 
-4 - Em cumprimento do disposto na alínea g) do n.º 2 do artigo 3.º do RJUE, o pagamento das taxas pode ser efetuado por depósito para a conta bancária do município com o número PT50 0035 0393 00002333632 33 da Caixa Geral de Depósitos, à ordem do Município de Leiria, devendo o respetivo comprovativo de pagamento ser remetido por correio eletrónico para o endereço cmleiria@cm-leiria.pt, acompanhado do número de processo.
+4 - Em cumprimento do disposto na alínea g) do n.º 2 do artigo 3.º do RJUE, o pagamento das taxas pode ser efetuado por depósito para a conta bancária do município com o número [número] 33 da Caixa Geral de Depósitos, à ordem do Município de Leiria, devendo o respetivo comprovativo de pagamento ser remetido por correio eletrónico para o endereço cmleiria@cm-leiria.pt, acompanhado do número de processo.
 
 5 - Para efeitos do disposto na alínea f) do n.º 3 do artigo 3.º do RJUE, o pagamento das taxas é apenas efetuado através de documento único de cobrança (DUC), por meios eletrónicos, com recurso à Plataforma de Pagamentos da Administração Pública, logo que estejam reunidas as condições que o permita.”
 

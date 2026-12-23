@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 453/2006. - Por deliberação do conselho científico de 22 de Dezembro de 2004:
 
-Mestre Maria Filomena Grelo Sousa - nomeada definitivamente professora-adjunta do quadro de pessoal desta Escola, com efeitos a 11 de Dezembro de 2004, nos termos do artigo 11.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho. (Isento de fiscalização prévia do Tribunal de Contas.)
+Mestre [nome] - nomeada definitivamente professora-adjunta do quadro de pessoal desta Escola, com efeitos a 11 de Dezembro de 2004, nos termos do artigo 11.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Março de 2006. - O Presidente do Conselho Directivo, Gilberto Rogério Pires dos Santos.

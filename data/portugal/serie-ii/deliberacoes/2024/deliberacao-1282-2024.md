@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1282/2024
 
-Nuno António Gouveia Monteiro, Presidente do Conselho Geral do Agrupamento de Escolas Gaia Nascente, faz saber que, nos termos do n.º 2 do artigo 25.º [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, Rui Manuel VanZeller da Silva Campos, professor do quadro do agrupamento, do grupo de recrutamento 620, foi, na sequência da deliberação tomada por unanimidade em reunião do conselho geral realizada no dia 12 de março de 2024, reconduzido no cargo de Diretor do Agrupamento de Escolas Gaia Nascente, para o quadriénio 2024-2028, iniciando o novo mandato a 9 de outubro de 2024.
+Nuno António Gouveia Monteiro, Presidente do Conselho Geral do Agrupamento de Escolas Gaia Nascente, faz saber que, nos termos do n.º 2 do artigo 25.º [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, [nome], professor do quadro do agrupamento, do grupo de recrutamento 620, foi, na sequência da deliberação tomada por unanimidade em reunião do conselho geral realizada no dia 12 de março de 2024, reconduzido no cargo de Diretor do Agrupamento de Escolas Gaia Nascente, para o quadriénio 2024-2028, iniciando o novo mandato a 9 de outubro de 2024.
 
 26 de setembro de 2024. - O Presidente do Conselho Geral, Nuno António Gouveia Monteiro.
 

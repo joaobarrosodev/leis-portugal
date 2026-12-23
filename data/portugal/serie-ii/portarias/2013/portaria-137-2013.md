@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de Oficiais TOCART
 
 Alferes, os:
 
-CADJ MMT 134018 C, Hélder Oliveira Constantino - BA 4
+CADJ MMT [número] C, [nome] - BA 4
 
-1SAR OPCART 129858 F, Ângelo Filipe da Silva Duarte - BA 4
+1SAR OPCART [número] F, [nome] - BA 4
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2012.
 

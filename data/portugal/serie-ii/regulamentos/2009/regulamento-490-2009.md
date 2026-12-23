@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1058,7 +1060,7 @@ a.2) Entrada gratuita para grupos escolares, menores de 14 anos, Amigos do Museu
 
 a.3) Entrada gratuita aos Domingos para todos os visitantes.
 
-b) Entrada gratuita para ingresso nos núcleos dependentes (Castro de Mointe Mozinho e Moinho da Ponte de Novelas).
+b) Entrada gratuita para ingresso nos núcleos dependentes ([nome] da Ponte de Novelas).
 
 2 - As visitas guiadas ao núcleo-sede, núcleos dependentes, centro histórico da cidade e património concelhio, feitas por técnicos do Museu Municipal, mediante marcação prévia no Museu Municipal, em grupos organizados, com um mínimo de 12 elementos, de segunda a sexta-feira, e com um mínimo de 20 elementos, aos fins-de-semana e feriados, estão sujeitas às seguintes condições:
 

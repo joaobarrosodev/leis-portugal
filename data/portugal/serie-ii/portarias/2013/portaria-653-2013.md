@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,19 +91,19 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 26 de setembro de 2013, ingressar no Quadro Permanente da Arma de cavalaria no posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Aspirante aluno, 07388499, Pedro Miguel Martins Bernardo - 14,07
+Aspirante aluno, [número], [nome] - 14,07
 
-Aspirante aluno, 14434310, Nuno Miguel de Melo Oliveira da Silva - 13,94
+Aspirante aluno, [número], [nome] - 13,94
 
-Aspirante aluno, 16611010, João André Pombo Marques - 13,81
+Aspirante aluno, [número], [nome] - 13,81
 
-Aspirante aluno, 12372309, David Emanuel Monteiro Azevedo da Silva - 13,55
+Aspirante aluno, [número], [nome] - 13,55
 
-Aspirante aluno, 10800609, Bernardo Queda Soares - 13,41
+Aspirante aluno, [número], [nome] - 13,41
 
-Aspirante aluno, 02276404, Pedro da Cunha e Costa Coelho - 13,26
+Aspirante aluno, [número], [nome] - 13,26
 
-Aspirante aluno, 01240810, David João Lino Baptista - 13,18
+Aspirante aluno, [número], [nome] - 13,18
 
 Os referidos militares contam a antiguidade no posto de Alferes, desde 01 de outubro de 2013, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados na primeira posição da estrutura remuneratória do posto de Alferes, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

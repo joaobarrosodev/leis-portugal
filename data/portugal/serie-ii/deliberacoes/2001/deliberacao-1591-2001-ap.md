@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1591/2001 - AP. - Por deliberação do conselho de administração de 1 de Agosto de 2001:
 
-Isabel Maria Reis Silva Bastos, técnica de análises clínicas e saúde pública de 2.ª classe - nomeada definitivamente, precedendo concurso, técnica de análises clínicas e saúde pública de 1.ª classe do quadro de pessoal deste Hospital, com efeitos a 1 de Agosto de 2001.
+[nome], técnica de análises clínicas e saúde pública de 2.ª classe - nomeada definitivamente, precedendo concurso, técnica de análises clínicas e saúde pública de 1.ª classe do quadro de pessoal deste Hospital, com efeitos a 1 de Agosto de 2001.
 
-Ana Maria Ferreira Lopes Gomes, Ana Paula Coelho Silva Madureira, Maria Eugénia Cruz Morão e Maria Teresa Teixeira Marques, assistentes administrativas - nomeadas definitivamente, precedendo concurso, assistentes administrativas principais do quadro de pessoal deste Hospital, com efeitos a 1 de Agosto de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], assistentes administrativas - nomeadas definitivamente, precedendo concurso, assistentes administrativas principais do quadro de pessoal deste Hospital, com efeitos a 1 de Agosto de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 6 de Agosto de 2001. - A Administradora-Delegada, Isabel Tavares Branco.

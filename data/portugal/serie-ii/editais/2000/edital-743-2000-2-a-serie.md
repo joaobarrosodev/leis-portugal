@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,19 +148,19 @@ h) Certidão do registo criminal.
 
 8 - A constituição do júri é a seguinte:
 
-Presidente - Professora auxiliar Irene Pimenta Rodrigues.
+Presidente - Professora auxiliar [nome].
 
 Vogais efectivos:
 
-Professor auxiliar Salvador Luís Bethencourt Pinto Abreu.
+Professor auxiliar [nome].
 
-Professor auxiliar Paulo Miguel Torres Duarte Quaresma.
+Professor auxiliar [nome].
 
 Vogais suplentes:
 
-Professor auxiliar António Eduardo Cardoso P. Batista Dias.
+Professor auxiliar [nome].
 
-Professora auxiliar Gabriela Dick Sousa Guimarães.
+Professora auxiliar [nome].
 
 9 - A lista final dos candidatos admitidos e excluídos será afixada nos seguintes locais:
 
@@ -166,6 +168,6 @@ Colégio do Espírito Santo - Expositor do Gabinete de Relações Públicas;
 
 Serviços Administrativos - Expositor da Secção de Pessoal;
 
-Colégio Luís António Verney - Departamento de Informática.
+Colégio [nome] - Departamento de Informática.
 
 12 de Setembro de 2000. - O Reitor, Jorge Quina Ribeiro de Araújo.

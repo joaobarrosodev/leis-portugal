@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,19 +89,19 @@ validation:
 
 Deliberação n.º 1130/2001. - 1 - Por deliberação de 9 de Julho de 2001 do conselho directivo:
 
-Licenciado Francisco Fernando da Silva Sequeira Alves - nomeado director do Departamento Financeiro.
+Licenciado [nome] - nomeado director do Departamento Financeiro.
 
-Licenciada Maria Isabel Ponte Duarte Mestre Barreiros - nomeada directora do Departamento de Orçamento e Conta.
+Licenciada [nome] - nomeada directora do Departamento de Orçamento e Conta.
 
-Mestre Maria Leonor Saldanha Carreira da Cunha Torres - nomeada directora do Departamento de Património Imobiliário.
+Mestre [nome] - nomeada directora do Departamento de Património Imobiliário.
 
-Licenciado Filipe Miguel de Almeida e Silva - nomeado director do Departamento de Organização e Informática.
+Licenciado [nome] - nomeado director do Departamento de Organização e Informática.
 
-Licenciado Rui Manuel de Freitas Corrêa de Mello - nomeado director do Departamento de Recursos Humanos.
+Licenciado [nome] - nomeado director do Departamento de Recursos Humanos.
 
-Licenciada Palmira Fernandes Pereira Gonçalves - nomeada directora do Departamento Administrativo.
+Licenciada [nome] - nomeada directora do Departamento Administrativo.
 
-Licenciada Albertina Conceição Fernandes Correia Barreirão Duarte - nomeada directora da Unidade de Auditoria ao Sistema de Solidariedade e Segurança Social.
+Licenciada [nome] - nomeada directora da Unidade de Auditoria ao Sistema de Solidariedade e Segurança Social.
 
 2 - As referidas nomeações produzem efeitos a 1 de Junho de 2001, à excepção das nomeações da directora do Departamento de Património Imobiliário e do director do Departamento Financeiro, as quais produzem efeitos a 9 e 16 de Julho de 2001, respectivamente.
 

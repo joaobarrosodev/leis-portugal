@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,7 +168,7 @@ O plano de estudos do mestrado é aprovado pelo conselho científico e consta do
 
 Coordenação
 
-O coordenador científico é o Prof. Doutor Raúl Iturra, que integra a comissão de mestrado.
+O coordenador científico é o Prof. [nome], que integra a comissão de mestrado.
 
 a) São competências da comissão do mestrado:
 
@@ -370,7 +372,7 @@ Disciplinas ... Aulas teórico-práticas ... Unidades de crédito
 
 Teoria Antropológica ... 2 ... 2
 
-Perspectivas Antropológicas da Educação ... 2 ... 2
+[nome] da Educação ... 2 ... 2
 
 Metodologias da Investigação I ... 2 ... 2
 

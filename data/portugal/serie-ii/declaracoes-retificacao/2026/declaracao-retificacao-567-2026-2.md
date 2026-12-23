@@ -4,8 +4,8 @@ id: pt:dre:1143141444:por
 title: Declaração de Retificação n.º 567/2026/2
 short_title: null
 summary: Retifica o Aviso n.º 15553/2026/2, de 23 de junho, respeitante à celebração de contrato em funções públicas com o
-  Doutor Alexandre Olivier Alves Rodrigues como investigador auxiliar, com dedicação exclusiva, em período experimental, para
-  desempenho de funções na Universidade de Trás-os-Montes e Alto Douro.
+  Doutor [nome] como investigador auxiliar, com dedicação exclusiva, em período experimental, para desempenho de funções na
+  Universidade de Trás-os-Montes e Alto Douro.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

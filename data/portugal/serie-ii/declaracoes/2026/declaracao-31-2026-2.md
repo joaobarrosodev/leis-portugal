@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ validation:
 
 # Declaração n.º 31/2026/2
 
-Marco Almeida, Presidente da Câmara Municipal de Sintra, declara, nos termos do artigo 121.º, articulado com o artigo 199.º, do Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT), publicado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, na sua redação atual, que por deliberação da Câmara Municipal, na Reunião Ordinária de 19 de dezembro de 2023, através da Proposta n.º 1251-P/2023, foi aprovada a alteração do Plano de Urbanização da Serra da Carregueira, publicado pelo [Aviso n.º 12900/2015](https://diariodarepublica.pt/dr/detalhe/aviso/12900-2015-70907833), de 4 de novembro, por adaptação às regras de classificação e qualificação do solo e às restrições de utilidade pública RAN e REN, em vigor.
+Marco Almeida, Presidente da Câmara Municipal de Sintra, declara, nos termos do artigo 121.º, articulado com o artigo 199.º, do Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT), publicado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, na sua redação atual, que por deliberação da Câmara Municipal, na Reunião Ordinária de 19 de dezembro de 2023, através da Proposta n.º 1251-P/2023, foi aprovada a alteração do Plano de Urbanização da Serra da Carregueira, publicado pelo [Aviso n.º 12900/2015](https://diariodarepublica.pt/dr/detalhe/aviso/12900-2015-70907833), de 4 de novembro, por adaptação às regras de classificação e qualificação do solo e às restrições de utilidade pública [nome], em vigor.
 
 As adaptações referidas recaíram sobre os seguintes documentos do Plano: Regulamento, Planta de Zonamento e Planta de Condicionantes.
 
@@ -642,7 +644,7 @@ d) […]
 
 3 - Excetuam-se do número anterior os equipamentos de defesa nacional, segurança pública e de salubridade pública, que podem, desde que devidamente fundamentado usufruir dos indicadores da categoria de espaço de uso especial - espaços de equipamentos 2 (EUE-E2).
 
-4 - Excetuam-se do número anterior o equipamento localizado no Lisbon Sport Club, que poderá usufruir dos indicadores da categoria de espaço de usos especial - espaços de equipamentos 1 (EUE-E1).
+4 - Excetuam-se do número anterior o equipamento localizado no [nome], que poderá usufruir dos indicadores da categoria de espaço de usos especial - espaços de equipamentos 1 (EUE-E1).
 
 Artigo 35.º (anterior Artigo 36.º)
 
@@ -1708,13 +1710,13 @@ Artigo 1.º
 
 O presente regulamento faz parte integrante do Plano de Urbanização da Serra da Carregueira e aplica-se a uma área de 1.710,1 hectares (17.101.717,83m2), delimitada graficamente na planta de zonamento com as seguintes confrontações principais:
 
-Norte - Aglomerados de Almornos e Vale de Lobos, Ribeira das Jardas, EM 542 (Sabugo a Almargem do Bispo) e EM 542.1 (Pedra Furada a Camarões) e EM 543 (Almornos a D. Maria);
+Norte - Aglomerados de Almornos e Vale de Lobos, Ribeira das Jardas, EM 542 (Sabugo a Almargem do Bispo) e EM 542.1 (Pedra Furada a Camarões) e EM 543 ([nome] a [nome]);
 
-Sul - Aglomerados de Mira Sintra, Venda Seca e Belas e EM 250 - entre o km 9+980 e o km 14+840 e EM 250-1;
+Sul - Aglomerados de [nome], Venda Seca e Belas e EM 250 - entre o km 9+980 e o km 14+840 e EM 250-1;
 
-Nascente - Aglomerados de D. Maria e Serra de Casal de Cambra e concelho da Amadora;
+Nascente - Aglomerados de [nome] de Casal de Cambra e concelho da Amadora;
 
-Poente - Aglomerados da Tala, Meleças e Recoveiro, Ribeira das Jardas e Espaço Canal da Circular Colaride-Portela.
+Poente - Aglomerados da Tala, Meleças e Recoveiro, Ribeira das [nome].
 
 Artigo 2.º
 
@@ -2020,13 +2022,13 @@ Património Arqueológico
 
 1 - A área do plano possui doze sítios arqueológicos inventariados:
 
-a) Minas e Habitat do Suímo;
+a) [nome];
 
 b) Povoado de Vale de Lobos/Belas Clube de Campo;
 
 c) Cabeço da Mina;
 
-d) Necrópole da Portela dos Almornos;
+d) [nome];
 
 e) Antiga Via em Belas;
 
@@ -2040,9 +2042,9 @@ i) Penedos Pardos 2;
 
 j) Casal do Pelão;
 
-k) Antigo marco de Propriedade do Casal do Suímo;
+k) Antigo marco de Propriedade do [nome];
 
-l) Casal do Suímo Norte.
+l) [nome].
 
 2 - Nas áreas cartografadas dos sítios arqueológicos inventariados, quaisquer mobilizações de terras serão precedidas de sondagens arqueológicas de diagnóstico, cujos resultados implicam da parte da entidade de tutela parecer vinculativo acerca das medidas de salvaguarda subsequentes.
 
@@ -2050,7 +2052,7 @@ l) Casal do Suímo Norte.
 
 4 - Na restante área de intervenção do plano, quaisquer mobilizações de terras, que extravasem as normais atividades agrícolas, serão acompanhadas por arqueólogo credenciado.
 
-5 - Sem prejuízo dos números anteriores, qualquer intervenção situada no interior do perímetro estabelecido para o sítio arqueológico “Minas e Habitat do Suímo” - espaço entendido como área de reserva arqueológica, onde apenas serão admitidas ações destinadas à sua investigação e valorização - deverá ser acompanhada pelos quadros competentes da CMS.
+5 - Sem prejuízo dos números anteriores, qualquer intervenção situada no interior do perímetro estabelecido para o sítio arqueológico “[nome]” - espaço entendido como área de reserva arqueológica, onde apenas serão admitidas ações destinadas à sua investigação e valorização - deverá ser acompanhada pelos quadros competentes da CMS.
 
 Artigo 13.º
 
@@ -2584,7 +2586,7 @@ d) As construções não podem exceder os dois pisos de volumetria na mesma proj
 
 3 - Excetuam-se do número anterior os equipamentos de defesa nacional, segurança pública e de salubridade pública, que podem, desde que devidamente fundamentado usufruir dos indicadores da categoria de espaço de uso especial - espaços de equipamentos 2 (EUE-E2).
 
-4 - Excetuam-se do número anterior o equipamento localizado no Lisbon Sport Club, que poderá usufruir dos indicadores da categoria de espaço de usos especial - espaços de equipamentos 1 (EUE-E1).
+4 - Excetuam-se do número anterior o equipamento localizado no [nome], que poderá usufruir dos indicadores da categoria de espaço de usos especial - espaços de equipamentos 1 (EUE-E1).
 
 Artigo 35.º
 
@@ -3124,7 +3126,7 @@ Regime específico
 
 1 - A carta da estrutura ecológica municipal (EEM) deve fundamentar as opções de uso e ocupação do solo, sendo obrigatória a sua ponderação ao nível das operações urbanísticas a ocorrer no território do Plano.
 
-2 - A estrutura ecológica primária deve prevalecer como espaço natural, sem prejuízo das atividades e usos permitidos pelo regime jurídico da REN e da RAN.
+2 - A estrutura ecológica primária deve prevalecer como espaço natural, sem prejuízo das atividades e usos permitidos pelo regime jurídico da [nome].
 
 3 - Na estrutura ecológica secundária devem prevalecer os espaços naturais e rurais, admitindo-se as intervenções previstas pelo Plano, desde que a sua localização seja ponderada face à carta da estrutura ecológica municipal, e identificada por estudos da especialidade de arquitetura paisagista, como o espaço de menor impacto e melhor integração.
 
@@ -3412,7 +3414,7 @@ UOPG 6
 
 As intervenções urbanísticas na UOPG 6, nomeadamente as operações urbanísticas, planos e programas, seguem os seguintes objetivos:
 
-Consolidar e valorizar os espaços urbanos existentes, nomeadamente a AUGI do Casal de Stº António e Casal do Pelão, e outras áreas degradadas;
+Consolidar e valorizar os espaços urbanos existentes, nomeadamente a AUGI do Casal de Stº [nome], e outras áreas degradadas;
 
 Manutenção da Quinta das Águas Livres e do equipamento associado;
 
@@ -3444,7 +3446,7 @@ UE E - Entrada do Belas Clube de Campo;
 
 UE F - Expansão do Belas Clube de Campo e Parque Municipal Florestal da Serra da Carregueira;
 
-UE G - Casal de Stº António;
+UE G - Casal de Stº [nome];
 
 UE H - Casal do Pelão;
 
@@ -3712,7 +3714,7 @@ Artigo 97.º
 
 Objetivos/Programa
 
-1 - A Unidade de execução G - Casal de Stº António (U.E. G) destina-se à concretização da reconversão urbanística de uma área de génese ilegal, através de plano de pormenor ou operação urbanística (operação de loteamento) a elaborar pela respetiva Associação Conjunta de Proprietários, com acompanhamento da Câmara, conforme apresentado na planta de zonamento
+1 - A Unidade de execução G - Casal de Stº [nome] (U.E. G) destina-se à concretização da reconversão urbanística de uma área de génese ilegal, através de plano de pormenor ou operação urbanística (operação de loteamento) a elaborar pela respetiva Associação Conjunta de Proprietários, com acompanhamento da Câmara, conforme apresentado na planta de zonamento
 
 2 - Para a U.E. G são definidos os seguintes objetivos:
 
@@ -3730,7 +3732,7 @@ Regime específico
 
 1 - O sistema de execução da unidade de execução e os seus mecanismos de execução são os descritos no Capítulo V do regulamento.
 
-2 - Na U.E. G o índice médio de utilização (IMU) é de 0,39 para o Casal de Sto António (AUGI n.º 58).
+2 - Na U.E. G o índice médio de utilização (IMU) é de 0,39 para o [nome] (AUGI n.º 58).
 
 3 - Na U.E. G as áreas de cedência média (ACM) são de acordo com as operações de reconversão (operação de loteamento ou plano de pormenor) a serem desenvolvidas, devendo privilegiar os espaços verdes de utilização coletiva.
 

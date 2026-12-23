@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Enquadramento e objectivos
 
 1 - A mobilidade de docentes em missão de ensino é uma das actividades previstas no âmbito do programa LLP/ERAMUS, visando permitir que os professores efectuem períodos de docência em Instituições de Ensino Superior (IES) de outros países europeus com as quais o IPC assinou um Acordo Bilateral. Através desta iniciativa, os docentes têm a oportunidade de ministrar aulas e participar noutros eventos integrados no programa de ensino da instituição de acolhimento.
 
-2 - As missões de ensino têm, normalmente, a duração de uma semana com um mínimo de cinco horas de leccionação, mas podem prolongar-se até seis semanas. Estas missões poderão conjugar outras actividades, nomeadamente a monitorização de alunos Erasmus, o desenvolvimento de novos projectos de cooperação ou, ainda, actividades de investigação.
+2 - As missões de ensino têm, normalmente, a duração de uma semana com um mínimo de cinco horas de leccionação, mas podem prolongar-se até seis semanas. Estas missões poderão conjugar outras actividades, nomeadamente a monitorização de alunos [nome], o desenvolvimento de novos projectos de cooperação ou, ainda, actividades de investigação.
 
 3 - A mobilidade de docentes tem por objectivos:
 
@@ -157,7 +159,7 @@ Assumir a responsabilidade dos Acordos Bilaterais de mobilidade;
 
 Assinar o Programa de Missão de Ensino e as adendas ao programa de mobilidade;
 
-Assinar a declaração de recibo de bolsa Erasmus.
+Assinar a declaração de recibo de bolsa [nome].
 
 3 - São competências do Coordenador Institucional das Relações Internacionais
 
@@ -175,7 +177,7 @@ Distribuir a verba remanescente das mobilidades efectuadas;
 
 Gerir e justificar a utilização do financiamento comunitário, nacional e internacional;
 
-Assinar os Boletins de Candidatura e as Fichas de Docente Erasmus;
+Assinar os Boletins de Candidatura e as Fichas de [nome];
 
 Promover a divulgação do programa junto dos diferentes intervenientes no processo.
 
@@ -187,7 +189,7 @@ Ser o interlocutor da UO com a Coordenação Institucional no âmbito deste prog
 
 Propor fluxos de mobilidade de docentes para cada ano lectivo;
 
-Assinar, como representante da UO, o boletim de candidatura e a ficha de docente Erasmus;
+Assinar, como representante da UO, o boletim de candidatura e a ficha de docente [nome];
 
 Afectar os montantes de bolsas aos docentes;
 
@@ -205,11 +207,11 @@ Receber e verificar os documentos/formulários que lhe sejam entregues pelos doc
 
 Elaborar:
 
-A declaração de recibo de bolsa Erasmus, em duplicado e providenciar a sua assinatura pelo Presidente do IPC e pelo docente;
+A declaração de recibo de bolsa [nome], em duplicado e providenciar a sua assinatura pelo Presidente do IPC e pelo docente;
 
 As adendas caso se verifiquem alterações e providenciar a sua assinatura pelo Presidente do IPC e pelo docente;
 
-As declarações de recibo de complemento de bolsa Erasmus, caso se verifiquem alterações no valor da bolsa inicialmente recebida, e providenciar a sua assinatura pelo Presidente do IPC e pelo docente;
+As declarações de recibo de complemento de bolsa [nome], caso se verifiquem alterações no valor da bolsa inicialmente recebida, e providenciar a sua assinatura pelo Presidente do IPC e pelo docente;
 
 Disponibilizar uma cópia dos documentos constantes da candidatura do docente ao Responsável das Relações Internacionais da UO à qual aquele pertence;
 
@@ -233,7 +235,7 @@ b) Um número de bolsas igual ao número de fluxos executados no 2.º ano, major
 
 4 - Quanto à afectação dos montantes das bolsas aos docentes, os critérios são definidos pelos Responsáveis das Relações Internacionais das respectivas UO, tomando em consideração os valores pré-definidos pela AN para cada ano académico (Tabela de bolsas máximas) e o montante de subvenção LLP/ERASMUS que foi distribuído a essa UO. Os valores constantes na tabela apenas poderão ser excedidos em circunstâncias excepcionais (por exemplo, complementos para docentes com necessidades específicas) que carecem da aprovação prévia da AN e da Comissão Europeia.
 
-5 - Se uma determinada UO não tiver utilizado toda a verba que lhe foi concedida para mobilidade de docentes em missão de ensino, antes do final do ano académico Erasmus, o Responsável das Relações Internacionais dessa UO poderá propor, ao Coordenador Institucional das Relações Internacionais, a atribuição de complementos de bolsa a docentes que partiram sem bolsa máxima ou àqueles que prolongaram o seu período de missão.
+5 - Se uma determinada UO não tiver utilizado toda a verba que lhe foi concedida para mobilidade de docentes em missão de ensino, antes do final do ano académico [nome], o Responsável das Relações Internacionais dessa UO poderá propor, ao Coordenador Institucional das Relações Internacionais, a atribuição de complementos de bolsa a docentes que partiram sem bolsa máxima ou àqueles que prolongaram o seu período de missão.
 
 6 - Se uma UO prescindir da totalidade ou de parte da verba que lhe foi concedida para mobilidade de docentes em missão de ensino, o Coordenador Institucional das Relações Internacionais afectará essa verba a candidaturas a mobilidade de outras UO que não foram até então contempladas ou, se estas não existirem, distribuirá a verba remanescente, proporcionalmente, pelos docentes que se deslocaram sem bolsa máxima.
 
@@ -269,7 +271,7 @@ Candidaturas
 
 Programa de Missão de Ensino;
 
-Ficha de Docente Erasmus;
+Ficha de [nome];
 
 Cópia do Cartão Europeu de Seguro de Doença;
 

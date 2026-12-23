@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2260884:por
 title: Deliberação n.º 37/2010
 short_title: null
-summary: Autorização para a celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Dr.ª Emília
-  Santinhos de Sousa Vaz Pereira e o Dr. Luís Fernando Freitas Cortês, do mapa de pessoal do Centro Hospitalar de Setúbal,
-  E. P. E.
+summary: Autorização para a celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Dr.ª [nome]
+  e o Dr. [nome], do mapa de pessoal do Centro Hospitalar de Setúbal, E. P. E.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +89,7 @@ validation:
 
 # Deliberação n.º 37/2010
 
-Nos termos do artigo 37.º n.º 1 alínea b) da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, torna-se publico que, na sequência de Concurso Interno Condicionado para dois lugares de Assistente Graduado Sénior de Cirurgia Geral, da Carreira Especial Médica do mapa de pessoal, e por deliberação do Conselho de Administração do Centro Hospitalar de Setúbal, E. P. E., datada de 23 de Dezembro de 2009, foi autorizada a Celebração de Contrato de Trabalho em Funções Públicas por tempo indeterminado com a Dra. Emília Santinhos de Sousa Vaz Pereira e o Dr. Luís Fernando Freitas Cortês, nos termos do n.º 3 do artigo 17.º do texto preambular da L n.º 59/2008, de 11 de Setembro articulado com o artigo 72.º do Regime da RCTFP, com efeitos à data da publicação.
+Nos termos do artigo 37.º n.º 1 alínea b) da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, torna-se publico que, na sequência de Concurso Interno Condicionado para dois lugares de Assistente Graduado Sénior de Cirurgia Geral, da Carreira Especial Médica do mapa de pessoal, e por deliberação do Conselho de Administração do Centro Hospitalar de Setúbal, E. P. E., datada de 23 de Dezembro de 2009, foi autorizada a Celebração de Contrato de Trabalho em Funções Públicas por tempo indeterminado com a Dra. [nome] e o Dr. [nome], nos termos do n.º 3 do artigo 17.º do texto preambular da L n.º 59/2008, de 11 de Setembro articulado com o artigo 72.º do Regime da RCTFP, com efeitos à data da publicação.
 
 (Isento da fiscalização prévia do Tribunal de Contas.)
 

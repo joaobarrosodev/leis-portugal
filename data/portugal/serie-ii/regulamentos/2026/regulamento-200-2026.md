@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -186,15 +188,15 @@ u) Um representante do Colégio Luso-britânico de Elvas;
 
 v) Um representante da Santa Casa da Misericórdia de Elvas;
 
-w) Um representante da Fundação João Carpinteiro;
+w) Um representante da Fundação [nome];
 
 x) Um representante de cada uma das Paróquias do Concelho de Elvas;
 
 y) Um representante da Pastoral da Cultura da Arquidiocese de Évora;
 
-z) Um representante de cada uma das Fraternidades Leigas sedeadas no Concelho de Elvas;
+z) Um representante de cada uma das [nome] sedeadas no Concelho de Elvas;
 
-aa) Um representante da Confraria do Senhor Jesus da Piedade;
+aa) Um representante da Confraria do Senhor [nome];
 
 bb) Um representante da Confraria de Nossa Senhora da Conceição;
 
@@ -210,7 +212,7 @@ gg) Um representante da PSP;
 
 hh) Um representante da GNR;
 
-ii) O proprietário da Coleção António Cachola;
+ii) O proprietário da Coleção [nome];
 
 2 - Os membros referidos nas alíneas e), k), l), m) e n) são designados pelos seus pares.
 

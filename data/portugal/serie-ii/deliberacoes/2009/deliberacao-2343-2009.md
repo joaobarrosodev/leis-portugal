@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2343/2009
 
-António Alberto Barbosa Areosa, Director do Agrupamento de Escolas de Torre de Moncorvo, nomeia para o cargo de Subdirector, Luís Miranda Rei, de acordo com o artigo 24, do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, com efeitos a 17 Julho de 2009.
+[nome], Director do Agrupamento de Escolas de Torre de Moncorvo, nomeia para o cargo de Subdirector, [nome], de acordo com o artigo 24, do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, com efeitos a 17 Julho de 2009.
 
 4 de Agosto de 2009. - O Director, António Alberto Barbosa Areosa.
 

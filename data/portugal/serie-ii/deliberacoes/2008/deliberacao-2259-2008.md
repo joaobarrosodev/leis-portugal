@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ O Conselho destaca os resultados relevantes alcançados pelo Sistema Estatístic
 
 IES - Informação Empresarial Simplificada: constitui um exemplo de enorme relevância no que respeita à utilização de dados administrativos para fins estatísticos; veio contribuir para uma produção estatística mais eficiente, com menores custos para as empresas e para os produtores de estatísticas e com enormes potencialidades ao nível da qualidade das estatísticas portuguesas;
 
-Difusão de estatísticas: destaque para o lançamento dos novos Portais do INE e do Serviço Regional de Estatística dos Açores e para a realização de uma série de Workshops para Jornalistas;
+Difusão de estatísticas: destaque para o lançamento dos novos Portais do [nome] Regional de Estatística dos Açores e para a realização de uma série de Workshops para Jornalistas;
 
 Estatísticas das Administrações Públicas: consolidação do processo de articulação institucional no domínio da elaboração e reporte destas estatísticas, nomeadamente no que respeita aos processos de Notificação no âmbito do Procedimento dos Défices Excessivos;
 

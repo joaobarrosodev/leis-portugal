@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Cessação de comissão de serviço
 
-Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, estabelece na alínea a) do n.º 1 do artigo 25.º, que a comissão de serviço cessa pela tomada de posse seguida de exercício, a qualquer título de outro cargo ou função, é dada por finda a nomeação em comissão de serviço, em regime de substituição, no cargo de Chefe da Divisão de Contratualização e Financiamento, do licenciado Hugo Daniel da Costa Arraiolos de Oliveira, com efeitos a reportar a 31 de agosto de 2012.
+Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, estabelece na alínea a) do n.º 1 do artigo 25.º, que a comissão de serviço cessa pela tomada de posse seguida de exercício, a qualquer título de outro cargo ou função, é dada por finda a nomeação em comissão de serviço, em regime de substituição, no cargo de Chefe da Divisão de Contratualização e Financiamento, do licenciado [nome], com efeitos a reportar a 31 de agosto de 2012.
 
 23 de agosto de 2012. - Pelo Conselho Executivo, o Presidente, Germano Farias Martins.
 

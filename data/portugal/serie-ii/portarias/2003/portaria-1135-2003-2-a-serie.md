@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 1135/2003 (2.ª série)
 
-Portaria n.º 1135/2003 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por escolha, ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 217.º do EMFAR, o primeiro-tenente da classe do serviço especial (259779) Rogério Paulo Mendes Marques (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 24 de Março de 2003, data a partir da qual lhe é contada a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacatura, ocorrida nessa data, resultante da passagem à situação de adido ao quadro do capitão-tenente da classe do serviço especial (67680) José Manuel Cardoso Neto Simões, ficando colocado no 1.º escalão do novo posto.
+Portaria n.º 1135/2003 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por escolha, ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 217.º do EMFAR, o primeiro-tenente da classe do serviço especial ([número]) [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 24 de Março de 2003, data a partir da qual lhe é contada a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacatura, ocorrida nessa data, resultante da passagem à situação de adido ao quadro do capitão-tenente da classe do serviço especial ([número]) [nome], ficando colocado no 1.º escalão do novo posto.
 
-Aquele oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do capitão-tenente da classe do serviço especial (152972) Abel dos Anjos Fernandes.
+Aquele oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do capitão-tenente da classe do serviço especial ([número]) [nome].
 
 18 de Agosto de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

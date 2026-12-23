@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,19 +150,19 @@ d) Entrevista.
 
 13 - O júri terá a seguinte composição:
 
-Presidente - Mestre António Manuel da Silva Moreira, professor-adjunto.
+Presidente - Mestre [nome], professor-adjunto.
 
 Vogais efectivos:
 
-Mestre Rita Alexandra Prior Falhas Santos Rocha, professora-adjunta.
+Mestre [nome], professora-adjunta.
 
-Mestre João Paulo Reis Gonçalves Moreira de Brito, professor-adjunto.
+Mestre [nome], professor-adjunto.
 
 Vogais suplentes:
 
-Mestre David Paulo Ramalheira Catela, professor-adjunto.
+Mestre [nome], professor-adjunto.
 
-Mestre Vítor Manuel Alves Milheiro, professor-adjunto.
+Mestre [nome], professor-adjunto.
 
 Nota. - O presidente de júri será substituído nas suas ausências e impedimentos pelo 1.º vogal efectivo.
 

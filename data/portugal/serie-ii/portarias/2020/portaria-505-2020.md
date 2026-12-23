@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 505/2020
 
-A coleção Camiliana de Sintra representa, de forma ampla e, a vários títulos, especial, a obra de Camilo Castelo Branco, um dos maiores génios da literatura portuguesa. Formada a partir da coleção particular de Rodrigo Simões do Carmo Costa (1873-1947), sintrense que colecionou exaustivamente obras da autoria e sobre Camilo Castelo Branco, e que em 1939 doou a sua coleção ao município de Sintra, esta Camiliana constitui um património de interesse cultural com valores de memória, autenticidade, criatividade e raridade, que importa reconhecer e valorizar. Esses valores manifestam-se, desde logo, na existência de autógrafos literários do autor, que são raros, bem como de praticamente todas as edições de todas as suas obras, muitas delas também raras; e, ainda, na extensa documentação da sua vida e época, através de muita correspondência do escritor e de uma vasta coleção de periódicos do seu tempo, em muitos dos quais deixou a sua intervenção. Incluindo uma extensa bibliografia passiva, a Camiliana de Sintra constitui igualmente um testemunho da relevância da obra de Camilo Castelo Branco no panorama cultural e científico, desde o século xix até à atualidade.
+A coleção Camiliana de Sintra representa, de forma ampla e, a vários títulos, especial, a obra de Camilo Castelo Branco, um dos maiores génios da literatura portuguesa. Formada a partir da coleção particular de [nome] (1873-1947), sintrense que colecionou exaustivamente obras da autoria e sobre Camilo Castelo Branco, e que em 1939 doou a sua coleção ao município de Sintra, esta Camiliana constitui um património de interesse cultural com valores de memória, autenticidade, criatividade e raridade, que importa reconhecer e valorizar. Esses valores manifestam-se, desde logo, na existência de autógrafos literários do autor, que são raros, bem como de praticamente todas as edições de todas as suas obras, muitas delas também raras; e, ainda, na extensa documentação da sua vida e época, através de muita correspondência do escritor e de uma vasta coleção de periódicos do seu tempo, em muitos dos quais deixou a sua intervenção. Incluindo uma extensa bibliografia passiva, a Camiliana de Sintra constitui igualmente um testemunho da relevância da obra de Camilo Castelo Branco no panorama cultural e científico, desde o século xix até à atualidade.
 
 A classificação da Coleção Camiliana de Sintra reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dre/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio do respetivo criador, à proximidade da matriz ou versão originais, aos processos utilizados na sua criação ou produção, ao valor estético e material intrínseco do bem e à sua importância na perspetiva da investigação histórica e científica e o que nela se reflete do ponto de vista de memória coletiva.
 

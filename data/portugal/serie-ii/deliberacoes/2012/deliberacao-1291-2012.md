@@ -4,9 +4,8 @@ id: pt:dre:1875248:por
 title: Deliberação n.º 1291/2012
 short_title: null
 summary: Procedimento concursal comum para preenchimento de três postos de trabalho de assistente operacional, da carreira
-  de assistente operacional - celebrado o contrato de trabalho em funções públicas por tempo indeterminado com Maria Augusta
-  Rodrigues Martins na categoria de assistente operacional, da carreira de assistente operacional, do mapa de pessoal do ACES
-  Baixo Vouga I
+  de assistente operacional - celebrado o contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria
+  de assistente operacional, da carreira de assistente operacional, do mapa de pessoal do ACES Baixo Vouga I
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -28,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 Por deliberação do Conselho Diretivo da ARSC, I. P., de 12 de julho de 2012:
 
-Na sequência do procedimento concursal comum para preenchimento de 3 postos de trabalho de Assistente Operacional, da carreira de Assistente Operacional, celebrado o contrato de trabalho em funções públicas por tempo indeterminado com Maria Augusta Rodrigues Martins na categoria de Assistente Operacional da carreira de Assistente Operacional, do mapa de pessoal do ACES Baixo Vouga I da Administração Regional do Centro, IP, posicionado na 1.ª/2.ª, posições remuneratórias, (nível 1/2) da tabela remuneratória única da carreira de Assistente Operacional, a que corresponde a remuneração de 487,46 (euro), com efeitos a 28 de agosto de 2012.
+Na sequência do procedimento concursal comum para preenchimento de 3 postos de trabalho de Assistente Operacional, da carreira de Assistente Operacional, celebrado o contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria de Assistente Operacional da carreira de Assistente Operacional, do mapa de pessoal do ACES Baixo Vouga I da Administração Regional do Centro, IP, posicionado na 1.ª/2.ª, posições remuneratórias, (nível 1/2) da tabela remuneratória única da carreira de Assistente Operacional, a que corresponde a remuneração de 487,46 (euro), com efeitos a 28 de agosto de 2012.
 
 17 de setembro de 2012. - O Presidente do Conselho de Diretivo da ARSC, I. P., Dr. José Manuel Azenha Tereso.
 

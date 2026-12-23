@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1811,7 +1813,7 @@ Alteração e atualização da Tabela de Taxas Municipais de Arruda dos Vinhos
 | 2 - Cópias em formato digital: |  |  |  |  |  |
 | 2.1 - De temas existentes... | 6,40 |  |  |  |  |
 | 2.2 - De temas novos... | 73,83 |  |  |  |  |
-| 3 - Planta de condicionantes, ordenamento, REN e RAN, de toda a área do Município, à escala de 1:25.000 - por cada... | 82,98 |  |  |  |  |
+| 3 - Planta de condicionantes, ordenamento, [nome], de toda a área do Município, à escala de 1:25.000 - por cada... | 82,98 |  |  |  |  |
 | 4 - Na instrução de processos em quem são exigidas plantas topográficas acresce o valor constante do n.º 1 do presente artigo. |  |  |  |  |  |
 
 *(1) Sujeito a IVA.

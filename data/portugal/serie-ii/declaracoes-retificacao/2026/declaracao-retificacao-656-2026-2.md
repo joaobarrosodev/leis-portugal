@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão o [Aviso n.º 17945/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/17945-2026-1149265116), publicado no Diário da República, 2.ª série, n.º 138, de 20 de julho de 2026, referente à abertura de procedimento concursal de seleção internacional para recrutamento de um investigador doutorado equiparado à categoria de investigador auxiliar, na área científica de Cibersegurança e Segurança da Inteligência Artificial ou áreas afins, retifica-se que, no ponto 20, onde se lê:
 
-«[…] João Paulo Ferreira de Magalhães, professor adjunto do Instituto Superior de Engenharia do Porto, […]»
+«[…] [nome], professor adjunto do Instituto Superior de Engenharia do Porto, […]»
 
 deve ler-se:
 
-«[…] João Paulo Ferreira de Magalhães, professor adjunto da Escola Superior de Tecnologia e Gestão, […]»
+«[…] [nome], professor adjunto da Escola Superior de Tecnologia e Gestão, […]»
 
 21 de julho de 2026. - O Presidente do P.PORTO, Paulo Pereira.
 

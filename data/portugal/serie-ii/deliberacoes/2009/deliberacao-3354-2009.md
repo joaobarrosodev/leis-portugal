@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ validation:
 
 # Deliberação n.º 3354/2009
 
-Não adjudicação da empreitada "ampliação/requalificação da EBI/JI Prof.ª Ana Maria Ferreira Gordo" e a consequente revogação da decisão de contratar
+Não adjudicação da empreitada "ampliação/requalificação da EBI/JI Prof.ª Ana Maria Ferreira [nome]" e a consequente revogação da decisão de contratar
 
-1 - Pela deliberação n.º 316, Acta 19/2009, de 5 de Agosto, a Câmara Municipal, na qualidade de órgão competente para a decisão de contratar, aprovou o enquadramento da empreitada de "Ampliação/Requalificação da EBI/JI - Prof.ª Ana Maria Ferreira Gordo" no eixo prioritário "Modernização do Parque Escolar"; Autorizou, nos termos e para os efeitos dos artigos 36.º e 38.º do CCP conjugado com o n.º 2, artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), a adopção do ajuste directo; Aprovou o Convite e o Caderno de Encargos; Aprovou a lista de entidades a convidar proposta pela Divisão Técnica de Obras e Serviços Municipais, a saber: Construções Albinova, Lda.; Termover - Terraplanagens e Obras Públicas, SA; Meia Bota - Construções, Lda., e finalmente designou o júri do Procedimento. Publicada no Diário da República, 2.ª série, n.º 116, de 27 de Agosto de 2009.
+1 - Pela deliberação n.º 316, Acta 19/2009, de 5 de Agosto, a Câmara Municipal, na qualidade de órgão competente para a decisão de contratar, aprovou o enquadramento da empreitada de "Ampliação/Requalificação da EBI/JI - Prof.ª [nome]" no eixo prioritário "Modernização do Parque Escolar"; Autorizou, nos termos e para os efeitos dos artigos 36.º e 38.º do CCP conjugado com o n.º 2, artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), a adopção do ajuste directo; Aprovou o Convite e o Caderno de Encargos; Aprovou a lista de entidades a convidar proposta pela Divisão Técnica de Obras e Serviços Municipais, a saber: Construções Albinova, Lda.; Termover - Terraplanagens e Obras Públicas, SA; [nome] - Construções, Lda., e finalmente designou o júri do Procedimento. Publicada no Diário da República, 2.ª série, n.º 116, de 27 de Agosto de 2009.
 
-2 - Pela deliberação n.º 461, Acta 27/2009, de 18 de Novembro, a Câmara Municipal, deliberou a não adjudicação da empreitada "Ampliação/Requalificação da EBI/JI - Prof.ª Ana Maria Ferreira Gordo" e a consequente revogação da decisão de contratar, nos termos e para os efeitos do artigo 79.º e 80.º do CCP.
+2 - Pela deliberação n.º 461, Acta 27/2009, de 18 de Novembro, a Câmara Municipal, deliberou a não adjudicação da empreitada "Ampliação/Requalificação da EBI/JI - Prof.ª [nome]" e a consequente revogação da decisão de contratar, nos termos e para os efeitos do artigo 79.º e 80.º do CCP.
 
 Crato, 3 de Dezembro de 2009. - O Presidente da Câmara, João Teresa Ribeiro.
 

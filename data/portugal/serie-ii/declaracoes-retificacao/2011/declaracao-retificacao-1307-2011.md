@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -204,15 +206,15 @@ CF = (70 % x AC) + (30 % x EPS)
 
 13 - Composição e identificação do júri:
 
-Presidente - engenheiro António Manuel Fraga Miranda, director regional de Florestas do Algarve.
+Presidente - engenheiro [nome], director regional de Florestas do Algarve.
 
-1.º vogal efectivo - licenciado Francisco Bettencourt Keil do Amaral, chefe de Divisão da Unidade de Gestão Florestal do Algarve (que substitui o presidente nas suas faltas e impedimentos).
+1.º vogal efectivo - licenciado [nome], chefe de Divisão da Unidade de Gestão Florestal do Algarve (que substitui o presidente nas suas faltas e impedimentos).
 
-2.º vogal efectivo - engenheira Célia Maria Torrado da Rosa Santos, técnica superior da UGF do Algarve.
+2.º vogal efectivo - engenheira [nome], técnica superior da UGF do Algarve.
 
-1.º vogal suplente - engenheiro Alberto Francisco do Espírito Santo Fernandes, técnico superior da DRF do Algarve.
+1.º vogal suplente - engenheiro [nome], técnico superior da DRF do Algarve.
 
-2.º vogal suplente - licenciada Emília Moleiro Victor, técnica superior da DRF do Algarve.
+2.º vogal suplente - licenciada [nome], técnica superior da DRF do Algarve.
 
 14 - Nos termos do disposto no n.º 1 do artigo 19.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, o presente aviso será publicitado na bolsa de emprego público (www.bep.gov.pt), na página electrónica da Autoridade Florestal Nacional e em jornal de expansão nacional, por extracto.
 

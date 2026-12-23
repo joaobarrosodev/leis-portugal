@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ O presente regulamento tem por objeto a definição das regras de utilização e
 
 ###### Artigo 2.º — Localização e número de lugares do parque
 
-1 - O Parque localiza-se Avenida da República, 389, em Cascais.
+1 - O Parque localiza-se Avenida [morada], em Cascais.
 
 2 - O Parque dispõe de 198 (cento e noventa e oito) lugares assinalados, dos quais 3 (três) lugares estão reservados a veículos conduzidos por pessoas portadoras de deficiência, identificados com o respetivo cartão, por grávidas e por acompanhantes de crianças de colo e 6 (seis) lugares estão reservados a veículos de manutenção afetos ao serviço municipal responsável pela conservação dos espaços verdes.
 

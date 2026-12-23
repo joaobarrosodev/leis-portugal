@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ validation:
 
 # Regulamento n.º 68/2010
 
-Maria Germana de Sousa Rocha, Directora de Departamento de Administração Geral da Câmara Municipal de Gondomar
+[nome], Directora de Departamento de Administração Geral da Câmara Municipal de Gondomar
 
 Torna público que, nos termos do n.º 1 do artigo 91º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na sua redacção actual, sob proposta da Câmara Municipal, aprovada em reunião de 17 de Dezembro de 2009, a Assembleia Municipal de Gondomar, em sessão de 29 de Dezembro de 2009 deliberou aprovar as alterações ao "Regulamento Municipal de Urbanização e Edificação (RMUE) e à Tabela de Taxas anexa ao Regulamento de Taxas e Licenças (RTL)", com o texto que abaixo segue.
 

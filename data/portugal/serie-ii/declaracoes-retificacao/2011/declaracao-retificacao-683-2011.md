@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 683/2011
 
-Por ter saído com inexactidão o aviso (extracto) n.º 6558/2011 no Diário da República, 2.ª série, n.º 50, de 11 de Março de 2011, relativo à nomeação, em regime de substituição, no cargo de adjunto de chefe de finanças do técnico de administração tributária, nível 2, Vítor Manuel Cassiano Marques, no Serviço de Finanças de Figueiró dos Vinhos, por vacatura do lugar, com efeitos a 1 de Fevereiro de 2011, rectifica-se que onde se lê «Vítor Manuel Cassiano Neves» deve ler-se «Vítor Manuel Cassiano Marques».
+Por ter saído com inexactidão o aviso (extracto) n.º 6558/2011 no Diário da República, 2.ª série, n.º 50, de 11 de Março de 2011, relativo à nomeação, em regime de substituição, no cargo de adjunto de chefe de finanças do técnico de administração tributária, nível 2, [nome], no Serviço de Finanças de Figueiró dos Vinhos, por vacatura do lugar, com efeitos a 1 de Fevereiro de 2011, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 30 de Março de 2011. - A Directora de Serviços de Gestão dos Recursos Humanos, em substituição, Ângela Santos.
 

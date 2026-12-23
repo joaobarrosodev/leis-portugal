@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ De novembro de 2019 a 2021 - Membro do conselho da Escola do Instituto Superior 
 
 Voluntariado:
 
-De setembro de 2019 a 2021 - Presidente da Direção do Leo Clube Sintra Romântica.
+De setembro de 2019 a 2021 - Presidente da Direção do [nome].
 
 De maio de 2020 a 2021 - Presidente da Mesa da Assembleia Geral do Núcleo de Ciência Política do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa.
 

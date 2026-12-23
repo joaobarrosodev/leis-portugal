@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2595157:por
 title: Deliberação n.º 1549/2012
 short_title: null
-summary: Autorizada a acumulação de funções privadas à enfermeira Maria da Conceição Rafael Monge
+summary: Autorizada a acumulação de funções privadas à enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1549/2012
 
-Por deliberação do conselho de administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 17 de outubro de 2012, foi autorizada a acumulação de funções privadas a Maria da Conceição Rafael Monge, enfermeira, na instituição G. Baptista Caldeira, Lda. - Laboratório de Patologia Clínica. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 17 de outubro de 2012, foi autorizada a acumulação de funções privadas a [nome], enfermeira, na instituição [nome], Lda. - Laboratório de Patologia Clínica. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 25 de outubro de 2012. - A Presidente do Conselho de Administração, Margarida Rebelo da Silveira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -200,7 +202,7 @@ a) Requerimento em modelo próprio devidamente preenchido e assinado;
 
 b) Fotocópia do Cartão de Cidadão/Bilhete de Identidade ou de outro documento de identificação;
 
-c) Documento comprovativo das classificações nos exames nacionais do ensino secundário, correspondentes às provas de ingresso fixadas para acesso no âmbito do Regime Geral de Acesso para o curso que se candidata (Historial de candidatura/Ficha ENES);
+c) Documento comprovativo das classificações nos exames nacionais do ensino secundário, correspondentes às provas de ingresso fixadas para acesso no âmbito do Regime Geral de Acesso para o curso que se candidata (Historial de candidatura/[nome]);
 
 d) Para os estudantes que se encontrem numa das situações previstas nos artigos 4.º e 5.º deste regulamento, documento que discrimine as provas e classificações obtidas em substituição das provas mencionadas na alínea anterior;
 

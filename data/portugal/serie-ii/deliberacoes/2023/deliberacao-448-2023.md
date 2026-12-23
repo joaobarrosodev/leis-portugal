@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,45 +89,11 @@ validation:
 
 # Deliberação n.º 448/2023
 
-Ao abrigo do disposto no n.º 3 do artigo 1.º dos Estatutos da Administração Regional de Saúde do Norte, I. P. aprovados em anexo à Portaria n.º 153/2012, de 22 de maio, e através da Deliberação n.º 1393/2012, publicada no Diário da República 2.ª série, n.º 195, de 9 de outubro de 2012, o Conselho Diretivo desta Administração Regional de Saúde criou três unidades orgânicas flexíveis, entre as quais a Unidade de Aprovisionamento que integra o Departamento de Gestão e Administração Geral, com as competências previstas na alínea k) do artigo 6.º dos Estatutos da ARS do Norte, I. P. Assim, ao abrigo do disposto nos n.os 9 e 11 do artigo 21.º e n.º 1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, verificando-se todos os requisitos legais exigidos para o provimento do cargo, o Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., em reunião de 6 de abril de 2023, deliberou designar, em regime de substituição, no cargo de direção intermédia de 2.º grau, como coordenador do Aprovisionamento (Logística e Compras), o Licenciado Jorge Manuel Morais da Silva, do mapa de pessoal deste Instituto Público, com efeitos a 1 de março de 2023, cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciadas na respetiva sinopse curricular, que se pública em anexo.
+Ao abrigo do disposto no n.º 3 do artigo 1.º dos Estatutos da Administração Regional de Saúde do Norte, I. P. aprovados em anexo à Portaria n.º 153/2012, de 22 de maio, e através da Deliberação n.º 1393/2012, publicada no Diário da República 2.ª série, n.º 195, de 9 de outubro de 2012, o Conselho Diretivo desta Administração Regional de Saúde criou três unidades orgânicas flexíveis, entre as quais a Unidade de Aprovisionamento que integra o Departamento de Gestão e Administração Geral, com as competências previstas na alínea k) do artigo 6.º dos Estatutos da ARS do Norte, I. P. Assim, ao abrigo do disposto nos n.os 9 e 11 do artigo 21.º e n.º 1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, verificando-se todos os requisitos legais exigidos para o provimento do cargo, o Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., em reunião de 6 de abril de 2023, deliberou designar, em regime de substituição, no cargo de direção intermédia de 2.º grau, como coordenador do Aprovisionamento (Logística e Compras), o Licenciado [nome], do mapa de pessoal deste Instituto Público, com efeitos a 1 de março de 2023, cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciadas na respetiva sinopse curricular, que se pública em anexo.
 
 Nota curricular
 
-Nome: Jorge Manuel Morais da Silva.
-
-Habilitações académicas e Formação Complementar mais relevante para a área:
-
-Licenciatura em Informática de Gestão;
-
-Categoria profissional: Especialista de informática.
-
-Formação:
-
-IT Governance (especialização);
-
-Código dos contratos públicos revisto;
-
-Plano de prevenção de riscos de corrupção e infrações conexas;
-
-Revisão do CCP de 2021 e as medidas especiais de contratação pública;
-
-Tramitação de procedimentos de natureza disciplinar relativos a atividades em saúde. Estratégias de Gestão de conflito.
-
-Atividades relevantes para a área:
-
-Participação como Gestor de projetos: plataforma gestão de processos de património; faturação eletrónica; gestão documental; Ciclo de vida de equipamentos clínicos;
-
-No âmbito das Compras Públicas, Gestor de Categoria de bens e serviços da área de Sistemas e Tecnologias de Informação; Interlocutor com a Unidade Ministerial de Compras do Ministério da Saúde (Serviços Partilhados do Ministério da Saúde, EPE);
-
-Gestor de contratos TIC, nomeadamente dos serviços de manutenção e de suporte aos processos de compras, logística e faturação;
-
-Instrutor de diversos processos de inquérito;
-
-Júri de concursos públicos de contratação pública;
-
-Júri de concursos de contratação de recursos humanos;
-
-Gestão orçamento económico da Área Funcional Sistemas de Informação.
+[…]
 
 11/04/2023. - A Vice-Presidente do Conselho Diretivo, Maria Clara Castro.
 

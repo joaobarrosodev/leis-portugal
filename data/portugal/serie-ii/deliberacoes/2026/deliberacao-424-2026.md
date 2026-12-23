@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Ao abrigo do disposto no artigo 44.º do Código do Procedimento Administrativo,
 
 O Conselho Diretivo, em reunião ordinária de 19 de março de 2026, em matéria relacionada com autorização de pagamentos, deliberou delegar:
 
-1 - No presidente do Conselho Diretivo, Doutor Nuno Venes, na vogal do Conselho Diretivo, licenciada Sara Ribeiro, na vogal do Conselho Diretivo, licenciada Margarida Filipe, na diretora do departamento de gestão financeira, licenciada Paula Morais Guerra Fonseca e nos diretores de direção do departamento de gestão financeira, licenciados Pedro Manuel Correia Casimiro, Fátima do Rosário Gaspar de Moura e Sónia Alexandra Alves Fraga, autorizar pagamentos nos seguintes termos:
+1 - No presidente do Conselho Diretivo, Doutor Nuno Venes, na vogal do Conselho Diretivo, licenciada [nome], na vogal do Conselho Diretivo, licenciada [nome], na diretora do departamento de gestão financeira, licenciada [nome] e nos diretores de direção do departamento de gestão financeira, licenciados [nome], [nome], autorizar pagamentos nos seguintes termos:
 
 1.1 - Qualquer montante superior a Euro 1.000.000,00 (um milhão de euros), conjuntamente pelo Presidente e por qualquer outro elemento do Conselho Diretivo;
 

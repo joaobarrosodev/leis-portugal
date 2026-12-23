@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Nádia Sofia Romana Brito, Interno Internato Médico - Especialização no Serviço USF AlfaBeja, acumulando funções na instituição Santa Casa da Misericórdia de Mértola - Unidade de Longa Duração e Manutenção;
+[nome], Interno Internato Médico - Especialização no Serviço USF AlfaBeja, acumulando funções na instituição Santa Casa da Misericórdia de Mértola - Unidade de Longa Duração e Manutenção;
 
-Nádia Sofia Romana Brito, Interno Internato Médico - Especialização no Serviço USF AlfaBeja, acumulando funções na instituição Fundação Joaquim António Franco - Unidade Média Duração e Reabilitação;
+[nome], Interno Internato Médico - Especialização no Serviço USF AlfaBeja, acumulando funções na instituição Fundação [nome] - Unidade Média Duração e Reabilitação;
 
-Nádia Sofia Romana Brito, Interno Internato Médico - Especialização no Serviço USF AlfaBeja, acumulando funções no Centro de Apoio a Idosos de Moreanes;
+[nome], Interno Internato Médico - Especialização no Serviço USF AlfaBeja, acumulando funções no Centro de Apoio a Idosos de Moreanes;
 
-Nádia Sofia Romana Brito, Interno Internato Médico - Especialização no Serviço USF AlfaBeja, acumulando funções na empresa Synlab Mértola;
+[nome], Interno Internato Médico - Especialização no Serviço USF AlfaBeja, acumulando funções na empresa Synlab Mértola;
 
-Miguel António Martins dos Santos, Interno de Formação Específica, exercendo funções na Saúde Pública, acumulando funções no CAD - Instituto para os Comportamentos Aditivos e as Dependências.
+[nome], Interno de Formação Específica, exercendo funções na Saúde Pública, acumulando funções no CAD - Instituto para os Comportamentos Aditivos e as Dependências.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,11 +123,11 @@ Ao abrigo do disposto no artigo 241.º da Constituição da República Portugues
 
 a) Convento de Santo António, mais especificamente o claustro e a igreja;
 
-b) Cineteatro Lagoense Francisco d’Amaral Almeida;
+b) [nome];
 
-c) Centro Comunitário João Bosco Mota Amaral;
+c) Centro Comunitário [nome];
 
-d) Auditório Ferreira da Silva - Multiúsos - Água de Pau.
+d) Auditório [nome] - Multiúsos - Água de Pau.
 
 2 - Nos espaços e imóveis cuja utilização seja autorizada, podem decorrer eventos de caráter cultural, social, académico, científico, empresarial e turístico.
 
@@ -155,7 +157,7 @@ d) Auditório Ferreira da Silva - Multiúsos - Água de Pau.
 
 ###### Artigo 5.º — Condições de Montagem e Desmontagem
 
-Montagem/desmontagem de eventos no Convento de Santo António, no Auditório Ferreira da Silva - Multiúsos - Água de Pau e no Centro Comunitário João Bosco Mota Amaral:
+Montagem/desmontagem de eventos no Convento de Santo António, no Auditório [nome] - Multiúsos - Água de Pau e no Centro Comunitário [nome]:
 
 a) Montagem de estruturas, serviço de sala e/ou decoração - entre as 08h30 e as 22h00 (com antecedência máxima de três dias antes do evento). Os eventos que não exijam montagem de estruturas, a preparação deverá ser realizada no dia ou na véspera do evento.
 
@@ -165,9 +167,9 @@ b) Desmontagem - até dois dias úteis após o evento.
 
 Todos e quaisquer eventos deverão decorrer dentro dos seguintes horários:
 
-a) Convento de Santo António, Auditório Ferreira da Silva - Multiúsos - Água de Pau e Centro Comunitário João Bosco Mota Amaral: das 08h30 às 01h00;
+a) Convento de Santo António, Auditório [nome] - Multiúsos - Água de Pau e Centro Comunitário [nome]: das 08h30 às 01h00;
 
-b) Cineteatro Lagoense Francisco d’Amaral Almeida: das 08h30 às 00h00.
+b) [nome]: das 08h30 às 00h00.
 
 ###### Artigo 7.º — Contrapartidas
 

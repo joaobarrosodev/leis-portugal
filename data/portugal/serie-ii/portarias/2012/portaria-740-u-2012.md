@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 740-U/2012
 
-A Igreja da Ordem Terceira de São Francisco, em Faro, foi fundada em finais do século XVII, pelos Irmãos Terceiros, junto ao convento franciscano da cidade. Muito alterado no século XVIII na sua estrutura e orientação, pelo arquiteto Francisco Xavier Fabri e o mestre Diogo Tavares e Ataíde, deste templo seiscentista pouco resta.
+A Igreja da Ordem Terceira de São Francisco, em Faro, foi fundada em finais do século XVII, pelos Irmãos Terceiros, junto ao convento franciscano da cidade. Muito alterado no século XVIII na sua estrutura e orientação, pelo arquiteto [nome] e o mestre [nome], deste templo seiscentista pouco resta.
 
 A igreja atual é um edifício imponente, de planta longitudinal composta por capela-mor com cruzeiro e nave única, com claustro adjacente de dois pisos. No programa decorativo salientam-se os painéis de azulejos setecentistas e a talha dourada e policroma, de feição barroca e rococó. A capela-mor é completamente revestida por azulejos e talha, que decora ainda toda a área do cruzeiro e respetiva abóbada, os frisos das paredes laterais e o arco cruzeiro, criando um espaço cénico de grande impacto visual.
 

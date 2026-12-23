@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 241/2006 - AP. - Por deliberação de 12 de Dezembro de 2005 da comissão instaladora do Hospital do Litoral Alentejano:
 
-Rui Dinis Correia Bento Breu, assistente de urologia eventual colocado no Hospital do Litoral Alentejano, em contrato administrativo de provimento - nomeado, após concurso, em contrato administrativo de provimento com efeitos à data deliberada pela comissão instaladora nos termos da alínea a) do n.º 2 do artigo 128.º, com conjugação com o disposto no n.º 1 do artigo 127.º do Código do Procedimento Administrativo, assistente de urologia do mapa de pessoal do Hospital do Litoral Alentejano, sendo-lhe rescindido o contrato como assistente eventual, à data de 12 de Dezembro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de urologia eventual colocado no Hospital do Litoral Alentejano, em contrato administrativo de provimento - nomeado, após concurso, em contrato administrativo de provimento com efeitos à data deliberada pela comissão instaladora nos termos da alínea a) do n.º 2 do artigo 128.º, com conjugação com o disposto no n.º 1 do artigo 127.º do Código do Procedimento Administrativo, assistente de urologia do mapa de pessoal do Hospital do Litoral Alentejano, sendo-lhe rescindido o contrato como assistente eventual, à data de 12 de Dezembro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 4 de Janeiro de 2006. - O Presidente da Comissão Instaladora, Luís Duarte.

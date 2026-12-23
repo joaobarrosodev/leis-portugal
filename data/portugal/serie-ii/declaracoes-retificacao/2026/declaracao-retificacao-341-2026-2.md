@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ validation:
 
 # Declaração de Retificação n.º 341/2026/2
 
-Contratação da trabalhadora Mariana Magalhães Rodrigues na carreira e categoria de técnico superior
+Contratação da trabalhadora [nome] na carreira e categoria de técnico superior
 
-Por ter sido publicado com inexatidão o Despacho n.º 5495/2025, de 14 de maio, no Diário da República, 2.ª série, n.º 92, de 14 de maio de 2025, que procede à contratação da trabalhadora Mariana Magalhães Rodrigues, procede-se à retificação nos seguintes termos:
+Por ter sido publicado com inexatidão o Despacho n.º 5495/2025, de 14 de maio, no Diário da República, 2.ª série, n.º 92, de 14 de maio de 2025, que procede à contratação da trabalhadora [nome], procede-se à retificação nos seguintes termos:
 
 Onde se lê:
 

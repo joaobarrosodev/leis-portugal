@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Preâmbulo
 
 A Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho, designadamente em matéria de duração do período normal de trabalho e a higiene, segurança e saúde no trabalho.
 
-A LTFP acolheu a alteração introduzida pela [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto que fixou o período normal de trabalho dos trabalhadores em funções públicas em oito horas por dia e quarenta horas por semana. O Tribunal Constitucional, por [Acórdão n.º 794/2013](https://diariodarepublica.pt/dr/detalhe/acordao/794-2013-1009515), de 21 de novembro de 2013, não declarou a inconstitucionalidade da referida lei, esclarecendo que a duração do período normal de trabalho ali estabelecida pode ser reduzida por instrumento de regulamentação coletiva do trabalho posterior e em sentido mais favorável aos trabalhadores. Assim, atendendo às especificidades dos serviços que o município de Coruche presta aos seus munícipes e a todos os utentes dos serviços públicos, aos meios disponíveis para prossecução das atribuições e competências do município de Coruche e aos interesses legítimos dos trabalhadores da autarquia, é celebrado, o presente Acordo Coletivo de Entidade Empregadora Pública, adiante designado por ACEP, entre o Município de Coruche, representado pelo Presidente da Câmara Municipal, Francisco Silvestre de Oliveira e as associações sindicais aqui representada por Jorge Manuel Soares Nobre dos Santos, Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, Sr. José Joaquim Abraão, Vice-Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos e do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos e Sérgio Rui Martins Carvalho, Presidente do Sindicato Nacional dos Bombeiros Profissionais e Fernando Gabriel Dias Curto, Vice-Presidente do Sindicato Nacional dos Bombeiros Profissionais.
+A LTFP acolheu a alteração introduzida pela [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto que fixou o período normal de trabalho dos trabalhadores em funções públicas em oito horas por dia e quarenta horas por semana. O Tribunal Constitucional, por [Acórdão n.º 794/2013](https://diariodarepublica.pt/dr/detalhe/acordao/794-2013-1009515), de 21 de novembro de 2013, não declarou a inconstitucionalidade da referida lei, esclarecendo que a duração do período normal de trabalho ali estabelecida pode ser reduzida por instrumento de regulamentação coletiva do trabalho posterior e em sentido mais favorável aos trabalhadores. Assim, atendendo às especificidades dos serviços que o município de Coruche presta aos seus munícipes e a todos os utentes dos serviços públicos, aos meios disponíveis para prossecução das atribuições e competências do município de Coruche e aos interesses legítimos dos trabalhadores da autarquia, é celebrado, o presente Acordo Coletivo de Entidade Empregadora Pública, adiante designado por ACEP, entre o Município de Coruche, representado pelo Presidente da Câmara Municipal, Francisco Silvestre de Oliveira e as associações sindicais aqui representada por [nome], Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, Sr. [nome], Vice-Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos e do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos e [nome], Presidente do Sindicato Nacional dos Bombeiros Profissionais e [nome], Vice-Presidente do Sindicato Nacional dos Bombeiros Profissionais.
 
 ### Capítulo I — Âmbito de aplicação e vigência
 
@@ -513,18 +515,18 @@ Pelas Associações Sindicais:
 
 Pela FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos e pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Jorge Nobre dos Santos, Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
+[nome], Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
 
-José Joaquim Abraão, Vice-Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
+[nome], Vice-Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
 
 Pelo Sindicato Nacional dos Bombeiros Profissionais:
 
-Sérgio Rui Martins Carvalho, Presidente do Sindicato Nacional dos Bombeiros Profissionais.
+[nome], Presidente do Sindicato Nacional dos Bombeiros Profissionais.
 
-Fernando Gabriel Dias Curto, Vice-Presidente do Sindicato Nacional dos Bombeiros Profissionais.
+[nome], Vice-Presidente do Sindicato Nacional dos Bombeiros Profissionais.
 
 Depositado em 26 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 119/2015, a fl. 50 do livro n.º 1.
 
-28 de outubro de 2015. - A Subdiretora-Geral, no âmbito de competência delegada ([Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado no Diário da República, 2.ª série, n.º 210, de 30 de outubro), Sílvia Cristina Palma Jesus Gonçalves Esteves.
+28 de outubro de 2015. - A Subdiretora-Geral, no âmbito de competência delegada ([Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado no Diário da República, 2.ª série, n.º 210, de 30 de outubro), [nome].
 
 209067119

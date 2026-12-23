@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Procura-se igualmente contemplar, com o presente acordo, o justo equilíbrio ent
 
 O presente acordo consubstancia uma política de respeito pelos direitos laborais e pela intervenção sindical, designadamente com o reforço do papel dos delegados sindicais e da sua participação nas matérias nele inscritas.
 
-As matérias de segurança, higiene e saúde no trabalho serão objeto de ACEEP específico, que será negociado no espaço de um ano. Neste sentido, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por Acordo, entre o Município de Ponta Delgada, possuidor do cartão de identificação coletivo n.º 512012814, representado pelo Presidente da Câmara Municipal, José Manuel Cabral Dias Bolieiro, com domicílio profissional no Paços de Concelho, no uso dos poderes que lhe são conferidos por lei, e o SNPM - Sindicato Nacional das Polícias Municipais, neste ato representado por Miguel Branco Correia e Resendes, Gonçalo Viveiros Sousa e Miguel Melo Pereira, todos mandatados com poderes para o ato, o qual vigorará com os termos seguintes:
+As matérias de segurança, higiene e saúde no trabalho serão objeto de ACEEP específico, que será negociado no espaço de um ano. Neste sentido, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por Acordo, entre o Município de Ponta Delgada, possuidor do cartão de identificação coletivo n.º 512012814, representado pelo Presidente da Câmara Municipal, José Manuel Cabral Dias Bolieiro, com domicílio profissional no Paços de Concelho, no uso dos poderes que lhe são conferidos por lei, e o SNPM - Sindicato Nacional das Polícias Municipais, neste ato representado por [nome], [nome], todos mandatados com poderes para o ato, o qual vigorará com os termos seguintes:
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -472,7 +474,7 @@ José Manuel Cabral Dias Bolieiro, Presidente da Câmara Municipal de Ponta Delg
 
 Pela Associação Sindical:
 
-Miguel Branco Correia Resendes, Gonçalo Viveiros Sousa, Miguel Melo Pereira e na qualidade de mandatários do SNPM - Sindicato Nacional das Polícias Municipais.
+[nome], [nome], [nome] e na qualidade de mandatários do SNPM - Sindicato Nacional das Polícias Municipais.
 
 Depositado em 8 de julho de 2014, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 97/2014, a fls. 22 do livro n.º 1.
 

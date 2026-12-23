@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Nos termos do disposto no artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo Despacho Normativo n.º 16/2022, de 30 de dezembro, na sua redação atual, declara-se que o Aviso n.º 23698/2023, de 7 de dezembro, publicado no Diário da República, 2.ª série, n.º 236, foi publicado com inexatidões, pelo que se procede à respetiva retificação nos termos seguintes:
 
-Onde se lê «Com efeitos a 1 de outubro de 2023, a consolidação definitiva da mobilidade interna de Mariana Moreira Fonseca Sabença para ocupar um posto de trabalho na carreira e categoria de técnico superior, no mapa de pessoal do Turismo de Portugal, I. P., mantendo a posição remuneratória e nível remuneratório da situação jurídico-funcional de origem» deve ler-se «Com efeitos a 1 de outubro de 2023, a consolidação definitiva da mobilidade interna de Mariana Moreira Fonseca Sabença para ocupar um posto de trabalho na carreira e categoria de assistente operacional, no mapa de pessoal do Turismo de Portugal, I. P., mantendo a posição remuneratória e nível remuneratório da situação jurídico-funcional de origem».
+Onde se lê «Com efeitos a 1 de outubro de 2023, a consolidação definitiva da mobilidade interna de [nome] para ocupar um posto de trabalho na carreira e categoria de técnico superior, no mapa de pessoal do Turismo de Portugal, I. P., mantendo a posição remuneratória e nível remuneratório da situação jurídico-funcional de origem» deve ler-se «Com efeitos a 1 de outubro de 2023, a consolidação definitiva da mobilidade interna de [nome] para ocupar um posto de trabalho na carreira e categoria de assistente operacional, no mapa de pessoal do Turismo de Portugal, I. P., mantendo a posição remuneratória e nível remuneratório da situação jurídico-funcional de origem».
 
 11 de dezembro de 2023. - A Diretora Coordenadora da Direção de Recursos Humanos, Elsa Cristina Pinto Barbosa Gomes da Cruz Deus Vieira.
 

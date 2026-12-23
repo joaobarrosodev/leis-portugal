@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Edital n.º 145/2006 (2.ª série) - AP. - O Dr. Carlos Manuel Soares Miguel, pr
 
 Para constar e devidos efeitos se publica o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, António Manuel Carvalhal Cunha, director do Departamento Administrativo e Financeiro, o subscrevi.
+E eu, [nome], director do Departamento Administrativo e Financeiro, o subscrevi.
 
 23 de Fevereiro de 2006. - O Presidente da Câmara, Carlos Manuel Soares Miguel.
 

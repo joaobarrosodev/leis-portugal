@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 218/2006. - Por deliberação de 11 de Janeiro de 2006 do conselho de administração:
 
-Ana Teresa Vitorino Grandão Teixeira, Leonor Gonçalves Neves, Manuel António Morais Castro, Manuela Luísa Sá Paiva Silva, Maria Assunção Rodrigues Monteiro, Maria Clara Silva Cunha Soares, Maria José Alves Santos, Maria Judite Rodrigues Vidal e Maria Luísa Gaspar Monteiro, enfermeiras graduadas da Unidade Local de Saúde de Matosinhos, E. P. E. - autorizadas a acumular funções pelo período de dois meses a partir de 1 de Janeiro de 2006.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiras graduadas da Unidade Local de Saúde de Matosinhos, E. P. E. - autorizadas a acumular funções pelo período de dois meses a partir de 1 de Janeiro de 2006.
 
-Maria Nazaré Amado Lima Bessa, enfermeira especialista em saúde materna e obstétrica da Unidade Local de Saúde de Matosinhos, E. P. E. - autorizada a acumular funções pelo período de três meses a partir de 1 de Janeiro de 2006.
+[nome], enfermeira especialista em saúde materna e obstétrica da Unidade Local de Saúde de Matosinhos, E. P. E. - autorizada a acumular funções pelo período de três meses a partir de 1 de Janeiro de 2006.
 
-Maria Manuela Martins Canavarro, enfermeira graduada da Unidade Local de Saúde de Matosinhos, E. P. E. - autorizada a acumular funções pelo período de dois meses a partir de 17 de Janeiro de 2006.
+[nome], enfermeira graduada da Unidade Local de Saúde de Matosinhos, E. P. E. - autorizada a acumular funções pelo período de dois meses a partir de 17 de Janeiro de 2006.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

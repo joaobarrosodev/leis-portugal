@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -330,7 +332,7 @@ c) Por um legal representante do(s) proprietário(s) da aeronave.
 
 a) Cópia do Certificado de Matrícula da aeronave ou documento equivalente;
 
-b) EASA Form 1 relativo a cada um dos equipamentos instalados ou a instalar, emitido nos termos do Regulamento (UE) n.º 1321/2014, da Comissão, de 26 de novembro de 2014, relativo à aeronavegabilidade permanente das aeronaves e dos produtos, peças e equipamentos aeronáuticos, bem como à certificação das entidades e do pessoal envolvidos nestas tarefas, alterado pelo Regulamento (UE) 2015/1088 da Comissão, de 3 de julho de 2015, pelo Regulamento (UE) 2015/1536 da Comissão, de 16 de setembro de 2015, pelo Regulamento (UE) 2017/334 da Comissão, de 27 de fevereiro de 2017, pelo Regulamento (UE) 2018/750 da Comissão, de 22 de maio de 2018, pelo Regulamento (UE) 2018/1142 da Comissão, de 14 de agosto de 2018, pelo Regulamento de Execução (UE) 2019/1383 da Comissão, de 8 de julho de 2019, pelo Regulamento de Execução (UE) 2019/1384 da Comissão, de 24 de julho de 2019 e pelo Regulamento de Execução (UE) 2020/270 da Comissão, de 25 de fevereiro de 2020, ou documento equivalente;
+b) [nome] 1 relativo a cada um dos equipamentos instalados ou a instalar, emitido nos termos do Regulamento (UE) n.º 1321/2014, da Comissão, de 26 de novembro de 2014, relativo à aeronavegabilidade permanente das aeronaves e dos produtos, peças e equipamentos aeronáuticos, bem como à certificação das entidades e do pessoal envolvidos nestas tarefas, alterado pelo Regulamento (UE) 2015/1088 da Comissão, de 3 de julho de 2015, pelo Regulamento (UE) 2015/1536 da Comissão, de 16 de setembro de 2015, pelo Regulamento (UE) 2017/334 da Comissão, de 27 de fevereiro de 2017, pelo Regulamento (UE) 2018/750 da Comissão, de 22 de maio de 2018, pelo Regulamento (UE) 2018/1142 da Comissão, de 14 de agosto de 2018, pelo Regulamento de Execução (UE) 2019/1383 da Comissão, de 8 de julho de 2019, pelo Regulamento de Execução (UE) 2019/1384 da Comissão, de 24 de julho de 2019 e pelo Regulamento de Execução (UE) 2020/270 da Comissão, de 25 de fevereiro de 2020, ou documento equivalente;
 
 c) Cópia do título de navegabilidade da aeronave;
 
@@ -348,7 +350,7 @@ O requerimento para a emissão e para a alteração da licença deve ser instru�
 
 a) Cópia do Certificado de Matrícula da aeronave ou documento equivalente;
 
-b) EASA Form 1 relativo a cada um dos equipamentos instalados ou a instalar, emitido nos termos do Regulamento (UE) n.º 1321/2014, da Comissão, de 26 de novembro de 2014, ou documento equivalente;
+b) [nome] 1 relativo a cada um dos equipamentos instalados ou a instalar, emitido nos termos do Regulamento (UE) n.º 1321/2014, da Comissão, de 26 de novembro de 2014, ou documento equivalente;
 
 c) Cópia da licença de estação radioelétrica, se aplicável;
 

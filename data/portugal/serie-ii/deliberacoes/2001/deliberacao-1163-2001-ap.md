@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,27 +86,27 @@ validation:
 
 Deliberação n.º 1163/2001 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 24 de Maio de 2001, foram autorizadas as renovações dos contratos de trabalho a termo certo por mais seis meses, com efeitos a partir de 1 de Junho de 2001, aos seguintes assistentes administrativos:
 
-Ana Margarida Fonseca Neto Roque Pais.
+[nome].
 
-Ana Maria Pinto Machado.
+[nome].
 
-Anabela Marques Costa.
+[nome].
 
-Célia Conceição Soares Vieira.
+[nome].
 
-Cláudia Alexandra Teixeira Cardoso.
+[nome].
 
-Cláudia Susana Campos de Freitas Macedo.
+[nome].
 
-Liliana Alexandra Domingues João.
+[nome].
 
-Pedro Miguel Pereira Cardoso.
+[nome].
 
-Sandra Maria Branco Pedrosa.
+[nome].
 
-Sandra Rocha Araújo.
+[nome].
 
-Secundina Castro Lopes.
+[nome].
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

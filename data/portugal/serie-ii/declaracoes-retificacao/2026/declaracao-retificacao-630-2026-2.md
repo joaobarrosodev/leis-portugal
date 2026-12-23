@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ No Diário da República, 2.ª série n.º 127, de 3 de julho de 2026, foi publi
 
 Assim onde se lê:
 
-«Para os devidos efeitos, torna-se pública a ineficácia do Despacho n.º 11/Pr/2026 de 30 de janeiro 2026 que produziu efeitos a 02 de fevereiro de 2026, em que foi nomeada para o cargo de Dirigente Intermédio de 2.º grau em regime de substituição, a Chefe de Divisão de Educação, Ação Social e Saúde, a Sr.ª Dr.ª Ilídia Cruchinho Alves Lélé, tendo sido posteriormente alterado pelo Despacho n.º 32/Pr/2026 de 25 de maio de 2026.»
+«Para os devidos efeitos, torna-se pública a ineficácia do Despacho n.º 11/Pr/2026 de 30 de janeiro 2026 que produziu efeitos a 02 de fevereiro de 2026, em que foi nomeada para o cargo de Dirigente Intermédio de 2.º grau em regime de substituição, a Chefe de Divisão de Educação, Ação Social e Saúde, a Sr.ª Dr.ª [nome], tendo sido posteriormente alterado pelo Despacho n.º 32/Pr/2026 de 25 de maio de 2026.»
 
 deve ler-se:
 
-«Para os devidos efeitos, torna-se pública a ineficácia do Despacho n.º 11/Pr/2026 de 30 de janeiro de 2026 que produziu efeitos a 02 de fevereiro de 2026, em que foi nomeada para o cargo de Dirigente Intermédio de 2.º grau em regime de substituição, a Chefe de Divisão de Educação, Ação Social e Saúde, a Sr.ª Dr.ª Ilídia Alves Cruchinho Lélé, tendo sido posteriormente alterado pelo Despacho n.º 32/Pr/2026 de 25 de maio de 2026.»
+«Para os devidos efeitos, torna-se pública a ineficácia do Despacho n.º 11/Pr/2026 de 30 de janeiro de 2026 que produziu efeitos a 02 de fevereiro de 2026, em que foi nomeada para o cargo de Dirigente Intermédio de 2.º grau em regime de substituição, a Chefe de Divisão de Educação, Ação Social e Saúde, a Sr.ª Dr.ª [nome], tendo sido posteriormente alterado pelo Despacho n.º 32/Pr/2026 de 25 de maio de 2026.»
 
 15 de junho de 2026. - O Presidente da Câmara, José Miguel Ribeiro de Oliveira.
 

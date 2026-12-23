@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Edital n.º 813-A/2004 (2.ª série) - AP. - Torna-se público que a Assembleia Municipal de Faro, por deliberação de 22 de Novembro de 2004, a pedido da Câmara Municipal de Faro, declarou a utilidade pública e atribuiu carácter urgente à expropriação de duas parcelas, com a área total de 35 938 m2, sitas na freguesia da Sé, identificadas nas plantas anexas, com a seguinte descrição:
 
-Parcela n.º 17 - no sítio do Rio Seco, em São Cristóvão, denominada "Quinta de São Cristóvão", freguesia da Sé, deste concelho, descrita na Conservatória do Registo Predial respectiva sob o n.º 3595, a fl. 14 do livro B-10, inscrita actualmente a favor de José Fernandes, que também usa José Jesus Fernandes, e mulher, Marília Bernardete Baeta Dias Fernandes, residentes no sítio do Rio Seco, na referida freguesia da Sé, a que corresponde o artigo matricial rústico 17 da secção G;
+Parcela n.º 17 - no sítio do Rio Seco, em São Cristóvão, denominada "Quinta de São Cristóvão", freguesia da Sé, deste concelho, descrita na Conservatória do Registo Predial respectiva sob o n.º [número], a fl. 14 do livro B-10, inscrita actualmente a favor de [nome], que também usa [nome], e mulher, [nome], residentes no [morada] que corresponde o artigo matricial rústico 17 da secção G;
 
-Parcela n.º 18 - no sítio do Rio Seco, em São Cristóvão, freguesia da Sé, deste concelho, descrita na Conservatória do Registo Predial respectiva sob o n.º 35 827, a fl. 105 do livro B-92, inscrita a favor de Custódio Vítor Faustino Carromba e mulher, Teresa Lúcia Carromba, residentes em 14 Bella Vista Drive Owings, Md 20736, Estados Unidos da América, a que corresponde o artigo matricial rústico 18 da secção G.
+Parcela n.º 18 - no sítio do Rio Seco, em São Cristóvão, freguesia da Sé, deste concelho, descrita na Conservatória do Registo Predial respectiva sob o n.º [número] 827, a fl. 105 do livro B-92, inscrita a favor de [nome] e mulher, [nome], residentes em [morada] [nome], Md [número], Estados Unidos da América, a que corresponde o artigo matricial rústico 18 da secção G.
 
 A expropriação tem por fim uma obra de manifesto interesse público, designadamente a execução de uma pista de atletismo na zona do Rio Seco, freguesia da Sé, concelho de Faro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Com o presente regulamento pretende-se legalizar e rectificar a ocupação de um
 
 ###### Artigo 1.º
 
-O terreno sobre o qual recai este estudo situa-se na Rua de Félix Caetano da Silva, 1, 3, 5 e 7, em Beja.
+O terreno sobre o qual recai este estudo situa-se na Rua [morada], 3, 5 e 7, em Beja.
 
 ###### Artigo 2.º
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de Retificação n.º 589/2024/2
 
-Nos termos do artigo 174.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e dos n.os2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o Despacho n.º 6130/2024, publicado no Diário da República, 2.ª série, n.º 105, de 31 de maio de 2024, que designa Graça Maria Vitorino da Fonseca Jorge para exercer as funções de técnica especialista no meu Gabinete, saiu com a seguinte inexatidão, pelo que, mediante declaração da entidade emitente, assim se retifica:
+Nos termos do artigo 174.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e dos n.os2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o Despacho n.º 6130/2024, publicado no Diário da República, 2.ª série, n.º 105, de 31 de maio de 2024, que designa [nome] para exercer as funções de técnica especialista no meu Gabinete, saiu com a seguinte inexatidão, pelo que, mediante declaração da entidade emitente, assim se retifica:
 
 Onde se lê:
 

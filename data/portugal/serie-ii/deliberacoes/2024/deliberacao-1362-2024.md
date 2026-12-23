@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:891174680:por
 title: Deliberação n.º 1362/2024
 short_title: null
-summary: Autorização do exercício de funções médicas da aposentada Maria José Rodrigues Seno ― ortopedia.
+summary: Autorização do exercício de funções médicas da aposentada [nome] ― ortopedia.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1362/2024
 
-Por deliberação do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., proferido a 24-09-2024, autoriza o exercício de funções médicas, a tempo parcial, 20 horas semanais, até 31-12-2024, pela aposentada Maria José Rodrigues Seno, nos termos e para efeitos do estatuído no [Decreto-Lei n.º 89/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2010-334154), de 21 de julho, na sua redação atual e conjugado pelo Despacho n.º 2498/2024, de 8 de março, que determina a operacionalização deste regime.
+Por deliberação do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., proferido a 24-09-2024, autoriza o exercício de funções médicas, a tempo parcial, 20 horas semanais, até 31-12-2024, pela aposentada [nome], nos termos e para efeitos do estatuído no [Decreto-Lei n.º 89/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2010-334154), de 21 de julho, na sua redação atual e conjugado pelo Despacho n.º 2498/2024, de 8 de março, que determina a operacionalização deste regime.
 
 O presente Despacho produz efeitos a partir de 1 de outubro de 2024.
 

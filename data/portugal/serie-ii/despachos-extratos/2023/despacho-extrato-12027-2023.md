@@ -4,7 +4,7 @@ id: pt:dre:224728465:por
 title: Despacho (extrato) n.º 12027/2023
 short_title: null
 summary: Subdelegação de competências no diretor do Departamento Patrimonial do Instituto dos Registos e do Notariado, I.
-  P., licenciado Frederico André Veiga Gomes, em matéria de aquisição de serviços especializados
+  P., licenciado [nome], em matéria de aquisição de serviços especializados
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 3 - Considerando finalmente que a delegação e a subdelegação de competências constituem instrumentos privilegiados na promoção da eficácia e eficiência da Administração Pública, cabendo aos titulares dos cargos de direção a promoção da sua adoção, enquanto meios que propiciam a redução de circuitos de decisão e uma gestão mais célere e desburocratizada;
 
-4 - Subdelego, ao abrigo do disposto nos artigos 44.º, 46.º, 47.º e 55.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e considerando as atribuições que me estão organicamente distribuídas nos termos do n.º 1 da Deliberação do Conselho Diretivo n.º 1184/2021, de 27 de outubro de 2021, sem prejuízo dos poderes de avocação, anulação, revogação ou substituição, no Licenciado Frederico André Veiga Gomes, Diretor do Departamento Patrimonial do Instituto dos Registos e do Notariado, I. P., em regime de substituição, e de acordo com a citada Deliberação do Conselho Diretivo n.º 918/2023, de 17 de maio de 2023, competências para:
+4 - Subdelego, ao abrigo do disposto nos artigos 44.º, 46.º, 47.º e 55.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e considerando as atribuições que me estão organicamente distribuídas nos termos do n.º 1 da Deliberação do Conselho Diretivo n.º 1184/2021, de 27 de outubro de 2021, sem prejuízo dos poderes de avocação, anulação, revogação ou substituição, no Licenciado [nome], Diretor do Departamento Patrimonial do Instituto dos Registos e do Notariado, I. P., em regime de substituição, e de acordo com a citada Deliberação do Conselho Diretivo n.º 918/2023, de 17 de maio de 2023, competências para:
 
 a) Nos termos da Lei do Orçamento do Estado aplicável, autorizar, em situações excecionais e devidamente fundamentadas e desde que demonstrada a impossibilidade de satisfação das necessidades por via de recursos próprios, a aquisição de serviços cujo objeto sejam estudos, pareceres projetos, serviços, de consultoria ou outros trabalhos especializados.
 

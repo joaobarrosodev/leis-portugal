@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 843/2002
 
-Deliberação n.º 843/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 15 de Abril de 2002 (acta n.º 14/CA/2002), analisada a proposta/DOLI/1480, de 8 de Abril de 2002, da comissão de avaliação de transferências, relativa ao pedido de transferência da Farmácia Carapinha do Ó, sita na Rua de Jesus, 23, na freguesia de Beringel, concelho de Beja, distrito de Beja, formulado em 20 de Agosto de 2001, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro;
+Deliberação n.º 843/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 15 de Abril de 2002 (acta n.º 14/CA/2002), analisada a proposta/DOLI/1480, de 8 de Abril de 2002, da comissão de avaliação de transferências, relativa ao pedido de transferência da [nome] do Ó, sita na Rua [morada], na freguesia de Beringel, concelho de Beja, distrito de Beja, formulado em 20 de Agosto de 2001, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro;
 
 Considerando que:
 
@@ -100,6 +102,6 @@ Que não houve qualquer outra candidatura à pretendida transferência;
 
 Que foram ouvidas a Câmara Municipal e a ARS interessadas, tendo o parecer daquela sido favorável e não tendo a ARS emitido parecer no prazo legal:
 
-Delibera deferir o pedido de transferência da Farmácia Carapinha do Ó para a Rua do Penedo, 14, freguesia de Beringel, concelho de Beja, distrito de Beja, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+Delibera deferir o pedido de transferência da [nome] do Ó para a Rua [morada], freguesia de Beringel, concelho de Beja, distrito de Beja, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
 22 de Abril de 2002. - Pelo Conselho de Administração, o Vice-Presidente, Rogério Gaspar.

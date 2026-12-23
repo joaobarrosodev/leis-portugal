@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:887665740:por
 title: Declaração n.º 70/2024/2
 short_title: null
-summary: Cessação da comissão de serviço como juíza de paz da Dr.ª Sandra Cristina Nunes Marques.
+summary: Cessação da comissão de serviço como juíza de paz da Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 70/2024/2
 
-Nos termos do artigo 25.º, n.º 3, da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, na redação que lhe foi atribuída pela [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), e da Deliberação n.º 17/2024, do Conselho dos Julgados de Paz, reunido na sessão de 5 de setembro de 2024, a licenciada Sandra Cristina Nunes Marques cessa funções como juíza de paz no próximo dia 10 de setembro.
+Nos termos do artigo 25.º, n.º 3, da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, na redação que lhe foi atribuída pela [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), e da Deliberação n.º 17/2024, do Conselho dos Julgados de Paz, reunido na sessão de 5 de setembro de 2024, a licenciada [nome] cessa funções como juíza de paz no próximo dia 10 de setembro.
 
 Publique-se no Diário da República, 2.ª série.
 

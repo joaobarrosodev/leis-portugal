@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Edital n.º 536/2005 (2.ª série) - AP
 
-Edital n.º 536/2005 (2.ª série) - AP. - Carlos Manuel Faia São Martinho Gomes, vice-presidente da Câmara Municipal do Fundão:
+Edital n.º 536/2005 (2.ª série) - AP. - [nome], vice-presidente da Câmara Municipal do Fundão:
 
 Torna público que a Câmara Municipal do Fundão e a Assembleia Municipal, no uso das competência" atribuídas pelos artigos 64.º, n.º 6, alínea a), e 53.º, n.º 2, alínea a), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, respectivamente, aprovaram a versão definitiva do Regulamento de Trânsito do Souto da Casa, depois de terem sido cumpridas as formalidades exigidas pelo Código do Procedimento Administrativo, designadamente no que se refere ao período de apreciação pública, que a seguir se pública.
 

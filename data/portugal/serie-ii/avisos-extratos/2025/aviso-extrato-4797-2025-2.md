@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:908071143:por
 title: Aviso (extrato) n.º 4797/2025/2
 short_title: null
-summary: Autoriza a consolidação da mobilidade interna na categoria da assistente técnica M/003188, Carla Maria Cavaco Anjos.
+summary: Autoriza a consolidação da mobilidade interna na categoria da assistente técnica M/[número], [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 4797/2025/2
 
-Por despacho de 24-01-2025, de Sua Exa o Diretor Nacional Adjunto/UORH e após anuência da Câmara Municipal de Beja, foi autorizada a consolidação da mobilidade interna na categoria da Assistente Técnico M/003188 - Carla Maria Cavaco Anjos, no mapa de pessoal da PSP, nos termos dos artigos 92.º e seguintes, da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sendo as funções exercidas no Comando Distrital de Polícia de Beja, com efeitos a 01-01-2025, nos termos da mesma legislação.
+Por despacho de 24-01-2025, de Sua Exa o Diretor Nacional Adjunto/UORH e após anuência da Câmara Municipal de Beja, foi autorizada a consolidação da mobilidade interna na categoria da Assistente Técnico M/[número] - [nome], no mapa de pessoal da PSP, nos termos dos artigos 92.º e seguintes, da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sendo as funções exercidas no Comando Distrital de Polícia de Beja, com efeitos a 01-01-2025, nos termos da mesma legislação.
 
 14-02-2025. - O Diretor do DRH, Luís Guerra, superintendente.
 

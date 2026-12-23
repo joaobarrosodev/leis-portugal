@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -211,7 +213,7 @@ b) A todos os naturais e ou residentes nas freguesias de Gondiães, é concedida
 
 c) A todos os naturais e ou residentes nas freguesias de Cavez, é concedida uma redução de 25 % na taxa de utilização da Casa Florestal Rabiçais;
 
-d) A todos os naturais e ou residentes nas freguesias de Bucos, é concedida uma redução de 25 % na taxa de utilização da Casa do Guarda Florestal da Veiga e do Edifício do Antigo Quartel da Brigada de Sapadores da Veiga.
+d) A todos os naturais e ou residentes nas freguesias de Bucos, é concedida uma redução de 25 % na taxa de utilização da Casa do Guarda Florestal da [nome].
 
 7 - Para beneficiar da isenção a que se referem as alíneas a), b), c) e d) do número anterior deverá ser apresentado, juntamente com o pedido de utilização do equipamento, documento considerado válido, que comprove a naturalidade/residência (cartão de cidadão, atestado, outro).
 

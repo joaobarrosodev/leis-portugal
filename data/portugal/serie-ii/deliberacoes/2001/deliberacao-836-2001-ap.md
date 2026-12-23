@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,20 +86,20 @@ validation:
 
 Deliberação n.º 836/2001 - AP. - Por deliberação de 20 de Julho de 2000 do conselho de administração:
 
-Cláudia Sofia de Jesus Rocha, Ana Raquel de Carvalho Eira Marques Branco e Alexandra Alves Braga, enfermeiras do quadro de pessoal deste Centro - autorizadas a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 24 de Julho de 2000.
+[nome], [nome], enfermeiras do quadro de pessoal deste Centro - autorizadas a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 24 de Julho de 2000.
 
 Por deliberação de 28 de Dezembro de 2000 do conselho de administração:
 
-Ana Helena Gomes Ventura Santos Martins e Sofia Alexandra Ribeiro Simão, enfermeiras do quadro de pessoal deste Centro - autorizadas a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 1 de Janeiro de 2001.
+[nome], enfermeiras do quadro de pessoal deste Centro - autorizadas a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 1 de Janeiro de 2001.
 
 Por deliberação de 1 de Fevereiro de 2001 do conselho de administração:
 
-Maria Luísa Faria Ribeiro da Cunha, enfermeira especialista do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 15 de Janeiro de 2001.
+[nome], enfermeira especialista do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 15 de Janeiro de 2001.
 
 Por deliberação de 15 de Fevereiro de 2001 do conselho de administração:
 
-Sónia Alexandra Simões Costa e Sónia Rute da Silva Palmela, enfermeiras do quadro de pessoal deste Centro - autorizadas a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 14 de Fevereiro de 2001.
+[nome], enfermeiras do quadro de pessoal deste Centro - autorizadas a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 14 de Fevereiro de 2001.
 
-Sónia Maria Gaspar Caixeirinho Gomes, enfermeira graduada do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 1 de Março de 2001.
+[nome], enfermeira graduada do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 1 de Março de 2001.
 
 29 de Março de 2001. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

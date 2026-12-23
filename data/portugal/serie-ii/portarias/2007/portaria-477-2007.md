@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3287659:por
 title: Portaria n.º 477/2007
 short_title: null
-summary: Ingresso de Rui Manuel Tavares da Conceição Coelho e de Luís Miguel Jordão Carvalheiro Castro Veloso na categoria
-  de oficial
+summary: Ingresso de [nome] na categoria de oficial
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,10 +88,10 @@ validation:
 
 # Portaria n.º 477/2007
 
-Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º e de acordo com o artigo 129.º e o n.º 1 do artigo 213.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar na categoria de oficial na classe do serviço técnico os militares 6313091, CA8 8 Rui Manuel Tavares da Conceição Coelho, e 9100701, 2TEN TN RC Luís Miguel Jordão Carvalheiro Castro Veloso, no posto de subtenente, a contar de 26 de Março de 2007, data a partir da qual lhes são contadas as respectivas antiguidades e lhes são devidos os respectivos vencimentos no novo posto, de acordo com a alínea c) do n.º 1 e o n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto, tendo direito, no caso aplicável, ao diferencial remuneratório previsto nos n.os 2 e 4 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
+Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º e de acordo com o artigo 129.º e o n.º 1 do artigo 213.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar na categoria de oficial na classe do serviço técnico os militares [número], CA8 8 [nome], e [número], 2TEN TN RC [nome], no posto de subtenente, a contar de 26 de Março de 2007, data a partir da qual lhes são contadas as respectivas antiguidades e lhes são devidos os respectivos vencimentos no novo posto, de acordo com a alínea c) do n.º 1 e o n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto, tendo direito, no caso aplicável, ao diferencial remuneratório previsto nos n.os 2 e 4 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 Conforme estipulado no n.º 4 do artigo 167.º do EMFAR, o segundo-tenente RC fica graduado no posto de segundo-tenente, sendo-lhe aplicável o previsto no n.º 6 do artigo 13.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade e classe à esquerda do 900590, subtenente da classe do serviço técnico Idílio António Dionísio Nunes.
+Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade e classe à esquerda do [número], subtenente da classe do serviço técnico [nome].
 
 9 de Maio de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Edital n.º 1599/2024](https://diariod
 
 No capítulo IX, «Composição do júri do concurso», onde se lê:
 
-«Doutora Gabriela Ferreira Gândara da Silva e Borges Terenas, Professora Associada com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa»
+«Doutora [nome], Professora Associada com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa»
 
 deve ler-se:
 
-«Doutora Gabriela Ferreira Gândara da Silva e Borges Terenas, professora catedrática da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.»
+«Doutora [nome], professora catedrática da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.»
 
 11 de novembro de 2024. - A Reitora, Carla Maria Bispo Padrel de Oliveira.
 

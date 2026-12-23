@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 238/2010
 
-Declara-se que fica sem efeito a inclusão de António Inácio Cunha Abreu, assistente técnico do Instituto da Segurança Social, I. P., no Diário da República, n.º 216, de 8 de Novembro de 2010, (aviso n.º 22623/2010 da 2.ª série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], assistente técnico do Instituto da Segurança Social, I. P., no Diário da República, n.º 216, de 8 de Novembro de 2010, (aviso n.º 22623/2010 da 2.ª série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 30 de Novembro de 2010. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

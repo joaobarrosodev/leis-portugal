@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,20 +204,20 @@ e) Outros documentos que o candidato entenda dever apresentar para a apreciaçã
 
 12 - A constituição do júri será a seguinte:
 
-Presidente - Dr. Fernando Manuel Pêgo da Silva Barros, administrador do Instituto Politécnico de Bragança.
+Presidente - Dr. [nome], administrador do Instituto Politécnico de Bragança.
 
 Vogais efectivos:
 
-Dr. António Cândido Alves, secretário da Escola Superior de Educação do Instituto Politécnico de Bragança.
+Dr. [nome], secretário da Escola Superior de Educação do Instituto Politécnico de Bragança.
 
-Dr. José Manuel Barros, secretário da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança.
+Dr. [nome], secretário da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança.
 
 Vogais suplentes:
 
-Dr.ª Sandra Maria Cascais Madeira, técnica superior de 2.ª classe do Instituto Politécnico de Bragança.
+Dr.ª [nome], técnica superior de 2.ª classe do Instituto Politécnico de Bragança.
 
-Dr.ª Carmem Olívia Teixeira, técnica superior 2.ª classe do Instituto Politécnico de Bragança.
+Dr.ª [nome], técnica superior 2.ª classe do Instituto Politécnico de Bragança.
 
 O primeiro vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 
-15 de Abril 2002. - O Presidente, Dionísio Afonso Gonçalves.
+15 de Abril 2002. - O Presidente, [nome].

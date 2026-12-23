@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,9 +124,9 @@ Em conformidade com o estipulado nos artigos 44.º e 46.º a 50.º do Código do
 
 1 - Repartir pelos seus membros os pelouros, da seguinte forma:
 
-1.1 - À presidente do conselho diretivo, Licenciada Sónia Cristina Raposo dos Santos Esperto a Unidade de Políticas Públicas, Parcerias Estratégicas e Cidadania e das atribuições previstas na alínea aa) do artigo 4.º da Orgânica do Instituto para os Direitos das Pessoas com Deficiência, I. P., em anexo ao [Decreto-Lei n.º 60/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2016-75286797), de 24 de fevereiro;
+1.1 - À presidente do conselho diretivo, Licenciada [nome] a Unidade de Políticas Públicas, Parcerias Estratégicas e Cidadania e das atribuições previstas na alínea aa) do artigo 4.º da Orgânica do Instituto para os Direitos das Pessoas com Deficiência, I. P., em anexo ao [Decreto-Lei n.º 60/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2016-75286797), de 24 de fevereiro;
 
-1.2 - O vogal do conselho diretivo, Licenciado Pedro Afonso Ferreira Monteiro:
+1.2 - O vogal do conselho diretivo, Licenciado [nome]:
 
 a) Núcleo de Acessibilidade e Inovação;
 
@@ -132,7 +134,7 @@ b) Núcleo de Formação e Conhecimento;
 
 c) Núcleo de Administração.
 
-2 - Na presidente do conselho diretivo, Licenciada Sónia Cristina Raposo dos Santos Esperto, e no vogal do conselho diretivo, Licenciado Pedro Afonso Ferreira Monteiro, para além das competências previstas no Estatuto do Pessoal Dirigente dos Serviços e órgãos da Administração Central, Local e Regional do Estado:
+2 - Na presidente do conselho diretivo, Licenciada [nome], e no vogal do conselho diretivo, Licenciado [nome], para além das competências previstas no Estatuto do Pessoal Dirigente dos Serviços e órgãos da Administração Central, Local e Regional do Estado:
 
 2.1 - Emitir orientações e diretrizes específicas nas áreas do IDiPD, I. P., cujo pelouro lhe tenha sido atribuído pelo conselho diretivo;
 
@@ -156,7 +158,7 @@ c) Núcleo de Administração.
 
 2.11 - Autorizar a atribuição de apoios no âmbito do financiamento ao movimento associativo, bem como eventuais devoluções de verbas decorrentes das análises técnicas e financeiras efetuadas e aprovadas.
 
-3 - Na presidente do conselho diretivo, Licenciada Sónia Cristina Raposo dos Santos Esperto:
+3 - Na presidente do conselho diretivo, Licenciada [nome]:
 
 3.1 - Assinar os contratos previstos em plano de atividades objeto de aprovação ministerial ou de homologação;
 
@@ -166,7 +168,7 @@ c) Núcleo de Administração.
 
 3.4 - Representar o IDiPD, I. P., em todos os atos públicos em que este intervenha.
 
-4 - No vogal do conselho diretivo, Licenciado Pedro Afonso Ferreira Monteiro:
+4 - No vogal do conselho diretivo, Licenciado [nome]:
 
 4.1 - Assinar ordens de pagamento e de recebimento;
 
@@ -224,9 +226,9 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 6 - Nas suas faltas e impedimentos:
 
-6.1 - O vogal do conselho diretivo, Licenciado Pedro Afonso Ferreira Monteiro, substitui a presidente do conselho diretivo, Licenciada Sónia Cristina Raposo dos Santos Esperto;
+6.1 - O vogal do conselho diretivo, Licenciado [nome], substitui a presidente do conselho diretivo, Licenciada [nome];
 
-6.2 - A presidente do conselho diretivo, Licenciada Sónia Cristina Raposo dos Santos Esperto, substitui o vogal do conselho diretivo, Licenciado Pedro Afonso Ferreira Monteiro;
+6.2 - A presidente do conselho diretivo, Licenciada [nome], substitui o vogal do conselho diretivo, Licenciado [nome];
 
 6.3 - Na falta e impedimento de um dos elementos do conselho diretivo e havendo necessidade de decidir no âmbito das competências conferidas pelo Plano da Recuperação e Resiliência (PRR) ao IDIPD, I. P., decidirá pelo conselho diretivo o elemento que estiver em funções, designadamente despachar as informações de decisão decorrentes da análise técnica das candidaturas.
 

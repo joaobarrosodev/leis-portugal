@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Delegação de poderes para autorização de despesas e pagamentos
 
 1 - O Conselho Directivo delega poderes para autorização e realização de despesas, e estabelece os respectivos limites, conforme tabela em anexo.
 
-2 - O Conselho Directivo delega poderes para a autorização de pagamentos na Dr.ª Maria Jacinta Dias, responsável pelo DFI - Departamento Financeiro. Esta delegação de poderes pode ser subdelegada noutro elemento que reporte directamente à subdelegante depois de proposta ao Conselho Directivo, e aprovada pelo mesmo.
+2 - O Conselho Directivo delega poderes para a autorização de pagamentos na Dr.ª [nome], responsável pelo DFI - Departamento Financeiro. Esta delegação de poderes pode ser subdelegada noutro elemento que reporte directamente à subdelegante depois de proposta ao Conselho Directivo, e aprovada pelo mesmo.
 
 3 - A presente deliberação entra imediatamente em vigor, produzindo efeitos desde 1 de Janeiro de 2010, inclusive.
 

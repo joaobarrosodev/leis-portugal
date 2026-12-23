@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,13 +107,13 @@ Nos termos do disposto no artigo 9.º dos Estatutos do ICEP Portugal, I. P., apr
 
 O actual conselho directivo do ICEP Portugal, I. P., foi nomeado através da resolução n.º 28/2005 (2.ª série), de 6 de Junho, pelo período de três anos, previsto para o respectivo mandato, de acordo com o disposto no n.º 1 do artigo 20.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro.
 
-O presidente do conselho directivo do ICEP Portugal, I. P., mestre João Manuel Veríssimo Marques da Cruz, apresentou pedido de exoneração do seu cargo.
+O presidente do conselho directivo do ICEP Portugal, I. P., mestre [nome], apresentou pedido de exoneração do seu cargo.
 
 Assim:
 
 Ao abrigo do disposto no artigo 9.º dos Estatutos do ICEP Portugal, I. P., aprovados pelo [Decreto-Lei n.º 264/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2000-532862), de 18 de Outubro, com a redacção introduzida pelos Decretos-Leis n.os [35-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-a-2003-361880), de 27 de Fevereiro, e [77/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2004-217518), de 31 de Março, e nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o mestre João Manuel Veríssimo Marques da Cruz do cargo de presidente do conselho directivo do ICEP Portugal, I. P., cargo para o qual foi nomeado nos termos da resolução n.º 28/2005 (2.ª série), de 6 de Junho.
+1 - Exonerar, a seu pedido, o mestre [nome] do cargo de presidente do conselho directivo do ICEP Portugal, I. P., cargo para o qual foi nomeado nos termos da resolução n.º 28/2005 (2.ª série), de 6 de Junho.
 
 2 - Estabelecer que a presente resolução produz efeitos desde 28 de Fevereiro de 2007.
 

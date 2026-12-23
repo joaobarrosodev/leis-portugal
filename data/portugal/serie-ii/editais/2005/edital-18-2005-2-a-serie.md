@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,12 +186,12 @@ Presidente - Eunice Rute dos Santos Gonçalves, presidente do conselho directivo
 
 Vogais efectivos:
 
-Prof. Doutor José Manuel Louzada Lopes Subtil, professor-coordenador com agregação da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
+Prof. [nome], professor-coordenador com agregação da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
 
-Prof. Doutor Jorge Umbelino, professor auxiliar da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
+Prof. [nome], professor auxiliar da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 
-Prof.ª Doutora Adriana Manuela de Mendonça Freire Nogueira, professora auxiliar da Faculdade de Ciências Humanas e Sociais da Universidade do Algarve.
+Prof.ª [nome], professora auxiliar da Faculdade de Ciências Humanas e Sociais da Universidade do Algarve.
 
-Vogal suplente - Prof.ª Doutora Maria da Graça de Matos Farinha Gomes de Abreu, professora auxiliar da Faculdade de Letras da Universidade de Lisboa.
+Vogal suplente - Prof.ª [nome], professora auxiliar da Faculdade de Letras da Universidade de Lisboa.
 
 26 de Novembro de 2004. - A Presidente do Conselho Directivo, Eunice Rute dos Santos Gonçalves.

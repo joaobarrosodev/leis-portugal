@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -670,21 +672,21 @@ Muros de vedação / alinhamentos definidos:
 
 EM 109-5 5,00m ao eixo
 
-EM 558-3 5,00m ao eixo (rua Prof. Abílio Ramos/rua Caminho dos Moliceiros) - 5,00m ao eixo
+EM 558-3 5,00m ao eixo (rua Prof. [nome]/rua Caminho dos Moliceiros) - 5,00m ao eixo
 
-EM 559 5,00m ao eixo (rua da Mestras/rua Prof. Ruela Ramos/rua da Breja de Cima-parte, rua dos Passadouros-parte)
+EM 559 5,00m ao eixo (rua da Mestras/rua Prof. [nome]/rua da Breja de Cima-parte, rua dos Passadouros-parte)
 
 EM 560 5,00m ao eixo (Av. de São Mateus/Av. Sto. António
 
-EM 561 5,00m ao eixo (rua do Rego de Água/rua 25 de Abril/rua Joaquim António Soares/rua Vasco da Gama)
+EM 561 5,00m ao eixo (rua do Rego de Água/rua 25 de Abril/rua [nome]/rua Vasco da Gama)
 
-EM 561-1 5,00m ao eixo (rua Fernandes Tomás/rua da Cambeia dos Cardosos)
+EM 561-1 5,00m ao eixo (rua [nome]/rua da Cambeia dos Cardosos)
 
-EM 583 5,00m ao eixo (rua Dr. Carlos Barbosa/rua Dr. Barbosa Magalhães/rua 9 de Abril/Praça dos Combatentes da Grande Guerra/rua Padre Manuel José Valente/rua D. Dinis)
+EM 583 5,00m ao eixo (rua Dr. [nome]/rua Dr. [nome]/rua 9 de Abril/Praça dos Combatentes da Grande Guerra/rua [nome]/rua [nome])
 
-EM 583-1 5,00m ao eixo (rua D. Maria das Dores Tavares Sousa/rua Joaquim Manuel Silva Gravato)
+EM 583-1 5,00m ao eixo (rua [nome]/rua [nome])
 
-Rua da Bestida 5,00m ao eixo
+Rua [morada],00m ao eixo
 
 ## ANEXO II — Rampa de Acesso a Caves
 

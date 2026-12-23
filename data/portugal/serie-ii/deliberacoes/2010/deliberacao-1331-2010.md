@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:761414:por
 title: Deliberação n.º 1331/2010
 short_title: null
-summary: Delegação no Prof. Doutor Jorge Miguel Alberto de Miranda da competência para autorizar despesas com a aquisição
-  de bens e serviços no quadro do Centro de Custos afecto ao Instituto Geofísico do Infante Dom Luís
+summary: Delegação no Prof. [nome] da competência para autorizar despesas com a aquisição de bens e serviços no quadro do
+  Centro de Custos afecto ao Instituto Geofísico do Infante Dom Luís
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ validation:
 
 # Deliberação n.º 1331/2010
 
-Ao abrigo do disposto nos n.os 1 e 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e em Harmonia com os artigos 43.º e 45.º dos Estatutos da Universidade de Lisboa, constantes de anexo ao [Despacho Normativo n.º 36/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/36-2008-2658980), do Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 148, de 1 de Agosto de 2008, o Conselho de Gestão da Universidade de Lisboa, em reunião realizada no dia 21 de Maio de 2010, sob a presidência do Reitor, Professor Doutor António Manuel Seixas Sampaio da Nóvoa, e com a presença dos vogais Professor Doutor Carlos Baptista Lobo, Vice-Reitor e do Licenciado Luís Pedro Gomes Costa Paulitos, Administrador, deliberou, ao abrigo do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos artigos 38.º e 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, e dos artigos 35.º e 41.º do código do Procedimento Administrativo, conjugado com o disposto no [Despacho n.º 9969/2009](https://diariodarepublica.pt/dr/detalhe/despacho/9969-2009-1158812) do Ministério da Ciência, Tecnologia e Ensino Superior, de 1 de Abril de 2009, publicado no Diário da República, 2.ª série, n.º 72, de 14 de Abril de 2009,
+Ao abrigo do disposto nos n.os 1 e 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e em Harmonia com os artigos 43.º e 45.º dos Estatutos da Universidade de Lisboa, constantes de anexo ao [Despacho Normativo n.º 36/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/36-2008-2658980), do Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 148, de 1 de Agosto de 2008, o Conselho de Gestão da Universidade de Lisboa, em reunião realizada no dia 21 de Maio de 2010, sob a presidência do Reitor, Professor Doutor António Manuel Seixas Sampaio da Nóvoa, e com a presença dos vogais Professor Doutor Carlos Baptista Lobo, Vice-Reitor e do Licenciado [nome], Administrador, deliberou, ao abrigo do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos artigos 38.º e 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, e dos artigos 35.º e 41.º do código do Procedimento Administrativo, conjugado com o disposto no [Despacho n.º 9969/2009](https://diariodarepublica.pt/dr/detalhe/despacho/9969-2009-1158812) do Ministério da Ciência, Tecnologia e Ensino Superior, de 1 de Abril de 2009, publicado no Diário da República, 2.ª série, n.º 72, de 14 de Abril de 2009,
 
-Delegar no professor Doutor Jorge Miguel Alberto de Miranda a competência para autorizar despesas com a aquisição de bens e serviços, no quadro do Centro de Custos afecto ao Instituto Geofísico do Infante Dom Luís e ao Laboratório Associado IDL, até ao montante de 10.000 euros.
+Delegar no professor Doutor [nome] a competência para autorizar despesas com a aquisição de bens e serviços, no quadro do Centro de Custos afecto ao Instituto Geofísico do Infante Dom Luís e ao Laboratório Associado IDL, até ao montante de 10.000 euros.
 
 Lisboa, 1 de Junho de 2010. - O Presidente do Conselho de Gestão, Prof. Doutor António Sampaio da Nóvoa.
 

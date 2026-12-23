@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Portaria n.º 501/2003 (2.ª série). - Considerando que:
 
-a) Por acórdão de 26 de Abril de 2001 do Tribunal Central Administrativo, transitado em julgado, foi declarada a nulidade, por vício de usurpação de poderes, da portaria de 3 de Janeiro de 1975 do Chefe do Estado-Maior do Exército que abateu ao quadro permanente, por ter sido considerado desertor, o major SAM NIM 51085911, José Duarte Simões Moura;
+a) Por acórdão de 26 de Abril de 2001 do Tribunal Central Administrativo, transitado em julgado, foi declarada a nulidade, por vício de usurpação de poderes, da portaria de 3 de Janeiro de 1975 do Chefe do Estado-Maior do Exército que abateu ao quadro permanente, por ter sido considerado desertor, o major [nome] [número], [nome];
 
 b) Para execução do julgado se impõe reconstituir, segundo um juízo de prognose posterior à data do acto declarado nulo, a situação jurídico-estatutária do referido militar que hoje existiria caso aquele acto não tivesse sido praticado;
 
@@ -110,11 +112,11 @@ d) O referido militar apresentou-se no Exército em 22 de Outubro de 1996, tendo
 
 e) Nos termos do disposto na alínea f) do n.º 1 do artigo 183.º do Estatuto dos Militares das Forças Armadas aprovado pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, era abatido aos quadros permanentes o militar que se encontrasse em ausência superior a dois anos sem que dele houvesse notícia (disposição em tudo idêntica à da alínea f) do n.º 1 do artigo 171.º do actual EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho);
 
-f) Dada a sobredita situação de ausência, e não fosse a existência da portaria que veio a ser declarada nula, o major Simões Moura teria sido considerado abatido aos quadros permanentes do Exército, por força do normativo citado, desde 1 de Janeiro de 1992, ou seja, dois anos decorridos sobre a data da entrada em vigor do EMFAR:
+f) Dada a sobredita situação de ausência, e não fosse a existência da portaria que veio a ser declarada nula, o major [nome] teria sido considerado abatido aos quadros permanentes do Exército, por força do normativo citado, desde 1 de Janeiro de 1992, ou seja, dois anos decorridos sobre a data da entrada em vigor do EMFAR:
 
 Assim, e ao abrigo do disposto no artigo 59.º, n.os 2 e 3, da [Lei n.º 29/82](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), de 11 de Dezembro (Lei de Defesa Nacional e das Forças Armadas) e no artigo 8.º, n.º 4, alínea a), da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto (Lei Orgânica de Bases da Organização das Forças Armadas), determino:
 
-1 - É considerado abatido aos quadros permanentes do Exército, desde 1 de Janeiro de 1992, o major SAM NIM 51085911, José Duarte Simões Moura, por força do disposto na alínea f) do n.º 1 do artigo 183.º do Estatuto dos Militares das Forças Armadas aprovado pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro.
+1 - É considerado abatido aos quadros permanentes do Exército, desde 1 de Janeiro de 1992, o major [nome] [número], [nome], por força do disposto na alínea f) do n.º 1 do artigo 183.º do Estatuto dos Militares das Forças Armadas aprovado pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro.
 
 2 - Ao referido militar não são devidos quaisquer abonos até àquela data, porque, tendo permanecido em situação de ausência, não ocorreu a prestação efectiva de serviço.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 896/2026
 
-Com a cessação antecipada do mandato da diretora da Escola Superior de Artes e Design, de Caldas da Rainha (ESAD.CR), Professora Cláudia Alexandra da Cunha Pernencar, por renúncia, reconhecida por deliberação do Conselho de Representantes da ESAD.CR de 25 de junho de 2026, que determinou igualmente a abertura do procedimento de eleição de novo diretor, nos termos do n.º 3 do artigo 15.º dos Estatutos da ESAD.CR, e com a subsequente designação do Professor José Manuel Andrade Nunes Vicente para exercer interinamente o cargo de diretor, com efeitos a 1 de julho de 2026, nos termos do n.º 4 do artigo 15.º dos mesmos Estatutos, teve lugar a caducidade da delegação de competências constante da Deliberação do Conselho de Gestão n.º 280/2025, publicada no Diário da República, 2.ª série, n.º 41, de 27 de fevereiro de 2025, por mudança de titularidade do órgão delegado, nos termos da alínea b) do artigo 50.º do Código do Procedimento Administrativo (CPA).
+Com a cessação antecipada do mandato da diretora da Escola Superior de Artes e Design, de Caldas da Rainha (ESAD.CR), Professora [nome], por renúncia, reconhecida por deliberação do Conselho de Representantes da ESAD.CR de 25 de junho de 2026, que determinou igualmente a abertura do procedimento de eleição de novo diretor, nos termos do n.º 3 do artigo 15.º dos Estatutos da ESAD.CR, e com a subsequente designação do Professor [nome] para exercer interinamente o cargo de diretor, com efeitos a 1 de julho de 2026, nos termos do n.º 4 do artigo 15.º dos mesmos Estatutos, teve lugar a caducidade da delegação de competências constante da Deliberação do Conselho de Gestão n.º 280/2025, publicada no Diário da República, 2.ª série, n.º 41, de 27 de fevereiro de 2025, por mudança de titularidade do órgão delegado, nos termos da alínea b) do artigo 50.º do Código do Procedimento Administrativo (CPA).
 
 Considerando que, à delegação de competências nos diretores das escolas subjaz o objetivo de agilizar os processos de decisão, ajustando a distribuição de competências, de forma a facilitar os procedimentos relativos à gestão corrente do Instituto Politécnico de Leiria e respetivas unidades orgânicas, tornando-a mais eficiente;
 
@@ -115,7 +117,7 @@ A necessidade de propiciar uma gestão mais célere e desburocratizada dos proce
 
 O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 22 de julho de 2026, delibera:
 
-1 - Delegar no diretor interino da Escola Superior de Artes e Design, de Caldas da Rainha (ESAD.CR), Professor José Manuel Andrade Nunes Vicente, as competências para, na esfera das atividades da escola e unidades de investigação a esta associadas sem estatuto de unidade orgânica:
+1 - Delegar no diretor interino da Escola Superior de Artes e Design, de Caldas da Rainha (ESAD.CR), Professor [nome], as competências para, na esfera das atividades da escola e unidades de investigação a esta associadas sem estatuto de unidade orgânica:
 
 1.1 - No âmbito da gestão financeira:
 
@@ -159,7 +161,7 @@ i) Autorizar a saída de bens, equipamentos ou materiais, para utilização exte
 
 3 - As delegações constantes dos números anteriores são efetuadas sem prejuízo dos poderes de avocação e superintendência, devendo os atos praticados ao abrigo deste despacho fazer menção do uso da competência delegada, nos termos do artigo 48.º do CPA.
 
-4 - Consideram-se ratificados todos os atos praticados, no âmbito dos poderes agora delegados, pelo diretor interino da ESAD.CR, Professor José Manuel Andrade Nunes Vicente, desde a data de início de funções, a 1 de julho de 2026, até à publicação da presente deliberação no Diário da República.
+4 - Consideram-se ratificados todos os atos praticados, no âmbito dos poderes agora delegados, pelo diretor interino da ESAD.CR, Professor [nome], desde a data de início de funções, a 1 de julho de 2026, até à publicação da presente deliberação no Diário da República.
 
 22 de julho de 2026. - O Conselho de Gestão: Carlos Manuel da Silva Rabadão, presidente - Pedro António Amado de Assunção, vice-presidente - José Manuel Couceiro Barosa Correia Frade, vice-presidente - Paula Marisa Lopes Gomes, administradora - Cláudia Andreia Cunha Belém Toneca, administradora dos Serviços de Ação Social.
 

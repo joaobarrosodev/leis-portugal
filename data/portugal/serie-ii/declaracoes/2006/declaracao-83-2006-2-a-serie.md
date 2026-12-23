@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Declaração n.º 83/2006 (2.ª série)
 
-Declaração n.º 83/2006 (2.ª série). - Torna-se público que, por despacho da subdirectora-geral de 13 de Abril de 2006, foi determinado o registo de uma alteração ao Plano de Urbanização da UNOR 3 - Carvalhal e Lagoas Travessa e Formosa, no município de Grândola.
+Declaração n.º 83/2006 (2.ª série). - Torna-se público que, por despacho da subdirectora-geral de 13 de Abril de 2006, foi determinado o registo de uma alteração ao Plano de Urbanização [morada] - [nome], no município de Grândola.
 
 Trata-se de uma alteração de regime simplificado, enquadrável na alínea a) do n.º 1 e na alínea a) do n.º 2 do artigo 97.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na redacção dada pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, que consiste na correcção dos quadros inclusos nos n.os 5 e 2 dos artigos 26.º e 29.º, respectivamente, e nos artigos 30.º e 31.º do regulamento do plano, ratificado pela [Resolução do Conselho de Ministros n.º 143/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/143-2004-576720), publicada no Diário da República, 1.ª série-B, n.º 246, de 19 de Outubro de 2004, no sentido da sua conformação com o que foi objecto de discussão pública e de aprovação pela Assembleia Municipal em 9 de Janeiro de 2004.
 
@@ -112,13 +114,13 @@ Extracto da deliberação
 
 "...
 
-3 - Apreciação e eventual aprovação da proposta de rectificação do plano de Urbanização do Carvalhal Lagoas Travessa e Formosa:
+3 - Apreciação e eventual aprovação da proposta de rectificação do plano de Urbanização do [nome]:
 
 Este ponto foi introduzido pelo Presidente da Assembleia Municipal apenas para sublinhar alguns dados inerentes ao documento.
 
 Não havendo inscrições o ponto foi aprovado por unanimidade."
 
-Alteração ao Plano de Urbanização UNOR 3 - Carvalhal e Lagoas Travessa e Formosa
+Alteração ao Plano de Urbanização [morada] - [nome]
 
 (extracto do regulamento)
 

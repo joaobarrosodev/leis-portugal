@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2344/2008
 
-Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, n.º 2 do despacho n.º 18 681/2007, do Secretário de Estado da Justiça, publicado no Diário da República, 2.ª série, n.º 160, de 21 de Agosto de 2007, o conselho directivo do Instituto das Tecnologias de Informação na Justiça, I.P,(ITIJ,I.P.) delibera delegar e subdelegar na Directora do Departamento de Administração Geral a Dr.ª Susana Cristina Nunes Matias a competência para a prática dos seguintes actos:
+Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, n.º 2 do despacho n.º 18 681/2007, do Secretário de Estado da Justiça, publicado no Diário da República, 2.ª série, n.º 160, de 21 de Agosto de 2007, o conselho directivo do Instituto das Tecnologias de Informação na Justiça, I.P,(ITIJ,I.P.) delibera delegar e subdelegar na Directora do Departamento de Administração Geral a Dr.ª [nome] a competência para a prática dos seguintes actos:
 
 1 - Da gestão orçamental e autorização de despesas:
 

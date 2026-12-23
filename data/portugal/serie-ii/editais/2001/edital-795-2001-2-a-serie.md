@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 795/2001 (2.ª série)
 
-Edital n.º 795/2001 (2.ª série). - Luciano Santos Rodrigues de Almeida presidente do Instituto Politécnico de Leiria, faz saber que:
+Edital n.º 795/2001 (2.ª série). - [nome] presidente do Instituto Politécnico de Leiria, faz saber que:
 
 1 - Por deliberação do conselho científico de 31 de Outubro de 2001, se encontra aberto, pelo prazo de 30 dias (de calendário) a partir da data da publicação do presente edital no Diário da República,concurso documental para recrutamento de um assistente para a disciplina de Língua Inglesa do curso de Tradução da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,15 +108,15 @@ Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Minis
 
 1 - Nomear, sob proposta do Ministro da Economia, ouvidas a Ministra de Estado e das Finanças e a Ministra da Justiça, para integrarem o conselho da Autoridade da Concorrência as seguintes personalidades:
 
-Presidente - Prof. Doutor Abel Moreira Mateus.
+Presidente - Prof. [nome].
 
 Vogais:
 
-Engenheiro Eduardo Raul Lopes Rodrigues.
+Engenheiro [nome].
 
-Dr.ª Maria Teresa da Piedade Moreira.
+Dr.ª [nome].
 
-2 - Estabelecer, nos termos do n.º 2 do artigo 13.º dos Estatutos da Autoridade da Concorrência, aprovados pelo [Decreto-Lei n.º 10/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2003-176336), de 18 de Janeiro, a duração dos mandatos dos membros do conselho agora nomeados em cinco anos para o presidente e o vogal engenheiro Eduardo Raul Lopes Rodrigues e três anos para a vogal Dr.ª Maria Teresa da Piedade Moreira.
+2 - Estabelecer, nos termos do n.º 2 do artigo 13.º dos Estatutos da Autoridade da Concorrência, aprovados pelo [Decreto-Lei n.º 10/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2003-176336), de 18 de Janeiro, a duração dos mandatos dos membros do conselho agora nomeados em cinco anos para o presidente e o vogal engenheiro [nome] e três anos para a vogal Dr.ª [nome].
 
 3 - A presente resolução produz efeitos desde a data da sua aprovação.
 

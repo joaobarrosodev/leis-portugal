@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1127,6 +1129,6 @@ b) A alínea d) do n.º 1 do artigo 33.º e o artigo 51.º do RSRI.
 
 O presente Regulamento entra em vigor no dia seguinte ao da sua publicação.
 
-7 de abril de 2021. - O Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho.
+7 de abril de 2021. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 314148192

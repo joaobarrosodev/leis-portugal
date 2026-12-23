@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Neste enquadramento legal, de harmonia com o disposto no n.º 3 do artigo 95.º 
 
 1.º - O Conselho de Gestão desta Universidade, em reunião de 7 de setembro de 2026, deliberou por unanimidade, delegar, sem prejuízo dos poderes de avocação e revogação e sem possibilidade de subdelegação, no Diretor do Departamento de Geociências, conforme Despacho n.º 10586/2026, publicado no Diário da República n.º 165, 2.ª série, de 26 de agosto, em regime de substituição:
 
-Professor Doutor Nuno Miguel dos Santos Durães;
+Professor Doutor [nome];
 
 a) a competência e os poderes necessários, no âmbito da realização de despesas, para a prática dos atos enumerados nas alíneas subsequentes, desde que, em todos os casos, estejam asseguradas a cabimentação e o compromisso orçamentais:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,19 +192,19 @@ d) Curriculum vitae detalhado, datado e assinado, donde constem, designadamente,
 
 13 - Constituição do júri - o júri do concurso foi constituído através da realização do sorteio a que alude o artigo 7.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, conforme a acta n.º 160/2000 da Comissão de Observação e Acompanhamento dos Concursos para os Cargos Dirigentes, e é composto pelos seguintes membros:
 
-Presidente - Prof. Luís do Rosário Dias Costa.
+Presidente - Prof. [nome].
 
 Vogais efectivos:
 
-1.º Prof. Domingos dos Santos Rijo.
+1.º Prof. [nome].
 
-2.º Prof. José Dias dos Santos Pires.
+2.º Prof. [nome].
 
 Vogais suplentes:
 
-1.º Prof. Francisco José Freire Lucas.
+1.º Prof. [nome].
 
-2.º Prof. João Pedro Várzea Rodrigues.
+2.º Prof. [nome].
 
 14 - O presidente do júri será substituído, nas suas faltas e impedimentos, pelo 1.º vogal efectivo.
 

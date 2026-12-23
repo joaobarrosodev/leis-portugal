@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Ao abrigo do disposto nos n.os2 e 3 do artigo 11.º do Regulamento de Publicaç�
 
 No texto do despacho, no ponto 2.1, onde se lê:
 
-«2.1 - No Diretor da Unidade de Identificação, Qualificação e Contribuições, Licenciado João Pereira Vieira da Silva, poderes para praticar os seguintes atos:»
+«2.1 - No Diretor da Unidade de Identificação, Qualificação e Contribuições, Licenciado [nome], poderes para praticar os seguintes atos:»
 
 deve ler-se:
 
-«2.1 - No Diretor da Unidade de Prestações e Contribuições, Licenciado João Pereira Vieira da Silva, poderes para praticar os seguintes atos:»
+«2.1 - No Diretor da Unidade de Prestações e Contribuições, Licenciado [nome], poderes para praticar os seguintes atos:»
 
 3 de dezembro de 2025. - O Diretor de Segurança Social, Orlando Lopes Parente Antunes.
 

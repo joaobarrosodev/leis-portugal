@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 14072/2026/2](https://diari
 
 Assim, onde se lê:
 
-«Dr. Artur Manuel Murta Canha da Silva - 16,89 valores»
+«Dr. [nome] - 16,89 valores»
 
 deve ler-se:
 
-«Dr. Artur Jorge Murta Canha da Silva - 16,89 valores»
+«Dr. [nome] - 16,89 valores»
 
 17 de junho de 2026. - A Diretora do Serviço de Gestão de Recursos Humanos da Unidade Local de Saúde do Alentejo Central, Dr.ª Carmen Sofia Pardelha Alfaiate.
 

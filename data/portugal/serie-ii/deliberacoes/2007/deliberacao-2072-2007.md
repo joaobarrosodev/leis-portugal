@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,4 +106,4 @@ c) Casos de inutilidade superveniente.
 
 2 - A presente deliberação produz efeitos desde 1 de Setembro de 2007, data da entrada em vigor da [Lei n.º 46/2007](https://diariodarepublica.pt/dr/detalhe/lei/46-2007-640919), de 24 de Agosto.
 
-3 de Outubro de 2007. - António José Pimpão, presidente - Diogo Lacerda Machado - João Miranda - Antero Fernandes Rôlo - José Renato Gonçalves - Artur Trindade - Osvaldo Castro - Duarte Rodrigues Silva - Ana Paula Costa e Silva.
+3 de Outubro de 2007. - António José Pimpão, presidente - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome].

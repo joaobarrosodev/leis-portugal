@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1220/2011
 
 Rectifica o aviso n.º 14674/2011, de 27 de Junho, publicado no Diário da República, 2.ª série, n.º 139, de 21 de Julho de 2011.
 
-Faz-se público que, no § 3.º do referido aviso, onde se lê «Custódio Augusto Estêvão Laranjeira» deve ler-se «Custódio Augusto Estêvão Laranjeira - Bom (16 valores).»
+Faz-se público que, no § 3.º do referido aviso, onde se lê «[nome]» deve ler-se «[nome] - Bom (16 valores).»
 
 26 de Julho de 2011. - O Presidente do Júri, José António Gil Pratas.
 

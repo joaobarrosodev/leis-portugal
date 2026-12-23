@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,14 +91,14 @@ validation:
 
 Portaria n.º 984/2004 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 3 de Agosto de 2004, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, aprovado pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes em seguida mencionados:
 
-ALF I atirador RC (06949896) Carlos Eduardo Moreira R. Henrique Pereira.
+ALF I atirador RC ([número]) [nome].
 
-ALF I atirador RC (04808898) Luís Miguel Valente Breia Salvado.
+ALF I atirador RC ([número]) [nome].
 
-ALF SP secretariado RC (06796699) Maria Elisabete Barroso de Sousa Lobo.
+ALF SP secretariado RC ([número]) [nome].
 
-ALF C CC RC (18509295) Patrício Fonseca Sismeiro.
+ALF C CC RC ([número]) [nome].
 
-ALF I armas.pes.mort RC (19359398) Vítor Manuel Serra Teixeira.
+ALF I armas.pes.mort RC ([número]) [nome].
 
-4 de Agosto de 2004. - Por subdelegação do Major-General DAMP, após subdelegação do tenente-general AGE, por delegação do General CEME, o Chefe da Repartição, Rui Garcia Simões, TCOR INF.
+4 de Agosto de 2004. - Por subdelegação do Major-General DAMP, após subdelegação do tenente-general AGE, por delegação do General CEME, o Chefe da Repartição, [nome], TCOR INF.

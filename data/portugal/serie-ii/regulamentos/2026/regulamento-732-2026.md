@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ O [Decreto Regulamentar n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/de
 
 Nos termos do n.º 2 do artigo 2.º do Decreto Regulamentar em referência aplica-se, com as necessárias adaptações impostas pela observância das correspondentes competências, às Comunidades Intermunicipais.
 
-O artigo 58.º da [Lei n.º 66-B/2007](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2007-227271), de 28 de dezembro, e o artigo 21.º do [Decreto Regulamentar n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/18-2009-489503), de 4 de setembro, impõem a constituição de um Conselho Coordenador de Avaliação (CCA), que deve funcionar junto do Dirigente Máximo do Serviço, neste caso, do Presidente do Conselho Intermunicipal.
+O artigo 58.º da [Lei n.º 66-B/2007](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2007-227271), de 28 de dezembro, e o artigo 21.º do [Decreto Regulamentar n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/18-2009-489503), de 4 de setembro, impõem a constituição de um Conselho Coordenador de Avaliação (CCA), que deve funcionar junto do Dirigente [nome], neste caso, do Presidente do Conselho Intermunicipal.
 
 A CIM do Médio Tejo tem, atualmente, em funcionamento uma Comissão de Avaliação, conforme previsto no n.º 4 do artigo 58.º da [Lei n.º 66-B/2007](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2007-227271), de 28 de dezembro, para serviços de reduzida dimensão.
 

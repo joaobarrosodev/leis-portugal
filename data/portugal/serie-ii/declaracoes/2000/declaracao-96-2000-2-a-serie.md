@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,13 +100,13 @@ validation:
 
 Declaração n.º 96/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Matosinhos, declarou a utilidade pública da expropriação, com carácter urgente, de quatro parcelas de terreno assinaladas na planta anexa e que a seguir se transcrevem:
 
-Parcela n.º 1 - com a área de 2180 m2, pertencente a herdeiros de Fernando Aroso Domingos da Silva;
+Parcela n.º 1 - com a área de 2180 m2, pertencente a herdeiros de [nome];
 
-Parcela n.º 2 - com a área de 3230 m2, pertencente a Manuel Alves da Silva;
+Parcela n.º 2 - com a área de 3230 m2, pertencente a [nome];
 
-Parcela n.º 4 - com a área de 4710 m2, pertencente a Manuel Alves da Silva;
+Parcela n.º 4 - com a área de 4710 m2, pertencente a [nome];
 
-Parcela n.º 5 - com a área de 180 m2 pertencente a António Moura.
+Parcela n.º 5 - com a área de 180 m2 pertencente a [nome].
 
 A expropriação tem por fim a construção de habitação social no âmbito do Programa Especial de Realojamento (PER) - conjunto habitacional da Senhora da Hora junto ao Estádio do Mar, em Matosinhos.
 

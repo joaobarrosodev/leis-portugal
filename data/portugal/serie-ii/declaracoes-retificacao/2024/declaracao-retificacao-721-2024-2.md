@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ Por ter saído com inexatidão o Despacho n.º 9829/2024, publicado no Diário d
 
 "Nos termos dos n.os1 e 2 do artigo 21 da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de jan., na redação atual, que aprovou o Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, aplicável à administração local por força do artigo 1 da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, na redação atual, foi aberto procedimento concursal com vista ao recrutamento para cargo dirigente do Designação do Cargo de Direção Intermédia de 3.º Grau para o Serviço de Recursos, na sequência da alteração da Estrutura Orgânica do Município publicada pelo Despacho n.º 12702/2023, no Diário da República n.º 228, 2.ª série, de 12 de dezembro de 2023.
 
-Cumpridos todos os formalismos legais e concluídos o métodos de seleção previstos, o júri do procedimento propôs que a designação recaísse sobre a candidata Isabel de Morais Ribeiro da Silva Lobo, por ter evidenciado os requisitos formais e específicos para a ocupação do cargo a prover e ter demonstrado possuir o perfil adequado e as competências pessoais necessárias para o desempenho das funções de dirigente, nomeadamente no que respeita à experiência e competência técnica na área de atuação da unidade orgânica que será objeto de direção, capacidade de organização e liderança, bem como capacidade de comunicação, relacionamento interpessoal e trabalho de equipa.
+Cumpridos todos os formalismos legais e concluídos o métodos de seleção previstos, o júri do procedimento propôs que a designação recaísse sobre a candidata [nome], por ter evidenciado os requisitos formais e específicos para a ocupação do cargo a prover e ter demonstrado possuir o perfil adequado e as competências pessoais necessárias para o desempenho das funções de dirigente, nomeadamente no que respeita à experiência e competência técnica na área de atuação da unidade orgânica que será objeto de direção, capacidade de organização e liderança, bem como capacidade de comunicação, relacionamento interpessoal e trabalho de equipa.
 
-Nestes termos e ao abrigo do disposto nos n.os 9, 10 e 11 do citado artigo 21.º, designo, atento o disposto na alínea a) do n.º 2 do artigo 35.º do regime jurídico das autarquias locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de set., na redação atual, em comissão de serviço pelo período de três anos, renovável por iguais períodos de tempo, para o cargo de direção intermédia de 3.º grau para o Serviço de Recursos Humanos, Sara Patrícia Carvalho Azinhais Raminhos, Comandante, com efeitos a 5 de agosto de 2023.
+Nestes termos e ao abrigo do disposto nos n.os 9, 10 e 11 do citado artigo 21.º, designo, atento o disposto na alínea a) do n.º 2 do artigo 35.º do regime jurídico das autarquias locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de set., na redação atual, em comissão de serviço pelo período de três anos, renovável por iguais períodos de tempo, para o cargo de direção intermédia de 3.º grau para o Serviço de Recursos Humanos, [nome], Comandante, com efeitos a 5 de agosto de 2023.
 
 Nos termos do disposto no n.º 11 do artigo 21 da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de jan., na redação atual,
 
@@ -108,7 +110,7 @@ anexa-se a nota relativa ao curriculum académico e profissional da designada, p
 
 ## ANEXO — Nota relativa ao curriculum académico e profissional
 
-Dados Pessoais: Sara Patrícia Carvalho Azinhais Raminhos - Licenciada em Direito
+Dados Pessoais: [nome] - Licenciada em Direito
 
 Experiência Profissional: Formadora/Consultora (2012-à presente data); Advogada Estagiária
 
@@ -118,15 +120,15 @@ deve ler-se:
 
 "Nos termos dos n.os1 e 2 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, que aprovou o Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, aplicável à administração local por força do artigo 1.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, na redação atual, foi aberto procedimento concursal com vista ao recrutamento para o cargo de direção intermédia de 3.º grau para o Serviço de Recursos Humanos, na sequência da alteração da estrutura orgânica do Município publicada pelo Despacho n.º 12702/2023, no Diário da República, 2.ª série, n.º 228, de 12 de dezembro de 2023.
 
-Cumpridos todos os formalismos legais e concluídos o métodos de seleção previstos, o júri do procedimento propôs que a designação recaísse sobre a candidata Sara Patrícia Carvalho Azinhais Raminhos, por ter evidenciado os requisitos formais e específicos para a ocupação do cargo a prover e ter demonstrado possuir o perfil adequado e as competências pessoais necessárias para o desempenho das funções de dirigente, nomeadamente no que respeita à experiência e competência técnica na área de atuação da unidade orgânica que será objeto de direção, capacidade de organização e liderança, bem como capacidade de comunicação, relacionamento interpessoal e trabalho de equipa.
+Cumpridos todos os formalismos legais e concluídos o métodos de seleção previstos, o júri do procedimento propôs que a designação recaísse sobre a candidata [nome], por ter evidenciado os requisitos formais e específicos para a ocupação do cargo a prover e ter demonstrado possuir o perfil adequado e as competências pessoais necessárias para o desempenho das funções de dirigente, nomeadamente no que respeita à experiência e competência técnica na área de atuação da unidade orgânica que será objeto de direção, capacidade de organização e liderança, bem como capacidade de comunicação, relacionamento interpessoal e trabalho de equipa.
 
-Nestes termos e ao abrigo do disposto nos n.os 9, 10 e 11 do citado artigo 21.º, designo, atento o disposto na alínea a) do n.º 2 do artigo 35.º do regime jurídico das autarquias locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na redação atual, em comissão de serviço pelo período de três anos, renovável por iguais períodos de tempo, para o cargo de direção intermédia de 3.º grau para o Serviço de Recursos Humanos, Sara Patrícia Carvalho Azinhais Raminhos, técnica superior, com efeitos a 5 de agosto de 2024.
+Nestes termos e ao abrigo do disposto nos n.os 9, 10 e 11 do citado artigo 21.º, designo, atento o disposto na alínea a) do n.º 2 do artigo 35.º do regime jurídico das autarquias locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na redação atual, em comissão de serviço pelo período de três anos, renovável por iguais períodos de tempo, para o cargo de direção intermédia de 3.º grau para o Serviço de Recursos Humanos, [nome], técnica superior, com efeitos a 5 de agosto de 2024.
 
 Nos termos do disposto no n.º 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de jan., na redação atual, anexa-se a nota relativa ao currículo académico e profissional da designada, para conjuntamente com o presente despacho, ser publicado no Diário da República.
 
 ## ANEXO — Nota relativa ao currículo académico e profissional
 
-Dados pessoais: Sara Patrícia Carvalho Azinhais Raminhos - Licenciada em Direito.
+Dados pessoais: [nome] - Licenciada em Direito.
 
 Experiência profissional: Formadora/Consultora (2012 até à presente data); Advogada Estagiária (2012-2014); Assistente de Direção de Recursos Humanos, Grupo Hubel (out. 2014-abril 2017); Técnica Superior (Jurista), Município de Olhão (maio de 2017 até à presente data)."
 

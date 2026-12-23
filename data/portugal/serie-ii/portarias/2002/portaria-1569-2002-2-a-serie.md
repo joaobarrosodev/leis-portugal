@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,48 +88,48 @@ Portaria n.º 1569/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada
 
 Classe de marinha:
 
-401887, 2TEN Pedro San Emetério Rodrigues.
+[número], 2TEN [nome].
 
-23991, 2TEN Rui Miguel Vasconcelos de Andrade.
+[número], 2TEN [nome].
 
-22591, 2TEN Miguel Ângelo Calhau Algarvio.
+[número], 2TEN [nome].
 
-20292, 2TEN Paulo Jorge da Gama Franco.
+[número], 2TEN [nome].
 
-25691, 2TEN Marco Alexandre de Serrano Augusto.
+[número], 2TEN [nome].
 
-25091, 2TEN Rui Francisco de Castro Afonso.
+[número], 2TEN [nome].
 
-21392, 2TEN Luís Paulo dos Santos Fernandes.
+[número], 2TEN [nome].
 
-22792, 2TEN Nuno Miguel Brazuna Ranhola.
+[número], 2TEN [nome].
 
-23792, 2TEN Rui Miguel Serrano da Paz.
+[número], 2TEN [nome].
 
 Classe de administração naval:
 
-20092, 2TEN AN Pedro Miguel Cordeiro Afonso.
+[número], 2TEN AN [nome].
 
-23491, 2TEN AN Hélder António Feijão Margalho.
+[número], 2TEN AN [nome].
 
-23091, 2TEN AN Nuno José Filipe Mendes.
+[número], 2TEN AN [nome].
 
-783988, 2TEN AN Duarte Manuel Henriques da Costa.
+[número], 2TEN AN [nome].
 
 Classe de fuzileiros:
 
-21592, 2TEN FZ Eduardo Manuel Fernandes Vaqueiro.
+[número], 2TEN FZ [nome].
 
 Classe de engenheiros navais:
 
-25191, 2TEN EN-MEC Daniel Jorge Gaspar da Silva.
+[número], 2TEN EN-MEC [nome].
 
-21292, 2TEN EN-MEC Abel Filipe Braga de Almeida Tavares.
+[número], 2TEN EN-MEC [nome].
 
-24791, 2TEN EN-MEC Gonçalo Nuno Porto Carinhas.
+[número], 2TEN EN-MEC [nome].
 
 Satisfazem as condições gerais e especiais de promoção a que se referem, respectivamente, os artigos 56.º e 228.º do mencionado Estatuto, a contar de 1 de Outubro de 2002, data a partir da qual se lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela seguinte ordem: na classe de marinha, à esquerda do 23891, primeiro-tenente João Marco Figueiredo Antunes Severino Lourenço, na classe de administração naval, à esquerda do 22091, primeiro-tenente Tiago Henriques Valente de Brito, na classe de fuzileiros, à esquerda do 60090, primeiro-tenente José Eduardo Pinto Conde, e na classe de engenheiros navais, à esquerda do 21891, primeiro-tenente Simeão José Barrela Tita.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela seguinte ordem: na classe de marinha, à esquerda do [número], primeiro-tenente [nome], na classe de administração naval, à esquerda do [número], primeiro-tenente [nome], na classe de fuzileiros, à esquerda do [número], primeiro-tenente [nome], e na classe de engenheiros navais, à esquerda do [número], primeiro-tenente [nome].
 
 11 de Outubro de 2002. - O Chefe do Estado-Maior da Armada, José Manuel Garcia Mendes Cabeçadas, almirante.

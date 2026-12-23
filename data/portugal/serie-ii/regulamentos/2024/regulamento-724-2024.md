@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:871048275:por
 title: Regulamento n.º 724/2024
 short_title: null
-summary: Aprova o Regulamento de Acesso à Competência Setorial de Acesso à Sedação Mínima Inalatória com Protóxido de Azoto
-  e Oxigénio em Medicina Dentária.
+summary: Aprova o Regulamento de Acesso à Competência Setorial de Acesso à [nome] com Protóxido de Azoto e Oxigénio em Medicina
+  Dentária.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Regulamento n.º 724/2024
 
-Regulamento de Acesso à Competência Setorial de Acesso à Sedação Mínima Inalatória com Protóxido de Azoto e Oxigénio em Medicina Dentária
+Regulamento de Acesso à Competência Setorial de Acesso à [nome] com Protóxido de Azoto e Oxigénio em Medicina Dentária
 
 Preâmbulo
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 1620/2003
 
-Deliberação n.º 1620/2003. - A firma Hermes Arzneimittel, G. m. b. H., é titular da autorização de introdução no mercado (AIM) do medicamento Hermes Calcimed D3, comprimido efervescente, 1500 mg + 0,01 mg, concedida em 10 de Agosto de 2000, consubstanciada na autorização com os registos n.º 3279486, 3279585, 3279684 e 3279783.
+Deliberação n.º 1620/2003. - A firma [nome], G. m. b. H., é titular da autorização de introdução no mercado (AIM) do medicamento [nome] D3, comprimido efervescente, 1500 mg + 0,01 mg, concedida em 10 de Agosto de 2000, consubstanciada na autorização com os registos n.º 3279486, 3279585, 3279684 e 3279783.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Hermes Calcimed D3, comprimido efervescente, 1500 mg + 0,01 mg, nas apresentações recipiente para comprimidos - 20 unidades, recipiente para comprimidos - 40 unidades, recipiente para comprimidos - 60 unidades e recipientes para comprimidos - 100 unidades.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento [nome] D3, comprimido efervescente, 1500 mg + 0,01 mg, nas apresentações recipiente para comprimidos - 20 unidades, recipiente para comprimidos - 40 unidades, recipiente para comprimidos - 60 unidades e recipientes para comprimidos - 100 unidades.
 
-Assim, a pedido da sociedade Hermes Arzneimittel, G. m. b. H., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Hermes Calcimed D3, comprimido efervescente, 1500 mg + 0,01 mg, consubstanciada nos registos n.os 3279486, 3279585, 3279684 e 3279783, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade [nome], G. m. b. H., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome] D3, comprimido efervescente, 1500 mg + 0,01 mg, consubstanciada nos registos n.os [número], [número], [número] e [número], e anular os respectivos registos no INFARMED.
 
 Mais delibera o conselho de administração do INFARMED, nos termos do artigo 16.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, que a presente revogação seja publicada no Diário da República, 2.ª série.
 

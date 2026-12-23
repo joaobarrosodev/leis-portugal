@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,27 +98,27 @@ Quadro de Oficiais ADMAER
 
 Desde 15 de janeiro de 2013, Alferes, o:
 
-ALFG ADMAER 134588-F, Bruno Manuel Matos Caetano, SAF.
+ALFG ADMAER [número], [nome], SAF.
 
 Desde 30 de novembro de 2012, Alferes graduada em Tenente, a:
 
-TEN TINF 130999-E, Carla Lígia Ferreira dos Santos, CA.
+TEN TINF [número], [nome], CA.
 
 Desde 19 de janeiro de 2013, Alferes, os:
 
-ALFG ADMAER 134725-L, Fábio Miguel Martins Tavares, DFFA.
+ALFG ADMAER [número], [nome], DFFA.
 
-ALFG ADMAER 134649-A, Ricardo Miguel Oliveira Tostão, CFMTFA.
+ALFG ADMAER [número], [nome], CFMTFA.
 
 Desde 14 de dezembro de 2012, Alferes, a:
 
-ALFG ADMAER 134665-C, Catarina Patrício Botica, DFFA.
+ALFG ADMAER [número], [nome], DFFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2011.
 
 Preenchem vagas em aberto no respetivo quadro.
 
-São colocados na respetiva lista de antiguidade, pela ordem indicada, à esquerda do TEN/ADMAER 133776-K, Paulo Vítor Borges Lopes.
+São colocados na respetiva lista de antiguidade, pela ordem indicada, à esquerda do TEN/ADMAER [número], [nome].
 
 Mantêm a posição remuneratória em que se encontram.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ a) Envio através de telecópia para o n.º 217902093;
 
 b) Envio através de correio para a sede da Autoridade da Concorrência;
 
-c) Envio através de correio eletrónico para o endereço clemencia@concorrencia.pt com aposição de assinatura eletrónica avançada e validação cronológica; ou
+c) Envio através de correio eletrónico para o endereço [número] com aposição de assinatura eletrónica avançada e validação cronológica; ou
 
 d) Entrega presencial, nomeadamente em reunião com o serviço instrutor na sede da Autoridade da Concorrência.
 

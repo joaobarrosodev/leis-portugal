@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1458,7 +1460,7 @@ h) Muros de suporte (ml) - 0.04
 
 1 - As disposições do presente artigo aplicar-se-ão a todos os pedidos de licença, ou admissão de comunicação prévia, de construção de novas edificações ou de reconstrução de edificações existentes, bem como aos trabalhos no exterior das edificações;
 
-2 - É interdita a utilização de rebocos irregulares, do tipo Tirolês ou Carapinha Grossa, ainda que em pequenas superfícies na pintura ou caiação dos rebocos das paredes exteriores ou muros de vedação.
+2 - É interdita a utilização de rebocos irregulares, do tipo Tirolês ou [nome], ainda que em pequenas superfícies na pintura ou caiação dos rebocos das paredes exteriores ou muros de vedação.
 
 3 - Na pintura ou caiação dos rebocos das paredes exteriores ou muros de vedação, é apenas permitida a utilização de cores claras, sem brilho, podendo a câmara municipal recusar o emprego de uma determinada cor por não se enquadrar na envolvência.
 

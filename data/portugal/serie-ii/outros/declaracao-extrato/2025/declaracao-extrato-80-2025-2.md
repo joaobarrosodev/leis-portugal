@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -106,9 +108,9 @@ Aprova a 4.ª Correção Material da 1.ª Revisão do Plano Diretor Municipal (P
 
 Raul Miguel de Castro, na qualidade de Presidente da Câmara Municipal da Batalha, torna público que a Câmara Municipal da Batalha aprovou, por unanimidade, na reunião de 27 de janeiro de 2025, a 4.ª correção material da 1.ª Revisão do Plano Diretor Municipal (PDM) da Batalha, nos termos e para efeitos do disposto no artigo 122.º do Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT), aprovado pelo Decreto-Lei n.º 80/2015, de 14 de maio, na sua atual redação.
 
-Mais se publica, de acordo com o previsto do n.º 3 do artigo 122.º do RJIGT, que a 4.ª correção material da 1.ª Revisão do PDM da Batalha foi comunicada à Assembleia Municipal da Batalha, na reunião de 28 de fevereiro de 2025, e posteriormente à Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+Mais se publica, de acordo com o previsto do n.º 3 do artigo 122.º do RJIGT, que a 4.ª correção material da 1.ª Revisão do PDM [nome] foi comunicada à Assembleia Municipal da Batalha, na reunião de 28 de fevereiro de 2025, e posteriormente à Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
 
-A 4.ª correção material da 1.ª Revisão do PDM da Batalha incide sobre os seguintes elementos:
+A 4.ª correção material da 1.ª Revisão do PDM [nome] incide sobre os seguintes elementos:
 
 a) Correção material ao abrigo da alínea b) do n.º 1 do artigo 122.º que resulta da necessidade de corrigir o regulamento, tendo em conta as omissões e lapsos identificados nos artigos 9.º, 94.º e 99.º do regulamento do PDM em vigor:
 

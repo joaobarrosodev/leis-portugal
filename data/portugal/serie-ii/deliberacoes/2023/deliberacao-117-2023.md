@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:206696364:por
 title: Deliberação n.º 117/2023
 short_title: null
-summary: Redução de horário para 39h/semana, do Dr. Henrique Rita, assistente graduado hospitalar de medicina interna
+summary: Redução de horário para 39h/semana, do Dr. [nome], assistente graduado hospitalar de medicina interna
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 117/2023
 
-Por deliberação de 3 de novembro de 2022 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., foi autorizado ao Assistente Graduado Hospitalar, da Especialidade de Medicina Interna, Henrique José Barrelas Rita, do mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano, E. P. E., em regime de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, a redução de duas horas do seu horário semanal com efeitos a 07/11/2022 (passando para 39 horas semanais) nos termos do artigo 5.º n.º 2 alínea c) do [Decreto-Lei n.º 266-D/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430). de 31 de dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 3 de novembro de 2022 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., foi autorizado ao Assistente Graduado Hospitalar, da Especialidade de Medicina Interna, [nome], do mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano, E. P. E., em regime de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, a redução de duas horas do seu horário semanal com efeitos a 07/11/2022 (passando para 39 horas semanais) nos termos do artigo 5.º n.º 2 alínea c) do [Decreto-Lei n.º 266-D/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430). de 31 de dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 2022-11-22. - A Presidente do Conselho de Administração, Catarina Arizmendi Filipe.
 

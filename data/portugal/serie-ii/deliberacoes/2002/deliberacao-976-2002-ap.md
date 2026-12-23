@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Deliberação n.º 976/2002 - AP. - Por deliberação do conselho de administra�
 
 Celebrados contratos de trabalho a termo certo ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, arescentado ao [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo prazo de três meses, renovável por um único e igual período, se necessário, para exercerem funções de assistente administrativo, remuneração correspondente ao índice 192 da carreira de assistente administrativo, com início em 18 de Fevereiro de 2002, com os seguintes trabalhadores:
 
-Luísa Cristina Machado Figueiredo Fernandes.
+[nome].
 
-Patrícia Alexandra Monteiro Amaro Duarte.
+[nome].
 
-Sílvia Maria Andrade Pereira Loureiro.
+[nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -302,6 +304,6 @@ Serviços, atividades e licenciamento
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2014/07/135000000/1841618418.pdf)
 
-28 de junho de 2014. - A Tesoureira, Paula Cristina da Silva Barbosa.
+28 de junho de 2014. - A Tesoureira, [nome].
 
 307946914

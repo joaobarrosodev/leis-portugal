@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2191/2001
 
-Deliberação n.º 2191/2001. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, relativamente ao pedido de transferência da Farmácia Costa Cabral, sita na Rua de Costa Cabral, 1830, freguesia de Paranhos, concelho e distrito do Porto, solicitada a este Instituto em 28 de Junho de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, para a Rua de Costa Cabral, 1798, da mesma freguesia, e considerando que:
+Deliberação n.º 2191/2001. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, relativamente ao pedido de transferência da Farmácia Costa Cabral, sita na Rua de Costa Cabral, 1830, freguesia de Paranhos, concelho e distrito do Porto, solicitada a este Instituto em 28 de Junho de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, para a Rua [morada], da mesma freguesia, e considerando que:
 
 O local proposto dista, respectivamente, 414 m à farmácia mais próxima e 94 m ao centro de saúde mais próximo;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,23 +90,23 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 10676/2023](https://diariodarepublica.pt/dr/detalhe/despacho/10676-2023-222935304), de 2 de outubro, publicado no Diário da República, 2.ª série, n.º 203, de 19 de outubro de 2023, retifica-se que onde se lê:
 
-«21305, Hugo Filipe Faria Pinheiro dos Santos (no quadro)
+«[número], [nome] (no quadro)
 
-27504, Nuno Alexandre Feio Luís (no quadro)
+[número], [nome] (no quadro)
 
-22005, Tiago André da Silva e Maia (no quadro)
+[número], [nome] (no quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 1 de outubro de 2023, data a partir da qual lhes conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas, resultantes, da promoção ao posto imediato, em 31 de dezembro de 2021, do 23395 Capitão-tenente da classe de Fuzileiros Mário Jorge Simões Ferreira Vilaça e em 21 de abril de 2022, do 6800893 Capitão-tenente da classe de Fuzileiros António Manuel Noro e do 23797 Capitão-tenente da classe de Fuzileiros Rui Emanuel da Silva Filipe.»
+que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 1 de outubro de 2023, data a partir da qual lhes conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas, resultantes, da promoção ao posto imediato, em 31 de dezembro de 2021, do [número] Capitão-tenente da classe de Fuzileiros [nome] e em 21 de abril de 2022, do [número] Capitão-tenente da classe de Fuzileiros [nome] e do [número] Capitão-tenente da classe de Fuzileiros [nome].»
 
 deve ler-se:
 
-«21305, Hugo Filipe Faria Pinheiro dos Santos (no quadro)
+«[número], [nome] (no quadro)
 
-27504, Nuno Alexandre Feio Luís (no quadro)
+[número], [nome] (no quadro)
 
-22005, Tiago André da Silva e Maia (no quadro)
+[número], [nome] (no quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 1 de outubro de 2023, data a partir da qual lhes conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas, resultantes, da promoção ao posto imediato, em 31 de dezembro de 2021, do 23395 Capitão-tenente da classe de Fuzileiros Mário Jorge Simões Ferreira Vilaça, em 21 de abril de 2022, do 6800893 Capitão-tenente da classe de Fuzileiros António Manuel Noro e em 28 de dezembro de 2022, do abate ao quadro permanente, do 20104 Capitão-tenente da classe de Fuzileiros Carlos Fernando Ribeiro Ferreira.»
+que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 1 de outubro de 2023, data a partir da qual lhes conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas, resultantes, da promoção ao posto imediato, em 31 de dezembro de 2021, do [número] Capitão-tenente da classe de Fuzileiros [nome], em 21 de abril de 2022, do [número] Capitão-tenente da classe de Fuzileiros [nome] e em 28 de dezembro de 2022, do abate ao quadro permanente, do [número] Capitão-tenente da classe de Fuzileiros [nome].»
 
 16-11-2023. - O Almirante Chefe do Estado-Maior da Armada, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

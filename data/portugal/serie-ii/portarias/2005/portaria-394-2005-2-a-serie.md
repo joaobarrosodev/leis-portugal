@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,15 +102,15 @@ Quadro de oficiais PA:
 
 ALF:
 
-1SAR MARME 077589-E, José Luís Gonçalo dos Reis, BA 1.
+1SAR MARME [número], [nome], BA 1.
 
-1SAR MMA 074258-K, Joaquim Gasalho Morais Troncão, AT 1.
+1SAR MMA [número], [nome], AT 1.
 
 Contam a antiguidade desde 1 de Outubro de 2003 e os efeitos administrativos desde 2 de Dezembro de 2003.
 
 Preenchem vagas em aberto no respectivo quadro.
 
-Ficam colocados na lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN PA 057245-E, Francisco António Marreiros Bernardo.
+Ficam colocados na lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN PA [número], [nome].
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

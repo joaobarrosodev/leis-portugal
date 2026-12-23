@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 787/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 30 de Maio de 2000:
 
-Autorizada a cessação do regime de requisição da ajudante de lar e centro de dia do quadro do Centro de Segurança Social da Madeira - Maria Assunção Vieira Canha, com efeitos a partir de 1 de Junho de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Autorizada a cessação do regime de requisição da ajudante de lar e centro de dia do quadro do Centro de Segurança Social da Madeira - [nome], com efeitos a partir de 1 de Junho de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 6 de Junho de 2000. - O Vogal do Conselho Directivo, Carlos Silva Barbas.

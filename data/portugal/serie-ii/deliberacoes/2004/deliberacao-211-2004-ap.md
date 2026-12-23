@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 211/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 19 de Dezembro de 2003:
 
-Luísa Maria do Souto Monteiro, enfermeira especialista do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de trabalho de horário acrescido (quarenta e duas horas semanais), por mais um ano, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 5 de Junho de 2003.
+[nome], enfermeira especialista do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de trabalho de horário acrescido (quarenta e duas horas semanais), por mais um ano, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 5 de Junho de 2003.
 
 12 de Janeiro de 2004. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

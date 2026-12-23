@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -481,4 +483,4 @@ m) Quaisquer outras ocorrências que a mesa julgue dignas de menção.
 
 4 - A partir da publicação referida no número anterior, contar-se-á o triénio a que se refere o artigo 147.º, n.º 1, do Estatuto dos Magistrados Judiciais ([Lei n.º 21/85](https://diariodarepublica.pt/dr/detalhe/lei/21-1985-393601), de 30 de Julho).
 
-11 de Dezembro de 2003. - Pelo Juiz-Secretário, Manuel Henrique Ramos Soares.
+11 de Dezembro de 2003. - Pelo Juiz-Secretário, [nome].

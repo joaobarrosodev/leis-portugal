@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Assim pretende-se:
 
 Para efeitos do disposto nos n.os 2 e 3 do artigo 122.º, do regime jurídico citado e para efeitos de eficácia, publica-se a presente correção material, que incide na correção da Planta de Ordenamento do PDM, desdobrada em Classificação e Qualificação do Solo - Planta 1A (escala 1:25.000) e em Classificação Acústica - Planta 1B (escala 1:25.000) do plano territorial anteriormente aludido, tendo a presente correção material, sido transmitida previamente à Assembleia Municipal de Sernancelhe e posteriormente à Comissão de Coordenação e Desenvolvimento Regional do Norte.
 
-Mais torna público que nos termos do artigo 94.º e do n.º 2 do artigo 193.º, ambos do RJIGT, a quarta correção material do PDM fica disponível nos sítios eletrónicos, respetivamente do Município de Sernancelhe e do Sistema Nacional de Informação Territorial (SNIT), através da ligação eletrónica a esse portal, assim como na Divisão Técnica de Obras e Urbanismo, localizada no edifício dos Paços do Concelho, sito na rua Dr. Oliveira Serrão, Sernancelhe.
+Mais torna público que nos termos do artigo 94.º e do n.º 2 do artigo 193.º, ambos do RJIGT, a quarta correção material do PDM fica disponível nos sítios eletrónicos, respetivamente do Município de Sernancelhe e do Sistema Nacional de Informação Territorial (SNIT), através da ligação eletrónica a esse portal, assim como na Divisão Técnica de Obras e Urbanismo, localizada no edifício dos Paços do Concelho, sito na rua Dr. [nome], Sernancelhe.
 
 31 de maio de 2023. - O Vice-Presidente da Câmara Municipal, Carlos Manuel Ramos dos Santos.
 

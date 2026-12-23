@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista n.º 331/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Mahine Santana da Silva | 16/12/1983 |
-| Pablo Pereira Aragão | 20/02/1992 |
-| Giselly Pereira Aragão | 13/03/1981 |
-| Marcelo de Carvalho Pereira | 13/01/1991 |
-| Cecilia Rodrigues Verçosa Dantas | 23/05/1980 |
-| Wilson Florentino de Lana | 18/03/1980 |
-| Marina Braga Silva | 27/12/1993 |
-| Lucas Henrique Silva | 14/01/1998 |
-| Thais Dantas Cerqueira Silva | 15/08/1998 |
-| Wellington Magalhães dos Santos | 12/11/1984 |
-| Cristiane de Oliveira | 15/09/1990 |
-| Patricia Aline da Rocha | 24/05/1977 |
-| Ramon Gomes Barbosa | 03/05/1991 |
-| Emilio Crispim Ribeiro | 12/10/1985 |
-| Rozemberg Lira | 29/08/1988 |
-| Wanessa Julio Vieira Monteiro | 19/07/1990 |
-| Gislaine Cristina Gomes dos Reis Bortholo | 11/03/1989 |
-| Vitor dos Santos Calado da Silva | 04/09/1989 |
-| Daianne dos Santos Costa | 15/09/1981 |
-| Maria Cristina Ferreira Soares | 10/07/1967 |
-| Bruna Reis de Almeida | 02/09/1993 |
-| Altamiro Rocha da Silveira | 03/10/1965 |
-| Ludmila de Sousa Ramos Oliveira | 21/08/1981 |
-| Vagner Faria da Silva | 16/07/1984 |
-| Caio Marcio Alves de Souza | 24/07/1964 |
-| José Eduardo de Queiroz | 29/04/1979 |
-| Emerson Bortholo | 18/02/1990 |
-| Aldo da Silva Cordeiro | 28/11/1976 |
-| Kelly Soares da Silva | 24/01/1981 |
-| Valter Ferreira da Silva Junior | 06/02/1975 |
-| Sandra Virginia Bezerra da Silva | 14/12/1972 |
-| Diego Rodrigues Costa | 16/06/1995 |
-| Diana Romao Goncalves da Silva | 13/10/1993 |
-| Bruno Rafael da Silva e Silva | 13/01/1989 |
-| Marcos Sérgio dos Santos | 14/05/1974 |
-| Luana Ferreira Melo da Costa | 14/07/1996 |
-| Juliano Teixeira da Costa | 18/11/1989 |
-| Wanderson Silva | 19/03/1983 |
-| Nagilla Fernanda Borges Garcia | 22/09/1992 |
-| Luiz Carlos Honorato Junior | 12/08/1983 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 10 de dezembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

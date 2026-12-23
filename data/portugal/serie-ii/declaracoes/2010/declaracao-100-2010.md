@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3591409:por
 title: Declaração n.º 100/2010
 short_title: null
-summary: Concede a medalha cobreada de dador benévolo de sangue ao primeiro-sargento de infantaria (n.º 1960241) João António
-  Cazalou Picado, da Escola, desta Guarda
+summary: Concede a medalha cobreada de dador benévolo de sangue ao primeiro-sargento de infantaria (n.º [número]) [nome],
+  da Escola, desta Guarda
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por despacho de S. Ex.ª o Ministro da Administração Interna de 22FEV10.
 
-João António Cazalou Picado, 1.º Sargento de Inf.ª n.º 1960241, da Escola da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+[nome], 1.º Sargento de Inf.ª n.º 1960241, da Escola da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
 Comando-Geral da Guarda em Lisboa, Carmo, 07 de Abril de 2010. - O Director de Justiça e Disciplina, em substituição, José Fernando Magalhães Gasparm Ten. Cor. Inf.ª
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -508,7 +510,7 @@ d) Na Rua de Camões, a circulação é exclusivamente permitida no sentido desc
 
 e) Na Rua Professor Doutor Flávio Pinto Resende apenas é permitido a circulação automóvel no sentido ascendente e proibida a pesados de mercadorias, exceto cargas e descargas;
 
-f) Na Calçada do Bento, desde a rua Professor Doutor Flávio Pinto Resende até ao entroncamento com a Travessa da Ribeira, apenas é permitida a circulação automóvel no sentido ascendente e proibida a pesados de mercadorias, exceto cargas e descargas;
+f) Na Calçada do Bento, desde a rua Professor Doutor [nome] até ao entroncamento com a Travessa da Ribeira, apenas é permitida a circulação automóvel no sentido ascendente e proibida a pesados de mercadorias, exceto cargas e descargas;
 
 g) Na Travessa da Ribeira o trânsito apenas é permitido no sentido descendente e proibido a pesados de mercadorias, exceto cargas e descargas;
 
@@ -516,9 +518,9 @@ h) Na Travessa de Camões, o trânsito apenas é permitido no sentido descendent
 
 i) Na Rua Coronel Numa Pompílio, o trânsito é permitido nos dois sentidos, a partir do entroncamento com a Rua de Camões. Nesta via, entre o entroncamento com a Travessa da Ribeira e a Rua de Camões, o trânsito apenas é permitido neste sentido, ou seja, no mesmo que é autorizado na Rua Professor Doutor Flávio Pinto Resende;
 
-j) Na Rua Conselheiro Martins de Carvalho o trânsito é permitido nos dois sentidos, apenas no troço compreendido entre o entroncamento com a Rua de Santa Bárbara até ao entroncamento com a rua Capitão Salgueiro Maia. A partir deste entroncamento, apenas é permitido o trânsito no sentido descendente;
+j) Na Rua Conselheiro Martins de Carvalho o trânsito é permitido nos dois sentidos, apenas no troço compreendido entre o entroncamento com a Rua de Santa Bárbara até ao entroncamento com a rua Capitão [nome]. A partir deste entroncamento, apenas é permitido o trânsito no sentido descendente;
 
-k) Na Rua Capitão Salgueiro Maia, o trânsito processa-se nos dois sentidos entre a Rotunda da Lomba e o triângulo existente no entroncamento da Rua Conselheiro Martins de Carvalho (parte inferior), junto ao “Café Rabelo”. Nesta Rua, é proibido o trânsito no sentido descendente no troço compreendido entre o entroncamento com a Rua Conselheiro Martins de Carvalho (parte superior) e o triângulo existente no entroncamento desta com a rua Capitão Salgueiro Maia, junto ao “Café Rabelo”;
+k) Na Rua Capitão Salgueiro Maia, o trânsito processa-se nos dois sentidos entre a Rotunda da Lomba e o triângulo existente no entroncamento da Rua Conselheiro Martins de Carvalho (parte inferior), junto ao “[nome]”. Nesta Rua, é proibido o trânsito no sentido descendente no troço compreendido entre o entroncamento com a Rua Conselheiro Martins de Carvalho (parte superior) e o triângulo existente no entroncamento desta com a rua Capitão [nome], junto ao “[nome]”;
 
 l) Na Alameda da República, o trânsito é permitido nos dois sentidos, mas apenas a veículos ligeiros e proibido a pesados incluindo de passageiros;
 
@@ -534,13 +536,13 @@ n) Na Rua da Misericórdia o trânsito só é permitido no sentido descendente, 
 
 a) Local equivalente a dois lugares de estacionamento, do lado esquerdo da faixa de rodagem, em frente à Residencial Varanda de Cinfães, na rua General Humberto Delgado;
 
-b) Local equivalente a três lugares de estacionamento, do lado esquerdo da faixa de rodagem, em frente à Farmácia Correia, um para cargas e descargas e dois lugares para utentes da farmácia;
+b) Local equivalente a três lugares de estacionamento, do lado esquerdo da faixa de rodagem, em frente à [nome], um para cargas e descargas e dois lugares para utentes da farmácia;
 
-c) Local equivalente a um lugar de cargas e descargas apenas para pesados, do lado esquerdo da faixa de rodagem, da rua Professor Doutor Flávio Pinto Resende, no espaço destinado para tal, antes das escadas de acesso ao Jardim Serpa Pinto;
+c) Local equivalente a um lugar de cargas e descargas apenas para pesados, do lado esquerdo da faixa de rodagem, da rua Professor Doutor [nome], no espaço destinado para tal, antes das escadas de acesso ao Jardim [nome];
 
 d) Local equivalente a um lugar de estacionamento, do lado direito da faixa de rodagem, no final da rua de Camões no sentido descendente;
 
-e) Local equivalente a um lugar de estacionamento, na rua Major Monteiro Leite, em frente às instalações sanitárias Municipais.
+e) Local equivalente a um lugar de estacionamento, na rua Major [nome], em frente às instalações sanitárias Municipais.
 
 ###### Artigo 3.º — Parques públicos de estacionamento de veículos ligeiros
 
@@ -588,9 +590,9 @@ d) Para os funcionários do Palácio da Justiça, o espaço lateral e posterior 
 
 e) Para o pessoal docente e não docente da Escola E.B. 2, 3 de Cinfães, o espaço em frente ao portão de entrada principal deste estabelecimento de ensino;
 
-f) Na rua Xanana Gusmão, os lugares de estacionamento existentes em frente ao Edifício da Junta de Freguesia e da Segurança Social, os quais são reservados a estas instituições;
+f) Na rua [nome], os lugares de estacionamento existentes em frente ao Edifício da Junta de Freguesia e da Segurança Social, os quais são reservados a estas instituições;
 
-g) Os locais de estacionamento existentes da Rua Sá Carneiro, os quais se destinam aos veículos do pessoal docente, não docente e alunos da Escola Secundária Professor Doutor Flávio Pinto Resende;
+g) Os locais de estacionamento existentes da Rua Sá Carneiro, os quais se destinam aos veículos do pessoal docente, não docente e alunos da Escola Secundária Professor Doutor Flávio Pinto [nome];
 
 h) Os locais devidamente assinalados e destinados ao estacionamento dos veículos de ensino da condução, sitos em frente ao Edifício Multifuncional Quintela, em Quintela, Cinfães;
 
@@ -626,7 +628,7 @@ h) Rua Dr. José Fernando Vasconcelos;
 
 i) Rua Armando Costa;
 
-j) Caminho Municipal n.º 1016;
+j) Caminho [morada];
 
 k) Rua da Misericórdia;
 
@@ -692,13 +694,13 @@ Não é permitido o estacionamento de veículos de tração animal nas ruas da V
 
 1 - Como locais destinados à paragem de veículos pesados de passageiros, são definidos, exclusivamente, os seguintes:
 
-a) Rua Professor Doutor Flávio Pinto Resende, a seguir à passagem do Largo da Fonte dos Amores para o Jardim Serpa Pinto e vice-versa, no local assinalado;
+a) Rua Professor Doutor Flávio Pinto Resende, a seguir à passagem do Largo da Fonte dos Amores para o Jardim [nome] e vice-versa, no local assinalado;
 
 b) Em frente ao Edifício dos Paços do Concelho, no sentido ascendente e no local assinalado;
 
 c) No arruamento paralelo à EN 222, no lugar de Quintela, com início no entroncamento com o acesso ao Lugar de Bouças;
 
-d) Na Rua Sá Carneiro, junto à Escola Secundária Professor Doutor Flávio Pinto Resende, no local assinalado;
+d) Na Rua Sá Carneiro, junto à Escola Secundária Professor Doutor Flávio Pinto [nome], no local assinalado;
 
 e) Na Rua de acesso ao Parque de Estacionamento das Mimosas, junto à Escola E. B. 2, 3 de Cinfães, no local assinalado;
 
@@ -734,7 +736,7 @@ l) Um lugar na Rua Clube Desportivo de Cinfães, em frente ao Estádio Municipal
 
 m) Um lugar de estacionamento no parque de estacionamento existente no Centro de Saúde de Cinfães;
 
-n) Dois lugares de estacionamento no parque de estacionamento existente na Rua Dr. Francisco Sá Carneiro, junto à Escola Secundária Professor Doutor Flávio Pinto Resende, um em frente à entrada desta escola e outro junto às Piscinas Municipais cobertas;
+n) Dois lugares de estacionamento no parque de estacionamento existente na Rua Dr. Francisco Sá Carneiro, junto à Escola Secundária Professor Doutor Flávio Pinto [nome], um em frente à entrada desta escola e outro junto às Piscinas Municipais cobertas;
 
 o) Um na Rua de Paúves;
 
@@ -800,7 +802,7 @@ Na Rua da Portela apenas é permitido o trânsito no sentido ascendente à volta
 
 a) O Parque do Largo da Feira do Couto, exceto nos dias de feira;
 
-b) O Parque na Estrada Municipal n.º 556 para Moimenta, junto da Escola E.B. 2, 3 de Souselo;
+b) O Parque na Estrada [morada] para Moimenta, junto da Escola E.B. 2, 3 de Souselo;
 
 c) Outras, desde que devidamente sinalizadas para o efeito.
 

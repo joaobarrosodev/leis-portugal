@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 740-EI/2012
 
-A Igreja de Nossa Senhora da Soledade, primeira matriz de Olhão, é um testemunho do despontar económico e urbanístico desta comunidade piscatória na primeira metade do século XVII. Obra barroca relativamente simples, inclui no entanto elementos de alguma monumentalidade cenográfica, sendo demonstrativa de uma certa riqueza artística de âmbito regional. Merecem destaque, neste âmbito, a cúpula oitavada da capela-mor ou o retábulo-mor setecentista encomendado ao mais prestigiado entalhador algarvio no período rococó, o artista farense Manuel Francisco Xavier.
+A Igreja de Nossa Senhora da Soledade, primeira matriz de Olhão, é um testemunho do despontar económico e urbanístico desta comunidade piscatória na primeira metade do século XVII. Obra barroca relativamente simples, inclui no entanto elementos de alguma monumentalidade cenográfica, sendo demonstrativa de uma certa riqueza artística de âmbito regional. Merecem destaque, neste âmbito, a cúpula oitavada da capela-mor ou o retábulo-mor setecentista encomendado ao mais prestigiado entalhador algarvio no período rococó, o artista farense [nome].
 
 A pequena Igreja de Nossa Senhora da Soledade mantém-se como um dos imóveis mais emblemáticos da cidade, não apenas pela componente de memória que encerra, mas também pela sua localização privilegiada, nas traseiras do Compromisso Marítimo e no mesmo conjunto urbano da atual Igreja Matriz.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 654/2006. - Por despachos do director da Faculdade, proferido
 
 De 4 de Maio de 2006:
 
-Doutor Carlos Manuel Gomes Reguenga, professor auxiliar - concedida equiparação a bolseiro fora do País no período de 3 a 8 de Julho de 2006.
+Doutor [nome], professor auxiliar - concedida equiparação a bolseiro fora do País no período de 3 a 8 de Julho de 2006.
 
 De 5 de Maio de 2006:
 
-Doutor João Manuel de Morais Taborda Barreto, professor associado - concedida equiparação a bolseiro fora do País no período de 20 a 26 de Maio de 2006.
+Doutor [nome], professor associado - concedida equiparação a bolseiro fora do País no período de 20 a 26 de Maio de 2006.
 
 De 8 de Maio de 2006:
 
-Doutor Cassiano Pena de Abreu e Lima, professor catedrático - concedida equiparação a bolseiro fora do País nos períodos de 17 a 20 de Junho e de 2 a 6 de Setembro de 2006.
+Doutor [nome], professor catedrático - concedida equiparação a bolseiro fora do País nos períodos de 17 a 20 de Junho e de 2 a 6 de Setembro de 2006.
 
 9 de Maio de 2006. - O Secretário, Manuel Sobral Torres.

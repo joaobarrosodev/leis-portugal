@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,27 +88,27 @@ Deliberação n.º 455/2001 - AP. - Por deliberação do conselho de administra�
 
 Promovidas, precedendo de concurso, ao lugar de assessor superior (ramo do laboratório), da carreira de técnica superior de saúde, do quadro de pessoal deste Centro, ficando exoneradas do lugar anterior à data de aceitação do novo lugar:
 
-Maria da Conceição Rocha Pereira Ramos Sabença.
+[nome].
 
-Maria Cristina Queirós de Miranda Cabral Pinto Lisboa.
+[nome].
 
-Maria Helena Costa Peixoto.
+[nome].
 
-Maria Madalena da Mota Branquinho Crespo.
+[nome].
 
 Promovida, precedendo concurso, no lugar de técnica principal de anatomia patológica, citológica e tanatológica, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal deste Centro ficando exonerada do lugar anterior à data de aceitação do novo lugar:
 
-Ana Paula Marques da Silva Ambrósio.
+[nome].
 
 Nomeados provisoriamente, precedendo de concurso, no lugar de técnico de análises clínicas e saúde pública de 2.ª classe, da carreira técnica de diagnóstico e terapêutica, do quadro de pessoal deste Centro:
 
-Daniela Sofia da Costa Esteves.
+[nome].
 
-Leandro Miguel Alves Moreira.
+[nome].
 
-Sandra Cristina Dias de Resende Almeida Osório.
+[nome].
 
-Sónia Isabel Barros Vieira.
+[nome].
 
 (Isenta de declaração de conformidade do Tribunal de Contas.)
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,11 +156,11 @@ O presente regulamento é elaborado ao abrigo e nos termos dos artigos 112.º, n
 
 a) Auditório Municipal de Gaia;
 
-b) Cine Teatro Eduardo Brazão;
+b) [nome];
 
-c) Casa Museu Teixeira Lopes/Galerias Diogo de Macedo;
+c) Casa Museu Teixeira Lopes/Galerias [nome];
 
-d) Solar Condes de Resende;
+d) Solar [nome];
 
 e) Biblioteca Municipal;
 
@@ -186,7 +188,7 @@ c) A autorização da cedência e utilização dos equipamentos culturais a terc
 
 1 - A utilização dos equipamentos e espaços culturais está condicionada pelos objetivos determinados pela autarquia e pela observância e aplicação dos meios, fatores e regras exigidas pela boa conservação dos equipamentos e espaços, pela imagem pública do serviço autárquico e pelas normas públicas de civismo.
 
-2 - Para além das suas atividades regulares e, ou, programadas, nos espaços dos equipamentos culturais cuja utilização para o efeito seja autorizada pela Câmara Municipal, podem decorrer colóquios, seminários, conferências, congressos, reuniões, formações, exposições, de índole cultural, ou outra, bem como, particularmente no Auditório Municipal e no Cine Teatro Eduardo Brazão, a apresentação de quaisquer outros eventos nos vários domínios da arte do espetáculo (dança, música, teatro e cinema).
+2 - Para além das suas atividades regulares e, ou, programadas, nos espaços dos equipamentos culturais cuja utilização para o efeito seja autorizada pela Câmara Municipal, podem decorrer colóquios, seminários, conferências, congressos, reuniões, formações, exposições, de índole cultural, ou outra, bem como, particularmente no Auditório Municipal e no [nome], a apresentação de quaisquer outros eventos nos vários domínios da arte do espetáculo (dança, música, teatro e cinema).
 
 3 - Sem prejuízo das atividades referidas no número anterior os espaços dos equipamentos culturais podem ainda ser utilizados mediante autorização expressa da Câmara Municipal, a requerimento dos interessados, em iniciativas e eventos de natureza social, académica, científica, comercial, empresarial, turística, ou outra, nas condições previstas no presente regulamento, desde que os mesmos sejam compatíveis com o prestígio histórico e cultural e, ou, a dignidade do espaço ou equipamento em causa e contribuam para a respetiva valorização e promoção.
 

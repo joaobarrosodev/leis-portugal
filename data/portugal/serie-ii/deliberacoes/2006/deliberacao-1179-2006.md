@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação de 6 de Julho de 2006 do conselho de administração do Hospital Amato Lusitano - Castelo Branco:
 
-Foi nomeada directora do serviço de pediatria, em regime de comissão de serviço, por três anos, a Dr.ª Almerinda Forte Alves da Silva, chefe de serviço de pediatria, com efeitos a partir de 10 de Julho de 2006, nos termos do n.º 2 do artigo 20.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto.
+Foi nomeada directora do serviço de pediatria, em regime de comissão de serviço, por três anos, a Dr.ª [nome], chefe de serviço de pediatria, com efeitos a partir de 10 de Julho de 2006, nos termos do n.º 2 do artigo 20.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto.
 
-Cessou a comissão de serviço da Dr.ª Maria dos Anjos Carmona Marques, chefe de serviço de pediatria e foi nomeada, em comissão de serviço, por três anos, com efeitos a partir de 7 de Setembro de 2003, directora de serviço de pediatria, em 9 de Julho de 2006, por motivo de aposentação.
+Cessou a comissão de serviço da Dr.ª [nome], chefe de serviço de pediatria e foi nomeada, em comissão de serviço, por três anos, com efeitos a partir de 7 de Setembro de 2003, directora de serviço de pediatria, em 9 de Julho de 2006, por motivo de aposentação.
 
 16 de Agosto de 2006. - A Vogal Executiva do Conselho de Administração, Maria do Céu Madeira.

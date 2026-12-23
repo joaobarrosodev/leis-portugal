@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -246,7 +248,7 @@ O presente Regulamento entram em vigor no dia seguinte ao da sua publicação no
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/01/015000000/0047700480.pdf)
 
-E eu, Paula Cristina Pinheiro Vasconcelos Mateus, Chefe da Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
+E eu, [nome], Chefe da Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
 
 6 de janeiro de 2023. - O Presidente da Câmara, José Manuel Vaz Carpinteira.
 

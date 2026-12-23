@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 313/2001. - Por deliberação do Conselho Superior do Ministério Público de 17 de Janeiro de 2001, foi renovada, por mais três anos, com efeitos a partir de 20 de Janeiro do corrente ano, a comissão de serviço que vem exercendo o seguinte magistrado:
 
-Licenciado Vítor Manuel de Matos Franco, procurador-geral-adjunto, a exercer funções de inspector do Ministério Público. (Isento de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], procurador-geral-adjunto, a exercer funções de inspector do Ministério Público. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 29 de Janeiro de 2001. - O Secretário, José Luís Lopes da Mota.

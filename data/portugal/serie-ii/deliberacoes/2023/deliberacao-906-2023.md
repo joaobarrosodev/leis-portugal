@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 906/2023
 
-Delegação de competências da comissão executiva da Entidade Regional de Turismo da Região de Lisboa (ERT-RL) na respetiva presidente, Carla Cristina Hipólito de Sá Salsinha - Mandato 2023-2028
+Delegação de competências da comissão executiva da Entidade Regional de Turismo da Região de Lisboa (ERT-RL) na respetiva presidente, [nome] - Mandato 2023-2028
 
 Considerando que o Código do Procedimento Administrativo prevê, nos artigos 44.º e seguintes, a possibilidade de delegação de poderes de algumas das competências cometidas aos órgãos colegiais (Comissão Executiva), no respetivo Presidente;
 

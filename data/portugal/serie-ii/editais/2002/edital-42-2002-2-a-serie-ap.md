@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Edital n.º 42/2002 (2.ª série) - AP
 
-Edital n.º 42/2002 (2.ª série) - AP. - António Manuel de Melo Medeiros, vereador com competências delegadas pelo presidente da Câmara Municipal de Ponta Delgada, torna público que, de acordo com as deliberações tomadas pela Câmara Municipal e Assembleia Municipal em, respectivamente, 12 de Novembro e 29 de Novembro de 2001, foi actualizada em 3% a Tabela de Taxas e Licenças do Município para vigorar no ano de 2002, nos termos do artigo 7.º do seu Regulamento, com excepção das taxas relativas a estacionamento de viaturas e do Mercado Agrícola da Graça.
+Edital n.º 42/2002 (2.ª série) - AP. - António Manuel de Melo Medeiros, vereador com competências delegadas pelo presidente da Câmara Municipal de Ponta Delgada, torna público que, de acordo com as deliberações tomadas pela Câmara Municipal e Assembleia Municipal em, respectivamente, 12 de Novembro e 29 de Novembro de 2001, foi actualizada em 3% a Tabela de Taxas e Licenças do Município para vigorar no ano de 2002, nos termos do artigo 7.º do seu Regulamento, com excepção das taxas relativas a estacionamento de viaturas e do Mercado Agrícola [nome].
 
 14 de Dezembro de 2001 - Por delegação do Presidente da Câmara, o Vereador, António Manuel de Melo Medeiros.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1147001795:por
 title: Regulamento n.º 908/2026
 short_title: null
-summary: Altera o Regulamento de Atribuição do Prémio Bento de Jesus Caraça.
+summary: Altera o Regulamento de Atribuição do Prémio [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ validation:
 
 # Regulamento n.º 908/2026
 
-Inácio José Ludovico Esperança, Presidente da Câmara Municipal de Vila Viçosa, faz público que a Assembleia Municipal de Vila Viçosa, em Sessão Ordinária realizada em 26 de junho de 2026, deliberou aprovar a alteração ao Regulamento de Atribuição do Prémio Bento de Jesus Caraça, cuja Proposta foi aprovada pela Câmara Municipal em reunião realizada em 22 de abril de 2026, a qual foi previamente sujeita a Consulta Pública na sequência da publicação do [Aviso n.º 4084/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/4084-2026-1058500604), na Parte H, da 2.ª série do Diário da República, n.º 38, de 24 de fevereiro de 2026 e Edital n.º 8/2026, de 13 de fevereiro, nos termos dos artigos 100.º e 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
+Inácio José Ludovico Esperança, Presidente da Câmara Municipal de Vila Viçosa, faz público que a Assembleia Municipal de Vila Viçosa, em Sessão Ordinária realizada em 26 de junho de 2026, deliberou aprovar a alteração ao Regulamento de Atribuição do Prémio [nome], cuja Proposta foi aprovada pela Câmara Municipal em reunião realizada em 22 de abril de 2026, a qual foi previamente sujeita a Consulta Pública na sequência da publicação do [Aviso n.º 4084/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/4084-2026-1058500604), na Parte H, da 2.ª série do Diário da República, n.º 38, de 24 de fevereiro de 2026 e Edital n.º 8/2026, de 13 de fevereiro, nos termos dos artigos 100.º e 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
 
 Nota Justificativa
 
-A presente alteração ao Regulamento para Atribuição do Prémio Bento de Jesus Caraça visa reforçar a objetividade, a equidade e a transparência do processo de seleção dos candidatos ao prémio, assegurando uma avaliação comparável e uniforme do mérito académico dos alunos.
+A presente alteração ao Regulamento para Atribuição do Prémio [nome] visa reforçar a objetividade, a equidade e a transparência do processo de seleção dos candidatos ao prémio, assegurando uma avaliação comparável e uniforme do mérito académico dos alunos.
 
 A introdução do novo artigo VI, que condiciona a candidatura à realização do exame nacional de Matemática A, na primeira fase de exames, como aluno interno ou externo fundamenta-se na necessidade de garantir que todos os candidatos sejam avaliados com base num instrumento externo, normalizado e de âmbito nacional, permitindo uma comparação justa e rigorosa dos resultados obtidos.
 
 Esta exigência encontra ainda coerência com os critérios de apreciação previstos no regulamento, que valorizam de forma expressiva a classificação obtida no exame nacional de Matemática A, assegurando que todos os candidatos considerados tenham efetivamente realizado essa prova em condições idênticas.
 
-A alteração agora proposta contribui, assim, para a valorização do mérito académico, para a credibilidade do prémio e para o alinhamento do regulamento com os princípios da igualdade de oportunidades e da transparência administrativa, sem prejuízo dos objetivos pedagógicos e institucionais subjacentes à criação do Prémio Bento de Jesus Caraça.
+A alteração agora proposta contribui, assim, para a valorização do mérito académico, para a credibilidade do prémio e para o alinhamento do regulamento com os princípios da igualdade de oportunidades e da transparência administrativa, sem prejuízo dos objetivos pedagógicos e institucionais subjacentes à criação do Prémio [nome].
 
-Alteração ao Regulamento de Atribuição do Prémio Bento de Jesus Caraça
+Alteração ao Regulamento de Atribuição do Prémio [nome]
 
 V
 
@@ -116,7 +118,7 @@ O Júri será composto por:
 
 VI (novo)
 
-A candidatura do aluno ao prémio Bento de Jesus Caraça fica condicionada à realização do exame nacional de Matemática A, como aluno interno ou externo, na primeira fase de exames.
+A candidatura do aluno ao prémio [nome] fica condicionada à realização do exame nacional de Matemática A, como aluno interno ou externo, na primeira fase de exames.
 
 VII (anterior VI)
 

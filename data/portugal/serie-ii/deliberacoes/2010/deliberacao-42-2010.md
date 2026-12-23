@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Empreitada: "Construção da JI da Escola do Vale Grande, na Pontinha"
 
 Transcreve-se a deliberação da Câmara Municipal de Odivelas que consta da minuta da Acta da 1.ª Reunião Ordinária:
 
-"Deliberado, por unanimidade, de acordo com o proposto na informação n.º interno/2009/12856, de 09-10-2009, com despachos do Senhor Vereador Sérgio Paiva e da Senhora Presidente, relativamente à Construção do JI da Escola do Vale Grande, na Pontinha o seguinte:
+"Deliberado, por unanimidade, de acordo com o proposto na informação n.º interno/2009/12856, de 09-10-2009, com despachos do Senhor [nome] e da Senhora Presidente, relativamente à Construção do JI da Escola do Vale Grande, na Pontinha o seguinte:
 
 1 - Aprovação do Projecto de Execução,
 
@@ -106,27 +108,27 @@ ECOCIAF, Lda.
 
 SOENVIL, Lda.
 
-J. Lima Gomes, Lda.
+[nome], Lda.
 
 3 - Aprovar a constituição do Júri, nos termos do artigo 67.º do CCP:
 
-Engenheiro Luís Jorge, Director de Departamento, Presidente;
+Engenheiro [nome], Director de Departamento, Presidente;
 
-Engenheiro António Lopes, Chefe Divisão, que substituirá o Presidente nas suas faltas ou impedimentos;
+Engenheiro [nome], Chefe Divisão, que substituirá o Presidente nas suas faltas ou impedimentos;
 
-Arq. Orlando Silva, Chefe Divisão;
+Arq. [nome], Chefe Divisão;
 
-Dr.ª Rosa Patrão, Técnica Superior;
+Dr.ª [nome], Técnica Superior;
 
-Dr.ª Andreia Mendes, Técnica Superior;
+Dr.ª [nome], Técnica Superior;
 
-Engenheira Isabel Tavares, Técnica Superior;
+Engenheira [nome], Técnica Superior;
 
-Vanda Valério, Assistente Técnica;
+[nome], Assistente Técnica;
 
-Engenheira Sofia Magalhães, Técnica Superior, como membro suplente;
+Engenheira [nome], Técnica Superior, como membro suplente;
 
-Teresa Alves, Assistente Técnica, como membro suplente;
+[nome], Assistente Técnica, como membro suplente;
 
 4 - Delegar nos termos do n.º 2 do art. 69 do CCP, a competência para responder a reclamações ou dúvidas sobre as peças patenteadas no concurso e pronunciar-se sobre os erros e omissões identificados pelos interessados, conforme disposto no ponto 4 do Convite, a fls. 1575.".
 

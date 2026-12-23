@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Considerando o disposto nos artigos 35.º a 41.º do Código de Procedimento Adm
 
 1 - Proceder à delegação de competências nos membros do Conselho Directivo mediante atribuição de pelouros, com possibilidade de subdelegação, com referência às unidades orgânicas do IHRU, I. P., e às competências das mesmas definidas na Portaria n.º 662-M /2007, de 31 de maio, nos seguintes termos:
 
-1.1 - Presidente do Conselho Diretivo, arquiteto Vítor Manuel Roque Martins dos Reis:
+1.1 - Presidente do Conselho Diretivo, arquiteto [nome]:
 
 a) Direção de Arrendamento e Gestão do Património, exceto quanto à componente de gestão de obras e de solos;
 
@@ -113,7 +115,7 @@ d) Departamento de Gestão do Património, Arrendamento e Obras, unidade de segu
 
 e) Gabinete de Sistemas de Informação;
 
-1.2 - Vogal do Conselho Diretivo, licenciada Marta Rebelo de Andrade de Pimentel Santos d'Arruda Moreira:
+1.2 - Vogal do Conselho Diretivo, licenciada [nome]:
 
 a) Direção de Administração e Recursos Humanos, exceto na componente de conservação e manutenção das instalações;
 
@@ -121,7 +123,7 @@ b) Direção de Gestão Financeira;
 
 c) Gabinete de Estratégia, Planeamento e Assessoria.
 
-1.3 - Vogal do Conselho Diretivo, arquiteto Luis Maria Vieira Pereira Roxo Gonçalves:
+1.3 - Vogal do Conselho Diretivo, arquiteto [nome]:
 
 a) Direção de Habitação e Reabilitação Urbana;
 

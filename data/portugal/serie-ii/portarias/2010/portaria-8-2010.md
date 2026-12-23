@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2260027:por
 title: Portaria n.º 8/2010
 short_title: null
-summary: Promoção ao posto de cabo de João Filipe Pereira de Jesus Ferreira da GNR
+summary: Promoção ao posto de cabo de [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 8/2010
 
-Manda o Governo, pelo Ministro da Administração Interna, ao abrigo da alínea a) do artigo 270.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, promover por distinção ao posto de cabo, em conformidade com o previsto no artigo 113.º, n.os 1 e 3, alínea a) do mesmo Estatuto, o guarda de infantaria (2000329) João Filipe Pereira de Jesus Ferreira (do quadro da Guarda Nacional Republicana), a contar de 16 de Janeiro de 2006, de acordo com a alínea d) do n.º 1 do artigo 125.º do EMGNR, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto.
+Manda o Governo, pelo Ministro da Administração Interna, ao abrigo da alínea a) do artigo 270.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, promover por distinção ao posto de cabo, em conformidade com o previsto no artigo 113.º, n.os 1 e 3, alínea a) do mesmo Estatuto, o guarda de infantaria ([número]) [nome] (do quadro da Guarda Nacional Republicana), a contar de 16 de Janeiro de 2006, de acordo com a alínea d) do n.º 1 do artigo 125.º do EMGNR, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto.
 
-Os factos que estiveram na origem da presente promoção ocorreram na sequência de uma intervenção policial (busca a residência) que teve como consequência a realização, por parte de um dos suspeitos, de um disparo com uma arma de fogo (caçadeira), o qual atingiu na face o guarda Ferreira, provocando-lhe uma incapacidade permanente parcial de 54 %.
+Os factos que estiveram na origem da presente promoção ocorreram na sequência de uma intervenção policial (busca a residência) que teve como consequência a realização, por parte de um dos suspeitos, de um disparo com uma arma de fogo (caçadeira), o qual atingiu na face o guarda [nome], provocando-lhe uma incapacidade permanente parcial de 54 %.
 
 Não obstante os graves ferimentos de que foi vítima, manteve a coragem, a serenidade e o sangue-frio, tendo cooperado nas medidas de segurança no local, para não pôr em risco os restantes camaradas no imediato, revelando valentia, abnegação, disciplina e elevado espírito de missão.
 

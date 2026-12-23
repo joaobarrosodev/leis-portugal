@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1691/2005. - Por deliberação de 16 de Novembro de 2005 do conselho de administração:
 
-Fernanda Cremilde Sousa Pinto, Luís Manuel Pombeiro Barriga Negra, Maria Albertina Almeida Pereira Canastra, Maria Fernanda Vale Ferreira e Maria Isabel Carmo Feliciano, enfermeiros-chefes - prorrogado, por mais seis meses, a partir de 6 de Novembro de 2005, o regime do horário acrescido.
+[nome], [nome], [nome], [nome], enfermeiros-chefes - prorrogado, por mais seis meses, a partir de 6 de Novembro de 2005, o regime do horário acrescido.
 
-Ana Luísa Magalhães Guedes, enfermeira graduada - prorrogado, por mais seis meses, a partir de 12 de Novembro de 2005, o regime do horário acrescido.
+[nome], enfermeira graduada - prorrogado, por mais seis meses, a partir de 12 de Novembro de 2005, o regime do horário acrescido.
 
-Ângela Carla Silva Nogueira Pontes, enfermeira especialista - prorrogado, por mais seis meses, a partir de 17 de Novembro de 2005, o regime do horário acrescido.
+[nome], enfermeira especialista - prorrogado, por mais seis meses, a partir de 17 de Novembro de 2005, o regime do horário acrescido.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

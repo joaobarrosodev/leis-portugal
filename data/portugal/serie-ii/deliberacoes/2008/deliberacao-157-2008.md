@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2154424:por
 title: Deliberação n.º 157/2008
 short_title: null
-summary: Delega competências no licenciado Luís Filipe Paulo Brandão no âmbito das atribuições que incumbem à Assessoria Jurídica
-  e de Auditoria que dirige
+summary: Delega competências no licenciado [nome] no âmbito das atribuições que incumbem à Assessoria Jurídica e de Auditoria
+  que dirige
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Delegação de competências do conselho directivo do Instituto do Emprego e Formação Profissional, I. P., no director da Assessoria Jurídica e de Auditoria
 
-O Conselho Directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, I. P., e do estabelecido no n.º 1 e n.º 2 do artigo 35.º do Código do Procedimento Administrativo e sem prejuízo do direito de avocação, delibera delegar competências no licenciado Luís Filipe Paulo Brandão para, no âmbito das atribuições que incumbem à Assessoria Jurídica e de Auditoria que dirige:
+O Conselho Directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, I. P., e do estabelecido no n.º 1 e n.º 2 do artigo 35.º do Código do Procedimento Administrativo e sem prejuízo do direito de avocação, delibera delegar competências no licenciado [nome] para, no âmbito das atribuições que incumbem à Assessoria Jurídica e de Auditoria que dirige:
 
 a) Aceitar e assinar citações e notificações dirigidas ao Conselho Directivo, seus membros ou órgãos estatutários, por quaisquer tribunais ou entidades, relativamente a processos em que o IEFP, I. P., seja parte interessada;
 

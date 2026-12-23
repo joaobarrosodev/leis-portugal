@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os devidos efeitos informa-se da rectificação ao aviso mencionado em epí
 
 Assim onde se lê:
 
-"...por meu despacho de 15 de Dezembro de 2008, foram nomeados como Jardineiros Principais, José Manuel Tarrinha Martins e Maria Helena dos Santos Aleixo, na sequência do concurso em epígrafe..."
+"...por meu despacho de 15 de Dezembro de 2008, foram nomeados como Jardineiros Principais, [nome], na sequência do concurso em epígrafe..."
 
 dever-se-á ler:
 
-"por despacho do Senhor Presidente de 30 de Dezembro de 2008, foram nomeados como Jardineiros Principais, José Manuel Tarrinha Martins e Maria Helena dos Santos Aleixo, por urgente conveniência de serviço a partir de 31 de Dezembro de 2008, na sequência do concurso em epígrafe..."
+"por despacho do Senhor Presidente de 30 de Dezembro de 2008, foram nomeados como Jardineiros Principais, [nome], por urgente conveniência de serviço a partir de 31 de Dezembro de 2008, na sequência do concurso em epígrafe..."
 
 14 de Janeiro de 2009. - Por delegação de competências do Presidente da Câmara, o Vereador do Departamento de Recursos Humanos, António Pereira.
 

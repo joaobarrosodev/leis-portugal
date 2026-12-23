@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 719/2007
 
-Por deliberações do presidente do conselho de administração da Administração Regional de Saúde do Norte de 25 de Janeiro de 2007 e do conselho directivo da Administração Regional de Saúde do Centro, I. P., de 1 de Março de 2007, foi a Marlene Cristina Guedes Madeira, enfermeira graduada do quadro de pessoal da ARS do Norte, Sub-Região de Saúde de Vila Real, Centro de Saúde de Santa Marta de Penaguião, autorizada a permuta com João Paulo da Silva Barreira, enfermeiro graduado do quadro de pessoal do Hospital Distrital de Lamego.
+Por deliberações do presidente do conselho de administração da Administração Regional de Saúde do Norte de 25 de Janeiro de 2007 e do conselho directivo da Administração Regional de Saúde do Centro, I. P., de 1 de Março de 2007, foi a [nome], enfermeira graduada do quadro de pessoal da ARS do Norte, Sub-Região de Saúde de Vila Real, Centro de Saúde de Santa Marta de Penaguião, autorizada a permuta com [nome], enfermeiro graduado do quadro de pessoal do Hospital Distrital de Lamego.
 
 2 de Abril de 2007. - O Coordenador, José Maria Paixão Afonso Andrade.

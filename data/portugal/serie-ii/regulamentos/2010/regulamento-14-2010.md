@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Nos termos da alínea s) do n.º 1 do artigo 37.º, dos Estatutos da Universidade Aberta publicados no Diário da República, 2.ª série, n.º 246, de 22 de Dezembro de 2008, homologo o Regulamento do Conselho Científico da Universidade Aberta, aprovado pela deliberação n.º 200/CC/2009 em reunião de 25 de Novembro de 2009 e ao abrigo do disposto da alínea a) do n.º 2 do artigo 67.º dos referidos Estatutos.
 
-Data: 2009, Dezembro, 18. - Nome: Carlos António Alves dos Reis, Cargo: Reitor.
+Data: 2009, Dezembro, 18. - Nome: [nome]: Reitor.
 
 Regulamento do Conselho Científico da Universidade Aberta
 

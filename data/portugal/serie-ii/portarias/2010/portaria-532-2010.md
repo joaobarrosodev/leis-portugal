@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1438840:por
 title: Portaria n.º 532/2010
 short_title: null
-summary: Concede a medalha de serviços distintos, grau prata, ao tenente-coronel Raul Fernando Rodrigues Cabral Gomes
+summary: Concede a medalha de serviços distintos, grau prata, ao tenente-coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ validation:
 
 # Portaria n.º 532/2010
 
-Louvo o tenente-coronel ENG, NIM 15421988, Raul Fernando Rodrigues Cabral Gomes pelo excelente desempenho de funções docentes que exerceu, durante mais de três anos, na área de ensino de Estratégia, no Instituto de Estudos Superiores Militares (IESM).
+Louvo o tenente-coronel ENG, NIM [número], [nome] pelo excelente desempenho de funções docentes que exerceu, durante mais de três anos, na área de ensino de Estratégia, no Instituto de Estudos Superiores Militares (IESM).
 
 Neste período, ministrou aulas na área da Geografia aos cursos de Promoção a Oficial Superior (Exército e GNR) e de Estado-Maior do Exército, de Geopolítica aos cursos de Promoção a Oficial General, de Estado-Maior Conjunto, de Estado-Maior do Exército, de Promoção a Oficial Superior (GNR e Exército), Complementar Naval de Guerra, de Estudos Africanos e ao Estágio de Oficiais de Países Amigos (OPAS). Exerceu ainda actividade docente de organizações internacionais, nos cursos de Promoção a Oficial Superior, de Estado-Maior Conjunto e de Estudos Africanos.
 
-Nomeado em 2008, e durante um ano, adjunto do director técnico do projecto da Escola Superior de Guerra, no âmbito da cooperação técnico-militar com a República de Angola, o tenente-coronel Cabral Gomes desenvolveu trabalho de inegável mérito e qualidade, tendo merecido uma referência elogiosa por parte do comandante do Instituto Superior de Ensino Militar angolano. Nas diferentes áreas que ministrou, obteve sempre excelentes resultados, bem demonstrados pela estima que granjeou junto do corpo docente e discente daquele instituto.
+Nomeado em 2008, e durante um ano, adjunto do director técnico do projecto da Escola Superior de Guerra, no âmbito da cooperação técnico-militar com a República de Angola, o tenente-coronel [nome] desenvolveu trabalho de inegável mérito e qualidade, tendo merecido uma referência elogiosa por parte do comandante do Instituto Superior de Ensino Militar angolano. Nas diferentes áreas que ministrou, obteve sempre excelentes resultados, bem demonstrados pela estima que granjeou junto do corpo docente e discente daquele instituto.
 
 Em 2009, desempenhou funções de assessoria técnica do projecto de criação do Instituto de Estudos Superiores Militares da República de Moçambique, chefiando uma equipa conjunta do IESM que planeou, organizou e ministrou o primeiro curso de Actualização de Quadros e de Formação de Formadores. A sua participação contribuiu decisivamente para os excepcionais resultados alcançados, reforçando os laços de amizade e cooperação entre as forças armadas portuguesas e moçambicanas.
 
-Em paralelo com as funções de docência, o tenente-coronel Cabral Gomes desempenhou, ainda, de forma muito notória as funções de secretário do Núcleo Nacional do Centro de Análise Estratégica da CPLP e de coordenador do protocolo estabelecido entre o IESM e a Universidade Autónoma de Lisboa. Simultaneamente, foi um colaborador muito empenhado na preparação e execução de seminários nacionais e internacionais organizados, em 2006 e 2007, pelo IESM. Teve ainda a seu cargo a orientação e avaliação de diversos trabalhos de investigação, bem como a organização e coordenação de visitas de estudo, nomeadamente a efectuada pelo curso de Promoção a Oficial General 2008-2009, às Regiões Autónomas dos Açores e da Madeira, acção que desenvolveu de forma extremamente cuidada e eficiente.
+Em paralelo com as funções de docência, o tenente-coronel [nome] desempenhou, ainda, de forma muito notória as funções de secretário do Núcleo Nacional do Centro de Análise Estratégica da CPLP e de coordenador do protocolo estabelecido entre o IESM e a Universidade Autónoma de Lisboa. Simultaneamente, foi um colaborador muito empenhado na preparação e execução de seminários nacionais e internacionais organizados, em 2006 e 2007, pelo IESM. Teve ainda a seu cargo a orientação e avaliação de diversos trabalhos de investigação, bem como a organização e coordenação de visitas de estudo, nomeadamente a efectuada pelo curso de Promoção a Oficial General 2008-2009, às Regiões Autónomas dos Açores e da Madeira, acção que desenvolveu de forma extremamente cuidada e eficiente.
 
 Evidenciando singular competência profissional e pedagógica, revelou também ser possuidor de uma sólida formação técnica, profundos conhecimentos científicos e excepcionais qualidades e virtudes militares que, a par da facilidade de expressão e comunicação, bem como ao cuidado que colocou na preparação das matérias de que é responsável, lhe permitiram exercer uma acção formativa de reconhecido valor.
 
-Manifestando excepcional zelo, elevados dotes de carácter, lealdade, dedicação, bom senso e ponderação, o tenente-coronel Raul Fernando Rodrigues Cabral Gomes, pela forma altamente notável e brilhante como desempenhou importantes funções, é merecedor que os serviços por si prestados sejam publicamente reconhecidos e considerados como extraordinários, relevantes e distintos, tendo deles resultado lustre e honra para o cumprimento da missão do Instituto de Estudos Superiores Militares e do Ministério da Defesa Nacional.
+Manifestando excepcional zelo, elevados dotes de carácter, lealdade, dedicação, bom senso e ponderação, o tenente-coronel [nome], pela forma altamente notável e brilhante como desempenhou importantes funções, é merecedor que os serviços por si prestados sejam publicamente reconhecidos e considerados como extraordinários, relevantes e distintos, tendo deles resultado lustre e honra para o cumprimento da missão do Instituto de Estudos Superiores Militares e do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto no artigo 13.º e na alínea b) do n.º 1 do artigo 16.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao tenente-coronel Raul Fernando Rodrigues Cabral Gomes.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto no artigo 13.º e na alínea b) do n.º 1 do artigo 16.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao tenente-coronel [nome].
 
 8 de Julho de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

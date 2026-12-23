@@ -4,7 +4,7 @@ id: pt:dre:908253556:por
 title: Despacho (extrato) n.º 2457/2025
 short_title: null
 summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de assistente
-  operacional, com Diogo Vieira Martinho.
+  operacional, com [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,23 +89,23 @@ validation:
 
 # Despacho (extrato) n.º 2457/2025
 
-Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, na sequência do Procedimento Concursal Comum aberto pelo Aviso n.º 14564/2024/2, publicado no Diário da República n.º 137, 2.ª série, de 17 de julho, e Código de Oferta de Emprego Público n.º OE202407/0812, publicado em 17/07, para ocupação de 1 posto de trabalho na carreira e categoria de Assistente Operacional, e por Despacho, de 26 de dezembro de 2024, do Senhor Presidente da Faculdade de Medicina Veterinária da Universidade de Lisboa, Professor Doutor Rui Manuel de Vasconcelos e Horta Caldeira, que homologou a lista unitária de ordenação final, foi preenchido um posto de trabalho disponível no Mapa de Pessoal da Faculdade de Medicina Veterinária da Universidade de Lisboa, mediante celebração de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, com Diogo Vieira Martinho, com efeitos a 30 de dezembro de 2024, em período experimental, com a duração de 90 dias, ficando o trabalhador posicionado na primeira posição remuneratória e nível remuneratório 5, da tabela remuneratória única dos trabalhadores que exercem Funções Públicas.
+Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, na sequência do Procedimento Concursal Comum aberto pelo Aviso n.º 14564/2024/2, publicado no Diário da República n.º 137, 2.ª série, de 17 de julho, e Código de Oferta de Emprego Público n.º OE202407/0812, publicado em 17/07, para ocupação de 1 posto de trabalho na carreira e categoria de Assistente Operacional, e por Despacho, de 26 de dezembro de 2024, do Senhor Presidente da Faculdade de Medicina Veterinária da Universidade de Lisboa, Professor Doutor [nome], que homologou a lista unitária de ordenação final, foi preenchido um posto de trabalho disponível no Mapa de Pessoal da Faculdade de Medicina Veterinária da Universidade de Lisboa, mediante celebração de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, com [nome], com efeitos a 30 de dezembro de 2024, em período experimental, com a duração de 90 dias, ficando o trabalhador posicionado na primeira posição remuneratória e nível remuneratório 5, da tabela remuneratória única dos trabalhadores que exercem Funções Públicas.
 
 Para efeitos do disposto no artigo 46.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, o júri para o período experimental terá a seguinte composição:
 
-Presidente - Virgílio da Silva Almeida, Vice-Presidente da FMV-ULisboa;
+Presidente - [nome], Vice-Presidente da FMV-ULisboa;
 
 Vogais Efetivos:
 
-1.º Vogal Efetivo - João Carlos Mingachos de Oliveira, Diretor Executivo da FMV-ULisboa;
+1.º Vogal Efetivo - [nome], Diretor Executivo da FMV-ULisboa;
 
-2.º Vogal Efetivo - José António Martins Silvestre, Coordenador do Gabinete de Serviços Técnicos e Manutenção da FMV-ULisboa;
+2.º Vogal Efetivo - [nome], Coordenador do Gabinete de Serviços Técnicos e Manutenção da FMV-ULisboa;
 
 Vogais Suplentes:
 
-1.º Vogal Suplente - Sandra Maria de Jesus Figueiras, Chefe da Divisão Académica e de Recursos Humanos da FMV-ULisboa
+1.º Vogal Suplente - [nome], Chefe da Divisão Académica e de Recursos Humanos da FMV-ULisboa
 
-2.º Vogal Suplente - Carla Sofia Macedo Figueiredo Simão, Técnica Superior do Gabinete de Serviços Técnicos e Manutenção da FMV-ULisboa;
+2.º Vogal Suplente - [nome], Técnica Superior do Gabinete de Serviços Técnicos e Manutenção da FMV-ULisboa;
 
 15 de janeiro de 2025. - O Diretor Executivo, João Carlos Mingachos Oliveira.
 

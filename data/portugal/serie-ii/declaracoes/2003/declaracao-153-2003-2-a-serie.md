@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Declaração n.º 153/2003 (2.ª série). - Declara-se que, nos termos do artigo 16.º dos Estatutos do Instituto Superior de Contabilidade e Administração de Lisboa, foi eleito o conselho directivo do Instituto Superior de Contabilidade e Administração de Lisboa, cujos resultados eleitorais foram homologados em 30 de Dezembro de 2002:
 
-Presidente - Júlio César Duarte Ferrolho, professor-adjunto.
+Presidente - [nome], professor-adjunto.
 
 Vice-presidentes:
 
-Irene Maria Pereira da Guia Arraiano, professora-adjunta.
+[nome], professora-adjunta.
 
-Francisco Manuel Morão Pires Marques, professor-adjunto.
+[nome], professor-adjunto.
 
 (Não carece de fiscalização prévia.)
 

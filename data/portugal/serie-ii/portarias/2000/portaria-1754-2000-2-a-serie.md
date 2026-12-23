@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 Portaria n.º 1754/2000 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 3, 5, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que o licenciado Arquimínio José Godinho Eliseu, assistente graduado de clínica geral, exerceu ininterruptamente funções dirigentes nos cargos de director de serviços e de coordenador da Sub-Região de Saúde de Évora, cargo equiparado, para todos os efeitos legais, a subdirector-geral, por força do disposto no artigo 9.º, n.º 2, do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro, desde 15 de Abril de 1994 até 4 de Outubro de 2000:
+Considerando que o licenciado [nome], assistente graduado de clínica geral, exerceu ininterruptamente funções dirigentes nos cargos de director de serviços e de coordenador da Sub-Região de Saúde de Évora, cargo equiparado, para todos os efeitos legais, a subdirector-geral, por força do disposto no artigo 9.º, n.º 2, do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro, desde 15 de Abril de 1994 até 4 de Outubro de 2000:
 
 Manda o Governo, pelos Ministros da Saúde e da Reforma do Estado e da Administração Pública, o seguinte:
 

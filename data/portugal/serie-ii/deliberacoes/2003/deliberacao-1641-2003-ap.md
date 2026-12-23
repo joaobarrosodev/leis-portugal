@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1641/2003 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 13 de Outubro de 2003, proferida por competência própria:
 
-Isabel Maria dos Santos Morais Garrido, chefe de secção, escalão 2, índice 350, do novo sistema retributivo, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada chefe de repartição, escalão 1, índice 460 do novo sistema retributivo, em regime de substituição, pelo período de seis meses, com produção de efeitos reportada à data da referida deliberação.
+[nome], chefe de secção, escalão 2, índice 350, do novo sistema retributivo, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada chefe de repartição, escalão 1, índice 460 do novo sistema retributivo, em regime de substituição, pelo período de seis meses, com produção de efeitos reportada à data da referida deliberação.
 
 28 de Outubro de 2003. - O Vogal do Conselho de Administração, Amândio Antunes.

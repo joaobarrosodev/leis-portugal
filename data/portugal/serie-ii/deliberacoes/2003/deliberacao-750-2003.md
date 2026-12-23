@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 750/2003. - Por deliberação do Conselho Superior do Ministério Público de 23 de Janeiro de 2003:
 
-Licenciado Carlos José Semedo do Sacramento, procurador-adjunto - nomeado para a comarca de Vinhais, com efeitos a partir de 24 de Janeiro de 2003. (Isenta de fiscalização prévia do Tribunal de Contas.) (Prazo para aceitação da nomeação - cinco dias.)
+Licenciado [nome], procurador-adjunto - nomeado para a comarca de Vinhais, com efeitos a partir de 24 de Janeiro de 2003. (Isenta de fiscalização prévia do Tribunal de Contas.) (Prazo para aceitação da nomeação - cinco dias.)
 
 13 de Maio de 2003. - O Secretário, Jorge Albino Alves Costa.

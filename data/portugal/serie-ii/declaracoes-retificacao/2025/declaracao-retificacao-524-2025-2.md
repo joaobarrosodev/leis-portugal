@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Para os devidos efeitos retifica-se o [Aviso n.º 11944/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/11944-2025-917312149), publicado no Diário da República, 2.ª série, n.º 89, de 9 de maio de 2025, deste Município, pelo que onde se lê:
 
-«Alexandre do Cabo Beldroegas, com a remuneração correspondente à 2.ª posição salarial, nível 14, da tabela remuneratória única, da carreira de Assistente Operacional, 1337,30 €.»
+«[nome], com a remuneração correspondente à 2.ª posição salarial, nível 14, da tabela remuneratória única, da carreira de Assistente Operacional, 1337,30 €.»
 
 deve ler-se:
 
-«Alexandre do Cabo Beldroegas, com a remuneração correspondente à 2.ª posição salarial, nível 14, da tabela remuneratória única, da carreira de informática - técnico de sistemas e tecnologias de informação, 1337,30 €.»
+«[nome], com a remuneração correspondente à 2.ª posição salarial, nível 14, da tabela remuneratória única, da carreira de informática - técnico de sistemas e tecnologias de informação, 1337,30 €.»
 
 9 de maio de 2025. - O Presidente da Câmara Municipal, Rui Manuel Serrano Raposo.
 

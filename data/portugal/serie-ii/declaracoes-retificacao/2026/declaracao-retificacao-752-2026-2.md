@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Assim, onde se lê:
 
 | Nome | Categoria/carreira | Data do despacho | Classificação final do P.E. |
 | --- | --- | --- | --- |
-| António Luís Mendes Gonçalves Rosado | Guarda Prisional/Guarda Principal | 16/07/2026 | 17,99 |
+| [nome] | Guarda Prisional/Guarda Principal | 16/07/2026 | 17,99 |
 
 deve ler-se:
 
 | Nome | Categoria/carreira | Data do despacho | Classificação final do P.E. |
 | --- | --- | --- | --- |
-| António Luís Mendes Gonçalves Rosado | Guarda Prisional/Guarda Principal | 04/08/2026 | 17,99 |
+| [nome] | Guarda Prisional/Guarda Principal | 04/08/2026 | 17,99 |
 
 27 de agosto de 2026. - A Diretora dos Serviços de Recursos Humanos da DGRSP, Maria José Cruz e Silva.
 

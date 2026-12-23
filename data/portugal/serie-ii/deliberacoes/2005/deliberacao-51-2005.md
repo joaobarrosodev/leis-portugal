@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,25 +88,25 @@ validation:
 
 # Deliberação n.º 51/2005
 
-Deliberação n.º 51/2005. - O Estado, devidamente representado por João Manuel Pereira Teixeira, nos termos do despacho conjunto do Ministro das Finanças e da Administração Pública e do Ministro das Cidades, Administração Local, Habitação e Desenvolvimento Regional, de 29 de Outubro de 2004, na sua qualidade de detentor de 60% do capital social da POLISALBUFEIRA, Sociedade para o Desenvolvimento do Programa Polis em Albufeira, S. A., e a Câmara Municipal de Albufeira, devidamente representada pelo seu presidente Desidério Jorge da Silva, na qualidade de detentora de 40% do capital social da referida Sociedade, deliberam o seguinte, por escrito, ao abrigo do disposto no n.º 1 do artigo 54.º do Código das Sociedades Comerciais:
+Deliberação n.º 51/2005. - O Estado, devidamente representado por [nome], nos termos do despacho conjunto do Ministro das Finanças e da Administração Pública e do Ministro das Cidades, Administração Local, Habitação e Desenvolvimento Regional, de 29 de Outubro de 2004, na sua qualidade de detentor de 60% do capital social da POLISALBUFEIRA, Sociedade para o Desenvolvimento do Programa Polis em Albufeira, S. A., e a Câmara Municipal de Albufeira, devidamente representada pelo seu presidente [nome], na qualidade de detentora de 40% do capital social da referida Sociedade, deliberam o seguinte, por escrito, ao abrigo do disposto no n.º 1 do artigo 54.º do Código das Sociedades Comerciais:
 
 1 - São eleitos os seguintes membros dos órgãos da Sociedade para o triénio de 2004 a 2006:
 
 Para a assembleia geral:
 
-Presidente - Dr. Carlos Eduardo Silva e Sousa.
+Presidente - Dr. [nome].
 
-Secretário - Dr. Paulo Luís Henriques Martins.
+Secretário - Dr. [nome].
 
 Para o conselho de administração:
 
-Presidente - Engenheiro José António de Campos Correia.
+Presidente - Engenheiro [nome].
 
-Vogal - Sr. Desidério Jorge da Silva.
+Vogal - Sr. [nome].
 
-Vogal - Engenheiro João Carlos da Silva Cercas.
+Vogal - Engenheiro [nome].
 
-2 - O engenheiro João Carlos da Silva Cercas, vogal do conselho de administração da Sociedade POLISALBUFEIRA, S. A., requereu, ao abrigo do disposto do n.º 3 do artigo 7.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407), de 26 de Agosto, que lhe seja levantada a incompatibilidade prevista no n.º 1 referido artigo e solicitou autorização para o exercício das actividades especificamente discriminadas no requerimento anexo à presente deliberação.
+2 - O engenheiro [nome], vogal do conselho de administração da Sociedade POLISALBUFEIRA, S. A., requereu, ao abrigo do disposto do n.º 3 do artigo 7.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407), de 26 de Agosto, que lhe seja levantada a incompatibilidade prevista no n.º 1 referido artigo e solicitou autorização para o exercício das actividades especificamente discriminadas no requerimento anexo à presente deliberação.
 
 Os accionistas deliberam autorizar o levantamento da referida incompatibilidade com os seguintes fundamentos:
 
@@ -116,4 +118,4 @@ O requerente possui elevada e comprovada experiência profissional na área de g
 
 Mais deliberam que, em cumprimento do disposto no n.º 4 do artigo 7.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407), de 26 de Agosto, a presente deliberação seja publicada na 2.ª série do Diário da República.
 
-26 de Novembro de 2004. - O Representante do Accionista Estado, João Manuel Pereira Teixeira. - O Representante do Accionista Câmara Municipal de Albufeira, Desidério Jorge da Silva.
+26 de Novembro de 2004. - O Representante do Accionista Estado, João Manuel Pereira Teixeira. - O Representante do [nome] Municipal de Albufeira, Desidério Jorge da Silva.

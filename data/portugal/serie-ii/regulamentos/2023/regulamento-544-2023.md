@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Regulamento n.º 544/2023
 
-Carlos Manuel Martins Condesso, Presidente da Câmara Municipal de Figueira de Castelo Rodrigo, torna público, nos termos e para os efeitos das disposições conjugadas do artigo 139.º do Código do Procedimento Administrativo, aprovado e publicado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de Janeiro e do artigo 56.º do Regime Jurídico das Autarquias Locais, aprovado e publicado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia Municipal de Figueira de Castelo Rodrigo, em sessão ordinária de 28 de abril de 2023, sob proposta oportunamente aprovada pela Câmara Municipal na sua reunião ordinária de 8 de março de 2023, deliberou aprovar o Regulamento do Centro Interpretativo da Batalha de Castelo Rodrigo, a entrar em vigor após a sua publicação no Diário da República.
+Carlos Manuel Martins Condesso, Presidente da Câmara Municipal de Figueira de Castelo Rodrigo, torna público, nos termos e para os efeitos das disposições conjugadas do artigo 139.º do Código do Procedimento Administrativo, aprovado e publicado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de Janeiro e do artigo 56.º do Regime Jurídico das Autarquias Locais, aprovado e publicado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia Municipal de Figueira de Castelo Rodrigo, em sessão ordinária de 28 de abril de 2023, sob proposta oportunamente aprovada pela Câmara Municipal na sua reunião ordinária de 8 de março de 2023, deliberou aprovar o Regulamento do Centro Interpretativo da Batalha de Castelo [nome], a entrar em vigor após a sua publicação no Diário da República.
 
 O projeto do presente Regulamento foi submetido a consulta pública, nos termos e para os efeitos do disposto no artigo 101.º, conjugado com a alínea c) do n.º 3 do artigo 100.º do Código do Procedimento Administrativo, conforme deliberação da Câmara Municipal na sua reunião de 21 de dezembro de 2022, tendo a publicitação do competente Edital sido efetuada na 2.ª série do Diário da República n.º 11, de 16 de janeiro de 2023, bem como através de disponibilização do mesmo na página internet do Município e afixação nos locais de estilo.
 
@@ -115,25 +117,25 @@ O projeto do presente Regulamento foi submetido a consulta pública, nos termos 
 
 Nota Justificativa
 
-O Centro Interpretativo da Batalha de Castelo Rodrigo, também designado pela sigla CIBCR, abriu ao público em julho de 2022, no exato dia em que se assinalavam 358 sobre este evento militar, decisivo da Guerra da Restauração.
+O Centro Interpretativo da Batalha de Castelo [nome], também designado pela sigla CIBCR, abriu ao público em julho de 2022, no exato dia em que se assinalavam 358 sobre este evento militar, decisivo da Guerra da Restauração.
 
 Instalado num edifício de arquitetura tradicional, os seis núcleos do CIBCR convidam-nos a descobrir espaços e tempos da História do concelho. Os conteúdos centram-se no contexto que conduziu Portugal à União Dinástica (domínio Filipino) a partir de 1580, na Restauração da Independência (proclamada a 1 de dezembro de 1640) e na Guerra da Restauração a que o Tratado de Lisboa (13 de fevereiro de 1668) pôs fim.
 
-O CIBCR pretende ser determinante na promoção e divulgação da importância da Batalha de Castelo Rodrigo, quer a nível nacional, quer internacional, proporcionando aos visitantes uma explicação sobre como decorreu a batalha, mas também o seu significado histórico e as consequências políticas que dela advieram.
+O CIBCR pretende ser determinante na promoção e divulgação da importância da [nome], quer a nível nacional, quer internacional, proporcionando aos visitantes uma explicação sobre como decorreu a batalha, mas também o seu significado histórico e as consequências políticas que dela advieram.
 
 A conceção do CIBCR, resulta do empenho do Município de Figueira de Castelo Rodrigo em preservar a cultura, a identidade e a memória deste importante momento da história nacional. O CIBCR disponibiliza equipamentos interativos, que explicam os principais momentos da história do concelho e sobretudo, a importância da Restauração na definição do país que hoje somos.
 
 A Lei n.º 107/ 2001, de 8 de setembro, que estabelece as bases da política e regime de proteção e valorização do património cultural, define serem competências do Estado, das Regiões Autónomas e dos Municípios a salvaguarda e valorização do património cultural. No cumprimento do articulado na Lei, o Município de Figueira de Castelo Rodrigo vai através deste Centro Interpretativo, proteger, valorizar e divulgar o património Cultural, assegurando a transmissão de uma herança nacional que enriquecerá as atuais e futuras gerações.
 
-Assim, no uso dos poderes regulamentares conferidos às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa e das atribuições municipais nos domínios do Património, cultura e ciência, previstas na alínea e) do n.º 2 do artigo 23.º e das competências da Câmara e Assembleia Municipal previstas, respetivamente na alínea k), do n.º 1, do artigo 33.º, na alínea g), do n.º 1, do artigo 25.º do Regime Jurídico das Autarquias Locais, aprovado e publicado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, e nos termos dos artigos 97.º e seguintes do Código do Procedimento Administrativo (CPA), aprovado e publicado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, a Assembleia Municipal, em sessão de 28 de abril de 2023, sob proposta da Câmara Municipal, de 8 de março de 2023, deliberou aprovar o Regulamento do Centro Interpretativo da Batalha de Castelo Rodrigo, com a seguinte redação:
+Assim, no uso dos poderes regulamentares conferidos às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa e das atribuições municipais nos domínios do Património, cultura e ciência, previstas na alínea e) do n.º 2 do artigo 23.º e das competências da Câmara e Assembleia Municipal previstas, respetivamente na alínea k), do n.º 1, do artigo 33.º, na alínea g), do n.º 1, do artigo 25.º do Regime Jurídico das Autarquias Locais, aprovado e publicado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, e nos termos dos artigos 97.º e seguintes do Código do Procedimento Administrativo (CPA), aprovado e publicado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, a Assembleia Municipal, em sessão de 28 de abril de 2023, sob proposta da Câmara Municipal, de 8 de março de 2023, deliberou aprovar o Regulamento do Centro Interpretativo da Batalha de Castelo [nome], com a seguinte redação:
 
-Regulamento do Centro Interpretativo da Batalha de Castelo Rodrigo
+Regulamento do Centro Interpretativo da Batalha de Castelo [nome]
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Enquadramento Orgânico
 
-O Centro Interpretativo da Batalha de Castelo Rodrigo (CIBCR) é hierarquicamente dependente do Município de Figueira de Castelo Rodrigo.
+O Centro Interpretativo da Batalha de Castelo [nome] (CIBCR) é hierarquicamente dependente do Município de Figueira de Castelo Rodrigo.
 
 ###### Artigo 2.º — Legislação habilitante
 
@@ -141,7 +143,7 @@ O presente regulamento é elaborado ao abrigo do disposto no artigo 241.º da Co
 
 ###### Artigo 3.º — Âmbito
 
-1 - O presente regulamento estabelece as normas de funcionamento e utilização do Centro Interpretativo da Batalha de Castelo Rodrigo, adiante designado CIBCR.
+1 - O presente regulamento estabelece as normas de funcionamento e utilização do Centro Interpretativo da Batalha de Castelo [nome], adiante designado CIBCR.
 
 2 - O regulamento dirige-se a todos/as os/as utilizadores/as do espaço do CIBCR que visitem as suas instalações, exposição ou participem nas suas atividades ou em outras iniciativas e funções incluídas na programação.
 
@@ -155,7 +157,7 @@ a) Piso 1:
 
 i) Receção do Centro de Interpretação;
 
-ii) Auditório Manuel Braga da Cruz;
+ii) Auditório [nome];
 
 iii) Sala de exposições temporárias e Loja;
 
@@ -169,13 +171,13 @@ b) Piso 2:
 
 i) Núcleo da União Dinástica;
 
-ii) Núcleo dos Marqueses de Castelo Rodrigo;
+ii) Núcleo dos [nome];
 
 iii) Núcleo da Restauração;
 
 iv) Núcleo da Guerra da Restauração;
 
-v) Sala da Batalha de Castelo Rodrigo e de Armas;
+v) Sala da [nome];
 
 vi) Elevador.
 
@@ -183,11 +185,11 @@ vi) Elevador.
 
 1 - O CIBCR tem por missão, estudar, documentar, preservar e divulgar, através do próprio espaço e de dinamizar atividades pedagógicas, culturais e turísticas, relacionadas com o significado histórico da Restauração, com especial enfoque para os acontecimentos que tiveram lugar no concelho de Figueira de Castelo Rodrigo no dia 7 de julho de 1664.
 
-2 - O CIBCR assegura e promove a salvaguarda, o estudo e a divulgação do património concelhio afeto à Batalha de Castelo Rodrigo e à Guerra da Restauração.
+2 - O CIBCR assegura e promove a salvaguarda, o estudo e a divulgação do património concelhio afeto à [nome] e à Guerra da Restauração.
 
 ###### Artigo 6.º — Objetivos
 
-São objetivos do Centro Interpretativo da Batalha de Castelo Rodrigo:
+São objetivos do Centro Interpretativo da Batalha de Castelo [nome]:
 
 a) Salvaguardar a memória e divulgar o seu acervo, bem como diversificar os públicos do Centro de Interpretação;
 
@@ -207,7 +209,7 @@ f) Apoiar, dentro das suas possibilidades, a criação, organização e consolid
 
 1 - O horário de abertura ao público do CIBCR é estabelecido pela Câmara Municipal.
 
-2 - O horário de abertura ao público será afixado no exterior do Centro de Interpretação e publicado nos sites da Câmara Municipal e do Centro de Interpretação da Batalha de Castelo Rodrigo.
+2 - O horário de abertura ao público será afixado no exterior do Centro de Interpretação e publicado nos sites da Câmara Municipal e do Centro de Interpretação da Batalha de Castelo [nome].
 
 3 - A abertura do CIBCR obedece a dois horários anuais:
 
@@ -309,7 +311,7 @@ f) Cumprir o estipulado no Código dos Direitos de Autor e dos Direitos Conexos,
 
 ###### Artigo 14.º — Normas de visita
 
-Durante a visita ao Centro Interpretativo da Batalha de Castelo Rodrigo não é permitido:
+Durante a visita ao Centro Interpretativo da Batalha de Castelo [nome] não é permitido:
 
 a) Entrar com animais dentro do espaço do CIBCR, com exceção do previsto no artigo 2.º do [Decreto-Lei n.º 118/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-1999-544610), de 14 de abril;
 

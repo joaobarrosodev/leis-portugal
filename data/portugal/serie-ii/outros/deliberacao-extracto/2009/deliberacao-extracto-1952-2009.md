@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3090695:por
 title: Deliberação (extracto) n.º 1952/2009
 short_title: null
-summary: Nomeia adjunta de directora Isabel Calvo
+summary: Nomeia adjunta de directora [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extracto
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação (extracto) n.º 1952/2009
 
-Maria Rosário Carvalho Pato Silva Ferreira, Directora da Escola Secundária de Pedro, nomeia para o cargo de Adjunta da Directora, ao abrigo do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, Isabel Sanches Carvalho Gonçalves Calvo, com início no dia 15 de Junho de 2009.
+[nome], Directora da Escola Secundária de Pedro, nomeia para o cargo de Adjunta da Directora, ao abrigo do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, [nome], com início no dia 15 de Junho de 2009.
 
 2 de Julho de 2009. - A Directora, Maria Rosário Carvalho Pato Silva Ferreira.
 

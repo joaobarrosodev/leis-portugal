@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:206563279:por
 title: Regulamento n.º 135/2023
 short_title: null
-summary: Aprova o Regulamento da Área de Acolhimento Empresarial de Vilar Formoso
+summary: Aprova o Regulamento da Área de Acolhimento Empresarial de [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,31 +98,31 @@ validation:
 
 # Regulamento n.º 135/2023
 
-Eng.º António José Monteiro Machado, Presidente da Câmara Municipal de Almeida, torna público que, e para efeitos do artigo 131.º, do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 04/2015, de 7 de janeiro e de acordo com a deliberação tomada na sessão ordinária da Assembleia Municipal do dia 19 de dezembro de 2022, nos termos do n.º 1 alínea g) do artigo 24.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, foi aprovada, por unanimidade, a versão definitiva do Regulamento da Área de Acolhimento Empresarial de Vilar Formoso, na sequência da proposta da Câmara Municipal apreciada e aprovada, por unanimidade, em reunião ordinária de 18 de outubro de 2022. O presente Regulamento, que a seguir se publica, foi submetido a discussão pública, conforme estipulado no artigo 101.º, do referido Código de Procedimento Administrativo.
+Eng.º António José Monteiro Machado, Presidente da Câmara Municipal de Almeida, torna público que, e para efeitos do artigo 131.º, do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 04/2015, de 7 de janeiro e de acordo com a deliberação tomada na sessão ordinária da Assembleia Municipal do dia 19 de dezembro de 2022, nos termos do n.º 1 alínea g) do artigo 24.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, foi aprovada, por unanimidade, a versão definitiva do Regulamento da Área de Acolhimento Empresarial de [nome], na sequência da proposta da Câmara Municipal apreciada e aprovada, por unanimidade, em reunião ordinária de 18 de outubro de 2022. O presente Regulamento, que a seguir se publica, foi submetido a discussão pública, conforme estipulado no artigo 101.º, do referido Código de Procedimento Administrativo.
 
 22 de dezembro de 2022. - O Presidente da Câmara Municipal, Eng.º António José Monteiro Machado.
 
-Regulamento da Área de Acolhimento Empresarial de Vilar Formoso
+Regulamento da Área de Acolhimento Empresarial de [nome]
 
 Nota justificativa
 
-O Regulamento de Cedência de Lotes no Loteamento Industrial de Vilar Formoso tem a sua génese na redação publicada na 2.ª série do Diário da República n.º 254, de 2 de novembro de 1996, tendo sofrido duas alterações, uma delas em 2007 e outra em 2021.
+O Regulamento de Cedência de Lotes no Loteamento Industrial de [nome] tem a sua génese na redação publicada na 2.ª série do Diário da República n.º 254, de 2 de novembro de 1996, tendo sofrido duas alterações, uma delas em 2007 e outra em 2021.
 
 As Áreas de Acolhimento Empresarial são iniciativas de grande importância no esforço de atração e fixação de empresas nos territórios, de forma enquadrada e ordenada, com acesso a serviços e acessibilidades e fomentando a sustentabilidade social, económica e ambiental das organizações nelas instaladas.
 
-Considerando que os Municípios dispõem de atribuições nos domínios da promoção do desenvolvimento e do ordenamento do território e urbanismo, previstas nas alíneas m) e n) do n.º 2 do artigo 23.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, e de modo a acompanhar as boas práticas de apoio empresarial e de forma a melhor enquadrar e caracterizar as iniciativas de apoio ao empreendedorismo do Município de Almeida, apresenta-se a seguinte proposta de alteração ao Regulamento de Cedência de Lotes no Loteamento Industrial de Vilar Formoso, que de ora em diante se denominará Área de Acolhimento Empresarial de Vilar Formoso.
+Considerando que os Municípios dispõem de atribuições nos domínios da promoção do desenvolvimento e do ordenamento do território e urbanismo, previstas nas alíneas m) e n) do n.º 2 do artigo 23.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, e de modo a acompanhar as boas práticas de apoio empresarial e de forma a melhor enquadrar e caracterizar as iniciativas de apoio ao empreendedorismo do Município de Almeida, apresenta-se a seguinte proposta de alteração ao Regulamento de Cedência de Lotes no Loteamento Industrial de [nome], que de ora em diante se denominará Área de Acolhimento Empresarial de [nome].
 
 ###### Artigo 1.º — Objeto e Âmbito
 
-O presente Regulamento tem por objetivo estabelecer as regras e condições de alienação dos lotes de terreno que constituem a Área de Acolhimento Empresarial (AAE) de Vilar Formoso e elencar os serviços à disposição das empresas instaladas.
+O presente Regulamento tem por objetivo estabelecer as regras e condições de alienação dos lotes de terreno que constituem a Área de Acolhimento Empresarial (AAE) de [nome] e elencar os serviços à disposição das empresas instaladas.
 
 ###### Artigo 2.º — Caracterização
 
-1 - A AAE de Vilar Formoso situa-se no local das Perdigueiras, na Freguesia de Vilar Formoso, sendo constituída por 26 (vinte e seis) lotes dotados de capacidade edificativa, cada um com uma área compreendida entre 2.045 m2 e 7.435 m2, num total de 76.365 m2, servida por redes viárias internas e conforme Anexo I ao presente Regulamento.
+1 - A [nome] situa-se no local das Perdigueiras, na Freguesia de Vilar Formoso, sendo constituída por 26 (vinte e seis) lotes dotados de capacidade edificativa, cada um com uma área compreendida entre 2.045 m2 e 7.435 m2, num total de 76.365 m2, servida por redes viárias internas e conforme Anexo I ao presente Regulamento.
 
 2 - O Loteamento é dotado da seguinte rede de infraestruturas e serviços:
 
-a) Rede viária interna e de acesso a Vilar Formoso e aos eixos rodo e ferroviários mais próximos, nomeadamente a A25/A62 e a Linha da Beira Alta;
+a) Rede viária interna e de acesso a [nome] e aos eixos rodo e ferroviários mais próximos, nomeadamente a A25/A62 e a Linha da Beira Alta;
 
 b) Rede de abastecimento de água;
 
@@ -168,9 +170,9 @@ c) Não se encontrem em estado de insolvência, de liquidação ou de cessação
 
 ###### Artigo 5.º — Venda de lotes
 
-1 - A venda de lotes na AAE de Vilar Formoso pode efetuar-se em negociação direta com os interessados sem a utilização de hasta pública, dado que o preço da transação é calculado por metro quadrado para o conjunto de lotes.
+1 - A venda de lotes na [nome] pode efetuar-se em negociação direta com os interessados sem a utilização de hasta pública, dado que o preço da transação é calculado por metro quadrado para o conjunto de lotes.
 
-2 - Será vendido o direito de propriedade dos lotes de terreno, incluídos na AAE de Vilar Formoso aos indivíduos ou empresas que estejam interessados em aí construir unidades industriais, comerciais ou de serviços.
+2 - Será vendido o direito de propriedade dos lotes de terreno, incluídos na [nome] aos indivíduos ou empresas que estejam interessados em aí construir unidades industriais, comerciais ou de serviços.
 
 3 - A venda será efetuada aos interessados que a solicitem, os quais deverão apresentar na Câmara Municipal de Almeida o seu pedido, que deve ser instruído com os seguintes elementos:
 
@@ -282,13 +284,13 @@ Quaisquer omissões ou dúvidas surgidas na aplicação do presente Regulamento 
 
 ###### Artigo 16.º — Norma revogatória
 
-O presente Regulamento revoga todas as disposições anteriores sobre a matéria, nomeadamente o Regulamento de Cedência de Lotes no Loteamento Industrial de Vilar Formoso.
+O presente Regulamento revoga todas as disposições anteriores sobre a matéria, nomeadamente o Regulamento de Cedência de Lotes no Loteamento Industrial de [nome].
 
 ###### Artigo 17.º — Entrada em Vigor
 
 O presente regulamento entra em vigor no dia seguinte à data da sua publicação no Diário da República.
 
-## ANEXO I — Caracterização dos lotes da Área de Acolhimento Empresarial de Vilar Formoso
+## ANEXO I — Caracterização dos lotes da Área de Acolhimento Empresarial de [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/01/019000000/0022200227.pdf)
 

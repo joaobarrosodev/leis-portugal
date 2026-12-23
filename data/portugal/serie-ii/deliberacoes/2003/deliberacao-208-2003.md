@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Deliberação n.º 208/2003
 
-Deliberação n.º 208/2003. - Na minha ausência de 11 a 18 de Dezembro de 2002, delego as minhas competências próprias e as que me são delegadas na vogal do conselho de direcção do Instituto de Informática Rosa Maria Serieiro Bicho da Costa Peças, nos termos do n.º 2 do artigo 27.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho.
+Deliberação n.º 208/2003. - Na minha ausência de 11 a 18 de Dezembro de 2002, delego as minhas competências próprias e as que me são delegadas na vogal do conselho de direcção do Instituto de Informática [nome], nos termos do n.º 2 do artigo 27.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho.
 
 Com o presente despacho ficam ratificados os actos entretanto praticados no âmbito dos poderes agora conferidos.
 

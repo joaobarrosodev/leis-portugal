@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3433085:por
 title: Portaria n.º 676/2007
 short_title: null
-summary: Promoção ao posto de COR do TCOR TODCI 035186-F, Carlos Manuel Pedrosa Carvalheiro
+summary: Promoção ao posto de COR do TCOR TODCI [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TODCI:
 
 Coronel:
 
-TCOR TODCI SUPRA 035186-F, Carlos Manuel Pedrosa Carvalheiro - CPESFA.
+TCOR TODCI SUPRA [número], [nome] - CPESFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR TODCI 016530-B, António Oliveira da Silva, verificada em 29 de Junho de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR TODCI [número], [nome], verificada em 29 de Junho de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 29 de Junho de 2007.
 

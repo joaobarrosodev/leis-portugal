@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1654/2000 - AP. - Por deliberação do conselho de administração do IPOFGentil - Centro Regional do Porto de 27 de Julho de 2000, no uso das competências delegadas:
 
-Maria João Vaz da Costa Milheiro de Lacerda Tinoco, assistente de imuno-hemoterapia, em regime de dedicação exclusiva com trinta e cinco horas semanais, do quadro de pessoal deste Centro - autorizada a sua passagem ao regime de dedicação exclusiva com quarenta e duas horas semanais do mesmo quadro de pessoal. (Não carece de declaração de conformidade por parte do Tribunal de Contas.)
+[nome], assistente de imuno-hemoterapia, em regime de dedicação exclusiva com trinta e cinco horas semanais, do quadro de pessoal deste Centro - autorizada a sua passagem ao regime de dedicação exclusiva com quarenta e duas horas semanais do mesmo quadro de pessoal. (Não carece de declaração de conformidade por parte do Tribunal de Contas.)
 
 31 de Agosto de 2000. - Pelo Administrador-Delegado, (Assinatura ilegível.)

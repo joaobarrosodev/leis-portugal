@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ a) Plano Rodoviário Nacional (PRN);
 
 b) Plano da Bacia Hidrográfica do Cávado (PBH Cávado);
 
-c) Plano Regional de Ordenamento Florestal do Barroso e Padrela (PROF BeP);
+c) Plano Regional de Ordenamento Florestal do [nome] (PROF BeP);
 
 d ) Plano Setorial da Rede Natura 2000 (PSRN2000);
 
@@ -292,7 +294,7 @@ ii) Espécies florestais protegidas (sobreiro, azinheira e azevinho);
 
 iii) Árvores de interesse público;
 
-iv) Regime florestal: Perímetro florestal do Barroso e Parque Nacional da Peneda-Gerês;
+iv) Regime florestal: Perímetro florestal do [nome] Nacional da Peneda-Gerês;
 
 v) Povoamentos florestais percorridos por incêndios;
 
@@ -306,7 +308,7 @@ i) Reserva ecológica nacional (REN);
 
 ii) Áreas classificadas da Rede Natura 2000:
 
-ii.1) Sítio Peneda/Gerês, PTCON0001;
+ii.1) [nome]/Gerês, PTCON0001;
 
 ii.2) ZPE Serra do Gerês, PTZPE0002;
 
@@ -584,7 +586,7 @@ b) A adoção de medidas especiais relativas à resistência do edifício à pas
 
 ###### Artigo 20.º — Normas gerais de intervenção florestal
 
-1 - As normas gerais de intervenção florestal são as constantes do plano regional de ordenamento florestal do Barroso e Padrela em articulação com o plano municipal de defesa da floresta contra incêndios.
+1 - As normas gerais de intervenção florestal são as constantes do plano regional de ordenamento florestal do [nome] em articulação com o plano municipal de defesa da floresta contra incêndios.
 
 2 - Estão sujeitas à elaboração obrigatória de Plano de Gestão Florestal (PGF), cujo conteúdo consta da legislação em vigor, as explorações florestais públicas e comunitárias bem como as explorações florestais privadas com a área mínima de 100 ha, desde que não integradas em Zona de Intervenção Florestal (ZIF).
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 1109/2004
 
-Deliberação n.º 1109/2004. - Considerando as competências próprias constantes do estatuto do IGFSS, anexo ao [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, e do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, bem como o disposto no [Decreto-Lei n.º 42/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2001-319948), de 9 de Fevereiro, com as alterações introduzidas pelo artigo 7.º do [Decreto-Lei n.º 112/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2004-268650), de 13 de Maio, o conselho directivo delega na coordenadora do Núcleo de Regularização da Dívida, licenciada Sandra Marisa Beja Pereira Martinho, a competência para a prática dos seguintes actos, no âmbito da Secção de Processo de Lisboa:
+Deliberação n.º 1109/2004. - Considerando as competências próprias constantes do estatuto do IGFSS, anexo ao [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, e do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, bem como o disposto no [Decreto-Lei n.º 42/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2001-319948), de 9 de Fevereiro, com as alterações introduzidas pelo artigo 7.º do [Decreto-Lei n.º 112/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2004-268650), de 13 de Maio, o conselho directivo delega na coordenadora do Núcleo de Regularização da Dívida, licenciada [nome], a competência para a prática dos seguintes actos, no âmbito da Secção de Processo de Lisboa:
 
 1.1 - Autorizar despesas com aquisições de bens e serviços decorrentes da actividade da respectiva unidade orgânica até ao montante de Euro 250, desde que não se trate de aquisições da competência do Departamento Administrativo ou a sua urgência o justifique;
 

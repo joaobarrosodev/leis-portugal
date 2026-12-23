@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1341/2004
 
-Deliberação n.º 1341/2004. - A firma Aventis Behring GMBH, titular da autorização de introdução no mercado (AIM) dos medicamentos:
+Deliberação n.º 1341/2004. - A firma [nome], titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
 Monoclate-P, pó e solvente para solução injectável 500 UI/5 ml, concedida em 3 de Julho de 1991, consubstanciada na autorização com o registo n.º 8782318;
 

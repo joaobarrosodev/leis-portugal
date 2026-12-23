@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1317478:por
 title: Deliberação n.º 1773/2011
 short_title: null
-summary: Delega poderes na directora de Segurança Social do Centro Nacional de Protecção contra os Riscos Profissionais, Mariana
-  Carreira Neto
+summary: Delega poderes na directora de Segurança Social do Centro Nacional de Protecção contra os Riscos Profissionais, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Deliberação n.º 1773/2011
 
-2 - Nos termos do disposto conjugadamente no artigo 35.º, n.º 1 do CPA, no artigo 5.º, n.º 4 da orgânica do Instituto de Segurança Social, I. P., consagrada no [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, na redacção que lhe foi dada pelo [Decreto-Lei n.º 163/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2008-455128), de 8 de Agosto e na parte final do n.º 3 do artigo 25.º dos Estatutos aprovados pela Portaria n.º 638/2007, de 30 de Maio, com a redacção que lhe foi dada pelas Portarias n.º 1460-A/2009, de 31 de Dezembro e 1329-B/2010, de 30 de Dezembro, o Conselho Directivo delibera delegar, com a faculdade de subdelegação, na licenciada Mariana Augusta Lopes de Matos Pinheiro Carreira Neto, directora de segurança social do Centro Nacional de Protecção contra os Riscos Profissionais (CNPRP), serviço do mesmo organismo de âmbito nacional, como responsável que é pela gestão do tratamento, reparação e recuperação de doenças ou incapacidades emergentes de riscos profissionais, a competência para, no âmbito material e geográfico da sua actuação, praticar os seguintes actos:
+2 - Nos termos do disposto conjugadamente no artigo 35.º, n.º 1 do CPA, no artigo 5.º, n.º 4 da orgânica do Instituto de Segurança Social, I. P., consagrada no [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, na redacção que lhe foi dada pelo [Decreto-Lei n.º 163/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2008-455128), de 8 de Agosto e na parte final do n.º 3 do artigo 25.º dos Estatutos aprovados pela Portaria n.º 638/2007, de 30 de Maio, com a redacção que lhe foi dada pelas Portarias n.º 1460-A/2009, de 31 de Dezembro e 1329-B/2010, de 30 de Dezembro, o Conselho Directivo delibera delegar, com a faculdade de subdelegação, na licenciada [nome], directora de segurança social do Centro Nacional de Protecção contra os Riscos Profissionais (CNPRP), serviço do mesmo organismo de âmbito nacional, como responsável que é pela gestão do tratamento, reparação e recuperação de doenças ou incapacidades emergentes de riscos profissionais, a competência para, no âmbito material e geográfico da sua actuação, praticar os seguintes actos:
 
 1.1 - Em matéria de gestão em geral, de gestão financeira e contabilidade, de administração e património e de competências específicas, desde que, precedendo o indispensável e prévio cabimento orçamental, sejam observados os pressupostos, os condicionalismos legais, os regulamentos aplicáveis e as orientações técnicas do conselho directivo:
 
@@ -161,6 +162,6 @@ validation:
 
 2 - A presente deliberação produz efeitos imediatos e, por força da sua entrada em vigor, ficam desde já ratificados todos os actos praticados pela referida dirigente desde o dia 6 de Junho de 2010 no seu âmbito material e territorial de aplicação.
 
-4.Maio.2011. - O Presidente, pelo Conselho Directivo, Edmundo Martinho.
+4.Maio.2011. - O Presidente, pelo Conselho Directivo, [nome].
 
 204791412

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -157,7 +159,7 @@ A gestão, operação, limpeza, manutenção e vigilância do parque de estacion
 
 a) Pagamento no balcão de atendimento da Junta de Freguesia de Campolide, durante o horário de expediente;
 
-b) Transferência ou depósito na conta da Junta de Freguesia de Campolide com o NIB 0035 0200 00009849730 53 - Caixa Geral de Depósitos, com expressa indicação do subscritor/beneficiário identificado com o número do pedido.
+b) Transferência ou depósito na conta da Junta de Freguesia de Campolide com o NIB [número] - Caixa Geral de Depósitos, com expressa indicação do subscritor/beneficiário identificado com o número do pedido.
 
 ###### Artigo 5.º — Delimitação do Espaço
 

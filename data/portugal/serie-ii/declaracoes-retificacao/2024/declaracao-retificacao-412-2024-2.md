@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter saído com inexatidão o [Aviso n.º 9029/2024/2](https://diariodarepubl
 
 Onde se lê:
 
-"Assim, nos termos do n.º 1 do artigo 3.º da Portaria n.º 380/2012 de 22 de novembro, e após ouvidas as entidades certificadoras, associações e federações representativas do setor, considero estarem reunidas as condições para se incluir à lista de castas anexa à referida portaria, a casta branca "Pinot Meunier" (PRT60031)."
+"Assim, nos termos do n.º 1 do artigo 3.º da Portaria n.º 380/2012 de 22 de novembro, e após ouvidas as entidades certificadoras, associações e federações representativas do setor, considero estarem reunidas as condições para se incluir à lista de castas anexa à referida portaria, a casta branca "[nome]" (PRT60031)."
 
 deve ler-se:
 
-"Assim, nos termos do n.º 1 do artigo 3.º da Portaria n.º 380/2012, de 22 de novembro, e após ouvidas as entidades certificadoras, associações e federações representativas do setor, considero estarem reunidas as condições para se incluir à lista de castas anexa à referida portaria, a casta tinta "Pinot Meunier" (PRT60031)."
+"Assim, nos termos do n.º 1 do artigo 3.º da Portaria n.º 380/2012, de 22 de novembro, e após ouvidas as entidades certificadoras, associações e federações representativas do setor, considero estarem reunidas as condições para se incluir à lista de castas anexa à referida portaria, a casta tinta "[nome]" (PRT60031)."
 
 9 de maio de 2024. - O Presidente do Conselho Diretivo, Bernardo Gouvêa.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +89,8 @@ Declaração de rectificação n.º 542/2010
 
 Declaração de rectificação do aviso n.º 119, publicado no Diário da República, 2.ª série, n.º 252, de 31 de Dezembro de 2009 - contrato individual de trabalho em funções públicas por tempo indeterminado.
 
-Para os devidos efeitos informa-se que, por lapso, o concurso mencionado em epígrafe saiu com inexactidão. Assim, onde se lê «Nuno Alexandre da Costa Carneiro a partir de 01 de Julho de 2009» deverá ler-se «Ricardo Miguel Oliveira Ferreira a partir de 1 de Julho de 2009».
+Para os devidos efeitos informa-se que, por lapso, o concurso mencionado em epígrafe saiu com inexactidão. Assim, onde se lê «[nome] a partir de 01 de Julho de 2009» deverá ler-se «[nome] a partir de 1 de Julho de 2009».
 
-4 de Janeiro de 2010. - Por subdelegação de competências da Vereadora do Departamento de Recursos Humanos, o Director de Departamento, Carlos Santos.
+4 de Janeiro de 2010. - Por subdelegação de competências da Vereadora do Departamento de Recursos Humanos, o Director de Departamento, [nome].
 
 302934358

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 1145/2009
 
 Declara-se que, para os devidos efeitos que o aviso de reclassificação de funcionários da Lipor, constante do Aviso n.º 92/2009, publicado no Diário da República, 2.ª série, n.º 1 de 2 Janeiro de 2009, saiu com as seguintes inexactidões que agora se rectificam:
 
-Assim onde se lê «António Sousa Moutinho, ferreiro, escalão 1, índice 142, em auxiliar administrativo, escalão 1, índice 195» deve ler-se: «António Sousa Moutinho, ferreiro, escalão 1, índice 142, em auxiliar administrativo, escalão 3, índice 146.» (Não carece de fiscalização prévia do Tribunal de Contas.)
+Assim onde se lê «[nome], ferreiro, escalão 1, índice 142, em auxiliar administrativo, escalão 1, índice 195» deve ler-se: «[nome], ferreiro, escalão 1, índice 142, em auxiliar administrativo, escalão 3, índice 146.» (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 19 de Março de 2009. - O Presidente do Conselho de Administração, José Macedo Vieira.
 

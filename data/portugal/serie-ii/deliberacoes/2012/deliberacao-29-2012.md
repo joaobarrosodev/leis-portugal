@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei
 
 Considerando que o lugar de Diretor de Departamento de Instalações e Equipamentos se encontra vago por aposentação do anterior titular e que se torna urgente garantir o normal funcionamento desta unidade orgânica;
 
-O Conselho Diretivo delibera, ao abrigo dos diplomas legais supracitados, nomear, em regime de substituição, como Diretor de Departamento de Instalações e Equipamentos, cargo de direção intermédia de 1.º grau, previsto nos Estatutos da ARSC,I. P., aprovados pela Portaria n.º 650/2007, de 30 de maio e no Regulamento Interno da ARSC, I. P., aprovado pela deliberação n.º 754/2010, de 26 de abril de 2010, o Licenciado António Manuel Duarte Branco, Técnico Superior, cujo currículo académico e profissional, anexo à presente deliberação, evidencia perfil adequado e demonstrativo da aptidão e da experiência profissional, formação e conhecimento organizacional necessários para o desempenho do referido cargo.
+O Conselho Diretivo delibera, ao abrigo dos diplomas legais supracitados, nomear, em regime de substituição, como Diretor de Departamento de Instalações e Equipamentos, cargo de direção intermédia de 1.º grau, previsto nos Estatutos da ARSC,I. P., aprovados pela Portaria n.º 650/2007, de 30 de maio e no Regulamento Interno da ARSC, I. P., aprovado pela deliberação n.º 754/2010, de 26 de abril de 2010, o Licenciado [nome], Técnico Superior, cujo currículo académico e profissional, anexo à presente deliberação, evidencia perfil adequado e demonstrativo da aptidão e da experiência profissional, formação e conhecimento organizacional necessários para o desempenho do referido cargo.
 
 A presente deliberação produz efeitos a 2 de janeiro de 2012
 
@@ -103,13 +105,13 @@ A presente deliberação produz efeitos a 2 de janeiro de 2012
 
 Dados biográficos:
 
-António Manuel Duarte Branco, nasceu a [data], em Coimbra. Casado, com dois filhos.
+[nome], nasceu a [data], em Coimbra. Casado, com dois filhos.
 
 Principais habilitações académicas e profissionais:
 
 Licenciatura em Engenharia Civil, pela Universidade de Coimbra.
 
-Membro Sénior da Ordem dos Engenheiros com a cédula profissional n.º 13 712.
+Membro Sénior da Ordem dos Engenheiros com a cédula profissional n.º [número].
 
 Curso de Pós-Graduação em Conservação e Reabilitação de Edifícios, pela Universidade de Coimbra.
 

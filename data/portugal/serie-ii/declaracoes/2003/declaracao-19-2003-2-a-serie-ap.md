@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,16 +94,16 @@ validation:
 
 Declaração n.º 19/2003 (2.ª série) - AP. - Torna-se público que a Assembleia Municipal de Viseu, em sessão ordinária realizada no dia 30 de Junho de 2003, deliberou aprovar, por unanimidade, a proposta da Câmara Municipal onde é requerida a declaração de utilidade pública da expropriação, com carácter de urgência, das parcelas de terreno abaixo indicadas e identificadas na planta anexa.
 
-Parcela n.º 8 - com a área total de 3369 m2, sita na Quinta de Santa Luzia, inscrita na matriz sob o n.º 614R e n.º 611R da freguesia de Ranhados, a destacar do prédio com as seguintes confrontações: artigo 614R - norte com Ricardo Augusto, nascente com estrada camarária, sul com caminho público e poente com caminho público; artigo 611R - norte com caminho público, nascente com Francisco José Peixoto, sul com o próprio, e poente com António da Fonseca. Os proprietários são: Laurinda Irene Marques Albuquerque, casada com Luís Manuel de Almeida Santos, Maria Madalena Marques Albuquerque, casada com Fernando Monteiro Lopes da Costa, e Augusto Marques Coelho de Albuquerque, casado com Maria Judite Novais Ribeiro.
+Parcela n.º 8 - com a área total de 3369 m2, sita na Quinta de Santa Luzia, inscrita na matriz sob o n.º [número]R e n.º 611R da freguesia de Ranhados, a destacar do prédio com as seguintes confrontações: artigo 614R - norte com [nome], nascente com estrada camarária, sul com caminho público e poente com caminho público; artigo 611R - norte com caminho público, nascente com [nome], sul com o próprio, e poente com [nome]. Os proprietários são: [nome], casada com [nome], [nome], casada com [nome], e [nome], casado com [nome].
 
-Parcela n.º 161 - com a área total de 10 272 m2, sita na Quinta de Santa Luzia, inscrita na matriz sob o n.º 1335, da freguesia de Ranhados, a destacar do prédio, com as seguintes confrontações: norte com caminho, nascente com caminho, sul com o próprio e poente com Casimiro de Figueiredo Pereira. Os proprietários são: Urbanização de Santa Luzia, L.da, com hipoteca a favor da Caixa Geral de Depósitos.
+Parcela n.º 161 - com a área total de 10 272 m2, sita na Quinta de Santa Luzia, inscrita na matriz sob o n.º [número], da freguesia de Ranhados, a destacar do prédio, com as seguintes confrontações: norte com caminho, nascente com caminho, sul com o próprio e poente com [nome]. Os proprietários são: Urbanização de Santa Luzia, L.da, com hipoteca a favor da Caixa Geral de Depósitos.
 
-Parcela n.º 164 - com a área total de 1031 m2, sita na Quinta do Barreiro, inscrita na matriz sob o n.º 558, da freguesia de Ranhados, a destacar do prédio com as seguintes confrontações: norte com estrada nacional, nascente com Dr. Afonso de Melo, sul com Amadeu Lopes Machado e poente com Adolfo Coelho de Moura. Os proprietários são: José Luís de Figueiredo Pereira e Silva, casado com Maria Teresa Lubélia Vaz Duarte.
+Parcela n.º 164 - com a área total de 1031 m2, sita na Quinta do Barreiro, inscrita na matriz sob o n.º [número], da freguesia de Ranhados, a destacar do prédio com as seguintes confrontações: norte com estrada nacional, nascente com Dr. [nome], sul com [nome] e poente com [nome]. Os proprietários são: [nome], casado com [nome].
 
 A expropriação destina-se à construção da 1.ª Circular Sul - 4.ª fase (ligação da EN 231 à EN 16).
 
 A referida autorização foi proferida ao abrigo do n.º 2 do artigo 14.º do Código de Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, no uso da competência determinada no n.º 7, alínea c), do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro.
 
-9 Julho de 2003. - Por delegação do Presidente da Câmara, o Vice-Presidente, Joaquim Américo Correia Nunes.
+9 Julho de 2003. - Por delegação do Presidente da Câmara, o Vice-Presidente, [nome].
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2003/08/186122000/0011800119.pdf)

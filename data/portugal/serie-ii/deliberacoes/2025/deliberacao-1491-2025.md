@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:957611782:por
 title: Deliberação n.º 1491/2025
 short_title: null
-summary: Cessação, a seu pedido, do cargo de diretora do Departamento de Investigação, Formação e Documentação, de Helena
-  Maria de Sousa Ferreira e Teixeira.
+summary: Cessação, a seu pedido, do cargo de diretora do Departamento de Investigação, Formação e Documentação, de [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação n.º 1491/2025
 
-Torna-se público que, por deliberação do Conselho Diretivo do INMLCF, I. P., proferida em sessão de 6 de novembro de 2025, foi deferido o pedido de cessação da comissão de serviço para o exercício do cargo de Diretora do Departamento de Investigação, Formação e Documentação do mesmo Instituto, da Especialista Superior de Medicina Legal Helena Maria de Sousa Ferreira e Teixeira, nos termos e ao abrigo da alínea i), do n.º 1 do artigo 25.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, com efeitos a 31 de janeiro de 2026.
+Torna-se público que, por deliberação do Conselho Diretivo do INMLCF, I. P., proferida em sessão de 6 de novembro de 2025, foi deferido o pedido de cessação da comissão de serviço para o exercício do cargo de Diretora do Departamento de Investigação, Formação e Documentação do mesmo Instituto, da Especialista Superior de Medicina Legal [nome], nos termos e ao abrigo da alínea i), do n.º 1 do artigo 25.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, com efeitos a 31 de janeiro de 2026.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

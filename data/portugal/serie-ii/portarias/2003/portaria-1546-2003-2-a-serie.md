@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Portaria n.º 1546/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-SMOR INF (19395873) João Alves Branco - passa à situação de reserva, nos termos da alínea b) do n.º 1 do artigo 152.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 12 de Setembro de 2003. Fica com a remuneração mensal de Euro 1878,86. Conta 34 anos, 8 meses e 0 dias de serviço, nos termos do artigo 45.º do EMFAR.
+SMOR INF ([número]) [nome] - passa à situação de reserva, nos termos da alínea b) do n.º 1 do artigo 152.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 12 de Setembro de 2003. Fica com a remuneração mensal de Euro 1878,86. Conta 34 anos, 8 meses e 0 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 30 de Outubro de 2003. - Por subdelegação do Chefe do Estado-Maior do Exército, o Director, José Manuel Freire Nogueira, major-general.

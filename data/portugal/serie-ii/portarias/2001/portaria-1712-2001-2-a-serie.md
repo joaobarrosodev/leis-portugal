@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ Portaria n.º 1712/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 a) TPAA:
 
-SOL SI RV/RC-E (130491-H) Nuno Alexandre Cortes Marmota Marques, CFMTFA.
+SOL SI RV/RC-E ([número]) [nome], CFMTFA.
 
 Conta a antiguidade e os efeitos administrativos desde 7 de Setembro de 2001.
 
-20 de Setembro de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+20 de Setembro de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal, [nome], TGEN/PILAV.

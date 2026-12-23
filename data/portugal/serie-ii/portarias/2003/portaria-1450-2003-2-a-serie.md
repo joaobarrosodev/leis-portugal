@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Portaria n.º 1450/2003 (2.ª série)
 
-Portaria n.º 1450/2003 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada ingressar o capelão militar eventual graduado em alferes 9101903, Rui Miguel Martins Tereso, na Marinha, em regime de contrato, ao abrigo do n.º 2 do artigo 13.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), de 26 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444), de 6 de Março, e graduar no posto de subtenente a contar de 12 de Setembro de 2003 deixando na mesma data de estar graduado no posto de alferes.
+Portaria n.º 1450/2003 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada ingressar o capelão militar eventual graduado em alferes [número], [nome], na Marinha, em regime de contrato, ao abrigo do n.º 2 do artigo 13.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), de 26 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444), de 6 de Março, e graduar no posto de subtenente a contar de 12 de Setembro de 2003 deixando na mesma data de estar graduado no posto de alferes.
 
 12 de Novembro de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

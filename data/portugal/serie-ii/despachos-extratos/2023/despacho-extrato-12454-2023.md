@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:225214739:por
 title: Despacho (extrato) n.º 12454/2023
 short_title: null
-summary: Contratação dos docentes Cesário Mil-Homens, Mário Carvalho, Anabela Pereira, Jorge Raposo, Mário Lopes, Ricardo
-  Alves, Telmo Silva, Maria de Fátima Peixoto, João Paulo Pedro, Carlos Touret, Hélder Gonçalves, João Pereira, Lionel Louro,
-  Nuno Silva, Rosa Diogo, Rosália Rodrigues, Brígida Lopes, Tiago Cacheiro e Ruben Loureiro
+summary: Contratação dos docentes [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome],
+  [nome], [nome], [nome], [nome], [nome], [nome], [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,59 +89,59 @@ Por despachos do Presidente do Instituto Politécnico de Tomar:
 
 De 05/09/2023:
 
-Cesário Garcia Mil-Homens - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de acumulação e a tempo parcial de 50 % do Instituto Politécnico de Tomar, com início a 25 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 50 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de acumulação e a tempo parcial de 50 % do Instituto Politécnico de Tomar, com início a 25 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 50 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
-Mário Miguel de Jesus Carvalho - Contrato de trabalho em funções públicas a termo resolutivo certo como Professor Adjunto Convidado, em regime de tempo parcial de 50 % do Instituto Politécnico de Tomar, com início a 11 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 50 % do escalão 1, índice 185, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Professor Adjunto Convidado, em regime de tempo parcial de 50 % do Instituto Politécnico de Tomar, com início a 11 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 50 % do escalão 1, índice 185, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
 De 06/09/2023:
 
-Anabela da Cruz Pereira - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidada, em regime de tempo parcial de 59 % do Instituto Politécnico de Tomar, com início a 11 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 59 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidada, em regime de tempo parcial de 59 % do Instituto Politécnico de Tomar, com início a 11 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 59 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
-Jorge Rafael Nogueira Raposo - Contrato de trabalho em funções públicas a termo resolutivo certo como Professor Adjunto Convidado, em regime de tempo integral do Instituto Politécnico de Tomar, com início a 11 de setembro de 2023 e término a 31 de julho de 2024, auferindo a remuneração correspondente a 100 % do escalão 1, índice 185, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Professor Adjunto Convidado, em regime de tempo integral do Instituto Politécnico de Tomar, com início a 11 de setembro de 2023 e término a 31 de julho de 2024, auferindo a remuneração correspondente a 100 % do escalão 1, índice 185, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
-Mário Rui Betes Rodrigues Lopes - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de tempo parcial de 45 % Instituto Politécnico de Tomar, com início a 11 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 45 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de tempo parcial de 45 % Instituto Politécnico de Tomar, com início a 11 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 45 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
-Ricardo Botelho Alves - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de tempo parcial de 45 % Instituto Politécnico de Tomar, com início a 11 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 45 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de tempo parcial de 45 % Instituto Politécnico de Tomar, com início a 11 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 45 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
 De 07/09/2023:
 
-Telmo Alexandre Mendes Pereira da Silva - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de tempo parcial de 25 % do Instituto Politécnico de Tomar, com início a 11 de setembro de 2023 e término a 28 de fevereiro de 2024, auferindo a remuneração correspondente a 25 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de tempo parcial de 25 % do Instituto Politécnico de Tomar, com início a 11 de setembro de 2023 e término a 28 de fevereiro de 2024, auferindo a remuneração correspondente a 25 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
 De 08/09/2023:
 
-Maria de Fátima Matos Navalho da Silva Peixoto - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidada, em regime de tempo parcial de 59 % do Instituto Politécnico de Tomar, com início a 18 de setembro de 2023 e término a 28 de fevereiro de 2024, auferindo a remuneração correspondente a 59 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidada, em regime de tempo parcial de 59 % do Instituto Politécnico de Tomar, com início a 18 de setembro de 2023 e término a 28 de fevereiro de 2024, auferindo a remuneração correspondente a 59 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
 De 13/09/2023:
 
-João Paulo Mateus Pedro - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de acumulação e a tempo parcial de 25 % do Instituto Politécnico de Tomar, com início a 18 de setembro de 2023 e término a 30 de novembro de 2023, auferindo a remuneração correspondente a 25 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de acumulação e a tempo parcial de 25 % do Instituto Politécnico de Tomar, com início a 18 de setembro de 2023 e término a 30 de novembro de 2023, auferindo a remuneração correspondente a 25 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
 De 14/09/2023:
 
-Carlos Manuel Gaspar Touret - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de tempo parcial de 30 % do Instituto Politécnico de Tomar, com início a 15 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 30 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de tempo parcial de 30 % do Instituto Politécnico de Tomar, com início a 15 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 30 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
 De 15/09/2023:
 
-Hélder Filipe Marques Pereira Gonçalves - Contrato de trabalho em funções públicas a termo resolutivo certo como Professor Adjunto Convidado, em regime de acumulação e a tempo parcial de 50 % do Instituto Politécnico de Tomar, com início a 18 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 50 % do escalão 1, índice 185, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Professor Adjunto Convidado, em regime de acumulação e a tempo parcial de 50 % do Instituto Politécnico de Tomar, com início a 18 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 50 % do escalão 1, índice 185, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
-João Ricardo Mendes de Freitas Pereira - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de tempo parcial de 59 % do Instituto Politécnico de Tomar, com início a 18 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 59 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de tempo parcial de 59 % do Instituto Politécnico de Tomar, com início a 18 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 59 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
-Lionel Martins Louro - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de tempo parcial de 59 % do Instituto Politécnico de Tomar, com início a 18 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 59 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de tempo parcial de 59 % do Instituto Politécnico de Tomar, com início a 18 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 59 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
-Nuno André Mourisco Ferreira da Silva - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de tempo parcial de 59 % do Instituto Politécnico de Tomar, com início a 18 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 59 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de tempo parcial de 59 % do Instituto Politécnico de Tomar, com início a 18 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 59 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
-Rosa Catarina Sousa Diogo - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidada, em regime de tempo parcial de 20 % do Instituto Politécnico de Tomar, com início a 18 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 20 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidada, em regime de tempo parcial de 20 % do Instituto Politécnico de Tomar, com início a 18 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 20 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
-Rosália Isabel Duarte Rodrigues - Contrato de trabalho em funções públicas a termo resolutivo certo como Professora Adjunta Convidada, em regime de acumulação e a tempo parcial de 25 % do Instituto Politécnico de Tomar, com início a 19 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 25 % do escalão 1, índice 185, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Professora Adjunta Convidada, em regime de acumulação e a tempo parcial de 25 % do Instituto Politécnico de Tomar, com início a 19 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 25 % do escalão 1, índice 185, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
 De 18/09/2023:
 
-Brígida Alexandra Brás Lopes - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidada, em regime de tempo parcial de 25 % do Instituto Politécnico de Tomar, com início a 22 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 25 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidada, em regime de tempo parcial de 25 % do Instituto Politécnico de Tomar, com início a 22 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 25 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
-Tiago Alexandre Figueiredo Cacheiro - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de tempo parcial de 59 % do Instituto Politécnico de Tomar, com início a 25 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 59 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Assistente Convidado, em regime de tempo parcial de 59 % do Instituto Politécnico de Tomar, com início a 25 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 59 % do escalão 1, índice 100, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
 De 21/09/2023:
 
-Ruben Joaquim Pinto Loureiro - Contrato de trabalho em funções públicas a termo resolutivo certo como Professor Adjunto Convidado, em regime de tempo parcial de 45 % do Instituto Politécnico de Tomar, com início a 22 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 45 % do escalão 1, índice 185, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
+[nome] - Contrato de trabalho em funções públicas a termo resolutivo certo como Professor Adjunto Convidado, em regime de tempo parcial de 45 % do Instituto Politécnico de Tomar, com início a 22 de setembro de 2023 e término a 27 de dezembro de 2023, auferindo a remuneração correspondente a 45 % do escalão 1, índice 185, constante do estatuto remuneratório do pessoal docente do Ensino Superior Politécnico para esta categoria.
 
 (Contratações isentas de fiscalização prévia por parte do Tribunal de Contas.)
 

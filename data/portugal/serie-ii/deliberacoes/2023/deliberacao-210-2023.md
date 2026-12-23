@@ -4,7 +4,7 @@ id: pt:dre:207880990:por
 title: Deliberação n.º 210/2023
 short_title: null
 summary: Delegação dos poderes necessários à celebração e outorga de contratos de prestação de serviços telefónicos e de Internet
-  no vogal tesoureiro do Conselho Regional de Coimbra da Ordem dos Advogados, Dr. Filipe Veiga de Oliveira
+  no vogal tesoureiro do Conselho Regional de Coimbra da Ordem dos Advogados, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 210/2023
 
-O Conselho Regional de Coimbra da Ordem dos Advogados, reunido em sessão ordinária de 02 de fevereiro de 2023 deliberou, ao abrigo das disposições conjugadas do n.º 1 artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), publicado no Diário da República, 1.ª Série, n.º 4, de 7 de janeiro de 2015, e do n.º 2 do artigo 54.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 09 de setembro, delegar, com efeitos imediatos, no seu Vogal Tesoureiro, Senhor Dr. Filipe Veiga de Oliveira, os poderes necessários à celebração e outorga de contratos de prestação de serviços telefónicos e de internet - designadamente, para efeitos de portabilidade dos números atribuídos aos órgãos supramencionados - sua alteração, aditamento e resolução.
+O Conselho Regional de Coimbra da Ordem dos Advogados, reunido em sessão ordinária de 02 de fevereiro de 2023 deliberou, ao abrigo das disposições conjugadas do n.º 1 artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), publicado no Diário da República, 1.ª Série, n.º 4, de 7 de janeiro de 2015, e do n.º 2 do artigo 54.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 09 de setembro, delegar, com efeitos imediatos, no seu Vogal Tesoureiro, Senhor Dr. [nome], os poderes necessários à celebração e outorga de contratos de prestação de serviços telefónicos e de internet - designadamente, para efeitos de portabilidade dos números atribuídos aos órgãos supramencionados - sua alteração, aditamento e resolução.
 
 2 de fevereiro de 2023. - A Presidente do Conselho Regional de Coimbra da Ordem dos Advogados, Teresa Letras.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1919752:por
 title: Deliberação n.º 321/2007
 short_title: null
-summary: Nomeação por transferência de Paulo de Mesquita Vieira Dias, para o Centro de Saúde da Chamusca
+summary: Nomeação por transferência de [nome], para o Centro de Saúde da Chamusca
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Deliberação n.º 321/2007
 
-Por deliberação de 18 de Janeiro de 2007 do presidente do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, Paulo de Mesquita Vieira Dias foi nomeado por transferência, ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, conjugado com o [Decreto-Lei n.º 101/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2003-540844), do quadro de pessoal do Centro Hospitalar do Médio Tejo, E. P. E., Abrantes, com a categoria de técnico principal de radiologia, da carreira técnica de diagnóstico e terapêutica, para o Centro de Saúde da Chamusca.
+Por deliberação de 18 de Janeiro de 2007 do presidente do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, [nome] foi nomeado por transferência, ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, conjugado com o [Decreto-Lei n.º 101/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2003-540844), do quadro de pessoal do Centro Hospitalar do Médio Tejo, E. P. E., Abrantes, com a categoria de técnico principal de radiologia, da carreira técnica de diagnóstico e terapêutica, para o Centro de Saúde da Chamusca.
 
 2 de Fevereiro de 2007. - O Director de Serviços, Carlos Manuel Marques Ferreira.

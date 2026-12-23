@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Declaração n.º 234/2004 (2.ª série)
 
-Declaração n.º 234/2004 (2.ª série). - Torna-se público que, por despacho do subdirector-geral do Ordenamento do Território e Desenvolvimento Urbano de 6 de Agosto de 2004, foi determinado o registo do Plano de Pormenor da Seca do Bacalhau, integrado no âmbito do Programa Polis, no município de Vila do Conde, cujo Regulamento e planta de implantação se publicam em anexo.
+Declaração n.º 234/2004 (2.ª série). - Torna-se público que, por despacho do subdirector-geral do Ordenamento do Território e Desenvolvimento Urbano de 6 de Agosto de 2004, foi determinado o registo do Plano de Pormenor da [nome], integrado no âmbito do Programa Polis, no município de Vila do Conde, cujo Regulamento e planta de implantação se publicam em anexo.
 
 Nos termos do disposto na alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, publica-se também em anexo a deliberação da Assembleia Municipal de Vila do Conde de 21 de Abril de 2004 que aprovou o Plano.
 
@@ -122,7 +124,7 @@ a) Acta da sessão ordinária de 27 de Fevereiro de 2004;
 
 b) Regulamento Municipal da Venda Ambulante;
 
-c) Plano de Pormenor da Seca do Bacalhau;
+c) Plano de Pormenor da [nome];
 
 d) Loteamento de um terreno sito na Avenida de Alexandre Herculano, em Vila do Conde;
 
@@ -134,13 +136,13 @@ Verificada a existência de quórum, foi aberta a sessão pelas 21 horas e 40 mi
 
 Posto à votação, foi aprovado com 54 votos a favor e 1 abstenção.
 
-C) Plano de Pormenor da Seca do Bacalhau.
+C) Plano de Pormenor da [nome].
 
 É fotocópia de parte da acta da sessão ordinária da Assembleia Municipal realizada em 21 de Abril de 2004, devidamente aprovada, o que certifico.
 
 Vila do Conde e Secretaria da Câmara Municipal, 23 de Junho de 2004. - O Director de Departamento, (Assinatura ilegível.)"
 
-Regulamento do Plano de Pormenor da Seca do Bacalhau
+Regulamento do Plano de Pormenor da [nome]
 
 Vila do Conde
 
@@ -148,7 +150,7 @@ Vila do Conde
 
 ###### Artigo 1.º — Âmbito
 
-1 - O presente Regulamento disciplina a ocupação e o uso do solo da área abrangida pelo Plano de Pormenor da Seca do Bacalhau em Vila do Conde, adiante designado por Plano, definindo com detalhe a forma e ordenamento do espaço de uso colectivo e as regras de gestão urbanística a aplicar, servindo ainda de base aos projectos de execução de infra-estruturas, de arquitectura dos edifícios e dos espaços exteriores.
+1 - O presente Regulamento disciplina a ocupação e o uso do solo da área abrangida pelo Plano de Pormenor da [nome] em Vila do Conde, adiante designado por Plano, definindo com detalhe a forma e ordenamento do espaço de uso colectivo e as regras de gestão urbanística a aplicar, servindo ainda de base aos projectos de execução de infra-estruturas, de arquitectura dos edifícios e dos espaços exteriores.
 
 2 - As acções de construção e atribuição ou alteração de uso, bem como qualquer outra acção de que resulte a alteração do relevo do solo, têm de respeitar, para além do disposto na legislação directamente aplicável, o disposto no presente Regulamento e nas plantas de implantação e condicionantes.
 

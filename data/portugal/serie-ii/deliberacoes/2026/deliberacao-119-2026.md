@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,19 +103,19 @@ Nos termos da alínea p) do n.º 1 do artigo 16.º, do n.º 1 do artigo 18.º e 
 
 1 - Delegar nos trabalhadores da ASF seguidamente identificados, os poderes necessários para a realização dos atos compreendidos no perfil de “Utilizador autorizado” - previsto na alínea c) do n.º 1 da Cláusula 1.ª do Anexo II à [Resolução n.º 3/2022-PG](https://diariodarepublica.pt/dr/detalhe/resolucao/3-2022-181847611), do Tribunal de Contas -, em nome e representação da Autoridade de Supervisão de Seguros e Fundos de Pensões:
 
-a) Manuel Cardoso Neves Teves Vieira, Coordenador do Núcleo de Contratação Pública (NCP) do Departamento de Compras e Património (DCP);
+a) [nome], Coordenador do Núcleo de Contratação Pública (NCP) do Departamento de Compras e Património (DCP);
 
-b) Andreia Patrícia Duarte da Costa Cruz, Jurista no NCP;
+b) [nome], Jurista no NCP;
 
-c) Diogo Filipe dos Santos Silva, Jurista no NCP;
+c) [nome], Jurista no NCP;
 
-d) Luísa Margarida Costa Viegas do Carmo, Jurista no NCP;
+d) [nome], Jurista no NCP;
 
-e) Maria de Fátima Saraiva da Costa, Jurista no NCP;
+e) [nome], Jurista no NCP;
 
-f) Pedro Daniel dos Santos Nicolau Inês, Jurista no NCP; e
+f) [nome], Jurista no NCP; e
 
-g) Rita Isabel de Azevedo Santinho Martins, Jurista no NCP.
+g) [nome], Jurista no NCP.
 
 2 - Que a presente deliberação tem efeitos imediatos.
 

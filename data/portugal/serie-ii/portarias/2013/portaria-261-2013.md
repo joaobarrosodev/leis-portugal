@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3329193:por
 title: Portaria n.º 261/2013
 short_title: null
-summary: Concessão da medalha da defesa nacional, de 3.ª classe, ao Técnico Superior Marco António Alves Silva Ermidas
+summary: Concessão da medalha da defesa nacional, de 3.ª classe, ao Técnico Superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 261/2013
 
-Atento o louvor concedido pelo Diretor-Geral da Polícia Judiciária Militar, em 4 de junho de 2012, ao Técnico Superior Marco António Alves Silva Ermidas, considero que o seu desempenho nas funções que lhe foram confiadas neste corpo superior de polícia criminal satisfaz os requisitos expressos no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, porquanto a sua ação contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Atento o louvor concedido pelo Diretor-Geral da Polícia Judiciária Militar, em 4 de junho de 2012, ao Técnico Superior [nome], considero que o seu desempenho nas funções que lhe foram confiadas neste corpo superior de polícia criminal satisfaz os requisitos expressos no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, porquanto a sua ação contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e alínea c) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha da defesa nacional, de 3.ª classe, ao Técnico Superior Marco António Alves Silva Ermidas.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e alínea c) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha da defesa nacional, de 3.ª classe, ao Técnico Superior [nome].
 
 23 de abril de 2013. - O Ministro da Defesa Nacional, José Pedro Correia de Aguiar-Branco.
 

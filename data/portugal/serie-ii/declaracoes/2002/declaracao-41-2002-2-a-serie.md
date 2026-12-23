@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 41/2002 (2.ª série)
 
-Declaração n.º 41/2002 (2.ª série). - Nos termos do artigo 42.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, a candidata Maria Adelaide Ferreira Lopes de Figueiredo, classificada em 2.º lugar, é deduzida da lista de classificação final do concurso interno de acesso misto para a categoria de assistente administrativo principal da carreira de assistente administrativo, a que se refere o aviso n.º 8914/2001, publicado no Diário da República, 2.ª série, n.º 159, de 11 de Julho de 2001, em virtude de recusa de aceitação da nomeação. (Isento de fiscalização prévia do Tribunal de Contas.)
+Declaração n.º 41/2002 (2.ª série). - Nos termos do artigo 42.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, a candidata [nome], classificada em 2.º lugar, é deduzida da lista de classificação final do concurso interno de acesso misto para a categoria de assistente administrativo principal da carreira de assistente administrativo, a que se refere o aviso n.º 8914/2001, publicado no Diário da República, 2.ª série, n.º 159, de 11 de Julho de 2001, em virtude de recusa de aceitação da nomeação. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Janeiro de 2002. - A Chefe de Divisão de Formação e Gestão dos Recursos Humanos, Teresa C. Paiva de Almeida.

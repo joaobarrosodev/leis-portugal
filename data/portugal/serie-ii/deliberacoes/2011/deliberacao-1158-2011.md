@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2230321:por
 title: Deliberação n.º 1158/2011
 short_title: null
-summary: Autorização para acumulação de funções privadas da assistente técnica Maria de Lurdes Neves Henriques Pereira
+summary: Autorização para acumulação de funções privadas da assistente técnica [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Maternidade Dr. Alfredo da Costa de 19-04-2011, proferida por competência própria:
 
-Maria de Lurdes Neves Henriques Pereira, Assistente Técnica do Mapa de Pessoal desta Maternidade, autorizada a acumular funções de natureza privada 5.ª Agência - Estratégias de Gestão e Marketing, Lda., nos termos do disposto nos artigos 25.º e seguintes da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro.
+[nome], Assistente Técnica do Mapa de Pessoal desta Maternidade, autorizada a acumular funções de natureza privada 5.ª Agência - Estratégias de Gestão e Marketing, Lda., nos termos do disposto nos artigos 25.º e seguintes da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro.
 
 9 de Maio de 2011. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias, mestre.
 

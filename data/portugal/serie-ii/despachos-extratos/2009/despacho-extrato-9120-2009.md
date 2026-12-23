@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1143512:por
 title: Despacho (extracto) n.º 9120/2009
 short_title: null
-summary: Nomeação do Prof. Doutor José António Ferreira Machado no cargo de director da Faculdade de Economia da Universidade
-  Nova de Lisboa
+summary: Nomeação do Prof. [nome] no cargo de director da Faculdade de Economia da Universidade Nova de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Despacho (extracto) n.º 9120/2009
 
-Por despacho de 23 de Março de 2009, do Reitor da Universidade Nova de Lisboa, foi o Doutor José António Ferreira Machado, Professor Catedrático da Faculdade de Economia da Universidade Nova de Lisboa, nomeado, procedido de eleição e por urgente conveniência de serviço, no cargo de Director da mesma Faculdade, pelo período de quatro anos, com efeitos a partir da data do despacho.
+Por despacho de 23 de Março de 2009, do Reitor da Universidade Nova de Lisboa, foi o Doutor [nome], Professor Catedrático da Faculdade de Economia da Universidade Nova de Lisboa, nomeado, procedido de eleição e por urgente conveniência de serviço, no cargo de Director da mesma Faculdade, pelo período de quatro anos, com efeitos a partir da data do despacho.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

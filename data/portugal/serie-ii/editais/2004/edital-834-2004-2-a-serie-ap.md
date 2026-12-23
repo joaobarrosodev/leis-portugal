@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -908,7 +910,7 @@ c) Os pisos superiores sejam destinados à habitação.
 
 6 - Sem prejuízo do disposto nos números anteriores, está dispensada da apresentação do estudo de tráfego previsto no artigo 39.º, a alteração do uso do rés-do-chão dos edifícios situados nos seguintes eixos:
 
-a) Avenida de Sá da Bandeira e Ruas de Tenente Valadim, Lourenço Almeida de Azevedo, Almeida Garrett, Alexandre Herculano, Oliveira de Matos e Castro Mattoso;
+a) Avenida de Sá da Bandeira e Ruas de Tenente Valadim, [nome], Almeida Garrett, [nome], [nome];
 
 b) Rua de Bernardo de Albuquerque;
 
@@ -3582,7 +3584,7 @@ Autorização das operações de loteamento
 
 5 - Extractos das plantas de implantação e de condicionantes do plano de pormenor, assinalando devidamente a área objecto da operação.
 
-6 - Planta de localização e enquadramento à escala a fornecer pela Câmara Municipal, assinalando devidamente os limites da área objecto da operação, incluindo uma faixa envolvente com dimensão adequada à avaliação da integração da operação na área em que se insere, assinalando os elementos ou valores naturais e construídos, infra-estruturas existentes e as servidões administrativas e restrições de utilidade pública, incluindo os solos abrangidos pelos regimes de RAN e REN.
+6 - Planta de localização e enquadramento à escala a fornecer pela Câmara Municipal, assinalando devidamente os limites da área objecto da operação, incluindo uma faixa envolvente com dimensão adequada à avaliação da integração da operação na área em que se insere, assinalando os elementos ou valores naturais e construídos, infra-estruturas existentes e as servidões administrativas e restrições de utilidade pública, incluindo os solos abrangidos pelos regimes de [nome].
 
 7 - Declaração conjunta, nos termos do disposto no [Decreto-Lei n.º 292/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/292-1995-689635), de 14 de Novembro, dos técnicos que integram a equipa técnica, com identificação do coordenador técnico do projecto.
 
@@ -3626,7 +3628,7 @@ Licenciamento das operações de loteamento
 
 5 - Extractos das plantas de ordenamento e de condicionantes do plano municipal de ordenamento do território vigente, de maior pormenor, assinalando a área objecto da operação.
 
-6 - Planta de localização e enquadramento à escala a fornecer pela Câmara Municipal, assinalando devidamente os limites da área objecto da operação, incluindo uma faixa envolvente com dimensão adequada à avaliação da integração da operação na área em que se insere, assinalando os elementos ou valores naturais e construídos, infra-estruturas existentes e as servidões administrativas e restrições de utilidade pública, incluindo os solos abrangidos pelos regimes de RAN e REN. (ver nota a)
+6 - Planta de localização e enquadramento à escala a fornecer pela Câmara Municipal, assinalando devidamente os limites da área objecto da operação, incluindo uma faixa envolvente com dimensão adequada à avaliação da integração da operação na área em que se insere, assinalando os elementos ou valores naturais e construídos, infra-estruturas existentes e as servidões administrativas e restrições de utilidade pública, incluindo os solos abrangidos pelos regimes de [nome]. (ver nota a)
 
 7 - Declaração conjunta, nos termos do disposto no [Decreto-Lei n.º 292/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/292-1995-689635), de 14 de Novembro, dos técnicos que integram a equipa técnica, com identificação do coordenador técnico do projecto.
 
@@ -4894,7 +4896,7 @@ b) Os dados do tipo "linha" devem utilizar geometria simples, com os elementos c
 
 c) Os dados do tipo "ponto" devem ser representados como blocos com símbolos normalizados e nunca como elementos desenhados;
 
-d) Os dados tipo "texto" devem utilizar tipos de letra True Type Font do sistema informático.
+d) Os dados tipo "texto" devem utilizar tipos de letra [nome] do sistema informático.
 
 Ficheiro CAD síntese do loteamento
 

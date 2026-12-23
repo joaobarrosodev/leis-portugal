@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1182268034:por
 title: Deliberação n.º 1170/2026
 short_title: null
-summary: Designa para o cargo de diretor de serviços de Comunicação, Marketing e Assessoria de Imprensa Maria Filomena Martinho
-  de Sousa, licenciada em Comunicação Social.
+summary: Designa para o cargo de diretor de serviços de Comunicação, Marketing e Assessoria de Imprensa [nome], licenciada
+  em Comunicação Social.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,9 +99,9 @@ validation:
 
 De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal através do [Aviso (extrato) n.º 6637/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/6637-2026-1076861646), de 25/03/2026, publicado no Diário da República, 2.ª série, n.º 16, com vista ao preenchimento do cargo de direção intermédia de 2.º grau, do cargo de Diretor de Serviços de Comunicação, Marketing e Assessoria de Imprensa.
 
-Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata Maria Filomena Martinho de Sousa, a qual preenche os requisitos legais exigidos e possui o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos do Diretor de Serviços de Comunicação, Marketing e Assessoria de Imprensa, conforme evidenciado na nota curricular que se anexa ao presente despacho.
+Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata [nome], a qual preenche os requisitos legais exigidos e possui o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos do Diretor de Serviços de Comunicação, Marketing e Assessoria de Imprensa, conforme evidenciado na nota curricular que se anexa ao presente despacho.
 
-O Conselho Diretivo da AIMA, IP, nomeado por [Resolução do Conselho de Ministros n.º 103/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/103-2024-875899344), de 8 de agosto, deliberou no dia 04 de agosto e nos termos e para efeitos dos n.os9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Diretor de Serviços de Comunicação, Marketing e Assessoria de Imprensa, Maria Filomena Martinho de Sousa, licenciada em Comunicação Social, do mapa de pessoal do Município da Chamusca, em comissão de serviço, com efeitos reportados a 3 de agosto de 2026, pelo período de três anos, renovável por iguais períodos de tempo.
+O Conselho Diretivo da AIMA, IP, nomeado por [Resolução do Conselho de Ministros n.º 103/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/103-2024-875899344), de 8 de agosto, deliberou no dia 04 de agosto e nos termos e para efeitos dos n.os9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Diretor de Serviços de Comunicação, Marketing e Assessoria de Imprensa, [nome], licenciada em Comunicação Social, do mapa de pessoal do Município da Chamusca, em comissão de serviço, com efeitos reportados a 3 de agosto de 2026, pelo período de três anos, renovável por iguais períodos de tempo.
 
 A ora designada fica autorizada a optar pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem, nos termos do disposto no n.º 3 do artigo 31.º do citado diploma legal.
 
@@ -107,24 +109,6 @@ A ora designada fica autorizada a optar pelo vencimento ou retribuição base da
 
 Nota curricular
 
-Maria Filomena Martinho de Sousa.
-
-Data de nascimento: [data].
-
-Formação académica:
-
-Licenciada em Comunicação Social pelo Instituto Superior de Línguas e Administração de Santarém.
-
-Experiência profissional:
-
-Detém experiência profissional consolidada na área da comunicação institucional, assessoria de imprensa, comunicação estratégica e gestão de equipas, em contextos organizacionais do setor público e privado.
-
-Desde fevereiro de 2022 exerce funções de Técnica Superior de Comunicação e Assessoria de Imprensa no Município da Chamusca, no Gabinete de Comunicação e Turismo, onde coordena a comunicação institucional, articula com os órgãos de comunicação social e assegura a gestão estratégica da informação municipal, bem como o planeamento, execução e avaliação das políticas de comunicação do Município. No exercício destas funções, define e implementa planos de comunicação alinhados com os objetivos estratégicos municipais, coordena conteúdos institucionais e suportes de comunicação multicanal.
-
-Entre 2020 e 2021 exerceu funções de coordenação da comunicação e marketing nas empresas Disalto, Herdade da Lisboa e Quinta do Reguengo, onde definiu e implementou estratégias de comunicação, assegurou a gestão da comunicação institucional e digital e desenvolveu projetos de marketing e eventos.
-
-Entre 2016 e 2020 exerceu funções de coordenação da comunicação interna e externa ibérica na Luís Simões, Transporte e Logística, S. A., tendo definido e implementado estratégias de comunicação interna e externa, assegurado a relação com os órgãos de comunicação social e desenvolvido projetos editoriais corporativos a nível ibérico.
-
-Entre 2001 e 2014 exerceu funções de coordenação editorial, design e paginação gráfica no Lidl & Cia, onde coordenou equipas multidisciplinares, assegurou a gestão da produção editorial e gráfica e implementou projetos de comunicação corporativa de âmbito nacional.
+[…]
 
 320052073

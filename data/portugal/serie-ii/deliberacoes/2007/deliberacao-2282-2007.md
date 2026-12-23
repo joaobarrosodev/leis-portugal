@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2548769:por
 title: Deliberação n.º 2282/2007
 short_title: null
-summary: Acumulação de funções de Carlos Requicha Ferreira
+summary: Acumulação de funções de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2282/2007
 
-Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 16 de Outubro de 2007, foi Carlos Alberto Requicha Ferreira, assistente de urologia, autorizado a acumular funções privadas nas instituições Policlínica Central da Figueira da Foz, Consultório Polivalente de São Julião e DIAGNOSTICUM - Clínica de Diagnóstico da Figueira da Foz, Lda. (Isento de fiscalização do Tribunal de Contas.)
+Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 16 de Outubro de 2007, foi [nome], assistente de urologia, autorizado a acumular funções privadas nas instituições Policlínica Central da Figueira da Foz, Consultório Polivalente de São Julião e DIAGNOSTICUM - Clínica de Diagnóstico da Figueira da Foz, Lda. (Isento de fiscalização do Tribunal de Contas.)
 
 25 de Outubro de 2007. - A Vogal do Conselho de Administração, Isabel Bento.

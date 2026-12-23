@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 932/2011
 
-Ao abrigo do disposto nos artigos 21.º, n.º 1, alínea g) da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, alterada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pelos Decretos-Lei n.º 200/2006, de 27 de Outubro, e n.º 105/2007, de 3 de Abril, e pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, 27.º, n.º 4 da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada pelas Leis n.º 51/2005, de 30 de Agosto, n.º 64-A/2008, de 31 de Dezembro, e n.º 3-B/2010, de 28 de Abril, e 6.º do [Decreto-Lei n.º 116/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2007-521024), de 27 de Abril, o Conselho Directivo delibera exonerar a licenciada Ana Isabel Pires Pego Gonçalves Lima Gattini das funções de Directora do Gabinete Jurídico da Agência para a Modernização Administrativa, I. P.
+Ao abrigo do disposto nos artigos 21.º, n.º 1, alínea g) da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, alterada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pelos Decretos-Lei n.º 200/2006, de 27 de Outubro, e n.º 105/2007, de 3 de Abril, e pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, 27.º, n.º 4 da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada pelas Leis n.º 51/2005, de 30 de Agosto, n.º 64-A/2008, de 31 de Dezembro, e n.º 3-B/2010, de 28 de Abril, e 6.º do [Decreto-Lei n.º 116/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2007-521024), de 27 de Abril, o Conselho Directivo delibera exonerar a licenciada [nome] das funções de Directora do Gabinete Jurídico da Agência para a Modernização Administrativa, I. P.
 
 A presente deliberação produz efeitos a partir de 6 de Maio de 2010.
 

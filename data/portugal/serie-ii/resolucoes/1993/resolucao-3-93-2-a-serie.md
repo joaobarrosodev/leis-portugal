@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -71,8 +73,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:3265465:por
-  label: "EXONERADO JOSÉ GABRIEL CORTEZ RODRIGUES QUEIRÓ, PELA DECLARAÇÃO DDECL53/94, DE 14 DE JULHO, PUBLICADO NO DR.IIS,\
-    \ 174, DE 940729.\0 940729."
+  label: "EXONERADO [nome], PELA DECLARAÇÃO DDECL53/94, DE 14 DE JULHO, PUBLICADO NO DR.IIS, 174, DE [número].\0 [número]."
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/1994-3265465
   date: '1994-07-29'
 article_structure:

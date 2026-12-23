@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 # Declaração n.º 180/2005 (2.ª série)
 
-Declaração n.º 180/2005 (2.ª série). - Pela [Portaria n.º 111/96](https://diariodarepublica.pt/dr/detalhe/portaria/111-1996-555414), de 22 de Julho, publicada no Diário da República, 2.ª série, n.º 187, de 13 de Agosto de 1996, foi criado um lugar de assessor principal, a extinguir quando vagar, para o licenciado Carlos José Pereira da Silva e aditado ao quadro de pessoal da Secretaria-Geral do ex-Ministério das Obras Públicas, Transportes e Comunicações aprovado pela [Portaria n.º 133/88](https://diariodarepublica.pt/dr/detalhe/portaria/133-1988-286721), de 29 de Fevereiro.
+Declaração n.º 180/2005 (2.ª série). - Pela [Portaria n.º 111/96](https://diariodarepublica.pt/dr/detalhe/portaria/111-1996-555414), de 22 de Julho, publicada no Diário da República, 2.ª série, n.º 187, de 13 de Agosto de 1996, foi criado um lugar de assessor principal, a extinguir quando vagar, para o licenciado [nome] e aditado ao quadro de pessoal da Secretaria-Geral do ex-Ministério das Obras Públicas, Transportes e Comunicações aprovado pela [Portaria n.º 133/88](https://diariodarepublica.pt/dr/detalhe/portaria/133-1988-286721), de 29 de Fevereiro.
 
 Em virtude de ter ocorrido a vacatura do lugar por aposentação do respectivo titular em 8 de Agosto de 2005 declara-se a sua extinção.
 
-10 de Agosto de 2005. - A Adjunta do Secretário-Geral, em substituição do Secretário-Geral, Isabel Amaro Nico.
+10 de Agosto de 2005. - A Adjunta do Secretário-Geral, em substituição do Secretário-Geral, [nome].

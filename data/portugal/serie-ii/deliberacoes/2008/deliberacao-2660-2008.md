@@ -4,7 +4,7 @@ id: pt:dre:2562523:por
 title: Deliberação n.º 2660/2008
 short_title: null
 summary: Autorização do regime de trabalho especial a tempo parcial de 17.30 horas semanais ao Assistente de Ginecologia/Obstetrícia
-  Luís Gonçalo Frágoas Ferreira Vicente
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Por deliberação do Conselho de Administração da Maternidade Dr. Alfredo da Costa de 23-09-08, proferida por competência própria:
 
-Autorizada a Luís Gonçalo Frágoas Ferreira Vicente - Assistente de Ginecologia/Obstetrícia do quadro de pessoal desta Maternidade, a passagem ao regime de trabalho especial de tempo parcial de 17.30 horas semanais para assistência a filhos menores, com produção de efeitos a partir de 01 de Setembro de 2008 e pelo período de dois anos, nos termos dos artigos. 78.º e 80.º da Lei 35/2004 de 29-07.
+Autorizada a [nome] - Assistente de Ginecologia/Obstetrícia do quadro de pessoal desta Maternidade, a passagem ao regime de trabalho especial de tempo parcial de 17.30 horas semanais para assistência a filhos menores, com produção de efeitos a partir de 01 de Setembro de 2008 e pelo período de dois anos, nos termos dos artigos. 78.º e 80.º da Lei 35/2004 de 29-07.
 
 30 de Setembro de 2008. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os devidos efeitos se declara que o [Edital n.º 1704/2022](https://diariod
 
 No ponto XII - Constituição do júri, onde se lê:
 
-«Doutor Pedro Miguel Ribeiro Viana Baptista, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;»
+«Doutor [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;»
 
 deve ler-se:
 
-«Doutor Pedro Miguel Ribeiro Viana Baptista, Professor Catedrático da Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology da Universidade NOVA de Lisboa;»
+«Doutor [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology da Universidade NOVA de Lisboa;»
 
 21 de dezembro de 2022. - A Diretora, Prof.ª Doutora Maria Beatriz da Silva Lima.
 

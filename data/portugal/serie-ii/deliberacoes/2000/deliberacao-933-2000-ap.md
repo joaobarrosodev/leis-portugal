@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,42 +88,42 @@ Deliberação n.º 933/2000 - AP. - Por deliberação do conselho de administra�
 
 Autorizada a renovação do horário acrescido pelo período de um ano, do seguinte pessoal de enfermagem:
 
-Maria José Mesquita Mariani - desde 31 de Outubro de 1999.
+[nome] - desde 31 de Outubro de 1999.
 
-Maria Conceição Martins Sá Duarte - desde 31 de Outubro de 1999.
+[nome] - desde 31 de Outubro de 1999.
 
-Guilhermina Maria Faria Machado Araújo - desde 31 de Outubro de 1999.
+[nome] - desde 31 de Outubro de 1999.
 
-José Carlos Martins Pimentel - desde 21 de Outubro de 1999.
+[nome] - desde 21 de Outubro de 1999.
 
-Maria Isabel Dias Sequeira - desde 21 de Outubro de 1999.
+[nome] - desde 21 de Outubro de 1999.
 
-Fernando Morais Vieira - desde 31 de Outubro de 1999.
+[nome] - desde 31 de Outubro de 1999.
 
-César Augusto Pinto Borges - desde 21 de Outubro de 1999.
+[nome] - desde 21 de Outubro de 1999.
 
-Maria Ferreira Santos Oliveira - desde 31 de Outubro de 1999.
+[nome] - desde 31 de Outubro de 1999.
 
-Maria José Alves - desde 31 de Outubro de 1999.
+[nome] - desde 31 de Outubro de 1999.
 
-Justa Manuela Ferreira Pontes - desde 21 de Outubro de 1999.
+Justa [nome] - desde 21 de Outubro de 1999.
 
-Carla Paula Gonçalves Teixeira - desde 31 de Outubro de 1999.
+[nome] - desde 31 de Outubro de 1999.
 
-Ana Paula Santos Silva - desde 21 de Outubro de 1999.
+[nome] - desde 21 de Outubro de 1999.
 
-António Manuel Pereira - desde 31 de Outubro de 1999.
+[nome] - desde 31 de Outubro de 1999.
 
-Carmen Maria Silva Passos Leocadio - desde 31 de Outubro de 1999.
+[nome] - desde 31 de Outubro de 1999.
 
-Fátima Jesus Moreira Gomes Teixeira - desde 31 de Outubro de 1999.
+[nome] - desde 31 de Outubro de 1999.
 
-Maria João Aguiar Ferreira Silva - desde 31 de Outubro de 1999.
+[nome] - desde 31 de Outubro de 1999.
 
-Maria Manuela Cunha Areias Pinto - desde 31 de Outubro de 1999.
+[nome] - desde 31 de Outubro de 1999.
 
-Luís Miguel Ribeiro Ferreira - desde 31 de Outubro de 1999.
+[nome] - desde 31 de Outubro de 1999.
 
-Maria Fátima Moreira Ribeiro Sousa - desde 31 de Outubro de 1999.
+[nome] - desde 31 de Outubro de 1999.
 
 15 de Maio de 2000. - O Administrador-Delegado, Manuel Andrade.

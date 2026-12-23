@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ Disposições gerais
 
 ###### Artigo 3.º — Localização e contactos
 
-O Serviço de Intervenção Familiar «Barco de Papel» tem a sua sede na rua do Sobreiral, Edifício da Central de Camionagem, Piso 1, 3740-257 Sever do Vouga com o telefone 234555566 (ext 553) e com o email ildamartins@cm-sever.pt
+O Serviço de Intervenção Familiar «Barco de Papel» tem a sua sede na rua do Sobreiral, Edifício da Central de Camionagem, Piso 1, 3740-257 Sever do Vouga com o telefone [número] (ext 553) e com o email ildamartins@cm-sever.pt
 
 ###### Artigo 4.º — Objetivo Geral
 

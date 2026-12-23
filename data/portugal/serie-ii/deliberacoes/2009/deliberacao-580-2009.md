@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1804744:por
 title: Deliberação n.º 580/2009
 short_title: null
-summary: Equiparação a bolseiro da enfermeira Cátia Alexandra Lourenço Gonçalves Borges
+summary: Equiparação a bolseiro da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do conselho de administração deste Hospital de 5 de Fevereiro de 2009:
 
-Cátia Alexandra Lourenço Gonçalves Borges, enfermeira graduada deste Hospital - autorizada a equiparação a bolseiro a tempo completo para o período de 2 de Março de 2009 a 25 de Janeiro de 2010, no âmbito do curso de Pós-Licenciatura de Especialização em Enfermagem de Saúde Materna e Obstetrícia.
+[nome], enfermeira graduada deste Hospital - autorizada a equiparação a bolseiro a tempo completo para o período de 2 de Março de 2009 a 25 de Janeiro de 2010, no âmbito do curso de Pós-Licenciatura de Especialização em Enfermagem de Saúde Materna e Obstetrícia.
 
-17 de Fevereiro de 2009. - A Técnica Superior, Maria Noémia R. Sequeira Santos.
+17 de Fevereiro de 2009. - A Técnica Superior, [nome].

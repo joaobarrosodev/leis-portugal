@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 824/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu, de 22 de Março de 2001:
 
-Francisco José Martins e Sousa e Sandra Isabel Pereira dos Santos - técnicos de 2.ª classe de radiologia da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal da Sub-Região de Saúde da Guarda - nomeados, precedendo concurso público, técnicos de 2.ª classe de radiologia, do quadro de pessoal deste Hospital, com exoneração das anteriores funções à data de aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
+[nome] - técnicos de 2.ª classe de radiologia da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal da Sub-Região de Saúde da Guarda - nomeados, precedendo concurso público, técnicos de 2.ª classe de radiologia, do quadro de pessoal deste Hospital, com exoneração das anteriores funções à data de aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
 
 26 de Março de 2001. - O Chefe de Repartição de Pessoal, António Martins da Silva.

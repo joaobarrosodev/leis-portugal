@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ d) Eventual entrevista ou prova de admissão.
 
 ###### Artigo 6.º — Condições e início de funcionamento
 
-O Mestrado em HPCTI iniciará o seu funcionamento por determinação conjunta dos Directores da FCT-UNL e FCSH-UNL.
+O Mestrado em HPCTI iniciará o seu funcionamento por determinação conjunta dos [nome].
 
 ###### Artigo 7.º — Coordenador do ciclo de estudos conducente ao grau de mestre
 
@@ -219,7 +221,7 @@ i) Elaborar anualmente um relatório de avaliação do curso.
 
 ###### Artigo 12.º — Regime de prescrição do direito à inscrição
 
-O regime de prescrição do direito à inscrição será fixada por despacho conjunto dos Directores da FCT-UNL e da FCSH-UNL.
+O regime de prescrição do direito à inscrição será fixada por despacho conjunto dos [nome].
 
 ###### Artigo 13.º — Inscrição em dissertação ou no estágio
 
@@ -315,7 +317,7 @@ Compete aos Conselhos Científico e Pedagógico da FCT-UNL e da FCSH-UNL a respo
 
 ###### Artigo 21.º — Numerus clausus
 
-A matrícula e a inscrição no curso estão sujeitas a limitações quantitativas, a fixar anualmente por despacho conjunto dos Directores da FCT-UNL e da FCSH-UNL, sob proposta do DCSA e do DH.
+A matrícula e a inscrição no curso estão sujeitas a limitações quantitativas, a fixar anualmente por despacho conjunto dos [nome], sob proposta do DCSA e do DH.
 
 ###### Artigo 22.º — Calendário escolar
 
@@ -345,7 +347,7 @@ b) O período de ausência do estudante não poderá ultrapassar um semestre.
 
 ###### Artigo 27.º — Regime de tutoria dos estudantes
 
-Os órgãos competentes do DCSA da FCT-UNL e DH da FCSH-UNL poderão instituir e regulamentar conjuntamente um regime de tutoria dos estudantes enquanto não for nomeado o orientador, por proposta do Coordenador do programa.
+Os órgãos competentes do [nome] poderão instituir e regulamentar conjuntamente um regime de tutoria dos estudantes enquanto não for nomeado o orientador, por proposta do Coordenador do programa.
 
 ###### Artigo 28.º — Casos omissos
 

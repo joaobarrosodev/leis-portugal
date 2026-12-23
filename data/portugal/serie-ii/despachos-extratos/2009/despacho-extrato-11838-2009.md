@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:812426:por
 title: Despacho (extracto) n.º 11838/2009
 short_title: null
-summary: Equiparação a bolseiro da Doutora Alexandra Maria Fernandes Moreira da Silva
+summary: Equiparação a bolseiro da Doutora [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho de 27 de Abril de 2009, do Director da Faculdade de Letras, proferido por delegação de competências do Reitor da Universidade do Porto:
 
-Doutora Alexandra Maria Fernandes Moreira da Silva, Professora Auxiliar, desta Faculdade, concedida equiparação a bolseiro, fora do País, no período de 03 a 06 de Maio de 2009.
+Doutora [nome], Professora Auxiliar, desta Faculdade, concedida equiparação a bolseiro, fora do País, no período de 03 a 06 de Maio de 2009.
 
 4 de Maio de 2009. - O Director, Jorge Fernandes Alves.
 

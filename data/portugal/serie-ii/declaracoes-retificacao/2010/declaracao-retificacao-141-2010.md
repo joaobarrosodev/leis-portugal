@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 141/2010
 
 Por ter saído com inexactidão a deliberação (extracto) n.º 59/2010, publicada no Diário da República, 2.ª série, n.º 6, de 11 de Janeiro de 2010, rectifica-se que onde se lê:
 
-«Maria Ilda Gordo Figueira, Zita Meireles Matias Carvalho de Vasconcelos e Zita Meireles Matias Carvalho de Vasconcelos, auxiliares de acção médica, nomeadas definitivamente, precedendo concurso, auxiliares de acção médica principal, da carreira de pessoal dos serviços gerais do mapa de pessoal do Centro Hospitalar Lisboa Norte, ficando exoneradas da anterior situação e transitando para a carreira e categoria de assistente operacional com a remuneração correspondente ao nível 3, sub-nível 105, à data da aceitação da nomeação.»
+«[nome], [nome], auxiliares de acção médica, nomeadas definitivamente, precedendo concurso, auxiliares de acção médica principal, da carreira de pessoal dos serviços gerais do mapa de pessoal do Centro Hospitalar Lisboa Norte, ficando exoneradas da anterior situação e transitando para a carreira e categoria de assistente operacional com a remuneração correspondente ao nível 3, sub-nível 105, à data da aceitação da nomeação.»
 
 deve ler-se:
 
-«Joaquina Carvalhais Vaz Gordo Policarpo, Maria Ilda Gordo Figueira e Zita Meireles Matias Carvalho de Vasconcelos, auxiliares de acção médica, nomeadas definitivamente, precedendo concurso, auxiliares de acção médica principal, da carreira de pessoal dos serviços gerais do mapa de pessoal do Centro Hospitalar Lisboa Norte, E. P. E., ficando exoneradas da anterior situação e transitando para a carreira e categoria de assistente operacional com a remuneração correspondente ao nível 3, sub-nível 105, com efeitos à data da aceitação da nomeação.»
+«[nome], [nome], auxiliares de acção médica, nomeadas definitivamente, precedendo concurso, auxiliares de acção médica principal, da carreira de pessoal dos serviços gerais do mapa de pessoal do Centro Hospitalar Lisboa Norte, E. P. E., ficando exoneradas da anterior situação e transitando para a carreira e categoria de assistente operacional com a remuneração correspondente ao nível 3, sub-nível 105, com efeitos à data da aceitação da nomeação.»
 
 19 de Janeiro de 2010. - O Director do Serviço de Recursos Humanos, Jorge Alves.
 

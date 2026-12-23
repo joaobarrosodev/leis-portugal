@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:933645:por
 title: Deliberação n.º 175/2007
 short_title: null
-summary: Nomeação de Emílio da Costa Nogueira com a categoria de assistente administrativo principal
+summary: Nomeação de [nome] com a categoria de assistente administrativo principal
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 175/2007
 
-Para os devidos efeitos torna-se público que o conselho de administração dos Serviços Municipalizados de Água, Electricidade e Saneamento de Santo Tirso, em reunião de 20 de Setembro de 2006, deliberou nomear para o lugar de assistente administrativo principal o candidato Emílio da Costa Nogueira.
+Para os devidos efeitos torna-se público que o conselho de administração dos Serviços Municipalizados de Água, Electricidade e Saneamento de Santo Tirso, em reunião de 20 de Setembro de 2006, deliberou nomear para o lugar de assistente administrativo principal o candidato [nome].
 
 O candidato deverá aceitar a nomeação no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República. (Isento de fiscalização prévia pelo Tribunal de Contas.)
 

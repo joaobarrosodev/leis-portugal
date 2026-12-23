@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -256,7 +258,7 @@ O presente Regulamento é aplicável aos factos geradores de obrigação tribut�
 
 As receitas provenientes da cobrança das taxas e preços, previstos na Tabela anexa ao presente Regulamento, constituem receitas do município, não recaindo qualquer adicional para o Estado, a não ser nos casos legalmente previstos.
 
-###### Artigo 8.º — Aplicação do IVA e do Imposto de Selo
+###### Artigo 8.º — Aplicação do [nome]
 
 1 - As taxas e outras receitas do Município previstas no presente Regulamento e Tabela de Taxas incluem o Imposto sobre o Valor Acrescentado (IVA) ou o Imposto do Selo à taxa legal, quando legalmente devido.
 
@@ -406,7 +408,7 @@ Beneficiam dos descontos e reduções de taxas e outras receitas previstas no pr
 
 a) Utilização da Piscina Municipal e do Ginásio (aulas e utilização livre);
 
-b) Bilhetes de cinema e todos os eventos no Cine Teatro Camacho Costa;
+b) Bilhetes de cinema e todos os eventos no [nome];
 
 c) Nas tarifas de utilização do serviço de abastecimento de água, utilização do serviço de saneamento de águas residuais, de serviços auxiliares de limpeza de fossas e utilização do serviço de resíduos sólidos urbanos de acordo com o disposto no Regulamento de Abastecimento de Água, no Regulamento de Saneamento de Águas Residuais do Município de Odemira e no Regulamento de Resíduos Sólidos Urbanos do Município de Odemira.
 
@@ -414,7 +416,7 @@ c) Nas tarifas de utilização do serviço de abastecimento de água, utilizaç�
 
 a) Utilização da Piscina Municipal e do Ginásio (aulas ou utilização livre);
 
-b) Bilhetes de cinema e todos os eventos no Cine Teatro Camacho Costa, desde que promovidos pelo Município;
+b) Bilhetes de cinema e todos os eventos no [nome], desde que promovidos pelo Município;
 
 c) Valor da propina da Universidade Sénior de Odemira.
 
@@ -422,7 +424,7 @@ c) Valor da propina da Universidade Sénior de Odemira.
 
 a) Utilização da Piscina Municipal e do Ginásio (aulas e utilização livre);
 
-b) Bilhetes de cinema e todos os eventos no Cine Teatro Camacho Costa, promovidos pelo Município;
+b) Bilhetes de cinema e todos os eventos no [nome], promovidos pelo Município;
 
 c) Nas tarifas de utilização do serviço de abastecimento de água, utilização do serviço de saneamento de águas residuais, de serviços auxiliares de limpeza de fossas e utilização do serviço de resíduos sólidos urbanos de acordo com o disposto no Regulamento de Abastecimento de Água, no Regulamento de Saneamento de Águas Residuais do Município de Odemira e no Regulamento de Resíduos Sólidos Urbanos do Município de Odemira.
 
@@ -448,7 +450,7 @@ d) Aquisição de lotes para a instalação de atividades económicas (jovens ma
 
 e) Utilização da Piscina Municipal e do Ginásio (aulas ou utilização livre);
 
-f) Bilhetes de cinema e todos os eventos no Cine Teatro Camacho Costa, desde que promovidos pelo Município.
+f) Bilhetes de cinema e todos os eventos no [nome], desde que promovidos pelo Município.
 
 25 - Pode haver redução ao valor da Taxa pela Realização, Manutenção e Reforço das Infraestruturas Urbanísticas e Compensações (TMIUC) a pagar, a requerimento fundamentado do interessado, sempre que o loteador ou promotor executar, por sua conta, infraestruturas que venha a entregar ao Município, designadamente, infraestruturas viárias, redes públicas de saneamento, redes de águas pluviais, redes de abastecimento de água, que se desenvolvam e se situem para além dos limites exteriores da área objeto do loteamento ou operação urbanística, e infraestruturas não diretamente ligadas ao empreendimento que possam vir a servir terceiros.
 
@@ -1505,22 +1507,22 @@ Equipamentos e Atividades Culturais
 | 1.2.3 - Adultos com 65 ou mais anos | 4,00 € |
 | 2 - Cedência de espaços | - € |
 | 2.1 - Em dias úteis (das 9:00h às 20:00h), exceto em dia de encerramento do espaço, com utilização de equipamentos | - € |
-| 2.1.1 - Auditório do Cine Teatro Camacho Costa, por dia | 140,00 € |
+| 2.1.1 - Auditório do [nome], por dia | 140,00 € |
 | 2.1.2 - Auditório da Biblioteca Municipal José Saramago, por dia | 135,00 € |
 | 2.1.3 - Outros Auditórios, por dia | 80,00 € |
 | 2.1.4 - Por cada hora adicional, após as 20h00 | 10,00 € |
 | 2.2 - Em dias úteis (das 9:00h às 20:00h), exceto em dia de encerramento do espaço, sem utilização de equipamentos | - € |
-| 2.2.1 - Auditório do Cine Teatro Camacho Costa, por dia | 90,00 € |
+| 2.2.1 - Auditório do [nome], por dia | 90,00 € |
 | 2.2.2 - Auditório da Biblioteca Municipal José Saramago, por dia | 85,00 € |
 | 2.2.3 - Outros Auditórios, por dia | 60,70 € |
 | 2.2.4 - Por cada hora adicional, após as 20h00 | 10,00 € |
 | 2.3 - Aos fins de semana, feriados e em dias de encerramento do espaço (das 9:00h às 20:00h), com utilização de equipamentos | - € |
-| 2.3.1 - Auditório do Cine Teatro Camacho Costa, por dia | 170,00 € |
+| 2.3.1 - Auditório do [nome], por dia | 170,00 € |
 | 2.3.2 - Auditório da Biblioteca Municipal José Saramago, por dia | 160,00 € |
 | 2.3.3 - Outros Auditórios, por dia | 97,70 € |
 | 2.3.4 - Por cada hora adicional, após as 20h00 | 10,00 € |
 | 2.4 - Aos fins de semana, feriados e em dias de encerramento do espaço (das 9:00h às 20:00h), sem utilização de equipamentos | - € |
-| 2.4.1 - Auditório do Cine Teatro Camacho Costa, por dia | 140,00 € |
+| 2.4.1 - Auditório do [nome], por dia | 140,00 € |
 | 2.4.2 - Auditório da Biblioteca Municipal José Saramago, por dia | 135,00 € |
 | 2.4.3 - Outros Auditórios, por dia | 80,00 € |
 | 2.4.4 - Por cada hora adicional, após as 20h00 | 10,00 € |
@@ -2801,22 +2803,22 @@ Matrizes de fundamentação económico-financeira
 | 1.2.3 - Adultos com 65 ou mais anos | 7,14 € | 1,16 € | 0,06 € | -4,36 € | 4,00 € |
 | 2 - Cedência de espaços | - € | - € | - € | - € | - € |
 | 2.1 - Em dias úteis (das 9:00h às 20:00h), exceto em dia de encerramento do espaço, com utilização de equipamentos | - € | - € | - € | - € | - € |
-| 2.1.1 - Auditório do Cine Teatro Camacho Costa, por dia | 122,22 € | 21,64 € | 0,06 € | -3,93 € | 140,00 € |
+| 2.1.1 - Auditório do [nome], por dia | 122,22 € | 21,64 € | 0,06 € | -3,93 € | 140,00 € |
 | 2.1.2 - Auditório da Biblioteca Municipal José Saramago, por dia | 122,22 € | 21,64 € | 0,06 € | -8,93 € | 135,00 € |
 | 2.1.3 - Outros Auditórios, por dia | 122,22 € | 21,64 € | 0,06 € | -63,90 € | 80,00 € |
 | 2.1.4 - Por cada hora adicional, após as 20h00 | - € | - € | - € | 10,00 € | 10,00 € |
 | 2.2 - Em dias úteis (das 9:00h às 20:00h), exceto em dia de encerramento do espaço, sem utilização de equipamentos | - € | - € | - € | - € | - € |
-| 2.2.1 - Auditório do Cine Teatro Camacho Costa, por dia | 82,99 € | 14,65 € | 0,06 € | -7,70 € | 90,00 € |
+| 2.2.1 - Auditório do [nome], por dia | 82,99 € | 14,65 € | 0,06 € | -7,70 € | 90,00 € |
 | 2.2.2 - Auditório da Biblioteca Municipal José Saramago, por dia | 82,99 € | 14,65 € | 0,06 € | -12,70 € | 85,00 € |
 | 2.2.3 - Outros Auditórios, por dia | 82,99 € | 14,65 € | 0,06 € | -37,00 € | 60,70 € |
 | 2.2.4 - Por cada hora adicional, após as 20h00 | - € | - € | - € | 10,00 € | 10,00 € |
 | 2.3 - Aos fins de semana, feriados e em dias de encerramento do espaço (das 9:00h às 20:00h), com utilização de equipamentos | - € | - € | - € | - € | - € |
-| 2.3.1 - Auditório do Cine Teatro Camacho Costa, por dia | 147,26 € | 25,64 € | 0,06 € | -2,96 € | 170,00 € |
+| 2.3.1 - Auditório do [nome], por dia | 147,26 € | 25,64 € | 0,06 € | -2,96 € | 170,00 € |
 | 2.3.2 - Auditório da Biblioteca Municipal José Saramago, por dia | 147,26 € | 25,64 € | 0,06 € | -12,96 € | 160,00 € |
 | 2.3.3 - Outros Auditórios, por dia | 147,26 € | 25,64 € | 0,06 € | -75,30 € | 97,70 € |
 | 2.3.4 - Por cada hora adicional, após as 20h00 | - € | - € | - € | 10,00 € | 10,00 € |
 | 2.4 - Aos fins de semana, feriados e em dias de encerramento do espaço (das 9:00h às 20:00h), sem utilização de equipamentos | - € | - € | - € | - € | - € |
-| 2.4.1 - Auditório do Cine Teatro Camacho Costa, por dia | 131,81 € | 22,14 € | 0,06 € | -14,00 € | 140,00 € |
+| 2.4.1 - Auditório do [nome], por dia | 131,81 € | 22,14 € | 0,06 € | -14,00 € | 140,00 € |
 | 2.4.2 - Auditório da Biblioteca Municipal José Saramago, por dia | 131,81 € | 22,14 € | 0,06 € | -19,00 € | 135,00 € |
 | 2.4.3 - Outros Auditórios, por dia | 131,81 € | 22,14 € | 0,06 € | -74,00 € | 80,00 € |
 | 2.4.4 - Por cada hora adicional, após as 20h00 | - € | - € | - € | 10,00 € | 10,00 € |

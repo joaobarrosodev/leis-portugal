@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1688/2005. - Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, S. A., de 2 de Dezembro de 2005:
 
-Guilherme Carvalho Neves, operário/pedreiro - nomeado operário principal/pedreiro do quadro de pessoal deste Hospital, precedendo concurso, ficando exonerado da categoria anterior a partir da aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
+[nome], operário/pedreiro - nomeado operário principal/pedreiro do quadro de pessoal deste Hospital, precedendo concurso, ficando exonerado da categoria anterior a partir da aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
 
 6 de Dezembro de 2005. - A Vogal Executiva, Isabel Bento.

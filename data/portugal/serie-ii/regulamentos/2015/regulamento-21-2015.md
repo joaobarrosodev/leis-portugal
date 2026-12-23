@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,9 +125,9 @@ Em 1991 abre o Pólo Museológico da Cozinha Tradicional, que recria tradições
 
 A 16 de dezembro de 1998 nasce o Pólo Museológico dos Frutos Secos, numa antiga fábrica de transformação e comercialização de frutos secos (figos, amêndoa e alfarroba), principal atividade da freguesia em que se insere (S. Sebastião, Loulé).
 
-A 13 de março de 2002 inaugura o Pólo Museológico de Salir (abriu regularmente ao público a 18 de maio de 2006), nasce da necessidade de preservar e divulgar as estruturas arqueológicas colocadas a descoberto aquando das escavações realizadas pela arqueóloga Helena Catarino, junto às ruínas do Castelo de Salir, bem como os vários objetos do período islâmico aí encontrados. Este espaço dá também a conhecer a importância estratégica de Salir durante o período da conquista do Algarve aos Mouros.
+A 13 de março de 2002 inaugura o Pólo Museológico de Salir (abriu regularmente ao público a 18 de maio de 2006), nasce da necessidade de preservar e divulgar as estruturas arqueológicas colocadas a descoberto aquando das escavações realizadas pela arqueóloga [nome], junto às ruínas do Castelo de Salir, bem como os vários objetos do período islâmico aí encontrados. Este espaço dá também a conhecer a importância estratégica de Salir durante o período da conquista do Algarve aos Mouros.
 
-A 30 de abril de 2009 inaugura o Pólo Museológico Cândido Guerreiro e Condes de Alte, em Alte. Reúne os espólios do poeta Cândido Guerreiro e dos Condes de Alte e pretende ser um elemento dinamizador da aldeia de Alte.
+A 30 de abril de 2009 inaugura o Pólo Museológico [nome], em Alte. Reúne os espólios do poeta [nome] e pretende ser um elemento dinamizador da aldeia de Alte.
 
 A 18 de maio de 2012 inaugura o Pólo Museológico da Água, em Querença, que pretende revitalizar e dar a conhecer os antigos moinhos de água e as paisagens naturais de Querença com uma conjugação de multimédia complementada com percursos pedestres.
 
@@ -141,7 +143,7 @@ O presente regulamento estabelece as regras relativas à estrutura, gestão e fu
 
 ###### Artigo 3.º — Denominação
 
-1 - O Museu Municipal de Loulé assume por esta denominação o conjunto constituído pela sede e por todos os pólos museológicos criados ou que venham a ser criados na dependência do seu quadro administrativo ou que lhe estão funcionalmente ligados. É um Museu polinucleado e descentralizado no território do Município de Loulé, com os seguintes espaços museológicos: Sede - Museu Municipal de Loulé; Pólo Museológico da Cozinha Tradicional; Pólo Museológico dos Frutos Secos; Pólo Museológico de Salir; Pólo Museológico Cândido Guerreiro e Condes de Alte; Pólo Museológico da Água.
+1 - O Museu Municipal de Loulé assume por esta denominação o conjunto constituído pela sede e por todos os pólos museológicos criados ou que venham a ser criados na dependência do seu quadro administrativo ou que lhe estão funcionalmente ligados. É um Museu polinucleado e descentralizado no território do Município de Loulé, com os seguintes espaços museológicos: Sede - Museu Municipal de Loulé; Pólo Museológico da Cozinha Tradicional; Pólo Museológico dos Frutos Secos; Pólo Museológico de Salir; Pólo Museológico [nome]; Pólo Museológico da Água.
 
 2 - O Museu Municipal de Loulé é também designado por Museu de Loulé.
 
@@ -151,15 +153,15 @@ O presente regulamento estabelece as regras relativas à estrutura, gestão e fu
 
 1 - Sede - Museu Municipal de Loulé, Alcaidaria do Castelo, Rua D. Paio Peres Correia, n.º 17, 8100-564 Loulé;
 
-2 - Pólo Museológico da Cozinha Tradicional, Alcaidaria do Castelo, Rua D. Paio Peres Correia, n.º 17, 8100-564 Loulé;
+2 - Pólo Museológico da Cozinha Tradicional, Alcaidaria do Castelo, Rua [morada], [morada] Loulé;
 
-3 - Pólo Museológico dos Frutos Secos, Rua Gil Vicente, n.º 14, 8100-697 Loulé;
+3 - Pólo Museológico dos Frutos Secos, Rua [morada], [morada] Loulé;
 
-4 - Pólo Museológico de Salir, Largo Pedro Dias, 8100-200 Salir;
+4 - Pólo Museológico de Salir, Largo [morada] Salir;
 
-5 - Pólo Museológico Cândido Guerreiro e Condes de Alte, Rua Condes de Alte, 8100-012 Alte;
+5 - Pólo Museológico [nome], Rua [morada]-012 Alte;
 
-6 - Pólo Museológico da Água, Rua Capela de N.ª Srª do Pé da Cruz, 8100-129 Querença.
+6 - Pólo Museológico da Água, Rua [morada] Querença.
 
 ###### Artigo 5.º — Missão, Visão e Vocação do Museu
 
@@ -421,7 +423,7 @@ A incorporação de bens no Museu de Loulé e a política pela qual se rege esta
 
 1.4 - Pólo Museológico de Salir: segunda a sexta-feira das 9h00 às 17h00. Fecha aos sábados, domingos e feriados;
 
-1.5 - Pólo Museológico Cândido Guerreiro e Condes de Alte: segunda a sexta-feira das 9h00 às 17h00. Fecha aos sábados, domingos e feriados;
+1.5 - Pólo Museológico [nome]: segunda a sexta-feira das 9h00 às 17h00. Fecha aos sábados, domingos e feriados;
 
 1.6 - Pólo Museológico da Água: segunda a sexta-feira das 9h às 13h e das 14h às 17h. Fecha aos sábados, domingos e feriados;
 
@@ -505,7 +507,7 @@ A incorporação de bens no Museu de Loulé e a política pela qual se rege esta
 
 1 - O Museu de Loulé possui reservas organizadas a funcionarem no edifício da Biblioteca Municipal, com acesso reservado.
 
-2 - O Pólo Museológico Cândido Guerreiro e Condes de Alte possui reservas visitáveis.
+2 - O Pólo Museológico [nome] possui reservas visitáveis.
 
 3 - Critérios de acesso às reservas museológicas:
 
@@ -533,7 +535,7 @@ A incorporação de bens no Museu de Loulé e a política pela qual se rege esta
 
 5.4 - Outros aspetos considerados relevantes pela direção do museu.
 
-6 - No caso do Pólo Museológico Cândido Guerreiro e Condes de Alte:
+6 - No caso do Pólo Museológico [nome]:
 
 6.1 - Qualquer pessoa que pretenda visitar as reservas deverá dirigir-se ao funcionário da receção, a fim de que o mesmo o acompanhe durante a visita à sala de Centro de Documentação e Reservados;
 
@@ -731,7 +733,7 @@ As omissões do presente regulamento serão analisadas pelo Diretor do Museu Mun
 
 1 - O presente regulamento é revisto e atualizado sempre que exista matéria que justifique essa revisão.
 
-2 - A responsabilidade da revisão é do Diretor do Museu de Loulé assessorado pela equipa técnica.
+2 - A responsabilidade da revisão é do Diretor do Museu [nome] assessorado pela equipa técnica.
 
 3 - A aprovação é da competência da Assembleia Municipal.
 

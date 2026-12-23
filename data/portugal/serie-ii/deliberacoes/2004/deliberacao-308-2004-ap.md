@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 308/2004 - AP. - Por deliberação de 3 de Dezembro de 2003 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Jorge Luís Gameiro Araújo, enfermeiro - ratificada a renovação do contrato de trabalho a termo certo celebrado pelo período de três meses com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Soares dos Reis, com início em 11 de Junho de 2003.
+[nome], enfermeiro - ratificada a renovação do contrato de trabalho a termo certo celebrado pelo período de três meses com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Soares dos Reis, com início em 11 de Junho de 2003.
 
 16 de Janeiro de 2004. - A Coordenadora, Maria Georgina Cruz.

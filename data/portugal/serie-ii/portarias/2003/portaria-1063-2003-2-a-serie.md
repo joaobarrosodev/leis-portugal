@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Portaria n.º 1063/2003 (2.ª série). - Manda o Chefe de Estado-Maior da Força
 
 Quadro de oficiais TPAA:
 
-TCOR TPAA RES-QPfe 010449-D, Caetano da Conceição Palma Pinto, CRMOB.
+TCOR TPAA RES-QPfe [número], [nome], CRMOB.
 
 Conta esta situação desde 6 de Julho de 2003.
 
 Transita para o ARQC desde a mesma data.
 
-7 de Julho de 2003. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, O Director de Pessoal da Força Aérea, Artur Manuel Garcia Ribeiro Proença Prazeres, MGEN/PILAV.
+7 de Julho de 2003. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, O Director de Pessoal da Força Aérea, [nome], MGEN/PILAV.

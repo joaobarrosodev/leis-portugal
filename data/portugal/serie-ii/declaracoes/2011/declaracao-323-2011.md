@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -74,9 +76,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:63528714:por
-  label: Tornada pública a renovação da nomeação de Sandra Cristina Nunes Marques, como Juíza de Paz, no Julgado de Paz do
-    Seixal, nomeada pela presente Declaração, pelo(a) Declaração n.º 217/2014 - Diário da República n.º 239/2014, Série II
-    de 2014-12-11
+  label: Tornada pública a renovação da nomeação de [nome], como Juíza de Paz, no Julgado de Paz do Seixal, nomeada pela presente
+    Declaração, pelo(a) Declaração n.º 217/2014 - Diário da República n.º 239/2014, Série II de 2014-12-11
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/217-2014-63528714
   date: '2014-12-11'
 - type: cites
@@ -101,20 +102,20 @@ validation:
 
 Deliberação n.º 61/2011
 
-Dr.ª Sandra Cristina Nunes Marques - nomeada juíza de paz, pelo Conselho de Acompanhamento dos Julgados de Paz, em 29 de Novembro de 2011, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, por um triénio, a começar ao findar o que, actualmente, exerce.
+Dr.ª [nome] - nomeada juíza de paz, pelo Conselho de Acompanhamento dos Julgados de Paz, em 29 de Novembro de 2011, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, por um triénio, a começar ao findar o que, actualmente, exerce.
 
 Sem necessidade de nova posse, visto que contínua no Julgado de Paz do Seixal.
 
 Deliberação n.º 62/2011
 
-Dr.ª Maria de Ascensão Ribeiro Pires Arriaga - nomeada juíza de paz, pelo Conselho de Acompanhamento dos Julgados de Paz, em 29 de Novembro de 2011, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, por um triénio, a começar ao findar o que, actualmente, exerce.
+Dr.ª [nome] - nomeada juíza de paz, pelo Conselho de Acompanhamento dos Julgados de Paz, em 29 de Novembro de 2011, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, por um triénio, a começar ao findar o que, actualmente, exerce.
 
 Sem necessidade de nova posse, visto que contínua no Julgado de Paz de Cascais.
 
 Deliberação n.º 63/2011
 
-Dr.ª Ana Paula Grandão Teles, juíza de paz do agrupamento de concelhos sediado em Cantanhede - exonerada de juíza de paz, a seu pedido, pelo Conselho de Acompanhamento dos Julgados de Paz, com efeitos a partir de 1 de Dezembro de 2011, inclusive.
+Dr.ª [nome], juíza de paz do agrupamento de concelhos sediado em Cantanhede - exonerada de juíza de paz, a seu pedido, pelo Conselho de Acompanhamento dos Julgados de Paz, com efeitos a partir de 1 de Dezembro de 2011, inclusive.
 
-6 de Dezembro de 2011. - O Presidente, J. O. Cardona Ferreira.
+6 de Dezembro de 2011. - O Presidente, [nome].
 
 205437493

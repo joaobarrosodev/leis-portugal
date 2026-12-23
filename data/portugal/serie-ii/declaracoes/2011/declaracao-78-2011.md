@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 78/2011
 
-Por eleição efectuada no dia 23 de Março de 2011, de harmonia com o disposto nos artigos 19.º, 20.º, 21.º e 33.º do ETAF (provado pela [Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19 de Fevereiro), foi eleito Presidente do Tribunal Central Administrativo Sul o Exmo. Juiz Desembargador José Gomes Correia.
+Por eleição efectuada no dia 23 de Março de 2011, de harmonia com o disposto nos artigos 19.º, 20.º, 21.º e 33.º do ETAF (provado pela [Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19 de Fevereiro), foi eleito Presidente do Tribunal Central Administrativo Sul o Exmo. Juiz Desembargador [nome].
 
 24 de Março de 2011. - O Vice-Presidente do Tribunal Central Administrativo Sul, António de Almeida Coelho da Cunha.
 

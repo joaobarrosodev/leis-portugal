@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 507/2009
 
-Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I.P., datada de 16.12.2008, foi autorizada a passagem ao regime de trabalho de dedicação exclusiva de trinta e cinco horas semanais ao assistente graduado da carreira médica de saúde pública, Fernando António Figueiredo Borges Diniz, da Administração Regional de Saúde do Norte, Centro de Saúde de Felgueiras, com efeitos a 16 de Janeiro de 2009.
+Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I.P., datada de 16.12.2008, foi autorizada a passagem ao regime de trabalho de dedicação exclusiva de trinta e cinco horas semanais ao assistente graduado da carreira médica de saúde pública, [nome], da Administração Regional de Saúde do Norte, Centro de Saúde de Felgueiras, com efeitos a 16 de Janeiro de 2009.
 
 9 de Dezembro de 2009. - O Vice-Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.

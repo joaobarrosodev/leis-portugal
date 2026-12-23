@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,8 +98,8 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - É designado o Prof. Doutor António Castro Guerra, presidente do conselho de administração do IPE - Investimento e Participações Empresariais, S. A., para representante do Estado no Conselho Económico e Social.
+1 - É designado o Prof. [nome], presidente do conselho de administração do IPE - Investimento e Participações Empresariais, S. A., para representante do Estado no Conselho Económico e Social.
 
-2 - É designada a Dr.ª Maria José Constâncio, vice-presidente do conselho de administração do IPE - Investimento e Participações Empresariais, S. A., para representante suplente do sector empresarial do Estado no Conselho Económico e Social.
+2 - É designada a Dr.ª [nome], vice-presidente do conselho de administração do IPE - Investimento e Participações Empresariais, S. A., para representante suplente do sector empresarial do Estado no Conselho Económico e Social.
 
 21 de Março de 2001. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

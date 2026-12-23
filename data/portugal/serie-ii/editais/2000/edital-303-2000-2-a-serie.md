@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,12 +166,12 @@ Presidente - Doutor Alberto Antas de Barros, presidente do Instituto Politécnic
 
 Vogais efectivos:
 
-Prof.ª Doutora Maria do Rosário da Silva Santana, professora-coordenadora da Escola Superior de Educação da Guarda.
+Prof.ª [nome], professora-coordenadora da Escola Superior de Educação da Guarda.
 
-Prof.ª Doutora Ladan Eftekmari, professora-coordenadora da Escola Superior de Educação da Guarda.
+Prof.ª [nome], professora-coordenadora da Escola Superior de Educação da Guarda.
 
 Vogal suplente:
 
-Dr. Jorge Manuel Fraga de Mendonça, professor-adjunto da Escola Superior de Educação de Viseu.
+Dr. [nome], professor-adjunto da Escola Superior de Educação de Viseu.
 
 10 de Abril de 2000. - O Presidente, João Pedro de Barros.

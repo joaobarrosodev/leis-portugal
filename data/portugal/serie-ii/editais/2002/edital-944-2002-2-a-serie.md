@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 944/2002 (2.ª série)
 
-Edital n.º 944/2002 (2.ª série). - O Prof. Doutor José Manuel Gaspar Torres Pereira, professor catedrático e reitor da Universidade de Trás-os-Montes e Alto Douro, faz saber que, pelo prazo de 30 dias contados do dia imediato àquele em que o presente edital for publicado no Diário da República, se abre concurso documental para provimento de cinco lugares de professor associado da Universidade de Trás-os-Montes e Alto Douro nas áreas de:
+Edital n.º 944/2002 (2.ª série). - O Prof. [nome], professor catedrático e reitor da Universidade de Trás-os-Montes e Alto Douro, faz saber que, pelo prazo de 30 dias contados do dia imediato àquele em que o presente edital for publicado no Diário da República, se abre concurso documental para provimento de cinco lugares de professor associado da Universidade de Trás-os-Montes e Alto Douro nas áreas de:
 
 Metodologia de Investigação em Educação Física e Desporto - um lugar;
 

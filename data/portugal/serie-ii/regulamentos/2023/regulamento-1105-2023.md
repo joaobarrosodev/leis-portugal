@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1938,15 +1940,15 @@ e) Assegurar a articulação e cooperação com os organismos oficiais com inter
 
 1 - Na área dos Museus e Centros Interpretativos:
 
-a) Gerir os espólios sob tutela do Município de Mafra, designadamente afetos ao Museu Municipal Prof. Raúl de Almeida e ao Museu Popular Beatriz Costa, levando a cabo ações de conservação e acondicionamento, inventariação e estudo das coleções, bem o seu enriquecimento e valorização, contemplando o restauro e a aquisição de bens culturais;
+a) Gerir os espólios sob tutela do Município de Mafra, designadamente afetos ao Museu Municipal Prof. Raúl de Almeida e ao Museu Popular [nome], levando a cabo ações de conservação e acondicionamento, inventariação e estudo das coleções, bem o seu enriquecimento e valorização, contemplando o restauro e a aquisição de bens culturais;
 
-b) Estudar, conservar e divulgar o espólio do Mestre Escultor Domingos Soares Branco, do qual a Câmara Municipal é depositária, com o estudo das suas coleções, organização e informatização do inventário, conservação e acondicionamento do seu acervo, realização de exposições, levando a cabo a conservação das suas coleções, mediante o restauro;
+b) Estudar, conservar e divulgar o espólio do Mestre [nome], do qual a Câmara Municipal é depositária, com o estudo das suas coleções, organização e informatização do inventário, conservação e acondicionamento do seu acervo, realização de exposições, levando a cabo a conservação das suas coleções, mediante o restauro;
 
 c) Apoiar iniciativas culturais que partam do seio da comunidade através da prática científica para que o Museu Municipal transponha o seu próprio espaço físico, indo ao encontro das populações (caso de outros núcleos museológicos, entidades associativas e escolares);
 
 d) Promover e organizar ações de investigação, salvaguarda, sensibilização, classificação, divulgação e valorização do património cultural concelhio, numa perspetiva museológica;
 
-e) Propor e desenvolver estudos com vista à preparação de publicações científicas e de divulgação, onde se apresentem à comunidade científica e local os trabalhos desenvolvidos nas áreas do Centro de Interpretação da Vila de Mafra (CIVIMAFRA), do Centro de Documentação Ernesto Soares, Museológica e Antropológica;
+e) Propor e desenvolver estudos com vista à preparação de publicações científicas e de divulgação, onde se apresentem à comunidade científica e local os trabalhos desenvolvidos nas áreas do Centro de Interpretação da Vila de Mafra (CIVIMAFRA), do Centro de Documentação [nome], Museológica e Antropológica;
 
 f) No âmbito do CIVIMAFRA:
 

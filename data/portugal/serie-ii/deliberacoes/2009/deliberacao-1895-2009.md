@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1895/2009
 
-José António Marques Machado, Director do Agrupamento de Escolas de Arganil, nomeia para o cargo de subdirectora, ao abrigo do disposto no artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, a professora Maria da Graça dos Prazeres Ferreira Lopes, com início no dia 26 de Junho de 2009.
+[nome], Director do Agrupamento de Escolas de Arganil, nomeia para o cargo de subdirectora, ao abrigo do disposto no artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, a professora [nome], com início no dia 26 de Junho de 2009.
 
 29 de Junho de 2009. - O Director, José António Marques Machado.
 

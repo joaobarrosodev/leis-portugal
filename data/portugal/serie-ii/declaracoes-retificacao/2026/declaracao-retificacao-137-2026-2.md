@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Declaração de Retificação n.º 137/2026/2
 
-No Diário da República, 2.ª série, n.º 24, de 4 de fevereiro de 2026, foi publicado com inexatidão o [Aviso n.º 2220/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/2220-2026-1034930369), relativo à designação do licenciado José Aventino Ferreira Dantas Martins para desempenhar o cargo de chefe de equipa multidisciplinar (CEM) da Unidade Central de Investigação Criminal ― Núcleo de Investigação Criminal II ― Porto.
+No Diário da República, 2.ª série, n.º 24, de 4 de fevereiro de 2026, foi publicado com inexatidão o [Aviso n.º 2220/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/2220-2026-1034930369), relativo à designação do licenciado [nome] para desempenhar o cargo de chefe de equipa multidisciplinar (CEM) da Unidade Central de Investigação Criminal ― Núcleo de Investigação Criminal II ― Porto.
 
 Assim, onde se lê:
 
-«[...] José Aventino Ferreira Dantas Martins [...]»
+«[...] [nome] [...]»
 
 deve ler-se:
 
-«[...] José Aventino Ferreira Dantas [...]»
+«[...] [nome] [...]»
 
 5 de fevereiro de 2026. - O Inspetor-Geral, Luís Filipe Cardoso Lourenço.
 

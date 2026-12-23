@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ validation:
 
 Nos termos do disposto nos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, aplicável ao Centro Hospitalar Lisboa Norte, E.P.E., por força dos n.os 1 e 2 do artigo 1.º do [Decreto-Lei n.º 23/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2008-248228), de 8 de fevereiro, conjugados com o artigo 21.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, alterado pela [Lei n.º 75-A/2014](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), de 30 de setembro, e com o n.º 2 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, resulta que os membros do conselho de administração do Centro Hospitalar Lisboa Norte, E.P.E., são nomeados por resolução do Conselho de Ministros, sob proposta dos membros do Governo responsáveis pelas áreas das finanças e da saúde, para um mandato de três anos, renovável até ao máximo de três renovações consecutivas.
 
-Atendendo a que o diretor clínico Miguel Oliveira da Silva apresentou a renúncia ao cargo, torna-se necessário proceder à nomeação de um novo vogal executivo, para completar o mandato em curso dos membros do atual conselho de administração, que termina em 31 de dezembro de 2015.
+Atendendo a que o diretor clínico [nome] apresentou a renúncia ao cargo, torna-se necessário proceder à nomeação de um novo vogal executivo, para completar o mandato em curso dos membros do atual conselho de administração, que termina em 31 de dezembro de 2015.
 
 A remuneração dos membros do conselho de administração desta entidade pública empresarial obedece ao disposto no n.º 5 da [Resolução do Conselho de Ministros n.º 18/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/18-2012-542993), de 21 de fevereiro, e à classificação atribuída pela [Resolução do Conselho de Ministros n.º 36/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/36-2012-553924), de 26 de março, alterada pelas Resoluções do Conselho de Ministros n.os [97/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2012-191077), de 21 de novembro, [45/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/45-2013-498125), de 19 de julho, e [48/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/48-2013-498720), de 29 de julho.
 
@@ -156,16 +158,6 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Nota curricular
 
-Maria Margarida Barreira Lucas, nascida a [data].
-
-Educação e Formação: Licenciatura em Medicina pela Faculdade de Medicina da Universidade de Lisboa em 1977; Título de Especialista em Medicina Interna em 1988; Provas de aptidão pedagógica e capacidade científica pela Faculdade de Medicina da Universidade de Lisboa em 1991.
-
-Experiência Profissional: Diretora do Serviço de Urgência Central do Centro Hospitalar Lisboa Norte, E.P.E (CHLN). Desde 2008, com a responsabilidade pela gestão estratégica do Serviço e negociação dos Contratos-Programa; Adjunta do Diretor Clínico do CHLN, E.P.E. (2008-2013), para a área das Urgências, acompanhando a reestruturação do Centro Hospitalar; Coordenadora da Equipa de Gestão de Altas do CHLN, E.P.E. desde 2009; Assistente Graduada Sénior de Medicina Interna, Coordenadora de Setor e Adjunta do Diretor de Serviço de Medicina Interna do CHLN, E.P.E. desde 2000, participando na discussão e negociação dos Contratos Programa do Serviço; Assistente Convidada da Faculdade de Medicina da Universidade de Lisboa desde 1983.
-
-Atividade de investigação, produção e divulgação científica: Autora e co-autora de mais de 300 comunicações científicas em congressos nacionais e internacionais, de mais de 60 publicações em revistas científicas nacionais e internacionais e de diversos capítulos de livros científicos na área da Medicina.
-
-Participação em Grupos de Trabalho e Comissões no CHLN, E.P.E.: Comissão de Implementação dos Sistemas de Informação Clínica; Grupo de Acompanhamento da Urgência Metropolitana de Lisboa; Comissão Mista de Acompanhamento entre o CHLN, E.P.E. e o Hospital Beatriz Ângelo.
-
-Outras Atividades: Orientadora de Formação de Internos do Internato Complementar de Medicina Interna. Membro de júris de avaliação final de Internato Complementar, concursos de provimento para Assistente Hospitalar e concursos de provimento para Assistente Graduado Sénior de Medicina Interna.
+[…]
 
 208459903

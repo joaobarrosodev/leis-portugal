@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:871047343:por
 title: Deliberação n.º 870/2024
 short_title: null
-summary: Delegação de competências do conselho diretivo na diretora executiva do Centro de ­Educação e Desenvolvimento António
-  Aurélio da Costa Ferreira, Clara Margarida Santos Tomás.
+summary: Delegação de competências do conselho diretivo na diretora executiva do Centro de Educação e Desenvolvimento [nome],
+  [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 870/2024
 
-Torna-se público que o Conselho Diretivo, da Casa Pia de Lisboa, I. P. (CPL, IP), em reunião realizada, no 07 de junho de 2024, em que estiveram presentes todos os seus membros, nos termos e ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, e do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, todos na sua redação atualizada, deliberou delegar, com a faculdade de subdelegar, na Diretora Executiva (DE) do Centro de Educação e Desenvolvimento (CED) António Aurélio da Costa Ferreira, Clara Margarida Santos Tomás, a competência para, no âmbito de atuação do respetivo CED, a prática dos seguintes atos:
+Torna-se público que o Conselho Diretivo, da Casa Pia de Lisboa, I. P. (CPL, IP), em reunião realizada, no 07 de junho de 2024, em que estiveram presentes todos os seus membros, nos termos e ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, e do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, todos na sua redação atualizada, deliberou delegar, com a faculdade de subdelegar, na Diretora Executiva (DE) do Centro de Educação e Desenvolvimento (CED) [nome], [nome], a competência para, no âmbito de atuação do respetivo CED, a prática dos seguintes atos:
 
 1 - Em matéria de gestão de Recursos Humanos, e desde que observados os condicionalismos legais, os regulamentos aplicáveis e as orientações do Conselho Diretivo sobre a matéria:
 

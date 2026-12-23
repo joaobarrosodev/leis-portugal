@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 482/2002
 
-Deliberação n.º 482/2002. - A firma Asta Médica - Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Bronchospasmin, solução para inalação por vaporização - 10mg/ml, concedida em 8 de Janeiro de 1979, consubstanciada na autorização com o registo n.º 8484816.
+Deliberação n.º 482/2002. - A firma [nome] - Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Bronchospasmin, solução para inalação por vaporização - 10mg/ml, concedida em 8 de Janeiro de 1979, consubstanciada na autorização com o registo n.º 8484816.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Bronchospasmin, solução para inalação por vaporização - 10mg/ml, na apresentação de frasco para rebulizador - 100 doses.
 
-Assim, a pedido da sociedade Asta Médica - Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Bronchospasmin, solução para inalação por vaporização - 10mg/ml, consubstanciada no registo n.º 8484816, e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade [nome] - Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Bronchospasmin, solução para inalação por vaporização - 10mg/ml, consubstanciada no registo n.º 8484816, e anular o respectivo registo no INFARMED.
 
 14 de Fevereiro de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

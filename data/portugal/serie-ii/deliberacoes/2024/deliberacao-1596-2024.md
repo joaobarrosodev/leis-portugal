@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Presidente: Teresa Ponce de Leão - Professora Auxiliar e Presidente do Conselho
 
 Vogais:
 
-João Serra - Professor Catedrático da Faculdade de Ciências da Universidade de Lisboa
+[nome] - Professor Catedrático da Faculdade de Ciências da Universidade de Lisboa
 
-Maria João Carvalho - Investigadora Principal aposentada do Laboratório Nacional de Energia e Geologia, I. P.
+[nome] - Investigadora Principal aposentada do Laboratório Nacional de Energia e Geologia, I. P.
 
-João Martins - Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa
+[nome] - Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa
 
-Helder Gonçalves - Investigador Coordenador e Vogal do Conselho Diretivo do Laboratório Nacional de Energia e Geologia, I. P.
+[nome] - Investigador Coordenador e Vogal do Conselho Diretivo do Laboratório Nacional de Energia e Geologia, I. P.
 
 5 de dezembro de 2024. - A Presidente do Conselho Diretivo, Teresa Ponce de Leão.
 

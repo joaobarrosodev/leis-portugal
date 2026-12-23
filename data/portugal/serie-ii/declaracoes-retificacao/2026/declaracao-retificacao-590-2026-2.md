@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,37 +94,37 @@ Assim, onde se lê:
 
 «Ref. D - Assistente Operacional - Serviços Gerais:
 
-Presidente: Ricardo Alexandre Gonçalves Duarte, Diretor do Departamento de Desenvolvimento Social e Equipamentos, em regime de substituição;
+Presidente: [nome], Diretor do Departamento de Desenvolvimento Social e Equipamentos, em regime de substituição;
 
 Vogais Efetivos:
 
-1.º Vogal: Maria João Melo Gonçalves Lima, Chefe da Unidade de Coordenação e Apoio da Rede Social, CPCJ e Gabinete de Apoio ao Emigrante, em regime de substituição;
+1.º Vogal: [nome], Chefe da Unidade de Coordenação e Apoio da Rede Social, CPCJ e Gabinete de Apoio ao Emigrante, em regime de substituição;
 
-2.º Vogal: Paula Cristina Pinto Guimarães, Chefe da Divisão de Turismo e Fundos Estruturais, em regime de substituição;
+2.º Vogal: [nome], Chefe da Divisão de Turismo e Fundos Estruturais, em regime de substituição;
 
 Vogais Suplentes:
 
-1.º Vogal: Cátia Helena Teixeira Trindade, Chefe da Unidade de Habitação Social, Custos Controlados e Arrendamento Acessível, em regime de substituição;
+1.º Vogal: [nome], Chefe da Unidade de Habitação Social, Custos Controlados e Arrendamento Acessível, em regime de substituição;
 
-2.º Vogal: Ruben Tiago Mota Gouveia, Chefe da Unidade Administrativa e Recursos Humanos, em regime de substituição.»
+2.º Vogal: [nome], Chefe da Unidade Administrativa e Recursos Humanos, em regime de substituição.»
 
 deve ler-se:
 
 «Ref. D - Assistente Operacional - Serviços Gerais:
 
-Presidente: Ricardo Alexandre Gonçalves Duarte, Diretor do Departamento de Desenvolvimento Social e Equipamentos, em regime de substituição;
+Presidente: [nome], Diretor do Departamento de Desenvolvimento Social e Equipamentos, em regime de substituição;
 
 Vogais Efetivos:
 
-1.º Vogal: Maria João Fonseca Cardoso, Chefe da Unidade de Gestão de Limpeza de Equipamentos e Transportes Escolares, em regime de substituição;
+1.º Vogal: [nome], Chefe da Unidade de Gestão de Limpeza de Equipamentos e Transportes Escolares, em regime de substituição;
 
-2.º Vogal: Paula Cristina Pinto Guimarães, Chefe da Divisão de Turismo e Fundos Estruturais, em regime de substituição;
+2.º Vogal: [nome], Chefe da Divisão de Turismo e Fundos Estruturais, em regime de substituição;
 
 Vogais Suplentes:
 
-1.º Vogal: Cátia Helena Teixeira Trindade, Chefe da Unidade de Habitação Social, Custos Controlados e Arrendamento Acessível, em regime de substituição;
+1.º Vogal: [nome], Chefe da Unidade de Habitação Social, Custos Controlados e Arrendamento Acessível, em regime de substituição;
 
-2.º Vogal: Ruben Tiago Mota Gouveia, Chefe da Unidade Administrativa e Recursos Humanos, em regime de substituição.»
+2.º Vogal: [nome], Chefe da Unidade Administrativa e Recursos Humanos, em regime de substituição.»
 
 Mantêm-se inalteradas todas as restantes disposições constantes do referido aviso.
 

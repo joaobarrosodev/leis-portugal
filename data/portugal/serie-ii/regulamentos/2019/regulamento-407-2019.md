@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -161,7 +163,7 @@ c) «CDCCL» (Critical Design Configuration Control Limitations);
 
 d) «EASA», Agência da União Europeia para a Segurança da Aviação;
 
-e) «EWIS» (Electrical Wiring Interconnection System), Sistema de interligação de cablagens eléctricas;
+e) «EWIS» ([nome] System), Sistema de interligação de cablagens eléctricas;
 
 f) «MOM», o Manual da Organização de Manutenção;
 

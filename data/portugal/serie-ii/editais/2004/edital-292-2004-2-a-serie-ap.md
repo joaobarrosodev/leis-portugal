@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,13 +178,13 @@ b) Museu da Vinha e do Vinho, sito no Vale Quente, em Arruda dos Vinhos, a títu
 
 4) Centro de documentação;
 
-c) Museu Irene Lisboa, sito na Rua de 5 de Outubro, em Arranhó, a título de cedência de instalações da Junta de Freguesia de Arranhó, de que dependem:
+c) Museu [nome], sito na Rua de 5 de Outubro, em Arranhó, a título de cedência de instalações da Junta de Freguesia de Arranhó, de que dependem:
 
 1) Núcleo museológico fotográfico;
 
-2) Centro de documentação Irene Lisboa;
+2) Centro de documentação [nome];
 
-3) Vida e obra de Irene Lisboa;
+3) Vida e obra de [nome];
 
 4) Pólo da Biblioteca Municipal Irene Lisboa.
 

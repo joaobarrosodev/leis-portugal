@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,12 +158,12 @@ i) Cinco exemplares de toda a documentação referida no curriculum vitae.
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Licenciado Jorge Emiliano, professor-coordenador do quadro do ISEL.
+Presidente - Licenciado [nome], professor-coordenador do quadro do ISEL.
 
 Vogais efectivos:
 
-Doutor Victor Manuel Fernandes Mendes, professor-coordenador do quadro do ISEL.
+Doutor [nome], professor-coordenador do quadro do ISEL.
 
-Mestre António Sabino da Costa Vilaça, professor-adjunto do quadro do ISEL.
+Mestre [nome], professor-adjunto do quadro do ISEL.
 
 16 de Fevereiro de 2000. - A Presidente do Conselho Directivo, Maria da Graça Pinheiro das Neves Veloso Paes de Faria.

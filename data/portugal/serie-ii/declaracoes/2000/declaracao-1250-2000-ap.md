@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 1250/2000 - AP
 
-Declaração n.º 1250/2000 - AP. - Em reunião privada de 13 de Junho de 2000, a Junta de Freguesia do Lavradio, deliberou atribuir à assistente administrativa principal Maria Rosa Oliveira Teixeira, a menção de mérito excepcional, ao abrigo do artigo 30.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, por ter vindo a desempenhar ao longo do tempo com zelo e de forma eficaz as funções que lhe estão atribuídas, nomeadamente no desenvolvimento das actividades que realiza.
+Declaração n.º 1250/2000 - AP. - Em reunião privada de 13 de Junho de 2000, a Junta de Freguesia do Lavradio, deliberou atribuir à assistente administrativa principal [nome], a menção de mérito excepcional, ao abrigo do artigo 30.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, por ter vindo a desempenhar ao longo do tempo com zelo e de forma eficaz as funções que lhe estão atribuídas, nomeadamente no desenvolvimento das actividades que realiza.
 
 Nos termos do n.º 4 da alínea b) da referida norma, o efeito da menção de mérito excepcional atribuída consiste na promoção da referida funcionária, para a categoria de assistente administrativo especialista.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Portaria n.º 105/2002 (2.ª série)
 
-Portaria n.º 105/2002 (2.ª série). - Encontrando-se a exercer funções em regime de requisição no Instituto Português de Museus a técnica superior de 2.ª classe Inês Paula da Cunha Freitas, da carreira técnica superior, do quadro do Instituto Português do Património Arqueológico, em lugar criado a extinguir quando vagar;
+Portaria n.º 105/2002 (2.ª série). - Encontrando-se a exercer funções em regime de requisição no Instituto Português de Museus a técnica superior de 2.ª classe [nome], da carreira técnica superior, do quadro do Instituto Português do Património Arqueológico, em lugar criado a extinguir quando vagar;
 
 Havendo interesse, por parte do Instituto Português de Museus, na transferência da referida técnica superior de 2.ª classe:
 

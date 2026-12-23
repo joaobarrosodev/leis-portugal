@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1070/2000. - Por deliberação de 3 de Agosto de 2000 do conselho directivo:
 
-Lénea Cristina Mendes Silva Guerreiro Brito Frazão, Lina Maria Lobato Lopes, Rodolfo Manuel Marques Ramos Couto Ferreira, Teresa Manuela Carrilho Serém Lopes, João Luís Oliveira Costa, Vanda Alexandra Botelho Jorge Encarnação, Áurea Pereira Pinto Jesus, Maria Nazaré Matos Rodrigues Girão, Jacinta Dores Chula Janeiro Enfermeiro, Gertrudes Maria Batista Carapuça, Manuel António Jesus Pereira, Ana Maria Jesus Vaz Cruz, Sandra Paula Costa Carvalho Lourenço Selas, Maria Nazaré Rolo Oliveira, João Sousa Pero Mato e Maria Gabriela Mariano Raimundo, assistentes administrativos do quadro de pessoal deste Centro Nacional - nomeados, após concurso, definitivamente na categoria de assistente administrativo principal da carreira de assistente administrativo do mesmo quadro de pessoal, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exonerados da categoria de origem. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] Janeiro Enfermeiro, [nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativos do quadro de pessoal deste Centro Nacional - nomeados, após concurso, definitivamente na categoria de assistente administrativo principal da carreira de assistente administrativo do mesmo quadro de pessoal, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exonerados da categoria de origem. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Agosto de 2000. - Pelo Conselho Directivo, o Vice-Presidente, Joaquim Coelho Lima.

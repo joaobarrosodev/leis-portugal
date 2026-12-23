@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,17 +100,17 @@ validation:
 
 # Deliberação n.º 720/2005
 
-Deliberação n.º 720/2005. - Considerando que Jacinto José Raimundo Rancheiro, com sede social no Bairro das Almoinhas, Prédio Casal Polícia, 2.º, 2670-475 Loures, é detentor do alvará de armazém de medicamentos especializados concedido ao abrigo dos artigos 99.º e 100.º do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, com o registo n.º 1043, de 23 de Abril de 1985, para instalações sitas no Bairro das Almoinhas, Prédio Casal Polícia, 2.º, 2670-475 Loures;
+Deliberação n.º 720/2005. - Considerando que [nome], com sede social no Bairro das Almoinhas, Prédio Casal Polícia, 2.º, 2670-475 Loures, é detentor do alvará de armazém de medicamentos especializados concedido ao abrigo dos artigos 99.º e 100.º do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, com o registo n.º 1043, de 23 de Abril de 1985, para instalações sitas no Bairro das Almoinhas, Prédio Casal Polícia, 2.º, 2670-475 Loures;
 
 Considerando que, com a entrada em vigor do mencionado [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, e conforme determinado no seu artigo 16.º, as entidades que se dedicavam à actividade de distribuição por grosso de medicamentos de uso humano deviam, no prazo de 180 dias, iniciar o processo conducente à obtenção da autorização que lhes permitisse continuar a exercer a actividade de distribuição por grosso de medicamentos de uso humano;
 
 Considerando que a inobservância do disposto no n.º 1 do artigo 16.º do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, determina o encerramento dos estabelecimentos pelo INFARMED, conforme estatuído pelo n.º 2 do supramencionado normativo legal;
 
-Considerando que, em 7 de Junho de 2001, Jacinto José Raimundo Rancheiro informa este Instituto de que "o alvará não se encontra em actividade e que não pretende submeter a aprovação do alvará", com vista à obtenção de autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do disposto no [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho;
+Considerando que, em 7 de Junho de 2001, [nome] informa este Instituto de que "o alvará não se encontra em actividade e que não pretende submeter a aprovação do alvará", com vista à obtenção de autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do disposto no [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho;
 
-Considerando que Jacinto José Raimundo Rancheiro, apesar de lhe ter sido solicitado (ofício n.º 33 527, de 3 de Julho de 2001), não procedeu ao envio do original do alvará de armazém de medicamentos especializados com o registo n.º 1043, de 23 de Abril de 1985, com vista ao seu cancelamento:
+Considerando que [nome], apesar de lhe ter sido solicitado (ofício n.º 33 527, de 3 de Julho de 2001), não procedeu ao envio do original do alvará de armazém de medicamentos especializados com o registo n.º 1043, de 23 de Abril de 1985, com vista ao seu cancelamento:
 
-Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e nos termos e para os efeitos do disposto nos n.os 1 e 2 do artigo 16.º do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, e no artigo 49.º do [Decreto-Lei n.º 184/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1997-144639), de 26 de Julho, e com fundamento nos factos acima identificados, delibera revogar o alvará de armazém de medicamentos especializados com o registo n.º 1043, de 23 de Abril de 1985, concedido a Jacinto José Raimundo Rancheiro, para as instalações sitas no Bairro das Almoinhas, Prédio Casal Polícia, 2.º, 2670-475 Loures, freguesia de Loures, concelho de Loures, distrito de Lisboa.
+Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e nos termos e para os efeitos do disposto nos n.os 1 e 2 do artigo 16.º do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, e no artigo 49.º do [Decreto-Lei n.º 184/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1997-144639), de 26 de Julho, e com fundamento nos factos acima identificados, delibera revogar o alvará de armazém de medicamentos especializados com o registo n.º 1043, de 23 de Abril de 1985, concedido a [nome], para as instalações sitas no Bairro das Almoinhas, Prédio Casal Polícia, 2.º, 2670-475 Loures, freguesia de Loures, concelho de Loures, distrito de Lisboa.
 
 Mais delibera ordenar o encerramento imediato das instalações acima identificadas, que se dedicavam a actividade de distribuição por grosso de medicamentos de uso humano e ou de medicamentos veterinários (medicamentos farmacológicos), por incumprimento do disposto no n.º 1 do artigo 16.º do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, e no artigo 49.º do [Decreto-Lei n.º 184/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1997-144639), de 26 de Julho, e ordenar a publicação no Diário da República da presente deliberação, bem como a notificação a todos os interessados da mesma.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -212,7 +214,7 @@ Projecto de Regulamento e Tabela de Taxas do município de Vale de Cambra
 
 Em cumprimento da deliberação de 9 de Fevereiro de 2010, publica-se em anexo, para apreciação pública, nos termos do artigo 118.º do Código do Procedimento Administrativo, o projecto de Regulamento em epígrafe.
 
-As sugestões, as propostas, os pareceres e ou as reclamações, a apresentar obrigatoriamente por escrito, no prazo de 30 dias seguidos a contar da data de publicação deste aviso no Diário da República, serão dirigidos ao presidente da Câmara Municipal de Vale de Cambra, por via postal para Avenida de Camilo Tavares de Tavares, 19, 3730-240 Vale de Cambra, entregue pessoalmente no Serviço de Atendimento ao Munícipe, pelo fax 256420519 ou e-mail daj@cm-valedecambra.pt.
+As sugestões, as propostas, os pareceres e ou as reclamações, a apresentar obrigatoriamente por escrito, no prazo de 30 dias seguidos a contar da data de publicação deste aviso no Diário da República, serão dirigidos ao presidente da Câmara Municipal de Vale de Cambra, por via postal para Avenida de Camilo Tavares de Tavares, 19, 3730-240 Vale de Cambra, entregue pessoalmente no Serviço de Atendimento ao Munícipe, pelo fax [número] ou e-mail daj@cm-valedecambra.pt.
 
 Para constar se publica o presente aviso e outros de igual teor que vão ser afixados nos locais públicos do costume e no sítio electrónico deste município www.cm-valedecambra.pt.
 
@@ -534,7 +536,7 @@ Método da análise
 
 Para cálculo dos custos inerentes ao facto tributário procedeu-se inicialmente à análise das diversas taxas que se prevêem ser praticadas pelo município, partindo-se seguidamente para a construção de mapas que evidenciem tais taxas e respectivos valores.
 
-Neste sentido, e de acordo com a responsável pela Divisão Administrativa e Jurídica, Dr.ª Isabel Mariano, entendeu-se num primeiro momento separar algumas taxas inscritas no regime geral e passá-las para o âmbito da urbanização e edificação, face à natureza e objectivos das mesmas.
+Neste sentido, e de acordo com a responsável pela Divisão Administrativa e Jurídica, Dr.ª [nome], entendeu-se num primeiro momento separar algumas taxas inscritas no regime geral e passá-las para o âmbito da urbanização e edificação, face à natureza e objectivos das mesmas.
 
 Assim, os quadros i a xiv referem-se à fundamentação económico-financeira do valor das taxas cobradas pela realização de infra-estruturas urbanísticas e obras de edificação.
 
@@ -624,7 +626,7 @@ Custo Deslocação = kms de utilização x (euro) 0,40
 
 Custo com material de escritório
 
-O valor desta rubrica foi obtido pela redução ao custo minuto do valor estimado para esta rubrica. A estimativa conseguida resulta do valor apresentado pelo mapa do controlo orçamental da despesa de 2008 ((euro) 51 296,48) para esta rubrica, acrescido de 1,3 % que se refere à taxa de inflação prevista para 2009, de acordo com dados do INE de Maio de 2009.
+O valor desta rubrica foi obtido pela redução ao custo minuto do valor estimado para esta rubrica. A estimativa conseguida resulta do valor apresentado pelo mapa do controlo orçamental da despesa de 2008 ((euro) 51 296,48) para esta rubrica, acrescido de 1,3 % que se refere à taxa de inflação prevista para 2009, de acordo com dados do [nome] de 2009.
 
 O valor apurado é afecto pela ponderação directa ao custo de cada mapa.
 

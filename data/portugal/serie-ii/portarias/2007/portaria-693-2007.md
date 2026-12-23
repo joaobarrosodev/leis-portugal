@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -132,29 +134,29 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-Daniel Augusto Vaz Baptista.
+[nome].
 
-Manuel António Machado Carvalho.
+[nome].
 
-Raul Fernando Fernandes.
+[nome].
 
 Representantes dos agricultores:
 
-Luís Colmieiro Rodrigues.
+[nome].
 
-Mário José Pereira.
+[nome].
 
-Representante das zonas de caça turísticas - Alberto Luís Sousa Baptista.
+Representante das zonas de caça turísticas - [nome].
 
-Representante das organizações não governamentais do ambiente - Carlos Alberto Santos Mendes.
+Representante das organizações não governamentais do ambiente - [nome].
 
-Autarca de freguesia - José António Cordeiro.
+Autarca de freguesia - [nome].
 
-Representante da Autoridade Florestal Nacional - Armando José Pereira.
+Representante da Autoridade Florestal Nacional - [nome].
 
 > Alterado pelo/a [Portaria n.º 1078/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1078-2009-3228003), publicado em 2009-10-23.
 
-Representante do Instituto da Conservação da Natureza - José João Martins Lourenço.
+Representante do Instituto da Conservação da Natureza - [nome].
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 

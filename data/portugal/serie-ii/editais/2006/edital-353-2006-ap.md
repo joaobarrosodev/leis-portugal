@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 A Câmara Municipal de Vinhais, na sua reunião ordinária de 19 de Maio de 2006, deliberou submeter a discussão pública o presente projecto de regulamento municipal de toponímia e numeração de polícia, em cumprimento do artigo 118.º do Código do Procedimento Administrativo.
 
-As sugestões podem ser apresentadas, durante o prazo de 30 dias, contados da publicação deste aviso/edital no Diário da República, presencialmente, ou por correio, na Divisão Administrativa e Financeira, Paços do Município, Rua das Freiras, 13, 5320-326 Vinhais, todos os dias úteis das 9 às 16 horas, através do número de fax 273771108 ou pelo endereço electrónico c.m.vinhaisgmail.telepac.pt.
+As sugestões podem ser apresentadas, durante o prazo de 30 dias, contados da publicação deste aviso/edital no Diário da República, presencialmente, ou por correio, na Divisão Administrativa e Financeira, Paços do Município, Rua das Freiras, 13, 5320-326 Vinhais, todos os dias úteis das 9 às 16 horas, através do número de fax [número] ou pelo endereço electrónico c.m.vinhaisgmail.telepac.pt.
 
 6 de Junho de 2006. - O Presidente da Câmara, Américo Jaime Afonso Pereira.
 

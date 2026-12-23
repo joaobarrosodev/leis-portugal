@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Portaria n.º 508/2020
 
-A Igreja de Santo António de Moscavide, projeto de João de Almeida e António de Freitas Leal (1953-56), foi a primeira igreja a ser construída, após o surgimento do MRAR (Movimento de Renovação da Arte Religiosa), primeiro ensaio do novo funcionalismo litúrgico e da sua relação com a arquitetura contemporânea. O projeto inspirou-se nas obras de Hermann Bauer (Igreja de São Miguel, em Basileia, 1950) e Emil Steffan e Igreja de São Lourenço de Munique de Siegfried Oestreicher de 1955 e incorporou a produção artística de vários autores de referência no período (Manuel Cargaleiro - azulejaria, José Escada - baldaquino, Lagoa Henriques - escultura, Madalena Cabral - paramentaria, Barata-Feyo - Crucifixo).
+A Igreja de Santo António de Moscavide, projeto de [nome] (1953-56), foi a primeira igreja a ser construída, após o surgimento do MRAR (Movimento de Renovação da Arte Religiosa), primeiro ensaio do novo funcionalismo litúrgico e da sua relação com a arquitetura contemporânea. O projeto inspirou-se nas obras de [nome] (Igreja de São Miguel, em Basileia, 1950) e [nome] de 1955 e incorporou a produção artística de vários autores de referência no período ([nome] - azulejaria, [nome] - baldaquino, Lagoa Henriques - escultura, [nome] - paramentaria, Barata-Feyo - Crucifixo).
 
 Apresenta soluções inovadoras, como o altar avançado, rodeado de fiéis por três lados (tendo sido o primeiro exemplar em Portugal a fazer uso de uma nova tipologia de espaço litúrgico antes ensaiada na Alemanha), batistério no eixo da igreja, balcão amplamente desenvolvido, abandono de iconografia supérflua pelo emprego de uma linguagem plástica assente na funcionalidade permanente da intenção primeira: a liturgia. A planta, embora de três naves, reduz a importância das naves laterais, reduzindo nesse espaço o número disponível para os fiéis, transpondo para o transepto a distribuição dos mesmos e dando a este uma nova função.
 

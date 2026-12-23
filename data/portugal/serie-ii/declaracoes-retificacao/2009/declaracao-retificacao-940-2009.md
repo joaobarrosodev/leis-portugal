@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 # Declaração de rectificação n.º 940/2009
 
-Por ter saído com inexactidão, rectifica-se o [Despacho n.º 7916/2009](https://diariodarepublica.pt/dr/detalhe/despacho/7916-2009-2307864) de 20 de Janeiro de 2009, publicado no Diário da República n.º 55, 2.ª Série de 19 de Março de 2009, página 10586, onde se lê: "Marco Alexandre Matias Pinho", deve-se ler: "Marco Alexandre Matias Pinheiro".
+Por ter saído com inexactidão, rectifica-se o [Despacho n.º 7916/2009](https://diariodarepublica.pt/dr/detalhe/despacho/7916-2009-2307864) de 20 de Janeiro de 2009, publicado no Diário da República n.º 55, 2.ª Série de 19 de Março de 2009, página [número], onde se lê: "[nome]", deve-se ler: "[nome]".
 
 24 de Março de 2009. - A Coordenadora do Departamento de Matemática e Ciências Experimentais, Maria Celeste Carvalho Moreira Caetano.

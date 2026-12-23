@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1247918:por
 title: Deliberação n.º 1691/2009
 short_title: null
-summary: Exoneração do técnico de diagnóstico e terapêutica Hugo Manuel Valentim Lourenço
+summary: Exoneração do técnico de diagnóstico e terapêutica [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1691/2009
 
-Em reunião de Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., de 28 de Maio de 2009, aprovado em 4 de Junho de 2009, foi deliberado tomar conhecimento do pedido de exoneração do Técnico de Anatomia Patológica, Citológica e Tanatológica de 2.ª classe, Hugo Manuel Valentim Lourenço, em regime de contrato de trabalho em funções públicas por tempo indeterminado, com efeitos a 1 de Maio de 2009.
+Em reunião de Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., de 28 de Maio de 2009, aprovado em 4 de Junho de 2009, foi deliberado tomar conhecimento do pedido de exoneração do Técnico de Anatomia Patológica, Citológica e Tanatológica de 2.ª classe, [nome], em regime de contrato de trabalho em funções públicas por tempo indeterminado, com efeitos a 1 de Maio de 2009.
 
 9 de Junho de 2009. - A Secretária-Geral, Carla Paulo Henriques.
 

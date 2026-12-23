@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -258,7 +260,7 @@ c) 0 % - Com construção de ambos os lados.
 
 5 - A taxa T, referida em 2, terá, conforme a localização dos terrenos indicada na planta em anexo ao presente Regulamento os seguintes valores:
 
-a) Zona 1 - Concha de Sesimbra - (euro) 45,22;
+a) Zona 1 - [nome] - (euro) 45,22;
 
 b) Zona 2 - Quinta do Peru, Alfarim, Costa de Sesimbra, Lagoa e Mata de Sesimbra - (euro) 43,07;
 
@@ -314,7 +316,7 @@ f) Rede de gás - metro linear - (euro) 23,70.
 
 15 - Quando o loteamento por impossibilidade fundamentada não puder respeitar os parâmetros referidos no artigo 4.º relativamente ao estacionamento há lugar a uma compensação ao município equivalente a (euro) 2628,80 por cada lugar em falta, aplicando-se o seguinte fator multiplicativo consoante as zonas definidas na planta anexa:
 
-a) Zona 1 - Concha de Sesimbra - 1,3;
+a) Zona 1 - [nome] - 1,3;
 
 b) Zona 2 - Quinta do Peru, Alfarim, Costa de Sesimbra, Lagoa e Mata de Sesimbra - 1,2;
 
@@ -780,7 +782,7 @@ c) 0 % - Com construção de ambos os lados.
 
 5 - A taxa T, referida em 2, terá, conforme a localização dos terrenos indicada na planta em anexo ao presente Regulamento, os seguintes valores:
 
-a) Zona 1 - Concha de Sesimbra - (euro) 45,22;
+a) Zona 1 - [nome] - (euro) 45,22;
 
 b) Zona 2 - Quinta do Peru, Alfarim, Costa de Sesimbra, Lagoa e Mata de Sesimbra - (euro) 43,07;
 
@@ -886,7 +888,7 @@ O valor da área em excesso (Vae) será abatido das restantes taxas a pagar e, s
 
 15 - Quando o loteamento por impossibilidade fundamentada não puder respeitar os parâmetros referidos no artigo 4.º relativamente ao estacionamento há lugar a uma compensação ao município equivalente a (euro) 2628,80 por cada lugar em falta, aplicando -se o seguinte fator multiplicativo consoante as zonas definidas na planta anexa:
 
-a) Zona 1 - Concha de Sesimbra - 1,3;
+a) Zona 1 - [nome] - 1,3;
 
 b) Zona 2 - Quinta do Peru, Alfarim, Costa de Sesimbra, Lagoa e Mata de Sesimbra - 1,2;
 
@@ -1262,7 +1264,7 @@ i) Formato A4 - (euro) 12,93;
 
 ii) Formato A3 - (euro) 17,35.
 
-c) Plantas de zonamento e de ordenamento do Plano Diretor Municipal e respetivas plantas de REN e RAN e outras condicionantes, assim como dos Planos Especiais de Ordenamento de Território, Planos de Urbanização e Planos de Pormenor:
+c) Plantas de zonamento e de ordenamento do Plano Diretor Municipal e respetivas plantas de [nome] e outras condicionantes, assim como dos Planos Especiais de Ordenamento de Território, Planos de Urbanização e Planos de Pormenor:
 
 i) Formato A4 - (euro) 15,74;
 
@@ -1598,13 +1600,13 @@ Do apuramento que foi realizado, resultou os valores fixados no artigo 30.º par
 
 a) Contentores de RCD:
 
-i) Concha de Sesimbra - (euro) 23,74
+i) [nome] - (euro) 23,74
 
 ii) Restantes locais do Concelho - (euro)18,34
 
 b) Sacos RCD:
 
-i) Concha de Sesimbra - (euro) 5,13
+i) [nome] - (euro) 5,13
 
 ii) Restantes locais do Concelho - (euro) 4,02
 
@@ -1612,13 +1614,13 @@ No entanto, a Câmara Municipal na perspetiva de promover, quer a utilização d
 
 a) Contentores de RCD:
 
-i) Concha de Sesimbra - (euro) 7
+i) [nome] - (euro) 7
 
 ii) Restantes locais do Concelho - (euro) 4
 
 b) Sacos RCD:
 
-i) Concha de Sesimbra - (euro) 3
+i) [nome] - (euro) 3
 
 ii) Restantes locais do Concelho - (euro) 1,50
 

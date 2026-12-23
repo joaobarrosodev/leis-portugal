@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Quadro de Oficiais TMMT
 
 ALF GRAD TEN, os:
 
-TEN, TINF 128222-A, José Luís Pereira Braga - GEAFA
+TEN, TINF [número], [nome] - GEAFA
 
-TEN, TABST 126163-A, Rui Miguel Rodrigues Cotovio - COFA
+TEN, TABST [número], [nome] - COFA
 
-TEN, TMMEL 129981-G, Paulo Alexandre Guerreiro Dâmaso - BA4
+TEN, TMMEL [número], [nome] - BA4
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT07.
 

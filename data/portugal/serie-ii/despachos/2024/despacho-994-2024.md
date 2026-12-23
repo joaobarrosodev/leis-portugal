@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,17 +89,17 @@ Em cumprimento do disposto no n.º 4 do artigo 25.º da Portaria n.º 233/2022, 
 
 | Nome | Classificação final | Ordenação |
 | --- | --- | --- |
-| Filipa Alexandra dos Santos Caldeira... | 16,06 | 1.º |
-| João Pedro Lourenço Afonso Horta Marques... | 15,45 | 2.º |
-| Carla Sofia Batista Marmelo... | 15,28 | 3.º |
-| Maria Beatriz Morais da Costa Lopes... | 15,04 | 4.º |
-| Denis Ricardo Isidro Medinas... | 14,71 | 5.º |
-| Paulo Rafael Póvoas Barbosa... | 14,69 | 6.º |
-| Beatriz Rovisco Pais... | 14,05 | 7.º |
-| Helena Cristina de Ornelas Babo... | 13,83 | 8.º |
-| Maria Leonor França Pereira Albuquerque de Almeida... | 13,77 | 9.º |
-| José Alberto Mósca Rupio... | 12,71 | 10.º |
-| Diogo Gomes... | 12,30 | 11.º |
+| [nome] | 16,06 | 1.º |
+| [nome] | 15,45 | 2.º |
+| [nome] | 15,28 | 3.º |
+| [nome] | 15,04 | 4.º |
+| [nome] | 14,71 | 5.º |
+| [nome] | 14,69 | 6.º |
+| [nome] | 14,05 | 7.º |
+| [nome] | 13,83 | 8.º |
+| [nome] | 13,77 | 9.º |
+| [nome] | 12,71 | 10.º |
+| [nome] | 12,30 | 11.º |
 
 Esta lista foi objeto de homologação por despacho de 09/01/2024, da Reitora da Universidade de Évora, tendo sido igualmente publicitada e notificada nos termos do n.º 3 e 4 do artigo 25.º da Portaria 233/2022, de 9 de setembro.
 

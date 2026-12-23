@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1293/2011
 
 Para os devidos efeitos se torna público que, por ter sido publicado com inexactidão o aviso n.º 13900/2011,publicado no Diário da República, 2.ª série, n.º 129, de 7 de Julho de 2011, se procede à seguinte rectificação.
 
-Assim, onde se lê «Natália Oliveira Monteiro» deve ler-se «Natalina Oliveira Monteiro».
+Assim, onde se lê «[nome]» deve ler-se «[nome]».
 
 5 de Agosto de 2011. - A Presidente da Câmara, Maria das Dores Meira.
 

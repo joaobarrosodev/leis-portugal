@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 110/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 6, de 11 de Janeiro de 2010, o despacho n.º 693/2010 (2.ª série), rectifica-se que, no n.º 1, onde se lê «no Prof. Doutor António Sousa Guerreiro, da Faculdade de Ciências Médicas» deve ler-se «no Prof. Doutor José Miguel Barros Caldas de Almeida, da Faculdade de Ciências Médicas».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 6, de 11 de Janeiro de 2010, o despacho n.º 693/2010 (2.ª série), rectifica-se que, no n.º 1, onde se lê «no Prof. [nome], da Faculdade de Ciências Médicas» deve ler-se «no Prof. [nome], da Faculdade de Ciências Médicas».
 
 12 de Janeiro de 2010. - A Administradora, Fernanda Cabanelas Antão.
 

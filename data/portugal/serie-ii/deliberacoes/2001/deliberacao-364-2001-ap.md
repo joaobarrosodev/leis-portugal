@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 364/2001 - AP. - Por deliberação do conselho de administração de 16 de Outubro de 2000 e ratificação do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 18 de Dezembro de 2000:
 
-Ana Maria González Castrillo, Francisca Peso Boffa, Manuel Prior Garcia, Manuela Fornell Ojeda, Margarita Vicente González, Milagros Villegas Dominguez, Pablo González Castañón, Rosario Jimenez Caro, Susana Ortiz Durán, Yolanda Garcia Sanchez e Veronica Ponce Morgado - celebrados contrato de trabalho a termo certo ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único e igual período, com início em 16 de Outubro de 2000, para exercerem as funções correspondentes à categoria de enfermeiro nível 1 da carreira de pessoal de enfermagem.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - celebrados contrato de trabalho a termo certo ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único e igual período, com início em 16 de Outubro de 2000, para exercerem as funções correspondentes à categoria de enfermeiro nível 1 da carreira de pessoal de enfermagem.
 
 23 de Janeiro de 2001. - A Administradora Hospitalar, Teresa Ribeiro.

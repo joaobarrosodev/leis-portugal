@@ -4,7 +4,7 @@ id: pt:dre:2394625:por
 title: Deliberação n.º 1245/2013
 short_title: null
 summary: Renúncia ao mandato na Comissão de Ética para a Saúde da Administração Regional de Saúde do Alentejo, I. P., Dr.ª
-  Maria de Fátima Fiel do Carmo Glórias Ferreira
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 1245/2013
 
-O Conselho Diretivo, perante o pedido de renúncia ao mandato na Comissão de Ética para a Saúde da Administração Regional de Saúde do Alentejo, I. P., apresentado pela Exmª Senhora Dr.ª Maria de Fátima Fiel do Carmo Glórias Ferreira, constatando o facto da impossibilidade da profissional poder assegurar as funções na referida CES por motivos pessoais e familiares, considera aceitar o pedido de renúncia, a qual produzirá efeitos 60 (sessenta) dias a contar da data da apresentação do pedido, que ocorreu em 11/03/2013.
+O Conselho Diretivo, perante o pedido de renúncia ao mandato na Comissão de Ética para a Saúde da Administração Regional de Saúde do Alentejo, I. P., apresentado pela Exmª Senhora Dr.ª [nome], constatando o facto da impossibilidade da profissional poder assegurar as funções na referida CES por motivos pessoais e familiares, considera aceitar o pedido de renúncia, a qual produzirá efeitos 60 (sessenta) dias a contar da data da apresentação do pedido, que ocorreu em 11/03/2013.
 
 A presente deliberação produz efeitos a partir do dia 06 de maio de 2013.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração n.º 300/2004 (2.ª série)
 
-Declaração n.º 300/2004 (2.ª série). - Por ter sido publicado com inexactidão o despacho n.º 18 151/2004 (2.ª série), publicado no Diário da República, 2.ª série, n.º 204, de 30 de Agosto de 2004, a p. 13 213, referente o destacamento de António d'Almeida Peres, motorista de ligeiros do quadro de pessoal da ex-Secretaria-Geral do ex-Ministério da Ciência e da Tecnologia, para exercer funções de apoio junto do Gabinete da Ministra da Ciência, Inovação e Ensino Superior, rectifica-se que onde se lê "no período compreendido entre 17 de Julho e 31 de Agosto." deve ler-se "no período compreendido entre 17 de Julho e 30 de Setembro.".
+Declaração n.º 300/2004 (2.ª série). - Por ter sido publicado com inexactidão o despacho n.º 18 151/2004 (2.ª série), publicado no Diário da República, 2.ª série, n.º 204, de 30 de Agosto de 2004, a p. [número], referente o destacamento de [nome], motorista de ligeiros do quadro de pessoal da ex-Secretaria-Geral do ex-Ministério da Ciência e da Tecnologia, para exercer funções de apoio junto do Gabinete da Ministra da Ciência, Inovação e Ensino Superior, rectifica-se que onde se lê "no período compreendido entre 17 de Julho e 31 de Agosto." deve ler-se "no período compreendido entre 17 de Julho e 30 de Setembro.".
 
 28 de Outubro de 2004. - A Ministra da Ciência, Inovação e Ensino Superior, Maria da Graça Martins da Silva Carvalho.

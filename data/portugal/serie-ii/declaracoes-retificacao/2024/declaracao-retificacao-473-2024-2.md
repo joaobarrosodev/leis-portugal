@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 110, de 7 de junho de 2024, o [Despacho n.º 6433/2024](https://diariodarepublica.pt/dr/detalhe/despacho/6433-2024-868143781), retifica-se que onde se lê:
 
-"foi autorizada por despacho de 15.12.2023 do Presidente do IPL, Professor Doutor Elmano da Fonseca Margato, a consolidação definitiva da mobilidade intercarreiras do trabalhador Nuno Alexandre Sousa Araújo Prado, tendo sido integrado na carreira e categoria de Técnico Superior, posicionado na 2.ª posição remuneratória, nível remuneratório 16, da tabela remuneratória única."
+"foi autorizada por despacho de 15.12.2023 do Presidente do IPL, Professor Doutor [nome], a consolidação definitiva da mobilidade intercarreiras do trabalhador [nome], tendo sido integrado na carreira e categoria de Técnico Superior, posicionado na 2.ª posição remuneratória, nível remuneratório 16, da tabela remuneratória única."
 
 deve ler-se:
 
-"foi autorizada por despacho de 15.12.2023 do Presidente do IPL, Professor Doutor Elmano da Fonseca Margato, a consolidação definitiva da mobilidade intercarreiras do trabalhador Nuno Alexandre Sousa Araújo Prado, tendo sido integrado na carreira e categoria de assistente técnico, posicionado na 3.ª posição remuneratória, nível remuneratório 9, da tabela remuneratória única."
+"foi autorizada por despacho de 15.12.2023 do Presidente do IPL, Professor Doutor [nome], a consolidação definitiva da mobilidade intercarreiras do trabalhador [nome], tendo sido integrado na carreira e categoria de assistente técnico, posicionado na 3.ª posição remuneratória, nível remuneratório 9, da tabela remuneratória única."
 
 7 de junho de 2024. - O Vice-Presidente, Prof. Doutor Manuel José de Matos.
 

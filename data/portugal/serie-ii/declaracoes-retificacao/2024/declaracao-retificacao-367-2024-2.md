@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,14 +94,14 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 4674/2024](https://diariodarepublica.pt/dr/detalhe/despacho/4674-2024-863196269), publicado no Diário da República, 2.ª série, n.º 84, de 30 de abril de 2024, a p. 67, retifica-se que onde se lê:
 
-"em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do 1541291 Cabo-mor FZ Joaquim José Gomes Rocha."
+"em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do [número] Cabo-mor FZ [nome]."
 
 deve ler-se:
 
-"em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de adido ao quadro do 1541291 Cabo-mor FZ Joaquim José Gomes Rocha."
+"em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de adido ao quadro do [número] Cabo-mor FZ [nome]."
 
 Com a delegação de competência conferida no ponto 16) da alínea a) do n.º 1 do [Despacho n.º 10389/2023](https://diariodarepublica.pt/dr/detalhe/despacho/10389-2023-222644698), de 27 de setembro, do diretor de pessoal, publicado no Diário da República, 2.ª série, n.º 197, de 11 de outubro de 2023.
 
-6 de maio de 2024. - O Chefe da Repartição de Situações e Efetivos, Pedro Daniel Vinhas Silva, Capitão-de-Mar-e-Guerra.
+6 de maio de 2024. - O Chefe da Repartição de Situações e Efetivos, [nome], Capitão-de-Mar-e-Guerra.
 
 317680351

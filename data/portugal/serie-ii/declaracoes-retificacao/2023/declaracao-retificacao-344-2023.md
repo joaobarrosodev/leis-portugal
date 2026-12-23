@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso n.º 5623/2023](https://diariodarepublica.pt/dr/detalhe/aviso/5623-2023-210441437), no Diário da República, 2.ª série, n.º 54, de 16 de março de 2023, retifica-se o mesmo.
 
-Assim, onde se lê «torna-se público que, em 27 de dezembro de 2022, Ana Laura da Cruz Tripa» deve ler-se «torna-se público que, em 27 de dezembro de 2022, Laura da Cruz Pinto Tripa».
+Assim, onde se lê «torna-se público que, em 27 de dezembro de 2022, [nome]» deve ler-se «torna-se público que, em 27 de dezembro de 2022, [nome]».
 
 20 de março de 2023. - O Presidente da Câmara Municipal, José António Rondão Almeida.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1.º Exonerar do cargo de vogal executivo do conselho de administração do Instituto das Estradas de Portugal - IEP o engenheiro Diogo Tomás Teixeira de Mesquita Quintela.
+1.º Exonerar do cargo de vogal executivo do conselho de administração do Instituto das Estradas de Portugal - IEP o engenheiro [nome].
 
-2.º Exonerar do cargo de vogal executivo do conselho de administração do Instituto para a Construção Rodoviária - ICOR o licenciado Manuel Simões Carrasqueira Baptista.
+2.º Exonerar do cargo de vogal executivo do conselho de administração do Instituto para a Construção Rodoviária - ICOR o licenciado [nome].
 
-3.º Exonerar dos cargos de vogais executivos do conselho de administração do Instituto para a Conservação e Exploração da Rede Rodoviária - ICERR o licenciado Luís António Serrano Pinelo e o engenheiro José Alberto Alves Nunes do Valle.
+3.º Exonerar dos cargos de vogais executivos do conselho de administração do Instituto para a Conservação e Exploração da Rede Rodoviária - ICERR o licenciado [nome] e o engenheiro [nome].
 
 4.º São salvaguardados todos os direitos dos ora exonerados decorrentes da aplicação do artigo 6.º, n.º 2, do Decreto-Lei n.º 464/82, de 9 de Dezembro.
 

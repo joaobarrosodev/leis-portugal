@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Deliberação n.º 882/2002. - Por deliberação de 7 de Maio de 2002 do conselho de administração do Instituto Marítimo-Portuário:
 
-Maria de Fátima Martins Torres - nomeada, precedendo concurso, assessora principal da carreira de técnico superior do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, assessora principal da carreira de técnico superior do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-Fernanda Elisabete Martins Pires - nomeada, precedendo concurso, assessora principal da carreira de técnico superior do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, assessora principal da carreira de técnico superior do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-Carlota Amélia e Sousa da Silva Leitão - nomeada, precedendo concurso, técnica superior principal da carreira de técnico superior do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, técnica superior principal da carreira de técnico superior do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-Alcinda Paiva Caramona - nomeada, precedendo concurso, técnica superior principal da carreira de técnico superior do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, técnica superior principal da carreira de técnico superior do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-7 de Maio de 2002. - Pelo Presiente do Conselho de Administração, a Vogal, Isabel Patrício.
+7 de Maio de 2002. - Pelo Presiente do Conselho de Administração, a Vogal, [nome].

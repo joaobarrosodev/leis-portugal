@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 30/2002
 
-Deliberação n.º 30/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 28 de Novembro de 2001, analisada a proposta/DOLI/4878, de 15 de Novembro de 2001, da Comissão de Avaliação de Transferências de Farmácias, relativa ao pedido de transferência da Farmácia Couto, sita no Largo de São Domingos, 106, freguesia da Sé, concelho do Porto, distrito do Porto, formulado em 2 de Agosto de 2001, ouvida a ARS e as câmaras municipais competentes, deliberou autorizar a sua transferência, conforme proposto, para a Rua de 14 de Outubro, 1033, freguesia de Mafamude, concelho de Vila Nova de Gaia, distrito do Porto, nos termos do disposto nos n.os 1.º a 6.º da [Portaria n.º 936-C/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-c-1999-451593), de 22 de Outubro.
+Deliberação n.º 30/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 28 de Novembro de 2001, analisada a proposta/DOLI/4878, de 15 de Novembro de 2001, da Comissão de Avaliação de Transferências de Farmácias, relativa ao pedido de transferência da [nome], sita no Largo de São Domingos, 106, freguesia da Sé, concelho do Porto, distrito do Porto, formulado em 2 de Agosto de 2001, ouvida a ARS e as câmaras municipais competentes, deliberou autorizar a sua transferência, conforme proposto, para a Rua de 14 de Outubro, 1033, freguesia de Mafamude, concelho de Vila Nova de Gaia, distrito do Porto, nos termos do disposto nos n.os 1.º a 6.º da [Portaria n.º 936-C/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-c-1999-451593), de 22 de Outubro.
 
 28 de Dezembro de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 143, de 25 de julho de 2023, o [Edital n.º 1353/2023](https://diariodarepublica.pt/dr/detalhe/edital/1353-2023-216140840), retifica-se que onde se lê:
 
-«Doutor José Paulo Barbosa Mota, Professor Catedrático, Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology, Universidade Nova de Lisboa Doutor José António Couto Teixeira, Professor Catedrático, Escola de Engenharia, Universidade do Minho.»
+«Doutor [nome], Professor Catedrático, Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology, Universidade Nova de Lisboa Doutor [nome], Professor Catedrático, Escola de Engenharia, Universidade do Minho.»
 
 deve ler-se:
 
-«Doutor José Paulo Barbosa Mota, Professor Catedrático, Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology, Universidade Nova de Lisboa
+«Doutor [nome], Professor Catedrático, Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology, Universidade Nova de Lisboa
 
-Doutor José António Couto Teixeira, Professor Catedrático, Escola de Engenharia, Universidade do Minho.»
+Doutor [nome], Professor Catedrático, Escola de Engenharia, Universidade do Minho.»
 
 27 de julho de 2023. - A Vice-Presidente para a Gestão Administrativa, Prof.ª Helena Geirinhas Ramos.
 

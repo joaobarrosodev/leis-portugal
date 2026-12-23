@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1994878:por
 title: Deliberação n.º 4/2013
 short_title: null
-summary: Nomeação, em regime de substituição, da licenciada Paula Alexandra de Jesus Massi Real Moreno para o lugar de coordenadora
-  do Gabinete de Gestão Orçamental e Investimento
+summary: Nomeação, em regime de substituição, da licenciada [nome] para o lugar de coordenadora do Gabinete de Gestão Orçamental
+  e Investimento
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,37 +105,15 @@ Que mediante Deliberação do Conselho Diretivo n.º 853/2012, de 12 de junho de
 
 Importa pois, proceder à nomeação do titular do cargo de direção intermédia de 2.º grau da unidade orgânica flexível criada.
 
-Considerando que a Licenciada em Contabilidade e Administração Pública Paula Alexandra de Jesus Massi Real Moreno, técnica superior do mapa de pessoal do Instituto de Emprego e Formação Profissional, I. P., é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenadora do Gabinete de Gestão Orçamental e Investimentos, como resulta da súmula curricular anexa à presente Deliberação.
+Considerando que a Licenciada em Contabilidade e Administração Pública [nome], técnica superior do mapa de pessoal do Instituto de Emprego e Formação Profissional, I. P., é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenadora do Gabinete de Gestão Orçamental e Investimentos, como resulta da súmula curricular anexa à presente Deliberação.
 
-Nos termos e ao abrigo do disposto nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.º 51/2005, de 30 de agosto, 64-A/2008, de 31 de dezembro, 3-B/2010, de 28 de abril e 64/2011, de 22 de dezembro, o Conselho Diretivo nomeia, em regime de substituição, a Licenciada em Contabilidade e Administração Pública Paula Alexandra de Jesus Massi Real Moreno para o lugar de Coordenadora do Gabinete de Gestão Orçamental e Investimentos do mapa de pessoal do Instituto Nacional de Emergência Médica, I. P.
+Nos termos e ao abrigo do disposto nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.º 51/2005, de 30 de agosto, 64-A/2008, de 31 de dezembro, 3-B/2010, de 28 de abril e 64/2011, de 22 de dezembro, o Conselho Diretivo nomeia, em regime de substituição, a Licenciada em Contabilidade e Administração Pública [nome] para o lugar de Coordenadora do Gabinete de Gestão Orçamental e Investimentos do mapa de pessoal do Instituto Nacional de Emergência Médica, I. P.
 
 A presente nomeação produz efeitos a 30 de junho de 2012.
 
 Nota Curricular
 
-Habilitações literárias:
-
-Licenciatura em Contabilidade e Administração Pública pelo Instituto de Estudos Superiores e Contabilidade.
-
-Experiência profissional:
-
-De 17 janeiro de 2011 até presente data.
-
-Coordenadora do Serviço de Contabilidade (cargo de direção intermédia de 2.º grau) do Instituto Nacional de Emergência Médica, I. P. nomeada por concurso.
-
-De setembro de 2007 a janeiro de 2011.
-
-Coordenadora do Núcleo de Gestão/Unidade de Serviços Partilhados do Centro de Emprego de Alcântara do Instituto do Emprego e Formação Profissional, I. P.
-
-De julho de 2000 a agosto de 2007.
-
-Técnica Administrativa, tendo integrado a carreira de técnica superior em maio de 2006, dos Serviços de Coordenação da Delegação Regional de Lisboa e Vale do Tejo do Instituto de Emprego e Formação Profissional.
-
-Formação relevante em diversas áreas, nomeadamente:
-
-Programa de Formação em Gestão Pública (FORGEP);
-
-Novo Código da Contratação Pública e Contabilidade Orçamental na Administração Pública.
+[…]
 
 5 de julho de 2012. - O Conselho Diretivo: Miguel Soares de Oliveira, presidente - Júlio Pedro, vogal.
 

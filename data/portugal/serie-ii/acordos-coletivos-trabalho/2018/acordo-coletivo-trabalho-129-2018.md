@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Considerando que o Município de Vila do Bispo, empenhado na maior eficácia e e
 
 Município de Vila do Bispo, representado por Adelino Augusto Rocha Soares, Presidente da Câmara Municipal de Vila do Bispo
 
-SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por João Paulo dos Santos Barnabé e Victor Manuel dos Santos Correia, na qualidade de Secretários Nacionais e mandatários.
+SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por [nome], na qualidade de Secretários Nacionais e mandatários.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -583,15 +585,15 @@ Pelo Empregador Público:
 
 Pelo Município de Vila do Bispo:
 
-Adelino Augusto Rocha Soares
+[nome]
 
 Pela Associação Sindical:
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-João Paulo dos Santos Barnabé
+[nome]
 
-Victor Manuel dos Santos Correia
+[nome]
 
 Depositado em 7 de junho de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 99/2018, a fls. 87 do Livro n.º 2.
 

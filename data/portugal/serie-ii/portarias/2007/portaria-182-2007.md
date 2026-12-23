@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,37 +93,37 @@ Por portaria de 27 de Novembro de 2006 do tenente-general ajudante-general do Ex
 
 Infantaria:
 
-Tenente 14295496, Alexandre José Vieira Capote.
+Tenente [número], [nome].
 
-Tenente 12488095, Pedro Manuel Cardoso da Costa.
+Tenente [número], [nome].
 
-Tenente 13163696, Fausto Ferreira de Campos.
+Tenente [número], [nome].
 
 Cavalaria:
 
-Tenente 19438195, Mário Rocha Silva.
+Tenente [número], [nome].
 
-Tenente 19066496, Duarte Jorge Heitor Caldeira.
+Tenente [número], [nome].
 
-Tenente 16466194, Fernando Jorge Ferreira Lopes.
+Tenente [número], [nome].
 
 Engenharia:
 
-Tenente 12926496, Ernesto da Fonseca.
+Tenente [número], [nome].
 
-Tenente 14507695, João Pedro Santos Mascarenhas Andrade Pereira.
+Tenente [número], [nome].
 
 Transmissões:
 
-Tenente 07509196, Paulo Miguel Ramires dos Santos.
+Tenente [número], [nome].
 
 Administração militar:
 
-Tenente 12998096, José Augusto de Sousa Silveira.
+Tenente [número], [nome].
 
 Técnico de enfermagem e diagnóstico e terapêutica:
 
-Tenente 14359089, Pedro Jorge Alagoa João.
+Tenente [número], [nome].
 
 Estes oficiais contam a antiguidade do novo posto desde 1 de Outubro de 2006, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

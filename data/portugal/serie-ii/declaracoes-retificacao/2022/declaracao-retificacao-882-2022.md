@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,25 +88,25 @@ validation:
 
 # Declaração de Retificação n.º 882/2022
 
-Tendo sido publicada no Diário da República, 2.ª série, n.º 157, de 16 de agosto de 2022, pelo [Aviso n.º 16168/2022](https://diariodarepublica.pt/dr/detalhe/aviso/16168-2022-187454916), a p. 129, a composição do júri das provas de agregação no ramo do conhecimento de Ecologia e Saúde Ambiental, requeridas pela Doutora Maria Alzira Pimenta Dinis, com a omissão de um dos elementos do júri, procede-se à necessária retificação:
+Tendo sido publicada no Diário da República, 2.ª série, n.º 157, de 16 de agosto de 2022, pelo [Aviso n.º 16168/2022](https://diariodarepublica.pt/dr/detalhe/aviso/16168-2022-187454916), a p. 129, a composição do júri das provas de agregação no ramo do conhecimento de Ecologia e Saúde Ambiental, requeridas pela Doutora [nome], com a omissão de um dos elementos do júri, procede-se à necessária retificação:
 
 Presidente: Reitor da Universidade Fernando Pessoa.
 
 Vogais:
 
-Doutor Manuel João Lemos de Sousa, professor catedrático, da Universidade de Fernando Pessoa;
+Doutor [nome], professor catedrático, da Universidade de Fernando Pessoa;
 
-Doutor António Francisco Carrelhas Cachapuz, professor catedrático aposentado, da Universidade de Aveiro;
+Doutor [nome], professor catedrático aposentado, da Universidade de Aveiro;
 
-Doutora Helena Maria de Oliveira Freitas, professora catedrática, da Universidade de Coimbra;
+Doutora [nome], professora catedrática, da Universidade de Coimbra;
 
-Doutor José Viriato Soromenho Marques, professor catedrático, da Universidade de Lisboa;
+Doutor [nome], professor catedrático, da Universidade de Lisboa;
 
-Doutora Maria Isabel Tavares Pinheiro Martins, professora catedrática aposentada, da Universidade de Aveiro;
+Doutora [nome], professora catedrática aposentada, da Universidade de Aveiro;
 
-Doutor Feliz Alberto Ribeiro Gouveia, professor catedrático, da Universidade Fernando Pessoa;
+Doutor [nome], professor catedrático, da Universidade Fernando Pessoa;
 
-Doutora Maria Luísa de Carvalho de Albuquerque Schmidt, investigadora principal com habilitação, do Instituto de Ciências Sociais, da Universidade de Lisboa, como especialista.
+Doutora [nome], investigadora principal com habilitação, do Instituto de Ciências Sociais, da Universidade de Lisboa, como especialista.
 
 13 de outubro de 2022. - O Reitor, Salvato Vila Verde Pires Trigo.
 

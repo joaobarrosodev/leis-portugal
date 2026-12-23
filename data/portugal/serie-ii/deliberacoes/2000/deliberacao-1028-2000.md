@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Deliberação n.º 1028/2000. - Por deliberação do conselho directivo desta instituição de 17 de Julho de 2000, foi autorizada a renovação de contratos de trabalho a termo certo, pelo prazo de um ano, para o exercício de funções no Centro de Formalidade de Empresas - Extensão do Centro Regional de Segurança Social do Algarve, com efeitos a 30 de Julho de 2000, com os seguintes assistentes administrativos:
 
-Ana Manuela Ferreira Batista Patrão Salvé-Rainha.
+[nome].
 
-Ana Paula Guerreiro dos Ramos.
+[nome].
 
-Ana Cristina Fernandes dos Santos Silva.
+[nome].
 
-Cristina Maria Lourenço Viegas Soares.
+[nome].
 
-Maria de Fátima Nobre da Costa Graça.
+[nome].
 
-Paulo Renato Nóbrega Soares Reis.
+[nome].
 
 26 de Julho de 2000. - O Vogal do Conselho Directivo, Jorge Manuel do Nascimento Botelho.

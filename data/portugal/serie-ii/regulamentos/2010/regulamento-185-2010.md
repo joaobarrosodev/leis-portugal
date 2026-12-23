@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Preâmbulo
 
 O ciclo de estudos proposto é organizado por um consórcio de instituições de reconhecido mérito do Ensino Superior português, composto pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa e pela Universidade Atlântica, sendo a coordenação do mesmo partilhada, respondendo assim directamente à possibilidade e também ao desafio criado pelo n.º 1 do artigo 41.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março. O grau ou diploma será atribuído nos termos da alínea c) do artigo 42.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março, que estabelece o regime jurídico dos graus e diplomas do ensino superior, alterado e republicado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de Junho.
 
-A realização deste Ciclo de Estudos beneficia ainda da colaboração científica e pedagógica do Centro Interdipartimentale per l'Analisi delle Interazioni Dinamiche tra Economia, Ambiente e Societá (IDEAS) della Università degli Studi Ca' Foscari di Venezia.
+A realização deste Ciclo de Estudos beneficia ainda da colaboração científica e pedagógica do Centro Interdipartimentale per l'Analisi delle [nome] tra Economia, Ambiente e Societá (IDEAS) della Università degli Studi Ca' Foscari di Venezia.
 
 ###### Artigo 1.º — Criação e âmbito
 

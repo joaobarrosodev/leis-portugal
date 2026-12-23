@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ Nestes termos, o Conselho Diretivo do Instituto de Informática, I. P., ao abrig
 
 1 - É extinta a Área de Apoio ao Conselho Diretivo, Comunicação e Sustentabilidade, criada pela Deliberação n.º 4/CD/2019, de 2 de maio de 2019;
 
-2 - É cessada a comissão de serviço da Licenciada Patrícia Raquel Louro Gonçalves Pinto de Jesus, no cargo de Coordenadora da Área de Apoio ao Conselho Diretivo, Comunicação e Sustentabilidade, com efeitos a 30 de novembro de 2023;
+2 - É cessada a comissão de serviço da Licenciada [nome], no cargo de Coordenadora da Área de Apoio ao Conselho Diretivo, Comunicação e Sustentabilidade, com efeitos a 30 de novembro de 2023;
 
-3 - No momento em que cessa as funções, para as quais foi nomeada em comissão de serviço por deliberação de 13 de maio de 2021, é de elementar justiça que seja dado testemunho do trabalho desenvolvido e das capacidades demonstradas pela Licenciada Patrícia Raquel Louro Gonçalves Pinto de Jesus no decorrer do seu percurso profissional, através do reconhecimento público da dedicação, responsabilidade, mérito e sentido de missão com que desempenhou as funções que ao longo do tempo lhe foram sendo confiadas ao serviço deste organismo.
+3 - No momento em que cessa as funções, para as quais foi nomeada em comissão de serviço por deliberação de 13 de maio de 2021, é de elementar justiça que seja dado testemunho do trabalho desenvolvido e das capacidades demonstradas pela Licenciada [nome] no decorrer do seu percurso profissional, através do reconhecimento público da dedicação, responsabilidade, mérito e sentido de missão com que desempenhou as funções que ao longo do tempo lhe foram sendo confiadas ao serviço deste organismo.
 
 4 - É revogada a Deliberação n.º 4/CD/2019, de 2 de maio de 2019.
 

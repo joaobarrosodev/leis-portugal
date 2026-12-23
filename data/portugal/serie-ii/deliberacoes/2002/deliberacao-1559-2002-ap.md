@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Deliberação n.º 1559/2002 - AP. - Por deliberações do conselho de administração deste Centro Hospitalar de 20 de Junho de 2002:
 
-Ana Paula Gonçalves Cardoso Ferreira - nomeada assistente graduada de ginecologia/obstetrícia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 24 de Maio de 2002.
+[nome] - nomeada assistente graduada de ginecologia/obstetrícia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 24 de Maio de 2002.
 
-Maria Elisa de Sousa Martins Paredes - nomeada assistente graduada de ginecologia/obstetrícia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 24 de Maio de 2002.
+[nome] - nomeada assistente graduada de ginecologia/obstetrícia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 24 de Maio de 2002.
 
-Maria Manuela Abreu Mendes Ribeiro - nomeada assistente graduada de endocrinologia, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 5 de Junho de 2002.
+[nome] - nomeada assistente graduada de endocrinologia, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 5 de Junho de 2002.
 
-Manuel Augusto Ribeiro Ramos - nomeado assistente de cirurgia pediátrica, em regime de trabalho de dedicação exclusiva, escalão 2, índice 130.
+[nome] - nomeado assistente de cirurgia pediátrica, em regime de trabalho de dedicação exclusiva, escalão 2, índice 130.
 
-Maria Rosário Bento Varandas - nomeada assistente graduada de oftalmologia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 5 de Junho de 2002.
+[nome] - nomeada assistente graduada de oftalmologia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 5 de Junho de 2002.
 
-Joaquim Fernando Ferreira Seabra - nomeado assistente graduado de nefrologia, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 5 de Junho de 2002.
+[nome] - nomeado assistente graduado de nefrologia, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 5 de Junho de 2002.
 
-José Ventura Macieira Sousa Lobato - nomeado assistente graduado de estomatologia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 5 de Junho de 2002.
+[nome] - nomeado assistente graduado de estomatologia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 5 de Junho de 2002.
 
-Júlio Augusto Abreu Pires Ferreira Castro - nomeado assistente graduado de radiologia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 5 de Junho de 2002.
+[nome] - nomeado assistente graduado de radiologia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 5 de Junho de 2002.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

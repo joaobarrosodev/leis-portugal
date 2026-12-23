@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ A alteração do quadro de pessoal não docente, em regime de direito público, 
 
 Publica-se em anexo o quadro de pessoal não docente em regime de direito público da Faculdade de Letras da Universidade de Coimbra, que substitui o anteriormente publicado como anexo iii sob a deliberação n.º 124/2006, publicada no D.R., 2.ª série n.º 3 de 4 de Janeiro de 2007.
 
-13 de Fevereiro de 2008. - Pelo Presidente, o Vice-Reitor, António José Avelãs Nunes.
+13 de Fevereiro de 2008. - Pelo Presidente, o Vice-Reitor, [nome].
 
 Quadro de pessoal da Faculdade de Letras da Universidade de Coimbra
 

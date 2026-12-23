@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -238,9 +240,9 @@ b) Quaisquer funções operacionais desde que garantido o requisito previsto na 
 
 3 - As entidades obrigadas comunicam à CMVM a identidade do responsável pelo cumprimento normativo, o seu endereço de email e o seu contacto telefónico direto, acompanhada de cópia do respetivo instrumento de designação pelo órgão de administração, no prazo máximo de 5 dias após a sua designação, através dos seguintes endereços de correio eletrónico:
 
-a) sup_continua@cmvm.pt, para as entidades obrigadas de natureza financeira;
+a) sup_[número], para as entidades obrigadas de natureza financeira;
 
-b) auditores@cmvm.pt para os auditores.
+b) [número] para os auditores.
 
 4 - As entidades obrigadas comunicam à CMVM a cessação das funções de responsável pelo cumprimento normativo no prazo máximo de 5 dias após a cessação e pelo meio referido no número anterior.
 
@@ -558,9 +560,9 @@ United Nations Security Council Consolidated List;
 
 EU Financial Sanctions Database;
 
-OFAC Specially Designated Nationals and Blocked Persons List; ou
+[nome] and [nome]; ou
 
-HM Treasury Financial Sanctions Targets.
+[nome].
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2020/03/054000000/0009600117.pdf)
 
@@ -812,9 +814,9 @@ United Nations Security Council Consolidated List;
 
 EU Financial Sanctions Database;
 
-OFAC Specially Designated Nationals and Blocked Persons List; ou
+[nome] and [nome]; ou
 
-HM Treasury Financial Sanctions Targets
+[nome]
 
 Clientes em setor de risco (Campo 3): Campo de preenchimento obrigatório, que identifica o número de clientes em setor de atividade de risco:
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3411763:por
 title: Declaração de Rectificação n.º 62/2009
 short_title: null
-summary: Transferência de pessoal de enfermagem para ARS Norte, I. P./SRS Braga - enfermeira graduada Ana Sofia Carvalho Martins
-  Ribeiro
+summary: Transferência de pessoal de enfermagem para ARS Norte, I. P./SRS Braga - enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 62/2009
 
-Por ter saído com inexactidão a publicação inserta no Diário da República n.º 229, 2.ª Série, de 25.11.2008, despacho (extracto) n.º 30423/2008, onde se lê «Ana Sofia Carvalho Martins Ribeiro, com a categoria de Enfermeiro» deve ler-se «Ana Sofia Carvalho Martins Ribeiro, com a categoria de Enfermeiro Graduado».
+Por ter saído com inexactidão a publicação inserta no Diário da República n.º 229, 2.ª Série, de 25.11.2008, despacho (extracto) n.º 30423/2008, onde se lê «[nome], com a categoria de Enfermeiro» deve ler-se «[nome], com a categoria de Enfermeiro Graduado».
 
 29 de Dezembro de 2008. - O Coordenador, José Agostinho Dias de Castro e Freitas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,36 +102,36 @@ Lista n.º 455/2024
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Juliana Nogueira Lima | 18/04/1979 |
-| Leonardo Davi Pereira de Jesus | 30/08/1976 |
-| Bruna Caroline Feitosa | 06/03/2000 |
-| Jose Bonfim Rodrigues | 02/09/1978 |
-| Everaildes dos Santos Costa de Jesus | 12/08/1978 |
-| Raiza dos Santos Pernambuco | 22/04/1994 |
-| Maria Dauria Alves Muniz | 24/02/1972 |
-| Lara Alves de Vilas Boas | 14/08/1982 |
-| Rangel Fagner de Moraes | 11/08/1989 |
-| Lene dos Santos Barros | 25/03/1986 |
-| Maria do Carmo da Silva Santos | 18/02/1967 |
-| Stéfanny Marta de Almeida Santos | 25/09/1999 |
-| Jorge Luis dos Santos | 26/06/1965 |
-| Daniel Faustino da Conceicão | 24/02/1986 |
-| Adelson de Oliveira Barbosa | 12/10/1971 |
-| Renato Luz de Oliveira | 13/06/1997 |
-| Marcos Hayllan Steck | 19/01/2001 |
-| Pedro Henrique Rodrigues Coelho | 23/08/1995 |
-| Ercio da Silveira Gonçalves | 11/09/1992 |
-| João Muniz de Carvalho Neto | 15/11/1968 |
-| André Luiz Ferreira de Almeida | 15/11/1983 |
-| Claudia Alessandra Correa Duarte da Costa | 04/08/1981 |
-| Ingrid Rayssa Delgado Cavalcante Cruz | 04/09/1995 |
-| Robson Guimarães da Cruz | 12/04/1988 |
-| Anderson Rocha da Costa | 13/11/1979 |
-| Mariane de Arruda Santos | 04/01/1993 |
-| Marcos Aurélio Macêdo da Silva | 31/01/1986 |
-| Francisco do Nascimento Silva Sousa | 03/10/1990 |
-| Suellen da Silva Almeida | 15/03/1989 |
-| Guilherme Rodrigues Camurca | 18/07/2003 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 22 de janeiro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

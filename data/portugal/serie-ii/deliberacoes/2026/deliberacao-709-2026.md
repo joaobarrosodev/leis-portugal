@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 709/2026
 
-Com a designação do Licenciado Luís Miguel Silva Ribeiro como Vogal do Instituto de Gestão Financeira da Segurança Social, I. P., com efeitos a 15 de junho de 2026, importa proceder à redefinição das áreas de atuação sob a responsabilidade de cada um dos membros do Conselho Diretivo designados.
+Com a designação do Licenciado [nome] como Vogal do Instituto de Gestão Financeira da Segurança Social, I. P., com efeitos a 15 de junho de 2026, importa proceder à redefinição das áreas de atuação sob a responsabilidade de cada um dos membros do Conselho Diretivo designados.
 
 Assim, e de acordo com a organização interna tal como definida no artigo 1.º dos Estatutos, aprovados pela Portaria n.º 217/2016/1, de 12 de maio, conjugada com a deliberação CD n.º 18/2026, de 28 de maio, o Conselho Diretivo, em reunião extraordinária de 16 de junho de 2026, deliberou:
 
@@ -90,7 +92,7 @@ Assim, e de acordo com a organização interna tal como definida no artigo 1.º 
 
 2 - Proceder à redistribuição da gestão das respetivas áreas de atuação do IGFSS, I. P., nos seguintes termos:
 
-2.1 - Vogal, Dr. Luís Ribeiro:
+2.1 - Vogal, Dr. [nome]:
 
 a) Departamento de Gestão Financeira e todos os Fundos sob gestão deste Departamento, desde que não estejam expressamente atribuídos ao Presidente do Conselho Diretivo; e
 

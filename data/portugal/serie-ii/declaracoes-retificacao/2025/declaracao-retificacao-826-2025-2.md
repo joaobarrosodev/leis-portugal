@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,21 +94,21 @@ Por ter sido publicado com inexatidão, o [Aviso n.º 20015/2025/2](https://diar
 
 «19 - Composição e identificação do Júri:
 
-Presidente: Dra. Maria de Lurdes Gonçalves Fernandes dos Santos, Farmacêutica Assessora da Carreira Especial Farmacêutica Sénior da Unidade Local de Saúde do Alto Alentejo, E. P. E.
+Presidente: Dra. [nome], Farmacêutica Assessora da Carreira Especial Farmacêutica Sénior da Unidade Local de Saúde do Alto Alentejo, E. P. E.
 
-1.º Vogal Efetivo: Dra. Sandra Isabel Silva Queimado, Farmacêutica Assessora da Carreira Especial Farmacêutica da Unidade Local de Saúde de Castelo Branco, E. P. E.
+1.º Vogal Efetivo: Dra. [nome], Farmacêutica Assessora da Carreira Especial Farmacêutica da Unidade Local de Saúde de Castelo Branco, E. P. E.
 
-2.º Vogal Efetivo: Dra. Isabel Margarida Pires Sebastião, Farmacêutica Assessora da Carreira Especial Farmacêutica da Unidade Local de Saúde do Médio Tejo, E. P. E.»
+2.º Vogal Efetivo: Dra. [nome], Farmacêutica Assessora da Carreira Especial Farmacêutica da Unidade Local de Saúde do Médio Tejo, E. P. E.»
 
 deve ler-se:
 
 «19 - Composição e identificação do Júri:
 
-Presidente: Dra. Maria de Lurdes Gonçalves Fernandes dos Santos, Farmacêutica Assessora Sénior da Carreira Especial Farmacêutica da Unidade Local de Saúde do Alto Alentejo, E. P. E.
+Presidente: Dra. [nome], Farmacêutica Assessora Sénior da Carreira Especial Farmacêutica da Unidade Local de Saúde do Alto Alentejo, E. P. E.
 
-1.º Vogal Efetivo: Dra. Sandra Isabel Silva Queimado, Farmacêutica Assessora da Carreira Especial Farmacêutica da Unidade Local de Saúde de Castelo Branco, E. P. E., que substitui o presidente nas suas faltas e impedimentos;
+1.º Vogal Efetivo: Dra. [nome], Farmacêutica Assessora da Carreira Especial Farmacêutica da Unidade Local de Saúde de Castelo Branco, E. P. E., que substitui o presidente nas suas faltas e impedimentos;
 
-2.º Vogal Efetivo: Dra. Isabel Margarida Pires Sebastião, Farmacêutica Assessora Sénior da Carreira Especial Farmacêutica da Unidade Local de Saúde do Médio Tejo, E. P. E.»
+2.º Vogal Efetivo: Dra. [nome], Farmacêutica Assessora Sénior da Carreira Especial Farmacêutica da Unidade Local de Saúde do Médio Tejo, E. P. E.»
 
 19 de agosto de 2025. - O Vogal do Conselho de Administração, Dr. Carlos Alberto Coelho Gil.
 

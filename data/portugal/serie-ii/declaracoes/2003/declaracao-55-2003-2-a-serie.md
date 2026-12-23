@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -256,7 +258,7 @@ Estão assinaladas na planta de ordenamento as estações de tratamento de água
 
 4 - Na área delimitada na planta de ordenamento como "limite Parque EXPO 98", os parâmetros urbanísticos são os constantes:
 
-a) Do Plano de Urbanização da Zona de Intervenção da EXPO 98 e do Plano de Pormenor 4 - Zona Norte, Beirolas, publicados pela [Portaria n.º 1130-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/1130-b-1999-548253), de 31 de Dezembro;
+a) Do Plano de Urbanização [morada] e do Plano de Pormenor 4 - Zona Norte, Beirolas, publicados pela [Portaria n.º 1130-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/1130-b-1999-548253), de 31 de Dezembro;
 
 b) Do Plano de Pormenor 5 - Zona de Sacavém e do Plano de Pormenor 6 Parque do Tejo, publicados pela [Portaria n.º 1130-C/99](https://diariodarepublica.pt/dr/detalhe/portaria/1130-c-1999-548254), de 31 de Dezembro.
 

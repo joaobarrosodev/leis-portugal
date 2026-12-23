@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 923/2022
 
-Nos termos do disposto na alínea a), do n.º 1, do artigo 37º, do regulamento Geral de Proteção de Dados, publicado no Jornal Oficial da União Europeia, Regulamento (EU) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados, conjugado com a alínea c), do n.º 3, do artigo 12º, da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, foi deliberado pela Junta de Freguesia de Alhandra, São João dos Montes e Calhandriz, na sua reunião de 13 de junho de 2022, designar como encarregado de proteção de dados o Tesoureiro do Executivo da Junta de Freguesia da União de Freguesias de Alhandra, São João dos Montes e Calhandriz, Nuno Filipe Gouveia Marques da Silva, licenciado em direito, com efeitos a partir da data de entrada em vigor da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, nos termos do n.º 1, do artigo 68.º da citada lei.
+Nos termos do disposto na alínea a), do n.º 1, do artigo 37º, do regulamento Geral de Proteção de Dados, publicado no Jornal Oficial da União Europeia, Regulamento (EU) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados, conjugado com a alínea c), do n.º 3, do artigo 12º, da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, foi deliberado pela Junta de Freguesia de Alhandra, São João dos Montes e Calhandriz, na sua reunião de 13 de junho de 2022, designar como encarregado de proteção de dados o Tesoureiro do Executivo da Junta de Freguesia da União de Freguesias de Alhandra, São João dos Montes e Calhandriz, [nome], licenciado em direito, com efeitos a partir da data de entrada em vigor da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, nos termos do n.º 1, do artigo 68.º da citada lei.
 
 14 de junho de 2022. - O Presidente da Junta, Mário António Gaspar Nunes Cantiga.
 

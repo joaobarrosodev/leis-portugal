@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Declaração de Retificação n.º 1174/2025/2
 
-Para os devidos efeitos e considerando que o [Aviso n.º 24385/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/24385-2025-937675628), publicado no Diário da República, 2.ª série, n.º 190, de 2 de outubro de 2025, relativo à conclusão com sucesso do período experimental do trabalhador João Miguel Teixeira Cavaco, saiu com inexatidão, retifica-se o mesmo, nos seguintes termos:
+Para os devidos efeitos e considerando que o [Aviso n.º 24385/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/24385-2025-937675628), publicado no Diário da República, 2.ª série, n.º 190, de 2 de outubro de 2025, relativo à conclusão com sucesso do período experimental do trabalhador [nome], saiu com inexatidão, retifica-se o mesmo, nos seguintes termos:
 
 Onde se lê:
 
-«[…] foi concluído com sucesso o período experimental [...] que contém a homologação da avaliação final da conclusão com sucesso do período experimental [...], do trabalhador João Pedro Teixeira Cavaco [...]»
+«[…] foi concluído com sucesso o período experimental [...] que contém a homologação da avaliação final da conclusão com sucesso do período experimental [...], do trabalhador [nome] [...]»
 
 deve ler-se:
 
-«[…] foi concluído com sucesso o período experimental [...] que contém a homologação da avaliação final da conclusão com sucesso do período experimental [...], do trabalhador João Miguel Teixeira Cavaco [...]»
+«[…] foi concluído com sucesso o período experimental [...] que contém a homologação da avaliação final da conclusão com sucesso do período experimental [...], do trabalhador [nome] [...]»
 
 7 de novembro de 2025. - A Vereadora, Tatiana Homem de Gouveia.
 

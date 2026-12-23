@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,23 +96,23 @@ A estrutura prevista nos Estatutos da Agência para a Modernização Administrat
 
 1 - Nos termos do disposto no n.º 3 do artigo 6º de Decreto-Lei 116/07, de 27 de Abril, e do n.º 2 do artigo 35 do Código do Procedimento Administrativo, em sequência da deliberação n.º 5/08 - CD o Conselho Directivo da AMA, I.P. delega nos gerentes dos Centros de Formalidades das Empresas (CFE) a seguir identificados:
 
-Ana Paula Reis - CFE do Porto;
+[nome] - CFE do Porto;
 
-Nuno Dinis - CFE de Aveiro;
+[nome] - CFE de Aveiro;
 
-Francisco Pinto da Costa - CFE de Braga;
+[nome] - CFE de Braga;
 
-Joao Pedro Alves - CFE de Viseu;
+[nome] - CFE de Viseu;
 
-Paulo Mendes - CFE de Coimbra;
+[nome] - CFE de Coimbra;
 
-Vitor Poupada - CFE de Leiria;
+[nome] - CFE de Leiria;
 
-Maria Lisete Pinto - CFE de Lisboa;
+[nome] - CFE de Lisboa;
 
-Maria José Cruz - CFE de Setúbal;
+[nome] - CFE de Setúbal;
 
-Lídia Manjua - CFE de Loulé;
+[nome] - CFE de Loulé;
 
 as competências que a seguir se indicam:
 

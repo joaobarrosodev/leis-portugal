@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1176/2001 - AP. - Por deliberação do conselho de administração de 19 de Março de 2001:
 
-Dr. Fernando Manuel Varandas Calais da Silva, assistente de urologia, ao abrigo do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, no Hospital de Egas Moniz - nomeado, precedendo concurso, assistente de urologia, escalão 1, índice 120, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo, com efeitos desde 19 de Março de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], assistente de urologia, ao abrigo do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, no Hospital de Egas Moniz - nomeado, precedendo concurso, assistente de urologia, escalão 1, índice 120, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo, com efeitos desde 19 de Março de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 31 de Maio de 2001. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

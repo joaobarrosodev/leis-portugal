@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 146/2010
 
-Por ter saído com inexactidão o despacho n.º 22 552/2009, publicado no Diário da República, 2.ª série, n.º 198 de 13 de Outubro de 2009, a p 41 344, rectifica-se que onde se lê «Na directora de serviços do Ordenamento do Território, da Comissão de Coordenação e Desenvolvimento Regional do Centro, Dr.ª Ana Maria Martins de Sousa, a minha competência para a prática dos seguintes actos respeitantes ao funcionamento daquela unidade orgânica:» deve ler-se «Na directora de serviços do Ambiente, Dr.ª Ana Maria Martins de Sousa, a minha competência para a prática dos seguintes actos respeitantes ao funcionamento daquela unidade orgânica:».
+Por ter saído com inexactidão o despacho n.º 22 552/2009, publicado no Diário da República, 2.ª série, n.º 198 de 13 de Outubro de 2009, a p 41 344, rectifica-se que onde se lê «Na directora de serviços do Ordenamento do Território, da Comissão de Coordenação e Desenvolvimento Regional do Centro, Dr.ª [nome], a minha competência para a prática dos seguintes actos respeitantes ao funcionamento daquela unidade orgânica:» deve ler-se «Na directora de serviços do Ambiente, Dr.ª [nome], a minha competência para a prática dos seguintes actos respeitantes ao funcionamento daquela unidade orgânica:».
 
 28 de Dezembro de 2009. - O Vice-Presidente, Henrique Manuel Moura Maia.
 

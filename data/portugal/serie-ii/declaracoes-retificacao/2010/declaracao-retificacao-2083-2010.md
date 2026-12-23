@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ deverá ler-se:
 
 ...
 
-2.º Vogal suplente - Isabel Espírito Santo Baptista Dinis - técnica coordenadora de anatomia patológica, citológica e tanatológica do mapa de pessoal do Hospital Curry Cabral, E. P. E.»
+2.º Vogal suplente - [nome] - técnica coordenadora de anatomia patológica, citológica e tanatológica do mapa de pessoal do Hospital Curry Cabral, E. P. E.»
 
 4 de Outubro de 2010. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.
 

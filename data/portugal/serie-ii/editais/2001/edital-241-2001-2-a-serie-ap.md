@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 241/2001 (2.ª série) - AP
 
-Edital n.º 241/2001 (2.ª série) - AP. - Rui António Pinto da Silva, licenciado em História e presidente da Câmara Municipal de Penafiel:
+Edital n.º 241/2001 (2.ª série) - AP. - [nome], licenciado em História e presidente da Câmara Municipal de Penafiel:
 
 Torna público que, nos termos do artigo 130.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, publica-se o Regulamento de Trânsito na Vila de Paço de Sousa, cuja proposta foi submetida a apreciação pública por um período de 30 dias, mediante publicação no Diário da República, 2.ª série, n.º 258, apêndice n.º 149, de 8 de Novembro de 2000, sob proposta da Câmara Municipal de 17 de Janeiro de 2000, conforme consta do edital n.º 23/00, afixado nos Paços do Concelho em 4 de Outubro de 2000.
 

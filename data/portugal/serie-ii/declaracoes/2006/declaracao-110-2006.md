@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 110/2006
 
-Existindo no quadro de pessoal da Secretaria-Geral do Ministério das Finanças e da Administração Pública, aprovado pela [Portaria n.º 440-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/440-a-1999-316755), de 17 de Junho, um lugar de auxiliar administrativo, da carreira de auxiliar administrativo, de dotação global, criado pelo despacho n.º 4974/99, de 24 de Agosto de 1998, publicado no Diário da República, 2.ª série, n.º 58, de 10 de Março de 1999, a extinguir quando vagar, declara-se a sua extinção, em virtude de ter ocorrido a sua vacatura por aposentação da respectiva titular, Maria Isabel Mota.
+Existindo no quadro de pessoal da Secretaria-Geral do Ministério das Finanças e da Administração Pública, aprovado pela [Portaria n.º 440-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/440-a-1999-316755), de 17 de Junho, um lugar de auxiliar administrativo, da carreira de auxiliar administrativo, de dotação global, criado pelo despacho n.º 4974/99, de 24 de Agosto de 1998, publicado no Diário da República, 2.ª série, n.º 58, de 10 de Março de 1999, a extinguir quando vagar, declara-se a sua extinção, em virtude de ter ocorrido a sua vacatura por aposentação da respectiva titular, [nome].
 
 21 de Junho de 2006. - O Secretário-Geral, José António de Mendonça Canteiro.

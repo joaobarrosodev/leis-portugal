@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Designação do Coordenador de Equipa de Projeto para a Comunicação que integr
 
 Considerando que através da Deliberação n.º 07/2023, de 21 de setembro se procedeu à reorganização do Secretariado Técnico do Programa Regional do Alentejo 2030, criando a Equipa de Projeto para a Comunicação, importa proceder à designação do Coordenador desta Equipa de Projeto, pelo que delibera a Comissão Diretiva o seguinte:
 
-1 - É designado para o cargo de Coordenador da Equipa de Projeto para a Comunicação o licenciado Tiago Rui Simões Almeida de Oliveira Godinho.
+1 - É designado para o cargo de Coordenador da Equipa de Projeto para a Comunicação o licenciado [nome].
 
 2 - Esta designação fundamenta-se na reconhecida aptidão, competência técnica, experiência e formação profissional do designado, conforme se evidencia na respetiva nota curricular publicada em anexo ao presente despacho e que dele faz parte integrante.
 
@@ -99,94 +101,6 @@ Considerando que através da Deliberação n.º 07/2023, de 21 de setembro se pr
 
 Nota curricular
 
-Tiago Rui Simões Almeida de Oliveira Godinho
-
-Experiência profissional
-
-2008-2009 | Câmara Municipal de Campo Maior | Estágio Profissional
-
-11/2009-11/2012 | Câmara Municipal de Campo Maior | Contrato a Termo Certo
-
-2012-2017 | Câmara Municipal de Campo Maior | Avenças de Serviço
-
-10/2017-10/2018 | Câmara Municipal de Campo Maior | Nomeação: Chefe de Gabinete do Gabinete de Apoio à Presidência e Comunicação
-
-11/2018 | Câmara Municipal de Campo Maior | Quadro Técnico da Função Pública | Técnico Superior de Comunicação
-
-01/2021-03/2022 | Gabinete do Secretário de Estado do Planeamento | Nomeação: Técnico Especialista
-
-04/2022-[...] | Câmara Municipal de Campo Maior | Nomeação: Adjunto do Gabinete de Apoio à Presidência e Comunicação
-
-Funções e responsabilidades
-
-04/2022-[...] - Câmara Município de Campo Maior
-
-Adjunto do Gabinete de Apoio ao Presidente da Câmara Municipal de Campo Maior
-
-01/2021-03/2022 - XXII Governo da República Portuguesa
-
-Técnico Especialista do Gabinete do Secretário de Estado do Planeamento
-
-10/2017-10/2018 - Câmara Município de Campo Maior
-
-Chefe de Gabinete do Gabinete de Apoio ao Presidente da Câmara Municipal de Campo Maior
-
-2009-2020 - Câmara Município de Campo Maior
-
-Gabinete de Comunicação/Informação
-
-Responsabilidades:
-
-1 - Cobertura fotográfica e videográfica de eventos culturais e institucionais;
-
-2 - Produção audiovisual (informativas e promocionais);
-
-3 - Divulgação nos meios próprios e oficiais do município de campo maior;
-
-4 - Elaboração e comunicação de notas de imprensa e comunicações internas;
-
-5 - Produção multimédia e apresentações digitais;
-
-6 - Elaboração e edição do boletim municipal e folhetos informativos;
-
-2014-2020 - Turismo e Eventos (funções acumuladas)
-
-Responsabilidades:
-
-1 - Organização, produção e coordenação de grandes eventos culturais e institucionais (Festival Raya Jovem, Jardim de Papel de Campo Maior, Passeio e Almoço dos Maiores, Fórum "Pensar Campo Maior")
-
-2 - Gestão, coordenação e apoio à coordenação de projetos na área do Turismo e Cultura;
-
-2008 - Câmara Municipal de Campo Maior
-
-Estágio profissional
-
-Freelancer
-
-Produção audiovisuais (institucional e promocional);
-
-Cobertura fotográfica e videográfica de eventos;
-
-Formação profissional
-
-2002-2007 - Licenciatura em Comunicação Social - Jornalismo,
-
-Escola Superior de Tecnologia de Abrantes, Instituto Politécnico de Tomar
-
-2006 - Formação em Apresentação e Diretos Televisivos, CENJOR, Centro de Formação de Jornalismo
-
-2018 - Formação After Effects Básico, FLAG
-
-2020 - Fotografia e Composição, UDEMY Formação Online; Composição e Criatividade, UDEMY Formação Online; Videografia e Fotografia de Eventos, UDEMY Formação Online
-
-2023 - Formação de Power BI, Knowit - Consultoria, Formação e Tecnologia
-
-Proficiência
-
-Microsoft Office: Microsoft Word, Excel, Powerpoint
-
-Adobe: Photoshop, Illustrator, InDesign, After Effects, Premiere Pro, Premiere Rush, Lightroom
-
-Corel: CorelDraw
+[…]
 
 317139247

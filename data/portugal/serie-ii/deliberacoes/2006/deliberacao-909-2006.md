@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,29 +88,29 @@ Por deliberações do conselho de administração deste Centro Hospitalar de 1 d
 
 Nome ... Categoria ... Escalão/índice
 
-Carla Alexandra Gomes Alves ... Enfermeira ... 2.º/119
+[nome] ... Enfermeira ... 2.º/119
 
-Carla Sofia Nunes Paiva ... Enfermeira ... 2.º/119
+[nome] ... Enfermeira ... 2.º/119
 
-Inês Gonçalves Esteves ... Enfermeira ... 1.º/114
+[nome] ... Enfermeira ... 1.º/114
 
-Joana Manuela Caldeira Magalhães Canha da Silva ... Enfermeira ... 2.º/119
+[nome] ... Enfermeira ... 2.º/119
 
-Margarida Fátima Serrão Couto ... Enfermeira graduada ... 1.º/128
+[nome] ... Enfermeira graduada ... 1.º/128
 
-Mirian Lourdes Domingues Rodrigues ... Enfermeira ... 2.º/119
+[nome] ... Enfermeira ... 2.º/119
 
-Patrícia Raquel Rodrigues Homem Silva ... Enfermeira ... 2.º/119
+[nome] ... Enfermeira ... 2.º/119
 
-Paulo Jorge Pereira Alves ... Enfermeiro ... 1.º/114
+[nome] ... Enfermeiro ... 1.º/114
 
-Sérgio Bruno dos Santos Sousa ... Enfermeiro ... 2.º/119
+[nome] ... Enfermeiro ... 2.º/119
 
-Susana Alexandra Amaral Jesus Pina ... Enfermeira ... 2.º/119
+[nome] ... Enfermeira ... 2.º/119
 
-Tania Clara Costa Oliveira ... Enfermeira ... 2.º/119
+[nome] ... Enfermeira ... 2.º/119
 
-Verónica Marisa Silva Só Alves ... Enfermeira ... 2.º/119
+[nome] ... Enfermeira ... 2.º/119
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

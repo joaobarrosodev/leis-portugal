@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 246/2003. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 30 de Janeiro de 2003:
 
-Maria do Céu Pereira Bastos Fernandes, Maria do Sameiro Araújo Martins e José Manuel Martins Lourenço, assistentes administrativos, escalão 2, índice 202, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Braga - nomeados, na sequência de concurso de provimento para o mesmo quadro, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerados dos anteriores lugares a partir da data de aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], assistentes administrativos, escalão 2, índice 202, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Braga - nomeados, na sequência de concurso de provimento para o mesmo quadro, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerados dos anteriores lugares a partir da data de aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 4 de Fevereiro de 2002. - A Directora de Carreiras e de Desenvolvimento, Isabel Rodrigues.

@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ validation:
 
 # Portaria n.º 393/2009
 
-Considerando que, pelo despacho n.º 34/MDN/2008, de 6 de Março, do Ministro da Defesa Nacional, foi autorizada a abertura de um concurso público para a execução da reparação das fachadas dos prédios sitos na Rua do General Silva Freire, 10, 12, 14 e 16, em Lisboa, integrados no património do Instituto de Acção Social das Forças Armadas;
+Considerando que, pelo despacho n.º 34/MDN/2008, de 6 de Março, do Ministro da Defesa Nacional, foi autorizada a abertura de um concurso público para a execução da reparação das fachadas dos prédios sitos na Rua [morada], 12, 14 e 16, em Lisboa, integrados no património do Instituto de Acção Social das Forças Armadas;
 
 Considerando que havia sido previsto que a realização da referida obra decorresse integralmente no ano de 2008, mas que diversos atrasos de natureza processual inviabilizam tal pressuposto, fazendo com que os respectivos encargos incidam em mais de um ano económico, no caso em 2008 e 2009:
 
 Nestes termos, em conformidade com o disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, manda o Governo, pelos Ministros de Estado e das Finanças e da Defesa Nacional, o seguinte:
 
-1 - O Instituto de Acção Social das Forças Armadas está autorizado a iniciar o procedimento por concurso público para a execução de uma empreitada de reparação das fachadas dos prédios sitos na Rua do General Silva Freire, 10, 12, 14 e 16, em Lisboa, integrados no seu património, até ao montante de (euro) 940 000, a que acresce o IVA à taxa legal em vigor.
+1 - O Instituto de Acção Social das Forças Armadas está autorizado a iniciar o procedimento por concurso público para a execução de uma empreitada de reparação das fachadas dos prédios sitos na Rua [morada], 12, 14 e 16, em Lisboa, integrados no seu património, até ao montante de (euro) 940 000, a que acresce o IVA à taxa legal em vigor.
 
 2 - Os encargos orçamentais resultantes da assinatura do contrato a que se refere o procedimento descrito no número anterior não poderão exceder, em cada ano económico, os seguintes montantes, acrescidos do IVA à taxa legal em vigor:
 

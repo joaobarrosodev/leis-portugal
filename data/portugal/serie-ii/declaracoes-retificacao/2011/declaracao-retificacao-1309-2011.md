@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,6 +101,6 @@ Mobilidade eléctrica
 
 Declara-se sem efeito a publicação do regulamento n.º 460/2011, de 20 de Julho, no Diário da República, 2.ª série, de 29 de Julho de 2011, que aprova o Regulamento da Mobilidade Eléctrica, de acordo com o estabelecido nos artigos 24.º e 54.º do [Decreto-Lei n.º 39/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2010-614137), de 26 de Abril, por corresponder à publicação em duplicado do texto do regulamento n.º 464/2011, publicado no Diário da República, 2.ª série, de 3 de Agosto de 2011.
 
-11 de Agosto de 2011. - O Conselho de Administração: Vítor Santos - José Braz - Ascenso Simões.
+11 de Agosto de 2011. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 205038576

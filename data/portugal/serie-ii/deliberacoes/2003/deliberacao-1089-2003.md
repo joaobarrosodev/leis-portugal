@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1089/2003. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 10 de Julho de 2003:
 
-Teresa de Jesus Alves, Maria Albertina Gonçalves Papoula Dias, José Cardoso Almeida, Jaquelina Assunção Pinto Lima, Judite da Conceição Lourenço Patrício Almeida, Pedro Henrique Loureiro Gonçalves, Maria do Carmo Rosa da Costa Ferreira e Adelino da Silva Rodrigues, enfermeiros especialistas do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - nomeados, precedendo concurso público, enfermeiros-chefes da carreira de enfermagem do quadro de pessoal deste mesmo Hospital, com exoneração das actuais funções à data da aceitação do novo lugar. (Isenta de visto do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiros especialistas do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - nomeados, precedendo concurso público, enfermeiros-chefes da carreira de enfermagem do quadro de pessoal deste mesmo Hospital, com exoneração das actuais funções à data da aceitação do novo lugar. (Isenta de visto do Tribunal de Contas.)
 
 15 de Julho de 2003. - O Chefe da Repartição de Pessoal, António Martins da Silva.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -206,7 +208,7 @@ Prolongamento de horário - 17h30/18h30
 
 1 - Nas AAAF e CAF iniciam as suas atividades conforme definido no calendário escolar, as crianças são acompanhadas pelas colaboradoras do Município de Alfândega da Fé, responsáveis pelo planeamento e dinamização das atividades.
 
-2 - As interrupções letivas/pausas letivas (período de avaliações intercalares e carnaval) são asseguradas pela AAAF e CAF, nos intervalos de tempo definidos anualmente pelo despacho do Governo e pelo calendário escolar proposto pelo Agrupamento de Escolas. As férias escolares, (Natal, Páscoa e Férias de Verão), são definidas no calendário escolar, sendo asseguradas por uma IPSS, em articulação com os técnicos/colaboradores da Unidade de Educação e Juventude do Município de Alfândega da Fé.
+2 - As interrupções letivas/pausas letivas (período de avaliações intercalares e carnaval) são asseguradas pela AAAF e CAF, nos intervalos de tempo definidos anualmente pelo despacho do Governo e pelo calendário escolar proposto pelo Agrupamento de Escolas. As férias escolares, (Natal, [nome]), são definidas no calendário escolar, sendo asseguradas por uma IPSS, em articulação com os técnicos/colaboradores da Unidade de Educação e Juventude do Município de Alfândega da Fé.
 
 3 - As inscrições para a frequência de ATL de Natal, Páscoa e Verão, são realizadas na instituição promotora, conforme regulamento interno próprio para o efeito.
 

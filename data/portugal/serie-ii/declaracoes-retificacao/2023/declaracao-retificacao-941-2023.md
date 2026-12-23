@@ -4,7 +4,7 @@ id: pt:dre:797150481:por
 title: Declaração de Retificação n.º 941/2023
 short_title: null
 summary: Retifica o Despacho n.º 11782/2023, respeitante à consolidação definitiva da mobilidade na carreira/categoria de
-  assistente técnico de Maria João Faustino Machado
+  assistente técnico de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 941/2023
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 225, de 21 de novembro de 2023, o [Despacho n.º 11782/2023](https://diariodarepublica.pt/dr/detalhe/despacho/11782-2023-224552957), respeitante à consolidação definitiva da mobilidade na carreira/categoria de assistente técnico de Maria João Faustino Machado, procede-se à devida retificação. Onde se lê «Maria João Faustino da Silva» deve ler-se «Maria João Faustino Machado».
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 225, de 21 de novembro de 2023, o [Despacho n.º 11782/2023](https://diariodarepublica.pt/dr/detalhe/despacho/11782-2023-224552957), respeitante à consolidação definitiva da mobilidade na carreira/categoria de assistente técnico de [nome], procede-se à devida retificação. Onde se lê «[nome]» deve ler-se «[nome]».
 
 4 de dezembro de 2023. - A Diretora Regional de Cultura do Centro, Suzana Maria Peres de Menezes.
 

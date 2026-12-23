@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,20 +98,20 @@ Considerando as verbas disponíveis em orçamento;
 
 Considerando a possibilidade de alteração de posição remuneratório na carreira de Assistente Técnico desta Junta de Freguesia.
 
-Considerando que o trabalhador Jorge Duarte da Silva Coelho se encontra ao serviço desta Junta de Freguesia há vinte e sete anos.
+Considerando que o trabalhador [nome] se encontra ao serviço desta Junta de Freguesia há vinte e sete anos.
 
-Confirmando-se que o trabalhador Jorge Duarte da Silva Coelho nos períodos acima referidos obteve duas menções consecutivas de "Desempenho Relevante", previsto na alínea b) do artigo 156.º do anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho.
+Confirmando-se que o trabalhador [nome] nos períodos acima referidos obteve duas menções consecutivas de "Desempenho Relevante", previsto na alínea b) do artigo 156.º do anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho.
 
 Considerando que o trabalhador atingiu os objetivos definidos nas sucessivas avaliações de desempenho, nomeadamente nas seguintes áreas: assiduidade, disponibilidade, responsabilidade, elevada competência nas suas funções, otimização de recursos e orientação para o serviço público, atempado atendimento à população e também a excelente relação interpessoal com os colegas, com os eleitos da freguesia e com os fregueses.
 
 A proposta cumpre os limites máximos aprovados pela Junta de Freguesia.
 
-Assim, nos termos do artigo 157.º do anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, determina-se a alteração do posicionamento remuneratório do trabalhador Jorge Duarte da Silva Coelho, por opção gestionária, operada para a 9.ª posição remuneratória e 15.º nível remuneratório.
+Assim, nos termos do artigo 157.º do anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, determina-se a alteração do posicionamento remuneratório do trabalhador [nome], por opção gestionária, operada para a 9.ª posição remuneratória e 15.º nível remuneratório.
 
 Esta deliberação será tornada pública por publicação na 2.ª série do Diário da República e na página eletrónica desta Junta de Freguesia.
 
 Esta deliberação tem efeitos reportados a 1 de janeiro de 2023.
 
-31 de maio de 2023. - O Presidente da Junta de Freguesia de Alpiarça Jorge Manuel Ferreira da Costa.
+31 de maio de 2023. - O Presidente da Junta de Freguesia de [nome].
 
 316724138

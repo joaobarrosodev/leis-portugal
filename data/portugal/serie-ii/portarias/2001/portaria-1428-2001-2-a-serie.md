@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Portaria n.º 1428/2001 (2.ª série). - Por portaria de 20 de Julho de 2001 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de major e reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugados com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro, o seguinte oficial:
 
-CAP INF (REF) (45534652) João Alves Rodrigues.
+CAP INF (REF) ([número]) [nome].
 
 Com a aplicação da citada lei, compete-lhe a correcção da antiguidade conforme se indica:
 
@@ -105,7 +107,7 @@ Capitão, com a antiguidade de 21 de Fevereiro de 1958;
 
 Major, com a antiguidade de 27 de Novembro de 1970.
 
-Fica intercalado na escala de antiguidade da sua arma à esquerda do então major de infantaria (51093611) António Lemos de Carvalho e à direita do major de infantaria (50156311) Carlos Alberto Machado de Brito.
+Fica intercalado na escala de antiguidade da sua arma à esquerda do então major de infantaria ([número]) [nome] e à direita do major de infantaria ([número]) [nome].
 
 Transitou para a situação de reserva desde 19 de Janeiro de 1972. Regressou à efectividade do serviço de 9 de Setembro de 1975 a 21 de Agosto de 1976 e de 29 de Dezembro de 1977 a 1 de Janeiro de 1985, data em que foi desligado do serviço. Considerando a antiguidade no posto de major (27 de Novembro de 1970), tem direito à remuneração pelo seu posto com 4+AC (diuturnidades). Os efeitos financeiros da presente correcção produzem-se em conformidade com o estabelecido no artigo 4.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto.
 

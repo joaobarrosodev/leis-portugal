@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 910/2001 (2.ª série)
 
-Portaria n.º 910/2001 (2.ª série). - Por Portaria de 17 de Abril de 2001 do general Chefe do Estado-Maior do Exército foi promovido ao posto de coronel, e reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugada com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305) de 7 de Novembro, o MAJ INF REF 46284454, Manuel Baptista Ramos.
+Portaria n.º 910/2001 (2.ª série). - Por Portaria de 17 de Abril de 2001 do general Chefe do Estado-Maior do Exército foi promovido ao posto de coronel, e reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugada com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305) de 7 de Novembro, o MAJ INF REF [número], [nome].
 
 Com a aplicação da citada lei, compete-lhe a correcção da antiguidade conforme se indica:
 
@@ -111,7 +113,7 @@ Tenente-coronel com a antiguidade de 15 de Agosto de 1980;
 
 Coronel com a antiguidade de 18 de Janeiro de 1986.
 
-Fica posicionado na escala de antiguidade do quadro especial de infantaria à esquerda do coronel de infantaria 51399511, Adolindo Augusto Fernandes Amarante, e à direita do coronel de infantaria 51401311, Valdemar Dinis Clemente.
+Fica posicionado na escala de antiguidade do quadro especial de infantaria à esquerda do coronel de infantaria [número], [nome], e à direita do coronel de infantaria [número], [nome].
 
 Considerando a data de antiguidade no posto de coronel (18 de Janeiro de 1986) e a data limite de idade fixada para o seu posto (10 de Dezembro de 1989), tem direito ao vencimento do posto de coronel no 2.º escalão, nos termos do n.º 2 do artigo 15.º do [Decreto-Lei n.º 57/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1990-334625). Os efeitos financeiros da presente correcção da antiguidade produzem-se em conformidade com o estabelecido no artigo 4.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto.
 

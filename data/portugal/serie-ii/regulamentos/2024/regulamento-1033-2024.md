@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -301,7 +303,7 @@ f) Receber certificado de participação.
 
 2 - Os dados pessoais ficarão na posse do serviço de acolhimento durante o prazo de um ano - sendo posteriormente enviados para o Arquivo Municipal e Arquivo Histórico (AMAH), onde ficarão conservados durante 5 anos até à sua eliminação.
 
-3 - Qualquer reclamação deverá ser dirigida para o Encarregado de Proteção de Dados da Câmara Municipal de Odivelas, através dos seguintes meios: endereço eletrónico (protecaodedados@cm-odivelas.pt), ou contacto telefónico (219 320 912).
+3 - Qualquer reclamação deverá ser dirigida para o Encarregado de Proteção de Dados da Câmara Municipal de Odivelas, através dos seguintes meios: endereço eletrónico (protecaodedados@cm-odivelas.pt), ou contacto telefónico ([número]).
 
 ###### Artigo 14.º — Dever de colaboração e falsas declarações
 

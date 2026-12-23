@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 923/2006
 
-Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 18 de Maio de 2006, proferida por competência subdelegada, foi autorizada licença sem vencimento de longa duração ao enfermeiro do quadro de pessoal desta Maternidade António Javier Fernández Gómez, nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as posteriores alterações, com efeitos a partir de 3 de Julho de 2006.
+Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 18 de Maio de 2006, proferida por competência subdelegada, foi autorizada licença sem vencimento de longa duração ao enfermeiro do quadro de pessoal desta Maternidade [nome], nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as posteriores alterações, com efeitos a partir de 3 de Julho de 2006.
 
 29 de Maio de 2006. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

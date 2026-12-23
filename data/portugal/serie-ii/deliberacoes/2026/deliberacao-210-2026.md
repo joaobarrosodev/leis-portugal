@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ b) [...];
 
 c) [...];
 
-d) António Augusto Ferreira Dias de Almeida Campos, Diretor do Departamento de Apoios ao Investimento (DAI);
+d) [nome], Diretor do Departamento de Apoios ao Investimento (DAI);
 
 e) [...];
 
@@ -126,7 +128,7 @@ f) [...];
 
 g) [...];
 
-h) Pedro Filipe Fernandes, Diretor do Departamento de Sistemas de Informação (DSI);
+h) [nome], Diretor do Departamento de Sistemas de Informação (DSI);
 
 i) [...];
 
@@ -166,7 +168,7 @@ b) [...];
 
 c) [...];
 
-d) O Diretor do DAI, António Augusto Ferreira Dias de Almeida Campos, é substituído nas suas ausências e impedimentos pela Chefe da Unidade de Recuperações (UREC), Ana Rita Pinto Mateus Pereira;
+d) O Diretor do DAI, [nome], é substituído nas suas ausências e impedimentos pela Chefe da Unidade de Recuperações (UREC), [nome];
 
 e) [...];
 
@@ -174,7 +176,7 @@ f) [...];
 
 g) [...];
 
-h) O Diretor do DSI, Pedro Filipe Fernandes, é substituído nas suas ausências e impedimentos pelo Chefe da Unidade de Sistemas, Comunicações e Produção (USCP), Jorge Manuel Cavaco Pereira;
+h) O Diretor do DSI, [nome], é substituído nas suas ausências e impedimentos pelo Chefe da Unidade de Sistemas, Comunicações e Produção (USCP), [nome];
 
 i) [...];
 

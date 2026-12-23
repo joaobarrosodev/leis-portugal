@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Despacho normativo (extracto) n.º 11/2008
 
-Nomeação dos docentes a exercer funções na Escola EB 2,3/S do Baixo Barroso - 345696 - Venda Nova, em regime de comissão de serviço, para desempenhar as funções de professor titular para o ano lectivo de 2007-2008 de acordo com o artigo 24 do [Decreto-Lei n.º 200/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2007-520607), de 22 de Maio, com efeitos a 1 de Setembro de 2007.
+Nomeação dos docentes a exercer funções na Escola EB 2,3/S do [nome] - [número] - Venda Nova, em regime de comissão de serviço, para desempenhar as funções de professor titular para o ano lectivo de 2007-2008 de acordo com o artigo 24 do [Decreto-Lei n.º 200/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2007-520607), de 22 de Maio, com efeitos a 1 de Setembro de 2007.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/02/038000000/0719707197.pdf)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Portaria n.º 471/2009
 
-Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do número 1 do artigo 68.º conjugado com a alínea a) do artigo 304.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante a oficial os cadetes graduados em aspirante da classe de Fuzileiros em Regime de Contrato, 9601208, João Miguel Ferro Constantino, 9605207, Marco António Ferreira de Oliveira, 9601908, André Filipe Mendes Meira, 23107, Diogo Luís Palmeira de Sousa Marrecas Ferreira, 9601808, Alexandre Manuel Taveira Campos Reis de Freitas, 9824406, Miguel Alexandre dos Mártires Paixão, 9600808, Fernando Larcher dos Santos Nogueira, 9600308, Filipe David Morgado Peres, 9601308, Marcos Jorge Moutinho Sequeira, e 9600408, António José Pereira Barbosa, que concluíram com aproveitamento a instrução militar, a contar de 27 de Fevereiro de 2009, data a partir da qual deixam de estar graduados, lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no número 2 do artigo 68.º do EMFAR.
+Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do número 1 do artigo 68.º conjugado com a alínea a) do artigo 304.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante a oficial os cadetes graduados em aspirante da classe de Fuzileiros em Regime de Contrato, [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], e [número], [nome], que concluíram com aproveitamento a instrução militar, a contar de 27 de Fevereiro de 2009, data a partir da qual deixam de estar graduados, lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no número 2 do artigo 68.º do EMFAR.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9605107 aspirante da classe de Fuzileiros em Regime de Contrato Jóni Oliveira da Costa.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] aspirante da classe de Fuzileiros em Regime de Contrato [nome].
 
 23 de Março de 2009. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

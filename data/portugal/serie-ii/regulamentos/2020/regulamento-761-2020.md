@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -912,9 +914,9 @@ Rebatimentos e verdadeira grandeza de figuras planas.
 
 Bibliografia:
 
-Geometria Descritiva - Método de Monge, Guilherme Ricca, Fundação Calouste Gulbenkian;
+Geometria Descritiva - Método de Monge, [nome], Fundação Calouste Gulbenkian;
 
-Geometria Descritiva, Ardevan Machado, McGraw-Hill.
+Geometria Descritiva, [nome], McGraw-Hill.
 
 Prova de Informática
 
@@ -952,7 +954,7 @@ Criar e publicar páginas na Web, usando editores e ferramentas de cariz profiss
 
 Criar e manter um website pessoal;
 
-Construir páginas web mobilizando os conhecimentos e práticas sobre a codificação em HTML e Javascript e a codificação e o uso de Cascaded Style Sheets;
+Construir páginas web mobilizando os conhecimentos e práticas sobre a codificação em HTML e Javascript e a codificação e o uso de [nome];
 
 Conceber aplicações interativas em páginas web;
 

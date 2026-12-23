@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Rectificação do despacho n.º 16679/2011, publicado no Diário da República, 
 
 Rectifica-se que onde se lê:
 
-«2.º CABO RC '12 - SAP ENG' NIM 15960006 - JOSÉ ARAUJO, antiguidade desde 23JUN09.»
+«2.º CABO RC '12 - SAP ENG' NIM [número] - [nome], antiguidade desde 23JUN09.»
 
 deve ler-se:
 
-«2.º cabo RC 01 - Campanha NIM 15960006, José Araújo, antiguidade desde 9 de Novembro de 2010.»
+«2.º cabo RC 01 - Campanha NIM [número], [nome], antiguidade desde 9 de Novembro de 2010.»
 
 20 de Dezembro de 2011. - O Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
 

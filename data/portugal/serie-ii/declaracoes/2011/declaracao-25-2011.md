@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 25/2011
 
-Por despacho de S. Ex.ª o Ministro da Administrado Interna, de 26 de Novembro de 2010, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do Dever de Zelo, previsto no n.º 1, e alínea a), do n.º 2, do artigo 12.º, do Dever de Correcção, previsto no n.º 1, e alíneas a), do n.º 2, do artigo 14.º, e do Dever de Aprumo, previsto no n.º 1, e alínea a), do n.º 2, do artigo 17.º, todos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Cabo n.º 1826563 - Isidro Joaquim Pereira Fusco, da Unidade de Controlo Costeiro da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª o Ministro da Administrado Interna, de 26 de Novembro de 2010, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do Dever de Zelo, previsto no n.º 1, e alínea a), do n.º 2, do artigo 12.º, do Dever de Correcção, previsto no n.º 1, e alíneas a), do n.º 2, do artigo 14.º, e do Dever de Aprumo, previsto no n.º 1, e alínea a), do n.º 2, do artigo 17.º, todos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Cabo n.º [número] - [nome], da Unidade de Controlo Costeiro da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do n.º 2 do artigo 36 do referido Regulamento).
 

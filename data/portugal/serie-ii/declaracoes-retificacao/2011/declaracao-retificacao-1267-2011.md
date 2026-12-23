@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1267/2011
 
-Carlos Alberto Lopes Pereira, director do Conservatório de Música de Calouste Gulbenkian, no uso das competências que lhe foram delegadas através do despacho n.º 24 9410/2006, procede à rectificação do aviso n.º 6415/2011, publicado no Diário da República, 2.ª série, n.º 48, de 9 de Março de 2011, pelo que onde se lê «referente ao ano lectivo de 2009-2010» deve ler-se «referente ao ano lectivo de 2010-2011».
+[nome], director do Conservatório de Música de Calouste Gulbenkian, no uso das competências que lhe foram delegadas através do despacho n.º 24 9410/2006, procede à rectificação do aviso n.º 6415/2011, publicado no Diário da República, 2.ª série, n.º 48, de 9 de Março de 2011, pelo que onde se lê «referente ao ano lectivo de 2009-2010» deve ler-se «referente ao ano lectivo de 2010-2011».
 
 9 de Agosto de 2011. - O Director do Conservatório, Carlos Alberto Lopes Pereira.
 

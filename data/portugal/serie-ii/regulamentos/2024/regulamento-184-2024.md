@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,7 +168,7 @@ c) interface/terminal de transporte público de passageiros ou interface - a inf
 
 Morada: Largo de Camões - 3660-436 São Pedro do Sul
 
-Telefone: (+351) 232 720 140
+Telefone: (+351) [número]
 
 Endereço eletrónico: geral@cm-spsul.pt
 

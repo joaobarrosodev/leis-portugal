@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,12 +87,12 @@ validation:
 
 Manda S. Exa.. o Chefe de Estado-Maior do Exército promover ao Posto de Alferes desde 08Out08, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ASP RC - NIM 00756303 - Cindy da Costa Ferreira - CME;
+ASP RC - NIM [número] - [nome] - CME;
 
-ASP RC - NIM 02331799 - Vera Lúcia Marcao Camacho - UnAp/EME;
+ASP RC - NIM [número] - [nome] - UnAp/EME;
 
-ASP RC - NIM 09758599 - Sandra Rute Silva Rodrigues - EPA;
+ASP RC - NIM [número] - [nome] - EPA;
 
-ASP RC - NIM 15167899 - Luís Miguel Canhoto da Silva - RTransp.
+ASP RC - NIM [número] - [nome] - RTransp.
 
-11 de Dezembro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+11 de Dezembro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

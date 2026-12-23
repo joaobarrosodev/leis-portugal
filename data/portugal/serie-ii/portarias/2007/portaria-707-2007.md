@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,17 +102,17 @@ Quadro de oficiais ADMAER:
 
 Coronel:
 
-TCOR ADMAER ADCN 060159-E, João Carlos Faleiro Gomes - NAPMA.
+TCOR ADMAER ADCN [número], [nome] - NAPMA.
 
-TCOR ADMAER ADCN 059692-C, Nélson José Ribeiro Cunha e Silva - EMGFA.
+TCOR ADMAER ADCN [número], [nome] - EMGFA.
 
-TCOR ADMAER ADCN 062284-C, José Isidro Maltez Capucho - JFCSOUTH.
+TCOR ADMAER ADCN [número], [nome] - JFCSOUTH.
 
-TCOR ADMAER ADCN 062285-A, João Carlos Bonifácio da Silva Matos - IASFA.
+TCOR ADMAER ADCN [número], [nome] - IASFA.
 
-TCOR ADMAER Q 062281-J, Agostinho do Nascimento Ribeiro - DFFA.
+TCOR ADMAER Q [número], [nome] - DFFA.
 
-Os primeiros quatro oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o quinto oficial ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ADMAER 018504-D, Fausto Reduto Paula, verificada em 4 de Junho de 2007.
+Os primeiros quatro oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o quinto oficial ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ADMAER [número], [nome], verificada em 4 de Junho de 2007.
 
 Contam a antiguidade e os efeitos administrativos desde 4 de Junho de 2007.
 

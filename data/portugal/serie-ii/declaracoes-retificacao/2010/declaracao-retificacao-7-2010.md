@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -207,15 +209,15 @@ d) Fotocópia do número de identificação fiscal.
 
 24 - Composição do júri do concurso:
 
-Presidente - Luís José Proença de Figueiredo Neves, professor catedrático da FCTUC.
+Presidente - [nome], professor catedrático da FCTUC.
 
-1.º vogal efectivo - Sílvia de Fátima Sousa Soares Figueiredo, chefe de divisão dos Serviços Académicos da FCTUC.
+1.º vogal efectivo - [nome], chefe de divisão dos Serviços Académicos da FCTUC.
 
-2.º vogal efectivo - Maria do Carmo Oliveira de Carvalho Mateus, técnica superior de recursos humanos da FCTUC.
+2.º vogal efectivo - [nome], técnica superior de recursos humanos da FCTUC.
 
-1.º vogal suplente - Maria Manuela Galhardo de Matos Vieira, técnica superior de recursos humanos da FCTUC.
+1.º vogal suplente - [nome], técnica superior de recursos humanos da FCTUC.
 
-2.º vogal suplente - Odete Cláudia Rodrigues Azevedo, técnica superior de recursos humanos da FCTUC.
+2.º vogal suplente - [nome], técnica superior de recursos humanos da FCTUC.
 
 25 - O presidente do júri será substituído, nas suas faltas e impedimentos, pelo 1.º vogal efectivo.
 

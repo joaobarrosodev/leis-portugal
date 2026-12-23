@@ -1,7 +1,7 @@
 ---
 schema_version: '1.0'
 id: pt:dre:2213940:por
-title: Portaria n.º 740-M/2012
+title: Portaria n.º 740-M/[número]
 short_title: null
 summary: Classifica como monumento de interesse público a Igreja do Antigo Convento de Arroios, na Rua Quirino da Fonseca,
   Lisboa, freguesia de São Jorge de Arroios, concelho e distrito de Lisboa, e fixa a zona especial de proteção do mesmo monumento
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ validation:
   errors: []
 ---
 
-# Portaria n.º 740-M/2012
+# Portaria n.º 740-M/[número]
 
 A Igreja do Antigo Convento de Arroios, é um exemplar qualificado e representativo da arquitetura religiosa conventual portuguesa da primeira metade do século XVIII, conjugando elementos clássicos de tipo maneirista com características de estilo-chão e influências do barroco. É um dos raros exemplares de igreja conventual em Lisboa, sobrevivente ao terramoto de 1755.
 
-O convento foi fundado em 1705, com o objetivo de ser um colégio jesuítico destinado a formar padres da congregação que embarcavam para a Índia. Os trabalhos contaram com o apoio mecenático da rainha D. Catarina de Bragança, filha do Rei D. João IV, e viúva do rei Carlos II de Inglaterra. Em 1755, os Jesuítas abandonaram o edifício que, no ano seguinte, foi ocupado por uma comunidade de freiras Concepcionistas Franciscanas. O convento, até então designado por Nossa Senhora da Nazaré, passou a ser da invocação de Nossa Senhora da Conceição da Luz de Arroios.
+O convento foi fundado em 1705, com o objetivo de ser um colégio jesuítico destinado a formar padres da congregação que embarcavam para a Índia. Os trabalhos contaram com o apoio mecenático da rainha [nome], filha do Rei [nome], e viúva do rei [nome]. Em 1755, os Jesuítas abandonaram o edifício que, no ano seguinte, foi ocupado por uma comunidade de freiras [nome]. O convento, até então designado por Nossa Senhora da Nazaré, passou a ser da invocação de Nossa Senhora da Conceição da Luz de Arroios.
 
 Do lado esquerdo do convento situa-se a igreja, de planta cruciforme com cruzeiro coberto por cúpula. À direita, em redor de um claustro de dois andares, localiza-se a área conventual, atualmente bastante adulterada. A fachada principal do templo, ladeada por duas torres sineiras coroada por frontão com a imagem da Senhora da Conceição, é a principal peça estilística, com três andares e relativa monumentalidade.
 

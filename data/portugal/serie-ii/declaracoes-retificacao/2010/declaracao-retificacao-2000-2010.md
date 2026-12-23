@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -79,7 +81,9 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T14:20:55Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -87,17 +91,11 @@ validation:
 
 Declaração de rectificação n.º 2000/2010
 
-Por ter saído com inexactidão a deliberação (extracto) n.º 1644/2010, publicada no Diário da República, 2.ª série, n.º 179, de 14 de Setembro 2010, rectifica-se que onde se lê «foi nomeada, em regime de comissão de serviço, pelo período de 3 anos, a licenciada, Sandra Maria Dias Cardoso, no cargo de Directora de Centro de Formação Profissional do Centro de Formação Profissional de Ponte de Sôr da Delegação Regional do Alentejo, cargo de direcção intermédia de 1.º grau.
+Por ter saído com inexactidão a deliberação (extracto) n.º 1644/2010, publicada no Diário da República, 2.ª série, n.º 179, de 14 de Setembro 2010, rectifica-se que onde se lê «foi nomeada, em regime de comissão de serviço, pelo período de 3 anos, a licenciada, [nome], no cargo de Directora de Centro de Formação Profissional do Centro de Formação Profissional de Ponte de Sôr da Delegação Regional do Alentejo, cargo de direcção intermédia de 1.º grau.
 
 Nota Curricular
 
-Sandra Maria Dias Cardoso, nascida a [data].»
-
-Deve ler-se «foi nomeada, em regime de comissão de serviço, pelo período de três anos, a licenciada Sandra Maria Sias Cardoso, no cargo de directora de Centro de Formação Profissional do Centro de Formação Profissional de Ponte de Sor da Delegação Regional do Alentejo, cargo de direcção intermédia de 1.º grau.
-
-Nota Curricular
-
-Sandra Maria Sias Cardoso, nascida a [data].».
+[…]
 
 23 de Setembro de 2010. - A Directora, Paula Susana Aparício Gonçalves Matos Ferreira.
 

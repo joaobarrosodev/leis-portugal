@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 204/2002. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 17 de Dezembro de 2001:
 
-Dr. João Diogo de Frias Rodrigues, a exercer funções como juiz auxiliar no Tribunal Tributário de 1.ª Instância de Setúbal - nomeado, em comissão permanente de serviço, juiz de direito do 2.º Juízo, 1.ª Secção, do Tribunal Tributário de 1.ª Instância de Lisboa. Prazo para a posse: cinco dias. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], a exercer funções como juiz auxiliar no Tribunal Tributário de 1.ª Instância de Setúbal - nomeado, em comissão permanente de serviço, juiz de direito do 2.º Juízo, 1.ª Secção, do Tribunal Tributário de 1.ª Instância de Lisboa. Prazo para a posse: cinco dias. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 19 de Fevereiro de 2002. - O Presidente, Manuel Fernando dos Santos Serra.

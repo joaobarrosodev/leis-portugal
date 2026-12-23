@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -371,23 +373,23 @@ Em cada parâmetro (FA, RAI, PCI, TC, PBD, FD, PJ, APD, OTDT e CFA) será feita 
 
 16 - Composição do júri: O júri nomeado é constituído pelos seguintes elementos:
 
-Presidente de Júri - Doutora Maria Paula Marinho Pinto, Professora Coordenadora da Escola Superior Agrária do IPSantarém.
+Presidente de Júri - Doutora [nome], Professora Coordenadora da Escola Superior Agrária do IPSantarém.
 
 Vogais Efetivos:
 
-Doutora Ana Maria Gomes de Sousa Neves, Professora Coordenadora na Escola Superior Agrária do IPSantarém, substituindo a Sr.ª Presidente de júri em caso de ausência e impedimentos;
+Doutora [nome], Professora Coordenadora na Escola Superior Agrária do IPSantarém, substituindo a Sr.ª Presidente de júri em caso de ausência e impedimentos;
 
-Doutor Luís Manuel Mendonça Carvalho, Professor Coordenador na Escola Superior Agrária do Instituto Politécnico de Beja;
+Doutor [nome], Professor Coordenador na Escola Superior Agrária do Instituto Politécnico de Beja;
 
-Doutor Celestino António Morais de Almeida, Professor Coordenador na Escola Superior Agrária do Instituto Politécnico de Castelo Branco
+Doutor [nome], Professor Coordenador na Escola Superior Agrária do Instituto Politécnico de Castelo Branco
 
-Doutora Célia Maria Brito Quintas, Professora Coordenadora do Instituto Superior de Engenharia da Universidade do Algarve
+Doutora [nome], Professora Coordenadora do Instituto Superior de Engenharia da Universidade do Algarve
 
 Vogais Suplentes:
 
-Doutora Marília Oliveira Inácio Henriques, Professora Coordenadora na Escola Superior Agrária do IPSantarém;
+Doutora [nome], Professora Coordenadora na Escola Superior Agrária do IPSantarém;
 
-Doutora Antónia Teresa Zorro Nobre Macedo, Professora Coordenadora na Escola Superior Agrária do Instituto Politécnico de Beja.
+Doutora [nome], Professora Coordenadora na Escola Superior Agrária do Instituto Politécnico de Beja.
 
 14 de dezembro de 2023. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

@@ -4,7 +4,7 @@ id: pt:dre:1134835249:por
 title: Deliberação n.º 696/2026
 short_title: null
 summary: Designação, em regime de substituição, no cargo de diretora do Gabinete de Auditoria ao Sistema de Segurança Social,
-  Célia Maria Galvão da Silva.
+  [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,33 +123,13 @@ Os cargos a prover se encontram vagos à data da produção de efeitos da presen
 
 O Conselho Diretivo, em reunião ordinária de 21 de maio de 2026, ao abrigo da competência prevista na alínea g) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação conjugado com o disposto no artigo 16.º e no artigo 27.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, até à conclusão do procedimento concursal para o recrutamento e provimento do titular para o cargo de direção a prover, ao abrigo da organização interna dos seus serviços, em conformidade com o disposto na [Portaria n.º 217/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/217-2026-1119818251), de 12 de maio, conjugada com a Deliberação de CD n.º 18/2026, de 21 de maio de 2026, delibera:
 
-1 - Designar, em regime de substituição, no cargo de Diretora do Gabinete de Auditoria ao Sistema de Segurança Social, Célia Maria Galvão da Silva, por possuir os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas ao exercício do cargo a prover, conforme evidenciado pela nota curricular anexa à presente deliberação.
+1 - Designar, em regime de substituição, no cargo de Diretora do Gabinete de Auditoria ao Sistema de Segurança Social, [nome], por possuir os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas ao exercício do cargo a prover, conforme evidenciado pela nota curricular anexa à presente deliberação.
 
 2 - A presente deliberação produz efeitos a 01 de junho de 2026.
 
 Nota curricular
 
-Célia Maria Galvão da Silva.
-
-Licenciatura em Economia, Instituto Superior de Economia e Gestão, Universidade Técnica de Lisboa - ISEG/UTL (1998). Pós-Graduação em Gestão e Controlo Financeiro Orçamental, Nova Information Management School - Nova IMS - Universidade Nova de Lisboa (2018).
-
-Programa de Formação em Gestão Pública - Forgep, INA (2021).
-
-Diretora do Gabinete de Auditoria do Sistema de Segurança Social, do Instituto de Gestão Financeira da Segurança Social, I. P., nomeada em comissão de serviço desde junho de 2021.
-
-Inspetora na Inspeção-Geral de Finanças - Autoridade de Auditoria, centro de competências do Controlo Financeiro Público (abril 2007 a maio 2021).
-
-Membro do júri dos concursos da Santa Casa da Misericórdia de Lisboa, em representação da Inspeção-Geral de Finanças (junho 2012 a maio 2021).
-
-Técnica superior de orçamento e conta na Direção-Geral do Orçamento, Direção de Serviços de Auditoria (2005-2007).
-
-Técnica superior na Inspeção-Geral do Ministério do Trabalho, Solidariedade e Segurança Social (2003-2005).
-
-Técnica superior no Instituto da Segurança Social, I. P. - Centro Distrital de Segurança Social de Lisboa - Núcleo de Análise Financeira (2000-2003).
-
-Tax Assistant - EY Portugal (1998-2000).
-
-Contabilista Certificada, inscrita na Ordem dos Contabilistas Certificados.
+[…]
 
 11 de junho de 2026. - O Presidente do Conselho Diretivo do Instituto de Gestão Financeira da Segurança Social, I. P., Nuno Venes.
 

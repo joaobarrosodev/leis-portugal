@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1193/2000 - AP. - Por deliberação do conselho de administração de 19 de Maio de 2000:
 
-Anabela Figueiredo da Silva, Cristina Maria Leonardo Henriques Carvalho, Dulce Maria Pires Neves, Lino Marco Gouveia Martins, Maria do Carmo Silva Lopes Bernardo, Matilde Gomes de Pina, Munira Amir Ali Alibhai Cardos e Teresa Isabel André Brunheta Lopes, assistentes administrativos, em regime de contrato de trabalho a termo certo, ao abrigo do [Decreto-Lei n.º 81-A/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-a-1996-485381), de 21 de Junho, no Subgrupo Hospitalar dos Capuchos e Desterro - nomeados, definitivamente, precedendo concurso, assistentes administrativos, escalão 1, índice 191, do quadro do mesmo Subgrupo Hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativos, em regime de contrato de trabalho a termo certo, ao abrigo do [Decreto-Lei n.º 81-A/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-a-1996-485381), de 21 de Junho, no Subgrupo Hospitalar dos Capuchos e Desterro - nomeados, definitivamente, precedendo concurso, assistentes administrativos, escalão 1, índice 191, do quadro do mesmo Subgrupo Hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 30 de Junho de 2000. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

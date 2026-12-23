@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,9 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-11-13T13:58:39Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -101,25 +105,7 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota Curricular
 
-David Emanuel do Nascimento Moreira, nascido a [data], filho de Domingos Carlos Moreira e de Margarida dos Anjos do Nascimento Moreira, natural da freguesia de Mafra, concelho de Mafra, distrito de Lisboa, inscrito na Secção Regional do Norte da Ordem dos Médicos (SRNOM) desde 18/09/2013, com a Cédula Profissional n.º 56844, com o nome clínico David Nascimento Moreira.
-
-Cronologia curricular
-
-2013 - Conclusão do Mestrado Integrado em Medicina, na Faculdade de Medicina da Universidade de Lisboa (FMUL), com a classificação final de 15 valores.
-
-2013 - Inscrição na Secção Regional do Norte da Ordem dos Médicos, Porto.
-
-2015 - Curso de Formação em Sanidade Internacional e Medicina do Viajante, promovido pela ARS Norte.
-
-2016 - Curso de Especialização em Saúde Pública, pelo Instituto de Saúde Pública da Universidade do Porto, tendo concluído com a classificação final de 17 valores.
-
-2018 - Curso de Formação em Sanidade Internacional e Medicina de Viagens, promovido pela ARS Norte e ARS Centro.
-
-2019 - Obtenção do Grau de Especialista em Saúde Pública, tendo sido aprovado com a classificação de 18,13 valores no Exame Final do Internato Médico de Saúde Pública.
-
-2020 - Colocação como Assistente de Saúde Pública na Unidade de Saúde Pública do Agrupamento de Centros de Saúde (ACES) Cávado III - Barcelos/Esposende.
-
-2021 - Curso de formação em História e Cultura Cigana, promovido pela APF e pela ARS Norte.
+[…]
 
 24/10/2022. - A Vice-Presidente do Conselho Diretivo, Dr.ª Maria Clara Vieira Castro Cabanas.
 

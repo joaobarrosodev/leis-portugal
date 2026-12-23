@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 2078/2001 - AP. - Por deliberação do conselho de administração de 1 de Julho de 2001:
 
-Maria Madalena Barbosa Loureiro, Paula Maria Ril Cebolo, enfermeiras graduadas, e Maria de Lurdes Lopes Aires, Mário Olímpio Máximo Monteiro, Sandrina Alves Sousa, Maria Lúcia Lobo Sousa e Anabela Fernandes Antunes, enfermeiros - autorizada a prorrogação da prática do regime de trabalho de horário acrescido (quarenta e duas horas semanais), por urgente conveniência, no período de 1 de Novembro a 31 de Dezembro de 2001.
+[nome], [nome], enfermeiras graduadas, e [nome], [nome], [nome], [nome], enfermeiros - autorizada a prorrogação da prática do regime de trabalho de horário acrescido (quarenta e duas horas semanais), por urgente conveniência, no período de 1 de Novembro a 31 de Dezembro de 2001.
 
-Vítor Manuel Quesado Arieiro, enfermeiro graduado - autorizada a prorrogação da prática do regime de trabalho de horário acrescido (quarenta e duas horas semanais), por urgente conveniência, no período de 1 de Dezembro a 31 de Dezembro de 2001.
+[nome], enfermeiro graduado - autorizada a prorrogação da prática do regime de trabalho de horário acrescido (quarenta e duas horas semanais), por urgente conveniência, no período de 1 de Dezembro a 31 de Dezembro de 2001.
 
-9 de Novembro de 2001. - A Enfermeira-Directora, Maria Manuela de Magalhães Pontes.
+9 de Novembro de 2001. - A Enfermeira-Directora, [nome].

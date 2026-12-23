@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ validation:
 
 # Regulamento n.º 14/2025
 
-Paulo Jorge Catalino de Almeida Ferraz na qualidade, de Presidente da AINTAR - Associação de Municípios para o Sistema Intermunicipal de Águas Residuais, torna público que por reunião ordinária da Assembleia Intermunicipal datada de 27 de novembro de 2024, sob proposta aprovada em sede de reunião ordinária de direção datada 11 de novembro de 2024 foi aprovado, por unanimidade, o Regulamento de Organização dos Serviços
+[nome] na qualidade, de Presidente da AINTAR - Associação de Municípios para o Sistema Intermunicipal de Águas Residuais, torna público que por reunião ordinária da Assembleia Intermunicipal datada de 27 de novembro de 2024, sob proposta aprovada em sede de reunião ordinária de direção datada 11 de novembro de 2024 foi aprovado, por unanimidade, o Regulamento de Organização dos Serviços
 
 Para constar e devidos efeitos, se publica o presente Aviso, que vai ser afixado nos locais de estilo e disponibilizado na página eletrónica da AINTAR (www.aintar.pt).
 

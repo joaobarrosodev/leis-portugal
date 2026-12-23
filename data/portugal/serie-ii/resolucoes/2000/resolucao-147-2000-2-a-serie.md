@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Reconduzir o licenciado Fernando António Carreira da Conceição Coucelo, como vogal do conselho de administração do IFADAP.
+1 - Reconduzir o licenciado [nome], como vogal do conselho de administração do IFADAP.
 
 2 - O referido vogal exercerá as suas funções em regime de requisição, nos termos do n.º 1 do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
 

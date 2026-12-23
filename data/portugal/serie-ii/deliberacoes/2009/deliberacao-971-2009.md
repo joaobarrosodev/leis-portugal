@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2254923:por
 title: Deliberação n.º 971/2009
 short_title: null
-summary: Mobilidade do assistente operacional Luís Manuel Machado Figueira para o Centro de Saúde de S. Martinho do Bispo
+summary: Mobilidade do assistente operacional [nome] para o Centro de Saúde de S. Martinho do Bispo
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 26FEV09 do Conselho Directivo da Administração Regional de Saúde do Centro, I.P.:
 
-Luís Manuel Machado Figueira, Assistente Operacional, pertencente aos serviços de Âmbito Regional desta Administração Regional de Saúde, autorizada a sua mobilidade interna, na mesma categoria e actividade, por um ano, para o Centro de Saúde de S. Martinho do Bispo. (Não carece de fiscalização prévia do T.C)
+[nome], Assistente Operacional, pertencente aos serviços de Âmbito Regional desta Administração Regional de Saúde, autorizada a sua mobilidade interna, na mesma categoria e actividade, por um ano, para o Centro de Saúde de S. Martinho do Bispo. (Não carece de fiscalização prévia do T.C)
 
 27 de Março de 2009. - O Presidente do Conselho Directivo, João Pedro Pimentel.
 

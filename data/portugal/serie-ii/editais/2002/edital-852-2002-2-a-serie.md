@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,19 +182,19 @@ e) Outros documentos que o candidato entenda dever apresentar para apreciação 
 
 13 - A constituição do júri será a seguinte:
 
-Presidente - Engenheiro Luís Carlos Magalhães Pires, assistente do 2.º triénio.
+Presidente - Engenheiro [nome], assistente do 2.º triénio.
 
 Vogais efectivos:
 
-Dr. Nuno Gonçalves Ribeiro, assistente do 2.º triénio.
+Dr. [nome], assistente do 2.º triénio.
 
-Dr. Luís Manuel Silvestre, especialista de informática do grau 1, nível 2.
+Dr. [nome], especialista de informática do grau 1, nível 2.
 
 Vogais suplentes:
 
-António Alberto Jerónimo, técnico do grau 2.
+[nome], técnico do grau 2.
 
-José Orlando Moreira Lopes, técnico de informática do grau 2, nível 1.
+[nome], técnico de informática do grau 2, nível 1.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

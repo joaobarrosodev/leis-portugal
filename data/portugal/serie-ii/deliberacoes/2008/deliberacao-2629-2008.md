@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2080130:por
 title: Deliberação n.º 2629/2008
 short_title: null
-summary: Exoneração da função pública do Dr. Carlos Agostinho Guerreiro dos Santos
+summary: Exoneração da função pública do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 18 de Setembro de 2008:
 
-Carlos Agostinho Guerreiro dos Santos, Assistente de Estomatologia do Quadro deste Hospital - autorizada a exoneração da função pública com efeitos a 11 de Setembro de 2008.
+[nome], Assistente de Estomatologia do Quadro deste Hospital - autorizada a exoneração da função pública com efeitos a 11 de Setembro de 2008.
 
 (Isento de fiscalização prévia do TC.)
 
-22 de Setembro de 2008. - A Técnica Superior de 1.ª Classe de Recursos Humanos, Jacinta Charneca.
+22 de Setembro de 2008. - A Técnica Superior de 1.ª Classe de Recursos Humanos, [nome].

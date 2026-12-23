@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -237,7 +239,7 @@ i) Documentos comprovativos das habilitações, nomeadamente:
 
 Certificado de habilitações e respetiva classificação;
 
-Ficha ENES - Ficha dos Exames Nacionais do Ensino Secundário (para os candidatos que entrem pela 1.ª vez no Ensino Superior);
+[nome] - Ficha dos Exames Nacionais do Ensino Secundário (para os candidatos que entrem pela 1.ª vez no Ensino Superior);
 
 j) Documento comprovativo da candidatura à bolsa de estudo/subsídio da instituição de ensino que frequenta.
 

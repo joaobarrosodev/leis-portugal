@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 2/2004 (2.ª série) - AP. - Para os devidos efeitos declara-se:
 
-Patrícia Joana Mateus Ferreira Pereira Marcelino, assistente administrativa principal do quadro de pessoal deste Instituto, Nomeação publicada no Diário da República, 2.ª série, n.º 109, de 12 de Maio de 2003 (Apêndice n.º 72) - nomeada definitivamente pelo despacho de 10 de Dezembro do director do Instituto, à data de 24 de Março de 2003, nos termos do n.º 8 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
+[nome], assistente administrativa principal do quadro de pessoal deste Instituto, Nomeação publicada no Diário da República, 2.ª série, n.º 109, de 12 de Maio de 2003 (Apêndice n.º 72) - nomeada definitivamente pelo despacho de 10 de Dezembro do director do Instituto, à data de 24 de Março de 2003, nos termos do n.º 8 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
 
 12 de Dezembro de 2003. - A Directora dos Serviços Administrativos, Isabel Adrião.

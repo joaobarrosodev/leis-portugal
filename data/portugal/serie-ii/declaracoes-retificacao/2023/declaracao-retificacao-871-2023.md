@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,16 +92,16 @@ Onde se lê:
 | Nome | Posição remuneratória | Data de início |
 | --- | --- | --- |
 |  |  |  |
-| Carla Bianca Dantas Souza Lopes... | 7.ª | 16/08/2023 |
-| Clara Alexandra Cabido Costa Lopes... | 7.ª | 22/08/2023 |
+| [nome] | 7.ª | 16/08/2023 |
+| [nome] | 7.ª | 22/08/2023 |
 
 deve ler-se:
 
 | Nome | Posição remuneratória | Data de início |
 | --- | --- | --- |
 |  |  |  |
-| Carla Bianca Dantas Souza Lopes... | 1.ª | 16/08/2023 |
-| Clara Alexandra Cabido Costa Lopes... | 1.ª | 22/08/2023 |
+| [nome] | 1.ª | 16/08/2023 |
+| [nome] | 1.ª | 22/08/2023 |
 
 6 de novembro de 2023. - A Vice-Presidente do Conselho Diretivo, Catarina Marcelino.
 

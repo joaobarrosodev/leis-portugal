@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 Jorge Patrício Rodrigues Agrela, Presidente da Junta de Freguesia do Estreito da Calheta, torna público, ao abrigo da disposição prevista na alínea f) do n.º 1 do artigo 18.º do Anexo I, à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, nos termos e para os devidos efeitos previstos no artigo 101.º do Código do Procedimento Administrativo que a Junta de Freguesia do Estreito da Calheta, em reunião ordinária de 12 de março de 2024, deliberou aprovar o Projeto de Regulamento de Atribuição de Bolsas de Estudo e dar início ao período de consulta pública de trinta dias úteis, a contar da data da publicação do presente aviso no Diário da República.
 
-Durante o período de consulta pública, qualquer interessado poderá consultar aquele Projeto de Regulamento de Atribuição de Bolsas de Estudo, desta Autarquia e, se aqui o entender, formular as reclamações, observações ou sugestões que entenda por convenientes, as quais devem ser apresentadas por escrito e entregues na Junta ou enviado pelo correio para a seguinte morada: Rua da Igreja n.º 16, 9370-238 Estreito da Calheta, ou por correio eletrónico: jfestreitodacalheta@gmail.com.
+Durante o período de consulta pública, qualquer interessado poderá consultar aquele Projeto de Regulamento de Atribuição de Bolsas de Estudo, desta Autarquia e, se aqui o entender, formular as reclamações, observações ou sugestões que entenda por convenientes, as quais devem ser apresentadas por escrito e entregues na Junta ou enviado pelo correio para a seguinte morada: Rua da Igreja n.º 16, 9370-238 Estreito da Calheta, ou por correio eletrónico: [número].
 
 9 de janeiro de 2024. - O Presidente da Junta de Freguesia, Jorge Patrício Rodrigues Agrela.
 

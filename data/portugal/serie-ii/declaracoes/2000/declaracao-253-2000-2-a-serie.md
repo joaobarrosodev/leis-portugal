@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,18 +90,18 @@ validation:
 
 Declaração n.º 253/2000 (2.ª série). - Ao abrigo do disposto no n.º 3 do artigo 34.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto, e por despacho do juiz conselheiro da Secção Regional dos Açores de 25 de Julho de 2000, o conselho administrativo da Secção Regional do Tribunal de Contas dos Açores e do seu Cofre Privativo passa, a partir daquela data, a ter a seguinte composição:
 
-Presidente - Subdirector-Geral Fernando Manuel Quental Flor de Lima.
+Presidente - [nome].
 
 Vogais efectivos:
 
-Auditor-coordenador, em regime de substituição, Carlos Manuel Maurício Bedo.
+Auditor-coordenador, em regime de substituição, [nome].
 
-Chefe de secção José Henrique Martins Borges.
+Chefe de secção [nome].
 
 Vogais substitutos:
 
-Auditor-chefe, em regime de substituição, João José Branco Cordeiro de Medeiros.
+Auditor-chefe, em regime de substituição, [nome].
 
-Auditor-chefe Carlos Alberto Ferramentas Barbosa.
+Auditor-chefe [nome].
 
 25 de Julho de 2000. - O Chefe de Secção, José Henrique Martins Borges.

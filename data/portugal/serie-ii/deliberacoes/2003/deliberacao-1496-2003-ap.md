@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1496/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 17 de Setembro de 2003:
 
-Maria de Fátima Araújo Fonseca, motorista de ligeiros - ratificado o contrato de trabalho a termo certo, celebrado pelo período de três meses, com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Santo Tirso (trinta e cinco horas semanais), com efeitos a 19 de Maio de 2003.
+[nome], motorista de ligeiros - ratificado o contrato de trabalho a termo certo, celebrado pelo período de três meses, com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Santo Tirso (trinta e cinco horas semanais), com efeitos a 19 de Maio de 2003.
 
 13 de Outubro de 2003. - Pela Coordenadora, a Directora de Serviços, Maria Elisa F. Silva Nata.

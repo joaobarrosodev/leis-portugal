@@ -33,7 +33,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:908703874:por#n-7'
     detail: 7 - A presente deliberação revoga a [Deliberação n.º 1410/2024], de 11 outubro, publicada na 2.ª série do Diário
       da República n.º 210, de 29 de outubro.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,7 +164,7 @@ c) Autorizar a libertação/liberação de cauções, prestadas sob qualquer for
 
 d) Promover as iniciativas necessárias à consecução das competências do NPOCI, previstas na alínea b) do n.º 7 do Despacho n.º 340/2013, publicado no Diário da República, n.º 5, Série II, de 8 de janeiro de 2013, de acordo com a redação dada pela Deliberação n.º 1104/2016, publicada no Diário da República, n.º 132, Série II, de 12 de julho de 2016.
 
-2 - No Vice-Presidente do Conselho Diretivo João Carlos de Sousa Rosa Encarnação Guedes, os poderes necessários para, no quadro dos artigos 3.º e 4.º dos Estatutos do IGFEJ, aprovados em anexo à Portaria n.º 391/2012, de 29 de novembro:
+2 - No Vice-Presidente do Conselho Diretivo [nome], os poderes necessários para, no quadro dos artigos 3.º e 4.º dos Estatutos do IGFEJ, aprovados em anexo à Portaria n.º 391/2012, de 29 de novembro:
 
 2.1 - No âmbito do Departamento de Gestão Financeira (DGF):
 
@@ -220,7 +222,7 @@ j) Promover a submissão dos trabalhadores a junta médica da Direção-Geral de
 
 k) Conceder licenças sem retribuição por períodos não superiores a 60 dias.
 
-3 - No Vogal do Conselho Diretivo, Augusto Miguel da Gama Antunes de Albuquerque, os poderes necessários para, no quadro dos artigos 5.º e 6.º dos Estatutos do IGFEJ, I. P.:
+3 - No Vogal do Conselho Diretivo, [nome], os poderes necessários para, no quadro dos artigos 5.º e 6.º dos Estatutos do IGFEJ, I. P.:
 
 3.1 - No âmbito do Departamento de Gestão Patrimonial (DGP):
 
@@ -280,7 +282,7 @@ j) Aprovar contas finais no âmbito dos contratos de empreitada celebrados nos t
 
 k) Autorizar a libertação/liberação de cauções, prestadas sob qualquer forma prevista na lei, no âmbito dos contratos de aquisição de bens e serviços e empreitadas, celebrados no quadro do artigo 6.º dos Estatutos do IGFEJ;
 
-4 - Na Vogal do Conselho Diretivo, Rosália Celina Ramoa da Silva Rodrigues, os poderes necessários para no âmbito dos artigos 7.º e 8.ª dos Estatutos, do IGFEJ:
+4 - Na Vogal do Conselho Diretivo, [nome], os poderes necessários para no âmbito dos artigos 7.º e 8.ª dos Estatutos, do IGFEJ:
 
 No âmbito do Departamento de Arquitetura de Sistemas (DAS) e do Departamento de Serviço de Suporte Tecnológico (DSST):
 
@@ -310,13 +312,13 @@ l) Autorizar a realização de sessões de esclarecimento sobre os recursos tecn
 
 5 - Em caso de falta, ausência ou impedimento de qualquer dos membros do Conselho Diretivo, as competências nele delegadas são exercidas nos seguintes termos:
 
-a) Na falta, ausência ou impedimento da Presidente do Conselho Diretivo, Maria Rosa Tobias Sá, as suas competências são exercidas pelo Vice-Presidente João Carlos de Sousa Rosa Encarnação Guedes;
+a) Na falta, ausência ou impedimento da Presidente do Conselho Diretivo, Maria Rosa Tobias Sá, as suas competências são exercidas pelo Vice-Presidente [nome];
 
-b) Na falta, ausência ou impedimento do Vice-Presidente João Carlos de Sousa Rosa Encarnação Guedes, as suas competências são exercidas pela Presidente do Conselho Diretivo, Maria Rosa Tobias Sá;
+b) Na falta, ausência ou impedimento do Vice-Presidente [nome], as suas competências são exercidas pela Presidente do Conselho Diretivo, Maria Rosa Tobias Sá;
 
-c) Na falta, ausência ou impedimento do Vogal Augusto Miguel da Gama Antunes de Albuquerque, as suas competências são exercidas pela Presidente do Conselho Diretivo, Maria Rosa Tobias Sá;
+c) Na falta, ausência ou impedimento do Vogal [nome], as suas competências são exercidas pela Presidente do Conselho Diretivo, Maria Rosa Tobias Sá;
 
-d) Na falta, ausência ou impedimento da Vogal, Rosália Celina Ramoa da Silva Rodrigues, as suas competências são exercidas pelo Vice-Presidente João Carlos de Sousa Rosa Encarnação Guedes.
+d) Na falta, ausência ou impedimento da Vogal, [nome], as suas competências são exercidas pelo Vice-Presidente [nome].
 
 6 - A presente deliberação revoga a [Deliberação n.º 600/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/600-2023-214255223), de 13 de junho, publicada na 2.ª série do Diário da República, n.º 113.
 

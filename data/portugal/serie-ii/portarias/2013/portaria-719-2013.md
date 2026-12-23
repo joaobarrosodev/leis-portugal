@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,71 +100,71 @@ Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.
 
 Da classe de Médicos Navais:
 
-24702 Tiago Filipe de Melo Porfírio Costa.
+[número] [nome].
 
-20302 Leonor Neto Lopes.
+[número] [nome].
 
-20402 Andreia Filipa Guedes Teixeira.
+[número] [nome].
 
-20502 Moisés Alexandre dos Santos Henriques.
+[número] [nome].
 
-20002 Cristina Isabel Vaz Pereira.
+[número] [nome].
 
 Da classe de Administração Naval:
 
-22302 Irina Vanessa Bandeiras Martins Cabrita.
+[número] [nome].
 
-23901 Glória Patrícia Quintas Pires Robalo Afonso.
+[número] [nome].
 
 Da classe de Engenheiros Navais:
 
-20802 Alexandra Adelinovna Guerra Inácio.
+[número] [nome].
 
-20702 Sérgio Miguel Pereira de Oliveira Dias.
+[número] [nome].
 
-21502 Nuno Ricardo Reis Neves.
+[número] [nome].
 
-22402 Vitor Miguel Vieira Neves.
+[número] [nome].
 
-22902 Nuno Jorge Brito Amaral Henriques.
+[número] [nome].
 
-9318901 Pedro Alexandre Canhoto Mendes.
+[número] [nome].
 
-21402 Fernando Miguel Falua dos Santos.
+[número] [nome].
 
-24501 Cátia Alexandra Ribeiro Santiago Ferreira.
+[número] [nome].
 
-21902 Mariana Batista Duarte.
+[número] [nome].
 
-21302 Daniel Couto Arez Gonçalves.
+[número] [nome].
 
-21702 João Paulo Tremoceiro de Paiva.
+[número] [nome].
 
-21602 Jorge Manuel Coutinho dos Santos.
+[número] [nome].
 
-23301 Manuel Jorge Pereira da Fonte.
+[número] [nome].
 
-22102 Paulo José Gonçalves Mesquita.
+[número] [nome].
 
-22202 João Pedro Soares Grosso.
+[número] [nome].
 
 Da classe do Serviço Técnico:
 
-9302794 Ricardo Nuno Martins Gonçalves.
+[número] [nome].
 
-6200293 Jorge Barroso Braga.
+[número] [nome].
 
-6313492 Marco Paulo Pinto Guimarães.
+[número] [nome].
 
-369289 José Manuel Fernandes Santiago Venâncio.
+[número] [nome].
 
-404987 Paulo Jorge Nascimento Rosário.
+[número] [nome].
 
-907888 Ângelo Miguel da Silva Ramos.
+[número] [nome].
 
-901590 Luís Rui Silva Custódia.
+[número] [nome].
 
-326588 Hermínio de Carvalho Paulos.
+[número] [nome].
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 1 de outubro de 2013, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele estatuto. As promoções são efetuadas ao abrigo da faculdade prevista no n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfação de necessidades de caráter operacional da Marinha, designadamente de desempenho de funções de chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional. Após efetuadas as promoções, continuará a existir uma carência de 28,45 % de efetivos no posto de primeiro-tenente. As promoções produzem efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos da alínea a) do n.º 7 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, ficando colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
@@ -170,19 +172,19 @@ Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser coloc
 
 Na classe de Médicos Navais:
 
-Da 20201 primeiro-tenente da classe de Médicos Navais Maria Clara Machado Cordeiro.
+Da [número] primeiro-tenente da classe de Médicos Navais [nome].
 
 Na classe de Administração Naval:
 
-Da 22200 primeiro-tenente da classe de Administração Naval Ana Vanessa Santos Bernardes.
+Da [número] primeiro-tenente da classe de Administração Naval [nome].
 
 Na classe de Engenheiros Navais:
 
-Da 21201 primeiro-tenente da classe de Engenheiros Navais Ana Lília Fialho Pires.
+Da [número] primeiro-tenente da classe de Engenheiros Navais [nome].
 
 Na classe do Serviço Técnico:
 
-Do 9100701 primeiro-tenente da classe do Serviço Técnico Luís Miguel Jordão Carvalheiro de Castro Veloso.
+Do [número] primeiro-tenente da classe do Serviço Técnico [nome].
 
 18 de outubro de 2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,25 +92,25 @@ Deliberação n.º 4080/2005 - AP. - Por deliberação do conselho de administra
 
 Nome ... Categoria ... Autorização ... Ratificação ... Efeitos
 
-Maria Elisa Salgueiro dos Santos ... Enfermeiro ... 13-7-2005 ... 7-10-2005 ... 1-8-2005
+[nome] ... Enfermeiro ... 13-7-2005 ... 7-10-2005 ... 1-8-2005
 
-Zélia Gomes Ferreira ... Enfermeiro ... 17-8-2005 ... 7-10-2005 ... 5-9-2005
+[nome] ... Enfermeiro ... 17-8-2005 ... 7-10-2005 ... 5-9-2005
 
-Cláudia Margarida Sertório Inocêncio Dias ... Enfermeiro ... 17-8-2005 ... 13-10-2005 ... 6-9-2005
+[nome] ... Enfermeiro ... 17-8-2005 ... 13-10-2005 ... 6-9-2005
 
-Nádia Solange Guedes Oliveira ... Enfermeiro ... 23-8-2005 ... 13-10-2005 ... 17-9-2005
+[nome] ... Enfermeiro ... 23-8-2005 ... 13-10-2005 ... 17-9-2005
 
-Sandra Maria Ferreira Machado ... Técnica de análises clínicas ... 27-7-2005 ... 7-10-2005 ... 9-8-2005
+[nome] ... Técnica de análises clínicas ... 27-7-2005 ... 7-10-2005 ... 9-8-2005
 
-Sara Patrícia Duarte Nunes ... Fisioterapeuta ... 6-7-2005 ... 7-10-2005 ... 6-7-2005
+[nome] ... Fisioterapeuta ... 6-7-2005 ... 7-10-2005 ... 6-7-2005
 
-Ernesto Barradas ... Auxiliar de apoio e vigilância ... 17-8-2005 ... 7-10-2005 ... 5-9-2005
+[nome] ... Auxiliar de apoio e vigilância ... 17-8-2005 ... 7-10-2005 ... 5-9-2005
 
-Maria Margarida do Vale Queiroz ... Assistente de farmácia ... 6-7-2005 ... 7-10-2005 ... 6-7-2005
+[nome] ... Assistente de farmácia ... 6-7-2005 ... 7-10-2005 ... 6-7-2005
 
-Ana Teresa Carvalho Pereira Guerreiro ... Técnica-adjunta de informática ... 27-7-2005 ... 7-10-2005 ... 16-8-2005
+[nome] ... Técnica-adjunta de informática ... 27-7-2005 ... 7-10-2005 ... 16-8-2005
 
-Josué Simão Ribeiro Pereira ... Técnica-adjunta de informática ... 17-8-2005 ... 7-10-2005 ... 29-8-2005
+[nome] ... Técnica-adjunta de informática ... 17-8-2005 ... 7-10-2005 ... 29-8-2005
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

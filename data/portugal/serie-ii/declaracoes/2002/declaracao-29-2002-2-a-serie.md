@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,4 +143,4 @@ O Conselho fará as nomeações de acordo com a tramitação adiante indicada, d
 
 13 - As nomeações serão publicadas na 2.ª série do Diário da República.
 
-13 de Novembro de 2001. - O Presidente do Conselho de Acompanhamento dos Julgados de Paz, J. O. Cardona Ferreira.
+13 de Novembro de 2001. - O Presidente do Conselho de Acompanhamento dos Julgados de Paz, [nome].

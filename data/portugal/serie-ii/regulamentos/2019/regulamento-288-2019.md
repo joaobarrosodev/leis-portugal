@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Regulamento n.º 288/2019
 
-Isaltino Afonso Morais, Licenciado em Direito, presidente da Câmara Municipal de Oeiras:
+[nome], Licenciado em Direito, presidente da Câmara Municipal de Oeiras:
 
 Faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 02, realizada em 29 de janeiro de 2019, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 17 de dezembro de 2018, o Regulamento Municipal de Auxílios Económicos no Âmbito da Ação Social Escolar e que seguidamente se transcreve:
 
@@ -336,7 +338,7 @@ e) Frequência de ensino noturno, salvo se o aluno tenha sido obrigatoriamente d
 
 3 - Para as crianças e alunos do pré-escolar e 1.º ciclo que usufruam de igual ou superior ao escalão 3 do abono de família correspondendo ao escalão C da ação social escolar, o preço da refeição corresponderá ao que é fixado anualmente pelo Ministério da Educação.
 
-4 - Para as crianças e alunos do pré-escolar e 1.º ciclo que frequentem as Escolas abrangidas pelo Contrato Local de Segurança, nomeadamente EB Pedro Álvares Cabral e EB Amélia Vieira Luís, a refeição é gratuita.
+4 - Para as crianças e alunos do pré-escolar e 1.º ciclo que frequentem as Escolas abrangidas pelo Contrato Local de Segurança, nomeadamente EB [nome], a refeição é gratuita.
 
 5 - Ao longo do ano letivo os Serviços de Ação Social Escolar de cada agrupamento, devem proceder à inserção das candidaturas ao subsídio, formalizadas pelos encarregados de educação, na plataforma do Município, disponível no "Portal da Educação" http://www.educacao.cm-oeiras.pt através do qual são indicados todos os elementos referentes às crianças e aos alunos que se candidatam ao subsídio de refeição.
 
@@ -622,7 +624,7 @@ f) Promover e fomentar junto das crianças e alunos e suas famílias, em parceri
 
 g) Informar tempestivamente o Departamento de Educação de situações anómalas verificadas na prestação do serviço de refeições no refeitório pela Empresa Concessionária, independentemente do nível de gravidade associado à ocorrência, para que o Departamento de Educação atue em conformidade, através do registo diário do funcionamento do refeitório;
 
-h) Informar o Departamento de Educação com uma antecedência mínima de 10 dias úteis da necessidade de refeições piqueniques, as quais são constituídos por: duas sandes (1 pão de mistura, com uma fatia de queijo flamengo embrulhadas individualmente para cada lanche em papel aderente; 1 pão de mistura, com uma fatia de paio do lombo ou fiambre embrulhadas individualmente para cada lanche em papel aderente; 2 peças de fruta da época lavadas e desinfetadas pronta-a-consumir; 1 iogurte de aroma (2dl) ou 1 pacote de sumo; 1 dose individual de bolachas Maria (5 unidades) ou Torrada (5 unidades) ou Cream Cracker (3 unidades); uma garrafa de água engarrafada 0,5L.
+h) Informar o Departamento de Educação com uma antecedência mínima de 10 dias úteis da necessidade de refeições piqueniques, as quais são constituídos por: duas sandes (1 pão de mistura, com uma fatia de queijo flamengo embrulhadas individualmente para cada lanche em papel aderente; 1 pão de mistura, com uma fatia de paio do lombo ou fiambre embrulhadas individualmente para cada lanche em papel aderente; 2 peças de fruta da época lavadas e desinfetadas pronta-a-consumir; 1 iogurte de aroma (2dl) ou 1 pacote de sumo; 1 dose individual de bolachas Maria (5 unidades) ou Torrada (5 unidades) ou [nome] (3 unidades); uma garrafa de água engarrafada 0,5L.
 
 ###### Artigo 36.º
 
@@ -638,7 +640,7 @@ Responsabilidade das Associações de Pais, Encarregados de Educação e Coorden
 
 5 - O serviço de refeições funciona com o número mínimo de 15 crianças ou alunos.
 
-6 - Informar o Departamento de Educação com uma antecedência mínima de 10 dias úteis da reserva de refeições piqueniques, as quais são constituídos por: duas sandes (1 pão de mistura, com uma fatia de queijo flamengo embrulhadas individualmente para cada lanche em papel aderente; 1 pão de mistura, com uma fatia de paio do lombo ou fiambre embrulhadas individualmente para cada lanche em papel aderente; 2 peças de fruta da época lavadas e desinfetadas pronta-a-consumir; 1 iogurte de aroma (2dl) ou 1 pacote de sumo; 1 dose individual de bolachas Maria (5 unidades) ou Torrada (5 unidades) ou Cream Cracker (3 unidades); uma garrafa de água engarrafada 0,5L.
+6 - Informar o Departamento de Educação com uma antecedência mínima de 10 dias úteis da reserva de refeições piqueniques, as quais são constituídos por: duas sandes (1 pão de mistura, com uma fatia de queijo flamengo embrulhadas individualmente para cada lanche em papel aderente; 1 pão de mistura, com uma fatia de paio do lombo ou fiambre embrulhadas individualmente para cada lanche em papel aderente; 2 peças de fruta da época lavadas e desinfetadas pronta-a-consumir; 1 iogurte de aroma (2dl) ou 1 pacote de sumo; 1 dose individual de bolachas Maria (5 unidades) ou Torrada (5 unidades) ou [nome] (3 unidades); uma garrafa de água engarrafada 0,5L.
 
 7 - A utilização do Espaço de Refeitório e/ou de equipamentos ou de utensílios para atividades de caráter lúdico ou extracurricular, tem de ser expressamente autorizada pelo Departamento de Educação com conhecimento à Direção e Coordenação Escolar do Estabelecimento de ensino.
 

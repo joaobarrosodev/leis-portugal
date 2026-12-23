@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação do Conselho Superior do Ministério Público de 11 de Janeiro de 2011:
 
-Licenciado Euclides José Dâmaso Simões - Procurador-Geral Adjunto, nomeado nomeado, em comissão de serviço, Procurador-Geral Distrital de Coimbra. (Isento de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome] - Procurador-Geral Adjunto, nomeado nomeado, em comissão de serviço, Procurador-Geral Distrital de Coimbra. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Janeiro de 2011. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.
 

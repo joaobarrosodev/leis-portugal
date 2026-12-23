@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,12 +124,12 @@ g) Disponibilidade para desempenhar funções em regime de exclusividade.
 
 9 - As candidaturas serão apreciadas pelo seguinte júri, nomeado por despacho do presidente do Instituto Politécnico de Beja, mediante proposta do conselho científico da Escola Superior de Tecnologia e Gestão:
 
-Presidente - Fernanda Maria dos Santos Pereira Dias, professora-adjunta da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Beja.
+Presidente - [nome], professora-adjunta da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Beja.
 
 Vogais:
 
-José Jacinto Descalço Bilau, professor-adjunto da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Beja.
+[nome], professor-adjunto da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Beja.
 
-Maria Adelaide Rodrigues Tareco, professora-adjunta da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Beja.
+[nome], professora-adjunta da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Beja.
 
 17 de Novembro de 1999. - O Presidente, José Luís Ildefonso Ramalho.

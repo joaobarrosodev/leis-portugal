@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -126,7 +128,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1 - Autorizar, nos termos do artigo 1º do Decreto-Lei nº 97/70, de 13 de Março, a cessão a título definitivo, ao Município da Nazaré, de uma parcela de terreno com a área de 296 394 m2, a destacar do prédio inscrito na matriz predial rústica da Nazaré sob o artigo 1 - Secção U1 a U19, descrito na Conservatória do Registo Predial da Nazaré na ficha nº 470/19860407/Nazaré e registado, a favor do Estado, pela inscrição G-1
+1 - Autorizar, nos termos do artigo 1º do Decreto-Lei nº 97/70, de 13 de Março, a cessão a título definitivo, ao Município da Nazaré, de uma parcela de terreno com a área de 296 394 m2, a destacar do prédio inscrito na matriz predial rústica da Nazaré sob o artigo [número] - Secção U[número] a U19, descrito na Conservatória do Registo Predial [nome] na ficha nº [número]/Nazaré e registado, a favor do Estado, pela inscrição G-1
 
 > Alterado pelo/a [Portaria n.º 383/2008](https://diariodarepublica.pt/dr/detalhe/portaria/383-2008-1820298), publicado em 2008-04-07.
 
@@ -136,7 +138,7 @@ Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
 Euro 1 401 000, a pagar em oito prestações semestrais, sendo a 1.ª paga no acto da assinatura do respectivo auto de cessão e as restantes acrescidas de juros, pelo diferimento do pagamento em prestações, no valor de 7% ao ano, nos termos da [Portaria n.º 602/98](https://diariodarepublica.pt/dr/detalhe/portaria/602-1998-448095) (2.ª série), de 16 de Junho;
 
-Entrega do prédio urbano sito na Rua da Subvila, na freguesia da Nazaré, descrito na Conservatória do Registo Predial da Nazaré na ficha n.º 03727/960517 e inscrito, a favor da Câmara Municipal da Nazaré, pela inscrição G-2.
+Entrega do prédio urbano sito na Rua da Subvila, na freguesia da Nazaré, descrito na Conservatória do Registo Predial [nome] na ficha n.º [número] e inscrito, a favor da Câmara Municipal da Nazaré, pela inscrição G-2.
 
 4 - Esta cessão fica sujeita ao preceituado no artigo 2.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, revertendo o prédio à posse do Estado, sem direito a qualquer indemnização por benfeitorias realizadas, se não lhe for conferido o destino que justifica a cessão, o qual deve ocorrer no prazo máximo de dois anos.
 

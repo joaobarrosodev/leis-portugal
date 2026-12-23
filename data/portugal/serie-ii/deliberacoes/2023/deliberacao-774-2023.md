@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:217600492:por
 title: Deliberação n.º 774/2023
 short_title: null
-summary: Delegação de competências do conselho diretivo no diretor executivo do Centro de Educação e Desenvolvimento Francisco
-  Margiochi
+summary: Delegação de competências do conselho diretivo no diretor executivo do Centro de Educação e Desenvolvimento [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Deliberação n.º 774/2023
 
-Em reunião ordinária realizada no dia quinze de junho de dois mil e vinte e três, o Conselho Diretivo, da Casa Pia de Lisboa, I. P. (CPL, IP), nos termos e ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua versão atualizada, e do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua versão atualizada, deliberou delegar, com a faculdade de subdelegar, no Diretor Executivo (DE) do Centro de Educação e Desenvolvimento (CED) Francisco Margiochi, Jorge Alexandre Oliveira Duque a competência para, no âmbito de atuação do respetivo CED, a prática dos seguintes atos:
+Em reunião ordinária realizada no dia quinze de junho de dois mil e vinte e três, o Conselho Diretivo, da Casa Pia de Lisboa, I. P. (CPL, IP), nos termos e ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua versão atualizada, e do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua versão atualizada, deliberou delegar, com a faculdade de subdelegar, no Diretor Executivo (DE) do Centro de Educação e Desenvolvimento (CED) [nome], [nome] a competência para, no âmbito de atuação do respetivo CED, a prática dos seguintes atos:
 
 1 - Em matéria de gestão de Recursos Humanos, e desde que observados os condicionalismos legais, os regulamentos aplicáveis e as orientações do Conselho Diretivo sobre a matéria:
 

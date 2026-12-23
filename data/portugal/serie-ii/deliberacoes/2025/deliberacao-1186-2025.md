@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Subdelegação de competências na Diretora de Serviços do Serviço de Gestão de Compras e Coordenador do Gabinete Juridico do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.
 
-Considerando a necessidade de assegurar o cumprimento do disposto no n.º 1 do artigo 46.º da Lei de Organização e Processo do Tribunal de Contas (LOPTC), bem como o disposto na cláusula 12.ª das Condições de Utilização da plataforma “eContas” do Tribunal de Contas, ao abrigo dos estatutos aprovados pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, e em conformidade com o disposto no Regulamento Interno do Instituto Português de Oncologia de Lisboa Francisco Gentil, o Conselho de Administração, em reunião de 11 de setembro 2025, deliberou delegar competências na Dra. Bela Mónica Ramos Paulo, Diretora de Serviços do Serviço de Gestão de Compras e no Dr. Nelson Ricardo Ribeiro de Carvalho, Coordenador do Gabinete Jurídico, para a instrução e submissão de processos de contratos sujeitos à fiscalização prévia do Tribunal de Contas, nos termos do n.º 1 do artigo 46.º da LOPTC, na plataforma “eContas” do Tribunal de Contas, bem como poderes para resposta a esclarecimentos, decorrentes e/ou concomitantes da remessa dos referidos contratos.
+Considerando a necessidade de assegurar o cumprimento do disposto no n.º 1 do artigo 46.º da Lei de Organização e Processo do Tribunal de Contas (LOPTC), bem como o disposto na cláusula 12.ª das Condições de Utilização da plataforma “eContas” do Tribunal de Contas, ao abrigo dos estatutos aprovados pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, e em conformidade com o disposto no Regulamento Interno do Instituto Português de Oncologia de Lisboa Francisco Gentil, o Conselho de Administração, em reunião de 11 de setembro 2025, deliberou delegar competências na Dra. [nome], Diretora de Serviços do Serviço de Gestão de Compras e no Dr. [nome], Coordenador do Gabinete Jurídico, para a instrução e submissão de processos de contratos sujeitos à fiscalização prévia do Tribunal de Contas, nos termos do n.º 1 do artigo 46.º da LOPTC, na plataforma “eContas” do Tribunal de Contas, bem como poderes para resposta a esclarecimentos, decorrentes e/ou concomitantes da remessa dos referidos contratos.
 
 A deliberação produz efeitos no dia seguinte ao da publicação no Diário da República.
 

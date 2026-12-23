@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2120,7 +2122,7 @@ t) Conceber, em articulação com as unidades orgânicas competentes, a sinalét
 
 u) Organizar e gerir o serviço de atendimento e informação nos principais locais de interesse turístico, incluindo a criação da rede de Postos de Turismo;
 
-v) Acompanhar e monitorizar a concessão do Parque Municipal de Campismo e o Monsanto Geohotel escola e emitir pareceres sobre a procura turística e propostas do concessionário com vista ao aumento dos fluxos turísticos.
+v) Acompanhar e monitorizar a concessão do Parque Municipal de Campismo e o [nome] escola e emitir pareceres sobre a procura turística e propostas do concessionário com vista ao aumento dos fluxos turísticos.
 
 5 - Compete à Divisão de Economia, Turismo e Património Natural (DETPN) no domínio da gestão de eventos:
 

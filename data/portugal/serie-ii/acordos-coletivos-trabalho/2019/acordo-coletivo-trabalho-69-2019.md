@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -490,13 +492,13 @@ Arruda dos Vinhos, 27/12/2018.
 
 Pelo Empregador Público:
 
-Fábio Miguel Romão Morgado, Presidente da Junta de Freguesia de Arruda dos Vinhos.
+[nome], Presidente da Junta de Freguesia de Arruda dos Vinhos.
 
 Pela Associação Sindical:
 
 SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Carlos Miguel Dias Moreira, na qualidade de Secretário Nacional e Mandatário.
+[nome], na qualidade de Secretário Nacional e Mandatário.
 
 Ana Filipa Ferreira Quitério, na qualidade de Secretária Regional e Mandatária.
 

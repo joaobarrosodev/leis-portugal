@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ Reformulação do júri do procedimento concursal comum conducente à ocupação
 
 Torna-se público que por deliberação do Conselho de Administração de 12-01-2023, o júri do procedimento concursal comum conducente à ocupação de 17 postos de trabalho vagos na categoria de Enfermeiro Gestor - Referências 6 e 16, da carreira de enfermagem e especial de enfermagem, nomeado por deliberação de 17-11-2022, foi objeto de reformulação, pelo que se divulga a nova composição do mesmo.
 
-Presidente: Luís Miguel Fernandes Fausto da Costa, Enfermeiro Gestor do mapa de pessoal do Instituto de Oftalmologia Dr. Gama Pinto, IP;
+Presidente: [nome], Enfermeiro Gestor do mapa de pessoal do Instituto de Oftalmologia Dr. [nome], IP;
 
-1.º vogal efetivo: Maria Paula Correia de Oliveira Branco, Enfermeira Gestora do mapa de pessoal do Instituto Português de Oncologia de Francisco Gentil, EPE;
+1.º vogal efetivo: [nome], Enfermeira Gestora do mapa de pessoal do Instituto Português de Oncologia de Francisco Gentil, EPE;
 
-2.º vogal efetivo: Teresa Maria Dotti Silva Pereira, Enfermeira Gestor do mapa de pessoal Centro Hospitalar Universitário de Lisboa Norte, EPE;
+2.º vogal efetivo: [nome], Enfermeira Gestor do mapa de pessoal Centro Hospitalar Universitário de Lisboa Norte, EPE;
 
-1.º vogal suplente: Carla Alexandra Neves Gonçalves Costa, Enfermeira Gestora do mapa de pessoal do Centro Hospitalar Universitário de Lisboa Norte, EPE;
+1.º vogal suplente: [nome], Enfermeira Gestora do mapa de pessoal do Centro Hospitalar Universitário de Lisboa Norte, EPE;
 
-2.º vogal suplente: Luísa de Jesus Barbosa Viegas da Silva, Enfermeira Gestora do mapa de pessoal do Centro Hospitalar Barreiro Montijo, EPE.
+2.º vogal suplente: [nome], Enfermeira Gestora do mapa de pessoal do Centro Hospitalar Barreiro Montijo, EPE.
 
 O primeiro vogal efetivo substitui o Presidente nas suas faltas e impedimentos.
 

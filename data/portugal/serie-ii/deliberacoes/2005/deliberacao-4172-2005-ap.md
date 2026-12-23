@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,58 +86,58 @@ validation:
 
 Deliberação n.º 4172/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 7 de Outubro de 2005, foi ratificada a renovação dos contratos de trabalho a termo certo celebrados com os seguintes auxiliares de acção médica e às datas indicadas:
 
-Maria de Fátima Jesus Coutinho Costa - 22 de Maio de 2005.
+[nome] - 22 de Maio de 2005.
 
-Cristina Fernanda Vieira Costa Filipe - 23 de Maio de 2005.
+[nome] - 23 de Maio de 2005.
 
-Carolina Sofia Almeida Rodrigues Venâncio - 28 de Maio de 2005.
+[nome] - 28 de Maio de 2005.
 
-Pedro Miguel da Rocha Antunes - 1 de Junho de 2005.
+[nome] - 1 de Junho de 2005.
 
-Ana Patrícia Bernardo Cunha - 2 de Junho de 2005.
+[nome] - 2 de Junho de 2005.
 
-Ana Paula Silva Festas Marques - 7 de Junho de 2005.
+[nome] - 7 de Junho de 2005.
 
-Vanda Estela Carvalho Monteiro Stark - 8 de Junho de 2005.
+[nome] - 8 de Junho de 2005.
 
-Maria Páscoa Fatuda Mota - 8 de Junho de 2005.
+[nome] - 8 de Junho de 2005.
 
-Maria de Lurdes Dedeiras Lapa - 8 de Junho de 2005.
+[nome] - 8 de Junho de 2005.
 
-Sandra Palma Pires Gomes - 14 de Junho de 2005.
+[nome] - 14 de Junho de 2005.
 
-Luzia Darlene Sebastião Melo - 14 de Junho de 2005.
+[nome] - 14 de Junho de 2005.
 
-Bruno Miguel Correia Lopes - 17 de Junho de 2005.
+[nome] - 17 de Junho de 2005.
 
-Ana Lúcia Duarte Carvalho Carneiro Melo - 21 de Junho de 2005.
+[nome] - 21 de Junho de 2005.
 
-Zélia Maria Dias Moreira Ferreira - 21 de Junho de 2005.
+[nome] - 21 de Junho de 2005.
 
-Maria de Lourdes Oliveira Santos - 21 de Junho de 2005.
+[nome] - 21 de Junho de 2005.
 
-Sónia Lígia Jesus Martins Nunes - 21 de Junho de 2005.
+[nome] - 21 de Junho de 2005.
 
-Carina Alexandra Custódio Brito - 28 de Junho de 2005.
+[nome] - 28 de Junho de 2005.
 
-André Diogo Pereira Sousa Santos - 4 de Julho de 2005.
+[nome] - 4 de Julho de 2005.
 
-Ana Rita Santos Cabecinha - 4 de Julho de 2005.
+[nome] - 4 de Julho de 2005.
 
-Sandra Maria Gomes Moreira - 4 de Julho de 2005.
+[nome] - 4 de Julho de 2005.
 
-Mariana Teresa Teles Geadas - 5 de Julho de 2005.
+[nome] - 5 de Julho de 2005.
 
-Elisabete de Araújo da Costa - 11 de Julho de 2005.
+[nome] - 11 de Julho de 2005.
 
-Marisa Alves Carvalho - 11 de Julho de 2005.
+[nome] - 11 de Julho de 2005.
 
-Soraia Elisabete Cardoso Rocha - 11 de Julho de 2005.
+[nome] - 11 de Julho de 2005.
 
-Elisabete Paula Jesus Alves Reis - 13 de Julho de 2005.
+[nome] - 13 de Julho de 2005.
 
-Rosa Jesus Nunes Baeta - 19 de Julho de 2005.
+[nome] - 19 de Julho de 2005.
 
-Florbela Marques Figueiredo Gonçalves - 22 de Julho de 2005.
+[nome] - 22 de Julho de 2005.
 
 22 de Novembro de 2005. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

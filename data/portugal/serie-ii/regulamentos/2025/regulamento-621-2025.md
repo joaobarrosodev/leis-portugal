@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -145,7 +147,7 @@ Luísa Maria Neves Salgueiro, Presidente da Câmara Municipal de Matosinhos, ao 
 
 Assim, nos termos e para os efeitos do disposto nos artigos 139.º do CPA, publica-se em anexo a versão final do Regulamento de Gestão do Arvoredo em Meio Urbano do Município de Matosinhos, que entrará em vigor no 16.º dia imediatamente seguinte ao dia da sua publicação no Diário da República, podendo ser consultado no site institucional do Município em www.cm-matosinhos.pt, assim como no Boletim Municipal.
 
-E eu, Ana Cristina Moreira, Diretora do Departamento Jurídico, subscrevi o presente aviso.
+E eu, [nome], Diretora do Departamento Jurídico, subscrevi o presente aviso.
 
 6 de maio de 2025. - A Presidente da Câmara, Dr.ª Luísa Salgueiro.
 
@@ -1489,7 +1491,7 @@ b) O corte deverá fazer-se nos tecidos do ramo a eliminar, mediante a localiza�
 
 Imagem 2 - Exemplo de “Plano de corte”
 
-Adaptado de: Estándar Europeo de Poda de Árboles (European Arboricultural Coucil; 2021)
+Adaptado de: [nome] (European [nome]; 2021)
 
 Note-se que o plano de corte varia segundo o ângulo de abertura formado pelo ramo a retirar e o ramo/pernada/tronco que o sustenta, devendo por isso ajustar-se em cada situação particular.
 
@@ -1500,7 +1502,7 @@ c) Em situações de poda de ramo codominante o corte deve efetuar-se em respeit
 
 Imagem 3 - Exemplo de poda de um ramo codominante
 
-Fonte: Estándar Europeo de Poda de Árboles (European Arboricultural Coucil; 2021)
+Fonte: [nome] (European [nome]; 2021)
 
 d) Em situações de ramos com codominância em forma de “V” e casca inclusa, deve fazer-se o corte o mais próximo possível do ramo/pernada/tronco a preservar, sem danificar o tecido junto da sua base (Imagem 4).
 
@@ -1509,7 +1511,7 @@ d) Em situações de ramos com codominância em forma de “V” e casca inclusa
 
 Imagem 4 - Exemplo de poda de um ramo com casca inclusa
 
-Fonte: Estándar Europeo de Poda de Árboles (European Arboricultural Coucil; 2021)
+Fonte: [nome] (European [nome]; 2021)
 
 e) No caso de ramos mortos tende a ser bem visível a formação de um colo proeminente na sua base. Nestes casos, a eliminação do ramo morto não deve exercer qualquer dano sobre o colo, mesmo que para isso seja necessário efetuar o corte a alguma distância do ramo/pernada/tronco a preservar (Imagem 5). Os ramos mortos também se poderão eliminar facilitando o seu rompimento controlado, deixando um toco com aspeto de esgaçamento natural, desde que estável.
 
@@ -1518,7 +1520,7 @@ e) No caso de ramos mortos tende a ser bem visível a formação de um colo proe
 
 Imagem 5 - Exemplo de poda de um ramo morto
 
-Fonte: Estándar Europeo de Poda de Árboles (European Arboricultural Coucil; 2021)
+Fonte: [nome] (European [nome]; 2021)
 
 f) A poda em ramificação lateral (em tira seivas) visa a eliminação do eixo dominante do ramo, deixando uma ramificação lateral, viva, que assumirá a dominância no desenvolvimento futuro (Imagem 6).
 
@@ -1527,7 +1529,7 @@ f) A poda em ramificação lateral (em tira seivas) visa a eliminação do eixo 
 
 Imagem 6 - Exemplo de poda em ramificação lateral
 
-Fonte: Estándar Europeo de Poda de Árboles (European Arboricultural Coucil; 2021)
+Fonte: [nome] (European [nome]; 2021)
 
 Nestes casos importa garantir o corte junto a uma ramificação vigorosa e funcional, essa com um diâmetro de pelo menos 1/3 do diâmetro da ferida de corte. Por princípio a decisão por este tipo de poda não deverá implicar uma alteração significativa na direção do eixo do ramo, ou mesmo uniões mais instáveis em termos biomecânicos.
 
@@ -1540,7 +1542,7 @@ g) Quando se pretende eliminar um ramo de maior porte, este deve ser seccionado 
 
 Imagem 7 - Exemplo de Corte de ramo por secções sucessivas - corte escalonado
 
-Adaptado de: Estándar Europeo de Poda de Árboles (European Arboricultural Coucil; 2021)
+Adaptado de: [nome] (European [nome]; 2021)
 
 Nesta sequência de três cortes, o primeiro realiza-se na parte inferior do ramo (apenas afetando aproximadamente a 1/3 do diâmetro do ramo) e a cerca de 10 a 20 cm do seu colo. O segundo corte faz-se, entretanto, na parte superior do ramo, até que este comece a ceder, travando a queda pelo corte efetuado no passo 1. Por fim, elimina-se controladamente o resto do ramo (entretanto já de pequena dimensão) com um corte limpo e em respeito do plano de corte adequado.
 

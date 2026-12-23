@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -177,7 +179,7 @@ Paulo Ramalheira Teixeira, presidente da Câmara Municipal de Castelo de Paiva;
 
 Pedro Namorado Lancha, presidente da Câmara Municipal de Fronteira;
 
-Rodrigo Vasconcelos de Oliveira, Sub-Secretário Regional dos Assuntos Europeus e Cooperação Externa da Região Autónoma dos Açores;
+[nome], Sub-Secretário Regional dos Assuntos Europeus e Cooperação Externa da Região Autónoma dos Açores;
 
 > Alterado pelo/a [Resolução n.º 5/2009](https://diariodarepublica.pt/dr/detalhe/resolucao/5-2009-3681578), publicado em 2009-01-29.
 

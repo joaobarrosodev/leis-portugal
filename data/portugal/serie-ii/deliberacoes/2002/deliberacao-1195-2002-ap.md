@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1195/2002 - AP. - Por deliberação do conselho de administração de 26 de Março de 2002 do Hospital Garcia de Orta:
 
-Maria do Carmo Santos Resgate Gomes de Sousa Martins, chefe de secção do quadro de pessoal do Hospital de Garcia de Orta - nomeada, em regime de substituição, chefe da Repartição da Administração de Pessoal do mesmo quadro, pelo prazo de seis meses, com efeitos a 1 de Abril de 2002.
+[nome], chefe de secção do quadro de pessoal do Hospital de Garcia de Orta - nomeada, em regime de substituição, chefe da Repartição da Administração de Pessoal do mesmo quadro, pelo prazo de seis meses, com efeitos a 1 de Abril de 2002.
 
 23 de Abril de 2002. - O Director, Manuel Barbosa.

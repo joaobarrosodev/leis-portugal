@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Edital n.º 957/2005 (2.ª série)
 
-Edital n.º 957/2005 (2.ª série). - Faz-se saber que, por despacho de 7 de Dezembro de 2005 do presidente do conselho directivo da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca, sob proposta do conselho científico:
+Edital n.º 957/2005 (2.ª série). - Faz-se saber que, por despacho de 7 de Dezembro de 2005 do presidente do conselho directivo da Escola Superior de Enfermagem do Dr. [nome], sob proposta do conselho científico:
 
-1 - Está aberto concurso documental, pelo prazo de 30 dias úteis a contar da data da publicação do presente edital, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, conjugado com os artigos 4.º, 15.º, 16.º e 21.º dos Decretos-Leis n.os [185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e [204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, para recrutamento de um assistente da carreira do pessoal docente do ensino superior politécnico para a Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+1 - Está aberto concurso documental, pelo prazo de 30 dias úteis a contar da data da publicação do presente edital, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, conjugado com os artigos 4.º, 15.º, 16.º e 21.º dos Decretos-Leis n.os [185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e [204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, para recrutamento de um assistente da carreira do pessoal docente do ensino superior politécnico para a Escola Superior de Enfermagem do Dr. [nome].
 
 2 - O concurso é aberto para a área científica de Ciências da Educação.
 
@@ -108,7 +110,7 @@ Edital n.º 957/2005 (2.ª série). - Faz-se saber que, por despacho de 7 de Dez
 
 6 - O conteúdo funcional é o descrito no n.º 1 do artigo 3.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
-7 - Dos requerimentos de admissão ao concurso, dirigidos ao presidente do conselho directivo da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca, Avenida de Bissaya Barreto, 3000-075, Coimbra, deverão constar os seguintes elementos:
+7 - Dos requerimentos de admissão ao concurso, dirigidos ao presidente do conselho directivo da Escola Superior de Enfermagem do Dr. [nome], Avenida de Bissaya Barreto, 3000-075, Coimbra, deverão constar os seguintes elementos:
 
 a) Nome completo;
 
@@ -182,17 +184,17 @@ b) Entrevista individual.
 
 12 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Mestre Carlos Manuel dos Santos Ferreira, professor-coordenador da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+Presidente - Mestre [nome], professor-coordenador da Escola Superior de Enfermagem do Dr. [nome].
 
 Vogais efectivos:
 
-Mestre Maria Hermínia Pinto Costa da Cunha Leal, professora-adjunta da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+Mestre [nome], professora-adjunta da Escola Superior de Enfermagem do Dr. [nome].
 
-Mestre José Manuel de Matos Pinto, professor-coordenador da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+Mestre [nome], professor-coordenador da Escola Superior de Enfermagem do Dr. [nome].
 
 Vogal suplente:
 
-Mestre Ananda Maria Fernandes, professora-coordenadora da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+Mestre [nome], professora-coordenadora da Escola Superior de Enfermagem do Dr. [nome].
 
 13 - O presidente do júri será substituído nas suas faltas ou impedimentos pelo 1.º vogal efectivo.
 

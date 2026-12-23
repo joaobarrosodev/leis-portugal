@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2497,7 +2499,7 @@ O produto da aplicação das coimas aplicadas reverte integralmente a favor dos 
 
 Rua D. Afonso Henriques, 1, 4700-030 Braga
 
-Telefone 253 619 107 (chamada para a rede fixa nacional)
+Telefone [número] (chamada para a rede fixa nacional)
 
 geral@cniacc.pt
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,14 +158,14 @@ j) Quatro exemplares dos diplomas dos cursos referidos no curriculum vitae.
 
 9 - O júri terá a seguinte constituição:
 
-Presidente - Doutora Maria Filomena Paulos Varandas Santos Bento, professora-coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
+Presidente - Doutora [nome], professora-coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
 
 Vogais efectivos:
 
-Doutor João Paulo Ferreira da Silva, professor-coordenador com agregação do quadro do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador com agregação do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Doutor António Jorge Duarte de Castro Silvestre, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Vogal suplente - Doutor Mário Augusto de Andrade Moreira, professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
+Vogal suplente - Doutor [nome], professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
 
 6 de Julho de 2005. - A Presidente do Conselho Directivo, Maria Ana de Carvalho Viana Baptista.

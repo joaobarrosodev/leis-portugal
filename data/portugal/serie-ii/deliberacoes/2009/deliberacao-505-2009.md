@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1697278:por
 title: Deliberação n.º 505/2009
 short_title: null
-summary: Equiparação a bolseiro da Dr.ª Cláudia Calado
+summary: Equiparação a bolseiro da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de administração deste Hospital de 29.01.2009:
 
-Cláudia Renata Silva Calado, Interna do Internato Complementar deste Hospital - autorizada a equiparação a bolseiro para o período de 01.10.2009 a 31.12.2009, para Estágio de Alergologia Pediátrica no St. Thomas Hospital - Evelina's Hospital - Londres
+[nome], Interna do Internato Complementar deste Hospital - autorizada a equiparação a bolseiro para o período de 01.10.2009 a 31.12.2009, para Estágio de Alergologia Pediátrica no St. [nome] - Evelina's Hospital - Londres
 
-30 de Janeiro de 2009. - A Técnica Superior, Maria Noémia R. Sequeira Santos.
+30 de Janeiro de 2009. - A Técnica Superior, [nome].

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1157675685:por
 title: Regulamento n.º 1091/2026
 short_title: null
-summary: Regulamento do Programa Municipal Habitar Figueira no Município da Figueira da Foz.
+summary: Regulamento do Programa Municipal [nome] no Município da Figueira da Foz.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,11 +127,11 @@ validation:
 
 # Regulamento n.º 1091/2026
 
-Pedro Miguel de Santana Lopes, Presidente da Câmara Municipal da Figueira da Foz, em cumprimento e para os efeitos do disposto no n.º 1 do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na atual redação, torna público que a Assembleia Municipal da Figueira da Foz na sua sessão extraordinária de 21 de julho de 2026, e sob proposta da Câmara Municipal deliberada em reunião extraordinária de 14 de julho de 2026, aprovou o Regulamento do Programa Municipal Habitar Figueira no Município da Figueira da Foz.
+Pedro Miguel de Santana Lopes, Presidente da Câmara Municipal da Figueira da Foz, em cumprimento e para os efeitos do disposto no n.º 1 do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na atual redação, torna público que a Assembleia Municipal da Figueira da Foz na sua sessão extraordinária de 21 de julho de 2026, e sob proposta da Câmara Municipal deliberada em reunião extraordinária de 14 de julho de 2026, aprovou o Regulamento do Programa Municipal [nome] no Município da Figueira da Foz.
 
 10 de agosto de 2026. - O Presidente da Câmara Municipal da Figueira da Foz, Pedro Miguel de Santana Lopes.
 
-Regulamento do Programa Municipal Habitar Figueira no Município da Figueira da Foz
+Regulamento do Programa Municipal [nome] no Município da Figueira da Foz
 
 Considerando que:
 
@@ -139,7 +141,7 @@ Nos últimos anos, o Município da Figueira da Foz tem vindo a constatar um agra
 
 Neste contexto, o Município da Figueira da Foz, no exercício das competências próprias conferidas pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e em conformidade com os princípios da descentralização administrativa e da proximidade, reconhece a necessidade de aprofundar a sua intervenção no setor habitacional, através da implementação de políticas públicas que promovam o acesso à habitação condigna, financeiramente sustentável e adequada às necessidades da população.
 
-O presente Regulamento visa estabelecer as regras e os critérios aplicáveis ao Programa Municipal Habitar Figueira, orientado para a disponibilização de habitação em regime de arrendamento acessível, com critérios de preferência destinados a residentes, estudantes ou trabalhadores cuja atividade profissional se desenvolva no território municipal, cujos rendimentos não lhes permitam aceder, em condições equilibradas, ao mercado privado de arrendamento.
+O presente Regulamento visa estabelecer as regras e os critérios aplicáveis ao Programa Municipal [nome], orientado para a disponibilização de habitação em regime de arrendamento acessível, com critérios de preferência destinados a residentes, estudantes ou trabalhadores cuja atividade profissional se desenvolva no território municipal, cujos rendimentos não lhes permitam aceder, em condições equilibradas, ao mercado privado de arrendamento.
 
 Esta iniciativa insere-se na estratégia local de promoção da habitação acessível, enquadrando-se nos objetivos definidos pela Nova Geração de Políticas de Habitação, no quadro da Lei de Bases da Habitação, aprovada pela Lei.º 83/2019, de 3 de setembro, na sua atual redação, e no âmbito do Programa de Apoio ao Arrendamento (PAA), regulado pelo [Decreto-Lei n.º 68/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2019-122373682), de 22 de maio, na sua atual redação ou outro diploma que lhe suceda nesta matéria, respondendo ao desígnio de reforçar a justiça social, combater a exclusão e garantir melhores condições de vida às famílias figueirenses.
 
@@ -157,7 +159,7 @@ Tendo em conta a autonomia normativa das autarquias locais e o poder regulamenta
 
 ###### Artigo 2.º — Objeto e Âmbito
 
-1 - O presente Regulamento estabelece as regras, a forma e as condições de acesso ao Programa Municipal de Arrendamento Acessível do Município da Figueira da Foz, doravante designado “Habitar Figueira”, enquanto programa de política de habitação, de adesão voluntária, destinado a promover o arrendamento habitacional a valores inferiores aos praticados no mercado, com critérios de preferência que visem pessoas que residam, estudem ou trabalhem no Concelho da Figueira da Foz.
+1 - O presente Regulamento estabelece as regras, a forma e as condições de acesso ao Programa Municipal de Arrendamento Acessível do Município da Figueira da Foz, doravante designado “[nome]”, enquanto programa de política de habitação, de adesão voluntária, destinado a promover o arrendamento habitacional a valores inferiores aos praticados no mercado, com critérios de preferência que visem pessoas que residam, estudem ou trabalhem no Concelho da Figueira da Foz.
 
 2 - O presente Regulamento aplica-se a contratos de arrendamento habitacional de prédios urbanos, de partes de prédios urbanos, de partes urbanas de prédios mistos e de frações autónomas no Concelho da Figueira da Foz.
 
@@ -167,7 +169,7 @@ Para efeitos do disposto no presente Regulamento, entende-se por:
 
 a) Agregado habitacional, a pessoa ou o conjunto de pessoas que integram uma candidatura a alojamento ao abrigo do presente regulamento, independentemente da existência de prévia residência comum ou de laços familiares entre si;
 
-b) Candidato, o elemento do agregado habitacional, maior de idade ou legalmente emancipado, que apresenta candidatura ao Programa Habitar Figueira;
+b) Candidato, o elemento do agregado habitacional, maior de idade ou legalmente emancipado, que apresenta candidatura ao Programa [nome];
 
 c) Habitação, a unidade autónoma, delimitada por paredes separadoras, onde se desenvolve a vida pessoal, podendo corresponder a um prédio urbano, a parte de um prédio não constituído em propriedade horizontal, à parte urbana de um prédio misto ou a uma fração autónoma; d)Rendimento anual, o montante correspondente à soma dos rendimentos previstos no artigo 5.º do [Decreto-Lei n.º 120/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2018-117503936), de 27 de dezembro, constantes da nota de liquidação da última declaração do Imposto sobre o Rendimento de Pessoas Singulares (IRS), de todos os membros do agregado habitacional;
 
@@ -179,7 +181,7 @@ f) Taxa de Esforço, o valor em percentagem resultante da relação entre o valo
 
 ###### Artigo 4.º — Critérios de Admissibilidade e de qualificação dos candidatos
 
-1 - Podem candidatar-se à atribuição de habitação em regime de arrendamento acessível, no âmbito do Programa Habitar Figueira, os candidatos que reúnam as seguintes condições:
+1 - Podem candidatar-se à atribuição de habitação em regime de arrendamento acessível, no âmbito do Programa [nome], os candidatos que reúnam as seguintes condições:
 
 a) Pessoas singulares com idade igual ou superior a 18 anos, titulares de capacidade de gozo e exercício de direitos;
 
@@ -217,7 +219,7 @@ c) Trabalhadores no Concelho da Figueira da Foz.
 
 ###### Artigo 5.º — Impedimentos
 
-1 - Ainda que se encontrem reunidos os requisitos de elegibilidade previstos no artigo anterior, não podem aceder ao Programa Habitar Figueira, os agregados habitacionais em que algum dos seus elementos:
+1 - Ainda que se encontrem reunidos os requisitos de elegibilidade previstos no artigo anterior, não podem aceder ao Programa [nome], os agregados habitacionais em que algum dos seus elementos:
 
 a) Seja proprietário, coproprietário, usufrutuário, ou detentor, a qualquer título, de prédio urbano ou de fração autónoma de prédio urbano destinado a habitação, localizado no Concelho da Figueira da Foz;
 
@@ -239,23 +241,23 @@ f) Tenha dívidas ao Município da Figueira da Foz, à Autoridade Tributária e 
 
 ###### Artigo 6.º — Finalidade das Habitações
 
-1 - Os contratos de arrendamento celebrados no âmbito do Programa Habitar Figueira destinam-se exclusivamente à habitação permanente do agregado habitacional, ou habitação temporária no caso de estudantes, não podendo, como tal, qualquer dos elementos de um agregado habitacional ao qual seja atribuída uma habitação, ao abrigo do presente Regulamento, ter outra habitação que possa constituir sua residência permanente no mesmo concelho ou em concelho limítrofe.
+1 - Os contratos de arrendamento celebrados no âmbito do Programa [nome] destinam-se exclusivamente à habitação permanente do agregado habitacional, ou habitação temporária no caso de estudantes, não podendo, como tal, qualquer dos elementos de um agregado habitacional ao qual seja atribuída uma habitação, ao abrigo do presente Regulamento, ter outra habitação que possa constituir sua residência permanente no mesmo concelho ou em concelho limítrofe.
 
 2 - É expressamente proibida qualquer forma de cedência total ou parcial, temporária ou permanente onerosa ou gratuita, do gozo da habitação por parte do arrendatário ou de qualquer outro membro do seu agregado habitacional, nomeadamente através de subarrendamento, hospedagem, comodato ou cessão da posição contratual.
 
 ###### Artigo 7.º — Tipologia habitacional
 
-1 - Nos contratos de arrendamento celebrados ao abrigo do Programa Habitar Figueira, a tipologia da habitação deve observar os limites mínimos estabelecidos na Portaria n.º 175/2019, de 6 de junho, na sua atual redação, ou outro diploma que lhe suceda nesta matéria.
+1 - Nos contratos de arrendamento celebrados ao abrigo do Programa [nome], a tipologia da habitação deve observar os limites mínimos estabelecidos na Portaria n.º 175/2019, de 6 de junho, na sua atual redação, ou outro diploma que lhe suceda nesta matéria.
 
 2 - A tipologia da habitação pode ser superior à prevista no número anterior quando o valor da renda mensal se enquadre nos limites aplicáveis à tipologia adequada ao agregado habitacional.
 
-### CAPÍTULO IV — ACESSO À HABITAÇÃO NO ÂMBITO DO PROGRAMA HABITAR FIGUEIRA
+### CAPÍTULO IV — ACESSO À HABITAÇÃO NO ÂMBITO DO PROGRAMA [nome]
 
 #### SECÇÃO I — PUBLICITAÇÃO E REGISTO
 
 ###### Artigo 8.º — Publicitação
 
-1 - A publicitação das habitações disponíveis no âmbito do Programa Habitar Figueira, bem como o respetivo período para apresentação de candidaturas, é definida pelo Município e divulgada na sua página institucional, em www.cm-figfoz.pt, através de Edital.
+1 - A publicitação das habitações disponíveis no âmbito do Programa [nome], bem como o respetivo período para apresentação de candidaturas, é definida pelo Município e divulgada na sua página institucional, em www.cm-figfoz.pt, através de Edital.
 
 2 - O Edital referido no número anterior devem conter toda a informação relevante, nomeadamente:
 
@@ -275,7 +277,7 @@ f) Local e forma de divulgação dos resultados do concurso.
 
 ###### Artigo 9.º — Registo de candidatura
 
-1 - O registo de candidatura ao Programa Habitar Figueira é efetuado através de formulário disponibilizado em plataforma eletrónica específica para o efeito, acessível na página institucional do Município da Figueira da Foz.
+1 - O registo de candidatura ao Programa [nome] é efetuado através de formulário disponibilizado em plataforma eletrónica específica para o efeito, acessível na página institucional do Município da Figueira da Foz.
 
 2 - A submissão do registo de candidatura gera a atribuição de um número identificador e a emissão de um comprovativo de entrega, os quais são comunicados ao candidato através do endereço de correio eletrónico indicado no formulário.
 
@@ -309,7 +311,7 @@ Findo o período definido para submissão dos registos de candidatura e após ve
 
 ###### Artigo 12.º — Concurso por sorteio
 
-1 - A atribuição de habitação no âmbito do Programa Habitar Figueira é efetuada mediante concurso por sorteio, o qual decorre em ato público, em data, hora e local previamente publicitados na página institucional do Município da Figueira da Foz, em www.cm-figfoz.pt.
+1 - A atribuição de habitação no âmbito do Programa [nome] é efetuada mediante concurso por sorteio, o qual decorre em ato público, em data, hora e local previamente publicitados na página institucional do Município da Figueira da Foz, em www.cm-figfoz.pt.
 
 2 - São admitidos ao sorteio os registos de candidatura validados e constantes da lista a que se refere o artigo anterior.
 
@@ -321,7 +323,7 @@ O resultado do sorteio mantém-se válido até à atribuição de todas as habit
 
 ###### Artigo 14.º — Reafetação de habitações devolutas
 
-Após a extinção do concurso, as habitações que venham a ficar disponíveis por: cessação do contrato de arrendamento, acordo entre as partes, resolução, caducidade, denúncia ou outras causas previstas na lei, serão integradas numa nova edição do Programa Habitar Figueira, nos termos do presente regulamento.
+Após a extinção do concurso, as habitações que venham a ficar disponíveis por: cessação do contrato de arrendamento, acordo entre as partes, resolução, caducidade, denúncia ou outras causas previstas na lei, serão integradas numa nova edição do Programa [nome], nos termos do presente regulamento.
 
 ###### Artigo 15.º — Pedido de reatribuição de habitação
 
@@ -373,7 +375,7 @@ k) Outros documentos submetidos no Plataforma para obtenção do Certificado de 
 
 m) Declaração assinada por todos os elementos do agregado habitacional que sejam maiores de idade ou emancipados, na qual confirmam a veracidade e atualidade das informações e dos documentos apresentados na candidatura;
 
-n) Declaração assinada por todos os elementos do agregado habitacional que sejam maiores de idade ou emancipados, autorizando o tratamento dos dados pessoais exclusivamente para efeitos de gestão da candidatura e fiscalização do cumprimento das obrigações decorrentes do Programa Habitar Figueira, incluindo os dados relativos aos dependentes a cargo.
+n) Declaração assinada por todos os elementos do agregado habitacional que sejam maiores de idade ou emancipados, autorizando o tratamento dos dados pessoais exclusivamente para efeitos de gestão da candidatura e fiscalização do cumprimento das obrigações decorrentes do Programa [nome], incluindo os dados relativos aos dependentes a cargo.
 
 2 - Quando não seja possível apresentar a nota de liquidação do IRS prevista na alínea f) do número anterior, designadamente por início de atividade laboral posterior, devem ser apresentados todos os documentos comprovativos dos rendimentos efetivamente auferidos nos seis meses anteriores à data da candidatura.
 
@@ -381,7 +383,7 @@ n) Declaração assinada por todos os elementos do agregado habitacional que sej
 
 ###### Artigo 18.º — Análise das candidaturas
 
-1 - A análise das candidaturas é da competência da Figueira Domus, E. M., a qual pode efetuar, oficiosamente, todas as diligências que se mostrem necessárias para confirmar a veracidade dos elementos constantes do processo de candidatura, bem como solicitar a submissão de documentos complementares e esclarecimentos adicionais.
+1 - A análise das candidaturas é da competência da [nome], E. M., a qual pode efetuar, oficiosamente, todas as diligências que se mostrem necessárias para confirmar a veracidade dos elementos constantes do processo de candidatura, bem como solicitar a submissão de documentos complementares e esclarecimentos adicionais.
 
 2 - Constituem fundamento de indeferimento das candidaturas, após a respetiva análise:
 
@@ -405,7 +407,7 @@ c) A apresentação de informações ou documentos falsos, incompletos ou inexat
 
 2 - O contrato a que se refere o número anterior é celebrado nos termos do disposto no código Civil e ao abrigo da [Lei n.º 6/2006](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), 27 de fevereiro, na sua atual redação.
 
-3 - Os candidatos são notificados para a assinatura do contrato de arrendamento, sendo que a não comparência injustificada do candidato na data e local indicados implica a sua exclusão do concurso do Programa Habitar Figueira.
+3 - Os candidatos são notificados para a assinatura do contrato de arrendamento, sendo que a não comparência injustificada do candidato na data e local indicados implica a sua exclusão do concurso do Programa [nome].
 
 ###### Artigo 20.º — Prazo de arrendamento
 
@@ -421,11 +423,11 @@ O arrendatário deve apresentar prova da contratação dos serviços essenciais 
 
 ###### Artigo 23.º — Seguros
 
-Após a celebração do contrato de arrendamento, os arrendatários abrangidos pelo Programa “Habitar Figueira” são obrigados a contratar os seguros de arrendamento, previstos no [Decreto-Lei n.º 69/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2019-122373683), de 22 de maio, regulamentado pelo Portaria n.º 179/2019, de 7 de junho, na sua atual redação.
+Após a celebração do contrato de arrendamento, os arrendatários abrangidos pelo Programa “[nome]” são obrigados a contratar os seguros de arrendamento, previstos no [Decreto-Lei n.º 69/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2019-122373683), de 22 de maio, regulamentado pelo Portaria n.º 179/2019, de 7 de junho, na sua atual redação.
 
 ###### Artigo 24.º — Valor da renda
 
-A renda mensal das habitações disponibilizadas no âmbito do Programa Habitar Figueira respeita os limites estabelecidos no artigo 10.º do Programa de Apoio ao Arrendamento, aprovado pelo [Decreto-Lei n.º 68/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2019-122373682), de 22 de maio, na sua atual redação, e os valores dos escalões dos concelhos da CIM de Coimbra, prevista na Portaria n.º 176/2019, de 6 de junho, na sua atual redação, atualizados anualmente, de acordo com o coeficiente fixado para a atualização das rendas habitacionais, arredondado à unidade.
+A renda mensal das habitações disponibilizadas no âmbito do Programa [nome] respeita os limites estabelecidos no artigo 10.º do Programa de Apoio ao Arrendamento, aprovado pelo [Decreto-Lei n.º 68/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2019-122373682), de 22 de maio, na sua atual redação, e os valores dos escalões dos concelhos da CIM de Coimbra, prevista na Portaria n.º 176/2019, de 6 de junho, na sua atual redação, atualizados anualmente, de acordo com o coeficiente fixado para a atualização das rendas habitacionais, arredondado à unidade.
 
 ###### Artigo 25.º — Atualização da renda
 
@@ -441,19 +443,19 @@ b) O incumprimento dos deveres decorrentes do contrato de arrendamento;
 
 c) A prestação de falsas declarações, omissão dolosa de informação ou utilização de meios fraudulentos.
 
-2 - A verificação de qualquer uma das situações previstas no número anterior determina a resolução do contrato de arrendamento por parte do Município e implica o impedimento de participação do candidato no Programa Habitar Figueira pelo período de cinco anos, contados da data da ocorrência.
+2 - A verificação de qualquer uma das situações previstas no número anterior determina a resolução do contrato de arrendamento por parte do Município e implica o impedimento de participação do candidato no Programa [nome] pelo período de cinco anos, contados da data da ocorrência.
 
 ### CAPÍTULO VI — DISPOSIÇÕES FINAIS
 
 ###### Artigo 27.º — Comunicações e notificações
 
-As comunicações entre o Município da Figueira da Foz e os beneficiários do Programa Habitar Figueira são efetuadas, preferencialmente, na plataforma eletrónica, através de formulários preenchidos online, ou por correio eletrónico.
+As comunicações entre o Município da Figueira da Foz e os beneficiários do Programa [nome] são efetuadas, preferencialmente, na plataforma eletrónica, através de formulários preenchidos online, ou por correio eletrónico.
 
 ###### Artigo 28.º — Tratamento de dados pessoais
 
 1 - O tratamento de dados pessoais realizado ao abrigo deste regulamento cumpre toda a legislação relativa à proteção de dados pessoais, designadamente o Regulamento (EU) n.º 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016 (Regulamento Geral sobre Proteção de Dados), bem como a [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, que assegura a sua execução na ordem jurídica interna.
 
-2 - O Município da Figueira da Foz é o único responsável pelo tratamento dos dados pessoais recolhidos no âmbito das candidaturas ao Programa Habitar Figueira, não sendo os mesmos comunicados ou transmitidos a qualquer outra entidade.
+2 - O Município da Figueira da Foz é o único responsável pelo tratamento dos dados pessoais recolhidos no âmbito das candidaturas ao Programa [nome], não sendo os mesmos comunicados ou transmitidos a qualquer outra entidade.
 
 3 - A apresentação das candidaturas ao abrigo do presente Regulamento implica o consentimento expresso, prestado de forma livre, específica e informada do titular dos dados pessoais, no momento da apresentação do formulário da candidatura, sendo motivo de rejeição liminar da candidatura a falta do mesmo.
 

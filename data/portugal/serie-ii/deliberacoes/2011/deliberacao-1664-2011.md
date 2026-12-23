@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1724717:por
 title: Deliberação n.º 1664/2011
 short_title: null
-summary: Autorização para acumulação de funções de natureza privada da enfermeira Fátima da Silva Albino
+summary: Autorização para acumulação de funções de natureza privada da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração da Maternidade Dr. Alfredo da Costa de 28-06-2011, proferida por competência própria:
 
-Fátima da Silva Albino, Enfermeira do Mapa de Pessoal desta Maternidade, autorizada a acumular funções de natureza privada no Centro Hospitalar de Lisboa Ocidental, EPE - Hospital de São Francisco Xavier, nos termos do disposto nos artigos 25.º e seguintes da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro.
+[nome], Enfermeira do Mapa de Pessoal desta Maternidade, autorizada a acumular funções de natureza privada no Centro Hospitalar de Lisboa Ocidental, EPE - Hospital de São Francisco Xavier, nos termos do disposto nos artigos 25.º e seguintes da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro.
 
-8 de Julho de 2011. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias, Mestre.
+8 de Julho de 2011. - A Vogal Executiva do Conselho de Administração, [nome], Mestre.
 
 204894672

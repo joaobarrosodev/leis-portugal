@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,9 +134,9 @@ A estrutura do regulamento procura reﬂetir as áreas prioritárias de interven
 
 O presente regulamento procura ser um instrumento útil de trabalho, estabelecendo regras, através de uma exigente conduta deontológica, estabelecida no Código Deontológico do ICOM para os Museus.
 
-A Casa dos Patudos foi a residência oficial de José de Mascarenhas Relvas, que nasceu na Golegã no dia 5 de março de 1858, vindo a falecer em Alpiarça a 31 de outubro de 1929. Residiu na Quinta dos Patudos desde os ﬁnais do século XIX até à sua morte. José de Mascarenhas Relvas foi político, diplomata, estadista, agricultor, colecionador, amante da arte, músico amador e sobretudo um homem de gosto apurado e eclético. A 5 de fevereiro de 1882 casou com Eugénia Antónia de Loureiro da Silva Mendes, sua prima pela via materna. José e Eugénia tiveram três ﬁlhos, nenhum dos quais sobreviveu aos progenitores.
+A Casa dos Patudos foi a residência oficial de [nome], que nasceu na Golegã no dia 5 de março de 1858, vindo a falecer em Alpiarça a 31 de outubro de 1929. Residiu na Quinta dos Patudos desde os ﬁnais do século XIX até à sua morte. [nome] foi político, diplomata, estadista, agricultor, colecionador, amante da arte, músico amador e sobretudo um homem de gosto apurado e eclético. A 5 de fevereiro de 1882 casou com [nome], sua prima pela via materna. [nome] tiveram três ﬁlhos, nenhum dos quais sobreviveu aos progenitores.
 
-José de Mascarenhas Relvas encomendou, no ano de 1904, ao Arquiteto Raul Lino um projeto que contemplasse espaços dignos para apreciar a vasta coleção de arte e, ao mesmo tempo, fosse a sua residência familiar. O edifício que constitui hoje a “Casa dos Patudos” resulta da transformação e ampliação do edifício original, que abriu ao público no dia 15 de maio do ano de 1960.
+[nome] encomendou, no ano de 1904, ao Arquiteto [nome] um projeto que contemplasse espaços dignos para apreciar a vasta coleção de arte e, ao mesmo tempo, fosse a sua residência familiar. O edifício que constitui hoje a “Casa dos Patudos” resulta da transformação e ampliação do edifício original, que abriu ao público no dia 15 de maio do ano de 1960.
 
 O presente Regulamento Municipal foi submetido a consulta pública, tendo sido aprovado pela Assembleia Municipal de Alpiarça na sessão de vinte e nove de dezembro do ano dois mil e vinte e cinco, sob proposta da Câmara Municipal de Alpiarça de vinte e seis de novembro do ano dois mil e vinte e cinco.
 
@@ -158,7 +160,7 @@ c) [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516
 
 1 - A “Casa dos Patudos” localizada na Rua José Relvas, 2090-102 Alpiarça, propriedade do Município de Alpiarça, é constituída pelo conjunto arquitetónico que lhe está adstrito, imóveis, área envolvente e jardins, classificado como IIP - Imóvel de Interesse Público - Decreto 2/96, DR, 1.ª série-B, n.º 56, de 6-03-1996, e pelo acervo museológico que lhe está afeto, estando situada na Rua José Relvas, da freguesia e concelho de Alpiarça.
 
-2 - O acervo museológico afeto à “Casa dos Patudos” que consta dos registos e inventários é propriedade do museu, não podendo ser objeto de venda, cedência ou de qualquer outra forma de alienação, em cumprimento do disposto no Testamento de José de Mascarenhas Relvas e na legislação aplicável.
+2 - O acervo museológico afeto à “Casa dos Patudos” que consta dos registos e inventários é propriedade do museu, não podendo ser objeto de venda, cedência ou de qualquer outra forma de alienação, em cumprimento do disposto no Testamento de [nome] e na legislação aplicável.
 
 ###### Artigo 4.º — Natureza orgânica
 
@@ -168,9 +170,9 @@ c) [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516
 
 ###### Artigo 5.º — Missão e vocação
 
-1 - A “Casa dos Patudos” tem por missão a preservação e salvaguarda das coleções que constituem o espólio do Legado de José de Mascarenhas Relvas e outras coleções que constituem o seu acervo e bem assim, do conjunto que constitui o património arquitetónico e sua envolvente natural e paisagística.
+1 - A “Casa dos Patudos” tem por missão a preservação e salvaguarda das coleções que constituem o espólio do Legado de [nome] e outras coleções que constituem o seu acervo e bem assim, do conjunto que constitui o património arquitetónico e sua envolvente natural e paisagística.
 
-2 - A vocação da “Casa dos Patudos” é a investigação, estudo, conservação, documentação, valorização, comunicação e divulgação dos testemunhos materiais e imateriais do legado de José de Mascarenhas Relvas.
+2 - A vocação da “Casa dos Patudos” é a investigação, estudo, conservação, documentação, valorização, comunicação e divulgação dos testemunhos materiais e imateriais do legado de [nome].
 
 ###### Artigo 6.º — Objetivos
 
@@ -244,7 +246,7 @@ Auditório.
 
 ###### Artigo 10.º — Arquivo histórico
 
-1 - O arquivo histórico é constituído por toda a documentação de José de Mascarenhas Relvas em diversos formatos e suportes acumulados no decorrer de todas as facetas da sua vida pessoal, pública e empresarial.
+1 - O arquivo histórico é constituído por toda a documentação de [nome] em diversos formatos e suportes acumulados no decorrer de todas as facetas da sua vida pessoal, pública e empresarial.
 
 2 - A informação relativa ao arquivo histórico, condições de consulta e acesso ao acervo histórico, são deﬁnidas em Regulamento próprio.
 
@@ -294,7 +296,7 @@ b) Organizar e manter atualizado um sistema de inventariação, registo e docume
 
 2 - Os direitos de autor dos textos ou outro tipo de resultados de investigação feita pelos técnicos, no âmbito das suas funções enquanto técnicos do Museu, pertencem à própria Instituição. Em caso de uso indevido e não autorizado de dados e textos pertencentes ao Museu, serão acionados os direitos legais segundo o estipulado no Código do direito de autor e dos direitos conexos aprovados pelo [Decreto-Lei n.º 63/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-1985-326921), de 14 de março, e alterado pelas Leis 45/85, de 17 de setembro, e 114/91, de 3 de setembro, e Decretos-Leis 332/97 e 334/97, ambos de 27 de novembro, e pela [Lei n.º 50/2004](https://diariodarepublica.pt/dr/detalhe/lei/50-2004-479605), de 24 de Agosto.
 
-3 - A incorporação das peças do acervo resultou de um legado feito por José Mascarenhas Relvas, em testamento legando todos os seus bens ao Município de Alpiarça.
+3 - A incorporação das peças do acervo resultou de um legado feito por [nome], em testamento legando todos os seus bens ao Município de Alpiarça.
 
 4 - O acervo do museu segundo vontade testamentária é uma coleção fechada, não podendo ser realizadas incorporações.
 

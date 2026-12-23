@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ Regulamento da Incubadora de Empresas e Cooperativas Baía do Seixal
 
 Objeto
 
-O presente Regulamento define as condições para a utilização da Incubadora de Empresas e Cooperativas Baía do Seixal, adiante designada IECOOBS, sita na Praceta do Mercado, n.º 2, 2840-492, na União de Freguesias Seixal, Arrentela e Aldeia de Paio Pires.
+O presente Regulamento define as condições para a utilização da Incubadora de Empresas e Cooperativas Baía do Seixal, adiante designada IECOOBS, sita na Praceta [morada], [morada], na União de Freguesias Seixal, Arrentela e Aldeia de Paio Pires.
 
 ###### Artigo 2.º — Âmbito de Aplicação
 

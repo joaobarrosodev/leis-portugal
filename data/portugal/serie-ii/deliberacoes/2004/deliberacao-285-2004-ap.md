@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 285/2004 - AP. - Por deliberação do conselho de administração deste Hospital de 13 de Outubro de 2003:
 
-Lénis Fátima Julião Carvalho - nomeada, provisoriamente, por urgente conveniência de serviço, com efeitos a 1 de Novembro de 2003, técnica de 2.ª classe de radiologia da carreira técnica de diagnóstico e terapêutica a que corresponde o escalão 1, índice 112, da estrutura remuneratória da referida carreira.
+[nome] - nomeada, provisoriamente, por urgente conveniência de serviço, com efeitos a 1 de Novembro de 2003, técnica de 2.ª classe de radiologia da carreira técnica de diagnóstico e terapêutica a que corresponde o escalão 1, índice 112, da estrutura remuneratória da referida carreira.
 
 8 de Janeiro de 2004. - A Presidente do Conselho de Administração, Isabel Maria Raposo Garção Pires.

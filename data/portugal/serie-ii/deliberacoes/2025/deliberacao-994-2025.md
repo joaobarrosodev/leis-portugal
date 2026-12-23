@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Delegação de competências
 
 Considerando que, por [Resolução do Conselho de Ministros n.º 1/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/1-2025-904259273), publicada na 1.ª série, do Diário da República N.º 13, de 20 de janeiro de 2025, foi designado Vice-Presidente do Conselho de Administração da AMT Ricardo Ferreira Reis que iniciou o seu mandato a 1 de março de 2025,
 
-Considerando, também, que, por [Resolução do Conselho de Ministros n.º 63/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2025-911303072), publicada no Diário da República N.º 54, Série I, de 18 de março de 2025, foi designado Vogal do Conselho de Administração da AMT Luís Trindade Santos que iniciou funções a 1 de abril de 2025, e
+Considerando, também, que, por [Resolução do Conselho de Ministros n.º 63/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2025-911303072), publicada no Diário da República N.º 54, Série I, de 18 de março de 2025, foi designado Vogal do Conselho de Administração da AMT [nome] que iniciou funções a 1 de abril de 2025, e
 
 Consequentemente, considerando a caducidade da [Deliberação n.º 195/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/195-2025-906543157), de 30 de janeiro de 2025, publicada na 2.ª série, do Diário da República n.º 27, de 07 de fevereiro de 2025, com as alterações operadas pela [Deliberação n.º 298/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/298-2025-909442750), de 25 de fevereiro de 2025, publicada na 2.ª série, do Diário da República n.º 43, de 3 de março de 2025, nos termos e para os efeitos do disposto na alínea b) do artigo 50.º do Código do Procedimento Administrativo,
 
@@ -128,7 +130,7 @@ a) Direção de Regulação previstas nos n.os3 e 5 do artigo 11.º do REO-AMT; 
 
 b) Direção Administrativa e Financeira previstas nos pontos (i) a (vi) da alínea a) e na alínea b) do n.º 2 do artigo 13.º do REO-AMT.
 
-4 - Delegar na Vogal do Conselho de Administração, Paula Braz Machado, os poderes e competências para dirigir, fiscalizar e praticar todos os atos de gestão corrente sobre as matérias do:
+4 - Delegar na Vogal do Conselho de Administração, [nome], os poderes e competências para dirigir, fiscalizar e praticar todos os atos de gestão corrente sobre as matérias do:
 
 a) Gabinete Jurídico previstos no artigo 9.º do REO-AMT;
 
@@ -136,9 +138,9 @@ b) Gabinete de Contratação Pública previstos no artigo 10.º do REO-AMT; e,
 
 c) Direção de Supervisão previstas nos n.os3 e 5 do artigo 12.º do REO-AMT.
 
-5 - Delegar na Vogal do Conselho de Administração, Carina João Oliveira, os poderes e competências para dirigir, fiscalizar e praticar todos os atos de gestão corrente sobre as matérias da Direção de Supervisão previstas nos n.os2, 4 e 6 do artigo 12.º do REO-AMT.
+5 - Delegar na Vogal do Conselho de Administração, [nome], os poderes e competências para dirigir, fiscalizar e praticar todos os atos de gestão corrente sobre as matérias da Direção de Supervisão previstas nos n.os2, 4 e 6 do artigo 12.º do REO-AMT.
 
-6 - Delegar no Vogal do Conselho de Administração, Luís Trindade Santos, os poderes e competências para dirigir, fiscalizar e praticar todos os atos de gestão corrente sobre as matérias do:
+6 - Delegar no Vogal do Conselho de Administração, [nome], os poderes e competências para dirigir, fiscalizar e praticar todos os atos de gestão corrente sobre as matérias do:
 
 a) Gabinete de Apoio à Presidência previstas na alínea c) do n.º 3 do artigo 8.º do REO-AMT;
 
@@ -148,7 +150,7 @@ c) Direção Administrativa e Financeira previstas no ponto (vii) da alínea a),
 
 7 - Fixar em 10.000,00€ (dez mil euros), acrescido de IVA à taxa legal em vigor, o limite máximo da competência para autorização de despesa em cada um dos membros do Conselho de Administração, sendo, para o efeito, necessárias as assinaturas de dois dos seus membros.
 
-8 - Designar como Encarregada de Proteção de Dados, nos termos da alínea a) do n.º 1 do artigo 5.º do REO-AMT, Teresa Alexandra Valverde Gouveia Coelho Estevão Pedro, delegando na Vogal do Conselho de Administração, Paula Braz Machado, o acompanhamento da área.
+8 - Designar como Encarregada de Proteção de Dados, nos termos da alínea a) do n.º 1 do artigo 5.º do REO-AMT, [nome], delegando na Vogal do Conselho de Administração, [nome], o acompanhamento da área.
 
 9 - Designar como Responsável pelo Cumprimento Normativo, nos termos da alínea b) do n.º 1 do artigo 5.º do REO-AMT, o Vice-Presidente do Conselho de Administração, Ricardo Ferreira Reis.
 
@@ -158,13 +160,13 @@ c) Direção Administrativa e Financeira previstas no ponto (vii) da alínea a),
 
 a) A Presidente do Conselho de Administração, Ana Paula Vitorino, é substituída pelo Vice-Presidente do Conselho de Administração, Ricardo Ferreira Reis, em todas as competências descritas;
 
-b) O Vice-Presidente do Conselho de Administração, Ricardo Ferreira Reis, é substituído pelo Vogal do Conselho de Administração, Luís Trindade Santos, em todas as competências descritas, exceto as que se referem à alínea b) do n.º 1 do artigo 5.º do REO-AMT, em que será substituído pela Presidente do Conselho de Administração, Ana Paula Vitorino;
+b) O Vice-Presidente do Conselho de Administração, Ricardo Ferreira Reis, é substituído pelo Vogal do Conselho de Administração, [nome], em todas as competências descritas, exceto as que se referem à alínea b) do n.º 1 do artigo 5.º do REO-AMT, em que será substituído pela Presidente do Conselho de Administração, Ana Paula Vitorino;
 
-c) A Vogal do Conselho de Administração, Paula Braz Machado, é substituída pela Vogal do Conselho de Administração, Carina João Oliveira, em todas as competências descritas, exceto as que se referem ao artigo 10.º do REO-AMT, em que será substituída pelo Vice-Presidente do Conselho de Administração, Ricardo Ferreira Reis;
+c) A Vogal do Conselho de Administração, [nome], é substituída pela Vogal do Conselho de Administração, [nome], em todas as competências descritas, exceto as que se referem ao artigo 10.º do REO-AMT, em que será substituída pelo Vice-Presidente do Conselho de Administração, Ricardo Ferreira Reis;
 
-d) A Vogal do Conselho de Administração, Carina João Oliveira, é substituída pela Vogal do Conselho de Administração, Paula Braz Machado, em todas as competências descritas;
+d) A Vogal do Conselho de Administração, [nome], é substituída pela Vogal do Conselho de Administração, [nome], em todas as competências descritas;
 
-e) O Vogal do Conselho de Administração, Luís Trindade Santos, é substituído pelo VicePresidente do Conselho de Administração, Ricardo Ferreira Reis, em todas as competências descritas.
+e) O Vogal do Conselho de Administração, [nome], é substituído pelo VicePresidente do Conselho de Administração, Ricardo Ferreira Reis, em todas as competências descritas.
 
 12 - É revogada a [Deliberação n.º 195/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/195-2025-906543157), de 30 de janeiro de 2025, com as alterações operadas pela [Deliberação n.º 298/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/298-2025-909442750), de 25 de fevereiro de 2025.
 

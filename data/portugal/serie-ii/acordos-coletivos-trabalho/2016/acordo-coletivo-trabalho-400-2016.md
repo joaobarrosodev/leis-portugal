@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -481,7 +483,7 @@ Pelo Município da Praia da Vitória, representado por Roberto Lúcio da Silva P
 
 Pela associação sindical:
 
-Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por Francisco José Duarte Pimentel, Presidente do SINTAP, na qualidade de mandatário do referido Sindicato, cujas credenciais se anexam.
+Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por [nome], Presidente do SINTAP, na qualidade de mandatário do referido Sindicato, cujas credenciais se anexam.
 
 Depositado em 13 de setembro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 259/2016, a fls. 40 do livro n.º 2.
 

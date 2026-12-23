@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por ter saído com inexatidão no [Aviso n.º 6838/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/6838-2024-857832011), publicado no Diário da República, 2.ª série, n.º 63, de 28 de março de 2024, retifica-se que onde se lê "departamento de Humanidades" deve ler-se "departamento de Turismo e Lazer".
 
-3 de abril de 2024. - O Presidente da ESHT.IPP, Prof. Doutor Flávio Ferreira.
+3 de abril de 2024. - O Presidente da ESHT.IPP, Prof. [nome].
 
 317559792

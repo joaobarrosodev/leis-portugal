@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,4 +88,4 @@ Declaração de rectificação n.º 507/2009
 
 Por ter saído com inexactidão, rectifica-se a deliberação n.º 248/2009, publicada no Diário da República n.º 15, de 22 de Janeiro de 2009, página 3276, pelo que onde se lê «O presente despacho produz efeitos» deverá ler-se «A presente deliberação produz efeitos».
 
-10 de Fevereiro de 2009. - O Conselho Directivo: Carlos Fernando Couceiro de Sousa Neves, presidente - Alzira Maria Ascensão Marques, vice-presidente - Maria Dulce Rosário Correia, representante do pessoal não docente - Nelson Rodrigo de Jesus Ribeiro de Matos Ferreira, representante dos estudantes.
+10 de Fevereiro de 2009. - O Conselho Directivo: Carlos Fernando Couceiro de Sousa Neves, presidente - Alzira Maria Ascensão Marques, vice-presidente - [nome], representante do pessoal não docente - [nome], representante dos estudantes.

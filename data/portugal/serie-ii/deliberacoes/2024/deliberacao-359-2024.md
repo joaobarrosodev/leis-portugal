@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ b) Às decisões de todos os assuntos em que se demonstre a urgência da decisã
 
 c) À realização de despesa e respetivos pagamentos até ao limite previsto nas disposições legais em vigor.
 
-O Conselho Diretivo permite à Presidente do Conselho Diretivo do Camões I. P. a subdelegação de poderes, nos termos do artigo 46.ª e seguintes do CPA.
+O Conselho Diretivo permite à Presidente do Conselho Diretivo do [nome] a subdelegação de poderes, nos termos do artigo 46.ª e seguintes do CPA.
 
 A presente deliberação produz efeitos a partir de 19 de fevereiro de 2024, ficando desta forma ratificados todos os atos que, no âmbito dos poderes ora delegados, tenham sido praticados.
 

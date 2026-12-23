@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -439,19 +441,19 @@ Pelas Associações Sindicais:
 
 Pelo Sindicato Nacional dos Farmacêuticos:
 
-Henrique Reguengo, mandatário.
+[nome], mandatário.
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-José Abraão, mandatário.
+[nome], mandatário.
 
-Ricardo Jorge Teixeira de Freitas, mandatário.
+[nome], mandatário.
 
 Pelo Sindicato dos Quadros Técnicos do Estado e de Entidades com Fins Públicos:
 
-Maria Helena Correia da Silva Rodrigues, Dirigente.
+[nome], Dirigente.
 
-Susana Isabel Serrão Lourenço, mandatária.
+[nome], mandatária.
 
 Depositado em 15 de janeiro de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 10/2019, a fls. 3 do Livro n.º 3.
 

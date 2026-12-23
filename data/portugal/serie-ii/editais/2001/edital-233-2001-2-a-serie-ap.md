@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Considerando que o processo de desenvolvimento necessita de fixação de quadros
 
 Considerando ainda que se verificam desigualdades sociais e económicas entre a população do concelho, as quais podem condicionar o acesso a uma educação condigna, a Câmara Municipal, cumprindo uma das atribuições que lhe está atribuída, propõe a criação de um Regulamento para Atribuição de Bolsas de Estudo, adequado à realidade do concelho, visando a promoção e desenvolvimento educacional da população natural e residente no município, assim como permitir uma maior e mais justa igualdade nas condições de acesso e frequência do ensino superior.
 
-Considerando a acção meritória de D. José Vieira Alvernaz no apoio aos estudantes carenciados do concelho, o executivo propõe que o seu nome fique ligado à atribuição de bolsas de estudo.
+Considerando a acção meritória de [nome] no apoio aos estudantes carenciados do concelho, o executivo propõe que o seu nome fique ligado à atribuição de bolsas de estudo.
 
 Regulamento para Atribuição de Bolsas de Estudo
 

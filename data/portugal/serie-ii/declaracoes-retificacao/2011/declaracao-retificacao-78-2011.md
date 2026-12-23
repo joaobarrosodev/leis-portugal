@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,29 +90,29 @@ Por ter saído com inexactidão o aviso de constituição da comissão paritári
 
 «Em representação da Entidade Empregadora Pública:
 
-Jorge Gonçalves Nuno Leitão»
+[nome]»
 
 deve ler-se:
 
 «Em representação da Entidade Empregadora Pública:
 
-Jorge Gonçalves.
+[nome].
 
-Nuno Leitão.»
+[nome].»
 
 e onde se lê:
 
 «Em representação da Associação Sindical:
 
-Ana Maria Chelo de Amaral João Oliveira Lourenço»
+[nome]»
 
 deve ler-se:
 
 «Em representação da Associação Sindical:
 
-Ana Maria Chelo do Amaral.
+[nome].
 
-João Oliveira Lourenço.».
+[nome].».
 
 27 de Dezembro de 2010. - Pela Directora-Geral da Administração e do Emprego Público, a Subdirectora-Geral, Maria do Rosário Raposo.
 

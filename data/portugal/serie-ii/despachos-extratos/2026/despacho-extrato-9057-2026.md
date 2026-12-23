@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1148788765:por
 title: Despacho (extrato) n.º 9057/2026
 short_title: null
-summary: Cessação da comissão de serviço de Olímpia Ribeiro.
+summary: Cessação da comissão de serviço de [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ validation:
 
 # Despacho (extrato) n.º 9057/2026
 
-Através do [Despacho (extrato) n.º 14884/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/14884-2024-900360720), publicado no Diário da República, 2.ª série, n.º 244, de 17 de dezembro, a Técnica Superior Olimpia Lopes Duarte Ribeiro foi nomeada, em comissão de serviço, para o exercício de funções neste Conselho Superior da Magistratura (CSM), pelo período de três anos, com efeitos a 01 de setembro de 2026.
+Através do [Despacho (extrato) n.º 14884/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/14884-2024-900360720), publicado no Diário da República, 2.ª série, n.º 244, de 17 de dezembro, a Técnica Superior [nome] foi nomeada, em comissão de serviço, para o exercício de funções neste Conselho Superior da Magistratura (CSM), pelo período de três anos, com efeitos a 01 de setembro de 2026.
 
 Considerando que a então designada solicitou a cessação da sua comissão de serviço, determina-se:
 
-1 - A cessação, a seu pedido, da comissão de serviço da Técnica Superior Olimpia Lopes Duarte Ribeiro, do exercício de funções no Conselho Superior da Magistratura, nos termos do disposto no artigo 25.º, n.º 1, alínea b), da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho.
+1 - A cessação, a seu pedido, da comissão de serviço da Técnica Superior [nome], do exercício de funções no Conselho Superior da Magistratura, nos termos do disposto no artigo 25.º, n.º 1, alínea b), da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho.
 
 2 - O presente despacho produz efeitos em 01 de agosto de 2026.
 

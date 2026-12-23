@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 9/2003 (2.ª série) - AP. - Por despacho do conselho de administração do Hospital de São Teotónio, S. A., de Viseu, e do Hospital de Cândido de Figueiredo, Tondela, de 10 de Março de 2003 e de 11 de Abril de 2003, respectivamente:
 
-Margarida Maria Ribeiro de Oliveira, técnica de análises clínicas e saúde pública de 2.ª classe, do Hospital de São Teotónio, S. A., de Viseu - autorizada a acumulação de funções em regime parcial, com horário de dezoito horas semanais, no Hospital de Cândido de Figueiredo, Tondela, com efeitos reportados a 6 de Março e até 30 de Abril de 2003.
+[nome], técnica de análises clínicas e saúde pública de 2.ª classe, do Hospital de São Teotónio, S. A., de Viseu - autorizada a acumulação de funções em regime parcial, com horário de dezoito horas semanais, no Hospital de Cândido de Figueiredo, Tondela, com efeitos reportados a 6 de Março e até 30 de Abril de 2003.
 
 15 de Abril de 2003. - O Administrador-Delegado, José Manuel Lopes Martins.

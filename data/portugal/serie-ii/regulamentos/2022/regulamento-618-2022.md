@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Regulamento n.º 618/2022
 
-Maria Cristina Andrade Pedra Costa, por delegação de competências conferidas pelo Presidente da Câmara Municipal no Despacho de Delegação e Subdelegação de Competências, exarado em 7 de abril de 2022 e publicitado pelo [Edital n.º 216/2022](https://diariodarepublica.pt/dr/detalhe/edital/216-2022-179671348), da mesma data, Vice-Presidente, torna público que a Câmara Municipal aprovou em reunião ordinária de 9 de junho de 2022 e a Assembleia Municipal em sessão ordinária de 22 de junho do corrente ano, o Regulamento de Apoio ao Comércio Local e à Restauração - Iniciativa "Alavancar", cujo teor se publica em anexo.
+[nome], por delegação de competências conferidas pelo Presidente da Câmara Municipal no Despacho de Delegação e Subdelegação de Competências, exarado em 7 de abril de 2022 e publicitado pelo [Edital n.º 216/2022](https://diariodarepublica.pt/dr/detalhe/edital/216-2022-179671348), da mesma data, Vice-Presidente, torna público que a Câmara Municipal aprovou em reunião ordinária de 9 de junho de 2022 e a Assembleia Municipal em sessão ordinária de 22 de junho do corrente ano, o Regulamento de Apoio ao Comércio Local e à Restauração - Iniciativa "Alavancar", cujo teor se publica em anexo.
 
 23 de junho de 2022. - A Vice-Presidente, Maria Cristina Andrade Pedra Costa.
 
@@ -142,7 +144,7 @@ f) Não possuir dívidas por regularizar junto da CMF;
 
 2 - As condições de elegibilidade do beneficiário, previstas no número anterior, são reportadas à data da candidatura.
 
-3 - O beneficiário deve apresentar os comprovativos das condições previstas no n.º 1, no prazo máximo de cinco dias após a submissão da candidatura, para o endereço eletrónico balcao.investidor@funchal.pt.
+3 - O beneficiário deve apresentar os comprovativos das condições previstas no n.º 1, no prazo máximo de cinco dias após a submissão da candidatura, para o endereço eletrónico [número].
 
 ###### Artigo 5.º — Dotação e Duração do Apoio Municipal
 
@@ -218,7 +220,7 @@ Não podem ser para stock da operação.
 
 1 - As candidaturas são apresentadas obrigatoriamente por via eletrónica, mediante submissão de formulário próprio disponibilizado no site oficial da CMF (www.funchal.pt).
 
-2 - Após submissão do formulário de candidatura, o candidato deverá enviar para o endereço eletrónico balcao.investidor@funchal.pt, no prazo de cinco dias, os documentos identificados nos itens seguintes:
+2 - Após submissão do formulário de candidatura, o candidato deverá enviar para o endereço eletrónico [número], no prazo de cinco dias, os documentos identificados nos itens seguintes:
 
 a) Fotocópia de documento de identificação válido;
 

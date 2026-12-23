@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 70/2001 (2.ª série)
 
-Declaração n.º 70/2001 (2.ª série). - Para os devidos efeitos se declara que as Dr.ªs Ana Carolina Duesca Fernandes e Helena Maria Loureiro de Vasconcelos, candidatas ao concurso de provimento para assistente de gastrenterologia, aberto por aviso publicado no Diário da República, 2.ª série, n.º 275, de 25 de Novembro de 1999, recusaram ser providas nos referidos lugares, pelo que são retiradas da lista de classificação final.
+Declaração n.º 70/2001 (2.ª série). - Para os devidos efeitos se declara que as Dr.ªs [nome], candidatas ao concurso de provimento para assistente de gastrenterologia, aberto por aviso publicado no Diário da República, 2.ª série, n.º 275, de 25 de Novembro de 1999, recusaram ser providas nos referidos lugares, pelo que são retiradas da lista de classificação final.
 
 Mais se declara que o concurso referenciado ficou deserto.
 

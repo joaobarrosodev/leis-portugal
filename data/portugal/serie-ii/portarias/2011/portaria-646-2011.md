@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2926553:por
 title: Portaria n.º 646/2011
 short_title: null
-summary: Promoção ao posto de TEN do ALF ADMAER 132326-B, António Miguel Martins Calixto
+summary: Promoção ao posto de TEN do ALF ADMAER [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,12 +102,12 @@ Quadro de Oficiais ADMAER
 
 Tenente, o:
 
-ALF ADMAER 132326 B António Miguel Martins Calixto BA 1
+ALF ADMAER [número] B [nome] 1
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2010.
 
 É integrado na posição remuneratória 1 do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 
-21 de Março de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+21 de Março de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204878926

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1745/2006
 
-Por deliberação do conselho de administração deste Hospital de 27 de Novembro de 2006, foi Ana Paula Martins Borges Paulino nomeada, precedendo concurso, no lugar de enfermeiro especialista de saúde materna e obstétrica, sendo exonerada do lugar que ocupava a partir da aceitação. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração deste Hospital de 27 de Novembro de 2006, foi [nome] nomeada, precedendo concurso, no lugar de enfermeiro especialista de saúde materna e obstétrica, sendo exonerada do lugar que ocupava a partir da aceitação. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 28 de Novembro de 2006. - O Administrador Executivo, Carlos Oliveira.

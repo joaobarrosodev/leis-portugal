@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Aviso (extrato) n.º 18197/2022
 
-Nos termos e para os efeitos do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, torna-se público que, na sequência de procedimento concursal para o preenchimento de quatro postos de trabalho na carreira e categoria de Técnico Superior, publicitado através de [Aviso (extrato) n.º 1102/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/1102-2022-177715363), publicado na 2.ª série do Diário da República, n.º 12, de 18 de janeiro, entre a Administração Central do Sistema de Saúde, I. P., representada pelo Presidente do Conselho Diretivo, Senhor Dr. Victor Emanuel Marnoto Herdeiro e a Dra. Joana Cristina Almeida Dias Regado, a Dra. Sílvia Manuela da Rocha Oliveira, a Dra. Márcia da Assunção de Oliveira Ferreira e a Dra. Maria João Morais Araújo, foram celebrados Contratos de Trabalho em Funções Públicas a Termo Resolutivo Incerto, com efeitos, respetivamente, a partir de 05 de julho, de 20 de julho e de 01 de setembro de 2022, ficando as trabalhadoras integradas na carreira e categoria de Técnico Superior, com a remuneração correspondente à 4.ª posição remuneratória da carreira de Técnico Superior e ao nível remuneratório 23 da Tabela Remuneratória Única.
+Nos termos e para os efeitos do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, torna-se público que, na sequência de procedimento concursal para o preenchimento de quatro postos de trabalho na carreira e categoria de Técnico Superior, publicitado através de [Aviso (extrato) n.º 1102/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/1102-2022-177715363), publicado na 2.ª série do Diário da República, n.º 12, de 18 de janeiro, entre a Administração Central do Sistema de Saúde, I. P., representada pelo Presidente do Conselho Diretivo, Senhor Dr. [nome] e a Dra. [nome], a Dra. [nome], a Dra. [nome] e a Dra. [nome], foram celebrados Contratos de Trabalho em Funções Públicas a Termo Resolutivo Incerto, com efeitos, respetivamente, a partir de 05 de julho, de 20 de julho e de 01 de setembro de 2022, ficando as trabalhadoras integradas na carreira e categoria de Técnico Superior, com a remuneração correspondente à 4.ª posição remuneratória da carreira de Técnico Superior e ao nível remuneratório 23 da Tabela Remuneratória Única.
 
 6 de setembro de 2022. - A Diretora do Departamento de Gestão e Administração Geral, Sara Magalhães.
 

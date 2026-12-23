@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -461,6 +463,6 @@ Apresentação ao Júri
 
 3.º classificado, 1.000 (mil) euros;
 
-9 de agosto 2024. - A Presidente do CCISP, Maria José Fernandes.
+9 de agosto 2024. - A Presidente do CCISP, [nome].
 
 318022365

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 464/2004. - Por deliberação do conselho de administração deste Hospital de 18 de Março de 2004:
 
-Maria Paula Pinto Martins Salazar Costa Reis, assessora de saúde, ramo de farmácia, do quadro de pessoal deste Hospital - autorizada a prorrogação do horário acrescido (quarenta e duas horas semanais), por um período de três meses, com início em 1 de Abril de 2004.
+[nome], assessora de saúde, ramo de farmácia, do quadro de pessoal deste Hospital - autorizada a prorrogação do horário acrescido (quarenta e duas horas semanais), por um período de três meses, com início em 1 de Abril de 2004.
 
 23 de Março de 2004. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

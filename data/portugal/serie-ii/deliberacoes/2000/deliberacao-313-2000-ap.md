@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 313/2000 - AP. - Por deliberação do conselho de administração de 16 de Dezembro de 1999:
 
-Maria Rosa Pires Cardante Romão, enfermeira especialista do quadro deste Subgrupo Hospitalar, em regime de horário acrescido de 42 horas semanais - autorizada, a seu pedido, a passagem ao regime de tempo completo de 35 horas semanais, com efeitos a 1 de Janeiro de 2000.
+[nome], enfermeira especialista do quadro deste Subgrupo Hospitalar, em regime de horário acrescido de 42 horas semanais - autorizada, a seu pedido, a passagem ao regime de tempo completo de 35 horas semanais, com efeitos a 1 de Janeiro de 2000.
 
 24 de Janeiro de 2000. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

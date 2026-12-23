@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Retifica o Aviso n.º 9211/2025/2, publicado no Diário da República, 2.ª sér
 
 Por ter sido publicado com inexatidão o Aviso n.º 9211/2025/2, no Diário da República, 2.ª série, n.º 68, de 7 de abril de 2025, relativo à conclusão com sucesso do período experimental de função de duas trabalhadoras, na categoria e carreira de técnico superior, após procedimento concursal - referência DRH/TS/8/2021, cumpre proceder à respetiva retificação.
 
-Onde se lê «Regina Afonso Domingues Carvalho» deve ler-se «Regina Maria Afonso Domingues Carvalho».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 9 de abril de 2025. - O Presidente do Conselho Diretivo, Octávio Félix de Oliveira.
 

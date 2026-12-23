@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,12 +156,12 @@ Entrevista, caso o júri julgue necessário ... 4
 
 9 - O júri terá a seguinte constituição:
 
-Presidente - Doutor João Baptista da Costa Carvalho, professor associado da Universidade do Minho.
+Presidente - Doutor [nome], professor associado da Universidade do Minho.
 
 Vogais:
 
-Doutor António Manuel Ferreira Martins, professor auxiliar da Universidade de Coimbra.
+Doutor [nome], professor auxiliar da Universidade de Coimbra.
 
-Mestre Maria da Graça F. Bento Madureira, professora-adjunta do Instituto Politécnico de Bragança.
+Mestre [nome], professora-adjunta do Instituto Politécnico de Bragança.
 
 28 de Agosto de 2000. - O Presidente, Dionísio Afonso Gonçalves.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,25 +88,25 @@ Deliberação n.º 363/2005 - AP. - Por deliberação do conselho de administra�
 
 Sede da Sub-Região de Saúde de Bragança:
 
-Elisabete de Lurdes Baptista Tomé, auxiliar de apoio e vigilância - início em 9 de Agosto de 2004.
+[nome], auxiliar de apoio e vigilância - início em 9 de Agosto de 2004.
 
 Centro de Saúde de Bragança:
 
-Luís Ferreira do Nascimento, motorista - início em 1 de Junho de 2004.
+[nome], motorista - início em 1 de Junho de 2004.
 
 Centro de Saúde de Macedo de Cavaleiros:
 
-Carlos Alberto Martins Castro, motorista - início em 21 de Junho de 2004.
+[nome], motorista - início em 21 de Junho de 2004.
 
-Ana Maria Barroso, auxiliar de apoio e vigilância - início em 12 de Julho de 2004.
+[nome], auxiliar de apoio e vigilância - início em 12 de Julho de 2004.
 
 Centro de Saúde de Torre de Moncorvo:
 
-José Joaquim Meireles Barroso, auxiliar de apoio e vigilância - início em 19 de Julho de 2004.
+[nome], auxiliar de apoio e vigilância - início em 19 de Julho de 2004.
 
 Centro de Saúde de Carrazeda de Ansiães:
 
-Maria Dolorosa Ribeiro Araújo, auxiliar de apoio e vigilância - início em 5 de Julho de 2004.
+[nome], auxiliar de apoio e vigilância - início em 5 de Julho de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

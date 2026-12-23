@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 62/2005. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 23 de Dezembro de 2004:
 
-Rui Miguel Veríssimo de Oliveira, a exercer funções como enfermeiro, em regime de contrato individual de trabalho por tempo indeterminado no Hospital de São Teotónio, S. A. - autorizada a acumulação de funções como docente, a tempo parcial, na Escola Superior de Enfermagem de Viseu, nos meses de Janeiro e Fevereiro de 2005. (Isento de visto do Tribunal de Contas.)
+[nome], a exercer funções como enfermeiro, em regime de contrato individual de trabalho por tempo indeterminado no Hospital de São Teotónio, S. A. - autorizada a acumulação de funções como docente, a tempo parcial, na Escola Superior de Enfermagem de Viseu, nos meses de Janeiro e Fevereiro de 2005. (Isento de visto do Tribunal de Contas.)
 
 4 de Janeiro de 2005. - O Administrador da Área de Recursos Humanos, Luís Botelho.

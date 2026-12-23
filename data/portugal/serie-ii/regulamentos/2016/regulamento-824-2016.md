@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -204,7 +206,7 @@ c) 2 Fotografias tipo passe;
 
 d) Diploma ou certificado previsto no artigo 4, com expressa menção da classificação final obtida, da indicação da escala da classificação adotada, bem como da autoridade que confere ao estudante o direito de se poder candidatar e ingressar no ensino superior no país em que lhe foi conferido;
 
-e) Ficha ENES, no caso de serem titulares do ensino secundário português.
+e) [nome], no caso de serem titulares do ensino secundário português.
 
 ###### Artigo 9.º — Seriação dos candidatos
 

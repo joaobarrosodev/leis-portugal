@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -856,7 +858,7 @@ Nota. - Acrescem, como reembolso, as despesas de publicidade do cancelamento do 
 
 1.6.3.3 - Em acetato ... 1,50
 
-1.6.4 - De originais fotográficos do Arquivo Américo Ribeiro - por cada fotografia em formato postal.
+1.6.4 - De originais fotográficos do Arquivo [nome] - por cada fotografia em formato postal.
 
 1.6.5 - De documentos sonoros - por cada unidade de suporte utilizado para gravação:
 
@@ -2262,7 +2264,7 @@ Nota. - Devido às actividades da Escola Municipal de Natação (EMN), os perío
 
 ### CAPÍTULO XX — Pavilhões gimnodesportivos
 
-20.1 - Pavilhão Escolar/Municipal João dos Santos por hora ou fracção:
+20.1 - Pavilhão Escolar/Municipal [nome] por hora ou fracção:
 
 20.1.1 - Ensaios/montagens/desmontagens:
 
@@ -2722,7 +2724,7 @@ Gratuito
 
 Nota. - Quando as actividades se realizem fora do horário de abertura ao público, acrescem custos de limpeza, manutenção e vigilância.
 
-24.3 - Cedência do Fórum Municipal Luísa Todi:
+24.3 - Cedência do Fórum Municipal [nome]:
 
 24.3.1 - Ensaios/montagens/desmontagens:
 
@@ -2788,7 +2790,7 @@ Nota. - Quando as actividades se realizem fora do horário de abertura ao públi
 
 24.3.2.3.4 - Entidades privadas fora do concelho ... 100,80
 
-24.4 - Cinema Charlot - Auditório Municipal:
+24.4 - [nome] - Auditório Municipal:
 
 24.4.1 - Ensaios/montagens/desmontagens:
 
@@ -2854,7 +2856,7 @@ Nota. - Quando as actividades se realizem fora do horário de abertura ao públi
 
 24.4.2.3.4 - Entidades privadas fora do concelho ... 33,60
 
-24.5 - Entradas em museus municipais - Galeria de Pintura Quinhentista, Casa do Corpo Santo, Casa de Bocage, Museu Sebastião da Gama e Museu do Trabalho ... 1
+24.5 - Entradas em museus municipais - Galeria de Pintura Quinhentista, Casa do Corpo Santo, Casa de Bocage, Museu [nome] do Trabalho ... 1
 
 ### CAPÍTULO XXV — Urbanismo e edificação
 
@@ -3162,7 +3164,7 @@ Nota. - Todas as disposições indicadas sem menção de diploma legal a que per
 
 Sempre que se verifiquem danos em bens do património municipal, é devido, pelo lesante, o valor despendido pela Câmara Municipal em materiais, mão-de-obra, deslocações e outros, acrescido de 20%, montante este que será arredondado, por excesso, para a segunda casa decimal.
 
-(nota a) Acresce IVA de 21%.
+(nota a) [nome] de 21%.
 
 (nota b) Não inclui animais susceptíveis de abate para consumo. Acumula com a taxa de vistorias higio-sanitárias do recinto.
 

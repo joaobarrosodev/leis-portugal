@@ -4,7 +4,7 @@ id: pt:dre:3228650:por
 title: Despacho (extracto) n.º 26818/2008
 short_title: null
 summary: Nomeação para o cargo de chefe de Planeamento, Orçamento e Conta da Direcção de Serviços de Planeamento, Orçamento
-  e Conta, da técnica superior de 1.ª classe Paula Pedro Loureiro
+  e Conta, da técnica superior de 1.ª classe [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Despacho (extracto) n.º 26818/2008
 
-Paula Pedro Loureiro - Técnica Superior de 1.ª Classe do Quadro I do Ministério dos Negócios Estrangeiros - pessoal técnico superior.
+[nome] - Técnica Superior de 1.ª Classe do Quadro I do Ministério dos Negócios Estrangeiros - pessoal técnico superior.
 
 Despacho do Secretário-Geral de 23 de Setembro de 2008, determinando a sua nomeação, em regime de substituição, para o cargo de Chefe de Planeamento, Orçamento e Conta da Direcção de Serviços de Planeamento, Orçamento e Conta do Departamento Geral de Administração da Secretaria-Geral do Ministério dos Negócios Estrangeiros, com efeitos a partir de 8 de Setembro de 2008.
 

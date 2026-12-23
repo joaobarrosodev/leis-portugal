@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -8528,7 +8530,7 @@ d) Velar pelo cumprimento das disposições legais relativamente à implementaç
 
 ###### Artigo G-3/2.º — Localização e lotação
 
-1 - O Parque de Campismo e Caravanismo localiza-se na Av. Dr. Viriato Amaral Nunes (E.N.101 Braga - Guimarães) ao km 1 na freguesia de S. José de S. Lázaro.
+1 - O Parque de Campismo e Caravanismo localiza-se na Av. Dr. Viriato Amaral Nunes (E.N.101 Braga - Guimarães) ao km 1 na freguesia de [nome].
 
 2 - O Parque de Campismo tem a área de 12,291m2 e lotação para 200 campistas.
 
@@ -12036,7 +12038,7 @@ Limite definido pela E.N.101, Avenida Miguel Torga e Rua da Igreja
 
 Gualtar
 
-Limite definido pela Avenida General Carrilho da Silva Pinto, Avenida de S. Bento, Travessa de S. Bento e Rua da Lage
+Limite definido pela Avenida General Carrilho da Silva Pinto, Avenida de S. Bento, [nome]
 
 Entre a E.N.309 e a E.N.101 o limite é definido pelo caminho de ligação dos lugares de Ventoso e Bairro Novo
 
@@ -12044,15 +12046,15 @@ E.N.309 - Sameiro
 
 Até ao entroncamento com o C.M.1330 no Lugar do Espírito Santo em Nogueira
 
-E.N.103-3 - Bom Jesus
+E.N.103-3 - [nome]
 
-Até ao Pórtico do Bom Jesus
+Até ao Pórtico do [nome]
 
 Entre a E.N.309 e a E.N.103 - o limite é definido pela E. M.588
 
 É integrada na área de taxímetro a freguesia de Fraião até ao Largo da Boavista
 
-Entre o Pórtico do Bom Jesus e a E.N.103 o limite é definido pela E.N.103-3
+Entre o Pórtico do [nome] e a E.N.103 o limite é definido pela E.N.103-3
 
 C.M.1289-1 Rua Quinta da Armada - S. Vítor
 
@@ -12138,7 +12140,7 @@ Justificação económico-financeira da Tabela de Taxas do Município de Braga
 
 2.3.10 - Arquivo
 
-2.3.11 - Fonte do Ídolo e Quinta Pedagógica
+2.3.11 - Fonte do [nome]
 
 2.3.12 - Parque do Silo-auto
 
@@ -12230,7 +12232,7 @@ Motorista
 
 Gabinete de Apoio a Presidência
 
-Vice-presidente Dr. Nuno Alpoim
+Vice-presidente Dr. [nome]
 
 Gabinete Vice-presidente
 
@@ -12238,25 +12240,25 @@ Motorista
 
 Vereadores:
 
-Dra. Ana Paula
+Dra. [nome]
 
 Gabinete Vereador
 
 Motorista
 
-Carlos Malainho
+[nome]
 
 Gabinete Vereador
 
 Motorista
 
-Dra. Ilda Carneiro
+Dra. [nome]
 
 Gabinete Vereador
 
 Motorista
 
-Dra. Palmira Costa
+Dra. [nome]
 
 Gabinete Vereador
 
@@ -12360,7 +12362,7 @@ Centro Recreativo e Educacional
 
 Jardim de Infância
 
-Professora Inglês
+Professora [nome]
 
 Professora Educação Física
 
@@ -12698,7 +12700,7 @@ Nesta secção expomos a metodologia de imputação de custos que seguiu a linha
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/10/206000000/3178031962.pdf)
 
-2.3.11 - Fonte do Ídolo e Quinta Pedagógica
+2.3.11 - Fonte do [nome]
 
 Nos quadros de seguida apresentados são apresentados os custos de contrapartida, do serviço, que constituem uma parte do custo total das taxas. O método de apuramento dos referidos custos foi obtido através da multiplicação do custo minuto do serviço por 60 minutos e, posteriormente, dividido pelo número médio de entradas.
 

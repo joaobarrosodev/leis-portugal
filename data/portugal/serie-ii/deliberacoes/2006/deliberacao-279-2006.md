@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 279/2006. - Por deliberação do conselho de administração deste Centro Hospitalar de 1 de Fevereiro de 2006:
 
-Ana Catarina Cunha Gonçalves e Sandra Cristina do Lago Rodrigues - nomeadas na categoria de técnico de 1.ª classe da carreira de técnico de diagnóstico e terapêutica, ficando exoneradas da anterior categoria na data de aceitação da presente nomeação.
+[nome] - nomeadas na categoria de técnico de 1.ª classe da carreira de técnico de diagnóstico e terapêutica, ficando exoneradas da anterior categoria na data de aceitação da presente nomeação.
 
 14 de Fevereiro de 2006. - O Director da Gestão de Recursos Humanos, Amadeu Martins M. Antas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Nomeados definitivamente, precedendo concurso, na categoria de Assistentes Admin
 
 Pessoal pertencente ao quadro de pessoal do Hospital:
 
-Rosa Maria Patrão Branquinho Oliveira. escalão 1 índice 269.
+[nome]. escalão 1 índice 269.
 
-António José Silva Figueiredo, escalão 1, índice 269.
+[nome], escalão 1, índice 269.
 
-Maria Celeste Ramos Mendes. escalão 1, índice 269.
+[nome]. escalão 1, índice 269.
 
-Maria José Marques Brísido Cardoso, escalão 1, índice 269.
+[nome], escalão 1, índice 269.
 
-Isabel Maria Martins Abrantes, escalão 1, índice 269.
+[nome], escalão 1, índice 269.
 
-Maria Fátima Lavrador Alves, escalão 1, índice 269.
+[nome], escalão 1, índice 269.
 
 Os mesmos consideram-se exonerados da anterior categoria à data da aceitação do novo lugar.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:73115688:por
 title: Acordo Coletivo de Trabalho n.º 48/2016
 short_title: null
-summary: Acordo coletivo de empregador público celebrado entre a Junta de Freguesia de Fernão Ferro e o STAL
+summary: Acordo coletivo de empregador público celebrado entre a Junta de Freguesia de [nome] e o STAL
 jurisdiction: portugal
 territory: null
 document_type: acordo-coletivo-trabalho
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Acordo coletivo de trabalho n.º 48/2016
 
-Acordo Coletivo de Empregador Público entre a Junta de Freguesia de Fernão Ferro e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
+Acordo Coletivo de Empregador Público entre a Junta de Freguesia de [nome] e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -104,7 +106,7 @@ Cláusula 1.ª
 
 Âmbito de aplicação
 
-1 - O presente acordo coletivo de entidade empregadora pública, adiante designado por ACEEP, obriga por um lado, a Junta de Freguesia de Fernão Ferro, adiante designado por Entidade Empregadora Pública (EEP) e por outro, a totalidade dos trabalhadores da EEP filiados no STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, no momento do início do processo negocial, bem como os que se venham a filiar neste sindicato durante o período de vigência do presente ACEEP.
+1 - O presente acordo coletivo de entidade empregadora pública, adiante designado por ACEEP, obriga por um lado, a Junta de Freguesia de [nome], adiante designado por Entidade Empregadora Pública (EEP) e por outro, a totalidade dos trabalhadores da EEP filiados no STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, no momento do início do processo negocial, bem como os que se venham a filiar neste sindicato durante o período de vigência do presente ACEEP.
 
 2 - O presente ACEEP é celebrado ao abrigo do disposto no artigo 343.º n.º 2 do Regime do Contrato de Trabalho em Funções Públicas, adiante designado por RCTFP, aplica-se no âmbito territorial abrangido pela EEP, constituindo um todo orgânico e vinculando, reciprocamente, as partes outorgantes ao seu cumprimento integral.
 
@@ -310,19 +312,19 @@ Resolução de Conflitos Coletivos
 
 2 - As partes comprometem-se a usar de boa-fé na condução e participação nas diligências de resolução de conflitos coletivos, designando com prontidão os representantes e comparecendo em todas as reuniões que para o efeito forem marcadas.
 
-Fernão Ferro, 19 de fevereiro de 2014.
+[nome], 19 de fevereiro de 2014.
 
 Pelo Empregador Público:
 
-Pela Junta de Freguesia de Fernão Ferro:
+Pela Junta de Freguesia de [nome]:
 
-Presidente da Junta de Freguesia Carlos Manuel Silvestre dos Reis.
+Presidente da Junta de Freguesia [nome].
 
 Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Francisco Manuel Soares Cordeiro Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22/01/2014, e Vítor Manuel Baião da Silva Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22/01/2014.
+[nome] da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22/01/2014, e [nome] da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22/01/2014.
 
 Depositado em 9 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 397/2015, a fl. 88 do livro n.º 1.
 

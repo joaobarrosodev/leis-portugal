@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,29 +121,28 @@ relationships:
   date: '2009-02-04'
 - type: amended_by
   target: pt:dre:2267887:por
-  label: "Exonera Isabel Oneto e Paulo Oliveira Fonseca dos cargos de governador civil do Porto e de Santarém, respectivamente,\
-    \ pela RES.13-A/2009.09.06.2009.PCM, DR.IIS [111-Supl] de 09.06.2009\0\0"
+  label: "Exonera [nome] dos cargos de governador civil do Porto e de Santarém, respectivamente, pela RES.13-A/2009.09.06.2009.PCM,\
+    \ DR.IIS [111-Supl] de 09.06.2009\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/13-a-2009-2267887
   date: '2009-06-09'
 - type: amended_by
   target: pt:dre:1503903:por
-  label: "Exonerado o governador civil de Aveiro, Carlos Filipe Neto Brandão, nomeado pela presente resolução, pela RES.16/2009.25.08.2009.PCM,\
+  label: "Exonerado o governador civil de Aveiro, [nome], nomeado pela presente resolução, pela RES.16/2009.25.08.2009.PCM,\
     \ DR.IIS [164] de 25.08.2009\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/16-2009-1503903
   date: '2009-08-25'
 - type: amended_by
   target: pt:dre:1663849:por
-  label: "Exonerado Jorge Manuel Nogueira Gomes do cargo do Governador Civil de Bragança, para o qual foi nomeado pela presente\
-    \ resolução, pela RES.17/2009.27.08.2009.PCM, DR.IIS [166] de 27.08.2009\0\0"
+  label: "Exonerado [nome] do cargo do Governador Civil de Bragança, para o qual foi nomeado pela presente resolução, pela\
+    \ RES.17/2009.27.08.2009.PCM, DR.IIS [166] de 27.08.2009\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/17-2009-1663849
   date: '2009-08-27'
 - type: amended_by
   target: pt:dre:2003990:por
-  label: "Exonerado o Major-general Manuel Soares Monge do cargo de governador civil de Beja, licenciado Henrique José Lopes\
-    \ Fernandes, do cargo de governador civil de Coimbra, licenciada Maria do Carmo Pires Almeida Borges do cargo de governador\
-    \ civil da Guarda, licenciado Jaime da Conceição Cordas Estorninho, do cargo de governador civil de Portalegre e o licenciado\
-    \ José Joaquim Pita Guerreiro, do cargo de governador civil de Viana do Castelo, nomeados pela presente resolução, pela\
-    \ RES.24/2009.26.11.2009.PCM, DR.IIS [230] de 26.11.2009\0\0"
+  label: "Exonerado o Major-general [nome] do cargo de governador civil de Beja, licenciado [nome], do cargo de governador\
+    \ civil de Coimbra, licenciada [nome] do cargo de governador civil da Guarda, licenciado [nome], do cargo de governador\
+    \ civil de Portalegre e o licenciado [nome], do cargo de governador civil de Viana do Castelo, nomeados pela presente\
+    \ resolução, pela RES.24/2009.26.11.2009.PCM, DR.IIS [230] de 26.11.2009\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/24-2009-2003990
   date: '2009-11-26'
 - type: cites
@@ -168,79 +169,79 @@ Resolução n.º 7-A/2005 (2.ª série). - Nos termos das alíneas d) e e) do ar
 
 1 - Sob proposta do Ministro de Estado e da Administração Interna, nos termos do n.º 1 do artigo 3.º do [Decreto-Lei n.º 252/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-1992-584790), de 19 de Novembro, exonerar dos cargos de:
 
-Governador civil de Aveiro José Manuel Milheiro de Pinho Leão;
+Governador civil de Aveiro [nome];
 
-Governador civil de Beja João Paulo Assunção Ramoa;
+Governador civil de Beja [nome];
 
-Governador civil de Braga José António Araújo;
+Governador civil de Braga [nome];
 
-Governador civil de Bragança José Manuel Salgado Ruano;
+Governador civil de Bragança [nome];
 
-Governadora civil de Castelo Branco Maria Manuel Carmona de Figueiredo Nogueira Rodrigues da Costa;
+Governadora civil de Castelo Branco [nome];
 
-Governador civil de Coimbra Fernando dos Santos Antunes;
+Governador civil de Coimbra [nome];
 
-Governador civil de Évora Luís António Damásio Capoula;
+Governador civil de Évora [nome];
 
-Governador civil de Faro José Valentim Rosado;
+Governador civil de Faro [nome];
 
-Governador civil da Guarda Joaquim Cândido Ferreira de Lacerda;
+Governador civil da Guarda [nome];
 
-Governador civil de Leiria José António Leitão da Silva;
+Governador civil de Leiria [nome];
 
-Governador civil Lisboa José Lino Fonseca Ramos;
+Governador civil Lisboa [nome];
 
-Governador civil Portalegre Cristóvão da Conceição Ventura Crespo;
+Governador civil Portalegre [nome];
 
-Governador civil do Porto Manuel Maria Moreira;
+Governador civil do Porto [nome];
 
-Governador civil de Santarém Mário da Silva Coutinho Albuquerque;
+Governador civil de Santarém [nome];
 
-Governadora civil de Setúbal Maria das Mercês Gomes Borges da Silva Soares;
+Governadora civil de Setúbal [nome];
 
-Governador civil de Viana do Castelo António de Carvalho Martins;
+Governador civil de Viana do Castelo [nome];
 
-Governador civil de Vila Real Elói Franclim Fernandes Ribeiro;
+Governador civil de Vila Real [nome];
 
-Governador civil de Viseu João Carlos Azevedo Maia.
+Governador civil de Viseu [nome].
 
 2 - Nos termos das mesmas disposições, e sob proposta do Ministro de Estado e da Administração Interna, nomear para os cargos de:
 
-Governador civil de Aveiro Carlos Filipe de Andrade Neto Brandão;
+Governador civil de Aveiro [nome];
 
-Governador civil de Beja Manuel Soares Monge;
+Governador civil de Beja [nome];
 
-Governador civil de Braga Fernando Ribeiro Moniz;
+Governador civil de Braga [nome];
 
-Governador civil de Bragança Jorge Manuel Nogueiro Gomes;
+Governador civil de Bragança [nome];
 
-Governadora civil de Castelo Branco Maria Alzira de Lima Rodrigues Serrasqueiro;
+Governadora civil de Castelo Branco [nome];
 
-Governador civil de Coimbra Henrique José Lopes Fernandes;
+Governador civil de Coimbra [nome];
 
-Governador civil de Évora Henrique António de Oliveira Troncho;
+Governador civil de Évora [nome];
 
-Governador civil de Faro António Francisco Ventura Pina;
+Governador civil de Faro [nome];
 
-Governadora civil da Guarda Maria do Carmo Pires Almeida Borges;
+Governadora civil da Guarda [nome];
 
-Governador civil de Leiria José Miguel Abreu de Figueiredo Medeiros;
+Governador civil de Leiria [nome];
 
-Governadora civil de Lisboa Maria Adelaide Torradinhas Rocha;
+Governadora civil de Lisboa [nome];
 
-Governador civil de Portalegre Jaime da Conceição Cordas Estorninho;
+Governador civil de Portalegre [nome];
 
-Governadora civil do Porto Maria Isabel Solnado Porto Oneto;
+Governadora civil do Porto [nome];
 
-Governador civil de Santarém Paulo Alexandre Homem de Oliveira Fonseca;
+Governador civil de Santarém [nome];
 
-Governadora civil de Setúbal Maria Teresa Mourão de Almeida;
+Governadora civil de Setúbal [nome];
 
-Governador civil de Viana do Castelo José Joaquim Pita Guerreiro;
+Governador civil de Viana do Castelo [nome];
 
-Governador civil de Vila Real António Alves Martinho;
+Governador civil de Vila Real [nome];
 
-Governador civil de Viseu Acácio Santos da Fonseca Pinto.
+Governador civil de Viseu [nome].
 
 3 - A presente resolução produz efeitos a partir de 5 de Abril de 2005.
 

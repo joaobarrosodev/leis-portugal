@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2048/2000 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 6 de Setembro de 2000 e com a anuência das instituições envolvidas:
 
-Autorizado o regime de requisição, pelo período de um ano, à assistente da carreira técnica de saúde, área de nutrição do quadro de pessoal do Centro Hospitalar das Caldas da Rainha, Maria Manuela Cardoso Barradas Nona, para o exercício daquelas funções na Maternidade do Dr. Alfredo da Costa, nos termos do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com produção de efeitos a partir de 15 de Novembro de 2000.
+Autorizado o regime de requisição, pelo período de um ano, à assistente da carreira técnica de saúde, área de nutrição do quadro de pessoal do Centro Hospitalar das Caldas da Rainha, [nome], para o exercício daquelas funções na Maternidade do Dr. Alfredo da Costa, nos termos do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com produção de efeitos a partir de 15 de Novembro de 2000.
 
 6 de Novembro de 2000. - O Administrador-Delegado, Leonel Rodrigues.

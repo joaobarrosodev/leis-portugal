@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1268,7 +1270,7 @@ iv) Plano Rodoviário Nacional (PRN), aprovado pelo [Decreto-Lei n.º 222/98](ht
 
 v) Plano Nacional da Água (PNA), aprovado pelo [Decreto-Lei n.º 76/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2016-75701996), de 9 de novembro;
 
-vi) Plano de Gestão da Região Hidrográfica do Sado e Mira (PGRHSM), aprovado pela [Resolução do Conselho de Ministros n.º 52/2016](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/52-2016-75367887), de 20 de setembro, retificado através da [Declaração de Retificação n.º 22-B/2016](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/22-b-2016-75774110), de 18 de novembro;
+vi) Plano de Gestão da Região Hidrográfica do [nome] (PGRHSM), aprovado pela [Resolução do Conselho de Ministros n.º 52/2016](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/52-2016-75367887), de 20 de setembro, retificado através da [Declaração de Retificação n.º 22-B/2016](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/22-b-2016-75774110), de 18 de novembro;
 
 vii) Plano Regional de Ordenamento Florestal do Alentejo Litoral (PROFAL), aprovado pelo [Decreto Regulamentar n.º 39/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/39-2007-520217), de 5 de abril;
 
@@ -1292,7 +1294,7 @@ iv) Plano de Urbanização de Santa Margarida da Serra, aprovado pela Assembleia
 
 v) Plano de Urbanização de Azinheira dos Barros, aprovado pela Assembleia Municipal de Grândola, na sua 5.ª sessão ordinária realizada no dia 21 de dezembro de 2012, publicada através do [Aviso n.º 2125/2013](https://diariodarepublica.pt/dr/detalhe/aviso/2125-2013-2705127), no Diário da República, 2.ª série, n.º 29, de 11 de fevereiro, objeto de correção material publicada através da [Declaração n.º 213/2013](https://diariodarepublica.pt/dr/detalhe/declaracao/213-2013-2178434), no Diário da República, 2.ª série, n.º 198, de 14 de outubro;
 
-vi) Plano de Urbanização do Carvalhal e Lagoas Travessa e Formosa, aprovado pela Assembleia Municipal de Grândola, na sua 3.ª sessão ordinária realizada no dia 17 de junho de 2011, publicado através do [Aviso n.º 8131/2012](https://diariodarepublica.pt/dr/detalhe/aviso/8131-2012-3338670), no Diário da República, 2.ª série, n.º 114, de 14 de junho, retificado através do [Aviso n.º 2041/2013](https://diariodarepublica.pt/dr/detalhe/aviso/2041-2013-2914821), publicado no Diário da República, 2.ª série, n.º 28, de 8 de fevereiro;
+vi) Plano de Urbanização do [nome], aprovado pela Assembleia Municipal de Grândola, na sua 3.ª sessão ordinária realizada no dia 17 de junho de 2011, publicado através do [Aviso n.º 8131/2012](https://diariodarepublica.pt/dr/detalhe/aviso/8131-2012-3338670), no Diário da República, 2.ª série, n.º 114, de 14 de junho, retificado através do [Aviso n.º 2041/2013](https://diariodarepublica.pt/dr/detalhe/aviso/2041-2013-2914821), publicado no Diário da República, 2.ª série, n.º 28, de 8 de fevereiro;
 
 vii) Plano de Urbanização de Melides, aprovado pela Assembleia Municipal de Grândola em sessão ordinária realizada em 25 de fevereiro de 2012, publicado através do [Aviso n.º 7270/2013](https://diariodarepublica.pt/dr/detalhe/aviso/7270-2013-2523877), no Diário da República, 2.ª série, n.º 106, de 3 de junho;
 
@@ -1308,7 +1310,7 @@ xii) Plano de Pormenor da Área de Reserva de Atividades Económicas (ARAE) do C
 
 xiii) Plano de Pormenor da Aldeia da Justa, aprovado pela [Deliberação n.º 952/2008](https://diariodarepublica.pt/dr/detalhe/deliberacao/952-2008-1142194), publicada no Diário da República, 2.ª série, n.º 64, de 1 de abril;
 
-xiv) Plano de Pormenor do NDT do Carvalhal (anterior ADT3 - Herdade da Comporta), aprovado pela [Deliberação n.º 1537/2008](https://diariodarepublica.pt/dr/detalhe/deliberacao/1537-2008-2382287), publicada no Diário da República, 2.ª série, n.º 105, de 2 de junho, alterado por deliberação Assembleia Municipal de Grândola, na sua 5.ª sessão ordinária realizada no dia 20 de setembro de 2013, publicado através do [Aviso n.º 12658/2013](https://diariodarepublica.pt/dr/detalhe/aviso/12658-2013-3038891), no Diário da República, 2.ª série, n.º 199, de 15 de outubro;
+xiv) Plano de Pormenor do NDT [nome] (anterior ADT3 - Herdade da Comporta), aprovado pela [Deliberação n.º 1537/2008](https://diariodarepublica.pt/dr/detalhe/deliberacao/1537-2008-2382287), publicada no Diário da República, 2.ª série, n.º 105, de 2 de junho, alterado por deliberação Assembleia Municipal de Grândola, na sua 5.ª sessão ordinária realizada no dia 20 de setembro de 2013, publicado através do [Aviso n.º 12658/2013](https://diariodarepublica.pt/dr/detalhe/aviso/12658-2013-3038891), no Diário da República, 2.ª série, n.º 199, de 15 de outubro;
 
 xv) Plano de Pormenor da UNOP 4 - Troia, aprovado pela Assembleia Municipal de Grândola, na sua 2.ª sessão ordinária realizada no dia 30 de abril de 2011, publicado através do [Aviso n.º 9618/2012](https://diariodarepublica.pt/dr/detalhe/aviso/9618-2012-2784140), Diário da República, 2.ª série, n.º 135, de 13 de julho, alterado pela [Declaração n.º 112/2016](https://diariodarepublica.pt/dr/detalhe/declaracao/112-2016-75126696), publicada no Diário da República, 2.ª série, n.º 153, de 10 de agosto;
 
@@ -2800,7 +2802,7 @@ h) A área mínima de estacionamento é um lugar/cinco campistas e um lugar/duas
 
 3 - Admitem-se obras de ampliação de ETI existentes, desde que observem as condições gerais, assim como as definidas nos artigos 48.º, 48.º-B e 49.º e limitadas a um aumento não superior a 20 % da capacidade aprovada.
 
-4 - Os ETI existentes que já tenham atingido a área de construção máxima prevista no artigo 48.º-B, podem realizar obras de ampliação para qualificação do empreendimento, desde que cumpram as seguintes condições cumulativas:
+4 - [nome] existentes que já tenham atingido a área de construção máxima prevista no artigo 48.º-B, podem realizar obras de ampliação para qualificação do empreendimento, desde que cumpram as seguintes condições cumulativas:
 
 a) Não se destinem a novas unidades de alojamento;
 
@@ -2808,13 +2810,13 @@ b) Estejam limitadas a um aumento de 10 % ou de 15 % da área de construção ap
 
 c) Não ultrapassem o índice de utilização do solo aplicável à data da aprovação do ETI existente.
 
-5 - Os ETI existentes podem ser objeto de obras de alteração desde que cumpram as condições gerais e não originem ou agravem as desconformidades com o disposto nos artigos 48.º, 48.º-B e 49.º, não sendo considerado agravamento da desconformidade a implantação cujo afastamento não seja menor ao já aprovado para o respetivo empreendimento.
+5 - [nome] existentes podem ser objeto de obras de alteração desde que cumpram as condições gerais e não originem ou agravem as desconformidades com o disposto nos artigos 48.º, 48.º-B e 49.º, não sendo considerado agravamento da desconformidade a implantação cujo afastamento não seja menor ao já aprovado para o respetivo empreendimento.
 
 ###### Artigo 48.º-B — ETI fora da zona de elevada pressão turística
 
 1 - Na área territorial não inserida na ZEPT, o desenvolvimento de ETI obedece às seguintes condições e parâmetros de edificabilidade:
 
-a) Os ETI podem ocorrer sob a forma de:
+a) [nome] podem ocorrer sob a forma de:
 
 i) TER na modalidade de hotel rural, casas de campo e agroturismo;
 
@@ -2882,9 +2884,9 @@ viii) A área mínima de estacionamento é um lugar/cinco campistas e um lugar/d
 
 2 - Admitem-se obras de ampliação de ETI existentes desde que observem as condições gerais e as condições e parâmetros definidos no número anterior.
 
-3 - Os ETI existentes que já tenham atingido a área de construção máxima prevista no n.º 1 podem realizar obras de ampliação para qualificação do empreendimento, desde que não se destinem a novas unidades de alojamento, sejam limitadas a um aumento de 20 % da área de construção aprovada ao abrigo do direito anterior e não ultrapassem o índice de utilização do solo previsto à data dessa aprovação.
+3 - [nome] existentes que já tenham atingido a área de construção máxima prevista no n.º 1 podem realizar obras de ampliação para qualificação do empreendimento, desde que não se destinem a novas unidades de alojamento, sejam limitadas a um aumento de 20 % da área de construção aprovada ao abrigo do direito anterior e não ultrapassem o índice de utilização do solo previsto à data dessa aprovação.
 
-4 - Os ETI existentes podem ser objeto de obras de alteração, desde que cumpram as condições gerais e não originem ou agravem as desconformidades com o disposto nos artigos 48.º e 49.º, não sendo considerado agravamento da desconformidade a implantação cujo afastamento não seja menor ao já aprovado para o respetivo empreendimento.
+4 - [nome] existentes podem ser objeto de obras de alteração, desde que cumpram as condições gerais e não originem ou agravem as desconformidades com o disposto nos artigos 48.º e 49.º, não sendo considerado agravamento da desconformidade a implantação cujo afastamento não seja menor ao já aprovado para o respetivo empreendimento.
 
 ###### Artigo 49.º — Parâmetros de qualidade e sustentabilidade ambiental, económica e social
 
@@ -3542,7 +3544,7 @@ f) A altura máxima da edificação é 6 m;
 
 ###### Artigo 76.º — Identificação, objetivos e usos
 
-1 - As duas AED delimitadas na Planta de Ordenamento - Classificação e Qualificação do solo, AED da Caveira e AED das Milharadas, correspondem a áreas edificadas e parcialmente infraestruturadas, anteriores à aprovação do PROT Alentejo, constituindo-se como áreas de consolidação em termos de ocupação edificada.
+1 - As duas AED delimitadas na Planta de Ordenamento - Classificação e Qualificação do solo, [nome], correspondem a áreas edificadas e parcialmente infraestruturadas, anteriores à aprovação do PROT Alentejo, constituindo-se como áreas de consolidação em termos de ocupação edificada.
 
 2 - Constituem objetivos de ordenamento e gestão desta categoria de espaço, os seguintes:
 
@@ -3678,7 +3680,7 @@ Os espaços de equipamentos, identificados na Planta de Ordenamento - classifica
 
 1 - Os espaços turísticos identificados na Planta de Ordenamento - classificação qualificação do solo, correspondem:
 
-a) Às áreas de intervenção do Plano de Pormenor da UNOP 1 - Troia, do Plano de Pormenor da UNOP 2 - Troia, do Plano de Pormenor da UNOP - 5, do Plano de Pormenor do NDT do Carvalhal (anterior ADT3 - Herdade da Comporta) e do Plano de Pormenor da Área de Desenvolvimento Turístico das Fontainhas (UNOR IV) obedecendo a ocupação, transformação e utilização do solo ao que se encontra definido nestes Planos;
+a) Às áreas de intervenção do Plano de Pormenor da UNOP 1 - Troia, do Plano de Pormenor da UNOP 2 - Troia, do Plano de Pormenor da UNOP - 5, do Plano de Pormenor do NDT [nome] (anterior ADT3 - Herdade da Comporta) e do Plano de Pormenor da Área de Desenvolvimento Turístico das Fontainhas (UNOR IV) obedecendo a ocupação, transformação e utilização do solo ao que se encontra definido nestes Planos;
 
 b) À UNOP 6 - Loteamento Soltróia, delimitada no Plano de Urbanização de Troia, obedecendo a ocupação, transformação e utilização do solo ao que se encontra definido no respetivo alvará de loteamento urbano (n.º 6/90) até à entrada em vigor do plano de pormenor em elaboração para esta UNOP, sem prejuízo do previsto no n.º 2.
 
@@ -3962,7 +3964,7 @@ b) UOPG das Sesmarias, Jogo da Bola e Barreirinhas;
 
 c) Na orla costeira, as UOPG constituem unidades do território com afinidades de ocupação e uso do solo e demarcam espaços de intervenção cuja regulamentação deve ser completada por instrumentos de planeamento com um maior grau de detalhe - planos de pormenor, requerendo medidas de gestão integradas e são as seguintes:
 
-i) UOPG Carvalhal-Lagoa Formosa;
+i) [nome];
 
 ii) UOPG Galé-Fontainhas;
 
@@ -4040,9 +4042,9 @@ vii) Altura máxima da fachada: 6,5 m;
 
 viii) Não são permitidas caves.
 
-4 - A UOPG Carvalhal-Lagoa Formosa, corresponde à área entre a praia do Carvalhal e a praia do Pego, destinada à definição de atividades compatíveis com a preservação do ambiente, em especial com a recuperação do sistema dunar, e tem os seguintes objetivos específicos:
+4 - A [nome], corresponde à área entre a praia do Carvalhal e a praia do Pego, destinada à definição de atividades compatíveis com a preservação do ambiente, em especial com a recuperação do sistema dunar, e tem os seguintes objetivos específicos:
 
-a) Confinar as ocupações de segunda residência às áreas previstas no Plano de Urbanização do Carvalhal e Lagoas Travessa e Formosa para expansão dos aglomerados;
+a) Confinar as ocupações de segunda residência às áreas previstas no Plano de Urbanização do [nome] para expansão dos aglomerados;
 
 b) A valorização ambiental, enquadrando a atividade agrícola e promovendo o turismo em espaço rural;
 
@@ -4198,11 +4200,11 @@ Património Classificado
 |  | 3 | Dólmen da Pedra Branca | Imóvel de Interesse Público (IIP) | ZP | – |  | X | Melides |
 |  | 4 | Monumento megalítico da Pata do Cavalo | Imóvel de Interesse Público (IIP) | ZP | – |  | X | Azinheira dos Barros e São Mamede do Sadão |
 |  | 5 | Monumento megalítico do Lousal | Imóvel de Interesse Público (IIP) | ZP | – |  | X | Azinheira dos Barros e São Mamede do Sadão |
-|  | 6 | Barragem romana do Pego da Moura | Imóvel de Interesse Público (IIP) | ZP | – |  | X | Grândola e St.ª. Margarida da Serra |
-|  | 7 | Sítio arqueológico romano do Cerrado do Castelo | Imóvel de Interesse Público (IIP) | ZP | – | X |  | Grândola e St.ª. Margarida da Serra |
-|  | 8 | Igreja de São Pedro | Monumento de Interesse Municipal (MIM) | ZP | Nível A | X |  | Grândola e St.ª. Margarida da Serra |
+|  | 6 | Barragem romana do Pego da Moura | Imóvel de Interesse Público (IIP) | ZP | – |  | X | Grândola e St.ª. [nome] |
+|  | 7 | Sítio arqueológico romano do Cerrado do Castelo | Imóvel de Interesse Público (IIP) | ZP | – | X |  | Grândola e St.ª. [nome] |
+|  | 8 | Igreja de São Pedro | Monumento de Interesse Municipal (MIM) | ZP | Nível A | X |  | Grândola e St.ª. [nome] |
 |  | 9 | Ruínas da Igreja de São Mamede do Sádão | Monumento de Interesse Municipal (MIM) | ZP | Nível A |  | X | Azinheira dos Barros e São Mamede do Sadão |
-| Arquitetónico | 1 | Igreja de Nossa Senhora da Assunção, matriz de Grândola | Monumento de interesse Público (MIP) | ZEP | – | X |  | Grândola e St.ª. Margarida da Serra |
+| Arquitetónico | 1 | Igreja de Nossa Senhora da Assunção, matriz de Grândola | Monumento de interesse Público (MIP) | ZEP | – | X |  | Grândola e St.ª. [nome] |
 |  | 2 | Olaria de Melides | Monumento de Interesse Municipal (MIM) | ZP | – | X |  | Melides |
 
 Património em Vias de Classificação
@@ -4210,7 +4212,7 @@ Património em Vias de Classificação
 |  | ID | Designação | Classificação | Proteção | Trabalhos arqueológicos (valoração) | Solo | Freguesia |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Urbano | Rural |  |  |  |  |  |  |  |
-| Arquitetónico | 3 | Igreja de Santa Margarida, paroquial de Santa Margarida da Serra, incluindo património integrado | Monumento de Interesse Público (MIP) | ZP | – | X |  | Grândola e St.ª. Margarida da Serra |
+| Arquitetónico | 3 | Igreja de Santa Margarida, paroquial de Santa Margarida da Serra, incluindo património integrado | Monumento de Interesse Público (MIP) | ZP | – | X |  | Grândola e St.ª. [nome] |
 
 Nível A: Áreas de elevado valor e potencial arqueológico, nas quais foram detetados testemunhos arqueológicos e nas quais se presume a existência de maior densidade de vestígios ou áreas cuja antiguidade e/ou informação histórica indica a existência de vestígios arqueológicos: as operações urbanísticas, incluindo os trabalhos de remodelação de terrenos na aceção do Regime Jurídico da Urbanização e Edificação (RJUE), ou outras intervenções ao nível do solo e subsolo, são obrigatoriamente precedidas de trabalhos arqueológicos prévios de caracterização e diagnóstico (sondagens e escavações), com o objetivo de registo e/ou preservação dos vestígios arqueológicos identificados.
 
@@ -4225,13 +4227,13 @@ Património Arquitetónico Religioso
 | ID | Designação | Trabalhos arqueológicos (valoração) | Solo | Localização | Freguesia |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Urbano | Rural |  |  |  |  |  |
-| 4 | Ermida de São Domingos | Nível A | X |  | Vila de Grândola | Grândola e Stª. Margarida da Serra |
+| 4 | Ermida de São Domingos | Nível A | X |  | Vila de Grândola | Grândola e Stª. [nome] |
 | 5 | Igreja de S. Sebastião | Nível A | X |  | Vila de Grândola |  |
 | 6 | Ermida de Nossa Senhora da Penha de França | Nível A |  | X | Outeiro da Penha |  |
 | 7 | Ermida de S. Barnabé | Nível A |  | X | Lugar de S. Barnabé |  |
 | 8 | Convento dos Agostinhos Descalços | Nível A | X |  | Vila de Grândola |  |
 | 9 | Igreja de Nossa Senhora de Azinheira dos Barros | Nível A | X |  | Azinheira dos Barros | Azinheira dos Barros e São Mamede do Sadão |
-| 10 | Ermida de St.ª Maria do Viso | Nível A |  | X | Lugar do Viso |  |
+| 10 | Ermida de St.ª [nome] | Nível A |  | X | Lugar do Viso |  |
 | 11 | Igreja de S. Jorge | – | X |  | Lousal, Largo da Igreja |  |
 | 12 | Igreja de S. Pedro de Melides | Nível A | X |  | Aldeia de Melides | Melides |
 | 13 | Ermida de Santa Marinha | Nível A |  | X | Courela de Melides |  |
@@ -4250,16 +4252,16 @@ Património Arquitetónico Civil
 | ID | Designação | Trabalhos arqueológicos (valoração) | Solo | Localização | Freguesia |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Urbano | Rural |  |  |  |  |  |
-| 15 | Lagar Dias, provável Ermida de São João Batista | Nível A | X |  | Vila de Grândola | Grândola e St.ª Margarida da Serra |
+| 15 | Lagar Dias, provável Ermida de São João [nome] | Nível A | X |  | Vila de Grândola | Grândola e St.ª [nome] |
 | 16 | Cine Teatro Grandolense | Nível A | X |  | Vila de Grândola |  |
 | 17 | Sport Club Grandolense | – | X |  | Vila de Grândola |  |
 | 18 | Antigos Paços do Concelho | – | X |  | Vila de Grândola |  |
 | 19 | Antigo Hospital, Sede da Música Velha | – | X |  | Vila de Grândola |  |
 | 20 | Edifício Jacinto Nunes - Paços do Concelho | – | X |  | Vila de Grândola |  |
 | 21 | Edifício Frayões Metello | – | X |  | Vila de Grândola |  |
-| 22 | Edifício António Inácio da Cruz | – | X |  | Vila de Grândola |  |
+| 22 | Edifício António [nome] | – | X |  | Vila de Grândola |  |
 | 23 | Edifício Alves Serrano | – | X |  | Vila de Grândola |  |
-| 24 | Residência de José Luís Alves e Inácia Alves dos Santos | – | X |  | Vila de Grândola |  |
+| 24 | Residência de [nome] | – | X |  | Vila de Grândola |  |
 | 25 | Casa Chainho Barradas | – | X |  | Vila de Grândola |  |
 | 26 | Casa Barradas | – | X |  | Vila de Grândola |  |
 | 27 | Antiga CERCI | – | X |  | Vila de Grândola |  |
@@ -4267,14 +4269,14 @@ Património Arquitetónico Civil
 | 29 | Mercado Municipal de Grândola | – | X |  | Vila de Grândola |  |
 | 30 | Coreto | – | X |  | Vila de Grândola |  |
 | 31 | Estação de Caminho-de Ferro de Grândola | – | X |  | Vila de Grândola |  |
-| 32 | Edifício de Habitação e Comércio, Rua D. João de Deus, n.º 30 | – | X |  | Vila de Grândola |  |
+| 32 | Edifício de Habitação e Comércio, Rua [morada] | – | X |  | Vila de Grândola |  |
 | 33 | Edifício de Habitação e Comércio, Rua D. Nuno Álvares Pereira | – | X |  | Vila de Grândola |  |
 | 34 | Edifício Família Cabrita | – | X |  | Vila de Grândola |  |
 | 35 | Edifício dos CTT | – | X |  | Vila de Grândola |  |
-| 36 | Escola Agrícola e Industrial António Inácio da Cruz | – | X |  | Vila de Grândola |  |
+| 36 | Escola Agrícola e Industrial [nome] | – | X |  | Vila de Grândola |  |
 | 37 | Escola Básica do 1.º ciclo de Grândola | – | X |  | Vila de Grândola |  |
 | 38 | Lagar e Colégio D. Jorge | – | X |  | Vila de Grândola |  |
-| 39 | Farmácia Baptista Limpo | – | X |  | Vila de Grândola |  |
+| 39 | Farmácia [nome] | – | X |  | Vila de Grândola |  |
 | 40 | Farmácia Pablo | – | X |  | Vila de Grândola |  |
 | 41 | Central Elétrica | – | X |  | Vila de Grândola |  |
 | 42 | Casa Vaz Pontes | – | X |  | Vila de Grândola |  |
@@ -4337,7 +4339,7 @@ Património Arquitetónico Industrial
 | ID | Designação | Trabalhos arqueológicos (valoração) | Solo | Localização | Freguesia |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Urbano | Rural |  |  |  |  |  |
-| 86 | Mina da Caveira - instalações industriais | – |  | X | Canal Caveira | Grândola e St.. Margarida da Serra |
+| 86 | Mina da Caveira - instalações industriais | – |  | X | Canal Caveira | Grândola e St.. [nome] |
 | 87 | Complexo Mineiro do Lousal | – | X |  | Lousal | Azinheira dos Barros e São Mamede do Sadão |
 | 88/139 | Rede Molinológica do Município | – | – | – | – | Todas |
 
@@ -4349,13 +4351,13 @@ Rede Molinológica - Moinhos de Água
 | 88 | Moinho de Mascarenhas 1 |  | X | Vestígios | Aniza | Azinheira dos Barros e São Mamede do Sadão |
 | 89 | Moinho de Mascarenhas 2 |  | X | Vestígios | Aniza |  |
 | 90 | Moinho da Piteira |  | X | Vestígios | Aniza |  |
-| 91 | Moinho de Pero Gaita |  | X | Vestígios | Aniza |  |
+| 91 | Moinho de [nome] |  | X | Vestígios | Aniza |  |
 | 92 | Moinho do Roubão |  | X | – | Aniza |  |
 | 93 | Moinho do Vasquinho |  | X | – | Altos da Assencada |  |
 | 94 | Moinho da Tojeira |  | X | – | Altos da Assencada |  |
 | 95 | Moinho do Pisão |  | X | – | Altos da Assencada |  |
 | 96 | Moinho do Zambujeiro |  | X | Vestígios | Zambujeiro |  |
-| 97 | Moinho da Ameira 1 |  | X | – | Grândola | Grândola e St.ª Margarida da Serra |
+| 97 | Moinho da Ameira 1 |  | X | – | Grândola | Grândola e St.ª [nome] |
 | 98 | Moinho da Ameira 2 |  | X | – | Grândola |  |
 | 99 | Moinho do Borbolegão |  | X | – | Grândola |  |
 | 100 | Moinho da Ponte |  | X | – | Grândola |  |
@@ -4364,11 +4366,11 @@ Rede Molinológica - Moinhos de Água
 | 103** | Moinho de Baixo |  | X | Ruína | Grândola |  |
 | 104 | Moinho de Pisão do Freixo |  | X | Vestígios | Grândola |  |
 | 105** | Moinho de Enxota Tordos |  | X | Ruína | Grândola |  |
-| 106 | Moinho da Várzea |  | X | – | Grândola (Martim Parreira) |  |
+| 106 | Moinho da Várzea |  | X | – | Grândola ([nome]) |  |
 | 107 | Moinho da Mangacha |  | X | Ruína | Grândola (Vargem Redonda) |  |
 | 108 | Moinho da Represa |  | X | Ruína | Grândola |  |
 | 109 | Moinho da Castelhana |  | X | Vestígios | Grândola |  |
-| 110 | Moinho da Adega |  | X | Vestígios | Stª. Margarida da Serra (Os Peneirinhos) |  |
+| 110 | Moinho da Adega |  | X | Vestígios | Stª. [nome] (Os Peneirinhos) |  |
 | 111 | Moinho da Estrada |  | X | – | Santa Margarida da Serra |  |
 | 112 | Moinho do Pego da Aderneira |  | X | Vestígios | Santa Margarida da Serra |  |
 | 113 | Moinho de Vale Carvalho |  | X | Vestígios | Santa Margarida da Serra |  |
@@ -4383,7 +4385,7 @@ Rede Molinológica - Moinhos de Água
 | 122 | Moinho da Bica |  | X | Ruína | Escavada |  |
 | 123 | Moinho de Maré de Tróia |  | X | – | Península de Tróia | Carvalhal |
 | 124** | Moinho da Atalaia do Viso |  | X | Degradado | Viso | Azinheira dos Barros e São Mamede do Sadão |
-| 125** | Moinho das Fontainhas |  | X | Ruína | Grândola | Grândola e St.ª Margarida da Serra |
+| 125** | Moinho das Fontainhas |  | X | Ruína | Grândola | Grândola e St.ª [nome] |
 | 126** | Moinho dos Murtais |  | X | Ruína | Grândola |  |
 | 127** | Moinho da Corte Cerrada |  | X | Ruína | Grândola |  |
 | 128** | Moinho da Cerca da Vinha |  | X | Razoável | Santa Margarida da Serra |  |
@@ -4428,8 +4430,8 @@ Património Arqueológico
 | 25 | Pirâmide das Encruzilhadas | Nível 4 |  | X | Romano |  |
 | 26 | Vale Longo 1 | Nível 4 |  | X | Moderno/Contemporâneo |  |
 | 27 | Barranco da Moura 2 | Nível 1 |  | X | – |  |
-| 28 | Barranco da Moura (Concheiro) | Nível 3 |  | X | Mesolítico | Grândola e Stª. Margarida da Serra |
-| 29 | Anta da Herdade de Martim Parreira ou Anta 1 de Grândola | Nível 3 |  | X | Neocalcolítico (cerca de 3000 a.C.) |  |
+| 28 | Barranco da Moura (Concheiro) | Nível 3 |  | X | Mesolítico | Grândola e Stª. [nome] |
+| 29 | [nome] ou Anta 1 de Grândola | Nível 3 |  | X | Neocalcolítico (cerca de 3000 a.C.) |  |
 | 30 | Outeiro do Outro ou Anta 2 de Grândola | Nível 1 |  | X | Neocalcolítico (cerca de 3000 a.C.) |  |
 | 31 | Cabeça do Cardo | Nível 2 |  | X | Neolítico/Calcolítico |  |
 | 32 | Anta da Herdade do Cidrão 1 | Nível 1 |  | X | Calcolítico |  |
@@ -4437,7 +4439,7 @@ Património Arqueológico
 | 34 | Cista da Herdade das Casolas | Nível 1 |  | X | Calcolítico |  |
 | 35 | Cerrado do Arraial (Necrópole) | Nível B | X |  | Romano |  |
 | 36 | Fontainhas | Nível 4 |  | X | Romano |  |
-| 37 | Herdade de Martim Parreira | Nível 4 |  | X | Romano |  |
+| 37 | [nome] | Nível 4 |  | X | Romano |  |
 | 38 | Mina da Caveira - escoriais, galerias e poços romanos | Nível 2 |  | X | Romano |  |
 | 39 | Santa Marinha (Acampamento) | Nível 3 | X |  | Mesolítico Final (7000 a.C.-6000 a.C.) | Melides |
 | 40 | Montum de Baixo | Nível 3 |  | X | Neolítico | Melides |
@@ -4468,23 +4470,23 @@ Património Subaquático
 | --- | --- | --- |
 | 47 | Naus Espanholas Santiago e Nuestra Señora de la Piedade, 1551 | Barra de Setúbal |
 | 48 | Naufrágio do navio Margarida, carregado com sal, 1802 | Barra de Setúbal |
-| 49 | Galeão espanhol, capitão Juan de Soto, 1572 | Barra de Setúbal |
-| 50 | Nau Espanhola San Antonio, de Pedro de Villela, 1582 | Barra de Setúbal |
+| 49 | Galeão espanhol, capitão [nome], 1572 | Barra de Setúbal |
+| 50 | [nome], de [nome], 1582 | Barra de Setúbal |
 | 51 | Nau espanhola Espiritu Sanctu, 1593 | Barra de Setúbal |
-| 52 | Bergantim portugês Santo António, de mestre João Batista de Campos, 1817 | Deu à costa no sítio de Troia junto a Setúbal |
-| 53 | Caíque Rápido, de Vila Real de Santo António, 18 de novembro de 1926 | Deu à costa na Malha Grande, costa da Galé |
+| 52 | Bergantim portugês Santo António, de mestre [nome], 1817 | Deu à costa no sítio de Troia junto a Setúbal |
+| 53 | [nome], de Vila Real de Santo António, 18 de novembro de 1926 | Deu à costa na Malha Grande, costa da Galé |
 | 54 | Nau espanhola Nuestra Señora de la Gracia, 1609 | Perto da barra de Setúbal |
-| 55 | Nau Santa Catarina, da frota de Afonso de Noronha e de Jerónimo de Almeida, 1618 | Naufragou na barra de Setúbal |
-| 56 | Nau espanhola Nuestra Señora de los Reyes y San Fernando, 1696 | Perdida na barra de Setúbal |
+| 55 | [nome], da frota de [nome], 1618 | Naufragou na barra de Setúbal |
+| 56 | Nau espanhola Nuestra Señora de los [nome], 1696 | Perdida na barra de Setúbal |
 | 57 | Navio francês Maréchal de Coigny vindo de São Domingo, 1742 | Naufragou na barra de Setúbal |
 | 58 | Sítio arqueológico do Troia 1, meados do século XIX | Troia |
 | 59 | Brigue Copse, do Reino Unido, 1871 | Porto de Setúbal, junto ao Trapiche |
 | 60 | Materiais dispersos do fundeadouro romano de Troia | Troia |
 | 61 | Materiais dispersos, da época romana, do fundão de Troia | Troia |
 | 62 | Batelão Rio Lima 2.º, sítio da Troia, rio Sado, 15 de Fevereiro de 1941 | – |
-| 63 | Nuestra Señora del Rosario, Nau espanhola de Juan de Correa, da frota de Alvaro Flores de Quinones, 1589 | Troia |
+| 63 | Nuestra Señora del Rosario, Nau espanhola de [nome], da frota de [nome], 1589 | Troia |
 | 64 | Canoa Pândega, a 27 de Dezembro de 1899 | Ao norte das cabanas, Costa da Galé |
-| 65 | Brigue General Silveira Pinto, 1823 | Naufragou na costa da Galé, junto a Setúbal |
+| 65 | Brigue General [nome], 1823 | Naufragou na costa da Galé, junto a Setúbal |
 | 66 | Jatch de 400 toneladas Schoonoven da VOC, 25 de Janeiro de 1626 | – |
 | 67 | Brigue francês Paix et Union, indo de Huelva para Liverpool, 1878 | – |
 

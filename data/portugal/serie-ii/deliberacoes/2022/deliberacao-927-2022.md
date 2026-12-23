@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:187584994:por
 title: Deliberação n.º 927/2022
 short_title: null
-summary: Concessão de louvor a Ana Lúcia Pimenta
+summary: Concessão de louvor a [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,13 +84,13 @@ validation:
 
 # Deliberação n.º 927/2022
 
-Louvor a Ana Lúcia Ferreira Pimenta
+Louvor a [nome]
 
-O Conselho Diretivo da Agência para a Modernização Administrativa, I. P. (AMA), louva a Dr.ª Ana Lúcia Ferreira Pimenta, Diretora do Departamento de Administração Geral, pelo determinante contributo que deu na gestão dos recursos e atividades desta Agência.
+O Conselho Diretivo da Agência para a Modernização Administrativa, I. P. (AMA), louva a Dr.ª [nome], Diretora do Departamento de Administração Geral, pelo determinante contributo que deu na gestão dos recursos e atividades desta Agência.
 
 A sua extraordinária dedicação ao serviço e sentido de responsabilidade, foram determinantes para os resultados alcançados pela AMA nos últimos anos. Sob a sua gestão, a AMA otimizou a alocação dos seus recursos financeiros e humanos face a diversos desafios, nomeadamente a gestão de uma carteira cada vez maior de serviços, clientes e fornecedores e a gestão de diversas operações cofinanciadas através de fundos europeus. Com elevado zelo e rigor, garantiu o cumprimento de todos os requisitos legais e princípios de boa gestão e apoiou decisivamente as iniciativas de promoção da maturidade gestionária da AMA, evidenciadas através da obtenção de reconhecimentos externos, nomeadamente a certificação do Sistema de Gestão da Qualidade segundo a norma ISO 9001.
 
-Pelas elevadas qualidades pessoais e profissionais evidenciadas e testemunhadas por todos com quem trabalha, a Dra. Ana Lúcia Ferreira Pimenta é merecedora deste público louvor.
+Pelas elevadas qualidades pessoais e profissionais evidenciadas e testemunhadas por todos com quem trabalha, a Dra. [nome] é merecedora deste público louvor.
 
 29 de julho de 2022. - A Presidente do Conselho Diretivo da AMA, I. P., Maria de Fátima Vieira de Andrade e Sousa Madureira.
 

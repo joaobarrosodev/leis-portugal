@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,42 +88,42 @@ Deliberação n.º 1874/2002 - AP. - Por deliberação do conselho de administra
 
 Autorizada a prorrogação do exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, por um período de seis meses, aos seguintes enfermeiros, de 1 de Agosto de 2002 a 31 de Janeiro de 2003:
 
-Alice Margarida Lopes Carvalho.
+[nome].
 
-Ana Isabel Rodrigues Marques.
+[nome].
 
-Brigite Lopes Sousa.
+[nome].
 
-Carla Isabel Ferreira Martins.
+[nome].
 
-Cármen Leonor Bernardes Veríssimo.
+[nome].
 
-Cecília Maria Bento Silva.
+[nome].
 
-José Augusto Godinho Coincas.
+[nome].
 
-José Carlos Martins Ramalhete.
+[nome].
 
-José Miguel Jesus Silva.
+[nome].
 
-Maria Helena Gonçalves Martins Soares.
+[nome].
 
-Maria Isabel Inácio Cunha.
+[nome].
 
-Maria Ondina Pinto Ferreira.
+[nome].
 
-Mário José Paulo Silva Bem.
+[nome].
 
-Miguela de Oliveira.
+[nome].
 
-Miquelina Ferreira Vicente Quitério.
+[nome].
 
-Natália Ferrador Santos.
+[nome].
 
-Rui Pedro Fernandes Silva.
+[nome].
 
-Susana Isabel Lima Nobre.
+[nome].
 
-Verónica Rita Dias Coutinho.
+[nome].
 
 30 de Julho de 2002. - A Administradora-Delegada, Maria do Rosário Sabino.

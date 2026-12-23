@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1232/2003. - Por deliberação de 16 de Julho de 2003 do conselho directivo:
 
-Antónia Maria Martins Rato, Cristina Maria Almeida Carola Marques Moura e Mário David Nogueira Fernandes, assistentes administrativos do quadro de pessoal deste Centro - nomeados, em comissão de serviço extraordinária, pelo período de um ano, para o exercício de funções correspondentes à carreira técnica superior, nos termos previstos no n.º 2 do artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], assistentes administrativos do quadro de pessoal deste Centro - nomeados, em comissão de serviço extraordinária, pelo período de um ano, para o exercício de funções correspondentes à carreira técnica superior, nos termos previstos no n.º 2 do artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 25 de Julho de 2003. - A Presidente do Conselho Directivo, Maria Manuel Godinho.

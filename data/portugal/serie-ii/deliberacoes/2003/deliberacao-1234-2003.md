@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 # Deliberação n.º 1234/2003
 
-Deliberação n.º 1234/2003. - Subdelegação de competências no presidente do conselho directivo. - 1 - No uso do poder conferido pelo n.º II do despacho n.º 12 713/2003 (2.ª série), publicado no Diário da República, 2.ª série, n.º 150, de 2 de Julho de 2003, o conselho directivo subdelega, com poderes de subdelegação, no seu presidente, licenciado José Afonso Mouralak Ribeiro de Castro, as seguintes competências:
+Deliberação n.º 1234/2003. - Subdelegação de competências no presidente do conselho directivo. - 1 - No uso do poder conferido pelo n.º II do despacho n.º 12 713/2003 (2.ª série), publicado no Diário da República, 2.ª série, n.º 150, de 2 de Julho de 2003, o conselho directivo subdelega, com poderes de subdelegação, no seu presidente, licenciado [nome], as seguintes competências:
 
 1.1 - Autorizar a inscrição e participação de funcionários em estágios, congressos, reuniões, seminários, colóquios, cursos de formação ou outras actividades semelhantes de reconhecido interesse, que se realizem no estrangeiro, as quais, em qualquer caso, devem envolver o número de funcionários e agentes estritamente necessário e ser sempre realizadas com salvaguarda do normal funcionamento dos serviços, sem prejuízo da observância do disposto na parte final da alínea c) do n.º 1 do artigo 4.º do [Decreto-Lei n.º 320/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-1995-626591), de 28 de Novembro, na redacção conferida pelo artigo 1.º do [Decreto-Lei n.º 268/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/268-1997-661563), de 2 de Outubro, quanto às deslocações aí previstas;
 

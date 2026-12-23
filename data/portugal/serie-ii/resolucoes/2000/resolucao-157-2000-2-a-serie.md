@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,6 +104,6 @@ validation:
 
 Resolução n.º 157/2000 (2.ª série). - Ao abrigo do n.º 1 do artigo 42.º do [Decreto-Lei n.º 40-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-a-1998-399178), de 27 de Fevereiro, e nos termos da alínea j) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-Nomear, sob proposta do Ministro dos Negócios Estrangeiros, o Dr. Fernando Manuel dos Santos Gomes para chefe da Delegação Permanente de Portugal junto da Organização de Cooperação e Desenvolvimento Económico.
+Nomear, sob proposta do Ministro dos Negócios Estrangeiros, o Dr. [nome] para chefe da Delegação Permanente de Portugal junto da Organização de Cooperação e Desenvolvimento Económico.
 
 30 de Novembro de 2000. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

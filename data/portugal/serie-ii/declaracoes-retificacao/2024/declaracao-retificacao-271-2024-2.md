@@ -4,7 +4,7 @@ id: pt:dre:860143188:por
 title: Declaração de Retificação n.º 271/2024/2
 short_title: null
 summary: Retifica o Despacho n.º 2212/2024, publicado no Diário da República, 2.ª série, n.º 42, de 28 de fevereiro de 2024,
-  que exonera Ana Teresa Araújo Neves das funções de técnica especialista do Gabinete.
+  que exonera [nome] das funções de técnica especialista do Gabinete.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,11 +105,11 @@ Ao abrigo do disposto no artigo 11.º do Regulamento de Publicação de Atos no 
 
 Onde se lê:
 
-"Ao abrigo do n.º 1 do artigo 11.º e da alínea a) do artigo 16.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, exonero Ana Teresa Araújo Neves das funções [...]"
+"Ao abrigo do n.º 1 do artigo 11.º e da alínea a) do artigo 16.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, exonero [nome] das funções [...]"
 
 deve ler-se:
 
-"Ao abrigo do n.º 1 do artigo 11.º e da alínea a) do artigo 16.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, exonero, a seu pedido, Ana Teresa Araújo Neves das funções [...]"
+"Ao abrigo do n.º 1 do artigo 11.º e da alínea a) do artigo 16.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, exonero, a seu pedido, [nome] das funções [...]"
 
 21 de março de 2024. - A Secretária de Estado da Energia e Clima, Ana Cláudia Fontoura Gouveia.
 

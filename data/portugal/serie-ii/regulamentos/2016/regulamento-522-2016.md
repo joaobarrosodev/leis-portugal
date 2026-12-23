@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -199,7 +201,7 @@ a) DIE/Passaporte Azul para equídeos registados em Livro Genealógico;
 
 b) DIE/Passaporte Verde para equídeos não registados, de acordo com o [Decreto-Lei n.º 142/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2006-539227), de 27 de julho, na sua redação atual, Regulamento (CE) n.º 504/2008, de 6 de junho, e com o [Decreto-Lei n.º 123/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2013-499500), de 28 de agosto;
 
-5 - O registo das vacinações, nomeadamente contra a Gripe Equina e Tétano, deve estar atualizado e feito, em folha própria existente nos passaportes, pelo médico veterinário;
+5 - O registo das vacinações, nomeadamente contra a [nome], deve estar atualizado e feito, em folha própria existente nos passaportes, pelo médico veterinário;
 
 6 - Os animais devem estar sujeitos a um programa de desparasitação.
 
@@ -263,7 +265,7 @@ b) O sentido de trânsito, de forma a garantir a fluidez geral da circulação a
 
 a) Freguesia de Azinhaga: Largo da Praça, Rua de São José, Rua da Alagoa, Rua Nova de Santo António, Rua da Amendoeira, Rua do Celeiro, Rua do Cardoso, Rua Santo António (Escadinhas), Largo do Miradouro, Rua Artur Santa Bárbara, Rua Santarena, Largo das Divisões, Rua de Santa Catarina, Rua da Igreja, Rua do Espirito Santo, Rua Cabo das Casas, Rotunda do Campino, Rua da Misericórdia e Largo da Praça;
 
-b) Freguesia da Golegã: Largo D. Manuel I, Largo da Imaculada Conceição, Rua D. João IV (Equuspolis), Largo de São João, Rua João de Deus, Largo Marquês de Pombal, Largo 25 de Abril, Rua D. Afonso Henriques, Rua Luís de Camões, Largo de Santo António, Praça do Cavalo, Avenida Diogo Boitaca, Rua José Relvas, Rua Drº Pedro Campos Marreco, Rua D. Afonso Henriques, Largo da Imaculada Conceição e Largo D. Manuel I;
+b) Freguesia da Golegã: Largo D. Manuel I, Largo da Imaculada Conceição, Rua D. João IV (Equuspolis), Largo de São João, Rua João de Deus, Largo Marquês de Pombal, Largo 25 de Abril, Rua D. Afonso Henriques, Rua Luís de Camões, Largo de Santo António, Praça do Cavalo, Avenida Diogo Boitaca, Rua José Relvas, Rua Drº [nome], Rua D. Afonso Henriques, Largo da Imaculada Conceição e Largo D. Manuel I;
 
 c) Freguesia do Pombalinho: Rua Carolina Infante da Câmara, Rua Barão de Almeirim, Rua 1.º de dezembro, Rua de Santo António, Rua 5 de Outubro, CM n.º 1342, Ponte da Alverca de Fernão Leite, Rua Carolina Infante da Câmara;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1412/2010
 
-Por ter saído com inexactidão o aviso (extracto) n.º 11 454/2010, publicado no Diário da República, 2.ª série, n.º 111, de 9 de Junho de 2010, relativo à nomeação, em regime de substituição, no cargo de chefe do Serviço de Finanças de Penamacor, o técnico de administração tributária adjunto, nível 2, Manuel Roque Andrade Afonso, por vacatura do lugar, rectifica-se que onde se lê «com efeitos a 1.06.10» deve ler-se «com efeitos a 8 de Junho de 2010».
+Por ter saído com inexactidão o aviso (extracto) n.º 11 454/2010, publicado no Diário da República, 2.ª série, n.º 111, de 9 de Junho de 2010, relativo à nomeação, em regime de substituição, no cargo de chefe do Serviço de Finanças de Penamacor, o técnico de administração tributária adjunto, nível 2, [nome], por vacatura do lugar, rectifica-se que onde se lê «com efeitos a 1.06.10» deve ler-se «com efeitos a 8 de Junho de 2010».
 
 7 de Julho de 2010. - O Director de Serviços, Laudelino Pinheiro.
 

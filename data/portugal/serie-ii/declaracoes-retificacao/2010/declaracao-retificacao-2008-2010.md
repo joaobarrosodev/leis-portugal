@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2008/2010
 
-No despacho (extracto) n.º 7763/2010, publicado no Diário da República, 2.ª série, n.º 85, de 3 de Maio de 2010, a p. 2312, parte J2, rectifica-se que onde se lê «Rui de Faria Afonso Abreu Dantas, da carreira e categoria de técnico superior, é alterada a posição remuneratória, entre a 3.ª e 4.ª, para a posição remuneratória entre a 5.ª e 6.ª posição» deve ler-se «Rui de Faria Afonso Abreu Dantas, da carreira e categoria de técnico superior, é alterada a posição remuneratória, entre a 3.ª e 4.ª, para a posição remuneratória entre a 4.ª e 5.ª posição».
+No despacho (extracto) n.º 7763/2010, publicado no Diário da República, 2.ª série, n.º 85, de 3 de Maio de 2010, a p. 2312, parte J2, rectifica-se que onde se lê «[nome], da carreira e categoria de técnico superior, é alterada a posição remuneratória, entre a 3.ª e 4.ª, para a posição remuneratória entre a 5.ª e 6.ª posição» deve ler-se «[nome], da carreira e categoria de técnico superior, é alterada a posição remuneratória, entre a 3.ª e 4.ª, para a posição remuneratória entre a 4.ª e 5.ª posição».
 
 21 de Setembro de 2010. - O Director, Luís Filipe Sousa Barreto.
 

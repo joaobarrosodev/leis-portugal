@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,19 +99,19 @@ Deliberação n.º 1591/2001. - Na sequência da homologação, pelo Secretário
 
 1 - Na Delegação de Viseu, com efeitos a 1 de Outubro:
 
-a) Direcção Distrital de Contribuintes, Ilícitos Criminais e Contribuintes Devedores - director, licenciado António de Lemos de Sousa Lopes.
+a) Direcção Distrital de Contribuintes, Ilícitos Criminais e Contribuintes Devedores - director, licenciado [nome].
 
 2 - Na Delegação de Coimbra, com efeitos a 1 de Setembro:
 
-a) Direcção Distrital de Contribuintes - director, licenciado António Manuel Dias Pereira Santos Pinheiro.
+a) Direcção Distrital de Contribuintes - director, licenciado [nome].
 
 3 - Na Delegação de Évora, com efeitos a partir de 1 de Outubro:
 
-a) Direcção Distrital de Contribuintes, Ilícitos Criminais e Contribuintes Devedores - directora, licenciada Ana Maria Póvoas;
+a) Direcção Distrital de Contribuintes, Ilícitos Criminais e Contribuintes Devedores - directora, licenciada [nome];
 
-b) Núcleo de Contas Correntes, Cobranças e Enquadramento de Contribuintes Devedores - coordenador, licenciado Filipe Duarte Santana Santos;
+b) Núcleo de Contas Correntes, Cobranças e Enquadramento de Contribuintes Devedores - coordenador, licenciado [nome];
 
-c) Secção de Processo - coordenador, licenciado Manuel João Ribeiro.
+c) Secção de Processo - coordenador, licenciado [nome].
 
 4 - Os responsáveis pelas demais estruturas orgânicas serão oportunamente nomeados.
 

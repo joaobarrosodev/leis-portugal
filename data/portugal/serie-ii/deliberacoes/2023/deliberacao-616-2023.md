@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 616/2023
 
-Rui Manuel Torrado Valente, Presidente do Conselho Geral do Agrupamento de Escolas Ibn Mucana, faz saber que, nos termos do n.º 2 do artigo 25.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, Maria Teresa Matos Lopes, professora do quadro de escola do grupo 400, foi, na sequência da deliberação tomada por unanimidade em reunião do conselho geral no dia 2 de maio de 2023, reconduzida no cargo de Diretora do Agrupamento de Escolas Ibn Mucana, para o quadriénio 2023-2027, com efeitos a partir de 29 de junho de 2023.
+Rui Manuel Torrado Valente, Presidente do Conselho Geral do Agrupamento de Escolas Ibn Mucana, faz saber que, nos termos do n.º 2 do artigo 25.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, [nome], professora do quadro de escola do grupo 400, foi, na sequência da deliberação tomada por unanimidade em reunião do conselho geral no dia 2 de maio de 2023, reconduzida no cargo de Diretora do Agrupamento de Escolas Ibn Mucana, para o quadriénio 2023-2027, com efeitos a partir de 29 de junho de 2023.
 
 16-05-2023. - O Presidente do Conselho Geral, Rui Manuel Torrado Valente.
 

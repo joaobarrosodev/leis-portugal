@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ Por ter sido publicada com inexatidão, no Diário da República, 2.ª série, n
 
 No primeiro parágrafo, onde se lê "foram nomeados como juízes de direito, em regime de estágio, com efeitos a partir de 1 de setembro de 2024, inclusive," deve ler-se "foram nomeados como juízes de direito, em regime de estágio, com efeitos a partir de 16 de julho de 2024, inclusive,".
 
-No n.º 21, onde se lê "Rute Joana Vasconcelos Alves Portugal" deve ler-se "Rute Joana de Vasconcelos Alves Portugal".
+No n.º 21, onde se lê "[nome]" deve ler-se "[nome]".
 
-No n.º 22, onde se lê "Ana Isabel Santos Silva" deve ler-se "Ana Isabel dos Santos Silva".
+No n.º 22, onde se lê "[nome]" deve ler-se "[nome]".
 
 9 de setembro de 2024. - A Presidente do Conselho Superior dos Tribunais Administrativos e Fiscais, Dulce Manuel da Conceição Neto.
 

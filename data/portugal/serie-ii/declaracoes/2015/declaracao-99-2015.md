@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:67163533:por
 title: Declaração n.º 99/2015
 short_title: null
-summary: Desclassificação das Antas de Penalva, na freguesia de Antas, concelho de Penalva do Castelo, distrito de Viseu
+summary: Desclassificação das [nome], na freguesia de Antas, concelho de Penalva do Castelo, distrito de Viseu
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 99/2015
 
-Desclassificação das Antas de Penalva, na freguesia de Antas, concelho de Penalva do Castelo, distrito de Viseu
+Desclassificação das [nome], na freguesia de Antas, concelho de Penalva do Castelo, distrito de Viseu
 
 Considerando que não existem quaisquer vestígios das Antas de Penalva, na freguesia de Antas, concelho de Penalva do Castelo, distrito de Viseu, classificadas como monumento nacional pelo Decreto de 16 de junho 1910, publicado no Diário do Governo, n.º 136, de 23 de junho 1910.
 

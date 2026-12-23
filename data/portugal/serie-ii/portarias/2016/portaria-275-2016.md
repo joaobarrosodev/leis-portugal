@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ Nos termos do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublic
 
 ###### Artigo 1.º
 
-É autorizada a Secretaria-Geral do Ministério da Administração Interna, a assumir os encargos relativos à reabilitação do Posto Territorial da Guarda Nacional Republicana de Fafe, prédio urbano inscrito na matriz predial sob o artigo 451 da freguesia de Fafe até ao montante máximo de (euro) 1.741.457, ao qual acresce IVA à taxa legal em vigor.
+É autorizada a Secretaria-Geral do Ministério da Administração Interna, a assumir os encargos relativos à reabilitação do Posto Territorial da Guarda Nacional Republicana de Fafe, prédio urbano inscrito na matriz predial sob o artigo [número] da freguesia de Fafe até ao montante máximo de (euro) 1.741.457, ao qual acresce IVA à taxa legal em vigor.
 
 ###### Artigo 2.º
 

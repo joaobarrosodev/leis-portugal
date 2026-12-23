@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:225262885:por
 title: Despacho (extrato) n.º 12458/2023
 short_title: null
-summary: Autoriza o Dr. Celso Manuel Gomes Pereira a aceitar a condecoração estrangeira
+summary: Autoriza o Dr. [nome] a aceitar a condecoração estrangeira
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -104,4 +106,4 @@ Nos termos do disposto no n.º 2 do artigo 61.º da Lei n.º 5/2011, de 2 de mar
 
 Colar da Ordem de Timor-Leste, da República Democrática de Timor-Leste
 
-Dr. Celso Manuel Gomes Ferreira.
+Dr. [nome].

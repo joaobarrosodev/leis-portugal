@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 937/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 25 de Fevereiro de 2004:
 
-Ester das Neves Ferreira da Silva, assistente da carreira médica de clínica geral - ratificada a homologação da acta da comissão de avaliação curricular, referente à progressão à categoria de assistente graduada da carreira médica de clínica geral, com efeitos a partir de 14 de Outubro de 2002.
+[nome], assistente da carreira médica de clínica geral - ratificada a homologação da acta da comissão de avaliação curricular, referente à progressão à categoria de assistente graduada da carreira médica de clínica geral, com efeitos a partir de 14 de Outubro de 2002.
 
 26 de Abril de 2004. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

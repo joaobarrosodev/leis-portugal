@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1387/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 8690/2010, no Diário da República, 2.ª série, n.º 85, de 3 de Maio de 2010, relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que onde se lê «Iva Magalhães» deve ler-se «Iva Magalhães Teves».
+Por ter sido publicado com inexactidão o aviso n.º 8690/2010, no Diário da República, 2.ª série, n.º 85, de 3 de Maio de 2010, relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 8 de Julho de 2010. - Pelo Director Nacional, a Inspectora Superior, Maria Helena Bastos Martins.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1645/2009
 
-Por ter saído com inexactidão o despacho n.º 12228/20098 Publicado no Diário da República da 2.ª série n.º98 de 21 de Maio de 2009, referente à homologação dos docentes com Contrato Administrativo de Prestação de Serviço docente, rectifica-se que onde se lê «Sara Maria Geraldes da Cunha docente» deve ler-se «Sara Maria Geraldes da Cunha docente do 1.º Ciclo do Ensino Básico, Grupo 110»; onde se lê «Sílvia Isabel Delgado Salgueiro docente» deve ler-se «Sílvia Isabel Delgado Salgueiro docente 1.º Ciclo do ensino Básico - Grupo 110»; onde se lê «Sónia Isabel Godinho Lampreia Almeida docente» deve ler-se «Sónia Isabel Godinho Lampreia Almeida docente do 1.º Ciclo do Ensino Básico - Grupo 220» e onde se lê «Sónia Ramos Martins docente» deve ler-se «Sónia Ramos Martins docente do 1.º Ciclo do Ensino Básico Grupo 110».
+Por ter saído com inexactidão o despacho n.º 12228/20098 Publicado no Diário da República da 2.ª série n.º98 de 21 de Maio de 2009, referente à homologação dos docentes com Contrato Administrativo de Prestação de Serviço docente, rectifica-se que onde se lê «[nome] docente» deve ler-se «[nome] docente do 1.º Ciclo do Ensino Básico, Grupo 110»; onde se lê «[nome] docente» deve ler-se «[nome] docente 1.º Ciclo do ensino Básico - Grupo 110»; onde se lê «[nome] docente» deve ler-se «[nome] docente do 1.º Ciclo do Ensino Básico - Grupo 220» e onde se lê «[nome] docente» deve ler-se «[nome] docente do 1.º Ciclo do Ensino Básico Grupo 110».
 
 2 de Julho de 2009. - A Directora, Maria Irene Tomé Louro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ a) Brasão: Escudo de prata, com uma faixeta ondada de azul, entre a faixeta fla
 
 b) Brocante: régua T de ouro, guarnecida de negro e posta em pala.
 
-c) Envolve o escudo pela parte superior, um listel com a frase em latim "PAULO MAJORA CANAMUS", escrita em caracteres góticos minúsculos.
+c) Envolve o escudo pela parte superior, um listel com a frase em latim "[nome]", escrita em caracteres góticos minúsculos.
 
 d) Todo o conjunto é circundado pela frase, em maiúsculas, OET - ORDEM DOS ENGENHEIROS TÉCNICOS.
 

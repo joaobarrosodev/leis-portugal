@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Certifico que a Assembleia Municipal de Tábua, em sua sessão ordinária de 13 
 
 3 - Plano de Pormenor - Zona do Hospital/Casa do Povo/Cruzamento de Espariz/Tábua - parcela n.º 26.
 
-Por solicitação do Sr. Presidente da Assembleia, o Sr. Presidente da Câmara prestou esclarecimentos sobre o assunto, tendo apresentado uma certidão da acta da reunião de Câmara de 28 de Agosto último, documento que se dá por reproduzido, cuja deliberação decorreu da apresentação de uma proposta de 25 de Agosto próximo passado, de alteração sujeita a regime simplificado ao Plano de Pormenor - Zona do Hospital/Casa do Povo/Cruzamento de Espariz/Tábua, publicado no Diário da República, 2.ª série, n.º 43, de 20 de Fevereiro de 1996, e parecer do autor do Plano de Pormenor, Sr. Arquitecto Carlos Santos, relativos ao aumento de 9 para 11 fogos, com alteração das tipologias habitacionais, sem alterar a cércea, a área de implantação, a área de construção e a volumetria da edificação, pelo que passará a constar no quadro síntese anexo à planta de implantação do Plano de Pormenor, na linha respeitante à referida parcela n.º 26, quatro T3, um T1 e seis T2, documentos que se dão igualmente por reproduzidos.
+Por solicitação do Sr. Presidente da Assembleia, o Sr. Presidente da Câmara prestou esclarecimentos sobre o assunto, tendo apresentado uma certidão da acta da reunião de Câmara de 28 de Agosto último, documento que se dá por reproduzido, cuja deliberação decorreu da apresentação de uma proposta de 25 de Agosto próximo passado, de alteração sujeita a regime simplificado ao Plano de Pormenor - Zona do Hospital/Casa do Povo/Cruzamento de Espariz/Tábua, publicado no Diário da República, 2.ª série, n.º 43, de 20 de Fevereiro de 1996, e parecer do autor do Plano de Pormenor, Sr. [nome], relativos ao aumento de 9 para 11 fogos, com alteração das tipologias habitacionais, sem alterar a cércea, a área de implantação, a área de construção e a volumetria da edificação, pelo que passará a constar no quadro síntese anexo à planta de implantação do Plano de Pormenor, na linha respeitante à referida parcela n.º 26, quatro T3, um T1 e seis T2, documentos que se dão igualmente por reproduzidos.
 
 Solicitou o Sr. Presidente da Câmara que, para além da aprovação da presente proposta, fosse revogada a deliberação tomada em sessão extraordinária da Assembleia Municipal de 29 de Maio próximo passado onde havia sido aprovada a anterior alteração sujeita a regime simplificado ao Plano de Pormenor - Zona do Hospital/Casa do Povo/Cruzamento de Espariz/Tábua, face à sua actual inviabilidade, conforme decorre do agora exposto e da mencionada certidão da acta de reunião da Câmara Municipal de Tábua.
 

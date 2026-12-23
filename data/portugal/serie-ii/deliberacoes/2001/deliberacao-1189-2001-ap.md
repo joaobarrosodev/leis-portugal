@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,8 +98,8 @@ validation:
 
 Deliberação n.º 1189/2001 - AP. - Por deliberação do conselho de administração de 28 de Dezembro de 2000, foram celebrados contratos de trabalho a termo certo, ao abrigo dos n.os 1 e 2 do artigo 18.º-A do estatuto do SNS, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e alterado pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo prazo de três meses, eventualmente renovável por igual período, e o vencimento correspondente ao índice 110, escalão1, mapa IV, anexo II, do [Decreto-Lei n.º 411/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/411-1999-667135), de 15 de Outubro, com as enfermeiras abaixo mencionadas, a partir de 3 de Janeiro de 2001:
 
-Clara Manuela Fuste de Oliveira.
+[nome].
 
-Maria Teresa da Silva Assunção.
+[nome].
 
 31 de Maio de 2001. - O Administrador Hospitalar, Fernando Neto.

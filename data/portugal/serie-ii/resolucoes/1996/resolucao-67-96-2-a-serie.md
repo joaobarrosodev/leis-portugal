@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -81,20 +83,18 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2929207:por
-  label: "Prorrogada a nomeação do prof. Doutor Maximiano Alberto Rodrigues Martins pela RES.157/99(2ªSÉRIE).1999.11.30.PCM,\
-    \ DR.IIS [289] de 14/Dez/1999\0\0"
+  label: "Prorrogada a nomeação do prof. Doutor [nome] pela RES.157/99(2ªSÉRIE).1999.11.30.PCM, DR.IIS [289] de 14/Dez/1999\0\
+    \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/157-1999-2929207
   date: '1999-11-30'
 - type: amended_by
   target: pt:dre:3565619:por
-  label: "Prorrogada a nomeação do Prof. Doutor Maximiano Alberto Rodrigues Martins, pela RES.17/2001(2ªSÉRIE).2001.01.11.PCM,\
-    \ DR.IIS [24] de 29/Jan/2001\0\0"
+  label: "Prorrogada a nomeação do Prof. [nome], pela RES.17/2001(2ªSÉRIE).2001.01.11.PCM, DR.IIS [24] de 29/Jan/2001\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/17-2001-3565619
   date: '2001-01-11'
 - type: amended_by
   target: pt:dre:1924366:por
-  label: "Prorrogada a nomeação de Maximiano Alberto Rodrigues Martins pela RES.15/2002(2ªSÉRIE).2002.01.23.PCM DR.IIS [38]\
-    \ DE 14/FEV/2002\0\0"
+  label: "Prorrogada a nomeação de [nome] pela RES.15/2002(2ªSÉRIE).2002.01.23.PCM DR.IIS [38] DE 14/FEV/2002\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/15-2002-1924366
   date: '2002-01-23'
 article_structure:

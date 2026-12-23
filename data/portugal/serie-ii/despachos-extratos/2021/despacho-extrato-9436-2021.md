@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:172045315:por
 title: Despacho (extrato) n.º 9436/2021
 short_title: null
-summary: Nomeação de Henrique Manuel Valente Galado para o Grupo Parlamentar do CDS-PP
+summary: Nomeação de [nome] para o Grupo Parlamentar do CDS-PP
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -96,4 +98,4 @@ validation:
 
 # Despacho (extrato) n.º 9436/2021
 
-Por despacho do Presidente do Grupo Parlamentar do CDS-PP, Deputado Telmo Correia, de 9 de setembro de 2021, é nomeado, para exercer funções de assessor naquele Grupo Parlamentar, com efeitos a 1 de setembro de 2021, Henrique Manuel Valente Galado, nos termos e ao abrigo do disposto no n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, ficando autorizado a exercer atividades compreendidas na respetiva especialidade profissional, nos termos da alínea b) do n.º 2 do artigo 3.º do Decreto-Lei n.º 196/93, de 27 de maio.
+Por despacho do Presidente do Grupo Parlamentar do CDS-PP, Deputado [nome], de 9 de setembro de 2021, é nomeado, para exercer funções de assessor naquele Grupo Parlamentar, com efeitos a 1 de setembro de 2021, [nome], nos termos e ao abrigo do disposto no n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, ficando autorizado a exercer atividades compreendidas na respetiva especialidade profissional, nos termos da alínea b) do n.º 2 do artigo 3.º do Decreto-Lei n.º 196/93, de 27 de maio.

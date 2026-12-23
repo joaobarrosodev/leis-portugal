@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1027349:por
 title: Deliberação n.º 2288/2011
 short_title: null
-summary: Celebrado contrato de trabalho em funções públicas por tempo indeterminado com Marta Cristina Cordeiro Mamede Santo,
-  na categoria de técnico de 2.ª classe de fisioterapia, do mapa de pessoal do ACES Baixo Vouga I
+summary: Celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria de técnico de
+  2.ª classe de fisioterapia, do mapa de pessoal do ACES Baixo Vouga I
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho Directivo da ARSC, IP de 24 de Novembro de 2011:
 
-Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho para a categoria de Técnico de 2.ª classe de Fisioterapia da Carreira Técnica de Diagnóstico e Terapêutica, celebrado contrato de trabalho em funções públicas por tempo indeterminado com Marta Cristina Cordeiro Mamede Santo, na categoria de Técnico de 2.ª classe de Fisioterapia, do mapa de pessoal do ACES Baixo Vouga I, com a remuneração mensal de 1 020,06 (euro) correspondente Escalão 1, índice 114.
+Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho para a categoria de Técnico de 2.ª classe de Fisioterapia da Carreira Técnica de Diagnóstico e Terapêutica, celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria de Técnico de 2.ª classe de Fisioterapia, do mapa de pessoal do ACES Baixo Vouga I, com a remuneração mensal de 1 020,06 (euro) correspondente Escalão 1, índice 114.
 
 5 de Dezembro de 2011. - O Presidente do Conselho Directivo, Dr. José Manuel Azenha Tereso.
 

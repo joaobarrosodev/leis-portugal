@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2416/2005 - AP. - Por deliberação de 28 de Abril de 2005 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Maria Alcina Bastos Machado, assistente clínica geral - autorizada a denúncia do contrato a termo certo de trabalho a termo resolutivo certo com a Administração Regional de Serviço do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Felgueiras, por ter sido colocada no mesmo Centro como assistente eventual de clínica geral ao abrigo do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, com efeitos a 9 de Fevereiro de 2005.
+[nome], assistente clínica geral - autorizada a denúncia do contrato a termo certo de trabalho a termo resolutivo certo com a Administração Regional de Serviço do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Felgueiras, por ter sido colocada no mesmo Centro como assistente eventual de clínica geral ao abrigo do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, com efeitos a 9 de Fevereiro de 2005.
 
 30 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

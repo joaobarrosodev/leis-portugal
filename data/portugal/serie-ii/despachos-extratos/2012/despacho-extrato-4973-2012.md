@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1410978:por
 title: Despacho (extrato) n.º 4973/2012
 short_title: null
-summary: Prorrogação de permanência em posto da Ministra Plenipotenciária da 1.ª Classe Maria do Carmo de Sousa Pinto Allegro
-  de Magalhães na Embaixada de Portugal em Liubliana
+summary: Prorrogação de permanência em posto da Ministra Plenipotenciária da 1.ª Classe [nome] na Embaixada de Portugal em
+  Liubliana
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Despacho (extrato) n.º 4973/2012
 
-Por despacho do Secretário-Geral, de 16 de março de 2012, nos termos do disposto no n.º 10 do artigo 51.º do [Decreto-Lei n.º 40-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-a-1998-399178), de 27 de fevereiro (ECD), ouvido o conselho diplomático e por conveniência de serviço, foi prorrogado até 30 de abril de 2012 o prazo de transferência para os serviços internos da Ministra Plenipotenciária de 1.ª classe - pessoal diplomático do Ministério dos Negócios Estrangeiros - Maria do Carmo de Sousa Pinto Allegro de Magalhães, nomeada Embaixadora de Portugal em Liubliana, que foi exonerada do referido cargo por [Decreto do Presidente da República n.º 9/2012](https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/9-2012-477085), publicado no Diário da República 1.ª série, n.º 3 de 4 de janeiro.
+Por despacho do Secretário-Geral, de 16 de março de 2012, nos termos do disposto no n.º 10 do artigo 51.º do [Decreto-Lei n.º 40-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-a-1998-399178), de 27 de fevereiro (ECD), ouvido o conselho diplomático e por conveniência de serviço, foi prorrogado até 30 de abril de 2012 o prazo de transferência para os serviços internos da Ministra Plenipotenciária de 1.ª classe - pessoal diplomático do Ministério dos Negócios Estrangeiros - [nome], nomeada Embaixadora de Portugal em Liubliana, que foi exonerada do referido cargo por [Decreto do Presidente da República n.º 9/2012](https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/9-2012-477085), publicado no Diário da República 1.ª série, n.º 3 de 4 de janeiro.
 
 30 de março de 2012. - O Diretor do Departamento Geral de Administração, José Augusto Duarte.
 

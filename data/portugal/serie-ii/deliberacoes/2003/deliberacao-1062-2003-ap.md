@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,34 +86,34 @@ validation:
 
 Deliberação n.º 1062/2003 - AP. - Por deliberação do conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde de 25 de Junho de 2003 foram nomeados, precedendo concurso externo geral de ingresso, para a categoria de auxiliar de acção médica, do quadro de pessoal deste Centro Hospitalar, com efeitos a 1 de Julho de 2003:
 
-Clarisse Maria Silva da Cunha.
+[nome].
 
-Adélia Maria Rodrigues da Silva Figueiredo.
+[nome].
 
-Michaela Teixeira da Silva.
+[nome].
 
-Maria Isabel Pacheco Flores.
+[nome].
 
-Emília de Lurdes Fernandes Ferreira.
+[nome].
 
-Lígia Maria Neves de Oliveira.
+[nome].
 
-Maria Angélica de Sousa Ferreira Morim.
+[nome].
 
-Cármen Maria Nunes Macieira.
+[nome].
 
-Paula Alexandra Teixeira Mendes da Rosa.
+[nome].
 
-Margarida Maria Pereira da Silva Machado.
+[nome].
 
-Maria de Lurdes Castro da Silva.
+[nome].
 
-Amélia Maria da Silva Magalhães do Poço.
+[nome].
 
-Fernanda Maria Rodrigues da Silva Figueiredo.
+[nome].
 
-Anabela de Oliveira Santos Viana.
+[nome].
 
-Maria Helena de Campos Miranda Oliveira.
+[nome].
 
 5 de Agosto de 2003. - O Director, Pedro dos Reis Pedroso Lima.

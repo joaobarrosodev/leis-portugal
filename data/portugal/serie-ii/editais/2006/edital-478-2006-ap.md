@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 3 - Para constar e devidos efeitos, se torna público este edital e outros de igual teor, que vão ser afixados nos locais de estilo, nas respectivas freguesias do município de Moimenta da Beira.
 
-E eu, António José Tavares Bondoso, Chefe de Divisão Administrativa, desta Câmara Municipal, o subscrevo.
+E eu, [nome], Chefe de Divisão Administrativa, desta Câmara Municipal, o subscrevo.
 
 8 de Novembro de 2006. - O Presidente da Câmara, José Agostinho Gomes Correia.
 

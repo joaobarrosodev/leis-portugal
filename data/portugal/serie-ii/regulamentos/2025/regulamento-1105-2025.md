@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -496,7 +498,7 @@ Zona II: Áreas identificadas como “Áreas de maior dinâmica urbanística” 
 
 Zona III: Restantes áreas do Concelho, à exceção das constantes da Zona IV.
 
-Zona IV: Freguesias da Boalhosa, Cabração, Labrujó, Rendufe, Vilar do Monte e Lugares de Airão (Poiares); Cerquido e Mãos (Estorãos); Vacariça, Cedofeitas, Lapa, Bemposta e S. Mamede (Refoios); Lastral e Arcela (Calheiros); Picaranha e S. Gens (Bárrio); Armada e Lavacido (Beiral); Felgueiras (Moreira do Lima); Camboa (Labruja), Paraíso (Gondufe); Armada (Serdedelo).
+Zona IV: Freguesias da Boalhosa, Cabração, Labrujó, Rendufe, Vilar do Monte e Lugares de Airão (Poiares); Cerquido e Mãos (Estorãos); Vacariça, Cedofeitas, Lapa, Bemposta e S. Mamede (Refoios); Lastral e Arcela (Calheiros); Picaranha e S. Gens (Bárrio); Armada e Lavacido (Beiral); Felgueiras ([nome]); Camboa (Labruja), Paraíso (Gondufe); Armada (Serdedelo).
 
 ###### Artigo 20.º — Taxa pela realização, manutenção e reforço de infraestruturas urbanísticas
 

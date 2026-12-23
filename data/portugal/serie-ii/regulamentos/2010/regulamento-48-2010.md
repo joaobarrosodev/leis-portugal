@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2450030:por
 title: Regulamento n.º 48/2010
 short_title: null
-summary: Projecto de regulamento de hasta pública para arrendamento dos estabalecimentos localizados na Rua de Alves Redol,
-  7 e 9, em Vila Franca de Xira, denominado «Café Central», e do bar das piscinas municipais, situado no Complexo Municipal
-  de Desporto, Recreio e Lazer, em Vila Franca de Xira
+summary: Projecto de regulamento de hasta pública para arrendamento dos estabalecimentos localizados na Rua [morada] e 9,
+  em Vila Franca de Xira, denominado «Café Central», e do bar das piscinas municipais, situado no Complexo Municipal de Desporto,
+  Recreio e Lazer, em Vila Franca de Xira
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,13 +112,13 @@ validation:
 
 # Regulamento n.º 48/2010
 
-Nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15/11, submete-se a apreciação pública pelo período de trinta dias úteis, o projecto de Regulamento de Hasta Pública para Arrendamento dos Estabelecimentos Localizados na Rua Alves Redol, n.º 7 e 9 em Vila Franca de Xira, denominada Café Central e do Bar das Piscinas Municipais, situado no Complexo Municipal de Desporto, Recreio e Lazer em Vila Franca de Xira, aprovado pela Câmara Municipal na sua reunião ordinária de 13 de Janeiro de 2010, conforme consta do [Edital n.º 12/2010](https://diariodarepublica.pt/dr/detalhe/edital/12-2010-2259978), afixado nos Paços do Município em 15 de Janeiro de 2010.
+Nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15/11, submete-se a apreciação pública pelo período de trinta dias úteis, o projecto de Regulamento de Hasta Pública para Arrendamento dos Estabelecimentos Localizados na Rua [morada] e 9 em Vila Franca de Xira, denominada Café Central e do Bar das Piscinas Municipais, situado no Complexo Municipal de Desporto, Recreio e Lazer em Vila Franca de Xira, aprovado pela Câmara Municipal na sua reunião ordinária de 13 de Janeiro de 2010, conforme consta do [Edital n.º 12/2010](https://diariodarepublica.pt/dr/detalhe/edital/12-2010-2259978), afixado nos Paços do Município em 15 de Janeiro de 2010.
 
 Regulamento de Hasta Pública para Arrendamento dos Estabelecimentos Localizados na Rua Alves Redol, n.º 7 e 9 em Vila Franca de Xira, denominado Café Central e do Bar das Piscinas Municipais, Situado no Complexo Municipal de Desporto, Recreio e Lazer em Vila Franca de Xira.
 
 Nota Justificativa
 
-O município de Vila Franca de Xira é proprietário dos espaços comerciais localizados em Vila Franca de Xira, denominados Café Central e Bar das Piscinas, respectivamente na Rua Alves Redol, n.º 7 e 9 no Complexo Municipal de Desporto, Recreio e Lazer de Vila Franca de Xira.
+O município de Vila Franca de Xira é proprietário dos espaços comerciais localizados em Vila Franca de Xira, denominados Café Central e Bar das Piscinas, respectivamente na Rua [morada] e 9 no Complexo Municipal de Desporto, Recreio e Lazer de Vila Franca de Xira.
 
 O Decreto-Lei n.º 280/07, de 7 de Agosto veio estabelecer as disposições gerais e comuns sobre a gestão de bens imóveis dos domínios públicos do estado, das regiões autónomas e das autarquias locais, bem como, o regime jurídico de gestão dos bens imóveis do domínio privado do estado e dos institutos públicos.
 
@@ -194,7 +196,7 @@ b) O Bar das Piscinas Municipais localiza-se em parte do r/c do prédio urbano d
 
 7 - Não é permitido o trespasse ou cedência dos estabelecimentos sem autorização escrita da Câmara Municipal.
 
-8 - A renda deve ser paga na Tesouraria da Câmara Municipal na sede do Município ou através de transferência bancária para a conta do Município com o NIB 0035 0873 00002408932 24 até ao dia 8 de cada mês.
+8 - A renda deve ser paga na Tesouraria da Câmara Municipal na sede do Município ou através de transferência bancária para a conta do Município com o NIB [número] até ao dia 8 de cada mês.
 
 9 - As rendas serão actualizadas anualmente de acordo com o índice da inflação publicado pelo INE no dia 1 de Janeiro de cada ano e as actualizações serão comunicadas aos inquilinos pelo senhorio com 30 dias de antecedência através de carta registada com Aviso de Recepção para as moradas dos inquilinos constantes do contrato.
 

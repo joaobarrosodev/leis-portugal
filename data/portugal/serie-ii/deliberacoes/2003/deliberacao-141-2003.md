@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 141/2003. - Por deliberações do Conselho Superior dos Tribunais Administrativos e Fiscais de 2 de Dezembro de 2002:
 
-Dr. Mário Manuel Feliciano Rebelo, juiz de direito, a exercer funções como juiz auxiliar no Tribunal Tributário de 1.ª Instância de Leiria - nomeado, em comissão permanente de serviço, juiz do 1.º Juízo, 2.ª Secção, do Tribunal Tributário de 1.ª Instância de Lisboa.
+Dr. [nome], juiz de direito, a exercer funções como juiz auxiliar no Tribunal Tributário de 1.ª Instância de Leiria - nomeado, em comissão permanente de serviço, juiz do 1.º Juízo, 2.ª Secção, do Tribunal Tributário de 1.ª Instância de Lisboa.
 
-Dr. Luís Cândido de Carvalho Monterroso Miguéis Garcia, juiz de direito, a exercer funções como juiz auxiliar no Tribunal Tributário de 1.ª Instância de Santarém - nomeado, em comissão permanente de serviço, juiz do 1.º Juízo, 1.ª Secção, do Tribunal Tributário de 1.ª Instância de Lisboa.
+Dr. [nome], juiz de direito, a exercer funções como juiz auxiliar no Tribunal Tributário de 1.ª Instância de Santarém - nomeado, em comissão permanente de serviço, juiz do 1.º Juízo, 1.ª Secção, do Tribunal Tributário de 1.ª Instância de Lisboa.
 
 (Prazo para a posse: cinco dias.)
 

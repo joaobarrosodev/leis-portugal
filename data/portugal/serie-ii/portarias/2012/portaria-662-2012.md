@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3310763:por
 title: Portaria n.º 662/2012
 short_title: null
-summary: Classifica como monumento de interesse público o Chafariz de D. Maria I, no Largo do Chafariz de D. Maria I, Palmela,
-  freguesia de Palmela, concelho de Palmela, distrito de Setúbal, e procede à fixação da respetiva zona especial de proteção
+summary: Classifica como monumento de interesse público o [nome] I, no Largo do Chafariz de D. Maria I, Palmela, freguesia
+  de Palmela, concelho de Palmela, distrito de Setúbal, e procede à fixação da respetiva zona especial de proteção
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,15 +104,15 @@ validation:
 
 # Portaria n.º 662/2012
 
-O Chafariz de D. Maria I foi mandado edificar em 1792 sob patrocínio régio, para substituir um anterior, quinhentista, então arruinado. Constitui um interessante exemplar de arquitetura pública civil de finais de Setecentos, dominando o espaço urbano envolvente com o seu monumental espaldar retangular.
+O [nome] I foi mandado edificar em 1792 sob patrocínio régio, para substituir um anterior, quinhentista, então arruinado. Constitui um interessante exemplar de arquitetura pública civil de finais de Setecentos, dominando o espaço urbano envolvente com o seu monumental espaldar retangular.
 
-O monumento é uma obra de caráter cenográfico e imponente composição arquitetónica, típico exemplo de chafariz de inspiração barroca. No frontão, que enquadra as bicas da bacia central e os tanques laterais, estes destinados a lavagens e bebedouro de gado, destacam-se o brasão de D. Maria I e a heráldica da vila de Palmela.
+O monumento é uma obra de caráter cenográfico e imponente composição arquitetónica, típico exemplo de chafariz de inspiração barroca. No frontão, que enquadra as bicas da bacia central e os tanques laterais, estes destinados a lavagens e bebedouro de gado, destacam-se o brasão de [nome] I e a heráldica da vila de Palmela.
 
 As suas águas, das quais se abasteceu a população de Palmela ao longo do século xix e até meados do século xx, eram consideradas como tendo excelentes qualidades medicinais.
 
-O Chafariz de D. Maria I foi classificado como imóvel de interesse municipal, conforme edital de 14 de novembro de 2008 da Câmara Municipal de Palmela. Na sequência desta decisão, a própria autarquia solicitou a análise da viabilidade da classificação do imóvel como de interesse público, procedimento que agora se conclui.
+O [nome] I foi classificado como imóvel de interesse municipal, conforme edital de 14 de novembro de 2008 da Câmara Municipal de Palmela. Na sequência desta decisão, a própria autarquia solicitou a análise da viabilidade da classificação do imóvel como de interesse público, procedimento que agora se conclui.
 
-A classificação do Chafariz de D. Maria I tem por base os critérios do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, como o caráter matricial do bem, o seu valor estético, técnico e material intrínseco e a sua conceção arquitetónica e urbanística.
+A classificação do [nome] I tem por base os critérios do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, como o caráter matricial do bem, o seu valor estético, técnico e material intrínseco e a sua conceção arquitetónica e urbanística.
 
 A zona especial de proteção tem em consideração as características do local, incluindo o contexto urbano e paisagístico atual e a sua fixação visa salvaguardar a envolvente próxima do imóvel e a sua relação visual, direta e indireta, com o conjunto urbano onde se insere.
 
@@ -122,7 +124,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-É classificado como monumento de interesse público o Chafariz de D. Maria I, no Largo do Chafariz de D. Maria I, Palmela, freguesia de Palmela, concelho de Palmela, distrito de Setúbal, conforme planta de delimitação constante do anexo da presente portaria e que desta faz parte integrante.
+É classificado como monumento de interesse público o [nome] I, no Largo do Chafariz de D. Maria I, Palmela, freguesia de Palmela, concelho de Palmela, distrito de Setúbal, conforme planta de delimitação constante do anexo da presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

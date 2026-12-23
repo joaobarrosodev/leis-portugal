@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Manda o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 09-12-2008, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Alferes a seguir mencionados:
 
-ALF RC NIM 03932497 Manuel António da Silva Oliveira - CSTancos/StaMarg;
+ALF RC NIM [número] [nome] - CSTancos/StaMarg;
 
-ALF RC NIM 18157198 Humberto Manuel Santos Teixeira - RI 3;
+ALF RC NIM [número] [nome] - RI 3;
 
-ALF RC NIM 27858693 Maria Isabel Raposo Teodósio Bastos Alhinho - RI 3.
+ALF RC NIM [número] [nome] - RI 3.
 
 Por subdelegação do Exmo. Major General DARH, após subdelegação do Exmo. Tenente General AGE, por delegação de S. Ex.ª o General CEME.
 

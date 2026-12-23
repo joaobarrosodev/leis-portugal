@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,47 +86,47 @@ validation:
 
 Deliberação n.º 262/2006 - AP. - Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia de 11 de Janeiro de 2006:
 
-Ana Maria Gomes Oliveira Pereira - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
 
-Susana Maria Amorim Pereira - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
 
-Maria Sofia Lima Moreira Santos - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
 
-Maria Elisabete Silva Ribeiro - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
 
-Mercedes Santos Teixeira Coutinho - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
 
-Filomena Maria Silva Santos - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
 
-Teresa Jesus Silva Sousa Alves - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
 
-Ema Pereira Lopes Ramos - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
 
-Maria Almerinda Silva Correia Barbosa - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
 
-Deolinda Maria Azevedo Ribeiro Ferreira - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
 
-Alzira Maria Alves De Sousa - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
 
-Maria Teresa Quelhas Costa - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
 
-Susana Maria Nunes Gonçalves - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
 
-Maria Conceição Fonseca Costa - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
 
-Maria Luísa Silva Correia Ascensão - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
 
-Albina Conceição Carvalho Santos Fonseca - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
 
-Ana Maria Borges Sousa - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 1.º escalão, índice 269, com efeitos a 9 de Dezembro de 2005.
 
-Maria Laura Guedes Pereira Reis Cardoso - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
 
-Maria Rosa Magalhães Pereira - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeada assistente administrativa especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
 
-Luís Manuel Noura Grabulho - nomeado assistente administrativo especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
+[nome] - nomeado assistente administrativo especialista, 3.º escalão, índice 295, com efeitos a 9 de Dezembro de 2005.
 
-Flávia Soares Costa - nomeada assistente administrativa especialista, 2.º escalão, índice 280, com efeitos a 2 de Janeiro de 2006.
+[nome] - nomeada assistente administrativa especialista, 2.º escalão, índice 280, com efeitos a 2 de Janeiro de 2006.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

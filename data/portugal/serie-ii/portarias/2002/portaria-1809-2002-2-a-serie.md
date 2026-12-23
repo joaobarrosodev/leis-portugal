@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,182 +93,182 @@ Portaria n.º 1809/2002 (2.ª série). - Por portaria de 19 de Novembro de 2002 
 
 Infantaria:
 
-ALF INF 06977896, Henrique Rogério Gonçalves Martins.
+ALF INF [número], [nome].
 
-ALF INF 03462195, Nuno Alexandre Larangeiro Neto.
+ALF INF [número], [nome].
 
-ALF INF 14295496, Alexandre José Vieira Capote.
+ALF INF [número], [nome].
 
-ALF INF 15360694, Jorge Miguel Simões Pereira.
+ALF INF [número], [nome].
 
-ALF INF 01102495, João Nuno Saraiva Mota de Albuquerque.
+ALF INF [número], [nome].
 
-ALF INF 13890595, Pedro Miguel Ferreira Cavaleiro.
+ALF INF [número], [nome].
 
-ALF INF 14886795, Vítor Miguel Madeira da Costa.
+ALF INF [número], [nome].
 
-ALF INF 06405694, Ricardo Manuel dos Santos Camilo.
+ALF INF [número], [nome].
 
-ALF INF 07831596, Hugo Miguel Rodrigues Farinha.
+ALF INF [número], [nome].
 
-ALF INF 12793694, Bruno Alexandre Gradissimo de Oliveira.
+ALF INF [número], [nome].
 
-ALF INF 09868194, Pedro Miguel Vaz Pires Ferreira.
+ALF INF [número], [nome].
 
-ALF INF 34184793, Hugo José Duarte Ferreira.
+ALF INF [número], [nome].
 
-ALF INF 12488095, Pedro Manuel Cardoso da Costa.
+ALF INF [número], [nome].
 
-ALF INF 18073396, Hugo Miguel de Miranda Ribeiro Correia Barbedo.
+ALF INF [número], [nome].
 
-ALF INF 05762697, Nuno Alexandre de Sá e Figueiredo.
+ALF INF [número], [nome].
 
-ALF INF 07229995, Hugo Renato Dias Farinha.
+ALF INF [número], [nome].
 
-ALF INF 08545193, Jorge Leonardo Borges Gonçalves Soares.
+ALF INF [número], [nome].
 
-ALF INF 05092794, Rogério Paulo de Sousa e Falcão de Carvalho.
+ALF INF [número], [nome].
 
-ALF INF 13163696, Fausto Ferreira de Campos.
+ALF INF [número], [nome].
 
-ALF INF 10332495, Ricardo Jorge Capelo Marques.
+ALF INF [número], [nome].
 
-ALF INF 00641895, José Manuel Ferreira Ribeiro.
+ALF INF [número], [nome].
 
 Artilharia:
 
-ALF ART 02337795, Paulo Sérgio de Almeida Rodrigues.
+ALF ART [número], [nome].
 
-ALF ART 08096595, Henrique Manuel Mota de Azevedo.
+ALF ART [número], [nome].
 
-ALF ART 15683195, António Costa Macedo Sousa Franco.
+ALF ART [número], [nome].
 
-ALF ART 13124096, Rodolfo Luís Carvalho Martins Gomes.
+ALF ART [número], [nome].
 
-ALF ART 08197896, Paulo Jorge Silva Póvoa.
+ALF ART [número], [nome].
 
-ALF ART 13782296, Artur Jorge Mendes Ribeiro de Sousa Alves.
+ALF ART [número], [nome].
 
-ALF ART 04908095, João Paulo Pata Serpa.
+ALF ART [número], [nome].
 
-ALF ART 14952096, João Miguel de Oliveira Capitulino.
+ALF ART [número], [nome].
 
-ALF ART 14237795, Cláudia Isabel Carvalho Vinhas.
+ALF ART [número], [nome].
 
-ALF ART 17158895, José Miguel Sequeira Maldonado.
+ALF ART [número], [nome].
 
-ALF ART 14574194, António Rogério Afonso Lopes.
+ALF ART [número], [nome].
 
-ALF ART 12688495, Ricardo Jorge Cardoso Martins da Assunção.
+ALF ART [número], [nome].
 
 Cavalaria:
 
-ALF CAV 19438195, Mário Rocha Silva.
+ALF CAV [número], [nome].
 
-ALF CAV 19066496, Duarte Jorge Heitor Caldeira.
+ALF CAV [número], [nome].
 
-ALF CAV 02647195, Duarte Miguel de Carvalho Cigre.
+ALF CAV [número], [nome].
 
-ALF CAV 27431793, Venâncio José Couto Leitão.
+ALF CAV [número], [nome].
 
-ALF CAV 03918794, Pedro Nuno Antunes Ferreira.
+ALF CAV [número], [nome].
 
-ALF CAV 15191496, José Manuel dos Santos Guilherme.
+ALF CAV [número], [nome].
 
-ALF CAV 16466194, Fernando Jorge Ferreira Lopes.
+ALF CAV [número], [nome].
 
-ALF CAV 04290295, Luís Pedro Ferreira Leite dos Santos Aleiro.
+ALF CAV [número], [nome].
 
-ALF CAV 09235394, Pedro Miguel Tavares Cabral.
+ALF CAV [número], [nome].
 
-ALF CAV 02588495, Hugo Duarte Benevides Pamplona de Sousa.
+ALF CAV [número], [nome].
 
 Administração militar:
 
-ALF ADMIL 12998096, José Augusto de Sousa Silveira
+ALF ADMIL [número], [nome]
 
-Ten Grad ADMIL 36931292, Artur Manuel Vieira Saraiva.
+Ten Grad ADMIL [número], [nome].
 
-ALF ADMIL 14093195, Nuno Miguel Cardoso Dias.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 18089896, António Marco Sá Machado.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 15307996, Eurico Manuel Vinhais Ribeiro.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 11279196, Nuno Ricardo Henriques.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 17760595, Elisa Maria Fernandes Coimbra.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 06820195, João Miguel Correia da Silva Tavares.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 03604396, Rui Filipe Ponteiro Henriques.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 05630394, José António Lourenço Campos Ramos.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 30916993, Jorge Manuel Sousa Santos.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 08724495, Merceana Maria Rebelo Pereira.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 04059395, Ana Margarida Henriques Arsénio.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 16333096, Luís Vítor Gomes Pinto.
+ALF ADMIL [número], [nome].
 
 Técnicos de exploração das transmissões:
 
-ALF TEXPTM 18802487, João Pedro de Oliveira Vicente.
+ALF TEXPTM [número], [nome].
 
-ALF TEXPTM 11406289, Paulo Jorge Rodrigues Calado.
+ALF TEXPTM [número], [nome].
 
-ALF TEXPTM 13693884, Mário Jorge Alves da Silva.
+ALF TEXPTM [número], [nome].
 
-ALF TEXPTM 17582884, Faustino Carlos Paiva Pereirinha.
+ALF TEXPTM [número], [nome].
 
 Técnicos de manutenção de material:
 
-ALF TMANMAT 08559583, Daniel Paiva Couto Abrantes.
+ALF TMANMAT [número], [nome].
 
-ALF TMANMAT 11061988, Albano Armando de Carvalho Pereira.
+ALF TMANMAT [número], [nome].
 
-ALF TMANMAT 09310188, Joaquim Manuel Carvalho Fernandes.
+ALF TMANMAT [número], [nome].
 
-ALF TMANMAT 05542186, Paulo Jorge Paulino Barata.
+ALF TMANMAT [número], [nome].
 
-ALF TMANMAT 03797985, Jeremias Joaquim Ferrugento Cardoso.
+ALF TMANMAT [número], [nome].
 
 Chefes de bandas de música:
 
-ALF CBMUS 07315888, João Fernando Afonso Sousa Cerqueira.
+ALF CBMUS [número], [nome].
 
-ALF CBMUS 12720785, João António Soares Ribeiro de Oliveira.
+ALF CBMUS [número], [nome].
 
 Técnicos de pessoal e secretariado:
 
-ALF TPSSECR 02685784, João Manuel Gonçalves Videira Afonso.
+ALF TPSSECR [número], [nome].
 
-ALF TPSSECR 11434682, José Carlos da Cruz Ferreira.
+ALF TPSSECR [número], [nome].
 
-ALF TPSSECR 13791784, Jorge Humberto Ferra Duarte.
+ALF TPSSECR [número], [nome].
 
-ALF TPSSECR 03033486, Luís António Borges Correia.
+ALF TPSSECR [número], [nome].
 
 Técnicos de transportes:
 
-ALF TTRANS 02508983, Manuel Luís Matias.
+ALF TTRANS [número], [nome].
 
-ALF TTRANS 10207685, Rui Manuel Pereira de Paiva.
+ALF TTRANS [número], [nome].
 
-ALF TTRANS 08139484, Jorge Manuel Ferreira dos Santos.
+ALF TTRANS [número], [nome].
 
-ALF TTRANS 07770283, José António Pratas Guerreiro.
+ALF TTRANS [número], [nome].
 
-ALF TTRANS 00465286, Lourenço Gomes Lopes.
+ALF TTRANS [número], [nome].
 
 Técnicos de enfermagem de diagnóstico e terapêutica:
 
-ALF TEDT 15617089, Rui Manuel Caldeira Curião.
+ALF TEDT [número], [nome].
 
-ALF TEDT 14359089, Pedro Jorge Alagoa João.
+ALF TEDT [número], [nome].
 
 Estes oficiais contam a antiguidade do novo posto desde 1 de Outubro de 2002, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos da n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto. Ficam inscritos na lista geral de antiguidade do seu quadro especial, nos termos do n.º 1 do artigo 178.º do EMFAR.
 
-20 Novembro de 2002. - O Chefe da Repartição, José Caetano de Almeida e Sousa. COR ART.
+20 Novembro de 2002. - O Chefe da Repartição, [nome]. COR ART.

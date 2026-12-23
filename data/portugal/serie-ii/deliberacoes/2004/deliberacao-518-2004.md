@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,23 +108,23 @@ Deliberação n.º 518/2004. - Torna-se público que o conselho administrativo d
 
 1) Delegar no presidente do conselho directivo, João Benjamim Rodrigues Pereira, as competências que lhe são atribuídas para a prática dos actos decisórios no âmbito dos Decretos-Leis n.os [197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e [59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março, praticando, neste último, os actos inerentes ao dono da obra. A presente delegação é conferida com a possibilidade de subdelegação;
 
-2) Delegar no vice-presidente do conselho directivo, Nuno Miguel Fonseca Ferreira, a competência para autorizar a realização de despesas com aquisição de bens e serviços, por ajuste directo, até ao montante de Euro 4987,98 relacionadas com as funções e competências que lhe forem delegadas pelo presidente do conselho directivo, nos termos do artigo 22.º dos Estatutos do Instituto Superior de Engenharia de Coimbra;
+2) Delegar no vice-presidente do conselho directivo, [nome], a competência para autorizar a realização de despesas com aquisição de bens e serviços, por ajuste directo, até ao montante de Euro 4987,98 relacionadas com as funções e competências que lhe forem delegadas pelo presidente do conselho directivo, nos termos do artigo 22.º dos Estatutos do Instituto Superior de Engenharia de Coimbra;
 
-3) Delegar no vice-presidente do conselho directivo, Jorge Augusto Castro Neves Barbosa, a competência para autorizar a realização de despesas com aquisição de bens e serviços, por ajuste directo, até ao montante de Euro 4987,98 relacionadas com as funções e competências que lhe forem delegadas pelo presidente do conselho directivo, nos termos do artigo 22.º dos Estatutos do Instituto Superior de Engenharia de Coimbra;
+3) Delegar no vice-presidente do conselho directivo, [nome], a competência para autorizar a realização de despesas com aquisição de bens e serviços, por ajuste directo, até ao montante de Euro 4987,98 relacionadas com as funções e competências que lhe forem delegadas pelo presidente do conselho directivo, nos termos do artigo 22.º dos Estatutos do Instituto Superior de Engenharia de Coimbra;
 
 4) Delegar nos presidentes dos Departamentos de Engenharia Civil, Electrotécnica, Informática e de Sistemas, Mecânica, Química e de Física/Matemática, a competência para autorizar, de acordo com as verbas afectas a funcionamento e capital no plano de actividades, a realização de despesas com aquisição de bens e serviços relacionados com a gestão dos respectivos departamentos, por ajuste directo, até ao montante de Euro 4987,98 exceptuando-se as prestações de serviço e colaborações de pessoal;
 
-5) Delegar no responsável pelos Serviços Administrativos e Financeiros, Augusto Almeida Assis, as funções e competências estabelecidas no artigo 73.º dos Estatutos do Instituto Superior de Engenharia de Coimbra, bem como o pagamento de despesas através de fundo de maneio até Euro 500;
+5) Delegar no responsável pelos Serviços Administrativos e Financeiros, [nome], as funções e competências estabelecidas no artigo 73.º dos Estatutos do Instituto Superior de Engenharia de Coimbra, bem como o pagamento de despesas através de fundo de maneio até Euro 500;
 
-6) Delegar na responsável pelos Serviços Académicos, Maria do Carmo Oliveira Carvalho Mateus, a autorização para a restituição de emolumentos e propinas;
+6) Delegar na responsável pelos Serviços Académicos, [nome], a autorização para a restituição de emolumentos e propinas;
 
-7) Delegar na responsável pelos Serviços de Pessoal, Sandra Isabel Gonçalves do Amaral Simões, a autorização para pagamento de despesas inerentes ao apoio geral e expediente até Euro 500;
+7) Delegar na responsável pelos Serviços de Pessoal, [nome], a autorização para pagamento de despesas inerentes ao apoio geral e expediente até Euro 500;
 
-8) Delegar na responsável pela Biblioteca, Ana Mafalda Mesquita Carvalho Sousa Machado, a autorização para pagamento de despesas relacionadas com a sua área de coordenação até Euro 500;
+8) Delegar na responsável pela Biblioteca, [nome], a autorização para pagamento de despesas relacionadas com a sua área de coordenação até Euro 500;
 
-9) Delegar na responsável pelo Gabinete de Relações Públicas e Apoio ao Estudante, Alda Maria Ferreira Antunes, autorização para pagamento de despesas relacionadas com a sua área de coordenação até Euro 500;
+9) Delegar na responsável pelo Gabinete de Relações Públicas e Apoio ao Estudante, [nome], autorização para pagamento de despesas relacionadas com a sua área de coordenação até Euro 500;
 
-10) Delegar no técnico responsável pelo Gabinete Técnico de Manutenção e Instalação, José Miguel Ferreira Coelho, e no chefe de secção do Aprovisionamento e Património, José Rui Monteiro de Almeida, a competência para autorizar despesas com aquisição de bens e serviços relacionadas com a sua área de coordenação, até ao montante de Euro 500, bem como o seu pagamento através de fundo de maneio;
+10) Delegar no técnico responsável pelo Gabinete Técnico de Manutenção e Instalação, [nome], e no chefe de secção do Aprovisionamento e Património, [nome], a competência para autorizar despesas com aquisição de bens e serviços relacionadas com a sua área de coordenação, até ao montante de Euro 500, bem como o seu pagamento através de fundo de maneio;
 
 11) A presente delegação e subdelegação de competências é feita sem prejuízo dos poderes de avocação, supervisão e revogação previstos na lei;
 

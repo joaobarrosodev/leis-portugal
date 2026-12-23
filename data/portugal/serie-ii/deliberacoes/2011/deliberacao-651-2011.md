@@ -4,7 +4,7 @@ id: pt:dre:2540365:por
 title: Deliberação n.º 651/2011
 short_title: null
 summary: Nomeação, em regime de substituição, da directora do Centro de Educação e Desenvolvimento Santa Catarina, a licenciada
-  Maria Eugénia Simões Vieira Duarte
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,47 +101,17 @@ Considerando que cessou no seu termo, a 31 de Janeiro de 2011, a comissão de se
 
 Considerando a natural morosidade das formalidades e diligências para a promoção e realização do procedimento concursal para recrutamento e provimento do cargo dirigente em apreço, e atenta a natureza das competências ao mesmo cometidas,
 
-Considerando que a licenciada Maria Eugénia Simões Vieira Duarte, técnica superior do mapa de pessoal da Direcção-Geral da Segurança Social, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Directora do Centro de Educação e Desenvolvimento Santa Catarina,
+Considerando que a licenciada [nome], técnica superior do mapa de pessoal da Direcção-Geral da Segurança Social, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Directora do Centro de Educação e Desenvolvimento Santa Catarina,
 
 O Conselho Directivo deliberou, em 3 de Fevereiro 2010, o seguinte:
 
-a) Nomear a licenciada Maria Eugénia Simões Vieira Duarte, Directora do Centro de Educação e Desenvolvimento Santa Catarina, cargo de direcção intermédia de 1.º grau da Administração Pública, conforme o disposto no n.º 4 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro,
+a) Nomear a licenciada [nome], Directora do Centro de Educação e Desenvolvimento Santa Catarina, cargo de direcção intermédia de 1.º grau da Administração Pública, conforme o disposto no n.º 4 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro,
 
 b) A presente nomeação é feita em regime de substituição, nos termos e para os efeitos previstos no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto; e produz efeitos a 1 de Fevereiro de 2011.
 
 Nota Curricular
 
-Maria Eugénia Simões Vieira Duarte
-
-Licenciatura em Serviço Social, pelo Instituto Superior de Serviço Social de Lourenço Marques - Moçambique, concluída em 1974, com 14 valores;
-
-Assessora do quadro de pessoal da Direcção-Geral de Segurança Social;
-
-Em regime de Comissão de Serviço na Casa Pia de Lisboa, desde Agosto de 2006.
-
-Síntese das funções desempenhadas:
-
-Directora Executiva do Centro de Educação e Desenvolvimento de Santa Catarina, desde Agosto de 2006;
-
-Assessora da Presidente da Comissão Instaladora da Casa Pia de Lisboa;
-
-Directora de Unidade da Área de Programas de Inserção e Desenvolvimento Integrado, do Instituto de Segurança Social, IP;
-
-Assessora do Gabinete da Gestora do "Eixo 5 - Promoção do Desenvolvimento Social", do Programa Operacional Emprego e Formação e Desenvolvimento Social;
-
-Assessora do Gabinete da Comissária da Região Sul da Luta Contra a Pobreza;
-
-Participação em vários grupos de trabalho nacionais em representação da Direcção-Geral da Acção Social, nas reuniões técnicas na Comissão Europeia, relacionados com a acção social, pobreza e exclusão social, designadamente, enquanto membro permanente do grupo de trabalho, de seguimento do II Fórum Europeu de Política Social, realizado em Bruxelas.
-
-Funções técnicas e de coordenação de vários projectos de intervenção comunitária, no Centro Regional de Segurança Social de Setúbal, designadamente e entre outros, os projectos "Unidade de Orientação Educativa", "Desenvolvimento Comunitário do Vale da Amoreira", "Programa Interministerial de Promoção do Sucesso Educativo";
-
-Co-autora de diversos documentos e ou artigos técnicos, designadamente, "Privacidade das crianças em acolhimento institucional" num livro de homenagem ao Dr Rui Epifânio", "100 anos de Trabalho Social" Drª Helena Mouro e Dulce Simões, "Acção Social e a Política de Família/Protecção Social", "Novas Problemáticas: Questões de Intervenção Social" e "Manual para a Inserção";
-
-Monitora de acções de formação para técnicos superiores sobre vários temas relacionados com a Acção Social;
-
-Formadora no sistema de formação on line, "Tutores do espaço virtual de Formação";
-
-Docente de vários cursos de Pós-graduação.
+[…]
 
 17 de Fevereiro de 2011. - A Presidente do Conselho Directivo, Maria Cristina Ricardo Inês Fangueiro.
 

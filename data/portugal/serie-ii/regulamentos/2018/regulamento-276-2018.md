@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -326,7 +328,7 @@ Consideram-se navios especiais, aqueles que se enquadrem nas seguintes condiçõ
 
 5 - Trens de reboque;
 
-6 - Navios que transportem "Mercadorias Perigosas", classificadas como tal nos termos do Código "International Maritime Dangerous Goods (IMDG), do capítulo 17 do Código "International Code for the Construction and Equipment of Ships carrying Dangerous Chemicals in Bulk" (IBC) e do capítulo 19 do Código "International Code of the Construction and Equipment of Ships Carrying Liquified Gases in Bulk" (IGC), incluindo os materiais radioativos constantes do Código "International Code for the Safe Carriage of Packaged.
+6 - Navios que transportem "Mercadorias Perigosas", classificadas como tal nos termos do Código "International Maritime Dangerous Goods (IMDG), do capítulo 17 do Código "International Code for the Construction and Equipment of Ships carrying Dangerous Chemicals in Bulk" (IBC) e do capítulo 19 do Código "International Code of the Construction and Equipment of [nome] in Bulk" (IGC), incluindo os materiais radioativos constantes do Código "International Code for the Safe Carriage of Packaged.
 
 2.5.3 - O pedido para a entrada ou saída de trens de reboque, dirigido à Autoridade Portuária, deve identificar o responsável pelo trem de reboque.
 

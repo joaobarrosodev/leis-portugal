@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,44 +90,44 @@ validation:
 
 Por deliberação do conselho de administração deste Hospital de 29 de Agosto de 2007, foi autorizada a prorrogação do regime de horário acrescido aos seguintes enfermeiros a partir de 1 de Outubro de 2007, até à finalização do concurso para enfermeiro especialista de saúde materna e obstétrica:
 
-Maria Manuela Mamede Palma, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Antonieta Vicente Mendes Murcho, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria de Fátima Figueiredo Brito, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria de Lurdes Tiago do Carmo, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Ana Paula Santos Ferreira Marques Lucas, enfermeira especialista.
+[nome], enfermeira especialista.
 
 Por deliberação do conselho de administração deste Hospital de 19 de Setembro de 2007, foi autorizada a prorrogação do regime de horário acrescido aos seguintes enfermeiros a partir de 1 de Outubro de 2007, até conhecimento do número de quotas atribuídas pela ARS, I. P., de acordo com o [Decreto-Lei n.º 276-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-a-2007-569685), de 31 de Julho:
 
-Maria Fernanda Henriques Pereira de Melo, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Cidália Maria Faísca Guerreiro, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Maria Manuel Bento Reis Vieira, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Aldina Gonçalves Costa Campos, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria de Fátima Serra Fernandes Nunes, enfermeira graduada.
+[nome], enfermeira graduada.
 
-José Fernando Vieira dos Santos, enfermeiro-chefe.
+[nome], enfermeiro-chefe.
 
-Maria Cecília Gaio, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Madalena Coelho Fantasia Lourenço, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Antónia Maria Reis Nabais, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Isabel Maria Eusébio Higino, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Odília Maria Raposo de Medeiros, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Cidália Maria Martins Cavaco, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Jaime Dias Ferreira, enfermeiro-chefe.
+[nome], enfermeiro-chefe.
 
-Por deliberação do conselho de administração deste Hospital de 29 de Agosto de 2007, foi autorizada a cessação do regime de horário acrescido à enfermeira graduada Maria Célia Ginja Figueira a partir de 27 de Outubro de 2007.
+Por deliberação do conselho de administração deste Hospital de 29 de Agosto de 2007, foi autorizada a cessação do regime de horário acrescido à enfermeira graduada [nome] a partir de 27 de Outubro de 2007.
 
 29 de Outubro de 2007. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

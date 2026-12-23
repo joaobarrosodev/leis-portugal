@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ validation:
 
 Regulamento dos Transportes Rodoviários Locais Coletivos de Passageiros Interfreguesias do Município de Arruda dos Vinhos
 
-TUA-CASA (Transporte Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, S. Tiago dos Velhos e Arruda)
+TUA-CASA (Transporte Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, [nome])
 
 André Filipe dos Santos Matos Rijo, Presidente da Câmara Municipal de Arruda dos Vinhos
 
@@ -135,7 +137,7 @@ O referido regulamento entra em vigor no dia 17 de março de 2020 e o seu conte�
 
 Regulamento dos Transportes Rodoviários Locais Coletivos de Passageiros Interfreguesias do Município de Arruda Dos Vinhos
 
-TUA-CASA (Transportes Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, S. Tiago dos Velhos e Arruda)
+TUA-CASA (Transportes Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, [nome])
 
 Preâmbulo
 
@@ -173,7 +175,7 @@ O presente Regulamento enquadra-se no disposto na [Lei n.º 52/2015](https://dia
 
 1 - Através do presente Regulamento são estabelecidas e definidas as regras e condições a que devem obedecer o funcionamento e a utilização do sistema de transportes rodoviários locais coletivos de passageiros interfreguesias do Município de Arruda dos Vinhos.
 
-2 - O sistema referido no número anterior terá a designação de TUA-CASA (Transportes Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, S. Tiago dos Velhos e Arruda).
+2 - O sistema referido no número anterior terá a designação de TUA-CASA (Transportes Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, [nome]).
 
 3 - A designação mencionada no número anterior poderá ser alterada mediante deliberação fundamentada da Câmara Municipal.
 

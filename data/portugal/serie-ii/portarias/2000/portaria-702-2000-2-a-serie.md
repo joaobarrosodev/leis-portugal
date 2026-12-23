@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 702/2000 (2.ª série)
 
-Portaria n.º 702/2000 (2.ª série). - O Instituto Estradas de Portugal solicitou a cessão de três terrenos, resprespectivamente com as áreas de 14 640 m2, 9858 m2 e 8630 m2, sitos na freguesia de Vidais, concelho das Caldas da Rainha, distrito de Leiria, os quais se encontram inscritos na matriz predial rústica da mesma freguesia sob os artigos 542, 590 e 611, para integração na estrutura viária da A-15.
+Portaria n.º 702/2000 (2.ª série). - O Instituto Estradas de Portugal solicitou a cessão de três terrenos, resprespectivamente com as áreas de 14 640 m2, 9858 m2 e 8630 m2, sitos na freguesia de Vidais, concelho das Caldas da Rainha, distrito de Leiria, os quais se encontram inscritos na matriz predial rústica da mesma freguesia sob os artigos [número], para integração na estrutura viária da A-15.
 
 Assim:
 

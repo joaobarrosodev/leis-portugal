@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ validation:
 
 Deliberação do Conselho de Gestão da Universidade de Coimbra, tomada na reunião de 14 de dezembro de 2012:
 
-Nos termos do disposto no n.º 3 do artigo 95.º do Regime Jurídico das Instituições de Ensino Superior, constante da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, no n.º 1 do artigo 9.º, na alínea c) do n.º 1 do artigo 25.º, no artigo 28.º e no n.º 2 do artigo 51.º dos Estatutos da Universidade de Coimbra, constantes do [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382) (2.ª série) nos n.os 1 e 2 do artigo 6.º do Regulamento dos Serviços de Ação Social da Universidade de Coimbra, no artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, nos artigos 36.º e 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro e nos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Gestão delibera delegar no Administrador dos Serviços de Ação Social da Universidade de Coimbra (SASUC), licenciado José Domingos Pires Marques designado, em regime de substituição, durante o período de ausência justificada da titular do cargo, no âmbito dos respetivos Serviços e sem possibilidade de subdelegação nos dirigentes dos SASUC, a competência para, nos termos da lei vigente e das normas e regulamentos internos da Universidade:
+Nos termos do disposto no n.º 3 do artigo 95.º do Regime Jurídico das Instituições de Ensino Superior, constante da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, no n.º 1 do artigo 9.º, na alínea c) do n.º 1 do artigo 25.º, no artigo 28.º e no n.º 2 do artigo 51.º dos Estatutos da Universidade de Coimbra, constantes do [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382) (2.ª série) nos n.os 1 e 2 do artigo 6.º do Regulamento dos Serviços de Ação Social da Universidade de Coimbra, no artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, nos artigos 36.º e 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro e nos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Gestão delibera delegar no Administrador dos Serviços de Ação Social da Universidade de Coimbra (SASUC), licenciado [nome] designado, em regime de substituição, durante o período de ausência justificada da titular do cargo, no âmbito dos respetivos Serviços e sem possibilidade de subdelegação nos dirigentes dos SASUC, a competência para, nos termos da lei vigente e das normas e regulamentos internos da Universidade:
 
 a) Autorizar a prática das modalidades de horário previstas no Regime de Contrato de Trabalho em Funções Públicas (RCTFP), aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, nos Regulamentos dos SASUC e da Universidade de Coimbra sobre esta matéria, bem como em instrumento de regulamentação coletiva de trabalho, tendo em consideração o parecer dos responsáveis pelos trabalhadores em causa.
 

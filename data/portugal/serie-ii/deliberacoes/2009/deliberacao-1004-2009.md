@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Por deliberação do Conselho Directivo da Administração Central do Sistema de Saúde, I. P., de 25.11.2008, no uso de competência subdelegada pelo Secretário de Estado Adjunto e da Saúde:
 
-Altino Armelim Sá de Almeida - promovido a administrador do 1.º grau do quadro único de administradores hospitalares, com efeitos reportados a 15 de Fevereiro de 2006.
+[nome] - promovido a administrador do 1.º grau do quadro único de administradores hospitalares, com efeitos reportados a 15 de Fevereiro de 2006.
 
-António Manuel Ascenso de Sousa Gomes - promovido a administrador do 2.º grau do quadro único de administradores hospitalares, com efeitos reportados a 05 de Fevereiro de 1990.
+[nome] - promovido a administrador do 2.º grau do quadro único de administradores hospitalares, com efeitos reportados a 05 de Fevereiro de 1990.
 
 12 de Dezembro de 2008. - O Presidente do Conselho Directivo, Manuel Teixeira.
 

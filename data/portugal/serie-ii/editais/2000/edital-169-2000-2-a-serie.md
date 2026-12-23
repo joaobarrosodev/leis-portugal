@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,18 +158,18 @@ Presidente - Licenciada Maria da Graça Pinheiro das Neves Veloso Paes de Faria,
 
 Vogais efectivos:
 
-Doutora Maria Helena Pereira de Figueiredo Cardoso, professora-coordenadora do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
+Doutora [nome], professora-coordenadora do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
 
-Licenciada Maria Susana Ferreira Duarte Silva Marreiros, professora-coordenadora do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
+Licenciada [nome], professora-coordenadora do quadro do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
 
-Doutor Rui Alberto Gonçalves da Silva, professor-coordenador do quadro do Instituto Superior de Engenharia, do Instituto Politécnico do Porto.
+Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia, do Instituto Politécnico do Porto.
 
-Doutor Alfredo Barbosa Henriques, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Jorge Manuel Rodrigues Crispim Romão, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutora Margarida Maria Telo da Gama, professora catedrática da Faculdade de Ciências da Universidade de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutor Rui Namorado Rosa, professor catedrático da Universidade de Évora.
+Doutor [nome], professor catedrático da Universidade de Évora.
 
 16 de Fevereiro de 2000. - A Presidente do Conselho Directivo, Maria da Graça Pinheiro das Neves Veloso Paes de Faria.

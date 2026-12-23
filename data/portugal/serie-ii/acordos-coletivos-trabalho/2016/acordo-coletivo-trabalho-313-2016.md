@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:74226508:por
 title: Acordo Coletivo de Trabalho n.º 313/2016
 short_title: null
-summary: Acordo coletivo de empregador público celebrado entre a União de Freguesias de Santa Clara e Castelo Viegas e o SINTAP
+summary: Acordo coletivo de empregador público celebrado entre a União de Freguesias de Santa Clara e [nome] e o SINTAP
 jurisdiction: portugal
 territory: null
 document_type: acordo-coletivo-trabalho
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,25 +97,25 @@ validation:
 
 # Acordo coletivo de trabalho n.º 313/2016
 
-Acordo Coletivo de Empregador Público entre a União de Freguesias de Santa Clara e Castelo Viegas e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
+Acordo Coletivo de Empregador Público entre a União de Freguesias de Santa Clara e [nome] e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
 
 Preâmbulo
 
 Considerando que a Lei Geral do Trabalho em Funções Públicas, aprovado pela Lei n.º [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, define um conjunto de matérias que podem ser objeto de regulamentação coletiva de trabalho;
 
-Considerando que a União de Freguesias de Santa Clara e Castelo Viegas, empenhada na maior eficácia e eficiência dos seus serviços, entende que a matéria da organização e duração do tempo de trabalho é merecedora de concreto ajustamento à realidade e especificidades próprias, justificando a celebração de Acordo que introduza o necessário ajustamento dos períodos de duração, semanal e diária de trabalho, às concretas necessidades e exigências dos serviços, proporcionando, em simultâneo, melhores condições de trabalho e de conciliação entre a vida profissional e pessoal dos seus trabalhadores, elevando, desse modo, níveis de motivação e produtividade.
+Considerando que a União de Freguesias de Santa Clara e [nome], empenhada na maior eficácia e eficiência dos seus serviços, entende que a matéria da organização e duração do tempo de trabalho é merecedora de concreto ajustamento à realidade e especificidades próprias, justificando a celebração de Acordo que introduza o necessário ajustamento dos períodos de duração, semanal e diária de trabalho, às concretas necessidades e exigências dos serviços, proporcionando, em simultâneo, melhores condições de trabalho e de conciliação entre a vida profissional e pessoal dos seus trabalhadores, elevando, desse modo, níveis de motivação e produtividade.
 
 É estabelecido, neste contexto, o presente Acordo Coletivo de Empregador Público, entre:
 
 O Empregador Público:
 
-José Augusto Gomes da Silva Simão, Presidente da União de Freguesias de Santa Clara e Castelo Viegas
+José Augusto Gomes da Silva Simão, Presidente da União de Freguesias de Santa Clara e [nome]
 
 E o SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-José Ribeiro Jacinto dos Santos, Secretario Nacional e mandatário do SINTAP e
+[nome], Secretario Nacional e mandatário do SINTAP e
 
-Carlos Manuel Garção Ramos Bogalho, Secretario Nacional e mandatário do SINTAP
+[nome], Secretario Nacional e mandatário do SINTAP
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -121,7 +123,7 @@ Cláusula 1.ª
 
 Âmbito de Aplicação
 
-1 - O presente Acordo Coletivo de Empregador Público, abreviadamente designado por Acordo, aplica-se a todos trabalhadores em regime de contrato de trabalho em funções públicas que exercem funções na União de Freguesias de Santa Clara e Castelo Viegas, filiados nos sindicatos subscritores, bem como a todos os outros que, independentemente da sua filiação sindical, não deduzam oposição expressa nos termos do disposto no n.º 3, do artigo 370.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, doravante também designada por LTFP.
+1 - O presente Acordo Coletivo de Empregador Público, abreviadamente designado por Acordo, aplica-se a todos trabalhadores em regime de contrato de trabalho em funções públicas que exercem funções na União de Freguesias de Santa Clara e [nome], filiados nos sindicatos subscritores, bem como a todos os outros que, independentemente da sua filiação sindical, não deduzam oposição expressa nos termos do disposto no n.º 3, do artigo 370.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, doravante também designada por LTFP.
 
 2 - Para cumprimento do disposto no n.º 2 da alínea g) do artigo 365.º da LTFP, estima-se que serão abrangidos por este Acordo 8 trabalhadores.
 
@@ -617,13 +619,13 @@ Resolução de conflitos coletivos
 
 Pelo Empregador Público:
 
-José Augusto Gomes da Silva Simão - Presidente da União de Freguesias de Santa Clara e Castelo Viegas.
+José Augusto Gomes da Silva Simão - Presidente da União de Freguesias de Santa Clara e [nome].
 
 Pela Associação Sindical:
 
-José Ribeiro Jacinto dos Santos, na qualidade de Secretário Nacional e mandatário do SINTAP.
+[nome], na qualidade de Secretário Nacional e mandatário do SINTAP.
 
-Carlos Manuel Garção Ramos Bogalho, na qualidade de Secretário Nacional e mandatário do SINTAP.
+[nome], na qualidade de Secretário Nacional e mandatário do SINTAP.
 
 Depositado em 30 de março de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 176/2016, a fls. 28 do Livro n.º 2.
 

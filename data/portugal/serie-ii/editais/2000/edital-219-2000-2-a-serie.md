@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 219/2000 (2.ª série)
 
-Edital n.º 219/2000 (2.ª série). - Luís Miguel Cortez Mesquita de Brito, professor-coordenador e presidente, em exercício, do Instituto Politécnico de Viana do Castelo, faz saber que:
+Edital n.º 219/2000 (2.ª série). - [nome], professor-coordenador e presidente, em exercício, do Instituto Politécnico de Viana do Castelo, faz saber que:
 
 1 - Em conformidade com o [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, encontra-se aberto, pelo prazo de 30 dias, concurso de provas públicas com vista ao recrutamento de um professor-coordenador para o subgrupo disciplinar de Informática, área científica caracterizada por Sistemas de Informação, para provimento de um lugar do quadro de pessoal docente da Escola Superior de Tecnologia e Gestão, aprovado pela [Portaria n.º 376/96](https://diariodarepublica.pt/dr/detalhe/portaria/376-1996-406574), de 20 de Agosto.
 
@@ -136,14 +138,14 @@ Presidente - Presidente do Instituto Politécnico de Viana do Castelo.
 
 Vogais:
 
-Doutor António Costa Dias de Figueiredo, professor catedrático, Departamento de Engenharia Informática, Faculdade de Ciência e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático, Departamento de Engenharia Informática, Faculdade de Ciência e Tecnologia da Universidade de Coimbra.
 
-Doutor Nuno Manuel de Carvalho Ferreira Guimarães, professor associado com agregação, Departamento de Informática, Faculdade de Ciência da Universidade de Lisboa.
+Doutor [nome], professor associado com agregação, Departamento de Informática, Faculdade de Ciência da Universidade de Lisboa.
 
-Doutor Raul Fernando de Almeida Moreira Vidal, professor catedrático, Departamento de Engenharia Electrotécnica e Computadores, Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor catedrático, Departamento de Engenharia Electrotécnica e Computadores, Faculdade de Engenharia, da Universidade do Porto.
 
-Doutor José Manuel Esgalhado Valença, professor catedrático, Departamento de Informática, Escola de Engenharia da Universidade do Minho.
+Doutor [nome], professor catedrático, Departamento de Informática, Escola de Engenharia da Universidade do Minho.
 
-Doutor João Álvaro Brandão Sousa de Carvalho, professor associado, Departamento de Sistemas de Informação, Escola de Engenharia da Universidade do Minho.
+Doutor [nome], professor associado, Departamento de Sistemas de Informação, Escola de Engenharia da Universidade do Minho.
 
 6 de Março de 2000. - O Presidente, Miguel Brito.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ Para consulta, o documento, encontra-se nas sedes das juntas de freguesia e nos 
 
 Para constar e devidos efeitos se lavrou o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, Amélia de Matos Tavares Gomes, chefe da Repartição Financeira, em regime de substituição, chefe da Divisão Administrativa e Financeira, o subscrevi.
+E eu, [nome], chefe da Repartição Financeira, em regime de substituição, chefe da Divisão Administrativa e Financeira, o subscrevi.
 
 18 de Junho de 2001. - O Presidente da Câmara, António José de Oliveira Fonseca.
 
@@ -206,7 +208,7 @@ c) A contrato, em função de acordo reduzido a escrito por prazo não inferior 
 
 A) Estacionamento fixo, nas freguesias de Arões, Cepelos, Codal, Macieira de Cambra, Rôge, São Pedro de Castelões e Vila Cova de Perrinho, nos seguintes locais:
 
-Souto Mau - 1;
+[nome] - 1;
 
 Felgueira - 1;
 

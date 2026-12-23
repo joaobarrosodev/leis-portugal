@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1274,7 +1276,7 @@ Pão e outros produtos de panificação e pastelaria ... 15,80
 
 Produtos lácteos ... 28,43
 
-Peixe Fresco ... 26,32
+[nome] ... 26,32
 
 Peixe Congelado ... 27,37
 
@@ -1340,7 +1342,7 @@ Pão e outros produtos de panificação e pastelaria ... 147,37
 
 Produtos lácteos ... 263,17
 
-Peixe Fresco ... 242,12
+[nome] ... 242,12
 
 Peixe Congelado ... 260,02
 

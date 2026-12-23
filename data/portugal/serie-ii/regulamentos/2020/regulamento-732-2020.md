@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Regulamento n.º 732/2020
 
-A Egas Moniz - Cooperativa de Ensino Superior, CRL, entidade instituidora da Escola Superior de Saúde Egas Moniz e do Instituto Universitário Egas Moniz, procede à atualização do seu Regulamento de Propriedade Intelectual, [Regulamento n.º 637/2017](https://diariodarepublica.pt/dr/detalhe/regulamento/637-2017-114394775), publicado no Diário da República, 2.ª série, n.º 247, de 27 de dezembro.
+A Egas Moniz - Cooperativa de Ensino Superior, CRL, entidade instituidora da Escola Superior de Saúde [nome] e do Instituto Universitário Egas Moniz, procede à atualização do seu Regulamento de Propriedade Intelectual, [Regulamento n.º 637/2017](https://diariodarepublica.pt/dr/detalhe/regulamento/637-2017-114394775), publicado no Diário da República, 2.ª série, n.º 247, de 27 de dezembro.
 
 4 de agosto de 2020. - O Presidente da Direção da Egas Moniz, C. R. L., José João Baltazar Mendes.
 

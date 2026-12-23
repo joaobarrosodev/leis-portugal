@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1030773:por
 title: Deliberação n.º 2485/2010
 short_title: null
-summary: Cessação da semana de quatro dias referente à enfermeira Maria Celeste Fontoura Carneiro Vaz Martins
+summary: Cessação da semana de quatro dias referente à enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2485/2010
 
-Por deliberação do Conselho de Administração de 12.10.2010, foi autorizada a cessação da semana de 4 dias, da Enfermeira Graduada, Maria Celeste Fontoura Carneiro Vaz Martins, passando ao regime de trabalho de 35 horas semanais, com efeitos a partir de 1.11.2010, ao abrigo do artigo 5.º do [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414) de 18 de Agosto.
+Por deliberação do Conselho de Administração de 12.10.2010, foi autorizada a cessação da semana de 4 dias, da Enfermeira Graduada, [nome], passando ao regime de trabalho de 35 horas semanais, com efeitos a partir de 1.11.2010, ao abrigo do artigo 5.º do [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414) de 18 de Agosto.
 
 Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E., 17 de Dezembro de 2010. - O Presidente do Conselho de Administração, Dr. José Maria Laranja Pontes.
 

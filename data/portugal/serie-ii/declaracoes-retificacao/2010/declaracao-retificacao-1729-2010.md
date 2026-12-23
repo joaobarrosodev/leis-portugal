@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,27 +89,27 @@ Declaração de rectificação n.º 1729/2010
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 151, de 5 de Agosto de 2010, o aviso n.º 15518/2010, rectifica-se que no ponto 9 - composição do júri, onde se lê:
 
-«Presidente: Maria Conceição Portela Fouto Góis, enfermeira especialista de reabilitação, do ACES Grande Lisboa II - Lisboa Oriental;
+«Presidente: [nome], enfermeira especialista de reabilitação, do ACES Grande Lisboa II - Lisboa Oriental;
 
-1.ª Vogal Efectiva: Cândida Nunes Casimiro Marques, fisioterapeuta, do ACES Grande Lisboa II - Lisboa Oriental;
+1.ª Vogal Efectiva: [nome], fisioterapeuta, do ACES Grande Lisboa II - Lisboa Oriental;
 
-2.º Vogal Efectivo: António Joaquim Ramos Galvão, enfermeiro especialista em reabilitação, do ACES Grande Lisboa II - Lisboa Oriental;
+2.º Vogal Efectivo: [nome], enfermeiro especialista em reabilitação, do ACES Grande Lisboa II - Lisboa Oriental;
 
-1.º Vogal Suplente: Luís Filipe Marinho Falcão Sampaio - fisioterapeuta, do ACES Grande Lisboa II - Lisboa Oriental;
+1.º Vogal Suplente: [nome] - fisioterapeuta, do ACES Grande Lisboa II - Lisboa Oriental;
 
-2.ª Vogal Suplente: Maria de Fátima Nunes Mendanha, enfermeira especialista de reabilitação, do ACES grande Lisboa II - Lisboa Oriental»
+2.ª Vogal Suplente: [nome], enfermeira especialista de reabilitação, do ACES grande Lisboa II - Lisboa Oriental»
 
 deve ler-se:
 
-«Presidente: Cristina Isabel Feliciano Peixinho da Silva, técnica principal, da carreira técnica de diagnóstico e terapêutica, área de terapia ocupacional, do ACES Lezíria II - Lezíria, Centro de Saúde de Almeirim.
+«Presidente: [nome], técnica principal, da carreira técnica de diagnóstico e terapêutica, área de terapia ocupacional, do ACES Lezíria II - Lezíria, Centro de Saúde de Almeirim.
 
-1.ª vogal efectiva: Rute Sofia Aguiar Nogueira Valente, técnica de 1.ª classe, da carreira técnica de diagnóstico e terapêutica, área de terapia ocupacional, do ACES Grande Lisboa V - Odivelas - Centro de Saúde de Odivelas.
+1.ª vogal efectiva: [nome], técnica de 1.ª classe, da carreira técnica de diagnóstico e terapêutica, área de terapia ocupacional, do ACES Grande Lisboa V - Odivelas - Centro de Saúde de Odivelas.
 
-2.º vogal efectivo: Jorge Augusto Caseiro Nascimento, técnico de 1.ª classe, da carreira técnica de diagnóstico e terapêutica, área de terapia ocupacional, do ACES grande Lisboa XII - Vila Franca de Xira, Centro de Saúde de Alhandra;
+2.º vogal efectivo: [nome], técnico de 1.ª classe, da carreira técnica de diagnóstico e terapêutica, área de terapia ocupacional, do ACES grande Lisboa XII - Vila Franca de Xira, Centro de Saúde de Alhandra;
 
-1.ª vogal suplente: Filipa Susana Bastos Martins, técnica de 1.ª classe, da carreira técnica de diagnóstico e terapêutica, área de terapia ocupacional, do ACES da Grande Lisboa VIII - Sintra -Mafra, Centro de Saúde de Mafra;
+1.ª vogal suplente: [nome], técnica de 1.ª classe, da carreira técnica de diagnóstico e terapêutica, área de terapia ocupacional, do ACES da Grande Lisboa VIII - Sintra -Mafra, Centro de Saúde de Mafra;
 
-2.ª vogal suplente: Virgínia Manuela Sousa Calado, técnica principal, da carreira técnica de diagnóstico e terapêutica, área de terapia ocupacional, do ACES da Grande Lisboa III - Lisboa Central, Centro de Saúde da Lapa.»
+2.ª vogal suplente: [nome], técnica principal, da carreira técnica de diagnóstico e terapêutica, área de terapia ocupacional, do ACES da Grande Lisboa III - Lisboa Central, Centro de Saúde da Lapa.»
 
 17 de Agosto de 2010. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 
